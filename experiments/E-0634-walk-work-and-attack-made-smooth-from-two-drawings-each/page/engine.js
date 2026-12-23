@@ -10,10 +10,10 @@ const glc = document.createElement('canvas'); glc.width = 1500; glc.height = 760
 const gl = glc.getContext('webgl', { alpha: true, premultipliedAlpha: true, preserveDrawingBuffer: true, antialias: true });
 const sh = (t, s) => { const o = gl.createShader(t); gl.shaderSource(o, s); gl.compileShader(o); if (!gl.getShaderParameter(o, gl.COMPILE_STATUS)) throw gl.getShaderInfoLog(o); return o; };
 const prog = gl.createProgram();
-gl.attachShader(prog, sh(gl.VERTEX_SHADER, 'attribute vec2 p,u;varying vec2 v;uniform vec2 s;void main(){v=u;gl_Position=vec4(p.x/s.x*2.-1.,1.-p.y/s.y*2.,0,1);}'));
-gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, 'precision mediump float;varying vec2 v;uniform sampler2D t;uniform float a,w;void main(){vec4 c=texture2D(t,v);c.rgb=mix(c.rgb,vec3(c.a),w);gl_FragColor=c*a;}'));
+gl.attachShader(prog, sh(gl.VERTEX_SHADER, 'attribute vec2 p,u;attribute float d;varying float e;varying vec2 v;uniform vec2 s;void main(){v=u;e=d;gl_Position=vec4(p.x/s.x*2.-1.,1.-p.y/s.y*2.,0,1);}'));
+gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, 'precision mediump float;varying float e;varying vec2 v;uniform sampler2D t;uniform float a,w;void main(){vec4 c=texture2D(t,v);c.rgb=mix(c.rgb,vec3(c.a),w)*(e<0.?mix(vec3(1.),vec3(.0,.0,.12),-e):vec3(1.+e)); c.rgb=min(c.rgb,vec3(c.a));gl_FragColor=c*a;}'));
 gl.linkProgram(prog); gl.useProgram(prog); const L = n => gl.getUniformLocation(prog, n), uS = L('s'), uA = L('a'), uW = L('w');
-const bp = gl.createBuffer(), bu = gl.createBuffer(), bi = gl.createBuffer(), ap = gl.getAttribLocation(prog, 'p'), au = gl.getAttribLocation(prog, 'u');
+const bp = gl.createBuffer(), bu = gl.createBuffer(), bi = gl.createBuffer(), ap = gl.getAttribLocation(prog, 'p'), au = gl.getAttribLocation(prog, 'u'), ad = gl.getAttribLocation(prog, 'd'), bd = gl.createBuffer();
 gl.enableVertexAttribArray(ap); gl.enableVertexAttribArray(au); gl.enable(gl.BLEND); gl.blendFunc(gl.ONE, gl.ONE_MINUS_SRC_ALPHA);
 
 const STEP = 16;
@@ -56,18 +56,19 @@ function skin(F, T, body) {
 }
 let VW = 640, VH = 560;
 function view(w, h, k) { VW = w; VH = h; const W = Math.round(w * k), H = Math.round(h * k); if (glc.width < W || glc.height < H) { glc.width = Math.max(glc.width, W); glc.height = Math.max(glc.height, H); } gl.viewport(0, glc.height - H, W, H); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT); return [W, H]; }
-function drawMesh(F, pts, { order = 'lr', alpha = 1, white = 0, at = p => p } = {}) {
+function drawMesh(F, pts, { order = 'lr', alpha = 1, white = 0, at = p => p, shade = null } = {}) {
   const a = new Float32Array(pts.length * 2); pts.forEach((p, i) => { const q = at(p); a[i * 2] = q[0]; a[i * 2 + 1] = q[1]; });
   gl.uniform2f(uS, VW, VH); gl.uniform1f(uA, alpha); gl.uniform1f(uW, white); gl.bindTexture(gl.TEXTURE_2D, F.t);
   gl.bindBuffer(gl.ARRAY_BUFFER, bp); gl.bufferData(gl.ARRAY_BUFFER, a, gl.DYNAMIC_DRAW); gl.vertexAttribPointer(ap, 2, gl.FLOAT, false, 0, 0);
   gl.bindBuffer(gl.ARRAY_BUFFER, bu); gl.bufferData(gl.ARRAY_BUFFER, F.uv, gl.DYNAMIC_DRAW); gl.vertexAttribPointer(au, 2, gl.FLOAT, false, 0, 0);
+  if (shade) { gl.enableVertexAttribArray(ad); gl.bindBuffer(gl.ARRAY_BUFFER, bd); gl.bufferData(gl.ARRAY_BUFFER, shade, gl.DYNAMIC_DRAW); gl.vertexAttribPointer(ad, 1, gl.FLOAT, false, 0, 0); } else { gl.disableVertexAttribArray(ad); gl.vertexAttrib1f(ad, 0); }
   gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, bi); gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, F[order], gl.DYNAMIC_DRAW); gl.drawElements(gl.TRIANGLES, F[order].length, gl.UNSIGNED_SHORT, 0);
 }
 // stiff move that takes segment a-b towards a2-b2 (turn and shift, no stretch)
 const move = (a, b, a2, b2) => { const t = turn(ang(a2, b2) - ang(a, b)); return p => { const q = rot(p, a, t); return [q[0] + a2[0] - a[0], q[1] + a2[1] - a[1]]; }; };
 // F bent by f towards G (f < 0: away from it). off: G's place minus F's place
 function towards(F, G, f, off = [0, 0], breath = 0, lift = false) {
-  const a = F.m, b = G.m, T = {}, B = p => p && [p[0] + off[0], p[1] + off[1]], go = (p, q) => q ? mix(p, B(q), f) : p, lim = 34 * R;
+  const a = F.m, b = G.m, T = {}, B = p => p && [p[0] + off[0], p[1] + off[1]], go = (p, q) => q ? mix(p, B(q), f) : p, lim = 24 * R;
   const bel = go(a.belly, b.belly), tw = clamp(turn(ang(B(b.belly), B(b.neck)) - ang(a.belly, a.neck)) * f, -16 * R, 16 * R), up = p => clamp((a.belly[1] + 30 - p[1]) / 90);
   const body = p => { const q = rot(p, a.belly, tw * up(p)), k = clamp((GROUND - p[1]) / (GROUND - a.belly[1])); return [q[0] + (bel[0] - a.belly[0]) * k, q[1] + (bel[1] - a.belly[1]) * k - breath * up(p)]; };
   const nk = body(a.neck), ht = clamp(turn(ang(B(b.neck), B(b.crown)) - ang(a.neck, a.crown)) * f, -10 * R, 10 * R);
@@ -86,3 +87,11 @@ function towards(F, G, f, off = [0, 0], breath = 0, lift = false) {
   return { T, body };
 }
 const swing = (F, T, body, a) => (F.m.loose || []).forEach((l, i) => { if (!l.root || !l.end) return; const n = dist(l.root, l.end), base = l.root[1] < F.m.neck[1] + 12 && T.head || body, r2 = base(l.root); T['loose' + i] = p => { const t = clamp(dist(p, l.root) / n, 0, 1.2), q = base(p); return rot(q, r2, a * t); }; });
+
+// the far leg in shadow, whichever way it was drawn. m.legs = brightness of the right-hand leg over the left-hand leg in the drawing (measured by code).
+// far and near get the factors that make the far leg .64 as bright as the near one; e < 0 darkens, e > 0 lightens
+function legShade(F, far, want = .64) {
+  const key = 'shade-' + far; if (F[key]) return F[key]; const near = far === 'legF' ? 'legN' : 'legF', foot = l => F.m[l === 'legF' ? 'farFoot' : 'nearFoot'], { names, W } = weights(F), i = names.indexOf(far), j = names.indexOf(near), y0 = F.m.belly[1] + 25;
+  const r = F.m.legs || 1, drawn = foot(far)[0] > foot(near)[0] ? r : 1 / r, k = Math.min(1, want / drawn), up = clamp(Math.sqrt(.62 / k), 1, 1.22), kf = Math.min(1, k * up);
+  return F[key] = new Float32Array(F.v.map((p, q) => { if (i < 0 || j < 0) return 0; const z = clamp((p[1] - y0) / 40), li = W[q][i] + 1e-9, lj = W[q][j] + 1e-9, ot = W[q].reduce((a, b) => a + b, 0) - W[q][i] - W[q][j], own = clamp((li + lj) / (li + lj + ot) * 1.8 - .4) * z, a = clamp(li / (li + lj) * 2.4 - .7) * own, b = clamp(lj / (li + lj) * 2.4 - .7) * own; return a >= b ? -(1 - kf) * a : (up - 1) * b; }));
+}

@@ -28,6 +28,27 @@ The designer, 2026-12-23: "walk poses has never been really good. i want you to 
 - 1 of 11 draw calls failed: the tool takes no `size` field; it chose 1254 x 1254 itself.
 - Industry practice: skeletal cut-outs (Spine: Cult of the Lamb, Return to Monkey Island, Darkest Dungeon) or few drawings with strong timing (Skullgirls: snap to the attack pose, hair and cloth follow; hit stop). Links on the page.
 
+### Round 2: is the picture model good enough at two opposite steps? (the designer: "often the ai doesnt draw it well, but maybe its outdated?")
+
+**Not reliable inside a full sheet.** `walktest.py`: E-0628's six units as full 14-frame sheets with mannequins in the two walk cells, and six harder outfits on the small 2 x 2 sheet (all 12 drew at once). Three Haiku readers (mannequins 4 of 4 each), and the brightness of the two shins measured by code.
+
+| Sheets | Legs clearly change places |
+|---|---|
+| Full sheet, red and blue mannequins | 2 of 6 by the readers' majority (elf; dragonkin 2 to 1), 0 of 6 by the brightness |
+| Full sheet, far leg dark on the guide and "in deep shadow" in the prompt | **2 of 6 by the brightness** (orc, catkin); two more moved the right way |
+| Small sheet, harder outfits | 1 of 6 by all three readers (Southern woman, daggers), a second by brightness only (elf in plate); the two floor-length robes hide the legs |
+| Round 1's small sheets (three units) | wolf and orc 5 of 5, sabre woman 2 to 3 of 5 |
+
+The strides themselves are good in all 18: no extra or fused limbs (Haiku).
+
+**So Godot makes the change of legs, with light** (`legShade` in `engine.js`): code measures which leg is lit in each drawing, then darkens the far leg to about 0.64 of the near one, whichever way it was drawn; the dark leg changes place at each step. On the six sheets the right leg / left leg brightness then goes from above 1 to below 1 and back on five (wolf 1.79, 0.73, 0.75, 1.70); weak on the sabre woman's wide trousers (1.84, 1.00, 0.86, 1.76).
+
+### Round 2: the points from the one effect scan
+
+`scan.py` adds the bend points (crown, shoulders, left and right foot, loose parts, standing things) to `tools/fx-read.py`'s prompt: same call, no second pass, about $0.005 a call, two calls for 8 frames. Against round 1's corrected points (figure about 430 px tall): median miss 11 to 32 px, worst tenth 30 to 62; head, neck, chest and belt partly a fixed difference of meaning (11 to 23 px left once it is removed). Feet on the ground come from the pixels instead (`endtoend.py`), near and far from the walk's order.
+
+`endtoend.py` ran six whole sheets through cutter, scan and motion with no hand correction. Because the points are rough, a big movement bends less and swaps sooner: no hand is dragged more than 42 px from where it was drawn, a tool turns at most 24 degrees, and the lift after a strike passes quickly through its middle.
+
 ## Verdict
 
 **The orange-framed versions are the v6 animation target** (D-1103 point 2123): picture bends "in general are all good"; two opposite steps for the walk if the picture model draws them well; Haiku reads the points in the effect scan. Open: a wider test of the walk drawings.

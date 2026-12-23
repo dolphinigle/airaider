@@ -20,6 +20,8 @@ function crescent(g, c, a, b, g0, g1, alpha, col = '255,246,214') {
 }
 // a picture on its way to the next: G stands at +off
 function between(F, G, off, g, { k = .66, breath = 0, sw = 0, at = id, lift = false, white = 0 } = {}) {
+  // a big movement bends less and swaps more: no hand is dragged further than 42 px from where it was drawn
+  const hs = ['nearHand', 'farHand'].filter(h => F.m[h] && G.m[h]).map(h => Math.abs(dist(add(G.m[h], ...off), F.m[h]))), tr = Math.max(1, ...hs); k = Math.min(k, 84 / tr);
   const first = g < .5, X = first ? F : G, Y = first ? G : F, f = first ? g * k : (g - 1) * -k, o = first ? off : [-off[0], -off[1]], s = first ? [0, 0] : off;
   const { T, body } = towards(X, Y, f, o, breath, lift); if (sw) swing(X, T, body, sw); drawMesh(X, skin(X, T, body), { at: p => at(add(p, ...s)), white });
 }
@@ -44,14 +46,14 @@ function walk(cv, S, mode, t) {
   if (mode === 'swap') draw = () => still(Math.floor(t / .21) % 2 ? B : A, at0);
   else if (mode === 'bounce') { const g = (1 - Math.cos(2 * PI * p)) / 2, up = -9 * g, off = gap(A.m, B.m), sq = 1 - .03 * Math.exp(-p * 9), at = q => at0(whole(2 - sq, sq, .02, 0, up)(q)); draw = () => between(A, B, off, g, { at, sw: .1 * sin(2 * PI * p - 1.3), lift: true }); dust = [p]; }
   else if (mode === 'four') { const F = [S.w1, S.w2, S.w3, S.w4][(n % 2) * 2 + (p >= .5 ? 1 : 0)], up = -8 * sin(PI * p), off = gap(S.w1.m, F.m); draw = () => still(F, q => at0(add(q, off[0], up))); dust = [p]; }
-  else { const odd = n % 2, first = p < .5, F = first !== !!odd ? A : B, lead = F === A ? 'near' : 'far', trail = F === A ? 'far' : 'near', m = first ? 1 - 1.5 * p : 1 - 1.5 * (1 - p), off = gap(A.m, F.m), air = [first ? trail : lead, 26 * sin(PI * p)], bob = -10 * sin(PI * p) + 5 * Math.exp(-(((p - .1) / .09) ** 2));
-    draw = () => drawMesh(F, legs(F, lead, m, air, bob, (n + p) / 1), { order: F === A ? 'lr' : 'rl', at: q => at0(add(q, off[0], 0)) }); dust = [p]; }
+  else { const odd = n % 2, sh = mode === 'shade', first = p < .5, F = first !== !!odd ? A : B, lead = F === A ? 'near' : 'far', trail = F === A ? 'far' : 'near', m = first ? 1 - 1.5 * p : 1 - 1.5 * (1 - p), off = gap(A.m, F.m), air = [first ? trail : lead, 26 * sin(PI * p)], bob = -10 * sin(PI * p) + 5 * Math.exp(-(((p - .1) / .09) ** 2));
+    draw = () => drawMesh(F, legs(F, lead, m, air, bob, (n + p) / 1), { order: F === A ? 'lr' : 'rl', at: q => at0(add(q, off[0], 0)), shade: sh ? legShade(F, 'legF') : null }); dust = [p]; }
   stage(cv, w, h, scroll, draw, g => { if (mode !== 'swap') { const x = Math.max(footX(A.m, 'near'), footX(A.m, 'far')) + x0; puff(g, x - p * L * .9, h - 34, p * 1.6, .8); } });
 }
 
 // ---- WORK. kind: strike (a blow) or slow (stir, wring)
 function workG(kind, t) {     // share of the way from picture A to picture B, seconds since the blow
-  if (kind === 'strike') { const C = 1.5, u = t % C; if (u < .42) return [-.1 * ease.io(u / .42), -1]; if (u < .52) return [lerp(-.1, 1, ease.in((u - .42) / .1)), -1]; if (u < .6) return [1, u - .52]; if (u < .95) { const q = (u - .6) / .35; return [1 + .1 * sin(q * 9) * Math.exp(-q * 4), u - .52]; } return [1 - ease.io((u - .95) / .55), u - .52]; }
+  if (kind === 'strike') { const C = 1.5, u = t % C; if (u < .42) return [-.1 * ease.io(u / .42), -1]; if (u < .52) return [lerp(-.1, 1, ease.in((u - .42) / .1)), -1]; if (u < .6) return [1, u - .52]; if (u < .95) { const q = (u - .6) / .35; return [1 + .1 * sin(q * 9) * Math.exp(-q * 4), u - .52]; } return [1 - ease.io(ease.io(clamp((u - .95) / .36))), u - .52]; }
   const C = 2.1, u = t % C, a = .55; if (u < a) return [ease.io(u / a), -1]; if (u < 1.05) return [1 + .05 * sin((u - a) / .5 * PI), -1]; if (u < 1.05 + a) return [1 - ease.io((u - 1.05) / a), -1]; return [-.05 * sin((u - 1.6) / .5 * PI), -1];
 }
 function work(cv, S, mode, t) {
