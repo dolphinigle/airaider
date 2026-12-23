@@ -494,7 +494,7 @@ The four face lines are written with the poses, after the character table, from 
 
 - **Finish** follows [Shaded Mini G and the shared Idle B instruction](art.md#prompt-lines) (pts 1797, 1802, 1923, E-0586, E-0608). Keep the sheet opaque on flat magenta with a bold near-black outline around every figure. Keep magenta off the character and put the Background line last (D-1245).
 - **No drawn effects:** attacks are the pose and the weapon alone; the game adds effects (`NO_FX`; D-1245).
-- **14 frames, for v6 (points 2043, 2045, 2054, 2055):** idle, **sad**, leisure, rest, **talk** | **angry**, **surprised**, **celebrate**, work A, work B | walk A (mid-stride), walk B (passing), wind-up, attack (the wide cell). What changed from D-0565's fourteen:
+- **14 frames, for v6 (points 2043, 2045, 2054, 2055):** idle, **sad**, leisure, rest, **talk** | **angry**, **surprised**, **celebrate**, work A, work B | walk A (near leg in front), walk B (far leg in front; point 2123), wind-up, attack (the wide cell). What changed from D-0565's fourteen:
 
   | v5 | v6 | What it shows |
   |---|---|---|
@@ -514,7 +514,13 @@ The four face lines are written with the poses, after the character table, from 
   - **Surprised** reads both as being hit and as being startled in an event; torn clothes; the sexier pose on purpose, as most gachas do with the damaged art.
   - **Rest and leisure** carry props. **Talk** shows one person only, no silhouette, so that two mercs can talk to each other. **Work** may show a second person as a silhouette where the job needs one (Intimidation); most jobs do not.
   - **Wind-up and attack** also play in the Watchtower, the Pillory Hall, the Colosseum (Gladiator) and the Training Ground. **Sad** is for events first, and a lost quest. Which pose a curio plays is its writer's choice.
-  - **Walk, work and attack in motion:** proposals and samples in E-0634, waiting for the designer.
+- **THE TARGET FOR ANIMATIONS, v6 (pt 2123; the designer: "ok pls record this is the target for animations").** The live samples are the target: [Smoother sprite motion](https://claude.ai/artifact/2ymNSqnuLSgExL8jz3QCSd), the version with the orange frame in each row; the maths is E-0634 `page/engine.js` and `page/acts.js`, to be carried to Godot. No extra cells.
+  - **Pictures bend, in general** ("picture bends in general are all good"): a drawing bends toward the next one, the pictures swap at the fastest moment, the new one settles; hair, tail and cloth follow late. Things that stand on the ground (pot, anvil, boulder) stay still.
+  - **Walk: two opposite steps.** Walk A has the near leg in front, walk B the far leg (v6 no longer draws a passing frame). Godot brings the legs almost together, swaps there, and opens them; the body rises and dips, a little dust. One step takes 0.44 seconds. Condition: the picture model draws both legs right. It copies a mannequin guide with a red near leg and a blue far leg (E-0634 `walk.py`); words alone fail (E-0206). Tried on three units, a wider test is next.
+  - **Work:** hold, strike in about 0.1 seconds, a short stop on the hit, a slow lift; sparks, dust, a small shake. Slow work (stirring, wringing) eases between its two ends.
+  - **Wind-up and attack:** a long wind-up, the blow in 0.08 seconds, both fighters frozen for 0.1, a small overshoot, the foe knocked back; a blade crescent along the weapon's path. Bows and spells need their own release: not made yet.
+  - **The points** (head, hands, feet, tool ends, loose parts, things that stand) come from Haiku in the one effect scan each sheet already gets, never a second pass. Not reliable yet: E-0634 needed corrections; try the scan on about twenty sheets before the bulk.
+  - Not tried yet: Godot itself, long robes, wings, four-legged foes.
 - **v5 pose rules:** [E-0206 pose-writer-rules.md](../../experiments/E-0206-sprite-art-style-test-animatable-sprites-walk-frames-work-on/pose-writer-rules.md), read in full before writing or judging a pose. The core:
   - every pose fits its one narrow cell, weapon and companion included; only the attack spans two cells, reaching right (D-0569);
   - long weapons upright, planted or slung; level only in the attack (D-0569);
@@ -526,7 +532,7 @@ The four face lines are written with the poses, after the character table, from 
   - one small object at most in leisure and rest cells; the game places furniture. Work cells get the building's props: the in-game generator since D-1276 (the designer 2026-12-20, a hotfix: mid-job in the trade's building, its props at full size, e.g. an anvil or a water trough for smithing, a sand heap, a chopping stump or a large crate for athletics; each prop named in A and B, on the ground or held, inside the cell); the E-0564 table's `work` lines, "sitting on a table working", after the concept art (pt 1847);
   - the same clothes in every frame, except surprised, which adds damage (pt 2045): men's tops burst open bare-chested, women's rips stay off bust and hips; it is "sexy but SFW" (memory, D-0565);
   - Work and walk pairs differ in silhouette (D-1266; in v5 the rest pair too). In v5, Idle B shows a breath with the head angle and gaze of Idle A (pt 1805); v6 has none (pt 2054).
-- **Walk:** stock step and passing, or a written walk line (pt 1371).
+- **Walk (v5):** stock step and passing, or a written walk line (pt 1371). v6: two opposite steps, above.
 - **Combat thralls** do gladiator drills in their work cells (pt 1518).
 
 ## 9. Variety: the core rule

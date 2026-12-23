@@ -30,7 +30,7 @@ The designer, 2026-12-23: "walk poses has never been really good. i want you to 
 
 ## Verdict
 
-Waiting for the designer's eye.
+**The orange-framed versions are the v6 animation target** (D-1103 point 2123): picture bends "in general are all good"; two opposite steps for the walk if the picture model draws them well; Haiku reads the points in the effect scan. Open: a wider test of the walk drawings.
 
 ## Next
 
