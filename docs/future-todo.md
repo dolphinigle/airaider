@@ -956,3 +956,11 @@ For each merc sprite on an event card, choose an existing pose that fits what th
 **Status:** built in v5 (D-1103 point 1837: the battle recording plays the whole quest); v6 still owed · **Reported:** 2026-12-20
 
 The designer (2026-12-20), verbatim: "add a todo: for v6 quests, we just want one music instead of two musics." / "so just use the same music for the non battl ean db attle. quests are too short to have two music". Today each quest score is an exploration and battle pair that crossfade at every room ([D-1233](decisions/D-1233-one-hold-melody-through-four-seasons-and-a-battle-cue-per-lo.md), the [music authoring guide](../v6/tools/music/README.md), `v6/apps/game/music/music_director.gd`). Owed in v6: one track plays the whole quest, through the walking rooms and the fights alike, with no switch between them. Choose which recording each terrain and named site keeps. Then update the catalog, the director's `set_combat` handling, the authoring guide and D-1233.
+
+## FT-113 — v6: a dismissed merc or a captive let go leaves only at End week
+
+**Status:** open, v6 · **Reported:** 2026-12-24 (D-1103 point 2197)
+
+The designer (2026-12-24), verbatim: "add note for v6: dismissing/let going a merc/captive should only let go after you press end week". In v5 they are gone the moment you press it. Owed in v6: Dismiss (a merc) and Let go (a captive) only mark the person; they leave when the player presses End week.
+
+*Claude's reading, to confirm when it is built:* until End week the person shows as leaving and the player can take it back; the same holds for a Stranger turned away on the Unknowns screen (point 1884). Open: whether the bed or cell, the Job and the relic free up at once or at End week.
