@@ -35,7 +35,7 @@ The designer: "all good. go ahead and generate them all then" (2026-12-23); no v
 
 **With folder 4's E-0626 run (agreed by message, 2026-12-23).** That run is the designer's main one (6 at once, about 3,200 left): this one runs 2 at once, pauses while E-0626's log shows a usage limit in the last 40 minutes, and waits 40 minutes on its own limit. The pictures stay in `/mnt/work/airaider-bulge`: the folder 4 session declined the bulge line and will not merge them, so the counts and the refused list go to the designer directly. Nothing is written to `/mnt/work/airaider-splash` or E-0626 while it runs.
 
-**Merge (the designer, 2026-12-23):** "once /4/ is finished, we'll have you merge everything instead": when E-0626 ends, this session merges both sets into one. Folder 4 was told and messages folder 3 when its run is done.
+**Merge (the designer, 2026-12-23):** "once /4/ is finished, we'll have you merge everything instead": when E-0626 ends, this session merges both sets into one. Folder 4 agreed: it messages folder 3 when done (refused list, uncut faces, the pillory review, its page); until then `/mnt/work/airaider-splash` is read only for us (it still redraws single pictures there, old ones to `redo/`); the merge copies, never moves, so its page and checks keep working. Its state at 10:40: 1,730 of 4,880, 6 refused, about 190 an hour, done about 2 to 3 am.
 
 ## Verdict
 
