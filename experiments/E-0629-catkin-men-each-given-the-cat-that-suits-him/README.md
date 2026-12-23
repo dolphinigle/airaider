@@ -31,3 +31,4 @@ The catkin men's mix is approved (D-1103 point 2092). The designer on how to get
 - For the wolfkin and dragonkin men: write the splash line this short from the start.
 - **Then the other way:** with no face words at all the designer wanted some faces defined "to make them more handsome". `recast.py handsome`: one Opus call read all 304 and gave 192 men one feature of 2 to 5 words; "broad", "massive" and "heavy" were cut out of its wording and the gaunt ones dropped, leaving 183 (`handsome.json`). Eight drawn as samples.
 - `words.py`: the wolfkin men's cheek ruffs and fluffy cheeks (57 splash lines, 132 rows) and the undrawn Southerners' broad nose (67).
+- **Samples for the designer (2026-12-23):** seven catkin men with a feature (https://claude.ai/artifact/JaHgB2itjf8EPuJBhDPCdn) and seven wolfkin men before and after the cheek fur words went (https://claude.ai/artifact/4fVQsGaobRAvMDfHEpHFNg). Waiting for the answer.
