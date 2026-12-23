@@ -1,0 +1,50 @@
+"""The art table, the short form (D-1103 point 2072): the AI fills in only what the story leaves open, code adds the rest.
+python3 art_lean.py pick NAME N SEED  -> table/art/NAME-in.json (N events at random, one of each event's stories at random)
+python3 art_lean.py write NAME        -> table/art/NAME.jsonl   (Opus medium, the whole table at once)
+python3 art_lean.py count NAME ; python3 art_lean.py prompts NAME PREFIX ID.. -> prompts/PREFIX-ID.txt"""
+import collections, json, random, re, sys, time
+from llm import ask, lines
+import art_table as T
+AP = T.AP; load = T.load; D = T.T
+TONES = {'slice': 'Everyday people in an everyday moment.', 'middle': 'Attractive people in an ordinary moment, in clothes that flatter them.', 'hot': 'Very attractive people, sexy and showing skin, still safe for work.'}
+PEOPLE = ' Everyone is drawn as appealingly as the heroes of a popular fantasy gacha game, dressed for who they are, the work and the weather, and every face shows what that person feels right now. Other {sex} may be around them where the place would have them. Draw only adults between twenty and sixty years old, in the background too, with grown-up faces.'
+SYS = 'You are the art director of a fantasy RPG about a mercenary company, its mercs and its thralls. You choose how the pictures of its events look. A script then builds the prompt for an image model: it adds the story itself, the art style and what each people looks like.'
+RULES = f'''Choose the picture of every story below. The image model reads the story too, so never describe the scene again: fill in only what the story leaves open, in a few plain words, and leave the rest to the painter.
+
+You see the whole table at once. Vary the pictures across it: the places, the peoples and builds, the tones, the moods, the hours and the weather, the distance and the angle.
+
+- "names": a fitting name for {{A}} and {{B}} where the story has them, else {{}}.
+- "place": what the place is, plainly ("a big castle kitchen").
+- "people": the main one to three, each [who they are, with their name if they have one; people; "man" or "woman"; build]. Peoples: {', '.join(T.RACES)}: what the story or its trigger says, else yours to choose, spread over the table, orc women half as often as the other women. Builds: {', '.join(T.BUILDS['man'])} for men; {', '.join(T.BUILDS['woman'])} for women. The sexes as "who is in it" says. For a picture with no people, [].
+- "tone": "slice" (everyday people, an everyday moment), "middle" (attractive people in an ordinary moment) or "hot" (attractive people showing skin). Your choice, as the story suits; a thrall's picture is never hot.
+- "mood": one or two words.
+- "hour": the time of day and the weather. Snow or autumn leaves only where the story or its trigger has them.
+- "view": two to six words ("close on the two faces", "wide, from the wall").
+
+One JSON line a story, in this order, and nothing else:
+{{"id":"...","names":{{}},"place":"...","people":[["who","people","man","build"]],"tone":"...","mood":"...","hour":"...","view":"..."}}
+
+The stories:
+'''
+def pick(name, n, seed):
+    R = random.Random(seed); E = R.sample([e for f in ('four', 'one', 'fame') for e in load(T.F + f + '.jsonl')], n); out = []
+    for e in E:
+        C = e.get('cards') or [e]; i = R.randrange(len(C)); out.append(dict(id=f"{e['id']}-{i + 1}", why='. '.join(filter(None, [e.get('row') or 'our fame has grown', e.get('thing'), e.get('needs')])), v=C[i].get('v'), who=C[i].get('who') or 'our people', title=C[i]['title'], text=C[i]['text']))
+    json.dump(out, open(D + name + '-in.json', 'w'), ensure_ascii=False, indent=1); print(len(out))
+def write(name):
+    E = json.load(open(D + name + '-in.json')); t0 = time.time()
+    t, tok = ask(SYS, RULES + '\n'.join(f"{e['id']} | {e['why']} | who is in it: {e['who']} | {e['title']}: {e['text']}" for e in E), 'medium', 3000, writes=False); R = lines(t)
+    open(D + name + '.jsonl', 'w').write('\n'.join(json.dumps(r, ensure_ascii=False) for r in R) + '\n'); print(len(R), 'of', len(E), tok, 'tokens', round(time.time() - t0), 's'); assert [r['id'] for r in R] == [e['id'] for e in E]
+def count(name):
+    R = load(D + name + '.jsonl'); P = [p for r in R for p in r['people']]; C = lambda it: dict(collections.Counter(it).most_common(20))
+    print(len(R), 'pictures', len(P), 'people'); print('tone', C(r['tone'] for r in R)); [print(s, C(p[1] for p in P if p[2] == s), C(p[3] for p in P if p[2] == s)) for s in ('man', 'woman')]
+    print('mood', C(r['mood'] for r in R)); print('hour', C(next(iter(re.findall('dawn|sunrise|morning|noon|midday|afternoon|dusk|sunset|evening|night', r['hour'].lower())), '?') for r in R))
+def prompts(name, pre, ids):
+    S = {e['id']: e for e in json.load(open(D + name + '-in.json'))}
+    for r in load(D + name + '.jsonl'):
+        if r['id'] not in ids: continue
+        e = S[r['id']]; sex = {1: 'men', 2: 'women'}.get(e['v'], 'men and women'); look = lambda p: AP.BEAST[p[2]].get(p[1]) or (AP.SEEN[p[1]].format(g=p[2]) if p[1] in AP.SEEN else p[1])
+        who = 'The people: ' + '; '.join(f'{p[0]}: {look(p)}, {p[3]} build' for p in r['people']) + '. ' + TONES[r['tone']] + PEOPLE.format(sex=sex) + (' ' + T.table_pics.NEVER.strip() if 'thrall' in e['why'] + e['text'] else '') if r['people'] else 'No people in the picture.'
+        open(f"prompts/{pre}-{r['id']}.txt", 'w').write('\n\n'.join([AP.FRAME, AP.text(dict(title=e['title'], text=e['text'], names=r['names'])), f"The place: {r['place']}.", who + ' ' + AP.look(r), AP.STYLE]) + '\n')
+if __name__ == '__main__':
+    a = sys.argv; {'pick': lambda: pick(a[2], int(a[3]), int(a[4])), 'write': lambda: write(a[2]), 'count': lambda: count(a[2]), 'prompts': lambda: prompts(a[2], a[3], a[4:])}[a[1]]()
