@@ -97,5 +97,19 @@ The front pieces are gone. Every worker is drawn at one scale (before, each was 
 
 - The page opens on layout 1, "In the room", with round 2's features. The other layouts and the dropped tiles (rounds 3 to 7) are in the page's last row.
 - **Rooms:** farm and smithy drawn in close-up with the crew of the mock at work (`compose-room.py`, `prompts/r8-room-*.txt`; references: an accepted room for the finish, the crew's work sprites for the people). People stand clear of the panels: nobody in the right third, the bottom fifth bare.
-- **Tile icons:** one bold object per square, each with its own ground colour (`prompts/r8-icons-*.txt`), cut by `mock/build-img.py`; no worker on a tile and no separate good badge.
+- **Tile icons:** one bold object per square, each with its own ground colour (`prompts/r8-icons-*.txt`), cut by `mock/build-img.py`; no worker's sprite on a tile (the first draft's small face badges of who works it stay) and no separate good badge.
 - Haiku on the first drawing: both rooms attractive and right for their people, no face behind a panel (the smithy's crew bar covers two workers' legs). The farm's Ama could read as a child, so she is drawn again as a woman of about 45 (`r8-room-farm-b`); the chains icon looked like the cage at 69 px, so it is drawn again on plum (`r8-icon-chains`). Second look: Ama reads 40 to 45, all eight people are adults, chains and cage told apart. The redraw also changed small things on the shed wall (a sickle, the onions).
+
+**The designer on round 8** (point 2195): "yup good, but instead of icons on the right, can you try asking them to make it like a workable tile, like in v5. its cuter. for example, for farm, theyre fields. for smithy, theyre workstations".
+
+## Round 9: each tile a little place of work
+
+v5's tile recipe (E-0597: a patch of the building's own ground seen from above, one field or station filling it) drawn for v6 with v5's own tiles attached for the look: `compose-tiles.py`, four to a sheet, 600 px a tile against v5's 325. v5's badge of the good is back in the corner. Haiku: fields and stations read as such, nothing cut off or broken, no people; the farm's are denser and a little less toy-like than v5's; the smithy mixes straight-down benches with slightly tilted furnaces and the armour stand, as v5's does.
+
+**The designer on round 9** (point 2196): "theyre cut. i think the efaces on the farm isnt necessary, isnce the mercs working are now in the background yea?" / "instead should just have indicator like in v5 on how much / which tiles are being worked / at rest". Done in the mock: no faces; v5's fill bar, the unworked part shaded with its percentage, a "Zz" badge on a tile at rest, the rim green, gold, grey or red by state (Haiku: every state read right at 128 and 69 px).
+
+## Round 10: the final drawing
+
+`compose-final.py` (`prompts/r10-*.txt`): the mock's screenshot as the first reference, the accepted fort screen as the second for the finish.
+- Farm drawn twice, both right in every number; `r10-farm-2` kept the goods' tier numbers and is the one shown. The smithy's first drawing matched too, but Dagny looked younger than the mockup's, her boots touched the tray, Zorai's horns were cut on his card, two goods icons and the 15% tile's bar were wrong: `r10-smithy-b` edits those only, all right on the check except the boots, still at the tray's edge.
+- Shown under "Drawn" on the page (`mock/build-final.py r10-farm-2 r10-smithy-b`). Waits for the designer.
