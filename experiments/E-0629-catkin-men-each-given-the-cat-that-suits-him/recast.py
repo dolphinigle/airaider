@@ -2,6 +2,7 @@
   count    the mix, and the jobs that repeat a cat
   write    Opus low, 14 a call: every line of a changed man that names his old coat  -> raw/w-*.json
   check    old cats, twins, names, lengths
+  shapes   nothing on the shape of the face in the splash line, no ruffs, no "broad" (the designer: "faces too wide", "just odnt mention those?")  -> lean.json
   save     into the table's rows and E-0620's batches (text swapped in place, nothing else touched)"""
 import collections, concurrent.futures as cf, glob, json, os, re, sys, importlib.util
 H = os.path.dirname(os.path.abspath(__file__)); X = H + '/..'; W = glob.glob(X + '/E-0620-*')[0]; ROWS = sorted(glob.glob(X + '/E-0564-*/tables/catkin-man/rows/*.json')); BAT = sorted(glob.glob(W + '/catkin-man-*/batches/*.json'))
@@ -64,4 +65,28 @@ def swap(files, new):
         if o != s: open(f, 'w').write(o)
     assert hit == len(new), (hit, len(new))
 def save(): G = got(); swap(ROWS, {i: x['row'] for i, x in G.items()}); swap(BAT, {i: x['splash'] for i, x in G.items()}); print(len(G), 'saved')
-if __name__ == '__main__': {'count': count, 'write': write, 'check': check, 'save': save}[sys.argv[1]]()
+MARK = r'\b(?:scar\w*|rings?|studs?|hoops?|nick\w*|torn|notch\w*|tattoo\w*|pierced|painted?|beads?|spots?|patch\w*|masks?|missing|chipped|spectacles|glasses|burn\w*|freckle\w*|necklace|bells?|one|gold|zigzag)\b'
+SHAPE = r'\b(?:noses?|cheeks?|cheekbones?|jaw\w*|chin|brows?|eyebrows|forehead|ruffs?|jowls?|lashes|ears?|face|head|neck|whiskers|fangs?|sideburns?|nostrils)\b'
+WIDE = r'\b(?:very |fairly )*(?:strong|broad|wide|heavy|thick|full|blunt|massive|huge|big|great|enormous|square|plump|plush|round)(?:,? (?:strong|broad|wide|heavy|square|blunt|full))* (?=(?:[\w-]+ ){0,3}(?:muzzle|snout|nose|cheeks?|face)\b)'
+def lean_look(t):
+    """fur, muzzle and chest colour, hair or mane, eyes, a bold mark: nothing on the shape of the face ("just odnt mention those?", the designer)"""
+    t = re.sub(r'(?:,| and|, and) (?:[\w-]+ ){0,2}(?:cheek|jaw) ruffs?(?=[,;.]|$)', '', t); t = re.sub(r'\b(\w+) (?:(?:short|thick) )?(?:cheek ruffs?|cheeks)(?:, brows)?(?:,| and) (?=muzzle)', r'\1 ', t)
+    t = re.sub(r', [\w -]*ruffs? with [^,;]*', '', t)
+    out = []
+    for c in re.split(r'(?<=[,;]) ', re.sub(WIDE, '', t)):
+        b = c.strip(' ,;'); keep = not re.search(SHAPE, b) or re.search(r'\b(?:no head hair|eyes?|hair|mane|fur|muzzle|coat|mohawk|braids?|tuft|mop|curls|crop)\b', b) or re.search(MARK, b)
+        if keep and b: out.append(b)
+    s = ', '.join(out); return s[0].lower() + s[1:]
+def lean_face(t):
+    t = re.sub(r'\b(?:strong,? |broad,? |wide,? |heavy,? |full-cheeked,? |round-cheeked,? |broad-cheeked,? )+(?=[^,;]*\bface\b)', '', t); t = re.sub(WIDE, '', t); t = re.sub(r'(?:,| and|,? with) (?:[\w-]+,? ){0,4}(?:cheek |jaw )?ruffs?\b(?: (?:with|round|around|framing|like)[^,;]*)?(?=[,;.]|$)', '', t)
+    return re.sub(r'\ba (?=[aeiou])', 'an ', re.sub(r'\ban (?=[^aeiou\W])', 'a ', t))
+PORT = {'survival-1': (1, 'a gentle, crinkle-eyed smile'), 'bow-4': (1, 'a tiny, hidden smile'), 'animal-companion-4': (3, 'brows shot up, jaw hanging'), 'crossbow-1': (2, 'heavy brows sinking, lip curled'), 'two-handed-heavy-4': (3, 'ears back, stricken with worry'), 'athletics-4': (1, 'a small, shy smile'), 'alchemy-2': (3, 'a gasp, ears shot up'), 'alchemy-3': (3, 'a flustered, wide-eyed stare'), 'intimidation-6': (3, 'ears back, startled bark'), 'thrall-survival-1': (1, 'a fatherly half-smile'), 'thrall-tailoring-1': (1, 'scowl cracking into a proud grin'), 'thrall-animal-handling-2': (2, 'full snarl, both fangs bared'), 'thrall-leadership-2': (3, 'brows high, mouth open'), 'thrall-melee-2': (2, 'foaming snarl, ears flat'), 'thrall-smithing-3': (2, 'teeth gritted, ears flat'), 'thrall-cooking-4': (1, 'soft smile, ears lifting'), 'thrall-magic-5': (2, 'lip curled, ears flat'), 'thrall-tailoring-5': (3, 'soft gasp, ears up')}
+def shapes():
+    N = {i: lean_look(L[i]['look']) for i in L}; F = {i: lean_face(R[i]['face']) for i in R}
+    for i in L:
+        if N[i] != L[i]['look']: print('L', i, '|', L[i]['look'], '->', N[i])
+    A4 = {i: [PORT[i][1] if i in PORT and PORT[i][0] == k else f for k, f in enumerate(L[i]['faces'])] for i in L}
+    json.dump(dict(look=N, face=F, faces=A4), open(H + '/lean.json', 'w'), indent=0, ensure_ascii=False)
+    print(sum(N[i] != L[i]['look'] for i in N), 'looks,', sum(F[i] != R[i]['face'] for i in F), 'faces; no eyes', [i for i in N if 'eye' not in N[i] and 'eye' in L[i]['look']], 'short', [i for i in N if len(N[i].split()) < 8]); print('left', [i for i in N if re.search(r'\bruffs?\b|cheek|\bbroad\b|jaw', N[i] + F[i] * 0 + ' '.join(A4[i]))], '| face ruffs', sum(bool(re.search(r'\bruffs?\b', f)) for f in F.values()))
+    if sys.argv[2:] == ['save']: swap(ROWS, {i: dict(face=F[i]) for i in F}); swap(BAT, {i: dict(look=N[i], faces=A4[i]) for i in N}); print('saved')
+if __name__ == '__main__': {'shapes': shapes, 'count': count, 'write': write, 'check': check, 'save': save}[sys.argv[1]]()

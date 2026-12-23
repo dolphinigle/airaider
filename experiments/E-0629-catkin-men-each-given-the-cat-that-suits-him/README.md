@@ -23,7 +23,9 @@ The catkin men's mix is approved (D-1103 point 2092). The designer on how to get
 
 ## Result
 
-- **Cast (168 of 304 men change, 136 stay):** orange tiger 58, lion 58, white tiger 43, black panther 34, other tigers 32, snow leopard 31, house cat 24, leopard or jaguar 15, lynx, puma or cheetah 9. No job has one cat three times. Fighters: two house cats of 114 (a baker with two swords, a juggling clown). *Claude* changed one of the agent's choices: draconic-2, a black panther in a black suit, is a white tiger.
+- **Cast (168 of 304 men change, 136 stay):** orange tiger 58, lion 58, white tiger 43, black panther 34, other tigers 32, snow leopard 31, house cat 24, leopard or jaguar 15, lynx, puma or cheetah 9. No job has one cat three times. Fighters: two house cats of 112 (a baker with two swords, a juggling clown). *Claude* changed one of the agent's choices: draconic-2, a black panther in a black suit, is a white tiger.
 - **Written:** 168 table rows and splash lines; no old cat left in any line (a lynx spirit and a leopard-print pair of trunks are meant), no name twice. The prompt names the cat for every man.
 - **Redraws:** 92 of the 168 had a picture, 59 in E-0626 and 33 large-bulge men in E-0627 (`cast.json` with `drawn.json`). Fit came before saving pictures, so ten more than the 82 first said.
 - Ten samples are drawn first; the men stay in `paused.txt` until the designer has looked.
+- **First nine samples:** cheek fur too long, faces too wide. The words were ours: 47 of 304 splash lines named cheek ruffs or fluffy cheeks and 58 a "broad" muzzle, most of the new ones from *Claude's* brief ("heavy cheek ruffs", "a strong, broad, masculine muzzle"). `recast.py shapes` took nose, cheeks, jaw, brows, ears and every "broad" out of all 304 lines and put nothing in their place (24 words to 20). Seven samples drawn again on the shorter lines.
+- For the wolfkin and dragonkin men: write the splash line this short from the start.

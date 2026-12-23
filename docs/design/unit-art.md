@@ -282,7 +282,8 @@ Everything else on this page holds for the women as for the men. These lines say
 - **The kinds:** a swept or spiked head tuft, a mane, a shaggy mop, a mohawk crest, long hair tied back (a low tail, a topknot), bangs over one eye, braids with beads or rings, slicked back, a short crop; dragonkin an eastern mane from the crown and between the horns, long hair between the horns tied back, or a crest of soft hair along the head spines.
 - **Fit it to the persona and build:** bara elders, leaders and kings a mane or long hair tied back; hot-blooded and sunny a spiked head tuft; rogues and broody types bangs over one eye; shamans and spirit casters braids; delinquents and brawlers a mohawk or slicked back; sergeants and guards a short crop; the laid-back a shaggy mop.
 - **Colour:** a darker or lighter shade of the fur, or one accent from the palette, kept off the outfit's main colour.
-- **A look without hair says so:** "short sleek fur over his crown, no head hair"; "no head hair: smooth scales over his crown between swept-back horns". Tigers, leopards and panthers look strong bare-headed, with cheek ruffs.
+- **A look without hair says so:** "short sleek fur over his crown, no head hair"; "no head hair: smooth scales over his crown between swept-back horns". Tigers, leopards and panthers look strong bare-headed.
+- **The splash line (`look`) of a furry man says only: fur and pattern, muzzle and chest colour, hair or mane, eyes, and one bold mark** (a scar, an earring), about 20 words. Nothing on the shape of the face: no cheek ruffs, no "broad" or "strong" muzzle, no nose, cheeks, jaw or brows. The words alone drew long cheek fur and faces "too wide", "weird and not handsome"; "just odnt mention those?" (the designer, 2026-12-23, E-0629).
 
 ### Bodies (D-1211, D-1212, pts 1342, 1343, 1395)
 
