@@ -33,10 +33,12 @@ The designer: "all good. go ahead and generate them all then" (2026-12-23); no v
 
 **The bulk run.** `lower` for the other 592 (18 Opus low calls, every garment found once), `prompts` for all 602 (603 less the stone-axe warlord, drawn in E-0626), E-0626's prompt checks all pass. `nohup python3 -B bulge.py draw 2 > /mnt/work/airaider-bulge/run.log &`, `python3 -B bulge.py state`; it stops with `touch /mnt/work/airaider-bulge/STOP` and starts again from what is missing. Faces are cut by E-0619 `facekey.py` into `keyed/`, as in E-0626.
 
-**With folder 4's E-0626 run (agreed by message, 2026-12-23).** That run is the designer's main one (6 at once, about 3,200 left): this one runs 2 at once, pauses while E-0626's log shows a usage limit in the last 40 minutes, and waits 40 minutes on its own limit. The pictures stay in `/mnt/work/airaider-bulge`: the folder 4 session declined the bulge line and will not merge them, so the counts and the refused list go to the designer directly. Nothing is written to `/mnt/work/airaider-splash` or E-0626.
+**With folder 4's E-0626 run (agreed by message, 2026-12-23).** That run is the designer's main one (6 at once, about 3,200 left): this one runs 2 at once, pauses while E-0626's log shows a usage limit in the last 40 minutes, and waits 40 minutes on its own limit. The pictures stay in `/mnt/work/airaider-bulge`: the folder 4 session declined the bulge line and will not merge them, so the counts and the refused list go to the designer directly. Nothing is written to `/mnt/work/airaider-splash` or E-0626 while it runs.
+
+**Merge (the designer, 2026-12-23):** "once /4/ is finished, we'll have you merge everything instead": when E-0626 ends, this session merges both sets into one. Folder 4 was told and messages folder 3 when its run is done.
 
 ## Verdict
 
 ## Next
 
-When the run ends: the counts, the refused list and the uncut faces for the designer.
+When both runs end: merge E-0626 and E-0627 into one set, then the counts, the refused list and the uncut faces for the designer.
