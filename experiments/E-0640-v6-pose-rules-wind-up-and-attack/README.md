@@ -98,6 +98,19 @@ Three characters; legs by three Haiku reads (dummies read right every time).
 - The outlines differ more (0.64, 0.67 against 0.78 to 0.89 in side view), and no shade is needed.
 - **To settle:** the turn may be too big. Haiku called two of the three "not one walk" because the body flips from chest to back; on the medic the second picture hides the face, and the belt pouch and arm band change sides.
 
+### Rounds 10 and 11: a small twist, or only the hips
+
+The designer on round 9: "the angle is too extreme though" / "but the idea seems to be ok" / "alternatively just say only the hip got rotated".
+
+| Line | Legs change over (majority of the clear reads) | Reads as one walk (one Haiku read) |
+|---|---|---|
+| Big turn (`twi1`) | 3 of 3 | 1 of 3 |
+| Whole body turned slightly (`twi2`, `walkslight.py`) | none sure of 3, the reads disagree | 2 of 3 |
+| Only the shoulders turn (`twi3`) | 2 of 3 (overseer, medic) | 0 of 3 |
+| **Only the hips, the hip of the forward leg forward (`hip1`, `hip2`, `walkhip.py`)** | 2 of 6 (dragonkin and overseer, first drawing) | **5 of 6** |
+
+The more the body turns, the surer the legs change and the less it looks like one walk.
+
 ## Verdict
 
 The poses: "overall the poses are great" (D-1103 point 2178), the dragonkin halberdier's blow "excellent". The forced shade is refused; the walk is still open. Next: the poses in two phases, concepts in the table first (point 2179).
