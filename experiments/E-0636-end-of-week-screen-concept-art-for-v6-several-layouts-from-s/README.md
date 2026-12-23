@@ -92,6 +92,10 @@ The pictures wait. Level-up cards show the skills that rose (icon and new level)
 
 Then (pt 2157): a skill that rose without a level-up is a smaller card in its own panel; "close to level up" is gone; Prestige, Morale and Terror each have a graph of the last ten weeks, gold has none. Over 100 weeks something is left out for want of room in 1 week (merc) and 3 (thrall) in the middle column. Morale and Terror stand side by side (pt 2159), and every graph then fits in all 100 weeks.
 
+### Round 9: the quest, the side quests, the net per building (pt 2160)
+
+At the top of the right column, only in a week with one: the quest (its picture, Won or Lost, the squad with injuries and weeks, gold and a prize) and the side quests done (goods, a lent merc or a captive, an arrow, the gold); the gold panel's flag row is their sum. Along the bottom, beside Next Week: every production building with its good and the week's net (made less used). Captives and held-back people stop at four, lone skill cards at five, then "…". The mock's squad stays home after an injury, so about 25% of weeks have no quest. All fits in 100 weeks of both companies, except one graph in one thrall week and a few of the last held-back or skill cards in the fullest weeks.
+
 ## Verdict
 
 ## Next
