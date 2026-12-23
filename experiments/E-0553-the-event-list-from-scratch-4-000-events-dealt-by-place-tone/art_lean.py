@@ -9,7 +9,7 @@ AP = T.AP; load = T.load; D = T.T
 TONES = {'slice': 'Everyday people in an everyday moment.', 'middle': 'Attractive people in an ordinary moment, in clothes that flatter them.', 'hot': 'Very attractive people, sexy and showing skin, still safe for work.'}
 PEOPLE = ' Everyone is drawn as appealingly as the heroes of a popular fantasy gacha game, dressed for who they are, the work and the weather, and every face shows what that person feels right now.{others} Draw only adults between twenty and sixty years old, in the background too, with grown-up faces.'
 ANIMAL = {'wolfkin': 'wolf', 'catfolk': 'cat', 'dragonkin': 'dragon'}
-def beast(x, g, kind):  # a man is the whole animal, a woman has its ears and tail, or horns (point 2079)
+def beast(x, g, kind):  # a man is the whole animal, a woman has its ears and tail, or horns (point 2080)
     if g == 'man': return f'a scaled anthro dragonman, {kind}, with a snout, scales all over his face and body' if x == 'dragonkin' else f'a furry anthro {ANIMAL[x]}man, {kind}, with a snout, fur all over his face and body'
     return f'a woman with dragon horns, {kind}' if x == 'dragonkin' else f'a woman with {ANIMAL[x]} ears and a tail, {kind}'
 MANY = {'northerner': 'fair-skinned human', 'westerner': 'olive-skinned human', 'easterner': 'East Asian human', 'southerner': 'dark-skinned human', 'elf': 'elven', 'orc': 'orc'}

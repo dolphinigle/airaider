@@ -2,14 +2,14 @@
  "catkin-man": {
   "looks": 304,
   "drawn": 189,
-  "change": 146,
-  "redraw": 64,
+  "change": 168,
+  "redraw": 82,
   "rows": [
    [
     "Orange tiger",
     18,
     6,
-    20
+    18
    ],
    [
     "White tiger",
@@ -21,48 +21,42 @@
     "Other tigers",
     6,
     2,
-    8
+    10
    ],
    [
     "Lion",
     25,
     8,
-    15
+    26
    ],
    [
     "Black panther",
     19,
     6,
-    12
-   ],
-   [
-    "House cat",
-    135,
-    44,
     10
    ],
    [
     "Snow leopard",
     19,
     6,
-    9
+    8
+   ],
+   [
+    "House cat",
+    135,
+    44,
+    8
    ],
    [
     "Leopard, jaguar",
     19,
     6,
-    7
+    5
    ],
    [
-    "Lynx",
-    26,
-    9,
-    4
-   ],
-   [
-    "Puma, cheetah",
-    36,
-    12,
+    "Lynx, puma, cheetah",
+    62,
+    20,
     3
    ]
   ]
@@ -70,8 +64,8 @@
  "wolfkin-man": {
   "looks": 306,
   "drawn": 112,
-  "change": 98,
-  "redraw": 13,
+  "change": 104,
+  "redraw": 19,
   "rows": [
    [
     "Grey, silver",
@@ -83,37 +77,43 @@
     "Black",
     28,
     9,
-    22
+    20
    ],
    [
     "White",
     18,
     6,
-    15
+    14
    ],
    [
     "Brown",
     70,
     23,
-    12
+    14
    ],
    [
-    "Husky, fox, dog",
+    "Husky, other dogs",
     0,
     0,
     10
    ],
    [
+    "Fox",
+    0,
+    0,
+    5
+   ],
+   [
     "Red",
     34,
     11,
-    8
+    6
    ],
    [
     "Gold, sand",
     45,
     15,
-    5
+    3
    ],
    [
     "Mixed or odd colours",
@@ -123,121 +123,71 @@
    ]
   ]
  },
- "catkin-woman": {
+ "dragonkin-man": {
   "looks": 305,
-  "drawn": 159,
-  "change": 129,
-  "redraw": 39,
+  "drawn": 200,
+  "change": 95,
+  "redraw": 34,
   "rows": [
    [
-    "Tiger stripes",
-    5,
-    2,
-    25
+    "Red",
+    28,
+    9,
+    22
    ],
    [
     "Black",
-    38,
-    12,
-    20
+    17,
+    6,
+    18
    ],
    [
-    "White",
-    24,
-    8,
+    "Blue, teal",
+    45,
+    15,
     15
    ],
    [
-    "Leopard spots",
-    34,
-    11,
+    "White",
+    15,
+    5,
+    10
+   ],
+   [
+    "Gold, bronze",
+    36,
+    12,
+    10
+   ],
+   [
+    "Green",
+    53,
+    17,
     10
    ],
    [
     "Grey, silver",
-    47,
-    15,
-    8
-   ],
-   [
-    "Calico",
-    27,
-    9,
+    29,
+    10,
     6
    ],
    [
-    "Lion gold",
-    7,
-    2,
-    6
-   ],
-   [
-    "Brown, tabby",
-    64,
-    21,
-    6
-   ],
-   [
-    "Ginger",
-    13,
-    4,
+    "Purple, pink",
+    32,
+    10,
     4
    ],
    [
-    "Mixed or odd colours",
-    46,
-    15,
-    0
-   ]
-  ]
- },
- "wolfkin-woman": {
-  "looks": 304,
-  "drawn": 157,
-  "change": 86,
-  "redraw": 11,
-  "rows": [
-   [
-    "Grey, silver",
-    53,
-    17,
-    26
-   ],
-   [
-    "Black",
-    56,
+    "Orange, copper",
     18,
-    24
-   ],
-   [
-    "White",
-    19,
     6,
-    20
+    3
    ],
    [
     "Brown",
-    79,
-    26,
-    12
-   ],
-   [
-    "Red",
-    40,
-    13,
-    10
-   ],
-   [
-    "Gold, sand",
-    43,
-    14,
-    8
-   ],
-   [
-    "Mixed or odd colours",
-    14,
-    5,
-    0
+    32,
+    10,
+    2
    ]
   ]
  }
