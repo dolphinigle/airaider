@@ -2,11 +2,13 @@
 Its own data folder (/mnt/work/airaider-bulge) and its own prompt copies, so it never touches the E-0626 run of another folder.
   python3 -B bulge.py lower TABLE/ID..     one Opus low call a table: the lower garment's words exactly as they stand in the splash line's "out" -> lower.json
   python3 -B bulge.py prompts TABLE/ID..   the prompts, through the same writer as E-0626 (E-0620 write.py, E-0614/E-0619 for the wolfkin men)
-  python3 -B bulge.py draw N TABLE/ID..    on the Codex subscription, N at once (run.py's draw, own folder)
+  python3 -B bulge.py draw N [TABLE/ID..]  on the Codex subscription, N at once (run.py's draw, own folder); no ids: all 602. Stop: touch /mnt/work/airaider-bulge/STOP
+  python3 -B bulge.py state | key TABLE/ID..
   python3 -B bulge.py pilot                 the ten pilot ids"""
 import collections, glob, importlib.util, json, os, re, shutil, subprocess, sys, tempfile, threading, time
 HERE = os.path.dirname(os.path.abspath(__file__)); X = HERE + '/..'; D = '/mnt/work/airaider-bulge'; g = lambda p: glob.glob(f'{X}/{p}')[0]
 HELD = [tuple(h) for h in json.load(open(g('E-0626-*') + '/held.json'))]
+ALL = [f'{t}/{i}' for t, i in HELD if (t, i) != ('dragonkin-man', 'two-handed-heavy-4')]  # the stone-axe warlord was drawn in E-0626 without the line
 PILOT = ['catkin-man/negotiation-1', 'dragonkin-man/mining-2', 'easterner-man/faith-3', 'elf-man/thrall-roguery-5', 'northerner-man/intimidation-2', 'orc-man/two-handed-heavy-2', 'southerner-man/thrall-nature-3', 'westerner-man/thrall-cooking-3', 'wolfkin-man/intimidation-2', 'wolfkin-man/holy-1']
 def load(name, f, argv):
     A = sys.argv; sys.argv = ['x'] + argv; s = importlib.util.spec_from_file_location(name, f); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); sys.argv = A; return m
@@ -52,38 +54,63 @@ def prompts(ids):
             for i in J:
                 p = open(f'{m.O}/prompts/{i}.txt').read(); assert p.count('whose crotch area bulges') == 1, (t, i); os.makedirs(f'{D}/prompts/{t}', exist_ok=True); open(f'{D}/prompts/{t}/{i}.txt', 'w').write(p)
                 print(t, i, '|', re.search(r'He wears (.*?)\.', p).group(1)[:400])
-# drawing: run.py's draw, in this experiment's own folder
-GEN = os.path.expanduser('~/.codex/generated_images'); mu = threading.Lock()
+# drawing: run.py's draw (faces cut by E-0619 facekey.py, usage limits waited out, refusals never tried again, failures three times), in this experiment's own folder
+GEN = os.path.expanduser('~/.codex/generated_images'); mu = threading.Lock(); STOP = D + '/STOP'; K = g('E-0619-*') + '/facekey.py'
 def log(j, what, **k):
     with mu: open(D + '/log.jsonl', 'a').write(json.dumps(dict(id=j, what=what, t=int(time.time()), **k)) + '\n'); print(time.strftime('%H:%M'), '/'.join(j), what, k.get('s', ''), k.get('why', ''), flush=True)
+def logged(): return [json.loads(l) for l in open(D + '/log.jsonl')] if os.path.exists(D + '/log.jsonl') else []
+def key(j):
+    o = f'{D}/pics/{j[0]}/{j[1]}.png'; os.makedirs(f'{D}/keyed/{j[0]}', exist_ok=True)
+    k = subprocess.run(['nice', '-n', '15', 'python3', '-B', K, o, f'{D}/keyed/{j[0]}/{j[1]}.png'], capture_output=True, text=True); m = re.search(r"\{.*\}", k.stdout); return m.group(0)[:160] if k.returncode == 0 and m else ''
 def draw1(j):
     o = f'{D}/pics/{j[0]}/{j[1]}.png'; os.makedirs(os.path.dirname(o), exist_ok=True); os.makedirs(D + '/logs', exist_ok=True); w = tempfile.mkdtemp(prefix='bulge-'); tmp = w + '/out.png'; t = time.time()
     b = f'Use the built-in Codex image tool once on the ChatGPT subscription. Read "{D}/prompts/{j[0]}/{j[1]}.txt" and pass its whole text verbatim as the prompt. Set transparent_background false. Pass no referenced images. Locate the generated PNG from output_hint and copy its unmodified bytes to "{tmp}". Report the saved path or the exact provider error.'
     try: p = subprocess.run(['timeout', '-k', '30', '900', 'codex', 'exec', '--ignore-user-config', '--ignore-rules', '--skip-git-repo-check', '--ephemeral', '--enable', 'code_mode', '--enable', 'image_generation', '-m', 'gpt-6.2-sol', '-c', 'model_reasoning_effort="low"', '-c', 'forced_login_method="chatgpt"', '-c', 'model_provider="openai"', '-s', 'danger-full-access', '--', b], cwd=w, stdin=subprocess.DEVNULL, capture_output=True, text=True, errors='replace'); out, err = p.stdout, p.stderr
     except Exception as e: out, err = '', str(e)
-    s = int(time.time() - t); ok = os.path.exists(tmp) and os.path.getsize(tmp) > 300000 and open(tmp, 'rb').read(8) == b'\x89PNG\r\n\x1a\n'
+    s = int(time.time() - t); ok = os.path.exists(tmp) and os.path.getsize(tmp) > 300000 and open(tmp, 'rb').read(8) == b'\x89PNG\r\n\x1a\n'; r = 'ok'
     if ok:
-        shutil.move(tmp, o + '.part'); os.rename(o + '.part', o); log(j, 'ok', s=s)
+        shutil.move(tmp, o + '.part'); os.rename(o + '.part', o); log(j, 'ok', s=s, key=key(j))
         for d in set(re.findall(re.escape(GEN) + r'/[0-9a-f-]{36}(?=/)', err + out)):
             f = glob.glob(d + '/*')
-            if len(f) == 1 and open(f[0], 'rb').read() == open(o, 'rb').read(): os.remove(f[0]); os.rmdir(d)
+            if len(f) == 1 and os.path.getsize(f[0]) == os.path.getsize(o) and open(f[0], 'rb').read() == open(o, 'rb').read(): os.remove(f[0]); os.rmdir(d)
     else:
         e = out[-1500:] + err[-3000:]; open(f'{D}/logs/{j[0]}-{j[1]}.txt', 'w').write(out[-1500:] + '\n----\n' + err[-6000:])
-        log(j, 'refused' if re.search(r'moderation_blocked|safety system|safety_violations', e) else 'limit' if re.search(r'usage limit|rate.?limit|too many requests|\b429\b|quota', e, re.I) else 'failed', s=s, why=(re.search(r'safety_violations=\[([^\]]*)', e) or [0, out[-160:].replace('\n', ' ')])[1])
-    shutil.rmtree(w, ignore_errors=True)
+        r = 'refused' if re.search(r'moderation_blocked|safety system|safety_violations', e) else 'limit' if re.search(r'usage limit|rate.?limit|too many requests|\b429\b|quota|try again (?:at|in)', e, re.I) else 'failed'
+        log(j, r, s=s, why=(re.search(r'safety_violations=\[([^\]]*)', e) or [0, out[-160:].replace('\n', ' ')])[1] if r != 'limit' else (re.search(r'[^\n]*(?:usage limit|rate.?limit|too many requests|\b429\b|quota|try again)[^\n]*', e, re.I) or [''])[0][:200])
+    shutil.rmtree(w, ignore_errors=True); return r
+def theirs():
+    """E-0626 (folder 4) is the designer's main run: while its log shows a usage limit in the last 40 minutes, this one waits (read only)"""
+    try:
+        with open('/mnt/work/airaider-splash/log.jsonl', 'rb') as f: f.seek(max(0, os.path.getsize(f.name) - 60000)); t = f.read().decode(errors='replace').splitlines()[1:]
+        return any('"limit"' in l and json.loads(l)['t'] > time.time() - 2400 for l in t)
+    except Exception: return False
 def draw(n, ids):
     for p in ('OPENAI_API_KEY', 'CODEX_API_KEY', 'OPENAI_BASE_URL', 'CODEX_THREAD_ID'): os.environ.pop(p, None)   # never the paid API
-    Q = [tuple(s.split('/')) for s in ids if not os.path.exists(f'{D}/pics/{s}.png')]
+    no = {tuple(r['id']) for r in logged() if r['what'] == 'refused'}
+    Q = [tuple(s.split('/')) for s in ids if not os.path.exists(f'{D}/pics/{s}.png') and tuple(s.split('/')) not in no]; tries = collections.Counter(); wait = [0]; print(len(Q), 'to draw,', n, 'at once', flush=True)
     def worker(k):
         time.sleep(k * 4)
-        while True:
+        while not os.path.exists(STOP):
+            if time.time() < wait[0] or theirs(): time.sleep(20); continue
+            if shutil.disk_usage(D).free < 20 << 30: print('disk is low, stopping'); return
             with mu: j = Q.pop(0) if Q else None
             if not j: return
-            draw1(j)
-    W = [threading.Thread(target=worker, args=(k,)) for k in range(n)]; [w.start() for w in W]; [w.join() for w in W]
+            r = draw1(j)
+            with mu:
+                if r == 'limit': wait[0] = max(wait[0], time.time() + 2400); Q.append(j)  # longer than E-0626's 20 minutes, so the main run goes first
+                elif r == 'failed':
+                    tries[j] += 1
+                    if tries[j] < 3: Q.append(j)
+    W = [threading.Thread(target=worker, args=(k,)) for k in range(n)]; [w.start() for w in W]; [w.join() for w in W]; state(ids)
+def state(ids):
+    R = logged(); no = {'/'.join(r['id']) for r in R if r['what'] == 'refused'}; got = [s for s in ids if os.path.exists(f'{D}/pics/{s}.png')]
+    print(f"{len(got)} of {len(ids)} drawn, {len([s for s in no if s in ids and s not in got])} refused, faces not cut: {sum(1 for s in got if not os.path.exists(f'{D}/keyed/{s}.png'))}, {collections.Counter(r['what'] for r in R)}")
 if __name__ == '__main__':
     c, a = sys.argv[1], sys.argv[2:]
     if c == 'pilot': print(' '.join(PILOT))
     elif c == 'lower': lower(a)
     elif c == 'prompts': prompts(a)
-    elif c == 'draw': draw(int(a[0]), a[1:])
+    elif c == 'draw': draw(int(a[0]), a[1:] or ALL)
+    elif c == 'state': state(ALL)
+    elif c == 'key':
+        for s in a: print(s, key(tuple(s.split('/'))))
