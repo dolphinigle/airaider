@@ -19,14 +19,13 @@ def pieces(i, n, haze):
     return [Image.fromarray(p[2]) for p in P]
 def save(im, path):  # full size, and one shrunk well and sharpened for many small beds (the browser shrinks badly)
     im.save(f'{path}.webp', quality=92); s = im.resize((round(im.width * .46), round(im.height * .46)), Image.LANCZOS); r = s.convert('RGB').filter(ImageFilter.UnsharpMask(1.1, 40, 2)); r.putalpha(s.getchannel('A')); r.save(f'{path}-s.webp', quality=92)
-BEDPX, FRONTPX = 620, 420  # a bed is at most 330 px on the 1600 px screen, a front piece 160: near twice that, for big screens
+BEDPX = 620  # a bed is at most 330 px on the 1600 px screen: near twice that, for big screens
 for b in ('farm', 'smithy'):
-    Image.open(f'{R}/kit3-back-{b}.png').convert('RGB').resize((1920, 1080), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6, 45, 2)).save(f'{H}/kit/back-{b}.jpg', quality=93); box, front = [], []
+    Image.open(f'{R}/kit3-back-{b}.png').convert('RGB').resize((1920, 1080), Image.LANCZOS).filter(ImageFilter.UnsharpMask(1.6, 45, 2)).save(f'{H}/kit/back-{b}.jpg', quality=93); box = []
     for k in range(8):
         c = pieces(Image.open(f'{R}/kit3-{b}{k}.png'), 1, b == 'farm')[0]; own = np.asarray(c.getchannel('A')) > 128; h, w = own.shape; side = min(w, h); rows = [np.where(own[y])[0] for y in range(h - int(side * .7), h - int(side * .08))]
         L, Rr = np.median([z[0] for z in rows]), np.median([z[-1] + 1 for z in rows]); f = BEDPX / (Rr - L); c = c.resize((round(w * f), round(h * f)), Image.LANCZOS); save(c, f'{H}/kit/{b}{k}'); box.append({'W': c.width, 'w': BEDPX, 'x': round(L * f), 'b': c.height})
-    for k, c in enumerate(pieces(Image.open(f'{R}/kit3-front-{b}.png'), 8, b == 'farm')): c = c.resize((FRONTPX, round(c.height * FRONTPX / c.width)), Image.LANCZOS); save(c, f'{H}/kit/{b}-front{k}'); front.append({'w': c.width, 'h': c.height})
-    KIT[b] = {'area': AREA[b], 'fill': FILL[b], 'k': .97, 'ph': PH[b], 'man': [.44, .5], 'foot': [.085, .86], 'fx': .075, 'fw': .46, 'fh': .115, 'box': box, 'front': front}; print(b, box, front)
+    KIT[b] = {'area': AREA[b], 'fill': FILL[b], 'k': .97, 'ph': PH[b], 'foot': [.05, .9], 'box': box}; print(b, box)
 SL = {}
 for f in sys.argv[1:]:
     for key, P in json.load(open(f)).items():

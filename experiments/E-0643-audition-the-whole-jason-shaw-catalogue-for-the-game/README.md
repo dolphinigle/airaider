@@ -2,11 +2,11 @@
 id: E-0643
 title: Audition the whole Jason Shaw catalogue for the game
 date: 2026-12-23
-status: running
+status: done
 type: research
 question: Is only Go Not Gently this good, or is more of Jason Shaw's catalogue usable in the game, and where?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: The designer finds his music fits the game throughout; 54 of the 58 proposals went in (17 hold, 17 victory, 20 battle).
+decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -28,8 +28,4 @@ The designer (2026-12-24), verbatim: "jason shaw music is great. especially go n
 
 ## Verdict
 
-Waiting for the designer's ratings.
-
-## Next
-
-Read the ratings, then add the picks by [the music guide](../../v6/tools/music/README.md) and close FT-092.
+The designer: "yup his music definitely fits our game. lets get them all in" (D-1103 point 2191, with the rest of the ruling). `placement.json` holds where each went; `integrate.py` wrote the rows, the masters and the measured entrances; `check_shard.py` is the guide's check split over processes. Quests have no exploration music any more, so the picks first meant for it moved to the hold, victory or battle, and four slow dark ones stay out (*Ocean Floor*, *Before Dawn*, *Edward*, *Winter*). Each new battle track plays at two named sites. Three are short and will loop audibly in a long quest: *The Hunter* (40 s), *Progressive Rock* (58 s), *Line Of Fire* (69 s). The designer tunes them in play.

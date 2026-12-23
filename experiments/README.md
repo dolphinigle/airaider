@@ -521,5 +521,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0640](E-0640-v6-pose-rules-wind-up-and-attack/) | v6 poses from researched pools, all fourteen on one sheet | lab | running |  | 2026-12-23 |
 | [E-0641](E-0641-quest-board-with-side-quests-on-it-several-layouts-as-a-clic/) | Quest board with side quests on it: several layouts as a clickable mock (v6 screens) | lab | done | "As notes stacked above the map in the right column (at most four), each with its requester's name; the squad screen has none, a small window over the board fills them." | 2026-12-23 |
 | [E-0642](E-0642-building-screen-for-v6-several-layouts-as-a-clickable-mock-a/) | Building screen for v6: several layouts as a clickable mock, a production building with its tiles and a general one | lab | running |  | 2026-12-23 |
-| [E-0643](E-0643-audition-the-whole-jason-shaw-catalogue-for-the-game/) | Audition the whole Jason Shaw catalogue for the game | research | running |  | 2026-12-23 |
+| [E-0643](E-0643-audition-the-whole-jason-shaw-catalogue-for-the-game/) | Audition the whole Jason Shaw catalogue for the game | research | done | The designer finds his music fits the game throughout; 54 of the 58 proposals went in (17 hold, 17 victory, 20 battle). | 2026-12-23 |
 <!-- index:end -->
