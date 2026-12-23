@@ -27,9 +27,17 @@ The v6 pose rules start from the concept art, not from v5 (D-1103 point 2118). T
 - Second drawing, two Haiku readers: every job reads (10 of 10), A and B differ clearly and the station keeps its place in all ten, same person and clothes, no extra or missing limbs. Six of ten idles look right; the smith, the cook, the alchemist and the gladiator still look at the viewer. Everything fits its cell.
 - Small faults: the scribe's quill overlaps his beard; the gladiator's idle shows one hatchet clearly, not both.
 
+### Round 2 (point 2129)
+
+- The designer on round 1: guidelines, not force; idle from the person and the splash; weapon absent or put away; silhouettes stay; a fighter's work is a different job; try a backdrop. `rules.md` rewritten; the writer now also gets the splash pose and faces; round 1's rules, lines and prompts are in `round1/`.
+- Twelve units (five combat mercs, one combat thrall, who got the job of laborer from the game's list), each work pair drawn twice from the same words: `sheet-Na` with the station only, `sheet-Nb` with one low piece of the workplace behind. Twelve sheets, 78 to 90 seconds each.
+- Two Haiku readers: with the station only the person and the movement stand out more in all twelve; with the backdrop the job is easier to recognise in most. The trade already reads without it, except the wig seller for one reader. The backdrop keeps its place between A and B in eleven of twelve; the gladiator's woodpile grows.
+- Faults: the archer's kimono opens in work B in both versions; the paladin's silhouettes move between A and B.
+- *Claude's* view: station only. The fort's room pictures already show the workplace behind the worker, and a backdrop would double it.
+
 ## Verdict
 
-Open: the designer has not judged it yet.
+Open: the designer has not judged round 2 yet.
 
 ## Next
 

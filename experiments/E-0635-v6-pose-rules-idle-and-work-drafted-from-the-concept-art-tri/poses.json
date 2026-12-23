@@ -1,82 +1,110 @@
 [
  {
   "id": "catkin-woman/smithing-3",
-  "who": "catkin woman, tall and willowy, light beige skin, steel-blue side braid, swept fringe, pale gold slit-pupilled eyes, charcoal-striped silver cat ears, long silver tail, obsidian-black leather-scale forge suit with one bare arm, ember-orange side lacing, short blue-lined black cape, long black glove, knee boots",
-  "station": "a black iron anvil on an oak stump",
-  "idle": "She stands tall with feet flat, black blue-veined hammer hanging low beside her leg, other hand free, chin proudly lifted, faint smirk, silver tail curling behind.",
-  "workA": "At a black iron anvil on an oak stump, she raises the black hammer above her head, gloved hand holding an ember-orange sword blade flat, eyes on it.",
-  "workB": "At a black iron anvil on an oak stump, she bends low, hammer struck down flat on the ember-orange sword blade, braid swinging forward, eyes on the steel."
+  "who": "catkin woman, tall, willowy, light beige skin, steel-blue side braid, swept fringe, pale gold slit eyes, silver charcoal-striped cat ears, long silver tail, black leather-scale forge suit, one bare arm, ember-orange side lacing, short blue-lined black cape, long black glove, knee boots",
+  "station": "a black iron anvil on a thick wooden block",
+  "backdrop": "a low rack hung with tongs, hammers and unfinished blades",
+  "idle": "Stands tall with one hip out, black blue-veined hammer resting on her shoulder, gloved hand spread on her chest, chin high, smirking grandly, tail curled high",
+  "workA": "Arches back with black hammer flung high behind her head, gloved hand holding a glowing orange blade on a black iron anvil on a thick wooden block, fangs bared",
+  "workB": "Bent low over a black iron anvil on a thick wooden block, hammer struck flat on the glowing orange blade, braid swung forward, burning eyes close, smirking"
  },
  {
   "id": "wolfkin-man/intimidation-1",
-  "who": "wolfkin man, hunky furry build, silvery white fur, paler muzzle and chest, sleek black hair over one narrow rose-pink eye, one showing fang, white tail, sleeveless peacock-teal hide corset-vest with an orchid at the low neckline, elbow-high rose-pink gloves, fitted teal trousers, slim heeled black riding boots",
-  "station": "a waist-high wooden post with a potted orchid on top",
-  "idle": "He stands at ease, coiled leather whip hanging low in one gloved hand, the other hand loose, shoulders relaxed, eyes half-lidded and dreamy, white tail hanging still.",
-  "workA": "Beside a waist-high wooden post with a potted orchid on top, he lifts the coiled whip high, watching a dark grey adult captive silhouette standing stiffly, chin raised.",
-  "workB": "Beside a waist-high wooden post with a potted orchid on top, he points the coiled whip down at the floor, the dark grey captive silhouette now kneeling, head bowed."
+  "who": "wolfkin man, hunky furry build, silvery white fur, paler muzzle and chest, sleek black hair over one eye, narrow rose-pink eyes, one fang, white tail, sleeveless peacock-teal laced hide corset-vest, orchid at neckline, elbow-high rose-pink gloves, teal trousers, heeled black riding boots",
+  "station": "a slim wooden stand with one potted orchid",
+  "backdrop": "a low shelf of potted orchids and coiled ropes",
+  "idle": "Stands elegantly straight, ankles crossed, sniffing a cut orchid held to his muzzle, silver shears dangling from his other hand, coiled whip at hip, eyes half-lidded, dreamy",
+  "workA": "Stands upright behind a slim wooden stand with one potted orchid, silver shears raised open beside his cheek, smiling dreamily; a grey silhouette captive stands defiant, chin up",
+  "workB": "Leans far over a slim wooden stand with one potted orchid, one gloved finger pointing at the floor, shears lowered, smiling cruelly; the grey silhouette captive kneels, head bowed"
  },
  {
   "id": "westerner-woman/negotiation-1",
-  "who": "European woman, hourglass figure, powdered fair skin, honey-blonde hair in two enormous high ringlet tails with lilac bows, narrow blue-violet eyes, rose lips, small upturned nose, lemon brocade bodice with square neckline and lilac piping, bare shoulders, knee-length lilac satin overskirt, frilled grey elbow gloves, pale stockings, heeled lemon shoes",
-  "station": "a trading counter with a tall silver wig on a carved stand",
-  "idle": "She stands with feet slightly apart, a small carved stand with a curled silver wig held low against her hip, other hand free, upturned nose lifted, one eyebrow raised.",
-  "workA": "At a trading counter with a tall silver wig on a carved stand, she leans back, palm thrust out in refusal, while a dark grey buyer silhouette offers one coin.",
-  "workB": "At a trading counter with a tall silver wig on a carved stand, she leans in, pointing at the wig, while the dark grey buyer silhouette slumps, holding out a full purse."
+  "who": "European woman, hourglass figure, full bust, powdered fair skin, honey-blonde hair in two enormous high ringlet tails with lilac bows, narrow blue-violet eyes, rose lips, upturned nose, lemon brocade bodice with lilac piping, bare shoulders, knee-length lilac satin overskirt, frilled grey elbow gloves, pale stockings, heeled lemon shoes",
+  "station": "a small shop counter with a coin dish",
+  "backdrop": "a low shelf of curled wigs on wooden heads",
+  "idle": "Hugs a carved stand with a tall silver wig on her hip, other hand flicking a ringlet, nose up, one eyebrow raised, smug half-smile",
+  "workA": "Turns her face away at a small shop counter with a coin dish, hugging the silver wig back, palm up in refusal; grey silhouette buyer offers one coin",
+  "workB": "Leans over a small shop counter with a coin dish, thrusting the silver wig forward, open hand out, grinning; grey silhouette buyer slumps, holding out a fat purse"
  },
  {
   "id": "elf-man/thrall-lore-3",
-  "who": "elf man, mature and rangy, pale skin, broad spare shoulders, limp long grey-brown hair parted in the middle, pointed ear tips, untrimmed beard, pale-grey eyes, hollow cheeks, ankle-long faded-violet shift with dust-coloured knee patches, dust-grey hooded shawl, cream cloth belt, thick coiled rope cuff round each wrist, bare feet",
-  "station": "a slanted oak desk with an open record book and inkwell",
-  "idle": "He stands quietly on bare feet, a twine-tied stack of old books held low against his hip, other rope-cuffed hand hanging open, shoulders humbly rounded, sorrowful eyes looking right.",
-  "workA": "At a slanted oak desk with an open record book and inkwell, he stands upright, quill lifted high from the ink, other hand holding the blank page flat, eyes on it.",
-  "workB": "At a slanted oak desk with an open record book and inkwell, he bends low over the page, writing arm stretched across it, quill finishing a full line of script."
- },
- {
-  "id": "dragonkin-man/polearm-1",
-  "who": "dragonkin man, broad heavy build, smooth dark blue scales, silver jaw and throat, silver-tipped swept-back horns, no ears, one lower fang, flushed square snout, stormy grey eyes, axe-tipped tail, buckled saffron and black brigandine, puffed slashed sleeves, silver steel gorget, forearm guards and thigh plates, black breeches, tall boots, saffron-plumed flat black cap",
-  "station": "a sturdy wooden sawhorse with a thick oak plank across it",
-  "idle": "He stands squarely, broad-bladed halberd upright in one hand with its black shaft end on the floor, other thumb in his belt, stubborn chin set, heavy tail resting.",
-  "workA": "At a sturdy wooden sawhorse with a thick oak plank across it, he pulls a long handsaw up and back, elbow high behind him, free hand pressing the uncut plank.",
-  "workB": "At a sturdy wooden sawhorse with a thick oak plank across it, he leans far forward, handsaw pushed fully down through the wood, the plank's cut end dropping away."
- },
- {
-  "id": "orc-woman/thrall-cooking-1",
-  "who": "orc woman, hourglass figure, firm forearms, fresh green skin, strawberry-pink curly hair in two high puffs, large warm brown eyes, round cheekbones, two small neat tusks, faded tomato-red and cream checked cloth top knotted at the front, gathered cream mid-thigh wrap skirt, small oil-spotted mustard bib apron, braided cord round left wrist, bare feet",
-  "station": "a wide iron frying pan on a squat brick stove",
-  "idle": "She stands barefoot and relaxed, long-handled iron skimmer hanging low beside her leg, other hand resting on her apron, round cheeks lifted in a small warm smile, looking right.",
-  "workA": "At a wide iron frying pan on a squat brick stove, she bends forward, skimmer dipped deep among the frying fritters, empty plate held back at her hip, eyes down.",
-  "workB": "At a wide iron frying pan on a squat brick stove, she stands straight, skimmer lifted high with golden fritters on it, plate held out beneath, eyes on them."
- },
- {
-  "id": "westerner-woman/alchemy-2",
-  "who": "Roman woman, tall and willowy, long legs, fair skin, high-bridged nose, wide mouth, sparkling green eyes, thick straight brows, short curly honey-brown hair with a silver leaf clip, lime-green leaf-shaped bodice top, bare midriff, short raspberry petal skirt over lime shorts, silver leaf armlets, leaf-silver belt of corked vials, bare juice-stained feet",
-  "station": "a wooden fruit press with a long lever and glass jug",
-  "idle": "She stands lightly on flat bare feet, a corked red vial held low in one hand, other thumb hooked in her vial belt, bright eyes looking right, smiling softly.",
-  "workA": "At a wooden fruit press with a long lever and glass jug, she stretches tall, both hands gripping the raised lever above her head, whole berries heaped in the press.",
-  "workB": "At a wooden fruit press with a long lever and glass jug, she crouches, both arms hauling the lever down to her waist, berries crushed flat, the jug full of red juice."
+  "who": "elf man, mature, rangy, pale skin, broad spare shoulders, limp long grey-brown hair parted in the middle, pointed ear tips, untrimmed beard, pale-grey eyes, hollow cheeks, long faded-violet ankle-length shift with dust-coloured knee patches, dust-grey hooded shawl, cream cloth belt, thick coiled rope cuff on each wrist, bare feet",
+  "station": "a slanted writing desk with an open book and inkpot",
+  "backdrop": "a low bookshelf packed with old plain books",
+  "idle": "Stands stooped, hugging a twine-tied stack of old books to his chest with both rope-cuffed arms, head bowed, lips parted, sorrowful eyes on the floor",
+  "workA": "Stands back from a slanted writing desk with an open book and inkpot, holding a page up to his eyes, quill lifted away, brow creased, checking every word",
+  "workB": "Hunched low over a slanted writing desk with an open book and inkpot, nose near the page, quill writing, other hand flat on the paper, eyes weary"
  },
  {
   "id": "orc-man/doctor-2",
-  "who": "orc man, athletic and muscular, broad shoulders, trim waist, moss-green skin, black close military crop, steady brown eyes, thick level brows, clean-shaven square jaw, medium even tusks, field-white quilted gambeson buckled to its high collar, plain red left armband, brown leather harness and forearm guards, khaki tan trousers, brown marching boots",
-  "station": "a plain wooden treatment table with a copper washbasin",
-  "idle": "He stands steady with feet apart, a rolled canvas stretcher upright in one hand, pole ends on the floor, bandage bag at his hip, other hand loose, gaze reassuring.",
-  "workA": "At a plain wooden treatment table with a copper washbasin, he bends close, pressing a wet cloth to the forearm of a dark grey seated patient silhouette, who flinches back.",
-  "workB": "At a plain wooden treatment table with a copper washbasin, he stands upright, pulling a long white bandage high and taut from the dark grey patient silhouette's wrapped forearm, the patient relaxed."
+  "who": "orc man, athletic, muscular, broad shoulders, moss-green skin, black close military crop, steady brown eyes, thick level brows, clean-shaven square jaw, medium even tusks, field-white quilted gambeson buckled to a high collar, plain red left armband, brown leather harness and forearm guards, khaki tan trousers, brown marching boots",
+  "station": "a low infirmary cot with a water basin",
+  "backdrop": "a low shelf of folded linen, bandage rolls and jars",
+  "idle": "Stands square and solid, rolled canvas stretcher upright beside him like a banner pole, one hand round it, other on his bandage bag, small reassuring smile",
+  "workA": "Bends over a low infirmary cot with a water basin, pressing a wet cloth to the arm of a grey silhouette patient who lies flat, his face gentle",
+  "workB": "Stands upright at a low infirmary cot with a water basin, pulling a long white bandage high from the arm of the grey silhouette patient, now sitting up"
  },
  {
-  "id": "elf-woman/thrall-artistry-2",
-  "who": "elf woman, very tall and willowy, porcelain skin, long neck, pointed ears, glossy black high knot, almond-shaped rose-pink eyes, thin arched brows, sleeveless bone-white linen wrap bodice, dove-grey rib strips, torn calf-length dove-grey gauze skirt over opaque bone-white underskirt, bone-white foot wraps, faded rose wrist ribbon, plain dark iron neck ring",
-  "station": "a waist-high wooden dance barre on two turned posts",
-  "idle": "She stands straight-backed with feet flat, a long dove-grey silk scarf trailing low from one hand, other hand loose, long neck and chin high, eyes half lowered.",
-  "workA": "One hand on a waist-high wooden dance barre on two turned posts, she sinks into a deep knee bend, other arm sweeping the grey scarf low, eyes following it.",
-  "workB": "One hand on a waist-high wooden dance barre on two turned posts, she rises on tiptoe, back arched, other arm flung high with the grey scarf streaming, eyes on it."
+  "id": "orc-woman/thrall-cooking-1",
+  "who": "orc woman, hourglass figure, full bust, fresh green skin, strawberry-pink curly hair in two high puffs, large warm brown eyes, round cheekbones, wide mouth, two small tusks, faded tomato-red and cream checked knotted top, cream mid-thigh wrap skirt with frayed hem, oil-spotted mustard bib apron, braided cord round left wrist, bare feet",
+  "station": "a wide iron frying pan on a brick stove",
+  "backdrop": "a low shelf of flour sacks, bowls and oil jugs",
+  "idle": "Up on her toes, waving hello with one arm high, long iron skimmer tucked under the other, brows lifted, mouth open in a wide chatty grin",
+  "workA": "Leans over a wide iron frying pan on a brick stove, long skimmer dipped deep under the fritters, free hand on her knee, tongue between her tusks",
+  "workB": "Leans back beaming from a wide iron frying pan on a brick stove, skimmer lifted high with a golden fritter on it, other hand holding out a plate"
  },
  {
   "id": "westerner-woman/thrall-melee-2",
-  "who": "European woman, tall, powerful, voluptuous, heavy shoulders, fair skin, long tangled crimson-brown mane, amber-hazel eyes, three healed claw marks across left brow and cheek, ripped boar-brown hide breast wrap, studded rope girdle, jagged hide skirt over dried-red shorts, bone-coloured shin wraps, heavy iron collar, separate wrist irons, chains round both shoulders to a back ring",
-  "station": "a thick wooden training post wrapped in straw rope",
-  "idle": "She stands planted and proud, both short bearded hatchets held low together in one fist beside her thigh, other hand free, heavy chained shoulders squared, burning eyes looking right.",
-  "workA": "Before a thick wooden training post wrapped in straw rope, she rears back, both bearded hatchets raised above her head, teeth bared, eyes fixed on the uncut rope.",
-  "workB": "Before a thick wooden training post wrapped in straw rope, she lunges forward from the waist, both hatchets buried in its side, arms straight, the cut rope hanging loose."
+  "who": "European woman, tall, powerful, voluptuous, very full bust, heavy shoulders, fair skin, long tangled crimson-brown mane, amber-hazel eyes, three claw scars across left brow and cheek, ripped boar-brown hide breast wrap, studded rope girdle, jagged hide skirt over dried-red shorts, bone-coloured shin wraps, heavy iron collar, wrist irons, chains round both shoulders",
+  "station": "a wide chopping stump with an upright log",
+  "backdrop": "a low stack of split firewood",
+  "idle": "Stands wide-legged and hunched forward, both bearded hatchets hanging low, shoulder chains and wrist irons heavy on her, head low, eyes up, grinning with bared teeth",
+  "workA": "Rears back with one bearded hatchet raised high overhead in both ironed hands, mane flying, teeth bared, before a wide chopping stump with an upright log",
+  "workB": "Doubled over a wide chopping stump, hatchet buried in the wood, the log in two halves on either side, mane fallen forward, grinning blissfully"
+ },
+ {
+  "id": "dragonkin-man/polearm-1",
+  "who": "dragonkin man, broad heavy build, smooth dark blue scales, silver-scaled jaw and throat, short swept-back silver-tipped horns, no ears or hair, stormy grey eyes, flushed square snout, one lower fang, axe-tipped tail, saffron and black brigandine, puffed slashed sleeves, silver gorget, forearm guards and thigh plates, black breeches, tall black boots, black cap with saffron plume",
+  "station": "a sturdy workbench with a long oak plank",
+  "backdrop": "a low rack of saws, chisels and leaning oak boards",
+  "idle": "Stands stiffly at attention, halberd planted upright in one fist, other fist on his hip, snout turned up and flushed, scowling, one eye peeking sideways",
+  "workA": "Stands upright with elbows drawn far back, both hands on a wood plane at the near end of the plank on a sturdy workbench with a long oak plank, scowling",
+  "workB": "Stretched far forward over a sturdy workbench with a long oak plank, arms straight, plane pushed to the far end, tail out behind, secretly pleased mouth"
+ },
+ {
+  "id": "catkin-man/two-handed-heavy-3",
+  "who": "catkin man, hulking furry build, big muscles, big round belly, coal-black fur, smoky dark-grey muzzle, nicked round ears, no head hair, yellow slit eyes, long thick black tail, sleeveless iron-grey studded leather armour closed over chest and belly, riveted iron collar, iron wristbands, wildflower-blue sash, meat-red wool trousers, thick grey boots",
+  "station": "a heavy butcher's block with a large meat joint",
+  "backdrop": "a low rail hung with hams and sausages",
+  "idle": "Stands planted like a wall, belly forward, giant rectangular cleaver standing on the floor, both paws stacked on its haft, chin down, glowering, one fang showing",
+  "workA": "Heaves the giant rectangular cleaver high over his head in both paws, belly out, glowering down at a heavy butcher's block with a large meat joint",
+  "workB": "Leans heavily over a heavy butcher's block, giant cleaver sunk into it, the meat joint cut into two thick pieces, tongue tip out, ears perked"
+ },
+ {
+  "id": "northerner-woman/elemental-2",
+  "who": "Slavic woman, tall, willowy, fair skin, strong blush, straight light-brown waist-long hair, fringe braided to one side, downturned green eyes with long lashes, ankle-length raindrop-blue wrap gown tied over the chest, opaque moss-grey underdress, bare shoulders, moss-grey cord belt, rose-pink flowered fringed shawl, soft grey felt ankle boots",
+  "station": "a raised wooden planter box of small green seedlings",
+  "backdrop": "a low wattle fence with clay flowerpots",
+  "idle": "Stands with toes turned in, shawl pulled up to her chin with one hand, a tiny flame hovering over her other palm, eyes lowered, smiling bashfully",
+  "workA": "Stands on tiptoe, one arm raised high with a large floating raindrop above her fingers, over a raised wooden planter box of small green seedlings, smiling shyly",
+  "workB": "Bends close to a raised wooden planter box of small green seedlings, both hands cupped low around a tiny flame, warming the leaves, nose nearly touching, face tender"
+ },
+ {
+  "id": "catkin-man/bow-2",
+  "who": "catkin tiger man, fit, muscular furry build, apricot-orange fur with slender dark stripes, white muzzle, fluffy white chest and belly, no head hair, large gentle green eyes, plump ringed tail, soft white wrap shirt open to the waist, elbow sleeves with pink stitched flowers, wide blossom-pink sash, loose meadow-green trousers, flat green cloth shoes",
+  "station": "a tailor's table with a folded patchwork blanket",
+  "backdrop": "a low shelf of cloth rolls and thread spools",
+  "idle": "Stands with knees together, hugging his yew shortbow to his chest with both arms, white quiver on his back, tail curled round one leg, smiling hopefully, brows worried",
+  "workA": "Hunches over a tailor's table with a folded patchwork blanket, pushing a needle into the cloth with both paws close together, eyes squinting, tongue tip out",
+  "workB": "Leans back from a tailor's table with a folded patchwork blanket, needle arm pulled up high and wide on a long pink thread, cheeks full, beaming with relief"
+ },
+ {
+  "id": "westerner-woman/holy-3",
+  "who": "Roman woman, very full bust, wide hips, strong thighs, golden ivory skin, long thick dark gold curls under a plain gold band, bright hazel eyes, bold arched brows, strong nose, gilded cuirass with raised sun rays, gold shoulder plates, dawn-pink cloak, knee-length blue leather strap skirt over white underskirt, gold greaves, laced sandals",
+  "station": "a camp table with a map and small wooden soldiers",
+  "backdrop": "a low rack of round shields and plain helmets",
+  "idle": "Stands proudly in a wide stance, pink sun-disc standard planted upright at arm's length, other hand resting on her sheathed sword's hilt, chin up, smiling brightly",
+  "workA": "One arm thrown straight up, mouth open calling, other hand on a camp table with a map and small wooden soldiers; two grey silhouette recruits slouch apart",
+  "workB": "Leans over a camp table with a map and small wooden soldiers, arm pointing straight forward, smiling proudly; two grey silhouette recruits stand straight, shoulder to shoulder"
  }
 ]

@@ -344,7 +344,7 @@ The mix "kinda" follows E-0048's ideal (pt 1741), as the original quotas set it;
 
 ### Work: the trade's real job (D-0586, E-0213 `work-redo/brief.md`)
 
-- **Every look has a work trade:** a worker's own skill; a fighter's from its persona, the trade they would plausibly do in camp (D-0586: "should be character sheet duty"); a combat thrall's is a gladiator's, fighting for show in an arena (pt 1518).
+- **Every look has a work trade:** a worker's own skill; a fighter's from its persona, the trade they would plausibly do in camp (D-0586: "should be character sheet duty"); a combat thrall fights for show in the arena (pt 1518), and their `work` is a different job, picked from the game's job list to fit the person or to surprise (pt 2129; E-0564 `fighter_jobs.py`).
 - **The job is the trade's real job in its building**, never exercise, weapon drills, reading for oneself, upkeep of one's own weapon or a hobby (the designer: "atheltcis is related to work yard stuffs. so can just make him chop wood etc"):
   - Alchemy: oils, soap, salves, potions. Animal handling: milking, shearing, feeding, grooming livestock; keeping a strange beast at the zoo. Artistry: performance only (music, song, dance, juggling, tricks). Athletics: Work Yard labour (chopping, sawing, hauling water, stacking logs). Cooking: the kitchen and the mess hall. Crafting: woodenware, rope, planks. Doctor: the infirmary and the bathhouse. Intimidation: the thrall master and the Training Pit's trainer. Leadership: steward, recruiter, drill trainer. Lore: scribe, curator, barkeep. Mining: coal, stone, ore, gems. Nature: farm and garden. Negotiation: trader and broker. Roguery: the Salon's courtier, court charm, never crime. Smithing: the forge and the armoury. Survival: herbs, hunting, hides, fish. Tailoring: loom, needle and laundry.
 
@@ -513,6 +513,8 @@ The four face lines are written with the poses, after the character table, from 
 - **v6 poses, ruled so far (pt 2121):** when and how often each is used: [Sprite poses in use](https://claude.ai/artifact/ST4ZaTs8amMcD5pjJ78Lhz).
   - **Surprised** reads both as being hit and as being startled in an event; torn clothes; the sexier pose on purpose, as most gachas do with the damaged art.
   - **Rest and leisure** carry props. **Talk** shows one person only, no silhouette, so that two mercs can talk to each other. **Work** may show a second person as a silhouette where the job needs one (Intimidation); most jobs do not.
+  - **Idle** (pt 2129: "dont force the writer, guidelines are fine"): pose, face and eyes come from this person and their splash; standing, turned right, with what they carry. The working rules are E-0635 `rules.md`.
+  - **Work** (pt 2129): the row's `work` at one station that says the job at a glance, up to as wide as the person; A and B the two ends of one movement, feet and station in place; the weapon absent or put away, unless it is the tool; a flat dark silhouette wherever the job is done to or with another person ("the silhouettes are great"). **Never the fight:** a fighter's work is a different job entirely. A backdrop behind the worker: being compared (E-0635).
   - **Wind-up and attack** also play in the Watchtower, the Pillory Hall, the Colosseum (Gladiator) and the Training Ground. **Sad** is for events first, and a lost quest. Which pose a curio plays is its writer's choice.
 - **THE TARGET FOR ANIMATIONS, v6 (pt 2123; the designer: "ok pls record this is the target for animations").** The live samples are the target: [Smoother sprite motion](https://claude.ai/artifact/2ymNSqnuLSgExL8jz3QCSd), the version with the orange frame in each row; the maths is E-0634 `page/engine.js` and `page/acts.js`, to be carried to Godot. No extra cells.
   - **Pictures bend, in general** ("picture bends in general are all good"): a drawing bends toward the next one, the pictures swap at the fastest moment, the new one settles; hair, tail and cloth follow late. Things that stand on the ground (pot, anvil, boulder) stay still.
@@ -533,7 +535,7 @@ The four face lines are written with the poses, after the character table, from 
   - the same clothes in every frame, except surprised, which adds damage (pt 2045): men's tops burst open bare-chested, women's rips stay off bust and hips; it is "sexy but SFW" (memory, D-0565);
   - Work and walk pairs differ in silhouette (D-1266; in v5 the rest pair too). In v5, Idle B shows a breath with the head angle and gaze of Idle A (pt 1805); v6 has none (pt 2054).
 - **Walk (v5):** stock step and passing, or a written walk line (pt 1371). v6: two opposite steps, above.
-- **Combat thralls** do gladiator drills in their work cells (pt 1518).
+- **Combat thralls** do gladiator drills in their work cells in v5 (pt 1518); in v6 their work is a different job, like every fighter's (pt 2129).
 
 ## 9. Variety: the core rule
 

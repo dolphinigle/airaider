@@ -5,7 +5,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, glob.glob(HERE + '/../E-0628-*')[0]); import sheet as S
 W = '/mnt/work/airaider-splash/pages/pose1'; P = S.P; Q8 = lambda s: s.replace('/', '--')
-UNITS = ['catkin-woman/smithing-3', 'wolfkin-man/intimidation-1', 'westerner-woman/negotiation-1', 'elf-man/thrall-lore-3', 'dragonkin-man/polearm-1', 'orc-woman/thrall-cooking-1', 'westerner-woman/alchemy-2', 'orc-man/doctor-2', 'elf-woman/thrall-artistry-2', 'westerner-woman/thrall-melee-2']
+UNITS = ['catkin-woman/smithing-3', 'wolfkin-man/intimidation-1', 'westerner-woman/negotiation-1', 'elf-man/thrall-lore-3', 'orc-man/doctor-2', 'orc-woman/thrall-cooking-1', 'westerner-woman/thrall-melee-2', 'dragonkin-man/polearm-1', 'catkin-man/two-handed-heavy-3', 'northerner-woman/elemental-2', 'catkin-man/bow-2', 'westerner-woman/holy-3']
 RULES = open(HERE + '/rules.md').read()
 SYSTEM = '''You pose finished characters of airaider, a turn-based medieval-fantasy mercenary-company management game (a medieval-to-musket world; nothing modern). Each character is fixed: the table row says who they are, the splash lines how they look and what they wear and carry. Their sprite is a small super-deformed anime figure, 2.5 heads tall, facing right, standing on one floor line. You write three pictures of each: the idle, and the two ends of their work.
 
@@ -14,19 +14,20 @@ SYSTEM = '''You pose finished characters of airaider, a turn-based medieval-fant
 Write each picture as one line of 15 to 30 words, what the eye sees, in plain words. Also:
 - "who": the figure's identity for the painter, 30 to 50 words, read after "Adult": the race and people, build, skin or fur, hair, face marks, then the outfit with its colours as the splash line has it. Never crotch or bulge words. No weapon and no tool here.
 - "station": the work station, 3 to 12 words, the same words as in workA and workB.
+- "backdrop": for a second version of the two work pictures: one low piece of the workplace that would stand right behind them, no taller than they are, 5 to 14 words, plain things (a rack hung with tongs and hammers, a shelf of jars). Do not name it in workA or workB.
 Attractive, confident adults, safe for work.'''
-F = ['who', 'station', 'idle', 'workA', 'workB']
+F = ['who', 'station', 'backdrop', 'idle', 'workA', 'workB']
 def write():
     rows = []
     for s in UNITS:
-        r, l = S.unit(s); rows.append(json.dumps({'id': s, 'kind': r['kind'], 'name': r['name'], 'twist': r['twist'], 'personality': r['personality'], 'expression': r['expression'], 'body': r.get('bodyText') or r['body'], 'job': r['job'], 'work': r['work'], 'splash': {'look': l['look'], 'out': S.BULGE.sub('', l['out']), 'restraints': l.get('res', ''), 'kit': l['kit'], 'ears': l.get('ears', '')}}, ensure_ascii=False))
+        r, l = S.unit(s); rows.append(json.dumps({'id': s, 'kind': r['kind'], 'name': r['name'], 'twist': r['twist'], 'personality': r['personality'], 'expression': r['expression'], 'body': r.get('bodyText') or r['body'], 'job': r['job'], 'work': r['work'], 'splash': {'pose': l['pose'], 'faces': l['faces'], 'look': l['look'], 'out': S.BULGE.sub('', l['out']), 'restraints': l.get('res', ''), 'kit': l['kit'], 'ears': l.get('ears', '')}}, ensure_ascii=False))
     msg = '\n'.join(rows) + '\n\nReply with one JSON object per character, in this order, each on ONE line: {"id", ' + ', '.join(f'"{f}"' for f in F) + '}.'
     def go():
         r = P.lastjson(P.ask(SYSTEM, msg, effort='low', writes=False)[0], len(UNITS)); assert [x['id'] for x in r] == UNITS
         for x in r: assert all(x.get(f) for f in F) and not re.search(r'crotch|bulge|genital', json.dumps(x), re.I), x['id']
         return r
     r = P.tries(go, 'poses'); json.dump(r, open(HERE + '/poses.json', 'w'), indent=1, ensure_ascii=False)
-    for x in r: print(x['id'], '| ST', x['station'], '\n  I:', x['idle'], '\n  A:', x['workA'], '\n  B:', x['workB'], '\n  who:', x['who'])
+    for x in r: print(x['id'], '| ST', x['station'], '| BD', x['backdrop'], '\n  I:', x['idle'], '\n  A:', x['workA'], '\n  B:', x['workB'], '\n  who:', x['who'])
 def dot(s): s = s.strip().rstrip('.'); return s[0].upper() + s[1:] + '.'
 CELLS = [(0, 336), (342, 808), (814, 1280)]
 def template():
@@ -41,16 +42,18 @@ def template():
 def prompts():
     template(); os.makedirs(HERE + '/prompts', exist_ok=True); L = json.load(open(HERE + '/poses.json')); S.HERE = W; J = {}
     for i in range(0, len(L), 2):
-        U = L[i:i + 2]; n = f'sheet-{i // 2 + 1}'; [S.cut(x['id']) for x in U]; J[n] = [W + '/in/template.png'] + [f"{W}/raw/inputs/{Q8(x['id'])}.png" for x in U]
-        row = lambda k, x: f'''{('Top', 'Bottom')[k]} row, the character of input {k + 2}: adult {x['who'].strip().rstrip('.')}.
-Left cell, idle, turned to the right, looking right. {dot(x['idle'])}
+        U = L[i:i + 2]; [S.cut(x['id']) for x in U]
+        for V in 'ab':
+         n = f'sheet-{i // 2 + 1}{V}'; J[n] = [W + '/in/template.png'] + [f"{W}/raw/inputs/{Q8(x['id'])}.png" for x in U]
+         row = lambda k, x: f'''{('Top', 'Bottom')[k]} row, the character of input {k + 2}: adult {x['who'].strip().rstrip('.')}.
+Left cell, idle, turned to the right. {dot(x['idle'])}
 Middle cell, work A. {dot(x['workA'])}
-Right cell, work B. {dot(x['workB'])}'''
-        open(f'{HERE}/prompts/{n}.txt', 'w').write(f'''Draw a production 2D RPG sprite sheet, 1280 × 1008 pixels (80:63): two adults, one a row, three full-body animation frames each. Input 1 is only a positioning template: copy its thin cyan separators exactly, 2 rows of equal height, a narrow left cell and two wide cells; replace every placeholder, the grey boxes show where a work station stands. Input 2 is the splash of the character in the top row, input 3 of the one in the bottom row. Match each one's face, species, hair, build, palette and clothing, leave out the setting.
+Right cell, work B. {dot(x['workB'])}''' + (f"\nIn the middle and right cells only, right behind {'the worker'}, no taller than them, the same in both cells and drawn in quieter, darker colours so the worker stands out: {dot(x['backdrop'])}" if V == 'b' else '')
+         open(f'{HERE}/prompts/{n}.txt', 'w').write(f'''Draw a production 2D RPG sprite sheet, 1280 × 1008 pixels (80:63): two adults, one a row, three full-body animation frames each. Input 1 is only a positioning template: copy its thin cyan separators exactly, 2 rows of equal height, a narrow left cell and two wide cells; replace every placeholder, the grey boxes show where a work station stands. Input 2 is the splash of the character in the top row, input 3 of the one in the bottom row. Match each one's face, species, hair, build, palette and clothing, leave out the setting.
 {S.STYLE['proportions']} {S.STYLE['rendering']}
 {row(0, U[0])}
 {row(1, U[1])}
-In each row keep face, outfit and size the same in all three cells. In all three cells, the idle too, everyone is turned to screen right: chest, feet and nose point right in three-quarter view and the eyes look off to the right, past the picture's edge, never at us; the splashes look at the viewer, the sprites do not. Feet on the template baseline. In work A and work B the feet and the work station stay in the same place at the same size, and the body and the tool change clearly. A silhouette is one flat dark grey shape with no face and no detail. No lettering, numbers or ground shadows.
+In each row keep face, outfit and size the same in all three cells. In all three cells, the idle too, everyone is turned to screen right: chest, feet and nose point right in three-quarter view. Feet on the template baseline. In work A and work B the feet and any work station stay in the same place at the same size, and the body and the tool change clearly. A silhouette is one flat dark grey shape with no face and no detail. No lettering, numbers or ground shadows.
 Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes. Fit whole bodies, ears, tails, hems, tools and stations inside their own cells with clear margins all around. Sharp clean edges at full resolution.
 No painted effects, light, motion lines, sparks, steam or smoke. Leave the cyan dividers intact.
 Background: solid uniform vivid magenta #FF00FF edge to edge behind every sprite, no magenta on any character.

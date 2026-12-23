@@ -201,3 +201,5 @@ Elf women: `armour.py` with a women's line (shaped to bust and waist, bare shoul
 5. **Never:** code choosing a character's fields; anything from `v5/src/unitart/` (pts 1749 to 1753).
 
 **Pictures of the large-bulge men** (79 of the wolfkin): the session does not draw with the shared prompt line that describes genitals (`P.BULGE`); those looks can be drawn in plain fitted clothes. All samples so far have bulge none.
+
+**2026-12-23, the combat thralls' jobs (pt 2129).** `fighter_jobs.py`: Opus low gave each of the 360 combat thralls a job from the game's list of 28 (no fighting jobs, none of the merc-only ones), in `work`; spread 11 to 15 a job. Their `job` line no longer says gladiator drills. The table artifact still shows the old lines until it is built again.
