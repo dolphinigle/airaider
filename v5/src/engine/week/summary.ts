@@ -9,6 +9,7 @@ import { ticketShown } from '../roster/tickets';
 import { downCostText } from '../roster/injury';
 import { previewWeek, stockView, type GoodLine } from './index';
 import { weekPlan, type PlanKind, type PlanRow, type PlanWarning } from './plan';
+import { squadLack } from '../util';
 import { comingNextWeek, type PaperComing } from '../events/paper';
 
 /** The Week plan's lanes in its order: the activity, its icon and its one word. */
@@ -34,9 +35,9 @@ export interface EndWeekSummary {
    *  D-0662: `treatment` the fees the week's heals pay, `treatShort` the heals left unpaid (their lines) */
   gold: { before: number; after: number; change: number; wages: number; income: number; treatment: number; treatShort: string[] };
   /** The designer, 2026-11-15 ("quest should get its own thing too eg what the rewards are"): this week's quest, or null when none is
-   *  planned: its pay, the finds on its path (as data and in words), the squad's estimated odds and risks. `full`: the squad is filled
-   *  (an unfilled squad means no quest runs). */
-  quest: { title: string; difficulty: string; level: number; size: number; squad: string[]; full: boolean; gold: number; fights: number; checks: number;
+   *  planned: its pay, the finds on its path (as data and in words), the squad's estimated odds and risks. `full`: the squad can go (full, a merc in it);
+   *  `lack`: why not, in words (then no quest runs). */
+  quest: { title: string; difficulty: string; level: number; size: number; squad: string[]; full: boolean; lack: string | null; gold: number; fights: number; checks: number;
     win: number; gate: number; hurt: number; down: string; drops: Drop[]; dropWords: string[] } | null;
   /** D-0637: Prestige held before and after this week's work (previewWeek's), with the sources that dim */
   prestige: { before: number; after: number; change: number; dims: { label: string; eff: number }[] };
@@ -66,7 +67,7 @@ export function endWeekSummary(s: GameState): EndWeekSummary {
   const q = s.quest.board.find(x => x.id === s.quest.plan.quest), sq = s.quest.plan.squad;
   const est = q ? estimateQuest(s, q, sq) : null, drops = q ? questDrops(q) : [];
   const quest = q && est ? {
-    title: q.title, difficulty: q.difficulty, level: q.level, size: q.size, squad: [...sq], full: sq.length === q.size, gold: questGold(q),
+    title: q.title, difficulty: q.difficulty, level: q.level, size: q.size, squad: [...sq], full: !squadLack(s, q.size), lack: squadLack(s, q.size), gold: questGold(q),
     fights: q.nodes.filter(n => n.kind === 'fight').length, checks: q.nodes.filter(n => n.kind === 'check').length,
     win: est.win, gate: gateChance(s, q, sq), hurt: est.hurt, down: downCostText(q), drops,
     dropWords: drops.map(dropWords),

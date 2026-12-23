@@ -34,7 +34,7 @@ import type { BaseCommand, Choice, Convert, GameEvent, GameState, Lesson, Merc, 
 import { CONVERT_ING, OBEDIENCE, baseLevel, laidUp, convertForecast, convertProgress, convertShort, convertText, convertTrainer, convertTrainers, lessonWeeks, skillCap, skillCapWhy, skillStateOf, teacherSkill } from '../roster';
 import { manpowerWarn } from './manpower';
 import { thrallRequest } from '../text';
-import { allUnits, err, findUnit, idNum, info, round1 } from '../util';
+import { allUnits, err, findUnit, idNum, info, round1, squadLack } from '../util';
 import { loanedOut } from '../contracts/read';
 import { activeNodes, activeSlots, canWork, jobsOf } from './rules';
 import { workerWp } from './wp';
@@ -120,7 +120,7 @@ export function studentsOf(s: GameState, building: string = TRAINING): Merc[] {
 /** Who is away this week: a full squad on the quest (End week sends only a full one) and the mercs on a Merc loan (D-0405). */
 export function awayNow(s: GameState): string[] {
   const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest);
-  const squad = s.phase === 'plan' && q && plan.squad.length === q.size ? plan.squad : [];
+  const squad = s.phase === 'plan' && q && !squadLack(s, q.size) ? plan.squad : [];
   return [...squad, ...loanedOut(s).filter(u => !squad.includes(u))];
 }
 

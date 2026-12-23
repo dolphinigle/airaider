@@ -8,8 +8,8 @@
 //   run.ts    the run node by node, checks, injuries, banking
 
 import { P } from '../params';
-import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
-import { allUnits, err, findUnit, idNum, tally } from '../util';
+import type { Choice, GameEvent, GameState, Merc, QuestCommand, QuestState } from '../types';
+import { allUnits, err, findUnit, idNum, squadLack, tally } from '../util';
 import { power, restOfRun } from '../fight';
 import { dealtStar, downText, laidUp, captiveMarketTickets, lookFor, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, sellables, sellThing } from '../roster';
 import { CAPTIVE_MARKET, awayCost, buildingOutput, buyGoods, buyWhy, resting, stallCost, stallGoods, stallUnit, workBlock, workFits } from '../base';
@@ -51,7 +51,7 @@ export function packOf(s: GameState, quest: Quest): Record<string, string> | und
 export function shownSquad(s: GameState, quest: Quest): string[] {
   const plan = s.quest.plan;
   if (plan.quest === quest.id && plan.squad.length) return plan.squad;
-  return autoOrder(s, goers(s)).slice(0, quest.size).map(m => m.id);
+  return autoSquad(s, [], quest.size);
 }
 
 /** Read helper (board odds): the chance the squad passes every check whose failure ends the quest. The fight odds
@@ -88,6 +88,17 @@ const autoOrder = (s: GameState, ms: GameState['roster']['mercs']) => {
   const rest = (id: string): number => (resting(s, id) ? 1 : 0);
   return [...ms].sort((a, b) => rest(a.id) - rest(b.id) || power(s, b) - power(s, a) || a.injuries.length - b.injuries.length);
 };
+/** Auto-pick: fills `squad` in place to `size` in autoOrder; the last place waits for a merc while none is in (point 2200). `fits`: who may join now. */
+function autoSquad(s: GameState, squad: string[], size: number, fits: (m: Merc) => boolean = () => true): string[] {
+  const free = autoOrder(s, goers(s).filter(m => !squad.includes(m.id)));
+  while (squad.length < size && free.length) {
+    const needMerc = squad.length === size - 1 && squad.every(id => findUnit(s, id)?.thrall), i = needMerc ? free.findIndex(m => !m.thrall) : 0;
+    if (i < 0) break;
+    const m = free.splice(i, 1)[0]!;
+    if (fits(m)) squad.push(m.id);
+  }
+  return squad;
+}
 const KIND_LABEL: Record<string, string> = { gold: 'gold', recruit: 'recruit Strangers', captive: 'captive Strangers', relic: 'relics', goods: 'goods' };
 
 /** Choices on the board (pick, squad, skip), the run (go, go all; D-0730: no Retreat), the Market, Unknowns (sell) and the War Room card (target). */
@@ -95,7 +106,7 @@ export function questChoices(s: GameState): Choice[] {
   const out: Choice[] = [], q = s.quest, sc = s.screen.name;
   if (s.phase === 'plan' && sc === 'board') {
     const plan = q.plan, sel = q.board.find(x => x.id === plan.quest);
-    if (sel && plan.squad.length === sel.size) {
+    if (sel && !squadLack(s, sel.size)) {
       const mult = goldMult(plan.squad.map(id => findUnit(s, id)!).filter(Boolean));
       // E-0043 r8b: and what the squad leaves unserved at home (their slots idle, D-0320), so Morale and Prestige move in steps
       // the player chose (E-0042: fighters holding need Jobs swung Morale 4–9 points a week)
@@ -106,7 +117,7 @@ export function questChoices(s: GameState): Choice[] {
       ];
       out.push({ id: 'ok', label: `Send ${plan.squad.map(id => findUnit(s, id)?.name).join(', ')} on ${sel.title}, then go to the base${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'confirmPlan' }, preview: { goldMult: mult, gold: Math.round(questGold(sel) * mult), away } });
     }
-    if (sel && plan.squad.length < sel.size && goers(s).length >= sel.size) out.push({ id: 'fill', label: 'Fill the squad', group: 'squad', cmd: { t: 'fillSquad' } });
+    if (sel && plan.squad.length < sel.size && goers(s).length >= sel.size && goers(s).some(m => !m.thrall)) out.push({ id: 'fill', label: 'Fill the squad', group: 'squad', cmd: { t: 'fillSquad' } });
     if (sel && plan.squad.length) out.push({ id: 'clear', label: 'Clear the squad', group: 'squad', cmd: { t: 'clearSquad' } }); // D-1103 point 1609
     q.board.forEach((x, i) => {
       if (x.id !== plan.quest && goers(s).length >= x.size) out.push({ id: `q${i + 1}`, label: `Pick ${x.difficulty}: ${x.title} (Lv ${x.level}, squad ${x.size}, reward ${rewardText(x)})`, group: 'quest', cmd: { t: 'selectQuest', quest: x.id }, preview: { budget: x.budget, gold: questGold(x), nodes: x.nodes.length } });
@@ -185,8 +196,7 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
     }
     case 'fillSquad': {
       const size = q.board.find(x => x.id === plan.quest)?.size ?? 0;
-      const free = autoOrder(s, goers(s).filter(m => !plan.squad.includes(m.id))); // as the board's odds pick (shownSquad)
-      while (plan.squad.length < size && free.length) { const m = free.shift()!; if (workFits(s, m)) plan.squad.push(m.id); } // item slots start empty; point 1031: within the manpower limit
+      autoSquad(s, plan.squad, size, m => workFits(s, m)); // as the board's odds pick (shownSquad); item slots start empty; point 1031: within the manpower limit
       return;
     }
     case 'clearSquad': plan.squad = []; trimPack(s); return; // point 1609: their battle items go back, as with Remove

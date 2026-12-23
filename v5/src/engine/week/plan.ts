@@ -15,7 +15,7 @@ import { NEED_BUILDING } from '../data';
 import { P } from '../params';
 import { convertWarning, maxHp } from '../roster';
 import { calendarView } from '../calendar';
-import { allUnits, findUnit } from '../util';
+import { allUnits, findUnit, squadLack } from '../util';
 import { controlRoom, controlView, controlWarning, manpowerLimit, manpowerOver, overWarning } from '../base/manpower';
 
 export type PlanKind = 'quest' | 'loan' | 'teach' | 'study' | 'work' | 'rest' | 'idle';
@@ -42,10 +42,10 @@ export interface WeekPlan { rows: PlanRow[]; warnings: PlanWarning[]; counts: Re
 
 export function weekPlan(s: GameState): WeekPlan {
   const plan = s.quest.plan, quest = s.quest.board.find(q => q.id === plan.quest);
-  const full = !!quest && plan.squad.length === quest.size, loans = loansOf(s), lessons = activeLessons(s);
+  const lack = quest ? squadLack(s, quest.size) : null, full = !!quest && !lack, loans = loansOf(s), lessons = activeLessons(s);
   const rows: PlanRow[] = allUnits(s).map(m => {
     const base = { unit: m.id, name: m.name, thrall: m.thrall };
-    if (plan.squad.includes(m.id)) return { ...base, kind: 'quest' as const, what: full ? `on the quest: ${quest!.title}` : `picked for ${quest?.title ?? 'the quest'} (squad ${plan.squad.length}/${quest?.size ?? '?'}: no quest unless it is filled)`, ...(full ? { note: 'home Job idles' } : {}) };
+    if (plan.squad.includes(m.id)) return { ...base, kind: 'quest' as const, what: full ? `on the quest: ${quest!.title}` : `picked for ${quest?.title ?? 'the quest'} (squad ${plan.squad.length}/${quest?.size ?? '?'}: ${lack ?? 'no quest picked'})`, ...(full ? { note: 'home Job idles' } : {}) };
     const loan = loans.find(o => o.unit === m.id);
     if (loan) return { ...base, kind: 'loan' as const, what: `on loan to ${loan.client}: ${loan.skill}, ${loan.fee} gold + ${loan.xp} XP`, note: 'home Job idles' };
     const teaching = lessons.filter(x => x.lesson.trainer === m.id);
@@ -96,7 +96,7 @@ export function weekPlan(s: GameState): WeekPlan {
     if (!st.teaching && !st.reason.startsWith('target reached')) warnings.push({ text: `${findUnit(s, l.student)?.name ?? s.roster.pens?.find(c => c.id === l.student)?.name ?? '?'}'s ${l.skill} lesson is paused: ${st.reason}`, fix: { screen: lessonScreen(l.building), label: l.building }, kind: 'lesson', units: [l.student, l.trainer] });
   }
   // D-1103 point 1472: a Trainer is always a lesson's (no Trainer seat), so none teaches nobody
-  if (quest && !full) warnings.push({ text: `The squad for ${quest.title} is ${plan.squad.length}/${quest.size}: no quest this week unless it is filled`, fix: { screen: 'board', label: 'Quest board' }, kind: 'squad', units: [...plan.squad], n: plan.squad.length, of: quest.size });
+  if (quest && !full) warnings.push({ text: `The squad for ${quest.title} is ${plan.squad.length}/${quest.size}: no quest this week unless ${plan.squad.length === quest.size ? 'at least one merc goes' : 'it is filled'}`, fix: { screen: 'board', label: 'Quest board' }, kind: 'squad', units: [...plan.squad], n: plan.squad.length, of: quest.size });
   const office = s.base.buildings[OFFICE];
   if (office) {
     const open = (s.contracts?.offers ?? []).filter(o => o.status === 'open').length;
