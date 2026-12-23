@@ -106,6 +106,8 @@ An injured squad member stands out (pt 2162): red frame, broken heart, hourglass
 
 One of the squad comments on the quest, in about three of four quest weeks (`lines.js` SAY_QUEST, SAY_WHERE). Two pictures from the mock: RAM (merc, seed 42, week 25) and RAT (thrall, seed 15, week 57), the level-up cards the bright heart as in R7M2; every number and sentence of the prompts was compared with the mock's page text by code.
 
+Shown on the mock page's Pictures tab (`page-r10.py`), waiting for the designer. Haiku: every number and sentence right in both, nine tiles in order, MVP and injury marks there, nobody under 20. Off: RAM: the catfolk man in bed looks like a wolf, Halla has Sigrid's face; RAT: Orsa the orc reads as an elf, Ember has no dragonkin features, the rags tile shows a chest, the captives panel is half empty. In both the building tiles are rooms seen from the front, not from above (as the fort shows them).
+
 ## Verdict
 
 ## Next

@@ -3,7 +3,7 @@
 import glob, os
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 H = os.path.dirname(os.path.abspath(__file__)); SRC = glob.glob(H + '/../E-0624*/raw/pics')[0]
-BOX = {'C1': ('PA1m', (0.0, 0.335, 0.2685, 1.0)), 'C2': ('PA2m', (0.0, 0.335, 0.2475, 1.0)), 'C4': ('PA4m', (0.205, 0.835, 0.795, 1.0))}
+BOX = {'C1': ('PA1m', (0.0, 0.335, 0.2685, 1.0)), 'C2': ('PA2m', (0.0, 0.335, 0.2443, 1.0)), 'C4': ('PA4m', (0.205, 0.835, 0.795, 1.0))}
 for k, (s, b) in BOX.items():
     if not os.path.exists(f'{H}/raw/pics/{k}.png'): print('MISSING', k); continue
     a = Image.open(f'{SRC}/{s}.png').convert('RGB'); e = Image.open(f'{H}/raw/pics/{k}.png').convert('RGB'); W, Hh = a.size; size = e.size; e = e.resize(a.size) if e.size != a.size else e
