@@ -69,3 +69,4 @@ h2{font:600 21px/1.1 "Spectral SC",serif;margin:0 0 12px;color:var(--ink)}
 @media(max-width:760px){.tools{margin-left:0}}
 header [aria-pressed=true]{background:var(--paper);color:var(--dark);font-weight:700}.seg{display:flex;gap:4px}
 .col>*{flex:none}
+.A>.col:first-child{gap:12px}.A>.col:first-child>.panel{padding:14px 18px}

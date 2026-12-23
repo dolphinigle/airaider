@@ -72,6 +72,8 @@ Haiku's look: every comment fits the fact it stands under; uneven news tiles, sm
 
 Then (pt 2150): the average Morale (and Terror for thralls) with its change, under Prestige, as v5's top bar has them. A fuller report (causes, who moved) was built and dropped before it was shown.
 
+Then (pt 2151): each with a bar to its next goal, the level the average will be enough for, on the game's own Morale and Terror tables.
+
 ## Verdict
 
 ## Next

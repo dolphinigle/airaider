@@ -60,6 +60,11 @@ const DEFY = [0, 1, 1.52, 2.05, 2.6, 3.18, 3.85, 4.63, 5.52, 6.54, 7.7, 9, 10.42
 const UPG_T = [['lye', 'The Discipline Yard is scrubbed twice a day now', 1.2], ['wood', 'The bigger kitchen fires burn more', 2], ['iron tools', 'The new irons in the Discipline Yard take more', 0.8], ['beer', 'The Thrall Mess serves beer every night now', 2], ['rags', 'Every cell got new bedding', 0.7]];
 const KIND = { merc: { units: UNITS, later: LATER, upg: UPG, need: NEED, wp: WP }, thrall: { units: THRALLS, later: THRALLS_LATER, upg: UPG_T, need: swk(Object.fromEntries(Object.entries(NEED).map(([k, v]) => [k, v.each ? { ...v, each: v.each * 0.8 } : v]))), wp: WP.map(w => ({ ...w, good: w.good && sw(w.good) })) } };
 
+// The Morale (a thrall's Terror) each level needs, the game's own tables (P.morale.forLevel, terrorForLevel). The mock reckons on a plain
+// scale, 0.46 a level from 3.9, and shows the game's figure for it.
+const MOR = [0, 0, 3, 6, 9, 12, 16, 20, 26, 32, 38, 45, 52, 59, 68, 77, 89, 102, 118, 137, 158, 181], TER = [0, 0, 3, 6, 9, 12, 16, 20, 24, 28, 32, 37, 42, 48, 55, 63, 71, 82, 95, 110, 126, 144];
+const plain = l => 3.9 + 0.46 * l, shown = (m, th) => { const T = th ? TER : MOR, l = Math.max(1, Math.min(21, (m - 3.9) / 0.46)), i = Math.min(20, Math.floor(l)); return r1(T[i] + (T[i + 1] - T[i]) * (l - i)); };
+
 function create(seed, kind = 'merc') {
   const K = KIND[kind], WP = K.wp, NEED = K.need, own = kind === 'thrall', wp = id => WP.find(x => x.id === id);
   let a = seed >>> 0;
@@ -153,19 +158,19 @@ function create(seed, kind = 'merc') {
       control = { now: Math.round(now), defiance: Math.round(d), ratio: Math.min(1, now / d), was: s.last || { now: Math.round(now), defiance: Math.round(d) }, away: away && away.id, weeks: away && away.sick, masters: ms.map(u => u.id) }; s.last = { now: control.now, defiance: control.defiance };
     }
     for (const u of s.units) {
-      const m = Math.min(10, u.base + s.dorm + 0.012 * (wk - 14)), gain = u.job === 'idle' || u.sick ? 0 : 15 * Math.sqrt(5 / u.lvl) * (u.job === 'quest' ? 1.2 : 1); const hold = u.thrall && control ? control.ratio : 1; u.morale = r1((m - pen) * hold); u.need = r1(Math.min(9.6, 3.9 + 0.46 * (u.lvl + 1)));
+      const m = u.base + s.dorm + 0.012 * (wk - 14), gain = u.job === 'idle' || u.sick ? 0 : 15 * Math.sqrt(5 / u.lvl) * (u.job === 'quest' ? 1.2 : 1); const hold = u.thrall && control ? control.ratio : 1; u.morale = (m - pen) * hold; u.need = plain(Math.min(21, u.lvl + 1));
       u.gain = Math.round(gain); u.xp = Math.min(100, u.xp + gain);
       if (u.xp >= 100) {
         if (u.morale >= u.need) { u.lvl++; u.xp = 0; ups.push({ u: u.id, lvl: u.lvl }); if (u.lvl > s.topLvl && u.lvl % 5 === 0) { s.topLvl = u.lvl; moment = { u: u.id, lvl: u.lvl }; } }
-        else stuck.push({ u: u.id, need: u.need, has: u.morale, why: hold < 1 && m - pen >= u.need ? 'control' : outs.length && m >= u.need ? outs.slice().sort((x, y) => NEED[y].morale - NEED[x].morale)[0] : 'beds' });
+        else stuck.push({ u: u.id, need: (u.thrall ? TER : MOR)[Math.min(21, u.lvl + 1)], has: shown(u.morale, u.thrall), why: hold < 1 && m - pen >= u.need ? 'control' : outs.length && m >= u.need ? outs.slice().sort((x, y) => NEED[y].morale - NEED[x].morale)[0] : 'beds' });
       }
     }
 
     const soon = s.units.filter(u => u.xp >= 75 && u.xp < 100).sort((x, y) => y.xp - x.xp).map(u => ({ u: u.id, xp: Math.round(u.xp) }));
 
-    // the company's Morale, and a thrall company's Terror: one number each and its change
-    const mean = us => (us.length ? r1(sum(us.map(u => u.morale)) / us.length) : null), tot = { morale: mean(s.units.filter(u => !u.thrall)), terror: own ? mean(s.units.filter(u => u.thrall)) : null }, wasT = s.tot || tot; s.tot = tot;
-    const mood = { morale: tot.morale, dm: r1(tot.morale - wasT.morale), terror: tot.terror, dt: own ? r1(tot.terror - wasT.terror) : 0 };
+    // the mercs' average Morale and the thralls' average Terror, as on the top bar, each with the next level it will be enough for
+    const wasT = s.tot || {}, tot = (s.tot = {}), mean = (key, us, T) => { if (!us.length) return null; const now = (tot[key] = r1(sum(us.map(u => shown(u.morale, u.thrall))) / us.length)), l = T.findIndex((x, i) => i > 1 && x > now); return { now, d: wasT[key] == null ? 0 : r1(now - wasT[key]), next: l < 0 ? null : T[l], lvl: l }; };
+    const mood = { morale: mean('morale', s.units.filter(u => !u.thrall), MOR), terror: own ? mean('terror', s.units.filter(u => u.thrall), TER) : null };
 
     // trouble, by its root: a good running out, with why, what it does, and a fix
     const trouble = [], low = {};
