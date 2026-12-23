@@ -8,7 +8,7 @@ import { P, choices, newGame, sellables, step } from '../src/engine';
 import type { GameEvent, GameState, Merc, PostedEvent } from '../src/engine/types';
 import { makeBuilding } from '../src/engine/base';
 import { EMBASSY, FACTIONS, favourKey, standingWeek } from '../src/engine/factions';
-import { ESCAPE, EVENT_BY_ID, drawEvents, eventsWeek, fit, paperLines, paperView, raidTake, threatLine, threatStart } from '../src/engine/events';
+import { ESCAPE, EVENT_BY_ID, drawEvents, eventsWeek, fit, paperLines, paperView, raidTake, raidedPoints, threatLine, threatStart } from '../src/engine/events';
 import { makeBoard } from '../src/engine/quest';
 import { worldLevel } from '../src/engine/quest/board';
 import { moodletRows, opinion, postRelationshipNotice } from '../src/engine/relations';
@@ -64,7 +64,7 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     expect(t.quest.board.some(x => x.id === r.id)).toBe(false);
   });
 
-  it('left by its deadline: Raided takes 2x the pay in gold (D-1153, point 638; was 2-3x) (D-1166: never into debt; short, Raided −20) and gives every merc "Raided" (−10, fading over 8 weeks)', () => {
+  it('left by its deadline: Raided takes 1.4x the pay in gold (D-1103 point 2109; was 2x by point 638, before that 2-3x) (D-1166: never into debt; short, Raided harder by the share unpaid, D-1103 point 2108) and gives every merc "Raided" (−10, fading over 8 weeks)', () => {
     const s = raidReady(3, 12); threatStart(s, []);
     const q = s.quest.board.find(x => x.threat)!;
     expect(raidTake(q)).toBe(RAIDED_TAKE);
@@ -82,11 +82,13 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     // fading evenly: none the week it was left, −10 the event's week, −5 four weeks on, gone after eight
     const m = s.roster.mercs[0]!;
     expect([15, 16, 20, 23, 24].map(w => moodletRows(m, w).find(r => r.kind === 'raided')?.points ?? 0)).toEqual([0, -10, -5, -1.25, 0]);
-    // D-1166: a poor company loses what it holds, never below 0 gold, and its event is the bare-chest one, Raided at −20
-    const p = raidReady(3, 12); threatStart(p, []); p.gold = 20; p.week = 15; eventsWeek(p, [], []); p.week = 16; threatStart(p, []); // D-1153: 20 held, under the 2x take (42)
+    // D-1166: a poor company loses what it holds, never below 0 gold, and its event is the bare-chest one; point 2108: Raided from −10 at the
+    // full take to −40 with nothing taken, by the share unpaid (20 of 29 taken: −10 − 30 × 9/29 = −19.3, so −19)
+    const p = raidReady(3, 12); threatStart(p, []); p.gold = 20; p.week = 15; eventsWeek(p, [], []); p.week = 16; threatStart(p, []); // 20 held, under the 1.4x take (29)
     expect(p.gold).toBe(0);
-    expect(posts(p, /^threat\.raided$/).map(e => `${e.title}: ${e.gave}`)[0]).toBe(`The Bandits Found Little: Nobody met them ("Bandits at the gates"). They took all the company held, 20 gold of the ${RAIDED_TAKE} they came for. Everyone is Raided (−20 Morale points, the company was left bare, fading over 8 weeks).`);
-    for (const m of p.roster.mercs) expect(m.moodlets?.find(x => x.kind === 'raided')?.points).toBe(-20);
+    expect(posts(p, /^threat\.raided$/).map(e => `${e.title}: ${e.gave}`)[0]).toBe(`The Bandits Found Little: Nobody met them ("Bandits at the gates"). They took all the company held, 20 gold of the ${RAIDED_TAKE} they came for. Everyone is Raided (−19 Morale points, the company was left bare, fading over 8 weeks).`);
+    for (const m of p.roster.mercs) expect(m.moodlets?.find(x => x.kind === 'raided')?.points).toBe(-19);
+    expect([raidedPoints(0, 42), raidedPoints(21, 42), raidedPoints(42, 42), raidedPoints(0, 0)]).toEqual([-40, -25, -10, -10]); // nothing, half, all; a take of 0 is paid
     const n = raidReady(3, 12); threatStart(n, []); n.gold = -50; n.week = 15; eventsWeek(n, [], []); n.week = 16; threatStart(n, []);
     expect(n.gold).toBe(-50); // a chest already below 0 loses nothing more
   });
@@ -125,7 +127,7 @@ describe('D-1153 (D-1103 point 637): raids only from the Prestige of Lv 6, or in
   });
   it('the threshold is the paper\'s: the Prestige the Core Balancing Table holds at Lv 6 (balance.md R114)', () => {
     expect(P.threats.raidFromHeld).toBe(83); // D-1103 point 1826: the Gate's 10 counted in (was 73)
-    expect(P.threats.raidTake).toBe(2);
+    expect(P.threats.raidTake).toBe(1.4); // D-1103 point 2109: 30% less than point 638's 2
   });
 });
 
@@ -386,10 +388,10 @@ describe('D-1127 text-playable: the threat card on the board and the paper', () 
 
 // ------------------------------------------------------------ the golden values (fixed seeds)
 const RAID_NEXT = 28; // week 12 + int(15, 21) on the threats' stream (D-1103 point 1257; was 23 at point 515's int(10, 14))
-const RAID_LINE = 'THREAT RAID: due in 3 weeks, one try; if left by Y2 Summer 1 (week 15) or lost: the raiders take 42 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that)';
+const RAID_LINE = 'THREAT RAID: due in 3 weeks, one try; if left by Y2 Summer 1 (week 15) or lost: the raiders take 29 gold (1.4x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; up to −40 if the company holds less than that, the less it holds the more)';
 // D-1153 (D-1103 point 638): 2x the card's pay, 17 (its budget 18 x the quest's own roll 0.958, D-1103 point 628); was 40, 17 x 2.33 rolled in 2-3x
-const RAIDED_TAKE = 42; // D-1169: 2x a pay the x1.22 multipliers raised (was 34)
-const RAIDED_LINE = 'The Bandits Came: Bandits came over the wall at night, broke open the strongroom and rode off with a fat share of our gold. Nobody met them ("Bandits at the gates"). They took 42 gold. Everyone is Raided (−10 Morale points, fading over 8 weeks).';
+const RAIDED_TAKE = 29; // D-1103 point 2109: 1.4x the pay of 21 (2x was 42; D-1169's x1.22 multipliers raised it from 34)
+const RAIDED_LINE = 'The Bandits Came: Bandits came over the wall at night, broke open the strongroom and rode off with a fat share of our gold. Nobody met them ("Bandits at the gates"). They took 29 gold. Everyone is Raided (−10 Morale points, fading over 8 weeks).';
 const DEBT_COUNTS = [360, 24, 7]; // D-1103 point 1588: 7 with the weird mod at 30% (was 10 at half). 24 cards in 360 weeks (26 before point 1257's raid clock moved the shared stream's rolls) (1 in 15 of the weeks with none up: D-1129, R113; was 24 at 1 in 18), 10 with the weird mod (11 before D-1103 points 972/977 re-derived the goods' values, which moved the board's rolls; 13 before D-1185's board drew no Resist star)
 const SOLO_N = 37;
 const SOLO_FIRST: [number, string, string][] = [[2, 'solo.comrade', 'm3'], [3, 'solo.comrade', 'm1'], [7, 'solo.comrade', 'm2'], [8, 'solo.comrade', 'm3']];
@@ -399,8 +401,8 @@ const MOOD_COUNTS = [596, 51, 50]; // 101 in the 564 weeks from week 10: 0.18 a 
 const STANDING_LINE = 'Elven Woods favour reached 20: their free lane: a 2–3½★ unit of their people every 12 weeks, or a blueprint.';
 const RAID_PAPER: string[] = [
   // D-1103 point 887: a raid is fought at home, in the hold (was "Raiders' camp at the mill town", a LOCATION on the map); D-1103 point 1594: its headline is one of its raiders' raid events (was "Raiders Sighted: Bandits are coming to raid the fort, to be fought in the hold.")
-  `  [BAD] The Hayloft ★★★: Bandit women set the hayloft at Miller's Rise alight for sport and raced each other out through the flames. The glow could be seen for miles. Their attack is on the board ("Bandits at the gates"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 42 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that).`,
-  `  Y2 Summer 1 (in 3 weeks): Deadline: Bandits at the gates: if left or lost: the raiders take 42 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that)`,
+  `  [BAD] The Hayloft ★★★: Bandit women set the hayloft at Miller's Rise alight for sport and raced each other out through the flames. The glow could be seen for miles. Their attack is on the board ("Bandits at the gates"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 29 gold (1.4x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; up to −40 if the company holds less than that, the less it holds the more).`,
+  `  Y2 Summer 1 (in 3 weeks): Deadline: Bandits at the gates: if left or lost: the raiders take 29 gold (1.4x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; up to −40 if the company holds less than that, the less it holds the more)`,
 ];
 const COMPANY_NOTICES: string[] = [
   "co.skill_star notice 1.5 p2: Garlak Flintshank's Nature reached 1½★.",
