@@ -52,7 +52,7 @@ for kind, D in {'room': R, 'cell': C}.items():
 
 The attached picture shows how a room of this game is drawn: take its finish and its light, not its layout.
 
-Layout: exactly six equal upright panels in a clean grid, three across and two down, with a straight thin flat black gutter between them and around them. Panels 1 to 3 are the top row, panels 4 to 6 the bottom row.
+Layout: the whole picture is square, 1:1. Exactly six equal upright panels, each half again as tall as it is wide, in a clean grid, three across and two down, with a straight thin flat black gutter between them and around them. Panels 1 to 3 are the top row, panels 4 to 6 the bottom row.
 
 {chr(10).join(f'Panel {i + 1}: {t}.' for i, t in enumerate(L))}
 

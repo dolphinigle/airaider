@@ -37,7 +37,7 @@ for g in 'hides furniture cushions velvet luxury-furniture opium bread fish meat
 for r in 'equipment furniture literature drink decor curio'.split(): put(f'r/{r}', f'{P}/relics/{r}.png', (110, 110), 82)
 U = json.load(open(f'{H}/units.json'))
 for k, u in U.items(): put(f'u/{k}', f"{P}/units/{u['pic']}-face.webp", (144, 144), 82)
-for k in 'grisa garrow ilen hesk brannoc ulf corvin kell rurik oda ursa holt dorn torvi sylas rakh jaro imara'.split(): # the Dormitory's residents, standing at leisure
+for k in 'grisa garrow ilen hesk brannoc sefa corvin kell rurik oda livia holt dorn torvi sylas rakh jaro imara'.split(): # the Dormitory's residents, standing at leisure
     im = Image.open(f"{P}/units/{U[k]['pic']}-leisure.webp").convert('RGBA'); im = im.crop(im.getbbox()); im.thumbnail((400, 300), Image.LANCZOS); im.save(f'/tmp/claude-1000/s/625271536857/scratchpad/t.png'); put(f'l/{k}', '/tmp/claude-1000/s/625271536857/scratchpad/t.png', q=88)
 RACES = 'northerner westerner easterner southerner elf orc wolfkin catkin dragonkin'.split() # round 14: each merc's own room and each thrall's cell, by race and gender (point 2204)
 for kind in ('room', 'cell'):
