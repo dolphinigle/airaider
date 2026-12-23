@@ -72,3 +72,7 @@ Yes: the agreed bulge line draws the 602 large-bulge men on the Codex subscripti
 ## Next
 
 When both runs end: merge E-0626 and E-0627 into one set, then the counts, the refused list and the uncut faces for the designer.
+
+## 50 samples of all splashes, and three redraws (2026-12-24)
+
+[A page of 50 random splashes](https://claude.ai/artifact/UMQB4QHtGqHHMidLgFDSeR) (slug `dd7fe67d-5ab7-4b53-bb30-5a040c4daede`), from the 4,715 drawn by 23:58 (both runs; two from each of the 18 tables, then 14 anywhere). The designer passed 47 and flagged three of E-0626's: elf-woman/two-handed-graceful-3 (three legs), wolfkin-woman/doctor-4 (an ear missing; the floppy ear tip in her prompt stays, "the image maker probably forgot") and wolfkin-woman/intimidation-1 (three arms). Each was redrawn once with its prompt unchanged, into `/mnt/work/airaider-bulge/fixes` (`pics/`, `keyed/`, `old/`, `prompts/`; nothing in `/mnt/work/airaider-splash` touched; folder 4 told). The page's Redraws tab shows old beside new. At the merge, a picture in `fixes/` replaces E-0626's.
