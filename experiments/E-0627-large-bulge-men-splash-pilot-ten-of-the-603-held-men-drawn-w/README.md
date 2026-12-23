@@ -29,8 +29,14 @@ All ten drawn on the Codex subscription, none refused (75 to 181 s each). The pa
 - Slight in 2: catkin-man/negotiation-1, wolfkin-man/intimidation-2.
 - None in 4: the trousers drawn loose (easterner-man/faith-3), the breechclout hanging flat (southerner-man/thrall-nature-3), and two where the pose puts something over the groin (a grape bowl, elf-man/thrall-roguery-5; the flour-sack bib drawn as an apron, westerner-man/thrall-cooking-3). The splash lines were written before these men were meant to be drawn, so the poses were never told to keep the front in view (unit-art.md section 6).
 
+The designer: "all good. go ahead and generate them all then" (2026-12-23); no vision checks on the bulk ("no need to vision them"). Drawn as they are: a missing bulge alone never earns a redraw (D-0905).
+
+**The bulk run.** `lower` for the other 592 (18 Opus low calls, every garment found once), `prompts` for all 602 (603 less the stone-axe warlord, drawn in E-0626), E-0626's prompt checks all pass. `nohup python3 -B bulge.py draw 2 > /mnt/work/airaider-bulge/run.log &`, `python3 -B bulge.py state`; it stops with `touch /mnt/work/airaider-bulge/STOP` and starts again from what is missing. Faces are cut by E-0619 `facekey.py` into `keyed/`, as in E-0626.
+
+**With folder 4's E-0626 run (agreed by message, 2026-12-23).** That run is the designer's main one (6 at once, about 3,200 left): this one runs 2 at once, pauses while E-0626's log shows a usage limit in the last 40 minutes, and waits 40 minutes on its own limit. The pictures stay in `/mnt/work/airaider-bulge`: the folder 4 session declined the bulge line and will not merge them, so the counts and the refused list go to the designer directly. Nothing is written to `/mnt/work/airaider-splash` or E-0626.
+
 ## Verdict
 
 ## Next
 
-The designer's look at the ten; then the other 593 in the same way.
+When the run ends: the counts, the refused list and the uncut faces for the designer.
