@@ -20,6 +20,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | A fight at the fort: a raid fought in the Smithy, only the room's own layers shown | `quest/fort/fort-raid-smithy.jpg` | pt 1977 (pts 1963, 1974) | [E-0612](../../experiments/E-0612-fort-raid-concept-art-a-quest-fight-in-a-hold-room-cross-che/README.md) round 2 (G1) | A fight at the fort, round 2, on the same page |
 | Screens: the week's paper (a quiet week, a week about the company, a week with no events, the popup a story opens), quest selection (a full week, the early game, a week of complications) and assignment | `screens/paper-1..4-*.jpg`, `screens/quest-1..4-*.jpg` (8) | final pt 2056 (pts 1978-2053) | [E-0615](../../experiments/E-0615-screen-concept-art-the-newspaper-and-quest-selection-and-ass/README.md) finals | Screens, final, on the Quest concept art page |
 | Screens: the fort (the busy fort, the goods expanded, the starter fort) | `screens/fort-1..3-*.jpg` (3) | final pt 2079 (pts 2063-2077) | [E-0624](../../experiments/E-0624-fort-screen-concept-art-for-v6-the-hold-s-main-screen-with-i/README.md) finals | Fort screen, final, on the Quest concept art page |
+| The rarity look: the unit card with its painted rarity band and wash (six words), and the thirteen tiers with the "+" tiers striped | `rarity/rarity-card-six-words.jpg`, `rarity/rarity-card-thirteen-tiers.jpg` | pts 2094, 2099 | E-0624 (P5, H4) | Unit cards: clean paper, the half stars |
 | A quest from first steps to homecoming: The Sky Isles | `quest/sky-isles-A..G-*.jpg` (7) | pt 1829 | [E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md) | the [Sky Isles page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
@@ -173,6 +174,10 @@ The fort, the company's home screen, for v6 (pts 2063-2079; the designer asked f
 | `screens/fort-1-busy.jpg` | Week 14, autumn, the mixed company at T3: the full top bar, the icon menus, the layer switch, the goods column with two groups open, two rows of 27 cards sorted by Nature. |
 | `screens/fort-2-goods-expanded.jpg` | The same screen with the full goods list open over its right part: a solid panel, seventeen groups in three columns, every good with stock, change and marks. Off: the cards end at a gap right at the list's edge, so none shows cut off under it. |
 | `screens/fort-3-starter.jpg` | Week 2, spring, the T1 timber fort: the Gate and the Work Yard on the ground, the Dormitory and the War Room above, open plots; four mercs, five goods; five menus open, seven locked (Items hovered: "build a Warehouse"); the top bar only the date and next event, gold, prestige, morale, manpower. |
+
+### The rarity look (2)
+
+One look for everything with a rarity: units, items, lootboxes (pt 2099; written out in [ui-language.md](ui-language.md) section 2, "Rarity"). `rarity/rarity-card-six-words.jpg` (P5): six unit cards, Common to Mythic, on clean parchment, each with a painted border band in its rarity colour and a wash of the same colour behind the face, gold leaf from Legendary. `rarity/rarity-card-thirteen-tiers.jpg` (H4): all thirteen tiers, the "+" tiers' bands striped in their own colour and the next one's, Mythic++ black ink and gold. Every picture with unit cards is to be redone with this card (pt 2084), starting with quest squad selection.
 
 ## 6. Not accepted
 

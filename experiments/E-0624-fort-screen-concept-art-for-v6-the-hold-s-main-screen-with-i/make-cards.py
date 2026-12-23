@@ -135,3 +135,14 @@ for k in H: H[k] += "Every card is paper and paint, matte, never glossy, never m
 if __name__ == '__main__':
     for k, s in H.items():
         open(os.path.join(here, 'prompts', k + '.txt'), 'w').write(s); print(k, len(s))
+
+# The designer on H2: "for the half and half, instead of making them in the middle, make it striped". H4: a "+" tier's band striped.
+H['H4'] = H['H2'].replace("its band is split diagonally from the top-left corner to the bottom-right corner, the upper half in its own "
+    "tier's colour and the lower half in the next tier's colour",
+    "its band is painted in even diagonal stripes, all running the same way at forty-five degrees, about as wide as the band is thick, "
+    "alternating its own tier's colour and the next tier's colour all the way round the card, like a heraldic striped border; the "
+    "whole tiers' bands stay one plain colour").replace("and the wash behind its face blends the same two colours",
+    "and the wash behind its face is a soft blend of the same two colours")
+assert H['H4'] != H['H2']
+if __name__ == '__main__':
+    open(os.path.join(here, 'prompts', 'H4.txt'), 'w').write(H['H4']); print('H4', len(H['H4']))
