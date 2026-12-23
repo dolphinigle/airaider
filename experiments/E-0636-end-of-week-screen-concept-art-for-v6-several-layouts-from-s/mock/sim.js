@@ -65,6 +65,11 @@ const KIND = { merc: { units: UNITS, later: LATER, upg: UPG, need: NEED, wp: WP 
 const MOR = [0, 0, 3, 6, 9, 12, 16, 20, 26, 32, 38, 45, 52, 59, 68, 77, 89, 102, 118, 137, 158, 181], TER = [0, 0, 3, 6, 9, 12, 16, 20, 24, 28, 32, 37, 42, 48, 55, 63, 71, 82, 95, 110, 126, 144];
 const plain = l => 3.9 + 0.46 * l, shown = (m, th) => { const T = th ? TER : MOR, l = Math.max(1, Math.min(21, (m - 3.9) / 0.46)), i = Math.min(20, Math.floor(l)); return r1(T[i] + (T[i + 1] - T[i]) * (l - i)); };
 
+// A unit's level is its highest skill (captives.md section 2). Most units have a second, lower skill that rises on its own: no level-up then.
+const SECOND = ['athletics', 'leadership', 'lore', 'doctor', 'roguery', 'negotiation', 'animal-handling', 'spirit', 'cooking', 'survival', 'crafting', 'nature'];
+const hash = k => { let x = 2166136261; for (const c of k) x = Math.imul(x ^ c.charCodeAt(0), 16777619) >>> 0; x ^= x >>> 15; return (Math.imul(x, 2246822519) >>> 0) / 4294967296; };
+const second = u => { const l = SECOND.filter(k => k !== u.skill); return hash('has' + u.id) < 0.7 ? { skill: l[Math.floor(hash('sk' + u.id) * l.length)], lvl: Math.max(1, Math.round(u.lvl * (0.35 + 0.35 * hash('lv' + u.id)))), xp: 90 * hash('xp' + u.id) } : null; };
+
 function create(seed, kind = 'merc') {
   const K = KIND[kind], WP = K.wp, NEED = K.need, own = kind === 'thrall', wp = id => WP.find(x => x.id === id);
   let a = seed >>> 0;
@@ -110,10 +115,10 @@ function create(seed, kind = 'merc') {
     }
     for (const u of s.units) if (u.job === 'idle' && u.next) { u.job = u.next; u.next = null; }
     s.week++;
-    const wk = s.week, news = {}, back = [];
+    const wk = s.week, news = {}, back = [], taught = [];
     for (const u of s.units) {
       if (u.sick) { u.sick--; if (!u.sick) back.push(u.id); }
-      if (u.job === 'lesson') { u.lesson--; if (u.lesson <= 0) { u.job = 'idle'; u.why = 'lesson finished'; u.lvl++; } }
+      if (u.job === 'lesson') { u.lesson--; if (u.lesson <= 0) { u.job = 'idle'; u.why = 'lesson finished'; u.lvl++; taught.push(u); } }
     }
     if (rnd() < 0.36) { const c = s.units.filter(u => (WP.some(w => w.id === u.job) || u.job === 'master') && !u.sick); const u = c[Math.floor(rnd() * c.length)]; if (u) u.sick = 2 + Math.floor(rnd() * 2); }
     if (wk % 6 === 4 && s.later.length) { const [n, race, sk, lvl, star, th] = s.later.shift(); const u = U(n, race, sk, lvl, star, 'idle', th); u.xp = 20; u.base = 7.6; u.sick = 0; u.why = 'just joined'; s.units.push(u); news.grew = u.id; }
@@ -152,7 +157,7 @@ function create(seed, kind = 'merc') {
 
     // people: a good that is out takes Morale from everybody
     const outs = Object.keys(NEED).filter(g => NEED[g].morale && s.stock[g] <= 0), pen = sum(outs.map(g => NEED[g].morale));
-    const ups = [], stuck = []; let moment = null, control = null;
+    const ups = taught.map(u => ({ u: u.id, lvl: u.lvl, skills: [{ s: u.skill, lvl: u.lvl }] })), stuck = [], skillUps = []; let moment = null, control = null;
     if (own) {
       const ms = s.units.filter(u => u.job === 'master'), now = 4 * s.ctl * sum(ms.filter(u => !u.sick).map(u => defy(u.lvl))), d = sum(s.units.filter(u => u.thrall).map(u => defy(u.lvl))), away = ms.find(u => u.sick);
       control = { now: Math.round(now), defiance: Math.round(d), ratio: Math.min(1, now / d), was: s.last || { now: Math.round(now), defiance: Math.round(d) }, away: away && away.id, weeks: away && away.sick, masters: ms.map(u => u.id) }; s.last = { now: control.now, defiance: control.defiance };
@@ -161,9 +166,15 @@ function create(seed, kind = 'merc') {
       const m = u.base + s.dorm + 0.012 * (wk - 14), gain = u.job === 'idle' || u.sick ? 0 : 15 * Math.sqrt(5 / u.lvl) * (u.job === 'quest' ? 1.2 : 1); const hold = u.thrall && control ? control.ratio : 1; u.morale = (m - pen) * hold; u.need = plain(Math.min(21, u.lvl + 1));
       u.gain = Math.round(gain); u.xp = Math.min(100, u.xp + gain);
       if (u.xp >= 100) {
-        if (u.morale >= u.need) { u.lvl++; u.xp = 0; ups.push({ u: u.id, lvl: u.lvl }); if (u.lvl > s.topLvl && u.lvl % 5 === 0) { s.topLvl = u.lvl; moment = { u: u.id, lvl: u.lvl }; } }
+        if (u.morale >= u.need) { u.lvl++; u.xp = 0; ups.push({ u: u.id, lvl: u.lvl, skills: [{ s: u.skill, lvl: u.lvl }] }); if (u.lvl > s.topLvl && u.lvl % 5 === 0) { s.topLvl = u.lvl; moment = { u: u.id, lvl: u.lvl }; } }
         else stuck.push({ u: u.id, need: (u.thrall ? TER : MOR)[Math.min(21, u.lvl + 1)], has: shown(u.morale, u.thrall), why: hold < 1 && m - pen >= u.need ? 'control' : outs.length && m >= u.need ? outs.slice().sort((x, y) => NEED[y].morale - NEED[x].morale)[0] : 'beds' });
       }
+    }
+
+    for (const u of s.units) { // the second skill: shown on the level-up card when both rose, else on its own
+      if (u.two === undefined) u.two = second(u); const t = u.two; if (!t || u.sick || u.job === 'idle' || t.lvl >= u.lvl - 1) continue;
+      t.xp += 22 * Math.sqrt(5 / (t.lvl + 1)) * hash(`${seed}:${wk}:${u.id}`); if (t.xp < 100) continue;
+      t.xp = 0; t.lvl++; const up = ups.find(x => x.u === u.id), k = { s: t.skill, lvl: t.lvl }; if (up) up.skills.push(k); else skillUps.push({ u: u.id, skills: [k] });
     }
 
     const soon = s.units.filter(u => u.xp >= 75 && u.xp < 100).sort((x, y) => y.xp - x.xp).map(u => ({ u: u.id, xp: Math.round(u.xp) }));
@@ -171,6 +182,11 @@ function create(seed, kind = 'merc') {
     // the mercs' average Morale and the thralls' average Terror, as on the top bar, each with the next level it will be enough for
     const wasT = s.tot || {}, tot = (s.tot = {}), mean = (key, us, T) => { if (!us.length) return null; const now = (tot[key] = r1(sum(us.map(u => shown(u.morale, u.thrall))) / us.length)), l = T.findIndex((x, i) => i > 1 && x > now); return { now, d: wasT[key] == null ? 0 : r1(now - wasT[key]), next: l < 0 ? null : T[l], lvl: l }; };
     const mood = { morale: mean('morale', s.units.filter(u => !u.thrall), MOR), terror: own ? mean('terror', s.units.filter(u => u.thrall), TER) : null };
+
+    // the last ten weeks of each, for its graph; the company's weeks before the mock starts are filled in
+    const past = (s.past ??= {}), keep = (k, v) => { const a = (past[k] ??= Array.from({ length: 6 }, (_, i) => r1(v * (0.72 + 0.045 * i + 0.03 * hash(k + i))))); a.push(v); if (a.length > 10) a.shift(); return a.slice(); };
+    for (const k of ['morale', 'terror']) if (mood[k]) mood[k].hist = keep(k, mood[k].now);
+    const preHist = keep('pre', r1(s.prestige));
 
     // trouble, by its root: a good running out, with why, what it does, and a fix
     const trouble = [], low = {};
@@ -209,8 +225,8 @@ function create(seed, kind = 'merc') {
     trouble.sort((x, y) => y.rank - x.rank);
 
     const record = wk > 20 && net > s.best; if (net > s.best) s.best = net;
-    s.report = { week: wk, season: season(wk), gold: { net, now: s.gold, quest, won, trade, caps, wages, heal, spent, hist: s.hist.gold.slice(), record }, prestige: { now: Math.floor(s.prestige), gain: r1(pGain), next: s.prize, prizeIn, prize },
-      ups, soon, stuck, mood, trouble, control, captives: own ? { work: r1(hallWork), handler: s.units.find(u => u.job === 'hall').id, list: s.pens.map(c => ({ ...c })), sold } : null, low, made: Object.fromEntries(WP.map(w => [w.id, r1(made[w.id])])), last: Object.fromEntries(WP.map(w => [w.id, r1(before.made[w.id] || made[w.id])])), can: Object.fromEntries(WP.map(w => [w.id, r1(can[w.id])])), lack, moment };
+    s.report = { week: wk, season: season(wk), gold: { net, now: s.gold, quest, won, trade, caps, wages, heal, spent, hist: s.hist.gold.slice(), record }, prestige: { hist: preHist, now: Math.floor(s.prestige), gain: r1(pGain), next: s.prize, prizeIn, prize },
+      ups, skillUps, soon, stuck, mood, trouble, control, captives: own ? { work: r1(hallWork), handler: s.units.find(u => u.job === 'hall').id, list: s.pens.map(c => ({ ...c })), sold } : null, low, made: Object.fromEntries(WP.map(w => [w.id, r1(made[w.id])])), last: Object.fromEntries(WP.map(w => [w.id, r1(before.made[w.id] || made[w.id])])), can: Object.fromEntries(WP.map(w => [w.id, r1(can[w.id])])), lack, moment };
     return s.report;
   }
   /** The mock's stand-in player for skipping ahead: takes most of the fixes. */
