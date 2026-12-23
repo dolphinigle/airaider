@@ -133,6 +133,13 @@ The designer on round 13: "what is the prompt? the body arent turning on some", 
 - Legs (three reads): change over on 7 of 12 (archer, butcher, swordsmith, halberdier, cook, medic, overseer); unclear on the pit champion; hidden or unclear on the notary, elementalist, paladin and wig seller.
 - Reads as one walk (one Haiku read): 4 of 12; the usual complaint is the flip from chest to back. Not judged by the designer yet.
 
+### Round 15: the walk in Godot itself
+
+The designer on round 14: "all reliably turn now. can you godot them to see if they still look ok". `godot/` is E-0634's walk motion ported to Godot 4.5.1 (`main.gd`; a bent mesh, legs close, pictures swap, legs open; no leg shade), with one Haiku scan of the two walk pictures for the points (`marks.py`, 3 cents for twelve, no hand corrections); `run.sh` renders with Movie Maker. Clips: the motion beside the bare swap, and all twelve at game size, on the page's first tab.
+
+- All twelve ran through; the clips loop without a seam.
+- Haiku on six moments of each: four clean (swordsmith, archer, cook, pit champion); small smears near the passing legs, a cape or a tail on the others; the wig seller's far arm looks stretched and the overseer's tail bends sharply on the second step. Not judged by the designer yet.
+
 ## Verdict
 
 The poses: "overall the poses are great" (D-1103 point 2178), the dragonkin halberdier's blow "excellent". The forced shade is refused; the walk is still open. Next: the poses in two phases, concepts in the table first (point 2179).

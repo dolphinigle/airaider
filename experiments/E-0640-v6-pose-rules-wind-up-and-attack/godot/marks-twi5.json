@@ -1,0 +1,1861 @@
+{
+ "catkin-man--bow-2": {
+  "walk": {
+   "head": [
+    339,
+    220
+   ],
+   "crown": [
+    333,
+    195
+   ],
+   "neck": [
+    326,
+    256
+   ],
+   "chest": [
+    333,
+    297
+   ],
+   "belly": [
+    326,
+    358
+   ],
+   "nearShoulder": [
+    371,
+    287
+   ],
+   "nearHand": [
+    410,
+    323
+   ],
+   "farShoulder": [
+    275,
+    292
+   ],
+   "farHand": [
+    237,
+    338
+   ],
+   "nearFoot": [
+    410,
+    471
+   ],
+   "farFoot": [
+    269,
+    476
+   ],
+   "tools": [],
+   "loose": [
+    {
+     "name": "tail",
+     "root": [
+      256,
+      379
+     ],
+     "end": [
+      218,
+      420
+     ]
+    },
+    {
+     "name": "sash",
+     "root": [
+      358,
+      358
+     ],
+     "end": [
+      384,
+      394
+     ]
+    }
+   ],
+   "still": []
+  },
+  "walk-b": {
+   "head": [
+    346,
+    220
+   ],
+   "crown": [
+    326,
+    195
+   ],
+   "neck": [
+    326,
+    256
+   ],
+   "chest": [
+    326,
+    302
+   ],
+   "belly": [
+    320,
+    358
+   ],
+   "nearShoulder": [
+    365,
+    287
+   ],
+   "nearHand": [
+    403,
+    323
+   ],
+   "farShoulder": [
+    275,
+    292
+   ],
+   "farHand": [
+    288,
+    328
+   ],
+   "nearFoot": [
+    262,
+    476
+   ],
+   "farFoot": [
+    397,
+    471
+   ],
+   "tools": [],
+   "loose": [
+    {
+     "name": "tail",
+     "root": [
+      250,
+      379
+     ],
+     "end": [
+      224,
+      420
+     ]
+    },
+    {
+     "name": "sash",
+     "root": [
+      307,
+      358
+     ],
+     "end": [
+      326,
+      394
+     ]
+    }
+   ],
+   "still": []
+  }
+ },
+ "catkin-man--two-handed-heavy-3": {
+  "walk": {
+   "head": [
+    346,
+    246
+   ],
+   "crown": [
+    346,
+    225
+   ],
+   "neck": [
+    326,
+    287
+   ],
+   "chest": [
+    326,
+    323
+   ],
+   "belly": [
+    333,
+    379
+   ],
+   "nearShoulder": [
+    371,
+    287
+   ],
+   "nearHand": [
+    422,
+    338
+   ],
+   "farShoulder": [
+    282,
+    292
+   ],
+   "farHand": [
+    237,
+    317
+   ],
+   "nearFoot": [
+    371,
+    496
+   ],
+   "farFoot": [
+    261,
+    496
+   ],
+   "tools": [
+    {
+     "name": "haft",
+     "grip": [
+      237,
+      271
+     ],
+     "tip": [
+      390,
+      230
+     ],
+     "butt": null
+    }
+   ],
+   "loose": [
+    {
+     "name": "tail",
+     "root": [
+      256,
+      379
+     ],
+     "end": [
+      198,
+      410
+     ]
+    }
+   ],
+   "still": []
+  },
+  "walk-b": {
+   "head": [
+    346,
+    246
+   ],
+   "crown": [
+    346,
+    225
+   ],
+   "neck": [
+    314,
+    287
+   ],
+   "chest": [
+    307,
+    323
+   ],
+   "belly": [
+    307,
+    379
+   ],
+   "nearShoulder": [
+    352,
+    282
+   ],
+   "nearHand": [
+    403,
+    292
+   ],
+   "farShoulder": [
+    275,
+    292
+   ],
+   "farHand": [
+    230,
+    374
+   ],
+   "nearFoot": [
+    278,
+    496
+   ],
+   "farFoot": [
+    392,
+    496
+   ],
+   "tools": [
+    {
+     "name": "haft",
+     "grip": [
+      358,
+      261
+     ],
+     "tip": [
+      230,
+      230
+     ],
+     "butt": null
+    }
+   ],
+   "loose": [
+    {
+     "name": "tail",
+     "root": [
+      256,
+      389
+     ],
+     "end": [
+      205,
+      445
+     ]
+    }
+   ],
+   "still": []
+  }
+ },
+ "catkin-woman--smithing-3": {
+  "walk": {
+   "head": [
+    326,
+    251
+   ],
+   "crown": [
+    326,
+    220
+   ],
+   "neck": [
+    346,
+    307
+   ],
+   "chest": [
+    352,
+    333
+   ],
+   "belly": [
+    346,
+    374
+   ],
+   "nearShoulder": [
+    371,
+    328
+   ],
+   "nearHand": [
+    412,
+    333
+   ],
+   "farShoulder": [
+    269,
+    348
+   ],
+   "farHand": [
+    250,
+    394
+   ],
+   "nearFoot": [
+    407,
+    496
+   ],
+   "farFoot": [
+    279,
+    496
+   ],
+   "tools": [
+    {
+     "name": "blade",
+     "grip": [
+      250,
+      394
+     ],
+     "tip": [
+      202,
+      464
+     ],
+     "butt": null
+    }
+   ],
+   "loose": [
+    {
+     "name": "braid",
+     "root": [
+      333,
+      276
+     ],
+     "end": [
+      333,
+      358
+     ]
+    },
+    {
+     "name": "tail",
+     "root": [
+      256,
+      358
+     ],
+     "end": [
+      218,
+      374
+     ]
+    },
+    {
+     "name": "cape",
+     "root": [
+      294,
+      399
+     ],
+     "end": [
+      262,
+      461
+     ]
+    }
+   ],
+   "still": []
+  },
+  "walk-b": {
+   "head": [
+    305,
+    239
+   ],
+   "crown": [
+    301,
+    210
+   ],
+   "neck": [
+    326,
+    302
+   ],
+   "chest": [
+    333,
+    323
+   ],
+   "belly": [
+    326,
+    369
+   ],
+   "nearShoulder": [
+    346,
+    323
+   ],
+   "nearHand": [
+    383,
+    398
+   ],
+   "farShoulder": [
+    262,
+    323
+   ],
+   "farHand": [
+    226,
+    362
+   ],
+   "nearFoot": [
+    268,
+    496
+   ],
+   "farFoot": [
+    346,
+    496
+   ],
+   "tools": [
+    {
+     "name": "blade",
+     "grip": [
+      383,
+      398
+     ],
+     "tip": [
+      433,
+      464
+     ],
+     "butt": null
+    }
+   ],
+   "loose": [
+    {
+     "name": "braid",
+     "root": [
+      275,
+      278
+     ],
+     "end": [
+      269,
+      343
+     ]
+    },
+    {
+     "name": "cape",
+     "root": [
+      314,
+      358
+     ],
+     "end": [
+      211,
+      445
+     ]
+    }
+   ],
+   "still": []
+  }
+ },
+ "dragonkin-man--polearm-1": {
+  "walk": {
+   "head": [
+    314,
+    225
+   ],
+   "crown": [
+    320,
+    195
+   ],
+   "neck": [
+    333,
+    282
+   ],
+   "chest": [
+    314,
+    312
+   ],
+   "belly": [
+    314,
+    328
+   ],
+   "nearShoulder": [
+    358,
+    292
+   ],
+   "nearHand": [
+    403,
+    323
+   ],
+   "farShoulder": [
+    262,
+    292
+   ],
+   "farHand": [
+    256,
+    364
+   ],
+   "nearFoot": [
+    341,
+    496
+   ],
+   "farFoot": [
+    206,
+    496
+   ],
+   "tools": [
+    {
+     "name": "haft",
+     "grip": [
+      390,
+      323
+     ],
+     "tip": [
+      403,
+      184
+     ],
+     "butt": null
+    }
+   ],
+   "loose": [
+    {
+     "name": "tail",
+     "root": [
+      269,
+      404
+     ],
+     "end": [
+      218,
+      420
+     ]
+    },
+    {
+     "name": "hair",
+     "root": [
+      282,
+      210
+     ],
+     "end": [
+      250,
+      251
+     ]
+    }
+   ],
+   "still": []
+  },
+  "walk-b": {
+   "head": [
+    326,
+    225
+   ],
+   "crown": [
+    320,
+    195
+   ],
+   "neck": [
+    339,
+    282
+   ],
+   "chest": [
+    326,
+    312
+   ],
+   "belly": [
+    320,
+    333
+   ],
+   "nearShoulder": [
+    365,
+    287
+   ],
+   "nearHand": [
+    403,
+    307
+   ],
+   "farShoulder": [
+    282,
+    292
+   ],
+   "farHand": [
+    250,
+    364
+   ],
+   "nearFoot": [
+    307,
+    471
+   ],
+   "farFoot": [
+    384,
+    461
+   ],
+   "tools": [
+    {
+     "name": "haft",
+     "grip": [
+      403,
+      307
+     ],
+     "tip": [
+      410,
+      184
+     ],
+     "butt": null
+    }
+   ],
+   "loose": [
+    {
+     "name": "tail",
+     "root": [
+      275,
+      399
+     ],
+     "end": [
+      218,
+      410
+     ]
+    },
+    {
+     "name": "hair",
+     "root": [
+      288,
+      205
+     ],
+     "end": [
+      250,
+      246
+     ]
+    }
+   ],
+   "still": []
+  }
+ },
+ "elf-man--thrall-lore-3": {
+  "walk": {
+   "head": [
+    350,
+    248
+   ],
+   "crown": [
+    330,
+    202
+   ],
+   "neck": [
+    355,
+    305
+   ],
+   "chest": [
+    350,
+    332
+   ],
+   "belly": [
+    336,
+    388
+   ],
+   "nearShoulder": [
+    375,
+    322
+   ],
+   "nearHand": [
+    411,
+    379
+   ],
+   "farShoulder": [
+    330,
+    314
+   ],
+   "farHand": [
+    333,
+    319
+   ],
+   "nearFoot": [
+    403,
+    482
+   ],
+   "farFoot": [
+    268,
+    479
+   ],
+   "tools": [],
+   "loose": [
+    {
+     "name": "hair",
+     "root": [
+      321,
+      230
+     ],
+     "end": [
+      232,
+      432
+     ]
+    },
+    {
+     "name": "sash",
+     "root": [
+      330,
+      380
+     ],
+     "end": [
+      364,
+      438
+     ]
+    }
+   ],
+   "still": []
+  },
+  "walk-b": {
+   "head": [
+    355,
+    248
+   ],
+   "crown": [
+    344,
+    202
+   ],
+   "neck": [
+    360,
+    305
+   ],
+   "chest": [
+    353,
+    338
+   ],
+   "belly": [
+    349,
+    388
+   ],
+   "nearShoulder": [
+    372,
+    332
+   ],
+   "nearHand": [
+    402,
+    379
+   ],
+   "farShoulder": [
+    327,
+    322
+   ],
+   "farHand": null,
+   "nearFoot": [
+    276,
+    479
+   ],
+   "farFoot": [
+    405,
+    479
+   ],
+   "tools": [],
+   "loose": [
+    {
+     "name": "hair",
+     "root": [
+      327,
+      227
+     ],
+     "end": [
+      240,
+      421
+     ]
+    },
+    {
+     "name": "sash",
+     "root": [
+      349,
+      382
+     ],
+     "end": [
+      372,
+      438
+     ]
+    }
+   ],
+   "still": []
+  }
+ },
+ "northerner-woman--elemental-2": {
+  "walk": {
+   "head": [
+    326,
+    236
+   ],
+   "crown": [
+    326,
+    179
+   ],
+   "neck": [
+    352,
+    297
+   ],
+   "chest": [
+    358,
+    338
+   ],
+   "belly": [
+    352,
+    394
+   ],
+   "nearShoulder": [
+    371,
+    307
+   ],
+   "nearHand": [
+    390,
+    323
+   ],
+   "farShoulder": [
+    326,
+    297
+   ],
+   "farHand": null,
+   "nearFoot": [
+    403,
+    471
+   ],
+   "farFoot": [
+    275,
+    471
+   ],
+   "tools": [],
+   "loose": [
+    {
+     "name": "back hair",
+     "root": [
+      314,
+      236
+     ],
+     "end": [
+      243,
+      404
+     ]
+    },
+    {
+     "name": "shawl fringe",
+     "root": [
+      358,
+      323
+     ],
+     "end": [
+      262,
+      410
+     ]
+    }
+   ],
+   "still": []
+  },
+  "walk-b": {
+   "head": [
+    333,
+    236
+   ],
+   "crown": [
+    333,
+    179
+   ],
+   "neck": [
+    358,
+    297
+   ],
+   "chest": [
+    365,
+    338
+   ],
+   "belly": [
+    352,
+    394
+   ],
+   "nearShoulder": [
+    384,
+    307
+   ],
+   "nearHand": [
+    416,
+    323
+   ],
+   "farShoulder": [
+    333,
+    297
+   ],
+   "farHand": null,
+   "nearFoot": [
+    220,
+    496
+   ],
+   "farFoot": [
+    385,
+    496
+   ],
+   "tools": [],
+   "loose": [
+    {
+     "name": "back hair",
+     "root": [
+      326,
+      236
+     ],
+     "end": [
+      256,
+      404
+     ]
+    },
+    {
+     "name": "shawl fringe",
+     "root": [
+      365,
+      323
+     ],
+     "end": [
+      275,
+      410
+     ]
+    }
+   ],
+   "still": []
+  }
+ },
+ "orc-man--doctor-2": {
+  "walk": {
+   "head": [
+    333,
+    245
+   ],
+   "crown": [
+    328,
+    203
+   ],
+   "neck": [
+    328,
+    301
+   ],
+   "chest": [
+    317,
+    334
+   ],
+   "belly": [
+    289,
+    395
+   ],
+   "nearShoulder": [
+    367,
+    314
+   ],
+   "nearHand": [
+    411,
+    339
+   ],
+   "farShoulder": [
+    285,
+    306
+   ],
+   "farHand": [
+    253,
+    384
+   ],
+   "nearFoot": [
+    369,
+    496
+   ],
+   "farFoot": [
+    259,
+    496
+   ],
+   "tools": [],
+   "loose": [],
+   "still": []
+  },
+  "walk-b": {
+   "head": [
+    346,
+    243
+   ],
+   "crown": [
+    323,
+    203
+   ],
+   "neck": [
+    346,
+    289
+   ],
+   "chest": [
+    346,
+    323
+   ],
+   "belly": [
+    328,
+    390
+   ],
+   "nearShoulder": [
+    362,
+    301
+   ],
+   "nearHand": [
+    409,
+    321
+   ],
+   "farShoulder": [
+    294,
+    301
+   ],
+   "farHand": [
+    220,
+    370
+   ],
+   "nearFoot": [
+    247,
+    496
+   ],
+   "farFoot": [
+    375,
+    496
+   ],
+   "tools": [],
+   "loose": [],
+   "still": []
+  }
+ },
+ "orc-woman--thrall-cooking-1": {
+  "walk": {
+   "head": [
+    314,
+    236
+   ],
+   "crown": [
+    301,
+    179
+   ],
+   "neck": [
+    333,
+    287
+   ],
+   "chest": [
+    346,
+    312
+   ],
+   "belly": [
+    326,
+    343
+   ],
+   "nearShoulder": [
+    333,
+    297
+   ],
+   "nearHand": [
+    403,
+    323
+   ],
+   "farShoulder": [
+    307,
+    297
+   ],
+   "farHand": [
+    237,
+    343
+   ],
+   "nearFoot": [
+    380,
+    496
+   ],
+   "farFoot": [
+    278,
+    496
+   ],
+   "tools": [
+    {
+     "name": "haft",
+     "grip": [
+      250,
+      358
+     ],
+     "tip": [
+      250,
+      440
+     ],
+     "butt": null
+    }
+   ],
+   "loose": [
+    {
+     "name": "hair",
+     "root": [
+      269,
+      215
+     ],
+     "end": [
+      243,
+      276
+     ]
+    },
+    {
+     "name": "hair",
+     "root": [
+      352,
+      215
+     ],
+     "end": [
+      371,
+      266
+     ]
+    }
+   ],
+   "still": []
+  },
+  "walk-b": {
+   "head": [
+    307,
+    236
+   ],
+   "crown": [
+    301,
+    179
+   ],
+   "neck": [
+    320,
+    287
+   ],
+   "chest": [
+    326,
+    307
+   ],
+   "belly": [
+    307,
+    338
+   ],
+   "nearShoulder": [
+    333,
+    297
+   ],
+   "nearHand": [
+    358,
+    379
+   ],
+   "farShoulder": [
+    275,
+    297
+   ],
+   "farHand": [
+    224,
+    358
+   ],
+   "nearFoot": [
+    255,
+    496
+   ],
+   "farFoot": [
+    354,
+    496
+   ],
+   "tools": [
+    {
+     "name": "haft",
+     "grip": [
+      368,
+      392
+     ],
+     "tip": [
+      420,
+      443
+     ],
+     "butt": null
+    }
+   ],
+   "loose": [
+    {
+     "name": "hair",
+     "root": [
+      262,
+      215
+     ],
+     "end": [
+      237,
+      266
+     ]
+    }
+   ],
+   "still": []
+  }
+ },
+ "westerner-woman--holy-3": {
+  "walk": {
+   "head": [
+    352,
+    261
+   ],
+   "crown": [
+    346,
+    220
+   ],
+   "neck": [
+    346,
+    297
+   ],
+   "chest": [
+    346,
+    333
+   ],
+   "belly": [
+    339,
+    369
+   ],
+   "nearShoulder": [
+    378,
+    297
+   ],
+   "nearHand": [
+    403,
+    323
+   ],
+   "farShoulder": [
+    314,
+    307
+   ],
+   "farHand": [
+    288,
+    353
+   ],
+   "nearFoot": [
+    392,
+    496
+   ],
+   "farFoot": [
+    288,
+    496
+   ],
+   "tools": [
+    {
+     "name": "haft",
+     "grip": [
+      403,
+      333
+     ],
+     "tip": [
+      390,
+      184
+     ],
+     "butt": null
+    }
+   ],
+   "loose": [
+    {
+     "name": "hair",
+     "root": [
+      326,
+      246
+     ],
+     "end": [
+      230,
+      328
+     ]
+    },
+    {
+     "name": "cape",
+     "root": [
+      326,
+      302
+     ],
+     "end": [
+      211,
+      394
+     ]
+    }
+   ],
+   "still": []
+  },
+  "walk-b": {
+   "head": [
+    358,
+    256
+   ],
+   "crown": [
+    352,
+    215
+   ],
+   "neck": [
+    352,
+    297
+   ],
+   "chest": [
+    352,
+    328
+   ],
+   "belly": [
+    352,
+    369
+   ],
+   "nearShoulder": [
+    371,
+    302
+   ],
+   "nearHand": [
+    397,
+    323
+   ],
+   "farShoulder": [
+    333,
+    302
+   ],
+   "farHand": [
+    243,
+    358
+   ],
+   "nearFoot": [
+    276,
+    496
+   ],
+   "farFoot": [
+    378,
+    496
+   ],
+   "tools": [
+    {
+     "name": "haft",
+     "grip": [
+      397,
+      343
+     ],
+     "tip": [
+      403,
+      174
+     ],
+     "butt": null
+    }
+   ],
+   "loose": [
+    {
+     "name": "hair",
+     "root": [
+      333,
+      246
+     ],
+     "end": [
+      250,
+      333
+     ]
+    },
+    {
+     "name": "cape",
+     "root": [
+      333,
+      302
+     ],
+     "end": [
+      198,
+      451
+     ]
+    }
+   ],
+   "still": []
+  }
+ },
+ "westerner-woman--negotiation-1": {
+  "walk": {
+   "head": [
+    333,
+    225
+   ],
+   "crown": [
+    333,
+    189
+   ],
+   "neck": [
+    333,
+    282
+   ],
+   "chest": [
+    352,
+    317
+   ],
+   "belly": [
+    333,
+    348
+   ],
+   "nearShoulder": [
+    358,
+    282
+   ],
+   "nearHand": [
+    410,
+    328
+   ],
+   "farShoulder": [
+    282,
+    287
+   ],
+   "farHand": [
+    288,
+    343
+   ],
+   "nearFoot": [
+    397,
+    471
+   ],
+   "farFoot": [
+    262,
+    471
+   ],
+   "tools": [],
+   "loose": [
+    {
+     "name": "hair",
+     "root": [
+      269,
+      215
+     ],
+     "end": [
+      160,
+      317
+     ]
+    }
+   ],
+   "still": []
+  },
+  "walk-b": {
+   "head": [
+    339,
+    225
+   ],
+   "crown": [
+    326,
+    189
+   ],
+   "neck": [
+    346,
+    282
+   ],
+   "chest": [
+    352,
+    312
+   ],
+   "belly": [
+    339,
+    348
+   ],
+   "nearShoulder": [
+    358,
+    282
+   ],
+   "nearHand": [
+    384,
+    343
+   ],
+   "farShoulder": [
+    301,
+    292
+   ],
+   "farHand": [
+    269,
+    358
+   ],
+   "nearFoot": [
+    275,
+    476
+   ],
+   "farFoot": [
+    403,
+    471
+   ],
+   "tools": [],
+   "loose": [
+    {
+     "name": "hair",
+     "root": [
+      288,
+      215
+     ],
+     "end": [
+      211,
+      317
+     ]
+    }
+   ],
+   "still": []
+  }
+ },
+ "westerner-woman--thrall-melee-2": {
+  "walk": {
+   "head": [
+    326,
+    261
+   ],
+   "crown": [
+    320,
+    189
+   ],
+   "neck": [
+    346,
+    297
+   ],
+   "chest": [
+    358,
+    328
+   ],
+   "belly": [
+    333,
+    364
+   ],
+   "nearShoulder": [
+    371,
+    317
+   ],
+   "nearHand": [
+    390,
+    394
+   ],
+   "farShoulder": [
+    301,
+    317
+   ],
+   "farHand": [
+    243,
+    384
+   ],
+   "nearFoot": [
+    376,
+    496
+   ],
+   "farFoot": [
+    255,
+    496
+   ],
+   "tools": [
+    {
+     "name": "haft",
+     "grip": [
+      390,
+      394
+     ],
+     "tip": [
+      435,
+      343
+     ],
+     "butt": null
+    },
+    {
+     "name": "haft",
+     "grip": [
+      243,
+      389
+     ],
+     "tip": [
+      198,
+      410
+     ],
+     "butt": null
+    }
+   ],
+   "loose": [
+    {
+     "name": "hair",
+     "root": [
+      307,
+      230
+     ],
+     "end": [
+      211,
+      343
+     ]
+    },
+    {
+     "name": "back hair",
+     "root": [
+      288,
+      256
+     ],
+     "end": [
+      218,
+      302
+     ]
+    }
+   ],
+   "still": []
+  },
+  "walk-b": {
+   "head": [
+    326,
+    261
+   ],
+   "crown": [
+    320,
+    195
+   ],
+   "neck": [
+    346,
+    297
+   ],
+   "chest": [
+    358,
+    328
+   ],
+   "belly": [
+    339,
+    364
+   ],
+   "nearShoulder": [
+    378,
+    323
+   ],
+   "nearHand": [
+    384,
+    374
+   ],
+   "farShoulder": [
+    307,
+    323
+   ],
+   "farHand": [
+    243,
+    369
+   ],
+   "nearFoot": [
+    268,
+    496
+   ],
+   "farFoot": [
+    378,
+    496
+   ],
+   "tools": [
+    {
+     "name": "haft",
+     "grip": [
+      384,
+      374
+     ],
+     "tip": [
+      442,
+      338
+     ],
+     "butt": null
+    },
+    {
+     "name": "haft",
+     "grip": [
+      243,
+      369
+     ],
+     "tip": [
+      205,
+      404
+     ],
+     "butt": null
+    }
+   ],
+   "loose": [
+    {
+     "name": "hair",
+     "root": [
+      307,
+      241
+     ],
+     "end": [
+      218,
+      333
+     ]
+    },
+    {
+     "name": "back hair",
+     "root": [
+      288,
+      266
+     ],
+     "end": [
+      205,
+      312
+     ]
+    }
+   ],
+   "still": []
+  }
+ },
+ "wolfkin-man--intimidation-1": {
+  "walk": {
+   "head": [
+    352,
+    195
+   ],
+   "crown": [
+    358,
+    169
+   ],
+   "neck": [
+    346,
+    256
+   ],
+   "chest": [
+    346,
+    287
+   ],
+   "belly": [
+    339,
+    333
+   ],
+   "nearShoulder": [
+    378,
+    271
+   ],
+   "nearHand": [
+    429,
+    323
+   ],
+   "farShoulder": [
+    275,
+    271
+   ],
+   "farHand": [
+    250,
+    323
+   ],
+   "nearFoot": [
+    397,
+    486
+   ],
+   "farFoot": [
+    269,
+    486
+   ],
+   "tools": [
+    {
+     "name": "flexible",
+     "grip": [
+      250,
+      323
+     ],
+     "tip": [
+      301,
+      404
+     ],
+     "butt": null
+    }
+   ],
+   "loose": [
+    {
+     "name": "hair",
+     "root": [
+      326,
+      205
+     ],
+     "end": [
+      282,
+      251
+     ]
+    },
+    {
+     "name": "tail",
+     "root": [
+      275,
+      333
+     ],
+     "end": [
+      205,
+      415
+     ]
+    }
+   ],
+   "still": []
+  },
+  "walk-b": {
+   "head": [
+    333,
+    195
+   ],
+   "crown": [
+    326,
+    169
+   ],
+   "neck": [
+    339,
+    256
+   ],
+   "chest": [
+    346,
+    287
+   ],
+   "belly": [
+    339,
+    333
+   ],
+   "nearShoulder": [
+    358,
+    276
+   ],
+   "nearHand": [
+    403,
+    338
+   ],
+   "farShoulder": [
+    288,
+    276
+   ],
+   "farHand": [
+    250,
+    333
+   ],
+   "nearFoot": [
+    275,
+    481
+   ],
+   "farFoot": [
+    384,
+    481
+   ],
+   "tools": [
+    {
+     "name": "flexible",
+     "grip": [
+      403,
+      338
+     ],
+     "tip": [
+      422,
+      415
+     ],
+     "butt": null
+    }
+   ],
+   "loose": [
+    {
+     "name": "hair",
+     "root": [
+      320,
+      210
+     ],
+     "end": [
+      282,
+      251
+     ]
+    },
+    {
+     "name": "tail",
+     "root": [
+      275,
+      338
+     ],
+     "end": [
+      218,
+      410
+     ]
+    }
+   ],
+   "still": []
+  }
+ }
+}
