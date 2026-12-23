@@ -138,7 +138,8 @@ The designer on round 13: "what is the prompt? the body arent turning on some", 
 The designer on round 14: "all reliably turn now. can you godot them to see if they still look ok". `godot/` is E-0634's walk motion ported to Godot 4.5.1 (`main.gd`; a bent mesh, legs close, pictures swap, legs open; no leg shade), with one Haiku scan of the two walk pictures for the points (`marks.py`, 3 cents for twelve, no hand corrections); `run.sh` renders with Movie Maker. Clips: the motion beside the bare swap, and all twelve at game size, on the page's first tab.
 
 - All twelve ran through; the clips loop without a seam.
-- Haiku on six moments of each: four clean (swordsmith, archer, cook, pit champion); small smears near the passing legs, a cape or a tail on the others; the wig seller's far arm looks stretched and the overseer's tail bends sharply on the second step. Not judged by the designer yet.
+- Haiku on six moments of each: four clean (swordsmith, archer, cook, pit champion); small smears near the passing legs, a cape or a tail on the others; the wig seller's far arm looks stretched and the overseer's tail bends sharply on the second step.
+- **The designer: "i think they look fine, thank goodness."**
 
 ## Verdict
 
