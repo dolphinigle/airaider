@@ -20,6 +20,12 @@ What a week can produce is read from v5 (`v5/src/engine/types/core.ts` WeekRepor
 
 ## Result
 
+**Survey** (`research-week-end.md`, an Opus web survey of 25 games; most screen layouts are from the agent's memory and marked so): what earns a place is a named person changed, something fixable next week, Prestige nearing its prize, one rare event, net gold; not every good, skill XP, output per building or averages. One view that fills itself in over 2 to 3 seconds, no pages to click.
+
+### Round 1: five designs, one week's facts
+
+`make-r1.py` (a zero-context Opus reader's 13 points fixed first), `draw-r1.sh`, `page-r1.py`; page tab "End of week, round 1"; `samples/`. **R1A** night over the fort, the news in the rooms; **R1B** the evening in the Mess Hall; **R1C** the company's cards, the changed ones risen; **R1D** the star of the week; **R1E** a strip of four painted moments. The same facts in all: four level-ups, one held back by Morale, one hurt, one newcomer, a faction gift, gold, Prestige toward the next prize, two goods about to run out, two or three lines. Claude's cut of v5's list, told to the designer in chat, no ruling yet.
+
 ## Verdict
 
 ## Next
