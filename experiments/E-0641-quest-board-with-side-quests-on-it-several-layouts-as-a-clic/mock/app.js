@@ -1,0 +1,65 @@
+// E-0641 mock: the quest board with side quests on it, five layouts of the same content.
+const $ = id => document.getElementById(id), stage = $('stage'), P = k => window.PICS[k];
+const LAY = [['A', 'A: Under the map'], ['B', 'B: Row at the bottom'], ['C', 'C: Column'], ['D', 'D: On the map'], ['E', 'E: One board, no map']];
+const WEEKS = { early: ['Early', 5, ['robbers', 'den', 'barrow'], ['wood']], normal: ['Normal week', 14, ['robbers', 'crypt', 'frost', 'mill', 'ash'], ['beer', 'cook']], full: ['Full week', 18, ['robbers', 'crypt', 'frost', 'mill', 'ash', 'pearl', 'ember'], ['beer', 'loan', 'cook', 'orc']] };
+// a quest's name, its difficulty's colour and its cell on the 60 x 40 world map
+const Q = { robbers: ["Robbers' Woods", '#5fae4d', 19, 11], crypt: ['The Crypt', '#4a8fd8', 10, 27], frost: ['Frostfang Pass', '#e58a2e', 23, 12], mill: ['Sunken Mill', '#e58a2e', 19, 29], ash: ['Ash Hollow', '#4a8fd8', 9, 17], pearl: ['Pearl Reef', '#e58a2e', 15, 36], ember: ['Ember Lair', '#a562d6', 29, 17], den: ['Wolf Den', '#4a8fd8', 22, 15], barrow: ['Old Barrow', '#e58a2e', 11, 25] }, FORT = [16, 21];
+// the side quests: v5's kinds (requests.md, captives.md). have = the stock; who = faces that can do it now; near = captives that fit once trained, in weeks
+const SQ = {
+  wood: { src: 'office', client: 'The Thatcher', good: 'wood', n: 10, have: 6, pay: 45, wk: 4 },
+  beer: { src: 'office', client: 'The Innkeeper', good: 'beer', n: 12, have: 18, pay: 130, wk: 3 },
+  loan: { src: 'office', client: 'The Hunt Warden', skill: 'survival', lv: 6, pay: 140, wk: 5, fresh: 1, who: [['sten', 'Sten', 7, 160], ['rusk', 'Rusk', 8, 185]] },
+  cook: { src: 'hall', client: 'The Mill Owner', skill: 'cooking', star: 2, pay: 95, wk: 2, who: [['mako', 'Mako', 2, 95], ['mags', 'Mags', 2.5, 172]] },
+  orc: { src: 'hall', client: 'The Quarry Master', skill: 'melee', star: 2.5, race: 1, pay: 184, wk: 5, near: [['grond', 'Grond', 2.5, 184, 2]] },
+};
+let lay = 'A', week = 'full', pick = null, open = null; const done = {};
+const svg = (d, t, c = 'currentColor') => `<svg viewBox="0 0 24 24" role="img" aria-label="${t}"><title>${t}</title><g fill="none" stroke="${c}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">${d}</g></svg>`;
+const coin = '<svg viewBox="0 0 34 34" role="img" aria-label="gold"><circle cx="17" cy="17" r="15" fill="#e8b23f" stroke="#8a5a10" stroke-width="2.5"/><circle cx="17" cy="17" r="9.5" fill="none" stroke="#a8721c" stroke-width="2"/></svg>';
+const glass = svg('<path d="M6 3h12M6 21h12M7 3c0 5 3 6 5 9 2-3 5-4 5-9M7 21c0-5 3-6 5-9 2 3 5 4 5 9"/>', 'weeks left'), chain = svg('<rect x="1.5" y="8" width="11" height="8" rx="4"/><rect x="11.5" y="8" width="11" height="8" rx="4"/>', 'captive');
+const dice = svg('<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h.01M15 15h.01M15 9h.01M9 15h.01"/>', 'another one instead');
+const star = f => `<svg viewBox="0 0 24 24"><defs><linearGradient id="hs"><stop offset="50%" stop-color="#eab02f"/><stop offset="50%" stop-color="#0000"/></linearGradient></defs><path d="m12 2 3 7 7.5.6-5.7 5 1.8 7.400L12 18l-6.6 4 1.8-7.400-5.7-5L9 9Z" fill="${f === 1 ? '#eab02f' : 'url(#hs)'}" stroke="#7c520c" stroke-width="1.500"/></svg>`;
+const stars = n => `<span class="stars" role="img" aria-label="${n} stars">${star(1).repeat(Math.floor(n))}${n % 1 ? star(.5) : ''}</span>`;
+const face = (id, n, no) => `<span class="f${no ? ' no' : ''}" title="${n}"><img src="${P('u/' + id)}" alt="${n}"></span>`;
+const src = s => `<img class="src" src="${P('b/' + (s.src === 'hall' ? 'brokershall' : 'contractsoffice'))}" alt="${s.src === 'hall' ? "Broker's Hall" : 'Contracts Office'}" title="${s.src === 'hall' ? "Broker's Hall" : 'Contracts Office'}">`;
+const want = s => s.good ? `<span class="want"><img class="g" src="${P('g/' + s.good)}" alt="${s.good}" title="${s.good}"><span class="n">${s.n}</span></span>`
+  : `<span class="want">${s.star ? `<span class="ch" title="a trained captive">${chain}</span>` : ''}<img class="g" src="${P('s/' + s.skill)}" alt="${s.skill}" title="${s.skill}">${s.star ? stars(s.star) : `<span class="n">Lv ${s.lv}</span>`}${s.race ? `<img class="g" src="${P('r/orc')}" alt="Orc" title="Orc">` : ''}</span>`;
+const who = (s, id) => { const d = done[id]; if (d && d.u) return `<span class="who">${face(d.u, d.n)}</span>`; if (s.good) return `<span class="who"><span class="have ${s.have >= s.n ? 'ok' : 'low'}" title="in stock">${s.have}/${s.n}</span></span>`;
+  return `<span class="who">${(s.who || []).map(w => face(w[0], w[1])).join('')}${(s.near || []).map(w => `${face(w[0], w[1], 1)}<span class="wk" title="weeks until trained">${chain}${w[4]}</span>`).join('')}</span>`; };
+const ready = s => s.good ? s.have >= s.n : !!s.who;
+const note = (id, shape) => { const s = SQ[id], d = done[id]; return `<button class="sq ${shape} ${s.src}${ready(s) && !d ? ' ready' : ''}${d ? ' done' : ''}" data-sq="${id}" aria-label="${s.client}"><span class="pin"></span>${src(s)}${want(s)}${who(s, id)}<span class="pay">${coin}${d ? d.pay : s.pay}</span><span class="wk">${glass}${s.wk}</span>${s.fresh && !d ? '<span class="new">NEW</span>' : ''}${d ? svg('<path d="m4 13 5 5L20 6"/>', 'done', '#2f7a35').replace('<svg', '<svg class="tickd"') : ''}</button>`; };
+const box = (x, y, w, h) => `left:${x}px;top:${y}px;width:${w}px;height:${h}px`;
+const poster = k => `<button class="post${pick === k ? ' on' : ''}" data-q="${k}" aria-label="${Q[k][0]}"><img src="${P('p/' + k)}" alt="${Q[k][0]}">${pick === k ? '<span class="go">Choose Squad</span>' : ''}</button>`;
+const posters = (qs, x, y, w, h, cols, rh, extra = '') => `<div class="grid" style="${box(x, y, w, h)};grid-template-columns:repeat(${cols},1fr);grid-auto-rows:${rh}px;gap:12px;padding:8px">${qs.map(poster).join('')}${extra}</div>`;
+// the map cropped to its frame, never squeezed: cx, cy = the cell in the middle, cw = how many of its 60 cells are shown across
+function map(qs, x, y, w, h, cx, cy, cw, notes = '') {
+  w = Math.round(w); h = Math.round(h); const iw = w - 14, ih = h - 14; cw = Math.max(cw, 0); let s = iw / cw; if (40 * s < ih) s = ih / 40; const W = 60 * s, H = 40 * s, ox = Math.min(0, Math.max(iw - W, iw / 2 - cx * s)), oy = Math.min(0, Math.max(ih - H, ih / 2 - cy * s));
+  const at = (a, b) => [ox + (a + .5) * s, oy + (b + .5) * s], [fx, fy] = at(...FORT), lim = notes ? ih - 214 : ih, pts = qs.map(k => ({ k, p: at(Q[k][2], Q[k][3]) })).sort((a, b) => a.p[0] - b.p[0]), half = Math.ceil(pts.length / 2);
+  let S = '', T = ''; [pts.slice(0, half), pts.slice(half)].forEach((side, r) => { side.sort((a, b) => a.p[1] - b.p[1]); let last = -99; const n = side.length; side.forEach(({ k, p }, i) => {
+    const tx = r ? iw - 86 : 10; let ty = Math.max(last + 54, Math.min(p[1] - 23, lim - 54 - (n - 1 - i) * 54), 8); last = ty; const c = Q[k][1], on = pick === k;
+    S += `<path d="M${p[0]} ${p[1]}L${r ? tx : tx + 76} ${ty + 23}" stroke="#1a110a" stroke-width="5" opacity=".55"/><path d="M${p[0]} ${p[1]}L${r ? tx : tx + 76} ${ty + 23}" stroke="${on ? '#ffd25e' : c}" stroke-width="2.500"/><circle cx="${p[0]}" cy="${p[1]}" r="${on ? 10 : 7}" fill="${c}" stroke="#fff" stroke-width="2.500"/>`; if (on) S += `<path d="M${fx} ${fy}L${p[0]} ${p[1]}" stroke="#ffd25e" stroke-width="4" stroke-dasharray="1 9" stroke-linecap="round"/>`;
+    T += `<button class="tg${on ? ' on' : ''}" style="left:${tx}px;top:${ty}px;--c:${c}" data-q="${k}" aria-label="${Q[k][0]}"><img src="${P('t/' + k)}" alt=""></button>`; }); });
+  if (notes) S += `<path d="M${fx} ${fy}L${iw / 2} ${ih - 206}" stroke="#1a110a" stroke-width="7" opacity=".55"/><path d="M${fx} ${fy}L${iw / 2} ${ih - 206}" stroke="#ffe2a0" stroke-width="3.500"/>`;
+  S += `<g transform="translate(${fx} ${fy})"><circle r="21" fill="#ffdf8a" opacity=".4"/><path d="M-13 12V-9h5v4h4v-4h8v4h4v-4h5v21Z" fill="#e9e1d2" stroke="#2c1c0e" stroke-width="2.500"/><path d="M-3 12V4h6v8" fill="#2c1c0e"/></g>`;
+  return `<div class="map" style="${box(x, y, w, h)};background-image:url(${P('world')});background-size:${W}px ${H}px;background-position:${ox}px ${oy}px"><svg viewBox="0 0 ${iw} ${ih}" fill="none">${S}</svg>${T}${notes}</div>`;
+}
+const wall = (ids, shape, x, y, w, h, cols, rh) => ids.length ? `<div style="position:absolute;${box(x, y, w, h)};display:grid;grid-template-columns:repeat(${cols},1fr);grid-auto-rows:${rh}px;gap:14px">${ids.map(i => note(i, shape)).join('')}</div>` : '';
+const DRAW = {
+  A(q, s) { const nh = s.length > 2 ? 398 : 192; return posters(q, 12, 56, 1066, 844, 3, 404) + map(q, 1092, 66, 494, 890 - 66 - nh - 18, 18, 21, 30) + wall(s, 'card', 1092, 890 - nh, 494, nh, 2, 192); },
+  B(q, s) { const c = q.length > 6 ? 4 : 3, w = c * 292 + 20; return posters(q, 12, 56, w, 692, c, 332) + map(q, w + 24, 66, 1600 - w - 38, 672, 20, 21, c > 3 ? 27 : 36) + wall(s, 'ticket', 14, 758, s.length > 2 ? 1572 : 394 * s.length - 14, 126, s.length > 2 ? 4 : s.length, 126); },
+  C(q, s) { return posters(q, 12, 56, 966, 844, 3, 404) + wall(s, 'card', 990, 70, 236, 820, 1, 192) + map(q, 1244, 66, 342, 822, 17, 21, 17); },
+  D(q, s) { return posters(q, 12, 56, 1066, 844, 3, 404) + map(q, 1092, 66, 494, 822, 18, 18, 24, `<div style="position:absolute;left:8px;right:8px;bottom:8px;display:grid;grid-template-columns:repeat(${s.length > 1 ? 2 : 1},1fr);${s.length > 1 ? '' : 'padding:0 120px;'}grid-auto-rows:92px;gap:10px;align-content:end;height:194px">${s.map(i => note(i, 'tag')).join('')}</div>`); },
+  E(q, s) { const pairs = []; for (let i = 0; i < s.length; i += 2) pairs.push(s.slice(i, i + 2)); return posters(q, 12, 56, 1576, 844, 5, 404, pairs.map(p => `<div style="width:100%;display:grid;grid-template-rows:repeat(2,194px);gap:14px">${p.map(i => note(i, 'card')).join('')}</div>`).join('')); },
+};
+function opened(id) { const s = SQ[id], sk = s.skill && `<img src="${P('s/' + s.skill)}" alt="${s.skill}">`, d = done[id];
+  const row = (pic, n, sub, pay, act, u) => `<div class="opt">${pic}<span><b>${n}</b>${sub ? `<span class="lv">${sub}</span>` : ''}</span><span class="pay">${coin}${pay}</span>${act ? `<button class="act" data-do="${id}" data-u="${u || ''}" data-n="${n}" data-pay="${pay}">${act}</button>` : '<span></span>'}</div>`;
+  const rows = d ? '' : s.good ? row(`<img class="g" style="width:58px" src="${P('g/' + s.good)}" alt="${s.good}">`, `<span class="have ${ready(s) ? 'ok' : 'low'}">${s.have}/${s.n}</span>`, '', s.pay, ready(s) ? 'Deliver' : '')
+    : [...(s.who || []).map(w => row(face(w[0], w[1]), w[1], `${sk}${s.star ? stars(w[2]) : 'Lv ' + w[2]}`, w[3], s.star ? 'Hand over' : 'Send', w[0])), ...(s.near || []).map(w => row(face(w[0], w[1]), w[1], `${sk}${stars(w[2])}<span class="wk">${chain}${w[4]} weeks</span>`, w[3], 'Train', w[0]))].join('');
+  return `<div class="veil" data-close="1"><section class="open ${s.src}" role="dialog" aria-label="${s.client}"><span class="pin"></span><div class="hd">${src(s)}<b>${s.client}</b><span class="wk">${glass}${s.wk}</span></div>${want(s)}<div class="opts">${rows}</div><div class="ft">${d ? `<button data-undo="${id}">Undo</button>` : `<button title="another one instead">${dice}${coin}10</button>`}<button data-close="1">Close</button></div></section></div>`; }
+function draw() { const [, n, q, s] = WEEKS[week], g = stage.querySelector('.grid'), top = g ? g.scrollTop : 0; stage.style.backgroundImage = `url(${P('board')})`;
+  stage.innerHTML = `<div class="bar"><b>Quest Board</b><span>Week ${n}</span></div>` + DRAW[lay](q, s) + (open ? opened(open) : ''); const g2 = stage.querySelector('.grid'); if (g2) g2.scrollTop = top;
+  $('lay').innerHTML = LAY.map(([k, t]) => `<button data-lay="${k}" aria-pressed="${k === lay}">${t}</button>`).join(''); $('wk').innerHTML = Object.entries(WEEKS).map(([k, v]) => `<button data-week="${k}" aria-pressed="${k === week}">${v[0]}</button>`).join(''); }
+document.addEventListener('click', e => { const t = e.target.closest('[data-do],[data-undo],[data-sq],[data-q],[data-lay],[data-week],[data-close]'), d = t && t.dataset; if (!t) return;
+  if (d.do) { done[d.do] = { u: d.u, n: d.n, pay: d.pay }; open = null; } else if (d.undo) { delete done[d.undo]; open = null; } else if (d.sq) open = d.sq; else if (d.q) pick = pick === d.q ? null : d.q; else if (d.lay) lay = d.lay; else if (d.week) { week = d.week; pick = null; } else if (d.close && (t === e.target || t.tagName === 'BUTTON')) open = null; else return; draw(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && open) { open = null; draw(); } });
+const fit = () => { const f = document.fullscreenElement === $('wrap'), w = $('wrap').clientWidth, k = f ? Math.min(w / 1600, innerHeight / 900) : Math.min(w / 1600, Math.max(.45, (innerHeight - 70) / 900)); stage.style.transform = `scale(${k})`; stage.style.left = `${Math.max(0, (w - 1600 * k) / 2)}px`; $('wrap').style.height = f ? '' : `${900 * k}px`; };
+$('full').onclick = () => $('wrap').requestFullscreen && $('wrap').requestFullscreen(); addEventListener('resize', fit); document.addEventListener('fullscreenchange', fit); draw(); fit();

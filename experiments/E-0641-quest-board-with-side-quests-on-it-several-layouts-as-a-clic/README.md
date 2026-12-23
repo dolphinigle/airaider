@@ -1,0 +1,30 @@
+---
+id: E-0641
+title: Quest board with side quests on it: several layouts as a clickable mock (v6 screens)
+date: 2026-12-23
+status: running           # planned | running | done | abandoned
+type: lab                 # sim | playtest | lab | judge | research
+question: Where do the side quests go on the quest board, so they read at a glance beside the accepted posters?
+verdict:                  # one line, filled in when done: the answer
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+The accepted quest board (E-0615, `quest-1`, `quest-3`, `quest-4`) has only quests. The designer wants side quests on it, as in v5 (D-1103 points 1139, 2160), and several layouts to choose from (point 2168). Which layout?
+
+## Setup
+
+`mock/` is a clickable page: five layouts of the same content, three weeks (early, normal, full). `build-img.py` cuts the posters out of the accepted finals and packs the pictures into `pics.js` (made again by running it); `app.js` draws; `shot.cjs <out dir>` photographs every layout and lists what is cut off or overlaps; Haiku looks at the pictures.
+
+- **The content, v5's** (requests.md, captives.md): the Contracts Office's supply order and merc loan, the Broker's Hall's captive request and its harder one with a trait; at most two a building. A note shows the building, what is wanted, who or what fills it, the weeks left and the gold. A click opens it: Deliver, Send, Hand over or Train, and the 10 gold reroll. The clients and numbers are *Claude's* examples.
+- **A, Under the map:** the accepted board; the map is shorter and the notes hang under it, two across.
+- **B, Row at the bottom** (v5's place): wide notes along the bottom; posters about a fifth smaller, all seven in view, four across.
+- **C, Column:** the notes in one column between the posters and a narrower map.
+- **D, On the map:** the accepted board; the notes are small tags on the map, tied to the fort, since they are filled from home.
+- **E, One board, no map:** posters five across, notes at half a poster's size after them, nothing scrolls.
+
+## Result
+
+Waiting for the designer's pick.
