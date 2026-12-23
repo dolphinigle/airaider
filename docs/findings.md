@@ -361,6 +361,7 @@ Rules:
 - **Sprite pose prompts work at middle length: one full sentence of 12 to 20 words a picture (body, mood, one visible touch of their own), looks in about 20 words, the rest from the splash; 24 to 30 words of limb directions broke the guide, fragments were too thin.** A work pair is the start and the finish of one action. No box in the layout picture: the painter may draw it (E-0635)
 - **Name the comic marks in an Effects line of a sprite prompt (sleep letters, speech lines, motion lines, sparkles, steam) or the painter adds them unasked; a softer positive line did not stop them.** A layout picture with unequal cells is followed only when the words say it too (E-0637)
 - **Poses come alive when the writer is dealt researched body ideas and no fixed recipe: "sad stands" and "knocked back" had made twelve characters alike** (E-0638)
+- **Whole-catalogue auditions work: measure every track against the shipped pools, show samples by role, and let the designer rule on the lot.** Check first which music roles still play: 27 of the 58 picks were for quest exploration, which point 1837 had already removed. (E-0643)
 
 ## Doesn't work
 

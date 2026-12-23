@@ -815,7 +815,7 @@ Suggested plan: tweens and shaders everywhere as the baseline, mesh deformation 
 
 ## FT-092 — Grab more PeriTune (and Jason Shaw) songs for the soundtrack
 
-**Status:** PeriTune pass complete; Jason Shaw expansion open · **Reported:** 2026-12-09 · **Updated:** 2026-12-10
+**Status:** done (PeriTune E-0489; Jason Shaw E-0643, D-1103 point 2191) · **Reported:** 2026-12-09 · **Updated:** 2026-12-24
 
 The designer, verbatim: “peritune songs are high quality” and “add a todo to grab more peritune songs”; then “jason shaw also good i think (music)”. Prefer a fitting PeriTune piece when replacing a track after a playtest.
 
@@ -823,7 +823,7 @@ The designer, verbatim: “peritune songs are high quality” and “add a todo 
 
 **Still unused:** [all 64 works without a suitable current situation, grouped and linked](../experiments/E-0489-complete-peritune-inventory-and-expand-seasonal-and-quest-mu/unused.md): 12 short jingles/stingers, 16 horror/suspense ambience pieces, 26 quiet melancholy/solo/ballad pieces, and 10 modern city/pop/party pieces. These are scene-fit selections from publisher descriptions and instrumentation; a full listening review remains open. A further **22 newer works are held separately for licensing**, not scene fit: commercial bundling requires encryption, while the shared browser/offline library ships open Ogg files. All originals remain in the author cache. The [complete inventory](../experiments/E-0489-complete-peritune-inventory-and-expand-seasonal-and-quest-mu/inventory.csv) records every work’s outcome and assignment.
 
-**Remaining work:** Jason Shaw (Audionautix) is still a preferred source; his remaining catalog has not been expanded in this PeriTune pass. Follow `v6/tools/music/README.md`, retain required credits, and stage future batches outside the watched game folder before one final publish.
+**Jason Shaw completed in E-0643.** All 399 files on audionautix.com inventoried and measured; 54 added, on top of the 53 already in. The rest is modern band, dance, jazz, comedy and carols, playable on the E-0643 page.
 
 ## FT-093 — Far more relic subtypes, each object kind its own, with its own icon
 
