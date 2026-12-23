@@ -69,6 +69,15 @@ Each fill reaches 3:1 against `--sunk`. The `-l` variant is for dark surfaces (3
 
 Star tiers keep icons.css's five colours (bronze, green, blue, purple, gold). The portrait frame reads the same tier colour.
 
+### Rarity: one look for everything with a rarity (D-1103 pts 2094, 2099)
+
+Unit cards, items, lootboxes and anything else with a rarity wear the same look (accepted concept art: `docs/img/concept-art/rarity/`):
+- **Clean, even cream parchment** carries the thing; the rarity is a matte **painted border band** in its colour with a fine inked inner line, and a **watercolour wash** of the same colour behind its picture (a unit's face, an item's icon). Paper and paint: never glossy, never metal, never a flat fill.
+- **Six colours, one per rarity word:** Common warm grey, Uncommon green, Rare blue, Epic purple, Legendary amber gold, Mythic crimson. **Gold leaf** (a thin line on the band's inner edge, small corner flourishes) from Legendary up.
+- **A "+" tier (a half star) is striped:** its band in even diagonal stripes, all running one way, alternating its own word's colour and the next word's (Common+ grey and green, Uncommon+ green and blue, Rare+ blue and purple, Epic+ purple and amber, Legendary+ amber and crimson, Mythic+ crimson and black ink); its wash a soft blend of the two. **Mythic++** is black ink with its lines and lettering in pale gold.
+- **Mythic exists only for items; characters go up to Legendary** (pt 2099), so a unit card never wears Mythic.
+- The thirteen tiers stay as v5 has them (`RARITY`, a unit's tier its star: 1 star Common, 1.5 Common+ ... 7 Mythic++); this look replaces v5's thirteen separate colours (D-0974) on screen.
+
 ### Scale
 
 - **Spacing:** `--s1 4px`, `--s2 8px`, `--s3 12px`, `--s4 16px`, `--s5 24px`, `--s6 32px`. No other gap or padding.
