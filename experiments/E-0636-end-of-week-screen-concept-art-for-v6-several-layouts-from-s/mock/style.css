@@ -13,7 +13,7 @@ header button{background:#2a2632;border:1px solid #4b4458;border-radius:8px;padd
 .fort{position:absolute;inset:0;background:url(img/fort.webp) center/cover;filter:brightness(.36) saturate(.75) hue-rotate(12deg)}
 .panel{background:var(--shade);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
 .top{position:absolute;left:32px;top:20px;display:flex;gap:16px;align-items:baseline}
-.top b{font:700 38px/1 "Spectral SC",serif}.top span{font-size:22px;color:var(--dim)}
+.top b{font:700 38px/1 "Spectral SC",serif}.top>span{font-size:22px;color:var(--dim)}.top .no{font-family:"Source Sans 3",sans-serif}
 .next{background:linear-gradient(#e9bd62,#b98228);color:#2a1a04;border:2px solid #ffe2a0;border-radius:12px;font:700 26px/1 "Spectral SC",serif;padding:18px 30px;min-width:230px}
 .next:hover{filter:brightness(1.08)}
 h2{font:600 21px/1.1 "Spectral SC",serif;margin:0 0 12px;color:var(--ink)}
@@ -29,7 +29,7 @@ h2{font:600 21px/1.1 "Spectral SC",serif;margin:0 0 12px;color:var(--ink)}
 /* faces and cards */
 .f{position:relative;display:inline-block;flex:none;width:var(--w,64px);height:var(--w,64px);border-radius:9px;padding:4px;background:var(--r)}
 .f img{width:100%;height:100%;display:block;object-fit:cover;border-radius:6px;background:var(--paper)}
-.f.off img{filter:grayscale(1) brightness(.6)}
+.f.off img{filter:grayscale(.75) brightness(.92)}
 .f em{color:#fff;white-space:nowrap;position:absolute;left:-4px;bottom:-5px;font:700 14px/1 "Source Sans 3";font-style:normal;background:#1b1720;border:1px solid var(--line);border-radius:6px;padding:3px 6px}
 .f .m{position:absolute;right:-6px;top:-7px;width:26px;height:26px;border-radius:50%;background:#1b1720;border:2px solid currentColor;display:grid;place-items:center}
 .f .m svg{width:16px;height:16px}

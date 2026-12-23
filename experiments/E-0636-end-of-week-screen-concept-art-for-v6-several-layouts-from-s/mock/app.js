@@ -39,7 +39,7 @@ function fixBtn(f) {
   if (!f) return ''; const on = G.s.orders.some(o => o.key === f.key), other = !on && f.unit && G.s.orders.some(o => o.unit === f.unit);
   if (other) return `<div class="chip dim">${U(f.unit).n} is already moving</div>`;
   if (f.t === 'dorm') return `<button class="fix ${on ? 'on' : ''}" data-fix="${f.key}"><img class="g" style="border-radius:7px;object-fit:cover" src="img/b/dormitory.webp" alt=""><span>${on ? 'New beds next week' : 'Buy better beds'}<small>${on ? 'Click to undo' : '400 gold, Morale 0.8 up for all'}</small></span></button>`;
-  const c = f.cost, sm = on ? 'Click to undo' : `${f.good ? cap(f.good) : 'Prestige'} ${f.was} to ${f.gain}${c ? `, ${c.pre ? 'Prestige' : c.good} ${c.was} to ${c.to}` : ''}`;
+  const c = f.cost, sm = on ? 'Click to undo' : `${f.good ? cap(f.good) : 'Prestige'} ${f.was} to ${f.gain}${c && c.was > c.to ? `, ${c.pre ? 'Prestige' : c.good} ${c.was} to ${c.to}` : ''}`;
   return `<button class="fix ${on ? 'on' : ''}" data-fix="${f.key}">${face(f.unit, 46)}<span>${on ? `${U(f.unit).n} moves next week` : moveTxt(f)}<small>${sm}</small></span></button>`;
 }
 const why = t => t.why.unit ? `${face(t.why.unit, 44, t.why.t === 'sick' ? 'bed' : '', { off: t.why.t === 'sick' })}<span>${t.why.text}</span>` : `<span>${t.why.text}</span>`;
@@ -49,10 +49,10 @@ const icon = t => gi(t.good, 'l'), soft = t => t.left > 1;
 const brief = (t, i) => `<article class="tr pop ${soft(t) ? 'soft' : ''}" style="--i:${i + 3}"><div class="row">${icon(t).replace('g l', 'g')}<h3 class="${soft(t) ? 'amber' : 'down'}">${head(t)}</h3></div>${fixBtn(t.fix)}</article>`;
 const trouble = (t, i) => `<article class="tr pop ${soft(t) ? 'soft' : ''}" style="--i:${i + 3}"><div class="row">${icon(t)}<div><h3 class="${soft(t) ? 'amber' : 'down'}">${head(t)}</h3><span class="dim">needs ${t.ask} a week, made ${t.made}</span></div></div><div class="row">${why(t)}</div>${t.fx.length ? `<div class="row wrapr" style="gap:8px" data-drop>${fxs(t)}</div>` : ''}${fixBtn(t.fix)}</article>`;
 const lowest = r => Object.entries(r.low).filter(([, l]) => l.left <= 12).sort((a, b) => a[1].left - b[1].left).slice(0, 3);
-const well = r => { const l = lowest(r); return `<div class="panel pop"><div class="big up" style="font-size:34px">Nothing is running out</div>${l.length ? `<div class="dim" style="margin:12px 0 8px">Next to watch</div><div class="row wrapr">${l.map(([g, x]) => `<span class="chip">${gi(g, 's')}${wks(x.left)}</span>`).join('')}</div>` : '<div style="margin-top:8px">No store is running down.</div>'}</div>`; };
+const well = r => { const l = lowest(r); return `<div class="panel pop"><div class="big up" style="font-size:34px">Nothing is running out</div>${l.length ? `<div class="dim" style="margin:12px 0 8px">Next to watch</div><div class="row wrapr">${l.map(([g, x]) => `<span class="chip">${gi(g, 's')}${cap(g)}: ${wks(x.left)}</span>`).join('')}</div>` : '<div style="margin-top:8px">No store is running down.</div>'}</div>`; };
 const card = (x, w, i) => { const u = U(x.u), s = SK[u.skill] || u.skill; return `<div class="card pop" style="--cw:${w}px;--r:${rar(u)};--i:${i}"><img class="p" src="img/u/${x.u}.webp" alt=""><b>${u.n}</b><span class="lv">${up}${x.lvl}<img src="img/s/${s}.webp" alt="${s}"></span></div>`; };
 const next = '<button class="next" id="next">Next Week</button>';
-const top = r => `<div class="top"><b>Week ${r.week}</b><span>${r.season}</span></div>`;
+const top = r => `<div class="top"><b>Week <span class="no">${r.week}</span></b><span>${r.season}</span></div>`;
 const stuckRow = x => `<div class="row" data-drop>${face(x.u, 52, 'lock')}<span>Morale <b class="down">${x.has}</b>, needs ${x.need}</span><span class="sp row dim" style="gap:7px">${x.why === 'beds' ? 'poor beds' : `no ${x.why} ${gi(x.why, 's')}`}</span></div>`;
 
 function screen(r) {
