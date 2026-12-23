@@ -1,20 +1,24 @@
 // E-0641 mock: the quest board with side quests on it, five layouts of the same content.
 const $ = id => document.getElementById(id), stage = $('stage'), P = k => window.PICS[k];
 const LAY = [['A', 'Mockup']]; // the designer's pick (point 2169); B to E stay below as the options shown first
-const WEEKS = { early: ['Few quests', 9, ['robbers', 'crypt', 'ash'], ['wood']], normal: ['Normal week', 14, ['robbers', 'crypt', 'frost', 'mill', 'ash'], ['beer', 'cook']], full: ['Full week', 18, ['robbers', 'crypt', 'frost', 'mill', 'ash', 'pearl', 'ember'], ['beer', 'loan', 'cook', 'orc']], more: ['Too many side quests', 18, ['robbers', 'crypt', 'frost', 'mill', 'ash', 'pearl'], ['beer', 'loan', 'cook', 'orc', 'wood', 'tools']] };
+const WEEKS = { early: ['Few quests', 9, ['robbers', 'crypt', 'ash'], ['wood']], normal: ['Normal week', 14, ['robbers', 'crypt', 'frost', 'mill', 'ash'], ['beer', 'cook']], full: ['Full week', 18, ['robbers', 'crypt', 'frost', 'mill', 'ash', 'pearl', 'ember'], ['beer', 'loan', 'cook', 'orc']], war: ['Complications', 18, ['frost', 'crypt', 'mill', 'ash', 'pearl', 'ember'], ['war', 'lent', 'woods', 'none']], more: ['Too many side quests', 18, ['robbers', 'crypt', 'frost', 'mill', 'ash', 'pearl'], ['beer', 'loan', 'cook', 'orc', 'wood', 'tools']] };
 // a quest's name, its difficulty's colour and its cell on the 60 x 40 world map
 const Q = { robbers: ["Robbers' Woods", '#5fae4d', 19, 11], crypt: ['The Crypt', '#4a8fd8', 10, 24], frost: ['Frostfang Pass', '#e58a2e', 23, 12], mill: ['Sunken Mill', '#e58a2e', 19, 26], ash: ['Ash Hollow', '#4a8fd8', 9, 17], pearl: ['Pearl Reef', '#e58a2e', 11, 8], ember: ['Ember Lair', '#a562d6', 29, 17] }, FORT = [16, 21];
 // the side quests: v5's kinds (requests.md, captives.md). have = the stock; who = faces that can do it now; near = captives that fit once trained, in weeks
 const SQ = {
   wood: { src: 'office', client: 'The Thatcher', good: 'wood', n: 10, have: 6, pay: 45, wk: 4 },
   beer: { src: 'office', client: 'The Harbourmaster', fac: 'isles', fav: 2, good: 'beer', n: 12, have: 18, pay: 130, wk: 3 },
+  war: { src: 'office', client: 'The War Speaker', fac: 'tribes', fav: 3, foe: 'woods', foefav: 2, good: 'armaments', n: 4, have: 2, pay: 160, wk: 2 },
+  lent: { src: 'office', client: 'The Hunt Warden', skill: 'survival', lv: 5, pay: 125, wk: 4, who: [['hesk', 'Hesk', 5, 125]] },
+  woods: { src: 'office', client: 'The Grove Keeper', fac: 'woods', fav: 2, skill: 'nature', lv: 4, pay: 110, wk: 5, fresh: 1, who: [['ama', 'Ama', 6, 135], ['garrow', 'Garrow', 4, 110]] },
+  none: { src: 'hall', client: 'The Baker', skill: 'cooking', star: 2, pay: 95, wk: 1 },
   tools: { src: 'office', client: 'The Quay Master', good: 'iron-tools', n: 5, have: 9, pay: 150, wk: 1 },
   loan: { src: 'office', client: 'The Hunt Warden', skill: 'survival', lv: 6, pay: 140, wk: 5, fresh: 1, who: [['sten', 'Sten', 7, 160], ['rusk', 'Rusk', 8, 185]] },
   cook: { src: 'hall', client: 'The Mill Owner', skill: 'cooking', star: 2, pay: 95, wk: 2, who: [['mako', 'Mako', 2, 95], ['mags', 'Mags', 2.5, 172]] },
   orc: { src: 'hall', client: 'The Hound Master', fac: 'tribes', fav: 2, skill: 'melee', star: 2.5, race: 1, pay: 184, wk: 5, near: [['grond', 'Grond', 2.5, 184, 2]] },
 };
-const FAC = { isles: ['Southern Isles', '#0f6f74', '#f0c969'], tribes: ['Wolfkin Tribes', '#6d6257', '#cdbba0'] }; // name, banner, paper
-let art = true; let lay = 'A', week = 'full', pick = null, open = null; const done = {};
+const FAC = { isles: ['Southern Isles', '#0f6f74', '#f0c969'], tribes: ['Wolfkin Tribes', '#6d6257', '#cdbba0'], woods: ['Elven Woods', '#2f6b45', '#dce8cc'] }; // name, banner, paper
+let art = true; let lay = 'A', week = 'full', pick = null, open = null; const done = { lent: { u: 'hesk', n: 'Hesk', pay: 125 } };
 const svg = (d, t, c = 'currentColor') => `<svg viewBox="0 0 24 24" role="img" aria-label="${t}"><title>${t}</title><g fill="none" stroke="${c}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">${d}</g></svg>`;
 const coin = '<svg viewBox="0 0 34 34" role="img" aria-label="gold"><circle cx="17" cy="17" r="15" fill="#e8b23f" stroke="#8a5a10" stroke-width="2.5"/><circle cx="17" cy="17" r="9.5" fill="none" stroke="#a8721c" stroke-width="2"/></svg>';
 const glass = svg('<path d="M6 3h12M6 21h12M7 3c0 5 3 6 5 9 2-3 5-4 5-9M7 21c0-5 3-6 5-9 2 3 5 4 5 9"/>', 'weeks left'), chain = '<svg class="chn" viewBox="0 0 32 32" role="img" aria-label="trained captive"><title>trained captive</title><g fill="none"><ellipse cx="16" cy="11" rx="12" ry="7.5" stroke="#23201d" stroke-width="7"/><ellipse cx="16" cy="11" rx="12" ry="7.5" stroke="#98a0a8" stroke-width="3.5"/><circle cx="16" cy="24" r="4.500" stroke="#23201d" stroke-width="5.500"/><circle cx="16" cy="24" r="4.500" stroke="#98a0a8" stroke-width="2.200"/></g></svg>';
@@ -26,10 +30,10 @@ const src = s => `<img class="src" src="${P('b/' + (s.src === 'hall' ? 'brokersh
 const want = s => s.good ? `<span class="want"><img class="g" src="${P('g/' + s.good)}" alt="${s.good}" title="${s.good}"><span class="n">${s.n}</span></span>`
   : `<span class="want">${s.star ? `<span class="ch" title="a trained captive">${chain}</span>` : ''}<img class="g" src="${P('s/' + s.skill)}" alt="${s.skill}" title="${s.skill}">${s.star ? stars(s.star) : `<span class="n">Lv ${s.lv}</span>`}${s.race ? `<img class="g" src="${P('r/orc')}" alt="Orc" title="Orc">` : ''}</span>`;
 const who = (s, id) => { const d = done[id]; if (d && d.u) return `<span class="who">${face(d.u, d.n)}</span>`; if (s.good) return `<span class="who"><span class="have ${s.have >= s.n ? 'ok' : 'low'}" title="in stock">${s.have}/${s.n}</span></span>`;
-  return `<span class="who">${(s.who || []).map(w => face(w[0], w[1])).join('')}${(s.near || []).map(w => `${face(w[0], w[1], 1)}<span class="wk" title="weeks until trained">${chain}${w[4]}</span>`).join('')}</span>`; };
+  if (!s.who && !s.near) return '<span class="who"><span class="nob" title="nobody fits"></span></span>'; return `<span class="who">${(s.who || []).map(w => face(w[0], w[1])).join('')}${(s.near || []).map(w => `${face(w[0], w[1], 1)}<span class="wk" title="weeks until trained">${chain}${w[4]}</span>`).join('')}</span>`; };
 const ready = s => s.good ? s.have >= s.n : !!s.who;
 const paper = s => s.fac ? `style="background:linear-gradient(160deg,${FAC[s.fac][2]},color-mix(in srgb,${FAC[s.fac][2]},#8a6a3c 22%))"` : '';
-const seal = f => `<img src="${P('f/' + f)}" alt="${FAC[f][0]}">`, ribbon = s => s.fac ? `<span class="rib" style="background:${FAC[s.fac][1]}">${seal(s.fac)}${FAC[s.fac][0]}</span>` : '', favour = s => s.fac ? `<span class="fav" title="favour">${seal(s.fac)}+${s.fav}</span>` : '';
+const seal = f => `<img src="${P('f/' + f)}" alt="${FAC[f][0]}">`, ribbon = s => s.fac ? `<span class="rib" style="background:${FAC[s.fac][1]}">${seal(s.fac)}${FAC[s.fac][0]}</span>${s.foe ? `<span class="foe" title="against ${FAC[s.foe][0]}">${seal(s.foe)}</span>` : ''}` : '', favour = s => s.fac ? `<span class="fav" title="favour">${seal(s.fac)}+${s.fav}</span>${s.foe ? `<span class="fav lose" title="favour lost">${seal(s.foe)}−${s.foefav}</span>` : ''}` : '';
 const note = (id, shape) => { const s = SQ[id], d = done[id]; return `<button class="sq ${shape} ${s.src}${ready(s) && !d ? ' ready' : ''}${d ? ' done' : ''}" data-sq="${id}" aria-label="${s.client}" ${paper(s)}><span class="pin"></span>${ribbon(s)}${src(s)}<span class="cl">${s.client}</span>${want(s)}${who(s, id)}<span class="pays"><span class="pay">${coin}${d ? d.pay : s.pay}</span>${favour(s)}</span>${d ? '' : `<span class="wk">${glass}${s.wk}</span>`}${s.fresh && !d ? '<span class="new">NEW</span>' : ''}${d ? svg('<path d="m4 13 5 5L20 6"/>', 'done', '#2f7a35').replace('<svg', '<svg class="tickd"') : ''}</button>`; };
 const box = (x, y, w, h) => `left:${x}px;top:${y}px;width:${w}px;height:${h}px`;
 const poster = k => `<button class="post${pick === k ? ' on' : ''}" data-q="${k}" aria-label="${Q[k][0]}"><img src="${P('p/' + k)}" alt="${Q[k][0]}" width="${window.PSIZE[k][0]}" height="${window.PSIZE[k][1]}">${pick === k ? '<span class="go">Choose Squad</span>' : ''}</button>`;
@@ -50,9 +54,10 @@ function map(qs, x, y, w, h, cx, cy, cw, notes = '') {
   return `<div class="map" style="${box(x, y, w, h)};background-image:url(${P('world')});background-size:${W}px ${H}px;background-position:${ox}px ${oy}px"><svg viewBox="0 0 ${iw} ${ih}" fill="none">${S}</svg>${T}${notes}</div>`;
 }
 const wall = (ids, shape, x, y, w, h, cols, rh) => ids.length ? `<div style="position:absolute;${box(x, y, w, h)};display:grid;grid-template-columns:repeat(${cols},1fr);grid-auto-rows:${rh}px;gap:14px">${ids.map(i => note(i, shape)).join('')}</div>` : '';
+let COL = [1016, 570]; // the right column: its left edge and width
 const DRAW = {
   // the notes hang over the map: two rows hold the usual four, and any more lie over the map's top (D-1103 point 2169)
-  A(q, s) { const rows = Math.min(2, Math.ceil(s.length / 2)), top = 82 + rows * 226; return posters(q, 8, 56, 1000, 844, 3, q.length > 6 ? 384 : 404) + map(q, 1016, rows ? top : 66, 570, 890 - (rows ? top : 66), 18, 21, 34) + wall(s, 'card', 1016, 80, 570, Math.ceil(s.length / 2) * 226 - 22, 2, 204).replace('gap:14px', 'gap:22px 14px'); },
+  A(q, s) { const rows = Math.min(2, Math.ceil(s.length / 2)), top = 82 + rows * 226; return posters(q, 8, 56, 1000, 844, 3, q.length > 6 ? 384 : 404) + map(q, COL[0], rows ? top : 66, COL[1], 890 - (rows ? top : 66), 18, 21, 34) + wall(s, 'card', COL[0], 80, COL[1], Math.ceil(s.length / 2) * 226 - 22, 2, 204).replace('gap:14px', 'gap:22px 14px'); },
   B(q, s) { const c = q.length > 6 ? 4 : 3, w = c * 292 + 20; return posters(q, 12, 56, w, 692, c, 332) + map(q, w + 24, 66, 1600 - w - 38, 672, 20, 21, c > 3 ? 27 : 36) + wall(s, 'ticket', 14, 758, s.length > 2 ? 1572 : 394 * s.length - 14, 126, s.length > 2 ? 4 : s.length, 126); },
   C(q, s) { return posters(q, 12, 56, 966, 844, 3, q.length > 6 ? 384 : 404) + wall(s, 'card', 990, 70, 236, 820, 1, 192) + map(q, 1244, 66, 342, 822, 17, 21, 17); },
   D(q, s) { return posters(q, 12, 56, 1066, 844, 3, q.length > 6 ? 384 : 404) + map(q, 1092, 66, 494, 822, 18, 18, 24, `<div style="position:absolute;left:8px;right:8px;bottom:8px;display:grid;grid-template-columns:repeat(${s.length > 1 ? 2 : 1},1fr);${s.length > 1 ? '' : 'padding:0 120px;'}grid-auto-rows:108px;gap:10px;align-content:end;height:226px">${s.map(i => note(i, 'tag')).join('')}</div>`); },

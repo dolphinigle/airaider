@@ -17,11 +17,11 @@ for k, (im, b) in POST.items():
 put('board', Q3.crop((10, 640, 1050, 930)), q=80)
 put('world', Image.open(f'{P}/map/world.jpg').convert('RGB'), (1800, 1200), 82)
 U = {'nia': 'elf-woman/elemental-magic', 'torv': 'wolfkin-man/polearm', 'sigrid': 'northerner-woman/weapon-and-shield', 'sten': 'northerner-man/survival', 'rusk': 'wolfkin-man/survival', 'odo': 'westerner-man/tailoring', 'kell': 'southerner-man/mining',
-     'hesk': 'orc-man/smithing', 'mira': 'easterner-woman/alchemy', 'bram': 'westerner-man/crafting', 'mags': 'orc-woman/thrall-cooking', 'mako': 'southerner-man/thrall-cooking', 'dorn': 'orc-man/thrall-mining', 'grond': 'orc-man/thrall-melee'}
+     'hesk': 'orc-man/smithing', 'mira': 'easterner-woman/alchemy', 'bram': 'westerner-man/crafting', 'mags': 'orc-woman/thrall-cooking', 'mako': 'southerner-man/thrall-cooking', 'dorn': 'orc-man/thrall-mining', 'grond': 'orc-man/thrall-melee', 'ama': 'southerner-woman/nature', 'garrow': 'northerner-man/nature'}
 for k, f in U.items(): put(f'u/{k}', Image.open(f'{P}/units/{f}-face.webp'), (128, 128), 82)
-for g in 'beer iron-tools wood chains hides'.split(): put(f'g/{g}', Image.open(f'{P}/goods/{g}.png'), (128, 128))
-for s in 'survival cooking melee mining smithing'.split(): put(f's/{s}', Image.open(f'{P}/skills/{s}.png'), (96, 96))
+for g in 'beer iron-tools wood armaments'.split(): put(f'g/{g}', Image.open(f'{P}/goods/{g}.png'), (128, 128))
+for s in 'survival cooking melee nature'.split(): put(f's/{s}', Image.open(f'{P}/skills/{s}.png'), (96, 96))
 put('r/orc', Image.open(f'{P}/traits/race-orc.png'), (96, 96))
-for f in 'isles tribes'.split(): put(f'f/{f}', Image.open(f'{P}/factions/seal-{f}.webp'), (96, 96))
+for f in 'isles tribes woods'.split(): put(f'f/{f}', Image.open(f'{P}/factions/seal-{f}.webp'), (96, 96))
 for b in 'contractsoffice brokershall'.split(): put(f'b/{b}', Image.open(f'{P}/buildings/{b}-t3.jpg'), (160, 160), 80)
 open(f'{H}/pics.js', 'w').write('window.PICS=' + json.dumps(out) + ';\nwindow.PSIZE=' + json.dumps(size) + ';\n'); print(len(out), 'pictures', os.path.getsize(f'{H}/pics.js') // 1024, 'KB', size)
