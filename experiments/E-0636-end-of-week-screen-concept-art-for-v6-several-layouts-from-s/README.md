@@ -80,6 +80,12 @@ The content is approved ("ok looks good"). No headings; icons for where gold cam
 
 Approved (pt 2153), with the change always shown beside Morale, Terror, Control and Defiance. A cold read by Haiku caught two misreadings, fixed: "▲ 7" on a level-up card (now "Lv 7") and "▼ 85" for the week's gold (now "−85").
 
+### Round 7: the pictures (`make-r7.py`, `draw-r7.sh`, `page-r7.py`)
+
+Drawn from the approved mock: `mock/frame.cjs` shoots one fixed week per company (merc: seed 7, week 40; thrall: seed 46, week 66), attached first for layout and content, with two accepted screens (fort-1-busy, midquest-1-fight) for the finish. Shown on the mock page's Pictures tab: R7M (the mock painted), R7M2 (the level-ups much bigger), R7T (thrall company). Haiku's check: every number and sentence right in all three, nobody reads under 20; it finds R7M2 easier at a glance. Off: Corr the catfolk man looks like a wolfkin (R7M, R7M2); R7M2 adds the four names on its cards; in R7T Brugha reads as a man, Selene is ambiguous, and the captives' gate icon looks like pillars. Waiting for the designer's pick; the fixes are drawn as edits on the picked look.
+
+Also found: `buildings/<name>.jpg` is a sheet of four tiers, so the mock had shown four buildings squeezed into one; it now uses `-t3.jpg`.
+
 ## Verdict
 
 ## Next

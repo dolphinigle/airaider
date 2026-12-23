@@ -19,7 +19,7 @@ for e in node('window.NEWS'): # the paper's small news: E-0553's finished pictur
     save(glob.glob(f'{R}/experiments/E-0553*/raw/pics/sn-{e["n"]}.png')[0], f'{H}/img/n/sn-{e["n"]}.webp', (960, 640), 76)
 for g in 'grain bread beer hides boots iron-ore iron-tools soap wood gruel rags lye'.split(): save(f'{P}/goods/{g}.png', f'{H}/img/g/{g}.webp', (112, 112))
 for s in 'magic melee nature cooking alchemy survival tailoring mining smithing crafting artistry intimidation'.split(): save(f'{P}/skills/{s}.png', f'{H}/img/s/{s}.webp', (72, 72))
-for b in 'farm kitchen brewery hunterslodge tailor mine smithy alchemylab workyard atelier bathhouse workshop tavern watchtower disciplineyard thrallmess captiveyard'.split(): save(f'{P}/buildings/{b}.jpg', f'{H}/img/b/{b}.webp', (200, 200), 78)
+for b in 'farm kitchen brewery hunterslodge tailor mine smithy alchemylab workyard atelier bathhouse workshop tavern watchtower disciplineyard thrallmess captiveyard'.split(): save(f'{P}/buildings/{b}-t3.jpg', f'{H}/img/b/{b}.webp', (200, 200), 78)
 save(f'{R}/docs/img/concept-art/hold/final/mixed-T3.jpg', f'{H}/img/fort.webp', (1672, 941), 80); print(len(units), 'units')
 with ProcessPoolExecutor(3) as ex: [f.result() for f in [ex.submit(make, *a) for a in JOBS]]
 import base64 # pics.js: every small picture in one file, so the page publishes as six files (the fort painting stays its own)

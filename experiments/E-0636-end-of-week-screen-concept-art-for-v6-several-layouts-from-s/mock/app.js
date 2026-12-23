@@ -121,11 +121,13 @@ stage.addEventListener('click', e => {
   const n = e.target.closest('[data-news]'); if (n) { openN = +n.dataset.news; return draw(true); }
   if (e.target.closest('[data-close]') && (!e.target.closest('.ncard') || e.target.closest('button'))) { openN = null; draw(true); }
 });
-document.querySelectorAll('[data-view]').forEach(b => b.onclick = () => { view = b.dataset.view; openN = null; draw(true); }); document.querySelectorAll('[data-kind]').forEach(b => b.onclick = () => { kind = b.dataset.kind; start(); });
+document.querySelectorAll('[data-view]').forEach(b => b.onclick = () => { // the pictures sit beside the mockup, on their own tab
+  const art = b.dataset.view === 'art'; $('art').hidden = !art; $('wrap').hidden = document.querySelector('.tools').hidden = document.querySelector('.note').hidden = art; document.querySelectorAll('.seg')[1].hidden = art;
+  if (art) { document.querySelectorAll('[data-view]').forEach(x => x.setAttribute('aria-pressed', x === b)); return; } view = b.dataset.view; openN = null; fit(); draw(true); }); document.querySelectorAll('[data-kind]').forEach(b => b.onclick = () => { kind = b.dataset.kind; start(); });
 addEventListener('keydown', e => { if (e.key === 'Escape' && openN) { openN = null; draw(true); } });
 $('calm').onclick = () => seek(r => !r.trouble.length); $('busy').onclick = () => seek(r => r.trouble.length >= 2 && r.stuck.length > 0); $('skip').onclick = () => { let n = 0; seek(() => ++n >= 10); };
 $('reset').onclick = start; $('full').onclick = () => $('wrap').requestFullscreen && $('wrap').requestFullscreen().catch(() => {});
 new ResizeObserver(fit).observe($('wrap')); document.addEventListener('fullscreenchange', fit); fit();
 start();
-window.MOCK = { get G() { return G; }, draw };
+window.MOCK = { get G() { return G; }, draw, open: (sd, n) => { seed = sd; G = Sim.create(seed, kind); for (let i = 0; i < n; i++) { G.auto(); G.step(); } draw(true); } };
 }
