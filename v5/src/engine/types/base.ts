@@ -210,6 +210,7 @@ export type BaseCommand =
   | { t: 'kinScope'; building: string; all: boolean }         // D-1068: its leans on its own Unknowns only, or on every recruit (Inn) / captive (Captive Market) Unknown
   | { t: 'kinStrength'; building: string; strength: Strength } // D-1068: 80% (Likely), with the Sharp notice 95%, with the Exact notice 99%
   | { t: 'paint'; building: string; tile: number; good: string | null } // D-0549: paint a tile (0-based) with a tile key (D-0871: the good, or "oil/fish" for one of its recipes), or empty it (null); free in the plan phase, outside choices (any tile, any key: checked by base)
+  | { t: 'buyTiles'; tiles: Record<string, number> }            // D-1103 point 2165: tiles at several buildings at once (End week's missing ones), as far as the gold goes (outside the choices)
   | { t: 'buyTile'; building: string }                          // D-0549: one more tile, gold only, copying the last tile's good
   | { t: 'tileMode'; building: string; auto: boolean }           // D-0549: a building's Manual/Auto switch, once the Auto tiles research is bought
   | { t: 'autoTiles'; building: string; level: number }        // D-1103 point 1224: buy the building's own Auto tiles (level 1, at its tier 2) or Auto tiles II (level 2, at its tier 4), gold only

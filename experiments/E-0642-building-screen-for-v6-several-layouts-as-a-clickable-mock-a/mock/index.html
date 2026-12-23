@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building screen mockup</title>
+<meta name="claude:search" content="A clickable mockup of a fantasy management game's building screen in four layouts: a farm and a smithy with production tiles to paint, a tavern and a museum.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Spectral+SC:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="seg" id="look" aria-label="pictures"></div><div class="seg" id="bld" aria-label="buildings"></div><div class="tools"><button id="reset">Start over</button><button id="full">Full screen</button></div></header>
+<main id="wrap"><div id="stage"></div><div id="tip" hidden></div></main>
+<header class="old"><span>Clickable mocks</span><div class="seg" id="lay" aria-label="layouts"></div><span>Tile ideas, set aside</span><div class="seg" id="ideas" aria-label="tile ideas"></div></header>
+<p class="note">On top: drawn pictures of the tiles inside the room, for the farm and the smithy. The buttons below the picture open the earlier clickable mocks: pick a good, then click or drag over tiles; hover anything for its details.</p>
+<script src="pics.js"></script>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="tiles.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

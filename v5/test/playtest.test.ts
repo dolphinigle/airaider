@@ -341,6 +341,7 @@ describe('E-0042 playtest round 6 fixes', () => {
     expect(end().label).toMatch(/vegetables [\d.]+ of [\d.]+/);
     // no cascade: with Meat served and meat short, vegetables still draw only their own X (D-0927: each item its own; meat out moves nothing)
     s.base.flows = {};
+    s.stock.meat = 100; // the Meat upgrade pays meat (D-1103 point 2163)
     s.stock.planks = 100; s.stock.furniture = 100; s.stock.hides = 1 / goodValue('hides'); // 1 WP of hides (D-1103 point 977: a unit is 0.379 WP now); D-1103 points 619, 622: the Mess Hall's T2 step pays wood + hides (the Halls line); planks and furniture for the toggle
     run(s, [{ t: 'buy', building: 'Mess Hall', node: 't2' }, { t: 'buy', building: 'Mess Hall', node: 'toggle:Meat' }]); // D-1136: meat, a Food T2 good (was fruit)
     s.stock.hides = 0; // the step's hides only: no Quarters served here

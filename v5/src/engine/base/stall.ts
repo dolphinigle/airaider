@@ -91,7 +91,7 @@ export function stallTopUp(s: GameState, c: Cost): StallTopUp | null {
   if (!stallSelling(s) || s.gold < 0 || !prestigeCovers(c.prestige, prestigeFree(s))) return null;
   const lack = new Map<string, number>();
   const want = (good: string, units: number): void => { const m = units - (s.stock[good] ?? 0); if (m * goodValue(good) > 1e-9) lack.set(good, Math.max(lack.get(good) ?? 0, m)); };
-  for (const { good, units } of materialUnits(c.materials, c.wp)) want(good, units);
+  for (const { good, units } of materialUnits(c)) want(good, units);
   if (!lack.size) return null;
   const goods: TopUpGood[] = [];
   for (const [good, units] of lack) {
