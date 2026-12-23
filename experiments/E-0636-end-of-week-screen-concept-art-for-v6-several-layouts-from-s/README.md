@@ -78,6 +78,8 @@ Then (pt 2151): each with a bar to its next goal, the level the average will be 
 
 The content is approved ("ok looks good"). No headings; icons for where gold came from and went; an hourglass with a number for weeks; a padlocked face with its Morale or Terror; a shortage's cause as pictures (the building, the face in bed, the snowflake, the building that uses more). About 8 (mercs) and 11 (thralls) words a week are left beside the comments. Once the designer agrees, it is drawn as the concept picture.
 
+Approved (pt 2153), with the change always shown beside Morale, Terror, Control and Defiance. A cold read by Haiku caught two misreadings, fixed: "▲ 7" on a level-up card (now "Lv 7") and "▼ 85" for the week's gold (now "−85").
+
 ## Verdict
 
 ## Next

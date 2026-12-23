@@ -17,7 +17,7 @@ function line(p, w, h) { // the gold line: first and last value written out
   const lo = Math.min(...p), hi = Math.max(...p), X = i => 8 + i * (w - 16) / (p.length - 1), Y = v => h - 10 - (v - lo) / (hi - lo || 1) * (h - 22), d = p.map((v, i) => `${i ? 'L' : 'M'}${X(i).toFixed(1)} ${Y(v).toFixed(1)}`).join('');
   return `<svg width="${w}" height="${h}" role="img" aria-label="Gold held, last ${p.length} weeks"><path d="${d}L${X(p.length - 1)} ${h}L8 ${h}Z" fill="rgba(232,178,63,.2)"/><path d="${d}" fill="none" stroke="#f0c25a" stroke-width="3.5" stroke-linejoin="round"/><circle cx="${X(p.length - 1)}" cy="${Y(p.at(-1))}" r="6" fill="#fff2cf"/></svg>`;
 }
-const net = (g, px = 46) => `<span class="big ${g.net < 0 ? 'down' : 'up'}" style="font-size:${px}px">${g.net < 0 ? dn : up}${num(g.net)}</span>`;
+const net = (g, px = 46) => `<span class="big ${g.net < 0 ? 'down' : 'up'}" style="font-size:${px}px">${g.net < 0 ? '−' : '+'}${num(g.net)}</span>`;
 // ---- icons in place of words; a word stays in the title and the alt for a screen reader
 const ic = (d, c, t, w = 28) => `<svg class="ic" width="${w}" height="${w}" viewBox="0 0 24 24" role="img" aria-label="${t}"><title>${t}</title><g fill="none" stroke="${c}" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">${d}</g></svg>`;
 const I = {
@@ -30,13 +30,15 @@ const I = {
   snow: (w) => ic('<path d="M12 2v20M3.3 7l17.4 10M20.7 7 3.3 17M9.5 3.5 12 6l2.5-2.5M9.5 20.5 12 18l2.5 2.5"/>', '#bfe3ff', 'Winter', w), go: (w) => ic('<path d="M3 12h16M13 6l6 6-6 6"/>', '#ddd5c6', 'to', w), tick: (w) => ic('<path d="m4 13 5 5L20 6"/>', '#8fd97f', 'trained', w), bed: (w) => ic('<path d="M2 5v14M2 15h20v4M22 15c0-4-2-5-5-5h-6v5M5.5 11.5h2"/>', '#ff8f7d', 'poor beds', w),
 };
 const left = (n, w = 24) => `<span class="wk">${I.glass(w)}<b>${Math.max(0, Math.ceil(n))}</b></span>`; // an hourglass and a number: weeks
-const bi = (b, h = 50) => `<img class="bld" src="img/b/${b}.webp" alt="${b}" style="height:${h}px">`, BP = { lodge: 'hunterslodge', lab: 'alchemylab', yard: 'workyard' }, bp = id => BP[id] || id;
+const bi = (b, h = 62) => `<img class="bld" src="img/b/${b}.webp" alt="${b}" style="height:${h}px">`, BP = { lodge: 'hunterslodge', lab: 'alchemylab', yard: 'workyard' }, bp = id => BP[id] || id;
 function flow(g) {
   const rows = [['quest', g.quest, 1], ['trade', g.trade, 1], ['pens', g.caps, 1], ['wages', g.wages, 0], ['heal', g.heal, 0], ['build', g.spent, 0]].filter(r => r[1] || r[0] === 'quest'), mx = Math.max(...rows.map(r => r[1]));
   return `<div class="flow">${rows.map(([k, v, inn]) => `${I[k]()}<i style="width:${v / mx * 100}%;background:${inn ? '#6db35f' : '#cf6a56'}"></i><span class="n">${v}</span>`).join('')}</div>`;
 }
 const goldPanel = (r, t) => { const f = r.trouble.find(x => x.kind === 'gold'); return `<section class="panel pop"><div class="row">${coin}${net(r.gold)}<span class="sp" style="font-size:25px;font-weight:600">${num(r.gold.now)}</span></div>${flow(r.gold)}<div class="row" style="margin-top:14px" data-drop>${line(r.gold.hist, f ? 270 : 358, 72)}${f ? `<span class="amber sp">${left(f.left, 28)}</span>` : ''}</div>${say(t.gold)}</section>`; };
-const goal = (icon, now, next, d, end, col, lt) => { const nx = next || now, lo = Math.min(now, now - d), hi = Math.max(now, Math.min(nx, now - d)); return `<div class="goal"><div class="row">${icon}<b style="font-size:25px">${now}</b>${next ? `<span class="dim" style="font-size:20px;margin-left:-6px">/ ${next}</span>` : ''}${Math.abs(d) >= 0.05 ? `<b class="sp ${d > 0 ? 'up' : 'down'}">${d > 0 ? up : dn}${+Math.abs(d).toFixed(1)}</b>` : ''}</div><div class="row" style="margin-top:8px"><div class="gauge" style="flex:1"><i style="width:${lo / nx * 100}%;background:${col}"></i><i style="left:${lo / nx * 100}%;width:${(hi - lo) / nx * 100}%;background:${d < 0 ? '#ff8f7d' : lt}"></i></div>${end}</div></div>`; };
+// a change, always shown: green when it is good for the company, red when bad, grey when nothing moved
+const delta = (d, good = d > 0) => (Math.abs(d) < 0.05 ? '<b class="dl dim">0</b>' : `<b class="dl ${good ? 'up' : 'down'}"><span class="ar ${d > 0 ? 'u' : 'd'}" style="border-${d > 0 ? 'bottom' : 'top'}-color:currentColor"></span>${+Math.abs(d).toFixed(1)}</b>`);
+const goal = (icon, now, next, d, end, col, lt) => { const nx = next || now, lo = Math.min(now, now - d), hi = Math.max(now, Math.min(nx, now - d)); return `<div class="goal"><div class="row">${icon}<b style="font-size:25px">${now}</b>${next ? `<span class="dim" style="font-size:20px;margin-left:-6px">/ ${next}</span>` : ''}<span class="sp">${delta(d)}</span></div><div class="row" style="margin-top:8px"><div class="gauge" style="flex:1"><i style="width:${lo / nx * 100}%;background:${col}"></i><i style="left:${lo / nx * 100}%;width:${(hi - lo) / nx * 100}%;background:${d < 0 ? '#ff8f7d' : lt}"></i></div>${end}</div></div>`; };
 const pre = r => { const p = r.prestige; return `${p.prize ? `<div class="row prize">${I.chest(34)}<b>${p.prize}</b></div>` : ''}${goal(gem, p.now, p.next, p.gain, `${I.chest(28)}${left(p.prizeIn)}`, '#8a62e0', '#d5bdff')}`; };
 const total = r => { const g = (x, i, c, l) => goal(i, x.now, x.next, x.d, x.next ? `<b class="lvb">Lv ${x.lvl}</b>` : '', c, l), t = r.mood.terror; return `<section class="panel pop" style="--i:2;display:grid;gap:15px">${g(r.mood.morale, I.mood(34), '#d79a35', '#ffe0a0')}${t ? g(t, I.terror(34), '#b8473a', '#ffb3a3') : ''}</section>`; };
 const soft = t => t.left > 1;
@@ -48,12 +50,12 @@ function cause(t) { // why it runs out, in pictures
   if (w.t === 'more') return `${bi(w.by)}<span class="ar d" style="font-size:24px;transform:rotate(180deg);border-top-color:#ffc45c"></span>${gi(t.good, 's')}`;
   if (w.t === 'grew') return `${f(w.unit)}<span class="ar d" style="font-size:24px;transform:rotate(180deg);border-top-color:#ffc45c"></span>${gi(t.good, 's')}`;
   if (w.t === 'tools') return `${at}<span class="none">${gi(G.kind === 'x' ? '' : 'iron tools')}</span>`;
-  return `${at}${w.at.length ? w.at.slice(0, 3).map(i => f(i)).join('') : '<b class="down" style="font-size:26px">0</b>'}`;
+  return `${at}${w.at.length ? w.at.slice(0, 3).map(i => face(i, w.at.length > 2 ? 42 : 50, '', { lvl: false })).join('') : '<b class="down" style="font-size:26px">0</b>'}`;
 }
 const trouble = (t, i, say1) => `<article class="tr pop ${soft(t) ? 'soft' : ''}" style="--i:${i + 3}"><div class="row"><span class="${t.left <= 0 ? 'none' : ''}">${gi(t.good, 'l')}</span><div class="big2 ${soft(t) ? 'amber' : 'down'}">${t.left <= 0 ? '0' : left(t.left, 30)}</div><div class="made"><div class="gauge" style="height:12px"><i style="width:${Math.min(100, t.made / t.ask * 100)}%;background:#6db35f"></i></div><span>${t.made} <span class="dim">/ ${t.ask}</span></span></div><span class="sp row" style="gap:9px">${cause(t)}</span></div>${say1}</article>`;
 const mini = (g, l) => `<span class="chip">${gi(g, 's')}${l <= 0 ? '<b class="down">0</b>' : left(l, 20)}</span>`;
 const well = (r, t) => { const l = Object.entries(r.low).filter(([, x]) => x.left <= 12).sort((a, b) => a[1].left - b[1].left).slice(0, 4); return l.length || t.calm ? `<div class="panel pop">${l.length ? `<div class="row wrapr" style="gap:9px">${l.map(([g, x]) => mini(g, x.left)).join('')}</div>` : ''}${say(t.calm)}</div>` : ''; };
-const card = (x, w, i) => { const u = U(x.u); return `<div class="card pop" style="--cw:${w}px;--r:${rar(u)};--i:${i}"><img class="p" src="img/u/${x.u}.webp" alt="${u.n}"><span class="lv">${up}${x.lvl}</span></div>`; };
+const card = (x, w, i) => { const u = U(x.u); return `<div class="card pop" style="--cw:${w}px;--lf:${w < 90 ? 18 : 23}px;--r:${rar(u)};--i:${i}"><img class="p" src="img/u/${x.u}.webp" alt="${u.n}"><span class="lv">${up}Lv ${x.lvl}</span></div>`; };
 const next = '<button class="next" id="next">Next Week</button>';
 const top = r => `<div class="top"><b>Week <span class="no">${r.week}</span></b></div>`;
 const stuckOne = x => { const t = U(x.u).thrall; return `<div class="row stuck" data-drop>${face(x.u, 54, 'lock')}${t ? I.terror(26) : I.mood(26)}<span><b class="down">${Math.floor(x.has)}</b> <span class="dim">/ ${x.need}</span></span>${x.why === 'beds' ? (t ? '' : I.bed(28)) : x.why === 'control' ? I.control(28) : `<span class="none">${gi(x.why, 's')}</span>`}</div>`; };
@@ -77,8 +79,8 @@ function talk(r) {
   return (talkOf = out);
 }
 function controlPanel(r, t) {
-  const c = r.control, mx = Math.max(c.now, c.defiance) * 1.04, short = c.ratio < 1, d = c.defiance - c.was.defiance, e = c.now - c.was.now, dl = (x, good) => (x ? `<small class="${(x > 0) === good ? 'up' : 'down'}">${x > 0 ? '+' : '−'}${Math.abs(x)}</small>` : '');
-  return `<section class="panel pop ${short ? 'alarm' : ''}" style="--i:3"><div class="flow" style="margin:0">${I.control(34)}<i style="width:${c.now / mx * 100}%;background:${short ? '#ff8f7d' : '#6db35f'}"></i><span class="n">${dl(e, true)} ${c.now}</span>${I.defy(34)}<i style="width:${c.defiance / mx * 100}%;background:#b58a5a"></i><span class="n">${dl(d, false)} ${c.defiance}</span></div>${short || c.away ? `<div class="row" style="margin-top:12px">${c.away ? `${face(c.away, 50, 'bed', { off: true, lvl: false })}${left(c.weeks)}` : ''}${short ? `<span class="sp row" style="gap:8px">${I.terror(30)}<b class="down" style="font-size:22px">${dn}${100 - Math.floor(c.ratio * 100)}%</b></span>` : ''}</div>` : ''}${say(t.control)}</section>`;
+  const c = r.control, mx = Math.max(c.now, c.defiance) * 1.04, short = c.ratio < 1, d = c.defiance - c.was.defiance, e = c.now - c.was.now;
+  return `<section class="panel pop ${short ? 'alarm' : ''}" style="--i:3"><div class="flow" style="margin:0">${I.control(34)}<i style="width:${c.now / mx * 100}%;background:${short ? '#ff8f7d' : '#6db35f'}"></i><span class="n2"><b>${c.now}</b>${delta(e)}</span>${I.defy(34)}<i style="width:${c.defiance / mx * 100}%;background:#b58a5a"></i><span class="n2"><b>${c.defiance}</b>${delta(d, d < 0)}</span></div>${short || c.away ? `<div class="row" style="margin-top:12px">${c.away ? `${face(c.away, 50, 'bed', { off: true, lvl: false })}${left(c.weeks)}` : ''}${short ? `<span class="sp row" style="gap:8px">${I.terror(30)}<b class="down" style="font-size:22px">${dn}${100 - Math.floor(c.ratio * 100)}%</b></span>` : ''}</div>` : ''}${say(t.control)}</section>`;
 }
 function captivePanel(r, t) {
   const C = r.captives, ready = C.list.filter(c => c.done >= c.need), tr = C.list.filter(c => c.done < c.need).sort((a, b) => (a.need - a.done) - (b.need - b.done)); let sum = 0;
@@ -89,8 +91,8 @@ function captivePanel(r, t) {
 function screen(r) {
   const t = talk(r), n = r.ups.length, w = n <= 4 ? 140 : n <= 8 ? 116 : n <= 12 ? 92 : 78, st = r.stuck.slice(0, 6), th = G.kind === 'thrall', all = r.trouble.filter(x => x.kind === 'good'), T = all.slice(0, th ? 2 : 4), rest = all.slice(T.length), close = r.soon.slice(0, 8);
   return `${top(r)}<div class="A"><div class="col">${goldPanel(r, t)}<section class="panel pop" style="--i:1">${pre(r)}${say(t.prize)}</section>${total(r)}</div>
-  <div class="col">${n ? `<section class="panel pop glow" style="--i:2"><div class="row wrapr" style="gap:12px;align-items:start">${r.ups.map((x, i) => card(x, w, i + 3)).join('')}</div>${say(t.level)}</section>` : ''}
-    ${close.length ? `<section class="panel pop" style="--i:3" data-drop><div class="row wrapr" style="gap:16px">${close.map(x => `<span class="near">${face(x.u, 60)}<i><b style="width:${x.xp}%"></b></i></span>`).join('')}</div></section>` : ''}
+  <div class="col">${n ? `<section class="panel pop glow" style="--i:2"><div class="row wrapr" style="gap:12px;align-items:start;justify-content:center">${r.ups.map((x, i) => card(x, w, i + 3)).join('')}</div>${say(t.level)}</section>` : ''}
+    ${close.length ? `<section class="panel pop" style="--i:3" data-drop><div class="row wrapr" style="gap:16px;justify-content:center">${close.map(x => `<span class="near">${face(x.u, 60)}<i><b style="width:${x.xp}%"></b></i></span>`).join('')}</div></section>` : ''}
     ${st.length ? `<section class="panel pop" style="--i:4"><div class="stucks">${st.map(stuckOne).join('')}</div>${say(t.held)}</section>` : ''}</div>
   <div class="col">${th ? controlPanel(r, t) + captivePanel(r, t) : ''}${T.length ? T.map((x, i) => trouble(x, i, i ? '' : say(t.short))).join('') : well(r, t)}${rest.length ? `<div class="row wrapr" style="gap:9px">${rest.map(x => mini(x.good, x.left)).join('')}</div>` : ''}<div style="margin-top:auto;text-align:right">${next}</div></div></div>`;
 }
@@ -104,7 +106,7 @@ function paper() {
 function draw(still) {
   const r = G.s.report, m = r.moment && ackd !== r.week;
   const pics = h => h.replace(/img\/[bugcsn]\/[\w-]+\.webp/g, p => (window.PICS || {})[p] || p); // the page ships its pictures in pics.js
-  stage.innerHTML = pics(`<div class="fort"></div>${view === 'paper' ? paper() : screen(r)}${m && view === 'week' ? `<button class="moment" id="moment"><img src="img/c/${r.moment.u}.webp" alt=""><b>${U(r.moment.u).n}</b><b>${up}${r.moment.lvl}</b></button>` : ''}`);
+  stage.innerHTML = pics(`<div class="fort"></div>${view === 'paper' ? paper() : screen(r)}${m && view === 'week' ? `<button class="moment" id="moment"><img src="img/c/${r.moment.u}.webp" alt=""><b>${U(r.moment.u).n}</b><b>${up}Lv ${r.moment.lvl}</b></button>` : ''}`);
   for (const c of stage.querySelectorAll('.col')) { const d = [...c.querySelectorAll('[data-drop]')]; while (d.length && c.scrollHeight > c.clientHeight + 2) d.pop().remove(); for (const p of c.querySelectorAll('.panel')) if (p.querySelector('.stucks') && !p.querySelector('.stuck')) p.remove(); } // a crowded week drops its least important rows
   document.querySelectorAll('[data-view],[data-kind]').forEach(b => b.setAttribute('aria-pressed', b.dataset.view ? b.dataset.view === view : b.dataset.kind === kind));
   if (still) stage.querySelectorAll('.pop').forEach(e => e.classList.remove('pop'));
