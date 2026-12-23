@@ -1,0 +1,359 @@
+[
+{
+"row": "Two factions start a conflict or an alliance",
+"words": "a trade alliance starts between the Northern Jarldom and the Eastern Empire",
+"cast": "nobody named",
+"thing": "Northern Jarldom + Eastern Empire + trade alliance",
+"ev": "nobody named"
+},
+{
+"row": "Two factions start a conflict or an alliance",
+"words": "a trade alliance starts between the Eastern Empire and the Elven Woods",
+"cast": "nobody named",
+"thing": "Eastern Empire + Elven Woods + trade alliance",
+"ev": "nobody named"
+},
+{
+"row": "A conflict or an alliance ends",
+"words": "a military alliance of the Eastern Empire has ended",
+"cast": "nobody named",
+"thing": "Eastern Empire / A military alliance (their armies fight side by side)",
+"ev": "nobody named"
+},
+{
+"row": "A conflict or an alliance ends",
+"words": "a military alliance of the Southern Isles has ended",
+"cast": "nobody named",
+"thing": "Southern Isles / A military alliance (their armies fight side by side)",
+"ev": "nobody named"
+},
+{
+"row": "A faction may start raiding us",
+"words": "the Catfolk Bazaar turns against us for the first time, because we owe it too much",
+"cast": "nobody named",
+"thing": "Catfolk Bazaar",
+"ev": "nobody named"
+},
+{
+"row": "A building grows a step",
+"words": "Our Bunkhouse has grown into a Barracks: Stone walls and a locker for every blade.",
+"cast": "nobody named",
+"thing": "Dormitory",
+"ev": "nobody named"
+},
+{
+"row": "A new building stands",
+"words": "Our Mine is built: Open cuts in the hillside. The miner works there; it makes stone, ore, salt, coal, gems.",
+"cast": "nobody named",
+"thing": "Mine",
+"ev": "nobody named"
+},
+{
+"row": "We make something for the first time",
+"words": "Our people have made bread for the first time.",
+"cast": "nobody named",
+"thing": "bread",
+"ev": "nobody named"
+},
+{
+"row": "A building grows a step",
+"words": "Our Curio Room has grown into a Reliquary Hall: Glass cases and a keeper who knows them all.",
+"cast": "nobody named",
+"thing": "Reliquary",
+"ev": "nobody named"
+},
+{
+"row": "The rare ones",
+"words": "{A}, a merc, discovers that {B}, a thrall of ours, is family. The game says nothing of their traits or trades.",
+"cast": "{A} a woman merc, {B} a man thrall",
+"thing": "family in chains",
+"ev": "{A} a woman merc, {B} a man thrall"
+},
+{
+"row": "The two that happen most",
+"words": "{A} and {B} have become friends. The game says nothing of their traits or trades.",
+"cast": "{A} a man merc, {B} a man merc",
+"thing": "friends",
+"ev": "{A} a man merc, {B} a man merc"
+},
+{
+"row": "The other ties",
+"words": "{A} and {B} were enemies, and make peace this week. The game says nothing of their traits or trades.",
+"cast": "{A} a man merc, {B} a man merc",
+"thing": "making peace",
+"ev": "{A} a man merc, {B} a man merc"
+},
+{
+"row": "The rare ones",
+"words": "{A} and {B} had broken up, and are together again. The game says nothing of their traits or trades.",
+"cast": "{A} a man merc, {B} a man merc",
+"thing": "back together",
+"ev": "{A} a man merc, {B} a man merc"
+},
+{
+"row": "A merc walks out",
+"words": "There has been no drink for the mercs for weeks, and {A} has left the company for good because of it.",
+"cast": "{A} a woman merc",
+"thing": "no drink",
+"ev": "{A} a woman merc"
+},
+{
+"row": "A captive becomes a thrall, by disposition",
+"words": "{A} was our captive and is a thrall of ours from today. Her disposition: violent.",
+"cast": "{A} a woman, our captive until today",
+"thing": "Violent",
+"ev": "{A} a woman, our captive until today"
+},
+{
+"row": "We send a merc away",
+"words": "We have let {A} go; she leaves the company today, in peace. The text gives no reason (the player decided it).",
+"cast": "{A} a woman merc",
+"thing": "",
+"ev": "{A} a woman merc"
+},
+{
+"row": "A merc joins, by what they were before",
+"words": "{A}, who was an entertainer before, has joined us as a merc.",
+"cast": "{A} a man merc",
+"thing": "Entertainer",
+"ev": "{A} a man merc"
+},
+{
+"row": "A wound has healed",
+"words": "{A}'s hurt head has healed.",
+"cast": "{A} a man; the text must fit a merc and a thrall",
+"thing": "head",
+"ev": "{A} a man; the text must fit a merc and a thrall"
+},
+{
+"row": "A nickname for 20 years with us",
+"words": "{A} has been with our company for twenty years, longer than almost anyone, and has earned a nickname. Never say the name; the game prints it.",
+"cast": "{A} a man merc",
+"thing": "",
+"ev": "{A} a man merc"
+},
+{
+"row": "A nickname for mastering a skill (level 20)",
+"words": "{A} has mastered Crafting and is as good at it as anybody alive, so people have given her a nickname. Never say the name; the game prints it.",
+"cast": "{A} a woman; the text must fit a merc and a thrall",
+"thing": "Crafting",
+"ev": "{A} a woman; the text must fit a merc and a thrall"
+},
+{
+"row": "Somebody comes home hurt",
+"words": "{A} came home from the quest with a wound, one that nearly killed him. Never say which part of the body.",
+"cast": "{A} a man merc",
+"thing": "5★",
+"ev": "{A} a man merc"
+},
+{
+"row": "The first time we beat each enemy",
+"words": "The squad has beaten mermen for the first time.",
+"cast": "our squad, nobody named",
+"thing": "Mermen",
+"ev": "our squad, nobody named"
+},
+{
+"row": "The raiders attack this week",
+"words": "The wild beasts that were sighted weeks ago reach our fort this week. It is the last chance to fight them off. Show them out in the country, close now.",
+"cast": "nobody named",
+"thing": "wild beasts",
+"ev": "nobody named"
+},
+{
+"row": "The squad brings home something rare (4★ and 5★ only)",
+"words": "The squad has brought news from the quest: a very great fighter is ready to join us.",
+"cast": "our squad, nobody named",
+"thing": "news of a recruit",
+"ev": "our squad, nobody named"
+},
+{
+"row": "A merc or a thrall comes home from a loan, by the skill they were asked for",
+"words": "Somebody outside borrowed {A} for a week because they needed somebody good at Nature. She is home again. The game prints who it was and the pay.",
+"cast": "{A} ours, a woman; the text must fit a merc and a thrall",
+"thing": "Nature",
+"ev": "{A} ours, a woman; the text must fit a merc and a thrall"
+},
+{
+"row": "We deliver the goods somebody needed, by who made them",
+"words": "Somebody asked for goods of the kind our Scriptorium makes (parchment, ink, books, tomes: do not say which), and we have delivered them. The game prints the buyer, the goods and the pay.",
+"cast": "our people, nobody named",
+"thing": "Scriptorium",
+"ev": "our people, nobody named"
+},
+{
+"row": "A captive is handed over to a buyer",
+"words": "A buyer asked us for a captive like {A}, and takes him along today. The game prints the buyer and the pay.",
+"cast": "{A} a man, our captive",
+"thing": "",
+"ev": "{A} a man, our captive"
+},
+{
+"row": "A merc or a thrall comes home from a loan, by the skill they were asked for",
+"words": "Somebody outside borrowed {A} for a week because they needed somebody good at Athletics. He is home again. The game prints who it was and the pay.",
+"cast": "{A} ours, a man; the text must fit a merc and a thrall",
+"thing": "Athletics",
+"ev": "{A} ours, a man; the text must fit a merc and a thrall"
+},
+{
+"row": "A gift, again",
+"words": "The Dragon Throne likes us and has sent us a gift again, not the first (the game prints what it is: say only a gift, a chest or a parcel). Proud dragonkin houses carved into a mountain, full of forges, fire shrines and vaults. The Hoardlord rules because that vault is the deepest. Requests come through an appraiser, who writes down the price of everything.",
+"cast": "nobody named",
+"thing": "Dragon Throne",
+"ev": "nobody named"
+},
+{
+"row": "Favour falls under −10 again: they may raid us",
+"words": "The Northern Jarldom has turned against us again, not for the first time, and may raid us from now on. A cold mountain city ruled by its Jarl from a great timber hall. Its people are sailors, soldiers and fighters who settle quarrels with steel and keep their word. The Jarl sends a shieldbearer with each request, and pays in silver and in young fighters who want to see the world.",
+"cast": "nobody named",
+"thing": "Northern Jarldom",
+"ev": "nobody named"
+},
+{
+"row": "Our fame slips, but our name still holds (grace left)",
+"words": "We are talked about a little less than before. Our name still holds, but one small sign shows that it is starting to fade.",
+"cast": "nobody named",
+"thing": "",
+"ev": "nobody named"
+},
+{
+"row": "Favour is back over 10: they give us work again",
+"words": "The Catfolk Bazaar likes us again, and will give us work again. A huge market at a desert oasis, where caravans stop and anything can be bought. The Bazaar Master takes a cut of every deal and knows every secret in it. A fence brings the jobs, quietly, usually after dark.",
+"cast": "nobody named",
+"thing": "Catfolk Bazaar",
+"ev": "nobody named"
+},
+{
+"row": "A week without food or drink",
+"words": "There was no food in our stores this week and everybody went hungry.",
+"cast": "nobody named",
+"thing": "food",
+"ev": "nobody named"
+},
+{
+"row": "Winter arrives, spring arrives",
+"words": "Winter arrives, in any land. For the next weeks our Farm grows no food and the Market is shut.",
+"cast": "nobody named",
+"thing": "winter",
+"ev": "nobody named"
+},
+{
+"row": "The new year",
+"words": "The first day of the new year, in our fort: winter is just over and spring begins.",
+"cast": "nobody named",
+"thing": "",
+"ev": "nobody named"
+},
+{
+"row": "Summer and autumn begin",
+"words": "Summer begins, in any land. An ordinary day in the fort.",
+"cast": "nobody named",
+"thing": "summer",
+"ev": "nobody named"
+},
+{
+"row": "A new building stands",
+"words": "Our Bathhouse is built",
+"cast": "",
+"thing": "Bathhouse",
+"ev": "nobody named"
+},
+{
+"row": "We make something for the first time",
+"words": "cheese",
+"cast": "",
+"thing": "cheese",
+"ev": "nobody named"
+},
+{
+"row": "The two that happen most",
+"words": "{A} and {B} have become friends",
+"cast": "{A} a man merc, {B} a woman merc",
+"thing": "friends",
+"ev": "{A} a man merc, {B} a woman merc"
+},
+{
+"row": "The other ties",
+"words": "{A} and {B} have fallen in love",
+"cast": "{A} a woman merc, {B} a man merc",
+"thing": "falling in love",
+"ev": "{A} a woman merc, {B} a man merc"
+},
+{
+"row": "A merc joins, by what they were before",
+"words": "farmer before",
+"cast": "{A} a man",
+"thing": "Farmer",
+"ev": "{A} a man merc"
+},
+{
+"row": "A captive becomes a thrall, by disposition",
+"words": "captured noble",
+"cast": "{A} a woman",
+"thing": "Captured noble",
+"ev": "{A} a woman, our captive until today"
+},
+{
+"row": "A nickname for mastering a skill (level 20)",
+"words": "mastered Doctor",
+"cast": "{A} a man",
+"thing": "Doctor",
+"ev": "{A} a man; the text must fit a merc and a thrall"
+},
+{
+"row": "Somebody comes home hurt",
+"words": "a very bad one",
+"cast": "{A} a woman",
+"thing": "4★",
+"ev": "{A} a woman merc"
+},
+{
+"row": "The first time we beat each enemy",
+"words": "dragons",
+"cast": "",
+"thing": "Dragons",
+"ev": "our squad, nobody named"
+},
+{
+"row": "A merc or a thrall comes home from a loan, by the skill they were asked for",
+"words": "good at Cooking",
+"cast": "{A} a woman",
+"thing": "Cooking",
+"ev": "{A} ours, a woman; the text must fit a merc and a thrall"
+},
+{
+"row": "We deliver the goods somebody needed, by who made them",
+"words": "our Smithy",
+"cast": "",
+"thing": "Smithy",
+"ev": "our people, nobody named"
+},
+{
+"row": "Our fame drops a step (no grace left)",
+"words": "less famous",
+"cast": "",
+"thing": "",
+"ev": "nobody named"
+},
+{
+"row": "Favour falls under 10: no more work from them",
+"words": "Northern Jarldom",
+"cast": "",
+"thing": "Northern Jarldom",
+"ev": "nobody named"
+},
+{
+"row": "Summer and autumn begin",
+"words": "Autumn begins",
+"cast": "",
+"thing": "autumn",
+"ev": "nobody named"
+},
+{
+"row": "A week without food or drink",
+"words": "no food",
+"cast": "",
+"thing": "food",
+"ev": "nobody named"
+}
+]

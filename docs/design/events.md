@@ -314,6 +314,8 @@ What surely follows from what the player did or the week brought: a building sta
 
 ### How events are made now (E-0553)
 
+**Phase 1 is finished (2026-12-23, D-1103 point 2069):** every event has its text, 23,678 stories, in `experiments/E-0553-*/table/final/` (`four.jsonl`, `one.jsonl`, `fame.jsonl`). The art prompts are next.
+
 **The pipeline from point 1750 on (the designer: "you should start with event concepts ONLY. once we have that table fixed THEN..."; replaces the one-pass deal-and-write below).** Each phase reads only the phase before it, and each runs: a pilot of the real script, my own read and statistics, the designer's OK, then the bulk (point 1742).
 1. **The event table** (written from scratch by the writer; nothing dealt, the old events not carried over): ID, star, good or bad, triggers (at most three, from "Every trigger"), cast (merc or thrall roles), effects (reward rows summed to the star), the event's general line (what the in-game AI is given), and **four variations**, each with its who (the four versions above), title and card text (the text shown with the AI off, and retold by the AI when on). No family, no event name, no place, mood or picture. With statistics (stars, good share, trigger kinds, no-trigger share, effects, repeated incidents, the reader's fails). The designer fixes it.
 2. **The art director table:** for each variation, the place (picked to fit the story, and described generically: "a big castle kitchen", never a specific invented look; point 1759), the people (genders from the version; races and builds dealt for variety, orc women at half), the mood, the hour and weather, the view. With statistics. The designer fixes it.

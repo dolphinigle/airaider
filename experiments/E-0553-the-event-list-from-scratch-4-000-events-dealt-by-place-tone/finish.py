@@ -6,7 +6,7 @@
 Every changed card or event carries "mended": the step."""
 import collections, glob, json, os, re, sys
 from concurrent.futures import ThreadPoolExecutor
-import full_check as F, pilot100 as P, four_check as K
+import plan, full_check as F, pilot100 as P, four_check as K
 from full import SPRITES, VARY, TRIG, before
 from four import sexes
 from llm import ask, lines
@@ -31,15 +31,16 @@ def put(k, m, step):  # a rewritten card goes in when it keeps the code rules at
     C[k] = {**new, 'left': [], 'mended': step}; return True
 
 def triggers(dry):
-    B = []
+    B = [(a.split('/')[0], int(a.split('/')[1])) for a in sys.argv[2:] if '/' in a]
     for k, e in E.items():
+        if k in B: continue
         x = ' '.join(c['text'] for c in of(k)); q = [s.strip() for s in e['needs'].split(';')]
         for u in 'AB':
             if '{%s}' % u in x and (not any('{%s}' % u in s for s in q) or sum('{%s}' % u in s for s in q) == 1 and '{%s} is a merc' % u in q): B.append(k); break
     print(len(B), 'events'); 
     if dry: return
     def one(L):
-        q = ('Each event below comes up when its trigger is true; the game then puts any merc that fits in the place of {A}. The stories are about {A}, but the trigger does not say what kind of merc {A} is, so any merc at all could be in it. ' + TRIG + '\n\nFor each event choose the ONE trait or past for {A} that all four stories bear out best, and add it to the trigger as one more condition (at most three in all; keep the others word for word). Then change each story only as far as it must so that a reader sees that trait or past as the reason, worked into the sentence, 15 to 36 words, the same incident, the same outcome. Mend the general line too where it needs it; it never says he or she.\n\n'
+        q = ('Each event below comes up when its trigger is true; the game then puts any merc that fits in the place of {A}. The stories are about {A}, but the trigger does not say what kind of merc {A} is, so any merc at all could be in it. ' + TRIG + '\n\nFor each event choose the ONE trait or past for {A} that all four stories bear out best, and add it to the trigger as one more condition (at most three in all; keep the others word for word, but drop one that names no trait or past of the game). Use only these. Traits: ' + plan.PERS + '; strong, weak, tough, frail, nimble, clumsy, clever, dim, handsome or beautiful, ugly, tall, short, sharp-eyed, scarred, an optimist, a pessimist. Pasts, always written "{A} is a merc who was a ...": ' + plan.BACK + '. Peoples: orc, elf, wolfkin, catfolk, dragonkin, northerner, westerner, easterner, southerner. He or she in each story follows who is in it. Then change each story only as far as it must so that a reader sees that trait or past as the reason, worked into the sentence, 15 to 36 words, the same incident, the same outcome. Mend the general line too where it needs it; it never says he or she.\n\n'
              + '\n\n'.join(f"{t}/{n}. Trigger: {E[t, n]['needs'] or 'none'}. Effect: {E[t, n]['effect']}. General line: {E[t, n]['general']}\n" + '\n'.join(f"  {c['v']} (in it: {sexes(W[t, n])[c['v'] - 1]}) {c['title']}: {c['text']}" for c in of((t, n))) for t, n in L)
              + '\n\nOne JSON line an event and nothing else: {"id":"f04/63","needs":["condition","condition"],"general":"...","cards":[{"v":1,"title":"...","text":"..."},...all four]}')
         return lines(ask(P.SYS, q, 'medium')[0])

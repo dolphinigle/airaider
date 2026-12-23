@@ -1,0 +1,93 @@
+"""The one final list, table/final/: python3 finalize.py (after finish.py and words.py; code only, a few seconds)
+ four.jsonl   5,356 events with four stories: id, kind (drawn = the game draws it when its trigger is true; big = it comes at its moment), cat, row, thing, star, side, needs + when (the trigger in words and in parts), general, effect + does (the effect in words and in parts), cards [{v, who, title, text, sprites}]
+ one.jsonl    the events that come at a moment of the game, all their tellings side by side: id, kind, cat, row, thing, star, does, cards [{who, title, text, sprites}]
+ fame.jsonl   the 342 fame steps
+The parts come from table/run/words.json, put right here where a name differs from the game's."""
+import collections, glob, json, os, re
+import words as W
+from full import SPRITES
+from four import sexes
+rd = lambda f: [json.loads(l) for l in open(f)]; R = json.load(open(W.OUT)); D = 'table/run/'; OUT = 'table/final/'; os.makedirs(OUT, exist_ok=True); bad = []
+key = lambda s: re.sub(r'[^a-z]', '', s.lower()).rstrip('s')
+def names(row): return {tuple(map(key, s['thing'].split(': ', 1))): s['thing'].split(': ', 1) for s in W.DEAL if s['row'] == row}
+SW, UM, UT = names('Each switch on a building'), names("Each thing the mercs' needs use"), names("Each thing the thralls' needs use")
+SAME = {'newdoorsthatclosewithoutashove': None, 'towelsofwool': 'towel', 'breakstone': 'breakingstone', 'hotbath': 'hotbath'}
+def near(p, T, need):  # the game's own name of a thing in use
+    x = key(re.sub(r'\(.*?\)', '', p['is'])); x = SAME.get(x, x) or x; k = [v for (a, b), v in T.items() if b == x]; k = [v for v in k if key(v[0]) == need] or k
+    return k[0] if k else None
+def when(c, seed):
+    l = c.lower()
+    if m := re.fullmatch(r'the (.+?) (?:is|are) in an? (' + '|'.join(W.SHAPE) + r')(?: with another faction)?', l): return [dict(t='relation', f=m[1], **{'is': m[2]})]
+    if l == 'any week': return []
+    if m := re.fullmatch(r'the (.+?) (?:come|comes) first', l): return [dict(t='envoy', f=m[1])]
+    if l == '{a} is a merc with a job': return [dict(t='kind', u='A', **{'is': 'merc'}), dict(t='life', u='A', **{'is': 'has a job'})]
+    if 'grand hall' in l: return [dict(t='switch', b='guild hall', **{'is': 'Grand Hall'})]
+    if 'doors that close without a shove' in l: return [dict(t='building', **{'is': 'gate'})]
+    if m := re.fullmatch(r"this week's quest was at (.+)", c): return [dict(t='quest_at', **{'is': m[1]})]
+    if c not in R['needs']: bad.append(('no words for the trigger', c)); return []
+    P = [dict(p) for p in R['needs'][c]]
+    for p in P:
+        if p['t'] == 'switch':
+            q = SW.get((key(p['b']), key(p['is']))) or (seed['thing'].split(': ', 1) if seed['row'] == 'Each switch on a building' and ': ' in seed['thing'] else None)
+            if q: p.update(b=q[0].lower(), **{'is': q[1]})
+            else: bad.append(('switch', c, p))
+        if p['t'] == 'use':
+            q = near(p, UM if p['who'] == 'mercs' else UT, dict(leisure='entertainment').get(p['need'], p['need'])) or (seed['thing'].split(': ', 1) if seed['row'].startswith('Each thing') and ': ' in seed['thing'] else None)
+            if q: p.update(need=dict(entertainment='leisure').get(q[0], q[0]), **{'is': q[1]})
+            else: bad.append(('use', c, p))
+    return P
+def does(c):
+    if m := re.match(r'favour (up|down)\b.*\b(?:a|one|another) faction$|favour (up) with the faction whose land', c): return [dict(t='favour', f='any' if m[1] else 'of our land', by=m[1] or m[2])]
+    if m := re.fullmatch(r'our (\w+?)s gain XP', c): return [dict(t='xp', who=m[1])] if m[1] in W.PEO else [dict(t='xp', who='mercs')]
+    if c not in R['effects']: bad.append(('no words for the effect', c)); return []
+    P = []
+    for p in map(dict, R['effects'][c]):
+        if p['t'] == 'none': continue
+        if p['t'] == 'need' and p['who'] == 'thralls' and p['need'] not in ('food', 'discipline', 'care'): p.update(dict(need='care') if 'thrall' in c.lower() else dict(who='mercs'))
+        if p['t'] == 'need' and p['who'] == 'thralls' and 'thrall' not in c.lower() and any(q['t'] == 'need' and q['who'] == 'mercs' for q in P): continue
+        if p not in P: P.append(p)
+    return P
+def flat(ps): return [q for p in ps for q in p]
+def uniq(P): return [p for i, p in enumerate(P) if p not in P[:i]]
+def main():
+    four, one, fame = [], [], []; EV = [('six', e, e['cards'], s) for e, s in zip(rd('table/p100/six-final.jsonl'), json.load(open('table/p100/six-deal.json')))]
+    for f in sorted(glob.glob(D + 'f??-events.jsonl')):
+        t = f[len(D):][:3]; S = {s['n']: s for s in json.load(open(f'{D}{t}-deal.json'))}; C = collections.defaultdict(list)
+        for c in rd(f'{D}{t}-cards.jsonl'): C[c['n']].append(c)
+        EV += [(t, e, C[e['n']], S[e['n']]) for e in rd(f)]
+    for t, e, C, s in EV:
+        s = {'thing': '', **s}; w = uniq(flat(when(c, s) for c in W.split(e['needs']))); d = uniq(flat(does(c) for c in W.split(e['effect']))); C = sorted(C, key=lambda c: c['v']); sx = sexes(s)
+        if e['kind'] == 'drawn' and not d and e['side'] != '': bad.append(('no effect', t, e['n'], e['effect']))
+        for u in 'AB':
+            if any('{%s}' % u in c['text'] for c in C) and not any(p.get('u') == u or p['t'] == 'bond' for p in w): bad.append(('{%s} is not in the trigger' % u, t, e['n'], e['needs']))
+        four.append(dict(id='', src=f"{t}/{e['n']}", kind=e['kind'], cat=e['cat'], row=e['row'], thing=s['thing'], star=e['star'], side=e['side'], needs=e['needs'], when=w, general=e['general'], effect=e['effect'], does=d, cards=[dict(v=c['v'], who=sx[c['v'] - 1], title=c['title'], text=c['text'], sprites=c['sprites']) for c in C]))
+    T = []  # one card each
+    for f in sorted(glob.glob(D + 'o??.jsonl')):
+        t = f[len(D):][:3]; S = {s['n']: s for s in json.load(open(f'{D}{t}-deal.json'))}; T += [(S[e['n']], e, f"{t}/{e['n']}") for e in rd(f)]
+    F5 = {}; [F5.setdefault((e['row'], e['news'] or e['needs']), e) for e in rd('table/p100/five-final.jsonl') if e['kind'] != 'drawn']; SM = {e['title']: e for e in rd('table/p100/small.jsonl')}; order = ['Queue for the Hot Water', 'Our Very First Cheese', 'The Same Watch Again', 'She Told Him First', 'Awake Before Everyone', 'She Ordered the Smith', 'The Sick Ask for Him', 'She Asked for Soup', 'How Long Is a Dragon', 'Hungry Mercs at the Gate', 'The Load Stayed Dry', 'Our Table Was Taken', "The Jarl's Rider Passed By", 'Stacking the Firewood', 'One Onion for Everyone']; A = json.load(open(D + 'approved-things.json')); CAT = {s['row']: (s['kind'], s['cat']) for s, *_ in T}
+    for i, a in enumerate(A): e = F5[a['row'], a['words']] if i < 36 else SM[order[i - 36]]; T.append((dict(kind=CAT[a['row']][0], cat=CAT[a['row']][1], row=a['row'], thing=a['thing'], cast=a['cast'] or 'nobody named', star=e['star']), e, f'approved/{i}'))
+    from favour import X as FX
+    r = 'A faction does something for us for the first time'
+    for i, e in enumerate(rd('table/p100/favour.jsonl')): T.append((dict(kind='big', cat=r, row=r, thing=f"{FX[e['faction']]['name']} / {e['what']}", cast=e['who'], star=None), {**e, 'effect': ''}, f'favour/{i}'))
+    for e in rd('table/p100/five-final.jsonl'):
+        if e['row'] == r and e['kind'] != 'drawn': m = 'recruit320' if 'Southern Isles' in e['needs'] + e['text'] else 'recruit80'; T.append((dict(kind='big', cat=r, row=r, thing=('Southern Isles' if m == 'recruit320' else 'Orc Horde') + ' / ' + m, cast='nobody named', star=e['star']), e, f"approved/five-{e['n']}"))
+    T.append((dict(kind='small', cat='The year and the stores', row='The first autumn: how winter works', thing='', cast='nobody named', star=1), SM['Getting Ready for Winter'], 'approved/autumn')); G = collections.OrderedDict()
+    for s, e, src in T: G.setdefault((s['row'], s.get('thing') or ''), []).append((s, e, src))
+    for (row, thing), L in G.items():
+        s = L[0][0]; st = collections.Counter(x[1].get('star') or x[0]['star'] for x in L if x[1].get('star') or x[0]['star'])
+        one.append(dict(id='', kind=s['kind'], cat=s['cat'], row=row, thing=thing, star=st.most_common(1)[0][0], does=uniq(flat(does(c) for _, e, _ in L for c in W.split(e.get('effect')))), cards=[dict(src=src, who=s['cast'], title=e['title'], text=e['text'], sprites=e.get('sprites') or {}) for s, e, src in L]))
+    for e in rd('table/tiers/full.jsonl'): fame.append({'id': '', **e})
+    for pre, L in (('e', four), ('n', one), ('p', fame)):
+        for i, e in enumerate(L, 1): e['id'] = f'{pre}{i:04d}'
+        name = dict(e='four', n='one', p='fame')[pre]; open(f'{OUT}{name}.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in L))
+    cards = [c for e in four + one for c in e['cards']] + fame; print(len(four), 'events with four stories,', len(one), 'moments with', sum(len(e['cards']) for e in one), 'tellings,', len(fame), 'fame steps:', len(cards), 'stories')
+    for c in cards:
+        if set(c['sprites'].values()) - set(SPRITES) or set(c['sprites']) - {'A', 'B', 'all'}: bad.append(('sprite', c['title'], c['sprites']))
+        if re.search(r'\d', c['text'] + c['title']): bad.append(('digit', c['title']))
+        if re.search(r'\b(child|children|kids?|boy|girl|baby)\b', c['text'], re.I): bad.append(('look: somebody young', c['title'], c['text']))
+        if re.search(r'\bgiants?\b(?! (rat|spider|insect|beetle|toad|crab|worm|squid|snake|wasp|ant|bat|mushroom))', c['text']): bad.append(('look: a giant', c['title'], c['text']))
+        u = set(re.findall(r'\{([AB])\}', c['text'])) - set(c['sprites'])
+        if u: bad.append(('no sprite for', sorted(u), c['title'], c['sprites']))
+    n = collections.Counter(c['title'].lower() for c in cards); print(sum(v - 1 for v in n.values()), 'titles used twice'); n = collections.Counter(c['text'] for c in cards); print(sum(v - 1 for v in n.values()), 'texts twice'); print('stars', sorted(collections.Counter(e['star'] for e in four).items()), 'sides', collections.Counter(e['side'] for e in four))
+    print(len(bad), 'to look at', collections.Counter(b[0] for b in bad)); open('raw/final-look.txt', 'w').write('\n'.join(map(str, bad)))
+if __name__ == '__main__': main()

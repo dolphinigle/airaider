@@ -1,6 +1,6 @@
 """The whole event list in numbers (the designer, 2026-12-22: "list each category of events, ALL OF THEM, so that summed they become the total events you make ...
 for things like per personality, do name how many per personality etc, put the math there"). python3 plan.py OUT.html -> checks the sums, writes table/plan.json and the page."""
-import json, sys, html
+import json, os, sys, html
 h = html.escape
 PERS = 'Brave, Craven, Calm, Wrathful, Humble, Proud, Patient, Reckless, Gregarious, Quiet, Kind, Cruel, Stubborn, Fickle, Zealous, Cynical, Chaste, Lustful, Temperate, Greedy, Honest, Deceitful, Diligent, Lazy'
 BACK = 'Soldier, Officer, Knight, Mercenary, Fighter, Jailer, Thug, Bandit, Thief, Assassin, Farmer, Hunter, Nomad, Wanderer, Sailor, Laborer, Freed Thrall, Smith, Craftsman, Engineer, Tailor, Cook, Attendant, Merchant, Scholar, Scientist, Healer, Apprentice, Wizard, Witch, Priest, Monk, Shaman, Noble, Official, Courtier, Entertainer, Artist'
@@ -173,7 +173,23 @@ if __name__ == '__main__':
     def demo(e):
         m = ' · '.join(h(x) for x in ('★' * e['star'], e['side'], e['effect']) if x); return f'<article>{pic(e["title"])}<h3>{h(e["title"])}</h3><p>{h(e["text"])}</p><p class=when><b>Comes when:</b> {h(e["needs"] or "any week")}</p><small>{m}</small></article>'
     new = f'<section id=new><h2>From the full writing <em>{len(DEMO)}</em></h2><p>Eight stories picked at random from the first two finished tables, each from another category. {{A}} and {{B}} are your units. The pictures are only a demo: the real ones come later.</p><div class=cards>{"".join(map(demo, DEMO))}</div></section>'
-    hundred = new + sixth() + mean + f'<details class=old><summary>The pilot of 100 you said is good, with ten pictures: also the small news and the other kinds that have only one card</summary>{fifth}</details>'
+    def finished():  # three random stories a category out of the final list (finalize.py)
+        import random
+        if not os.path.exists('table/final/four.jsonl'): return ''
+        rd = lambda f: [json.loads(l) for l in open(f'table/final/{f}.jsonl')]; r = random.Random(1224); X4, X1, XF = rd('four'), rd('one'), rd('fame'); n = sum(len(e['cards']) for e in X4 + X1) + len(XF)
+        g = {}; [g.setdefault(({'drawn': 'Drawn by chance', 'big': 'At a big moment', 'small': 'Small news'}[e['kind']], e['cat']), []).append(e) for e in X4 + X1]; g[('At a big moment', 'We become more famous')] = [dict(cards=[e], star=0, side='', effect='', needs='', row='') for e in XF]
+        o = f'<section id=done><h2>All written <em>{n:,}</em></h2><p>Every event now has its text: {n:,} stories. Below are three random ones from each kind. {{A}} and {{B}} are your units.</p>'
+        for k in ('Drawn by chance', 'At a big moment', 'Small news'):
+            o += f'<h3 class=k>{k}</h3>'
+            for (kk, c), L in g.items():
+                if kk != k: continue
+                m = sum(len(e['cards']) for e in L); P = r.sample(L, min(3, len(L))); o += f'<details class=ev><summary><b>{h(c)}</b><small>{m:,} stories</small></summary><div class=cards>'
+                for e in P:
+                    x = r.choice(e['cards']); w = e.get('needs') if 'needs' in e else e['row'] + (f": {e['thing']}" if e['thing'] else ''); s = ' · '.join(h(y) for y in ('★' * e['star'], e.get('side'), e.get('effect')) if y)
+                    o += f'<article><h3>{h(x["title"])}</h3><p>{h(x["text"])}</p>' + (f'<p class=when><b>Comes when:</b> {h(w)}</p>' if w else '') + f'<small>{s}</small></article>'
+                o += '</div></details>'
+        return o + '</section>'
+    hundred = new + finished() + mean + f'<details class=old><summary>The four-variant pilot, with ten pictures</summary>{sixth()}</details>' + f'<details class=old><summary>The pilot of 100 you said is good, with ten pictures: also the small news and the other kinds that have only one card</summary>{fifth}</details>'
     hundred += f'<details class=old><summary>The third pilot of 100, with ten pictures</summary>{third}</details>'
     hundred += f'<details class=old><summary>The second pilot of 100, with its stars corrected</summary>{table100(B100, "second", "The second pilot of 100", "The one you have already read. Its stars are now given by the story.")}</details>'
     hundred += f'<details class=old><summary>The first pilot of 100, with six pictures and its stars corrected</summary>{table100(A100, "first", "The first pilot of 100", "The one you have already read.", "<div class=cards>" + "".join(one100(e, True) for e in SIX) + "</div>")}</details>'
@@ -200,5 +216,5 @@ em.y{{font-style:normal;font-size:13px;color:var(--hot)}}details.ev>summary>smal
 <p>{n1:,} are drawn by chance, at most one a week. Another {n2} are big events that come when something happens, such as a war. The last {n3} are small news.</p>
 <p>Of the {n1:,}, about 60% are good and 40% bad. Each has four versions, so the people in it can be men, women or both. A unit is a merc or a thrall.</p>
 <p>A number such as 9 for each building means the building is always part of it. One or two of the 9 need only the building. The rest can also need something more, such as a second building or a lazy worker.</p>
-<p><a class=jump href="#new">See eight finished stories with pictures</a></p>{hundred}<h2>The whole list</h2><nav class=bars>{bars}</nav>{sm}{stars}{o}</main></body></html>"""
+<p><a class=jump href="#new">See eight finished stories with pictures</a> <a class=jump href="#done">and three of every kind</a></p>{hundred}<h2>The whole list</h2><nav class=bars>{bars}</nav>{sm}{stars}{o}</main></body></html>"""
     open(sys.argv[1], 'w').write(page)
