@@ -43,7 +43,9 @@ The designer: "all good. go ahead and generate them all then" (2026-12-23); no v
 
 **Run sample (15:10):** 20 finished pictures at random across the tables done (seed 1223, `page-tabs.json`), a new tab on the same page (version 1798013468-4c1f); the pilot is the second tab.
 
-**Redo list** (`redo.json`): dragonkin-man/polearm-4, the arena trident lancer, looks naked (the designer): his sea-green scale-patterned trunks match his sea-green scales. Fix: plain trunks in a colour apart from the body. Lesson for any rewrite of these lines: a bare man's lower garment must differ in colour and pattern from his skin, fur or scales.
+**Redo list** (`redo.json`): dragonkin-man/polearm-4, the arena trident lancer, looks naked (the designer): his sea-green scale-patterned trunks match his sea-green scales. Fix: plain trunks in a colour apart from the body. Lesson for any rewrite of these lines: a bare man's lower garment must differ in colour and pattern from his skin, fur or scales. easterner-man/animal-companion-2, the Chinese grassland mastiff fighter: "the bulge is way too much" (the designer; close cream wool breeches): redrawn once as it is, the old picture in `/mnt/work/airaider-bulge/redo/`.
+
+**Tight pants** (the designer: "is there a lack of tight fitting pants"): of the 602 lower garments, 418 are long (breeches 211, trousers, leggings or tights 207), 110 loincloths, breechclouts or fundoshi, 66 trunks or shorts, 8 other; of the 418 long ones only 147 say "tight", 186 "snug", "fitted" or "close", 85 no fit word. Asked whether the 264 not yet drawn (orc, southerner, westerner men, the held wolfkin men) get "tight" before drawing.
 
 ## Verdict
 
