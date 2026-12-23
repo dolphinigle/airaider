@@ -72,7 +72,7 @@ Eight pictures: four ways to show the same twelve squares (four across, three de
 
 **Checked.** Page clicks and counts by `mock/look-shot.cjs`, no errors. Found on the way: a dark box behind every worker, a class name (`fb`) already used by an old button; Haiku saw it twice before the pixels were measured. Three farm sprites that could read young were taken out (easterner woman thrall, easterner man thrall and elf man, all Nature); they are v5's own, for the designer to judge.
 
-**The designer on round 4** (point 2183): "ok i think i "set in the floor" style, but with "any number of plots". the merc should shrink appopriately. draw it so that the merc is working on the BOTTOM LEFT of it -- making it like fields in row where the entire bottom part is nothing is really werid".
+**The designer on round 4** (point 2185): "ok i think i "set in the floor" style, but with "any number of plots". the merc should shrink appopriately. draw it so that the merc is working on the BOTTOM LEFT of it -- making it like fields in row where the entire bottom part is nothing is really werid".
 
 ## Round 5: beds set in the ground, any number, the worker in the bottom left corner
 
