@@ -511,4 +511,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0630](E-0630-wolfkin-men-each-given-the-wolf-dog-or-fox-that-suits-him/) | Wolfkin men, each given the wolf, dog or fox that suits him | lab | running |  | 2026-12-23 |
 | [E-0631](E-0631-dragonkin-women-each-given-her-own-tail-clear-skin-on-most/) | Dragonkin women, each given her own tail, clear skin on most | lab | running |  | 2026-12-23 |
 | [E-0632](E-0632-dragonkin-men-scale-colours-in-the-agreed-mix-and-each-his-o/) | Dragonkin men, scale colours in the agreed mix and each his own tail | lab | running |  | 2026-12-23 |
+| [E-0633](E-0633-mid-quest-interface-concept-art-for-v6-the-quest-pictures-wi/) | Mid-quest interface concept art for v6: the quest pictures with their HUD | lab | running |  | 2026-12-23 |
 <!-- index:end -->
