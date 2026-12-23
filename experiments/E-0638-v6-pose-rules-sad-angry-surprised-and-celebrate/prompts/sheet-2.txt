@@ -1,15 +1,15 @@
 Draw a 2D RPG sprite sheet, 1216 × 1008 pixels (76:63): two adults, one a row, four full-body pictures of each. Input 1 is the layout: draw its thin cyan lines and its cells as they are, and put the characters in place of the placeholder figures. The placeholder shows how tall the character is. Keep the cyan lines exactly where the layout has them, and leave free magenta on both sides of every figure. Input 2 is the splash of the character in the top row, input 3 of the one in the bottom row. Take the face, hair, build, colours, clothes and gear from the splash and leave its scenery out.
 Super-deformed anime miniatures, 2.5 heads tall, expressive mature faces, broad compact torsos and oversized hands and feet. Japanese mobile RPG anime art: bold dark outlines, sharp controlled linework, clean digital colouring, hard-edged cel shadows and small hard-edged glossy highlights. Vibrant colors.
 Top row, from input 2: adult European woman, hourglass figure, two enormous honey-blonde ringlet tails with lilac bows, lemon brocade bodice, lilac satin knee-length skirt, grey elbow gloves.
-First, sad. She stands with shoulders sunk, hugging the wig stand and hiding her quivering lips in its silver curls, eyes brimming.
-Second, angry. She stamps one heeled shoe and jabs a gloved finger forward, wig stand clamped under her arm, shouting with flushed cheeks.
-Third, struck by a blow and surprised, one eye squeezed shut, still holding what they carry. Her hip is knocked sideways and her knees knock together, one arm squeezing the wig close, one eye shut, shrieking. Torn, plain to see: half the lilac overskirt gone, one glove shredded, a stocking ripped open, bodice piping hanging loose.
-Fourth, celebrating. She kicks up one heel and lifts the wig stand overhead like a trophy, ringlets bouncing, grinning with her tongue between her teeth.
+First, sad. She sits with legs splayed like a dropped doll, bawling loudly and mopping her streaming eyes with the silver wig.
+Second, angry. She thrusts one flat palm out at arm's length, nose in the air, hugging her wig stand possessively away.
+Third, struck by a blow and shocked, clothes torn. She totters on one heel with the silver wig fallen over her face, one hand groping blindly, mouth wide open. Torn, plain to see: half the satin overskirt gone, one stocking shredded, one glove split.
+Fourth, celebrating. She kicks one leg high like a stage dancer, flouncing her skirt and twirling the silver wig overhead, grinning triumphantly.
 Bottom row, from input 3: adult Elf man, mature and rangy, limp long grey-brown hair and beard, pointed ears, long faded-violet shift, dust-grey shawl, rope cuffs, bare feet.
-First, sad. He stands stooped with the tied books pressed to his stomach, hair falling round his face, tears running into his beard.
-Second, angry. He stands at full height for once, gripping the books tightly at his side, one flat palm thrust forward, staring gravely.
-Third, struck by a blow and surprised, one eye squeezed shut, still holding what they carry. His shoulder is thrown back and his thin knees fold, books crushed to his ribs, one pale eye wide, mouth gasping. Torn, plain to see: one shift sleeve gone, the shoulder ripped open, the hem torn away to one knee.
-Fourth, celebrating. He lifts the bundle of books high in both hands, up on his bare toes, laughing in disbelief through happy tears.
+First, sad. He folds up on his knees, forehead pressed to the floor, hands clasped over his neck, long hair pooling around him.
+Second, angry. He draws himself up to full height, holding out an open book and stabbing its page with one finger, staring gravely.
+Third, struck by a blow and shocked, clothes torn. He tumbles backwards with bare feet in the air, hugging one book tightly, the others flying, his eyes haunted. Torn, plain to see: shift ripped off one shoulder and split to the thigh, shawl torn in two.
+Fourth, celebrating. He leaps barefoot with an open book lifted to the sky, hair and shift billowing, laughing through happy tears.
 Across a row the face, size and clothes stay the same, the clothes as open or as closed as in the splash; only the third picture has them torn. Everyone is turned to the right in three-quarter view, and the layout's floor line is the ground.
 Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes. Every figure fits inside its own cell with a clear margin all around.
 Effects: every cell shows only the character and the things named here. Draw no anger marks, shock lines, motion lines, steam, flying scraps, sparkles or any other effect; the game adds every effect later.

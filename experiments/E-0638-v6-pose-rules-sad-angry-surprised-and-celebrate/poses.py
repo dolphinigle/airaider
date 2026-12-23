@@ -1,28 +1,31 @@
 """v6 pose rules, sad, angry, surprised and celebrate (unit-art.md section 8), the way E-0637 did rest, leisure and talk; four cells a row, as wide as planned for the real sheet.
   python3 -B poses.py write [ids [fields]] | prompts | draw N"""
-import glob, json, os, queue, re, shutil, subprocess, sys, tempfile, threading, time
+import glob, json, os, queue, random, re, shutil, subprocess, sys, tempfile, threading, time
 import numpy as np
 from PIL import Image, ImageDraw
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, glob.glob(HERE + '/../E-0628-*')[0]); import sheet as S
 W = '/mnt/work/airaider-splash/pages/pose3'; P = S.P; Q8 = lambda s: s.replace('/', '--')
 UNITS = ['catkin-woman/smithing-3', 'wolfkin-man/intimidation-1', 'westerner-woman/negotiation-1', 'elf-man/thrall-lore-3', 'orc-man/doctor-2', 'orc-woman/thrall-cooking-1', 'westerner-woman/thrall-melee-2', 'dragonkin-man/polearm-1', 'catkin-man/two-handed-heavy-3', 'northerner-woman/elemental-2', 'catkin-man/bow-2', 'westerner-woman/holy-3']
 RULES = open(HERE + '/rules.md').read()
-SYSTEM = '''You pose finished characters of airaider, a turn-based medieval-fantasy mercenary-company management game (a medieval-to-musket world). Each character is fixed: the row says who they are, the splash how they look and what they wear and carry. Each gets four small game sprites, on their feet and turned to the right: sad, angry, surprised and celebrating.
+SYSTEM = '''You pose finished characters of airaider, a turn-based medieval-fantasy mercenary-company management game (a medieval-to-musket world). Each character is fixed: the row says who they are, the splash how they look and what they wear and carry. Each gets four small game sprites, turned to the right: sad, angry, surprised and celebrating.
 
-''' + RULES + '''
+''' + RULES + '''@IDEAS
+
 The fields:
 - "sad", "angry", "surprised", "celebrate": 12 to 20 words each.
 - "torn": what has torn on their clothes in the surprised picture, 6 to 14 words. The chest of a woman and the hips of everyone stay covered; skin is unhurt.
 Everyone is alone in their pictures. Attractive, confident adults, safe for work.'''
 WHO = {x['id']: x['who'] for x in json.load(open(glob.glob(HERE + '/../E-0635-*/poses.json')[0]))}
 F = ['sad', 'angry', 'surprised', 'torn', 'celebrate']
+def ideas(seed, k=30):   # E-0639's pools; k of the 60 for each feeling, new ones for every batch of people
+    r = random.Random(seed); return ''.join(f'\n\n{f.upper()}:\n' + '\n'.join('- ' + x['idea'] for x in r.sample(json.load(open(glob.glob(HERE + '/../E-0639-*')[0] + f'/pool/{f}.json')), k)) for f in ('sad', 'angry', 'surprised', 'celebrate'))
 def write(only=(), keys=()):   # write id,id rest,talk: only those lines of those ids are written again
     ids = list(only) or UNITS; rows = []
     for s in ids:
         r, l = S.unit(s); rows.append(json.dumps({'id': s, 'kind': r['kind'], 'name': r['name'], 'twist': r['twist'], 'personality': r['personality'], 'expression': r['expression'], 'body': r.get('bodyText') or r['body'], 'job': r['job'], 'work': r['work'], 'splash': {'pose': l['pose'], 'faces': l['faces'], 'look': l['look'], 'out': S.BULGE.sub('', l['out']), 'restraints': l.get('res', ''), 'kit': l['kit'], 'ears': l.get('ears', '')}}, ensure_ascii=False))
     msg = '\n'.join(rows) + '\n\nReply with one JSON object per character, in this order, each on ONE line: {"id", ' + ', '.join(f'"{f}"' for f in F) + '}.'
     def go():
-        r = P.lastjson(P.ask(SYSTEM, msg, effort='low', writes=False)[0], len(ids)); assert [x['id'] for x in r] == ids
+        r = P.lastjson(P.ask(SYSTEM.replace('@IDEAS', ideas(ids[0])), msg, effort='low', writes=False)[0], len(ids)); assert [x['id'] for x in r] == ids
         for x in r: assert all(x.get(f) for f in F) and not re.search(r'crotch|bulge|genital', json.dumps(x), re.I), x['id']
         return r
     r = P.tries(go, 'poses')
@@ -48,7 +51,7 @@ def prompts():
         row = lambda k, x: f'''{('Top', 'Bottom')[k]} row, from input {k + 2}: adult {WHO[x['id']].strip().rstrip('.')}.
 First, sad. {dot(x['sad'])}
 Second, angry. {dot(x['angry'])}
-Third, struck by a blow and surprised, one eye squeezed shut, still holding what they carry. {dot(x['surprised'])} Torn, plain to see: {x['torn'].strip().rstrip('.')}.
+Third, struck by a blow and shocked, clothes torn. {dot(x['surprised'])} Torn, plain to see: {x['torn'].strip().rstrip('.')}.
 Fourth, celebrating. {dot(x['celebrate'])}'''
         open(f'{HERE}/prompts/{n}.txt', 'w').write(f'''Draw a 2D RPG sprite sheet, 1216 × 1008 pixels (76:63): two adults, one a row, four full-body pictures of each. Input 1 is the layout: draw its thin cyan lines and its cells as they are, and put the characters in place of the placeholder figures. The placeholder shows how tall the character is. Keep the cyan lines exactly where the layout has them, and leave free magenta on both sides of every figure. Input 2 is the splash of the character in the top row, input 3 of the one in the bottom row. Take the face, hair, build, colours, clothes and gear from the splash and leave its scenery out.
 {S.STYLE['proportions']} {S.STYLE['rendering']}

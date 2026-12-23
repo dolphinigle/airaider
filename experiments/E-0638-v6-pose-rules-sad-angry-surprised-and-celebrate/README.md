@@ -27,6 +27,8 @@ Idle, work, rest, leisure and talk are approved (E-0635, E-0637). The same metho
 - **Widths** (`page/edge.py`): sad has room to spare; angry and celebrate still touch a side now and then, with the figure 7% smaller (placeholder 1.4) and weapons upright. To settle on the full sheet: sad can give width, or the figures get a little smaller.
 - Artifact, first tab: [Sprite poses](https://claude.ai/artifact/AtwfpcjwkNTqdPjmhq4p8A).
 
+**Fourth drawing, from the pose research (E-0639).** The designer on the third: "the poses are kinda boring. i think you want to do the research again, live a hero, fire emblem heroes, etc for inspiration about what poses we can use for all the expressions". The brief (`rules.md`) no longer says that sad stands or that the weapon stays in the hands; it asks for the whole body to act the feeling, a silhouette that tells it, the full range from loud to quiet, and one idea a picture. The writer is dealt 30 of the 60 ideas for each feeling. Three lines changed by hand (two leaned on underwear or slipping trousers, one gave the reason away). Haiku, blind: feelings read right, no limb faults; torn clothes on 12 of 12, small on two; ten of twelve read as hit or shocked, the hatchet fighter and the paladin as fighting on, which is Fire Emblem's commonest damage pose. The third drawing's brief is in `draft4/`.
+
 ## Verdict
 
 Open: the designer has not judged it yet.

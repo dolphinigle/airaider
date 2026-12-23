@@ -23,8 +23,16 @@ The designer on E-0638's four feelings: "the poses are kinda boring. i think you
 
 ## Result
 
-Running.
+**The feelings (done).**
+
+- **Fire Emblem Heroes, 1,464 of 1,468 damage pictures** (Haiku gave no usable answer for four): the hero fights on in torn clothes 30%, knocked back 28%, guarding 13%, clutching the wound 10%, leaning on the weapon 7%, standing 6%, hiding torn clothes 2%, fallen or kneeling 3%. Face: a glare 31%, one eye shut 22%, wide eyes 22%, calm 16%. The torn clothes say "hurt"; the body stays good to look at. Checked on six heroes with all three pictures side by side: clothes whole in the attack and special art, torn in the damage art. A first reading with the general question called most of them attacks and was thrown away.
+- **Chat stickers, 1,482** (Genshin, Star Rail, Zenless Zone Zero): most are cut at the waist, so they give faces, arms and props more than legs. Feelings are acted with the whole small body: a face hidden in an arm, lying flat, a stomp, a kick in the air.
+- **E-0611's three games** show standing pride only; E-0213's pose chart already had 36 victory poses, never used in E-0638.
+- **Why ours were boring** was in our own brief, not in the painter: "sad stands", "the weapon stays in the hands", and one recipe for surprised gave twelve times nearly the same picture.
+- `pool.py` turned the readings into 60 ideas for each feeling (`pool/*.json`): standing, bent, low, on the ground, in the air. All answers are Haiku's; nobody checked them by eye.
+
+**The attack and special art** (1,470 and 1,466 pictures, for the wind-up and the attack): still being read.
 
 ## Verdict
 
-Open.
+Open: the designer has not judged the new poses (E-0638, fourth drawing) yet.
