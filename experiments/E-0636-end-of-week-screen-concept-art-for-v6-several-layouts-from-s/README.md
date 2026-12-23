@@ -32,6 +32,8 @@ A Haiku check: every word and number right in all five, all seven people by thei
 
 The designer: "pls read the newspaper first. this should not overlap (too much) with it". The paper's small news (E-0553 `small.py`) already tells who joined, gifts, ties, buildings, the hurt and healed and the quest; its PLAIN list leaves out ordinary level-ups, gold, Morale and things to fix. So the newcomer, the gift and the injury went, with **B** (too near the paper's moment of the week, sprites in a room) and **E** (too near its story pictures). `make-r2.py`, `draw-r2.sh`, `page-r2.py`: **R2F** the ones who grew, a splash panel each; **R2F1** the same in a quiet week, one level-up; **R2C** the company's cards cut down; **R2A** night over the fort cut down; **R2G** pay day. No zero-context reader this round.
 
+Haiku: every quoted word right (G has an extra "Pay Day" title), all adults; A's glow and amber notes came out weak; the "to fix" list is small in F, C and G. The designer: "none of them feels informative?" (pt 2135). The content goes to the designer as a list before round 3 is drawn.
+
 ## Verdict
 
 ## Next
