@@ -30,4 +30,4 @@ function autoPaint(B, n = B.tiles.length) { // checked goods, the lowest stock a
   const o = goodsOf(B); return out.sort((a, b) => (a ? o.indexOf(a) : 99) - (b ? o.indexOf(b) : 99));
 }
 const drink = B => { const on = B.items.filter(([g]) => B.isOn[g] && (g === 'water' || (B.stock[g] || 0) + (B.flow[g] || 0) > 0)), items = 2.01 * (on.length - 1) + 1, staff = work(B) * eff(B) * 10 / B.people; return { on: on.map(x => x[0]), items, staff, total: items + staff }; };
-const prest = B => { const w = work(B) * eff(B); return { w, total: w * 1.4 }; };
+const prest = B => { const w = work(B) * eff(B); return { w, total: w * 10 }; };

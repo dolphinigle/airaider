@@ -100,3 +100,5 @@ header button{background:#2c231b;border:1px solid #5b4735;border-radius:8px;padd
 .mrg{position:relative}.mg{position:absolute;display:block}.mg .tl{width:100%;height:100%}.mg.k4 .tl{border:5px solid #e7b956;--f:56px!important}.mg.k16 .tl{border:8px solid #ffd25e;--f:84px!important;box-shadow:0 0 18px #ffc44688}
 .top .key{min-height:44px;padding:0 10px}.top .key>b{font-size:30px;line-height:1.2}.top .key>.i{width:32px;height:32px}.of{padding:4px;align-content:center}
 .wt .key{min-height:44px;padding:0 10px}.wt .key>b{font-size:30px;line-height:1.2}.wt .key>.i{width:32px;height:32px}.glass .ups.tall .un{min-height:54px;padding:2px 4px}.nx .un.mini{max-width:200px}
+.sw,.eq,.calc,.tabs button{flex:none;white-space:nowrap}.tabs{gap:6px}.sw b{flex:none}
+.tabs .eq{font-size:18px;gap:4px}.tabs .calc{gap:4px;padding:2px 6px}.tabs .sk{width:24px;height:24px}.tabs .eq .bad{font-size:16px;padding:2px 6px}.tabs .sw{padding:3px 6px;gap:5px}.tabs button[data-tab]{font-size:19px;padding:0 8px}.tabs .sp{min-width:0}.glass .key.calc{gap:7px;padding:2px 8px}.glass .key .kp{padding:3px 8px 3px 5px}

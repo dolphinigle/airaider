@@ -47,3 +47,5 @@ Left out: the AI's theme text, and the special buildings' own parts (War Room, I
 - **W, a plot for each worker:** each has a row as long as their work, half a tile more a level. It changes a rule: tiles come with people, nothing is bought.
 - **M, four make a big one:** four alike become one big tile, sixteen one giant, so 36 tiles read as a few things.
 - **Q, land in odd pieces:** each purchase is one of three pieces of one to four tiles with a landmark (a well, an oak, stones, a pond, beehives), turned and placed by the player.
+
+**Round 2 checked.** `shot.cjs` runs the layouts, popups and tile ideas (nothing cut or overlapping, no page errors, apart from a worker's "away" label counted 5 px over its box and layout B's upgrades popup, where the check counts the window behind it). It also recounts each building's calculation: work, goods, Morale and Prestige agree. Fixed on the way: the museum's Prestige (27 shown, 192 by its own steps), the yield's parts shown in the calculation, props appear from smaller fields, a second farm at week 80 so the ideas can be seen on a big farm.
