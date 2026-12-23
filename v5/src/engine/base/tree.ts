@@ -313,7 +313,14 @@ export const copyTier = (n: NodeDef, copy: number): number => (n.copyTiers ? n.c
 
 // ------------------------------------------------------------ costs (balance.md §3)
 
-export interface Cost { prestige: number; gold: number; wp: number; materials: string[]; tier: number }
+/** `shares`: each material's part of the WP (they sum to 1); absent, an even split (D-1136). */
+export interface Cost { prestige: number; gold: number; wp: number; materials: string[]; shares?: number[]; tier: number }
+/** A cost whose goods are half `good`, its own materials the other half (a good it already pays keeps that part on top). */
+function halfIn(good: string, c: Cost): Cost {
+  const own = new Map<string, number>([[good, 0.5]]);
+  for (const m of c.materials) own.set(m, (own.get(m) ?? 0) + 0.5 / c.materials.length);
+  return { ...c, materials: [...own.keys()], shares: [...own.values()] };
+}
 
 /** balance.md: a building's Build node tier is its intro tier: its starting good's tier, or the stated exceptions; else 1. */
 export function buildTier(name: string): number {
@@ -419,7 +426,8 @@ function nodeCostAt(building: string, n: NodeDef, copies: number): Cost {
       const cost = priced(building, c.half![h!]!, h!, 1, /^special:(portions|own)\d$/.test(n.id) || building === P.items.building || KIN_NODES.includes(n.id) ? 0 : held(nt));
       // D-1103 point 1293 (the designer: "pls remove all \"seeding\" materials. for example, iirc to unlock grain now you have to pay grain,
       // remove it."): no yield upgrade costs its own good any more (D-0305's seed, point 319's crops and mushrooms)
-      return cost;
+      // D-1103 point 2163: a toggle's upgrade pays the good it draws, for half of its building materials (the WP is the same)
+      return n.kind === 'toggle' && n.consumes?.length ? halfIn(n.consumes[0]!, cost) : cost;
     }
   }
 }

@@ -731,7 +731,7 @@ function lend(s: GameState, c: Cost | null): GameState {
   const goldGap = c.gold - s.gold;
   if (goldGap > 0) t = { ...t, gold: s.gold + goldGap };
   // D-1136: each material its own units; D-1103 point 617: the seed is a good like them (lent, never bought)
-  const need = c.wp > EPS ? materialUnits(c.materials, c.wp) : [];
+  const need = c.wp > EPS ? materialUnits(c) : [];
   for (const { good: g, units } of need) {
     const gap = units - (t.stock[g] ?? 0);
     if (gap > EPS) t = { ...t, stock: { ...t.stock, [g]: (t.stock[g] ?? 0) + gap + EPS } };
