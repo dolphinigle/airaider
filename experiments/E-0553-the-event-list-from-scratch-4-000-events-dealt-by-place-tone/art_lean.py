@@ -13,6 +13,8 @@ ANIMAL = {'wolfkin': 'wolf', 'catfolk': 'cat', 'dragonkin': 'dragon'}
 def animal(x, kind): return ANIMAL[x] if x != 'wolfkin' or not kind or re.search('wol(f|ves)\\b', kind.lower()) else next((a for a in ('fox', 'jackal') if a in kind.lower()), 'dog')  # the wolfkin men are also dogs and foxes (point 2090)
 def beast(x, g, kind):  # a man is the whole animal, a woman has its ears and tail, or horns (point 2080)
     if g == 'man': return f'a scaled anthro dragonman, {kind}, with a snout, scales all over his face and body' if x == 'dragonkin' else f'a furry anthro {animal(x, kind)}man, {kind}, with a snout, fur all over his face and body'
+    if x == 'dragonkin':  # a dragon's tail, not a devil's (point 2114): heavy and scaled, no spade or hook tip
+        kind = re.sub(r'\b(slim|medium|thin|slender)\b ', '', re.sub(r' (with|ending in) an? ([a-z]+ )?(spade|hook|hooked|arrow)\b[a-z ]*', '', kind)); kind = re.sub(r'\bdragon tail\b', 'dragon tail, heavy at the base and covered in scales,', kind, count=1).rstrip(',')
     if x == 'dragonkin': return 'a woman with ' + (kind if 'dragon' in kind else 'dragon horns and a dragon tail, ' + kind)
     a, _, hair = kind.partition(', ')  # "tiger, orange hair": her ears and tail are said once (2026-12-23)
     return f'a woman with {a} ears and a tail, {hair}' if hair and 'hair' not in a else f'a woman with {ANIMAL[x]} ears and a tail, {kind}'
@@ -45,7 +47,7 @@ The cast. You hand out the peoples over the whole table yourself. First see whic
 - Catfolk men, of 100: orange tigers 20, lions 20, white tigers 13, black panthers 11, other tigers (black, golden, blue-grey) 10, snow leopards 10, house cats 8, leopards or jaguars 5, a lynx, puma or cheetah 3.
 - Wolfkin men, of 100: wolves 64 (grey 23, black 13, brown 12, white 9, red 4, golden 3), dogs 27 (mostly German shepherds and huskies, then Samoyeds and Dobermans, now and then a golden retriever, Rottweiler or Saint Bernard), foxes 9; very rarely a jackal.
 - Dragonkin men, of 100: red 22, black 18, blue or teal 15, white 10, gold 10, green 10, grey 6, purple 4, orange 3, brown 2. Their tails: spikes or plates along the top 30, a blade or hook tip 14, a flame, crystal or ice tip 12, fins 10, a long eastern tail with a fur tuft 10, smooth 10, ridged like a crocodile's 8, a spade tip 6; mostly of medium thickness.
-- Dragonkin women: any colour. Their tails, of 100: smooth 26, fins 18, a blade or hook tip 16, a flame, crystal or ice tip 12, small spikes 12, a fur tuft 10, a spade tip 6; long, slim or medium. Never a club at the tip of any tail.
+- Dragonkin women: any colour. Their tails, of 100: smooth 32, fins 18, a blade tip 16, a flame, crystal or ice tip 12, small spikes 12, a fur tuft 10; long and heavy, never a spade or hook tip (a devil's). Never a club at the tip of any tail.
 - Wolfkin and catfolk women: vary the animals and the hair in the same spirit.
 
 Write the cast first, one short line a story: its id, then each person as people, sex and kind. Look it over as a whole against the aim and mend it where one people or animal comes too often or not at all. Then write the pictures with that cast.
