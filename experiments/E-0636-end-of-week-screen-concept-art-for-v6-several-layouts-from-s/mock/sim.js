@@ -19,7 +19,7 @@ const UNITS = () => [
   U('Ama', 'southerner-woman', 'nature', 7, 2, 'farm'), U('Garrow', 'northerner-man', 'nature', 5, 1, 'farm'), U('Tova', 'easterner-woman', 'nature', 4, 1.5, 'farm'),
   U('Dagna', 'westerner-woman', 'cooking', 4, 2, 'kitchen', 1), U('Halla', 'northerner-woman', 'cooking', 5, 1, 'kitchen'),
   U('Brann', 'orc-man', 'alchemy', 5, 1.5, 'brewery'), U('Iska', 'catkin-woman', 'alchemy', 4, 2, 'brewery', 1),
-  U('Tamsin', 'catkin-woman', 'survival', 7, 3, 'lodge'), U('Rusk', 'wolfkin-man', 'survival', 8, 2, 'lodge'),
+  U('Sten', 'northerner-man', 'survival', 7, 3, 'lodge'), U('Rusk', 'wolfkin-man', 'survival', 8, 2, 'lodge'),
   U('Odo', 'westerner-man', 'tailoring', 6, 3, 'tailor'), U('Lene', 'westerner-woman', 'tailoring', 4, 1, 'tailor'),
   U('Kell', 'southerner-man', 'mining', 6, 1, 'mine'), U('Vosk', 'dragonkin-man', 'mining', 5, 2, 'mine', 1),
   U('Hesk', 'orc-man', 'smithing', 6, 1.5, 'smithy'), U('Marro', 'southerner-man', 'smithing', 4, 1, 'smithy'),
@@ -45,13 +45,13 @@ const THRALLS = () => [
   U('Dagna', 'westerner-woman', 'cooking', 5, 2, 'kitchen', 1), U('Mako', 'southerner-man', 'cooking', 4, 1, 'kitchen', 1),
   U('Iska', 'catkin-woman', 'alchemy', 5, 2, 'brewery', 1), U('Drust', 'orc-man', 'alchemy', 4, 1.5, 'brewery', 1),
   U('Skadi', 'wolfkin-woman', 'survival', 7, 2.5, 'lodge', 1), U('Ulf', 'wolfkin-man', 'survival', 7, 1.5, 'lodge', 1),
-  U('Lin', 'easterner-woman', 'tailoring', 5, 1, 'tailor', 1), U('Emeric', 'elf-man', 'tailoring', 5, 3, 'tailor', 1),
+  U('Lin', 'easterner-woman', 'tailoring', 5, 1, 'tailor', 1), U('Nerys', 'elf-woman', 'tailoring', 5, 3, 'tailor', 1),
   U('Vosk', 'dragonkin-man', 'mining', 6, 2, 'mine', 1), U('Goran', 'northerner-man', 'mining', 5, 1, 'mine', 1),
   U('Harl', 'southerner-man', 'smithing', 6, 1.5, 'smithy', 1), U('Aldo', 'westerner-man', 'smithing', 4, 1, 'smithy', 1),
-  U('Nerys', 'elf-woman', 'alchemy', 7, 2.5, 'lab', 1), U('Corr', 'catkin-man', 'crafting', 5, 1, 'yard', 1), U('Runa', 'northerner-woman', 'crafting', 5, 2, 'yard', 1),
-  U('Ilsa', 'elf-woman', 'artistry', 5, 3, 'atelier', 1), U('Sanna', 'southerner-woman', 'artistry', 6, 2, 'atelier', 1),
+  U('Hamid', 'southerner-man', 'alchemy', 7, 2.5, 'lab', 1), U('Corr', 'catkin-man', 'crafting', 5, 1, 'yard', 1), U('Runa', 'northerner-woman', 'crafting', 5, 2, 'yard', 1),
+  U('Cassian', 'southerner-man', 'artistry', 5, 3, 'atelier', 1), U('Leander', 'westerner-man', 'artistry', 6, 2, 'atelier', 1),
 ];
-const THRALLS_LATER = [['Gerda', 'northerner-woman', 'mining', 4, 2, 1], ['Bodil', 'northerner-woman', 'intimidation', 6, 2], ['Tomo', 'easterner-man', 'cooking', 3, 1, 1], ['Zarra', 'dragonkin-woman', 'smithing', 5, 2.5, 1],
+const THRALLS_LATER = [['Gerda', 'northerner-woman', 'mining', 4, 2, 1], ['Bodil', 'northerner-woman', 'intimidation', 6, 2], ['Tomo', 'easterner-man', 'cooking', 3, 1, 1], ['Varn', 'wolfkin-man', 'smithing', 5, 2.5, 1],
   ['Kass', 'southerner-man', 'intimidation', 6, 2.5], ['Milo', 'catkin-man', 'survival', 4, 1.5, 1], ['Orsa', 'orc-woman', 'nature', 4, 1, 1], ['Hild', 'westerner-woman', 'alchemy', 4, 2, 1]];
 const PENS = [['Rowan', 'westerner-man', 'crafting', 2.5], ['Vala', 'northerner-woman', 'survival', 3], ['Dorn', 'orc-man', 'mining', 2], ['Mei', 'easterner-woman', 'artistry', 3], ['Basil', 'elf-man', 'nature', 2.5], ['Mags', 'orc-woman', 'cooking', 1.5], ['Rell', 'wolfkin-man', 'smithing', 3], ['Tansy', 'catkin-woman', 'tailoring', 2.5], ['Korr', 'dragonkin-man', 'crafting', 2], ['Amira', 'southerner-woman', 'cooking', 3]];
 const NAMES = 'Rowan Vala Dorn Mei Basil Mags Rell Tansy Korr Amira Wick Astrid Gorrak Yuna Faelan Urga Varg Mirri Zarak Nadia Tobin Freya Hurk Aiko Ilan Brugha Fenrik Sable Drazan Leila'.split(' '); // a captive's face is one of ten, its name one of thirty

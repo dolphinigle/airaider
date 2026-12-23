@@ -68,6 +68,8 @@ Out: the fix buttons, "Your changes" and its verdicts ("Solved"), "Enough again"
 
 Measured (`shot.cjs`, 100 weeks each): nothing overflows, no page errors; 2.8 (mercs) and 3.1 (thralls) comments a week, about 260 different ones, the most repeated 3 to 4 times. `try.cjs`: four companies of each kind.
 
+Haiku's look: every comment fits the fact it stands under; uneven news tiles, small level tags and the unexplained Control line fixed; the pasted characters are off the news pictures (the paintings already show the people). **Five of v5's shared characters may read as under age** (Haiku, on the mini sprites, faces and three on the full art) and left the mock: elf woman thrall Artistry, elf woman thrall Alchemy, southerner woman thrall Artistry (sprites), dragonkin woman thrall Smithing (splash and face), catfolk woman Survival (face only). To redraw or clear by the designer's eye; the v6 set is drawn new anyway.
+
 ## Verdict
 
 ## Next

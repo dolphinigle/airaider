@@ -62,7 +62,7 @@ function talk(r) {
 const chain = '<svg class="coin" viewBox="0 0 34 34" aria-hidden="true"><g fill="none" stroke="#cfd3da" stroke-width="4"><rect x="3" y="11" width="16" height="12" rx="6"/><rect x="15" y="11" width="16" height="12" rx="6"/></g></svg>';
 function controlPanel(r, t) {
   const c = r.control, mx = Math.max(c.now, c.defiance) * 1.08, short = c.ratio < 1, d = c.defiance - c.was.defiance, e = c.now - c.was.now, bar = (n, v, col, x) => `<span>${n}</span><i style="width:${v / mx * 100}%;background:${col}"></i><span class="n">${v}${x ? ` <small class="${(x > 0) === (n === 'Control') ? 'up' : 'down'}">${x > 0 ? '+' : '−'}${Math.abs(x)}</small>` : ''}</span>`;
-  return `<section class="panel pop" style="--i:3"><div class="row">${chain}<h2 style="margin:0">Control over the thralls</h2></div><div class="flow">${bar('Control', c.now, short ? '#ff8f7d' : '#6db35f', e)}${bar('Defiance', c.defiance, '#b58a5a', d)}</div>${short ? `<div class="down" style="margin-top:8px;font-weight:700">Short by ${Math.max(1, c.defiance - c.now)}: every thrall's Terror is at ${Math.floor(c.ratio * 100)}%</div>` : ''}${c.away ? `<div class="row" style="margin-top:9px">${face(c.away, 44, 'bed', { off: true })}<span>${U(c.away).n} is in bed, ${c.weeks} more ${c.weeks > 1 ? 'weeks' : 'week'}</span></div>` : ''}${say(t.control)}</section>`;
+  return `<section class="panel pop" style="--i:3"><div class="row">${chain}<h2 style="margin:0">Control over the thralls</h2></div><div class="flow">${bar('Control', c.now, short ? '#ff8f7d' : '#6db35f', e)}${bar('Defiance', c.defiance, '#b58a5a', d)}</div>${short ? `<div class="down" style="margin-top:8px;font-weight:700">Short by ${Math.max(1, c.defiance - c.now)}: every thrall's Terror is at ${Math.floor(c.ratio * 100)}%</div>` : '<div style="margin-top:8px">Enough Control: Terror is at full</div>'}${c.away ? `<div class="row" style="margin-top:9px">${face(c.away, 44, 'bed', { off: true })}<span>${U(c.away).n} is in bed, ${c.weeks} more ${c.weeks > 1 ? 'weeks' : 'week'}</span></div>` : ''}${say(t.control)}</section>`;
 }
 function captivePanel(r, t) {
   const C = r.captives, ready = C.list.filter(c => c.done >= c.need), tr = C.list.filter(c => c.done < c.need).sort((a, b) => (a.need - a.done) - (b.need - b.done)); let sum = 0;
@@ -81,13 +81,13 @@ function screen(r) {
 // ---- the paper's minor news with a comment each (the paper's own look is E-0615's; here only the comments are new)
 function paper() {
   const N = NEWS.filter(e => !e.only || e.only === kind), nm = (e, s) => (e.cast && e.cast[kind] || []).reduce((a, u, i) => a.replaceAll(`{${'AB'[i]}}`, U(u).n), s);
-  const pic = (e, big) => `<div class="npic" style="background-image:url(img/n/sn-${e.n}.webp)">${(e.cast && e.cast[kind] || []).map((u, i) => `<img src="img/p/${u}-${e.pose[i]}.webp" alt="${U(u).n}" style="left:${i ? 46 : 12}%">`).join('')}<b class="nt">${big ? e.t : nm(e, e.news)}</b></div>`;
+  const pic = (e, big) => `<div class="npic" style="background-image:url(img/n/sn-${e.n}.webp)"><b class="nt">${big ? e.t : nm(e, e.news)}</b></div>`;
   const e = N.find(x => x.n === openN), bub = (c, k) => { const u = U(c[0]); return `<div class="say">${face(c[0], k ? 62 : 46, '', { lvl: false })}<p><b>${u.n}</b>${c[1]}</p></div>`; };
   return `<div class="paper"><h2>Minor news</h2><div class="news">${N.map(x => `<button class="nt1" data-news="${x.n}">${pic(x)}${bub(x[kind][0])}</button>`).join('')}</div></div>${e ? `<div class="veil" data-close><article class="ncard">${pic(e, 1)}<p class="nx">${nm(e, e.x)}</p><div class="nsay">${e[kind].map(c => bub(c, 1)).join('')}</div><button class="next" data-close>Close</button></article></div>` : ''}`;
 }
 function draw(still) {
   const r = G.s.report, m = r.moment && ackd !== r.week;
-  const pics = h => h.replace(/img\/[ugcsnp]\/[\w-]+\.webp/g, p => (window.PICS || {})[p] || p); // the page ships its pictures in pics.js
+  const pics = h => h.replace(/img\/[ugcsn]\/[\w-]+\.webp/g, p => (window.PICS || {})[p] || p); // the page ships its pictures in pics.js
   stage.innerHTML = pics(`<div class="fort"></div>${view === 'paper' ? paper() : screen(r)}${m && view === 'week' ? `<button class="moment" id="moment"><img src="img/c/${r.moment.u}.webp" alt=""><b>${U(r.moment.u).n} is level ${r.moment.lvl}</b><span>The first in the company</span></button>` : ''}`);
   for (const c of stage.querySelectorAll('.col')) { const d = [...c.querySelectorAll('[data-drop]')]; while (d.length && c.scrollHeight > c.clientHeight + 2) d.pop().remove(); for (const p of c.querySelectorAll('.panel')) if (p.querySelector('h2') && p.querySelector('h2').textContent === 'Held back' && !p.querySelector('.row')) p.remove(); } // a crowded week drops its least important rows
   document.querySelectorAll('[data-view],[data-kind]').forEach(b => b.setAttribute('aria-pressed', b.dataset.view ? b.dataset.view === view : b.dataset.kind === kind));
