@@ -69,3 +69,22 @@ FFC = fix('FFC', r8.R8B, [
 if __name__ == '__main__':
     for k, s in {'FFA': FFA, 'FFB': FFB, 'FFC': FFC}.items():
         open(os.path.join(here, 'prompts', k + '.txt'), 'w').write(s); print(k, len(s))
+
+# The final Haiku reads (2026-12-23): FFA still had crossguard swords on the Smithy rack, one crossed-tools goods icon and round
+# gold badges behind the cards' workplace icons; FFC a sawhorse with X legs in the Work Yard. One edit each (the picture as its only
+# ref), merged back in the affected boxes only.
+EDIT = ("Edit the attached picture, a game screen. Keep the whole picture exactly as it is: the same layout, panels, words, numbers, "
+        "names, faces, colours and framing, every pixel outside the changes below unchanged. Change only these things:\n")
+FFAe = EDIT + ("- In the Smithy room, every sword on the wall rack becomes a long-handled axe, a plain spear or a smith's hammer, standing "
+               "upright and apart, with no crossguard and nothing crossing anything else.\n"
+               "- In the goods column at the right, any icon that shows two tools or weapons crossed becomes one single tool alone.\n"
+               "- On every unit card in the two rows at the bottom, the small workplace icon on the portrait's bottom-right corner loses "
+               "its round gold badge and rim: the icon itself (the anvil, the pot, the book, the sack, the pickaxe, the hoe) sits there "
+               "plain, a little larger, with only a thin dark outline; the names, levels, faces and numbers stay exactly as they are.\n"
+               "No cross shapes anywhere: no plus signs, no X marks, no crossing bars.")
+FFCe = EDIT + ("- In the Work Yard, the sawhorse with X-crossed legs becomes a plain chopping stump, a short round log standing upright, "
+               "with nothing laid across it.\n- Any timber with diagonal braces crossing in an X becomes upright posts and level "
+               "beams only.\nNo cross shapes anywhere: no plus signs, no X marks, no crossing bars.")
+if __name__ == '__main__':
+    for k, s in {'FFAe': FFAe, 'FFCe': FFCe}.items():
+        open(os.path.join(here, 'prompts', k + '.txt'), 'w').write(s); print(k, len(s))

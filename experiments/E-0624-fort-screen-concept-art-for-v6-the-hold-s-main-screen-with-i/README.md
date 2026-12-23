@@ -2,10 +2,10 @@
 id: E-0624
 title: Fort screen concept art for v6: the hold's main screen with its data, menus, goods, layers and units
 date: 2026-12-22
-status: running
+status: done
 type: lab
 question: What does the fort (the hold's main screen) look like in v6, painted as concept art, with its data at the top, its menu links, the goods list, the fort's own controls (layers) and the units list?
-verdict:                  # one line, filled in when done: the answer
+verdict: works: the fort screen as three final pictures (busy fort, goods expanded, starter fort) in docs/img/concept-art/screens/, pts 2063-2079
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -56,10 +56,14 @@ Round 7 drawn: R7A no border behind the goods; R7B the expanded list, which stil
 
 Finals (pt 2079), `make-final.py`: FFA the busy fort (round 7's layout, plain workplace icons, the walkways named, no swords, no crossed tools), FFB the goods expanded as an edit of FFA (a solid list laid over its right part, so the rest stays and the list covers), FFC the starter fort (the Gate on the ground storey, no diagonal braces).
 
+Finals drawn (2026-12-23): FFA, FFC first try; FFB as an edit of FFA, then laid over FFA's own pixels (`raw/pics/FFBm2.png`: FFB inside x >= 1026, y >= 46, blurred 3 px) so the two match and the list covers. Haiku reads: every label right (top bar, twelve room plates, 27 card names in two rows, the starter's four rooms, its tooltip "Items: build a Warehouse"); the Gate on the ground storey; seven menus locked; everyone adult. Fixed by one edit each, merged in boxes from a Haiku grid read: FFA's crossguard swords on the Smithy rack, a crossed-tools goods icon and the round gold badges behind the cards' workplace icons (now plain icons); FFC's sawhorse with X legs (now a chopping stump); checked clean, no seams. **Not achieved:** in the goods-expanded picture the cards end at a gap between two cards right at the list's edge, so none shows cut off under it; a pixel widening of the list's edge (`FFBm3`) looked pasted and was dropped. Left: the basement storey has a ledge with no rail; some goods blocks show more icons than numbers; an Atelier icon reads as a famous portrait.
+
+The finals, in `docs/img/concept-art/screens/`: `fort-1-busy.jpg` (FFAm), `fort-2-goods-expanded.jpg` (FFBm2), `fort-3-starter.jpg` (FFCm); on the page as "Fort screen, final".
+
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+The fort screen for v6, concept art (pts 2063-2079): the fort fills the screen and runs under a thin see-through interface: v5's top bar (the date and the next event, gold, prestige, morale, manpower, terror, Control, captives, the warnings, End Week), icon-only menus at the left that extend on hover, the layer switch alone at the fort's top right, RimWorld's goods column at the right with the weekly change and v5's shortage and out marks (the full list opens over the screen), the units as cards along the bottom in one or two rows with the quest selector's filters and sort at the tray's left. The early game hides what is not yet relevant (locked menus, no Terror, Control or captives). What changed the design: research into how other games lay out this screen (the world gets about 90% of it), after a first round that copied v5.
 
 ## Next
 
-Optional. The follow-up it suggests.
+The designer's word on the finals. Then the next concept art from concept-art.md section 7.
