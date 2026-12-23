@@ -1,13 +1,13 @@
-# Not drawn: the 602 large-bulge men
+# Not drawn: the 603 large-bulge men
 
-Every look whose `bulge` is `large` in the unit table (E-0564). The splash run E-0626 leaves them out: this session (Claude) declined to draw the bulge line, and the designer chose not to have them drawn without it (2026-12-23). None of them has a picture in `/mnt/work/airaider-splash/pics`.
+Every look whose `bulge` is `large` in the unit table (E-0564). The splash run E-0626 leaves them out: this session (Claude) declined to draw the bulge line, and the designer chose not to have them drawn without it (2026-12-23). None of them has a picture in `/mnt/work/airaider-splash/pics`, except the Dragonkin stone-axe warlord (`dragonkin-man/two-handed-heavy-4`): he was drawn without the line, and is listed at the designer's word.
 
 Their rows (E-0564 `tables/TABLE/rows`) and splash lines (E-0620 `TABLE-merc`, `TABLE-thrall`; wolfkin men in E-0614 and E-0619) are finished like everyone else's. The same list as data: `held.json`, pairs of table and id.
 
 | Table | Mercs | Thralls | Total |
 |---|---|---|---|
 | catkin-man | 46 | 25 | 71 |
-| dragonkin-man | 48 | 26 | 74 |
+| dragonkin-man | 49 | 26 | 75 |
 | easterner-man | 33 | 17 | 50 |
 | elf-man | 22 | 12 | 34 |
 | northerner-man | 53 | 28 | 81 |
@@ -92,7 +92,7 @@ Their rows (E-0564 `tables/TABLE/rows`) and splash lines (E-0620 `TABLE-merc`, `
 | unarmed-3 | Catkin belly wrestler | merc | musclegut |
 | weapon-and-shield-3 | Catkin bronze-shield gladiator | merc | bara |
 
-## dragonkin-man (74)
+## dragonkin-man (75)
 
 | Id | Name | Kind | Body |
 |---|---|---|---|
@@ -168,6 +168,7 @@ Their rows (E-0564 `tables/TABLE/rows`) and splash lines (E-0620 `TABLE-merc`, `
 | throwing-2 | Dragonkin deep-sea harpooner | merc | bara |
 | throwing-4 | Dragonkin horseshoe thrower | merc | musclegut |
 | two-handed-heavy-2 | Dragonkin tree-trunk maul guardian | merc | bear |
+| two-handed-heavy-4 | Dragonkin stone-axe warlord | merc | bara |
 | unarmed-1 | Dragonkin elbow-and-tail fighter | merc | bara |
 | weapon-and-shield-4 | Dragonkin dented-shield veteran | merc | musclegut |
 
