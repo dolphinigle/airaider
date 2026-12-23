@@ -42,3 +42,4 @@ The designer, 2026-12-24, before going to bed: "go ahead and pilot it" and "writ
 - First thousand concepts: nearly every idea belongs to its person; about a third of the rests are asleep.
 - At 2,144, 3,139, 4,240 and 5,474 concepts, eight or nine read each time: as good as the first; no idea takes over a pose (asleep is the commonest, a quarter of the rests).
 - **All 5,482 have their concepts (2026-12-24 04:13).** Readers, round 1, over the whole game: about 33 ideas in a hundred share something with another (half of them near the same words somewhere in the 5,482, half only the same idea in one race and gender), 0.6% make no sense. Two repair rounds follow.
+- **After one repair round over all 18 tables, readers named 12 to 13 ideas in a hundred** (33 before), four in five of them only loosely alike. Those were rewritten too (round 2, one batch of 508 failed and keeps its old lines). The art lines started 04:51.
