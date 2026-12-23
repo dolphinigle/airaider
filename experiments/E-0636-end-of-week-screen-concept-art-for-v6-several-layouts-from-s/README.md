@@ -98,6 +98,8 @@ At the top of the right column, only in a week with one: the quest (its picture,
 
 Fixed right after: the nine building tiles were piled on one spot (a style name shared with the Newspaper view), which the fit checks did not see and Haiku's look did. `mock/overlap.cjs` now checks 100 weeks of both companies for tiles lying on each other.
 
+An injured squad member stands out (pt 2162): red frame, broken heart, hourglass with the weeks; Haiku reads who and how long at once.
+
 ## Verdict
 
 ## Next
