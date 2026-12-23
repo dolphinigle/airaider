@@ -21,8 +21,8 @@ You see the whole table at once. Vary the pictures across it: the places, the pe
 
 - "names": a fitting name for {{A}} and {{B}} where the story has them, else {{}}.
 - "place": what the place is, plainly ("a big castle kitchen").
-- "people": the main one to three, each [who they are, with their name if they have one; people; "man" or "woman"; build]. Peoples: {', '.join(T.RACES)}: what the story or its trigger says, else yours to choose. Over the table the nine peoples come up about equally often, dragonkin, catfolk and wolfkin as often as westerners; only orc women come up half as often. Count them before you answer. Builds: {', '.join(T.BUILDS['man'])} for men; {', '.join(T.BUILDS['woman'])} for women. The sexes as "who is in it" says. For a picture with no people, [].
-- "others": which one to three peoples the people around them are, where the place would have others ("dragonkin" at the Dragon Throne's court; our own company is mixed); [] where the main people are alone. Vary it across the table.
+- "people": the main one to three, each [who they are, with their name if they have one; people; "man" or "woman"; build]. Peoples: {', '.join(T.RACES)}: what the story or its trigger says, else whoever fits it naturally. As a guide, use all nine peoples across the table, dragonkin as readily as westerners, and orc women about half as often as the other women. It is a guide, not a quota: the story comes first. Builds: {', '.join(T.BUILDS['man'])} for men; {', '.join(T.BUILDS['woman'])} for women. The sexes as "who is in it" says. For a picture with no people, [].
+- "others": which one to three peoples the people around them are, where the place would have others ("dragonkin" at the Dragon Throne's court; our own company is mixed); [] where the main people are alone or it does not matter.
 - "tone": "slice" (everyday people, an everyday moment), "middle" (attractive people in an ordinary moment) or "hot" (attractive people showing skin). Your choice, as the story suits; a thrall's picture is never hot.
 - "mood": one or two words.
 - "hour": the time of day and the weather. Snow or autumn leaves only where the story or its trigger has them.
