@@ -1,0 +1,3 @@
+#!/bin/bash
+# shot.sh OUT u d m times [w] [size]
+cd /mnt/work/airaider-splash/pages/anim; nice timeout 60 google-chrome --headless --allow-file-access-from-files --use-angle=swiftshader --enable-unsafe-swiftshader --hide-scrollbars --window-size=${7:-1900,1700} --virtual-time-budget=9000 --screenshot=$PWD/$1.png "file://$PWD/strip.html?u=$2&d=$3&m=$4&t=$5&w=${6:-460}" 2>/dev/null; nice timeout 60 google-chrome --headless --allow-file-access-from-files --use-angle=swiftshader --enable-unsafe-swiftshader --virtual-time-budget=9000 --dump-dom "file://$PWD/strip.html?u=$2&d=$3&m=$4&t=$5&w=60" 2>/dev/null | grep -o "ERR[^<]*\|<title>ok" | head -3

@@ -510,6 +510,11 @@ The four face lines are written with the poses, after the character table, from 
 - **Sad has idle B's cell** (points 2054, 2055; the designer: "then we can replace idle-B with sad"; "i kinda want to add Sad too if possible"; "no fourth row"). **The wind-up stays:** the blade trails sweep the weapon from its wind-up pose to its attack pose (`sweepBand` in v5's `stage/actor.ts`). When its pose is written: sad stands, shoulders and head down, so that it does not look like rest.
 - **v5 stays as it is** (the designer: "the sprite is for v6 only"): its sheets, prompts and frame names keep rest A and B, serious, hurt and victory. The faces do not change in either (neutral, happy, serious, shocked).
 - **The v6 pose rules are not designed yet (point 2118):** they start from the [concept art](concept-art.md) (the work sprites, the rooms, the quests, the screens), not from v5. The demo E-0628 used v5's rules. The list below is v5's, kept for v5 and as material.
+- **v6 poses, ruled so far (pt 2121):** when and how often each is used: [Sprite poses in use](https://claude.ai/artifact/ST4ZaTs8amMcD5pjJ78Lhz).
+  - **Surprised** reads both as being hit and as being startled in an event; torn clothes; the sexier pose on purpose, as most gachas do with the damaged art.
+  - **Rest and leisure** carry props. **Talk** shows one person only, no silhouette, so that two mercs can talk to each other. **Work** may show a second person as a silhouette where the job needs one (Intimidation); most jobs do not.
+  - **Wind-up and attack** also play in the Watchtower, the Pillory Hall, the Colosseum (Gladiator) and the Training Ground. **Sad** is for events first, and a lost quest. Which pose a curio plays is its writer's choice.
+  - **Walk, work and attack in motion:** proposals and samples in E-0634, waiting for the designer.
 - **v5 pose rules:** [E-0206 pose-writer-rules.md](../../experiments/E-0206-sprite-art-style-test-animatable-sprites-walk-frames-work-on/pose-writer-rules.md), read in full before writing or judging a pose. The core:
   - every pose fits its one narrow cell, weapon and companion included; only the attack spans two cells, reaching right (D-0569);
   - long weapons upright, planted or slung; level only in the attack (D-0569);

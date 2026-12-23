@@ -1,0 +1,4 @@
+<!DOCTYPE html><body style="margin:0;background:#fff;font:700 22px sans-serif"><div id="o" style="display:flex;flex-wrap:wrap;gap:4px"></div><script src="marks.js"></script><script src="engine.js"></script><script src="acts.js"></script><script src="units.js"></script><script>
+(async()=>{const q=new URLSearchParams(location.search),u=q.get('u'),d=q.get('d'),m=q.get('m'),ts=q.get('t').split(',').map(Number),W=+q.get('w')||460;
+try{const S=await loadUnit(u),foe=d==='attack'?await loadUnit(FOE[u]):0;for(const t of ts){const b=document.createElement('div'),c=document.createElement('canvas');const [w,h]=d==='walk'?[470,520]:d==='work'?[520,560]:[1160,640];c.width=W;c.height=Math.round(W*h/w);b.append(t.toFixed(2)+' s',document.createElement('br'),c);o.append(b);d==='attack'?attack(c,S,foe,m,t):d==='work'?work(c,S,m,t):walk(c,S,m,t)}document.title='ok'}catch(e){o.textContent='ERR '+(e.stack||e)}})()
+</script>
