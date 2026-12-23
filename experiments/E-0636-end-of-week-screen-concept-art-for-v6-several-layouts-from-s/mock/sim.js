@@ -55,10 +55,9 @@ function create(seed) {
   const order = o => { s.orders = s.orders.filter(x => x.key !== o.key).concat(o); };
   const cancel = key => { s.orders = s.orders.filter(x => x.key !== key); };
 
-  /** Who should move to workplace `id`: someone with no job first, else a hand from the workplace with the most to spare. */
+  /** Who should move to workplace `id`: a hand from the workplace with the most to spare. */
   function helper(id) {
-    const taken = new Set(s.orders.map(o => o.unit)), w = wp(id), free = s.units.filter(u => u.job === 'idle' && !u.sick && !taken.has(u.id));
-    if (free.length) return free.sort((x, y) => rate(y, w) - rate(x, w))[0];
+    const taken = new Set(s.orders.map(o => o.unit)), w = wp(id);
     let best = null;
     for (const v of WP) {
       if (v.id === id) continue;
@@ -77,6 +76,7 @@ function create(seed) {
       if (o.t === 'move') { const u = s.units.find(x => x.id === o.unit); o.from = u.job; u.job = o.to; u.moved = s.week + 1; }
       if (o.t === 'dorm') { s.dorm += 0.8; s.gold -= 400; }
     }
+    for (const u of s.units) if (u.job === 'idle' && u.next) { u.job = u.next; u.next = null; }
     s.week++;
     const wk = s.week, news = {}, back = [];
     for (const u of s.units) {
@@ -148,7 +148,7 @@ function create(seed) {
     }
     for (const u of s.units.filter(x => x.job === 'idle')) {
       const w = WP.slice().filter(x => x.good).sort((x, y) => (low[x.good].left - (u.skill === x.skill ? 3 : 0)) - (low[y.good].left - (u.skill === y.skill ? 3 : 0)))[0], to = low[w.good].left > 8 && u.skill === 'artistry' ? wp('atelier') : u.skill && WP.find(x => x.skill === u.skill && low[w.good].left > 3) || w;
-      trouble.push({ key: 'idle:' + u.id, kind: 'idle', unit: u.id, why: { t: u.why, text: u.why || 'no job' }, fx: [], fix: { t: 'move', key: 'idle:' + u.id, unit: u.id, to: to.id, good: to.good, from: 'idle', was: r1(made[to.id]), gain: r1(can[to.id] + rate(u, to)), cost: null }, rank: 46 });
+      u.next = to.id; // set in the End Week popup, so this screen never lists it
     }
     const beds = stuck.filter(x => x.why === 'beds');
     if (beds.length > 1) trouble.push({ key: 'beds', kind: 'beds', why: { t: 'beds', text: 'The Dormitory is too poor for their level' }, fx: [{ t: 'stuck', units: beds.map(x => x.u) }], fix: s.gold >= 400 ? { t: 'dorm', key: 'beds', gold: 400 } : null, rank: 30 + beds.length * 3 });
