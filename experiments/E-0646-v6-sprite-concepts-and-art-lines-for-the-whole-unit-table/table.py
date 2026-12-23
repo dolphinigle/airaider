@@ -53,7 +53,7 @@ def row(s, **k):
 BAD = re.compile(r'crotch|bulge|genital|nipple|naked|\bchild(ren)?\b(?! ?like)|\bboy\b|\bgirl\b', re.I); n = lambda s: len(s.split())
 YOUNG = re.compile(r'\b(child(ren)?|kids?|bab(y|ies)|toddlers?|orphans?|boys?|girls?|schoolboys?|urchins?|infants?)\b(?! ?(goat|lamb))', re.I)
 def check(x, keys):
-    if keys is C: return (['adults only at work'] if YOUNG.search(x.get('work', '')) else []) + [f for f in C if not 2 <= n(x.get(f, '')) <= 11] + [f for f in C if BAD.search(x.get(f, '')) and 'child' not in x[f].lower()]
+    if keys is C: return (['adults only at work'] if YOUNG.search(x.get('work', '')) else []) + [f for f in C if not 2 <= n(x.get(f, '')) <= (14 if f == 'walk' else 11)] + [f for f in C if BAD.search(x.get(f, '')) and 'child' not in x[f].lower()]
     b = (['adults only'] if YOUNG.search(x.get('other', '')) else []) + [f for f in F if f != 'other' and not x.get(f)] + [f for f in LINES if not 5 <= n(x.get(f, '')) <= 20] + [f for f in F if re.search(r'crotch|bulge|genital|nipple|naked', str(x.get(f, '')), re.I)]
     return b + (['swing'] if x.get('swing') not in ('left', 'right', 'both', 'none') else []) + (['grip'] if x.get('grip') not in GRIP else []) + ([] if 'other' in x else ['other'])
 def ask(system, rows, ids, keys, name):
