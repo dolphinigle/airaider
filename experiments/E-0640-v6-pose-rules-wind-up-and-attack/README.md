@@ -26,6 +26,21 @@ The four feelings came alive once the writer had a researched pool and no fixed 
 - **Sides:** a few figures touch a cell's side, most in surprised, celebrate and the work of the very heavy (`page/cut.py` lists them); none loses more than its outline by the numbers. A little more room there, or a figure a few percent smaller for the heaviest.
 - Artifact: [Sprite poses](https://claude.ai/artifact/AtwfpcjwkNTqdPjmhq4p8A).
 
+### Round 2: the walk and the weapon's hand (the designer: "all of them doesnt switch legs"; "some windup to attack switch weapon from right hand to left hand")
+
+Three ways to get the other leg in front, on the same twelve. Measured by three Haiku reads of the legs (the mannequins, mixed in, read right every time) and by the brightness of the two shins:
+
+| Way | Legs change places |
+|---|---|
+| Round 1: words only, a standing dummy in both walk cells | 0 of 12 by brightness |
+| `walkfix.py` pair: the finished first step beside a coloured mannequin, only the second step drawn | 2 of 12 by brightness, at most 1 by the reader |
+| `walkflip.py`: code mirrors the character's own legs, the painter repairs the feet | 0 of 12 (it paints the usual leg back in front) |
+| **`walkfix.py` full: the whole sheet, coloured walking mannequins in the two walk cells, the near leg lit and the far leg in deep shadow** | **10 of 12 by brightness; the other two (dragonkin, wolfkin) 3 of 3 by the reader.** Dragonkin and cook needed a second drawing. Weakest: the cook (1 read of 3), the elf's long robe |
+
+- E-0634 got 2 of 6 with the same mannequins; what differs here is not tested apart (the first step's words, the far leg's shadow named in both steps, "the lit leg is on the right in the first step and on the left in the second").
+- **The hand:** the prompt now names the hand once for wind-up and attack together. Haiku reads hands badly (its answers for one picture differ), but the new sheets read steadier: whip near hand in both by most reads. The cook is the least sure.
+- For the bulk: `shade.py` and one leg read on every sheet, redraw those that fail both.
+
 ## Verdict
 
-Open: the designer has not judged it yet.
+The poses: "overall the poses are great" (D-1103 point 2178), the dragonkin halberdier's blow "excellent". The new walk and hands: not judged yet. Next: the poses in two phases, concepts in the table first (point 2179).
