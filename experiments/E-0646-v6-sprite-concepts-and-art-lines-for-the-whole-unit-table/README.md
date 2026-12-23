@@ -1,0 +1,42 @@
+---
+id: E-0646
+title: v6 sprite concepts and art lines for the whole unit table
+date: 2026-12-24
+status: running
+type: lab
+question: Can both passes of E-0644 be written for all 5,482 characters so that every idea fits its person and few repeat?
+verdict:
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+The designer, 2026-12-24, before going to bed: "go ahead and pilot it" and "write the concept table, and once done the art table. if they ened to be redone we can since lots of tokens ... just rmb, no overspeccing, variety checks, and remember the result of your research on the gacha game poses etc". A pilot whose pictures do not show their ideas, or a table full of the same ideas, would send us back to the briefs.
+
+## Setup
+
+- `table.py`: the two passes for every row of E-0564 (18 race and gender tables, mercenaries and thralls apart). Opus low, ten people of two different jobs side by side for the concepts, five for the art lines. `concept.md` and `art.md` are the briefs, E-0644's with small changes. `RUN=1 python3 -B table.py concept|art N`, resumable; `STOP` in this folder ends a run cleanly.
+- **Work:** a fighter works at the building of their skill (pt 2183). **Combat thralls: Claude's reading, not yet confirmed by the designer:** Mage Tower, Shrine, Colosseum (Gladiator, Melee), Tournament Grounds (Marksman, Ranged). It is `PLACE` in `table.py`; only the thralls' `work` lines would be redone.
+- **Idea pools** (`grow.py`, `pool/`): E-0639's 60 ideas a pose from the gacha and chat sticker readings, grown from the same readings; the trades, six fighters' buildings and blows too. Each batch is dealt a few.
+- **Checks on text only** (`check.py`, `motif.py`): near-doubles over the whole game by shared words; an Opus reader for each pose of a table ("I have seen this one"); a reader for sense (not visible in one picture, three hands, a child, blood, wrong mood). The named ones are written again.
+- **Pilot:** 18 characters, one of each race and gender, 16 mercenaries and 2 thralls, drawn once each on the Codex subscription (`pilot/`, `prompts/`; pictures in `/mnt/work/airaider-splash/pages/pose6`).
+
+## Result
+
+**The pilot.** Page: artifact "Sprite poses" (AtwfpcjwkNTqdPjmhq4p8A), first tab. The designer's look is awaited.
+
+- All 18 sheets came on the first try, 61 to 83 seconds each. Haiku against the concepts: 16 of 252 pictures do not show their idea (five of them the moon-fairy priestess), and the walk changes legs on 18 of 18. The bear at the zoo was too big for its cell: the art brief now says to show only the part of a big thing they work on.
+- **A smaller placeholder does not make the figure smaller:** three characters got a layout with the figure at 88%; the painter drew them as tall as the others.
+- **The designer:** "the chinese cliff herb picker has 6 columns at first row", "wolfkin one also has 6 on row 1", "a lto of the props are cut off for the work", "the concepts seems to be excellent except for that one thing", "majority is good though", "all good otherwise. make ajdustment then go ahead and write the tables".
+  - **Six pictures in a row:** both have an idle that is an action (tucks a sprig, raises the hammer), and the painter drew a plain standing figure first. With the old wording 9 of these two characters' 11 sheets came out wrong, and neither "exactly one in each cell" nor a wide placeholder in the rest cell helped. **Numbering the fourteen pictures ("1. Idle.", "pictures 1 to 5, one in each cell") gave 8 right of 8.** `page/count.py` counts figures and lines, so a wrong sheet is found by code and drawn again.
+  - **Cut props:** the art brief now asks for whole things narrower than the person (a boulder instead of a cliff, a cub instead of a bear), and the fixed text says that what they work on is seen whole with magenta on both sides. The herb picker's cliff ran along 332 pixels of the cell's side, now none. With the numbers the figures as a whole keep inside their cells better (0 to 5 small touches a sheet).
+  - One sheet with the final text (the ore breaker) was refused as "violence" and is held; the page shows his test sheet with the same sentences.
+
+**The concepts, first 125 batches.** Few words come back often, yet the readers found the same picture in about a fifth of the ideas of a table (paper cranes, soaking feet, pocket chess, counting on fingers): the people copied the dealt lines. So the pool was made about three times bigger, each batch is dealt 8 lines a pose instead of 12, and the brief says that a line taken as it stands is a repeat.
+
+**The repair round works** (tried on the wolfkin men, 306 people): readers named 24% of the ideas in round 1 and 14% after the rewrite, most of those only loosely alike. Every table gets two rounds, then the art lines (`night.sh`).
+
+**Sanity checks** (the designer: "do sanity check every thousand or something"), nine at random each time, read in full:
+
+- First thousand concepts: nearly every idea belongs to its person; about a third of the rests are asleep.
