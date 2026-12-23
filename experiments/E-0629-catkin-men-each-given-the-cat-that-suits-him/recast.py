@@ -4,6 +4,7 @@
   check    old cats, twins, names, lengths
   shapes   nothing on the shape of the face in the splash line, no ruffs, no "broad" (the designer: "faces too wide", "just odnt mention those?")  -> lean.json
   handsome one Opus call reads all 304 and gives some of them one short handsome feature (the designer: "define someo f their faces yea to make them more handsome")  -> handsome.json; `handsome save` puts it into the splash line
+  cheeks   one Opus call gives 30 of the 304 (10%) short cheek fur (the designer: "same for catkin, you can give it that too but 10%")  -> cheeks.json; `cheeks save` puts it into the splash line
   save     into the table's rows and E-0620's batches (text swapped in place, nothing else touched)"""
 import collections, concurrent.futures as cf, glob, json, os, re, sys, importlib.util
 H = os.path.dirname(os.path.abspath(__file__)); X = H + '/..'; W = glob.glob(X + '/E-0620-*')[0]; ROWS = sorted(glob.glob(X + '/E-0564-*/tables/catkin-man/rows/*.json')); BAT = sorted(glob.glob(W + '/catkin-man-*/batches/*.json'))
@@ -98,6 +99,7 @@ For each chosen man write one feature of the face, 2 to 5 words, that a painter 
 Reply with one JSON object per chosen man, each on ONE line: {{"id", "face"}}. Nothing else.'''
 def handsome():
     F = H + '/handsome.json'
+    if sys.argv[2:] == ['undo']: G = json.load(open(F)); new = {i: dict(look=L[i]['look'][:-len(f) - 2]) for i, f in G.items() if L[i]['look'].endswith(', ' + f)}; swap(BAT, new); print(len(new), 'of', len(G), 'taken out'); return   # "makes their faces weird" (the designer)
     if sys.argv[2:] == ['save']:
         G = json.load(open(F)); new = {i: dict(look=L[i]['look'].rstrip('.') + ', ' + f) for i, f in G.items() if f not in L[i]['look']}; swap(BAT, new); print(len(new), 'saved'); return
     def go():
@@ -105,4 +107,19 @@ def handsome():
         r = [json.loads(m.rstrip(',')) for m in re.findall(r'^\s*(\{.*\},?)\s*$', t, re.M)]; assert len(r) > 90 and all(x['id'] in R and len(x['face'].split()) < 8 for x in r), t[:300]; return r
     G = {x['id']: x['face'].strip(' .') for x in P.tries(go, 'handsome')}; json.dump(G, open(F, 'w'), indent=0, ensure_ascii=False); print(len(G), collections.Counter(G.values()).most_common(12)); print('watch', [(i, f) for i, f in G.items() if re.search(r'broad|wide|heavy|thick|full|ruff|cheek fur|round|square', f)])
     for i in G: print(i, C[i]['cat'], '|', L[i]['look'], '+', G[i])
-if __name__ == '__main__': {'handsome': handsome, 'shapes': shapes, 'count': count, 'write': write, 'check': check, 'save': save}[sys.argv[1]]()
+CS = f'''You are the character designer of {P.WORLD}. These are all its catkin men: furry anthro cats, grown men, drawn as attractive anime characters that players want to collect. None of them has visible cheek fur. For variety, 30 of the 304 (a tenth) shall have some.
+
+Read all of them side by side and choose the 30 it suits best: a rugged tiger, a lynx, a shaggy brawler, a warm big worker, a fluffy soft one. Spread them over kinds of cat, jobs, mercs and thralls. Leave out lions with a mane, masked men, and the elegant leading men with a sleek face.
+For each write the words the painter reads, 2 or 3 words: short cheek ruffs in most (with a colour from his coat or a plain word: "short white cheek ruffs", "neat cheek ruffs", "scruffy cheek ruffs"), "fluffy cheeks" for 5 or 6 soft ones. The fur stays short, so that the face keeps its shape.
+
+Reply with one JSON object per chosen man, each on ONE line: {{"id", "cheeks"}}. Nothing else.'''
+def cheeks():
+    F = H + '/cheeks.json'
+    if sys.argv[2:] == ['save']:
+        G = json.load(open(F)); new = {i: dict(look=re.sub(r'(, (?:no head hair|[^,]*\b(?:eyes?|hair|mane|mohawk|crop|curls|topknot|braid\\w*)\b))', lambda m: ', ' + G[i] + m.group(1), L[i]['look'], count=1)) for i in G if G[i] not in L[i]['look']}; assert all(G[i] in x['look'] for i, x in new.items()), [i for i, x in new.items() if G[i] not in x['look']]; swap(BAT, new); print(len(new), 'saved'); return
+    def go():
+        t = P.ask(CS, '\n'.join(f"{i} | {R[i]['name']} | {C[i]['cat']} | {R[i]['archetypeFamily']}, {R[i]['body']} | {R[i]['personality']} | {L[i]['look']}" for i in R), effort='low', writes=False)[0]
+        r = [json.loads(m.rstrip(',')) for m in re.findall(r'^\s*(\{.*\},?)\s*$', t, re.M)]; assert 27 <= len(r) <= 33 and all(x['id'] in R and len(x['cheeks'].split()) < 6 for x in r), (len(r), t[:300]); return r
+    G = {x['id']: x['cheeks'].strip(' .') for x in P.tries(go, 'cheeks')}; json.dump(G, open(F, 'w'), indent=0, ensure_ascii=False); print(len(G), collections.Counter(C[i]['cat'] for i in G), sum(i.startswith('thrall') for i in G), 'thralls')
+    for i in G: print(i, C[i]['cat'], R[i]['body'], '|', L[i]['look'], '+', G[i])
+if __name__ == '__main__': {'cheeks': cheeks, 'handsome': handsome, 'shapes': shapes, 'count': count, 'write': write, 'check': check, 'save': save}[sys.argv[1]]()
