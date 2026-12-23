@@ -1,0 +1,79 @@
+---
+id: E-0642
+title: Building screen for v6: several layouts as a clickable mock, a production building with its tiles and a general one
+date: 2026-12-23
+status: running           # planned | running | done | abandoned
+type: lab                 # sim | playtest | lab | judge | research
+question: "How should v6's building screen be laid out, for a production building with its tiles and for a general one?"
+verdict:                  # one line, filled in when done: the answer
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+The player spends a lot of time on the building screen (D-1103 point 2149), above all the production building's with its choosable tiles. Which layout reads best and is quickest to use, from a week 2 farm (one worker, two tiles) to a late smithy (six workers, 36 tiles, ten goods)? The designer, on starting it (2026-12-23): "ok building screen next. go ahead and create several mocks / images".
+
+## Setup
+
+A clickable mock, `mock/` (`build-img.py` makes `pics.js`; `shot.cjs <out> AB` and `CD` side by side take the pictures and check that nothing clips or overlaps). The content is v5's (`Building.tsx`, `Tiles.tsx`, `JobSlots.tsx`): the workers with their skill level and work, work × effectiveness, the tiles (their good, how much is worked, who works there, a missing input, a level too low), buying a tile, the goods with stock and the week's change, the inputs, the toggles with their steps, Auto with its checks, lower limits and priorities, the upgrades in the building (pt 1445), the step to the next building. Tiles are still bought (pt 2165). Yields, inputs, gates, work by level, tile prices and upgrade prices are the engine's (dumped from v5); stocks, flows and people are made up. The room pictures are the accepted concepts, the fort is `fort-4-one-row.jpg`.
+
+Five buildings: the farm in week 2 and week 25, a week 80 smithy, a tavern (Morale), a museum (Prestige). Four layouts:
+
+1. **In the room:** the room picture fills the screen, the crew along its front, tiles and goods on one panel; the upgrades on the panel's second tab.
+2. **Over the fort:** a window on the fort screen; the unit cards below it sort by the building's skill and a press puts one to work.
+3. **A shelf per good:** no painting: each good is a row with its inputs, − and + for its tiles, what it makes and its stock; a locked good is a shelf with its price.
+4. **The big field:** the tiles are the screen, the goods a hand of cards to lay on them.
+
+Page: https://claude.ai/artifact/NbPG2x5Vwpq4koMXVjFXqn (slug `aedceaf2-4647-41a6-9940-76ed8a70db15`).
+
+**Round 1 checked** (code and Haiku): fixed prices running into the bonus on the upgrade board, the fort's labels showing through the window, a covered word on a toggle, half-empty museum and tavern screens. Waits for the designer's pick; Claude leans to 3 for production (goods, tiles and stock on one line, still readable at 36 tiles).
+
+**The designer on round 1** (points 2174, 2175): "in general it looks good. however, missing a lot of features such as work calculation, upgrades, tier numbers. its fine if you want to separate or make them something that is clickable but it should be there" / "also i suggest you also conceptualize how the tiles is formed to make it fun" / "remember v5 tiles are prototypes".
+
+## Round 2: the missing features, and four ideas for the tiles
+
+**Added to every layout,** after going through v5's `Building.tsx` and `Tiles.tsx` again:
+- the work calculation, behind the work figure ("12 × 1.7 = 20"): each worker's work and trait, each part of the effectiveness, then the goods made (or the Morale, or the Prestige);
+- tier numbers: beside the building's name, on goods, over the upgrade columns;
+- an Upgrades button or tab with words and the count that can be bought; on hover what an upgrade does to the output and the goods it takes; gold levels at T4; Prestige held here, an owned upgrade switched off with a press;
+- Auto's own panel (what it makes, never below, stop at, priority), out of the goods rows;
+- buying a worker's place; what a thing is, on hover (a good's stock, weeks left, made and used here, inputs, level needed; a tile; a worker; a switch).
+
+Left out: the AI's theme text, and the special buildings' own parts (War Room, Inn, Embassy, Training Pit, Warehouse, Arsenal, Reliquary).
+
+**The tiles.** Ruled before: no bonuses for what stands next to what ("meh adjacency wasnt fun in loop hero"), seeing the place grow is the fun (D-0291), tiles are bought (pt 2165). Games looked at: Townscaper and Dorfromantik (placed pieces join up into something bigger; no score needed; the act done most must feel good), Manor Lords (fields drawn in any shape), Stardew Valley (growth is seen, not read), Triple Town (alike pieces become one bigger), Two Point Hospital (a room's worth from size turns into spamming items). Shallow: search summaries only, no source on the prototypes' own question of growing tiles in a management game. Four ideas, playable on the farm and the smithy (`mock/tiles.js`), none adding a number except W:
+- **J, land that joins up:** hexes; the same good side by side is one field with one fence, and gets a haystack, a scarecrow, a windmill as it grows (the smithy: crates, a crane, a furnace); a new tile is a wild plot the player picks to clear.
+- **W, a plot for each worker:** each has a row as long as their work, half a tile more a level. It changes a rule: tiles come with people, nothing is bought.
+- **M, four make a big one:** four alike become one big tile, sixteen one giant, so 36 tiles read as a few things.
+- **Q, land in odd pieces:** each purchase is one of three pieces of one to four tiles with a landmark (a well, an oak, stones, a pond, beehives), turned and placed by the player.
+
+**Round 2 checked.** `shot.cjs` runs the layouts, popups and tile ideas (nothing cut or overlapping, no page errors, apart from a worker's "away" label counted 5 px over its box and layout B's upgrades popup, where the check counts the window behind it). It also recounts each building's calculation: work, goods, Morale and Prestige agree. Fixed on the way: the museum's Prestige (27 shown, 192 by its own steps), the yield's parts shown in the calculation, props appear from smaller fields, a second farm at week 80 so the ideas can be seen on a big farm.
+
+**The designer on round 2** (point 2177): "the current way of doing tiles is better i think. just need presentational things to make it look nice, concept art in another word. ok i think i want you to concept art just that first, without most of the ui element. for produciton, in the room is best." So v5's plain grid of bought, painted squares stays, the four tile ideas are set aside, and production buildings use layout 1, In the room.
+
+## Round 3: the look of the tiles in the room, drawn
+
+Eight pictures: four ways to show the same twelve squares (four across, three deep), each for the farm and the smithy, no interface. The same content in all four: three pairs or so of the same good, one empty square, one not yet bought, four workers each in a square. `compose.py` writes the prompts, `draw3.sh` draws them (Codex subscription, no reference picture, art.md section 3).
+1. **Set in the floor:** stone-edged beds or work bays in the room's floor, seen from high at the front.
+2. **Little models on steps:** each square a chunky box with a small scene, standing on three stone steps.
+3. **Framed on the wall:** a carved lattice seen straight on, each opening a window into its scene.
+4. **Open cells:** three terraces or galleries, cut away like a doll house, a worker in each cell.
+
+**Drawn** (2 min 35 s for the eight, four at a time). Haiku on 2x crops: all eight hold the twelve squares with the prompt's contents in order, same goods alike, the empty and the wild square clear, four workers each in their own square, no lettering. Way by way: 1 the room shows clearly around the grid, the front row a little larger; 2 each square a model of its own, the steps cover most of the room and the smithy's boxes are dark; 3 the clearest grid, the room only at the margins, "reads more as a picture gallery"; 4 the most room-like, but its cells are arched, not square, and the stairs and waterfalls clutter. In `1-floor-farm` the elf woman could read young, so she was drawn again as a grown woman (`1-floor-farm-b`).
+
+**The designer on round 3** (points 2180, 2181): "framed on the wall is terrible. hmm actually i think probably best if you can make it into something where we can put the work sprite in it? (1) is definitely not great because it DOESNT look like a farm." Then: "after looking more, (1) might be ok. 3 and 4 are bad and not suitable for our purpose."
+
+## Round 4: tiles as stages for the work sprites
+
+`compose4.py`: three ways, farm and smithy, drawn with nobody in them. Every tile has its good along the back and clear ground in front, seen from the front and a little above, like the Hold's rooms; the farm is open country with a barn and a windmill. The page then stands v5's own work sprites (two frames, moving) in the tiles; a click puts one in or takes it out. 5 fields or bays in rows on the ground (look 1's idea, on a real farm); 6 three terraces or stepped floors; 7 thick blocks of land or floor.
+
+**Any number of plots (point 2182: "also this can be like 50 tiles right?").** v5 has no cap on tiles, so a painting of twelve is no answer. `compose-kit.py` asks for an empty backdrop and a sheet of eight cut-out plots per building (transparent background), `mock/build-kit.py` cuts them, and the page lays them out by code at 12, 24 and 50 tiles with 4, 6 and 6 or 7 workers; a click on a plot changes its good. At 50 a plot is 122 px (smithy 119) on the 1600 px screen and a worker 178 px, taller than its plot. The farm's plots fade into the grass at their edges; the smithy's keep their iron rim. The steel furnace was drawn again in white brick and blue flame, too close to the iron one at 50.
+
+**Checked.** Page clicks and counts by `mock/look-shot.cjs`, no errors. Found on the way: a dark box behind every worker, a class name (`fb`) already used by an old button; Haiku saw it twice before the pixels were measured. Three farm sprites that could read young were taken out (easterner woman thrall, easterner man thrall and elf man, all Nature); they are v5's own, for the designer to judge.
+
+**The designer on round 4** (point 2185): "ok i think i "set in the floor" style, but with "any number of plots". the merc should shrink appopriately. draw it so that the merc is working on the BOTTOM LEFT of it -- making it like fields in row where the entire bottom part is nothing is really werid".
+
+## Round 5: beds set in the ground, any number, the worker in the bottom left corner
+
+`compose-kit2.py`, drawn with look 1's picture attached for its finish: a garden floor and a smithy floor with nothing on them, and eight beds (platforms) a building, each with its good filling all of it but a clear corner at the bottom left. `mock/build-kit.py` cuts each bed by its own outline (the farm sheet's beds stand unevenly, with a white haze between them, trimmed by code). The page lays out 1 to 60 of them, picks the columns that make a bed largest, and sizes each worker to the bed: half its height, feet inside the kerb.

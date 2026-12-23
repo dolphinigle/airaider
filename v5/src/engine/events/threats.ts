@@ -235,10 +235,19 @@ const RAIDED_TOLD: Readonly<Record<string, [string, string, string, string]>> = 
   debt: ['The {f} Collected', 'Soldiers of the {f} walked into the strongroom and counted out what we owe, in front of everyone.',
     'The {f} Took Everything', 'Soldiers of the {f} emptied the strongroom and still called us short. They left promising to come back.'],
 };
+/** The week's threats on the real state once the week has opened (week/index.ts startNextWeek): threatStart runs on the prepared copy, whose
+ *  gold and units are dropped, so the raid told on the paper takes its gold and gives Raided here, and a unit on the run leaves its Job here. */
+export function openThreats(s: GameState): void {
+  for (const r of s.events.raidedNow ?? []) {
+    s.gold -= Math.min(r.taken, Math.max(0, s.gold));
+    for (const m of s.roster.mercs) giveMoodlet(m, 'raided', s.week, r.points);
+  }
+  delete s.events.raidedNow;
+  for (const q of s.quest.board) if (q.threat?.kind === 'escape' && q.threat.unit) breakOut(s, q.threat.unit);
+}
 function raided(s: GameState, r: NonNullable<GameState['events']['raidedDue']>[number], ev: GameEvent[]): void {
-  const had = Math.max(0, s.gold), taken = Math.min(r.take, had), short = taken < r.take, k = P.moodlets.kinds.raided!, points = short ? raidedPoints(taken, r.take) : k.points;
-  s.gold -= taken;
-  for (const m of s.roster.mercs) giveMoodlet(m, 'raided', s.week, points);
+  const now = (s.events.raidedNow ??= []), had = Math.max(0, s.gold - now.reduce((a, x) => a + x.taken, 0)), taken = Math.min(r.take, had), short = taken < r.take, k = P.moodlets.kinds.raided!, points = short ? raidedPoints(taken, r.take) : k.points;
+  now.push({ taken, points }); // landed by openThreats, on the real state
   const f = r.faction ? FACTION[r.faction] : undefined, told = RAIDED_TOLD[r.kind === 'debt' ? 'debt' : r.raiders ?? 'Bandits'] ?? RAIDED_TOLD.Bandits!;
   const [title, line] = (short ? told.slice(2) : told.slice(0, 2)).map(x => x.replace(/\{f\}/g, f?.name ?? 'faction'));
   const how = r.lost ? 'They beat the squad sent against them' : 'Nobody met them', what = short ? `all the company held, ${Math.round(taken)} gold of the ${r.take} they came for` : `${taken} gold`;

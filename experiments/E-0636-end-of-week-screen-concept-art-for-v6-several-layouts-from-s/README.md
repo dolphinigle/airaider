@@ -2,10 +2,10 @@
 id: E-0636
 title: End-of-week screen concept art for v6: several layouts from scratch
 date: 2026-12-23
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Which end-of-week screen, designed from scratch, tells the player what matters about the week and nothing else?
-verdict:                  # one line, filled in when done: the answer
+verdict: the settled mock and two pictures (pt 2167), what the week changed and no advice, few words  # one line, filled in when done: the answer
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -86,6 +86,32 @@ Drawn from the approved mock: `mock/frame.cjs` shoots one fixed week per company
 
 Also found: `buildings/<name>.jpg` is a sheet of four tiers, so the mock had shown four buildings squeezed into one; it now uses `-t3.jpg`.
 
+### Round 8: back on the mock, skills shown (pt 2155)
+
+The pictures wait. Level-up cards show the skills that rose (icon and new level); units whose second skill rose without a new level get a small row below. In the mock 70% of units have a second skill: about 3 level-ups and 1.7 lone skill rises a week. Fixed: a finished lesson raised a level without a card. 
+
+Then (pt 2157): a skill that rose without a level-up is a smaller card in its own panel; "close to level up" is gone; Prestige, Morale and Terror each have a graph of the last ten weeks, gold has none. Over 100 weeks something is left out for want of room in 1 week (merc) and 3 (thrall) in the middle column. Morale and Terror stand side by side (pt 2159), and every graph then fits in all 100 weeks.
+
+### Round 9: the quest, the side quests, the net per building (pt 2160)
+
+At the top of the right column, only in a week with one: the quest (its picture, Won or Lost, the squad with injuries and weeks, gold and a prize) and the side quests done (goods, a lent merc or a captive, an arrow, the gold); the gold panel's flag row is their sum. Along the bottom, beside Next Week: every production building with its good and the week's net (made less used). Captives and held-back people stop at four, lone skill cards at five, then "…". The mock's squad stays home after an injury, so about 25% of weeks have no quest. All fits in 100 weeks of both companies, except one graph in one thrall week and a few of the last held-back or skill cards in the fullest weeks.
+
+Fixed right after: the nine building tiles were piled on one spot (a style name shared with the Newspaper view), which the fit checks did not see and Haiku's look did. `mock/overlap.cjs` now checks 100 weeks of both companies for tiles lying on each other.
+
+An injured squad member stands out (pt 2162): red frame, broken heart, hourglass with the weeks; Haiku reads who and how long at once.
+
+"Won" is gone from the quest, one of the squad carries an MVP tag; "Lost" stays (pt 2164).
+
+### Round 10: settled, and drawn again (pt 2166; `make-r10.py`, `draw-r10.sh`)
+
+One of the squad comments on the quest, in about three of four quest weeks (`lines.js` SAY_QUEST, SAY_WHERE). Two pictures from the mock: RAM (merc, seed 42, week 25) and RAT (thrall, seed 15, week 57), the level-up cards the bright heart as in R7M2; every number and sentence of the prompts was compared with the mock's page text by code.
+
+Shown on the mock page's Pictures tab (`page-r10.py`), waiting for the designer. Haiku: every number and sentence right in both, nine tiles in order, MVP and injury marks there, nobody under 20. Off: RAM: the catfolk man in bed looks like a wolf, Halla has Sigrid's face; RAT: Orsa the orc reads as an elf, Ember has no dragonkin features, the rags tile shows a chest, the captives panel is half empty. In both the building tiles are rooms seen from the front, not from above (as the fort shows them).
+
 ## Verdict
 
+Accepted (pt 2167): the clickable mock's content and the two pictures RAM and RAT, now `docs/img/concept-art/screens/week-1-merc-company.jpg` and `week-2-thrall-company.jpg`, with the screen's rules in [concept-art.md](../../docs/design/concept-art.md) section 5. The small drawing slips listed in round 10 were left in. Lessons: drawn layouts were judged uninformative twice, while a clickable mock with 100 weeks of made-up play settled the content in an evening; a screen's words can mostly become pictures if a fresh reader checks it cold; a fit check does not see tiles piled on each other (`mock/overlap.cjs`); draw from a screenshot of the mock and compare every number of the prompt with it by code.
+
 ## Next
+
+The quest screens again with side quests on them (pt 2160), then the building screen (pt 2149).

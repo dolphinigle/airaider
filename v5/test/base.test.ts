@@ -17,7 +17,7 @@ import { injuryFee, newInjury, sellables } from '../src/engine/roster';
 import { stallCost, stallGoods, stallUnit } from '../src/engine/base';
 import { healFee } from '../src/engine/base/week';
 import { clone } from '../src/engine/util';
-import { applyEff, buildingMods, prestigeShare, shortOf } from '../src/engine/base/rules';
+import { applyEff, buildingMods, materialUnits, prestigeShare, shortOf } from '../src/engine/base/rules';
 import { toggleShown } from '../src/engine/base/wp';
 import { housingCapAt, inputUnits, itemDrawShare as itemDrawAt100, itemPoints, rationDraw as rationAt100, stallGold } from '../src/engine/base/tree';
 import { P as PH, rowPay } from '../src/engine/params';
@@ -49,6 +49,9 @@ function rich(seed = 1): GameState {
 }
 function run(s: GameState, cmd: BaseCommand): GameEvent[] {
   const ev: GameEvent[] = [];
+  // D-1103 point 2163: a toggle's upgrade pays its own good too; lent here, so a test's stock of it is what the test sets
+  const n = cmd.t === 'buy' ? treeOf(cmd.building).find(x => x.id === cmd.node && x.kind === 'toggle') : undefined, own = n?.consumes?.[0];
+  if (n && own) s.stock[own] = (s.stock[own] ?? 0) + materialUnits(nodeCost(cmd.t === 'buy' ? cmd.building : '', n, 0)).find(x => x.good === own)!.units;
   applyBaseCommand(s, cmd, ev);
   expect(ev.filter(e => e.t === 'error')).toEqual([]);
   return ev;
