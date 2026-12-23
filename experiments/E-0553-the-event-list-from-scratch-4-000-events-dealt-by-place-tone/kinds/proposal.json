@@ -301,7 +301,40 @@
    5
   ]
  ],
- "dogs": "husky, German shepherd, Doberman, malamute, Akita, Rottweiler and Belgian Malinois",
+ "dog breeds": [
+  [
+   "German shepherd",
+   25
+  ],
+  [
+   "Husky, malamute",
+   25
+  ],
+  [
+   "Akita",
+   15
+  ],
+  [
+   "Doberman",
+   12
+  ],
+  [
+   "Samoyed",
+   8
+  ],
+  [
+   "Golden retriever",
+   8
+  ],
+  [
+   "Rottweiler, Saint Bernard, other big dogs",
+   7
+  ],
+  [
+   "Shiba",
+   0
+  ]
+ ],
  "games": {
   "catkin-man": {
    "characters": 31,
@@ -368,6 +401,16 @@
     "Medium": 38,
     "Thick": 6
    }
+  },
+  "dog breeds": {
+   "Shiba": 15,
+   "Rottweiler, Saint Bernard, other big dogs": 12,
+   "Golden retriever": 12,
+   "Akita": 12,
+   "Doberman": 6,
+   "Husky, malamute": 3,
+   "German shepherd": 20,
+   "Samoyed": 19
   }
  }
 }
