@@ -149,7 +149,7 @@ function create(seed, kind = 'merc') {
       for (const c of s.pens) c.gain = 0; hallWork = sum(s.units.filter(u => u.job === 'hall' && !u.sick).map(u => defy(u.lvl) * 1.7)); let left = hallWork;
       for (const c of s.pens.filter(x => x.done < x.need).sort((x, y) => (x.need - x.done) - (y.need - y.done))) { const g = Math.min(left, c.need - c.done); c.gain = g; c.done += g; if (c.need - c.done < 0.05) c.done = c.need; left -= g; if (left <= 0) break; }
     }
-    const outing = rests ? null : { won, gold: quest, place: ['crypt', 'woods', 'snow'][Math.floor(h('place') * 3)], box: won && h('box') < 0.45 ? 1 : 0, squad: squad.map(u => ({ u: u.id, hurt: 0 })) };
+    const outing = rests ? null : { won, gold: quest, place: ['crypt', 'woods', 'snow'][Math.floor(h('place') * 3)], box: won && h('box') < 0.45 ? 1 : 0, squad: squad.map(u => ({ u: u.id, hurt: 0 })) }; if (outing) outing.mvp = squad[Math.floor(h('mvp') * squad.length)].id;
     for (const u of squad) if (u.hurt > 0) u.hurt--;
     if (outing && h('hurt') < (won ? 0.15 : 0.6)) { const x = outing.squad[Math.floor(h('who') * outing.squad.length)]; x.hurt = U0(x.u).hurt = h('long') < 0.6 ? 1 : 2; }
     // side quests: the Contracts Office's Supply offers and Merc loans, the Broker's Hall's captive requests (requests.md, captives.md)

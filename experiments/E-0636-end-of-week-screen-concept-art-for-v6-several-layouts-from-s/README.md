@@ -100,6 +100,8 @@ Fixed right after: the nine building tiles were piled on one spot (a style name 
 
 An injured squad member stands out (pt 2162): red frame, broken heart, hourglass with the weeks; Haiku reads who and how long at once.
 
+"Won" is gone from the quest, one of the squad carries an MVP tag; "Lost" stays (pt 2164).
+
 ## Verdict
 
 ## Next

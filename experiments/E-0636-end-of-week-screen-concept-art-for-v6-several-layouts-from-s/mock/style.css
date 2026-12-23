@@ -89,3 +89,4 @@ header [aria-pressed=true]{background:var(--paper);color:var(--dark);font-weight
 .side{display:grid;grid-template-columns:1fr 1fr;gap:12px 20px;padding:12px 18px!important}.sd{display:flex;align-items:center;gap:8px;font-size:21px}.sd .g{width:40px;height:40px}
 .th>.col:nth-child(3){gap:10px}.th>.col:nth-child(3)>.panel,.th .tr{padding:10px 16px!important}.th .place img{width:150px;height:96px}.th .col:nth-child(3) .say{margin-top:8px}.th .cap{gap:9px}
 .A>.col:nth-child(2){gap:12px}.A>.col:nth-child(2)>.panel{padding:13px 18px}
+.mvp{position:absolute;left:50%;top:-12px;transform:translateX(-50%);background:linear-gradient(#ffe08a,#e0a52c);color:#2a1a04;border:1px solid #fff2cf;border-radius:7px;padding:3px 9px;font-size:17px;line-height:1;letter-spacing:.04em}.qr{padding-top:9px}
