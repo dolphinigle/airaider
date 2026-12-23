@@ -4,7 +4,8 @@ import fcntl,glob,hashlib,json,os,random,re,shutil,subprocess,sys,tempfile,threa
 D='/mnt/work/airaider-splash'; H=os.path.dirname(os.path.abspath(__file__)); K=glob.glob(H+'/../E-0619-*')[0]; STOP=D+'/STOP'; GEN=os.path.expanduser('~/.codex/generated_images')
 def todo():
     J=[(f.split('/')[-2],os.path.basename(f)[:-4]) for f in glob.glob(D+'/prompts/*/*.txt')]
-    return sorted(J,key=lambda j:(int(j[1].rsplit('-',1)[1]),hashlib.md5('/'.join(j).encode()).hexdigest()))
+    F=open(D+'/first.txt').read().split() if os.path.exists(D+'/first.txt') else []   # ids to draw before the rest
+    return sorted(J,key=lambda j:('/'.join(j) not in F,int(j[1].rsplit('-',1)[1]),hashlib.md5('/'.join(j).encode()).hexdigest()))
 pic=lambda j:f'{D}/pics/{j[0]}/{j[1]}.png'
 def rows(): return [json.loads(l) for l in open(D+'/log.jsonl')] if os.path.exists(D+'/log.jsonl') else []
 def state():
@@ -17,6 +18,7 @@ R=rows(); refused={tuple(r['id']) for r in R if r['what']=='refused'}; Q=[j for 
 def log(j,what,**k):
     with mu: open(D+'/log.jsonl','a').write(json.dumps(dict(id=j,what=what,t=int(time.time()),**k))+'\n'); print(time.strftime('%H:%M'),'/'.join(j),what,k.get('s',''),k.get('why',''),flush=True)
 def draw(j):
+    if os.path.exists(pic(j)): return
     o=pic(j); os.makedirs(os.path.dirname(o),exist_ok=True); os.makedirs(f'{D}/keyed/{j[0]}',exist_ok=True); w=tempfile.mkdtemp(prefix='splash-'); tmp=w+'/out.png'; t=time.time()
     b=f'Use the built-in Codex image tool once on the ChatGPT subscription. Read "{D}/prompts/{j[0]}/{j[1]}.txt" and pass its whole text verbatim as the prompt. Set transparent_background false. Pass no referenced images. Locate the generated PNG from output_hint and copy its unmodified bytes to "{tmp}". Report the saved path or the exact provider error.'
     try: p=subprocess.run(['timeout','-k','30','900','codex','exec','--ignore-user-config','--ignore-rules','--skip-git-repo-check','--ephemeral','--enable','code_mode','--enable','image_generation','-m','gpt-6.2-sol','-c','model_reasoning_effort="low"','-c','forced_login_method="chatgpt"','-c','model_provider="openai"','-s','danger-full-access','--',b],cwd=w,stdin=subprocess.DEVNULL,capture_output=True,text=True,errors='replace'); out,err=p.stdout,p.stderr

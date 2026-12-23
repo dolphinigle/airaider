@@ -91,7 +91,10 @@ for x, l in zip(json.load(open(S18 + '/pick.json')), json.load(open(S18 + '/line
 S19 = glob.glob(H + '/../E-0619-*')[0]; data['wtsplash'] = []; L19 = {x['id']: x for g in glob.glob(S19 + '/batches/*.json') for x in json.load(open(g))}; W19 = json.load(open(S19 + '/sample.json'))
 R19 = {x['id']: x for g in glob.glob(H + '/tables/wolfkin-man/rows/*.json') for x in json.load(open(g)) if x['kind'] == 'thrall'}; assert set(L19) == set(R19), len(L19)
 O19 = {x['id']: x for g in glob.glob(S19 + '/batches-3/*.json') for x in json.load(open(g))}  # the first writing, before the thrall-life brief (pt 2010)
-def webp(src, name): Image.open(src).convert('RGBA').save(f'{out}/pics/{name}.webp', quality=90); return f'pics/{name}.webp'
+def webp(src, name):
+    o = f'{out}/pics/{name}.webp'  # an unchanged picture is not saved again (copy the last page with cp -rp)
+    if not os.path.exists(o) or os.path.getmtime(o) < os.path.getmtime(src): Image.open(src).convert('RGBA').save(o, quality=90)
+    return f'pics/{name}.webp'
 for k in W19 + sorted(i for i in L19 if i not in W19):
     l, r = L19[k], R19[k]; f = f'{S19}/raw/lifek/{k}.png'; pic = webp(f, f'life-wm-{k}') if k in W19 and os.path.exists(f) else ''; old = {}
     if k in W19 and not pic: print('no picture', k)
@@ -131,6 +134,12 @@ for z in json.load(open(S25 + '/pilot-4.json')) + json.load(open(S25 + '/pilot-3
 for t, K, i in N25 + O25:
     r, l = X21.rows(t)[i], X21.lines(t, K)[i]; k = f'{S25}/raw/pilot/keyed/{t}-{i}.png'; e_ = E25.get((K, i), {}) if t == 'dragonkin-man' else {}
     data['drag'].append(dict(name=r['name'].removesuffix(' thrall'), g='new' if [t, K, i] in N25 else 'men' if t == 'dragonkin-man' else 'women' if t == 'dragonkin-woman' else 'again', th=K == 'thrall', tag=' · '.join(z for z in (e_.get('dino', ''), 'wings' if r.get('wings') else '', 'pillory' if 'plank' in l.get('res', '') else '') if z), look=(lambda m: m.group(1) if m and t == 'dragonkin-man' else l['look'])(re.search(r'(?:a dinosaur man|anthro dragon): (.*?); an? ', open(f'{S25}/raw/pilot/prompts/{t}-{i}.txt').read())), pose=l['pose'], faces=l['faces'], pic=webp(k, f'd-{t}-{i}') if os.path.exists(k) else '', prompt=open(f'{S25}/raw/pilot/prompts/{t}-{i}.txt').read()))
+# the women's boldest outfits (the designer, 2026-12-23: "whats the sexiest one we have?", "can you pilot them"), from the big run E-0626
+data['bold'] = []; D26 = '/mnt/work/airaider-splash'
+for t, i in (z.split('/') for z in open(glob.glob(H + '/../E-0626-*')[0] + '/bold-women.txt').read().split()):
+    r, l = X21.rows(t)[i], X21.lines(t, 'merc')[i]; f = f'{D26}/keyed/{t}/{i}.png'
+    if not os.path.exists(f): print('no picture', t, i)
+    data['bold'].append(dict(name=r['name'], pic=webp(f, f'b-{t}-{i}') if os.path.exists(f) else '', fam=r['clothingFamily'], body=r['body'], clothes=r['clothes'], pose=l['pose'], prompt=open(f'{D26}/prompts/{t}/{i}.txt').read()))
 # the v5 in-game redraw on the new rules (E-0622): its five test pictures
 S22 = glob.glob(H + '/../E-0622-*')[0]; data['v5'] = []
 for i, n in (('02-westerner-woman', 'Westerner woman, merc'), ('05-elf-woman', 'Elf woman, merc'), ('08-dragonkin-man', 'Dragonkin man, merc'), ('09-wolfkin-man-thrall', 'Wolfkin man, thrall, first try'), ('r5-09-wolfkin-man-thrall', 'Wolfkin man, thrall, after the thrall-life fix')):
