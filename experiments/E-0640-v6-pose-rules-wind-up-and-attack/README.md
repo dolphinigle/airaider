@@ -64,6 +64,13 @@ The designer: "the lifted knees is bad"; "can you try simpler words. just say wh
 
 So wording alone does not do it, as E-0206 and E-0634 found.
 
+### Round 5: the walk in full side view, three characters
+
+The designer: "many are "slanted" to the viewer side, making their movements awkward"; "yeah dont draw walk in three quarters". The prompt had asked for a three-quarter view in every picture. `walkside.py`: "Walking to the right, seen exactly from the side, right leg forward, ..."; the general line now makes the two walking pictures "a full side view, with face, chest, hips, knees and both feet all pointing straight to the right".
+
+- **The side view is followed:** 11 of 12 pictures by one Haiku read (before: 5 of 6 slanted).
+- **The change of legs:** 1 of 6 pairs (the overseer with "right / left leg", 2 reads of 3); red / blue 0 of 3. In side view the two steps look alike whichever leg leads.
+
 ## Verdict
 
 The poses: "overall the poses are great" (D-1103 point 2178), the dragonkin halberdier's blow "excellent". The forced shade is refused; the walk is still open. Next: the poses in two phases, concepts in the table first (point 2179).
