@@ -102,3 +102,4 @@ header button{background:#2c231b;border:1px solid #5b4735;border-radius:8px;padd
 .wt .key{min-height:44px;padding:0 10px}.wt .key>b{font-size:30px;line-height:1.2}.wt .key>.i{width:32px;height:32px}.glass .ups.tall .un{min-height:54px;padding:2px 4px}.nx .un.mini{max-width:200px}
 .sw,.eq,.calc,.tabs button{flex:none;white-space:nowrap}.tabs{gap:6px}.sw b{flex:none}
 .tabs .eq{font-size:18px;gap:4px}.tabs .calc{gap:4px;padding:2px 6px}.tabs .sk{width:24px;height:24px}.tabs .eq .bad{font-size:16px;padding:2px 6px}.tabs .sw{padding:3px 6px;gap:5px}.tabs button[data-tab]{font-size:19px;padding:0 8px}.tabs .sp{min-width:0}.glass .key.calc{gap:7px;padding:2px 8px}.glass .key .kp{padding:3px 8px 3px 5px}
+.pic{width:1600px;height:900px;object-fit:cover;display:block}header.old{opacity:.85;font-size:16px}header.old>span{color:var(--soft)}

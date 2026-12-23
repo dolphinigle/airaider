@@ -49,3 +49,13 @@ Left out: the AI's theme text, and the special buildings' own parts (War Room, I
 - **Q, land in odd pieces:** each purchase is one of three pieces of one to four tiles with a landmark (a well, an oak, stones, a pond, beehives), turned and placed by the player.
 
 **Round 2 checked.** `shot.cjs` runs the layouts, popups and tile ideas (nothing cut or overlapping, no page errors, apart from a worker's "away" label counted 5 px over its box and layout B's upgrades popup, where the check counts the window behind it). It also recounts each building's calculation: work, goods, Morale and Prestige agree. Fixed on the way: the museum's Prestige (27 shown, 192 by its own steps), the yield's parts shown in the calculation, props appear from smaller fields, a second farm at week 80 so the ideas can be seen on a big farm.
+
+**The designer on round 2** (point 2177): "the current way of doing tiles is better i think. just need presentational things to make it look nice, concept art in another word. ok i think i want you to concept art just that first, without most of the ui element. for produciton, in the room is best." So v5's plain grid of bought, painted squares stays, the four tile ideas are set aside, and production buildings use layout 1, In the room.
+
+## Round 3: the look of the tiles in the room, drawn
+
+Eight pictures: four ways to show the same twelve squares (four across, three deep), each for the farm and the smithy, no interface. The same content in all four: three pairs or so of the same good, one empty square, one not yet bought, four workers each in a square. `compose.py` writes the prompts, `draw3.sh` draws them (Codex subscription, no reference picture, art.md section 3).
+1. **Set in the floor:** stone-edged beds or work bays in the room's floor, seen from high at the front.
+2. **Little models on steps:** each square a chunky box with a small scene, standing on three stone steps.
+3. **Framed on the wall:** a carved lattice seen straight on, each opening a window into its scene.
+4. **Open cells:** three terraces or galleries, cut away like a doll house, a worker in each cell.
