@@ -34,6 +34,14 @@ The designer: "pls read the newspaper first. this should not overlap (too much) 
 
 Haiku: every quoted word right (G has an extra "Pay Day" title), all adults; A's glow and amber notes came out weak; the "to fix" list is small in F, C and G. The designer: "none of them feels informative?" (pt 2135). The content goes to the designer as a list before round 3 is drawn.
 
+Then: "tehyre get old after 100 weeks?" (pt 2135).
+
+### Round 3: a clickable mockup (pt 2136)
+
+`mock/` (open `index.html`; `build-img.py` first, it copies the game's faces and icons into `img/` and `pics.js`, both gitignored), page https://claude.ai/artifact/WyEUKv1y1bVtdzX2YnXSNR. `sim.js` runs a small made-up company (not the game's numbers) so that every shortage has a real cause; a fix picked on the screen is carried out, and the next week says whether it worked ("Solved", "Still short", "Not needed"). Content, Claude's proposal: gold with what came in and went out and ten weeks of it; Prestige and the weeks to the next prize; who levelled, who is next, who is held back and by what; each problem by its root (what runs out and when, why, what it does, one fix); last week's changes and their results. A first level 10, 15 or 20 in the company gets a full-screen moment. Three layouts of the same weeks: **A** check-up in three columns, **B** the fort's board (each workplace a tile), **C** causes (a row a problem: cause, problem, effect, fix), which shrinks to one strip in a calm week.
+
+Measured: `try.cjs`, 100 weeks of four companies with a stand-in player: 0.9 to 1.4 problems a week, 21 to 38 calm weeks, the same problem list two weeks running 5 to 15 times. `shot.cjs`: nothing overflows in 100 weeks of the three layouts, no page errors, a picked fix is reported the week after. Haiku's first look: C the clearest; unnamed numbers, faint text and unnamed level-ups, fixed since.
+
 ## Verdict
 
 ## Next
