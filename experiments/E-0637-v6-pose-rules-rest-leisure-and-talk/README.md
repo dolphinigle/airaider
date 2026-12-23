@@ -2,12 +2,12 @@
 id: E-0637
 title: v6 pose rules, rest, leisure and talk
 date: 2026-12-23
-status: running
+status: done
 type: lab
 question: Do short guidelines for rest, leisure and talk give pictures that read at a glance and fit every place they play in?
-verdict:
+verdict: "Yes: approved by the designer; rest uses what they carry or find on the road and needs the widest cell, an Effects line keeps comic marks out."
 decisions: [D-1103]
-commit:
+commit: 2bc5f7918
 ---
 
 ## Question
@@ -33,4 +33,4 @@ Idle and work are approved (E-0635). The same method for the next three. A rest 
 
 ## Verdict
 
-Rest, leisure and talk approved apart from the smith's rest, which is redrawn and waits for the designer's look.
+Approved by the designer (point 2141: "otherwise its pretty good"). Rest may also use what they would find on the way, such as a stump; the brief says so now, the twelve pictures stay. Next: E-0638, the four feelings.

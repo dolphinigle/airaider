@@ -515,5 +515,6 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0634](E-0634-walk-work-and-attack-made-smooth-from-two-drawings-each/) | Walk, work and attack made smooth from two drawings each | lab | running |  | 2026-12-23 |
 | [E-0635](E-0635-v6-pose-rules-idle-and-work-drafted-from-the-concept-art-tri/) | v6 pose rules, idle and work: drafted from the concept art, tried on ten units | lab | done | "Yes: approved by the designer after five rounds; middle-length lines, station only, adult silhouettes, work B the action finished." | 2026-12-23 |
 | [E-0636](E-0636-end-of-week-screen-concept-art-for-v6-several-layouts-from-s/) | End-of-week screen concept art for v6: several layouts from scratch | lab | running |  | 2026-12-23 |
-| [E-0637](E-0637-v6-pose-rules-rest-leisure-and-talk/) | v6 pose rules, rest, leisure and talk | lab | running |  | 2026-12-23 |
+| [E-0637](E-0637-v6-pose-rules-rest-leisure-and-talk/) | v6 pose rules, rest, leisure and talk | lab | done | "Yes: approved by the designer; rest uses what they carry or find on the road and needs the widest cell, an Effects line keeps comic marks out." | 2026-12-23 |
+| [E-0638](E-0638-v6-pose-rules-sad-angry-surprised-and-celebrate/) | v6 pose rules, sad, angry, surprised and celebrate | lab | running |  | 2026-12-23 |
 <!-- index:end -->
