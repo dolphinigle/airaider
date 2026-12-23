@@ -55,6 +55,8 @@ The designer: "all good. go ahead and generate them all then" (2026-12-23); no v
 
 **Usage limit at 16:15, reset** (the designer: "token has been reset. resume"). Restarted; it sat idle, since E-0626's log still showed the 16:15 limit and `theirs()` waited 40 minutes after any limit. Now it waits only while E-0626's latest result is a limit (no drawn picture since). Folder 4 asks for no more than about 4 at once from here (with 18 at once each picture took 4 to 5 minutes); this run stays at 2. **Dragonkin men held too** (folder 4, E-0632: their scale colours and tails change); folder 4 sends the ids of the 74 drawn here that change.
 
+**Wolfkin men final (E-0630, on main at 8e31a84f7; the designer saw samples: no Rottweiler, two golden retrievers)**: each wolfkin man is now his own wolf, dog or fox (E-0630 `animal.py`, used by E-0614 and E-0619 `write.py`; a link `raw/E-0630-*` lets them find it from this folder). `lower` again for the 79 (all found once), `prompts` for all 79: 45 changed, 34 the same, the bulge line once in each. The 79 here: wolf 52, Samoyed 6, malamute 6, husky 6, Doberman 3, German shepherd 3, fox 2, golden retriever 1. Of the two drawn (the pilot), holy-1 is the same and stays; intimidation-2 changed and is drawn again (old in `redo/wolfkin-old/`). The run restarted with everything but the dragonkin men: 258.
+
 ## Verdict
 
 ## Next
