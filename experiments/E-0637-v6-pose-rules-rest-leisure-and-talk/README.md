@@ -22,7 +22,11 @@ Idle and work are approved (E-0635). The same method for the next three. A rest 
 ## Result
 
 - First writing (`draft1/`): sentences fit their people, but the smith lay flat (wider than her cell) and all twelve sat for leisure. Two places of the brief changed ("sitting, propped up or curled up", "on their feet or sitting, whichever is more like them"); second writing: nobody flat, five of twelve sit for leisure and the other seven lines do not say sitting.
-- Six sheets drawn, 63 to 93 seconds. Sheet 4 came back with an uneven magenta. Two Haiku readers: running.
+- Four drawings of the sheets, 62 to 96 seconds a sheet. What each showed:
+  1. **Comic marks nobody asked for** on nearly every sheet: sleep Zs, yellow speech dashes, sparkles, steam (`page/loose.py` lists free-floating pieces: about 45). "The space around the heads is plain magenta" did not remove them (sheet 4 had them again); the tested Effects line of E-0462, short and naming these marks, did (3 pieces left: a wood shaving, and the elementalist's own flame twice).
+  2. **The archer's shirt**: "open white wrap shirt" and "as open or as closed as in the splash" were read both ways; the splash's own words ("open to the waist over his bare chest") hold: open wherever the chest shows, covered by bow, arm or tail elsewhere (Haiku, six pictures). So `who` says how the garment is worn.
+  3. **A resting body is wider than a standing one**: in equal cells five of twelve rests ran into the side (`page/edge.py`). The rest cell is now the widest: 340, leisure 238, talk 270 of the real sheet's 1280, the figure the same size; idle and sad would have 432 left between them. The layout picture alone was ignored on five of six sheets (equal thirds drawn); with the sentence "the left cell is the widest ... keep the cyan lines exactly where the layout has them" two of three sheets had the lines exactly there and the third part way.
+  4. Sheets 1, 4 and 5 are drawn with that sentence, 2, 3 and 6 without it. Left: the overseer's leisure touches the left side for about 30 pixels, the butcher slightly.
 - Artifact, tab "Rest, leisure, talk": [Sprite poses](https://claude.ai/artifact/AtwfpcjwkNTqdPjmhq4p8A).
 
 ## Verdict

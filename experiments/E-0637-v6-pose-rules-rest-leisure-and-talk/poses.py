@@ -1,4 +1,4 @@
-"""v6 pose rules, rest, leisure and talk (unit-art.md section 8), the way E-0635 did idle and work: Opus low writes the three from rules.md; the "who" lines are E-0635's; two units a sheet, cells as wide as the real sheet's.
+"""v6 pose rules, rest, leisure and talk (unit-art.md section 8), the way E-0635 did idle and work: Opus low writes the three from rules.md; the "who" lines are E-0635's; two units a sheet, the cells planned for the real sheet, rest the widest.
   python3 -B poses.py write | prompts | draw N"""
 import glob, json, os, queue, re, shutil, subprocess, sys, tempfile, threading, time
 import numpy as np
@@ -28,15 +28,15 @@ def write():
     json.dump(r, open(HERE + '/poses.json', 'w'), indent=1, ensure_ascii=False)
     for x in r: print(x['id'], '\n  R:', x['rest'], '\n  L:', x['leisure'], '\n  T:', x['talk'])
 def dot(s): s = s.strip().rstrip('.'); return s[0].upper() + s[1:] + '.'
-CELLS = [(0, 336), (343, 680), (687, 1024)]
+CELLS = [(0, 455), (462, 782), (789, 1152)]   # rest is wider: 340, 238 and 270 of the real sheet's 1280, at the same figure size
 def template():
-    T = Image.open(S.TEMPLATE).convert('RGB'); o = Image.new('RGB', (1024, 1008), '#ff00ff'); d = ImageDraw.Draw(o); k = 1.5
+    T = Image.open(S.TEMPLATE).convert('RGB'); o = Image.new('RGB', (1152, 1008), '#ff00ff'); d = ImageDraw.Draw(o); k = 1.5
     for r in range(2):
         for c, (x0, x1) in enumerate(CELLS):
             m = T.crop((4, 60, 246, 316)); a = np.array(m).astype(int); b = ~((a[..., 0] > 200) & (a[..., 1] < 80) & (a[..., 2] > 200)); ys, xs = np.where(b); m = m.crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)); m = m.resize((round(m.width * k), round(m.height * k)), Image.LANCZOS)
             y = 504 * r + 478 - m.height; o.paste(m, ((x0 + x1) // 2 - m.width // 2, y))
-    for x in (337, 681): d.rectangle((x, 0, x + 5, 1007), fill='#00ffff')
-    d.rectangle((0, 501, 1023, 506), fill='#00ffff'); os.makedirs(W + '/in', exist_ok=True); o.save(W + '/in/template.png')
+    for x in (456, 783): d.rectangle((x, 0, x + 5, 1007), fill='#00ffff')
+    d.rectangle((0, 501, 1151, 506), fill='#00ffff'); os.makedirs(W + '/in', exist_ok=True); o.save(W + '/in/template.png')
 def prompts():
     template(); os.makedirs(HERE + '/prompts', exist_ok=True); L = json.load(open(HERE + '/poses.json')); S.HERE = W; J = {}
     for i in range(0, len(L), 2):
@@ -45,12 +45,13 @@ def prompts():
 Left, resting. {dot(x['rest'])}
 Middle, at leisure. {dot(x['leisure'])}
 Right, talking. {dot(x['talk'])}'''
-        open(f'{HERE}/prompts/{n}.txt', 'w').write(f'''Draw a 2D RPG sprite sheet, 1024 × 1008 pixels (64:63): two adults, one a row, three full-body pictures of each. Input 1 is the layout: draw its thin cyan lines and its cells as they are, and put the characters in place of the placeholder figures. The placeholder shows how tall the character is standing up; seated, they are the same size and so reach less high. Input 2 is the splash of the character in the top row, input 3 of the one in the bottom row. Take the face, hair, build, colours, clothes and gear from the splash and leave its scenery out.
+        open(f'{HERE}/prompts/{n}.txt', 'w').write(f'''Draw a 2D RPG sprite sheet, 1152 × 1008 pixels (8:7): two adults, one a row, three full-body pictures of each. Input 1 is the layout: draw its thin cyan lines and its cells as they are, and put the characters in place of the placeholder figures. The placeholder shows how tall the character is standing up; seated, they are the same size and so reach less high. The left cell is the widest, because a resting body spreads out: keep the cyan lines exactly where the layout has them, and leave free magenta on both sides of every figure. Input 2 is the splash of the character in the top row, input 3 of the one in the bottom row. Take the face, hair, build, colours, clothes and gear from the splash and leave its scenery out.
 {S.STYLE['proportions']} {S.STYLE['rendering']}
 {row(0, U[0])}
 {row(1, U[1])}
 Across a row the face, size and clothes stay the same, the clothes as open or as closed as in the splash. Everyone is turned to the right in three-quarter view, on the floor line of the layout.
-Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes. Every figure fits inside its own cell with a clear margin all around. The cells hold only the people and the things named here; the game adds the room.
+Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes. Every figure fits inside its own cell with a clear margin all around.
+Effects: every cell shows only the character and the things named here. Draw no sleep letters, speech lines, motion lines, sparkles, steam or any other effect; the game adds every effect later.
 Background: solid uniform vivid magenta #FF00FF edge to edge behind every sprite, no magenta on any character.
 ''')
     json.dump(J, open(W + '/jobs.json', 'w'), indent=1); print(len(J), 'prompts')
@@ -58,7 +59,7 @@ def one(n, pics):
     o = f'{W}/out/{n}.png'
     if os.path.exists(o): return
     w = tempfile.mkdtemp(prefix='po-', dir=W); tmp = w + '/out.png'; t = time.time()
-    b = f'Use the built-in Codex image tool once on the ChatGPT subscription. Read "{HERE}/prompts/{n}.txt" and pass its whole text verbatim as the prompt. 1024x1008 (64:63) or the nearest size the tool allows; if the tool has no size setting, leave it out. Set transparent_background false. Pass all three attached pictures as the referenced images, in the order attached. Locate the generated PNG from output_hint and copy its unmodified bytes to "{tmp}". Report the saved path or the exact provider error.'
+    b = f'Use the built-in Codex image tool once on the ChatGPT subscription. Read "{HERE}/prompts/{n}.txt" and pass its whole text verbatim as the prompt. 1152x1008 (8:7) or the nearest size the tool allows; if the tool has no size setting, leave it out. Set transparent_background false. Pass all three attached pictures as the referenced images, in the order attached. Locate the generated PNG from output_hint and copy its unmodified bytes to "{tmp}". Report the saved path or the exact provider error.'
     p = subprocess.run(['timeout', '-k', '30', '900', 'codex', 'exec', '--ignore-user-config', '--ignore-rules', '--skip-git-repo-check', '--ephemeral', '--enable', 'code_mode', '--enable', 'image_generation', '-m', 'gpt-6.2-sol', '-c', 'model_reasoning_effort="low"', '-c', 'forced_login_method="chatgpt"', '-c', 'model_provider="openai"', '-s', 'danger-full-access'] + [y for q in pics for y in ('-i', q)] + ['--', b], cwd=w, stdin=subprocess.DEVNULL, capture_output=True, text=True, errors='replace')
     ok = os.path.exists(tmp) and os.path.getsize(tmp) > 200000
     if ok: shutil.move(tmp, o)

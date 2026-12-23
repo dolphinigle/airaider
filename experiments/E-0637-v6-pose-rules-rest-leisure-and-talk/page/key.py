@@ -6,7 +6,7 @@ for u in sys.argv[1:]:
   for V in ['']:
     C=[]; q=4
     for c in range(3):
-        m=Image.open(f'{W}/cells/{u}-{V}{c}.png').convert('RGB'); m=m.crop((q,q,m.width-q,m.height-5)); a=np.asarray(m).copy(); cy=(a[...,0]<130)&(a[...,1]>150)&(a[...,2]>150); a[:,cy.mean(0)>.4]=(255,0,255); a[cy.mean(1)>.4]=(255,0,255); k=K.key(a); k=k[0] if isinstance(k,tuple) else k
+        m=Image.open(f'{W}/cells/{u}-{V}{c}.png').convert('RGB'); m=m.crop((q,q,m.width-q,m.height-7)); a=np.asarray(m).copy(); cy=(a[...,0]<130)&(a[...,1]>150)&(a[...,2]>150); a[:,cy.mean(0)>.4]=(255,0,255); a[cy.mean(1)>.4]=(255,0,255); k=K.key(a); k=k[0] if isinstance(k,tuple) else k
         C.append(k if isinstance(k,Image.Image) else Image.fromarray(np.asarray(k).astype('uint8'),'RGBA'))
     from scipy import ndimage as N
     for i,x in enumerate(C):

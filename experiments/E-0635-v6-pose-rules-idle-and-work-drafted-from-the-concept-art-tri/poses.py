@@ -11,7 +11,7 @@ SYSTEM = '''You pose finished characters of airaider, a turn-based medieval-fant
 
 ''' + RULES + '''
 The fields:
-- "who": the people they come from, man or woman, the build, and the two or three things that make them recognisable at this size (hair or fur, the main garment and its colour), 15 to 25 words.
+- "who": the people they come from, man or woman, the build, and the two or three things that make them recognisable at this size (hair or fur, the main garment, its colour and how it is worn, such as open to the waist), 15 to 25 words.
 - "idle": 12 to 20 words.
 - "a" and "b": one work movement, 12 to 20 words each. "a" is its start and names the job's one station or thing; "b" is the same movement finished, the stroke landed, with the same hands on the same thing, far enough from a to tell as black shapes.
 - "other": who the silhouette is, a grown adult of the same gender as the character, 1 to 3 words without "a" or "the", or "" when they work alone.
