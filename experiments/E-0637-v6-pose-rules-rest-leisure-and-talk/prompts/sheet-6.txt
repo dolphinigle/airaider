@@ -1,0 +1,13 @@
+Draw a 2D RPG sprite sheet, 1024 × 1008 pixels (64:63): two adults, one a row, three full-body pictures of each. Input 1 is the layout: draw its thin cyan lines and its cells as they are, and put the characters in place of the placeholder figures. The placeholder shows how tall the character is standing up; seated, they are the same size and so reach less high. Input 2 is the splash of the character in the top row, input 3 of the one in the bottom row. Take the face, hair, build, colours, clothes and gear from the splash and leave its scenery out.
+Super-deformed anime miniatures, 2.5 heads tall, expressive mature faces, broad compact torsos and oversized hands and feet. Japanese mobile RPG anime art: bold dark outlines, sharp controlled linework, clean digital colouring, hard-edged cel shadows and small hard-edged glossy highlights. Vibrant colors.
+Top row, from input 2: adult Catkin tiger man, muscular and furry, apricot-orange fur with dark stripes, wide white chest, open white wrap shirt, blossom-pink sash, meadow-green trousers, ringed tail.
+Left, resting. He sits hugging his plump ringed tail like a pillow, cheek sunk into the fur, bow beside him, eyes drooping, brows worried.
+Middle, at leisure. He sits cross-legged, stitching a pink flower onto a small blanket, full cheeks beaming, his ringed tail curled upright.
+Right, talking. He leans forward earnestly, one paw open and the other clutching his sash, speaking with a hopeful smile and worried brows.
+Bottom row, from input 3: adult Roman woman, very full bust and wide hips, long dark gold curls under a gold band, gilded sun-ray cuirass, dawn-pink cloak, blue leather strap skirt.
+Left, resting. She sits against her pack, wrapped in her pink cloak, sandals unlaced, standard laid beside her, eyes closed with a tired smile.
+Middle, at leisure. She stands with one foot forward, raising a brimming wine cup high in a toast, laughing proudly, curls tossed back.
+Right, talking. She stands tall with her standard planted, sweeping her open hand forward, chin up, speaking with a bright, commanding look.
+Across a row the face, size and clothes stay the same, the clothes as open or as closed as in the splash. Everyone is turned to the right in three-quarter view, on the floor line of the layout.
+Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes. Every figure fits inside its own cell with a clear margin all around. The cells hold only the people and the things named here; the game adds the room.
+Background: solid uniform vivid magenta #FF00FF edge to edge behind every sprite, no magenta on any character.

@@ -1,0 +1,9 @@
+Plan these people side by side, then write. Start from who each one is: their twist, their personality, their splash. A thing is in the picture because this person would really have it or do it. You choose freely; what follows is guidance.
+
+REST: this person off their feet and worn out, sitting, propped up or curled up on the floor, in the way they would let go when nobody needs them; the picture is narrower than they are tall. The same picture plays at a campfire, on a bed, in the infirmary and in a thrall's cell, so everything around them is their own and small: a blanket, a pack to lean on, the weapon laid down beside them.
+
+LEISURE: this person's own pleasure in a free hour, in good spirits, on their feet or sitting, whichever is more like them. It plays in the tavern, the mess hall and rooms like them, where many like to eat and drink, and others have a pastime of their own. The thing they enjoy is in the picture, small enough to hold.
+
+TALK: this person in the middle of a sentence, on their feet, speaking to somebody off to the right who is not in the picture. It is the picture stories use most: telling, asking, bargaining, giving an order. It shows how this person talks, with the whole body, and it suits good news and bad.
+
+HOW TO WRITE. One full sentence for each picture, the way you would tell a friend what you see: what the whole body is doing, with what, and the mood on the face. Give it one telling touch that is only theirs (a tail curled round a leg, a hum, a proud chin), and stop there. Every word is something the eye can see, in its plain meaning, because the painter draws what it reads; it has the splash and works out hands, feet and brows. Two sentences of the right size, from splashes the designer liked: "He swings the greatsword sideways with both hands, smiling brightly at the viewer." "He leans back against the gate, arms folded round his upright halberd, scowling and blushing."

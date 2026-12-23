@@ -2,12 +2,12 @@
 id: E-0635
 title: v6 pose rules, idle and work: drafted from the concept art, tried on ten units
 date: 2026-12-23
-status: running
+status: done
 type: lab
 question: Do pose rules taken from the concept art give idles and work pairs that read at a glance and fit the real sheet?
-verdict:
+verdict: "Yes: approved by the designer after five rounds; middle-length lines, station only, adult silhouettes, work B the action finished."
 decisions: [D-1103]
-commit:
+commit: 6800033e6
 ---
 
 ## Question
@@ -62,4 +62,4 @@ Idle and work approved by the designer after round 5: "ok looks fine" (2026-12-2
 
 ## Next
 
-The archer's robe held the same in both work pictures; then rest, leisure and talk the same way, then the other poses.
+Rest, leisure and talk: E-0637. After the approval one line of the drawing prompt changed, for the archer's robe ("the clothes as open or as closed as in the splash"), and sheet 6 was drawn again with it; the result is in E-0637.

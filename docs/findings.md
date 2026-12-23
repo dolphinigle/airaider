@@ -358,6 +358,7 @@ Rules:
 - **When a cheap writer makes one unit a call, the engine deals what a batch would have spread.** Left free, five of six scenes were at dusk; with the kinds always in one order the first took 9 of 12; naming the parts of thrall life in a dealt order, with one sign of it in the place line, turned free tradesmen into thralls (4 of 4). (E-0622)
 - **One still sprite breathes well in Godot.** A shader that lifts chest, shoulders and head, lets hair and cloth follow late and keeps the feet and a planted weapon still beat both the two-frame swap and a plain stretch for the designer (five units) (E-0623)
 - **A screen's interface concept art drawn as edits of the accepted scene paintings works: the scene stays, the interface goes on top, and a picked part of one mock (a tab, a check band) carries to the others when that mock is attached as the layout reference.** Merge an edit back only on boxes clear of everything else drawn there; a box that cuts a shape leaves a sliced edge (E-0633)
+- **Sprite pose prompts work at middle length: one full sentence of 12 to 20 words a picture (body, mood, one visible touch of their own), looks in about 20 words, the rest from the splash; 24 to 30 words of limb directions broke the guide, fragments were too thin.** A work pair is the start and the finish of one action. No box in the layout picture: the painter may draw it (E-0635)
 
 ## Doesn't work
 
