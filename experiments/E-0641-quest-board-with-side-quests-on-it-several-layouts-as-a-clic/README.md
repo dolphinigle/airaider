@@ -33,3 +33,9 @@ The accepted quest board (E-0615, `quest-1`, `quest-3`, `quest-4`) has only ques
 
 **Round 2 (point 2170):** every note names who asks, and two of the four come from a faction (the Southern Isles, the Wolfkin Tribes): the note is a small version of that faction's poster (its paper and banner), and the pay adds its favour, *Claude's* "+2" (v5 pays a tenth of a request's surplus, about a sixth of a quest's favour). The mock's column is now as wide as the painting's. `prompts/Q2.txt`, drawn twice.
 `Q2b` is the better (one point per tag; `Q2` has stray points). Haiku: names, numbers and banners right, but the Mill Owner's cooking pot was missing, so `prompts/Q3.txt` added it and only that row was merged in (box 1070,390 to 1335,451, on blank paper). **`raw/pics/Q3-m.png` is the picture shown.**
+
+**Round 2 accepted** (point 2171): `Q3-m` is `screens/quest-1-selection.jpg`.
+
+**Round 3, the week of complications:** the accepted board (E-0615 `FQC`) with four side quests: one in a conflict (the Wolfkin against the Elven Woods: +3 and −2 favour, 2 of 4 armaments in stock), one a merc is already away on, one from the Elven Woods, one nobody can fill. `frame.py Q4`, `prompts/Q4.txt` drawn twice, `merge.py Q4 Q4-m 1067 53 4`; `Q4` is the better (`Q4b` lost a map line). `tint4.py` brings the Broker's Hall note back to grey and fades the done one: **`Q4-f.png`**. Waits for the designer.
+
+**Round 3, assignment, mock only** (`mock/assign.js`, panels cut from the accepted `quest-2`): 1, a window over the board with whoever can do it; 2, the side quests stacked under the quest's notice on the squad screen, the unit selector lighting who fits the picked one. A third, a whole screen for each side quest, was mostly empty and dropped before showing. Waits for the designer.
