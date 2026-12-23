@@ -4183,3 +4183,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2203. **A Prestige building's screen details its unique bonus and what it is worth (2026-12-24, the designer, on E-0642 round 13).** Verbatim: "ok actually the prestige building should also detail its unique bonus there and how much its value is".
 
 2204. **The room cards: each merc has their own room, one picture per race and gender; the thralls' cells the same (2026-12-24, the designer, on E-0642 round 13's three proposals).** Verbatim: "lets just have mercs with their own rooms, the room is per combination of (race, gender). same for thrall cells." So 9 races × 2 = 18 rooms and 18 cells. And, in the same round: "go ahead and demo the prison".
+
+2205. **The buildings without tiles are accepted as mocked, with their rooms and cells; the rest follow; the "T2" mark is weird, options wanted (2026-12-24, the designer, on E-0642 round 15).** Verbatim: "ok these concept arts seems fine. finish with the rest of the rooms. BUT, that [T2] word is really werid, pls suggest several options".

@@ -7,7 +7,7 @@ def put(k, f, size=None, q=82):
     im = Image.open(f)
     if size: im.thumbnail(size)
     im = im.convert('RGBA' if im.mode in ('RGBA', 'LA', 'P') else 'RGB'); b = io.BytesIO(); im.save(b, 'WEBP', quality=q); out[k] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
-for k, f in {'farm': 'rooms/farm-T1', 'tavern': 'rooms/tavern-T3', 'museum': 'rooms/museum-T4', 'smithy': 'detail-2-smithy-mixed-T3', 'warehouse': 'rooms/warehouse-T2', 'broker': 'rooms/broker-T3', 'dormitory': 'rooms/dormitory-T2', 'prison': 'rooms/cells-T1'}.items(): put(f'room/{k}', f'{C}/hold/{f}.jpg', q=84)
+for k, f in {'farm': 'rooms/farm-T1', 'tavern': 'rooms/tavern-T3', 'museum': 'rooms/museum-T4', 'smithy': 'detail-2-smithy-mixed-T3', 'warehouse': 'rooms/warehouse-T2', 'broker': 'rooms/broker-T3', 'dormitory': 'rooms/dormitory-T2', 'prison': 'rooms/cells-T1', 'torture': 'rooms/torture-T4', 'pit': 'rooms/trainingpit-T1', 'embassy': 'rooms/embassy-T4', 'gate': 'rooms/gate-T3'}.items(): put(f'room/{k}', f'{C}/hold/{f}.jpg', q=84)
 put('fort', f'{C}/screens/fort-4-one-row.jpg', q=84)
 for b in 'farm smithy tavern museum'.split():
     for t in '1234': put(f'step/{b}{t}', f'{P}/buildings/{b}-t{t}.jpg', (150, 150), 78)
@@ -30,8 +30,8 @@ for g in G.split():
     f = f'{P}/goods/{g}.png'
     if os.path.exists(f): put(f'g/{g}', f, (112, 112))
     else: print('no picture', g)
-for s in 'nature smithing negotiation mining intimidation athletics melee'.split(): put(f's/{s}', f'{P}/skills/{s}.png', (96, 96))
-for b, d in {'warehouse': 'warehouse', 'broker': 'brokershall', 'dormitory': 'dormitory', 'prison': 'prison'}.items():
+for s in 'nature smithing negotiation mining intimidation athletics melee leadership lore cooking'.split(): put(f's/{s}', f'{P}/skills/{s}.png', (96, 96))
+for b, d in {'warehouse': 'warehouse', 'broker': 'brokershall', 'dormitory': 'dormitory', 'prison': 'prison', 'torture': 'torturechamber', 'pit': 'trainingpit', 'embassy': 'embassy', 'warroom': 'warroom', 'gate': 'gate'}.items():
     for t in '1234': put(f'step/{b}{t}', f'{P}/buildings/{d}-t{t}.jpg', (150, 150), 78)
 for g in 'hides furniture cushions velvet luxury-furniture opium bread fish meat cheese glassware stone clay herbs'.split(): put(f'g/{g}', f'{P}/goods/{g}.png', (110, 110), 82)
 for r in 'equipment furniture literature drink decor curio'.split(): put(f'r/{r}', f'{P}/relics/{r}.png', (110, 110), 82)
@@ -46,4 +46,8 @@ for kind in ('room', 'cell'):
         for i in range(6):
             x, y = i % 3 * w, i // 3 * h; im.crop((round(x + 10), round(y + 10), round(x + w - 10), round(y + h - 10))).resize((264, 402), Image.LANCZOS).save('/tmp/claude-1000/s/625271536857/scratchpad/t.png')
             put(f"{kind}/{RACES[n * 3 + i // 2]}-{('man', 'woman')[i % 2]}", '/tmp/claude-1000/s/625271536857/scratchpad/t.png', q=88)
+for g in 'leather acid lightning-essence rope armaments fine-armaments ink wine jewelry'.split(): put(f'g/{g}', f'{P}/goods/{g}.png', (110, 110), 82)
+for t in '1234': put(f'big/gate{t}', f'{P}/buildings/gate-t{t}.jpg', (420, 420), 80)
+for f in 'jarldom kingdom empire isles woods horde tribes bazaar throne'.split(): put(f'f/{f}', f'{P}/factions/seal-{f}.webp', (120, 120), 84)
+if os.path.exists(f'{E}/r16-room-warroom.png'): put('room/warroom', f'{E}/r16-room-warroom.png', (1600, 900), 80)
 open(f'{H}/pics.js', 'w').write('window.PICS=' + json.dumps(out) + ';\nwindow.UNITS=' + json.dumps({k: {**{x: y for x, y in u.items() if x != 'pic'}, 'rg': u['pic'].split('/')[0]} for k, u in U.items()}) + ';\n'); print(len(out), 'pictures', os.path.getsize(f'{H}/pics.js') // 1024, 'KB')

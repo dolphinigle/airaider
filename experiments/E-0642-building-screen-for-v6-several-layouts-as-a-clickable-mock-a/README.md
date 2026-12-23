@@ -146,3 +146,11 @@ Round 14: the unique bonus has its own gold-framed box: what it counts with a ga
 
 - `compose-own.py` writes six sheets of six: 18 rooms (`r14-room-a..c`) and 18 cells (`r14-cell-a..c`), each in the dress culture of its people (unit-art.md section 9), man and woman of one people sharing walls and differing in their things. The page's "All rooms and cells" shows the 36 on one sheet. The room does not change with the Dormitory's tier (*Claude's* reading: one picture a race and gender).
 - The Prison as in v5: no worker, nothing used up. Cells on the first tab, a thrall standing in each with level, Terror bar and relic; under them the pens, the captives with stars and their training so far, the same six the Broker's Hall trains; upgrades are the tiers, five more cells each.
+
+**The designer on round 15** (point 2205): "ok these concept arts seems fine. finish with the rest of the rooms. BUT, that [T2] word is really werid, pls suggest several options".
+
+## Round 16: the last five buildings, and the tier's mark
+
+- Torture Chamber: Control against the thralls' Defiance, what makes the Control, each thrall's share (v5's `defiance` by level, Control = work × 4). Training Pit: two lessons (a skill taught; a captive made a thrall or a merc) and who could be next. Embassy: nine factions, each a card with its people's room, favour to its next step, tiles assigned, the week's change (v5's `decayCurve`). War Room: difficulties open, each reward's odds with ▲ one / ▼ one (×6, ×0.2 as at T3; the base odds are sample numbers). Gate: its four steps with their Prestige (10, 20, 70, 230), no Upgrades tab.
+- `r16-room-warroom` drawn, as the Hold had no accepted War Room.
+- "T2" broke ui-language.md's own rule (never "Tier N" or "T1"). Five marks to switch between: a numeral on a banner, dots (the rule's Pips), chevrons, a growing house, a metal shield. Haiku reads the banner best at a glance, the shield second (colour only), chevrons and dots last. *Claude's proposal:* the banner. The three accepted drawings carry "T3"/"T4" and are redrawn with the mark picked.
