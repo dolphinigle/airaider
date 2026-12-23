@@ -135,7 +135,8 @@ Rules:
 - **Furry chests come out as fur when the spec names a lighter chest colour and puts fur on the muscle words.** (E-0041)
 - **A moderation block clears by dropping stacked cues, not by retrying.** Seduction words stacked on one outfit, or any wound or blood from the skin, blocked; dropping them passed first try. (E-0041, E-0354)
 - **Popular gacha art mixes set the unit-art table's standard mix.** Live A Hero men mostly hunk/bara/musclegut and covered; NIKKE women curvy, slender, voluptuous, athletic, no petite; genki tops both. (E-0048)
-- **Unit-art bulge: name the hidden genital, not fullness.** 'whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape', on a garment and pose that show the front. (E-0354, D-0837)
+- **Unit-art bulge: name the hidden genital, not fullness.** 'whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape', on a garment and pose that show the front. It drew all 602 large-bulge men on the Codex subscription with one output refusal, drawn on a second try; saying the trousers are "tight" changed little, with or without the line. (E-0354, E-0627, D-0837)
+- **A bare man's lower garment must differ from his skin, fur or scales in colour and pattern.** Sea-green scale-patterned trunks on sea-green scales vanished into the body and the man read as naked. (E-0627)
 - **Human races read apart when the face line names concrete features and each race keeps its own hair palette.** (E-0354)
 - **A unit-art gear line says only what is carried; poses place the items.** (E-0213)
 - **A work pose shows the trade's job in its building, written from the job list.** (E-0213)
@@ -356,6 +357,7 @@ Rules:
 - **A label made in play comes from the call that already writes the thing.** Two closed-list fields added to the redraw's look and pose prompts gave the right weapon and body sound in 8 of 8 trials on a cheap model, at no extra call; a small trial of offline labels overstated agreement (weapons 99% on the sample, 87% to 91% on the whole set) (E-0617)
 - **When a cheap writer makes one unit a call, the engine deals what a batch would have spread.** Left free, five of six scenes were at dusk; with the kinds always in one order the first took 9 of 12; naming the parts of thrall life in a dealt order, with one sign of it in the place line, turned free tradesmen into thralls (4 of 4). (E-0622)
 - **One still sprite breathes well in Godot.** A shader that lifts chest, shoulders and head, lets hair and cloth follow late and keeps the feet and a planted weapon still beat both the two-frame swap and a plain stretch for the designer (five units) (E-0623)
+- **A screen's interface concept art drawn as edits of the accepted scene paintings works: the scene stays, the interface goes on top, and a picked part of one mock (a tab, a check band) carries to the others when that mock is attached as the layout reference.** Merge an edit back only on boxes clear of everything else drawn there; a box that cuts a shape leaves a sliced edge (E-0633)
 
 ## Doesn't work
 

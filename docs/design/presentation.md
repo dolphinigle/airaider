@@ -19,7 +19,7 @@ Three quests drawn as final concept sets in the Shaded Mini G sprite style, acce
 - **Statuses:** each an overlay plus a round marker by the health bar with a shape and no letters (pt 1931); bleeding a drippy red glow, attack up a full power aura, guarded the ward's hex dome, weakened a violet wash and wisps, burning see-through flames, stunned orbs round the head (pts 1931, 1935); two statuses layer on one figure in distinct colours and shapes, their markers side by side (pt 1937).
 - **The quest's moments, each shown:** a faction quest opens with the faction's envoy giving the job; curios; fights; a merc taking damage (hurt pose, white flash, the lost health fading on the bar); the boss (its aura and a long gold-rimmed bar); after a fight the fallen stay where they lie; the reward opening at the end (pt 1952).
 - **A fight at the fort** (a raid, D-1224) is staged in the hold room itself: only the room image and the room foreground show, no facade, walkway, decorations or rail; the fighters stand on the room's floor behind its foreground pieces, the same staging rules otherwise (pts 1974, 1977; [scene-art.md](scene-art.md) "Combat").
-- **Open:** the faction marks in `factions.ts` include crosses (the Northern Jarldom's crossed axes), which the art cannot draw; the concept shows the faction's colours plain. The interface itself is next (pt 1952).
+- **Open:** the faction marks in `factions.ts` include crosses (the Northern Jarldom's crossed axes), which the art cannot draw; the concept shows the faction's colours plain. The interface over it: [concept-art.md](concept-art.md#the-mid-quest-screen-7), "The mid-quest screen" (pts 2117-2128, E-0633).
 
 ## The mocks (approved)
 
