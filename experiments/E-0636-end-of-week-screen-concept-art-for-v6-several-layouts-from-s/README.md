@@ -59,6 +59,33 @@ The designer picked A; gold, Prestige and the level-ups are good, "has no job" i
 
 In the mock: B and C removed (in git before this round), falling gold is a line in the gold panel, the better-beds fix sits under Held back, the right column is only what is running out. `shot.cjs`: 100 weeks, nothing overflows, no page errors, none of the paper's words found on the screen.
 
+### Round 5: no suggestions, comments, a thrall company (pt 2146)
+
+Out: the fix buttons, "Your changes" and its verdicts ("Solved"), "Enough again". "Close to level up" (three quarters of the way, with a small bar) replaces next week's list. A stand-in player runs the company between the weeks.
+
+- **Thrall company** (`sim.js`, kind `thrall`): 20 thralls, 3 Thrall masters, a Handler, 3 on quests. Rules as in base.md "Terror" and captives.md: Control is 4 x the masters' work, Defiance by the thrall's level (`P.captives.defiance`), short Control scales every thrall's Terror; captives trained least work left first, sold trained at the price of their star. The stores and the rest are made up.
+- **Comments** (`lines.js`): at most four a week, each under its fact, never two by one unit; six merc voices and four thrall dispositions, written by hand after prompts.md Part 3 (Claude's; in the game the AI writes them, as v5's report does). The Newspaper view puts two comments on each of E-0553's finished small news.
+
+Measured (`shot.cjs`, 100 weeks each): nothing overflows, no page errors; 2.8 (mercs) and 3.1 (thralls) comments a week, about 260 different ones, the most repeated 3 to 4 times. `try.cjs`: four companies of each kind.
+
+Haiku's look: every comment fits the fact it stands under; uneven news tiles, small level tags and the unexplained Control line fixed; the pasted characters are off the news pictures (the paintings already show the people). **Five of v5's shared characters may read as under age** (Haiku, on the mini sprites, faces and three on the full art) and left the mock: elf woman thrall Artistry, elf woman thrall Alchemy, southerner woman thrall Artistry (sprites), dragonkin woman thrall Smithing (splash and face), catfolk woman Survival (face only). To redraw or clear by the designer's eye; the v6 set is drawn new anyway.
+
+Then (pt 2150): the average Morale (and Terror for thralls) with its change, under Prestige, as v5's top bar has them. A fuller report (causes, who moved) was built and dropped before it was shown.
+
+Then (pt 2151): each with a bar to its next goal, the level the average will be enough for, on the game's own Morale and Terror tables.
+
+### Round 6: fewer words (pt 2152)
+
+The content is approved ("ok looks good"). No headings; icons for where gold came from and went; an hourglass with a number for weeks; a padlocked face with its Morale or Terror; a shortage's cause as pictures (the building, the face in bed, the snowflake, the building that uses more). About 8 (mercs) and 11 (thralls) words a week are left beside the comments. Once the designer agrees, it is drawn as the concept picture.
+
+Approved (pt 2153), with the change always shown beside Morale, Terror, Control and Defiance. A cold read by Haiku caught two misreadings, fixed: "▲ 7" on a level-up card (now "Lv 7") and "▼ 85" for the week's gold (now "−85").
+
+### Round 7: the pictures (`make-r7.py`, `draw-r7.sh`, `page-r7.py`)
+
+Drawn from the approved mock: `mock/frame.cjs` shoots one fixed week per company (merc: seed 7, week 40; thrall: seed 46, week 66), attached first for layout and content, with two accepted screens (fort-1-busy, midquest-1-fight) for the finish. Shown on the mock page's Pictures tab: R7M (the mock painted), R7M2 (the level-ups much bigger), R7T (thrall company). Haiku's check: every number and sentence right in all three, nobody reads under 20; it finds R7M2 easier at a glance. Off: Corr the catfolk man looks like a wolfkin (R7M, R7M2); R7M2 adds the four names on its cards; in R7T Brugha reads as a man, Selene is ambiguous, and the captives' gate icon looks like pillars. Waiting for the designer's pick; the fixes are drawn as edits on the picked look.
+
+Also found: `buildings/<name>.jpg` is a sheet of four tiers, so the mock had shown four buildings squeezed into one; it now uses `-t3.jpg`.
+
 ## Verdict
 
 ## Next

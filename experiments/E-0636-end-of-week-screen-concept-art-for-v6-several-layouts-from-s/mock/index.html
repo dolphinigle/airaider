@@ -4,19 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>End of week mockup</title>
-<meta name="claude:search" content="A clickable mockup of a fantasy management game's end-of-week screen. Press Next Week to run a small made-up company and see gold, prestige, level-ups and shortages with their causes; pick a fix and see next week whether it worked.">
+<meta name="claude:search" content="A clickable mockup of a fantasy management game's end-of-week screen, for a company of mercs and a company of thralls: gold, prestige, level-ups, who is held back, Control and captives, goods running out, with mercs and thralls commenting. A second view shows the newspaper's minor news with comments.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Spectral+SC:wght@600;700&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-  <h1>End of week</h1>
+  <div class="seg"><button data-view="week">End of week</button><button data-view="paper">Newspaper</button><button data-view="art">Pictures</button></div>
+  <div class="seg"><button data-kind="merc">Merc company</button><button data-kind="thrall">Thrall company</button></div>
   <div class="tools"><button id="calm">Find a calm week</button><button id="busy">Find a busy week</button><button id="skip">Skip 10 weeks</button><button id="reset">Start over</button><button id="full">Full screen</button></div>
 </header>
 <main id="wrap"><div id="stage" aria-live="polite"></div></main>
-<p class="note">A mockup with made-up numbers, not the game's balance. The fixes work: pick one, press Next Week, and the screen says whether it helped. Skipping lets a stand-in player take most of the fixes.</p>
+<section id="art" hidden>
+  <figure><figcaption>1. Merc company: the mockup, painted</figcaption><a href="img/art/R7M.jpg"><img src="img/art/R7M.jpg" width="1920" height="1080" loading="lazy" alt="Painted end-of-week screen for the merc company, week 40"></a></figure>
+  <figure><figcaption>2. Merc company: the ones who levelled up much bigger</figcaption><a href="img/art/R7M2.jpg"><img src="img/art/R7M2.jpg" width="1920" height="1080" loading="lazy" alt="The same screen with four tall level-up portraits"></a></figure>
+  <figure><figcaption>3. Thrall company: Control, Defiance and the captives</figcaption><a href="img/art/R7T.jpg"><img src="img/art/R7T.jpg" width="1920" height="1080" loading="lazy" alt="Painted end-of-week screen for the thrall company, week 66"></a></figure>
+</section>
+<p class="note">A mockup with made-up companies and numbers. Someone plays for you between the weeks, so just press Next Week. In the game the AI writes the comments in each merc's and thrall's own voice; here they come from a written list. The Newspaper view shows only its minor news, to try the comments; the paper's own design does not change.</p>
 <script src="pics.js"></script>
 <script src="sim.js"></script>
+<script src="lines.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

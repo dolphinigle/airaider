@@ -16,12 +16,12 @@
 |---|---|---|
 | 21 skills | +0.5 level | a unit holding the skill |
 | 5 attributes (Strong, Dexterous, Clever, Charming, Hardy) | +0.5 point | any unit |
-| 16 production buildings | +6% on its own work there | a unit that can take that Job |
+| 42 buildings: every one with Effectiveness and a worker Job (D-1103 point 2147) | +6% on its own work there | a unit that can take that Job |
 | Damage, HP (from 3★) | +4% | mercs |
 | Morale | P.morale.roomRelicPerPoint (a thrall's Terror cellRelicPerPoint) | any unit |
 | Thrifty | −6% of its goods drawn | any unit |
 
-Each (mod, star) is one entry, nine a mod by half stars. An entry's rarity tier is 2 x (star − 1), Common at 1★; Damage and HP two tiers higher (3★ Epic), Thrifty four (1★ Rare). A mod that does not fit does nothing. Every size is multiplied by the Reliquary's Effectiveness.
+Each (mod, star) is one entry, nine a mod by half stars. An entry's rarity tier is 2 x (star − 1), Common at 1★; Damage and HP two tiers higher (3★ Epic), Thrifty four (1★ Rare). The building mods together draw as often as 16 mods would (P.relic.kindWeight), so skill mods stay the most common. A mod that does not fit does nothing. Every size is multiplied by the Reliquary's Effectiveness.
 
 ## 3. Where relics come from
 

@@ -7,11 +7,11 @@
 
 import { P, terrorScale } from '../params';
 import { float, pick, weighted, type RngState } from '../rng';
-import { HALF_STARS, RELIC_MOD, RELIC_MODS, RELIC_TYPES, isWorkSkill, type Attr, type RelicModDef, type SkillName } from '../data';
+import { HALF_STARS, RELIC_MOD, RELIC_MODS, RELIC_TYPES, type Attr, type RelicModDef, type SkillName } from '../data';
 import type { GameState, Merc, Relic, RelicMod, TicketKind, WornEffect } from '../types';
 import { newId } from '../util';
 import { relicName, relicRequest, relicSubtype, starText, ticketLine } from '../text';
-import { RELIQUARY, activeNodes, activeTier, holderOf, jobsOf, relicHolders, relicOf, relicWorks, worksFrom } from '../base';
+import { RELIQUARY, activeNodes, activeTier, holderOf, jobsOf, relicHolders, relicOf, relicWorks, suitsJob, worksFrom } from '../base';
 import { pensOpen } from './captives';
 import { outsideValue, thingPrice, valueStar } from './value';
 import { RARITY, boxIr, tierOdds } from '../loot/table';
@@ -57,7 +57,7 @@ export const relicTier = (r: Pick<Relic, 'mods'>): number => Math.max(-1, ...r.m
 /**
  * D-1237, D-1103 point 994: one entry drawn for a relic of `star` and `value`, never a mod it holds: among the entries its Value's mod types
  * allow, at or under its star (P.relic.overCap of draws: over it, up to a star more), each weighted by its tier's odds in a lootbox of the
- * relic's star (loot tierOdds(boxCap, boxIr(star))). Null: nothing left to draw.
+ * relic's star (loot tierOdds(boxCap, boxIr(star))) x its kind's P.relic.kindWeight. Null: nothing left to draw.
  */
 export function drawMod(r: RngState, star: number, value: number, held: readonly string[] = [], minStar = 1, only?: (d: RelicModDef) => boolean): RelicMod | null {
   const odds = tierOdds(P.loot.boxCap, boxIr(star)), over = float(r) < P.relic.overCap;
@@ -66,7 +66,7 @@ export function drawMod(r: RngState, star: number, value: number, held: readonly
   let c = over ? pool(x => x > star && x <= star + 1) : [];
   if (!c.length) c = pool(x => x <= star);
   if (!c.length) return null;
-  return weighted(r, c, e => odds[modTier(e)] ?? 0);
+  return weighted(r, c, e => (odds[modTier(e)] ?? 0) * (P.relic.kindWeight[RELIC_MOD[e.mod]!.kind] ?? 1));
 }
 /** D-1236: how many slots a relic's star fills, by P.relic.count (one / two / three, %). */
 export function rollCount(r: RngState, star: number): number {
@@ -107,8 +107,8 @@ export function reliquaryE(s: GameState): number {
   const b = s.base.buildings[RELIQUARY];
   return b ? 1 + P.base.tierStepMod * (activeTier(activeNodes(s, b)) - 1) : 1;
 }
-/** The building a unit can work a building mod's Job at (it holds the Job's skill, a common one, or the Job takes anyone). */
-const canWorkAt = (u: Merc, building: string): boolean => jobsOf(building).some(j => j.kind === 'worker' && (!j.skill || isWorkSkill(j.skill) && (!!u.skills[j.skill as keyof Merc['skills']] || j.skill === 'Nature' || j.skill === 'Athletics')));
+/** Can a unit work a building mod's Job (suitsJob: a mercs-only or thralls-only Job refuses the other)? An injury never changes it. */
+const canWorkAt = (u: Merc, building: string): boolean => jobsOf(building).some(j => j.kind === 'worker' && suitsJob(u, j));
 /** D-1237: does a mod act on this unit ("(1) it does nothing" when not): a skill it holds, any attribute, a building whose Job it can work,
  *  Damage and HP on a merc, Morale and Thrifty always. */
 export function modFits(u: Merc, m: RelicMod): boolean {

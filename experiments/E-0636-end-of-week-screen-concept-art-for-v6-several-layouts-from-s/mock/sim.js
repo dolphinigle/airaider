@@ -19,7 +19,7 @@ const UNITS = () => [
   U('Ama', 'southerner-woman', 'nature', 7, 2, 'farm'), U('Garrow', 'northerner-man', 'nature', 5, 1, 'farm'), U('Tova', 'easterner-woman', 'nature', 4, 1.5, 'farm'),
   U('Dagna', 'westerner-woman', 'cooking', 4, 2, 'kitchen', 1), U('Halla', 'northerner-woman', 'cooking', 5, 1, 'kitchen'),
   U('Brann', 'orc-man', 'alchemy', 5, 1.5, 'brewery'), U('Iska', 'catkin-woman', 'alchemy', 4, 2, 'brewery', 1),
-  U('Tamsin', 'catkin-woman', 'survival', 7, 3, 'lodge'), U('Rusk', 'wolfkin-man', 'survival', 8, 2, 'lodge'),
+  U('Sten', 'northerner-man', 'survival', 7, 3, 'lodge'), U('Rusk', 'wolfkin-man', 'survival', 8, 2, 'lodge'),
   U('Odo', 'westerner-man', 'tailoring', 6, 3, 'tailor'), U('Lene', 'westerner-woman', 'tailoring', 4, 1, 'tailor'),
   U('Kell', 'southerner-man', 'mining', 6, 1, 'mine'), U('Vosk', 'dragonkin-man', 'mining', 5, 2, 'mine', 1),
   U('Hesk', 'orc-man', 'smithing', 6, 1.5, 'smithy'), U('Marro', 'southerner-man', 'smithing', 4, 1, 'smithy'),
@@ -34,16 +34,47 @@ const NEED = { bread: { each: 0.6, morale: 2 }, beer: { each: 0.39, morale: 1 },
 const UPG = [['soap', 'The new Bathhouse tubs use more', 1.2], ['wood', 'The bigger kitchen fires burn more', 2], ['iron tools', 'The new workbenches wear out more', 0.8], ['beer', 'The Tavern opens every night now', 2], ['boots', 'The Watchtower patrols wear out more', 0.7]];
 const SEASON = ['Winter', 'Spring', 'Summer', 'Autumn'];
 const season = w => SEASON[Math.floor((w - 1) / 4) % 4];
-const wp = id => WP.find(x => x.id === id), maker = g => WP.find(x => x.good === g);
 const r1 = x => Math.round(x * 10) / 10, sum = a => a.reduce((x, y) => x + y, 0);
 
-function create(seed) {
+// The thrall company: the same workplaces, the thralls' own goods, Thrall masters, a Handler and captives (docs/design/captives.md, base.md "Terror").
+const SWAP = { bread: 'gruel', boots: 'rags', soap: 'lye' }, sw = g => SWAP[g] || g, swk = o => Object.fromEntries(Object.entries(o).map(([k, v]) => [sw(k), v]));
+const THRALLS = () => [
+  U('Rurik', 'northerner-man', 'weapon-and-shield', 8, 3, 'quest'), U('Kaya', 'catkin-woman', 'polearm', 7, 2.5, 'quest'), U('Ember', 'dragonkin-woman', 'elemental-magic', 8, 4, 'quest'),
+  U('Grusk', 'orc-man', 'intimidation', 7, 2, 'master'), U('Yrsa', 'wolfkin-woman', 'intimidation', 7, 2.5, 'master'), U('Taro', 'easterner-man', 'intimidation', 6, 1.5, 'master'), U('Selene', 'elf-woman', 'intimidation', 7, 3, 'hall'),
+  U('Olek', 'westerner-man', 'nature', 6, 2, 'farm', 1), U('Bera', 'orc-woman', 'nature', 5, 1, 'farm', 1), U('Finn', 'catkin-man', 'nature', 4, 1.5, 'farm', 1),
+  U('Dagna', 'westerner-woman', 'cooking', 5, 2, 'kitchen', 1), U('Mako', 'southerner-man', 'cooking', 4, 1, 'kitchen', 1),
+  U('Iska', 'catkin-woman', 'alchemy', 5, 2, 'brewery', 1), U('Drust', 'orc-man', 'alchemy', 4, 1.5, 'brewery', 1),
+  U('Skadi', 'wolfkin-woman', 'survival', 7, 2.5, 'lodge', 1), U('Ulf', 'wolfkin-man', 'survival', 7, 1.5, 'lodge', 1),
+  U('Lin', 'easterner-woman', 'tailoring', 5, 1, 'tailor', 1), U('Nerys', 'elf-woman', 'tailoring', 5, 3, 'tailor', 1),
+  U('Vosk', 'dragonkin-man', 'mining', 6, 2, 'mine', 1), U('Goran', 'northerner-man', 'mining', 5, 1, 'mine', 1),
+  U('Harl', 'southerner-man', 'smithing', 6, 1.5, 'smithy', 1), U('Aldo', 'westerner-man', 'smithing', 4, 1, 'smithy', 1),
+  U('Hamid', 'southerner-man', 'alchemy', 7, 2.5, 'lab', 1), U('Corr', 'catkin-man', 'crafting', 5, 1, 'yard', 1), U('Runa', 'northerner-woman', 'crafting', 5, 2, 'yard', 1),
+  U('Cassian', 'southerner-man', 'artistry', 5, 3, 'atelier', 1), U('Leander', 'westerner-man', 'artistry', 6, 2, 'atelier', 1),
+];
+const THRALLS_LATER = [['Gerda', 'northerner-woman', 'mining', 4, 2, 1], ['Bodil', 'northerner-woman', 'intimidation', 6, 2], ['Tomo', 'easterner-man', 'cooking', 3, 1, 1], ['Varn', 'wolfkin-man', 'smithing', 5, 2.5, 1],
+  ['Kass', 'southerner-man', 'intimidation', 6, 2.5], ['Milo', 'catkin-man', 'survival', 4, 1.5, 1], ['Orsa', 'orc-woman', 'nature', 4, 1, 1], ['Hild', 'westerner-woman', 'alchemy', 4, 2, 1]];
+const PENS = [['Rowan', 'westerner-man', 'crafting', 2.5], ['Vala', 'northerner-woman', 'survival', 3], ['Dorn', 'orc-man', 'mining', 2], ['Mei', 'easterner-woman', 'artistry', 3], ['Basil', 'elf-man', 'nature', 2.5], ['Mags', 'orc-woman', 'cooking', 1.5], ['Rell', 'wolfkin-man', 'smithing', 3], ['Tansy', 'catkin-woman', 'tailoring', 2.5], ['Korr', 'dragonkin-man', 'crafting', 2], ['Amira', 'southerner-woman', 'cooking', 3]];
+const NAMES = 'Rowan Vala Dorn Mei Basil Mags Rell Tansy Korr Amira Wick Astrid Gorrak Yuna Faelan Urga Varg Mirri Zarak Nadia Tobin Freya Hurk Aiko Ilan Brugha Fenrik Sable Drazan Leila'.split(' '); // a captive's face is one of ten, its name one of thirty
+const PRICE = { 1: 5, 1.5: 15, 2: 50, 2.5: 120, 3: 300 }; // a captive's price by its star; its training is a tenth of it in work (P.captives.price)
+const DEFY = [0, 1, 1.52, 2.05, 2.6, 3.18, 3.85, 4.63, 5.52, 6.54, 7.7, 9, 10.42, 11.96, 13.71, 15.77, 18.27, 21.38, 25.08, 29.26, 33.8, 38.5], defy = l => DEFY[Math.min(21, l)]; // P.captives.defiance; a master's work gives 4 Control a point
+const UPG_T = [['lye', 'The Discipline Yard is scrubbed twice a day now', 1.2], ['wood', 'The bigger kitchen fires burn more', 2], ['iron tools', 'The new irons in the Discipline Yard take more', 0.8], ['beer', 'The Thrall Mess serves beer every night now', 2], ['rags', 'Every cell got new bedding', 0.7]];
+const KIND = { merc: { units: UNITS, later: LATER, upg: UPG, need: NEED, wp: WP }, thrall: { units: THRALLS, later: THRALLS_LATER, upg: UPG_T, need: swk(Object.fromEntries(Object.entries(NEED).map(([k, v]) => [k, v.each ? { ...v, each: v.each * 0.8 } : v]))), wp: WP.map(w => ({ ...w, good: w.good && sw(w.good) })) } };
+
+// The Morale (a thrall's Terror) each level needs, the game's own tables (P.morale.forLevel, terrorForLevel). The mock reckons on a plain
+// scale, 0.46 a level from 3.9, and shows the game's figure for it.
+const MOR = [0, 0, 3, 6, 9, 12, 16, 20, 26, 32, 38, 45, 52, 59, 68, 77, 89, 102, 118, 137, 158, 181], TER = [0, 0, 3, 6, 9, 12, 16, 20, 24, 28, 32, 37, 42, 48, 55, 63, 71, 82, 95, 110, 126, 144];
+const plain = l => 3.9 + 0.46 * l, shown = (m, th) => { const T = th ? TER : MOR, l = Math.max(1, Math.min(21, (m - 3.9) / 0.46)), i = Math.min(20, Math.floor(l)); return r1(T[i] + (T[i + 1] - T[i]) * (l - i)); };
+
+function create(seed, kind = 'merc') {
+  const K = KIND[kind], WP = K.wp, NEED = K.need, own = kind === 'thrall', wp = id => WP.find(x => x.id === id);
   let a = seed >>> 0;
   const rnd = () => { a = (a + 0x6D2B79F5) >>> 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
-  const s = { week: 13, gold: 900, prestige: 38, prize: 60, prizeN: 1, dorm: 0, extra: {}, extraWhy: {}, later: LATER.slice(), upg: UPG.slice(), best: 0, orders: [], topLvl: 9,
-    units: UNITS(), stock: { grain: 46, bread: 30, beer: 22, hides: 13, boots: 9, ore: 15, 'iron tools': 8, soap: 9, wood: 24 }, hist: { gold: [610, 700, 660, 740, 810, 790, 860, 900], pre: [22, 26, 30, 34, 38] }, made: {}, report: null };
+  const s = { week: 13, gold: 900, prestige: 38, prize: 60, prizeN: 1, dorm: 0, extra: {}, extraWhy: {}, later: K.later.slice(), upg: K.upg.slice(), best: 0, run: [], ctl: 1.36, pens: [], penN: 0, last: null, orders: [], topLvl: 9,
+    units: K.units(), stock: (own ? swk : x => x)({ grain: 46, bread: 30, beer: 22, hides: 13, boots: 9, ore: 15, 'iron tools': 8, soap: 9, wood: 24 }), hist: { gold: [610, 700, 660, 740, 810, 790, 860, 900], pre: [22, 26, 30, 34, 38] }, made: {}, report: null };
   for (const u of s.units) { u.xp = Math.floor(rnd() * 88); u.base = 6.9 + rnd() * 1.5; u.sick = 0; }
 
+  const addCaptive = done => { const [f, race, skill, star] = PENS[s.penN % PENS.length], n = NAMES[s.penN++ % NAMES.length]; if (!s.pens.some(c => c.id === f.toLowerCase())) s.pens.push({ n, id: f.toLowerCase(), race, skill, star, price: PRICE[star], need: PRICE[star] / 10, done: done || 0 }); };
+  if (own) { addCaptive(7); addCaptive(4); addCaptive(); }
   const workers = id => s.units.filter(u => u.job === id && !u.sick);
   const rate = (u, w) => w.out * (1 + 0.028 * (u.lvl - 5)) * (u.skill === w.skill ? 1 : 0.7);
   const use = g => { const n = NEED[g]; return n ? (n.each ? n.each * s.units.length : n.flat) + (s.extra[g] || 0) : 0; };
@@ -75,6 +106,7 @@ function create(seed) {
     for (const o of orders) {
       if (o.t === 'move') { const u = s.units.find(x => x.id === o.unit); o.from = u.job; u.job = o.to; u.moved = s.week + 1; }
       if (o.t === 'dorm') { s.dorm += 0.8; s.gold -= 400; }
+      if (o.t === 'ctl') { s.ctl *= 1.1; s.gold -= 300; }
     }
     for (const u of s.units) if (u.job === 'idle' && u.next) { u.job = u.next; u.next = null; }
     s.week++;
@@ -83,8 +115,8 @@ function create(seed) {
       if (u.sick) { u.sick--; if (!u.sick) back.push(u.id); }
       if (u.job === 'lesson') { u.lesson--; if (u.lesson <= 0) { u.job = 'idle'; u.why = 'lesson finished'; u.lvl++; } }
     }
-    if (rnd() < 0.36) { const c = s.units.filter(u => WP.some(w => w.id === u.job) && !u.sick); const u = c[Math.floor(rnd() * c.length)]; if (u) u.sick = 2 + Math.floor(rnd() * 2); }
-    if (wk % 6 === 4 && s.later.length) { const [n, race, sk, lvl, star] = s.later.shift(); const u = U(n, race, sk, lvl, star, 'idle'); u.xp = 20; u.base = 7.6; u.sick = 0; u.why = 'just joined'; s.units.push(u); news.grew = true; }
+    if (rnd() < 0.36) { const c = s.units.filter(u => (WP.some(w => w.id === u.job) || u.job === 'master') && !u.sick); const u = c[Math.floor(rnd() * c.length)]; if (u) u.sick = 2 + Math.floor(rnd() * 2); }
+    if (wk % 6 === 4 && s.later.length) { const [n, race, sk, lvl, star, th] = s.later.shift(); const u = U(n, race, sk, lvl, star, 'idle', th); u.xp = 20; u.base = 7.6; u.sick = 0; u.why = 'just joined'; s.units.push(u); news.grew = u.id; }
     if (wk % 5 === 0) { const up = s.upg.shift(), [g, why, n] = up; s.upg.push(up); s.extra[g] = (s.extra[g] || 0) + n; s.extraWhy[g] = { why, week: wk }; }
 
     // the week's work, raw goods first
@@ -100,9 +132,18 @@ function create(seed) {
 
     // gold
     const won = rnd() < 0.78, lvlQ = sum(s.units.filter(u => u.job === 'quest').map(u => u.lvl)) / 3;
-    const quest = won ? Math.round((230 + rnd() * 210) * (1 + (lvlQ - 7) * 0.08)) : 0, trade = Math.round(70 + rnd() * 60 + (s.stock.wood > 24 ? 30 : 0));
-    const wages = Math.round(sum(s.units.filter(u => !u.thrall).map(u => 4 + u.lvl * 1.15))), heal = s.units.filter(u => u.sick).length * 15, spent = orders.some(o => o.t === 'dorm') ? 400 : 0;
-    s.gold += quest + trade - wages - heal; const net = s.gold - before.gold + 0; // `before.gold` was read before the orders were paid
+    const quest = won ? Math.round((230 + rnd() * 210) * (1 + (lvlQ - 7) * (own ? 0.05 : 0.16))) : 0, trade = Math.round(70 + rnd() * 60 + (s.stock.wood > 24 ? 30 : 0));
+    const wages = Math.round(sum(s.units.filter(u => !u.thrall).map(u => 4 + u.lvl * 1.15))), heal = s.units.filter(u => u.sick).length * 15, sold = [];
+    let hallWork = 0;
+    if (own) { // the Broker's Hall: a trained captive sells the week after; the least work left is trained first
+      for (const c of s.pens.filter(x => x.done >= x.need)) if (rnd() < 0.75) sold.push(c); s.pens = s.pens.filter(c => !sold.includes(c));
+      if (s.pens.length < 5 && rnd() < 0.42) addCaptive();
+      for (const c of s.pens) c.gain = 0; hallWork = sum(s.units.filter(u => u.job === 'hall' && !u.sick).map(u => defy(u.lvl) * 1.7)); let left = hallWork;
+      for (const c of s.pens.filter(x => x.done < x.need).sort((x, y) => (x.need - x.done) - (y.need - y.done))) { const g = Math.min(left, c.need - c.done); c.gain = g; c.done += g; if (c.need - c.done < 0.05) c.done = c.need; left -= g; if (left <= 0) break; }
+    }
+    const caps = sum(sold.map(c => c.price)), run = quest + trade + caps - wages - heal; s.run.push(run);
+    let spent = sum(orders.map(o => (o.t === 'dorm' ? 400 : o.t === 'ctl' ? 300 : 0))); if (s.gold + run > 1500 && rnd() < 0.34) { const b = 300 + Math.round(rnd() * (s.gold + run) * 0.05) * 10; spent += b; s.gold -= b; } // the player builds something now and then
+    s.gold += run; const net = s.gold - before.gold + 0; // `before.gold` was read before the orders were paid
     s.hist.gold.push(s.gold); s.hist.gold = s.hist.gold.slice(-10);
     // Prestige
     const pGain = made.atelier; s.prestige += pGain; s.hist.pre.push(s.prestige); s.hist.pre = s.hist.pre.slice(-6);
@@ -111,15 +152,25 @@ function create(seed) {
 
     // people: a good that is out takes Morale from everybody
     const outs = Object.keys(NEED).filter(g => NEED[g].morale && s.stock[g] <= 0), pen = sum(outs.map(g => NEED[g].morale));
-    const ups = [], soon = [], stuck = []; let moment = null;
+    const ups = [], stuck = []; let moment = null, control = null;
+    if (own) {
+      const ms = s.units.filter(u => u.job === 'master'), now = 4 * s.ctl * sum(ms.filter(u => !u.sick).map(u => defy(u.lvl))), d = sum(s.units.filter(u => u.thrall).map(u => defy(u.lvl))), away = ms.find(u => u.sick);
+      control = { now: Math.round(now), defiance: Math.round(d), ratio: Math.min(1, now / d), was: s.last || { now: Math.round(now), defiance: Math.round(d) }, away: away && away.id, weeks: away && away.sick, masters: ms.map(u => u.id) }; s.last = { now: control.now, defiance: control.defiance };
+    }
     for (const u of s.units) {
-      const m = Math.min(10, u.base + s.dorm + 0.012 * (wk - 14)), gain = u.job === 'idle' || u.sick ? 0 : 15 * Math.sqrt(5 / u.lvl) * (u.job === 'quest' ? 1.2 : 1); u.morale = r1(m - pen); u.need = r1(Math.min(9.6, 3.9 + 0.46 * (u.lvl + 1)));
+      const m = u.base + s.dorm + 0.012 * (wk - 14), gain = u.job === 'idle' || u.sick ? 0 : 15 * Math.sqrt(5 / u.lvl) * (u.job === 'quest' ? 1.2 : 1); const hold = u.thrall && control ? control.ratio : 1; u.morale = (m - pen) * hold; u.need = plain(Math.min(21, u.lvl + 1));
       u.gain = Math.round(gain); u.xp = Math.min(100, u.xp + gain);
       if (u.xp >= 100) {
         if (u.morale >= u.need) { u.lvl++; u.xp = 0; ups.push({ u: u.id, lvl: u.lvl }); if (u.lvl > s.topLvl && u.lvl % 5 === 0) { s.topLvl = u.lvl; moment = { u: u.id, lvl: u.lvl }; } }
-        else stuck.push({ u: u.id, need: u.need, has: u.morale, why: outs.length && m >= u.need ? outs.slice().sort((x, y) => NEED[y].morale - NEED[x].morale)[0] : 'beds' });
-      } else if (u.xp + gain >= 100) soon.push(u.id);
+        else stuck.push({ u: u.id, need: (u.thrall ? TER : MOR)[Math.min(21, u.lvl + 1)], has: shown(u.morale, u.thrall), why: hold < 1 && m - pen >= u.need ? 'control' : outs.length && m >= u.need ? outs.slice().sort((x, y) => NEED[y].morale - NEED[x].morale)[0] : 'beds' });
+      }
     }
+
+    const soon = s.units.filter(u => u.xp >= 75 && u.xp < 100).sort((x, y) => y.xp - x.xp).map(u => ({ u: u.id, xp: Math.round(u.xp) }));
+
+    // the mercs' average Morale and the thralls' average Terror, as on the top bar, each with the next level it will be enough for
+    const wasT = s.tot || {}, tot = (s.tot = {}), mean = (key, us, T) => { if (!us.length) return null; const now = (tot[key] = r1(sum(us.map(u => shown(u.morale, u.thrall))) / us.length)), l = T.findIndex((x, i) => i > 1 && x > now); return { now, d: wasT[key] == null ? 0 : r1(now - wasT[key]), next: l < 0 ? null : T[l], lvl: l }; };
+    const mood = { morale: mean('morale', s.units.filter(u => !u.thrall), MOR), terror: own ? mean('terror', s.units.filter(u => u.thrall), TER) : null };
 
     // trouble, by its root: a good running out, with why, what it does, and a fix
     const trouble = [], low = {};
@@ -130,12 +181,12 @@ function create(seed) {
     for (const w of WP) if (w.good && low[w.good].left <= 3) {
       const g = w.good, l = low[g], away = s.units.filter(u => u.job === w.id && u.sick), left = orders.find(o => o.t === 'move' && o.from === w.id);
       if (lack[w.id] && low[lack[w.id]].left <= 3) continue; // its input is the root; it shows there as an effect
-      let why = { t: 'hands', text: `Only ${workers(w.id).length} at work there` };
+      let why = { t: 'hands', at: workers(w.id).map(u => u.id), text: `Only ${workers(w.id).length} at work there` };
       if (w.id === 'farm' && season(wk) === 'Winter') why = { t: 'winter', text: 'Winter: the fields give half' };
-      else if (away.length) why = { t: 'sick', text: `${away[0].n} is in bed, ${away[0].sick} more ${away[0].sick > 1 ? 'weeks' : 'week'}`, unit: away[0].id };
-      else if (left) why = { t: 'moved', text: `You moved ${s.units.find(u => u.id === left.unit).n} away`, unit: left.unit };
-      else if (s.extraWhy[g] && wk - s.extraWhy[g].week < 5) why = { t: 'more', text: s.extraWhy[g].why };
-      else if (news.grew && NEED[g] && NEED[g].each) why = { t: 'grew', text: 'One more mouth in the company' };
+      else if (away.length) why = { t: 'sick', weeks: away[0].sick, text: `${away[0].n} is in bed, ${away[0].sick} more ${away[0].sick > 1 ? 'weeks' : 'week'}`, unit: away[0].id };
+      else if (left) why = { t: 'moved', to: left.to, text: `${s.units.find(u => u.id === left.unit).n} works at the ${wp(left.to).n} now`, unit: left.unit };
+      else if (s.extraWhy[g] && wk - s.extraWhy[g].week < 5) why = { t: 'more', by: (own ? { lye: 'disciplineyard', wood: 'kitchen', 'iron tools': 'disciplineyard', beer: 'thrallmess', rags: 'captiveyard' } : { soap: 'bathhouse', wood: 'kitchen', 'iron tools': 'workshop', beer: 'tavern', boots: 'watchtower' })[g], text: s.extraWhy[g].why };
+      else if (news.grew && NEED[g] && NEED[g].each) why = { t: 'grew', unit: news.grew, text: 'One more mouth in the company' };
       else if (toolsOut() && w.id !== 'smithy') why = { t: 'tools', text: 'No iron tools: every hand works slower' };
       const fx = [];
       for (const v of WP) if (v.inp && v.inp[0] === g && lack[v.id]) fx.push({ t: 'work', wp: v.id, good: v.good, made: r1(made[v.id]), can: r1(can[v.id]), left: low[v.good] ? low[v.good].left : 99 });
@@ -147,33 +198,27 @@ function create(seed) {
       trouble.push({ key: 'good:' + g, kind: 'good', good: g, wp: w.id, left: l.left, ...l, why, fx, fix, rank: (l.left === 0 ? 100 : 80 - l.left * 15) + fx.length * 6 });
     }
     for (const u of s.units.filter(x => x.job === 'idle')) {
+      if (u.skill === 'intimidation') { u.next = 'master'; continue; }
       const w = WP.slice().filter(x => x.good).sort((x, y) => (low[x.good].left - (u.skill === x.skill ? 3 : 0)) - (low[y.good].left - (u.skill === y.skill ? 3 : 0)))[0], to = low[w.good].left > 8 && u.skill === 'artistry' ? wp('atelier') : u.skill && WP.find(x => x.skill === u.skill && low[w.good].left > 3) || w;
       u.next = to.id; // set in the End Week popup, so this screen never lists it
     }
     const beds = stuck.filter(x => x.why === 'beds');
     if (beds.length > 1) trouble.push({ key: 'beds', kind: 'beds', why: { t: 'beds', text: 'The Dormitory is too poor for their level' }, fx: [{ t: 'stuck', units: beds.map(x => x.u) }], fix: s.gold >= 400 ? { t: 'dorm', key: 'beds', gold: 400 } : null, rank: 30 + beds.length * 3 });
-    const gh = s.hist.gold.slice(-4), falling = gh.length === 4 && gh[3] < gh[2] && gh[2] < gh[1] && gh[1] < gh[0], perWeek = falling ? (gh[0] - gh[3]) / 3 : 0;
-    if (falling) trouble.push({ key: 'gold', kind: 'gold', left: Math.floor(s.gold / perWeek), why: { t: 'gold', text: won ? 'Wages are higher than what we earn' : 'The quest was lost, and wages still go out' }, fx: [], fix: null, rank: 40 + (s.gold / perWeek < 5 ? 40 : 0) });
+    const lr = s.run.slice(-3), falling = lr.length === 3 && lr.every(x => x < 0), perWeek = -sum(lr) / 3;
+    if (falling) trouble.push({ key: 'gold', kind: 'gold', left: Math.floor(s.gold / perWeek), why: { t: 'gold' }, fx: [], fix: null, rank: 40 });
     trouble.sort((x, y) => y.rank - x.rank);
 
-    // did last week's changes work?
-    const changes = orders.map(o => {
-      if (o.t === 'dorm') return { t: 'dorm', freed: ups.length, stuck: beds.length, ok: beds.length < (s.report ? s.report.stuck.length : 0) };
-      const w = wp(o.to), u = s.units.find(x => x.id === o.unit), was = before.made[o.to] || 0, now = made[o.to], l = w.good ? low[w.good].left : 99, prev = s.report && w.good ? s.report.low[w.good].left : 99;
-      return { t: 'move', unit: u.id, to: o.to, good: w.good, was: r1(was), now: r1(now), left: l, prev, ok: now > was + 0.2 && l > 3, sick: u.sick };
-    });
-    for (const w of WP) if (w.good && s.report && s.report.low[w.good].left <= 3 && low[w.good].left > 3 && !changes.some(c => c.good === w.good)) changes.push({ t: 'over', good: w.good, left: low[w.good].left, ok: true, back: back.find(id => s.units.find(u => u.id === id).job === w.id) });
-
     const record = wk > 20 && net > s.best; if (net > s.best) s.best = net;
-    s.report = { week: wk, season: season(wk), gold: { net, now: s.gold, quest, won, trade, wages, heal, spent, hist: s.hist.gold.slice(), record }, prestige: { now: Math.floor(s.prestige), gain: r1(pGain), next: s.prize, prizeIn, prize },
-      ups, soon, stuck, trouble, changes, low, made: Object.fromEntries(WP.map(w => [w.id, r1(made[w.id])])), last: Object.fromEntries(WP.map(w => [w.id, r1(before.made[w.id] || made[w.id])])), can: Object.fromEntries(WP.map(w => [w.id, r1(can[w.id])])), lack, moment };
+    s.report = { week: wk, season: season(wk), gold: { net, now: s.gold, quest, won, trade, caps, wages, heal, spent, hist: s.hist.gold.slice(), record }, prestige: { now: Math.floor(s.prestige), gain: r1(pGain), next: s.prize, prizeIn, prize },
+      ups, soon, stuck, mood, trouble, control, captives: own ? { work: r1(hallWork), handler: s.units.find(u => u.job === 'hall').id, list: s.pens.map(c => ({ ...c })), sold } : null, low, made: Object.fromEntries(WP.map(w => [w.id, r1(made[w.id])])), last: Object.fromEntries(WP.map(w => [w.id, r1(before.made[w.id] || made[w.id])])), can: Object.fromEntries(WP.map(w => [w.id, r1(can[w.id])])), lack, moment };
     return s.report;
   }
   /** The mock's stand-in player for skipping ahead: takes most of the fixes. */
-  const auto = () => { for (const t of s.report.trouble) if (t.fix && rnd() < 0.8 && !s.orders.some(o => o.unit && o.unit === t.fix.unit)) order(t.fix); };
+  const auto = () => { for (const t of s.report.trouble) if (t.fix && rnd() < 0.8 && !s.orders.some(o => o.unit && o.unit === t.fix.unit)) order(t.fix); if (own && s.report.control.ratio < 1 && rnd() < 0.7) order({ t: 'ctl', key: 'ctl' }); };
   step();
-  return { s, step, order, cancel, auto, unit: id => s.units.find(u => u.id === id) };
+  return { s, kind, wp, step, order, cancel, auto, unit: id => s.units.find(u => u.id === id) || s.pens.find(c => c.id === id) };
 }
-root.Sim = { create, WP, wp, maker };
+const CAST = [...UNITS(), ...THRALLS(), ...[...LATER, ...THRALLS_LATER].map(([n, race, sk, l, st, th]) => U(n, race, sk, l, st, '', th)), ...PENS.map(([n, race, sk, st]) => U(n, race, sk, 1, st, '', 1))];
+root.Sim = { create, WP, CAST };
 if (typeof module !== 'undefined') module.exports = root.Sim;
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -248,13 +248,17 @@ export function workerMods(m: Merc, _j: JobDef, b: BuildingState, s?: GameState)
  */
 export function canWork(m: Merc, j: JobDef): boolean {
   if (m.captive) return false; // D-0428: a captive in the pens holds no Job (never idles a merc or fills a labor slot, E-0028)
-  if (j.who === 'merc' && m.thrall) return false;
-  if (j.who === 'thrall' && !m.thrall) return false;
+  if (!rightKind(m, j)) return false;
   if (j.kind === 'patient') return m.injuries.length > 0; // D-1103 point 1124: a thrall hurt on a quest takes a bed too (was mercs only)
   if (laidUp(m)) return false; // D-1103 point 1422: three injuries, a Patient bed only
   if (j.kind === 'trainee') return true;
-  return !j.skill || !!j.anyHand || (COMMON_SKILLS as readonly string[]).includes(j.skill) || !!m.skills[j.skill]; // D-0298: a common skill, anyone; D-0866: the Gladiator's Melee, any thrall (none: the unskilled floor)
+  return suitsJob(m, j);
 }
+/** Is the unit the kind the Job takes (merc-only, thrall-only)? */
+const rightKind = (m: Merc, j: JobDef): boolean => j.who === 'any' || (j.who === 'thrall') === !!m.thrall;
+/** Is a worker Job this unit's to take, whatever its week (hurt or not): its kind and its skill? D-0298: a common skill, anyone; D-0866: the Gladiator's Melee, any thrall (none: the unskilled floor). */
+export const suitsJob = (m: Merc, j: JobDef): boolean =>
+  rightKind(m, j) && (!j.skill || !!j.anyHand || (COMMON_SKILLS as readonly string[]).includes(j.skill) || !!m.skills[j.skill]);
 export const jobsOf = (name: string): JobDef[] => JOBS[name] ?? [];
 
 /** D-0842, D-0844: who can take a Job, read from JobDef.who: the words (the text UI, the tips, a refused unit's reason) and the kinds whose icon (WHO_GLYPH) the GUI shows. */

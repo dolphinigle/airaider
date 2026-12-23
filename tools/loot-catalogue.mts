@@ -1,6 +1,6 @@
 // The Loot Catalogue page (artifact https://claude.ai/artifact/VdGhCdUWc6PUMQniHyZ3b4), generated from the engine's live data, so it
 // never drifts from the game: the loot table (P.loot.rows, the fitted ticket weights), the odds, every item and orb with its rarity, level
-// and value, the relics (Unknown rarities, slots by star, Value gates, the 46 mods and their sizes), the unit tickets, the goods, the
+// and value, the relics (Unknown rarities, slots by star, Value gates, the 72 mods and their sizes), the unit tickets, the goods, the
 // lootboxes, the faction-only rows and what the Prestige ladder pays outside the loot.
 //   cd v5 && npx tsx ../tools/loot-catalogue.mts <out.html>
 // then publish the file to the artifact (publish_files, slug VdGhCdUWc6PUMQniHyZ3b4).
