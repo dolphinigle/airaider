@@ -30,6 +30,12 @@ Pictures on the Codex subscription (`draw.sh`, as E-0624), each an edit of an ac
 
 Haiku: every word right, no crosses, no figure covered, the panels see-through shades (the check cards parchment). Interface cover by eye: A 12-15%, B 15-17% (it added a bottom card strip instead of plates under the feet, so B is not shown as asked), C ~15%, D ~20%; the checks 20-25% while they are up.
 
+### Round 2: layout C, the check past a line (pt 2117)
+
+`make-r2.py`, `page-r2.py`; page tab "Mid-quest interface, round 2". **R2C** an edit of R1C: the quest's title "Lay the Hollow Marshal to Rest" over its place; at the top-left the mercs the quest boosts or hampers (Maren up, the skeletons weak to her Spirit; Tamsin down, they resist her Physical arrows) beside the two mods; the cards' HP as 42/48, then icon-number pairs (kills, damage dealt as a sword, Hesk's injury) and the item; "Loot" and "Win 72%" labelled. **R2K** an edit of R1K3 laid out as R2C, its bar turned round: cold iron (fail), a gold line, hot gold (pass), the spark at the line.
+
+Haiku: every word right, no yellow bar, no crosses, nothing covers a figure. Off: R2K's line sits near 40% of the bar, not at 32% (a 68% pass); Maren's Spirit icon reads as a flame, close to Fire.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
