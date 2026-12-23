@@ -27,7 +27,7 @@ The designer's go (D-1103 point 2066): draw the splash and faces of every race b
 
 **2,584 of 4,880 drawn, 9 refused, 2,287 left**, about 210 an hour, so about 11 hours more. No usage limit was hit; every face cut. Every table is 48 to 58% done (mercs and thralls alike), since the run takes each table's first looks first.
 
-**To go on, only on the designer's word:** `rm /mnt/work/airaider-splash/STOP; cat /mnt/work/airaider-splash/run.log >> /mnt/work/airaider-splash/run-1.log; nohup python3 -B run.py 6 > /mnt/work/airaider-splash/run.log 2>&1 &` from this folder. It draws only what is missing. A smaller number than 6 only slows the spending; the pictures left cost the same.
+**To go on, only on the designer's word:** `bash resume.sh` in this folder (it checks the disk, the ChatGPT login and that no run is going, keeps the log, removes the STOP file and starts six at once). It draws only what is missing. Checked while paused, without drawing: 2,287 queued, no broken or half pictures, every face cut, Codex logged in. Then start a background wait for the end, a usage limit, or 40 refusals. Fewer than six at once only slows the spending. The folder 3 run (E-0627) is paused too, at 327 of 602, and is restarted from its own session.
 
 **Refused (held, not reworded):** sexual: westerner-woman/dark-1, westerner-woman/spirit-nature-2, easterner-woman/intimidation-2, wolfkin-woman/thrall-alchemy-2; violence: easterner-man/thrall-alchemy-1, northerner-man/crossbow-1, orc-man/crossbow-2; violence and sexual: easterner-woman/thrall-intimidation-1; violence and self-harm: northerner-man/thrall-doctor-2.
 
