@@ -163,6 +163,10 @@ function create(seed, kind = 'merc') {
 
     const soon = s.units.filter(u => u.xp >= 75 && u.xp < 100).sort((x, y) => y.xp - x.xp).map(u => ({ u: u.id, xp: Math.round(u.xp) }));
 
+    // the company's Morale, and a thrall company's Terror: one number each and its change
+    const mean = us => (us.length ? r1(sum(us.map(u => u.morale)) / us.length) : null), tot = { morale: mean(s.units.filter(u => !u.thrall)), terror: own ? mean(s.units.filter(u => u.thrall)) : null }, wasT = s.tot || tot; s.tot = tot;
+    const mood = { morale: tot.morale, dm: r1(tot.morale - wasT.morale), terror: tot.terror, dt: own ? r1(tot.terror - wasT.terror) : 0 };
+
     // trouble, by its root: a good running out, with why, what it does, and a fix
     const trouble = [], low = {};
     for (const w of WP) if (w.good) {
@@ -201,7 +205,7 @@ function create(seed, kind = 'merc') {
 
     const record = wk > 20 && net > s.best; if (net > s.best) s.best = net;
     s.report = { week: wk, season: season(wk), gold: { net, now: s.gold, quest, won, trade, caps, wages, heal, spent, hist: s.hist.gold.slice(), record }, prestige: { now: Math.floor(s.prestige), gain: r1(pGain), next: s.prize, prizeIn, prize },
-      ups, soon, stuck, trouble, control, captives: own ? { work: r1(hallWork), handler: s.units.find(u => u.job === 'hall').id, list: s.pens.map(c => ({ ...c })), sold } : null, low, made: Object.fromEntries(WP.map(w => [w.id, r1(made[w.id])])), last: Object.fromEntries(WP.map(w => [w.id, r1(before.made[w.id] || made[w.id])])), can: Object.fromEntries(WP.map(w => [w.id, r1(can[w.id])])), lack, moment };
+      ups, soon, stuck, mood, trouble, control, captives: own ? { work: r1(hallWork), handler: s.units.find(u => u.job === 'hall').id, list: s.pens.map(c => ({ ...c })), sold } : null, low, made: Object.fromEntries(WP.map(w => [w.id, r1(made[w.id])])), last: Object.fromEntries(WP.map(w => [w.id, r1(before.made[w.id] || made[w.id])])), can: Object.fromEntries(WP.map(w => [w.id, r1(can[w.id])])), lack, moment };
     return s.report;
   }
   /** The mock's stand-in player for skipping ahead: takes most of the fixes. */

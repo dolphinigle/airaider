@@ -70,6 +70,8 @@ Measured (`shot.cjs`, 100 weeks each): nothing overflows, no page errors; 2.8 (m
 
 Haiku's look: every comment fits the fact it stands under; uneven news tiles, small level tags and the unexplained Control line fixed; the pasted characters are off the news pictures (the paintings already show the people). **Five of v5's shared characters may read as under age** (Haiku, on the mini sprites, faces and three on the full art) and left the mock: elf woman thrall Artistry, elf woman thrall Alchemy, southerner woman thrall Artistry (sprites), dragonkin woman thrall Smithing (splash and face), catfolk woman Survival (face only). To redraw or clear by the designer's eye; the v6 set is drawn new anyway.
 
+Then (pt 2150): the average Morale (and Terror for thralls) with its change, under Prestige, as v5's top bar has them. A fuller report (causes, who moved) was built and dropped before it was shown.
+
 ## Verdict
 
 ## Next
