@@ -25,7 +25,7 @@ def others(r, sex):  # the people behind, by the peoples the row names; [people,
         x, k = (o, '') if isinstance(o, str) else (o + [''])[:2]
         if x not in ANIMAL: return f'{MANY[x]} {g}'
         k = ' or '.join(k.rsplit(', ', 1)); pick = f' ({k})' if k else ''  # several kinds to choose from, so that no two behind are the same animal (point 2104)
-        if g == 'women': return f'women with {"dragon horns and tails" if x == "dragonkin" else ANIMAL[x] + " ears and tails"}, no two with the same colours'
+        if g == 'women': return f'grown women in their thirties with {"dragon horns and tails" if x == "dragonkin" else ANIMAL[x] + " ears and tails"}, no two with the same colours'
         return f'scaled anthro dragonmen with snouts, no two the same colour{pick}' if x == 'dragonkin' else f'furry anthro men with animal snouts and fur all over, no two the same animal{pick}'
     return ' Around them, further back: ' + '; '.join(' and '.join(one(o, g) for g in (sex.split(' and ') if ' and ' in sex else [sex])) for o in r['others']) + '.'
 SYS = 'You are the art director of a fantasy RPG about a mercenary company, its mercs and its thralls. You choose how the pictures of its events look. A script then builds the prompt for an image model: it adds the story itself, the art style and what each people looks like.'
