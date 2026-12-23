@@ -29,7 +29,7 @@ def draw(j):
     s=int(time.time()-t); ok=os.path.exists(tmp) and os.path.getsize(tmp)>300000 and open(tmp,'rb').read(8)==b'\x89PNG\r\n\x1a\n'
     if ok:
         shutil.move(tmp,o+'.part'); os.rename(o+'.part',o); bad[0]=0
-        k=subprocess.run(['nice','-n','15','python3','-B',K+'/facekey.py',o,f'{D}/keyed/{j[0]}/{j[1]}.png'],capture_output=True,text=True); m=re.search(r"\{.*\}",k.stdout); log(j,'ok',s=s,key=m.group(0)[:160] if k.returncode==0 and m else '')
+        k=subprocess.run(['nice','-n','10','python3','-B',K+'/facekey.py',o,f'{D}/keyed/{j[0]}/{j[1]}.png'],capture_output=True,text=True); m=re.search(r"\{.*\}",k.stdout); log(j,'ok',s=s,key=m.group(0)[:160] if k.returncode==0 and m else '')
         for g in set(re.findall(re.escape(GEN)+r'/[0-9a-f-]{36}(?=/)',err+out)):   # Codex's own second copy of this very picture
             f=glob.glob(g+'/*')
             if len(f)==1 and os.path.getsize(f[0])==os.path.getsize(o) and open(f[0],'rb').read()==open(o,'rb').read(): os.remove(f[0]); os.rmdir(g)

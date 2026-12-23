@@ -26,4 +26,5 @@ The mix is approved (D-1103 point 2097: 64 wolves, 27 dogs, 9 foxes of 100). All
 
 - **Cast (135 of 306 men change, 25 of them already drawn):** wolves 194 (grey 68, black 38, brown 38, white 26, red 13, gold 11), huskies and malamutes 24, German shepherds 22, Samoyeds 12, Dobermans 12, golden retrievers 8, other big dogs 8, foxes 24, jackals 2. No job has the same animal and colour three times. Cheek fur on exactly 30 (thick, scruffy, white or neat ruffs, "fluffy cheeks" on six).
 - **Written:** 135 table rows and splash lines, no old coat left, no name twice, every prompt passes; the prompt names each man's own animal.
-- Twelve drawn first for the designer; the table stays in `paused.txt` until then.
+- Twelve drawn first for the designer: "rottweiler is terrile, remove", "goldne retriever should also be a lot lower, maybe just 1 or 2" (D-1103 point 2111). Nine men recast (`second.json` holds what they were): now no Rottweiler, two golden retrievers, 200 wolves, 25 foxes, 23 German shepherds.
+- The table draws again; 26 finished pictures whose man changed (or whose cheek fur came or went) are drawn anew, the old ones in `/mnt/work/airaider-splash/redo/`.

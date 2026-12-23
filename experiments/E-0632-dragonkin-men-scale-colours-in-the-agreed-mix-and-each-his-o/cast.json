@@ -1,0 +1,2442 @@
+{
+ "alchemy-1": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a strong teal tail with a row of short spikes",
+  "why": ""
+ },
+ "alchemy-2": {
+  "colour": "black",
+  "note": "matt coal-black scales, buff belly and jaw, coal-black horns with pale tips",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a long coal-black tail with a straight blade tip",
+  "why": "cold siege man; black suits grey armour and violet straps"
+ },
+ "alchemy-3": {
+  "colour": "brown",
+  "note": "",
+  "type": "spade",
+  "thickness": "slim",
+  "tail": "a slim cinnamon tail with a small spade tip",
+  "why": ""
+ },
+ "alchemy-4": {
+  "colour": "green",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a green-gold tail with a small fan of fins",
+  "why": ""
+ },
+ "alchemy-5": {
+  "colour": "red",
+  "note": "",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick smooth maroon tail",
+  "why": ""
+ },
+ "animal-companion-1": {
+  "colour": "red",
+  "note": "matt dark brick-red scales, darker stripes, tan belly, dark horns with pale tips",
+  "type": "smooth",
+  "thickness": "medium",
+  "tail": "a long smooth brick-red tail",
+  "why": "hard scout; stands out from the drab-green jacket"
+ },
+ "animal-companion-2": {
+  "colour": "purple or pink",
+  "note": "",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a thick tea-rose tail with rounded plates on top",
+  "why": ""
+ },
+ "animal-companion-3": {
+  "colour": "black",
+  "note": "matt black scales with pale hyena spots, bone-pale belly, bone-brown horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a long black tail with a row of blunt spikes",
+  "why": "merciless hunter; black makes the bleached bone armour stand out"
+ },
+ "animal-companion-4": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a strong cornflower-blue tail with a curved horn tip",
+  "why": ""
+ },
+ "animal-handling-1": {
+  "colour": "red",
+  "note": "matt apple-red scales, cream belly and throat, matt brown horns",
+  "type": "spade",
+  "thickness": "medium",
+  "tail": "a sturdy apple-red tail with a spade tip",
+  "why": "warm apple-sharing groom; clear against his apple-green jerkin"
+ },
+ "animal-handling-2": {
+  "colour": "black",
+  "note": "matt black scales, white belly with sky-blue paint, dark-tipped horns",
+  "type": "blade",
+  "thickness": "thick",
+  "tail": "a heavy black tail with a pointed horn tip",
+  "why": "a black wild ox of a man; the blue paint shines"
+ },
+ "animal-handling-3": {
+  "colour": "green",
+  "note": "",
+  "type": "crocodile",
+  "thickness": "medium",
+  "tail": "a long lizard-green tail ridged like a crocodile's",
+  "why": ""
+ },
+ "animal-handling-4": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a long sky-grey tail with a white fur tuft",
+  "why": ""
+ },
+ "animal-handling-5": {
+  "colour": "brown",
+  "note": "",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick plain dark-brown tail",
+  "why": ""
+ },
+ "artistry-1": {
+  "colour": "purple or pink",
+  "note": "",
+  "type": "spade",
+  "thickness": "slim",
+  "tail": "a slim magenta tail with a spade tip",
+  "why": ""
+ },
+ "artistry-2": {
+  "colour": "white",
+  "note": "",
+  "type": "eastern",
+  "thickness": "slim",
+  "tail": "a long slim pearl-white tail with a pale-green tuft",
+  "why": ""
+ },
+ "artistry-3": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a lively turquoise tail with a fan of fins",
+  "why": ""
+ },
+ "artistry-4": {
+  "colour": "black",
+  "note": "",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick plain jet-black tail",
+  "why": ""
+ },
+ "artistry-5": {
+  "colour": "red",
+  "note": "glossy scarlet scales, dark plum-black belly and jaw, dark horns, black hair",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a long scarlet tail with a burning tip",
+  "why": "hot, daring fire juggler; scarlet glows against deep plum"
+ },
+ "athletics-1": {
+  "colour": "red",
+  "note": "matt brick-red scales, butter-yellow belly and chin, brown horns",
+  "type": "crocodile",
+  "thickness": "thick",
+  "tail": "a thick brick-red tail ridged like a crocodile's",
+  "why": "big warm worker; bottle-green trim and canvas read clearly on red"
+ },
+ "athletics-2": {
+  "colour": "black",
+  "note": "",
+  "type": "spikes",
+  "thickness": "slim",
+  "tail": "a slim black tail with small red spikes",
+  "why": ""
+ },
+ "athletics-3": {
+  "colour": "white",
+  "note": "matt chalk-white scales, pale grey belly and jaw, slate horns",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a long chalk-white tail with a hooked tip",
+  "why": "worn, cool and weathered; clear under the faded indigo smock"
+ },
+ "athletics-4": {
+  "colour": "green",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a leaf-green tail with small rounded spikes",
+  "why": ""
+ },
+ "athletics-5": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a sleek cobalt-blue tail with a low fin on top",
+  "why": ""
+ },
+ "blood-1": {
+  "colour": "red",
+  "note": "matt soft rose-red scales, cream belly, blaze and jaw, crimson-glowing dark horns",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick smooth rose-red tail",
+  "why": "warm-hearted blood healer; stands out from the dove-blue jacket"
+ },
+ "blood-2": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "slim",
+  "tail": "a slim silver-grey tail with a red crystal tip",
+  "why": ""
+ },
+ "blood-3": {
+  "colour": "black",
+  "note": "matt black scales, dark garnet belly and jaw, near-black horns with crimson tips",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a strong black tail with an axe-blade tip",
+  "why": "grave executioner; black separates him from his garnet plate"
+ },
+ "blood-4": {
+  "colour": "red",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a rough maroon tail with short spikes on top",
+  "why": ""
+ },
+ "bow-1": {
+  "colour": "black",
+  "note": "matt smoky-black scales, pale grey belly and jaw, polished dark horns",
+  "type": "smooth",
+  "thickness": "medium",
+  "tail": "a long smooth smoky-black tail",
+  "why": "effortlessly cool archer; black under the smoke-violet robe"
+ },
+ "bow-2": {
+  "colour": "white",
+  "note": "matt warm-white scales, sand belly and throat, bronze-brown horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a strong white tail with a row of spikes",
+  "why": "noble, dutiful guard; stands out from red-bronze armour"
+ },
+ "bow-3": {
+  "colour": "red",
+  "note": "glossy bright red scales, yellow belly, throat and cheek stripes, red-brown horns",
+  "type": "spade",
+  "thickness": "medium",
+  "tail": "a quick bright-red tail with an arrow tip",
+  "why": "tireless and fiery; bright red against the green breeches"
+ },
+ "bow-4": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a long sandy-gold tail with a horn tip",
+  "why": ""
+ },
+ "cooking-1": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a sturdy bronze tail with rounded plates on top",
+  "why": ""
+ },
+ "cooking-2": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "slim",
+  "tail": "a slim ice-blue tail with a clear ice tip",
+  "why": ""
+ },
+ "cooking-3": {
+  "colour": "red",
+  "note": "",
+  "type": "spade",
+  "thickness": "medium",
+  "tail": "a long crimson tail with a spade tip",
+  "why": ""
+ },
+ "cooking-4": {
+  "colour": "orange or copper",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a scorched orange tail with a flaming tip",
+  "why": ""
+ },
+ "cooking-5": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick plain navy tail",
+  "why": ""
+ },
+ "crafting-1": {
+  "colour": "green",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a long jade tail with a tall fin on top",
+  "why": ""
+ },
+ "crafting-2": {
+  "colour": "red",
+  "note": "matt rust-red scales, cream belly and muzzle, weathered brown horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a sturdy rust-red tail with blunt spikes on top",
+  "why": "honest, warm wheelwright; rust red lifts the grey-green shirt"
+ },
+ "crafting-3": {
+  "colour": "black",
+  "note": "glossy black scales, golden belly, jaw and mask, dark gold-banded horns",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a long black tail with a golden blade tip",
+  "why": "showy black and gold; the vermilion coat now stands out"
+ },
+ "crafting-4": {
+  "colour": "white",
+  "note": "matt cream-white scales, pale cream belly, brown horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a sturdy cream-white tail with small rounded plates",
+  "why": "friendly and clean; clear against mint, cedar and plum"
+ },
+ "crafting-5": {
+  "colour": "blue or teal",
+  "note": "glossy navy-blue scales, pale grey belly and throat, brown horns",
+  "type": "blade",
+  "thickness": "slim",
+  "tail": "a slim navy tail with a needle-sharp tip",
+  "why": "a ship's man in navy; keeps his cool precision"
+ },
+ "crossbow-1": {
+  "colour": "black",
+  "note": "",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a straight black tail with a narrow blade tip",
+  "why": ""
+ },
+ "crossbow-2": {
+  "colour": "red",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a strong brick-red tail with sharp black spikes",
+  "why": ""
+ },
+ "crossbow-3": {
+  "colour": "green",
+  "note": "",
+  "type": "crocodile",
+  "thickness": "thick",
+  "tail": "a thick swamp-green tail ridged like a crocodile's",
+  "why": ""
+ },
+ "crossbow-4": {
+  "colour": "white",
+  "note": "matt stone-white scales, pale blue belly and jaw, grey horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a strong white tail with broad plates on top",
+  "why": "cold, steadfast tower guard; bright against the deep-blue steel"
+ },
+ "dark-1": {
+  "colour": "white",
+  "note": "",
+  "type": "smooth",
+  "thickness": "medium",
+  "tail": "a long smooth white tail",
+  "why": ""
+ },
+ "dark-2": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a strong midnight-blue tail with short spikes",
+  "why": ""
+ },
+ "dark-3": {
+  "colour": "black",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a long black tail with a violet glowing tip",
+  "why": ""
+ },
+ "dark-4": {
+  "colour": "red",
+  "note": "matt wine-red scales, tiny pale star-like spots, lilac belly, dark horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a wine-red tail with small blunt spikes",
+  "why": "earnest warmth among dark mages; clear against the indigo robe"
+ },
+ "doctor-1": {
+  "colour": "black",
+  "note": "matt black scales, deep plum belly and jaw, black horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a long black tail with tall spikes on top",
+  "why": "terrifying at first sight, gentle underneath; reads against plum cloth"
+ },
+ "doctor-2": {
+  "colour": "red",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a sleek crimson-black tail with a flame tip",
+  "why": ""
+ },
+ "doctor-3": {
+  "colour": "red",
+  "note": "",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a plum-red tail with a sandy fur tuft",
+  "why": ""
+ },
+ "doctor-4": {
+  "colour": "white",
+  "note": "matt white scales, pale grey belly and jaw, polished dark grey horns",
+  "type": "blade",
+  "thickness": "slim",
+  "tail": "a slim white tail with a thin blade tip",
+  "why": "cool, clean surgeon; bright against the charcoal coat"
+ },
+ "doctor-5": {
+  "colour": "blue or teal",
+  "note": "matt soft blue scales, cream belly and muzzle, rose-brown horns",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick smooth soft-blue tail",
+  "why": "calm night nurse; clear against the powder-rose robe"
+ },
+ "draconic-1": {
+  "colour": "red",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a strong blood-red tail with jagged plates on top",
+  "why": ""
+ },
+ "draconic-2": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "crocodile",
+  "thickness": "thick",
+  "tail": "a heavy granite-grey tail ridged like a crocodile's",
+  "why": ""
+ },
+ "draconic-3": {
+  "colour": "red",
+  "note": "glossy cherry-red scales, cream belly and throat, dark brown horns",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a sturdy cherry-red tail with a small flame tip",
+  "why": "a fire-dragon squire; stands out from his copper breastplate"
+ },
+ "draconic-4": {
+  "colour": "white",
+  "note": "",
+  "type": "blade",
+  "thickness": "slim",
+  "tail": "a slim bone-white tail with a bone blade tip",
+  "why": ""
+ },
+ "dual-wield-1": {
+  "colour": "black",
+  "note": "glossy black scales, gold belly, jaw and throat, black horns",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a long black tail with a red flame tip",
+  "why": "fiery hero; amber and blaze-red armour burns on black"
+ },
+ "dual-wield-2": {
+  "colour": "green",
+  "note": "",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a heavy bright-green tail with broad rounded plates",
+  "why": ""
+ },
+ "dual-wield-3": {
+  "colour": "red",
+  "note": "glossy dark wine-red scales, grey belly and jaw, dark horns",
+  "type": "blade",
+  "thickness": "slim",
+  "tail": "a slim wine-red tail with a sickle-shaped tip",
+  "why": "dangerous blood-dark look; clear against violet, steel and black"
+ },
+ "dual-wield-4": {
+  "colour": "blue or teal",
+  "note": "matt dark steel-blue scales, ochre belly and jaw, iron-brown horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a sturdy steel-blue tail with square plates on top",
+  "why": "tempered-steel colour for a toolmaker; lifts the red-ochre tunic"
+ },
+ "elemental-1": {
+  "colour": "red",
+  "note": "",
+  "type": "smooth",
+  "thickness": "medium",
+  "tail": "a long smooth tail, half red and half blue",
+  "why": ""
+ },
+ "elemental-2": {
+  "colour": "black",
+  "note": "matt storm-black scales, blue-grey belly and jaw, craggy brown horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a cracked black tail with blunt spikes on top",
+  "why": "a storm cloud of a cynic; lifts the brown cloak"
+ },
+ "elemental-3": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a sand-gold tail with an amber glass tip",
+  "why": ""
+ },
+ "elemental-4": {
+  "colour": "white",
+  "note": "",
+  "type": "fins",
+  "thickness": "slim",
+  "tail": "a slim opal-white tail with a turquoise fin tip",
+  "why": ""
+ },
+ "fae-1": {
+  "colour": "red",
+  "note": "matt dark red scales, pale belly, paler jaw, brown ivy-covered horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a dark-red tail with small thorny spikes",
+  "why": "tired, once-fiery warlock; clear against willow-green cloth"
+ },
+ "fae-2": {
+  "colour": "white",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a long pearl-white tail with a glowing violet tip",
+  "why": ""
+ },
+ "fae-3": {
+  "colour": "green",
+  "note": "",
+  "type": "spade",
+  "thickness": "slim",
+  "tail": "a slim beetle-green tail with a spade tip",
+  "why": ""
+ },
+ "fae-4": {
+  "colour": "green",
+  "note": "",
+  "type": "eastern",
+  "thickness": "thick",
+  "tail": "a thick leaf-green tail with a dark-green tuft",
+  "why": ""
+ },
+ "faith-1": {
+  "colour": "white",
+  "note": "matt ivory-white scales, cream belly and throat, dark-honey horns",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a thick ivory-white tail with low rounded plates",
+  "why": "peaceful and holy; clean against the marigold robe"
+ },
+ "faith-2": {
+  "colour": "black",
+  "note": "matt black scales with grey cracks, grey belly and jaw, dark horns",
+  "type": "crocodile",
+  "thickness": "medium",
+  "tail": "a strong black tail ridged like a crocodile's",
+  "why": "mourning veteran; black stands out from his dulled gold plate"
+ },
+ "faith-3": {
+  "colour": "green",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a sea-green tail with a small fin tip",
+  "why": ""
+ },
+ "faith-4": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "eastern",
+  "thickness": "slim",
+  "tail": "a slim ink-blue tail with a grey tuft",
+  "why": ""
+ },
+ "fire-1": {
+  "colour": "white",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "slim",
+  "tail": "a slim white tail with a white flame tip",
+  "why": ""
+ },
+ "fire-2": {
+  "colour": "black",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "thick",
+  "tail": "a heavy charcoal tail with an ember-glowing tip",
+  "why": ""
+ },
+ "fire-3": {
+  "colour": "black",
+  "note": "",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a thick black-red tail with rocky plates on top",
+  "why": ""
+ },
+ "fire-4": {
+  "colour": "red",
+  "note": "glossy deep crimson scales, pale gold belly, dark yellow-tipped horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a strong crimson tail with small gold spikes",
+  "why": "bold fire commander; crimson separates him from sunrise-orange plate"
+ },
+ "firearm-1": {
+  "colour": "black",
+  "note": "matt black scales, pale grey belly and jaw, dark horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a long black tail with worn short spikes",
+  "why": "brooding survivor; stands out from the rain-grey greatcoat"
+ },
+ "firearm-2": {
+  "colour": "blue or teal",
+  "note": "matt slate-blue scales, cream belly and chin, iron-grey horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a sturdy slate-blue tail with blunt plates on top",
+  "why": "steady, cool gunner; clear against the burnt-sienna coat"
+ },
+ "firearm-3": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "an olive-gold tail with a smouldering tip",
+  "why": ""
+ },
+ "firearm-4": {
+  "colour": "red",
+  "note": "",
+  "type": "blade",
+  "thickness": "slim",
+  "tail": "a slim dark-crimson tail with a hooked blade tip",
+  "why": ""
+ },
+ "frost-1": {
+  "colour": "black",
+  "note": "matt blue-black scales, ice-blue belly and jaw, dark grey frost-rimmed horns",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a straight blue-black tail with an ice tip",
+  "why": "hard, dangerous officer; stands out from the pewter coat"
+ },
+ "frost-2": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a strong deep-blue tail with icy white spikes",
+  "why": ""
+ },
+ "frost-3": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a powder-blue tail with a fluffy white tuft",
+  "why": ""
+ },
+ "frost-4": {
+  "colour": "white",
+  "note": "",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a thick silver-white tail with frosted plates on top",
+  "why": ""
+ },
+ "holy-1": {
+  "colour": "white",
+  "note": "matt pure white scales, cream belly and jaw, ivory horns",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a long white tail with a golden glowing tip",
+  "why": "holy guardian; white separates him from the pale bronze plate"
+ },
+ "holy-2": {
+  "colour": "orange or copper",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a soft peach tail with a warm glowing tip",
+  "why": ""
+ },
+ "holy-3": {
+  "colour": "black",
+  "note": "matt black scales, pale gold belly, jaw and cheek edges, dark horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a long black tail with blunt gold spikes",
+  "why": "brooding penitent; pale gold and green plate read on black"
+ },
+ "holy-4": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "eastern",
+  "thickness": "slim",
+  "tail": "a slim champagne-gold tail with a rose tuft",
+  "why": ""
+ },
+ "intimidation-1": {
+  "colour": "black",
+  "note": "",
+  "type": "spade",
+  "thickness": "medium",
+  "tail": "a strong plum-black tail with a golden spade tip",
+  "why": ""
+ },
+ "intimidation-2": {
+  "colour": "green",
+  "note": "",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a long moss-green tail with a grey tuft",
+  "why": ""
+ },
+ "intimidation-3": {
+  "colour": "black",
+  "note": "matt coal-black scales, cream belly and muzzle, dark brown horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a coal-black tail with short blunt spikes",
+  "why": "frightens rookies at once; rust jacket stands out on black"
+ },
+ "intimidation-4": {
+  "colour": "green",
+  "note": "",
+  "type": "crocodile",
+  "thickness": "medium",
+  "tail": "a long dark-olive tail ridged like a crocodile's",
+  "why": ""
+ },
+ "intimidation-5": {
+  "colour": "red",
+  "note": "matt hot-red scales, sandy yellow belly and jaw, rough dark horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a powerful red tail with bristling spikes",
+  "why": "loud and fiery; red blazes beside black hide"
+ },
+ "intimidation-6": {
+  "colour": "red",
+  "note": "matt faded dark red scales, ash-grey belly and muzzle, scuffed grey horns",
+  "type": "crocodile",
+  "thickness": "medium",
+  "tail": "a scuffed dark-red tail with worn crocodile ridges",
+  "why": "proud old fighter; clear against faded green and brown"
+ },
+ "intimidation-7": {
+  "colour": "white",
+  "note": "glossy white scales, cream belly and jaw, pale gold-tipped horns",
+  "type": "eastern",
+  "thickness": "slim",
+  "tail": "a slim white tail with a dark-gold tuft",
+  "why": "cold, polished schemer; the violet lining sets white off"
+ },
+ "intimidation-8": {
+  "colour": "blue or teal",
+  "note": "matt soft sky-blue scales, cream belly and throat, ivory horns",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick smooth sky-blue tail",
+  "why": "gentle and lovable; sky blue suits the butter-yellow pullover"
+ },
+ "leadership-1": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a faded-gold tail with a long white tuft",
+  "why": ""
+ },
+ "leadership-2": {
+  "colour": "red",
+  "note": "glossy scarlet scales, cream belly and throat, dark horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a long scarlet tail with tall spikes",
+  "why": "heroic born leader; scarlet lifts steel, white and banner green"
+ },
+ "leadership-3": {
+  "colour": "black",
+  "note": "smooth satin-black scales, white belly, muzzle and blaze, ivory horns",
+  "type": "spade",
+  "thickness": "slim",
+  "tail": "a slim satin-black tail with a spade tip",
+  "why": "elegant and a little dangerous; clear beside lilac-grey and gold"
+ },
+ "leadership-4": {
+  "colour": "white",
+  "note": "glossy cool-white scales, silver belly and throat, dark horns",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a straight white tail with a razor-edged tip",
+  "why": "immaculate perfectionist; black hair and bottle-teal jacket look sharp"
+ },
+ "leadership-5": {
+  "colour": "red",
+  "note": "matt brick-red scales, cream belly, throat and freckles, brown horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a sturdy brick-red tail with small blunt spikes",
+  "why": "warm, honest strength; brick red lifts the tawny shirt"
+ },
+ "lightning-1": {
+  "colour": "purple or pink",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a long violet tail with a glowing gold tip",
+  "why": ""
+ },
+ "lightning-2": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a long storm-grey tail with a lance-shaped tip",
+  "why": ""
+ },
+ "lightning-3": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "spikes",
+  "thickness": "slim",
+  "tail": "a slim bright-yellow tail with zigzag spikes",
+  "why": ""
+ },
+ "lightning-4": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a thick sky-blue tail with pearl-white plates",
+  "why": ""
+ },
+ "lore-1": {
+  "colour": "red",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a strong clay-red tail with rough spikes on top",
+  "why": ""
+ },
+ "lore-2": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a light-blue tail with small ink-blue spikes",
+  "why": ""
+ },
+ "lore-3": {
+  "colour": "white",
+  "note": "matt parchment-white scales, pale cream belly and muzzle, tan horns",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick smooth parchment-white tail",
+  "why": "parchment colour for a map mender; clear under rose and slate"
+ },
+ "lore-4": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a long gold tail with a flame-orange tuft",
+  "why": ""
+ },
+ "lore-5": {
+  "colour": "black",
+  "note": "glossy black scales, pearl-white veining, belly and throat, dark silver-capped horns",
+  "type": "fins",
+  "thickness": "slim",
+  "tail": "a slim black tail with a pearl-white fin tip",
+  "why": "elegant as ink; the orchid velvet jacket glows on black"
+ },
+ "magic-unorthodox-1": {
+  "colour": "purple or pink",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a pink tail with a cyan fan of fins",
+  "why": ""
+ },
+ "magic-unorthodox-2": {
+  "colour": "black",
+  "note": "matt warm-black scales, cream belly and throat, brown brass-banded horns",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a long black tail with a lantern-gold glowing tip",
+  "why": "a night shape among his lanterns; persimmon robe stands out"
+ },
+ "magic-unorthodox-3": {
+  "colour": "white",
+  "note": "glossy white scales, pale grey belly and throat, steel-grey horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a sleek white tail with one neat row of spikes",
+  "why": "severe and exact; crisp against the petrol-green coat"
+ },
+ "magic-unorthodox-4": {
+  "colour": "red",
+  "note": "glossy bright red scales, ivory belly, throat and spots, black horns",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a glossy red tail with a black fur tuft",
+  "why": "a red dice man; emerald silk and ivory stand out"
+ },
+ "melee-natural-or-beast-1": {
+  "colour": "black",
+  "note": "",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a long black tail ending in a horn blade",
+  "why": ""
+ },
+ "melee-natural-or-beast-2": {
+  "colour": "black",
+  "note": "matt black scales, scuffed tan belly and throat, dark brown horns",
+  "type": "crocodile",
+  "thickness": "thick",
+  "tail": "a thick black tail ridged like a crocodile's",
+  "why": "dangerous freed beast; the pale burn and brick-red plates show"
+ },
+ "melee-natural-or-beast-3": {
+  "colour": "orange or copper",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a strong orange tail with a violet fin tip",
+  "why": ""
+ },
+ "melee-natural-or-beast-4": {
+  "colour": "white",
+  "note": "matt warm-white scales, cream belly and muzzle, stone-grey horns",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick plain white tail",
+  "why": "gentle white ram; bright beside barley yellow and blue"
+ },
+ "melee-unorthodox-1": {
+  "colour": "green",
+  "note": "",
+  "type": "spade",
+  "thickness": "medium",
+  "tail": "a lime-green tail with a wide spade tip",
+  "why": ""
+ },
+ "melee-unorthodox-2": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a brass tail with dark square plates on top",
+  "why": ""
+ },
+ "melee-unorthodox-3": {
+  "colour": "black",
+  "note": "glossy black scales, white belly and throat, ivory silver-capped horns",
+  "type": "eastern",
+  "thickness": "slim",
+  "tail": "a slim black tail with a plum tuft",
+  "why": "elegant, quietly dangerous; the peony robe stands out"
+ },
+ "melee-unorthodox-4": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a strong royal-blue tail with short sharp spikes",
+  "why": ""
+ },
+ "mining-1": {
+  "colour": "green",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "slim",
+  "tail": "a slim dark-green tail with a yellow crystal tip",
+  "why": ""
+ },
+ "mining-2": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a very thick gold tail with broad plates",
+  "why": ""
+ },
+ "mining-3": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick plain iron-grey tail",
+  "why": ""
+ },
+ "mining-4": {
+  "colour": "red",
+  "note": "matt dark rust-red scales, deep grey belly, grey muzzle and horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a rust-red tail with a few chipped spikes",
+  "why": "hard survivor; rust red lifts ash-brown, teal and yellow"
+ },
+ "mining-5": {
+  "colour": "purple or pink",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a salmon tail with a white salt-crystal tip",
+  "why": ""
+ },
+ "nature-1": {
+  "colour": "red",
+  "note": "",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a strong brick-red tail with a hooked horn tip",
+  "why": ""
+ },
+ "nature-2": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a long teal tail with a low fin on top",
+  "why": ""
+ },
+ "nature-3": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "spade",
+  "thickness": "medium",
+  "tail": "a strong bronze tail with a spade tip",
+  "why": ""
+ },
+ "nature-4": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a long silver tail with a white tuft",
+  "why": ""
+ },
+ "nature-5": {
+  "colour": "purple or pink",
+  "note": "",
+  "type": "smooth",
+  "thickness": "medium",
+  "tail": "a soft smooth pink tail",
+  "why": ""
+ },
+ "negotiation-1": {
+  "colour": "black",
+  "note": "",
+  "type": "smooth",
+  "thickness": "medium",
+  "tail": "a long smooth iridescent-black tail",
+  "why": ""
+ },
+ "negotiation-2": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a sleek rose-gold tail with a sapphire crystal tip",
+  "why": ""
+ },
+ "negotiation-3": {
+  "colour": "red",
+  "note": "matt russet-red scales, cream cattle patches, belly and jaw, pale dark-tipped horns",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a sturdy russet-red tail with a cream tuft",
+  "why": "coloured like his red cattle; hearty in hunter green"
+ },
+ "negotiation-4": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a heavy steel-grey tail with armour plates on top",
+  "why": ""
+ },
+ "negotiation-5": {
+  "colour": "blue or teal",
+  "note": "matt deep slate-blue scales, pale yellow belly and jaw, tea-brown horns",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a long slate-blue tail with a pale-yellow tuft",
+  "why": "calm and soothing; clear against celadon and apricot"
+ },
+ "polearm-1": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a strong dark-blue tail with an axe-shaped tip",
+  "why": ""
+ },
+ "polearm-2": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a heather-grey tail with a woolly cream tuft",
+  "why": ""
+ },
+ "polearm-3": {
+  "colour": "black",
+  "note": "matt black scales, dull red belly and throat, scarred black horns",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a thick black tail with short scarred spikes",
+  "why": "scarred and fearsome; the faded rose scarf shows his heart"
+ },
+ "polearm-4": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a long sea-green tail with a tall fin",
+  "why": ""
+ },
+ "ranged-unorthodox-1": {
+  "colour": "brown",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a sturdy walnut-brown tail with square plates",
+  "why": ""
+ },
+ "ranged-unorthodox-2": {
+  "colour": "green",
+  "note": "",
+  "type": "blade",
+  "thickness": "slim",
+  "tail": "a slim toxic-green tail with a black stinger tip",
+  "why": ""
+ },
+ "ranged-unorthodox-3": {
+  "colour": "red",
+  "note": "matt tomato-red scales, white belly and muzzle, pale horns",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a thick tomato-red tail with soft rounded plates",
+  "why": "warm and huggable; the violet gambeson stands out"
+ },
+ "ranged-unorthodox-4": {
+  "colour": "white",
+  "note": "",
+  "type": "crocodile",
+  "thickness": "medium",
+  "tail": "a grey-white tail with rough crocodile ridges",
+  "why": ""
+ },
+ "roguery-1": {
+  "colour": "red",
+  "note": "",
+  "type": "spade",
+  "thickness": "medium",
+  "tail": "a long ruby tail with a golden spade tip",
+  "why": ""
+ },
+ "roguery-2": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "smooth",
+  "thickness": "medium",
+  "tail": "a sturdy smooth blue-grey tail",
+  "why": ""
+ },
+ "roguery-3": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a bright amber tail with rounded cream plates",
+  "why": ""
+ },
+ "roguery-4": {
+  "colour": "white",
+  "note": "satin white scales, pale lilac belly and jaw, pewter horns, black hair",
+  "type": "blade",
+  "thickness": "slim",
+  "tail": "a slim satin-white tail with a hooked blade tip",
+  "why": "cold, handsome cruelty; white against the ink-black doublet"
+ },
+ "roguery-5": {
+  "colour": "black",
+  "note": "glossy black scales, cream belly, throat and chin spines, dark-chocolate horns",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a thick glossy-black tail with small blunt spikes",
+  "why": "rich and handsome evening look under rose brocade"
+ },
+ "single-weapon-1": {
+  "colour": "red",
+  "note": "",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a long crimson tail with a sabre-shaped tip",
+  "why": ""
+ },
+ "single-weapon-2": {
+  "colour": "black",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "an ash-black tail with a row of broken spikes",
+  "why": ""
+ },
+ "single-weapon-3": {
+  "colour": "green",
+  "note": "",
+  "type": "fins",
+  "thickness": "slim",
+  "tail": "a slim jade-green tail with a small fin tip",
+  "why": ""
+ },
+ "single-weapon-4": {
+  "colour": "red",
+  "note": "",
+  "type": "spade",
+  "thickness": "medium",
+  "tail": "a wine-red tail with a broad spade tip",
+  "why": ""
+ },
+ "smithing-1": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a tan-gold tail with short blunt spikes",
+  "why": ""
+ },
+ "smithing-2": {
+  "colour": "red",
+  "note": "matt brick-red scales, sand-coloured belly, muzzle and chin, cream horns",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a brick-red tail with a small glowing tip",
+  "why": "friendly lantern glow; red lifts the teal bib-breeches"
+ },
+ "smithing-3": {
+  "colour": "black",
+  "note": "matt soot-black scales, rust belly and cheek streaks, charcoal horns",
+  "type": "crocodile",
+  "thickness": "medium",
+  "tail": "a long soot-black tail with worn crocodile ridges",
+  "why": "sombre war survivor; scorched steel shows bright on black"
+ },
+ "smithing-4": {
+  "colour": "green",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a bronze-green tail with thorny spikes",
+  "why": ""
+ },
+ "smithing-5": {
+  "colour": "white",
+  "note": "",
+  "type": "blade",
+  "thickness": "slim",
+  "tail": "a slender white tail with a polished blade tip",
+  "why": ""
+ },
+ "spirit-nature-1": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a long pearl-blue tail with an aqua fin tip",
+  "why": ""
+ },
+ "spirit-nature-2": {
+  "colour": "black",
+  "note": "matt raven-black scales, tan belly and throat, bark-brown horns",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a strong raven-black tail with a hooked tip",
+  "why": "a crow shaman in crow black"
+ },
+ "spirit-nature-3": {
+  "colour": "green",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a peacock-green tail with a blue-and-gold fan",
+  "why": ""
+ },
+ "spirit-nature-4": {
+  "colour": "black",
+  "note": "",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a black tail with an amber stinger tip",
+  "why": ""
+ },
+ "spirit-unorthodox-1": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a long dusk-blue tail with a pale glowing tip",
+  "why": ""
+ },
+ "spirit-unorthodox-2": {
+  "colour": "green",
+  "note": "",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a heavy earth-green tail with tombstone-shaped plates",
+  "why": ""
+ },
+ "spirit-unorthodox-3": {
+  "colour": "red",
+  "note": "glossy deep crimson scales, white belly and muzzle, smoke-grey horns",
+  "type": "spade",
+  "thickness": "slim",
+  "tail": "a slim crimson tail with an arrow tip",
+  "why": "feverish brilliance; crimson lifts white shirt and cream hair"
+ },
+ "spirit-unorthodox-4": {
+  "colour": "white",
+  "note": "matt birch-white scales, cream belly and muzzle, wood-brown horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a sturdy birch-white tail with small blunt plates",
+  "why": "birch-wood carver; the red bead bracers pop"
+ },
+ "survival-1": {
+  "colour": "black",
+  "note": "matt black scales, cream belly and throat, dark-brown horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a strong black tail with bristly spikes on top",
+  "why": "a jolly black boar; chestnut leather and rosehip read clearly"
+ },
+ "survival-2": {
+  "colour": "green",
+  "note": "",
+  "type": "crocodile",
+  "thickness": "medium",
+  "tail": "a mottled green-brown tail ridged like a crocodile's",
+  "why": ""
+ },
+ "survival-3": {
+  "colour": "red",
+  "note": "",
+  "type": "blade",
+  "thickness": "slim",
+  "tail": "a slim rust-red tail with a hook tip",
+  "why": ""
+ },
+ "survival-4": {
+  "colour": "green",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a long deep-green tail with a broad fin",
+  "why": ""
+ },
+ "survival-5": {
+  "colour": "white",
+  "note": "matt milk-white scales, cream belly and jaw, brown horns",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a milk-white tail with a shaggy grey tuft",
+  "why": "a sleepy white bear; soft and lovable"
+ },
+ "tailoring-1": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "crocodile",
+  "thickness": "medium",
+  "tail": "a long slate-grey tail ridged like a crocodile's",
+  "why": ""
+ },
+ "tailoring-2": {
+  "colour": "orange or copper",
+  "note": "",
+  "type": "spade",
+  "thickness": "medium",
+  "tail": "a long copper tail with a spade tip",
+  "why": ""
+ },
+ "tailoring-3": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a pastel-yellow tail with a fluffy cream tuft",
+  "why": ""
+ },
+ "tailoring-4": {
+  "colour": "black",
+  "note": "matt black scales, grey belly and throat, dark grey horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a stout black tail with thin sharp spikes",
+  "why": "scornful and proud; burgundy and bone cuffs look rich"
+ },
+ "tailoring-5": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a sky-blue tail with a gold-edged fin tip",
+  "why": ""
+ },
+ "thrall-alchemy-1": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a speckled lemon-yellow tail with grey spikes",
+  "why": ""
+ },
+ "thrall-alchemy-2": {
+  "colour": "red",
+  "note": "glossy garnet-red scales, honey-coloured belly and throat, dark horns",
+  "type": "crocodile",
+  "thickness": "thick",
+  "tail": "a thick garnet-red tail ridged like a crocodile's",
+  "why": "warm strength at the cauldron; the amber kilt reads clearly"
+ },
+ "thrall-alchemy-3": {
+  "colour": "green",
+  "note": "",
+  "type": "smooth",
+  "thickness": "slim",
+  "tail": "a slim smooth pistachio tail",
+  "why": ""
+ },
+ "thrall-alchemy-4": {
+  "colour": "white",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a long opal-white tail with a rose crystal tip",
+  "why": ""
+ },
+ "thrall-alchemy-5": {
+  "colour": "orange or copper",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a bright-orange tail with a low yellow fin",
+  "why": ""
+ },
+ "thrall-animal-handling-1": {
+  "colour": "black",
+  "note": "matt black scales, oat belly and muzzle, dark horns",
+  "type": "eastern",
+  "thickness": "thick",
+  "tail": "a thick black tail with a shaggy tuft",
+  "why": "a fatherly black yak; stands out from his brown pullover"
+ },
+ "thrall-animal-handling-2": {
+  "colour": "white",
+  "note": "",
+  "type": "smooth",
+  "thickness": "medium",
+  "tail": "a smooth white tail with a grey tip",
+  "why": ""
+ },
+ "thrall-animal-handling-3": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "blade",
+  "thickness": "slim",
+  "tail": "a slim desert-ochre tail with a hooked tip",
+  "why": ""
+ },
+ "thrall-animal-handling-4": {
+  "colour": "red",
+  "note": "glossy dark red scales, dun belly and throat, black horns",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a long dark-red tail with a black tuft",
+  "why": "a proud blood-bay horse; clear against the dull-blue coat"
+ },
+ "thrall-animal-handling-5": {
+  "colour": "green",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a parrot-green tail with a red-orange fan tip",
+  "why": ""
+ },
+ "thrall-artistry-1": {
+  "colour": "purple or pink",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a magenta tail with a silver fan of fins",
+  "why": ""
+ },
+ "thrall-artistry-2": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick smooth cloud-grey tail",
+  "why": ""
+ },
+ "thrall-artistry-3": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a long storm-blue tail with a white mane tuft",
+  "why": ""
+ },
+ "thrall-artistry-4": {
+  "colour": "red",
+  "note": "matt deep red scales, pale grey belly and throat, pearl-grey silver-capped horns",
+  "type": "spade",
+  "thickness": "slim",
+  "tail": "a slender deep-red tail with an arrow tip",
+  "why": "every step shows; vivid red in a plain white tunic"
+ },
+ "thrall-artistry-5": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a long dove-grey tail with a knife-edged tip",
+  "why": ""
+ },
+ "thrall-athletics-1": {
+  "colour": "black",
+  "note": "matt black scales, pale peach belly and muzzle, dark-tipped tan horns",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a strong black tail with a tan horn tip",
+  "why": "sunny blond hair and peach belly glow against black"
+ },
+ "thrall-athletics-2": {
+  "colour": "red",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a crimson tail with ragged black spikes",
+  "why": ""
+ },
+ "thrall-athletics-3": {
+  "colour": "white",
+  "note": "satin white scales, pale grey belly and blaze, pale horns",
+  "type": "smooth",
+  "thickness": "medium",
+  "tail": "a long smooth satin-white tail",
+  "why": "noble royal servant; dignified in faded lilac"
+ },
+ "thrall-athletics-4": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "crocodile",
+  "thickness": "medium",
+  "tail": "a muddy-teal tail with crocodile ridges",
+  "why": ""
+ },
+ "thrall-athletics-5": {
+  "colour": "green",
+  "note": "",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick plain lime-green tail",
+  "why": ""
+ },
+ "thrall-cooking-1": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick smooth saffron-yellow tail",
+  "why": ""
+ },
+ "thrall-cooking-2": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a long pewter tail with worn spikes",
+  "why": ""
+ },
+ "thrall-cooking-3": {
+  "colour": "red",
+  "note": "glossy raspberry-red scales, cream belly, throat and jaw, cream horns",
+  "type": "spade",
+  "thickness": "medium",
+  "tail": "a raspberry-red tail with a small spade tip",
+  "why": "bright, eager rookie; vivid against the cream tunic"
+ },
+ "thrall-cooking-4": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "eastern",
+  "thickness": "slim",
+  "tail": "a slim mossy-bronze tail with a gold tuft",
+  "why": ""
+ },
+ "thrall-cooking-5": {
+  "colour": "black",
+  "note": "matt charcoal-black scales, peach belly and jaw, dark horns",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a charcoal-black tail with a hot ember tip",
+  "why": "proud grill cook, coal outside and warm inside"
+ },
+ "thrall-crafting-1": {
+  "colour": "gold or bronze",
+  "note": "matt honey-gold scales with pale honeycomb edges, pale yellow belly, dark gold-tipped horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a honey-gold tail with rounded plates on top",
+  "why": "honeycomb man; honey gold is livelier than brown"
+ },
+ "thrall-crafting-2": {
+  "colour": "brown",
+  "note": "",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a long walnut-brown tail with a chisel-shaped tip",
+  "why": ""
+ },
+ "thrall-crafting-3": {
+  "colour": "orange or copper",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a flame-orange tail with a ridge of short spikes",
+  "why": ""
+ },
+ "thrall-crafting-4": {
+  "colour": "red",
+  "note": "",
+  "type": "crocodile",
+  "thickness": "thick",
+  "tail": "a thick cedar-red tail with crocodile ridges",
+  "why": ""
+ },
+ "thrall-crafting-5": {
+  "colour": "black",
+  "note": "rough matt black scales, off-white belly and throat, weathered grey horns",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a long black tail with a strong hook tip",
+  "why": "bare muscle looks best in rough black; dark, dry humour"
+ },
+ "thrall-doctor-1": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a long teal-grey tail with blunt spikes",
+  "why": ""
+ },
+ "thrall-doctor-2": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick smooth bronze tail",
+  "why": ""
+ },
+ "thrall-doctor-3": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a long shark-grey tail with a shark-fin tip",
+  "why": ""
+ },
+ "thrall-doctor-4": {
+  "colour": "red",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a stout maroon tail with bristling spikes",
+  "why": ""
+ },
+ "thrall-doctor-5": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a frost-blue tail with a pale crystal tip",
+  "why": ""
+ },
+ "thrall-intimidation-1": {
+  "colour": "green",
+  "note": "",
+  "type": "blade",
+  "thickness": "slim",
+  "tail": "a slim venom-green tail with an axe-blade tip",
+  "why": ""
+ },
+ "thrall-intimidation-2": {
+  "colour": "red",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a strong dark-red tail with a molten glowing tip",
+  "why": ""
+ },
+ "thrall-intimidation-3": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a thick granite-grey tail with rounded stone plates",
+  "why": ""
+ },
+ "thrall-intimidation-4": {
+  "colour": "blue or teal",
+  "note": "matt smoky-blue scales, pale sand belly and throat, dark horns, dark-blue hair",
+  "type": "smooth",
+  "thickness": "medium",
+  "tail": "a long smooth smoky-blue tail",
+  "why": "drowsy dusk colour; clear against mustard cloth"
+ },
+ "thrall-intimidation-5": {
+  "colour": "black",
+  "note": "matt basalt-black scales, mustard-yellow belly and jaw, black horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a strong basalt-black tail with square plates",
+  "why": "an immovable black wall behind chipped yellow plate"
+ },
+ "thrall-leadership-1": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a steel-blue tail with a row of dark plates",
+  "why": ""
+ },
+ "thrall-leadership-2": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a sand-gold tail with a dark-brown tuft",
+  "why": ""
+ },
+ "thrall-leadership-3": {
+  "colour": "red",
+  "note": "matt deep oxblood-red scales, fawn belly and throat, scuffed dark horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a long oxblood-red tail with chipped spikes",
+  "why": "proud soldier's red; clear against the faded rifle-green coat"
+ },
+ "thrall-leadership-4": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a sunflower-yellow tail with a frilled fin tip",
+  "why": ""
+ },
+ "thrall-leadership-5": {
+  "colour": "black",
+  "note": "matt black scales, apricot belly, jaw and throat, tan horns",
+  "type": "crocodile",
+  "thickness": "medium",
+  "tail": "a sturdy black tail with low crocodile ridges",
+  "why": "steady and strong; blue eyes and rust coat stand out"
+ },
+ "thrall-lore-1": {
+  "colour": "white",
+  "note": "matt bone-white scales with ochre crackle, ochre belly and throat, ochre horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a strong bone-white tail with bony plates on top",
+  "why": "a living fossil for a fossil digger"
+ },
+ "thrall-lore-2": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "an olive-gold tail with a tidy row of spikes",
+  "why": ""
+ },
+ "thrall-lore-3": {
+  "colour": "orange or copper",
+  "note": "",
+  "type": "spade",
+  "thickness": "slim",
+  "tail": "a slim banded orange tail with an arrow tip",
+  "why": ""
+ },
+ "thrall-lore-4": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a sleek sapphire tail with a violet fan tip",
+  "why": ""
+ },
+ "thrall-lore-5": {
+  "colour": "red",
+  "note": "matt dark brick-red scales with silvered edges, grey belly, weathered brown horns",
+  "type": "crocodile",
+  "thickness": "medium",
+  "tail": "a dark brick-red tail with crocodile ridges",
+  "why": "weathered, warm old host; silver beard shows on red"
+ },
+ "thrall-magic-1": {
+  "colour": "purple or pink",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a purple tail with a crackling lightning tip",
+  "why": ""
+ },
+ "thrall-magic-2": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a long pale-blue tail with an ice-crystal tip",
+  "why": ""
+ },
+ "thrall-magic-3": {
+  "colour": "orange or copper",
+  "note": "",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick smooth apricot tail",
+  "why": ""
+ },
+ "thrall-magic-4": {
+  "colour": "black",
+  "note": "",
+  "type": "blade",
+  "thickness": "slim",
+  "tail": "a slim black tail with a curved blade tip",
+  "why": ""
+ },
+ "thrall-magic-5": {
+  "colour": "red",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a stout brick-red tail with blunt plates on top",
+  "why": ""
+ },
+ "thrall-melee-1": {
+  "colour": "red",
+  "note": "matt dark earthen-red scales, sandy tan belly and jaw, dark horns",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a thick earthen-red tail with heavy blunt spikes",
+  "why": "fierce, proud chieftain; red shows beside brown bearskin"
+ },
+ "thrall-melee-2": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a long dark-teal tail with a spear-shaped tip",
+  "why": ""
+ },
+ "thrall-melee-3": {
+  "colour": "purple or pink",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a fuchsia tail with a gold-edged fan of fins",
+  "why": ""
+ },
+ "thrall-melee-4": {
+  "colour": "black",
+  "note": "matt smoky-black scales, red belly, black horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a strong smoky-black tail with jagged red spikes",
+  "why": "dangerous street fighter; red belly and crimson eyes burn"
+ },
+ "thrall-melee-5": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "blade",
+  "thickness": "slim",
+  "tail": "a slim silver tail with a sword-point tip",
+  "why": ""
+ },
+ "thrall-mining-1": {
+  "colour": "orange or copper",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a burnished copper tail with a green crystal tip",
+  "why": ""
+ },
+ "thrall-mining-2": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a thick gunpowder-grey tail with rust-coloured spikes",
+  "why": ""
+ },
+ "thrall-mining-3": {
+  "colour": "purple or pink",
+  "note": "",
+  "type": "smooth",
+  "thickness": "medium",
+  "tail": "a long smooth dusky-violet tail",
+  "why": ""
+ },
+ "thrall-mining-4": {
+  "colour": "black",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a slate-black tail with pale ragged spikes",
+  "why": ""
+ },
+ "thrall-mining-5": {
+  "colour": "green",
+  "note": "",
+  "type": "eastern",
+  "thickness": "thick",
+  "tail": "a thick jade-green tail with a cream tuft",
+  "why": ""
+ },
+ "thrall-nature-1": {
+  "colour": "green",
+  "note": "",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a long tea-green tail with a pale-green tuft",
+  "why": ""
+ },
+ "thrall-nature-2": {
+  "colour": "black",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a strong black tail with burnt-orange spikes",
+  "why": ""
+ },
+ "thrall-nature-3": {
+  "colour": "red",
+  "note": "matt bright red scales, cream belly and brow spots, dark-honey horns",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a thick bright-red tail with rounded cream plates",
+  "why": "a cheerful red toadstool; clear above mushroom-brown cloth"
+ },
+ "thrall-nature-4": {
+  "colour": "red",
+  "note": "",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a long wine-red tail with a slender blade tip",
+  "why": ""
+ },
+ "thrall-nature-5": {
+  "colour": "gold or bronze",
+  "note": "matt sand-gold scales, buttery yellow belly and throat, sand-brown horns",
+  "type": "crocodile",
+  "thickness": "thick",
+  "tail": "a thick sand-gold tail ridged like a crocodile's",
+  "why": "sunlit desert gold suits a date farmer"
+ },
+ "thrall-negotiation-1": {
+  "colour": "green",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a long peacock-green tail with a gold fan tip",
+  "why": ""
+ },
+ "thrall-negotiation-2": {
+  "colour": "purple or pink",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a royal-purple tail with low ivory spikes",
+  "why": ""
+ },
+ "thrall-negotiation-3": {
+  "colour": "red",
+  "note": "glossy apple-red scales, rosy cream belly and throat, tan horns, blond hair",
+  "type": "spade",
+  "thickness": "medium",
+  "tail": "a bright apple-red tail with a leaf-shaped tip",
+  "why": "cheerful as his fruit stall; vivid beside flax and green"
+ },
+ "thrall-negotiation-4": {
+  "colour": "red",
+  "note": "",
+  "type": "crocodile",
+  "thickness": "medium",
+  "tail": "a brick-red tail with blunt crocodile ridges",
+  "why": ""
+ },
+ "thrall-negotiation-5": {
+  "colour": "black",
+  "note": "glossy black scales, pale gold belly and throat, dark-copper horns",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a long black tail with a dagger-shaped tip",
+  "why": "cool, hard bargainer; mustard and rusted mail read on black"
+ },
+ "thrall-ranged-1": {
+  "colour": "black",
+  "note": "matt soot-black scales, dull rust belly and throat, soot-black horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a soot-black tail with scorched blunt spikes",
+  "why": "a sooty gunner; the burnt-orange gambeson stands out"
+ },
+ "thrall-ranged-2": {
+  "colour": "green",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a long speckled-green tail with a low fin",
+  "why": ""
+ },
+ "thrall-ranged-3": {
+  "colour": "red",
+  "note": "satin smoky-red scales, pale grey belly and throat, dark horns",
+  "type": "spade",
+  "thickness": "medium",
+  "tail": "a long smoky-red tail with a spade tip",
+  "why": "smooth flirt; teal scarf and ash-blond hair pop on red"
+ },
+ "thrall-ranged-4": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "an antique-gold tail with layered plates on top",
+  "why": ""
+ },
+ "thrall-ranged-5": {
+  "colour": "white",
+  "note": "",
+  "type": "crocodile",
+  "thickness": "thick",
+  "tail": "a thick limestone-white tail with crocodile ridges",
+  "why": ""
+ },
+ "thrall-roguery-1": {
+  "colour": "red",
+  "note": "",
+  "type": "spade",
+  "thickness": "thick",
+  "tail": "a thick wine-red tail with a spade tip",
+  "why": ""
+ },
+ "thrall-roguery-2": {
+  "colour": "brown",
+  "note": "",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick smooth caramel tail",
+  "why": ""
+ },
+ "thrall-roguery-3": {
+  "colour": "black",
+  "note": "glossy black scales, silver belly and throat, dark silver-grey horns",
+  "type": "eastern",
+  "thickness": "slim",
+  "tail": "a slim glossy-black tail with a silver tuft",
+  "why": "silken and dangerous; bronze-plum silk glows on black"
+ },
+ "thrall-roguery-4": {
+  "colour": "red",
+  "note": "satin dark red scales, pale mauve belly, muzzle and throat, slate horns",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a long dark-red tail with a mauve fin tip",
+  "why": "faded romance; dark red under the navy tailcoat"
+ },
+ "thrall-roguery-5": {
+  "colour": "black",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a black-and-gold banded tail with golden spikes",
+  "why": ""
+ },
+ "thrall-smithing-1": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a molten-bronze tail with polished plates on top",
+  "why": ""
+ },
+ "thrall-smithing-2": {
+  "colour": "black",
+  "note": "",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a thick charcoal tail with jagged spikes",
+  "why": ""
+ },
+ "thrall-smithing-3": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a long steel-grey tail with a razor-thin tip",
+  "why": ""
+ },
+ "thrall-smithing-4": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "smooth",
+  "thickness": "medium",
+  "tail": "a sturdy smooth sky-blue tail",
+  "why": ""
+ },
+ "thrall-smithing-5": {
+  "colour": "red",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a strong ruby tail with a golden flame tip",
+  "why": ""
+ },
+ "thrall-spirit-1": {
+  "colour": "green",
+  "note": "",
+  "type": "crocodile",
+  "thickness": "medium",
+  "tail": "a swamp-green tail with knobbly crocodile ridges",
+  "why": ""
+ },
+ "thrall-spirit-2": {
+  "colour": "grey or silver",
+  "note": "",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a long platinum tail with a white fur tuft",
+  "why": ""
+ },
+ "thrall-spirit-3": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "slim",
+  "tail": "a slim tarnished-brass tail with a glowing violet tip",
+  "why": ""
+ },
+ "thrall-spirit-4": {
+  "colour": "red",
+  "note": "",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a deep-red tail with a blazing gold tip",
+  "why": ""
+ },
+ "thrall-spirit-5": {
+  "colour": "white",
+  "note": "matt clean white scales, cream belly and jaw, russet cheek freckles, light-brown horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a white tail with small rounded russet plates",
+  "why": "loyal white shrine hound; clear against the rust tunic"
+ },
+ "thrall-survival-1": {
+  "colour": "green",
+  "note": "",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a long mossy-green tail with a silver tuft",
+  "why": ""
+ },
+ "thrall-survival-2": {
+  "colour": "green",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a striped jungle-green tail with low dark spikes",
+  "why": ""
+ },
+ "thrall-survival-3": {
+  "colour": "black",
+  "note": "matt black scales, white belly and throat, slate horns",
+  "type": "smooth",
+  "thickness": "medium",
+  "tail": "a sturdy smooth black tail",
+  "why": "cold and hard; black shows against ice and faded violet"
+ },
+ "thrall-survival-4": {
+  "colour": "red",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a lobster-red tail with a broad fan of fins",
+  "why": ""
+ },
+ "thrall-survival-5": {
+  "colour": "white",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a long glacier-white tail with icy blue spikes",
+  "why": ""
+ },
+ "thrall-tailoring-1": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick plain midnight-blue tail",
+  "why": ""
+ },
+ "thrall-tailoring-2": {
+  "colour": "purple or pink",
+  "note": "",
+  "type": "eastern",
+  "thickness": "slim",
+  "tail": "a slim rose-gold tail with a wine-red tuft",
+  "why": ""
+ },
+ "thrall-tailoring-3": {
+  "colour": "red",
+  "note": "matt brick-red scales, pale grey belly and stitch-like dots, chestnut horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a brick-red tail with an even row of spikes",
+  "why": "proud craftsman; pale stitch dots and oat tunic show better"
+ },
+ "thrall-tailoring-4": {
+  "colour": "white",
+  "note": "",
+  "type": "smooth",
+  "thickness": "medium",
+  "tail": "a long smooth porcelain-white tail",
+  "why": ""
+ },
+ "thrall-tailoring-5": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a lagoon-teal tail with a broad fin on top",
+  "why": ""
+ },
+ "throwing-1": {
+  "colour": "red",
+  "note": "glossy bright red scales, white belly, jaw and throat, dark silver-capped horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a strong bright-red tail with neat white spikes",
+  "why": "eager young hero; red stands out from his blue plate"
+ },
+ "throwing-2": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "fins",
+  "thickness": "medium",
+  "tail": "a long navy tail with a low fin on top",
+  "why": ""
+ },
+ "throwing-3": {
+  "colour": "black",
+  "note": "matt night-black scales, pale lilac belly, black horns",
+  "type": "blade",
+  "thickness": "slim",
+  "tail": "a slim night-black tail with a feather-shaped blade",
+  "why": "vanishing night thrower; white veil and pink eyes stand out"
+ },
+ "throwing-4": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a warm-yellow tail with short rounded spikes",
+  "why": ""
+ },
+ "two-handed-graceful-1": {
+  "colour": "red",
+  "note": "polished crimson scales, pale grey belly, jaw and throat, slate horns",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a long polished-crimson tail with a lance-shaped tip",
+  "why": "hidden fire in a courteous knight; vivid against steel and teal"
+ },
+ "two-handed-graceful-2": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a long steel-blue tail with a neat row of spikes",
+  "why": ""
+ },
+ "two-handed-graceful-3": {
+  "colour": "white",
+  "note": "matt porcelain-white scales, ivory belly and chest, pale brown antlers",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a long white tail with a silky white tuft",
+  "why": "serene old master; white and pure beside bamboo green"
+ },
+ "two-handed-graceful-4": {
+  "colour": "black",
+  "note": "glossy black scales, cream belly and jaw, cream ember-glowing horns",
+  "type": "flame or crystal",
+  "thickness": "medium",
+  "tail": "a sturdy black tail with an ember-orange flame tip",
+  "why": "glowing horns and coral cloth bands burn against black"
+ },
+ "two-handed-heavy-1": {
+  "colour": "red",
+  "note": "matt blood-red scales, smoky grey belly and throat, dark horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a long blood-red tail with heavy spikes",
+  "why": "he becomes a red storm; clear beside the lichen-grey coat"
+ },
+ "two-handed-heavy-2": {
+  "colour": "green",
+  "note": "",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a heavy deep-green tail with broad plates on top",
+  "why": ""
+ },
+ "two-handed-heavy-3": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "crocodile",
+  "thickness": "medium",
+  "tail": "a straight steel-blue tail with crocodile ridges",
+  "why": ""
+ },
+ "two-handed-heavy-4": {
+  "colour": "black",
+  "note": "glossy black scales, tan belly and cheek stripes, dark brown horns",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a strong black tail with an axe-shaped tip",
+  "why": "roaring warlord; the red braided mane blazes against black"
+ },
+ "unarmed-1": {
+  "colour": "black",
+  "note": "matt black scales, pale grey belly, pale chest scar, black horns",
+  "type": "spikes",
+  "thickness": "thick",
+  "tail": "a thick black tail with hard flat plates",
+  "why": "silent and dangerous; the pale scar shows best on black"
+ },
+ "unarmed-2": {
+  "colour": "gold or bronze",
+  "note": "",
+  "type": "eastern",
+  "thickness": "medium",
+  "tail": "a long burnished-gold tail with a white tuft",
+  "why": ""
+ },
+ "unarmed-3": {
+  "colour": "blue or teal",
+  "note": "matt navy scales, cream belly, jaw and beard spines, dark horns",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a stout navy tail with short blunt spikes",
+  "why": "sour, solid brawler; clear against the brick-red shirt"
+ },
+ "unarmed-4": {
+  "colour": "green",
+  "note": "",
+  "type": "blade",
+  "thickness": "slim",
+  "tail": "a slim jade tail with a black hook tip",
+  "why": ""
+ },
+ "weapon-and-shield-1": {
+  "colour": "black",
+  "note": "",
+  "type": "spikes",
+  "thickness": "medium",
+  "tail": "a long black tail with a row of gold spikes",
+  "why": ""
+ },
+ "weapon-and-shield-2": {
+  "colour": "blue or teal",
+  "note": "",
+  "type": "smooth",
+  "thickness": "thick",
+  "tail": "a thick smooth baby-blue tail",
+  "why": ""
+ },
+ "weapon-and-shield-3": {
+  "colour": "red",
+  "note": "glossy scarlet scales, white belly and throat, dark blue horns",
+  "type": "blade",
+  "thickness": "medium",
+  "tail": "a sleek scarlet tail with a straight blade tip",
+  "why": "proud, exact warrior; brilliant against white steel"
+ },
+ "weapon-and-shield-4": {
+  "colour": "green",
+  "note": "",
+  "type": "crocodile",
+  "thickness": "medium",
+  "tail": "a stout dull-olive tail ridged like a crocodile's",
+  "why": ""
+ }
+}

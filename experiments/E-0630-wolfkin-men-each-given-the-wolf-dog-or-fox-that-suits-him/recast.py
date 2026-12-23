@@ -9,6 +9,7 @@ BAT = [f for f in BAT if 'look' in json.load(open(f))[0]]
 A = sys.argv; sys.argv = ['x', 'catkin-man', 'merc']; sp = importlib.util.spec_from_file_location('w20', W + '/write.py'); W20 = importlib.util.module_from_spec(sp); sp.loader.exec_module(W20); sys.argv = A; P = W20.P
 R = {x['id']: x for f in ROWS for x in json.load(open(f))}; L = {x['id']: x for f in BAT for x in json.load(open(f))}; assert set(R) == set(L)
 OLD = dict(re.findall(r'^(\S+) \|.*? \| now: (.*? wolf), ', open(H + '/men.txt').read(), re.M)); DR = json.load(open(H + '/drawn.json')); assert set(OLD) == set(R)
+OLD.update(json.load(open(H + '/second.json')))  # nine men changed again: no Rottweiler, two golden retrievers (the designer on the samples, 2026-12-23)
 GOAL = {'wolf grey': 70, 'wolf black': 40, 'wolf brown': 37, 'wolf white': 28, 'wolf red': 12, 'wolf gold': 9, 'German shepherd': 23, 'husky or malamute': 22, 'Samoyed': 12, 'Doberman': 12, 'golden retriever': 7, 'other big dog': 7, 'fox': 27, 'jackal': 2}
 C = json.load(open(H + '/cast.json')); NEW = [i for i in R if C[i]['note']]
 def kind(i): a = C[i]['animal']; return 'wolf ' + C[i]['colour'] if a == 'wolf' else 'husky or malamute' if a in ('husky', 'malamute') else 'other big dog' if a in ('Rottweiler', 'Saint Bernard', 'big dog') else a
