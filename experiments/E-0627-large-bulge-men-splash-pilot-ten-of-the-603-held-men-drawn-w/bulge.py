@@ -79,10 +79,11 @@ def draw1(j):
         log(j, r, s=s, why=(re.search(r'safety_violations=\[([^\]]*)', e) or [0, out[-160:].replace('\n', ' ')])[1] if r != 'limit' else (re.search(r'[^\n]*(?:usage limit|rate.?limit|too many requests|\b429\b|quota|try again)[^\n]*', e, re.I) or [''])[0][:200])
     shutil.rmtree(w, ignore_errors=True); return r
 def theirs():
-    """E-0626 (folder 4) is the designer's main run: while its log shows a usage limit in the last 40 minutes, this one waits (read only)"""
+    """E-0626 (folder 4) is the designer's main run: while its latest result is a usage limit within the last 40 minutes, this one waits (read only)"""
     try:
         with open('/mnt/work/airaider-splash/log.jsonl', 'rb') as f: f.seek(max(0, os.path.getsize(f.name) - 60000)); t = f.read().decode(errors='replace').splitlines()[1:]
-        return any('"limit"' in l and json.loads(l)['t'] > time.time() - 2400 for l in t)
+        R = [json.loads(l) for l in t if l.strip()]; lim = max((r['t'] for r in R if r['what'] == 'limit'), default=0); ok = max((r['t'] for r in R if r['what'] == 'ok'), default=0)
+        return lim > time.time() - 2400 and lim > ok   # their latest word is a limit, not a drawn picture since
     except Exception: return False
 def draw(n, ids):
     for p in ('OPENAI_API_KEY', 'CODEX_API_KEY', 'OPENAI_BASE_URL', 'CODEX_THREAD_ID'): os.environ.pop(p, None)   # never the paid API
