@@ -90,4 +90,5 @@ def main():
         if u: bad.append(('no sprite for', sorted(u), c['title'], c['sprites']))
     n = collections.Counter(c['title'].lower() for c in cards); print(sum(v - 1 for v in n.values()), 'titles used twice'); n = collections.Counter(c['text'] for c in cards); print(sum(v - 1 for v in n.values()), 'texts twice'); print('stars', sorted(collections.Counter(e['star'] for e in four).items()), 'sides', collections.Counter(e['side'] for e in four))
     print(len(bad), 'to look at', collections.Counter(b[0] for b in bad)); open('raw/final-look.txt', 'w').write('\n'.join(map(str, bad)))
-if __name__ == '__main__': main()
+if __name__ == '__main__':
+    main(); import rewrite_apply; rewrite_apply.main()
