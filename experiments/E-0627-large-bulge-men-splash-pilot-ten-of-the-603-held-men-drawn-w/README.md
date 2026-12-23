@@ -59,6 +59,8 @@ The designer: "all good. go ahead and generate them all then" (2026-12-23); no v
 
 **Dragonkin men final (E-0632, 14353bff9; the designer on nine samples: "otherwise thyer good, their tails are proper")**: links `raw/E-0631-*`, `raw/E-0632-*` for E-0620 `write.py`; `lower` again for the 74 (all found once) and `prompts` for all 74: every one changed (each his own tail; "He has two matching horns, one on each side of his head" in the 70 horned). Folder 4: 12 of the 74 changed scale colour and are drawn again (animal-handling-2, athletics-1, bow-3, dual-wield-1, survival-1, survival-5, thrall-animal-handling-1, thrall-athletics-1, thrall-melee-1, thrall-melee-4, thrall-nature-5, unarmed-1); the other 62 got only a new tail phrase and keep their pictures, as folder 4 keeps its own. **The arena trident lancer** (polearm-4, the redo list) is drawn again with "snug sunset-orange cloth trunks" (his cape's colour) in his prompt in place of "snug sea-green scale-patterned trunks"; old pictures in `redo/dragonkin-old/`. Nothing is held any more: the run restarted with every table, 261 to draw.
 
+**One refusal, then drawn:** southerner-man/thrall-spirit-4 was blocked at the output stage ("other") at 18:14; the designer: "its probably misdraw by their part. try again for the refusal with the same prompt". Tried once more, unchanged: drawn at 18:34.
+
 ## Verdict
 
 ## Next
