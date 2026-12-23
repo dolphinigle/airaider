@@ -364,6 +364,8 @@ Rules:
 - **Whole-catalogue auditions work: measure every track against the shipped pools, show samples by role, and let the designer rule on the lot.** Check first which music roles still play: 27 of the 58 picks were for quest exploration, which point 1837 had already removed. (E-0643)
 - **To move a finished character table to a new mix (cats, wolves, tails, scale colours), let ONE Opus agent read the whole table side by side and cast each person, and let code only count; nobody was picked at random and each table took one or two tries.** Dragon tails need 'heavy at the base' and 'scaled'; spade and hook tips read as a devil's. (E-0629, E-0630, E-0631, E-0632)
 - **The Codex subscription draws thousands of splash sheets unattended: 4,866 of 4,879 at 215 to 225 an hour with six at once; 0.3% refused by the filter; four faces on flat magenta with cyan lines were cut by code on every one.** (E-0626)
+- **Thousands of short pose ideas stay varied when each batch is dealt only 8 of about 890 pool lines a pose, told that a line taken as it stands is a repeat, and then read over the whole table and the repeats rewritten: 33 repeats in a hundred fell to 12 in one round (5,482 characters).** (E-0646)
+- **Number the pictures of a sprite sheet in the prompt ('1.** Idle.', 'pictures 1 to 5, one in each cell'): without numbers an idle that is an action also got a plain standing figure, six in a five-cell row (10 of 12 sheets of two characters wrong, then 8 of 8 right). (E-0646)
 
 ## Doesn't work
 

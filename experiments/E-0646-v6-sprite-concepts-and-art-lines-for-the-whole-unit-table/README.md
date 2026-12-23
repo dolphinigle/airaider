@@ -2,10 +2,10 @@
 id: E-0646
 title: v6 sprite concepts and art lines for the whole unit table
 date: 2026-12-24
-status: running
+status: done
 type: lab
 question: Can both passes of E-0644 be written for all 5,482 characters so that every idea fits its person and few repeat?
-verdict:
+verdict: 'Yes: all 5,482 characters have eleven concepts and the lines of one numbered sheet (table/*.json), read at random every thousand; repeats fell from 33 to 12 in a hundred in one repair round, a second followed. Nothing beyond the pilot is drawn.'
 decisions: [D-1103]
 commit:
 ---
@@ -42,4 +42,18 @@ The designer, 2026-12-24, before going to bed: "go ahead and pilot it" and "writ
 - First thousand concepts: nearly every idea belongs to its person; about a third of the rests are asleep.
 - At 2,144, 3,139, 4,240 and 5,474 concepts, eight or nine read each time: as good as the first; no idea takes over a pose (asleep is the commonest, a quarter of the rests).
 - **All 5,482 have their concepts (2026-12-24 04:13).** Readers, round 1, over the whole game: about 33 ideas in a hundred share something with another (half of them near the same words somewhere in the 5,482, half only the same idea in one race and gender), 0.6% make no sense. Two repair rounds follow.
-- **After one repair round over all 18 tables, readers named 12 to 13 ideas in a hundred** (33 before), four in five of them only loosely alike. Those were rewritten too (round 2, one batch of 508 failed and keeps its old lines). The art lines started 04:51.
+- **After one repair round over all 18 tables, readers named 12 to 13 ideas in a hundred** (33 before), four in five of them only loosely alike. Those were rewritten too (round 2, one batch of 405 failed and keeps its old lines). The art lines started 04:51.
+
+## The finished table (2026-12-24 06:18)
+
+- **`table/<race-gender>.json`: 5,482 people, each {id, concept (11 ideas), art (12 sentences, who, torn, other, carry, swing, grip)}.** `table.py`'s `text()` makes the finished prompt of one sheet from `art`: 622 to 711 words, 664 on average, most of it the fixed text.
+- **Not overspecified:** about 15 words and one body part a sentence, the same as the pilot's.
+- Art lines read at random at 194, 1,912, 3,662 and 5,467 people: as good as the pilot's.
+- **Mended by `final.py fix` (146 people, `mend.json`):** silhouettes of the wrong gender, "like a baby" and "grinning like a boy" comparisons, one "small child". None left.
+- The pilot's eighteen keep the lines they were drawn with.
+- Repeats were not counted again after the second repair round.
+- **On the page** (https://claude.ai/artifact/AtwfpcjwkNTqdPjmhq4p8A, "The whole table"): one random character of each race and gender.
+
+## Next, on the designer's word
+
+Draw the sheets: `text()` of each row with the character's splash as input, `page/count.py` after each, a wrong count drawn again. Fighting thralls' workplaces are *Claude's* reading; a change means new `work` concepts and `a`, `b`, `other` lines for those people only.

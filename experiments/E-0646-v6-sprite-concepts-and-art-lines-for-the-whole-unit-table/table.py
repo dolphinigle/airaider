@@ -59,7 +59,7 @@ def check(x, keys):
 def ask(system, rows, ids, keys, name):
     msg = '\n'.join(rows) + '\n\nReply with one JSON object per character, in this order, each on ONE line: {"id", ' + ', '.join(f'"{f}"' for f in keys) + '}.'
     def go():
-        r = P.lastjson(P.ask(system, msg, effort='low', writes=False)[0], len(ids)); assert [x['id'] for x in r] == ids, 'ids'
+        r = P.lastjson(P.ask(system, msg, effort='low', writes=False)[0], len(ids)); [x.update(id=i) for x, i in zip(r, ids) if i.endswith('/' + x['id'])]; assert [x['id'] for x in r] == ids, 'ids'
         bad = [(x['id'], b) for x in r if (b := check(x, keys))]; assert not bad, bad[:3]; return [{'id': x['id'], **{f: x[f].strip() for f in keys}} for x in r]
     return P.tries(go, name)
 def write(which, ids, name):
@@ -137,7 +137,9 @@ def prompts():
     for x in J(HERE + '/pilot/art.json'): s = x['id']; m = Q.Q8(s); S.cut(s); D[m] = [f'{W}/in/template.png', f'{W}/raw/inputs/{m}.png']; open(f'{HERE}/prompts/{m}.txt', 'w').write(text(x))
     json.dump(D, open(W + '/jobs.json', 'w'), indent=1); print(len(D), 'prompts', [n(open(f'{HERE}/prompts/{m}.txt').read()) for m in D])
 def merge():
-    A = {x['id']: x for f in sorted(glob.glob(HERE + '/art/*/*.json')) + sorted(glob.glob(HERE + '/fixart/*.json')) for x in J(f)}; K = concepts(); os.makedirs(HERE + '/table', exist_ok=True)
+    A = {x['id']: x for f in sorted(glob.glob(HERE + '/art/*/*.json')) + [HERE + '/pilot/art.json', HERE + '/pilot/art-new.json'] for x in J(f)}; K = concepts()   # the pilot's people keep the lines they were drawn with
+    for i, d in (J(HERE + '/mend.json') if os.path.exists(HERE + '/mend.json') else {}).items(): A[i].update(d)   # final.py
+    os.makedirs(HERE + '/table', exist_ok=True)
     for t in TABLES: r = [{'id': i, 'concept': {c: K[s][c] for c in C}, **({'art': {f: A[s][f] for f in F}} if s in A else {})} for i in table(t)[0] if (s := f'{t}/{i}') in K]; json.dump(r, open(f'{HERE}/table/{t}.json', 'w'), indent=1, ensure_ascii=False); print(t, len(r), sum('art' in x for x in r))
 def state():
     for w in ('concept', 'art'): A = [f for f, _ in jobs(w, '')]; print(w, sum(map(os.path.exists, A)), 'of', len(A), 'batches')
