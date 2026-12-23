@@ -2,13 +2,13 @@
 Its own data folder (/mnt/work/airaider-bulge) and its own prompt copies, so it never touches the E-0626 run of another folder.
   python3 -B bulge.py lower TABLE/ID..     one Opus low call a table: the lower garment's words exactly as they stand in the splash line's "out" -> lower.json
   python3 -B bulge.py prompts TABLE/ID..   the prompts, through the same writer as E-0626 (E-0620 write.py, E-0614/E-0619 for the wolfkin men)
-  python3 -B bulge.py draw N [TABLE/ID..]  on the Codex subscription, N at once (run.py's draw, own folder); no ids: all 602. Stop: touch /mnt/work/airaider-bulge/STOP
+  python3 -B bulge.py draw N [TABLE/ID..]  on the Codex subscription, N at once (run.py's draw, own folder); no ids: all 603. Stop: touch /mnt/work/airaider-bulge/STOP
   python3 -B bulge.py state | key TABLE/ID..
   python3 -B bulge.py pilot                 the ten pilot ids"""
 import collections, glob, importlib.util, json, os, re, shutil, subprocess, sys, tempfile, threading, time
 HERE = os.path.dirname(os.path.abspath(__file__)); X = HERE + '/..'; D = '/mnt/work/airaider-bulge'; g = lambda p: glob.glob(f'{X}/{p}')[0]
 HELD = [tuple(h) for h in json.load(open(g('E-0626-*') + '/held.json'))]
-ALL = [f'{t}/{i}' for t, i in HELD if (t, i) != ('dragonkin-man', 'two-handed-heavy-4')]  # the stone-axe warlord was drawn in E-0626 without the line
+ALL = [f'{t}/{i}' for t, i in HELD]  # all 603; the stone-axe warlord, first left to E-0626 (drawn there without the line), has no picture there now and is drawn here too
 PILOT = ['catkin-man/negotiation-1', 'dragonkin-man/mining-2', 'easterner-man/faith-3', 'elf-man/thrall-roguery-5', 'northerner-man/intimidation-2', 'orc-man/two-handed-heavy-2', 'southerner-man/thrall-nature-3', 'westerner-man/thrall-cooking-3', 'wolfkin-man/intimidation-2', 'wolfkin-man/holy-1']
 def load(name, f, argv):
     A = sys.argv; sys.argv = ['x'] + argv; s = importlib.util.spec_from_file_location(name, f); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); sys.argv = A; return m
