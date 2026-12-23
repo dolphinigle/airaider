@@ -50,9 +50,15 @@ The v6 pose rules start from the concept art, not from v5 (D-1103 point 2118). T
 - Faults: a grey placeholder box left beside the archer's stool; the prompt line about the box is reworded, not drawn again yet. The butcher works with his giant war cleaver, not a kitchen one.
 - Pictures of rounds 3 and 4 are tabs of the same artifact.
 
+### Round 5: work B is the action finished (point 2133)
+
+- The designer: the carpenter is weird (his pair ran backwards: saw driven down, then pulled out), and a grey block stands by the shortbow guardian. The brief now says the first work picture starts the action and the second is the same action finished. The writer wrote the work again for the two backward pairs only (carpenter: a wood plane from his belly to the plank's far end; pit champion: the pinch held high, then dropped in the pan); the other ten keep their words.
+- The station box is out of the layout picture (rewording the prompt alone was never tested). Sheets 4 and 6 drawn again, 71 and 63 seconds; the other four sheets are round 4's, drawn with the old layout.
+- Haiku check of the four redrawn characters: running, result to be added here.
+
 ## Verdict
 
-Open: the designer has not judged round 4 yet.
+Open: the designer has not judged round 5 yet.
 
 ## Next
 

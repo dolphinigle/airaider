@@ -1,0 +1,13 @@
+Draw a 2D RPG sprite sheet, 1280 × 1008 pixels (80:63): two adults, one a row, three full-body pictures of each. Input 1 is the layout: draw its thin cyan lines and its cells as they are, and put the figures and their work station in place of the grey placeholders. Input 2 is the splash of the character in the top row, input 3 of the one in the bottom row. Take the face, hair, build, colours, clothes and gear from the splash and leave its scenery out.
+Super-deformed anime miniatures, 2.5 heads tall, expressive mature faces, broad compact torsos and oversized hands and feet. Japanese mobile RPG anime art: bold dark outlines, sharp controlled linework, clean digital colouring, hard-edged cel shadows and small hard-edged glossy highlights. Vibrant colors.
+Top row, from input 2: adult Catkin man, hulking with a big round belly, coal-black fur, nicked round ears, iron-grey studded leather armour, blue sash, meat-red trousers.
+Left, idle. He rests the giant cleaver on his shoulder and holds out a heaped plate of roast meat, glowering with one fang showing.
+Middle, at work. Behind a thick butcher's block he heaves the giant cleaver high overhead in both hands, glaring down at a huge ham.
+Right, the same work, the other end of the movement. He bends over the block, the giant cleaver sunk through the ham, tongue tip poking out, his long tail straight up.
+Bottom row, from input 3: adult Slavic woman, tall and willowy, straight light-brown waist-long hair, bare shoulders, long raindrop-blue wrap gown, rose-pink flowered fringed shawl, grey felt boots.
+Left, idle. She draws her pink shawl up to her blushing chin, smiling shyly, while a tiny flame and a raindrop float beside her shoulder.
+Middle, at work. She crouches by a wooden tray of seedlings, cupped hands low around a floating raindrop above the smallest sprout, smiling tenderly.
+Right, the same work, the other end of the movement. She stands on tiptoe over the seedling tray, hands lifted high as the raindrop bursts into gentle rain, giggling with shining eyes.
+Across a row the face, clothes and size stay the same. Both characters are turned to the right in three-quarter view, feet on the floor line of the layout. From the middle picture to the right one the feet and the work station stay in place.
+Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes. Every figure fits inside its own cell with a clear margin all around. The cells hold only the people, their gear and their work station; the game adds sparks, dust and steam later.
+Background: solid uniform vivid magenta #FF00FF edge to edge behind every sprite, no magenta on any character.
