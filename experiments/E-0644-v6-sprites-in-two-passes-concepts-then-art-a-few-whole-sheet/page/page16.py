@@ -21,11 +21,23 @@ AIM=[('Idle','Who they are at a glance. The picture players see most.'),('Sad','
 def ex(s,k,i,n):
     x=next(x for x in AR if x['id']==s); return f'<div class="flow"><div><b>Pass 1 writes the concept</b><q>{e(CO[s][k])}</q></div><div><b>Pass 2 writes the sentence</b><span>{e(x[k])}</span></div><div class="pic">{img(s,i,n,"")}</div></div>'
 wc=lambda t:len(t.split())
+OB=next(x for x in AR if x['id']=='orc-woman/thrall-crafting-2'); TB=''.join(f'<tr><td>{k.capitalize()}</td><td>{e(CO[OB["id"]][k])}</td></tr>' for k in ('idle','sad','leisure','rest','talk','angry','surprised','celebrate','work','blow'))
+HERS=[OB[k].strip().rstrip('.') for k in ('who','idle','sad','leisure','rest','talk','angry','surprised','torn','celebrate','a','b','windup','attack','carry')]
+def mark(l):
+    l=e(l)
+    for t in HERS: l=l.replace(e(t),f'<mark>{e(t)}</mark>')
+    return f'<p>{l}</p>'
+PR=''.join(map(mark,open(E+'prompts/orc-woman--thrall-crafting-2.txt').read().strip().split('\n')))
 plan=f'''<section><h2>Two passes: concept, then art</h2><p class="n">Still a good idea, mainly for variety. Across 5,482 characters, repeats are easier to spot in a few words, and a dull idea is cheap to swap before it is drawn.</p>
 {ex('orc-woman/thrall-crafting-2','leisure',2,'Leisure')}{ex('elf-woman/doctor-4','angry',5,'Angry')}
+</section><section><h2>What each pass delivers</h2><p class="steps"><b>Table of ideas</b> → <b>drawing prompts</b> → <b>sheets</b></p>
+<h3>Pass 1 delivers ten new columns in the unit table</h3><p class="n">One row per character, 5,482 rows, one short idea per column. No pictures yet. This is the row of the orc barrel maker, a thrall:</p>
+<table><thead><tr><th>Column</th><th>Concept</th></tr></thead><tbody>{TB}</tbody></table>
+<h3>Pass 2 delivers one finished drawing prompt per character</h3><p class="n">The AI turns each concept into a full sentence. A script puts the sentences into the fixed prompt: art style, layout, walk wording, magenta background. One prompt makes one whole sheet. This is her whole prompt; the coloured lines are the ones written for her:</p>
+<div class="pr">{PR}</div><h3>The painter then makes the sheet</h3>{big('orc-woman/thrall-crafting-2')}
 </section><section class="two"><div><h2>Pass 1: concept</h2><p class="n"><b>What</b> this person does.</p><ul class="l"><li><b>Writes:</b> ten concepts, 3 to 8 words each. Work gets one and the blow gets one.</li><li><b>Reads:</b> their table row, their splash and a few ideas dealt from the pool.</li><li><b>Many characters side by side,</b> so no two do the same thing.</li></ul></div><div><h2>Pass 2: art</h2><p class="n"><b>How</b> it looks.</p><ul class="l"><li><b>Writes:</b> twelve sentences, 12 to 20 words each: the whole body, the prop, the face. Work gets two and the blow gets two.</li><li><b>Also names:</b> what is torn, the weapon hand, what they carry on the walk, and anyone else at work.</li><li><b>Reads:</b> the concepts, the table row and the splash.</li></ul></div></section>
 <section><h2>The aim of each pose</h2><dl>{''.join(f'<div><dt>{e(a)}</dt><dd>{e(b)}</dd></div>' for a,b in AIM)}</dl></section>
-<section><h2>The exact instructions</h2><details><summary>What pass 1 is told</summary><pre>{e(open(E+'concept.md').read())}</pre></details><details><summary>What pass 2 is told</summary><pre>{e(open(E+'art.md').read())}</pre></details><details><summary>What the painter is told, for the orc barrel maker</summary><pre>{e(open(E+'prompts/orc-woman--thrall-crafting-2.txt').read())}</pre></details></section>'''
+<section><h2>The exact instructions</h2><details><summary>What pass 1 is told</summary><pre>{e(open(E+'concept.md').read())}</pre></details><details><summary>What pass 2 is told</summary><pre>{e(open(E+'art.md').read())}</pre></details></section>'''
 have=[x for x in AR if os.path.exists(W+f"out/{Q(x['id'])}.png")]
 samples='<p class="n">Six new characters, four mercenaries and two thralls. Both passes were written fresh, then each sheet was drawn once. In quotes is the concept, under it the sentence the painter got.</p>'+''.join(map(samp,have))
 h=open('/mnt/work/airaider-splash/pages/pose4/base15.html').read()
@@ -36,6 +48,7 @@ h=re.sub(r'<nav>.*?</nav>','<nav>'+''.join(f'<button data-t="{k}" aria-pressed="
 h=re.sub(r'(<header><h1>.*?</h1>)<p>.*?</p>',r'\1<p>How the fourteen poses get written: the plan, and six new characters drawn as whole sheets.</p>',h,count=1,flags=re.S)
 h=re.sub(r'<meta name="claude:search"[^>]*>','<meta name="claude:search" content="How the fourteen sprite poses of each character in a fantasy mercenary game are written in two passes, concept then art, with the aim of each pose, six new sample characters as whole sheets, twelve earlier ones, and the pool of pose ideas.">',h,count=1)
 h=h.replace('</style>','''.s3 span{color:var(--ink);font-size:16px}.flow b{color:var(--ink)}.sheet{display:block;width:100%;max-width:1240px;height:auto;margin:10px 0 6px;border-radius:8px}q{display:block;font-weight:700;font-size:17px;line-height:1.25;color:light-dark(#4b2fae,#c3b4ff);margin:2px 0 6px}q.no{quotes:none;color:var(--mute);font-weight:400;font-style:italic}
+.steps{font-size:22px;margin:6px 0 0}table{border-collapse:collapse;font-size:18px;margin-top:8px;width:100%;max-width:760px}th,td{text-align:left;padding:8px 16px 8px 0;border-bottom:1px solid var(--rule);vertical-align:top}th{color:var(--mute);font-weight:600}td:first-child{font-weight:700;width:130px}.pr{max-width:90ch;border:1px solid var(--rule);border-radius:8px;padding:8px 20px;margin-top:8px}.pr p{margin:8px 0}mark{background:none;color:light-dark(#4b2fae,#c3b4ff);font-weight:700}
 .flow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr) 250px;gap:8px 32px;align-items:center;margin-top:18px}.flow b{display:block;color:var(--mute);font-size:16px}.flow q{font-size:26px}.flow span{font-size:20px;line-height:1.35}.pic img{display:block;max-width:100%;max-height:250px;width:auto;height:auto;margin:auto}
 .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px 48px}.l{columns:auto;font-size:18px;margin:8px 0 0}.l li{margin-bottom:8px}dl{margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:0 48px}dl div{border-top:1px solid var(--rule);padding:10px 0}dt{font:700 19px 'Roboto Slab',serif}dd{margin:2px 0 0;font-size:18px}
 @media(max-width:800px){.flow{grid-template-columns:1fr}.flow q{font-size:22px}}</style>''',1)
