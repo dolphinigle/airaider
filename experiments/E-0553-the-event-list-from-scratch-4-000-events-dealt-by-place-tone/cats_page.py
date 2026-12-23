@@ -5,7 +5,7 @@ import art_lean as A
 out = sys.argv[1]; h = html.escape; subprocess.run([sys.executable, 'prompt_page.py', out], check=True)
 old = open(out + '/index.html').read(); head = old[:old.index('<header>')]; body = old[old.index('</header>') + 9:]
 first, rest = body.split('<details><summary>Earlier pictures</summary>', 1)
-C = json.load(open('raw/cats.json')); E = {e['id']: e for e in A.everything()}; P = {r['id']: r for r in A.load(A.D + 'cats.jsonl')}; miss = []
+C = json.load(open('raw/cats.json')); E = {e['id']: e for e in A.everything() + A.load('table/cut.jsonl')}; P = {r['id']: r for r in A.load(A.D + 'cats.jsonl')}; miss = []
 def fig(i):
     p = f'raw/pics/aw-{i}.png'
     if not os.path.exists(p): miss.append(i); return ''

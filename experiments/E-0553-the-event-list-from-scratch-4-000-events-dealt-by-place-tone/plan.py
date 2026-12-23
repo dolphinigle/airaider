@@ -77,7 +77,7 @@ fixed('A faction does something for us for the first time', FAC, 'factions', 10,
 fixed('Two factions start a conflict or an alliance', 36, 'pairs of factions', 6, 1, 'The week it starts', 'One for every pair in each of the 6 kinds: war, military alliance, trade war, trade alliance, cold war, spy alliance.')
 fixed('Something is brewing between two factions', 'war, military alliance, trade war, trade alliance, cold war, spy alliance', 'kinds', 10, 4, 'The weeks before it starts', 'All 1★. One of our units hears of it: reads it in the newspaper, gets it from a pedlar, sees soldiers on the road.')
 fixed('A building opens', 'Inn, Warehouse, Prison', 'buildings', 5, 4, 'The week after we build it', '5 events × 4 versions, so 20 stories for each building.')
-fixed('The Embassy opens', FAC, 'factions', 3, 4, 'The week after we build it', 'The faction most of our mercs come from sends its envoy.')
+fixed('The Embassy opens', FAC, 'factions', 1, 4, 'The week after we build it', 'One faction, picked by the game, sends its envoy: +10 favour with it. One event a faction, because the Embassy opens once a game (point 2139).')
 fixed('Raiders are coming', 'bandits, slavers, rogue soldiers, tribal raiders, wild beasts', 'raiders', 5, 4, 'The raid is sighted')
 fixed('The raid hit us', 'bandits, slavers, rogue soldiers, tribal raiders, wild beasts', 'raiders', 2, 4, 'We did not stop it in time')
 fixed('A conflict or an alliance ends', FAC, 'factions', 6, 1, 'The week after it ends', 'One for each of the 6 kinds. In a conflict we see the side that won. It has no effect: it says that it is over, and how much favour we gained or lost from its quests.')
