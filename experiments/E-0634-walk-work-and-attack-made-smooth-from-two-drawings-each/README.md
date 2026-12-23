@@ -51,7 +51,7 @@ The strides themselves are good in all 18: no extra or fused limbs (Haiku).
 
 ## Verdict
 
-**The orange-framed versions are the v6 animation target** (D-1103 point 2123): picture bends "in general are all good"; two opposite steps for the walk if the picture model draws them well; Haiku reads the points in the effect scan. Open: a wider test of the walk drawings.
+**The orange-framed versions are the v6 animation target** (D-1103 point 2123): picture bends "in general are all good"; two opposite steps for the walk if the picture model draws them well; Haiku reads the points in the effect scan. Round 2: "walk is fine. ok save it" (point 2125): the far leg kept dark by Godot is part of the target.
 
 ## Next
 
