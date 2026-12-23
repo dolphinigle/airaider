@@ -511,7 +511,7 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0630](E-0630-wolfkin-men-each-given-the-wolf-dog-or-fox-that-suits-him/) | Wolfkin men, each given the wolf, dog or fox that suits him | lab | running |  | 2026-12-23 |
 | [E-0631](E-0631-dragonkin-women-each-given-her-own-tail-clear-skin-on-most/) | Dragonkin women, each given her own tail, clear skin on most | lab | running |  | 2026-12-23 |
 | [E-0632](E-0632-dragonkin-men-scale-colours-in-the-agreed-mix-and-each-his-o/) | Dragonkin men, scale colours in the agreed mix and each his own tail | lab | running |  | 2026-12-23 |
-| [E-0633](E-0633-mid-quest-interface-concept-art-for-v6-the-quest-pictures-wi/) | Mid-quest interface concept art for v6: the quest pictures with their HUD | lab | running |  | 2026-12-23 |
+| [E-0633](E-0633-mid-quest-interface-concept-art-for-v6-the-quest-pictures-wi/) | Mid-quest interface concept art for v6: the quest pictures with their HUD | lab | done | works: the mid-quest screen as seven final pictures (pts 2126, 2128): layout C, tabs for the boosted and hampered mercs, the check past a line, the boss intro, two freeze frames, the cut-in band, a bubble at important moments | 2026-12-23 |
 | [E-0634](E-0634-walk-work-and-attack-made-smooth-from-two-drawings-each/) | Walk, work and attack made smooth from two drawings each | lab | running |  | 2026-12-23 |
 | [E-0635](E-0635-v6-pose-rules-idle-and-work-drafted-from-the-concept-art-tri/) | v6 pose rules, idle and work: drafted from the concept art, tried on ten units | lab | running |  | 2026-12-23 |
 <!-- index:end -->
