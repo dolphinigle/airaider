@@ -20,6 +20,11 @@ for b, (names, xs, ys, w, h) in {'farm': ('vegetables grain flax fruit flowers s
     for i, g in enumerate(names.split()):
         cx, cy = xs[i % 4] + w / 2, ys[i // 4] + h / 2; im.crop((round(cx - s / 2), round(cy - s / 2), round(cx + s / 2), round(cy + s / 2))).resize((230, 230), Image.LANCZOS).save('/tmp/claude-1000/s/625271536857/scratchpad/t.png'); put(f't/{b}/{g}', '/tmp/claude-1000/s/625271536857/scratchpad/t.png', q=90)
 put('t/smithy/chains', f'{E}/r8-icon-chains.png', (230, 230), 90)  # drawn again, too close to the cage
+# round 9: every tile a little place of work (compose-tiles.py), over round 8's icons; panels sit between gutters at 0-6, 623-631, 1247-1253
+for s, names in {'farm-1': 'vegetables grain flax fruit', 'farm-2': 'flowers smokeleaf mandrake empty', 'smithy-1': 'iron iron-tools chains cages', 'smithy-2': 'armaments steel steel-tools armour', 'smithy-3': 'machinery fine-armaments empty'}.items():
+    im = Image.open(f'{E}/r9-tiles-{s}.png').convert('RGB')
+    for i, g in enumerate(names.split()):
+        x, y = 640 if i % 2 else 14, 640 if i > 1 else 14; im.crop((x, y, x + 600, y + 600)).resize((260, 260), Image.LANCZOS).save('/tmp/claude-1000/s/625271536857/scratchpad/t.png'); put(f't/{s.split("-")[0]}/{g}', '/tmp/claude-1000/s/625271536857/scratchpad/t.png', q=90)
 G = 'vegetables grain flax fruit flowers smokeleaf mandrake growth-serum fertilizer acid iron iron-ore wood coal iron-tools planks chains cages armaments leather steel steel-tools armour machinery fine-armaments gloves fire-essence water milk juice grog beer wine mead liqueur mulled-wine art runestones fine-art linen rope oil hardwood frost-essence bricks clay furniture glassware hides luxury-furniture rugs stone velvet'
 for g in G.split():
     f = f'{P}/goods/{g}.png'
