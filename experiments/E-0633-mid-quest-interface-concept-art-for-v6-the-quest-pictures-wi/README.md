@@ -44,6 +44,12 @@ The designer, while they drew: "oh i want you to mock the interface too when a b
 
 Haiku: all words right, no crosses, all adults; R3BI's splash "strong", R3BF reads as a frozen impact frame (the figures a little muddy, the sword icons gone from the cards), R3BK "strong".
 
+### Round 5: the move cut-in (pt 2122)
+
+The designer on round 3: the boss intro moves on by itself on Auto; both freeze frames good; the move cut-in ("the occasional attack name plus splash banners", v5's qp-cutin) to be mocked as I'd like it in v6. `make-r5.py`, `page-r5.py`; page tab "Mid-quest interface, round 5". Two edits of the crypt spirit fight (crypt-7) laid out as R3B (the squad Maren, Iven the frost mage, Hesk): **R5A** a diagonal band across the upper middle edged in the merc's rarity colour, her splash bursting past its edges, "Maren" and "Dawn Litany" along it, the stage dimmed under it; **R5B** a slanted portrait panel from the squad's side, a ribbon with the name and the move toward the foes.
+
+Haiku: every word right, no crosses, an adult woman; both leave the foes and the effect in view; R5A "the bolder punch", R5B's name smaller and its ribbon over Maren's hem.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
