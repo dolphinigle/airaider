@@ -146,3 +146,26 @@ H['H4'] = H['H2'].replace("its band is split diagonally from the top-left corner
 assert H['H4'] != H['H2']
 if __name__ == '__main__':
     open(os.path.join(here, 'prompts', 'H4.txt'), 'w').write(H['H4']); print('H4', len(H['H4']))
+
+# The designer: "yes go and redo the quest squad seleciton" (with the rarity look, pt 2099; units up to Legendary). QS1: an edit of the
+# accepted assignment final (screens/quest-2-assignment.jpg): its unit selector's twelve cards and the two seated units' portraits
+# restyled; merged back in those areas only. Refs: the screen, H4 (the card and its tiers).
+TIER = {"Rusk": "Rare+", "Mira": "Uncommon", "Hesk": "Common+", "Nia": "Epic", "Torv": "Uncommon+", "Sigrid": "Legendary",
+        "Ama": "Rare", "Odo": "Common", "Kell": "Common", "Bram": "Uncommon", "Tamsin": "Rare", "Garrow": "Common+"}
+LOOK = {"Common": "a plain warm grey band", "Common+": "a band striped in warm grey and green", "Uncommon": "a plain green band",
+        "Uncommon+": "a band striped in green and blue", "Rare": "a plain blue band", "Rare+": "a band striped in blue and purple",
+        "Epic": "a plain purple band", "Legendary": "a plain amber gold band with gold leaf"}
+QS1 = ("Edit the first attached picture, a game screen where the player picks a squad of three from the company's units. Keep the whole "
+       "picture exactly as it is, every pixel outside the changes below unchanged: the quest tabs, the quest card, the stage with its "
+       "figures, the summary, the filter row and the sort button, and every card's place, size, face, name, level number, health bar and "
+       "fact line. Change only how the unit cards look, after the second attached picture, the accepted card design: each of the twelve "
+       "cards in the unit selector at the right becomes a card of clean, even cream parchment with a matte painted border band in its "
+       "rarity colour (a fine inked line on its inner edge) and a soft watercolour wash of the same colour behind the face; a \"+\" tier's "
+       "band is painted in even diagonal stripes, all running one way, of its two colours, and its wash a soft blend of them. The twelve "
+       "cards' rarities: " + "; ".join(f"{n} {LOOK[t]}" for n, t in TIER.items()) + ". The same look on the two square face portraits of "
+       "the seated units in the columns under the stage: Rusk's (" + LOOK[TIER['Rusk']] + ") and Sigrid's (" + LOOK[TIER['Sigrid']] + "). "
+       "The cards keep their state marks: Rusk's and Sigrid's dimmed with their brass \"2\" and \"1\" badges, Torv's lit gold under the "
+       "pointer, Bram's greyed with a cracked red heart. Paper and paint, matte, never glossy, never metal. No words are printed on a card "
+       "but its name and numbers. " + STYLE.replace("The only words are the ones in quotation marks here.", "Every word and number already on the screen stays exactly as it is.") + "\n")
+if __name__ == '__main__':
+    open(os.path.join(here, 'prompts', 'QS1.txt'), 'w').write(QS1); print('QS1', len(QS1))
