@@ -43,6 +43,8 @@ The designer: "all good. go ahead and generate them all then" (2026-12-23); no v
 
 **Run sample (15:10):** 20 finished pictures at random across the tables done (seed 1223, `page-tabs.json`), a new tab on the same page (version 1798013468-4c1f); the pilot is the second tab.
 
+**Redo list** (`redo.json`): dragonkin-man/polearm-4, the arena trident lancer, looks naked (the designer): his sea-green scale-patterned trunks match his sea-green scales. Fix: plain trunks in a colour apart from the body. Lesson for any rewrite of these lines: a bare man's lower garment must differ in colour and pattern from his skin, fur or scales.
+
 ## Verdict
 
 ## Next
