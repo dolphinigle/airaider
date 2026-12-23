@@ -53,6 +53,17 @@ Three ways to get the other leg in front, on the same twelve. Measured by three 
 
 - **Workplaces:** six fighters rewritten (Pillory Hall twice, Mage Tower, Watchtower, Shrine, Colosseum); Haiku named each scene right, both pillories hold together, no faults but a possible red smear under the bone club.
 
+### Round 4: simpler words, four characters
+
+The designer: "the lifted knees is bad"; "can you try simpler words. just say which leg is forward? and allow them to make the character hip ... to move naturally"; "try with just a few mercs first". `walksimple.py`: "Walking, right leg forward, hips, shoulders and arms swinging naturally with the step", then "left leg forward". (`walkshort.py`, "a long step, the red leg in front", was stopped before anything was drawn.)
+
+| Words | The other leg in front (three Haiku reads) |
+|---|---|
+| right / left leg, grey dummies (`leg3`) | 0 of 4 |
+| red / blue leg, coloured dummies (`leg4`) | 1 of 3 (the dragonkin, 2 reads of 3); the fourth sheet, the pit champion, was refused by the image filter and is held |
+
+So wording alone does not do it, as E-0206 and E-0634 found.
+
 ## Verdict
 
 The poses: "overall the poses are great" (D-1103 point 2178), the dragonkin halberdier's blow "excellent". The forced shade is refused; the walk is still open. Next: the poses in two phases, concepts in the table first (point 2179).

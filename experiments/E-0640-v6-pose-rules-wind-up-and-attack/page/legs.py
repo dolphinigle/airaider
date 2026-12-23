@@ -26,11 +26,12 @@ def flips():
         im=Image.open(f'{W}out/flip-{k}.png').convert('RGB'); X,H=im.size
         for i,u in enumerate(L[4*k:4*k+4]):
             c,r=i%2,i//2; m=keyed(im.crop((round(X*c/2)+7,round(H*r/2)+7,round(X*(c+1)/2)-7,round(H*(r+1)/2)-7))); m=m.crop(m.getbbox()); m.save(f'{W}pub/s/flip-{u}-B.webp',quality=92); crop(m,f'flip-{u}-B')
+V=os.environ.get('V','leg2-')
 def legv():
     for u in L:
         for i,c in((10,'A'),(11,'B')):
-            f=f'{W}pub/s/leg-{u}-{i}.webp'
-            if os.path.exists(f): crop(Image.open(f),f'leg-{u}-{c}')
+            f=f'{W}pub/s/{V}{u}-{i}.webp'
+            if os.path.exists(f): crop(Image.open(f),f'{V}{u}-{c}')
 def guides():
     import walkfix as F
     for i in(0,1):
