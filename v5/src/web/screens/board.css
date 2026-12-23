@@ -516,3 +516,4 @@ button.qb-poster:focus-visible { outline: 3px solid var(--focus); outline-offset
 .qb-qtab.fac { background: var(--fp); border-color: var(--f0); }
 .qb-qtab.fac.dark { border-color: var(--f1); color: var(--fi); }
 .qb-qtab.fac.dark :is(.qb-qtitle, .qb-qgold, .qb-qplace, .qb-qstays) { color: #fffaf0; }
+.qb-needmerc { font: 700 var(--t-sm)/1.25 var(--body); color: var(--bad); }

@@ -32,7 +32,7 @@ import { drawEvents, eventTitles, eventsWeek, moodWeek, openThreats, rememberSta
 import { weekPlan } from './plan';
 import { controlWarning } from '../base/manpower';
 import { BROKER, OFFICE, awayIds, dealBoard, dealBroker, hallWeek, loanedOut, resolveContracts } from '../contracts';
-import { allUnits, clone, err, findUnit, hash, idNum, tally } from '../util';
+import { allUnits, clone, err, findUnit, hash, idNum, squadLack, tally } from '../util';
 import { seedRng } from '../rng';
 import { adoptPrep, checkPrep, keepPrep, prepMark } from './prep';
 import { P } from '../params';
@@ -92,7 +92,7 @@ export interface HomeProjection { projected: GameState; away: string[]; fed: Fed
 export function projectHome(s: GameState): HomeProjection {
   const projected = { ...clone({ ...s, history: [] }), history: s.history };
   const q = s.quest.board.find(q => q.id === s.quest.plan.quest);
-  const away = q && s.quest.plan.squad.length === q.size ? s.quest.plan.squad : [];
+  const away = q && !squadLack(s, q.size) ? s.quest.plan.squad : [];
   projected.quest.run = null;
   const ev: GameEvent[] = [];
   homeComing(projected, [], ev);
@@ -197,12 +197,12 @@ export function mercRing(s: GameState): { id: string; unit: string }[] {
   ];
 }
 
-/** D-1103 point 1092: nobody goes on a quest this week: the board has quests and none is picked with a full squad. The base's
+/** D-1103 point 1092: nobody goes on a quest this week: the board has quests and none is picked with a squad that can go (full, a merc in it: point 2200). The base's
  *  Quests door wears the warn badge, and the text UI's board line says so. */
 export function noQuestThisWeek(s: GameState): boolean {
   if (!s.quest.board.length) return false;
   const q = s.quest.board.find(x => x.id === s.quest.plan.quest);
-  return !q || s.quest.plan.squad.length < q.size;
+  return !q || !!squadLack(s, q.size);
 }
 
 /** Navigation choices for the current screen (ids: end, next, back, the screen names (a building card: research too), b<n> buildings, m<n> mercs, th<n> thralls, cpo<captive id number> a captive's card on the pens; a merc card also mprev and mnext, D-0601). */
@@ -217,7 +217,7 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'base') {
       out.push(endChoice(s));
       out.push(...difficultyChoices(s)); // FT-036 (D-1103 point 971): lower the setting, never raise it
-      out.push({ id: 'board', label: !noQuestThisWeek(s) ? 'The quest board (change the plan)' : s.quest.plan.quest ? 'The quest board (⚠ the squad is not full: nobody goes out this week)' : 'The quest board (⚠ pick this week\'s quest: nobody goes out this week)', group: 'open', cmd: { t: 'open', screen: 'board' } });
+      out.push({ id: 'board', label: !noQuestThisWeek(s) ? 'The quest board (change the plan)' : s.quest.plan.quest ? 'The quest board (⚠ ' + squadLack(s, s.quest.board.find(x => x.id === s.quest.plan.quest)?.size ?? 0) + '; nobody goes out this week)' : 'The quest board (⚠ pick this week\'s quest: nobody goes out this week)', group: 'open', cmd: { t: 'open', screen: 'board' } });
       for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Prison']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'pit' || s.base.buildings['Training Pit']) && (name !== 'contracts' || s.base.buildings['Contracts Office']) && (name !== 'broker' || s.base.buildings[BROKER]) && (name !== 'pens' || pensOpen(s)) && (name !== 'inventory' || inventoryOpen(s)) && (name !== 'relics' || relicMenuOpen(s)) && (name !== 'factions' || factionsOpen(s)) && (name !== 'terror' || terrorOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
       holdOrder(s).map(n => s.base.buildings[n]!).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
     }
@@ -286,14 +286,15 @@ export function endWeek(s: GameState, ev: GameEvent[]): void {
   const over = overWork(s); // D-1103 point 1121: End week waits while more work than the manpower limit
   if (over) { ev.push({ t: 'error', text: `Can't end the week: ${over}.` }); return; }
   const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest);
-  if (q && plan.squad.length === q.size) {
+  const lack = q ? squadLack(s, q.size) : null;
+  if (q && !lack) {
     const copy = startRun(s, ev); // the foresee copy, the run played to its end (D-0599)
     prepareWeek(s, copy, s.quest.run!.squad);
     s.phase = 'run';
     s.screen = { name: 'run' };
     return;
   }
-  if (q) ev.push({ t: 'info', text: `The squad for ${q.title} is not full: no quest this week.` });
+  if (q) ev.push({ t: 'info', text: `${q.title}: ${lack}; no quest this week.` });
   s.quest.run = null;
   resolveWeek(s, [], ev);
   prepareWeek(s, { ...clone({ ...s, history: [] }), history: s.history.slice() }, []);

@@ -7,7 +7,8 @@ const lvOf = (B, u) => UNITS[u].lv[B.skill] || 1, here = B => B.staff.filter(u =
 const togs = B => B.ups.filter(u => u.kind === 'tog' && u.own).map(u => ({ ...u, ...(B.tog[u.id] ||= { on: false, lv: u.t }) }));
 const NET = [0, 0, .25, .35, .45], work = B => sum(here(B).map(u => wOf(B, u))), tilePrice = (B, k = 0) => 10 + B.tiles.length + k - 2;
 const togUse = (B, t) => NET[t.lv] * work(B) / .201;
-const bonusOf = B => B.kind === 'prestige' ? .2 * (1 - Math.exp(-B.relics / 30)) : 0;
+const BONUS_MAX = .3, BONUS_FULL = 200; // v5's own rule (base/bonus.ts): +30% at the most, at 200 Value stars held
+const bonusOf = B => B.kind === 'prestige' ? BONUS_MAX * Math.min(1, B.relics / BONUS_FULL) : 0;
 // every part of the effectiveness, so the calculation can be shown
 const effParts = B => [{ n: 'Tier', s: `T${B.tier}`, v: .1 * sum(B.ups.filter(u => u.kind === 'step' && u.own && !u.off).map(() => 1)) }, ...togs(B).filter(t => t.on && !t.off).map(t => ({ n: t.name, g: t.g, v: 2 * NET[t.lv] })), ...(B.kind && B.gl?.all ? [{ n: 'Gold levels', s: `${B.gl.all}`, v: .1 * B.gl.all }] : []), ...(B.kind === 'prestige' ? [{ n: 'Relics held', s: String(B.relics), v: bonusOf(B) }] : [])];
 const eff = B => 1 + sum(effParts(B).map(p => p.v)), effG = (B, g) => eff(B) + .1 * (B.gl?.[g] || 0), yieldOf = (B, g) => Y[g] * effG(B, g);

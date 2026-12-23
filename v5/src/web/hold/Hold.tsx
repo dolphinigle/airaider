@@ -8,7 +8,7 @@
 import { memo, useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent, type PointerEvent as RPointerEvent, type ReactNode } from 'react';
 import type { Choice, GameState } from '../../engine/types';
 import { BuildingIcon } from '../BuildingIcon';
-import { awayIds, baseBiome, baseBiomeLine, buildingKey, buildingTree, cellKey, parseCell, eventBanner, inventoryLine, inventoryOpen, noQuestThisWeek, relicMenuOpen, relicMenuState, seasonAt, sectorOf, slotOf, tileWaste, type Cell } from '../../engine/index';
+import { awayIds, baseBiome, baseBiomeLine, buildingKey, buildingTree, cellKey, parseCell, eventBanner, inventoryLine, inventoryOpen, noQuestThisWeek, squadLack, relicMenuOpen, relicMenuState, seasonAt, sectorOf, slotOf, tileWaste, type Cell } from '../../engine/index';
 import { GoodOr } from '../GoodIcon';
 import { byId, findChoice, mercFace, trainingAt, unitById } from '../look';
 import { Badge, Chip, IconBtn, Popover, PortraitCard, num, tip, type BadgeSpec } from '../kit';
@@ -342,7 +342,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs, onLast }: Scree
         </div>
         <nav className="hdoors hui" data-testid="doors" aria-label="Doors">
           {doors.map(d => <span key={d.id} className="door" data-door={d.id}><IconBtn icon={d.icon} tip={[d.label]} c={d.c} send={send}
-            badge={d.id === 'board' && noQuestThisWeek(s) ? { kind: 'warn', tip: ['Nobody on a quest this week', s.quest.plan.quest ? 'the squad is not full' : 'no quest picked', 'Open the board'] } : d.id === 'unknowns' && s.roster.tickets.length ? s.roster.tickets.length : d.id === 'inventory' ? (s.inv?.stacks ?? []).reduce((n, x) => n + x.n, 0) || undefined : d.id === 'relics' ? s.roster.relics.filter(r => !r.holder).length || undefined : undefined} /></span>)}
+            badge={d.id === 'board' && noQuestThisWeek(s) ? { kind: 'warn', tip: ['Nobody on a quest this week', s.quest.plan.quest ? squadLack(s, s.quest.board.find(x => x.id === s.quest.plan.quest)?.size ?? 0) ?? '' : 'no quest picked', 'Open the board'] } : d.id === 'unknowns' && s.roster.tickets.length ? s.roster.tickets.length : d.id === 'inventory' ? (s.inv?.stacks ?? []).reduce((n, x) => n + x.n, 0) || undefined : d.id === 'relics' ? s.roster.relics.filter(r => !r.holder).length || undefined : undefined} /></span>)}
           {onLast && <span className="door" data-door="last" data-testid="door-last-report"><IconBtn icon="📜" tip={['Last week', `Reread the week ${s.report?.week ?? ''} end-of-week report`]} onClick={onLast} /></span>}{/* D-1103 point 1312 (the designer: "i still dont see it from the menu above, ie the world map, news, etc") */}
           {!relicMenuOpen(s) && <span className="door" data-door="relics-locked" data-testid="relics-locked"><IconBtn icon="🏺" tip={['Relics', relicMenuState(s).state]} why={relicMenuState(s).state} badge={{ kind: 'lock' }} onClick={undefined} /></span>}
           {!inventoryOpen(s) && <span className="door" data-door="inventory-locked" data-testid="inventory-locked"><IconBtn icon="🎒" tip={['Inventory', inventoryLine(s)]} why={inventoryLine(s)} badge={{ kind: 'lock' }} onClick={undefined} /></span>}
