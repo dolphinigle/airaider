@@ -80,12 +80,12 @@ def who_is(t, names):  # "{A}, the merc Mateo" -> "the merc Mateo"; "{A}, the me
     m = re.search(r'\{([AB])\}[,:]? *', t)
     if not m: return t
     n = names.get(m[1], ''); rest = t.replace(m[0], '').strip(' ,'); return rest if n in rest and rest else f'{n}, {rest}'.strip(' ,')
-def prompts(name, pre, ids):
+def prompts(name, pre, ids, path='prompts/{pre}-{id}.txt'):
     S = {e['id']: e for e in json.load(open(D + name + '-in.json'))}
     for r in load(D + name + '.jsonl'):
         if r['id'] not in ids: continue
         e = S[r['id']]; sex = {1: 'men', 2: 'women'}.get(e['v'], 'men and women'); r['people'] = [[who_is(p[0], r['names']), *p[1:]] for p in r['people']]; look = lambda p: beast(p[1], p[2], p[4]) if p[1] in ANIMAL else 'an orc %s with green skin' % p[2] if p[1] == 'orc' else AP.SEEN[p[1]].format(g=p[2])
         who = 'The people: ' + '; '.join(f'{p[0]}: {look(p)}, {p[3]} build' for p in r['people']) + '. ' + TONES[r['tone']] + PEOPLE.format(sex=sex, others=others(r, sex)) if r['people'] else 'No people in the picture.'
-        open(f"prompts/{pre}-{r['id']}.txt", 'w').write('\n\n'.join([AP.FRAME, AP.text(dict(title=e['title'], text=e['text'], names=r['names'])), f"The place: {r['place']}.", who + ' ' + AP.look(r), AP.STYLE]) + '\n')
+        open(path.format(pre=pre, id=r['id']), 'w').write('\n\n'.join([AP.FRAME, AP.text(dict(title=re.sub(r'\{([AB])\}', lambda m: r['names'].get(m[1], m[0]), e['title']), text=e['text'], names=r['names'])), f"The place: {r['place']}.", who + ' ' + AP.look(r), AP.STYLE]) + '\n')
 if __name__ == '__main__':
     a = sys.argv; {'fours': lambda: fours(a[2], int(a[3]), int(a[4])), 'first': lambda: first(a[2], int(a[3]), int(a[4])), 'pick': lambda: pick(a[2], int(a[3]), int(a[4])), 'write': lambda: write(a[2]), 'count': lambda: count(a[2]), 'prompts': lambda: prompts(a[2], a[3], a[4:])}[a[1]]()
