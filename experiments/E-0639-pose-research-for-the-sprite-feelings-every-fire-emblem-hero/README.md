@@ -31,7 +31,11 @@ The designer on E-0638's four feelings: "the poses are kinda boring. i think you
 - **Why ours were boring** was in our own brief, not in the painter: "sad stands", "the weapon stays in the hands", and one recipe for surprised gave twelve times nearly the same picture.
 - `pool.py` turned the readings into 60 ideas for each feeling (`pool/*.json`): standing, bent, low, on the ground, in the air. All answers are Haiku's; nobody checked them by eye.
 
-**The attack and special art** (1,470 and 1,466 pictures, for the wind-up and the attack): still being read.
+**The other ten poses (done; the designer: "for the research, can you research for ALL poses together").**
+
+- **Wind-up and attack:** 2,862 Fire Emblem Heroes attack and special pictures, every hero but a few that Haiku did not answer. Of the attack art 41% is in the air or floating, 29% a lunge, 20% upright; the wind-up is 17% of attack and 8% of special art. `pool_blows.py`: 150 blows in five weapon families, each a wind-up and its attack.
+- **Work:** games rarely draw it. 472 pictures from the Mendel house book (Nuremberg, from 1425) and Amman's Book of Trades (1568), 407 of them usable (Wikimedia Commons asked for a slow pace; stopped at 472 of about 640). `pool_work.py`: 14 movements for each of the table's 17 trades, start and finish.
+- **Idle, walk, rest, leisure, talk:** the pose words of E-0611's 3,562 pictures, the stickers and E-0213's chart. `pool_calm.py`: 60 ideas each.
 
 ## Verdict
 

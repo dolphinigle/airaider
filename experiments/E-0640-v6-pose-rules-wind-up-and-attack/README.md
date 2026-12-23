@@ -20,8 +20,12 @@ The four feelings came alive once the writer had a researched pool and no fixed 
 
 ## Result
 
-Running.
+- **Writing:** twelve people, nine new pictures each, one Opus call, 109 seconds. Three lines changed by hand (two walks carried a potted orchid and a tray of roast meat, one idle needed a rock): **the walk and the idle hold only what they really carry.**
+- **Drawing:** twelve sheets, 66 to 85 seconds each, all at the first try; 1413 × 1113. The unequal cells were followed on all twelve, and code cut every sheet along its lines.
+- **Haiku, one read a sheet:** no missing or extra limbs. The wind-up and the attack read as one blow with one weapon on eleven of twelve (the elementalist's flame is gone in the attack). Shocked is still the weakest (seven sheets had a remark). **Walk B often keeps the same leg in front** or cannot be told, as E-0634 found; Godot's darkened far leg (point 2125) covers it.
+- **Sides:** a few figures touch a cell's side, most in surprised, celebrate and the work of the very heavy (`page/cut.py` lists them); none loses more than its outline by the numbers. A little more room there, or a figure a few percent smaller for the heaviest.
+- Artifact: [Sprite poses](https://claude.ai/artifact/AtwfpcjwkNTqdPjmhq4p8A).
 
 ## Verdict
 
-Open.
+Open: the designer has not judged it yet.
