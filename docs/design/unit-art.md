@@ -209,9 +209,10 @@ Three hundred people of one race must be told apart at a glance, so each table s
 | Elf men | skin as the elf women's (below), hair long and short, stubble or a short beard on a few; hard, weathered and broad men beside the elegant ones |
 | Orcs | skin in many greens (sage, moss, olive, jade, dark pine), with grey-green, slate and clay-brown ones; tusks small to large, some ringed or capped; men with topknots, manes, beards, shaved heads; women strong, handsome adult faces with small neat tusks and plenty of hair |
 | Catfolk men | the kind of cat: lion (always a mane), tiger, leopard, snow leopard, black panther, lynx, puma, cheetah, and house cats (tabby, ginger, black, white, grey, calico, pointed); no kind on more than about a sixth |
+| Wolfkin men | the animal and its colour, in the agreed mix (pt 2097; a guide, never a quota), of 100 men: **64 wolves** (grey or silver 23, black 13, brown 12, white 9, red 4, gold or sand 3), **27 dogs**, **9 foxes**; two jackals in the whole table, one black, one sandy, lean with tall ears. **The dogs are the cooler breeds** (pt 2091: "like huskies, german shepherd. not dachhund"), of 100 dogs: German shepherd 28, husky or malamute 27, Samoyed 15, Doberman 14, golden retriever 8, Rottweiler, Saint Bernard and other big dogs 8; no Akita, no Shiba, no small cute breeds. The prompt names the animal or breed, not only "wolf" |
 | Catfolk and wolfkin women | human skin of every shade; ears and tail in a cat's or wolf's colours and patterns, matching the hair or not; eyes with slit pupils or wolf amber; a small fang here and there |
-| Dragonkin men | scales in every colour, matt, glossy or metallic, a lighter belly; **each man his own head** (pt 2060, E-0625), below |
-| Dragonkin women | human skin of every shade with a few scales at the temples, shoulders or forearms; horns in many shapes; a thick scaled tail in the horn's or hair's colour |
+| Dragonkin men | scale colours in the agreed mix (pt 2097; a guide, never a quota), of 100 men: red 22, black 18, blue or teal 15, white 10, gold or bronze 10, green 10, grey or silver 6, purple or pink 4, orange or copper 3, brown 2; matt, glossy or metallic, a lighter belly; **each man his own head** (pt 2060, E-0625) **and his own tail**, below |
+| Dragonkin women | human skin of every shade, **clear on most** (pt 2097); horns on every one, in many shapes; **each woman her own tail**, in the horn's or hair's colour; skin and tails below |
 
 **Dragonkin heads** (pt 2060: "way too many have water dragon ears", "the dragon features should vary more"; E-0625). Planned for the whole table side by side; the shares are *Claude's* guide, the wishes the designer's.
 - **Dragon horns, never weird and never a goat's** ("in general dont make them have weird horns"; "way too many have that goat like horns", "thats not very dragon-ey"). One matched pair in one clean line: smooth, tapering to a sharp point, raked back from the brow or the back of the skull. They differ by length, weight, angle, straight or sabre-curved, finish (polished, matt, scaled base, faceted, scarred), colour and tips; a few have one tip snapped. Bull horns on about one in ten (the iron buyer's), a dozen antlers, half a dozen rams in the whole table. No ridges, rings or curls, which draw as a goat's; nothing forward or sideways, hooked, forked or crossing; no second pair, crown or halo; never the shape of a thing. The prompt says "dragon horns" (`write.py`).
@@ -221,6 +222,26 @@ Three hundred people of one race must be told apart at a glance, so each table s
 - **T-rex is the only dinosaur** ("only the trex one looks good. stick with just trex"): 6 men in the table; no other kind, "no weird headed ones". No teeth show when his mouth is closed: the look says "firm scaly lips that cover his teeth when his mouth is closed", never "big teeth".
 - **The bar** (the designer): the broadsword knight ("extremely hot"; charcoal horns, one snapped, a scarred eye, short jaw spines, a blunt square snout, crackled scales) and the river-freezing frost officer (flat blade-like horns rimmed in frost, a long hooked snout). Clear, simple shapes with weight; horns a matched pair, or one broken, never two different pairs ("weird horns").
 - **Wings** ("you can let some of them have wings too", "same for the dragon girls"): about 1 in 6, men and women, in the table's `wings` field: kind, colour, spread or folded.
+
+**Dragonkin tails and skin** (approved by the designer, pt 2097: "distribution looks good. approve"; pts 2085 to 2096). "their tails are all samey": every prompt had said "a thick dragon tail" or "a thick scaled tail", and the table's own tail never reached the picture. **So every prompt names that person's own tail.** Shares per 100, a guide, never a quota; the tail fits the person (crocodile ridges for a brute, a tuft for an eastern dragon).
+
+| Tail | Men | Women |
+|---|---|---|
+| spikes or plates along the top | 30 | 12 (small ones) |
+| blade, horn or hook tip | 14 | 16 |
+| flame, crystal, ice or glowing tip | 12 | 12 |
+| a fin along the top, or a fan of fins at the tip | 10 | 18 |
+| eastern: long, with a fur tuft or mane | 10 | 10 |
+| smooth | 10 | 26 |
+| ridged like a crocodile | 8 | 0 |
+| spade or arrow tip | 6 | 6 |
+| **Thickness** (follows four games, pt 2096): slim / medium / thick | 13 / 71 / 16 | 56 / 38 / 6 |
+
+- **Never** a club or spiked ball tip ("its going to be really weird on anthros") and never a short fat tail (pt 2087). The women's are long and clearly scaled, so she reads as a dragon and not a demon.
+- **Women's skin:** "many has scales on their skins/necks, those should not be too many", "or make it much less noticable" (pt 2083). Of 100 women: 70 clear skin with no scales, 25 a faint touch in one place (the temples or the hands) close to her skin colour, 5 one clear patch on a shoulder or forearm. None on the neck or chest.
+- **What stays:** the approved heads and horns of the men; the women's horns, colours, clothes and concepts ("the concepts look fine").
+
+**Where the kin mixes come from:** the 2025 fan votes of Tokyo Afterschool Summoners and Live A Hero for the men's animals and colours, and the tails of 45 dragons in those two, Arknights and Fate/Grand Order, set beside our shares on the page https://claude.ai/artifact/FkMTd8JsjgrLfrN4nzA98Z; the exact numbers in E-0553 `kinds/proposal.json`. **The wolfkin and catkin women stay as they are** ("the women are fine").
 
 ### Women: the rules of their tables (pt 1774)
 
