@@ -86,6 +86,10 @@ Drawn from the approved mock: `mock/frame.cjs` shoots one fixed week per company
 
 Also found: `buildings/<name>.jpg` is a sheet of four tiers, so the mock had shown four buildings squeezed into one; it now uses `-t3.jpg`.
 
+### Round 8: back on the mock, skills shown (pt 2155)
+
+The pictures wait. Level-up cards show the skills that rose (icon and new level); units whose second skill rose without a new level get a small row below. In the mock 70% of units have a second skill: about 3 level-ups and 1.7 lone skill rises a week. Fixed: a finished lesson raised a level without a card. In 4 (merc) and 9 (thrall) of 100 weeks the middle column is so full that some held-back people are left out.
+
 ## Verdict
 
 ## Next
