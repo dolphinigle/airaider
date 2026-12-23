@@ -104,6 +104,7 @@ The designer (2026-12-23), of "The Gold Flew Away" and "Beaten for the First Tim
 - **An event about {A} or {B} always says which kind of unit it is:** a trait, a past, a people, a mood, a disposition, a job, or what the two are to each other. "Any merc" is never enough. Test: give the story to a merc who is the opposite. If it reads as odd, the trigger is missing.
 - **The writer suggests extra triggers** where the story is better or truer for them: a season, a building, the land, a faction's mood. At most three in all, each easy to fit and each something the game knows ([events.md](events.md), "Every trigger"). Never man or woman, never two people in one place.
 - **The story needs nothing that the trigger does not name.** Snow needs winter in the trigger; the Shrine's priest needs the Shrine. If it is not worth a trigger, tell the story without it.
+- **An event that touches our thralls needs at least one thrall** ("things that have thrall effects require at least one thrall"): Terror up or down, the thralls' work or needs, or our thralls in the story. If no other trigger names a thrall, add "we have at least one thrall"; it does not count towards the three.
 - **An event with no trigger** is about nobody in particular, and comes from outside or from chance: a trader at the gate, a find on the road.
 - **All variants of one event share one trigger,** word for word; they differ in the people's sexes and in the story told ("we want all variants of an event to have the same triggers, since theyre split by genders").
 

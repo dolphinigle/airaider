@@ -239,6 +239,7 @@ A good trigger is **visible**: the unit's card already shows it, a chip or a fac
 | Trigger | The data |
 |---|---|
 | **Buildings** | one stands, its tier, a toggle on, a building dark (Prestige short) |
+| **We have at least one thrall** | needed by every event with an effect on thralls or with our thralls in its story (D-1103 point 2137); beside the three triggers, not one of them |
 | **Stock** | a good running low or out, a big pile |
 | **Needs** | a need met or short this week |
 | **Prestige** | a standing reached, a rung paid, the grace pool used |
