@@ -9,12 +9,12 @@ def put(k, im, size=None, q=84):
 Q1, Q3, Q4 = (Image.open(f'{S}/{n}.jpg').convert('RGB') for n in ('quest-1-selection', 'quest-3-early-board', 'quest-4-complications'))
 # posters: (picture, box), the gaps found by code (dark board between the papers)
 POST = {'robbers': (Q1, (8, 64, 338, 500)), 'crypt': (Q1, (347, 64, 672, 500)), 'mill': (Q1, (8, 512, 339, 862)), 'ember': (Q1, (347, 512, 671, 866)),
-        'frost': (Q4, (7, 60, 353, 532)), 'ash': (Q4, (7, 543, 349, 932)), 'pearl': (Q4, (358, 543, 707, 934)), 'den': (Q3, (374, 62, 738, 504)), 'barrow': (Q3, (742, 62, 1064, 504))}
+        'frost': (Q4, (7, 60, 353, 532)), 'ash': (Q4, (7, 543, 349, 932)), 'pearl': (Q4, (358, 543, 707, 934))}
 size = {}
 for k, (im, b) in POST.items():
     c = im.crop(b); size[k] = c.size; put(f'p/{k}', c, q=88)
-    w, h = c.size; put(f't/{k}', c.crop((int(w * .30), int(h * .20), int(w * .72), int(h * .40))), (150, 90))
-put('board', Q3.crop((10, 540, 1050, 930)), q=80)
+    w, h = c.size; put(f't/{k}', c.crop((int(w * .30), int(h * .245), int(w * .72), int(h * .415))), (150, 90))
+put('board', Q3.crop((10, 640, 1050, 930)), q=80)
 put('world', Image.open(f'{P}/map/world.jpg').convert('RGB'), (1800, 1200), 82)
 U = {'nia': 'elf-woman/elemental-magic', 'torv': 'wolfkin-man/polearm', 'sigrid': 'northerner-woman/weapon-and-shield', 'sten': 'northerner-man/survival', 'rusk': 'wolfkin-man/survival', 'odo': 'westerner-man/tailoring', 'kell': 'southerner-man/mining',
      'hesk': 'orc-man/smithing', 'mira': 'easterner-woman/alchemy', 'bram': 'westerner-man/crafting', 'mags': 'orc-woman/thrall-cooking', 'mako': 'southerner-man/thrall-cooking', 'dorn': 'orc-man/thrall-mining', 'grond': 'orc-man/thrall-melee'}

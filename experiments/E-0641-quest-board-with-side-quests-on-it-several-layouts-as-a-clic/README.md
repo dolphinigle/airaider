@@ -27,4 +27,4 @@ The accepted quest board (E-0615, `quest-1`, `quest-3`, `quest-4`) has only ques
 
 ## Result
 
-Waiting for the designer's pick.
+**Layout A, with the notes above the map** (point 2169): two rows hold the usual four; a third row lies over the map; nothing scrolls. `frame.py` makes the drawing's guide: the accepted board (E-0615 `FQBg`) with the mock's right column in it, for the same seven quests; `prompts/Q1.txt` redraws only that column, and the posters are kept from the accepted picture.
