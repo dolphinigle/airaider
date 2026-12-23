@@ -25,4 +25,4 @@ The designer on twenty finished pictures: "their tails are all samey. and many h
 
 - **Tails:** smooth 80, fins 52, blade or hook tip 48, spikes 37, flame or crystal tip 34, eastern tuft 32, spade 21; slim 171, medium 116, thick 17. No phrase twice, no job with one type three times. Twelve "horn tips" became "hook tips", so that nobody gets a real horn on the tail.
 - **Skin:** clear 214, a faint touch in one place 75, one clear patch 15; none on neck, chest or face.
-- Every prompt passes (304). Eight samples first, next to their old pictures.
+- Every prompt passes (304). Eight samples next to their old pictures (https://claude.ai/artifact/UQFW9Pnhop6GCd4VKdasAL): "theyre fine". The other 154 old pictures are set aside in `/mnt/work/airaider-splash/redo/` and the whole table is in the run.
