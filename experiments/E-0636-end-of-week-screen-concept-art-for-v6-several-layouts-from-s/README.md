@@ -96,6 +96,8 @@ Then (pt 2157): a skill that rose without a level-up is a smaller card in its ow
 
 At the top of the right column, only in a week with one: the quest (its picture, Won or Lost, the squad with injuries and weeks, gold and a prize) and the side quests done (goods, a lent merc or a captive, an arrow, the gold); the gold panel's flag row is their sum. Along the bottom, beside Next Week: every production building with its good and the week's net (made less used). Captives and held-back people stop at four, lone skill cards at five, then "…". The mock's squad stays home after an injury, so about 25% of weeks have no quest. All fits in 100 weeks of both companies, except one graph in one thrall week and a few of the last held-back or skill cards in the fullest weeks.
 
+Fixed right after: the nine building tiles were piled on one spot (a style name shared with the Newspaper view), which the fit checks did not see and Haiku's look did. `mock/overlap.cjs` now checks 100 weeks of both companies for tiles lying on each other.
+
 ## Verdict
 
 ## Next
