@@ -34,7 +34,7 @@ def write(only=(), keys=()):   # write id,id rest,talk: only those lines of thos
 def dot(s): s = s.strip().rstrip('.'); return s[0].upper() + s[1:] + '.'
 CELLS = [(0, 290), (297, 592), (599, 914), (921, 1216)]   # 216, 220, 235 and 220 of the real sheet's 1280, at the same figure size
 def template():
-    T = Image.open(S.TEMPLATE).convert('RGB'); o = Image.new('RGB', (1216, 1008), '#ff00ff'); d = ImageDraw.Draw(o); k = 1.5
+    T = Image.open(S.TEMPLATE).convert('RGB'); o = Image.new('RGB', (1216, 1008), '#ff00ff'); d = ImageDraw.Draw(o); k = 1.4
     for r in range(2):
         for c, (x0, x1) in enumerate(CELLS):
             m = T.crop((4, 60, 246, 316)); a = np.array(m).astype(int); b = ~((a[..., 0] > 200) & (a[..., 1] < 80) & (a[..., 2] > 200)); ys, xs = np.where(b); m = m.crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)); m = m.resize((round(m.width * k), round(m.height * k)), Image.LANCZOS)
@@ -48,7 +48,7 @@ def prompts():
         row = lambda k, x: f'''{('Top', 'Bottom')[k]} row, from input {k + 2}: adult {WHO[x['id']].strip().rstrip('.')}.
 First, sad. {dot(x['sad'])}
 Second, angry. {dot(x['angry'])}
-Third, surprised. {dot(x['surprised'])} Torn: {x['torn'].strip().rstrip('.')}.
+Third, struck by a blow and surprised, one eye squeezed shut, still holding what they carry. {dot(x['surprised'])} Torn, plain to see: {x['torn'].strip().rstrip('.')}.
 Fourth, celebrating. {dot(x['celebrate'])}'''
         open(f'{HERE}/prompts/{n}.txt', 'w').write(f'''Draw a 2D RPG sprite sheet, 1216 × 1008 pixels (76:63): two adults, one a row, four full-body pictures of each. Input 1 is the layout: draw its thin cyan lines and its cells as they are, and put the characters in place of the placeholder figures. The placeholder shows how tall the character is. Keep the cyan lines exactly where the layout has them, and leave free magenta on both sides of every figure. Input 2 is the splash of the character in the top row, input 3 of the one in the bottom row. Take the face, hair, build, colours, clothes and gear from the splash and leave its scenery out.
 {S.STYLE['proportions']} {S.STYLE['rendering']}

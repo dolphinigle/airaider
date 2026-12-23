@@ -2,9 +2,9 @@ Plan these people side by side, then write. Start from who each one is: their tw
 
 SAD: this person when the news is bad, standing, so that it never looks like rest. It plays in stories and after a lost quest. Some droop, some go quiet and still, some try to hide it; the sadness reads from the whole body.
 
-ANGRY: this person when somebody has crossed them. It plays in stories and arguments. Some roar, some go cold and hard; it reads as anger at a glance.
+ANGRY: this person when somebody has crossed them, their weapon upright or close to the body, since only the attack picture levels it. It plays in stories and arguments. Some roar, some go cold and hard; it reads as anger at a glance.
 
-SURPRISED: one picture for two moments, a blow landing in a fight and a sudden shock in a story. It comes from the right: the whole body is thrown back, off balance, eyes wide, mouth open. Their clothes have torn, the way a gacha game draws its damaged art: attractive, a little daring, and safe for work.
+SURPRISED: one picture for two moments, a blow landing in a fight and a sudden shock in a story. Something hits them from the right: the body takes it, a shoulder or the belly knocked back, the back bending, the knees giving way, one arm coming in close. The face shows pain and shock at once: one eye squeezed shut, the other wide, a gasp or gritted teeth. Each takes it in a different place and in their own way. Their clothes have torn in two or three big pieces that show from far away, such as a sleeve gone, a top burst open, half a skirt gone, the way a gacha game draws its damaged art: attractive, a little daring, and safe for work.
 
 CELEBRATE: this person's joy, for a won fight, good news or a feast. The biggest, happiest picture they have.
 

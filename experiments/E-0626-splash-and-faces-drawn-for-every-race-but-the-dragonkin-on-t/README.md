@@ -56,3 +56,5 @@ Then message the folder 3 session (E-0627) with what is done and what is still o
 - Old pictures of everyone redrawn are in `/mnt/work/airaider-splash/redo/`.
 - To start again after a stop: `bash resume.sh`; `python3 -B run.py state` counts. At the Codex limit tell the designer; the run retries every 20 minutes by itself.
 - **When the men are drawn:** tell the designer and make a page of them. **When all is drawn:** list the refused ones (10 so far, held, never reworded) and uncut faces, a page to look through, close this record, then tell the folder 3 session (E-0627, the 603 large-bulge men) that it may merge.
+
+**One picture replaced (point 2145, 2026-12-23).** `wolfkin-man/two-handed-heavy-5` is now Brec Heathflank's sheet from the designer's game, 1024 x 1024 (the run's are 1254), already transparent; `pics/` has it on magenta. The drawn one is kept in `/mnt/work/airaider-splash/replaced/`.

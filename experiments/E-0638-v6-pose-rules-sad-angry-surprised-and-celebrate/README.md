@@ -21,8 +21,12 @@ Idle, work, rest, leisure and talk are approved (E-0635, E-0637). The same metho
 
 ## Result
 
-Running.
+- **Writing.** First (`draft1/`): the reason was in the picture (a burnt fritter, a snapped blade), three sads knelt or sat, nearly everyone dropped something when surprised. The brief: the feeling without its reason, sad stands, what they carry stays with them.
+- **Surprised took three drawings.** Haiku readers who saw no words: "flung back, arms wide" read as startled in 12 of 12 and struck in none; "the body bends around a blow, one arm comes in" still startled; with **one eye squeezed shut** and "struck by a blow and surprised, still holding what they carry" seven of twelve read as struck or both, three as startled, two as bracing. The arms coming in also ended most of the trouble with the narrow cell. Tears: "two or three big pieces that show from far away" show on 12 of 12 (before, 7 of 12); chest and hips covered.
+- **Sad, angry, celebrate** read at a glance; no limb faults, no comic marks.
+- **Widths** (`page/edge.py`): sad has room to spare; angry and celebrate still touch a side now and then, with the figure 7% smaller (placeholder 1.4) and weapons upright. To settle on the full sheet: sad can give width, or the figures get a little smaller.
+- Artifact, first tab: [Sprite poses](https://claude.ai/artifact/AtwfpcjwkNTqdPjmhq4p8A).
 
 ## Verdict
 
-Open.
+Open: the designer has not judged it yet.
