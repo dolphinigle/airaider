@@ -1,5 +1,6 @@
 """The art table, the short form (D-1103 point 2072): the AI fills in only what the story leaves open, code adds the rest.
 python3 art_lean.py pick NAME N SEED  -> table/art/NAME-in.json (N events at random, one of each event's stories at random)
+python3 art_lean.py first NAME A B     -> the same from rows A to B of the first run's list (table/art/first.json)
 python3 art_lean.py write NAME        -> table/art/NAME.jsonl   (Opus medium, the whole table at once)
 python3 art_lean.py count NAME ; python3 art_lean.py prompts NAME PREFIX ID.. -> prompts/PREFIX-ID.txt"""
 import collections, json, random, re, sys, time
@@ -7,12 +8,14 @@ from llm import ask, lines
 import art_table as T
 AP = T.AP; load = T.load; D = T.T
 TONES = {'slice': 'Everyday people in an everyday moment.', 'middle': 'Attractive people in an ordinary moment, in clothes that flatter them.', 'hot': 'Very attractive people, sexy and showing skin, still safe for work.'}
-PEOPLE = ' Everyone is drawn as appealingly as the heroes of a popular fantasy gacha game, dressed for who they are, the work and the weather, and every face shows what that person feels right now.{others} Draw only adults between twenty and sixty years old, in the background too, with grown-up faces.'
+PEOPLE = ' Everyone is drawn as appealingly as the heroes of a popular fantasy gacha game, dressed for who they are, the work and the weather, and every face shows what that person feels right now.{others} Draw only adults between twenty and sixty years old, in the background too, with grown-up faces and full adult height and build.'
 ANIMAL = {'wolfkin': 'wolf', 'catfolk': 'cat', 'dragonkin': 'dragon'}
 def animal(x, kind): return ANIMAL[x] if x != 'wolfkin' or not kind or re.search('wol(f|ves)\\b', kind.lower()) else next((a for a in ('fox', 'jackal') if a in kind.lower()), 'dog')  # the wolfkin men are also dogs and foxes (point 2090)
 def beast(x, g, kind):  # a man is the whole animal, a woman has its ears and tail, or horns (point 2080)
     if g == 'man': return f'a scaled anthro dragonman, {kind}, with a snout, scales all over his face and body' if x == 'dragonkin' else f'a furry anthro {animal(x, kind)}man, {kind}, with a snout, fur all over his face and body'
-    return f'a woman with dragon horns and a dragon tail, {kind}' if x == 'dragonkin' else f'a woman with {"fox" if "fox" in kind else ANIMAL[x]} ears and a tail, {kind}'
+    if x == 'dragonkin': return 'a woman with ' + (kind if 'dragon' in kind else 'dragon horns and a dragon tail, ' + kind)
+    a, _, hair = kind.partition(', ')  # "tiger, orange hair": her ears and tail are said once (2026-12-23)
+    return f'a woman with {a} ears and a tail, {hair}' if hair and 'hair' not in a else f'a woman with {ANIMAL[x]} ears and a tail, {kind}'
 MANY = {'northerner': 'fair-skinned human', 'westerner': 'olive-skinned human', 'easterner': 'East Asian human', 'southerner': 'dark-skinned human', 'elf': 'elven', 'orc': 'orc'}
 def others(r, sex):  # the people behind, by the peoples the row names; [people, kind] for the beast peoples
     if not r['others']: return {'men': ' Anybody else near them is a man.', 'women': ' Anybody else near them is a woman.'}.get(sex, '')
@@ -26,24 +29,24 @@ def others(r, sex):  # the people behind, by the peoples the row names; [people,
 SYS = 'You are the art director of a fantasy RPG about a mercenary company, its mercs and its thralls. You choose how the pictures of its events look. A script then builds the prompt for an image model: it adds the story itself, the art style and what each people looks like.'
 RULES = f'''Choose the picture of every story below. The image model reads the story too, so never describe the scene again: fill in only what the story leaves open, in a few plain words, and leave the rest to the painter.
 
-You see the whole table at once. Vary the pictures across it: the places, the peoples and builds, the tones, the moods, the hours and the weather, the distance and the angle.
+You see the whole table at once. Vary the pictures across it: the places, the peoples and builds, the tones, the moods, the hours and the weather, the distance and the angle. Ids that differ only in the last number are the four stories of one event: give those four different people, places and views, so that they look like four different days.
 
 - "names": a fitting name for {{A}} and {{B}} where the story has them, else {{}}.
 - "place": what the place is, plainly ("a big castle kitchen").
-- "people": the main one to three, each [who they are, with their name if they have one; people; "man" or "woman"; build; kind]. Peoples: {', '.join(T.RACES)}: what the story or its trigger says, else whoever fits it naturally. Cast them as "The cast" below says. Builds: {', '.join(T.BUILDS['man'])} for men; {', '.join(T.BUILDS['woman'])} for women. The sexes as "who is in it" says. Everybody is a grown adult of ordinary size: never a child, never a giant. "kind" is for wolfkin, catfolk and dragonkin only, "" for everybody else: a few words, by "The cast" below: the animal and its colour for a wolfkin or catfolk man ("orange tiger", "black wolf", "German shepherd", "red fox"); the colour and the tail for a dragonkin man ("red dragon, tail with spikes along the top"); the hair, ears and tail for a wolfkin or catfolk woman ("black hair, black ears"); the hair, horns and tail for a dragonkin woman ("long red hair, ivory horns, slim red tail with a fin at the tip"). For a picture with no people, [].
+- "people": the main one to three, each [who they are, with their name if they have one ("Mateo, the farmer", never "{{A}}"); people; "man" or "woman"; build; kind]. Peoples: {', '.join(T.RACES)}: what the story or its trigger says, else whoever fits it naturally. Cast them as "The cast" below says. Builds: {', '.join(T.BUILDS['man'])} for men; {', '.join(T.BUILDS['woman'])} for women. The sexes as "who is in it" says. Everybody is a grown adult of ordinary size: never a child, never a giant. "kind" is for wolfkin, catfolk and dragonkin only, "" for everybody else: a few words, by "The cast" below: the animal and its colour for a wolfkin or catfolk man ("orange tiger", "black wolf", "German shepherd", "red fox"); the colour and the tail for a dragonkin man ("red dragon, tail with spikes along the top"); the animal, then only her hair, for a wolfkin or catfolk woman ("wolf, long black hair", "tiger, short orange hair", "cat, messy grey hair"); the hair, horns and tail for a dragonkin woman ("long red hair, ivory dragon horns and a slim red dragon tail with a fin at the tip"). For a picture with no people, [].
 - "others": which one to three peoples the people around them are, where the place would have others ("dragonkin" at the Dragon Throne's court; our own company is mixed); our pictures are lively, so name them wherever others would naturally be about (a yard, a hall, a kitchen, a market, a road, a camp, a tavern); [] only where the story has the main people alone. For the three beast peoples write [people, three or four different kinds] by the shares in "The cast", and none like a main person's: the painter picks from them, so that no two people behind are the same animal (["catfolk", "orange tiger, black panther, lion"], ["wolfkin", "grey wolf, husky, red fox"], ["dragonkin", "red, black, teal"]).
-- "tone": "slice" (everyday people, an everyday moment), "middle" (attractive people in an ordinary moment) or "hot" (attractive people showing skin). Your choice, as the story suits; a thrall's picture is never hot.
+- "tone": "slice" (everyday people, an everyday moment), "middle" (attractive people in an ordinary moment) or "hot" (attractive people showing skin). Your choice, as the story suits; use all three readily. A thrall's picture is never hot.
 - "mood": one or two words.
 - "hour": the time of day and the weather. Snow or autumn leaves only where the story or its trigger has them.
-- "view": two to six words ("close on the two faces", "wide, from the wall").
+- "view": two to six words ("close on the two faces", "wide, from the wall"). Where a story speaks of dung or droppings, choose a place and view that do not show them.
 
 The cast. You hand out the peoples over the whole table yourself. First see which stories already settle who somebody is; then give all the other places away so that the whole table comes out about like this. It is the aim for the table, never a reason to put somebody where the story makes them odd.
-- The nine peoples come up about equally often, each about one in nine of all the people, among the men and among the women; only orc women about half as often as the other women. Westerners and northerners are not the default: a farmer, a guard, a merchant or a thief is as readily a wolfkin, a dragonkin or an easterner. The same for the peoples in "others".
+- The nine peoples come up about equally often, each about one in nine of all the people, among the men and among the women; only orc women about half as often as the other women. Westerners and northerners are not the default: a farmer, a guard, a merchant or a thief is as readily a wolfkin, a dragonkin or an easterner. The same for the peoples in "others": count them too, wolfkin, catfolk and dragonkin stand behind as often as orcs, elves or any humans.
 - Catfolk men, of 100: orange tigers 20, lions 20, white tigers 13, black panthers 11, other tigers (black, golden, blue-grey) 10, snow leopards 10, house cats 8, leopards or jaguars 5, a lynx, puma or cheetah 3.
 - Wolfkin men, of 100: wolves 64 (grey 23, black 13, brown 12, white 9, red 4, golden 3), dogs 27 (mostly German shepherds and huskies, then Samoyeds and Dobermans, now and then a golden retriever, Rottweiler or Saint Bernard), foxes 9; very rarely a jackal.
 - Dragonkin men, of 100: red 22, black 18, blue or teal 15, white 10, gold 10, green 10, grey 6, purple 4, orange 3, brown 2. Their tails: spikes or plates along the top 30, a blade or hook tip 14, a flame, crystal or ice tip 12, fins 10, a long eastern tail with a fur tuft 10, smooth 10, ridged like a crocodile's 8, a spade tip 6; mostly of medium thickness.
 - Dragonkin women: any colour. Their tails, of 100: smooth 26, fins 18, a blade or hook tip 16, a flame, crystal or ice tip 12, small spikes 12, a fur tuft 10, a spade tip 6; long, slim or medium. Never a club at the tip of any tail.
-- Wolfkin and catfolk women: vary the colours in the same spirit.
+- Wolfkin and catfolk women: vary the animals and the hair in the same spirit.
 
 Write the cast first, one short line a story: its id, then each person as people, sex and kind. Look it over as a whole against the aim and mend it where one people or animal comes too often or not at all. Then write the pictures with that cast.
 
@@ -52,11 +55,17 @@ After the cast, one JSON line a story, in this order, and nothing after them:
 
 The stories:
 '''
+def row(e, i):
+    c = (e.get('cards') or [e])[i]; return dict(id=f"{e['id']}-{i + 1}", why='. '.join(filter(None, [e.get('row') or 'our fame has grown', e.get('thing'), e.get('needs')])), v=c.get('v'), who=c.get('who') or 'our people', title=c['title'], text=c['text'])
+def everything(): return [e for f in ('four', 'one', 'fame') for e in load(T.F + f + '.jsonl')]
+def save(name, out): json.dump(out, open(D + name + '-in.json', 'w'), ensure_ascii=False, indent=1); print(len(out))
 def pick(name, n, seed):
-    R = random.Random(seed); E = R.sample([e for f in ('four', 'one', 'fame') for e in load(T.F + f + '.jsonl')], n); out = []
-    for e in E:
-        C = e.get('cards') or [e]; i = R.randrange(len(C)); out.append(dict(id=f"{e['id']}-{i + 1}", why='. '.join(filter(None, [e.get('row') or 'our fame has grown', e.get('thing'), e.get('needs')])), v=C[i].get('v'), who=C[i].get('who') or 'our people', title=C[i]['title'], text=C[i]['text']))
-    json.dump(out, open(D + name + '-in.json', 'w'), ensure_ascii=False, indent=1); print(len(out))
+    R = random.Random(seed); save(name, [row(e, R.randrange(len(e.get('cards') or [e]))) for e in R.sample(everything(), n)])
+def first(name, a, b):  # the rows a to b of the first run's list
+    E = {e['id']: e for e in everything()}; save(name, [row(E[x['id'].rsplit('-', 1)[0]], int(x['id'].rsplit('-', 1)[1]) - 1) for x in json.load(open(D + 'first.json'))[a:b]])
+def fours(name, a, b, size=25):  # the events a to b of the first run's list that have four stories, all four of each, 25 events a table -> NAME-1, NAME-2 ..
+    E = {e['id']: e for e in everything() if len(e.get('cards') or []) == 4}; ids = [i for i in (x['id'].rsplit('-', 1)[0] for x in json.load(open(D + 'first.json'))) if i in E][a:b]
+    for t in range(0, len(ids), size): save(f'{name}-{t // size + 1}', [row(E[i], k) for i in ids[t:t + size] for k in range(4)])
 def write(name):
     E = json.load(open(D + name + '-in.json')); t0 = time.time()
     t, tok = ask(SYS, RULES + '\n'.join(f"{e['id']} | {e['why']} | who is in it: {e['who']} | {e['title']}: {e['text']}" for e in E), 'medium', 3000, writes=False); R = lines(t)
@@ -64,13 +73,17 @@ def write(name):
 def count(name):
     R = load(D + name + '.jsonl'); P = [p for r in R for p in r['people']]; C = lambda it: dict(collections.Counter(it).most_common(20))
     print(len(R), 'pictures', len(P), 'people'); print('tone', C(r['tone'] for r in R)); [print(s, C(p[1] for p in P if p[2] == s), C(p[3] for p in P if p[2] == s)) for s in ('man', 'woman')]
-    print('kinds', *(f'{x} {g}: ' + ', '.join(p[4] for p in P if p[1] == x and p[2] == g) for x in ANIMAL for g in ('man', 'woman')), sep='\n  '); print('others', C(str(x) for r in R for x in r['others']), sum(not r['others'] for r in R), 'alone'); print('mood', C(r['mood'] for r in R)); print('hour', C(next(iter(re.findall('dawn|sunrise|morning|noon|midday|afternoon|dusk|sunset|evening|night', r['hour'].lower())), '?') for r in R))
+    print('kinds', *(f'{x} {g}: ' + ', '.join(p[4] for p in P if p[1] == x and p[2] == g) for x in ANIMAL for g in ('man', 'woman')), sep='\n  '); print('others', C(o if isinstance(o, str) else o[0] for r in R for o in r['others']), sum(not r['others'] for r in R), 'alone', *(f"{x}: " + ' / '.join(o[1] for r in R for o in r['others'] if o[0] == x) for x in ANIMAL), sep='\n  '); print('mood', C(r['mood'] for r in R)); print('hour', C(next(iter(re.findall('dawn|sunrise|morning|noon|midday|afternoon|dusk|sunset|evening|night', r['hour'].lower())), '?') for r in R))
+def who_is(t, names):  # "{A}, the merc Mateo" -> "the merc Mateo"; "{A}, the merc" -> "Mateo, the merc"
+    m = re.search(r'\{([AB])\}[,:]? *', t)
+    if not m: return t
+    n = names.get(m[1], ''); rest = t.replace(m[0], '').strip(' ,'); return rest if n in rest and rest else f'{n}, {rest}'.strip(' ,')
 def prompts(name, pre, ids):
     S = {e['id']: e for e in json.load(open(D + name + '-in.json'))}
     for r in load(D + name + '.jsonl'):
         if r['id'] not in ids: continue
-        e = S[r['id']]; sex = {1: 'men', 2: 'women'}.get(e['v'], 'men and women'); look = lambda p: beast(p[1], p[2], p[4]) if p[1] in ANIMAL else 'an orc %s with green skin' % p[2] if p[1] == 'orc' else AP.SEEN[p[1]].format(g=p[2])
+        e = S[r['id']]; sex = {1: 'men', 2: 'women'}.get(e['v'], 'men and women'); r['people'] = [[who_is(p[0], r['names']), *p[1:]] for p in r['people']]; look = lambda p: beast(p[1], p[2], p[4]) if p[1] in ANIMAL else 'an orc %s with green skin' % p[2] if p[1] == 'orc' else AP.SEEN[p[1]].format(g=p[2])
         who = 'The people: ' + '; '.join(f'{p[0]}: {look(p)}, {p[3]} build' for p in r['people']) + '. ' + TONES[r['tone']] + PEOPLE.format(sex=sex, others=others(r, sex)) if r['people'] else 'No people in the picture.'
         open(f"prompts/{pre}-{r['id']}.txt", 'w').write('\n\n'.join([AP.FRAME, AP.text(dict(title=e['title'], text=e['text'], names=r['names'])), f"The place: {r['place']}.", who + ' ' + AP.look(r), AP.STYLE]) + '\n')
 if __name__ == '__main__':
-    a = sys.argv; {'pick': lambda: pick(a[2], int(a[3]), int(a[4])), 'write': lambda: write(a[2]), 'count': lambda: count(a[2]), 'prompts': lambda: prompts(a[2], a[3], a[4:])}[a[1]]()
+    a = sys.argv; {'fours': lambda: fours(a[2], int(a[3]), int(a[4])), 'first': lambda: first(a[2], int(a[3]), int(a[4])), 'pick': lambda: pick(a[2], int(a[3]), int(a[4])), 'write': lambda: write(a[2]), 'count': lambda: count(a[2]), 'prompts': lambda: prompts(a[2], a[3], a[4:])}[a[1]]()
