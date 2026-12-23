@@ -507,4 +507,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0626](E-0626-splash-and-faces-drawn-for-every-race-but-the-dragonkin-on-t/) | Splash and faces drawn for every race but the dragonkin, on the Codex subscription | lab | running |  | 2026-12-23 |
 | [E-0627](E-0627-large-bulge-men-splash-pilot-ten-of-the-603-held-men-drawn-w/) | Large-bulge men splash pilot: ten of the 603 held men drawn with the bulge line | lab | running |  | 2026-12-23 |
 | [E-0628](E-0628-v6-sprite-sheet-demo-six-units-the-fourteen-v6-frames-writte/) | v6 sprite sheet demo: six units, the fourteen v6 frames written by an Opus writer and drawn from their splashes | lab | running |  | 2026-12-23 |
+| [E-0629](E-0629-catkin-men-each-given-the-cat-that-suits-him/) | Catkin men, each given the cat that suits him | lab | running |  | 2026-12-23 |
 <!-- index:end -->

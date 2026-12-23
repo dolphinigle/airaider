@@ -1,0 +1,67 @@
+"""E-0629: the catkin men move to the approved mix (D-1103 point 2092). cast.json: one Opus agent read all 304 side by side and chose every cat.
+  count    the mix, and the jobs that repeat a cat
+  write    Opus low, 14 a call: every line of a changed man that names his old coat  -> raw/w-*.json
+  check    old cats, twins, names, lengths
+  save     into the table's rows and E-0620's batches (text swapped in place, nothing else touched)"""
+import collections, concurrent.futures as cf, glob, json, os, re, sys, importlib.util
+H = os.path.dirname(os.path.abspath(__file__)); X = H + '/..'; W = glob.glob(X + '/E-0620-*')[0]; ROWS = sorted(glob.glob(X + '/E-0564-*/tables/catkin-man/rows/*.json')); BAT = sorted(glob.glob(W + '/catkin-man-*/batches/*.json'))
+A = sys.argv; sys.argv = ['x', 'catkin-man', 'merc']; sp = importlib.util.spec_from_file_location('w20', W + '/write.py'); W20 = importlib.util.module_from_spec(sp); sp.loader.exec_module(W20); sys.argv = A; P = W20.P
+R = {x['id']: x for f in ROWS for x in json.load(open(f))}; L = {x['id']: x for f in BAT for x in json.load(open(f))}
+OLD = dict(re.findall(r'^(\S+) \|.*? \| now: (.*?), (?:not )?drawn \| face now', open(H + '/men.txt').read(), re.M)); DR = json.load(open('/tmp/claude-1000/s/317845200126/scratchpad/cat/drawn.json')) if not os.path.exists(H + '/drawn.json') else json.load(open(H + '/drawn.json'))
+GOAL = {'orange tiger': 61, 'lion': 61, 'white tiger': 40, 'black panther': 33, 'other tiger': 30, 'snow leopard': 30, 'house cat': 24, 'leopard or jaguar': 15, 'lynx': 5, 'puma or cheetah': 4}
+C = json.load(open(H + '/cast.json')) if os.path.exists(H + '/cast.json') else {}; NEW = [i for i in R if i in C and C[i]['note']]
+RF = ('name', 'twist', 'expression', 'face', 'bodyText', 'mark', 'clothingSubtype', 'clothes', 'kit', 'variant', 'work', 'lowerGarment', 'keepsake'); LF = ('plan', 'pose', 'out', 'kit', 'look', 'faces')
+WORD = {'orange tiger': 'tiger', 'white tiger': 'tiger', 'other tiger': 'tiger', 'lion': 'lion', 'black panther': 'panther', 'snow leopard': 'snow leopard', 'house cat': r'cat|tabby|calico|siamese', 'leopard or jaguar': 'leopard|jaguar', 'lynx': 'lynx', 'puma or cheetah': 'puma|cougar|cheetah'}
+def count():
+    assert set(C) == set(R), set(C) ^ set(R); n = collections.Counter(x['cat'] for x in C.values()); print({k: (n[k], g) for k, g in GOAL.items()}, set(n) - set(GOAL))
+    kind = lambda i: 'thrall' if R[i]['kind'] == 'thrall' else 'worker' if 'work skill' in R[i]['job'] else 'fighter'
+    for k in ('fighter', 'worker', 'thrall'): print(k, collections.Counter(C[i]['cat'] for i in R if kind(i) == k).most_common())
+    print('change', len(NEW), 'drawn', sum(i in DR['drawn'] for i in NEW), 'of them bulge', sum(i in DR['bulge'] for i in NEW), '| same kind but noted', [(i, OLD[i], C[i]['cat']) for i in NEW if OLD[i] == C[i]['cat']], '| other kind, no note', [i for i in R if OLD[i] != C[i]['cat'] and not C[i]['note'] and not (OLD[i] in ('lynx', 'puma or cheetah'))])
+    J = collections.defaultdict(list); [J[R[i]['kind'] + ' ' + R[i]['group']].append(C[i]['cat']) for i in R]; print('jobs with a cat three times or more', {j: v for j, v in J.items() if max(collections.Counter(v).values()) > 2})
+S = f'''You edit the finished characters of {P.WORLD}: catkin men, furry anthro cats, all grown, handsome men. Each of these was given another cat because it suits him better ("cat", "coat"). Write the new cat into his lines. Everything else about him stays word for word: who he is, his job, build, clothes, pose, place, mood, eye colour, scars and marks.
+- "face": the same kind of sentence and length as the old one: the cat's kind ("a broad adult orange tiger's face"), his fur, muzzle, nose, ears, eyes, whiskers or cheek ruffs, and his head hair, or "no head hair". Shapes follow the cat: a tiger, lion, panther or snow leopard has a strong, broad, masculine muzzle and rounded ears; never a dainty kitten face. A lion has a mane.
+- "bodyText": as it was, with the new fur, chest and tail (a lion's tufted, a tiger's ringed, a snow leopard's very long and thick).
+- "look": the painter's line, read after "a furry anthro tiger:" (or lion, panther and so on), under 30 words: the coat with its pattern and the muzzle and chest colour first, then the hair or mane, eyes, and his bold mark if he had one. No build, no clothes.
+- Every other field you are given: send it back only if it names or shows the old cat (its name, fur colour, coat, spots, tufts, tail). "name": keep it unless it names the old cat; then change only that word ("Catkin leopard court harpist" becomes "Catkin lion court harpist") or leave the word out. Do not add the cat to a name that had none.
+- "faces" (neutral, happy, angry, shocked): only if one names a part or colour he no longer has.
+Reply with one JSON object per man, in this order, each on ONE line: {{"id", "row": {{"face", "bodyText", and any other changed table field}}, "splash": {{"look", and any other changed splash field}}}}.'''
+def send(i): return json.dumps(dict(id=i, cat=C[i]['cat'], coat=C[i]['note'], was=OLD[i], row={k: R[i][k] for k in RF if R[i].get(k)}, splash={k: L[i][k] for k in LF if L[i].get(k)}), ensure_ascii=False)
+def bad(x):
+    i = x['id']; w = WORD[C[i]['cat']]; r, l = x['row'], x['splash']; e = []
+    if not {'face', 'bodyText'} <= set(r) or set(r) - set(RF) or 'look' not in l or set(l) - set(LF): return ['fields']
+    if not re.search(w, r['face'], re.I): e.append('face does not name the cat')
+    if len(l['look'].split()) > 38: e.append('look long')
+    if C[i]['cat'] == 'lion' and not ('mane' in r['face'] and 'mane' in l['look']): e.append('no mane')
+    if len(l.get('faces', [1] * 4)) != 4: e.append('faces')
+    if re.search(r'\b(kitten|cub|boy|childlike|cute|dainty|elderly)\b', json.dumps([r['face'], l['look']]), re.I): e.append('young')
+    return e
+def write():
+    os.makedirs(H + '/raw', exist_ok=True); todo = [i for i in NEW if not os.path.exists(f'{H}/raw/w-{i}.json')]; N = -(-len(todo) // 14); B = [todo[n::N] for n in range(N)]
+    def one(b):
+        def go():
+            r = P.lastjson(P.ask(S, '\n'.join(map(send, b)), effort='low', writes=False)[0], len(b)); assert [x['id'] for x in r] == b, 'ids'; q = {x['id']: bad(x) for x in r if bad(x)}; assert not q, q; return r
+        for x in P.tries(go, 'write ' + b[0]): json.dump(x, open(f'{H}/raw/w-{x["id"]}.json', 'w'), ensure_ascii=False)
+    with cf.ThreadPoolExecutor(5) as e: list(e.map(one, B))
+def got(): return {i: json.load(open(f'{H}/raw/w-{i}.json')) for i in NEW}
+def check():
+    G = got(); cats = r'lynx|puma|cougar|cheetah|tabby|calico|siamese|house ?cat|panther|snow leopard|leopard|jaguar|lion(?!s?-)|tiger|ginger|tuxedo'
+    for i, x in G.items():
+        r, l = {**R[i], **x['row']}, {**L[i], **x['splash']}; w = WORD[C[i]['cat']]
+        for k in list(RF) + ['L.' + q for q in LF]:
+            v = l.get(k[2:]) if k.startswith('L.') else r.get(k); m = [y for y in re.findall(cats, json.dumps(v, ensure_ascii=False).lower()) if not re.search(w, y)] if v else []
+            if m: print('OLD?', i, C[i]['cat'], k, m, '|', json.dumps(v, ensure_ascii=False)[:200])
+        for k, v in list(x['row'].items()) + [('L.' + k, v) for k, v in x['splash'].items()]:
+            if k not in ('face', 'bodyText', 'L.look') and v != (L[i].get(k[2:]) if k.startswith('L.') else R[i].get(k)): print('CHG', i, k, '|', L[i].get(k[2:]) if k.startswith('L.') else R[i].get(k), '->', v)
+    n = collections.Counter({**R[i], **G.get(i, {'row': {}})['row']}['name'] for i in R); print('same name', [k for k, v in n.items() if v > 1])
+def swap(files, new):
+    hit = 0
+    for f in files:
+        s = open(f).read(); d = json.loads(s); t = '\n' + s if False else s
+        for x in d:
+            for k, v in new.get(x['id'], {}).items(): x[k] = v
+            hit += x['id'] in new
+        ind = 1 if s.startswith('[\n {') else 0; o = json.dumps(d, indent=ind, ensure_ascii=False); o += '\n' if s.endswith('\n') else ''; assert json.dumps(json.loads(s), indent=ind, ensure_ascii=False) + ('\n' if s.endswith('\n') else '') == s, ('format', f)
+        if o != s: open(f, 'w').write(o)
+    assert hit == len(new), (hit, len(new))
+def save(): G = got(); swap(ROWS, {i: x['row'] for i, x in G.items()}); swap(BAT, {i: x['splash'] for i, x in G.items()}); print(len(G), 'saved')
+if __name__ == '__main__': {'count': count, 'write': write, 'check': check, 'save': save}[sys.argv[1]]()
