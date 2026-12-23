@@ -103,7 +103,7 @@ const TIP = {
 };
 let ti = null, lastP = null; const idea = B => ti && !B.kind;
 // rounds 3 and 4: drawn pictures of the tiles in the room, no interface; round 4's are stages, SLOTS (slots.js) says where a work sprite stands in each
-const LOOK = [['kit', 'Beds in the ground'], ['5-fields', 'Fields in rows'], ['6-terraces', 'Terraces'], ['7-blocks', 'Blocks of land'], ['1-floor', 'Set in the floor'], ['2-trays', 'Little models']]; let look = 'kit', count = 24, man = .9;
+const LOOK = [['kit', 'Beds in the ground'], ['5-fields', 'Fields in rows'], ['6-terraces', 'Terraces'], ['7-blocks', 'Blocks of land'], ['1-floor', 'Set in the floor'], ['2-trays', 'Little models']]; let look = null, count = 24, man = .9;
 const crews = {}, spriteAt = (key, w, i, u) => { const s = SLOTS[key], [x, y] = s.at[i], h = s.h; return `<span class="wsp" style="left:${x - h * .625}px;top:${y - h * .983}px;width:${h * 1.25}px;height:${h}px;--d:${-(i * 37 % 100) / 100}s"><i class="wsh" style="width:${h * .5}px;height:${h * .09}px"></i><img src="${KP[`spr/${u}-a`]}" alt=""><img class="wf2" src="${KP[`spr/${u}-b`]}" alt=""></span>`; };
 // the kit: an empty backdrop and one cut-out plot a good, laid out by code for any count; KIT (slots.js) holds the free ground and how much of a cut-out is the square itself, BOX where a worker's two frames lie in their picture
 const kitTiles = {};
