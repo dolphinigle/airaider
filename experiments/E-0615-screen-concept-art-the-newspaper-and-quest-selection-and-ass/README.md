@@ -140,4 +140,4 @@ Accepted after twelve rounds (pt 2033): the paper's three example weeks (PFA2 qu
 
 ## Next
 
-Done: the finals are THE final concept art for the paper and the quest screens (pt 2056), in `docs/img/concept-art/screens/` and concept-art.md section 5. The interface pass after all the concept art (pt 1961) takes them up.
+Done: the finals are THE final concept art for the paper and the quest screens (pt 2056), in `docs/img/concept-art/screens/` and concept-art.md section 5. The interface pass after all the concept art (pt 1961) takes them up. Round 13 (comments on the news) is accepted (pt 2167) and replaces paper-1, paper-2 and paper-4 there; the quest screens are to be redone with side quests (pt 2160).

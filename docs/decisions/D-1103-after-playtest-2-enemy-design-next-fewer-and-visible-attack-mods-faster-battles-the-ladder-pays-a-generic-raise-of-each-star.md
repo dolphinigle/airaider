@@ -4104,3 +4104,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2164. **End-of-week quest summary: no "Won", an MVP instead (2026-12-23, the designer, on E-0636).** Verbatim: "remove the \"won\" from quest" / "instead add MVP to one of the units". *Claude's reading:* a lost quest keeps its "Lost" mark, since nothing else would show it; the MVP is v5's homecoming rule (most damage dealt plus HP given, with two or more mercs).
 
 2166. **The end-of-week screen's content is settled; mercs comment on the quest too; now the picture (2026-12-23, the designer, on E-0636).** Verbatim: "the end of week is good now. mercs can comment on quests too. otherwise good, i think go ahead and draw it". *Claude's reading:* one of the squad comments under the quest (the injured one first), inside the four comments a week.
+
+2167. **The end-of-week pictures and the paper with comments are accepted (2026-12-23, the designer; E-0636 round 10, E-0615 round 13).** Verbatim: "allg ood", to the question whether the look is right, with the small mistakes listed to be fixed and all five saved as final concept art, then the quest screens with side quests.

@@ -2,10 +2,10 @@
 id: E-0636
 title: End-of-week screen concept art for v6: several layouts from scratch
 date: 2026-12-23
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Which end-of-week screen, designed from scratch, tells the player what matters about the week and nothing else?
-verdict:                  # one line, filled in when done: the answer
+verdict: the settled mock and two pictures (pt 2167), what the week changed and no advice, few words  # one line, filled in when done: the answer
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -110,4 +110,8 @@ Shown on the mock page's Pictures tab (`page-r10.py`), waiting for the designer.
 
 ## Verdict
 
+Accepted (pt 2167): the clickable mock's content and the two pictures RAM and RAT, now `docs/img/concept-art/screens/week-1-merc-company.jpg` and `week-2-thrall-company.jpg`, with the screen's rules in [concept-art.md](../../docs/design/concept-art.md) section 5. The small drawing slips listed in round 10 were left in. Lessons: drawn layouts were judged uninformative twice, while a clickable mock with 100 weeks of made-up play settled the content in an evening; a screen's words can mostly become pictures if a fresh reader checks it cold; a fit check does not see tiles piled on each other (`mock/overlap.cjs`); draw from a screenshot of the mock and compare every number of the prompt with it by code.
+
 ## Next
+
+The quest screens again with side quests on them (pt 2160), then the building screen (pt 2149).
