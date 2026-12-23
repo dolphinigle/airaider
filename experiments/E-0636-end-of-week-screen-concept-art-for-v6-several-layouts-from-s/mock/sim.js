@@ -183,6 +183,11 @@ function create(seed, kind = 'merc') {
     const wasT = s.tot || {}, tot = (s.tot = {}), mean = (key, us, T) => { if (!us.length) return null; const now = (tot[key] = r1(sum(us.map(u => shown(u.morale, u.thrall))) / us.length)), l = T.findIndex((x, i) => i > 1 && x > now); return { now, d: wasT[key] == null ? 0 : r1(now - wasT[key]), next: l < 0 ? null : T[l], lvl: l }; };
     const mood = { morale: mean('morale', s.units.filter(u => !u.thrall), MOR), terror: own ? mean('terror', s.units.filter(u => u.thrall), TER) : null };
 
+    // the last ten weeks of each, for its graph; the company's weeks before the mock starts are filled in
+    const past = (s.past ??= {}), keep = (k, v) => { const a = (past[k] ??= Array.from({ length: 6 }, (_, i) => r1(v * (0.72 + 0.045 * i + 0.03 * hash(k + i))))); a.push(v); if (a.length > 10) a.shift(); return a.slice(); };
+    for (const k of ['morale', 'terror']) if (mood[k]) mood[k].hist = keep(k, mood[k].now);
+    const preHist = keep('pre', r1(s.prestige));
+
     // trouble, by its root: a good running out, with why, what it does, and a fix
     const trouble = [], low = {};
     for (const w of WP) if (w.good) {
@@ -220,7 +225,7 @@ function create(seed, kind = 'merc') {
     trouble.sort((x, y) => y.rank - x.rank);
 
     const record = wk > 20 && net > s.best; if (net > s.best) s.best = net;
-    s.report = { week: wk, season: season(wk), gold: { net, now: s.gold, quest, won, trade, caps, wages, heal, spent, hist: s.hist.gold.slice(), record }, prestige: { now: Math.floor(s.prestige), gain: r1(pGain), next: s.prize, prizeIn, prize },
+    s.report = { week: wk, season: season(wk), gold: { net, now: s.gold, quest, won, trade, caps, wages, heal, spent, hist: s.hist.gold.slice(), record }, prestige: { hist: preHist, now: Math.floor(s.prestige), gain: r1(pGain), next: s.prize, prizeIn, prize },
       ups, skillUps, soon, stuck, mood, trouble, control, captives: own ? { work: r1(hallWork), handler: s.units.find(u => u.job === 'hall').id, list: s.pens.map(c => ({ ...c })), sold } : null, low, made: Object.fromEntries(WP.map(w => [w.id, r1(made[w.id])])), last: Object.fromEntries(WP.map(w => [w.id, r1(before.made[w.id] || made[w.id])])), can: Object.fromEntries(WP.map(w => [w.id, r1(can[w.id])])), lack, moment };
     return s.report;
   }
