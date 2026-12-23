@@ -54,7 +54,7 @@ The v6 pose rules start from the concept art, not from v5 (D-1103 point 2118). T
 
 - The designer: the carpenter is weird (his pair ran backwards: saw driven down, then pulled out), and a grey block stands by the shortbow guardian. The brief now says the first work picture starts the action and the second is the same action finished. The writer wrote the work again for the two backward pairs only (carpenter: a wood plane from his belly to the plank's far end; pit champion: the pinch held high, then dropped in the pan); the other ten keep their words.
 - The station box is out of the layout picture (rewording the prompt alone was never tested). Sheets 4 and 6 drawn again, 71 and 63 seconds; the other four sheets are round 4's, drawn with the old layout.
-- Haiku check of the four redrawn characters: running, result to be added here.
+- Haiku check of the four redrawn characters: all four pairs read as the action finished, no grey block, nothing cut off, no limb faults, the recruit reads as a grown woman. Still open: the archer's robe is closed in work A and open in work B (every round so far).
 
 ## Verdict
 
