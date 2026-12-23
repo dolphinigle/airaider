@@ -11,13 +11,12 @@ SYSTEM = '''You pose finished characters of airaider, a turn-based medieval-fant
 
 ''' + RULES + '''
 The fields:
-- "who": the people they come from, man or woman, and the build, 5 to 12 words. The painter takes the rest from the splash.
-- "idle": 8 to 16 words.
-- "work": what they are doing and at what, 6 to 14 words.
-- "a" and "b": the start and the end of that one movement, 3 to 9 words each, far enough apart to tell as black shapes, and b leads back to a.
-- "other": who the silhouette is, 1 to 3 words without "a" or "the", or "" when they work alone.
+- "who": the people they come from, man or woman, the build, and the two or three things that make them recognisable at this size (hair or fur, the main garment and its colour), 15 to 25 words.
+- "idle": 12 to 20 words.
+- "a" and "b": the start and the end of one work movement, 12 to 20 words each. "a" names the job's one station or thing and what they are doing with it; "b" shows the same hands on the same thing at the other end, far enough apart to tell as black shapes, and leads back to a.
+- "other": who the silhouette is, a grown adult of the same gender as the character, 1 to 3 words without "a" or "the", or "" when they work alone.
 Attractive, confident adults, safe for work.'''
-F = ['who', 'idle', 'work', 'a', 'b', 'other']
+F = ['who', 'idle', 'a', 'b', 'other']
 def write():
     rows = []
     for s in UNITS:
@@ -28,7 +27,7 @@ def write():
         for x in r: assert all(x.get(f) for f in F if f != 'other') and not re.search(r'crotch|bulge|genital', json.dumps(x), re.I), x['id']
         return r
     r = P.tries(go, 'poses'); json.dump(r, open(HERE + '/poses.json', 'w'), indent=1, ensure_ascii=False)
-    for x in r: print(x['id'], '|', x['who'], '\n  I:', x['idle'], '\n  W:', x['work'], '| A:', x['a'], '| B:', x['b'], '| other:', x['other'])
+    for x in r: print(x['id'], '|', x['who'], '\n  I:', x['idle'], '\n  A:', x['a'], '\n  B:', x['b'], '| other:', x['other'])
 def dot(s): s = s.strip().rstrip('.'); return s[0].upper() + s[1:] + '.'
 CELLS = [(0, 336), (342, 808), (814, 1280)]
 def template():
@@ -46,14 +45,14 @@ def prompts():
         U = L[i:i + 2]; n = f'sheet-{i // 2 + 1}'; [S.cut(x['id']) for x in U]; J[n] = [W + '/in/template.png'] + [f"{W}/raw/inputs/{Q8(x['id'])}.png" for x in U]
         row = lambda k, x: f'''{('Top', 'Bottom')[k]} row, from input {k + 2}: adult {x['who'].strip().rstrip('.')}.
 Left, idle. {dot(x['idle'])}
-Middle, at work. {dot(x['work'])} {dot(x['a'])}
+Middle, at work. {dot(x['a'])}
 Right, the same work, the other end of the movement. {dot(x['b'])}'''
-        sil = [x['other'].strip() for x in U if x['other'].strip()]
-        open(f'{HERE}/prompts/{n}.txt', 'w').write(f'''Draw a 2D RPG sprite sheet, 1280 × 1008 pixels (80:63): two adults, one a row, three full-body pictures of each. Input 1 is the layout: draw its thin cyan lines and its cells as they are, and put the figures in place of the placeholders; a grey box marks the place of the work station. Input 2 is the splash of the character in the top row, input 3 of the one in the bottom row. Take the face, hair, build, colours, clothes and gear from the splash and leave its scenery out.
+        sil = [f"The {x['other'].strip()} is a grown adult {'woman, with a full womanly figure' if 'woman' in x['id'].split('/')[0] else 'man, broad and muscular'}, as tall as {'her' if 'woman' in x['id'].split('/')[0] else 'him'} when standing, drawn as a flat dark grey silhouette." for x in U if x['other'].strip()]
+        open(f'{HERE}/prompts/{n}.txt', 'w').write(f'''Draw a 2D RPG sprite sheet, 1280 × 1008 pixels (80:63): two adults, one a row, three full-body pictures of each. Input 1 is the layout: draw its thin cyan lines and its cells as they are, and put the figures and their work station in place of the grey placeholders. Input 2 is the splash of the character in the top row, input 3 of the one in the bottom row. Take the face, hair, build, colours, clothes and gear from the splash and leave its scenery out.
 {S.STYLE['proportions']} {S.STYLE['rendering']}
 {row(0, U[0])}
 {row(1, U[1])}
-Across a row the face, clothes and size stay the same. Both characters are turned to the right in three-quarter view, feet on the floor line of the layout. From the middle picture to the right one the feet and the work station stay in place.{f" The {' and the '.join(sil)} {'is' if len(sil) == 1 else 'are'} drawn as a flat dark grey silhouette." if sil else ''}
+Across a row the face, clothes and size stay the same. Both characters are turned to the right in three-quarter view, feet on the floor line of the layout. From the middle picture to the right one the feet and the work station stay in place.{''.join(' ' + z for z in sil)}
 Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes. Every figure fits inside its own cell with a clear margin all around. The cells hold only the people, their gear and their work station; the game adds sparks, dust and steam later.
 Background: solid uniform vivid magenta #FF00FF edge to edge behind every sprite, no magenta on any character.
 ''')

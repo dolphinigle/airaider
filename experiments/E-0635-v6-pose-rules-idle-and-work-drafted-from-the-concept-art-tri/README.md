@@ -43,9 +43,16 @@ The v6 pose rules start from the concept art, not from v5 (D-1103 point 2118). T
 
 - Six sheets drawn, 64 to 91 seconds. A Haiku reader: every job reads; ten of twelve pairs are clearly two ends of one movement, two are weaker (the pit champion's scales, the dragonkin's saw); stations stay in place; no extra or missing limb seen (the dragonkin's arms could not be confirmed). Small drifts: the archer's robe opens more in work B, the butcher's haunch turns to slices.
 
+### Round 4: middle length, adult silhouettes (point 2132)
+
+- One full sentence of 12 to 20 words a picture, with the mood and one touch of their own; about 20 words of recognisable looks. First writing used similes and unseeable touches ("whispering its doom"); a line "every word is something the eye can see" removed most (two similes remain). Silhouettes: a fixed line per second person (grown adult, the worker's gender, full build, as tall as the worker).
+- Six sheets, 62 to 94 seconds. Two Haiku readers on the eight silhouettes: all adult, all the right gender; one noted that the shield recruit is slim and squatting, the least certain of them. A third on the twelve rows: every job reads, all pairs are two ends of one movement (the wig seller's and the scribe's milder), no limb faults.
+- Faults: a grey placeholder box left beside the archer's stool; the prompt line about the box is reworded, not drawn again yet. The butcher works with his giant war cleaver, not a kitchen one.
+- Pictures of rounds 3 and 4 are tabs of the same artifact.
+
 ## Verdict
 
-Open: the designer has not judged round 3 yet.
+Open: the designer has not judged round 4 yet.
 
 ## Next
 
