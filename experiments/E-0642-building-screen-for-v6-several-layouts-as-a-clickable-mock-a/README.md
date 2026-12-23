@@ -90,3 +90,12 @@ Eight pictures: four ways to show the same twelve squares (four across, three de
 ## Round 7: workers near a bed's height, no layer in front
 
 The front pieces are gone. Every worker is drawn at one scale (before, each was fitted into the corner, so wide sprites shrank most); a standing worker is 0.9 of a bed, from about 0.4. Buttons try 0.7, 0.9 and 1.1. Haiku by eye at 24 beds: at 0.9 a worker is about 1.2 furnaces and the wheat 1.1 workers, anvil at 40% of a worker, the cabbages still too large (a third of a worker); at 1.1 workers reach over the next bed. At 0.7 the smithy looks most natural to it, the farm at 0.9.
+
+**The designer on round 7** (point 2194): "oka fter trying all these, i think im in favor of just your first draft, the one where we are hsown closeup of the farm, then just decorative tile ICONS on the right. none of these looks good".
+
+## Round 8: the first draft again, with its own art
+
+- The page opens on layout 1, "In the room", with round 2's features. The other layouts and the dropped tiles (rounds 3 to 7) are in the page's last row.
+- **Rooms:** farm and smithy drawn in close-up with the crew of the mock at work (`compose-room.py`, `prompts/r8-room-*.txt`; references: an accepted room for the finish, the crew's work sprites for the people). People stand clear of the panels: nobody in the right third, the bottom fifth bare.
+- **Tile icons:** one bold object per square, each with its own ground colour (`prompts/r8-icons-*.txt`), cut by `mock/build-img.py`; no worker on a tile and no separate good badge.
+- Haiku on the first drawing: both rooms attractive and right for their people, no face behind a panel (the smithy's crew bar covers two workers' legs). The farm's Ama could read as a child, so she is drawn again as a woman of about 45 (`r8-room-farm-b`); the chains icon looked like the cage at 69 px, so it is drawn again on plum (`r8-icon-chains`). Second look: Ama reads 40 to 45, all eight people are adults, chains and cage told apart. The redraw also changed small things on the shed wall (a sickle, the onions).

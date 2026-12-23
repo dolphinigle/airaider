@@ -109,3 +109,4 @@ header button{background:#2c231b;border:1px solid #5b4735;border-radius:8px;padd
 .lit{position:absolute;inset:0;pointer-events:none}.lit.farm{background:linear-gradient(115deg,#fff3b455 0,#fff3b400 45%,#24406033 100%)}.lit.smithy{background:radial-gradient(900px 620px at 50% 14%,#ff9a3c4d,#ff9a3c00 70%),linear-gradient(#0a101c00 35%,#0a101c66)}.wsp{z-index:0}
 .wsp{filter:drop-shadow(0 0 1.5px #120a04) drop-shadow(0 0 4px #120a0499)}
 .lb{align-self:center;margin-left:14px;color:var(--soft)}
+[data-lay=A] .tl{border:0;border-radius:14px;box-shadow:inset 0 0 0 3px #e3b45a,inset 0 0 0 5px #3a2208,0 3px 6px #000a}[data-lay=A] .tl.em{box-shadow:inset 0 0 0 3px #7a6242,0 3px 6px #000a}[data-lay=A] .tl:hover{box-shadow:inset 0 0 0 4px #fff0b8,0 3px 8px #000}[data-lay=A] .tl .tg{display:none}
