@@ -118,6 +118,13 @@ The designer on round 11: "only the hips turn  work on all 6 from what i see? ca
 - Haiku: seven of nine read as one walk. The cook's skimmer changes hands; the butcher's second step seems to hold another thing.
 - Legs by the reader: sure on two (cook, pit champion), hidden or the same on the rest. Not judged by the designer yet.
 
+### Round 13: the whole body turned slightly, the same nine
+
+The designer on round 12: "only the hips turn doesnt work on most. lets try the other one". `walkturn.py`: "Almost side view, body turned slightly toward us / away from us, face in profile", nine sheets at the first try.
+
+- Legs by the reader: sure on two (swordsmith, pit champion), the same leg on the cook, the rest hidden by clothes or unclear.
+- Haiku: five of nine read as one walk (hips only: seven of nine). The turn is not steady: on the butcher, the archer and the champion the second step shows the back, on the cook, the paladin and the swordsmith it does not turn at all. Not judged by the designer yet.
+
 ## Verdict
 
 The poses: "overall the poses are great" (D-1103 point 2178), the dragonkin halberdier's blow "excellent". The forced shade is refused; the walk is still open. Next: the poses in two phases, concepts in the table first (point 2179).
