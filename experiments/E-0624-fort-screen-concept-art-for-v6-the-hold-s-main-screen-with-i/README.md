@@ -60,6 +60,10 @@ Finals drawn (2026-12-23): FFA, FFC first try; FFB as an edit of FFA, then laid 
 
 The finals, in `docs/img/concept-art/screens/`: `fort-1-busy.jpg` (FFAm), `fort-2-goods-expanded.jpg` (FFBm2), `fort-3-starter.jpg` (FFCm); on the page as "Fort screen, final".
 
+## The unit cards by rarity (pts 2084, 2094)
+
+The designer, after the fort finals: every picture with unit cards shows each unit's rarity. HTML mocks first (in the job's tmp, rendered to the page): round 1 six ways (border, gem, name strip, backdrop, stars, climbing); round 2 shaded metal frames with the face on a rarity glow; round 3 paper (inked border, wax seal, dyed paper M, illuminated border, ribbon): rejected as flat colour, then as glossy metal, then "best is M" but "it looks bad the one you have", so the image model paints them (`make-cards.py`). CM1 (M painted: dyed parchment) and CM2 (the busy fort with one row of those cards, merged on FFAm below y 650: `CM2m`): "looks like molds". P1-P4 clean parchment with the rarity in a painted border band, a cloth banner, leather corners, a wash and double rule; the designer: "combine P1 and P4": P5, accepted. Then the half stars: H1 a colour per tier (v5's thirteen), H2 a "+" tier's band split between two colours, H3 blended.
+
 ## Verdict
 
 The fort screen for v6, concept art (pts 2063-2079): the fort fills the screen and runs under a thin see-through interface: v5's top bar (the date and the next event, gold, prestige, morale, manpower, terror, Control, captives, the warnings, End Week), icon-only menus at the left that extend on hover, the layer switch alone at the fort's top right, RimWorld's goods column at the right with the weekly change and v5's shortage and out marks (the full list opens over the screen), the units as cards along the bottom in one or two rows with the quest selector's filters and sort at the tray's left. The early game hides what is not yet relevant (locked menus, no Terror, Control or captives). What changed the design: research into how other games lay out this screen (the world gets about 90% of it), after a first round that copied v5.
