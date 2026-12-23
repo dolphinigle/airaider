@@ -76,3 +76,13 @@ When both runs end: merge E-0626 and E-0627 into one set, then the counts, the r
 ## 50 samples of all splashes, and three redraws (2026-12-24)
 
 [A page of 50 random splashes](https://claude.ai/artifact/UMQB4QHtGqHHMidLgFDSeR) (slug `dd7fe67d-5ab7-4b53-bb30-5a040c4daede`), from the 4,715 drawn by 23:58 (both runs; two from each of the 18 tables, then 14 anywhere). The designer passed 47 and flagged three of E-0626's: elf-woman/two-handed-graceful-3 (three legs), wolfkin-woman/doctor-4 (an ear missing; the floppy ear tip in her prompt stays, "the image maker probably forgot") and wolfkin-woman/intimidation-1 (three arms). Each was redrawn once with its prompt unchanged, into `/mnt/work/airaider-bulge/fixes` (`pics/`, `keyed/`, `old/`, `prompts/`; nothing in `/mnt/work/airaider-splash` touched; folder 4 told). The page's Redraws tab shows old beside new; the designer: "after redraws they are good". At the merge, a picture in `fixes/` replaces E-0626's.
+
+## The merge (2026-12-24)
+
+Folder 4 messaged that E-0626 finished (4,866 of 4,879 drawn, 13 refused). `merge.py` copied every look into one set, **`/mnt/work/airaider-splash-v6/`** (`pics/`, `keyed/`, `prompts/` by TABLE/ID; `merged.json` says each picture's source). Nothing was moved: E-0626's folder and this run's stay as they were. Order: E-0626, then the 603 large-bulge men (no id drawn twice), then `fixes/` over E-0626's. Brec Heathflank's own picture (wolfkin-man/two-handed-heavy-5, 1024 px, D-1103 point 2145) is E-0626's and is never overwritten by a fix.
+
+**5,482 looks, 5,469 drawn** (4,863 E-0626, 603 E-0627, 3 redraws), every face cut, every picture with its prompt; 33 GB. Spot check: the three redraws and Brec match their sources; 5 random files match byte for byte.
+
+**No picture, refused by the filter (13, all E-0626, held, never reworded):** catkin-man/thrall-intimidation-1 (violence), easterner-man/spirit-unorthodox-4 (sexual), easterner-man/thrall-alchemy-1 (violence), easterner-woman/intimidation-2 (sexual), easterner-woman/thrall-intimidation-1 (violence, sexual), northerner-man/crossbow-1 (violence), northerner-man/thrall-doctor-2 (violence, self-harm), orc-man/crossbow-2 (violence), westerner-woman/dark-1 (sexual), westerner-woman/spirit-nature-2 (sexual), westerner-woman/unarmed-4 (violence), wolfkin-woman/thrall-alchemy-2 (sexual), wolfkin-woman/thrall-magic-4 (sexual).
+
+A later redraw goes into `/mnt/work/airaider-bulge/fixes/` (or a source folder); rerun `python3 -B merge.py`, which copies only what changed.
