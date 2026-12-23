@@ -13,6 +13,13 @@ for b in 'farm smithy tavern museum'.split():
     for t in '1234': put(f'step/{b}{t}', f'{P}/buildings/{b}-t{t}.jpg', (150, 150), 78)
 for g in 'empty vegetables grain flax fruit flowers smokeleaf mandrake'.split(): put(f't/farm/{g}', f'{P}/tiles/farm-{g}.jpg', (200, 200), 80)
 for g in 'empty iron iron-tools chains cages armaments steel steel-tools armour machinery fine-armaments'.split(): put(f't/smithy/{g}', f'{P}/tiles/smithy-{g}.jpg', (200, 200), 80)
+# round 8: the close-up rooms and the decorative tile icons, over the stand-ins
+E = f'{H}/../raw/pics'
+for b, (names, xs, ys, w, h) in {'farm': ('vegetables grain flax fruit flowers smokeleaf mandrake empty', (17, 430, 843, 1255), (38, 478), 400, 413), 'smithy': ('iron iron-tools chains cages armaments steel steel-tools armour machinery fine-armaments empty', (140, 490, 841, 1192), (7, 318, 626), 342, 303)}.items():
+    put(f'room/{b}', f'{E}/r8-room-{b}' + ('-b' if b == 'farm' else '') + '.png', q=90); im = Image.open(f'{E}/r8-icons-{b}.png').convert('RGB'); s = min(w, h) - 14
+    for i, g in enumerate(names.split()):
+        cx, cy = xs[i % 4] + w / 2, ys[i // 4] + h / 2; im.crop((round(cx - s / 2), round(cy - s / 2), round(cx + s / 2), round(cy + s / 2))).resize((230, 230), Image.LANCZOS).save('/tmp/claude-1000/s/625271536857/scratchpad/t.png'); put(f't/{b}/{g}', '/tmp/claude-1000/s/625271536857/scratchpad/t.png', q=90)
+put('t/smithy/chains', f'{E}/r8-icon-chains.png', (230, 230), 90)  # drawn again, too close to the cage
 G = 'vegetables grain flax fruit flowers smokeleaf mandrake growth-serum fertilizer acid iron iron-ore wood coal iron-tools planks chains cages armaments leather steel steel-tools armour machinery fine-armaments gloves fire-essence water milk juice grog beer wine mead liqueur mulled-wine art runestones fine-art linen rope oil hardwood frost-essence bricks clay furniture glassware hides luxury-furniture rugs stone velvet'
 for g in G.split():
     f = f'{P}/goods/{g}.png'
