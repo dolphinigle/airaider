@@ -113,3 +113,12 @@ v5's tile recipe (E-0597: a patch of the building's own ground seen from above, 
 `compose-final.py` (`prompts/r10-*.txt`): the mock's screenshot as the first reference, the accepted fort screen as the second for the finish.
 - Farm drawn twice, both right in every number; `r10-farm-2` kept the goods' tier numbers and is the one shown. The smithy's first drawing matched too, but Dagny looked younger than the mockup's, her boots touched the tray, Zorai's horns were cut on his card, two goods icons and the 15% tile's bar were wrong: `r10-smithy-b` edits those only, all right on the check except the boots, still at the tray's edge.
 - Shown under "Drawn" on the page (`mock/build-final.py r10-farm-2 r10-smithy-b`). Waits for the designer.
+
+**The designer on round 10** (point 2198): "looks fine except each workplace can only have at most 5 workesr. for the drawn, do give it the other concept arts so the ui style etc fits." / "also should have concept art for when the upgrades are clicked".
+
+## Round 11: five workers, the finished screens' interface style, the upgrades open
+
+- The mock stops at five places; the smithy lost Kesh in the crew and in its room (`r11-room-smithy`, the others moved up clear of the tray).
+- `compose-final2.py`: the mock's screenshot decides what stands where; the fort, assignment, end-of-week and quest board pictures are attached for the interface style, which the prompt names part by part (from a side-by-side reading: round 10's lit tab was a gold fill, theirs glows round a dark plate; its rims thinner; its smithy names in capitals).
+- `r11-farm`, `r11-farm-ups`, `r11-smithy`, one drawing each. Haiku: every number and name right; the three match each other and pass as the same game; all adults; the smithy's feet well clear of the tray. Off: one more empty tile place in the smithy than in the mock (the prompt's miscount), and the "T4" mark beside the farm's five gold plates is missing in the upgrades picture.
+- Shown under "Drawn" and "Drawn, upgrades open". Waits for the designer.

@@ -16,7 +16,7 @@ for g in 'empty iron iron-tools chains cages armaments steel steel-tools armour 
 # round 8: the close-up rooms and the decorative tile icons, over the stand-ins
 E = f'{H}/../raw/pics'
 for b, (names, xs, ys, w, h) in {'farm': ('vegetables grain flax fruit flowers smokeleaf mandrake empty', (17, 430, 843, 1255), (38, 478), 400, 413), 'smithy': ('iron iron-tools chains cages armaments steel steel-tools armour machinery fine-armaments empty', (140, 490, 841, 1192), (7, 318, 626), 342, 303)}.items():
-    put(f'room/{b}', f'{E}/r8-room-{b}' + ('-b' if b == 'farm' else '') + '.png', q=90); im = Image.open(f'{E}/r8-icons-{b}.png').convert('RGB'); s = min(w, h) - 14
+    put(f'room/{b}', f'{E}/' + {'farm': 'r8-room-farm-b', 'smithy': 'r11-room-smithy'}[b] + '.png', q=90); im = Image.open(f'{E}/r8-icons-{b}.png').convert('RGB'); s = min(w, h) - 14
     for i, g in enumerate(names.split()):
         cx, cy = xs[i % 4] + w / 2, ys[i // 4] + h / 2; im.crop((round(cx - s / 2), round(cy - s / 2), round(cx + s / 2), round(cy + s / 2))).resize((230, 230), Image.LANCZOS).save('/tmp/claude-1000/s/625271536857/scratchpad/t.png'); put(f't/{b}/{g}', '/tmp/claude-1000/s/625271536857/scratchpad/t.png', q=90)
 put('t/smithy/chains', f'{E}/r8-icon-chains.png', (230, 230), 90)  # drawn again, too close to the cage
