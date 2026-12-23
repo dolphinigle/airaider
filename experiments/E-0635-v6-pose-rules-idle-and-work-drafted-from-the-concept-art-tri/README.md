@@ -35,9 +35,17 @@ The v6 pose rules start from the concept art, not from v5 (D-1103 point 2118). T
 - Faults: the archer's kimono opens in work B in both versions; the paladin's silhouettes move between A and B.
 - *Claude's* view: station only. The fort's room pictures already show the workplace behind the worker, and a backdrop would double it.
 
+### Round 3: no backdrop, lean prompts (point 2131)
+
+- The prompt guide (prompts.md, art.md sections 3 and 5, unit-art.md section 6) held against round 2: pose lines of 24 to 30 words against the agreed 12 to 22; hands, elbows, fangs and gaze directed; the station said twice and the outfit again beside its splash; ban lists. All broken.
+- Now: `rules.md` 569 to about 240 words, positive; the writer gives one plain sentence for the idle, one for the work, and the two ends in a few words; the look comes from the splash. The whole prompt for two units went from about 605 to about 410 words, of which the poses from about 160 to about 75.
+- A zero-context Opus reader (D-1214) on the first lean writing: five of twelve work pairs were two different actions, not one movement that can loop. Fixed in the brief ("the same hands on the same thing", "b leads back to a"), written again: all twelve loop.
+
+- Six sheets drawn, 64 to 91 seconds. A Haiku reader: every job reads; ten of twelve pairs are clearly two ends of one movement, two are weaker (the pit champion's scales, the dragonkin's saw); stations stay in place; no extra or missing limb seen (the dragonkin's arms could not be confirmed). Small drifts: the archer's robe opens more in work B, the butcher's haunch turns to slices.
+
 ## Verdict
 
-Open: the designer has not judged round 2 yet.
+Open: the designer has not judged round 3 yet.
 
 ## Next
 

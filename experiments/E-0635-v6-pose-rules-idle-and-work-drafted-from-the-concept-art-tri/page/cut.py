@@ -2,7 +2,7 @@ import json,sys,os,importlib.util,numpy as np
 from PIL import Image
 W='/mnt/work/airaider-splash/pages/pose1'; U=[x['id'].replace('/','--') for x in json.load(open(__import__('glob').glob('/home/irvan/airaider/4/experiments/E-0635-*/poses.json')[0]))]
 os.makedirs(W+'/cells',exist_ok=True); rep=[]
-for i,V in [(i,V) for i in range(6) for V in 'ab']:
+for i,V in [(i,V) for i in range(6) for V in ['']]:
     im=Image.open(f'{W}/out/sheet-{i+1}{V}.png').convert('RGB'); a=np.asarray(im).astype(int); H,X=a.shape[:2]
     cy=(a[...,0]<110)&(a[...,1]>170)&(a[...,2]>170)
     cols=[x for x in range(X) if cy[:,x].mean()>.55]; rows=[y for y in range(H) if cy[y].mean()>.55]
