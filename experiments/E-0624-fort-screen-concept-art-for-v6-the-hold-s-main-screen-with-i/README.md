@@ -50,7 +50,7 @@ Round 5 (pt 2071), `make-r5.py`, refs the fort, R4C and the interface finish: A 
 
 Round 6 (pt 2074), `make-r6.py`, no wooden backs (every part on a dark see-through shade, the top bar too): A icon-only menus at the left (Build hovered, its word sliding out), the layer switch at the fort's top right under the top bar, the goods column all the way down the right, the cards from the left edge with the filters, sort and buttons in a strip at the tray's left; B the same with two rows of cards and an expand up/down button; C the expanded goods list on a strict grid (the designer: "the goods large menu is good just align them properly"). Haiku: everyone adult, no garbled words; left as drawn: swords with crossguards on the Smithy wall, a few crossed-tool icons. The draws had been started inside a foreground command, so no completion notice came and the designer had to ask; draws now run as background tasks. Samples `R6A.jpg` to `R6C.jpg`.
 
-Round 7 (pt 2075, the designer: B is the closest), `make-r7.py`: A is R6B with no border behind the goods column; B the expanded goods list running down over the card tray, the cards behind it.
+Round 7 (pt 2076, the designer: B is the closest), `make-r7.py`: A is R6B with no border behind the goods column; B the expanded goods list running down over the card tray, the cards behind it.
 
 ## Verdict
 
