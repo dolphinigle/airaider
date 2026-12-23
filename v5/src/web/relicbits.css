@@ -13,7 +13,7 @@
 .rm-ic { display: inline-grid; place-items: center; width: 22px; height: 22px; flex: none; border-radius: 6px; background: var(--panel); }
 .rm-ic .gi, .rm-ic .gi-emo { width: 20px; height: 20px; font-size: 16px; line-height: 20px; text-align: center; }
 .rm-n { font: 800 14px/1 var(--body); }
-.rm-what { font-size: 13px; font-weight: 600; color: var(--ink); overflow: hidden; text-overflow: ellipsis; max-width: 12ch; }
+.rm-what { font-size: 13px; font-weight: 600; color: var(--ink); overflow: hidden; text-overflow: ellipsis; max-width: 18ch; }
 .rm.rc-inverse .rm-what { color: inherit; opacity: .85; }
 .rm .sr { margin-left: auto; }
 .rm.fit { border-width: 2.5px; background: color-mix(in srgb, var(--ok-soft) 70%, var(--panel)); box-shadow: 0 0 0 2px color-mix(in srgb, var(--ok) 45%, transparent); }

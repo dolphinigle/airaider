@@ -110,6 +110,8 @@ export const P = {
     // D-1103 points 994-996 (the designer: "ok i think gates should be: 1* skills. 2* buildings. 3* attributes. 4* the rest including
     // morale"): the Value star a mod kind opens at
     valueGate: { skill: 1, building: 2, attr: 3, morale: 4, damage: 4, hp: 4, thrifty: 4 } as Record<string, number>,
+    // a mod kind's draw weight (1 where absent): 42 buildings together draw as often as D-1237's 16 did, so skill mods stay as common as R72's paper reads them
+    kindWeight: { building: 16 / 42 } as Record<string, number>,
     // D-1237's sizes a star (the designer's): skill +0.5 level, attribute +0.5 point (in tenths), a building +6% on the unit's own work
     // there, Damage and HP +4%; D-1238: Thrifty -6% of the unit's goods drawn (the building mod's size, Claude's); Morale reads
     // P.morale.roomRelicPerPoint (a thrall's Terror cellRelicPerPoint). Every size x the Reliquary's Effectiveness (D-1236)

@@ -1,12 +1,14 @@
-// D-1236, D-1237, D-1103 point 994 (docs/design/relics.md): relics roll mods. The pool (46 mods, nine half-star entries each, Damage and HP
+// D-1236, D-1237, D-1103 point 994 (docs/design/relics.md): relics roll mods. The pool (72 mods, nine half-star entries each, Damage and HP
 // from 3★), the roll (the count by star, 1★ never three; the Value's mod types; the star cap and its 1 in 100 a star over), the two orbs
 // (a reroll keeps the count, an exalt fills an empty slot), the Reliquary's hunt, the ladder's orb rungs, and what the mods do.
 import { describe, expect, it } from 'vitest';
 import { newGame, P, step } from '../src/engine';
 import { RELIQUARY, consumeNeeds, makeBuilding, workerWp } from '../src/engine/base';
-import { drawMod, exaltRelic, hasEntry, maxHp, modGate, newRelic, orbBlock, relicEffect, rerollRelic, rollCount, rollMods, valueStar } from '../src/engine/roster';
+import { hasEff } from '../src/engine/base/tree';
+import { hasWorkerJob } from '../src/engine/base/rules';
+import { drawMod, exaltRelic, hasEntry, maxHp, modFits, modGate, newRelic, orbBlock, relicEffect, rerollRelic, rollCount, rollMods, valueStar } from '../src/engine/roster';
 import { fightMerc } from '../src/engine/fight';
-import { ALL_SKILLS, HALF_STARS, JOBS, RELIC_MOD, RELIC_MODS } from '../src/engine/data';
+import { ALL_SKILLS, HALF_STARS, JOBS, RELIC_MOD, RELIC_MODS, RELIC_MOD_BUILDINGS } from '../src/engine/data';
 import { seedRng } from '../src/engine/rng';
 import type { GameEvent, GameState, Merc, Relic } from '../src/engine/types';
 
@@ -26,12 +28,21 @@ function withReliquary(seed: number): GameState {
 }
 
 describe('D-1237: the pool', () => {
-  it('one mod a skill (21), an attribute (5), a production building (16), and Damage, HP, Morale, Thrifty: 46 (D-1237\'s "58" counts 46)', () => {
+  it('one mod a skill (21), an attribute (5), a building with Effectiveness and a worker Job (42), and Damage, HP, Morale, Thrifty: 72', () => {
     expect(ALL_SKILLS).toHaveLength(21);
-    expect(RELIC_MODS).toHaveLength(21 + 5 + 16 + 4);
+    expect(RELIC_MODS).toHaveLength(21 + 5 + 42 + 4);
     const n = (k: string): number => RELIC_MODS.filter(d => d.kind === k).length;
-    expect([n('skill'), n('attr'), n('building'), n('damage'), n('hp'), n('morale'), n('thrifty')]).toEqual([21, 5, 16, 1, 1, 1, 1]);
+    expect([n('skill'), n('attr'), n('building'), n('damage'), n('hp'), n('morale'), n('thrifty')]).toEqual([21, 5, 42, 1, 1, 1, 1]);
     expect(new Set(RELIC_MODS.map(d => d.id)).size).toBe(RELIC_MODS.length);
+  });
+  it('a building mod names every building with Effectiveness and a worker Job, and no other', () => {
+    expect([...RELIC_MOD_BUILDINGS].sort()).toEqual(Object.keys(JOBS).filter(n => hasEff(n) && hasWorkerJob(n)).sort());
+  });
+  it('the building mods together draw as often as 16 mods would: skill mods stay the most common', () => {
+    const r = seedRng(16), n = 5000, at = P.relic.valueRows[modGate({ kind: 'building' }) - 1]!;
+    let b = 0;
+    for (let i = 0; i < n; i++) if (kindOf(drawMod(r, 3, at)!.mod) === 'building') b++; // the Value opens skills (21) and buildings
+    expect(b / n).toBeCloseTo(16 / 37, 1);
   });
   it('every mod has nine half-star entries, Damage and HP five (3★ to 5★)', () => {
     expect([...HALF_STARS]).toEqual([1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5]);
@@ -160,6 +171,19 @@ describe('D-1237: what the mods do', () => {
     expect(m.worn!.work).toEqual({ Smithy: 3 * P.relic.size.building });
     expect(workerWp(s, m, 'Smithy', job('Smithy'))).toBeGreaterThan(smithy0);
     expect(workerWp(s, m, 'Kitchen', job('Kitchen'))).toBeCloseTo(kitchen0, 9);
+  });
+  it('every building mod raises its holder\'s work at its building; a mercs-only or thralls-only Job\'s does nothing on the other', () => {
+    const s = newGame({ seed: 4 }), base = s.roster.mercs[0]!;
+    for (const b of RELIC_MOD_BUILDINGS) {
+      const k = JOBS[b]!.findIndex(j => j.kind === 'worker'), j = JOBS[b]![k]!, u: Merc = { ...structuredClone(base), thrall: j.who === 'thrall' };
+      if (j.skill) u.skills[j.skill as keyof Merc['skills']] ??= { star: 1, level: 1, xp: 0 };
+      s.base.buildings[b] ??= makeBuilding(b);
+      u.worn = null;
+      const w0 = workerWp(s, u, b, k), mod = { mod: `building:${b}`, star: 5 };
+      holding(u, [mod]);
+      expect(workerWp(s, u, b, k), b).toBeGreaterThan(w0);
+      expect(modFits({ ...u, thrall: !u.thrall }, mod), b).toBe(j.who === 'any');
+    }
   });
   it('Thrifty lowers the goods its holder draws', () => {
     const s = newGame({ seed: 4 });

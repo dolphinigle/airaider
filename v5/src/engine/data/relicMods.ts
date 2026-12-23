@@ -9,12 +9,18 @@ export type RelicModKind = 'skill' | 'attr' | 'building' | 'damage' | 'hp' | 'mo
 /** One mod: its id (`skill:Melee`, `attr:STR`, `building:Smithy`, `damage`, `hp`, `morale`, `thrifty`), kind, name and what it acts on. */
 export interface RelicModDef { id: string; kind: RelicModKind; name: string; skill?: SkillName; attr?: Attr; building?: string }
 
-/** D-1237: the 16 production buildings (the gatherers and the workshops) a building mod can name. */
-export const RELIC_MOD_BUILDINGS = ['Farm', 'Pasture', "Hunter's Lodge", 'Work Yard', 'Mine', 'Workshop', 'Tailor', 'Smithy', 'Alchemy Lab', 'Apothecary', 'Kitchen', 'Brewery', 'Shrine', 'Mage Tower', 'Scriptorium', 'Atelier'] as const;
+/** The buildings a building mod can name: every one with Effectiveness and a worker Job (test/relic-mods.test.ts holds the list to that; a
+ *  staffless one has no work of the unit's own to raise). D-1103 point 2147; D-1237 had the first row only, the 16 gatherers and workshops. */
+export const RELIC_MOD_BUILDINGS = [
+  'Farm', 'Pasture', "Hunter's Lodge", 'Work Yard', 'Mine', 'Workshop', 'Tailor', 'Smithy', 'Alchemy Lab', 'Apothecary', 'Kitchen', 'Brewery', 'Shrine', 'Mage Tower', 'Scriptorium', 'Atelier',
+  'Embassy', 'Mess Hall', 'Tavern', 'Bathhouse', 'Laundry', 'Infirmary', 'Common Room', 'Dormitory',
+  'Library', 'Colosseum', 'Salon', 'Tournament Grounds', 'Museum', 'Garden', 'Zoo', 'Guild Hall', 'Armory', 'Port',
+  'Torture Chamber', 'Pillory Hall', 'Watchtower', 'Captive Market', "Broker's Hall", 'Inn', 'Training Ground', 'Training Pit',
+] as const;
 
 const ATTR_MOD_NAME = Object.fromEntries(Object.entries(PASSIVE_MODS).map(([n, a]) => [a, n])) as Record<Attr, string>; // D-1237: named after the fight's passive mods
 
-/** D-1237: the 46 mods (D-1238: the decision's 58 was a miscount): 21 skills, 5 attributes, 16 production buildings, Damage, HP, Morale, Thrifty. */
+/** D-1237: the 72 mods: 21 skills, 5 attributes, 42 buildings, Damage, HP, Morale, Thrifty. */
 export const RELIC_MODS: readonly RelicModDef[] = [
   ...ALL_SKILLS.map(k => ({ id: `skill:${k}`, kind: 'skill' as const, name: k, skill: k })),
   ...ATTRS.map(a => ({ id: `attr:${a}`, kind: 'attr' as const, name: ATTR_MOD_NAME[a], attr: a })),
