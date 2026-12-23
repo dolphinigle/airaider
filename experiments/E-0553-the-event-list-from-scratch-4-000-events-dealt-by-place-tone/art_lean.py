@@ -7,7 +7,13 @@ from llm import ask, lines
 import art_table as T
 AP = T.AP; load = T.load; D = T.T
 TONES = {'slice': 'Everyday people in an everyday moment.', 'middle': 'Attractive people in an ordinary moment, in clothes that flatter them.', 'hot': 'Very attractive people, sexy and showing skin, still safe for work.'}
-PEOPLE = ' Everyone is drawn as appealingly as the heroes of a popular fantasy gacha game, dressed for who they are, the work and the weather, and every face shows what that person feels right now. Other {sex} may be around them where the place would have them. Draw only adults between twenty and sixty years old, in the background too, with grown-up faces.'
+PEOPLE = ' Everyone is drawn as appealingly as the heroes of a popular fantasy gacha game, dressed for who they are, the work and the weather, and every face shows what that person feels right now.{others} Draw only adults between twenty and sixty years old, in the background too, with grown-up faces.'
+GROUP = {'men': {'elf': 'elven men', 'orc': 'orc men', 'wolfkin': 'furry wolfmen', 'catfolk': 'furry catmen', 'dragonkin': 'scaled dragonmen'}, 'women': {'elf': 'elven women', 'orc': 'orc women', 'wolfkin': 'women with wolf ears', 'catfolk': 'women with cat ears', 'dragonkin': 'women with horns'}}
+HUMAN = {'northerner': 'fair-skinned', 'westerner': 'olive-skinned', 'easterner': 'East Asian', 'southerner': 'dark-skinned'}
+def others(r, sex):  # the people behind, by the peoples the row names
+    if not r['others']: return {'men': ' Anybody else near them is a man.', 'women': ' Anybody else near them is a woman.'}.get(sex, '')
+    one = lambda x, s: GROUP[s].get(x) or f'{HUMAN[x]} human {s}'
+    return ' Around them, further back: ' + ', '.join(' and '.join(one(x, s) for s in (sex.split(' and ') if ' and ' in sex else [sex])) for x in r['others']) + '.'
 SYS = 'You are the art director of a fantasy RPG about a mercenary company, its mercs and its thralls. You choose how the pictures of its events look. A script then builds the prompt for an image model: it adds the story itself, the art style and what each people looks like.'
 RULES = f'''Choose the picture of every story below. The image model reads the story too, so never describe the scene again: fill in only what the story leaves open, in a few plain words, and leave the rest to the painter.
 
@@ -15,14 +21,15 @@ You see the whole table at once. Vary the pictures across it: the places, the pe
 
 - "names": a fitting name for {{A}} and {{B}} where the story has them, else {{}}.
 - "place": what the place is, plainly ("a big castle kitchen").
-- "people": the main one to three, each [who they are, with their name if they have one; people; "man" or "woman"; build]. Peoples: {', '.join(T.RACES)}: what the story or its trigger says, else yours to choose, spread over the table, orc women half as often as the other women. Builds: {', '.join(T.BUILDS['man'])} for men; {', '.join(T.BUILDS['woman'])} for women. The sexes as "who is in it" says. For a picture with no people, [].
+- "people": the main one to three, each [who they are, with their name if they have one; people; "man" or "woman"; build]. Peoples: {', '.join(T.RACES)}: what the story or its trigger says, else yours to choose. Over the table the nine peoples come up about equally often, dragonkin, catfolk and wolfkin as often as westerners; only orc women come up half as often. Count them before you answer. Builds: {', '.join(T.BUILDS['man'])} for men; {', '.join(T.BUILDS['woman'])} for women. The sexes as "who is in it" says. For a picture with no people, [].
+- "others": which one to three peoples the people around them are, where the place would have others ("dragonkin" at the Dragon Throne's court; our own company is mixed); [] where the main people are alone. Vary it across the table.
 - "tone": "slice" (everyday people, an everyday moment), "middle" (attractive people in an ordinary moment) or "hot" (attractive people showing skin). Your choice, as the story suits; a thrall's picture is never hot.
 - "mood": one or two words.
 - "hour": the time of day and the weather. Snow or autumn leaves only where the story or its trigger has them.
 - "view": two to six words ("close on the two faces", "wide, from the wall").
 
 One JSON line a story, in this order, and nothing else:
-{{"id":"...","names":{{}},"place":"...","people":[["who","people","man","build"]],"tone":"...","mood":"...","hour":"...","view":"..."}}
+{{"id":"...","names":{{}},"place":"...","people":[["who","people","man","build"]],"others":["people"],"tone":"...","mood":"...","hour":"...","view":"..."}}
 
 The stories:
 '''
@@ -38,13 +45,13 @@ def write(name):
 def count(name):
     R = load(D + name + '.jsonl'); P = [p for r in R for p in r['people']]; C = lambda it: dict(collections.Counter(it).most_common(20))
     print(len(R), 'pictures', len(P), 'people'); print('tone', C(r['tone'] for r in R)); [print(s, C(p[1] for p in P if p[2] == s), C(p[3] for p in P if p[2] == s)) for s in ('man', 'woman')]
-    print('mood', C(r['mood'] for r in R)); print('hour', C(next(iter(re.findall('dawn|sunrise|morning|noon|midday|afternoon|dusk|sunset|evening|night', r['hour'].lower())), '?') for r in R))
+    print('others', C(x for r in R for x in r['others']), sum(not r['others'] for r in R), 'alone'); print('mood', C(r['mood'] for r in R)); print('hour', C(next(iter(re.findall('dawn|sunrise|morning|noon|midday|afternoon|dusk|sunset|evening|night', r['hour'].lower())), '?') for r in R))
 def prompts(name, pre, ids):
     S = {e['id']: e for e in json.load(open(D + name + '-in.json'))}
     for r in load(D + name + '.jsonl'):
         if r['id'] not in ids: continue
         e = S[r['id']]; sex = {1: 'men', 2: 'women'}.get(e['v'], 'men and women'); look = lambda p: AP.BEAST[p[2]].get(p[1]) or (AP.SEEN[p[1]].format(g=p[2]) if p[1] in AP.SEEN else p[1])
-        who = 'The people: ' + '; '.join(f'{p[0]}: {look(p)}, {p[3]} build' for p in r['people']) + '. ' + TONES[r['tone']] + PEOPLE.format(sex=sex) + (' ' + T.table_pics.NEVER.strip() if 'thrall' in e['why'] + e['text'] else '') if r['people'] else 'No people in the picture.'
+        who = 'The people: ' + '; '.join(f'{p[0]}: {look(p)}, {p[3]} build' for p in r['people']) + '. ' + TONES[r['tone']] + PEOPLE.format(sex=sex, others=others(r, sex)) + (' ' + T.table_pics.NEVER.strip() if 'thrall' in e['why'] + e['text'] else '') if r['people'] else 'No people in the picture.'
         open(f"prompts/{pre}-{r['id']}.txt", 'w').write('\n\n'.join([AP.FRAME, AP.text(dict(title=e['title'], text=e['text'], names=r['names'])), f"The place: {r['place']}.", who + ' ' + AP.look(r), AP.STYLE]) + '\n')
 if __name__ == '__main__':
     a = sys.argv; {'pick': lambda: pick(a[2], int(a[3]), int(a[4])), 'write': lambda: write(a[2]), 'count': lambda: count(a[2]), 'prompts': lambda: prompts(a[2], a[3], a[4:])}[a[1]]()

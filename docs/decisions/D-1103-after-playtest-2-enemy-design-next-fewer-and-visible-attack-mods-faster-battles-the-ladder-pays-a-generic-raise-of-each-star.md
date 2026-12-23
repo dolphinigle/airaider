@@ -3877,3 +3877,9 @@ Next: the remaining concept art (concept-art.md section 7).
    - **Clothes are one general line:** dressed for who they are, the work and the weather.
    - **People in the background are wanted,** of the version's sexes; the prompt says to draw only adults (young adults are fine).
    - **First pictures: one story an event, picked at random** (6,557; `table/art/first.json`). The other stories' pictures come after v6 is fully built. *Claude's:* until then the game tells the story that has its picture, and prefers units of that story's sexes for it.
+2073. **Event pictures: young adults are fine, every people as often as the others, no "muzzle" in a prompt (2026-12-23, the designer; E-0553).** The designer, on a man read as 17 to 22, verbatim: "17 or 22 is fine though? whats bad is like a elemental schooler or less, ie a child. why does "a day at the butcher" has muzzle on a merc?", then "in your samples there is a noticable imbalance for races, i think you want larger like 10. for example, lack of tigerkin or dragonkin", "wait just dragonkin". So:
+   - **Only a childlike look is a fault** in an event picture; a young adult never is.
+   - **The nine peoples come up about equally among the main people,** orc women half as often. "Spread over the table" had given 52 westerners and 14 dragonkin of 204; told to count, the writer gave 20 and 19 of 179.
+   - **The people behind are planned too:** the AI names the one to three peoples they are (dragonkin at the Dragon Throne's court), or none. Unnamed they come out human and elf; with all peoples listed in every prompt, every picture got the same line-up of one elf, one orc, one wolfman and one dragonman.
+   - **Samples show ten pictures,** not eight.
+   - **A beastman has a "snout" in a prompt, never "a muzzle":** the model drew a strapped-on one.

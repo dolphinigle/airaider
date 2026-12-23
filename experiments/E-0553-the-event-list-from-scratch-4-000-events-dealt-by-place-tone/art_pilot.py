@@ -60,7 +60,7 @@ CARDS = {  # phase 1's variation and phase 2's row; {A} and {B} named for the te
                mood='warm', hour='clear cold morning', view='through a doorway, window or gap'),
 }
 SEEN = {'northerner': 'a fair-skinned northern {g}', 'easterner': 'an East Asian {g}', 'southerner': 'a dark brown-skinned {g}', 'westerner': 'an olive-skinned, brown-haired {g}',
-        'elf': 'an elf {g} with long pointed ears', 'orc': 'an orc {g} with green skin and small tusks'}  # BRIEF.md "The races as seen"
+        'elf': 'an elf {g} with pointed ears', 'orc': 'an orc {g} with green skin and small tusks'}  # BRIEF.md "The races as seen"
 def who(p, named):
     role, race, g, build, *x = p
     return f"{named.get(role, role)}: {BEAST[g].get(race) or SEEN[race].format(g=g)}, {build} build" + (f", {x[0]}" if x and x[0] else '')
