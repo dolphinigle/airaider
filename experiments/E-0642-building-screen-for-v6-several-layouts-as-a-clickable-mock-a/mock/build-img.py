@@ -37,4 +37,10 @@ for g in 'hides furniture cushions velvet luxury-furniture opium bread fish meat
 for r in 'equipment furniture literature drink decor curio'.split(): put(f'r/{r}', f'{P}/relics/{r}.png', (110, 110), 82)
 U = json.load(open(f'{H}/units.json'))
 for k, u in U.items(): put(f'u/{k}', f"{P}/units/{u['pic']}-face.webp", (144, 144), 82)
+for k in 'grisa garrow ilen hesk brannoc ulf corvin kell rurik oda'.split(): # the Dormitory's residents, standing at leisure
+    im = Image.open(f"{P}/units/{U[k]['pic']}-leisure.webp").convert('RGBA'); im = im.crop(im.getbbox()); im.thumbnail((400, 300), Image.LANCZOS); im.save(f'/tmp/claude-1000/s/625271536857/scratchpad/t.png'); put(f'l/{k}', '/tmp/claude-1000/s/625271536857/scratchpad/t.png', q=88)
+for s, names in {'tier': 'tier0 tier1 tier2 tier3 tier4 tier5', 'skill': 'intimidation nature smithing negotiation mining athletics'}.items(): # round 13's room cards
+    im = Image.open(f'{E}/r13-beds-{s}.png').convert('RGB')
+    for i, g in enumerate(names.split()):
+        w, h = im.width / 3, im.height / 2; x, y = i % 3 * w, i // 3 * h; im.crop((round(x + 10), round(y + 10), round(x + w - 10), round(y + h - 10))).resize((264, 402), Image.LANCZOS).save('/tmp/claude-1000/s/625271536857/scratchpad/t.png'); put(f'bd/{g}', '/tmp/claude-1000/s/625271536857/scratchpad/t.png', q=88)
 open(f'{H}/pics.js', 'w').write('window.PICS=' + json.dumps(out) + ';\nwindow.UNITS=' + json.dumps({k: {x: y for x, y in u.items() if x != 'pic'} for k, u in U.items()}) + ';\n'); print(len(out), 'pictures', os.path.getsize(f'{H}/pics.js') // 1024, 'KB')

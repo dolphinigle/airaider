@@ -128,3 +128,10 @@ v5's tile recipe (E-0597: a patch of the building's own ground seen from above, 
 ## Round 12: the buildings without tiles, mocked first
 
 Four stand for the rest (*Claude's* pick): the Tavern (one worker and switches: museum, torture chamber), the Warehouse (no worker: war room, gate), the Broker's Hall (a queue of people: training pit), the Dormitory (a grid of rooms: prison); the Embassy works like the farm, a tile a faction. `mock/rooms.js`, in layout 1, with v5's contents: the Warehouse's decay rates and combinator; the Hall's training queue in its order with weeks worked out from the Handlers' work, marks, two side quests; the Dormitory's rooms with morale, level-up mark and relic, its furnishings on a second tab. Rooms are the accepted Hold ones.
+
+**The designer on round 12** (point 2202): "dormitory is a morale building, so just make it mimic tavern. the rooms should be a third tab, the main purpose is the comforts not rooms. for rooms, pls design / propose what the card background should be, i..,e as you have here or unique images? museum having it shows the toggles is not good because its incosistent with how other place their toggles on the top left. just put the prestige amount or something there."
+
+## Round 13: the Dormitory like the Tavern, the Museum's Prestige, room cards proposed
+
+- Dormitory: Comforts (the Tavern's grid), Upgrades, Rooms. Museum: toggles at the top left as everywhere; at the right its Prestige in big, the work behind it, each part of its effectiveness as a bar, the relics it shows.
+- Room cards, three to switch between on the page: the same picture for all; six rooms a tier, each room keeping its own (`r13-beds-tier`); the merc's own room by best skill (`r13-beds-skill`); each with the merc standing in it (the leisure sprite) or as a face. *Claude's proposal:* six a tier, the merc standing: varied, the tier shows, 24 pictures in all; by skill needs 21 and hides the tier, and its walls get busy behind the figure. A picture for each merc would need a drawing at every hire.
