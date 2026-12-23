@@ -9,7 +9,7 @@ def look(i):
     q = f'''Read the picture {B}pics/{i}.png. It illustrates this game event: {ev}
 Go through the people in it one by one, first the main ones, then those behind. For each, trace every arm from the shoulder and every hand you can see, and count them; a hand that belongs to nobody counts as a fault too.
 A hidden or cropped arm or hand is no fault, and neither is a tail, a low neckline or a bare midriff. Report only what a player would notice as wrong.
-Answer with one JSON object only, short: {{"people": [{{"who": "a few words", "arms": 2, "hands": 2, "legs_ok": true}}], "stray_or_extra_limbs": "none, or what and where", "contradicts_the_event": "no, or what in one sentence (something merely not shown is no fault)", "text_or_letters": "none, or what", "other_fault": "none, or what"}}'''
+Answer with one JSON object only, short: {{"people": [{{"who": "a few words", "arms": 2, "hands": 2, "legs_ok": true}}], "stray_or_extra_limbs": "none, or what and where", "child": "no, or who and where: anybody, in front or behind, who looks like a child, or who looks under 18 and is dressed or posed to be sexy", "contradicts_the_event": "no, or what in one sentence (something merely not shown is no fault)", "text_or_letters": "none, or what", "other_fault": "none, or what"}}'''
     for _ in range(2):
         o = subprocess.run(['claude', '-p', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', B], stdin=subprocess.DEVNULL, capture_output=True, text=True, cwd=W, timeout=240).stdout
         m = re.search(r'\{.*\}', o, re.S)
@@ -19,7 +19,7 @@ Answer with one JSON object only, short: {{"people": [{{"who": "a few words", "a
 with ThreadPoolExecutor(10) as ex: R = dict(ex.map(look, L))
 json.dump(R, open(f'{W}/{seed}.json', 'w'), indent=1, ensure_ascii=False); bad = 0
 for i, r in R.items():
-    f = [f'{k}: {r[k]}' for k in ('stray_or_extra_limbs', 'contradicts_the_event', 'text_or_letters', 'other_fault') if not re.match(r'(none|no|yes)\W*$', str(r.get(k, '')).strip(), re.I)] if 'error' not in r else [r['error']]
+    f = [f'{k}: {r[k]}' for k in ('child', 'stray_or_extra_limbs', 'contradicts_the_event', 'text_or_letters', 'other_fault') if not re.match(r'(none|no|yes)\W*$', str(r.get(k, '')).strip(), re.I)] if 'error' not in r else [r['error']]
     f += [f'{p["who"]}: {p["arms"]} arms {p["hands"]} hands' for p in r.get('people', []) if (p.get('arms') or 0) > 2 or (p.get('hands') or 0) > 2 or p.get('legs_ok') is False]
     if f: bad += 1; print(i, '|', ' | '.join(f))
 print(len(R), 'looked at,', bad, 'flagged')
