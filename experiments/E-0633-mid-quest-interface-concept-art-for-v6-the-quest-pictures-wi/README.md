@@ -30,6 +30,20 @@ Pictures on the Codex subscription (`draw.sh`, as E-0624), each an edit of an ac
 
 Haiku: every word right, no crosses, no figure covered, the panels see-through shades (the check cards parchment). Interface cover by eye: A 12-15%, B 15-17% (it added a bottom card strip instead of plates under the feet, so B is not shown as asked), C ~15%, D ~20%; the checks 20-25% while they are up.
 
+### Round 2: layout C, the check past a line (pt 2117)
+
+`make-r2.py`, `page-r2.py`; page tab "Mid-quest interface, round 2". **R2C** an edit of R1C: the quest's title "Lay the Hollow Marshal to Rest" over its place; at the top-left the mercs the quest boosts or hampers (Maren up, the skeletons weak to her Spirit; Tamsin down, they resist her Physical arrows) beside the two mods; the cards' HP as 42/48, then icon-number pairs (kills, damage dealt as a sword, Hesk's injury) and the item; "Loot" and "Win 72%" labelled. **R2K** an edit of R1K3 laid out as R2C, its bar turned round: cold iron (fail), a gold line, hot gold (pass), the spark at the line.
+
+Haiku: every word right, no yellow bar, no crosses, nothing covers a figure. Off: R2K's line sits near 40% of the bar, not at 32% (a 68% pass); Maren's Spirit icon reads as a flame, close to Fire.
+
+### Round 3: the boosts on the cards, and the boss (pts 2120)
+
+`make-r3.py`, `page-r3.py`; page tab "Mid-quest interface, round 3". Three edits of R2C with the top-left down to the two mods: **R3A** a badge on the face's corner, **R3B** a bookmark tab on the card's top edge (green "Weak" with the Spirit icon, red "Resists" with the Physical icon), **R3C** on the damage pair (the type's icon, the number green or red). The designer: "not good. i think how about they are as icons above or under their health bars?", then before those were drawn, "wait nvm R3B is good" (pt 2120).
+
+The designer, while they drew: "oh i want you to mock the interface too when a boss appears and their splash in on screen, like in v5.", "and mock the critical moment when the boss is defeated", "the freeze frames*". Three edits of the crypt boss final in layout C: **R3BI** the boss intro after v5's (Run.tsx BossIntro: the splash, "Boss · Skeletons", the name, the ability and its rule, two mods with their effects, "Click to begin"; the ability and mods are examples, not v5 data); **R3BF** the impact freeze frame (the scene stark black and red, only the strike in colour, speed lines, the boss bar at its last sliver); **R3BK** the held frame after (1,284 with CRIT, the boss bar shattering, a cut-in band with Hesk's splash and "Final Cleave").
+
+Haiku: all words right, no crosses, all adults; R3BI's splash "strong", R3BF reads as a frozen impact frame (the figures a little muddy, the sword icons gone from the cards), R3BK "strong".
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
