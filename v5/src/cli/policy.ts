@@ -1894,7 +1894,7 @@ function seekAct(s: GameState): Act | null {
 function wantedTicks(s: GameState, b: string): Set<string> | null {
   if (b === EMBASSY) return new Set([favourKey(HABITS.embassyFaction)]); // D-1122: the one faction it lobbies
   const bs = s.base.buildings[b]!, goods = unlockedGoods(s, bs), top = wantedGoal(s);
-  const wall = new Set(top?.short.includes('goods') ? top.materials : []), now = nowGoods(s), next = wantedGoods(s);
+  const wall = new Set(top ? lackGoods(s, top) : []), now = nowGoods(s), next = wantedGoods(s);
   // the goal's materials, and their recipe inputs while short of what the goal needs made (E-0039 r6)
   for (const g of goods) if (!wall.has(g) && (s.stock[g] ?? 0) < wallNeed(s, g)) wall.add(g);
   const short = (g: string): boolean => {
@@ -1968,8 +1968,9 @@ function wallNeed(s: GameState, g: string): number {
   const top = wantedGoal(s);
   if (!top?.short.includes('goods')) return 0;
   const short = goodsShortWp(s, top);
-  if (top.materials.includes(g)) return (s.stock[g] ?? 0) + short / goodValueOf(g);
-  const feeds = top.materials.filter(m => GOODS[m]?.sources.some(src => src.recipes.some(r => r.includes(g))));
+  const lacks = lackGoods(s, top);
+  if (lacks.includes(g)) return (s.stock[g] ?? 0) + short / goodValueOf(g);
+  const feeds = lacks.filter(m => GOODS[m]?.sources.some(src => src.recipes.some(r => r.includes(g))));
   return feeds.length ? Math.max(...feeds.map(m => short / goodValueOf(m))) : 0;
 }
 /** What is enough of a good without the goal (the Jobs read this one: the goal reads the Jobs). */
@@ -2063,7 +2064,7 @@ function sellAct(s: GameState): Act | null {
 
 // ------------------------------------------------------------ the goal list: research, build, upgrades
 
-export interface Candidate { kind: 'research' | 'build' | 'node' | 'enable'; building: string; node?: string; label: string; score: number; serves?: boolean; ration?: string; prestige: number; gold: number; wp: number; materials: string[]; short: string[] }
+export interface Candidate { kind: 'research' | 'build' | 'node' | 'enable'; building: string; node?: string; label: string; score: number; serves?: boolean; ration?: string; prestige: number; gold: number; wp: number; materials: string[]; shares?: number[]; short: string[] }
 
 /** Goods the next need tier wants (the items of built need buildings), and the building materials of the next cost rung. */
 const WANTED = new WeakMap<GameState, Set<string>>();
@@ -2585,11 +2586,11 @@ function reachWeeks(s: GameState, c: Candidate): number {
     w = Math.max(w, need / Math.max(rise, HABITS.prestigeRiseFloor)); // Prestige comes in steps a player can take (staff, build, place)
   }
   if (c.short.includes('goods')) {
-    const have = coveredWp(s, c.materials, c.wp); // D-1136: each material its share
+    const have = coveredWp(s, c); // D-1136: each material its share
     const made = c.materials.reduce((a, g) => a + (s.base.flows[g]?.made ?? 0) * goodValueOf(g), 0);
     let gw = made > 0 ? (c.wp - have) / made : HABITS.unmadeWeeks; // nothing made yet: a maker or the Market is a few weeks off
     // E-0039 r5: goods the stall stocks are gold away (the goal's gold plus the shortfall at the stall's price)
-    const gpw = stallGoldPerWp(s, c.materials);
+    const gpw = stallGoldPerWp(s, lackGoods(s, c));
     if (gpw != null) gw = Math.min(gw, net > 0 ? Math.max(0, c.gold + goodsShortWp(s, c) * gpw - (s.gold - goldReserve(s))) / net : cap);
     w = Math.max(w, gw);
   }
@@ -2704,12 +2705,12 @@ function rawCandidates(s: GameState): Candidate[] {
   // E-0376 round 5: the Contracts Office deals its board unstaffed (D-0508), so it needs no hand either
   const hands = (b: string): number => ((JOBS[b] ?? []).some(j => j.kind === 'worker') && !moraleFor(b) && b !== 'Contracts Office' && !(b === ctl(s) && s.roster.thralls.length) && spare <= 0 ? -HABITS.noHandsCut : 0);
   // a buy that earns Prestige (a Prestige building, its research or tier step) may spend the margin: it raises held
-  const lack = (c: { prestige: number; gold: number; wp: number; materials: string[] }, earns = false, winterOff = 0): string[] => {
+  const lack = (c: { prestige: number; gold: number; wp: number; materials: string[]; shares?: number[] }, earns = false, winterOff = 0): string[] => {
     const sh: string[] = [];
     if (c.prestige && c.prestige > free - (earns ? 0 : margin)) sh.push('Prestige');
     const gold = c.gold;
     if (gold && gold > s.gold - reserve + winterOff) sh.push('gold'); // D-1130: the winter's food source and a room may spend the winter's keep (winterSource)
-    if (c.wp > coveredWp(s, c.materials, c.wp) + 1e-9) sh.push('goods'); // D-1136: every material its share (shortOf's rule)
+    if (c.wp > coveredWp(s, c) + 1e-9) sh.push('goods'); // D-1136: every material its share (shortOf's rule)
     return sh;
   };
   if (libraryOpen(s)) {
@@ -2735,7 +2736,7 @@ function rawCandidates(s: GameState): Candidate[] {
       const st = nodeState(s, b, n, act);
       if (st.blocked && !st.blocked.startsWith('short of') && st.blocked !== OPEN_SLOT) continue; // D-1200: a housing slot opens its hold slot first
       const score = nodeScore(s, b.name, n.kind, n, wanted, idle, st.cost.gold, st.cost.gold + st.cost.wp * P.base.wpToGold);
-      out.push({ kind: 'node', building: b.name, node: n.id, label: `${b.name}: ${n.label}`, score, prestige: st.cost.prestige, gold: st.cost.gold + (n.kind === 'room' ? roomFor(s, b.name)?.gold ?? 0 : 0), wp: st.cost.wp, materials: st.cost.materials, short: lack(st.cost, category(b.name) === 'Prestige' && n.kind === 'tier', winterSource(s, { kind: 'node', building: b.name, node: n.id })) });
+      out.push({ kind: 'node', building: b.name, node: n.id, label: `${b.name}: ${n.label}`, score, prestige: st.cost.prestige, gold: st.cost.gold + (n.kind === 'room' ? roomFor(s, b.name)?.gold ?? 0 : 0), wp: st.cost.wp, materials: st.cost.materials, shares: st.cost.shares, short: lack(st.cost, category(b.name) === 'Prestige' && n.kind === 'tier', winterSource(s, { kind: 'node', building: b.name, node: n.id })) });
     }
   }
   // re-enable what a dip made it Disable (no gold: D-0307), before buying more
@@ -2784,7 +2785,7 @@ function candidateAct(s: GameState, c: Candidate): Act {
 
 /** D-1138: does the stall sell one of the goods a goal lacks (it has no limit, so any of them on the stall covers the shortfall)? */
 function smallStockCovers(s: GameState, c: Candidate): boolean {
-  return goodsShortWp(s, c) > 0 && c.materials.some(g => onStall(s, g));
+  return lackGoods(s, c).some(g => onStall(s, g));
 }
 /** D-1138: the auto-player's lot at the stall: HABITS.stallLot by the Market's tier. */
 export const stallLot = (s: GameState): number => HABITS.stallLot[Math.min(HABITS.stallLot.length, s.base.buildings[MARKET]?.tier ?? 1) - 1]!;
@@ -2799,9 +2800,12 @@ export function stallGoldPerWp(s: GameState, materials: string[]): number | null
   for (const g of materials) if (onStall(s, g)) { const v = stallUnit(s, g) / goodValueOf(g); if (best == null || v < best) best = v; }
   return best;
 }
+/** The materials a cost is short of now: only these are bought or made for it (a goal waiting on fruit wants no more hides). */
+export const lackGoods = (s: GameState, c: { wp: number; materials: string[]; shares?: number[] }): string[] =>
+  materialUnits(c).filter(({ good, units }) => (units - (s.stock[good] ?? 0)) * goodValueOf(good) > 1e-9).map(x => x.good);
 /** WP of materials a candidate still lacks. */
-export const goodsShortWp = (s: GameState, c: { wp: number; materials: string[] }): number =>
-  Math.max(0, c.wp - coveredWp(s, c.materials, c.wp)); // D-1136: every material its share
+export const goodsShortWp = (s: GameState, c: { wp: number; materials: string[]; shares?: number[] }): number =>
+  Math.max(0, c.wp - coveredWp(s, c)); // D-1136: every material its share
 
 /**
  * W1 (E-0128): the gold a purchase leaves untouched. What keeps a merc from leaving (the Food ration's maker, a leave need's
@@ -2875,20 +2879,20 @@ const pinchGold = (s: GameState): number => { const n = pinchNext(s); return n &
  * always may, and so does a room: it houses a recruit, a hand every source needs (holding rooms back, seeds 5 and 17 ran short of
  * hands, the Library stood empty, Prestige fell and dimmed the water yield, and mercs left over Drink).
  */
-function keepsGoods(s: GameState, c: { kind: string; building: string; node?: string; ration?: string; wp: number; materials: string[] }): boolean {
+function keepsGoods(s: GameState, c: { kind: string; building: string; node?: string; ration?: string; wp: number; materials: string[]; shares?: number[] }): boolean {
   if (!c.wp) return true;
   // D-1140: every buy but the source itself leaves an unsourced material's source its materials (the last clay buys the clay yield)
   const mat = materialSource(s, c) ? null : materialNext(s);
   if (mat && c.materials.some(g => mat.materials.includes(g))) {
-    const after = { ...s.stock }; for (const { good, units } of materialUnits(c.materials, c.wp)) after[good] = (after[good] ?? 0) - units;
-    if (coveredWp({ stock: after }, mat.materials, mat.wp) < mat.wp - 1e-9) return false;
+    const after = { ...s.stock }; for (const { good, units } of materialUnits(c)) after[good] = (after[good] ?? 0) - units;
+    if (coveredWp({ stock: after }, mat) < mat.wp - 1e-9) return false;
   }
   if (leaveSource(s, c) || leaveMaker(s, c) || (c.building === 'Dormitory' && c.node === 'room')) return true;
   const next = pinchNext(s);
   if (!next || !c.materials.some(g => next.materials.includes(g))) return true;
   // D-1136: what this buy takes of each shared material, against the next goal's share of it
-  const after = { ...s.stock }; for (const { good, units } of materialUnits(c.materials, c.wp)) after[good] = (after[good] ?? 0) - units;
-  return coveredWp({ stock: after }, next.materials, next.wp) >= next.wp - 1e-9;
+  const after = { ...s.stock }; for (const { good, units } of materialUnits(c)) after[good] = (after[good] ?? 0) - units;
+  return coveredWp({ stock: after }, next) >= next.wp - 1e-9;
 }
 
 /** The best affordable purchase; a close top goal holds back what it lacks (the player saves for it). */
@@ -2898,7 +2902,7 @@ function buyAct(s: GameState): Act | null {
   const top = cs[0];
   // E-0039 r5: a goal short of goods the stall stocks is saved for in gold like a gold goal (the player buys the goods);
   // before, nothing was saved for it, so gold went elsewhere while the goal waited on what the base makes
-  const gpw = top?.short.includes('goods') ? stallGoldPerWp(s, top.materials) : null;
+  const gpw = top?.short.includes('goods') ? stallGoldPerWp(s, lackGoods(s, top)) : null;
   if (top && top.short.length && (!top.short.includes('goods') || gpw != null)) {
     // save only for a goal a few weeks off at the recent pace (gold: net change + wages; Prestige: held's rise)
     const h = s.history.slice(-4), weeks = Math.max(1, h.length), before = s.history.at(-1 - h.length);
@@ -3036,7 +3040,7 @@ function marketAct(s: GameState): Act | null {
   if (!goods.length) return null;
   const spare = s.gold - HABITS.pileWeeks * weeklyWages(s), used = usedGoods(s), lot = stallLot(s);
   // the goods the top goal lacks (E-0039 r2: gold buys the bulk the base builds with, D-0308), keeping the goal's own gold
-  const goal = wantedGoal(s), lacks = new Set(goal?.short.includes('goods') ? goal.materials : []);
+  const goal = wantedGoal(s), lacks = new Set(goal ? lackGoods(s, goal) : []);
   const saving = goal?.short.includes('gold') ? goal.gold : 0;
   const low = (g: string): boolean => (s.stock[g] ?? 0) < HABITS.stockWeeks * Math.max(0.5, useOf(s, g));
   const packNeed = itemGoodsNeed(s);
@@ -3051,7 +3055,7 @@ function marketAct(s: GameState): Act | null {
     const act = (qty = lot): Act | null => stallBuy(s, g, qty);
     // D-1140: the units the goal still lacks of it, whole (the stall sells any amount: a lot of five at 15 gold a unit took the whole
     // week's quest pay for the 0.35 wood a T1 purchase needs, seed 1)
-    const need = (): number => { const u = goal ? materialUnits(goal.materials, goal.wp).find(x => x.good === g)?.units ?? 0 : 0; return Math.max(1, Math.ceil(u - have - 1e-9)); };
+    const need = (): number => { const u = goal ? materialUnits(goal).find(x => x.good === g)?.units ?? 0 : 0; return Math.max(1, Math.ceil(u - have - 1e-9)); };
     if (HABITS.materialSource && lacks.has(g)) { const q = need(); if (s.gold - stallCost(s, g, q) >= (out ? goldReserve(s) : goldReserve(s) * 2 + (goal?.gold ?? 0))) { const a = act(q); if (a) return a; } }
     else if (lacks.has(g) && s.gold - price >= (out ? goldReserve(s) : goldReserve(s) * 2 + (goal?.gold ?? 0))) { const a = act(); if (a) return a; }
     // a used good the base is out of, keeping the gold a gold-short goal saves (E-0044); D-0458 (D-0456 item 1): a good only a ration

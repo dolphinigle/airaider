@@ -4,7 +4,7 @@
 // them for every tile stays cheap. previewWeek itself is untouched: the auto-player and the bench keep calling it as before.
 // D-0492 (docs/design/wp-model.md): when the work-point refactor lands, only buildingKey changes.
 
-import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
+import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TilePlan, TileRow, WpPart } from '../types';
 import { P, rowPay, stepTarget } from '../params';
 import { worldLevel } from '../quest/board';
 import { stallFamilies } from '../base/stall';
@@ -567,6 +567,9 @@ export function tileView(s: GameState, name: string): TileView | null {
   return { name, cells, goods, picks: goods.flatMap(g => g.picks), raw: plan.raw, used: plan.used, unused: plan.unused, idle: plan.idle, price: tilePrice(b), next: autoOn(s, b) ? AUTO_NEXT : lastGood(b) ? tileLabel(lastGood(b)!) : null, away, skill, best, spare, warns };
 }
 
+/** A production building's tile plan for this week as planned now. */
+const weekPlanOf = (s: GameState, name: string): TilePlan | undefined => { const p = projectWeek(s); return (p.projected.base.wp[name] ?? buildingWp(p.projected, name)).tiles; };
+
 /** D-1154: a production building whose work runs past its tiles this week (its projected tile plan's `unused`, as tileView reads it). */
 export interface TileWaste {
   name: string;
@@ -581,7 +584,7 @@ export interface TileWaste {
 export function tileWaste(s: GameState, name: string): TileWaste | null {
   const b = s.base.buildings[name];
   if (!b || !isProduction(name)) return null;
-  const p = projectWeek(s), plan = (p.projected.base.wp[name] ?? buildingWp(p.projected, name)).tiles;
+  const plan = weekPlanOf(s, name);
   if (!plan || plan.unused < 0.1 - 1e-9) return null; // a tenth of a tile or more: less is not worth a tile's gold to say (show only)
   const skips = skipWords(plan), work = round1(plan.raw), unused = round1(plan.unused), price = tilePrice(b), tiles = plan.tiles.length;
   const fix = skips.length ? `tiles skip (${skips.join(', ')}): buy a tile ${price} g or repaint` : `buy a tile ${price} g`;
@@ -591,6 +594,31 @@ export function tileWaste(s: GameState, name: string): TileWaste | null {
 /** D-1154: every production building wasting work this week, in base order (the week plan's warning, the End week preview). */
 export const tileWastes = (s: GameState): TileWaste[] =>
   holdOrder(s).flatMap(name => { const w = tileWaste(s, name); return w ? [w] : []; });
+
+/** Every missing tile at once (the End week popup's "Buy all tiles"): each building's count, the total and its gold, and how far the gold held goes. */
+export interface MissingTiles { tiles: Record<string, number>; n: number; gold: number; canN: number; canGold: number }
+/** D-1103 point 2165 (the designer: "in the "end week?" screen add a "buy all tiles" for all the missing tiles"): the tiles that would take this
+ *  week's wasted work, a bought tile starting as buyTiles paints it. A building whose new tiles would only skip as its others do (a target
+ *  reached, inputs short) is left out: it wants repainting. Null: no tile would help. */
+export function missingTiles(s: GameState): MissingTiles | null {
+  const wastes = tileWastes(s);
+  if (!wastes.length) return null;
+  const buildings = { ...s.base.buildings };
+  for (const w of wastes) { const b = buildings[w.name]!, g = lastGood(b); buildings[w.name] = { ...b, tiles: [...b.tiles, ...Array.from({ length: w.need }, () => g)] }; }
+  const t: GameState = { ...s, base: { ...s.base, buildings } }, out: MissingTiles = { tiles: {}, n: 0, gold: 0, canN: 0, canGold: 0 };
+  for (const w of wastes) {
+    const worked = (weekPlanOf(t, w.name)?.tiles ?? []).reduce((a, x, i) => (x.units > EPS ? i + 1 : a), 0), n = Math.max(0, worked - w.tiles);
+    if (!n) continue;
+    out.tiles[w.name] = n; out.n += n;
+    let b = s.base.buildings[w.name]!, open = true;
+    for (let k = 0; k < n; k++) {
+      const g = tilePrice(b);
+      out.gold += g; b = { ...b, tiles: [...b.tiles, null] };
+      if (open && out.canGold + g <= s.gold) { out.canGold += g; out.canN++; } else open = false;
+    }
+  }
+  return out.n ? out : null;
+}
 
 /** A building's key number for its tile and card: this week's projected output in its own unit, with last week's in the tip. */
 export function buildingKey(s: GameState, name: string): BuildingKey {
@@ -768,7 +796,7 @@ export function costView(s: GameState, c: Cost): CostItem[] {
   }
   if (c.gold > 0) out.push({ kind: 'gold', icons: [RESOURCE_GLYPH.gold], need: c.gold, have: s.gold, short: c.gold > s.gold, tip: ['Gold', haveLine(s.gold, c.gold)] });
   // D-1136 (FT-048): every material is required, each its even share of the WP: one chip a good, in its units
-  if (c.wp > EPS && c.materials.length) for (const { good: g, units: need } of materialUnits(c.materials, c.wp)) {
+  if (c.wp > EPS && c.materials.length) for (const { good: g, units: need } of materialUnits(c)) {
     const have = s.stock[g] ?? 0;
     out.push({ kind: 'goods', icons: [goodGlyph(g)], goods: [g], need, have, short: need > have + EPS, tip: [g, haveLine(have, need)] });
   }
