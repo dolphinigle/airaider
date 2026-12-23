@@ -102,6 +102,10 @@ An injured squad member stands out (pt 2162): red frame, broken heart, hourglass
 
 "Won" is gone from the quest, one of the squad carries an MVP tag; "Lost" stays (pt 2164).
 
+### Round 10: settled, and drawn again (pt 2166; `make-r10.py`, `draw-r10.sh`)
+
+One of the squad comments on the quest, in about three of four quest weeks (`lines.js` SAY_QUEST, SAY_WHERE). Two pictures from the mock: RAM (merc, seed 42, week 25) and RAT (thrall, seed 15, week 57), the level-up cards the bright heart as in R7M2; every number and sentence of the prompts was compared with the mock's page text by code.
+
 ## Verdict
 
 ## Next
