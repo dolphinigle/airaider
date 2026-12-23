@@ -29,6 +29,8 @@ Idle and work are approved (E-0635). The same method for the next three. A rest 
   4. Sheets 1, 4 and 5 are drawn with that sentence, 2, 3 and 6 without it. Left: the overseer's leisure touches the left side for about 30 pixels, the butcher slightly.
 - Artifact, tab "Rest, leisure, talk": [Sprite poses](https://claude.ai/artifact/AtwfpcjwkNTqdPjmhq4p8A).
 
+- The designer (point 2138): the smith against an anvil block is not realistic on a quest or in her room; the rest are fine. The brief now allows only what they carry on the road and asks how the person would really sit or sleep. Only the smith's rest was written and drawn again (asleep under her cape, hugging her hammer); all other pictures are unchanged.
+
 ## Verdict
 
-Open: the designer has not judged it yet.
+Rest, leisure and talk approved apart from the smith's rest, which is redrawn and waits for the designer's look.

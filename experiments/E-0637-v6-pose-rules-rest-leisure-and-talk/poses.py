@@ -15,8 +15,8 @@ The fields:
 Everyone is alone in their pictures. Attractive, confident adults, safe for work.'''
 WHO = {x['id']: x['who'] for x in json.load(open(glob.glob(HERE + '/../E-0635-*/poses.json')[0]))}
 F = ['rest', 'leisure', 'talk']
-def write():
-    ids = UNITS; rows = []
+def write(only=(), keys=()):   # write id,id rest,talk: only those lines of those ids are written again
+    ids = list(only) or UNITS; rows = []
     for s in ids:
         r, l = S.unit(s); rows.append(json.dumps({'id': s, 'kind': r['kind'], 'name': r['name'], 'twist': r['twist'], 'personality': r['personality'], 'expression': r['expression'], 'body': r.get('bodyText') or r['body'], 'job': r['job'], 'work': r['work'], 'splash': {'pose': l['pose'], 'faces': l['faces'], 'look': l['look'], 'out': S.BULGE.sub('', l['out']), 'restraints': l.get('res', ''), 'kit': l['kit'], 'ears': l.get('ears', '')}}, ensure_ascii=False))
     msg = '\n'.join(rows) + '\n\nReply with one JSON object per character, in this order, each on ONE line: {"id", ' + ', '.join(f'"{f}"' for f in F) + '}.'
@@ -25,6 +25,9 @@ def write():
         for x in r: assert all(x.get(f) for f in F) and not re.search(r'crotch|bulge|genital', json.dumps(x), re.I), x['id']
         return r
     r = P.tries(go, 'poses')
+    
+    if only:
+        N = {x['id']: x for x in r}; r = json.load(open(HERE + '/poses.json')); [x.update({k: N[x['id']][k] for k in keys or F}) for x in r if x['id'] in N]
     json.dump(r, open(HERE + '/poses.json', 'w'), indent=1, ensure_ascii=False)
     for x in r: print(x['id'], '\n  R:', x['rest'], '\n  L:', x['leisure'], '\n  T:', x['talk'])
 def dot(s): s = s.strip().rstrip('.'); return s[0].upper() + s[1:] + '.'
@@ -75,4 +78,4 @@ def draw(k):
             except queue.Empty: return
             one(*x)
     T = [threading.Thread(target=go) for _ in range(k)]; [t.start() for t in T]; [t.join() for t in T]
-if __name__ == '__main__': {'write': write, 'prompts': prompts, 'draw': lambda: draw(int(sys.argv[2]))}[sys.argv[1]]()
+if __name__ == '__main__': {'write': lambda: write(*[a.split(',') for a in sys.argv[2:]]), 'prompts': prompts, 'draw': lambda: draw(int(sys.argv[2]))}[sys.argv[1]]()
