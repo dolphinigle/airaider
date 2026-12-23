@@ -6,6 +6,7 @@ def todo():
     J=[(f.split('/')[-2],os.path.basename(f)[:-4]) for f in glob.glob(D+'/prompts/*/*.txt')]
     F=open(D+'/first.txt').read().split() if os.path.exists(D+'/first.txt') else []   # ids to draw before the rest
     return sorted(J,key=lambda j:('/'.join(j) not in F,int(j[1].rsplit('-',1)[1]),hashlib.md5('/'.join(j).encode()).hexdigest()))
+def paused(): return set(open(D+'/paused.txt').read().split()) if os.path.exists(D+'/paused.txt') else set()   # tables on hold, read before every picture
 pic=lambda j:f'{D}/pics/{j[0]}/{j[1]}.png'
 def rows(): return [json.loads(l) for l in open(D+'/log.jsonl')] if os.path.exists(D+'/log.jsonl') else []
 def state():
@@ -55,7 +56,7 @@ def worker(n):
         if time.time()<wait_until[0]: time.sleep(20); continue
         if shutil.disk_usage(D).free<20<<30 or shutil.disk_usage(os.path.expanduser('~')).free<4<<30: print('disk is low, stopping'); return
         with mu:   # first.txt is read before every picture, so ids can jump the queue without a stop
-            F=open(D+'/first.txt').read().split() if os.path.exists(D+'/first.txt') else []; n=next((k for k,q in enumerate(Q) if '/'.join(q) in F),0); j=Q.pop(n) if Q else None
+            F=open(D+'/first.txt').read().split() if os.path.exists(D+'/first.txt') else []; P=paused(); G=[k for k,q in enumerate(Q) if q[0] not in P]; n=next((k for k in G if '/'.join(Q[k]) in F),G[0] if G else None); j=Q.pop(n) if G else None
         if not j: return
         draw(j)
 print(len(Q),'to draw,',N,'at once',flush=True); W=[threading.Thread(target=worker,args=(n,)) for n in range(N)]; [w.start() for w in W]; [w.join() for w in W]; state()

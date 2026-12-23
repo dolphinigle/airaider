@@ -23,7 +23,13 @@ The designer's go (D-1103 point 2066): draw the splash and faces of every race b
 - `bolder.py` (D-1103 point 2068): twenty women's outfits rewritten as ten bikinis and ten bare-legged leotards, in the table and the splash lines; exactly those 20 prompts changed. `bold-*.txt`: the women shown on the page's "Boldest women" tab.
 - `first.txt` in the data folder is read before every picture, so ids can jump the queue without stopping the run.
 
-## PAUSED 2026-12-23 14:39 (the designer: "pls pause and record the progress. we are running out of codex tokens.")
+## RESUMED 2026-12-23 (the designer: "resume until token ran out then tell me and ill upgrade")
+
+Started again with `resume.sh`, 2,287 left. At the usage limit: tell the designer at once. The run waits 20 minutes and tries again by itself, so after the upgrade nothing needs restarting (same ChatGPT account).
+
+**Wolfkin, dragonkin and catkin on hold (the designer, the same day: "pls pause image gneeration on wolfkin, dragonkin, and catkin").** The six tables are named in `/mnt/work/airaider-splash/paused.txt`, which `run.py` reads before every picture: take a name out to draw it again (if the run has ended, `bash resume.sh`). At the hold: 834 of 1,604 drawn, 1 refused, 769 left (wolfkin 267 and 263, dragonkin 288 and 247, catkin 279 and 259). The other twelve tables go on, 1,506 left.
+
+## Paused 2026-12-23 14:39 (the designer: "pls pause and record the progress. we are running out of codex tokens.")
 
 **2,584 of 4,880 drawn, 9 refused, 2,287 left**, about 210 an hour, so about 11 hours more. No usage limit was hit; every face cut. Every table is 48 to 58% done (mercs and thralls alike), since the run takes each table's first looks first.
 
