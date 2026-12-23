@@ -111,6 +111,13 @@ The designer on round 9: "the angle is too extreme though" / "but the idea seems
 
 The more the body turns, the surer the legs change and the less it looks like one walk.
 
+### Round 12: only the hips, the other nine people
+
+The designer on round 11: "only the hips turn  work on all 6 from what i see? can you demo more just htat one" (Haiku had counted 2 of 6: its leg reading is stricter than the designer's eye). `walkhips.py`, nine sheets, all drawn at the first try; a carrying hand stays still, the free arm swings ("Left arm forward" / "Left arm back").
+
+- Haiku: seven of nine read as one walk. The cook's skimmer changes hands; the butcher's second step seems to hold another thing.
+- Legs by the reader: sure on two (cook, pit champion), hidden or the same on the rest. Not judged by the designer yet.
+
 ## Verdict
 
 The poses: "overall the poses are great" (D-1103 point 2178), the dragonkin halberdier's blow "excellent". The forced shade is refused; the walk is still open. Next: the poses in two phases, concepts in the table first (point 2179).
