@@ -3978,3 +3978,4 @@ Next: the remaining concept art (concept-art.md section 7).
 - **Six colours for the six words:** Common warm grey, Uncommon green, Rare blue, Epic purple, Legendary amber gold, Mythic crimson; gold leaf from Legendary up.
 - **A "+" tier is striped:** its band in even diagonal stripes, all running one way, of its own word's colour and the next word's (Common+ grey and green ... Mythic+ crimson and black ink); its wash a soft blend of the two. Mythic++ is black ink with its lines and lettering in pale gold.
 - This replaces v5's thirteen separate colours (D-0974) for the look; the thirteen tiers stay (*Claude's reading*).
+- **Mythic is for items only; characters go up to Legendary.** The designer, verbatim: "(pls note: mythic only exist for items. characters only exist up to legendary)". So a unit card never shows a Mythic tier; the Mythic cards on the concept sheets only show the look.
