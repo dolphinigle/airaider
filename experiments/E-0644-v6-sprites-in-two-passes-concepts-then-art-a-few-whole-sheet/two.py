@@ -4,7 +4,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)); X = lambda n: glob.glob(f'{HE
 W = '/mnt/work/airaider-splash/pages/pose5'; S = Q.S; P = Q.P; Q.W = W; Q.HERE = HERE; os.makedirs(W + '/in', exist_ok=True); J = lambda f: json.load(open(f)); POOL = X(639) + '/pool/'
 UNITS = ['elf-woman/doctor-4', 'easterner-man/two-handed-heavy-2', 'dragonkin-woman/ranged-unorthodox-4', 'northerner-man/negotiation-3', 'wolfkin-man/thrall-artistry-4', 'orc-woman/thrall-crafting-2']
 WORK = {'easterner-man/two-handed-heavy-2': 'Intimidation: Punisher at the Pillory Hall, locks prisoners in the pillories and keeps them meek', 'dragonkin-woman/ranged-unorthodox-4': 'Overseer: keeps watch over the thralls from the top of the stone Watchtower'}   # point 2183
-C = ['idle', 'sad', 'leisure', 'rest', 'talk', 'angry', 'surprised', 'celebrate', 'work', 'blow']; F = ['who', 'idle', 'sad', 'leisure', 'rest', 'talk', 'angry', 'surprised', 'torn', 'celebrate', 'a', 'b', 'other', 'windup', 'attack', 'carry', 'swing', 'grip']
+C = ['idle', 'sad', 'leisure', 'rest', 'talk', 'angry', 'surprised', 'celebrate', 'work', 'walk', 'blow']; F = ['who', 'idle', 'sad', 'leisure', 'rest', 'talk', 'angry', 'surprised', 'torn', 'celebrate', 'a', 'b', 'other', 'windup', 'attack', 'carry', 'swing', 'grip']
 HEAD = 'You pose finished characters of airaider, a turn-based medieval-fantasy mercenary-company management game (a medieval-to-musket world). Each character is fixed: the row says who they are, the splash how they look and what they wear and carry. Each gets a sheet of small game sprites, turned to the right.\n\n'
 def ideas(k=12):
     r = random.Random('E-0644'); o = ''

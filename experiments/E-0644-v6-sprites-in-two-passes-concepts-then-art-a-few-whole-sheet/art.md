@@ -17,7 +17,7 @@ The fields:
 - "who": for the painter: the people they come from, man or woman, the build, and the two or three things that make them recognisable at this size, 15 to 25 words.
 - "torn": what is torn in the surprised picture, 6 to 14 words. The chest of a woman and the hips of everyone stay covered.
 - "other": who the silhouette at work is, a grown adult of the same gender as the character, 1 to 3 words without "a" or "the", or "" when they work alone.
-- "carry": what they carry when they walk and in which hand, 3 to 8 words, such as "Halberd on the right shoulder".
+- "carry": the walk idea, said for the painter: what they carry and in which hand, 3 to 8 words, such as "Halberd on the right shoulder". It goes into the settled wording of both walking pictures.
 - "swing": the arm that swings free on the walk, "left", "right", "both" or "none".
 - "grip": the hand on the weapon in the blow, "right hand", "left hand", "both hands" or "one weapon in each hand".
 Everyone else is alone in their pictures. Attractive, confident adults, safe for work.
