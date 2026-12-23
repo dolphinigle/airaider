@@ -26,3 +26,5 @@ The designer's go (D-1103 point 2066): draw the splash and faces of every race b
 ## Next
 
 When it is done: the Haiku review of the pillory pictures (E-0625 `stocks.json`, `see.py stock`), the refused ones and the uncut faces listed for the designer, a page to look through them.
+
+Then message the folder 3 session (E-0627) with what is done and what is still open: it merges both sets of pictures (relayed by it from the designer, 2026-12-23: "once /4/ is finished, we'll have you merge everything instead").
