@@ -338,6 +338,7 @@ Rules:
 - **A Codex draw worker started inside the repo follows AGENTS.md: 4 of 6 ran `git pull --rebase` in the shared folder (it failed only because the tree was dirty). Start it from an empty folder, with full paths in its brief.** (E-0622)
 - **"Any extra limb?" does not find a third arm; "trace every hand and sleeve to a shoulder", at high effort, does (Haiku, 0 of 3 against 2 of 3). Test a picture check on a known fault first.** (E-0625)
 - **Asked for variety in one feature, the writer invents odd shapes (horns like cannon barrels, zigzags, halos). Give the few natural shapes to choose from, and let the variety come from several features at once.** (E-0625)
+- **Horns named after an animal, or "ridged" or "ringed", are drawn as a goat's; "dragon horns, smooth, raked back, tapering to a point" are drawn as a dragon's** (24 of 24 reads). (E-0625)
 - **An image model has a default dragon: fin ears and swept-back horns. Say what stands at the side of the head ("smooth head with no ears") and it stops adding them.** (E-0625)
 - **Asked for an "angry" face, the writer gave one in five a sad pout, a sorrowful frown or rolled eyes; one read of that face alone, a table a call, finds and fixes them.** (E-0621)
 - **A writer gives every race the same first idea for a job (a leap between rooftops with a longbow, a stewpot heaved off the fire): read across the tables, job by job, after reading inside each; 4% were twins.** (E-0621)

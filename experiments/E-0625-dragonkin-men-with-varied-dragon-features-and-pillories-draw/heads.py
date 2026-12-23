@@ -5,6 +5,7 @@
   rewrite       write again for the men whose head changed
   trex          the other dinosaurs become dragons again
   horns, lines  every odd pair of horns made natural, then the lines written again
+  dragon merc|thrall   goat-like horns become dragon horns (then lines, save)
   snouts, snoutlines merc|thrall   only the hooked snouts and the fossil digger's change, varied
   save          into the table's rows and E-0620's batches
   count         the shares, from the plan"""
@@ -15,7 +16,7 @@ R = {x['id']: x for f in ROWS for x in json.load(open(f))}; L = {k: {x['id']: x 
 hair = lambda x: not re.search(r'no (?:head )?hair', x['face'], re.I)
 ONLY = set()
 GUIDE = '''A guide, close to it rather than exact, out of every 100 men:
-- Horns: one matched pair of a natural shape in ONE clean curve, never weird: swept back (about half, from short to very long), ram curls, ibex or gazelle horns rising and arching back, bull horns curving out and up, a few stag antlers, a few with one tip snapped. They differ by thickness, length, ridges, polish, colour and tips.
+- Horns: one matched pair of DRAGON horns in ONE clean line, never weird and never a goat's: smooth, tapering to a sharp point, raked back from the brow or the back of the skull. They differ by length, thickness, angle, straight or gently curved, finish, colour and tips. A few bull horns, antlers and rams, as given.
 - Crown: about half bare and smooth. The others: a row of spines, a tall sail, overlapping bony plates, a knobbly ridge, a soft feathery crest (two or three). A man marked HAIR keeps his hair, and nothing else goes on his crown.
 - Sides of the head: about 75 bare and smooth, with no ears at all. About 10 small pointed scaled ears, about 10 spikes or a bony guard on the cheeks, at most 5 fins or frills, only for a man of water, wind or soft manners.
 - Snout: varied, as given: square like a crocodile's, broad and rounded like a lizard's, short and blunt, long and straight, narrow. Never hooked, never a beak.
@@ -139,9 +140,35 @@ Reply with one JSON object per man who changes, each on one line: {{"id", "horns
         # what stands now is the start, so nothing fixed since goes back
         json.dump([dict(id=z['id'], face=R[z['id']]['face'], look=L[k][z['id']]['look'].split('; wings: ')[0], faces=L[k][z['id']]['faces']) for z in Z], open(f'{H}/written-{k}.json', 'w'), indent=0, ensure_ascii=False)
     with cf.ThreadPoolExecutor(2) as e: list(e.map(one, ('merc', 'thrall')))
+GOAT = r"\bram\b|\bram-|mouflon|ibex|gazelle|antelope|oryx|kudu|goat|curl|spiral|ridge|ringed|\brings?\b"
+def dragon():
+    """the designer, 2026-12-23: "dragonkin: way too many have that goat like horns", "thats not very dragon-ey": one Opus medium call a kind; then `lines` and `save`"""
+    k = A[2]; Z = json.load(open(f'{H}/plan-{k}.json')); few = max(2, round(len(Z) / 40))
+    bad = [z['id'] for z in Z if z['horns'] != 'no horns' and z['id'] not in KEEP and re.search(GOAT, z['horns'], re.I) and not re.search(r'antler|bull|bison|buffalo|aurochs|yak|\box\b', z['horns'])]
+    s = f'''You are the character designer of {P.WORLD}. Below are {len(bad)} grown dragonkin men, handsome anthro dragons, whose horns look like a goat's or a ram's. That is not dragon-like. Give each a pair of true DRAGON horns, as on the great dragons of fantasy art: smooth and hard, thick at the base, tapering to a sharp point, raked back from the brow or the back of the skull.
+They vary, and no two men have the same:
+- line: dead straight and raked back; one long gentle curve like a sabre; low and close along the skull; raised high and swept back; short, stout and sharp;
+- weight: slender, strong, massive;
+- finish: polished like obsidian, matt, scaled over the base, keen-edged, faceted, weathered and scarred;
+- colour: his old horn colour, now and then darkening or paling to the tips, a glow deep inside for a man of magic; keep decoration that suits him (a gold cap, a band, a ribbon).
+Always one matched pair in one clean line. Never curled, coiled, ridged, ringed, wavy, hooked, forked, or pointing forward or sideways, and never an animal's name.
+At most {few} of them, big old brawlers or herders it truly suits, may keep heavy ram horns.
+Reply with one JSON object per man, in this order, each on one line: {{"id", "horns": 5 to 10 words, with "dragon horns" in it unless he keeps ram horns}}.'''
+    m = '\n'.join(f"{z['id']} | {R[z['id']]['name']} | {R[z['id']]['body']} | {z['horns']}" for z in Z if z['id'] in bad)
+    def go():
+        n = {x['id']: x['horns'] for x in (json.loads(q.rstrip(',')) for q in re.findall(r'^\s*(\{.*\},?)\s*$', P.ask(s, m, effort='medium', writes=False)[0], re.M))}; assert set(n) == set(bad), (len(n), len(bad))
+        ram = [i for i, h in n.items() if re.search(r'\bram\b', h)]; assert len(ram) <= few, ram; w_ = [h for i, h in n.items() if i not in ram and ('dragon horns' not in h or re.search(GOAT + '|forward|sideways|hook|fork|wav|twist', h, re.I))]; assert not w_, w_[:5]; return n
+    n = P.tries(go, f'dragon {k} {len(bad)}')
+    for z in Z: z['horns'] = n.get(z['id'], z['horns'])
+    json.dump(Z, open(f'{H}/plan-{k}.json', 'w'), indent=0, ensure_ascii=False); E_ = json.load(open(f'{H}/extras-{k}.json'))
+    for x in E_:
+        if x['id'] in n and x['head']: x['head']['horns'] = n[x['id']]
+    json.dump(E_, open(f'{H}/extras-{k}.json', 'w'), indent=0, ensure_ascii=False); json.dump(sorted(n), open(f'{H}/raw/horns-changed-{k}.json', 'w'))
+    json.dump([dict(id=z['id'], face=R[z['id']]['face'], look=L[k][z['id']]['look'].split('; wings: ')[0], faces=L[k][z['id']]['faces']) for z in Z], open(f'{H}/written-{k}.json', 'w'), indent=0, ensure_ascii=False)
+    print(k, 'changed', len(n), 'of', len(Z), '|', ' / '.join(n.values()), flush=True)
 def lines():
     global ONLY
-    for k in A[2:] or ('merc', 'thrall'): ONLY = set(json.load(open(f'{H}/raw/horns-changed-{k}.json'))); write(k, 'horns')
+    for k in A[2:] or ('merc', 'thrall'): ONLY = set(json.load(open(f'{H}/raw/horns-changed-{k}.json'))); write(k, 'dragon')
 BEAK = r"hook|beak|hawk|eagle|raptor|falcon"
 def snouts():
     """the designer, 2026-12-23: "tonic brewer snout looks like beak, beak is bacd", "fossil digger snout is very weird too", "vary the snout to some extent", "the other snouts are fine too, im pointing the ones that are not fine": only the hooked snouts and the fossil digger's change"""
