@@ -1,62 +1,82 @@
-"""v6 pose rules, wind-up and attack (unit-art.md section 8), the way E-0638 did the four feelings; two cells a row, as wide as planned for the real sheet.
+"""All fourteen v6 poses on one real sheet, posed from E-0639's pools (unit-art.md section 8). The four feelings are E-0638's, approved.
   python3 -B poses.py write [ids [fields]] | prompts | draw N"""
 import glob, json, os, queue, random, re, shutil, subprocess, sys, tempfile, threading, time
 import numpy as np
 from PIL import Image, ImageDraw
-HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, glob.glob(HERE + '/../E-0628-*')[0]); import sheet as S
-W = '/mnt/work/airaider-splash/pages/pose4'; P = S.P; Q8 = lambda s: s.replace('/', '--')
-UNITS = ['catkin-woman/smithing-3', 'wolfkin-man/intimidation-1', 'westerner-woman/negotiation-1', 'elf-man/thrall-lore-3', 'orc-man/doctor-2', 'orc-woman/thrall-cooking-1', 'westerner-woman/thrall-melee-2', 'dragonkin-man/polearm-1', 'catkin-man/two-handed-heavy-3', 'northerner-woman/elemental-2', 'catkin-man/bow-2', 'westerner-woman/holy-3']
-RULES = open(HERE + '/rules.md').read()
-SYSTEM = '''You pose finished characters of airaider, a turn-based medieval-fantasy mercenary-company management game (a medieval-to-musket world). Each character is fixed: the row says who they are, the splash how they look and what they wear and carry. Each gets two small game sprites, turned to the right: the wind-up and the attack.
+HERE = os.path.dirname(os.path.abspath(__file__)); X = lambda n: glob.glob(HERE + f'/../E-0{n}-*')[0]; sys.path.insert(0, X(628)); import sheet as S
+W = '/mnt/work/airaider-splash/pages/pose4'; P = S.P; Q8 = lambda s: s.replace('/', '--'); POOL = X(639) + '/pool/'
+D638 = {x['id']: x for x in json.load(open(X(638) + '/poses.json'))}; UNITS = list(D638); FEEL = ['sad', 'angry', 'surprised', 'torn', 'celebrate']
+O635 = {x['id']: x for x in json.load(open(X(635) + '/poses.json'))}
+SYSTEM = '''You pose finished characters of airaider, a turn-based medieval-fantasy mercenary-company management game (a medieval-to-musket world). Each character is fixed: the row says who they are, the splash how they look and what they wear and carry. Each gets a sheet of small game sprites, turned to the right.
 
-''' + RULES + '''@IDEAS
+''' + open(HERE + '/rules.md').read()
+F = ['idle', 'walk', 'rest', 'leisure', 'talk', 'a', 'b', 'other', 'windup', 'attack']
+FIELDS = '''
 
 The fields:
-- "windup", "attack": 12 to 20 words each.
-Everyone is alone in their pictures. Attractive, confident adults, safe for work.'''
-WHO = {x['id']: x['who'] for x in json.load(open(glob.glob(HERE + '/../E-0635-*/poses.json')[0]))}
-F = ['windup', 'attack']
-def ideas(seed, k=10):   # E-0639's pool of blows; k of the 30 of each family, new ones for every batch of people
-    r = random.Random(seed); return ''.join(f'\n\n{f.upper()}:\n' + '\n'.join(f"- {x['windup']} / {x['attack']}" for x in r.sample(L, k)) for f, L in json.load(open(glob.glob(HERE + '/../E-0639-*')[0] + '/pool/blows.json')).items())
-def write(only=(), keys=()):   # write id,id rest,talk: only those lines of those ids are written again
+- every picture: 12 to 20 words. "a" and "b" are the two ends of the work movement; "a" names the job's one station or thing, "b" is far enough from "a" to tell as black shapes.
+- "other": who the silhouette at work is, a grown adult of the same gender as the character, 1 to 3 words without "a" or "the", or "" when they work alone.
+Everyone else is alone in their pictures. Attractive, confident adults, safe for work.'''
+def ideas(ids, k=20):   # new ones for every batch of people; for work, the trades these people have
+    r = random.Random(ids[0]); J = lambda f: json.load(open(POOL + f + '.json')); o = ''
+    for f in ('idle', 'walk', 'rest', 'leisure', 'talk'): o += f'\n\n{f.upper()}:\n' + '\n'.join('- ' + x['idea'] for x in r.sample(J(f), k))
+    T = J('work'); jobs = sorted({S.unit(s)[0]['work'].split(':')[0].strip().lower().replace('-', ' ') for s in ids})
+    o += '\n\nWORK, start / finish:\n' + '\n'.join(f"- {t}: {x['a']} / {x['b']}" for t in jobs for x in r.sample(T[t], min(5, len(T[t]))))
+    return o + '\n\nWIND-UP / ATTACK:\n' + '\n'.join(f"- {x['windup']} / {x['attack']}" for L in J('blows').values() for x in r.sample(L, 8))
+def write(only=(), keys=()):
     ids = list(only) or UNITS; rows = []
     for s in ids:
-        r, l = S.unit(s); rows.append(json.dumps({'id': s, 'kind': r['kind'], 'name': r['name'], 'twist': r['twist'], 'personality': r['personality'], 'expression': r['expression'], 'body': r.get('bodyText') or r['body'], 'job': r['job'], 'work': r['work'], 'splash': {'pose': l['pose'], 'faces': l['faces'], 'look': l['look'], 'out': S.BULGE.sub('', l['out']), 'restraints': l.get('res', ''), 'kit': l['kit'], 'ears': l.get('ears', '')}}, ensure_ascii=False))
+        r, l = S.unit(s); rows.append(json.dumps({'id': s, 'kind': r['kind'], 'name': r['name'], 'twist': r['twist'], 'personality': r['personality'], 'expression': r['expression'], 'body': r.get('bodyText') or r['body'], 'job': r['job'], 'work': r['work'], 'splash': {'pose': l['pose'], 'faces': l['faces'], 'look': l['look'], 'out': S.BULGE.sub('', l['out']), 'restraints': l.get('res', ''), 'kit': l['kit'], 'ears': l.get('ears', '')}, 'already': {k: D638[s][k] for k in FEEL if k != 'torn'}}, ensure_ascii=False))
     msg = '\n'.join(rows) + '\n\nReply with one JSON object per character, in this order, each on ONE line: {"id", ' + ', '.join(f'"{f}"' for f in F) + '}.'
     def go():
-        r = P.lastjson(P.ask(SYSTEM.replace('@IDEAS', ideas(ids[0])), msg, effort='low', writes=False)[0], len(ids)); assert [x['id'] for x in r] == ids
-        for x in r: assert all(x.get(f) for f in F) and not re.search(r'crotch|bulge|genital', json.dumps(x), re.I), x['id']
+        r = P.lastjson(P.ask(SYSTEM + ideas(ids) + FIELDS, msg, effort='low', writes=False)[0], len(ids)); assert [x['id'] for x in r] == ids
+        for x in r: assert all(x.get(f) for f in F if f != 'other') and 'other' in x and not re.search(r'crotch|bulge|genital', json.dumps(x), re.I), x['id']
         return r
     r = P.tries(go, 'poses')
-    
     if only:
         N = {x['id']: x for x in r}; r = json.load(open(HERE + '/poses.json')); [x.update({k: N[x['id']][k] for k in keys or F}) for x in r if x['id'] in N]
     json.dump(r, open(HERE + '/poses.json', 'w'), indent=1, ensure_ascii=False)
     for x in r: print(x['id'], *[f'\n  {k}: {x[k]}' for k in F])
 def dot(s): s = s.strip().rstrip('.'); return s[0].upper() + s[1:] + '.'
-CELLS = [(0, 396), (403, 1024)]   # 300 and 470 of the real sheet's 1280, at the same figure size
+ROWS = [[216, 216, 230, 330, 264], [215, 225, 220, 298, 298], [250, 250, 290, 472]]; G = 6
 def template():
-    T = Image.open(S.TEMPLATE).convert('RGB'); o = Image.new('RGB', (1024, 1008), '#ff00ff'); d = ImageDraw.Draw(o); k = 1.4
-    for r in range(2):
-        for c, (x0, x1) in enumerate(CELLS):
-            m = T.crop((4, 60, 246, 316)); a = np.array(m).astype(int); b = ~((a[..., 0] > 200) & (a[..., 1] < 80) & (a[..., 2] > 200)); ys, xs = np.where(b); m = m.crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)); m = m.resize((round(m.width * k), round(m.height * k)), Image.LANCZOS)
-            y = 504 * r + 478 - m.height; o.paste(m, ((x0 + x1) // 2 - m.width // 2 if c == 0 else x0 + 60, y))
-    for x in (397,): d.rectangle((x, 0, x + 5, 1007), fill='#00ffff')
-    d.rectangle((0, 501, 1023, 506), fill='#00ffff'); os.makedirs(W + '/in', exist_ok=True); o.save(W + '/in/template.png')
+    T = Image.open(S.TEMPLATE).convert('RGB'); o = Image.new('RGB', (1280, 1008), '#ff00ff'); d = ImageDraw.Draw(o); k = 1.4 / 1.5
+    m = T.crop((4, 60, 246, 316)); a = np.array(m).astype(int); b = ~((a[..., 0] > 200) & (a[..., 1] < 80) & (a[..., 2] > 200)); ys, xs = np.where(b); m = m.crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)); m = m.resize((round(m.width * k), round(m.height * k)), Image.LANCZOS)
+    for r, R in enumerate(ROWS):
+        x = 0; y = 336 * r + 316 - m.height
+        for c, w in enumerate(R):
+            o.paste(m, (x + 20 if r == 2 and c == 3 else x + (w - m.width) // 2 if not (r == 1 and c > 2) else x + 24, y)); x += w
+            if c < len(R) - 1: d.rectangle((x, 336 * r, x + G - 1, 336 * r + 335), fill='#00ffff'); x += G
+    for y in (333, 669): d.rectangle((0, y, 1279, y + G - 1), fill='#00ffff')
+    os.makedirs(W + '/in', exist_ok=True); o.save(W + '/in/template.png')
 def prompts():
-    template(); os.makedirs(HERE + '/prompts', exist_ok=True); L = json.load(open(HERE + '/poses.json')); S.HERE = W; J = {}
-    for i in range(0, len(L), 2):
-        U = L[i:i + 2]; n = f'sheet-{i // 2 + 1}'; [S.cut(x['id']) for x in U]; J[n] = [W + '/in/template.png'] + [f"{W}/raw/inputs/{Q8(x['id'])}.png" for x in U]
-        row = lambda k, x: f'''{('Top', 'Bottom')[k]} row, from input {k + 2}: adult {WHO[x['id']].strip().rstrip('.')}.
-Left, the wind-up. {dot(x['windup'])}
-Right, the attack, the same blow landing. {dot(x['attack'])}'''
-        open(f'{HERE}/prompts/{n}.txt', 'w').write(f'''Draw a 2D RPG sprite sheet, 1024 × 1008 pixels (64:63): two adults, one a row, two full-body pictures of each. Input 1 is the layout: draw its thin cyan lines and its cells as they are, and put the characters in place of the placeholder figures. The placeholder shows how tall the character is. Keep the cyan lines exactly where the layout has them, and leave free magenta on both sides of every figure. Input 2 is the splash of the character in the top row, input 3 of the one in the bottom row. Take the face, hair, build, colours, clothes and gear from the splash and leave its scenery out.
+    template(); os.makedirs(HERE + '/prompts', exist_ok=True); S.HERE = W; J = {}; WHO = {k: v['who'] for k, v in O635.items()}
+    for x in json.load(open(HERE + '/poses.json')):
+        s = x['id']; n = Q8(s); f = D638[s]; S.cut(s); J[n] = [W + '/in/template.png', f'{W}/raw/inputs/{n}.png']; g = 'woman' if '-woman/' in s else 'man'
+        sil = f" The {x['other']} in the two work pictures is a flat dark silhouette without a face, a grown adult {g}, touching the character or the work." if x['other'] else ''
+        open(f'{HERE}/prompts/{n}.txt', 'w').write(f'''Draw a 2D RPG sprite sheet, 1280 × 1008 pixels (80:63): fourteen full-body pictures of one adult. Input 1 is the layout: draw its thin cyan lines and its cells as they are, and put the character in place of the placeholder figures. The placeholder shows how tall the character is. The rest cell and the two work cells are wide, the attack cell is the widest; keep the cyan lines exactly where the layout has them, and leave free magenta on both sides of every figure. Input 2 is the splash of the character: take the face, hair, build, colours, clothes and gear from it and leave its scenery out.
 {S.STYLE['proportions']} {S.STYLE['rendering']}
-{row(0, U[0])}
-{row(1, U[1])}
-Across a row the face, size and clothes stay the same, the clothes as open or as closed as in the splash, and the weapon stays the same size. The attack reaches to the right through its wide cell. Everyone is turned to the right in three-quarter view, and the layout's floor line is the ground.
+The character: adult {WHO[s].strip().rstrip('.')}.
+Top row, five pictures, left to right.
+Idle. {dot(x['idle'])}
+Sad. {dot(f['sad'])}
+At leisure. {dot(x['leisure'])}
+Resting. {dot(x['rest'])}
+Talking. {dot(x['talk'])}
+Middle row, five pictures, left to right.
+Angry. {dot(f['angry'])}
+Struck by a blow and shocked, clothes torn. {dot(f['surprised'])} Torn, plain to see: {f['torn'].strip().rstrip('.')}.
+Celebrating. {dot(f['celebrate'])}
+At work, the movement starts. {dot(x['a'])}
+At work, the same movement finished. {dot(x['b'])}
+Bottom row, four pictures, left to right.
+Walking, a long step with the near leg in front. {dot(x['walk'])}
+Walking, the next step, the same bearing with the far leg in front.
+The wind-up. {dot(x['windup'])}
+The attack, the same blow landing, reaching to the right through its wide cell. {dot(x['attack'])}
+In every picture the face, the size, the clothes and the weapon stay the same, the clothes as open or as closed as in the splash; only the shocked picture has them torn. The character is turned to the right in three-quarter view, and the layout's floor line is the ground. From the first work picture to the second the feet and the work station stay in place.{sil}
 Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes. Every figure fits inside its own cell with a clear margin all around.
-Effects: every cell shows only the character and the things named here. Draw no anger marks, shock lines, motion lines, steam, flying scraps, sparkles or any other effect; the game adds every effect later.
+Effects: every cell shows only the character and the things named here. Draw no sleep letters, speech lines, anger marks, shock lines, motion lines, slashes, steam, flying scraps, sparkles or any other effect; the game adds every effect later.
 Background: solid uniform vivid magenta #FF00FF edge to edge behind every sprite, no magenta on any character.
 ''')
     json.dump(J, open(W + '/jobs.json', 'w'), indent=1); print(len(J), 'prompts')
@@ -64,7 +84,7 @@ def one(n, pics):
     o = f'{W}/out/{n}.png'
     if os.path.exists(o): return
     w = tempfile.mkdtemp(prefix='po-', dir=W); tmp = w + '/out.png'; t = time.time()
-    b = f'Use the built-in Codex image tool once on the ChatGPT subscription. Read "{HERE}/prompts/{n}.txt" and pass its whole text verbatim as the prompt. 1024x1008 (64:63) or the nearest size the tool allows; if the tool has no size setting, leave it out. Set transparent_background false. Pass all three attached pictures as the referenced images, in the order attached. Locate the generated PNG from output_hint and copy its unmodified bytes to "{tmp}". Report the saved path or the exact provider error.'
+    b = f'Use the built-in Codex image tool once on the ChatGPT subscription. Read "{HERE}/prompts/{n}.txt" and pass its whole text verbatim as the prompt. 1280x1008 (80:63) or the nearest size the tool allows; if the tool has no size setting, leave it out. Set transparent_background false. Pass both attached pictures as the referenced images, in the order attached. Locate the generated PNG from output_hint and copy its unmodified bytes to "{tmp}". Report the saved path or the exact provider error.'
     p = subprocess.run(['timeout', '-k', '30', '900', 'codex', 'exec', '--ignore-user-config', '--ignore-rules', '--skip-git-repo-check', '--ephemeral', '--enable', 'code_mode', '--enable', 'image_generation', '-m', 'gpt-6.2-sol', '-c', 'model_reasoning_effort="low"', '-c', 'forced_login_method="chatgpt"', '-c', 'model_provider="openai"', '-s', 'danger-full-access'] + [y for q in pics for y in ('-i', q)] + ['--', b], cwd=w, stdin=subprocess.DEVNULL, capture_output=True, text=True, errors='replace')
     ok = os.path.exists(tmp) and os.path.getsize(tmp) > 200000
     if ok: shutil.move(tmp, o)
