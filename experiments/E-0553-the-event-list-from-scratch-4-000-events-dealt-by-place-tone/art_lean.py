@@ -19,8 +19,9 @@ def others(r, sex):  # the people behind, by the peoples the row names; [people,
     def one(o, g):
         x, k = (o, '') if isinstance(o, str) else (o + [''])[:2]
         if x not in ANIMAL: return f'{MANY[x]} {g}'
-        if g == 'women': return 'women with dragon horns and tails' if x == 'dragonkin' else f'women with {ANIMAL[x]} ears and tails'
-        return f'scaled anthro dragonmen with snouts ({k})' if x == 'dragonkin' else f'furry anthro {animal(x, k)}men with snouts and fur all over ({k})'
+        k = ' or '.join(k.rsplit(', ', 1))  # several kinds to choose from, so that no two behind are the same animal (point 2104)
+        if g == 'women': return f'women with {"dragon horns and tails" if x == "dragonkin" else ANIMAL[x] + " ears and tails"}, no two with the same colours'
+        return f'scaled anthro dragonmen with snouts, no two the same colour ({k})' if x == 'dragonkin' else f'furry anthro men with animal snouts and fur all over, no two the same animal ({k})'
     return ' Around them, further back: ' + '; '.join(' and '.join(one(o, g) for g in (sex.split(' and ') if ' and ' in sex else [sex])) for o in r['others']) + '.'
 SYS = 'You are the art director of a fantasy RPG about a mercenary company, its mercs and its thralls. You choose how the pictures of its events look. A script then builds the prompt for an image model: it adds the story itself, the art style and what each people looks like.'
 RULES = f'''Choose the picture of every story below. The image model reads the story too, so never describe the scene again: fill in only what the story leaves open, in a few plain words, and leave the rest to the painter.
@@ -30,7 +31,7 @@ You see the whole table at once. Vary the pictures across it: the places, the pe
 - "names": a fitting name for {{A}} and {{B}} where the story has them, else {{}}.
 - "place": what the place is, plainly ("a big castle kitchen").
 - "people": the main one to three, each [who they are, with their name if they have one; people; "man" or "woman"; build; kind]. Peoples: {', '.join(T.RACES)}: what the story or its trigger says, else whoever fits it naturally. Cast them as "The cast" below says. Builds: {', '.join(T.BUILDS['man'])} for men; {', '.join(T.BUILDS['woman'])} for women. The sexes as "who is in it" says. Everybody is a grown adult of ordinary size: never a child, never a giant. "kind" is for wolfkin, catfolk and dragonkin only, "" for everybody else: a few words, by "The cast" below: the animal and its colour for a wolfkin or catfolk man ("orange tiger", "black wolf", "German shepherd", "red fox"); the colour and the tail for a dragonkin man ("red dragon, tail with spikes along the top"); the hair, ears and tail for a wolfkin or catfolk woman ("black hair, black ears"); the hair, horns and tail for a dragonkin woman ("long red hair, ivory horns, slim red tail with a fin at the tip"). For a picture with no people, [].
-- "others": which one to three peoples the people around them are, where the place would have others ("dragonkin" at the Dragon Throne's court; our own company is mixed); our pictures are lively, so name them wherever others would naturally be about (a yard, a hall, a kitchen, a market, a road, a camp, a tavern); [] only where the story has the main people alone. For the three beast peoples write [people, kind] (["catfolk", "orange tigers"]).
+- "others": which one to three peoples the people around them are, where the place would have others ("dragonkin" at the Dragon Throne's court; our own company is mixed); our pictures are lively, so name them wherever others would naturally be about (a yard, a hall, a kitchen, a market, a road, a camp, a tavern); [] only where the story has the main people alone. For the three beast peoples write [people, three or four different kinds] by the shares in "The cast", and none like a main person's: the painter picks from them, so that no two people behind are the same animal (["catfolk", "orange tiger, black panther, lion"], ["wolfkin", "grey wolf, husky, red fox"], ["dragonkin", "red, black, teal"]).
 - "tone": "slice" (everyday people, an everyday moment), "middle" (attractive people in an ordinary moment) or "hot" (attractive people showing skin). Your choice, as the story suits; a thrall's picture is never hot.
 - "mood": one or two words.
 - "hour": the time of day and the weather. Snow or autumn leaves only where the story or its trigger has them.
@@ -47,7 +48,7 @@ The cast. You hand out the peoples over the whole table yourself. First see whic
 Write the cast first, one short line a story: its id, then each person as people, sex and kind. Look it over as a whole against the aim and mend it where one people or animal comes too often or not at all. Then write the pictures with that cast.
 
 After the cast, one JSON line a story, in this order, and nothing after them:
-{{"id":"...","names":{{}},"place":"...","people":[["who","people","man","build","kind"]],"others":["people",["people","kind"]],"tone":"...","mood":"...","hour":"...","view":"..."}}
+{{"id":"...","names":{{}},"place":"...","people":[["who","people","man","build","kind"]],"others":["people",["people","kind, kind, kind"]],"tone":"...","mood":"...","hour":"...","view":"..."}}
 
 The stories:
 '''
