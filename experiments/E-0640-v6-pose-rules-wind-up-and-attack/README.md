@@ -84,6 +84,20 @@ The designer (point 2187): "prompt maker should decide HOW theyre walking. eg ha
 - Best so far without shade: 2 of 3, small sample. The hands behind the back came out on both sheets.
 - **Arms:** the medic's near arm is forward in both steps; the dragonkin's halberd changes hands between the steps. The prompt says "right shoulder" and "left arm"; which hand it is on the picture has to be said more plainly.
 
+### Rounds 7 to 9: short lines, and the body twisting with the step (point 2190)
+
+Three characters; legs by three Haiku reads (dummies read right every time).
+
+| Line | Legs change over |
+|---|---|
+| `walkbare.py`: side view, forward leg, two words ("Halberd on his shoulder") | 1 clearly of 6 drawings |
+| `walkhold.py`: side view, forward leg, what they hold | about 3 of 6 |
+| `walkarm.py`: side view, forward leg, the arm of the step, "hips sway a little" | 0 of 2 (the medic's sheet was not in yet) |
+| **`walktwist.py`: step 1 three-quarter FRONT view, step 2 three-quarter BACK view, "hips and chest twist a little toward / away from us", opposite arm forward** | **3 of 3, every read; the arms change too** |
+
+- The outlines differ more (0.64, 0.67 against 0.78 to 0.89 in side view), and no shade is needed.
+- **To settle:** the turn may be too big. Haiku called two of the three "not one walk" because the body flips from chest to back; on the medic the second picture hides the face, and the belt pouch and arm band change sides.
+
 ## Verdict
 
 The poses: "overall the poses are great" (D-1103 point 2178), the dragonkin halberdier's blow "excellent". The forced shade is refused; the walk is still open. Next: the poses in two phases, concepts in the table first (point 2179).
