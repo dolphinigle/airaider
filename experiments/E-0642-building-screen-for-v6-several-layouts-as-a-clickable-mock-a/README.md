@@ -111,3 +111,5 @@ v5's tile recipe (E-0597: a patch of the building's own ground seen from above, 
 ## Round 10: the final drawing
 
 `compose-final.py` (`prompts/r10-*.txt`): the mock's screenshot as the first reference, the accepted fort screen as the second for the finish.
+- Farm drawn twice, both right in every number; `r10-farm-2` kept the goods' tier numbers and is the one shown. The smithy's first drawing matched too, but Dagny looked younger than the mockup's, her boots touched the tray, Zorai's horns were cut on his card, two goods icons and the 15% tile's bar were wrong: `r10-smithy-b` edits those only, all right on the check except the boots, still at the tray's edge.
+- Shown under "Drawn" on the page (`mock/build-final.py r10-farm-2 r10-smithy-b`). Waits for the designer.
