@@ -3,6 +3,7 @@
   write    Opus low, 14 a call: every line of a changed man that names his old coat  -> raw/w-*.json
   check    old cats, twins, names, lengths
   shapes   nothing on the shape of the face in the splash line, no ruffs, no "broad" (the designer: "faces too wide", "just odnt mention those?")  -> lean.json
+  handsome one Opus call reads all 304 and gives some of them one short handsome feature (the designer: "define someo f their faces yea to make them more handsome")  -> handsome.json; `handsome save` puts it into the splash line
   save     into the table's rows and E-0620's batches (text swapped in place, nothing else touched)"""
 import collections, concurrent.futures as cf, glob, json, os, re, sys, importlib.util
 H = os.path.dirname(os.path.abspath(__file__)); X = H + '/..'; W = glob.glob(X + '/E-0620-*')[0]; ROWS = sorted(glob.glob(X + '/E-0564-*/tables/catkin-man/rows/*.json')); BAT = sorted(glob.glob(W + '/catkin-man-*/batches/*.json'))
@@ -89,4 +90,19 @@ def shapes():
     json.dump(dict(look=N, face=F, faces=A4), open(H + '/lean.json', 'w'), indent=0, ensure_ascii=False)
     print(sum(N[i] != L[i]['look'] for i in N), 'looks,', sum(F[i] != R[i]['face'] for i in F), 'faces; no eyes', [i for i in N if 'eye' not in N[i] and 'eye' in L[i]['look']], 'short', [i for i in N if len(N[i].split()) < 8]); print('left', [i for i in N if re.search(r'\bruffs?\b|cheek|\bbroad\b|jaw', N[i] + F[i] * 0 + ' '.join(A4[i]))], '| face ruffs', sum(bool(re.search(r'\bruffs?\b', f)) for f in F.values()))
     if sys.argv[2:] == ['save']: swap(ROWS, {i: dict(face=F[i]) for i in F}); swap(BAT, {i: dict(look=N[i], faces=A4[i]) for i in N}); print('saved')
-if __name__ == '__main__': {'shapes': shapes, 'count': count, 'write': write, 'check': check, 'save': save}[sys.argv[1]]()
+HS = f'''You are the character designer of {P.WORLD}. These are all its catkin men: furry anthro cats, grown men, drawn as attractive anime characters that players want to collect. Each man's face is drawn from his line alone, which says only fur, muzzle colour, hair and eyes. Some of them need one more touch that makes the face handsome.
+
+Read all of them side by side. Choose about half: those whose looks matter most for who they are (heroes, fighters, charmers, princes, brooding men, rugged older men). Leave the comic, the masked and the plain ones as they are, and any whose line already gives him a handsome feature.
+For each chosen man write one feature of the face, 2 to 5 words, that a painter can see and that suits this man: the line of the jaw, the shape of the muzzle or of the eyes, the brows, the cheekbones. The face is lean and well proportioned, slim to medium in width, with short fur. Vary them over the whole list, and use the same wording for at most four men. Do not repeat what his line already says.
+
+Reply with one JSON object per chosen man, each on ONE line: {{"id", "face"}}. Nothing else.'''
+def handsome():
+    F = H + '/handsome.json'
+    if sys.argv[2:] == ['save']:
+        G = json.load(open(F)); new = {i: dict(look=L[i]['look'].rstrip('.') + ', ' + f) for i, f in G.items() if f not in L[i]['look']}; swap(BAT, new); print(len(new), 'saved'); return
+    def go():
+        t = P.ask(HS, '\n'.join(f"{i} | {R[i]['name']} | {R[i]['archetypeFamily']}, {R[i]['body']} | {R[i]['personality']} | {L[i]['look']}" for i in R), effort='low', writes=False)[0]
+        r = [json.loads(m.rstrip(',')) for m in re.findall(r'^\s*(\{.*\},?)\s*$', t, re.M)]; assert len(r) > 90 and all(x['id'] in R and len(x['face'].split()) < 8 for x in r), t[:300]; return r
+    G = {x['id']: x['face'].strip(' .') for x in P.tries(go, 'handsome')}; json.dump(G, open(F, 'w'), indent=0, ensure_ascii=False); print(len(G), collections.Counter(G.values()).most_common(12)); print('watch', [(i, f) for i, f in G.items() if re.search(r'broad|wide|heavy|thick|full|ruff|cheek fur|round|square', f)])
+    for i in G: print(i, C[i]['cat'], '|', L[i]['look'], '+', G[i])
+if __name__ == '__main__': {'handsome': handsome, 'shapes': shapes, 'count': count, 'write': write, 'check': check, 'save': save}[sys.argv[1]]()
