@@ -62,6 +62,7 @@ def prompts(ids):
         l = L[i]; p = l['pose'].strip(); assert R[i]['bulge'] == 'none', i + ': only the plain-clothed looks are drawn here'
         D.append(dict(id=i, out=l['out'], lower='', res='', kit=l['kit'], look=l['look'], pose='Dynamic action shot: ' + p if l['kind'] == 'movement' else p[0].upper() + p[1:], place=l['place'], faces=l['faces']))
     M.ask = lambda a, b, effort='low': ('\n'.join(json.dumps(d, ensure_ascii=False) for d in D), 0); f = HERE + '/raw/tmp'; M.lean(os.path.relpath(f, M.D), ids)
-    for i in ids: open(f'{HERE}/prompts/{i}.txt', 'w').write(open(f'{f}/prompts/{i}.txt').read())
+    sys.path.insert(0, glob.glob(HERE + '/../E-0630-*')[0]); import animal  # his own animal: wolf, husky, fox (E-0630)
+    for i in ids: open(f'{HERE}/prompts/{i}.txt', 'w').write(animal.own(i, open(f'{f}/prompts/{i}.txt').read()))
 if __name__ == '__main__':
     c = sys.argv[1]; {'batch': lambda: batch([int(x) for x in sys.argv[2:]]), 'count': count, 'alike': alike, 'redo': redo, 'prompts': lambda: prompts(sys.argv[2:])}[c]()
