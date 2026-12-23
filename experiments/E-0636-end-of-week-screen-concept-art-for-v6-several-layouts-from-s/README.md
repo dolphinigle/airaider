@@ -90,7 +90,7 @@ Also found: `buildings/<name>.jpg` is a sheet of four tiers, so the mock had sho
 
 The pictures wait. Level-up cards show the skills that rose (icon and new level); units whose second skill rose without a new level get a small row below. In the mock 70% of units have a second skill: about 3 level-ups and 1.7 lone skill rises a week. Fixed: a finished lesson raised a level without a card. 
 
-Then (pt 2157): a skill that rose without a level-up is a smaller card in its own panel; "close to level up" is gone; Prestige, Morale and Terror each have a graph of the last ten weeks, gold has none. Over 100 weeks something is left out for want of room in 1 week (merc) and 3 (thrall) in the middle column, and one graph is missing in 3 thrall weeks.
+Then (pt 2157): a skill that rose without a level-up is a smaller card in its own panel; "close to level up" is gone; Prestige, Morale and Terror each have a graph of the last ten weeks, gold has none. Over 100 weeks something is left out for want of room in 1 week (merc) and 3 (thrall) in the middle column. Morale and Terror stand side by side (pt 2159), and every graph then fits in all 100 weeks.
 
 ## Verdict
 
