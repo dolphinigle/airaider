@@ -135,3 +135,14 @@ Four stand for the rest (*Claude's* pick): the Tavern (one worker and switches: 
 
 - Dormitory: Comforts (the Tavern's grid), Upgrades, Rooms. Museum: toggles at the top left as everywhere; at the right its Prestige in big, the work behind it, each part of its effectiveness as a bar, the relics it shows.
 - Room cards, three to switch between on the page: the same picture for all; six rooms a tier, each room keeping its own (`r13-beds-tier`); the merc's own room by best skill (`r13-beds-skill`); each with the merc standing in it (the leisure sprite) or as a face. *Claude's proposal:* six a tier, the merc standing: varied, the tier shows, 24 pictures in all; by skill needs 21 and hides the tier, and its walls get busy behind the figure. A picture for each merc would need a drawing at every hire.
+
+**The designer on round 13** (point 2203): "ok actually the prestige building should also detail its unique bonus there and how much its value is".
+
+Round 14: the unique bonus has its own gold-framed box: what it counts with a gauge to its full (41 of 200 relic stars), what it adds now (+6.1% Effectiveness, of +30% at the most) and what that is worth in Prestige; the relics counted stand under it. The other parts show their Prestige too, so the list adds up to the total. The mock's old curve was invented; it now uses v5's rule (`base/bonus.ts`). The other nine Prestige buildings take the same box with their own count.
+
+**The designer** (point 2204): "lets just have mercs with their own rooms, the room is per combination of (race, gender). same for thrall cells." / "go ahead and demo the prison".
+
+## Round 15: a room and a cell for every race and gender, and the Prison
+
+- `compose-own.py` writes six sheets of six: 18 rooms (`r14-room-a..c`) and 18 cells (`r14-cell-a..c`), each in the dress culture of its people (unit-art.md section 9), man and woman of one people sharing walls and differing in their things. The page's "All rooms and cells" shows the 36 on one sheet. The room does not change with the Dormitory's tier (*Claude's* reading: one picture a race and gender).
+- The Prison as in v5: no worker, nothing used up. Cells on the first tab, a thrall standing in each with level, Terror bar and relic; under them the pens, the captives with stars and their training so far, the same six the Broker's Hall trains; upgrades are the tiers, five more cells each.

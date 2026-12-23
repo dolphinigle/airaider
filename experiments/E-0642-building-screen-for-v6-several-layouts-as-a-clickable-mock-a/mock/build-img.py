@@ -7,7 +7,7 @@ def put(k, f, size=None, q=82):
     im = Image.open(f)
     if size: im.thumbnail(size)
     im = im.convert('RGBA' if im.mode in ('RGBA', 'LA', 'P') else 'RGB'); b = io.BytesIO(); im.save(b, 'WEBP', quality=q); out[k] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
-for k, f in {'farm': 'rooms/farm-T1', 'tavern': 'rooms/tavern-T3', 'museum': 'rooms/museum-T4', 'smithy': 'detail-2-smithy-mixed-T3', 'warehouse': 'rooms/warehouse-T2', 'broker': 'rooms/broker-T3', 'dormitory': 'rooms/dormitory-T2'}.items(): put(f'room/{k}', f'{C}/hold/{f}.jpg', q=84)
+for k, f in {'farm': 'rooms/farm-T1', 'tavern': 'rooms/tavern-T3', 'museum': 'rooms/museum-T4', 'smithy': 'detail-2-smithy-mixed-T3', 'warehouse': 'rooms/warehouse-T2', 'broker': 'rooms/broker-T3', 'dormitory': 'rooms/dormitory-T2', 'prison': 'rooms/cells-T1'}.items(): put(f'room/{k}', f'{C}/hold/{f}.jpg', q=84)
 put('fort', f'{C}/screens/fort-4-one-row.jpg', q=84)
 for b in 'farm smithy tavern museum'.split():
     for t in '1234': put(f'step/{b}{t}', f'{P}/buildings/{b}-t{t}.jpg', (150, 150), 78)
@@ -31,16 +31,19 @@ for g in G.split():
     if os.path.exists(f): put(f'g/{g}', f, (112, 112))
     else: print('no picture', g)
 for s in 'nature smithing negotiation mining intimidation athletics melee'.split(): put(f's/{s}', f'{P}/skills/{s}.png', (96, 96))
-for b, d in {'warehouse': 'warehouse', 'broker': 'brokershall', 'dormitory': 'dormitory'}.items():
+for b, d in {'warehouse': 'warehouse', 'broker': 'brokershall', 'dormitory': 'dormitory', 'prison': 'prison'}.items():
     for t in '1234': put(f'step/{b}{t}', f'{P}/buildings/{d}-t{t}.jpg', (150, 150), 78)
 for g in 'hides furniture cushions velvet luxury-furniture opium bread fish meat cheese glassware stone clay herbs'.split(): put(f'g/{g}', f'{P}/goods/{g}.png', (110, 110), 82)
 for r in 'equipment furniture literature drink decor curio'.split(): put(f'r/{r}', f'{P}/relics/{r}.png', (110, 110), 82)
 U = json.load(open(f'{H}/units.json'))
 for k, u in U.items(): put(f'u/{k}', f"{P}/units/{u['pic']}-face.webp", (144, 144), 82)
-for k in 'grisa garrow ilen hesk brannoc ulf corvin kell rurik oda'.split(): # the Dormitory's residents, standing at leisure
+for k in 'grisa garrow ilen hesk brannoc ulf corvin kell rurik oda ursa holt dorn torvi sylas rakh jaro imara'.split(): # the Dormitory's residents, standing at leisure
     im = Image.open(f"{P}/units/{U[k]['pic']}-leisure.webp").convert('RGBA'); im = im.crop(im.getbbox()); im.thumbnail((400, 300), Image.LANCZOS); im.save(f'/tmp/claude-1000/s/625271536857/scratchpad/t.png'); put(f'l/{k}', '/tmp/claude-1000/s/625271536857/scratchpad/t.png', q=88)
-for s, names in {'tier': 'tier0 tier1 tier2 tier3 tier4 tier5', 'skill': 'intimidation nature smithing negotiation mining athletics'}.items(): # round 13's room cards
-    im = Image.open(f'{E}/r13-beds-{s}.png').convert('RGB')
-    for i, g in enumerate(names.split()):
-        w, h = im.width / 3, im.height / 2; x, y = i % 3 * w, i // 3 * h; im.crop((round(x + 10), round(y + 10), round(x + w - 10), round(y + h - 10))).resize((264, 402), Image.LANCZOS).save('/tmp/claude-1000/s/625271536857/scratchpad/t.png'); put(f'bd/{g}', '/tmp/claude-1000/s/625271536857/scratchpad/t.png', q=88)
-open(f'{H}/pics.js', 'w').write('window.PICS=' + json.dumps(out) + ';\nwindow.UNITS=' + json.dumps({k: {x: y for x, y in u.items() if x != 'pic'} for k, u in U.items()}) + ';\n'); print(len(out), 'pictures', os.path.getsize(f'{H}/pics.js') // 1024, 'KB')
+RACES = 'northerner westerner easterner southerner elf orc wolfkin catkin dragonkin'.split() # round 14: each merc's own room and each thrall's cell, by race and gender (point 2204)
+for kind in ('room', 'cell'):
+    for n, s in enumerate('abc'):
+        im = Image.open(f'{E}/r14-{kind}-{s}.png').convert('RGB'); w, h = im.width / 3, im.height / 2
+        for i in range(6):
+            x, y = i % 3 * w, i // 3 * h; im.crop((round(x + 10), round(y + 10), round(x + w - 10), round(y + h - 10))).resize((264, 402), Image.LANCZOS).save('/tmp/claude-1000/s/625271536857/scratchpad/t.png')
+            put(f"{kind}/{RACES[n * 3 + i // 2]}-{('man', 'woman')[i % 2]}", '/tmp/claude-1000/s/625271536857/scratchpad/t.png', q=88)
+open(f'{H}/pics.js', 'w').write('window.PICS=' + json.dumps(out) + ';\nwindow.UNITS=' + json.dumps({k: {**{x: y for x, y in u.items() if x != 'pic'}, 'rg': u['pic'].split('/')[0]} for k, u in U.items()}) + ';\n'); print(len(out), 'pictures', os.path.getsize(f'{H}/pics.js') // 1024, 'KB')
