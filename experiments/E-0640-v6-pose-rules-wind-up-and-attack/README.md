@@ -41,6 +41,18 @@ Three ways to get the other leg in front, on the same twelve. Measured by three 
 - **The hand:** the prompt now names the hand once for wind-up and attack together. Haiku reads hands badly (its answers for one picture differ), but the new sheets read steadier: whip near hand in both by most reads. The cook is the least sure.
 - For the bulk: `shade.py` and one leg read on every sheet, redraw those that fail both.
 
+### Round 3: no shade, and the fighters at their workplaces (points 2183, 2184)
+
+**Round 2's "10 of 12" was the wrong measure.** It counted which leg was shaded or drawn in front; the designer still saw the same step ("as i feared"), only the catkin, the elementalist and the paladin worked, and the dark leg was ugly. `page/same.py` measures what the eye sees: how much of the two leg outlines is the same shape (1 = identical).
+
+| Way (`walkknee.py`) | Same outline | The other leg really in front |
+|---|---|---|
+| Round 2, forced shade | 0.60 to 0.86 | 3 by the designer's eye |
+| `leg-*`: the opposite stride, dummies' legs red and blue, no word on shade | 0.60 to 0.88 | about 3 of 12 by the reader (swordsmith reversed, dragonkin, pit champion) |
+| `knee-*`: stride, then one leg straight under the body and the other knee high; grey dummies, no shade | **0.46 to 0.64 on all twelve** | the lifted knee is mostly the same, near leg (9 of 12 by one Haiku read) |
+
+- **Workplaces:** six fighters rewritten (Pillory Hall twice, Mage Tower, Watchtower, Shrine, Colosseum); Haiku named each scene right, both pillories hold together, no faults but a possible red smear under the bone club.
+
 ## Verdict
 
-The poses: "overall the poses are great" (D-1103 point 2178), the dragonkin halberdier's blow "excellent". The new walk and hands: not judged yet. Next: the poses in two phases, concepts in the table first (point 2179).
+The poses: "overall the poses are great" (D-1103 point 2178), the dragonkin halberdier's blow "excellent". The forced shade is refused; the walk is still open. Next: the poses in two phases, concepts in the table first (point 2179).

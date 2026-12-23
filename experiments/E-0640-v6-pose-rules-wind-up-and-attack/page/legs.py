@@ -26,12 +26,17 @@ def flips():
         im=Image.open(f'{W}out/flip-{k}.png').convert('RGB'); X,H=im.size
         for i,u in enumerate(L[4*k:4*k+4]):
             c,r=i%2,i//2; m=keyed(im.crop((round(X*c/2)+7,round(H*r/2)+7,round(X*(c+1)/2)-7,round(H*(r+1)/2)-7))); m=m.crop(m.getbbox()); m.save(f'{W}pub/s/flip-{u}-B.webp',quality=92); crop(m,f'flip-{u}-B')
+def legv():
+    for u in L:
+        for i,c in((10,'A'),(11,'B')):
+            f=f'{W}pub/s/leg-{u}-{i}.webp'
+            if os.path.exists(f): crop(Image.open(f),f'leg-{u}-{c}')
 def guides():
     import walkfix as F
     for i in(0,1):
         m=np.asarray(F.mann(i).convert('RGB')).copy(); a=keyed(Image.fromarray(np.pad(m,((8,8),(8,8),(0,0)),constant_values=0)+np.pad(np.zeros_like(m),((8,8),(8,8),(0,0)),constant_values=0)) ) if 0 else None
         g=np.asarray(F.mann(i).convert('RGB')).astype(int); al=(~((g[...,0]>200)&(g[...,1]<80)&(g[...,2]>200))*255).astype('uint8'); lum=g.mean(2,keepdims=True).repeat(3,2).astype('uint8'); crop(Image.fromarray(np.dstack([lum,al]),'RGBA'),f'guide-{"AB"[i]}')
-Q='''Each picture shows the legs of a cartoon figure walking to the right: one leg reaches to the RIGHT of the picture, the other to the LEFT. One of the two legs is nearer to us: its thigh is drawn in front, whole and unbroken, and it is usually the lighter one. The other leg comes out from behind it and is usually darker.
+Q='''Each picture shows the legs of a cartoon figure walking to the right: one leg reaches to the RIGHT of the picture, the other to the LEFT. One of the two legs is nearer to us: its thigh is drawn in front, whole and unbroken. The other leg comes out from behind it.
 For each picture, in order, say which leg is the NEARER one: the one going RIGHT or the one going LEFT. If skirts or robes hide it, say HIDDEN. The answers are a mix. Reply only one line per picture: number, RIGHT / LEFT / HIDDEN.'''
 def read(pat):
     F=sorted(sum([glob.glob(O+p+'*.png') for p in pat.split(',')],[])); G=[O+'guide-A.png',O+'guide-B.png']; open(W+'legq.txt','w').write(Q); T={}
@@ -44,4 +49,4 @@ def read(pat):
         for b,v in ex.map(run,J):
             for x,y in zip(b,v): T.setdefault(os.path.basename(x)[:-4],[]).append(y)
     for n in sorted(T): print(n,' '.join(T[n]))
-if __name__=='__main__': os.chdir(W); [globals()[a]() if a in('pairs','fulls','guides','flips') else read(a) for a in sys.argv[1:]]
+if __name__=='__main__': os.chdir(W); [globals()[a]() if a in('pairs','fulls','guides','flips','legv') else read(a) for a in sys.argv[1:]]
