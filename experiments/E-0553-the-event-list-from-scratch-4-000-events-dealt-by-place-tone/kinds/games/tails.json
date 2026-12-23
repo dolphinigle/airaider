@@ -1,0 +1,1604 @@
+[
+ {
+  "game": "Arknights",
+  "name": "Saria",
+  "sex": "woman",
+  "votes": {
+   "spikes": 2
+  },
+  "tail": "spikes",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "spikes",
+    "also": "element",
+    "build": "thin",
+    "length": "medium",
+    "colour": "black",
+    "scales": "none",
+    "say": "Dark tapering tail with orange spiky plates on top and a glowing tip."
+   },
+   {
+    "tail": "spikes",
+    "also": "element",
+    "build": "thin",
+    "length": "medium",
+    "colour": "black",
+    "scales": "none",
+    "say": "Dark tapering tail with a row of orange-red spiky plates along its top, ending in a glowing orange star-shaped tip."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Liskarm",
+  "sex": "woman",
+  "votes": {
+   "element": 2
+  },
+  "tail": "element",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "element",
+    "also": "plain",
+    "build": "thin",
+    "length": "medium",
+    "colour": "grey",
+    "scales": "none",
+    "say": "Thin tapering grey tail, glowing blue crystal tip, curling down from hip."
+   },
+   {
+    "tail": "element",
+    "also": "",
+    "build": "thin",
+    "length": "medium",
+    "colour": "blue",
+    "scales": "none",
+    "say": "Slender dark-blue tail tapering to a glowing blue crystal-flame tip."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Vanilla",
+  "sex": "woman",
+  "votes": {
+   "plain": 2
+  },
+  "tail": "plain",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "teal",
+    "scales": "none",
+    "say": "Smooth teal tail sweeps down from the hip, tapering into a curled tip."
+   },
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "thin",
+    "length": "long",
+    "colour": "teal",
+    "scales": "none",
+    "say": "Long, thin, smooth teal tail from the hips, tapering and curling up at the tip."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Ch'en",
+  "sex": "woman",
+  "votes": {
+   "tuft": 2
+  },
+  "tail": "tuft",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "tuft",
+    "also": "",
+    "build": "thin",
+    "length": "long",
+    "colour": "purple",
+    "scales": "none",
+    "say": "Slender purple tail from the hips, tapering to a dark, fluffy tuft at the tip."
+   },
+   {
+    "tail": "tuft",
+    "also": "",
+    "build": "thin",
+    "length": "long",
+    "colour": "purple",
+    "scales": "none",
+    "say": "Long, thin dark-purple tail tapering to a red-tipped tuft at its end."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Reed",
+  "sex": "woman",
+  "votes": {
+   "element": 2,
+   "spikes": 1
+  },
+  "tail": "element",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "element",
+    "also": "spikes",
+    "build": "medium",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Dark tapering tail from hips, looping left, with red spines underneath and a flame-like tip."
+   },
+   {
+    "tail": "spikes",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Dark tail with red spiky ridges on top, curling to a fiery tip."
+   },
+   {
+    "tail": "element",
+    "also": "spikes",
+    "build": "medium",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Long dark tail with red spiky ridges, ending in a glowing orange flame tip."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Nian",
+  "sex": "woman",
+  "votes": {
+   "element": 2
+  },
+  "tail": "element",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "element",
+    "also": "plain",
+    "build": "thin",
+    "length": "medium",
+    "colour": "white",
+    "scales": "none",
+    "say": "Slender white-grey tail from the hip, tapering to a red-and-blue crystal flame tip."
+   },
+   {
+    "tail": "element",
+    "also": "fin",
+    "build": "thin",
+    "length": "medium",
+    "colour": "white",
+    "scales": "none",
+    "say": "Thin pale tail from hips, tipped with a glowing red-pink crystalline fin shape."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Bagpipe",
+  "sex": "woman",
+  "votes": {
+   "none": 2
+  },
+  "tail": "none",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "none",
+    "also": "",
+    "build": "thin",
+    "length": "short",
+    "colour": "none",
+    "scales": "none",
+    "say": "No tail visible; the long black blade is a held weapon, not attached to the body."
+   },
+   {
+    "tail": "none",
+    "also": "",
+    "build": "thin",
+    "length": "short",
+    "colour": "none",
+    "scales": "none",
+    "say": "No tail on her; only the ghostly dragon behind her has a smoky trailing body."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Sesa",
+  "sex": "man",
+  "votes": {
+   "spikes": 2
+  },
+  "tail": "spikes",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "spikes",
+    "also": "",
+    "build": "thin",
+    "length": "medium",
+    "colour": "red",
+    "scales": "none",
+    "say": "Thin red tail, jagged spikes along its edges, tapering to a point."
+   },
+   {
+    "tail": "spikes",
+    "also": "",
+    "build": "thin",
+    "length": "medium",
+    "colour": "red",
+    "scales": "none",
+    "say": "Red tail from behind the coat, tapering to a spiky, serrated tip."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Dusk",
+  "sex": "woman",
+  "votes": {
+   "fin": 2,
+   "plain": 1
+  },
+  "tail": "fin",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "fin",
+    "also": "blade",
+    "build": "thin",
+    "length": "long",
+    "colour": "teal",
+    "scales": "none",
+    "say": "Long slender teal tail tapering from the hip, ending in a fin-like membrane at the tip."
+   },
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "grey",
+    "scales": "none",
+    "say": "Long pale grey scaled tail from hips, tapering to a dark point."
+   },
+   {
+    "tail": "fin",
+    "also": "blade",
+    "build": "thin",
+    "length": "long",
+    "colour": "white",
+    "scales": "none",
+    "say": "Long thin pale scaled tail from hips, ending in a dark teal fin-like blade tip."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Toddifons",
+  "sex": "woman",
+  "votes": {
+   "blade": 1,
+   "spikes": 1,
+   "fin": 1
+  },
+  "tail": "blade",
+  "sure": false,
+  "reads": [
+   {
+    "tail": "blade",
+    "also": "",
+    "build": "thin",
+    "length": "medium",
+    "colour": "red",
+    "scales": "none",
+    "say": "Thin red tail from hip, tapering to a sharp hooked tip."
+   },
+   {
+    "tail": "spikes",
+    "also": "blade",
+    "build": "thick",
+    "length": "long",
+    "colour": "red",
+    "scales": "none",
+    "say": "Massive red mechanical tail with segmented plates, ending in three spiked metal prongs."
+   },
+   {
+    "tail": "fin",
+    "also": "element",
+    "build": "thin",
+    "length": "long",
+    "colour": "red",
+    "scales": "none",
+    "say": "Thin red tail trailing behind the hips, tapering to a flared red fin-like tip."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Ch'en the Holungday",
+  "sex": "woman",
+  "votes": {
+   "blade": 2
+  },
+  "tail": "blade",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "blade",
+    "also": "",
+    "build": "medium",
+    "length": "medium",
+    "colour": "black",
+    "scales": "none",
+    "say": "Dark scaled tail tapering to a hooked, claw-like red-black tip."
+   },
+   {
+    "tail": "blade",
+    "also": "",
+    "build": "thin",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Long thin black tail tapering to a dark claw-like hook tip, red-tinged at the end."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Saileach",
+  "sex": "woman",
+  "votes": {
+   "spikes": 2
+  },
+  "tail": "spikes",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "spikes",
+    "also": "fin",
+    "build": "medium",
+    "length": "long",
+    "colour": "teal",
+    "scales": "none",
+    "say": "Long tapering teal tail: spiked ridge along the top, dark flared fin at the tip."
+   },
+   {
+    "tail": "spikes",
+    "also": "fin",
+    "build": "medium",
+    "length": "long",
+    "colour": "teal",
+    "scales": "furred/scaled beast",
+    "say": "Long teal tail, thick at base, tapering; white spikes along the top; dark fin tip."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Ling",
+  "sex": "woman",
+  "votes": {
+   "blade": 1,
+   "spade": 1,
+   "plain": 1
+  },
+  "tail": "blade",
+  "sure": false,
+  "reads": [
+   {
+    "tail": "blade",
+    "also": "",
+    "build": "thin",
+    "length": "medium",
+    "colour": "blue",
+    "scales": "none",
+    "say": "Thin dark-blue tail curls down from the hip, tapering to a sharp, blade-like black tip."
+   },
+   {
+    "tail": "spade",
+    "also": "",
+    "build": "thin",
+    "length": "long",
+    "colour": "blue",
+    "scales": "none",
+    "say": "Slender blue dragon tail sweeping from the hips, tapering to a dark, arrow-like spade tip."
+   },
+   {
+    "tail": "plain",
+    "also": "blade",
+    "build": "thin",
+    "length": "long",
+    "colour": "blue",
+    "scales": "none",
+    "say": "Smooth dark-blue dragon tail tapers to a sharp curled blade-like tip."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Lee",
+  "sex": "man",
+  "votes": {
+   "fin": 2
+  },
+  "tail": "fin",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "fin",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "cream",
+    "scales": "none",
+    "say": "Tapering tail, scaled near the base, ending in a ragged cream fin-like tip."
+   },
+   {
+    "tail": "fin",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "cream",
+    "scales": "none",
+    "say": "Tapers from hips to a large ragged cream fin with jagged edges."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Puzzle",
+  "sex": "man",
+  "votes": {
+   "spikes": 2
+  },
+  "tail": "spikes",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "spikes",
+    "also": "blade",
+    "build": "thin",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Dark tail with purple-tinged spikes along its top, tapering to a blade-like tip."
+   },
+   {
+    "tail": "spikes",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Tapering tail with sharp spikes along its upper edge, ending in a fine point."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Reed the Flame Shadow",
+  "sex": "woman",
+  "votes": {
+   "fin": 2
+  },
+  "tail": "fin",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "fin",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Long dark tapering tail ending in a wide fin-like tip with red edges."
+   },
+   {
+    "tail": "fin",
+    "also": "blade",
+    "build": "medium",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Dark tapering tail ending in a broad, flat, fin-like tip with red frilled edges."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Chongyue",
+  "sex": "man",
+  "votes": {
+   "spikes": 2
+  },
+  "tail": "spikes",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "spikes",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Dark scaled tail curling from hips, with gold-tipped spikes along its top and tip."
+   },
+   {
+    "tail": "spikes",
+    "also": "blade",
+    "build": "medium",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Long dark tapering tail with gold-tipped bony spikes along its top; a gold spear-like ornament hangs near its end."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Ho'olheyak",
+  "sex": "woman",
+  "votes": {
+   "plain": 2
+  },
+  "tail": "plain",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "thin",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Long, thin, dark scaled tail tapering to a plain point, with a faint teal edge."
+   },
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "thin",
+    "length": "long",
+    "colour": "grey",
+    "scales": "none",
+    "say": "Long, tapering, evenly scaled snake-like tail from the hips, curling to the left."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Shu",
+  "sex": "woman",
+  "votes": {
+   "fin": 2
+  },
+  "tail": "fin",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "fin",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "white",
+    "scales": "none",
+    "say": "Long white tapering tail, gold fin along its edge, curling down from hips."
+   },
+   {
+    "tail": "fin",
+    "also": "",
+    "build": "thin",
+    "length": "long",
+    "colour": "white",
+    "scales": "none",
+    "say": "Long white tapering tail with a gold frill fin running along its edge."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Yu",
+  "sex": "man",
+  "votes": {
+   "element": 2
+  },
+  "tail": "element",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "element",
+    "also": "fin",
+    "build": "medium",
+    "length": "medium",
+    "colour": "red",
+    "scales": "none",
+    "say": "Dark scaled tail from hips, tapering to a tip wreathed in red flame."
+   },
+   {
+    "tail": "element",
+    "also": "fin",
+    "build": "medium",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Long tapering dark scaled tail ending in red flame-like wisps, glowing at the tip."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Necrass",
+  "sex": "woman",
+  "votes": {
+   "element": 2
+  },
+  "tail": "element",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "element",
+    "also": "",
+    "build": "thin",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Long slender black tail, tapering to a glowing purple flame-like tip."
+   },
+   {
+    "tail": "element",
+    "also": "fin",
+    "build": "thin",
+    "length": "long",
+    "colour": "purple",
+    "scales": "none",
+    "say": "Long dark tapering tail ending in a glowing purple flame-like tip."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Ju",
+  "sex": "man",
+  "votes": {
+   "blade": 2,
+   "none": 1
+  },
+  "tail": "blade",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "blade",
+    "also": "fin",
+    "build": "thin",
+    "length": "long",
+    "colour": "dark teal",
+    "scales": "none",
+    "say": "Long dark teal tail sweeping up and tapering to a flat, orange-edged blade tip."
+   },
+   {
+    "tail": "none",
+    "also": "",
+    "build": "",
+    "length": "",
+    "colour": "",
+    "scales": "none",
+    "say": "No tail visible; the trailing ribbons are cloth or bowstring, not from the hips."
+   },
+   {
+    "tail": "blade",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "blue",
+    "scales": "none",
+    "say": "Long dark-blue tail sweeps from behind the dragon's body, ending in an orange-tipped blade."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Wang",
+  "sex": "man",
+  "votes": {
+   "tuft": 2
+  },
+  "tail": "tuft",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "tuft",
+    "also": "fin",
+    "build": "thick",
+    "length": "long",
+    "colour": "white",
+    "scales": "none",
+    "say": "White tapering tail sweeping across the floor, edged with ragged dark wisps like hair."
+   },
+   {
+    "tail": "tuft",
+    "also": "fin",
+    "build": "thick",
+    "length": "long",
+    "colour": "white",
+    "scales": "none",
+    "say": "Pale tapering tail from the hips, its tip frayed into dark wispy tendrils like hair."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Ch'en the Dawnstreak",
+  "sex": "woman",
+  "votes": {
+   "plain": 2
+  },
+  "tail": "plain",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "thin",
+    "length": "medium",
+    "colour": "purple",
+    "scales": "none",
+    "say": "Slim purple tail, smooth and tapering to a fine point."
+   },
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "thin",
+    "length": "long",
+    "colour": "purple",
+    "scales": "none",
+    "say": "Slim smooth purple tail from the hip, curling up and tapering to a fine tip."
+   }
+  ]
+ },
+ {
+  "game": "Arknights",
+  "name": "Talulah",
+  "sex": "woman",
+  "votes": {
+   "plain": 1,
+   "blade": 2
+  },
+  "tail": "blade",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "thin",
+    "length": "medium",
+    "colour": "black",
+    "scales": "none",
+    "say": "Thin dark tail tapering to a point, hidden behind the torn dress hem, with no spikes or ornament."
+   },
+   {
+    "tail": "blade",
+    "also": "spikes",
+    "build": "thin",
+    "length": "medium",
+    "colour": "black",
+    "scales": "none",
+    "say": "Thin dark tail tapering from under the skirt hem, ending in a jagged split tip with thin hooked prongs."
+   },
+   {
+    "tail": "blade",
+    "also": "plain",
+    "build": "thin",
+    "length": "medium",
+    "colour": "black",
+    "scales": "none",
+    "say": "Thin dark tail tapers from under the dress hem, ending in a forked, hooked tip."
+   }
+  ]
+ },
+ {
+  "game": "Fate/Grand Order",
+  "name": "Elisabeth Báthory 300500",
+  "sex": "woman",
+  "votes": {
+   "plain": 2,
+   "blade": 1
+  },
+  "tail": "plain",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Long smooth black tail trails from her hips, tapering to a fine tip."
+   },
+   {
+    "tail": "blade",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Long black tail from the hips, tapering to a pink curved blade-like tip with a bow."
+   },
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "thin",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Long black tail, smooth and evenly thick, tapering to a plain point from the hips."
+   }
+  ]
+ },
+ {
+  "game": "Fate/Grand Order",
+  "name": "Kiyohime 701300",
+  "sex": "woman",
+  "votes": {
+   "plain": 2
+  },
+  "tail": "plain",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "white",
+    "scales": "none",
+    "say": "Long, pale, evenly scaled tail coiling behind her, tapering to a curled tip."
+   },
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "thick",
+    "length": "long",
+    "colour": "white",
+    "scales": "none",
+    "say": "Pale scaled serpentine tail coils behind her, tapering to a curled tip at the top."
+   }
+  ]
+ },
+ {
+  "game": "Fate/Grand Order",
+  "name": "Kiyohime 302500",
+  "sex": "woman",
+  "votes": {
+   "none": 2
+  },
+  "tail": "none",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "none",
+    "also": "",
+    "build": "",
+    "length": "",
+    "colour": "",
+    "scales": "none",
+    "say": "No tail visible; only long white hair and a ponytail with yellow ribbon."
+   },
+   {
+    "tail": "none",
+    "also": "",
+    "build": "thin",
+    "length": "short",
+    "colour": "none",
+    "scales": "none",
+    "say": "No tail visible; only white hair, a yellow ribbon and horns."
+   }
+  ]
+ },
+ {
+  "game": "Fate/Grand Order",
+  "name": "Ibuki-Douji 104600",
+  "sex": "woman",
+  "votes": {
+   "spikes": 2
+  },
+  "tail": "spikes",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "spikes",
+    "also": "spade",
+    "build": "medium",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Long black segmented tail, spiky red-edged plates, spade-like glowing tip."
+   },
+   {
+    "tail": "spikes",
+    "also": "element",
+    "build": "medium",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Long segmented black tail with spiny red-edged fins along it and a glowing black tip."
+   }
+  ]
+ },
+ {
+  "game": "Fate/Grand Order",
+  "name": "Vritra 304600",
+  "sex": "woman",
+  "votes": {
+   "fin": 2
+  },
+  "tail": "fin",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "fin",
+    "also": "spikes",
+    "build": "thick",
+    "length": "long",
+    "colour": "blue",
+    "scales": "none",
+    "say": "Dark blue segmented tail with blue-rimmed fin-like plates, thick near the hips, running off frame."
+   },
+   {
+    "tail": "fin",
+    "also": "",
+    "build": "thick",
+    "length": "long",
+    "colour": "blue",
+    "scales": "none",
+    "say": "Thick dark-blue tail, lined with large blue-edged fin-like plates, tapering to a long tip."
+   }
+  ]
+ },
+ {
+  "game": "Fate/Grand Order",
+  "name": "Mélusine 304800",
+  "sex": "woman",
+  "votes": {
+   "fin": 2
+  },
+  "tail": "fin",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "fin",
+    "also": "tuft",
+    "build": "thin",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Dark tapering tail with ragged membranous fin edges, trailing from hips to ground."
+   },
+   {
+    "tail": "fin",
+    "also": "",
+    "build": "thin",
+    "length": "medium",
+    "colour": "black",
+    "scales": "none",
+    "say": "Black membrane-finned tail trailing from the hips, ending in a bat-like fin."
+   }
+  ]
+ },
+ {
+  "game": "Fate/Grand Order",
+  "name": "Ibuki-Douji 704300",
+  "sex": "woman",
+  "votes": {
+   "plain": 2
+  },
+  "tail": "plain",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "purple",
+    "scales": "none",
+    "say": "Smooth, tapering tail curls up from the hips and ends in a point, with no spikes or fin."
+   },
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "purple",
+    "scales": "none",
+    "say": "Long smooth grey-purple tail, thick at the hips, tapering and curling up behind her."
+   }
+  ]
+ },
+ {
+  "game": "Fate/Grand Order",
+  "name": "Mélusine 901700",
+  "sex": "woman",
+  "votes": {
+   "plain": 2
+  },
+  "tail": "plain",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "thin",
+    "length": "long",
+    "colour": "white",
+    "scales": "none",
+    "say": "Long, slender, smooth white tail tapering to a point, emerging from behind the hips and mecha wing."
+   },
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "thin",
+    "length": "long",
+    "colour": "white",
+    "scales": "none",
+    "say": "White tapering tail, smooth and unmarked, sweeping out from the hips down past the leg."
+   }
+  ]
+ },
+ {
+  "game": "Fate/Grand Order",
+  "name": "Elisabeth Báthory 306200",
+  "sex": "woman",
+  "votes": {
+   "blade": 2,
+   "plain": 1
+  },
+  "tail": "blade",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "blade",
+    "also": "fin",
+    "build": "thick",
+    "length": "long",
+    "colour": "dark purple",
+    "scales": "none",
+    "say": "Armoured dark-purple tail with pink fin-like membrane, ending in long blade-shaped tips."
+   },
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "thin",
+    "length": "long",
+    "colour": "black",
+    "scales": "none",
+    "say": "Long thin black tail trails from hips, tapering to a pink-tinged tip."
+   },
+   {
+    "tail": "blade",
+    "also": "spikes",
+    "build": "medium",
+    "length": "long",
+    "colour": "grey",
+    "scales": "none",
+    "say": "Long, armoured grey tail with blade-like plates tapering to sharp tips, sweeping behind her legs."
+   }
+  ]
+ },
+ {
+  "game": "Tokyo Afterschool Summoners",
+  "name": "Cthugha",
+  "sex": "man",
+  "votes": {
+   "element": 2
+  },
+  "tail": "element",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "element",
+    "also": "",
+    "build": "medium",
+    "length": "medium",
+    "colour": "red",
+    "scales": "few",
+    "say": "Tapers from the hips into a flame-like glowing crescent tip, with diamond-shaped red markings along it."
+   },
+   {
+    "tail": "element",
+    "also": "",
+    "build": "medium",
+    "length": "medium",
+    "colour": "maroon",
+    "scales": "few",
+    "say": "Maroon tail tapering to a flaming yellow tip, with small diamond plates along it."
+   }
+  ]
+ },
+ {
+  "game": "Tokyo Afterschool Summoners",
+  "name": "Fuxi",
+  "sex": "woman",
+  "votes": {
+   "blade": 2,
+   "spikes": 1
+  },
+  "tail": "blade",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "blade",
+    "also": "spikes",
+    "build": "thin",
+    "length": "long",
+    "colour": "white",
+    "scales": "many",
+    "say": "Slender tail, spiky grey ridges on top, curled golden hook tip."
+   },
+   {
+    "tail": "spikes",
+    "also": "blade",
+    "build": "medium",
+    "length": "long",
+    "colour": "white",
+    "scales": "few",
+    "say": "Long tail, dark spiny fin along the top, gold hooked tip."
+   },
+   {
+    "tail": "blade",
+    "also": "spikes",
+    "build": "medium",
+    "length": "long",
+    "colour": "white",
+    "scales": "many",
+    "say": "Long tapering tail with serrated spiky ridges and a curled gold hook tip."
+   }
+  ]
+ },
+ {
+  "game": "Tokyo Afterschool Summoners",
+  "name": "Gargoyle",
+  "sex": "man",
+  "votes": {
+   "blade": 2
+  },
+  "tail": "blade",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "blade",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "grey",
+    "scales": "few",
+    "say": "Long, tapering pale-grey tail ending in a sharp, curved blade-like tip."
+   },
+   {
+    "tail": "blade",
+    "also": "plain",
+    "build": "thin",
+    "length": "medium",
+    "colour": "grey",
+    "scales": "few",
+    "say": "Thin grey tail tapering from the hips to a sharp curved hook-like blade tip."
+   }
+  ]
+ },
+ {
+  "game": "Tokyo Afterschool Summoners",
+  "name": "Itzamna",
+  "sex": "man",
+  "votes": {
+   "spikes": 2
+  },
+  "tail": "spikes",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "spikes",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "red",
+    "scales": "many",
+    "say": "Long tapering spotted red tail with white spikes along its top edge."
+   },
+   {
+    "tail": "spikes",
+    "also": "",
+    "build": "medium",
+    "length": "medium",
+    "colour": "red",
+    "scales": "scaled beast",
+    "say": "Red spotted tail, spiked ridge along top, tapering to a pointed tip."
+   }
+  ]
+ },
+ {
+  "game": "Tokyo Afterschool Summoners",
+  "name": "Ophion",
+  "sex": "man",
+  "votes": {
+   "fin": 1,
+   "spikes": 2
+  },
+  "tail": "spikes",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "fin",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "orange",
+    "scales": "many",
+    "say": "Slim tail tapers from hips to a flat, cream leaf-shaped fin at the tip."
+   },
+   {
+    "tail": "spikes",
+    "also": "blade",
+    "build": "medium",
+    "length": "long",
+    "colour": "golden",
+    "scales": "many",
+    "say": "Long tapering tail with a spiked white ridge along its edge and a pale blade-like tip."
+   },
+   {
+    "tail": "spikes",
+    "also": "fin",
+    "build": "thick",
+    "length": "long",
+    "colour": "orange",
+    "scales": "many",
+    "say": "Long tail coils round the body, edged with cream spikes and an orange fin."
+   }
+  ]
+ },
+ {
+  "game": "Tokyo Afterschool Summoners",
+  "name": "Overlord",
+  "sex": "man",
+  "votes": {
+   "spikes": 1,
+   "plain": 2
+  },
+  "tail": "plain",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "spikes",
+    "also": "",
+    "build": "medium",
+    "length": "medium",
+    "colour": "black",
+    "scales": "many",
+    "say": "Dark segmented armoured tail tapering to a point, with spiky plates along its top edge."
+   },
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "black",
+    "scales": "few",
+    "say": "Dark armoured tail tapers from the hips down the centre-bottom to a pointed tip."
+   },
+   {
+    "tail": "plain",
+    "also": "",
+    "build": "medium",
+    "length": "medium",
+    "colour": "black",
+    "scales": "many",
+    "say": "Dark, armored tail tapering to a point under the body, with no visible spikes or tip ornament."
+   }
+  ]
+ },
+ {
+  "game": "Tokyo Afterschool Summoners",
+  "name": "Qinglong",
+  "sex": "man",
+  "votes": {
+   "tuft": 2
+  },
+  "tail": "tuft",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "tuft",
+    "also": "fin",
+    "build": "medium",
+    "length": "long",
+    "colour": "blue",
+    "scales": "few",
+    "say": "Long curling tail, thick at hips, tapering to a teal-blue hair-like tuft at the tip."
+   },
+   {
+    "tail": "tuft",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "teal",
+    "scales": "few",
+    "say": "Long tapering tail, teal fur fringe on top, fluffy teal tuft at the tip."
+   }
+  ]
+ },
+ {
+  "game": "Live A Hero",
+  "name": "Astar",
+  "sex": "man",
+  "votes": {
+   "spikes": 1,
+   "element": 2
+  },
+  "tail": "element",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "spikes",
+    "also": "element",
+    "build": "thick",
+    "length": "medium",
+    "colour": "red",
+    "scales": "few",
+    "say": "Thick red tail with dark spiky plates along its top edge and a flame-like glow at the tip."
+   },
+   {
+    "tail": "element",
+    "also": "spikes",
+    "build": "thick",
+    "length": "medium",
+    "colour": "red",
+    "scales": "none",
+    "say": "Thick red tail with spiky plates along its top edge, ending in a flame tip."
+   },
+   {
+    "tail": "element",
+    "also": "spikes",
+    "build": "medium",
+    "length": "medium",
+    "colour": "red",
+    "scales": "none",
+    "say": "Red tapering tail with dark spiked plates along its upper edge, ending in a bright flame tip."
+   }
+  ]
+ },
+ {
+  "game": "Live A Hero",
+  "name": "Cerastium",
+  "sex": "woman",
+  "votes": {
+   "none": 2
+  },
+  "tail": "none",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "none",
+    "also": "",
+    "build": "",
+    "length": "",
+    "colour": "",
+    "scales": "none",
+    "say": "No tail visible; the figure is a standing armoured woman with a giant shield."
+   },
+   {
+    "tail": "none",
+    "also": "",
+    "build": "thin",
+    "length": "short",
+    "colour": "none",
+    "scales": "none",
+    "say": "No tail visible: a humanoid knight with a long blonde ponytail and a large shield."
+   }
+  ]
+ },
+ {
+  "game": "Live A Hero",
+  "name": "Gaisei",
+  "sex": "man",
+  "votes": {
+   "blade": 2,
+   "spikes": 1
+  },
+  "tail": "blade",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "blade",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "silver",
+    "scales": "none",
+    "say": "Segmented silver chain-link tail ending in a sharp curved blade-like tip."
+   },
+   {
+    "tail": "spikes",
+    "also": "blade",
+    "build": "medium",
+    "length": "long",
+    "colour": "silver",
+    "scales": "none",
+    "say": "Segmented chain-like tail of grey plates, spiked on top, ending in a curved blade."
+   },
+   {
+    "tail": "blade",
+    "also": "spikes",
+    "build": "thin",
+    "length": "long",
+    "colour": "silver",
+    "scales": "none",
+    "say": "Long segmented chain-plated tail curling up to a sharp blade-like hooked tip."
+   }
+  ]
+ },
+ {
+  "game": "Live A Hero",
+  "name": "Galvo",
+  "sex": "man",
+  "votes": {
+   "element": 2
+  },
+  "tail": "element",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "element",
+    "also": "",
+    "build": "medium",
+    "length": "medium",
+    "colour": "red",
+    "scales": "few",
+    "say": "Slim red tail from the hips, tapering to a curled, ice-crystal white tip."
+   },
+   {
+    "tail": "element",
+    "also": "blade",
+    "build": "medium",
+    "length": "medium",
+    "colour": "white",
+    "scales": "few",
+    "say": "Ice-crystal tail tapering from the hip to a curved claw tip, wisped with blue flame."
+   }
+  ]
+ },
+ {
+  "game": "Live A Hero",
+  "name": "Giansar",
+  "sex": "man",
+  "votes": {
+   "blade": 2
+  },
+  "tail": "blade",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "blade",
+    "also": "spikes",
+    "build": "thick",
+    "length": "long",
+    "colour": "grey",
+    "scales": "few",
+    "say": "Thick grey tail tapering to a glowing pink-white blade tip, with spikes along its top."
+   },
+   {
+    "tail": "blade",
+    "also": "",
+    "build": "thick",
+    "length": "medium",
+    "colour": "grey",
+    "scales": "few",
+    "say": "Thick grey-black tail from the hips, tapering to a glowing pink-edged blade tip."
+   }
+  ]
+ },
+ {
+  "game": "Live A Hero",
+  "name": "Hydoor",
+  "sex": "man",
+  "votes": {
+   "fin": 2
+  },
+  "tail": "fin",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "fin",
+    "also": "",
+    "build": "medium",
+    "length": "long",
+    "colour": "blue",
+    "scales": "few",
+    "say": "Long tapering blue tail ending in a shark-like cream fin, with a fin along its top edge."
+   },
+   {
+    "tail": "fin",
+    "also": "",
+    "build": "medium",
+    "length": "medium",
+    "colour": "blue",
+    "scales": "many",
+    "say": "Blue tapering tail, cream fin-like crest near the tip."
+   }
+  ]
+ },
+ {
+  "game": "Live A Hero",
+  "name": "Melide",
+  "sex": "woman",
+  "votes": {
+   "none": 2
+  },
+  "tail": "none",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "none",
+    "also": "",
+    "build": "thin",
+    "length": "short",
+    "colour": "none",
+    "scales": "none",
+    "say": "No tail is visible; the character is a standing girl in a hooded jacket."
+   },
+   {
+    "tail": "none",
+    "also": "",
+    "build": "",
+    "length": "",
+    "colour": "",
+    "scales": "none",
+    "say": "No tail visible: the figure is standing, with nothing trailing from the hips."
+   }
+  ]
+ },
+ {
+  "game": "Live A Hero",
+  "name": "Shiratori",
+  "sex": "man",
+  "votes": {
+   "spikes": 2
+  },
+  "tail": "spikes",
+  "sure": true,
+  "reads": [
+   {
+    "tail": "spikes",
+    "also": "blade",
+    "build": "medium",
+    "length": "medium",
+    "colour": "blue",
+    "scales": "none",
+    "say": "Blue scaled tail, golden spikes along it, curved blade-like tip."
+   },
+   {
+    "tail": "spikes",
+    "also": "fin",
+    "build": "medium",
+    "length": "medium",
+    "colour": "blue",
+    "scales": "none",
+    "say": "Blue tail curls up behind shoulder, gold spines along it, flame-fin tip."
+   }
+  ]
+ }
+]

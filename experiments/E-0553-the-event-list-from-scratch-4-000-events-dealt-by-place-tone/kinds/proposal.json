@@ -195,18 +195,14 @@
   "dragonkin-man": [
    [
     "Spikes or plates along the top",
-    24
+    28
    ],
    [
-    "Smooth and heavy",
-    14
-   ],
-   [
-    "Ridged like a crocodile",
+    "Blade, horn or hook tip",
     12
    ],
    [
-    "Eastern: long, with a fur tuft or mane",
+    "Flame, crystal, ice or glowing tip",
     12
    ],
    [
@@ -214,20 +210,24 @@
     10
    ],
    [
-    "Spade or arrow tip",
+    "Eastern: long, with a fur tuft or mane",
+    10
+   ],
+   [
+    "Smooth",
     8
    ],
    [
-    "Heavy club or spiked ball tip",
-    8
-   ],
-   [
-    "Blade or horn tip",
+    "Ridged like a crocodile",
     6
    ],
    [
-    "Flame, crystal or ice tip",
-    4
+    "Heavy club or spiked ball tip",
+    6
+   ],
+   [
+    "Spade or arrow tip",
+    6
    ],
    [
     "Short and fat",
@@ -236,36 +236,32 @@
   ],
   "dragonkin-woman": [
    [
-    "Slim and smooth",
-    22
+    "Smooth",
+    26
    ],
    [
     "Fin along the top, or a fan of fins at the tip",
     18
    ],
    [
-    "Eastern: long, with a fur tuft or mane",
-    16
+    "Blade, horn or hook tip",
+    14
    ],
    [
-    "Small spikes along the top",
+    "Flame, crystal, ice or glowing tip",
     12
    ],
    [
-    "Spade or leaf tip",
+    "Spikes or plates along the top",
+    12
+   ],
+   [
+    "Eastern: long, with a fur tuft or mane",
     10
    ],
    [
-    "Thick and smooth",
-    10
-   ],
-   [
-    "Blade or horn tip",
+    "Spade or arrow tip",
     6
-   ],
-   [
-    "Flame, crystal or ice tip",
-    4
    ],
    [
     "Short and fat",
@@ -286,5 +282,61 @@
    "One clear patch, on a shoulder or forearm",
    5
   ]
- ]
+ ],
+ "games": {
+  "catkin-man": {
+   "characters": 31,
+   "votes": {
+    "Lion": 35,
+    "House cat": 6,
+    "Orange tiger": 17,
+    "Other tigers": 12,
+    "White tiger": 12,
+    "Leopard, jaguar": 1,
+    "Black panther": 7,
+    "Snow leopard": 10
+   }
+  },
+  "wolfkin-man": {
+   "characters": 44,
+   "votes": {
+    "Husky, other dogs": 27,
+    "Grey, silver": 31,
+    "Mixed or odd colours": 2,
+    "White": 6,
+    "Black": 13,
+    "Fox": 9,
+    "Brown": 12
+   }
+  },
+  "dragonkin-man": {
+   "characters": 8,
+   "votes": {
+    "Red": 36,
+    "Grey, silver": 6,
+    "Gold, bronze": 8,
+    "Blue, teal": 23,
+    "Black": 28
+   }
+  },
+  "tails": {
+   "dragonkin-man": {
+    "Spikes or plates along the top": 32,
+    "Fin along the top, or a fan of fins at the tip": 11,
+    "Flame, crystal, ice or glowing tip": 21,
+    "Blade, horn or hook tip": 21,
+    "Eastern: long, with a fur tuft or mane": 11,
+    "Smooth": 5
+   },
+   "dragonkin-woman": {
+    "Spikes or plates along the top": 12,
+    "Flame, crystal, ice or glowing tip": 15,
+    "Smooth": 27,
+    "Eastern: long, with a fur tuft or mane": 4,
+    "Fin along the top, or a fan of fins at the tip": 19,
+    "Blade, horn or hook tip": 19,
+    "Spade or arrow tip": 4
+   }
+  }
+ }
 }
