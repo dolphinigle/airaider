@@ -48,3 +48,11 @@ Haiku read all 24 captives in a pillory or wrist board that this run draws (`see
 When it is done: the refused ones and the uncut faces listed for the designer, a page to look through them.
 
 Then message the folder 3 session (E-0627) with what is done and what is still open: it merges both sets of pictures (relayed by it from the designer, 2026-12-23: "once /4/ is finished, we'll have you merge everything instead").
+
+## Where it stands (2026-12-23, evening)
+
+- **Nothing is on hold** (`paused.txt` is empty). `first.txt` puts the catkin, wolfkin and dragonkin men first (the designer waits for them); the dragonkin women (296 left; eight approved samples kept) and the other races follow.
+- Recast and approved: catkin men E-0629, wolfkin men E-0630, dragonkin women E-0631, dragonkin men E-0632 (89 finished dragonkin men whose colour stayed keep their old plain thick tail; the designer was offered a redraw).
+- Old pictures of everyone redrawn are in `/mnt/work/airaider-splash/redo/`.
+- To start again after a stop: `bash resume.sh`; `python3 -B run.py state` counts. At the Codex limit tell the designer; the run retries every 20 minutes by itself.
+- **When the men are drawn:** tell the designer and make a page of them. **When all is drawn:** list the refused ones (10 so far, held, never reworded) and uncut faces, a page to look through, close this record, then tell the folder 3 session (E-0627, the 603 large-bulge men) that it may merge.
