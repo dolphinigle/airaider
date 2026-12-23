@@ -12,11 +12,11 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 ## Question
 
-The designer's go (D-1103 point 2066): draw the splash and faces of every race but the dragonkin, in the background, on the Codex subscription.
+The designer's go (D-1103 point 2066): draw the splash and faces of every race but the dragonkin (they joined the same day), in the background, on the Codex subscription.
 
 ## Setup
 
-- `build.py`: the prompts of 16 tables from the finished lines (E-0614, E-0619, E-0620) into `/mnt/work/airaider-splash/prompts/TABLE/ID.txt`, with checks. 4,345 to draw; `held.json`: 528 large-bulge men, not drawn yet.
+- `build.py`: the prompts of 16 tables, then all 18, from the finished lines (E-0614, E-0619, E-0620) into `/mnt/work/airaider-splash/prompts/TABLE/ID.txt`, with checks. 4,345 to draw, then 535 dragonkin on their approval (4,880); `held.json`: 602 large-bulge men, not drawn yet. The 14 approved dragon pictures of E-0625 were copied in, not drawn again.
 - `run.py`: `nohup python3 -B run.py 6 > /mnt/work/airaider-splash/run.log &`; `python3 run.py state` counts. **Safe to stop (`touch /mnt/work/airaider-splash/STOP`, delete it before a new start) and to start again:** it draws only what is missing. First every table's first looks, then the second ones. A usage limit waits 20 minutes and goes on; a refusal is written down and never tried again; another failure is tried three times. Never the paid API.
 - Out: `pics/` as drawn, `keyed/` with the faces cut, `log.jsonl`, `logs/` for failures. Codex's own second copy of each picture is removed after a byte-for-byte match.
 

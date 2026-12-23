@@ -3,7 +3,7 @@
 import fcntl,glob,hashlib,json,os,random,re,shutil,subprocess,sys,tempfile,threading,time,collections
 D='/mnt/work/airaider-splash'; H=os.path.dirname(os.path.abspath(__file__)); K=glob.glob(H+'/../E-0619-*')[0]; STOP=D+'/STOP'; GEN=os.path.expanduser('~/.codex/generated_images')
 def todo():
-    J=[(f.split('/')[-2],os.path.basename(f)[:-4]) for f in glob.glob(D+'/prompts/*/*.txt')]; J=[j for j in J if 'dragonkin' not in j[0]]
+    J=[(f.split('/')[-2],os.path.basename(f)[:-4]) for f in glob.glob(D+'/prompts/*/*.txt')]
     return sorted(J,key=lambda j:(int(j[1].rsplit('-',1)[1]),hashlib.md5('/'.join(j).encode()).hexdigest()))
 pic=lambda j:f'{D}/pics/{j[0]}/{j[1]}.png'
 def rows(): return [json.loads(l) for l in open(D+'/log.jsonl')] if os.path.exists(D+'/log.jsonl') else []

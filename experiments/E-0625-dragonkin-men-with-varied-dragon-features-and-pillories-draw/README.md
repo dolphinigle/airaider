@@ -2,10 +2,10 @@
 id: E-0625
 title: Dragonkin men with varied dragon features, and pillories drawn right
 date: 2026-12-23
-status: running           # planned | running | done | abandoned
+status: done           # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Can every dragonkin man have a clearly different head, and can a pillory be worded so it is drawn right?
-verdict:                  # one line, filled in when done: the answer
+verdict: "Yes: smooth raked-back dragon horns, crocodile and lizard muzzles that jut out, no beaks, T-rex the only dinosaur; approved. A pillory needs its fixed wording and a Haiku look."
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -41,4 +41,4 @@ The three are good ("esp. the iron buyer. that snout is what works"). **Then the
 
 **Then the goat horns** ("way too many have that goat like horns", "thats not very dragon-ey"): 87 of 305 men had ram, ibex or gazelle horns, the shapes the "no weird horns" call had offered. `heads.py dragon` (one Opus medium call a kind), `lines`, `save`: 108 men (ridged and ringed ones too) got dragon horns; six rams stay. The prompt now says "dragon horns" for plain swept-back ones as well. Six drawn (`pilot-5.json`). `pair.py`, old against new: on the four who had goat horns the old picture is the goat-like one in 24 of 24 reads; the two who had plain horns, no difference. Two arms on all. The women's tables have curled or ram horns on 61 of 304: not touched, the designer passed their pictures; asked.
 
-Waiting for the designer's look at the six.
+**Approved** ("looks good now"). "ensure theres one thats basically a muscular half naked dragonkin wielding a big weapon": the stone-axe warlord, drawn wielding his axe.
