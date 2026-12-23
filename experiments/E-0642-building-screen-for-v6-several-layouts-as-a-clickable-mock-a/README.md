@@ -77,3 +77,10 @@ Eight pictures: four ways to show the same twelve squares (four across, three de
 ## Round 5: beds set in the ground, any number, the worker in the bottom left corner
 
 `compose-kit2.py`, drawn with look 1's picture attached for its finish: a garden floor and a smithy floor with nothing on them, and eight beds (platforms) a building, each with its good filling all of it but a clear corner at the bottom left. `mock/build-kit.py` cuts each bed by its own outline (the farm sheet's beds stand unevenly, with a white haze between them, trimmed by code). The page lays out 1 to 60 of them, picks the columns that make a bed largest, and sizes each worker to the bed: half its height, feet inside the kerb.
+
+**The designer on round 5** (point 2188): "looks pretty good. please try like in buildings where we have LAYER, so a layer in front, then worker behind it, then more stuff behind the worker. and incraese the quality of the image pls".
+
+## Round 6: each bed in layers, drawn large
+
+- **Layers:** the bed with its good; the worker; a low piece of the same good in front of the feet (`kit3-front-*`: cabbages and carrots, a wheat sheaf, an apple basket, iron bars, a toolbox), at most 11.5% of the bed high, so it hides feet and shins only (round 6's first try hid some to the thigh). In a farm bed with nobody, a second row of it fills the corner.
+- **Quality:** every bed drawn alone at 1254 px from its round 5 cut-out as the reference (`compose-kit3.py`, `draw-sq.sh`), against about 360 px before. The backdrops were drawn again too, but the tool gives 1672 x 941 at most, so they are enlarged to 1920 by code. The page holds each piece in two sizes, shrunk and sharpened by code, since the browser shrinks them badly. Edge strength on the same crop, round 5 to round 6: farm at 50 beds 43.7 to 57.5, at 12 36.2 to 50.9; smithy 35.8 to 43.2 and 26.6 to 34.6.
