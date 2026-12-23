@@ -105,5 +105,5 @@ header button{background:#2c231b;border:1px solid #5b4735;border-radius:8px;padd
 .pic{width:1600px;height:900px;object-fit:cover;display:block}header.old{opacity:.85;font-size:16px}header.old>span{color:var(--soft)}
 .wsp{position:absolute;pointer-events:none}.wsp img{position:absolute;inset:0;width:100%;height:100%}.wsp img{animation:fa 1.1s steps(1) infinite;animation-delay:var(--d)}.wsp img.wf2{animation-name:fb}@keyframes fa{0%{opacity:1}50%,100%{opacity:0}}@keyframes fb{0%{opacity:0}50%,100%{opacity:1}}.wsh{position:absolute;left:50%;bottom:-1%;transform:translateX(-50%);border-radius:50%;background:radial-gradient(closest-side,#000a,#0000)}
 .spot{position:absolute;background:none;border:0;border-radius:12px;cursor:pointer}.spot:hover{background:rgba(255,240,180,.16);box-shadow:inset 0 0 0 3px #ffe9a8}
-.kt{position:absolute;height:auto;pointer-events:none}.seg[hidden]{display:none}
+.kt{position:absolute;height:auto;pointer-events:none;filter:drop-shadow(0 2px 2px #000a)}.seg[hidden]{display:none}
 .lit{position:absolute;inset:0;pointer-events:none}.lit.farm{background:linear-gradient(115deg,#fff3b455 0,#fff3b400 45%,#24406033 100%)}.lit.smithy{background:radial-gradient(900px 620px at 50% 14%,#ff9a3c4d,#ff9a3c00 70%),linear-gradient(#0a101c00 35%,#0a101c66)}.wsp{z-index:0}
