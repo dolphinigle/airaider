@@ -360,6 +360,7 @@ Rules:
 - **A screen's interface concept art drawn as edits of the accepted scene paintings works: the scene stays, the interface goes on top, and a picked part of one mock (a tab, a check band) carries to the others when that mock is attached as the layout reference.** Merge an edit back only on boxes clear of everything else drawn there; a box that cuts a shape leaves a sliced edge (E-0633)
 - **Sprite pose prompts work at middle length: one full sentence of 12 to 20 words a picture (body, mood, one visible touch of their own), looks in about 20 words, the rest from the splash; 24 to 30 words of limb directions broke the guide, fragments were too thin.** A work pair is the start and the finish of one action. No box in the layout picture: the painter may draw it (E-0635)
 - **Name the comic marks in an Effects line of a sprite prompt (sleep letters, speech lines, motion lines, sparkles, steam) or the painter adds them unasked; a softer positive line did not stop them.** A layout picture with unequal cells is followed only when the words say it too (E-0637)
+- **Poses come alive when the writer is dealt researched body ideas and no fixed recipe: "sad stands" and "knocked back" had made twelve characters alike** (E-0638)
 
 ## Doesn't work
 

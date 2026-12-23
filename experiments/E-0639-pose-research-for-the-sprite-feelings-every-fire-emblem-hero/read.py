@@ -21,14 +21,24 @@ torn: where the clothes are torn, 2 to 8 words
 strong: 1 to 5, how vividly the silhouette alone says "hurt"; 5 = at a glance, 1 = not at all
 pose: 10 to 25 plain words: what the back, head, each arm and the legs do. No clothes, no looks, no names.
 idea: 3 to 8 words, the one thing that makes this pose worth copying; "" when there is none'''
+BLOW='''You study the ATTACK ART of a mobile game: every picture shows a hero in battle with their weapon or magic. You see numbered pictures. Judge each on its own, by what is drawn.
+For every picture answer one JSON object on its own line, nothing else:
+{"n": 1, "weapon": "", "moment": "", "level": "", "strong": 0, "pose": "", "idea": ""}
+weapon: sword | greatsword | axe or hammer | polearm (spear, lance, halberd) | bow | dagger or thrown | staff | book or bare-handed magic | claws or fists | gun | beast form | other
+moment: ready (guard, waiting) | wind-up (drawn back, coiled, about to strike or loose) | strike (the blow, shot or spell leaving) | follow-through (the blow has passed) | casting (power gathered or held) | posing (weapon shown, no blow)
+level: standing | lunging | crouching | airborne | spinning | mounted | floating | running
+strong: 1 to 5, how fast and how vividly the silhouette alone tells the blow; 5 = a picture you would remember, 1 = a plain stand
+pose: 10 to 25 plain words: what the back, head, each arm and the legs do, and where the weapon is. No clothes, no looks, no names.
+idea: 3 to 8 words, the one thing that makes this pose worth copying; "" when there is none'''
+BE=dict(moment=['ready','wind-up','strike','follow-through','casting','posing'],level=['standing','lunging','crouching','airborne','spinning','mounted','floating','running'])
 RE=dict(react=['knocked','fallen','kneeling','guarding','clutching','covering','leaning','fighting on','standing'],face=['one eye shut','both eyes shut','wide-eyed','glare','tearful','embarrassed','calm'],face2=['gritted teeth','open mouth','closed mouth','hidden'])
-ok=lambda s,j: all(j.get(k) in v for k,v in RE.items()) if s=='feh-Injured' else j.get('feeling') in F and j.get('body') in('full','half','face','none')
+ok=lambda s,j: all(j.get(k) in v for k,v in BE.items()) and bool(j.get('weapon')) if s in('feh-Special','feh-Attack') else all(j.get(k) in v for k,v in RE.items()) if s=='feh-Injured' else j.get('feeling') in F and j.get('body') in('full','half','face','none')
 def ask(s,b):
     c=[]
     for i,x in enumerate(b,1): c+=[dict(type='text',text=f'Picture {i}:'),dict(type='image',source=dict(type='base64',media_type='image/jpeg',data=base64.b64encode(open(f'{R}{s}/{x}.jpg','rb').read()).decode()))]
     c.append(dict(type='text',text=f'Answer {len(b)} lines, n 1 to {len(b)}.'))
     env={k:v for k,v in os.environ.items() if k!='ANTHROPIC_API_KEY' and not k.startswith('CLAUDE')}
-    p=subprocess.run([BIN,'-p','--model','haiku','--effort','low','--system-prompt',HURT if s=='feh-Injured' else SYS,'--input-format','stream-json','--output-format','stream-json','--verbose','--tools','','--no-session-persistence','--setting-sources','','--strict-mcp-config','--disable-slash-commands'],input=json.dumps(dict(type='user',message=dict(role='user',content=c)))+'\n',capture_output=True,text=True,timeout=300,env=env,cwd=tempfile.gettempdir())
+    p=subprocess.run([BIN,'-p','--model','haiku','--effort','low','--system-prompt',HURT if s=='feh-Injured' else BLOW if s.startswith('feh') else SYS,'--input-format','stream-json','--output-format','stream-json','--verbose','--tools','','--no-session-persistence','--setting-sources','','--strict-mcp-config','--disable-slash-commands'],input=json.dumps(dict(type='user',message=dict(role='user',content=c)))+'\n',capture_output=True,text=True,timeout=300,env=env,cwd=tempfile.gettempdir())
     r=[json.loads(l) for l in p.stdout.splitlines() if l.startswith('{')]; r=[x for x in r if x.get('type')=='result']
     if not r or r[-1].get('is_error'): return [],(str(r[-1].get('result')) if r else p.stderr)[:160]
     got={}

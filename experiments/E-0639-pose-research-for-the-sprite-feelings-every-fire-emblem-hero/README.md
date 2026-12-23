@@ -35,4 +35,4 @@ The designer on E-0638's four feelings: "the poses are kinda boring. i think you
 
 ## Verdict
 
-Open: the designer has not judged the new poses (E-0638, fourth drawing) yet.
+The feelings: the new poses are approved (point 2158). Open: the wind-up and the attack.

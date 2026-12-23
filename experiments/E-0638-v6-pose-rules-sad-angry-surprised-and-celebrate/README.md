@@ -2,10 +2,10 @@
 id: E-0638
 title: v6 pose rules, sad, angry, surprised and celebrate
 date: 2026-12-23
-status: running
+status: done
 type: lab
 question: Do short guidelines for sad, angry, surprised and celebrate give pictures that read at a glance, each in the person's own way?
-verdict:
+verdict: The four feelings approved on the fourth drawing; the whole body acts the feeling, from a dealt pool of researched ideas; my own fixed rules had made them all alike
 decisions: [D-1103]
 commit:
 ---
@@ -31,4 +31,4 @@ Idle, work, rest, leisure and talk are approved (E-0635, E-0637). The same metho
 
 ## Verdict
 
-Open: the designer has not judged it yet.
+Approved (point 2158): "yes so so so much better". Rules in `docs/design/unit-art.md` section 8. Left for the full sheet: angry, celebrate and surprised now use the whole cell and touch its sides now and then; widths to settle there.
