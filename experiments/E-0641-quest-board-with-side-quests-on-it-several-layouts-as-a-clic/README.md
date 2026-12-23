@@ -28,3 +28,5 @@ The accepted quest board (E-0615, `quest-1`, `quest-3`, `quest-4`) has only ques
 ## Result
 
 **Layout A, with the notes above the map** (point 2169): two rows hold the usual four; a third row lies over the map; nothing scrolls. `frame.py` makes the drawing's guide: the accepted board (E-0615 `FQBg`) with the mock's right column in it, for the same seven quests; `prompts/Q1.txt` redraws only that column, and the posters are kept from the accepted picture.
+
+**The picture, round 1:** `prompts/Q1.txt` drawn twice (`Q1`, `Q1b`), `merge.py <drawing> <out> 1046 58` keeps the accepted posters and takes only the right column. Haiku: every number right in both, no seam seen, no lines crossing. `Q1b` is Claude's pick (all seven quests have their point; `Q1`'s chain tag has none). The neck ring reads as an open shackle in `Q1`, a closed loop in `Q1b`. Shown on the mock's Pictures view.
