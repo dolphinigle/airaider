@@ -956,3 +956,11 @@ For each merc sprite on an event card, choose an existing pose that fits what th
 **Status:** built in v5 (D-1103 point 1837: the battle recording plays the whole quest); v6 still owed · **Reported:** 2026-12-20
 
 The designer (2026-12-20), verbatim: "add a todo: for v6 quests, we just want one music instead of two musics." / "so just use the same music for the non battl ean db attle. quests are too short to have two music". Today each quest score is an exploration and battle pair that crossfade at every room ([D-1233](decisions/D-1233-one-hold-melody-through-four-seasons-and-a-battle-cue-per-lo.md), the [music authoring guide](../v6/tools/music/README.md), `v6/apps/game/music/music_director.gd`). Owed in v6: one track plays the whole quest, through the walking rooms and the fights alike, with no switch between them. Choose which recording each terrain and named site keeps. Then update the catalog, the director's `set_combat` handling, the authoring guide and D-1233.
+
+## FT-112 — v6: no buying tiles, a production building's tiles are unlimited
+
+**Status:** v6 (v5 stays as it is) · **Reported:** 2026-12-23 (D-1103 point 2148)
+
+The designer, verbatim: "ok. pls add note for v6 (v5 is fine): buying tiles in production building is not a good mechanic. just assume infinite tiles, it willb e limtied by manpower anyways."
+
+In v6 a production building never sells tiles and has no tile cap: its workers' work is the only limit on what it makes. This drops v5's 2 starting tiles, the tile price (10 gold + 1 for each tile bought, D-1066; `P.base.tile`) and the "No tile" lost work. Not settled by this note: v5's tiles are also how the player picks which goods a building makes and in what order ([base.md](design/base.md), D-0549), so v6 needs its own way to pick that without counting tiles.
