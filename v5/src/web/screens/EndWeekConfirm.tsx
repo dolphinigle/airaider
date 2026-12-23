@@ -3,7 +3,7 @@
 // read of the engine's endWeekSummary (weekPlan, previewWeek, stockView); Confirm (Enter) ends the week, Back (Esc, outside) closes.
 
 import { useEffect } from 'react';
-import { RESOURCE_GLYPH, buildingKey, endWeekSummary, type EndWeekGood, type PlanWarning } from '../../engine/index';
+import { RESOURCE_GLYPH, buildingKey, endWeekSummary, missingTiles, type EndWeekGood, type PlanWarning } from '../../engine/index';
 import type { Choice, Merc } from '../../engine/types';
 import { cap, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -38,10 +38,12 @@ function GoodRow({ g }: { g: EndWeekGood }) {
 /** D-1103 point 999 (the designer: "tile missing warning at end week should be scarier / more obvious", "same with idle mercs"): idle units
  *  and work no tile takes are loud red banners at the top, as the missing quest (point 945), with the way to fix it. */
 const LOUD = new Set<PlanWarning['kind']>(['idle', 'tiles']);
-function LoudWarn({ x, s, cs, send, onClose }: { x: PlanWarning; onClose: () => void } & Pick<ScreenProps, 's' | 'cs' | 'send'>) {
+function LoudWarn({ x, s, cs, send, act, onClose }: { x: PlanWarning; onClose: () => void } & Pick<ScreenProps, 's' | 'cs' | 'send' | 'act'>) {
   const fix: Choice | undefined = x.fix && cs.find(c => c.cmd.t === 'open' && c.cmd.screen === x.fix!.screen && (x.fix!.id == null || ('id' in c.cmd && c.cmd.id === x.fix!.id)));
   const units = (x.units ?? []).map(id => unitById(s, id)).filter((m): m is Merc => !!m);
   const idle = x.kind === 'idle';
+  // D-1103 point 2165: every missing tile in one press, the popup staying open; null: a tile would not help, the building wants repainting
+  const miss = idle ? null : missingTiles(s), part = !!miss && miss.canN > 0 && miss.canN < miss.n;
   return (
     <div className="ew-noquest ew-loud" data-testid={`ew-loud-${x.kind}`} role="alert">
       <span className="ew-loud-ic" aria-hidden="true">⚠️</span>
@@ -49,7 +51,9 @@ function LoudWarn({ x, s, cs, send, onClose }: { x: PlanWarning; onClose: () => 
       <span className="note">{idle ? 'no Job: they make nothing this week' : 'no tile takes it'}</span>
       {idle && <span className="ew-faces">{units.map(m => <span key={m.id} className="ew-face"><Face m={m} size="xs" /><span className="ew-fname">{m.name.split(' ')[0]}</span></span>)}</span>}
       {!idle && (x.wastes ?? []).map(w => <span key={w.building} className="wp-goodrow" data-testid="ew-loud-tile-row"><span className="wp-good" aria-hidden="true">⚒️</span><span className="wp-gname">{w.building}</span><b className="wp-gnum bad">{num(w.unused)} WP lost</b></span>)}
-      {fix && <button type="button" className="btn go" data-testid={`ew-fix-${x.kind}`} onClick={() => { onClose(); send(fix); }}>{idle ? '💼 Give Jobs ▸' : '⚒️ Buy a tile ▸'}</button>}
+      {miss && <button type="button" className="btn go" data-testid="ew-buy-tiles" disabled={!miss.canN} {...tip([Object.entries(miss.tiles).map(([b, n]) => `${b} +${n}`).join(' · '), miss.canN < miss.n ? `all ${miss.n} cost ${miss.gold} gold` : null])}
+        onClick={() => act({ t: 'buyTiles', tiles: miss.tiles })}>⚒️ {part ? `Buy ${miss.canN} of ${miss.n} tiles` : `Buy all tiles (${miss.n})`} 🪙 {num(miss.canN ? miss.canGold : miss.gold)}{miss.canN ? '' : ': not enough gold'}</button>}
+      {fix && !miss && <button type="button" className="btn go" data-testid={`ew-fix-${x.kind}`} onClick={() => { onClose(); send(fix); }}>{idle ? '💼 Give Jobs ▸' : '⚒️ Repaint tiles ▸'}</button>}
     </div>
   );
 }
@@ -107,7 +111,7 @@ export function EndWeekConfirm({ s, cs, send, act, onConfirm, onClose }: Pick<Sc
             </li>
           ))}</ul>
         </section>}
-        {loud.length > 0 && <section className="ew-sec ew-louds" data-testid="ew-louds">{loud.map((x, i) => <LoudWarn key={i} x={x} s={s} cs={cs} send={send} onClose={onClose} />)}</section>}
+        {loud.length > 0 && <section className="ew-sec ew-louds" data-testid="ew-louds">{loud.map((x, i) => <LoudWarn key={i} x={x} s={s} cs={cs} send={send} act={act} onClose={onClose} />)}</section>}
         <section className="ew-sec" data-testid="ew-lanes">
           <div className="ew-lanes">
             {w.lanes.map(l => (

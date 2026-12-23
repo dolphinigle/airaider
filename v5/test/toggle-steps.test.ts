@@ -23,7 +23,7 @@ const refused = (s: GameState, cmd: BaseCommand): boolean => { const ev: GameEve
 function rich(seed = 1): GameState {
   const s = roomyHold(newGame({ seed }));
   s.gold = 1e7; s.phase = 'plan';
-  for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'hardwood']) s.stock[g] = 1e4; // D-1103 points 619, 622: hides for the Halls T2 step
+  for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'hardwood', 'fertilizer', 'acid', 'growth serum']) s.stock[g] = 1e4; /* the Farm's toggles pay their own good, D-1103 point 2163 */ // D-1103 points 619, 622: hides for the Halls T2 step
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 1e5;
   run(s, { t: 'build', building: 'Farm' });

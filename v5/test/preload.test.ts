@@ -61,6 +61,50 @@ describe('D-0721 part 1: the prepared week', () => {
   });
 });
 
+describe('the threats of the week land on the real state, not only on the prepared copy', () => {
+  /** a company at its first End week with `set` done to it: the week opened from the prepared copy, and dealt at the report */
+  const opened = (set: (s: GameState) => void): { before: GameState; ways: GameState[] } => {
+    const s = newGame({ seed: 4 }); set(s);
+    const before = go(s, { t: 'skipQuest' }, { t: 'endWeek' }), dealt = clone(before);
+    expect(before.prep).toBeTruthy();
+    delete dealt.prep;
+    return { before, ways: [go(before, { t: 'continue' }), go(dealt, { t: 'continue' })] };
+  };
+  it('a raid left takes its gold and gives everyone Raided, once, as its paper says', () => {
+    for (const [gold, take] of [[5000, 400], [100, 40000]] as const) {
+      const { before, ways } = opened(s => { s.gold = gold; s.events.raidedDue = [{ kind: 'raid', raiders: 'Bandits', take, lost: false, card: 'Bandits at the gates' }]; });
+      const taken = Math.min(take, before.gold);
+      expect(taken).toBeGreaterThan(0);
+      for (const s of ways) {
+        expect(s.gold).toBe(before.gold - taken);
+        const post = s.events.log!.filter(e => e.id === 'threat.raided');
+        expect(post.map(e => e.gaves![0])).toEqual([`−${Math.round(taken)} gold`]);
+        for (const m of s.roster.mercs) expect(post[0]!.gaves![1]).toContain(`(−${Math.abs(m.moodlets!.find(x => x.kind === 'raided')!.points)} Morale points`);
+        expect([s.events.raidedDue, s.events.raidedNow]).toEqual([undefined, undefined]);
+      }
+    }
+  });
+  it('a thrall that breaks out leaves its Job', () => {
+    let n = 0;
+    const { ways } = opened(s => {
+      s.events.tiersDone = P.events.fromTier;
+      const m = s.roster.mercs.at(-1)!;
+      s.roster.mercs = s.roster.mercs.filter(x => x !== m);
+      for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(x => x !== m.id);
+      s.roster.thralls = [{ ...m, thrall: true }];
+      Object.values(s.base.buildings).find(b => b.jobs.length)!.jobs[0]!.workers.push(m.id);
+      s.events.active = [];
+      n = P.threats.escapeChance; P.threats.escapeChance = 1;
+    });
+    P.threats.escapeChance = n;
+    for (const s of ways) {
+      const q = s.quest.board.find(x => x.threat?.kind === 'escape')!;
+      expect(q).toBeTruthy();
+      expect(Object.values(s.base.buildings).some(b => b.jobs.some(j => j.workers.includes(q.threat!.unit!)))).toBe(false);
+    }
+  });
+});
+
 describe('D-0721 part 3: a ticket\'s recruit exists before the reveal', () => {
   /** an Inn-like ticket held now, its recruit prepared (as the Inn, an event, a prize or a Market buy does) */
   const held = (seed: number): { s: GameState; t: Ticket } => {

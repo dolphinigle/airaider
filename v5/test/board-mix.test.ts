@@ -59,7 +59,7 @@ describe('D-1103 point 1246: a supplies upgrade raises the bars', () => {
   it('Fine supplies puts every good at step 3; a good switched on after starts at the top', () => {
     const s = roomyHold(newGame({ seed: 1 }));
     s.gold = 1e7; s.phase = 'plan'; s.base.prestige.held = 1e5;
-    for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel']) s.stock[g] = 1e4;
+    for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'fertilizer', 'acid', 'growth serum']) s.stock[g] = 1e4; /* the Farm's toggles pay their own good, D-1103 point 2163 */
     const run = (cmd: Parameters<typeof applyBaseCommand>[1]): void => { const ev: GameEvent[] = []; applyBaseCommand(s, cmd, ev); expect(ev.filter(x => x.t === 'error'), JSON.stringify(cmd)).toEqual([]); };
     run({ t: 'build', building: 'Library' }); run({ t: 'build', building: 'Farm' });
     const b = s.base.buildings.Farm!, w = treeOf('Farm').find(n => n.id === 'toggle:Fertilizing')!;

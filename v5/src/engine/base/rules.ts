@@ -280,14 +280,16 @@ export function whoRefusedText(s: GameState, j: JobDef): string {
 
 /** WP worth of a cost's materials in stock (every listed good counted). */
 export const materialWp = (s: GameState, mats: string[]): number => mats.reduce((a, g) => a + (s.stock[g] ?? 0) * goodValue(g), 0);
-/** D-1136 (FT-048: no "a or b"): each listed material pays an even share of a cost's WP; the WP the stock covers is each good's
- *  share or what it holds, the lower, summed (so a cost is met only when every material holds its share). */
-export const materialShare = (mats: readonly string[], wp: number): number => (mats.length ? wp / mats.length : 0);
-export const coveredWp = (s: Pick<GameState, 'stock'>, mats: readonly string[], wp: number): number =>
-  mats.reduce((a, g) => a + Math.min(materialShare(mats, wp), (s.stock[g] ?? 0) * goodValue(g)), 0);
+/** What a cost's goods are read from: its WP, its materials and their parts of it (none given: even). */
+export type GoodsCost = Pick<Cost, 'wp' | 'materials' | 'shares'>;
+/** D-1136 (FT-048: no "a or b"): the WP material `i` of a cost pays: its part (Cost.shares; none: an even split). */
+const materialShare = (c: GoodsCost, i: number): number => c.wp * (c.shares?.[i] ?? 1 / c.materials.length);
+/** The WP of a cost the stock covers: each good's share or what it holds, the lower, summed (so it is met only when every material holds its share). */
+export const coveredWp = (s: Pick<GameState, 'stock'>, c: GoodsCost): number =>
+  c.materials.reduce((a, g, i) => a + Math.min(materialShare(c, i), (s.stock[g] ?? 0) * goodValue(g)), 0);
 /** D-1136: the units of each material a cost takes (its WP share over the good's value). */
-export const materialUnits = (mats: readonly string[], wp: number): { good: string; units: number }[] =>
-  mats.map(g => ({ good: g, units: materialShare(mats, wp) / goodValue(g) }));
+export const materialUnits = (c: GoodsCost): { good: string; units: number }[] =>
+  c.materials.map((g, i) => ({ good: g, units: materialShare(c, i) / goodValue(g) }));
 
 const r1 = (x: number): number => Math.round(x * 10) / 10;
 /** What a cost is short of: Prestige, gold, goods (materials); [] if affordable. */
@@ -295,13 +297,13 @@ export function shortOf(s: GameState, c: Cost): string[] {
   const out: string[] = [];
   if (!prestigeCovers(c.prestige, prestigeFree(s))) out.push('Prestige');
   if (c.gold > s.gold) out.push('gold');
-  if (c.wp > coveredWp(s, c.materials, c.wp) + 1e-9) out.push(c.materials.join(' + '));
+  if (c.wp > coveredWp(s, c) + 1e-9) out.push(c.materials.join(' + '));
   return out;
 }
-/** Pay gold and goods (never refunded, D-0307, D-0308): D-1136, each material its even share of the WP. The Prestige is held by the entry. */
+/** Pay gold and goods (never refunded, D-0307, D-0308): D-1136, each material its share of the WP. The Prestige is held by the entry. */
 export function pay(s: GameState, c: Cost): void {
   s.gold -= c.gold; // D-1103 point 617: never a missing good's price (shortOf refuses a cost short of its seed)
-  for (const { good: g, units } of materialUnits(c.materials, c.wp)) s.stock[g] = (s.stock[g] ?? 0) - Math.min(s.stock[g] ?? 0, units);
+  for (const { good: g, units } of materialUnits(c)) s.stock[g] = (s.stock[g] ?? 0) - Math.min(s.stock[g] ?? 0, units);
   for (const g of Object.keys(s.stock)) if (Math.abs(s.stock[g]!) < 1e-9) s.stock[g] = 0;
 }
 /**
@@ -313,7 +315,7 @@ export function costText(c: Cost, s?: GameState): string {
   const parts: string[] = [];
   if (c.prestige) parts.push(`◆${c.prestige}`);
   // D-1136: every material its own units (both required)
-  if (c.wp && c.materials.length) for (const { good: g, units: need } of materialUnits(c.materials, c.wp)) {
+  if (c.wp && c.materials.length) for (const { good: g, units: need } of materialUnits(c)) {
     const have = s ? s.stock[g] ?? 0 : Infinity;
     parts.push(`${g} ${r1(need)}${have < need - 1e-9 ? ` (have ${r1(have)})` : ''}`);
   } else if (c.wp) parts.push(`work worth ${r1(c.wp)}`);

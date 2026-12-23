@@ -28,7 +28,7 @@ import { bankRun, nextWeekQuest, planUpkeep, startRun } from '../quest';
 import { reportRequest } from '../text';
 import { openList } from '../events/list/fire';
 import { openMust } from '../events/tiers';
-import { drawEvents, eventTitles, eventsWeek, moodWeek, rememberStart, threatStart } from '../events';
+import { drawEvents, eventTitles, eventsWeek, moodWeek, openThreats, rememberStart, threatStart } from '../events';
 import { weekPlan } from './plan';
 import { controlWarning } from '../base/manpower';
 import { BROKER, OFFICE, awayIds, dealBoard, dealBroker, hallWeek, loanedOut, resolveContracts } from '../contracts';
@@ -487,6 +487,7 @@ export function startNextWeek(s: GameState, ev: GameEvent[]): void {
   delete s.prep;
   turnWeek(s);
   if (p?.week === s.week) adoptPrep(s, p, ev); else dealWeek(s, ev);
+  openThreats(s);                                 // a raid's gold and Raided, an escapee off its Job: on the real state, the prepared copy's are dropped
   openList(s, ev);                                // D-1103 point 1549: the week's list event's rows the prepared copy would drop, on the real state
   openMust(s, ev);                                // D-1103 point 1604: the must-happen event's gift, on the real state
   rememberStart(s);                               // D-1126: the memories of the events the week's start posted (once, on the real state)
