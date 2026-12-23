@@ -26,3 +26,24 @@ V = {k: v + r1.STYLE + "\n" for k, v in V.items()}
 if __name__ == '__main__':
     for k, v in V.items():
         open(os.path.join(here, 'prompts', k + '.txt'), 'w').write(v); print(k, len(v))
+
+# The designer: "definitely R6D1." Then: "also its wrong, they only say stuffs in important sitautsion not when striking enemy. for
+# example they can say stuff after defeating enemies, or before curios". So F7: R6D1's bubble (without its four-point ornaments, which
+# can read as plus signs) on the woods' after-the-fight final (robbers-woods-8, the fallen left lying), laid out as the mid-quest finals.
+# The woods squad named and given rarities: Nia the elf fire mage (Epic, the roster's Nia), Oren the carpenter shield-fighter (Common),
+# Torv the wolfkin glaive fighter (Uncommon+, the roster's Torv); the bandits weak to Fire (Nia's Weak tab).
+F7 = ("Edit the first attached picture, the quiet moment after a won fight in a foggy forest, from a medieval fantasy mercenary company "
+      "game: the squad of three standing at the left, the defeated bandits lying where they fell at the right. The second attached "
+      "picture is the accepted mid-quest interface and the accepted speech bubble: lay this picture's interface out exactly like it: at "
+      "the top centre the quest's title \"Clear the Robbers' Road\" over \"The Robbers' Woods\" and the route rail (stop icons joined "
+      "by a line, the squad's tiny faces on the fifth stop, \"5/8\"); the controls at the top-right; the quest's two modifier icons at "
+      "the top-left (a fog cloud, a coin purse); the see-through strip along the bottom with three merc cards (face in its rarity frame, "
+      "name, health bar with numbers, icon-number pairs for kills and damage, the item): \"Nia\" the elf fire mage (a plain purple "
+      "band) with a small green bookmark tab on her card's top edge, a small flame icon, a green up arrow and \"Weak\"; \"Oren\" the "
+      "carpenter (a plain warm grey band); \"Torv\" the wolfkin (a band striped green and blue); the loot and \"Win\" gauge at the "
+      "strip's right. Then one merc speaking: over the wolfkin Torv's head, above his health bar and clear of every other figure, a "
+      "speech bubble like the one in the second picture, clean cream parchment with a soft ink outline and a short tail pointing down "
+      "to him, plain, with no ornaments on its edges, the words in dark brown ink in a clear rounded hand: \"That's all of them. Let's "
+      "keep moving.\" Keep the scene, the figures, the fallen bandits and the fog exactly as they are. " + r1.STYLE + "\n")
+if __name__ == '__main__':
+    open(os.path.join(here, 'prompts', 'F7.txt'), 'w').write(F7); print('F7', len(F7))

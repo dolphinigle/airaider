@@ -2,10 +2,10 @@
 id: E-0633
 title: Mid-quest interface concept art for v6: the quest pictures with their HUD
 date: 2026-12-23
-status: running
+status: done
 type: lab
 question: What does the v6 mid-quest screen's interface look like over the accepted quest concept art (fights, curio checks, the boss)?
-verdict:                  # one line, filled in when done: the answer
+verdict: works: the mid-quest screen as seven final pictures (pts 2126, 2128): layout C, tabs for the boosted and hampered mercs, the check past a line, the boss intro, two freeze frames, the cut-in band, a bubble at important moments
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -60,10 +60,14 @@ The designer after the finals: "i forgot you need to also mock them saying dialo
 
 Haiku: every line exact and readable, no figure's face covered. Off: R6D1's bubble has small four-point diamond ornaments at top and bottom that can read as plus signs (to drop if chosen); R6D2's bubble sits over the floor and touches the feet and the strip's top edge.
 
+### The dialogue final (pts 2127, 2128)
+
+The designer: "definitely R6D1." then "also its wrong, they only say stuffs in important sitautsion not when striking enemy. for example they can say stuff after defeating enemies, or before curios" (pt 2127). A first F7 (R6D1 without its ornaments) was stopped mid-draw. **F7**: R6D1's bubble, plain, on the woods' after-the-fight final (robbers-woods-8), laid out as the finals (`make-r6.py`; the woods squad Nia Epic with a Weak tab for Fire, Oren Common, Torv Uncommon+; "Clear the Robbers' Road"); Torv: "That's all of them. Let's keep moving." Haiku: every word right, no faces covered, adults, no gore. The designer: "yup looks good. save and record ... do record as the final concept arts for these" (pt 2128).
+
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+Works. The mid-quest screen's final concept art is seven pictures in `docs/img/concept-art/screens/midquest-1..7-*.jpg` (pts 2126, 2128), listed in [concept-art.md](../../docs/design/concept-art.md) section 5, "The mid-quest screen". What they settle: layout C (pt 2117); the quest's boosts and hampers as tabs on the merc cards (pt 2120); the check as a bar the roll carries past a line (pt 2117); the boss intro moving on by itself on Auto, the defeat as two freeze frames (pt 2122); the cut-in as a diagonal band (pt 2124); mercs speaking in a plain bubble at important moments only (pt 2127). The interface pass after all the concept art takes them up (pt 1961).
 
 ## Next
 
-Optional. The follow-up it suggests.
+Not drawn: the reward screen at the quest's end, a recruit or capture curio with the interface, the click gate in Click mode, a foe's card on click, the log. The ability and mods on the boss intro are examples; v5 has no text for this boss.
