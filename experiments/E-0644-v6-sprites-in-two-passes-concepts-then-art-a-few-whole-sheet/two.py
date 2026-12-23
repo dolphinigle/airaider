@@ -28,12 +28,10 @@ def walk(x):
     h = 'her' if '-woman/' in x['id'] else 'his'; c = Q.dot(x['carry']); a, b = {'left': ('Left arm forward. ', 'Left arm back. '), 'right': ('Right arm back. ', 'Right arm forward. '), 'both': ('Left arm forward. ', 'Right arm forward. '), 'none': ('', '')}[x['swing']]
     return f'Walking to the right, RIGHT LEG FORWARD. Body turned a little toward us, we see some of {h} chest. {a}{c}\nWalking to the right, LEFT LEG FORWARD. Body turned a little away from us, we see some of {h} back. {b}{c}'
 GRIP = {'right hand': 'the weapon is in the near hand', 'left hand': 'the weapon is in the far hand', 'both hands': 'both hands on the weapon, the near hand lower on the grip', 'one weapon in each hand': 'one weapon in each hand'}
-def prompts():
-    Q.template(); S.HERE = W; jobs = {}; D = Q.dot
-    for x in J(HERE + '/art.json'):
-        s = x['id']; n = Q.Q8(s); S.cut(s); jobs[n] = [W + '/in/template.png', f'{W}/raw/inputs/{n}.png']; g = 'woman' if '-woman/' in s else 'man'
-        sil = f" The {x['other']} in the two work pictures is a flat dark silhouette without a face, a grown adult {g}." if x['other'] else ''
-        open(f'{HERE}/prompts/{n}.txt', 'w').write(f'''Draw a 2D RPG sprite sheet, 1280 × 1008 pixels (80:63): fourteen full-body pictures of one adult. Input 1 is the layout: draw its thin cyan lines and its cells as they are, and put the character in place of the placeholder figures. The placeholder shows how tall the character is. The rest cell and the two work cells are wide, the attack cell is the widest; keep the cyan lines exactly where the layout has them, and leave free magenta on both sides of every figure. Input 2 is the splash of the character: take the face, hair, build, colours, clothes and gear from it and leave its scenery out.
+def text(x):
+    D = Q.dot; g = 'woman' if '-woman/' in x['id'] else 'man'
+    sil = f" The {x['other']} in the two work pictures is a flat dark silhouette without a face, a grown adult {g}." if x['other'] else ''
+    return f'''Draw a 2D RPG sprite sheet, 1280 × 1008 pixels (80:63): fourteen full-body pictures of one adult. Input 1 is the layout: draw its thin cyan lines and its cells as they are, and put the character in place of the placeholder figures. The placeholder shows how tall the character is. The rest cell and the two work cells are wide, the attack cell is the widest; keep the cyan lines exactly where the layout has them, and leave free magenta on both sides of every figure. Input 2 is the splash of the character: take the face, hair, build, colours, clothes and gear from it and leave its scenery out.
 {S.STYLE['proportions']} {S.STYLE['rendering']}
 The character: adult {x['who'].strip().rstrip('.')}.
 Top row, five pictures, left to right.
@@ -56,6 +54,27 @@ In every picture the face, the size, the clothes and the weapon stay the same, t
 Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes. Every figure fits inside its own cell with a clear margin all around.
 Effects: every cell shows only the character and the things named here. Draw no sleep letters, speech lines, anger marks, shock lines, motion lines, slashes, steam, flying scraps, sparkles or any other effect; the game adds every effect later.
 Background: solid uniform vivid magenta #FF00FF edge to edge behind every sprite, no magenta on any character.
-''')
+'''
+def prompts():
+    Q.template(); S.HERE = W; jobs = {}
+    for x in J(HERE + '/art.json'):
+        s = x['id']; n = Q.Q8(s); S.cut(s); jobs[n] = [W + '/in/template.png', f'{W}/raw/inputs/{n}.png']
+        open(f'{HERE}/prompts/{n}.txt', 'w').write(text(x))
     json.dump(jobs, open(W + '/jobs.json', 'w'), indent=1); print(len(jobs), 'prompts')
-if __name__ == '__main__': {'concept': concept, 'art': art, 'prompts': prompts, 'draw': lambda: Q.draw(int(sys.argv[2]))}[sys.argv[1]]()
+LEAN = ['easterner-man/two-handed-heavy-2', 'dragonkin-woman/ranged-unorthodox-4', 'orc-woman/thrall-crafting-2']
+def lean():
+    """the overspec check: shorter sentences for the same concepts (all six), then prompts for three: lean1 = the same fixed text, lean2 = the fixed text without its repeats"""
+    K = {x['id']: x for x in J(HERE + '/concept.json')}; ask(HEAD + open(HERE + '/art-lean.md').read(), [row(s, ideas={c: K[s][c] for c in C}) for s in UNITS], F, 'art-lean')
+def leanprompts():
+    A = {x['id']: x for x in J(HERE + '/art.json')}; jobs = {}
+    for x in J(HERE + '/art-lean.json'):
+        s = x['id']
+        if s not in LEAN: continue
+        o = A[s]; x.update({k: o[k] for k in ('who', 'carry', 'swing', 'grip', 'other')}); n = Q.Q8(s); p = text(x)
+        for a, b in CUTS: q = p.replace(a, b); assert q != p or a.startswith(' No hand'), a[:40]; p2 = q if a == CUTS[0][0] else p2.replace(a, b)
+        for v, t in (('lean1-', p), ('lean2-', p2)): open(f'{HERE}/prompts/{v}{n}.txt', 'w').write(t); jobs[v + n] = [W + '/in/template.png', f'{W}/raw/inputs/{n}.png']
+    json.dump(jobs, open(W + '/jobs.json', 'w'), indent=1); print(len(jobs), 'prompts', len(p.split()), len(p2.split()), 'words')
+CUTS = [('draw its thin cyan lines and its cells as they are, and put the character in place of the placeholder figures. The placeholder shows how tall the character is. The rest cell and the two work cells are wide, the attack cell is the widest; keep the cyan lines exactly where the layout has them, and leave free magenta on both sides of every figure.', 'keep its thin cyan lines and cells exactly, and put the character, at the same height, in place of the placeholder figures.'),
+    (' No hand changes over; the near hand is the one closest to us.', ''), (" In every picture the layout's floor line is the ground.", ''), (' From the first work picture to the second the feet and the work station stay in place.', ''),
+    ('every cell shows only the character and the things named here. Draw no sleep letters, speech lines, anger marks, shock lines, motion lines, slashes, steam, flying scraps, sparkles or any other effect; the game adds every effect later.', 'none, no lines, marks, letters or sparkles; the game adds them later.')]
+if __name__ == '__main__': {'concept': concept, 'art': art, 'lean': lean, 'leanprompts': leanprompts, 'prompts': prompts, 'draw': lambda: Q.draw(int(sys.argv[2]))}[sys.argv[1]]()
