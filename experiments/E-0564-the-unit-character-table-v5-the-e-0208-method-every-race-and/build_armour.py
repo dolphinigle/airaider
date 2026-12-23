@@ -136,7 +136,7 @@ for t, K, i in N25 + O25:
     data['drag'].append(dict(name=r['name'].removesuffix(' thrall'), g='new' if [t, K, i] in N25 else 'men' if t == 'dragonkin-man' else 'women' if t == 'dragonkin-woman' else 'again', th=K == 'thrall', tag=' · '.join(z for z in (e_.get('dino', ''), 'wings' if r.get('wings') else '', 'pillory' if 'plank' in l.get('res', '') else '') if z), look=(lambda m: m.group(1) if m and t == 'dragonkin-man' else l['look'])(re.search(r'(?:a dinosaur man|anthro dragon): (.*?); an? ', open(f'{S25}/raw/pilot/prompts/{t}-{i}.txt').read())), pose=l['pose'], faces=l['faces'], pic=webp(k, f'd-{t}-{i}') if os.path.exists(k) else '', prompt=open(f'{S25}/raw/pilot/prompts/{t}-{i}.txt').read()))
 # the women's boldest outfits (the designer, 2026-12-23: "whats the sexiest one we have?", "can you pilot them"), from the big run E-0626
 data['bold'] = []; D26 = '/mnt/work/airaider-splash'
-for g26, t, i in ((g, *z.split('/')) for g in ('women', 'leotards', 'bikinis') for z in open(glob.glob(H + '/../E-0626-*')[0] + f'/bold-{g}.txt').read().split()):
+for g26, t, i in ((g, *z.split('/')) for g in ('women', 'leotards', 'bikinis', 'newbikinis', 'newleotards') for z in open(glob.glob(H + '/../E-0626-*')[0] + f'/bold-{g}.txt').read().split()):
     r, l = X21.rows(t)[i], X21.lines(t, 'merc')[i]; f = f'{D26}/keyed/{t}/{i}.png'
     if not os.path.exists(f): print('no picture', t, i)
     data['bold'].append(dict(g=g26, name=r['name'], pic=webp(f, f'b-{t}-{i}') if os.path.exists(f) else '', fam=r['clothingFamily'], body=r['body'], clothes=r['clothes'], pose=l['pose'], prompt=open(f'{D26}/prompts/{t}/{i}.txt').read()))

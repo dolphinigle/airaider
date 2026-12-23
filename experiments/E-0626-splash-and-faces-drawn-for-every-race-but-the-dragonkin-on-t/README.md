@@ -20,6 +20,9 @@ The designer's go (D-1103 point 2066): draw the splash and faces of every race b
 - `run.py`: `nohup python3 -B run.py 6 > /mnt/work/airaider-splash/run.log &`; `python3 run.py state` counts. **Safe to stop (`touch /mnt/work/airaider-splash/STOP`, delete it before a new start) and to start again:** it draws only what is missing. First every table's first looks, then the second ones. A usage limit waits 20 minutes and goes on; a refusal is written down and never tried again; another failure is tried three times. Never the paid API.
 - Out: `pics/` as drawn, `keyed/` with the faces cut, `log.jsonl`, `logs/` for failures. Codex's own second copy of each picture is removed after a byte-for-byte match.
 
+- `bolder.py` (D-1103 point 2068): twenty women's outfits rewritten as ten bikinis and ten bare-legged leotards, in the table and the splash lines; exactly those 20 prompts changed. `bold-*.txt`: the women shown on the page's "Boldest women" tab.
+- `first.txt` in the data folder is read before every picture, so ids can jump the queue without stopping the run.
+
 ## Next
 
 When it is done: the Haiku review of the pillory pictures (E-0625 `stocks.json`, `see.py stock`), the refused ones and the uncut faces listed for the designer, a page to look through them.
