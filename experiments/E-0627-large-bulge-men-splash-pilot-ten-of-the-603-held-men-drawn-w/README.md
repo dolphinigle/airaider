@@ -39,7 +39,7 @@ The designer: "all good. go ahead and generate them all then" (2026-12-23); no v
 
 **Paused 14:41, 327 of 602 drawn, none refused, every face cut:** the designer paused E-0626 for Codex tokens (via folder 4); this run paused with it (STOP file). Resume: `rm /mnt/work/airaider-bulge/STOP`, then the `nohup ... draw 2` line above; it draws only what is missing. **Resumed** the same day on the designer's word ("you can resume. just that folder 4 should pause for now"); E-0626 stays paused.
 
-**Wolfkin, dragonkin and catkin paused** (the designer, 2026-12-23): catkin (71) and dragonkin (74) were already all drawn; wolfkin held at 2 of 79. The run goes on with the orc, southerner and westerner men only (`draw 2` given their ids).
+**Wolfkin, dragonkin and catkin paused** (the designer, 2026-12-23): catkin (71) and dragonkin (74) were already all drawn; wolfkin held at 2 of 79. The run goes on with the orc, southerner and westerner men only (`draw 2` given their ids). Why (the designer via folder 4): the three races' men are "not skewed properly", "half of catkin are housecats"; a conclusion comes later. Some of the 71 catkin men drawn here may be rewritten as big cats and redrawn (folder 4 sends the ids). The three races' women are not affected.
 
 ## Verdict
 
