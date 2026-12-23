@@ -54,6 +54,12 @@ Haiku: every word right, no crosses, an adult woman; both leave the foes and the
 
 The designer: "cut in A is better." `make-final.py`, `page-final.py`; page tab "Mid-quest interface, final"; `samples/F1-final.jpg` to `F6-final.jpg`. **F1** the fight (R3B); **F2** the curio check (an edit of R2K: R3B's interface, the line exactly a third of the way along, Haiku 32%); **F3** the boss appears (an edit of R3BI: R3B's interface, "Click to begin" turned into the Auto sign, a gold line draining with "Auto"); **F4** the impact freeze frame (an edit of R3BF merged back on its interface only, boxes 0-31% × 0-11% and 0-66% × 76-100%; a first box to 26% sliced the old mod icon at its edge); **F5** the held frame after (the edit of R3BK whole: a merge box on its top-left cut across the old faces' frames, which run into the cut-in band); **F6** the cut-in (R5A). Haiku: every word right, no crosses, no seams. `tools/merge2.py` now resizes an edit to its source (the model returns 1670-1672 px).
 
+### Round 6: dialogue in the quest (pt 2126)
+
+The designer after the finals: "i forgot you need to also mock them saying dialogues inside quests". v5: a merc's speech bubble of 3-8 words over the figure (`stage/actor.ts`). `make-r6.py`, `page-r6.py`; page tab "Mid-quest interface, round 6". **R6D1** a parchment bubble over Hesk on the stage ("Stay down this time!"); **R6D2** the same line rising from his card in the bottom strip, the card lit; **R6D3** two bubbles in turn at the forge curio (Tamsin "Is it done yet?", Hesk "Almost. Hold the lamp.").
+
+Haiku: every line exact and readable, no figure's face covered. Off: R6D1's bubble has small four-point diamond ornaments at top and bottom that can read as plus signs (to drop if chosen); R6D2's bubble sits over the floor and touches the feet and the strip's top edge.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
