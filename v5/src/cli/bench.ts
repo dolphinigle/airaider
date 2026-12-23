@@ -19,7 +19,7 @@ import { squadLevel } from '../engine/quest/board';
 import { writeFileSync } from 'node:fs';
 import { fork } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { HABITS, autoPick, boardOdds, goldReserve, goodsShortWp, setIgnoreOptional, setProfile, stallGoldPerWp, wantedGoal } from './policy';
+import { HABITS, autoPick, boardOdds, goldReserve, goodsShortWp, lackGoods, setIgnoreOptional, setProfile, stallGoldPerWp, wantedGoal } from './policy';
 
 /** balance.md §2 pass lines (E-0039 r4, ruling b): the gap line's weeks; the fighters' Morale-walled share that fails a seed. */
 const GAP_WEEKS = 120, FIGHTER_WALL = 0.5;
@@ -210,7 +210,7 @@ function goalGap(s: GameState, seen: WeekSeen[]): WeekSeen['goal'] {
     const made = last.reduce((a, w) => a + g.materials.reduce((b, m) => b + (w.made[m] ?? 0) * wpOf(m), 0), 0) / n;
     const madeGap = need <= 0 ? 0 : made > 0 ? need / made : Infinity;
     // E-0039 r5: goods the stall stocks are gold away: the goal's gold plus the shortfall at the stall's price, at the gold income
-    const gpw = stallGoldPerWp(s, g.materials);
+    const gpw = stallGoldPerWp(s, lackGoods(s, g));
     const buy = gpw == null ? Infinity : Math.max(0, g.gold + goodsShortWp(s, g) * gpw - (s.gold - goldReserve(s)));
     const buyGap = gpw == null ? Infinity : buy <= 0 ? 0 : inc > 0 ? buy / inc : Infinity;
     if (buyGap < madeGap) gaps.push(['stall', buyGap]); else gaps.push(['goods', madeGap]);

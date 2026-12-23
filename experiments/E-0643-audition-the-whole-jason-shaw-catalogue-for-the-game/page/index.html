@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Jason Shaw audition</title>
+<meta name="claude:search" content="A listening page for the whole Audionautix music catalogue by Jason Shaw: short playable samples, grouped by where each track could play in a fantasy mercenary game. The listener plays samples and rates each one Love, OK or No. Yellow header, plain track rows and a player bar at the bottom, like a record shop's listening post.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16130f);--ink:light-dark(#1f1a14,#f4eee4);--dim:light-dark(#635a4e,#b3a898);--line:light-dark(#e4ddd0,#3a332a);--field:light-dark(#f5c237,#4a3606);--on:light-dark(#1f1a14,#fff3cf);--hit:light-dark(#fff3cc,#33280f);--go:light-dark(#b3261e,#ff7b6b);--gotext:light-dark(#fff,#1f0a07)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Outfit,system-ui,sans-serif;overflow-x:clip;padding-bottom:120px}
+.w{max-width:1240px;margin:auto;padding-inline:max(16px,4vw)}
+header{background:var(--field);color:var(--on);padding-block:28px 0}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;margin:0 0 10px;font-weight:700}
+header p{max-width:66ch;margin:0 0 10px}header a{color:inherit}
+nav{display:flex;gap:4px;margin-top:18px;overflow-x:auto}
+nav a{flex:none;padding:11px 16px;text-decoration:none;font-weight:600;border-radius:8px 8px 0 0}
+nav a[aria-current=page]{background:var(--bg);color:var(--ink)}
+h2{font-size:24px;line-height:1.2;margin:34px 0 2px}h2+p{margin:0 0 10px;color:var(--dim);max-width:70ch}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
+input,select,button{font:inherit;color:inherit}
+input,select{height:44px;border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:0 12px;font-size:16px;max-width:100%}
+.btn{height:44px;padding:0 16px;border:1px solid var(--ink);background:none;border-radius:8px;cursor:pointer;font-weight:500}
+.t{display:grid;grid-template-columns:48px minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:12px 8px;border-top:1px solid var(--line)}
+.t.on{background:var(--hit)}
+.pl{width:48px;height:48px;border-radius:50%;border:0;background:var(--go);color:var(--gotext);cursor:pointer;display:grid;place-items:center}
+.pl svg{width:20px;height:20px;fill:currentColor}
+.t b{font-size:18px;font-weight:600;line-height:1.25}.t small{display:block;font-size:14px;color:var(--dim)}.t p{margin:2px 0;max-width:72ch}.t a{color:inherit}
+.rate{display:flex;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.rate button{height:44px;min-width:58px;border:0;background:none;cursor:pointer;border-left:1px solid var(--line)}
+.rate button:first-child{border:0}.rate button[aria-pressed=true]{background:var(--ink);color:var(--bg);font-weight:600}
+:focus-visible{outline:3px solid var(--go);outline-offset:2px}
+#bar{position:fixed;inset:auto 0 0;background:var(--ink);color:var(--bg);padding:10px 0 max(10px,env(safe-area-inset-bottom,0px))}
+#bar .w{display:flex;gap:14px;align-items:center}#bar[hidden]{display:none}
+#now{flex:1}#now b,#now span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#now span{font-size:14px;opacity:.8}
+#seek{width:100%;height:24px;padding:0;border:0;background:none;accent-color:var(--field);margin:0}
+#bar .btn{border-color:currentColor}
+#say{font-size:14px;color:var(--dim)}
+dl{display:grid;grid-template-columns:minmax(0,190px) minmax(0,1fr);gap:12px 20px;max-width:900px}dt{font-weight:600}dd{margin:0}
+@media(max-width:640px){.t{grid-template-columns:48px minmax(0,1fr)}.rate{grid-column:2}.rate button{flex:1}dl{grid-template-columns:minmax(0,1fr);gap:2px}dd{margin-bottom:12px}#next{display:none}}
+</style></head><body>
+<header><div class="w"><h1>Jason Shaw audition</h1><p id="lead"></p>
+<nav aria-label="Lists" id="nav"></nav></div></header>
+<main class="w"><div class="tools" id="tools"><input id="q" type="search" placeholder="Find a title" aria-label="Find a title"><select id="g" aria-label="Genre"></select><select id="f" aria-label="Rating"><option value="">Any rating</option><option value="unrated">Not rated yet</option><option value="love">Love</option><option value="ok">OK</option><option value="no">No</option></select><button class="btn" id="copy">Copy my ratings</button><span id="say" role="status"></span></div><div id="list"></div></main>
+<div id="bar" hidden><div class="w"><button class="pl" id="pp" aria-label="Pause"></button><div id="now"><b></b><span></span><input id="seek" type="range" min="0" max="1000" value="0" aria-label="Position in the sample"></div><button class="btn" id="next">Next</button></div></div>
+<audio id="a" preload="none"></audio>
+<script src="data.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i),A=$('a'),{groups,tracks,license,lead}=window.DATA,by=Object.fromEntries(tracks.map(t=>[t.id,t]));
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const PLAY='<svg viewBox="0 0 20 20"><path d="M4 2l14 8-14 8z"/></svg>',PAUSE='<svg viewBox="0 0 20 20"><path d="M4 2h4v16H4zM12 2h4v16h-4z"/></svg>';
+const TABS=[['proposed','Proposed'],['rest','Everything else'],['license','License']];
+const mm=s=>Math.floor(s/60)+':'+String(Math.round(s)%60).padStart(2,'0');
+let R={},tab='proposed',cur=null,order=[],db=null;
+try{R=JSON.parse(localStorage.getItem('shaw-ratings')||'{}')}catch{}
+$('lead').textContent=lead;
+const genres=[...new Set(tracks.filter(t=>t.set==='rest').map(t=>t.genre))].sort();
+$('g').innerHTML='<option value="">All genres</option>'+genres.map(g=>`<option>${esc(g)}</option>`).join('');
+const row=t=>`<div class="t" data-id="${t.id}"><button class="pl" data-play aria-label="Play ${esc(t.title)}">${PLAY}</button><div><b>${esc(t.title)}</b>${t.why?`<p>${esc(t.why)}</p>`:''}<small>${esc([t.use,t.genre,t.tempo,t.mood].filter(Boolean).join(' · '))} · <a href="${esc(t.url)}">full track, ${mm(t.dur)}</a></small></div><div class="rate" role="group" aria-label="Rate ${esc(t.title)}">${[['love','Love'],['ok','OK'],['no','No']].map(([k,l])=>`<button data-r="${k}" aria-pressed="${R[t.id]===k}">${l}</button>`).join('')}</div></div>`;
+function pass(t){const q=$('q').value.trim().toLowerCase(),f=$('f').value;return(!q||t.title.toLowerCase().includes(q))&&(!f||(f==='unrated'?!R[t.id]:R[t.id]===f))&&(tab!=='rest'||!$('g').value||t.genre===$('g').value)}
+function counts(){const p=tracks.filter(t=>t.set==='proposed'),n=p.filter(t=>R[t.id]).length;$('nav').innerHTML=TABS.map(([k,l])=>`<a href="#${k}" ${k===tab?'aria-current="page"':''}>${l}${k==='license'?'':' '+(k==='proposed'&&n?n+'/':'')+tracks.filter(t=>t.set===k).length}</a>`).join('')}
+function draw(){
+  counts();$('tools').hidden=tab==='license';$('tools').style.display=tab==='license'?'none':'';$('g').style.display=tab==='rest'?'':'none';order=[];
+  if(tab==='license'){$('list').innerHTML='<h2>Free for a paid Steam game, with credit</h2><p>Creative Commons Attribution 4.0 (CC BY 4.0)</p><dl>'+license.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')+'</dl>';return}
+  const gs=groups.filter(g=>g.set===tab),h=gs.map(g=>{const L=tracks.filter(t=>t.set===tab&&t.group===g.id&&pass(t));order.push(...L.map(t=>t.id));return L.length?`<h2>${esc(g.name)}</h2><p>${esc(g.note)}</p>${L.map(row).join('')}`:''}).join('');
+  $('list').innerHTML=h||'<h2>Nothing matches</h2><p>Clear the search or the rating filter.</p>';mark()}
+function mark(){document.querySelectorAll('.t').forEach(e=>{const on=e.dataset.id===cur;e.classList.toggle('on',on);e.querySelector('[data-play]').innerHTML=on&&!A.paused?PAUSE:PLAY});$('pp').innerHTML=A.paused?PLAY:PAUSE;$('pp').setAttribute('aria-label',A.paused?'Play':'Pause')}
+const packs=new Map(),bytes=p=>{if(!packs.has(p)){packs.set(p,fetch('p/'+String(p).padStart(2,'0')+'.mp3').then(r=>{if(!r.ok)throw Error(r.status);return r.arrayBuffer()}).catch(e=>{packs.delete(p);throw e}));if(packs.size>6)packs.delete(packs.keys().next().value)}return packs.get(p)};
+let blob='';
+async function start(t){const sub=$('now').querySelector('span'),name=t.use||t.genre;sub.textContent='Loading';A.pause();
+  try{const b=await bytes(t.p);if(cur!==t.id)return;if(blob)URL.revokeObjectURL(blob);blob=URL.createObjectURL(new Blob([b.slice(t.o,t.o+t.n)],{type:'audio/mpeg'}));A.src=blob;sub.textContent=name;await A.play();const n=by[order[order.indexOf(t.id)+1]];if(n&&n.p!==t.p)bytes(n.p).catch(()=>{})}
+  catch(e){if(cur===t.id&&e.name!=='AbortError'){sub.textContent='This sample did not play. Press play to try again.';cur=null}}}
+function play(id){if(id===cur){A.paused?A.play().catch(()=>{}):A.pause();return}
+  cur=id;const t=by[id];$('bar').hidden=false;$('now').querySelector('b').textContent=t.title;$('now').querySelector('span').textContent=t.use||t.genre;start(t);mark()}
+function next(){const i=order.indexOf(cur);if(i>=0&&order[i+1]){play(order[i+1]);document.querySelector(`[data-id="${cur}"]`)?.scrollIntoView({block:'center'})}}
+const busy={};
+async function save(id){try{localStorage.setItem('shaw-ratings',JSON.stringify(R))}catch{}
+  if(!db)return;if(busy[id]){busy[id]=2;return}busy[id]=1;
+  try{do{busy[id]=1;await db.doc('ratings/'+id).set({rating:R[id]||'',title:by[id].title})}while(busy[id]===2);$('say').textContent='Saved'}catch{$('say').textContent='Kept in this browser only. Use Copy my ratings.'}delete busy[id]}
+document.addEventListener('click',e=>{const p=e.target.closest('[data-play]'),r=e.target.closest('[data-r]');
+  if(p)play(p.closest('.t').dataset.id);
+  if(r){const id=r.closest('.t').dataset.id;R[id]===r.dataset.r?delete R[id]:R[id]=r.dataset.r;r.parentNode.querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===R[id]));counts();save(id)}});
+$('pp').onclick=()=>cur&&play(cur);$('next').onclick=next;
+for(const x of['play','pause'])A.addEventListener(x,mark);A.addEventListener('ended',next);
+A.addEventListener('timeupdate',()=>{if(A.duration)$('seek').value=1000*A.currentTime/A.duration});$('seek').oninput=()=>{if(A.duration)A.currentTime=$('seek').value/1000*A.duration};
+for(const i of['q','g','f'])$(i).addEventListener('input',draw);
+$('copy').onclick=async()=>{const s=['love','ok','no'].map(k=>k.toUpperCase()+': '+(tracks.filter(t=>R[t.id]===k).map(t=>t.title).join(', ')||'none')).join('\n');try{await navigator.clipboard.writeText(s);$('say').textContent='Copied'}catch{$('say').textContent='Copying was blocked'}};
+function route(){const h=location.hash.slice(1);tab=TABS.some(t=>t[0]===h)?h:'proposed';draw()}
+addEventListener('hashchange',()=>{route();scrollTo(0,0)});route();
+(async()=>{try{db=await window.claude?.use?.('db');if(!db)return;const local={...R};let c,first=true;
+  db.collection('ratings').limit(500).onSnapshot(s=>{const m={};s.docs.forEach(d=>{const v=d.data();if(by[d.id]&&v.rating)m[d.id]=v.rating});const seen=new Set(s.docs.map(d=>d.id));
+    if(first&&!s.metadata?.fromCache){first=false;for(const k in local)if(!seen.has(k)&&by[k]){m[k]=local[k];R[k]=local[k];save(k)}}
+    for(const k in busy)if(R[k])m[k]=R[k];else delete m[k];
+    R=m;document.querySelectorAll('.t').forEach(e=>e.querySelectorAll('[data-r]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.r===R[e.dataset.id])));counts()},()=>{})}catch{}})();
+}
+</script></body></html>

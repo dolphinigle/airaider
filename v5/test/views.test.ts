@@ -205,7 +205,7 @@ describe('week/views: costs, the level gate, the Pit', () => {
     // D-1103 point 1132: every build is T1 now (one material), so the multi-material case is read on the Smithy's later nodes (T2.5 and up)
     for (const nd of treeOf('Smithy')) {
       const c = nodeCost('Smithy', nd, 0), mats = costView(s, c).filter(i => i.kind === 'goods');
-      if (c.wp > 0 && c.materials.length > 1) { several++; c.materials.forEach((g, k) => expect(mats[k]!.need * goodValue(g)).toBeCloseTo(c.wp / c.materials.length, 9)); }
+      if (c.wp > 0 && c.materials.length > 1) { several++; c.materials.forEach((g, k) => expect(mats[k]!.need * goodValue(g)).toBeCloseTo(c.wp * (c.shares?.[k] ?? 1 / c.materials.length), 9)); }
     }
     expect(several).toBeGreaterThan(0);
   });
