@@ -1,0 +1,794 @@
+[
+ {
+  "id": "e2324-1",
+  "why": "Goods lost. {A} is a proud merc",
+  "v": 1,
+  "who": "{A} a man",
+  "title": "No Bird Would Dare",
+  "text": "The fishmonger warned {A} to cover the cart because of the seagulls. {A} proudly said that no bird would dare to steal from him. When he looked around, most of our fish was gone."
+ },
+ {
+  "id": "e2324-3",
+  "why": "Goods lost. {A} is a proud merc",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "No Orders from a Cook",
+  "text": "The cook asked {A} to salt the fresh fish before evening. {A} is a proud man and does not take orders from a cook, so he left it lying. By morning it stank, and we threw it out."
+ },
+ {
+  "id": "e2324-4",
+  "why": "Goods lost. {A} is a proud merc",
+  "v": 4,
+  "who": "{A} a woman",
+  "title": "Six Baskets at Once",
+  "text": "Two guards offered to help {A} unload the fish. She was too proud for that and picked up all six baskets at once. The top four fell into the mud, and that fish is lost."
+ },
+ {
+  "id": "e5221-1",
+  "why": "Two mercs, any mix that makes a good story. {A} is a dragonkin merc; {B} is a handsome or beautiful merc",
+  "v": 1,
+  "who": "{A} a man, {B} a man",
+  "title": "Wet From the Rain",
+  "text": "Haughty as dragonkin are, {A} never shares his warm seat by the fire. Then handsome {B} came in, wet from the rain, and {A} moved over at once. They talked until morning, and now they are lovers."
+ },
+ {
+  "id": "e5221-2",
+  "why": "Two mercs, any mix that makes a good story. {A} is a dragonkin merc; {B} is a handsome or beautiful merc",
+  "v": 2,
+  "who": "{A} a woman, {B} a woman",
+  "title": "She Could Not Stop Staring",
+  "text": "{A}, a dragonkin, is used to being stared at. One evening at supper she noticed that she was the one staring, at beautiful {B}. {B} smiled and sat down beside her, and they became lovers."
+ },
+ {
+  "id": "e5221-4",
+  "why": "Two mercs, any mix that makes a good story. {A} is a dragonkin merc; {B} is a handsome or beautiful merc",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "A Week of Night Watches",
+  "text": "{A}, a haughty dragonkin, laughed at everybody who sighed over handsome {B}. Then she stood night watch with him for a week. By the end she was sighing too, and now they are lovers."
+ },
+ {
+  "id": "e1542-1",
+  "why": "Two mercs, any mix that makes a good story. {A} is a merc who is a freed thrall; {B} is a merc who was a noble",
+  "v": 1,
+  "who": "{A} a man, {B} a man",
+  "title": "Nobody Had Said Sorry",
+  "text": "{B}, born a noble, found out that {A} had once been a thrall in his uncle's house. He went to him and said sorry. Nobody had ever done that before, and now they are friends."
+ },
+ {
+  "id": "e1542-3",
+  "why": "Two mercs, any mix that makes a good story. {A} is a merc who is a freed thrall; {B} is a merc who was a noble",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "Her Coldest Voice",
+  "text": "{A} is a freed thrall, but a trader called him a runaway and grabbed his arm. {B}, a noble by birth, scolded the trader until he begged {A}'s pardon. The two mercs are friends now."
+ },
+ {
+  "id": "e1542-4",
+  "why": "Two mercs, any mix that makes a good story. {A} is a merc who is a freed thrall; {B} is a merc who was a noble",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "No Need to Stand Up",
+  "text": "{A} was a thrall for years, and still jumped up whenever {B}, a noble by birth, came in. One evening he sat down on the floor beside her chair. She laughed, and they became friends."
+ },
+ {
+  "id": "e0077-1",
+  "why": "A need gets easier or harder",
+  "v": 1,
+  "who": "men",
+  "title": "A Wagonload of New Beds",
+  "text": "A furniture trader's wagon broke an axle at our gate, and he had to leave his new beds here for a week. He said that the mercs might as well sleep in them. They have never slept so well."
+ },
+ {
+  "id": "e0077-2",
+  "why": "A need gets easier or harder",
+  "v": 2,
+  "who": "women",
+  "title": "Paid in Goose Feathers",
+  "text": "A goose farmer stayed the night, but she had no coins to pay for her bed. So she filled every pillow in the fort with fresh feathers. The mercs sleep softly this week, and it cost us nothing."
+ },
+ {
+  "id": "e0077-3",
+  "why": "A need gets easier or harder",
+  "v": 3,
+  "who": "men and women",
+  "title": "The Tidiest Room Wins",
+  "text": "The captain promised a free day to whoever had the tidiest room. The mercs swept, scrubbed and beat their mattresses until dark. Only one of them won, but every room in the fort is a pleasure to sleep in."
+ },
+ {
+  "id": "e4744-1",
+  "why": "Two mercs, any mix that makes a good story. {A} is a brave merc in this week's squad; {B} is a merc in this week's squad who was an engineer",
+  "v": 1,
+  "who": "{A} a man, {B} a man",
+  "title": "First across the River",
+  "text": "The squad found the bridge fallen. {B}, once an engineer, saw where a rope would hold, and brave {A} crossed the raging river first. They arrived just in time, and the client paid far more."
+ },
+ {
+  "id": "e4744-2",
+  "why": "Two mercs, any mix that makes a good story. {A} is a brave merc in this week's squad; {B} is a merc in this week's squad who was an engineer",
+  "v": 2,
+  "who": "{A} a woman, {B} a woman",
+  "title": "Before the Dam Broke",
+  "text": "A dam was breaking above our client's house. {B}, once an engineer, saw that it would hold a few minutes more, and fearless {A} ran in and carried out his old mother. He is paying the squad far more."
+ },
+ {
+  "id": "e4744-4",
+  "why": "Two mercs, any mix that makes a good story. {A} is a brave merc in this week's squad; {B} is a merc in this week's squad who was an engineer",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "The Beam under the Tower",
+  "text": "{B}, an engineer before he joined us, saw that one beam held up the enemy's tower. Brave {A} ran through the arrows and chopped it down. The client had feared a long siege, and gladly paid the squad far more."
+ },
+ {
+  "id": "e2322-2",
+  "why": "Two mercs, any mix that makes a good story. {A} is a proud merc; {B} is a merc who was a smith",
+  "v": 2,
+  "who": "{A} a woman, {B} a woman",
+  "title": "Armour with Wings",
+  "text": "Proud {A} wanted armour with great steel wings on the shoulders, and {B}, once a smith, built it for her. It did not fit through any door in the fort. All that good steel was wasted."
+ },
+ {
+  "id": "e2322-3",
+  "why": "Two mercs, any mix that makes a good story. {A} is a proud merc; {B} is a merc who was a smith",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "The Shield in the River",
+  "text": "{B}, who used to be a smith, put a lot of good steel into a shield for {A}. It was strong but plain, and he was too proud to be seen with it. He threw it into the river."
+ },
+ {
+  "id": "e2322-4",
+  "why": "Two mercs, any mix that makes a good story. {A} is a proud merc; {B} is a merc who was a smith",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "Steel Shoes for Her Horse",
+  "text": "{A} was too proud to ride on plain iron horseshoes like everybody else. {B}, once a smith, had to make her a set of shining steel. The horse lost all four in the mud, and the steel is gone."
+ },
+ {
+  "id": "n0097-2",
+  "why": "A merc joins, by what they were before. Officer",
+  "v": null,
+  "who": "{A} a woman merc",
+  "title": "She Went Back for Them",
+  "text": "{A} was an officer until she disobeyed an order and went back for her wounded soldiers. Her army sent her away for it. Our captain heard the story and hired her at once."
+ },
+ {
+  "id": "e3386-1",
+  "why": "On the road. setting out. our squad sets out on a quest this week",
+  "v": 1,
+  "who": "men",
+  "title": "The Farmhand Came Too",
+  "text": "Our squad set out on its quest in pouring rain, singing at the top of their voices. A farmhand heard them from the field, dropped the rake and ran after them. We have a new recruit."
+ },
+ {
+  "id": "e3386-3",
+  "why": "On the road. setting out. our squad sets out on a quest this week",
+  "v": 3,
+  "who": "men and women",
+  "title": "Asleep at the Gate",
+  "text": "Our squad set out before sunrise and nearly tripped over a young fighter asleep outside our gate. The fighter wanted to join us, but had been too shy to knock. We took the recruit in."
+ },
+ {
+  "id": "e3386-4",
+  "why": "On the road. setting out. our squad sets out on a quest this week",
+  "v": 4,
+  "who": "men and women",
+  "title": "The Bored Wagon Guard",
+  "text": "On the way to its quest, our squad pushed a merchant's wagon out of the mud. The merchant's guard was bored with the job, quit on the spot, and joined our company instead."
+ },
+ {
+  "id": "e5190-1",
+  "why": "Somebody comes to us.  / A recruit",
+  "v": 1,
+  "who": "men",
+  "title": "Waiting by Our Wagon",
+  "text": "An innkeeper was throwing out a stranger who could not pay for supper. Our mercs paid, and talked with the stranger until late. In the morning the stranger was waiting by our wagon, and joined us."
+ },
+ {
+  "id": "e5190-2",
+  "why": "Somebody comes to us.  / A recruit",
+  "v": 2,
+  "who": "women",
+  "title": "They All Held Hands",
+  "text": "A traveller was swept away by the river. Our mercs held hands in a long chain and pulled the traveller out. The traveller had never had such friends, and asked to stay. We have a recruit."
+ },
+ {
+  "id": "e5190-4",
+  "why": "Somebody comes to us.  / A recruit",
+  "v": 4,
+  "who": "men and women",
+  "title": "The Caravan Guard Quits",
+  "text": "Robbers attacked a caravan, and our mercs drove them off. One of the caravan's guards liked fighting beside them so much that the guard quit on the spot. We have a new recruit."
+ },
+ {
+  "id": "e0878-1",
+  "why": "Two mercs, any mix that makes a good story. {A} is a merc who was an officer, in this week's squad; {B} is a reckless merc in this week's squad",
+  "v": 1,
+  "who": "{A} a man, {B} a man",
+  "title": "The Yell Before the Ambush",
+  "text": "{A}, an officer in his old army, told the squad to wait in silence for the enemy. Reckless {B} ran out yelling. The enemy got away with half the loot, and the quest pays less."
+ },
+ {
+  "id": "e0878-2",
+  "why": "Two mercs, any mix that makes a good story. {A} is a merc who was an officer, in this week's squad; {B} is a reckless merc in this week's squad",
+  "v": 2,
+  "who": "{A} a woman, {B} a woman",
+  "title": "The Safest Job",
+  "text": "{A} knows from her years as an officer that {B} takes mad risks, so on the quest she had her guard the wagon. {B} got bored and raced it into a ditch. Part of our pay was smashed."
+ },
+ {
+  "id": "e0878-3",
+  "why": "Two mercs, any mix that makes a good story. {A} is a merc who was an officer, in this week's squad; {B} is a reckless merc in this week's squad",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "Fire at the Gate",
+  "text": "{A} was once an officer, and he planned to wait outside until the enemy gave up. {B}, who never thinks twice, set fire to the gate. The goods inside burned too, and our quest pays less."
+ },
+ {
+  "id": "e2206-1",
+  "why": "Two thralls, any mix. {A} is a thrall who was an artist; {B} is a thrall who was a tailor",
+  "v": 1,
+  "who": "{A} a man, {B} a man",
+  "title": "The Moth-Eaten Rugs",
+  "text": "A trader threw away a pile of rugs full of moth holes. {B}, a thrall who was a tailor, mended them, and {A}, a thrall who was an artist, matched the colours. Now we have good rugs."
+ },
+ {
+  "id": "e2206-2",
+  "why": "Two thralls, any mix. {A} is a thrall who was an artist; {B} is a thrall who was a tailor",
+  "v": 2,
+  "who": "{A} a woman, {B} a woman",
+  "title": "Birds in the Dust",
+  "text": "{A}, a thrall who used to be an artist, drew birds in the dust. {B}, a thrall who was once a tailor, said that she could sew them. The guards gave them wool, and they made us beautiful rugs."
+ },
+ {
+  "id": "e2206-3",
+  "why": "Two thralls, any mix. {A} is a thrall who was an artist; {B} is a thrall who was a tailor",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "As Good as the Trader's",
+  "text": "A trader showed us rugs that cost far too much. {A}, a thrall who was an artist, drew the patterns from memory, and {B}, a thrall who was a tailor, sewed them. Now we have rugs just as good."
+ },
+ {
+  "id": "e0299-2",
+  "why": "Two mercs, any mix that makes a good story. {A} is an ugly merc; {B} is an honest merc",
+  "v": 2,
+  "who": "{A} a woman, {B} a woman",
+  "title": "She Pointed at Her",
+  "text": "The mercs asked {B} who was the loveliest of them all, because she always tells the truth. She turned red and pointed at {A}, whom everybody calls ugly. The two have been lovers since that night."
+ },
+ {
+  "id": "e0299-3",
+  "why": "Two mercs, any mix that makes a good story. {A} is an ugly merc; {B} is an honest merc",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "Nobody Laughed at His Joke",
+  "text": "At supper, ugly {A} joked that no woman would ever want him. {B}, who cannot lie, told him that he was wrong, because she did. Nobody laughed, and the two are lovers now."
+ },
+ {
+  "id": "e0299-4",
+  "why": "Two mercs, any mix that makes a good story. {A} is an ugly merc; {B} is an honest merc",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "Better Than the Painting",
+  "text": "A painter was sorry for ugly {A} and painted her much prettier. {B}, who cannot tell a lie, said that he liked her real face better. She believed him, and now they are lovers."
+ },
+ {
+  "id": "n0799-2",
+  "why": "A faction does something for us for the first time. Northern Jarldom / recruit1000",
+  "v": null,
+  "who": "nobody named, \"we\"",
+  "title": "Down Under the Mountains",
+  "text": "A dead king rose under the mountains of the Northern Jarldom, and our mercs went down and destroyed him. The northerners love us for it, and one of their greatest warriors has come to serve with us."
+ },
+ {
+  "id": "e3911-1",
+  "why": "Ordinary and bigger days at a job. Brewery. our Brewery has a brewer: {A}",
+  "v": 1,
+  "who": "{A} a man",
+  "title": "Far Too Strong",
+  "text": "{A}, the brewer at our Brewery, made a liqueur so strong that nobody could swallow it. He thinned it with honey water, and it was delicious. One barrel had become three, so we have plenty."
+ },
+ {
+  "id": "e3911-2",
+  "why": "Ordinary and bigger days at a job. Brewery. our Brewery has a brewer: {A}",
+  "v": 2,
+  "who": "{A} a woman",
+  "title": "Too Bruised to Eat",
+  "text": "A whole cartload of plums was too bruised to eat, and the cook wanted to throw it out. {A}, our brewer, took it to the Brewery instead, and made plenty of good liqueur from it."
+ },
+ {
+  "id": "e3911-4",
+  "why": "Ordinary and bigger days at a job. Brewery. our Brewery has a brewer: {A}",
+  "v": 4,
+  "who": "{A} a woman",
+  "title": "A Lucky Spill",
+  "text": "At the Brewery, a pot of cherry juice boiled over into a tub of strong spirit. {A}, our brewer, tasted it before pouring it away. It was delicious, and we have a whole tub of new liqueur."
+ },
+ {
+  "id": "e5183-2",
+  "why": "A need going very well or badly. thralls' care. the thralls' care has gone short for weeks",
+  "v": 2,
+  "who": "women",
+  "title": "Sores Under the Collars",
+  "text": "The iron collars had rubbed the thralls' necks raw, and for weeks nobody cleaned the sores. This morning the healer finally looked, and every one of them was badly infected. It took a lot of our medicine to treat them."
+ },
+ {
+  "id": "e5183-3",
+  "why": "A need going very well or badly. thralls' care. the thralls' care has gone short for weeks",
+  "v": 3,
+  "who": "men and women",
+  "title": "The Dirty Trough",
+  "text": "Nobody has cared for the thralls in weeks, and nobody noticed that their water trough was green with slime. Now they are all sick to their stomachs. We had to give them a lot of our medicine."
+ },
+ {
+  "id": "e5183-4",
+  "why": "A need going very well or badly. thralls' care. the thralls' care has gone short for weeks",
+  "v": 4,
+  "who": "men and women",
+  "title": "The Whole Fort Itches",
+  "text": "The thralls have had lice for weeks, but nobody bothered to treat them. Now the lice have spread to the guards, the cook and even the captain. We needed a lot of medicine to get rid of them all."
+ },
+ {
+  "id": "e2937-1",
+  "why": "One thrall, by people. elves. {A} is a thrall and an elf",
+  "v": 1,
+  "who": "{A} a man",
+  "title": "Those Are Not Weeds",
+  "text": "The guards thought that only weeds grew beside the road. {A}, our elf thrall, has had two hundred years to learn every plant, and he knew better. He picked a whole basket of good herbs for us."
+ },
+ {
+  "id": "e2937-2",
+  "why": "One thrall, by people. elves. {A} is a thrall and an elf",
+  "v": 2,
+  "who": "{A} a woman",
+  "title": "She Remembered the Clearing",
+  "text": "The guards promised our elf thrall {A} a day without chains if she found some herbs. She had walked in these woods a hundred years ago, and led them straight to a clearing full of them."
+ },
+ {
+  "id": "e2937-3",
+  "why": "One thrall, by people. elves. {A} is a thrall and an elf",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "The Guards Stayed Below",
+  "text": "Some rare herbs grow only at the top of very old trees, and none of the guards dared to climb up. Our thrall {A} is an elf and grew up in the treetops. He brought down a full sack."
+ },
+ {
+  "id": "e0715-2",
+  "why": "Gold gained",
+  "v": 2,
+  "who": "women",
+  "title": "The Widow's Silver",
+  "text": "A rich widow had to take a chest of silver home, and there were robbers on the road. She paid our mercs to ride beside her wagon. Nobody dared to come near it, and we earned good gold."
+ },
+ {
+  "id": "e0715-3",
+  "why": "Gold gained",
+  "v": 3,
+  "who": "men and women",
+  "title": "A Lesson for the Guards",
+  "text": "The guards of a rich town had lost every fight with the local thieves. The mayor paid our mercs to teach them. After a week of hard drill they caught the whole gang, and we earned good gold."
+ },
+ {
+  "id": "e0715-4",
+  "why": "Gold gained",
+  "v": 4,
+  "who": "men and women",
+  "title": "The Bell Was Too Heavy",
+  "text": "A town had bought a huge new bell, and nobody there could get it up the tower. Our mercs have strong arms, and pulled it up together before noon. The town paid us good gold."
+ },
+ {
+  "id": "e3990-1",
+  "why": "Ordinary and bigger days at a job. Hunter's Lodge. our Hunter's Lodge has a hunter: {A}",
+  "v": 1,
+  "who": "{A} a man",
+  "title": "Chased up a Tree",
+  "text": "{A}, our hunter, shot at a wild boar and missed, and it came straight for him. He sat in a tree until dark, and then fell out of it. He will not hunt much this week."
+ },
+ {
+  "id": "e3990-3",
+  "why": "Ordinary and bigger days at a job. Hunter's Lodge. our Hunter's Lodge has a hunter: {A}",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "Butted by a Goat",
+  "text": "{A}, our hunter, caught a wild goat alive and led it home on a rope. At the Hunter's Lodge it butted him down the steps. He can hardly walk, and will hunt little this week."
+ },
+ {
+  "id": "e3990-4",
+  "why": "Ordinary and bigger days at a job. Hunter's Lodge. our Hunter's Lodge has a hunter: {A}",
+  "v": 4,
+  "who": "{A} a woman",
+  "title": "The Old Wolf Trap",
+  "text": "For hours {A}, our hunter, followed a stag and looked only at its tracks. She did not see the old wolf trap in the leaves. She limped home at night, and can hardly work this week."
+ },
+ {
+  "id": "e4602-1",
+  "why": "On the road. a detour. our squad was on the road this week",
+  "v": 1,
+  "who": "men",
+  "title": "All the Way Around",
+  "text": "A flood had washed the bridge away, and our squad had to go all the way around the lake. It took two days longer, and they ate up the preserved food on the cart."
+ },
+ {
+  "id": "e4602-2",
+  "why": "On the road. a detour. our squad was on the road this week",
+  "v": 2,
+  "who": "women",
+  "title": "Every Guest Brings Food",
+  "text": "Fallen trees blocked the road, so our squad had to go around through a small village. It was the village feast, and every guest must bring something to eat. By morning our preserved food was gone."
+ },
+ {
+  "id": "e4602-3",
+  "why": "On the road. a detour. our squad was on the road this week",
+  "v": 3,
+  "who": "men and women",
+  "title": "Bears on the Forest Path",
+  "text": "Our squad took a long forest path to get around a greedy lord's toll. While they slept there, bears climbed into the cart and ate our preserved food. The toll would have been cheaper."
+ },
+ {
+  "id": "n0620-1",
+  "why": "A nickname for mastering a skill (level 20). Smithing",
+  "v": null,
+  "who": "{A} a man; the text must fit a merc and a thrall",
+  "title": "Three Taps of the Hammer",
+  "text": "An old knight's armour had pinched him for years. {A}, the best smith he had ever met, struck it three times with his hammer, and it fitted. The happy knight gave him a nickname."
+ },
+ {
+  "id": "n0775-1",
+  "why": "A merc joins, by what they were before. Bandit",
+  "v": null,
+  "who": "{A} a man merc",
+  "title": "Does the Pay Really Come?",
+  "text": "{A} was a bandit until his chief ran off with everybody's share. He has joined us as a merc, and has asked twice whether the pay really comes every week."
+ },
+ {
+  "id": "e4423-2",
+  "why": "Ordinary and bigger days at a job. Brewery. our Brewery has a brewer: {A}",
+  "v": 2,
+  "who": "{A} a woman",
+  "title": "She Beat the Rival Brewer",
+  "text": "A brewer from town said his beer was better than ours, and bet a wagonload on it. {A}, who runs our Brewery, let the innkeepers taste both. They chose hers, and he had to hand his over."
+ },
+ {
+  "id": "e4423-3",
+  "why": "Ordinary and bigger days at a job. Brewery. our Brewery has a brewer: {A}",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "Beer for a Rich Family",
+  "text": "A rich family ordered beer from our Brewery for a wedding, and {A}, our brewer, had it ready in time. Then the wedding was called off. The beer was already paid for, and he got to keep it."
+ },
+ {
+  "id": "e4423-4",
+  "why": "Ordinary and bigger days at a job. Brewery. our Brewery has a brewer: {A}",
+  "v": 4,
+  "who": "{A} a woman",
+  "title": "The Vat in the Draught",
+  "text": "One vat at our Brewery was always slow. {A}, our brewer, noticed that it stood in a cold draught, and she moved it beside the chimney. The beer was ready in half the time, so she brewed twice."
+ },
+ {
+  "id": "e0775-1",
+  "why": "Work goes better or worse. our Brewery stands",
+  "v": 1,
+  "who": "men",
+  "title": "Whose Recipe Is Best?",
+  "text": "The men at our Brewery had argued for months about whose recipe was best. This week they tasted them all blindfolded and agreed on one. Now nobody argues, and the Brewery makes more."
+ },
+ {
+  "id": "e0775-2",
+  "why": "Work goes better or worse. our Brewery stands",
+  "v": 2,
+  "who": "women",
+  "title": "The Kettles Are Clean",
+  "text": "Dirty kettles kept spoiling the beer at our Brewery, so our people spent a whole day scrubbing them. Since then, not one batch has had to be poured away. The Brewery is making more this week."
+ },
+ {
+  "id": "e0775-3",
+  "why": "Work goes better or worse. our Brewery stands",
+  "v": 3,
+  "who": "men and women",
+  "title": "Straw in the Cracks",
+  "text": "Our Brewery was so draughty at night that the beer took far too long to get ready. The brewers stuffed every crack in the walls with straw. The beer is ready days sooner, and they make more of it."
+ },
+ {
+  "id": "e0065-1",
+  "why": "Two thralls, any mix. {A} is a thrall who was a healer; {B} is a sharp-eyed thrall",
+  "v": 1,
+  "who": "{A} a man, {B} a man",
+  "title": "High on the Cliff",
+  "text": "{A}, a thrall who used to be a healer, told the others about a rare herb. {B}, who has the sharpest eyes of all the thralls, spotted it high on a cliff. We have plenty now."
+ },
+ {
+  "id": "e0065-2",
+  "why": "Two thralls, any mix. {A} is a thrall who was a healer; {B} is a sharp-eyed thrall",
+  "v": 2,
+  "who": "{A} a woman, {B} a woman",
+  "title": "A Chimney Among the Trees",
+  "text": "On the way to market, sharp-eyed {B}, a thrall, saw a chimney among the trees. It was the old hut of {A}, another thrall, who had been a healer. Its garden filled our wagon with herbs."
+ },
+ {
+  "id": "e0065-3",
+  "why": "Two thralls, any mix. {A} is a thrall who was a healer; {B} is a sharp-eyed thrall",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "Marks on the Trees",
+  "text": "{B}, a sharp-eyed thrall, noticed small marks cut into the trees. {A}, a healer before he was a thrall, knew that healers mark their best places that way. They followed them to plenty of herbs."
+ },
+ {
+  "id": "n0183-1",
+  "why": "A building grows a step. Workshop",
+  "v": null,
+  "who": "nobody named",
+  "title": "Sawdust in the Clay",
+  "text": "Our Joinery is a Craft Hall now, with every trade under one roof. On the first day the carpenter's sawdust landed in the potter's wet clay. She shouted at him, and he moved his bench."
+ },
+ {
+  "id": "n0183-2",
+  "why": "A building grows a step. Workshop",
+  "v": null,
+  "who": "nobody named",
+  "title": "Ask the Next Master",
+  "text": "Our Craft Hall is a Guild Works now, full of masters and apprentices. A new apprentice was sent to fetch a left-handed hammer, which does not exist. Every master sent him on to the next."
+ },
+ {
+  "id": "e4894-1",
+  "why": "Two mercs, any mix that makes a good story. {A} is an elf merc; {B} is a merc who was a wanderer",
+  "v": 1,
+  "who": "{A} a man, {B} a man",
+  "title": "The Mill by the Lake",
+  "text": "{B}, who wandered for years, told {A} about a ruined mill beside a lake. {A} is an elf, and he had danced there when it was new. They talked until late, and now they are friends."
+ },
+ {
+  "id": "e4894-2",
+  "why": "Two mercs, any mix that makes a good story. {A} is an elf merc; {B} is a merc who was a wanderer",
+  "v": 2,
+  "who": "{A} a woman, {B} a woman",
+  "title": "The Old Elf's Map",
+  "text": "{A}, an elf, still used a map she had drawn three hundred years ago. {B}, who wandered for years, showed her which towns are gone and which are new. They drew a better one together, and became friends."
+ },
+ {
+  "id": "e4894-4",
+  "why": "Two mercs, any mix that makes a good story. {A} is an elf merc; {B} is a merc who was a wanderer",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "Two Roads to Market",
+  "text": "{B}, once a wanderer, knew the shortest road to the market. {A}, an elf, knew one that everybody else forgot centuries ago. They went there by his road and came back by hers, and by then they were friends."
+ },
+ {
+  "id": "e2230-1",
+  "why": "An item: a healing potion, or one that teaches or improves a skill.  / an old book. {A} is a diligent merc",
+  "v": 1,
+  "who": "{A} a man",
+  "title": "Behind the Old Barrels",
+  "text": "{A} was told to sweep the cellar. Hard-working as he is, he moved the old barrels and swept behind them too, and found a dusty book of lessons. One of us is already learning from it."
+ },
+ {
+  "id": "e2230-3",
+  "why": "An item: a healing potion, or one that teaches or improves a skill.  / an old book. {A} is a diligent merc",
+  "v": 3,
+  "who": "{A} a man",
+  "title": "Three Hundred Loose Pages",
+  "text": "Somebody had thrown away a lesson book that had fallen to pieces. {A}, who never minds hard work, sorted all three hundred pages and sewed them together. Now one of us is learning a skill from it."
+ },
+ {
+  "id": "e2230-4",
+  "why": "An item: a healing potion, or one that teaches or improves a skill.  / an old book. {A} is a diligent merc",
+  "v": 4,
+  "who": "{A} a woman",
+  "title": "Copied in One Night",
+  "text": "A travelling teacher had an old lesson book, and would only lend it to us for one night. Hard-working {A} copied every page by candlelight. He left with his book at sunrise, and one of us is learning from hers."
+ },
+ {
+  "id": "e4612-1",
+  "why": "Being well known. we are famous",
+  "v": 1,
+  "who": "men",
+  "title": "We Never Wrote That",
+  "text": "We are so famous that a swindler was selling a book as our own life story. We never wrote one. Our mercs found his stall at the market and took every copy home."
+ },
+ {
+  "id": "e4612-2",
+  "why": "Being well known. we are famous",
+  "v": 2,
+  "who": "women",
+  "title": "Every Writer Wants Our Praise",
+  "text": "The whole land listens to what our mercs say now, and a kind word from them can sell any book. Writers from everywhere have sent us theirs, and we have plenty of new books."
+ },
+ {
+  "id": "e4612-4",
+  "why": "Being well known. we are famous",
+  "v": 4,
+  "who": "men and women",
+  "title": "Reading in the Window",
+  "text": "We are so famous that people want whatever our mercs have. A bookseller asked a few of them to sit in his window and read. His shop was full all day, and he paid us in books."
+ },
+ {
+  "id": "e2090-1",
+  "why": "Two mercs, any mix that makes a good story. {A} is a craven merc; {B} is a kind merc",
+  "v": 1,
+  "who": "{A} a man, {B} a man",
+  "title": "Chased by a Goose",
+  "text": "A goose chased {A}, who is easily scared, across the yard, and everybody laughed. Kind as he is, {B} told them about the time he ran from a goat. The two are friends now."
+ },
+ {
+  "id": "e2090-2",
+  "why": "Two mercs, any mix that makes a good story. {A} is a craven merc; {B} is a kind merc",
+  "v": 2,
+  "who": "{A} a woman, {B} a woman",
+  "title": "Under the Wagon",
+  "text": "{A}, who is scared of almost everything, hid under a wagon from the thunder. Kind {B} crawled in beside her with some bread and stayed until it was over. They came out as friends."
+ },
+ {
+  "id": "e2090-4",
+  "why": "Two mercs, any mix that makes a good story. {A} is a craven merc; {B} is a kind merc",
+  "v": 4,
+  "who": "{A} a woman, {B} a man",
+  "title": "Down the Dark Stairs",
+  "text": "{A} is easily frightened, and the dark cellar stairs were the worst. {B}, too kind to tease her, noticed and went down with her every evening. By now they are good friends."
+ },
+ {
+  "id": "e0664-1",
+  "why": "Personality. Deceitful. {A} is a deceitful merc",
+  "v": 1,
+  "who": "{A} a man",
+  "title": "The Official Cheese Taster",
+  "text": "{A}, who lies without blushing, told every stall at the market that he was the town's official cheese taster. The sellers all wanted a good word from him. He came home with a basket full of cheese."
+ },
+ {
+  "id": "e0664-2",
+  "why": "Personality. Deceitful. {A} is a deceitful merc",
+  "v": 2,
+  "who": "{A} a woman",
+  "title": "A Terrible Smell",
+  "text": "{A} sniffed a perfectly good cheese at the market and pulled a face. The liar told the seller that it had gone bad, and kindly offered to take it away. We are eating it tonight."
+ },
+ {
+  "id": "e0664-4",
+  "why": "Personality. Deceitful. {A} is a deceitful merc",
+  "v": 4,
+  "who": "{A} a woman",
+  "title": "The Other Dairy",
+  "text": "{A} went to buy cheese and told the farmer that another dairy had offered it at half the price. There is no other dairy, but she lies very well. The farmer quickly added two big cheeses for free."
+ },
+ {
+  "id": "e2524-1",
+  "why": "Two mercs, any mix that makes a good story. {A} is a merc who was an engineer; {B} is a dim merc",
+  "v": 1,
+  "who": "{A} a man, {B} a man",
+  "title": "He Washed the Bricks",
+  "text": "{A}, a former engineer, laid out soft new bricks to dry, and told {B} to clean the yard. {B}, who is not very bright, washed the bricks too. They turned back into mud."
+ },
+ {
+  "id": "e2524-2",
+  "why": "Two mercs, any mix that makes a good story. {A} is a merc who was an engineer; {B} is a dim merc",
+  "v": 2,
+  "who": "{A} a woman, {B} a woman",
+  "title": "She Tested Every Brick",
+  "text": "{A}, a former engineer, asked {B} to hit a brick with a hammer to see if it was strong. {B}, dim as she is, tested the whole pile that way. Most of our bricks are broken now."
+ },
+ {
+  "id": "e2524-3",
+  "why": "Two mercs, any mix that makes a good story. {A} is a merc who was an engineer; {B} is a dim merc",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "She Started at the Bottom",
+  "text": "{A}, once an engineer, told {B} to take the loose bricks out of an old wall. She is a bit slow, and started at the bottom. The whole wall came down, and a lot of bricks broke."
+ },
+ {
+  "id": "e1953-1",
+  "why": "Two mercs, any mix that makes a good story. {A} is a dragonkin merc; {B} is a dragonkin merc",
+  "v": 1,
+  "who": "{A} a man, {B} a man",
+  "title": "Four Trumpets and a Drum",
+  "text": "We sent {A} and {B} to town, and {A} hired a trumpeter to ride ahead of him. {B} is dragonkin too, and would not look smaller, so he hired four and a drummer. We had to pay them all."
+ },
+ {
+  "id": "e1953-2",
+  "why": "Two mercs, any mix that makes a good story. {A} is a dragonkin merc; {B} is a dragonkin merc",
+  "v": 2,
+  "who": "{A} a woman, {B} a woman",
+  "title": "Who Gives More",
+  "text": "{A} gave a beggar a gold coin. {B} is a dragonkin too, and could not look less grand, so she gave two. They went on until our purse was empty, and the beggar bought a horse."
+ },
+ {
+  "id": "e1953-3",
+  "why": "Two mercs, any mix that makes a good story. {A} is a dragonkin merc; {B} is a dragonkin merc",
+  "v": 3,
+  "who": "{A} a man, {B} a woman",
+  "title": "Both Wanted to Be First",
+  "text": "{A} and {B} are both dragonkin, and each had to be the first through the innkeeper's door. They pushed in together until the whole frame broke. We had to pay for a new one."
+ },
+ {
+  "id": "e4957-1",
+  "why": "Nothing but the mood: a small moment, a lovely view. summer; our Farm stands",
+  "v": 1,
+  "who": "men",
+  "title": "Noon Under the Hay Wagon",
+  "text": "It is noon in summer, and too hot to work. Two mercs lie in the shade of the hay wagon on our Farm, with straw hats over their faces."
+ },
+ {
+  "id": "e4957-2",
+  "why": "Nothing but the mood: a small moment, a lovely view. summer; our Farm stands",
+  "v": 2,
+  "who": "women",
+  "title": "A Tomato Warm From the Sun",
+  "text": "A merc leans on the fence of our Farm and eats a tomato, still warm from the summer sun. The juice runs down to her elbow, and she does not care."
+ },
+ {
+  "id": "e4957-3",
+  "why": "Nothing but the mood: a small moment, a lovely view. summer; our Farm stands",
+  "v": 3,
+  "who": "men and women",
+  "title": "Fireflies Over the Fields",
+  "text": "On a warm summer night, fireflies rise from the fields of our Farm. The guards on the wall stop talking, and watch until the last one has gone out."
+ },
+ {
+  "id": "e0881-1",
+  "why": "The Embassy opens. Southern Isles. our new Embassy opens; the Southern Isles send their envoy first",
+  "v": 1,
+  "who": "men",
+  "title": "In Through the Window",
+  "text": "On the first day of our new Embassy, its door was stuck. The envoy of the Southern Isles laughed and climbed in through the window, and our mercs climbed in after him. He likes us already."
+ },
+ {
+  "id": "e0881-3",
+  "why": "The Embassy opens. Southern Isles. our new Embassy opens; the Southern Isles send their envoy first",
+  "v": 3,
+  "who": "men and women",
+  "title": "The Chairs Were Late",
+  "text": "Our new Embassy opened today, but its chairs had not arrived. The envoy of the Southern Isles had brought crates of fruit, so we all sat on those and ate together. He went home very pleased with us."
+ },
+ {
+  "id": "e0881-4",
+  "why": "The Embassy opens. Southern Isles. our new Embassy opens; the Southern Isles send their envoy first",
+  "v": 4,
+  "who": "men and women",
+  "title": "The Freezing Envoy",
+  "text": "The Southern Isles sent the first envoy to our new Embassy, and she was shivering in her thin silk clothes. Our mercs brought blankets and lit every fire. She will tell her Prince how well we treated her."
+ },
+ {
+  "id": "e2934-2",
+  "why": "Each location. The dead oasis. this week's quest was at the dead oasis",
+  "v": 2,
+  "who": "women",
+  "title": "Shelter in a Stranded Boat",
+  "text": "A sandstorm caught our squad at the dead oasis, and the mercs hid in one of the stranded boats. Below deck stood the salt that the fishers once used for their catch. They took every barrel home."
+ },
+ {
+  "id": "e2934-3",
+  "why": "Each location. The dead oasis. this week's quest was at the dead oasis",
+  "v": 3,
+  "who": "men and women",
+  "title": "What the Horses Licked",
+  "text": "At the dead oasis, our squad's horses would not stop licking the old net frames. The mercs looked closer and saw a thick crust of salt on the wood. They scraped it off and filled several sacks."
+ },
+ {
+  "id": "e2934-4",
+  "why": "Each location. The dead oasis. this week's quest was at the dead oasis",
+  "v": 4,
+  "who": "men and women",
+  "title": "Full Sacks in the Grotto",
+  "text": "Our squad's foes at the dead oasis had been digging for salt in the tide grotto. When our mercs charged in, they ran and left their full sacks behind. Our squad carried all of the salt home."
+ },
+ {
+  "id": "e0863-2",
+  "why": "Each thing the mercs' needs use. quarters: Plank bunks. the mercs have Plank bunks for their quarters",
+  "v": 2,
+  "who": "women",
+  "title": "Away from the Draught",
+  "text": "Cold air came in under the door at night, so the mercs pushed their plank bunks together in the warm corner. Nobody lies awake shivering now, and the work goes faster by day."
+ },
+ {
+  "id": "e0863-3",
+  "why": "Each thing the mercs' needs use. quarters: Plank bunks. the mercs have Plank bunks for their quarters",
+  "v": 3,
+  "who": "men and women",
+  "title": "Straws for the Top Bunk",
+  "text": "The mercs used to argue every night about who gets the upper plank bunks. Now they have drawn straws for them. Everybody goes to sleep on time, and works better the next day."
+ },
+ {
+  "id": "e0863-4",
+  "why": "Each thing the mercs' needs use. quarters: Plank bunks. the mercs have Plank bunks for their quarters",
+  "v": 4,
+  "who": "men and women",
+  "title": "Asleep in Their Boots",
+  "text": "After two days of marching, the mercs dropped onto their plank bunks without even taking off their boots. They slept until sunrise, woke up fresh, and got a lot of work done."
+ }
+]
