@@ -47,6 +47,10 @@ The designer: "all good. go ahead and generate them all then" (2026-12-23); no v
 
 **Tight pants** (the designer: "is there a lack of tight fitting pants"): of the 602 lower garments, 418 are long (breeches 211, trousers, leggings or tights 207), 110 loincloths, breechclouts or fundoshi, 66 trunks or shorts, 8 other; of the 418 long ones only 147 say "tight", 186 "snug", "fitted" or "close", 85 no fit word. Asked whether the 264 not yet drawn (orc, southerner, westerner men, the held wolfkin men) get "tight" before drawing.
 
+**The run paused again at 369 of 602** for the tight question (the designer: "put on some of them, not all", then "is that going to be concentrated on specific race", "i think stop first"); no garment words were changed. "Tight" by table across the 602: catkin 11 of 71, dragonkin 22 of 74, easterner 10 of 50, elf 9 of 34, northerner 23 of 81, orc 29 of 75, southerner 18 of 70, westerner 20 of 68, wolfkin 21 of 79; only southerner, westerner, wolfkin and a few orc men were still undrawn, so a change then would have fallen on them.
+
+**Tight trial** (the designer: "probably best to just do this properly. pls give 10 samples of what tight would be, then compare it to what the current one is"; "also do try what happens if you say tight without specifying bulge"). `tight.py`: ten drawn men (3 easterner, 2 elf, 3 northerner, 2 orc) whose long lower garment did not say "tight" (`trial.json`), each drawn again with only the garment's fit word made "tight" (or "tight" put first), once with the bulge line and once without; `/mnt/work/airaider-bulge/trial/`. All 20 drawn, none refused. On the page as the first tab, "Tight trial (10)": now, tight with the line, tight without (version 1798014960-0664).
+
 ## Verdict
 
 ## Next
