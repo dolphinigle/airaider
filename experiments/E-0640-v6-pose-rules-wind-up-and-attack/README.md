@@ -125,6 +125,14 @@ The designer on round 12: "only the hips turn doesnt work on most. lets try the 
 - Legs by the reader: sure on two (swordsmith, pit champion), the same leg on the cook, the rest hidden by clothes or unclear.
 - Haiku: five of nine read as one walk (hips only: seven of nine). The turn is not steady: on the butcher, the archer and the champion the second step shows the back, on the cook, the paladin and the swordsmith it does not turn at all. Not judged by the designer yet.
 
+### Round 14: the turn said by what we see, all twelve
+
+The designer on round 13: "what is the prompt? the body arent turning on some", then on the new words: "just try that on everyone". `walksee.py`: "Body turned a little toward us, we see some of her chest" / "Body turned a little away from us, we see some of her back"; "side view" is gone. Twelve sheets at the first try.
+
+- Turn (one Haiku read): the chest shows on the first step on 12 of 12; the back shows on the second on 9 of 12 (elementalist, cook and paladin are a plain side view there).
+- Legs (three reads): change over on 7 of 12 (archer, butcher, swordsmith, halberdier, cook, medic, overseer); unclear on the pit champion; hidden or unclear on the notary, elementalist, paladin and wig seller.
+- Reads as one walk (one Haiku read): 4 of 12; the usual complaint is the flip from chest to back. Not judged by the designer yet.
+
 ## Verdict
 
 The poses: "overall the poses are great" (D-1103 point 2178), the dragonkin halberdier's blow "excellent". The forced shade is refused; the walk is still open. Next: the poses in two phases, concepts in the table first (point 2179).
