@@ -26,6 +26,12 @@ What a week can produce is read from v5 (`v5/src/engine/types/core.ts` WeekRepor
 
 `make-r1.py` (a zero-context Opus reader's 13 points fixed first), `draw-r1.sh`, `page-r1.py`; page tab "End of week, round 1"; `samples/`. **R1A** night over the fort, the news in the rooms; **R1B** the evening in the Mess Hall; **R1C** the company's cards, the changed ones risen; **R1D** the star of the week; **R1E** a strip of four painted moments. The same facts in all: four level-ups, one held back by Morale, one hurt, one newcomer, a faction gift, gold, Prestige toward the next prize, two goods about to run out, two or three lines. Claude's cut of v5's list, told to the designer in chat, no ruling yet.
 
+A Haiku check: every word and number right in all five, all seven people by their own facts, all adults who can be made out. Trouble is easy to miss in A, B and E (one red mark); D's red-edged row reads best; A's top-centre shield may hold crossed swords.
+
+### Round 2: nothing the paper already tells (pt 2134)
+
+The designer: "pls read the newspaper first. this should not overlap (too much) with it". The paper's small news (E-0553 `small.py`) already tells who joined, gifts, ties, buildings, the hurt and healed and the quest; its PLAIN list leaves out ordinary level-ups, gold, Morale and things to fix. So the newcomer, the gift and the injury went, with **B** (too near the paper's moment of the week, sprites in a room) and **E** (too near its story pictures). `make-r2.py`, `draw-r2.sh`, `page-r2.py`: **R2F** the ones who grew, a splash panel each; **R2F1** the same in a quiet week, one level-up; **R2C** the company's cards cut down; **R2A** night over the fort cut down; **R2G** pay day. No zero-context reader this round.
+
 ## Verdict
 
 ## Next
