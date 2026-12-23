@@ -2,10 +2,10 @@
 id: E-0630
 title: Wolfkin men, each given the wolf, dog or fox that suits him
 date: 2026-12-23
-status: running
+status: done
 type: lab
 question: Can the wolfkin men move to the approved mix of wolves, dogs and foxes with every animal fitting the man, and cheek fur on one in ten?
-verdict:
+verdict: 'Yes: 306 men cast to the approved mix (no Rottweilers, two golden retrievers), cheek fur on 30; the designer: "the wolf ones are good too".'
 decisions: [D-1103]
 commit:
 ---

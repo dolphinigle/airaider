@@ -2,10 +2,10 @@
 id: E-0626
 title: Splash and faces drawn for every race but the dragonkin, on the Codex subscription
 date: 2026-12-23
-status: running
+status: done
 type: lab
 question: Do all 4,345 agreed splash prompts draw on the Codex subscription, and how many are refused or faulty?
-verdict:                  # one line, filled in when done: the answer
+verdict: 'Yes: 4,866 of 4,879 drawn (the table''s 5,482 less the 603 large-bulge men of E-0627), 13 refused by the filter (0.3%) and held, every face cut, no pillory with a wrong limb.'
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -58,3 +58,12 @@ Then message the folder 3 session (E-0627) with what is done and what is still o
 - **When the men are drawn:** tell the designer and make a page of them. **When all is drawn:** list the refused ones (10 so far, held, never reworded) and uncut faces, a page to look through, close this record, then tell the folder 3 session (E-0627, the 603 large-bulge men) that it may merge.
 
 **One picture replaced (point 2145, 2026-12-23).** `wolfkin-man/two-handed-heavy-5` is now Brec Heathflank's sheet from the designer's game, 1024 x 1024 (the run's are 1254), already transparent; `pics/` has it on magenta. The drawn one is kept in `/mnt/work/airaider-splash/replaced/`.
+
+## Finished 2026-12-24 03:29
+
+**4,866 of 4,879 drawn, 13 refused, no face left uncut,** 215 to 225 an hour on the ChatGPT subscription.
+
+- **Refused (held, never reworded), four more than at the pause:** violence: catkin-man/thrall-intimidation-1, westerner-woman/unarmed-4; sexual: easterner-man/spirit-unorthodox-4, wolfkin-woman/thrall-magic-4. The designer can have them tried once more with the same prompts.
+- **Pillories:** Haiku read all 34 captives in a pillory, stock or wrist board (three reads each): two arms and two hands on every one. In doubt: easterner-man/thrall-melee-1, whose neck may not go through the board (all three reads).
+- **Page for the designer:** three random ones a race and gender and the refused (`page.py`): https://claude.ai/artifact/Bw2srccn4HpA2tfV99Doc3
+- No other picture was looked at (the designer: no vision on the first pass; a check for three arms and the like comes nearer the release).

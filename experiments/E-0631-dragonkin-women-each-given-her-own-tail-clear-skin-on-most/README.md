@@ -2,10 +2,10 @@
 id: E-0631
 title: Dragonkin women, each given her own tail, clear skin on most
 date: 2026-12-23
-status: running
+status: done
 type: lab
 question: Can every dragonkin woman have her own tail, and most of them clear skin, without touching what the designer likes?
-verdict:
+verdict: 'Yes, on the second try: dragon tails heavy at the base and scaled, no spade or hook tip; clear skin on 214 of 304; approved.'
 decisions: [D-1103]
 commit:
 ---

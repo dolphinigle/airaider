@@ -362,6 +362,8 @@ Rules:
 - **Name the comic marks in an Effects line of a sprite prompt (sleep letters, speech lines, motion lines, sparkles, steam) or the painter adds them unasked; a softer positive line did not stop them.** A layout picture with unequal cells is followed only when the words say it too (E-0637)
 - **Poses come alive when the writer is dealt researched body ideas and no fixed recipe: "sad stands" and "knocked back" had made twelve characters alike** (E-0638)
 - **Whole-catalogue auditions work: measure every track against the shipped pools, show samples by role, and let the designer rule on the lot.** Check first which music roles still play: 27 of the 58 picks were for quest exploration, which point 1837 had already removed. (E-0643)
+- **To move a finished character table to a new mix (cats, wolves, tails, scale colours), let ONE Opus agent read the whole table side by side and cast each person, and let code only count; nobody was picked at random and each table took one or two tries.** Dragon tails need 'heavy at the base' and 'scaled'; spade and hook tips read as a devil's. (E-0629, E-0630, E-0631, E-0632)
+- **The Codex subscription draws thousands of splash sheets unattended: 4,866 of 4,879 at 215 to 225 an hour with six at once; 0.3% refused by the filter; four faces on flat magenta with cyan lines were cut by code on every one.** (E-0626)
 
 ## Doesn't work
 

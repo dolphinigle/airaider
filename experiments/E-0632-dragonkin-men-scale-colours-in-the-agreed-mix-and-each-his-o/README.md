@@ -2,10 +2,10 @@
 id: E-0632
 title: Dragonkin men, scale colours in the agreed mix and each his own tail
 date: 2026-12-23
-status: running
+status: done
 type: lab
 question: Can the dragonkin men move to the approved scale colours, each with his own tail, with the approved heads untouched?
-verdict:
+verdict: 'Yes: 107 men change colour, each has his own tail, heads untouched; approved ("their tails are proper"); 89 finished men keep the old plain tail.'
 decisions: [D-1103]
 commit:
 ---

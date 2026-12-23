@@ -2,10 +2,10 @@
 id: E-0629
 title: Catkin men, each given the cat that suits him
 date: 2026-12-23
-status: running           # planned | running | done | abandoned
+status: done
 type: lab                 # sim | playtest | lab | judge | research
 question: Can the catkin men move to the approved mix of cats with every cat fitting the man, not picked at random?
-verdict:                  # one line, filled in when done: the answer
+verdict: 'Yes: one agent cast 304 men side by side to the approved mix, the designer liked the samples; short splash lines with no face-shape words make the handsome faces.'
 decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
