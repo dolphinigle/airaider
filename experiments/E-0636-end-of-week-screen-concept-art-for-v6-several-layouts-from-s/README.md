@@ -20,6 +20,28 @@ What a week can produce is read from v5 (`v5/src/engine/types/core.ts` WeekRepor
 
 ## Result
 
+**Survey** (`research-week-end.md`, an Opus web survey of 25 games; most screen layouts are from the agent's memory and marked so): what earns a place is a named person changed, something fixable next week, Prestige nearing its prize, one rare event, net gold; not every good, skill XP, output per building or averages. One view that fills itself in over 2 to 3 seconds, no pages to click.
+
+### Round 1: five designs, one week's facts
+
+`make-r1.py` (a zero-context Opus reader's 13 points fixed first), `draw-r1.sh`, `page-r1.py`; page tab "End of week, round 1"; `samples/`. **R1A** night over the fort, the news in the rooms; **R1B** the evening in the Mess Hall; **R1C** the company's cards, the changed ones risen; **R1D** the star of the week; **R1E** a strip of four painted moments. The same facts in all: four level-ups, one held back by Morale, one hurt, one newcomer, a faction gift, gold, Prestige toward the next prize, two goods about to run out, two or three lines. Claude's cut of v5's list, told to the designer in chat, no ruling yet.
+
+A Haiku check: every word and number right in all five, all seven people by their own facts, all adults who can be made out. Trouble is easy to miss in A, B and E (one red mark); D's red-edged row reads best; A's top-centre shield may hold crossed swords.
+
+### Round 2: nothing the paper already tells (pt 2134)
+
+The designer: "pls read the newspaper first. this should not overlap (too much) with it". The paper's small news (E-0553 `small.py`) already tells who joined, gifts, ties, buildings, the hurt and healed and the quest; its PLAIN list leaves out ordinary level-ups, gold, Morale and things to fix. So the newcomer, the gift and the injury went, with **B** (too near the paper's moment of the week, sprites in a room) and **E** (too near its story pictures). `make-r2.py`, `draw-r2.sh`, `page-r2.py`: **R2F** the ones who grew, a splash panel each; **R2F1** the same in a quiet week, one level-up; **R2C** the company's cards cut down; **R2A** night over the fort cut down; **R2G** pay day. No zero-context reader this round.
+
+Haiku: every quoted word right (G has an extra "Pay Day" title), all adults; A's glow and amber notes came out weak; the "to fix" list is small in F, C and G. The designer: "none of them feels informative?" (pt 2135). The content goes to the designer as a list before round 3 is drawn.
+
+Then: "tehyre get old after 100 weeks?" (pt 2135).
+
+### Round 3: a clickable mockup (pt 2136)
+
+`mock/` (open `index.html`; `build-img.py` first, it copies the game's faces and icons into `img/` and `pics.js`, both gitignored), page https://claude.ai/artifact/WyEUKv1y1bVtdzX2YnXSNR. `sim.js` runs a small made-up company (not the game's numbers) so that every shortage has a real cause; a fix picked on the screen is carried out, and the next week says whether it worked ("Solved", "Still short", "Not needed"). Content, Claude's proposal: gold with what came in and went out and ten weeks of it; Prestige and the weeks to the next prize; who levelled, who is next, who is held back and by what; each problem by its root (what runs out and when, why, what it does, one fix); last week's changes and their results. A first level 10, 15 or 20 in the company gets a full-screen moment. Three layouts of the same weeks: **A** check-up in three columns, **B** the fort's board (each workplace a tile), **C** causes (a row a problem: cause, problem, effect, fix), which shrinks to one strip in a calm week.
+
+Measured: `try.cjs`, 100 weeks of four companies with a stand-in player: 0.9 to 1.4 problems a week, 21 to 38 calm weeks, the same problem list two weeks running 5 to 15 times. `shot.cjs`: nothing overflows in 100 weeks of the three layouts, no page errors, a picked fix is reported the week after. Haiku's first look: C the clearest; unnamed numbers, faint text and unnamed level-ups, fixed since.
+
 ## Verdict
 
 ## Next
