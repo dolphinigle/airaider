@@ -64,56 +64,56 @@
  "wolfkin-man": {
   "looks": 306,
   "drawn": 112,
-  "change": 92,
+  "change": 132,
   "redraw": 19,
   "rows": [
    [
     "Grey, silver",
     92,
     30,
-    30
+    23
    ],
    [
     "Black",
     28,
     9,
-    17
-   ],
-   [
-    "White",
-    18,
-    6,
     13
    ],
    [
     "Brown",
     70,
     23,
-    16
+    12
    ],
    [
-    "Husky, other dogs",
-    0,
-    0,
-    10
-   ],
-   [
-    "Fox",
-    0,
-    0,
-    5
+    "White",
+    18,
+    6,
+    9
    ],
    [
     "Red",
     34,
     11,
-    6
+    4
    ],
    [
     "Gold, sand",
     45,
     15,
     3
+   ],
+   [
+    "Husky, other dogs",
+    0,
+    0,
+    27
+   ],
+   [
+    "Fox",
+    0,
+    0,
+    9
    ],
    [
     "Mixed or odd colours",
@@ -257,6 +257,36 @@
    ]
   ]
  },
+ "thickness": {
+  "dragonkin-man": [
+   [
+    "Slim",
+    15
+   ],
+   [
+    "Medium",
+    55
+   ],
+   [
+    "Thick",
+    30
+   ]
+  ],
+  "dragonkin-woman": [
+   [
+    "Slim",
+    50
+   ],
+   [
+    "Medium",
+    40
+   ],
+   [
+    "Thick",
+    10
+   ]
+  ]
+ },
  "women scales": [
   [
    "Clear skin, no scales",
@@ -324,6 +354,18 @@
     "Fin along the top, or a fan of fins at the tip": 19,
     "Blade, horn or hook tip": 19,
     "Spade or arrow tip": 4
+   }
+  },
+  "thickness": {
+   "dragonkin-man": {
+    "Slim": 13,
+    "Medium": 71,
+    "Thick": 16
+   },
+   "dragonkin-woman": {
+    "Slim": 56,
+    "Medium": 38,
+    "Thick": 6
    }
   }
  }
