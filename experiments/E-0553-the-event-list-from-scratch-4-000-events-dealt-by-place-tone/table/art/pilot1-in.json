@@ -1,0 +1,1848 @@
+[
+ {
+  "id": "e5326",
+  "src": "f53/69",
+  "kind": "drawn",
+  "cat": "Two units",
+  "row": "A merc and a thrall, by the merc's personality",
+  "thing": "Craven",
+  "star": 2,
+  "side": "bad",
+  "needs": "{A} is a craven merc; {B} is a thrall",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "personality",
+    "u": "A",
+    "is": "craven"
+   },
+   {
+    "t": "kind",
+    "u": "B",
+    "is": "thrall"
+   }
+  ],
+  "general": "A merc who is scared of everything panics, a thrall gets hurt by it, and our salve is used up.",
+  "effect": "- salve",
+  "does": [
+   {
+    "t": "good",
+    "is": "salve",
+    "by": "down"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man, {B} a man",
+    "title": "He Hit Him With a Pan",
+    "text": "{A}, who is scared of the dark, met the thrall {B} on the cellar stairs and took him for a ghost. He hit him again and again with a pan. {B}'s bruises needed most of our salve.",
+    "sprites": {
+     "A": "attack",
+     "B": "surprised"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman, {B} a woman",
+    "title": "Only a Mouse",
+    "text": "A mouse ran across the kitchen floor. {A}, easily frightened, screamed and threw the kettle at it, and the hot water hit the thrall {B} instead. Her burns are healing, but our salve is nearly gone.",
+    "sprites": {
+     "A": "surprised",
+     "B": "sad"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man, {B} a woman",
+    "title": "Behind the Thrall",
+    "text": "A guard dog broke loose and ran at {A}. The coward grabbed the thrall {B} and hid behind her, so the dog bit her instead. It took a lot of our salve to treat her arms.",
+    "sprites": {
+     "A": "surprised",
+     "B": "sad"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman, {B} a man",
+    "title": "She Slammed the Door",
+    "text": "{A} heard a noise in the yard at night. Always afraid of robbers, she slammed the heavy door, and the thrall {B} still had his hand in it. We used up our salve on his crushed fingers.",
+    "sprites": {
+     "A": "surprised",
+     "B": "sad"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e3592",
+  "src": "f36/21",
+  "kind": "drawn",
+  "cat": "Anybody, any week",
+  "row": "Nothing but the mood: a small moment, a lovely view",
+  "thing": "",
+  "star": 1,
+  "side": "good",
+  "needs": "summer; our fort stands in the riverlands",
+  "when": [
+   {
+    "t": "season",
+    "is": "summer"
+   },
+   {
+    "t": "land",
+    "is": "riverlands"
+   }
+  ],
+  "general": "It is summer by the river below our fort, and everybody enjoys it.",
+  "effect": "Morale up for the mercs",
+  "does": [
+   {
+    "t": "morale",
+    "who": "mercs",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "men",
+    "title": "Floating Down the River",
+    "text": "On a hot afternoon a merc floats slowly down the river on his back, with his hat over his face. The others sit on the bank, feet in the water, and wave.",
+    "sprites": {
+     "all": "rest"
+    }
+   },
+   {
+    "v": 2,
+    "who": "women",
+    "title": "A Heron at Dawn",
+    "text": "Early on a summer morning the mist lifts off the river below the fort. Two mercs stop filling their buckets, because a heron is standing in the shallows. They watch until it flies away.",
+    "sprites": {
+     "all": "idle"
+    }
+   },
+   {
+    "v": 3,
+    "who": "men and women",
+    "title": "Horses in the River",
+    "text": "At noon in the summer heat, the horses stand up to their bellies in the cool river. The mercs who brought them lie under the willows, and nobody wants to go back yet.",
+    "sprites": {
+     "all": "rest"
+    }
+   },
+   {
+    "v": 4,
+    "who": "men and women",
+    "title": "Rain on the River",
+    "text": "The summer rain starts all at once, while half the company is swimming in the river. Nobody gets out. They stand in the warm water up to their necks, and the drops jump all around them.",
+    "sprites": {
+     "all": "idle"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e4203",
+  "src": "f42/37",
+  "kind": "drawn",
+  "cat": "Two units",
+  "row": "A merc and a thrall, by the thrall's disposition",
+  "thing": "Resentful",
+  "star": 1,
+  "side": "bad",
+  "needs": "{A} is a handsome or beautiful merc; {B} is a resentful thrall",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "body",
+    "u": "A",
+    "is": "handsome"
+   },
+   {
+    "t": "kind",
+    "u": "B",
+    "is": "thrall"
+   },
+   {
+    "t": "disposition",
+    "u": "B",
+    "is": "resentful"
+   }
+  ],
+  "general": "A resentful thrall cannot stand how admired a good-looking merc is, and takes secret revenge.",
+  "effect": "Morale down ({A})",
+  "does": [
+   {
+    "t": "morale",
+    "who": "A",
+    "by": "down"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man, {B} a man",
+    "title": "Nettles in the Washcloth",
+    "text": "Everybody admires handsome {A}, and {B}, the thrall who carries his washing water, bitterly resents it. This morning {B} rubbed nettles into the washcloth. {A}'s face is red and swollen, and he is miserable.",
+    "sprites": {
+     "A": "sad",
+     "B": "idle"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman, {B} a woman",
+    "title": "Soot on Her Nose",
+    "text": "The thrall {B} bitterly resents how everybody admires beautiful {A}. So she did not tell her about the soot on her nose. {A} walked through the whole market like that, and is terribly ashamed.",
+    "sprites": {
+     "A": "sad",
+     "B": "idle"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man, {B} a woman",
+    "title": "A Hole in His Shirt",
+    "text": "{A} is handsome, and wanted to look his best at the dance. {B}, a thrall full of resentment, had to iron his finest shirt, and burned a hole in it on purpose. He stayed at home and sulked.",
+    "sprites": {
+     "A": "sad",
+     "B": "idle"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman, {B} a man",
+    "title": "Flowers for the Goats",
+    "text": "Admirers bring flowers for beautiful {A} every day, and the resentful thrall {B} has to carry them up. This week he fed them to the goats, and told her that nobody came. She is miserable.",
+    "sprites": {
+     "A": "sad",
+     "B": "idle"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e4700",
+  "src": "f47/38",
+  "kind": "drawn",
+  "cat": "A need or a comfort in use",
+  "row": "Each thing the mercs' needs use",
+  "thing": "drink: Beer",
+  "star": 1,
+  "side": "good",
+  "needs": "the mercs have beer to drink",
+  "when": [
+   {
+    "t": "use",
+    "who": "mercs",
+    "need": "drink",
+    "is": "Beer"
+   }
+  ],
+  "general": "The mercs have their beer, and it is a good evening for everybody.",
+  "effect": "Morale up (mercs)",
+  "does": [
+   {
+    "t": "morale",
+    "who": "mercs",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "men",
+    "title": "The Last Two Free Seats",
+    "text": "Two mercs had not spoken to each other for days. Tonight the last free seats were side by side, and somebody handed them each a beer. Soon they were laughing, and the whole table with them.",
+    "sprites": {
+     "all": "leisure"
+    }
+   },
+   {
+    "v": 2,
+    "who": "women",
+    "title": "Everybody's Worst Day",
+    "text": "One of our women had lost every fight at drill, and wanted to go straight to bed. The others put a beer in front of her, and each told her about her own worst day. Soon they were all laughing.",
+    "sprites": {
+     "all": "leisure"
+    }
+   },
+   {
+    "v": 3,
+    "who": "men and women",
+    "title": "The Guards Sang Along",
+    "text": "Over their beer the mercs began to sing an old marching song, and soon the whole hall joined in. Even the guards up on the wall sang the last line. Everybody went to bed happy.",
+    "sprites": {
+     "all": "celebrate"
+    }
+   },
+   {
+    "v": 4,
+    "who": "men and women",
+    "title": "A Mug on Her Head",
+    "text": "A merc bet that she could carry a full mug of beer across the hall on her head. Everybody stood up to watch, and she did not spill a drop. It was the merriest evening in weeks.",
+    "sprites": {
+     "all": "celebrate"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e3964",
+  "src": "f39/95",
+  "kind": "drawn",
+  "cat": "Two units",
+  "row": "Two mercs, any mix that makes a good story",
+  "thing": "",
+  "star": 1,
+  "side": "good",
+  "needs": "{A} is a kind merc; {B} is a merc who was a healer",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "personality",
+    "u": "A",
+    "is": "kind"
+   },
+   {
+    "t": "kind",
+    "u": "B",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "B",
+    "is": "healer"
+   }
+  ],
+  "general": "A kind merc cares, a former healer knows how, and nobody needs any medicine this week.",
+  "effect": "the mercs' medicine is met for free this week",
+  "does": [
+   {
+    "t": "need",
+    "who": "mercs",
+    "need": "medicine",
+    "is": "free"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man, {B} a man",
+    "title": "From Bunk to Bunk",
+    "text": "Kind {A} goes from bunk to bunk every evening and asks how everybody feels. He tells {B}, once a healer, about every small cough, and hot broth and rest cure it early. Nobody needs medicine.",
+    "sprites": {
+     "A": "talk",
+     "B": "idle"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman, {B} a woman",
+    "title": "It Was the Water",
+    "text": "Half the mercs had stomach aches. {B}, once a healer, saw that it came from the well water, so kind {A} gets up early every day to boil it for everybody. Nobody needs medicine now.",
+    "sprites": {
+     "A": "work",
+     "B": "talk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man, {B} a woman",
+    "title": "Blisters After the March",
+    "text": "After a long march, everybody had blisters. {B}, a healer in her old life, showed how to wash and wrap them, and {A} is so kind that he did it for every merc. Nobody needed medicine.",
+    "sprites": {
+     "A": "work",
+     "B": "talk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman, {B} a man",
+    "title": "Dry Socks for Everybody",
+    "text": "The guards kept coming in with wet feet and coughs. {B}, once a healer, said that dry socks would cure them, and kind {A} dried every pair by the stove each night. The coughs went away without medicine.",
+    "sprites": {
+     "A": "work",
+     "B": "talk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e1613",
+  "src": "f16/25",
+  "kind": "drawn",
+  "cat": "A need or a comfort in use",
+  "row": "Each switch on a building",
+  "thing": "Tailor: Silk Weaving",
+  "star": 1,
+  "side": "good",
+  "needs": "our Tailor has Silk Weaving switched on",
+  "when": [
+   {
+    "t": "switch",
+    "b": "tailor",
+    "is": "Silk Weaving"
+   }
+  ],
+  "general": "The silk weaving at our Tailor goes well, and there are extra fine clothes.",
+  "effect": "+ fine clothes",
+  "does": [
+   {
+    "t": "good",
+    "is": "fine clothes",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "men",
+    "title": "Rain on the Tailor's Roof",
+    "text": "It poured all day, and nobody wanted to go outside. The weavers at our Tailor stayed at the silk loom until midnight instead, and finished a few more fine clothes than planned.",
+    "sprites": {
+     "all": "work"
+    }
+   },
+   {
+    "v": 2,
+    "who": "women",
+    "title": "The Wrong Thread",
+    "text": "A blue thread got into the white silk at our Tailor by mistake. The weavers wanted to pull it out, but it looked lovely. They made extra fine clothes with the same pattern.",
+    "sprites": {
+     "all": "idle"
+    }
+   },
+   {
+    "v": 3,
+    "who": "men and women",
+    "title": "Too Narrow for a Robe",
+    "text": "One roll of silk at our Tailor came off the loom too narrow for a robe. Nobody wanted to waste it, so the workers sewed it into fine sashes and scarves, and we have those now too.",
+    "sprites": {
+     "all": "work"
+    }
+   },
+   {
+    "v": 4,
+    "who": "men and women",
+    "title": "New Silk from Old",
+    "text": "An old silk gown was too torn to mend. The weavers at our Tailor picked it apart and wove the threads in with the new silk, and it was enough for some extra fine clothes.",
+    "sprites": {
+     "all": "work"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e2582",
+  "src": "f26/2",
+  "kind": "drawn",
+  "cat": "Two units",
+  "row": "Two mercs, any mix that makes a good story",
+  "thing": "",
+  "star": 1,
+  "side": "bad",
+  "needs": "{A} is a merc who was a wizard; {B} is a craven merc",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "wizard"
+   },
+   {
+    "t": "kind",
+    "u": "B",
+    "is": "merc"
+   },
+   {
+    "t": "personality",
+    "u": "B",
+    "is": "craven"
+   }
+  ],
+  "general": "A former wizard still does a little magic, and an easily scared merc cannot work for fright.",
+  "effect": "{B} works less this week",
+  "does": [
+   {
+    "t": "work",
+    "who": "B",
+    "by": "down"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man, {B} a man",
+    "title": "The Broom Swept Alone",
+    "text": "{A}, who used to be a wizard, made a broom sweep the cellar by itself. {B}, who scares easily, met it in the dark. He hid until evening, and hardly dares to work indoors now.",
+    "sprites": {
+     "A": "idle",
+     "B": "surprised"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman, {B} a woman",
+    "title": "Spells in Her Sleep",
+    "text": "{A} was a wizard once, and still mumbles spells in her sleep. Timid {B} lies awake in the next bunk, afraid of what might come. She is too tired to work much this week.",
+    "sprites": {
+     "A": "rest",
+     "B": "surprised"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man, {B} a woman",
+    "title": "She Touched the Wand",
+    "text": "{A}, once a wizard, left his old wand lying around, and {B} picked it up. She scares easily, and is sure that she will turn into a frog. She hardly works for worry.",
+    "sprites": {
+     "A": "talk",
+     "B": "surprised"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman, {B} a man",
+    "title": "The Light Followed Him",
+    "text": "{B}, afraid of the dark and most other things, had the night watch. {A} was once a wizard, and kindly sent him a floating light. He ran from it into a wall, and needs rest.",
+    "sprites": {
+     "A": "idle",
+     "B": "rest"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e4928",
+  "src": "f49/67",
+  "kind": "drawn",
+  "cat": "On the quest",
+  "row": "Each location",
+  "thing": "The spirit tree",
+  "star": 2,
+  "side": "bad",
+  "needs": "this week's quest was at the spirit tree",
+  "when": [
+   {
+    "t": "quest_at",
+    "is": "the spirit tree"
+   }
+  ],
+  "general": "The magic of the spirit tree does not let go of our squad, and they do little work.",
+  "effect": "the squad works less this week",
+  "does": [
+   {
+    "t": "work",
+    "who": "squad",
+    "by": "down"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "men",
+    "title": "The Spirits Came Home Too",
+    "text": "Little glowing spirits from the spirit tree followed the men of our squad home. They giggle around the beds all night and pull at the blankets. The men hardly sleep, and get little work done.",
+    "sprites": {
+     "all": "rest"
+    }
+   },
+   {
+    "v": 2,
+    "who": "women",
+    "title": "A Nap Under the Tree",
+    "text": "Our squad lay down for an hour in the soft leaves below the spirit tree. Its magic makes people sleepy, and it has not worn off. They yawn all day, and hardly do any work.",
+    "sprites": {
+     "all": "rest"
+    }
+   },
+   {
+    "v": 3,
+    "who": "men and women",
+    "title": "The Road Went in Circles",
+    "text": "The road out of the spirit tree's forest is enchanted, and led our squad in circles for two days. They came home with sore feet, and are too tired to work much this week.",
+    "sprites": {
+     "all": "rest"
+    }
+   },
+   {
+    "v": 4,
+    "who": "men and women",
+    "title": "Music From the Spirit Tree",
+    "text": "Under the spirit tree, our squad heard the most beautiful music of their lives. Now they sit around all day, trying to remember how it went, and their work is left undone.",
+    "sprites": {
+     "all": "idle"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e2020",
+  "src": "f20/35",
+  "kind": "drawn",
+  "cat": "One unit's own nature",
+  "row": "Two traits together",
+  "thing": "",
+  "star": 1,
+  "side": "good",
+  "needs": "{A} is a very strong merc; {A} is a lazy merc",
+  "when": [
+   {
+    "t": "body",
+    "u": "A",
+    "is": "strong"
+   },
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "personality",
+    "u": "A",
+    "is": "lazy"
+   }
+  ],
+  "general": "A very strong merc who hates work does it all at once to be rid of it.",
+  "effect": "{A} works more this week",
+  "does": [
+   {
+    "t": "work",
+    "who": "A",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "Ten Sacks at Once",
+    "text": "{A} had ten sacks to carry upstairs, and was far too lazy to walk ten times. He is the strongest man we have, so he took them all at once. A morning's work took him minutes.",
+    "sprites": {
+     "A": "walk"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "She Held Up the Wagon",
+    "text": "A wagon had to be unloaded before its wheel could be changed. {A} was too lazy for that, and strong enough to hold the full wagon up instead. She saved herself half a day's work.",
+    "sprites": {
+     "A": "idle"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "No Need for an Axe",
+    "text": "{A} was sent to chop down a dead tree, but the idler did not feel like swinging an axe all day. He is so strong that he simply pushed it over. The job was done before breakfast.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "She Carried the Mule",
+    "text": "A stubborn mule refused to go into the stable. {A} was too lazy to coax it for an hour, and very strong, so she picked it up and carried it in. She finished all her work early.",
+    "sprites": {
+     "A": "walk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e2078",
+  "src": "f20/93",
+  "kind": "drawn",
+  "cat": "Anybody, any week",
+  "row": "Goods lost",
+  "thing": "",
+  "star": 1,
+  "side": "bad",
+  "needs": "",
+  "when": [],
+  "general": "A silly piece of bad luck costs us some of our hats.",
+  "effect": "- hats",
+  "does": [
+   {
+    "t": "good",
+    "is": "hats",
+    "by": "down"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "men",
+    "title": "Wind on the High Bridge",
+    "text": "Our mercs were marching over a high bridge when a strong wind came up. They held on to the railing with both hands, so nobody could hold on to his hat. The hats are floating down the river now.",
+    "sprites": {
+     "all": "surprised"
+    }
+   },
+   {
+    "v": 2,
+    "who": "women",
+    "title": "Nobody Could Find a Ladder",
+    "text": "The drill went so well that our mercs all threw their hats into the air. Half of them landed on the roof, and it rained before anybody found a ladder. Those hats are ruined.",
+    "sprites": {
+     "all": "celebrate"
+    }
+   },
+   {
+    "v": 3,
+    "who": "men and women",
+    "title": "He Sat on the Hats",
+    "text": "Our mercs stopped at an inn, and put all their hats in a pile on a bench. A very fat merchant came in, did not look, and sat down on them. Most of the hats are ruined.",
+    "sprites": {
+     "all": "surprised"
+    }
+   },
+   {
+    "v": 4,
+    "who": "men and women",
+    "title": "The Goat Liked Straw",
+    "text": "Somebody left the wardrobe open, and a goat walked in. It likes straw, and our summer hats are made of it. When we heard the chewing, there were only a few hats left.",
+    "sprites": {
+     "all": "angry"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e3829",
+  "src": "f38/59",
+  "kind": "drawn",
+  "cat": "On the quest",
+  "row": "Each location",
+  "thing": "The scorched forest",
+  "star": 2,
+  "side": "good",
+  "needs": "this week's quest was at the scorched forest",
+  "when": [
+   {
+    "t": "quest_at",
+    "is": "the scorched forest"
+   }
+  ],
+  "general": "A dragon burned this forest long ago, and our squad brings home good coal from it.",
+  "effect": "+ coal",
+  "does": [
+   {
+    "t": "good",
+    "is": "coal",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "men",
+    "title": "Trapped on the Ledge",
+    "text": "In the forest that a dragon burned, the road had broken away under a coal seller. He and his cart were stuck on a ledge. Our squad pulled both up, and he shared his coal with them.",
+    "sprites": {
+     "all": "work"
+    }
+   },
+   {
+    "v": 2,
+    "who": "women",
+    "title": "Black Lines in the Rock",
+    "text": "In the scorched forest, dragon fire had burned a hillside bare. Our squad saw thick black lines in the rock, and it was good coal. They dug until evening, and brought home all they could carry.",
+    "sprites": {
+     "all": "work"
+    }
+   },
+   {
+    "v": 3,
+    "who": "men and women",
+    "title": "Hiding in the Grove",
+    "text": "An enemy patrol came by, and our squad hid in a grove that dragon fire had turned to coal. They had to wait for hours, so they filled their sacks. We have plenty of good coal now.",
+    "sprites": {
+     "all": "idle"
+    }
+   },
+   {
+    "v": 4,
+    "who": "men and women",
+    "title": "Robbers on the Ash Road",
+    "text": "Robbers stopped our squad on the ash road through the scorched forest and demanded their boots. Our mercs beat them in no time. The robbers ran, and left behind a cart full of stolen coal.",
+    "sprites": {
+     "all": "attack"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e1402",
+  "src": "f14/12",
+  "kind": "drawn",
+  "cat": "Anybody, any week",
+  "row": "Nothing but the mood: a small moment, a lovely view",
+  "thing": "",
+  "star": 1,
+  "side": "good",
+  "needs": "our Brewery stands",
+  "when": [
+   {
+    "t": "building",
+    "is": "brewery"
+   }
+  ],
+  "general": "It is a good quiet moment at our Brewery, and everybody there feels better for it.",
+  "effect": "Morale up (mercs)",
+  "does": [
+   {
+    "t": "morale",
+    "who": "mercs",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "men",
+    "title": "Warm Steam at Dawn",
+    "text": "At dawn the first kettle is boiling, and warm steam rolls out of the Brewery door. The night guards stop there on their way to bed and warm their cold hands in it.",
+    "sprites": {
+     "all": "idle"
+    }
+   },
+   {
+    "v": 2,
+    "who": "women",
+    "title": "Rain on the Brewery",
+    "text": "It is pouring outside, so a few mercs have stayed in the Brewery. They sit between the barrels with their boots off, and listen to the beer bubbling.",
+    "sprites": {
+     "all": "rest"
+    }
+   },
+   {
+    "v": 3,
+    "who": "men and women",
+    "title": "The Runaway Barrels",
+    "text": "Two old friends roll the empty barrels back to the Brewery in the evening sun. Every time one barrel gets away, they both run after it, laughing.",
+    "sprites": {
+     "all": "walk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "men and women",
+    "title": "One Mug Under the Stars",
+    "text": "It is late, and the Brewery is quiet. A few mercs sit on its doorstep under the stars, passing one mug of new beer around, and nobody wants to go to bed.",
+    "sprites": {
+     "all": "rest"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e0252",
+  "src": "f02/52",
+  "kind": "drawn",
+  "cat": "The thralls",
+  "row": "One thrall, by disposition",
+  "thing": "Devoted",
+  "star": 1,
+  "side": "bad",
+  "needs": "{A} is a devoted thrall",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "thrall"
+   },
+   {
+    "t": "disposition",
+    "u": "A",
+    "is": "devoted"
+   }
+  ],
+  "general": "A thrall who is devoted to us wants to do us a favour, and uses up far too much of our oil.",
+  "effect": "- oil",
+  "does": [
+   {
+    "t": "good",
+    "is": "oil",
+    "by": "down"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "No More Squeaking Doors",
+    "text": "The captain grumbled about a squeaking door. {A}, a thrall who is devoted to him, got up at night and oiled every door, gate and lock in the fort. Nothing squeaks now, but much of our oil is gone.",
+    "sprites": {
+     "A": "work"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "A Lamp in Every Window",
+    "text": "{A}, a thrall devoted to our company, wanted the patrol to find its way home in the dark. She lit a lamp in every window and kept them all burning until morning. It cost us a lot of oil.",
+    "sprites": {
+     "A": "idle"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "Every Sore Back",
+    "text": "The mercs came back from drill with sore backs. {A}, a thrall who is devoted to them, warmed some oil and rubbed every back in the company. They slept well, but most of our oil is gone.",
+    "sprites": {
+     "A": "work"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "Cakes for Everybody",
+    "text": "Devoted to us as she is, our thrall {A} wanted to give every merc a treat. She crept into the kitchen at night and fried a mountain of little cakes. They were good, but they took most of our oil.",
+    "sprites": {
+     "A": "talk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e4553",
+  "src": "f45/89",
+  "kind": "drawn",
+  "cat": "On the quest",
+  "row": "Each location",
+  "thing": "The wax urn galleries",
+  "star": 2,
+  "side": "good",
+  "needs": "this week's quest was at the wax urn galleries",
+  "when": [
+   {
+    "t": "quest_at",
+    "is": "the wax urn galleries"
+   }
+  ],
+  "general": "The old galleries in the marsh are full of wax, and our squad brings home candles.",
+  "effect": "+ candles",
+  "does": [
+   {
+    "t": "good",
+    "is": "candles",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "men",
+    "title": "The Guard Made of Wax",
+    "text": "A huge guard made of wax attacked our squad in the wax urn galleries. Our men held it off with torches until it melted. We made a lot of good candles from the wax.",
+    "sprites": {
+     "all": "attack"
+    }
+   },
+   {
+    "v": 2,
+    "who": "women",
+    "title": "Candles on Strings",
+    "text": "Long ago, monks made their candles in the wax urn galleries, and hundreds still hung on strings from the ceiling. Our women cut them all down and brought them home.",
+    "sprites": {
+     "all": "work"
+    }
+   },
+   {
+    "v": 3,
+    "who": "men and women",
+    "title": "They Blew Them All Out",
+    "text": "The enemy had lit a thousand candles in the wax urn galleries to call up a demon. Our squad broke in just in time and blew them out. We brought the candles home, hardly burned.",
+    "sprites": {
+     "all": "walk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "men and women",
+    "title": "Only Candles",
+    "text": "On a shelf deep in the wax urn galleries lay long bundles wrapped in cloth. Our squad was sure that they were dead bodies. They were only candles, and we brought them all home.",
+    "sprites": {
+     "all": "idle"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e1667",
+  "src": "f16/79",
+  "kind": "drawn",
+  "cat": "The factions",
+  "row": "How much a faction likes us (5 levels × 2)",
+  "thing": "Eastern Empire / hates us",
+  "star": 2,
+  "side": "bad",
+  "needs": "the Eastern Empire hates us",
+  "when": [
+   {
+    "t": "favour",
+    "f": "eastern empire",
+    "is": "hates us"
+   }
+  ],
+  "general": "The Eastern Empire hates us, writes about us to everybody, and another faction likes us less.",
+  "effect": "favour down with another faction",
+  "does": [
+   {
+    "t": "favour",
+    "f": "any",
+    "by": "down"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "men",
+    "title": "We Never Wrote It",
+    "text": "The Eastern Empire hates us, and its scribes forged a letter with our seal on it. The letter made fun of a neighbouring ruler. He believed that we wrote it, and his people like us less now.",
+    "sprites": {
+     "all": "surprised"
+    }
+   },
+   {
+    "v": 2,
+    "who": "women",
+    "title": "They Say We Are Sick",
+    "text": "The Eastern Empire hates us, and wrote to all our neighbours that our mercs carry a fever. It is a lie, but another faction shuts its doors to us now, and likes us less.",
+    "sprites": {
+     "all": "sad"
+    }
+   },
+   {
+    "v": 3,
+    "who": "men and women",
+    "title": "A Book Full of Lies",
+    "text": "The Eastern Empire hates us so much that its scholars wrote a book about us. In it we run away from every battle. Another faction has read it, and thinks less of us now.",
+    "sprites": {
+     "all": "angry"
+    }
+   },
+   {
+    "v": 4,
+    "who": "men and women",
+    "title": "The Physician's Bad Words",
+    "text": "The Eastern Empire hates us. When a neighbouring ruler fell ill, it sent him its best physician, who told him bad things about us every day. He is well again, and his people like us less.",
+    "sprites": {
+     "all": "sad"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e1860",
+  "src": "f18/74",
+  "kind": "drawn",
+  "cat": "On the quest",
+  "row": "Each location",
+  "thing": "The mirage road",
+  "star": 3,
+  "side": "good",
+  "needs": "this week's quest was at the mirage road",
+  "when": [
+   {
+    "t": "quest_at",
+    "is": "the mirage road"
+   }
+  ],
+  "general": "The squad followed an old caravan road through the desert, and brings home the silk of a lost caravan.",
+  "effect": "+ silk",
+  "does": [
+   {
+    "t": "good",
+    "is": "silk",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "men",
+    "title": "The Ghost Caravan",
+    "text": "At dusk a caravan of ghosts passed our squad on the old desert road. Our mercs followed it until it vanished, and dug in the sand there. They found the real wagons, still full of silk.",
+    "sprites": {
+     "all": "surprised"
+    }
+   },
+   {
+    "v": 2,
+    "who": "women",
+    "title": "The Grave Without Bones",
+    "text": "Our squad camped in a graveyard on the old desert road. One grave had the name of a whole caravan on it. Our women dug there, and found only silk, hidden from robbers long ago.",
+    "sprites": {
+     "all": "work"
+    }
+   },
+   {
+    "v": 3,
+    "who": "men and women",
+    "title": "The Stones Pointed Wrong",
+    "text": "On the desert road, our squad noticed that somebody had turned the waymark stones. They led straight to a robbers' den, where many lost caravans had ended. The squad beat the robbers and brought home their silk.",
+    "sprites": {
+     "all": "attack"
+    }
+   },
+   {
+    "v": 4,
+    "who": "men and women",
+    "title": "The Dune Was Gone",
+    "text": "On the old desert road our squad hid from a sandstorm behind a high dune. By morning the wind had blown the dune away. Under it stood the wagons of a lost caravan, and we have their silk.",
+    "sprites": {
+     "all": "surprised"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e1703",
+  "src": "f17/16",
+  "kind": "drawn",
+  "cat": "Work at a building",
+  "row": "Ordinary and bigger days at a job",
+  "thing": "Training Ground",
+  "star": 1,
+  "side": "bad",
+  "needs": "our Training Ground has a trainer: {A}",
+  "when": [
+   {
+    "t": "job",
+    "u": "A",
+    "is": "training ground"
+   }
+  ],
+  "general": "Our trainer has a bad day at the Training Ground, and can hardly work afterwards.",
+  "effect": "{A} works less this week",
+  "does": [
+   {
+    "t": "work",
+    "who": "A",
+    "by": "down"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "The Beginner Swung Early",
+    "text": "At the Training Ground, our trainer {A} was showing a beginner how to hold a club. The beginner swung it before he had stepped back. {A} has to sit down for most of the week.",
+    "sprites": {
+     "A": "surprised"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "A Lesson in the Rain",
+    "text": "It poured with rain, but {A}, our trainer, would not cancel the lesson at the Training Ground. Her trainees are fine. She has a fever, and is in bed for most of the week.",
+    "sprites": {
+     "A": "rest"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "This Time They Won",
+    "text": "Our trainer {A} thought his trainees were getting too sure of themselves. He told them all to attack him at once, to teach them a lesson. They won, and he is too bruised to train anyone for days.",
+    "sprites": {
+     "A": "rest"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "First in Every Lap",
+    "text": "The trainees ran too slowly for {A}, who trains them at the Training Ground. To shame them, she ran in front for every single lap. The next day she could hardly walk, and lessons were cut short.",
+    "sprites": {
+     "A": "rest"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e3409",
+  "src": "f34/36",
+  "kind": "drawn",
+  "cat": "On the quest",
+  "row": "Each location",
+  "thing": "The demon bazaar",
+  "star": 2,
+  "side": "good",
+  "needs": "this week's quest was at the demon bazaar",
+  "when": [
+   {
+    "t": "quest_at",
+    "is": "the demon bazaar"
+   }
+  ],
+  "general": "Our squad was at the demon bazaar this week, and comes home with good charms.",
+  "effect": "+ charms",
+  "does": [
+   {
+    "t": "good",
+    "is": "charms",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "men",
+    "title": "They Read Him Every Line",
+    "text": "In contract alley at the demon bazaar, a demon bet a box of charms that no human reads the small print. Our squad read him every line of it aloud. He was furious, but he handed over the charms.",
+    "sprites": {
+     "all": "talk"
+    }
+   },
+   {
+    "v": 2,
+    "who": "women",
+    "title": "A Jar of Pickles",
+    "text": "Demons can buy any spice in the world at their bazaar, but they had never tasted pickles. Our squad had one jar left from lunch. A stallholder gave them a whole box of charms for it.",
+    "sprites": {
+     "all": "talk"
+    }
+   },
+   {
+    "v": 3,
+    "who": "men and women",
+    "title": "Out of the Holding Yard",
+    "text": "Our squad broke open the holding yard at the demon bazaar and let the prisoners out. Many still wore the charms that had kept them alive in there. They gave them to our squad before they went home.",
+    "sprites": {
+     "all": "celebrate"
+    }
+   },
+   {
+    "v": 4,
+    "who": "men and women",
+    "title": "Too Hot for Demons",
+    "text": "A demon in the curio tent at the demon bazaar had a crate of holy charms, and burned his fingers whenever he touched one. He was glad to be rid of them. Our squad got them for almost nothing.",
+    "sprites": {
+     "all": "talk"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e0772",
+  "src": "f07/76",
+  "kind": "drawn",
+  "cat": "One unit's own nature",
+  "row": "What they were before",
+  "thing": "Noble",
+  "star": 1,
+  "side": "bad",
+  "needs": "{A} is a merc who was a noble",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "noble"
+   }
+  ],
+  "general": "A merc of noble birth never had to think about money, and it costs us gold.",
+  "effect": "- gold",
+  "does": [
+   {
+    "t": "gold",
+    "by": "down"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "He Never Asked the Price",
+    "text": "We sent {A} to buy oats for the horses. He grew up as a noble, and it never occurred to him to ask what they cost. The seller named a price only afterwards, and it was a very high one.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "A Round for the Whole Inn",
+    "text": "{A} ordered wine for everybody at the inn, as she always did when she was a noble. Back then the bill went to her family. This time it came to us, and we had to pay it.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "Nobody Picked It Up",
+    "text": "When {A} was a noble, a servant always walked behind him and carried his things. So he got up from the inn table and left our purse lying there. When he went back, it was gone.",
+    "sprites": {
+     "A": "sad"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "A Coach to the Market",
+    "text": "The market is a short walk from our fort. But {A} was born a noble, and nobody in her family ever went shopping on foot. She hired a coach with four horses, and paid with our gold.",
+    "sprites": {
+     "A": "idle"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e0217",
+  "src": "f02/17",
+  "kind": "drawn",
+  "cat": "One unit's own nature",
+  "row": "Body and looks",
+  "thing": "dim",
+  "star": 1,
+  "side": "good",
+  "needs": "{A} is a very dim merc",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "body",
+    "u": "A",
+    "is": "dim"
+   }
+  ],
+  "general": "A merc who is not very bright misunderstands something, and gets far more work done because of it.",
+  "effect": "{A} works more this week",
+  "does": [
+   {
+    "t": "work",
+    "who": "A",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "He Chopped Until Dark",
+    "text": "The cook told {A} to chop wood until somebody said stop, and then forgot about him. {A} is not very bright, so he simply went on until dark. He did far more work than anybody else.",
+    "sprites": {
+     "A": "work"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "Until the Floor Is White",
+    "text": "As a joke, the mercs told {A} that the grey stone floor would turn white if she scrubbed it enough. She is rather dim and believed them. She worked harder than ever, and the hall has never been so clean.",
+    "sprites": {
+     "A": "work"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "The Other Left",
+    "text": "{A} was sent to clean the stable on the left, but he is so dim that he mixes up left and right. He cleaned the wrong one, noticed it, and cleaned the other one too. Both are spotless.",
+    "sprites": {
+     "A": "surprised"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "It Was a Day Off",
+    "text": "Everybody had the day off, but {A}, never the brightest, did not understand that. She was only happy that nobody was in her way. By evening she had done a whole extra day of work.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e0697",
+  "src": "f07/1",
+  "kind": "drawn",
+  "cat": "Work at a building",
+  "row": "Ordinary and bigger days at a job",
+  "thing": "Pasture",
+  "star": 1,
+  "side": "good",
+  "needs": "our Pasture has a herder: {A}",
+  "when": [
+   {
+    "t": "job",
+    "u": "A",
+    "is": "pasture"
+   }
+  ],
+  "general": "Our herder has a good week with the animals, and the Pasture makes more than usual.",
+  "effect": "our Pasture makes more this week",
+  "does": [
+   {
+    "t": "output",
+    "is": "pasture",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man",
+    "title": "The Gap in the Henhouse",
+    "text": "A fox kept frightening our hens, and they had stopped laying. {A}, our herder, found the gap where it got in and nailed it shut. Now the Pasture has more eggs than usual.",
+    "sprites": {
+     "A": "work"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman",
+    "title": "A Calf Before Morning",
+    "text": "One of our cows had a hard birth, and {A}, the herder at our Pasture, sat up with her all night. By morning there was a healthy calf, and more milk than usual.",
+    "sprites": {
+     "A": "rest"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man",
+    "title": "Two Greedy Rams",
+    "text": "Our herder {A} noticed that two rams were pushing all the other sheep away from the feed. He gave those two their own pen. The whole flock is eating well, and the Pasture makes more this week.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman",
+    "title": "Every Sheep Got a Bath",
+    "text": "The sheep at our Pasture would not stop scratching. {A}, who herds them, washed the lice out of every single one. Their wool came off thick and clean, and there is more of it than usual.",
+    "sprites": {
+     "A": "work"
+    }
+   }
+  ]
+ },
+ {
+  "id": "e3196",
+  "src": "f32/21",
+  "kind": "drawn",
+  "cat": "Two units",
+  "row": "Two mercs, any mix that makes a good story",
+  "thing": "",
+  "star": 1,
+  "side": "bad",
+  "needs": "{A} is a merc who was a tailor; {B} is a clumsy merc",
+  "when": [
+   {
+    "t": "kind",
+    "u": "A",
+    "is": "merc"
+   },
+   {
+    "t": "past",
+    "u": "A",
+    "is": "tailor"
+   },
+   {
+    "t": "kind",
+    "u": "B",
+    "is": "merc"
+   },
+   {
+    "t": "body",
+    "u": "B",
+    "is": "clumsy"
+   }
+  ],
+  "general": "A former tailor works with fine velvet, a clumsy merc is near, and it is ruined.",
+  "effect": "- velvet",
+  "does": [
+   {
+    "t": "good",
+    "is": "velvet",
+    "by": "down"
+   }
+  ],
+  "cards": [
+   {
+    "v": 1,
+    "who": "{A} a man, {B} a man",
+    "title": "Burned Through Every Layer",
+    "text": "{A}, once a tailor, asked {B} to hold the hot iron for a moment. {B} is clumsy, and dropped it right on the folded velvet. It burned through every layer, and the velvet is ruined.",
+    "sprites": {
+     "A": "angry",
+     "B": "surprised"
+    }
+   },
+   {
+    "v": 2,
+    "who": "{A} a woman, {B} a woman",
+    "title": "Off the Stool",
+    "text": "{A}, who was a tailor, was pinning a velvet gown on {B} and told her to stand still. But {B} is clumsy, and she fell off the stool. The velvet tore from top to bottom.",
+    "sprites": {
+     "A": "surprised",
+     "B": "sad"
+    }
+   },
+   {
+    "v": 3,
+    "who": "{A} a man, {B} a woman",
+    "title": "He Stumbled Against the Window",
+    "text": "Former tailor {A} had just cut our velvet into pieces for a cloak. Clumsy {B} stumbled against the window, and it flew open. The wind blew the velvet over the wall and into the mud.",
+    "sprites": {
+     "A": "sad",
+     "B": "surprised"
+    }
+   },
+   {
+    "v": 4,
+    "who": "{A} a woman, {B} a man",
+    "title": "She Wanted to Sew Outside",
+    "text": "{A} was a tailor once, and wanted to sew in the sunny yard. {B} kindly carried the velvet out for her, but he is clumsy, and he fell into the horse trough with it. All of it is spoiled.",
+    "sprites": {
+     "A": "angry",
+     "B": "sad"
+    }
+   }
+  ]
+ },
+ {
+  "id": "n0787",
+  "kind": "small",
+  "cat": "Our name and the factions",
+  "row": "Favour is back over 10: they give us work again",
+  "thing": "Western Kingdom",
+  "star": 2,
+  "does": [],
+  "cards": [
+   {
+    "src": "o18/16",
+    "who": "nobody named",
+    "title": "Back on the King's List",
+    "text": "The King of the Western Kingdom had crossed us off the list of companies he hires. Today a knight politely showed us the new list. The King likes us again, and we are back on it.",
+    "sprites": {
+     "all": "idle"
+    }
+   }
+  ]
+ },
+ {
+  "id": "n0004",
+  "kind": "small",
+  "cat": "People come and go",
+  "row": "A captive agrees to join us as a merc",
+  "thing": "",
+  "star": 2,
+  "does": [],
+  "cards": [
+   {
+    "src": "o01/5",
+    "who": "{A} a man, our captive until today",
+    "title": "Advice from the Cell Window",
+    "text": "{A} watched our drills from his cell window and shouted advice at the mercs every day. It was good advice, so the captain offered him a place. He is a free merc of ours now.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "src": "o01/6",
+    "who": "{A} a woman, our captive until today",
+    "title": "A Surprise for the Guards",
+    "text": "{A} has agreed to leave her cell and fight for us as a free merc. Then she showed the guards the window bar she had secretly loosened. They were very embarrassed, and went to mend it.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "src": "o05/95",
+    "who": "{A} a man, our captive until today",
+    "title": "He Shouted for Help",
+    "text": "The night guard choked on his supper, and only {A} saw it, from inside his cell. He shouted until help came. In the morning the captain offered him his freedom and a place with us, and he took it.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "src": "o05/96",
+    "who": "{A} a woman, our captive until today",
+    "title": "Nobody Came for Her",
+    "text": "{A} sat in our cells and waited for her old band to come and free her. Nobody ever came. Today she stopped waiting, and agreed to fight for us as a free merc.",
+    "sprites": {
+     "A": "idle"
+    }
+   },
+   {
+    "src": "o06/39",
+    "who": "{A} a man, our captive until today",
+    "title": "No More Bars Between Them",
+    "text": "{A} sat in our cells and played cards with the guards through the bars every night. Now he has agreed to fight for us as a free merc, and he plays at their table.",
+    "sprites": {
+     "A": "leisure"
+    }
+   },
+   {
+    "src": "o06/40",
+    "who": "{A} a woman, our captive until today",
+    "title": "She Needed No Time",
+    "text": "The captain offered {A} a place with us, and she asked for a day to think. He had not even reached the stairs when she shouted yes. She is a free merc now.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "src": "o08/3",
+    "who": "{A} a man, our captive until today",
+    "title": "Comparing Bruises",
+    "text": "{A} was our captive until today, and has agreed to fight for us. At supper he sat down beside the merc who caught him, and they compared the bruises they had given each other.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "src": "o08/4",
+    "who": "{A} a woman, our captive until today",
+    "title": "A Knock at Midnight",
+    "text": "Our captive {A} got out of her cell last night, but she did not run away. She knocked on the captain's door and asked to fight for us. She is one of our mercs now.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "src": "o10/29",
+    "who": "{A} a man, our captive until today",
+    "title": "A Seat at the Table",
+    "text": "The captain asked {A} to fight for us every day, and he always said no. But every night he heard the mercs laughing at supper. Today he said yes, and sat down with them.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "src": "o10/30",
+    "who": "{A} a woman, our captive until today",
+    "title": "A Deal Through the Bars",
+    "text": "The captain wanted {A} to fight for us, and she bargained with him through the bars of her cell all afternoon. She walked out a free merc, on exactly the terms she had asked for.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "src": "o14/73",
+    "who": "{A} a man, our captive until today",
+    "title": "His Own Sword Back",
+    "text": "The captain opened {A}'s cell and held out the sword we had taken from him. He said that {A} could fight for us as a free man. {A} took the sword and agreed.",
+    "sprites": {
+     "A": "idle"
+    }
+   },
+   {
+    "src": "o14/74",
+    "who": "{A} a woman, our captive until today",
+    "title": "She Kept Her Promise",
+    "text": "{A}, our captive, promised to fight for us if anybody here could beat her at wrestling. It took our best wrestler an hour. She laughed, shook hands, and is a free merc of ours now.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   },
+   {
+    "src": "o16/72",
+    "who": "{A} a man, our captive until today",
+    "title": "First of All, a Bath",
+    "text": "{A} has agreed to leave his cell and fight for us as a free merc. The captain asked if he needed anything. He asked for a hot bath, and stayed in it for an hour.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "src": "o16/73",
+    "who": "{A} a woman, our captive until today",
+    "title": "The Healer Came Every Night",
+    "text": "{A} had a bad fever in our cells, and our healer sat with her every night until it was gone. She had not expected that from us. Today she agreed to fight for us as a free merc.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "src": "o18/26",
+    "who": "{A} a man, our captive until today",
+    "title": "He Read the Pay Book",
+    "text": "{A}, our captive, did not believe that we pay our mercs fairly. The captain brought the pay book to his cell, and he read every page. Then he agreed to fight for us.",
+    "sprites": {
+     "A": "talk"
+    }
+   },
+   {
+    "src": "o18/27",
+    "who": "{A} a woman, our captive until today",
+    "title": "Her Horse Was Well",
+    "text": "{A} sat in our cell and worried about her horse. Today a guard told her that we had fed and brushed it every day. That decided it, and she agreed to fight for us.",
+    "sprites": {
+     "A": "celebrate"
+    }
+   }
+  ]
+ },
+ {
+  "id": "n0444",
+  "kind": "small",
+  "cat": "Quests and raids",
+  "row": "The first time we beat each enemy",
+  "thing": "Demons",
+  "star": 3,
+  "does": [],
+  "cards": [
+   {
+    "src": "o08/20",
+    "who": "our squad, nobody named",
+    "title": "Every Plate Was Used",
+    "text": "The squad has beaten demons for the first time. Nobody here had been sure that they would all come back. The cook had set out a plate for each of them anyway, and tonight every plate was used.",
+    "sprites": {
+     "all": "celebrate"
+    }
+   }
+  ]
+ },
+ {
+  "id": "n0138",
+  "kind": "small",
+  "cat": "The fort grows",
+  "row": "A building grows a step",
+  "thing": "Laundry",
+  "star": 1,
+  "does": [],
+  "cards": [
+   {
+    "src": "o02/97",
+    "who": "nobody named",
+    "title": "Split Trousers",
+    "text": "Our Wash House is a Tailor Room now. The first merc through the door had split his trousers at drill. He sat there wrapped in a tablecloth while they were sewn.",
+    "sprites": {
+     "all": "idle"
+    }
+   },
+   {
+    "src": "o12/9",
+    "who": "nobody named",
+    "title": "He Saluted Everybody",
+    "text": "Our new Outfitters dresses every merc like a captain. The new guard at the gate could not tell who was in charge anymore, so he saluted every one of them, just to be safe.",
+    "sprites": {
+     "all": "walk"
+    }
+   },
+   {
+    "src": "o17/52",
+    "who": "nobody named",
+    "title": "The Neatest Seam",
+    "text": "Our Wash House has grown into a Tailor Room, and the mercs all tried their hand at sewing. The neatest seam came from the big one with the broken nose.",
+    "sprites": {
+     "all": "idle"
+    }
+   }
+  ]
+ },
+ {
+  "id": "n0534",
+  "kind": "small",
+  "cat": "People come and go",
+  "row": "A captive becomes a thrall, by disposition",
+  "thing": "Dramatic",
+  "star": 1,
+  "does": [],
+  "cards": [
+   {
+    "src": "o10/4",
+    "who": "{A} a man, our captive until today",
+    "title": "He Clung to the Door",
+    "text": "{A} is a thrall now, and thralls have to work. He never had to in his cell, so he clung to its door, wailing dramatically, until the guard pulled him out by his chain.",
+    "sprites": {
+     "A": "sad"
+    }
+   },
+   {
+    "src": "o10/5",
+    "who": "{A} a woman, our captive until today",
+    "title": "She Fainted Until Supper",
+    "text": "{A}, always dramatic, fainted when the thrall's collar closed around her neck today. The guard said that only thralls who could stand would get supper. She got up at once, and joined the line.",
+    "sprites": {
+     "A": "rest"
+    }
+   }
+  ]
+ },
+ {
+  "id": "n0652",
+  "kind": "big",
+  "cat": "Two factions start a conflict or an alliance",
+  "row": "Two factions start a conflict or an alliance",
+  "thing": "Western Kingdom + Orc Horde + military alliance",
+  "star": 3,
+  "does": [
+   {
+    "t": "gold",
+    "by": "up"
+   }
+  ],
+  "cards": [
+   {
+    "src": "o13/68",
+    "who": "nobody named",
+    "title": "We Won Their Tournament",
+    "text": "The Western Kingdom and the Orc Horde will fight side by side from now on, and held a great tournament to get to know each other. Our mercs entered too. They beat both sides and won the purse.",
+    "sprites": {
+     "all": "celebrate"
+    }
+   }
+  ]
+ },
+ {
+  "id": "p0029",
+  "tier": 16,
+  "land": "NW",
+  "kind": "faction",
+  "title": "A Day Behind the Hunters",
+  "text": "The best hunters alive say that we are better. So at the great hunt of the Wolfkin Tribes, they made us start a day late to be fair. We still won, and the prize was a relic.",
+  "sprites": {
+   "all": "celebrate"
+  }
+ },
+ {
+  "id": "p0104",
+  "tier": 15,
+  "land": "NE",
+  "kind": "other",
+  "title": "A Bear in the Theatre",
+  "text": "Two travelling theatres came to the same forest town, both with a play about us. One leader let a bear loose during the other's show. The angry townspeople brought us the culprit, who is now our prisoner.",
+  "sprites": {
+   "all": "idle"
+  }
+ }
+]

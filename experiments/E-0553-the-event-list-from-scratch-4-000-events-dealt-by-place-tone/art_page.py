@@ -1,0 +1,31 @@
+"""The page "How the event art is written" (the proposal of 2026-12-23): python3 art_page.py OUTDIR -> index.html and img/*.webp"""
+import html, json, os, sys
+from PIL import Image
+import art_table as T
+out = sys.argv[1]; os.makedirs(out + '/img', exist_ok=True); h = html.escape
+S = {k: (e, c) for k, e, c in T.stories('pilot1')}; R = {r['id']: r for r in T.load(T.T + 'pilot1.jsonl')}
+EV = '/home/irvan/airaider/assets/v5/public/img/events/'
+def img(name, src):
+    p = f'{out}/img/{name}.webp'
+    if not os.path.exists(p): im = Image.open(src).convert('RGB'); im.thumbnail((1200, 800)); im.save(p, quality=84)
+    return f'img/{name}.webp'
+TONE = {'slice': 'Slice of life', 'middle': 'Middle', 'hot': 'Hot'}
+def text(k):
+    e, c = S[k]; t = c['text']
+    for a, n in R[k]['names'].items(): t = t.replace('{' + a + '}', n)
+    return t
+def card(k):
+    src = f'raw/pics/ar-{k}.png'
+    if not os.path.exists(src): return ''
+    return f'<figure><a href="{img(k, src)}"><img src="{img(k, src)}" alt="{h(S[k][1]["title"])}" loading="lazy"></a><figcaption><b>{h(S[k][1]["title"])}</b> <i>{TONE[R[k]["tone"]]}</i><p>{h(text(k))}</p></figcaption></figure>'
+def old(name, src, cap): return f'<figure><img src="{img(name, src)}" alt="{h(cap)}" loading="lazy"><figcaption>{cap}</figcaption></figure>'
+def row(k):
+    r = R[k]; f = lambda n, v: f'<tr><th>{n}</th><td>{v}</td></tr>'
+    return '<table>' + f('Tone', TONE[r['tone']]) + f('Place', h(r['place'])) + f('People', '<br>'.join(h(f"{p[0]}: {p[1]} {p[2]}, {p[3]}. {p[4][0].upper() + p[4][1:]}. {p[5][0].upper() + p[5][1:]}. {p[6][0].upper() + p[6][1:]}.") for p in r['people'])) + f('Mood', h(r['mood'])) + f('Hour, light', h(r['hour'])) + f('View', h(r['view'])) + '</table>'
+page = open('art_page.html').read()
+for k, v in {'FOUR1': ''.join(card(f'e2078-{i}') for i in (1, 2, 3, 4)), 'FOUR2': ''.join(card(f'e0697-{i}') for i in (1, 2, 3, 4)),
+             'SEVEN': ''.join(card(k) for k in ('e3964-3', 'n0004-7', 'n0534-1', 'e3829-1', 'n0652-1', 'n0444-1', 'n0787-1')), 'ROWPIC': card('e0697-4'), 'ROW': row('e0697-4'),
+             'OLD1': old('old1', EV + 'MT-021-t1.webp', '<b>December 13 to 17.</b> The set in the game now.'),
+             'WAYA': old('waya', 'raw/pics/ap-11A.png', '<b>A.</b> The AI writes the moment and the exact place.'), 'WAYB': old('wayb', 'raw/pics/ap-11B.png', '<b>B.</b> Only the story text.'),
+             'WAYD': old('wayd', 'raw/pics/ap-11D.png', '<b>C with a plain place.</b> Story text, plus place, people, mood, hour and view. Your pick.')}.items(): page = page.replace('<!--' + k + '-->', v)
+open(out + '/index.html', 'w').write(page); print(len(page), sorted(os.listdir(out + '/img')))
