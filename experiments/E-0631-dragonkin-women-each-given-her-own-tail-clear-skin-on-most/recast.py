@@ -6,7 +6,7 @@ A = sys.argv; sys.argv = ['x', 'dragonkin-woman', 'merc']; sp = importlib.util.s
 R = {x['id']: x for f in ROWS for x in json.load(open(f))}; L = {x['id']: x for f in BAT for x in json.load(open(f))}; assert set(R) == set(L); DR = json.load(open(H + '/drawn.json'))
 C = json.load(open(H + '/cast.json')); assert set(C) == set(R), set(C) ^ set(R)
 job = lambda i: i.rsplit('-', 1)[0]
-GOAL = dict(type={'smooth': 79, 'fins': 55, 'blade': 49, 'flame or crystal': 36, 'spikes': 36, 'eastern': 31, 'spade': 18}, thickness={'slim': 170, 'medium': 116, 'thick': 18}, skin={'clear': 213, 'faint': 76, 'patch': 15}); NEW = list(R)
+GOAL = dict(type={'smooth': 95, 'spikes': 65, 'plates': 45, 'crest': 30, 'eastern': 32, 'flame or crystal': 30, 'fins': 7}, thickness={'medium': 42, 'thick': 262}, skin={'clear': 213, 'faint': 76, 'patch': 15}); NEW = list(R)
 def count():
     for k, g in GOAL.items(): n = collections.Counter(x[k] for x in C.values()); print(k, {q: (n[q], v) for q, v in g.items()}, set(n) - set(g))
     q = collections.Counter((job(i), C[i]['type']) for i in R); print('three in a job', [k for k, v in q.items() if v > 2]); t = collections.Counter(x['tail'] for x in C.values()); print('same tail', [(k, v) for k, v in t.items() if v > 1]); print('tail words', collections.Counter(len(x['tail'].split()) for x in C.values()))
@@ -56,5 +56,13 @@ def swap(files, new):
         ind = 1 if s.startswith('[\n {') else 0; o = json.dumps(d, indent=ind, ensure_ascii=False); o += '\n' if s.endswith('\n') else ''; assert json.dumps(json.loads(s), indent=ind, ensure_ascii=False) + ('\n' if s.endswith('\n') else '') == s, ('format', f)
         if o != s: open(f, 'w').write(o)
     assert hit == len(new), (hit, len(new))
+def retail():
+    """second round, after the first `save`: "most of the tails look like devil tails not dragon tails" (the designer). cast-1.json = the first, slim tails; each phrase is swapped where it stands in bodyText."""
+    O = json.load(open(H + '/cast-1.json')); new = {}
+    for i in R:
+        a, b = O[i]['tail'], C[i]['tail']; t = R[i]['bodyText']
+        assert (O[i]['skin'], O[i]['scales']) == (C[i]['skin'], C[i]['scales']), i
+        if b not in t: assert t.count(a) == 1, i; new[i] = dict(bodyText=t.replace(a, b))
+    swap(ROWS, new); print('tails swapped', len(new))
 def save(): G = got(); swap(ROWS, {i: x['row'] for i, x in G.items()}); swap(BAT, {i: dict(look=look(i)) for i in R}); print('saved')
-if __name__ == '__main__': {'count': count, 'write': write, 'check': check, 'save': save}[sys.argv[1]]()
+if __name__ == '__main__': {'count': count, 'write': write, 'check': check, 'save': save, 'retail': retail}[sys.argv[1]]()

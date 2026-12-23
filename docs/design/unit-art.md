@@ -227,17 +227,17 @@ Three hundred people of one race must be told apart at a glance, so each table s
 
 | Tail | Men | Women |
 |---|---|---|
-| spikes or plates along the top | 30 | 12 (small ones) |
-| blade, horn or hook tip | 14 | 16 |
-| flame, crystal, ice or glowing tip | 12 | 12 |
-| a fin along the top, or a fan of fins at the tip | 10 | 18 |
-| eastern: long, with a fur tuft or mane | 10 | 10 |
-| smooth | 10 | 26 |
+| spikes, plates or a crest along the top | 30 | 45 (spikes 19, plates 15, crest 11) |
+| blade, horn or hook tip | 14 | 0 |
+| flame, crystal, ice or glowing tip | 12 | 11 |
+| a fin along the top, or a fan of fins at the tip | 10 | 2 (only women of water) |
+| eastern: long, with a fur tuft or mane | 10 | 11 |
+| smooth | 10 | 31 (smooth scales) |
 | ridged like a crocodile | 8 | 0 |
-| spade or arrow tip | 6 | 6 |
-| **Thickness** (follows four games, pt 2096): slim / medium / thick | 13 / 71 / 16 | 56 / 38 / 6 |
+| spade or arrow tip | 6 | 0 |
+| **Thickness** (follows four games, pt 2096): slim / medium / thick | 13 / 71 / 16 | all heavy, thick at the base |
 
-- **Never** a club or spiked ball tip ("its going to be really weird on anthros") and never a short fat tail (pt 2087). The women's are long and clearly scaled, so she reads as a dragon and not a demon.
+- **Never** a club or spiked ball tip ("its going to be really weird on anthros") and never a short fat tail (pt 2087). **A woman's tail reads as a dragon's, never a devil's** (pt 2116: "most of the tails look like devil tails not dragon tails"): every phrase says "dragon tail", heavy or thick at the base, and covered in scales ("a thick plum dragon tail covered in scales, its heavy tip burning with pink flame"); no slim tail, no spade, arrow, hook or blade tip on her. The first round's slim tails (E-0631) were drawn as a devil's.
 - **Women's skin:** "many has scales on their skins/necks, those should not be too many", "or make it much less noticable" (pt 2083). Of 100 women: 70 clear skin with no scales, 25 a faint touch in one place (the temples or the hands) close to her skin colour, 5 one clear patch on a shoulder or forearm. None on the neck or chest.
 - **What stays:** the approved heads and horns of the men; the women's horns, colours, clothes and concepts ("the concepts look fine").
 
