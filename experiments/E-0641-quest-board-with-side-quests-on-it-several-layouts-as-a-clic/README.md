@@ -2,11 +2,11 @@
 id: E-0641
 title: Quest board with side quests on it: several layouts as a clickable mock (v6 screens)
 date: 2026-12-23
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Where do the side quests go on the quest board, so they read at a glance beside the accepted posters?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: "As notes stacked above the map in the right column (at most four), each with its requester's name; the squad screen has none, a small window over the board fills them."
+decisions: [D-1103]       # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -41,3 +41,5 @@ The accepted quest board (E-0615, `quest-1`, `quest-3`, `quest-4`) has only ques
 **Round 3, assignment, mock only** (`mock/assign.js`, panels cut from the accepted `quest-2`): 1, a window over the board with whoever can do it; 2, the side quests stacked under the quest's notice on the squad screen, the unit selector lighting who fits the picked one. A third, a whole screen for each side quest, was mostly empty and dropped before showing. Waits for the designer.
 
 **Round 3 accepted** (point 2172): `Q4-f` is `screens/quest-4-complications.jpg`; assignment goes on with mock 2, beside the squad. **Next:** draw it as an edit of the accepted `quest-2-assignment.jpg` (new left column, lit cards in the selector), the rest kept.
+
+**Assignment dropped** (point 2173): the squad screen has nothing of side quests, as in v5; `quest-2-assignment.jpg` stays. A side quest is filled from the small window over the board (mock 1).
