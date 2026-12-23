@@ -1,0 +1,6 @@
+// Clicks through the drawn pictures, then back to a mock. Usage: look-shot.cjs <out dir>
+const path = require('path'), src = require('fs').readFileSync(path.join(__dirname, 'shot.cjs'), 'utf8'), { chromium } = require(src.match(/require\('([^']*playwright[^']*)'\)/)[1]);
+(async () => { const b = await chromium.launch({ executablePath: src.match(/executablePath: '([^']+)'/)[1] }), p = await b.newPage({ viewport: { width: 1600, height: 1100 } }), errs = [];
+  p.on('pageerror', e => errs.push(e.message)); await p.goto('file://' + path.join(__dirname, 'index.html'), { timeout: 20000 });
+  for (const w of ['farm', 'smithy']) { await p.click(`[data-b2=${w}]`); for (const l of await p.locator('[data-look]').all()) { await l.click(); await p.waitForTimeout(250); console.log(await p.evaluate(() => { const i = document.querySelector('.pic'); return i.getAttribute('src') + ' ' + i.naturalWidth; })); } }
+  await p.screenshot({ path: process.argv[2] + '/look.png' }); await p.click('[data-lay2=A]'); await p.click('[data-b2=museum]'); console.log('mock back', await p.locator('.pic').count(), await p.locator('[data-b2=museum][aria-pressed=true]').count()); console.log('errors', errs); await b.close(); })();

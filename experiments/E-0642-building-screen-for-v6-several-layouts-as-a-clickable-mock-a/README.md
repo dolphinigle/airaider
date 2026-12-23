@@ -59,3 +59,5 @@ Eight pictures: four ways to show the same twelve squares (four across, three de
 2. **Little models on steps:** each square a chunky box with a small scene, standing on three stone steps.
 3. **Framed on the wall:** a carved lattice seen straight on, each opening a window into its scene.
 4. **Open cells:** three terraces or galleries, cut away like a doll house, a worker in each cell.
+
+**Drawn** (2 min 35 s for the eight, four at a time). Haiku on 2x crops: all eight hold the twelve squares with the prompt's contents in order, same goods alike, the empty and the wild square clear, four workers each in their own square, no lettering. Way by way: 1 the room shows clearly around the grid, the front row a little larger; 2 each square a model of its own, the steps cover most of the room and the smithy's boxes are dark; 3 the clearest grid, the room only at the margins, "reads more as a picture gallery"; 4 the most room-like, but its cells are arched, not square, and the stairs and waterfalls clutter. In `1-floor-farm` the elf woman could read young, so she was drawn again as a grown woman (`1-floor-farm-b`).
