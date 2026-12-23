@@ -84,3 +84,9 @@ Eight pictures: four ways to show the same twelve squares (four across, three de
 
 - **Layers:** the bed with its good; the worker; a low piece of the same good in front of the feet (`kit3-front-*`: cabbages and carrots, a wheat sheaf, an apple basket, iron bars, a toolbox), at most 11.5% of the bed high, so it hides feet and shins only (round 6's first try hid some to the thigh). In a farm bed with nobody, a second row of it fills the corner.
 - **Quality:** every bed drawn alone at 1254 px from its round 5 cut-out as the reference (`compose-kit3.py`, `draw-sq.sh`), against about 360 px before. The backdrops were drawn again too, but the tool gives 1672 x 941 at most, so they are enlarged to 1920 by code. The page holds each piece in two sizes, shrunk and sharpened by code, since the browser shrinks them badly. Edge strength on the same crop, round 5 to round 6: farm at 50 beds 43.7 to 57.5, at 12 36.2 to 50.9; smithy 35.8 to 43.2 and 26.6 to 34.6.
+
+**The designer on round 6** (point 2192): "anyways i think overall this seems to work. but the proportion is whack. i think you should enlarge the worker by a lot, OR, make the workplaces scale better? they look like ants now. especialy the smithy ones" / "remove the foreground thing, doesnt work".
+
+## Round 7: workers near a bed's height, no layer in front
+
+The front pieces are gone. Every worker is drawn at one scale (before, each was fitted into the corner, so wide sprites shrank most); a standing worker is 0.9 of a bed, from about 0.4. Buttons try 0.7, 0.9 and 1.1. Haiku by eye at 24 beds: at 0.9 a worker is about 1.2 furnaces and the wheat 1.1 workers, anvil at 40% of a worker, the cabbages still too large (a third of a worker); at 1.1 workers reach over the next bed. At 0.7 the smithy looks most natural to it, the farm at 0.9.
