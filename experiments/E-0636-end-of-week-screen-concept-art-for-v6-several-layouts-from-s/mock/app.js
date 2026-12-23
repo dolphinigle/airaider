@@ -55,7 +55,10 @@ function cause(t) { // why it runs out, in pictures
 const trouble = (t, i, say1) => `<article class="tr pop ${soft(t) ? 'soft' : ''}" style="--i:${i + 3}"><div class="row"><span class="${t.left <= 0 ? 'none' : ''}">${gi(t.good, 'l')}</span><div class="big2 ${soft(t) ? 'amber' : 'down'}">${t.left <= 0 ? '0' : left(t.left, 30)}</div><div class="made"><div class="gauge" style="height:12px"><i style="width:${Math.min(100, t.made / t.ask * 100)}%;background:#6db35f"></i></div><span>${t.made} <span class="dim">/ ${t.ask}</span></span></div><span class="sp row" style="gap:9px">${cause(t)}</span></div>${say1}</article>`;
 const mini = (g, l) => `<span class="chip">${gi(g, 's')}${l <= 0 ? '<b class="down">0</b>' : left(l, 20)}</span>`;
 const well = (r, t) => { const l = Object.entries(r.low).filter(([, x]) => x.left <= 12).sort((a, b) => a[1].left - b[1].left).slice(0, 4); return l.length || t.calm ? `<div class="panel pop">${l.length ? `<div class="row wrapr" style="gap:9px">${l.map(([g, x]) => mini(g, x.left)).join('')}</div>` : ''}${say(t.calm)}</div>` : ''; };
-const card = (x, w, i) => { const u = U(x.u); return `<div class="card pop" style="--cw:${w}px;--lf:${w < 90 ? 18 : 23}px;--r:${rar(u)};--i:${i}"><img class="p" src="img/u/${x.u}.webp" alt="${u.n}"><span class="lv">${up}Lv ${x.lvl}</span></div>`; };
+const sk = (k, w = 30) => { const n = SK[k.s] || k.s; return `<span class="sk"><img src="img/s/${n}.webp" alt="${n}" title="${n}" style="width:${w}px;height:${w}px"><b>${k.lvl}</b></span>`; };
+// a level-up: the new level, and every skill that rose with it; a skill that rose alone stands in a row of small faces below
+const card = (x, w, i) => { const u = U(x.u); return `<div class="card pop" style="--cw:${w}px;--lf:${w < 80 ? 17 : w < 100 ? 18 : w < 120 ? 21 : 23}px;--r:${rar(u)};--i:${i}"><img class="p" src="img/u/${x.u}.webp" alt="${u.n}"><span class="lv">${up}Lv ${x.lvl}</span><span class="sks">${x.skills.map(k => sk(k, w < 100 ? 24 : 32)).join('')}</span></div>`; };
+const skillRow = x => `<span class="row" style="gap:7px" data-drop>${face(x.u, 54, '', { lvl: false })}${x.skills.map(k => `<span class="sk lone">${up}<img src="img/s/${SK[k.s] || k.s}.webp" alt="${k.s}" title="${k.s}"><b>${k.lvl}</b></span>`).join('')}</span>`;
 const next = '<button class="next" id="next">Next Week</button>';
 const top = r => `<div class="top"><b>Week <span class="no">${r.week}</span></b></div>`;
 const stuckOne = x => { const t = U(x.u).thrall; return `<div class="row stuck" data-drop>${face(x.u, 54, 'lock')}${t ? I.terror(26) : I.mood(26)}<span><b class="down">${Math.floor(x.has)}</b> <span class="dim">/ ${x.need}</span></span>${x.why === 'beds' ? (t ? '' : I.bed(28)) : x.why === 'control' ? I.control(28) : `<span class="none">${gi(x.why, 's')}</span>`}</div>`; };
@@ -71,7 +74,7 @@ function talk(r) {
   if (r.prestige.prize) put('prize', all, by('prize'), 'happy');
   if (r.control && r.control.ratio < 1) put('control', r.control.masters.filter(i => !U(i).sick), () => SAY_JOB.control, 'serious');
   if (T) { const at = G.s.units.filter(u => u.job === T.wp && !u.sick).map(u => u.id); put('short', at.length ? at : all, by(T.left <= 0 ? 'out' : 'short'), 'serious', l => l.replace('{g}', T.good)); }
-  if (r.ups.length) put('level', r.ups.map(x => x.u), by('level'), 'happy');
+  if (r.ups.length || r.skillUps.length) put('level', (r.ups.length ? r.ups : r.skillUps).map(x => x.u), by('level'), 'happy');
   const done = r.captives && r.captives.list.find(c => c.done >= c.need && c.gain > 0); if (done) put('trained', [r.captives.handler], () => SAY_JOB.trained, 'happy', l => l.replace('{c}', done.n));
   if (r.stuck.length && h('held?') % 3) put('held', r.stuck.map(x => x.u), by('held'), 'serious');
   if (r.gold.record || r.gold.net > 330) put('gold', mercs, by('goldUp'), 'happy'); else if (r.gold.net < -150) put('gold', mercs, by('goldDown'), 'serious');
@@ -89,9 +92,9 @@ function captivePanel(r, t) {
   return all.length ? `<section class="panel pop" style="--i:4"><div class="row" style="gap:14px;align-items:start">${all.slice(0, 5).join('')}</div>${say(t.trained)}</section>` : '';
 }
 function screen(r) {
-  const t = talk(r), n = r.ups.length, w = n <= 4 ? 140 : n <= 8 ? 116 : n <= 12 ? 92 : 78, st = r.stuck.slice(0, 6), th = G.kind === 'thrall', all = r.trouble.filter(x => x.kind === 'good'), T = all.slice(0, th ? 2 : 4), rest = all.slice(T.length), close = r.soon.slice(0, 8);
+  const t = talk(r), n = r.ups.length, w = n <= 3 ? 140 : n === 4 ? 128 : n === 5 ? 100 : n <= 10 ? 92 : 78, st = r.stuck.slice(0, 6), th = G.kind === 'thrall', all = r.trouble.filter(x => x.kind === 'good'), T = all.slice(0, th ? 2 : 4), rest = all.slice(T.length), close = r.soon.slice(0, 8);
   return `${top(r)}<div class="A"><div class="col">${goldPanel(r, t)}<section class="panel pop" style="--i:1">${pre(r)}${say(t.prize)}</section>${total(r)}</div>
-  <div class="col">${n ? `<section class="panel pop glow" style="--i:2"><div class="row wrapr" style="gap:12px;align-items:start;justify-content:center">${r.ups.map((x, i) => card(x, w, i + 3)).join('')}</div>${say(t.level)}</section>` : ''}
+  <div class="col">${n || r.skillUps.length ? `<section class="panel pop glow" style="--i:2">${n ? `<div class="row wrapr" style="gap:12px;align-items:start;justify-content:center">${r.ups.map((x, i) => card(x, w, i + 3)).join('')}</div>` : ''}${r.skillUps.length ? `<div class="row wrapr lones">${r.skillUps.slice(0, 6).map(skillRow).join('')}</div>` : ''}${say(t.level)}</section>` : ''}
     ${close.length ? `<section class="panel pop" style="--i:3" data-drop><div class="row wrapr" style="gap:16px;justify-content:center">${close.map(x => `<span class="near">${face(x.u, 60)}<i><b style="width:${x.xp}%"></b></i></span>`).join('')}</div></section>` : ''}
     ${st.length ? `<section class="panel pop" style="--i:4"><div class="stucks">${st.map(stuckOne).join('')}</div>${say(t.held)}</section>` : ''}</div>
   <div class="col">${th ? controlPanel(r, t) + captivePanel(r, t) : ''}${T.length ? T.map((x, i) => trouble(x, i, i ? '' : say(t.short))).join('') : well(r, t)}${rest.length ? `<div class="row wrapr" style="gap:9px">${rest.map(x => mini(x.good, x.left)).join('')}</div>` : ''}<div style="margin-top:auto;text-align:right">${next}</div></div></div>`;
@@ -107,7 +110,7 @@ function draw(still) {
   const r = G.s.report, m = r.moment && ackd !== r.week;
   const pics = h => h.replace(/img\/[bugcsn]\/[\w-]+\.webp/g, p => (window.PICS || {})[p] || p); // the page ships its pictures in pics.js
   stage.innerHTML = pics(`<div class="fort"></div>${view === 'paper' ? paper() : screen(r)}${m && view === 'week' ? `<button class="moment" id="moment"><img src="img/c/${r.moment.u}.webp" alt=""><b>${U(r.moment.u).n}</b><b>${up}Lv ${r.moment.lvl}</b></button>` : ''}`);
-  for (const c of stage.querySelectorAll('.col')) { const d = [...c.querySelectorAll('[data-drop]')]; while (d.length && c.scrollHeight > c.clientHeight + 2) d.pop().remove(); for (const p of c.querySelectorAll('.panel')) if (p.querySelector('.stucks') && !p.querySelector('.stuck')) p.remove(); } // a crowded week drops its least important rows
+  for (const c of stage.querySelectorAll('.col')) { const d = [...c.querySelectorAll('[data-drop]')]; while (d.length && c.scrollHeight > c.clientHeight + 2) { d.pop().remove(); MOCK.dropped = (MOCK.dropped || 0) + 1; } for (const p of c.querySelectorAll('.panel')) if (p.querySelector('.lones') && !p.querySelector('.lones .row') && !p.querySelector('.card')) p.remove(); else if (p.querySelector('.stucks') && !p.querySelector('.stuck')) p.remove(); } // a crowded week drops its least important rows
   document.querySelectorAll('[data-view],[data-kind]').forEach(b => b.setAttribute('aria-pressed', b.dataset.view ? b.dataset.view === view : b.dataset.kind === kind));
   if (still) stage.querySelectorAll('.pop').forEach(e => e.classList.remove('pop'));
 }
