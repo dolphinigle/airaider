@@ -514,4 +514,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0633](E-0633-mid-quest-interface-concept-art-for-v6-the-quest-pictures-wi/) | Mid-quest interface concept art for v6: the quest pictures with their HUD | lab | done | works: the mid-quest screen as seven final pictures (pts 2126, 2128): layout C, tabs for the boosted and hampered mercs, the check past a line, the boss intro, two freeze frames, the cut-in band, a bubble at important moments | 2026-12-23 |
 | [E-0634](E-0634-walk-work-and-attack-made-smooth-from-two-drawings-each/) | Walk, work and attack made smooth from two drawings each | lab | running |  | 2026-12-23 |
 | [E-0635](E-0635-v6-pose-rules-idle-and-work-drafted-from-the-concept-art-tri/) | v6 pose rules, idle and work: drafted from the concept art, tried on ten units | lab | running |  | 2026-12-23 |
+| [E-0636](E-0636-end-of-week-screen-concept-art-for-v6-several-layouts-from-s/) | End-of-week screen concept art for v6: several layouts from scratch | lab | running |  | 2026-12-23 |
 <!-- index:end -->
