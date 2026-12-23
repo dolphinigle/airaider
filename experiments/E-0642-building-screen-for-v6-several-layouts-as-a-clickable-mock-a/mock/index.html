@@ -9,12 +9,13 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><div class="seg" id="lay"></div><div class="seg" id="bld"></div><div class="tools"><button id="reset">Start over</button><button id="full">Full screen</button></div></header>
-<main id="wrap"><div id="stage"></div></main>
-<p class="note">Pick a good, then click or drag over tiles to paint them. Workers, toggles, Auto, tiles and upgrades all work. The goods, yields and prices are v5's; the stocks and people are made up. The pictures are stand-ins.</p>
+<header><div class="seg" id="ideas" aria-label="tile ideas"></div><div class="seg" id="lay" aria-label="layouts"></div><div class="seg" id="bld" aria-label="buildings"></div><div class="tools"><button id="reset">Start over</button><button id="full">Full screen</button></div></header>
+<main id="wrap"><div id="stage"></div><div id="tip" hidden></div></main>
+<p class="note">The first row holds four ideas for the tiles, on the farm and the smithy; the second the four layouts. Pick a good, then click or drag over tiles. In "Four make a big one", Shift-click paints four. Hover anything for its details; press the work numbers for the calculation. Goods, yields and prices are v5's; stocks and people are made up. The pictures are stand-ins.</p>
 <script src="pics.js"></script>
 <script src="data.js"></script>
 <script src="engine.js"></script>
+<script src="tiles.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

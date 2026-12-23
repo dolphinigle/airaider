@@ -13,7 +13,7 @@ for b in 'farm smithy tavern museum'.split():
     for t in '1234': put(f'step/{b}{t}', f'{P}/buildings/{b}-t{t}.jpg', (150, 150), 78)
 for g in 'empty vegetables grain flax fruit flowers smokeleaf mandrake'.split(): put(f't/farm/{g}', f'{P}/tiles/farm-{g}.jpg', (200, 200), 80)
 for g in 'empty iron iron-tools chains cages armaments steel steel-tools armour machinery fine-armaments'.split(): put(f't/smithy/{g}', f'{P}/tiles/smithy-{g}.jpg', (200, 200), 80)
-G = 'vegetables grain flax fruit flowers smokeleaf mandrake growth-serum fertilizer acid iron iron-ore wood coal iron-tools planks chains cages armaments leather steel steel-tools armour machinery fine-armaments gloves fire-essence water milk juice grog beer wine mead liqueur mulled-wine art runestones fine-art linen rope oil hardwood frost-essence'
+G = 'vegetables grain flax fruit flowers smokeleaf mandrake growth-serum fertilizer acid iron iron-ore wood coal iron-tools planks chains cages armaments leather steel steel-tools armour machinery fine-armaments gloves fire-essence water milk juice grog beer wine mead liqueur mulled-wine art runestones fine-art linen rope oil hardwood frost-essence bricks clay furniture glassware hides luxury-furniture rugs stone velvet'
 for g in G.split():
     f = f'{P}/goods/{g}.png'
     if os.path.exists(f): put(f'g/{g}', f, (112, 112))
