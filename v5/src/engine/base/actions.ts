@@ -1012,6 +1012,19 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       ev.push({ t: 'upgraded', building: b.name, node: 'tile', text: `${b.name}: bought tile ${b.tiles.length} (${price} g), ${autoOn(s, b) ? AUTO_NEXT : good ? tileLabel(good) : 'empty'}.` });
       return;
     }
+    case 'buyTiles': { // D-1103 point 2165: End week's missing tiles, in the order given, each at its own price while the gold lasts
+      let got = 0;
+      for (const [name, n] of Object.entries(cmd.tiles)) {
+        const b = s.base.buildings[name];
+        if (!b || !isProduction(name)) continue;
+        let k = 0, gold = 0;
+        for (; k < n && tilePrice(b) <= s.gold; k++) { const g = tilePrice(b); s.gold -= g; gold += g; b.tiles = [...b.tiles, lastGood(b)]; }
+        if (k) ev.push({ t: 'upgraded', building: name, node: 'tile', text: `${name}: bought ${k} tile${k === 1 ? '' : 's'} (${gold} g).` });
+        got += k;
+      }
+      if (!got) err(ev, 'No tile bought: not enough gold.');
+      return;
+    }
     case 'assign': {
       const b = s.base.buildings[cmd.building], j = JOBS[cmd.building]?.[cmd.job], m = findUnit(s, cmd.unit);
       if (!b || !j || !m) return err(ev, 'No such Job or unit.');
