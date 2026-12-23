@@ -8,7 +8,7 @@ import { P, choices, newGame, sellables, step } from '../src/engine';
 import type { GameEvent, GameState, Merc, PostedEvent } from '../src/engine/types';
 import { makeBuilding } from '../src/engine/base';
 import { EMBASSY, FACTIONS, favourKey, standingWeek } from '../src/engine/factions';
-import { ESCAPE, EVENT_BY_ID, drawEvents, eventsWeek, fit, paperLines, paperView, raidTake, raidedPoints, threatLine, threatStart } from '../src/engine/events';
+import { ESCAPE, EVENT_BY_ID, drawEvents, eventsWeek, fit, paperLines, openThreats, paperView, raidTake, raidedPoints, threatLine, threatStart } from '../src/engine/events';
 import { makeBoard } from '../src/engine/quest';
 import { worldLevel } from '../src/engine/quest/board';
 import { moodletRows, opinion, postRelationshipNotice } from '../src/engine/relations';
@@ -73,7 +73,7 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     expect([s.gold, posts(s, /^threat\.raided$/).length]).toEqual([1000, 0]); // not yet its deadline
     s.week = 15; expect(eventsWeek(s, [], [])[0]).toBe('The raiders came unopposed ("Bandits at the gates"): they reach the fort next week.');
     expect([s.gold, posts(s, /^threat\.raided$/).length]).toEqual([1000, 0]); // the designer 2026-12-17: the loss is next week's event's, not automatic
-    s.week = 16; threatStart(s, []);
+    s.week = 16; threatStart(s, []); openThreats(s);
     expect(s.gold).toBe(1000 - RAIDED_TAKE);
     const raided = posts(s, /^threat\.raided$/);
     expect(raided.map(e => [e.class, e.star, e.good, e.paper, e.gaves])).toEqual([['headline', 3, false, 16, [`−${RAIDED_TAKE} gold`, 'Everyone: Raided (−10 Morale points, 8 weeks)']]]);
@@ -84,12 +84,12 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     expect([15, 16, 20, 23, 24].map(w => moodletRows(m, w).find(r => r.kind === 'raided')?.points ?? 0)).toEqual([0, -10, -5, -1.25, 0]);
     // D-1166: a poor company loses what it holds, never below 0 gold, and its event is the bare-chest one; point 2108: Raided from −10 at the
     // full take to −40 with nothing taken, by the share unpaid (20 of 29 taken: −10 − 30 × 9/29 = −19.3, so −19)
-    const p = raidReady(3, 12); threatStart(p, []); p.gold = 20; p.week = 15; eventsWeek(p, [], []); p.week = 16; threatStart(p, []); // 20 held, under the 1.4x take (29)
+    const p = raidReady(3, 12); threatStart(p, []); p.gold = 20; p.week = 15; eventsWeek(p, [], []); p.week = 16; threatStart(p, []); openThreats(p); // 20 held, under the 1.4x take (29)
     expect(p.gold).toBe(0);
     expect(posts(p, /^threat\.raided$/).map(e => `${e.title}: ${e.gave}`)[0]).toBe(`The Bandits Found Little: Nobody met them ("Bandits at the gates"). They took all the company held, 20 gold of the ${RAIDED_TAKE} they came for. Everyone is Raided (−19 Morale points, the company was left bare, fading over 8 weeks).`);
     for (const m of p.roster.mercs) expect(m.moodlets?.find(x => x.kind === 'raided')?.points).toBe(-19);
     expect([raidedPoints(0, 42), raidedPoints(21, 42), raidedPoints(42, 42), raidedPoints(0, 0)]).toEqual([-40, -25, -10, -10]); // nothing, half, all; a take of 0 is paid
-    const n = raidReady(3, 12); threatStart(n, []); n.gold = -50; n.week = 15; eventsWeek(n, [], []); n.week = 16; threatStart(n, []);
+    const n = raidReady(3, 12); threatStart(n, []); n.gold = -50; n.week = 15; eventsWeek(n, [], []); n.week = 16; threatStart(n, []); openThreats(n);
     expect(n.gold).toBe(-50); // a chest already below 0 loses nothing more
   });
   it('sent on: lost, it lands at once; won, it pays as usual and nothing lands', () => {
