@@ -84,7 +84,7 @@ def one(n, pics):
     o = f'{W}/out/{n}.png'
     if os.path.exists(o): return
     w = tempfile.mkdtemp(prefix='po-', dir=W); tmp = w + '/out.png'; t = time.time()
-    folder = 'prompts-walk' if n[:4] in ('full', 'pair', 'flip', 'knee', 'leg-', 'leg2', 'leg3', 'leg4', 'sid3', 'sid4') else 'prompts'; size = '1024x1536 (2:3)' if n.startswith('pair-') else '1024x1024' if n.startswith('flip-') else '1280x1008 (80:63)'
+    folder = 'prompts-walk' if n[:4] in ('full', 'pair', 'flip', 'knee', 'leg-', 'leg2', 'leg3', 'leg4', 'sid3', 'sid4', 'sid5', 'sid6') else 'prompts'; size = '1024x1536 (2:3)' if n.startswith('pair-') else '1024x1024' if n.startswith('flip-') else '1280x1008 (80:63)'
     b = f'Use the built-in Codex image tool once on the ChatGPT subscription. Read "{HERE}/{folder}/{n}.txt" and pass its whole text verbatim as the prompt. {size} or the nearest size the tool allows; if the tool has no size setting, leave it out. Set transparent_background false. Pass every attached picture as a referenced image, in the order attached. Locate the generated PNG from output_hint and copy its unmodified bytes to "{tmp}". Report the saved path or the exact provider error.'
     p = subprocess.run(['timeout', '-k', '30', '900', 'codex', 'exec', '--ignore-user-config', '--ignore-rules', '--skip-git-repo-check', '--ephemeral', '--enable', 'code_mode', '--enable', 'image_generation', '-m', 'gpt-6.2-sol', '-c', 'model_reasoning_effort="low"', '-c', 'forced_login_method="chatgpt"', '-c', 'model_provider="openai"', '-s', 'danger-full-access'] + [y for q in pics for y in ('-i', q)] + ['--', b], cwd=w, stdin=subprocess.DEVNULL, capture_output=True, text=True, errors='replace')
     ok = os.path.exists(tmp) and os.path.getsize(tmp) > 200000

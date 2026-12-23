@@ -71,6 +71,19 @@ The designer: "many are "slanted" to the viewer side, making their movements awk
 - **The side view is followed:** 11 of 12 pictures by one Haiku read (before: 5 of 6 slanted).
 - **The change of legs:** 1 of 6 pairs (the overseer with "right / left leg", 2 reads of 3); red / blue 0 of 3. In side view the two steps look alike whichever leg leads.
 
+### Round 6: each person's own way of walking, the forward leg in capitals
+
+The designer (point 2187): "prompt maker should decide HOW theyre walking. eg hands behind back? arms swinigng? etc. also i think you want to EMPHASIZE which leg is forward". `walkhow.py`, side view: "Walking, first step: RIGHT LEG FORWARD, left leg behind. ... his left arm swings far forward and his right arm far back."
+
+| | RIGHT / LEFT (`sid5`) | RED / BLUE (`sid6`) |
+|---|---|---|
+| Dragonkin (parade march) | legs change over (2 of 2 clear reads) | not surely |
+| Overseer (hands behind the back) | legs change over (2 to 3 reads) | not surely |
+| Orc medic (both arms swinging) | same leg | same leg |
+
+- Best so far without shade: 2 of 3, small sample. The hands behind the back came out on both sheets.
+- **Arms:** the medic's near arm is forward in both steps; the dragonkin's halberd changes hands between the steps. The prompt says "right shoulder" and "left arm"; which hand it is on the picture has to be said more plainly.
+
 ## Verdict
 
 The poses: "overall the poses are great" (D-1103 point 2178), the dragonkin halberdier's blow "excellent". The forced shade is refused; the walk is still open. Next: the poses in two phases, concepts in the table first (point 2179).
