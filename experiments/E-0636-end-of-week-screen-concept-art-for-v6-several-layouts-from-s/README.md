@@ -42,6 +42,23 @@ Then: "tehyre get old after 100 weeks?" (pt 2135).
 
 Measured: `try.cjs`, 100 weeks of four companies with a stand-in player: 0.9 to 1.4 problems a week, 21 to 38 calm weeks, the same problem list two weeks running 5 to 15 times. `shot.cjs`: nothing overflows in 100 weeks of the three layouts, no page errors, a picked fix is reported the week after. Haiku's first look: C the clearest; unnamed numbers, faint text and unnamed level-ups, fixed since.
 
+### Round 4: layout A, without the paper's news (pt 2140)
+
+The designer picked A; gold, Prestige and the level-ups are good, "has no job" is not. v5's report (`v5/src/engine/week/topics.ts`) sorted against the paper (E-0553 `small.py`):
+
+| v5's section | In the paper or elsewhere, so out | Stays on this screen |
+|---|---|---|
+| Level ups, skill ups | nicknames for mastery | levelled up, next week, held back and by what |
+| Prestige | a fame step | the bar, the gain, weeks to the next prize |
+| The quest | result, finds, who came home hurt (the MVP is on the reward screen) | its gold |
+| Work and rest | healed; no job (the End Week popup) | who is in bed, only as a shortage's cause |
+| Needs and stock | a week without food or drink | what runs out, when, why, one fix |
+| The company | joined, left, escaped, ties, loans, requests; Market buys are the player's own click | |
+| Around the base | built, first goods made, gifts, events, seasons | |
+| The week's scenes | the moment of the week | |
+
+In the mock: B and C removed (in git before this round), falling gold is a line in the gold panel, the better-beds fix sits under Held back, the right column is only what is running out. `shot.cjs`: 100 weeks, nothing overflows, no page errors, none of the paper's words found on the screen.
+
 ## Verdict
 
 ## Next
