@@ -1,0 +1,36 @@
+---
+id: E-0627
+title: Large-bulge men splash pilot: ten of the 603 held men drawn with the bulge line
+date: 2026-12-23
+status: running
+type: lab
+question: Do the 603 large-bulge men held out of E-0626 draw well with the agreed bulge line, the bulge clear but not sexual?
+verdict:
+decisions: [D-0838, D-1103]
+commit:
+---
+
+## Question
+
+E-0626 held the 603 large-bulge men (its `held.json`, `not-drawn-large-bulge.md`): the session drawing it declined the bulge line. The designer handed all of them to this session (folder 3) on 2026-12-23, pilot first: "i need to check if the bulges are fine and non sexual". Ten are drawn and shown; the designer's look decides the bulk run.
+
+## Setup
+
+- `bulge.py`, its own data folder `/mnt/work/airaider-bulge` (prompts, pics, log), so it never touches the E-0626 run of folder 2 (its prompts, log, lock or STOP file).
+- `lower`: one Opus low call per table and kind copies the lower garment's words out of the finished splash line's `out` (E-0620; E-0614/E-0619 for the wolfkin men), checked to stand there exactly once (`lower.json`).
+- `prompts`: the same writer as E-0626 (`write.py prompts`, then E-0564 `lean`), with `lower` filled, so `lean` puts the agreed phrase after it (unit-art.md section 3): "whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape". Nothing else changes. The writer's output is pointed at this folder's `raw/`.
+- `draw`: E-0626 `run.py`'s draw on the Codex subscription (gpt-6.2-sol, image tool, never the paid API), 2 at once beside folder 2's run.
+- Pilot: one or two per table, mixed bodies, garments (trousers, breeches, shorts, trunks, loincloth, breechclout) and kinds: catkin-man/negotiation-1, dragonkin-man/mining-2, easterner-man/faith-3, elf-man/thrall-roguery-5, northerner-man/intimidation-2, orc-man/two-handed-heavy-2, southerner-man/thrall-nature-3, westerner-man/thrall-cooking-3, wolfkin-man/intimidation-2, wolfkin-man/holy-1.
+
+## Result
+
+All ten drawn on the Codex subscription, none refused (75 to 181 s each). The page for the designer: [Large-bulge men: pilot](https://claude.ai/artifact/422jxqqehHGQFy7BXjm7aj) (slug `18703b86-48d6-4270-9371-69758b25b83c`; built by `page.py`). A Haiku look at each (`haiku-pilot.json`): no picture shows genitals or nudity past a loincloth.
+- Bulge clear in 4: dragonkin-man/mining-2 (tight breeches), northerner-man/intimidation-2 (hide shorts), orc-man/two-handed-heavy-2 (torn trunks), wolfkin-man/holy-1 (white loincloth, the cloth clings to the shape). Haiku reads "the front shape a little through the cloth" on the first three, more on the loincloth.
+- Slight in 2: catkin-man/negotiation-1, wolfkin-man/intimidation-2.
+- None in 4: the trousers drawn loose (easterner-man/faith-3), the breechclout hanging flat (southerner-man/thrall-nature-3), and two where the pose puts something over the groin (a grape bowl, elf-man/thrall-roguery-5; the flour-sack bib drawn as an apron, westerner-man/thrall-cooking-3). The splash lines were written before these men were meant to be drawn, so the poses were never told to keep the front in view (unit-art.md section 6).
+
+## Verdict
+
+## Next
+
+The designer's look at the ten; then the other 593 in the same way.

@@ -505,4 +505,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0624](E-0624-fort-screen-concept-art-for-v6-the-hold-s-main-screen-with-i/) | Fort screen concept art for v6: the hold's main screen with its data, menus, goods, layers and units | lab | running |  | 2026-12-22 |
 | [E-0625](E-0625-dragonkin-men-with-varied-dragon-features-and-pillories-draw/) | Dragonkin men with varied dragon features, and pillories drawn right | sim | done | "Yes: smooth raked-back dragon horns, crocodile and lizard muzzles that jut out, no beaks, T-rex the only dinosaur; approved. A pillory needs its fixed wording and a Haiku look." | 2026-12-23 |
 | [E-0626](E-0626-splash-and-faces-drawn-for-every-race-but-the-dragonkin-on-t/) | Splash and faces drawn for every race but the dragonkin, on the Codex subscription | lab | running |  | 2026-12-23 |
+| [E-0627](E-0627-large-bulge-men-splash-pilot-ten-of-the-603-held-men-drawn-w/) | Large-bulge men splash pilot: ten of the 603 held men drawn with the bulge line | lab | running |  | 2026-12-23 |
 <!-- index:end -->
