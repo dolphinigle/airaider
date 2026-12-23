@@ -58,8 +58,8 @@ The v6 pose rules start from the concept art, not from v5 (D-1103 point 2118). T
 
 ## Verdict
 
-Open: the designer has not judged round 5 yet.
+Idle and work approved by the designer after round 5: "ok looks fine" (2026-12-23). The rules are `rules.md`, the prompts `poses.py`. The layout picture is shown on the artifact's Layout tab.
 
 ## Next
 
-The designer's word on idle and work; then the other poses.
+The archer's robe held the same in both work pictures; then rest, leisure and talk the same way, then the other poses.
