@@ -42,7 +42,7 @@ function head(w: PlanWarning): { icon: string; title: string; tone: 'bad' | 'war
     case 'short': return { icon: '📦', title: w.goods?.length ? `${w.goods.length} short` : 'unmet', tone: 'warn' };
     case 'lesson': return { icon: '🎓', title: 'Paused', tone: 'warn' };
     case 'trainer': return { icon: '🎓', title: 'Free place', tone: 'warn' };
-    case 'squad': return { icon: '⚔️', title: `${w.n ?? 0}/${w.of ?? 0}`, tone: 'bad' };
+    case 'squad': return { icon: '⚔️', title: w.n === w.of ? 'Needs a merc' : `${w.n ?? 0}/${w.of ?? 0}`, tone: 'bad' }; // full but all thralls (point 2200)
     case 'offers': return { icon: '📜', title: `${w.n ?? 0} expire`, tone: 'warn' };
     case 'prestige': return { icon: '◆', title: `${w.dims?.length ?? 0} dim`, tone: 'warn' };
     case 'manpower': return { icon: '👥', title: `${mpText(w.n ?? 0)} must idle`, tone: 'bad' };

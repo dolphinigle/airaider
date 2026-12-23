@@ -22,6 +22,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | Screens: the fort (the busy fort in two rows and in one row, the goods expanded, the starter fort) | `screens/fort-1..4-*.jpg` (4) | final pt 2079, rarity cards pt 2107 (pts 2063-2077) | [E-0624](../../experiments/E-0624-fort-screen-concept-art-for-v6-the-hold-s-main-screen-with-i/README.md) finals | Fort screen, final, on the Quest concept art page |
 | Screens: mid-quest (a fight, a curio check, the boss appearing, its defeat in two freeze frames, the move cut-in, a merc speaking) | `screens/midquest-1..7-*.jpg` (7) | pts 2126, 2128 (pts 2117-2127) | [E-0633](../../experiments/E-0633-mid-quest-interface-concept-art-for-v6-the-quest-pictures-wi/README.md) finals | Mid-quest interface, final, on the Quest concept art page |
 | Screens: the end of the week (a merc company, a thrall company) | `screens/week-1-merc-company.jpg`, `screens/week-2-thrall-company.jpg` (2) | pt 2167 (pts 2130-2166) | [E-0636](../../experiments/E-0636-end-of-week-screen-concept-art-for-v6-several-layouts-from-s/README.md) round 10 | The clickable mock and its Pictures tab: https://claude.ai/artifact/WyEUKv1y1bVtdzX2YnXSNR |
+| Screens: a building (the farm, the farm with its upgrades open, the smithy) | `screens/building-1..3-*.jpg` (3) | pt 2201 (pts 2174-2198) | [E-0642](../../experiments/E-0642-building-screen-for-v6-several-layouts-as-a-clickable-mock-a/README.md) round 11 | The clickable mock and its drawn pictures: https://claude.ai/artifact/NbPG2x5Vwpq4koMXVjFXqn |
 | The rarity look: the unit card with its painted rarity band and wash (six words), and the thirteen tiers with the "+" tiers striped | `rarity/rarity-card-six-words.jpg`, `rarity/rarity-card-thirteen-tiers.jpg` | pts 2094, 2099 | E-0624 (P5, H4) | Unit cards: clean paper, the half stars |
 | A quest from first steps to homecoming: The Sky Isles | `quest/sky-isles-A..G-*.jpg` (7) | pt 1829 | [E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md) | the [Sky Isles page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) |
 
@@ -208,6 +209,16 @@ The screen after End Week, for v6, designed from scratch and settled on a clicka
 | `screens/week-2-thrall-company.jpg` | Week 57: four level-ups, two lone skill rises, two held back; a quest won with one merc injured, two side quests, Control and Defiance, two captives; ore running out. Off: Orsa the orc looks like an elf, Ember lacks her dragonkin features, the Tailor's tile shows a chest for rags. |
 
 In both, the building tiles are rooms seen from the front.
+
+### The building screen (3)
+
+A building opened from the fort (pts 2174-2201): its room in close-up fills the screen with its crew at work, at most five of them (pt 2198); the crew's cards along the bottom left, the toggles at the top left, and one panel at the right with the tabs Tiles and Upgrades. The interface is the fort's and the end of the week's: dark see-through panels with a thin gold edge, the lit tab glowing round its dark plate (pt 2198). A tile is a little place of work seen from above, a field on the farm and a work station in the smithy (pt 2195), with its good's badge and no faces (pt 2196). Its state shows as in v5: green rim and full bar when worked; gold rim, the percentage and the rest shaded when partly worked; shaded with a "Zz" badge at rest; red rim with what is missing when blocked. Beside the tabs stand the work calculation and Auto; under the tiles the goods with their tier, yield, stock and change. Tried and dropped: tiles set in the ground of the room with work sprites on them, object icons as tiles (pt 2194).
+
+| File | Shows |
+|---|---|
+| `screens/building-1-farm.jpg` | The farm in Week 25 (T3): two at work, one away on a quest, eleven tiles in every state but blocked, five goods. |
+| `screens/building-2-farm-upgrades.jpg` | The same with Upgrades open: four columns T1 to T4, bought with a tick, buyable glowing gold, locked dimmed; under them a gold level for each good. Off: the "T4" mark beside the gold levels is missing. |
+| `screens/building-3-smithy.jpg` | The smithy in Week 80 (T4): five at work, 36 tiles, seven of them blocked for want of skill, nine goods and the inputs' stock. Off: one empty tile place too many. |
 
 ### The rarity look (2)
 
