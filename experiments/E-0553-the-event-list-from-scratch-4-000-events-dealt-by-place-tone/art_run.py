@@ -1,5 +1,5 @@
 """Plans the pictures of the whole first run (table/art/first.json, one story an event), 100 a table, four tables side by side (D-1103 points 2098 to 2110).
-python3 art_run.py [r001 r002 .. or nothing for all]. Finished tables (table/art/run/rNNN.jsonl) are skipped, a usage limit waits (llm.py, RUN=1), faulty or missing rows are asked for again.
+python3 art_run.py upto 1600 (the first 1,600; then the sanity check, then the next step: 3200, 6557), or r001 r002 .., or nothing for all. Finished tables (table/art/run/rNNN.jsonl) are skipped, a usage limit waits (llm.py, RUN=1), faulty or missing rows are asked for again.
 To stop: touch raw/run/STOP-art (the tables in hand are finished first)."""
 import json, os, re, sys, time
 os.environ['RUN'] = '1'
@@ -43,6 +43,6 @@ def safe(k):
     try: table(k)
     except Exception as x: print(time.strftime('%H:%M'), k + 1, 'FAILED', repr(x)[:200], flush=True)
 if __name__ == '__main__':
-    K = [int(a[1:]) - 1 for a in sys.argv[1:]] or range(-(-TOTAL // N))
+    a = sys.argv[1:]; K = range(-(-min(TOTAL, int(a[1])) // N)) if a[:1] == ['upto'] else [int(x[1:]) - 1 for x in a] or range(-(-TOTAL // N))
     with ThreadPoolExecutor(4) as ex: list(ex.map(safe, K))
     print('left:', [f'r{k + 1:03}' for k in K if not os.path.exists(f'{A.D}run/r{k + 1:03}.jsonl')])
