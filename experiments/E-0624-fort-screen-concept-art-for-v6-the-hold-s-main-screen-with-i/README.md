@@ -52,6 +52,10 @@ Round 6 (pt 2074), `make-r6.py`, no wooden backs (every part on a dark see-throu
 
 Round 7 (pt 2076, the designer: B is the closest), `make-r7.py`: A is R6B with no border behind the goods column; B the expanded goods list running down over the card tray, the cards behind it.
 
+Round 7 drawn: R7A no border behind the goods; R7B the expanded list, which still pushed the screen aside rather than covering it. Round 8 (pt 2077), `make-r8.py`: A the list asked to lie over the screen (it covered the fort but the cards stopped short of it), the cards' workplace as plain icons; B the early game (Week 2, spring, the T1 fort with v5's opening rooms, four mercs, five goods, seven menus locked, the top bar only date, next event, gold, prestige, morale, manpower). Haiku: everyone adult; left: crossguard swords on the Smithy rack (A), diagonal braces on the timber walls (B).
+
+Finals (pt 2079), `make-final.py`: FFA the busy fort (round 7's layout, plain workplace icons, the walkways named, no swords, no crossed tools), FFB the goods expanded as an edit of FFA (a solid list laid over its right part, so the rest stays and the list covers), FFC the starter fort (the Gate on the ground storey, no diagonal braces).
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.

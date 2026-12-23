@@ -37,6 +37,8 @@ The designer: "all good. go ahead and generate them all then" (2026-12-23); no v
 
 **Merge (the designer, 2026-12-23):** "once /4/ is finished, we'll have you merge everything instead": when E-0626 ends, this session merges both sets into one. Folder 4 agreed: it messages folder 3 when done (refused list, uncut faces, the pillory review, its page); until then `/mnt/work/airaider-splash` is read only for us (it still redraws single pictures there, old ones to `redo/`); the merge copies, never moves, so its page and checks keep working. Its state at 10:40: 1,730 of 4,880, 6 refused, about 190 an hour, done about 2 to 3 am.
 
+**Paused 14:41, 327 of 602 drawn, none refused, every face cut:** the designer paused E-0626 for Codex tokens (via folder 4); this run paused with it (STOP file). Resume: `rm /mnt/work/airaider-bulge/STOP`, then the `nohup ... draw 2` line above; it draws only what is missing. **Resumed** the same day on the designer's word ("you can resume. just that folder 4 should pause for now"); E-0626 stays paused.
+
 ## Verdict
 
 ## Next
