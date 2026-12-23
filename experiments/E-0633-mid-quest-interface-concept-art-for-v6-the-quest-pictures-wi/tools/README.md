@@ -1,0 +1,1 @@
+# Helpers from E-0624/E-0633 (were in the job folder): grid2.py src out ids (a % grid for Haiku box reads); merge2.py src ed out x0,y0,x1,y1 ... (an edit merged back in boxes, fractions; run from the experiment folder); tiles.py (enlarged tiles); draw3.sh id refs (draw.sh with 3 tries). The page staging is rebuilt by E-0607 page.py from raw/page.
