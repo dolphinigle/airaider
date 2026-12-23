@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building screen mockup</title>
+<meta name="claude:search" content="A clickable mockup of a fantasy management game's building screen in four layouts: a farm and a smithy with production tiles to paint, a tavern and a museum.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Spectral+SC:wght@600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="seg" id="ideas" aria-label="tile ideas"></div><div class="seg" id="lay" aria-label="layouts"></div><div class="seg" id="bld" aria-label="buildings"></div><div class="tools"><button id="reset">Start over</button><button id="full">Full screen</button></div></header>
+<main id="wrap"><div id="stage"></div><div id="tip" hidden></div></main>
+<p class="note">The first row holds four ideas for the tiles, on the farm and the smithy; the second the four layouts. Pick a good, then click or drag over tiles. In "Four make a big one", Shift-click paints four. Hover anything for its details; press the work numbers for the calculation. Goods, yields and prices are v5's; stocks and people are made up. The pictures are stand-ins.</p>
+<script src="pics.js"></script>
+<script src="data.js"></script>
+<script src="engine.js"></script>
+<script src="tiles.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

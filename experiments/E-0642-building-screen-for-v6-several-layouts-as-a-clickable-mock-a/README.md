@@ -1,0 +1,51 @@
+---
+id: E-0642
+title: Building screen for v6: several layouts as a clickable mock, a production building with its tiles and a general one
+date: 2026-12-23
+status: running           # planned | running | done | abandoned
+type: lab                 # sim | playtest | lab | judge | research
+question: "How should v6's building screen be laid out, for a production building with its tiles and for a general one?"
+verdict:                  # one line, filled in when done: the answer
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+The player spends a lot of time on the building screen (D-1103 point 2149), above all the production building's with its choosable tiles. Which layout reads best and is quickest to use, from a week 2 farm (one worker, two tiles) to a late smithy (six workers, 36 tiles, ten goods)? The designer, on starting it (2026-12-23): "ok building screen next. go ahead and create several mocks / images".
+
+## Setup
+
+A clickable mock, `mock/` (`build-img.py` makes `pics.js`; `shot.cjs <out> AB` and `CD` side by side take the pictures and check that nothing clips or overlaps). The content is v5's (`Building.tsx`, `Tiles.tsx`, `JobSlots.tsx`): the workers with their skill level and work, work × effectiveness, the tiles (their good, how much is worked, who works there, a missing input, a level too low), buying a tile, the goods with stock and the week's change, the inputs, the toggles with their steps, Auto with its checks, lower limits and priorities, the upgrades in the building (pt 1445), the step to the next building. Tiles are still bought (pt 2165). Yields, inputs, gates, work by level, tile prices and upgrade prices are the engine's (dumped from v5); stocks, flows and people are made up. The room pictures are the accepted concepts, the fort is `fort-4-one-row.jpg`.
+
+Five buildings: the farm in week 2 and week 25, a week 80 smithy, a tavern (Morale), a museum (Prestige). Four layouts:
+
+1. **In the room:** the room picture fills the screen, the crew along its front, tiles and goods on one panel; the upgrades on the panel's second tab.
+2. **Over the fort:** a window on the fort screen; the unit cards below it sort by the building's skill and a press puts one to work.
+3. **A shelf per good:** no painting: each good is a row with its inputs, − and + for its tiles, what it makes and its stock; a locked good is a shelf with its price.
+4. **The big field:** the tiles are the screen, the goods a hand of cards to lay on them.
+
+Page: https://claude.ai/artifact/NbPG2x5Vwpq4koMXVjFXqn (slug `aedceaf2-4647-41a6-9940-76ed8a70db15`).
+
+**Round 1 checked** (code and Haiku): fixed prices running into the bonus on the upgrade board, the fort's labels showing through the window, a covered word on a toggle, half-empty museum and tavern screens. Waits for the designer's pick; Claude leans to 3 for production (goods, tiles and stock on one line, still readable at 36 tiles).
+
+**The designer on round 1** (points 2174, 2175): "in general it looks good. however, missing a lot of features such as work calculation, upgrades, tier numbers. its fine if you want to separate or make them something that is clickable but it should be there" / "also i suggest you also conceptualize how the tiles is formed to make it fun" / "remember v5 tiles are prototypes".
+
+## Round 2: the missing features, and four ideas for the tiles
+
+**Added to every layout,** after going through v5's `Building.tsx` and `Tiles.tsx` again:
+- the work calculation, behind the work figure ("12 × 1.7 = 20"): each worker's work and trait, each part of the effectiveness, then the goods made (or the Morale, or the Prestige);
+- tier numbers: beside the building's name, on goods, over the upgrade columns;
+- an Upgrades button or tab with words and the count that can be bought; on hover what an upgrade does to the output and the goods it takes; gold levels at T4; Prestige held here, an owned upgrade switched off with a press;
+- Auto's own panel (what it makes, never below, stop at, priority), out of the goods rows;
+- buying a worker's place; what a thing is, on hover (a good's stock, weeks left, made and used here, inputs, level needed; a tile; a worker; a switch).
+
+Left out: the AI's theme text, and the special buildings' own parts (War Room, Inn, Embassy, Training Pit, Warehouse, Arsenal, Reliquary).
+
+**The tiles.** Ruled before: no bonuses for what stands next to what ("meh adjacency wasnt fun in loop hero"), seeing the place grow is the fun (D-0291), tiles are bought (pt 2165). Games looked at: Townscaper and Dorfromantik (placed pieces join up into something bigger; no score needed; the act done most must feel good), Manor Lords (fields drawn in any shape), Stardew Valley (growth is seen, not read), Triple Town (alike pieces become one bigger), Two Point Hospital (a room's worth from size turns into spamming items). Shallow: search summaries only, no source on the prototypes' own question of growing tiles in a management game. Four ideas, playable on the farm and the smithy (`mock/tiles.js`), none adding a number except W:
+- **J, land that joins up:** hexes; the same good side by side is one field with one fence, and gets a haystack, a scarecrow, a windmill as it grows (the smithy: crates, a crane, a furnace); a new tile is a wild plot the player picks to clear.
+- **W, a plot for each worker:** each has a row as long as their work, half a tile more a level. It changes a rule: tiles come with people, nothing is bought.
+- **M, four make a big one:** four alike become one big tile, sixteen one giant, so 36 tiles read as a few things.
+- **Q, land in odd pieces:** each purchase is one of three pieces of one to four tiles with a landmark (a well, an oak, stones, a pond, beehives), turned and placed by the player.
+
+**Round 2 checked.** `shot.cjs` runs the layouts, popups and tile ideas (nothing cut or overlapping, no page errors, apart from a worker's "away" label counted 5 px over its box and layout B's upgrades popup, where the check counts the window behind it). It also recounts each building's calculation: work, goods, Morale and Prestige agree. Fixed on the way: the museum's Prestige (27 shown, 192 by its own steps), the yield's parts shown in the calculation, props appear from smaller fields, a second farm at week 80 so the ideas can be seen on a big farm.

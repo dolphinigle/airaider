@@ -5,7 +5,7 @@ import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { mendSave } from '../engine/text/ai';
-import { DIFFICULTIES, companyName, P, choices, goodInfo, goodInfoText, difficultyLine, difficultyOf, inventoryView, newGame, pullCards, pullOrRevealText, stallGoods, step } from '../engine/index';
+import { DIFFICULTIES, companyName, P, choices, goodInfo, goodInfoText, difficultyLine, difficultyOf, inventoryView, missingTiles, newGame, pullCards, pullOrRevealText, stallGoods, step } from '../engine/index';
 import { BUILDING_NAMES, GOODS } from '../engine/data';
 import type { Choice, Command, GameDifficulty, GameEvent, GameState } from '../engine/types';
 import { autoPick, setIgnoreOptional } from './policy';
@@ -51,7 +51,7 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--comp
        cli move <col>,<floor> <col>,<floor>  move a room to an open slot, or swap it with the room there (free; Farm and Pasture ground only, Mine below)
        cli stair <floor> <col>               slide the stair from that floor up to the column (flavour only)
        cli decor <n> <floor> <col> | chest   place or move decoration n on a floor's walkway (ground: columns 0-6, the dirt walk too), or put it in the chest
-       cli tile <building> <n|a-b|all> <good|recipe key|none>   paint tiles (free; a good with several recipes is painted by one key, "oil/fish": the card lists them) · cli tile buy <building>   buy the next tile · cli tile auto <building> on|off   the Auto planner (once its own Auto tiles is bought) · cli tile key <building> <recipe key> on|off   check a recipe tile for Auto · cli tile floor <building> <good> <n|off> · cli tile prio <building> <good> <1-3>   a good's lower limit and priority (Auto tiles II)
+       cli tile <building> <n|a-b|all> <good|recipe key|none>   paint tiles (free; a good with several recipes is painted by one key, "oil/fish": the card lists them) · cli tile buy <building>   buy the next tile · cli tile buyall   every missing tile (work wasted this week) · cli tile auto <building> on|off   the Auto planner (once its own Auto tiles is bought) · cli tile key <building> <recipe key> on|off   check a recipe tile for Auto · cli tile floor <building> <good> <n|off> · cli tile prio <building> <good> <1-3>   a good's lower limit and priority (Auto tiles II)
        cli inv [n]                           the Inventory (consumables, rarest first); n opens one: its targets, lit or dimmed with the reason, and the odds
        cli use <n> on <k>                    use consumable n of \`inv\` on its target k (as listed by \`inv n\`)
        cli report                             reread last week's end-of-week report
@@ -333,7 +333,8 @@ async function main(): Promise<void> {
     case 'tile': { // D-0549: paint tiles (free, outside choices), buy one (the tb choice), the Auto switch (text parity with the Building card's grid)
       s = load(path);
       const cmds: Command[] = [];
-      if (rest[0] === 'buy') cmds.push({ t: 'buyTile', building: rest[1] ?? '' });
+      if (rest[0] === 'buyall') cmds.push({ t: 'buyTiles', tiles: missingTiles(s)?.tiles ?? {} }); // D-1103 point 2165: End week's missing tiles
+      else if (rest[0] === 'buy') cmds.push({ t: 'buyTile', building: rest[1] ?? '' });
       // D-1103 point 1224: check or uncheck a recipe tile for Auto (Auto tiles); a good's lower limit and priority (Auto tiles II)
       else if (rest[0] === 'key') cmds.push({ t: 'autoKey', building: rest[1] ?? '', key: rest[2] ?? '', on: rest[3] !== 'off' });
       else if (rest[0] === 'floor') cmds.push({ t: 'autoFloor', building: rest[1] ?? '', good: rest[2] ?? '', n: rest[3] === 'off' ? 0 : Number(rest[3]) });
