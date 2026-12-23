@@ -16,7 +16,7 @@ The designer's go (D-1103 point 2066): draw the splash and faces of every race b
 
 ## Setup
 
-- `build.py`: the prompts of 16 tables, then all 18, from the finished lines (E-0614, E-0619, E-0620) into `/mnt/work/airaider-splash/prompts/TABLE/ID.txt`, with checks. 4,345 to draw, then 535 dragonkin on their approval (4,880); `held.json`: 602 large-bulge men, not drawn yet. The 14 approved dragon pictures of E-0625 were copied in, not drawn again.
+- `build.py`: the prompts of 16 tables, then all 18, from the finished lines (E-0614, E-0619, E-0620) into `/mnt/work/airaider-splash/prompts/TABLE/ID.txt`, with checks. 4,345 to draw, then 535 dragonkin on their approval (4,880); 602 large-bulge men are not drawn here: listed in [not-drawn-large-bulge.md](not-drawn-large-bulge.md) (as data `held.json`); the designer takes them to another session. The 14 approved dragon pictures of E-0625 were copied in, not drawn again.
 - `run.py`: `nohup python3 -B run.py 6 > /mnt/work/airaider-splash/run.log &`; `python3 run.py state` counts. **Safe to stop (`touch /mnt/work/airaider-splash/STOP`, delete it before a new start) and to start again:** it draws only what is missing. First every table's first looks, then the second ones. A usage limit waits 20 minutes and goes on; a refusal is written down and never tried again; another failure is tried three times. Never the paid API.
 - Out: `pics/` as drawn, `keyed/` with the faces cut, `log.jsonl`, `logs/` for failures. Codex's own second copy of each picture is removed after a byte-for-byte match.
 
