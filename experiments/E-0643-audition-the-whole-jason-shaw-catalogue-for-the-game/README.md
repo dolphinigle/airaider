@@ -18,16 +18,18 @@ The designer (2026-12-24), verbatim: "jason shaw music is great. especially go n
 
 ## Setup
 
-Exactly what was run, so someone else could rerun it: the build, scripts in this folder, prompts, models, seeds, sample size, judges.
+2026-12-24. `catalogue.py` read all 30 genre pages and New Stuff on audionautix.com: 399 files, 53 already shipped. `download.py` and `download_tail.py` fetched every file. `analyse.py` measured the 347 others (files not in the catalog, plus *Go Not Gently*'s own as the reference): embedded tags, tempo, pulse, timbre, and which of 90 shipped recordings (30 hold, 30 exploration, 30 battle) each sits nearest. `proposals.json` is Claude's pick, `build.py` cuts the samples (60 s for proposals, 30 s for the rest, evened to -18 dBFS), `pack.py` bundles them for `page/index.html`. Full files and samples: `/mnt/work/shaw-audition` (re-downloadable). Nobody on Claude's side can hear: the picks rest on his own genre and mood labels and the measurements, which do not separate a real orchestra from a synthesizer well.
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+- **Page (private):** https://claude.ai/artifact/BR2yCyMFShSL3o3dDhDzG2. 58 proposals in seven groups (closest to *Go Not Gently*, hold, exploration, caves and otherworld, epic battles, guitar battles, victory) and the other 283. Ratings (Love, OK, No) save to the page's database, collection `ratings`.
+- **Left off the page:** three other cuts of shipped tracks (*In The Field*, *Walk In The Park*, *Running Waters*), the rock cut of *Dirt Road Traveler*, and *Cold Morning* (rejected, D-1103 point 1468).
+- **License:** CC BY 4.0, commercial use yes, video games named in his FAQ; credit, link and change notice required; no standalone resale. No embedded tag says NC, ND or SA (checked in all 347; some older files say "Creative Commons 3.0"). 12 tracks name another composer (Hugh Shaw, Christopher Christofi, Mya Shaw, Rob Wood) and are not proposed.
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+Waiting for the designer's ratings.
 
 ## Next
 
-Optional. The follow-up it suggests.
+Read the ratings, then add the picks by [the music guide](../../v6/tools/music/README.md) and close FT-092.
