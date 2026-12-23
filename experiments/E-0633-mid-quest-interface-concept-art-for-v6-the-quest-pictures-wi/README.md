@@ -50,6 +50,10 @@ The designer on round 3: the boss intro moves on by itself on Auto; both freeze 
 
 Haiku: every word right, no crosses, an adult woman; both leave the foes and the effect in view; R5A "the bolder punch", R5B's name smaller and its ribbon over Maren's hem.
 
+### Finals (pt 2124)
+
+The designer: "cut in A is better." `make-final.py`, `page-final.py`; page tab "Mid-quest interface, final"; `samples/F1-final.jpg` to `F6-final.jpg`. **F1** the fight (R3B); **F2** the curio check (an edit of R2K: R3B's interface, the line exactly a third of the way along, Haiku 32%); **F3** the boss appears (an edit of R3BI: R3B's interface, "Click to begin" turned into the Auto sign, a gold line draining with "Auto"); **F4** the impact freeze frame (an edit of R3BF merged back on its interface only, boxes 0-31% × 0-11% and 0-66% × 76-100%; a first box to 26% sliced the old mod icon at its edge); **F5** the held frame after (the edit of R3BK whole: a merge box on its top-left cut across the old faces' frames, which run into the cut-in band); **F6** the cut-in (R5A). Haiku: every word right, no crosses, no seams. `tools/merge2.py` now resizes an edit to its source (the model returns 1670-1672 px).
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
