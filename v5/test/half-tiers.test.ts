@@ -4,7 +4,8 @@
 import { describe, expect, it } from 'vitest';
 import { P } from '../src/engine';
 import { BUILDINGS, GOODS, HALVES, costMaterials, halfName, tierHalf } from '../src/engine/data';
-import { buildCost, buildHalf, copyTier, nodeCost, nodeHalf, treeOf, type NodeDef } from '../src/engine/base/tree';
+import { materialUnits } from '../src/engine/base/rules';
+import { buildCost, buildHalf, copyTier, goodValue, nodeCost, nodeHalf, treeOf, type NodeDef } from '../src/engine/base/tree';
 
 const node = (b: string, id: string): NodeDef => { const n = treeOf(b).find(x => x.id === id); if (!n) throw new Error(`${b} ${id}`); return n; };
 const half = (b: string, id: string): string => halfName(nodeHalf(b, node(b, id))!);
@@ -41,7 +42,14 @@ describe('D-1165: the half-tier classification', () => {
         const h = nodeHalf(b, n);
         if (h == null) continue;
         const c = nodeCost(b, n, 0);
-        expect(c.materials, `${b} ${n.id}`).toEqual(costMaterials(b, h));
+        const line = costMaterials(b, h), own = n.kind === 'toggle' ? n.consumes?.[0] : undefined;
+        if (!own) { expect(c.materials, `${b} ${n.id}`).toEqual(line); expect(c.shares).toBeUndefined(); }
+        else { // D-1103 point 2163: half the goods are the toggle's own, half its line's
+          expect(c.wp, `${b} ${n.id}`).toBe(P.base.cost.half![h]![0]);
+          const paid = Object.fromEntries(materialUnits(c).map(x => [x.good, (x.units * goodValue(x.good)) / c.wp]));
+          for (const g of new Set([own, ...line])) expect(paid[g], `${b} ${n.id} ${g}`).toBeCloseTo((g === own ? 0.5 : 0) + (line.includes(g) ? 0.5 / line.length : 0), 9);
+          expect(Object.values(paid).reduce((x, y) => x + y, 0)).toBeCloseTo(1, 9);
+        }
         if (n.kind !== 'tier' && n.kind !== 'room' && n.id !== 'special:decay') expect(c.gold, `${b} ${n.id}`).toBe(Math.round(P.base.cost.half![h]![1]));
       }
     }
@@ -95,7 +103,10 @@ describe('D-1165: no upgrade pays a material its own half unlocks', () => {
       if (!START.has(b)) check(b, 'build', buildHalf(b), buildCost(b).materials);
       for (const n of treeOf(b)) for (let k = 0; k < Math.max(1, n.copyTiers?.length ?? 1); k++) {
         const c = nodeCost(b, n, k), h = nodeHalf(b, n, k) ?? tierHalf(c.tier); // a slot pays its tier's TX row
-        check(b, `${n.id}#${k}`, h, c.materials);
+        const own = n.kind === 'toggle' ? n.consumes?.[0] : undefined, line = own ? costMaterials(b, h) : c.materials;
+        check(b, `${n.id}#${k}`, h, line);
+        // D-1103 point 2163: a toggle opens no good, so its own may come from its own half (coal for the T2 Coal Hearth), never a later one
+        if (own) check(b, `${n.id}#${k} (its own good)`, h + 1, [own]);
       }
     }
     expect(bad).toEqual([]);
