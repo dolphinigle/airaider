@@ -23,8 +23,12 @@ The designer's go (D-1103 point 2066): draw the splash and faces of every race b
 - `bolder.py` (D-1103 point 2068): twenty women's outfits rewritten as ten bikinis and ten bare-legged leotards, in the table and the splash lines; exactly those 20 prompts changed. `bold-*.txt`: the women shown on the page's "Boldest women" tab.
 - `first.txt` in the data folder is read before every picture, so ids can jump the queue without stopping the run.
 
+## Pillory review (done early, 2026-12-23)
+
+Haiku read all 24 captives in a pillory or wrist board that this run draws (`see.py stock`, three reads each); the other seven of `stocks.json` are held men. No extra arms or hands. Two were redrawn because their pose line set the board down on something ("the plank resting on the bed's edge", "leaning against the wall"), which takes it off the captive: `northerner-woman/thrall-doctor-4` now wears cuffs and a chain (table too); `northerner-woman/thrall-leadership-2` still has the board across her chest, wrists through it, and is kept. **A pose line never rests the board on anything.**
+
 ## Next
 
-When it is done: the Haiku review of the pillory pictures (E-0625 `stocks.json`, `see.py stock`), the refused ones and the uncut faces listed for the designer, a page to look through them.
+When it is done: the refused ones and the uncut faces listed for the designer, a page to look through them.
 
 Then message the folder 3 session (E-0627) with what is done and what is still open: it merges both sets of pictures (relayed by it from the designer, 2026-12-23: "once /4/ is finished, we'll have you merge everything instead").
