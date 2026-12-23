@@ -18,11 +18,17 @@ What v5 shows mid-quest (`v5/src/web/screens/Run.tsx`, `stage/actor.ts`): at the
 
 ## Setup
 
-Exactly what was run, so someone else could rerun it: the build, scripts in this folder, prompts, models, seeds, sample size, judges.
+Pictures on the Codex subscription (`draw.sh`, as E-0624), each an edit of an accepted quest final with the fort final (`screens/fort-1-busy.jpg`) as the interface's finish; reads by Haiku only. Work moved from `~/airaider/1` to the new `~/airaider/5` on the designer's word (two sessions shared folder 1); the raw pictures live in `~/airaider-data`, shared by both.
+
+**Research** (`research-hud.md`, an Opus web survey of 25 games' watched-battle screens): unit state sits on the figures; controls group in one top-right corner; the route is a thin rail of stop icons; loot a ticking counter; a live damage meter is rare; big moments take the full screen briefly; good HUDs cover about 5-15%. Four layouts: A four corners, B one top ribbon, C a bottom strip, D side columns. Most per-game positions are the agent's own knowledge (the Game UI Database refused fetches), marked where unsourced.
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+### Round 1: four layouts, three skill checks
+
+`make-r1.py`, `page-r1.py`; page tab "Mid-quest interface, round 1". The crypt squad named and given rarities for the pictures: Maren the priestess (Uncommon), Tamsin the huntress (Rare, the roster's Tamsin), Hesk the orc (Common+). **R1A-R1D** the four layouts on the crypt melee fight (`crypt-4`); **R1K1** a parchment check card with a round dial and a needle, **R1K2** the merc's card against the curio's card with a balance scale, **R1K3** a see-through band with a tempering bar and a racing spark, on the forge curio (`crypt-2`; Smithing 7 against 6, 68%, the Bronze Blade at stake).
+
+Haiku: every word right, no crosses, no figure covered, the panels see-through shades (the check cards parchment). Interface cover by eye: A 12-15%, B 15-17% (it added a bottom card strip instead of plates under the feet, so B is not shown as asked), C ~15%, D ~20%; the checks 20-25% while they are up.
 
 ## Verdict
 
