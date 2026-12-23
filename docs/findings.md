@@ -502,6 +502,7 @@ Rules:
 - **The claude CLI with a bare `{type: object}` schema returned an empty object for 3 of 7 Haiku calls; give it the answer's real fields.** (E-0622)
 - **A screen design drawn from the prototype's own screen copies it, panels and all.** E-0624 round 1 laid v5's base screen out again and boxed the fort in with tall panels; survey how other games lay out the same screen first (RimWorld, Fallout Shelter, Civilization: their HUD covers 6-12% of the screen, big lists open on demand) and size the interface to that. (E-0624)
 - **An image model invents the items of any list it is not given.** E-0624 R4B's goods list, asked as about 120 goods with no names, drew made-up goods (a gag and a blindfold under the Prison); naming the game's real goods (v5's 122) as icons to draw fixed it. Give every list its real entries. (E-0624)
+- **An image edit that restyles cards drops their state marks.** E-0624: restyling unit cards to the rarity look lost the squad's dimmed cards and the hurt card's grey on both the squad and fort screens; restore those states in pixels after the edit (a box per card from a gridded Haiku read). (E-0624)
 
 ## Open
 

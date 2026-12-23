@@ -169,3 +169,54 @@ QS1 = ("Edit the first attached picture, a game screen where the player picks a 
        "but its name and numbers. " + STYLE.replace("The only words are the ones in quotation marks here.", "Every word and number already on the screen stays exactly as it is.") + "\n")
 if __name__ == '__main__':
     open(os.path.join(here, 'prompts', 'QS1.txt'), 'w').write(QS1); print('QS1', len(QS1))
+
+# The designer: "next: fix the quest concept arts" (pt 2102). The quest screens carry small unit faces (Haiku scan): merc faces on the
+# route rows (who takes each check), a captive's face with stars in a reward, an elf face slot in a tooltip. QF1, QF3, QF4: one edit each
+# of screens/quest-1-selection, quest-3-early-board, quest-4-complications, every unit face in the rarity look (pt 2099), up to Legendary.
+QF = ("Edit the attached picture, a game screen of a quest board. Keep the whole picture exactly as it is, every pixel outside the "
+      "changes below unchanged: every notice, its paper, its picture, every word, number, icon, stamp and pin, the map. Change only the "
+      "small square face portraits of people (the mercs' faces on the notices' route rows, a captive's face among the rewards, any face "
+      "in a tooltip): each keeps its face, size and place and is restyled after the second attached picture, the accepted card look: a "
+      "thin matte painted border band around the face in its rarity colour with a fine inked inner line, and a soft watercolour wash of "
+      "the same colour behind the face. Give the faces a natural mix of rarities, all at or below Legendary: mostly plain warm grey "
+      "(Common), green (Uncommon) and blue (Rare) bands, one purple (Epic), and a \"+\" rarity shown as a band in even diagonal stripes of "
+      "its two colours on one or two of them; a captive's face that has stars gets the rarity of its stars (one star warm grey, two green, "
+      "three blue, four purple, five amber gold with gold leaf) and keeps its stars. Faces of beasts and monsters on the route rows stay "
+      "as they are. Paper and paint, matte, never glossy, never metal. " + STYLE.replace("The only words are the ones in quotation marks "
+      "here.", "Every word and number already on the screen stays exactly as it is.") + "\n")
+if __name__ == '__main__':
+    for k in ('QF1', 'QF3', 'QF4'):
+        open(os.path.join(here, 'prompts', k + '.txt'), 'w').write(QF); print(k, len(QF))
+
+# The designer: "ok do the fort one next" (the mid-quest pictures have no interface yet). FR1: the busy fort's two rows of cards in the
+# rarity look (an edit of FFAm, merged on the card band); FR2: one row (an edit of FR1m below the fort); FRS: the starter's four cards.
+CARDLOOK = ("each card becomes a card of clean, even cream parchment with a matte painted border band in its rarity colour (a fine inked "
+            "line on its inner edge) and a soft watercolour wash of the same colour behind the face; a \"+\" rarity's band is painted in "
+            "even diagonal stripes, all running one way, of its two colours, its wash a soft blend of them; gold leaf on Legendary only. "
+            "Rarities never go above Legendary. ")
+KEEP = ("Each card keeps its face, name, level badge, workplace icon, Nature number and state marks (the thralls' iron rings, the hurt "
+        "card greyed with its cracked heart, the idle sleeping caps) exactly. Paper and paint, matte, never glossy, never metal. ")
+EDIT_TAIL = STYLE.replace("The only words are the ones in quotation marks here.", "Every word and number already on the screen stays exactly as it is.")
+FORT_TIER = dict(TIER, Pell="Common+", Dagna="Common", Vosk="Common", Lene="Uncommon", Brann="Rare", Ysolde="Common+", Corr="Common",
+                 Halla="Uncommon", Fenn="Common", Iska="Uncommon+", Marro="Common", Tova="Common+", Wenna="Uncommon", Ost="Common", Rhea="Common")
+for k in ('Kell', 'Odo'): FORT_TIER[k] = TIER[k]
+FR1 = ("Edit the first attached picture, a game screen of a fort with two rows of unit cards along the bottom. Keep the whole picture "
+       "exactly as it is, every pixel outside the cards unchanged: the fort, the top bar, the menus, the layer switch, the goods column, "
+       "the tray's strip of controls. Restyle only the unit cards, after the second attached picture, the accepted card look: " + CARDLOOK +
+       "The cards' rarities, by name (the same units keep the same rarity on every screen): " + "; ".join(f"{n} {LOOK[t]}" for n, t in FORT_TIER.items()) + ". " + KEEP + EDIT_TAIL + "\n")
+FR2 = CM2.replace("Edit the attached picture, a game screen of a fort with two rows of unit cards along the bottom.",
+                  "Edit the first attached picture, a game screen of a fort with two rows of unit cards along the bottom.")
+FR2 = FR2.split("The cards are restyled after the second attached picture")[0] + (
+      "The cards keep their look from the first picture, the accepted rarity look: " + CARDLOOK + "Keep each card's rarity as it is in "
+      "the first picture. Keep the cards' names and levels and the Nature number under each name, in falling order: \"Rusk\" \"9\", "
+      "\"Nia\" \"8\", \"Hesk\" \"7\", \"Ama\" \"7\", \"Pell\" \"6\", \"Mira\" \"6\", \"Odo\" \"5\", \"Torv\" \"5\", \"Dagna\" \"4\", "
+      "\"Tamsin\" \"4\", \"Kell\" \"3\", \"Garrow\" \"3\", \"Bram\" \"2\", \"Sigrid\" \"2\", \"Vosk\" \"2\"; thralls' cards (Pell, Dagna, "
+      "Vosk) with a thin iron ring at a top corner, Bram's card greyed with a tiny cracked heart, Kell's with a tiny sleeping cap. " +
+      EDIT_TAIL + "\n")
+FRS = ("Edit the first attached picture, an early-game screen of a small timber fort with four unit cards along the bottom. Keep the whole "
+       "picture exactly as it is, every pixel outside the four cards unchanged. Restyle only the four unit cards, after the second "
+       "attached picture, the accepted card look: " + CARDLOOK + "Their rarities: Garlak plain green (Uncommon), Tibbi plain warm grey "
+       "(Common), Velir warm grey and green striped (Common+), Bren plain warm grey (Common). " + KEEP + EDIT_TAIL + "\n")
+if __name__ == '__main__':
+    for k, s in {'FR1': FR1, 'FR2': FR2, 'FRS': FRS}.items():
+        open(os.path.join(here, 'prompts', k + '.txt'), 'w').write(s); print(k, len(s))
