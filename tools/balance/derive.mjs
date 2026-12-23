@@ -1858,8 +1858,8 @@ function deriveOnce(C) {
 
     // R114 raids: the board's top open difficulty (the nightmare aside) at the world level (the squad's level on paper; D-1131, D-1103 point
     // 501: point 486's level above dropped), paid at it: the table's squad is the card's balanced squad (x 1 the threat, over edgeMargin, R100
-    // step 5), so it wins at the difficulty's odds and a win costs the balanced quest's one down, its fee inside the table's pay (R95). Left or lost the raiders take RAID_TAKE (2) x the card's value (D-1153, D-1103 point 638; was point 486's 2-3x). In the engine
-    // the take never goes past the gold held, and a short company is Raided at -20 (D-1166, D-1103 point 670, reversing point 515's debt); the
+    // step 5), so it wins at the difficulty's odds and a win costs the balanced quest's one down, its fee inside the table's pay (R95). Left or lost the raiders take RAID_TAKE (1.4, point 2109; was 2) x the card's value (D-1153, D-1103 point 638; was point 486's 2-3x). In the engine
+    // the take never goes past the gold held, and a short company is Raided harder by the share unpaid, -40 at the most (point 2108; D-1166, D-1103 point 670, reversing point 515's debt); the
     // paper takes no more than the gold held too (D-1103 point 1276, the designer: "yes it should only count gold company has"): T1's purse
     // from the weekly ledger, from T2 the week's gold coming in (the table's company spends its gold on purchases as it comes); a short
     // company's mercs are Raided at raidedShort (R115). The clock is point 1257's 15-21 weeks (P.threats.raidEvery; was point 515's 10-14)

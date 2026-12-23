@@ -115,7 +115,7 @@ export function writes(D, C) {
     { path: 'events.firstWeek', value: T.FIRST_EVENT_WEEK, cite: `the designer's target (D-1103 point 635, D-1153): "events should only start from like week 10"` },
     { path: 'threats.debtChance', value: D.events.debtChance, cite: `${doc('events')}: R113` },
     { path: 'threats.raidFromHeld', value: D.events.raidFromHeld, cite: `${doc('events')}: R114, the Prestige held on the table at Lv 6, the T1 peak (D-1103 point 637, D-1153)` },
-    { path: 'threats.raidTake', value: T.RAID_TAKE, cite: `the designer's target (D-1103 point 638, D-1153): "losing a raid should be 2x its pay"` },
+    { path: 'threats.raidTake', value: T.RAID_TAKE, cite: `the designer's target (D-1103 point 638, D-1153: "losing a raid should be 2x its pay"; point 2109: "raids should take about 30% less gold", 1.4x)` },
     { path: 'events.dreadFogRewards', value: D.events.dreadFogRewards, cite: `${doc('events')}: R117, rewards +(1 / dreadFogHp - 1): half HP is x 2 the threat (R101: HP x damage), so x 2 the pay a budget keeps the share (D-1129)` },
     { path: 'contracts.supplyMult', value: D.supplyMult, cite: `${doc('office')}: a Supply's pay by the good's tier, pinned at 1.25 / 1.5 / 2 / 2.5 (D-1085's halfway to the old stall; D-1103 point 1497)`, from: A },
   ];

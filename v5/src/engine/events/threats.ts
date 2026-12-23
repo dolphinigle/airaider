@@ -37,6 +37,12 @@ const first = (name: string): string => name.split(' ')[0]!;
 
 // ------------------------------------------------------------ the threat card's words (both UIs)
 
+/** D-1103 point 2108: the Raided points when the raiders took `taken` of `take` gold: the ordinary Raided at the full take, P.threats.raidedShort
+ *  with nothing taken, in proportion between (whole points). */
+export const raidedPoints = (taken: number, take: number): number => {
+  const k = P.moodlets.kinds.raided!.points, miss = take > 0 ? Math.max(0, Math.min(1, 1 - taken / take)) : 0;
+  return Math.round(k + (P.threats.raidedShort - k) * miss);
+};
 /** What the raiders would take: D-1153 (D-1103 point 638), 2x the raid's pay (its value: gold and drops); was point 486's 2-3x. */
 export const raidTake = (q: Quest): number => Math.round(P.threats.raidTake * questValue(q));
 
@@ -44,7 +50,7 @@ export const raidTake = (q: Quest): number => Math.round(P.threats.raidTake * qu
 export function threatStakes(s: GameState, q: Quest): string {
   const t = q.threat!, by = `${dateShort(s, t.due)} (week ${t.due})`, k = P.moodlets.kinds.raided!;
   if (t.kind === 'escape') return `if left by ${by} or lost: ${t.name ?? t.unit} is gone for good`;
-  return `if left by ${by} or lost: the ${t.kind === 'debt' ? 'debt collectors' : 'raiders'} take ${raidTake(q)} gold (${P.threats.raidTake}x its pay) and everyone is "${k.label}" (−${Math.abs(k.points)} Morale points, fading over ${k.weeks} weeks; −${Math.abs(P.threats.raidedShort)} if the company holds less than that)${t.kind === 'debt' ? '; the debt stays either way' : ''}`;
+  return `if left by ${by} or lost: the ${t.kind === 'debt' ? 'debt collectors' : 'raiders'} take ${raidTake(q)} gold (${P.threats.raidTake}x its pay) and everyone is "${k.label}" (−${Math.abs(k.points)} Morale points, fading over ${k.weeks} weeks; up to −${Math.abs(P.threats.raidedShort)} if the company holds less than that, the less it holds the more)${t.kind === 'debt' ? '; the debt stays either way' : ''}`;
 }
 /** D-1143: a threat card's deadline counted as the paper's COMING UP counts it (its due week from now), so the board and the paper
  *  read one number: "due this week", "due next week", "due in 3 weeks". */
@@ -199,7 +205,7 @@ function threatEnd(s: GameState, away: string[], ev: GameEvent[]): string[] {
 }
 
 /** The consequence (point 486): a raid takes 2x its pay in gold (D-1153, point 638) and everyone gets Raided; a company holding less loses what it holds,
- *  never going into debt, and is Raided at P.threats.raidedShort instead (D-1166, replacing point 515's debt); an escape's unit is gone. */
+ *  never going into debt, and is Raided harder, by the share it could not pay (raidedPoints: D-1166, point 2108); an escape's unit is gone. */
 function land(s: GameState, q: Quest, lost: boolean, ev: GameEvent[]): string {
   const t = q.threat!;
   if (t.kind === 'escape') return escapeUnit(s, t.unit ?? '', ev) ? `${t.name} got away: the escape was ${lost ? 'not stopped (the quest was lost)' : 'never answered'}. They are gone for good.` : '';
@@ -213,7 +219,7 @@ function land(s: GameState, q: Quest, lost: boolean, ev: GameEvent[]): string {
 /** The designer (2026-12-17): "not doing a quest should result in the event. it should have two variations: one where you have enough gold,
  *  and one you dont. if you have enough gold, the morale peanlty is small. if you dont, its larger. you never go below 0 gold from events":
  *  a raid left or lost lands the next week as this event, which takes the gold (2x its pay, D-1153; never below 0, D-1166) and gives
- *  everyone Raided (−10, or P.threats.raidedShort when the chest held less); its story per raider type (point 1711's "one event per
+ *  everyone Raided (−10, or raidedPoints' more when the chest held less: point 2108); its story per raider type (point 1711's "one event per
  *  faction"), told for a full chest or a bare one; its picture the raid's own. */
 const RAIDED_TOLD: Readonly<Record<string, [string, string, string, string]>> = { // [title, line] with the gold, then without
   Bandits: ['The Bandits Came', 'Bandits came over the wall at night, broke open the strongroom and rode off with a fat share of our gold.',
@@ -230,7 +236,7 @@ const RAIDED_TOLD: Readonly<Record<string, [string, string, string, string]>> = 
     'The {f} Took Everything', 'Soldiers of the {f} emptied the strongroom and still called us short. They left promising to come back.'],
 };
 function raided(s: GameState, r: NonNullable<GameState['events']['raidedDue']>[number], ev: GameEvent[]): void {
-  const had = Math.max(0, s.gold), taken = Math.min(r.take, had), short = taken < r.take, k = P.moodlets.kinds.raided!, points = short ? P.threats.raidedShort : k.points;
+  const had = Math.max(0, s.gold), taken = Math.min(r.take, had), short = taken < r.take, k = P.moodlets.kinds.raided!, points = short ? raidedPoints(taken, r.take) : k.points;
   s.gold -= taken;
   for (const m of s.roster.mercs) giveMoodlet(m, 'raided', s.week, points);
   const f = r.faction ? FACTION[r.faction] : undefined, told = RAIDED_TOLD[r.kind === 'debt' ? 'debt' : r.raiders ?? 'Bandits'] ?? RAIDED_TOLD.Bandits!;

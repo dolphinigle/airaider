@@ -311,5 +311,5 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   NO_EVENT_SHARE: 0.2,
   FIRST_EVENT_WEEK: 10,
   // D-1153: a raid left or lost takes this many times its pay, the designer's (D-1103 point 638): "losing a raid should be 2x its pay"
-  RAID_TAKE: 2,
+  RAID_TAKE: 1.4, // D-1103 point 2109: 30% less than point 638's 2
 };
