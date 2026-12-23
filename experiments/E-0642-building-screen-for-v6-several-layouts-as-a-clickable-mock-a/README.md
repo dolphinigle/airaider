@@ -105,3 +105,9 @@ The front pieces are gone. Every worker is drawn at one scale (before, each was 
 ## Round 9: each tile a little place of work
 
 v5's tile recipe (E-0597: a patch of the building's own ground seen from above, one field or station filling it) drawn for v6 with v5's own tiles attached for the look: `compose-tiles.py`, four to a sheet, 600 px a tile against v5's 325. v5's badge of the good is back in the corner. Haiku: fields and stations read as such, nothing cut off or broken, no people; the farm's are denser and a little less toy-like than v5's; the smithy mixes straight-down benches with slightly tilted furnaces and the armour stand, as v5's does.
+
+**The designer on round 9** (point 2196): "theyre cut. i think the efaces on the farm isnt necessary, isnce the mercs working are now in the background yea?" / "instead should just have indicator like in v5 on how much / which tiles are being worked / at rest". Done in the mock: no faces; v5's fill bar, the unworked part shaded with its percentage, a "Zz" badge on a tile at rest, the rim green, gold, grey or red by state (Haiku: every state read right at 128 and 69 px).
+
+## Round 10: the final drawing
+
+`compose-final.py` (`prompts/r10-*.txt`): the mock's screenshot as the first reference, the accepted fort screen as the second for the finish.
