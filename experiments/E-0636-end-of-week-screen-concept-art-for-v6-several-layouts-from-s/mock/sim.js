@@ -116,7 +116,7 @@ function create(seed, kind = 'merc') {
       if (u.job === 'lesson') { u.lesson--; if (u.lesson <= 0) { u.job = 'idle'; u.why = 'lesson finished'; u.lvl++; } }
     }
     if (rnd() < 0.36) { const c = s.units.filter(u => (WP.some(w => w.id === u.job) || u.job === 'master') && !u.sick); const u = c[Math.floor(rnd() * c.length)]; if (u) u.sick = 2 + Math.floor(rnd() * 2); }
-    if (wk % 6 === 4 && s.later.length) { const [n, race, sk, lvl, star, th] = s.later.shift(); const u = U(n, race, sk, lvl, star, 'idle', th); u.xp = 20; u.base = 7.6; u.sick = 0; u.why = 'just joined'; s.units.push(u); news.grew = true; }
+    if (wk % 6 === 4 && s.later.length) { const [n, race, sk, lvl, star, th] = s.later.shift(); const u = U(n, race, sk, lvl, star, 'idle', th); u.xp = 20; u.base = 7.6; u.sick = 0; u.why = 'just joined'; s.units.push(u); news.grew = u.id; }
     if (wk % 5 === 0) { const up = s.upg.shift(), [g, why, n] = up; s.upg.push(up); s.extra[g] = (s.extra[g] || 0) + n; s.extraWhy[g] = { why, week: wk }; }
 
     // the week's work, raw goods first
@@ -181,12 +181,12 @@ function create(seed, kind = 'merc') {
     for (const w of WP) if (w.good && low[w.good].left <= 3) {
       const g = w.good, l = low[g], away = s.units.filter(u => u.job === w.id && u.sick), left = orders.find(o => o.t === 'move' && o.from === w.id);
       if (lack[w.id] && low[lack[w.id]].left <= 3) continue; // its input is the root; it shows there as an effect
-      let why = { t: 'hands', text: `Only ${workers(w.id).length} at work there` };
+      let why = { t: 'hands', at: workers(w.id).map(u => u.id), text: `Only ${workers(w.id).length} at work there` };
       if (w.id === 'farm' && season(wk) === 'Winter') why = { t: 'winter', text: 'Winter: the fields give half' };
-      else if (away.length) why = { t: 'sick', text: `${away[0].n} is in bed, ${away[0].sick} more ${away[0].sick > 1 ? 'weeks' : 'week'}`, unit: away[0].id };
-      else if (left) why = { t: 'moved', text: `${s.units.find(u => u.id === left.unit).n} works at the ${wp(left.to).n} now`, unit: left.unit };
-      else if (s.extraWhy[g] && wk - s.extraWhy[g].week < 5) why = { t: 'more', text: s.extraWhy[g].why };
-      else if (news.grew && NEED[g] && NEED[g].each) why = { t: 'grew', text: 'One more mouth in the company' };
+      else if (away.length) why = { t: 'sick', weeks: away[0].sick, text: `${away[0].n} is in bed, ${away[0].sick} more ${away[0].sick > 1 ? 'weeks' : 'week'}`, unit: away[0].id };
+      else if (left) why = { t: 'moved', to: left.to, text: `${s.units.find(u => u.id === left.unit).n} works at the ${wp(left.to).n} now`, unit: left.unit };
+      else if (s.extraWhy[g] && wk - s.extraWhy[g].week < 5) why = { t: 'more', by: (own ? { lye: 'disciplineyard', wood: 'kitchen', 'iron tools': 'disciplineyard', beer: 'thrallmess', rags: 'captiveyard' } : { soap: 'bathhouse', wood: 'kitchen', 'iron tools': 'workshop', beer: 'tavern', boots: 'watchtower' })[g], text: s.extraWhy[g].why };
+      else if (news.grew && NEED[g] && NEED[g].each) why = { t: 'grew', unit: news.grew, text: 'One more mouth in the company' };
       else if (toolsOut() && w.id !== 'smithy') why = { t: 'tools', text: 'No iron tools: every hand works slower' };
       const fx = [];
       for (const v of WP) if (v.inp && v.inp[0] === g && lack[v.id]) fx.push({ t: 'work', wp: v.id, good: v.good, made: r1(made[v.id]), can: r1(can[v.id]), left: low[v.good] ? low[v.good].left : 99 });

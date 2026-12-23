@@ -74,6 +74,10 @@ Then (pt 2150): the average Morale (and Terror for thralls) with its change, und
 
 Then (pt 2151): each with a bar to its next goal, the level the average will be enough for, on the game's own Morale and Terror tables.
 
+### Round 6: fewer words (pt 2152)
+
+The content is approved ("ok looks good"). No headings; icons for where gold came from and went; an hourglass with a number for weeks; a padlocked face with its Morale or Terror; a shortage's cause as pictures (the building, the face in bed, the snowflake, the building that uses more). About 8 (mercs) and 11 (thralls) words a week are left beside the comments. Once the designer agrees, it is drawn as the concept picture.
+
 ## Verdict
 
 ## Next
