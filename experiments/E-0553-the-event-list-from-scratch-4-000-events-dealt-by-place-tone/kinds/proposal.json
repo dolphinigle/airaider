@@ -304,23 +304,19 @@
  "dog breeds": [
   [
    "German shepherd",
-   25
+   28
   ],
   [
    "Husky, malamute",
-   25
+   27
   ],
   [
-   "Akita",
+   "Samoyed",
    15
   ],
   [
    "Doberman",
-   12
-  ],
-  [
-   "Samoyed",
-   8
+   14
   ],
   [
    "Golden retriever",
@@ -328,13 +324,14 @@
   ],
   [
    "Rottweiler, Saint Bernard, other big dogs",
-   7
+   8
   ],
   [
-   "Shiba",
+   "Shiba or Akita",
    0
   ]
  ],
+ "jackals": 2,
  "games": {
   "catkin-man": {
    "characters": 31,
@@ -403,10 +400,9 @@
    }
   },
   "dog breeds": {
-   "Shiba": 15,
+   "Shiba or Akita": 28,
    "Rottweiler, Saint Bernard, other big dogs": 12,
    "Golden retriever": 12,
-   "Akita": 12,
    "Doberman": 6,
    "Husky, malamute": 3,
    "German shepherd": 20,
