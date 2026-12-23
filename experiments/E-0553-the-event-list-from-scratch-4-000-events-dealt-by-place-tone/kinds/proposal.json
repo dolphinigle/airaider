@@ -9,13 +9,19 @@
     "Orange tiger",
     18,
     6,
-    18
+    20
+   ],
+   [
+    "Lion",
+    25,
+    8,
+    20
    ],
    [
     "White tiger",
     1,
     0,
-    12
+    13
    ],
    [
     "Other tigers",
@@ -24,22 +30,16 @@
     10
    ],
    [
-    "Lion",
-    25,
-    8,
-    26
-   ],
-   [
     "Black panther",
     19,
     6,
-    10
+    11
    ],
    [
     "Snow leopard",
     19,
     6,
-    8
+    10
    ],
    [
     "House cat",
@@ -64,32 +64,32 @@
  "wolfkin-man": {
   "looks": 306,
   "drawn": 112,
-  "change": 104,
+  "change": 92,
   "redraw": 19,
   "rows": [
    [
     "Grey, silver",
     92,
     30,
-    28
+    30
    ],
    [
     "Black",
     28,
     9,
-    20
+    17
    ],
    [
     "White",
     18,
     6,
-    14
+    13
    ],
    [
     "Brown",
     70,
     23,
-    14
+    16
    ],
    [
     "Husky, other dogs",
