@@ -22,6 +22,20 @@ What earlier rounds of E-0650 taught: own gear was liked but too detailed (pt 22
 
 ## Result
 
+Five sheets, drawn at once in 87 s, no redraws; every figure as tall as the ruler (measured 0.99 to 1.01). `cut.py` splits two touching figures (Negotiation) and dyes only the hem, since the dye took the blue night-sky mantle for the trim. Page, tab "Looks to choose": https://claude.ai/artifact/JXaFWPTkZqWstqgrZ8rkgG
+
+One Haiku look (man or woman never told, no skin, hair or bare hand anywhere, one drawing style throughout):
+
+| Trade | Its order | Notes |
+|---|---|---|
+| Melee | A, B, C, D | A plainly a fighter; D reads as a bird costume |
+| Magic | D, B, A, C | D plainly magic; C reads as a mummy |
+| Cooking | A, B, D, C | A plainly a cook, mitts oversized; D a scarecrow, too busy; C tells no trade |
+| Wolfkin | not usable as an order | it took the sample for A, so its letters are one off and C was not described; the hide armour's bone pieces look stuck on, the wooden wolf mask reads as a real muzzle, the twigs look stuck on |
+| Negotiation | C, B, A, D | A reads as a modern puffer jacket; D clownish and too busy |
+
+*Claude's recommendation:* A as the rule, since it names the trade best; D for Magic and C for Negotiation, where A is weak. For the table: no puffy panels, smaller mitts, bone pieces built into the armour.
+
 ## Verdict
 
 Open.
