@@ -136,6 +136,7 @@ Rules:
 - **A moderation block clears by dropping stacked cues, not by retrying.** Seduction words stacked on one outfit, or any wound or blood from the skin, blocked; dropping them passed first try. (E-0041, E-0354)
 - **Popular gacha art mixes set the unit-art table's standard mix.** Live A Hero men mostly hunk/bara/musclegut and covered; NIKKE women curvy, slender, voluptuous, athletic, no petite; genki tops both. (E-0048)
 - **Unit-art bulge: name the hidden genital, not fullness.** 'whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape', on a garment and pose that show the front. It drew all 602 large-bulge men on the Codex subscription with one output refusal, drawn on a second try; saying the trousers are "tight" changed little, with or without the line. (E-0354, E-0627, D-0837)
+- **A Codex image refusal is mostly chance: try the same prompt again before rewording.** All 13 splashes the filter refused in E-0626 (sexual, violence, self-harm) drew unchanged, 11 on a second try and 2 on a third. (E-0627)
 - **A bare man's lower garment must differ from his skin, fur or scales in colour and pattern.** Sea-green scale-patterned trunks on sea-green scales vanished into the body and the man read as naked. (E-0627)
 - **Human races read apart when the face line names concrete features and each race keeps its own hair palette.** (E-0354)
 - **A unit-art gear line says only what is carried; poses place the items.** (E-0213)
@@ -366,6 +367,7 @@ Rules:
 - **The Codex subscription draws thousands of splash sheets unattended: 4,866 of 4,879 at 215 to 225 an hour with six at once; 0.3% refused by the filter; four faces on flat magenta with cyan lines were cut by code on every one.** (E-0626)
 - **Thousands of short pose ideas stay varied when each batch is dealt only 8 of about 890 pool lines a pose, told that a line taken as it stands is a repeat, and then read over the whole table and the repeats rewritten: 33 repeats in a hundred fell to 12 in one round (5,482 characters).** (E-0646)
 - **Number the pictures of a sprite sheet in the prompt ('1.** Idle.', 'pictures 1 to 5, one in each cell'): without numbers an idle that is an action also got a plain standing figure, six in a five-cell row (10 of 12 sheets of two characters wrong, then 8 of 8 right). (E-0646)
+- **A v6 sprite sheet draws from its splash with E-0608's sheet prompt and cuts clean, but v6 poses are not designed yet: start them from the concept arts, not v5's pose rules (feet on the line and the like are v5 legacy, the designer).** Six units, fourteen frames each from one Opus writer, all cut 14 of 14 with the game cutter; thralls' lines repeated every restraint piece in every frame. Stopped before a look (wrong session). (E-0628)
 
 ## Doesn't work
 
@@ -515,6 +517,9 @@ Rules:
 - **An image edit that restyles cards drops their state marks.** E-0624: restyling unit cards to the rarity look lost the squad's dimmed cards and the hurt card's grey on both the squad and fort screens; restore those states in pixels after the edit (a box per card from a gridded Haiku read). (E-0624)
 - **Settle a screen's content on a clickable mock with 100 weeks of made-up play, then draw it.** E-0636: two rounds of drawn layouts were rejected as uninformative; the mock let the designer add, cut and shrink panels in small steps, and its screenshot, attached as the first reference with every number of the prompt compared to the mock's text by code, gave pictures with every number and sentence right. An overflow check does not see tiles piled on one another: check overlaps too, and wait for a fresh look before sending a changed page. (E-0636)
 - **Before mocking a feature onto a second screen, check that the prototype has it there.** E-0641: side quests went onto the quest board (accepted), then into three mocks of the squad screen, where they have no part: v5 fills them from a panel on the board, with no squad.
+- **A drawn screen with named people needs their portraits attached and each one's kind said in words.** E-0642: from the mock's small faces alone a wolfkin came out human and a dragonkin and a catkin as wolves; with a sheet of portraits as the last reference and "a furry wolf man with a wolf's head" the kinds came right, though one man of fourteen in the smallest portraits still looked like a woman.
+- **Read the prototype's own code for a screen before mocking it.** E-0642: a War Room mocked from its ledger row was "completely made up"; rebuilt from v5's three controls it was accepted.
+- **An image edit asked to change one mark repaints small things elsewhere; paste only the mark back.** E-0642: changing "T4" to a banner lost the smithy tiles' skill requirements; boxes measured from where the edit differs from the original, on both the old mark and the new, left no seam.
 
 ## Open
 

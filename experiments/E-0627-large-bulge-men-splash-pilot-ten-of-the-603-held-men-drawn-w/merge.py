@@ -11,6 +11,7 @@ for name, d in SRC:
         for f in glob.glob(f'{d}/{k}/*/*.{ext}'):
             s = f[len(d) + len(k) + 2:-len(ext) - 1]
             if s in KEEP and name == 'fix': continue
+            if name != 'fix' and k != 'prompts' and s not in KEEP and os.path.exists(f'{SRC[-1][1]}/{k}/{s}.{ext}'): continue   # a redraw wins: never copy the old one over it first
             if k == 'pics':
                 assert name == 'fix' or s not in src, ('drawn twice', s, src.get(s), name)
                 src[s] = name

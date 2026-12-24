@@ -2,7 +2,7 @@
 id: E-0628
 title: v6 sprite sheet demo: six units, the fourteen v6 frames written by an Opus writer and drawn from their splashes
 date: 2026-12-23
-status: running
+status: abandoned
 type: lab
 question: Does one Opus low writer, given each unit's table row and splash line, write fourteen v6 sprite poses that draw into good Shaded Mini G sheets from the unit's splash?
 verdict:
@@ -30,6 +30,8 @@ All six drawn (76 to 83 s each, 1413 × 1113). E-0608's game cutter (`cut.sh`, v
 
 ## Verdict
 
+Stopped by the designer (2026-12-23) before a look: "ok nvm this is the wrong session for this". Its pose rules were v5 legacy: v6 poses are not designed yet, and their starting point is the concept arts (the designer). Kept as a working demo of the sheet pipeline from a splash, not a design.
+
 ## Next
 
-The designer's look; then the writer in batches per table (the splash method: batches side by side, told what is taken, `alike` and `count`).
+None here: v6 sprite design is another session's. (Was: the designer's look; then the writer in batches per table (the splash method: batches side by side, told what is taken, `alike` and `count`).)
