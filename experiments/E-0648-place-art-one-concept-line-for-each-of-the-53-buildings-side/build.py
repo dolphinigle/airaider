@@ -10,7 +10,7 @@ assert set(SL) == {r['building'] for r in rows} and max(map(total, SL)) <= 5
 for r in rows: r['workers'] = '; '.join(f"{x['slots']} {x['who']}"+(f" ({x['pose']})" if x['pose'] else '') for x in SL[r['building']])
 KINDS = ['Prestige', 'Gatherers', 'Workshops', 'Morale', 'Captives', 'Quest and other']
 FACADE = {'Prestige': 'Decorative carved pillars, a small ornament over the arch.', 'Gatherers': 'Plain posts wound with climbing plants, a tool or two hung on them.', 'Workshops': 'Iron-strapped pillars, a hoist hook, a hanging picture sign.', 'Morale': 'Flower boxes and lanterns on the pillars.', 'Captives': 'Iron-studded pillars with rings and a hanging chain.', 'Quest and other': 'Plain pillars with a shield or weapons hung on them.'}  # small alternates on the one shared facade, never a facade of its own
-SAME = {'Farm', 'Museum', 'Smithy', "Handlers' Hall", 'Scriptorium', 'Thrall Mess'}  # accepted room kept as drawn; the other accepted ones get a new space here
+SAME = {'Gate', 'Farm', 'Museum', 'Smithy', "Handlers' Hall", 'Scriptorium', 'Thrall Mess'}  # accepted room kept as drawn; the other accepted ones get a new space here
 FILES = {'detail-smithy': 'detail-5-room-image-smithy-mixed-T3.jpg', 'broker': 'detail-11-broker-room-image-mixed.jpg'}
 src = lambda a: IMG/(FILES.get(a) or f'rooms/{a}.jpg')
 def uri(p, w, q=80):
@@ -42,8 +42,7 @@ fig = lambda f, c: f'<figure><img src="{uri(P/(f+".jpg"), 1100, 80)}" alt="{e(c)
 bright = '<h3 class="bh">War Room, one building through its four tiers</h3><div class="two">'+''.join(fig(f'warroom-tier{n}-T{n}', f'Tier {n}') for n in (1, 2, 3, 4))+'</div><h3 class="bh">The same wording in two other rooms</h3><div class="two">'+fig('mine-T1-F', 'Mine, tier 1')+fig('pillory-T3-F', 'Pillory Hall, tier 3')+'</div>'
 LAY = [('warroom-T3', 'War Room, tier 3'), ('port-T2', 'Port, tier 2'), ('pillory-T3', 'Pillory Hall, tier 3'), ('mine-T1', 'Mine, tier 1')]
 layers = ''.join(f'<h3 class="bh">{n}</h3><div class="two">'+fig(k+'-whole', '1. The whole room')+fig(k+'-layers', 'In the game: background, people, front pieces')+fig(k+'-front', '2. The front pieces, lifted out')+fig(k+'-back', '3. The background, front pieces taken away')+'</div>' for k, n in LAY)
-PIL = [('Gate, where unknowns are opened', [('gate-T3-waiting', 'Tier 3, two strangers and a caged captive waiting'), ('gate-T3-open', 'Tier 3, one of them uncovered'), ('gate-T3', 'Tier 3, empty'), ('gate-T1', 'Tier 1, empty')]),
- ('Dormitory, four beds', [('dormitory-T2-people', 'Tier 2, with four mercs at rest'), ('dormitory-below-T2', 'Tier 2, below ground')]),
+PIL = [('Dormitory, four beds', [('dormitory-T2-people', 'Tier 2, with four mercs at rest'), ('dormitory-below-T2', 'Tier 2, below ground')]),
  ('Prison, four cells', [('prison-T3-people', 'Tier 3, with four thralls behind the bars'), ('prison-below-T1', 'Tier 1, below ground')]),
  ('Pillory Square, was the Pillory Hall', [('pillory-square-T3', 'Tier 3, outdoors'), ('pillory-square-below-T3', 'Tier 3, below ground')]),
  ('Guard Post, was the Watchtower', [('guard-post-T1', 'Tier 1'), ('guard-post-below-T1', 'Tier 1, below ground')]),

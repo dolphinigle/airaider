@@ -30,7 +30,7 @@ The most people each room is drawn for, who they are, and their sprite pose ([th
 - **Two poses with a comma** play one after the other, or switch.
 - **Control rooms** (Torture Chamber, Pillory Square, Guard Post) draw five workers (pt 2229; v5 drew three); any more stand right behind a thrall in that thrall's room (pts 1448, 1786), so a room with a thrall in it may hold a pair.
 - **Breaks:** a worker now and then walks out to a Morale or Prestige room (a thrall to the Prison or a thrall room) and stands there idle; its own place is empty meanwhile.
-- **The Gate** has two guards (pt 2229). Newcomers walking in (pt 1826) and the squad coming home (pt 1818) take no places: they move past the guards, so the road and the middle stay open. **Unknowns are opened here** (pt 2251): cloaked strangers and covered cages (pts 2240, 2247) stand in the clear middle, three at a time (*Claude's number*), with air above them for the cover to fly off. The guards are two workers of the Pillory Square or the Guard Post, picked at random, once either is built; else two mercs off duty (pt 2234). *Claude's:* picked for the week, idle, not drawn in their own room meanwhile; too few workers, and mercs off duty fill in; no Job, no change to their work.
+- **The Gate** has two guards (pt 2229). Newcomers walking in (pt 1826) and the squad coming home (pt 1818) take no places: they move past the guards, so the road and the middle stay open. The guards are two workers of the Pillory Square or the Guard Post, picked at random, once either is built; else two mercs off duty (pt 2234). *Claude's:* picked for the week, idle, not drawn in their own room meanwhile; too few workers, and mercs off duty fill in; no Job, no change to their work.
 - **The training rooms** are drawn for two Trainers and two trainees (pt 2229); the rule stays one trainee a building, the second place kept ready in case that changes (pt 2234).
 - **The Embassy** has three places for Envoys and two flex places, for more Envoys or for guests an event brings (pt 2230). *Claude's:* a guest takes the place first, and the fourth and fifth Envoy are not drawn meanwhile; their work goes on.
 - **The Contracts Office** takes over the loaned mercs, who waited at the Gate in v5 (pt 1177).
@@ -41,7 +41,6 @@ The most people each room is drawn for, who they are, and their sprite pose ([th
 | Building | Slots | Who | Pose |
 |---|---|---|---|
 | **Gate** | 2 | guards: Punishers or Overseers picked at random, else mercs off duty | idle |
-|  | 3 | unknowns waiting to be opened: cloaked strangers, covered cages | covered, then celebrate |
 | **Library** | 1 | Librarian | work |
 |  | 1 | merc visiting on a break | idle |
 | **Arena** | 1 | Gladiator | wind-up, attack |
@@ -149,7 +148,7 @@ Built from `buildings.tsv` by E-0648 `build.py`: edit the source, never this tab
 
 | Building | The space | Below ground | Background | Front pieces | Who stands there | What the worker's sprite brings |
 |---|---|---|---|---|---|---|
-| **Gate** (accepted picture, new space) | a wide gate passage, its whole back a great arch open onto the road that comes up from the land | never | the raised portcullis, spear racks, lanterns, banners | a low stone post at each side | 2 guards: Punishers or Overseers picked at random, else mercs off duty (idle); 3 unknowns waiting to be opened: cloaked strangers, covered cages (covered, then celebrate) | none: they stand in their own gear |
+| **Gate** (accepted picture, kept) | a gate passage, open at the back onto the road | never | the big arch with its raised portcullis, spear racks | travellers' packs | 2 guards: Punishers or Overseers picked at random, else mercs off duty (idle) | none: they stand in their own gear |
 | **Library** | an aisle between tall bookshelves, running back to a window | an aisle between tall bookshelves, running back into the dark | a rolling ladder, a gallery of more books above | a low reading table with a globe | 1 Librarian (work); 1 merc visiting on a break (idle) | writing desk, open books, candle |
 | **Arena** (v5: Colosseum) | the sand floor of an arena, the stands curving round behind | the same space | the great barred gate the fighters come out of, stepped benches, fire bowls | a rack of blunt swords | 1 Gladiator (wind-up, attack); 1 merc visiting on a break (idle) | sword and net, a practice post |
 | **Salon** | a parlour with a small raised stage at the back | the same space | the stage with its curtain and harp, tall mirrors, a chandelier | a card table, a low sofa | 1 Courtier (work); 1 merc visiting on a break (idle) | wine glass, cards, a guest as a silhouette |

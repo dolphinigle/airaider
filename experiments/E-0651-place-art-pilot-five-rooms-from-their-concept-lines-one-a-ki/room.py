@@ -8,7 +8,7 @@ TIER = {1: 'rough and homemade, a new company\'s first', 2: 'well made and well 
 DEEP = [("A room in a fantasy mercenary company's fort,", "A room dug deep into the ground under a fantasy mercenary company's fort,"),
         ("match its finish and materials,", "match the finish of the basements at its bottom,"),
         ("as if the front wall were taken away.", "as if the front wall were taken away. The back wall and the ceiling are the bare rock and brown earth the room was dug from, with roots and stones in it, held up by beams and pillars. There are no windows; lamps light it.")]
-TALL = {'Prison': 'reaching from floor to ceiling, the cells open behind them', 'Gate': 'waist high to a person or lower; the wide floor between them is clear'}  # a front piece that is not waist high
+TALL = {'Prison': 'reaching from floor to ceiling, the cells open behind them'}  # a front piece that is not waist high
 STYLE = 'Style: Richly detailed Japanese mobile RPG anime art in vibrant colour. Smooth digital colouring, sharp controlled linework, hard-edged cel shadows and glossy highlights.'
 END = '\n'.join([STYLE, S['setting']+' The things in the room are colourful.', S['constraints']])+'\n'
 W = """A room in a fantasy mercenary company's fort, the empty scenery of a 2D side-view game. The attached picture shows the whole fort: match its finish and materials, and paint only this one room, filling the wide 16:9 picture, seen straight on and very slightly from above, as if the front wall were taken away.

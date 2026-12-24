@@ -88,7 +88,9 @@ Five rooms drawn once each, no redraws (`samples/<room>.jpg`; with their people 
 - **Gate III and I:** about 60% of the width is clear floor; two strangers and a cage (E-0650's cut-outs) with two guards fit, also with one uncovered.
 - Haiku on Dormitory and Prison people: nobody floats, sizes fit. The Garden above ground shows the attached fort's winter behind its glass; in play the land comes from the land layer.
 
-Waiting for the designer's read of the pilots and the names.
+The Gate as the place for openings was dropped (point 2252); its accepted picture stands, `gate.py` and the gate pilots are history.
+
+Waiting for the designer's read of the other pilots and the names.
 
 ## Verdict
 
