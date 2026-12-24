@@ -42,4 +42,4 @@ Games lean on cool and scary, and hardly ever on hot. Our hot enemy people are a
 
 ## Next
 
-Page "Enemy design": https://claude.ai/artifact/64NoVc95d3dquAWusZUD1M (slug 28f65c3e-6e55-4144-8774-ca055cbba1bc). The design phase, no ideas and no drawing yet: the designer checks which archetype of each class every faction leaves out (`archetypes.py`, D-1103 point 2262), then how factions feel and dress (`mix.py`, point 2261, no quotas). `ideas.json` (840) is parked for the concepts step; `ideas.py fill` still knows only the old sixteen archetypes.
+Page "Enemy design": https://claude.ai/artifact/64NoVc95d3dquAWusZUD1M (slug 28f65c3e-6e55-4144-8774-ca055cbba1bc). The design phase: the three tables (concept, splash, sprites) are being designed with the designer (D-1103 point 2265); the page's left-out list is void. `ideas.json` (840) is parked for the concepts step; `ideas.py fill` still knows only the old sixteen archetypes.

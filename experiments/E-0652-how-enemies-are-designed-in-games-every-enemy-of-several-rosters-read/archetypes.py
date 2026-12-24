@@ -1,4 +1,4 @@
-"""The 20 enemy archetypes, five a class, and the one of each class a faction leaves out, so 16 stay (D-1103 point 2262; Claude's proposal for the designer). python3 -B archetypes.py"""
+"""The 20 enemy archetypes, five a class, and the one of each class a faction leaves out, so 16 stay (D-1103 point 2262). OUT is void: the concept table's writer picks (point 2265). python3 -B archetypes.py"""
 import collections
 ARCH = {'Melee': [('Guardian', 'Tank, holds the front'), ('Heavyweight', 'Slow, big hits'), ('Rogue', 'Fast hits, dies fast'), ('Balanced Fighter', 'The plain fighter'), ('Berserker', 'New. Hits hard, low defence, barely dressed')],
  'Ranged': [('Sniper', 'Slow, big shots from the back'), ('Shooter', 'Steady, fast shots'), ('Thrower', 'Throws from the front, sturdier'), ('Alchemist', 'Bombs, poison, brews'), ('Artillerist', 'New. One big weapon that hits everyone')],
