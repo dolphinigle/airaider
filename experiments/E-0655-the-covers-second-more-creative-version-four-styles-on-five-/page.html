@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Making the cloaks</title>
+<meta name="claude:search" content="Style samples and a plan for the covers that hide recruits and captives before they are revealed in a fantasy game. Compares an accepted hooded cloak with four creative styles on five trades, and shows 31 kinds with what is drawn and what is missing. An illustrated art direction board.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14171f);--ink:light-dark(#1a1d27,#eceef4);--soft:light-dark(#4b5060,#b9bfce);--panel:light-dark(#eeeef3,#202532);--line:light-dark(#c9cbd6,#3a4153);--go:light-dark(#6b2fa3,#c79bf2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+section,header>div{max-width:1160px;margin:auto;padding:clamp(28px,4vw,52px) max(16px,3vw)}
+header{background:#1a2033;color:#f3f4fa}
+header>div{padding-bottom:24px}
+h1{font-size:clamp(34px,5vw,50px);line-height:1.05;margin:0 0 12px;font-weight:800}
+h2{font-size:clamp(26px,3.4vw,34px);line-height:1.1;margin:0 0 10px;font-weight:800}
+h3{font-size:22px;line-height:1.2;margin:0 0 6px}
+p{margin:0 0 12px;max-width:66ch}
+img{max-width:100%;height:auto;display:block;object-fit:contain}
+.zoom{border:0;padding:0;background:none;width:100%;cursor:zoom-in;display:block;border-radius:8px;overflow:hidden}
+.zoom img{width:100%}
+button:focus-visible{outline:3px solid var(--go);outline-offset:3px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:24px;align-items:start}
+.q{background:var(--panel);border-radius:12px;padding:22px;display:flex;flex-direction:column}
+.pair{display:flex;gap:20px;align-items:flex-end;justify-content:center;background:#39415c;color:#fff;border-radius:8px;padding:20px 12px 12px;margin:10px 0 16px;text-align:center}
+.pair img{margin:0 auto 8px}
+.q ul,.row ul{list-style:none;padding:0;margin:0}
+.q li{padding:10px 0;border-top:1px solid var(--line)}
+.q b.pick{color:var(--go)}
+.q .zoom{margin:10px 0 16px}
+.kinds{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:12px;padding:0;margin:12px 0 28px;list-style:none}
+.kinds li{border-radius:10px;padding:10px 6px;text-align:center;line-height:1.2;display:flex;flex-direction:column;justify-content:flex-end;min-height:158px}
+.has{background:#39415c;color:#fff}
+.has img{height:104px;width:auto;object-fit:contain;margin:0 auto 8px}
+.no{border:2px dashed var(--line);justify-content:center!important}
+.kinds small{font-size:16px}
+.no small{color:var(--ink)}
+.row{background:var(--panel);border-radius:12px;padding:22px}
+.row li{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:9px 0;border-top:1px solid var(--line)}
+.row b{border-left:0}
+ol{padding-left:26px;margin:14px 0 0;max-width:72ch}
+ol li{padding:0 0 14px 6px}ol li::marker{font-weight:800;color:var(--go)}
+.note{color:var(--soft)}
+dialog{border:0;padding:0;background:none;max-width:96vw;max-height:96vh}
+dialog::backdrop{background:#0009}
+dialog img{max-width:96vw;max-height:94vh;cursor:zoom-out}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tabs button{font:700 18px/1 "Alegreya Sans",system-ui,sans-serif;min-height:44px;padding:0 18px;border-radius:8px;border:2px solid #7d86a8;background:none;color:#f3f4fa;cursor:pointer}
+.tabs button[aria-selected=true]{background:#f3f4fa;color:#1a2033;border-color:#f3f4fa}
+.styles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;list-style:none;padding:0;margin:16px 0 0}
+.styles li{background:var(--panel);border-radius:10px;padding:14px 16px}
+.styles b{font-size:21px;display:block}
+.look{margin:34px 0 0}
+.labs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));text-align:center;font-weight:700;line-height:1.15;margin-top:8px;font-size:17px}
+.labs span b{display:block;font-size:24px;color:var(--go)}
+@media(max-width:600px){.labs{font-size:14px}}
+[hidden]{display:none!important}
+</style></head><body>
+<header><div>
+<h1>Making the cloaks</h1>
+<p>Every kind of merc and captive gets two versions: a cloak, and something more creative in the same style. Here are four styles for the creative one, tried on five trades.</p>
+<div class="tabs" role="tablist"><button role="tab" id="t-looks" aria-selected="true">Looks to choose</button><button role="tab" id="t-plan" aria-selected="false">The plan</button></div>
+</div></header>
+<main id="looks"><section>
+<h2>Which style should the creative version have?</h2>
+<p>In every picture the accepted cloak stands at the left, then A to D in the same order. Pick one letter for all, or a different one per trade. Click a picture to enlarge it.</p>
+<ul class="styles"><li><b>A. Heavy gear</b>Your idea: plain heavy armour or work gear, with a hood.</li><li><b>B. Coat and mask</b>A long plain coat, a hood and a blank mask.</li><li><b>C. Wrapped up</b>Wound in banners, blankets or carpets.</li><li><b>D. Wondrous</b>A mantle of feathers, night sky, wheat or frost.</li></ul>
+<p style="margin-top:20px"><b>My pick: A for most trades,</b> because it tells the trade best. For Magic I would take D, the night sky, and for Negotiation C, the carpets: its A looks like a modern puffer jacket. The feathers and wheat of D look more like costumes, and the wooden wolf mask looks like a real snout.</p>
+<div id="lookrows"></div>
+</section></main>
+<main id="plan" hidden>
+
+<section><h2>Decided so far</h2><ul class="styles"><li><b>One standing, one sitting</b>Two poses for each kind, in different covers.</li><li><b>Captives change with stars too</b>A 5-star captive looks special before it opens.</li><li><b>A second, creative version</b>Beside the cloak, once you have picked its style.</li></ul></section>
+
+<section>
+<h2>There are 31 kinds, and 12 have a cloak so far</h2>
+<p>One for each skill, one for each race, and a plain one for tickets that lean to nothing. The dashed ones have no accepted drawing.</p>
+<h3>Skills</h3><ul class="kinds" id="skills"></ul>
+<h3>Races, and the plain one</h3><ul class="kinds" id="races"></ul>
+<p class="note">Melee, Magic, Cooking and Wolfkin also have their star versions standing, a sitting cloak, and a captive. The other eight have the 3-star standing cloak only. Relics are finished: all 8 are drawn.</p>
+</section>
+
+<section>
+<h2>Each cloak comes in four star versions</h2>
+<p>These are accepted. From left to right: 1 and 2 stars (shared), 3 stars, 4 stars, 5 stars. The other kinds need the same.</p>
+<button class="zoom" id="z3"><img src="img/tiers-1.webp" alt="Fighter and mage cloaks at four star levels, from poor and patched to gold"></button>
+</section>
+
+<section>
+<h2>What I would write for each kind</h2>
+<p>As with the mercs, words come first and pictures after. Two examples I made up, not drawn yet:</p>
+<div class="two" id="rows"></div>
+</section>
+
+<section>
+<h2>The steps</h2>
+<ol>
+<li><b>Write the table.</b> All 31 kinds planned side by side, so no two look alike. Your accepted cloaks stay as they are. About 15 minutes.</li>
+<li><b>Check it.</b> Colours too close, repeated ideas, anything silly or like a costume, anything that hints at man or woman.</li>
+<li><b>You read it,</b> on a page like this one.</li>
+<li><b>Draw four kinds completely</b> and show them moving in the reveal mock: Ranged, Negotiation, Catfolk, Eastern human. Negotiation has no obvious gear. An early Eastern human cover looked like a bride's veil. If these four work, the rest should.</li>
+<li><b>Draw the rest.</b> Haiku checks every sheet, and you pick what to redraw. The cloaks alone are about 250 to 300 sheets, or 1.5 to 2.5 hours, plus redraws; a second version of everything about doubles that. It runs on the Codex subscription.</li>
+</ol>
+<p class="note">The sheets also hold the small parts the reveal needs: the empty cloaks flying off, the things from their backs, the seats, and the broken cages and ropes.</p>
+</section>
+</main>
+<dialog id="big"><img alt=""></dialog>
+<script>{
+const $=i=>document.getElementById(i);
+const skills=[['Melee','melee'],['Ranged'],['Magic','magic'],['Spirit'],['Nature'],['Athletics','athletics'],['Cooking','cooking'],['Crafting'],['Tailoring'],['Mining'],['Artistry'],['Negotiation'],['Leadership'],['Intimidation'],['Lore'],['Smithing','smithing'],['Roguery','roguery'],['Animal Handling'],['Doctor','doctor'],['Alchemy'],['Survival','survival']];
+const races=[['Northern human','northern'],['Western human'],['Eastern human'],['Southern human'],['Wolfkin','wolfkin'],['Catfolk'],['Elf','elf'],['Dragonkin','dragonkin'],['Orc'],['Plain']];
+const tile=([n,f])=>f?`<li class="has"><img src="img/f-cloak-${f}.webp" alt="">${n}</li>`:`<li class="no">${n}<small>to draw</small></li>`;
+$('skills').innerHTML=skills.map(tile).join('');$('races').innerHTML=races.map(tile).join('');
+const rows=[['Ranged',[['1-2 stars','Patched grey-green homespun, a crooked bow.'],['3 stars','Moss-green waxed wool with a short shoulder cape, a longbow and quiver.'],['4 stars','Dark green suede, tooled leather shoulders, a horn-tipped bow.'],['5 stars','Near-black green with gold stitching, a great pale bow with a faint glow.'],['Sitting','Tan oilskin, a crossbow on the back. On the ground against a straw target, a boot toe showing.'],['Caged','Ash poles lashed with rawhide, a green waxed cloth half over them.'],['Tied up','Bound in braided bowstring.']]],
+['Negotiation',[['1-2 stars',"Faded peddler's wool, a wicker pack."],['3 stars','Wine-red wool with a broad brown fur collar, a small strapped strongbox.'],['4 stars','Burgundy brocade, dark sable, a strongbox with brass corners.'],['5 stars','Crimson and gold damask, white fur, a gilded coffer.'],['Sitting','Bottle-green quilted cloak, ledgers on a strap. On a rolled carpet, a shoe tip showing.'],['Caged','A brass-fitted caravan cage, a carpet half over it.'],['Tied up','Silk cord with blank lead seals.']]]];
+$('rows').innerHTML=rows.map(([n,l])=>`<div class="row"><h3>${n}</h3><ul>${l.map(([a,b])=>`<li><b>${a}</b><span>${b}</span></li>`).join('')}</ul></div>`).join('');
+const L=[['melee','Melee'],['magic','Magic'],['cooking','Cooking'],['wolfkin','Wolfkin'],['negotiation','Negotiation']];
+$('lookrows').innerHTML=L.map(([f,n])=>`<div class="look"><h3>${n}</h3><button class="zoom"><img src="img/${f}.webp" width="1672" height="941" alt="${n}: the cloak, then styles A to D"></button><div class="labs"><span><b>&nbsp;</b>${f=='negotiation'?'Plain cloak':'Cloak'}</span><span><b>A</b>Heavy gear</span><span><b>B</b>Coat and mask</span><span><b>C</b>Wrapped up</span><span><b>D</b>Wondrous</span></div></div>`).join('');
+const show=k=>['looks','plan'].forEach(x=>{$(x).hidden=x!=k;$('t-'+x).setAttribute('aria-selected',x==k)});
+$('t-looks').onclick=()=>show('looks');$('t-plan').onclick=()=>show('plan');
+const d=$('big');document.querySelectorAll('.zoom').forEach(b=>b.onclick=()=>{const i=b.querySelector('img');d.firstChild.src=i.src;d.firstChild.alt=i.alt;d.showModal()});d.onclick=()=>d.close();
+}</script></body></html>

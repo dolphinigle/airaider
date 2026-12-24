@@ -1,6 +1,8 @@
 # Packs mock/ into one page, raw/page/index.html, its pictures inside
 import base64, json, os, re
 H = os.path.dirname(os.path.abspath(__file__)); M = H + '/mock/'; os.makedirs(H + '/raw/page', exist_ok=True)
+def put(f, t): # only what changed is written: the pictures are 21 MB on a slow disk
+    if not (os.path.exists(f) and os.path.getsize(f) == len(t.encode()) and open(f).read() == t): open(f, 'w').write(t)
 uri = lambda f: f'data:image/{"jpeg" if f.endswith("jpg") else "webp"};base64,' + base64.b64encode(open(M + 'art/' + f, 'rb').read()).decode()
 PEOPLE = json.load(open(M + 'people.json')); USE = {'wool.jpg'} | {f'bg-{k}.jpg' for k in ('t1', 't2', 't3', 't4', 't5', 't6')} | {f for f in os.listdir(M + 'art') if f.startswith(('sk-', 'at-'))}
 for u in PEOPLE['relic']: USE |= {f"relic-{u['id']}.webp"}
@@ -12,12 +14,13 @@ for K0, L0 in PEOPLE.items():
     for u in L0: USE |= {f"{u['id']}-s.jpg", f"{u['id']}-0.webp", f"{u['id']}-{5 if c == 'cage' else 7}.webp"} | ({f"f-{c}-{u['f']}.webp", f"f-fly-{c}-{u['f']}.webp", f"f-loose-{c}-{u['f']}.webp"} if u['f'] else {f"{c}-{u['c']}.webp", f"{'cloth' if c == 'cage' else 'cloak'}-fly-{u['c']}.webp"})
 SJ = json.load(open(M + 'sit.json')); USE |= {f'f-sit-{v}-{f}.webp' for v in 'ab' for f in SJ[v]} | {f'f-seat-{v}-{f}.webp' for v in 'ab' for f in SJ['seats'][v]} | {f'f-{k}-sit-{v}-{f}.webp' for k in ('fly', 'loose') for v in 'ab' for f in SJ[v]}
 P = {f: uri(f) for f in sorted(USE) if os.path.exists(M + 'art/' + f) or print('no art', f)}
-open(H + '/raw/page/art.js', 'w').write('// the pictures of the mock, by name\nconst ART = {\n' + ',\n'.join(f'{k!r}: "{v}"' for k, v in P.items()) + '};\n')
+put(H + '/raw/page/art.js', '// the pictures of the mock, by name\nconst ART = {\n' + ',\n'.join(f'{k!r}: "{v}"' for k, v in P.items()) + '};\n')
+put(H + '/raw/page/art2.js', '// the pictures of the page where the player decides\nObject.assign(ART, {\n' + ',\n'.join(f'{f!r}: "{uri(f)}"' for f in sorted(os.listdir(M + 'art')) if f.startswith(('pk-', 'tr-'))) + '});\n')
 css = open(M + 'style.css').read().replace('url(art/wool.jpg)', f'url({P["wool.jpg"]})')
-js = open(M + 'app.js').read().replace('/*TEN*/', open(M + 'ten.js').read()).replace('/*RELIC*/', open(M + 'relic.js').read()).replace('/*MIX*/', open(M + 'mix.js').read()); a = 'A = n => `art/${n}`'; assert js.count(a) == 1
+js = open(M + 'app.js').read().replace('/*TEN*/', open(M + 'ten.js').read()).replace('/*RELIC*/', open(M + 'relic.js').read()).replace('/*MIX*/', open(M + 'mix.js').read()).replace('/*CHOOSE*/', open(M + 'choose.js').read()); a = 'A = n => `art/${n}`'; assert js.count(a) == 1
 js = js.replace(a, 'A = n => ART[n]')
-h = open(M + 'index.html').read().replace('<link rel="stylesheet" href="style.css">', f'<style>{css}</style>').replace('<script src="app.js"></script>', '<script src="art.js"></script><script>const PEOPLE = ' + json.dumps(PEOPLE, ensure_ascii=False) + ', FIT = ' + open(M + 'fit.json').read() + ', SIT = ' + open(M + 'sit.json').read() + ', CAP = ' + open(M + 'cap.json').read() + ', WIDE = ' + open(M + 'wide.json').read() + ', TIED = ' + open(M + 'tied.json').read() + ', WARM = Object.keys(ART);</script>\n<script>' + js + '</script>')
-assert 'art/' not in re.sub(r'data:[^"\')]+', '', h); open(H + '/raw/page/index.html', 'w').write(h); print(len(h) // 1024, 'KB')
+h = open(M + 'index.html').read().replace('<link rel="stylesheet" href="style.css">', f'<style>{css}</style>').replace('<script src="app.js"></script>', '<script src="art.js"></script><script src="art2.js"></script><script>const MET = ' + open(M + 'met.json').read() + ', PEOPLE = ' + json.dumps(PEOPLE, ensure_ascii=False) + ', FIT = ' + open(M + 'fit.json').read() + ', SIT = ' + open(M + 'sit.json').read() + ', CAP = ' + open(M + 'cap.json').read() + ', WIDE = ' + open(M + 'wide.json').read() + ', TIED = ' + open(M + 'tied.json').read() + ', WARM = Object.keys(ART);</script>\n<script>' + js + '</script>')
+assert 'art/' not in re.sub(r'data:[^"\')]+', '', h); put(H + '/raw/page/index.html', h); print(len(h) // 1024, 'KB')
 import json
 # Round 2: the drawn pictures as the first tab, beside the page in pics/
 from PIL import Image
@@ -32,13 +35,13 @@ for t, L in PIC:
         f = f'{H}/raw/pics/{k if k.split("-")[0] + "-" in ("c3-", "c4-", "c5-", "c6-", "c7-", "c8-", "c9-", "c10-", "c11-", "c12-", "c14-", "c15-", "c16-", "c17-", "c18-", "c20-", "c21-", "c22-", "c23-", "c24-", "c25-", "c28-", "c29-", "c31-", "c32-", "c33-", "c34-") else "c2-" + k}.png'
         if not os.path.exists(f): miss.append(k); continue
         got += 1
-        Image.open(f).convert('RGB').save(f'{H}/raw/page/pics/{k}.jpg', quality=90); g += f'<figure><button class="zoom" aria-label="Enlarge: {c}"><img src="pics/{k}.jpg" alt="{c}" width="1672" height="941"></button><figcaption>{c}</figcaption></figure>'
+        Image.open(f).convert('RGB').save(f'{H}/raw/page/pics/{k}.jpg', quality=90); g += f'<figure><button class="zoom" aria-label="Enlarge: {c}"><img loading="lazy" src="pics/{k}.jpg" alt="{c}" width="1672" height="941"></button><figcaption>{c}</figcaption></figure>'
     g = g + '</div>' if got else n0
 print('missing', miss)
 rows = lambda kind: ''.join(f'<tr><th>{n}</th>' + ''.join(f'<td><p>{a}</p><p>{b}</p></td>' for a, b in ((f, h), (p, q))) + '</tr>' for n, k, f, h, p, q in json.load(open(H + '/covers.json')) if k == kind)
 lst = '<main id="list" hidden><table><thead><tr><th></th><th>Recruit: the cloak, and the flair</th><th>Captive: the cloth, and what ties it</th></tr></thead><tbody>' + ''.join(f'<tr class="g"><td colspan="3">{t}</td></tr>' + rows(k) for t, k in (('No skill or race lean', '-'), ('Skills', 'skill'), ('Races', 'race'))) + '</tbody></table></main>'
 h = h.replace('</style>', '#pics{padding:0 16px 32px;max-width:1700px;margin:auto}#pics h2{font:700 28px/1.2 "Spectral SC",serif;margin:26px 0 10px}.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,620px),1fr));gap:18px}.gal figure{margin:0}.gal img{width:100%;height:auto;display:block;border-radius:8px}.gal figcaption{padding:6px 2px;color:#ddd0bd}#tabs{padding:12px 16px 0;display:flex;gap:8px}#tabs button{background:#2c231b;border:1px solid #5b4735;border-radius:8px;padding:9px 20px;min-height:44px;font-weight:700}#tabs button[aria-pressed=true]{background:#d9a441;color:#24180a}#list{padding:16px;max-width:1300px;margin:auto;overflow-x:auto}#list table{border-collapse:collapse;width:100%}#list th,#list td{text-align:left;vertical-align:top;padding:9px 12px;border-bottom:1px solid #43352a}#list tbody th{white-space:nowrap;color:#ffd76a}#list td p{margin:0 0 6px}#list td p+p{color:#cdbb9d}#list .g td{font:700 24px/1.2 "Spectral SC",serif;padding-top:24px}@media(max-width:600px){#list th,#list td{padding:8px 6px}#list tbody th{white-space:normal}}[hidden]{display:none!important}</style>', 1)
 h = h.replace('</body>', '</body>', 1).replace('<body>', '<body><nav id="tabs"><button data-t="play" aria-pressed="true">The mock</button><button data-t="pics" aria-pressed="false">Pictures</button></nav><main id="pics" hidden>' + g + '</main>' + lst + '<div id="play">', 1).replace('</body>', '''</div><dialog id="big"><img alt=""></dialog><script>{ const D = document.getElementById('big'); document.getElementById('pics').addEventListener('click', e => { const z = e.target.closest('.zoom'); if (!z) return; const i = z.querySelector('img'), b = D.querySelector('img'); b.src = i.src; b.alt = i.alt; D.showModal(); }); D.addEventListener('click', () => D.close()); }
-document.querySelector('#tabs').addEventListener('click', e => { const t = e.target.dataset.t; if (!t) return; for (const k of ['play', 'pics']) { document.getElementById(k).hidden = k !== t; document.querySelector(`[data-t=${k}]`).setAttribute('aria-pressed', k === t); } dispatchEvent(new Event('resize')); }); if (location.protocol !== 'file:') document.querySelector('[data-t=pics]').click(); // the checks open the file straight on the mock
+document.querySelector('#tabs').addEventListener('click', e => { const t = e.target.dataset.t; if (!t) return; for (const k of ['play', 'pics']) { document.getElementById(k).hidden = k !== t; document.querySelector(`[data-t=${k}]`).setAttribute('aria-pressed', k === t); } dispatchEvent(new Event('resize')); });
 </script></body>''', 1)
-open(H + '/raw/page/index.html', 'w').write(h); print(len(h) // 1024, 'KB')
+put(H + '/raw/page/index.html', h); print(len(h) // 1024, 'KB')

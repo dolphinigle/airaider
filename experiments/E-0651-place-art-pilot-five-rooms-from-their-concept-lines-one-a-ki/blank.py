@@ -1,7 +1,7 @@
 """The designer's way to set a room's scale (D-1103): a blank screen with our sprites standing on it goes with the fort picture, and the room is asked for EMPTY, built to that scale; then the same sprites go back on the same spots.
   python3 blank.py ask  -> raw/ref/size/blank-<room>.png + prompts/rooms/<room>b2.txt     python3 blank.py put -> raw/shown/rooms/<room>b2.jpg"""
 import sys, room as R, place as P, rooms as N; from PIL import Image, ImageDraw, ImageFilter
-LINE = [(x, 84, 48) for x in (11, 30.5, 50, 69.5, 89)]   # the default (the designer: "by default we place the five mercs in a line"): one depth, one size, every room
+LINE = [(x, 92, 48) for x in (11, 30.5, 50, 69.5, 89)]   # the default (the designer: "by default we place the five mercs in a line"): one depth, one size, every room; feet close to the bottom, just above the 7% the walkway covers
 ROOMS = {'library-T4': ('Library', 4, LINE), 'laundry-T2': ('Laundry', 2, LINE)}
 import guide as G
 UNITS = [p[3] for p in G.PLACES]+[u for u, _ in P.CAST['warroom-T3'][:2]]

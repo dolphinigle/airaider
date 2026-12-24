@@ -8,10 +8,18 @@ VISIT = 'a mercenary on a break, looking around, not working'
 # room: (picture, full size % at the front line, what it is, [(role, what they do here, sprite, frame)], the spare points' role)
 ROOMS = {
  'library': ('library-T4b2', 48, 'library', [('Librarian', 'works with the books', 'elf-woman--thrall-lore-3', A), ('Visitor', VISIT, 'dragonkin-man--bow-4', I)]),
+ 'library-c1': ('library-T4c1', 48, 'library', [('Librarian', 'works with the books', 'elf-woman--thrall-lore-3', A), ('Visitor', VISIT, 'dragonkin-man--bow-4', I)]),
+ 'library-d1': ('library-T4d1', 48, 'library', [('Librarian', 'works with the books', 'elf-woman--thrall-lore-3', A), ('Visitor', VISIT, 'dragonkin-man--bow-4', I)]),
+ 'library-d2': ('library-T4d2', 48, 'library', [('Librarian', 'works with the books', 'elf-woman--thrall-lore-3', A), ('Visitor', VISIT, 'dragonkin-man--bow-4', I)]),
+ 'library-c2': ('library-T4c2', 48, 'library', [('Librarian', 'works with the books', 'elf-woman--thrall-lore-3', A), ('Visitor', VISIT, 'dragonkin-man--bow-4', I)]),
+ 'library-c3': ('library-T4c3', 48, 'library', [('Librarian', 'works with the books', 'elf-woman--thrall-lore-3', A), ('Visitor', VISIT, 'dragonkin-man--bow-4', I)]),
  'laundry': ('laundry-T2b2', 48, 'laundry', [('Launderer', 'does the washing', 'catkin-woman--alchemy-1', A), ('Off duty 1', 'a mercenary relaxing here', 'northerner-man--fae-1', L), ('Off duty 2', 'a mercenary relaxing here', 'elf-man--mining-4', L)]),
  'bathhouse': ('bathhouse-T2k-X', None, 'bathhouse', [('Attendant', 'looks after the bath and the towels', 'catkin-woman--alchemy-1', A), ('Bather 1', 'a mercenary enjoying the bath', 'northerner-man--fae-1', L), ('Bather 2', 'a mercenary enjoying the bath', 'elf-man--mining-4', L)]),
  'dormitory': ('dormitory-T2-X', 48, 'dormitory', [('Maid', 'keeps the beds and linen', 'southerner-woman--cooking-4', A)]+[(f'Sleeper {i+1}', 'a mercenary resting by a bed', u, R_) for i, u in enumerate(('northerner-man--fae-1', 'wolfkin-woman--two-handed-heavy-4', 'elf-man--mining-4', 'orc-woman--mining-2'))]),
  'kitchen': ('kitchen-T2k-X', None, 'kitchen', [(f'Cook {i+1}', 'cooks: at the stove, a table, a pot or the stores', u, f) for i, (u, f) in enumerate((('easterner-man--cooking-5', A), ('southerner-woman--cooking-4', B), ('orc-man--cooking-5', A), ('easterner-woman--thrall-cooking-2', B), ('northerner-woman--thrall-cooking-2', A)))]),
+ 'tavern': ('tavern-T3e4', 48, 'tavern', [('Barkeep', 'serves behind the bar', 'southerner-man--negotiation-5', A), ('Off duty 1', 'a mercenary relaxing here', 'orc-woman--mining-2', L), ('Off duty 2', 'a mercenary relaxing here', 'northerner-man--fae-1', L)]),
+ 'torture-chamber': ('torture-chamber-T4e1', 48, 'torture chamber', [(f'Torturer {i+1}', 'at work with one of the things of this room', u, f) for i, (u, f) in enumerate((('orc-man--intimidation-3', A), ('wolfkin-woman--intimidation-3', B), ('elf-man--intimidation-8', A), ('dragonkin-woman--intimidation-3', B), ('southerner-man--intimidation-7', A)))]),
+ 'handlers-hall': ('handlers-hall-T3e1', 48, "hall where captives are trained and sold", [('Handler 1', 'keeps the ledger at the desk', 'northerner-woman--intimidation-3', A), ('Handler 2', 'readies the restraints', 'wolfkin-man--intimidation-7', B), ('Handler 3', 'watches over the captives', 'easterner-woman--intimidation-7', A), ('Captive 1', 'on display to be sold', 'elf-woman--thrall-lore-3', I), ('Captive 2', 'on display to be sold', 'orc-man--thrall-mining-4', I)]),
 }
 FLOOR = """Numbered dots are drawn on this picture of a game room, seen from the front. Which dots lie on OPEN FLOOR, where a person could put their feet? Look at each dot in turn. A dot on a shelf, a cupboard, a table, a bed, a tub, a basket, water, a wall or any other thing is not open floor, not even its lowest edge. A rug is open floor.
 Answer with one JSON object only: {"dots":{"1":"floor, or the thing under it", ... every dot}}"""
@@ -28,8 +36,11 @@ FRONT = {'bathhouse': ' The bath stands in front of the dots behind it: the bath
 SIZE = """A {what} in a side-view game, with {n} of our people standing in it, all drawn at full size. From left to right: {who}. For each one, look at the things beside them at the same depth: do they fit, or should they be a little smaller there? Most should stay at 100; someone standing farther back than the others may need less. Small differences do not matter.
 Answer with one JSON object only: {{"people":[{{"who":"the role exactly as listed","beside":"what you compared them with","size":100 or the smaller percent}}]}}"""
 def room(k):
-    f = ROOMS[k][0]; im = land.behind(f, 'plains', 2, 1, None, 700) if f.endswith('b2') else Image.open(RAW/f'pics/rooms/{f}.png'); im = im.convert('RGBA').resize((1672, 941), Image.LANCZOS)
+    f = ROOMS[k][0]; im = land.behind(f, 'plains', 2, 1, None, 700) if f.endswith(('b2', 'c1', 'c2', 'c3', 'd1', 'd2', 'e1', 'e4')) else Image.open(RAW/f'pics/rooms/{f}.png'); im = im.convert('RGBA').resize((1672, 941), Image.LANCZOS)
     fp = RAW/f'pics/rooms/{f}-front.png'; return im, P.lift(Image.open(fp)).resize(im.size, Image.LANCZOS) if fp.exists() else None
+BEHIND = {'tavern': 'Barkeep'}   # who stands behind the room's one foreground: the concept says it, code finds the point (Haiku cannot point at a floor it cannot see)
+def behind(k):   # in the middle of the foreground, its top edge at the person's waist
+    f = np.asarray(room(k)[1])[..., 3] > 128; xs = np.where(f.any(0))[0]; a, b = np.percentile(np.where(f)[1], (5, 95)); x = (a+b)/2; top = np.median([np.where(f[:, c])[0].min() for c in range(int(a), int(b), 8) if f[:, c].any()]); return round(float(x)/16.72, 1), round(float(top)/9.41+full(k)*.45, 1)
 def full(k):   # full size = a person at the front line, feet at 84
     if ROOMS[k][1]: return ROOMS[k][1]
     m, c = json.loads((RAW/f'places/rooms/{ROOMS[k][0].removesuffix("-X")}-W.json').read_text())['line']; return m*84+c

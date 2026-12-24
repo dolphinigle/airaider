@@ -96,6 +96,62 @@ Asked for in point 2310: every skill shown; below 4 stars a small plate (name, s
 - **Checked** (Haiku, on enlarged crops): names, stars, numbers and people right in all six but one: in `c34-before` the cage at the front right had 3 stars instead of 4. Mended by `star34.py`: the row's own last star copied one step to the right, only that spot changed (an edit prompt and pasted stars both failed in round 33).
 - **Next (point 2312):** the page where the player decides whom to recruit or dismiss. The accepted Dormitory (`screens/building-8-dormitory-rooms.jpg`) has no place for recruits waiting to be hired; the Prison (`building-9-prison.jpg`) has its strip of pens.
 
+## Round 35: who stays (the page behind "Go to ...")
+
+Asked for in point 2312: "design the concept for the page where player choose who to recruit / dismiss etc". Four layouts as a playable mock, before any drawing (the page's mock tab, "Who stays"; "Go to Dormitory" and "Go to Prison" at the end of the reveal now lead there). **Verdict: dropped (point 2319):** the player's own on the right are not needed, there can be very many newcomers, and the card must show what v5's does.
+
+**What decides** (from v5's rules): everybody new is level 1 (R68) and the wage at level 1 is nothing, so neither is shown. Shown: stars, every skill, the five attributes, a personality trait, the weeks left before they leave (3, D-0605); for a captive the price once trained. The scarce thing is the room: 12 in the example, 40 late in the game; 8 pens. So the page must also answer "who leaves".
+
+**Games looked at** (a quick web search on eight of them, the rest from Claude's memory, not checked):
+| Game | What it does | Taken |
+|---|---|---|
+| Fallout Shelter | Newcomers stand in a line outside the door; you drag them into a room. Full: one of yours must be put out first, and there is no way to turn a waiting one away, which players complain about | A, B; dismiss and swap always there |
+| Mount & Blade: Bannerlord | Two lists face to face, troops and prisoners moved across; recruiting blocked when the party is full | D |
+| Metal Gear Solid V | A waiting room and a brig; the worst are dismissed by themselves when full, which players distrust | nothing leaves by itself except by the timer |
+| Fire Emblem Fates | A prison of few places; per captive persuade, bribe or release | few verbs a person |
+| Darkest Dungeon (memory) | Recruits listed beside the roster, dragged into it | A |
+| Two Point Hospital | Applicants one by one as cards with traits; good ones are gone if you wait | C; the timer |
+| Crusader Kings 3 | One prisoners' list with many verbs and a mass action whose effect surprised players | C shows each one's fate before Done |
+| Battle Brothers | Dismissing costs morale without compensation; players reload to see a recruit's stats | everything is shown before the choice |
+
+**The layouts** (`mock/choose.js`, data and pictures in git before round 36):
+- **A. In the building:** the waiting people stand at the left, the Rooms tab at the right; a click shows them in a strip with Hire and Dismiss, or drag them into a room.
+- **B. Line-up:** everybody across the hall, the picked one in a band, the player's own as a row at the bottom.
+- **C. Cards:** all as cards, a tick each, changed freely; Done settles it at once.
+- **D. Side by side:** the picked one against one of the player's own, skill by skill, swap with one button.
+- **In all four:** the picked skill lights up who of the player's own has it, with its stars; full means "Who leaves?", answered by a click; dismissing one of the player's own asks once; everything can be undone. *Claude's:* all of it, for the designer to judge.
+
+**Checks:** `node frames35.cjs <out> AB` and `CD`, side by side, under a minute: boxes, and hire, swap, drag, dismiss, undo, Done played through.
+
+## Round 36: who stays, for a long list
+
+Only the newcomers (point 2319), 40 in the mock, the late game's worth; Hire or Dismiss (Keep or Let go), one count of rooms left. **Verdict (point 2321): A's big card is good; its face grid is not, the list must carry the information.** B and C are in git (`bd0b1b1df` or its rebased copy).
+- **A. Card and faces:** the picked one large with everything; everybody else as small faces (main skill, stars, last week in red), 40 without a scroll.
+- **B. One by one:** one large card at a time, thrown right to hire or left to dismiss, or by the buttons; the faces in a strip below.
+- **C. Wall of cards:** six full cards at a time, all facts open, the rest by scrolling.
+- **In all three** (*Claude's*): sorted by stars; stars and one skill as filters; a filter can dismiss all it shows at once, asked once; one undo.
+- **The people are v5's own:** `dump36.mts` rolls 34 recruits and 20 captives with v5's engine and reads what its card shows; those already in the reveal keep their name, skills and line, their background set by hand to fit. Pictures: v5's, except the reveal's ten. `choose_art.py`, `choose_faces.py`.
+- **Checks** (`frames36.cjs`, in git): boxes; every one of the 80 people on A's and B's card (nothing overlaps, nothing cut); hire, dismiss, undo, filter, dismiss all, throw played through.
+
+## Round 37: the big card and a list to compare in
+
+The big card of round 36's A, and v5's Roster row for the list (point 2321). **Verdict (point 2323): looks good; larger stars, and recruits and captives together.**
+- **A row:** face, name, stars, race, gender, weeks left; every skill with its stars, the main one lit, and the number of the attribute it works from. Nine rows at a time, the rest by scrolling; click or the up and down keys. Traits stay on the big card.
+- **Dismiss or Let go marks:** the row greys with "Leaves" (a captive "Goes free"), the big card wears a band "at week's end", the button becomes Undo. The person stays in the list. A chip counts the marked and shows only them.
+- **Filters** by stars or skill; a skill sorts the list by its stars; all shown can be marked, or unmarked, at once.
+- **Checks** (`frames37.cjs`, in git): all 64 people on the card and in the list, every action played.
+
+## Round 38: recruits and captives in one list
+
+Round 37 with 24 recruits and 16 captives together, by stars (point 2323). **Verdict (point 2325): the marker of the two kinds must be better.**
+- **A captive:** Capture or Let go, a steel-blue row with a bars mark; pens counted beside beds. Buttons show one kind only.
+- **Stars** about 1.5 times larger in the rows (a line of their own, the row three lines, seven rows at a time) and on the big card.
+- **Checks** (`frames38.cjs`, in git): all 40 fit on the card and in the list; hire, capture, mark, undo, filters, mark all, both ways in from the reveal.
+
+## Round 39: a marker for each kind
+
+Point 2325: a band at the row's left with crossed swords on gold (recruit) or prison bars on steel (captive), the same on a named plate under the big picture and on the filter buttons; the face's frame carries the rarity. Shackles were tried first: Haiku read them as "three linked rings". **Verdict: waiting on the designer.** Checks: `node frames39.cjs <out> look` and `play`.
+
 ## Handover: the opening mock
 
 For the session that builds the opening (pt 2298). What is settled, and how to draw more of it, is in [concept-art.md](../../docs/design/concept-art.md) section 5; this is the groundwork behind it. Motions and timings are *Claude's*, liked in the mock but never ruled on one by one.

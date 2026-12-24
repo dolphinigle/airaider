@@ -275,7 +275,7 @@ Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295;
 - **Nothing is decided here:** no hire, dismiss, wage, gold or tick. At the end "Go to Dormitory" and "Go to Prison" with how many wait there; relics are simply kept.
 
 **The rules, for every merc cover:**
-- **Which cover:** one per skill lean and one per race lean, and a plain one; a ticket with several leans wears one of them at random (pt 2228). Two variations each at least; 1 and 2 stars may share (pt 2228). The narrow trim along the hem is the star's colour: grey, green, blue, purple, gold.
+- **Which cover:** one per skill lean and one per race lean, and a plain one; a ticket with several leans wears one of them at random (pt 2228). Two variations each: one standing and one sitting, in different cloaks (pt 2316); 1 and 2 stars share (pt 2228). Captives come in the same four star versions (pt 2316). Always a cloak with some features of the trade: heavy gear with a hood, a coat with a mask, wrapped cloth and wondrous mantles were tried and dropped (pt 2318, E-0655). The narrow trim along the hem is the star's colour: grey, green, blue, purple, gold.
 - **The garment:** a real, worn cloak of that trade or people, in its own stuff and colours, with one thing of the trade on the back (pts 2247, 2249, 2259). Believable, never a costume or a joke. The hood's shape differs from cover to cover (pt 2264).
 - **Sitting and standing of one trade wear different cloaks** (pt 2281).
 - **What shows:** no face, hair, skin or hand, nothing that tells man from woman; the face opening is dark. Standing: nothing else. Sitting: one slight hint low at the hem (a boot's toe, a shoe's tip, clogs, wolf toes; pt 2274), never a leg.
@@ -291,7 +291,7 @@ Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295;
 4. **Check by measuring,** then by a Haiku look: head and body against the ruler (`heads22.py`, `measure.py`), then squished, tiny, silly, anything of the wearer showing, the trade told at a glance.
 5. **A failed one** is drawn afresh, without the failed try attached; it repeats its fault.
 
-Prompts and cutters, all in E-0650: standing `compose17.py`, `compose19.py`, `covers6.py`; sitting `compose23.py`, `covers8.py`, `covers9.py`. `covers.json` there is a first draft of texts for all 31, not a table.
+Prompts and cutters, all in E-0650: standing `compose17.py`, `compose19.py`, `covers6.py`; sitting `compose23.py`, `covers8.py`, `covers9.py`. `covers.json` there is a first draft of texts for all 31, not a table; the table is [E-0656](../../experiments/E-0656-the-covers-table-31-kinds-standing-sitting-and-captive-in-fo/README.md) (a draft until the designer has read it).
 
 **The rarity on everyone (pt 2295):** a glow in the star's colour on the floor under them, and a thin outline in the same colour round their outside, covered and uncovered, mercs, captives and relics alike. Drawn by the game, never painted in; round a cage only the outside, not the gaps between the bars.
 
@@ -301,7 +301,7 @@ Prompts and cutters, all in E-0650: standing `compose17.py`, `compose19.py`, `co
 
 **Captives (pts 2290, 2292, 2295).** They follow their trade or people as the mercs do (Melee, Magic, Cooking, Wolfkin drawn). Two versions, one at random:
 - **Half-draped cage:** a cloth over the top part of a real cage in the trade's make, below it a black silhouette through the bars. A fifth taller than a person, so the captive fits standing. On the reveal the cage bursts apart and the cloth flies off; nothing of it stays round the captive.
-- **Tied up:** the cloaked person bound round the upper arms and waist in the trade's bonds (fighter chain and padlock, mage thin cords and wax seals, cook hemp rope, wolfkin hide straps). Plainly a person, never a parcel. The bonds snap into short broken pieces, the cloak flies off.
+- **Tied up:** the cloaked person held by huge, exaggerated bonds in the trade's stuff, each star of a kind held another way (chained to a post, a yoke, stocks, an anchor, a net, an iron ball; point 2324, the lines in `E-0656 ties.py`). The first samples' thin cords are replaced. Plainly a person, never a parcel. The bonds snap into short broken pieces, the cloak flies off.
 - **Uncovered:** the captive's sprite, angry, with a small iron cuff and a few broken links on one ankle, in every pose. Haiku picks the place: the cuff drawn in six labelled places, it names the letter (asked for coordinates it is 10 to 20 pixels off). A robe over both ankles: no cuff, the collar or chain is enough.
 - **To draw:** cages on grey boxes that mark each one's size (`samples/ruler-cages.webp`, `compose28.py`); the tied beside the standing stranger (`samples/ruler-stranger.webp`, `compose29.py`); the bursts as rings of pieces with an empty middle (`samples/captives-*.webp`; bonds: `prompts/c30-snap.txt`). Left for the set: the mage's cords thicker, the hide straps less like bark.
 
