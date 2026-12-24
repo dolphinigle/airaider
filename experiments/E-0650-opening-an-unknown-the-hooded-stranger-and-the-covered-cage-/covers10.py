@@ -4,7 +4,7 @@ from PIL import Image
 from scipy import ndimage as N
 from concurrent.futures import ProcessPoolExecutor as PP
 g = {'__file__': os.path.abspath('covers3.py'), '__name__': 'm'}; exec(open('covers3.py').read(), g)
-P = json.load(open('mock/people.json'))['captive']; KIND = {'melee': 0, 'magic': 1, 'cooking': 2, 'wolfkin': 3}; K4 = [KIND.get(u['f'], i % 4) for i, u in enumerate(P)]
+P = json.load(open('mock/people.json'))['captive']; KIND = {'melee': 0, 'magic': 1, 'cooking': 2, 'wolfkin': 3}; K4 = [KIND.get(u['f'], {'elf': 1, 'dragonkin': 3}.get(u['f'], 0 if u['n'] == 'Amara' else 2)) for u in P] # the narrow mage's cage only for the mage and a slim captive
 def key(k):
     a = np.asarray(Image.open(f'raw/pics/{k}.png').convert('RGB')); K = g['K'].key(a.copy()); return np.asarray(K[0] if isinstance(K, tuple) else K).astype('uint8').copy()
 def ruler(K): m = K[..., 3] > 60; r = np.where(m[:, :400].any(1))[0]; return int(r[-1] - r[0] + 1), int(r[-1])
