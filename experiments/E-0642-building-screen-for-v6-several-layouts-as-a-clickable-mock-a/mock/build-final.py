@@ -1,5 +1,9 @@
-# The final drawings as the page's "Drawn" pictures: python3 mock/build-final.py <farm id> <smithy id> <farm upgrades id>
-import os, sys
+# Copies the drawn screens for the page: look/final-<building>.jpg, look/ups-<building>.jpg (another tab). Usage: build-final.py
+import os
 from PIL import Image
-H = os.path.dirname(os.path.abspath(__file__))
-for b, i in zip(('final-farm', 'final-smithy', 'ups-farm'), sys.argv[1:]): Image.open(f'{H}/../raw/pics/{i}.png').convert('RGB').save(f'{H}/look/{b}.jpg', quality=93); print(b, i, os.path.getsize(f'{H}/look/{b}.jpg') // 1024, 'KB')
+H = os.path.dirname(os.path.abspath(__file__)); D = f'{H}/../raw/pics'
+N = {'farm-ups': 'ups-farm', 'dormitory-rooms': 'ups-dormitory'}
+for k in 'farm farm-ups smithy tavern warehouse broker dormitory dormitory-rooms prison museum torture pit embassy warroom gate'.split():
+    f = next((x for x in (f'{D}/r18-{k}-fixed.png', f'{D}/r18-{k}.png') if os.path.exists(x)), None)
+    if f: Image.open(f).convert('RGB').save(f"{H}/look/{N.get(k, 'final-' + k)}.jpg", quality=90); print(k, os.path.basename(f))
+    else: print(k, 'MISSING')

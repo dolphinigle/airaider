@@ -5,7 +5,7 @@ date: 2026-12-23
 status: done
 type: lab
 question: Do the 603 large-bulge men held out of E-0626 draw well with the agreed bulge line, the bulge clear but not sexual?
-verdict: "Yes: all 603 large-bulge men drawn with the agreed bulge line, one refusal drawn on a second try; the merge with E-0626 waits for folder 4."
+verdict: "Yes: all 603 large-bulge men drawn with the agreed bulge line and merged with E-0626 into /mnt/work/airaider-splash-v6: all 5,482 v6 unit splashes drawn, faces cut; E-0626's 13 refusals drew on a plain retry."
 decisions: [D-0838, D-1103]
 commit:
 ---
@@ -86,3 +86,7 @@ Folder 4 messaged that E-0626 finished (4,866 of 4,879 drawn, 13 refused). `merg
 **No picture, refused by the filter (13, all E-0626, held, never reworded):** catkin-man/thrall-intimidation-1 (violence), easterner-man/spirit-unorthodox-4 (sexual), easterner-man/thrall-alchemy-1 (violence), easterner-woman/intimidation-2 (sexual), easterner-woman/thrall-intimidation-1 (violence, sexual), northerner-man/crossbow-1 (violence), northerner-man/thrall-doctor-2 (violence, self-harm), orc-man/crossbow-2 (violence), westerner-woman/dark-1 (sexual), westerner-woman/spirit-nature-2 (sexual), westerner-woman/unarmed-4 (violence), wolfkin-woman/thrall-alchemy-2 (sexual), wolfkin-woman/thrall-magic-4 (sexual).
 
 A later redraw goes into `/mnt/work/airaider-bulge/fixes/` (or a source folder); rerun `python3 -B merge.py`, which copies only what changed.
+
+**The 13 refused, one more try each (the designer: "do one more try each"), same prompts, into `fixes/`:** 11 drew; refused again: easterner-woman/thrall-intimidation-1 (violence) and northerner-man/thrall-doctor-2 (violence, self-harm). Merge rerun: **5,480 of 5,482 drawn**, every face cut. The 11 are on the page's "Refused, retried" tab for the designer to look at. A refusal seems to be partly chance: 11 of 13 drew on a plain second try (one of one in this run's own bulk).
+
+**The two refused twice, a third try (the designer: "these two try one more time"):** both drew, same prompts. Merge rerun: **all 5,482 drawn**, every face cut. `merge.py` now skips a source's old picture when `fixes/` holds a redraw of it, so a rerun never puts the old one back even for a moment. Lesson: a refusal here is mostly chance: all 13 of E-0626's drew on a plain second or third try, none reworded.

@@ -1,0 +1,32 @@
+"""Round 6: do the two lifted layers still line up with the whole picture? Then people go between them.
+  python3 fit.py [room ...]  -> shift and difference of each layer against W; raw/shown/<room>-X.jpg (with people), raw/cut/<room>-X-front.png"""
+import sys, json, pathlib, numpy as np
+from PIL import Image; from scipy import ndimage as N; from concurrent.futures import ThreadPoolExecutor
+import layers as L, place as P
+H = pathlib.Path(__file__).resolve().parent; RAW = H/'raw'; sys.path.insert(0, str(H.parents[1]/'v5/server/unitart')); import magenta_key as K
+def grad(a): g = N.gaussian_filter(a@[.299, .587, .114], 1.2); return np.hypot(N.sobel(g, 0), N.sobel(g, 1))
+def shift(a, b, m):  # best whole-pixel move of b onto a, by edges inside mask m; and how well they match there (1 = the same)
+    best = (-9, 0, 0); ga, gb = grad(a), grad(b); y, x = np.nonzero(m); k = slice(None, None, max(1, len(y)//60000)); y, x = y[k], x[k]; h, w = m.shape; va = ga[y, x]
+    for r, c0, st in ((24, (0, 0), 4), (4, None, 1)):
+        cy, cx = c0 or best[1:]
+        for dy in range(cy-r, cy+r+1, st):
+            for dx in range(cx-r, cx+r+1, st):
+                v = gb[np.clip(y+dy, 0, h-1), np.clip(x+dx, 0, w-1)]; c = np.corrcoef(va, v)[0, 1]
+                if c > best[0]: best = (float(c), dy, dx)
+    return best
+def prep(r):
+    w = Image.open(RAW/f'pics/{r}-W.png').convert('RGB'); S = w.size; A = np.asarray(w).astype(float)
+    f = Image.open(RAW/f'pics/{r}-WF.png').convert('RGB'); s0 = f.size; f = f.resize(S, Image.LANCZOS); q = K.key(np.asarray(f)); q = np.asarray(q[0] if isinstance(q, tuple) else q).astype('uint8'); b = Image.open(RAW/f'pics/{r}-WB.png').convert('RGB').resize(S, Image.LANCZOS); B = np.asarray(b).astype(float)
+    m = q[..., 3] > 128; inn = N.binary_erosion(m, iterations=6); out = ~N.binary_dilation(m, iterations=40)
+    cf, dy, dx = shift(A, q[..., :3].astype(float), inn); cb, by, bx = shift(A, B, out)
+    print(f'{r}: sizes {S} {s0}; front covers {m.mean():.0%}, moved ({dx},{dy}) px, match {cf:.2f}; background moved ({bx},{by}) px, match {cb:.2f}, colour difference {np.abs(A-B)[out].mean():.1f} of 255', flush=True)
+    lab, n = N.label(m, np.ones((3, 3)))
+    for s in N.find_objects(lab):
+        if (s[0].stop-s[0].start)*(s[1].stop-s[1].start) > 4000: print('   piece x', *(round(v/S[0]*100) for v in (s[1].start, s[1].stop)), ' y', *(round(v/S[1]*100) for v in (s[0].start, s[0].stop)))
+    Q = Image.fromarray(q, 'RGBA'); k = r+'-X'; (RAW/'cut').mkdir(exist_ok=True); Q.save(RAW/f'cut/{k}-front.png'); f.save(RAW/f'pics/{k}-front.png'); w.save(RAW/f'pics/{k}.png'); P.CAST[k] = P.CAST[r]; P.HINT[k] = P.HINT.get(r, ''); return k, b
+if __name__ == '__main__':
+    with ThreadPoolExecutor(2) as ex: got = list(ex.map(prep, sys.argv[1:] or L.R))
+    with ThreadPoolExecutor(4) as ex: pl = dict(ex.map(P.haiku, [k for k, _ in got]))   # places are read off the whole picture
+    for k, b in got:
+        for p in pl[k]['places']: print(k, p['x'], p['y'], p['behind'], p['why'])
+        b.save(RAW/f'pics/{k}.png'); P.show(k)

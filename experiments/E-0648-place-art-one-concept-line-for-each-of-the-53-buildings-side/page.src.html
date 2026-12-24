@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Fort building concepts</title>
+<meta name="claude:search" content="Concept lines for the 53 buildings of a fantasy fort game, grouped by kind. Each entry gives the room's space, its things, who stands in it and what the worker sprite brings; some show an accepted concept picture. Also the rules for designing rooms and the small facade details for each kind. A dark blue reading page under a wide painting of the fort. Also called a room concept table or art bible.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Alegreya:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#17233a;--deep:#101a2d;--ink:#f1f3f7;--mut:#b5c1d6;--roof:#e58a5c}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya Sans",Candara,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-inline:max(16px,calc((100vw - 1240px)/2),4vw)}
+.hero{display:block;width:100%;height:auto;max-height:62vh;object-fit:cover;object-position:50% 40%}
+h1,h2,h3{font-family:Alegreya,Georgia,serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,50px)}h2{font-size:32px}h2 span{color:var(--mut);font-size:22px}h3{font-size:22px}
+p{margin:0;max-width:70ch}.lead{margin-top:12px;font-size:19px}
+nav{position:sticky;top:0;z-index:2;display:flex;overflow-x:auto;background:var(--roof);padding-inline:max(8px,calc((100vw - 1240px)/2 - 12px))}
+nav a{flex:none;color:#23120a;font-weight:700;text-decoration:none;padding:12px;min-height:44px}nav a:focus-visible{outline:3px solid #23120a;outline-offset:-4px}
+.rules{background:var(--deep)}ol{margin:16px 0 0;padding-left:1.3em;columns:2 340px;column-gap:48px}li{margin-bottom:10px;break-inside:avoid}li::marker{color:var(--roof);font-weight:700}
+section:nth-of-type(odd){background:var(--deep)}
+.f{margin:10px 0 22px;color:var(--mut)}.f b{color:var(--roof)}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:30px 34px}
+article img{display:block;width:100%;height:auto;border-radius:4px;margin-bottom:10px}
+.n{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin-bottom:4px}small{color:var(--roof);font-size:14px}
+.t{color:var(--mut);margin-top:4px}.w{margin-top:4px;font-size:15px;color:var(--mut);font-style:italic}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}.tabs button{font:700 17px "Alegreya Sans",Candara,sans-serif;min-height:44px;padding:8px 18px;border:2px solid var(--roof);border-radius:4px;background:none;color:var(--ink);cursor:pointer}.tabs button[aria-selected=true]{background:var(--roof);color:#23120a}.tabs button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+[hidden]{display:none!important}
+table{border-collapse:collapse;width:100%;max-width:980px;margin-top:18px}th,td{text-align:left;vertical-align:top;padding:7px 12px 7px 0}thead th{color:var(--mut);font-weight:500}
+.k th{font:700 26px Alegreya,Georgia,serif;color:var(--roof);padding-top:26px}.f0 th,.f0 td{border-top:1px solid #34466b}.c{font-weight:700;font-variant-numeric:tabular-nums}
+@media(max-width:560px){table{font-size:15px}th,td{padding-right:8px}}
+figure{margin:34px 0 0}figure img{display:block;width:100%;height:auto;border-radius:4px}figcaption{margin-top:10px}figcaption span{color:var(--mut);font-size:18px}figcaption p{color:var(--mut)}
+#pilot .without,#pilot.empty .with{display:none}#pilot.empty .without{display:block}
+.sw{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:700;cursor:pointer}.sw input{width:22px;height:22px;accent-color:var(--roof)}
+.bh{margin-top:34px}.tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:0 18px}.tri figure,.two figure{margin-top:12px}.one{max-width:560px}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:0 18px}
+</style></head><body>
+<img class="hero" src="{{HERO}}" alt="The accepted concept painting of the fort at tier 3, every room open to view">
+<header class="band"><h1>Fort building concepts</h1><p class="lead">One line for each of the 53 buildings, to read side by side. All are first drafts. Look for two rooms that feel like the same room, and for any that feel forced.</p>
+<div class="tabs" role="tablist"><button role="tab" id="t-layers" aria-controls="layers" aria-selected="true">Front and background</button><button role="tab" id="t-bright" aria-controls="bright" aria-selected="false">Tiers</button><button role="tab" id="t-pilot" aria-controls="pilot" aria-selected="false">Pilot rooms</button><button role="tab" id="t-slots" aria-controls="slots" aria-selected="false">Slots and poses</button><button role="tab" id="t-rooms" aria-controls="rooms" aria-selected="false">Room concepts</button></div></header>
+<div id="pilot" role="tabpanel" aria-labelledby="t-pilot" hidden><section class="band"><h2>Pilot rooms</h2><p class="f">Five rooms drawn once each from their concept lines, with no redraws. The people are real v6 sprites, placed by code where Haiku found room to stand.</p><label class="sw"><input type="checkbox" id="ppl" checked> Show the people</label>{{PILOT}}</section></div>
+<div id="layers" role="tabpanel" aria-labelledby="t-layers"><section class="band"><h2>Front and background</h2><p class="f">The whole room is drawn first, front pieces included. Two more calls work from that picture: one lifts out the front pieces, the other paints the room without them.</p><p class="f"><b>Front:</b> one to three loose pieces, waist high or lower, that a person can stand behind. <b>Background:</b> everything else. Both lists for all 53 buildings are on the Room concepts tab.</p>{{LAYERS}}</section></div>
+<div id="bright" role="tabpanel" aria-labelledby="t-bright" hidden><section class="band"><h2>Vibrant, through the tiers</h2><p class="f">Vibrant and colourful, with one general line for every room and no colour chosen for anything in it.</p>{{BRIGHT}}</section></div>
+<div id="slots" role="tabpanel" aria-labelledby="t-slots" hidden><section class="band"><h2>Slots and poses</h2><p class="f">The most people each room is drawn for, who they are and the sprite pose they use. Five is the most a room holds. A worker away on a quest, or on a break, leaves the place empty.</p>
+<table><thead><tr><th scope="col">Building</th><th scope="col">Slots</th><th scope="col">Who</th><th scope="col">Pose</th></tr></thead>{{SLOTS}}</table></section></div>
+<div id="rooms" role="tabpanel" aria-labelledby="t-rooms" hidden>
+<nav aria-label="Kinds of building"><a href="#rules">Rules</a>{{NAV}}</nav>
+<section id="rules" class="band"><h2>The rules</h2><ol>
+<li><b>The space first, then the furniture.</b> A tunnel, a barn, a ward, a tower top.</li>
+<li><b>Natural before different.</b> Each room is what a real one would be. No colours are assigned: walls keep their real materials, and colour comes from the things in the room.</li>
+<li><b>Things may stand anywhere, the middle included.</b> Once a room is drawn, five standing places are found in it, spread however the room allows. Two or three people is the usual case. A worker can also stand behind a big piece, such as a planning table, because that piece sits on the front layer.</li>
+<li><b>A room holds everyone the game puts there, not only its workers.</b> Mercs at leisure in the Morale rooms, visitors in the Prestige rooms, thralls off duty in theirs, the quest's squad in the War Room, the merc being loaned in the Contracts Office, the captive being sold in the Broker's Hall.</li>
+<li><b>A standing place needs no prop of its own.</b> The sprite brings what the worker uses. The room can still have the same kind of thing as decoration, such as a spare anvil at the front of the Smithy.</li>
+<li><b>A tier grows the same room.</b> It gets better made and fuller, never a different room.</li>
+<li><b>One seamless facade.</b> The whole fort shares it, in the materials of the Gate's tier, and every bay joins the next. A building's kind shows only in swapped details, such as decorative pillars for Prestige.</li>
+</ol></section>
+{{SECS}}
+</div>
+<script>
+document.getElementById('ppl').addEventListener('change',e=>document.getElementById('pilot').classList.toggle('empty',!e.target.checked));
+const T=['layers','bright','pilot','slots','rooms'],show=n=>T.forEach(k=>{document.getElementById(k).hidden=k!==n;document.getElementById('t-'+k).setAttribute('aria-selected',k===n)});
+T.forEach(k=>document.getElementById('t-'+k).addEventListener('click',()=>show(k)));
+</script>
+</body></html>

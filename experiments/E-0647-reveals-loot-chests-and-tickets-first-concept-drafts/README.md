@@ -1,0 +1,28 @@
+---
+id: E-0647
+title: 'Reveals: loot, chests and "tickets", first concept drafts'
+date: 2026-12-24
+status: running
+type: lab
+question: What should the thing v5 calls a ticket be in v6, and which moments of getting loot are drawn first?
+verdict:
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+The designer (D-1103 point 2212): the concept art for loot and captives; "ticket" was a placeholder, suggest more RPG-like things; first drafts first, to see what to do first and later.
+
+## Setup
+
+- Facts from v5: `BoxReveal.tsx`, `pull.tsx`, `screens/Unknowns.tsx`, `screens/Reward.tsx`; [loot.md](../../docs/design/loot.md), [relics.md](../../docs/design/relics.md), [quests.md](../../docs/design/quests.md) "Tickets: Unknowns".
+- Drafts, no mock: `compose.py` writes `prompts/d1-*.txt` and `jobs.txt`; `drawall.sh` draws five at a time on the Codex subscription. References: the accepted farm, fort and week screens; the recruit, the captive and the five-star recruit are finished v6 splashes (elf-man/survival-1, northerner-man/thrall-melee-1, dragonkin-woman/fire-1).
+- Four ideas for the ticket, each unopened and opening: **a** under a cover (Hooded Stranger, Covered Cage, Wrapped Relic), **b** sealed papers (Letter of Introduction, Arrest Warrant, Relic Map), **c** keys (Inn Key, Cell Key, Vault Key), **d** fate cards (The Wanderer, The Prisoner, The Relic). All names are *Claude's* proposals.
+- Ten moments: a find on a quest, the haul at home, the five chests, a chest waiting, opening, its contents, a recruit, a captive, a relic, a five-star recruit.
+
+## Result
+
+Round 1: all eighteen drawn. The page: https://claude.ai/artifact/EGg5MkaooEBEqux9RvSUgJ. Waiting for the designer's picks: what a ticket becomes, and the order of the moments.
+
+Haiku's read: no serious mistake; every word and star count right, everyone adult, the people recognisable. Small slips: the stranger's face partly lit (a1), the captive's scarred eye looks open (m8).
