@@ -48,6 +48,11 @@ for kind in ('room', 'cell'):
             put(f"{kind}/{RACES[n * 3 + i // 2]}-{('man', 'woman')[i % 2]}", '/tmp/claude-1000/s/625271536857/scratchpad/t.png', q=88)
 for g in 'leather acid lightning-essence rope armaments fine-armaments ink wine jewelry'.split(): put(f'g/{g}', f'{P}/goods/{g}.png', (110, 110), 82)
 for t in '1234': put(f'big/gate{t}', f'{P}/buildings/gate-t{t}.jpg', (420, 420), 80)
-for f in 'jarldom kingdom empire isles woods horde tribes bazaar throne'.split(): put(f'f/{f}', f'{P}/factions/seal-{f}.webp', (120, 120), 84)
+for f in 'jarldom kingdom empire isles woods horde tribes bazaar throne'.split(): put(f'g/{f}', f'{P}/factions/seal-{f}.webp', (120, 120), 84)
+for k in 'table house desk gifts'.split(): # round 17: four ideas for the Embassy's tiles
+    im = Image.open(f'{E}/r17-emb-{k}.png').convert('RGB'); w, h = im.width / 3, im.height / 3
+    for i, f in enumerate('jarldom kingdom empire isles bazaar tribes woods throne horde'.split()):
+        x, y = i % 3 * w, i // 3 * h; im.crop((round(x + 9), round(y + 9), round(x + w - 9), round(y + h - 9))).resize((230, 230), Image.LANCZOS).save('/tmp/claude-1000/s/625271536857/scratchpad/t.png'); put(f'te/{k}/{f}', '/tmp/claude-1000/s/625271536857/scratchpad/t.png', q=86)
+put('t/embassy/empty', f'{P}/tiles/embassy-empty.jpg', (230, 230), 82)
 if os.path.exists(f'{E}/r16-room-warroom.png'): put('room/warroom', f'{E}/r16-room-warroom.png', (1600, 900), 80)
 open(f'{H}/pics.js', 'w').write('window.PICS=' + json.dumps(out) + ';\nwindow.UNITS=' + json.dumps({k: {**{x: y for x, y in u.items() if x != 'pic'}, 'rg': u['pic'].split('/')[0]} for k, u in U.items()}) + ';\n'); print(len(out), 'pictures', os.path.getsize(f'{H}/pics.js') // 1024, 'KB')
