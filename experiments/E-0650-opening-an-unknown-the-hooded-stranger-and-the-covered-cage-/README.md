@@ -150,7 +150,14 @@ Round 37 with 24 recruits and 16 captives together, by stars (point 2323). **Ver
 
 ## Round 39: a marker for each kind
 
-Point 2325: a band at the row's left with crossed swords on gold (recruit) or cuffs on steel (captive), the same on a named plate under the big picture and on the filter buttons; the face's frame carries the rarity. Closed rings read as "three linked rings" and plain bars as "III" to Haiku; of five more shown to it unnamed, open cuffs were read at once. **Verdict: waiting on the designer.** Checks: `node frames39.cjs <out> look` and `play`.
+Point 2325: a band at the row's left with crossed swords on gold (recruit) or cuffs on steel (captive), the same on a named plate under the big picture and on the filter buttons; the face's frame carries the rarity. Closed rings read as "three linked rings" and plain bars as "III" to Haiku; of five more shown to it unnamed, open cuffs were read at once. **Verdict: accepted, to be drawn (point 2329).** Checks: `node frames39.cjs <out> look` and `play`.
+
+## Round 40: who stays, drawn
+
+Three finished pictures over the mock's exact screens (point 2329): `c40-recruit-c` (Silvan), `c40-captive` (Odile, Capture or Let go), `c40-marked-c` (Ilyra and Runa leave when the week ends). **Verdict: waiting on the designer.**
+- **How:** `shots40.cjs` (the screens; with `2.4` the list alone, large), `compose40.py` (prompts, references), `drawall.sh jobs40.txt` (1.5 to 2.5 minutes).
+- **Lesson:** a dense list needs its portraits as close-ups and itself enlarged among the references, and every row's icons named; with full bodies as the reference the faces and some icons came out wrong. Even then about one letter or digit in a picture slips ("Obile", 8.6 for 7.6): `mend40.py` lifts the right letters out of the sister picture and lays them on the row's own ground. Copying a rectangle showed a seam.
+- **Checked** (Haiku, painting beside mock, row by row): names, numbers, stars, icons, faces.
 
 ## Handover: the opening mock
 
