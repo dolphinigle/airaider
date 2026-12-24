@@ -1,0 +1,585 @@
+{
+ "open": {
+  "Plain": [
+   "opens like a sheet off a line",
+   "the short cape flips over the hood",
+   "a small travelling trunk",
+   [
+    "rusty bars bent open, a torn hinge",
+    "square iron bars, a door off its hinge",
+    "blackened bars, turned corner posts",
+    "dark bars, gilded corner posts and roof edge"
+   ],
+   [
+    "frayed rope ends",
+    "rope lengths, a split stake",
+    "a yoke snapped in two, rope ends",
+    "dark links, gold locks sprung open, two rings torn from the ground"
+   ]
+  ],
+  "Melee": [
+   "heavy, turns over once, shoulder plates down",
+   "half turned inside out, leather collar leading",
+   "a greatsword planted in the ground",
+   [
+    "bent rusty bars",
+    "short riveted bars, the big padlock sprung",
+    "doubled steel bars, twisted apart",
+    "black steel bars, gilded rivets"
+   ],
+   [
+    "rusty links, the iron ball rolling off",
+    "bent thick links, the great padlock burst",
+    "a bent iron post, polished links, two broken locks",
+    "black and gold links, gilded stakes torn out, a cracked gold lock"
+   ]
+  ],
+  "Ranged": [
+   "swept off sideways, shoulder cape spread",
+   "stiff, sails off flat with the flap open",
+   "a round straw target",
+   [
+    "cracked staves, string ends",
+    "snapped bow staves, curling cord",
+    "smooth staves, horn tips",
+    "dark yew stave pieces, gold tips"
+   ],
+   [
+    "torn net squares, knots",
+    "a straw target torn in two, snapped arrows, rope ends",
+    "steel jaws broken apart, a spring, waxed rope ends",
+    "golden arrows broken in half, dark rope ends"
+   ]
+  ],
+  "Magic": [
+   "billows up round, moons showing",
+   "the layers fan out like pages",
+   "two thick old books",
+   [
+    "crooked thin bars",
+    "slender bronze bars, red seals in halves",
+    "bronze bars, silver star shapes",
+    "gold bars, bent in curves"
+   ],
+   [
+    "grey rope ends, wax crumbs",
+    "iron ring halves, chain links, a red seal split in two",
+    "chunks of carved stone, silver links, violet seal pieces",
+    "curved golden ring pieces, shining seal splinters"
+   ]
+  ],
+  "Spirit": [
+   "falls open in three straight sheets",
+   "unwinds in one long spiral",
+   "a low stone temple step",
+   [
+    "rough slats, splinters",
+    "pale lattice pieces with their joints",
+    "carved white wood, silver bells",
+    "white wood, flakes of gold leaf"
+   ],
+   [
+    "long torn linen strips",
+    "wooden beads scattering, a snapped cord",
+    "a broken stone post, white bands, the silver bell tumbling",
+    "great golden beads scattering, a snapped cord"
+   ]
+  ],
+  "Nature": [
+   "sheds straw as it goes",
+   "drops flat and heavy like a wet rug, moss crumbs",
+   "a mossy tree stump",
+   [
+    "dry dead twigs",
+    "bent willow rods, torn ends",
+    "green willow rods, loose leaves",
+    "white-barked rods, golden leaves"
+   ],
+   [
+    "dry thorny twigs",
+    "torn root ends, clods of earth",
+    "a split tree trunk, cut vines, long thorns",
+    "twisted vine pieces, golden petals"
+   ]
+  ],
+  "Athletics": [
+   "swings wide, fleece collar first",
+   "round and full of air, rope lacing loose",
+   "a coil of ship's rope",
+   [
+    "split branches",
+    "rough log pieces, long splinters",
+    "squared oak beam ends",
+    "dark oak pieces, gold bands sprung open"
+   ],
+   [
+    "frayed rope, a log rolling off",
+    "thick rope ends, two stakes torn out",
+    "a tree trunk broken in the middle, tarred rope ends",
+    "two snapped masts, white rope ends, gold clamps"
+   ]
+  ],
+  "Cooking": [
+   "a puff of flour, the apron strings trailing",
+   "tumbles like a thrown quilt",
+   "a low wooden crate",
+   [
+    "a bent larder grate in pieces",
+    "grey bars, a hook, an empty bowl",
+    "iron bars, copper fittings",
+    "copper and gold bars"
+   ],
+   [
+    "greasy rope loops cut through",
+    "barrel staves and hoops, hemp rope ends",
+    "copper hooks flying, broken links",
+    "a cracked cauldron, its gold rim, chain links"
+   ]
+  ],
+  "Crafting": [
+   "opens wide, pockets inside out",
+   "folds over its leather yoke",
+   "a low stack of planks",
+   [
+    "crooked planks, bent nails",
+    "beam ends with their joints, wooden pegs",
+    "carved oak pieces",
+    "ebony pieces, golden joints"
+   ],
+   [
+    "two cracked planks, rope ends",
+    "a giant clamp split, its wooden screw",
+    "oak stock halves, brass screws",
+    "dark clamp pieces, golden screws, torn belts"
+   ]
+  ],
+  "Tailoring": [
+   "spreads out flat, every patch showing",
+   "the pleats open like a fan",
+   "a folded pile of cloth",
+   [
+    "broken loom slats",
+    "thin loom frames, snapped threads",
+    "polished loom wood, long splinters",
+    "gilded frame corners, golden threads"
+   ],
+   [
+    "knots of torn cloth",
+    "a snapped loom beam, ribbon ends",
+    "brocade strips, silver pins",
+    "cloth-of-gold strips, giant needles spinning"
+   ]
+  ],
+  "Mining": [
+   "throws off a cloud of chalk dust",
+   "stiff and flat, tilted, clay flakes falling",
+   "an upturned ore bucket",
+   [
+    "rotten prop ends",
+    "pit props split, bent iron rails",
+    "steel rails, riveted joints popped",
+    "dark rails, gold ore, raw gems"
+   ],
+   [
+    "rusty links, a boulder cracked in two",
+    "mine chain links, stone weights",
+    "wheel spokes and rim pieces, steel links",
+    "two bent mine rails, lumps of raw gold"
+   ]
+  ],
+  "Artistry": [
+   "sweeps off in a wide circle, flowers outward",
+   "flutters away with its ribbon border rippling",
+   "a painted stool",
+   [
+    "bare wood, old paint flakes",
+    "painted bars, bright paint flakes",
+    "carved column pieces, painted red",
+    "golden column pieces"
+   ],
+   [
+    "faded rope loops",
+    "a painted post in splinters, loose tassels",
+    "torn red curtain, gold cord ends",
+    "golden rope ends, two gilded weights, crimson tassels"
+   ]
+  ],
+  "Negotiation": [
+   "thrown back off the shoulders, fur collar last",
+   "slides off smoothly, silk lining out",
+   "a corded bale of goods",
+   [
+    "cart boards, a wooden wheel",
+    "turned bars, brass fittings, a wheel",
+    "polished brass bars, corners",
+    "gilded bars, corner pieces"
+   ],
+   [
+    "rope ends, a lead seal broken",
+    "iron strongbox plates, the brass lock burst, links",
+    "rope ends, big silver coins scattering",
+    "golden links, the lock in two, two burst coffers"
+   ]
+  ],
+  "Leadership": [
+   "straight up like a flag being raised",
+   "swings off to one side, red collar up",
+   "an open canvas camp stool",
+   [
+    "old spear shafts, splintered",
+    "straight steel bars, bent spear points",
+    "bright spear shafts, brass heads",
+    "gilded spears broken in half"
+   ],
+   [
+    "old belts, buckles torn off",
+    "a snapped flagpole, braided cord ends",
+    "two broken spears, silver links",
+    "golden plates and links, scattering"
+   ]
+  ],
+  "Intimidation": [
+   "ragged hem spread wide and low, chain trailing",
+   "falling in heavy stiff folds, stitches showing",
+   "an old chopping block",
+   [
+    "posts, curls of spiked wire",
+    "black bars, short iron spikes",
+    "steel spikes, bent bars",
+    "black iron, golden spikes"
+   ],
+   [
+    "tarred rope ends, fist-sized knots",
+    "black links, the ground ring torn out",
+    "a steel shoulder plate cracked in half, chain ends",
+    "black and gold links, spiked locks burst"
+   ]
+  ],
+  "Lore": [
+   "square collar up, both halves spread evenly",
+   "tipped on one shoulder, long folds to one side",
+   "a low library step",
+   [
+    "broken shelf boards",
+    "dark shelf bars, carved brackets",
+    "carved library wood in pieces",
+    "ebony shelf pieces, gold edges"
+   ],
+   [
+    "frayed strap ends, old buckles",
+    "split oak boards, iron edges, buckles",
+    "pieces of a stone tablet, straps, links",
+    "a broken ebony lectern, strap ends, the golden clasp"
+   ]
+  ],
+  "Smithing": [
+   "thick, falls over backwards, studs shining",
+   "flares out, orange lining like a flame",
+   "a small anvil block",
+   [
+    "scrap iron, popped rivets",
+    "thick iron bands bent open, rivets",
+    "smooth steel pieces, bent",
+    "black steel pieces, gold seams"
+   ],
+   [
+    "bent scrap strips, rivets",
+    "three iron bands sprung open",
+    "a cracked anvil, broken links, copper rivets",
+    "black steel band pieces, glowing gold seams, a great bolt"
+   ]
+  ],
+  "Roguery": [
+   "twisted tight like a rope, straps trailing",
+   "slips away low along the ground",
+   "a stuffed loot sack",
+   [
+    "crate boards, crooked bars",
+    "old bars, five open locks",
+    "steel lattice pieces, fine locks",
+    "black and gold lattice, jewelled locks"
+   ],
+   [
+    "cut rope, a cheap lock in bits",
+    "chain ends, a dozen open locks",
+    "broad hide strap ends, five steel locks",
+    "black links in a long arc, one enormous lock split"
+   ]
+  ],
+  "Animal Handling": [
+   "thick folds rolling over, sheepskin collar up",
+   "flung wide, both cream stripes showing",
+   "a low hay bale",
+   [
+    "chewed fence rails",
+    "wide planks, iron rings",
+    "stable oak, brass rings",
+    "dark oak, golden rings"
+   ],
+   [
+    "halter rope, a broken fence post",
+    "an ox yoke in two, leather straps",
+    "saddle girth ends, big brass buckles",
+    "two snapped oak posts, dark strap ends, the giant bell"
+   ]
+  ],
+  "Doctor": [
+   "the two button rows burst open",
+   "the neck wrap unwinding in a long loop",
+   "a wooden medicine chest",
+   [
+    "rusty bars, white paint chips",
+    "white bars bent open",
+    "silver-grey bars, small hinges",
+    "white and gold bar pieces"
+   ],
+   [
+    "bent bed frame rails, torn sheet ends",
+    "a stretcher's broken poles, wide belts",
+    "loops of loose linen, silver pins",
+    "white silk ends, snapped golden splints"
+   ]
+  ],
+  "Alchemy": [
+   "corks popping from its loops",
+   "crumpled in mid-air, stained hem sticking out",
+   "a small keg",
+   [
+    "bent pipes, rusty joints",
+    "copper pipe lengths",
+    "copper coils pulled open",
+    "golden pipes, glass pieces"
+   ],
+   [
+    "cloth strips, corked bottles tumbling whole",
+    "copper pipe pieces, pipe joints",
+    "boiler plates, teal strap ends",
+    "golden pipe curls, glowing drops"
+   ]
+  ],
+  "Survival": [
+   "catches on its own net, leaves scattering",
+   "rolls up as it falls",
+   "a big pack",
+   [
+    "driftwood, string",
+    "sharpened stakes, cord ends",
+    "peeled stakes, hide joints",
+    "dark stakes, gold bindings"
+   ],
+   [
+    "snapped branches, grass rope",
+    "torn tent cloth, wooden pegs",
+    "a bear trap's two jaws, hide rope ends",
+    "hide rope ends, golden tent pegs flying"
+   ]
+  ],
+  "Northern human": [
+   "thrown up high, white collar on top",
+   "swings out stiffly, knot border flying",
+   "a low carved sea chest",
+   [
+    "driftwood posts",
+    "ship's planks, carved post ends",
+    "two carved beast heads, post pieces",
+    "gilded beast heads, post pieces"
+   ],
+   [
+    "a broken oar, walrus rope ends",
+    "an anchor snapped in two, chain links",
+    "carved bone rings, thick rope ends",
+    "a carved prow split, white rope, golden rings"
+   ]
+  ],
+  "Western human": [
+   "the four quarters spread like a banner",
+   "streaming far to one side, cream band flat",
+   "a low chapel bench",
+   [
+    "rusty gate bars, a hinge",
+    "dungeon bars, a piece of the arch",
+    "wrought iron curls and bars",
+    "gilded iron curls and bars"
+   ],
+   [
+    "wooden stock boards, a rusty hinge",
+    "a great shackle open, strap ends",
+    "stone blocks cracked, castle chain links",
+    "a gold-rimmed shield split in two, links, red straps"
+   ]
+  ],
+  "Eastern human": [
+   "a long low curl, white pattern outward",
+   "folds in flat layers as it falls",
+   "a flat square cushion",
+   [
+    "split bamboo",
+    "black lattice strips",
+    "red lacquered strips, brass corners",
+    "black and gold lattice, corner pieces"
+   ],
+   [
+    "bamboo split lengthwise, straw rope",
+    "red rope lengths, half the great knot",
+    "red gate post pieces, silver bells",
+    "vermilion and gold rope ends, two golden stakes"
+   ]
+  ],
+  "Southern human": [
+   "unwraps in long streaming layers",
+   "balloons up, light as a tent in the wind",
+   "a small woven rug",
+   [
+    "palm-wood sticks",
+    "pierced sandstone pieces, brass rods",
+    "brass lattice pieces",
+    "golden lattice, turquoise stones"
+   ],
+   [
+    "camel rope ends, a split pack saddle",
+    "a striped sash streaming, loose tassels",
+    "a silver shoulder ring in two, tent stakes, links",
+    "golden links, big turquoise stones"
+   ]
+  ],
+  "Wolfkin": [
+   "flung forward in a long stretch, ruff first",
+   "shaken off, tufts of fur flying",
+   "a low fallen log",
+   [
+    "gnawed branches",
+    "raw log ends, hide lashings",
+    "carved posts, bone joints",
+    "dark carved posts, golden bindings"
+   ],
+   [
+    "raw-hide ends, a pulled-up stake",
+    "big links, the ground ring, hide straps",
+    "torn thick net, bone rings",
+    "two broken bone stakes, black and gold links, fangs"
+   ]
+  ],
+  "Catfolk": [
+   "one loose curl in the air, sash trailing",
+   "upside down, hood lowest, velvet folds hanging",
+   "a round cushion",
+   [
+    "wicker torn open, loose canes",
+    "woven brass strips, half the dome",
+    "polished brass strips, curled",
+    "golden strips, half the dome"
+   ],
+   [
+    "frayed red rope ends, loose strands",
+    "a scratched post in splinters, silk rope ends",
+    "silver links, round silver bells",
+    "crimson rope ends, the golden bell cracked"
+   ]
+  ],
+  "Elf": [
+   "comes apart like leaves in the wind and drifts",
+   "peels away like birch bark",
+   "a smooth river stone",
+   [
+    "bent dry saplings",
+    "curved white slivers",
+    "white slivers, silver vines",
+    "white slivers, golden vines and leaves"
+   ],
+   [
+    "bark rope ends, a dead young tree snapped",
+    "bent silver branches",
+    "thick silver links, leaf locks opened",
+    "a split golden trunk, broken branches, golden leaves"
+   ]
+  ],
+  "Dragonkin": [
+   "scaled hide spread wide, its long empty tail trailing",
+   "sliding off in one long piece, tail and all",
+   "a low dark rock",
+   [
+    "old iron pieces, claw marks",
+    "black claw-shaped bars",
+    "dark steel claws, bent back",
+    "black and gold claw pieces"
+   ],
+   [
+    "thick scorched links",
+    "torn chain net, iron weights",
+    "two black stone blocks burst, scorched links",
+    "enormous black and gold links, four torn-out rings"
+   ]
+  ],
+  "Orc": [
+   "thrown down hard, pegs and thongs flying",
+   "ripped open down the seam",
+   "a low broad war drum",
+   [
+    "splintered beams",
+    "crossed bones snapped, beam ends",
+    "iron bands, beam splinters, tusks",
+    "black beam ends, gold-capped tusks"
+   ],
+   [
+    "a split log stake, thong ends",
+    "two giant bones snapped, thong ends",
+    "hide bands, iron rings, two iron balls",
+    "black links, golden tusks"
+   ]
+  ]
+ },
+ "relic": {
+  "Wrapped": [
+   [
+    "coarse sackcloth and string",
+    "the sackcloth, opened flat, crease marks showing",
+    "string ends, dust",
+    "nothing"
+   ],
+   [
+    "waxed canvas with leather straps and a buckle",
+    "the canvas, stiff, still half folded",
+    "two straps, the buckle",
+    "nothing"
+   ],
+   [
+    "dark velvet, silver cord, a wax seal",
+    "the velvet, falling open in soft folds",
+    "silver cord ends, the seal in two",
+    "nothing"
+   ],
+   [
+    "old gold brocade, golden cords, a jewelled clasp",
+    "the brocade, spread wide, gold side out",
+    "golden cord ends, the clasp sprung open",
+    "nothing"
+   ]
+  ],
+  "Veiled": [
+   [
+    "a grey linen cloth on a rough wooden block",
+    "the linen, blown off sideways",
+    "nothing",
+    "the wooden block"
+   ],
+   [
+    "a wool cloth with a woven border on a carved wooden pillar",
+    "the wool cloth, swinging off by one corner",
+    "nothing",
+    "the carved pillar"
+   ],
+   [
+    "dark velvet with silver tassels on a white stone pillar",
+    "the velvet, tassels whirling",
+    "nothing",
+    "the white stone pillar"
+   ],
+   [
+    "gold-stitched silk on a black marble pillar with gold bands",
+    "the silk, lifted high and spread thin",
+    "nothing",
+    "the black marble pillar"
+   ]
+  ]
+ }
+}

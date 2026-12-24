@@ -52,5 +52,28 @@ i = s.index('<ol>'); j = s.index('</ol>', i); s = s[:i] + '''<ol>
 <li><b>Draw four kinds completely</b> and show them moving in the reveal mock: Ranged, Negotiation, Catfolk, Eastern human. Negotiation has no obvious gear, and an early Eastern human cover looked like a bride's veil.</li>
 <li><b>Draw the rest.</b> Haiku checks every sheet, and you pick what to redraw. All of it is my estimate of 250 to 300 sheets, or 1.5 to 2.5 hours, plus redraws. It runs on the Codex subscription.</li>
 ''' + s[j:]
+# the Opening tab: what each cover does when it is opened (opening.py), relics below
+O = json.load(open(H + '/opening.json')); from ties import TIES
+s = s.replace('<button role="tab" id="t-looks"', '<button role="tab" id="t-open" aria-selected="false">Opening</button><button role="tab" id="t-looks"', 1)
+s = s.replace('<main id="looks" hidden>', """<main id="open" hidden><section>
+<h2>What happens when each cover is opened</h2>
+<p>The cloak flies off with the thing from the back, a seat stays where it is, and a cage or the bonds burst into pieces around the captive. A cloaked and tied captive throws off the same cloak as the standing merc.</p>
+<h3 style="margin-top:22px">Relics</h3><div class="kind"><article class="card" id="o-relic"></article></div>
+<h3 style="margin-top:34px">Skills</h3><div class="kind" id="o-skill"></div>
+<h3 style="margin-top:34px">Races, and the plain one</h3><div class="kind" id="o-race"></div>
+</section></main>
+<main id="looks" hidden>""", 1)
+s = s.replace("$('k-skill').innerHTML", 'const O=' + J(O['open']) + ',R=' + J(O['relic']) + ',TI=' + J(TIES) + """;
+const row=(n,xs,h)=>`<div class="r o${xs.length}"><strong>${n}</strong>${xs.map((x,i)=>`<div><b class="v">${h[i]}</b>${x}</div>`).join('')}</div>`,hd=(h)=>`<div class="hd o${h.length}"><i></i>${h.map(x=>`<b>${x}</b>`).join('')}</div>`;
+const S4=['1-2\u2605','3\u2605','4\u2605','5\u2605'],dot=x=>up(x)+'.';
+const ocard=t=>{const o=O[t.kind],h=['The cloak','Falls off or stays'],g=['Held by','Breaks into'],bk=x=>x.startsWith('nothing')?'Nothing on the back.':`${dot(x)} Tumbles away.`;
+return `<article class="card"><div class="top"><div><h3>${t.kind}</h3></div></div><div class="grid">${hd(h)}${row('Standing',[dot(o[0]),bk(t.standing.back)],h)}${row('Sitting',[dot(o[1]),(t.sitting.back.startsWith('nothing')||o[2].includes('planted')?'':bk(t.sitting.back)+' ')+`Stays: ${o[2]}.`],h)}</div><div class="grid" style="margin-top:14px">${hd(['The cage','Breaks into'])}${S4.map((s,i)=>row('Cage '+s,[dot(E[`${t.kind.toLowerCase().replaceAll(' ','-')}-${i+2}-caged`].cage),dot(o[3][i])],['The cage','Breaks into'])).join('')}</div><div class="grid" style="margin-top:14px">${hd(g)}${S4.map((s,i)=>row('Tied '+s,[dot(TI[t.kind][i]),dot(o[4][i])],g)).join('')}</div></article>`};
+$('o-relic').innerHTML='<div class="grid">'+(h=>hd(h)+Object.entries(R).map(([v,x])=>x.map((y,i)=>row(v+' '+S4[i],y.map(dot),h)).join('')).join(''))(['The cover','Flies off','Breaks','Stays'])+'</div>';
+$('o-skill').innerHTML=T.filter(t=>t.group=='skill').map(ocard).join('');$('o-race').innerHTML=T.filter(t=>t.group!='skill').map(ocard).join('');
+$('k-skill').innerHTML""", 1)
+s = s.replace("['table','looks','plan']", "['table','open','looks','plan']").replace("$('t-looks').onclick", "$('t-open').onclick=()=>show('open');$('t-looks').onclick", 1)
+s = s.replace('</style>', """.grid .o2{grid-template-columns:110px repeat(2,minmax(0,1fr))}.grid .o4{grid-template-columns:110px repeat(4,minmax(0,1fr))}#open .r strong{font-size:17px}
+@media(max-width:760px){.grid .r.o2,.grid .r.o4{grid-template-columns:minmax(0,1fr)}}
+</style>""", 1)
 i = s.index('content="', s.index('claude:search')) + 9; j = s.index('"', i); s = s[:i] + 'A concept table of 31 hooded cloaks that hide recruits and captives before they are revealed in a fantasy game. One card a kind describes the standing cloak, the sitting cloak, the cage and the star versions, with colour swatches and accepted pictures. Other tabs show dropped styles and the plan.' + s[j:]
 open(sys.argv[1], 'w').write(s); print(len(s))
