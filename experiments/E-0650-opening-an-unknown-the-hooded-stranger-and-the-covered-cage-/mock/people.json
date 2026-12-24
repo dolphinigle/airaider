@@ -233,15 +233,15 @@
 "say": "People say I look angry. I am not angry."
 },
 {
-"id": "westerner-man--crafting-3",
-"n": "Bertold",
-"f": "",
+"id": "southerner-man--survival-4",
+"n": "Idris",
+"f": "survival",
 "c": 2,
 "lv": 5,
 "sk": [
 [
-"crafting",
-"Crafting",
+"survival",
+"Survival",
 2
 ],
 [
@@ -259,23 +259,23 @@
 ],
 "w": 8,
 "k": 3,
-"say": "I build beehives. I left the bees at home."
+"say": "I slept outside. There were many foxes."
 },
 {
-"id": "catkin-woman--tailoring-4",
-"n": "Minka",
-"f": "",
+"id": "westerner-woman--doctor-3",
+"n": "Maren",
+"f": "doctor",
 "c": 1,
 "lv": 3,
 "sk": [
 [
-"tailoring",
-"Tailoring",
+"doctor",
+"Doctor",
 1
 ],
 [
-"artistry",
-"Artistry",
+"alchemy",
+"Alchemy",
 1
 ]
 ],
@@ -288,7 +288,7 @@
 ],
 "w": 5,
 "k": 2,
-"say": "I made this coat myself. Do you like it?"
+"say": "Does anyone here have a cough?"
 }
 ],
 "captive": [

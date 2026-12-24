@@ -3,6 +3,7 @@ const $ = s => document.querySelector(s), stage = $('#stage'), wait = ms => new 
 const A = n => `art/${n}`, stars = n => `<span class="st">${'★'.repeat(n)}</span>`;
 // f = the little flair on the cover (pt 2247), told by the promised skill; id, name, star, level, skills [skill, stars], the promised skill, attributes, wage, line
 const U = PEOPLE;
+const fit0 = u => !cap() && FIT[u.f] || [1, 0]; // ears and tails come on top of the body's height
 const fly = u => u.f ? `f-fly-${cap() ? 'cage' : 'cloak'}-${u.f}.webp` : `${cap() ? 'cloth' : 'cloak'}-fly-${u.c}.webp`;
 let lay = 'D', kind = 'recruit', num = 10, cur = 0, open = [], gone = [], busy = false, run = 0;
 const cap = () => kind === 'captive', list = () => U[kind].slice(0, num);
@@ -12,7 +13,7 @@ const cover = u => u.f ? `f-${cap() ? 'cage' : 'cloak'}-${u.f}` : `${cap() ? 'ca
 function who(i, x, y, h, st) {
   const u = list()[i], up = st !== 'wait' && st !== 'shake', H = cap() ? h * 1.42 : h;
   const inside = up ? (cap() ? `<img class="body" style="height:${h * .82}px;bottom:${h * .345}px" src="${frame(u, 5)}" data-f="${i}" alt="${u.n}"><img src="${A('cage-open.webp')}" alt="" style="height:${H}px">` : `<img class="body" src="${frame(u, 7)}" data-f="${i}" alt="${u.n}">`)
-    + (st === 'open' ? `<img class="cloth" src="${A(fly(u))}" alt="" style="height:${H * .8}px">${u.f ? `<img class="loose" src="${A(`f-loose-${cap() ? 'cage' : 'cloak'}-${u.f}.webp`)}" alt="" style="height:${h * .5}px">` : ''}<i class="flash"></i>` : '') : `<img class="cover" src="${A(cover(u) + '.webp')}" alt="" style="height:${H}px">`;
+    + (st === 'open' ? `<img class="cloth" src="${A(fly(u))}" alt="" style="height:${H * .8}px">${u.f && ART[`f-loose-${cap() ? 'cage' : 'cloak'}-${u.f}.webp`] ? `<img class="loose" src="${A(`f-loose-${cap() ? 'cage' : 'cloak'}-${u.f}.webp`)}" alt="" style="height:${h * .5}px">` : ''}<i class="flash"></i>` : '') : `<img class="cover" src="${A(cover(u) + '.webp')}" alt="" style="height:${H * fit0(u)[0]}px;bottom:${-H * fit0(u)[1]}px;left:${H * (fit0(u)[2] || 0)}px">`;
   return `<div class="who ${up ? 'seen ' : ''}${st} c${u.c}" data-w="${i}" style="left:${x}px;top:${y}px;--h:${h}px;--t:${.5 + u.c * .28}s"><i class="rays"></i><i class="glow"></i><i class="sh"></i>${`<button class="hit" data-i="${i}" aria-label="${up ? u.n : 'Uncover'}" style="z-index:3;${cap() ? `width:${h}px;height:${H}px` : ''}"></button>`}${inside}</div>`;
 }
 const hint = (u, yes) => `<span class="chips"><span class="chip ${yes ? 'yes' : ''}"><img src="${A('sk-' + u.sk[0][0] + '.webp')}" alt="${u.sk[0][1]}"></span></span>`;
