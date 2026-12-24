@@ -367,6 +367,7 @@ Rules:
 - **The Codex subscription draws thousands of splash sheets unattended: 4,866 of 4,879 at 215 to 225 an hour with six at once; 0.3% refused by the filter; four faces on flat magenta with cyan lines were cut by code on every one.** (E-0626)
 - **Thousands of short pose ideas stay varied when each batch is dealt only 8 of about 890 pool lines a pose, told that a line taken as it stands is a repeat, and then read over the whole table and the repeats rewritten: 33 repeats in a hundred fell to 12 in one round (5,482 characters).** (E-0646)
 - **Number the pictures of a sprite sheet in the prompt ('1.** Idle.', 'pictures 1 to 5, one in each cell'): without numbers an idle that is an action also got a plain standing figure, six in a five-cell row (10 of 12 sheets of two characters wrong, then 8 of 8 right). (E-0646)
+- **A v6 sprite sheet draws from its splash with E-0608's sheet prompt and cuts clean, but v6 poses are not designed yet: start them from the concept arts, not v5's pose rules (feet on the line and the like are v5 legacy, the designer).** Six units, fourteen frames each from one Opus writer, all cut 14 of 14 with the game cutter; thralls' lines repeated every restraint piece in every frame. Stopped before a look (wrong session). (E-0628)
 
 ## Doesn't work
 

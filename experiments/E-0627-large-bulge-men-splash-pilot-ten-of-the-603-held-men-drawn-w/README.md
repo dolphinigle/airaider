@@ -5,7 +5,7 @@ date: 2026-12-23
 status: done
 type: lab
 question: Do the 603 large-bulge men held out of E-0626 draw well with the agreed bulge line, the bulge clear but not sexual?
-verdict: "Yes: all 603 large-bulge men drawn with the agreed bulge line, one refusal drawn on a second try; the merge with E-0626 waits for folder 4."
+verdict: "Yes: all 603 large-bulge men drawn with the agreed bulge line and merged with E-0626 into /mnt/work/airaider-splash-v6: all 5,482 v6 unit splashes drawn, faces cut; E-0626's 13 refusals drew on a plain retry."
 decisions: [D-0838, D-1103]
 commit:
 ---
