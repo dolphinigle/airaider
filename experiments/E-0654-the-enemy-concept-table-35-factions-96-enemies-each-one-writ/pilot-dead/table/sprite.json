@@ -1,0 +1,56 @@
+[
+ {
+  "id": "ghosts-support-mage-elite-a",
+  "idle": "lights a crown candle with the long lighter",
+  "hurt": "shields the guttering crown flames with one hand",
+  "debuffed": "droops under softened wax, candles burning low",
+  "cry": "lifts the crown high, all nine flames flaring",
+  "blow": "sweeps the candle-lighter, sending a golden shield outward",
+  "defeated": "melted into a wax mound, crown smoking on top"
+ },
+ {
+  "id": "ghosts-artillerist-elite-a",
+  "idle": "hugs the great bell against his chest, ropes taut",
+  "hurt": "reels as the struck bell drags him sideways",
+  "debuffed": "sits half swallowed under his own bell",
+  "cry": "tolls the bell with his own forehead",
+  "blow": "whirls the bell round and hurls it forward",
+  "defeated": "lies face down in bell ropes, bell overturned"
+ },
+ {
+  "id": "ghosts-berserker-elite-a",
+  "idle": "rows the air with his oar, teeth bared",
+  "hurt": "doubles over the oar, spraying water, loincloth ripping",
+  "debuffed": "drags the oar, tripping on his ankle chain",
+  "cry": "spews a fountain of seawater at the sky",
+  "blow": "spins full circle, oar smashing everything around him",
+  "defeated": "seaweed and ankle chain in a puddle, oar broken"
+ },
+ {
+  "id": "zombies-balanced-fighter-boss-b",
+  "idle": "twirls the chain, sabre resting on her shoulder",
+  "hurt": "twists away, coat sleeve ripping, gibbet irons bending",
+  "debuffed": "slumps in her gibbet irons, sabre tip dragging",
+  "cry": "hoists her own chain like a noose, laughing",
+  "blow": "yanks the foe in by chain, sabre slashing",
+  "defeated": "sits slumped against bent irons, chin finally dropped"
+ },
+ {
+  "id": "zombies-area-damage-wizard-normal-b",
+  "idle": "catches black drips from the fork in her palm",
+  "hurt": "shields her jaw, reeds flying off her cape",
+  "debuffed": "huddles beneath her reed cape, staff dripping weakly",
+  "cry": "drinks the black rain with open jaw",
+  "blow": "drags the storm down with her forked staff",
+  "defeated": "curled in a black puddle, reed cape over her"
+ },
+ {
+  "id": "zombies-monk-elite-b",
+  "idle": "circles in a wrestler's crouch, frosted fingers flexing",
+  "hurt": "skids back on her heels, frost cracking off",
+  "debuffed": "hugs herself shivering, stiff knees knocking together",
+  "cry": "slaps her studded belt, breathing out freezing mist",
+  "blow": "locks a bear hug and squeezes out warmth",
+  "defeated": "frozen solid on her side, arms still grappling"
+ }
+]

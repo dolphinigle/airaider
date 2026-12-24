@@ -34,6 +34,8 @@ Then once over all: `across` (20 calls, one a role) finds the same enemy under t
 - **The same enemy in two factions: 332 of 3,360 (10%)**, replaced (a dead wigged judge in Skeletons and Ghosts, a chained dancing bear in Bandits and Slavers, a castle gate as a shield in four). Written among its own faction, each made sense; only the reading across could see it. The replacements were read once more within their faction, not across again.
 - The readers name one or two faults a faction at each reading, so a third reading would still find some.
 
+- **The ghost and the zombie of the pilot looked like living people** (the designer, point 2293). The prompt left out the kind of being, and the looks were a living person's. Fixed in E-0653 `enemy.py` (`person`, `foe`, `small`) and by `undead.py` (looks of the dead written again; the ones before in `notes/looks-before-*.json`). Six drawn (`PILOT=pilot-dead`). Haiku, not told what they are (`kind.py`): "human" for both old ones; for the new splashes ghost, ghost, spirit, zombie, zombie-like, and "troll" for the frozen wrestler.
+
 ## Verdict
 
 Yes. One writer that plans the whole faction, a reader for sense, then one reading across all factions gives a table that makes sense and rarely repeats. Twenty picked at random were taken through tables 2 to 4 and drawn (`twenty.py`, `pilot/`): [Enemy concepts](https://claude.ai/artifact/NFVMaoMWfQ9SuTRMByR2hh). Haiku (`see.py`): no wrong limbs, no second people, all 20 sheets hold seven pictures with nothing cut off and every attack to the right; one sheet was drawn again (a torn skirt showed too much); on two splashes (the ghost attendant, the lantern-shark dancer) it saw no threat in the pose. The designer has not judged them yet.

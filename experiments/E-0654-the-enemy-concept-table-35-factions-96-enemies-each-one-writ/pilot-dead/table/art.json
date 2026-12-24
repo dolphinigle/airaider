@@ -1,0 +1,80 @@
+[
+ {
+  "id": "ghosts-support-mage-elite-a",
+  "who": "Muscular see-through ghost man, shaven head under a brass crown of nine lit candles, wax-covered chest, white hip cloth, long brass candle-lighter.",
+  "idle": "He floats upright, calmly lighting a candle on his own crown with the long candle-lighter.",
+  "hurt": "He is knocked back to the left, one hand cupped around his crown's bending candle flames.",
+  "torn": "hip cloth ripped short up one thigh, gold chest cord snapped, big plates of chest wax broken off",
+  "debuffed": "He droops over his candle-lighter, softened wax running down him, the crown's candles burned to stubs.",
+  "cry": "He lifts the candle crown high above his head with both hands, solemn and proud.",
+  "windup": "He twists far to the left, the long candle-lighter drawn back upright in both hands.",
+  "attack": "He sweeps the candle-lighter out flat to the right with both hands, his whole body stretched behind it.",
+  "defeated": "He has melted into a low mound of wax, head bowed, the crown sitting crooked on top.",
+  "grip": "both hands"
+ },
+ {
+  "id": "ghosts-artillerist-elite-a",
+  "who": "Huge hunched see-through ghost man with enormous shoulders, dripping tonsured hair, ropes crossed over his bare chest, and a great green bronze bell.",
+  "idle": "He hugs the great bell against his chest like a treasure, ropes taut, staring out mournfully.",
+  "hurt": "He reels back to the left, dragged off his feet by the heavy bell swinging on its ropes.",
+  "torn": "chest ropes snapped and flying loose, sackcloth kilt ripped open high along one thigh",
+  "debuffed": "He staggers blindly with the great bell stuck over his head and shoulders, hands groping at its rim.",
+  "cry": "He holds the great bell up before him and slams his forehead against it, howling.",
+  "windup": "He leans far back to the left, hauling the great bell up high behind him by its ropes.",
+  "attack": "He hurls the great bell out to the right at the end of its taut ropes, lunging after it.",
+  "defeated": "He lies face down in a tangle of bell ropes, the great bell overturned beside him.",
+  "grip": "both hands"
+ },
+ {
+  "id": "ghosts-berserker-elite-a",
+  "who": "Muscular see-through drowned man, shaved head, water pouring from his mouth, seaweed over broad shoulders, ankle chain, long splintered galley oar.",
+  "idle": "He rows the empty air with his long oar, teeth bared, water streaming from his mouth.",
+  "hurt": "He is flung back to the left, doubled over his oar, water spraying from his mouth.",
+  "torn": "loincloth ripped to a short rag still covering the hips, seaweed strands torn off the shoulders",
+  "debuffed": "He stumbles over his own ankle chain, exhausted, dragging the heavy oar along the ground behind him.",
+  "cry": "He throws his head back and spews a tall fountain of seawater straight up, oar held wide.",
+  "windup": "He coils far around to the left, the long oar raised high behind him in both hands.",
+  "attack": "He smashes the oar round to the right at full stretch, spinning wildly off one foot.",
+  "defeated": "He lies curled in a puddle among seaweed and ankle chain, his oar snapped in two beside him.",
+  "grip": "both hands"
+ },
+ {
+  "id": "zombies-balanced-fighter-boss-b",
+  "who": "Voluptuous grey-skinned zombie woman, wild dark red mane, one glowing green eye, tattered red long coat, iron cage hoops around her waist, sabre and chain.",
+  "idle": "She twirls the iron chain lazily at her side, sabre resting on her shoulder, chin raised.",
+  "hurt": "She is thrown back to the left, twisting, her mane and torn coat flying, still glaring.",
+  "torn": "one coat sleeve ripped off, coat tails shredded, breeches torn open along one thigh, waist irons bent",
+  "debuffed": "She sags heavily over her bent waist irons, sabre tip dragging on the ground, chain hanging limp.",
+  "cry": "She hoists her chain above her head like a hangman's noose, laughing wickedly.",
+  "windup": "She leans far back to the left, sabre raised high behind her, chain pulled tight in her other hand.",
+  "attack": "She lunges far to the right, slashing the sabre out at full reach, the chain yanked back behind her.",
+  "defeated": "She sits slumped against her broken waist irons, chin on her chest, sabre and chain fallen beside her.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "zombies-area-damage-wizard-normal-b",
+  "who": "Athletic grey-skinned zombie woman, cropped wet brown hair, square jaw partly bare bone, short reed cape, soaked linen shift, tall forked wooden staff.",
+  "idle": "She tilts her forked staff overhead and catches its black drips in her open palm, grimly patient.",
+  "hurt": "She is knocked back to the left, one arm shielding her jaw, reeds flying off her cape.",
+  "torn": "half the reed cape torn away, shift ripped off one shoulder and up one thigh, chest covered",
+  "debuffed": "She huddles miserably under her reed cape, clinging to the upright staff as black water drips on her.",
+  "cry": "She throws her head back and drinks falling black rain with her jaw wide open, arms spread.",
+  "windup": "She leans back to the left, the forked staff raised high in both hands, hooking at the sky.",
+  "attack": "She drags the forked staff down hard to the right with both hands, her whole weight thrown behind it.",
+  "defeated": "She lies curled up in a black puddle, the reed cape over her, the staff beside her.",
+  "grip": "both hands"
+ },
+ {
+  "id": "zombies-monk-elite-b",
+  "who": "Thick, strong frost-blue zombie woman, white-blonde crown braids, crooked black nose, tattooed arms, broad studded wrestling belt, shaggy fur boots, bare-handed.",
+  "idle": "She prowls in a low wrestler's crouch, frosted hands open and ready to grab, glaring eagerly.",
+  "hurt": "She skids back to the left on her heels, arms flung wide, braids coming loose, snarling.",
+  "torn": "wrestling belt burst open, one fur boot ripped away, leather trunks torn at one thigh, chest band intact",
+  "debuffed": "She hugs herself, shivering hard, shoulders hunched and stiff knees knocking together.",
+  "cry": "She slaps her studded belt with both hands and roars out a cloud of freezing breath.",
+  "windup": "She rears back to the left, both arms spread high and wide, ready to pounce.",
+  "attack": "She lunges far to the right and snaps both arms shut in a crushing bear hug.",
+  "defeated": "She lies frozen stiff on her side, knees tucked up, arms still locked around nothing.",
+  "grip": "body"
+ }
+]
