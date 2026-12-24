@@ -80,6 +80,13 @@ A and B liked, covers vary, thralls too (pt 2226); a cover per skill and per rac
 - Round 29 (`compose32.py`, `scenes.py`, pt 2297): of the five places the designer took the castle hall, as the fort's own foyer in six tiers after the Gate's: one layout (front doors in the middle, two windows a side, floor from about 57%), drawn from the picked hall enlarged (`raw/refs/hall.png`) and, for tiers 1 to 4, the Hold's picture of that tier for the materials; tiers 5 and 6 from the entrance's ladder (E-0434: white and gold marble; dark green-black marble, silver, pale-blue lines).
 - **The six foyers accepted (pt 2298).** The designer goes on with concept pictures of the reveal screen here; the mock is taken up by another session.
 
+## Round 33: the reveal screen as finished pictures
+
+Asked for in points 2284 and 2298: before any is opened, one opened, a 4 and a 5 star, the summary. Seven drafts at the third foyer, on the page's Pictures tab: `c33-before`, `-opened`, `-looked-at` (hire or dismiss), `-four`, `-five`, `-sum-stand` (summary A, they stand in the hall), `-sum-cards` (summary B, rarity cards with ticks). **No verdict yet.**
+- **How:** `frames33.cjs <out> <first|four|five|sum>` takes exact layouts from the packed mock (bars and plates laid on top), `compose33.py` writes the prompts, the layout goes in as the first picture and the farm screen as the style. People, places, words and numbers held.
+- **Faults mended** (`compose33fix.py`, `patch33.py`: the picture redrawn with one small change, only that spot laid over the first): two star rows miscounted in the back row of `before` and `opened`, Vashti's outline green for blue in summary A. First drawings kept as `c33-*-first.png`.
+- **Left:** in summary A the front row's plates lie over their feet; small skill icons are approximate.
+
 ## Handover: the opening mock
 
 For the session that builds the opening (pt 2298). What is settled, and how to draw more of it, is in [concept-art.md](../../docs/design/concept-art.md) section 5; this is the groundwork behind it. Motions and timings are *Claude's*, liked in the mock but never ruled on one by one.

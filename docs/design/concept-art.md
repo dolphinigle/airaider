@@ -245,7 +245,7 @@ What the other buildings add:
 
 ### Opening an unknown: the covers of mercs, captives and relics, and the foyer (15)
 
-Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295; E-0650; playable mock https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA). A merc from a ticket waits wholly hidden under a cloak, standing or sitting. **Settled: the covers, the outline and the place (the foyer, pt 2298).** Not settled: how ten are played, the interface, the Gate's number of steps (four in the data, six foyers). The mock's motions and scripts for the session that builds it: [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md), "Handover".
+Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295; E-0650; playable mock https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA). A merc from a ticket waits wholly hidden under a cloak, standing or sitting. **Settled: the covers, the outline and the place (the foyer, pt 2298).** Six foyers, because v6 has six tiers (pt 2303). Not settled: the interface (seven drafts of the reveal screen await a verdict, E-0650 round 33). The mock's motions and scripts for the session that builds it: [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md), "Handover".
 
 | Picture | What it shows |
 |---|---|

@@ -4421,3 +4421,5 @@ Next: the remaining concept art (concept-art.md section 7).
     - **Tried on the Library and the Laundry** (E-0651 round 20), one drawing each, asked for empty: no people painted, no flat ceiling, the sizes right by Haiku.
     - **Claude's:** the line is at feet 84%, 48% tall, x 11, 30.5, 50, 69.5 and 89. A room placed otherwise has its own blank screen with the sprites where they will stand.
     - The Tavern's bar is an example for whoever makes the table, not a row written now.
+
+2303. **Six Gate tiers in v6; how ten are opened is left to Claude (2026-12-24, the designer, before the reveal screen's concept art, E-0650).** Verbatim: "the "how ten open, gate steps" is w/e. there will be 6 tiers in v6, 4 tiers is for v5." So: v6 has six tiers, so the Gate has six and each has its foyer (point 2297); the four steps are v5's. For ten, Claude's default stands until play says otherwise: uncover all, then choose.
