@@ -182,6 +182,8 @@ All eight have a ceiling, 10 to 25% of the picture by Haiku: the prompt asked fo
 
 **Round 20, a blank screen as the scale** (point 2304; `blank.py`): Library IV and Laundry II, one drawing each, asked for empty with a blank screen of five sprites in a line attached. Both came back with no people, the floor to the bottom edge and the outdoors in magenta; the Library shows no ceiling, the Laundry some roof beams. The same five back on their spots: right-sized by Haiku in both (shelves a third taller than a person, tubs at the waist). The two at the ends overlap a basket, a barrel or a bench at the sides.
 
+**Round 21, the feet points by job** (point 2306; `spots.py`, no room drawn): Haiku reads five finished rooms, three readings each, code takes the reading nearest the others. All 15 were usable; the points sit at the job's own things (launderer at the middle tub, bathers behind the bath's far rim, attendant at the towels). Without a limit on depth the Dormitory's people went back to 66 to 72% down and 55 to 71% size; with it they stay in front. Asked about shrinking from the EMPTY room it guesses (Laundry 100, 70 and 50%); asked with the people in view, five times: Laundry, Bathhouse, Library and Dormitory 100%, Kitchen 70% (60, 65, 70, 75, 100). Open: no Infirmary picture exists yet.
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict
