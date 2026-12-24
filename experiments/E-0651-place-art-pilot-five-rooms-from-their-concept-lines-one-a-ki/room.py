@@ -31,6 +31,8 @@ def prompts(b, t, below=False):
     f = dict(high=TALL.get(b, 'waist high to a person or lower, with open floor behind'), name='The '+b, tier=TIER[t], **{k: r[k] for k in ('space', 'things', 'front')})
     w = W
     for a, c in DEEP if below else []: assert w.count(a) == 1, a; w = w.replace(a, c)
+    if r['front'] == 'none':  # no front pieces: one picture, nothing to lift
+        a = ' At the front, out on the floor: {front}, {high}.'; assert a in w; return {'W': w.replace(a, '').format(**f)+END}
     return {'W': w.format(**f)+END, 'WF': WF.format(**f)+STYLE+'\n', 'WB': WB.format(**f)+STYLE+'\n'}
 if __name__ == '__main__':
     for a in range(1, len(sys.argv), 2):  # a tier written 3b is below ground
