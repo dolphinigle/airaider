@@ -1,7 +1,7 @@
 """Stands real v6 sprites (E-0646's sheets) in the drawn rooms: Haiku finds five standing places, code pastes the slots table's people there.
   python3 place.py places [room]   -> raw/places/<room>.json (Haiku, one call a room)
   python3 place.py cut             -> raw/units/pub/s/<unit>-<frame>.webp (frames cut from copies of the sheets' links, folder 4's own cuts untouched)
-  python3 place.py show [room]     -> raw/shown/<room>.jpg; a raw/pics/<room>-front.png (the middle piece on magenta) goes over the people behind it"""
+  python3 place.py show [room]     -> raw/shown/<room>.jpg; a raw/pics/<room>-front.png (the middle piece on magenta) goes over all the people"""
 import sys, os, json, re, base64, io, subprocess, shutil, tempfile, pathlib, importlib.util
 from concurrent.futures import ThreadPoolExecutor
 from PIL import Image, ImageDraw, ImageFilter
@@ -18,12 +18,13 @@ ASK = """This is an empty room of a side-view game, seen straight on and very sl
 - A place is the point between the person's feet, on real floor: never on furniture, in water, on a rail or in a wall.
 - "y" is at most 89: the game covers the strip below with a walkway.
 - Behind a waist-high piece such as a table is a good place, the person seen from the waist up over it: give the hidden point where the feet would be on the floor behind it.{hint}
+- Nobody stands in front of a loose piece of furniture: every place is behind it or clear to one side of it, because the game draws such pieces over the people.
 - Order them by how natural they are for the room's use: the best first. The first three must make a good group on their own.
 - The five need not be evenly spread, but the people must not cover one another: at least {w}% of the width apart.
 - "behind": true when a big piece of furniture stands between the viewer and that person's legs.
 Answer: {{"places":[{{"x":0-100 from the left,"y":0-100 from the top,"behind":true|false,"why":"a few words"}}],"people":true|false (any person painted in the picture),"text":true|false (any letters or numbers),"middle_piece":"the biggest thing standing out on the floor, or none"}}"""
 P_H = 0.45
-HINT = {'warroom-T3': ' Here the first two places are behind the map table, one toward each end of it, and the third is in front of the table, beside one end, so the map stays in view.'}
+HINT = {'warroom-T3': ' Here the first three places are all behind the map table: toward its left end, toward its right end, and at its middle.'}
 def haiku(room):
     im = Image.open(RAW/f'pics/{room}.png').convert('RGB'); im.thumbnail((1400, 1400)); b = io.BytesIO(); im.save(b, 'JPEG', quality=88)
     c = [dict(type='image', source=dict(type='base64', media_type='image/jpeg', data=base64.b64encode(b.getvalue()).decode())), dict(type='text', text=ASK.format(h=45, w=14, hint=HINT.get(room, '')))]
@@ -53,17 +54,9 @@ def show(room):
         if x > W*0.55 and n not in (IDLE,): f = f.transpose(Image.FLIP_LEFT_RIGHT)
         sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); r = f.width*0.36; ImageDraw.Draw(sh).ellipse([x-r, y-r*0.16, x+r, y+r*0.16], fill=(0, 0, 0, 95)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(4)))
         im.alpha_composite(f, (max(0, round(x-f.width/2)), max(0, round(y-f.height))))
-    # depth: every piece of the front layer and every person is drawn in the order of where it meets the floor, the nearest last
-    acts = [(p['y']/100*Hh, 1, lambda p=p, u=u, n=n: put(p, u, n)) for p, (u, n) in ppl]
-    if front:
-        import numpy as np; from scipy import ndimage as N
-        a = np.asarray(front); lab, k = N.label(a[..., 3] > 40, np.ones((3, 3)))
-        for i, sl in enumerate(N.find_objects(lab), 1):
-            m = lab == i
-            if m.sum() < 400: continue
-            q = a.copy(); q[..., 3] = np.where(m, a[..., 3], 0); piece = Image.fromarray(q, 'RGBA'); acts.append((sl[0].stop, 0, lambda piece=piece: im.alpha_composite(piece)))
-            print('  piece', [round(v, 1) for v in (sl[1].start/W*100, sl[0].start/Hh*100, sl[1].stop/W*100, sl[0].stop/Hh*100)])
-    for _, _, f in sorted(acts, key=lambda t: t[:2]): f()
+    # three layers (pt 2238): room, people (the nearer over the farther), front pieces over them all
+    for p, (u, n) in ppl: put(p, u, n)
+    if front: im.alpha_composite(front)
     (RAW/'shown').mkdir(exist_ok=True); im.convert('RGB').save(RAW/f'shown/{room}.jpg', quality=90); print('shown', room, [(p['x'], p['y'], p.get('behind')) for p, _ in ppl])
 if __name__ == '__main__':
     what, rooms = sys.argv[1], sys.argv[2:] or list(CAST)

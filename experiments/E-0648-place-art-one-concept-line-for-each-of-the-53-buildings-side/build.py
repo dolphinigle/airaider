@@ -37,14 +37,14 @@ def row(r):
 secs = ''.join(f'<section id="{k.split()[0].lower()}" class="band"><h2>{k} <span>{sum(r["kind"]==k for r in rows)}</span></h2><p class="f"><b>Facade details.</b> {e(FACADE[k])}</p><div class="g">{"".join(row(r) for r in rows if r["kind"]==k)}</div></section>' for k in KINDS)
 slots = ''.join(f'<tbody><tr class="k"><th colspan="4" scope="rowgroup">{k}</th></tr>'+''.join('<tr'+(' class="f0"' if i == 0 else '')+'>'+(f'<th scope="row" rowspan="{len(SL[r["building"]])}">{e(r["building"])}</th>' if i == 0 else '')+f'<td class="c">{x["slots"]}</td><td>{e(x["who"][0].upper()+x["who"][1:])}</td><td class="p">{e(x["pose"] or "none")}</td></tr>' for r in rows if r["kind"] == k for i, x in enumerate(SL[r["building"]]))+'</tbody>' for k in KINDS)
 PILOT = [  # E-0651: the five rooms drawn first; its samples/
- ('mine-T1', 'Mine', 'I', 'Five miners at work, one of them behind the ore cart.'),
+ ('mine-T1', 'Mine', 'I', 'Five miners at work.'),
  ('port-T2', 'Port', 'II', 'The Shipwright at work, and a merc visiting on a break, behind the workbench.'),
- ('warroom-T3', 'War Room', 'III', "The quest's squad, two of them behind the planning table."),
+ ('warroom-T3', 'War Room', 'III', "The quest's squad, all three behind the planning table."),
  ('pillory-T3', 'Pillory Hall', 'III', "Five Punishers in the wind-up and attack poses, one behind the judge's desk."),
  ('bathhouse-T4', 'Bathhouse', 'IV', 'The Attendant at work, and two mercs at leisure.')]
 P = next(H.parent.glob('E-0651-*'))/'samples'
 pilot = ''.join(f'<figure><img class="with" src="{uri(P/(k+"-people.jpg"), 1400, 80)}" alt="The {n}, tier {t_}, with its people"><img class="without" src="{uri(P/(k+".jpg"), 1400, 80)}" alt="The {n}, tier {t_}, empty"><figcaption><h3>{n} <span>tier {t_}</span></h3><p>{e(w)}</p></figcaption></figure>' for k, n, t_, w in PILOT)
-LIGHT = [('', 'A, as drawn first'), ('-B', 'B, same style, bright light'), ('-C', 'C, lighter and airier finish')]
+LIGHT = [('', 'A, as drawn first'), ('-D', 'D, vibrant colouring'), ('-E', 'E, vibrant colouring, and more colourful things in the room')]
 bright = ''.join(f'<h3 class="bh">{n}</h3><div class="tri">'+''.join(f'<figure><img src="{uri(P/(k+v+".jpg"), 1100, 80)}" alt="The {n}, version {c}"><figcaption><p>{c}</p></figcaption></figure>' for v, c in LIGHT)+'</div>' for k, n in [('mine-T1', 'Mine'), ('warroom-T3', 'War Room'), ('pillory-T3', 'Pillory Hall')])
 page = (H/'page.src.html').read_text().replace('{{HERO}}', uri(IMG/'final/mixed-T3.jpg', 1500, 82)).replace('{{SECS}}', secs).replace('{{SLOTS}}', slots).replace('{{PILOT}}', pilot).replace('{{BRIGHT}}', bright).replace('{{NAV}}', ''.join(f'<a href="#{k.split()[0].lower()}">{k}</a>' for k in KINDS))
 (H/'raw').mkdir(exist_ok=True); (H/'raw/page.html').write_text(page); print(len(rows), 'rows;', len(page)//1024, 'KB')

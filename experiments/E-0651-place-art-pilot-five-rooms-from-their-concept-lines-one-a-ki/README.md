@@ -44,7 +44,20 @@ Five rooms drawn once each, no redraws (`samples/<room>.jpg`; with their people 
 
   The Port (0.47) and the Bathhouse (0.49) were already there. C reaches the forts' level, B hardly moves the War Room. C also changes the finish line of Clean Cel B, so it needs the designer's pick.
 
-Waiting for the designer's pick of A, B or C.
+**Round 3** (point 2238: three layers, nobody in front; "more VIBRANt not brighter"). B and C are dropped.
+
+- **Layers:** `place.py` pastes the people, then every front piece over them. The War Room's squad of three now stands behind the table. Haiku's new places put the War Room too low (y 76) and moved the Port's woman off the workbench, so those two and the Pillory Hall use round 2's places (the War Room's third set by hand). The Mine uses the new ones.
+- **Vibrant** (`vivid.py`, checks `look.py`): D changes only the style and lighting lines (rich colour, warm light against cool, coloured shadows); E also names stronger colours for the room's own things. Colourfulness (Hasler and Susstrunk's measure; the accepted forts are 61 to 78), with lightness in brackets:
+
+  | Room | A | D | E |
+  |---|---|---|---|
+  | Mine I | 47 (0.33) | 59 (0.33) | 64 (0.35) |
+  | War Room III | 64 (0.39) | 71 (0.37) | 77 (0.37) |
+  | Pillory Hall III | 44 (0.41) | 61 (0.42) | 65 (0.40) |
+
+  Both reach about the forts' level at the same lightness. Haiku found no people or text in any; its 0-10 "natural" marks swing too much to rank them (A 4 to 5, D 1 to 7, E 3 to 4).
+
+Waiting for the designer's pick of D or E.
 
 ## Verdict
 

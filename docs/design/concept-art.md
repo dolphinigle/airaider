@@ -129,7 +129,7 @@ The concept of a room built from its layers, accepted as two rooms (pt 1917): th
 ### What the Hold pictures settle
 
 The rules are written out in [scene-art.md](scene-art.md#for-the-rooms-when-they-are-redone); in one line each:
-- **Layers, back to front:** room image, workers, room foreground (with workers in front of it too since pt 2236), facade, stairs, walkway with walkers, decorations, rail (pts 1822-1856, 1879, 1880, 1899); placement and how pieces are made in [The layering](#the-layering-2-and-a-demo) and [Two rooms layered](#two-rooms-layered-2-rooms-their-pieces-and-demos) (pt 1917).
+- **Layers, back to front:** room image, workers, room foreground (nobody in front of it, pt 2238), facade, stairs, walkway with walkers, decorations, rail (pts 1822-1856, 1879, 1880, 1899); placement and how pieces are made in [The layering](#the-layering-2-and-a-demo) and [Two rooms layered](#two-rooms-layered-2-rooms-their-pieces-and-demos) (pt 1917).
 - **Depth:** background, worker slot, foregrounds (pt 1871); a room image may show a whole section with depth (pt 1909); depth in play by a small parallax alone (pt 1916).
 - **Tiers:** facade, walkways, rails and stairs all follow the tier (pts 1838, 1865).
 - **A room shows only who the game puts there** (pt 1875); resting and leisure are posed in the unit's own sprite (pt 1873).
