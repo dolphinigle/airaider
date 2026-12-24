@@ -1,8 +1,8 @@
-# Unit art: mercs and thralls
+# Unit art: mercs, thralls and enemies
 
-Merc and thrall art. Start with [art §2 and the OpenAI guide](art.md#before-changing-or-testing-a-style) (pt 1801).
+Merc, thrall and enemy art. Start with [art §2 and the OpenAI guide](art.md#before-changing-or-testing-a-style) (pt 1801).
 
-The one page for merc and thrall art: the concept table (mercs and thralls in one table), the splash, the four faces, the sprite sheet, how the table is written, variety (the core rule), how the set is made and how to add entries. The rules shared by every picture are in [art.md](art.md); the in-game redraw (buttons, stored look, edits) is in [unit-redraw.md](unit-redraw.md). Older pages, tool notes and records point here (D-1103 point 1689).
+The one page for merc, thrall and enemy art (enemies since pt 2276: "they should SHARE the guide since most are the same"): the concept table, the splash, the four faces, the sprite sheet, how the table is written, variety (the core rule), how the set is made and how to add entries. The rules shared by every picture are in [art.md](art.md); the in-game redraw (buttons, stored look, edits) is in [unit-redraw.md](unit-redraw.md). Older pages, tool notes and records point here (D-1103 point 1689).
 
 Sources in brackets: D-records, D-1103 points ("pt"), experiments (E-). *Claude's* marks a reading or number the designer has not ruled on.
 
@@ -18,6 +18,23 @@ Sources in brackets: D-records, D-1103 points ("pt"), experiments (E-). *Claude'
 > 2. **The in-game art creation second, derived from the finished table.** The designer: "we are doing the TABLE first, and THEN, we can DERIVE the in-game art creation rules from the table." What makes the table's people good becomes the rules the game's look writer follows ([unit-redraw.md](unit-redraw.md)).
 >
 > Never the other way round: no in-game method (`v5/src/unitart/`, the engine's deals and suggestions) is used to make the table. This went wrong twice (E-0563, the first E-0564 pilot).
+
+## Who follows what (pt 2276)
+
+**Mercs, thralls and enemies share this guide.** A rule here holds for all three, even where it says "merc", unless this table or [section 13](#13-enemies-what-differs) says otherwise. A shared rule is written once, in its own section; section 13 holds only what is different for enemies.
+
+| Section | Mercs and thralls | Enemies |
+|---|---|---|
+| 1, one look | splash with four faces; sheet of 14 pictures | splash alone, the whole square; sheet of 7 |
+| 2, the table | 18 tables by race and gender, chosen to a distribution | one table a faction, no quotas; fewer columns. **Shared:** the table before any picture, the AI chooses and code only counts, one writer plans many side by side, draft lines before full rows |
+| 3, who is drawn | nine races | **Shared:** race looks, dragonkin heads and tails, bodies in words, appeal, adults only. Different: monsters; no bulge |
+| 4, clothes, kit | families with shares; a work trade | **Shared:** the clothing vocabulary, covers that hold, kit rules. Different: clothes follow the faction; no work |
+| 5, thralls | thralls | only the restraint pieces, for the thralls of slavers and enchanters |
+| 6, the splash | a slice of who they are, at work or at rest too | **Shared:** the whole method. Different: the pose always shows a foe |
+| 7, the faces | four faces | none |
+| 8, the sheet | 14 pictures | **Shared:** finish, ideas first and sentences second, lean words, torn clothes, wind-up and attack, no drawn effects, the Godot animation. Different: which pictures |
+| 9, variety | targets and shares | **Shared:** no two alike. Different: no shares; making sense comes first |
+| 10 to 12, making, restrictions, adding | all | **Shared** |
 
 ## 1. What one look is
 
@@ -158,7 +175,7 @@ Every command is E-0564 `unit_table.py COMMAND TABLE` (`TABLE` = `elf-woman`). M
 
 ### Later stages (after the character table)
 
-- **Splash and faces first,** by section 6, "How a merc splash is written".
+- **Splash and faces first,** by section 6, "How a splash is written".
 - **Sheet poses after that:** the sheet's 14 frames, written for each finished look with the E-0213 pose survey (`experiments/E-0213-*/research/pose-chart.md`: 57 splash ideas, tagged by build and weapon) and E-0206 `pose-writer-rules.md` in full (pts 1720, 1741).
 - **Places:** chosen by the writer to fit the character and its moment, from [places.md](places.md) (pt 1741: "like say i have a concept for a smith. then i expect the background to be relevant"; D-1254: a smith mid-work at an anvil, a rack of swords behind), with only light variety checks; the hour and weather fit the place.
 - **Pictures:** the splash, then the sheet drawn from it (sections 6 to 8, 10).
@@ -431,7 +448,9 @@ Each thrall look gets a weight, pieces, a collar or none and, when heavy, a sign
 
 **The character writer writes none of this section.** The splash is designed after the character table (section 2, "Later stages"): first the pose, then the place, both chosen to fit the finished character; then the picture. The table itself holds no pose: how a splash is posed never changes a table row (the designer, 2026-12-18: "doesnt matter for the table huh since the table is just concpet?").
 
-### How a merc splash is written (agreed, pts 1953 to 1975; E-0613)
+### How a splash is written (agreed for mercs, pts 1953 to 1975; E-0613)
+
+**Enemies** follow the same method without the faces: points 2, 5 to 8 and 10 as they stand; in place of the mix of point 3 and the work of point 4, the pose shows a foe (section 13).
 
 The designer on the second round: "yup a lot better". Where an older line below differs, this wins. Working code and the writer's brief word for word: [E-0613 `splash.py`](../../experiments/E-0613-splash-and-faces-demo-ten-mercs-from-the-final-table/splash.py).
 
@@ -496,6 +515,7 @@ The four face lines are written with the poses, after the character table, from 
 
 - **Finish** follows [Shaded Mini G and the shared Idle B instruction](art.md#prompt-lines) (pts 1797, 1802, 1923, E-0586, E-0608). Keep the sheet opaque on flat magenta with a bold near-black outline around every figure. Keep magenta off the character and put the Background line last (D-1245).
 - **No drawn effects:** attacks are the pose and the weapon alone; the game adds effects (`NO_FX`; D-1245).
+- **An enemy's sheet has seven pictures** (section 13); everything else in this section about finish, words, torn clothes, the blow and the animation holds for it.
 - **14 frames, for v6 (points 2043, 2045, 2054, 2055):** idle, **sad**, leisure, rest, **talk** | **angry**, **surprised**, **celebrate**, work A, work B | walk A (near leg in front), walk B (far leg in front; point 2123), wind-up, attack (the wide cell). What changed from D-0565's fourteen:
 
   | v5 | v6 | What it shows |
@@ -518,6 +538,7 @@ The four face lines are written with the poses, after the character table, from 
   - **The whole table is written so (pt 2206; E-0646 `table/<race-gender>.json`, prompts by its `table.py text()`):** the pilot's concepts are "excellent". **Number the fourteen pictures** ("1. Idle.", "pictures 1 to 5, one in each cell"): without numbers an idle that is an action (raises the hammer) came with a plain standing figure too, six pictures in the first row. **Props are seen whole:** whatever is with a person is narrower than they are (a boulder instead of a cliff, a cub instead of a bear), with magenta on both sides. E-0646 `page/count.py` counts the figures of a drawn sheet; a wrong one is drawn again.
   - **Work A and B are one movement (pt 2211; E-0646 `work.md`):** same spot, stance, tool and thing in both, like an animator's two key frames (hammer up, hammer down); never two steps of a job (grinds a knife, then slices an onion).
   - **A second person at work, a dark silhouette, only where the job is done to or with one (pt 2211):** punisher, doctor, intimidation, negotiation, roguery, gladiator; leadership when they plainly command or teach. In both pictures. Everybody else works alone.
+  - **Wind-up and attack are one movement too (pt 2273), for mercs, thralls and enemies:** Godot bends the first picture into the second, so they are an animator's two key frames: same spot, the weapon in the same hand or hands (or the same part of a beast's body), coiled away to the left, then landing at full reach to the right. The wording to use: E-0653 `art.md`, "blow", the mercs' line (E-0646 `art.md`) made stricter.
   - **Beast men (wolfkin, catkin, dragonkin): fur or scales go on under torn clothes (pt 2211);** the prompt says so, or the painter puts human skin there (5 of 12 sheets, then 0 of 12).
   - **The sheet's rows (layout 2, pt 2211):** idle, sad, leisure, rest, surprised | angry, talk, celebrate, work A, work B | walk A, walk B, wind-up, attack; cells 216 212 230 310 288 | 216 212 244 292 292 | 240 240 300 482.
   - **Variety** (E-0646): about 890 dealt ideas a pose from the gacha and sticker readings, 8 a batch, with "a line taken as it stands is a repeat"; then readers compare each pose over a whole table and the repeats are written again, twice.
@@ -686,3 +707,93 @@ The designer, verbatim: "in particular add instruction if someone wants to add n
 | **A rule** | A point, then the rule in its one home here. If code can count it, add it to section 9's targets and to the checker; if only a reader can see it, add it to the readers' brief in section 9 "Who checks". |
 | **A restriction lifted or added** | Section 11's table, with the point. |
 
+## 13. Enemies: what differs
+
+Everything above holds for enemies except as the table "Who follows what" and this section say. v6 only; v5's sheets and scripts are in [enemy-art.md](enemy-art.md).
+
+**Status (2026-12-24):** the guide is agreed and the pilot of 20 approved ("they look fine", pt 2273; [E-0653](../../experiments/E-0653-enemy-pilot-twenty-enemies-through-the-four-tables-drawn/README.md), page https://claude.ai/artifact/WMjX3VJcUUASykoSrh7cBu). **Next: the concept table, faction by faction** (pt 2276).
+
+**The set.** 35 factions × 16 archetypes × 3 ranks (normal, elite, boss), every combination, with two versions each: a man and a woman where it fits, otherwise two distinct ones (pt 1693). That is 96 a faction, 3,360 in all.
+
+### Who an enemy is
+
+- **It has to make sense (pts 2261, 2276).** Who is in the faction, what they wear, how they fight and how they feel to look at all follow from the faction and the archetype. No quotas and nothing forced. Variety matters less than for mercs, but is good to have: no two the same.
+- **People, and monsters shaped like people, are hot** and follow the mercs' bodies (section 9's mix as a loose guide), skimpy wherever it makes sense (pts 2256, 2262). **Monsters** are cool, scary, eerie or cute, built to show how they fight. Every enemy looks dangerous.
+- **Ranks.** A normal enemy is one of many and still worth looking at. **An elite is somebody else entirely,** never the normal one with more armour (D-1257). A boss is a ruler, a champion or a great beast, of any archetype; true dragons are always bosses (pt 290).
+- **What stands from before:** a faction named after a people holds only that people (pt 882). No dogs outside the Beasts (pt 288) and nobody rides (pt 289). Smiles are rare, and evil (pts 288, 289). No bulge (pt 288). Foes come in all sizes (pt 1925). The Ensorcelled thralls are bondage-themed, safe for work (pt 291).
+- **Skeletons, Zombies, Golems and Constructs** have one or two living masters in a faction (a necromancer, an artificer), the rest are what the name says (pt 2261).
+- **Colours:** a faction shares only a rough guide, such as one of three colour schemes, and variety is fun (pt 2256).
+
+### Archetypes: twenty, five a class (pt 2262)
+
+| Class | Archetypes |
+|---|---|
+| Melee | **Guardian**: tank, holds the front; **Heavyweight**: slow, big hits; **Rogue**: fast hits, dies fast; **Balanced Fighter**: the plain fighter; **Berserker**: hits hard, low defence, barely dressed |
+| Ranged | **Sniper**: slow, big shots from the back; **Shooter**: steady, fast shots; **Thrower**: throws from the front, sturdier; **Alchemist**: bombs, poison, brews; **Artillerist**: one big weapon that hits everyone |
+| Magic | **Hexer**: weakens and slows the squad; **Area Damage Wizard**: hits everyone; **Single Target Wizard**: one big bolt; **Frontline Mage**: elemental blade in front; **Summoner**: fights through what it calls up |
+| Spirit | **Support Mage**: buffs, shields, small heals; **Witch / Shaman**: marks, burns, curses; **Paladin**: tank who heals and lifts the line; **Animal Master**: fights through its animal; **Monk**: bare-handed, fast, heals itself |
+
+**Each faction keeps 16:** the concept writer leaves out one of each class, the one that makes least sense there (pt 2265). v5 keeps its own sixteen.
+
+### The factions (members: pts 287 to 292; feel and clothes: E-0652 `mix.py`, pt 2261)
+
+| Faction | Members | Feel | Clothes |
+|---|---|---|---|
+| Catfolk Bazaar | bazaar knives, poisoners and charm-sellers, fences and spies (few) | Sly, rich and dangerous. | Silks, sashes, open vests and gold jewellery. The guards wear light mail. |
+| Dragon Throne | vault wardens, fire priests, forge-masters (few), appraisers (few) | Proud and majestic. | Gilded scale armour and court silks that leave the scales showing. |
+| Eastern Empire | palace guard, court sorcerers, alchemists and physicians, shadow agents (few), fist adepts (few) | Cool and disciplined. | Lamellar armour for the ranks, robes and silk dresses for the court. |
+| Elven Woods | wardens, druids and sages, emissaries (few) | Beautiful and cold. | Leaf-green leather, bare arms and thighs, light engraved armour. |
+| Northern Jarldom | huscarls, shieldmaidens, sea-raiders, rune-callers, beast-wardens (few) | Fierce and rowdy. | Furs, mail and leather, bare chests on the berserkers. |
+| Orc Horde | warband raiders, cage-takers, blood-shamans and war-drummers (few) | Brutal, huge and sure of winning. | Loincloths, straps, war paint and rough iron plates. |
+| Southern Isles | ship crews, the Prince's guard, tide callers, reef hunters (few), firepot makers (few) | Bold and carefree, quick to draw a blade. | Sarongs, open shirts, sashes and bare feet. Little metal. |
+| Western Kingdom | knights of the court, men-at-arms, court mages, courtiers (few), royal huntsmen (few) | Noble, cool and arrogant. | Plate and mail with tabards. Doublets and gowns for the nobles. |
+| Wolfkin Tribes | hunters, pack warriors, bone witches, hawk-masters (few), outcast raiders (few) | Wild and close as a pack. | Furs, hide and bone. Little armour, a lot of fur showing. |
+| Bandits | outlaws, hedge knights (few), hedge wizards (few), outcasts (few) | Rough, cocky bad boys and girls. | Stolen, mismatched clothes: open coats, patched leather, the odd breastplate. |
+| Ensorcelled thralls | spellbound thralls, masters and mistresses | Seductive and eerie, with empty or adoring eyes. | Harnesses, collars, cuffs and very little else. Leather and corsets on the masters. |
+| Greenskins | orcs, goblins, ogres (few) | Savage and mischievous. The small goblins can be cute. | Scrap armour, hide and rags. |
+| Inquisitors | inquisitors, knights, priests (few), penitents (few), flagellants (few) | Stern, righteous and frightening. | Blessed plate, long coats and fitted white uniforms. Torn robes on the penitents. |
+| Slavers | takers, warrior thralls | Cruel and smug. | Leather coats, straps and boots. Battered gladiator gear on the warrior thralls. |
+| Cultists | cultists, summoned things (few), anointed champions (few) | Eerie and fanatical. | Hooded robes, open or slit, masks and painted skin. Armour only on the champions. |
+| Soldiers | soldiers, knights, siege engines (few) | Cool, hard and professional. | Uniform armour nearly everywhere, heaviest on the knights. |
+| Tribesmen | tribal warriors, shamans (few), war beasts (few) | Wild, proud and scary behind the masks. | Loincloths, feathers, beads, body paint and wooden masks. |
+| Vampires | vampire nobles, thralls, werewolves (few), giant bats (few) | Elegant, seductive and cold. | Fine old court clothes, open shirts and low gowns. Thin collared wear on their thralls. |
+| Demons | demon brutes, winged demons, noble demons, succubi and incubi, imps and fiends, warlocks (few) | Scary brutes, seductive succubi and incubi, cute spiteful imps. | Bare skin, horns and straps. Black armour on the nobles, almost nothing on the succubi and incubi. |
+| Devils | archdevils, pit devils, imps, the bound (few) | Charming and sinister. Pit devils are plainly scary. | Tailored suits, gowns and dark ornate plate. |
+| Eldritch | horrors, deep ones, mad prophets (few) | Eerie and wrong. The horrors are the scariest things in the game. | Wet wrappings, shell and old sea finery on the deep ones. Ragged robes on the prophets. |
+| Celestials | angels, heavenly beasts, thrones (few), the anointed (few) | Beautiful, distant and merciless. | White drapes, gold plate and bare shoulders. |
+| Ghosts | the restless dead, mediums and the possessed (few) | Eerie and sad, some beautiful. | What they died in: uniforms, gowns, old mail. |
+| Mermen | humanoid merfolk and sharkfolk, krakens and sea beasts | Beautiful merfolk, scary sharkfolk and sea beasts. | Shells, pearls, nets and coral armour over bare scales. |
+| Dragons | drakes and wyverns, kobolds, dragonkin, dragons (bosses only) | Cool and majestic. Kobolds can be cute. | Scale and bronze on the dragonkin, scavenged bits on the kobolds. |
+| Gargoyles | gargoyles, living statues | Cool and still, then suddenly scary. | Carved stone drapery and carved stone armour. |
+| Plants | walking plants, dryads and alraune, druids (few) | Beautiful dryads and scary, hungry plants. | Petals, leaves, vines and bark. Simple woven robes on the druids. |
+| Spirits | nature spirits, ancestor spirits, shamans and druids (few) | Beautiful and strange, the small ones cute. | Old ceremonial dress of their people, thin and drifting. |
+| Slimes | slimes and oozes, slime-bodied people, slime-ridden hosts (few) | Often cute, sometimes eerie. Slime people are playful. | Their own slime shaped like clothes, or things they have swallowed. |
+| Insects | giant insects, spiders, the infested (few) | Sleek and scary. The spider women are seductive. | Shell and spun silk. |
+| Beasts | wild beasts, beastmasters and hunters (few), beast-men (few) | Cool and powerful, a few cute until they bite. | None on the animals. Hides and furs on the beastmasters. |
+| Constructs | clockwork machines, animated armours and golems, artificers (few) | Cool and cold, a little eerie. | None: the plates are the body. Work leathers and brass on the artificers. |
+| Golems | clay golems, flesh golems, iron golems, rune-binders (few), homunculi (few) | Huge, cool and unstoppable. | None: clay, iron or stitched skin. Rune-marked aprons on the rune-binders. |
+| Skeletons | skeletons, necromancers (few), bone constructs (few) | Scary and cool, like old champions. | The rusted armour or rags they were buried in. Grave robes on the necromancers. |
+| Zombies | the shambling dead, plague bloats, ghouls, corpse-callers (few) | Scary and grim, never comic. | The torn clothes of who they were: farmer, guard, bride. Robes on the corpse-callers. |
+
+What each member looks like, and the faction's colours: `enemy-concepts-data.json` (`members`, `palette`). Ideas seen in other games, 726 of them by faction: E-0652 `ideas/spark-*.json`, to wake up the writer's own, never to be taken.
+
+### The four tables, one row an enemy (pts 2265, 2268)
+
+1. **Concept** (Opus medium): who in one plain sentence; faction member; man, woman or monster; body; look; one expression; clothes; weapon; three colours. No personality and no "one thing you recognise them by": both were forced. **One writer plans a whole faction side by side** (pt 2276): it picks the four archetypes to leave out, drafts one line an enemy, reads the lines against each other for sense and repeats, then fills them in.
+2. **Splash** (Opus low): pose and place, by section 6. **The pose shows a combat enemy at once** (pts 2255, 2256): attacking, looming, or standing there daring you; never at work or at rest. Healers and helpers are foes too and look it. The weapon is out, the threat comes at the viewer, the archetype can be read, and the place is where you would run into them. The enemy is alone in the picture.
+3. **Sprite ideas** (Opus low): six, 3 to 8 words each: idle, hurt, debuffed, battle cry, blow, defeated.
+4. **Sprite sentences** (Opus low): seven, 8 to 16 words each, the blow split into wind-up and attack; plus who, what is torn or broken when hurt, and the weapon hand.
+
+The writers' briefs word for word, the prompts and the layout: E-0653 `concept.md`, `splash.md`, `sprite.md`, `art.md`, `enemy.py`.
+
+### The pictures
+
+- **Every enemy gets a splash first, then its sheet from it** (pt 2273), though only bosses show theirs in play (D-1231). The splash is one square, opaque to every edge, no faces, Clean Cel B.
+- **The sheet:** 1280 × 1008, two rows of 501 with thin cyan lines, seven numbered cells (pt 2257): idle 315, hurt 315, debuffed 316, battle cry 316 | wind-up 330, attack 560, defeated 378.
+  - **Hurt** is the mercs' "surprised": torn clothes, the daring one. A monster cracks, sheds or breaks instead.
+  - **Debuffed** serves every debuff: it shows the state, not the cause. **Battle cry** need not be a roar.
+  - **A caster's wind-up and attack are its spell;** a summoner's its call.
+  - **Defeated varies with what it is made of:** fallen, slumped, a heap, or only remains (an empty coat over ash), as in Darkest Dungeon.
+- **A monster keeps its own anatomy:** the proportions line is swapped as [art.md](art.md#prompt-lines) says.
+- **Not tried yet:** enemy sheets moving in Godot, above all monsters, four-legged foes and spells.
+- **Older approved pictures:** E-0578 (pt 1796) and E-0587 (pt 1802), six enemies, v5's ten-picture sheets.

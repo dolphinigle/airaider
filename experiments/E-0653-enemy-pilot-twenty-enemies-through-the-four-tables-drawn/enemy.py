@@ -85,7 +85,7 @@ def template():
     d.rectangle((0, 501, 1279, 506), fill='#00ffff'); o.save(W + '/in/template.png'); return m.size
 def text(x, k, words=False):
     """words: no splash; the concept row says what the enemy looks like (normal and elite foes have no splash in play)"""
-    mo = k['sex'] == 'monster'; r = RACE[k['faction']]; g = GRIP[x['grip']]; st = S.STYLE['proportions'] if not mo else 'Super-deformed anime miniatures of a monster: a compact, rounded body, the head and the weapons of its body drawn big, its own anatomy kept.'
+    mo = k['sex'] == 'monster'; r = RACE[k['faction']]; g = GRIP[x['grip']]; st = S.STYLE['proportions'] if not mo else 'Super-deformed anime miniatures. Keep the anatomy of the creature in the splash.'
     skin = {'wolfkin': 'fur', 'catkin': 'fur', 'catfolk': 'fur', 'dragonkin': 'scales'}.get(r) if k['sex'] == 'man' else None; under = f' His whole body is covered in {skin}: where the clothes are torn, the same {skin} as on his arms {"shows" if skin == "fur" else "show"}.' if skin else ''
     torn = f" {'Broken' if mo else 'Torn'}, plain to see: {x['torn'].strip().rstrip('.')}.{under}" if x['torn'].strip() else ''
     he = {'man': 'He', 'woman': 'She', 'monster': 'It'}[k['sex']]; c = lambda f: k[f].strip().rstrip('.'); full = (c('look') if mo else 'an attractive adult ' + re.sub(r'^an? ', '', person(k) or k['sex'] + ', ') + low(c('look')) + '; ' + M(k['sex']).BODY[k['body']]) + (f". {he} wears {low(c('clothes'))}" if k['clothes'] else '') + f". Weapon: {c('weapon')}. Usual expression: {c('expression')}"

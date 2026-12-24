@@ -32,4 +32,14 @@ Whether the four tables of D-1103 point 2268 work as written, before the whole e
 
 ## Next
 
-The designer: "they look fine", and a splash for every enemy (D-1103 point 2273). After the drawing, `art.md` and `enemy.py` got the stronger wind-up wording (one movement, two key frames; the same part of the body strikes); not drawn yet with it. Open: one whole faction planned side by side (16 archetypes, the four left out, repeats); the sheets moving in Godot, monsters above all. Only on the designer's word.
+The designer: "they look fine", and a splash for every enemy (D-1103 point 2273). After the drawing, `art.md` and `enemy.py` got the stricter wind-up wording and the monsters' agreed proportions line; nothing is drawn with them yet.
+
+**The next job (point 2276): the concept table for all 35 factions, 96 rows each. Text only, table 1 only.** "ensuring that they MAKE SENSE. variety is less important here but still good to have. like mercs do them with one writer so they can vary among the rows". In a new experiment:
+
+1. Read `docs/design/unit-art.md` "Who follows what" and section 13, then `concept.md` here (its brief; add: sense before variety, two versions, all 16 archetypes at three ranks).
+2. **One writer a faction, Opus medium, as the merc tables were made:** a draft call that sees the whole faction (its members, feel, clothes, colours and its E-0652 ideas), picks the four archetypes to leave out with a reason, and gives one line for each of the 96; then it reads the 96 lines for sense and repeats and changes what fails; then the rows are filled in from the draft, every call seeing the whole draft. Code rolls nothing and only counts.
+3. **Bandits first.** Claude reads all 96 and mends the brief before the others run, a few at a time.
+4. Checks: code (fields, words, standing rules); an Opus low reader a faction for what makes no sense and for repeats, rewrites, a second read; then a light read across factions, archetype by archetype.
+5. Show the designer counts and samples on an artifact, never the whole table to read (point 293).
+
+Not asked for yet: tables 2 to 4, any drawing, the Godot test of the pilot's sheets. Unanswered: whether two versions of each enemy stay (assumed yes, point 1693).

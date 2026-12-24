@@ -28,7 +28,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
 
-Character art (merc, thrall and enemy looks) is not concept art in this sense: the character tables and their pictures are in [unit-art.md](unit-art.md) and [enemy-art.md](enemy-art.md).
+Character art (merc, thrall and enemy looks) is not concept art in this sense: the character tables and their pictures are in [unit-art.md](unit-art.md).
 
 ## 2. The Hold
 
