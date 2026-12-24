@@ -55,7 +55,7 @@
    "archetype": "Monk",
    "rank": "normal",
    "who": "A shaven-headed brawler with horn-plated knuckles who breathes embers to seal his wounds.",
-   "member": "demon brute",
+   "member": "demon brutes",
    "sex": "man",
    "people": "demon",
    "body": "hunk",
@@ -287,54 +287,6 @@
    "grip": "body"
   }
  },
- "gargoyles-single-target-wizard-normal-b": {
-  "round": "pilot",
-  "concept": {
-   "id": "gargoyles-single-target-wizard-normal-b",
-   "faction": "Gargoyles",
-   "archetype": "Single Target Wizard",
-   "rank": "normal",
-   "who": "A goat-horned stairwell gargoyle, blowing one lance of green fire out of her lantern.",
-   "member": "gargoyle",
-   "sex": "woman",
-   "people": "gargoyle",
-   "body": "slender",
-   "look": "Dark slate skin, tall ridged goat horns, long goat ears, sly angular face, chin-length blunt carved hair, slotted green eyes, small folded bat wings",
-   "expression": "sly sidelong stare",
-   "clothes": "Smooth stone halter tied behind the neck, short skirt of hanging black iron chains over a slate loincloth, iron ankle cuffs",
-   "weapon": "Black iron lantern burning with green fire",
-   "colours": [
-    "dark slate",
-    "witch-fire green",
-    "black iron"
-   ]
-  },
-  "splash": {
-   "pose": "She leans over her raised iron lantern and blows one thin lance of green fire from it, eyes slyly on the viewer.",
-   "movement": true,
-   "place": "Late at night, on a winding stone stair in a bell tower."
-  },
-  "sprite": {
-   "idle": "dangles the lantern from one horn, smirking",
-   "hurt": "shields the lantern, a horn tip chipping off",
-   "debuffed": "shakes her lantern, its flame barely a spark",
-   "cry": "lights her grin from below with the lantern",
-   "blow": "blows a thin fire lance through the lantern",
-   "defeated": "toppled as a stiff statue, lantern out"
-  },
-  "art": {
-   "who": "Slender slate-skinned gargoyle woman with tall ridged goat horns, long goat ears, small bat wings, a skirt of iron chains and an iron lantern.",
-   "idle": "She tilts her head, the lantern dangling from one horn, smirking slyly at the viewer.",
-   "hurt": "She tumbles back to the left, hugging the lantern to her chest, a horn tip chipping off.",
-   "torn": "horn tip broken off, half the chain skirt ripped away, one ankle cuff cracked open",
-   "debuffed": "She stands hunched and shakes her nearly dead lantern beside her ear, wings drooping, worried.",
-   "cry": "She holds the lantern right under her chin, wings spread, grinning wickedly at the viewer.",
-   "windup": "She leans far back to the left, lantern held up by her face, cheeks puffed full.",
-   "attack": "She lunges to the right, lantern thrust out at arm's length, blowing hard through it.",
-   "defeated": "She lies toppled on her side like a fallen statue, stiff and crouched, her dark lantern beside her.",
-   "grip": "right hand"
-  }
- },
  "slimes-rogue-boss-b": {
   "round": "pilot",
   "concept": {
@@ -391,7 +343,7 @@
    "archetype": "Thrower",
    "rank": "boss",
    "who": "Infamous leather mistress who throws spiked steel hoops and calls them back with a gesture",
-   "member": "mistress",
+   "member": "sorcerers",
    "sex": "woman",
    "people": "Western human",
    "body": "voluptuous",
@@ -535,7 +487,7 @@
    "archetype": "Frontline Mage",
    "rank": "boss",
    "who": "A wolfkin black knight whose greatsword burns with cold green fire.",
-   "member": "hedge knight",
+   "member": "hedge knights",
    "sex": "man",
    "people": "wolfkin",
    "body": "hunk",
@@ -583,7 +535,7 @@
    "archetype": "Artillerist",
    "rank": "elite",
    "who": "A breacher of heretic strongholds who clears whole rooms with a volley gun of splayed barrels.",
-   "member": "inquisitor",
+   "member": "inquisitors",
    "sex": "man",
    "people": "Southern human",
    "body": "hunk",
@@ -631,7 +583,7 @@
    "archetype": "Alchemist",
    "rank": "elite",
    "who": "Embalmer of the cult's dead who sprays burning preserving fluid from a big brass syringe",
-   "member": "cultist",
+   "member": "cultists",
    "sex": "man",
    "people": "Eastern human",
    "body": "mature",
@@ -679,7 +631,7 @@
    "archetype": "Area Damage Wizard",
    "rank": "elite",
    "who": "A soot-caked imp chimney sweep whose smouldering brush shakes choking sparks over everyone.",
-   "member": "imp",
+   "member": "imps",
    "sex": "woman",
    "people": "imp",
    "body": "athletic",
@@ -813,54 +765,6 @@
    "attack": "She lunges to the right with the knife at full reach, both lynxes leaping alongside her.",
    "defeated": "She lies on her side with eyes closed, both lynxes curled up against her.",
    "grip": "right hand"
-  }
- },
- "eldritch-witch-shaman-elite-a": {
-  "round": "pilot",
-  "concept": {
-   "id": "eldritch-witch-shaman-elite-a",
-   "faction": "Eldritch",
-   "archetype": "Witch / Shaman",
-   "rank": "elite",
-   "who": "Branching candelabra horror whose tentacle tips hold cold violet flames that brand and burn",
-   "member": "horror",
-   "sex": "monster",
-   "people": "",
-   "body": "",
-   "look": "Twice man-high, wax-white dripping trunk splitting into nine upcurved tentacles, violet flame at each tip, purple root-like feet, one drooping slit mouth",
-   "expression": "mournful, sagging mouth",
-   "clothes": "",
-   "weapon": "nine tentacles tipped with cold violet flames",
-   "colours": [
-    "wax white",
-    "cold violet",
-    "deep purple"
-   ]
-  },
-  "splash": {
-   "pose": "It looms tall and mournful, slit mouth sagging, nine tentacles curling in toward the viewer with cold violet flames at their tips.",
-   "movement": false,
-   "place": "In the dead of night, in an abandoned chapel with a collapsed roof."
-  },
-  "sprite": {
-   "idle": "ripples its nine flames in a slow wave",
-   "hurt": "trunk dents softly, hot wax spattering loose",
-   "debuffed": "tentacles wilt downward, flames shrunk to beads",
-   "cry": "moans through its slit mouth, flames stretching tall",
-   "blow": "presses one flaming tentacle tip like a brand",
-   "defeated": "melted to a wax mound with dead wicks"
-  },
-  "art": {
-   "who": "Towering wax-white candelabra monster with a dripping trunk, nine upcurved tentacles each tipped with a violet flame, root-like purple feet and a drooping mouth.",
-   "idle": "It sways mournfully, its nine flame-tipped tentacles rippling one after another in a slow wave.",
-   "hurt": "Its trunk buckles back to the left, tentacles flung about, big drops of wax splashing off.",
-   "torn": "a deep dent in the wax trunk, two tentacle tips broken off",
-   "debuffed": "It stands stooped, all nine tentacles wilting to the ground, their flames shrunk to tiny beads.",
-   "cry": "It stretches all nine tentacles straight up and moans, its slit mouth hanging wide open.",
-   "windup": "It bends back to the left, one thick tentacle curled high behind it, the others drawn in close.",
-   "attack": "It leans far to the right, pressing the tip of that thick tentacle forward like a branding iron.",
-   "defeated": "It has melted into a low mound of wax, dead black wicks poking out, mouth sagging.",
-   "grip": "body"
   }
  },
  "ghosts-support-mage-elite-a": {
@@ -1247,54 +1151,6 @@
    "grip": "body"
   }
  },
- "plants-guardian-elite-a": {
-  "round": "pilot-types",
-  "concept": {
-   "id": "plants-guardian-elite-a",
-   "faction": "Plants",
-   "archetype": "Guardian",
-   "rank": "elite",
-   "who": "An ironwood dryad who braces behind a slab of living bark and shoves attackers back.",
-   "member": "dryads and alraune",
-   "sex": "man",
-   "people": "dryad",
-   "body": "bara",
-   "look": "Square-jawed adult face, smooth iron-grey skin with wood grain, cropped hair of small dark leaves, pale green eyes, split-bark scar across the nose",
-   "expression": "grim and steady",
-   "clothes": "Dark bark breastplate moulded to the chest, matching bark greaves, short leaf green loincloth, bare arms and thighs",
-   "weapon": "man-high slab shield of living bark",
-   "colours": [
-    "dark brown",
-    "iron grey",
-    "leaf green"
-   ]
-  },
-  "splash": {
-   "pose": "He rams his slab of living bark forward with his whole shoulder behind it, glaring grimly past its edge at the viewer.",
-   "movement": true,
-   "place": "On a grey morning, in drizzle, on a mossy forest path between giant roots."
-  },
-  "sprite": {
-   "idle": "peers over his planted bark slab",
-   "hurt": "skids back, splinters bursting from his shield",
-   "debuffed": "sheds brown leaves, propped behind his drooping slab",
-   "cry": "stamps roots into the ground, slab held high",
-   "blow": "charges shoulder first, shoving the slab forward",
-   "defeated": "lies beneath his split slab like a felled log"
-  },
-  "art": {
-   "who": "Broad, heavily muscled dryad man with iron-grey wood-grained skin, cropped dark leaves for hair, a bark breastplate and a man-high slab shield of living bark.",
-   "idle": "He leans on top of his planted bark slab, peering grimly over its edge.",
-   "hurt": "He skids back to the left on his heels, big splinters bursting from his shield.",
-   "torn": "bark breastplate split and half gone, one greave broken off, shield edge splintered",
-   "debuffed": "He sags against his drooping slab, head bowed, brown leaves dropping from his hair.",
-   "cry": "He stamps a foot that roots into the ground, holding the slab high overhead.",
-   "windup": "He crouches back to the left, the upright slab pulled in tight against his shoulder.",
-   "attack": "He charges to the right, ramming the slab out ahead with his whole body behind it.",
-   "defeated": "He lies flat like a felled log beneath his split slab, one arm sticking out.",
-   "grip": "both hands"
-  }
- },
  "dragons-alchemist-normal-b": {
   "round": "pilot-types",
   "concept": {
@@ -1437,54 +1293,6 @@
    "attack": "She whirls to the right, chopping the axe down at full reach, hair and gown flying behind.",
    "defeated": "She lies sprawled on her side in her spread gown, the axe fallen beside her.",
    "grip": "both hands"
-  }
- },
- "golems-monk-boss-a": {
-  "round": "pilot-types",
-  "concept": {
-   "id": "golems-monk-boss-a",
-   "faction": "Golems",
-   "archetype": "Monk",
-   "rank": "boss",
-   "who": "Vast iron abbot-idol whose lightning-quick palms ring like gongs and close his cracks",
-   "member": "iron golems",
-   "sex": "man",
-   "people": "iron golem",
-   "body": "musclegut",
-   "look": "Mountainous black iron man, great round belly rubbed gold, thick arms, shaven head, long earlobes, broad jowled face, gold light in healing cracks",
-   "expression": "wide, unsettling smile",
-   "clothes": "Cast iron robe fallen to the waist, folds painted temple red, massive iron prayer beads around the neck, bare chest and belly",
-   "weapon": "Enormous gold-worn iron palms",
-   "colours": [
-    "cast iron",
-    "temple red",
-    "rubbed gold"
-   ]
-  },
-  "splash": {
-   "pose": "He thrusts one enormous gold-worn palm straight at the viewer, filling the view, his wide, unsettling smile looming above it.",
-   "movement": true,
-   "place": "At dawn, in thin mist, in the courtyard of a mountain monastery."
-  },
-  "sprite": {
-   "idle": "rubs his gold belly, one palm raised",
-   "hurt": "rocks back, fresh cracks splitting his belly",
-   "debuffed": "sits rusting, smile sagging, cracks gone dark",
-   "cry": "claps his palms together, ringing like a gong",
-   "blow": "drives one giant palm straight ahead",
-   "defeated": "broken iron idol, head smiling among loose beads"
-  },
-  "art": {
-   "who": "Mountainous black iron golem man with a great gold-rubbed belly, shaven head, long earlobes, massive iron prayer beads and enormous gold-worn palms.",
-   "idle": "He sits cross-legged, rubbing his gold belly, one giant palm raised, smiling far too widely.",
-   "hurt": "He rocks back to the left on one heel, arms flung out, fresh cracks splitting his belly.",
-   "torn": "prayer beads snapped and flying, big pieces of the iron robe broken off",
-   "debuffed": "He sits slumped and rusty, giant hands lying open on the ground, his smile sagging.",
-   "cry": "He claps his enormous palms together before his chest, his wide smile stretching wider.",
-   "windup": "He sinks back to the left, one giant palm drawn back high beside his head.",
-   "attack": "He drives the giant palm straight out to the right, his whole iron bulk behind it.",
-   "defeated": "He lies in a heap of broken iron, his head still smiling among loose beads.",
-   "grip": "body"
   }
  },
  "constructs-single-target-wizard-boss-a": {
@@ -1869,6 +1677,726 @@
    "attack": "He topples round to the right, belly first, the censer swung out on its taut chain.",
    "defeated": "He lies burst and flat in his spread habit, mushrooms sprouting from his back.",
    "grip": "right hand"
+  }
+ },
+ "gargoyles-single-target-wizard-boss-b": {
+  "round": "pilot-kinds",
+  "concept": {
+   "id": "gargoyles-single-target-wizard-boss-b",
+   "faction": "Gargoyles",
+   "archetype": "Single Target Wizard",
+   "rank": "boss",
+   "who": "The cathedral's greatest rainspout beast, who spits one roaring, glowing bolt of stored storm-water.",
+   "member": "gargoyles",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Whale-long slate gargoyle, crouched lion body, outstretched ribbed neck, gaping fanged muzzle, backswept horns, vast bat wings, rain-black cracks, throat glowing white",
+   "expression": "jaws stretched wide",
+   "clothes": "",
+   "weapon": "Storm-white bolt of water from its throat",
+   "colours": [
+    "rain-dark slate",
+    "storm white",
+    "verdigris"
+   ]
+  },
+  "splash": {
+   "pose": "It cranes its long neck down from above, jaws stretched wide, a roaring storm-white bolt of water bursting from its throat at the viewer.",
+   "movement": true,
+   "place": "At night, in a thunderstorm, high on a cathedral roof."
+  },
+  "sprite": {
+   "idle": "gargles glowing storm-water, dribbling from its fangs",
+   "hurt": "bites its spout shut, water spurting from neck cracks",
+   "debuffed": "coughs up a thin trickle of rusty water",
+   "cry": "points its muzzle skyward, gulping down falling rain",
+   "blow": "whips its long neck forward, spewing one white bolt",
+   "defeated": "neck snapped into drainpipe lengths, throat dripping dry"
+  },
+  "art": {
+   "who": "A huge slate gargoyle beast with a crouched lion body, very long ribbed neck, gaping fanged muzzle, backswept horns and vast bat wings.",
+   "idle": "It crouches with its long neck curled high, gargling water that dribbles from its fangs.",
+   "hurt": "It reels back to the left, jaws clamped shut, water spurting from its cracked neck.",
+   "torn": "one horn snapped off, one wing broken ragged, deep cracks along the neck",
+   "debuffed": "It hangs its long neck to the ground, coughing up a thin trickle of rusty water.",
+   "cry": "It points its muzzle straight up at the sky, wings spread, gulping down falling rain.",
+   "windup": "It coils its long neck far back to the left, throat swollen with water, wings raised.",
+   "attack": "It whips its long neck out to the right, spewing one straight white bolt of water.",
+   "defeated": "It lies in a heap, its long neck snapped into pipe-like pieces, jaws open and dry.",
+   "grip": "body"
+  }
+ },
+ "gargoyles-shooter-boss-b": {
+  "round": "pilot-kinds",
+  "concept": {
+   "id": "gargoyles-shooter-boss-b",
+   "faction": "Gargoyles",
+   "archetype": "Shooter",
+   "rank": "boss",
+   "who": "A colossal marble fountain goddess who shoots rapid water needles from two tilted urns.",
+   "member": "living statues",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "curvy",
+   "look": "House-tall white marble goddess, water streaming over carved rippling hair, smooth oval face, blank eyes, pale limescale trails, broken fountain-basin rim around her feet",
+   "expression": "languid, dangerous calm",
+   "clothes": "Heavy pleated gown carved from the same marble, thick folds high across the chest, one leg bare, shell diadem with worn rose gilding",
+   "weapon": "Two marble urns shooting needles of water",
+   "colours": [
+    "white marble",
+    "aqua",
+    "rose gold"
+   ]
+  },
+  "splash": {
+   "pose": "She towers over the viewer with languid calm, tilting two marble urns forward as thin needles of water shoot out of them.",
+   "movement": false,
+   "place": "At bright noon, under a clear sky, in a ruined palace garden."
+  },
+  "sprite": {
+   "idle": "rests one urn on her hip, other dripping",
+   "hurt": "hugs a cracked urn, marble drapery chipping away",
+   "debuffed": "peers into an empty urn, green algae spreading",
+   "cry": "pours both urns over her own head",
+   "blow": "swings both urns forward, needles jetting from their mouths",
+   "defeated": "reclines broken in her basin, urns in shards"
+  },
+  "art": {
+   "who": "A colossal curvy woman of white marble, a fountain goddess with long rippling hair, a shell diadem, two big urns and a broken basin rim around her feet.",
+   "idle": "She rests one urn on her hip and lets the other drip lazily from her hand.",
+   "hurt": "She sways back to the left, hugging a cracked urn as marble drapery breaks off her.",
+   "torn": "big pieces of marble drapery broken off her shoulder, waist and thigh, chest and hips covered",
+   "debuffed": "She stoops to peer into an empty urn, green algae creeping up her body.",
+   "cry": "She lifts both urns high and pours them over her own head, back arched.",
+   "windup": "She twists away to the left, both urns drawn back high beside her shoulder.",
+   "attack": "She swings both urns out to the right, thin needles of water jetting from their mouths.",
+   "defeated": "She lies broken in her basin, head sunk on one arm, urns in shards around her.",
+   "grip": "one weapon in each hand"
+  }
+ },
+ "golems-guardian-normal-a": {
+  "round": "pilot-kinds",
+  "concept": {
+   "id": "golems-guardian-normal-a",
+   "faction": "Golems",
+   "archetype": "Guardian",
+   "rank": "normal",
+   "who": "A broad clay gate-warden that plants its slab shield and lets blades stick in its body.",
+   "member": "clay golems",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Squat wall-shaped block of river clay, wider than tall, stump legs, mossy shoulders, broken blades stuck in its chest, glowing word above two thumb-hole eyes.",
+   "expression": "blank, stubborn stare",
+   "clothes": "",
+   "weapon": "thick man-high slab shield of baked clay",
+   "colours": [
+    "river clay",
+    "slip grey",
+    "moss green"
+   ]
+  },
+  "splash": {
+   "pose": "It stands like a wall behind its planted slab shield, broken blades stuck in its chest, staring blankly and stubbornly at the viewer.",
+   "movement": false,
+   "place": "On a grey, foggy morning, in the gateway of an old town wall."
+  },
+  "sprite": {
+   "idle": "leans its chin on the planted slab shield",
+   "hurt": "catches another blade in its chest, clay denting",
+   "debuffed": "sags into wet mud, thumb-hole eyes sliding down",
+   "cry": "slaps the stuck blades deeper into its chest",
+   "blow": "tips the slab shield over onto the foe",
+   "defeated": "slumped into a mossy mound, blades standing like gravemarkers"
+  },
+  "art": {
+   "who": "A squat, wall-shaped clay golem, wider than tall, with stump legs, mossy shoulders, two thumb-hole eyes, broken blades in its chest and a man-high slab shield.",
+   "idle": "It leans its chin on top of the planted slab shield, staring stubbornly at the viewer.",
+   "hurt": "It rocks back on its heels to the left, a fresh blade stuck in its dented chest.",
+   "torn": "a corner of the slab shield broken off, a deep dent in the chest",
+   "debuffed": "It sags like melting mud over its shield, its thumb-hole eyes sliding down its face.",
+   "cry": "It slaps the broken blades deeper into its own chest with one broad hand, unbothered.",
+   "windup": "It leans far back to the left, heaving the slab shield upright off the ground with both hands.",
+   "attack": "It topples forward to the right, slamming the slab shield down flat under its whole weight.",
+   "defeated": "It has slumped into a low mossy mound, the broken blades standing up like grave markers.",
+   "grip": "both hands"
+  }
+ },
+ "golems-heavyweight-elite-a": {
+  "round": "pilot-kinds",
+  "concept": {
+   "id": "golems-heavyweight-elite-a",
+   "faction": "Golems",
+   "archetype": "Heavyweight",
+   "rank": "elite",
+   "who": "An iron pile-driver golem that heaves up a huge bridge timber and drops it on foes.",
+   "member": "iron golems",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Black iron hulk like an upturned anvil, enormous flat shoulders over a narrow waist, slab legs caked in ochre mud, one low glowing eye slit.",
+   "expression": "solemn, downcast glow",
+   "clothes": "",
+   "weapon": "tarred oak bridge pile with pointed iron shoe",
+   "colours": [
+    "cast iron",
+    "tarred oak",
+    "mud ochre"
+   ]
+  },
+  "splash": {
+   "pose": "It heaves a huge oak bridge pile high overhead, about to drop it, its solemn glowing eye slit bent down on the viewer.",
+   "movement": true,
+   "place": "In late afternoon, under heavy clouds, on a muddy riverbank by a half-built wooden bridge."
+  },
+  "sprite": {
+   "idle": "shoulders the bridge pile like a yoke",
+   "hurt": "reels sideways, one flat shoulder plate buckling",
+   "debuffed": "sinks knee-deep in mud, rust seizing its elbows",
+   "cry": "pounds the pile's butt against its own chest",
+   "blow": "drops the pile straight down, iron shoe first",
+   "defeated": "pinned under its own timber, eye slit dark"
+  },
+  "art": {
+   "who": "A black iron hulk shaped like an upturned anvil, with enormous flat shoulders, narrow waist, slab legs, one glowing eye slit and a huge pointed oak timber.",
+   "idle": "It carries the huge timber across its shoulders like a yoke, both arms hooked over it, solemn.",
+   "hurt": "It reels sideways to the left, one flat shoulder buckled, barely holding on to the timber.",
+   "torn": "one shoulder plate crumpled and hanging, an iron chest plate split open",
+   "debuffed": "It stands knee-deep in mud, rusted elbows locked, propping itself wearily on the upright timber.",
+   "cry": "It hugs the timber upright and pounds its blunt end against its own iron chest.",
+   "windup": "It leans back to the left, heaving the timber upright high above its head with both hands.",
+   "attack": "It lunges right and rams the timber's iron point straight down into the ground before it.",
+   "defeated": "It lies flat on its front, pinned beneath its own timber, its eye slit dark.",
+   "grip": "both hands"
+  }
+ },
+ "golems-balanced-fighter-normal-b": {
+  "round": "pilot-kinds",
+  "concept": {
+   "id": "golems-balanced-fighter-normal-b",
+   "faction": "Golems",
+   "archetype": "Balanced Fighter",
+   "rank": "normal",
+   "who": "A stitched battlefield hulk that chops with a falchion and blocks with shields stapled to its arm.",
+   "member": "flesh golems",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Barrel-bodied patchwork of pallid, brown and grey skins, two mismatched thick arms, squashed neckless head, straw stuffing poking from its seams, steel staples.",
+   "expression": "narrow, uneven squint",
+   "clothes": "Rags of faded blue soldiers' coats sewn directly into its shoulders and hips.",
+   "weapon": "broad falchion and dented shields stapled to forearm",
+   "colours": [
+    "pallid flesh",
+    "faded blue",
+    "straw ochre"
+   ]
+  },
+  "splash": {
+   "pose": "It lumbers forward behind the dented shields on its forearm, falchion swinging back for a chop, squinting unevenly at the viewer.",
+   "movement": true,
+   "place": "At smoky sunset, on a trampled battlefield with broken carts."
+  },
+  "sprite": {
+   "idle": "scrapes the falchion along its stapled shields",
+   "hurt": "stuffs spilling straw back into a burst seam",
+   "debuffed": "stares at its mismatched arms, stitches hanging loose",
+   "cry": "salutes crookedly with the falchion, chest puffed out",
+   "blow": "shoves the shields aside, chops the falchion down",
+   "defeated": "come apart at the seams, straw everywhere"
+  },
+  "art": {
+   "who": "A barrel-bodied, neckless flesh golem of patchwork skins, with two mismatched thick arms, straw poking from its seams, a broad falchion and shields stapled to one forearm.",
+   "idle": "It slowly scrapes the falchion along the shields on its forearm, squinting at the viewer.",
+   "hurt": "It staggers back to the left, stuffing spilling straw back into its burst belly.",
+   "torn": "belly seam burst open with straw, one shield torn off, coat rags ripped from the shoulder",
+   "debuffed": "It stoops and stares at its two mismatched arms, stitches hanging loose, puzzled.",
+   "cry": "It salutes crookedly with the falchion, chest puffed out like a proud soldier.",
+   "windup": "It twists away to the left behind its shields, the falchion raised high behind its head.",
+   "attack": "It shoves the shields aside and chops the falchion down to the right, stumbling after it.",
+   "defeated": "It lies in a heap, come apart at the seams, straw spilling out everywhere.",
+   "grip": "right hand"
+  }
+ },
+ "plants-thrower-boss-b": {
+  "round": "pilot-kinds",
+  "concept": {
+   "id": "plants-thrower-boss-b",
+   "faction": "Plants",
+   "archetype": "Thrower",
+   "rank": "boss",
+   "who": "A scarlet maple dryad lord who throws huge razor-winged seeds that spin back to him.",
+   "member": "dryads and alraune",
+   "sex": "man",
+   "people": "dryad",
+   "body": "hunk",
+   "look": "Silver-grey maple wood twisted into a tall, powerful man, chest bark split over glowing golden sap, sharp carved face, branching crown ablaze with scarlet leaves",
+   "expression": "proud, raised chin",
+   "clothes": "Scarlet maple leaves growing thick over the hips and trailing from both shoulders like a cape",
+   "weapon": "two huge razor-edged winged maple seeds",
+   "colours": [
+    "scarlet",
+    "gold",
+    "grey"
+   ]
+  },
+  "splash": {
+   "pose": "He stands tall with chin raised, one huge winged seed ready in his hand, the other spinning back to him, eyeing the viewer proudly.",
+   "movement": false,
+   "place": "On a crisp autumn morning, in a red maple forest."
+  },
+  "sprite": {
+   "idle": "spins a winged seed upon one fingertip",
+   "hurt": "shields his split bark, scarlet leaves torn off",
+   "debuffed": "sheds browning leaves, seeds hanging from limp hands",
+   "cry": "shakes his crown, raising a scarlet leaf storm",
+   "blow": "twists at the waist, slinging a seed sidearm",
+   "defeated": "a felled maple trunk under drifted red leaves"
+  },
+  "art": {
+   "who": "A tall, powerful dryad man of silver-grey maple wood, with a crown of scarlet leaves, a leafy cape, golden sap in his chest and two huge winged seeds.",
+   "idle": "He spins a huge winged seed on one fingertip, chin raised, watching the viewer proudly.",
+   "hurt": "He is thrown back to the left, an arm across his split chest, scarlet leaves flying off.",
+   "torn": "the leaf cape torn from both shoulders, half the leaf crown stripped bare, hips still covered",
+   "debuffed": "He stands stooped and shedding brown leaves, the winged seeds hanging from his limp hands.",
+   "cry": "He throws his head back and shakes his crown, scarlet leaves whirling all around him.",
+   "windup": "He twists far to the left at the waist, one huge winged seed drawn back behind him.",
+   "attack": "He whips around to the right, arm at full stretch, the winged seed just leaving his fingers.",
+   "defeated": "He lies on his side like a felled maple trunk, half buried under fallen red leaves.",
+   "grip": "right hand"
+  }
+ },
+ "plants-single-target-wizard-elite-b": {
+  "round": "pilot-kinds",
+  "concept": {
+   "id": "plants-single-target-wizard-elite-b",
+   "faction": "Plants",
+   "archetype": "Single Target Wizard",
+   "rank": "elite",
+   "who": "A tiger lily alraune who draws glowing pollen into a spear and hurls it.",
+   "member": "dryads and alraune",
+   "sex": "woman",
+   "people": "alraune",
+   "body": "athletic",
+   "look": "Taut figure of black-spotted orange petal flesh rising from a giant open lily, fierce face, mane of curled-back petals, long pollen-tipped stamens arching behind",
+   "expression": "fierce, teeth bared",
+   "clothes": "Tight spotted orange petals over the chest, great curling lily petals flaring from the hips",
+   "weapon": "long spear of glowing orange pollen",
+   "colours": [
+    "tiger orange",
+    "spot black",
+    "leaf green"
+   ]
+  },
+  "splash": {
+   "pose": "She arches far back out of her open lily to hurl a glowing pollen spear, teeth bared, eyes locked on the viewer.",
+   "movement": true,
+   "place": "In hot, hazy sunlight, in a steaming jungle clearing."
+  },
+  "sprite": {
+   "idle": "rolls pollen between her palms into a spearpoint",
+   "hurt": "folds backward over the lily's rim, petals ripping",
+   "debuffed": "wilts over her lily's edge, spear crumbling to dust",
+   "cry": "snaps her petal mane wide, hissing through teeth",
+   "blow": "springs up on her stem, hurling the pollen spear",
+   "defeated": "curled inside the closed, browned lily"
+  },
+  "art": {
+   "who": "An athletic alraune woman of black-spotted orange petal flesh, rising from a giant open lily, with a mane of curled-back petals and long arching stamens.",
+   "idle": "She rolls glowing pollen between her palms into a long spearpoint, eyeing the viewer fiercely.",
+   "hurt": "She is knocked backward over the lily's rim to the left, back arched, petals ripping away.",
+   "torn": "big lily petals torn from her hips and one shoulder, chest and hips still covered",
+   "debuffed": "She wilts over the edge of her lily, the pollen spear crumbling to dust in her hand.",
+   "cry": "She snaps her petal mane wide open and hisses through bared teeth, arms flung out.",
+   "windup": "She bends far back to the left on her stem, the pollen spear raised behind her head.",
+   "attack": "She springs out to the right on her stretched stem, the pollen spear leaving her open hand.",
+   "defeated": "She lies curled up asleep inside the browned, half-closed lily, one arm hanging out.",
+   "grip": "right hand"
+  }
+ },
+ "eldritch-hexer-boss-b": {
+  "round": "pilot-kinds",
+  "concept": {
+   "id": "eldritch-hexer-boss-b",
+   "faction": "Eldritch",
+   "archetype": "Hexer",
+   "rank": "boss",
+   "who": "Towering faceless horror robed in its own flesh whose turning spiral saps all who look.",
+   "member": "horrors",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Three men tall and narrow, pallid skin falling in long robe-like folds, boneless hands reaching the ground, a slow black and purple spiral for a face.",
+   "expression": "blank, slowly turning spiral",
+   "clothes": "",
+   "weapon": "draining spiral face, long boneless hands",
+   "colours": [
+    "pallid flesh",
+    "deep purple",
+    "black"
+   ]
+  },
+  "splash": {
+   "pose": "It bends its tall, narrow body down over the viewer, long boneless hands trailing, the black and purple spiral of its face slowly turning.",
+   "movement": false,
+   "place": "At midnight, in a long stone crypt lit by a few candles."
+  },
+  "sprite": {
+   "idle": "sways in place, fingers coiling on the ground",
+   "hurt": "folds sideways like cloth, its spiral smeared crooked",
+   "debuffed": "its spiral unravels, dripping down its chest",
+   "cry": "parts its flesh folds, baring more turning spirals",
+   "blow": "cups the foe in boneless hands, spiral draining",
+   "defeated": "an empty robe of skin, spiral stopped"
+  },
+  "art": {
+   "who": "A towering, narrow, faceless horror in robe-like folds of its own pallid skin, with boneless hands reaching the ground and a black and purple spiral for a face.",
+   "idle": "It sways tall and still, its long boneless fingers coiling slowly on the ground.",
+   "hurt": "It folds sideways to the left like dropped cloth, the spiral of its face smeared crooked.",
+   "torn": "long folds of the skin robe ripped into hanging strips",
+   "debuffed": "It droops forward, its spiral face unravelling and dripping in long strands down its chest.",
+   "cry": "It parts its folds of skin like a robe, baring more spirals turning inside.",
+   "windup": "It leans far back to the left, both long boneless hands raised high and curled open.",
+   "attack": "It bows deeply to the right, both long hands cupped around empty air before its spiral face.",
+   "defeated": "It lies crumpled on the ground like an empty robe, its spiral face still and flat.",
+   "grip": "body"
+  }
+ },
+ "eldritch-shooter-boss-b": {
+  "round": "pilot-kinds",
+  "concept": {
+   "id": "eldritch-shooter-boss-b",
+   "faction": "Eldritch",
+   "archetype": "Shooter",
+   "rank": "boss",
+   "who": "Tree-tall feather star horror whose slow-sweeping plumed arms fling gold barbs without ever stopping.",
+   "member": "horrors",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Tree-tall burst of twenty jointed crimson arms feathered in black plumes, opening in perfect rings around a gold-eyed heart, long hooked root-legs beneath.",
+   "expression": "hypnotic, many-eyed stare",
+   "clothes": "",
+   "weapon": "gold barbs flung from feathered arms",
+   "colours": [
+    "crimson",
+    "star gold",
+    "black"
+   ]
+  },
+  "splash": {
+   "pose": "It opens its rings of feathered crimson arms wide, flinging gold barbs in sweeping arcs, its gold-eyed heart staring at the viewer.",
+   "movement": true,
+   "place": "On a clear, starry night, on a bare salt flat."
+  },
+  "sprite": {
+   "idle": "ripples its arms ring by ring, barbs glinting",
+   "hurt": "snaps its arms shut around the gold-eyed heart",
+   "debuffed": "arms droop out of step, gold eyes crossing",
+   "cry": "freezes every arm outstretched, all eyes opening",
+   "blow": "wheels its arms round, scattering gold barbs outward",
+   "defeated": "arms curled inward like a dead spider, plumes strewn"
+  },
+  "art": {
+   "who": "A tree-tall feather star horror with twenty jointed crimson arms in black plumes, ringed around a gold-eyed heart, standing on long hooked root-legs.",
+   "idle": "It ripples its plumed arms ring by ring around its staring heart, gold barbs at their tips.",
+   "hurt": "It tips back to the left, its arms snapping shut around the gold-eyed heart.",
+   "torn": "several arms snapped short, black plumes ripped out in clumps",
+   "debuffed": "It sags on its root-legs, arms drooping in a tangle, its gold eyes crossed.",
+   "cry": "It freezes with every arm stretched out stiff like a star, all its gold eyes wide.",
+   "windup": "It leans to the left, all its plumed arms swept back and up in one coiled bunch.",
+   "attack": "It wheels all its arms out to the right, gold barbs flying off their tips.",
+   "defeated": "It lies on its back, arms curled inward like a dead spider, plumes scattered around.",
+   "grip": "body"
+  }
+ },
+ "eldritch-guardian-normal-a": {
+  "round": "pilot-kinds",
+  "concept": {
+   "id": "eldritch-guardian-normal-a",
+   "faction": "Eldritch",
+   "archetype": "Guardian",
+   "rank": "normal",
+   "who": "Drowned royal guard who roots his tentacles to the ground and holds behind a giant clam shell.",
+   "member": "deep ones",
+   "sex": "man",
+   "people": "deep one",
+   "body": "bara",
+   "look": "Teal-scaled giant torso rising from a skirt of thick anchoring tentacles, flat noseless fish face, crown of short pallid tentacles, black eyes, flaring gills.",
+   "expression": "stony, unblinking stare",
+   "clothes": "White shell pauldrons crusted with coral, a wet cord harness over the bare scaled chest, a tattered purple sash at the hips.",
+   "weapon": "giant ridged clam shell shield, coral mace",
+   "colours": [
+    "abyss teal",
+    "pallid flesh",
+    "shell white"
+   ]
+  },
+  "splash": {
+   "pose": "He crouches low behind his giant clam shell shield, tentacles rooted to the ground, coral mace drawn back, staring stonily over the rim.",
+   "movement": false,
+   "place": "At low tide, in cold drizzle, on a rocky beach with a wrecked ship."
+  },
+  "sprite": {
+   "idle": "peeks through the barely opened clam shell",
+   "hurt": "skids back, tentacles tearing loose, shell rim cracking",
+   "debuffed": "gasps with dry gills, slumped against his shell",
+   "cry": "beats the coral mace on the shell like a drum",
+   "blow": "vaults up on his tentacles, coral mace crashing down",
+   "defeated": "lies beneath the closed clam, tentacles spilling out"
+  },
+  "art": {
+   "who": "A massive teal-scaled deep one man on a skirt of thick tentacles, with a flat fish face, a crown of short tentacles, a giant clam shell shield and coral mace.",
+   "idle": "He peeks out through the barely opened giant clam shell, black eyes unblinking, mace held ready.",
+   "hurt": "He skids back to the left behind the cracking shell, his tentacles torn loose from the ground.",
+   "torn": "shell rim broken, one shoulder shell gone, cord harness snapped, hip sash still on",
+   "debuffed": "He slumps against his upright shell, gasping for air, the coral mace dragging on the ground.",
+   "cry": "He beats the coral mace against the giant shell like a drum, staring coldly.",
+   "windup": "He rises up on his tentacles, leaning back to the left, the coral mace high overhead.",
+   "attack": "He plunges to the right off his tentacles, the coral mace crashing down at full reach.",
+   "defeated": "He lies beneath the closed clam shell, only his limp tentacles spilling out from under it.",
+   "grip": "right hand"
+  }
+ },
+ "spirits-hexer-boss-a": {
+  "round": "pilot-kinds",
+  "concept": {
+   "id": "spirits-hexer-boss-a",
+   "faction": "Spirits",
+   "archetype": "Hexer",
+   "rank": "boss",
+   "who": "Towering skull-faced white stag whose antlers hang with ghostly lanterns that drain strength.",
+   "member": "nature spirits",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "White mist and birch bark in a tree-high gaunt stag's shape, long bare skull with empty black sockets, vast branching antlers, thin black legs fading into fog",
+   "expression": "hollow, solemn stare",
+   "clothes": "Dozens of ghost-green paper lanterns and torn white ribbons hanging from its antlers",
+   "weapon": "strength-draining lanterns and sweeping antlers",
+   "colours": [
+    "birch white",
+    "ghost green",
+    "black"
+   ]
+  },
+  "splash": {
+   "pose": "It lowers its vast antlers toward the viewer, ghost-green lanterns swinging and glowing, its empty black sockets fixed in a hollow, solemn stare.",
+   "movement": false,
+   "place": "Before dawn, in thick fog, in a birch wood by a marsh."
+  },
+  "sprite": {
+   "idle": "paws the fog, lanterns swaying from its antlers",
+   "hurt": "rears away, lanterns tearing and ribbons flying loose",
+   "debuffed": "drags its antlers low, lanterns guttering out",
+   "cry": "lights every lantern at once, standing utterly silent",
+   "blow": "sweeps its antlers sideways, lanterns sucking out pale strength",
+   "defeated": "bare skull and antlers among burnt-out lanterns"
+  },
+  "art": {
+   "who": "A towering, gaunt ghost stag of white mist and birch bark, with a bare skull head, thin black legs and vast antlers hung with green paper lanterns and ribbons.",
+   "idle": "It paws slowly at the fog with one hoof, lanterns swaying from its great antlers.",
+   "hurt": "It rears away to the left, lanterns and ribbons tearing loose from its tossed antlers.",
+   "torn": "one antler branch snapped, many lanterns ripped open, ribbons torn away",
+   "debuffed": "It stands on buckling legs, dragging its heavy antlers along the ground, the lanterns dark.",
+   "cry": "It stands tall and utterly still, head high, every lantern on its antlers shining.",
+   "windup": "It turns its head far back to the left, antlers raised high, one foreleg lifted.",
+   "attack": "It lunges to the right, sweeping its lowered antlers across, all the lanterns swinging out ahead.",
+   "defeated": "Only its bare skull and antlers lie on the ground, among torn, burnt-out lanterns.",
+   "grip": "body"
+  }
+ },
+ "spirits-balanced-fighter-elite-a": {
+  "round": "pilot-kinds",
+  "concept": {
+   "id": "spirits-balanced-fighter-elite-a",
+   "faction": "Spirits",
+   "archetype": "Balanced Fighter",
+   "rank": "elite",
+   "who": "Dead elven sword-dancer of silver light who turns in wide circles with a glaive.",
+   "member": "ancestor spirits",
+   "sex": "man",
+   "people": "ancestor spirit of the elves",
+   "body": "slender",
+   "look": "See-through slim figure of silver-blue light, pointed ears, smooth silver leaf mask, blank eyes, waist-long hair flowing off into moonlit mist",
+   "expression": "serene, faraway focus",
+   "clothes": "Half-robe off one shoulder and long split skirt drawn in thin silver light, both swirling away into mist",
+   "weapon": "long glaive with a silver leaf-shaped blade",
+   "colours": [
+    "jade",
+    "silver",
+    "birch white"
+   ]
+  },
+  "splash": {
+   "pose": "He floats in a wide spin, the long glaive sweeping a silver circle around him, his serene masked face gazing far past the viewer.",
+   "movement": true,
+   "place": "Under a full moon, on the marble floor of a roofless elven temple."
+  },
+  "sprite": {
+   "idle": "hovers on one toe, glaive balanced behind his shoulders",
+   "hurt": "bursts into mist at the waist, mask cracking",
+   "debuffed": "flickers faintly, glaive slipping through his fading fingers",
+   "cry": "traces a full moon overhead with the glaive",
+   "blow": "pirouettes low, glaive sweeping a full silver circle",
+   "defeated": "silver leaf mask lying beside the dimmed glaive"
+  },
+  "art": {
+   "who": "A slender, see-through elven ghost man of silver-blue light, with pointed ears, a silver leaf mask, waist-long hair fading to mist and a long leaf-bladed glaive.",
+   "idle": "He hovers on the tip of one toe, the glaive balanced behind his shoulders, serene.",
+   "hurt": "He is flung back to the left, his waist bursting into mist, his leaf mask cracking.",
+   "torn": "half-robe torn off the chest, long skirt ripped short, a piece of the mask gone",
+   "debuffed": "He floats bowed and faint, the glaive slipping through his fading fingers.",
+   "cry": "He draws a full circle overhead with the glaive, hair and skirt swirling around him.",
+   "windup": "He floats low, twisted away to the left, the glaive drawn back upright behind his shoulder.",
+   "attack": "He spins out to the right, the glaive sweeping level at full reach, hair streaming behind.",
+   "defeated": "His silver leaf mask lies beside the fallen glaive in a last low wisp of mist.",
+   "grip": "both hands"
+  }
+ },
+ "beasts-summoner-boss-a": {
+  "round": "pilot-kinds",
+  "concept": {
+   "id": "beasts-summoner-boss-a",
+   "faction": "Beasts",
+   "archetype": "Summoner",
+   "rank": "boss",
+   "who": "Giant white dire wolf whose howl calls a moonlit spirit pack to hunt beside him.",
+   "member": "wild beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Wolf taller than a warhorse, long-legged, white fur, thick slate-tipped ruff, claw scars across the muzzle, pale blue moonlit eyes",
+   "expression": "solemn, commanding gaze",
+   "clothes": "",
+   "weapon": "pale blue spirit wolves, great fangs",
+   "colours": [
+    "white",
+    "slate",
+    "pale blue"
+   ]
+  },
+  "splash": {
+   "pose": "It throws back its head in a long howl, pale blue spirit wolves streaming out of the moonlight around it toward the viewer.",
+   "movement": false,
+   "place": "On a moonlit winter night, on a snowy ridge above pine trees."
+  },
+  "sprite": {
+   "idle": "circles slowly, a spirit pup between its forelegs",
+   "hurt": "flinches sideways, white ruff fur flying in tufts",
+   "debuffed": "tucks its tail, ears flat, moonlit eyes clouding",
+   "cry": "stands over its pack, baring its great fangs",
+   "blow": "howls at the moon, spirit wolves pouring forth",
+   "defeated": "lies on its side, one spirit wolf nuzzling it"
+  },
+  "art": {
+   "who": "A giant long-legged white dire wolf with a thick slate-tipped ruff, a scarred muzzle and pale blue eyes, leading small see-through blue spirit wolves.",
+   "idle": "He prowls slowly with head low, a small spirit pup trotting between his forelegs.",
+   "hurt": "He is knocked sideways to the left, forepaws off the ground, white fur flying in tufts.",
+   "torn": "big tufts ripped out of the thick white ruff",
+   "debuffed": "He cowers with his tail tucked and ears flat, his eyes clouded and dull.",
+   "cry": "He stands tall over his crouching spirit wolves, baring his great fangs.",
+   "windup": "He rocks back to the left on his haunches, muzzle pointed straight up in a howl.",
+   "attack": "He lunges to the right, jaws wide, spirit wolves leaping out ahead of him.",
+   "defeated": "He lies flat on his side, eyes closed, one small spirit wolf nuzzling his cheek.",
+   "grip": "body"
+  }
+ },
+ "beasts-frontline-mage-boss-a": {
+  "round": "pilot-kinds",
+  "concept": {
+   "id": "beasts-frontline-mage-boss-a",
+   "faction": "Beasts",
+   "archetype": "Frontline Mage",
+   "rank": "boss",
+   "who": "Huge black bear whose long claws crackle with lightning and split shields apart.",
+   "member": "wild beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Cottage-high black bear, massive humped shoulders, white jagged chest blaze like a lightning bolt, torn left ear, electric blue sparks along the forelegs",
+   "expression": "low, rumbling snarl",
+   "clothes": "",
+   "weapon": "sword-long claws crackling with lightning",
+   "colours": [
+    "black",
+    "white",
+    "electric blue"
+   ]
+  },
+  "splash": {
+   "pose": "It rears up and swipes down at the viewer with long claws crackling with lightning, snarling low, eyes on its prey.",
+   "movement": true,
+   "place": "At dusk, under dark storm clouds, on a mountain pass road."
+  },
+  "sprite": {
+   "idle": "sharpens sparking claws against each other",
+   "hurt": "rolls onto its haunches, singed fur smoking",
+   "debuffed": "sits dazed, licking a paw that barely sparks",
+   "cry": "slams both forepaws down, lightning forking through the ground",
+   "blow": "rakes one crackling paw across, splitting the air",
+   "defeated": "sprawled belly-down like a rug, last sparks fizzling"
+  },
+  "art": {
+   "who": "A huge black bear with massive humped shoulders, a white lightning-shaped chest blaze, a torn left ear and sword-long claws.",
+   "idle": "It sits upright, sharpening its long claws against each other, glaring at the viewer.",
+   "hurt": "It tumbles back to the left onto its haunches, forepaws in the air, its fur singed.",
+   "torn": "ragged singed patches in the fur, a few long claws snapped off",
+   "debuffed": "It sits slumped and dazed, licking one limp forepaw like a sore cub.",
+   "cry": "It slams both forepaws down, the ground cracking under them, roaring with its hump raised.",
+   "windup": "It rears up on its hind legs, twisted to the left, one clawed forepaw raised high.",
+   "attack": "It throws its whole bulk to the right, raking the long claws across at full stretch.",
+   "defeated": "It lies sprawled flat on its belly like a rug, chin on the ground, eyes shut.",
+   "grip": "body"
+  }
+ },
+ "ensorcelled-thralls-berserker-elite-a": {
+  "round": "pilot-kinds",
+  "concept": {
+   "id": "ensorcelled-thralls-berserker-elite-a",
+   "faction": "Ensorcelled thralls",
+   "archetype": "Berserker",
+   "rank": "elite",
+   "who": "Spellbound tattooed outlaw who tore his shackles loose and flails enemies with the jagged chains",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "look": "Fierce broad-boned adult face, golden skin, wine-red carp tattoos over shoulders and chest, wild shoulder-length black hair, glowing yellow eyes, split lip",
+   "expression": "howling, teeth clenched",
+   "clothes": "Rusty iron collar, heavy broken shackles on wrists and ankles, dark grey leather strap across his bare chest, torn wine loincloth, bare feet",
+   "weapon": "Broken shackle chains with jagged iron ends",
+   "colours": [
+    "wine",
+    "rusty iron",
+    "dark grey"
+   ]
+  },
+  "splash": {
+   "pose": "He leaps at the viewer, whipping his broken shackle chains around in wild arcs, howling through clenched teeth, yellow eyes blazing.",
+   "movement": true,
+   "place": "At night, by torchlight, in the yard of an old stone prison."
+  },
+  "sprite": {
+   "idle": "swings one chain in slow circles, shoulders heaving",
+   "hurt": "spins half around, chest strap snapping loose",
+   "debuffed": "claws at his iron collar, chains dragging behind",
+   "cry": "yanks both chains taut behind his neck, howling",
+   "blow": "leaps and lashes both chains down together",
+   "defeated": "face down, tangled in chains, yellow eyes faded"
+  },
+  "art": {
+   "who": "A broad, muscular Eastern man with wild black hair, wine-red carp tattoos, glowing yellow eyes, an iron collar and long broken chains hanging from his wrist shackles.",
+   "idle": "He swings one chain in slow circles at his side, hunched and glowering at the viewer.",
+   "hurt": "He is spun half around to the left, chains flying, his chest strap snapping loose.",
+   "torn": "chest strap snapped off, one wrist shackle broken open, loincloth ragged but covering his hips",
+   "debuffed": "He staggers bent over, clawing at his iron collar, both chains dragging behind him.",
+   "cry": "He yanks both chains taut behind his neck, howling at the sky.",
+   "windup": "He leaps up, arched back to the left, both chains swung high behind his head.",
+   "attack": "He comes down to the right, lashing both chains out together at full length, howling.",
+   "defeated": "He lies face down in a heap, tangled in his own chains, one hand still clenched.",
+   "grip": "one weapon in each hand"
   }
  }
 }

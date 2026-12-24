@@ -4,8 +4,8 @@ from PIL import Image
 H = os.path.dirname(os.path.abspath(__file__)); O = '/mnt/work/airaider-splash/pages/enemy2/p'; PIC = '/mnt/work/airaider-enemies-v6'; os.makedirs(O, exist_ok=True); R = json.load(open(H + '/../drawn.json'))
 N = H + '/numbers.json'; num = json.load(open(N)) if os.path.exists(N) else {}   # a picture keeps its file number
 for i in R: num.setdefault(i, next(k for k in range(999) if k not in num.values()))
-num = {i: num[i] for i in R}; json.dump(num, open(N, 'w'), indent=1); TY = [t['name'] for t in json.load(open(H + '/../../../docs/design/enemy-concepts-data.json'))['types']]
-FIRST = ['Zombies']; order = sorted(R, key=lambda i: (R[i]['concept']['faction'] not in FIRST, TY.index(R[i]['concept']['faction']), num[i])); D = []; strip = Image.new('RGB', (160 * len(order), 160))
+json.dump(num, open(N, 'w'), indent=1); TY = [t['name'] for t in json.load(open(H + '/../../../docs/design/enemy-concepts-data.json'))['types']]
+FIRST = ['Gargoyles', 'Plants', 'Eldritch', 'Ensorcelled thralls', 'Spirits', 'Golems', 'Beasts']; fa = lambda i: R[i]['concept']['faction']; order = sorted(R, key=lambda i: (FIRST.index(fa(i)) if fa(i) in FIRST else 99, TY.index(fa(i)), R[i]['round'] != 'pilot-kinds', num[i])); D = []; strip = Image.new('RGB', (160 * len(order), 160))
 for p, i in enumerate(order):
     j = num[i]
     for k, q in (('splash', 's'), ('sheet', 'a')):
@@ -19,4 +19,4 @@ for i, d in F.D.items():
     who = ', '.join(f"{s[k]} {w if s[k] != 1 else w1}" for k, w, w1 in (('man', 'men', 'man'), ('woman', 'women', 'woman'), ('monster', 'monsters', 'monster')) if s[k]); top = ', '.join(f'{k} {v}' for k, v in p.most_common(4)) if len(p) > 1 else ''
     G.append(dict(name=d['name'], who=who + ('. Most common: ' + top if top else ''), out=[[v[0], v[1]] for v in F.J(f'{F.HERE}/draft/{i}.json')['drop'].values()]))
 js = lambda o: json.dumps(o, ensure_ascii=False).replace('</', '<\\/')
-open(O + '/index.html', 'w').write(open(H + '/template.html').read().replace('/*DATA*/', js(D)).replace('/*FACT*/', js(G)).replace('/*N*/', f'{tot:,}')); print(len(D), tot, sorted(os.listdir(O)))
+open(O + '/index.html', 'w').write(open(H + '/template.html').read().replace('/*DATA*/', js(D)).replace('/*FACT*/', js(G)).replace('/*N*/', f'{tot:,}').replace('/*C*/', str(len(D)))); print(len(D), tot, sorted(os.listdir(O)))

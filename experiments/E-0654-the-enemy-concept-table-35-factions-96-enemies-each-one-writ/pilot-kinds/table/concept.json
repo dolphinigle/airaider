@@ -1,0 +1,302 @@
+[
+ {
+  "id": "gargoyles-single-target-wizard-boss-b",
+  "faction": "Gargoyles",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "who": "The cathedral's greatest rainspout beast, who spits one roaring, glowing bolt of stored storm-water.",
+  "member": "gargoyles",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Whale-long slate gargoyle, crouched lion body, outstretched ribbed neck, gaping fanged muzzle, backswept horns, vast bat wings, rain-black cracks, throat glowing white",
+  "expression": "jaws stretched wide",
+  "clothes": "",
+  "weapon": "Storm-white bolt of water from its throat",
+  "colours": [
+   "rain-dark slate",
+   "storm white",
+   "verdigris"
+  ]
+ },
+ {
+  "id": "gargoyles-shooter-boss-b",
+  "faction": "Gargoyles",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "who": "A colossal marble fountain goddess who shoots rapid water needles from two tilted urns.",
+  "member": "living statues",
+  "sex": "woman",
+  "people": "living statue",
+  "body": "curvy",
+  "look": "House-tall white marble goddess, water streaming over carved rippling hair, smooth oval face, blank eyes, pale limescale trails, broken fountain-basin rim around her feet",
+  "expression": "languid, dangerous calm",
+  "clothes": "Heavy pleated gown carved from the same marble, thick folds high across the chest, one leg bare, shell diadem with worn rose gilding",
+  "weapon": "Two marble urns shooting needles of water",
+  "colours": [
+   "white marble",
+   "aqua",
+   "rose gold"
+  ]
+ },
+ {
+  "id": "golems-guardian-normal-a",
+  "faction": "Golems",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "who": "A broad clay gate-warden that plants its slab shield and lets blades stick in its body.",
+  "member": "clay golems",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Squat wall-shaped block of river clay, wider than tall, stump legs, mossy shoulders, broken blades stuck in its chest, glowing word above two thumb-hole eyes.",
+  "expression": "blank, stubborn stare",
+  "clothes": "",
+  "weapon": "thick man-high slab shield of baked clay",
+  "colours": [
+   "river clay",
+   "slip grey",
+   "moss green"
+  ]
+ },
+ {
+  "id": "golems-heavyweight-elite-a",
+  "faction": "Golems",
+  "archetype": "Heavyweight",
+  "rank": "elite",
+  "who": "An iron pile-driver golem that heaves up a huge bridge timber and drops it on foes.",
+  "member": "iron golems",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Black iron hulk like an upturned anvil, enormous flat shoulders over a narrow waist, slab legs caked in ochre mud, one low glowing eye slit.",
+  "expression": "solemn, downcast glow",
+  "clothes": "",
+  "weapon": "tarred oak bridge pile with pointed iron shoe",
+  "colours": [
+   "cast iron",
+   "tarred oak",
+   "mud ochre"
+  ]
+ },
+ {
+  "id": "golems-balanced-fighter-normal-b",
+  "faction": "Golems",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "who": "A stitched battlefield hulk that chops with a falchion and blocks with shields stapled to its arm.",
+  "member": "flesh golems",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Barrel-bodied patchwork of pallid, brown and grey skins, two mismatched thick arms, squashed neckless head, straw stuffing poking from its seams, steel staples.",
+  "expression": "narrow, uneven squint",
+  "clothes": "Rags of faded blue soldiers' coats sewn directly into its shoulders and hips.",
+  "weapon": "broad falchion and dented shields stapled to forearm",
+  "colours": [
+   "pallid flesh",
+   "faded blue",
+   "straw ochre"
+  ]
+ },
+ {
+  "id": "plants-thrower-boss-b",
+  "faction": "Plants",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "who": "A scarlet maple dryad lord who throws huge razor-winged seeds that spin back to him.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "hunk",
+  "look": "Silver-grey maple wood twisted into a tall, powerful man, chest bark split over glowing golden sap, sharp carved face, branching crown ablaze with scarlet leaves",
+  "expression": "proud, raised chin",
+  "clothes": "Scarlet maple leaves growing thick over the hips and trailing from both shoulders like a cape",
+  "weapon": "two huge razor-edged winged maple seeds",
+  "colours": [
+   "scarlet",
+   "gold",
+   "grey"
+  ]
+ },
+ {
+  "id": "plants-single-target-wizard-elite-b",
+  "faction": "Plants",
+  "archetype": "Single Target Wizard",
+  "rank": "elite",
+  "who": "A tiger lily alraune who draws glowing pollen into a spear and hurls it.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "alraune",
+  "body": "athletic",
+  "look": "Taut figure of black-spotted orange petal flesh rising from a giant open lily, fierce face, mane of curled-back petals, long pollen-tipped stamens arching behind",
+  "expression": "fierce, teeth bared",
+  "clothes": "Tight spotted orange petals over the chest, great curling lily petals flaring from the hips",
+  "weapon": "long spear of glowing orange pollen",
+  "colours": [
+   "tiger orange",
+   "spot black",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "eldritch-hexer-boss-b",
+  "faction": "Eldritch",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "who": "Towering faceless horror robed in its own flesh whose turning spiral saps all who look.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Three men tall and narrow, pallid skin falling in long robe-like folds, boneless hands reaching the ground, a slow black and purple spiral for a face.",
+  "expression": "blank, slowly turning spiral",
+  "clothes": "",
+  "weapon": "draining spiral face, long boneless hands",
+  "colours": [
+   "pallid flesh",
+   "deep purple",
+   "black"
+  ]
+ },
+ {
+  "id": "eldritch-shooter-boss-b",
+  "faction": "Eldritch",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "who": "Tree-tall feather star horror whose slow-sweeping plumed arms fling gold barbs without ever stopping.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tree-tall burst of twenty jointed crimson arms feathered in black plumes, opening in perfect rings around a gold-eyed heart, long hooked root-legs beneath.",
+  "expression": "hypnotic, many-eyed stare",
+  "clothes": "",
+  "weapon": "gold barbs flung from feathered arms",
+  "colours": [
+   "crimson",
+   "star gold",
+   "black"
+  ]
+ },
+ {
+  "id": "eldritch-guardian-normal-a",
+  "faction": "Eldritch",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "who": "Drowned royal guard who roots his tentacles to the ground and holds behind a giant clam shell.",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "bara",
+  "look": "Teal-scaled giant torso rising from a skirt of thick anchoring tentacles, flat noseless fish face, crown of short pallid tentacles, black eyes, flaring gills.",
+  "expression": "stony, unblinking stare",
+  "clothes": "White shell pauldrons crusted with coral, a wet cord harness over the bare scaled chest, a tattered purple sash at the hips.",
+  "weapon": "giant ridged clam shell shield, coral mace",
+  "colours": [
+   "abyss teal",
+   "pallid flesh",
+   "shell white"
+  ]
+ },
+ {
+  "id": "spirits-hexer-boss-a",
+  "faction": "Spirits",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "who": "Towering skull-faced white stag whose antlers hang with ghostly lanterns that drain strength.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "White mist and birch bark in a tree-high gaunt stag's shape, long bare skull with empty black sockets, vast branching antlers, thin black legs fading into fog",
+  "expression": "hollow, solemn stare",
+  "clothes": "Dozens of ghost-green paper lanterns and torn white ribbons hanging from its antlers",
+  "weapon": "strength-draining lanterns and sweeping antlers",
+  "colours": [
+   "birch white",
+   "ghost green",
+   "black"
+  ]
+ },
+ {
+  "id": "spirits-balanced-fighter-elite-a",
+  "faction": "Spirits",
+  "archetype": "Balanced Fighter",
+  "rank": "elite",
+  "who": "Dead elven sword-dancer of silver light who turns in wide circles with a glaive.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "ancestor spirit of the elves",
+  "body": "slender",
+  "look": "See-through slim figure of silver-blue light, pointed ears, smooth silver leaf mask, blank eyes, waist-long hair flowing off into moonlit mist",
+  "expression": "serene, faraway focus",
+  "clothes": "Half-robe off one shoulder and long split skirt drawn in thin silver light, both swirling away into mist",
+  "weapon": "long glaive with a silver leaf-shaped blade",
+  "colours": [
+   "jade",
+   "silver",
+   "birch white"
+  ]
+ },
+ {
+  "id": "beasts-summoner-boss-a",
+  "faction": "Beasts",
+  "archetype": "Summoner",
+  "rank": "boss",
+  "who": "Giant white dire wolf whose howl calls a moonlit spirit pack to hunt beside him.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wolf taller than a warhorse, long-legged, white fur, thick slate-tipped ruff, claw scars across the muzzle, pale blue moonlit eyes",
+  "expression": "solemn, commanding gaze",
+  "clothes": "",
+  "weapon": "pale blue spirit wolves, great fangs",
+  "colours": [
+   "white",
+   "slate",
+   "pale blue"
+  ]
+ },
+ {
+  "id": "beasts-frontline-mage-boss-a",
+  "faction": "Beasts",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "who": "Huge black bear whose long claws crackle with lightning and split shields apart.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cottage-high black bear, massive humped shoulders, white jagged chest blaze like a lightning bolt, torn left ear, electric blue sparks along the forelegs",
+  "expression": "low, rumbling snarl",
+  "clothes": "",
+  "weapon": "sword-long claws crackling with lightning",
+  "colours": [
+   "black",
+   "white",
+   "electric blue"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-berserker-elite-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Berserker",
+  "rank": "elite",
+  "who": "Spellbound tattooed outlaw who tore his shackles loose and flails enemies with the jagged chains",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Fierce broad-boned adult face, golden skin, wine-red carp tattoos over shoulders and chest, wild shoulder-length black hair, glowing yellow eyes, split lip",
+  "expression": "howling, teeth clenched",
+  "clothes": "Rusty iron collar, heavy broken shackles on wrists and ankles, dark grey leather strap across his bare chest, torn wine loincloth, bare feet",
+  "weapon": "Broken shackle chains with jagged iron ends",
+  "colours": [
+   "wine",
+   "rusty iron",
+   "dark grey"
+  ]
+ }
+]

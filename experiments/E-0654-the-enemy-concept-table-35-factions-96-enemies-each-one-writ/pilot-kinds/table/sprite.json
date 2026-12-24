@@ -1,0 +1,137 @@
+[
+ {
+  "id": "gargoyles-single-target-wizard-boss-b",
+  "idle": "gargles glowing storm-water, dribbling from its fangs",
+  "hurt": "bites its spout shut, water spurting from neck cracks",
+  "debuffed": "coughs up a thin trickle of rusty water",
+  "cry": "points its muzzle skyward, gulping down falling rain",
+  "blow": "whips its long neck forward, spewing one white bolt",
+  "defeated": "neck snapped into drainpipe lengths, throat dripping dry"
+ },
+ {
+  "id": "gargoyles-shooter-boss-b",
+  "idle": "rests one urn on her hip, other dripping",
+  "hurt": "hugs a cracked urn, marble drapery chipping away",
+  "debuffed": "peers into an empty urn, green algae spreading",
+  "cry": "pours both urns over her own head",
+  "blow": "swings both urns forward, needles jetting from their mouths",
+  "defeated": "reclines broken in her basin, urns in shards"
+ },
+ {
+  "id": "golems-guardian-normal-a",
+  "idle": "leans its chin on the planted slab shield",
+  "hurt": "catches another blade in its chest, clay denting",
+  "debuffed": "sags into wet mud, thumb-hole eyes sliding down",
+  "cry": "slaps the stuck blades deeper into its chest",
+  "blow": "tips the slab shield over onto the foe",
+  "defeated": "slumped into a mossy mound, blades standing like gravemarkers"
+ },
+ {
+  "id": "golems-heavyweight-elite-a",
+  "idle": "shoulders the bridge pile like a yoke",
+  "hurt": "reels sideways, one flat shoulder plate buckling",
+  "debuffed": "sinks knee-deep in mud, rust seizing its elbows",
+  "cry": "pounds the pile's butt against its own chest",
+  "blow": "drops the pile straight down, iron shoe first",
+  "defeated": "pinned under its own timber, eye slit dark"
+ },
+ {
+  "id": "golems-balanced-fighter-normal-b",
+  "idle": "scrapes the falchion along its stapled shields",
+  "hurt": "stuffs spilling straw back into a burst seam",
+  "debuffed": "stares at its mismatched arms, stitches hanging loose",
+  "cry": "salutes crookedly with the falchion, chest puffed out",
+  "blow": "shoves the shields aside, chops the falchion down",
+  "defeated": "come apart at the seams, straw everywhere"
+ },
+ {
+  "id": "plants-thrower-boss-b",
+  "idle": "spins a winged seed upon one fingertip",
+  "hurt": "shields his split bark, scarlet leaves torn off",
+  "debuffed": "sheds browning leaves, seeds hanging from limp hands",
+  "cry": "shakes his crown, raising a scarlet leaf storm",
+  "blow": "twists at the waist, slinging a seed sidearm",
+  "defeated": "a felled maple trunk under drifted red leaves"
+ },
+ {
+  "id": "plants-single-target-wizard-elite-b",
+  "idle": "rolls pollen between her palms into a spearpoint",
+  "hurt": "folds backward over the lily's rim, petals ripping",
+  "debuffed": "wilts over her lily's edge, spear crumbling to dust",
+  "cry": "snaps her petal mane wide, hissing through teeth",
+  "blow": "springs up on her stem, hurling the pollen spear",
+  "defeated": "curled inside the closed, browned lily"
+ },
+ {
+  "id": "eldritch-hexer-boss-b",
+  "idle": "sways in place, fingers coiling on the ground",
+  "hurt": "folds sideways like cloth, its spiral smeared crooked",
+  "debuffed": "its spiral unravels, dripping down its chest",
+  "cry": "parts its flesh folds, baring more turning spirals",
+  "blow": "cups the foe in boneless hands, spiral draining",
+  "defeated": "an empty robe of skin, spiral stopped"
+ },
+ {
+  "id": "eldritch-shooter-boss-b",
+  "idle": "ripples its arms ring by ring, barbs glinting",
+  "hurt": "snaps its arms shut around the gold-eyed heart",
+  "debuffed": "arms droop out of step, gold eyes crossing",
+  "cry": "freezes every arm outstretched, all eyes opening",
+  "blow": "wheels its arms round, scattering gold barbs outward",
+  "defeated": "arms curled inward like a dead spider, plumes strewn"
+ },
+ {
+  "id": "eldritch-guardian-normal-a",
+  "idle": "peeks through the barely opened clam shell",
+  "hurt": "skids back, tentacles tearing loose, shell rim cracking",
+  "debuffed": "gasps with dry gills, slumped against his shell",
+  "cry": "beats the coral mace on the shell like a drum",
+  "blow": "vaults up on his tentacles, coral mace crashing down",
+  "defeated": "lies beneath the closed clam, tentacles spilling out"
+ },
+ {
+  "id": "spirits-hexer-boss-a",
+  "idle": "paws the fog, lanterns swaying from its antlers",
+  "hurt": "rears away, lanterns tearing and ribbons flying loose",
+  "debuffed": "drags its antlers low, lanterns guttering out",
+  "cry": "lights every lantern at once, standing utterly silent",
+  "blow": "sweeps its antlers sideways, lanterns sucking out pale strength",
+  "defeated": "bare skull and antlers among burnt-out lanterns"
+ },
+ {
+  "id": "spirits-balanced-fighter-elite-a",
+  "idle": "hovers on one toe, glaive balanced behind his shoulders",
+  "hurt": "bursts into mist at the waist, mask cracking",
+  "debuffed": "flickers faintly, glaive slipping through his fading fingers",
+  "cry": "traces a full moon overhead with the glaive",
+  "blow": "pirouettes low, glaive sweeping a full silver circle",
+  "defeated": "silver leaf mask lying beside the dimmed glaive"
+ },
+ {
+  "id": "beasts-summoner-boss-a",
+  "idle": "circles slowly, a spirit pup between its forelegs",
+  "hurt": "flinches sideways, white ruff fur flying in tufts",
+  "debuffed": "tucks its tail, ears flat, moonlit eyes clouding",
+  "cry": "stands over its pack, baring its great fangs",
+  "blow": "howls at the moon, spirit wolves pouring forth",
+  "defeated": "lies on its side, one spirit wolf nuzzling it"
+ },
+ {
+  "id": "beasts-frontline-mage-boss-a",
+  "idle": "sharpens sparking claws against each other",
+  "hurt": "rolls onto its haunches, singed fur smoking",
+  "debuffed": "sits dazed, licking a paw that barely sparks",
+  "cry": "slams both forepaws down, lightning forking through the ground",
+  "blow": "rakes one crackling paw across, splitting the air",
+  "defeated": "sprawled belly-down like a rug, last sparks fizzling"
+ },
+ {
+  "id": "ensorcelled-thralls-berserker-elite-a",
+  "idle": "swings one chain in slow circles, shoulders heaving",
+  "hurt": "spins half around, chest strap snapping loose",
+  "debuffed": "claws at his iron collar, chains dragging behind",
+  "cry": "yanks both chains taut behind his neck, howling",
+  "blow": "leaps and lashes both chains down together",
+  "defeated": "face down, tangled in chains, yellow eyes faded"
+ }
+]

@@ -1,0 +1,11 @@
+"""the Ensorcelled thralls: twelve sorcerers stay, every other master becomes a thrall (the designer: "theres way too many masters", "it has two types of enemies, the sorceresrs and the ensorcedlled thralls", "should be mostly people"): python3 -B thralls.py"""
+import concurrent.futures as cf, remake as K, faction as F, os
+I = 'ensorcelled-thralls'
+SORC = ['hexer-normal-a', 'single-target-wizard-elite-a', 'thrower-boss-b', 'hexer-boss-a', 'hexer-boss-b', 'area-damage-wizard-boss-b', 'single-target-wizard-boss-a', 'summoner-boss-a', 'summoner-boss-b', 'support-mage-boss-b', 'witch-shaman-boss-b', 'animal-master-boss-a']   # chosen by reading: those whose sorcery is the holding of thralls
+K.KIND[I] = '''THE ENSORCELLED THRALLS are two kinds of enemy only: the sorcerers, twelve of them, who are written already, and the THRALLS, everyone else. You write only thralls now: people of every kind (human, elf, orc, wolfkin, catfolk, dragonkin; no giants, ogres, minotaurs or sirens), once a soldier, a dancer, a hunter, a knight, a mage or a queen, now spellbound and sent out to fight for the sorcerer who holds them. Empty or adoring glowing eyes. Bondage-themed and safe for work: collars, cuffs, harnesses of chain or leather, leashes, blindfolds, over a little that is left of who they were. Hot, seductive and eerie. They own nothing and command nobody: a thrall casts, heals, brews or calls creatures because the spell makes them. Bosses among them are the famous prizes: a captured champion, a fallen princess, an arch-mage on a chain. Every "who" says it is a spellbound thrall in some way, not always with the same words. Where a row is a master now, write a thrall with another way to fight in that role.'''
+if __name__ == '__main__':
+    R = F.J(f'{F.HERE}/table/{I}.json')
+    if not os.path.exists(f'{F.HERE}/notes/before-{I}.json'): F.save(R, f'notes/before-{I}.json')
+    G = [x for x in R if x['id'] not in SORC and ('thrall' not in x['member'] or x['people'] in ('ogre', 'minotaur', 'giant', 'siren'))]; print(len(G)); n = -(-len(G) // 3)
+    with cf.ThreadPoolExecutor(3) as e: N = {x['id']: {**x, 'member': 'spellbound thralls'} for r in e.map(lambda p: K.half(I, R, p, G[p * n:p * n + n]), range(3)) for x in r}
+    F.save([N.get(x['id'], {**x, 'member': 'sorcerers'} if x['id'] in SORC else x) for x in R], f'table/{I}.json')

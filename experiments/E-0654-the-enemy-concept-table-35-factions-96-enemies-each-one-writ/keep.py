@@ -1,12 +1,14 @@
 """the enemies drawn for good: python3 -B keep.py -> drawn.json (tables 1 to 4 of each) and /mnt/work/airaider-enemies-v6/{splash,sheet}/ID.png. Later rounds skip these ids."""
 import json, os, shutil
 H = os.path.dirname(os.path.abspath(__file__)); P = '/mnt/work/airaider-splash/pages/enemy2'; O = '/mnt/work/airaider-enemies-v6'
+NO = {('pilot', 'Ghosts'), ('pilot', 'Zombies'), ('pilot-dead', 'Zombies'), ('pilot', 'Gargoyles'), ('pilot', 'Eldritch'), ('pilot-types', 'Plants'), ('pilot-types', 'Golems')}   # turned down by the designer
 def rows():
     o = {}
-    for d in ('pilot', 'pilot-dead', 'pilot-types'):
+    for d in ('pilot', 'pilot-dead', 'pilot-types', 'pilot-kinds'):
         T = {k: {x['id']: x for x in json.load(open(f'{H}/{d}/table/{k}.json'))} for k in ('concept', 'splash', 'sprite', 'art')}
         for i, x in T['concept'].items():
-            if d != 'pilot-types' and x['faction'] == 'Zombies' or d == 'pilot' and x['faction'] == 'Ghosts': continue   # turned down by the designer
+            if (d, x['faction']) in NO: continue
+            if not os.path.exists(f"{P}{d[5:]}/out/sheet-{x['id']}.png"): print('no sheet yet', x['id']); continue
             o[i] = {'round': d, 'concept': x, **{k: {a: b for a, b in T[k][i].items() if a != 'id'} for k in ('splash', 'sprite', 'art')}}
     return o
 if __name__ == '__main__':
@@ -14,4 +16,17 @@ if __name__ == '__main__':
     for k in ('splash', 'sheet'):
         os.makedirs(f'{O}/{k}', exist_ok=True)
         for i, x in R.items(): shutil.copy2(f"{P}{x['round'][5:]}/out/{k}-{i}.png", f'{O}/{k}/{i}.png')
+    import faction as F   # the table holds an enemy as it was drawn
+    for y in F.E.DATA:
+        T = F.J(f"{H}/table/{y['id']}.json"); c = 0
+        for x in T:
+            if (q := R.get(f"{y['id']}-{x['id']}")):
+                for k in x:
+                    if k not in ('id', 'member') and x[k] != q['concept'][k]: print('table:', y['id'], x['id'], k, '|', x[k], '->', q['concept'][k]); x[k] = q['concept'][k]; c = 1
+                q['concept']['member'] = x['member']
+        if c: F.save(T, f"table/{y['id']}.json")
+    json.dump(R, open(H + '/drawn.json', 'w'), indent=1, ensure_ascii=False)
+    for k in ('splash', 'sheet'):
+        for p in os.listdir(f'{O}/{k}'):
+            if p[:-4] not in R: os.makedirs(P + '/turned-down', exist_ok=True); shutil.move(f'{O}/{k}/{p}', f'{P}/turned-down/{k}-{p}')
     print(len(R), 'drawn,', len({x['concept']['faction'] for x in R.values()}), 'types')

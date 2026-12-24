@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "Glowing barrow warrior who blocks with his own carved grave slab and shoves foes back.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Broad weathered face, pale skin glowing faintly gold, thick blond beard in two braids, shaved sides, knotwork tattoos across chest and shoulders",
+  "expression": "steady, stony glare",
+  "clothes": "Thin birch-white burial cloak hanging open from a bronze ring pin, short bark-brown wool kilt, broad leather belt, bare feet",
+  "weapon": "man-high carved grave slab gripped by leather straps",
+  "colours": [
+   "birch white",
+   "stone grey",
+   "pale gold"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "Glowing festival drummer who catches blows on a great painted drum and clubs with its beater.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "athletic",
+  "look": "Dark brown skin with an amber glow, high cheekbones, close-cropped hair, strong shoulders, rows of white dots painted across brow and cheeks",
+  "expression": "narrowed, watchful eyes",
+  "clothes": "Ochre and jade beaded breast band, long amber hip wrap split at one thigh and fading to mist, stacked beaded anklets",
+  "weapon": "chest-wide painted hide drum and heavy knobbed beater",
+  "colours": [
+   "amber",
+   "ochre",
+   "jade"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "Ox-sized tortoise spirit with a mossy hill for a shell, snapping at whoever comes close.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-sized tortoise, domed shell a mossy hill with ferns and one tiny crooked pine, stone-plated legs, wrinkled grey neck, glowing amber eyes",
+  "expression": "ancient, grumpy scowl",
+  "clothes": "Small stone lantern standing lit on top of the shell, thick straw prayer rope with paper strips around its rim",
+  "weapon": "hooked stone beak and heavy shell",
+  "colours": [
+   "moss green",
+   "stone grey",
+   "amber"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "Squat totem of three stacked animal faces, blocking blows with broad plank hands.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high thick carved log with beaver, bear and frog faces stacked, glowing white eyes, stubby root feet, jointed wooden arms, deep weather cracks",
+  "expression": "three different angry scowls",
+  "clothes": "Faded red and white painted bands between the faces, fringe of dry grass around the base",
+  "weapon": "two door-sized plank hands",
+  "colours": [
+   "bark brown",
+   "faded red",
+   "birch white"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "Huge first chieftain of a dead orc clan, holding the line behind a gate-sized bronze shield.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Towering, deep green skin lit from within by jade light, heavy jaw, one broken tusk, long black topknot, old scars across huge chest",
+  "expression": "proud, immovable stare",
+  "clothes": "Wide bronze collar, long drifting jade ceremonial loincloth, belt hung with boar tusks, bronze bands on the forearms",
+  "weapon": "gate-sized bronze shield with a boar-face boss",
+  "colours": [
+   "jade",
+   "bronze",
+   "moss green"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "Towering antlered mother of the oak grove, catching every blow on a living bark shield.",
+  "member": "nature spirits",
+  "sex": "woman",
+  "people": "forest spirit",
+  "body": "voluptuous",
+  "look": "Giant-tall, warm brown skin with wood-grain lines, wide oak antlers in leaf, heavy moss-green curls, full lips, glowing gold eyes",
+  "expression": "calm, forbidding gaze",
+  "clothes": "Low-cut bodice of shaped bark, trailing skirt of sheer moss open over the thighs, golden acorn strands around the hips",
+  "weapon": "tall living bark shield sprouting oak leaves",
+  "colours": [
+   "bark brown",
+   "moss green",
+   "gold"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "who": "Bear-faced walking totem that slowly swings two whole logs for arms.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Twice man-high carved pole with one great bear face, ochre-painted muzzle, hollow glowing eyes, short stump legs, mushrooms along its shoulders",
+  "expression": "wide, toothy carved snarl",
+  "clothes": "Frayed rope belt hung with small carved wooden charms",
+  "weapon": "two whole logs for arms, ends splintered",
+  "colours": [
+   "bark brown",
+   "ochre",
+   "moss green"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "who": "Cart-sized river toad spirit with a boulder back, leaping up to crush whoever is below.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cart-sized squat toad, wet jade skin, back of moss-patched river boulders, huge folded hind legs, pale glowing throat, bulging amber eyes",
+  "expression": "sullen, heavy-lidded stare",
+  "clothes": "",
+  "weapon": "crushing boulder-backed body and massive hind legs",
+  "colours": [
+   "jade",
+   "river grey",
+   "amber"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "who": "Glowing abbey bell-ringer who swings a cracked bronze bell on a long oak haft.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "Square clean-shaven face, broken nose, tonsured chestnut hair, candle-white glow over fair skin, enormous rope-scarred forearms, hairy chest",
+  "expression": "grim, clenched jaw",
+  "clothes": "Sleeveless undyed habit hanging open to the waist, knotted rope belt, short white linen wrap, plain sandals",
+  "weapon": "cracked bronze church bell on a long oak haft",
+  "colours": [
+   "bronze",
+   "birch white",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "who": "Glowing orc matriarch bringing down a rune-carved standing stone lashed to a haft.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "orc",
+  "body": "thick",
+  "look": "Moss-green skin with a dim red glow, short sharp tusks, iron-grey hair in one thick braid, red ochre stripe across both eyes",
+  "expression": "furious battle shout",
+  "clothes": "Laced hide breast wrap, layered dark red funeral skirt torn to ragged strips and open at the hip, stone bead necklaces",
+  "weapon": "rune-carved standing stone lashed to a tree-thick haft",
+  "colours": [
+   "stone grey",
+   "dark red",
+   "moss green"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "who": "House-high bear of cracked bark with amber light inside, smashing with root-clawed paws.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-high bear of thick cracked bark, amber light glowing through every crack, hanging lichen under jaw and arms, mossy hump, burning amber eyes",
+  "expression": "roaring, jaws wide",
+  "clothes": "",
+  "weapon": "huge paws with long gnarled root claws",
+  "colours": [
+   "bark brown",
+   "amber",
+   "moss green"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "who": "Pale mammoth spirit with carved stone tusks, trampling and sweeping whole ranks aside.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tower-tall mammoth, long birch-white hair drifting like fog, slate-blue shadowed face, spiral-carved stone tusks, small glowing amber eyes",
+  "expression": "cold, unhurried menace",
+  "clothes": "Tattered slate-blue woven blanket across the back, edged with swinging amber tassels",
+  "weapon": "vast curved carved stone tusks and trampling feet",
+  "colours": [
+   "birch white",
+   "slate blue",
+   "amber"
+  ]
+ },
+ {
+  "id": "rogue-normal-a",
+  "who": "Lithe fox made of red autumn leaves, darting through the line with thorn claws.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Fox-sized, slim body of layered russet leaves, twig legs, huge brush tail shedding leaves, pointed bark muzzle, slanted amber eyes",
+  "expression": "sly sideways glance",
+  "clothes": "",
+  "weapon": "long curved thorn claws",
+  "colours": [
+   "russet",
+   "amber",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "rogue-normal-b",
+  "who": "Fist-sized wisp under an acorn cap, zipping about and stabbing ankles with a thorn.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Fist-sized ball of jade light with a wispy trailing tail, two slanted pale yellow eyes, tiny twig arms",
+  "expression": "spiteful little scowl",
+  "clothes": "Acorn cap pulled low over the eyes, tiny brown leaf cape",
+  "weapon": "one long blackthorn held like a rapier",
+  "colours": [
+   "jade",
+   "acorn brown",
+   "pale yellow"
+  ]
+ },
+ {
+  "id": "rogue-elite-a",
+  "who": "Glowing panther-headed tomb runner who slips behind foes with two curved bronze daggers.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "hunk",
+  "look": "Black panther head, sleek black fur with jade light along the edges, gold ring in one ear, pale green slit eyes, long tail",
+  "expression": "silent, predatory focus",
+  "clothes": "Short pleated white linen loincloth with a bronze belt, broad collar of jade tiles, thin bronze anklets",
+  "weapon": "two curved bronze daggers",
+  "colours": [
+   "black",
+   "jade",
+   "bronze"
+  ]
+ },
+ {
+  "id": "rogue-elite-b",
+  "who": "Glowing court dancer who spins past guards and stabs with two long hairpin blades.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Porcelain skin with a soft peach glow, oval face, red-painted lips, red flower mark on brow, black hair in two looped coils",
+  "expression": "cool, half-lidded disdain",
+  "clothes": "Narrow birch-white breast wrap, sheer peach dancing silks slung low on bare hips, long floating sleeves tied at the upper arms",
+  "weapon": "two long gold hairpin blades",
+  "colours": [
+   "peach",
+   "birch white",
+   "gold"
+  ]
+ },
+ {
+  "id": "rogue-boss-a",
+  "who": "Horse-sized lynx of peeling birch bark that fades from sight and pounces for the throat.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-sized lynx of curling white bark with black birch markings, tall black-tufted ears, hindquarters fading into nothing, ice-green eyes",
+  "expression": "unblinking hunter's stare",
+  "clothes": "",
+  "weapon": "black hooked claws and long white fangs",
+  "colours": [
+   "birch white",
+   "black",
+   "ice green"
+  ]
+ },
+ {
+  "id": "rogue-boss-b",
+  "who": "Dusk-moth spirit with great dusty wings, swooping in silence with two slim sickles.",
+  "member": "nature spirits",
+  "sex": "woman",
+  "people": "moth spirit",
+  "body": "curvy",
+  "look": "Lilac-grey skin, feathery antennae, short silver bob, wide solid-amber eyes, great violet moth wings with amber eyespots shedding dust",
+  "expression": "eerie, blank-eyed calm",
+  "clothes": "Soft silver fur collar, sheer grey silk wraps crossed over the breasts and around the hips, trailing loose ends",
+  "weapon": "two slim silver sickles",
+  "colours": [
+   "dusk violet",
+   "silver grey",
+   "amber"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "who": "Glowing oath-warrior of an old village, trading steady cuts with a notched longsword.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Handsome square face, short brown beard, shoulder-length wavy brown hair, tanned skin with pale gold glow, sword scar across one cheek",
+  "expression": "stern, level gaze",
+  "clothes": "Sheer moss-green tabard open down the sides over a bare chest, linen loincloth, iron-buckled sword belt, tall worn boots",
+  "weapon": "notched iron longsword",
+  "colours": [
+   "moss green",
+   "pale gold",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "who": "Glowing clan daughter in full bloom, thrusting and parrying with a broad boar spear.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Freckled fair skin with a snowy glow, strong grown face, long loose copper-red hair, blue eyes, blue woad line down her chin",
+  "expression": "bold, challenging stare",
+  "clothes": "Fur-edged white wrap low on the breasts and open over one thigh, wide woven berry-red girdle, tall laced hide boots",
+  "weapon": "broad-bladed boar spear with iron crossbar",
+  "colours": [
+   "birch white",
+   "berry red",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "who": "Glowing elven sword-dancer who turns in wide circles with a leaf-bladed glaive.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "elf",
+  "body": "slender",
+  "look": "Fine sharp face, pointed ears, waist-long silver hair flying loose, moon-pale glowing skin, jade eyes, silver leaf tattoo down one side",
+  "expression": "serene, faraway focus",
+  "clothes": "Drifting jade half-robe worn off one shoulder, bare chest, silver waist chain, long split skirt over bare legs",
+  "weapon": "long glaive with a silver leaf-shaped blade",
+  "colours": [
+   "jade",
+   "silver",
+   "birch white"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "who": "Glowing wolfkin clan champion who hooks shields aside with a bone-handled sickle sword.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "wolfkin",
+  "body": "athletic",
+  "look": "Human face, bronzed skin with ashen glow, grey wolf ears and tail, shaggy ash-grey mane, amber eyes, three claw scars on belly",
+  "expression": "bared teeth, low growl",
+  "clothes": "Wolf-tooth necklace, short laced hide top, long hide loincloth painted with white wolf tracks, fur leg wraps",
+  "weapon": "bone-handled bronze sickle sword",
+  "colours": [
+   "ash grey",
+   "bone white",
+   "amber"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "who": "Great antlered stag lord of the wood, duelling all comers with an antler-hilted greatsword.",
+  "member": "nature spirits",
+  "sex": "man",
+  "people": "forest spirit",
+  "body": "bara",
+  "look": "Giant-tall, rugged human face, vast gold-tipped stag antlers, thick dark-green beard and mane, tawny skin, bark-patched shoulders, gold eyes",
+  "expression": "lordly, brooding frown",
+  "clothes": "Heavy mantle of green leaves over the shoulders, bare chest, long gold-hemmed moss loincloth, golden belt",
+  "weapon": "antler-hilted greatsword with a green-gold blade",
+  "colours": [
+   "moss green",
+   "gold",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "who": "Glowing first queen of a lost dynasty, fighting with a long straight jade sword.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "curvy",
+  "look": "Regal mature face, arched brows, crimson lips and eyeliner, black hair piled high with long loose lengths, luminous ivory skin",
+  "expression": "imperious, lowered gaze",
+  "clothes": "Golden phoenix crown, birch-white silk robe open at the shoulders and slit to the hip, broad jade sash, drifting crimson ribbons",
+  "weapon": "long straight jade sword with crimson tassel",
+  "colours": [
+   "jade",
+   "birch white",
+   "crimson"
+  ]
+ },
+ {
+  "id": "sniper-normal-a",
+  "who": "Glowing shrine archer who kneels at the back and draws a man-high bow.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "lean",
+  "look": "Narrow clean-shaven face, black hair in a tight high tail, warm skin with amber glow, thin moustache, wiry bare shoulder",
+  "expression": "still, breath-held focus",
+  "clothes": "White robe slipped off the drawing shoulder to bare half the chest, dark indigo pleated trousers, white split-toed socks",
+  "weapon": "man-high lacquered bow and white-feathered arrows",
+  "colours": [
+   "birch white",
+   "indigo",
+   "amber"
+  ]
+ },
+ {
+  "id": "sniper-normal-b",
+  "who": "Glowing elven grove-watcher who takes one slow, perfect shot with an amber-tipped longbow arrow.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "elf",
+  "body": "slender",
+  "look": "Heart-shaped grown face, pointed ears, long honey-blonde side braid, olive skin with pale gold glow, green painted band across the eyes",
+  "expression": "one eye closed, aiming",
+  "clothes": "Backless sheer moss-green gown lined at breast and hips, slit high on both sides, brown leather bracer, bare feet",
+  "weapon": "slender yew longbow with amber-tipped arrows",
+  "colours": [
+   "moss green",
+   "amber",
+   "pale gold"
+  ]
+ },
+ {
+  "id": "sniper-elite-a",
+  "who": "Man-high heron of woven reeds that sights along its beak and looses a lance of light.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high heron of tightly woven yellow reeds, stilt legs, long folded neck, trailing waterweed crest, jade light glowing inside its chest",
+  "expression": "cold, sidelong stare",
+  "clothes": "",
+  "weapon": "long silver-grey beak that fires jade light",
+  "colours": [
+   "reed yellow",
+   "jade",
+   "silver grey"
+  ]
+ },
+ {
+  "id": "sniper-elite-b",
+  "who": "Tall owl-headed totem whose two round eyes gather light into one long piercing beam.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall narrow pole of dark bark, great carved owl head turned askew, tufted brows, enormous glowing amber eyes, talon-shaped root feet",
+  "expression": "wide, unblinking stare",
+  "clothes": "Carved feather bands picked out in bone white, strings of bone beads hanging under the beak",
+  "weapon": "piercing amber beam from both round eyes",
+  "colours": [
+   "dark bark",
+   "amber",
+   "bone white"
+  ]
+ },
+ {
+  "id": "sniper-boss-a",
+  "who": "Ivy-crowned huntsman of the winter wood, shooting spear-long arrows from a horn greatbow.",
+  "member": "nature spirits",
+  "sex": "man",
+  "people": "forest spirit",
+  "body": "hunk",
+  "look": "Very tall, frost-pale skin, chiselled face, short black beard rimed with ice, long black hair, ivy crown, pale glowing green eyes",
+  "expression": "merciless, frozen stare",
+  "clothes": "White hare-fur mantle across the shoulders, bare chest with a black quiver strap, dark ivy loincloth, tall black boots",
+  "weapon": "giant black horn greatbow and spear-long arrows",
+  "colours": [
+   "ivy green",
+   "frost white",
+   "black"
+  ]
+ },
+ {
+  "id": "sniper-boss-b",
+  "who": "Glowing famed huntress who fells captains from afar with man-long darts from a spear-thrower.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Deep brown skin with rich amber glow, strong nose, full lips, long black braids bound in jade beads, jade-green stripes on cheeks",
+  "expression": "haughty, measuring look",
+  "clothes": "Tall crown of heron feathers, amber breast wrap, drifting amber hip cloth open at one leg, jade armlets and anklets",
+  "weapon": "carved spear-thrower and man-long jade-tipped darts",
+  "colours": [
+   "amber",
+   "jade",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "shooter-normal-a",
+  "who": "Knee-high hedgehog spirit of pine needles, shaking off volley after volley of sharp quills.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Knee-high round hedgehog, bristling coat of long green pine needles, brown bark face, wet black nose, bead-bright amber eyes",
+  "expression": "puffed-up, indignant pout",
+  "clothes": "One pinecone worn on the head like a helmet",
+  "weapon": "volleys of sharp pine-needle quills",
+  "colours": [
+   "pine green",
+   "bark brown",
+   "amber"
+  ]
+ },
+ {
+  "id": "shooter-normal-b",
+  "who": "Hopping little woodpecker totem that rattles its beak and spits streams of hard splinters.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Waist-high birch post with a carved woodpecker head, stubby plank wings, single springy root foot, round black-ringed eyes",
+  "expression": "manic, wide-eyed glare",
+  "clothes": "Bright red painted crest, tiny string of red and black beads around the neck",
+  "weapon": "long black chisel beak spitting wooden splinters",
+  "colours": [
+   "birch white",
+   "bright red",
+   "black"
+  ]
+ },
+ {
+  "id": "shooter-elite-a",
+  "who": "Glowing river-forest hunter who puffs dart after dart from a long painted blowpipe.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "lean",
+  "look": "Red-brown skin with leaf-green glow, straight black bowl-cut hair, broad cheekbones, black band painted across the nose, turquoise ear plugs",
+  "expression": "cheeks puffed, eyes sharp",
+  "clothes": "Turquoise and green feather armbands, short green bark-cloth loincloth, slim ochre dart case on a hip cord",
+  "weapon": "long painted blowpipe with feathered darts",
+  "colours": [
+   "leaf green",
+   "ochre",
+   "turquoise"
+  ]
+ },
+ {
+  "id": "shooter-elite-b",
+  "who": "Glowing wall-keeper who works the lever of a lacquered repeating crossbow without pause.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "athletic",
+  "look": "Angular face, tawny skin with jade glow, black hair in a blunt chin-length cut, thin scar through one eyebrow, toned bare midriff",
+  "expression": "brisk, hard-eyed concentration",
+  "clothes": "Red lacquered shoulder guards, cropped black jacket fastened over the breasts, long black skirt slit to both hips, jade belt",
+  "weapon": "red lacquered repeating crossbow with top magazine",
+  "colours": [
+   "lacquer red",
+   "jade",
+   "black"
+  ]
+ },
+ {
+  "id": "shooter-boss-a",
+  "who": "Towering lord of the hawthorn thicket whose bramble-wound arms shoot endless streams of long thorns.",
+  "member": "nature spirits",
+  "sex": "man",
+  "people": "thorn spirit",
+  "body": "hunk",
+  "look": "Giant-tall, dusky plum-brown skin, sharp handsome face, black hair tangled with white hawthorn blossom, berry-red glowing eyes, thorns ridging his shoulders",
+  "expression": "cruel, narrowed stare",
+  "clothes": "Crown of bare thorn twigs, collar of red haws on a bare chest, long tattered plum-black loincloth, girdle of woven bramble",
+  "weapon": "thick brambles coiled around both forearms, shooting long thorns",
+  "colours": [
+   "plum black",
+   "haw red",
+   "blossom white"
+  ]
+ },
+ {
+  "id": "shooter-boss-b",
+  "who": "Barn-sized kingfisher spirit that hovers and flings volleys of dagger-sharp jade feathers.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Barn-sized kingfisher, glassy translucent jade plumage, copper-orange breast, white throat, oversized dagger beak, blurred hovering wings, bright black eyes",
+  "expression": "fierce, darting glare",
+  "clothes": "",
+  "weapon": "dagger-sharp jade wing feathers and spear-like beak",
+  "colours": [
+   "jade",
+   "copper orange",
+   "birch white"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "Plump squirrel spirit with a flame-like leaf tail, hurling glowing acorns from both paws.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Knee-high plump squirrel, russet leaf fur, mossy cheeks and belly, huge flame-shaped tail of red leaves, chipped front teeth, amber eyes",
+  "expression": "gleeful, wicked grin",
+  "clothes": "Moss-green leaf satchel across the chest, stuffed with glowing acorns",
+  "weapon": "glowing amber acorns in both paws",
+  "colours": [
+   "russet",
+   "amber",
+   "moss green"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "Mossy otter spirit standing upright, lobbing smooth river stones off its broad tail.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Chest-high otter standing upright, sleek wet moss fur, blue glowing belly, long whiskers, webbed paws, broad paddle-flat tail",
+  "expression": "cocky, squinting look",
+  "clothes": "Scarf of braided blue-green waterweed trailing behind the neck",
+  "weapon": "smooth grey river stones and paddle-flat tail",
+  "colours": [
+   "moss green",
+   "river blue",
+   "pebble grey"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "Reindeer-antlered spirit who snaps off his own antlers and hurls them, growing new ones each time.",
+  "member": "nature spirits",
+  "sex": "man",
+  "people": "forest spirit",
+  "body": "hunk",
+  "look": "Tawny skin, blunt handsome face, short russet beard, shaggy cream mane down his neck, tall antlers in rust-red velvet, glowing amber eyes",
+  "expression": "snorting, lowered-brow challenge",
+  "clothes": "Narrow collar of small wooden bells, short lichen-grey hide loincloth, wide woven rust-red belt with long drifting ends, cream fur leg wraps",
+  "weapon": "many-pointed broken antler in each hand",
+  "colours": [
+   "rust red",
+   "lichen grey",
+   "cream"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "Heron-winged fisher spirit who wades in front and hurls three-pronged reed fishing spears.",
+  "member": "nature spirits",
+  "sex": "woman",
+  "people": "heron spirit",
+  "body": "curvy",
+  "look": "Light brown skin, long neck, sharp grown face, slate-grey hair with two long black crest feathers, yellow eyes, great folded blue-grey wings",
+  "expression": "sharp, sidelong stare",
+  "clothes": "Breast wrap of overlapping white feathers, low-slung slate-blue silk skirt tied up high on both thighs, woven reed belt, bare wet legs",
+  "weapon": "three-pronged reed fishing spears, more slung behind one hip",
+  "colours": [
+   "heron blue",
+   "white",
+   "reed yellow"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "Ram-horned giant with granite skin who tears up boulders and hurls them two-handed.",
+  "member": "nature spirits",
+  "sex": "man",
+  "people": "mountain spirit",
+  "body": "bara",
+  "look": "Giant, cracked grey granite skin over massive muscles, curling ram horns, craggy handsome face, beard of yellow lichen, white glowing eyes",
+  "expression": "thunderous, straining scowl",
+  "clothes": "Thick sacred straw rope with paper strips around the waist, ragged yellow-green lichen loincloth, bare stone feet",
+  "weapon": "one huge mossy boulder raised two-handed",
+  "colours": [
+   "granite grey",
+   "lichen yellow",
+   "moss green"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "Glowing famed whale-hunter who hurls a barbed harpoon and hauls it back by glowing cord.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "athletic",
+  "look": "Wind-tanned skin with sea-green glow, white-blonde hair in tight rows, pale grey eyes, whale tattoo down one arm, powerful shoulders",
+  "expression": "wild-eyed war cry",
+  "clothes": "Cropped grey sealskin top, whalebone necklace, short drifting sea-grey wrap open at the hip, sealskin boots",
+  "weapon": "long barbed bone harpoon on glowing jade cord",
+  "colours": [
+   "sea grey",
+   "bone white",
+   "jade"
+  ]
+ },
+ {
+  "id": "alchemist-normal-a",
+  "who": "Pot-bellied marsh wisp that blows wobbling bubbles of bog gas which burst into blue flame.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Melon-sized drop of murky green light, round see-through belly full of rising bubbles, two wide-set pale eyes, thin wispy arms, dripping muddy tail",
+  "expression": "cross-eyed, spiteful concentration",
+  "clothes": "Wilted lily pad worn as a floppy hat, one strand of peat-brown pondweed knotted around the neck",
+  "weapon": "hollow reed pipe blowing flaming gas bubbles",
+  "colours": [
+   "swamp green",
+   "flame blue",
+   "peat brown"
+  ]
+ },
+ {
+  "id": "alchemist-normal-b",
+  "who": "Cat-sized snail spirit with a clay-pot shell, slinging ladles of hot sticky sap.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cat-sized snail, pale green translucent body, two small feeler arms, long eyestalks with glowing tips, steaming amber sap bubbling on its back",
+  "expression": "sour, drooping frown",
+  "clothes": "Round red clay pot worn as a shell, tied with knotted cords",
+  "weapon": "long wooden ladle of hot amber sap",
+  "colours": [
+   "clay red",
+   "amber",
+   "pale green"
+  ]
+ },
+ {
+  "id": "alchemist-elite-a",
+  "who": "Living brew-shaman who throws stoppered gourds that burst into burning green liquor.",
+  "member": "shamans and druids",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Living black skin, no glow, white ribs and skull lines painted on face and chest, long ochre-dyed locks, green-stained fingers",
+  "expression": "mad, bulging-eyed stare",
+  "clothes": "Bandolier of small stoppered gourds across the bare chest, ochre leaf-print loincloth, chalk-white shell anklets",
+  "weapon": "stoppered gourds dripping burning acid-green liquor",
+  "colours": [
+   "acid green",
+   "ochre",
+   "chalk white"
+  ]
+ },
+ {
+  "id": "alchemist-elite-b",
+  "who": "Glowing harvest-feast vintner who flings slim jars of poisoned wine into the squad.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Rosy fair skin with violet glow, round-cheeked grown face, wine-stained lips, tumbling dark brown curls, beauty spot by the mouth",
+  "expression": "sweet, poisonous smile",
+  "clothes": "Wreath of vine leaves and grapes, off-shoulder birch-white linen shift stained purple and hitched to the thigh, green cord belt",
+  "weapon": "slim clay jars of poisoned purple wine",
+  "colours": [
+   "wine purple",
+   "birch white",
+   "vine green"
+  ]
+ },
+ {
+  "id": "alchemist-boss-a",
+  "who": "Glowing silver-bearded amber master, throwing flasks of boiling resin that harden around their victims.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "mature",
+  "look": "Handsome lined face, long combed silver beard, swept-back silver hair, honey-gold glowing skin, solid amber eyes, firm broad chest",
+  "expression": "shrewd, appraising stare",
+  "clothes": "Heavy necklaces of raw amber on a bare chest, long honey-brown robe hanging open, birch-white linen kilt, amber-studded belt",
+  "weapon": "round glass flasks of boiling amber resin",
+  "colours": [
+   "amber",
+   "dark honey",
+   "birch white"
+  ]
+ },
+ {
+  "id": "alchemist-boss-b",
+  "who": "Wagon-long bog salamander with a glassy belly full of bubbling poison, which it spews.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wagon-long salamander, slick black skin with toxic yellow blotches, see-through belly of bubbling green poison, feathery gills, pondweed trailing off its back",
+  "expression": "gaping, drooling leer",
+  "clothes": "",
+  "weapon": "spewed poison and wide toothless jaws",
+  "colours": [
+   "bog green",
+   "toxic yellow",
+   "black"
+  ]
+ },
+ {
+  "id": "hexer-normal-a",
+  "who": "Small wisp living inside a floating bronze bell, whose dull toll makes limbs heavy.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Head-sized floating bell streaked with verdigris; a pale jade flame-body peeks out below, with two round sleepy eyes and tiny wispy hands.",
+  "expression": "drowsy, baleful stare",
+  "clothes": "Mossy bronze bell worn like a hood, white cord knotted around its crown with two trailing ends.",
+  "weapon": "its tolling bell and small bronze clapper",
+  "colours": [
+   "verdigris",
+   "bronze",
+   "pale jade"
+  ]
+ },
+ {
+  "id": "hexer-normal-b",
+  "who": "Shield-sized wooden mask that floats on trailing grass and weakens whoever meets its stare.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Long oval mask of dark cracked bark, chalk-white rings around deep slit eyes, narrow carved nose, small round open mouth.",
+  "expression": "blank, unblinking stare",
+  "clothes": "Long thick fringe of dry straw-yellow grass hanging from the mask's rim and drifting beneath it.",
+  "weapon": "pale light pouring from its ringed eyes",
+  "colours": [
+   "dark bark",
+   "chalk white",
+   "straw yellow"
+  ]
+ },
+ {
+  "id": "hexer-elite-a",
+  "who": "Glowing court scribe who brushes slowing words in the air that cling to armour.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Pale glowing skin, fine high-cheeked face, long straight black hair, narrow jade eyes, a column of black writing down his chest.",
+  "expression": "cool, disdainful concentration",
+  "clothes": "Tall black gauze court cap, birch-white silk robe washed with ink at the hems, hanging open to a jade sash, loose white trousers.",
+  "weapon": "long writing brush dripping floating black ink",
+  "colours": [
+   "ink black",
+   "birch white",
+   "jade"
+  ]
+ },
+ {
+  "id": "hexer-elite-b",
+  "who": "Pale spirit of the morning fog who breathes cold mist that slows every step.",
+  "member": "nature spirits",
+  "sex": "woman",
+  "people": "fog spirit",
+  "body": "curvy",
+  "look": "Pearl-grey skin beaded with dew, full parted lips, heavy-lidded pale green eyes, waist-long hair that dissolves into drifting fog.",
+  "expression": "languid, half-lidded gaze",
+  "clothes": "Veils of thick white mist wreathed across her breasts and hips, held by a slim silver girdle, trailing away to nothing.",
+  "weapon": "cold white mist breathed over her open palm",
+  "colours": [
+   "mist white",
+   "pearl grey",
+   "pale green"
+  ]
+ },
+ {
+  "id": "hexer-boss-a",
+  "who": "Towering hollow-eyed white stag whose antlers hang with ghostly lanterns that drain strength.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tree-high gaunt stag, shaggy birch-white coat, empty black eye sockets, long black muzzle, vast branching antlers, thin black legs.",
+  "expression": "hollow, solemn stare",
+  "clothes": "Dozens of ghost-green paper lanterns and torn white ribbons hanging from its antlers.",
+  "weapon": "strength-draining lanterns and sweeping antlers",
+  "colours": [
+   "birch white",
+   "ghost green",
+   "black"
+  ]
+ },
+ {
+  "id": "hexer-boss-b",
+  "who": "Glowing barrow queen whose slow harp lament makes swords sink and knees give way.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Handsome mature face, moonlit fair skin, long dark auburn hair streaked white at the temples, heavy-lidded violet eyes, pale glowing tear tracks",
+  "expression": "grand, pitiless sorrow",
+  "clothes": "Thin old-gold crown, sheer birch-white veil, heather-purple gown cut low and slit to the hip, wide gold girdle, hem fading to mist",
+  "weapon": "tall gilded harp with strings of pale light",
+  "colours": [
+   "heather purple",
+   "old gold",
+   "birch white"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "Man-high whirlwind of dead leaves with two amber eyes, shredding everyone it blows across.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high spinning funnel of orange and brown leaves, wide ragged top, thin whipping tail, two slanted amber eyes burning deep inside.",
+  "expression": "wild, slanted glare",
+  "clothes": "",
+  "weapon": "razor-edged leaves and whirling sharp twigs",
+  "colours": [
+   "autumn orange",
+   "bark brown",
+   "amber"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "Fat badger spirit that drums on its round belly, sending shockwaves along the ground.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Waist-high upright badger, bark-brown fur, cream-striped face, small black eyes, enormous taut cream belly, moss growing along its back.",
+  "expression": "puffed-up, pompous scowl",
+  "clothes": "Wide battered straw hat with moss on the brim, thick rope belt with cream tassels slung under its belly.",
+  "weapon": "broad clawed paws drumming its taut belly",
+  "colours": [
+   "bark brown",
+   "cream",
+   "moss green"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "River spirit with flowing water for hair who sweeps a flash flood across the field.",
+  "member": "nature spirits",
+  "sex": "man",
+  "people": "river spirit",
+  "body": "hunk",
+  "look": "Smooth wet blue-tinged skin, strong-jawed face, long hair of rushing white-flecked water, clear aquamarine eyes, ripple markings across his chest and arms",
+  "expression": "surging, wild-eyed fury",
+  "clothes": "Low-slung wrap of river-blue silk melting into water at the hem, belt of smooth grey pebbles, waterweed bands around his upper arms",
+  "weapon": "great curling wave swept along by both arms",
+  "colours": [
+   "river blue",
+   "foam white",
+   "pebble grey"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "Spirit of the first frost whose sweeping sleeve lays biting ice over the whole squad.",
+  "member": "nature spirits",
+  "sex": "woman",
+  "people": "frost spirit",
+  "body": "slender",
+  "look": "Snow-white skin, delicate sharp-chinned face, blue lips, silver eyes, straight pale blue hair to her knees, frost ferns across her shoulders.",
+  "expression": "icy, distant calm",
+  "clothes": "Ice-stiff white silk gown worn off bare shoulders, one enormous sweeping sleeve edged with icicles, pale blue sash, high side slit.",
+  "weapon": "long frozen sleeve shedding waves of ice",
+  "colours": [
+   "frost white",
+   "pale blue",
+   "silver"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "Huge carved cedar thunderbird whose creaking wingbeats throw lightning over the whole field.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ship-sized eagle of carved red cedar, jointed plank feathers, great hooked black beak, curled wooden crest, white lightning crackling between its joints.",
+  "expression": "proud, thunderous glare",
+  "clothes": "Black and white painted bands across both wings, beaten copper rings around its eyes.",
+  "weapon": "lightning-throwing wings and hooked black talons",
+  "colours": [
+   "cedar red",
+   "black",
+   "lightning white"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "Towering spirit of the northern lights who sweeps burning curtains of light over everyone.",
+  "member": "nature spirits",
+  "sex": "woman",
+  "people": "aurora spirit",
+  "body": "voluptuous",
+  "look": "Giant-tall, rose-brown skin shimmering with green light, broad regal face, full lips, solid pale green eyes, floating hair fading from violet to green",
+  "expression": "exalted, merciless stare",
+  "clothes": "Crown of long ice needles, deep violet wraps over breasts and hips, vast sheer green veils streaming from her wrists and waist",
+  "weapon": "sky-high rippling curtains of burning green light",
+  "colours": [
+   "aurora green",
+   "violet",
+   "ice white"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "who": "Plump amber wisp that swells up slowly, then spits its whole glow as one bolt.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Melon-sized floating drop of translucent amber light, bulging cheeks, squinting dark eyes, tiny stub arms, a flickering honey-yellow tuft on top.",
+  "expression": "cheeks puffed, straining squint",
+  "clothes": "Little ruffled collar of birch-white leaves.",
+  "weapon": "one blazing amber bolt from its mouth",
+  "colours": [
+   "amber",
+   "honey yellow",
+   "birch white"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "who": "Small round dormouse spirit with crystal antlers that spark together into one hard bolt.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cat-sized round dormouse, fawn-brown fur tufted with moss, huge glossy black eyes, long whiskers, bushy tail, two branching jade crystal antlers.",
+  "expression": "bristling, tiny furious frown",
+  "clothes": "",
+  "weapon": "sparking jade crystal antlers",
+  "colours": [
+   "jade",
+   "fawn brown",
+   "moss green"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "who": "Glowing elven dew-gatherer who flicks one shining drop that strikes like a ballista bolt.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "elf",
+  "body": "mature",
+  "look": "Pointed ears, fine lined face, short silver beard, long white hair tied loosely back, rose-tinted glowing skin, clear grey eyes, lean bare chest",
+  "expression": "patient, exacting gaze",
+  "clothes": "Thin dawn-pink robe slipped down to the elbows, long leaf-green skirt split at the front, silver leaf brooch at the belt, bare feet",
+  "weapon": "shallow silver bowl and one blazing dewdrop",
+  "colours": [
+   "dawn pink",
+   "silver",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "who": "Glowing cat-eared moon priestess who aims one burning white ray from a bronze mirror.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "Smooth brown human skin, black cat ears and slim tail, blunt-cut black bob, gold slit-pupilled eyes ringed with lapis paint.",
+  "expression": "serene, predatory stare",
+  "clothes": "Sheer pleated moon-white dress, opaque white wraps over breasts and hips, broad gold collar set with lapis, gold ear rings.",
+  "weapon": "polished round bronze hand mirror casting white ray",
+  "colours": [
+   "moon white",
+   "gold",
+   "lapis blue"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "who": "Golden-skinned midsummer lord who gathers sunlight overhead and hurls it as one lance.",
+  "member": "nature spirits",
+  "sex": "man",
+  "people": "sun spirit",
+  "body": "hunk",
+  "look": "Shining golden skin, square clean-shaven jaw, tousled wheat-blond curls, eyes of solid white-gold light, a rayed sun mark on his chest.",
+  "expression": "radiant, merciless pride",
+  "clothes": "Tall crown of ripe wheat ears, gold-edged white loincloth, leaf-green sash drifting behind him, gold armbands, bare feet.",
+  "weapon": "long lance of blinding sunlight",
+  "colours": [
+   "gold",
+   "wheat yellow",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "who": "Giant horned river serpent of clear jade water that spits one crushing bolt of torrent.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "River-long serpent of clear jade water, foam-white mane, two curved deep teal horns, flat broad head, glowing pale eyes, pebbles swirling inside.",
+  "expression": "cold, towering menace",
+  "clothes": "Several tarnished gold rings sunk into the water around its neck.",
+  "weapon": "crushing torrent from its wide fanged jaws",
+  "colours": [
+   "jade",
+   "deep teal",
+   "foam white"
+  ]
+ },
+ {
+  "id": "summoner-normal-a",
+  "who": "Living wolf-headed shaman who shakes a bone rattle to call flocks of leaf sparrows.",
+  "member": "shamans and druids",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "hunk",
+  "look": "Wolf's head, thick dark grey fur over a muscled body, pale chest ruff, yellow eyes, three bone-white painted stripes across his muzzle.",
+  "expression": "ears back, low snarl",
+  "clothes": "Short mantle of dark grey and white feathers, hide loincloth beaded in leaf green, bone toggles tied in his ruff.",
+  "weapon": "bone rattle and a flock of leaf sparrows",
+  "colours": [
+   "dark grey",
+   "bone white",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "summoner-normal-b",
+  "who": "Living druid who pours spring water over mossy stones, waking stubborn little stone spirits to fight.",
+  "member": "shamans and druids",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Fair freckled skin with no glow, round-cheeked adult face, thick chestnut braid over one shoulder, hazel eyes, blue spiral tattoo on her collarbone",
+  "expression": "daring, raised-brow stare",
+  "clothes": "Wreath of white water flowers, sleeveless cream linen gown laced low at the front and tucked up at one hip, slate-blue sash, bare feet",
+  "weapon": "clay water jug and knee-high mossy stone spirits",
+  "colours": [
+   "cream",
+   "slate blue",
+   "moss green"
+  ]
+ },
+ {
+  "id": "summoner-elite-a",
+  "who": "Glowing river fisherman who flings open his net to loose shoals of snapping spirit pike.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "Ruddy skin with a watery green glow, huge rope-hardened shoulders, hairy chest, bushy copper beard, wet copper curls, pale green eyes",
+  "expression": "gruff, shouting effort",
+  "clothes": "Open sleeveless birch-white linen shirt, short river-green wrap knotted at the hip, belt hung with cork floats and bone hooks, bare feet",
+  "weapon": "wide glowing net and flying, long-toothed spirit pike",
+  "colours": [
+   "river green",
+   "copper",
+   "birch white"
+  ]
+ },
+ {
+  "id": "summoner-elite-b",
+  "who": "Barrel-bellied totem with little doors that open to let out snapping carved birds.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high barrel-shaped wooden totem on two stump feet, carved owlish face, round knothole eyes, belly covered in rows of little doors.",
+  "expression": "wide-eyed wooden outrage",
+  "clothes": "Faded blue painted shutters on every door, peaked roof cap of layered birch bark.",
+  "weapon": "flock of carved birds with snapping beaks",
+  "colours": [
+   "birch white",
+   "faded blue",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "summoner-boss-a",
+  "who": "Living high shaman whose great skin drum calls up towering spirits of elk and eagle.",
+  "member": "shamans and druids",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Massive hairy chest, weathered wide face, braided dark brown beard, ice-blue glowing eyes, a red painted band across his eyes.",
+  "expression": "eyes blazing, mid-chant",
+  "clothes": "Broad antler headdress, bark-brown fur mantle with long drum-red fringe, hide loincloth, fur boots, strings of small bone charms.",
+  "weapon": "great skin drum, blue elk and eagle spirits",
+  "colours": [
+   "bark brown",
+   "drum red",
+   "spirit blue"
+  ]
+ },
+ {
+  "id": "summoner-boss-b",
+  "who": "Tall white-antlered lady who lifts her hand and sends herds of shining deer charging.",
+  "member": "nature spirits",
+  "sex": "woman",
+  "people": "forest spirit",
+  "body": "slender",
+  "look": "Twice man-high, pale luminous skin, slim white antlers, long narrow face, silver doe-like eyes, white hair falling loose to her ankles.",
+  "expression": "remote, regal stillness",
+  "clothes": "Long sheer birch-white gown, opaque silver leaves layered over breasts and hips, circlet of pale jade leaves, trailing hem of mist.",
+  "weapon": "herd of charging, shining spirit deer",
+  "colours": [
+   "birch white",
+   "silver",
+   "pale jade"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "Round robin spirit of amber light whose song wraps allies in thin golden shells.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Apple-sized ball-shaped robin of glowing amber light, bright red breast, bark-brown wings, bead-black eyes, thin twig legs.",
+  "expression": "beak wide, bossy glare",
+  "clothes": "Tiny collar of braided grass.",
+  "weapon": "shield-weaving song from its open beak",
+  "colours": [
+   "amber",
+   "robin red",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "Ball of moss on stubby legs that holds a leaf umbrella of light over allies.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Knee-high shaggy ball of moss, two stubby root legs, thin root arms, round shining white eyes, one white flower sprouting on top.",
+  "expression": "solemn, stubborn stare",
+  "clothes": "",
+  "weapon": "big jade leaf umbrella shedding shielding light",
+  "colours": [
+   "moss green",
+   "bright jade",
+   "white"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "Glowing tea master who pours shining tea into the air to mend and harden allies.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "mature",
+  "look": "Softly glowing tan skin, firm greying chest, crow's-feet, neat grey goatee, salt-and-pepper topknot, warm dark brown eyes.",
+  "expression": "composed, knowing calm",
+  "clothes": "Loose tea-brown robe open to the waist, birch-white under-sash, jade toggle on a cord, wide dark trousers, straw sandals.",
+  "weapon": "jade teapot pouring ribbons of shining tea",
+  "colours": [
+   "tea brown",
+   "jade",
+   "birch white"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "Living elven druid whose budding birch staff knits wounds and wraps allies in bark.",
+  "member": "shamans and druids",
+  "sex": "woman",
+  "people": "elf",
+  "body": "slender",
+  "look": "Pointed ears, deep black skin, close-cropped white hair, bright spring-green eyes, birch-white dots painted across brow and cheekbones.",
+  "expression": "steady, protective glare",
+  "clothes": "Fitted corset of white birch bark with black flecks, layered thin spring-green skirts open at one thigh, black cord bracelets, bare feet.",
+  "weapon": "tall white birch staff with green buds",
+  "colours": [
+   "birch white",
+   "spring green",
+   "black"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "Blossom-haired lord of spring whose wooden flute strengthens and heals the whole spirit host.",
+  "member": "nature spirits",
+  "sex": "man",
+  "people": "blossom spirit",
+  "body": "hunk",
+  "look": "Smooth rosy-tan skin, sculpted chest, beautiful strong-jawed face, thick hair of living pink blossom, leaf-green eyes, bark patterning along his forearms.",
+  "expression": "sultry, lowered lashes",
+  "clothes": "Shawl of pink petals slipping from his shoulders, low-slung pale pink wrap knotted at the hip, belt of green shoots.",
+  "weapon": "long bark-brown wooden flute trailing petals",
+  "colours": [
+   "blossom pink",
+   "spring green",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "Glowing first mother of a great tribe, shielding all her dead with a vast woven shawl.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "voluptuous",
+  "look": "Rich dark brown skin lit from within, regal broad-cheeked face, tall crown of coiled black locs threaded with gold, glowing amber eyes.",
+  "expression": "fierce motherly defiance",
+  "clothes": "Vast deep red shawl patterned in gold and amber, stacked gold bangles, amber wrap dress tied low across the bust, one leg bare.",
+  "weapon": "huge glowing shawl spread as a shield",
+  "colours": [
+   "amber",
+   "deep red",
+   "gold"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "Living mountain shaman who marks foes with thrown paper talismans that flare and burn.",
+  "member": "shamans and druids",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "lean",
+  "look": "Sun-browned wiry torso, sharp stubbled face, shaggy shoulder-length black hair, dark brown eyes, vermilion stripe painted down his nose and chin.",
+  "expression": "hard, narrowed glare",
+  "clothes": "Horned vermilion wooden mask pushed up on his head, ochre robe open over bare chest, rope belt stuffed with papers, wrapped shins.",
+  "weapon": "fan of burning paper talismans",
+  "colours": [
+   "ochre",
+   "paper white",
+   "vermilion"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "Glowing village beekeeper whose spirit bees mark foes with burning golden stings.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Honey-lit fair skin, mature handsome face, beauty spot by her mouth, untidy auburn bun streaked with grey, bright golden eyes",
+  "expression": "sly sidelong look",
+  "clothes": "Wide straw hat with a thin cream veil thrown back, low-laced sage-green dress hitched up at one hip, cream apron, beeswax charms",
+  "weapon": "woven straw hive pouring out burning golden bees",
+  "colours": [
+   "honey gold",
+   "sage green",
+   "cream"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "Glowing one-eyed orc elder who points a skull-topped staff and lays withering curses.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "orc",
+  "body": "mature",
+  "look": "Dull green glowing skin, scarred sinewy muscle, long white beard, bald crown, broken left tusk, one pale eye, one scarred-shut socket.",
+  "expression": "bitter, one-eyed scowl",
+  "clothes": "Breastplate of lashed bone rods, long tattered black hide loincloth, black cord wrappings on his forearms, bare feet.",
+  "weapon": "gnarled black staff topped with horned beast skull",
+  "colours": [
+   "bone white",
+   "dull green",
+   "black"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "Living paint-shaman who slaps glowing handprints onto the air that burn whoever they reach.",
+  "member": "shamans and druids",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "voluptuous",
+  "look": "Dark brown skin covered in chalk-white swirls, full lips, wide nose, short tight orange-dyed curls, black eyes, a white handprint across her face.",
+  "expression": "teeth bared, eyes wide",
+  "clothes": "Top of overlapping white shells, thick straw-yellow grass skirt low on her hips, hot orange cord around neck and ankles.",
+  "weapon": "glowing orange handprints from paint-covered palms",
+  "colours": [
+   "chalk white",
+   "hot orange",
+   "straw yellow"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "Giant ram of charred wood with ember-filled cracks, branding foes with burning hoofmarks.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Barn-high ram of charcoal-black burnt wood, glowing orange cracks, massive spiralled horns, ash-grey smoke for fleece, ember-pit eyes.",
+  "expression": "smouldering, head-lowered fury",
+  "clothes": "",
+  "weapon": "white-hot branding hooves and huge curled horns",
+  "colours": [
+   "charcoal black",
+   "ember orange",
+   "ash grey"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "Pale green lady of the marsh whose circling ghostfires mark victims and burn them.",
+  "member": "nature spirits",
+  "sex": "woman",
+  "people": "marsh spirit",
+  "body": "curvy",
+  "look": "Wet pale green skin, heart-shaped face, black lips, glowing teal eyes without pupils, long dripping black-green hair clinging to her body.",
+  "expression": "slow, drowning-cold smile",
+  "clothes": "Dripping sheer black gown clinging to her, solid black weed-lace over breasts and hips, crown of white waterlilies, ragged trailing hem.",
+  "weapon": "ring of circling teal ghostfires",
+  "colours": [
+   "marsh green",
+   "black",
+   "ghostfire teal"
+  ]
+ },
+ {
+  "id": "animal-master-normal-a",
+  "who": "Glowing hill shepherd who points his crook and sends a curl-horned ram charging.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Ruddy glowing skin, broad farm-hard shoulders, short brown beard, curly light brown hair, grass-green eyes, crooked once-broken nose.",
+  "expression": "calm, level warning",
+  "clothes": "Cream fleece slung over one shoulder, short grass-green wool wrap, brown leather belt with a sling pouch, laced sandals.",
+  "weapon": "long wooden crook and curl-horned cream ram",
+  "colours": [
+   "wool cream",
+   "grass green",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "animal-master-normal-b",
+  "who": "Glowing snake-keeper whose bone flute guides a huge leaf-scaled python to squeeze foes.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Glowing bronze-brown skin, kohl-lined emerald eyes, full cheeks, one thick black braid over her shoulder, gold stud in her nose.",
+  "expression": "hypnotic, half-lidded stare",
+  "clothes": "Coiled gold snake armbands, tied emerald silk top, dark brown hip scarf edged with gold coins over a short silk wrap.",
+  "weapon": "bone flute and huge emerald leaf-scaled python",
+  "colours": [
+   "emerald",
+   "gold",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "animal-master-elite-a",
+  "who": "Tusked swineherd of the deep wood who drives on a bristling boar of bark.",
+  "member": "nature spirits",
+  "sex": "man",
+  "people": "forest spirit",
+  "body": "musclegut",
+  "look": "Brown bark-rough skin, big hard belly, two short boar tusks, flat nose, wild moss beard and mane, small acorn-yellow eyes.",
+  "expression": "gruff, bellowing scowl",
+  "clothes": "Necklace of fat acorns, thorny bramble belt, rough moss-green kilt, bark strips wrapped around his thick forearms.",
+  "weapon": "knotted driving staff and bristling bark boar",
+  "colours": [
+   "dark bark",
+   "moss green",
+   "acorn yellow"
+  ]
+ },
+ {
+  "id": "animal-master-elite-b",
+  "who": "Glowing fan dancer whose signals send a tall jade crane stabbing with its beak.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Porcelain-pale glowing skin, long neck, small red-painted mouth, dark almond eyes, black hair in a low knot, crane-red dot on her brow.",
+  "expression": "poised, cutting glance",
+  "clothes": "Birch-white silks hemmed with long white feathers, crossed over the bust and slit to the thigh, red waist cord with jade ring.",
+  "weapon": "white feather fan and tall jade crane",
+  "colours": [
+   "birch white",
+   "jade",
+   "crane red"
+  ]
+ },
+ {
+  "id": "animal-master-boss-a",
+  "who": "Glowing legendary tiger-tamer who fights beside a giant amber tiger on a chain of light.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "bara",
+  "look": "Glowing deep brown skin, enormous oiled chest, thick curled black moustache, heavy brows, amber eyes, four claw scars across his ribs.",
+  "expression": "bold, commanding stare",
+  "clothes": "Royal green turban with an amber jewel and black plume, broad black sash, thin green silk trousers, gold wrist cuffs, bare chest.",
+  "weapon": "chain of light and giant amber tiger",
+  "colours": [
+   "amber",
+   "black",
+   "royal green"
+  ]
+ },
+ {
+  "id": "animal-master-boss-b",
+  "who": "Dark-skinned spirit of the midnight forest who looses a panther of black leaves.",
+  "member": "nature spirits",
+  "sex": "woman",
+  "people": "night spirit",
+  "body": "voluptuous",
+  "look": "Blue-black skin dotted with firefly lights, high cheekbones, dark full lips, solid gold eyes, a vast cloud of black hair full of fireflies.",
+  "expression": "smouldering, dangerous stare",
+  "clothes": "Bodice of glossy black leaves, black leaf hip-cloth, long sheer indigo veils trailing from her waist and wrists.",
+  "weapon": "huge gold-eyed panther of black leaves",
+  "colours": [
+   "black",
+   "indigo",
+   "firefly gold"
+  ]
+ },
+ {
+  "id": "monk-normal-a",
+  "who": "Wiry macaque spirit of bark and moss, tumbling in with quick fists and regrowing its bark.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Chest-high wiry macaque of bark-brown plates, shaggy moss mane, bare faded-red wooden face, bright dark eyes, long curling root tail.",
+  "expression": "brows down, teeth chattering",
+  "clothes": "Long loop of polished brown nut prayer beads slung across its chest.",
+  "weapon": "quick, hard bark-knuckled fists",
+  "colours": [
+   "bark brown",
+   "moss green",
+   "faded red"
+  ]
+ },
+ {
+  "id": "monk-normal-b",
+  "who": "Squat toadstool spirit that springs headfirst into foes and regrows its bruised cap within moments.",
+  "member": "nature spirits",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Knee-high stout white toadstool, thick springy scarlet cap with pale warts, small black eyes under the brim, stubby arms, two sturdy root legs",
+  "expression": "stubborn, head-down scowl",
+  "clothes": "Moss-green cloth belt knotted around its thick stalk, frayed ends trailing",
+  "weapon": "springy battering cap and stubby kicking root feet",
+  "colours": [
+   "scarlet",
+   "birch white",
+   "moss green"
+  ]
+ },
+ {
+  "id": "monk-elite-a",
+  "who": "Glowing champion of the sacred ring, driving foes back with rapid open-palm strikes.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "musclegut",
+  "look": "Huge glowing fair-skinned body, massive belly over solid muscle, heavy clean-shaven jaw, oiled black hair in a folded topknot, fierce black eyes.",
+  "expression": "immovable, glowering focus",
+  "clothes": "Thick birch-white wrestling belt, heavy straw-yellow rope over it hung with zigzag paper strips, purple tassels, bare feet.",
+  "weapon": "broad, glowing open palms",
+  "colours": [
+   "birch white",
+   "straw yellow",
+   "purple"
+  ]
+ },
+ {
+  "id": "monk-elite-b",
+  "who": "Glowing temple kick-fighter who strikes with knees and shins, breathing her bruises away.",
+  "member": "ancestor spirits",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "athletic",
+  "look": "Glowing warm tan skin, hard flat stomach, angular face, scar through one eyebrow, high black ponytail, brown eyes, saffron line tattoos down her thighs.",
+  "expression": "chin down, burning focus",
+  "clothes": "Braided dark red headband, saffron breast wrap, short saffron sarong with jade border, dark red cord around fists and ankles.",
+  "weapon": "hard knees, shins and cord-wrapped fists",
+  "colours": [
+   "saffron",
+   "jade",
+   "dark red"
+  ]
+ },
+ {
+  "id": "monk-boss-a",
+  "who": "Glowing lion-headed wrestling champion who slams foes with bare paws while amber light closes his wounds.",
+  "member": "ancestor spirits",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "bara",
+  "look": "Towering, with a lion's head, tawny fur over enormous muscles, vast dark mane streaming like smoke, scarred muzzle, blazing amber eyes, tufted tail",
+  "expression": "deep, rolling roar",
+  "clothes": "Broad jade-studded champion's belt, long birch-white ceremonial loincloth drifting to mist, white cloth strips braided into the mane, bare clawed feet",
+  "weapon": "massive bare paws, open for striking and gripping",
+  "colours": [
+   "tawny gold",
+   "jade",
+   "birch white"
+  ]
+ },
+ {
+  "id": "monk-boss-b",
+  "who": "Tall jade-skinned bamboo spirit, bending under blows, whipping back palms and regrowing.",
+  "member": "nature spirits",
+  "sex": "woman",
+  "people": "bamboo spirit",
+  "body": "slender",
+  "look": "Very tall and supple, smooth jade skin ringed at the joints like bamboo, pale gold eyes, long hair of narrow green bamboo leaves.",
+  "expression": "tranquil, faintly mocking",
+  "clothes": "Bodice of split pale gold bamboo laced with cord, narrow drifting green silks around her hips, open at both legs, bare feet.",
+  "weapon": "whip-fast open palms",
+  "colours": [
+   "bamboo green",
+   "jade",
+   "pale gold"
+  ]
+ }
+]
