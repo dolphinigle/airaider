@@ -184,6 +184,8 @@ All eight have a ceiling, 10 to 25% of the picture by Haiku: the prompt asked fo
 
 **Round 21, the feet points by job** (point 2306; `spots.py`, no room drawn): Haiku reads five finished rooms, three readings each, code takes the reading nearest the others. All 15 were usable; the points sit at the job's own things (launderer at the middle tub, bathers behind the bath's far rim, attendant at the towels). Without a limit on depth the Dormitory's people went back to 66 to 72% down and 55 to 71% size; with it they stay in front. Asked about shrinking from the EMPTY room it guesses (Laundry 100, 70 and 50%); asked with the people in view, five times: Laundry, Bathhouse, Library and Dormitory 100%, Kitchen 70% (60, 65, 70, 75, 100). Open: no Infirmary picture exists yet.
 
+**Round 22, numbered floor dots instead of coordinates** (point 2311): the designer saw the Librarian on the shelves. The paste was right to within 2%; dots drawn at round 21's points showed the points themselves on a shelf (Library), a tub, a stool and a table (Laundry), and round 21's own check had missed it. Now Haiku picks among dots it first called open floor: 8 of 33 in the Library, 12 in the Laundry, 24 in the Kitchen, 18 of 32 in the Bathhouse, 33 of 33 in the Dormitory. A close-up of the empty room under each of the 18 people: open floor for all. Sizes with the sprites in view: everyone at full size in all five rooms (the Kitchen read 100% three times, against 70% in round 21, where the people stood elsewhere). Haiku shrank the Dormitory's Maid to 85% at the same depth as the others; code now allows that only farther back.
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict
