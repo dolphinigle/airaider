@@ -13,7 +13,7 @@ How a room or a quest location is conceived: its principles, its table and its s
 3. **Things may stand anywhere, the middle of the floor included** (pt 2215). No empty strip is kept for the workers: once a room is drawn, a cheap vision read (Haiku) finds its five standing places, spread however the room allows (three left of a table, two right). Compose for two or three people, nearly every case.
    - **Workers may stand behind a piece** (pt 2219). A big piece in the middle, such as a planning table, goes on the room foreground layer, so a worker stands behind it. *Claude's:* such a piece is about waist high, and each standing place is marked in front or behind, since a worker whose sprite holds its own low prop needs a place in front.
    - **A room holds everyone the game puts there, not only its workers:** the next section (pts 2221, 2222).
-4. **The worker's sprite brings the props** (the anvil; pts 1835, 2213), so the room picture never draws them; the table lists them apart, for the units' `work`.
+4. **A standing place needs no prop of its own** (pts 1835, 2213, 2223): the worker's sprite brings what they work at (the anvil), and the table lists it apart, for the units' `work`. The room may still have such things as its own decoration: a spare anvil on the foreground of a Smithy, a desk in a Library.
 5. **Fights do not shape a room** (pt 2215). If raids turn out cramped among the furniture, they move to the corridors.
 6. **A tier grows the same room:** better made and fuller. The room itself shows its building's tier, because the facade shows the Gate's (pt 1838).
 7. **One seamless facade; the kind shows in its details** (pts 2213, 2216): the bays share one facade, in the materials of the Gate's tier, and a kind of building swaps small details on it, such as decorative pillars for Prestige. The rooms have no family look.
@@ -71,7 +71,7 @@ Built from `buildings.tsv` by E-0648 `build.py`: edit the source, never this tab
 
 #### Prestige
 
-| Building | The space | Its things | Who stands there | In the worker's sprite, never in the room |
+| Building | The space | Its things | Who stands there | What the worker's sprite brings |
 |---|---|---|---|---|
 | **Gate** (accepted picture, kept) | a gate passage, open at the back onto the road | the big arch with its raised portcullis, spear racks, travellers' packs, cart ruts in the paving | nobody stays: newcomers walk in up the road, and the quest squad (up to 3) comes home here, so the middle stays open | none |
 | **Library** | an aisle between tall bookshelves, running back to a window | a round reading table in the middle, a rolling ladder, a gallery of more books above, globes, a long green runner | 1 Librarian; 1 merc visiting on a break | writing desk, open books, candle |
@@ -87,7 +87,7 @@ Built from `buildings.tsv` by E-0648 `build.py`: edit the source, never this tab
 
 #### Gatherers
 
-| Building | The space | Its things | Who stands there | In the worker's sprite, never in the room |
+| Building | The space | Its things | Who stands there | What the worker's sprite brings |
 |---|---|---|---|---|
 | **Farm** (accepted picture, kept) | crop rows under a roof, open at the back onto the fields | the rows of green crops running out into the land, hanging onions, tools on the wall, a scarecrow, fruit trees | up to 5 Farmers | hoe, watering can, a patch of soil |
 | **Pasture** | a barn, its big doors open onto a hillside | the hayloft, heaped to the roof, sheep and goats in pens, hens, milk churns, a feed trough | up to 5 Herders | a sheep to shear, a goat to milk |
@@ -97,11 +97,11 @@ Built from `buildings.tsv` by E-0648 `build.py`: edit the source, never this tab
 
 #### Workshops
 
-| Building | The space | Its things | Who stands there | In the worker's sprite, never in the room |
+| Building | The space | Its things | Who stands there | What the worker's sprite brings |
 |---|---|---|---|---|
 | **Workshop** | a long timber shed, planks stored up in the rafters | a tall frame saw standing over a whole log, stacked boards, half-made chairs, rope coils, sawdust | up to 5 Carpenters | workbench, plane, vice |
 | **Tailor** | a cloth hall, long lengths of fabric hanging from the beams | a loom as wide as a bed, bolts of cloth on shelves, dress forms, dye vats, a mirror | up to 5 Tailors | a dress form and needle, a small table |
-| **Smithy** (accepted picture, kept) | a stone forge room | the forge under its iron hood, tool wall, coal box, water trough, a window | up to 5 Smiths | anvil, bellows, grindstone |
+| **Smithy** (accepted picture, kept) | a stone forge room | the forge under its iron hood, tool wall, coal box, water trough, a window, a spare anvil on a stump at the front | up to 5 Smiths | anvil, bellows, grindstone |
 | **Alchemy Lab** | a vaulted cellar full of pipework | a fat copper still, its coils crossing the ceiling, shelves of bottles, a crocodile skeleton, a fume hood | up to 5 Alchemists | a small table of flasks over a burner |
 | **Apothecary** | an old shop with a counter along the back | a wall of a hundred little drawers with a ladder, herbs hung from every beam, jars, brass scales, a leech tank | up to 5 Apothecaries | mortar and pestle on a stand |
 | **Kitchen** | a castle kitchen built round one huge hearth | the wall-wide hearth with its turning spits, copper pans by size, bread ovens, hams, a stone sink | up to 5 Cooks | a chopping table, a stew pot on a tripod |
@@ -113,7 +113,7 @@ Built from `buildings.tsv` by E-0648 `build.py`: edit the source, never this tab
 
 #### Morale
 
-| Building | The space | Its things | Who stands there | In the worker's sprite, never in the room |
+| Building | The space | Its things | Who stands there | What the worker's sprite brings |
 |---|---|---|---|---|
 | **Mess Hall** | a vaulted dining hall seen down its length | one long feast table down the middle, laid for everyone, benches, a serving hatch, company shields, bread baskets | 1 Server, 1 or 2 mercs at leisure | a serving cart, a soup tureen; the resting mercs' own things |
 | **Tavern** (accepted picture, new space) | a low taproom | a wall of huge casks, drinking nooks built into old barrels, a hearth, tankards on pegs | 1 Barkeep, 1 or 2 mercs at leisure | the end of a bar, a jug; the resting mercs' own things |
@@ -125,7 +125,7 @@ Built from `buildings.tsv` by E-0648 `build.py`: edit the source, never this tab
 
 #### Captives
 
-| Building | The space | Its things | Who stands there | In the worker's sprite, never in the room |
+| Building | The space | Its things | Who stands there | What the worker's sprite brings |
 |---|---|---|---|---|
 | **Prison** (accepted picture, new space) | a cell block with a second row of cells above | the barred fronts, straw behind them, an iron stair, a wall of keys, torches, a drain | 1 or 2 thralls resting, off duty | their own blanket or pack |
 | **Torture Chamber** (accepted picture, new space) | a round stone vault | a glowing coal pit in the middle under a ring of hanging chains, a rack, an iron cage, hung tools, a heavy bolted door | up to 3 Torturers; any more stand behind a thrall in its own room | a small brazier with irons |
@@ -139,7 +139,7 @@ Built from `buildings.tsv` by E-0648 `build.py`: edit the source, never this tab
 
 #### Quest and other
 
-| Building | The space | Its things | Who stands there | In the worker's sprite, never in the room |
+| Building | The space | Its things | Who stands there | What the worker's sprite brings |
 |---|---|---|---|---|
 | **War Room** | a panelled chamber hung with war banners | a huge map table in the middle with little armies on it, trophies, scroll chests, a war horn, a rack of spears | the quest's squad, up to 3, idle, behind and beside the table | none: they stand at rest in their own gear |
 | **Arsenal** | a thick-walled powder vault | racks of bottles and bombs up to the ceiling, powder kegs, rope, packed satchels, sand on the floor | nobody | none |

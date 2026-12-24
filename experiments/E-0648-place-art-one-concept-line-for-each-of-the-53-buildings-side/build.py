@@ -15,7 +15,7 @@ def mark(r): return '' if not r['accepted'] else ('accepted picture, kept' if r[
 # the core page's table
 md = []
 for k in KINDS:
-    md += [f'\n#### {k}\n', '| Building | The space | Its things | Who stands there | In the worker\'s sprite, never in the room |', '|---|---|---|---|---|']
+    md += [f'\n#### {k}\n', '| Building | The space | Its things | Who stands there | What the worker\'s sprite brings |', '|---|---|---|---|---|']
     for r in rows:
         if r['kind'] == k: md.append(f"| **{r['building']}**{' ('+mark(r)+')' if mark(r) else ''} | {r['space']} | {r['things']} | {r['workers']} | {r['sprite']} |")
 doc = R/'docs/design/place-art.md'; t = doc.read_text(); a, b = '<!-- table:start -->', '<!-- table:end -->'
