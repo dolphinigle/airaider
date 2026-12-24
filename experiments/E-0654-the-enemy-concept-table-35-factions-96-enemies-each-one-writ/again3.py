@@ -1,4 +1,4 @@
-"""slimes, constructs, demons and devils written again (D-1103 point 2315): "yes fix slimes, slime people should be few not the majority. yes fix constructs to be obvious machines. some muscular clockwork men also good. yes demons should be cooler. muscular demon monsters good too. devils: sure. go ahead"; "do the usual variety checks etc tooa fter that. again if you need inspiration do check our research reuslt" (E-0652 ideas/)
+"""slimes, constructs, demons and devils written again (D-1103 point 2326): "yes fix slimes, slime people should be few not the majority. yes fix constructs to be obvious machines. some muscular clockwork men also good. yes demons should be cooler. muscular demon monsters good too. devils: sure. go ahead"; "do the usual variety checks etc tooa fter that. again if you need inspiration do check our research reuslt" (E-0652 ideas/)
   python3 -B again3.py write|read|across FACTION...   Rows already drawn stay."""
 import collections, concurrent.futures as cf, glob, json, os, random, sys, faction as F, remake as K
 if 'member' not in K.KEYS: K.KEYS = K.KEYS + ['member']

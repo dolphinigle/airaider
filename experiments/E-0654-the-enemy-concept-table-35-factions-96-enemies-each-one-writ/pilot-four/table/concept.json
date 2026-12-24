@@ -1,0 +1,302 @@
+[
+ {
+  "id": "slimes-guardian-elite-a",
+  "faction": "Slimes",
+  "archetype": "Guardian",
+  "rank": "elite",
+  "who": "A violet slime wearing a wrecked war wagon, planting its iron-bound side across the line like a wall.",
+  "member": "slime-ridden hosts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Violet jelly filling a broken black oak wagon, bulging between the planks, four thick slime legs through the wheel hubs, one lilac eye under torn canvas",
+  "expression": "blank, unblinking glow",
+  "clothes": "",
+  "weapon": "iron-bound wagon side, splintered wagon pole for ramming",
+  "colours": [
+   "violet",
+   "steel grey",
+   "black"
+  ]
+ },
+ {
+  "id": "slimes-heavyweight-boss-a",
+  "faction": "Slimes",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "who": "A vast amber slime that wears a mammoth's skeleton, trampling ranks and sweeping them aside with its tusks.",
+  "member": "slime-ridden hosts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-high mammoth skeleton filled with glowing amber jelly, ribs showing dark through it, long dripping jelly trunk, huge curved ivory tusks, molten gold eye sockets",
+  "expression": "ancient, silent fury",
+  "clothes": "",
+  "weapon": "curved ivory tusks, crushing jelly trunk and feet",
+  "colours": [
+   "dark brown",
+   "amber",
+   "bone white"
+  ]
+ },
+ {
+  "id": "slimes-summoner-boss-a",
+  "faction": "Slimes",
+  "archetype": "Summoner",
+  "rank": "boss",
+  "who": "An amber slime queen who raises a court of jelly guards from the pool of her train.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "voluptuous",
+  "look": "Clear amber slime all through, tall and glowing, bubbles and swallowed rings circling a golden core, purple eyes, high coiled hair dripping, legs running into a wide pool",
+  "expression": "regal, imperious calm",
+  "clothes": "Tall gold crown half sunk in her hair, plunging gown of thicker amber slime, vast purple-edged train melting into the pool",
+  "weapon": "amber jelly guards with spears rising from her train",
+  "colours": [
+   "amber",
+   "royal purple",
+   "gold"
+  ]
+ },
+ {
+  "id": "constructs-frontline-mage-normal-a",
+  "faction": "Constructs",
+  "archetype": "Frontline Mage",
+  "rank": "normal",
+  "who": "Furnace-chested clockwork man who heats his broad sword in his own ribs, then charges.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "bara",
+  "look": "Hammered copper clockwork man, huge muscle-shaped plates, piston tendons, open rib cage full of fire, barred iron grille for a face, two exhaust pipes on his shoulders",
+  "expression": "fierce glow behind bars",
+  "clothes": "Soot-black iron hip guard on a heavy chain belt",
+  "weapon": "broad sword heated glowing orange",
+  "colours": [
+   "copper",
+   "furnace orange",
+   "soot black"
+  ]
+ },
+ {
+  "id": "constructs-sniper-boss-a",
+  "faction": "Constructs",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "who": "Huge walking observatory telescope that tracks one target and shoots iron spikes through its tube.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-high engraved brass telescope jutting from a slitted verdigris dome, six crablike legs, geared aiming rings, midnight blue lens like a giant eye",
+  "expression": "vast, unblinking stare",
+  "clothes": "",
+  "weapon": "telescope tube that shoots iron spikes",
+  "colours": [
+   "brass",
+   "midnight blue",
+   "verdigris green"
+  ]
+ },
+ {
+  "id": "constructs-rogue-normal-a",
+  "faction": "Constructs",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "who": "Music-box dancer who whirls through the line on needle feet with razor-edged fans.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "slender",
+  "look": "Slim ivory enamel plates with black seams, blank oval mask with two eye slits, pinned music drum turning in the open waist, needle-pointed feet",
+  "expression": "serene, empty mask",
+  "clothes": "Rose enamel bodice plate edged in brass, very short stiff skirt of pleated brass leaves",
+  "weapon": "two razor-edged brass folding fans",
+  "colours": [
+   "rose pink",
+   "brass",
+   "ivory"
+  ]
+ },
+ {
+  "id": "constructs-artillerist-elite-a",
+  "faction": "Constructs",
+  "archetype": "Artillerist",
+  "rank": "elite",
+  "who": "Three-necked iron hydra whose heads are ship's cannons, spraying grapeshot over the whole field.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wagon-sized gunmetal beast, low riveted tortoise body on four clawed legs, three jointed snaking necks ending in brass cannon muzzles with blue lamp eyes",
+  "expression": "three smoking, hungry muzzles",
+  "clothes": "",
+  "weapon": "three cannon heads firing grapeshot",
+  "colours": [
+   "gunmetal",
+   "brass",
+   "royal blue"
+  ]
+ },
+ {
+  "id": "demons-berserker-boss-a",
+  "faction": "Demons",
+  "archetype": "Berserker",
+  "rank": "boss",
+  "who": "Mammoth-skulled pit champion, big as a tower, who thrashes everything with a three-headed flail.",
+  "member": "demon brutes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Colossal blood-red giant of scarred muscle, bare mammoth skull for a head, one great curving tusk, one snapped short, fire blazing in the sockets",
+  "expression": "savage, head thrown back",
+  "clothes": "Great brass champion's belt, short black loincloth, black wraps around the fists",
+  "weapon": "Three-headed flail with spiked brass balls",
+  "colours": [
+   "blood red",
+   "brass",
+   "black"
+  ]
+ },
+ {
+  "id": "demons-hexer-boss-a",
+  "faction": "Demons",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "who": "Elk-skulled judge who reads sentences from an iron book, each word pressing fighters down.",
+  "member": "noble demons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Gaunt horror twice a man's height, elk skull face, wide black antlers hung with chains and iron weights, long ash-grey claws, ember-lit throat",
+  "expression": "pitiless, empty-eyed stare",
+  "clothes": "Trailing crimson judge's robe split open over bare glowing ribs, thick brass chain of office",
+  "weapon": "Huge iron book with burning pages",
+  "colours": [
+   "crimson",
+   "iron grey",
+   "brass"
+  ]
+ },
+ {
+  "id": "demons-support-mage-boss-a",
+  "faction": "Demons",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "who": "Magnificent royal consort who draws fire from his glowing chest and feeds it to allies.",
+  "member": "succubi and incubi",
+  "sex": "man",
+  "people": "incubus",
+  "body": "bara",
+  "look": "Golden-brown muscular giant, ember heart blazing through his chest, four white feathered wings with burning tips, ivory horns circling like a crown, long white hair, tail",
+  "expression": "smouldering, inviting gaze",
+  "clothes": "Broad gold collar, fine jewelled body chains, narrow white silk loincloth on a gold belt",
+  "weapon": "Ribbons of ember fire drawn from his chest",
+  "colours": [
+   "gold",
+   "ember",
+   "white"
+  ]
+ },
+ {
+  "id": "demons-rogue-normal-b",
+  "faction": "Demons",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "who": "Succubus who slips in close as a kiss and stabs with two long hairpins.",
+  "member": "succubi and incubi",
+  "sex": "woman",
+  "people": "succubus",
+  "body": "slender",
+  "look": "Slim rose-red body on black goat legs, bat wings folded like a cloak, swept-back horns, tumbling black hair, solid pink eyes, long spade-tipped tail",
+  "expression": "inviting, half-lidded",
+  "clothes": "Black silk bandeau, tiny black hip wrap knotted with gold thread, gold rings around her horns and tail",
+  "weapon": "Two long sharp gold hairpins",
+  "colours": [
+   "rose red",
+   "black",
+   "gold"
+  ]
+ },
+ {
+  "id": "devils-heavyweight-boss-a",
+  "faction": "Devils",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "who": "Goat-headed giant gatekeeper of the pit who swings the gate's enormous iron key like a club",
+  "member": "pit devils",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Towering giant, black goat's head, vast spiralling horns, blood-red muscle, shaggy hooved legs, a keyhole through his chest blazing with furnace light",
+  "expression": "blank, terrible stare",
+  "clothes": "Iron door hinges bolted along both shoulders, wide bronze belt, heavy black loincloth, thick chains hanging from the wrists",
+  "weapon": "tree-long iron key with jagged red-hot teeth",
+  "colours": [
+   "blood red",
+   "iron black",
+   "bronze"
+  ]
+ },
+ {
+  "id": "devils-hexer-boss-a",
+  "faction": "Devils",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "who": "The Infernal Auctioneer, archdevil who rings a handbell and sells off his enemies' strength and courage",
+  "member": "archdevils",
+  "sex": "man",
+  "people": "devil",
+  "body": "mature",
+  "look": "Tall, commanding devil, wine-red skin, lined handsome face, waxed white moustache and pointed beard, huge spiral horns hung with gold rings, burning gold eyes",
+  "expression": "greedy showman's grin",
+  "clothes": "Sweeping gold brocade coat with towering black silk collar, wine waistcoat, black breeches, numbered parchment lot tags dangling from every button",
+  "weapon": "gold handbell and a fan of glowing lot tags",
+  "colours": [
+   "gold",
+   "wine",
+   "ivory"
+  ]
+ },
+ {
+  "id": "devils-balanced-fighter-elite-a",
+  "faction": "Devils",
+  "archetype": "Balanced Fighter",
+  "rank": "elite",
+  "who": "Contract-bound Southern general whose chains of glowing ink haul him upright each time he falls",
+  "member": "the bound",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Tall, broad-shouldered mortal, dark brown skin, close-cropped greying hair, short beard, chains of glowing red ink rising from his wrists and shoulders",
+  "expression": "proud, exhausted defiance",
+  "clothes": "Battered gold breastplate with a parchment contract nailed across it, torn scarlet general's cape, white pleated kilt, tall sandals",
+  "weapon": "heavy curved sabre and small round gold shield",
+  "colours": [
+   "scarlet",
+   "polished silver",
+   "teal"
+  ]
+ },
+ {
+  "id": "devils-sniper-normal-b",
+  "faction": "Devils",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "who": "One-eyed imp lookout who hovers far back and fires a musket twice her length",
+  "member": "imps",
+  "sex": "woman",
+  "people": "imp",
+  "body": "slender",
+  "look": "Small orange-red imp, one enormous amber eye filling half her weathered face, crooked little horns, frizzy black hair, whirring bat wings, long looped tail",
+  "expression": "unblinking, tongue between teeth",
+  "clothes": "Black tricorne jammed between her horns, black jerkin buttoned to the chin, brown breeches, powder horn at the hip",
+  "weapon": "very long flintlock musket, tail steadying the barrel",
+  "colours": [
+   "black",
+   "walnut brown",
+   "orange red"
+  ]
+ }
+]

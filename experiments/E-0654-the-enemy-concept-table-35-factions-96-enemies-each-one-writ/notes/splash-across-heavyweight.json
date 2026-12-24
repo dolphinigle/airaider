@@ -1,0 +1,92 @@
+[
+ {
+  "id": "cultists/heavyweight-normal-a",
+  "like": "bandits/heavyweight-normal-a",
+  "wrong": "Same bored, heavy-lidded man with a long-hafted weapon laid across both shoulders.",
+  "instead": "He hacks the long poleaxe down through an ox-pen rail at the viewer, splinters flying, eyes cold."
+ },
+ {
+  "id": "dragon-throne/heavyweight-normal-a",
+  "like": "bandits/heavyweight-normal-a",
+  "wrong": "Same way-blocking man with a long hammer across his shoulders and a bored, heavy-eyed stare.",
+  "instead": "He rams the bronze maul's dented head straight at the viewer, beard flying, shouting."
+ },
+ {
+  "id": "dragon-throne/heavyweight-elite-a",
+  "like": "northern-jarldom/heavyweight-boss-a",
+  "wrong": "Same still, broad warrior holding a greatsword upright before his face, calmly watching in snow.",
+  "instead": "He drives the square-tipped greatsword down in one diagonal stroke, snow whirling, pale eyes on the viewer."
+ },
+ {
+  "id": "constructs/heavyweight-boss-b",
+  "like": "dragon-throne/heavyweight-boss-b",
+  "wrong": "Same slow walk at dusk, dragging an enormous greatsword behind in a trail of sparks.",
+  "instead": "He wrenches the notched greatsword up out of a split cart, wreckage flying, helm blazing at the viewer."
+ },
+ {
+  "id": "inquisitors/heavyweight-normal-a",
+  "like": "soldiers/heavyweight-normal-a",
+  "wrong": "Same straining man bringing a long post maul down from overhead, on a hill with wooden posts.",
+  "instead": "He kicks a loosened post toward the viewer, long post maul drawn low behind him, teeth bared."
+ },
+ {
+  "id": "inquisitors/heavyweight-boss-b",
+  "like": "bandits/heavyweight-elite-b",
+  "wrong": "Same fierce woman whirling a heavy black iron weight overhead on a thick chain.",
+  "instead": "She hurls the wrecking ball low through the rubble at the viewer, chain snapping taut, scowling."
+ },
+ {
+  "id": "orc-horde/heavyweight-normal-a",
+  "like": "zombies/heavyweight-elite-a",
+  "wrong": "Same bulky orc heaving a long two-handed hammer high overhead, about to drop it.",
+  "instead": "He shoulders forward belly first, black maul swinging up from below at the viewer, scowling."
+ },
+ {
+  "id": "northern-jarldom/heavyweight-normal-a",
+  "like": "eastern-empire/heavyweight-normal-a",
+  "wrong": "Same grim guardsman twisted back with a long broad-bladed axe drawn behind him.",
+  "instead": "He hooks the Dane axe over a shield rim and drags it down, glaring past it."
+ },
+ {
+  "id": "greenskins/heavyweight-elite-a",
+  "like": "demons/heavyweight-normal-a",
+  "wrong": "Same huge brute sweeping a studded tree trunk in a low arc, bellowing open-mouthed.",
+  "instead": "He slams the stone-studded trunk straight down, heather and earth bursting up, glaring over it at the viewer."
+ },
+ {
+  "id": "gargoyles/heavyweight-elite-b",
+  "like": "dragon-throne/heavyweight-boss-a",
+  "wrong": "Same smith in a forge bringing an anvil-sized hammer down from overhead.",
+  "instead": "He strides through scattering coals, bronze sledgehammer swinging low from one side, blank eyes on the viewer."
+ },
+ {
+  "id": "plants/heavyweight-elite-a",
+  "like": "dragons/heavyweight-normal-a",
+  "wrong": "Same low, heavy beast turned away, club tail cocked high, looking back at the viewer.",
+  "instead": "It whips its body round, the spiked burr sweeping low at the viewer through flying leaves."
+ },
+ {
+  "id": "spirits/heavyweight-boss-b",
+  "like": "gargoyles/heavyweight-boss-a",
+  "wrong": "Same stone elephant shape holding one huge foot over the viewer, tusks lowered, staring down.",
+  "instead": "It wrenches its stone tusks sideways through the frozen ground, ice slabs flying at the viewer."
+ },
+ {
+  "id": "slimes/heavyweight-normal-b",
+  "like": "golems/heavyweight-normal-b",
+  "wrong": "Same squat mud figure with one huge fist pounded into the ground, the other raised high.",
+  "instead": "It flings one cobble-studded fist straight at the viewer on a stretching mud arm, pouting furiously."
+ },
+ {
+  "id": "golems/heavyweight-boss-b",
+  "like": "celestials/heavyweight-elite-a",
+  "wrong": "Same huge bull charging head-on with horns lowered and nostrils steaming or smoking.",
+  "instead": "It bursts sideways through the city wall, iron head tossing stones aside, one smouldering eye on the viewer."
+ },
+ {
+  "id": "zombies/heavyweight-elite-b",
+  "like": "celestials/heavyweight-elite-a",
+  "wrong": "Same heavy horned bull shape charging head-on at the viewer, head down, horns first.",
+  "instead": "It heaves up out of the flooded furrows, one horn hooking upward, mud and plough chains streaming."
+ }
+]

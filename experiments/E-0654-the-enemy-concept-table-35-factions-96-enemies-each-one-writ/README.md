@@ -42,10 +42,13 @@ Then once over all: `across` (20 calls, one a role) finds the same enemy under t
 
 - **Eldritch, plants and thralls once more** (point 2313): `again.py`, `mend2.py` (rows before in `notes/before2-*.json`; rows already drawn stay). What frightens in Darkest Dungeon is that the body still shows what it was (a pig with a human skull, the possessed soldiers, the captain's crew); ours had been elegant sea life. Examples in the brief came back as rows (three bishops with flower heads, four stags, three lighthouses): nine rows replaced. Haiku on the 14 new splashes (`PILOT=pilot-again`): eldritch and plants "scary" or "majestic", never human; the four thralls "under a spell", 6 to 9 of 10 not in control of themselves (`spell.py`). Kept now: 63.
 
+- **Slimes, constructs, demons and devils again** (point 2326): `again3.py` (rows before in `notes/before2-*.json`), then `overlap.py` for the six factions rewritten since the first reading across. Counts now: slime people 12 of 96, demon monsters 58, archdevils 18. Haiku on the 15 new splashes and sheets (`PILOT=pilot-four`): none a person in costume, no broken anatomy, all sheets four over three with nothing cut off. Kept now: 78.
+- **Table 2 for all 3,360** (point 2326): `splashes.py write`, `read`, `across`, `rules`; brief `splash-brief.md` -> `splash/ID.json`. Opus low, one call a faction (96 rows, 90 to 150 s, four at once), about half an hour in all. Drawn enemies keep their pose. The readers named 110 rows inside factions and 185 across them (fencers with a point at the throat, war cries, the same crouch behind a shield); all but the drawn were written again. 51% big movement. **Older rules slip when a brief leaves them out:** 39 rows with riders, too many smiles or blood from a wound, found by `rules`, now in the brief.
+
 ## Verdict
 
 Yes. One writer that plans the whole faction, a reader for sense, then one reading across all factions gives a table that makes sense and rarely repeats. Twenty picked at random were taken through tables 2 to 4 and drawn (`twenty.py`, `pilot/`): [Enemy concepts](https://claude.ai/artifact/NFVMaoMWfQ9SuTRMByR2hh). Haiku (`see.py`): no wrong limbs, no second people, all 20 sheets hold seven pictures with nothing cut off and every attack to the right; one sheet was drawn again (a torn skirt showed too much); on two splashes (the ghost attendant, the lantern-shark dancer) it saw no threat in the pose. After three rounds of their corrections (above) the designer accepted the samples (point 2314).
 
 ## Next
 
-Tables 2 to 4 for the whole set, then drawing, on the designer's word.
+Tables 3 and 4 for the whole set, then drawing, on the designer's word.

@@ -1,0 +1,578 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "pose": "He blocks the way behind his round shield, bearded axe raised over its rim, giving the viewer a flat, unwelcoming stare.",
+  "movement": false,
+  "place": "late evening, torchlit oak doorway of a great mead hall"
+ },
+ {
+  "id": "guardian-normal-b",
+  "pose": "She crouches low behind her painted round shield, short spear levelled at the viewer, teeth gritted, eyes level over the rim.",
+  "movement": false,
+  "place": "cold morning fog, trampled meadow beside a low stone wall"
+ },
+ {
+  "id": "guardian-elite-a",
+  "pose": "He charges shoulder-first behind one shield, the spiked shield swung back to strike, scowling over the rim at the viewer.",
+  "movement": true,
+  "place": "noon, light snow, broad plank bridge over a frozen stream"
+ },
+ {
+  "id": "guardian-elite-b",
+  "pose": "She leans out from behind the red dragon figurehead, hand axe cocked back, jaw thrust stubbornly forward, glaring at the viewer.",
+  "movement": false,
+  "place": "overcast afternoon, shingle beach with a wrecked longship"
+ },
+ {
+  "id": "guardian-boss-a",
+  "pose": "He stands upright and immovable, gilded shield at his side, broad sword pointed at the viewer, with a calm, commanding glare.",
+  "movement": false,
+  "place": "golden sunset, clear sky, wide stone steps of the Jarl's hall"
+ },
+ {
+  "id": "guardian-boss-b",
+  "pose": "She rests her silver mace on top of the tall whalebone shield, looking down at the viewer, proud and icy.",
+  "movement": false,
+  "place": "bright winter noon, snowy rampart of a timber fort"
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "pose": "He bends into a wide, low sweep, the long Dane axe scything just above the ground, squinting grimly at the viewer.",
+  "movement": true,
+  "place": "early morning, thin mist, felled pine clearing with split logs"
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "pose": "She smashes the oak maul down through flying planks, snorting with effort, her eyes fixed on the viewer.",
+  "movement": true,
+  "place": "hot clear afternoon, shipyard beside a half-built longship hull"
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "pose": "He whirls the rusted ship's anchor overhead on its short chain, cheeks puffed, bellowing down at the viewer.",
+  "movement": true,
+  "place": "stormy dusk, heavy rain, long wooden harbour pier"
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "pose": "She walks slowly toward the viewer, the long flensing blade trailing behind her, her gaze cold and unhurried.",
+  "movement": false,
+  "place": "pale dawn, light sleet, whaling beach with giant rib bones"
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "pose": "He lifts the glowing greatsword upright before his face, staring past the blade at the viewer with quiet, absolute confidence.",
+  "movement": false,
+  "place": "moonlit night, clear sky, ring of standing stones in snow"
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "pose": "She towers over the viewer, the great iron hammer slung across her shoulders, chin raised, looking haughtily down.",
+  "movement": false,
+  "place": "windy noon, cracked frozen lake below dark cliffs"
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "pose": "He leaps down at the viewer, boarding axe high and buckler out in front, screaming a wild-eyed battle yell.",
+  "movement": true,
+  "place": "grey morning, sea spray, open deck of a wooden longship"
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "pose": "She circles the viewer sidelong, blue shield close to her body, straight sword held low, watching with steady, narrowed eyes.",
+  "movement": false,
+  "place": "overcast noon, muddy training yard inside a wooden palisade"
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "pose": "He hooks the bearded axe forward as if tearing away a shield, seax drawn back to thrust, eyeing the viewer sternly.",
+  "movement": true,
+  "place": "evening, lantern-lit weapon hall with racks of spears"
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "pose": "She vaults through the air on her upright hewing spear, long legs swinging at the viewer, with an eager, hungry stare.",
+  "movement": true,
+  "place": "bright windy morning, stone river quay with moored boats"
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "pose": "He strides at the viewer, bear cloak flying, gold-hilted longsword sweeping down across him, with a fierce, lordly roar.",
+  "movement": true,
+  "place": "red sunrise, light snow, battlefield strewn with broken shields"
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "pose": "She beckons the viewer with the small axe, boarding sabre lying on her shoulder, with an arrogant, half-lidded look.",
+  "movement": false,
+  "place": "late golden afternoon, sea breeze, high stern of a great longship"
+ },
+ {
+  "id": "berserker-normal-a",
+  "pose": "He clashes both iron hand axes together before his bare chest, sparks flying, biting down on the leather strap, eyes bulging at the viewer.",
+  "movement": true,
+  "place": "cold dawn, drifting smoke, burnt field of barley stubble"
+ },
+ {
+  "id": "berserker-normal-b",
+  "pose": "She heaves the broad axe back behind her head for a killing chop, screaming furiously at the viewer.",
+  "movement": true,
+  "place": "rainy noon, muddy village lane between turf houses"
+ },
+ {
+  "id": "berserker-elite-a",
+  "pose": "He staggers forward, mead flying from his beard, studded bench-leg club swinging loosely, roaring drunkenly at the viewer.",
+  "movement": true,
+  "place": "midnight, firelit mead hall with overturned benches"
+ },
+ {
+  "id": "berserker-elite-b",
+  "pose": "She scuttles in bent almost to the ground, both long seaxes spread wide, grinning madly up at the viewer.",
+  "movement": true,
+  "place": "foggy dusk, dark oak forest with twisted roots"
+ },
+ {
+  "id": "berserker-boss-a",
+  "pose": "He swings the huge carved oak hall-pillar round in both arms, roaring with savage fury straight at the viewer.",
+  "movement": true,
+  "place": "At grey dawn, in blowing snow, before a burning timber mead hall."
+ },
+ {
+  "id": "berserker-boss-b",
+  "pose": "She swings the huge broadsword in a full circle, scarlet hair flying, head thrown back, shouting with blazing eyes at the viewer.",
+  "movement": true,
+  "place": "blazing sunset, strong wind, hilltop with old burial mounds"
+ },
+ {
+  "id": "sniper-normal-a",
+  "pose": "He hangs out sideways from his climbing straps, long yew bow drawn down at the viewer, one eye shut, focused.",
+  "movement": false,
+  "place": "windy morning, mast top of a longship above the sea"
+ },
+ {
+  "id": "sniper-normal-b",
+  "pose": "She bursts up out of deep snow, powder pouring off her white hood, cloth-wrapped crossbow swinging toward the viewer, breath held.",
+  "movement": true,
+  "place": "blue winter dawn, falling snow, deep drifts beside a birch wood"
+ },
+ {
+  "id": "sniper-elite-a",
+  "pose": "He rams a ball down the barrel of his very long upright flintlock, patient, unblinking eyes never leaving the viewer.",
+  "movement": false,
+  "place": "white noon haze, sea ice with a ridge of broken slabs"
+ },
+ {
+  "id": "sniper-elite-b",
+  "pose": "She turns her head toward the viewer, antler bow half raised with an arrow nocked, in cool, sidelong appraisal.",
+  "movement": false,
+  "place": "clear autumn afternoon, mossy pine forest with a fallen trunk"
+ },
+ {
+  "id": "sniper-boss-a",
+  "pose": "He wrenches a long iron shaft out of a shattered shield, giant bow in his other hand, glowering one-eyed at the viewer.",
+  "movement": true,
+  "place": "overcast dusk, bare windy ridge with a row of stone cairns"
+ },
+ {
+  "id": "sniper-boss-b",
+  "pose": "She kneels behind the huge rune-carved crossbow, sighting along its glowing bolt at the viewer, absorbed, lips pursed.",
+  "movement": false,
+  "place": "evening, stone rune workshop with tall carved slabs"
+ },
+ {
+  "id": "shooter-normal-a",
+  "pose": "He runs sideways past the viewer, snatching an arrow from his hip quiver, short bow ready, with a quick, alert glance.",
+  "movement": true,
+  "place": "sunny noon, pebbled cove with beached rowing boats"
+ },
+ {
+  "id": "shooter-normal-b",
+  "pose": "She looses an arrow high over the viewer's head, counting under her breath, brisk eyes fixed on the viewer.",
+  "movement": false,
+  "place": "grey morning drizzle, grassy earth bank behind sharpened stakes"
+ },
+ {
+  "id": "shooter-elite-a",
+  "pose": "He fires one flintlock pistol in a burst of smoke, the other levelled at the viewer, in reckless, wide-eyed glee.",
+  "movement": true,
+  "place": "night, lamplit ship's hold stacked with barrels"
+ },
+ {
+  "id": "shooter-elite-b",
+  "pose": "She faces the viewer, white bow tipped flat, one arrow just loosed, three more between her red fingertips, in sharp, breathless focus.",
+  "movement": false,
+  "place": "clear cold morning, snowy archery field with straw targets"
+ },
+ {
+  "id": "shooter-boss-a",
+  "pose": "He bounds forward in mid-stride, plucking an arrow from his forearm shield, gilded bow in hand, giving the viewer a daring look.",
+  "movement": true,
+  "place": "sparkling clear noon, row of longship oars above calm blue water"
+ },
+ {
+  "id": "shooter-boss-b",
+  "pose": "She holds a flaming arrow at half draw beside her face, firelight on her wicked, crooked smirk, eyes on the viewer.",
+  "movement": false,
+  "place": "clear midnight, burning harbour with wooden storehouses"
+ },
+ {
+  "id": "thrower-normal-a",
+  "pose": "He leans back to hurl a light spear, shield arm stretched at the viewer, snarling as he aims along it.",
+  "movement": false,
+  "place": "windy afternoon, sea cliff path with yellow grass"
+ },
+ {
+  "id": "thrower-normal-b",
+  "pose": "She twists sharply and whips a small throwing axe sidearm at the viewer, belt full of more, head tilted, with a cocky stare.",
+  "movement": true,
+  "place": "warm clear evening, alehouse yard with stacked barrels"
+ },
+ {
+  "id": "thrower-elite-a",
+  "pose": "He bends far forward, the barbed harpoon just hurled down at the viewer, rope racing out behind it, dour, jaw set.",
+  "movement": true,
+  "place": "cold grey dawn, rolling waves, bow of an open whaleboat"
+ },
+ {
+  "id": "thrower-elite-b",
+  "pose": "She opens a fan of silver-hilted seaxes beside her face and gives the viewer a disdainful, bored look.",
+  "movement": false,
+  "place": "night, candlelit games hall with carved wooden pillars"
+ },
+ {
+  "id": "thrower-boss-a",
+  "pose": "He crouches like a shot-putter, iron-ringed millstone balanced on one huge palm against his neck, growling red-faced at the viewer.",
+  "movement": false,
+  "place": "dry dusty noon, rocky quarry with cut stone blocks"
+ },
+ {
+  "id": "thrower-boss-b",
+  "pose": "She stands tall with a great gilded spear raised to cast down at the viewer, her stare serene and merciless.",
+  "movement": false,
+  "place": "radiant clear sunrise, snowy mountain pass above the clouds"
+ },
+ {
+  "id": "artillerist-normal-a",
+  "pose": "He braces the bronze swivel gun at his hip as it blasts scrap iron past the viewer, wincing at the bang.",
+  "movement": true,
+  "place": "overcast afternoon, low wooden fort wall above a harbour"
+ },
+ {
+  "id": "artillerist-normal-b",
+  "pose": "She cranks the wide arbalest back, its five bolts facing the viewer, biting her lip impatiently and glaring up.",
+  "movement": false,
+  "place": "rainy morning, muddy riverbank beside a rope ferry"
+ },
+ {
+  "id": "artillerist-elite-a",
+  "pose": "He swings the wide-mouthed whale gun round until its muzzle gapes at the viewer, with a hard, lopsided sneer.",
+  "movement": false,
+  "place": "foggy night, lamplit whaling wharf with hanging hooks and tubs"
+ },
+ {
+  "id": "artillerist-elite-b",
+  "pose": "She holds a hissing iron shell up beside the stout hand mortar, deadpan, squinting one eye at the viewer.",
+  "movement": false,
+  "place": "snowy dusk, siege trench lined with wicker baskets"
+ },
+ {
+  "id": "artillerist-boss-a",
+  "pose": "He stands astride the dragon-prowed ballista aimed at the viewer, one arm flung forward, imperiously shouting the order.",
+  "movement": false,
+  "place": "stormy sunset, broad ramp of a stone sea fort"
+ },
+ {
+  "id": "artillerist-boss-b",
+  "pose": "She raises the huge curling bronze war horn toward the viewer, drawing a deep breath, her eyes solemn above it.",
+  "movement": false,
+  "place": "icy clear dawn, high stone balcony over a deep fjord"
+ },
+ {
+  "id": "hexer-normal-a",
+  "pose": "He bows mockingly low, the bone-hung staff shaken out to one side, smirking slyly up at the viewer.",
+  "movement": false,
+  "place": "cloudy evening, village square with a stone well"
+ },
+ {
+  "id": "hexer-normal-b",
+  "pose": "She flings a spread of glowing bone slips at the viewer, following their flight with narrow-eyed concentration.",
+  "movement": true,
+  "place": "cold clear morning, frosty bog with a plank path"
+ },
+ {
+  "id": "hexer-elite-a",
+  "pose": "He tilts the long pole down until the glowing horse skull faces the viewer, staring beside it with cold, unblinking contempt.",
+  "movement": false,
+  "place": "moonless night, thin fog, bare heath with a crooked fence"
+ },
+ {
+  "id": "hexer-elite-b",
+  "pose": "She pulls a knot tight in the glowing red cord stretched before her, watching the viewer with heavy-lidded, cruel patience.",
+  "movement": false,
+  "place": "deep night, hearthlit weaving hut with hanging wool"
+ },
+ {
+  "id": "hexer-boss-a",
+  "pose": "He stretches an open hand at the viewer to pass sentence, rune-cut staff upright beside him, with grave, merciless judgement.",
+  "movement": false,
+  "place": "overcast noon, grassy law hill with a circle of flat stones"
+ },
+ {
+  "id": "hexer-boss-b",
+  "pose": "She lets the silver spindle drop, glowing violet thread winding toward the viewer, watching with calm, distant menace.",
+  "movement": false,
+  "place": "clear starlit night, roots of a giant ash tree"
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "pose": "He pounds the broad hide drum with the bone beater, thunder rippling outward, roaring aloud at the viewer.",
+  "movement": true,
+  "place": "dusk, thunderstorm, bare hilltop with a wooden beacon"
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "pose": "She sweeps the ash staff across her body, hailstones streaming after it toward the viewer, with a stormy glare.",
+  "movement": true,
+  "place": "dark afternoon, hailstorm, flattened wheat field"
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "pose": "He casts a handful of glowing rune-stones low across the ground, frost spikes bursting up, frowning sharply at the viewer.",
+  "movement": true,
+  "place": "blue twilight, hard frost, paved courtyard of a ruined temple"
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "pose": "She slings a wave of glowing embers from the long-handled fire-bowl at the viewer, fierce, teeth gritted.",
+  "movement": true,
+  "place": "late night, great hall kitchen with a roaring stone hearth"
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "pose": "He raises the boulder-headed staff in both fists to strike the ground, scowling thunderously down at the viewer.",
+  "movement": true,
+  "place": "white noon, blowing snow, steep mountain slope below an ice wall"
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "pose": "She draws both raised hands downward, curtains of green sky-fire falling around her, with a rapt, eerie stare at the viewer.",
+  "movement": false,
+  "place": "clear winter night, wide snowfield with black rocks"
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "pose": "He sings mid-note, the burning ash spear floating above his open palm, taking aim along it at the viewer.",
+  "movement": false,
+  "place": "windy evening, roofless stone hall overgrown with ivy"
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "pose": "She levels the forked antler wand at arm's length, red light crackling, one eye squinting defiantly at the viewer.",
+  "movement": false,
+  "place": "misty morning, stepping stones across a shallow stream"
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "pose": "He thrusts the short iron hammer skyward as lightning strikes it, turning a proud, blazing glare on the viewer.",
+  "movement": false,
+  "place": "black night, heavy rain, sea rock above crashing waves"
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "pose": "She holds the glowing sunstone before one eye, a thin golden beam slanting past the viewer, with a cool, measuring squint.",
+  "movement": false,
+  "place": "clear bright noon, sandy island shore with a stone cairn"
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "pose": "He hammers the great chisel into a giant burning rune hanging in the air, brooding at the viewer with absolute certainty.",
+  "movement": true,
+  "place": "night, vast smithy cave with glowing forge pits"
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "pose": "She points the narwhal-tusk staff lazily at the viewer, a blue ice comet hanging above her, with haughty, freezing disdain.",
+  "movement": false,
+  "place": "cold moonlit night, clear sky, edge of a blue glacier"
+ },
+ {
+  "id": "frontline-mage-normal-a",
+  "pose": "He cuts upward with the frost-coated sword, leaving an arc of rime, jaw set grimly, eyes on the viewer.",
+  "movement": true,
+  "place": "frosty early morning, snow-covered graveyard with carved stones"
+ },
+ {
+  "id": "frontline-mage-normal-b",
+  "pose": "She rushes in with the coal-hot axe chopping sideways, sparks trailing, snarling a battle cry at the viewer.",
+  "movement": true,
+  "place": "smoky dusk, broken timber gate of a burning village"
+ },
+ {
+  "id": "frontline-mage-elite-a",
+  "pose": "He rises from a crouch, hooked glaive held across him, black seawater coiling round it, his hungry, lowered stare on the viewer.",
+  "movement": false,
+  "place": "moonlit night, low tide, sea cave with wet black rocks"
+ },
+ {
+  "id": "frontline-mage-elite-b",
+  "pose": "She slides in low on one knee, both rune-carved seaxes slashing the same way, snowy wind streaming, icy eyes on the viewer.",
+  "movement": true,
+  "place": "snowy evening, frozen pond ringed with willow trees"
+ },
+ {
+  "id": "frontline-mage-boss-a",
+  "pose": "He stands over his buried glacier axe, ice spreading from the blade toward the viewer, with a silent, crushing glower.",
+  "movement": false,
+  "place": "dim winter afternoon, heavy snow, ruined stone bridge"
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "pose": "She dives from above with the winged spear thrust at the viewer, lightning cracking, in an exultant battle shout.",
+  "movement": true,
+  "place": "stormy noon, dark clouds, roof of a high stone tower"
+ },
+ {
+  "id": "support-mage-normal-a",
+  "pose": "He arches back, blowing a piercing blast on the long bone flute, golden light shells bursting at the viewer, his sidelong glare alert.",
+  "movement": true,
+  "place": "red early dawn, low mist, sunken dirt road between heather banks"
+ },
+ {
+  "id": "support-mage-normal-b",
+  "pose": "She thrusts the spear-tipped raven banner forward at the viewer, blue threads glowing, with a stubborn, rallying shout.",
+  "movement": true,
+  "place": "windy dawn, low green hill beside a wooden stockade"
+ },
+ {
+  "id": "support-mage-elite-a",
+  "pose": "He swings the long iron ladle at the viewer, glowing mead splashing in an arc, with a loud, wicked grin.",
+  "movement": true,
+  "place": "evening, brewing cellar with huge oak casks"
+ },
+ {
+  "id": "support-mage-elite-b",
+  "pose": "She hammers the war drum, both carved sticks flying, leaning toward the viewer and singing at full voice.",
+  "movement": true,
+  "place": "torchlit night, light snow, war camp of hide tents"
+ },
+ {
+  "id": "support-mage-boss-a",
+  "pose": "He sweeps a hand across the golden harp, strings blazing, his commanding gaze on the viewer in mid-verse.",
+  "movement": false,
+  "place": "late night, feast hall with a long fire pit"
+ },
+ {
+  "id": "support-mage-boss-b",
+  "pose": "She raises a palm to halt the viewer, glowing gold arm rings circling her, in composed, queenly warning.",
+  "movement": false,
+  "place": "candlelit evening, Jarl's high seat room hung with tapestries"
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "pose": "He lunges in hunched, both glowing red palms reaching for the viewer's face, teeth bared, feral.",
+  "movement": true,
+  "place": "misty night, forest clearing with a small bonfire"
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "pose": "She sways, swinging two smouldering juniper bundles in slow loops, smoke curling at the viewer, with dreamy, half-lidded threat.",
+  "movement": true,
+  "place": "still grey evening, juniper moor with low rocks"
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "pose": "He holds the red-burning stave out toward the viewer, carving knife pressed to its last cut, with a flat, pitiless stare.",
+  "movement": false,
+  "place": "snowy night, lone log cabin under tall spruces"
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "pose": "She hunches low over the open iron lantern, blue corpse-lights swarming up around her, lifting a hollow, inviting gaze to the viewer.",
+  "movement": false,
+  "place": "foggy midnight, sunken stone burial chamber with a fallen roof"
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "pose": "He lifts the wide bronze bowl high, glowing red runes streaming down toward the viewer, solemn, lips parted.",
+  "movement": false,
+  "place": "red dusk, still air, stone altar among bare trees"
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "pose": "She stands utterly still behind her iron staff, its red rune burning, her unblinking, death-cold stare fixed on the viewer.",
+  "movement": false,
+  "place": "pale moonlight, ground mist, field of leaning grave posts"
+ },
+ {
+  "id": "animal-master-normal-a",
+  "pose": "He lets the chain slip as his snarling wolverine springs at the viewer, spiked goad raised, twitchy and sneering at the viewer.",
+  "movement": true,
+  "place": "drizzly afternoon, muddy kennel yard with log cages"
+ },
+ {
+  "id": "animal-master-normal-b",
+  "pose": "She whistles through two fingers, eyes on the viewer, as her iron-tusked war boar bursts past her at full charge.",
+  "movement": true,
+  "place": "sunny autumn morning, beech wood with trampled leaves"
+ },
+ {
+  "id": "animal-master-elite-a",
+  "pose": "He runs beside the charging iron-plated musk ox, long pole steering it at the viewer, bellowing furiously.",
+  "movement": true,
+  "place": "windy noon, blowing snow, open treeless plain"
+ },
+ {
+  "id": "animal-master-elite-b",
+  "pose": "She points the bone whistle at the viewer, black ravens streaming past her, head tilted in a birdlike stare.",
+  "movement": false,
+  "place": "grey evening, light wind, dead oak on a rocky hill"
+ },
+ {
+  "id": "animal-master-boss-a",
+  "pose": "He crouches beside his huge armoured snow bear, iron claws spread, both facing the viewer with a low, warning growl.",
+  "movement": false,
+  "place": "cold blue dusk, snowfall, wide mouth of an ice cave"
+ },
+ {
+  "id": "animal-master-boss-b",
+  "pose": "She strides at the viewer, chin raised, imperious, bronze rod swung forward as her colossal pale bronze-antlered elk rears behind her.",
+  "movement": true,
+  "place": "red autumn evening, light rain, wide gravel riverbed below dark pines"
+ },
+ {
+  "id": "monk-normal-a",
+  "pose": "He stalks in with a low wrestler's crouch, open hands reaching for the viewer, with an eager, tight-lipped glare.",
+  "movement": false,
+  "place": "hot clear noon, sand wrestling ring fenced with logs"
+ },
+ {
+  "id": "monk-normal-b",
+  "pose": "She snaps a straight hide-wrapped punch at the viewer, blue amulet glowing, with a cocky, chin-down stare.",
+  "movement": true,
+  "place": "early evening, hay barn with wide open doors"
+ },
+ {
+  "id": "monk-elite-a",
+  "pose": "He whips a high, frost-rimed kick, steam trailing from his skin, exhaling sharply with his eyes on the viewer.",
+  "movement": true,
+  "place": "icy clear sunrise, snowy jetty on a frozen bay"
+ },
+ {
+  "id": "monk-elite-b",
+  "pose": "She draws one flaring fist back beside her hip, the other held out at the viewer, with a calm, deadly glare.",
+  "movement": false,
+  "place": "rainy night, covered wooden temple porch with lanterns"
+ },
+ {
+  "id": "monk-boss-a",
+  "pose": "He rears up with both clawed hands raised above the viewer, scars glowing blue, with a weary, murderous scowl.",
+  "movement": true,
+  "place": "late dusk, falling snow, bear den among huge boulders"
+ },
+ {
+  "id": "monk-boss-b",
+  "pose": "She leans down with huge bare arms spread wide to crush the viewer, tattoos glowing, jaw clenched, eyes blazing.",
+  "movement": false,
+  "place": "fiery clear sunset, round stone arena with wooden stands"
+ }
+]

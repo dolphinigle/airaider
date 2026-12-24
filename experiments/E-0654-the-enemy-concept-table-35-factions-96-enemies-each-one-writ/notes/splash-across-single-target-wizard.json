@@ -1,0 +1,50 @@
+[
+ {
+  "id": "gargoyles/single-target-wizard-elite-a",
+  "like": "celestials/single-target-wizard-elite-a",
+  "wrong": "Same tall rearing cobra, hood spread, bright disc at its head, poised still in a desert temple.",
+  "instead": "It strikes low along the floor, body stretched flat, sun-disc beam scorching the flagstones ahead of it."
+ },
+ {
+  "id": "ghosts/single-target-wizard-boss-a",
+  "like": "inquisitors/single-target-wizard-boss-a",
+  "wrong": "Same scowling judge in a courtroom, gavel brought down, giant glowing weapon hanging above him.",
+  "instead": "He sweeps his empty hand sideways, and the giant ghostly axe swings level across the benches."
+ },
+ {
+  "id": "vampires/single-target-wizard-elite-b",
+  "like": "western-kingdom/single-target-wizard-boss-b",
+  "wrong": "Same woman holding a fist-sized glowing ruby up at her eye, shooting a red beam.",
+  "instead": "She bends low over the workbench, thrusting the tonged ruby through candle flames, red beam bursting forward."
+ },
+ {
+  "id": "wolfkin-tribes/single-target-wizard-boss-b",
+  "like": "ensorcelled-thralls/single-target-wizard-boss-b",
+  "wrong": "Same woman floating in the air with a long spear of light drawn back to throw.",
+  "instead": "She wades knee-deep, hauling the long moonlight lance up out of the moon's reflection with both hands."
+ },
+ {
+  "id": "inquisitors/single-target-wizard-normal-a",
+  "like": "western-kingdom/single-target-wizard-boss-a",
+  "wrong": "Same proud man with a long shaft of light drawn back at the shoulder like a javelin.",
+  "instead": "He has just thrown, body pitched forward, arm flung out, the white spear leaving his gauntlet."
+ },
+ {
+  "id": "wolfkin-tribes/single-target-wizard-normal-a",
+  "like": "northern-jarldom/single-target-wizard-normal-a",
+  "wrong": "Same caster aiming along a spear-like shaft that floats at his open outstretched palm.",
+  "instead": "He crouches and slams his palm down, the sharpened rib shooting up from the dust toward the viewer."
+ },
+ {
+  "id": "dragons/single-target-wizard-normal-a",
+  "like": "dragon-throne/single-target-wizard-elite-a",
+  "wrong": "Same caster peering through a big metal-rimmed lens, one eye hugely magnified, in a ruined or open tower.",
+  "instead": "He braces the big lens overhead in both claws, firelight bolt bursting down from it, teeth bared."
+ },
+ {
+  "id": "zombies/single-target-wizard-elite-a",
+  "like": "ensorcelled-thralls/single-target-wizard-elite-b",
+  "wrong": "Same dragonkin caster, head thrown forward, jaw stretched wide, breathing one lance of flame.",
+  "instead": "He claws his rotten throat open with both hands, green flame spilling through the tears, glaring."
+ }
+]

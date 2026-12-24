@@ -1,0 +1,50 @@
+[
+ {
+  "id": "inquisitors/area-damage-wizard-elite-a",
+  "like": "bandits/area-damage-wizard-normal-a",
+  "wrong": "Same burly man flinging glowing coals at the viewer from a long iron shovel, teeth bared.",
+  "instead": "He rams the ember-heaped shovel into the hearth, embers erupting over his shoulders, roaring at the viewer."
+ },
+ {
+  "id": "mermen/area-damage-wizard-normal-a",
+  "like": "ghosts/area-damage-wizard-elite-a",
+  "wrong": "Same upward heave of a driftwood staff with a wave rising behind the caster.",
+  "instead": "He sweeps the driftwood staff low across the ground, a knee-high wave racing from it toward the viewer."
+ },
+ {
+  "id": "eldritch/area-damage-wizard-elite-a",
+  "like": "gargoyles/area-damage-wizard-boss-b",
+  "wrong": "Same peacock body fanning its vast tail wide at the viewer as the attack.",
+  "instead": "It charges with bare neck stretched low, tail swept forward over its back, every gold eye blazing."
+ },
+ {
+  "id": "bandits/area-damage-wizard-elite-b",
+  "like": "wolfkin-tribes/area-damage-wizard-normal-a",
+  "wrong": "Same wolfkin howling at the sky with head thrown back; her raised whistle goes unused.",
+  "instead": "She leans forward blowing hard on the wind whistle, stinging grit streaming past her at the viewer."
+ },
+ {
+  "id": "greenskins/area-damage-wizard-elite-a",
+  "like": "golems/area-damage-wizard-normal-a",
+  "wrong": "Same hulking figure raising both arms to lift a steaming wave of mud.",
+  "instead": "He rips one arm forward from a low crouch, boiling mud surging past him at the viewer."
+ },
+ {
+  "id": "slavers/area-damage-wizard-normal-b",
+  "like": "demons/area-damage-wizard-normal-b",
+  "wrong": "Same woman pushing fire at the viewer from both bare hands with a fierce face.",
+  "instead": "She spins on one heel, one palm skimming the sand, a low ring of flame rolling outward."
+ },
+ {
+  "id": "soldiers/area-damage-wizard-normal-a",
+  "like": "slavers/area-damage-wizard-elite-a",
+  "wrong": "Same human mage driving an ice-topped staff down into the ground, ice bursting around.",
+  "instead": "He swings the ice-topped staff forward like a signal, jagged hail slanting over his shoulder at the viewer."
+ },
+ {
+  "id": "tribesmen/area-damage-wizard-boss-a",
+  "like": "orc-horde/area-damage-wizard-boss-b",
+  "wrong": "Same giant horn blown straight at the viewer, cheeks swollen, blast bursting from its mouth.",
+  "instead": "Seen side-on, he swings the blaring trumpet across the pass, rings of sound toppling cairns, eyes on viewer."
+ }
+]

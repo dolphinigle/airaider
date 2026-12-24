@@ -1,0 +1,137 @@
+[
+ {
+  "id": "slimes-guardian-elite-a",
+  "idle": "peers one eye over its planted wagon side",
+  "hurt": "bursts a plank, jelly squirting through the gap",
+  "debuffed": "sags out between planks, wheel hubs splaying",
+  "cry": "rattles every loose plank and iron band",
+  "blow": "rams the splintered wagon pole straight out",
+  "defeated": "wagon collapsed flat, violet jelly seeping from under"
+ },
+ {
+  "id": "slimes-heavyweight-boss-a",
+  "idle": "sways its tusks, one forefoot pawing the ground",
+  "hurt": "loses a rib, amber jelly bulging out",
+  "debuffed": "skeleton slips crooked inside its thinning jelly",
+  "cry": "rears up, trumpeting through its dripping trunk",
+  "blow": "sweeps lowered tusks sideways through the rank",
+  "defeated": "empty mammoth ribcage standing in an amber lake"
+ },
+ {
+  "id": "slimes-summoner-boss-a",
+  "idle": "rests on a throne of her own train",
+  "hurt": "ripples from the blow, crown knocked sideways",
+  "debuffed": "melts at the shoulders, golden core dimming",
+  "cry": "makes her jelly guards kneel around her",
+  "blow": "raises one palm, spear guards surge from train",
+  "defeated": "gold crown and rings sinking in amber puddle"
+ },
+ {
+  "id": "constructs-frontline-mage-normal-a",
+  "idle": "toasts his sword blade in his open ribs",
+  "hurt": "doubles over a dented chest, spilling hot coals",
+  "debuffed": "fire burned low, leaning on a cold sword",
+  "cry": "beats his chest plates, shoulder pipes belching flame",
+  "blow": "charges shoulder first, dragging the glowing sword upward",
+  "defeated": "sits slumped, rib cage cold and full of ash"
+ },
+ {
+  "id": "constructs-sniper-boss-a",
+  "idle": "clicks its aiming rings round, tracking one target",
+  "hurt": "lens cracks, the tube knocked skyward",
+  "debuffed": "lens fogged over, tube drooping to the ground",
+  "cry": "opens its dome wide, blue lens flaring",
+  "blow": "braces six legs, shoots an iron spike",
+  "defeated": "dome split like an egg, legs folded under"
+ },
+ {
+  "id": "constructs-rogue-normal-a",
+  "idle": "turns slowly on one needle foot, fan half hiding mask",
+  "hurt": "enamel chips fly as she tilts off balance",
+  "debuffed": "winds down mid-curtsy, bent stiffly at the waist",
+  "cry": "cranks her own music drum faster",
+  "blow": "pirouettes past, both razor fans slicing level",
+  "defeated": "lies in split halves beside her spilled music drum"
+ },
+ {
+  "id": "constructs-artillerist-elite-a",
+  "idle": "weaves three necks, each muzzle picking a target",
+  "hurt": "one neck bent backwards, rivets popping off",
+  "debuffed": "three necks knotted together, blue lamps flickering",
+  "cry": "points all muzzles skyward, firing a salute",
+  "blow": "fires three heads in turn, sliding back",
+  "defeated": "shell overturned, three muzzles flopped in the dirt"
+ },
+ {
+  "id": "demons-berserker-boss-a",
+  "idle": "swings the flail heads lazily beside his knee",
+  "hurt": "reels, clutching his snapped tusk, wraps torn",
+  "debuffed": "drops to his knuckles, flail chains round ankles",
+  "cry": "hoists his champion's belt overhead, bellowing",
+  "blow": "spins full circle, flail smashing down three times",
+  "defeated": "face down, great tusk stuck in the ground"
+ },
+ {
+  "id": "demons-hexer-boss-a",
+  "idle": "runs one long claw down the burning page",
+  "hurt": "shields its skull with the book, robe ripping",
+  "debuffed": "antlers dragged down by their own iron weights",
+  "cry": "reads the sentence aloud, throat blazing",
+  "blow": "slams the iron book shut like a gavel",
+  "defeated": "antlers and crimson robe heaped over closed book"
+ },
+ {
+  "id": "demons-support-mage-boss-a",
+  "idle": "hovers, winding ember ribbon around one finger",
+  "hurt": "folds two wings over his chest, feathers scattering",
+  "debuffed": "wings trailing, cupping his faint ember heart",
+  "cry": "spreads all four wings, heart blazing like sunrise",
+  "blow": "pulls fire from his chest, throws it to allies",
+  "defeated": "lies on his own spread wings, chest dark"
+ },
+ {
+  "id": "demons-rogue-normal-b",
+  "idle": "beckons with her tail, hairpin against her lips",
+  "hurt": "stumbles on her hooves, hip wrap tearing",
+  "debuffed": "hugs herself in drooping wings, knees knocking",
+  "cry": "opens her cloak of wings, blowing a kiss",
+  "blow": "steps into an embrace, stabbing both hairpins",
+  "defeated": "curled on her side under one bat wing"
+ },
+ {
+  "id": "devils-heavyweight-boss-a",
+  "idle": "stands with both hands on the upright key",
+  "hurt": "shoulder hinge tears loose, one hoof skidding back",
+  "debuffed": "keyhole gone dim, key dragging behind him",
+  "cry": "turns the key in his own chest",
+  "blow": "swings the giant key low like a scythe",
+  "defeated": "toppled like a gate, smoke leaving his keyhole"
+ },
+ {
+  "id": "devils-hexer-boss-a",
+  "idle": "fans himself with lot tags, eyeing the bidders",
+  "hurt": "coat buttons burst, lot tags flying everywhere",
+  "debuffed": "shakes a silent bell, moustache wilting",
+  "cry": "calls for bids, arms thrown wide",
+  "blow": "rings the bell, flings a glowing tag",
+  "defeated": "flat on his back, sold tag on chest"
+ },
+ {
+  "id": "devils-balanced-fighter-elite-a",
+  "idle": "guards behind round shield, ink chains hanging slack",
+  "hurt": "knocked sideways, chains jerking him back upright",
+  "debuffed": "dangles limp from his chains like a puppet",
+  "cry": "strikes his sabre against the nailed contract",
+  "blow": "bashes with the shield, then slashes the sabre",
+  "defeated": "kneels dead still, chains faded, contract torn"
+ },
+ {
+  "id": "devils-sniper-normal-b",
+  "idle": "hovers, sighting down the musket on her tail",
+  "hurt": "tumbles through the air, catching her tricorne",
+  "debuffed": "rubs her watering eye, musket dragging her down",
+  "cry": "whistles through her fingers, pointing out the target",
+  "blow": "fires the musket, recoil somersaulting her backwards",
+  "defeated": "sprawled under her musket, tricorne over her eye"
+ }
+]

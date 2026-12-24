@@ -1,0 +1,92 @@
+[
+ {
+  "id": "constructs/guardian-boss-a",
+  "like": "golems/guardian-boss-b",
+  "wrong": "Colossal stone-built golem walling off the way with its joined slab forearms",
+  "instead": "A giant clockwork drawbridge engine that drops its iron-shod deck on attackers"
+ },
+ {
+  "id": "devils/guardian-normal-b",
+  "like": "inquisitors/guardian-elite-a",
+  "wrong": "Bare-chested gaoler in wide leather belt sheltering behind a torn-off cell door",
+  "instead": "A fat pit devil debt-weigher who blocks with a huge iron scale pan and swings its weights"
+ },
+ {
+  "id": "devils/heavyweight-elite-a",
+  "like": "western-kingdom/heavyweight-elite-a",
+  "wrong": "Bare-chested human headsman in black hood and belt, swinging a great beheading axe.",
+  "instead": "A chained damned usurer, bloated and gilded, swinging his own overfilled iron coffer."
+ },
+ {
+  "id": "devils/heavyweight-normal-b",
+  "like": "orc-horde/heavyweight-elite-a",
+  "wrong": "Hulking brute in black leather, whirling a great iron prisoner's ball on its chain.",
+  "instead": "A pit devil cauldron-cook who swings a giant iron ladle dripping with boiling pitch."
+ },
+ {
+  "id": "slimes/balanced-fighter-normal-a",
+  "like": "constructs/balanced-fighter-normal-b",
+  "wrong": "Drill-yard training dummy come alive, hopping on its post and trading sword blows.",
+  "instead": "A lime slime filling a cracked wine barrel, swinging a broken oar from its bunghole."
+ },
+ {
+  "id": "demons/sniper-normal-b",
+  "like": "devils/sniper-boss-b",
+  "wrong": "Red horned fiend shooting iron shafts from a bow of its own horns",
+  "instead": "Bloated toad-like fiend that slowly swells its throat, then spits one molten iron slug"
+ },
+ {
+  "id": "devils/thrower-boss-b",
+  "like": "demons/thrower-boss-b",
+  "wrong": "Infernal noblewoman in high-slit gown sending out razor-edged golden metal rings",
+  "instead": "Archdevil Duchess of Games who hurls giant roulette wheels"
+ },
+ {
+  "id": "demons/area-damage-wizard-boss-a",
+  "like": "dragon-throne/area-damage-wizard-boss-a",
+  "wrong": "Horned, bare-chested lord in crimson calls burning stones down with a sceptre",
+  "instead": "Demon forge-lord whose giant hammer strikes an anvil, sending rings of molten iron over everyone."
+ },
+ {
+  "id": "constructs/single-target-wizard-normal-a",
+  "like": "northern-jarldom/single-target-wizard-boss-a",
+  "wrong": "Male rune-carver cuts one burning rune in the air and drives it at a foe.",
+  "instead": "Clockwork glassblower automaton who blows one molten glass bolt through his long brass pipe arm."
+ },
+ {
+  "id": "demons/frontline-mage-elite-b",
+  "like": "golems/frontline-mage-boss-a",
+  "wrong": "Hulking black lava-rock body wading in with a molten blade",
+  "instead": "Gaunt many-armed demon that slashes with hooked blades of solid shadow"
+ },
+ {
+  "id": "demons/summoner-elite-b",
+  "like": "devils/summoner-boss-a",
+  "wrong": "Chequered-silk demon noble whose chess pieces become giant living fighters.",
+  "instead": "Demon furnace-mistress who ladles molten slag onto the ground, where it rises as snarling hounds."
+ },
+ {
+  "id": "devils/support-mage-elite-a",
+  "like": "demons/support-mage-elite-a",
+  "wrong": "Hulking hell-smith in leather apron hammering glowing metal that flies to shield allies",
+  "instead": "Many-armed infernal clerk-beast whose abacus beads fly out and circle fellow devils as wards"
+ },
+ {
+  "id": "demons/animal-master-normal-b",
+  "like": "orc-horde/animal-master-elite-b",
+  "wrong": "Black-feathered woman marking out prey for her vultures",
+  "instead": "Ash-skinned demon houndmistress who slips a two-headed, ember-eyed hellhound from its chain"
+ },
+ {
+  "id": "demons/monk-boss-a",
+  "like": "gargoyles/monk-boss-a",
+  "wrong": "giant temple ape striking with open palms, wearing huge prayer beads",
+  "instead": "A bloated toad demon abbot who slaps with webbed palms and swallows embers to heal"
+ },
+ {
+  "id": "constructs/monk-normal-a",
+  "like": "golems/monk-normal-a",
+  "wrong": "clay golem striking with open palms, smoothing its own damage shut",
+  "instead": "A glazed porcelain automaton dancer who strikes with quick heel kicks and seals cracks with gold lacquer"
+ }
+]

@@ -1,0 +1,578 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "pose": "He peers around his planted man-high pavise, short sword drawn back to stab, with a stolid, heavy-lidded glare at the viewer.",
+  "movement": false,
+  "place": "Grey morning drizzle, on a muddy road before a wooden palisade"
+ },
+ {
+  "id": "guardian-normal-b",
+  "pose": "She bars the way with her arming sword held straight out sideways, heater shield low at her hip, staring unimpressed at the viewer.",
+  "movement": false,
+  "place": "Cold clear noon, in the open gateway of a stone castle"
+ },
+ {
+  "id": "guardian-elite-a",
+  "pose": "He waits dead still behind his tall hooked shield, estoc lying over its top, his dark eye slit fixed on the viewer.",
+  "movement": false,
+  "place": "Late afternoon sun, beside the painted barrier of a tournament field"
+ },
+ {
+  "id": "guardian-elite-b",
+  "pose": "She twists low beneath her lifted round shield and thrusts the short partisan upward, narrowed eyes on the viewer.",
+  "movement": true,
+  "place": "Night, in a candlelit palace corridor with red carpets"
+ },
+ {
+  "id": "guardian-boss-a",
+  "pose": "He looms over the viewer, door-sized shield at his side, heavy mace lifted overhead, scowling down with contempt.",
+  "movement": false,
+  "place": "Dusk under heavy clouds, on a wide stone drawbridge"
+ },
+ {
+  "id": "guardian-boss-b",
+  "pose": "She shoves her spiked portcullis shield straight at the viewer, warhammer cocked behind her, chin lifted in haughty scorn.",
+  "movement": true,
+  "place": "Torchlit night, in the vaulted gatehouse passage of an old castle"
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "pose": "He sweeps his greatsword in a wide flat cut at waist height, jaw proudly set, eyes on the viewer.",
+  "movement": true,
+  "place": "Early morning mist, in a trampled wheat field"
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "pose": "She whirls the huge war flail in a circle above her head, glowering slowly and scornfully at the viewer.",
+  "movement": true,
+  "place": "Overcast noon, in a village threshing yard with straw stacks"
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "pose": "He stands waiting with the beheading axe resting on his shoulder, pale eyes calm and unblinking on the viewer.",
+  "movement": false,
+  "place": "Grey dawn, on a wooden scaffold in an empty town square"
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "pose": "She leaps forward, iron-bound maul coming down from overhead, snarling with effort straight at the viewer.",
+  "movement": true,
+  "place": "Smoky sunset, before a broken castle gate of splintered oak"
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "pose": "He thrusts his crowned mace out at the viewer like a sceptre, roaring a command, bearskin mantle spread wide.",
+  "movement": false,
+  "place": "Stormy afternoon, on a bare hilltop above a wide plain"
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "pose": "She beckons the viewer closer with one hand, massive poleaxe slung across her shoulders, with a brash, challenging glare.",
+  "movement": false,
+  "place": "Bright noon, inside a sandy tournament ring with striped tents"
+ },
+ {
+  "id": "rogue-normal-a",
+  "pose": "He lunges long and low, rapier point almost touching the viewer, parrying dagger held behind him, sneering in bored disdain.",
+  "movement": true,
+  "place": "Late morning sun, on a gravel path among clipped rose beds"
+ },
+ {
+  "id": "rogue-normal-b",
+  "pose": "She offers the viewer her gloved hand to kiss, the dripping stiletto raised beside her cheek, with a sly sidelong glance.",
+  "movement": false,
+  "place": "Midnight, in a palace card room with blue silk walls"
+ },
+ {
+  "id": "rogue-elite-a",
+  "pose": "He slides in low on his knees, both hunting knives crossed at throat height, eyes coldly focused on the viewer.",
+  "movement": true,
+  "place": "Foggy dawn, in a ferny clearing of an old oak forest"
+ },
+ {
+  "id": "rogue-elite-b",
+  "pose": "She sprints past the viewer at full tilt, curved sabre slashing out sideways, throwing back a breathless, scornful glance.",
+  "movement": true,
+  "place": "Windy afternoon, on a cobbled post road lined with poplars"
+ },
+ {
+  "id": "rogue-boss-a",
+  "pose": "He swirls his heavy grey cloak at the viewer, long dagger coming through beneath it, his stare quiet and knowing.",
+  "movement": true,
+  "place": "Late night, in a wide stone stairwell lit by one lantern"
+ },
+ {
+  "id": "rogue-boss-b",
+  "pose": "She leans in with one rapier pointed at the viewer and the other arched overhead, her stare smouldering and murderous.",
+  "movement": false,
+  "place": "Moonlit night, on a marble terrace above a palace garden"
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "pose": "He ducks behind his small notched shield, arming sword ready at his hip, stubborn and tight-lipped, watching the viewer.",
+  "movement": false,
+  "place": "Hazy morning, in a castle training yard with straw dummies"
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "pose": "She drives a high steel-shod kick toward the viewer, longsword drawn back upright, with a crisp, disciplined frown.",
+  "movement": true,
+  "place": "Cool evening, in a timbered fencing hall with tall windows"
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "pose": "He holds his longsword by hilt and mid-blade, its point angled down at the viewer, looking vain and half-lidded.",
+  "movement": false,
+  "place": "Golden late afternoon, on a lawn beside a swan lake"
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "pose": "She crouches behind her winged spear, its butt set in the ground to meet a charge, glowering wearily at the viewer.",
+  "movement": false,
+  "place": "Cold windy noon, on a rutted field behind sharpened stakes"
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "pose": "He strides straight at the viewer, crested shield low, jewelled longsword carried loosely aside, with an arrogant raised brow.",
+  "movement": false,
+  "place": "Sunny morning, on a broad cathedral stairway of pale stone"
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "pose": "She flings her black gauntlet down before the viewer, bastard sword bare in her other hand, her eyes icy and deadly.",
+  "movement": true,
+  "place": "Evening, in a tall hall of black and white marble"
+ },
+ {
+  "id": "sniper-normal-a",
+  "pose": "He hauls the yew war bow back to his ear, heavy arrow aimed at the viewer, squinting with held breath.",
+  "movement": false,
+  "place": "Cloudy morning, on a grassy ridge with a split-rail fence"
+ },
+ {
+  "id": "sniper-normal-b",
+  "pose": "She stands winding the windlass of her upended heavy crossbow, one eye closed, coolly measuring the viewer with the other.",
+  "movement": false,
+  "place": "Hot noon, in a siege trench behind wicker baskets of earth"
+ },
+ {
+  "id": "sniper-elite-a",
+  "pose": "He leans far out above the viewer, very long rifle pointed steeply down at them, his silver eyes still and predatory.",
+  "movement": false,
+  "place": "Frosty sunrise, at the broken parapet of a tall stone tower"
+ },
+ {
+  "id": "sniper-elite-b",
+  "pose": "She stands tall in profile, golden arrow nocked on her half-raised white longbow, gazing at the viewer with serene superiority.",
+  "movement": false,
+  "place": "Clear early evening, on a mown archery green with straw targets"
+ },
+ {
+  "id": "sniper-boss-a",
+  "pose": "He shoulders the enormous steel arbalest, its spear-long bolt looming at the viewer, frowning savagely over the top of it.",
+  "movement": false,
+  "place": "Snowy dusk, on the rampart of a mountain border fort"
+ },
+ {
+  "id": "sniper-boss-b",
+  "pose": "She leans far back, giant greatbow braced sideways against one boot, spear-sized arrow drawn at the viewer, her gaze level and commanding.",
+  "movement": true,
+  "place": "Breezy sunrise, on a white chalk cliff above the sea"
+ },
+ {
+  "id": "shooter-normal-a",
+  "pose": "He works the iron lever of his light crossbow while advancing, lips briskly pursed, quick eyes already on the viewer.",
+  "movement": false,
+  "place": "Rainy afternoon, in a narrow street of timber houses"
+ },
+ {
+  "id": "shooter-normal-b",
+  "pose": "She crouches low with her short bow tilted flat and drawn at the viewer, spare arrows fanned in her bow hand, glancing cockily.",
+  "movement": false,
+  "place": "Late summer afternoon, on a low stone wall beside a mown hayfield"
+ },
+ {
+  "id": "shooter-elite-a",
+  "pose": "He fires one short musket from the hip toward the viewer, the second propped on his shoulder, eyes narrowed with swagger.",
+  "movement": true,
+  "place": "Blue dusk, in a palace courtyard with an old stone arcade"
+ },
+ {
+  "id": "shooter-elite-b",
+  "pose": "She rakes her repeating crossbow from side to side, bolts streaming out, shouting with fierce joy at the viewer.",
+  "movement": true,
+  "place": "Red sunset, on a castle wall walk between square battlements"
+ },
+ {
+  "id": "shooter-boss-a",
+  "pose": "He spreads both gilded war crossbows wide in his huge arms, booming a lofty laugh, eyes on the viewer.",
+  "movement": false,
+  "place": "Bright windy noon, in a guild courtyard hung with navy flags"
+ },
+ {
+  "id": "shooter-boss-b",
+  "pose": "She blows the smoke from one raised silver pistol, its twin already aimed low at the viewer, her stare amused and pitiless.",
+  "movement": false,
+  "place": "Rainy night, in a hunting lodge hall with a great fireplace"
+ },
+ {
+  "id": "alchemist-normal-a",
+  "pose": "He hunches with a hissing green flask held up behind his head, ready to lob, squinting nervously and spitefully at the viewer.",
+  "movement": false,
+  "place": "Past midnight, in a cellar workshop with copper stills"
+ },
+ {
+  "id": "alchemist-normal-b",
+  "pose": "She touches the smouldering cord to an iron bomb held out at the viewer, teeth gritted, eyes wild.",
+  "movement": false,
+  "place": "Dark early morning, in a stone quarry under drifting smoke"
+ },
+ {
+  "id": "alchemist-elite-a",
+  "pose": "He bends forward and levels the great brass syringe at the viewer, violet venom beading at its needle, watching with clinical interest.",
+  "movement": false,
+  "place": "Pale noon light, in a long infirmary room with white beds"
+ },
+ {
+  "id": "alchemist-elite-b",
+  "pose": "She hurls the gold censer at the viewer to its chain's full length, rose-pink smoke streaking behind, pouting with languid scorn.",
+  "movement": true,
+  "place": "Warm evening, in a glasshouse full of orange trees"
+ },
+ {
+  "id": "alchemist-boss-a",
+  "pose": "He flings a bright arc of molten gold from his long ladle toward the viewer, eyes bulging with greed.",
+  "movement": true,
+  "place": "Night, in a mint's brick furnace room with glowing ovens"
+ },
+ {
+  "id": "alchemist-boss-b",
+  "pose": "She tips the jewelled decanter and lets flaming wine pour toward the viewer, smiling slowly and poisonously beneath her veil.",
+  "movement": false,
+  "place": "Late night, in a dining hall draped with black cloth"
+ },
+ {
+  "id": "artillerist-normal-a",
+  "pose": "He fires the pole-mounted hand-cannon from under his arm, rocked backward by the blast, wincing and grimacing at the viewer.",
+  "movement": true,
+  "place": "Damp morning fog, beside an earthen wall on a marsh road"
+ },
+ {
+  "id": "artillerist-normal-b",
+  "pose": "She lowers the smouldering linstock toward her cart of nine barrels, all pointing at the viewer, teeth bared eagerly.",
+  "movement": false,
+  "place": "Sunny late morning, on a stone bridge over a slow river"
+ },
+ {
+  "id": "artillerist-elite-a",
+  "pose": "He crouches at the crank of his wheeled springald, burning bolts aimed out, sizing up the viewer with a furrowed brow.",
+  "movement": false,
+  "place": "Deep blue twilight, on a hillside camp below a walled town"
+ },
+ {
+  "id": "artillerist-elite-b",
+  "pose": "She turns her armoured shoulder toward the viewer, the bronze swivel gun on it smoking, with a gruff sidelong scowl.",
+  "movement": false,
+  "place": "Grey stormy noon, on the high wooden deck of a warship"
+ },
+ {
+  "id": "artillerist-boss-a",
+  "pose": "He heaves the giant lion-mouthed bombard up against his chest, its muzzle gaping at the viewer, bellowing with savage pride.",
+  "movement": true,
+  "place": "Fiery sunset, in a cannon foundry yard with stacked iron balls"
+ },
+ {
+  "id": "artillerist-boss-b",
+  "pose": "She turns the tall burning mirror so its white beam sweeps toward the viewer, head tilted aloofly, eyes behind dark lenses.",
+  "movement": false,
+  "place": "Cloudless midday, on the round stone roof of an observatory"
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "pose": "He holds the storm-filled orb out in one hand as hail streaks past him at the viewer, bored and disdainful.",
+  "movement": false,
+  "place": "Dark icy afternoon, in a walled orchard of bare trees"
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "pose": "She spins the stained-glass staff before her, coloured shards whirling outward, her cool stare level on the viewer.",
+  "movement": true,
+  "place": "Early morning sunbeams, in a chapel with tall coloured windows"
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "pose": "He slams the iron-shod staff down with both arms, the ground splitting toward the viewer, frowning sternly and heavily.",
+  "movement": true,
+  "place": "Dusty hot afternoon, on a dry plain of ochre earth"
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "pose": "She arches back and blasts the long silver trumpet high, rings of sound rolling out, chin raised, haughtily ignoring the viewer.",
+  "movement": true,
+  "place": "Crisp sunrise, on a palace balcony above tiled roofs"
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "pose": "He raises his crystal-crowned staff as forked lightning strikes it, pointing at the viewer with cold, absolute command.",
+  "movement": false,
+  "place": "Thunderstorm at night, on the stone steps of a grand college"
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "pose": "She throws both sparkling batons up and outward, fireworks bursting around her, smiling with wicked delight at the viewer.",
+  "movement": true,
+  "place": "Warm midnight, in a formal garden with a long reflecting pool"
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "pose": "He aims his short sceptre at arm's length, a starlight arrow forming at its tip, one eyebrow raised at the viewer.",
+  "movement": false,
+  "place": "Starry night, in a round library with a domed ceiling"
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "pose": "She draws her arm back to throw the golden fleur-de-lis blazing above her palm, looking away from the viewer in icy indifference.",
+  "movement": false,
+  "place": "White winter morning, in a snowy palace forecourt"
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "pose": "He whips round from a turned back, wand flaring scarlet at the viewer, his stare insolent and heavy-lidded.",
+  "movement": true,
+  "place": "Misty dawn, in a glade of silver birch trees"
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "pose": "She throws her gloved fist forward and the blazing falcon bursts from it at the viewer, her stare merciless and unblinking.",
+  "movement": true,
+  "place": "Purple dusk, on a heather moor under a wide sky"
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "pose": "He hoists the blazing violet lance above his shoulder like a javelin, glaring proudly and scornfully down its length at the viewer.",
+  "movement": false,
+  "place": "Overcast evening, in a ruined amphitheatre of old stone"
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "pose": "She holds the glowing ruby up before one eye, its red ray shooting outward, watching the viewer with languid contempt.",
+  "movement": false,
+  "place": "Dead of night, in a treasure vault with iron-barred doors"
+ },
+ {
+  "id": "frontline-mage-normal-a",
+  "pose": "He lashes the quicksilver blade out like a whip, its bright tip curling at the viewer, face gritted in burning focus.",
+  "movement": true,
+  "place": "Silver moonlight, in a shallow ford between willow banks"
+ },
+ {
+  "id": "frontline-mage-normal-b",
+  "pose": "She salutes with the ice rapier upright before her face, frost drifting off it, calmly measuring the viewer.",
+  "movement": false,
+  "place": "Freezing morning, on a frozen canal beside brick houses"
+ },
+ {
+  "id": "frontline-mage-elite-a",
+  "pose": "He hunkers behind his forearm shield of jagged rock, stone-crusted falchion low and ready, scowling grimly and immovably at the viewer.",
+  "movement": false,
+  "place": "Cold afternoon, in a rocky mountain pass with patches of snow"
+ },
+ {
+  "id": "frontline-mage-elite-b",
+  "pose": "She spins in midair with the long glaive, pale wind crescents flying off its blade, keen narrowed eyes on the viewer.",
+  "movement": true,
+  "place": "Gusty bright morning, on a grassy hill beside a windmill"
+ },
+ {
+  "id": "frontline-mage-boss-a",
+  "pose": "He swings the huge cutlass down across his body, a curling wave crashing behind it, roaring furiously at the viewer.",
+  "movement": true,
+  "place": "Stormy evening, on a stone harbour quay with moored ships"
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "pose": "She sinks into a mocking curtsy, both lightning swords swept out behind her like wings, glaring up regally and daringly at the viewer.",
+  "movement": false,
+  "place": "Night, in a mirrored ballroom under gold chandeliers"
+ },
+ {
+  "id": "summoner-normal-a",
+  "pose": "He holds the open bestiary out flat as the ink wolf leaps from its page at the viewer, sneering wearily.",
+  "movement": false,
+  "place": "Rainy evening, in a monastery writing room with wooden desks"
+ },
+ {
+  "id": "summoner-normal-b",
+  "pose": "She tugs the glowing thread, the woven white stag lowering its antlers beside her, glancing slyly sidelong at the viewer.",
+  "movement": false,
+  "place": "Soft afternoon light, in a weaving hall with tall looms"
+ },
+ {
+  "id": "summoner-elite-a",
+  "pose": "He snaps the golden shears open toward the viewer, hedge lion and hedge unicorn prowling out either side, his stare fussy and critical.",
+  "movement": false,
+  "place": "Mild grey morning, at the entrance of a tall hedge maze"
+ },
+ {
+  "id": "summoner-elite-b",
+  "pose": "She pours from the tilted silver ewer, two foaming stallions rearing out of the stream, gazing languidly down at the viewer.",
+  "movement": false,
+  "place": "Hot clear afternoon, in a great fountain basin of white marble"
+ },
+ {
+  "id": "summoner-boss-a",
+  "pose": "He sweeps his great banner forward, the golden lion and crimson griffin bursting from its cloth, shouting solemnly at the viewer.",
+  "movement": true,
+  "place": "Blazing noon, on a parade ground before a long palace"
+ },
+ {
+  "id": "summoner-boss-b",
+  "pose": "She floats in the air, silver armillary spinning over her hand, star bear and star archer towering behind, serenely watching the viewer.",
+  "movement": false,
+  "place": "Clear moonless night, among tall standing stones in the hills"
+ },
+ {
+  "id": "support-mage-normal-a",
+  "pose": "He sweeps the heavy open book aside like a conductor, sending golden shields flying edge-first at the viewer, his face primly calm.",
+  "movement": true,
+  "place": "Quiet late afternoon, in a cathedral aisle with thick pillars"
+ },
+ {
+  "id": "support-mage-normal-b",
+  "pose": "She flings the long needle underhand at the viewer, glowing gold thread unspooling in loops behind it, her look brisk and no-nonsense.",
+  "movement": true,
+  "place": "Lantern-lit night, in a canvas field tent with empty cots"
+ },
+ {
+  "id": "support-mage-elite-a",
+  "pose": "He swings the lute back by its neck like a club, gold waves trailing from its strings, with a smouldering sidelong look at the viewer.",
+  "movement": true,
+  "place": "Late evening, in a tavern yard hung with iron lanterns"
+ },
+ {
+  "id": "support-mage-elite-b",
+  "pose": "She brings the rune-lit hammer crashing down before her, blue sparks exploding outward, scowling with hard determination at the viewer.",
+  "movement": true,
+  "place": "Before dawn, in a castle forge with a brick hearth"
+ },
+ {
+  "id": "support-mage-boss-a",
+  "pose": "He sits enthroned on his iron-bound coffer, giant glowing coins circling him like shields, frowning pompously and thunderously at the viewer.",
+  "movement": false,
+  "place": "Gloomy afternoon, in a counting house with heavy oak shelves"
+ },
+ {
+  "id": "support-mage-boss-b",
+  "pose": "She lowers her long sceptre toward the viewer as if granting knighthood, shielding light ringing her, with gracious, chilling hauteur.",
+  "movement": false,
+  "place": "Bright morning, on a throne dais beneath white and gold drapes"
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "pose": "He slashes the spear-long brush downward, leaving a smoking black bar in the air, eyeing the viewer with withering, formal contempt.",
+  "movement": true,
+  "place": "Dull noon, in a long hall hung with painted shields"
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "pose": "She flicks glowing red wax from her long ladle at the viewer, brass seal raised in her other hand, pouting disdainfully.",
+  "movement": true,
+  "place": "Candlelit midnight, in a records room with rolled parchments"
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "pose": "He bends double beneath his outstretched stick, its puppet head shrieking fire at the viewer, mockingly sticking his tongue out.",
+  "movement": true,
+  "place": "Late night, in an empty feast hall with long tables"
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "pose": "She holds the small framed portrait out and slashes its canvas with the palette knife, squinting critically at the viewer.",
+  "movement": true,
+  "place": "Cool midday light, in an attic painting studio"
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "pose": "He extends one open hand as blue flames stream from his tall candelabrum toward the viewer, his face quiet with deadly contempt.",
+  "movement": false,
+  "place": "Black night, in a private chapel lined with dark wood"
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "pose": "She looks back over her bare tattooed shoulder, burning roses writhing toward the viewer on thorned vines, smiling slowly and poisonously.",
+  "movement": false,
+  "place": "Red twilight, in an overgrown rose garden with a stone arch"
+ },
+ {
+  "id": "paladin-normal-a",
+  "pose": "He swings his flanged mace low and sideways at the viewer, glowing sun shield flung out behind him, his face stonily calm.",
+  "movement": true,
+  "place": "Rainy dawn, on a churchyard path between old yew trees"
+ },
+ {
+  "id": "paladin-normal-b",
+  "pose": "She lifts the shining silver lantern toward the viewer, broadsword held back behind her, her gaze watchful and unyielding.",
+  "movement": false,
+  "place": "Snowy night, on a mountain road beside a stone hospice"
+ },
+ {
+  "id": "paladin-elite-a",
+  "pose": "He drives the spear-tipped standard steeply down at the viewer from above, its banner coiling round him, shouting in triumph.",
+  "movement": true,
+  "place": "Clear early morning, on a green battlefield of wildflowers"
+ },
+ {
+  "id": "paladin-elite-b",
+  "pose": "She rises from one knee behind the upright shining greatsword, veil lifting, eyes lowered in silent, eerie devotion.",
+  "movement": false,
+  "place": "The hour before sunrise, in a bare stone crypt"
+ },
+ {
+  "id": "paladin-boss-a",
+  "pose": "He rests his massive broadsword point-down before him, one hand raised and glowing gold, glowering imperiously down at the viewer.",
+  "movement": false,
+  "place": "Golden evening, in a vast throne hall with lion statues"
+ },
+ {
+  "id": "paladin-boss-b",
+  "pose": "She crashes her arming sword against the roaring lion-faced shield, golden light bursting from its jaws, snarling fiercely at the viewer.",
+  "movement": true,
+  "place": "Burning noon sun, in an old sandstone fortress courtyard"
+ },
+ {
+  "id": "animal-master-normal-a",
+  "pose": "He holds his gloved fist high, the white gyrfalcon spreading its wings to strike, both staring intently at the viewer.",
+  "movement": false,
+  "place": "Cold bright morning, on a cliff path above a pine valley"
+ },
+ {
+  "id": "animal-master-normal-b",
+  "pose": "She lunges forward with her long hunting knife drawn as two gold-collared lynxes spring ahead, her eager eyes on the viewer.",
+  "movement": true,
+  "place": "On a crisp autumn morning, in a royal park of golden beech trees."
+ },
+ {
+  "id": "animal-master-elite-a",
+  "pose": "He hauls the huge clawing leopard back by its chain, coiled black whip pointed at the viewer, glaring with hard menace.",
+  "movement": true,
+  "place": "Torchlit evening, in a sandy fighting pit with high stone walls"
+ },
+ {
+  "id": "animal-master-elite-b",
+  "pose": "She leans low beside her armoured boar, broad spear levelled along its flank at the viewer, both tense and ready to charge.",
+  "movement": false,
+  "place": "Wet autumn evening, in a muddy thicket of brambles"
+ },
+ {
+  "id": "animal-master-boss-a",
+  "pose": "He flings out his arm with the hunting horn, bellowing wild-eyed, as the mountainous aurochs thunders past him at the viewer.",
+  "movement": true,
+  "place": "Foggy late afternoon, on a wide river meadow with reeds"
+ },
+ {
+  "id": "animal-master-boss-b",
+  "pose": "She points her slim ivory crop at the viewer while looking away, utterly bored, as the great white lion stalks forward.",
+  "movement": false,
+  "place": "Pale winter noon, in a snowy avenue of lime trees"
+ }
+]

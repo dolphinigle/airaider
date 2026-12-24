@@ -3022,5 +3022,725 @@
    "defeated": "She lies stiff on her side under a crust of frost, broken icicle pieces around her.",
    "grip": "body"
   }
+ },
+ "slimes-guardian-elite-a": {
+  "round": "pilot-four",
+  "concept": {
+   "id": "slimes-guardian-elite-a",
+   "faction": "Slimes",
+   "archetype": "Guardian",
+   "rank": "elite",
+   "who": "A violet slime wearing a wrecked war wagon, planting its iron-bound side across the line like a wall.",
+   "member": "slime-ridden hosts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Violet jelly filling a broken black oak wagon, bulging between the planks, four thick slime legs through the wheel hubs, one lilac eye under torn canvas",
+   "expression": "blank, unblinking glow",
+   "clothes": "",
+   "weapon": "iron-bound wagon side, splintered wagon pole for ramming",
+   "colours": [
+    "violet",
+    "steel grey",
+    "black"
+   ]
+  },
+  "splash": {
+   "pose": "It slams its iron-bound wagon side down like a wall and glares over the top with one blank, glowing eye at the viewer.",
+   "movement": true,
+   "place": "On a grey morning, in drizzle, on a muddy road through a narrow pass."
+  },
+  "sprite": {
+   "idle": "peers one eye over its planted wagon side",
+   "hurt": "bursts a plank, jelly squirting through the gap",
+   "debuffed": "sags out between planks, wheel hubs splaying",
+   "cry": "rattles every loose plank and iron band",
+   "blow": "rams the splintered wagon pole straight out",
+   "defeated": "wagon collapsed flat, violet jelly seeping from under"
+  },
+  "art": {
+   "who": "Hulking slime creature of violet jelly filling a broken black oak wagon, four thick slime legs through the wheel hubs, one big lilac eye under torn canvas.",
+   "idle": "It crouches behind its planted iron-bound wagon side, one eye peering coldly over the top.",
+   "hurt": "It rocks back to the left as a plank bursts and jelly squirts through the gap.",
+   "torn": "one big side plank snapped off, the canvas ripped open",
+   "debuffed": "It sags out between its planks on splaying legs, the eye half shut and weary.",
+   "cry": "It rears up on its hind legs and shakes every loose plank and iron band, furious.",
+   "windup": "It leans far back to the left, the splintered wagon pole drawn back and tilted high.",
+   "attack": "It lunges to the right and rams the splintered wagon pole straight out at full length.",
+   "defeated": "The wagon lies collapsed flat, violet jelly seeping out from under the broken planks.",
+   "grip": "body"
+  }
+ },
+ "slimes-heavyweight-boss-a": {
+  "round": "pilot-four",
+  "concept": {
+   "id": "slimes-heavyweight-boss-a",
+   "faction": "Slimes",
+   "archetype": "Heavyweight",
+   "rank": "boss",
+   "who": "A vast amber slime that wears a mammoth's skeleton, trampling ranks and sweeping them aside with its tusks.",
+   "member": "slime-ridden hosts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "House-high mammoth skeleton filled with glowing amber jelly, ribs showing dark through it, long dripping jelly trunk, huge curved ivory tusks, molten gold eye sockets",
+   "expression": "ancient, silent fury",
+   "clothes": "",
+   "weapon": "curved ivory tusks, crushing jelly trunk and feet",
+   "colours": [
+    "dark brown",
+    "amber",
+    "bone white"
+   ]
+  },
+  "splash": {
+   "pose": "It rears up high on its hind legs, tusks and dripping trunk raised, about to crash down on the viewer in silent fury.",
+   "movement": true,
+   "place": "At sunset, in blowing snow, on a frozen plain with old standing stones."
+  },
+  "sprite": {
+   "idle": "sways its tusks, one forefoot pawing the ground",
+   "hurt": "loses a rib, amber jelly bulging out",
+   "debuffed": "skeleton slips crooked inside its thinning jelly",
+   "cry": "rears up, trumpeting through its dripping trunk",
+   "blow": "sweeps lowered tusks sideways through the rank",
+   "defeated": "empty mammoth ribcage standing in an amber lake"
+  },
+  "art": {
+   "who": "House-high mammoth skeleton filled with amber jelly, a creature with dark ribs showing through, huge curved ivory tusks, a long dripping jelly trunk and molten gold eye sockets.",
+   "idle": "It stands massive with its tusks swung to one side, one forefoot pawing the ground.",
+   "hurt": "It staggers back to the left, a rib flying loose and amber jelly bulging out.",
+   "torn": "one great rib broken out of its side",
+   "debuffed": "Its skeleton hangs crooked inside the thinning jelly, skull drooping and legs buckling.",
+   "cry": "It rears up on its hind legs, trumpeting in fury through its raised, dripping trunk.",
+   "windup": "It twists its head far back to the left, tusks raised high, weight on its hind legs.",
+   "attack": "It lunges to the right, sweeping its lowered tusks sideways with its whole weight behind them.",
+   "defeated": "Its empty ribcage and skull lie sunken in a wide puddle of amber jelly.",
+   "grip": "body"
+  }
+ },
+ "slimes-summoner-boss-a": {
+  "round": "pilot-four",
+  "concept": {
+   "id": "slimes-summoner-boss-a",
+   "faction": "Slimes",
+   "archetype": "Summoner",
+   "rank": "boss",
+   "who": "An amber slime queen who raises a court of jelly guards from the pool of her train.",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "voluptuous",
+   "look": "Clear amber slime all through, tall and glowing, bubbles and swallowed rings circling a golden core, purple eyes, high coiled hair dripping, legs running into a wide pool",
+   "expression": "regal, imperious calm",
+   "clothes": "Tall gold crown half sunk in her hair, plunging gown of thicker amber slime, vast purple-edged train melting into the pool",
+   "weapon": "amber jelly guards with spears rising from her train",
+   "colours": [
+    "amber",
+    "royal purple",
+    "gold"
+   ]
+  },
+  "splash": {
+   "pose": "She lifts one open hand with regal calm as jelly guards with spears rise from her train, looking down at the viewer.",
+   "movement": false,
+   "place": "At night, in the flooded throne hall of a ruined palace, lit by candles."
+  },
+  "sprite": {
+   "idle": "rests on a throne of her own train",
+   "hurt": "ripples from the blow, crown knocked sideways",
+   "debuffed": "melts at the shoulders, golden core dimming",
+   "cry": "makes her jelly guards kneel around her",
+   "blow": "raises one palm, spear guards surge from train",
+   "defeated": "gold crown and rings sinking in amber puddle"
+  },
+  "art": {
+   "who": "Voluptuous slime queen, a woman of clear amber jelly with a golden core, high coiled dripping hair, a tall gold crown and a vast purple-edged train melting into a pool.",
+   "idle": "She lounges on a throne shaped from her own train, chin on her hand, coldly regal.",
+   "hurt": "She bends back to the left, her body rippling and her crown knocked sideways, outraged.",
+   "torn": "one shoulder of the gown and a big piece of the train splashed away",
+   "debuffed": "She droops with melting shoulders and dripping arms, one hand pressed to her dull golden core.",
+   "cry": "She stands tall with both arms spread while two jelly spear guards kneel beside her.",
+   "windup": "She leans back to the left, one palm drawn up high, a jelly spear guard crouching in her train.",
+   "attack": "She thrusts her open palm to the right as the jelly guard surges from her train, spear first.",
+   "defeated": "She has melted to a low amber puddle, her gold crown and rings sinking into it.",
+   "grip": "body"
+  }
+ },
+ "constructs-frontline-mage-normal-a": {
+  "round": "pilot-four",
+  "concept": {
+   "id": "constructs-frontline-mage-normal-a",
+   "faction": "Constructs",
+   "archetype": "Frontline Mage",
+   "rank": "normal",
+   "who": "Furnace-chested clockwork man who heats his broad sword in his own ribs, then charges.",
+   "member": "clockwork machines",
+   "sex": "man",
+   "people": "automaton",
+   "body": "bara",
+   "look": "Hammered copper clockwork man, huge muscle-shaped plates, piston tendons, open rib cage full of fire, barred iron grille for a face, two exhaust pipes on his shoulders",
+   "expression": "fierce glow behind bars",
+   "clothes": "Soot-black iron hip guard on a heavy chain belt",
+   "weapon": "broad sword heated glowing orange",
+   "colours": [
+    "copper",
+    "furnace orange",
+    "soot black"
+   ]
+  },
+  "splash": {
+   "pose": "He pulls his glowing orange broad sword out of the fire in his own ribs, glaring at the viewer through his barred face.",
+   "movement": false,
+   "place": "Before dawn, in a dark stone smithy with cold anvils and coal heaps."
+  },
+  "sprite": {
+   "idle": "toasts his sword blade in his open ribs",
+   "hurt": "doubles over a dented chest, spilling hot coals",
+   "debuffed": "fire burned low, leaning on a cold sword",
+   "cry": "beats his chest plates, shoulder pipes belching flame",
+   "blow": "charges shoulder first, dragging the glowing sword upward",
+   "defeated": "sits slumped, rib cage cold and full of ash"
+  },
+  "art": {
+   "who": "Burly clockwork man of hammered copper with muscle-shaped plates, an open rib cage full of fire, a barred iron grille face and two exhaust pipes on his shoulders.",
+   "idle": "He holds his broad sword blade in the fire of his open ribs, patient and menacing.",
+   "hurt": "He doubles over his dented chest, stumbling back to the left as hot coals spill out.",
+   "torn": "one shoulder plate and half the iron hip guard broken off",
+   "debuffed": "He leans heavily on his cold sword, head hanging, the fire in his ribs burned low.",
+   "cry": "He beats his chest plates with both fists, head thrown back in a furious roar.",
+   "windup": "He coils back to the left, shoulder forward, the glowing broad sword drawn upright behind him.",
+   "attack": "He charges to the right behind his shoulder, driving the glowing broad sword upward at full reach.",
+   "defeated": "He sits slumped with his head on his chest, his rib cage cold and full of ash.",
+   "grip": "right hand"
+  }
+ },
+ "constructs-sniper-boss-a": {
+  "round": "pilot-four",
+  "concept": {
+   "id": "constructs-sniper-boss-a",
+   "faction": "Constructs",
+   "archetype": "Sniper",
+   "rank": "boss",
+   "who": "Huge walking observatory telescope that tracks one target and shoots iron spikes through its tube.",
+   "member": "clockwork machines",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "House-high engraved brass telescope jutting from a slitted verdigris dome, six crablike legs, geared aiming rings, midnight blue lens like a giant eye",
+   "expression": "vast, unblinking stare",
+   "clothes": "",
+   "weapon": "telescope tube that shoots iron spikes",
+   "colours": [
+    "brass",
+    "midnight blue",
+    "verdigris green"
+   ]
+  },
+  "splash": {
+   "pose": "It crouches low on six bent legs and aims its huge telescope tube straight at the viewer, its blue lens staring without a blink.",
+   "movement": false,
+   "place": "On a clear starry night, on a bare hilltop beside a broken stone tower."
+  },
+  "sprite": {
+   "idle": "clicks its aiming rings round, tracking one target",
+   "hurt": "lens cracks, the tube knocked skyward",
+   "debuffed": "lens fogged over, tube drooping to the ground",
+   "cry": "opens its dome wide, blue lens flaring",
+   "blow": "braces six legs, shoots an iron spike",
+   "defeated": "dome split like an egg, legs folded under"
+  },
+  "art": {
+   "who": "House-high walking observatory machine, a huge engraved brass telescope jutting from a slitted verdigris dome, six crablike legs, geared aiming rings and a midnight blue lens like an eye.",
+   "idle": "It crouches on six bent legs, telescope raised at a slant, its lens fixed on one target.",
+   "hurt": "It tips back to the left on its hind legs, tube knocked skyward and lens cracked.",
+   "torn": "lens cracked, one aiming ring snapped, a dome plate torn away",
+   "debuffed": "Its telescope droops until the fogged lens touches the ground, its six legs bowing weakly.",
+   "cry": "It stands tall on stretched legs, its dome wide open and its telescope pointed to the sky.",
+   "windup": "It rocks back to the left on six bent legs, the telescope tube pulled in and tilted high.",
+   "attack": "It braces low and shoots an iron spike to the right from its fully stretched telescope tube.",
+   "defeated": "Its dome lies split like an egg, the legs folded under and the telescope on the ground.",
+   "grip": "body"
+  }
+ },
+ "constructs-rogue-normal-a": {
+  "round": "pilot-four",
+  "concept": {
+   "id": "constructs-rogue-normal-a",
+   "faction": "Constructs",
+   "archetype": "Rogue",
+   "rank": "normal",
+   "who": "Music-box dancer who whirls through the line on needle feet with razor-edged fans.",
+   "member": "clockwork machines",
+   "sex": "woman",
+   "people": "automaton",
+   "body": "slender",
+   "look": "Slim ivory enamel plates with black seams, blank oval mask with two eye slits, pinned music drum turning in the open waist, needle-pointed feet",
+   "expression": "serene, empty mask",
+   "clothes": "Rose enamel bodice plate edged in brass, very short stiff skirt of pleated brass leaves",
+   "weapon": "two razor-edged brass folding fans",
+   "colours": [
+    "rose pink",
+    "brass",
+    "ivory"
+   ]
+  },
+  "splash": {
+   "pose": "She spins on one needle foot with both razor fans spread wide, her serene, empty mask turned to the viewer.",
+   "movement": true,
+   "place": "Late in the evening, in an empty ballroom with dusty mirrors and a wooden floor."
+  },
+  "sprite": {
+   "idle": "turns slowly on one needle foot, fan half hiding mask",
+   "hurt": "enamel chips fly as she tilts off balance",
+   "debuffed": "winds down mid-curtsy, bent stiffly at the waist",
+   "cry": "cranks her own music drum faster",
+   "blow": "pirouettes past, both razor fans slicing level",
+   "defeated": "lies in split halves beside her spilled music drum"
+  },
+  "art": {
+   "who": "Slender clockwork dancer, a woman of ivory enamel plates with a blank oval mask, a music drum in her open waist, a stiff brass-leaf skirt and needle-pointed feet.",
+   "idle": "She balances on one needle foot, one razor fan half hiding her serene mask.",
+   "hurt": "She tilts far back to the left on one needle foot, arms flung wide, enamel chips flying.",
+   "torn": "half the brass-leaf skirt and one side of the bodice plate broken away",
+   "debuffed": "She has run down in the middle of a curtsy, bent stiffly at the waist, fans hanging.",
+   "cry": "She cranks the music drum in her waist with one hand, the other fan raised proudly high.",
+   "windup": "She twists far to the left on one needle foot, both open razor fans drawn back high.",
+   "attack": "She whirls to the right in a long lunge, both razor fans slicing out level.",
+   "defeated": "She lies in two halves, split at the waist, beside her spilled music drum.",
+   "grip": "one weapon in each hand"
+  }
+ },
+ "constructs-artillerist-elite-a": {
+  "round": "pilot-four",
+  "concept": {
+   "id": "constructs-artillerist-elite-a",
+   "faction": "Constructs",
+   "archetype": "Artillerist",
+   "rank": "elite",
+   "who": "Three-necked iron hydra whose heads are ship's cannons, spraying grapeshot over the whole field.",
+   "member": "clockwork machines",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Wagon-sized gunmetal beast, low riveted tortoise body on four clawed legs, three jointed snaking necks ending in brass cannon muzzles with blue lamp eyes",
+   "expression": "three smoking, hungry muzzles",
+   "clothes": "",
+   "weapon": "three cannon heads firing grapeshot",
+   "colours": [
+    "gunmetal",
+    "brass",
+    "royal blue"
+   ]
+  },
+  "splash": {
+   "pose": "It fires grapeshot from one cannon head in a burst of smoke while its other two hungry muzzles swing toward the viewer.",
+   "movement": true,
+   "place": "At noon, under a hazy sky, on the stone quay of an old harbour."
+  },
+  "sprite": {
+   "idle": "weaves three necks, each muzzle picking a target",
+   "hurt": "one neck bent backwards, rivets popping off",
+   "debuffed": "three necks knotted together, blue lamps flickering",
+   "cry": "points all muzzles skyward, firing a salute",
+   "blow": "fires three heads in turn, sliding back",
+   "defeated": "shell overturned, three muzzles flopped in the dirt"
+  },
+  "art": {
+   "who": "Wagon-sized iron hydra machine with a low riveted tortoise body, four clawed legs and three jointed snaking necks ending in brass cannon muzzles with blue lamp eyes.",
+   "idle": "It weaves its three necks at different heights, each cannon muzzle hungrily seeking its own target.",
+   "hurt": "It skids back to the left, one neck bent backwards and rivets popping off its shell.",
+   "torn": "one large shell plate torn off, one neck cracked open at a joint",
+   "debuffed": "It stands on buckling legs with its three necks tangled in a knot, muzzles drooping miserably.",
+   "cry": "It plants its claws and points all three cannon muzzles straight up at the sky, proud.",
+   "windup": "It rears back to the left on its hind legs, all three necks coiled high like snakes.",
+   "attack": "It slams its front claws down, all three necks stretched to the right, firing grapeshot.",
+   "defeated": "It lies overturned on its shell, legs in the air and three muzzles flopped in the dirt.",
+   "grip": "body"
+  }
+ },
+ "demons-berserker-boss-a": {
+  "round": "pilot-four",
+  "concept": {
+   "id": "demons-berserker-boss-a",
+   "faction": "Demons",
+   "archetype": "Berserker",
+   "rank": "boss",
+   "who": "Mammoth-skulled pit champion, big as a tower, who thrashes everything with a three-headed flail.",
+   "member": "demon brutes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Colossal blood-red giant of scarred muscle, bare mammoth skull for a head, one great curving tusk, one snapped short, fire blazing in the sockets",
+   "expression": "savage, head thrown back",
+   "clothes": "Great brass champion's belt, short black loincloth, black wraps around the fists",
+   "weapon": "Three-headed flail with spiked brass balls",
+   "colours": [
+    "blood red",
+    "brass",
+    "black"
+   ]
+  },
+  "splash": {
+   "pose": "He whirls his three-headed flail in a huge circle overhead, skull thrown back in a savage roar, blazing eyes down on the viewer.",
+   "movement": true,
+   "place": "In hot afternoon sun, in the sandy pit of an old stone arena."
+  },
+  "sprite": {
+   "idle": "swings the flail heads lazily beside his knee",
+   "hurt": "reels, clutching his snapped tusk, wraps torn",
+   "debuffed": "drops to his knuckles, flail chains round ankles",
+   "cry": "hoists his champion's belt overhead, bellowing",
+   "blow": "spins full circle, flail smashing down three times",
+   "defeated": "face down, great tusk stuck in the ground"
+  },
+  "art": {
+   "who": "Colossal blood-red demon giant of scarred muscle, a bare mammoth skull for a head, one great curving tusk and one snapped short, a huge brass champion's belt.",
+   "idle": "He stands hulking and swings the three heads of his flail lazily beside his knee.",
+   "hurt": "He reels back to the left, one hand clutching his snapped tusk, roaring in pain.",
+   "torn": "fist wraps hanging in shreds, the brass belt cracked, the loincloth's edge ripped",
+   "debuffed": "He sags forward onto his knuckles, the flail chains tangled round his ankles, skull hanging.",
+   "cry": "He hoists his great brass belt overhead in both fists, bellowing at the sky.",
+   "windup": "He twists far back to the left, the three-headed flail raised high behind his skull.",
+   "attack": "He hurls himself to the right, smashing the three flail heads down at full reach.",
+   "defeated": "He lies face down in a heap, his great tusk stuck in the ground.",
+   "grip": "right hand"
+  }
+ },
+ "demons-hexer-boss-a": {
+  "round": "pilot-four",
+  "concept": {
+   "id": "demons-hexer-boss-a",
+   "faction": "Demons",
+   "archetype": "Hexer",
+   "rank": "boss",
+   "who": "Elk-skulled judge who reads sentences from an iron book, each word pressing fighters down.",
+   "member": "noble demons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Gaunt horror twice a man's height, elk skull face, wide black antlers hung with chains and iron weights, long ash-grey claws, ember-lit throat",
+   "expression": "pitiless, empty-eyed stare",
+   "clothes": "Trailing crimson judge's robe split open over bare glowing ribs, thick brass chain of office",
+   "weapon": "Huge iron book with burning pages",
+   "colours": [
+    "crimson",
+    "iron grey",
+    "brass"
+   ]
+  },
+  "splash": {
+   "pose": "It bends down over the viewer with the burning iron book open in one hand, pointing a long claw in pitiless judgment.",
+   "movement": false,
+   "place": "At midnight, in a tall stone courthouse with empty wooden benches."
+  },
+  "sprite": {
+   "idle": "runs one long claw down the burning page",
+   "hurt": "shields its skull with the book, robe ripping",
+   "debuffed": "antlers dragged down by their own iron weights",
+   "cry": "reads the sentence aloud, throat blazing",
+   "blow": "slams the iron book shut like a gavel",
+   "defeated": "antlers and crimson robe heaped over closed book"
+  },
+  "art": {
+   "who": "Gaunt towering demon creature with an elk skull face, wide black antlers hung with chains and iron weights, long ash-grey claws, bare ribs and a trailing crimson judge's robe.",
+   "idle": "It stoops over the open iron book, running one long claw slowly down the page.",
+   "hurt": "It lurches back to the left, shielding its skull with the iron book, robe ripping.",
+   "torn": "one whole sleeve and a long strip of the robe torn off, the brass chain snapped",
+   "debuffed": "It bends double, its antlers dragged to the ground by their own iron weights.",
+   "cry": "It rears to full height, book held open before it, one claw raised, jaws wide in judgment.",
+   "windup": "It leans back to the left, lifting the open iron book high above its antlers in both hands.",
+   "attack": "It lunges to the right and slams the iron book shut at arm's length, pitiless.",
+   "defeated": "It lies crumpled under its crimson robe, antlers slumped over the closed iron book.",
+   "grip": "both hands"
+  }
+ },
+ "demons-support-mage-boss-a": {
+  "round": "pilot-four",
+  "concept": {
+   "id": "demons-support-mage-boss-a",
+   "faction": "Demons",
+   "archetype": "Support Mage",
+   "rank": "boss",
+   "who": "Magnificent royal consort who draws fire from his glowing chest and feeds it to allies.",
+   "member": "succubi and incubi",
+   "sex": "man",
+   "people": "incubus",
+   "body": "bara",
+   "look": "Golden-brown muscular giant, ember heart blazing through his chest, four white feathered wings with burning tips, ivory horns circling like a crown, long white hair, tail",
+   "expression": "smouldering, inviting gaze",
+   "clothes": "Broad gold collar, fine jewelled body chains, narrow white silk loincloth on a gold belt",
+   "weapon": "Ribbons of ember fire drawn from his chest",
+   "colours": [
+    "gold",
+    "ember",
+    "white"
+   ]
+  },
+  "splash": {
+   "pose": "He hovers on four spread wings, drawing ribbons of fire from his glowing chest, with a smouldering gaze at the viewer.",
+   "movement": true,
+   "place": "At golden sunrise, above the marble terrace of a palace high in the mountains."
+  },
+  "sprite": {
+   "idle": "hovers, winding ember ribbon around one finger",
+   "hurt": "folds two wings over his chest, feathers scattering",
+   "debuffed": "wings trailing, cupping his faint ember heart",
+   "cry": "spreads all four wings, heart blazing like sunrise",
+   "blow": "pulls fire from his chest, throws it to allies",
+   "defeated": "lies on his own spread wings, chest dark"
+  },
+  "art": {
+   "who": "Muscular golden-brown incubus, a giant man with an ember heart glowing in his chest, four white feathered wings with burning tips, ivory crown-like horns and long white hair.",
+   "idle": "He hovers on four spread wings, winding a ribbon of ember fire around one finger, smouldering.",
+   "hurt": "He tumbles back to the left, two wings folded over his chest, white feathers scattering.",
+   "torn": "gold collar broken in half, body chains snapped, the loincloth's edge ripped",
+   "debuffed": "He stands bowed with all four wings trailing on the ground, cupping his faint ember heart.",
+   "cry": "He throws his arms and all four wings wide, chest thrust proudly forward.",
+   "windup": "He arches back to the left, wings raised, one hand drawing a fire ribbon from his chest.",
+   "attack": "He sweeps forward to the right, flinging the fire ribbon from his outstretched hand, wings streaming behind.",
+   "defeated": "He lies on his back on his own crumpled wings, eyes closed, his chest dark.",
+   "grip": "right hand"
+  }
+ },
+ "demons-rogue-normal-b": {
+  "round": "pilot-four",
+  "concept": {
+   "id": "demons-rogue-normal-b",
+   "faction": "Demons",
+   "archetype": "Rogue",
+   "rank": "normal",
+   "who": "Succubus who slips in close as a kiss and stabs with two long hairpins.",
+   "member": "succubi and incubi",
+   "sex": "woman",
+   "people": "succubus",
+   "body": "slender",
+   "look": "Slim rose-red body on black goat legs, bat wings folded like a cloak, swept-back horns, tumbling black hair, solid pink eyes, long spade-tipped tail",
+   "expression": "inviting, half-lidded",
+   "clothes": "Black silk bandeau, tiny black hip wrap knotted with gold thread, gold rings around her horns and tail",
+   "weapon": "Two long sharp gold hairpins",
+   "colours": [
+    "rose red",
+    "black",
+    "gold"
+   ]
+  },
+  "splash": {
+   "pose": "She leans in very close with an inviting, half-lidded smile at the viewer, one gold hairpin raised to stab, the other held low.",
+   "movement": false,
+   "place": "Late at night, in a tavern's upstairs hallway with red curtains and one lantern."
+  },
+  "sprite": {
+   "idle": "beckons with her tail, hairpin against her lips",
+   "hurt": "stumbles on her hooves, hip wrap tearing",
+   "debuffed": "hugs herself in drooping wings, knees knocking",
+   "cry": "opens her cloak of wings, blowing a kiss",
+   "blow": "steps into an embrace, stabbing both hairpins",
+   "defeated": "curled on her side under one bat wing"
+  },
+  "art": {
+   "who": "Slender rose-red succubus, a woman with black goat legs, bat wings folded like a cloak, swept-back horns, tumbling black hair and a long spade-tipped tail.",
+   "idle": "She holds a long gold hairpin against her lips and beckons with her tail, wickedly inviting.",
+   "hurt": "She stumbles back to the left on her hooves, wings flung open, startled and angry.",
+   "torn": "hip wrap ripped up one side, one edge of the bandeau frayed, chest and hips covered",
+   "debuffed": "She hugs herself inside her drooping wings, knees knocking together, tail limp on the ground.",
+   "cry": "She throws her wings wide open and blows a kiss, one hairpin raised high.",
+   "windup": "She coils back to the left on bent legs, wings lifted, both long hairpins drawn back high.",
+   "attack": "She springs to the right as if into an embrace, stabbing both hairpins forward.",
+   "defeated": "She lies curled on her side under one bat wing, her hairpins dropped beside her.",
+   "grip": "one weapon in each hand"
+  }
+ },
+ "devils-heavyweight-boss-a": {
+  "round": "pilot-four",
+  "concept": {
+   "id": "devils-heavyweight-boss-a",
+   "faction": "Devils",
+   "archetype": "Heavyweight",
+   "rank": "boss",
+   "who": "Goat-headed giant gatekeeper of the pit who swings the gate's enormous iron key like a club",
+   "member": "pit devils",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Towering giant, black goat's head, vast spiralling horns, blood-red muscle, shaggy hooved legs, a keyhole through his chest blazing with furnace light",
+   "expression": "blank, terrible stare",
+   "clothes": "Iron door hinges bolted along both shoulders, wide bronze belt, heavy black loincloth, thick chains hanging from the wrists",
+   "weapon": "tree-long iron key with jagged red-hot teeth",
+   "colours": [
+    "blood red",
+    "iron black",
+    "bronze"
+   ]
+  },
+  "splash": {
+   "pose": "He stands like a tower with the giant red-hot key resting across his shoulders, staring blankly down at the viewer.",
+   "movement": false,
+   "place": "Under a black, smoky sky, before a giant iron gate in a cliff."
+  },
+  "sprite": {
+   "idle": "stands with both hands on the upright key",
+   "hurt": "shoulder hinge tears loose, one hoof skidding back",
+   "debuffed": "keyhole gone dim, key dragging behind him",
+   "cry": "turns the key in his own chest",
+   "blow": "swings the giant key low like a scythe",
+   "defeated": "toppled like a gate, smoke leaving his keyhole"
+  },
+  "art": {
+   "who": "Towering blood-red devil giant with a black goat's head, vast spiralling horns, shaggy hooved legs, a glowing keyhole through his chest and iron hinges bolted along his shoulders.",
+   "idle": "He stands like a tower, both hands resting on the giant upright key, staring blankly.",
+   "hurt": "He skids back to the left on one hoof, a shoulder hinge tearing loose, head snapped back.",
+   "torn": "one iron shoulder hinge ripped off, wrist chains broken, the loincloth's edge torn",
+   "debuffed": "He trudges bent low, dragging the giant key behind him, his great horns drooping.",
+   "cry": "He turns a key in the keyhole of his own chest, head thrown back, bellowing.",
+   "windup": "He twists far back to the left, the giant key raised upright in both hands.",
+   "attack": "He swings the giant key low to the right like a scythe, his whole body behind it.",
+   "defeated": "He lies toppled flat on his back like a fallen gate, the key across him.",
+   "grip": "both hands"
+  }
+ },
+ "devils-hexer-boss-a": {
+  "round": "pilot-four",
+  "concept": {
+   "id": "devils-hexer-boss-a",
+   "faction": "Devils",
+   "archetype": "Hexer",
+   "rank": "boss",
+   "who": "The Infernal Auctioneer, archdevil who rings a handbell and sells off his enemies' strength and courage",
+   "member": "archdevils",
+   "sex": "man",
+   "people": "devil",
+   "body": "mature",
+   "look": "Tall, commanding devil, wine-red skin, lined handsome face, waxed white moustache and pointed beard, huge spiral horns hung with gold rings, burning gold eyes",
+   "expression": "greedy showman's grin",
+   "clothes": "Sweeping gold brocade coat with towering black silk collar, wine waistcoat, black breeches, numbered parchment lot tags dangling from every button",
+   "weapon": "gold handbell and a fan of glowing lot tags",
+   "colours": [
+    "gold",
+    "wine",
+    "ivory"
+   ]
+  },
+  "splash": {
+   "pose": "He rings his gold handbell high and thrusts a fan of glowing lot tags at the viewer with a greedy showman's grin.",
+   "movement": true,
+   "place": "In the evening, on the wooden stage of an auction house full of crates."
+  },
+  "sprite": {
+   "idle": "fans himself with lot tags, eyeing the bidders",
+   "hurt": "coat buttons burst, lot tags flying everywhere",
+   "debuffed": "shakes a silent bell, moustache wilting",
+   "cry": "calls for bids, arms thrown wide",
+   "blow": "rings the bell, flings a glowing tag",
+   "defeated": "flat on his back, sold tag on chest"
+  },
+  "art": {
+   "who": "Tall, mature, wine-red devil man with a waxed white moustache and pointed beard, huge spiral horns hung with gold rings and a sweeping gold brocade coat covered in lot tags.",
+   "idle": "He fans himself with a spread of lot tags, handbell at his hip, grinning greedily.",
+   "hurt": "He reels back to the left, coat bursting open, lot tags flying everywhere, aghast.",
+   "torn": "one coat sleeve and the tall collar ripped off, the waistcoat burst open",
+   "debuffed": "He stoops with a wilting moustache, shaking his silent handbell beside his ear in dismay.",
+   "cry": "He throws both arms wide, handbell held high, calling for bids with a greedy grin.",
+   "windup": "He leans back to the left, the gold handbell raised high, a lot tag tucked against his chest.",
+   "attack": "He lunges to the right, swinging the handbell out and flinging the lot tag ahead of it.",
+   "defeated": "He lies flat on his back, a lot tag on his chest, his handbell tipped over beside him.",
+   "grip": "right hand"
+  }
+ },
+ "devils-balanced-fighter-elite-a": {
+  "round": "pilot-four",
+  "concept": {
+   "id": "devils-balanced-fighter-elite-a",
+   "faction": "Devils",
+   "archetype": "Balanced Fighter",
+   "rank": "elite",
+   "who": "Contract-bound Southern general whose chains of glowing ink haul him upright each time he falls",
+   "member": "the bound",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "look": "Tall, broad-shouldered mortal, dark brown skin, close-cropped greying hair, short beard, chains of glowing red ink rising from his wrists and shoulders",
+   "expression": "proud, exhausted defiance",
+   "clothes": "Battered gold breastplate with a parchment contract nailed across it, torn scarlet general's cape, white pleated kilt, tall sandals",
+   "weapon": "heavy curved sabre and small round gold shield",
+   "colours": [
+    "scarlet",
+    "polished silver",
+    "teal"
+   ]
+  },
+  "splash": {
+   "pose": "He rises from one knee as glowing ink chains haul him up, sabre and shield ready, glaring at the viewer in weary defiance.",
+   "movement": true,
+   "place": "In late afternoon, in blowing dust, on the broken steps of a desert fort."
+  },
+  "sprite": {
+   "idle": "guards behind round shield, ink chains hanging slack",
+   "hurt": "knocked sideways, chains jerking him back upright",
+   "debuffed": "dangles limp from his chains like a puppet",
+   "cry": "strikes his sabre against the nailed contract",
+   "blow": "bashes with the shield, then slashes the sabre",
+   "defeated": "kneels dead still, chains faded, contract torn"
+  },
+  "art": {
+   "who": "Tall, broad-shouldered, dark-skinned human man with cropped greying hair and short beard, chains of red ink rising from his wrists and shoulders, gold breastplate, torn scarlet cape.",
+   "idle": "He stands guard behind his small round shield, sabre ready, ink chains hanging slack, proud and tired.",
+   "hurt": "He is knocked sideways to the left, the ink chains at his wrists jerking him upright.",
+   "torn": "scarlet cape ripped away, half the breastplate broken off, one sandal lost",
+   "debuffed": "He dangles limp from his taut ink chains like a puppet, feet dragging, head hanging.",
+   "cry": "He strikes his sabre against the contract nailed to his breastplate, shouting in defiance.",
+   "windup": "He coils back to the left behind his round shield, the curved sabre drawn up high.",
+   "attack": "He lunges to the right past his shield, slashing the curved sabre out at full reach.",
+   "defeated": "He kneels slumped and still, chin on his chest, the torn contract and sabre before him.",
+   "grip": "right hand"
+  }
+ },
+ "devils-sniper-normal-b": {
+  "round": "pilot-four",
+  "concept": {
+   "id": "devils-sniper-normal-b",
+   "faction": "Devils",
+   "archetype": "Sniper",
+   "rank": "normal",
+   "who": "One-eyed imp lookout who hovers far back and fires a musket twice her length",
+   "member": "imps",
+   "sex": "woman",
+   "people": "imp",
+   "body": "slender",
+   "look": "Small orange-red imp, one enormous amber eye filling half her weathered face, crooked little horns, frizzy black hair, whirring bat wings, long looped tail",
+   "expression": "unblinking, tongue between teeth",
+   "clothes": "Black tricorne jammed between her horns, black jerkin buttoned to the chin, brown breeches, powder horn at the hip",
+   "weapon": "very long flintlock musket, tail steadying the barrel",
+   "colours": [
+    "black",
+    "walnut brown",
+    "orange red"
+   ]
+  },
+  "splash": {
+   "pose": "She hovers in the air, aiming her very long musket down at the viewer, tail round the barrel, tongue between her teeth.",
+   "movement": true,
+   "place": "On a windy, overcast day, high among the chimneys and tiled roofs of a town."
+  },
+  "sprite": {
+   "idle": "hovers, sighting down the musket on her tail",
+   "hurt": "tumbles through the air, catching her tricorne",
+   "debuffed": "rubs her watering eye, musket dragging her down",
+   "cry": "whistles through her fingers, pointing out the target",
+   "blow": "fires the musket, recoil somersaulting her backwards",
+   "defeated": "sprawled under her musket, tricorne over her eye"
+  },
+  "art": {
+   "who": "Small, slender, orange-red imp woman with one enormous amber eye, crooked little horns, frizzy black hair, bat wings, a long looped tail and a black tricorne.",
+   "idle": "She hovers, sighting along her very long musket, its slanted barrel propped on her looped tail.",
+   "hurt": "She tumbles backwards through the air to the left, grabbing at her tricorne, her eye wide.",
+   "torn": "one jerkin sleeve ripped off, one breeches leg torn away, the powder horn's strap snapped",
+   "debuffed": "She flutters low, rubbing her watering eye, the heavy musket dragging her down.",
+   "cry": "She hovers high, whistling through her fingers and pointing out her target, the musket upright beside her.",
+   "windup": "She hovers leaning back to the left, the long musket held upright in both hands, eye narrowed.",
+   "attack": "She fires the long musket straight out to the right, her body stretched out flat behind it.",
+   "defeated": "She lies sprawled on her back under her long musket, the tricorne over her eye.",
+   "grip": "both hands"
+  }
  }
 }

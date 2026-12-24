@@ -1,0 +1,62 @@
+[
+ {
+  "id": "vampires/thrower-boss-a",
+  "like": "ghosts/thrower-elite-a",
+  "wrong": "Hulking gravedigger heaving a carved headstone overhead in a drizzly night graveyard, scowling down, again.",
+  "instead": "He wrenches a leaning headstone out of the earth with both claws, soil flying, glaring up."
+ },
+ {
+  "id": "skeletons/thrower-boss-b",
+  "like": "beasts/thrower-boss-a",
+  "wrong": "Giant crested ape with bared fangs hoists a boulder overhead in the jungle, again.",
+  "instead": "It bowls a boulder one-handed along the ground at the viewer, other bony fist planted, roaring."
+ },
+ {
+  "id": "northern-jarldom/thrower-boss-a",
+  "like": "greenskins/thrower-boss-a",
+  "wrong": "Colossal brute heaves a millstone overhead in both arms, about to crush the viewer, again.",
+  "instead": "He spins with the millstone swung out at hip height by its iron ring, growling."
+ },
+ {
+  "id": "gargoyles/thrower-normal-a",
+  "like": "dragons/thrower-elite-b",
+  "wrong": "Same athlete coiled low, bronze disc swung far behind, looking over his shoulder.",
+  "instead": "He whips out of his spin, arm flung forward, the bronze discus just leaving his fingers."
+ },
+ {
+  "id": "skeletons/thrower-boss-a",
+  "like": "dragons/thrower-elite-b",
+  "wrong": "Same discus coil: crouched low, big bronze disc swung far behind, eyes on the viewer.",
+  "instead": "He strides forward, one bronze disc raised flat overhead, a second held low at his hip."
+ },
+ {
+  "id": "northern-jarldom/thrower-elite-a",
+  "like": "southern-isles/thrower-boss-a",
+  "wrong": "Another brooding human whaler with a roped barbed harpoon cocked above his shoulder.",
+  "instead": "Boot on the prow, he bends forward, harpoon just hurled down at the viewer, rope racing out."
+ },
+ {
+  "id": "southern-isles/thrower-normal-a",
+  "like": "soldiers/thrower-normal-a",
+  "wrong": "Same man touching a burning cord to a round bomb held up beside his head.",
+  "instead": "He lobs a flaming firepot underarm at the viewer, smouldering cord clenched between his teeth."
+ },
+ {
+  "id": "southern-isles/thrower-normal-b",
+  "like": "dragons/thrower-normal-a",
+  "wrong": "Another sturdy, angry woman hurling a square cleaver overarm at the viewer.",
+  "instead": "She rips two galley knives from her hanging belt, arms crossed low, lunging at the viewer."
+ },
+ {
+  "id": "soldiers/thrower-normal-b",
+  "like": "slavers/thrower-elite-a",
+  "wrong": "Another human spearwoman with javelin drawn back behind a raised small round metal shield.",
+  "instead": "She lunges off her front foot, javelin just leaving her hand, shield swung out behind her."
+ },
+ {
+  "id": "wolfkin-tribes/thrower-elite-b",
+  "like": "tribesmen/thrower-boss-b",
+  "wrong": "Another huntress reaching up to catch a curved throwing weapon returning through the air.",
+  "instead": "She crouches side-on, one curved bone drawn back across her chest for a flat backhand throw."
+ }
+]
