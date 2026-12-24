@@ -17,7 +17,7 @@ def uri(p, w, q=80):
     im = Image.open(p).convert('RGB'); im = im.resize((w, round(im.height*w/im.width)), Image.LANCZOS); b = io.BytesIO(); im.save(b, 'JPEG', quality=q)
     return 'data:image/jpeg;base64,'+base64.b64encode(b.getvalue()).decode()
 def mark(r): return '' if not r['accepted'] else ('accepted picture, kept' if r['building'] in SAME else 'accepted picture, new space')
-DEEP = lambda r: 'never' if r['below'] == '-' else 'always' if r['building'] == 'Mine' else r['below'] or 'the same space'
+DEEP = lambda r: 'never' if r['below'] == '-' else 'always' if r['building'] in ('Mine', 'Port') else r['below'] or 'the same space'
 # the core page's table
 md = []
 for k in KINDS:
@@ -43,12 +43,10 @@ bright = '<h3 class="bh">War Room, one building through its four tiers</h3><div 
 LAY = [('warroom-T3', 'War Room, tier 3'), ('port-T2', 'Port, tier 2'), ('pillory-T3', 'Pillory Hall, tier 3'), ('mine-T1', 'Mine, tier 1')]
 layers = ''.join(f'<h3 class="bh">{n}</h3><div class="two">'+fig(k+'-whole', '1. The whole room')+fig(k+'-layers', 'In the game: background, people, front pieces')+fig(k+'-front', '2. The front pieces, lifted out')+fig(k+'-back', '3. The background, front pieces taken away')+'</div>' for k, n in LAY)
 PIL = [('Farm through the year', [(f'farm-T1-{s}-land', s.capitalize()) for s in ('spring', 'summer', 'autumn', 'winter')]), ('Pasture through the year', [(f'pasture-T2-{s}-land', s.capitalize()) for s in ('spring', 'summer', 'autumn', 'winter')]),
- ('Prison, two ways', [('prison-T3-people', 'A cell each'), ('prison-one-cell-T3-people', 'One big cell')]),
- ('Port, on the ground or below it', [('port-T2-land', 'Ground floor, its own harbour water behind it'), ('port-below-T2', 'Below ground, a sea cave')]),
- ('Guard Post, no roof', [('guard-post-T1-open', 'The picture itself: the checks are see-through'), ('guard-post-T1-land', 'Over the panorama, summer'), ('guard-post-T1-winter-land', 'Winter')]),
- ('Other open rooms, over the panorama', [('pillory-square-T3-land', 'Pillory Hall'), ('work-yard-T1-land', 'Work Yard'), ('archery-range-T2-land', 'Tournament Grounds'), ('thrall-yard-T2-land', 'Captive Yard'), ('gate-T3-land', 'Gate, keeping its road'), ('garden-T4-land', 'Garden, through its glass')]),
- ('Windows, over the panorama', [('library-T4-land', 'Library'), ('dormitory-T2-land', 'Dormitory')]),
- ('Below ground', [('dormitory-below-T2', 'Dormitory'), ('prison-below-T1', 'Prison'), ('kitchen-below-T2', 'Kitchen'), ('library-below-T4', 'Library'), ('garden-below-T4', 'Garden'), ('pillory-square-below-T3', 'Pillory Hall')])]
+ ('Gate, its own road stretching back', [('gate-T3-land', 'Usual'), ('gate-T3-winter-land', 'Winter')])]+[(n, [(f'{f}-land', 'Usual'), (f'{f}-winter-land', 'Winter')]) for n, f in
+ (('Archery Range, a balcony', 'archery-range-T2'), ('Discipline Yard, a balcony', 'discipline-yard-T2'), ('Work Yard', 'work-yard-T1'), ('Guard Post', 'guard-post-T1'), ('Pillory Square', 'pillory-square-T3'))]+[
+ ('Port, on an underground river', [('port-below-T2', 'Always below ground')]), ('Prison', [('prison-one-cell-T3-people', 'One big cell, four thralls')]),
+ ('Glass and windows', [('garden-T4-land', 'Garden, glass half see-through'), ('library-T4-land', 'Library'), ('dormitory-T2-land', 'Dormitory')]), ('Thrall Yard', [('thrall-yard-T2-land', 'Summer')])]
 pilots = ''.join(f'<h3 class="bh">{e(n)}</h3><div class="two">'+''.join(fig('rooms/'+f, c) for f, c in fs)+'</div>' for n, fs in PIL)
 page = (H/'page.src.html').read_text().replace('{{HERO}}', uri(IMG/'final/mixed-T3.jpg', 1500, 82)).replace('{{SECS}}', secs).replace('{{SLOTS}}', slots).replace('{{BRIGHT}}', bright).replace('{{LAYERS}}', layers).replace('{{PILOTS}}', pilots).replace('{{NAV}}', ''.join(f'<a href="#{k.split()[0].lower()}">{k}</a>' for k in KINDS))
 (H/'raw').mkdir(exist_ok=True); (H/'raw/page.html').write_text(page); print(len(rows), 'rows;', len(page)//1024, 'KB')

@@ -20,7 +20,7 @@ W = """A room in a fantasy mercenary company's fort, the empty scenery of a 2D s
 The floor runs on to the bottom edge. A grown person standing on it would be a little under half the picture's height.
 
 """
-WF = """The attached picture is a room of a 2D side-view game. Draw one layer of it alone: only the front pieces ({front}), in exactly the same place, size and look, in the same wide 16:9 frame. All the rest is one flat, even magenta, #FF00FF, with no floor or shadow.
+WF = """The attached picture is a room of a 2D side-view game. Draw one layer of it alone: only the front pieces ({front}), in exactly the same place, size and look, in the same wide 16:9 frame. All the rest is empty, with no floor or shadow.
 
 """
 WB = """The attached picture is a room of a 2D side-view game. Paint the same picture again with these changes:
@@ -28,12 +28,14 @@ WB = """The attached picture is a room of a 2D side-view game. Paint the same pi
 Everything else stays exactly as it is.
 
 """
-# the land and the sky are the game's own panorama behind the room (the designer: "for rooms with open background, make it transparent"): the background picture comes back with the outdoors in flat magenta, which open.py cuts out
-OWN = {'Farm': 'field', 'Pasture': 'meadow', 'Gate': 'road', 'Port': 'harbour water'}
+# the land and the sky are the game's own panorama behind the room (the designer: "for rooms with open background, make it transparent"): the background picture comes back with the outdoors really transparent for glass (TR=true in draw.sh); the others in flat magenta, which open.py cuts (round 9: real transparency left the sky hazy or painted in 8 of 20)
+OWN = {'Farm': 'field', 'Pasture': 'meadow', 'Gate': 'road'}
 OUT_G = '\n- The sky and the far land beyond its own {own} are gone: flat, even magenta, #FF00FF, fills their whole place, as if cut out with scissors. The {own} itself stays.'
 OUT = '\n- The outdoors is gone: wherever sky, clouds, land or trees show through an opening or a window, flat, even magenta, #FF00FF, fills the whole place, as if cut out with scissors.'
 # an open room is still a room of the fort; it may stand on any floor, so nothing is behind it. The Farm and the Pasture are always at ground level and keep their own land (the designer, pt 2253)
-IN_FORT = {'': '', 'yes': " It is one room of the fort, with the fort's own floor and side walls. Its whole back is open, with nothing behind it but empty sky.", 'ground': " It is one room of the fort at ground level, with the fort's own floor and side walls."}
+IN_FORT = {'': '', 'glass': '', 'yes': " It is a balcony of the fort: the fort's own floor and side walls, a railing along its open back, and nothing beyond the railing but empty sky.", 'ground': " It is one room of the fort at ground level, with the fort's own floor and side walls."}
+BG = 'Background: transparent wherever the outdoors was; the room itself is fully opaque.\n'
+GLASS = lambda b, x: x.replace('flat, even magenta, #FF00FF, fills the whole place, as if cut out with scissors.', 'the whole place is fully transparent, cut out of the picture.')+BG if ROWS[b]['open'] == 'glass' else x  # glass is drawn really transparent, so it stays half see-through
 slug = lambda b: b.lower().replace("'", '').replace(',', '').replace(' ', '-')
 def prompts(b, t, below=False):
     r = ROWS[b]; assert not (below and r['below'] == '-'), b+' stands on the ground floor only'
@@ -43,15 +45,15 @@ def prompts(b, t, below=False):
     w = W
     for a, c in DEEP if below else []: assert w.count(a) == 1, a; w = w.replace(a, c)
     if r['front'] == 'none':  # no front pieces: one picture, nothing to lift
-        a = ' At the front, out on the floor: {front}, {high}.'; assert a in w; return {'W': w.replace(a, '').format(**f)+END, 'WB': WB.replace('\n- Its front pieces ({front}) are gone: the floor and wall behind them show instead.', '').format(out=out)+STYLE+'\n'}
-    return {'W': w.format(**f)+END, 'WF': WF.format(**f)+STYLE+'\n', 'WB': WB.format(out=out, **f)+STYLE+'\n'}
-SEASON = ' Paint it in {s}: the plants, animals, ground and light as they are then. The room and the places of its things stay the same.'
-def seasons(b, t):  # the two layers of each season, straight from the whole picture
-    p = prompts(b, t); o = {}
-    for s in ('spring', 'summer', 'autumn', 'winter'):
-        for k in ('WB', 'WF'):
-            if k in p: h, tail = p[k].split('\n\n', 1); o[f'{k}-{s}'] = h.rstrip()+SEASON.format(s=s)+'\n\n'+tail
-    return o
+        a = ' At the front, out on the floor: {front}, {high}.'; assert a in w; return {'W': w.replace(a, '').format(**f)+END, 'WB': GLASS(b, WB.replace('\n- Its front pieces ({front}) are gone: the floor and wall behind them show instead.', '').format(out=out)+STYLE+'\n')}
+    return {'W': w.format(**f)+END, 'WF': WF.format(**f)+STYLE+'\nBackground: fully transparent.\n', 'WB': GLASS(b, WB.format(out=out, **f)+STYLE+'\n')}
+SEASON = '\n- It is {s}: {w}.'
+YEAR = {'spring': 'young green shoots, blossom on the trees, spring flowers', 'summer': 'everything is green and in full flower', 'autumn': 'ripe crops, orange and red leaves, warm low light',
+        'winter': 'bare branches, crops at rest, snow on the ground outdoors. The room itself, under its roof, is dry and free of snow'}
+OPEN_WINTER = 'cold pale light, snow lying on the floor and along the railing'
+def seasons(b, t):  # each season's background, from the whole picture; '2' = the plain picture and winter, '4' = where plants or animals show. The front pieces stay the same
+    p = prompts(b, t)['WB']; a = '\nEverything else stays exactly'; assert p.count(a) == 1
+    return {f'WB-{s}': p.replace(a, SEASON.format(s=s, w=OPEN_WINTER if s == 'winter' and b in ('Guard Post', 'Discipline Yard', 'Thrall Yard') else YEAR[s])+a) for s in (('spring', 'summer', 'autumn', 'winter') if ROWS[b]['seasons'] == '4' else ('winter',))}
 if __name__ == '__main__':
     for a in range(1, len(sys.argv), 2):  # a tier written 3b is below ground
         b, tb = sys.argv[a], sys.argv[a+1]

@@ -98,6 +98,13 @@ The Gate as the place for openings was dropped (point 2252); its accepted pictur
 - **Prison III:** four cells and one big cell, each with four thralls behind bars cut by `thin.py`. The first cast had a tied, barely dressed rest sprite (easterner-woman--thrall-cooking-2); swapped for dressed ones.
 - v5's panorama is made for the ground floor: from a higher floor only a low strip of land shows.
 
+**Round 9, the designer's corrections** (point 2258): the Port only underground on a river, two or four seasons, balconies, the Farm's own crops and flowers, one big cell.
+
+- **Real transparency against magenta:** the front pieces came back clean and in place each time (match 0.90 on both measured), and the Garden's glass half see-through. The first three backgrounds looked fine too, so all were switched; then 8 of 20 came back with the sky hazy (alpha 40 to 220) or still painted. Magenta cut in all of the redraws. So: front pieces and glass transparent, other backgrounds magenta. `alpha.py` measures it.
+- **The cut:** `open.py` now also takes small gaps (between spokes and beams) and removes the pink cast within 9 pixels of a cut. Left: a faint tint in the Discipline Yard's wheel and cages.
+- **Seasons:** one sentence naming both snow and leaves put snow in the autumn Farm. Each season now names only its own signs, and the winter one says the room under its roof is dry: no snow indoors in the Farm or Pasture (Haiku). The beds inside keep their ripe crops all year; spring still shows pumpkins.
+- **Balconies:** the Archery Range and Discipline Yard have a railing and only sky beyond; the Work Yard's floor ends at the sky with no railing.
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict
