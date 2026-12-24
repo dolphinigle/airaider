@@ -188,6 +188,8 @@ All eight have a ceiling, 10 to 25% of the picture by Haiku: the prompt asked fo
 
 **Round 23, pointing on a numbered grid** (point 2315; `point.py`): the effect scan's way. First answers, last runs: 4 of 25 points on a thing (three in the Library, one in the Laundry), one too far down, one too close; all put right by sending them back (tries: Kitchen 1, Laundry, Bathhouse and Dormitory 2, Library 4; one spare point in the Library still close to the Visitor). Two things pointing alone could not do: the floor behind the bath (it pointed at the wall five times, until it got the room without the bath) and the Library's narrow floor (it kept returning to the shelves until it was given the floor dots). The close-up was tried first on round 21's points: it names the bookshelf, and calls the Laundry's three floor, so round 22's "tub, stool and table" came from the big dots, not the points. Everyone at full size.
 
+**Round 24, the Library again, feet close to the bottom** (point 2317): the blank screen's five at 92% down; three rooms with the gallery (c1 to c3), then two with one storey (d1, d2). All five got every feet point right at the first try, at 92%, since open floor crosses the whole front. Haiku's opinion on giants is no use (it passed the old Library), so `scalecheck.py` has it measure the nearest bookcase on the grid: c1 to c3 0.9, 0.8, 0.8 of a person tall, the old one 1.3, d1 1.6 or more (runs out of the picture), d2 1.2. d1 and d2 wait on the designer. The other four rooms keep round 23's points (feet at 80 to 89% down).
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict

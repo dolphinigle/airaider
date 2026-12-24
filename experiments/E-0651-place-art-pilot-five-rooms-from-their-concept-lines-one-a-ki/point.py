@@ -8,12 +8,12 @@ Point at the floor where each of these FIVE people puts their feet:
 {who}
 - The point is on open floor you can see{hidden}, with floor around it for both feet: never on a shelf, a cupboard, a tub, a stool, a basket or any other thing, not even its lowest edge. A rug is floor.
 - Each one beside the thing they use for that.{front}
-- Near the viewer, so nobody needs shrinking: y from {lo} to 0.89.
+- As near the viewer as the floor allows, so nobody looks like a giant beside the things at the back: y close to 0.92 ({lo} to 0.93; the strip below is covered in the game).
 - At least 0.17 between two people's x, all x from 0.08 to 0.92.
 {redo}
 Answer with only JSON: {{"people":[{{"who":"the role as listed","at":"what they stand beside","feet":[x, y]}}]}}"""
 BATH = """
-- The second picture is the same room with its round bath, which the game draws over the people. The bathers stand just behind the bath's far rim (y about 0.72 to 0.75), seen from the waist up over it; everyone else stands clear of it, to its left or right."""
+- The second picture is the same room with its round bath, which the game draws over the people. The bathers stand just behind the bath's far rim (y about 0.72 to 0.75, never near 0.92), seen from the waist up over it; everyone else stands clear of it, to its left or right."""
 def free(good, W):   # the stretches of x still open, in the picture's fractions
     X = sorted(q['x'] for q in good.values()); e = [-9]+X+[109]; return ', '.join(f"{max(8, a+17)/100:.2f} to {min(92, b-17)/100:.2f}" for a, b in zip(e, e[1:]) if min(92, b-17) >= max(8, a+17))
 def grid(im):
@@ -35,14 +35,14 @@ def one(k):
     im, front = S.room(k); F = S.full(k); whole = im.copy(); front and whole.alpha_composite(front); G = [grid(im)]+([whole] if front and k in S.FRONT else []) if k in S.FRONT else [grid(whole)]; W = S.roles(k); cast = S.ROOMS[k][3]; n = len(cast)
     who = '\n'.join(f'{i+1}. {r}: {d}.' for i, (r, d) in enumerate([(r, d) for r, d, *_ in cast]+[(r, 'one more person, wherever there is good room left') for r in W[n:]])); redo, first, good, miss, fl = '', None, {}, [], None
     for turn in range(5):
-        def go(): P = [dict(q, who=q['who'].split(':')[0].strip()) for q in S.js(raw(G, ASK.format(what=S.ROOMS[k][2], who=who, redo=redo, front=BATH if k in S.FRONT else '', lo=.72 if k in S.FRONT else .76, hidden='' )))['people']]; P.sort(key=lambda q: W.index(q['who'])); assert [q['who'] for q in P] == W; return [dict(who=q['who'], at=q['at'], x=round(float(q['feet'][0])*100, 1), y=round(float(q['feet'][1])*100, 1), size=100) for q in P]
+        def go(): P = [dict(q, who=q['who'].split(':')[0].strip()) for q in S.js(raw(G, ASK.format(what=S.ROOMS[k][2], who=who, redo=redo, front=BATH if k in S.FRONT else '', lo=.72 if k in S.FRONT else .87, hidden='' )))['people']]; P.sort(key=lambda q: W.index(q['who'])); assert [q['who'] for q in P] == W; return [dict(who=q['who'], at=q['at'], x=round(float(q['feet'][0])*100, 1), y=round(float(q['feet'][1])*100, 1), size=100) for q in P]
         P = S.tries(go, 3)
         P = [good.get(q['who'], q) for q in P]   # a point that passed stays
         with ThreadPoolExecutor(3) as ex: U = list(ex.map(lambda q: None if q['who'] in good else under(k, q), P))
         why = {}
         for q, u in zip(P, U):
             if u: why[q['who']] = f"[{q['x']/100}, {q['y']/100}] is on {u}"
-            elif q['y'] > 90 or q['y'] < (71 if k in S.FRONT else 75): why[q['who']] = f"[{q['x']/100}, {q['y']/100}] is too far {'down' if q['y'] > 90 else 'back'}"
+            elif q['y'] > 93.5 or q['y'] < (71 if k in S.FRONT else 86): why[q['who']] = f"[{q['x']/100}, {q['y']/100}] is too far {'down' if q['y'] > 93.5 else 'back'}"
         for a, b in itertools.combinations(P, 2):
             if abs(a['x']-b['x']) < (15 if b in P[:n] else 8) and a['who'] not in why and b['who'] not in why: why[b['who']] = f"[{b['x']/100}, {b['y']/100}] is too close to {a['who']}"
         good = {q['who']: q for q in P if q['who'] not in why}; first = first or dict(why); print(k, 'turn', turn+1, 'wrong:', why or 'none', flush=True)

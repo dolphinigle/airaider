@@ -8,6 +8,11 @@ VISIT = 'a mercenary on a break, looking around, not working'
 # room: (picture, full size % at the front line, what it is, [(role, what they do here, sprite, frame)], the spare points' role)
 ROOMS = {
  'library': ('library-T4b2', 48, 'library', [('Librarian', 'works with the books', 'elf-woman--thrall-lore-3', A), ('Visitor', VISIT, 'dragonkin-man--bow-4', I)]),
+ 'library-c1': ('library-T4c1', 48, 'library', [('Librarian', 'works with the books', 'elf-woman--thrall-lore-3', A), ('Visitor', VISIT, 'dragonkin-man--bow-4', I)]),
+ 'library-d1': ('library-T4d1', 48, 'library', [('Librarian', 'works with the books', 'elf-woman--thrall-lore-3', A), ('Visitor', VISIT, 'dragonkin-man--bow-4', I)]),
+ 'library-d2': ('library-T4d2', 48, 'library', [('Librarian', 'works with the books', 'elf-woman--thrall-lore-3', A), ('Visitor', VISIT, 'dragonkin-man--bow-4', I)]),
+ 'library-c2': ('library-T4c2', 48, 'library', [('Librarian', 'works with the books', 'elf-woman--thrall-lore-3', A), ('Visitor', VISIT, 'dragonkin-man--bow-4', I)]),
+ 'library-c3': ('library-T4c3', 48, 'library', [('Librarian', 'works with the books', 'elf-woman--thrall-lore-3', A), ('Visitor', VISIT, 'dragonkin-man--bow-4', I)]),
  'laundry': ('laundry-T2b2', 48, 'laundry', [('Launderer', 'does the washing', 'catkin-woman--alchemy-1', A), ('Off duty 1', 'a mercenary relaxing here', 'northerner-man--fae-1', L), ('Off duty 2', 'a mercenary relaxing here', 'elf-man--mining-4', L)]),
  'bathhouse': ('bathhouse-T2k-X', None, 'bathhouse', [('Attendant', 'looks after the bath and the towels', 'catkin-woman--alchemy-1', A), ('Bather 1', 'a mercenary enjoying the bath', 'northerner-man--fae-1', L), ('Bather 2', 'a mercenary enjoying the bath', 'elf-man--mining-4', L)]),
  'dormitory': ('dormitory-T2-X', 48, 'dormitory', [('Maid', 'keeps the beds and linen', 'southerner-woman--cooking-4', A)]+[(f'Sleeper {i+1}', 'a mercenary resting by a bed', u, R_) for i, u in enumerate(('northerner-man--fae-1', 'wolfkin-woman--two-handed-heavy-4', 'elf-man--mining-4', 'orc-woman--mining-2'))]),
@@ -28,7 +33,7 @@ FRONT = {'bathhouse': ' The bath stands in front of the dots behind it: the bath
 SIZE = """A {what} in a side-view game, with {n} of our people standing in it, all drawn at full size. From left to right: {who}. For each one, look at the things beside them at the same depth: do they fit, or should they be a little smaller there? Most should stay at 100; someone standing farther back than the others may need less. Small differences do not matter.
 Answer with one JSON object only: {{"people":[{{"who":"the role exactly as listed","beside":"what you compared them with","size":100 or the smaller percent}}]}}"""
 def room(k):
-    f = ROOMS[k][0]; im = land.behind(f, 'plains', 2, 1, None, 700) if f.endswith('b2') else Image.open(RAW/f'pics/rooms/{f}.png'); im = im.convert('RGBA').resize((1672, 941), Image.LANCZOS)
+    f = ROOMS[k][0]; im = land.behind(f, 'plains', 2, 1, None, 700) if f.endswith(('b2', 'c1', 'c2', 'c3', 'd1', 'd2')) else Image.open(RAW/f'pics/rooms/{f}.png'); im = im.convert('RGBA').resize((1672, 941), Image.LANCZOS)
     fp = RAW/f'pics/rooms/{f}-front.png'; return im, P.lift(Image.open(fp)).resize(im.size, Image.LANCZOS) if fp.exists() else None
 def full(k):   # full size = a person at the front line, feet at 84
     if ROOMS[k][1]: return ROOMS[k][1]
