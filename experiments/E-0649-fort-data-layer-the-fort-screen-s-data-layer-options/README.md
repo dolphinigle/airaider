@@ -2,10 +2,10 @@
 id: E-0649
 title: The fort screen's data view, options
 date: 2026-12-24
-status: running
+status: done
 type: lab
 question: How should the fort look when the player switches from the pretty view to the data view, as in Civilization?
-verdict:
+verdict: "C, the colours: each room filled with one colour for how well it runs, with its key icon and one big number (D-1103 point 2217)."
 decisions: [D-1103]
 commit:
 ---
@@ -23,6 +23,10 @@ The designer (D-1103 point 2214): a "data" version of the fort screen, like Civi
 
 ## Result
 
-Round 1 drawn first try, about two minutes each. The page: https://claude.ai/artifact/Re9TJdqKZeh6SG5Mczp4zA (a tab an option, a button flips to the pretty view). Waiting for the designer's pick.
+Round 1 drawn first try, about two minutes each. The page: https://claude.ai/artifact/Re9TJdqKZeh6SG5Mczp4zA (a tab an option, a button flips to the pretty view).
 
 Haiku's read: names, numbers and the interface round the fort hold in all four; everyone adult. C reads easiest; A's second lines and level discs are small. Slips: A has extra empty places in five rooms; B's Smithy is yellow, not green, and its Cellar not faded; D kept a fourth layer button, has wrong tiers, and its books ribbon runs under two other rooms, so it reads as feeding them.
+
+## Verdict
+
+C (D-1103 point 2217): "i think C is good enough. in particular, it "reuses" the production building key icons." Saved as `docs/img/concept-art/screens/fort-5-data-view.jpg`. C shows no workers, so the Jobs and Toggles layers still need a place.
