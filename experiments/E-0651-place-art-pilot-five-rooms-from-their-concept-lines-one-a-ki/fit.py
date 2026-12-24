@@ -2,9 +2,15 @@
   python3 fit.py [room ...]  -> shift and difference of each layer against W; raw/shown/<room>-X.jpg (with people), raw/cut/<room>-X-front.png"""
 import sys, json, pathlib, numpy as np
 from PIL import Image; from scipy import ndimage as N; from concurrent.futures import ThreadPoolExecutor
-import layers as L, place as P
+import layers as L, place as P, land
 H = pathlib.Path(__file__).resolve().parent; RAW = H/'raw'; sys.path.insert(0, str(H.parents[1]/'v5/server/unitart')); import magenta_key as K
+COOK = ['southerner-woman--cooking-4', 'orc-man--cooking-5', 'easterner-man--cooking-5']
 CAST = {  # the short prompts' rooms (room.py)
+ 'rooms/garden-T4': [('elf-woman--elemental-4', P.LEISURE), ('northerner-man--fae-1', P.LEISURE), ('catkin-woman--alchemy-1', P.IDLE)],
+ 'rooms/library-T4': [('northerner-man--fae-1', P.LEISURE), ('elf-woman--elemental-4', P.LEISURE), ('catkin-woman--alchemy-1', P.IDLE)],
+ 'rooms/kitchen-T2': [(u, w) for u, w in zip(COOK, (P.WORK_A, P.WORK_B, P.WORK_A))],
+ 'rooms/apothecary-T2': [('catkin-woman--alchemy-1', P.WORK_A), ('elf-woman--elemental-4', P.IDLE), ('northerner-man--fae-1', P.IDLE)],
+ 'rooms/laundry-T2': [('catkin-woman--alchemy-1', P.IDLE), ('northerner-man--fae-1', P.LEISURE), ('elf-woman--elemental-4', P.LEISURE)],
  'rooms/dormitory-T2': [('northerner-man--fae-1', P.REST), ('catkin-woman--alchemy-1', P.LEISURE), ('orc-man--polearm-1', P.REST), ('elf-woman--elemental-4', P.LEISURE)],
  'rooms/prison-T3': [('dragonkin-man--thrall-cooking-2', P.REST), ('orc-woman--thrall-cooking-5', P.REST), ('southerner-woman--thrall-cooking-5', P.REST), ('easterner-man--thrall-cooking-1', P.REST)],
  'rooms/prison-one-cell-T3': [('dragonkin-man--thrall-cooking-2', P.REST), ('orc-woman--thrall-cooking-5', P.REST), ('southerner-woman--thrall-cooking-5', P.REST), ('easterner-man--thrall-cooking-1', P.REST)]}
@@ -21,8 +27,8 @@ def shift(a, b, m):  # best whole-pixel move of b onto a, by edges inside mask m
     return best
 def prep(r):
     w = Image.open(RAW/f'pics/{r}-W.png').convert('RGB'); S = w.size; A = np.asarray(w).astype(float)
-    f = Image.open(RAW/f'pics/{r}-WF.png').convert('RGB'); s0 = f.size; f = f.resize(S, Image.LANCZOS); q = K.key(np.asarray(f)); q = np.asarray(q[0] if isinstance(q, tuple) else q).astype('uint8'); b = Image.open(RAW/f'pics/{r}-WB.png').convert('RGB').resize(S, Image.LANCZOS); B = np.asarray(b).astype(float)
-    m = q[..., 3] > 128; inn = N.binary_erosion(m, iterations=6); out = ~N.binary_dilation(m, iterations=40)
+    f = P.lift(Image.open(RAW/f'pics/{r}-WF.png')); s0 = f.size; f = f.resize(S, Image.LANCZOS); q = np.asarray(f); b = Image.open(RAW/f'pics/{r}-WB.png').convert('RGBA').resize(S, Image.LANCZOS); solid = N.binary_erosion(np.asarray(b)[..., 3] > 247, iterations=5); b = b.convert('RGB'); B = np.asarray(b).astype(float)
+    m = q[..., 3] > 128; inn = N.binary_erosion(m, iterations=6); out = ~N.binary_dilation(m, iterations=40) & solid
     cf, dy, dx = shift(A, q[..., :3].astype(float), inn); cb, by, bx = shift(A, B, out)
     print(f'{r}: sizes {S} {s0}; front covers {m.mean():.0%}, moved ({dx},{dy}) px, match {cf:.2f}; background moved ({bx},{by}) px, match {cb:.2f}, colour difference {np.abs(A-B)[out].mean():.1f} of 255', flush=True)
     lab, n = N.label(m, np.ones((3, 3)))
@@ -34,4 +40,4 @@ if __name__ == '__main__':
     with ThreadPoolExecutor(4) as ex: pl = dict(ex.map(P.haiku, [k for k, _ in got]))   # places are read off the whole picture
     for k, b in got:
         for p in pl[k]['places']: print(k, p['x'], p['y'], p['behind'], p['why'])
-        b.save(RAW/f'pics/{k}.png'); P.show(k)
+        (land.behind(pathlib.Path(k).name[:-2]+'-WB', 'plains', 2, 1, None, 700) if k.startswith('rooms/') else b).resize(Image.open(RAW/f'pics/{k}.png').size, Image.LANCZOS).save(RAW/f'pics/{k}.png'); P.show(k)

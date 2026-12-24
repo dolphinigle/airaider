@@ -6,8 +6,8 @@ set -uo pipefail
 cd "$(dirname "$0")"; id=$1; shift; here=$(pwd); mkdir -p "raw/pics/$(dirname "$id")" "raw/logs/$(dirname "$id")"
 [[ -f raw/pics/$id.png ]] && exit 0
 unset OPENAI_API_KEY CODEX_API_KEY OPENAI_BASE_URL CODEX_THREAD_ID
-# front pieces and glass come back really transparent; the other backgrounds in magenta (round 9)
-TR=${TR:-false}; [[ $id == rooms/*-WF* ]] && TR=true; grep -q '^Background: transparent' "prompts/$id.txt" && TR=true
+# front pieces come back really transparent; backgrounds with the outdoors in magenta (round 10)
+TR=${TR:-false}; [[ $id == rooms/*-WF* ]] && TR=true;
 img=(); at="Use no reference image."
 for ref in "$@"; do img+=(-i "$here/$ref"); done
 (( $# == 1 )) && at="Pass the attached picture as the only referenced image."

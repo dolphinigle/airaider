@@ -105,6 +105,13 @@ The Gate as the place for openings was dropped (point 2252); its accepted pictur
 - **Seasons:** one sentence naming both snow and leaves put snow in the autumn Farm. Each season now names only its own signs, and the winter one says the room under its roof is dry: no snow indoors in the Farm or Pasture (Haiku). The beds inside keep their ripe crops all year; spring still shows pumpkins.
 - **Balconies:** the Archery Range and Discipline Yard have a railing and only sky beyond; the Work Yard's floor ends at the sky with no railing.
 
+**Round 10, more in front** (point 2263): Garden IV, Library IV, Kitchen II, Laundry II, Apothecary II, each with floor pieces and something hanging at the top.
+
+- **Hanging pieces:** "above everyone's heads" alone let the Library's banners reach 40 to 45% of the height; "short, within the top fifth" brought them to 21 to 27%. Haiku: no face covered in any of the five, nothing drawn twice.
+- **Match with the whole picture:** no layer moved more than 1 pixel. Front match 0.88 Kitchen, 0.66 to 0.72 the others; background 0.90 to 0.93, the Garden 0.69. Under the 0.85 line (soft herbs, cloth, flowers and leaves repaint differently), but with no doubles to see.
+- **Glass:** see point 2263. Real transparency worked in 4 of 4 open gaps with a plainer sentence, but in 2 of 5 tries at glazed rooms; magenta plus a pane laid by code worked in 2 of 2.
+- **Left:** the Apothecary's background keeps a plant basket and a planter near the front.
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict

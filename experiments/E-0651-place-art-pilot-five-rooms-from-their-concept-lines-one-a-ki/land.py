@@ -4,8 +4,12 @@ from PIL import Image
 H = pathlib.Path(__file__).resolve().parent; RAW = H/'raw'; PANO = H.parents[1]/'v5/public/img/hold/pano'
 s = importlib.util.spec_from_file_location('cutopen', H/'open.py'); O = importlib.util.module_from_spec(s); s.loader.exec_module(O)
 SKY = {1: ((112, 178, 232), (214, 236, 246)), 2: ((74, 156, 230), (196, 230, 250)), 3: ((120, 160, 206), (248, 222, 190)), 4: ((150, 176, 206), (228, 236, 244))}
+def room(name):  # the background with a sure alpha: the tool leaves the walls a few percent thin, so nearly solid becomes solid and nearly empty becomes empty; between them is glass
+    r = Image.open(RAW/f'pics/rooms/{name}.png')
+    if r.mode != 'RGBA' or (a := np.asarray(r)[..., 3].astype(float)).min() > 60: return O.cut(name)[0]   # the older magenta pictures
+    r = r.copy(); r.putalpha(Image.fromarray((np.clip((a-20)/(205-20), 0, 1)*255).astype('uint8'))); return r
 def behind(name, land, season, up=0, front=None, x=900):
-    r = Image.open(RAW/f'pics/rooms/{name}.png'); r = r if r.mode == 'RGBA' and (np.asarray(r)[..., 3] < 8).mean() > .005 else O.cut(name)[0]; W, h = r.size; a, b = (np.array(c, float) for c in SKY[season]); g = np.linspace(0, 1, h)[:, None]**.8
+    r = room(name); W, h = r.size; a, b = (np.array(c, float) for c in SKY[season]); g = np.linspace(0, 1, h)[:, None]**.8
     im = Image.fromarray(np.repeat((a+(b-a)*g)[:, None], W, 1).astype('uint8'), 'RGB').convert('RGBA')
     p = Image.open(PANO/f'{land}-s{season}.webp').convert('RGBA'); k = (.62 if up else .75)*h/p.height; p = p.resize((round(p.width*k), round(p.height*k)), Image.LANCZOS)
     im.alpha_composite(p.crop((x, 0, x+W, p.height)), (0, round(h*(.98 if up else .86))-p.height)) if h*(.98 if up else .86) >= p.height else None

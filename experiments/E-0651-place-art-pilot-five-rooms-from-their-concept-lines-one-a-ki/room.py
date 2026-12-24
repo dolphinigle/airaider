@@ -15,7 +15,7 @@ STYLE = 'Style: Richly detailed Japanese mobile RPG anime art in vibrant colour.
 END = '\n'.join([STYLE, S['setting']+' The things in the room are colourful.', S['constraints']])+'\n'
 W = """A room in a fantasy mercenary company's fort, the empty scenery of a 2D side-view game. The attached picture shows the whole fort: match its finish and materials, and paint only this one room, filling the wide 16:9 picture, seen straight on and very slightly from above, as if the front wall were taken away.
 
-{name}: {space}; {tier}.{open} It has {things}. At the front, out on the floor: {front}, {high}.
+{name}: {space}; {tier}.{open} It has {things}. At the front, out on the floor: {front}, {high}.{hang}
 
 The floor runs on to the bottom edge. A grown person standing on it would be a little under half the picture's height.
 
@@ -28,25 +28,24 @@ WB = """The attached picture is a room of a 2D side-view game. Paint the same pi
 Everything else stays exactly as it is.
 
 """
-# the land and the sky are the game's own panorama behind the room (the designer: "for rooms with open background, make it transparent"): the background picture comes back with the outdoors really transparent for glass (TR=true in draw.sh); the others in flat magenta, which open.py cuts (round 9: real transparency left the sky hazy or painted in 8 of 20)
+# the land and the sky are the game's own panorama behind the room (the designer: "for rooms with open background, make it transparent"): the background comes back with it in flat magenta, which open.py cuts, laying half see-through glass in the windows (round 10: asked for real transparency, 3 of 5 tries stayed painted and the walls went thin)
 OWN = {'Farm': 'field', 'Pasture': 'meadow', 'Gate': 'road'}
 OUT_G = '\n- The sky and the far land beyond its own {own} are gone: flat, even magenta, #FF00FF, fills their whole place, as if cut out with scissors. The {own} itself stays.'
-OUT = '\n- The outdoors is gone: wherever sky, clouds, land or trees show through an opening or a window, flat, even magenta, #FF00FF, fills the whole place, as if cut out with scissors.'
+OUT = '\n- The outdoors is gone: wherever sky, clouds, land or trees show through an opening or a window, flat, even magenta, #FF00FF, fills the whole place, as if cut out with scissors. Window frames and bars stay.'
 # an open room is still a room of the fort; it may stand on any floor, so nothing is behind it. The Farm and the Pasture are always at ground level and keep their own land (the designer, pt 2253)
 IN_FORT = {'': '', 'glass': '', 'yes': " It is a balcony of the fort: the fort's own floor and side walls, a railing along its open back, and nothing beyond the railing but empty sky.", 'ground': " It is one room of the fort at ground level, with the fort's own floor and side walls."}
-BG = 'Background: transparent wherever the outdoors was; the room itself is fully opaque.\n'
-GLASS = lambda b, x: x.replace('flat, even magenta, #FF00FF, fills the whole place, as if cut out with scissors.', 'the whole place is fully transparent, cut out of the picture.')+BG if ROWS[b]['open'] == 'glass' else x  # glass is drawn really transparent, so it stays half see-through
 slug = lambda b: b.lower().replace("'", '').replace(',', '').replace(' ', '-')
 def prompts(b, t, below=False):
     r = ROWS[b]; assert not (below and r['below'] == '-'), b+' stands on the ground floor only'
     r = dict(r, space=(below and r['below']) or r['space'])
     out = '' if below else OUT_G.format(own=OWN[b]) if b in OWN else OUT
-    f = dict(open=IN_FORT['' if below else r['open']], high=TALL.get(b, 'waist high to a person or lower, with open floor behind'), name='The '+r['building'], tier=TIER[t], **{k: r[k] for k in ('space', 'things', 'front')})
+    both = r['front']+(', and hanging at the top: '+r['hang'] if r.get('hang') else '')
+    f = dict(hang=f" Hanging from the top of the picture, nearest of all: {r['hang']}, short, within the top fifth of the picture, above everyone's heads." if r.get('hang') else '', open=IN_FORT['' if below else r['open']], high=TALL.get(b, 'waist high to a person or lower, with open floor behind'), name='The '+r['building'], tier=TIER[t], front=both, **{k: r[k] for k in ('space', 'things')})
     w = W
     for a, c in DEEP if below else []: assert w.count(a) == 1, a; w = w.replace(a, c)
     if r['front'] == 'none':  # no front pieces: one picture, nothing to lift
-        a = ' At the front, out on the floor: {front}, {high}.'; assert a in w; return {'W': w.replace(a, '').format(**f)+END, 'WB': GLASS(b, WB.replace('\n- Its front pieces ({front}) are gone: the floor and wall behind them show instead.', '').format(out=out)+STYLE+'\n')}
-    return {'W': w.format(**f)+END, 'WF': WF.format(**f)+STYLE+'\nBackground: fully transparent.\n', 'WB': GLASS(b, WB.format(out=out, **f)+STYLE+'\n')}
+        a = ' At the front, out on the floor: {front}, {high}.{hang}'; assert a in w; return {'W': w.replace(a, '').format(**f)+END, 'WB': WB.replace('\n- Its front pieces ({front}) are gone: the floor and wall behind them show instead.', '').format(out=out)+STYLE+'\n'}
+    return {'W': w.format(**dict(f, front=r['front']))+END, 'WF': WF.format(**f)+STYLE+'\nBackground: fully transparent.\n', 'WB': WB.format(out=out, **f)+STYLE+'\n'}
 SEASON = '\n- It is {s}: {w}.'
 YEAR = {'spring': 'young green shoots, blossom on the trees, spring flowers', 'summer': 'everything is green and in full flower', 'autumn': 'ripe crops, orange and red leaves, warm low light',
         'winter': 'bare branches, crops at rest, snow on the ground outdoors. The room itself, under its roof, is dry and free of snow'}
