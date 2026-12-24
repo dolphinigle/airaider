@@ -80,7 +80,97 @@ Five rooms drawn once each, no redraws (`samples/<room>.jpg`; with their people 
 - The background's colours drift by 9 to 14 of 255 from the whole picture, evenly.
 - The pieces fit their rooms better than in round 5: the desk is 29% of the width, and all five Punishers show. Haiku: nobody floats, nobody hidden, 7 to 8 of 10 for a believable room.
 
-Waiting for the designer's read of the layers and the four tiers.
+**Round 7, short prompts and more pilots** (point 2251). `room.py` builds the prompts from a building's row, `room.sh` draws the three pictures, `whole-only.sh` the whole room alone; `look.py`, `ask.py` for Haiku; `gate.py` stages an opening.
+
+- **Overspecified before:** six or seven things a room, places in the picture, one warm-and-cool light for all. Now 272 to about 185 words, the rows 24 to 17 words. Colourfulness 68 to 77 in the five first ones (round 6: 60 to 75), nobody painted in, no text.
+- **Below ground** took three wordings. D-1197's ladder (cellar, vault, undercroft) and one line in the middle of the prompt both gave ordinary halls without windows; the same line in the opening sentence made all eight read as dug underground.
+- **Dormitory II:** four beds, front match 0.90, background 0.96. **Prison III:** four cells, one thrall in each. Its bars came back wrong three times (0.23 to 0.50), so `thin.py` cuts them from the whole picture: whole and clean by Haiku.
+- **Gate III and I:** about 60% of the width is clear floor; two strangers and a cage (E-0650's cut-outs) with two guards fit, also with one uncovered.
+- Haiku on Dormitory and Prison people: nobody floats, sizes fit. The Garden above ground shows the attached fort's winter behind its glass; in play the land comes from the land layer.
+
+The Gate as the place for openings was dropped (point 2252); its accepted picture stands, `gate.py` and the gate pilots are history.
+
+**Round 8, open backs, seasons, the Prison two ways** (point 2253).
+
+- **See-through:** the background call returns the outdoors in flat magenta, `open.py` cuts it with its own key (only flat, near-exact magenta, so pink flowers stay), `land.py` lays v5's panorama behind. One sentence inside the paragraph left the sky painted in 3 of 12 (Guard Post, Pasture, Port); written as a short list of changes, all of them cut. Haiku: edges clean, no gaps; a faint pink rim on the Captive Yard's fig tree and the Port's far sails.
+- **Seasons:** Farm I and Pasture II in four seasons, each painted from the one whole picture with one more sentence: all eight cut clean, the room stays in place. Haiku names autumn and winter at once; spring and summer look alike, the spring needs a clearer sign (bare beds with shoots). The winter Farm still has flowers along its fence.
+- **Open rooms:** the first try gave free-standing yards; "one room of the fort, with the fort's own floor and side walls" and "nothing behind it but empty sky" mended it. The Guard Post has no roof.
+- **Prison III:** four cells and one big cell, each with four thralls behind bars cut by `thin.py`. The first cast had a tied, barely dressed rest sprite (easterner-woman--thrall-cooking-2); swapped for dressed ones.
+- v5's panorama is made for the ground floor: from a higher floor only a low strip of land shows.
+
+**Round 9, the designer's corrections** (point 2258): the Port only underground on a river, two or four seasons, balconies, the Farm's own crops and flowers, one big cell.
+
+- **Real transparency against magenta:** the front pieces came back clean and in place each time (match 0.90 on both measured), and the Garden's glass half see-through. The first three backgrounds looked fine too, so all were switched; then 8 of 20 came back with the sky hazy (alpha 40 to 220) or still painted. Magenta cut in all of the redraws. So: front pieces and glass transparent, other backgrounds magenta. `alpha.py` measures it.
+- **The cut:** `open.py` now also takes small gaps (between spokes and beams) and removes the pink cast within 9 pixels of a cut. Left: a faint tint in the Discipline Yard's wheel and cages.
+- **Seasons:** one sentence naming both snow and leaves put snow in the autumn Farm. Each season now names only its own signs, and the winter one says the room under its roof is dry: no snow indoors in the Farm or Pasture (Haiku). The beds inside keep their ripe crops all year; spring still shows pumpkins.
+- **Balconies:** the Archery Range and Discipline Yard have a railing and only sky beyond; the Work Yard's floor ends at the sky with no railing.
+
+**Round 10, more in front** (point 2263): Garden IV, Library IV, Kitchen II, Laundry II, Apothecary II, each with floor pieces and something hanging at the top.
+
+- **Hanging pieces:** "above everyone's heads" alone let the Library's banners reach 40 to 45% of the height; "short, within the top fifth" brought them to 21 to 27%. Haiku: no face covered in any of the five, nothing drawn twice.
+- **Match with the whole picture:** no layer moved more than 1 pixel. Front match 0.88 Kitchen, 0.66 to 0.72 the others; background 0.90 to 0.93, the Garden 0.69. Under the 0.85 line (soft herbs, cloth, flowers and leaves repaint differently), but with no doubles to see.
+- **Glass:** see point 2263. Real transparency worked in 4 of 4 open gaps with a plainer sentence, but in 2 of 5 tries at glazed rooms; magenta plus a pane laid by code worked in 2 of 2.
+
+**Round 11, the Library's flags and the Prison's front** (point 2267).
+
+- **Library:** the word "banners" also fitted two small ones on the back wall, so the front call lifted them and they floated. "Things of the same kind farther back stay" mended the background but not the front. `fit.py` now compares each front piece with the background: the two wall banners differ by 22 and 23, every real front piece by 53 to 94; under 36 is dropped.
+- **Apothecary:** with the same wording its background came back with the front floor empty (round 10 had left a basket and a planter there).
+- **Prison:** the first bars had gaps of 5% of the width, narrower than a face, so a bar crossed two of four; "as wide apart as a person" gave 6 to 9%. `cells.py` puts each head in a gap. Haiku: no bar over a face, bars whole.
+
+**Round 12, six rooms from scratch, three calls each** (point 2271; `three.sh`): Garden IV, Kitchen II, Library IV, Laundry II, Apothecary II, Prison III. 18 of 18 pictures came back at the first try, and all layers were used as drawn: no piece dropped, no bars cut by code.
+
+- No layer moved more than 1 pixel. Front match 0.81 to 0.90 (Apothecary 0.70), background 0.81 to 0.92 (Garden 0.66, its glass wall now magenta).
+- Haiku: the backgrounds' front floor is empty in all but the Prison (a barrel and a planter at the right edge); no face covered.
+- The people's places: Haiku's own were crowded in the Garden and the Laundry, set by hand there; `cells.py` for the Prison.
+
+**Round 13, people sized by depth** (point 2278). They had all been pasted at 45% of the height, wherever they stood.
+
+- **Size near the front:** the same man at six sizes, Haiku picks the one that fits (`depth.py`, three shuffled tries). Noisy: 24 to 47% by room, pooled 37%. Each room uses the middle of its own and the pooled figure (31 to 42%).
+- **Shrink with depth:** `horizon.py` reads the eye line from the room's edges. Only the Library's is sure (43% of its edges meet at one point, 55% down); the other five are too mixed (6 to 12%) and use 42%, *Claude's* figure.
+- Haiku on the restaged rooms (`people.py`, `cells.py`): sizes right in all six, the far ones naturally smaller, no face covered.
+- **The designer: too small, like kids** (point 2279). Matching full height to the furniture is the wrong measure for big-headed sprites. Now 42% near the front in every room and 34 to 39% farther back; `raw/depth/*.json` keeps the measured figures beside. The tool still draws furniture smaller than the prompt asks.
+
+**Round 14, one scale for every building** (point 2282: "babies in laundry, giants in library"). The six rooms again, 18 calls, 18 pictures.
+
+- **The guide:** `raw/ref/people.png`, three sprites at 42, 36 and 42% of the height, sent with the fort to the first call. All six rooms drew them at their places; `norm.py` found them at 100% of the guide's size (Library), 98 (Kitchen), 88 (Laundry), 84 (Garden, Apothecary), 74 (Prison).
+- **The crop:** the three pictures cut alike until the people match the guide; the Prison loses the most (keeps 74% of its width).
+- **Haiku:** no person left in any of the twelve layers; the furniture nearest a character reaches knee to waist in 17 of 18 readings, chest in one. Its verdicts are mixed for the Kitchen, Laundry and Garden and "adults" for the Apothecary and Prison.
+- The guide also fixes where people stand, the same three places in every room.
+
+**Round 15, people 20 to 30% larger** (point 2283), two ways.
+
+- **Kept: larger sprites in round 14's rooms,** 50% near the front, 47% behind. Haiku: no face covered, no head cut by the hanging pieces, nobody a giant; one child-sized (the crouching elf in the Laundry), the Kitchen's orc bulky.
+- **Dropped: the rooms redrawn around a 50 / 47% guide** (18 calls). The tool drew the people at 68 to 84% of it, so the crop to scale would cut the top 8 to 25% of the room, hanging pieces with it. The guide stays at 42 / 36%.
+
+**Round 16, the rooms redrawn around people of the settled size** (point 2288; `guide-make.py`, `redraw.sh`).
+
+- **The reference:** round 14's room with three standing sprites at 50 / 47 / 50% (the Library's far one 38%) behind its front pieces. Drawn at 100% of it in the Library, 86 Garden, 84 Apothecary, 82 Prison, 80 Kitchen, 78 Laundry (round 15's blank guide: 68 to 84), then cropped to scale. The hanging pieces stay, about a third shorter in the Garden, Laundry and Apothecary.
+- **Haiku on the standing people:** "adults" in 15 of 18 (the Prison's on its first redraw), large or giant in 3 (two of them the Library, whose table was asked for "low"; the word is out of its row now); tables at the thigh in 11, knee 4, waist 3.
+- **Prison, twice:** the first redraw left the bars open in the middle and lost the rack and the rope; the prompt had dropped the line that the bars cross the whole room. With it: unbroken, door shut, all pieces there. `cells.py` now finds the four places itself, where the bars cover the least of each head (0 to 3%) and nobody overlaps.
+- One of 21 calls came back without a picture and drew at the second try.
+
+**Round 17, short prompts and a second painting** (point 2291; `full.sh`, `short-chain.py`, `size.py`, `quality.py`, `samples.py`).
+
+- **What was wrong in round 16:** the crop took front pieces off (share of the picture covered, round 12 to 16: Garden 32 to 10%, Laundry 29 to 5, Prison 28 to 15, Apothecary 27 to 14) and softened all but the Library (edge strength as drawn to cropped: Prison 10.7 to 8.9, Laundry 10.3 to 8.5). The page also compressed each picture twice; now once.
+- **Painted again after the crop** (the FIN prompt, front pieces still listed): sharp, but the front looked "somewhat stuck on" in the Garden (Haiku).
+- **"A rich natural foreground, some of it hanging into the top"** put vines and wisteria into the Kitchen, Library and Prison. Dropped; now "What is nearest the viewer belongs to this room and is where it would really be".
+- **The short prompt** is about 125 words. It ignores the size reference more (people at 54 to 96% of it), so the crop is deeper and the second painting matters more. "At exactly the same size: no zooming out" has to stay in the second painting; without it five rooms zoomed out.
+- **Final:** Garden, Laundry and Apothecary at 98 to 106% of the asked size; Kitchen and Library were still 84 to 90% and were painted three more times, the first of each (100, 98%) used. Sharpness 11.9 (Prison) to 17.2 by room, against 8.4 to 13.9 on the page before.
+- **Front still covers less than in round 12:** Garden 14%, Kitchen 18, Library 28, Laundry 11, Apothecary 11; the Prison 30, bars included.
+- **The Prison is not from the short prompt.** That one first left the bars out, then drew them so dense that they covered a quarter of every head. The one shown is round 16's room painted again with no list of front pieces (bars over 0 to 3% of each head).
+- Haiku on the six staged rooms: no face covered, sizes right, nothing doubled; the backgrounds have no person left. The Apothecary's blue potion stands awkwardly in front of the cat-girl's legs.
+
+**Round 18, the top beam, the corridor, one painting** (point 2294; `one.sh`, `corridor.py`, `first-prison.py`).
+
+- **Repainting is what spoiled the Prison.** Haiku, asked for the better prison with the first one above or below: the first (round 8's one cell) won all 7 times, against the page's and six new ones.
+- **Beam added by one more repaint** (`beam.sh`): right beam, things hung from it, but teacups, inkpots and cutting boards on the floor. Dropped.
+- **One painting from the text** (ONE in `room.py`): with "a wide side-view" the people came at 58 to 82% of the target; with "close up: a person in it is half as tall as the picture, and the ceiling is low above them" at 82 to 102% in 12 tries. Used: Garden 92, Kitchen 94, Library 92, Laundry 90, Apothecary 102.
+- The size guide's own pouch and pickaxe got into the front layers; "with everything they hold, wear or carry" is in the prompts now. The Laundry's layers were redrawn with it, and Haiku still lists a pouch there.
+- **Finest detail is lower than in round 17:** 9.3 to 11.6 against 13.4 to 17.2 for these five; the first Prison was not measured. Round 12's five were 8.1 to 13.0.
+- **Behind the real corridor:** the arch hides the beam's two corners, about half of it. The walker is the size of the people in the rooms. The T2 rooms stand behind T3 pieces; no T2 pieces exist.
+- **The first Prison's bars are close-set:** 0 to 21% of a head covered at the best places, and Haiku sees a bar on three of four faces. The new one (86% of the size) is no better, 6 to 30%.
+
+Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict
 

@@ -243,6 +243,53 @@ What the other buildings add:
 | `screens/building-15-gate.jpg` | Prestige only: the four gates, the last for sale. |
 | `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | Six a sheet, man then woman: 1 northerner, westerner, easterner; 2 southerner, elf, orc; 3 wolfkin, catkin, dragonkin. |
 
+### Opening an unknown: the covers of mercs, captives and relics (9)
+
+Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295; E-0650; playable mock https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA). A merc from a ticket waits wholly hidden under a cloak, standing or sitting. **Settled: the covers only.** Not settled: the reveal's own background, how ten are played, the interface (pt 2284).
+
+| Picture | What it shows |
+|---|---|
+| ![covers 1](../img/concept-art/opening/covers-1.jpg) `opening/covers-1.jpg` | Standing: Melee, Athletics, Magic, Cooking |
+| ![covers 2](../img/concept-art/opening/covers-2.jpg) `opening/covers-2.jpg` | Standing: Survival, Doctor, Smithing, Roguery |
+| ![covers 3](../img/concept-art/opening/covers-3.jpg) `opening/covers-3.jpg` | Standing: Wolfkin, Elf, Northern human, Dragonkin |
+| ![sitting 1](../img/concept-art/opening/sitting-1.jpg) `opening/sitting-1.jpg` | Sitting, first set: fighter against a planted greatsword, mage on two books, cook on a crate, wolfkin on a log |
+| ![sitting 2](../img/concept-art/opening/sitting-2.jpg) `opening/sitting-2.jpg` | Sitting, second set: fighter on a chest, mage cross-legged, cook against a flour sack, wolfkin against a fur bedroll |
+| ![tiers 1](../img/concept-art/opening/tiers-1.jpg) `opening/tiers-1.jpg` | By tier, left to right 1-2, 3, 4 and 5 stars: Melee, Magic |
+| ![tiers 2](../img/concept-art/opening/tiers-2.jpg) `opening/tiers-2.jpg` | By tier: Cooking, Wolfkin |
+| ![captives](../img/concept-art/opening/captives.jpg) `opening/captives.jpg` | Captives: the half-draped cage; tied up in the cloak |
+| ![relics](../img/concept-art/opening/relics.jpg) `opening/relics.jpg` | Relics by tier: wrapped; veiled on a pillar |
+
+**The rules, for every merc cover:**
+- **Which cover:** one per skill lean and one per race lean, and a plain one; a ticket with several leans wears one of them at random (pt 2228). Two variations each at least; 1 and 2 stars may share (pt 2228). The narrow trim along the hem is the star's colour: grey, green, blue, purple, gold.
+- **The garment:** a real, worn cloak of that trade or people, in its own stuff and colours, with one thing of the trade on the back (pts 2247, 2249, 2259). Believable, never a costume or a joke. The hood's shape differs from cover to cover (pt 2264).
+- **Sitting and standing of one trade wear different cloaks** (pt 2281).
+- **What shows:** no face, hair, skin or hand, nothing that tells man from woman; the face opening is dark. Standing: nothing else. Sitting: one slight hint low at the hem (a boot's toe, a shoe's tip, clogs, wolf toes; pt 2274), never a leg.
+- **Size:** every one a grown adult of one sturdy build, nobody lanky, with a full-size head; a sitter's head is as large as when standing (pts 2259, 2269, 2277).
+- **Sitting poses** are natural and at ease, on the ground or a low seat of the trade; no perching, no high pile (pt 2277).
+- **Peoples:** wolfkin a hood with wolf ears (pt 2269); dragonkin a cloak that runs out into a tail, nothing on the back (pt 2259); elves no ear points (pt 2264).
+- **The reveal's motion:** the cloak flies off where they stand or sit, with the thing from the back; the cloak itself never jumps (pt 2280). A sitter's uncovered sprite then jumps up with squash and stretch; the seat stays and fades. The celebrate pose, then the big framed splash (pts 2232, 2240).
+
+**How to draw them** (for the session that makes the full table and the set, pt 2266). Samples are in `opening/samples/`; on the Codex image tool, 16:9, solid magenta behind, the trim in flat blue #0050FF, which the cutter dyes to the star's colour.
+1. **Standing:** attach `cloak.webp` (body and style) and a finished `sheet-*.webp` (the family); four a sheet. A second pass on that sheet changes only the heads, so the hoods differ. Say that every crown stands as high as the sample's; never call a hood low, flat or squat, the whole head shrinks.
+2. **Sitting:** attach one accepted standing figure of the trade at the left of an empty sheet (`ruler-*.webp`) and ask for the same sheet back with two others sitting beside it. It is the ruler: a sitter drawn alone comes out about a third too small. Say "quite other cloaks, nothing of the standing one's garment is repeated". Results: `sitting-*.webp`.
+3. **What flies and what stays:** the empty cloaks in the air, eight a sheet (`standing-flying.webp`, `sitting-flying.webp`); the things from the backs (`standing-loose.webp`, `sitting-loose.webp`); the seats (`seats.webp`). Attach the finished figures and ask for these things alone.
+4. **Check by measuring,** then by a Haiku look: head and body against the ruler (`heads22.py`, `measure.py`), then squished, tiny, silly, anything of the wearer showing, the trade told at a glance.
+5. **A failed one** is drawn afresh, without the failed try attached; it repeats its fault.
+
+Prompts and cutters, all in E-0650: standing `compose17.py`, `compose19.py`, `covers6.py`; sitting `compose23.py`, `covers8.py`, `covers9.py`. `covers.json` there is a first draft of texts for all 31, not a table.
+
+**The rarity on everyone (pt 2295):** a glow in the star's colour on the floor under them, and a thin outline in the same colour round their outside, covered and uncovered, mercs, captives and relics alike. Drawn by the game, never painted in; round a cage only the outside, not the gaps between the bars.
+
+**By tier (mercs).** The same trade at four ranks, in order at a glance by stuff, wear, shoulders and the thing on the back: 1-2 stars poor and patched, 3 the plain good cover above, 4 a proven champion's, 5 a legend's, with gold and a faint glow; old, heavy and real, never gaudy. Same size, hood and dark face at every rank. To draw: attach the accepted 3-star figure as the ruler, the other three beside it (`samples/tiers-*.webp`, prompts `compose25.py`).
+
+**Captives (pts 2290, 2292, 2295).** They follow their trade or people as the mercs do (Melee, Magic, Cooking, Wolfkin drawn). Two versions, one at random:
+- **Half-draped cage:** a cloth over the top part of a real cage in the trade's make, below it a black silhouette through the bars. A fifth taller than a person, so the captive fits standing. On the reveal the cage bursts apart and the cloth flies off; nothing of it stays round the captive.
+- **Tied up:** the cloaked person bound round the upper arms and waist in the trade's bonds (fighter chain and padlock, mage thin cords and wax seals, cook hemp rope, wolfkin hide straps). Plainly a person, never a parcel. The bonds snap into short broken pieces, the cloak flies off.
+- **Uncovered:** the captive's sprite, angry, with a small iron cuff and a few broken links on one ankle, in every pose. Haiku picks the place: the cuff drawn in six labelled places, it names the letter (asked for coordinates it is 10 to 20 pixels off). A robe over both ankles: no cuff, the collar or chain is enough.
+- **To draw:** cages on grey boxes that mark each one's size (`samples/ruler-cages.webp`, `compose28.py`); the tied beside the standing stranger (`samples/ruler-stranger.webp`, `compose29.py`); the bursts as rings of pieces with an empty middle (`samples/captives-*.webp`; bonds: `prompts/c30-snap.txt`). Left for the set: the mage's cords thicker, the hide straps less like bark.
+
+**Relics (pts 2286, 2295).** No leans, only a star. Two versions: **wrapped** (tied up in cloth, an odd shape pressing through: sackcloth and string, canvas and straps, velvet and silver cord, gold brocade; the cloth flies off) and **veiled** (a cloth over a thing on a short pillar: wood, carved wood, white stone, black marble and gold; the cloth flies off, the pillar stays). Samples `samples/relics-*.webp`, prompts `compose24.py`.
+
 ### The rarity look (2)
 
 One look for everything with a rarity: units, items, lootboxes (pt 2099; written out in [ui-language.md](ui-language.md) section 2, "Rarity"). `rarity/rarity-card-six-words.jpg` (P5): six unit cards, Common to Mythic, on clean parchment, each with a painted border band in its rarity colour and a wash of the same colour behind the face, gold leaf from Legendary. `rarity/rarity-card-thirteen-tiers.jpg` (H4): all thirteen tiers, the "+" tiers' bands striped in their own colour and the next one's, Mythic++ black ink and gold. Every picture with unit cards is redone with this card (pt 2084): quest squad selection (pt 2102), the fort (pt 2107), the paper's faces (pt 2112).
@@ -255,7 +302,7 @@ One look for everything with a rarity: units, items, lootboxes (pt 2099; written
 
 ## 7. Next
 
-**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Next: the reveals.** A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the reveals (the recruit draw and the box opening, half interface); the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
+**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Now: opening an unknown** (E-0650): the covers of mercs, captives and relics are accepted (pts 2275, 2295, section 5). Next the reveal screen with a background of its own in four moments: before any is opened, one opened, a 4-star and a 5-star opened, the summary (pt 2284); then loot (E-0647). A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the reveals (the recruit draw and the box opening, half interface); the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
 
 The Hold, for the mixed company: one picture at a time, each shown to the designer before the next (pt 1868):
 0. **The quest screens again, with side quests on them** (pt 2160; next): the board and the assignment screen show the Contracts Office's offers and the Broker's Hall's requests too; `screens/quest-1` to `quest-4` had only quests. **Done:** quest-1 (pt 2171); quest-3 needs none. quest-4 (pt 2172). **quest-2 stays as it was accepted** (pt 2173): the squad screen has nothing of side quests; one is filled from a small window over the board (a click on its note; E-0641's mock 1), as v5 does. Item done.
