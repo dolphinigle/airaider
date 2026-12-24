@@ -91,7 +91,7 @@ export function EndWeekConfirm({ s, cs, send, act, onConfirm, onClose }: Pick<Sc
                 <span className="wp-goodrow" data-testid="ew-down"><span className="wp-good" aria-hidden="true">🩹</span><span className="wp-gname">{w.quest.down}</span></span>
                 {w.quest.gate < 1 && <span className="wp-goodrow"><span className="wp-good" aria-hidden="true">⛔</span><span className="wp-gname">passes its checks</span><b className="wp-gnum">{pctOf(w.quest.gate)}</b></span>}
               </div>
-              {!w.quest.full && <p className="ew-qoff" data-testid="ew-qoff">Squad {w.quest.squad.length}/{w.quest.size}: the quest will not run this week</p>}
+              {!w.quest.full && <p className="ew-qoff" data-testid="ew-qoff">Squad {w.quest.squad.length}/{w.quest.size}: {w.quest.lack}. The quest will not run this week</p>}
             </div>
           ) : s.quest.board.length > 0
             // D-1103 point 945, the designer: "end week should have a warning if you forgot to do quests": loud, with the way to the board

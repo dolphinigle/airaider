@@ -61,6 +61,12 @@ export const info = (ev: GameEvent[], text: string): void => { ev.push({ t: 'inf
 /** Mercs then thralls. */
 export const allUnits = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
 export const findUnit = (s: GameState, id: string): Merc | undefined => allUnits(s).find(u => u.id === id);
+/** Why a squad cannot go on a quest of `size`, in words; null when it can. D-1103 point 2200 (the designer: "at least one of the
+ *  participants must be a merc", "so cannot be all thralls"): full, and never all thralls. Every reader of "the squad goes" asks this. */
+export function squadLack(s: GameState, size: number, squad: string[] = s.quest.plan.squad): string | null {
+  if (squad.length !== size) return 'the squad is not full';
+  return squad.some(id => s.roster.mercs.some(m => m.id === id)) ? null : 'the squad is all thralls: at least one merc must go';
+}
 export const findMerc = (s: GameState, id: string): Merc | undefined => s.roster.mercs.find(u => u.id === id);
 
 /** A choice list helper: drop duplicates by id (first wins) so one module's slip never breaks a UI. */

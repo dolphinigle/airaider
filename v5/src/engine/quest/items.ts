@@ -7,7 +7,7 @@
 import { P } from '../params';
 import { ARSENAL_FREE, BATTLE_ITEM, BATTLE_ITEMS, ELITE_TEXT, MOD_ANSWERS, itemGlyph, type BattleItemDef } from '../data';
 import type { Choice, GameEvent, GameState, Merc, Quest } from '../types';
-import { err, findUnit } from '../util';
+import { err, findUnit, squadLack } from '../util';
 import { attackOf } from '../roster';
 import { activeNodes, activeTier, goodValue } from '../base';
 import { madeAt } from '../stock';
@@ -59,7 +59,7 @@ export function packCost(s: GameState, q: Quest, items: Record<string, string> |
 /** The plan's pack and its upkeep while its squad is full (the projection's draw); null with no quest planned. */
 export function planUpkeep(s: GameState): Record<string, number> | undefined {
   const plan = s.quest.plan, q = s.quest.board.find(x => x.id === plan.quest);
-  return q && plan.squad.length === q.size && plan.items && Object.keys(plan.items).length ? packCost(s, q, plan.items) : undefined;
+  return q && !squadLack(s, q.size) && plan.items && Object.keys(plan.items).length ? packCost(s, q, plan.items) : undefined;
 }
 export const packText = (c: Record<string, number>): string => Object.entries(c).map(([g, n]) => `${n} ${g}`).join(' + ');
 

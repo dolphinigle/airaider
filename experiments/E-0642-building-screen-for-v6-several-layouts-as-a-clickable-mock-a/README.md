@@ -97,5 +97,60 @@ The front pieces are gone. Every worker is drawn at one scale (before, each was 
 
 - The page opens on layout 1, "In the room", with round 2's features. The other layouts and the dropped tiles (rounds 3 to 7) are in the page's last row.
 - **Rooms:** farm and smithy drawn in close-up with the crew of the mock at work (`compose-room.py`, `prompts/r8-room-*.txt`; references: an accepted room for the finish, the crew's work sprites for the people). People stand clear of the panels: nobody in the right third, the bottom fifth bare.
-- **Tile icons:** one bold object per square, each with its own ground colour (`prompts/r8-icons-*.txt`), cut by `mock/build-img.py`; no worker on a tile and no separate good badge.
+- **Tile icons:** one bold object per square, each with its own ground colour (`prompts/r8-icons-*.txt`), cut by `mock/build-img.py`; no worker's sprite on a tile (the first draft's small face badges of who works it stay) and no separate good badge.
 - Haiku on the first drawing: both rooms attractive and right for their people, no face behind a panel (the smithy's crew bar covers two workers' legs). The farm's Ama could read as a child, so she is drawn again as a woman of about 45 (`r8-room-farm-b`); the chains icon looked like the cage at 69 px, so it is drawn again on plum (`r8-icon-chains`). Second look: Ama reads 40 to 45, all eight people are adults, chains and cage told apart. The redraw also changed small things on the shed wall (a sickle, the onions).
+
+**The designer on round 8** (point 2195): "yup good, but instead of icons on the right, can you try asking them to make it like a workable tile, like in v5. its cuter. for example, for farm, theyre fields. for smithy, theyre workstations".
+
+## Round 9: each tile a little place of work
+
+v5's tile recipe (E-0597: a patch of the building's own ground seen from above, one field or station filling it) drawn for v6 with v5's own tiles attached for the look: `compose-tiles.py`, four to a sheet, 600 px a tile against v5's 325. v5's badge of the good is back in the corner. Haiku: fields and stations read as such, nothing cut off or broken, no people; the farm's are denser and a little less toy-like than v5's; the smithy mixes straight-down benches with slightly tilted furnaces and the armour stand, as v5's does.
+
+**The designer on round 9** (point 2196): "theyre cut. i think the efaces on the farm isnt necessary, isnce the mercs working are now in the background yea?" / "instead should just have indicator like in v5 on how much / which tiles are being worked / at rest". Done in the mock: no faces; v5's fill bar, the unworked part shaded with its percentage, a "Zz" badge on a tile at rest, the rim green, gold, grey or red by state (Haiku: every state read right at 128 and 69 px).
+
+## Round 10: the final drawing
+
+`compose-final.py` (`prompts/r10-*.txt`): the mock's screenshot as the first reference, the accepted fort screen as the second for the finish.
+- Farm drawn twice, both right in every number; `r10-farm-2` kept the goods' tier numbers and is the one shown. The smithy's first drawing matched too, but Dagny looked younger than the mockup's, her boots touched the tray, Zorai's horns were cut on his card, two goods icons and the 15% tile's bar were wrong: `r10-smithy-b` edits those only, all right on the check except the boots, still at the tray's edge.
+- Shown under "Drawn" on the page (`mock/build-final.py r10-farm-2 r10-smithy-b`). Waits for the designer.
+
+**The designer on round 10** (point 2198): "looks fine except each workplace can only have at most 5 workesr. for the drawn, do give it the other concept arts so the ui style etc fits." / "also should have concept art for when the upgrades are clicked".
+
+## Round 11: five workers, the finished screens' interface style, the upgrades open
+
+- The mock stops at five places; the smithy lost Kesh in the crew and in its room (`r11-room-smithy`, the others moved up clear of the tray).
+- `compose-final2.py`: the mock's screenshot decides what stands where; the fort, assignment, end-of-week and quest board pictures are attached for the interface style, which the prompt names part by part (from a side-by-side reading: round 10's lit tab was a gold fill, theirs glows round a dark plate; its rims thinner; its smithy names in capitals).
+- `r11-farm`, `r11-farm-ups`, `r11-smithy`, one drawing each. Haiku: every number and name right; the three match each other and pass as the same game; all adults; the smithy's feet well clear of the tray. Off: one more empty tile place in the smithy than in the mock (the prompt's miscount), and the "T4" mark beside the farm's five gold plates is missing in the upgrades picture.
+- Shown under "Drawn" and "Drawn, upgrades open". Waits for the designer.
+
+**Round 11 accepted** (point 2201): `screens/building-1-farm.jpg`, `building-2-farm-upgrades.jpg`, `building-3-smithy.jpg`. "looks good. pls add one sample of buildings from each category. in particular: prestige building, morale building, no worker building like warehouse, broker hall, war room, torture chamber, dormitory, prison, embassy, training pit, gate" / "i think you should pick like 3-4 first" / "whose ui is represenative of the rest, e.g,. no tiles, etc".
+
+## Round 12: the buildings without tiles, mocked first
+
+Four stand for the rest (*Claude's* pick): the Tavern (one worker and switches: museum, torture chamber), the Warehouse (no worker: war room, gate), the Broker's Hall (a queue of people: training pit), the Dormitory (a grid of rooms: prison); the Embassy works like the farm, a tile a faction. `mock/rooms.js`, in layout 1, with v5's contents: the Warehouse's decay rates and combinator; the Hall's training queue in its order with weeks worked out from the Handlers' work, marks, two side quests; the Dormitory's rooms with morale, level-up mark and relic, its furnishings on a second tab. Rooms are the accepted Hold ones.
+
+**The designer on round 12** (point 2202): "dormitory is a morale building, so just make it mimic tavern. the rooms should be a third tab, the main purpose is the comforts not rooms. for rooms, pls design / propose what the card background should be, i..,e as you have here or unique images? museum having it shows the toggles is not good because its incosistent with how other place their toggles on the top left. just put the prestige amount or something there."
+
+## Round 13: the Dormitory like the Tavern, the Museum's Prestige, room cards proposed
+
+- Dormitory: Comforts (the Tavern's grid), Upgrades, Rooms. Museum: toggles at the top left as everywhere; at the right its Prestige in big, the work behind it, each part of its effectiveness as a bar, the relics it shows.
+- Room cards, three to switch between on the page: the same picture for all; six rooms a tier, each room keeping its own (`r13-beds-tier`); the merc's own room by best skill (`r13-beds-skill`); each with the merc standing in it (the leisure sprite) or as a face. *Claude's proposal:* six a tier, the merc standing: varied, the tier shows, 24 pictures in all; by skill needs 21 and hides the tier, and its walls get busy behind the figure. A picture for each merc would need a drawing at every hire.
+
+**The designer on round 13** (point 2203): "ok actually the prestige building should also detail its unique bonus there and how much its value is".
+
+Round 14: the unique bonus has its own gold-framed box: what it counts with a gauge to its full (41 of 200 relic stars), what it adds now (+6.1% Effectiveness, of +30% at the most) and what that is worth in Prestige; the relics counted stand under it. The other parts show their Prestige too, so the list adds up to the total. The mock's old curve was invented; it now uses v5's rule (`base/bonus.ts`). The other nine Prestige buildings take the same box with their own count.
+
+**The designer** (point 2204): "lets just have mercs with their own rooms, the room is per combination of (race, gender). same for thrall cells." / "go ahead and demo the prison".
+
+## Round 15: a room and a cell for every race and gender, and the Prison
+
+- `compose-own.py` writes six sheets of six: 18 rooms (`r14-room-a..c`) and 18 cells (`r14-cell-a..c`), each in the dress culture of its people (unit-art.md section 9), man and woman of one people sharing walls and differing in their things. The page's "All rooms and cells" shows the 36 on one sheet. The room does not change with the Dormitory's tier (*Claude's* reading: one picture a race and gender).
+- The Prison as in v5: no worker, nothing used up. Cells on the first tab, a thrall standing in each with level, Terror bar and relic; under them the pens, the captives with stars and their training so far, the same six the Broker's Hall trains; upgrades are the tiers, five more cells each.
+
+**The designer on round 15** (point 2205): "ok these concept arts seems fine. finish with the rest of the rooms. BUT, that [T2] word is really werid, pls suggest several options".
+
+## Round 16: the last five buildings, and the tier's mark
+
+- Torture Chamber: Control against the thralls' Defiance, what makes the Control, each thrall's share (v5's `defiance` by level, Control = work × 4). Training Pit: two lessons (a skill taught; a captive made a thrall or a merc) and who could be next. Embassy: nine factions, each a card with its people's room, favour to its next step, tiles assigned, the week's change (v5's `decayCurve`). War Room: difficulties open, each reward's odds with ▲ one / ▼ one (×6, ×0.2 as at T3; the base odds are sample numbers). Gate: its four steps with their Prestige (10, 20, 70, 230), no Upgrades tab.
+- `r16-room-warroom` drawn, as the Hold had no accepted War Room.
+- "T2" broke ui-language.md's own rule (never "Tier N" or "T1"). Five marks to switch between: a numeral on a banner, dots (the rule's Pips), chevrons, a growing house, a metal shield. Haiku reads the banner best at a glance, the shield second (colour only), chevrons and dots last. *Claude's proposal:* the banner. The three accepted drawings carry "T3"/"T4" and are redrawn with the mark picked.

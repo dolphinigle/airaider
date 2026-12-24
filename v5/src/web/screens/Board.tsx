@@ -18,7 +18,7 @@ import { JOBS, typeLabel } from '../../engine/data';
 import { FACTION } from '../../engine/data/factions';
 import {
   foeText, makeFoes,
-  NEED_GLYPH, awayCost, checkPreview, checkStakeText, questDrops, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, matchups, modShort, modText, traitWants, maxHp, nextSquadStep, power, questGold,
+  NEED_GLYPH, squadLack, awayCost, checkPreview, checkStakeText, questDrops, effLevel, estimateQuest, fightMerc, gateChance, goldMult, jobOf, matchups, modShort, modText, traitWants, maxHp, nextSquadStep, power, questGold,
   attackOf, placeBonus, placeRule, shownSquad, hazardOf, targetingOpen, ticketShown, worldView, lockedPlaces, weeksLeft, P, type LockedPlace,
   BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, itemText, arsenalOpen, packOf, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, type ItemOption,
   dealtStar, downCostText, downText, injuryLabel, injuryStarText, baseCell, questRoute, wonPlaces, atHome, HOME_LINE,
@@ -492,7 +492,7 @@ function SquadPanel({ s, q, cs, send, onSend, buy }: { s: GameState; q: Quest; c
   const pv = ok?.preview as { goldMult?: number; gold?: number; away?: ReturnType<typeof awayCost> } | undefined;
   const away = pv?.away ?? (plan.squad.length ? awayCost(s, plan.squad) : null);
   const mult = plan.squad.length ? (pv?.goldMult ?? goldMult(plan.squad.map(id => mercOf(s, id)).filter((m): m is Merc => !!m))) : null;
-  const next = nextSquadStep(s);
+  const next = nextSquadStep(s), lack = squadLack(s, q.size);
   const sims = est?.sims?.of ? `from ${est.sims.of} test fights` : null;
   const goes = new Set(checkPreview(s, q, plan.squad).flatMap(c => (c.unit ? [`${c.skill}:${c.unit}`] : [])));
   return (
@@ -517,6 +517,7 @@ function SquadPanel({ s, q, cs, send, onSend, buy }: { s: GameState; q: Quest; c
             </span>
           </span>;
         })() : <span className="qb-bigodds empty">Pick {q.size === 1 ? 'a merc' : `${q.size} mercs`}: click the cards on the right, or Auto-pick</span>}
+        {lack && plan.squad.length === q.size && <b className="qb-needmerc" data-testid="squad-needs-merc">All thralls: at least one merc must go</b>}{/* point 2200 */}
         <span className="qb-spay">
           <span className="qb-dgold" data-testid="squad-gold" {...tip(goldTip(questGold(q), mult))}><Coin />{num(pv?.gold ?? questGold(q))}</span>
           {mult != null && <span className={`qb-cha ${mult >= 1 ? 'ok' : 'bad'}`} data-testid="squad-cha" {...tip(["The squad's charm (CHA and traits)", `×${mult.toFixed(2)} on the reward's gold: ${questGold(q)} on the board`])}>×{mult.toFixed(2)} charm</span>}
@@ -529,7 +530,7 @@ function SquadPanel({ s, q, cs, send, onSend, buy }: { s: GameState; q: Quest; c
           {fill && <Act c={fill} send={send} kind="small" testid="squad-fill">Auto-pick</Act>}
           {clear && <Act c={clear} send={send} kind="small" testid="squad-clear">Clear</Act>}
           {/* D-1117, D-1146: Send plays the send-off on the briefing stage while the squad walks out on the map behind, then sends the listed choice */}
-          <Act c={ok} send={c => (onSend ? onSend() : send(c))} kind="go big" testid="squad-send" why={`Pick ${q.size - plan.squad.length} more`}>Send the squad</Act>
+          <Act c={ok} send={c => (onSend ? onSend() : send(c))} kind="go big" testid="squad-send" why={lack && plan.squad.length === q.size ? 'At least one merc must go' : `Pick ${q.size - plan.squad.length} more`}>Send the squad</Act>
         </span>
       </span>
     </section>
