@@ -198,6 +198,8 @@ All eight have a ceiling, 10 to 25% of the picture by Haiku: the prompt asked fo
 
 **Round 28, a believable Tavern, background people in public places only** (point 2336): the Handlers' Hall back to its empty cells (T3g2). The Tavern without the keg wall: three back walls (plaster with trophies; a staircase; a hearth between windows) all came with ceiling beams, 8 to 13% of the height. With "its top edge cuts straight through the chimney, the windows and the plaster of the back wall": q1, a measure picture with a bare wall to its top edge, no ceiling, only a flat timber along the wall, taken; q2, the plain measure, a blank white strip on top; q3 a stray band. Wide sprites now move in from the edge until whole (a handler was cut off).
 
+**Accepted** (point 2337): the Tavern (T3q1), the Torture Chamber (T4n2, the best of the three) and the Handlers' Hall (T3g2, empty cells); the silhouettes in the work poses stay. Copied with the Library (d2) to `docs/img/concept-art/rooms/`.
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict

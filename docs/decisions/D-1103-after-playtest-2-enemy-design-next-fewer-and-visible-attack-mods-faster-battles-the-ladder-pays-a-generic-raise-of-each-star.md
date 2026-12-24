@@ -4512,3 +4512,7 @@ Next: the remaining concept art (concept-art.md section 7).
 2336. **Background people only in public places; a room must be believable as what it is (2026-12-25, the designer, on E-0651 round 27).** Verbatim: "the tavern is not realistic. what kind of tavern has that many kegs lining up the back wall? - torture chamber shouldnt have background characters, it makes no sense. broker hall either, makes no sense. only the \"public place\" should have it." Amends point 2333: no captives in the cells of the Handlers' Hall.
     - **Which rooms are public:** the concept table says; the Tavern is one.
     - *Claude's:* the wall of kegs was there only to keep a ceiling out. What keeps it out now: the prompt says what the top edge cuts through (the chimney, the windows, the plaster).
+
+2337. **The Tavern, the Torture Chamber and the Handlers' Hall are accepted; the dark silhouettes stay (2026-12-25, the designer, on E-0651 round 28).** Verbatim: "silhouette is part of the sprites, keep them. there used to be prisoners behidn the bars, its gone now. the torture chamber also i mistook the exeuctioners as background charactesr but theyre actually mercs. anyways all three looks good now, ESPECIALLY the torture chamber."
+    - **The silhouette** in a work pose (unit-art.md, pt 2211) is kept as it is, in any room, for as many workers as have one.
+    - *Claude's reading:* the cells of the Handlers' Hall stay empty, as in the picture accepted here. The Torture Chamber is the best example of a room's mood.
