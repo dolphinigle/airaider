@@ -29,13 +29,14 @@ table{border-collapse:collapse;width:100%;max-width:980px;margin-top:18px}th,td{
 figure{margin:34px 0 0}figure img{display:block;width:100%;height:auto;border-radius:4px}figcaption{margin-top:10px}figcaption span{color:var(--mut);font-size:18px}figcaption p{color:var(--mut)}
 #pilot .without,#pilot.empty .with{display:none}#pilot.empty .without{display:block}
 .sw{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-weight:700;cursor:pointer}.sw input{width:22px;height:22px;accent-color:var(--roof)}
-.bh{margin-top:34px}.tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:0 18px}.tri figure{margin-top:12px}
+.bh{margin-top:34px}.tri{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr));gap:0 18px}.tri figure,.two figure{margin-top:12px}.one{max-width:560px}.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:0 18px}
 </style></head><body>
 <img class="hero" src="{{HERO}}" alt="The accepted concept painting of the fort at tier 3, every room open to view">
 <header class="band"><h1>Fort building concepts</h1><p class="lead">One line for each of the 53 buildings, to read side by side. All are first drafts. Look for two rooms that feel like the same room, and for any that feel forced.</p>
-<div class="tabs" role="tablist"><button role="tab" id="t-bright" aria-controls="bright" aria-selected="true">More vibrant</button><button role="tab" id="t-pilot" aria-controls="pilot" aria-selected="false">Pilot rooms</button><button role="tab" id="t-slots" aria-controls="slots" aria-selected="false">Slots and poses</button><button role="tab" id="t-rooms" aria-controls="rooms" aria-selected="false">Room concepts</button></div></header>
+<div class="tabs" role="tablist"><button role="tab" id="t-layers" aria-controls="layers" aria-selected="true">Front and background</button><button role="tab" id="t-bright" aria-controls="bright" aria-selected="false">Tiers</button><button role="tab" id="t-pilot" aria-controls="pilot" aria-selected="false">Pilot rooms</button><button role="tab" id="t-slots" aria-controls="slots" aria-selected="false">Slots and poses</button><button role="tab" id="t-rooms" aria-controls="rooms" aria-selected="false">Room concepts</button></div></header>
 <div id="pilot" role="tabpanel" aria-labelledby="t-pilot" hidden><section class="band"><h2>Pilot rooms</h2><p class="f">Five rooms drawn once each from their concept lines, with no redraws. The people are real v6 sprites, placed by code where Haiku found room to stand.</p><label class="sw"><input type="checkbox" id="ppl" checked> Show the people</label>{{PILOT}}</section></div>
-<div id="bright" role="tabpanel" aria-labelledby="t-bright"><section class="band"><h2>More vibrant</h2><p class="f">The same three rooms in richer colour. D changes only the art style lines at the end of the prompt. E also gives the things in the room stronger colours, such as banners, ore and rugs.</p>{{BRIGHT}}</section></div>
+<div id="layers" role="tabpanel" aria-labelledby="t-layers"><section class="band"><h2>Front and background</h2><p class="f">Each room is drawn in two calls. The first draws the room without its front pieces. The second sees that picture and draws only the front pieces, which are cut out and laid over the people.</p><p class="f"><b>Front:</b> one to three loose pieces, waist high or lower, that a person can stand behind. <b>Background:</b> everything else. Both lists for all 53 buildings are on the Room concepts tab.</p>{{LAYERS}}</section></div>
+<div id="bright" role="tabpanel" aria-labelledby="t-bright" hidden><section class="band"><h2>Vibrant, through the tiers</h2><p class="f">Vibrant and colourful, with one general line for every room and no colour chosen for anything in it.</p>{{BRIGHT}}</section></div>
 <div id="slots" role="tabpanel" aria-labelledby="t-slots" hidden><section class="band"><h2>Slots and poses</h2><p class="f">The most people each room is drawn for, who they are and the sprite pose they use. Five is the most a room holds. A worker away on a quest, or on a break, leaves the place empty.</p>
 <table><thead><tr><th scope="col">Building</th><th scope="col">Slots</th><th scope="col">Who</th><th scope="col">Pose</th></tr></thead>{{SLOTS}}</table></section></div>
 <div id="rooms" role="tabpanel" aria-labelledby="t-rooms" hidden>
@@ -53,7 +54,7 @@ figure{margin:34px 0 0}figure img{display:block;width:100%;height:auto;border-ra
 </div>
 <script>
 document.getElementById('ppl').addEventListener('change',e=>document.getElementById('pilot').classList.toggle('empty',!e.target.checked));
-const T=['bright','pilot','slots','rooms'],show=n=>T.forEach(k=>{document.getElementById(k).hidden=k!==n;document.getElementById('t-'+k).setAttribute('aria-selected',k===n)});
+const T=['layers','bright','pilot','slots','rooms'],show=n=>T.forEach(k=>{document.getElementById(k).hidden=k!==n;document.getElementById('t-'+k).setAttribute('aria-selected',k===n)});
 T.forEach(k=>document.getElementById('t-'+k).addEventListener('click',()=>show(k)));
 </script>
 </body></html>

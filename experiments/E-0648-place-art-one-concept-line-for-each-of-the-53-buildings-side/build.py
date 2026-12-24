@@ -20,9 +20,9 @@ def mark(r): return '' if not r['accepted'] else ('accepted picture, kept' if r[
 # the core page's table
 md = []
 for k in KINDS:
-    md += [f'\n#### {k}\n', '| Building | The space | Its things | Who stands there | What the worker\'s sprite brings |', '|---|---|---|---|---|']
+    md += [f'\n#### {k}\n', '| Building | The space | Background | Front pieces | Who stands there | What the worker\'s sprite brings |', '|---|---|---|---|---|---|']
     for r in rows:
-        if r['kind'] == k: md.append(f"| **{r['building']}**{' ('+mark(r)+')' if mark(r) else ''} | {r['space']} | {r['things']} | {r['workers']} | {r['sprite']} |")
+        if r['kind'] == k: md.append(f"| **{r['building']}**{' ('+mark(r)+')' if mark(r) else ''} | {r['space']} | {r['things']} | {r['front']} | {r['workers']} | {r['sprite']} |")
 doc = R/'docs/design/place-art.md'; t = doc.read_text(); a, b = '<!-- table:start -->', '<!-- table:end -->'
 doc.write_text(t[:t.index(a)+len(a)]+'\n'+'\n'.join(md)+'\n'+t[t.index(b):])
 st = ['| Building | Slots | Who | Pose |', '|---|---|---|---|']+[f"| {'**'+x['building']+'**' if i == 0 else ''} | {x['slots']} | {x['who']} | {x['pose'] or 'none'} |" for k in KINDS for r in rows if r['kind'] == k for i, x in enumerate(SL[r['building']])]
@@ -33,7 +33,7 @@ e = html.escape
 def row(r):
     pic = f'<img src="{uri(src(r["accepted"]), 420, 78)}" alt="The accepted picture of the {e(r["building"])}">' if r['accepted'] else ''
     m = f'<small>{e(mark(r)).capitalize()}</small>' if mark(r) else ''
-    return f'<article id="{e(r["building"]).lower().replace(" ","-").replace("&#x27;","")}">{pic}<div class="n"><h3>{e(r["building"])}</h3>{m}</div><p class="s"><b>{e(r["space"][0].upper()+r["space"][1:])}.</b></p><p class="t">{e(r["things"][0].upper()+r["things"][1:])}.</p><p class="w">Who stands there: {e(r["workers"])}. Sprite: {e(r["sprite"])}</p></article>'
+    return f'<article id="{e(r["building"]).lower().replace(" ","-").replace("&#x27;","")}">{pic}<div class="n"><h3>{e(r["building"])}</h3>{m}</div><p class="s"><b>{e(r["space"][0].upper()+r["space"][1:])}.</b></p><p class="t"><b>Background:</b> {e(r["things"])}.</p><p class="t"><b>Front:</b> {e(r["front"])}.</p><p class="w">Who stands there: {e(r["workers"])}. Sprite: {e(r["sprite"])}</p></article>'
 secs = ''.join(f'<section id="{k.split()[0].lower()}" class="band"><h2>{k} <span>{sum(r["kind"]==k for r in rows)}</span></h2><p class="f"><b>Facade details.</b> {e(FACADE[k])}</p><div class="g">{"".join(row(r) for r in rows if r["kind"]==k)}</div></section>' for k in KINDS)
 slots = ''.join(f'<tbody><tr class="k"><th colspan="4" scope="rowgroup">{k}</th></tr>'+''.join('<tr'+(' class="f0"' if i == 0 else '')+'>'+(f'<th scope="row" rowspan="{len(SL[r["building"]])}">{e(r["building"])}</th>' if i == 0 else '')+f'<td class="c">{x["slots"]}</td><td>{e(x["who"][0].upper()+x["who"][1:])}</td><td class="p">{e(x["pose"] or "none")}</td></tr>' for r in rows if r["kind"] == k for i, x in enumerate(SL[r["building"]]))+'</tbody>' for k in KINDS)
 PILOT = [  # E-0651: the five rooms drawn first; its samples/
@@ -44,7 +44,9 @@ PILOT = [  # E-0651: the five rooms drawn first; its samples/
  ('bathhouse-T4', 'Bathhouse', 'IV', 'The Attendant at work, and two mercs at leisure.')]
 P = next(H.parent.glob('E-0651-*'))/'samples'
 pilot = ''.join(f'<figure><img class="with" src="{uri(P/(k+"-people.jpg"), 1400, 80)}" alt="The {n}, tier {t_}, with its people"><img class="without" src="{uri(P/(k+".jpg"), 1400, 80)}" alt="The {n}, tier {t_}, empty"><figcaption><h3>{n} <span>tier {t_}</span></h3><p>{e(w)}</p></figcaption></figure>' for k, n, t_, w in PILOT)
-LIGHT = [('', 'A, as drawn first'), ('-D', 'D, vibrant colouring'), ('-E', 'E, vibrant colouring, and more colourful things in the room')]
-bright = ''.join(f'<h3 class="bh">{n}</h3><div class="tri">'+''.join(f'<figure><img src="{uri(P/(k+v+".jpg"), 1100, 80)}" alt="The {n}, version {c}"><figcaption><p>{c}</p></figcaption></figure>' for v, c in LIGHT)+'</div>' for k, n in [('mine-T1', 'Mine'), ('warroom-T3', 'War Room'), ('pillory-T3', 'Pillory Hall')])
-page = (H/'page.src.html').read_text().replace('{{HERO}}', uri(IMG/'final/mixed-T3.jpg', 1500, 82)).replace('{{SECS}}', secs).replace('{{SLOTS}}', slots).replace('{{PILOT}}', pilot).replace('{{BRIGHT}}', bright).replace('{{NAV}}', ''.join(f'<a href="#{k.split()[0].lower()}">{k}</a>' for k in KINDS))
+fig = lambda f, c: f'<figure><img src="{uri(P/(f+".jpg"), 1100, 80)}" alt="{e(c)}"><figcaption><p>{e(c)}</p></figcaption></figure>'
+bright = '<h3 class="bh">War Room, one building through its four tiers</h3><div class="two">'+''.join(fig(f'warroom-tier{n}-T{n}', f'Tier {n}') for n in (1, 2, 3, 4))+'</div><h3 class="bh">The same wording in two other rooms</h3><div class="two">'+fig('mine-T1-F', 'Mine, tier 1')+fig('pillory-T3-F', 'Pillory Hall, tier 3')+'</div>'
+LAY = [('warroom-T3', 'War Room, tier 3'), ('port-T2', 'Port, tier 2'), ('pillory-T3', 'Pillory Hall, tier 3'), ('mine-T1', 'Mine, tier 1')]
+layers = ''.join(f'<h3 class="bh">{n}</h3><div class="tri">'+fig(k+'-back', 'Call 1: the background')+fig(k+'-front', 'Call 2: the front pieces')+fig(k+'-layers', 'Together, with people between them')+'</div>' for k, n in LAY)+'<h3 class="bh">One call, for comparison</h3><div class="one">'+fig('warroom-T3-one', 'War Room, both layers drawn on one picture: about half as sharp')+'</div>'
+page = (H/'page.src.html').read_text().replace('{{HERO}}', uri(IMG/'final/mixed-T3.jpg', 1500, 82)).replace('{{SECS}}', secs).replace('{{SLOTS}}', slots).replace('{{PILOT}}', pilot).replace('{{BRIGHT}}', bright).replace('{{LAYERS}}', layers).replace('{{NAV}}', ''.join(f'<a href="#{k.split()[0].lower()}">{k}</a>' for k in KINDS))
 (H/'raw').mkdir(exist_ok=True); (H/'raw/page.html').write_text(page); print(len(rows), 'rows;', len(page)//1024, 'KB')

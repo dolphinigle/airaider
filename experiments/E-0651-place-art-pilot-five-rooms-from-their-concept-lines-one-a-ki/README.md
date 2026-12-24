@@ -57,7 +57,17 @@ Five rooms drawn once each, no redraws (`samples/<room>.jpg`; with their people 
 
   Both reach about the forts' level at the same lightness. Haiku found no people or text in any; its 0-10 "natural" marks swing too much to rank them (A 4 to 5, D 1 to 7, E 3 to 4).
 
-Waiting for the designer's pick of D or E.
+**Round 4** (point 2242: "vibrant + colorful is best. but ensure you dont overspec"): E's look, but no colour named for any thing. `tiers.py`: one closing wording ("The things in the room are colourful"), and the War Room in 55 words through its four tiers. Colourfulness 65, 68, 76, 69 (forts 61 to 78); Mine 69, Pillory Hall 56 (E: 65). No people or text painted in.
+
+**Round 5, two layers** ("figure out how to write which ones are foreground which ones are background" / "two calls or one calls?"). `layers.py write | stack`, `layers.sh`; the four rooms side by side took 2 minutes.
+
+- **Two calls work:** the background without its front pieces, then the front pieces on magenta with that picture attached. All four fronts cut clean, waist high, and nobody floats.
+- **One call** for both layers came out 887 px wide a layer, against 1672.
+- **Places:** Haiku's places put a Punisher under the edge of the desk twice, so that room's are set by hand; one of its five is still mostly covered by another. The desk is 41% of the width, too wide for five people. Five wide poses need small front pieces.
+- **The Mine's background** drew a cart of its own, unasked.
+- Every building now has a Background and a Front column in E-0648 `buildings.tsv`.
+
+Waiting for the designer's read of the two layers and the four tiers.
 
 ## Verdict
 
