@@ -1,0 +1,13 @@
+# E-0650 round 28: five places of their own for the reveal (pt 2284: "a completely separate background image for the reveals, not just using the gate room"). Writes prompts/c31-*.txt, jobs31.txt
+import os
+H = os.path.dirname(os.path.abspath(__file__))
+ALL = """Draw one empty background picture for a fantasy role-playing game, 16:9 landscape, in exactly the drawing style of the attached picture (its ink lines, its painted colour, its level of detail). The attached picture is only for the style and the camera; draw another place.
+{0}
+The camera looks straight ahead from eye height, as on a theatre stage. The floor begins a little above the middle of the picture and runs, level, open and empty, down to the bottom edge and out to both side edges: ten people will stand on it in two rows, so nothing at all lies or stands on it. All things of the place are behind the floor, along its far edge. The middle of the picture is the calmest and a little lighter, the sides and the top darker; the whole is dim and quiet, with few strong colours, so that people standing there stand out. A plain, believable, lived-in place, no grand spectacle. No people, no animals, no letters, no frame."""
+P = {'hall': "The great hall of an old castle, late at night: a floor of large worn flagstones; at its far edge a plain stone wall with tall narrow windows, moonlight falling through them in soft slanting beams, two dark tapestries, a big closed oak door in the middle.",
+ 'pier': "A river landing at nightfall: a floor of broad weathered planks; at its far edge mooring posts with ropes, a moored cargo ship with its sails furled, seen from the side, one hanging lantern, dark calm water, mist and a far bank under a deep blue evening sky.",
+ 'camp': "A clearing outside a castle at night: a floor of trodden earth and short grass; at its far edge a few canvas tents and a covered wagon, one low camp fire far back in the middle, behind them dark fir trees and the castle's black outline under the stars.",
+ 'stones': "An old meeting place on a hill in moonlight: a floor of short grass with flat old paving stones sunk level into it; at its far edge a half circle of tall rough standing stones with moss, behind them drifting mist, low hills and a large pale moon in a dark blue sky.",
+ 'cloth': "The inside of a travelling merchant's big dark tent at night: a floor of dark wooden boards; at its far edge heavy deep-red and brown cloth walls in long folds from side to side, a wooden pole at each side, light falling from an opening in the roof onto the middle of the floor."}
+for k, t in P.items(): open(f'{H}/prompts/c31-{k}.txt', 'w').write(ALL.format(t))
+open(H + '/jobs31.txt', 'w').write(''.join(f'c31-{k} raw/refs/bg-gate.jpg\n' for k in P))

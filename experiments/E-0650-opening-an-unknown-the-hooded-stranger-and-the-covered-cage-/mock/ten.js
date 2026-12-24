@@ -11,7 +11,7 @@ function top10() { const L = list(), n = L.filter((_, i) => open[i] && !gone[i] 
 const BEDS = 12;
 function drawTen() {
   const L = list(), u = L[view]; stage.className = (view >= 0 ? 'blur' : '') + (caged() ? ' cap' : '');
-  stage.innerHTML = `<div class="bg far" style="background-image:url(art/bg-${cap() ? 'pens' : 'gate'}.jpg)"></div>` + (view < 0 ? L.map((_, i) => `<div id="f${i}"></div>`).join('') + '<div id="t10"></div>' :
+  stage.innerHTML = `<div class="bg own at-${scene}" style="background-image:url(${A(`bg-${scene}.jpg`)})"></div>` + (view < 0 ? L.map((_, i) => `<div id="f${i}"></div>`).join('') + '<div id="t10"></div>' :
     `<div class="frame come" style="left:60px;top:40px">${pic(u, 'width:620px;height:820px')}</div><div class="step now">${who(view, cap() ? 848 : 836, 846, 400, 'seen')}</div>` + facts(u, 'left:1010px;top:250px;width:540px') + say(u, 1010, 90) + `<button class="x" data-back aria-label="Back to the others">✕</button>`);
   if (view < 0) { L.forEach((_, i) => put(i)); top10(); } else stage.querySelectorAll('[data-f]').forEach(e => { e.src = frame(u, 0); });
 }

@@ -1,5 +1,5 @@
 // Unknown relics (pt 2286): no leans, only a star; ten on the floor as the others, or one. Three covers to choose from: crust (cracks in two), bundle (the cloth flies), veil (the cloth flies, the pillar stays)
-let rel = 'crust';
+let rel = 'bundle';
 const isRel = () => kind === 'relic', rspot = i => { if (num === 1) return [800, 800, 470]; const b = i < 5, k = i % 5 - 2; return b ? [800 + k * 280 - 54, 575, 262] : [800 + k * 280 + 54, 838, 314]; };
 const rpic = u => A(`relic-${u.id}.webp`), rcover = u => A(`r-${rel}-${u.c}.webp`);
 const mods = u => u.mods.map(([k, n, v]) => `<div class="sk"><img src="${A(`${k}.webp`)}" alt="">${n}<span style="margin-left:auto">${v}</span></div>`).join('');
@@ -12,7 +12,7 @@ function relicOne(i) {
 const rput = i => { const e = stage.querySelector('#r' + i); if (e) e.innerHTML = relicOne(i); };
 function rbar() { const e = stage.querySelector('#t10'), L = list(); if (!e) return; const left = L.filter((_, i) => !open[i]).length, n = L.filter((_, i) => open[i] && !gone[i] && !kept[i]).length; e.innerHTML = num === 1 ? '' : left ? '<button class="all" data-all>Open all</button>' : n ? '<button class="all" data-hire>Keep all</button>' : ''; }
 function drawRelics() {
-  const L = list(), u = L[view]; stage.className = 'relics' + (view >= 0 ? ' blur' : ''); const bg = '<div class="bg far" style="background-image:url(art/bg-gate.jpg)"></div>';
+  const L = list(), u = L[view]; stage.className = 'relics' + (view >= 0 ? ' blur' : ''); const bg = `<div class="bg own at-${scene}" style="background-image:url(${A(`bg-${scene}.jpg`)})"></div>`;
   if (view < 0) { stage.innerHTML = bg + L.map((_, i) => `<div id="r${i}">${relicOne(i)}</div>`).join('') + '<div id="t10"></div>'; return rbar(); }
   stage.innerHTML = bg + `<div class="frame come" style="left:170px;top:150px"><div class="pic c${u.c} rpic" style="width:600px;height:600px"><img src="${rpic(u)}" alt="${u.n}"></div></div><div class="glass" style="left:880px;top:210px;width:560px"><div class="hd"><b style="font-size:36px">${u.n}</b><span style="margin-left:auto">${stars(u.c)}</span></div><div class="sks">${mods(u)}</div><div class="go"><button class="y" data-end="1">Keep</button><button data-end="0">Sell <i class="coin"></i>${u.w}</button></div></div><button class="x" data-back aria-label="Back to the others">✕</button>`;
 }

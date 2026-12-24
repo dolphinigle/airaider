@@ -89,3 +89,10 @@ header button{background:#2c231b;border:1px solid #5b4735;border-radius:8px;padd
 /* captives: the cage bursts or the bonds snap, nothing stays */
 .who .bits,.who .bond{pointer-events:none;z-index:5}.bits{animation:bits 1.2s cubic-bezier(.1,.7,.4,1) both}@keyframes bits{0%{opacity:1;transform:translateX(-50%) scale(.75)}65%{opacity:1}100%{opacity:0;transform:translateX(-50%) translateY(6%) scale(1.9)}}
 .bond{bottom:calc(var(--h)*.05)!important;animation:bond 1.1s cubic-bezier(.15,.7,.4,1) both}@keyframes bond{0%{opacity:1;transform:translateX(-50%) scale(.6)}65%{opacity:1}100%{opacity:0;transform:translateX(-50%) translateY(6%) scale(1.7)}}
+/* the rarity colour round everyone, covered and uncovered (the glow on the floor stays) */
+.who{--ol:drop-shadow(0 0 1px #000) drop-shadow(2.5px 0 0 var(--r)) drop-shadow(-2.5px 0 0 var(--r)) drop-shadow(0 2.5px 0 var(--r)) drop-shadow(0 -2.5px 0 var(--r)) drop-shadow(0 0 7px var(--r))}
+.who .cover,.who .body,.who.rel .thing{filter:var(--ol)}.who.caged .cover{filter:drop-shadow(0 0 7px var(--r))}.wait .hit:hover~.cover,.wait .hit:focus-visible~.cover{filter:brightness(1.18) var(--ol)}.wait.caged .hit:hover~.cover,.wait.caged .hit:focus-visible~.cover{filter:brightness(1.18) drop-shadow(0 0 14px var(--r))}
+.who.c1{--r:#d6d0c4}.who.c1 .glow{opacity:.55}
+.bg.own{background-size:cover;filter:none}.blur .bg.own{filter:blur(6px) brightness(.42)}
+/* a floor that starts low is enlarged from the bottom edge, so the back row stands on it */
+.bg.own{background-position:50% 100%}.at-hall{background-size:130%!important}.at-pier,.at-cloth{background-size:116%!important}
