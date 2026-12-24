@@ -75,4 +75,4 @@ Draw the sheets: `text()` of each row with the character's splash as input, `pag
 
 `bulk.py pick` (kind, race, gender, skill style: 1,188 sheets, eleven of them taken from the demo), `bulk.py draw 6`, `bulk.py state`; pictures in `/mnt/work/airaider-splash/pages/pose10/out`, log `draw.log`. A stopped run goes on with `python3 -B bulk.py draw 6` (it skips what is there); a file `STOP` in the folder ends it; a usage limit ends it with "LIMIT" in the log. catkin-man/artistry-5 keeps his clothes whole (an empty `torn` in `mend.json`).
 
-**To go on:** when it ends, `page/count.py pose10/out`, a Haiku count on what it flags, redraw the wrong ones; refused ones once more with the same prompt; then the page. Second round: `bulk.py pick 2`.
+**To go on:** when it ends, `page/count.py pose10/out`, a Haiku count on what it flags, redraw the wrong ones; refused ones once more with the same prompt; then the page. Stop at the 1,188; a second round (`bulk.py pick 2`) only on the designer's word.
