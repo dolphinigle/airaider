@@ -69,19 +69,19 @@
  },
  {
   "id": "guardian-boss-a",
-  "who": "Huge first chieftain of a dead orc clan, holding the line behind a gate-sized shield.",
-  "member": "ancestor spirits",
+  "who": "Towering mountain spirit with a cliff for a body, sliding slate slabs together before his allies.",
+  "member": "nature spirits",
   "sex": "man",
-  "people": "ancestor spirit of the orcs",
+  "people": "mountain spirit",
   "body": "bara",
-  "look": "Towering see-through orc of deep jade light, blank white eyes, one broken tusk, topknot streaming upward as green smoke, legs fading into mist",
+  "look": "Giant broad-chested man shape of layered blue slate, handsome square cliff-cut face, jade light in his eyes and seams, small pines along his shoulders",
   "expression": "proud, immovable stare",
-  "clothes": "Wide ceremonial collar, long loincloth and tusk-hung belt, all drawn in brighter jade light and trailing into smoke",
-  "weapon": "gate-sized bronze shield with a boar-face boss",
+  "clothes": "Mantle of fresh snow across the shoulders, long loincloth of hanging ivy, belt of rough jade lumps, cloud drifting around his shins",
+  "weapon": "two gate-sized slabs of blue slate",
   "colours": [
+   "slate blue",
    "jade",
-   "bronze",
-   "moss green"
+   "snow white"
   ]
  },
  {
@@ -307,18 +307,18 @@
  },
  {
   "id": "balanced-fighter-normal-a",
-  "who": "Dead village oath-warrior of green light, trading steady cuts with a notched longsword.",
+  "who": "Dead village hedge-keeper of green light, hooking, chopping and parrying with a long-handled billhook.",
   "member": "ancestor spirits",
   "sex": "man",
   "people": "ancestor spirit of the Western humans",
   "body": "hunk",
-  "look": "See-through strong figure of moss-green light, bearded face of pure light, blank shining eyes, wavy hair and boots blowing away as glowing leaves",
+  "look": "See-through strong figure of spring-green light, square-jawed face of pure light, blank shining eyes, tousled hair and feet blowing away as hawthorn leaves",
   "expression": "stern, level gaze",
-  "clothes": "Old open-sided tabard over a bare chest, loincloth and sword belt drawn in green light, hems turning to leaves",
-  "weapon": "notched old iron longsword",
+  "clothes": "Wreath of white hawthorn blossom, feast-day waistcoat open over a bare chest, short belted wrap, all drawn in green light, hems turning to leaves",
+  "weapon": "long-handled iron billhook with a hooked blade",
   "colours": [
-   "moss green",
-   "pale gold",
+   "leaf green",
+   "blossom white",
    "iron grey"
   ]
  },
@@ -562,18 +562,18 @@
  },
  {
   "id": "shooter-elite-b",
-  "who": "Dead wall-keeper of red light who works the lever of her repeating crossbow without pause.",
+  "who": "Dead dragonkin huntress of crimson light, loosing ember arrows from a short bow without pause.",
   "member": "ancestor spirits",
   "sex": "woman",
-  "people": "ancestor spirit of the Eastern humans",
+  "people": "ancestor spirit of the dragonkin",
   "body": "athletic",
-  "look": "See-through lacquer-red light in an athletic woman's shape, sharp face of pure light, blank white eyes, blunt chin-length hair blowing off in red sparks",
+  "look": "See-through athletic figure of crimson light, matching dragon horns, scaled tail, sharp face of pure light, blank white eyes, swept-back hair burning into sparks",
   "expression": "hard, unblinking concentration",
-  "clothes": "Old plated shoulder guards, cropped jacket fastened over the breasts, long skirt slit to both hips, all of red light, hem burning into sparks",
-  "weapon": "glowing red repeating crossbow with top magazine",
+  "clothes": "Breast wrap patterned with bright scales, bronze arm rings, long hip cloth open at both sides, drawn in crimson light, hem smouldering away",
+  "weapon": "short curved horn bow, three glowing ember arrows",
   "colours": [
-   "lacquer red",
-   "jade",
+   "crimson",
+   "bronze",
    "black"
   ]
  },
@@ -698,19 +698,19 @@
  },
  {
   "id": "thrower-boss-b",
-  "who": "Famed dead whale-hunter of sea-green light who hurls a barbed harpoon and hauls it back.",
+  "who": "Famed dead ski-huntress of ice-blue light who glides in front, hurling heavy spears of ice.",
   "member": "ancestor spirits",
   "sex": "woman",
   "people": "ancestor spirit of the Northern humans",
   "body": "athletic",
-  "look": "See-through sea-green light in a giant powerful woman's shape, carved whalebone mask with blank shining eyes, long braids and feet breaking into glowing sea spray",
-  "expression": "blank mask, roaring stance",
-  "clothes": "Cropped sealskin top, whale-tooth necklace, short wrap open at the hip, all drawn in light, hem streaming away as foam",
-  "weapon": "long barbed bone harpoon on glowing cord",
+  "look": "Giant see-through figure of ice-blue light, powerful shoulders and thighs, strong-boned face with blank white eyes, wild loose hair streaming away as blown snow",
+  "expression": "fierce, wind-bitten glare",
+  "clothes": "White fox-fur collar, laced cropped top, short pine-green woven skirt, tall fur boots, all drawn in light, long skis of light underfoot",
+  "weapon": "thick, man-long spears of glowing ice",
   "colours": [
-   "sea grey",
-   "bone white",
-   "jade"
+   "ice blue",
+   "birch white",
+   "pine green"
   ]
  },
  {
@@ -1004,19 +1004,19 @@
  },
  {
   "id": "area-damage-wizard-boss-b",
-  "who": "Towering spirit of the northern lights who sweeps burning curtains of light over everyone.",
+  "who": "Towering waterfall spirit whose endless white hair crashes over the whole field as thundering torrents.",
   "member": "nature spirits",
   "sex": "woman",
-  "people": "aurora spirit",
+  "people": "waterfall spirit",
   "body": "voluptuous",
-  "look": "Rippling green and violet light in a giant voluptuous woman's shape, night stars showing through her, featureless face with two white eyes, hair rising as sky-high light",
+  "look": "Giant voluptuous woman shape of wet dark grey stone, polished smooth, full-lipped face, glowing pale green eyes, vast white waterfall for hair",
   "expression": "exalted, merciless stare",
-  "clothes": "Crown of long ice needles, dense violet folds of light over breasts and hips, vast green curtains streaming from wrists and waist",
-  "weapon": "sky-high rippling curtains of burning green light",
+  "clothes": "Thick green moss and ferns over breasts and hips, long side-split skirt of falling spray, faint rainbow mist drifting around her shoulders",
+  "weapon": "crashing torrents of her long white hair",
   "colours": [
-   "aurora green",
-   "violet",
-   "ice white"
+   "foam white",
+   "fern green",
+   "wet stone grey"
   ]
  },
  {
@@ -1072,19 +1072,19 @@
  },
  {
   "id": "single-target-wizard-elite-b",
-  "who": "Dead cat-eared moon priestess of white light who aims one burning ray from a mirror.",
+  "who": "Dead catfolk hearth-keeper of russet light whose lamp flame leaps out as one cat-shaped bolt.",
   "member": "ancestor spirits",
   "sex": "woman",
   "people": "ancestor spirit of the catfolk",
   "body": "curvy",
-  "look": "See-through moon-white light in a curvy woman's shape, cat ears and slim tail, face of pure light, blank gold eyes, blunt bob drifting off in silver sparks",
-  "expression": "serene, predatory stare",
-  "clothes": "Pleated temple dress of light, denser wraps over breasts and hips, broad gold collar set with lapis, hem fading into moonbeams",
-  "weapon": "polished round bronze hand mirror casting white ray",
+  "look": "See-through curvy figure of russet light, tufted cat ears, bushy striped tail, face of pure light, blank cream eyes, long wavy hair curling into smoke",
+  "expression": "lips pursed, eyes narrowed",
+  "clothes": "Fringed cream shawl slipping off the shoulders, knotted breast wrap, low-slung layered skirt slit at the thigh, drawn in light, hems trailing into smoke",
+  "weapon": "copper oil lamp with a leaping cat-shaped flame",
   "colours": [
-   "moon white",
-   "gold",
-   "lapis blue"
+   "russet",
+   "cream",
+   "copper"
   ]
  },
  {
@@ -1378,19 +1378,19 @@
  },
  {
   "id": "witch-shaman-elite-b",
-  "who": "Living paint-shaman who slaps glowing handprints onto the air that burn whoever they reach.",
+  "who": "Living fire-shaman whose little ember spirits leap from her bowl, cling to foes and burn.",
   "member": "shamans and druids",
   "sex": "woman",
   "people": "Southern human",
   "body": "voluptuous",
-  "look": "Dark brown skin covered in chalk-white swirls, full lips, wide nose, short tight orange-dyed curls, black eyes, a white handprint across her face.",
-  "expression": "teeth bared, eyes wide",
-  "clothes": "Top of overlapping white shells, thick straw-yellow grass skirt low on her hips, hot orange cord around neck and ankles.",
-  "weapon": "glowing orange handprints from paint-covered palms",
+  "look": "Living dark brown skin, no glow, full lips, wide nose, high crown of thick black braids, black eyes, chalk-white dots across her cheeks",
+  "expression": "chin high, scorching glare",
+  "clothes": "Indigo cloth wrapped tightly across the breasts, long indigo hip wrap open at one thigh, chalk-white bead strings around neck, waist and ankles",
+  "weapon": "clay firebowl full of fist-sized, scowling ember spirits",
   "colours": [
-   "chalk white",
-   "hot orange",
-   "straw yellow"
+   "indigo",
+   "ember orange",
+   "chalk white"
   ]
  },
  {

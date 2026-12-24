@@ -35,19 +35,19 @@
  },
  {
   "id": "guardian-elite-a",
-  "who": "Drowned church bell worn as a shell by a horror that blocks gaps and crushes whoever comes close.",
+  "who": "Lost shield wall of soldiers grown into one crawling barrier that blocks, shoves and crushes.",
   "member": "the changed",
   "sex": "monster",
   "people": "",
   "body": "",
-  "look": "Cracked bronze church bell, ox-sized and barnacled, hovering crookedly, ivory slit eyes crowding its rim, thick magenta tentacles and a black beak hanging beneath.",
-  "expression": "cold, ancient stare",
-  "clothes": "",
-  "weapon": "gripping tentacles, black beak, massive bell shell",
+  "look": "Crooked wagon-wide wall of fused grey flesh, overlapped shields grown in like scales, ivory eyes crowding every gap, dozens of bent armoured legs shuffling beneath.",
+  "expression": "countless eyes, grimly watchful",
+  "clothes": "Dented rusted helmets sunk into the top edge, scraps of mail and rotted magenta surcoats hanging between the shields.",
+  "weapon": "overlapped iron-rimmed shields, broken spears jutting between",
   "colours": [
    "bruise magenta",
-   "ivory",
-   "deep purple"
+   "rust",
+   "ivory"
   ]
  },
  {
@@ -188,19 +188,19 @@
  },
  {
   "id": "heavyweight-boss-b",
-  "who": "Giant headsman remade by the deep, whose grown-in axe falls slowly and ends whatever it meets.",
+  "who": "Cathedral bell-ringer grown giant, who slowly swings the great bronze bell fused to his arm.",
   "member": "the changed",
   "sex": "monster",
   "people": "",
   "body": "",
-  "look": "Bloated pallid giant, sagging shoulders grown over with barnacles, one huge arm hardened into black shell around an axe haft, magenta eyes glowing in his belly folds.",
-  "expression": "hidden face, patient belly eyes",
-  "clothes": "Tall black headsman's hood with feelers hanging out beneath it, rotted leather apron, rusted chain belt hung with old keys.",
-  "weapon": "giant crescent axe grown into his arm",
+  "look": "Bloated pallid giant, house-high, bent sideways under one swollen shoulder, arm melted into a huge cracked bell with a tongue for clapper, magenta eyes glowing in his belly folds.",
+  "expression": "bowed head, patient belly eyes",
+  "clothes": "Rotted black sexton's cowl hiding the face, feelers hanging out beneath, frayed bell ropes wound round the waist over a torn grey smock.",
+  "weapon": "huge cracked bronze bell grown onto his arm",
   "colours": [
-   "ink black",
+   "old bronze",
    "pallid flesh",
-   "star gold"
+   "bruise magenta"
   ]
  },
  {
@@ -290,19 +290,19 @@
  },
  {
   "id": "rogue-boss-b",
-  "who": "Masked ball guest whose gown unfolds into clutching limbs, and whose embrace and stiletto both kill.",
+  "who": "Drowned pearl diver who darts in with a shell blade while eels from her back strike.",
   "member": "the changed",
   "sex": "monster",
   "people": "",
   "body": "",
-  "look": "Tall, wasp-thin shape above a vast bell skirt that parts into eight folded bone limbs, cracked white mask, clustered blue-glowing eyes crowding behind the split.",
-  "expression": "blank mask, slightly bowed",
-  "clothes": "Rotting purple ball gown with a high stiff collar, mildewed lace cuffs, ropes of black pearls, a cracked porcelain mask.",
-  "weapon": "thin stiletto dripping blue venom, eight hooked limbs",
+  "look": "Gaunt blue-grey diver, twice man-high, overlong limbs bent to spring, white pearls crowding the eye sockets, jaw unhinged, eight long black eels arching from her split back.",
+  "expression": "pearl-blind, breathless gape",
+  "clothes": "Rotted white diving wraps bound tight round chest and hips, a frayed lifeline trailing from the waist, a torn net bag of glowing pearls.",
+  "weapon": "long broken shell blade, eight snapping eels",
   "colours": [
-   "bright blue",
-   "sand yellow",
-   "deep purple"
+   "pearl white",
+   "eel black",
+   "bright blue"
   ]
  },
  {
@@ -579,15 +579,15 @@
  },
  {
   "id": "shooter-boss-a",
-  "who": "Lost company of archers grown into one crawling mass that looses arrow after arrow without pause.",
+  "who": "Lost war galley crawling ashore on its oars, its gunports spitting black spikes without pause.",
   "member": "the changed",
   "sex": "monster",
   "people": "",
   "body": "",
-  "look": "White coral and fused bodies heaped high as a house, hooded heads sunk in it, a crooked fan of long arms drawing bows, black tentacles dragging beneath.",
-  "expression": "gold eyes under every hood",
-  "clothes": "Rotted black archers' hoods and rusted mail half swallowed by coral, a torn company banner with tarnished gold fringe.",
-  "weapon": "a dozen barnacled longbows, black-fletched arrows",
+  "look": "Ship-sized rotten black hull arched like a centipede, long oars jointed into legs, rows of gunports opened as toothed mouths, prow split into a gold-eyed skull.",
+  "expression": "gold eyes burning, mouths snapping",
+  "clothes": "Torn white sails hanging like dead skin from two crooked masts, slack rigging, tarnished gold trim along the prow.",
+  "weapon": "black bone spikes spat from rows of gunports",
   "colours": [
    "star gold",
    "black",
@@ -613,19 +613,19 @@
  },
  {
   "id": "thrower-normal-a",
-  "who": "Shark-headed hunter of the front rank that hurls barbed bone harpoons with terrible force.",
+  "who": "Wolf-fish deep one of the front rank that hurls splintered ribs torn from sunken ships.",
   "member": "deep ones",
   "sex": "monster",
   "people": "",
   "body": "",
-  "look": "Hunched shark-grey hulk crusted with barnacles, blunt shark's head sunk between massive shoulders, crowded needle teeth, black lidless eyes, ragged back fin, arms reaching the ground.",
-  "expression": "jaws parted, dead-eyed",
-  "clothes": "Wet rotten wrappings round the hips and throwing arm, a belt of shark jaws, a crude hide quiver on the back.",
-  "weapon": "barbed bone harpoons, full back quiver",
+  "look": "Lumpen slate-blue hulk with wrinkled, barnacled hide, huge blunt wolf-fish head, crooked peg teeth crowding out of the lips, small milky eyes, one swollen throwing arm.",
+  "expression": "jaw clenched, milky glare",
+  "clothes": "Coat of rotten brown sailcloth lashed on with tarred rope, a rusted ship's hinge as shoulder plate, wet wrappings round the shins.",
+  "weapon": "splintered ship's ribs, more roped across its back",
   "colours": [
-   "shark grey",
-   "bone white",
-   "abyss teal"
+   "slate blue",
+   "tar brown",
+   "bone white"
   ]
  },
  {
@@ -1055,19 +1055,19 @@
  },
  {
   "id": "single-target-wizard-elite-a",
-  "who": "Electric-eel priest who coils tight, charges its bronze staff and throws one huge lightning bolt.",
+  "who": "Clear-skulled trench oracle that gathers cold light inside its head, then looses one piercing bolt.",
   "member": "deep ones",
   "sex": "monster",
   "people": "",
   "body": "",
-  "look": "Gaunt hunched torso rising from thick coils of wrinkled black eel, blunt noseless head, clenched needle teeth, milky eyes, ragged back fin, yellow light crawling under the skin.",
-  "expression": "needle teeth clenched, crackling",
-  "clothes": "Green-crusted copper rings biting into arms and tail, a rotted dark priest's stole, wet wrappings round the ribs.",
-  "weapon": "two-pronged bronze staff crackling with lightning",
+  "look": "Tall, crook-necked fish-thing in dull brown-black scales, swollen skull clear as cloudy glass, two green tube-shaped eyes turning inside, small puckered mouth, withered webbed arms.",
+  "expression": "upturned eyes, cold trance",
+  "clothes": "Stiff high collar of tarnished silver, long rotted rust-brown vestment crusted with salt, strings of fish vertebrae hanging from the sleeves.",
+  "weapon": "icy white bolt from its glowing clear skull",
   "colours": [
-   "electric yellow",
-   "eel black",
-   "copper"
+   "ice white",
+   "rust brown",
+   "tarnished silver"
   ]
  },
  {
@@ -1276,19 +1276,19 @@
  },
  {
   "id": "support-mage-elite-b",
-  "who": "Beekeeper with his straw hives grown over him, dripping glowing gold honey that heals his allies.",
+  "who": "Shepherd with his flock grown onto his back, whose crook sheds gold light that closes wounds.",
   "member": "the changed",
   "sex": "monster",
   "people": "",
   "body": "",
-  "look": "Rotten straw and waxen flesh, gaunt and twice man-high, head and shoulders swallowed by a crooked tower of hives, pale feelers and gold light spilling from every hole.",
-  "expression": "faceless, solemn, head bowed",
-  "clothes": "Mouldering grey linen smock stiff with black wax, torn netting hanging from the hives like a shroud.",
-  "weapon": "glowing gold honey dripping from long feelers",
+  "look": "Gaunt grey figure twice man-high, bent under a towering hump of matted fleece and eyeless sheep skulls, curling horns jutting everywhere, face lost behind hanging pallid feelers.",
+  "expression": "hidden face, solemnly bowed",
+  "clothes": "Long mouldering brown shepherd's cloak half swallowed by fleece, rope belt, rotted leg wrappings, small rusted sheep bells hanging from the hem.",
+  "weapon": "tall bone crook cradling a glowing gold eye",
   "colours": [
-   "blood red",
-   "chalk white",
-   "star gold"
+   "dirty wool white",
+   "star gold",
+   "peat brown"
   ]
  },
  {

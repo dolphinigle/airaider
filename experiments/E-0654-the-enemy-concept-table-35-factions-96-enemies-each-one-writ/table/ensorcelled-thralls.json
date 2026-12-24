@@ -511,36 +511,36 @@
  },
  {
   "id": "shooter-normal-a",
-  "who": "Spellbound ship's marine whose hands fire and reload his pistols in steady rhythm while his head lolls asleep",
+  "who": "Spellbound gamekeeper who sleepwalks forward, his hands spanning and shooting a light crossbow without a pause",
   "member": "spellbound thralls",
   "sex": "man",
-  "people": "Southern human",
+  "people": "Western human",
   "body": "lean",
-  "look": "Lean sun-dark man, short black curls, head fallen back, pale blue light pulsing along his arm veins into his fingers, anchor tattoo glowing",
-  "expression": "eyelids drooping, mouth ajar",
-  "clothes": "Navy blue leather pistol harness on his bare chest, steel wrist cuffs, faded cream striped sailor trousers rolled to the knee, barefoot",
-  "weapon": "Two steel flintlock pistols, more in his harness",
+  "look": "Lean weathered man, tousled russet hair, short stubble, head lolling back, amber light pulsing from his collar down both arms, eyes flat amber discs",
+  "expression": "sound asleep, lips parted",
+  "clothes": "Brown leather collar with a snapped leash, torn moss green wool waistcoat open over a bare chest strap harness, brown breeches, leather gaiters",
+  "weapon": "Light wooden crossbow and a hip quiver of bolts",
   "colours": [
-   "faded cream",
-   "navy blue",
-   "steel"
+   "moss green",
+   "russet",
+   "amber"
   ]
  },
  {
   "id": "shooter-normal-b",
-  "who": "Spellbound shepherdess whose arm whirls her sling without pause while the rest of her sleeps standing",
+  "who": "Spellbound gambling-house dealer whose tireless hands flick razor-edged steel cards while her head hangs asleep",
   "member": "spellbound thralls",
   "sex": "woman",
   "people": "Northern human",
   "body": "curvy",
-  "look": "Curvy fair woman, long curly dark blonde hair, asleep on her feet, one arm jerked high by a heather-violet thread, glow leaking under half-shut lids",
-  "expression": "vacant sleepwalker's smile",
-  "clothes": "Cream fleece bandeau, brown leather straps round her bare midriff, collar with a small sheep bell, short heather wool skirt, stone pouch, laced boots",
-  "weapon": "Long leather sling and smooth grey stones",
+  "look": "Curvy fair woman, pinned-up pale blonde curls, cheek dropped on one shoulder, wrists hoisted by red light-threads, a glowing red diamond in each eye",
+  "expression": "glazed, mouth softly open",
+  "clothes": "Bottle green satin corset, black leather shoulder harness, cream collar with a steel ring, black briefs, card-lined garters, sheer stockings, heeled shoes",
+  "weapon": "Razor-edged steel playing cards, dealt from a floating deck",
   "colours": [
+   "bottle green",
    "faded cream",
-   "heather violet",
-   "brown"
+   "steel"
   ]
  },
  {
@@ -630,19 +630,19 @@
  },
  {
   "id": "thrower-normal-b",
-  "who": "Spellbound fisherwoman who sways as if underwater, casting weighted nets, then throwing short javelins",
+  "who": "Spellbound potter who trudges forward in a stupor, hurling heavy glazed jars from her back frame",
   "member": "spellbound thralls",
   "sex": "woman",
   "people": "Southern human",
   "body": "athletic",
-  "look": "Deep-tanned strong woman, long wet dark hair drifting upward as if underwater, clouded white eyes, rippling coral light sliding over her skin",
-  "expression": "drowned, gaping stare",
-  "clothes": "Knotted cream rope harness over a cream bandeau, short coral wrap knotted at one hip, rope collar, barefoot",
-  "weapon": "Steel-weighted net and three short javelins",
+  "look": "Strong-armed brown-skinned woman, clay-smeared, black hair in a loose knot, turquoise light shining through fine cracks across her skin like old glaze, blank turquoise eyes",
+  "expression": "dull stare, jaw hanging",
+  "clothes": "Terracotta leather collar, rawhide carrying harness over a faded cream bandeau, short clay-stained cream wrap, leather wrist cuffs, bare feet",
+  "weapon": "Heavy turquoise-glazed jars carried in a wooden back frame",
   "colours": [
-   "faded cream",
-   "coral",
-   "steel"
+   "terracotta",
+   "turquoise",
+   "faded cream"
   ]
  },
  {
@@ -766,19 +766,19 @@
  },
  {
   "id": "alchemist-elite-b",
-  "who": "Spellbound dragonkin glassblower who breathes enchanted smoke into great drifting poison bubbles that burst over enemies",
+  "who": "Spellbound dragonkin bath attendant who flings ladlefuls of scalding, drugged violet bath oil over her enemies",
   "member": "spellbound thralls",
   "sex": "woman",
   "people": "dragonkin",
   "body": "slender",
-  "look": "Slim beige-skinned woman, two matching moss green dragon horns, scaled green tail, frizzy white hair, violet smoke leaking from nostrils and hazy yellow eyes",
-  "expression": "dizzy, lips pursed",
-  "clothes": "Brass collar chained to brass cuffs, moss green leather strap harness over a narrow cream bandeau, small leather briefs, bare feet",
-  "weapon": "Long brass blowpipe swelling with violet poison bubbles",
+  "look": "Slim beige-skinned woman, wet white hair, two matching moss green dragon horns, scaled green tail, violet steam pouring from her lips and hazy glowing eyes",
+  "expression": "heat-drunk, eyelids drooping",
+  "clothes": "Copper collar chained to copper cuffs, moss green leather strap harness over a damp cream linen breast wrap, short cream hip towel, bare feet",
+  "weapon": "Long copper ladle and a steaming copper oil bucket",
   "colours": [
-   "violet",
-   "brass",
-   "moss green"
+   "moss green",
+   "copper",
+   "faded cream"
   ]
  },
  {
@@ -868,18 +868,18 @@
  },
  {
   "id": "hexer-elite-b",
-  "who": "Spellbound actress, stuck in a broken stage pose, whose floating masks clamp onto faces and blind fighters",
+  "who": "Spellbound sleepwalking lady whose endless glowing yawns spread, leaving fighters heavy-limbed and nodding on their feet",
   "member": "spellbound thralls",
   "sex": "woman",
   "people": "Southern human",
   "body": "voluptuous",
-  "look": "Lush light-brown woman frozen mid-bow, wrists dangling, dark curls piled high, white light blazing through half-mask eyeholes, black glowing script crawling down her throat",
-  "expression": "mouthing silent words",
-  "clothes": "Half-mask buckled on with leather straps, gold collar, black satin strap harness and corset, plum briefs, long gloves cuffed in gold",
-  "weapon": "Floating blank black masks with trailing ribbons",
+  "look": "Lush light-brown woman drifting on tiptoe, arms held out limply, tumbling dark curls, a golden crescent sign burning on her brow, gold light under closed lids",
+  "expression": "wide, helpless yawn",
+  "clothes": "Sheer plum silk nightgown slipping off both shoulders, black leather harness and briefs beneath, gold collar with a trailing leash, padded black wrist cuffs",
+  "weapon": "Rolling plum-coloured mist breathed out with each yawn",
   "colours": [
-   "black",
    "plum",
+   "black",
    "gold"
   ]
  },
@@ -987,19 +987,19 @@
  },
  {
   "id": "area-damage-wizard-boss-a",
-  "who": "Legendary arch-mage, hung in the air by glowing chains, who calls burning stars down on the whole field",
+  "who": "Legendary battle-mage, spellbound and hung in glowing chains, whose shattered giant sword whirls through whole companies",
   "member": "spellbound thralls",
   "sex": "man",
   "people": "Eastern human",
   "body": "hunk",
-  "look": "Tall powerful man hanging limp in mid-air, pale golden skin, floating midnight blue hair, star tattoos drifting off his skin, tiny stars wheeling in his eyes",
-  "expression": "serene, utterly empty",
-  "clothes": "Wide steel collar with five hanging chains, steel arm cuffs, torn midnight blue robe fallen to his hips, wine sash, bare feet",
-  "weapon": "Ring of burning violet stars circling his hands",
+  "look": "Tall powerful man hanging limp above the ground, shoulder-length black hair streaked white, scarred cheek, wine-red light blazing through jagged cracks across his chest, empty red-lit eyes",
+  "expression": "stern face, nobody inside",
+  "clothes": "Heavy steel collar with four taut chains, black leather harness on his bare chest, one black lacquered shoulder guard, steel cuffs, torn wine trousers, barefoot",
+  "weapon": "Storm of glowing steel shards circling a broken sword hilt",
   "colours": [
-   "midnight blue",
-   "pearl white",
-   "violet"
+   "steel",
+   "wine",
+   "black"
   ]
  },
  {
@@ -1276,18 +1276,18 @@
  },
  {
   "id": "support-mage-elite-b",
-  "who": "Spellbound orc war-drummer, nodding in a trance, whose steady beat raises a shield of light round every thrall",
+  "who": "Spellbound orc chainsmith whose glowing chains snake out and link fellow thralls under one shared shield",
   "member": "spellbound thralls",
   "sex": "woman",
   "people": "orc",
   "body": "curvy",
-  "look": "Broad-hipped strong-armed orc, olive skin, small tusks, dark ponytail, head sagging forward, rings of cream runes rippling outward across her skin with each beat",
-  "expression": "drowsy, drooling, eyes unfocused",
-  "clothes": "Tan leather chest harness over a narrow breast band, heavy steel collar, chained leather cuffs, tan leather briefs, laced knee boots",
-  "weapon": "Big hip drum with violet-glowing skin, two padded drumsticks",
+  "look": "Broad-hipped strong-armed orc, olive skin, small tusks, dark hair shaved at one side, violet chain links of light sliding under her skin, unfocused violet eyes",
+  "expression": "stupefied, lower lip hanging",
+  "clothes": "Heavy steel collar, steel chain harness over a tan leather breast band, short scorched tan smith's apron over leather briefs, steel cuffs, ankle boots",
+  "weapon": "Long glowing violet chains running from both wrist cuffs",
   "colours": [
    "tan",
-   "olive green",
+   "steel",
    "violet"
   ]
  },
@@ -1361,19 +1361,19 @@
  },
  {
   "id": "witch-shaman-elite-a",
-  "who": "Spellbound needle-physician, moved by glowing threads, who throws long pins into enemies' shadows, and their owners burn",
+  "who": "Spellbound calligrapher whose brush, dragged by glowing threads, writes curses in the air that burn on enemies",
   "member": "spellbound thralls",
   "sex": "man",
   "people": "Eastern human",
   "body": "mature",
-  "look": "Lean upright older man, sallow lined face, loose iron-grey hair, violet points of light dotting his body, joined by glowing lines, pupils shrunk to pinpricks",
-  "expression": "corpse-calm, jaw hanging loose",
-  "clothes": "Tall charcoal leather posture collar, crossed chest straps holding rows of brass pins, steel cuffs, loose low charcoal trousers, bare feet",
-  "weapon": "Foot-long brass pins with violet-burning heads",
+  "look": "Trim older man, fine lined face, long grey-streaked hair, thin beard, brush arm yanked high by vermilion light-threads, glowing written characters streaming from both eyes",
+  "expression": "hollow, lips silently reading",
+  "clothes": "Black lacquer collar with a hanging leash, faded cream robe fallen to his waist, ink-stained black leather harness on his bare chest, wrist cuffs, bare feet",
+  "weapon": "Arm-long calligraphy brush dripping burning vermilion ink",
   "colours": [
-   "charcoal",
-   "brass",
-   "violet"
+   "ink black",
+   "faded cream",
+   "vermilion"
   ]
  },
  {

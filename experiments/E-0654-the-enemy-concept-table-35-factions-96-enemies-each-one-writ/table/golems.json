@@ -205,19 +205,19 @@
  },
  {
   "id": "balanced-fighter-normal-a",
-  "who": "A cast-iron hall guard that trades steady, tireless blows with a heavy slab of a sword.",
+  "who": "A pot-bellied iron foundry golem that jabs, hooks and clubs foes with its long fire-rake.",
   "member": "iron golems",
   "sex": "monster",
   "people": "",
   "body": "",
-  "look": "Black iron hulk with boulder-round shoulders, bucket-shaped head sunk to the eye slit, thick square legs, knuckles worn bright steel, dull red runes.",
-  "expression": "level, watchful glow",
+  "look": "Squat pot-bellied lump of rough black iron, coals glowing through a belly slot, boulder shoulders, no head, bollard legs, slag-crusted fists, deep dull red runes.",
+  "expression": "steady, smouldering belly glow",
   "clothes": "",
-  "weapon": "heavy blunt-tipped iron longsword",
+  "weapon": "long iron fire-rake with a red-hot toothed head",
   "colours": [
    "cast iron",
-   "steel grey",
-   "dull red"
+   "dull red",
+   "slag grey"
   ]
  },
  {
@@ -256,19 +256,19 @@
  },
  {
   "id": "balanced-fighter-elite-b",
-  "who": "A scarred iron duelling-school golem that parries with one blade arm and thrusts with the other.",
+  "who": "A pitted sky-iron golem that parries with one slab forearm and chops with a crude axe.",
   "member": "iron golems",
   "sex": "monster",
   "people": "",
   "body": "",
-  "look": "Polished black iron wedge, broad shoulders tapering to heavy bent legs, smooth faceless dome head, wine-red eye slit, hundreds of silver blade scratches.",
-  "expression": "haughty, faceless tilt",
+  "look": "Jagged boulder-shaped hulk of raw meteor iron, thumb-deep pits glowing violet, one forearm a broad flat slab, crooked block legs, eye slit in its chest.",
+  "expression": "cold, starlit glare",
   "clothes": "",
-  "weapon": "iron spike arm and broad parrying-blade arm",
+  "weapon": "crude meteor-iron axe and broad slab forearm",
   "colours": [
-   "polished black",
-   "silver",
-   "wine red"
+   "meteor grey",
+   "violet",
+   "rust brown"
   ]
  },
  {
@@ -528,19 +528,19 @@
  },
  {
   "id": "thrower-normal-b",
-  "who": "A broad stitched quarry hulk that heaves cut stone blocks overhand from the front line.",
+  "who": "A stitched slaughterhouse hulk that swings whole sides of beef by their hooks and hurls them.",
   "member": "flesh golems",
   "sex": "monster",
   "people": "",
   "body": "",
-  "look": "Broad stitched hulk of pallid and dust-grey hides, two huge forearms bound with twine, stubby legs, no neck, wide underbitten jaw below tiny eyes.",
-  "expression": "straining, clenched jaw",
-  "clothes": "A tan canvas sling on its back, sewn to the skin and loaded with stone blocks.",
-  "weapon": "square-cut stone blocks",
+  "look": "Broad hulk of pallid skin and red-and-white cowhide, huge greasy forearms, stubby legs, no neck, wide underbitten jaw, tiny eyes, thick butcher's-twine sutures.",
+  "expression": "hungry, underbitten scowl",
+  "clothes": "A rusty chain across its humped back, stapled to the hide and hung with iron meat hooks.",
+  "weapon": "heavy sides of beef on iron meat hooks",
   "colours": [
    "pallid flesh",
-   "canvas tan",
-   "stone grey"
+   "beef red",
+   "rusted iron"
   ]
  },
  {
@@ -1548,19 +1548,19 @@
  },
  {
   "id": "monk-normal-b",
-  "who": "Cast-iron sparring golem that answers every blow with rapid knobbed elbows and knees",
-  "member": "iron golems",
+  "who": "A knot-fisted flesh golem that lashes out with plaited hide arms and reties whatever frays.",
+  "member": "flesh golems",
   "sex": "monster",
   "people": "",
   "body": "",
-  "look": "Compact black iron hulk with cannonball-sized knobs for elbows and knees, worn bright silver, wedge-shaped torso, smooth dome head sunk to its yellow eye slit",
-  "expression": "sharp yellow squint",
+  "look": "Hunched bulk of pallid hide strips plaited over thick yellow sinew, long rope-like arms ending in boulder-sized knots, squat braided legs, eyeless knot head.",
+  "expression": "blind, cocked head",
   "clothes": "",
-  "weapon": "Silver-worn iron ball elbows and knees",
+  "weapon": "boulder-sized hide knots on long whipping arms",
   "colours": [
-   "cast iron",
-   "saffron",
-   "worn silver"
+   "pallid flesh",
+   "sinew yellow",
+   "saddle brown"
   ]
  },
  {
