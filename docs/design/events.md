@@ -273,7 +273,7 @@ The relationships system (D-1123) already makes the milestones: engaged, the wed
   - The designer's correction (2026-12-13): "no thats not what i mean. what i meant is the PICTURE should be like the snowball fight ones, full picture. but just have the sprites also doing on bottom left or something. the mercless one isnt very good".
   - So the earlier plans are rejected: sprites in a bare room (MomentScene's room backdrop), and sprites standing in a people-free painted backdrop (E-0514 round 2).
 - The fixed title and the effect chips are the facts. The AI writes one flavor line from a dealt pool per event key; with the AI off, the pool line shows.
-- **For Early Access one picture an event is drawn: one of its stories, picked at random; the rest after v6 is fully built** (point 2072; `first.json` in E-0553). In the end every story has its picture.
+- **These events are for v6 only; v5 keeps its old ones (point 2308). For Early Access each event has one picture, of a story with both men and women: all drawn; the rest after v6 is fully built** (points 2072, 2143; the list `table/art/drawn.json` in E-0553, the pictures in `/mnt/work/airaider-events/pics/`). In the end every story has its picture.
 - **Four versions of every event picture** (the designer, 2026-12-13: "add note for events: have three versions for each. a male only, female only, and mixed genders. if units are not appropriate, just have three variations."; then: "i think you want four versions, since some are asymmetric (eg merc vs thrall). so male merc vs female thrall"):
   - **The four versions, by cast (points 1500, 1586, 1754, 1755; the one table to trust):**
 
