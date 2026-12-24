@@ -90,7 +90,15 @@ Five rooms drawn once each, no redraws (`samples/<room>.jpg`; with their people 
 
 The Gate as the place for openings was dropped (point 2252); its accepted picture stands, `gate.py` and the gate pilots are history.
 
-Waiting for the designer's read of the other pilots and the names.
+**Round 8, open backs, seasons, the Prison two ways** (point 2253).
+
+- **See-through:** the background call returns the outdoors in flat magenta, `open.py` cuts it with its own key (only flat, near-exact magenta, so pink flowers stay), `land.py` lays v5's panorama behind. One sentence inside the paragraph left the sky painted in 3 of 12 (Guard Post, Pasture, Port); written as a short list of changes, all of them cut. Haiku: edges clean, no gaps; a faint pink rim on the Captive Yard's fig tree and the Port's far sails.
+- **Seasons:** Farm I and Pasture II in four seasons, each painted from the one whole picture with one more sentence: all eight cut clean, the room stays in place. Haiku names autumn and winter at once; spring and summer look alike, the spring needs a clearer sign (bare beds with shoots). The winter Farm still has flowers along its fence.
+- **Open rooms:** the first try gave free-standing yards; "one room of the fort, with the fort's own floor and side walls" and "nothing behind it but empty sky" mended it. The Guard Post has no roof.
+- **Prison III:** four cells and one big cell, each with four thralls behind bars cut by `thin.py`. The first cast had a tied, barely dressed rest sprite (easterner-woman--thrall-cooking-2); swapped for dressed ones.
+- v5's panorama is made for the ground floor: from a higher floor only a low strip of land shows.
+
+Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict
 

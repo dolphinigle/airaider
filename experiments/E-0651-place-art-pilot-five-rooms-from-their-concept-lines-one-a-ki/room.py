@@ -23,13 +23,15 @@ The floor runs on to the bottom edge. A grown person standing on it would be a l
 WF = """The attached picture is a room of a 2D side-view game. Draw one layer of it alone: only the front pieces ({front}), in exactly the same place, size and look, in the same wide 16:9 frame. All the rest is one flat, even magenta, #FF00FF, with no floor or shadow.
 
 """
-WB = """The attached picture is a room of a 2D side-view game. Paint the same picture again without its front pieces ({front}): the floor and wall behind them show instead. {out}Everything else stays exactly as it is.
+WB = """The attached picture is a room of a 2D side-view game. Paint the same picture again with these changes:
+- Its front pieces ({front}) are gone: the floor and wall behind them show instead.{out}
+Everything else stays exactly as it is.
 
 """
 # the land and the sky are the game's own panorama behind the room (the designer: "for rooms with open background, make it transparent"): the background picture comes back with the outdoors in flat magenta, which open.py cuts out
 OWN = {'Farm': 'field', 'Pasture': 'meadow', 'Gate': 'road', 'Port': 'harbour water'}
-OUT_G = 'The sky and the far land beyond its own {own} become one flat, even magenta, #FF00FF; the {own} stays. '
-OUT = 'Everything outdoors that shows through an opening or a window (sky, clouds, land, trees, water) becomes one flat, even magenta, #FF00FF. '
+OUT_G = '\n- The sky and the far land beyond its own {own} are gone: flat, even magenta, #FF00FF, fills their whole place, as if cut out with scissors. The {own} itself stays.'
+OUT = '\n- The outdoors is gone: wherever sky, clouds, land or trees show through an opening or a window, flat, even magenta, #FF00FF, fills the whole place, as if cut out with scissors.'
 # an open room is still a room of the fort; it may stand on any floor, so nothing is behind it. The Farm and the Pasture are always at ground level and keep their own land (the designer, pt 2253)
 IN_FORT = {'': '', 'yes': " It is one room of the fort, with the fort's own floor and side walls. Its whole back is open, with nothing behind it but empty sky.", 'ground': " It is one room of the fort at ground level, with the fort's own floor and side walls."}
 slug = lambda b: b.lower().replace("'", '').replace(',', '').replace(' ', '-')
@@ -41,7 +43,7 @@ def prompts(b, t, below=False):
     w = W
     for a, c in DEEP if below else []: assert w.count(a) == 1, a; w = w.replace(a, c)
     if r['front'] == 'none':  # no front pieces: one picture, nothing to lift
-        a = ' At the front, out on the floor: {front}, {high}.'; assert a in w; return {'W': w.replace(a, '').format(**f)+END, 'WB': WB.replace(' without its front pieces ({front}): the floor and wall behind them show instead.', '.').format(out=out)+STYLE+'\n'}
+        a = ' At the front, out on the floor: {front}, {high}.'; assert a in w; return {'W': w.replace(a, '').format(**f)+END, 'WB': WB.replace('\n- Its front pieces ({front}) are gone: the floor and wall behind them show instead.', '').format(out=out)+STYLE+'\n'}
     return {'W': w.format(**f)+END, 'WF': WF.format(**f)+STYLE+'\n', 'WB': WB.format(out=out, **f)+STYLE+'\n'}
 SEASON = ' Paint it in {s}: the plants, animals, ground and light as they are then. The room and the places of its things stay the same.'
 def seasons(b, t):  # the two layers of each season, straight from the whole picture
