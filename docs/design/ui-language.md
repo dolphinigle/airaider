@@ -68,6 +68,7 @@ Each fill reaches 3:1 against `--sunk`. The `-l` variant is for dark surfaces (3
 | XP ✦ | `--xp` | `#8a6a1f` | `--xp-l #e8c25a` |
 
 Star tiers keep icons.css's five colours (bronze, green, blue, purple, gold). The portrait frame reads the same tier colour.
+**A building's or a good's tier is a numeral on a small hanging banner, coloured by its tier** (the designer, D-1103 point 2208: "banner looks best. rmb to color code it though by its tier"): I bronze, II green, III blue, IV purple, the star tiers' own colours; on a good's icon a small tag of the same colour. It replaces the step Pips for tiers in v6; "Tier N" and "T1" stay never shown.
 
 ### Rarity: one look for everything with a rarity (D-1103 pts 2094, 2099)
 
@@ -192,7 +193,7 @@ A portrait-sized socket. Empty is a dashed `--edge` outline with `+`. Filled hol
 
 - **Sentence case.** No all-caps labels, no letter-spaced micro labels. A section header is an icon plus a Title-case word at `--t-sm` 600, and only when a screen has more than one section of the same kind.
 - **Buttons are verbs**: Build, Hire, Let go, Keep, Sell, Send, Skip, Auto-pick, Open, Open all, Place, Swap, Take out, Forge, Teach, Stop, Deliver, Upgrade, Level up, End week, Continue, Next week. Cost and destination go in a Chip or the tip, never in the label ("Confirm · about 🪙 771 → base" becomes "Send ▸").
-- **Never shown:** "Tier N" or "T1" (use step Pips, and the step's roleplaying name from D-0491's data once it exists); decision ids; "WP" outside a tip ("work" in tips); "BASE level" (say skill level); "sims" (tips say "from 64 test fights"); "budget"; "score" (say fit); "Efficiency" at 100%; a Job's name for a single-Job building; the week or the screen name in a heading; "Kind" columns; "none", "0" or "–" rows; "Good news / Bad news" (the border colour says it).
+- **Never shown:** "Tier N" or "T1" (use the tier banner, point 2208, and the step's roleplaying name from D-0491's data once it exists); decision ids; "WP" outside a tip ("work" in tips); "BASE level" (say skill level); "sims" (tips say "from 64 test fights"); "budget"; "score" (say fit); "Efficiency" at 100%; a Job's name for a single-Job building; the week or the screen name in a heading; "Kind" columns; "none", "0" or "–" rows; "Good news / Bad news" (the border colour says it).
 - **One word per thing, everywhere** (Research included): Prestige ◆ held, **in use** and **free** (free is the key number); Morale 🙂; Terror ⛓; Unknown, Stranger, captive, thrall, Material, relic; Job (never "Job:" as a label); Upgrades 🌳 (the link to a building's tree on Research).
 - **Numbers:** as the engine formats them (one decimal at most, util's `tenths`); a signed change is `▲3.5` or `▼1.3`; a projection is `now → next`; the weeks a stock lasts show only when low (`3 wk`).
 - **Tips:** name, then the number's sources, then at most one plain sentence. No parentheses chains.

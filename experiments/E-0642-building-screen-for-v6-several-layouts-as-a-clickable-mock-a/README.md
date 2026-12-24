@@ -162,3 +162,9 @@ Round 14: the unique bonus has its own gold-framed box: what it counts with a ga
 - **War Room.** Round 16's screen was wrong: the reward odds were invented, only one lean could be set, and the quests dealt could not be picked. v5 (`quest/board.ts`, `quest/index.ts`, `web/screens/Building.tsx`) has three controls, now on the mock: *Quests dealt*, one of seven mixes (EEEE, EEEM, EEMM, EEMH, EMMH, EMMH + nightmare, EMHH + nightmare; points 1244, 1839), locked ones naming their upgrade; *Hunt for*, any of gold, recruits, captives, relics, goods (×6 at T3); *Do not drop*, one kind, never gold (80% less likely). v5 shows no odds, so none are shown.
 - **Embassy.** v5's is a tile grid like the farm's, a tile lobbying one faction (points 351, 1103, 1127); round 16's cards had dropped it. Back on the farm's layout, with a favour row a faction and the picked faction's steps. Four ideas for the tile (`compose-embassy.py`, `r17-emb-*`): a meeting table with the people's gifts, a little house in their style, an envoy's writing desk, a wagon of gifts.
 - Lesson: read the building's own screen file in v5 before mocking it, not only its ledger row and params.
+
+**The designer on round 17** (point 2208): "banner looks best. rmb to color code it though by its tier. consulate: meeting table is not good because its annoying to tell at a glance. wagon of gifts seems to be the best idea, basically assormemnt of things you send to them. lets do this concept, i think ditch the table".
+
+## Round 18: every building drawn
+
+The banner numeral takes the star tiers' colours (I bronze, II green, III blue, IV purple), and stands in ui-language.md; the Embassy's tiles are the wagons. `compose-final3.py`, `draw18.sh`: twelve new drawings from the mock's screenshots with the accepted farm as the sister screen, and the three accepted ones edited so only the tier's mark changes.
