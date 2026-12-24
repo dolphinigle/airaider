@@ -13,12 +13,17 @@ TIER = {'Cooking': {
  'Eastern human': {
  'r': ["a plain hemp over-robe and a wide straw hat with a long rough cotton veil hanging all round to the knees; green hem", "a printed cotton over-robe with a wave pattern and a wide black lacquered hat with a long opaque white veil all round; blue hem", "a silk over-robe with embroidered cranes and a wide red lacquered hat with a long opaque silk veil all round, silk cords; purple hem", "a magnificent many layered court robe with a golden phoenix and a wide gold lacquered hat with a long opaque shimmering veil and hanging gold ornaments; amber gold hem"],
  'c': ["a plain bamboo travelling palanquin with its straw blinds down; a green cord", "a black lacquered palanquin with paper screens shut and iron corners; blue tassels", "a red and black lacquered palanquin with painted cranes, a curved roof, screens sealed; purple tassels", "a towering golden palanquin with a phoenix on its curved roof, carved dragons on its posts, screens sealed, lanterns at its corners; amber gold tassels"]}}
+SECOND = {'Cooking': ["a giant patched flour sack standing on end with a limp baker's hat on top; green drawstring", "a giant clean flour sack printed with a wheat ear, a tall white baker's hat on top, a rolling pin through its belt; blue drawstring", "a giant sack of fine embroidered cloth, a tall pleated baker's hat with a silver band, sugared pastries hung round it; purple cord", "a giant sack of cloth of gold, a towering pleated baker's hat with a crown round it, a ring of golden loaves and pastries, drifting golden flour; amber gold cord"],
+ 'Magic': ["a cocoon of old yellowed paper scrolls wound round and round from floor to top, a few faint green runes", "a cocoon of clean parchment scrolls wound round from floor to top, rows of glowing blue runes", "a cocoon of dark vellum scrolls with silver rods, loose ends floating, bright purple runes in the air round it", "a towering cocoon of golden scrolls slowly unwinding in great floating spirals, blazing amber gold runes orbiting it"],
+ 'Wolfkin': ["a high heap of rough grey sleigh furs with a plain carved wooden wolf mask in front; green cord", "a high heap of thick dark furs with a painted wooden wolf mask, bone beads; blue cord", "a high heap of silver furs with a silver wolf mask set with moonstones, fine chains; purple cord", "a towering heap of white furs with a golden wolf mask crowned by a crescent moon, carved wolf heads at the shoulders, moon mist; amber gold cord"],
+ 'Eastern human': ["a big round plain paper lantern as tall as a person, a little torn and patched, on short wooden feet; green tassel", "a big paper lantern as tall as a person painted with blue waves, a black wooden rim; blue tassel", "a big silk lantern as tall as a person painted with cranes, red lacquered ribs, glowing softly; purple tassels", "a towering many-tiered silk lantern with gold ribs and a golden dragon winding round it, small lanterns hanging from its corners, glowing warmly; amber gold tassels"]}
+for n, v in SECOND.items(): TIER[n]['r2'] = v
 SPR = "They are the game's sprites: solid near-black outlines, thickest round the outer silhouette, cel shading, opaque shapes, in the finish of the first figure of the attached picture."
 J = []
 for n, d in TIER.items():
     for k, v in d.items():
-        what = 'A traveller hidden under a disguise' if k == 'r' else 'A transport with a captive hidden inside'
-        hid = 'The traveller is wholly hidden: under the hat, hood or cover is only fabric or flat black shadow, no face, hair, hand or foot, and nobody can tell a man from a woman or a strong person from a slight one.' if k == 'r' else 'It is shut on all sides and tall enough for a grown person to stand in; nothing shows of who is inside.'
+        what = 'A traveller hidden under a disguise' if k[0] == 'r' else 'A transport with a captive hidden inside'
+        hid = 'The traveller is wholly hidden: under the hat, hood or cover is only fabric or flat black shadow, no face, hair, hand or foot, and nobody can tell a man from a woman or a strong person from a slight one.' if k[0] == 'r' else 'It is shut on all sides and tall enough for a grown person to stand in; nothing shows of who is inside.'
         t = f"""Concept art for a desktop fantasy game, 16:9 landscape: one idea in four versions, from humble to legendary, standing side by side, evenly spaced, each whole and apart from the others, on a plain floor. {SPR}
 
 {what}. {hid} All four share the same idea and nearly the same silhouette, seen from the same side, and from left to right they grow a little taller and much richer, so that one sees at a glance that the last is the rarest.
@@ -30,5 +35,5 @@ for n, d in TIER.items():
 No letter, number, icon or panel anywhere.
 Background: a calm dark warm grey wall and floor, softly lit, opaque, painted to every edge.
 """
-        i = f"c3-{n.split()[0].lower()}-{k}"; open(f'{H}/prompts/{i}.txt', 'w').write(t); J.append(f"{i} raw/pics/{'c1-stranger' if k == 'r' else 'c1-cage'}.png")
+        i = f"c3-{n.split()[0].lower()}-{k}"; open(f'{H}/prompts/{i}.txt', 'w').write(t); J.append(f"{i} raw/pics/{'c1-stranger' if k[0] == 'r' else 'c1-cage'}.png")
 open(f'{H}/jobs3.txt', 'w').write('\n'.join(J) + '\n'); print(len(J))

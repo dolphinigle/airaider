@@ -13,7 +13,7 @@ const U = {
     { id: 'southerner-woman--thrall-leadership-3', n: 'Amara', c: 4, lv: 7, sk: [['leadership', 'Leadership', 4], ['negotiation', 'Negotiation', 2]], at: [4, 4, 6, 7, 5], k: 1, say: 'Good. I was tired of walking.' },
     { id: 'orc-woman--thrall-spirit-1', n: 'Zugra', c: 2, lv: 4, sk: [['spirit', 'Spirit', 2], ['mining', 'Mining', 1]], at: [6, 3, 5, 5, 6], k: 2, say: 'The sun saw what you did.' }],
 };
-let lay = 'A', kind = 'recruit', num = 1, cur = 0, open = [], gone = [], busy = false, run = 0;
+let lay = 'D', kind = 'recruit', num = 1, cur = 0, open = [], gone = [], busy = false, run = 0;
 const cap = () => kind === 'captive', list = () => U[kind].slice(0, num === 1 ? 1 : 4);
 const HG = { bed: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 5v14M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-8v6"/><circle cx="6.5" cy="11" r="1.8"/></svg>', glass: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 3h12M6 21h12M7 3c0 5 4 6 5 9 1-3 5-4 5-9M7 21c0-5 4-6 5-9 1 3 5 4 5 9"/></svg>', bars: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 4h18M3 20h18M6 4v16M12 4v16M18 4v16"/></svg>' };
 const cover = u => cap() ? `cage-${u.c}` : `cloak-${u.c}`, frame = (u, f) => A(`${u.id}-${f}.webp`);
@@ -35,34 +35,36 @@ const pic = (u, st) => `<div class="pic c${u.c}" style="${st}"><img src="${A(u.i
 const say = (u, x, y) => `<div class="say" style="left:${x}px;top:${y}px">${u.say}</div>`;
 const mini = (x, y) => num === 1 ? '' : `<div class="strip" style="left:${x}px;top:${y}px">${list().map((u, i) => gone[i] ? '' : `<button class="mini c${u.c} ${open[i] ? 'face' : ''} ${i === cur ? 'on' : ''}" data-go="${i}" aria-label="${open[i] ? u.n : 'waiting'}"><img src="${open[i] ? frame(u, 0) : A(cover(u) + '.webp')}" alt=""></button>`).join('')}</div>`;
 function draw(st) { // st: wait, shake, open, seen, of the one in hand
-  const L = list(), u = L[cur], bg = `<div class="bg ${lay === 'C' ? 'near' : ''}" style="background-image:url(art/bg-${cap() ? 'pens' : 'gate'}.jpg)"></div>`; st = st || (open[cur] ? 'seen' : 'wait'); const up = st === 'open' || st === 'seen', now = st === 'seen' ? ' now' : ''; let h = '';
+  const L = list(), u = L[cur], bg = `<div class="bg ${lay === 'C' ? 'near' : ''}" style="background-image:url(art/bg-${cap() ? 'pens' : 'gate'}.jpg)"></div>`; st = st || (open[cur] ? 'seen' : 'wait'); const up = st === 'open' || st === 'seen' || st === 'big', now = st === 'seen' ? ' now' : ''; let h = '';
   if (L.every((_, i) => gone[i])) { stage.className = ''; stage.innerHTML = bg; return; }
   if (lay === 'A') h = who(cur, up ? 470 : 800, 800, cap() ? 440 : up ? 560 : 540, st) + (up ? facts(u, 'left:1010px;top:300px;width:540px').replace('"glass"', `"glass${now}"`) + pic(u, `position:absolute;left:1010px;top:36px;width:196px;height:248px${now ? ';animation:none' : ''}`) + (cap() ? say(u, 672, 160).replace('style="','style="max-width:318px;') : say(u, 660, 120)) : label(cur, 800, cap() ? 44 : 118)) + mini(24, 764);
   if (lay === 'B') h = up ? `<div class="frame${now}" style="left:60px;top:40px">${pic(u, 'width:620px;height:820px')}</div>` + `<div class="frame${now}" style="left:0;top:0">${who(cur, cap() ? 848 : 800, 846, 400, 'seen')}</div>` + facts(u, 'left:1010px;top:250px;width:540px').replace('"glass"', `"glass${now}"`) + say(u, 1010, 90) + (st === 'open' ? `<div class="sheet c${u.c}"></div>` : '') + mini(1010, 764) : who(cur, 800, 800, cap() ? 440 : 540, st) + label(cur, 800, cap() ? 44 : 118) + mini(24, 764);
+  if (lay === 'D') h = st === 'big' || st === 'seen' ? `<div class="frame${now} come" style="left:60px;top:40px">${pic(u, 'width:620px;height:820px')}</div>` + `<div class="step${now}" style="--from:${cap() ? 1.1 : 1.35}">${who(cur, cap() ? 848 : 800, 846, 400, 'seen')}</div>` + facts(u, 'left:1010px;top:250px;width:540px').replace('"glass"', `"glass${now}"`) + say(u, 1010, 90) + mini(1010, 764) : who(cur, 800, 800, cap() ? 440 : 540, st) + (up ? '' : label(cur, 800, cap() ? 44 : 118)) + mini(24, 764);
   if (lay === 'C') {
     const n = L.length, any = open[cur] && !gone[cur], y = 648, hh = cap() ? 330 : 420, X = i => n === 1 ? 800 : 800 + (i - (n - 1) / 2) * (cap() ? 305 : 256);
     h = L.map((v, i) => gone[i] ? '' : (i === cur && any ? `<div class="lab c${v.c}" style="left:${X(i)}px;top:${y - 14}px;width:250px;height:38px;border-radius:50%;border:4px solid #fff;opacity:.8"></div>` : '') + who(i, X(i), y, hh, st2[i] || (open[i] ? 'seen' : 'wait')) + label(i, X(i), y - hh * (cap() ? 1.42 : 1) - (open[i] ? 84 : 100), open[i])).join('');
     if (any) h += pic(u, 'position:absolute;left:40px;top:676px;width:164px;height:208px') + facts(u, 'left:220px;top:676px;width:1340px;height:208px;animation:none').replace('"glass"', '"glass wide"');
     else if (n > 1) h += `<button class="all" data-all style="left:800px;top:750px;transform:translateX(-50%)">Uncover all</button>`;
   }
-  stage.className = lay === 'B' && up ? 'blur' : up || st === 'shake' ? 'dim' : ''; stage.innerHTML = bg + h; if (lay !== 'C') calm(up ? st : '');
+  stage.className = (lay === 'B' && up) || (lay === 'D' && (st === 'big' || st === 'seen')) ? 'blur' : up || st === 'shake' ? 'dim' : ''; stage.innerHTML = bg + h; if (lay !== 'C') calm(up ? st : '');
 }
 let st2 = [];
-function calm(st) { const r = run, set = () => stage.querySelectorAll('[data-f]').forEach(e => { e.src = frame(list()[e.dataset.f], 0); }); if (st === 'seen') set(); else if (st === 'open') setTimeout(() => r === run && set(), 1900); }
+function calm(st) { const r = run, set = () => stage.querySelectorAll('[data-f]').forEach(e => { e.src = frame(list()[e.dataset.f], 0); }); if (st === 'seen' || st === 'big') set(); else if (st === 'open') setTimeout(() => r === run && set(), 1900); }
 async function uncover(i) {
   if (busy || open[i]) return; busy = true; const r = run, u = list()[i]; cur = i;
   if (lay === 'C') { st2[i] = 'shake'; draw(); } else draw('shake');
   await wait(500 + u.c * 280); if (r !== run) return; open[i] = true;
-  if (lay === 'C') { st2[i] = 'open'; draw(); const t = i; setTimeout(() => { if (r === run) { st2[t] = 'seen'; const e = stage.querySelector(`[data-f="${t}"]`); if (e) e.src = frame(u, 0); } }, 1700); await wait(650); } else { draw('open'); await wait(1300); }
+  if (lay === 'C') { st2[i] = 'open'; draw(); const t = i; setTimeout(() => { if (r === run) { st2[t] = 'seen'; const e = stage.querySelector(`[data-f="${t}"]`); if (e) e.src = frame(u, 0); } }, 1700); await wait(650); } else if (lay === 'D') { draw('open'); await wait(1150); if (r !== run) return; draw('big'); await wait(700); } else { draw('open'); await wait(1300); }
   busy = false;
 }
 async function all() { const r = run, o = list().map((u, i) => [u.c, i]).filter(x => !open[x[1]] && !gone[x[1]]).sort((a, b) => a[0] - b[0]); for (const [, i] of o) { if (r !== run) return; await uncover(i); } }
 function done() { gone[cur] = true; const n = list().findIndex((_, i) => !gone[i] && !open[i]), m = n < 0 ? list().findIndex((_, i) => !gone[i]) : n; if (m >= 0) cur = m; draw(); }
 function reset() { run++; busy = false; cur = 0; open = []; gone = []; st2 = []; bar(); draw(); }
-const NOTE = { A: 'Click the cover. The person steps out where they stood, the splash is a small framed picture.', B: 'Click the cover. The cloth sweeps over the whole screen and falls away from the splash, large in its frame.', C: 'Everyone waits side by side and is uncovered in place. The picked one shows in a band below.' };
+const NOTE = { D: 'Click the cover. The person shows where they stood, then the big picture comes in.', A: 'Click the cover. The person steps out where they stood, the splash is a small framed picture.', B: 'Click the cover. The cloth sweeps over the whole screen and falls away from the splash, large in its frame.', C: 'Everyone waits side by side and is uncovered in place. The picked one shows in a band below.' };
 function bar() {
   const seg = (id, o, v) => { $(id).innerHTML = o.map(([k, t]) => `<button data-v="${k}" aria-pressed="${String(k) === String(v)}">${t}</button>`).join(''); };
-  seg('#lay', [['A', 'A. On the spot'], ['B', 'B. The big picture'], ['C', 'C. In a row']], lay); seg('#kind', [['recruit', 'Strangers'], ['captive', 'Captives']], kind); seg('#num', [[1, 'One'], [4, 'Several']], num); $('#note').textContent = NOTE[lay];
+  $('#lay').hidden = true; // the picked one only (pt 2232); A, B and C stay in the code
+  seg('#kind', [['recruit', 'Strangers'], ['captive', 'Captives']], kind); seg('#num', [[1, 'One'], [4, 'Several']], num); $('#note').textContent = NOTE[lay];
 }
 document.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const v = b.dataset.v;
   if (b.id === 'again') return reset(); if (v) { const s = b.parentElement.id; if (s === 'lay') { lay = v; if (v === 'C') num = 4; } if (s === 'kind') kind = v; if (s === 'num') num = +v; return reset(); }
