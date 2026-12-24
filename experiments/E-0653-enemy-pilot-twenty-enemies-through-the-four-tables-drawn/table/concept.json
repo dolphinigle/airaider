@@ -1,0 +1,382 @@
+[
+ {
+  "id": "northern-jarldom-berserker-normal",
+  "faction": "Northern Jarldom",
+  "archetype": "Berserker",
+  "rank": "normal",
+  "who": "A bare-chested longship raider who leaps in first, hacking with two boarding axes.",
+  "member": "sea-raiders",
+  "sex": "man",
+  "body": "bara",
+  "look": "Wind-burnt fair skin, wet blond mane, short braided beard, pale eyes, a broad frost-blue handprint painted across his face, hairy chest.",
+  "expression": "roaring, teeth bared",
+  "clothes": "Low-slung bear-brown fur kilt, wide leather belt with an iron ring, rope-wrapped forearms, heavy fur boots, bare chest.",
+  "weapon": "two short bearded boarding axes",
+  "colours": [
+   "bear brown",
+   "frost blue",
+   "slate"
+  ]
+ },
+ {
+  "id": "mermen-guardian-normal",
+  "faction": "Mermen",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "who": "A giant crab that blocks the way behind one enormous claw shaped like a shield.",
+  "member": "krakens and sea beasts",
+  "sex": "monster",
+  "body": "",
+  "look": "Cart-sized, low, wide crab, deep teal shell crusted with coral and pearls, one door-sized flat claw, one small pincer, black stalked eyes.",
+  "expression": "cold, unblinking stare",
+  "clothes": "",
+  "weapon": "door-sized shield claw and a quick snipping pincer",
+  "colours": [
+   "deep teal",
+   "coral",
+   "pearl"
+  ]
+ },
+ {
+  "id": "beasts-rogue-normal",
+  "faction": "Beasts",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "who": "A wolf-sized stoat that darts under shields and bites for the throat.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "body": "",
+  "look": "Wolf-sized stoat, long supple body, glossy umber back, cream belly, round ears, big black eyes, blood-red muzzle, black-tipped tail.",
+  "expression": "bright-eyed and hungry",
+  "clothes": "",
+  "weapon": "needle fangs and small hooked claws",
+  "colours": [
+   "dark umber",
+   "cream",
+   "blood red"
+  ]
+ },
+ {
+  "id": "golems-heavyweight-boss",
+  "faction": "Golems",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "who": "A headless iron colossus that walks on its fists and slowly pounds everything flat.",
+  "member": "iron golems",
+  "sex": "monster",
+  "body": "",
+  "look": "Tower-high, headless, seamless black iron, a stern idol's face filling its chest, boulder fists, stubby hind legs, deep runes glowing straw-yellow.",
+  "expression": "stern, frozen frown",
+  "clothes": "",
+  "weapon": "two boulder-sized iron fists",
+  "colours": [
+   "cast iron",
+   "slip grey",
+   "straw ochre"
+  ]
+ },
+ {
+  "id": "vampires-balanced-fighter-elite",
+  "faction": "Vampires",
+  "archetype": "Balanced Fighter",
+  "rank": "elite",
+  "who": "A vampire nobleman who duels at arm's length with a long, perfectly steady rapier.",
+  "member": "vampire nobles",
+  "sex": "man",
+  "body": "slender",
+  "look": "Ivory skin, sharp cheekbones, long straight black hair tied low, red eyes, fine fangs, a thin line of blood at his lip.",
+  "expression": "bored, one brow raised",
+  "clothes": "Deep plum velvet tailcoat open over his bare chest, high ivory lace collar, tight black breeches, tall black boots, silver rings.",
+  "weapon": "long silver rapier with a thorned basket hilt",
+  "colours": [
+   "deep plum",
+   "ivory",
+   "tarnished silver"
+  ]
+ },
+ {
+  "id": "western-kingdom-sniper-elite",
+  "faction": "Western Kingdom",
+  "archetype": "Sniper",
+  "rank": "elite",
+  "who": "A royal huntswoman who fells one chosen target from afar with an enormous flintlock.",
+  "member": "royal huntsmen",
+  "sex": "woman",
+  "body": "athletic",
+  "look": "Freckled fair skin, thick copper braid over one shoulder, narrow grey eyes, strong jaw, a black powder smudge on one cheek.",
+  "expression": "haughty, one eye narrowed",
+  "clothes": "Short crimson velvet hunting coat, low ermine-trimmed white bodice, tight white breeches, thigh-high black boots, black tricorn with a gold pheasant feather.",
+  "weapon": "gold-chased flintlock longer than she is tall",
+  "colours": [
+   "crimson velvet",
+   "ermine white",
+   "lion gold"
+  ]
+ },
+ {
+  "id": "devils-shooter-normal",
+  "faction": "Devils",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "who": "A tiny winged imp that flicks red-hot gold coins in a quick, steady stream.",
+  "member": "imps",
+  "sex": "monster",
+  "body": "",
+  "look": "Cat-sized, round-bellied, scarlet skin, oversized bat ears, stubby black horns, little leathery wings, huge yellow eyes, spade-tipped tail.",
+  "expression": "sly, sharp-toothed grin",
+  "clothes": "Tiny black silk waistcoat with one gold button, a bulging coin purse slung across the belly.",
+  "weapon": "glowing gold coins flicked from its thumbs",
+  "colours": [
+   "devil scarlet",
+   "black silk",
+   "contract gold"
+  ]
+ },
+ {
+  "id": "orc-horde-thrower-normal",
+  "faction": "Orc Horde",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "who": "A powerful orc cage-taker who whirls weighted chains and hurls them from the front.",
+  "member": "cage-takers",
+  "sex": "woman",
+  "body": "thick",
+  "look": "Dark green skin, heavy thighs and shoulders, short ivory tusks, black hair in a high topknot, amber eyes, red stripe across her nose.",
+  "expression": "sizing up her catch",
+  "clothes": "Horde-red cloth chest wrap, rawhide loincloth on a wide iron-ringed belt, one rough black iron shoulder plate, a bunch of cage keys.",
+  "weapon": "throwing chains with spiked iron balls at both ends",
+  "colours": [
+   "dark orc green",
+   "horde red",
+   "black iron"
+  ]
+ },
+ {
+  "id": "catfolk-bazaar-alchemist-normal",
+  "faction": "Catfolk Bazaar",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "who": "A catfolk perfume-seller who throws jewelled bottles that burst into choking, poisonous clouds.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "body": "curvy",
+  "look": "Warm brown skin, black cat ears with gold hoops, slender black tail, wavy black hair, kohl-lined green slit-pupilled eyes.",
+  "expression": "heavy-lidded, knowing look",
+  "clothes": "Rose silk halter top, low saffron sash hung with tiny bottles, sheer rose trousers slit up the sides over silk briefs, gold anklets.",
+  "weapon": "cut-glass perfume bottles leaking violet vapour",
+  "colours": [
+   "rose silk",
+   "saffron",
+   "bazaar violet"
+  ]
+ },
+ {
+  "id": "soldiers-artillerist-elite",
+  "faction": "Soldiers",
+  "archetype": "Artillerist",
+  "rank": "elite",
+  "who": "A walking mortar that plants its four steel legs and shells the whole field.",
+  "member": "siege engines",
+  "sex": "monster",
+  "body": "",
+  "look": "Ox-sized squat brass mortar, its muzzle a roaring lion's mouth, carried on four jointed steel lion legs with gripping claws, smoke-blackened lip.",
+  "expression": "fixed metal roar",
+  "clothes": "A royal blue company cloth with white edging strapped over its back like a saddle blanket.",
+  "weapon": "huge mortar barrel lobbing burning iron shells",
+  "colours": [
+   "brass",
+   "steel",
+   "royal blue"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-hexer-elite",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Hexer",
+  "rank": "elite",
+  "who": "A leather-clad enchantress whose glowing leashes snap around fighters and drain their strength.",
+  "member": "masters and mistresses",
+  "sex": "woman",
+  "body": "voluptuous",
+  "look": "Deep brown skin, sleek silver hair in a severe high ponytail, glowing violet eyes, full wine-dark lips, long pointed steel nails.",
+  "expression": "cool, commanding stare",
+  "clothes": "Tight wine leather corset with steel buckles, high-cut black leather briefs, garter straps, thigh-high heeled boots, long gloves, steel-ringed collar.",
+  "weapon": "a fistful of glowing violet leashes with open collars",
+  "colours": [
+   "wine",
+   "violet",
+   "steel"
+  ]
+ },
+ {
+  "id": "eldritch-area-damage-wizard-boss",
+  "faction": "Eldritch",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "who": "A vast floating horror that opens all its eyes and blasts every mind at once.",
+  "member": "horrors",
+  "sex": "monster",
+  "body": "",
+  "look": "House-sized floating bell of wet purple flesh, parted like curtains over darkness crowded with gold eyes, dozens of long, pallid, many-jointed arms trailing beneath.",
+  "expression": "countless eyes, all staring",
+  "clothes": "",
+  "weapon": "blinding mind blast from its massed eyes",
+  "colours": [
+   "deep purple",
+   "pallid flesh",
+   "star gold"
+  ]
+ },
+ {
+  "id": "ghosts-single-target-wizard-normal",
+  "faction": "Ghosts",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "who": "A drowned lady's ghost who gathers black water into one piercing, freezing spear.",
+  "member": "the restless dead",
+  "sex": "woman",
+  "body": "slender",
+  "look": "Translucent pale cyan skin, lovely hollow-cheeked adult face, long dark hair floating upward as if underwater, white eyes, legs fading into mist.",
+  "expression": "sorrowful, lips parted",
+  "clothes": "Soaked shroud-white ball gown clinging to her, off the shoulders, torn high at the thigh, trailing waterweed and a broken pearl necklace.",
+  "weapon": "a hovering spear of freezing black water",
+  "colours": [
+   "pale cyan",
+   "shroud white",
+   "deep slate"
+  ]
+ },
+ {
+  "id": "dragon-throne-frontline-mage-boss",
+  "faction": "Dragon Throne",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "who": "The towering high priest of the fire shrines, who fights in front with a burning glass blade.",
+  "member": "fire priests",
+  "sex": "man",
+  "body": "hunk",
+  "look": "Towering, black-scaled, dragon's head with two matching gilded dragon horns swept back, molten orange eyes, ember light glowing between his chest scales, long heavy tail.",
+  "expression": "regal, burning contempt",
+  "clothes": "Broad gold ritual collar over his bare scaled chest, deep crimson silk skirt split at both thighs, gold belt, gold arm rings.",
+  "weapon": "greatsword of ember-glass, burning from within",
+  "colours": [
+   "throne black",
+   "hoard gold",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "insects-summoner-boss",
+  "faction": "Insects",
+  "archetype": "Summoner",
+  "rank": "boss",
+  "who": "A giant spider queen who hangs back and hatches swarms of spiders from silk sacs.",
+  "member": "spiders",
+  "sex": "woman",
+  "body": "curvy",
+  "look": "Pale woman's body on a wagon-sized, glossy black spider, violet sheen, floor-length white hair, six amber eyes, crown of black chitin spines.",
+  "expression": "tender, hungry gaze",
+  "clothes": "Sheer spun-silk gown draped from her neck, thicker white silk wound over her breasts and hips, strings of amber beads.",
+  "weapon": "glowing amber egg-sacs bursting with spiders",
+  "colours": [
+   "chitin black",
+   "iridescent violet",
+   "amber"
+  ]
+ },
+ {
+  "id": "plants-support-mage-normal",
+  "faction": "Plants",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "who": "A blossoming dryad man who wraps his allies in whirling shields of healing petals.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "body": "slender",
+  "look": "Smooth pale green skin, fine bark along shoulders and shins, handsome adult face, hair of pink cherry blossom, pollen-yellow eyes.",
+  "expression": "serene, distant",
+  "clothes": "Low hip wrap of layered green leaves and pink petals tied with a flowering vine, bare chest, bare feet.",
+  "weapon": "a living cherry branch in full bloom",
+  "colours": [
+   "leaf green",
+   "petal pink",
+   "bark"
+  ]
+ },
+ {
+  "id": "wolfkin-tribes-witch-shaman-normal",
+  "faction": "Wolfkin Tribes",
+  "archetype": "Witch / Shaman",
+  "rank": "normal",
+  "who": "A heavy wolfkin howl-singer who beats a bone drum and howls burning curses.",
+  "member": "bone witches",
+  "sex": "man",
+  "body": "bear",
+  "look": "Shaggy grey fur, broad wolf's head with a torn ear and white muzzle, thick belly, ochre spirals painted round his glowing yellow eyes.",
+  "expression": "head thrown back, howling",
+  "clothes": "Antlered hood of brown pelt, necklace of jawbones over his bare furry chest, hide loincloth hung with rattling bones.",
+  "weapon": "hide drum on a bone hoop, thighbone beater",
+  "colours": [
+   "wolf grey",
+   "bone",
+   "ochre"
+  ]
+ },
+ {
+  "id": "celestials-paladin-elite",
+  "faction": "Celestials",
+  "archetype": "Paladin",
+  "rank": "elite",
+  "who": "A massive four-winged bull that shelters its allies under its wings and heals them.",
+  "member": "heavenly beasts",
+  "sex": "monster",
+  "body": "",
+  "look": "Elephant-sized pearl-white bull, tight dawn-rose curls on brow and chest, four broad feathered wings, gold ring halo between vast horns, blank gold eyes.",
+  "expression": "calm, pitiless gaze",
+  "clothes": "White gold breastplate shaped to its chest, white gold bands round its horns and hooves.",
+  "weapon": "vast gold-banded horns and crushing hooves",
+  "colours": [
+   "pearl",
+   "white gold",
+   "dawn rose"
+  ]
+ },
+ {
+  "id": "elven-woods-animal-master-elite",
+  "faction": "Elven Woods",
+  "archetype": "Animal Master",
+  "rank": "elite",
+  "who": "An elven beast-caller who sends a man-high white heron to spear his enemies.",
+  "member": "druids and sages",
+  "sex": "man",
+  "body": "lean",
+  "look": "Tall, light tan skin, pointed ears, waist-length autumn-gold hair, pale silver eyes, a white feather pattern painted down one arm.",
+  "expression": "cold, chin lifted",
+  "clothes": "Sleeveless deep green leather vest open to the waist, short leaf-cut leather kilt, bare thighs, silver greaves, a long falconer's glove.",
+  "weapon": "giant white heron with a silver-sheathed, spear-like beak",
+  "colours": [
+   "deep forest",
+   "birch white",
+   "autumn gold"
+  ]
+ },
+ {
+  "id": "eastern-empire-monk-elite",
+  "faction": "Eastern Empire",
+  "archetype": "Monk",
+  "rank": "elite",
+  "who": "A veteran academy master who strikes in rapid bare-handed flurries and breathes his wounds closed.",
+  "member": "fist adepts",
+  "sex": "man",
+  "body": "mature",
+  "look": "Weathered golden skin, hard-muscled, silver hair in a topknot, neat silver beard, dark eyes, a jade-green crane tattoo spread across his chest.",
+  "expression": "utterly calm, focused",
+  "clothes": "Loose black silk trousers, wide crimson sash with long trailing ends, bare chest, cloth-wrapped ankles, heavy iron rings stacked on both forearms.",
+  "weapon": "bare open hands and iron-ringed forearms",
+  "colours": [
+   "lacquer black",
+   "imperial crimson",
+   "jade"
+  ]
+ }
+]

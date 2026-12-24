@@ -1,0 +1,182 @@
+[
+ {
+  "id": "northern-jarldom-berserker-normal",
+  "idle": "grinds his two axe blades together, bouncing",
+  "hurt": "stumbles sideways, fur kilt ripped, axes flailing",
+  "debuffed": "sways seasick, axes dangling from limp wrists",
+  "cry": "bites one axe haft, pounding his chest",
+  "blow": "hooks with one axe, chops with the other",
+  "defeated": "sprawled face down over his crossed axes"
+ },
+ {
+  "id": "mermen-guardian-normal",
+  "idle": "peeks over its shield claw, pincer snipping",
+  "hurt": "skids backwards, coral and shell chips flying",
+  "debuffed": "blows weak bubbles, great claw sagging sideways",
+  "cry": "drums its pincer against the shield claw",
+  "blow": "swings its shield claw like a slammed door",
+  "defeated": "flipped on its back, legs curled inward"
+ },
+ {
+  "id": "beasts-rogue-normal",
+  "idle": "stands bolt upright, sniffing for bare throats",
+  "hurt": "twists in midair, tufts of fur flying",
+  "debuffed": "drags its long belly, hind legs trailing",
+  "cry": "dances in mad loops, chasing its tail",
+  "blow": "corkscrews up from below, snapping at the throat",
+  "defeated": "stretched limp on its side, tail uncurled"
+ },
+ {
+  "id": "golems-heavyweight-boss",
+  "idle": "leans on both fists, chest face glowering",
+  "hurt": "rocks back, a crack splitting its iron brow",
+  "debuffed": "slumps onto its elbows, runes flickering dim",
+  "cry": "beats its own iron face like a gong",
+  "blow": "drops both fists together, flattening the ground",
+  "defeated": "broken into iron blocks, face staring skyward"
+ },
+ {
+  "id": "vampires-balanced-fighter-elite",
+  "idle": "inspects his rings, rapier level and unmoving",
+  "hurt": "recoils, lace collar torn, hair shaken loose",
+  "debuffed": "leans on his bending rapier, shielding his eyes",
+  "cry": "licks his lip and salutes with the rapier",
+  "blow": "lunges full length, rapier through one exact point",
+  "defeated": "empty tailcoat over ash, rapier standing upright"
+ },
+ {
+  "id": "western-kingdom-sniper-elite",
+  "idle": "rests the giant flintlock across her shoulder, choosing",
+  "hurt": "spins half round, tricorn flying, coat sleeve split",
+  "debuffed": "squints down a drooping barrel, rubbing her eyes",
+  "cry": "blows a hunting horn, one boot on her powder keg",
+  "blow": "fires kneeling, the recoil shoving her backwards",
+  "defeated": "slumped against her long gun, tricorn over her face"
+ },
+ {
+  "id": "devils-shooter-normal",
+  "idle": "rolls a glowing coin across its knuckles",
+  "hurt": "tumbles through the air, purse spilling coins",
+  "debuffed": "sinks under its heavy purse, wings barely beating",
+  "cry": "shakes its jingling purse, cackling at the squad",
+  "blow": "flicks coins from both thumbs, left then right",
+  "defeated": "flat on its round belly, hugging the empty purse"
+ },
+ {
+  "id": "orc-horde-thrower-normal",
+  "idle": "swings one spiked ball lazily beside her knee",
+  "hurt": "doubles over, chest wrap tearing, keys scattering",
+  "debuffed": "stumbles, tangled in her own slack chain",
+  "cry": "rattles her cage keys, pointing out her catch",
+  "blow": "spins her whole body and lets the chain fly",
+  "defeated": "sits slumped, chin down, chain across her lap"
+ },
+ {
+  "id": "catfolk-bazaar-alchemist-normal",
+  "idle": "swings a stoppered bottle from her tail tip",
+  "hurt": "arches back hissing, rose silk ripping, bottles tumbling",
+  "debuffed": "sneezes into her sash, ears flat, eyes watering",
+  "cry": "wafts violet vapour from her wrist, beckoning buyers",
+  "blow": "tosses a bottle overarm, bursting into violet cloud",
+  "defeated": "curled on her side like a cat among broken glass"
+ },
+ {
+  "id": "soldiers-artillerist-elite",
+  "idle": "paws the ground, smoke curling from its muzzle",
+  "hurt": "buckles on one leg, brass flank dented",
+  "debuffed": "coughs soot, barrel drooping to the ground",
+  "cry": "rears up and roars sparks at the sky",
+  "blow": "digs in its claws, lobs a burning shell",
+  "defeated": "barrel split open, four steel legs splayed flat"
+ },
+ {
+  "id": "ensorcelled-thralls-hexer-elite",
+  "idle": "winds a glowing leash slowly round her glove",
+  "hurt": "staggers on one heel, corset buckles popping",
+  "debuffed": "tugs at her own collar, leashes fading",
+  "cry": "snaps her fingers, pointing sternly at the floor",
+  "blow": "casts a leash, yanks the snapping collar tight",
+  "defeated": "kneeling, wrists tangled in her own dead leashes"
+ },
+ {
+  "id": "eldritch-area-damage-wizard-boss",
+  "idle": "parts its curtains slightly, a few eyes peering",
+  "hurt": "clenches its curtains shut, flesh rippling, arms flailing",
+  "debuffed": "rolls its eyes in all directions, listing sideways",
+  "cry": "beckons with dozens of long arms at once",
+  "blow": "flings its curtains open, blasting light from every eye",
+  "defeated": "deflated like a fallen tent, eyes shut"
+ },
+ {
+  "id": "ghosts-single-target-wizard-normal",
+  "idle": "stirs a rising ribbon of black water",
+  "hurt": "bursts into spray at the waist, pearls scattering",
+  "debuffed": "thins to dripping mist, hair sinking lank",
+  "cry": "weeps black water that floods around her",
+  "blow": "gathers black water, sends the spear with one finger",
+  "defeated": "an empty wet gown in a dark puddle"
+ },
+ {
+  "id": "dragon-throne-frontline-mage-boss",
+  "idle": "rests the burning blade across his palms, tail coiling",
+  "hurt": "slides back on his claws, black scales flaking off",
+  "debuffed": "hunches over, chest embers dying, blade gone dull",
+  "cry": "breathes fire along his glass blade, rekindling it",
+  "blow": "sweeps his greatsword upward, dragging a wall of flame",
+  "defeated": "kneels, head bowed, over a shattered glass sword"
+ },
+ {
+  "id": "insects-summoner-boss",
+  "idle": "cradles an egg-sac, stroking it tenderly",
+  "hurt": "shields her egg-sacs, legs buckling, silk gown ripping",
+  "debuffed": "wobbles on crossed legs, white hair over her face",
+  "cry": "plucks her web like a harp, calling her brood",
+  "blow": "tears a sac open, pouring spiders forward",
+  "defeated": "human half draped over tightly curled spider legs"
+ },
+ {
+  "id": "plants-support-mage-normal",
+  "idle": "lets a petal settle on his open palm",
+  "hurt": "bends like a sapling, blossom shaken from his hair",
+  "debuffed": "wilts, hair browning, branch dropping its petals",
+  "cry": "plants his branch, flowers springing up all round",
+  "blow": "twirls his branch, wrapping an ally in petals",
+  "defeated": "lies rooted under a drift of pink petals"
+ },
+ {
+  "id": "wolfkin-tribes-witch-shaman-normal",
+  "idle": "taps the drum softly, torn ear pressed to it",
+  "hurt": "reels, antlered hood knocked askew, jawbones flying",
+  "debuffed": "whimpers hoarsely, tail tucked, drum skin sagging",
+  "cry": "stomps in a circle, rattling all his bones",
+  "blow": "strikes the drum, howling out a burning ring",
+  "defeated": "belly up, drum burst over one foot"
+ },
+ {
+  "id": "celestials-paladin-elite",
+  "idle": "folds four wings, scraping one gold-banded hoof",
+  "hurt": "turns its shoulder, feathers bursting, breastplate dented",
+  "debuffed": "hangs its heavy horns, halo tilted and dull",
+  "cry": "bellows, its halo flaring like sunrise",
+  "blow": "charges with lowered horns and tosses upward",
+  "defeated": "lies with legs folded, wings covering it like snow"
+ },
+ {
+  "id": "elven-woods-animal-master-elite",
+  "idle": "smooths the heron's neck, watching down his nose",
+  "hurt": "falls against the heron, leather vest torn open",
+  "debuffed": "clings to the heron's neck, knees giving way",
+  "cry": "whistles through two fingers, heron spreading its wings",
+  "blow": "flings out his glove, heron spearing past",
+  "defeated": "lies beneath the heron's one sheltering wing"
+ },
+ {
+  "id": "eastern-empire-monk-elite",
+  "idle": "beckons with one open palm, sunk in stance",
+  "hurt": "takes it on his forearms, iron rings cracking",
+  "debuffed": "trembles in a broken stance, breath coming short",
+  "cry": "exhales slowly, clashing his iron rings together once",
+  "blow": "drives a blurring flurry of palms, sash whipping",
+  "defeated": "sits cross-legged, head bowed, topknot undone"
+ }
+]

@@ -530,4 +530,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0650](E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/) | "Opening an unknown: the hooded stranger and the covered cage, a playable mock" | lab | running |  | 2026-12-24 |
 | [E-0651](E-0651-place-art-pilot-five-rooms-from-their-concept-lines-one-a-ki/) | Place art pilot: five rooms from their concept lines, one a kind, tiers I to IV | lab | running |  | 2026-12-24 |
 | [E-0652](E-0652-how-enemies-are-designed-in-games-every-enemy-of-several-rosters-read/) | How games design their enemies, every enemy of several rosters read for looks, poses and corpses | research | done | "Of 1,694 enemies in seven games about half are person-shaped; those look cool or scary and only 3% hot; half of all poses threaten and only 12% attack." | 2026-12-24 |
+| [E-0653](E-0653-enemy-pilot-twenty-enemies-through-the-four-tables-drawn/) | Enemy pilot: twenty enemies through the four tables, drawn | lab | running |  | 2026-12-24 |
 <!-- index:end -->
