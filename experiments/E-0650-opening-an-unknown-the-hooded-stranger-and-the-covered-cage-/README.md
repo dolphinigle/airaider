@@ -125,13 +125,21 @@ Asked for in point 2312: "design the concept for the page where player choose wh
 
 ## Round 36: who stays, for a long list
 
-Only the newcomers (point 2319), 40 in the mock, the late game's worth; Hire or Dismiss (Keep or Let go), one count of rooms left. **Verdict: waiting on the designer.**
+Only the newcomers (point 2319), 40 in the mock, the late game's worth; Hire or Dismiss (Keep or Let go), one count of rooms left. **Verdict (point 2321): A's big card is good; its face grid is not, the list must carry the information.** B and C are in git (`bd0b1b1df` or its rebased copy).
 - **A. Card and faces:** the picked one large with everything; everybody else as small faces (main skill, stars, last week in red), 40 without a scroll.
 - **B. One by one:** one large card at a time, thrown right to hire or left to dismiss, or by the buttons; the faces in a strip below.
 - **C. Wall of cards:** six full cards at a time, all facts open, the rest by scrolling.
 - **In all three** (*Claude's*): sorted by stars; stars and one skill as filters; a filter can dismiss all it shows at once, asked once; one undo.
 - **The people are v5's own:** `dump36.mts` rolls 34 recruits and 20 captives with v5's engine and reads what its card shows; those already in the reveal keep their name, skills and line, their background set by hand to fit. Pictures: v5's, except the reveal's ten. `choose_art.py`, `choose_faces.py`.
-- **Checks:** `node frames36.cjs <out> A`, `B`, `C` side by side: boxes; every one of the 80 people on A's and B's card (nothing overlaps, nothing cut); hire, dismiss, undo, filter, dismiss all, throw played through.
+- **Checks** (`frames36.cjs`, in git): boxes; every one of the 80 people on A's and B's card (nothing overlaps, nothing cut); hire, dismiss, undo, filter, dismiss all, throw played through.
+
+## Round 37: the big card and a list to compare in
+
+The big card of round 36's A, and v5's Roster row for the list (point 2321). **Verdict: waiting on the designer.**
+- **A row:** face, name, stars, race, gender, weeks left; every skill with its stars, the main one lit, and the number of the attribute it works from. Nine rows at a time, the rest by scrolling; click or the up and down keys. Traits stay on the big card.
+- **Dismiss or Let go marks:** the row greys with "Leaves" (a captive "Goes free"), the big card wears a band "at week's end", the button becomes Undo. The person stays in the list. A chip counts the marked and shows only them.
+- **Filters** by stars or skill; a skill sorts the list by its stars; all shown can be marked, or unmarked, at once.
+- **Checks:** `node frames37.cjs <out> look` and `play` side by side: all 64 people on the card and in the list, every action played.
 
 ## Handover: the opening mock
 
