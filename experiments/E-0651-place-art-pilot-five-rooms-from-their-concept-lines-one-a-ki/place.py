@@ -31,7 +31,10 @@ def haiku(room):
     env = {k: v for k, v in os.environ.items() if k != 'ANTHROPIC_API_KEY' and not k.startswith('CLAUDE')}
     p = subprocess.run([shutil.which('claude'), '-p', '--model', 'haiku', '--system-prompt', SYS, '--input-format', 'stream-json', '--output-format', 'stream-json', '--verbose', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=json.dumps(dict(type='user', message=dict(role='user', content=c)))+'\n', capture_output=True, text=True, timeout=150, env=env, cwd=tempfile.gettempdir())
     r = [json.loads(l) for l in p.stdout.splitlines() if l.startswith('{')]; r = [x for x in r if x.get('type') == 'result'][-1]['result']
-    j = json.loads(re.search(r'\{.*\}', r, re.S).group(0)); (RAW/'places').mkdir(exist_ok=True); (RAW/f'places/{room}.json').write_text(json.dumps(j, indent=1)); return room, j
+    j = json.loads(re.search(r'\{.*\}', r, re.S).group(0));
+    for q in j['places']:   # sometimes it answers in pixels of the picture it was shown
+        q['x'], q['y'] = (round(q['x']/im.width*100, 1) if q['x'] > 100 else q['x']), (round(q['y']/im.height*100, 1) if q['y'] > 100 else q['y'])
+    (RAW/'places').mkdir(exist_ok=True); (RAW/f'places/{room}.json').write_text(json.dumps(j, indent=1)); return room, j
 def cut():
     U = sorted({u for c in CAST.values() for u, _ in c}); d = RAW/'units/out'; d.mkdir(parents=True, exist_ok=True)
     for u in U:

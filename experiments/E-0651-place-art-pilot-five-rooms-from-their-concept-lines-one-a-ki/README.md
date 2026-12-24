@@ -110,7 +110,12 @@ The Gate as the place for openings was dropped (point 2252); its accepted pictur
 - **Hanging pieces:** "above everyone's heads" alone let the Library's banners reach 40 to 45% of the height; "short, within the top fifth" brought them to 21 to 27%. Haiku: no face covered in any of the five, nothing drawn twice.
 - **Match with the whole picture:** no layer moved more than 1 pixel. Front match 0.88 Kitchen, 0.66 to 0.72 the others; background 0.90 to 0.93, the Garden 0.69. Under the 0.85 line (soft herbs, cloth, flowers and leaves repaint differently), but with no doubles to see.
 - **Glass:** see point 2263. Real transparency worked in 4 of 4 open gaps with a plainer sentence, but in 2 of 5 tries at glazed rooms; magenta plus a pane laid by code worked in 2 of 2.
-- **Left:** the Apothecary's background keeps a plant basket and a planter near the front.
+
+**Round 11, the Library's flags and the Prison's front** (point 2267).
+
+- **Library:** the word "banners" also fitted two small ones on the back wall, so the front call lifted them and they floated. "Things of the same kind farther back stay" mended the background but not the front. `fit.py` now compares each front piece with the background: the two wall banners differ by 22 and 23, every real front piece by 53 to 94; under 36 is dropped.
+- **Apothecary:** with the same wording its background came back with the front floor empty (round 10 had left a basket and a planter there).
+- **Prison:** the first bars had gaps of 5% of the width, narrower than a face, so a bar crossed two of four; "as wide apart as a person" gave 6 to 9%. `cells.py` puts each head in a gap. Haiku: no bar over a face, bars whole.
 
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 

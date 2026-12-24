@@ -28,13 +28,21 @@ def shift(a, b, m):  # best whole-pixel move of b onto a, by edges inside mask m
 def prep(r):
     w = Image.open(RAW/f'pics/{r}-W.png').convert('RGB'); S = w.size; A = np.asarray(w).astype(float)
     f = P.lift(Image.open(RAW/f'pics/{r}-WF.png')); s0 = f.size; f = f.resize(S, Image.LANCZOS); q = np.asarray(f); b = Image.open(RAW/f'pics/{r}-WB.png').convert('RGBA').resize(S, Image.LANCZOS); solid = N.binary_erosion(np.asarray(b)[..., 3] > 247, iterations=5); b = b.convert('RGB'); B = np.asarray(b).astype(float)
+    # a piece the background still shows was never at the front (the Library's wall banners, pt 2267): drop it
+    lab, n = N.label(q[..., 3] > 40, np.ones((3, 3))); D = np.abs(A-B).mean(-1); q = q.copy()
+    for i, sl in enumerate(N.find_objects(lab), 1):
+        c = lab[sl] == i
+        if c.sum() > 1500:
+            v = float(D[sl][N.binary_erosion(c, iterations=2)].mean()); drop = v < 36
+            print(f'   piece at x {sl[1].start*100//S[0]}-{sl[1].stop*100//S[0]} y {sl[0].start*100//S[1]}-{sl[0].stop*100//S[1]}: differs from the background by {v:.0f}'+(', still there: dropped' if drop else ''))
+            if drop: q[sl][..., 3][c] = 0
     m = q[..., 3] > 128; inn = N.binary_erosion(m, iterations=6); out = ~N.binary_dilation(m, iterations=40) & solid
     cf, dy, dx = shift(A, q[..., :3].astype(float), inn); cb, by, bx = shift(A, B, out)
     print(f'{r}: sizes {S} {s0}; front covers {m.mean():.0%}, moved ({dx},{dy}) px, match {cf:.2f}; background moved ({bx},{by}) px, match {cb:.2f}, colour difference {np.abs(A-B)[out].mean():.1f} of 255', flush=True)
     lab, n = N.label(m, np.ones((3, 3)))
     for s in N.find_objects(lab):
         if (s[0].stop-s[0].start)*(s[1].stop-s[1].start) > 4000: print('   piece x', *(round(v/S[0]*100) for v in (s[1].start, s[1].stop)), ' y', *(round(v/S[1]*100) for v in (s[0].start, s[0].stop)))
-    Q = Image.fromarray(q, 'RGBA'); k = r+'-X'; (RAW/f'cut/{k}').parent.mkdir(parents=True, exist_ok=True); (RAW/f'shown/{k}').parent.mkdir(exist_ok=True); (RAW/f'places/{k}').parent.mkdir(exist_ok=True); Q.save(RAW/f'cut/{k}-front.png'); f.save(RAW/f'pics/{k}-front.png'); w.save(RAW/f'pics/{k}.png'); P.CAST[k] = P.CAST.get(r) or CAST[r]; P.HINT[k] = P.HINT.get(r) or HINT.get(r, ''); return k, b
+    Q = Image.fromarray(q, 'RGBA'); k = r+'-X'; (RAW/f'cut/{k}').parent.mkdir(parents=True, exist_ok=True); (RAW/f'shown/{k}').parent.mkdir(exist_ok=True); (RAW/f'places/{k}').parent.mkdir(exist_ok=True); Q.save(RAW/f'cut/{k}-front.png'); Q.save(RAW/f'pics/{k}-front.png'); w.save(RAW/f'pics/{k}.png'); P.CAST[k] = P.CAST.get(r) or CAST[r]; P.HINT[k] = P.HINT.get(r) or HINT.get(r, ''); return k, b
 if __name__ == '__main__':
     with ThreadPoolExecutor(2) as ex: got = list(ex.map(prep, sys.argv[1:] or L.R))
     with ThreadPoolExecutor(4) as ex: pl = dict(ex.map(P.haiku, [k for k, _ in got]))   # places are read off the whole picture

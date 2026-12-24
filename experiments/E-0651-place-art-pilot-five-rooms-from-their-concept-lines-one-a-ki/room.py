@@ -3,14 +3,12 @@
 import csv, json, pathlib, sys
 H = pathlib.Path(__file__).resolve().parent; S = json.load(open(H.parents[1]/'v5/src/unitart/illustration-style.json'))
 ROWS = {r['building']: r for r in csv.DictReader(open(next(H.parent.glob('E-0648-*'))/'buildings.tsv'), delimiter='\t')}
-# the Prison's second way, tried beside the four cells (the designer: "individual rooms and one big prison cell")
-ROWS['Prison, one cell'] = dict(ROWS['Prison'], building='Prison', space='one big stone cell shared by everyone in it', things='four straw beds, chains on the wall, a ring of keys', front='the iron bars and door of the cell')
 TIER = {1: 'rough and homemade, a new company\'s first', 2: 'well made and well kept', 3: 'solid and well furnished', 4: 'grand, the finest in the land'}
 # a basement: only the opening changes, the same for every tier and room (the accepted forts' basements are dug earth and rock at every tier)
 DEEP = [("A room in a fantasy mercenary company's fort,", "A room dug deep into the ground under a fantasy mercenary company's fort,"),
         ("match its finish and materials,", "match the finish of the basements at its bottom,"),
         ("as if the front wall were taken away.", "as if the front wall were taken away. The back wall and the ceiling are the bare rock and brown earth the room was dug from, with roots and stones in it, held up by beams and pillars. There are no windows; lamps light it.")]
-TALL = {'Prison': 'reaching from floor to ceiling, the cells open behind them', 'Prison, one cell': 'reaching across the whole room from floor to ceiling, the cell open behind them'}  # a front piece that is not waist high
+TALL = {'Prison': 'the bars reaching across the whole room from floor to ceiling, the cell open behind them'}  # a front piece that is not waist high
 STYLE = 'Style: Richly detailed Japanese mobile RPG anime art in vibrant colour. Smooth digital colouring, sharp controlled linework, hard-edged cel shadows and glossy highlights.'
 END = '\n'.join([STYLE, S['setting']+' The things in the room are colourful.', S['constraints']])+'\n'
 W = """A room in a fantasy mercenary company's fort, the empty scenery of a 2D side-view game. The attached picture shows the whole fort: match its finish and materials, and paint only this one room, filling the wide 16:9 picture, seen straight on and very slightly from above, as if the front wall were taken away.
@@ -20,11 +18,11 @@ W = """A room in a fantasy mercenary company's fort, the empty scenery of a 2D s
 The floor runs on to the bottom edge. A grown person standing on it would be a little under half the picture's height.
 
 """
-WF = """The attached picture is a room of a 2D side-view game. Draw one layer of it alone: only the front pieces ({front}), in exactly the same place, size and look, in the same wide 16:9 frame. All the rest is empty, with no floor or shadow.
+WF = """The attached picture is a room of a 2D side-view game. Draw one layer of it alone: only the pieces nearest the viewer ({front}), in exactly the same place, size and look, in the same wide 16:9 frame. Things of the same kind farther back, on the walls or by the windows, belong to the room and are left out. All the rest is empty, with no floor or shadow.
 
 """
 WB = """The attached picture is a room of a 2D side-view game. Paint the same picture again with these changes:
-- Its front pieces ({front}) are gone: the floor and wall behind them show instead.{out}
+- The pieces nearest the viewer ({front}) are gone: the floor and wall behind them show instead. Things of the same kind farther back, on the walls or by the windows, stay.{out}
 Everything else stays exactly as it is.
 
 """
@@ -44,7 +42,7 @@ def prompts(b, t, below=False):
     w = W
     for a, c in DEEP if below else []: assert w.count(a) == 1, a; w = w.replace(a, c)
     if r['front'] == 'none':  # no front pieces: one picture, nothing to lift
-        a = ' At the front, out on the floor: {front}, {high}.{hang}'; assert a in w; return {'W': w.replace(a, '').format(**f)+END, 'WB': WB.replace('\n- Its front pieces ({front}) are gone: the floor and wall behind them show instead.', '').format(out=out)+STYLE+'\n'}
+        a = ' At the front, out on the floor: {front}, {high}.{hang}'; assert a in w; return {'W': w.replace(a, '').format(**f)+END, 'WB': WB.replace('\n- The pieces nearest the viewer ({front}) are gone: the floor and wall behind them show instead. Things of the same kind farther back, on the walls or by the windows, stay.', '').format(out=out)+STYLE+'\n'}
     return {'W': w.format(**dict(f, front=r['front']))+END, 'WF': WF.format(**f)+STYLE+'\nBackground: fully transparent.\n', 'WB': WB.format(out=out, **f)+STYLE+'\n'}
 SEASON = '\n- It is {s}: {w}.'
 YEAR = {'spring': 'young green shoots, blossom on the trees, spring flowers', 'summer': 'everything is green and in full flower', 'autumn': 'ripe crops, orange and red leaves, warm low light',
