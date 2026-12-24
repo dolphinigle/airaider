@@ -523,6 +523,7 @@ Rules:
 - **A drawn screen with named people needs their portraits attached and each one's kind said in words.** E-0642: from the mock's small faces alone a wolfkin came out human and a dragonkin and a catkin as wolves; with a sheet of portraits as the last reference and "a furry wolf man with a wolf's head" the kinds came right, though one man of fourteen in the smallest portraits still looked like a woman.
 - **Read the prototype's own code for a screen before mocking it.** E-0642: a War Room mocked from its ledger row was "completely made up"; rebuilt from v5's three controls it was accepted.
 - **An image edit asked to change one mark repaints small things elsewhere; paste only the mark back.** E-0642: changing "T4" to a banner lost the smithy tiles' skill requirements; boxes measured from where the edit differs from the original, on both the old mark and the new, left no seam.
+- **Creative covers instead of a cloak: heavy gear with a hood, a coat with a blank mask, wrapped cloth and wondrous mantles, each drawn beside the accepted cloak in the same style.** The designer found heavy gear ugly and kept the cloak with a few features of the trade. (E-0655)
 
 ## Open
 

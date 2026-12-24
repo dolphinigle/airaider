@@ -1,0 +1,1211 @@
+[
+ {
+  "kind": "Plain",
+  "group": "plain",
+  "standing": {
+   "cloak": "plain grey-brown wool with a round clasp, no pattern",
+   "hood": "a simple loose hood",
+   "back": "nothing",
+   "colours": [
+    "#7d7064",
+    "#4c443d"
+   ],
+   "low": "thin, darned and frayed",
+   "four": "thick, well-woven wool, a polished clasp",
+   "five": "heavy fine wool with a quiet gold edge and a gold clasp"
+  },
+  "sitting": {
+   "pose": "on a small travelling trunk, feet on the ground",
+   "cloak": "undyed oat-coloured linen with a short shoulder cape",
+   "hood": "a soft hood gathered at the neck",
+   "back": "a small knotted bundle",
+   "hint": "a plain shoe's tip",
+   "colours": [
+    "#c9b892",
+    "#8d7b5c"
+   ],
+   "low": "patched sacking, a rag bundle",
+   "four": "dense linen with a dark woven border",
+   "five": "cream linen with a broad gold-thread border"
+  },
+  "cage": {
+   "make": "plain square iron bars",
+   "cloth": "grey-brown canvas",
+   "low": "rusty bars, a torn sheet",
+   "four": "blackened bars with turned corner posts, thick canvas",
+   "five": "gilded corner posts and roof edge, heavy cloth with a gold edge"
+  },
+  "bond": "plain hemp rope",
+  "drawn": ""
+ },
+ {
+  "kind": "Melee",
+  "group": "skill",
+  "standing": {
+   "cloak": "thick dark-brown leather, scuffed, riveted plates over the shoulders",
+   "hood": "stiff leather over a tall round helmet, a riveted rim",
+   "back": "a longsword",
+   "colours": [
+    "#5a3d2b",
+    "#8a8d92"
+   ],
+   "low": "thin torn hide, a rusted cap's edge, one notched sword",
+   "four": "oiled leather, polished steel shoulder plates, a fine greatsword",
+   "five": "black-red leather with dark fur and gold stitching, gilded shoulder plates, an ancient greatsword"
+  },
+  "sitting": {
+   "pose": "on the ground, one knee up, leaning back on a planted greatsword",
+   "cloak": "faded brick-red wool with a broad leather collar",
+   "hood": "wool with a rim of iron mail round the opening",
+   "back": "the greatsword behind",
+   "hint": "a steel boot's toe",
+   "colours": [
+    "#94452f",
+    "#4d3a2e"
+   ],
+   "low": "a threadbare red blanket, a chipped sword",
+   "four": "deep red wool, a steel collar, a broad bright sword",
+   "five": "dark crimson with a lion-fur collar and gold mail, a gold-hilted greatsword"
+  },
+  "cage": {
+   "make": "thick riveted black iron bars, a big padlock",
+   "cloth": "torn brown leather with rivets",
+   "low": "bent rusty bars, ragged hide",
+   "four": "doubled steel bars, plated leather",
+   "five": "black steel with gilded rivets, crimson leather"
+  },
+  "bond": "heavy iron chain and a padlock",
+  "drawn": "standing 1-5, sitting 3, cage 3, tied 3"
+ },
+ {
+  "kind": "Ranged",
+  "group": "skill",
+  "standing": {
+   "cloak": "moss-green waxed wool with a short shoulder cape",
+   "hood": "a deep hood with a stitched seam over the crown",
+   "back": "a longbow and a quiver",
+   "colours": [
+    "#5f6f45",
+    "#3c3a2a"
+   ],
+   "low": "patched grey-green homespun, a crooked bow, three arrows",
+   "four": "dark green suede with tooled leather shoulders, a horn-tipped bow",
+   "five": "near-black green with gold leaf stitching, a great pale bow with a faint glow"
+  },
+  "sitting": {
+   "pose": "on the ground, knees apart, leaning on a round straw target",
+   "cloak": "pale birch-grey oilskin with a buttoned flap over the chest",
+   "hood": "a wide hood of the same oilskin, a leather brow band",
+   "back": "a crossbow",
+   "hint": "a laced boot's toe",
+   "colours": [
+    "#9aa39a",
+    "#5b4027"
+   ],
+   "low": "cracked old oilskin, a mended crossbow",
+   "four": "smooth grey leather, a steel-limbed crossbow",
+   "five": "silver-grey leather with gold inlay, a gilded crossbow"
+  },
+  "cage": {
+   "make": "ash poles lashed with rawhide",
+   "cloth": "green waxed cloth",
+   "low": "raw branches and string",
+   "four": "smooth poles with iron joints, green suede",
+   "five": "carved dark yew with gold joints, dark green cloth"
+  },
+  "bond": "braided bowstring cord",
+  "drawn": ""
+ },
+ {
+  "kind": "Magic",
+  "group": "skill",
+  "standing": {
+   "cloak": "deep plum velvet with a border of dull silver moons and stars",
+   "hood": "a high hood whose soft tip bends to one side",
+   "back": "a gnarled staff",
+   "colours": [
+    "#573552",
+    "#a9a7b0"
+   ],
+   "low": "washed-out purple, much darned, a crooked stick",
+   "four": "midnight-purple velvet with silver embroidery, a staff with a violet crystal",
+   "five": "purple and black brocade with gold constellations, a tall gold staff with a glowing crystal"
+  },
+  "sitting": {
+   "pose": "on two thick old books, knees to one side, upright",
+   "cloak": "ash-grey wool with a layered cape edged in small silver moons",
+   "hood": "a deep hood falling to a point behind",
+   "back": "one thick locked book",
+   "hint": "a soft shoe's tip",
+   "colours": [
+    "#8c8c8a",
+    "#c3c4c8"
+   ],
+   "low": "worn grey wool, a book without its cover",
+   "four": "silver-grey wool, a book with silver corners",
+   "five": "pearl-grey silk with gold moons, a glowing book with gold clasps"
+  },
+  "cage": {
+   "make": "slender dark-bronze bars, plain red wax seals",
+   "cloth": "faded plum cloth with silver moons",
+   "low": "crooked thin bars, a faded cloth",
+   "four": "fine bronze with silver star shapes, purple velvet",
+   "five": "gold bars, starry black brocade"
+  },
+  "bond": "grey cords with plain red wax seals",
+  "drawn": "standing 1-5, sitting 3, cage 3, tied 3"
+ },
+ {
+  "kind": "Spirit",
+  "group": "skill",
+  "standing": {
+   "cloak": "undyed cream temple cloth in three straight layers, a broad plain stole",
+   "hood": "a soft hood under a long cloth that falls straight at both sides",
+   "back": "a string of big wooden prayer beads",
+   "colours": [
+    "#e2d8bd",
+    "#8a6a45"
+   ],
+   "low": "thin coarse linen, a few beads on a string",
+   "four": "white wool with a silver-thread stole, beads of polished amber",
+   "five": "white silk with a wide gold stole, golden beads with a faint glow"
+  },
+  "sitting": {
+   "pose": "kneeling back on the heels on a small straw mat",
+   "cloak": "dusk-lilac monk's cloth wrapped over one shoulder",
+   "hood": "a round hood folded from the same cloth",
+   "back": "a small bronze temple bell on a short pole",
+   "hint": "a straw sandal's tip",
+   "colours": [
+    "#a79bb5",
+    "#5b4f6b"
+   ],
+   "low": "sun-bleached lilac cotton, a cracked clay bell",
+   "four": "deep violet-grey with a silver border, a silver bell",
+   "five": "pale lilac silk with gold thread, a golden bell with a faint glow"
+  },
+  "cage": {
+   "make": "pale wooden lattice posts",
+   "cloth": "cream temple cloth",
+   "low": "bare rough slats",
+   "four": "carved white wood, silver bells",
+   "five": "white wood with gold leaf, white silk"
+  },
+  "bond": "straw rope with folded blank paper streamers",
+  "drawn": ""
+ },
+ {
+  "kind": "Nature",
+  "group": "skill",
+  "standing": {
+   "cloak": "a gardener's rain cape of woven straw and rushes in shaggy tiers over brown cloth",
+   "hood": "a deep hood of the same woven rushes",
+   "back": "a hay fork",
+   "colours": [
+    "#a08a4c",
+    "#5b4a2e"
+   ],
+   "low": "thin grey old straw, a broken fork",
+   "four": "fresh green and gold rushes with small white flowers, a fine carved crook",
+   "five": "golden reeds with living blossom, a crook of white wood in leaf"
+  },
+  "sitting": {
+   "pose": "on a low mossy tree stump, hands hidden in the lap",
+   "cloak": "fresh leaf-green felt grown over with moss at the shoulders",
+   "hood": "a thick felt hood with a few small leaves at the brow",
+   "back": "a wicker basket of seedlings",
+   "hint": "a muddy boot's toe",
+   "colours": [
+    "#6f9a3e",
+    "#8a6a3a"
+   ],
+   "low": "thin faded green, a cracked flower pot",
+   "four": "rich green felt with fern embroidery, a basket in full bloom",
+   "five": "emerald moss with golden flowers, a small glowing sapling"
+  },
+  "cage": {
+   "make": "woven living willow",
+   "cloth": "a mat of straw and rushes",
+   "low": "dry dead twigs",
+   "four": "thick green willow in leaf",
+   "five": "white-barked living wood with golden leaves"
+  },
+  "bond": "a tough living vine",
+  "drawn": ""
+ },
+ {
+  "kind": "Athletics",
+  "group": "skill",
+  "standing": {
+   "cloak": "thick red and black checked wool blanket, a big fleece collar, wooden toggles",
+   "hood": "a big thick blanket hood with a fat fleece rim",
+   "back": "a woodcutter's axe",
+   "colours": [
+    "#a63a2c",
+    "#2b2523"
+   ],
+   "low": "one thin faded blanket, a chipped hatchet",
+   "four": "dense new wool with a white fleece collar, a great felling axe",
+   "five": "dark red wool with a bear-fur collar and gold toggles, a huge axe with a gilded head"
+  },
+  "sitting": {
+   "pose": "on a coil of thick ship's rope, elbows on knees",
+   "cloak": "slate-blue sailcloth with rope lacing down the front",
+   "hood": "a roomy storm hood with a rolled rim",
+   "back": "a small iron anchor",
+   "hint": "a rope-soled shoe's tip",
+   "colours": [
+    "#5c7183",
+    "#d6cdb8"
+   ],
+   "low": "salt-stained patched canvas, a rusty hook",
+   "four": "dark blue sailcloth with white rope braid, a steel anchor",
+   "five": "deep sea-blue cloth with gold rope braid, a golden anchor"
+  },
+  "cage": {
+   "make": "rough-sawn thick logs",
+   "cloth": "red and black checked blankets",
+   "low": "split branches, a holed blanket",
+   "four": "squared oak beams, thick wool",
+   "five": "dark oak with gold bands, bear fur"
+  },
+  "bond": "thick ship's rope, wound three times",
+  "drawn": "standing 3"
+ },
+ {
+  "kind": "Cooking",
+  "group": "skill",
+  "standing": {
+   "cloak": "flour-dusted cream linen with a long ochre apron tied over it, a rolled striped towel round the neck",
+   "hood": "a full soft linen hood, an ochre kerchief tied round the brow",
+   "back": "an iron frying pan",
+   "colours": [
+    "#e6d9b8",
+    "#b9812f"
+   ],
+   "low": "stained grey sackcloth, one dented pan",
+   "four": "thick cream wool with embroidered herbs, a set of copper pans",
+   "five": "ivory brocade with golden wheat and a wine-red mantle, one great golden pan"
+  },
+  "sitting": {
+   "pose": "on a low wooden crate, bent forward a little",
+   "cloak": "quilted mustard-yellow cloth with rust-brown patches",
+   "hood": "a soft roomy hood with a drawstring",
+   "back": "a small copper pot and a wooden ladle",
+   "hint": "two wooden clogs' tips",
+   "colours": [
+    "#c99a2e",
+    "#8b4a25"
+   ],
+   "low": "thin faded yellow, a cracked clay pot",
+   "four": "golden-yellow quilting with a red border, a bright copper cauldron",
+   "five": "saffron-gold quilted silk, a golden cauldron with a faint warm glow"
+  },
+  "cage": {
+   "make": "rough grey iron bars with a hook, an empty bowl and a spoon",
+   "cloth": "stained cream sackcloth with a striped edge",
+   "low": "a bent larder grate, a floor rag",
+   "four": "clean iron with copper fittings, thick linen",
+   "five": "copper and gold bars, ivory brocade"
+  },
+  "bond": "thick hemp rope with a wooden spoon stuck in it",
+  "drawn": "standing 1-5, sitting 3, cage 3, tied 3"
+ },
+ {
+  "kind": "Crafting",
+  "group": "skill",
+  "standing": {
+   "cloak": "pale sawdust-blond canvas with rows of tool pockets and wooden buttons, sawdust on the shoulders",
+   "hood": "a full canvas hood with a stiff stitched rim",
+   "back": "a long saw",
+   "colours": [
+    "#dcc08a",
+    "#7a5532"
+   ],
+   "low": "torn sackcloth with one pocket, a rusty saw",
+   "four": "fine tan leather with brass buttons, a set of planes and chisels in a roll",
+   "five": "honey-coloured leather with gold inlay like fine woodwork, a golden saw"
+  },
+  "sitting": {
+   "pose": "on a low sawhorse, feet apart",
+   "cloak": "walnut-brown wool with a leather yoke over the shoulders",
+   "hood": "a round hood with a leather brow band",
+   "back": "a big wooden mallet and a wooden frame",
+   "hint": "a work boot's toe",
+   "colours": [
+    "#64442d",
+    "#a77a4a"
+   ],
+   "low": "worn brown rags, a cracked mallet",
+   "four": "dark wool with inlaid leather patterns, an ebony mallet",
+   "five": "deep brown velvet with gold inlay, a gilded mallet"
+  },
+  "cage": {
+   "make": "neatly jointed wooden beams",
+   "cloth": "tan canvas nailed at the edge",
+   "low": "crooked nailed planks",
+   "four": "polished carved oak",
+   "five": "ebony with golden joints"
+  },
+  "bond": "leather belts and wooden clamps",
+  "drawn": ""
+ },
+ {
+  "kind": "Tailoring",
+  "group": "skill",
+  "standing": {
+   "cloak": "neat patchwork of slate, apricot and cream cloth, a braided border",
+   "hood": "a round hood with a rolled edge and one tassel",
+   "back": "a big pair of shears",
+   "colours": [
+    "#66727c",
+    "#d9a679"
+   ],
+   "low": "mismatched rags in crooked stitches, rusty scissors",
+   "four": "fine patchwork of velvets and brocades, silver shears",
+   "five": "patchwork of silk and cloth of gold, great golden shears"
+  },
+  "sitting": {
+   "pose": "cross-legged on a folded pile of cloth",
+   "cloak": "sage-grey herringbone wool with a wide pleated shoulder cape",
+   "hood": "a softly pleated hood",
+   "back": "three bolts of coloured cloth",
+   "hint": "a neat buckled shoe's tip",
+   "colours": [
+    "#8f9a86",
+    "#c8b9a0"
+   ],
+   "low": "a thin unhemmed remnant, one frayed bolt",
+   "four": "fine grey-green wool with satin pleats, bolts of brocade",
+   "five": "silver-green silk with gold pleats, bolts of shining cloth of gold"
+  },
+  "cage": {
+   "make": "thin wooden loom frames with taut threads",
+   "cloth": "patchwork cloth",
+   "low": "broken loom slats",
+   "four": "polished loom wood, fine brocade",
+   "five": "gilded loom frames, golden cloth"
+  },
+  "bond": "broad woven ribbons, a big needle left in the knot",
+  "drawn": ""
+ },
+ {
+  "kind": "Mining",
+  "group": "skill",
+  "standing": {
+   "cloak": "pale chalk-dusted waxed canvas with padded brown leather shoulders",
+   "hood": "canvas over a tall round helmet, a small unlit lamp at the brow",
+   "back": "a pickaxe",
+   "colours": [
+    "#b5b1a6",
+    "#5e4a38"
+   ],
+   "low": "holed dusty sacking, a pick with a split handle",
+   "four": "dark canvas with steel shoulder guards, a broad steel pick",
+   "five": "black canvas veined with gold ore, a golden pick with a gem set in it"
+  },
+  "sitting": {
+   "pose": "on an upturned ore bucket, forearms on knees",
+   "cloak": "rust-orange canvas stained with clay",
+   "hood": "a thick hood with leather ear flaps sewn down",
+   "back": "a shovel and a coil of cord",
+   "hint": "a hobnailed boot's toe",
+   "colours": [
+    "#b0673a",
+    "#5e3b27"
+   ],
+   "low": "a clay-caked rag cloak, a bent shovel",
+   "four": "burnt-orange leather with copper studs, a copper-bladed shovel",
+   "five": "deep copper-coloured leather set with raw gems, a shining shovel"
+  },
+  "cage": {
+   "make": "pit props and iron rails",
+   "cloth": "chalky waxed canvas",
+   "low": "rotten props, sacking",
+   "four": "steel rails with riveted joints",
+   "five": "dark rails with gold ore and raw gems"
+  },
+  "bond": "a mine cart's chain with a stone weight",
+  "drawn": ""
+ },
+ {
+  "kind": "Artistry",
+  "group": "skill",
+  "standing": {
+   "cloak": "two broad halves of faded coral and mustard, a few splashes of paint",
+   "hood": "a soft hood in the same two halves, one long tail hanging behind",
+   "back": "a lute",
+   "colours": [
+    "#c96f55",
+    "#d3a53b"
+   ],
+   "low": "a patched cloak with washed-out colours, a lute with one string",
+   "four": "rich red and gold halves with embroidered edges, an inlaid lute",
+   "five": "scarlet and cloth of gold, a golden lute with a faint glow"
+  },
+  "sitting": {
+   "pose": "on a low painted stool, legs crossed at the ankles",
+   "cloak": "teal cloth with dried paint in many colours round the hem",
+   "hood": "a loose hood, a silk scarf wound under it",
+   "back": "a wooden palette and a roll of brushes",
+   "hint": "a soft pointed shoe's tip",
+   "colours": [
+    "#3f8583",
+    "#e0c9a0"
+   ],
+   "low": "a stained old smock cloth, two worn brushes",
+   "four": "deep teal velvet with a painted silk lining, a silver-edged palette",
+   "five": "peacock-teal silk with golden brush strokes, a golden palette"
+  },
+  "cage": {
+   "make": "bright-painted wooden bars, the paint peeling",
+   "cloth": "coral and mustard stripes",
+   "low": "bare wood with old paint",
+   "four": "carved and painted columns, red and gold cloth",
+   "five": "golden theatre columns, scarlet velvet"
+  },
+  "bond": "coloured stage ropes with tassels",
+  "drawn": ""
+ },
+ {
+  "kind": "Negotiation",
+  "group": "skill",
+  "standing": {
+   "cloak": "wine-red wool with a broad brown fur collar",
+   "hood": "a hood edged with the same fur",
+   "back": "a small strapped strongbox",
+   "colours": [
+    "#7a2f38",
+    "#6b4a33"
+   ],
+   "low": "faded peddler's wool, a wicker pack",
+   "four": "burgundy brocade with dark sable, a strongbox with brass corners",
+   "five": "crimson and gold damask with white fur, a gilded coffer"
+  },
+  "sitting": {
+   "pose": "on a thick rolled carpet, at ease",
+   "cloak": "bottle-green cloth, smooth, with brass clasps",
+   "hood": "a smooth hood with a silk lining edge",
+   "back": "a bundle of ledgers on a strap",
+   "hint": "a polished shoe's tip",
+   "colours": [
+    "#2f5a48",
+    "#b08d4a"
+   ],
+   "low": "a shiny worn-out green coat cloth, loose papers in string",
+   "four": "dark green velvet with silver clasps, leather ledgers",
+   "five": "emerald velvet with gold clasps, a gold-bound ledger and a jewelled seal"
+  },
+  "cage": {
+   "make": "a brass-fitted caravan cage",
+   "cloth": "a red and sand carpet",
+   "low": "a peddler's wooden cart cage",
+   "four": "polished brass, a fine carpet",
+   "five": "gilded bars, a silk carpet"
+  },
+  "bond": "silk cord with blank lead seals",
+  "drawn": ""
+ },
+ {
+  "kind": "Leadership",
+  "group": "skill",
+  "standing": {
+   "cloak": "navy cloth, very straight, with braided cords and dull brass buttons",
+   "hood": "an upright hood with a braided edge",
+   "back": "a furled plain banner",
+   "colours": [
+    "#2f3d5c",
+    "#a88a4a"
+   ],
+   "low": "a faded uniform cloak with missing buttons, a bare pole",
+   "four": "dark navy with silver cords and broad shoulder boards, a silk banner",
+   "five": "midnight navy with heavy gold cords and gold shoulder boards, a golden standard"
+  },
+  "sitting": {
+   "pose": "on a folded camp stool, upright, feet together",
+   "cloak": "silver-grey greatcoat cloth with a dark red collar",
+   "hood": "a stiff hood with a dark red lining edge",
+   "back": "a long rolled map case",
+   "hint": "a polished riding boot's toe",
+   "colours": [
+    "#a3a5a6",
+    "#7b2b2b"
+   ],
+   "low": "a mud-stained grey campaign blanket, a torn map",
+   "four": "pale grey wool with a fur collar, a silver-capped map case",
+   "five": "white-grey wool with a red and gold collar, a golden map case"
+  },
+  "cage": {
+   "make": "straight steel bars like spears",
+   "cloth": "navy cloth with cords",
+   "low": "old spear shafts",
+   "four": "bright spears with brass heads, navy wool",
+   "five": "gilded spears, navy and gold cloth"
+  },
+  "bond": "braided officer's cords and a leather strap",
+  "drawn": ""
+ },
+ {
+  "kind": "Intimidation",
+  "group": "skill",
+  "standing": {
+   "cloak": "black hide with a ragged hem, iron studs, a chain across the shoulders",
+   "hood": "a heavy hood pulled low over the brow",
+   "back": "a spiked mace",
+   "colours": [
+    "#2a2726",
+    "#70706e"
+   ],
+   "low": "mangy black hide, a nailed club",
+   "four": "thick black leather with steel spikes on the shoulders, a flanged steel mace",
+   "five": "black dragon-like leather with dark gold spikes, a black and gold mace with a faint ember glow"
+  },
+  "sitting": {
+   "pose": "on an old chopping block, leaning forward, elbows on wide knees",
+   "cloak": "bleached bone-pale leather with scars and thick black stitches",
+   "hood": "a leather hood with a stitched seam down the middle",
+   "back": "a coil of heavy chain with a hook",
+   "hint": "an iron-capped boot's toe",
+   "colours": [
+    "#c2bcae",
+    "#2f2a29"
+   ],
+   "low": "stained cracked leather, a rusty chain",
+   "four": "bone-white leather with steel buckles, a bright heavy chain",
+   "five": "bone-white and black leather with gold buckles, a black and gold chain"
+  },
+  "cage": {
+   "make": "black bars with short iron spikes",
+   "cloth": "torn black hide",
+   "low": "rusty spiked wire on posts",
+   "four": "sharp steel spikes, studded hide",
+   "five": "black iron with golden spikes, dark red leather"
+  },
+  "bond": "a chain with short spikes",
+  "drawn": ""
+ },
+ {
+  "kind": "Lore",
+  "group": "skill",
+  "standing": {
+   "cloak": "ink-dark blue cloth with a wide square collar, a few ink stains",
+   "hood": "a soft deep cowl",
+   "back": "a stack of tied books",
+   "colours": [
+    "#35435e",
+    "#d8c9a3"
+   ],
+   "low": "a threadbare student's cloak, two torn books",
+   "four": "dark blue velvet with silver page-like folds, books with silver clasps",
+   "five": "blue-black velvet with golden star charts, one huge golden book"
+  },
+  "sitting": {
+   "pose": "on a low library step, a big closed book on the lap under the cloth",
+   "cloak": "heather-violet wool with leather shoulder patches",
+   "hood": "a loose hood with a leather edge",
+   "back": "a bundle of rolled scrolls",
+   "hint": "a worn slipper's tip",
+   "colours": [
+    "#6d6488",
+    "#d8c9a3"
+   ],
+   "low": "a moth-eaten faded cloak, one crumpled scroll",
+   "four": "deep heather velvet with a bronze chain, scrolls in bronze cases",
+   "five": "dark violet velvet with a gold chain, scrolls in golden cases with a faint glow"
+  },
+  "cage": {
+   "make": "dark wood shelves turned into bars",
+   "cloth": "ink-blue cloth",
+   "low": "broken shelves",
+   "four": "carved library wood, blue velvet",
+   "five": "ebony and gold shelves, blue-black velvet"
+  },
+  "bond": "book straps with buckles and a hanging bookmark",
+  "drawn": ""
+ },
+ {
+  "kind": "Smithing",
+  "group": "skill",
+  "standing": {
+   "cloak": "heavy scorched brown hide with big iron studs and burn holes",
+   "hood": "a thickly quilted hood, tall and round like a bell, a neck flap",
+   "back": "a big forge hammer",
+   "colours": [
+    "#6b4630",
+    "#3a2e28"
+   ],
+   "low": "singed thin hide, a cracked hammer",
+   "four": "dark hide with polished steel studs, a fine steel hammer",
+   "five": "black hide with golden rivets and glowing seams, a great golden hammer"
+  },
+  "sitting": {
+   "pose": "on a small anvil block, feet wide",
+   "cloak": "charcoal wool with an ember-orange lining at the edges",
+   "hood": "a hood with an orange lining edge",
+   "back": "long tongs and a horseshoe bundle",
+   "hint": "a scorched boot's toe",
+   "colours": [
+    "#454142",
+    "#cf6a2c"
+   ],
+   "low": "sooty holed wool, bent tongs",
+   "four": "black wool with copper plates on the shoulders, copper-bound tongs",
+   "five": "black and flame-red cloth with gold plates, golden tongs with a faint ember glow"
+  },
+  "cage": {
+   "make": "thick hammered iron bands riveted together",
+   "cloth": "scorched hide",
+   "low": "scrap iron crudely riveted",
+   "four": "smooth forged steel, studded hide",
+   "five": "black steel with glowing gold seams"
+  },
+  "bond": "forged iron bands with rivets",
+  "drawn": "standing 3"
+ },
+ {
+  "kind": "Roguery",
+  "group": "skill",
+  "standing": {
+   "cloak": "thin charcoal cloth wrapped crosswise, straps and small pockets",
+   "hood": "a long deep hood pulled far forward, a scarf below it",
+   "back": "two crossed daggers",
+   "colours": [
+    "#3f4043",
+    "#6a5a4b"
+   ],
+   "low": "a grey ragged wrap, one chipped knife",
+   "four": "fine black cloth with silver buckles, two curved silver daggers",
+   "five": "black silk with a dark gold lining, two golden daggers with gems"
+  },
+  "sitting": {
+   "pose": "on the ground against a stuffed loot sack, one knee up",
+   "cloak": "smoky blue-grey cloth with a torn, uneven hem",
+   "hood": "a wide shadowy hood with a clasp at the throat",
+   "back": "a coil of rope with a grappling hook",
+   "hint": "a soft boot's toe",
+   "colours": [
+    "#5d6a78",
+    "#2e333b"
+   ],
+   "low": "a faded beggar's blanket, a frayed rope",
+   "four": "storm-grey cloth with a silver clasp, a steel grapple",
+   "five": "moon-grey silk with gold clasps, a silk rope with a golden hook"
+  },
+  "cage": {
+   "make": "old bars with five different locks",
+   "cloth": "charcoal cloth with patches",
+   "low": "a crate of crooked bars",
+   "four": "clever steel lattice with fine locks",
+   "five": "black and gold lattice with jewelled locks"
+  },
+  "bond": "thin strong cord with many small knots and three locks",
+  "drawn": "standing 3"
+ },
+ {
+  "kind": "Animal Handling",
+  "group": "skill",
+  "standing": {
+   "cloak": "thick quilted fawn cloth with claw scratches and patches of different furs",
+   "hood": "a padded hood with a fur patch",
+   "back": "a coiled lead rope and a big feed bag",
+   "colours": [
+    "#c0a077",
+    "#7a6248"
+   ],
+   "low": "torn quilting with straw coming out, a frayed rope",
+   "four": "fine quilted suede with fox-fur edges, a tooled leather harness",
+   "five": "golden suede with leopard-spotted fur, a harness with gold rings"
+  },
+  "sitting": {
+   "pose": "on a low hay bale, relaxed",
+   "cloak": "a chestnut horse blanket with two broad cream stripes",
+   "hood": "a blanket hood with a leather strap round it",
+   "back": "a bridle and a row of small bells",
+   "hint": "a riding boot's toe",
+   "colours": [
+    "#7f452a",
+    "#e3d3ae"
+   ],
+   "low": "a moth-eaten stable blanket, a mended bridle",
+   "four": "deep chestnut wool with braided edges, a silver bridle",
+   "five": "chestnut velvet with gold braid, a golden bridle with bells"
+  },
+  "cage": {
+   "make": "wide stable planks and iron rings",
+   "cloth": "fawn quilting with fur patches",
+   "low": "chewed fence rails",
+   "four": "strong stable oak with brass rings",
+   "five": "dark oak with golden rings, spotted fur"
+  },
+  "bond": "broad leather harness straps with small bells",
+  "drawn": ""
+ },
+ {
+  "kind": "Doctor",
+  "group": "skill",
+  "standing": {
+   "cloak": "black waxed cloth with a double row of buttons, a short stiff shoulder cape",
+   "hood": "a smooth waxed hood under a black brimmed hat",
+   "back": "a doctor's bag",
+   "colours": [
+    "#26282b",
+    "#6d5a42"
+   ],
+   "low": "a cracked waxed cloth, a bag tied with string",
+   "four": "fine black leather with silver buttons, a bag with silver clasps",
+   "five": "black silk and leather with gold buttons, a gold-clasped bag"
+  },
+  "sitting": {
+   "pose": "on a low wooden medicine chest, knees together",
+   "cloak": "pale ice-blue linen with a folded bandage-like wrap at the neck",
+   "hood": "a clean linen hood with a stitched rim",
+   "back": "a bundle of dried herbs and rolled bandages",
+   "hint": "a plain clean shoe's tip",
+   "colours": [
+    "#b7cbd1",
+    "#5f7f86"
+   ],
+   "low": "stained boiled linen, a handful of herbs",
+   "four": "white linen with green embroidered leaves, herbs in a silver case",
+   "five": "white silk with golden leaves, a golden herb case with a faint glow"
+  },
+  "cage": {
+   "make": "white-painted iron bars",
+   "cloth": "black waxed cloth",
+   "low": "chipped paint and rust, a sheet",
+   "four": "clean silver-grey bars, black leather",
+   "five": "white and gold bars, white silk"
+  },
+  "bond": "linen bandages wound many times",
+  "drawn": "standing 3"
+ },
+ {
+  "kind": "Alchemy",
+  "group": "skill",
+  "standing": {
+   "cloak": "teal oilcloth with bleached splashes and small burns, loops with corks",
+   "hood": "a close oilcloth hood with a thick brass rim",
+   "back": "a rack of corked bottles",
+   "colours": [
+    "#2f6d6a",
+    "#b78a3c"
+   ],
+   "low": "holed greenish oilcloth, two cloudy bottles",
+   "four": "dark teal leather with copper fittings, a copper rack of bright bottles",
+   "five": "black-teal leather with gold fittings, glowing bottles in a golden rack"
+  },
+  "sitting": {
+   "pose": "on a small keg, leaning back a little",
+   "cloak": "sulphur-yellow cloth with brown stains round the hem",
+   "hood": "a hood with a cloth filter wrap below the opening",
+   "back": "a round copper still with a bent pipe",
+   "hint": "a stained shoe's tip",
+   "colours": [
+    "#cdb645",
+    "#6b5a2d"
+   ],
+   "low": "a scorched dirty yellow cloth, a cracked glass flask",
+   "four": "gold-yellow leather with copper clasps, a polished still",
+   "five": "bright gold silk with dark red edges, a golden still with a faint glow"
+  },
+  "cage": {
+   "make": "copper pipes for bars",
+   "cloth": "teal oilcloth with splashes",
+   "low": "bent leaking pipes",
+   "four": "polished copper coils",
+   "five": "golden pipes with glowing glass"
+  },
+  "bond": "rubbery oilcloth strips with small corked bottles",
+  "drawn": ""
+ },
+ {
+  "kind": "Survival",
+  "group": "skill",
+  "standing": {
+   "cloak": "olive tent cloth with odd patches and cord lacing, a net with leaves over the shoulders",
+   "hood": "a laced storm hood with a stiff peak, a scarf high over the opening",
+   "back": "a bedroll with a tin pot",
+   "colours": [
+    "#6b6b3f",
+    "#8d7750"
+   ],
+   "low": "a rotting tarp, one rolled rag",
+   "four": "strong dark olive canvas with leather laces, a full expedition pack",
+   "five": "deep olive hide with fur and gold laces, a legendary explorer's pack with a golden compass"
+  },
+  "sitting": {
+   "pose": "on the ground against a big pack, legs stretched and crossed",
+   "cloak": "bracken-brown wool blanket with dry grass tied to it",
+   "hood": "a blanket hood with a cord round the brow",
+   "back": "a pair of snowshoes",
+   "hint": "a thick boot's toe",
+   "colours": [
+    "#8a5f3a",
+    "#c4aa74"
+   ],
+   "low": "a scorched thin blanket, one snowshoe",
+   "four": "dense brown wool with wolf-grey fur edges, carved snowshoes",
+   "five": "russet fur with golden cords, snowshoes strung with gold"
+  },
+  "cage": {
+   "make": "sharpened stakes tied with cord",
+   "cloth": "olive tent cloth and a leaf net",
+   "low": "driftwood and string",
+   "four": "straight peeled stakes with hide joints",
+   "five": "dark hardwood stakes with gold bindings"
+  },
+  "bond": "tent cord with wooden pegs",
+  "drawn": "standing 3"
+ },
+ {
+  "kind": "Northern human",
+  "group": "race",
+  "standing": {
+   "cloak": "thick grey bear pelt over blue-grey wool, a huge white fur collar, bone buttons",
+   "hood": "a huge round fur hood",
+   "back": "a round painted wooden shield",
+   "colours": [
+    "#7f8790",
+    "#ebe7dc"
+   ],
+   "low": "one bald old pelt, a split plank shield",
+   "four": "silver bear fur with bronze clasps, a bronze-rimmed shield",
+   "five": "white bear fur with gold clasps, a golden shield with knotwork"
+  },
+  "sitting": {
+   "pose": "on an upturned small boat keel, legs apart",
+   "cloak": "oxide-red wool with a broad woven knot border",
+   "hood": "a pointed wool hood lined with brown fur",
+   "back": "a drinking horn and a fishing spear",
+   "hint": "a fur boot's toe",
+   "colours": [
+    "#96402f",
+    "#d9c79c"
+   ],
+   "low": "worn red homespun, a cracked horn",
+   "four": "dark red wool with silver knotwork, a silver-rimmed horn",
+   "five": "deep red with golden knotwork and white fur, a golden horn"
+  },
+  "cage": {
+   "make": "ship's planks with carved posts",
+   "cloth": "grey bear pelts with a white rim",
+   "low": "driftwood posts, one old pelt",
+   "four": "carved beast-head posts, silver fur",
+   "five": "gilded beast-head posts, white fur"
+  },
+  "bond": "walrus-hide rope with bone toggles",
+  "drawn": "standing 3"
+ },
+ {
+  "kind": "Western human",
+  "group": "race",
+  "standing": {
+   "cloak": "a cloak quartered in royal red and cream, a wide mantle over the shoulders",
+   "hood": "a mantle hood with a long tail behind",
+   "back": "a plain heater shield",
+   "colours": [
+    "#a5303a",
+    "#ead9b5"
+   ],
+   "low": "a faded quartered rag, a cracked shield",
+   "four": "rich red and white wool with silver edges, a steel shield",
+   "five": "scarlet and white silk with gold edges, a golden shield"
+  },
+  "sitting": {
+   "pose": "on a low chapel bench, back straight",
+   "cloak": "forest-green wool with one broad cream band",
+   "hood": "a neat hood with a buttoned throat",
+   "back": "a hunting falcon's empty perch and glove",
+   "hint": "a leather shoe's pointed tip",
+   "colours": [
+    "#2f5437",
+    "#e6dcc0"
+   ],
+   "low": "thin green homespun, a bare stick perch",
+   "four": "deep green velvet with a silver band, a silver-tipped perch",
+   "five": "dark green velvet with a band of golden oak leaves, a golden perch"
+  },
+  "cage": {
+   "make": "castle dungeon bars with an arched top",
+   "cloth": "quartered red and cream cloth",
+   "low": "a rusty dungeon gate",
+   "four": "fine wrought iron with an arched roof",
+   "five": "gilded wrought iron, scarlet silk"
+  },
+  "bond": "leather straps with a castle's blank lead seal",
+  "drawn": ""
+ },
+ {
+  "kind": "Eastern human",
+  "group": "race",
+  "standing": {
+   "cloak": "indigo cloth with a white wave pattern, wide straight shoulders, a flat knotted cord",
+   "hood": "a smooth straight-falling hood",
+   "back": "a wide round straw travelling hat",
+   "colours": [
+    "#34486b",
+    "#e8e4d8"
+   ],
+   "low": "a faded thin cotton cloak, a holed straw hat",
+   "four": "deep indigo silk with silver waves, a lacquered hat",
+   "five": "blue-black silk with golden waves, a gold-lacquered hat"
+  },
+  "sitting": {
+   "pose": "kneeling upright on a flat square cushion",
+   "cloak": "persimmon-orange cloth with a plain dark sash",
+   "hood": "a layered hood folded like a wrapped cloth",
+   "back": "a folded paper umbrella",
+   "hint": "a white split-toed sock's tip",
+   "colours": [
+    "#c65a2e",
+    "#2f2a2c"
+   ],
+   "low": "a pale patched cotton wrap, a torn umbrella",
+   "four": "deep orange silk with crane-white embroidery, a red lacquered umbrella",
+   "five": "vermilion silk with golden cranes, a golden umbrella"
+  },
+  "cage": {
+   "make": "black-lacquered wooden lattice",
+   "cloth": "indigo cloth with white waves",
+   "low": "split bamboo",
+   "four": "red lacquer with brass corners",
+   "five": "black and gold lacquer, golden waves"
+  },
+  "bond": "red silk cord in a neat flat knot",
+  "drawn": ""
+ },
+ {
+  "kind": "Southern human",
+  "group": "race",
+  "standing": {
+   "cloak": "light sun-yellow cloth in long wrapped layers, striped sashes",
+   "hood": "a loose hood with a scarf wound round it, one end hanging",
+   "back": "a round brass water flask",
+   "colours": [
+    "#e0b94f",
+    "#a8552f"
+   ],
+   "low": "bleached dusty cotton, a gourd bottle",
+   "four": "golden-yellow silk with red stripes, a silver flask",
+   "five": "sun-gold silk with jewelled sashes, a golden flask with gems"
+  },
+  "sitting": {
+   "pose": "cross-legged on a small woven rug",
+   "cloak": "white cotton with broad turquoise stripes",
+   "hood": "a wide airy hood with a braided cord round the crown",
+   "back": "a long-necked hand drum",
+   "hint": "a sandal's tip",
+   "colours": [
+    "#f0ead8",
+    "#3a9a9a"
+   ],
+   "low": "a grey-white threadbare sheet, a cracked drum",
+   "four": "fine white wool with turquoise and silver, an inlaid drum",
+   "five": "white silk with turquoise and gold, a golden drum"
+  },
+  "cage": {
+   "make": "pierced sandstone posts and brass rods",
+   "cloth": "striped sand and yellow carpets",
+   "low": "palm-wood sticks",
+   "four": "polished brass lattice",
+   "five": "golden lattice with turquoise stones"
+  },
+  "bond": "a tasselled camel cord",
+  "drawn": ""
+ },
+ {
+  "kind": "Wolfkin",
+  "group": "race",
+  "standing": {
+   "cloak": "shaggy grey wolf pelts, a thick ruff round the neck",
+   "hood": "a fur hood with two upright wolf-ear shapes",
+   "back": "a string of big fangs",
+   "colours": [
+    "#7c7b7a",
+    "#4a4745"
+   ],
+   "low": "a patchy mud-brown hide, one torn ear shape, a single bone",
+   "four": "silver-tipped dark fur with a paler second pelt, a collar of carved bone",
+   "five": "a snow-white and black mane of fur, gold rings on the ear shapes, a chain of gold and great fangs"
+  },
+  "sitting": {
+   "pose": "on a low fallen log, both feet flat, leaning a little forward",
+   "cloak": "russet-brown and black pelts over tan hide",
+   "hood": "a hood with two upright wolf-ear shapes of russet fur",
+   "back": "three dark feathers at one shoulder",
+   "hint": "a furred wolf foot's toes",
+   "colours": [
+    "#8e4a28",
+    "#1f1b1a"
+   ],
+   "low": "thin moulting brown fur, one broken feather",
+   "four": "deep red-brown fur with bead rows, a fan of eagle feathers",
+   "five": "flame-red and black fur with gold beads, a great fan of golden feathers"
+  },
+  "cage": {
+   "make": "raw log posts and sticks lashed with hide",
+   "cloth": "shaggy grey pelts",
+   "low": "gnawed branches",
+   "four": "thick carved posts with bone joints, silver fur",
+   "five": "dark carved posts with golden bindings, white fur"
+  },
+  "bond": "broad raw-hide straps and thick rope",
+  "drawn": "standing 1-5, sitting 3, cage 3, tied 3"
+ },
+ {
+  "kind": "Catfolk",
+  "group": "race",
+  "standing": {
+   "cloak": "sand and russet striped velvet, a cord with one small bell at the neck",
+   "hood": "a hood with two short, wide cat-ear shapes",
+   "back": "a string of dried fish",
+   "colours": [
+    "#b8743f",
+    "#e2c494"
+   ],
+   "low": "scratched thin striped cotton, one fish bone",
+   "four": "deep russet velvet with silver thread, a chain of silver fish charms",
+   "five": "tiger-striped velvet with gold thread, a chain of golden fish and a golden bell"
+  },
+  "sitting": {
+   "pose": "curled sideways on a big round cushion, at ease",
+   "cloak": "soft black velvet with a wide sand-coloured sash",
+   "hood": "a black hood with two short cat-ear shapes, sand inside",
+   "back": "a rolled striped rug",
+   "hint": "a furred cat paw's toes",
+   "colours": [
+    "#26222a",
+    "#d9bd8c"
+   ],
+   "low": "a rubbed-bare dark cloth, a frayed mat",
+   "four": "glossy black velvet with a silk sash, a fine rug",
+   "five": "black velvet with golden sash and ear rings, a silk rug with gold fringe"
+  },
+  "cage": {
+   "make": "woven brass strips with a domed top",
+   "cloth": "russet striped velvet",
+   "low": "a wicker basket cage",
+   "four": "polished brass, fine velvet",
+   "five": "golden dome, tiger-striped velvet"
+  },
+  "bond": "red silk rope with a small bell",
+  "drawn": ""
+ },
+ {
+  "kind": "Elf",
+  "group": "race",
+  "standing": {
+   "cloak": "overlapping pale-green leaf-shaped pieces of silk, thin silver vine stitching",
+   "hood": "a slim smooth hood falling in soft folds, no points",
+   "back": "a small harp",
+   "colours": [
+    "#a9c49a",
+    "#dfe5da"
+   ],
+   "low": "dry brown leaf pieces, a harp with broken strings",
+   "four": "fresh green silk with silver leaves, a silver harp",
+   "five": "white-green silk with golden leaves, a golden harp with a faint glow"
+  },
+  "sitting": {
+   "pose": "on a smooth low river stone, knees together, calm",
+   "cloak": "silver-white cloth like birch bark, with fine grey lines",
+   "hood": "a long hood folded back in two soft layers",
+   "back": "a slender curved horn",
+   "hint": "a soft leaf-shaped shoe's tip",
+   "colours": [
+    "#dcdcd6",
+    "#7e8a86"
+   ],
+   "low": "grey weathered cloth, a plain wooden horn",
+   "four": "bright silver cloth with green vine stitching, a silver horn",
+   "five": "moon-white silk with golden vines, a golden horn with a faint glow"
+  },
+  "cage": {
+   "make": "slender curved white wood",
+   "cloth": "leaf-shaped pieces of green silk",
+   "low": "bent dry saplings",
+   "four": "white wood with silver vines",
+   "five": "white wood with golden vines and leaves"
+  },
+  "bond": "a thin silver chain with a leaf-shaped lock",
+  "drawn": "standing 3"
+ },
+ {
+  "kind": "Dragonkin",
+  "group": "race",
+  "standing": {
+   "cloak": "overlapping dark red-brown scales of hide, the cloak running out into one long thick tail on the ground",
+   "hood": "a full round hood of scales with a row of soft ridges",
+   "back": "nothing: the tail is the sign",
+   "colours": [
+    "#6e2f27",
+    "#3a201c"
+   ],
+   "low": "dull cracked scales with gaps, a short ragged tail",
+   "four": "polished dark red scales with steel edges, ridges along the tail",
+   "five": "black-red scales with golden edges and ridges, a faint ember glow between them"
+  },
+  "sitting": {
+   "pose": "on a low heap of dark rock, the tail laid round the feet",
+   "cloak": "slate-blue and silver scales, the cloak running out into a tail",
+   "hood": "a scaled hood with one broad ridge from the brow to the neck",
+   "back": "nothing: the tail is the sign",
+   "hint": "a clawed foot's toes",
+   "colours": [
+    "#3c4a5a",
+    "#9aa7b0"
+   ],
+   "low": "dull lead-grey scales, a chipped tail",
+   "four": "deep slate-blue scales with bright silver edges",
+   "five": "midnight-blue scales with golden edges and a golden tail tip"
+  },
+  "cage": {
+   "make": "thick black iron like curved claws",
+   "cloth": "dark red scales of hide",
+   "low": "old iron with claw marks",
+   "four": "dark steel claws, polished scales",
+   "five": "black and gold claws, a faint ember glow"
+  },
+  "bond": "a thick dark chain with heat-blued links",
+  "drawn": "standing 3"
+ },
+ {
+  "kind": "Orc",
+  "group": "race",
+  "standing": {
+   "cloak": "dark moss-black and tan hides laced with thick thongs and bone pegs",
+   "hood": "a rough full hood with a bristle ridge over the crown",
+   "back": "a bone club",
+   "colours": [
+    "#3b4630",
+    "#b08a55"
+   ],
+   "low": "one stiff badly scraped hide, a plain bone",
+   "four": "heavy dark hides with iron rings and boar tusks, a club bound in iron",
+   "five": "black boar hide with golden rings and great tusks, a huge club bound in gold"
+  },
+  "sitting": {
+   "pose": "squatting low on a flat war drum",
+   "cloak": "pale scraped hide painted with a few broad dull red strokes, a fringe of cords",
+   "hood": "a hide hood with two short tusk shapes at its edge",
+   "back": "a big round hide drumstick pair",
+   "hint": "a broad bare foot wrapped in hide",
+   "colours": [
+    "#d6c7a2",
+    "#7a2f22"
+   ],
+   "low": "smeared cracked hide, one stick",
+   "four": "fine pale hide with bone plates, carved bone drumsticks",
+   "five": "white and dark red hide with golden bone plates, golden drumsticks"
+  },
+  "cage": {
+   "make": "huge crossed bones and rough beams",
+   "cloth": "dark moss-black and tan hides",
+   "low": "splintered beams, one hide",
+   "four": "iron-bound beams with tusks",
+   "five": "black beams with gold-capped tusks"
+  },
+  "bond": "raw hide thongs with bone pegs",
+  "drawn": ""
+ }
+]

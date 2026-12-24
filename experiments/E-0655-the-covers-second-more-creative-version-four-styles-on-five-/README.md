@@ -2,10 +2,10 @@
 id: E-0655
 title: The covers' second, more creative version: four styles on five trades
 date: 2026-12-25
-status: running
+status: done
 type: lab
 question: Which style of a more creative cover fits beside the accepted cloaks, for easy and hard trades alike?
-verdict:                  # one line, filled in when done: the answer
+verdict: None; the designer finds heavy gear ugly and keeps the cloak with some features (D-1103 point 2318)
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -38,4 +38,4 @@ One Haiku look (man or woman never told, no skin, hair or bare hand anywhere, on
 
 ## Verdict
 
-Open.
+None of the four. The designer: "heavy gear looks aboslutely ugly. i think the first one is still best, cloak with some features." (point 2318). Every cover stays a cloak.
