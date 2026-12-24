@@ -4,7 +4,7 @@ import sys, room as R
 FRONT = {'Prison': ('A closed row of iron bars with a locked door stands across its whole front, and the people are in the cell behind it.', 'the whole row of iron bars, with its top and bottom rails, its door and its lock'),
  'War Room': ('A big planning table with a map and little carved armies stands in the middle, nearest the viewer, and the people stand behind it.', 'the big planning table, with everything that lies and stands on it'),
  'Bathhouse': ('A round bath of steaming water with a low tiled rim stands in the middle, nearest the viewer, and the people stand behind it.', 'the round bath, with its rim, its water and everything on them')}
-W = """{name} in a fantasy mercenary company's fort: {space}, with {things}; {tier}. A side-view game scene, seen straight on and close up, as if the front wall were taken away: a person in it is half as tall as the picture, and the ceiling is low above them.{front}
+W = """{name} in a fantasy mercenary company's fort: {space}, with {things}; {tier}. A side-view game scene, seen straight on and close up, as if the front wall were taken away: a person in it is half as tall as the picture, and the walls run on up out of the picture above them.{front}
 
 The room's own floor, level and dry, fills the bottom of the picture to its very edge.
 

@@ -178,6 +178,8 @@ The Gate as the place for openings was dropped (point 2252); its accepted pictur
 - **Foregrounds named in their own call** came back whole. The tool drew the War Room's table 29% too large and one bath 8% too large; `stage.py` finds the size and shift by colour and undoes it. The bath was lifted again and then fitted exactly.
 - Haiku on the finished views: nobody a giant or tiny. The Kitchen's orc looks large to it; in the Prison one bar still cuts a face (bars over 16 to 19% of each head).
 
+All eight have a ceiling, 10 to 25% of the picture by Haiku: the prompt asked for one. `rooms.py` now says the walls run on up out of the picture; that line is **untested** (its drawings were stopped, point 2300).
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict

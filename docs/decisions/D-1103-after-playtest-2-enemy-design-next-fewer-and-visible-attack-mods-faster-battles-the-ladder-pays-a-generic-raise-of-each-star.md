@@ -4410,3 +4410,7 @@ Next: the remaining concept art (concept-art.md section 7).
     - **Claude's:** three stand-in people are painted into the whole room, since a room painted empty comes out vast; the call that takes the foreground away takes them away too.
     - **Claude's:** the size at each depth is one line a room, through Haiku's three readings and the stand-ins' measured sizes.
     - Waiting for the designer's read of the eight rooms.
+
+2300. **The concept table decides, not the drawing; no more room pictures while the buildings are being designed; not every room has a ceiling (2026-12-24, the designer, on E-0651 round 19).** Verbatim: "dont decide, rmb the table will rename / rework the concepts of the rooms, so it should be the one deciding. -- have you used haiku to ask for what the scales are, and are the units sent to the game as the \"scale for which they should build? also why most of them has ceilings???"; "why do you even need to draw that? / rmb we still are designing, not making the rooms yet". Amends point 2299: its list of rooms with a foreground is void; the Prison, the War Room and the Bathhouse were samples of the method.
+    - **The ceilings were Claude's prompt:** "the ceiling is low above them" was in every room's prompt to keep the people large, and all eight rooms came out with one.
+    - **Next:** the buildings' concepts and final names, one kind at a time, Prestige first. For each: the name, what it is, what each tier adds, whether its top shows, its one foreground if any.
