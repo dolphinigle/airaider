@@ -142,6 +142,13 @@ The Gate as the place for openings was dropped (point 2252); its accepted pictur
 - **Kept: larger sprites in round 14's rooms,** 50% near the front, 47% behind. Haiku: no face covered, no head cut by the hanging pieces, nobody a giant; one child-sized (the crouching elf in the Laundry), the Kitchen's orc bulky.
 - **Dropped: the rooms redrawn around a 50 / 47% guide** (18 calls). The tool drew the people at 68 to 84% of it, so the crop to scale would cut the top 8 to 25% of the room, hanging pieces with it. The guide stays at 42 / 36%.
 
+**Round 16, the rooms redrawn around people of the settled size** (point 2288; `guide-make.py`, `redraw.sh`).
+
+- **The reference:** round 14's room with three standing sprites at 50 / 47 / 50% (the Library's far one 38%) behind its front pieces. Drawn at 100% of it in the Library, 86 Garden, 84 Apothecary, 82 Prison, 80 Kitchen, 78 Laundry (round 15's blank guide: 68 to 84), then cropped to scale. The hanging pieces stay, about a third shorter in the Garden, Laundry and Apothecary.
+- **Haiku on the standing people:** "adults" in 15 of 18 (the Prison's on its first redraw), large or giant in 3 (two of them the Library, whose table was asked for "low"; the word is out of its row now); tables at the thigh in 11, knee 4, waist 3.
+- **Prison, twice:** the first redraw left the bars open in the middle and lost the rack and the rope; the prompt had dropped the line that the bars cross the whole room. With it: unbroken, door shut, all pieces there. `cells.py` now finds the four places itself, where the bars cover the least of each head (0 to 3%) and nobody overlaps.
+- One of 21 calls came back without a picture and drew at the second try.
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict

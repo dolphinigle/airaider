@@ -4371,3 +4371,8 @@ Next: the remaining concept art (concept-art.md section 7).
 2286. **A relic Unknown has no leans, so its cover shows only its star (2026-12-24, the designer, on the relics' covers).** Verbatim: "relics dont have leans do they?" and "go on, propose the captive and relics". Confirmed in D-1237, D-1238 and the code. So: relic covers come by star only, never by skill or people.
 
 2287. **The mercs' covers must show their tier (2026-12-24, the designer).** Verbatim: "for the merc we also havent show the difference between tiers" and "pls do". So: the same trade's cloak is shown at its four star versions (1 and 2 stars share one, pt 2228).
+
+2288. **The people's size is settled; the rooms are redrawn around it (2026-12-24, the designer, on E-0651 round 15).** Verbatim: "size looks good now, i think this is the target (you forgot to make the library one thats far smaller). now redraw them with these size of people as refernce". So:
+    - **The target:** 50% of the picture's height near the front, 47% behind the front pieces (point 2283's sizes).
+    - **A deep room shrinks more:** in the Library whoever is far stands at 38%. *Claude's reading* of the note in brackets.
+    - **The rooms are drawn to it.** *Claude's:* the reference is the room itself with our sprites standing in it at that size; the tool builds the same room around them, then the two layers are taken, then the crop to scale (`redraw.sh`, `norm.py`).

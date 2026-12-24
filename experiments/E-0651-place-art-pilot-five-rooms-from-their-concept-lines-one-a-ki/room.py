@@ -8,7 +8,7 @@ TIER = {1: 'rough and homemade, a new company\'s first', 2: 'well made and well 
 DEEP = [("A room in a fantasy mercenary company's fort,", "A room dug deep into the ground under a fantasy mercenary company's fort,"),
         ("match its finish and materials,", "match the finish of the basements at its bottom,"),
         ("as if the front wall were taken away.", "as if the front wall were taken away. The back wall and the ceiling are the bare rock and brown earth the room was dug from, with roots and stones in it, held up by beams and pillars. There are no windows; lamps light it.")]
-TALL = {'Prison': 'the bars reaching across the whole room from floor to ceiling, the cell open behind them'}  # a front piece that is not waist high
+TALL = {'Prison': 'the row of bars unbroken across the whole room from floor to ceiling, its door shut, and everyone inside the cell behind them'}  # a front piece that is not waist high
 STYLE = 'Style: Richly detailed Japanese mobile RPG anime art in vibrant colour. Smooth digital colouring, sharp controlled linework, hard-edged cel shadows and glossy highlights.'
 END = '\n'.join([STYLE, S['setting']+' The things in the room are colourful.', S['constraints']])+'\n'
 W = """A room in a fantasy mercenary company's fort, a scene of a 2D side-view game. The first attached picture shows the whole fort: match its finish and materials, and paint only this one room, filling the wide 16:9 picture, seen straight on and very slightly from above, as if the front wall were taken away.
@@ -16,6 +16,12 @@ W = """A room in a fantasy mercenary company's fort, a scene of a 2D side-view g
 {name}: {space}; {tier}.{open} It has {things}. At the front, out on the floor: {front}, {high}.{hang}
 
 The second attached picture shows three grown-ups of the company. They stand in this room exactly there, at exactly that size, and everything is built to their scale: a table reaches their waist, a chair seat their knees, a door is a little taller than they are. The floor runs on to the bottom edge.
+
+"""
+# the redraw to scale (the designer: "now redraw them with these size of people as refernce"): the room with our sprites standing in it at the game's size goes in, the same room built around them comes out
+R = """The attached picture is a room of a 2D side-view game with three grown-ups standing in it. The people are right: keep each of them exactly as they are, the same size, in the same place. The room around them is built too small. Paint the same room again, built to their scale: a table reaches their waist, a chair seat their knees, a door is a little taller than they are, and books, pots and tools fit their hands. Fewer, bigger things fill the room.
+
+{name}: {space}; {tier}. It has {things}. At the front, out on the floor: {front}, {high}.{hang}
 
 """
 WF = """The attached picture is a room of a 2D side-view game. Draw one layer of it alone: only the pieces nearest the viewer ({front}), in exactly the same place, size and look, in the same wide 16:9 frame. Things of the same kind farther back, on the walls or by the windows, belong to the room and are left out, and so are the people. All the rest is empty, with no floor or shadow.
@@ -45,7 +51,7 @@ def prompts(b, t, below=False):
     if r['front'] == 'none' and not r.get('hang'):  # an empty front is fine (the designer): two calls, no front layer
         a = ' At the front, out on the floor: {front}, {high}.{hang}'; assert a in w; return {'W': w.replace(a, '').format(**f)+END, 'WB': WB.replace('\n- The pieces nearest the viewer ({front}) are gone: the floor and wall behind them show instead. Things of the same kind farther back, on the walls or by the windows, stay.', '').format(out=out)+STYLE+'\n'}
     if r['front'] == 'none': w = w.replace(' At the front, out on the floor: {front}, {high}.', '')
-    return {'W': w.format(**dict(f, front=r['front']))+END, 'WF': WF.format(**f)+STYLE+'\nBackground: fully transparent.\n', 'WB': WB.format(out=out, **f)+STYLE+'\n'}
+    return {'W': w.format(**dict(f, front=r['front']))+END, 'R': R.format(**dict(f, front=r['front']))+END, 'WF': WF.format(**f)+STYLE+'\nBackground: fully transparent.\n', 'WB': WB.format(out=out, **f)+STYLE+'\n'}
 SEASON = '\n- It is {s}: {w}.'
 YEAR = {'spring': 'young green shoots, blossom on the trees, spring flowers', 'summer': 'everything is green and in full flower', 'autumn': 'ripe crops, orange and red leaves, warm low light',
         'winter': 'bare branches, crops at rest, snow on the ground outdoors. The room itself, under its roof, is dry and free of snow'}
