@@ -7,7 +7,7 @@ KEEP = "The attached picture shows one hidden stranger at the left of a wide she
 HID = "Each is a grown adult of the same sturdy build, wholly hidden: the hood as large as the stranger's, its opening dark and empty, no face, hair, skin or hand, nothing that tells a man from a woman."
 RANK = "From left to right they rise in rank, from poor to legendary, plain at first glance: the stuff and the work grow richer, never the size."
 STYLE = "Style: a few big calm shapes, solid near-black outlines, thickest round the outer silhouette, simple cel shading, muted natural colours. Real, worn and serious, no clutter."
-BACK = "Background: solid uniform vivid magenta #FF00FF everywhere, free between the figures, no shadow on the ground, no letters. No magenta on any thing."
+BACK = "Background: solid uniform vivid magenta #FF00FF everywhere, free between the figures, no shadow on the ground, no letters. No magenta on any thing; any glow stays inside a thing's own outline."
 HEM = "a narrow band of flat vivid blue #0050FF, a blue used nowhere else"
 def lines(k, v, f): return '\n'.join(f"{i}. {f(E[f'{slug(k)}-{n}-{v}'])}." for i, n in enumerate((2, 3, 4, 5), 1))
 def slug(k): return k.lower().replace(' ', '-')

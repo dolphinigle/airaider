@@ -150,7 +150,7 @@ Round 37 with 24 recruits and 16 captives together, by stars (point 2323). **Ver
 
 ## Round 39: a marker for each kind
 
-Point 2325: a band at the row's left with crossed swords on gold (recruit) or prison bars on steel (captive), the same on a named plate under the big picture and on the filter buttons; the face's frame carries the rarity. Shackles were tried first: Haiku read them as "three linked rings". **Verdict: waiting on the designer.** Checks: `node frames39.cjs <out> look` and `play`.
+Point 2325: a band at the row's left with crossed swords on gold (recruit) or cuffs on steel (captive), the same on a named plate under the big picture and on the filter buttons; the face's frame carries the rarity. Closed rings read as "three linked rings" and plain bars as "III" to Haiku; of five more shown to it unnamed, open cuffs were read at once. **Verdict: waiting on the designer.** Checks: `node frames39.cjs <out> look` and `play`.
 
 ## Handover: the opening mock
 

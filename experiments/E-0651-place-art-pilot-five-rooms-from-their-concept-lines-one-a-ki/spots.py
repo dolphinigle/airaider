@@ -3,7 +3,7 @@ It never gives coordinates (its own were off: "open floor" on a bookshelf): numb
 No drawing: it reads a finished empty room beside the same room with one sprite at full size.   python3 spots.py [room ...]  -> raw/places/spots/<room>.json, raw/shown/spots/<room>.jpg"""
 import sys, json, numpy as np, re, io, os, base64, shutil, subprocess, tempfile, statistics as S, itertools, place as P, land
 from concurrent.futures import ThreadPoolExecutor; from PIL import Image, ImageDraw, ImageFilter, ImageFont
-RAW = P.RAW; I, L, R_, A, B = P.IDLE, P.LEISURE, P.REST, P.WORK_A, P.WORK_B
+RAW = P.RAW; SAD = 1; I, L, R_, A, B = P.IDLE, P.LEISURE, P.REST, P.WORK_A, P.WORK_B
 VISIT = 'a mercenary on a break, looking around, not working'
 # room: (picture, full size % at the front line, what it is, [(role, what they do here, sprite, frame)], the spare points' role)
 ROOMS = {
@@ -17,9 +17,10 @@ ROOMS = {
  'bathhouse': ('bathhouse-T2k-X', None, 'bathhouse', [('Attendant', 'looks after the bath and the towels', 'catkin-woman--alchemy-1', A), ('Bather 1', 'a mercenary enjoying the bath', 'northerner-man--fae-1', L), ('Bather 2', 'a mercenary enjoying the bath', 'elf-man--mining-4', L)]),
  'dormitory': ('dormitory-T2-X', 48, 'dormitory', [('Maid', 'keeps the beds and linen', 'southerner-woman--cooking-4', A)]+[(f'Sleeper {i+1}', 'a mercenary resting by a bed', u, R_) for i, u in enumerate(('northerner-man--fae-1', 'wolfkin-woman--two-handed-heavy-4', 'elf-man--mining-4', 'orc-woman--mining-2'))]),
  'kitchen': ('kitchen-T2k-X', None, 'kitchen', [(f'Cook {i+1}', 'cooks: at the stove, a table, a pot or the stores', u, f) for i, (u, f) in enumerate((('easterner-man--cooking-5', A), ('southerner-woman--cooking-4', B), ('orc-man--cooking-5', A), ('easterner-woman--thrall-cooking-2', B), ('northerner-woman--thrall-cooking-2', A)))]),
- 'tavern': ('tavern-T3e4', 48, 'tavern', [('Barkeep', 'serves behind the bar', 'southerner-man--negotiation-5', A), ('Off duty 1', 'a mercenary relaxing here', 'orc-woman--mining-2', L), ('Off duty 2', 'a mercenary relaxing here', 'northerner-man--fae-1', L)]),
- 'torture-chamber': ('torture-chamber-T4e1', 48, 'torture chamber', [(f'Torturer {i+1}', 'at work with one of the things of this room', u, f) for i, (u, f) in enumerate((('orc-man--intimidation-3', A), ('wolfkin-woman--intimidation-3', B), ('elf-man--intimidation-8', A), ('dragonkin-woman--intimidation-3', B), ('southerner-man--intimidation-7', A)))]),
- 'handlers-hall': ('handlers-hall-T3e1', 48, "hall where captives are trained and sold", [('Handler 1', 'keeps the ledger at the desk', 'northerner-woman--intimidation-3', A), ('Handler 2', 'readies the restraints', 'wolfkin-man--intimidation-7', B), ('Handler 3', 'watches over the captives', 'easterner-woman--intimidation-7', A), ('Captive 1', 'on display to be sold', 'elf-woman--thrall-lore-3', I), ('Captive 2', 'on display to be sold', 'orc-man--thrall-mining-4', I)]),
+ 'tavern': ('tavern-T3f1', 48, 'tavern', [('Barkeep', 'serves behind the bar', 'southerner-man--negotiation-5', A), ('Off duty 1', 'a mercenary relaxing here', 'orc-woman--mining-2', L), ('Off duty 2', 'a mercenary relaxing here', 'northerner-man--fae-1', L)]),
+ 'tavern-2': ('tavern-T3f2', 48, 'tavern', [('Barkeep', 'serves behind the bar', 'southerner-man--negotiation-5', A), ('Off duty 1', 'a mercenary relaxing here', 'orc-woman--mining-2', L), ('Off duty 2', 'a mercenary relaxing here', 'northerner-man--fae-1', L)]),
+ 'torture-chamber': ('torture-chamber-T4f2', 48, 'torture chamber', [(f'Torturer {i+1}', 'at work with one of the things of this room', u, f) for i, (u, f) in enumerate((('westerner-man--intimidation-2', B), ('elf-woman--intimidation-7', A), ('elf-man--intimidation-8', A), ('orc-man--intimidation-3', B), ('dragonkin-man--intimidation-4', A)))]),
+ 'handlers-hall': ('handlers-hall-T3f2', 48, "hall where captives are trained and sold", [('Handler 1', 'keeps the ledger at the desk', 'northerner-man--intimidation-5', B), ('Handler 2', 'readies the restraints', 'wolfkin-man--intimidation-7', B), ('Handler 3', 'watches over the captives', 'easterner-woman--intimidation-7', A), ('Captive 1', 'on display to be sold', 'elf-woman--thrall-lore-3', SAD), ('Captive 2', 'on display to be sold', 'orc-man--thrall-mining-4', SAD)]),
 }
 FLOOR = """Numbered dots are drawn on this picture of a game room, seen from the front. Which dots lie on OPEN FLOOR, where a person could put their feet? Look at each dot in turn. A dot on a shelf, a cupboard, a table, a bed, a tub, a basket, water, a wall or any other thing is not open floor, not even its lowest edge. A rug is open floor.
 Answer with one JSON object only: {"dots":{"1":"floor, or the thing under it", ... every dot}}"""
@@ -35,17 +36,21 @@ Answer with one JSON object only: {{"people":[{{"who":"the role exactly as liste
 FRONT = {'bathhouse': ' The bath stands in front of the dots behind it: the bathers take those, and are seen from the waist up over it.'}
 SIZE = """A {what} in a side-view game, with {n} of our people standing in it, all drawn at full size. From left to right: {who}. For each one, look at the things beside them at the same depth: do they fit, or should they be a little smaller there? Most should stay at 100; someone standing farther back than the others may need less. Small differences do not matter.
 Answer with one JSON object only: {{"people":[{{"who":"the role exactly as listed","beside":"what you compared them with","size":100 or the smaller percent}}]}}"""
+LIGHT = {'tavern': ((.16, .2, .42), (1, .9, .76)), 'tavern-2': ((.16, .2, .42), (1, .9, .76)), 'torture-chamber': ((.10, .10, .16), (.86, .68, .64)), 'handlers-hall': ((.62, .66, .72), (.74, .78, .86))}   # a room with a mood: what the outdoors through its windows, and the people in it, are multiplied by
+def tint(im, c): a = np.asarray(im.convert('RGBA')).astype(float); a[..., :3] *= c; return Image.fromarray(a.clip(0, 255).astype('uint8'), 'RGBA')
 def room(k):
-    f = ROOMS[k][0]; im = land.behind(f, 'plains', 2, 1, None, 700) if f.endswith(('b2', 'c1', 'c2', 'c3', 'd1', 'd2', 'e1', 'e4')) else Image.open(RAW/f'pics/rooms/{f}.png'); im = im.convert('RGBA').resize((1672, 941), Image.LANCZOS)
+    f = ROOMS[k][0]; im = land.behind(f, 'plains', 2, 1, None, 700) if f.endswith(('b2', 'c1', 'c2', 'c3', 'd1', 'd2', 'e1', 'f1', 'f2')) else Image.open(RAW/f'pics/rooms/{f}.png'); im = im.convert('RGBA').resize((1672, 941), Image.LANCZOS)
+    if k in LIGHT:   # the window's outdoors darkened to the mood, where the drawing was magenta
+        o = np.asarray(Image.open(RAW/f'pics/rooms/{f}.png').convert('RGB').resize((1672, 941), Image.LANCZOS)).astype(int); m = ((o[..., 0]-o[..., 1] > 90) & (o[..., 2]-o[..., 1] > 90)); im = Image.composite(tint(im, LIGHT[k][0]), im, Image.fromarray((m*255).astype('uint8')))
     fp = RAW/f'pics/rooms/{f}-front.png'; return im, P.lift(Image.open(fp)).resize(im.size, Image.LANCZOS) if fp.exists() else None
-BEHIND = {'tavern': 'Barkeep'}   # who stands behind the room's one foreground: the concept says it, code finds the point (Haiku cannot point at a floor it cannot see)
+BEHIND = {'tavern': 'Barkeep', 'tavern-2': 'Barkeep'}   # who stands behind the room's one foreground: the concept says it, code finds the point (Haiku cannot point at a floor it cannot see)
 def behind(k):   # in the middle of the foreground, its top edge at the person's waist
     f = np.asarray(room(k)[1])[..., 3] > 128; xs = np.where(f.any(0))[0]; a, b = np.percentile(np.where(f)[1], (5, 95)); x = (a+b)/2; top = np.median([np.where(f[:, c])[0].min() for c in range(int(a), int(b), 8) if f[:, c].any()]); return round(float(x)/16.72, 1), round(float(top)/9.41+full(k)*.45, 1)
 def full(k):   # full size = a person at the front line, feet at 84
     if ROOMS[k][1]: return ROOMS[k][1]
     m, c = json.loads((RAW/f'places/rooms/{ROOMS[k][0].removesuffix("-X")}-W.json').read_text())['line']; return m*84+c
-def paste(im, u, n, x, y, h):
-    i = P.frame(u, I).getbbox(); f = P.frame(u, n); f = f.crop(f.getbbox()); s = h*9.41/(i[3]-i[1]); f = f.resize((round(f.width*s), round(f.height*s)), Image.LANCZOS); X, Y = x*16.72, y*9.41
+def paste(im, u, n, x, y, h, light=(1, 1, 1)):
+    i = P.frame(u, I).getbbox(); f = tint(P.frame(u, n), light); f = f.crop(f.getbbox()); s = h*9.41/(i[3]-i[1]); f = f.resize((round(f.width*s), round(f.height*s)), Image.LANCZOS); X, Y = x*16.72, y*9.41
     if x > 55 and n != I: f = f.transpose(Image.FLIP_LEFT_RIGHT)
     sh = Image.new('RGBA', im.size); r = f.width*.36; ImageDraw.Draw(sh).ellipse([X-r, Y-r*.16, X+r, Y+r*.16], fill=(0, 0, 0, 95)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(4))); t = Image.new('RGBA', im.size); t.paste(f, (round(X-f.width/2), round(Y-f.height))); im.alpha_composite(t)
 def ask(ims, q):
@@ -99,7 +104,7 @@ def one(k):
     j = json.loads(f.read_text()); j.update(chosen=P_, sizes=Z); f.write_text(json.dumps(j, indent=1)); stage(k).convert('RGB').save(RAW/f'shown/spots/{k}.jpg', quality=90); return k, F, len(ok), len(D), P_, Z
 def stage(k):
     im, front = room(k); j = json.loads((RAW/f'places/spots/{k}.json').read_text())
-    for q, (_, _, u, n) in sorted(zip(j['chosen'], ROOMS[k][3]), key=lambda t: t[0]['y']): paste(im, u, n, q['x'], q['y'], j['full']*q['size']/100)
+    for q, (_, _, u, n) in sorted(zip(j['chosen'], ROOMS[k][3]), key=lambda t: t[0]['y']): paste(im, u, n, q['x'], q['y'], j['full']*q['size']/100, LIGHT.get(k, (0, (1, 1, 1)))[1])
     front and im.alpha_composite(front); return im
 if __name__ == '__main__':
     for k in sys.argv[1:] or ROOMS:

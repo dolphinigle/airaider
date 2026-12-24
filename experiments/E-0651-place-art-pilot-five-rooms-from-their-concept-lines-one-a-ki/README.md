@@ -192,6 +192,8 @@ All eight have a ceiling, 10 to 25% of the picture by Haiku: the prompt asked fo
 
 **Round 25, Tavern, Torture Chamber, Handlers' Hall** (point 2322): the designer took Library d2. Torture Chamber IV and Handlers' Hall III: one drawing each, all ten feet points right at the first try, everyone at full size, no ceiling, no gore. The Tavern took four drawings: "a low taproom", then "high walls", then "that wall alone fills the top edge" all came back with ceiling beams; "a back wall stacked with huge casks, row over row, to the very top edge" did not. Its counter was lifted twice (the first lift took the arch and the hanging hams too). Haiku shrank the barkeep to 80% because the counter hides him; he now keeps full size and shows from the chest up.
 
+**Round 26, a mood for each room** (point 2328; `mood.py`): the designer found the Tavern, Torture Chamber and Handlers' Hall nothing like what they are. Six drawings, each room with the fort picture as a source of stone and timber only (f1) and without it (f2). Haiku, not told what they are, with fright 0 to 10: Torture Chamber 6 before, 8 and 8; Handlers' Hall 4 before, 6 and 5; Tavern cosy 8 before, 7 and 8 empty, 9 and 9 with its people. f1 brought ceiling beams back in both dungeons, f2 in none, so f2 is shown there; both Taverns are shown. Torturers recast to grim work poses (an axe thumped down, a raised crop, a catch-pole, a whisper, a club), since the first cast had a honey cake and a hug. Windows darkened to the mood, people tinted to the room's light.
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict
