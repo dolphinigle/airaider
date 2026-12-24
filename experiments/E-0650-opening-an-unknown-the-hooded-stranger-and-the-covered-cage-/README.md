@@ -93,6 +93,7 @@ Asked for in point 2310: every skill shown; below 4 stars a small plate (name, s
 - **The mock:** `mock/mix.js`. Five recruits, three captives (two caged, one tied), two relics (veiled, wrapped). All below 4 stars burst at once, then the 4 and 5 stars one by one with their card. The buttons open the accepted Dormitory and Prison screens as pictures.
 - **Sizes:** most mercs have 3 or 4 starred skills (mercs.md), so a plate holds four icons of 42 px with a gold number, at 292 px spacing; back plates above the heads, front plates under the feet, so none covers a face or feet.
 - **Drawn as round 33:** `frames34.cjs <out> <a|b|c>` (layouts and checks in three parts, about 25 s together), `compose34.py`, `drawall.sh jobs34.txt` (about 2 to 3 minutes for six).
+- **Checked** (Haiku, on enlarged crops): names, stars, numbers and people right in all six but one: in `c34-before` the cage at the front right has 3 stars instead of 4; mend it when the final is drawn.
 - **Open:** the Dormitory screen has no place for recruits waiting to be hired; the Prison has its strip of pens.
 
 ## Handover: the opening mock
