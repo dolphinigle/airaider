@@ -1,0 +1,74 @@
+building	slots	who	pose
+Gate	3	the quest's squad coming home; newcomers walk in too	walk
+Library	1	Librarian	work
+Library	1	merc visiting on a break	idle
+Colosseum	1	Gladiator	wind-up, attack
+Colosseum	1	merc visiting on a break	idle
+Salon	1	Courtier	work
+Salon	1	merc visiting on a break	idle
+Tournament Grounds	1	Marksman	wind-up, attack
+Tournament Grounds	1	merc visiting on a break	idle
+Museum	1	Archaeologist	work
+Museum	1	merc visiting on a break	idle
+Garden	1	Gardener	work
+Garden	1	merc visiting on a break	idle
+Zoo	1	Keeper	work
+Zoo	1	merc visiting on a break	idle
+Guild Hall	1	Steward	work
+Guild Hall	1	merc visiting on a break	idle
+Armory	1	Quartermaster	work
+Armory	1	merc visiting on a break	idle
+Port	1	Shipwright	work
+Port	1	merc visiting on a break	idle
+Farm	5	Farmers	work
+Pasture	5	Herders	work
+Hunter's Lodge	5	Hunters	work
+Work Yard	5	Laborers	work
+Mine	5	Miners	work
+Workshop	5	Carpenters	work
+Tailor	5	Tailors	work
+Smithy	5	Smiths	work
+Alchemy Lab	5	Alchemists	work
+Apothecary	5	Apothecaries	work
+Kitchen	5	Cooks	work
+Brewery	5	Brewers	work
+Shrine	5	Priests	work
+Mage Tower	5	Mages	work
+Scriptorium	5	Scribes	work
+Atelier	5	Artists	work
+Mess Hall	1	Server	work
+Mess Hall	2	mercs off duty	leisure
+Tavern	1	Barkeep	work
+Tavern	2	mercs off duty	leisure
+Bathhouse	1	Attendant	work
+Bathhouse	2	mercs off duty	leisure
+Laundry	1	Launderer	work
+Laundry	2	mercs off duty	leisure
+Infirmary	1	Doctor	work
+Infirmary	2	Patients	rest
+Common Room	1	Entertainer	work
+Common Room	2	mercs off duty	leisure
+Dormitory	1	Maid	work
+Dormitory	4	mercs off duty	rest
+Prison	4	thralls off duty	rest
+Torture Chamber	3	Torturers	work
+Pillory Hall	3	Punishers	wind-up, attack
+Watchtower	3	Overseers	wind-up, attack
+Thrall Mess	2	thralls off duty	leisure
+Discipline Yard	2	thralls off duty	idle
+Captive Yard	2	thralls off duty	idle
+Captive Market	5	Traffickers	work
+Broker's Hall	3	Handlers	work
+Broker's Hall	2	captives being sold	idle
+War Room	3	the quest's squad before it leaves	idle
+Arsenal	1	spare, nobody yet	
+Inn	5	Recruiters	work
+Reliquary	1	spare, nobody yet	
+Training Ground	2	Trainers	wind-up, attack
+Training Ground	1	merc in training	wind-up, attack
+Training Pit	2	Trainers	work
+Training Pit	1	thrall or captive in training	changes: surprised, rest, work, angry, idle
+Market	2	travelling traders, in later events	idle, talk
+Contracts Office	2	mercs being loaned	idle
+Warehouse	1	spare, nobody yet	
+Embassy	5	Envoys	work

@@ -17,7 +17,8 @@ The designer wants a system, a table and a core document for building and locati
 ## Setup
 
 - `buildings.tsv`: the source, written in one pass by the session (Opus) after reading the ledger's 53 buildings, places.md's fort rooms and the accepted pictures (which the designer let this session look at).
-- `build.py`: writes the table into `docs/design/place-art.md` and the reading page `raw/page.html` (from `page.src.html`). Page: https://claude.ai/artifact/1ojtRVYEQ2LSqnvftK9zN4
+- `slots.tsv`: who stands in each room, how many, and in which sprite pose; the designer asked for it as its own table (2026-12-24: "create table pls with the slots as well as what occupies that slots" / "and what pose they are using").
+- `build.py`: writes both tables into `docs/design/place-art.md` and the reading page `raw/page.html` (from `page.src.html`). Page: https://claude.ai/artifact/1ojtRVYEQ2LSqnvftK9zN4
 - Lessons used: no wall colours or palettes a room (E-0605, E-0606; pts 1861, 1877); the worker's props in the sprite (pt 1835), the same kind of thing still welcome in the room as decoration (pt 2223).
 
 ## Result

@@ -21,9 +21,18 @@ section:nth-of-type(odd){background:var(--deep)}
 article img{display:block;width:100%;height:auto;border-radius:4px;margin-bottom:10px}
 .n{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px;margin-bottom:4px}small{color:var(--roof);font-size:14px}
 .t{color:var(--mut);margin-top:4px}.w{margin-top:4px;font-size:15px;color:var(--mut);font-style:italic}
+.tabs{display:flex;gap:8px;margin-top:20px}.tabs button{font:700 17px "Alegreya Sans",Candara,sans-serif;min-height:44px;padding:8px 18px;border:2px solid var(--roof);border-radius:4px;background:none;color:var(--ink);cursor:pointer}.tabs button[aria-selected=true]{background:var(--roof);color:#23120a}.tabs button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+[hidden]{display:none!important}
+table{border-collapse:collapse;width:100%;max-width:980px;margin-top:18px}th,td{text-align:left;vertical-align:top;padding:7px 12px 7px 0}thead th{color:var(--mut);font-weight:500}
+.k th{font:700 26px Alegreya,Georgia,serif;color:var(--roof);padding-top:26px}.f0 th,.f0 td{border-top:1px solid #34466b}.c{font-weight:700;font-variant-numeric:tabular-nums}
+@media(max-width:560px){table{font-size:15px}th,td{padding-right:8px}}
 </style></head><body>
 <img class="hero" src="{{HERO}}" alt="The accepted concept painting of the fort at tier 3, every room open to view">
-<header class="band"><h1>Fort building concepts</h1><p class="lead">One line for each of the 53 buildings, to read side by side. All are first drafts. Look for two rooms that feel like the same room, and for any that feel forced.</p></header>
+<header class="band"><h1>Fort building concepts</h1><p class="lead">One line for each of the 53 buildings, to read side by side. All are first drafts. Look for two rooms that feel like the same room, and for any that feel forced.</p>
+<div class="tabs" role="tablist"><button role="tab" id="t-slots" aria-controls="slots" aria-selected="true">Slots and poses</button><button role="tab" id="t-rooms" aria-controls="rooms" aria-selected="false">Room concepts</button></div></header>
+<div id="slots" role="tabpanel" aria-labelledby="t-slots"><section class="band"><h2>Slots and poses</h2><p class="f">The most people each room is drawn for, who they are and the sprite pose they use. Five is the most a room holds. A worker away on a quest, or on a break, leaves the place empty.</p>
+<table><thead><tr><th scope="col">Building</th><th scope="col">Slots</th><th scope="col">Who</th><th scope="col">Pose</th></tr></thead>{{SLOTS}}</table></section></div>
+<div id="rooms" role="tabpanel" aria-labelledby="t-rooms" hidden>
 <nav aria-label="Kinds of building"><a href="#rules">Rules</a>{{NAV}}</nav>
 <section id="rules" class="band"><h2>The rules</h2><ol>
 <li><b>The space first, then the furniture.</b> A tunnel, a barn, a ward, a tower top.</li>
@@ -35,4 +44,9 @@ article img{display:block;width:100%;height:auto;border-radius:4px;margin-bottom
 <li><b>One seamless facade.</b> The whole fort shares it, in the materials of the Gate's tier, and every bay joins the next. A building's kind shows only in swapped details, such as decorative pillars for Prestige.</li>
 </ol></section>
 {{SECS}}
+</div>
+<script>
+const T=['slots','rooms'],show=n=>T.forEach(k=>{document.getElementById(k).hidden=k!==n;document.getElementById('t-'+k).setAttribute('aria-selected',k===n)});
+T.forEach(k=>document.getElementById('t-'+k).addEventListener('click',()=>show(k)));
+</script>
 </body></html>

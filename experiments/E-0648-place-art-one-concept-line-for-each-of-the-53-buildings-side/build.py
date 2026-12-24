@@ -1,8 +1,13 @@
-"""Builds the building table into docs/design/place-art.md (between its markers) and the reading page raw/page.html, from buildings.tsv."""
+"""Builds the building table into docs/design/place-art.md (between its markers) and the reading page raw/page.html, from buildings.tsv (the rooms) and slots.tsv (who stands in them, in which pose)."""
 import csv, io, base64, html, pathlib
 from PIL import Image
 H = pathlib.Path(__file__).resolve().parent; R = H.parents[1]; IMG = R/'docs/img/concept-art/hold'
 rows = list(csv.DictReader(open(H/'buildings.tsv'), delimiter='\t'))
+SL = {}
+for x in csv.DictReader(open(H/'slots.tsv'), delimiter='\t'): SL.setdefault(x['building'], []).append(x)
+total = lambda b: sum(int(x['slots']) for x in SL[b])
+assert set(SL) == {r['building'] for r in rows} and max(map(total, SL)) <= 5
+for r in rows: r['workers'] = '; '.join(f"{x['slots']} {x['who']}"+(f" ({x['pose']})" if x['pose'] else '') for x in SL[r['building']])
 KINDS = ['Prestige', 'Gatherers', 'Workshops', 'Morale', 'Captives', 'Quest and other']
 FACADE = {'Prestige': 'Decorative carved pillars, a small ornament over the arch.', 'Gatherers': 'Plain posts wound with climbing plants, a tool or two hung on them.', 'Workshops': 'Iron-strapped pillars, a hoist hook, a hanging picture sign.', 'Morale': 'Flower boxes and lanterns on the pillars.', 'Captives': 'Iron-studded pillars with rings and a hanging chain.', 'Quest and other': 'Plain pillars with a shield or weapons hung on them.'}  # small alternates on the one shared facade, never a facade of its own
 SAME = {'Gate', 'Farm', 'Museum', 'Smithy', "Broker's Hall", 'Scriptorium', 'Thrall Mess'}  # accepted room kept as drawn; the other accepted ones get a new space here
@@ -20,6 +25,9 @@ for k in KINDS:
         if r['kind'] == k: md.append(f"| **{r['building']}**{' ('+mark(r)+')' if mark(r) else ''} | {r['space']} | {r['things']} | {r['workers']} | {r['sprite']} |")
 doc = R/'docs/design/place-art.md'; t = doc.read_text(); a, b = '<!-- table:start -->', '<!-- table:end -->'
 doc.write_text(t[:t.index(a)+len(a)]+'\n'+'\n'.join(md)+'\n'+t[t.index(b):])
+st = ['| Building | Slots | Who | Pose |', '|---|---|---|---|']+[f"| {'**'+x['building']+'**' if i == 0 else ''} | {x['slots']} | {x['who']} | {x['pose'] or 'none'} |" for k in KINDS for r in rows if r['kind'] == k for i, x in enumerate(SL[r['building']])]
+t = doc.read_text(); a, b = '<!-- slots:start -->', '<!-- slots:end -->'
+doc.write_text(t[:t.index(a)+len(a)]+'\n'+'\n'.join(st)+'\n'+t[t.index(b):])
 # the reading page
 e = html.escape
 def row(r):
@@ -27,5 +35,6 @@ def row(r):
     m = f'<small>{e(mark(r)).capitalize()}</small>' if mark(r) else ''
     return f'<article id="{e(r["building"]).lower().replace(" ","-").replace("&#x27;","")}">{pic}<div class="n"><h3>{e(r["building"])}</h3>{m}</div><p class="s"><b>{e(r["space"][0].upper()+r["space"][1:])}.</b></p><p class="t">{e(r["things"][0].upper()+r["things"][1:])}.</p><p class="w">Who stands there: {e(r["workers"])}. Sprite: {e(r["sprite"])}</p></article>'
 secs = ''.join(f'<section id="{k.split()[0].lower()}" class="band"><h2>{k} <span>{sum(r["kind"]==k for r in rows)}</span></h2><p class="f"><b>Facade details.</b> {e(FACADE[k])}</p><div class="g">{"".join(row(r) for r in rows if r["kind"]==k)}</div></section>' for k in KINDS)
-page = (H/'page.src.html').read_text().replace('{{HERO}}', uri(IMG/'final/mixed-T3.jpg', 1500, 82)).replace('{{SECS}}', secs).replace('{{NAV}}', ''.join(f'<a href="#{k.split()[0].lower()}">{k}</a>' for k in KINDS))
+slots = ''.join(f'<tbody><tr class="k"><th colspan="4" scope="rowgroup">{k}</th></tr>'+''.join('<tr'+(' class="f0"' if i == 0 else '')+'>'+(f'<th scope="row" rowspan="{len(SL[r["building"]])}">{e(r["building"])}</th>' if i == 0 else '')+f'<td class="c">{x["slots"]}</td><td>{e(x["who"][0].upper()+x["who"][1:])}</td><td class="p">{e(x["pose"] or "none")}</td></tr>' for r in rows if r["kind"] == k for i, x in enumerate(SL[r["building"]]))+'</tbody>' for k in KINDS)
+page = (H/'page.src.html').read_text().replace('{{HERO}}', uri(IMG/'final/mixed-T3.jpg', 1500, 82)).replace('{{SECS}}', secs).replace('{{SLOTS}}', slots).replace('{{NAV}}', ''.join(f'<a href="#{k.split()[0].lower()}">{k}</a>' for k in KINDS))
 (H/'raw').mkdir(exist_ok=True); (H/'raw/page.html').write_text(page); print(len(rows), 'rows;', len(page)//1024, 'KB')
