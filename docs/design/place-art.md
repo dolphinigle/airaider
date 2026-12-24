@@ -26,11 +26,13 @@ Taken from the base screen's own rules in v5 (`v5/src/web/hold/life.ts`) and the
 | Room | Who | Pose |
 |---|---|---|
 | Gatherers, Workshops, Inn, Embassy, Captive Market | the workers, up to 5 (pt 2198) | work |
-| Morale | 1 worker, and 1 or 2 morale places for mercs off duty or on a break (pt 2222) | work; leisure (the Dormitory: rest) |
+| Morale | 1 worker, and 1 or 2 morale places for mercs off duty or on a break (pt 2222) | work; leisure |
+| Dormitory | 1 Maid, and up to 4 mercs, as many as it houses (pt 2224) | work; rest |
 | Infirmary | 1 Doctor, up to 2 Patients (pt 1160) | work; rest |
 | Prestige | 1 worker, and 1 merc visiting on a break | work; idle |
 | Torture Chamber, Pillory Hall, Watchtower | up to 3 workers; any more stand right behind a thrall in that thrall's room (pts 1448, 1786), so a room with a thrall in it may hold a pair | work; the Hall and the Watchtower also wind-up and attack (pt 2121) |
-| Prison, Thrall Mess, Discipline Yard, Captive Yard | thralls off duty or on a break, 1 or 2 (*the number Claude's*; pts 1085, 1875) | rest in the Prison, leisure in the Mess, idle in the yards |
+| Prison | up to 4 thralls off duty, as many as it houses (pt 2224) | rest |
+| Thrall Mess, Discipline Yard, Captive Yard | thralls off duty or on a break, 1 or 2 (*the number Claude's*; pts 1085, 1875) | leisure in the Mess, idle in the yards |
 | Broker's Hall | up to 3 Handlers, and the captive being sold (pt 2221) | work; idle |
 | War Room | the quest's squad, up to 3, thralls among them (pt 2221) | idle |
 | Contracts Office | the mercs being loaned, up to 2 (pt 2221; they waited at the Gate, pt 1177) | idle |
@@ -121,13 +123,13 @@ Built from `buildings.tsv` by E-0648 `build.py`: edit the source, never this tab
 | **Laundry** | a paved wash court with a stone channel | sheets hung in rows, one behind the other, a big water wheel, washing basins, baskets, pressed shirts | 1 Launderer, 1 or 2 mercs at leisure | a washtub and board; the resting mercs' own things |
 | **Infirmary** | a long ward, beds in a row down to a tall window | the row of white-curtained beds, folding screens, a medicine cabinet, a wash stand | 1 Doctor, up to 2 Patients resting | a stool and tray of bandages |
 | **Common Room** | a lounge with cushioned steps curving round the back | a round fire pit under a copper hood in the middle, floor cushions, bookshelves, game boards, water pipes | 1 Entertainer, 1 or 2 mercs at leisure | a lute and stool, a juggler's balls; the resting mercs' own things |
-| **Dormitory** (accepted picture, new space) | an attic room under sloping beams | bunks built into the walls like ship's berths, patched quilts, a wardrobe, coats on pegs, a braided rug | 1 Maid, 1 or 2 mercs resting | a blanket to shake out; the resting mercs' own things |
+| **Dormitory** (accepted picture, new space) | an attic room under sloping beams | bunks built into the walls like ship's berths, patched quilts, a wardrobe, coats on pegs, a braided rug | 1 Maid, up to 4 mercs resting | a blanket to shake out; the resting mercs' own things |
 
 #### Captives
 
 | Building | The space | Its things | Who stands there | What the worker's sprite brings |
 |---|---|---|---|---|
-| **Prison** (accepted picture, new space) | a cell block with a second row of cells above | the barred fronts, straw behind them, an iron stair, a wall of keys, torches, a drain | 1 or 2 thralls resting, off duty | their own blanket or pack |
+| **Prison** (accepted picture, new space) | a cell block with a second row of cells above | the barred fronts, straw behind them, an iron stair, a wall of keys, torches, a drain | up to 4 thralls resting, off duty | their own blanket or pack |
 | **Torture Chamber** (accepted picture, new space) | a round stone vault | a glowing coal pit in the middle under a ring of hanging chains, a rack, an iron cage, hung tools, a heavy bolted door | up to 3 Torturers; any more stand behind a thrall in its own room | a small brazier with irons |
 | **Pillory Hall** | a stepped platform in a bare stone hall | a line of pillories along the top step, barred windows, a judge's bench, club racks, iron rings | up to 3 Punishers, in the attack poses; any more stand behind a thrall in its own room | a pillory with a silhouette in it |
 | **Watchtower** | the top of a tower, open between the battlements | the signal fire in its iron basket, the yard far below, a horn, arrow racks, a trapdoor | up to 3 Overseers, in the attack poses; any more stand behind a thrall in its own room | a bow drawn over the wall |
