@@ -160,6 +160,16 @@ The Gate as the place for openings was dropped (point 2252); its accepted pictur
 - **The Prison is not from the short prompt.** That one first left the bars out, then drew them so dense that they covered a quarter of every head. The one shown is round 16's room painted again with no list of front pieces (bars over 0 to 3% of each head).
 - Haiku on the six staged rooms: no face covered, sizes right, nothing doubled; the backgrounds have no person left. The Apothecary's blue potion stands awkwardly in front of the cat-girl's legs.
 
+**Round 18, the top beam, the corridor, one painting** (point 2294; `one.sh`, `corridor.py`, `first-prison.py`).
+
+- **Repainting is what spoiled the Prison.** Haiku, asked for the better prison with the first one above or below: the first (round 8's one cell) won all 7 times, against the page's and six new ones.
+- **Beam added by one more repaint** (`beam.sh`): right beam, things hung from it, but teacups, inkpots and cutting boards on the floor. Dropped.
+- **One painting from the text** (ONE in `room.py`): with "a wide side-view" the people came at 58 to 82% of the target; with "close up: a person in it is half as tall as the picture, and the ceiling is low above them" at 82 to 102% in 12 tries. Used: Garden 92, Kitchen 94, Library 92, Laundry 90, Apothecary 102.
+- The size guide's own pouch and pickaxe got into the front layers; "with everything they hold, wear or carry" is in the prompts now. The Laundry's layers were redrawn with it, and Haiku still lists a pouch there.
+- **Finest detail is lower than in round 17:** 9.3 to 11.6 against 13.4 to 17.2 for these five; the first Prison was not measured. Round 12's five were 8.1 to 13.0.
+- **Behind the real corridor:** the arch hides the beam's two corners, about half of it. The walker is the size of the people in the rooms. The T2 rooms stand behind T3 pieces; no T2 pieces exist.
+- **The first Prison's bars are close-set:** 0 to 21% of a head covered at the best places, and Haiku sees a bar on three of four faces. The new one (86% of the size) is no better, 6 to 30%.
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict

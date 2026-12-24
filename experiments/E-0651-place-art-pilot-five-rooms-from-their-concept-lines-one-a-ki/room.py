@@ -85,6 +85,33 @@ def free(b, t):
     r = ROWS[b]; n = 'the '+b.lower(); out = OUT_G.format(own=OWN[b]) if b in OWN else OUT
     return {'W': FREE.format(name=n)+END, 'WF': WFREE+STYLE+'\nBackground: fully transparent.\n', 'WB': WBFREE.format(out=out)+STYLE+'\n'}
 def short(b, t): r = ROWS[b]; return SHORT.format(name='The '+b.lower(), space=r['space'], tier=TIER[t])+STYLE+' The things in the room are colourful. No text, letters or numbers anywhere.\n'
+# the top beam (the designer: "make the room has small UPPER borders, like wooden beam or something. then the foregrounds are only those hanging from it, or in front of the floor")
+BEAM = """The attached picture is a room of a 2D side-view game, {name}, with three grown-ups standing in it. Paint the same picture again, crisp and finely detailed, with a new foreground. Everything now nearer to the viewer than the people is gone. Instead:
+- {beam} runs straight across the whole top edge, nearest the viewer, and a few things of this room hang from it, above the people's heads.
+- A few things of this room stand on the floor in front, along the bottom edge.
+{more}Nothing else is in front of the people, and their faces are clear. The room and the three people stay exactly where they are, at exactly the same size: no zooming out.
+
+"""
+BEAMS = {1: 'A slim beam of rough timber', 2: 'A slim, well-made wooden beam', 3: 'A slim beam of dark wood with iron fittings', 4: 'A slim beam of carved wood with gold trim'}
+def beam(b, t):
+    n = 'the '+b.lower(); out = OUT_G.format(own=OWN[b]) if b in OWN else OUT; pr = b == 'Prison'; bars = ', the iron bars' if pr else ''
+    wf = WFREE.replace('everything nearer to the viewer than the three people: along the bottom, at the sides, and hanging into the top, in', f'the beam along the top edge, the things hanging from it{bars}, and the things standing on the floor in front of the three people, in')
+    wb = WBFREE.replace('Its foreground is gone, everything nearer to the viewer than the people, along the bottom, at the sides and hanging into the top:', f'Its foreground is gone, the beam along the top edge, the things hanging from it{bars}, and the things on the floor in front of the people:')
+    wf = wf.replace('The people, the room behind them', 'The people with everything they hold, wear or carry, the room behind them'); wb = wb.replace('- The three people are gone:', '- The three people are gone, with everything they hold, wear or carry:')
+    assert wf != WFREE and wb != WBFREE and 'they hold' in wf and 'they hold' in wb
+    return {'W': BEAM.format(name=n, beam=BEAMS[t], more='- The iron bars stay, from the beam down to the floor, thin, with wide gaps, and the people behind them.\n' if pr else '')+END, 'WF': wf+STYLE+'\nBackground: fully transparent.\n', 'WB': wb.format(out=out)+STYLE+'\n'}
+# one painting, straight from the text, never cropped or painted again (the designer: "the first prison was good"); the front gives onto the corridor ("conceptualize how these rooms are connected to the corridor in front of them")
+ONE = """{name} in a fantasy mercenary company's fort: {space}; {tier}. A side-view game scene, seen straight on and close up, as if the front wall were taken away: a person in it is half as tall as the picture, and the ceiling is low above them.
+
+People walk past along a corridor just in front of the room and step straight in: the floor runs level and dry to the whole bottom edge. {beam} runs across the whole top edge, and a few of the room's things hang from it. {front}
+
+The first attached picture is the fort: match its materials. The second shows three of the company's people: they stand in the room exactly there, as large as that in the picture, and the room is built to fit them.
+
+"""
+OPEN = 'One or two big pieces of the room stand on the floor near the viewer, off to the sides, leaving the way in open.'
+BARS = 'Chains with manacles and a ring of big keys are what hangs there. From the beam down to a rail in the floor stands the closed row of iron bars with its locked door, and the people are in the cell behind it.'
+def one(b, t):
+    r = ROWS[b]; l = beam(b, t); return {'W': ONE.format(name='The '+b.lower(), space=r['space'].split(', seen through')[0], tier=TIER[t], beam=BEAMS[t], front=BARS if b == 'Prison' else OPEN)+STYLE+' The things in the room are colourful. No text, letters or numbers anywhere.\n', 'WF': l['WF'], 'WB': l['WB']}
 def seasons(b, t):  # each season's background, from the whole picture; '2' = the plain picture and winter, '4' = where plants or animals show. The front pieces stay the same
     p = prompts(b, t)['WB']; a = '\nEverything else stays exactly'; assert p.count(a) == 1
     return {f'WB-{s}': p.replace(a, SEASON.format(s=s, w=OPEN_WINTER if s == 'winter' and b in ('Guard Post', 'Discipline Yard', 'Thrall Yard') else YEAR[s])+a) for s in (('spring', 'summer', 'autumn', 'winter') if ROWS[b]['seasons'] == '4' else ('winter',))}
