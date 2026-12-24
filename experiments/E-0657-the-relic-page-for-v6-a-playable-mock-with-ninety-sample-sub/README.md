@@ -25,3 +25,5 @@ The designer (D-1103 point 2335): relics are next, before loot; relic subtypes g
 ## Result
 
 Round 1: all ninety cut out whole, each one piece a cell (one sheet gives 15 subtypes, so 300 are 20 sheets).
+
+The page: https://claude.ai/artifact/3cLYen1Cpk7FsL3VP5SeQU (slug `15215ad0-71d8-4a73-8c17-565f29daac6d`). Haiku found no wrong or cut-off picture among the ninety, and no overlap after the people rows were widened. *Claude's* pick is B. **Asked, waiting for the designer:** which layout; whether a subtype is one concrete thing; how many (about 300 suggested, 50 a Type).
