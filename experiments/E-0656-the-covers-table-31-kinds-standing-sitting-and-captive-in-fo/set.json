@@ -27,6 +27,10 @@
 383,
 436
 ],
+"open/plain-2-cloth.webp": [
+381,
+312
+],
 "open/plain-2-burst.webp": [
 382,
 472
@@ -62,6 +66,10 @@
 "open/plain-3-fly-sitting.webp": [
 378,
 437
+],
+"open/plain-3-cloth.webp": [
+391,
+285
 ],
 "open/plain-3-burst.webp": [
 408,
@@ -99,6 +107,10 @@
 392,
 442
 ],
+"open/plain-4-cloth.webp": [
+395,
+299
+],
 "open/plain-4-burst.webp": [
 392,
 505
@@ -131,6 +143,10 @@
 395,
 440
 ],
+"open/plain-5-cloth.webp": [
+389,
+292
+],
 "open/plain-5-burst.webp": [
 417,
 534
@@ -162,6 +178,10 @@
 "open/melee-2-fly-sitting.webp": [
 394,
 424
+],
+"open/melee-2-cloth.webp": [
+400,
+344
 ],
 "open/melee-2-burst.webp": [
 400,
@@ -203,6 +223,10 @@
 382,
 431
 ],
+"open/melee-3-cloth.webp": [
+404,
+333
+],
 "open/melee-3-burst.webp": [
 393,
 538
@@ -242,6 +266,10 @@
 "open/melee-4-fly-sitting.webp": [
 394,
 434
+],
+"open/melee-4-cloth.webp": [
+417,
+321
 ],
 "open/melee-4-burst.webp": [
 398,
@@ -283,6 +311,10 @@
 404,
 440
 ],
+"open/melee-5-cloth.webp": [
+402,
+326
+],
 "open/melee-5-burst.webp": [
 409,
 530
@@ -316,7 +348,7 @@
 637
 ],
 "cut/ranged-2-tied.webp": [
-281,
+282,
 592
 ],
 "open/ranged-2-fly-standing.webp": [
@@ -360,7 +392,7 @@
 643
 ],
 "cut/ranged-3-tied.webp": [
-378,
+376,
 680
 ],
 "open/ranged-3-fly-standing.webp": [
@@ -404,7 +436,7 @@
 654
 ],
 "cut/ranged-4-tied.webp": [
-296,
+329,
 552
 ],
 "open/ranged-4-fly-standing.webp": [
@@ -480,8 +512,8 @@
 395
 ],
 "open/magic-seat.webp": [
-312,
-164
+344,
+188
 ],
 "cut/magic-2-standing.webp": [
 306,
@@ -507,6 +539,26 @@
 407,
 436
 ],
+"open/magic-2-cloth.webp": [
+409,
+339
+],
+"open/magic-2-burst.webp": [
+392,
+615
+],
+"open/magic-2-snap.webp": [
+397,
+525
+],
+"open/magic-2-thing-standing.webp": [
+288,
+388
+],
+"open/magic-2-thing-sitting.webp": [
+357,
+379
+],
 "cut/magic-3-standing.webp": [
 316,
 655
@@ -530,6 +582,26 @@
 "open/magic-3-fly-sitting.webp": [
 390,
 435
+],
+"open/magic-3-cloth.webp": [
+423,
+332
+],
+"open/magic-3-burst.webp": [
+386,
+614
+],
+"open/magic-3-snap.webp": [
+402,
+583
+],
+"open/magic-3-thing-standing.webp": [
+307,
+403
+],
+"open/magic-3-thing-sitting.webp": [
+393,
+397
 ],
 "cut/magic-4-standing.webp": [
 331,
@@ -555,6 +627,26 @@
 382,
 434
 ],
+"open/magic-4-cloth.webp": [
+416,
+335
+],
+"open/magic-4-burst.webp": [
+398,
+618
+],
+"open/magic-4-snap.webp": [
+400,
+641
+],
+"open/magic-4-thing-standing.webp": [
+389,
+407
+],
+"open/magic-4-thing-sitting.webp": [
+358,
+400
+],
 "cut/magic-5-standing.webp": [
 346,
 699
@@ -578,6 +670,26 @@
 "open/magic-5-fly-sitting.webp": [
 403,
 435
+],
+"open/magic-5-cloth.webp": [
+406,
+337
+],
+"open/magic-5-burst.webp": [
+397,
+662
+],
+"open/magic-5-snap.webp": [
+414,
+530
+],
+"open/magic-5-thing-standing.webp": [
+319,
+431
+],
+"open/magic-5-thing-sitting.webp": [
+368,
+398
 ],
 "open/spirit-seat.webp": [
 331,
@@ -606,6 +718,10 @@
 "open/spirit-2-fly-sitting.webp": [
 360,
 465
+],
+"open/spirit-2-cloth.webp": [
+382,
+292
 ],
 "open/spirit-2-burst.webp": [
 384,
@@ -647,6 +763,10 @@
 369,
 470
 ],
+"open/spirit-3-cloth.webp": [
+389,
+290
+],
 "open/spirit-3-burst.webp": [
 384,
 597
@@ -687,6 +807,10 @@
 360,
 466
 ],
+"open/spirit-4-cloth.webp": [
+387,
+292
+],
 "open/spirit-4-burst.webp": [
 400,
 598
@@ -726,6 +850,10 @@
 "open/spirit-5-fly-sitting.webp": [
 373,
 465
+],
+"open/spirit-5-cloth.webp": [
+381,
+309
 ],
 "open/spirit-5-burst.webp": [
 408,
@@ -771,6 +899,10 @@
 398,
 380
 ],
+"open/nature-2-cloth.webp": [
+396,
+326
+],
 "open/nature-2-burst.webp": [
 411,
 613
@@ -810,6 +942,10 @@
 "open/nature-3-fly-sitting.webp": [
 382,
 380
+],
+"open/nature-3-cloth.webp": [
+412,
+326
 ],
 "open/nature-3-burst.webp": [
 399,
@@ -851,6 +987,10 @@
 387,
 378
 ],
+"open/nature-4-cloth.webp": [
+410,
+327
+],
 "open/nature-4-burst.webp": [
 417,
 622
@@ -890,6 +1030,10 @@
 "open/nature-5-fly-sitting.webp": [
 405,
 375
+],
+"open/nature-5-cloth.webp": [
+418,
+323
 ],
 "open/nature-5-burst.webp": [
 414,
@@ -935,6 +1079,10 @@
 401,
 409
 ],
+"open/athletics-2-cloth.webp": [
+398,
+335
+],
 "open/athletics-2-burst.webp": [
 395,
 520
@@ -974,6 +1122,10 @@
 "open/athletics-3-fly-sitting.webp": [
 401,
 408
+],
+"open/athletics-3-cloth.webp": [
+405,
+308
 ],
 "open/athletics-3-burst.webp": [
 393,
@@ -1015,6 +1167,10 @@
 393,
 409
 ],
+"open/athletics-4-cloth.webp": [
+410,
+334
+],
 "open/athletics-4-burst.webp": [
 383,
 514
@@ -1055,6 +1211,10 @@
 419,
 416
 ],
+"open/athletics-5-cloth.webp": [
+412,
+317
+],
 "open/athletics-5-burst.webp": [
 394,
 515
@@ -1091,6 +1251,34 @@
 314,
 569
 ],
+"open/cooking-2-fly-standing.webp": [
+414,
+404
+],
+"open/cooking-2-fly-sitting.webp": [
+397,
+396
+],
+"open/cooking-2-cloth.webp": [
+417,
+336
+],
+"open/cooking-2-burst.webp": [
+385,
+547
+],
+"open/cooking-2-snap.webp": [
+392,
+530
+],
+"open/cooking-2-thing-standing.webp": [
+358,
+341
+],
+"open/cooking-2-thing-sitting.webp": [
+336,
+357
+],
 "cut/cooking-3-standing.webp": [
 305,
 630
@@ -1106,6 +1294,34 @@
 "cut/cooking-3-tied.webp": [
 340,
 594
+],
+"open/cooking-3-fly-standing.webp": [
+393,
+406
+],
+"open/cooking-3-fly-sitting.webp": [
+407,
+390
+],
+"open/cooking-3-cloth.webp": [
+409,
+341
+],
+"open/cooking-3-burst.webp": [
+396,
+550
+],
+"open/cooking-3-snap.webp": [
+398,
+538
+],
+"open/cooking-3-thing-standing.webp": [
+352,
+365
+],
+"open/cooking-3-thing-sitting.webp": [
+328,
+371
 ],
 "cut/cooking-4-standing.webp": [
 307,
@@ -1123,6 +1339,34 @@
 287,
 592
 ],
+"open/cooking-4-fly-standing.webp": [
+383,
+404
+],
+"open/cooking-4-fly-sitting.webp": [
+405,
+395
+],
+"open/cooking-4-cloth.webp": [
+402,
+337
+],
+"open/cooking-4-burst.webp": [
+385,
+549
+],
+"open/cooking-4-snap.webp": [
+437,
+546
+],
+"open/cooking-4-thing-standing.webp": [
+318,
+373
+],
+"open/cooking-4-thing-sitting.webp": [
+327,
+369
+],
 "cut/cooking-5-standing.webp": [
 346,
 631
@@ -1138,6 +1382,34 @@
 "cut/cooking-5-tied.webp": [
 387,
 507
+],
+"open/cooking-5-fly-standing.webp": [
+416,
+404
+],
+"open/cooking-5-fly-sitting.webp": [
+403,
+395
+],
+"open/cooking-5-cloth.webp": [
+413,
+335
+],
+"open/cooking-5-burst.webp": [
+403,
+550
+],
+"open/cooking-5-snap.webp": [
+427,
+527
+],
+"open/cooking-5-thing-standing.webp": [
+361,
+384
+],
+"open/cooking-5-thing-sitting.webp": [
+350,
+362
 ],
 "open/crafting-seat.webp": [
 315,
@@ -1166,6 +1438,10 @@
 "open/crafting-2-fly-sitting.webp": [
 396,
 409
+],
+"open/crafting-2-cloth.webp": [
+405,
+325
 ],
 "open/crafting-2-burst.webp": [
 394,
@@ -1207,6 +1483,10 @@
 397,
 414
 ],
+"open/crafting-3-cloth.webp": [
+413,
+332
+],
 "open/crafting-3-burst.webp": [
 392,
 530
@@ -1247,6 +1527,10 @@
 396,
 411
 ],
+"open/crafting-4-cloth.webp": [
+397,
+333
+],
 "open/crafting-4-burst.webp": [
 392,
 518
@@ -1286,6 +1570,10 @@
 "open/crafting-5-fly-sitting.webp": [
 395,
 414
+],
+"open/crafting-5-cloth.webp": [
+402,
+323
 ],
 "open/crafting-5-burst.webp": [
 405,
@@ -1331,6 +1619,10 @@
 413,
 424
 ],
+"open/tailoring-2-cloth.webp": [
+402,
+363
+],
 "open/tailoring-2-burst.webp": [
 385,
 536
@@ -1370,6 +1662,10 @@
 "open/tailoring-3-fly-sitting.webp": [
 398,
 424
+],
+"open/tailoring-3-cloth.webp": [
+409,
+332
 ],
 "open/tailoring-3-burst.webp": [
 392,
@@ -1411,6 +1707,10 @@
 393,
 430
 ],
+"open/tailoring-4-cloth.webp": [
+405,
+354
+],
 "open/tailoring-4-burst.webp": [
 392,
 525
@@ -1450,6 +1750,10 @@
 "open/tailoring-5-fly-sitting.webp": [
 422,
 431
+],
+"open/tailoring-5-cloth.webp": [
+411,
+355
 ],
 "open/tailoring-5-burst.webp": [
 406,
@@ -1495,6 +1799,10 @@
 404,
 409
 ],
+"open/mining-2-cloth.webp": [
+428,
+358
+],
 "open/mining-2-burst.webp": [
 383,
 537
@@ -1534,6 +1842,10 @@
 "open/mining-3-fly-sitting.webp": [
 403,
 405
+],
+"open/mining-3-cloth.webp": [
+404,
+327
 ],
 "open/mining-3-burst.webp": [
 395,
@@ -1575,6 +1887,10 @@
 409,
 409
 ],
+"open/mining-4-cloth.webp": [
+405,
+316
+],
 "open/mining-4-burst.webp": [
 396,
 523
@@ -1614,6 +1930,10 @@
 "open/mining-5-fly-sitting.webp": [
 413,
 399
+],
+"open/mining-5-cloth.webp": [
+407,
+333
 ],
 "open/mining-5-burst.webp": [
 403,
@@ -1659,6 +1979,10 @@
 390,
 414
 ],
+"open/artistry-2-cloth.webp": [
+398,
+330
+],
 "open/artistry-2-burst.webp": [
 385,
 582
@@ -1698,6 +2022,10 @@
 "open/artistry-3-fly-sitting.webp": [
 398,
 413
+],
+"open/artistry-3-cloth.webp": [
+404,
+335
 ],
 "open/artistry-3-burst.webp": [
 392,
@@ -1739,6 +2067,10 @@
 388,
 410
 ],
+"open/artistry-4-cloth.webp": [
+411,
+332
+],
 "open/artistry-4-burst.webp": [
 414,
 602
@@ -1778,6 +2110,10 @@
 "open/artistry-5-fly-sitting.webp": [
 414,
 411
+],
+"open/artistry-5-cloth.webp": [
+412,
+341
 ],
 "open/artistry-5-burst.webp": [
 407,
@@ -2003,6 +2339,10 @@
 383,
 412
 ],
+"open/leadership-2-cloth.webp": [
+389,
+301
+],
 "open/leadership-2-burst.webp": [
 382,
 588
@@ -2042,6 +2382,10 @@
 "open/leadership-3-fly-sitting.webp": [
 386,
 412
+],
+"open/leadership-3-cloth.webp": [
+396,
+303
 ],
 "open/leadership-3-burst.webp": [
 383,
@@ -2083,6 +2427,10 @@
 402,
 410
 ],
+"open/leadership-4-cloth.webp": [
+391,
+302
+],
 "open/leadership-4-burst.webp": [
 386,
 629
@@ -2122,6 +2470,10 @@
 "open/leadership-5-fly-sitting.webp": [
 393,
 407
+],
+"open/leadership-5-cloth.webp": [
+413,
+317
 ],
 "open/leadership-5-burst.webp": [
 391,
@@ -2167,6 +2519,10 @@
 397,
 416
 ],
+"open/intimidation-2-cloth.webp": [
+398,
+308
+],
 "open/intimidation-2-burst.webp": [
 388,
 528
@@ -2206,6 +2562,10 @@
 "open/intimidation-3-fly-sitting.webp": [
 383,
 407
+],
+"open/intimidation-3-cloth.webp": [
+402,
+319
 ],
 "open/intimidation-3-burst.webp": [
 373,
@@ -2247,6 +2607,10 @@
 402,
 412
 ],
+"open/intimidation-4-cloth.webp": [
+399,
+323
+],
 "open/intimidation-4-burst.webp": [
 391,
 549
@@ -2286,6 +2650,10 @@
 "open/intimidation-5-fly-sitting.webp": [
 395,
 403
+],
+"open/intimidation-5-cloth.webp": [
+413,
+316
 ],
 "open/intimidation-5-burst.webp": [
 402,
@@ -2331,6 +2699,10 @@
 390,
 414
 ],
+"open/lore-2-cloth.webp": [
+411,
+309
+],
 "open/lore-2-burst.webp": [
 379,
 489
@@ -2370,6 +2742,10 @@
 "open/lore-3-fly-sitting.webp": [
 389,
 415
+],
+"open/lore-3-cloth.webp": [
+394,
+309
 ],
 "open/lore-3-burst.webp": [
 395,
@@ -2411,6 +2787,10 @@
 396,
 420
 ],
+"open/lore-4-cloth.webp": [
+403,
+296
+],
 "open/lore-4-burst.webp": [
 397,
 504
@@ -2450,6 +2830,10 @@
 "open/lore-5-fly-sitting.webp": [
 399,
 419
+],
+"open/lore-5-cloth.webp": [
+398,
+319
 ],
 "open/lore-5-burst.webp": [
 397,
@@ -2495,6 +2879,10 @@
 394,
 408
 ],
+"open/smithing-2-cloth.webp": [
+409,
+337
+],
 "open/smithing-2-burst.webp": [
 392,
 582
@@ -2534,6 +2922,10 @@
 "open/smithing-3-fly-sitting.webp": [
 400,
 403
+],
+"open/smithing-3-cloth.webp": [
+408,
+316
 ],
 "open/smithing-3-burst.webp": [
 394,
@@ -2575,6 +2967,10 @@
 398,
 413
 ],
+"open/smithing-4-cloth.webp": [
+402,
+322
+],
 "open/smithing-4-burst.webp": [
 394,
 576
@@ -2614,6 +3010,10 @@
 "open/smithing-5-fly-sitting.webp": [
 407,
 405
+],
+"open/smithing-5-cloth.webp": [
+403,
+333
 ],
 "open/smithing-5-burst.webp": [
 402,
@@ -2659,6 +3059,10 @@
 417,
 393
 ],
+"open/roguery-2-cloth.webp": [
+393,
+348
+],
 "open/roguery-2-burst.webp": [
 400,
 511
@@ -2698,6 +3102,10 @@
 "open/roguery-3-fly-sitting.webp": [
 390,
 385
+],
+"open/roguery-3-cloth.webp": [
+387,
+343
 ],
 "open/roguery-3-burst.webp": [
 402,
@@ -2739,6 +3147,10 @@
 404,
 386
 ],
+"open/roguery-4-cloth.webp": [
+393,
+346
+],
 "open/roguery-4-burst.webp": [
 400,
 508
@@ -2778,6 +3190,10 @@
 "open/roguery-5-fly-sitting.webp": [
 409,
 385
+],
+"open/roguery-5-cloth.webp": [
+397,
+343
 ],
 "open/roguery-5-burst.webp": [
 396,
@@ -2823,6 +3239,10 @@
 418,
 415
 ],
+"open/animal-handling-2-cloth.webp": [
+394,
+339
+],
 "open/animal-handling-2-burst.webp": [
 390,
 506
@@ -2862,6 +3282,10 @@
 "open/animal-handling-3-fly-sitting.webp": [
 413,
 406
+],
+"open/animal-handling-3-cloth.webp": [
+397,
+352
 ],
 "open/animal-handling-3-burst.webp": [
 398,
@@ -2903,6 +3327,10 @@
 409,
 406
 ],
+"open/animal-handling-4-cloth.webp": [
+395,
+357
+],
 "open/animal-handling-4-burst.webp": [
 399,
 523
@@ -2942,6 +3370,10 @@
 "open/animal-handling-5-fly-sitting.webp": [
 409,
 418
+],
+"open/animal-handling-5-cloth.webp": [
+401,
+341
 ],
 "open/animal-handling-5-burst.webp": [
 402,
@@ -2987,6 +3419,10 @@
 385,
 405
 ],
+"open/doctor-2-cloth.webp": [
+399,
+354
+],
 "open/doctor-2-burst.webp": [
 398,
 605
@@ -3026,6 +3462,10 @@
 "open/doctor-3-fly-sitting.webp": [
 373,
 409
+],
+"open/doctor-3-cloth.webp": [
+390,
+355
 ],
 "open/doctor-3-burst.webp": [
 397,
@@ -3067,6 +3507,10 @@
 383,
 414
 ],
+"open/doctor-4-cloth.webp": [
+391,
+386
+],
 "open/doctor-4-burst.webp": [
 396,
 603
@@ -3106,6 +3550,10 @@
 "open/doctor-5-fly-sitting.webp": [
 385,
 411
+],
+"open/doctor-5-cloth.webp": [
+392,
+352
 ],
 "open/doctor-5-burst.webp": [
 408,
@@ -3151,6 +3599,10 @@
 386,
 420
 ],
+"open/alchemy-2-cloth.webp": [
+389,
+362
+],
 "open/alchemy-2-burst.webp": [
 394,
 574
@@ -3190,6 +3642,10 @@
 "open/alchemy-3-fly-sitting.webp": [
 386,
 426
+],
+"open/alchemy-3-cloth.webp": [
+388,
+350
 ],
 "open/alchemy-3-burst.webp": [
 389,
@@ -3231,6 +3687,10 @@
 371,
 421
 ],
+"open/alchemy-4-cloth.webp": [
+391,
+351
+],
 "open/alchemy-4-burst.webp": [
 385,
 594
@@ -3271,6 +3731,10 @@
 362,
 428
 ],
+"open/alchemy-5-cloth.webp": [
+391,
+361
+],
 "open/alchemy-5-burst.webp": [
 414,
 632
@@ -3288,8 +3752,8 @@
 392
 ],
 "open/survival-seat.webp": [
-313,
-433
+312,
+321
 ],
 "cut/survival-2-standing.webp": [
 308,
@@ -3314,6 +3778,10 @@
 "open/survival-2-fly-sitting.webp": [
 387,
 413
+],
+"open/survival-2-cloth.webp": [
+402,
+302
 ],
 "open/survival-2-burst.webp": [
 400,
@@ -3355,6 +3823,10 @@
 356,
 412
 ],
+"open/survival-3-cloth.webp": [
+410,
+299
+],
 "open/survival-3-burst.webp": [
 389,
 573
@@ -3394,6 +3866,10 @@
 "open/survival-4-fly-sitting.webp": [
 389,
 409
+],
+"open/survival-4-cloth.webp": [
+407,
+301
 ],
 "open/survival-4-burst.webp": [
 385,
@@ -3435,6 +3911,10 @@
 377,
 413
 ],
+"open/survival-5-cloth.webp": [
+403,
+306
+],
 "open/survival-5-burst.webp": [
 404,
 575
@@ -3452,8 +3932,8 @@
 398
 ],
 "open/northern-human-seat.webp": [
-329,
-165
+339,
+183
 ],
 "cut/northern-human-2-standing.webp": [
 288,
@@ -3478,6 +3958,10 @@
 "open/northern-human-2-fly-sitting.webp": [
 388,
 441
+],
+"open/northern-human-2-cloth.webp": [
+412,
+337
 ],
 "open/northern-human-2-burst.webp": [
 361,
@@ -3519,6 +4003,10 @@
 391,
 444
 ],
+"open/northern-human-3-cloth.webp": [
+412,
+309
+],
 "open/northern-human-3-burst.webp": [
 378,
 535
@@ -3558,6 +4046,10 @@
 "open/northern-human-4-fly-sitting.webp": [
 381,
 442
+],
+"open/northern-human-4-cloth.webp": [
+420,
+329
 ],
 "open/northern-human-4-burst.webp": [
 381,
@@ -3599,6 +4091,10 @@
 399,
 442
 ],
+"open/northern-human-5-cloth.webp": [
+413,
+330
+],
 "open/northern-human-5-burst.webp": [
 383,
 558
@@ -3616,8 +4112,8 @@
 347
 ],
 "open/western-human-seat.webp": [
-337,
-164
+341,
+187
 ],
 "cut/western-human-2-standing.webp": [
 331,
@@ -3642,6 +4138,10 @@
 "open/western-human-2-fly-sitting.webp": [
 400,
 408
+],
+"open/western-human-2-cloth.webp": [
+397,
+327
 ],
 "open/western-human-2-burst.webp": [
 375,
@@ -3683,6 +4183,10 @@
 392,
 400
 ],
+"open/western-human-3-cloth.webp": [
+387,
+339
+],
 "open/western-human-3-burst.webp": [
 377,
 557
@@ -3723,6 +4227,10 @@
 392,
 399
 ],
+"open/western-human-4-cloth.webp": [
+382,
+344
+],
 "open/western-human-4-burst.webp": [
 382,
 630
@@ -3762,6 +4270,10 @@
 "open/western-human-5-fly-sitting.webp": [
 411,
 401
+],
+"open/western-human-5-cloth.webp": [
+415,
+328
 ],
 "open/western-human-5-burst.webp": [
 384,
@@ -3840,7 +4352,7 @@
 644
 ],
 "cut/eastern-human-3-tied.webp": [
-295,
+326,
 507
 ],
 "open/eastern-human-3-fly-standing.webp": [
@@ -3961,7 +4473,7 @@
 ],
 "open/southern-human-seat.webp": [
 361,
-123
+131
 ],
 "cut/southern-human-2-standing.webp": [
 307,
@@ -3986,6 +4498,10 @@
 "open/southern-human-2-fly-sitting.webp": [
 401,
 414
+],
+"open/southern-human-2-cloth.webp": [
+399,
+332
 ],
 "open/southern-human-2-burst.webp": [
 393,
@@ -4027,6 +4543,10 @@
 400,
 413
 ],
+"open/southern-human-3-cloth.webp": [
+385,
+329
+],
 "open/southern-human-3-burst.webp": [
 393,
 547
@@ -4066,6 +4586,10 @@
 "open/southern-human-4-fly-sitting.webp": [
 407,
 414
+],
+"open/southern-human-4-cloth.webp": [
+404,
+316
 ],
 "open/southern-human-4-burst.webp": [
 395,
@@ -4107,6 +4631,10 @@
 397,
 413
 ],
+"open/southern-human-5-cloth.webp": [
+402,
+314
+],
 "open/southern-human-5-burst.webp": [
 396,
 543
@@ -4143,6 +4671,34 @@
 274,
 758
 ],
+"open/wolfkin-2-fly-standing.webp": [
+415,
+435
+],
+"open/wolfkin-2-fly-sitting.webp": [
+400,
+442
+],
+"open/wolfkin-2-cloth.webp": [
+427,
+355
+],
+"open/wolfkin-2-burst.webp": [
+403,
+528
+],
+"open/wolfkin-2-snap.webp": [
+384,
+665
+],
+"open/wolfkin-2-thing-standing.webp": [
+329,
+378
+],
+"open/wolfkin-2-thing-sitting.webp": [
+313,
+338
+],
 "cut/wolfkin-3-standing.webp": [
 302,
 676
@@ -4158,6 +4714,34 @@
 "cut/wolfkin-3-tied.webp": [
 374,
 619
+],
+"open/wolfkin-3-fly-standing.webp": [
+426,
+434
+],
+"open/wolfkin-3-fly-sitting.webp": [
+380,
+432
+],
+"open/wolfkin-3-cloth.webp": [
+420,
+343
+],
+"open/wolfkin-3-burst.webp": [
+399,
+539
+],
+"open/wolfkin-3-snap.webp": [
+377,
+594
+],
+"open/wolfkin-3-thing-standing.webp": [
+350,
+403
+],
+"open/wolfkin-3-thing-sitting.webp": [
+341,
+388
 ],
 "cut/wolfkin-4-standing.webp": [
 308,
@@ -4175,6 +4759,34 @@
 342,
 636
 ],
+"open/wolfkin-4-fly-standing.webp": [
+424,
+433
+],
+"open/wolfkin-4-fly-sitting.webp": [
+383,
+421
+],
+"open/wolfkin-4-cloth.webp": [
+427,
+343
+],
+"open/wolfkin-4-burst.webp": [
+407,
+534
+],
+"open/wolfkin-4-snap.webp": [
+404,
+587
+],
+"open/wolfkin-4-thing-standing.webp": [
+341,
+404
+],
+"open/wolfkin-4-thing-sitting.webp": [
+369,
+398
+],
 "cut/wolfkin-5-standing.webp": [
 337,
 681
@@ -4190,6 +4802,34 @@
 "cut/wolfkin-5-tied.webp": [
 347,
 814
+],
+"open/wolfkin-5-fly-standing.webp": [
+437,
+440
+],
+"open/wolfkin-5-fly-sitting.webp": [
+419,
+427
+],
+"open/wolfkin-5-cloth.webp": [
+429,
+343
+],
+"open/wolfkin-5-burst.webp": [
+409,
+539
+],
+"open/wolfkin-5-snap.webp": [
+409,
+686
+],
+"open/wolfkin-5-thing-standing.webp": [
+352,
+419
+],
+"open/wolfkin-5-thing-sitting.webp": [
+366,
+411
 ],
 "open/catfolk-seat.webp": [
 382,
@@ -4372,8 +5012,8 @@
 413
 ],
 "open/elf-seat.webp": [
-311,
-155
+325,
+163
 ],
 "cut/elf-2-standing.webp": [
 339,
@@ -4398,6 +5038,10 @@
 "open/elf-2-fly-sitting.webp": [
 398,
 424
+],
+"open/elf-2-cloth.webp": [
+423,
+344
 ],
 "open/elf-2-burst.webp": [
 382,
@@ -4439,6 +5083,10 @@
 403,
 418
 ],
+"open/elf-3-cloth.webp": [
+419,
+325
+],
 "open/elf-3-burst.webp": [
 385,
 585
@@ -4478,6 +5126,10 @@
 "open/elf-4-fly-sitting.webp": [
 399,
 420
+],
+"open/elf-4-cloth.webp": [
+410,
+321
 ],
 "open/elf-4-burst.webp": [
 397,
@@ -4519,6 +5171,10 @@
 396,
 420
 ],
+"open/elf-5-cloth.webp": [
+404,
+331
+],
 "open/elf-5-burst.webp": [
 396,
 613
@@ -4536,8 +5192,8 @@
 285
 ],
 "open/dragonkin-seat.webp": [
-332,
-151
+351,
+168
 ],
 "cut/dragonkin-2-standing.webp": [
 301,
@@ -4562,6 +5218,10 @@
 "open/dragonkin-2-fly-sitting.webp": [
 410,
 439
+],
+"open/dragonkin-2-cloth.webp": [
+413,
+319
 ],
 "open/dragonkin-2-burst.webp": [
 384,
@@ -4595,6 +5255,10 @@
 378,
 433
 ],
+"open/dragonkin-3-cloth.webp": [
+426,
+328
+],
 "open/dragonkin-3-burst.webp": [
 387,
 556
@@ -4626,6 +5290,10 @@
 "open/dragonkin-4-fly-sitting.webp": [
 404,
 446
+],
+"open/dragonkin-4-cloth.webp": [
+418,
+332
 ],
 "open/dragonkin-4-burst.webp": [
 405,
@@ -4659,6 +5327,10 @@
 455,
 443
 ],
+"open/dragonkin-5-cloth.webp": [
+418,
+328
+],
 "open/dragonkin-5-burst.webp": [
 395,
 547
@@ -4668,8 +5340,8 @@
 451
 ],
 "open/orc-seat.webp": [
-313,
-191
+298,
+204
 ],
 "cut/orc-2-standing.webp": [
 320,
@@ -4694,6 +5366,10 @@
 "open/orc-2-fly-sitting.webp": [
 394,
 408
+],
+"open/orc-2-cloth.webp": [
+392,
+343
 ],
 "open/orc-2-burst.webp": [
 404,
@@ -4735,6 +5411,10 @@
 391,
 415
 ],
+"open/orc-3-cloth.webp": [
+420,
+322
+],
 "open/orc-3-burst.webp": [
 392,
 479
@@ -4775,6 +5455,10 @@
 394,
 414
 ],
+"open/orc-4-cloth.webp": [
+439,
+322
+],
 "open/orc-4-burst.webp": [
 415,
 485
@@ -4814,6 +5498,10 @@
 "open/orc-5-fly-sitting.webp": [
 399,
 415
+],
+"open/orc-5-cloth.webp": [
+433,
+322
 ],
 "open/orc-5-burst.webp": [
 404,

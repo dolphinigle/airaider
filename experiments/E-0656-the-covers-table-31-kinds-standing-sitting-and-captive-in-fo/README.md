@@ -38,11 +38,11 @@ The Opus reader found faults in 18 kinds, all taken over (79 texts): costumes (a
 
 **Ten covers opened, animated** (page, tab Demo; `demo.py`): the designer: "ok looks good. that should be it i think, next is just generate?"
 
-**The rest (2026-12-25, night):** all 31 kinds and the relics are drawn, about 280 requests with redraws. 496 covers, 1,396 cut pictures in all (`set.json` lists them with their sizes; `python3 whole.py` counts what is missing). Every sheet was looked at by Haiku beside its table row or its cover; drawn again: 2 bonds of the pilot, 21 cover sheets (17 of them tied), 3 flying-cloak sheets, 7 cloth sheets, 1 seat sheet. Lessons, in the scripts now:
+**The rest (2026-12-25, night):** all 31 kinds and the relics are drawn, about 300 requests with the pilot and the redraws. 496 covers, 1,396 cut pictures in all (`set.json` lists them with their sizes; `python3 whole.py` counts what is missing). Every sheet was looked at by Haiku beside its table row or its cover; drawn again: 2 bonds of the pilot, 21 cover sheets (17 of them tied), 3 flying-cloak sheets, 7 cloth sheets, 1 seat sheet. Lessons, in the scripts now:
 - Tied captives' huge bonds reach into the neighbour on two sheets of three. "Each captive with all its bonds keeps to its own fifth of the width, clear background between them" cured most; `touch.py` finds the rest before the slow cut, and `cut.py` parts those along the black outlines (a seam), not with a straight line.
 - A thing "on the back" disappears behind a wide cloak (shears, shields, harps): say that its top stands up past the shoulder. Adding it to the finished sheet ("the same sheet back, one thing new") kept every cloak, so the tied sheets still match.
 - A faint gold glow over the magenta comes out salmon: `halo.py` turns it back into see-through gold. Dust and flour come out pink: never ask for them.
-- Royal blue cloth was dyed with the hem: `SPOT` in `cut.py` holds the few covers with their own limits.
+- Royal blue cloth was dyed with the hem: `SPOT` in `cut.py` and `OWN` in `open_cut.py` hold the few with their own limits.
 - Cage cloths took spikes, knobs and bells along until the prompt said that the cage stays behind with them.
 
 ## Where the pictures are
@@ -53,4 +53,4 @@ Open: the designer has not answered whether Eastern human's tied 3 stars (kneeli
 
 ## Verdict
 
-Open.
+The method held for the whole set; open until the designer has picked what to draw again.

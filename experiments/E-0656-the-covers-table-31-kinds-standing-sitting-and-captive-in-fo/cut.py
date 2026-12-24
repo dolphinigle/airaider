@@ -14,7 +14,11 @@ MAUVE = {('survival-sitting', 2)} # netting that kept a breath of the magenta: i
 def mauve(im): a = np.asarray(im).astype(float).copy(); r, g, b = a[..., 0], a[..., 1], a[..., 2]; m = (r > g + 12) & (b >= g - 8) & (r > 60); a[m, 2] = g[m] * .78; return Image.fromarray(a.astype('uint8'), 'RGBA')
 def dye(im, c, sp=(None, .74, 80)): # only the flat trim blue: saturated, its own hue, so blue cloth keeps its colour
     a = np.asarray(im).astype(float).copy(); r, gr, b = a[..., 0], a[..., 1], a[..., 2]; mx, mn = a[..., :3].max(-1), a[..., :3].min(-1); hue = np.where(mx > mn, 240 + 60 * (r - gr) / np.maximum(mx - mn, 1), 0)
-    m = (b == mx) & ((mx - mn) / np.maximum(mx, 1) > sp[1]) & (abs(hue - (sp[0] or HUE[0])) < 12) & (mx > sp[2]) & (a[..., 3] > 0); a[m, :3] = np.clip(np.array(DYE[c]) * np.clip(b[m] / 225, 0, 1.15)[:, None], 0, 255); return Image.fromarray(a.astype('uint8'), 'RGBA'), int(m.sum())
+    m = (b == mx) & ((mx - mn) / np.maximum(mx, 1) > sp[1]) & (abs(hue - (sp[0] or HUE[0])) < 12) & (mx > sp[2]) & (a[..., 3] > 0)
+    c2 = (b == mx) & ((mx - mn) / np.maximum(mx, 1) > .5) & (hue > 205) & (hue < 256) & (mx > 45) & (a[..., 3] > 0) # the band's shaded side: joined on where the cloth itself is not blue
+    if m.sum() < .45 * c2.sum() and c2.sum() < 12000: m = c2 & ((mx - mn) / np.maximum(mx, 1) > .6) & (mx > 80) # a dull band, no blue cloth
+    if c2.sum() < 2.2 * m.sum(): m = N.binary_propagation(m, mask=c2)
+    a[m, :3] = np.clip(np.array(DYE[c]) * np.clip(b[m] / 225, 0, 1.15)[:, None], 0, 255); return Image.fromarray(a.astype('uint8'), 'RGBA'), int(m.sum())
 def go(s):
     a = np.asarray(Image.open(f'{H}/raw/pics/{s}.png').convert('RGB')); HUE[0] = trim_hue(a); q = f'{H}/raw/key/{s}.npy'; os.makedirs(H + '/raw/key', exist_ok=True) # the key is the slow step: kept, and made again when the sheet is newer
     if not (os.path.exists(q) and os.path.getmtime(q) > os.path.getmtime(f'{H}/raw/pics/{s}.png')): k = K.key(a.copy()); np.save(q, np.asarray(k[0] if isinstance(k, tuple) else k).astype('uint8'))
