@@ -1,0 +1,586 @@
+{
+"recruit": [
+{
+"id": "southerner-woman--dual-wield-2",
+"n": "Meera",
+"f": "melee",
+"c": 4,
+"lv": 7,
+"sk": [
+[
+"melee",
+"Melee",
+4
+],
+[
+"negotiation",
+"Negotiation",
+2
+]
+],
+"at": [
+5,
+4,
+6,
+3,
+3
+],
+"w": 14,
+"k": 3,
+"say": "I fight with two swords. I heard you are hiring."
+},
+{
+"id": "westerner-man--athletics-5",
+"n": "Corvin",
+"f": "athletics",
+"c": 2,
+"lv": 4,
+"sk": [
+[
+"athletics",
+"Athletics",
+2
+],
+[
+"survival",
+"Survival",
+1
+]
+],
+"at": [
+3,
+5,
+7,
+3,
+7
+],
+"w": 7,
+"k": 1,
+"say": "I can carry that. And that one too."
+},
+{
+"id": "easterner-man--frost-3",
+"n": "Renji",
+"f": "magic",
+"c": 3,
+"lv": 6,
+"sk": [
+[
+"magic",
+"Magic",
+3
+],
+[
+"lore",
+"Lore",
+2
+]
+],
+"at": [
+3,
+3,
+6,
+6,
+3
+],
+"w": 11,
+"k": 1,
+"say": "It is too hot in here. Can you open a window?"
+},
+{
+"id": "orc-woman--cooking-2",
+"n": "Gurda",
+"f": "cooking",
+"c": 2,
+"lv": 5,
+"sk": [
+[
+"cooking",
+"Cooking",
+2
+],
+[
+"mining",
+"Mining",
+2
+]
+],
+"at": [
+3,
+7,
+6,
+3,
+7
+],
+"w": 8,
+"k": 1,
+"say": "Where is your kitchen? I want to see it first."
+},
+{
+"id": "wolfkin-man--roguery-4",
+"n": "Silvan",
+"f": "wolfkin",
+"c": 5,
+"lv": 8,
+"sk": [
+[
+"roguery",
+"Roguery",
+5
+],
+[
+"negotiation",
+"Negotiation",
+3
+]
+],
+"at": [
+4,
+7,
+3,
+7,
+7
+],
+"w": 18,
+"k": 2,
+"say": "My salon burned down, so I need work."
+},
+{
+"id": "elf-woman--bow-4",
+"n": "Ilyra",
+"f": "elf",
+"c": 3,
+"lv": 6,
+"sk": [
+[
+"ranged",
+"Ranged",
+3
+],
+[
+"nature",
+"Nature",
+2
+]
+],
+"at": [
+3,
+4,
+3,
+7,
+4
+],
+"w": 11,
+"k": 2,
+"say": "I walked here from the forest. It took nine days."
+},
+{
+"id": "northerner-woman--two-handed-heavy-4",
+"n": "Sigrun",
+"f": "northern",
+"c": 2,
+"lv": 5,
+"sk": [
+[
+"melee",
+"Melee",
+2
+],
+[
+"leadership",
+"Leadership",
+2
+]
+],
+"at": [
+6,
+4,
+7,
+3,
+7
+],
+"w": 8,
+"k": 2,
+"say": "It is warm here. Do you always sweat this much?"
+},
+{
+"id": "dragonkin-woman--intimidation-3",
+"n": "Vashti",
+"f": "dragonkin",
+"c": 3,
+"lv": 6,
+"sk": [
+[
+"intimidation",
+"Intimidation",
+3
+],
+[
+"leadership",
+"Leadership",
+2
+]
+],
+"at": [
+7,
+4,
+3,
+7,
+7
+],
+"w": 11,
+"k": 3,
+"say": "People say I look angry. I am not angry."
+},
+{
+"id": "southerner-man--survival-4",
+"n": "Idris",
+"f": "survival",
+"c": 2,
+"lv": 5,
+"sk": [
+[
+"survival",
+"Survival",
+2
+],
+[
+"nature",
+"Nature",
+2
+]
+],
+"at": [
+4,
+5,
+3,
+7,
+3
+],
+"w": 8,
+"k": 3,
+"say": "I slept outside. There were many foxes."
+},
+{
+"id": "westerner-man--doctor-5",
+"n": "Anselm",
+"f": "doctor",
+"c": 1,
+"lv": 3,
+"sk": [
+[
+"doctor",
+"Doctor",
+1
+],
+[
+"alchemy",
+"Alchemy",
+1
+]
+],
+"at": [
+3,
+7,
+4,
+6,
+7
+],
+"w": 5,
+"k": 2,
+"say": "Does anyone here have a cough?"
+}
+],
+"captive": [
+{
+"id": "southerner-man--thrall-melee-3",
+"n": "Jaro",
+"f": "melee",
+"c": 3,
+"lv": 6,
+"sk": [
+[
+"melee",
+"Melee",
+3
+],
+[
+"athletics",
+"Athletics",
+2
+]
+],
+"at": [
+5,
+6,
+7,
+6,
+5
+],
+"w": 0,
+"k": 2,
+"say": "Give me my sword back."
+},
+{
+"id": "westerner-man--thrall-athletics-1",
+"n": "Tavi",
+"f": "athletics",
+"c": 2,
+"lv": 4,
+"sk": [
+[
+"athletics",
+"Athletics",
+2
+],
+[
+"survival",
+"Survival",
+1
+]
+],
+"at": [
+4,
+4,
+4,
+3,
+7
+],
+"w": 0,
+"k": 2,
+"say": "My legs are asleep. Let me out."
+},
+{
+"id": "westerner-woman--thrall-magic-2",
+"n": "Odile",
+"f": "magic",
+"c": 4,
+"lv": 7,
+"sk": [
+[
+"magic",
+"Magic",
+4
+],
+[
+"lore",
+"Lore",
+2
+]
+],
+"at": [
+7,
+6,
+5,
+6,
+5
+],
+"w": 0,
+"k": 3,
+"say": "You put five seals on it? I only needed one."
+},
+{
+"id": "southerner-man--thrall-cooking-4",
+"n": "Hamid",
+"f": "cooking",
+"c": 2,
+"lv": 4,
+"sk": [
+[
+"cooking",
+"Cooking",
+2
+],
+[
+"alchemy",
+"Alchemy",
+1
+]
+],
+"at": [
+3,
+3,
+7,
+6,
+4
+],
+"w": 0,
+"k": 2,
+"say": "Who made the soup on the way here? It was bad."
+},
+{
+"id": "wolfkin-woman--thrall-survival-4",
+"n": "Runa",
+"f": "wolfkin",
+"c": 3,
+"lv": 5,
+"sk": [
+[
+"survival",
+"Survival",
+3
+],
+[
+"ranged",
+"Ranged",
+2
+]
+],
+"at": [
+4,
+6,
+6,
+3,
+3
+],
+"w": 0,
+"k": 3,
+"say": "I could smell this place for two days."
+},
+{
+"id": "elf-man--thrall-lore-3",
+"n": "Faelor",
+"f": "elf",
+"c": 2,
+"lv": 5,
+"sk": [
+[
+"lore",
+"Lore",
+2
+],
+[
+"magic",
+"Magic",
+2
+]
+],
+"at": [
+7,
+5,
+5,
+5,
+7
+],
+"w": 0,
+"k": 2,
+"say": "I had forty books. Where are they?"
+},
+{
+"id": "northerner-man--thrall-smithing-2",
+"n": "Radek",
+"f": "northern",
+"c": 3,
+"lv": 5,
+"sk": [
+[
+"smithing",
+"Smithing",
+3
+],
+[
+"roguery",
+"Roguery",
+2
+]
+],
+"at": [
+7,
+6,
+3,
+3,
+5
+],
+"w": 0,
+"k": 2,
+"say": "This lock is badly made."
+},
+{
+"id": "dragonkin-man--thrall-smithing-3",
+"n": "Azkar",
+"f": "dragonkin",
+"c": 2,
+"lv": 5,
+"sk": [
+[
+"smithing",
+"Smithing",
+2
+],
+[
+"melee",
+"Melee",
+2
+]
+],
+"at": [
+3,
+3,
+5,
+7,
+6
+],
+"w": 0,
+"k": 2,
+"say": "The chain was hot. I did not mind it."
+},
+{
+"id": "southerner-woman--thrall-leadership-3",
+"n": "Amara",
+"f": "",
+"c": 4,
+"lv": 7,
+"sk": [
+[
+"leadership",
+"Leadership",
+4
+],
+[
+"negotiation",
+"Negotiation",
+2
+]
+],
+"at": [
+6,
+5,
+3,
+6,
+5
+],
+"w": 0,
+"k": 1,
+"say": "I want to talk to whoever is in charge."
+},
+{
+"id": "orc-woman--thrall-spirit-1",
+"n": "Zugra",
+"f": "",
+"c": 1,
+"lv": 4,
+"sk": [
+[
+"spirit",
+"Spirit",
+1
+],
+[
+"mining",
+"Mining",
+1
+]
+],
+"at": [
+7,
+3,
+6,
+3,
+4
+],
+"w": 0,
+"k": 2,
+"say": "I have not slept. The wheels squeak."
+}
+]
+}
