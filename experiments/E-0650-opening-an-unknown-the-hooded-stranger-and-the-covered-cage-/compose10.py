@@ -28,6 +28,20 @@ T = {
 5. full plate with clear joints, a crest line on the helm, a short surcoat with a trim, a good sword.
 6. the full knight of the third attached picture: worn full plate with all its straps and joints, a torn surcoat, a greatsword.""",
 }
+GB = G.replace("a little turned to the right, calm", "seen straight from behind, the back turned to the viewer, looking away into the hall, calm").replace("the helm is closed with a dark eye slit, no skin", "one sees only the back of the helm or hood, no skin")
+assert GB.count("from behind") == 1 and GB.count("back of the helm") == 1
+B = {'c-back': """All six are seen straight from behind. From left to right:
+1. a hooded cloak to the ground, one plain shape, the hood up.
+2. the hood lies down on the back: the smooth back of a closed helm above the closed plain cloak.
+3. the same, with plain steel shoulder plates over the cloak and a long sword slung straight down the back in a plain scabbard.
+4. a cloak half as wide hangs from one shoulder: on the other side a plain backplate, a belt and a steel arm show.
+5. a short cape only: whole plain plate armour from behind, helm with a small crest, the sword across the back.
+6. the full knight of the third attached picture as seen from behind: worn full plate with its straps and joints, a torn surcoat, a greatsword on the back."""}
+ONE = """Concept art for a desktop fantasy game, 16:9 landscape, with no interface at all: no panel, icon, letter or number. The gatehouse hall of the first attached picture at dusk. One mysterious fighter stands alone in the middle of the floor with the back turned to the viewer, seen straight from behind, whole from head to foot, about two thirds of the picture tall, looking out through the open gate into the evening: a smooth closed helm, plain steel shoulder plates, a long worn grey cloak with a broad purple trim falling to the ground, a long sword slung straight down the back. No skin or hair shows, and a medium build leaves open whether it is a man or a woman. A soft purple light lies on the floor round the hem and a few purple sparks rise; the rest of the hall is dim. A held breath before they turn round."""
+J = []
+for k, t in B.items(): open(f'{H}/prompts/c10-{k}.txt', 'w').write(GB + t + FIN); J.append(f'c10-{k} raw/refs/bg-gate.jpg raw/refs/knight-vague.png raw/refs/knight-full.png')
+open(f'{H}/prompts/c10-d-back-one.txt', 'w').write(ONE + FIN.replace("They are the game's sprites", "The fighter is the game's sprite")); J.append('c10-d-back-one raw/refs/bg-gate.jpg raw/refs/knight-vague.png')
+open(f'{H}/jobs10b.txt', 'w').write('\n'.join(J) + '\n')
 J = []
 for k, t in T.items(): open(f'{H}/prompts/c10-{k}.txt', 'w').write(G + t + FIN); J.append(f'c10-{k} raw/refs/bg-gate.jpg raw/refs/knight-vague.png raw/refs/knight-full.png')
 open(f'{H}/jobs10.txt', 'w').write('\n'.join(J) + '\n')
