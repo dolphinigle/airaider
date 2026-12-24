@@ -1,0 +1,72 @@
+[
+ {
+  "id": "dragonkin-man/thrall-doctor-5",
+  "work": "spoons medicine into a feverish guard's mouth",
+  "a": "He stands beside a seated guard, dipping a spoon into a small pewter cup, blank-faced.",
+  "b": "He leans in and slips the spoon into the seated guard's open mouth, blank-faced.",
+  "other": "feverish guard"
+ },
+ {
+  "id": "dragonkin-man/thrall-melee-1",
+  "work": "pounds a gladiator's raised shield with his maul",
+  "a": "He heaves the stone-headed maul high above his horns before a gladiator crouching under a shield, roaring.",
+  "b": "He slams the stone-headed maul down onto the shield, and the crouching gladiator buckles beneath it, roaring.",
+  "other": "gladiator"
+ },
+ {
+  "id": "dragonkin-man/thrall-melee-2",
+  "work": "shoves a gladiator back with his hammer's haft",
+  "a": "He holds the war hammer crosswise at his chest as a gladiator pushes against its haft, calm.",
+  "b": "He thrusts the war hammer's haft straight out, and the gladiator bends backward on his heels, calm.",
+  "other": "gladiator"
+ },
+ {
+  "id": "dragonkin-man/thrall-melee-3",
+  "work": "twirls his twin-bladed staff against a gladiator's sword",
+  "a": "He tilts the twin-bladed staff, its upper blade knocking a gladiator's sword high, with a dazzling grin.",
+  "b": "He twirls the staff over, its lower blade sweeping the gladiator's sword aside, with a dazzling grin.",
+  "other": "gladiator"
+ },
+ {
+  "id": "dragonkin-man/thrall-melee-4",
+  "work": "lashes his bracer chain at a gladiator's shield",
+  "a": "He swings both fists back over one shoulder, chain trailing, before a gladiator behind a shield, jeering.",
+  "b": "He whips both fists forward, the chain cracking across the shield as the gladiator flinches, jeering.",
+  "other": "gladiator"
+ },
+ {
+  "id": "dragonkin-man/thrall-melee-5",
+  "work": "drives his greatsword against an old opponent's blade",
+  "a": "He draws the greatsword back beside his shoulder, facing a gladiator with a raised sword, teeth clenched.",
+  "b": "He cuts the greatsword across into the raised sword, and the gladiator sways back, teeth clenched.",
+  "other": "veteran gladiator"
+ },
+ {
+  "id": "dragonkin-man/intimidation-1",
+  "work": "bends a fighter down in a textbook headlock",
+  "a": "He stands with one arm hooked round the neck of an upright fighter, cane held out, smug.",
+  "b": "He leans over and bends the fighter double in the headlock, cane raised with a flourish, smug.",
+  "other": "fighter"
+ },
+ {
+  "id": "dragonkin-man/intimidation-2",
+  "work": "unlocks a captive's wrist shackles with a key",
+  "a": "He bends to push a key into the shackles on a standing captive's outstretched wrists, weary.",
+  "b": "He leans back, turning the key as the shackles spring open and the captive's hands part, weary.",
+  "other": "captive"
+ },
+ {
+  "id": "dragonkin-man/intimidation-3",
+  "work": "catches a rookie's punches on his padded shield",
+  "a": "He braces behind two padded shields while a rookie draws back a fist, with a gruff grin.",
+  "b": "He rocks back as the rookie's fist sinks into one padded shield, with a gruff grin.",
+  "other": "rookie guard"
+ },
+ {
+  "id": "dragonkin-man/intimidation-4",
+  "work": "presses a fighter's guard down with his club",
+  "a": "He holds the cord-wrapped club above a fighter who stands with both forearms raised, staring coldly.",
+  "b": "He lowers the cord-wrapped club onto the fighter's forearms, pressing him into a crouch, staring coldly.",
+  "other": "pit fighter"
+ }
+]

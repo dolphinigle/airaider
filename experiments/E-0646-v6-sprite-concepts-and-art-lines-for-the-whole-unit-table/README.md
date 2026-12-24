@@ -2,7 +2,7 @@
 id: E-0646
 title: v6 sprite concepts and art lines for the whole unit table
 date: 2026-12-24
-status: done
+status: running
 type: lab
 question: Can both passes of E-0644 be written for all 5,482 characters so that every idea fits its person and few repeat?
 verdict: 'Yes: all 5,482 characters have eleven concepts and the lines of one numbered sheet (table/*.json), read at random every thousand; repeats fell from 33 to 12 in a hundred in one repair round, a second followed. Nothing beyond the pilot is drawn.'
@@ -57,3 +57,16 @@ The designer, 2026-12-24, before going to bed: "go ahead and pilot it" and "writ
 ## Next, on the designer's word
 
 Draw the sheets: `text()` of each row with the character's splash as input, `page/count.py` after each, a wrong count drawn again. Fighting thralls' workplaces are *Claude's* reading; a change means new `work` concepts and `a`, `b`, `other` lines for those people only.
+
+## Seventy random sheets and what they changed (2026-12-24, D-1103 point 2211)
+
+`sheets.py pick SEED N` / `draw` (SET=pose7): two mercs and two thralls a race and gender, 70 of 72 drawn, southerner-man/thrall-smithing-5 (violence) and wolfkin-woman/thrall-animal-handling-2 (sexual) refused and held. Haiku counted 5, 5, 4 figures on all 70. Pictures that touch their cell's side: surprised 32 of 70, celebrate 32, idle 18, work A 17, leisure 16; rest, walk and talk hardly ever.
+
+- **Human skin under torn clothes** on 5 of the 12 beast men; with `under()` in `table.py` 0 of 12.
+- **The silhouette missing in one work picture:** 293 of 2,508 lines did not name the person in both (mended by `final.py fix`); drawn, 2 of 30 sheets lacked one.
+- **Too many silhouettes, A and B not joined:** 2,508 of 5,482 had a second person (225 priests, 277 overseers, 60 tailors ...). Cause: the first briefs asked for poses "far enough apart" and "the start and the finished action", so the writers took two steps of a job. `work.md` and `work.py` write every work picture again as one movement -> `work/<nn>.json`, applied by `table.py merge`.
+- **Layout 2** (SET=pose8, the ten worst): surprised touched on 6 of 10 sheets before, 0 after; celebrate 8 and 7. Celebrate could take more from the work cells, now that most people work alone.
+- **Demo of twelve with everything** (SET=pose9, `page/set.py`, `page/flip.py` flips A and B): Haiku reads 11 of 12 work pairs as one movement (the twelfth: a tool called hammer once and axe once, it is an adze); silhouettes only where wanted and in both. easterner-woman/spirit-nature-4 still fills her cells to the edge.
+- The page: https://claude.ai/artifact/AtwfpcjwkNTqdPjmhq4p8A, tabs "Demo: 12 with the fixes" and "70 samples" (these are the old prompts).
+
+**To go on:** `RUN=1 python3 -B work.py all 8` until it writes nothing more, `table.py merge`, `final.py` (should list nothing), a random read; then the designer's word on the demo before any bulk drawing.

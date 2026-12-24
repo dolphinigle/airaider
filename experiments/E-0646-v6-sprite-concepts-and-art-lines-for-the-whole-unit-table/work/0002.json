@@ -1,0 +1,65 @@
+[
+ {
+  "id": "westerner-man/crafting-3",
+  "work": "knocks a box hive's corner joint tight",
+  "a": "He raises his short adze high, blunt side down, over a half-built box hive, calmly focused.",
+  "b": "He bends low, the adze's blunt back pressed on the same hive corner, quietly content.",
+  "other": ""
+ },
+ {
+  "id": "westerner-man/thrall-crafting-3",
+  "work": "pulls a drawknife down the oar's rough blade",
+  "a": "He reaches far forward over a short oar on a block, drawknife in both hands, smiling.",
+  "b": "He leans far back, drawknife pulled to his belly along the same oar, grinning broadly.",
+  "other": ""
+ },
+ {
+  "id": "easterner-man/thrall-doctor-1",
+  "work": "yanks a bandage tight around a patient's ribs",
+  "a": "He leans close to a seated patient, both hands gripping the bandage round his ribs, shouting.",
+  "b": "He leans far back, hauling the bandage tight as the seated patient jolts upright, fiercely determined.",
+  "other": "patient"
+ },
+ {
+  "id": "northerner-woman/thrall-doctor-3",
+  "work": "binds a splint along a captive's shin",
+  "a": "She kneels, hands low, looping a bandage round the seated captive's splinted shin, deeply curious.",
+  "b": "She kneels, one arm pulling the bandage high as the seated captive grips her stool, beaming.",
+  "other": "captive"
+ },
+ {
+  "id": "northerner-woman/thrall-doctor-5",
+  "work": "sponges down a ticklish patient's back",
+  "a": "She stretches up, pressing a round sponge to the seated patient's shoulder, grinning.",
+  "b": "She stoops, sweeping the sponge down the seated patient's back as the patient arches, laughing.",
+  "other": "patient"
+ },
+ {
+  "id": "orc-woman/thrall-doctor-2",
+  "work": "rubs a guest's foot with a looped towel",
+  "a": "She kneels by a basin, pulling a towel far left around the seated guest's raised foot, beaming.",
+  "b": "She kneels, pulling the towel far right around the same foot as the guest leans back, delighted.",
+  "other": "guest"
+ },
+ {
+  "id": "dragonkin-man/intimidation-6",
+  "work": "shoves a slouching guard's back straight",
+  "a": "He stands behind a slouching guard, spear shaft drawn back level in both fists, scowling.",
+  "b": "He lunges, pushing the shaft flat against the guard's back, and the guard straightens, gruffly proud.",
+  "other": "guard"
+ },
+ {
+  "id": "elf-woman/thrall-intimidation-3",
+  "work": "knocks a trainee's drooping pole up into guard",
+  "a": "She leans forward, her pole held low beneath the slouching trainee's drooping pole, stern.",
+  "b": "She sweeps her pole upward, lifting the trainee's pole high as the trainee stands straight, fearless.",
+  "other": "trainee"
+ },
+ {
+  "id": "orc-man/intimidation-6",
+  "work": "levels his baton, a slouching thrall straightens",
+  "a": "He holds his baton upright at his shoulder, watching a thrall slouch over a sack, coolly calm.",
+  "b": "He levels the baton straight at the thrall, who stands upright hugging the sack, still calm.",
+  "other": "thrall"
+ }
+]

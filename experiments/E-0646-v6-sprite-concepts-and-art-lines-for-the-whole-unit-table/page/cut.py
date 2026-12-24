@@ -4,7 +4,7 @@ from PIL import Image
 from scipy import ndimage as N
 from concurrent.futures import ProcessPoolExecutor as PP
 sys.path.insert(0,'/home/irvan/airaider/4/v5/server/unitart'); import magenta_key as K
-W='/mnt/work/airaider-splash/pages/pose6'; ROWS=[[216,216,230,330,264],[215,225,220,298,298],[250,250,290,472]]; NM=['idle','sad','leisure','rest','talk','angry','surprised','celebrate','a','b','walkA','walkB','windup','attack']
+W='/mnt/work/airaider-splash/pages/'+os.environ.get('SET','pose6'); L2=os.environ.get('SET','pose6') not in('pose6','pose7'); ROWS=[[216,212,230,310,288],[216,212,244,292,292],[240,240,300,482]] if L2 else [[216,216,230,330,264],[215,225,220,298,298],[250,250,290,472]]; NM=['idle','sad','leisure','rest','surprised' if L2 else 'talk','angry','talk' if L2 else 'surprised','celebrate','a','b','walkA','walkB','windup','attack']
 def grp(v):
     g=[]
     for x in v:

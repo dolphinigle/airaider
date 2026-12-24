@@ -5,7 +5,8 @@
   python3 -B table.py state"""
 import collections, concurrent.futures as cf, functools, glob, json, os, random, re, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__)); X = lambda n: glob.glob(f'{HERE}/../E-0{n}-*')[0]; sys.path.insert(0, X(640)); import poses as Q
-W = '/mnt/work/airaider-splash/pages/pose6'; S = Q.S; P = Q.P; Q.W = W; Q.HERE = HERE; J = lambda f: json.load(open(f)); POOL = HERE + '/pool/'; read = lambda f: open(f'{HERE}/{f}').read()
+W = '/mnt/work/airaider-splash/pages/pose6'; S = Q.S; P = Q.P; Q.W = W; Q.HERE = HERE; Q.ROWS = [[216, 212, 230, 310, 288], [216, 212, 244, 292, 292], [240, 240, 300, 482]]   # layout 2 (the designer, 2026-12-24): surprised in the top row, talk in the middle, celebrate wider
+J = lambda f: json.load(open(f)); POOL = HERE + '/pool/'; read = lambda f: open(f'{HERE}/{f}').read()
 C = ['idle', 'sad', 'leisure', 'rest', 'talk', 'angry', 'surprised', 'celebrate', 'work', 'walk', 'blow']
 F = ['who', 'idle', 'sad', 'leisure', 'rest', 'talk', 'angry', 'surprised', 'torn', 'celebrate', 'a', 'b', 'other', 'windup', 'attack', 'carry', 'swing', 'grip']; LINES = ['idle', 'sad', 'leisure', 'rest', 'talk', 'angry', 'surprised', 'celebrate', 'a', 'b', 'windup', 'attack']
 HEAD = 'You pose finished characters of airaider, a turn-based medieval-fantasy mercenary-company management game (a medieval-to-musket world). Each character is fixed: the row says who they are, the splash how they look and what they wear and carry. Each gets a sheet of small game sprites, turned to the right.\n\n'
@@ -88,8 +89,11 @@ GRIP = {'right hand': 'the weapon is in the near hand', 'left hand': 'the weapon
 def walk(x):
     h = 'her' if '-woman/' in x['id'] else 'his'; c = Q.dot(x['carry']); a, b = {'left': ('Left arm forward. ', 'Left arm back. '), 'right': ('Right arm back. ', 'Right arm forward. '), 'both': ('Left arm forward. ', 'Right arm forward. '), 'none': ('', '')}[x['swing']]
     return f'Walking to the right, RIGHT LEG FORWARD. Body turned a little toward us, we see some of {h} chest. {a}{c}\n12. Walking to the right, LEFT LEG FORWARD. Body turned a little away from us, we see some of {h} back. {b}{c}'
+def under(i):
+    """the beast men are furred or scaled all over; without this the painter put human skin under the torn clothes (the designer, 2026-12-24)"""
+    k = {'wolfkin-man': 'fur', 'catkin-man': 'fur', 'dragonkin-man': 'scales'}.get(i.split('/')[0]); return f' His whole body is covered in {k}: where the clothes are torn, the same {k} as on his arms {"shows" if k == "fur" else "show"}.' if k else ''
 def text(x):
-    D = Q.dot; g = 'woman' if '-woman/' in x['id'] else 'man'; sil = f" The {x['other']} in the two work pictures is a flat dark silhouette without a face, a grown adult {g}." if x['other'] else ''
+    D = Q.dot; g = 'woman' if '-woman/' in x['id'] else 'man'; sil = f" The {x['other']} is there in both work pictures, 9 and 10, as a flat dark silhouette without a face, a grown adult {g}." if x['other'] else ''
     return f'''Draw a 2D RPG sprite sheet, 1280 × 1008 pixels (80:63): fourteen full-body pictures of one adult. Input 1 is the layout: keep its thin cyan lines and cells exactly, and put the character, at the same height, in place of the placeholder figures. Input 2 is the splash of the character: take the face, hair, build, colours, clothes and gear from it and leave its scenery out.
 {S.STYLE['proportions']} {S.STYLE['rendering']}
 The character: adult {x['who'].strip().rstrip('.')}.
@@ -98,10 +102,10 @@ Top row, pictures 1 to 5, one in each cell.
 2. Sad. {D(x['sad'])}
 3. At leisure. {D(x['leisure'])}
 4. Resting. {D(x['rest'])}
-5. Talking. {D(x['talk'])}
+5. Struck by a blow and shocked, clothes torn. {D(x['surprised'])} Torn, plain to see: {x['torn'].strip().rstrip('.')}.{under(x['id'])}
 Middle row, pictures 6 to 10, one in each cell.
 6. Angry. {D(x['angry'])}
-7. Struck by a blow and shocked, clothes torn. {D(x['surprised'])} Torn, plain to see: {x['torn'].strip().rstrip('.')}.
+7. Talking. {D(x['talk'])}
 8. Celebrating. {D(x['celebrate'])}
 9. At work, the movement starts. {D(x['a'])}
 10. At work, the same movement finished. {D(x['b'])}
@@ -139,6 +143,8 @@ def prompts():
 def merge():
     A = {x['id']: x for f in sorted(glob.glob(HERE + '/art/*/*.json')) + [HERE + '/pilot/art.json', HERE + '/pilot/art-new.json'] for x in J(f)}; K = concepts()   # the pilot's people keep the lines they were drawn with
     for i, d in (J(HERE + '/mend.json') if os.path.exists(HERE + '/mend.json') else {}).items(): A[i].update(d)   # final.py
+    for f in sorted(glob.glob(HERE + '/work/*.json')):   # work.py: one movement, a second person only where the job needs one
+        for x in J(f): K[x['id']]['work'] = x['work']; A[x['id']].update({k: x[k] for k in ('a', 'b', 'other')})
     os.makedirs(HERE + '/table', exist_ok=True)
     for t in TABLES: r = [{'id': i, 'concept': {c: K[s][c] for c in C}, **({'art': {f: A[s][f] for f in F}} if s in A else {})} for i in table(t)[0] if (s := f'{t}/{i}') in K]; json.dump(r, open(f'{HERE}/table/{t}.json', 'w'), indent=1, ensure_ascii=False); print(t, len(r), sum('art' in x for x in r))
 def state():

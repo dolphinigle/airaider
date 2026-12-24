@@ -96,7 +96,10 @@
 "easterner-woman/blood-4": {
 "idle": "She rocks the glowing crimson orb in the crook of her arm like a treasure, smiling warmly.",
 "rest": "She has nodded off standing up, head drooping, her arms still cradling an invisible orb.",
-"surprised": "She clutches a large linen cloth round herself over her torn dress, wide-eyed and blushing."
+"surprised": "She clutches a large linen cloth round herself over her torn dress, wide-eyed and blushing.",
+"a": "She raises a glowing amulet high in both hands before a patient slumped limply on a stool.",
+"b": "She presses the amulet to the patient's chest with both hands, and the patient jolts upright, arms flung wide.",
+"other": "female patient"
 },
 "easterner-woman/thrall-athletics-2": {
 "idle": "She hugs her stone block to her chest like a dear old friend, smiling softly down at it."
@@ -104,12 +107,12 @@
 "easterner-woman/thrall-intimidation-1": {
 "a": "She leans in close behind a boasting captive, cane hidden behind her back, smiling thinly.",
 "b": "She stands tall over the captive, now cowering on her knees, her cane tip lifting the captive's chin.",
-"other": "burly woman"
+"other": "captive"
 },
 "easterner-woman/thrall-intimidation-5": {
 "a": "She holds the hourglass up before a captive who sits on a stool with stubbornly folded arms.",
 "b": "She bends close with the hourglass turned over, smiling faintly, as the captive slumps forward, confessing with open hands.",
-"other": "seated woman"
+"other": "seated female captive"
 },
 "easterner-woman/thrall-nature-5": {
 "carry": "Ginseng root tied on her back like a pack"
@@ -118,8 +121,8 @@
 "leisure": "She cuddles a small rabbit inside the front of her jack, glancing round guiltily."
 },
 "easterner-woman/throwing-3": {
-"a": "She leans back on a low wooden watch platform, a bread loaf held behind her head, a woman waving below.",
-"b": "She bends far over the edge of the low wooden platform, arm outstretched, the woman below catching the loaf.",
+"a": "She leans back on a low wooden watch platform, a bread loaf held behind her head, a thrall waving below.",
+"b": "She bends far over the edge of the low wooden platform, arm outstretched, the thrall below catching the loaf.",
 "other": "female thrall"
 },
 "elf-man/crafting-3": {
@@ -210,7 +213,7 @@
 },
 "elf-woman/weapon-and-shield-1": {
 "leisure": "She sits embroidering a rose on a small linen handkerchief, drawing the thread high, smiling softly.",
-"who": "Tall, voluptuous elf woman with long honey-brown waves, pointed ear tips, a silver breastplate over baby blue skirts and a tall rose-painted kite shield."
+"who": "Tall, voluptuous elf woman with long honey-brown waves, pointed ear tips, silver breastplate over pale blue skirts, tall rose-painted kite shield."
 },
 "northerner-man/frost-2": {
 "idle": "He cradles a huge snowball in his arms like a treasure, smiling down at it tenderly."
@@ -246,7 +249,10 @@
 "rest": "He sleeps curled up inside his upturned shield like a cat in a basket, smiling softly."
 },
 "northerner-woman/bow-4": {
-"celebrate": "She hugs her bow like a dear friend and rocks it, squealing with joy on one leg."
+"celebrate": "She hugs her bow like a dear friend and rocks it, squealing with joy on one leg.",
+"a": "She leans over a low wooden railing, aiming a daisy-tied arrow down, humming, as a thrall below stretches up.",
+"b": "She waves her bow over the railing as the thrall below joyfully lifts the daisy-tied arrow.",
+"other": "thrall"
 },
 "northerner-woman/dark-4": {
 "a": "She holds the dark quilt up high in both hands beside a woman sitting bolt upright on a small cot.",
@@ -342,7 +348,10 @@
 "sad": "He cradles a browned palm frond like a lost friend, his staff drooping beside him."
 },
 "southerner-man/polearm-1": {
-"rest": "He sleeps curled up on his side like a cat, snug beneath his palm-straw shoulder guard."
+"rest": "He sleeps curled up on his side like a cat, snug beneath his palm-straw shoulder guard.",
+"a": "He bends down to a thrall locked in a small pillory, gently offering a spoonful of soup.",
+"b": "He tenderly wipes the chin of the pilloried thrall, who leans up to him, soup bowl lowered.",
+"other": "pilloried thrall"
 },
 "southerner-man/survival-1": {
 "leisure": "He balances a spiny starfish on his nose, arms spread wide, delighted."
@@ -393,10 +402,16 @@
 "sad": "She rocks a big yam in her arms like a hurt pet, looking down at it sorrowfully."
 },
 "southerner-woman/throwing-2": {
-"leisure": "She tips her head back and sips a raw oyster from its craggy shell, delighted."
+"leisure": "She tips her head back and sips a raw oyster from its craggy shell, delighted.",
+"a": "She bends low, hooking a dropped basket with her harpoon, smirking, as the thrall woman stoops for it too.",
+"b": "She lifts the basket high on the end of her harpoon while the thrall woman reaches up for it.",
+"other": "thrall woman"
 },
 "westerner-man/artistry-5": {
-"leisure": "He hunches over a small felt slipper, stitching a red flower onto it, smiling tenderly."
+"leisure": "He hunches over a small felt slipper, stitching a red flower onto it, smiling tenderly.",
+"a": "He bends forward, piping softly on his hornpipe to a tavern guest who stands stiffly hugging himself.",
+"b": "He leans back piping, one knee kicked up, beaming, while the tavern guest twirls with arms flung wide.",
+"other": "tavern guest"
 },
 "westerner-man/athletics-4": {
 "idle": "He bounces the roped marble block on his back like a light knapsack, beaming."
@@ -471,7 +486,10 @@
 "idle": "She cradles her little cloud dragon in both arms like a small lamb, smiling down at it tenderly."
 },
 "wolfkin-woman/dual-wield-3": {
-"surprised": "She gathers her shredded gown against herself with both arms, blinking like a startled owl."
+"surprised": "She gathers her shredded gown against herself with both arms, blinking like a startled owl.",
+"a": "She holds huge shears wide open beside the ear of a thrall woman in a small pillory, smiling.",
+"b": "She snaps the huge shears shut beside the thrall woman's ear, gleeful, and the thrall woman recoils in terror.",
+"other": "thrall woman"
 },
 "wolfkin-woman/fire-3": {
 "sad": "She kneels and rubs soot from a worn old shoe with her thumb, ears drooping."
@@ -497,5 +515,1425 @@
 },
 "wolfkin-woman/thrall-nature-2": {
 "carry": "Lavender bundle cradled gently in both arms"
+},
+"catkin-man/animal-companion-2": {
+"a": "He dips a leafy branch into a small holy water bucket, bowing solemnly, as the old pilgrim kneels down.",
+"b": "He flings the dripping branch high over the kneeling old pilgrim, beaming as the water showers down.",
+"other": "old pilgrim"
+},
+"catkin-man/athletics-4": {
+"a": "He hoists a full barrel onto his shoulder beside a small bathtub where a mercenary sits waiting.",
+"b": "He tips the barrel upside down over the tub, and the drenched mercenary throws up both arms.",
+"other": "bathing mercenary"
+},
+"catkin-man/bow-2": {
+"a": "He hauls a full water bucket up to his chest by its rope, caring, as a thrall kneels waiting.",
+"b": "He kneels and tips the bucket low for the kneeling thrall, who drinks greedily, smiling gently.",
+"other": "thirsty thrall"
+},
+"catkin-man/bow-3": {
+"a": "He holds a tightly rolled scroll high beside a low parapet, looking down his nose at a cowering guard.",
+"b": "He lets the long scroll unroll over the parapet as the guard below clutches his head.",
+"other": "scolded guard"
+},
+"catkin-man/bow-4": {
+"a": "He bends low to take a boulder from the back of a stooped thrall, smiling kindly.",
+"b": "He heaves the boulder high above his head as the thrall straightens up, arms raised in joy.",
+"other": "tired thrall"
+},
+"catkin-man/fae-2": {
+"a": "He bends over a small shrine altar, trimming a flower garland with little shears, as a pilgrim kneels waiting.",
+"b": "He stands tall and lowers the flower garland with both hands onto the deeply bowing pilgrim, smiling kindly.",
+"other": "bowing pilgrim"
+},
+"catkin-man/fae-4": {
+"a": "He crouches behind a small altar, sneaking a wine jug off its top, grinning, as a priest leans in.",
+"b": "He stands tall and pours from the wine jug in a high stream into the delighted priest's raised cup.",
+"other": "cheering priest"
+},
+"catkin-man/firearm-2": {
+"a": "He crouches and rams a charge down the upright blunderbuss, scowling impatiently, while a thrall leans in to look.",
+"b": "He fires the blunderbuss straight up at the sky, roaring, while the thrall ducks, covering his head.",
+"other": "ducking thrall"
+},
+"catkin-man/intimidation-6": {
+"a": "He sticks out his big round belly, arms spread wide, daring the recruit to punch it.",
+"b": "He folds forward over the fist the lunging recruit sinks in his belly, roaring with delighted laughter.",
+"other": "grown recruit"
+},
+"catkin-man/negotiation-1": {
+"a": "He swings his gavel high above a small auction block with a vase, shouting, as a bidder jumps up.",
+"b": "He bows low over the auction block, handing the vase to the bidder, who reaches out joyfully.",
+"other": "winning bidder"
+},
+"catkin-man/negotiation-2": {
+"a": "He heaves a rolled fleece onto a small stand with brass scales, watching carefully, as a farmer leans in.",
+"b": "He crouches beside the brass scales weighed down by the fleece, shaking hands with the happy farmer.",
+"other": "sheep farmer"
+},
+"catkin-man/thrall-athletics-3": {
+"a": "He leans far back, pulling a two-man saw across a short log, while the lumberjack leans far forward.",
+"b": "He leans far forward, pushing the saw through the log, while the lumberjack leans far back.",
+"other": "fellow lumberjack"
+},
+"catkin-man/thrall-cooking-4": {
+"a": "He bends over a round pewter dish on his palm, wiping its rim, as a seated guest leans in.",
+"b": "He bows deeply and holds the pewter dish out to the seated guest, who throws up both arms.",
+"other": "seated guest"
+},
+"catkin-man/thrall-ranged-1": {
+"a": "He leans far back with a boomerang behind him, grinning at a male volunteer balancing an apple.",
+"b": "He stretches forward from the throw, laughing, as the boomerang knocks the apple off the cringing male volunteer.",
+"other": "male volunteer"
+},
+"catkin-man/thrall-ranged-4": {
+"a": "He holds a hand crossbow upright by his cheek, bored, as a male gambler tosses a card.",
+"b": "He aims the crossbow at arm's length, the card pinned to a post, the male gambler recoiling.",
+"other": "male gambler"
+},
+"catkin-man/unarmed-3": {
+"a": "He swings one leg over the beam of a small pillory, laughing, the pilloried man standing stiff.",
+"b": "He sits on the pillory beam, laughing, arms spread wide, the pilloried man below buckled to his knees.",
+"other": "pilloried man"
+},
+"catkin-woman/faith-3": {
+"a": "She kneels and lights a thin taper at her lantern, beside a weeping woman hunched on her knees.",
+"b": "She reaches up with the taper and lights the candle the weeping woman lifts high, gently smiling.",
+"other": "weeping woman"
+},
+"catkin-woman/intimidation-5": {
+"a": "She shoulders her way between two brawling women, one hand on each of them, stern.",
+"b": "She stands with both arms straight out, holding the two brawling women apart as they reel backwards.",
+"other": "two brawling women"
+},
+"catkin-woman/leadership-3": {
+"a": "She holds a key on a long ribbon up high in both hands before an upright maidservant.",
+"b": "She lowers the ribbon round the neck of the maidservant, who bows deeply, and smiles graciously.",
+"other": "maidservant"
+},
+"catkin-woman/ranged-unorthodox-3": {
+"a": "She crouches, gripping a waist-high hourglass on the ground with both hands, solemn, as a woman worker stoops.",
+"b": "She holds the same hourglass upside down high above her head, commanding, as the woman worker cowers.",
+"other": "woman worker"
+},
+"catkin-woman/thrall-athletics-5": {
+"a": "She stands holding her full bucket upright, a drooping female digger holding out an empty jug.",
+"b": "She bends forward, pouring water from her bucket into the jug, the female digger straightening joyfully.",
+"other": "female digger"
+},
+"catkin-woman/thrall-cooking-1": {
+"a": "She grips a fish on a small grill with her tongs, scowling, as a female captive kneels behind bars.",
+"b": "She stretches her tongs through a narrow barred gate, feeding the fish to the kneeling female captive.",
+"other": "female captive"
+},
+"catkin-woman/thrall-negotiation-1": {
+"a": "She bends over brass scales on a small counter, lowering a silver goblet, as a woman buyer leans in.",
+"b": "She stands tall and hands the silver goblet across the small counter to the deeply bowing woman buyer.",
+"other": "woman buyer"
+},
+"catkin-woman/thrall-negotiation-2": {
+"a": "She bends over a small stall table, rolling a fish in paper, grinning, as a woman customer stretches up.",
+"b": "She flings the wrapped fish off both hands to the woman customer, who leaps to catch it.",
+"other": "woman customer"
+},
+"catkin-woman/thrall-negotiation-4": {
+"a": "Grinning wickedly, she winds one open hand high behind a small sleepy mule's rump as a bidder bends close.",
+"b": "She slaps the small mule's rump, and it bucks at the bidder, who scrambles away.",
+"other": "woman bidder"
+},
+"catkin-woman/thrall-negotiation-5": {
+"a": "She hugs a small sack in one arm, pouring salt from a high scoop as a merchant leans close.",
+"b": "She hugs the full sack in one arm and heartily shakes the hand of the bowing merchant.",
+"other": "woman merchant"
+},
+"catkin-woman/thrall-ranged-3": {
+"a": "She whirls the bolas high overhead, biting her lip, as a gladiator charges at her.",
+"b": "She leans forward, throwing arm outstretched, as the bolas wrap the gladiator's legs and topple her gently.",
+"other": "female gladiator"
+},
+"catkin-woman/throwing-3": {
+"a": "She draws a big goat bell down low behind her with both hands, smiling shyly, as a thrall crouches.",
+"b": "She swings the goat bell high overhead with both hands, calling out, blushing brightly, as the thrall runs up.",
+"other": "hungry thrall"
+},
+"catkin-woman/throwing-4": {
+"a": "She raises a cleaver high over the dice on a small barrel, glaring at the gambler.",
+"b": "She bends over the barrel, cackling, her cleaver sunk into its top between split dice, as the gambler recoils.",
+"other": "woman gambler"
+},
+"dragonkin-man/cooking-3": {
+"a": "He hunches over an oyster, prying it open with his short knife, smirking, as a seated guest leans in.",
+"b": "He tips the open oyster from high above into the guest's mouth, smiling hungrily.",
+"other": "seated guest"
+},
+"dragonkin-man/cooking-5": {
+"a": "He bends over a roast on a small stand, carving with knife and fork as an officer leans in.",
+"b": "He bows and lays a slice on the officer's raised plate with his long fork, smiling graciously.",
+"other": "seated officer"
+},
+"dragonkin-man/dual-wield-1": {
+"a": "He grips a small pillory's top beam and leans far back, breathing in hugely, as the locked-in thrall squirms.",
+"b": "He lunges over the pillory beam, roaring cheerfully, while the locked-in thrall cringes with buckling knees.",
+"other": "pilloried thrall"
+},
+"dragonkin-man/leadership-1": {
+"a": "He bends, picking up a broom from the floor with both hands, smiling patiently, as a footman hurries over.",
+"b": "He stands tall and hands the upright broom to the footman, who bows and reaches for it.",
+"other": "footman"
+},
+"dragonkin-man/lore-1": {
+"a": "He winds up low behind a short bar, a brimming tankard held far back, grinning, as a clansman jumps.",
+"b": "He slings the brimming tankard across the short bar to the clansman throwing up both arms.",
+"other": "cheering clansman"
+},
+"dragonkin-man/lore-4": {
+"a": "He grips the cloth draped over a small marble dragon on a pedestal, smiling knowingly, as a visitor approaches.",
+"b": "He sweeps the cloth high off the marble dragon on its pedestal as the visitor reels back.",
+"other": "gasping visitor"
+},
+"dragonkin-man/melee-natural-or-beast-2": {
+"a": "He bends over a thrall locked in a small pillory, gripping his tight iron collar.",
+"b": "He lifts the opened collar high in both hands as the locked thrall raises his head, relieved.",
+"other": "male thrall"
+},
+"dragonkin-man/melee-natural-or-beast-3": {
+"a": "He grips the top of a small pillory and leans back, cheeks puffed, grinning at the locked thrall.",
+"b": "He leans over the pillory and puffs soot at the locked thrall, who jerks back, startled.",
+"other": "male thrall"
+},
+"dragonkin-man/melee-natural-or-beast-4": {
+"a": "He sets his forehead against the back of a thrall who leans away from a small pillory, patient.",
+"b": "He pushes low with his forehead, the thrall now bent over with his neck in the pillory.",
+"other": "male thrall"
+},
+"dragonkin-man/ranged-unorthodox-1": {
+"a": "He bends to a small brass spyglass on a stand, cranking it round, a watchman slumped dozing beside it.",
+"b": "One hand on the spyglass, he points sternly at the dozing watchman, who leaps up in fright.",
+"other": "dozing watchman"
+},
+"dragonkin-man/thrall-cooking-1": {
+"a": "He bends low over a curry pot, dipping his long ladle deep, a hungry guard leaning in close.",
+"b": "He tips the full ladle high over the bowl the hungry guard holds up, beaming.",
+"other": "hungry guard"
+},
+"dragonkin-man/thrall-lore-5": {
+"a": "He stands behind a stiff, nervous barman, guiding his hands to tip a jug over a tankard.",
+"b": "He lifts the barman's hands and the jug high, ale streaming into the tankard, both leaning back proudly.",
+"other": "new barman"
+},
+"dragonkin-woman/cooking-3": {
+"a": "She bends over her clay pot, dipping the long ladle deep, a weary soldier slouching beside it.",
+"b": "She holds the ladle high, pouring golden curry into the bowl of the weary soldier slumping with relief.",
+"other": "weary soldier"
+},
+"dragonkin-woman/crossbow-2": {
+"a": "She grips a huge standing hourglass with both hands, starting to tip it, a thrall shrinking back from it.",
+"b": "She has turned the huge hourglass upside down and leans over it, gloating at the thrall cowering below.",
+"other": "cowering thrall"
+},
+"dragonkin-woman/crossbow-4": {
+"a": "She holds a big signal flag straight up overhead in both hands, stern, a thrall striding towards her.",
+"b": "She has swept the big signal flag down low, shouting, the thrall rearing back to a halt.",
+"other": "halting thrall"
+},
+"dragonkin-woman/doctor-1": {
+"a": "She kneels upright behind a patient lying face down, lifting a hot stone high in both hands.",
+"b": "She leans her whole weight on the hot stone in the patient's back, whose head and feet fly up.",
+"other": "bathhouse patient"
+},
+"dragonkin-woman/doctor-2": {
+"a": "She bends over a bather on a stool, gripping the edge of her green clay mask with both hands.",
+"b": "She leans far back, the peeled clay mask held high in both hands, the bather throwing her arms up.",
+"other": "seated bather"
+},
+"dragonkin-woman/doctor-3": {
+"a": "She holds the silver bell high above a patient sitting bolt upright on a big pillow.",
+"b": "She bends low, the silver bell lowered beside the patient now curled up asleep on the pillow.",
+"other": "sleepless patient"
+},
+"dragonkin-woman/dual-wield-1": {
+"a": "She dips a long mop into a small bucket, grinning, a prisoner squirming in a small pillory beside her.",
+"b": "She pushes the mop up into the face of the prisoner locked in the small pillory, laughing.",
+"other": "pilloried prisoner"
+},
+"dragonkin-woman/firearm-2": {
+"a": "She peers through a spyglass, one hand on a small post bell's rope, a watchwoman napping.",
+"b": "She yanks the bell rope down, spyglass lowered, blushing, as the watchwoman leaps up in fright.",
+"other": "idle watchwoman"
+},
+"dragonkin-woman/firearm-3": {
+"a": "She dangles a handkerchief high over a small parapet, looking bored, a woman labourer leaning on a spade.",
+"b": "She lets the handkerchief drop over the parapet, smiling faintly, as the woman labourer digs frantically.",
+"other": "woman labourer"
+},
+"dragonkin-woman/firearm-4": {
+"a": "She rears back with a huge breath, speaking trumpet held high, a woman labourer slouching on a crate.",
+"b": "She bends forward bellowing through the speaking trumpet, furious, as the woman labourer tumbles off the crate.",
+"other": "slacking woman labourer"
+},
+"dragonkin-woman/negotiation-1": {
+"a": "She holds a crimson dye cake high above a level brass scale, smiling slyly, the buyer leaning in.",
+"b": "She bends low, pressing the dye cake into the sunken scale pan, while the buyer throws up both arms.",
+"other": "cloth buyer"
+},
+"dragonkin-woman/ranged-unorthodox-1": {
+"a": "She tiptoes up to a guardswoman dozing on a stool, cymbals spread wide, grinning mischievously.",
+"b": "She clashes the cymbals together, laughing, as the guardswoman leaps off the stool, arms flung up.",
+"other": "dozing guardswoman"
+},
+"dragonkin-woman/roguery-2": {
+"a": "She bends to a seated noblewoman and takes hold of her cravat, smiling boldly.",
+"b": "She leans far back and pulls the stumbling noblewoman onto her feet by her cravat, laughing.",
+"other": "startled noblewoman"
+},
+"dragonkin-woman/spirit-nature-4": {
+"a": "She raises a long ivy strand high in both hands above two brides' joined hands.",
+"b": "She leans back and pulls the ivy knot tight round the brides' hands as they embrace, delighted.",
+"other": "two grown brides"
+},
+"dragonkin-woman/thrall-cooking-2": {
+"a": "She raises an upside-down custard cup high above a plate, nervously holding her breath, a guardswoman leaning in.",
+"b": "She bows and offers the wobbling custard on its plate to a guardswoman, who throws up her arms in delight.",
+"other": "guardswoman"
+},
+"dragonkin-woman/thrall-cooking-5": {
+"a": "She bends over a small roast on a block, pressing in the carving knife, grinning, a mercenary leaning close.",
+"b": "She lifts a thick slab of meat on the knife to a mercenary, who eagerly holds up her plate.",
+"other": "mercenary"
+},
+"dragonkin-woman/two-handed-heavy-1": {
+"a": "She raises her hammer high beside a leaning pillory post, its dark silhouetted thrall cringing away.",
+"b": "She bends low, hammer resting on the now upright post, the silhouetted thrall jolted stiffly straight.",
+"other": "pilloried thrall"
+},
+"dragonkin-woman/two-handed-heavy-2": {
+"a": "She bends over the pillory, lips pursed to blow on the stiff silhouetted thrall's bare nape.",
+"b": "She straightens with one hand on the pillory, smirking, as the silhouetted thrall hangs limp in a faint.",
+"other": "pilloried thrall"
+},
+"dragonkin-woman/two-handed-heavy-3": {
+"a": "She squats under a small pillory, shoulders against its beam, its silhouetted thrall looking round in alarm.",
+"b": "She stands tall with the pillory across her shoulders, laughing, the silhouetted thrall dangling and kicking.",
+"other": "pilloried thrall"
+},
+"dragonkin-woman/two-handed-heavy-4": {
+"a": "She shuffles up yawning, both hands on the back of a shouting silhouetted thrall in a pillory.",
+"b": "She lies slumped asleep over the silhouetted thrall's back, who sags quiet in the pillory, knees buckled.",
+"other": "pilloried thrall"
+},
+"easterner-man/crossbow-1": {
+"a": "He crouches and aims his arbalest upward, a hammer tied to its bolt, as a silhouetted thrall waves both arms.",
+"b": "He stands with the arbalest kicked up high, as the silhouetted thrall leaps to catch the hammer.",
+"other": "thrall"
+},
+"easterner-man/crossbow-2": {
+"a": "He yawns and grabs the collar of a silhouetted thrall toppling over a low railing.",
+"b": "Looking away, bored, he hoists the flailing silhouetted thrall by the collar above the low railing.",
+"other": "thrall"
+},
+"easterner-man/crossbow-3": {
+"a": "He stands on a low watch platform, crutch raised high, spotting a limping silhouetted thrall below.",
+"b": "He kneels on the low platform, smiling, lowering the crutch into the silhouetted thrall's raised hands.",
+"other": "limping thrall"
+},
+"easterner-man/crossbow-4": {
+"a": "He bawls, a bundled cloth swung back overhead, at a silhouetted thrall drooping in the heat.",
+"b": "He leans out scowling, the cloth flung wide over the silhouetted thrall, who straightens in relief.",
+"other": "sunburnt thrall"
+},
+"easterner-man/thrall-doctor-5": {
+"a": "He leans close over a hunched seated soldier, pushing a needle into his shoulder, perfectly calm.",
+"b": "He straightens and pulls the thread out long until it snaps, while the soldier sags in relief.",
+"other": "wounded soldier"
+},
+"easterner-man/thrall-leadership-1": {
+"a": "He holds the whole tally stick high in both fists, about to snap it, as a chained thrall shuffles up.",
+"b": "He strides forward and hands half of the snapped tally stick to the chained thrall reaching for it.",
+"other": "chained thrall"
+},
+"easterner-man/throwing-1": {
+"a": "He crouches atop a small tiled watchtower roof, about to slide, grinning, as the lookout leans out below.",
+"b": "He lands seated on the shoulders of the lookout, who buckles with arms flung wide.",
+"other": "lookout"
+},
+"easterner-woman/bow-3": {
+"a": "She crouches grinning, both hands on a low parapet, ready to vault it, as a thrall woman slouches dozing beyond.",
+"b": "She squats on top of the parapet, whistling through her fingers as the thrall woman jumps to attention.",
+"other": "startled thrall woman"
+},
+"easterner-woman/doctor-1": {
+"a": "She kneels and lifts a lying woman's head with one hand, holding her porridge spoon ready, tender.",
+"b": "She feeds the woman the spoonful of porridge as the woman sits upright against her arm, smiling proudly.",
+"other": "feverish woman"
+},
+"easterner-woman/doctor-5": {
+"a": "She leans over a guest lying on a short bench, both hands gripping a glass cup on her back.",
+"b": "She rears back smirking, the popped-off glass cup high in both hands, as the guest arches up yelping.",
+"other": "bathhouse guest"
+},
+"easterner-woman/faith-1": {
+"a": "She bends down low and takes a kneeling, hunched penitent under the arms, full of pity.",
+"b": "She stands tall, hugging the penitent tightly, who clings to her with both arms.",
+"other": "penitent"
+},
+"easterner-woman/faith-3": {
+"a": "She stoops low over a kneeling, bowed widow, pressing a paper charm into her hands, tender.",
+"b": "She stands upright, the widow now standing too, their joined hands lifting the paper charm between them.",
+"other": "widow"
+},
+"easterner-woman/faith-4": {
+"a": "She bends down with her lit lamp towards the unlit candle of a kneeling, bowed pilgrim, tender.",
+"b": "She stands tall, lifting her lamp high, as the kneeling pilgrim raises a burning candle in joy.",
+"other": "pilgrim"
+},
+"easterner-woman/intimidation-7": {
+"a": "She throws her rope round the waist of a brawler who lunges forward with fists raised, shouting.",
+"b": "She leans far back, hauling the rope tight, and the brawler topples backward toward her, arms flailing.",
+"other": "brawler"
+},
+"easterner-woman/leadership-2": {
+"a": "She raises her open palm high over a thief crouching behind a bulging grain sack, one eyebrow lifted.",
+"b": "She yanks the sack aside and the thief jumps up with both arms raised, her stare icy.",
+"other": "thief"
+},
+"easterner-woman/melee-unorthodox-1": {
+"a": "She crouches with a pancake in her low frying pan, grinning at a prisoner squirming in a small pillory.",
+"b": "She swings the empty pan up high, the pancake on the pilloried prisoner's face, the prisoner's legs kicking.",
+"other": "pilloried prisoner"
+},
+"easterner-woman/thrall-cooking-1": {
+"a": "She bends low over a small noodle pot, dipping the long strainer, as a guard leans in, bowl outstretched.",
+"b": "She stands tall and tips the raised strainer, dropping long noodles into the guard's bowl, smiling.",
+"other": "guard"
+},
+"easterner-woman/thrall-doctor-1": {
+"a": "She picks a long probe from the tray at her chest, eyes level, behind a surgeon bending forward.",
+"b": "She leans far forward and lays the probe in the bent surgeon's open palm behind the surgeon's back.",
+"other": "surgeon"
+},
+"easterner-woman/thrall-doctor-4": {
+"a": "She stands behind a sitting patient, stretching a long bandage wide between both hands, smiling tenderly.",
+"b": "She hugs the bandaged patient close from behind, tying a huge bow on her, as the patient stiffens upright.",
+"other": "patient"
+},
+"easterner-woman/thrall-intimidation-2": {
+"a": "She raises her club upright in both hands before a rowdy captive waving her fists.",
+"b": "She bends over the club thumped on the floor, scowling, and the captive sits bolt upright, hugging her knees.",
+"other": "rowdy captive"
+},
+"easterner-woman/thrall-intimidation-3": {
+"a": "She shoves her level staff against a captive's crossed arms, and the captive tips backward, stumbling.",
+"b": "She throws her whole weight on the staff, grinning, while the captive stands braced and holds firm.",
+"other": "sturdy captive"
+},
+"easterner-woman/thrall-intimidation-4": {
+"a": "She reaches a pale hand toward a shouting captive who throws both arms in the air.",
+"b": "She rests her hand on the captive's bowed head as the captive kneels, silent and meek.",
+"other": "female captive"
+},
+"easterner-woman/thrall-melee-1": {
+"a": "She crouches low, hooking her spear behind a standing rival's ankle with both hands, focused.",
+"b": "She sweeps the spear up high with both hands as the rival topples backwards, legs flying.",
+"other": "female rival"
+},
+"easterner-woman/thrall-melee-4": {
+"a": "She stands firm, her sabre crossed against a rival's sword, one brow raised coolly.",
+"b": "She flicks her sabre up high, sending the sword skyward as the empty-handed rival reels back.",
+"other": "female rival"
+},
+"easterner-woman/thrall-melee-5": {
+"a": "She springs up with both hands on the back of a rival charging head down, grinning.",
+"b": "She bows deeply with both arms spread, beaming, while the rival behind her sprawls face down.",
+"other": "female rival"
+},
+"elf-man/alchemy-5": {
+"a": "He presses both oiled palms onto the shoulders of a customer hunched on a stool, smiling warmly.",
+"b": "He bends low, both palms pushed down to the customer's waist, the customer arching back in bliss.",
+"other": "male customer"
+},
+"elf-man/bow-1": {
+"a": "He crouches on top of a small stone arch, grinning down at a thrall dozing beneath.",
+"b": "He drops from the small arch, hanging by both hands, and the thrall leaps up in fright.",
+"other": "loafing male thrall"
+},
+"elf-man/bow-2": {
+"a": "He bends far over a low parapet, gripping the wrists of a thrall dangling below, straining.",
+"b": "He leans far back, hauling the thrall by the wrists over the low parapet, relieved.",
+"other": "slipping male thrall"
+},
+"elf-man/bow-3": {
+"a": "He blows a whistle, one arm raised high, beside a small awning and a drooping, tired thrall.",
+"b": "He sweeps his arm low toward the small awning, smiling, as the thrall flops down beneath it.",
+"other": "tired male thrall"
+},
+"elf-man/cooking-3": {
+"a": "He dips the ladle deep into the stockpot while a soldier leans in eagerly, holding out a bowl.",
+"b": "He pours the ladle high over the bowl as the soldier bends back, hoisting it in delight.",
+"other": "hungry male soldier"
+},
+"elf-man/crossbow-2": {
+"a": "He aims his crossbow at the hat of a tiptoeing thrall beside a wooden post, squinting.",
+"b": "He lowers his crossbow with a proud smirk, the hat pinned to the post, the bareheaded thrall cowering.",
+"other": "sneaking male thrall"
+},
+"elf-man/crossbow-3": {
+"a": "He leans over a low wooden railing, dangling a bolt on a string above a sleeping thrall, smirking.",
+"b": "He leans back, pulling the string up high, chuckling, as the thrall leaps up, clutching his nose.",
+"other": "dozing thrall"
+},
+"elf-man/crossbow-4": {
+"a": "He stands with two signal flags crossed low, facing a marching thrall, coldly composed.",
+"b": "He snaps both signal flags up high to the right, expressionless, as the thrall turns sharply on one heel.",
+"other": "marching thrall"
+},
+"elf-man/dark-2": {
+"a": "He clamps a glowing chain onto the collar of a slumped, lifeless armoured knight, businesslike.",
+"b": "He leans back and hauls the chain taut as the knight springs upright and salutes him.",
+"other": "armoured knight"
+},
+"elf-man/melee-unorthodox-1": {
+"a": "He whispers a joke behind his hand to a thrall locked in a small pillory, twinkling with mischief.",
+"b": "He stuffs a big cork into the laughing thrall's mouth at the small pillory, shaking with laughter.",
+"other": "pilloried thrall"
+},
+"elf-man/polearm-1": {
+"a": "He lifts an upturned bucket high above a thrall locked in a small pillory, smirking.",
+"b": "He jams the bucket down over the thrall's head with both hands, laughing, the thrall's legs kicking.",
+"other": "pilloried thrall"
+},
+"elf-man/ranged-unorthodox-3": {
+"a": "He kneels on a low wooden platform, holding up a round loaf on his rope; a thrall stretches up below.",
+"b": "He leans down over the platform, the loaf lowered on its rope into the thrall's reaching arms.",
+"other": "thrall"
+},
+"elf-woman/bow-2": {
+"a": "She leans far back, a big pinecone raised behind her head, grinning at a thrall slumped asleep below.",
+"b": "She bends far forward, having just hurled the pinecone down at the dozing thrall, who jolts awake.",
+"other": "dozing thrall"
+},
+"elf-woman/crossbow-1": {
+"a": "She stoops at a small brass telescope on a stand, squinting suspiciously through it at a worker lounging about.",
+"b": "She stands tall behind the lowered telescope, pointing sternly, as the dawdling worker jumps up in fright.",
+"other": "dawdling worker"
+},
+"elf-woman/faith-3": {
+"a": "She holds a small wooden charm up high in both hands, singing softly before a mourner with bowed head.",
+"b": "She bends forward and presses the wooden charm to the mourner's heart, who leans back, face lifted in relief.",
+"other": "mourner"
+},
+"elf-woman/leadership-2": {
+"a": "She wipes one gloved finger along a small shelf, eyes narrowed in suspicion, as a maid stands stiffly by.",
+"b": "She stands upright and thrusts her dusty fingertip at the maid, who shrinks back in shame.",
+"other": "maid"
+},
+"elf-woman/lore-2": {
+"a": "She shakes the pewter shaker high over her shoulder behind a small bar counter, grinning; a guest leans in.",
+"b": "She stretches across the small counter, sliding the shaker to the guest, who throws up both arms.",
+"other": "thirsty guest"
+},
+"elf-woman/melee-natural-or-beast-2": {
+"a": "Gripping a small pillory, she rears back with a huge breath; the dark prisoner cowers.",
+"b": "Gripping the pillory, she lunges forward roaring, the dark prisoner's hair and legs blown straight back.",
+"other": "pilloried prisoner"
+},
+"elf-woman/melee-natural-or-beast-3": {
+"a": "Timidly, she holds a lantern low beside a dark captive slumped in a small pillory.",
+"b": "She lifts the lantern high, her huge wolf shadow looming over the pilloried captive, who recoils.",
+"other": "pilloried captive"
+},
+"elf-woman/melee-natural-or-beast-4": {
+"a": "Grinning, she digs in and grips a taut rope, a dark captive pulling back hard.",
+"b": "She leans far back, hauling the rope in, the dark captive sliding face-first through mud.",
+"other": "captive"
+},
+"elf-woman/negotiation-4": {
+"a": "She bends low over a small counting table, one finger on a single coin, the borrower cringing opposite.",
+"b": "She slides the coin across the small table at arm's length to the cringing borrower, stern.",
+"other": "borrower"
+},
+"elf-woman/thrall-ranged-5": {
+"a": "She pulls a clumsy gladiator's ring arm far back by the wrist, stern, the gladiator wobbling.",
+"b": "She swings the gladiator's arm forward by the wrist, the ring flying, the gladiator toppling after it.",
+"other": "clumsy gladiator"
+},
+"northerner-man/firearm-4": {
+"a": "He holds a steaming soup kettle high on a rope, scowling, a hungry thrall stretching up from below.",
+"b": "He bends low, lowering the kettle on its rope to the thrall reaching up eagerly, scowling.",
+"other": "hungry thrall"
+},
+"northerner-man/thrall-cooking-1": {
+"a": "He bends over a small roast, the long knife starting its first slice, a seated diner leaning in.",
+"b": "He stands tall, laying the slice from his long knife onto the plate the diner holds up.",
+"other": "seated male diner"
+},
+"northerner-man/thrall-crafting-2": {
+"a": "He leans in, three loose hemp strands spread wide in his hands, his burly workmate gripping the far ends.",
+"b": "He leans far back, hauling the finished twisted rope tight, beaming, as his workmate leans back too.",
+"other": "burly workmate"
+},
+"northerner-man/thrall-roguery-1": {
+"a": "He bows and pours wine for a laughing nobleman, his free hand slipping inside the nobleman's coat.",
+"b": "He leans away with the jug, the stolen letter high behind him, while the nobleman rocks with laughter.",
+"other": "laughing nobleman"
+},
+"northerner-man/thrall-roguery-2": {
+"a": "He holds a ripe fig close in both hands, about to split it, while a nobleman leans in.",
+"b": "He stretches both hands out, offering half the split fig, the nobleman throwing up his hands, delighted.",
+"other": "plump nobleman"
+},
+"northerner-man/thrall-roguery-3": {
+"a": "He hugs a huge bunch of peonies to his belly, blushing at a nobleman who stands waiting.",
+"b": "He bows low, heaping the peonies into the arms of the nobleman, who leans back overjoyed.",
+"other": "slender nobleman"
+},
+"northerner-man/thrall-roguery-4": {
+"a": "He holds a shawl up high in both hands behind a hunched, shivering nobleman, attentive.",
+"b": "He bends down and wraps the shawl snugly round the nobleman, who straightens up in relief.",
+"other": "elderly nobleman"
+},
+"northerner-man/thrall-roguery-5": {
+"a": "He grips the edge of a narrow closed curtain, candelabrum raised, while a nobleman waits shyly.",
+"b": "He sweeps the curtain wide open and bows, beaming, as the nobleman strides through with arms spread.",
+"other": "nobleman"
+},
+"northerner-man/throwing-1": {
+"a": "He crouches, holding a gold chakram low in both hands, grinning at a thrall dozing on a stool.",
+"b": "He stretches up tall, flashing the chakram in both hands, and the dazzled thrall topples off his stool.",
+"other": "thrall"
+},
+"northerner-woman/melee-natural-or-beast-2": {
+"a": "She grips a small pillory's top and leans far back, hauling it and the bowed prisoner towards her, grinning.",
+"b": "She shoves the same pillory far over with her whole weight, cackling, as the locked prisoner's legs fly up.",
+"other": "prisoner"
+},
+"northerner-woman/melee-natural-or-beast-3": {
+"a": "She holds a frilly maid's cap up high by its ribbons over a pilloried prisoner, smiling sweetly.",
+"b": "She bends close and pulls the cap's bow tight under the prisoner's chin as the prisoner squirms away.",
+"other": "prisoner"
+},
+"northerner-woman/melee-natural-or-beast-4": {
+"a": "She holds a falcon's leather hood up high above a shouting pilloried prisoner, calm and aloof.",
+"b": "She leans down and draws the hood snug over the prisoner's head, and the prisoner droops, hushed.",
+"other": "prisoner"
+},
+"northerner-woman/negotiation-1": {
+"a": "She raises a small hammer over a salt block, scales in her other hand, as a buyer leans in.",
+"b": "She holds the loaded scales up high, hammer lowered, smiling sweetly as the buyer throws up her hands.",
+"other": "buyer"
+},
+"northerner-woman/thrall-leadership-1": {
+"a": "She holds a shovel upright in both hands, looking coldly at a thrall slouching with folded arms.",
+"b": "She leans in and shoves the shovel into the arms of the thrall, who staggers back clutching it.",
+"other": "thrall"
+},
+"northerner-woman/thrall-leadership-2": {
+"a": "She leans back with one foot lifted, whistle in her teeth, watching a thrall stumble beside her.",
+"b": "She stamps down hard, blowing the whistle, and the thrall marches upright in step with her.",
+"other": "thrall"
+},
+"northerner-woman/thrall-leadership-3": {
+"a": "She bends low, dipping a long ladle into a small porridge pot, while a thrall waits with a bowl.",
+"b": "She stands tall, pouring the ladle into the bowl the thrall holds up eagerly, smiling kindly.",
+"other": "thrall"
+},
+"northerner-woman/thrall-leadership-4": {
+"a": "She holds the white flag high overhead, stern, while a porter with a sack on her back waits.",
+"b": "She sweeps the white flag down low to the right, and the porter strides off with the sack.",
+"other": "porter"
+},
+"northerner-woman/thrall-leadership-5": {
+"a": "She bends over a small bundle, guiding a kneeling newcomer's hands along a loose striped cloth strip.",
+"b": "She and the newcomer lean far back from the bundle, pulling the striped strip tight, both pleased.",
+"other": "newcomer"
+},
+"northerner-woman/thrall-negotiation-1": {
+"a": "She bends low over the open ledger, coldly striking out a line with a quill; the buyer leans in.",
+"b": "She stands tall and thrusts the open ledger out at the buyer, who reels back, hands thrown up.",
+"other": "female buyer"
+},
+"northerner-woman/thrall-negotiation-2": {
+"a": "She holds the loaded grain scales up at eye level, watching narrowly, as the buyer stoops to look.",
+"b": "She bends and tips the grain from the scale pan into the sack the stooping buyer holds open.",
+"other": "female buyer"
+},
+"northerner-woman/thrall-negotiation-3": {
+"a": "She swings a butter-heaped paddle high over her shoulder, tub on hip, grinning, as the customer lifts a bowl.",
+"b": "She slaps the butter off her paddle into the customer's bowl, and the customer's knees buckle.",
+"other": "female customer"
+},
+"northerner-woman/thrall-negotiation-4": {
+"a": "She holds the long amber necklace up high, stretched wide, smiling temptingly, as the rich lady leans in.",
+"b": "She leans in and fastens the necklace round the neck of the rich lady, who swoons backwards.",
+"other": "rich lady"
+},
+"northerner-woman/thrall-negotiation-5": {
+"a": "She hunches over her open coin box, shyly picking out a coin, while the seller leans in, hands cupped.",
+"b": "She reaches out and drops coins into the cupped hands of the seller, who bows low in thanks.",
+"other": "female seller"
+},
+"northerner-woman/thrall-roguery-5": {
+"a": "She pours wine from the raised jug into the cup of the admirer leaning in close.",
+"b": "She shoves the admirer's puckered face away at arm's length, jug held back, blushing furiously.",
+"other": "female admirer"
+},
+"northerner-woman/weapon-and-shield-2": {
+"a": "She eagerly dips a long ladle into a small soup pot, bending low, as the pilloried thrall strains forward.",
+"b": "She holds the ladle up high to the pilloried thrall, who jerks back as soup spills, horrified.",
+"other": "pilloried thrall"
+},
+"northerner-woman/weapon-and-shield-4": {
+"a": "She bends and quietly dips a wooden cup into a small water bucket, as the pilloried thrall leans closer.",
+"b": "She tips up the pilloried thrall's chin and holds the cup to her lips; the thrall drinks greedily.",
+"other": "pilloried thrall"
+},
+"orc-man/crossbow-1": {
+"a": "He leans over a short parapet, holding a full mug upright, bored, above the dozing thrall slumped below.",
+"b": "He tips the mug upside down over the parapet, and the dozing thrall below leaps up.",
+"other": "dozing thrall"
+},
+"orc-man/dual-wield-1": {
+"a": "He raises one axe high in both hands above a log on a block; the pilloried thrall flinches.",
+"b": "He bends over the split log, axe sunk in the block, glancing gently at the pilloried thrall, who slumps.",
+"other": "pilloried thrall"
+},
+"orc-man/firearm-4": {
+"a": "He squints closely at a long paper list, pencil raised high, as the soldier stands stiffly to attention.",
+"b": "He ticks the list with a flourish, smiling proudly as the soldier snaps a salute.",
+"other": "saluting soldier"
+},
+"orc-man/ranged-unorthodox-2": {
+"a": "He crouches with a flat round loaf drawn back at his hip, calmly aiming; the hungry thrall leans forward.",
+"b": "He skims the flat loaf away low, arm stretched out, and the hungry thrall leaps for it.",
+"other": "hungry thrall"
+},
+"orc-man/ranged-unorthodox-4": {
+"a": "He stands behind a low stone parapet, net swung back over his shoulder, as a runaway thrall sprints below.",
+"b": "He leans out over the low parapet, his net spread over the runaway thrall who tumbles below.",
+"other": "runaway thrall"
+},
+"orc-man/roguery-1": {
+"a": "He kneels upright at his tea tray, pouring from a high-held teapot, as the lonely guest slumps opposite.",
+"b": "He bows low over the tea tray, tenderly holding the lonely guest's drooping hand in both of his.",
+"other": "lonely guest"
+},
+"orc-man/roguery-5": {
+"a": "He sits upright at the small game board, a black stone raised high, the guest leaning in.",
+"b": "He leans far over the game board, pressing the black stone down as the guest slumps back.",
+"other": "guest"
+},
+"orc-man/spirit-unorthodox-2": {
+"a": "He leans over a tall grave candle, reaching to pinch its burning wick, as a smoke soldier bows opposite.",
+"b": "He stands stiffly upright beside the snuffed grave candle as the smoke soldier, a dark silhouette, salutes him.",
+"other": "smoke soldier"
+},
+"orc-man/thrall-cooking-1": {
+"a": "He bends low over the porridge pot, dipping the ladle deep, while a sleepy thrall slouches beside him, yawning.",
+"b": "He stands tall and pours porridge from the raised ladle into the sleepy thrall's bowl, smiling.",
+"other": "sleepy thrall"
+},
+"orc-man/thrall-cooking-3": {
+"a": "He bends over a small chowder pot, blowing on a steaming spoonful, as a tired thrall sits slumped opposite.",
+"b": "He stretches out the long spoon and feeds the tired thrall leaning eagerly forward, smiling kindly.",
+"other": "tired thrall"
+},
+"orc-man/thrall-cooking-4": {
+"a": "He bends low over a small table's roast, drawing the long knife through, as a hungry guard leans in.",
+"b": "He stands upright and lowers a slice from his long knife onto the hungry guard's held-out plate, satisfied.",
+"other": "hungry guard"
+},
+"orc-man/thrall-tailoring-1": {
+"a": "He kneels behind a recruit in an overlong coat, opening the shears wide at its hem.",
+"b": "He leans back with the shears closed, holding up the long cut strip, as the recruit turns around proudly.",
+"other": "recruit"
+},
+"orc-man/thrall-tailoring-4": {
+"a": "He stretches up behind his master, setting the clothes brush on the coat's shoulder, attentive.",
+"b": "He crouches low behind his master, the clothes brush swept down to the coat's hem, satisfied.",
+"other": "master"
+},
+"orc-man/weapon-and-shield-2": {
+"a": "He wrings out a wet cloth over a wooden bucket, bending low, as a prisoner sags in a pillory.",
+"b": "He stretches up to wipe the brow of the prisoner sagging gratefully in the narrow pillory.",
+"other": "pilloried prisoner"
+},
+"orc-woman/artistry-1": {
+"a": "She sets the bow to her viol while a rowdy drinker waves her tankard, shouting.",
+"b": "She ends a long, wide bow stroke across her viol, and the rowdy drinker slumps asleep.",
+"other": "rowdy drinker"
+},
+"orc-woman/artistry-3": {
+"a": "She draws a deep breath, horn held low, beside a feaster slouching on a stool.",
+"b": "She sounds the horn raised high, and the feaster leaps up, fist in the air.",
+"other": "feaster"
+},
+"orc-woman/crossbow-1": {
+"a": "She crouches low, hiding a lantern behind her cupped hand, watching a thrall creep past on all fours.",
+"b": "She stands tall, thrusting the lantern up high, sternly, as the thrall rears back shielding her eyes.",
+"other": "creeping thrall"
+},
+"orc-woman/crossbow-2": {
+"a": "She stands on a small log raft, cheerfully reaching a long pole toward a thrall flailing in the water.",
+"b": "She leans back hard on the pole, lifting the soaked, kicking thrall from the water on its end.",
+"other": "stranded thrall"
+},
+"orc-woman/crossbow-4": {
+"a": "She leans lazily on a barrel, closed spyglass against her shoulder, bored, as a thrall tiptoes behind her.",
+"b": "She leans far over the barrel, long spyglass at her eye, gleefully spotting the thrall tiptoeing away.",
+"other": "fleeing thrall"
+},
+"orc-woman/intimidation-5": {
+"a": "She hooks a thrall's little finger with her own as the thrall leans back, refusing.",
+"b": "She strolls ahead, smiling, towing the slouching thrall along behind her by the little finger.",
+"other": "huge thrall"
+},
+"orc-woman/mining-3": {
+"a": "She drives her spade into a low heap of rocks, a miner straining out of it waist-deep, arms reaching.",
+"b": "She leans far back, spade in one hand, hauling the miner out of the rocks by the arm.",
+"other": "buried miner"
+},
+"orc-woman/mining-5": {
+"a": "She stamps one foot on a short upright ladder's lowest rung, squinting carefully, as a miner crouches beside it.",
+"b": "She leans out from the ladder by one arm, waving down the miner climbing below her, smiling.",
+"other": "climbing miner"
+},
+"orc-woman/polearm-1": {
+"a": "She heaves up the top board of a small pillory, a prisoner stooping into it.",
+"b": "She leans on the shut pillory board, gently tucking straw under the slumped prisoner's wrists.",
+"other": "pilloried prisoner"
+},
+"orc-woman/polearm-2": {
+"a": "She bends to a prisoner in a small pillory and tips her chin up with one finger, teasing.",
+"b": "She stands tall and turns a big key in the pillory's lock, smug, while the prisoner sags.",
+"other": "pilloried prisoner"
+},
+"orc-woman/polearm-3": {
+"a": "She raises one open hand high above a sulking prisoner in a small pillory, beaming kindly.",
+"b": "She bends over and pats the prisoner's head flat with her big hand, laughing, the prisoner's knees buckling.",
+"other": "pilloried prisoner"
+},
+"orc-woman/polearm-4": {
+"a": "She heaves up the top board of a small pillory with both hands over a cowering prisoner, stern.",
+"b": "She slams the pillory's top board shut with a swing of her hip, smirking, the prisoner's hands splayed.",
+"other": "pilloried prisoner"
+},
+"orc-woman/ranged-unorthodox-1": {
+"a": "She leans back, a long whip trailing behind her, as a thrall dawdles under a heavy sack.",
+"b": "She cracks the long whip high into the sky, beaming, as the thrall scurries off with the sack.",
+"other": "thrall"
+},
+"orc-woman/ranged-unorthodox-2": {
+"a": "Sitting on a stool, she tips her staff sling far back, eyeing a curled-up sleeper mischievously.",
+"b": "Her staff sling is whipped forward, and the sleeper leaps up clutching her bottom; she grins sleepily.",
+"other": "female sleeper"
+},
+"orc-woman/ranged-unorthodox-3": {
+"a": "Behind a low parapet, she draws her hook and line back, coolly watching a loaf thief sneak.",
+"b": "She yanks the line up high, the loaf dangling from her hook, the thief jumping after it.",
+"other": "female thief"
+},
+"orc-woman/ranged-unorthodox-4": {
+"a": "She swings her mallet high overhead while a helper hugs the loose upright beam, both determined.",
+"b": "Her mallet is down on the beam, now driven deep, the helper shaken off her feet.",
+"other": "female helper"
+},
+"orc-woman/roguery-1": {
+"a": "She lifts the teapot from a low tea table beside a slumped, lonely guest, smiling gently.",
+"b": "She pours a long, high arc of tea into the cup of the guest, now sitting tall.",
+"other": "lonely female guest"
+},
+"orc-woman/roguery-2": {
+"a": "She reaches up and takes the big cloak by the shoulders of a stiff, upright guest.",
+"b": "She sweeps the cloak away in a wide swirl beside a coat stand as the guest bows.",
+"other": "female guest"
+},
+"orc-woman/roguery-3": {
+"a": "She draws a shy guest close by the waist and hand to begin a slow dance.",
+"b": "She dips the same guest low over her arm, who hangs back limp and spellbound.",
+"other": "elegant female guest"
+},
+"orc-woman/roguery-4": {
+"a": "She stands beside a seated, stiff-backed noble and holds a rolled scroll upright in both hands, composed.",
+"b": "She spreads the scroll wide in both hands, reciting, as the noble doubles over, weeping into a handkerchief.",
+"other": "seated female noble"
+},
+"orc-woman/roguery-5": {
+"a": "She holds a big loop of necklaces up high before a drab, hunched guest, grinning eagerly.",
+"b": "She lifts a hand mirror to the guest, who now poses proudly, draped in the necklaces.",
+"other": "drab female guest"
+},
+"orc-woman/thrall-doctor-2": {
+"a": "She kneels at a small basin, scrubbing a seated guest's raised foot, beaming.",
+"b": "She hugs the guest's foot in a big towel, rubbing it dry, delighted, as the guest leans back.",
+"other": "seated female guest"
+},
+"orc-woman/thrall-doctor-3": {
+"a": "She kneels beside a weak patient on a low pallet and gently lifts her head.",
+"b": "She holds the patient sitting up against her shoulder and spoons broth into her mouth, smiling tenderly.",
+"other": "weak female patient"
+},
+"orc-woman/thrall-intimidation-4": {
+"a": "She pushes her club, held crosswise, against a brawling captive who swings her fists at her.",
+"b": "She shoves the club out at arm's length, growling, and the captive topples back onto her bottom.",
+"other": "brawling female captive"
+},
+"orc-woman/unarmed-1": {
+"a": "She spins on one foot, holding a dizzy woman flat overhead on both hands, grinning.",
+"b": "She bends forward, setting the woman upright on her wobbly feet, hands steadying her waist, smiling warmly.",
+"other": "dizzy woman"
+},
+"southerner-man/cooking-4": {
+"a": "He bends over the fish platter, laying down one last lemon slice, as the seated captain leans in hungrily.",
+"b": "He bows, presenting the fish platter to the seated captain, who throws up both hands in delight.",
+"other": "ship's captain"
+},
+"southerner-man/doctor-2": {
+"a": "He bends close over a seated patient's shoulder, pushing in the needle, coolly focused.",
+"b": "He draws the needle high overhead, the long thread taut from the seated patient's shoulder, smiling proudly.",
+"other": "wounded patient"
+},
+"southerner-man/doctor-5": {
+"a": "He kneels and takes hold of a lying patient's crooked leg with both hands, calm.",
+"b": "He leans far back, pulling the patient's leg out straight with both hands, the patient's arms flung up.",
+"other": "injured patient"
+},
+"southerner-man/faith-4": {
+"a": "He sits carving a small wooden charm on a cord with a knife, a traveller bending in to watch.",
+"b": "He stands and hangs the wooden charm round the traveller's neck with both hands, the traveller bowing gratefully.",
+"other": "traveller"
+},
+"southerner-man/firearm-1": {
+"a": "He bends far over a low stone parapet, grabbing the belt of a thrall climbing down outside.",
+"b": "He leans back, hoisting the kicking thrall high over the low parapet by the belt, smirking sourly.",
+"other": "escaping thrall"
+},
+"southerner-man/firearm-2": {
+"a": "He holds a fat sandbag high over a low parapet, a thrall asleep sitting against its foot.",
+"b": "He bends over the low parapet with open hands, the sandbag landed, the thrall leaping up in fright.",
+"other": "dozing thrall"
+},
+"southerner-man/firearm-3": {
+"a": "He crouches on tiptoe beside a thrall asleep on a stool, holding a paper rocket low, grinning.",
+"b": "He stretches up, the rocket flying from his raised hand, as the thrall tumbles backwards off the stool.",
+"other": "dozing thrall"
+},
+"southerner-man/polearm-2": {
+"a": "He raises his upright lance off the ground, looking sternly at a thrall slouching in a small pillory.",
+"b": "He raps the lance butt hard on the ground, and the pilloried thrall snaps up straight.",
+"other": "pilloried thrall"
+},
+"southerner-man/polearm-3": {
+"a": "He hooks a thrall by the collar with his billhook, and the thrall leans away, heels dug in.",
+"b": "He hauls the billhook back, stone-faced, and the thrall lies bent into the small pillory, arms flailing.",
+"other": "struggling thrall"
+},
+"southerner-man/polearm-4": {
+"a": "He eagerly lays his upright spear shaft along the back of a thrall slumping in a small pillory.",
+"b": "He presses the spear shaft flat, nodding proudly, and the pilloried thrall stands straight as a board.",
+"other": "pilloried thrall"
+},
+"southerner-man/roguery-5": {
+"a": "He leans toward a stiff, upright guest and whispers behind his open fan, smiling slyly.",
+"b": "He leans back, fan snapped shut, smirking, as the guest doubles over laughing, holding his belly.",
+"other": "noble guest"
+},
+"southerner-man/spirit-nature-1": {
+"a": "He stands tall, holding a scorpion charm high on its cord above a kneeling pilgrim with bowed head.",
+"b": "He bends low, tying the charm's cord behind the neck of the pilgrim, who throws his arms wide.",
+"other": "kneeling pilgrim"
+},
+"southerner-man/thrall-athletics-2": {
+"a": "He stands tall with the jar on his shoulder while a kneeling workman holds up an empty bowl.",
+"b": "He bends low and pours water from the jar into the bowl, the workman leaning in eagerly.",
+"other": "thirsty workman"
+},
+"southerner-man/thrall-negotiation-2": {
+"a": "He bends over the wax tablet held close, writing the terms, sharp-eyed, while the merchant leans in, arms spread.",
+"b": "He holds the tablet out at arm's length, smiling coolly, while the merchant bows and presses a seal into it.",
+"other": "wine merchant"
+},
+"southerner-man/thrall-negotiation-3": {
+"a": "He hunches over a gold cup, scratching it with his thumbnail, one eye narrowed, while the merchant leans in anxiously.",
+"b": "He stands straight and holds the gold cup out, unimpressed, while the merchant clutches his head in despair.",
+"other": "rich merchant"
+},
+"southerner-man/unarmed-1": {
+"a": "He draws one knee back beside a hanging sandbag, scowling, while a dark thrall leans close to look.",
+"b": "He drives his knee through the bursting sandbag, and the dark thrall leaps back in fright.",
+"other": "thrall"
+},
+"southerner-man/unarmed-2": {
+"a": "He aims a steel needle at the shoulder of a slumped dark thrall whose arm hangs limp.",
+"b": "He pricks the shoulder with the needle, and the dark thrall's arm shoots straight up.",
+"other": "thrall"
+},
+"southerner-man/unarmed-3": {
+"a": "He crouches with both hands on a dark thrall lying stiff as a log, grinning eagerly.",
+"b": "He runs forward pushing with both arms, and the dark thrall rolls over, limbs flailing.",
+"other": "thrall"
+},
+"southerner-man/unarmed-4": {
+"a": "He reaches out and pinches the nose of a dark thrall who stands tall, arms crossed.",
+"b": "He pulls the nose down low, unbothered, and the dark thrall bows deeply, arms flailing.",
+"other": "thrall"
+},
+"southerner-woman/athletics-4": {
+"a": "She stands on a short raised log, pulling the upright pit saw high while the sawyer below reaches up.",
+"b": "She bends deep, pushing the saw down as a plank falls free and the sawyer below crouches.",
+"other": "sawyer"
+},
+"southerner-woman/thrall-leadership-1": {
+"a": "She pulls a round loaf out of a burly labourer's arms as the woman leans back, clinging to it.",
+"b": "She turns her back and holds the loaf out at full reach, unmoved, while the labourer slumps, her head bowed.",
+"other": "burly labourer"
+},
+"southerner-woman/thrall-leadership-2": {
+"a": "She leans forward to grab a thick rope with both roped hands, grinning, a crewwoman reaching in behind her.",
+"b": "She leans far back with the thick rope hauled to her chest, cheering, the crewwoman heaving behind her.",
+"other": "crewwoman"
+},
+"southerner-woman/thrall-negotiation-5": {
+"a": "She bends over a small table, arms curled round a coin heap, counting anxiously, while the woman merchant leans in.",
+"b": "She sweeps the coins off the table with both arms, relieved, while the woman merchant stoops, holding her purse open.",
+"other": "woman merchant"
+},
+"southerner-woman/throwing-3": {
+"a": "She grabs a straying thrall woman by both shoulders from behind as the thrall woman leans away.",
+"b": "She marches the thrall woman off to the right, pushing both shoulders at arm's length, stern.",
+"other": "thrall woman"
+},
+"southerner-woman/throwing-4": {
+"a": "She bends down and picks up a giant leaf by its stem beside a thrall woman drooping in the heat.",
+"b": "She holds the giant leaf high like a parasol over the thrall woman, who straightens up gratefully.",
+"other": "thrall woman"
+},
+"southerner-woman/two-handed-heavy-2": {
+"a": "She grips the pillory's top beam and leans far back, cheeks puffed, as the pilloried woman shrinks away.",
+"b": "She grips the pillory's top beam and bellows a song at the pilloried woman, who squirms, knees knocking.",
+"other": "pilloried woman"
+},
+"southerner-woman/weapon-and-shield-2": {
+"a": "She stands beside the stooping pilloried woman, drawing her own long ponytail back in one hand, grinning mischievously.",
+"b": "She bends over the small pillory, tickling the pilloried woman's nose with her ponytail as the pilloried woman squirms.",
+"other": "pilloried woman"
+},
+"southerner-woman/weapon-and-shield-3": {
+"a": "She trips over her own feet, arms flung out, horrified, toward the pilloried woman, who shrinks back.",
+"b": "She sprawls over the small pillory, her forehead bumping the head of the flinching pilloried woman, wincing in apology.",
+"other": "pilloried woman"
+},
+"southerner-woman/weapon-and-shield-4": {
+"a": "She skips up, arms spread wide and lips puckered, full of glee, as the pilloried woman leans away.",
+"b": "She holds the pilloried woman's head and plants a big kiss on the forehead as the pilloried woman cringes.",
+"other": "pilloried woman"
+},
+"westerner-man/animal-companion-2": {
+"a": "He stands tall, solemnly raising a wooden charm on a cord over the kneeling widower, who bows low.",
+"b": "He bends low and gently hangs the wooden charm around the neck of the kneeling widower, who straightens up.",
+"other": "kneeling widower"
+},
+"westerner-man/athletics-5": {
+"a": "He leans far over a short beam, pushing the long saw away, stern, as the apprentice braces the beam.",
+"b": "He leans far back with the long saw, satisfied, the beam falling in two as the apprentice jumps back.",
+"other": "apprentice"
+},
+"westerner-man/bow-2": {
+"a": "He leans back and draws his longbow, a small bread bag on the arrow, as a kneeling thrall reaches out.",
+"b": "He bends forward with the lowered longbow, relieved, as the kneeling thrall hugs the bread bag.",
+"other": "kneeling thrall"
+},
+"westerner-man/bow-3": {
+"a": "He stands tall behind a short parapet, lifting a rolled-up scroll high, as a thrall below looks up, stooping.",
+"b": "He leans over the parapet, shouting proudly, the long scroll unrolled downward, as the thrall bows low.",
+"other": "thrall"
+},
+"westerner-man/doctor-1": {
+"a": "He bends low over a patient curled on a short cot, gripping the blanket covering him.",
+"b": "He stands tall, sweeping the blanket high with both hands as the patient sits up stretching.",
+"other": "patient"
+},
+"westerner-man/doctor-3": {
+"a": "He lifts a big pillow high in both hands beside a patient slumped on a cot.",
+"b": "He bends low, tucking the pillow under the patient's head as the patient sinks back, relieved.",
+"other": "patient"
+},
+"westerner-man/faith-4": {
+"a": "He raises his chain high over a kneeling prisoner who holds out his shackled wrists, solemn.",
+"b": "He bends low, chain struck to the ground, as the freed prisoner throws both arms up.",
+"other": "prisoner"
+},
+"westerner-man/melee-unorthodox-2": {
+"a": "He crouches and dangles a plumb line beside a dark thrall slouching in a small pillory.",
+"b": "He stands tall, holding the plumb line high beside the pilloried thrall, now stretched bolt upright on tiptoe.",
+"other": "thrall"
+},
+"westerner-man/melee-unorthodox-4": {
+"a": "He tiptoes up with a huge alarm clock in both hands behind a thrall dozing in a small pillory.",
+"b": "He thrusts the ringing alarm clock at the pilloried thrall's ear, smiling smugly as the thrall leaps up stiffly.",
+"other": "thrall"
+},
+"westerner-man/survival-5": {
+"a": "He guides a bending cook's knife hand onto the top of a smoked haunch on a small block, encouraging.",
+"b": "He guides the cook's knife hand down and away, a long slice curling off the haunch, both delighted.",
+"other": "cook"
+},
+"westerner-man/thrall-artistry-3": {
+"a": "He stands with the lute held close, one hand lifted to strum, gazing at a listening guest.",
+"b": "He sinks to one knee, strumming and singing upward, while the guest swoons backward, hand on heart.",
+"other": "guest"
+},
+"westerner-man/thrall-cooking-5": {
+"a": "He dips his ladle deep into the tureen on a small stool, scowling, as a captive slumps nearby.",
+"b": "He holds the ladle high, pouring soup into the raised bowl of the kneeling captive, secretly smiling.",
+"other": "captive"
+},
+"westerner-man/thrall-intimidation-1": {
+"a": "He rears back with a huge breath, fists clenched, before a dark fighter standing cockily.",
+"b": "He lunges forward roaring, fists clenched, and the dark fighter tumbles onto his backside.",
+"other": "fighter"
+},
+"westerner-man/thrall-intimidation-2": {
+"a": "He pulls two quarrelling dark captives together by their wrists, stern, while both lean stubbornly away.",
+"b": "He presses the two dark captives' hands into a handshake, beaming, while both bow their heads.",
+"other": "two captives"
+},
+"westerner-man/thrall-intimidation-3": {
+"a": "He sets the tip of his rod under the drooping chin of a slouching dark captive, disapproving.",
+"b": "He raises the rod high, and the dark captive stretches upright on tiptoe, chin lifted.",
+"other": "captive"
+},
+"westerner-man/thrall-intimidation-4": {
+"a": "He leans in, hand on the shoulder of a proud, upright dark captive, whispering in his ear.",
+"b": "He stands tall, smiling thinly, hand on the shoulder of the dark captive crumpled on his knees.",
+"other": "captive"
+},
+"westerner-man/thrall-lore-3": {
+"a": "He winds up behind a short bar, drawing a full tankard far back, grinning at a waiting tavern guest.",
+"b": "He stretches along the bar, arm flung out after the tankard, as the tavern guest dives to catch it.",
+"other": "tavern guest"
+},
+"westerner-man/thrall-lore-5": {
+"a": "He bends closely over his tablet, writing eagerly, while his master dictates with one arm sweeping high.",
+"b": "He holds the open tablet up high in front of his master, who throws up both arms in delight.",
+"other": "master"
+},
+"westerner-man/two-handed-heavy-1": {
+"a": "He stoops to push a giant key into the pillory as the male thrall strains backward.",
+"b": "He stands upright, the giant key turned in both hands, the locked male thrall sagging in the pillory.",
+"other": "male thrall"
+},
+"westerner-man/two-handed-heavy-2": {
+"a": "He squats to heave a stone block off the ground beside a kneeling male thrall reaching out.",
+"b": "He stands bent forward, setting the stone block in the arms of the male thrall, who buckles.",
+"other": "male thrall"
+},
+"westerner-man/two-handed-heavy-3": {
+"a": "He bends low to dip a big sponge in a bucket while the pilloried male thrall sulks.",
+"b": "He stretches up on tiptoe, squeezing the sponge over the pilloried male thrall, who cringes under the water.",
+"other": "male thrall"
+},
+"westerner-man/two-handed-heavy-4": {
+"a": "He holds a water ladle high out of reach while the pilloried male thrall strains up toward it.",
+"b": "He bends down kindly, holding the ladle low to the pilloried male thrall, whose head is bowed.",
+"other": "male thrall"
+},
+"westerner-woman/artistry-5": {
+"a": "She crouches with a club swung low in each hand, while her partner reaches up to catch, smiling.",
+"b": "She stretches up tall, both clubs thrown whirling from her open hands, while her partner leans back to catch.",
+"other": "partner"
+},
+"westerner-woman/athletics-4": {
+"a": "She reaches up to steady a short beam swaying on a rope that a yard worker hauls.",
+"b": "She presses the beam flat onto the low stack while the yard worker lets the rope drop.",
+"other": "yard worker"
+},
+"westerner-woman/bow-1": {
+"a": "She stands on a low wooden platform, holding a water pail high on its rope above a reaching thrall woman.",
+"b": "She kneels at the platform's edge, rope let down, as the thrall woman gratefully hugs the pail.",
+"other": "thrall woman"
+},
+"westerner-woman/bow-2": {
+"a": "She crouches on a barrel, bow drawn and aimed downward before a stooping thrall woman, letter on the arrow.",
+"b": "She leans down from the barrel, bow empty, giggling as the thrall woman jumps from the arrow.",
+"other": "thrall woman"
+},
+"westerner-woman/bow-3": {
+"a": "She crouches, hound held close on its leash, a whistle between her lips, as a thrall woman backs away.",
+"b": "She leans back on the taut leash, whistling, her hound leaping at the frightened thrall woman.",
+"other": "thrall woman"
+},
+"westerner-woman/faith-1": {
+"a": "She holds a carved charm on a wide cord above a hunched, trembling pilgrim, smiling gently.",
+"b": "She settles the charm round the pilgrim's neck, and the pilgrim stands tall, arms spread, relieved.",
+"other": "pilgrim"
+},
+"westerner-woman/firearm-2": {
+"a": "She leans back and swings a big rope noose overhead, coolly watching a thrall sneak past.",
+"b": "She hauls the rope tight around the sneaking thrall, who jerks backwards with her arms pinned.",
+"other": "sneaking thrall"
+},
+"westerner-woman/melee-natural-or-beast-4": {
+"a": "Hatchet raised high overhead, she eyes the loose peg of a small pillory, its woman prisoner cringing.",
+"b": "Bent low, she has knocked the peg home with the hatchet's blunt back, the woman prisoner slumping.",
+"other": "woman prisoner"
+},
+"westerner-woman/melee-unorthodox-2": {
+"a": "She bends low and grabs the belt of a slumped, sagging thrall with both hands.",
+"b": "She stands tall, hoisting the thrall by her belt onto her tiptoes, grinning easily.",
+"other": "grown female thrall"
+},
+"westerner-woman/melee-unorthodox-3": {
+"a": "She leans in with fists on her hips, glaring at a defiant thrall standing tall.",
+"b": "She towers upright and points at the ground, the thrall cowering on her knees before her.",
+"other": "grown female thrall"
+},
+"westerner-woman/melee-unorthodox-4": {
+"a": "She raises the snuffer pole high above a shouting thrall who flings both arms wide.",
+"b": "She lowers the brass bell right over the thrall's head, calm, the thrall's arms drooping limply.",
+"other": "grown female thrall"
+},
+"westerner-woman/negotiation-1": {
+"a": "She lifts a tall curled wig high above a seated bald customer, smiling slyly.",
+"b": "She bends and presses the wig down onto the customer, who throws up both her hands in delight.",
+"other": "bald woman customer"
+},
+"westerner-woman/polearm-1": {
+"a": "She leans far forward and grabs a chained thrall's long chain with both hands, the thrall pulling away.",
+"b": "She leans far back, hauling the chain in hard as the chained thrall stumbles after it.",
+"other": "chained thrall"
+},
+"westerner-woman/polearm-4": {
+"a": "She reaches up with her poleaxe and hooks a small pillory's raised top board, a kneeling thrall cringing beneath.",
+"b": "She yanks the poleaxe down, shutting the pillory board over the kneeling thrall's neck, coldly satisfied.",
+"other": "kneeling thrall"
+},
+"westerner-woman/ranged-unorthodox-3": {
+"a": "She creeps forward, a lit flask hanging low from her sling, toward a thrall crouching behind a barrel.",
+"b": "She holds the sling up high, the lit flask dangling over the thrall, who cowers behind the barrel.",
+"other": "hiding thrall"
+},
+"westerner-woman/roguery-2": {
+"a": "She sits at a small chess table, silver queen held high, her noble guest hunching over the board.",
+"b": "She leans across the board and topples the king with her queen, as her noble guest recoils.",
+"other": "noble guest"
+},
+"westerner-woman/single-weapon-1": {
+"a": "She stands before a woman prisoner locked in a small pillory, lifting her plumed hat high, smirking.",
+"b": "She bends far forward and tickles the woman prisoner's nose with her hat plume, laughing as the prisoner squirms.",
+"other": "woman prisoner"
+},
+"westerner-woman/single-weapon-2": {
+"a": "She tosses an apple up beside a woman prisoner in a small pillory, curved sword drawn back low, smiling.",
+"b": "She has sliced the apple and leans in, sword held high behind her, feeding the woman prisoner half.",
+"other": "woman prisoner"
+},
+"westerner-woman/single-weapon-3": {
+"a": "She heaves the top board of a small pillory high above a kneeling prisoner's neck, looking stern.",
+"b": "She leans her whole weight down on the closed pillory board, smiling, as the trapped prisoner kicks.",
+"other": "kneeling prisoner"
+},
+"westerner-woman/single-weapon-4": {
+"a": "She spins a prisoner's hat on one raised finger beside a small pillory, grinning as the prisoner looks up.",
+"b": "She bends over the pillory and pulls the hat down over the squirming prisoner's eyes, laughing.",
+"other": "pilloried prisoner"
+},
+"westerner-woman/thrall-athletics-3": {
+"a": "She bends to a stooped old woman, both hands lifting the grain sack off her back, kindly.",
+"b": "She stands tall, the sack on her shoulder, as the old woman stretches her back, relieved.",
+"other": "old woman"
+},
+"westerner-woman/thrall-cooking-4": {
+"a": "She scoops the ladle deep into a small stew pot, scowling at a soldier timidly holding out a plate.",
+"b": "She slops the ladle of stew down onto the plate, sneering, as the soldier cowers backward.",
+"other": "soldier"
+},
+"westerner-woman/thrall-crafting-5": {
+"a": "She leans far back, pulling the long saw through a short log on a trestle, her partner stretched forward.",
+"b": "She lunges forward, pushing the long saw through the short log, her partner leaning far back, grinning.",
+"other": "burly partner"
+},
+"westerner-woman/thrall-doctor-1": {
+"a": "She stands over a patient lying on a low bench, her elbow raised high, smiling.",
+"b": "She leans her whole weight through her elbow into the patient's back as the patient arches, groaning.",
+"other": "bathhouse patient"
+},
+"westerner-woman/thrall-doctor-2": {
+"a": "She pulls a long bandage wide from a seated soldier's outstretched arm, concentrating hard.",
+"b": "She ties a huge perfect bow on the soldier's bandaged arm as the soldier lifts it proudly.",
+"other": "wounded soldier"
+},
+"westerner-woman/thrall-doctor-4": {
+"a": "She holds a blanket up high by its edge beside a patient lying in a small low bed.",
+"b": "She bends low, smiling sweetly, tucking the blanket tight under the patient's chin as the patient lies stiff.",
+"other": "bedridden patient"
+},
+"westerner-woman/thrall-roguery-2": {
+"a": "She holds out a wine cup to a guest at arm's length, smiling in warm welcome.",
+"b": "She presses the cup into the guest's hands and kisses her cheek, one foot kicked up.",
+"other": "plump guest"
+},
+"westerner-woman/thrall-roguery-4": {
+"a": "She waltzes close to a guest, holding a flower wreath up high in both hands, smiling dreamily.",
+"b": "She sets the wreath on the curtsying guest's head with both hands, leaning over her tenderly.",
+"other": "slender guest"
+},
+"westerner-woman/throwing-1": {
+"a": "She draws a card back beside her ear, eyeing a capped thrall dozing against a post.",
+"b": "Her throwing arm stretched out, she grins as the card knocks off the startled thrall's cap.",
+"other": "loafing thrall"
+},
+"westerner-woman/throwing-2": {
+"a": "She bends to wipe one fingertip along a short stone parapet beside a slouching thrall, frowning.",
+"b": "She holds the dusty fingertip up under the nose of the thrall, who shrinks back ashamed.",
+"other": "slovenly thrall"
+},
+"westerner-woman/throwing-3": {
+"a": "Gripping a short parapet, she rears back for breath while a woman idles with a barrow.",
+"b": "She screams, bent far over the parapet, and the woman leaps in fright, dropping the barrow.",
+"other": "dawdling woman"
+},
+"westerner-woman/throwing-4": {
+"a": "On tiptoe, she draws back a dart behind a woman creeping past bent low, smiling sweetly.",
+"b": "She catches the snoring woman under the arms, a feathered dart in the woman's rump.",
+"other": "prowling woman"
+},
+"westerner-woman/weapon-and-shield-2": {
+"a": "She stands before a woman locked in a small pillory, fists on hips, practising a wobbly scowl.",
+"b": "She lunges forward and barks in the pilloried woman's face, and the woman jerks back in fright.",
+"other": "pilloried woman"
+},
+"westerner-woman/weapon-and-shield-3": {
+"a": "She stands haughtily beside a woman sneering in a small pillory, her mirror shield lowered at her side.",
+"b": "She holds the mirror shield up to the pilloried woman's face, and the woman droops in shame.",
+"other": "pilloried woman"
+},
+"westerner-woman/weapon-and-shield-4": {
+"a": "She raises both arms high like a conductor before a woman standing stiffly in a small pillory.",
+"b": "She sweeps both arms down low, beaming, and the pilloried woman bows deeply along with her.",
+"other": "pilloried woman"
+},
+"wolfkin-man/bow-3": {
+"a": "He drops from above with robes billowing upward, silent, behind a man dozing on a stool.",
+"b": "He stands calmly tapping the man's shoulder, and the man leaps off the stool in fright.",
+"other": "dozing man"
+},
+"wolfkin-man/bow-4": {
+"a": "He takes a lost man by the shoulders from behind as the man trudges left, head hanging.",
+"b": "He has turned the man round by the shoulders, and the man strides off right, arms raised happily.",
+"other": "lost man"
+},
+"wolfkin-man/crossbow-2": {
+"a": "Smiling bashfully, he holds up a fishing rod, soup bowl on its line, as a man kneels begging.",
+"b": "He bends low with the fishing rod, lowering the soup bowl to the kneeling man reaching up eagerly.",
+"other": "kneeling man"
+},
+"wolfkin-man/leadership-1": {
+"a": "He crouches low, gripping a full ration sack by his left hip, while a soldier waits, rubbing his belly.",
+"b": "He tosses the ration sack up to the right, and the soldier reaches out for it.",
+"other": "waiting soldier"
+},
+"wolfkin-man/melee-natural-or-beast-1": {
+"a": "He struts up to a small pillory, fists on hips, the man in it craning up defiantly.",
+"b": "He bends snarling nose to nose with the pilloried man, fists on hips, the man shrinking away.",
+"other": "pilloried man"
+},
+"wolfkin-man/mining-4": {
+"a": "He bends over a small crate of rough gems, peering at one through his lens, a miner leaning in.",
+"b": "He stands and presents the finest gem to the miner, who throws up both his arms in joy.",
+"other": "miner"
+},
+"wolfkin-man/polearm-2": {
+"a": "He bends low, grinning eagerly, digging a pitchfork into a small straw heap beside a man squirming, buried neck-deep.",
+"b": "He tips a pitchfork of straw over the man buried neck-deep, who throws his head back.",
+"other": "buried man"
+},
+"wolfkin-man/ranged-unorthodox-2": {
+"a": "He leans far down over a short piece of parapet, gripping the wrist of an exhausted thrall dangling below.",
+"b": "He leans back, hauling the limp thrall high over the short parapet with one arm, grinning proudly.",
+"other": "exhausted thrall"
+},
+"wolfkin-man/roguery-4": {
+"a": "He stretches his arms wide, holding the hands of a guest and a courtier who lean away.",
+"b": "He presses the hands of guest and courtier together before his chest, smiling, as both bow close.",
+"other": "guest and courtier"
+},
+"wolfkin-man/thrall-doctor-3": {
+"a": "He crouches at a low cot, scowling with worry, gripping the ankle of a crook-legged patient lying stiff.",
+"b": "He leans far back, pulling the leg out straight by the ankle, while the patient arches up howling.",
+"other": "injured patient"
+},
+"wolfkin-man/thrall-negotiation-2": {
+"a": "He holds the green gem high in two fingers over a display table, smiling slyly, a buyer craning close.",
+"b": "He bows low and drops the gem into the palm of the buyer, who bends over it in awe.",
+"other": "wealthy buyer"
+},
+"wolfkin-man/thrall-roguery-1": {
+"a": "He bows low beside a seated guest, pouring tea in a long stream into the guest's cup.",
+"b": "He kneels, teapot held out behind him, kissing the hand of the guest, who leans back swooning.",
+"other": "seated guest"
+},
+"wolfkin-man/thrall-roguery-5": {
+"a": "He leans over a small card table, dealing cards low to a guest hunched on a stool.",
+"b": "He rears up, flipping an ace high with a smirk, while the guest throws up both arms.",
+"other": "card-playing guest"
+},
+"wolfkin-man/throwing-1": {
+"a": "He stands blindfolded, a knife raised behind his head, facing a grinning thrall balancing an apple on his head.",
+"b": "He holds his empty throwing hand outstretched as the knifed apple flies off the cheering thrall's head.",
+"other": "grinning thrall"
+},
+"wolfkin-man/weapon-and-shield-1": {
+"a": "He timidly lifts the top board of a small pillory with one finger, the prisoner rearing back.",
+"b": "He gently presses the pillory board shut with one finger, the prisoner bent over and locked in.",
+"other": "pilloried prisoner"
+},
+"wolfkin-man/weapon-and-shield-2": {
+"a": "He crouches and sets his axe-haft under the chin of a prisoner drooping in a small pillory.",
+"b": "He stands tall, hoisting the prisoner's chin high with the axe-haft, grinning encouragement.",
+"other": "pilloried prisoner"
+},
+"wolfkin-man/weapon-and-shield-3": {
+"a": "He lifts a cabbage-leaf laurel high in both hands over a haughty prisoner in a small pillory.",
+"b": "He jams the cabbage-leaf laurel down on the prisoner's head with both hands, grinning, the prisoner buckling.",
+"other": "pilloried prisoner"
+},
+"wolfkin-man/weapon-and-shield-4": {
+"a": "He grips his kite shield low in both hands beside a small pillory, the prisoner cringing.",
+"b": "He holds the shield high over the prisoner with both hands, cabbages bursting on it, looking bored.",
+"other": "pilloried prisoner"
+},
+"wolfkin-woman/dual-wield-2": {
+"a": "She arm-wrestles a thrall locked in a small pillory, straining, her arm bent far back.",
+"b": "She slams the thrall's hand down onto the pillory board, triumphant, the thrall arching her back in dismay.",
+"other": "pilloried thrall"
+},
+"wolfkin-woman/dual-wield-4": {
+"a": "She reaches out with her sickle and hooks the belt of a fleeing thrall woman, worried.",
+"b": "She leans far back, apologetic, hauling the thrall woman in by the belt with her sickle, folding her backwards.",
+"other": "thrall woman"
+},
+"wolfkin-woman/ranged-unorthodox-2": {
+"a": "She crouches, grinning, hauling down her launcher's spring arm, lunch pot loaded, as a thrall woman below crouches ready.",
+"b": "She leans over her sprung launcher, cheering, as the thrall woman below leaps to catch the lunch pot.",
+"other": "thrall woman"
+},
+"wolfkin-woman/thrall-intimidation-3": {
+"a": "She hooks one arm round the waist of a captive woman running away at full stretch, perfectly calm.",
+"b": "She stands upright with the kicking captive woman tucked sideways under that arm, her face perfectly calm.",
+"other": "captive woman"
+},
+"wolfkin-woman/thrall-melee-1": {
+"a": "She leans aside from a charging gladiatrix, trident held upright close to her, watching coolly.",
+"b": "She sweeps the trident's shaft low through the gladiatrix's shins, sending her flying headlong, and smirks.",
+"other": "gladiatrix"
+},
+"wolfkin-woman/thrall-melee-2": {
+"a": "She crouches low on all fours before a standing gladiatrix, tail raised, howling.",
+"b": "She slams shoulder first into the gladiatrix, who topples over backward with both feet in the air.",
+"other": "gladiatrix"
+},
+"wolfkin-woman/thrall-melee-3": {
+"a": "She leans back and hauls a beaten gladiatrix up from the ground by the wrist, grinning.",
+"b": "She stands beside the gladiatrix, thrusting the gladiatrix's arm high in the air by the wrist, laughing loudly.",
+"other": "gladiatrix"
 }
 }

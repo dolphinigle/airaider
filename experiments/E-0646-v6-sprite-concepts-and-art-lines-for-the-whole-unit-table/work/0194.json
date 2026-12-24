@@ -1,0 +1,72 @@
+[
+ {
+  "id": "elf-man/thrall-crafting-4",
+  "work": "cranks his wooden gear machine, eyes glued to it",
+  "a": "He hunches over a small wooden gear machine on a stand, its hand crank pushed up high, feverish.",
+  "b": "He hunches closer over the same gear machine, its hand crank pulled down low, grinning feverishly.",
+  "other": ""
+ },
+ {
+  "id": "elf-man/thrall-crafting-5",
+  "work": "saws dovetails into a small birchwood box",
+  "a": "He steadies a small birchwood box on a low block, the fine saw drawn back to his hip, calm.",
+  "b": "He leans over the same birchwood box, the fine saw pushed far forward through its edge, quietly content.",
+  "other": ""
+ },
+ {
+  "id": "elf-man/doctor-1",
+  "work": "hauls a soldier's broken arm straight",
+  "a": "He stands gripping a seated soldier's bent arm by the wrist with both hands, grimly focused.",
+  "b": "He leans far back, pulling the seated soldier's arm out straight while the soldier howls, grimly focused.",
+  "other": "soldier"
+ },
+ {
+  "id": "elf-man/doctor-2",
+  "work": "winds a clean dressing round a soldier's forearm",
+  "a": "He bends over a seated soldier's outstretched forearm, holding the linen roll close against it, careful.",
+  "b": "He draws the linen roll up high from the seated soldier's forearm, the soldier wincing, smiling thankfully.",
+  "other": "soldier"
+ },
+ {
+  "id": "elf-man/doctor-3",
+  "work": "kneads a seated customer's sore shoulders",
+  "a": "He stands behind a seated customer, both hands raised on the hunched man's shoulders, elbows high, chatting cheerfully.",
+  "b": "He leans down hard, pressing the seated customer's shoulders low while the customer sags blissfully, grinning.",
+  "other": "customer"
+ },
+ {
+  "id": "elf-man/doctor-4",
+  "work": "grinds green herbs in a dark mortar",
+  "a": "He stands at a small table, the pestle lifted high above a dark mortar of green herbs, patient.",
+  "b": "He leans over the same mortar, pressing the pestle deep down into the green herbs, smiling gently.",
+  "other": ""
+ },
+ {
+  "id": "elf-man/doctor-5",
+  "work": "cools a fever patient's brow with a cloth",
+  "a": "He stands beside a fever patient slumped in a chair, lifting a wet cloth above him, weary.",
+  "b": "He bends low, pressing the wet cloth to the slumped patient's brow as the patient sighs, weary.",
+  "other": "patient"
+ },
+ {
+  "id": "elf-man/thrall-doctor-1",
+  "work": "stitches a patient's shoulder with long, even pulls",
+  "a": "He bends over a seated patient's bare shoulder, needle and thread held close against it, masked and cold.",
+  "b": "He straightens, drawing the thread out long from the seated patient's shoulder, the patient flinching, coldly calm.",
+  "other": "patient"
+ },
+ {
+  "id": "elf-man/thrall-doctor-2",
+  "work": "wrenches at a patient's stubborn bad tooth",
+  "a": "He leans in over a seated patient, long pliers clamped in the man's open mouth, scowling.",
+  "b": "He heaves backward on the clamped pliers, dragging the seated patient's head forward, the patient wailing, teeth gritted.",
+  "other": "patient"
+ },
+ {
+  "id": "elf-man/thrall-doctor-3",
+  "work": "sponges a bruised patient's back",
+  "a": "He kneels behind a patient on a low stool, pressing a wet sponge to his upper back, bashful.",
+  "b": "He kneels lower, drawing the sponge down the seated patient's back while the patient relaxes, smiling shyly.",
+  "other": "patient"
+ }
+]

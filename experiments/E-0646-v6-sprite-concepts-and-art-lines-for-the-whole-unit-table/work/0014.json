@@ -1,0 +1,72 @@
+[
+ {
+  "id": "catkin-man/doctor-3",
+  "work": "swings healing smoke over a feverish man",
+  "a": "He stands beside a feverish man propped on a cot, silver burner swung back on its chain, serene.",
+  "b": "He swings the smoking burner forward over the feverish man's chest, the man breathing in deeply, serene.",
+  "other": "feverish man"
+ },
+ {
+  "id": "catkin-man/doctor-4",
+  "work": "winds a bandage round a soldier's splinted arm",
+  "a": "He kneels by a seated soldier, pulling the linen roll out wide from the man's splinted forearm, grinning.",
+  "b": "He kneels and passes the linen roll close under the splinted forearm, the seated soldier smiling back, grinning.",
+  "other": "soldier"
+ },
+ {
+  "id": "catkin-man/doctor-5",
+  "work": "taps a gold needle into a patient's shoulder",
+  "a": "He stands behind a patient hunched on a low stool, one finger raised above a gold needle, smiling politely.",
+  "b": "He leans in and taps the needle into the seated patient's shoulder, the patient straightening, smiling politely.",
+  "other": "patient"
+ },
+ {
+  "id": "catkin-man/thrall-doctor-1",
+  "work": "bends a patient's knee, listening to the joint",
+  "a": "He kneels with his ear to a seated patient's knee, holding the lower leg out straight, fascinated.",
+  "b": "He kneels with his ear still there, folding the lower leg down, the seated patient wincing, fascinated.",
+  "other": "patient"
+ },
+ {
+  "id": "catkin-man/thrall-doctor-2",
+  "work": "scrubs a sick man's back with long strokes",
+  "a": "He kneels behind a seated sick man, pressing a wet cloth low on the man's back, tender.",
+  "b": "He kneels and slides the wet cloth up to the sick man's neck, the man's head lolling, tender.",
+  "other": "sick man"
+ },
+ {
+  "id": "catkin-man/thrall-doctor-3",
+  "work": "draws a suture through a gladiator's shoulder",
+  "a": "He stands over a seated gladiator, bending close with the needle at the man's bare shoulder, impassive.",
+  "b": "He straightens and draws the needle up high, thread taut, the seated gladiator gritting his teeth, impassive.",
+  "other": "gladiator"
+ },
+ {
+  "id": "catkin-man/thrall-doctor-4",
+  "work": "winds a bandage round a soldier's head",
+  "a": "He stands behind a seated soldier, stretching the bandage roll far out from the man's brow, caring.",
+  "b": "He stands and brings the bandage roll round against the seated soldier's brow, the man's eyes closing, caring.",
+  "other": "soldier"
+ },
+ {
+  "id": "catkin-man/thrall-doctor-5",
+  "work": "presses a prone wrestler's stiff back loose",
+  "a": "He kneels beside a wrestler lying face down, both hands resting on the man's back, arms bent, calm.",
+  "b": "He leans his weight down through straight arms, the wrestler's head lifting from the mat, blushing, calm.",
+  "other": "wrestler"
+ },
+ {
+  "id": "catkin-man/thrall-melee-1",
+  "work": "swings his great maul into a gladiator's shield",
+  "a": "He stands with the great maul raised over his shoulder, a gladiator bracing behind a shield, apologetic.",
+  "b": "He swings the great maul down against the shield, the gladiator buckling at the knees behind it, apologetic.",
+  "other": "gladiator"
+ },
+ {
+  "id": "catkin-man/thrall-melee-2",
+  "work": "hooks a gladiator's shield down with two axes",
+  "a": "He lunges with both axes hooked over the rim of a gladiator's raised shield, arms outstretched, frenzied.",
+  "b": "He leans back and wrenches both axes toward his chest, the gladiator's shield dragged low, frenzied.",
+  "other": "gladiator"
+ }
+]
