@@ -180,6 +180,8 @@ The Gate as the place for openings was dropped (point 2252); its accepted pictur
 
 All eight have a ceiling, 10 to 25% of the picture by Haiku: the prompt asked for one. `rooms.py` now says the walls run on up out of the picture; that line is **untested** (its drawings were stopped, point 2300).
 
+**Round 20, a blank screen as the scale** (point 2304; `blank.py`): Library IV and Laundry II, one drawing each, asked for empty with a blank screen of five sprites in a line attached. Both came back with no people, the floor to the bottom edge and the outdoors in magenta; the Library shows no ceiling, the Laundry some roof beams. The same five back on their spots: right-sized by Haiku in both (shelves a third taller than a person, tubs at the waist). The two at the ends overlap a basket, a barrel or a bench at the sides.
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict
