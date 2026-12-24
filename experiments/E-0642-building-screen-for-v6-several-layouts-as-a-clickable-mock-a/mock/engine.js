@@ -1,7 +1,7 @@
 // The mock's own small week: work fills tiles in order, a tile takes one work, each makes its good, inputs may run out.
 const clone = o => JSON.parse(JSON.stringify(o)), sum = a => a.reduce((x, y) => x + y, 0);
-const nice = g => ({ 'frost-essence': 'Iced drinks' }[g] || g.replace(/-/g, ' ')).replace(/^./, c => c.toUpperCase()), n1 = x => { const r = Math.round(x * 10) / 10; return Math.abs(r) >= 10 ? String(Math.round(r)) : String(r); };
-const goodsOf = B => [...(B.b === 'farm' ? ['vegetables'] : []), ...B.ups.filter(u => u.kind === 'good' && u.own && !u.off).map(u => u.g)];
+const nice = g => (typeof FNAME !== 'undefined' && FNAME[g] || { 'frost-essence': 'Iced drinks' }[g] || g.replace(/-/g, ' ')).replace(/^./, c => c.toUpperCase()), n1 = x => { const r = Math.round(x * 10) / 10; return Math.abs(r) >= 10 ? String(Math.round(r)) : String(r); };
+const goodsOf = B => B.facs || [...(B.b === 'farm' ? ['vegetables'] : []), ...B.ups.filter(u => u.kind === 'good' && u.own && !u.off).map(u => u.g)];
 const lockedGoods = B => B.ups.filter(u => u.kind === 'good' && !u.own);
 const lvOf = (B, u) => UNITS[u].lv[B.skill] || 1, here = B => B.staff.filter(u => !(B.away || []).includes(u)), wOf = (B, u) => W(lvOf(B, u)) * (1 + (B.mod?.[u] || 0));
 const togs = B => B.ups.filter(u => u.kind === 'tog' && u.own).map(u => ({ ...u, ...(B.tog[u.id] ||= { on: false, lv: u.t }) }));

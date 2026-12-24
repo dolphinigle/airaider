@@ -1,0 +1,29 @@
+---
+id: E-0648
+title: Place art: one concept line for each of the 53 buildings, side by side
+date: 2026-12-24
+status: running
+type: lab
+question: Can one line a building (its space and its things), planned side by side, make 53 rooms that are different and still natural?
+verdict:
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+The designer wants a system, a table and a core document for building and location concepts (D-1103 point 2213). The accepted fourteen rooms share a beam ceiling and a light hung near the top centre, twelve of them the same lantern. If the lines read alike, or forced, the columns or principles change before any picture is drawn.
+
+## Setup
+
+- `buildings.tsv`: the source, written in one pass by the session (Opus) after reading the ledger's 53 buildings, places.md's fort rooms and the accepted pictures (which the designer let this session look at).
+- `build.py`: writes the table into `docs/design/place-art.md` and the reading page `raw/page.html` (from `page.src.html`). Page: https://claude.ai/artifact/1ojtRVYEQ2LSqnvftK9zN4
+- Lessons used: no wall colours or palettes a room (E-0605, E-0606; pts 1861, 1877); props in the sprite (pt 1835).
+
+## Result
+
+First draft, 53 lines. The designer dropped the "thing seen first" column and the empty floor (pt 2215); round 2 merges the columns, adds each building's worker places from the ledger, and lets the big pieces of nineteen rooms stand out on the floor. Waiting for the designer. Of the fifteen with an accepted picture, seven keep their room as drawn; eight get a new space (Tavern, Dormitory, Prison, Torture Chamber, Training Ground, Training Pit, Warehouse, Embassy). Nothing is drawn yet.
+
+## Verdict
+
+Open.

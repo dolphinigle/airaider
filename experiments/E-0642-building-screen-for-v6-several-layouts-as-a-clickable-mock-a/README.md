@@ -2,11 +2,11 @@
 id: E-0642
 title: Building screen for v6: several layouts as a clickable mock, a production building with its tiles and a general one
 date: 2026-12-23
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: "How should v6's building screen be laid out, for a production building with its tiles and for a general one?"
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: "The room in close-up with its crew and cards, toggles at the top left, one tabbed panel at the right; production tiles are little places of work in v5's plain grid, and every other kind of building keeps the same frame with its own panel. All fifteen screens accepted (pt 2210)."
+decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -154,3 +154,23 @@ Round 14: the unique bonus has its own gold-framed box: what it counts with a ga
 - Torture Chamber: Control against the thralls' Defiance, what makes the Control, each thrall's share (v5's `defiance` by level, Control = work × 4). Training Pit: two lessons (a skill taught; a captive made a thrall or a merc) and who could be next. Embassy: nine factions, each a card with its people's room, favour to its next step, tiles assigned, the week's change (v5's `decayCurve`). War Room: difficulties open, each reward's odds with ▲ one / ▼ one (×6, ×0.2 as at T3; the base odds are sample numbers). Gate: its four steps with their Prestige (10, 20, 70, 230), no Upgrades tab.
 - `r16-room-warroom` drawn, as the Hold had no accepted War Room.
 - "T2" broke ui-language.md's own rule (never "Tier N" or "T1"). Five marks to switch between: a numeral on a banner, dots (the rule's Pips), chevrons, a growing house, a metal shield. Haiku reads the banner best at a glance, the shield second (colour only), chevrons and dots last. *Claude's proposal:* the banner. The three accepted drawings carry "T3"/"T4" and are redrawn with the mark picked.
+
+**The designer on round 16** (point 2207): "all good ecept consulate and war room. consulate: pls propose several tile options, bedroom looks weird. war room: pls check v5 about its functionality, yours is completely made up".
+
+## Round 17: the War Room as v5 has it, the Embassy's tiles
+
+- **War Room.** Round 16's screen was wrong: the reward odds were invented, only one lean could be set, and the quests dealt could not be picked. v5 (`quest/board.ts`, `quest/index.ts`, `web/screens/Building.tsx`) has three controls, now on the mock: *Quests dealt*, one of seven mixes (EEEE, EEEM, EEMM, EEMH, EMMH, EMMH + nightmare, EMHH + nightmare; points 1244, 1839), locked ones naming their upgrade; *Hunt for*, any of gold, recruits, captives, relics, goods (×6 at T3); *Do not drop*, one kind, never gold (80% less likely). v5 shows no odds, so none are shown.
+- **Embassy.** v5's is a tile grid like the farm's, a tile lobbying one faction (points 351, 1103, 1127); round 16's cards had dropped it. Back on the farm's layout, with a favour row a faction and the picked faction's steps. Four ideas for the tile (`compose-embassy.py`, `r17-emb-*`): a meeting table with the people's gifts, a little house in their style, an envoy's writing desk, a wagon of gifts.
+- Lesson: read the building's own screen file in v5 before mocking it, not only its ledger row and params.
+
+**The designer on round 17** (point 2208): "banner looks best. rmb to color code it though by its tier. consulate: meeting table is not good because its annoying to tell at a glance. wagon of gifts seems to be the best idea, basically assormemnt of things you send to them. lets do this concept, i think ditch the table".
+
+## Round 18: every building drawn
+
+The banner numeral takes the star tiers' colours (I bronze, II green, III blue, IV purple), and stands in ui-language.md; the Embassy's tiles are the wagons. `compose-final3.py`, `draw18.sh`: twelve new drawings from the mock's screenshots with the accepted farm as the sister screen, and the three accepted ones edited so only the tier's mark changes.
+
+**Drawn and checked** (Haiku against the mockups, doubtful claims looked at twice). The three edits had changed more than the mark (the smithy lost its skill requirements), so only the marks were pasted onto the accepted pictures (`merge-marks.py`, boxes measured from where the two differ). First draws turned people into others: Fenn a human, Rakh and Jaro wolves, Kell another man, Nahir missing from his room. Redrawn with the people's real portraits as the last reference and each one's kind named (`compose-fix18.py`): all right. The War Room's crossed-out goods pasted from an edit. Left: Bjarn's stars are 5 for 4 in the Broker's Hall and Prison, Tarek's 3 for 4 in the Hall; Bjarn looks like a woman among the Prison's pens.
+
+Lesson: a screen with named people needs their portraits attached and their kind said in words; a mockup's 60-pixel face is not enough.
+
+**Accepted** (point 2210): "looks good. save and record, they are going to be the acepted concept arts". The fifteen screens and the six sheets of rooms and cells are in `docs/img/concept-art/screens/`; what they settle and their small slips stand in [concept-art.md](../../docs/design/concept-art.md) section 5.

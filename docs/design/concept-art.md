@@ -22,7 +22,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | Screens: the fort (the busy fort in two rows and in one row, the goods expanded, the starter fort) | `screens/fort-1..4-*.jpg` (4) | final pt 2079, rarity cards pt 2107 (pts 2063-2077) | [E-0624](../../experiments/E-0624-fort-screen-concept-art-for-v6-the-hold-s-main-screen-with-i/README.md) finals | Fort screen, final, on the Quest concept art page |
 | Screens: mid-quest (a fight, a curio check, the boss appearing, its defeat in two freeze frames, the move cut-in, a merc speaking) | `screens/midquest-1..7-*.jpg` (7) | pts 2126, 2128 (pts 2117-2127) | [E-0633](../../experiments/E-0633-mid-quest-interface-concept-art-for-v6-the-quest-pictures-wi/README.md) finals | Mid-quest interface, final, on the Quest concept art page |
 | Screens: the end of the week (a merc company, a thrall company) | `screens/week-1-merc-company.jpg`, `screens/week-2-thrall-company.jpg` (2) | pt 2167 (pts 2130-2166) | [E-0636](../../experiments/E-0636-end-of-week-screen-concept-art-for-v6-several-layouts-from-s/README.md) round 10 | The clickable mock and its Pictures tab: https://claude.ai/artifact/WyEUKv1y1bVtdzX2YnXSNR |
-| Screens: a building (the farm, the farm with its upgrades open, the smithy) | `screens/building-1..3-*.jpg` (3) | pt 2201 (pts 2174-2198) | [E-0642](../../experiments/E-0642-building-screen-for-v6-several-layouts-as-a-clickable-mock-a/README.md) round 11 | The clickable mock and its drawn pictures: https://claude.ai/artifact/NbPG2x5Vwpq4koMXVjFXqn |
+| Screens: every kind of building (15), and the units' rooms and cells (6 sheets) | `screens/building-1..15-*.jpg`, `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | pt 2210 (pts 2174-2208) | [E-0642](../../experiments/E-0642-building-screen-for-v6-several-layouts-as-a-clickable-mock-a/README.md) rounds 11, 14, 18 | The clickable mock and its drawn pictures: https://claude.ai/artifact/NbPG2x5Vwpq4koMXVjFXqn |
 | The rarity look: the unit card with its painted rarity band and wash (six words), and the thirteen tiers with the "+" tiers striped | `rarity/rarity-card-six-words.jpg`, `rarity/rarity-card-thirteen-tiers.jpg` | pts 2094, 2099 | E-0624 (P5, H4) | Unit cards: clean paper, the half stars |
 | A quest from first steps to homecoming: The Sky Isles | `quest/sky-isles-A..G-*.jpg` (7) | pt 1829 | [E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md) | the [Sky Isles page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) |
 
@@ -168,7 +168,7 @@ Final concept pictures of two screens, drawn as the finished game would show the
 | `screens/quest-4-complications.jpg` | A week of complications (Week 18, pt 2049): ongoing conditions as a badge on the picture's bottom-left with what they change (Blizzard over the north, Dread Fog, Favourable Omens, Blood Moon); a faction's request as a gold-ringed icon (needs an elf), its tooltip open; favour in the rewards, gained in green and lost in red; a conflict quest (the Wolfkin against the Elven Woods) with the other side's emblem on a red ribbon. Off: Moonwell Grove got a stray badge on its picture's corner. Its side quests (pt 2172, E-0641): one in the same conflict (the enemy's emblem in a red ring on the banner, favour gained and lost, 2 of 4 in stock), one a merc is already away on (faded, a green tick, that merc's face), one from the Elven Woods, one nobody can fill (an empty dashed square). |
 
 
-### The fort screen (4)
+### The fort screen (5)
 
 The fort, the company's home screen, for v6 (pts 2063-2079; the designer asked for the final versions, pt 2079). The fort painting fills the screen and runs under a thin interface with no wooden backs, only a dark see-through shade (pt 2074): the top bar carries v5's numbers (the date and the next upcoming event, gold, prestige, morale, manpower, terror, Control, captives, the warnings, End Week; pt 2067); the menus are an icon strip at the left whose hovered button extends with its word (pt 2074); the layer switch alone sits at the fort's top right under the top bar (pt 2074); the goods are RimWorld's see-through column at the right, all the way down, with the weekly change and v5's shortage and out marks, the full list opening over the screen (pts 2067, 2071, 2076, 2077); the units are cards along the bottom from the left edge, in one or two rows, with the quest selector's filters and one sort at the tray's left, the active sort's stat on each card, level and workplace on the face (pts 2071, 2074, 2077). The early game hides what is not yet relevant: menus locked with a padlock and a hover reason, no Terror, Control or captives (pt 2077). How it got there: research into how other games lay this screen out (E-0624 `research-goods.md`, `research-hud.md`; the world gets about 90% of the screen, pt 2065).
 
@@ -178,6 +178,7 @@ The fort, the company's home screen, for v6 (pts 2063-2079; the designer asked f
 | `screens/fort-4-one-row.jpg` | The same with the tray in one row of fifteen cards (pts 2084, 2107), the fort showing down to it. |
 | `screens/fort-2-goods-expanded.jpg` | The same screen with the full goods list open over its right part: a solid panel, seventeen groups in three columns, every good with stock, change and marks. Off: the cards end at a gap right at the list's edge, so none shows cut off under it. |
 | `screens/fort-3-starter.jpg` | Week 2, spring, the T1 timber fort: the Gate and the Work Yard on the ground, the Dormitory and the War Room above, open plots; four mercs, five goods; five menus open, seven locked (Items hovered: "build a Warehouse"); the top bar only the date and next event, gold, prestige, morale, manpower. |
+| `screens/fort-5-data-view.jpg` | The data view (pt 2217, E-0649), one button away from the pretty view, as in Civilization: the painted fort stays bright, each room filled with one see-through colour for how well it runs (green, amber, red, grey), its name and one big number with its key icon; a row of five buttons over the fort picks what is shown (work, lit; happiness, gold, prestige, injuries). The numbers are examples. Open: it shows no workers, so where the Jobs and Toggles layers go. |
 
 ### The mid-quest screen (7)
 
@@ -210,15 +211,37 @@ The screen after End Week, for v6, designed from scratch and settled on a clicka
 
 In both, the building tiles are rooms seen from the front.
 
-### The building screen (3)
+### The building screens (15), the rooms and the cells
 
-A building opened from the fort (pts 2174-2201): its room in close-up fills the screen with its crew at work, at most five of them (pt 2198); the crew's cards along the bottom left, the toggles at the top left, and one panel at the right with the tabs Tiles and Upgrades. The interface is the fort's and the end of the week's: dark see-through panels with a thin gold edge, the lit tab glowing round its dark plate (pt 2198). A tile is a little place of work seen from above, a field on the farm and a work station in the smithy (pt 2195), with its good's badge and no faces (pt 2196). Its state shows as in v5: green rim and full bar when worked; gold rim, the percentage and the rest shaded when partly worked; shaded with a "Zz" badge at rest; red rim with what is missing when blocked. Beside the tabs stand the work calculation and Auto; under the tiles the goods with their tier, yield, stock and change. Tried and dropped: tiles set in the ground of the room with work sprites on them, object icons as tiles (pt 2194).
+A building opened from the fort (pts 2174-2210): its room in close-up fills the screen with its crew at work, at most five of them (pt 2198); the crew's cards along the bottom left, the toggles at the top left, and one panel at the right with the tabs Tiles and Upgrades. The interface is the fort's and the end of the week's: dark see-through panels with a thin gold edge, the lit tab glowing round its dark plate (pt 2198). A tile is a little place of work seen from above, a field on the farm and a work station in the smithy (pt 2195), with its good's badge and no faces (pt 2196). Its state shows as in v5: green rim and full bar when worked; gold rim, the percentage and the rest shaded when partly worked; shaded with a "Zz" badge at rest; red rim with what is missing when blocked. Beside the tabs stand the work calculation and Auto; under the tiles the goods with their tier, yield, stock and change. Tried and dropped: tiles set in the ground of the room with work sprites on them, object icons as tiles (pt 2194).
+
+What the other buildings add:
+- **Tier:** a numeral on a small hanging banner in its tier's colour, I bronze, II green, III blue, IV purple (pt 2208; [ui-language.md](ui-language.md)).
+- **Toggles always stand at the top left** (pt 2202); a building without workers has no tray.
+- **A Morale building** shows its goods as plates; the Dormitory follows the Tavern, with its Rooms on a third tab (pt 2202).
+- **A Prestige building** shows its Prestige as a sum, and its unique bonus with what that is worth (pts 2202, 2203).
+- **Rooms and cells:** one picture per race and gender, eighteen for mercs and eighteen for thralls, with the unit standing in it (pt 2204).
+- **The Embassy's tiles** are wagons heaped with gifts, in each faction's colours and with its seal (pt 2208).
+- **The War Room** has v5's own three controls: the week's mix of quests, Hunt for, Do not drop (pt 2207).
 
 | File | Shows |
 |---|---|
-| `screens/building-1-farm.jpg` | The farm in Week 25 (T3): two at work, one away on a quest, eleven tiles in every state but blocked, five goods. |
-| `screens/building-2-farm-upgrades.jpg` | The same with Upgrades open: four columns T1 to T4, bought with a tick, buyable glowing gold, locked dimmed; under them a gold level for each good. Off: the "T4" mark beside the gold levels is missing. |
-| `screens/building-3-smithy.jpg` | The smithy in Week 80 (T4): five at work, 36 tiles, seven of them blocked for want of skill, nine goods and the inputs' stock. Off: one empty tile place too many. |
+| `screens/building-1-farm.jpg` | The farm in Week 25 (III): two at work, one away on a quest, eleven tiles in every state but blocked, five goods. |
+| `screens/building-2-farm-upgrades.jpg` | The same with Upgrades open: four columns I to IV, bought with a tick, buyable glowing gold, locked dimmed; under them a gold level for each good. |
+| `screens/building-3-smithy.jpg` | The smithy in Week 80 (IV): five at work, 36 tiles, seven of them blocked for want of skill, nine goods and the inputs' stock. Off: one empty tile place too many. |
+| `screens/building-4-tavern.jpg` | Morale: ten drinks as plates, on, off, run out, for sale and locked. |
+| `screens/building-5-warehouse.jpg` | No workers: what spoils and how fast, the gold lost, the relic combinator. |
+| `screens/building-6-brokers-hall.jpg` | The captives in their training order, two requests as notes. Off: Bjarn has 5 stars for 4, Tarek 3 for 4; a boot over the tray, a woman cut off at the right edge of the room. |
+| `screens/building-7-dormitory.jpg` | Morale: seven comforts as plates. |
+| `screens/building-8-dormitory-rooms.jpg` | Its Rooms tab: ten mercs each in their people's room, two empty. |
+| `screens/building-9-prison.jpg` | Eight thralls in their cells, two empty; the pens in a strip below. Off: Bjarn in the pens looks like a woman, with 5 stars for 4; a figure cut off at the right edge of the room. |
+| `screens/building-10-museum.jpg` | Prestige 186 as a sum; the unique bonus, relics held. |
+| `screens/building-11-torture-chamber.jpg` | Control 72 against Defiance 46 as bars, the sum, each thrall's Defiance. |
+| `screens/building-12-training-pit.jpg` | Two lessons, the choice of Thrall or Merc, who can be taught. |
+| `screens/building-13-embassy.jpg` | Sixteen wagons, nine factions' favour, the steps of one. |
+| `screens/building-14-war-room.jpg` | Seven mixes, one chosen, two locked; Hunt for and Do not drop. Off: the red bar over Goods runs a little past its button. |
+| `screens/building-15-gate.jpg` | Prestige only: the four gates, the last for sale. |
+| `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | Six a sheet, man then woman: 1 northerner, westerner, easterner; 2 southerner, elf, orc; 3 wolfkin, catkin, dragonkin. |
 
 ### The rarity look (2)
 
@@ -232,7 +255,7 @@ One look for everything with a rarity: units, items, lootboxes (pt 2099; written
 
 ## 7. Next
 
-**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126) and the end-of-week screen (pt 2167), section 5. **Next: the building screen.** A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the reveals (the recruit draw and the box opening, half interface); the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc. **To draw: the building screen** (pt 2149): the production building's, with the production tiles the player chooses, and the general one.
+**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Next: the reveals.** A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the reveals (the recruit draw and the box opening, half interface); the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
 
 The Hold, for the mixed company: one picture at a time, each shown to the designer before the next (pt 1868):
 0. **The quest screens again, with side quests on them** (pt 2160; next): the board and the assignment screen show the Contracts Office's offers and the Broker's Hall's requests too; `screens/quest-1` to `quest-4` had only quests. **Done:** quest-1 (pt 2171); quest-3 needs none. quest-4 (pt 2172). **quest-2 stays as it was accepted** (pt 2173): the squad screen has nothing of side quests; one is filled from a small window over the board (a click on its note; E-0641's mock 1), as v5 does. Item done.
