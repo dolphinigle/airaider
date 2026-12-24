@@ -14,7 +14,7 @@ def parts(sheet, n):
 def go(f):
     p = list(parts('c22-' + f, 3)); r = {}
     if f == 'melee': p[1:] = p[:0:-1] # set a = the better pose of each (Haiku): the fighter's is the right one
-    for v, im, k in zip('ab', p[1:], GROW[f]): g['dye'](im, STAR[f]).save(f'mock/art/f-sit-{v}-{f}.webp', quality=92, method=5); r[v] = [round(im.height / p[0].height * k, 3), 0]
+    for v, im, k in zip('ab', p[1:], GROW[f]): g['dye'](im, STAR[f]).save(f'mock/art/f-sit-{v}-{f}.webp', quality=92, method=5); r[v] = [round(im.height / p[0].height * k, 3), round(im.width / p[0].height * k, 3)]
     return f, r
 if __name__ == '__main__':
     if sys.argv[1:] == ['seats']:
