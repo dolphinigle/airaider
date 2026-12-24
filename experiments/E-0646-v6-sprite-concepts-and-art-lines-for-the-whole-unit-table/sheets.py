@@ -7,10 +7,14 @@ def pick(seed, n):
         A = {f"{t}/{x['id']}": x['art'] for x in T.J(f'{T.HERE}/table/{t}.json') if f"{t}/{x['id']}" not in P and os.path.exists(f"{V6}/{t}/{x['id']}.png")}
         for k in (False, True): U += [(s, A[s]) for s in r.sample(sorted(s for s in A if ('/thrall-' in s) == k), n)]
     return U
+def cut1(s):
+    if not os.path.exists(f'{W}/raw/inputs/{Q.Q8(s)}.png'): S.cut(s)
 def prompts(U):
     for d in ('in', 'prompts', 'raw/inputs'): os.makedirs(f'{W}/{d}', exist_ok=True)
+    from concurrent.futures import ProcessPoolExecutor as PP
+    with PP(4) as ex: list(ex.map(cut1, [s for s, _ in U], chunksize=8))
     Q.template(); D = {}
-    for s, a in U: m = Q.Q8(s); S.cut(s); D[m] = [f'{W}/in/template.png', f'{W}/raw/inputs/{m}.png']; open(f'{W}/prompts/{m}.txt', 'w').write(T.text({'id': s, **a}))
+    for s, a in U: m = Q.Q8(s); D[m] = [f'{W}/in/template.png', f'{W}/raw/inputs/{m}.png']; open(f'{W}/prompts/{m}.txt', 'w').write(T.text({'id': s, **a}))
     json.dump(D, open(W + '/jobs.json', 'w'), indent=1); json.dump([s for s, _ in U], open(W + '/units.json', 'w'), indent=1); print(len(D), 'sheets to draw')
 def only(rx, tag):
     """some sheets of the set again with today's fixed text, tag in front of the name"""

@@ -94,6 +94,7 @@ def under(i):
     k = {'wolfkin-man': 'fur', 'catkin-man': 'fur', 'dragonkin-man': 'scales'}.get(i.split('/')[0]); return f' His whole body is covered in {k}: where the clothes are torn, the same {k} as on his arms {"shows" if k == "fur" else "show"}.' if k else ''
 def text(x):
     D = Q.dot; g = 'woman' if '-woman/' in x['id'] else 'man'; sil = f" The {x['other']} is there in both work pictures, 9 and 10, as a flat dark silhouette without a face, a grown adult {g}." if x['other'] else ''
+    torn = f"Struck by a blow and shocked, clothes torn. {D(x['surprised'])} Torn, plain to see: {x['torn'].strip().rstrip('.')}.{under(x['id'])}" if x['torn'].strip() else f"Struck by a blow and shocked. {D(x['surprised'])}"   # an empty "torn" keeps the clothes whole
     return f'''Draw a 2D RPG sprite sheet, 1280 × 1008 pixels (80:63): fourteen full-body pictures of one adult. Input 1 is the layout: keep its thin cyan lines and cells exactly, and put the character, at the same height, in place of the placeholder figures. Input 2 is the splash of the character: take the face, hair, build, colours, clothes and gear from it and leave its scenery out.
 {S.STYLE['proportions']} {S.STYLE['rendering']}
 The character: adult {x['who'].strip().rstrip('.')}.
@@ -102,7 +103,7 @@ Top row, pictures 1 to 5, one in each cell.
 2. Sad. {D(x['sad'])}
 3. At leisure. {D(x['leisure'])}
 4. Resting. {D(x['rest'])}
-5. Struck by a blow and shocked, clothes torn. {D(x['surprised'])} Torn, plain to see: {x['torn'].strip().rstrip('.')}.{under(x['id'])}
+5. {torn}
 Middle row, pictures 6 to 10, one in each cell.
 6. Angry. {D(x['angry'])}
 7. Talking. {D(x['talk'])}
@@ -114,7 +115,7 @@ Bottom row, pictures 11 to 14, one in each cell.
 11. {walk(x)}
 13. The wind-up. {D(x['windup'])}
 14. The attack, the same blow landing, reaching to the right through its wide cell. {D(x['attack'])} In the wind-up and in the attack alike: {GRIP[x['grip']]}.
-In every picture the face, the size, the clothes and the weapon stay the same, the clothes as open or as closed as in the splash; only the shocked picture has them torn. The character is turned to the right in three-quarter view; the two walking pictures turn as written there.{sil}
+In every picture the face, the size, the clothes and the weapon stay the same, the clothes as open or as closed as in the splash{'; only the shocked picture has them torn' if x['torn'].strip() else ''}. The character is turned to the right in three-quarter view; the two walking pictures turn as written there.{sil}
 Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes. Every figure, and every thing and person with it, is drawn whole and small enough to stand inside its own cell with free magenta on all sides.
 Effects: none, no lines, marks, letters or sparkles; the game adds them later.
 Background: solid uniform vivid magenta #FF00FF edge to edge behind every sprite, no magenta on any character.

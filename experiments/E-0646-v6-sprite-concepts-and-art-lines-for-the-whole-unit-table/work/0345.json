@@ -1,0 +1,72 @@
+[
+ {
+  "id": "orc-woman/thrall-doctor-1",
+  "work": "pulls a patient's broken forearm straight along a splint",
+  "a": "She stands holding a seated patient's forearm loosely along a wooden splint, coolly attentive.",
+  "b": "She leans back, drawing the seated patient's forearm straight along the splint as the patient winces, calmly precise.",
+  "other": "patient"
+ },
+ {
+  "id": "orc-woman/thrall-doctor-3",
+  "work": "spoons broth into a weak patient's mouth",
+  "a": "She kneels beside a propped-up patient, dipping a spoon into her clay bowl of broth, serene.",
+  "b": "She kneels leaning forward, the spoon at the propped-up patient's open lips, the bowl held close, smiling tenderly.",
+  "other": "patient"
+ },
+ {
+  "id": "orc-woman/thrall-doctor-4",
+  "work": "draws an arrowhead from a gladiator's shoulder with forceps",
+  "a": "She stands bent over a seated gladiator, steel forceps gripping an arrowhead at her shoulder, grimly focused.",
+  "b": "She stands pulled back, forceps raised with the arrowhead, as the seated gladiator grits her teeth, coldly satisfied.",
+  "other": "gladiator"
+ },
+ {
+  "id": "orc-woman/thrall-doctor-5",
+  "work": "rubs a bedridden patient's back dry with a towel",
+  "a": "She bends over a patient sitting on a low cot, pressing a white towel to her shoulders, placid.",
+  "b": "She draws the white towel down to the sitting patient's lower back, the patient sighing, smiling placidly.",
+  "other": "patient"
+ },
+ {
+  "id": "orc-woman/thrall-melee-1",
+  "work": "hacks at a foe's raised shield with two axes",
+  "a": "She stands with both hand axes flung high above a gladiator cowering behind a round shield, roaring.",
+  "b": "She stands hunched forward, both axes slammed onto the round shield as the gladiator buckles beneath it, savage.",
+  "other": "gladiator"
+ },
+ {
+  "id": "orc-woman/thrall-melee-2",
+  "work": "thrusts her trident at a foe with a flourish",
+  "a": "She stands tall, trident drawn back at her shoulder, facing a gladiator with a raised sword, grinning dazzlingly.",
+  "b": "She lunges with the trident at full stretch as the gladiator bends back from its prongs, gleefully proud.",
+  "other": "gladiator"
+ },
+ {
+  "id": "orc-woman/thrall-melee-3",
+  "work": "shoves a foe back with her tall shield",
+  "a": "She stands braced behind her tall black shield, short sword low, a gladiator pushing against it, unshaken.",
+  "b": "She stands with the tall shield thrust out at arm's length, the gladiator reeling back on her heels, stone-faced.",
+  "other": "gladiator"
+ },
+ {
+  "id": "orc-woman/thrall-melee-4",
+  "work": "swings her padded club into a foe's belly",
+  "a": "She stands twisted back, huge padded club behind her shoulder, before a wrestler with spread arms, giggling.",
+  "b": "She stands swung forward, the padded club sunk in the wrestler's belly, who folds over it, laughing merrily.",
+  "other": "wrestler"
+ },
+ {
+  "id": "orc-woman/thrall-melee-5",
+  "work": "jabs her long spear past a foe's guard",
+  "a": "She stands low with her long spear pulled back to her hip, watching a gladiator behind a small shield, intent.",
+  "b": "She stands leaning far forward, spear driven over the small shield as the gladiator jerks her head aside, hungry.",
+  "other": "gladiator"
+ },
+ {
+  "id": "orc-woman/intimidation-1",
+  "work": "cracks her whip above a kneeling thrall",
+  "a": "She stands with her long black whip swept back overhead, a kneeling thrall watching her warily, coldly smiling.",
+  "b": "She stands with her arm flung forward, the whip snapping above the kneeling thrall, who ducks low, cruelly amused.",
+  "other": "thrall"
+ }
+]

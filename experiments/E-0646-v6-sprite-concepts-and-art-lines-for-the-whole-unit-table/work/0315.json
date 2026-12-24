@@ -1,0 +1,72 @@
+[
+ {
+  "id": "orc-man/thrall-doctor-2",
+  "work": "binds a splint to a gladiator's forearm",
+  "a": "He kneels by a seated gladiator, winding the bandage roll close round his splinted forearm, worried.",
+  "b": "He kneels leaning back, pulling the bandage out long and tight as the gladiator winces, anxious.",
+  "other": "gladiator"
+ },
+ {
+  "id": "orc-man/thrall-doctor-3",
+  "work": "scrubs a soapy beggar's back up and down",
+  "a": "He bends behind a seated beggar, pressing a scrubbing brush low on his soapy back, scowling.",
+  "b": "He straightens, shoving the brush up to the beggar's neck as the beggar arches his back, grumbling.",
+  "other": "beggar"
+ },
+ {
+  "id": "orc-man/thrall-doctor-4",
+  "work": "draws poison from a guard's arm with a cup",
+  "a": "He stands bent over a seated guard, pressing a small glass cup onto his bare forearm, intent.",
+  "b": "He leans back, lifting the glass cup high off the forearm as the guard sags, cold-eyed.",
+  "other": "guard"
+ },
+ {
+  "id": "orc-man/thrall-doctor-5",
+  "work": "wraps a thick blanket round a shivering patient",
+  "a": "He stands behind a seated patient, holding a wool blanket wide open as the patient shivers, concerned.",
+  "b": "He leans down, folding the blanket closed round the patient's shoulders as the patient relaxes, smiling shyly.",
+  "other": "patient"
+ },
+ {
+  "id": "orc-man/thrall-melee-1",
+  "work": "hammers a gladiator's shield with his studded club",
+  "a": "He heaves his studded club high overhead before a gladiator crouched behind a round shield, roaring.",
+  "b": "He slams the club down onto the round shield as the gladiator buckles beneath it, raging.",
+  "other": "gladiator"
+ },
+ {
+  "id": "orc-man/thrall-melee-2",
+  "work": "whirls his net and lashes at a swordsman",
+  "a": "He whirls the net wide above his head, trident held back, before a wary swordsman, smiling slyly.",
+  "b": "He bows forward gracefully, lashing the net low at the swordsman, who leans away from it, delighted.",
+  "other": "swordsman"
+ },
+ {
+  "id": "orc-man/thrall-melee-3",
+  "work": "sweeps a spearman's thrusts aside with his axe",
+  "a": "He twists back, axe drawn far behind his shoulder, as a spearman thrusts at him, grinning.",
+  "b": "He swings the axe flat across, knocking the spear aside as the spearman lurches with it, bellowing.",
+  "other": "spearman"
+ },
+ {
+  "id": "orc-man/thrall-melee-4",
+  "work": "shoves an attacker back with his tower shield",
+  "a": "He hunches behind his tower shield, sword held back, as an axeman leans hard against it, calm.",
+  "b": "He drives the tower shield forward at arm's length as the axeman tips backward, determined.",
+  "other": "axeman"
+ },
+ {
+  "id": "orc-man/thrall-melee-5",
+  "work": "parries a fencer's blade and answers with a thrust",
+  "a": "He draws his longsword upright to his shoulder, catching a fencer's blade on its crossguard, smirking.",
+  "b": "He lunges his arms forward, longsword level at the fencer's chest as the fencer recoils, proud.",
+  "other": "fencer"
+ },
+ {
+  "id": "orc-man/intimidation-1",
+  "work": "barks at a captive, thumping his cudgel down",
+  "a": "He lifts his iron-bound cudgel upright before a seated captive, who peers up at him, glowering.",
+  "b": "He thumps the cudgel's end on the floor and leans in, barking, as the captive shrinks back, fierce.",
+  "other": "captive"
+ }
+]

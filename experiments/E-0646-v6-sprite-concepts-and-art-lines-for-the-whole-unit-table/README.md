@@ -69,4 +69,10 @@ Draw the sheets: `text()` of each row with the character's splash as input, `pag
 - **Demo of twelve with everything** (SET=pose9, `page/set.py`, `page/flip.py` flips A and B): Haiku reads 11 of 12 work pairs as one movement (the twelfth: a tool called hammer once and axe once, it is an adze); silhouettes only where wanted and in both. easterner-woman/spirit-nature-4 still fills her cells to the edge.
 - The page: https://claude.ai/artifact/AtwfpcjwkNTqdPjmhq4p8A, tabs "Demo: 12 with the fixes" and "70 samples" (these are the old prompts).
 
-**To go on:** `RUN=1 python3 -B work.py all 8` until it writes nothing more, `table.py merge`, `final.py` (should list nothing), a random read; then the designer's word on the demo before any bulk drawing.
+**All 5,482 work lines rewritten** the same day (`work/`, merged into `table/`); `final.py` lists only one harmless "kid glove".
+
+## One sheet a combination (2026-12-24, D-1103 point 2218)
+
+`bulk.py pick` (kind, race, gender, skill style: 1,188 sheets, eleven of them taken from the demo), `bulk.py draw 6`, `bulk.py state`; pictures in `/mnt/work/airaider-splash/pages/pose10/out`, log `draw.log`. A stopped run goes on with `python3 -B bulk.py draw 6` (it skips what is there); a file `STOP` in the folder ends it; a usage limit ends it with "LIMIT" in the log. catkin-man/artistry-5 keeps his clothes whole (an empty `torn` in `mend.json`).
+
+**To go on:** when it ends, `page/count.py pose10/out`, a Haiku count on what it flags, redraw the wrong ones; refused ones once more with the same prompt; then the page. Second round: `bulk.py pick 2`.
