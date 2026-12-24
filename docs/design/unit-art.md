@@ -761,7 +761,7 @@ Everything above holds for enemies except as the table "Who follows what" and th
 | Vampires | vampire nobles, thralls, werewolves (few), giant bats (few) | Elegant, seductive and cold. | Fine old court clothes, open shirts and low gowns. Thin collared wear on their thralls. |
 | Demons | demon brutes, winged demons, noble demons, succubi and incubi, imps and fiends, warlocks (few) | Scary brutes, seductive succubi and incubi, cute spiteful imps. | Bare skin, horns and straps. Black armour on the nobles, almost nothing on the succubi and incubi. |
 | Devils | archdevils, pit devils, imps, the bound (few) | Charming and sinister. Pit devils are plainly scary. | Tailored suits, gowns and dark ornate plate. |
-| Eldritch | horrors, deep ones, mad prophets (few) | Eerie and wrong. The horrors are the scariest things in the game. | Wet wrappings, shell and old sea finery on the deep ones. Ragged robes on the prophets. |
+| Eldritch | the changed (known things taken and remade), deep ones, horrors, cultists and mad prophets (few) | Eerie and wrong. The horrors are the scariest things in the game. | Wet wrappings, shell and old sea finery on the deep ones. Ragged robes on the prophets. |
 | Celestials | angels, heavenly beasts, thrones (few), the anointed (few) | Beautiful, distant and merciless. | White drapes, gold plate and bare shoulders. |
 | Ghosts | the restless dead, mediums and the possessed (few) | Eerie and sad, some beautiful. | What they died in: uniforms, gowns, old mail. |
 | Mermen | humanoid merfolk and sharkfolk, krakens and sea beasts | Beautiful merfolk, scary sharkfolk and sea beasts. | Shells, pearls, nets and coral armour over bare scales. |
