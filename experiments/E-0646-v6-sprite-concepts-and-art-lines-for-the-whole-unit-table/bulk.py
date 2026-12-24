@@ -1,5 +1,5 @@
 """One sheet for every (merc or thrall, race, gender, skill style): 18 tables x 66 groups = 1,188 (the designer, 2026-12-24).
-  python3 -B bulk.py pick [ROUND]   prompts of round 1, or of round 2 (a second merc or thrall a group)   | draw K   | state"""
+  python3 -B bulk.py pick [ROUND]   prompts of round 1, or of round 2 (a second merc or thrall a group)   | draw K   | add ID..   | state"""
 import collections, json, os, queue, random, re, shutil, sys, threading
 os.environ['SET'] = os.environ.get('SET', 'pose10'); import sheets as H; T, Q, W = H.T, H.Q, H.W; OLD = '/mnt/work/airaider-splash/pages/pose9'
 AGAIN = {'catkin-man/artistry-5'}   # drawn for the demo, to be drawn again
@@ -25,5 +25,12 @@ def draw(k):
             Q.one(m, p); f = f'{W}/logs/{m}.txt'
             if not os.path.exists(f'{W}/out/{m}.png') and os.path.exists(f) and re.search(r'usage limit|rate.?limit|limit reached', open(f).read()[-4000:], re.I): stop.set(); print('LIMIT', m, flush=True)
     X = [threading.Thread(target=go) for _ in range(k)]; [t.start() for t in X]; [t.join() for t in X]; print('END', flush=True)
+def add(*I):
+    """people the designer asks for by name, on top of the picks: into units.json and jobs.json, and drawn at once beside a running bulk"""
+    for v in ('OPENAI_API_KEY', 'CODEX_API_KEY', 'OPENAI_BASE_URL', 'CODEX_THREAD_ID'): os.environ.pop(v, None)
+    U, D = T.J(W + '/units.json'), T.J(W + '/jobs.json')
+    for s in I:
+        a = next(x['art'] for x in T.J(f"{T.HERE}/table/{s.split('/')[0]}.json") if x['id'] == s.split('/')[1]); m = Q.Q8(s); H.cut1(s); D[m] = [f'{W}/in/template.png', f'{W}/raw/inputs/{m}.png']; open(f'{W}/prompts/{m}.txt', 'w').write(T.text({'id': s, **a})); U += [s] * (s not in U)
+    json.dump(U, open(W + '/units.json', 'w'), indent=1); json.dump(D, open(W + '/jobs.json', 'w'), indent=1); [Q.one(Q.Q8(s), D[Q.Q8(s)]) for s in I]
 def state(): J = T.J(W + '/jobs.json'); o = sum(os.path.exists(f'{W}/out/{m}.png') for m in J); print(o, 'of', len(J), '| failed', sum(os.path.exists(f'{W}/logs/{m}.txt') and not os.path.exists(f'{W}/out/{m}.png') for m in J))
-if __name__ == '__main__': {'pick': lambda: pick(int(sys.argv[2]) if len(sys.argv) > 2 else 1), 'draw': lambda: draw(int(sys.argv[2])), 'state': state}[sys.argv[1]]()
+if __name__ == '__main__': {'pick': lambda: pick(int(sys.argv[2]) if len(sys.argv) > 2 else 1), 'draw': lambda: draw(int(sys.argv[2])), 'state': state, 'add': lambda: add(*sys.argv[2:])}[sys.argv[1]]()

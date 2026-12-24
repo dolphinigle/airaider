@@ -78,3 +78,5 @@ Draw the sheets: `text()` of each row with the character's splash as input, `pag
 **To go on:** when it ends, `page/count.py pose10/out`, a Haiku count on what it flags, redraw the wrong ones; refused ones once more with the same prompt; then the page. Stop at the 1,188; a second round (`bulk.py pick 2`) only on the designer's word.
 
 The page "Finished sprites": https://claude.ai/artifact/V5bZWcvGhrsQd8ZLoT2dAH (slug e36427ff-807e-493d-8c50-dfd3079b9d72). `SET=pose10 python3 -B page/gallery.py` rebuilds `pub/index.html` and 36 packs `pub/d/<race>-<gender>-<merc|thrall>.json`; send all 37 files (at most 64 MB a call, so in parts when it grows). First 80 checked: 78 with the right count by `count.py`, the other two only by loose props or companions; of 13 beast men none with human skin after a second look at three; one refusal (catkin-woman/bow-2, violence).
+
+`wolfkin-man/two-handed-heavy-5` (the greatsword smith who flexes, Brec's own picture) is in by the designer's wish ("make sure the flexing wolfkin two handed sword guy is included"), on top of the picks: 1,189 sheets. `bulk.py add ID..` does this for anybody else asked for by name.
