@@ -135,11 +135,18 @@ Only the newcomers (point 2319), 40 in the mock, the late game's worth; Hire or 
 
 ## Round 37: the big card and a list to compare in
 
-The big card of round 36's A, and v5's Roster row for the list (point 2321). **Verdict: waiting on the designer.**
+The big card of round 36's A, and v5's Roster row for the list (point 2321). **Verdict (point 2323): looks good; larger stars, and recruits and captives together.**
 - **A row:** face, name, stars, race, gender, weeks left; every skill with its stars, the main one lit, and the number of the attribute it works from. Nine rows at a time, the rest by scrolling; click or the up and down keys. Traits stay on the big card.
 - **Dismiss or Let go marks:** the row greys with "Leaves" (a captive "Goes free"), the big card wears a band "at week's end", the button becomes Undo. The person stays in the list. A chip counts the marked and shows only them.
 - **Filters** by stars or skill; a skill sorts the list by its stars; all shown can be marked, or unmarked, at once.
-- **Checks:** `node frames37.cjs <out> look` and `play` side by side: all 64 people on the card and in the list, every action played.
+- **Checks** (`frames37.cjs`, in git): all 64 people on the card and in the list, every action played.
+
+## Round 38: recruits and captives in one list
+
+Round 37 with 24 recruits and 16 captives together, by stars (point 2323). **Verdict: waiting on the designer.**
+- **A captive:** Capture or Let go, a steel-blue row with a bars mark; pens counted beside beds. Buttons show one kind only.
+- **Stars** about 1.5 times larger in the rows (a line of their own, the row three lines, seven rows at a time) and on the big card.
+- **Checks:** `node frames38.cjs <out> look` and `play`: all 40 fit on the card and in the list; hire, capture, mark, undo, filters, mark all, both ways in from the reveal.
 
 ## Handover: the opening mock
 
