@@ -84,8 +84,8 @@ A and B liked, covers vary, thralls too (pt 2226); a cover per skill and per rac
 
 Asked for in points 2284 and 2298: before any is opened, one opened, a 4 and a 5 star, the summary. Seven drafts at the third foyer, on the page's Pictures tab: `c33-before`, `-opened`, `-looked-at` (hire or dismiss), `-four`, `-five`, `-sum-stand` (summary A, they stand in the hall), `-sum-cards` (summary B, rarity cards with ticks). **No verdict yet.**
 - **How:** `frames33.cjs <out> <first|four|five|sum>` takes exact layouts from the packed mock (bars and plates laid on top), `compose33.py` writes the prompts, the layout goes in as the first picture and the farm screen as the style. People, places, words and numbers held.
-- **Faults mended** (`compose33fix.py`, `patch33.py`: the picture redrawn with one small change, only that spot laid over the first): two star rows miscounted in the back row of `before` and `opened`, Vashti's outline green for blue in summary A. First drawings kept as `c33-*-first.png`.
-- **Left:** in summary A the front row's plates lie over their feet; small skill icons are approximate.
+- **Faults mended** (`compose33fix.py`, `patch33.py`: the picture redrawn with one small change, only that spot laid over the first): Vashti's outline green for blue in summary A. First drawings kept as `c33-*-first.png`.
+- **Left:** in `before` and `opened` the first and third star rows of the back row are miscounted (should be 3 and 2); a redraw with only that change kept the fault, and the layout's rows laid in left seams, so mend it when the final is drawn; in summary A the front row's plates lie over their feet; small skill icons are approximate.
 
 ## Handover: the opening mock
 
