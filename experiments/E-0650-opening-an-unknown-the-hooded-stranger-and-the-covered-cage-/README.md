@@ -41,3 +41,4 @@ A and B liked, covers vary, thralls too (pt 2226); a cover per skill and per rac
 - Haiku on round 2's eleven: nobody wrong, everyone adult; small slips (a fist over the cage post, the blanket ends above the floor).
 - Point 2232: on the spot first, then the big picture right after; the playable mock now plays that one sequence (layout `D`; A, B and C stay in the code).
 - Point 2233: two ideas for every cover; the list holds both for recruits, containers and silhouettes; `jobs3b.txt` draws the second recruit idea of the four samples.
+- Haiku on the c3 and c4 pictures: every star set climbs clearly; the first Eastern human cover read as a woman in a bridal veil (redrawn as a monk's basket hat); three of the four containers' sets read as treasure or stores more than as holding a person; all silhouettes read as grown people, no man-or-woman cue, the cloth way (s2) reads best as a mysterious prisoner, the orc's tusks do not show in s1.
