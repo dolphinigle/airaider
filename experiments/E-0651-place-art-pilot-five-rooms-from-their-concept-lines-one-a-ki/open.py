@@ -1,0 +1,18 @@
+"""Cuts the outdoors (flat magenta in the background picture) out of a room and lays the game's own panorama behind it.
+  python3 open.py <slug-T#[-WB[-season]]> ... -> raw/cut/rooms/<id>-open.png; prints the see-through share and what is left of the magenta
+Its own key, not magenta_key.py: that one is for figures; here only flat, near-exact magenta goes, so pink flowers stay."""
+import sys, pathlib, numpy as np
+from PIL import Image; from scipy import ndimage as N
+RAW = pathlib.Path(__file__).resolve().parent/'raw'
+def cut(name):
+    a = np.asarray(Image.open(RAW/f'pics/rooms/{name}.png').convert('RGB')).astype(float); d = np.sqrt(((a-[255, 0, 255])**2).sum(-1))
+    K = np.median(a[d < 90], 0) if (d < 90).sum() > 500 else np.array([255., 0, 255]); d = np.sqrt(((a-K)**2).sum(-1))
+    core = d < 42; lab, n = N.label(core)
+    if n: core = (N.sum(core, lab, range(n+1)) > 40)[lab]
+    core &= lab > 0; band = N.binary_dilation(core, iterations=3) & ~core          # the soft edge: how much of it is magenta
+    solid = ~(core | band); i = N.distance_transform_edt(~solid, return_distances=False, return_indices=True); F = a[i[0], i[1]]
+    v = K-F; m = np.clip(((a-F)*v).sum(-1)/np.maximum((v*v).sum(-1), 1), 0, 1); al = np.where(core, 0, np.where(band, 1-m, 1)); rgb = np.where(band[..., None], F, a)
+    left = ((a[..., 0]-a[..., 1] > 70) & (a[..., 2]-a[..., 1] > 70) & (d < 130) & (al > .5)).mean()
+    out = Image.fromarray(np.dstack([rgb, al*255]).clip(0, 255).astype('uint8'), 'RGBA'); (RAW/'cut/rooms').mkdir(parents=True, exist_ok=True); out.save(RAW/f'cut/rooms/{name}-open.png'); return out, float((al < .5).mean()), float(left)
+if __name__ == '__main__':
+    for x in sys.argv[1:]: _, s, l = cut(x); print(f'{x}: see-through {s:.1%}, magenta left {l:.2%}')
