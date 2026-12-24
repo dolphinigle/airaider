@@ -8,7 +8,7 @@ def picture(im, key): # the sheet is the splash on the left and the faces on a k
 P = {'recruit': [ # id, name, cover flair, star, level, skills, wage, line
  ('southerner-woman--dual-wield-2', 'Meera', 'melee', 4, 7, 'melee 4 negotiation 2', 14, 'I fight with two swords. I heard you are hiring.'),
  ('westerner-man--athletics-5', 'Corvin', 'athletics', 2, 4, 'athletics 2 survival 1', 7, 'I can carry that. And that one too.'),
- ('easterner-man--lightning-3', 'Renji', 'magic', 3, 6, 'magic 3 lore 2', 11, 'Please keep metal things away from me when it rains.'),
+ ('easterner-man--frost-3', 'Renji', 'magic', 3, 6, 'magic 3 lore 2', 11, 'It is too hot in here. Can you open a window?'),
  ('orc-woman--cooking-2', 'Gurda', 'cooking', 2, 5, 'cooking 2 mining 2', 8, 'Where is your kitchen? I want to see it first.'),
  ('wolfkin-man--roguery-4', 'Silvan', 'wolfkin', 5, 8, 'roguery 5 negotiation 3', 18, 'My salon burned down, so I need work.'),
  ('elf-woman--bow-4', 'Ilyra', 'elf', 3, 6, 'ranged 3 nature 2', 11, 'I walked here from the forest. It took nine days.'),
