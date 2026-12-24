@@ -42,4 +42,12 @@ Games lean on cool and scary, and hardly ever on hot. Our hot enemy people are a
 
 ## Next
 
-Page "Enemy design": https://claude.ai/artifact/64NoVc95d3dquAWusZUD1M (slug 28f65c3e-6e55-4144-8774-ca055cbba1bc). The design phase: the three tables (concept, splash, sprites) are being designed with the designer (D-1103 point 2265); the page's left-out list is void. `ideas.json` (840) is parked for the concepts step; `ideas.py fill` still knows only the old sixteen archetypes.
+Page "Enemy design": https://claude.ai/artifact/64NoVc95d3dquAWusZUD1M (slug 28f65c3e-6e55-4144-8774-ca055cbba1bc). **The next job (D-1103 point 2268): pilot about 20 enemies through all four tables and show them on one artifact.** In a new experiment:
+
+1. Read first: `docs/design/enemy-art.md` (the v6 bullets), `unit-art.md` sections 2 and 6, E-0613 `splash.py` (the splash writer's brief), E-0646 `concept.md`, `art.md`, `table.py text()` (the sheet prompt), `docs/design/prompts.md`.
+2. Pick 20 places across many factions, all four classes and all three ranks, the four new archetypes included, people and monsters mixed as their factions are (`mix.py` `FEEL`, `WEAR`; `archetypes.py` `ARCH`). The AI writer plans the 20 side by side; code rolls nothing.
+3. Write tables 1 to 4 (Opus: the concept at medium, the rest low). Guard against overspeccing: the word limits, plain places, no feet, fingers or camera. No quotas, nothing forced.
+4. Draw on the Codex subscription: 20 splashes (whole square, no faces, Clean Cel B), then 20 sheets of seven pictures from them (Shaded Mini G, flat magenta). The seven-picture sheet needs its own layout picture with cyan lines; E-0646's has fourteen.
+5. One artifact: each enemy's splash and sheet beside its lines of all four tables. Send the link first, records after. Claude never looks at the pictures (Haiku only).
+
+`ideas.json` (840) is parked for the concepts step; `ideas.py fill` still knows only the old sixteen archetypes.
