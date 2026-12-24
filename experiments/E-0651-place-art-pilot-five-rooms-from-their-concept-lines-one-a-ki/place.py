@@ -49,10 +49,8 @@ def lift(im):  # the front pieces with a real alpha: as they came (round 10 on),
     if im.mode == 'RGBA' and (np.asarray(im)[..., 3] < 8).mean() > .2: return im
     sys.path.insert(0, str(H.parents[1]/'v5/server/unitart')); import magenta_key as K
     k = K.key(np.asarray(im.convert('RGB'))); return Image.fromarray(np.asarray(k[0] if isinstance(k, tuple) else k).astype('uint8'), 'RGBA')
-def size(room, y):  # a person's height at depth y, as a share of the picture's: smaller the nearer the feet are to the room's eye line (depth.py, horizon.py); P_H for a room not measured
-    f = RAW/f'depth/{pathlib.Path(room).name.removesuffix("-X")}.json'
-    if not f.exists() or 'eye' not in (d := json.loads(f.read_text())): return P_H
-    return d['front85']/100*(y-d['eye'])/(85-d['eye'])
+def size(room, y):  # a person's height at depth y, the same in every room brought to the guide's scale (norm.py): 42% of the picture at y 85, 36% at 76 (raw/ref/people.png)
+    return (.42*(y-22)/(85-22)) if pathlib.Path(room).name.removesuffix('-X').endswith('n') else P_H
 def show(room):
     im = Image.open(RAW/f'pics/{room}.png').convert('RGBA'); W, Hh = im.size; ps = json.loads((RAW/f'places/{room}.json').read_text())['places']; cast = CAST[room]
     fp = RAW/f'pics/{room}-front.png'; front = None

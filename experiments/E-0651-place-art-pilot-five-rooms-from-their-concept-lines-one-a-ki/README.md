@@ -130,6 +130,13 @@ The Gate as the place for openings was dropped (point 2252); its accepted pictur
 - Haiku on the restaged rooms (`people.py`, `cells.py`): sizes right in all six, the far ones naturally smaller, no face covered.
 - **The designer: too small, like kids** (point 2279). Matching full height to the furniture is the wrong measure for big-headed sprites. Now 42% near the front in every room and 34 to 39% farther back; `raw/depth/*.json` keeps the measured figures beside. The tool still draws furniture smaller than the prompt asks.
 
+**Round 14, one scale for every building** (point 2282: "babies in laundry, giants in library"). The six rooms again, 18 calls, 18 pictures.
+
+- **The guide:** `raw/ref/people.png`, three sprites at 42, 36 and 42% of the height, sent with the fort to the first call. All six rooms drew them at their places; `norm.py` found them at 100% of the guide's size (Library), 98 (Kitchen), 88 (Laundry), 84 (Garden, Apothecary), 74 (Prison).
+- **The crop:** the three pictures cut alike until the people match the guide; the Prison loses the most (keeps 74% of its width).
+- **Haiku:** no person left in any of the twelve layers; the furniture nearest a character reaches knee to waist in 17 of 18 readings, chest in one. Its verdicts are mixed for the Kitchen, Laundry and Garden and "adults" for the Apothecary and Prison.
+- The guide also fixes where people stand, the same three places in every room.
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict

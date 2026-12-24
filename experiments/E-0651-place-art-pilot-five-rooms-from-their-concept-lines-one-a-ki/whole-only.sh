@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
 # whole rooms only, side by side: whole-only.sh <slug-T#> ...
-cd "$(dirname "$0")"; for r in "$@"; do ./draw.sh rooms/$r-W raw/ref/mixed-${r##*-}.jpg & done; wait
+cd "$(dirname "$0")"; for r in "$@"; do ./draw.sh rooms/$r-W raw/ref/mixed-${r##*-}.jpg raw/ref/people.png & done; wait

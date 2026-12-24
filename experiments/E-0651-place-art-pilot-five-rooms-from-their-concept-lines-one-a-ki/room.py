@@ -11,17 +11,18 @@ DEEP = [("A room in a fantasy mercenary company's fort,", "A room dug deep into 
 TALL = {'Prison': 'the bars reaching across the whole room from floor to ceiling, the cell open behind them'}  # a front piece that is not waist high
 STYLE = 'Style: Richly detailed Japanese mobile RPG anime art in vibrant colour. Smooth digital colouring, sharp controlled linework, hard-edged cel shadows and glossy highlights.'
 END = '\n'.join([STYLE, S['setting']+' The things in the room are colourful.', S['constraints']])+'\n'
-W = """A room in a fantasy mercenary company's fort, the empty scenery of a 2D side-view game. The attached picture shows the whole fort: match its finish and materials, and paint only this one room, filling the wide 16:9 picture, seen straight on and very slightly from above, as if the front wall were taken away.
+W = """A room in a fantasy mercenary company's fort, a scene of a 2D side-view game. The first attached picture shows the whole fort: match its finish and materials, and paint only this one room, filling the wide 16:9 picture, seen straight on and very slightly from above, as if the front wall were taken away.
 
 {name}: {space}; {tier}.{open} It has {things}. At the front, out on the floor: {front}, {high}.{hang}
 
-The floor runs on to the bottom edge. A grown person standing on it would be a little under half the picture's height.
+The second attached picture shows three grown-ups of the company. They stand in this room exactly there, at exactly that size, and everything is built to their scale: a table reaches their waist, a chair seat their knees, a door is a little taller than they are. The floor runs on to the bottom edge.
 
 """
-WF = """The attached picture is a room of a 2D side-view game. Draw one layer of it alone: only the pieces nearest the viewer ({front}), in exactly the same place, size and look, in the same wide 16:9 frame. Things of the same kind farther back, on the walls or by the windows, belong to the room and are left out. All the rest is empty, with no floor or shadow.
+WF = """The attached picture is a room of a 2D side-view game. Draw one layer of it alone: only the pieces nearest the viewer ({front}), in exactly the same place, size and look, in the same wide 16:9 frame. Things of the same kind farther back, on the walls or by the windows, belong to the room and are left out, and so are the people. All the rest is empty, with no floor or shadow.
 
 """
 WB = """The attached picture is a room of a 2D side-view game. Paint the same picture again with these changes:
+- The three people are gone: the room behind them shows instead.
 - The pieces nearest the viewer ({front}) are gone: the floor and wall behind them show instead. Things of the same kind farther back, on the walls or by the windows, stay.{out}
 Everything else stays exactly as it is.
 
