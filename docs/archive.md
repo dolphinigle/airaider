@@ -4,5 +4,5 @@ Pictures, sounds and packs of finished work, moved off this machine (D-1103 poin
 
 | Set | What it holds | Was in | Local copy |
 |---|---|---|---|
-| `v6-splash-sources` | **Uploading.** What the final unit splashes were merged from (E-0626): pictures, cut faces, redos | `/mnt/work/airaider-splash` | the finals are in `airaider-splash-v6`; `pages/` and `posestudy/` stay |
-| `v6-bulge-sources` | **Next.** The same for the 603 men of E-0627 | `/mnt/work/airaider-bulge` | the finals are in `airaider-splash-v6` |
+| `v6-splash-sources` | What the final unit splashes were merged from (E-0626): pictures, cut faces, redos; 33,214 files, 43 GB | `/mnt/work/airaider-splash` | gone; `pics` and `keyed` there lead to the finals in `airaider-splash-v6`; `pages/`, `posestudy/` and `replaced/` stay |
+| `v6-bulge-sources` | The same for the 603 men of E-0627, with the trials; 4.7 GB | `/mnt/work/airaider-bulge` | gone; `pics` and `keyed` there lead to the finals; `fixes/` stays (redraws) |
