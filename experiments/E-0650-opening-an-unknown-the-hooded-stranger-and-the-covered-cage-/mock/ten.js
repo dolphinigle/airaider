@@ -1,7 +1,7 @@
 // The ten pull (pt 2250): five in front, five behind, all on the floor; no strip. Two ways to play it. Uses app.js's pieces (list, who, pic, facts, say, frame, cap, A, stars)
 let way = 'all', view = -1, kept = [], show = -1, auto = false, anim = [];
 const spot = i => { const [x, y, h] = place(i), low = y + h * fit0(list()[i])[1] - 894; return [x, y - Math.max(0, cap() ? 0 : low), h]; }; // a tail stays on the screen
-const place = i => { const b = i < 5, k = i % 5 - 2, c = cap(); return b ? [800 + k * (c ? 276 : 280) - (c ? 60 : 54), c ? 640 : 634, c ? 350 : 500] : [800 + k * (c ? 276 : 280) + (c ? 60 : 54), c ? 890 : 862, c ? 380 : 540]; };
+const place = i => { const b = i < 5, k = i % 5 - 2, c = cap(); return b ? [800 + k * (c ? 276 : 280) - (c ? 60 : 54), c ? 640 : 622, c ? 350 : 455] : [800 + k * (c ? 276 : 280) + (c ? 60 : 54), c ? 890 : 862, c ? 380 : 540]; };
 const tall = h => cap() ? h * 1.42 : h, free = () => list().map((_, i) => i).filter(i => !open[i] && !gone[i]);
 const tag = i => { const u = list()[i], [x, y, h] = spot(i), b = i < 5; return `<div class="tag c${u.c} ${kept[i] ? 'in' : ''}" data-t10="${i}" style="left:${x}px;top:${b ? y - tall(h) - (open[i] ? 62 : 34) : y - (open[i] ? cap() ? 50 : 24 : cap() ? 24 : -4)}px">${open[i] ? `<b>${kept[i] ? '<i>✓</i>' : ''}${u.n}</b>` : ''}${stars(u.c)}</div>`; };
 const one = i => gone[i] ? '' : who(i, ...spot(i), anim[i] || (open[i] ? 'seen' : 'wait')) + tag(i);
@@ -21,7 +21,7 @@ async function moment(i) { // a 4 or 5 star: the big picture comes in over the o
 }
 async function uncover10(i) {
   if (busy || open[i] || gone[i]) return; busy = true; const r = run, u = list()[i]; cur = i; anim[i] = 'shake'; put(i); await wait((auto ? 240 : 420) + u.c * (auto ? 90 : 220)); if (r !== run) return;
-  if (!cap() && SIT.n[u.f]) { anim[i] = 'jump'; put(i); await wait(330); if (r !== run) return; }
+  if (!cap() && SIT.a[u.f]) { anim[i] = 'jump'; put(i); await wait(330); if (r !== run) return; }
   open[i] = true; anim[i] = 'open'; put(i); setTimeout(() => { if (r === run) anim[i] = 0; }, 1500); top10();
   if (way === 'each') { await wait(1250); if (r !== run) return; view = i; anim[i] = 0; drawTen(); } else if (u.c > 3) { await wait(1050); if (r !== run) return; await moment(i); } else await wait(auto ? 380 : 300);
   if (r === run) busy = false;
