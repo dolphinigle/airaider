@@ -40,7 +40,7 @@ Taken from the base screen's own rules in v5 (`v5/src/web/hold/life.ts`) and the
 | Training Pit | 1 or 2 Trainers, and 1 thrall, or a captive being converted (pt 1449) | work; the trainee changes pose |
 | Gate | nobody stays: newcomers walk in up the road (pt 1826), and the squad's homecoming plays here (pt 1818), so the road and the middle stay open | walk |
 | Market | 1 or 2, for the travelling market of later events (pt 2225, FT-115); *Claude's reading: the visiting traders* | idle, talk |
-| Arsenal, Reliquary, Warehouse | nobody | |
+| Arsenal, Reliquary, Warehouse | 1 spare place, nobody yet: kept in case it is needed later (pt 2227) | |
 
 An attack pose is the sprite's widest, so those rooms need width beside each place (*Claude's*). A working unit on a break walks out along the corridor and its place is empty for a moment.
 
@@ -145,13 +145,13 @@ Built from `buildings.tsv` by E-0648 `build.py`: edit the source, never this tab
 | Building | The space | Its things | Who stands there | What the worker's sprite brings |
 |---|---|---|---|---|
 | **War Room** | a panelled chamber hung with war banners | a huge map table in the middle with little armies on it, trophies, scroll chests, a war horn, a rack of spears | the quest's squad, up to 3, idle, behind and beside the table | none: they stand at rest in their own gear |
-| **Arsenal** | a thick-walled powder vault | racks of bottles and bombs up to the ceiling, powder kegs, rope, packed satchels, sand on the floor | nobody | none |
+| **Arsenal** | a thick-walled powder vault | racks of bottles and bombs up to the ceiling, powder kegs, rope, packed satchels, sand on the floor | 1 spare place, nobody yet | none |
 | **Inn** | an entrance hall with a gallery of guest doors above | the wide wooden stair up to the gallery, a front desk, a key board, trunks, muddy boots by the fire | up to 5 Recruiters | a small table with a mug and contract |
-| **Reliquary** | a dark round vault, one lit niche beside another | a crowned casket on a stepped plinth in the middle, relics in the niches, an iron grille, candles | nobody | none |
+| **Reliquary** | a dark round vault, one lit niche beside another | a crowned casket on a stepped plinth in the middle, relics in the niches, an iron grille, candles | 1 spare place, nobody yet | none |
 | **Training Ground** (accepted picture, new space) | a fencing hall with a high ceiling | a climbing wall of ropes and pegs, weapon racks, targets, straw mats, high windows | 1 or 2 Trainers and 1 merc in training, all sparring | a straw dummy |
 | **Training Pit** (accepted picture, new space) | a dug-out ring seen from its floor, earth walls and a rope fence | the ring's scarred oak post in the middle, log benches round the rim, weights, buckets, wooden swords | 1 or 2 Trainers at work, and 1 thrall or captive in training, its pose changing | the Trainer's straw post and practice sword |
 | **Market** | a covered street of stalls, running back | overlapping cloth awnings in every colour, baskets of fruit and spice, hung pots, rugs, big brass scales | 1 or 2 travelling traders, when an event brings them | the trader's own pack or small cart |
 | **Contracts Office** | a clerks' office with a long counter toward the back | a wall of pigeonholes stuffed with tied papers, brass grilles, a waiting bench, a strongbox, a wall clock | the mercs being loaned, up to 2, idle, before the counter | none: they stand at rest in their own gear |
-| **Warehouse** (accepted picture, new space) | a deep storehouse, racks on two levels | the loading crane with its hook, crates, casks, sacks, cloth bales, a cat | nobody | none |
+| **Warehouse** (accepted picture, new space) | a deep storehouse, racks on two levels | the loading crane with its hook, crates, casks, sacks, cloth bales, a cat | 1 spare place, nobody yet | none |
 | **Embassy** (accepted picture, new space) | a reception hall lined with foreign flags | the two rows of hanging flags, a wall map, letter racks, gift chests, a carpet | up to 5 Envoys | a small desk, seal and letters |
 <!-- table:end -->
