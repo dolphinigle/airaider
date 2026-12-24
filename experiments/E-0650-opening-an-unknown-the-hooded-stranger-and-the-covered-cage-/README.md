@@ -96,6 +96,33 @@ Asked for in point 2310: every skill shown; below 4 stars a small plate (name, s
 - **Checked** (Haiku, on enlarged crops): names, stars, numbers and people right in all six but one: in `c34-before` the cage at the front right had 3 stars instead of 4. Mended by `star34.py`: the row's own last star copied one step to the right, only that spot changed (an edit prompt and pasted stars both failed in round 33).
 - **Next (point 2312):** the page where the player decides whom to recruit or dismiss. The accepted Dormitory (`screens/building-8-dormitory-rooms.jpg`) has no place for recruits waiting to be hired; the Prison (`building-9-prison.jpg`) has its strip of pens.
 
+## Round 35: who stays (the page behind "Go to ...")
+
+Asked for in point 2312: "design the concept for the page where player choose who to recruit / dismiss etc". Four layouts as a playable mock, before any drawing (the page's mock tab, "Who stays"; "Go to Dormitory" and "Go to Prison" at the end of the reveal now lead there). **Verdict: waiting on the designer.**
+
+**What decides** (from v5's rules): everybody new is level 1 (R68) and the wage at level 1 is nothing, so neither is shown. Shown: stars, every skill, the five attributes, a personality trait, the weeks left before they leave (3, D-0605); for a captive the price once trained. The scarce thing is the room: 12 in the example, 40 late in the game; 8 pens. So the page must also answer "who leaves".
+
+**Games looked at** (a quick web search on eight of them, the rest from Claude's memory, not checked):
+| Game | What it does | Taken |
+|---|---|---|
+| Fallout Shelter | Newcomers stand in a line outside the door; you drag them into a room. Full: one of yours must be put out first, and there is no way to turn a waiting one away, which players complain about | A, B; dismiss and swap always there |
+| Mount & Blade: Bannerlord | Two lists face to face, troops and prisoners moved across; recruiting blocked when the party is full | D |
+| Metal Gear Solid V | A waiting room and a brig; the worst are dismissed by themselves when full, which players distrust | nothing leaves by itself except by the timer |
+| Fire Emblem Fates | A prison of few places; per captive persuade, bribe or release | few verbs a person |
+| Darkest Dungeon (memory) | Recruits listed beside the roster, dragged into it | A |
+| Two Point Hospital | Applicants one by one as cards with traits; good ones are gone if you wait | C; the timer |
+| Crusader Kings 3 | One prisoners' list with many verbs and a mass action whose effect surprised players | C shows each one's fate before Done |
+| Battle Brothers | Dismissing costs morale without compensation; players reload to see a recruit's stats | everything is shown before the choice |
+
+**The layouts** (`mock/choose.js`, data and pictures `choose_art.py`, `choose_faces.py`):
+- **A. In the building:** the waiting people stand at the left, the Rooms tab at the right; a click shows them in a strip with Hire and Dismiss, or drag them into a room.
+- **B. Line-up:** everybody across the hall, the picked one in a band, the player's own as a row at the bottom.
+- **C. Cards:** all as cards, a tick each, changed freely; Done settles it at once.
+- **D. Side by side:** the picked one against one of the player's own, skill by skill, swap with one button.
+- **In all four:** the picked skill lights up who of the player's own has it, with its stars; full means "Who leaves?", answered by a click; dismissing one of the player's own asks once; everything can be undone. *Claude's:* all of it, for the designer to judge.
+
+**Checks:** `node frames35.cjs <out> AB` and `CD`, side by side, under a minute: boxes, and hire, swap, drag, dismiss, undo, Done played through.
+
 ## Handover: the opening mock
 
 For the session that builds the opening (pt 2298). What is settled, and how to draw more of it, is in [concept-art.md](../../docs/design/concept-art.md) section 5; this is the groundwork behind it. Motions and timings are *Claude's*, liked in the mock but never ruled on one by one.
