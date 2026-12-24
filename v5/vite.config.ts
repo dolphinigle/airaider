@@ -1,4 +1,4 @@
-import { existsSync } from 'node:fs';
+import { existsSync, realpathSync } from 'node:fs';
 import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -17,7 +17,8 @@ const sharedLooks = Object.values(catalog as Record<string, { base: string; canv
 // replaces the catalog or adds tracks invalidates Vite's JSON and asset modules.
 const musicDir = fileURLToPath(new URL('../v6/apps/game/music', import.meta.url));
 // Game media folders are links into the assets clone ~/airaider/assets (tools/assets.txt); Vite serves a file by its real path, so allow it.
-const assetsDir = join(homedir(), 'airaider', 'assets');
+// ~/airaider is itself a link since the move to the SSD (/mnt/work/airaider), so take the folder's real path.
+const assetsLink = join(homedir(), 'airaider', 'assets'), assetsDir = existsSync(assetsLink) ? realpathSync(assetsLink) : assetsLink;
 
 // v5 ports: GUI 5175, AI proxy 3212 (v4 keeps 5174 / 3211; ad-hoc test servers use 5199).
 export default defineConfig({

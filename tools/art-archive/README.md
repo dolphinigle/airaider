@@ -33,6 +33,20 @@ If the grant has expired, the file is absent on a new machine, or access is deni
 
 Use Python 3.10+ on Linux and AWS CLI v2. The tool runs the CLI against the B2 S3 endpoint with isolated credentials. Never use the default AWS profile, change global settings or use a generic sync command. Stay under `airaider-art/v1/`. There is no remote delete operation. Use a single archive writer across hosts. The installed CLI checks existence before writing and cannot atomically exclude a competing writer.
 
+## Cold storage of finished work (`cold.py`, 2026-12-24)
+
+The designer moved the media of finished experiments to Backblaze (D-1103 point 2305). `cold.py` does it for any folder: only pictures, sounds and packs go (texts, tables and code stay), each file once by its SHA-256, in tar parts of about 500 MB under `airaider-art/v1/cold/`. A part counts only after it was downloaded again and compared. The tool never deletes anything local. What is stored: [docs/archive.md](../../docs/archive.md).
+
+```bash
+python3 tools/art-archive/cold.py plan <folder>             # how much would go
+python3 tools/art-archive/cold.py store <set> <folder> --note "what it is"
+python3 tools/art-archive/cold.py list                      # the sets
+python3 tools/art-archive/cold.py show <set>                # its files
+python3 tools/art-archive/cold.py restore <set> --to <new folder> --only <text in the path>
+```
+
+An interrupted `store` carries on where it stopped when run again. The rules below about source receipts are for the game's unit-art cohorts (`archive.py`), not for this.
+
 ## Each art handoff
 
 At the end of each unit-art batch, report which jobs are terminal, publication and hold counts, eligible original count, archive status and remaining disk space. Check the task's authorization before transferring art externally. Report any pending cloud step with the cohort path in the local board. Keep working on unrelated approved tasks if the archive is unavailable. Never infer publication, archival or permission to delete from a finished queue.

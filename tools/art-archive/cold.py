@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+"""Cold storage: the pictures, sounds and packs of finished work, kept in the private Backblaze bucket.
+
+  cold.py plan <folder>                       what would go: files and size, nothing is sent
+  cold.py store <name> <folder> [--note ..]   send them; each part is downloaded again and compared before it counts
+  cold.py list                                the sets stored from this machine
+  cold.py show <name>                         the files in a set (fetches its list from Backblaze if it is not here)
+  cold.py restore <name> --to <new folder> [--only <text in the path>]
+
+Only media (MEDIA below) goes; texts, tables and code stay where they are. Nothing local is ever deleted by this tool.
+Files are kept by their SHA-256, so the same picture in ten places is sent once. Parts are plain tar files of about 500 MB,
+`airaider-art/v1/cold/parts/<sha256>.tar`; a set's list is `airaider-art/v1/cold/sets/<name>.json` (path, sha256, size, part).
+State: ~/airaider-data/art-archive/cold (index.json, sets/). An interrupted `store` carries on where it stopped.
+"""
+import argparse, fcntl, hashlib, io, json, os, re, sys, tarfile, tempfile, time
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+from threading import Lock, Semaphore
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from b2 import NOT_FOUND, Store, checked_key  # noqa: E402
+
+BASE = 'airaider-art/v1/cold/'
+STATE = Path(os.environ.get('AIRAIDER_DATA') or Path.home() / 'airaider-data') / 'art-archive' / 'cold'
+MEDIA = set('.png .jpg .jpeg .webp .gif .mp3 .wav .ogg .oga .flac .m4a .aif .aiff .mp4 .webm .zip .rar .7z'.split())
+PART, WORKERS = 500_000_000, 4
+
+
+def digest(path):
+    h = hashlib.sha256()
+    with open(path, 'rb') as f:
+        while chunk := f.read(1 << 22): h.update(chunk)
+    return h.hexdigest()
+
+
+def media(root):
+    for here, dirs, files in os.walk(root):
+        dirs[:] = sorted(d for d in dirs if d != '.git')
+        for f in sorted(files):
+            p = Path(here, f)
+            if p.suffix.lower() in MEDIA and p.is_file() and not p.is_symlink(): yield p
+
+
+def save(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    tmp = path.with_suffix('.tmp'); tmp.write_text(json.dumps(data)); os.replace(tmp, path)
+
+
+def upload(store, key, path):
+    """Send one object unless it is there, then download it and compare. The caller holds the machine's writer lock."""
+    checked_key(key); want = digest(path)
+    for attempt in range(6):
+        if attempt: time.sleep(20 * attempt)
+        try:
+            head = store._run('head-object', '--key', key)
+            if head.returncode:
+                if head.returncode != 254 or head.stderr.strip() not in NOT_FOUND: continue
+                if store._run('put-object', '--key', key, '--body', str(path)).returncode: continue
+            with tempfile.TemporaryDirectory(dir=path.parent) as d:
+                back = Path(d, 'back'); store.get(key, back)
+                if digest(back) == want: return
+                sys.exit(f'{key}: what came back differs from what was sent. Stopped; nothing was deleted.')
+        except RuntimeError as e: print('  retry:', e, flush=True)
+    raise RuntimeError(f'{key}: six tries failed')
+
+
+def cmd_store(a):
+    if not re.fullmatch(r'[A-Za-z0-9._-]+', a.name): sys.exit('A set name has letters, digits, . _ - only.')
+    root = Path(a.folder).resolve(); store = Store(); STATE.mkdir(parents=True, exist_ok=True)
+    lock = open(STATE / 'writer.lock', 'w')
+    try: fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError: sys.exit('Another cold.py store is running.')
+    store.verify_private()
+    index = json.loads((STATE / 'index.json').read_text()) if (STATE / 'index.json').exists() else {}
+    files, waiting, guard, room = [], {}, Lock(), Semaphore(WORKERS + 1)  # at most five parts on the disk at once
+    work = Path(tempfile.mkdtemp(prefix='cold-', dir=a.work)); t0 = time.time(); sent = [0]
+
+    def ship(path, members):
+        try:
+            name = digest(path); upload(store, f'{BASE}parts/{name}.tar', path); sent[0] += path.stat().st_size
+            with guard: index.update({s: [name, z] for s, z in members.items()}); save(STATE / 'index.json', index)
+            print(f'  {sent[0] / 1e9:.1f} GB safe, {sent[0] / 1e6 / (time.time() - t0):.1f} MB/s', flush=True)
+        finally: path.unlink(missing_ok=True); room.release()
+
+    with ThreadPoolExecutor(WORKERS) as pool:
+        jobs, tar, members, n = [], None, {}, 0
+
+        def close():
+            nonlocal tar, members
+            if tar: tar.close(); jobs.append(pool.submit(ship, Path(tar.name), members)); tar, members = None, {}
+        for p in media(root):
+            size = p.stat().st_size
+            if size > PART: sha, data = digest(p), None
+            else: data = p.read_bytes(); sha, size = hashlib.sha256(data).hexdigest(), len(data)
+            files.append([str(p.relative_to(root)), sha, size])
+            if sha in index or sha in waiting: continue
+            waiting[sha] = 1
+            if tar is None: room.acquire(); n += 1; tar = tarfile.open(work / f'{n}.tar', 'w')
+            info = tarfile.TarInfo(sha); info.size = size
+            if data is None:
+                with open(p, 'rb') as f: tar.addfile(info, f)
+            else: tar.addfile(info, io.BytesIO(data))
+            members[sha] = size
+            if tar.fileobj.tell() > PART: close()
+            for j in [j for j in jobs if j.done()]: j.result(); jobs.remove(j)
+        close()
+        for j in jobs: j.result()
+    os.rmdir(work)
+    out = STATE / 'sets' / f'{a.name}.json'
+    save(out, {'name': a.name, 'from': str(root), 'note': a.note, 'date': time.strftime('%Y-%m-%d'), 'files': [[p, s, z, index[s][0]] for p, s, z in files]})
+    key = f'{BASE}sets/{a.name}.json'
+    if store._run('head-object', '--key', key).returncode == 0: key = f'{BASE}sets/{a.name}.{digest(out)[:12]}.json'
+    upload(store, key, out)
+    print(f'{a.name}: {len(files)} files, {sum(z for _, _, z in files) / 1e9:.2f} GB, stored and compared; list {key}')
+
+
+def load(name):
+    p = STATE / 'sets' / f'{name}.json'
+    if not p.exists(): p.parent.mkdir(parents=True, exist_ok=True); Store().get(f'{BASE}sets/{name}.json', p)
+    return json.loads(p.read_text())
+
+
+def cmd_restore(a):
+    want, to = {}, Path(a.to).resolve()
+    for p, sha, _, part in load(a.name)['files']:
+        if not a.only or a.only in p: want.setdefault(part, {}).setdefault(sha, []).append(p)
+    if not want: sys.exit('No file matches.')
+    to.mkdir(parents=True); store = Store(); n = 0
+    for part, members in want.items():
+        with tempfile.TemporaryDirectory(dir=to) as d:
+            t = Path(d, 'part'); store.get(f'{BASE}parts/{part}.tar', t)
+            if digest(t) != part: sys.exit(f'{part}: damaged download')
+            with tarfile.open(t) as tar:
+                for sha, paths in members.items():
+                    data = tar.extractfile(sha).read()
+                    if hashlib.sha256(data).hexdigest() != sha: sys.exit(f'{paths[0]}: damaged')
+                    for p in paths:
+                        q = (to / p).resolve()
+                        if to not in q.parents: sys.exit(f'bad path {p}')
+                        q.parent.mkdir(parents=True, exist_ok=True); q.write_bytes(data); n += 1
+    print(f'{n} files restored to {to}')
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); sub = ap.add_subparsers(dest='cmd', required=True)
+    p = sub.add_parser('plan'); p.add_argument('folder')
+    p = sub.add_parser('store'); p.add_argument('name'); p.add_argument('folder'); p.add_argument('--note', default=''); p.add_argument('--work', default=None)
+    sub.add_parser('list'); p = sub.add_parser('show'); p.add_argument('name')
+    p = sub.add_parser('restore'); p.add_argument('name'); p.add_argument('--to', required=True); p.add_argument('--only')
+    a = ap.parse_args()
+    if a.cmd == 'plan': z = [p.stat().st_size for p in media(a.folder)]; print(f'{len(z)} files, {sum(z) / 1e9:.2f} GB')
+    if a.cmd == 'store': cmd_store(a)
+    if a.cmd == 'list':
+        for p in sorted((STATE / 'sets').glob('*.json')): d = json.loads(p.read_text()); print(d['name'], d['date'], len(d['files']), 'files', f"{sum(f[2] for f in d['files']) / 1e9:.2f} GB", d['note'])
+    if a.cmd == 'show':
+        for f in load(a.name)['files']: print(f[2], f[0])
+    if a.cmd == 'restore': cmd_restore(a)
+
+
+if __name__ == '__main__': main()

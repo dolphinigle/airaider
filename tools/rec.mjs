@@ -73,7 +73,9 @@ function records(kind) {
   return out;
 }
 
-const DATA = process.env.AIRAIDER_DATA || path.join(os.homedir(), 'airaider-data');
+// Everything lives on the SSD in /mnt/work/airaider; ~/airaider and ~/airaider-data are links to it, so links made here take the real path.
+const real = p => { try { return fs.realpathSync(p); } catch { return p; } };
+const DATA = process.env.AIRAIDER_DATA || real(path.join(os.homedir(), 'airaider-data'));
 const RUNNING_LOG = () => fs.readdirSync(DEC).find(f => f.startsWith('D-1103-'));
 // This clone's own highest number of each kind.
 const LOCAL_MAX = {
@@ -130,7 +132,7 @@ function linkData() {
 // one to the same path there. A folder that still has a real folder at a listed path (it pulled the
 // commit that untracked it) is migrated: a file the store already has at the same size is dropped, a missing one moved in, a
 // differing one moved to $AIRAIDER_DATA/leftovers. Run by `links`, the session start and the git hooks after a pull or checkout.
-const ASSETS = path.join(os.homedir(), 'airaider', 'assets');
+const ASSETS = real(path.join(os.homedir(), 'airaider', 'assets'));
 function linkAssets() {
   const list = path.join(ROOT, 'tools/assets.txt');
   if (!fs.existsSync(list)) return;

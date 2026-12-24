@@ -14,7 +14,7 @@
 #   - v5's npm packages.
 set -euo pipefail
 n=${1:?usage: tools/setup-clone.sh <n>}
-BASE=/home/irvan/airaider
+BASE=/mnt/work/airaider   # ~/airaider is a link to it
 ONE=$BASE/1
 DIR=$BASE/$n
 GITHUB=https://github.com/dolphinigle/airaider.git
@@ -50,6 +50,7 @@ node -e '
 # The shared memory under this folder's Claude project name.
 P=/home/irvan/.claude/projects
 mkdir -p "$P/-home-irvan-airaider-$n"
+[ -e "$P/-mnt-work-airaider-$n" ] || ln -s -- "-home-irvan-airaider-$n" "$P/-mnt-work-airaider-$n"
 [ -e "$P/-home-irvan-airaider-$n/memory" ] || ln -s "$P/-home-irvan-airaider/memory" "$P/-home-irvan-airaider-$n/memory"
 
 git -C "$DIR" config core.hooksPath tools/githooks

@@ -31,6 +31,7 @@ Every piece of knowledge has exactly one home. If you are about to write somethi
 | Core page: the events redesign (effects, one event table, the calendar; system proposed, D-1103 point 467), designed last because events touch everything (D-1103 point 337; the built rules stay in design/events.md) | [design/events.artifact.html](design/events.artifact.html), published at claude.ai/artifact/KxhVDYd6LoNg5pK9AswFXZ | idea pool | ideas dumped in, settled ones move up |
 | Core page, idea pool: scenarios (a setting and a company theme) and character creation (the avatar, the player's own merc); proposed goals and core questions (D-1103 point 903; FT-017, D-0969, D-0167) | [design/scenarios-avatar.artifact.html](design/scenarios-avatar.artifact.html), published at claude.ai/artifact/WeHJS34hUUxzPeNvTMoAte | idea pool | ideas dumped in, settled ones move up |
 | Outside material (other games, research, sample texts we study) and agents' read-only reviews | [reference/](reference/README.md) | notes + sources | add freely |
+| Where the pictures and sounds of finished work went (Backblaze), and how to get them back | [archive.md](archive.md) | one row a stored set | added by whoever stores a set |
 | Anything from v1–v4 (marked ARCHIVED, not v5 design) | [archive/](archive/README.md) (catalog by topic) | frozen | never edited; reuse an idea through a v5 decision with `sources:` |
 
 ## Published pages (the artifact directory)

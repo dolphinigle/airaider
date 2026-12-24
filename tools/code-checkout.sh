@@ -11,7 +11,7 @@
 set -euo pipefail
 dir=${1:?usage: tools/code-checkout.sh <dir> [ref]}
 ref=${2:-origin/main}
-ONE=/home/irvan/airaider/1
+ONE=/mnt/work/airaider/1
 [ -e "$dir" ] && { echo "code-checkout: $dir already exists" >&2; exit 1; }
 [ "$ref" = origin/main ] && git -C "$ONE" fetch -q origin main
 git -C "$ONE" worktree add -q --no-checkout --detach "$dir" "$ref"
