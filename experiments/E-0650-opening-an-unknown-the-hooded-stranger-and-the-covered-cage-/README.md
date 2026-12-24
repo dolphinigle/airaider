@@ -37,3 +37,5 @@ A and B liked, covers vary, thralls too (pt 2226); a cover per skill and per rac
 - `compose2.py`, `jobs2.txt`: two sheets of first cover ideas and nine moments of A and B.
 - `covers.json`: the list of all 31 covers, recruit and captive (*Claude's*), on the page's list tab.
 - `compose3.py`, `jobs3.txt`: a pilot of four covers (Cooking, Magic, Wolfkin, Eastern human) in their four star versions, for recruits and captives, before the rest is drawn.
+- `compose4.py`, `jobs4.txt` (round 4, pt 2231): captives as silhouettes, an alternative to the containers: free shadows with a rim of light, a shadow on the cage's lit cloth, a shape behind a lit cell's bars; the second also in four star versions and opening. `covers.json` has a silhouette for each lean.
+- Haiku on round 2's eleven: nobody wrong, everyone adult; small slips (a fist over the cage post, the blanket ends above the floor).

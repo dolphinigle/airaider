@@ -1,0 +1,26 @@
+# E-0650 round 4: a captive is a silhouette. Three ways with the same four leans (s1-s3), way 2 in four star versions, and its opening. Writes prompts/c4-*.txt and jobs4.txt
+import os
+H = os.path.dirname(os.path.abspath(__file__))
+PENS, CAGE = 'raw/refs/bg-pens.jpg', 'raw/pics/c1-cage.png'
+F = """Four grown prisoners, all of the same height and the same plain build, each in a shapeless knee-long prisoner's smock with both wrists shackled in front, a chain hanging from them, feet a little apart, so that nobody can tell a man from a woman. Only the outline tells them apart, from left to right:
+1. a cook: a tall puffed chef's hat, a big ladle in the shackled hands.
+2. a mage: a huge pointed wizard's hat with a bent tip and a wide brim, a crooked staff.
+3. one of the wolf people: two sharp upright wolf ears on the head and a big bushy tail at the side.
+4. one of the orc people: two short tusks showing at the jaw in profile, broad pointed ears, a bone ornament in a topknot."""
+SHD = "Each is a pure flat black shape with a crisp edge: no face, no eyes, no features, no colours inside the outline."
+G = "Concept art for a desktop fantasy game, 16:9 landscape, with no interface at all: no panel, icon, letter or number. The place is the prison hall of the first attached picture, dark and calm. The four stand side by side, evenly spaced, whole from head to foot, each about half the picture tall, at the front of the empty floor.\n\n"
+T = {
+ 's1-shadows': (G + F + f"\n\n{SHD} They stand free on the floor. A thin bright rim of light runs round each outline and a soft glow of the same colour lies behind it and on the floor: green, blue, purple and amber gold from left to right.", PENS),
+ 's2-cloth': (G + F + f"\n\nEach is inside a tall wheeled prison cage wholly hung with one pale worn linen cloth down to the wheels, in the build of the second attached picture's first cage. A lantern burns behind the prisoner inside, so the cloth glows from within and the prisoner's black shadow stands large and sharp on it, together with the thin shadows of the bars. {SHD} The cloth's hem trim and the light have one colour per cage: green, blue, purple and amber gold from left to right. The cages are about three fifths of the picture tall.", f'{PENS} {CAGE}'),
+ 's3-cells': (G + F + f"\n\nEach stands behind the iron bars of one of four tall arched cell doors side by side in the back wall, the cell behind filled with bright coloured mist lit from the back, so that the prisoner is a black shape against it, standing on the cell's floor level with the hall's. {SHD} The bars run in front of them. The light has one colour per cell and spills through the bars over the hall's floor: green, blue, purple and amber gold from left to right.", PENS),
+ 's2-stars': ("""Concept art for a desktop fantasy game, 16:9 landscape, with no interface at all: no panel, icon, letter or number. The place is the prison hall of the first attached picture, dark and calm. One idea in four versions, from humble to legendary, standing side by side, evenly spaced, each whole: a tall wheeled prison cage wholly hung with one cloth, in the build of the second attached picture's first cage. A lantern burns inside behind the prisoner, so the cloth glows from within, and on it stands sharp and black the very same shadow four times: a grown prisoner in a shapeless knee-long smock with shackled wrists and a chain, a huge pointed wizard's hat with a bent tip and a crooked staff. The shadow is a pure flat black shape: no face, no eyes, no features, and nobody can tell a man from a woman.
+From left to right the cage grows a little taller and much richer:
+1. rough planks and a patched sackcloth, a dim green glow, a green hem.
+2. oak with iron corners and a clean linen cloth, a clear blue glow, a blue hem.
+3. black iron with silver studs and a fine embroidered cloth, a strong purple glow, a purple hem with tassels, four guard chains.
+4. carved dark wood and gold with small lanterns on its corners, a heavy brocade cloth, a blazing amber gold glow whose rays reach the ceiling, an amber gold fringe, thick golden chains.""", f'{PENS} {CAGE}'),
+ 's2-opens': ("""Concept art for a desktop fantasy game, 16:9 landscape, with no interface at all: no panel, icon, letter or number. The prison hall of the first attached picture, a moment of surprise: the pale linen cloth with a blue hem has just been pulled off a tall wheeled prison cage in the middle and flies away to the upper left, the last of a black shadow still on its folds. Upright inside the cage, behind its thin bars, standing on its plank floor, lit from behind by a bright blue lantern glow, is the grown man of the third attached picture, exactly his face, hair and clothes, whole from head to foot, in full colour, in the angry pose of his right-hand figure. The cage is that of the second attached picture, about three quarters of the picture tall. He and the cage are the game's sprites: solid near-black outlines, cel shading. Broad blue rays and sparks burst out between the bars.""", f'{PENS} {CAGE} raw/refs/who/radek.png'),
+}
+J = []
+for k, (t, r) in T.items(): open(f'{H}/prompts/c4-{k}.txt', 'w').write(t + "\n\nBackground: opaque, painted to every edge.\n"); J.append(f'c4-{k} {r}')
+open(f'{H}/jobs4.txt', 'w').write('\n'.join(J) + '\n')
