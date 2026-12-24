@@ -4499,3 +4499,6 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2331. **The splash table and its 20 samples are accepted; tables 3 and 4 come next (2026-12-25, the designer; E-0654).** Verbatim: "all good! pls save my decision then rdy for /compact beofore you write the other tables."; then: "pls ensure you dont overspeccc for these tables as well". Said of the 20 random splashes from table 2 and the 15 new slimes, constructs, demons and devils on the page. The belly-first ogre and the pale elk, which Claude had offered to draw again, stay. The 20 are final art like the samples before (pt 2296); their sheets come once tables 3 and 4 are written.
 2329. **Who stays is accepted as a mock; drawn as concept art next (2026-12-25, the designer, on E-0650 round 39).** Verbatim: "looks good. pls draw it ahs a cnocept art now."
+2332. **Who stays is accepted as core concept art (2026-12-25, the designer, on E-0650 round 40's three pictures).** Verbatim: "looks fine. save and record as core concept arts for this."
+    - **Saved** as `docs/img/concept-art/opening/stays-1-recruit.jpg`, `stays-2-captive.jpg`, `stays-3-marked.jpg`; the rules are in concept-art.md section 5.
+    - **Still open** (asked, not answered): whether a captive speaks; greetings on the accepted reveal pictures' big cards.

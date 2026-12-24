@@ -25,7 +25,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | Screens: every kind of building (15), and the units' rooms and cells (6 sheets) | `screens/building-1..15-*.jpg`, `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | pt 2210 (pts 2174-2208) | [E-0642](../../experiments/E-0642-building-screen-for-v6-several-layouts-as-a-clickable-mock-a/README.md) rounds 11, 14, 18 | The clickable mock and its drawn pictures: https://claude.ai/artifact/NbPG2x5Vwpq4koMXVjFXqn |
 | The rarity look: the unit card with its painted rarity band and wash (six words), and the thirteen tiers with the "+" tiers striped | `rarity/rarity-card-six-words.jpg`, `rarity/rarity-card-thirteen-tiers.jpg` | pts 2094, 2099 | E-0624 (P5, H4) | Unit cards: clean paper, the half stars |
 | A quest from first steps to homecoming: The Sky Isles | `quest/sky-isles-A..G-*.jpg` (7) | pt 1829 | [E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md) | the [Sky Isles page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) |
-| Opening an unknown: the reveal screen (6), the covers of mercs, captives and relics (9), the foyer in six tiers (6) | `opening/*.jpg` (21), samples in `opening/samples/` | covers pts 2275, 2284, 2295; foyer pt 2298; reveal screen pt 2312 | [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md) round 34 | Pictures and playable mock: https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA |
+| Opening an unknown: the reveal screen (6), who stays (3), the covers of mercs, captives and relics (9), the foyer in six tiers (6) | `opening/*.jpg` (24), samples in `opening/samples/` | covers pts 2275, 2284, 2295; foyer pt 2298; reveal screen pt 2312; who stays pts 2329, 2332 | [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md) rounds 34, 40 | Pictures and playable mock: https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
 
@@ -244,9 +244,9 @@ What the other buildings add:
 | `screens/building-15-gate.jpg` | Prestige only: the four gates, the last for sale. |
 | `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | Six a sheet, man then woman: 1 northerner, westerner, easterner; 2 southerner, elf, orc; 3 wolfkin, catkin, dragonkin. |
 
-### Opening an unknown: the reveal screen, the covers of mercs, captives and relics, and the foyer (21)
+### Opening an unknown: the reveal screen, who stays, the covers of mercs, captives and relics, and the foyer (24)
 
-Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295; E-0650; playable mock https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA). A merc from a ticket waits wholly hidden under a cloak, standing or sitting. **Settled: the covers, the outline and the place (the foyer, pt 2298).** Six foyers, because v6 has six tiers (pt 2303). **The reveal screen is accepted too (pt 2312), its rules below the table.** The mock's motions and scripts for the session that builds it: [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md), "Handover".
+Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295; E-0650; playable mock https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA). A merc from a ticket waits wholly hidden under a cloak, standing or sitting. **Settled: the covers, the outline and the place (the foyer, pt 2298).** Six foyers, because v6 has six tiers (pt 2303). **The reveal screen is accepted too (pt 2312), its rules below the table, and so is the page after it, where the player decides who stays (pt 2332).** The mock's motions and scripts for the session that builds it: [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md), "Handover".
 
 | Picture | What it shows |
 |---|---|
@@ -256,6 +256,9 @@ Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295;
 | ![reveal 4](../img/concept-art/opening/reveal-4-four-star-relic.jpg) `opening/reveal-4-four-star-relic.jpg` | A 4-star relic's card, with its bonuses |
 | ![reveal 5](../img/concept-art/opening/reveal-5-five-star-recruit.jpg) `opening/reveal-5-five-star-recruit.jpg` | A 5-star recruit's card, grander, in gold |
 | ![reveal 6](../img/concept-art/opening/reveal-6-end.jpg) `opening/reveal-6-end.jpg` | The end: all ten with their plates; "Go to Dormitory" 5, "Go to Prison" 3 |
+| ![stays 1](../img/concept-art/opening/stays-1-recruit.jpg) `opening/stays-1-recruit.jpg` | Who stays: a recruit's full card, Dismiss or Hire; everybody waiting in the list, recruits and captives together |
+| ![stays 2](../img/concept-art/opening/stays-2-captive.jpg) `opening/stays-2-captive.jpg` | The same page on a captive: Let go or Capture |
+| ![stays 3](../img/concept-art/opening/stays-3-marked.jpg) `opening/stays-3-marked.jpg` | Two are marked to leave when the week ends; the button is Undo |
 | ![covers 1](../img/concept-art/opening/covers-1.jpg) `opening/covers-1.jpg` | Standing: Melee, Athletics, Magic, Cooking |
 | ![covers 2](../img/concept-art/opening/covers-2.jpg) `opening/covers-2.jpg` | Standing: Survival, Doctor, Smithing, Roguery |
 | ![covers 3](../img/concept-art/opening/covers-3.jpg) `opening/covers-3.jpg` | Standing: Wolfkin, Elf, Northern human, Dragonkin |
@@ -273,6 +276,15 @@ Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295;
 - **4 and 5 stars: the big card,** the framed splash (a relic: its picture on parchment), the name, the stars, every skill; the burst fills the hall, gold leaf for 5 stars.
 - **The order** (*Claude's*): everyone below 4 stars at the same moment, then the 4 stars, then the 5 stars, one after another; a click ends a card.
 - **Nothing is decided here:** no hire, dismiss, wage, gold or tick. At the end "Go to Dormitory" and "Go to Prison" with how many wait there; relics are simply kept.
+
+**Who stays, the page after it (pts 2319, 2321, 2323, 2325, 2329, 2332):** where the player hires, dismisses, captures and lets go. Both "Go to ..." buttons open this one page.
+- **Only the newcomers,** recruits and captives together in one list, built for very many of them; the player's own people and rooms are not on it, only the count of beds and pens.
+- **The big card shows what v5's just-met card shows:** the greeting, level, name, stars, weeks left, race, gender, every trait by name, every skill, the attack, the five attributes. **The main skill and the attribute it works from are lit in gold.**
+- **The list compares at a glance,** a row a person as in v5's Roster: face, name, large stars, race, gender, weeks left, every skill with its stars (the main one lit), the lit attribute's number.
+- **A recruit: Hire or Dismiss. A captive: Capture or Let go.** Marked apart everywhere: crossed swords on gold, cuffs on steel blue (a band on the row, a named plate under the picture, the filter buttons). The rarity's colour is the frame of the face and of the picture.
+- **Dismiss and Let go only mark;** they leave when the week ends. The row greys with a red tag, a red band crosses the picture, the button becomes Undo.
+- *Claude's:* sorted by stars; filters by stars, kind, skill and "Leaving"; all shown can be marked at once; Hire and Capture happen at once.
+- **Open:** whether a captive speaks (v5 keeps it silent, D-0613; the pictures give it a line); greetings on the reveal's 4 and 5 star cards, which the accepted pictures lack (pt 2319).
 
 **The rules, for every merc cover:**
 - **Which cover:** one per skill lean and one per race lean, and a plain one; a ticket with several leans wears one of them at random (pt 2228). Two variations each: one standing and one sitting, in different cloaks (pt 2316); 1 and 2 stars share (pt 2228). Captives come in the same four star versions (pt 2316). Always a cloak with some features of the trade: heavy gear with a hood, a coat with a mask, wrapped cloth and wondrous mantles were tried and dropped (pt 2318, E-0655). The narrow trim along the hem is the star's colour: grey, green, blue, purple, gold.
@@ -319,7 +331,7 @@ One look for everything with a rarity: units, items, lootboxes (pt 2099; written
 
 ## 7. Next
 
-**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Now: opening an unknown** (E-0650): the covers of mercs, captives and relics and the foyer are accepted (pts 2275, 2295, 2298, section 5). The reveal screen is accepted (pt 2312). **Next: the page where the player decides whom to recruit or dismiss, and which captives to keep (pt 2312),** where "Go to ..." leads; then loot (E-0647). A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the reveals (the recruit draw and the box opening, half interface); the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
+**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Now: opening an unknown** (E-0650): the covers of mercs, captives and relics and the foyer are accepted (pts 2275, 2295, 2298, section 5). The reveal screen (pt 2312) and the page where the player decides who stays (pt 2332) are accepted. **Next: loot** (E-0647). A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the box opening; the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
 
 The Hold, for the mixed company: one picture at a time, each shown to the designer before the next (pt 1868):
 0. **The quest screens again, with side quests on them** (pt 2160; next): the board and the assignment screen show the Contracts Office's offers and the Broker's Hall's requests too; `screens/quest-1` to `quest-4` had only quests. **Done:** quest-1 (pt 2171); quest-3 needs none. quest-4 (pt 2172). **quest-2 stays as it was accepted** (pt 2173): the squad screen has nothing of side quests; one is filled from a small window over the board (a click on its note; E-0641's mock 1), as v5 does. Item done.
