@@ -28,4 +28,6 @@ The mock runs in all states with no page errors. Page, updated in place by `pack
 - One blind Haiku read of the covers: man or woman 50/50, no people hinted at, nothing of the cage's inside shows.
 - Haiku on the 30 states, fixed since: in C the labels ran into the lantern and the feet stood on barrels (row moved down, labels on a plate); in B the cage lay over the painting's frame; the captive's bubble pointed at the cage's corner. It also saw "two people" in Amara's cage: her five frames checked alone show one person each (a shield and feathers on her pack).
 
+- Second and third looks: in C the outer ones still stood on props, so the row is tighter and the hall 1.3 times nearer; now all on open floor. Covered ones in a row show only stars and skill.
+
 Waiting for the designer's pick.
