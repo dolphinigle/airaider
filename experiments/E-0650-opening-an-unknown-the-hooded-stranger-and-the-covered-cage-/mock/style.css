@@ -88,4 +88,4 @@ header button{background:#2c231b;border:1px solid #5b4735;border-radius:8px;padd
 [id^=r] .who.open,[id^=r] .who.shake{z-index:6}[id^=r] .tag{z-index:5}
 /* captives: the cage bursts or the bonds snap, nothing stays */
 .who .bits,.who .bond{pointer-events:none;z-index:5}.bits{animation:bits 1.2s cubic-bezier(.1,.7,.4,1) both}@keyframes bits{0%{opacity:1;transform:translateX(-50%) scale(.75)}65%{opacity:1}100%{opacity:0;transform:translateX(-50%) translateY(6%) scale(1.9)}}
-.bond{bottom:calc(var(--h)*.3)!important;animation:bond 1.1s cubic-bezier(.15,.7,.4,1) both}@keyframes bond{0%{opacity:1;transform:translateX(-50%) scale(.7)}30%{opacity:1;transform:translateX(-50%) translateY(-22%) scale(1.7) rotate(-8deg)}60%{opacity:1}100%{opacity:0;transform:translateX(-50%) translateY(35%) scale(2.5) rotate(14deg)}}
+.bond{bottom:calc(var(--h)*.05)!important;animation:bond 1.1s cubic-bezier(.15,.7,.4,1) both}@keyframes bond{0%{opacity:1;transform:translateX(-50%) scale(.6)}65%{opacity:1}100%{opacity:0;transform:translateX(-50%) translateY(6%) scale(1.7)}}
