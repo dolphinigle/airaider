@@ -1,9 +1,10 @@
 # Cuts the opening sheets into raw/open/<kind>-<star>-<piece>.webp, blue trims dyed to the star: fly -> fly-standing, fly-sitting; things -> thing-standing, thing-sitting; left -> cloth, seat; burst -> burst; snap -> snap. Shows each sheet on the foyer in raw/page/img/<kind>-<sheet>.webp.  python3 open_cut.py [sheet ...]
+import json
 from cut import *
 import cut
 ROWS = {'fly': ('fly-standing', 'fly-sitting'), 'things': ('thing-standing', 'thing-sitting'), 'left': ('cloth', 'seat'), 'burst': ('burst',), 'snap': ('snap',)}
 def go(s):
-    kind, v = s.rsplit('-', 1); rows = ROWS[v]; a = np.asarray(Image.open(f'{H}/raw/pics/{s}.png').convert('RGB')); cut.HUE[0] = trim_hue(a); q = f'{H}/raw/key/{s}.npy'; os.makedirs(H + '/raw/key', exist_ok=True); os.makedirs(H + '/raw/open', exist_ok=True); os.makedirs(H + '/raw/page/img', exist_ok=True)
+    kind, v = s.rsplit('-', 1); sh = json.load(open(H + '/shared.json')).get(s) if kind in ('cloths', 'seats') else None; rows = ('cloth', 'cloth') if kind == 'cloths' else ('seat', 'seat') if kind == 'seats' else ('cloth-wrapped', 'cloth-veiled') if s == 'relics-cloth' else ('ties', 'pillar') if s == 'relics-rest' else ROWS[v]; a = np.asarray(Image.open(f'{H}/raw/pics/{s}.png').convert('RGB')); cut.HUE[0] = trim_hue(a); q = f'{H}/raw/key/{s}.npy'; os.makedirs(H + '/raw/key', exist_ok=True); os.makedirs(H + '/raw/open', exist_ok=True); os.makedirs(H + '/raw/page/img', exist_ok=True)
     if not (os.path.exists(q) and os.path.getmtime(q) > os.path.getmtime(f'{H}/raw/pics/{s}.png')): k = K.key(a.copy()); np.save(q, np.asarray(k[0] if isinstance(k, tuple) else k).astype('uint8'))
     k = np.load(q).copy(); f = k[..., :3].astype(int); k[(np.minimum(f[..., 0], f[..., 2]) - f[..., 1] > 90) & (abs(f[..., 0] - f[..., 2]) < 45), 3] = 0
     l, n = N.label(k[..., 3] > 60); z = np.bincount(l.ravel()); z[0] = 0; o = N.find_objects(l); h, w = l.shape; out, cells = [], {}; big = z.max() if len(rows) == 2 else 0
@@ -14,8 +15,10 @@ def go(s):
     for r, name in enumerate(rows):
         for c, st in enumerate((2, 3, 4, 5)):
             g = cells.get((r, c), []); 
-            if not g: out.append(f'{name}-{st} MISSING'); continue
-            m = k.copy(); m[~np.isin(l, g)] = 0; im = Image.fromarray(m, 'RGBA'); bb = im.getbbox(); im = im.crop(bb); im, px = dye(im, st) if name in ('fly-standing', 'fly-sitting', 'cloth') else (im, 0); im.save(f'{H}/raw/open/{kind}-{st}-{name}.webp', quality=92, method=4); out.append(f'{name[-8:]}{st} {im.width}x{im.height}' + (f' {px}' if px else '')); B.alpha_composite(im, (bb[0], bb[1]))
+            if kind == 'seats' and r * 4 + c >= len(sh) or kind == 'cloths' and r >= len(sh): continue
+            who, tail = (sh[r * 4 + c].lower().replace(' ', '-'), 'seat') if kind == 'seats' else (sh[r].lower().replace(' ', '-'), f'{st}-cloth') if kind == 'cloths' else (kind, f'{st}-{name}')
+            if not g: out.append(f'{who}-{tail} MISSING'); continue
+            m = k.copy(); m[~np.isin(l, g)] = 0; im = Image.fromarray(m, 'RGBA'); bb = im.getbbox(); im = im.crop(bb); im, px = dye(im, st) if name in ('fly-standing', 'fly-sitting', 'cloth', 'cloth-wrapped', 'cloth-veiled') else (im, 0); im.save(f'{H}/raw/open/{who}-{tail}.webp', quality=92, method=4); out.append(f'{name[-8:]}{st} {im.width}x{im.height}' + (f' {px}' if px else '')); B.alpha_composite(im, (bb[0], bb[1]))
     B.convert('RGB').save(f'{H}/raw/page/img/{s}.webp', quality=86, method=4); return s, out
 if __name__ == '__main__':
     with PP(3) as ex:

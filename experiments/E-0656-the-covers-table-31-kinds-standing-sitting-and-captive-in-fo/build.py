@@ -21,7 +21,7 @@ s = s.replace('</style>', '''.kind{display:grid;gap:18px}
 summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:700;color:var(--go);border-top:1px solid var(--line)}
 .jump{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 18px}
 </style>''', 1)
-s = s.replace('<p>Every kind of merc and captive gets two versions: a cloak, and something more creative in the same style. Here are four styles for the creative one, tried on five trades.</p>', '<p>Every cover stays a cloak with some features of its trade. Below is what each of the 31 kinds would wear: a merc standing or sitting, a captive in a cage or cloaked and bound. Nothing new is drawn yet.</p>')
+s = s.replace('<p>Every kind of merc and captive gets two versions: a cloak, and something more creative in the same style. Here are four styles for the creative one, tried on five trades.</p>', '<p>Every cover stays a cloak with some features of its trade. Below is what each of the 31 kinds would wear: a merc standing or sitting, a captive in a cage or cloaked and bound. Four kinds are drawn as a test.</p>')
 s = s.replace('<button role="tab" id="t-looks" aria-selected="true">Looks to choose</button>', '<button role="tab" id="t-table" aria-selected="true">The table</button><button role="tab" id="t-looks" aria-selected="false">Dropped styles</button>')
 s = s.replace('<main id="looks">', '''<main id="table"><section>
 <h2>What each kind wears</h2>
@@ -75,5 +75,54 @@ s = s.replace("['table','looks','plan']", "['table','open','looks','plan']").rep
 s = s.replace('</style>', """.grid .o2{grid-template-columns:110px repeat(2,minmax(0,1fr))}.grid .o4{grid-template-columns:110px repeat(4,minmax(0,1fr))}#open .r strong{font-size:17px}
 @media(max-width:760px){.grid .r.o2,.grid .r.o4{grid-template-columns:minmax(0,1fr)}}
 </style>""", 1)
+# the plan tab: how to draw (the proposal)
+s = s.replace("$('skills').innerHTML=skills.map(tile).join('');$('races').innerHTML=races.map(tile).join('');", '', 1)
+i = s.index('<main id="plan"'); j = s.index('</main>', i)
+s = s[:i] + """<main id="plan" hidden><section>
+<h2>How I would draw them</h2>
+<p><b>Several on one picture, grouped so that things that must match are drawn together.</b> The four star versions of a cover always share a picture. Loose pieces go eight to a picture. I would not draw one per picture: size and style drift, and it takes about 1,400 pictures instead of about 240.</p>
+<div class="grid how"><div class="hd"><b>What</b><b>On one picture</b><b>Pictures</b><b>Drawn from</b></div>
+""" + ''.join('<div class="r">' + ''.join(f'<div><b class="v">{h}</b>{x}</div>' for h, x in zip(('What', 'On one picture', 'Pictures', 'Drawn from'), r)) + '</div>' for r in (
+ ('<b>Covers</b>: standing, sitting, cage', '4: one kind, its four star levels', '81', 'The grey sample figure, which fixes the size'),
+ ('<b>Covers</b>: tied', '4: one kind, its four star levels', '27', 'The finished standing picture, so the cloak is the same'),
+ ('<b>Flying cloaks</b>', '8: four standing, four sitting', '31', 'Those two finished covers'),
+ ('<b>Things from the back</b>', '8: four standing, four sitting', '30', 'Those two finished covers'),
+ ('<b>Cage cloths</b>', '8: two kinds, four stars each', '16', 'The finished cages'),
+ ('<b>Seats</b>', '8: eight kinds, one seat each', '4', 'The finished sitters. One seat serves all stars'),
+ ('<b>Bursting cages</b>', '4: one kind, its four star levels', '31', 'The finished cages'),
+ ('<b>Snapping bonds</b>', '4: one kind, its four star levels', '31', 'The finished tied captives'),
+ ('<b>Relics</b>: cloths, then broken ties and pillars', '8', '2', 'The eight accepted relic covers'))) + """</div>
+<p style="margin-top:14px">That is 253 pictures. About 12 from the test can be kept, so about 240 are left.</p>
+</section><section>
+<h2>What the test showed</h2>
+<p>I drew all five opening pictures for four kinds: 20 pictures, 120 pieces. Every piece was there, and none touched another. Five of the 20 need drawing again.</p>
+<div class="shots">
+<figure><figcaption>Good: 8 of 8 cloaks match their covers</figcaption><button class="zoom"><img src="img/negotiation-fly.webp" width="1672" height="941" alt="Eight empty merchant cloaks flying"></button></figure>
+<figure><figcaption>Good: 8 of 8 things match</figcaption><button class="zoom"><img src="img/ranged-things.webp" width="1672" height="941" alt="Bows and crossbows tumbling"></button></figure>
+<figure><figcaption>Good: 4 of 4 cages, middle open for the captive</figcaption><button class="zoom"><img src="img/ranged-burst.webp" width="1672" height="941" alt="Four cages bursting into rings of pieces"></button></figure>
+<figure><figcaption>Bad: the upper cloaks are one place off</figcaption><button class="zoom"><img src="img/ranged-fly.webp" width="1672" height="941" alt="Eight archer cloaks flying, the upper row shifted by one"></button></figure>
+</div>
+<ul class="styles" style="margin-top:16px">
+<li><b>Cloaks one place off (2 pictures)</b>The model counted the grey sample figure as the first stranger. I will attach only the finished covers, without the sample.</li>
+<li><b>A post or chest left whole in the middle (2 pictures)</b>The captive stands there. The table now breaks every such thing, and the prompt will say nothing is left whole.</li>
+<li><b>Pink left in a net's gaps (1 picture)</b>Nets and other things with holes get checked for it.</li>
+<li><b>Seats drawn four times</b>They were the same at every star, so one is enough.</li>
+</ul>
+</section><section>
+<h2>Order</h2><ol>
+<li><b>Draw the opening again for the four test kinds</b> with these fixes, and put them in the reveal so you see them move.</li>
+<li><b>Draw the covers</b> of the other 27 kinds. Melee, Magic, Cooking and Wolfkin follow the pictures you accepted.</li>
+<li><b>Check the covers</b>, and draw the bad ones again. Everything after this copies them.</li>
+<li><b>Draw the opening pieces</b> from the checked covers, and the relics.</li>
+</ol>
+<p>The drawing takes about 65 minutes, plus about 20 if a quarter needs a second try, as in the test. It runs on the Codex subscription, so it costs nothing extra.</p>
+</section>""" + s[j:]
+s = s.replace('id="t-plan" aria-selected="false">The plan<', 'id="t-plan" aria-selected="false">How to draw<').replace('</style>', """.how .hd,.how .r{grid-template-columns:1.4fr 1.4fr 90px 1.8fr}
+@media(max-width:760px){.how .r{grid-template-columns:minmax(0,1fr)}}
+</style>""", 1)
+# the Demo tab: ten covers opened (demo.py), first
+d = open(H + '/demo.html').read(); st, rest = d.split('</style>', 1); mk, sc = rest.split('<script>', 1)
+s = s.replace('</style>', st.replace('<style>', '') + '</style>', 1).replace('<main id="table">', mk.strip() + '\n<main id="table" hidden>', 1); k = s.rindex('</script>') + 9; s = s[:k] + '\n<script>' + sc + s[k:]
+s = s.replace('<button role="tab" id="t-table" aria-selected="true">', '<button role="tab" id="t-demo" aria-selected="true">Demo</button><button role="tab" id="t-table" aria-selected="false">', 1).replace("['table','open',", "['demo','table','open',").replace("$('t-table').onclick", "$('t-demo').onclick=()=>show('demo');$('t-table').onclick", 1)
 i = s.index('content="', s.index('claude:search')) + 9; j = s.index('"', i); s = s[:i] + 'A concept table of 31 hooded cloaks that hide recruits and captives before they are revealed in a fantasy game. One card a kind describes the standing cloak, the sitting cloak, the cage and the star versions, with colour swatches and accepted pictures. Other tabs show dropped styles and the plan.' + s[j:]
 open(sys.argv[1], 'w').write(s); print(len(s))

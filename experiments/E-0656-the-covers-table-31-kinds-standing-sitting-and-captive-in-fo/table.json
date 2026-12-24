@@ -40,8 +40,8 @@
   "bound": {
    "low": "a thick frayed rope wound from the shoulders to the knees",
    "bond": "kneeling, huge hemp rope crossed over the chest, tied to a heavy stake behind",
-   "four": "a heavy wooden yoke across the shoulders, lashed on with thick new rope",
-   "five": "great dark chains with gold locks, pulled tight to iron rings in the ground on both sides"
+   "four": "both shoulders roped down to two square stone weights",
+   "five": "kneeling, great dark chains locked to a gold-banded post in front"
   }
  },
  {
@@ -86,7 +86,7 @@
    "low": "a huge rusty chain round the chest, dragging a big iron ball",
    "bond": "kneeling, arm-thick iron chains crossed over the chest, a padlock as large as the head",
    "four": "chained to a thick iron post with polished steel chains and two great locks",
-   "five": "giant black and gold chains pulled tight to gilded stakes on both sides, a huge gold lock on the chest"
+   "five": "giant black and gold chains wound round the body and a huge planted greatsword behind"
   }
  },
  {
@@ -174,7 +174,7 @@
   "drawn": "standing 1-5, sitting 3, cage 3, tied 3",
   "bound": {
    "low": "thick grey rope round chest and knees, a big cracked wax seal",
-   "bond": "kneeling, broad iron rings round the body, joined by chains, a huge red wax seal",
+   "bond": "kneeling, thick chains locked to a huge iron-bound spell book, a great red seal",
    "four": "tied to a carved stone pillar with thick silver chains and great violet seals",
    "five": "three giant floating golden rings locked round the body, glowing seals on them"
   }
@@ -221,7 +221,7 @@
    "low": "wide strips of coarse linen wound from the shoulders to the knees",
    "bond": "kneeling, a string of wooden prayer beads as large as fists wound three times round",
    "four": "tied to a stone temple post with broad white bands, a great silver bell on the chest",
-   "five": "kneeling, wound from the shoulders to the knees in golden beads as large as fists"
+   "five": "kneeling, golden chains to a giant bronze temple bell at the side"
   }
  },
  {
@@ -256,7 +256,7 @@
   "cage": {
    "make": "woven living willow",
    "cloth": "a mat of straw and rushes",
-   "low": "dry dead twigs",
+   "low": "thick dead branches woven with thorns",
    "four": "thick green willow in leaf",
    "five": "white-barked living wood with golden leaves",
    "shape": "sits with a small potted shoot in the lap"
@@ -353,7 +353,7 @@
   },
   "drawn": "standing 1-5, sitting 3, cage 3, tied 3",
   "bound": {
-   "low": "sitting, a thick greasy rope wound many times round",
+   "low": "sitting, thick greasy rope tying the body to a heavy kneading trough",
    "bond": "tied with huge hemp rope to a barrel behind the back",
    "four": "hung about with a heavy chain of big copper hooks, locked at the chest",
    "five": "kneeling, chained to a huge gold-rimmed iron cauldron behind the back"
@@ -398,10 +398,10 @@
   },
   "drawn": "",
   "bound": {
-   "low": "two rough planks front and back, roped tightly together",
+   "low": "bent forward, roped to a rough old sawhorse in front",
    "bond": "a giant wooden clamp screwed shut round the chest and arms",
    "four": "standing in heavy oak stocks with brass screws, closed round the waist",
-   "five": "kneeling between two huge dark clamps with golden screws, joined by belts"
+   "five": "inside a huge ebony beam frame, pegged shut with golden joints"
   }
  },
  {
@@ -434,7 +434,7 @@
    "five": "silver-green silk with gold pleats, bolts of shining cloth of gold"
   },
   "cage": {
-   "make": "thin wooden loom frames with taut threads",
+   "make": "heavy loom beams strung with thick cords",
    "cloth": "patchwork cloth",
    "low": "broken loom slats",
    "four": "polished loom wood, fine brocade",
@@ -533,7 +533,7 @@
   },
   "drawn": "",
   "bound": {
-   "low": "thick faded stage rope looped untidily from the shoulders to the knees",
+   "low": "faded stage rope, tied to a cracked painted scenery board",
    "bond": "tied with thick coloured ropes to a painted stage post, big tassels hanging",
    "four": "kneeling, heavy red curtain wound round the body, tied with huge gold cord",
    "five": "giant golden theatre ropes pulled tight to two gilded stage weights, great crimson tassels"
@@ -600,7 +600,7 @@
    "five": "midnight navy with heavy gold cords and gold shoulder boards, a golden standard"
   },
   "sitting": {
-   "pose": "on a folded camp stool, upright, feet together",
+   "pose": "on an open canvas camp stool, upright, feet together",
    "cloak": "silver-grey greatcoat cloth with a dark red collar",
    "hood": "a stiff hood with a dark red lining edge",
    "back": "a long brass spyglass on a strap",
@@ -713,7 +713,7 @@
   },
   "drawn": "",
   "bound": {
-   "low": "thick frayed book straps buckled tight from the chest to the knees",
+   "low": "roped with frayed cord to a broken bookcase taller than the head",
    "bond": "two iron-bound oak boards front and back, buckled tight together",
    "four": "sitting, broad leather straps with silver buckles, chained to a huge stone tablet",
    "five": "strapped to a tall ebony lectern behind the back, a great golden clasp in front"
@@ -758,10 +758,10 @@
   },
   "drawn": "standing 3",
   "bound": {
-   "low": "scrap iron strips bent round the body and badly riveted",
+   "low": "scrap chain round the chest, hooked to a cracked grindstone",
    "bond": "three wide forged iron bands round chest, waist and knees, thick rivets",
    "four": "chained by the waist to a big anvil with heavy copper-riveted links",
-   "five": "kneeling, giant black steel bands with glowing gold seams, joined by a great bolt"
+   "five": "kneeling, gold-seamed chains held down by two giant black hammers"
   }
  },
  {
@@ -850,7 +850,7 @@
   "bound": {
    "low": "an old halter rope round chest and waist, tied to a crooked fence post",
    "bond": "a heavy ox yoke over the shoulders with broad leather straps",
-   "four": "kneeling, wide saddle girths round the body with big brass buckles",
+   "four": "half a stable door on the back, chained round with big brass links",
    "five": "great dark straps pulled tight to two oak hitching posts, a giant golden bell on the chest"
   }
  },
@@ -893,10 +893,10 @@
   },
   "drawn": "standing 3",
   "bound": {
-   "low": "tied to a bent iron bed frame behind the back with torn sheets",
+   "low": "torn bandages wound round the body and a broken wooden crutch",
    "bond": "strapped upright to a wooden stretcher with wide leather belts",
-   "four": "sitting, wound in broad clean linen from shoulders to knees, huge silver pins",
-   "five": "three wide white silk bands, each closed over a golden splint as long as an arm"
+   "four": "sitting, linen bands round the chest, tied to a heavy silver-cornered medicine chest",
+   "five": "white silk bands wound round the body and a giant gold-capped healer's staff"
   }
  },
  {
@@ -938,10 +938,10 @@
   },
   "drawn": "",
   "bound": {
-   "low": "stained cloth strips, big cracked bottles knotted into them",
+   "low": "stained cloth rope round the chest, big corked bottles knotted in",
    "bond": "thick copper pipes bent round the body like a coil",
    "four": "kneeling, broad teal straps to a great copper boiler behind the back",
-   "five": "a huge coil of golden pipe round the whole body, glowing faintly"
+   "five": "locked between two giant golden still domes joined by glowing pipes"
   }
  },
  {
@@ -985,7 +985,7 @@
   "bound": {
    "low": "grass rope and rough branches lashed round the body",
    "bond": "sitting, tied up in a tent cloth with thick cord and big wooden pegs",
-   "four": "held in a giant iron bear trap at the hem, thick hide ropes round the chest",
+   "four": "wound in thick hide rope, weighted with four big field stones",
    "five": "great dark hide ropes pulled to both sides by huge golden tent pegs"
   }
  },
@@ -1075,7 +1075,7 @@
   "bound": {
    "low": "standing in cracked wooden stocks closed round the chest",
    "bond": "kneeling on one knee, wide leather straps and a great iron shackle round the waist",
-   "four": "heavy castle chains running to two stone blocks, a big silver seal on the chest",
+   "four": "a piece of iron portcullis chained tight against the back, a big silver seal in front",
    "five": "chained to a huge golden-rimmed shield behind the back, red straps crossed in front"
   }
  },
@@ -1164,7 +1164,7 @@
   "drawn": "",
   "bound": {
    "low": "dusty camel rope wound round the arms, tied to a heavy wooden pack saddle",
-   "bond": "a wide striped sash and thick tasselled ropes wound from chest to knees",
+   "bond": "thick tasselled ropes wound round the body and a tall tent pole",
    "four": "kneeling, heavy silver chains from a broad shoulder ring to a tent stake on each side",
    "five": "giant golden chains crossed over the chest, turquoise stones as large as fists"
   }
@@ -1209,9 +1209,9 @@
   "drawn": "standing 1-5, sitting 3, cage 3, tied 3",
   "bound": {
    "low": "chewed raw-hide rope round the chest, straining at a stake behind",
-   "bond": "crouching, a huge chain to an iron ring in the ground, broad hide straps round the chest",
+   "bond": "crouching, two heavy logs crossed over the back, lashed with hide rope",
    "four": "caught in a thick rope net weighed down with big bone rings",
-   "five": "two giant black and gold chains pulled tight to two carved bone stakes, hung with fangs"
+   "five": "giant hide ropes to a gold-bound carved post, hung with fangs"
   }
  },
  {

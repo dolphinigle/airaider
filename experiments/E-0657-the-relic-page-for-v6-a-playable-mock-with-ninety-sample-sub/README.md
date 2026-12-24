@@ -1,0 +1,29 @@
+---
+id: E-0657
+title: 'The relic page for v6: a playable mock with ninety sample subtypes, several layouts'
+date: 2026-12-25
+status: running
+type: lab
+question: How should v6's page for wearing, swapping, selling and rerolling relics look, when every relic is a different thing?
+verdict:
+decisions: [D-1103]
+commit:
+---
+
+## Question
+
+The designer (D-1103 point 2335): relics are next, before loot; relic subtypes grow massively, for variety; mock the relic page. The page must work for v5's late game (more than 60 people, about 90 relics) and for the first weeks.
+
+## Setup
+
+- **What v5's page does** (`screens/Relics.tsx`, [relics.md](../../docs/design/relics.md)), all kept: give, swap, take off, sell; who gains, ranked, with the net change; pick a person to sort the relics for them; reroll orbs, exalt orbs, the hunt; Best fit with people left out; drag a relic onto a person. A relic shows its picture, name, line, half stars, Value, three slots and rarity as colour (point 994: no rarity word).
+- **People and relics are v5's own rolls:** `dump1.mts` (run with folder 1's tsx on E-0650's `mock/met.json`) grows the 64 rolled people and rolls 90 relics with the engine's `newRelic`; who can use which mod is the engine's `modFits`. Mod sizes are v5's, the Reliquary at 1.2. The reroll and the hunt in the mock are only stand-ins, not the engine's odds.
+- **The ninety sample subtypes** (`sheets.py`, 15 a Type; *Claude's* list): one drawn sheet a Type on the Codex subscription (`jobs1.txt`, about 95 s each), cut by `art.py`. Names and lines: `lines.py`, *Claude's*, in the form v5's relic call asks for.
+- **The page:** `mock/`, packed by `pack.py` into `raw/page/`. Three layouts: **A** relics, the picked relic, the people; **B** a cabinet of big pictures, the people along the bottom; **C** the people, what the picked one wears, the relics that suit them.
+- **Checks:** `node shots.cjs raw/shots <A|B|C|acts>`: every relic's card fits, nothing cut off, every action played, no page errors.
+
+## Result
+
+Round 1: all ninety cut out whole, each one piece a cell (one sheet gives 15 subtypes, so 300 are 20 sheets).
+
+The page: https://claude.ai/artifact/3cLYen1Cpk7FsL3VP5SeQU (slug `15215ad0-71d8-4a73-8c17-565f29daac6d`). Haiku found no wrong or cut-off picture among the ninety, and no overlap after the people rows were widened. *Claude's* pick is B. **Asked, waiting for the designer:** which layout; whether a subtype is one concrete thing; how many (about 300 suggested, 50 a Type).

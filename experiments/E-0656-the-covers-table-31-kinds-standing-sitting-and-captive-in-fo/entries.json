@@ -93,7 +93,7 @@
   "star": 4,
   "version": "tied",
   "cloak": "thick, well-woven wool, a polished clasp",
-  "bond": "a heavy wooden yoke across the shoulders, lashed on with thick new rope"
+  "bond": "both shoulders roped down to two square stone weights"
  },
  {
   "id": "plain-5-standing",
@@ -125,7 +125,7 @@
   "star": 5,
   "version": "tied",
   "cloak": "heavy fine wool with a quiet gold edge and a gold clasp",
-  "bond": "great dark chains with gold locks, pulled tight to iron rings in the ground on both sides"
+  "bond": "kneeling, great dark chains locked to a gold-banded post in front"
  },
  {
   "id": "melee-2-standing",
@@ -253,7 +253,7 @@
   "star": 5,
   "version": "tied",
   "cloak": "black-red leather with dark fur and gold stitching, gilded shoulder plates",
-  "bond": "giant black and gold chains pulled tight to gilded stakes on both sides, a huge gold lock on the chest"
+  "bond": "giant black and gold chains wound round the body and a huge planted greatsword behind"
  },
  {
   "id": "ranged-2-standing",
@@ -445,7 +445,7 @@
   "star": 3,
   "version": "tied",
   "cloak": "deep plum velvet with a border of dull silver moons and stars",
-  "bond": "kneeling, broad iron rings round the body, joined by chains, a huge red wax seal"
+  "bond": "kneeling, thick chains locked to a huge iron-bound spell book, a great red seal"
  },
  {
   "id": "magic-4-standing",
@@ -637,7 +637,7 @@
   "star": 5,
   "version": "tied",
   "cloak": "white silk with a wide gold stole",
-  "bond": "kneeling, wound from the shoulders to the knees in golden beads as large as fists"
+  "bond": "kneeling, golden chains to a giant bronze temple bell at the side"
  },
  {
   "id": "nature-2-standing",
@@ -660,7 +660,7 @@
   "kind": "Nature",
   "star": 2,
   "version": "caged",
-  "cage": "dry dead twigs",
+  "cage": "thick dead branches woven with thorns",
   "cloth": ""
  },
  {
@@ -925,7 +925,7 @@
   "star": 2,
   "version": "tied",
   "cloak": "stained grey sackcloth",
-  "bond": "sitting, a thick greasy rope wound many times round"
+  "bond": "sitting, thick greasy rope tying the body to a heavy kneading trough"
  },
  {
   "id": "cooking-3-standing",
@@ -1053,7 +1053,7 @@
   "star": 2,
   "version": "tied",
   "cloak": "torn sackcloth with one pocket",
-  "bond": "two rough planks front and back, roped tightly together"
+  "bond": "bent forward, roped to a rough old sawhorse in front"
  },
  {
   "id": "crafting-3-standing",
@@ -1149,7 +1149,7 @@
   "star": 5,
   "version": "tied",
   "cloak": "honey-coloured leather with gold inlay like fine woodwork",
-  "bond": "kneeling between two huge dark clamps with golden screws, joined by belts"
+  "bond": "inside a huge ebony beam frame, pegged shut with golden joints"
  },
  {
   "id": "tailoring-2-standing",
@@ -1204,7 +1204,7 @@
   "kind": "Tailoring",
   "star": 3,
   "version": "caged",
-  "cage": "thin wooden loom frames with taut threads",
+  "cage": "heavy loom beams strung with thick cords",
   "cloth": "patchwork cloth"
  },
  {
@@ -1437,7 +1437,7 @@
   "star": 2,
   "version": "tied",
   "cloak": "a patched cloak with washed-out colours",
-  "bond": "thick faded stage rope looped untidily from the shoulders to the knees"
+  "bond": "faded stage rope, tied to a cracked painted scenery board"
  },
  {
   "id": "artistry-3-standing",
@@ -1949,7 +1949,7 @@
   "star": 2,
   "version": "tied",
   "cloak": "a threadbare student's cloak",
-  "bond": "thick frayed book straps buckled tight from the chest to the knees"
+  "bond": "roped with frayed cord to a broken bookcase taller than the head"
  },
  {
   "id": "lore-3-standing",
@@ -2077,7 +2077,7 @@
   "star": 2,
   "version": "tied",
   "cloak": "singed thin hide",
-  "bond": "scrap iron strips bent round the body and badly riveted"
+  "bond": "scrap chain round the chest, hooked to a cracked grindstone"
  },
  {
   "id": "smithing-3-standing",
@@ -2173,7 +2173,7 @@
   "star": 5,
   "version": "tied",
   "cloak": "black hide with golden rivets and glowing seams",
-  "bond": "kneeling, giant black steel bands with glowing gold seams, joined by a great bolt"
+  "bond": "kneeling, gold-seamed chains held down by two giant black hammers"
  },
  {
   "id": "roguery-2-standing",
@@ -2397,7 +2397,7 @@
   "star": 4,
   "version": "tied",
   "cloak": "fine quilted suede with fox-fur edges",
-  "bond": "kneeling, wide saddle girths round the body with big brass buckles"
+  "bond": "half a stable door on the back, chained round with big brass links"
  },
  {
   "id": "animal-handling-5-standing",
@@ -2461,7 +2461,7 @@
   "star": 2,
   "version": "tied",
   "cloak": "a cracked waxed cloth",
-  "bond": "tied to a bent iron bed frame behind the back with torn sheets"
+  "bond": "torn bandages wound round the body and a broken wooden crutch"
  },
  {
   "id": "doctor-3-standing",
@@ -2525,7 +2525,7 @@
   "star": 4,
   "version": "tied",
   "cloak": "fine black leather with silver buttons",
-  "bond": "sitting, wound in broad clean linen from shoulders to knees, huge silver pins"
+  "bond": "sitting, linen bands round the chest, tied to a heavy silver-cornered medicine chest"
  },
  {
   "id": "doctor-5-standing",
@@ -2557,7 +2557,7 @@
   "star": 5,
   "version": "tied",
   "cloak": "black silk and leather with gold buttons",
-  "bond": "three wide white silk bands, each closed over a golden splint as long as an arm"
+  "bond": "white silk bands wound round the body and a giant gold-capped healer's staff"
  },
  {
   "id": "alchemy-2-standing",
@@ -2589,7 +2589,7 @@
   "star": 2,
   "version": "tied",
   "cloak": "holed greenish oilcloth",
-  "bond": "stained cloth strips, big cracked bottles knotted into them"
+  "bond": "stained cloth rope round the chest, big corked bottles knotted in"
  },
  {
   "id": "alchemy-3-standing",
@@ -2685,7 +2685,7 @@
   "star": 5,
   "version": "tied",
   "cloak": "black-teal leather with gold fittings",
-  "bond": "a huge coil of golden pipe round the whole body, glowing faintly"
+  "bond": "locked between two giant golden still domes joined by glowing pipes"
  },
  {
   "id": "survival-2-standing",
@@ -2781,7 +2781,7 @@
   "star": 4,
   "version": "tied",
   "cloak": "strong dark olive canvas with leather laces",
-  "bond": "held in a giant iron bear trap at the hem, thick hide ropes round the chest"
+  "bond": "wound in thick hide rope, weighted with four big field stones"
  },
  {
   "id": "survival-5-standing",
@@ -3037,7 +3037,7 @@
   "star": 4,
   "version": "tied",
   "cloak": "rich red and white wool with silver edges",
-  "bond": "heavy castle chains running to two stone blocks, a big silver seal on the chest"
+  "bond": "a piece of iron portcullis chained tight against the back, a big silver seal in front"
  },
  {
   "id": "western-human-5-standing",
@@ -3261,7 +3261,7 @@
   "star": 3,
   "version": "tied",
   "cloak": "light sun-yellow cloth in long wrapped layers, striped sashes",
-  "bond": "a wide striped sash and thick tasselled ropes wound from chest to knees"
+  "bond": "thick tasselled ropes wound round the body and a tall tent pole"
  },
  {
   "id": "southern-human-4-standing",
@@ -3389,7 +3389,7 @@
   "star": 3,
   "version": "tied",
   "cloak": "shaggy grey wolf pelts, a thick ruff round the neck",
-  "bond": "crouching, a huge chain to an iron ring in the ground, broad hide straps round the chest"
+  "bond": "crouching, two heavy logs crossed over the back, lashed with hide rope"
  },
  {
   "id": "wolfkin-4-standing",
@@ -3453,7 +3453,7 @@
   "star": 5,
   "version": "tied",
   "cloak": "a snow-white and black mane of fur, gold rings on the ear shapes",
-  "bond": "two giant black and gold chains pulled tight to two carved bone stakes, hung with fangs"
+  "bond": "giant hide ropes to a gold-bound carved post, hung with fangs"
  },
  {
   "id": "catfolk-2-standing",
