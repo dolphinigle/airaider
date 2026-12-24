@@ -10,8 +10,8 @@ T = {
 
 Four stand side by side, from left to right, each with its one sign:
 1. fighter: a smooth closed steel helm with one dark slit, above a plain long grey surcoat cloak. Green trim.
-2. cook: a plain long cream linen coat cloak with a wide soft hat pulled down over black shadow; one iron pan hangs on the back, its round edge showing past the shoulder. Blue trim.
-3. mage: a plain long dusk blue-grey robe with a tall drooping pointed hood over black shadow, one plain wooden staff beside it. Purple trim.
+2. cook: a plain long cream linen cloak whose ordinary round soft hood hangs low over black shadow; one big black iron pan is slung on the back, its round edge and handle showing past the shoulder. Blue trim.
+3. mage: a plain long dusk blue-grey robe with a very deep wide hood, straight and simple, over black shadow in which one small dim violet spark floats, one plain wooden staff beside it. Purple trim.
 4. wolfkin: a plain long grey fur mantle, its hood standing up in two pointed ears over black shadow. Amber gold trim.
 
 """ + FIN, f'{GATE} {CLOAK}'),
@@ -19,7 +19,7 @@ Four stand side by side, from left to right, each with its one sign:
 
 Four stand side by side, from left to right, each with its one sign:
 1. doctor: a plain long black coat cloak, a plain pale beaked mask under a flat black hat. Green trim.
-2. smith: a plain long scorched brown leather mantle, a plain rounded iron mask with one dark slit, its edge glowing faintly like cooling iron. Blue trim.
+2. smith: a plain long scorched brown leather cloak with an ordinary deep hood over black shadow, one great plain iron hammer standing head down on the floor before it. Blue trim.
 3. from the eastern lands: a plain long straight indigo robe, a deep woven straw basket hat over the whole head down to the shoulders. Purple trim.
 4. dragonkin: a plain long charcoal mantle, its hood pushed up by two swept back horn shapes over black shadow. Amber gold trim.
 
@@ -37,8 +37,8 @@ One and the same fighter four times side by side, in the same stance and with ne
 
 Four captives stand side by side. Each is bound over the garment with one thick plain rope wound three times round the chest and arms, its end hanging to the floor, so that the cloth is drawn in and one sees at once that it is a prisoner; the rope is the only thing added. From left to right, each with its one sign:
 1. fighter: a smooth closed steel helm with one dark slit, above a plain long grey surcoat cloak. Green trim.
-2. cook: a plain long cream linen coat cloak with a wide soft hat pulled down over black shadow. Blue trim.
-3. mage: a plain long dusk blue-grey robe with a tall drooping pointed hood over black shadow. Purple trim.
+2. cook: a plain long cream linen cloak whose ordinary round soft hood hangs low over black shadow; one big black iron pan is slung on the back, its round edge and handle showing past the shoulder. Blue trim.
+3. mage: a plain long dusk blue-grey robe with a very deep wide hood, straight and simple, over black shadow in which one small dim violet spark floats. Purple trim.
 4. wolfkin: a plain long grey fur mantle, its hood standing up in two pointed ears over black shadow. Amber gold trim.
 
 """ + FIN, f'{PENS} {CLOAK}'),
