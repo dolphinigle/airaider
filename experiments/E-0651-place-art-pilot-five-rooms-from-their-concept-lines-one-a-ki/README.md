@@ -196,6 +196,8 @@ All eight have a ceiling, 10 to 25% of the picture by Haiku: the prompt asked fo
 
 **Round 27, clearly lit, with background people** (point 2333; `mood.py` g versions and hand-made variants after them; `light.py` measures). Round 26's Torture Chamber was 14% light and 66% nearly black; now 32% and 22%, the Tavern 24% then 38%, the Handlers' Hall 15% then 40% (Kitchen 42%, Library 45%). Fright by Haiku, empty: Torture Chamber 7, Handlers' Hall 7. What the drawings taught: "stained" walls bring blood; "snug" and "many candles" bring ceiling beams to the Tavern (gone without them, 1 of 3 fully, one 3%, one 13%); the Tavern wants the fort picture, the dungeons do not; a pit of coals takes the front floor, a furnace at the back leaves it; "a few captives" came with one that could pass for young, so four are named by age and build, and all read as adults. Shown: tavern-T3m1, handlers-hall-T3j2, torture-chamber-T4n2.
 
+**Round 28, a believable Tavern, background people in public places only** (point 2336): the Handlers' Hall back to its empty cells (T3g2). The Tavern without the keg wall: three back walls (plaster with trophies; a staircase; a hearth between windows) all came with ceiling beams, 8 to 13% of the height. With "its top edge cuts straight through the chimney, the windows and the plaster of the back wall": q1, a measure picture with a bare wall to its top edge, no ceiling, only a flat timber along the wall, taken; q2, the plain measure, a blank white strip on top; q3 a stray band. Wide sprites now move in from the edge until whole (a handler was cut off).
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict

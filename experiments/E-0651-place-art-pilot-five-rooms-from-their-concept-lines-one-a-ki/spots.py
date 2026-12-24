@@ -17,9 +17,9 @@ ROOMS = {
  'bathhouse': ('bathhouse-T2k-X', None, 'bathhouse', [('Attendant', 'looks after the bath and the towels', 'catkin-woman--alchemy-1', A), ('Bather 1', 'a mercenary enjoying the bath', 'northerner-man--fae-1', L), ('Bather 2', 'a mercenary enjoying the bath', 'elf-man--mining-4', L)]),
  'dormitory': ('dormitory-T2-X', 48, 'dormitory', [('Maid', 'keeps the beds and linen', 'southerner-woman--cooking-4', A)]+[(f'Sleeper {i+1}', 'a mercenary resting by a bed', u, R_) for i, u in enumerate(('northerner-man--fae-1', 'wolfkin-woman--two-handed-heavy-4', 'elf-man--mining-4', 'orc-woman--mining-2'))]),
  'kitchen': ('kitchen-T2k-X', None, 'kitchen', [(f'Cook {i+1}', 'cooks: at the stove, a table, a pot or the stores', u, f) for i, (u, f) in enumerate((('easterner-man--cooking-5', A), ('southerner-woman--cooking-4', B), ('orc-man--cooking-5', A), ('easterner-woman--thrall-cooking-2', B), ('northerner-woman--thrall-cooking-2', A)))]),
- 'tavern': ('tavern-T3m1', 48, 'tavern', [('Barkeep', 'serves behind the bar', 'southerner-man--negotiation-5', A), ('Off duty 1', 'a mercenary relaxing here', 'orc-woman--mining-2', L), ('Off duty 2', 'a mercenary relaxing here', 'northerner-man--fae-1', L)]),
+ 'tavern': ('tavern-T3q1', 48, 'tavern', [('Barkeep', 'serves behind the bar', 'southerner-man--negotiation-5', A), ('Off duty 1', 'a mercenary relaxing here', 'orc-woman--mining-2', L), ('Off duty 2', 'a mercenary relaxing here', 'northerner-man--fae-1', L)]),
  'torture-chamber': ('torture-chamber-T4n2', 48, 'torture chamber', [(f'Torturer {i+1}', 'at work with one of the things of this room', u, f) for i, (u, f) in enumerate((('westerner-man--intimidation-2', B), ('elf-woman--intimidation-7', A), ('elf-man--intimidation-8', A), ('orc-man--intimidation-3', B), ('dragonkin-man--intimidation-4', A)))]),
- 'handlers-hall': ('handlers-hall-T3j2', 48, "hall where captives are trained and sold", [('Handler 1', 'keeps the ledger at the desk', 'northerner-man--intimidation-5', B), ('Handler 2', 'readies the restraints', 'wolfkin-man--intimidation-7', B), ('Handler 3', 'watches over the captives', 'easterner-woman--intimidation-7', A), ('Captive 1', 'on display to be sold', 'elf-woman--thrall-lore-3', SAD), ('Captive 2', 'on display to be sold', 'orc-man--thrall-mining-4', SAD)]),
+ 'handlers-hall': ('handlers-hall-T3g2', 48, "hall where captives are trained and sold", [('Handler 1', 'keeps the ledger at the desk', 'northerner-man--intimidation-5', B), ('Handler 2', 'readies the restraints', 'wolfkin-man--intimidation-7', B), ('Handler 3', 'watches over the captives', 'easterner-woman--intimidation-7', A), ('Captive 1', 'on display to be sold', 'elf-woman--thrall-lore-3', SAD), ('Captive 2', 'on display to be sold', 'orc-man--thrall-mining-4', SAD)]),
 }
 FLOOR = """Numbered dots are drawn on this picture of a game room, seen from the front. Which dots lie on OPEN FLOOR, where a person could put their feet? Look at each dot in turn. A dot on a shelf, a cupboard, a table, a bed, a tub, a basket, water, a wall or any other thing is not open floor, not even its lowest edge. A rug is open floor.
 Answer with one JSON object only: {"dots":{"1":"floor, or the thing under it", ... every dot}}"""
@@ -38,7 +38,7 @@ Answer with one JSON object only: {{"people":[{{"who":"the role exactly as liste
 LIGHT = {'tavern': ((.3, .38, .72), (1, .97, .9)), 'torture-chamber': ((.3, .38, .6), (1, .92, .88)), 'handlers-hall': ((.85, .9, .95), (.94, .97, 1))}   # a room with a mood: what the outdoors through its windows, and the people in it, are multiplied by
 def tint(im, c): a = np.asarray(im.convert('RGBA')).astype(float); a[..., :3] *= c; return Image.fromarray(a.clip(0, 255).astype('uint8'), 'RGBA')
 def room(k):
-    f = ROOMS[k][0]; im = land.behind(f, 'plains', 2, 1, None, 700) if f.endswith(('b2', 'c1', 'c2', 'c3', 'd1', 'd2', 'e1', 'm1', 'j2', 'n2')) else Image.open(RAW/f'pics/rooms/{f}.png'); im = im.convert('RGBA').resize((1672, 941), Image.LANCZOS)
+    f = ROOMS[k][0]; im = land.behind(f, 'plains', 2, 1, None, 700) if f.endswith(('b2', 'c1', 'c2', 'c3', 'd1', 'd2', 'e1', 'q1', 'g2', 'n2')) else Image.open(RAW/f'pics/rooms/{f}.png'); im = im.convert('RGBA').resize((1672, 941), Image.LANCZOS)
     if k in LIGHT:   # the window's outdoors darkened to the mood, where the drawing was magenta
         o = np.asarray(Image.open(RAW/f'pics/rooms/{f}.png').convert('RGB').resize((1672, 941), Image.LANCZOS)).astype(int); m = ((o[..., 0]-o[..., 1] > 90) & (o[..., 2]-o[..., 1] > 90)); im = Image.composite(tint(im, LIGHT[k][0]), im, Image.fromarray((m*255).astype('uint8')))
     fp = RAW/f'pics/rooms/{f}-front.png'; return im, P.lift(Image.open(fp)).resize(im.size, Image.LANCZOS) if fp.exists() else None
@@ -49,7 +49,7 @@ def full(k):   # full size = a person at the front line, feet at 84
     if ROOMS[k][1]: return ROOMS[k][1]
     m, c = json.loads((RAW/f'places/rooms/{ROOMS[k][0].removesuffix("-X")}-W.json').read_text())['line']; return m*84+c
 def paste(im, u, n, x, y, h, light=(1, 1, 1)):
-    i = P.frame(u, I).getbbox(); f = tint(P.frame(u, n), light); f = f.crop(f.getbbox()); s = h*9.41/(i[3]-i[1]); f = f.resize((round(f.width*s), round(f.height*s)), Image.LANCZOS); X, Y = x*16.72, y*9.41
+    i = P.frame(u, I).getbbox(); f = tint(P.frame(u, n), light); f = f.crop(f.getbbox()); s = h*9.41/(i[3]-i[1]); f = f.resize((round(f.width*s), round(f.height*s)), Image.LANCZOS); X, Y = min(max(x*16.72, f.width/2+12), 1672-f.width/2-12), y*9.41   # a wide sprite moves in from the edge until it is whole
     if x > 55 and n != I: f = f.transpose(Image.FLIP_LEFT_RIGHT)
     sh = Image.new('RGBA', im.size); r = f.width*.36; ImageDraw.Draw(sh).ellipse([X-r, Y-r*.16, X+r, Y+r*.16], fill=(0, 0, 0, 95)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(4))); t = Image.new('RGBA', im.size); t.paste(f, (round(X-f.width/2), round(Y-f.height))); im.alpha_composite(t)
 def ask(ims, q):
