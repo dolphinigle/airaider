@@ -13,6 +13,7 @@ def lines(k, v, f): return '\n'.join(f"{i}. {f(E[f'{slug(k)}-{n}-{v}'])}." for i
 def slug(k): return k.lower().replace(' ', '-')
 def up(x): return x[0].upper() + x[1:]
 def worn(e): return up(e['cloak']) + (f"; on the back {e['back']}" if e['back'] else '')
+ACC = {'Melee': 'melee', 'Magic': 'magic', 'Cooking': 'cooking', 'Wolfkin': 'wolfkin'} # already accepted: their pictures go along as a second reference
 def make(k):
     t = T[k]; w = WHO[k]; a, b, c, d = t['standing'], t['sitting'], t['cage'], t['bound']; s = slug(k); P = {}
     P['standing'] = ('stranger', f"{KEEP}: hidden strangers too, each a {w} in a closed cloak that reaches the ground, standing.\n{RANK}\n{lines(k, 'standing', worn)}\nThe hood on all four: {a['hood']}. {HID} Every crown is as high as the stranger's. Along each hem runs {HEM}.")
@@ -24,5 +25,7 @@ if __name__ == '__main__':
     os.makedirs(H + '/prompts', exist_ok=True); J = ([], [])
     for k in sys.argv[2:]:
         for v, (ref, p) in make(k).items():
-            n = f'{slug(k)}-{v}'; open(f'{H}/prompts/{n}.txt', 'w').write('\n'.join((p, STYLE, BACK)) + '\n'); J[v == 'tied'].append(f'{n} raw/{ref if ref.startswith("pics/") else "refs/" + ref}.png\n'); print(n, len(p.split()), 'words')
+            two = k in ACC and v in ('standing', 'sitting') and f"{'tiers' if v == 'standing' else 'sitting'}-{ACC[k]}"
+            if two: from PIL import Image; Image.open(f'{H}/../../docs/img/concept-art/opening/samples/{two}.webp').convert('RGB').save(f'{H}/raw/refs/{two}.png'); p = p.replace('The attached picture shows', 'The first attached picture shows', 1) + ' The second attached picture shows the accepted covers of this trade: keep their designs.'
+            n = f'{slug(k)}-{v}'; open(f'{H}/prompts/{n}.txt', 'w').write('\n'.join((p, STYLE, BACK)) + '\n'); J[v == 'tied'].append(f'{n} raw/{ref if ref.startswith("pics/") else "refs/" + ref}.png\n'.replace('.png\n', f'.png raw/refs/{two}.png\n' if two else '.png\n')); print(n, len(p.split()), 'words')
     [open(f'{H}/jobs-{sys.argv[1]}-{i}.txt', 'w').writelines(x) for i, x in enumerate(J, 1)] # the tied ones second: they are drawn from the finished standing sheets

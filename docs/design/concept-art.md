@@ -303,7 +303,7 @@ Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295;
 4. **Check by measuring,** then by a Haiku look: head and body against the ruler (`heads22.py`, `measure.py`), then squished, tiny, silly, anything of the wearer showing, the trade told at a glance.
 5. **A failed one** is drawn afresh, without the failed try attached; it repeats its fault.
 
-Prompts and cutters, all in E-0650: standing `compose17.py`, `compose19.py`, `covers6.py`; sitting `compose23.py`, `covers8.py`, `covers9.py`. `covers.json` there is a first draft of texts for all 31, not a table; the table is [E-0656](../../experiments/E-0656-the-covers-table-31-kinds-standing-sitting-and-captive-in-fo/README.md) (a draft until the designer has read it).
+Prompts and cutters, all in E-0650: standing `compose17.py`, `compose19.py`, `covers6.py`; sitting `compose23.py`, `covers8.py`, `covers9.py`. `covers.json` there is a first draft of texts for all 31, not a table; the table is [E-0656](../../experiments/E-0656-the-covers-table-31-kinds-standing-sitting-and-captive-in-fo/README.md) (approved, with the opening table; steps to draw in its Handover).
 
 **The rarity on everyone (pt 2295):** a glow in the star's colour on the floor under them, and a thin outline in the same colour round their outside, covered and uncovered, mercs, captives and relics alike. Drawn by the game, never painted in; round a cage only the outside, not the gaps between the bars.
 
