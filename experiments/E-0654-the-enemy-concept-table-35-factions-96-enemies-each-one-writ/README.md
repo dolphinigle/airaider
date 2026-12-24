@@ -44,7 +44,7 @@ Then once over all: `across` (20 calls, one a role) finds the same enemy under t
 
 ## Verdict
 
-Yes. One writer that plans the whole faction, a reader for sense, then one reading across all factions gives a table that makes sense and rarely repeats. Twenty picked at random were taken through tables 2 to 4 and drawn (`twenty.py`, `pilot/`): [Enemy concepts](https://claude.ai/artifact/NFVMaoMWfQ9SuTRMByR2hh). Haiku (`see.py`): no wrong limbs, no second people, all 20 sheets hold seven pictures with nothing cut off and every attack to the right; one sheet was drawn again (a torn skirt showed too much); on two splashes (the ghost attendant, the lantern-shark dancer) it saw no threat in the pose. The designer has not judged them yet.
+Yes. One writer that plans the whole faction, a reader for sense, then one reading across all factions gives a table that makes sense and rarely repeats. Twenty picked at random were taken through tables 2 to 4 and drawn (`twenty.py`, `pilot/`): [Enemy concepts](https://claude.ai/artifact/NFVMaoMWfQ9SuTRMByR2hh). Haiku (`see.py`): no wrong limbs, no second people, all 20 sheets hold seven pictures with nothing cut off and every attack to the right; one sheet was drawn again (a torn skirt showed too much); on two splashes (the ghost attendant, the lantern-shark dancer) it saw no threat in the pose. After three rounds of their corrections (above) the designer accepted the samples (point 2314).
 
 ## Next
 
