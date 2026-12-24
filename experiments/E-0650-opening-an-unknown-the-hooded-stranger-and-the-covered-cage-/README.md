@@ -143,10 +143,14 @@ The big card of round 36's A, and v5's Roster row for the list (point 2321). **V
 
 ## Round 38: recruits and captives in one list
 
-Round 37 with 24 recruits and 16 captives together, by stars (point 2323). **Verdict: waiting on the designer.**
+Round 37 with 24 recruits and 16 captives together, by stars (point 2323). **Verdict (point 2325): the marker of the two kinds must be better.**
 - **A captive:** Capture or Let go, a steel-blue row with a bars mark; pens counted beside beds. Buttons show one kind only.
 - **Stars** about 1.5 times larger in the rows (a line of their own, the row three lines, seven rows at a time) and on the big card.
-- **Checks:** `node frames38.cjs <out> look` and `play`: all 40 fit on the card and in the list; hire, capture, mark, undo, filters, mark all, both ways in from the reveal.
+- **Checks** (`frames38.cjs`, in git): all 40 fit on the card and in the list; hire, capture, mark, undo, filters, mark all, both ways in from the reveal.
+
+## Round 39: a marker for each kind
+
+Point 2325: a band at the row's left with crossed swords on gold (recruit) or prison bars on steel (captive), the same on a named plate under the big picture and on the filter buttons; the face's frame carries the rarity. Shackles were tried first: Haiku read them as "three linked rings". **Verdict: waiting on the designer.** Checks: `node frames39.cjs <out> look` and `play`.
 
 ## Handover: the opening mock
 

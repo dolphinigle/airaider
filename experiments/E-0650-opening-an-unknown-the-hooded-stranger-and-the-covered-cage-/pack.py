@@ -1,6 +1,8 @@
 # Packs mock/ into one page, raw/page/index.html, its pictures inside
 import base64, json, os, re
 H = os.path.dirname(os.path.abspath(__file__)); M = H + '/mock/'; os.makedirs(H + '/raw/page', exist_ok=True)
+def put(f, t): # only what changed is written: the pictures are 21 MB on a slow disk
+    if not (os.path.exists(f) and os.path.getsize(f) == len(t.encode()) and open(f).read() == t): open(f, 'w').write(t)
 uri = lambda f: f'data:image/{"jpeg" if f.endswith("jpg") else "webp"};base64,' + base64.b64encode(open(M + 'art/' + f, 'rb').read()).decode()
 PEOPLE = json.load(open(M + 'people.json')); USE = {'wool.jpg'} | {f'bg-{k}.jpg' for k in ('t1', 't2', 't3', 't4', 't5', 't6')} | {f for f in os.listdir(M + 'art') if f.startswith(('sk-', 'at-'))}
 for u in PEOPLE['relic']: USE |= {f"relic-{u['id']}.webp"}
@@ -12,13 +14,13 @@ for K0, L0 in PEOPLE.items():
     for u in L0: USE |= {f"{u['id']}-s.jpg", f"{u['id']}-0.webp", f"{u['id']}-{5 if c == 'cage' else 7}.webp"} | ({f"f-{c}-{u['f']}.webp", f"f-fly-{c}-{u['f']}.webp", f"f-loose-{c}-{u['f']}.webp"} if u['f'] else {f"{c}-{u['c']}.webp", f"{'cloth' if c == 'cage' else 'cloak'}-fly-{u['c']}.webp"})
 SJ = json.load(open(M + 'sit.json')); USE |= {f'f-sit-{v}-{f}.webp' for v in 'ab' for f in SJ[v]} | {f'f-seat-{v}-{f}.webp' for v in 'ab' for f in SJ['seats'][v]} | {f'f-{k}-sit-{v}-{f}.webp' for k in ('fly', 'loose') for v in 'ab' for f in SJ[v]}
 P = {f: uri(f) for f in sorted(USE) if os.path.exists(M + 'art/' + f) or print('no art', f)}
-open(H + '/raw/page/art.js', 'w').write('// the pictures of the mock, by name\nconst ART = {\n' + ',\n'.join(f'{k!r}: "{v}"' for k, v in P.items()) + '};\n')
-open(H + '/raw/page/art2.js', 'w').write('// the pictures of the page where the player decides\nObject.assign(ART, {\n' + ',\n'.join(f'{f!r}: "{uri(f)}"' for f in sorted(os.listdir(M + 'art')) if f.startswith(('pk-', 'tr-'))) + '});\n')
+put(H + '/raw/page/art.js', '// the pictures of the mock, by name\nconst ART = {\n' + ',\n'.join(f'{k!r}: "{v}"' for k, v in P.items()) + '};\n')
+put(H + '/raw/page/art2.js', '// the pictures of the page where the player decides\nObject.assign(ART, {\n' + ',\n'.join(f'{f!r}: "{uri(f)}"' for f in sorted(os.listdir(M + 'art')) if f.startswith(('pk-', 'tr-'))) + '});\n')
 css = open(M + 'style.css').read().replace('url(art/wool.jpg)', f'url({P["wool.jpg"]})')
 js = open(M + 'app.js').read().replace('/*TEN*/', open(M + 'ten.js').read()).replace('/*RELIC*/', open(M + 'relic.js').read()).replace('/*MIX*/', open(M + 'mix.js').read()).replace('/*CHOOSE*/', open(M + 'choose.js').read()); a = 'A = n => `art/${n}`'; assert js.count(a) == 1
 js = js.replace(a, 'A = n => ART[n]')
 h = open(M + 'index.html').read().replace('<link rel="stylesheet" href="style.css">', f'<style>{css}</style>').replace('<script src="app.js"></script>', '<script src="art.js"></script><script src="art2.js"></script><script>const MET = ' + open(M + 'met.json').read() + ', PEOPLE = ' + json.dumps(PEOPLE, ensure_ascii=False) + ', FIT = ' + open(M + 'fit.json').read() + ', SIT = ' + open(M + 'sit.json').read() + ', CAP = ' + open(M + 'cap.json').read() + ', WIDE = ' + open(M + 'wide.json').read() + ', TIED = ' + open(M + 'tied.json').read() + ', WARM = Object.keys(ART);</script>\n<script>' + js + '</script>')
-assert 'art/' not in re.sub(r'data:[^"\')]+', '', h); open(H + '/raw/page/index.html', 'w').write(h); print(len(h) // 1024, 'KB')
+assert 'art/' not in re.sub(r'data:[^"\')]+', '', h); put(H + '/raw/page/index.html', h); print(len(h) // 1024, 'KB')
 import json
 # Round 2: the drawn pictures as the first tab, beside the page in pics/
 from PIL import Image
@@ -42,4 +44,4 @@ h = h.replace('</style>', '#pics{padding:0 16px 32px;max-width:1700px;margin:aut
 h = h.replace('</body>', '</body>', 1).replace('<body>', '<body><nav id="tabs"><button data-t="play" aria-pressed="true">The mock</button><button data-t="pics" aria-pressed="false">Pictures</button></nav><main id="pics" hidden>' + g + '</main>' + lst + '<div id="play">', 1).replace('</body>', '''</div><dialog id="big"><img alt=""></dialog><script>{ const D = document.getElementById('big'); document.getElementById('pics').addEventListener('click', e => { const z = e.target.closest('.zoom'); if (!z) return; const i = z.querySelector('img'), b = D.querySelector('img'); b.src = i.src; b.alt = i.alt; D.showModal(); }); D.addEventListener('click', () => D.close()); }
 document.querySelector('#tabs').addEventListener('click', e => { const t = e.target.dataset.t; if (!t) return; for (const k of ['play', 'pics']) { document.getElementById(k).hidden = k !== t; document.querySelector(`[data-t=${k}]`).setAttribute('aria-pressed', k === t); } dispatchEvent(new Event('resize')); });
 </script></body>''', 1)
-open(H + '/raw/page/index.html', 'w').write(h); print(len(h) // 1024, 'KB')
+put(H + '/raw/page/index.html', h); print(len(h) // 1024, 'KB')
