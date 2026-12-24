@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "A walking wall of blackberry vines that blocks the path and snags whoever pushes through.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Thorny canes woven into a dense arching slab, man-high and twice as wide, creeping on many root feet, ripe blackberries clustered like dark eyes",
+  "expression": "blank and unmoving",
+  "clothes": "",
+  "weapon": "hooked thorns and grasping bramble canes",
+  "colours": [
+   "leaf green",
+   "bark brown",
+   "blackberry purple"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "A squat oak stump treant that digs in its roots and takes blows on thick bark.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Squat oak stump, waist-high and barrel-wide, flat ringed top, knot-hole eyes under a heavy bark brow, stubby log arms, shelves of moss, gripping root feet",
+  "expression": "stubborn scowl",
+  "clothes": "",
+  "weapon": "thick bark forearms and gripping roots",
+  "colours": [
+   "bark brown",
+   "moss green",
+   "pale wood"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "An ironwood dryad who braces behind the slab of living bark grown from his arm.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "bara",
+  "look": "Iron-grey trunk of a man, wide as a door, muscles of twisted wood, square face carved in the grain, small dark leaves for hair, root feet",
+  "expression": "grim and steady",
+  "clothes": "Thick dark bark plates over chest and hips",
+  "weapon": "man-high slab of living bark on one arm",
+  "colours": [
+   "dark brown",
+   "iron grey",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "A giant waterlily alraune who guards allies behind a huge lily pad spined underneath.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "alraune",
+  "body": "thick",
+  "look": "Broad figure of wet pale green petal flesh rising from an open white waterlily, dripping root tendrils beneath, golden stamens for hair, glowing yellow eyes",
+  "expression": "calm, heavy-lidded warning",
+  "clothes": "Overlapping white petals tipped in pink across the chest, lily petals closed around the hips",
+  "weapon": "huge round lily pad with a spined underside",
+  "colours": [
+   "pond green",
+   "white",
+   "petal pink"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "An ancient towering yew treant whose split trunk closes like a gate upon attackers.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Flaking red yew trunk tall as a gatehouse, split from crown to root, jagged splinters lining the gap, dark needles, red berries, two sunken eyes",
+  "expression": "ancient, cold patience",
+  "clothes": "",
+  "weapon": "splintered trunk halves that slam shut",
+  "colours": [
+   "red brown",
+   "dark green",
+   "berry red"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "A holly dryad queen who holds her ground behind a tall shield of fused, spiked leaves.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "curvy",
+  "look": "Smooth silver-grey holly trunk in a queenly shape, spreading root train, tall crown of spined leaves and scarlet berries, narrow wooden face, glowing red eyes",
+  "expression": "haughty, unyielding stare",
+  "clothes": "Glossy spined holly leaves layered like scales over chest and hips",
+  "weapon": "tall spiked holly-leaf shield, long pointed branch arm",
+  "colours": [
+   "holly green",
+   "berry red",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "who": "A lumbering gourd vine that swings its heaviest warty gourd like a slow flail.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-sized heap of thick ropy vines, broad drooping leaves, curling tendrils, yellow blossoms, small gourds dragging behind and one enormous orange gourd raised high",
+  "expression": "dull, plodding menace",
+  "clothes": "",
+  "weapon": "giant warty gourd on a thick vine",
+  "colours": [
+   "orange",
+   "leaf green",
+   "pollen yellow"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "who": "A top-heavy ash treant that slowly raises both log arms and drops them on foes.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Furrowed grey ash trunk twice man-height, narrow root legs beneath massive shoulders, two log arms reaching the ground, sparse leaves, crooked crack for a mouth",
+  "expression": "slow, sullen glower",
+  "clothes": "",
+  "weapon": "two huge log arms with splintered ends",
+  "colours": [
+   "ash grey",
+   "leaf green",
+   "pale wood"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "who": "A chestnut dryad who heaves a giant spiked chestnut burr on the end of a bough.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "musclegut",
+  "look": "Fat-bellied chestnut trunk with spiralling bark, a great knot-hole glowing amber in the gut, thick bough arms, hanging cream catkins for a beard",
+  "expression": "snorting effort",
+  "clothes": "Shaggy skirt of long toothed chestnut leaves sprouting around the hips",
+  "weapon": "long bough ending in a giant spiked burr",
+  "colours": [
+   "chestnut brown",
+   "spiky green",
+   "cream"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "who": "A very tall redwood dryad who crushes shields with one huge fist of knotted burl.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "thick",
+  "look": "Towering redwood column with a woman's heavy curves, deep-furrowed red bark splitting over glowing sap, one arm swollen into burl, high crown of green needles",
+  "expression": "cool downward glare",
+  "clothes": "Fibrous red bark across the chest, fern fronds growing thick around the hips",
+  "weapon": "boulder-sized fist of knotted redwood burl",
+  "colours": [
+   "redwood red",
+   "fern green",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "who": "A hollow strangler fig titan that wraps prey in ropy roots and slowly crushes them.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tower-tall hulking cage of braided pale roots around empty darkness, faceless hollow head, purple figs studding the shoulders, deep green leaf mane",
+  "expression": "empty, faceless hunger",
+  "clothes": "",
+  "weapon": "long ropy root arms that coil and crush",
+  "colours": [
+   "pale tan",
+   "deep green",
+   "fig purple"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "who": "A drowned swamp cypress giant that swings a sunken riverboat hull as its dripping club.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-tall waterlogged cypress trunk, flared buttress legs, knobbly root knees, wide jagged mouth, curtains of grey moss, two rust-orange glowing eyes",
+  "expression": "brooding, waterlogged fury",
+  "clothes": "",
+  "weapon": "rotten boat hull bound in gripping roots",
+  "colours": [
+   "swamp brown",
+   "grey green",
+   "rust orange"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "who": "A man-high walking thorn that jabs and parries with two spikes as long as spears.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wiry twisted green stems knotted into a narrow man-high body on four pointed legs, red thorns down its spine, tight pointed bud for a head",
+  "expression": "alert, needle-sharp poise",
+  "clothes": "",
+  "weapon": "two spear-long red thorn spikes for arms",
+  "colours": [
+   "leaf green",
+   "thorn red",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "who": "A sawgrass dryad who slashes with one saw-edged blade arm and blocks with a seedpod.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "slender",
+  "look": "Bundled green grass stalks bound into a narrow waist and long limbs, sharp face folded from blades, tall straw-yellow seed plumes for hair, fringed root feet",
+  "expression": "focused, narrowed eyes",
+  "clothes": "Woven grass blades across the chest, long drooping grass fringe from the hips",
+  "weapon": "long saw-edged grass blade arm, round brown seedpod buckler",
+  "colours": [
+   "grass green",
+   "straw yellow",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "who": "A thistle dryad who trades steady blows with a spiked thistle-head fist and bark shield.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "bara",
+  "look": "Thick ribbed silver-green stems twisted into a broad prickly body, winged spines down arms and legs, huge purple thistle tuft bursting from the head, violet eyes",
+  "expression": "hard, level stare",
+  "clothes": "Collar of jagged spiny leaves, purple thistledown bristling around the hips",
+  "weapon": "giant spiked thistle-head fist, round bark shield",
+  "colours": [
+   "thistle purple",
+   "silver green",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "who": "A gladiolus dryad who fences with two long, stiff leaves as keen as swords.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "athletic",
+  "look": "Tall green flower spike shaped as a woman, coral blossoms opening up her spine and over her head, smooth petal face, bulb-knobbed ankles, root toes",
+  "expression": "poised, cool disdain",
+  "clothes": "Ruffled coral blossoms across the chest, stiff green leaf sheaths around the hips",
+  "weapon": "two sword-long, stiff leaves growing from her wrists",
+  "colours": [
+   "coral",
+   "leaf green",
+   "cream"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "who": "An oak dryad king who fights in the front rank with a greatsword of his own heartwood.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "hunk",
+  "look": "Mighty old oak in a king's shape, ridged bark split over golden sap, noble face deep in the wood, antler-like bough crown heavy with golden acorns",
+  "expression": "commanding, fearless gaze",
+  "clothes": "Mantle of oak leaves growing from the shoulders, bark and moss over the hips",
+  "weapon": "greatsword of polished red-brown heartwood",
+  "colours": [
+   "oak brown",
+   "leaf green",
+   "gold"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "who": "A notorious crimson rose alraune duellist who pairs a thorn rapier with a briar whip.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "alraune",
+  "body": "curvy",
+  "look": "Velvety crimson petal flesh rising from a gigantic open rose on striding briar canes, face at the heart of a rose, dark green eyes, one torn petal cheek",
+  "expression": "wicked, knowing smirk",
+  "clothes": "Curling deep red petals cupping the chest, rose bloom spreading like a gown from the hips",
+  "weapon": "long black thorn rapier and briar whip arm",
+  "colours": [
+   "crimson",
+   "dark green",
+   "black"
+  ]
+ },
+ {
+  "id": "berserker-normal-a",
+  "who": "A starved walking flytrap that charges on root legs, snapping its toothed jaws at everyone.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wolf-sized flytrap, one huge gaping trap for a head, crimson throat, long pale teeth dripping nectar, shrivelled stem body, six scrabbling root legs",
+  "expression": "gaping, frantic hunger",
+  "clothes": "",
+  "weapon": "snapping trap jaws with long interlocking teeth",
+  "colours": [
+   "leaf green",
+   "crimson",
+   "pale yellow"
+  ]
+ },
+ {
+  "id": "berserker-normal-b",
+  "who": "A rolling tangle of dry briar that lashes wildly in all directions around a soft bud.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Chest-high ball of brittle brown canes, long loose whips flying outward, red hooked thorns, one tender pink bud glimpsed in the middle",
+  "expression": "wild, thrashing fury",
+  "clothes": "",
+  "weapon": "whipping dry canes with hooked thorns",
+  "colours": [
+   "dry brown",
+   "bud pink",
+   "thorn red"
+  ]
+ },
+ {
+  "id": "berserker-elite-a",
+  "who": "A nettle dryad covered in stinging hairs who rushes in swinging two hooked thorn blades.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "hunk",
+  "look": "Square ridged nettle stems braided into a lean muscled body, glassy white stinging hairs all over, jagged leaves flaring from head and shoulders, blank white eyes",
+  "expression": "teeth-bared roar",
+  "clothes": "A few toothed nettle leaves over the hips",
+  "weapon": "two axe-shaped hooked thorns growing from his forearms",
+  "colours": [
+   "nettle green",
+   "white",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "berserker-elite-b",
+  "who": "A red poppy dryad, drunk on her own milk, who hacks madly with twin thorn sickles.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "athletic",
+  "look": "Thin hairy green stems wound into a lithe swaying body, head a ragged scarlet poppy with a soot-black heart for a face, white milk dripping from cracks",
+  "expression": "glassy-eyed, delirious snarl",
+  "clothes": "Crumpled scarlet petals across the chest, torn petals hanging from the hips",
+  "weapon": "two curved black thorn sickles for hands",
+  "colours": [
+   "poppy red",
+   "soot black",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "berserker-boss-a",
+  "who": "A huge pitcher-bellied vine hydra whose seven toothed bloom heads bite in a hungry frenzy.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Barn-sized swollen, veined pitcher belly on clawed roots, seven thick writhing vine necks, each ending in a crimson flower with pink gums and fangs",
+  "expression": "seven-mouthed frenzy",
+  "clothes": "",
+  "weapon": "seven fanged flower heads on long necks",
+  "colours": [
+   "crimson",
+   "venom green",
+   "petal pink"
+  ]
+ },
+ {
+  "id": "berserker-boss-b",
+  "who": "A ravenous flytrap alraune queen who lunges at prey while toothed traps snap around her.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "alraune",
+  "body": "voluptuous",
+  "look": "Lime green plant flesh flushed dark red, rising from the jaws of a giant flytrap on springing roots, mane of red tendrils, pale yellow eyes, thorn fangs",
+  "expression": "ravenous open-mouthed grin",
+  "clothes": "Flesh-red trap leaves clasped over chest and hips, edged with long green teeth",
+  "weapon": "four toothed flytraps on stalks from her hips",
+  "colours": [
+   "flesh red",
+   "lime green",
+   "pale yellow"
+  ]
+ },
+ {
+  "id": "shooter-normal-a",
+  "who": "A bristly squirting cucumber vine that spits quick streams of hard seeds from fat pods.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Knee-high, cart-long sprawl of hairy stems on creeping roots, crinkled leaves, small yellow flowers, six fat bristly pods aimed forward like stubby snouts",
+  "expression": "twitchy, swollen readiness",
+  "clothes": "",
+  "weapon": "bristly pods squirting hard cream seeds",
+  "colours": [
+   "cucumber green",
+   "pollen yellow",
+   "pale cream"
+  ]
+ },
+ {
+  "id": "shooter-normal-b",
+  "who": "A knee-high barrel cactus that turns on stubby roots, shooting steady volleys of needles.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Plump round ribbed cactus, knee-high on stubby roots, rows of long white needles, two beady black eyes between the ribs, one bright pink flower on top",
+  "expression": "tiny, furious frown",
+  "clothes": "",
+  "weapon": "volleys of long white needles",
+  "colours": [
+   "dusty green",
+   "white",
+   "petal pink"
+  ]
+ },
+ {
+  "id": "shooter-elite-a",
+  "who": "An osage dryad archer who looses thorn arrows fast from a bow grown of himself.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "lean",
+  "look": "Lean twisted trunk of bright orange wood under peeling brown bark, long branch limbs, hollow-cheeked wooden face, thorny twigs and lumpy green fruit for hair",
+  "expression": "unblinking concentration",
+  "clothes": "Strips of shaggy brown bark and glossy leaves around the hips",
+  "weapon": "orange-wood longbow sprouting from his forearm, thorn arrows",
+  "colours": [
+   "orange",
+   "leaf green",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "shooter-elite-b",
+  "who": "A bamboo dryad who puffs dart after dart from a long green cane blowpipe.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "slender",
+  "look": "Jointed green bamboo canes forming a tall slim body, dark rings at every joint, smooth oval cane face, black slit eyes, spray of narrow leaves for hair",
+  "expression": "quiet, sidelong aim",
+  "clothes": "Papery straw-yellow cane sheaths wrapped over chest and hips",
+  "weapon": "long green cane blowpipe with black-tipped darts",
+  "colours": [
+   "bamboo green",
+   "straw yellow",
+   "black"
+  ]
+ },
+ {
+  "id": "shooter-boss-a",
+  "who": "A house-tall sunflower giant whose great dark face sprays rattling volleys of black seeds.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-tall sunflower, thick hairy stalks twisted into legs and long leaf-handed arms, vast black seed-packed disc for a face, ragged yellow petal mane",
+  "expression": "huge, eyeless stare",
+  "clothes": "",
+  "weapon": "rattling volleys of dagger-long black seeds",
+  "colours": [
+   "pollen yellow",
+   "black",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "shooter-boss-b",
+  "who": "A passionflower alraune whose four tendrils bend like bows and shoot thorns in turn.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "alraune",
+  "body": "curvy",
+  "look": "Lilac petal flesh rising from a wide passionflower on a coiling mass of vines, halo of banded violet and white filaments around the face, violet-ringed eyes",
+  "expression": "sultry, measuring gaze",
+  "clothes": "Violet petals folded over the chest, white-banded filaments fringing the hips",
+  "weapon": "four bow-bent tendrils from her back, nocked thorns",
+  "colours": [
+   "violet",
+   "white",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "A stocky spruce treant that plucks heavy cones from its own branches and hurls them.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high, cone-shaped spruce shaggy with drooping needles, short trunk legs, thick branch arms, amber resin eyes glinting out of the dark boughs",
+  "expression": "grumpy, bristling glare",
+  "clothes": "",
+  "weapon": "heavy, resin-sticky cones as big as heads",
+  "colours": [
+   "spruce green",
+   "cone brown",
+   "resin amber"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "A crab apple dryad who plucks rock-hard fruit from her own boughs and pelts the front rank.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "thick",
+  "look": "Short, wide-hipped apple trunk with gnarled grey bark and patches of yellow lichen, crooked branch arms, round knotted face, bushy crown of blossoms and red apples",
+  "expression": "cross, puffed-up pout",
+  "clothes": "White blossom clusters over the chest, thick green leaves around the hips",
+  "weapon": "rock-hard red crab apples from her branches",
+  "colours": [
+   "apple red",
+   "white",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "A palm dryad who wades into range and hurls coconuts hard enough to dent helmets.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "bara",
+  "look": "Ringed palm trunk grown into a broad, thick-armed man, shaggy brown fibre at the joints, blunt face carved in the wood, bursting crown of green fronds",
+  "expression": "squinting, sure aim",
+  "clothes": "Skirt of split dry palm fronds growing from the hips, clusters of coconuts sprouting at the shoulders",
+  "weapon": "heavy brown coconuts plucked from his shoulders",
+  "colours": [
+   "palm green",
+   "husk brown",
+   "sand"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "An agave dryad who snaps spiked leaves from her back and throws them as javelins.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "athletic",
+  "look": "Waxy blue-green agave flesh in a hard, lean female shape, huge rosette of red-spined leaves fanning behind her, angular face, slit red eyes, wiry root feet",
+  "expression": "fierce, set jaw",
+  "clothes": "Thick overlapping agave leaves folded tight over chest and hips, edged in red spines",
+  "weapon": "long blue agave leaves with red spine tips",
+  "colours": [
+   "agave blue",
+   "pale green",
+   "spine red"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "A giant temple banyan that hurls broken statues and gravestones with its thick hanging roots.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Two-storey banyan tree, broader than tall, walking on many pillar roots, dozens of ropy hanging root arms, low dark canopy, mossy stone face swallowed in its trunk",
+  "expression": "cracked, stony frown",
+  "clothes": "",
+  "weapon": "broken statues and gravestones gripped in hanging roots",
+  "colours": [
+   "stone grey",
+   "bark brown",
+   "deep green"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "A scarlet maple dryad lord who throws huge razor-winged seeds that spin back to him.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "hunk",
+  "look": "Silver-grey maple wood twisted into a tall, powerful man, chest bark split over glowing golden sap, sharp carved face, branching crown ablaze with scarlet leaves",
+  "expression": "proud, raised chin",
+  "clothes": "Scarlet maple leaves growing thick over the hips and trailing from both shoulders like a cape",
+  "weapon": "two huge razor-edged winged maple seeds",
+  "colours": [
+   "scarlet",
+   "gold",
+   "grey"
+  ]
+ },
+ {
+  "id": "alchemist-normal-a",
+  "who": "A fat walking spore pod that squeezes its sides to puff out choking clouds.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Waist-high tan puffball, leathery and warted, sagging over stubby mossy root feet, two short stalk arms pressing its sides, puckered holes leaking yellow dust",
+  "expression": "bloated, breath-holding strain",
+  "clothes": "",
+  "weapon": "choking yellow spore clouds",
+  "colours": [
+   "tan",
+   "spore yellow",
+   "moss green"
+  ]
+ },
+ {
+  "id": "alchemist-normal-b",
+  "who": "A waddling pitcher plant that tips forward to splash foes with its own digestive acid.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Chest-high swollen lime green pitcher with branching red veins, slick ribbed rim, flapping leaf lid, yellow acid slopping inside, splayed root feet",
+  "expression": "drooling, wide-mouthed gape",
+  "clothes": "",
+  "weapon": "splashes of bubbling yellow acid",
+  "colours": [
+   "lime green",
+   "vein red",
+   "acid yellow"
+  ]
+ },
+ {
+  "id": "alchemist-elite-a",
+  "who": "A wild druid brewer who tosses clay pots of boiling poison sap among the squad.",
+  "member": "druids",
+  "sex": "man",
+  "people": "Western human",
+  "body": "mature",
+  "look": "Living human man, weathered handsome face, tanned skin, long grey-streaked brown hair, trimmed grey beard, blue eyes, fingers stained green to the knuckles",
+  "expression": "wry, appraising squint",
+  "clothes": "Simple woven leaf green robe hanging open over a bare chest, brown wrap trousers, rope belt hung with gourds, bark sandals",
+  "weapon": "red clay pots of steaming green sap",
+  "colours": [
+   "leaf green",
+   "clay red",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "alchemist-elite-b",
+  "who": "A foxglove alraune who plucks bell blossoms full of poison and flings them like flasks.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "alraune",
+  "body": "slender",
+  "look": "Slim figure of magenta petal flesh, cream throat speckled dark, rising from a rosette of furry green leaves, tall spire of hanging bells crowning her narrow face",
+  "expression": "sly, lowered lids",
+  "clothes": "One flared, speckled magenta bell blossom growing around her from chest to hips",
+  "weapon": "magenta bell blossoms brimming with poison",
+  "colours": [
+   "magenta",
+   "cream",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "alchemist-boss-a",
+  "who": "A colossal corpse flower that strides on roots, belching rotten fumes from its frilled throat.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Watchtower-tall corpse flower, one vast ruffled meat-red petal around a sickly yellow spire, bulging pale green bulb below, long striding roots, flies circling",
+  "expression": "yawning, rotten maw",
+  "clothes": "",
+  "weapon": "belched clouds of rotten yellow fumes",
+  "colours": [
+   "meat red",
+   "sickly yellow",
+   "pale green"
+  ]
+ },
+ {
+  "id": "alchemist-boss-b",
+  "who": "A belladonna alraune mistress who flings glossy black berries that burst into deadly vapour.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "alraune",
+  "body": "voluptuous",
+  "look": "Lush figure of dusky purple petal flesh rising from a huge drooping bell flower, black-veined face, glossy berry eyes, black vine tresses heavy with berries",
+  "expression": "languid, deadly calm",
+  "clothes": "Folded dark purple petals cupping the chest, star-shaped green leaf collar, giant bell blossom swelling from the hips",
+  "weapon": "glossy black berries bursting into purple vapour",
+  "colours": [
+   "dusky purple",
+   "black",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "artillerist-normal-a",
+  "who": "A squat spiny trunk walker whose ribbed pods explode and shower the whole squad.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high stout grey trunk studded with cone spikes, three thick root legs, no face, leafy crown bowed under pumpkin-shaped brown pods",
+  "expression": "faceless, creaking tension",
+  "clothes": "",
+  "weapon": "ribbed pods that explode into flying shards",
+  "colours": [
+   "grey",
+   "pod brown",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "artillerist-normal-b",
+  "who": "A crouching trumpet vine whose single huge flower blasts wide bursts of seed like a cannon.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pony-sized coil of woody brown vines crouched on braced tendrils, one enormous flared orange blossom for a head, deep throat packed with seeds",
+  "expression": "braced, gaping aim",
+  "clothes": "",
+  "weapon": "one huge trumpet blossom blasting seeds",
+  "colours": [
+   "orange",
+   "leaf green",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "artillerist-elite-a",
+  "who": "A back-bent elm treant that whips its springy crown forward to sling earthen boulders.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Slender elm three men tall, trunk bent backward like a drawn catapult, creased brown bark, long gripping root feet, knotted face low on the trunk",
+  "expression": "straining, gritted grimace",
+  "clothes": "",
+  "weapon": "springy crown with root slings holding earthen boulders",
+  "colours": [
+   "elm brown",
+   "black",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "artillerist-elite-b",
+  "who": "A balsam dryad who shoulders a giant touch-me-not pod that bursts seeds over everyone.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "curvy",
+  "look": "Juicy, see-through green stems plaited into a full-hipped woman, swollen red joints, heart-shaped adult face in a ruffled pink blossom, thick root feet planted wide",
+  "expression": "gritted, bracing wince",
+  "clothes": "Ruffled pink balsam blossoms growing over the chest, saw-edged green leaves layered around the hips",
+  "weapon": "giant swollen green touch-me-not pod on her shoulder",
+  "colours": [
+   "petal pink",
+   "pod green",
+   "pollen yellow"
+  ]
+ },
+ {
+  "id": "artillerist-boss-a",
+  "who": "A towering cannonball tree that whirls its hanging vines, flinging iron-hard round fruit at everyone.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Castle-high straight tree trunk wrapped in dangling vines heavy with rust-brown globes, waxy crimson flowers, small leafy crown, one deep hollow eye, clawing roots",
+  "expression": "cold, one-eyed glare",
+  "clothes": "",
+  "weapon": "whirling vines loaded with iron-hard round fruit",
+  "colours": [
+   "rust brown",
+   "crimson",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "artillerist-boss-b",
+  "who": "An elderwood dryad lord who blasts loads of thorns from an enormous hollow elder trunk.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "bear",
+  "look": "Massive barrel-bodied man of corky, furrowed elder wood, knot-hole eyes glowing purple, beard of hanging black elderberries, flat cream blossom heads crowning his branches",
+  "expression": "booming battle shout",
+  "clothes": "Massed cream elderflowers over the shoulders, thick curtain of green leaves and berry clusters around the hips",
+  "weapon": "enormous hollow elder trunk packed with thorns",
+  "colours": [
+   "elderberry black",
+   "cream",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "hexer-normal-a",
+  "who": "A teasel dryad who flings clinging burrs that mat together and drag sword arms down.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "slender",
+  "look": "Thin, ridged straw-coloured stalks bound into a narrow, prickly woman, sharp face set in a tall bristling lilac teasel head, long hooked twig fingers",
+  "expression": "cool, narrowed stare",
+  "clothes": "Bristling lilac burrs clustered over the chest, long silver-green leaves hanging from the hips",
+  "weapon": "handfuls of hooked, clinging teasel burrs",
+  "colours": [
+   "teasel lilac",
+   "dry straw",
+   "silver green"
+  ]
+ },
+ {
+  "id": "hexer-normal-b",
+  "who": "A low creeping ivy mound with glowing buds that tangles ankles and drains strength.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Knee-high, cart-wide heap of layered glossy ivy, white-veined leaves, dozens of eerie yellow buds glowing like eyes, creeping on rootlets",
+  "expression": "many buds watching",
+  "clothes": "",
+  "weapon": "long grasping ivy runners and draining yellow buds",
+  "colours": [
+   "ivy green",
+   "white",
+   "eerie yellow"
+  ]
+ },
+ {
+  "id": "hexer-elite-a",
+  "who": "A swaying giant fiddlehead fern whose slowly uncoiling spiral dazes everyone who watches it.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Giant fern twice man-high on a clump of wiry roots, brown-fuzzed stalk, one huge coiled head with a glowing lime spiral, smaller coils around it",
+  "expression": "slow, hypnotic sway",
+  "clothes": "",
+  "weapon": "glowing spiral head and curling fronds",
+  "colours": [
+   "fern green",
+   "fuzz brown",
+   "glowing lime"
+  ]
+ },
+ {
+  "id": "hexer-elite-b",
+  "who": "A wisteria dryad whose trailing blossom chains settle on foes and weigh their limbs down.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "slender",
+  "look": "Grey vine wood twisted like rope into a tall, willowy man, long smooth wooden face, violet-lit eye hollows, lilac blossom chains pouring from head to ground",
+  "expression": "languid, pitying gaze",
+  "clothes": "Thick hanging curtains of lilac blossom around the hips, more trailing from both arms",
+  "weapon": "long glowing chains of wisteria blossom",
+  "colours": [
+   "lilac",
+   "twisted grey",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "hexer-boss-a",
+  "who": "A lotus dryad prince whose golden perfume makes warriors lower their weapons and forget battle.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "hunk",
+  "look": "Smooth, dewy pond-green stem flesh in a sculpted male shape, golden sap veins across the chest, serene face inside an open pink lotus, trailing white roots below",
+  "expression": "serene, heavy-lidded calm",
+  "clothes": "Overlapping pink lotus petals growing around the hips, collar of brown seedpods",
+  "weapon": "open lotus blossom pouring golden perfume",
+  "colours": [
+   "lotus pink",
+   "gold",
+   "pond green"
+  ]
+ },
+ {
+  "id": "hexer-boss-b",
+  "who": "A moonflower alraune queen who tears warriors' shadows loose and pins them with thorned vines.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "alraune",
+  "body": "voluptuous",
+  "look": "Glowing moon-white petal flesh in a regal female shape, midnight blue fingertips, blank silver eyes, vast round moonflower framing her head, coiling dark vines for legs",
+  "expression": "haughty, cold command",
+  "clothes": "Spiralled white petals wrapping chest and hips, dark heart-shaped leaves trailing behind like a cape",
+  "weapon": "thorned dark vines gripping writhing, torn-off shadows",
+  "colours": [
+   "moon white",
+   "midnight blue",
+   "dark green"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "A cottonwood dryad who smothers the whole squad in a stinging blizzard of glowing fluff.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "curvy",
+  "look": "Deeply furrowed grey-brown cottonwood trunk swelling into a rounded woman, pale gold light in the cracks, broad wooden face, enormous cloud of white fluff overhead",
+  "expression": "wild-eyed, open-mouthed howl",
+  "clothes": "Bursting white fluff pods over the chest, shiny green triangular leaves thick around the hips",
+  "weapon": "swirling storm of glowing, stinging seed fluff",
+  "colours": [
+   "fluff white",
+   "leaf green",
+   "pale gold"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "A lightning-scarred larch dryad who sends green sparks leaping from foe to foe.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "lean",
+  "look": "Lean man of charred, splintered larch wood, glowing green lightning crack from neck to hip, gaunt split-bark face, jagged branch crown of yellow needles",
+  "expression": "tense, gritted teeth",
+  "clothes": "Drooping tufts of yellow larch needles growing around the hips",
+  "weapon": "green lightning leaping from charred twig fingers",
+  "colours": [
+   "char black",
+   "larch yellow",
+   "spark green"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "A toadstool dryad who stamps up rings of glowing toadstools that burst beneath the whole squad.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "hunk",
+  "look": "Thick ivory mushroom stalk shaped into a heavy-muscled man, frilled gills along the ribs, broad white-spotted scarlet cap shading glowing teal eyes, wide stump-like feet",
+  "expression": "fierce, triumphant glare",
+  "clothes": "Ragged ivory mushroom veil hanging from the hips, small scarlet caps sprouting across the shoulders",
+  "weapon": "bursting rings of teal-glowing toadstools",
+  "colours": [
+   "toadstool scarlet",
+   "ivory",
+   "glowing teal"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "A tall nodding ragweed that shakes its many heads, filling the air with burning pollen.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Spindly weed taller than two men, hairy ridged stalks, feathery green leaves, a dozen drooping tassel heads caked in yellow dust, splayed stilt roots",
+  "expression": "heads nodding, restless",
+  "clothes": "",
+  "weapon": "dusty tassels shaking out burning pollen clouds",
+  "colours": [
+   "pollen yellow",
+   "weed green",
+   "ochre"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "A hollow elder oak treant, green light burning inside, whose roots erupt under every foe.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tower-high, immensely wide old oak, cracked bark leaking green light, hollow burning eyes and mouth, broken antler-like crown, legs of massed roots",
+  "expression": "silent, blazing glare",
+  "clothes": "",
+  "weapon": "huge erupting roots lit with green fire",
+  "colours": [
+   "ancient brown",
+   "glowing green",
+   "moss green"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "An autumn beech dryad queen who sweeps all before her in gales of cutting leaves.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "curvy",
+  "look": "Smooth silver-grey beech trunk curving into a stately woman, dark eye-shaped knots down her body, high-browed wooden face, vast windblown crown of copper leaves",
+  "expression": "imperious, chin raised",
+  "clothes": "Layered copper and russet leaves growing over the chest and sweeping from the hips to the roots",
+  "weapon": "whirling gale of razor-edged copper leaves",
+  "colours": [
+   "copper",
+   "russet",
+   "smooth grey"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "who": "A hazel dryad who points a forked rod and looses one heavy green bolt.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "hunk",
+  "look": "Many straight hazel stems fused into a broad-shouldered man, glossy brown bark, blunt face in the wood, beard of yellow catkins, bushy round-leaved crown",
+  "expression": "steady, one eye shut",
+  "clothes": "Ruffled green hazel leaves and nut clusters growing around the hips",
+  "weapon": "forked hazel rod glowing green at the tips",
+  "colours": [
+   "hazel brown",
+   "leaf green",
+   "catkin yellow"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "who": "A snowdrop dryad who gathers winter chill in her blossom wand and throws one frost lance.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "slender",
+  "look": "Slender, bowed woman of pale green stem flesh, frost along every edge, fine-boned adult face beneath three drooping white petals, ice-blue eyes, bulb-and-root feet",
+  "expression": "cold, distant look",
+  "clothes": "Long white petals with green-marked tips folded over the chest and drooping around the hips",
+  "weapon": "drooping snowdrop wand forming an ice lance",
+  "colours": [
+   "snow white",
+   "pale green",
+   "ice blue"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "who": "A stalking giant sundew that focuses sunlight through one great dewdrop into a scorching beam.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-high sundew on thin creeping roots, green paddle leaves bristling with red dew-tipped hairs, one long neck curling around a huge amber dewdrop",
+  "expression": "dewdrop fixed like an eye",
+  "clothes": "",
+  "weapon": "scorching beam from its great dewdrop, sticky hairs",
+  "colours": [
+   "sundew red",
+   "amber",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "who": "A tiger lily alraune who draws glowing pollen into a spear and hurls it.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "alraune",
+  "body": "athletic",
+  "look": "Taut figure of black-spotted orange petal flesh rising from a giant open lily, fierce face, mane of curled-back petals, long pollen-tipped stamens arching behind",
+  "expression": "fierce, teeth bared",
+  "clothes": "Tight spotted orange petals over the chest, great curling lily petals flaring from the hips",
+  "weapon": "long spear of glowing orange pollen",
+  "colours": [
+   "tiger orange",
+   "spot black",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "who": "A mistletoe dryad lord who fells champions with one enchanted, gold-glowing mistletoe dart.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "slender",
+  "look": "Slim figure of forked pale green twigs growing from a gnarled oak bough, smooth narrow wooden face, antler-like crown of white berries, gold sap eyes",
+  "expression": "calm, deadly focus",
+  "clothes": "Paired mistletoe leaves and white berries thick around the hips",
+  "weapon": "slim mistletoe dart glowing gold above twig fingers",
+  "colours": [
+   "pale green",
+   "pearl white",
+   "gold"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "who": "A black dahlia alraune whose closing petals gather power for one dark crimson bolt.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "alraune",
+  "body": "curvy",
+  "look": "Wine-black petal-flesh figure rising from a huge open dahlia, no legs, face set in a perfect ring of pointed petals, glowing crimson eyes",
+  "expression": "cold, disdainful stare",
+  "clothes": "Tight-folded black-red petals over chest and hips, merging into the great bloom below",
+  "weapon": "crimson bolt swelling between two closing petal hands",
+  "colours": [
+   "dahlia black",
+   "crimson bloom",
+   "dark green"
+  ]
+ },
+ {
+  "id": "summoner-normal-a",
+  "who": "A sagging, thorn-ribbed milkweed pod that splits open and spills out crawling, hook-legged seedlings.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-sized grey-green warty pod slumped on short root legs, thorny ribs, long split seam spilling white silk and flat brown hook-legged seedlings",
+  "expression": "seam gaping wide",
+  "clothes": "",
+  "weapon": "swarming hook-legged seedlings and thorny husk",
+  "colours": [
+   "grey green",
+   "silk white",
+   "seed brown"
+  ]
+ },
+ {
+  "id": "summoner-normal-b",
+  "who": "A novice druid who sows handfuls of seed that spring up as little bramble beasts.",
+  "member": "druids",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Living grown woman with a soft-featured face, fair freckled skin, messy chestnut braid, brown eyes, soil-smudged cheek and hands",
+  "expression": "nervous, biting her lip",
+  "clothes": "Short woven green robe loose off one shoulder, undyed linen sash hung with bulging seed pouches, bare legs, bark sandals",
+  "weapon": "glowing seeds and small snarling bramble beasts",
+  "colours": [
+   "leaf green",
+   "undyed linen",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "summoner-elite-a",
+  "who": "A grapevine dryad who beckons great grasping vine arms out of the soil to fight.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "hunk",
+  "look": "Broad torso of twisted old vine trunks, shaggy peeling bark, handsome carved face, purple grape clusters for hair and beard, curling tendril fingers, root feet",
+  "expression": "smouldering, heavy-lidded menace",
+  "clothes": "Broad green vine leaves and hanging grapes around the hips",
+  "weapon": "huge grasping vine arms rising from soil",
+  "colours": [
+   "grape purple",
+   "vine green",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "summoner-elite-b",
+  "who": "A strawberry alraune who sends out creeping runners that sprout into biting berry plants.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "alraune",
+  "body": "thick",
+  "look": "Plump glossy red berry-flesh figure pitted with golden seeds, rising from a wide leafy crown, long red runners for legs, white blossoms around her face",
+  "expression": "greedy, hungry stare",
+  "clothes": "Ruff of green sepals over the chest, white blossoms and toothed leaves around the hips",
+  "weapon": "creeping runners bearing fanged, snapping strawberries",
+  "colours": [
+   "strawberry red",
+   "blossom white",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "summoner-boss-a",
+  "who": "An enormous crawling aspen root mass that raises pale trunk walkers marked with staring eyes.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-sized knot of crawling white roots crowned with a grove of slim pale trunks, black eye-shaped marks everywhere, trembling gold leaves",
+  "expression": "countless unblinking eyes",
+  "clothes": "",
+  "weapon": "heaving roots and pale, eye-marked trunk walkers",
+  "colours": [
+   "aspen white",
+   "eye black",
+   "trembling gold"
+  ]
+ },
+ {
+  "id": "summoner-boss-b",
+  "who": "A pomegranate dryad queen who scatters glowing seeds that grow into red husk warriors.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "voluptuous",
+  "look": "Full figure of leathery red rind on twisted trunk legs, belly split over glowing ruby seeds, proud rind face, jagged pomegranate crest for a crown",
+  "expression": "commanding, heavy-lidded stare",
+  "clothes": "Curling husks of thick red rind over the chest, scarlet crumpled blossoms massed around the hips",
+  "weapon": "glowing ruby seeds and red husk warriors",
+  "colours": [
+   "pomegranate red",
+   "ruby",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "A little waddling aloe that squeezes cool glowing gel over wounded plants to close cuts.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Knee-high rosette of plump toothed leaves on stubby roots, two dark bead eyes between them, coral flower spike on top, dripping lime gel",
+  "expression": "grumpy, busy squint",
+  "clothes": "",
+  "weapon": "dripping glowing gel and small toothed leaves",
+  "colours": [
+   "aloe green",
+   "clear lime",
+   "coral"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "A daisy dryad who twirls her long-stemmed bloom and rings allies with glowing petal shields.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "slender",
+  "look": "Thin figure of braided green stems, adult face in the yellow heart of a giant daisy, long white petals all around it, white thread-root feet",
+  "expression": "bright, determined look",
+  "clothes": "Small overlapping daisies across the chest, skirt of long white petals growing from the hips",
+  "weapon": "long green stem topped with a giant daisy",
+  "colours": [
+   "daisy white",
+   "pollen yellow",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "An arching lily-of-the-valley walker whose glowing bells ring out shields for its allies.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall arching stem like a shepherd's crook, rows of head-sized white bells glowing soft gold, two broad cloak-like leaves, creeping white roots",
+  "expression": "bowed, solemn stillness",
+  "clothes": "",
+  "weapon": "ringing golden bells and broad sweeping leaves",
+  "colours": [
+   "bell white",
+   "deep green",
+   "soft gold"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "A wild druid who pours enchanted rainwater from a bowl, growing hard bark over allies.",
+  "member": "druids",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Living woman with a calm broad-featured face, dark brown skin, long black locs threaded with small ferns, brown eyes, blue raindrop face paint",
+  "expression": "composed, lips parted chanting",
+  "clothes": "Sleeveless woven yellow robe, deep neckline and thigh-high side slits, shawl of green fern fronds, plaited grass belt",
+  "weapon": "wide wooden bowl of glowing blue rainwater",
+  "colours": [
+   "pollen yellow",
+   "fern green",
+   "rain blue"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "A linden dryad patriarch who shelters his whole grove beneath spreading boughs of golden light.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "mature",
+  "look": "Towering grey linden trunk shaped like a broad old man, wide leafy boughs spreading from his shoulders, deep-furrowed face, long beard of honey-gold blossom",
+  "expression": "grave, fatherly frown",
+  "clothes": "Heart-shaped green leaves hanging thick from the hips",
+  "weapon": "spreading shoulder boughs shedding golden light",
+  "colours": [
+   "linden green",
+   "honey gold",
+   "grey bark"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "A peach dryad matriarch who tosses allies glowing fruit that mends and hardens their bodies.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "thick",
+  "look": "Wide-hipped figure of dark ringed peach wood oozing amber gum, handsome lined bark face, high crown of pink-blossomed branches bent with ripe fruit",
+  "expression": "stern, protective look",
+  "clothes": "Dense pink blossom across the chest, long narrow leaves layered around the hips",
+  "weapon": "glowing golden peaches in both branch hands",
+  "colours": [
+   "peach",
+   "petal pink",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "A knee-high mandrake with a wrinkled old face that croaks curses which smoulder on skin.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Knee-high forked tan root with hairy rootlet limbs, wrinkled ancient face, sunken eyes, wide toothless mouth, leafy topknot with violet flowers",
+  "expression": "sour, croaking scowl",
+  "clothes": "",
+  "weapon": "croaked curses in smouldering violet puffs",
+  "colours": [
+   "root tan",
+   "leaf green",
+   "flower violet"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "A poison sumac dryad who marks foes from afar with blistering, glowing red leaf prints.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "athletic",
+  "look": "Wiry figure of speckled grey sumac stems, bark cracked over venom-green sap, sharp angular wooden face, swept mane of scarlet leaflets, leaf-shaped hands",
+  "expression": "spiteful glare",
+  "clothes": "Pointed red leaflets across the chest, feathered red and green sumac leaves from the hips",
+  "weapon": "glowing red leaf prints flung from her palms",
+  "colours": [
+   "sumac red",
+   "venom green",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "A henbane dryad shaman who shakes his own dry seedpods, setting fevers burning in foes.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "lean",
+  "look": "Gaunt stooped figure of sticky, hairy green stalks, hollow face deep inside a sickly yellow purple-veined bloom, black pit eyes, rows of seedpods down his spine",
+  "expression": "feverish, trance-wide eyes",
+  "clothes": "Ragged, drooping dull green leaves around the hips",
+  "weapon": "long stalk arm rattling with dry seedpods",
+  "colours": [
+   "sickly yellow",
+   "vein purple",
+   "dull green"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "A water hemlock alraune witch who curses from beneath her white flower parasol, dripping pale fire.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "alraune",
+  "body": "slender",
+  "look": "Willowy hollow-stemmed green figure blotched purple, rising from a pale swollen bulb trailing wet roots, wide white flower umbel arching from her back overhead",
+  "expression": "wistful, chilling gaze",
+  "clothes": "Lacy clusters of tiny white florets grown solid over chest and hips",
+  "weapon": "overhead white flower umbel dripping pale fire",
+  "colours": [
+   "lace white",
+   "spotted purple",
+   "hemlock green"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "A towering bloodwood dryad high shaman whose flung red resin sticks to foes, marks them and burns.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "bara",
+  "look": "Massive smoke-grey trunk body, cracked bark welling glowing red resin, heavy-jawed carved face, flat umbrella crown of upswept branches and stiff leaves, thick root feet",
+  "expression": "solemn, merciless stare",
+  "clothes": "Stiff sword-shaped green leaves hanging from the hips",
+  "weapon": "burning red resin welling from huge bark hands",
+  "colours": [
+   "resin red",
+   "smoke grey",
+   "deep green"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "A blackthorn dryad witch queen who fixes glowing curses on foes with long black thorns.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "voluptuous",
+  "look": "Hourglass figure of tangled blue-black branches, long thorns down arms and spine, severe polished blackwood face, high thorn crown, glowing sloe-blue eyes",
+  "expression": "cruel, thin smile",
+  "clothes": "Drifts of small white blossom over the chest, sloe berries and black twigs woven around the hips",
+  "weapon": "long black finger thorns glowing blue",
+  "colours": [
+   "thorn black",
+   "sloe blue",
+   "blossom white"
+  ]
+ },
+ {
+  "id": "paladin-normal-a",
+  "who": "A willow dryad who stands before allies with a bark shield and eases their wounds.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "bara",
+  "look": "Thick-set pollard willow trunk with heavy limbs, deep-ridged brown bark, gentle broad face in the wood, long trailing curtain of silver-green leaves from his head",
+  "expression": "calm, watchful resolve",
+  "clothes": "Trailing willow fronds hanging thick around the hips",
+  "weapon": "willow-bark shield grown from forearm, knotted root fist",
+  "colours": [
+   "willow green",
+   "withy brown",
+   "silver"
+  ]
+ },
+ {
+  "id": "paladin-normal-b",
+  "who": "A marigold dryad whose round blossom shield stops blows and shines healing light on allies.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "athletic",
+  "look": "Sturdy figure of ribbed green stalks, strong-chinned face in the heart of a dense ruffled orange bloom, yellow pollen eyes, clumped root feet",
+  "expression": "defiant, jaw set",
+  "clothes": "Tight-layered orange petals over the chest, overlapping feathery green leaves around the hips",
+  "weapon": "round glowing marigold shield and short thorn blade",
+  "colours": [
+   "marigold orange",
+   "pollen yellow",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "paladin-elite-a",
+  "who": "A broad mossy sycamore treant that shelters allies in its hollow and drips healing sap.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Barrel-wide treant three men high, peeling cream and brown patchwork bark, deep belly hollow glowing amber, mossy shoulders, small eye-knots",
+  "expression": "patient, unmoved stare",
+  "clothes": "",
+  "weapon": "broad branch arms and glowing healing sap",
+  "colours": [
+   "mottled cream",
+   "moss green",
+   "sap amber"
+  ]
+ },
+ {
+  "id": "paladin-elite-b",
+  "who": "A magnolia dryad who leads the line with a blossoming mace that heals allies.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "curvy",
+  "look": "Smooth silver-grey magnolia trunk in a proud womanly shape, oval face framed by one enormous waxy white bloom, fuzzy buds along branching arms, root feet",
+  "expression": "proud, level gaze",
+  "clothes": "Thick pink-flushed white petals grown like plates over chest and shoulders, glossy green leaves around the hips",
+  "weapon": "branch arm ending in a glowing magnolia mace",
+  "colours": [
+   "magnolia white",
+   "blush pink",
+   "glossy green"
+  ]
+ },
+ {
+  "id": "paladin-boss-a",
+  "who": "A golden laurel dryad champion who raises his flowering warhammer and mends the whole line.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "hunk",
+  "look": "Heroic figure of braided laurel trunks, bark split over glowing gold sap, strong carved face with a deep axe scar, dense crown of golden leaves",
+  "expression": "fearless battle shout",
+  "clothes": "Overlapping dark green laurel leaves around the hips, trailing down the back",
+  "weapon": "great root-wood warhammer flowering with golden laurel",
+  "colours": [
+   "laurel gold",
+   "deep green",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "paladin-boss-b",
+  "who": "A great cherry treant, forever in bloom, that takes every blow and showers healing petals.",
+  "member": "walking plants",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Giant old cherry tree walking on thick roots, glossy dark bark crossed with axe scars, solemn knotted face, vast glowing cloud of pink blossom",
+  "expression": "sorrowful, unyielding",
+  "clothes": "",
+  "weapon": "massive scarred boughs and showers of glowing petals",
+  "colours": [
+   "petal pink",
+   "dark cherry bark",
+   "soft white"
+  ]
+ },
+ {
+  "id": "animal-master-normal-a",
+  "who": "A wild druid who whistles his tusked wild boar into the charge and follows with a staff.",
+  "member": "druids",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Living man with a handsome broad face, dark brown skin, short black twists, neat beard, amber-brown eyes, ivory tusk-shaped paint along the jaw",
+  "expression": "sharp whistle, brows down",
+  "clothes": "Woven green robe tied down around the waist, bare chest, leafy vine bandolier, boar-tusk pendant, leather sandals",
+  "weapon": "stout wooden staff and a bristling tusked boar",
+  "colours": [
+   "leaf green",
+   "boar brown",
+   "ivory"
+  ]
+ },
+ {
+  "id": "animal-master-normal-b",
+  "who": "A clover alraune who sends angry bumblebees streaming out of her blossoms at foes.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "alraune",
+  "body": "curvy",
+  "look": "Soft green stem-flesh figure rising from a mound of giant three-part clover leaves, sharp-browed adult face under a huge round pink clover head, bees crawling out",
+  "expression": "annoyed, narrowed eyes",
+  "clothes": "Fluffy pink clover florets over the chest, pale-chevroned clover leaves around the hips",
+  "weapon": "swarm of fat, angry bumblebees",
+  "colours": [
+   "clover pink",
+   "leaf green",
+   "bee yellow"
+  ]
+ },
+ {
+  "id": "animal-master-elite-a",
+  "who": "A shaggy juniper dryad who fights beside a huge brown bear fed on his berries.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "bear",
+  "look": "Squat, wide-bellied figure of twisted juniper trunk, shredding red-brown bark like fur, blunt knotted face, bushy beard and shoulders of prickly green sprigs with blue berries",
+  "expression": "low, rumbling snarl",
+  "clothes": "Shaggy strips of bark and juniper sprigs around the hips",
+  "weapon": "knotty club-shaped branch arm and a huge brown bear",
+  "colours": [
+   "juniper green",
+   "berry blue",
+   "bear brown"
+  ]
+ },
+ {
+  "id": "animal-master-elite-b",
+  "who": "A honeysuckle dryad who directs a darting flock of needle-beaked hummingbirds at enemy eyes.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "dryad",
+  "body": "slender",
+  "look": "Lithe figure of spiralling woody vines with gaps showing through, narrow foxlike face of pale wood, long cascade of coral trumpet blossoms, curling tendril fingers",
+  "expression": "sly sidelong glance",
+  "clothes": "Coral trumpet flowers clustered over the chest, twining leafy vines around the hips",
+  "weapon": "darting flock of jewel-green, needle-beaked hummingbirds",
+  "colours": [
+   "honeysuckle coral",
+   "jewel green",
+   "cream yellow"
+  ]
+ },
+ {
+  "id": "animal-master-boss-a",
+  "who": "A rowan dryad lord who commands a gigantic elk with moss-hung antlers to trample foes.",
+  "member": "dryads and alraune",
+  "sex": "man",
+  "people": "dryad",
+  "body": "bara",
+  "look": "Huge-shouldered figure of silver rowan trunk banded with dark lines, stern chiselled bark face, branching crown heavy with scarlet berries, moss-covered arms, spreading root feet",
+  "expression": "lordly, unblinking stare",
+  "clothes": "Feathery rowan leaves and hanging moss around the hips",
+  "weapon": "rowan-wood spear and a gigantic moss-antlered elk",
+  "colours": [
+   "rowan red",
+   "moss green",
+   "silver bark"
+  ]
+ },
+ {
+  "id": "animal-master-boss-b",
+  "who": "An orchid alraune queen who sends the enormous green python around her shoulders to crush foes.",
+  "member": "dryads and alraune",
+  "sex": "woman",
+  "people": "alraune",
+  "body": "voluptuous",
+  "look": "Mauve petal-flesh figure spotted purple, rising from a giant orchid's lip, thick grey air-roots trailing instead of legs, face framed by five broad orchid petals",
+  "expression": "sultry, predatory stare",
+  "clothes": "Spotted purple orchid petals curled over the chest, frilled pink petals around the hips",
+  "weapon": "enormous green python coiled around her shoulders",
+  "colours": [
+   "orchid purple",
+   "python green",
+   "petal pink"
+  ]
+ }
+]

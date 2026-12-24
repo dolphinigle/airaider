@@ -1,0 +1,128 @@
+[
+ {
+  "id": "eldritch-balanced-fighter-normal-b",
+  "idle": "peers over his shield, feelers tasting the blade",
+  "hurt": "breastplate splits wider, eyes squeezing shut",
+  "debuffed": "shield arm sags, eyes rolling separate ways",
+  "cry": "salutes with his sword, feelers bursting upward",
+  "blow": "shoves shield aside, stabs straight through the gap",
+  "defeated": "empty split armour, growths shrivelled around the shield"
+ },
+ {
+  "id": "eldritch-balanced-fighter-boss-b",
+  "idle": "sways like a moored ship, sharpening cutlasses together",
+  "hurt": "mast spine cracks, timber and sailors shaken loose",
+  "debuffed": "lists sideways, arms dangling, faces seasick",
+  "cry": "captain raises his hat, all blades lift",
+  "blow": "crashes down like surf, every blade hacking",
+  "defeated": "a beached wreck, captain's hat on top"
+ },
+ {
+  "id": "eldritch-sniper-elite-b",
+  "idle": "sweeps a thin beam slowly across the ground",
+  "hurt": "lamp glass cracks, long neck whips backward",
+  "debuffed": "props up his drooping lamp, light flickering",
+  "cry": "opens his coat, lamp flaring blindingly bright",
+  "blow": "narrows the lamp shutters, fires one searing beam",
+  "defeated": "folded in his oilskin, lamp dark and smoking"
+ },
+ {
+  "id": "eldritch-heavyweight-normal-b",
+  "idle": "hunches over the anchor, chewing its rope",
+  "hurt": "hammer head knocked sideways, net ripping, barnacles flying",
+  "debuffed": "leans on the upright anchor, tail limp",
+  "cry": "beats the anchor with an iron ring",
+  "blow": "spins with his tail, anchor sweeping knee-low",
+  "defeated": "belly down like a stranded shark, pinned under anchor"
+ },
+ {
+  "id": "eldritch-thrower-boss-b",
+  "idle": "turns one halo slowly around a long finger",
+  "hurt": "mitre flies off, feelers snapping shut over the eye",
+  "debuffed": "halos wobble low, feelers wilting over his chest",
+  "cry": "blesses the squad, head flower opening wide",
+  "blow": "unfolds one jointed arm, sends a halo skimming",
+  "defeated": "vestments spread flat, dulled halos ringed around them"
+ },
+ {
+  "id": "eldritch-witch-shaman-boss-a",
+  "idle": "writes a burning name in the air",
+  "hurt": "robe rips, star signs scattering off his skin",
+  "debuffed": "paws at dimming signs, hooded eyes half closed",
+  "cry": "points at the sky, howling down the stars",
+  "blow": "crushes a written name, gold fire bursting forward",
+  "defeated": "curled on his side, skin blank, signs burnt out"
+ },
+ {
+  "id": "plants-shooter-elite-a",
+  "idle": "sways on its coils, one thorn on its tongue",
+  "hurt": "hood tears, coils jerking into a knot",
+  "debuffed": "hood folded shut, thorns dribbling from the mouth",
+  "cry": "flares its hood, pale windows blazing",
+  "blow": "snaps its neck forward, spitting thorns in a line",
+  "defeated": "limp uncoiled stem, hood flat like a dropped glove"
+ },
+ {
+  "id": "plants-balanced-fighter-boss-a",
+  "idle": "paws up turf, acorns swinging in his antlers",
+  "hurt": "an antler bough splinters, leaves and sap spraying",
+  "debuffed": "leaves browning and falling, antlers dragging his head down",
+  "cry": "rears against the sky, bellowing, acorns raining",
+  "blow": "hooks low with his antlers, tosses upward",
+  "defeated": "a fallen hollow trunk, one acorn sprouting beside it"
+ },
+ {
+  "id": "plants-hexer-elite-b",
+  "idle": "hovers, blossom chains combing the ground",
+  "hurt": "canopy dents inward, petals bursting loose",
+  "debuffed": "tilts and sinks, its own chains tangled",
+  "cry": "spins its canopy, chains rising in a wheel",
+  "blow": "drapes heavy blossoms over a foe, pulls down",
+  "defeated": "a collapsed canopy over faded, scattered petals"
+ },
+ {
+  "id": "plants-berserker-normal-a",
+  "idle": "scuttles on the spot, drooling nectar, jaws twitching",
+  "hurt": "jaw bent backward, long teeth snapping off",
+  "debuffed": "trap hangs half shut, root legs buckling",
+  "cry": "claps its jaws rapidly, shaking its whole stem",
+  "blow": "pounces, clamps its trap shut, wrenches sideways",
+  "defeated": "on its back, roots curled, jaws open"
+ },
+ {
+  "id": "ensorcelled-thralls-berserker-elite-a",
+  "idle": "hangs slack from his tattoos, chains scraping",
+  "hurt": "folds around the blow, chest strap snapping",
+  "debuffed": "tattoos fade, shackles drag his wrists down",
+  "cry": "arches in silence, carp leaping off his skin",
+  "blow": "yanked round by one arm, chains lashing after",
+  "defeated": "face down in his chains, tattoos plain ink"
+ },
+ {
+  "id": "ensorcelled-thralls-balanced-fighter-boss-b",
+  "idle": "hovers on tiptoe, glaive resting along her arms",
+  "hurt": "skirt tears, hairpin slipping, smile unchanged",
+  "debuffed": "sinks onto flat feet, script halo stuttering",
+  "cry": "bows to an empty court, hair rising",
+  "blow": "pirouettes past, drawing the glaive through a full circle",
+  "defeated": "asleep on her spread hair, glaive laid beside her"
+ },
+ {
+  "id": "ensorcelled-thralls-guardian-boss-a",
+  "idle": "stands braced behind one manacle, head lolling",
+  "hurt": "skids back on his heels, manacle dented",
+  "debuffed": "sits down heavily, manacles too heavy to lift",
+  "cry": "clangs manacles like gongs, mane shaking",
+  "blow": "rams forward behind both manacles, like closing gates",
+  "defeated": "slumped kneeling between his planted manacles, eyes closed"
+ },
+ {
+  "id": "ensorcelled-thralls-single-target-wizard-normal-b",
+  "idle": "breathes mist onto the icicle, growing its point",
+  "hurt": "frost cracks across her, bandeau strap snapping",
+  "debuffed": "shivers, hugging herself, her icicle dripping away",
+  "cry": "exhales a blizzard, ice spreading from bare feet",
+  "blow": "tips one finger, the great icicle shoots off",
+  "defeated": "lies stiff under frost, icicle shattered around her"
+ }
+]

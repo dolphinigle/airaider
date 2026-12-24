@@ -5,7 +5,7 @@ H = os.path.dirname(os.path.abspath(__file__)); O = '/mnt/work/airaider-splash/p
 N = H + '/numbers.json'; num = json.load(open(N)) if os.path.exists(N) else {}   # a picture keeps its file number
 for i in R: num.setdefault(i, next(k for k in range(999) if k not in num.values()))
 json.dump(num, open(N, 'w'), indent=1); TY = [t['name'] for t in json.load(open(H + '/../../../docs/design/enemy-concepts-data.json'))['types']]
-FIRST = ['Gargoyles', 'Plants', 'Eldritch', 'Ensorcelled thralls', 'Spirits', 'Golems', 'Beasts']; fa = lambda i: R[i]['concept']['faction']; order = sorted(R, key=lambda i: (FIRST.index(fa(i)) if fa(i) in FIRST else 99, TY.index(fa(i)), R[i]['round'] != 'pilot-kinds', num[i])); D = []; strip = Image.new('RGB', (160 * len(order), 160))
+FIRST = ['Eldritch', 'Plants', 'Ensorcelled thralls']; fa = lambda i: R[i]['concept']['faction']; order = sorted(R, key=lambda i: (FIRST.index(fa(i)) if fa(i) in FIRST else 99, TY.index(fa(i)), R[i]['round'] != 'pilot-again', num[i])); D = []; strip = Image.new('RGB', (160 * len(order), 160))
 for p, i in enumerate(order):
     j = num[i]
     for k, q in (('splash', 's'), ('sheet', 'a')):

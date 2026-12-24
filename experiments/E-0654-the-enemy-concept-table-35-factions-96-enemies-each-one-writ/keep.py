@@ -4,7 +4,7 @@ H = os.path.dirname(os.path.abspath(__file__)); P = '/mnt/work/airaider-splash/p
 NO = {('pilot', 'Ghosts'), ('pilot', 'Zombies'), ('pilot-dead', 'Zombies'), ('pilot', 'Gargoyles'), ('pilot', 'Eldritch'), ('pilot-types', 'Plants'), ('pilot-types', 'Golems')}   # turned down by the designer
 def rows():
     o = {}
-    for d in ('pilot', 'pilot-dead', 'pilot-types', 'pilot-kinds'):
+    for d in ('pilot', 'pilot-dead', 'pilot-types', 'pilot-kinds', 'pilot-again'):
         T = {k: {x['id']: x for x in json.load(open(f'{H}/{d}/table/{k}.json'))} for k in ('concept', 'splash', 'sprite', 'art')}
         for i, x in T['concept'].items():
             if (d, x['faction']) in NO: continue

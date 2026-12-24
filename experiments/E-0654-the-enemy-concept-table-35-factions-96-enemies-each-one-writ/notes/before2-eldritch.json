@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "Drowned royal guard who roots his tentacles to the ground and holds behind a giant clam shell.",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "bara",
+  "look": "Teal-scaled giant torso rising from a skirt of thick anchoring tentacles, flat noseless fish face, crown of short pallid tentacles, black eyes, flaring gills.",
+  "expression": "stony, unblinking stare",
+  "clothes": "White shell pauldrons crusted with coral, a wet cord harness over the bare scaled chest, a tattered purple sash at the hips.",
+  "weapon": "giant ridged clam shell shield, coral mace",
+  "colours": [
+   "abyss teal",
+   "pallid flesh",
+   "shell white"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "Shell-armoured deep one who catches blades in two huge spined claws grown from her own arms.",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "thick",
+  "look": "Crimson-shelled woman above six arched crab legs, arms ending in huge spined claws, narrow plated face, four amber eyes, fan of red spines.",
+  "expression": "cold, daring glare",
+  "clothes": "Close breastplate of polished black shell edged in old gold, strings of black pearls, wet teal veils hanging from the hips.",
+  "weapon": "two huge spined crab claws",
+  "colours": [
+   "crab red",
+   "abyss teal",
+   "old bronze"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "Floating nautilus horror that seals any gap with its shell and crushes whoever comes close.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-sized spiral shell of black pearl veined with gold light, hovering, a ring of slit eyes around its mouth, long magenta tentacles sweeping down.",
+  "expression": "cold, ancient stare",
+  "clothes": "",
+  "weapon": "gripping tentacles, black beak, massive shell",
+  "colours": [
+   "bruise magenta",
+   "ivory",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "Winged wall of eyes that folds shut against blows, then opens to blaze them back.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Six vast wings of slate-purple flesh, twice man-high, folded together like a shield, every feather a heavy eyelid, some open on blazing gold eyes.",
+  "expression": "countless slow, baleful glares",
+  "clothes": "",
+  "weapon": "blazing golden glare, crushing flesh wings",
+  "colours": [
+   "slate purple",
+   "pallid flesh",
+   "star gold"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "Ancient keeper of the sunken temple who bars the way with its bronze gate and a mace.",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "musclegut",
+  "look": "Mountainous dark teal body on a mass of octopus tentacles, whale-broad head, beard of gold-ringed tentacles, tall spined crest, six lamp-gold eyes.",
+  "expression": "grave, immovable calm",
+  "clothes": "Verdigris bronze collar and harness across bare chest and heavy belly, looped gold chains, a long torn purple temple cloth at the waist.",
+  "weapon": "embossed bronze temple gate as shield, flanged mace",
+  "colours": [
+   "verdigris",
+   "star gold",
+   "dark teal"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "Living gateway of braided tentacles that strides forward and swallows every blow into its starry void.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tower-high pointed arch of braided purple tentacles, crowned with a halo of gold eyes, walking on writhing roots, its opening full of stars.",
+  "expression": "faceless, yawning silence",
+  "clothes": "",
+  "weapon": "lashing braid ends, pulling starry void",
+  "colours": [
+   "deep purple",
+   "midnight blue",
+   "star gold"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "who": "Stonefish-skinned brute who swings a black idol of his drowned god in slow, crushing arcs.",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "musclegut",
+  "look": "Craggy brown-violet hide bristling with venom spines, huge hunched shoulders, wide jaw of needle teeth, sunken yellow lamp eyes, thick eel tail below.",
+  "expression": "sullen, bared needle teeth",
+  "clothes": "Wide verdigris bronze belt under the bare belly, rusted ship's chain across one shoulder, wet purple wrappings around both forearms.",
+  "weapon": "many-eyed black stone idol on a long shaft",
+  "colours": [
+   "mottled brown",
+   "idol green",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "who": "Hammerhead deep one who rises on her shark's tail and brings down a huge basalt maul.",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "thick",
+  "look": "Storm-grey sharkskin woman with a wide hammer-shaped head, pale eyes at its ends, rows of teeth, tall back fin, heavy shark tail below.",
+  "expression": "blank, predatory focus",
+  "clothes": "Tight wet black wrappings around the chest, a girdle of shark teeth and gold rings, bronze bands on both upper arms.",
+  "weapon": "long maul with glowing-runed black basalt head",
+  "colours": [
+   "stone grey",
+   "pallid flesh",
+   "sea green"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "who": "Towering faceless horror whose one colossal tentacle rises slowly and falls like a mountain.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Robe-like tower of folded magenta flesh, three men high, faceless hood of skin, one colossal tentacle arching overhead, tipped with spiked black bone.",
+  "expression": "faceless, bowed menace",
+  "clothes": "",
+  "weapon": "colossal tentacle tipped with spiked bone",
+  "colours": [
+   "bruise magenta",
+   "bone white",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "who": "Eyeless long-necked horror that swings its crowned bone skull down on whatever it hears.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Glass-pale flesh over glowing blue veins, serpentine neck longer than its body, eyeless wedge skull crowned with bone spires, four back-bent stalking legs.",
+  "expression": "head tilted, listening",
+  "clothes": "",
+  "weapon": "massive spired skull swung on its neck",
+  "colours": [
+   "pallid flesh",
+   "vein blue",
+   "bone white"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "who": "Mountainous sleeper from the sea floor, now awake, that flattens whole ranks beneath its fists.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tower-high colossus of cracked abyssal hide, molten gold light in the cracks, ragged fin wings, curtain of face tentacles, six burning eyes.",
+  "expression": "ancient, smouldering wrath",
+  "clothes": "",
+  "weapon": "two cart-sized, stone-crusted fists",
+  "colours": [
+   "abyss teal",
+   "black green",
+   "ember gold"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "who": "Royal executioner of the trench who rises above the condemned and beheads with a giant crescent blade.",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "athletic",
+  "look": "Black-scaled woman on a towering oarfish tail, pallid gill-slit face without a nose, long scarlet fin crest streaming behind, blank silver eyes.",
+  "expression": "cold, patient judgement",
+  "clothes": "Sheer wet black veil over the crest, broad gold collar, tight black chest wrappings, gold rings spaced down the long tail.",
+  "weapon": "huge two-handed crescent blade of black shell",
+  "colours": [
+   "ink black",
+   "pallid flesh",
+   "star gold"
+  ]
+ },
+ {
+  "id": "rogue-normal-a",
+  "who": "Eel-bodied killer who pours between shields and slashes with two red coral knives.",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "lean",
+  "look": "Slick black eel body from the waist down, lean olive-bellied torso, long gulper jaw of needle teeth, ribbon fin glowing red, pinprick eyes.",
+  "expression": "jaw hanging, hungry",
+  "clothes": "Thin black straps crossed over the bare chest holding spare knives, a red cord at the throat, a torn olive hip cloth.",
+  "weapon": "two curved red coral knives",
+  "colours": [
+   "eel black",
+   "coral red",
+   "olive"
+  ]
+ },
+ {
+  "id": "rogue-normal-b",
+  "who": "Lionfish deep one who flares her fins, stabs with venomous spines, and is gone.",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "slender",
+  "look": "Russet and cream banded scales, vast fans of venom spines spreading from back and arms, sharp finned face, violet slit eyes, trailing striped tail.",
+  "expression": "haughty, narrowed eyes",
+  "clothes": "Wet cream silk bound tightly across the chest, a thin gold chain at the waist, sheer violet ribbons trailing from both wrists.",
+  "weapon": "two long venom-spine daggers",
+  "colours": [
+   "russet red",
+   "cream",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "rogue-elite-a",
+  "who": "Paper-thin ray horror that glides along the ground like shadow, then rears up full of mouths.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Sail-wide ray of velvet violet, thin as a shadow, rippling edges lit with gold points, pallid underside opening in spirals of hooked mouths, whip tail.",
+  "expression": "many mouths gaping",
+  "clothes": "",
+  "weapon": "hooked mouths, smothering wings, whip tail",
+  "colours": [
+   "shadow violet",
+   "pallid flesh",
+   "raw pink"
+  ]
+ },
+ {
+  "id": "rogue-elite-b",
+  "who": "Splintered glassy horror that turns edge-on to vanish, then unfolds behind its prey with needle fingers.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall folding planes of ice-violet glass, limbs bent one joint too many, shards circling a narrow black head split by one magenta eye.",
+  "expression": "blank, tilted stare",
+  "clothes": "",
+  "weapon": "arm-long black needle fingers",
+  "colours": [
+   "ice violet",
+   "black",
+   "bruise magenta"
+  ]
+ },
+ {
+  "id": "rogue-boss-a",
+  "who": "Vast half-seen stalker whose gold eyes open in empty air before eight hooked limbs close in.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wagon-sized body of rippling teal glass, half faded from sight, eight immensely long hooked limbs arched like a cage, two burning gold eyes.",
+  "expression": "fixed, patient hunger",
+  "clothes": "",
+  "weapon": "eight long limbs lined with black hooks",
+  "colours": [
+   "wet slate",
+   "star gold",
+   "abyss teal"
+  ]
+ },
+ {
+  "id": "rogue-boss-b",
+  "who": "Most feared assassin of the drowned court, whose embrace and thin stiletto both carry death.",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "slender",
+  "look": "Golden octopus skin pulsing with bright blue rings, eight coiling tentacles below the waist, tentacle crown, smooth noseless face, slit-pupilled blue eyes.",
+  "expression": "faint, poisonous smile",
+  "clothes": "Sheer wet purple silk draped from one shoulder over a tight wrapped bodice, ropes of black pearls at throat, waist and wrists.",
+  "weapon": "thin stiletto dripping glowing blue venom",
+  "colours": [
+   "bright blue",
+   "sand yellow",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "who": "Viperfish soldier of the deep who hacks and thrusts in line with a hooked bone halberd.",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "hunk",
+  "look": "Midnight-blue scaled torso lined with glowing teal spots, viperfish head with fangs past the jaw, white lamp eyes, long finned serpent tail.",
+  "expression": "fangs bared, eyes fixed",
+  "clothes": "One pauldron of tarnished silver shell, wet black wrappings around both forearms, a ragged teal war sash knotted at the hips.",
+  "weapon": "long hooked halberd of carved bone",
+  "colours": [
+   "abyss teal",
+   "rotted cream",
+   "tar black"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "who": "Sail-finned duellist who fences with a swordfish bill and turns blows on a spiked shell buckler.",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "athletic",
+  "look": "Mirror-silver scales, towering cobalt sail fin from brow to tail, long sleek swordfish-like face, round black eyes, powerful forked tail held upright.",
+  "expression": "sharp, measuring look",
+  "clothes": "Fitted bodice of white fishbone laced over sea-green silk, a narrow gold girdle, long wet green ribbons tied at the elbows.",
+  "weapon": "swordfish-bill rapier, spiked shell buckler",
+  "colours": [
+   "silver blue",
+   "sea green",
+   "ivory"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "who": "Regal squid horror that lashes with two whip arms and cuts with two bone-bladed ones.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall spear-headed squid of glistening magenta, mantle fins spread like a cloak, huge white ring eyes, four long arms, skirt of coiling tentacles.",
+  "expression": "wide, lidless glare",
+  "clothes": "",
+  "weapon": "two whip tentacles, two bone-bladed arms",
+  "colours": [
+   "bruise magenta",
+   "deep purple",
+   "bone white"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "who": "Wheeling star horror that spins into the fight and strikes with every burning barbed limb.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Seven-pointed star of black flesh, taller than a man, limbs edged in gold barbs, central maw ringed in rows of teeth around white fire.",
+  "expression": "central maw blazing open",
+  "clothes": "",
+  "weapon": "seven barbed limbs, burning toothed maw",
+  "colours": [
+   "star gold",
+   "orange",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "who": "Undefeated champion of the drowned kingdom who meets all comers with a long coral glaive.",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "bara",
+  "look": "Violet and gold scaled warrior on a great sea serpent's tail, dragonfish face, sweeping coral-pink fin mane, gold lamp eyes, pale scars across the chest.",
+  "expression": "proud, lifted chin",
+  "clothes": "Ornate gold shell armour on one shoulder and arm, bare scarred chest, a royal purple sash streaming from a jewelled girdle.",
+  "weapon": "long glaive with coral-pink blade",
+  "colours": [
+   "star gold",
+   "royal purple",
+   "coral pink"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "who": "Corsair queen of the wrecks who fights with a cutlass and daggers gripped in her tentacle crown.",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "curvy",
+  "look": "Pale blue scaled woman above a storm of magenta tentacles, crown of six longer ones, gilled noseless face, needle teeth, burning magenta eyes.",
+  "expression": "wicked needle-toothed grin",
+  "clothes": "Drowned admiral's navy coat hanging open, tarnished gold braid crusted with barnacles, tight magenta silk across the chest, heavy gold chains at the hips.",
+  "weapon": "cutlass in hand, six daggers in tentacles",
+  "colours": [
+   "navy blue",
+   "tarnished gold",
+   "bruise magenta"
+  ]
+ },
+ {
+  "id": "sniper-normal-a",
+  "who": "Coiled serpent horror that steadies its long bone lance of a snout and spits one black pearl.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-long serpent of ribbed teal glass, coiled to strike, black pearls glowing in its throat, needle-straight bone snout, three pallid eyes in line.",
+  "expression": "three eyes narrowing",
+  "clothes": "",
+  "weapon": "bone snout spitting hard black pearls",
+  "colours": [
+   "murky teal",
+   "black",
+   "pallid flesh"
+  ]
+ },
+ {
+  "id": "sniper-normal-b",
+  "who": "Eyeless hovering horror that listens for one heartbeat, then looses a long bone needle.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Waist-high spiral of pallid flesh, floating, wide magenta frills spread like listening wings, dark needle-lined throat at its heart, grey feelers trailing.",
+  "expression": "eyeless, utterly still",
+  "clothes": "",
+  "weapon": "long bone needles shot from its throat",
+  "colours": [
+   "pallid flesh",
+   "bruise magenta",
+   "slate grey"
+  ]
+ },
+ {
+  "id": "sniper-elite-a",
+  "who": "Blind trench archer who feels ripples in the air and looses heavy whalebone arrows.",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "lean",
+  "look": "Glass-clear flesh over dark bones and a glowing blue heart, eyeless smooth fish head, floor-long pale feelers, ghostly ribbon-finned tail.",
+  "expression": "still, head tilted",
+  "clothes": "Charcoal eel-leather bracers to the elbow, a narrow quiver strap across the bare chest, a long torn grey veil at the hips.",
+  "weapon": "tall black bow, heavy whalebone arrows",
+  "colours": [
+   "pallid flesh",
+   "charcoal",
+   "pale blue"
+  ]
+ },
+ {
+  "id": "sniper-elite-b",
+  "who": "Dreaded wreck-siren whose crown lure gathers cold light and burns ships and men from afar.",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "athletic",
+  "look": "Soot-black anglerfish woman, tall arched brow stalk bearing a blazing gold orb, glass fangs, milk-white eyes, ragged fins, long tail of trailing filaments.",
+  "expression": "unblinking, taking aim",
+  "clothes": "Wet black silk crossed tightly over the chest, a torn lilac sash, a necklace of tarnished ship's gold and drowned sailors' rings.",
+  "weapon": "blazing brow orb, held crystal lens",
+  "colours": [
+   "polished brass",
+   "dusky lilac",
+   "soot black"
+  ]
+ },
+ {
+  "id": "sniper-boss-a",
+  "who": "Colossal gaunt horror that draws its own splayed ribs like a bow and looses one bone shaft.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-tall skeletal giant of storm-grey hide, ribs spread like vast wings and strung with glowing sinew, extra-jointed arms, long crowned skull, violet eye pits.",
+  "expression": "hollow, unwavering aim",
+  "clothes": "",
+  "weapon": "rib bow loosing spear-long bone shafts",
+  "colours": [
+   "storm grey",
+   "bone white",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "sniper-boss-b",
+  "who": "Blindfolded prophet who shoots a star-iron longbow at where her visions say you will stand.",
+  "member": "mad prophets",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "slender",
+  "look": "Moon-pale skin covered in glowing gold star tattoos, tall slender figure, fine-boned adult face, wild silver hair floating to her waist as if underwater.",
+  "expression": "rapt, parted lips",
+  "clothes": "Ragged midnight-blue robe sewn with gold stars, belted tight, open at both thighs, a silver blindfold embroidered with one eye, bare feet.",
+  "weapon": "star-iron longbow, silver arrows with glowing tips",
+  "colours": [
+   "midnight blue",
+   "star gold",
+   "silver"
+  ]
+ },
+ {
+  "id": "shooter-normal-a",
+  "who": "Mantis-shrimp deep one who aims a one-eyed squid bonded to his arm, spitting barb after barb.",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "slender",
+  "look": "Sea-green shell plates edged in orange, slim torso over a long many-legged shrimp body, stalked violet eyes, sweeping antennae, mouth of fine feelers.",
+  "expression": "eyes swivelling, intent",
+  "clothes": "A wet plum silk mantle over one shoulder, pinned with a gold shell, and thin gold bands around both slim upper arms.",
+  "weapon": "one-eyed orange squid spitting black barbs",
+  "colours": [
+   "sea green",
+   "squid orange",
+   "plum"
+  ]
+ },
+ {
+  "id": "shooter-normal-b",
+  "who": "Spined sea dragon woman who blows venom darts one after another through a long coral pipe.",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "curvy",
+  "look": "Gold and teal ringed scales, leafy fins drifting from arms and hips, long narrow sea dragon snout, crown of spines, black eyes, coiled tail.",
+  "expression": "eyes narrowed, breath held",
+  "clothes": "Pale shell bodice bound with wet teal silk, a bandolier of darts slung between the breasts, fine gold chains around the hips.",
+  "weapon": "long coral blowpipe, venomous spine darts",
+  "colours": [
+   "sand yellow",
+   "white",
+   "abyss teal"
+  ]
+ },
+ {
+  "id": "shooter-elite-a",
+  "who": "Floating wreath of eyes and whispering mouths that spits splintered teeth in an endless stream.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Three interlocking rings of liver-red flesh turning in midair, set with yellow eyes and lipless ivory-toothed mouths, a starless black void at the centre.",
+  "expression": "every mouth whispering, eyes fixed",
+  "clothes": "",
+  "weapon": "endless streams of splintered teeth",
+  "colours": [
+   "liver red",
+   "tooth ivory",
+   "sickly yellow"
+  ]
+ },
+ {
+  "id": "shooter-elite-b",
+  "who": "Gliding pillar of pale flesh whose crown of eye-stalks fires thin violet rays, each in turn.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall slender column of pallid translucent flesh, thirty magenta stalks fanned like a halo, each ending in an acid-green eye, frilled veils sweeping the ground.",
+  "expression": "thirty eyes, all unblinking",
+  "clothes": "",
+  "weapon": "thin violet rays from thirty eye-stalks",
+  "colours": [
+   "bruise magenta",
+   "acid green",
+   "pallid flesh"
+  ]
+ },
+ {
+  "id": "shooter-boss-a",
+  "who": "Sea-snake prince of the sunken court whose crown of tentacles nocks arrow after arrow without pause.",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "hunk",
+  "look": "Black-and-white banded scales, huge coiling sea-snake tail for legs, noseless regal face, slit gold eyes, crown of long white tentacles each gripping an arrow.",
+  "expression": "cold, effortless disdain",
+  "clothes": "Gold half-collar over one shoulder, bare banded chest, wide gold belt with black silk trailing over the coils, gold bracer.",
+  "weapon": "tall gold recurve bow, black-fletched arrows",
+  "colours": [
+   "star gold",
+   "black",
+   "white"
+  ]
+ },
+ {
+  "id": "shooter-boss-b",
+  "who": "Tree-tall feather star horror whose slow-sweeping plumed arms fling gold barbs without ever stopping.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tree-tall burst of twenty jointed crimson arms feathered in black plumes, opening in perfect rings around a gold-eyed heart, long hooked root-legs beneath.",
+  "expression": "hypnotic, many-eyed stare",
+  "clothes": "",
+  "weapon": "gold barbs flung from feathered arms",
+  "colours": [
+   "crimson",
+   "star gold",
+   "black"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "Shark-headed hunter of the front rank who hurls barbed bone harpoons with terrible force.",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "bara",
+  "look": "Shark-grey hide and pale chest, blunt shark's head with rows of needle teeth, black lidless eyes, tall dorsal fin, massive shoulders, thick finned tail.",
+  "expression": "jaws parted, dead-eyed",
+  "clothes": "Wet abyss-teal loincloth under a wide belt of shark jaws, broad quiver strap across the bare chest, one wrapped throwing arm.",
+  "weapon": "barbed bone harpoons, full back quiver",
+  "colours": [
+   "shark grey",
+   "bone white",
+   "abyss teal"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "Spine-backed deep woman who tears venomous spiked shells from her own reef-grown shoulders and hurls them.",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "thick",
+  "look": "Shell-pink scales, shoulders and back overgrown with purple murex spikes, flat noseless face, lamp-green eyes, needle teeth, thick mass of sucker-lined tentacles below the hips.",
+  "expression": "needle teeth bared, hissing",
+  "clothes": "Wet sea-green wraps bound tight over the chest, strands of black pearls at the throat, a torn green sash round the hips.",
+  "weapon": "heavy spiked purple murex shells",
+  "colours": [
+   "shell pink",
+   "murex purple",
+   "sea green"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "Coil-armed horror that draws drowned iron into orbit around itself and hurls it with crushing force.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bull-sized arch of deep purple muscle on four bent limbs, two immense coiling sucker arms, no head, four white eyes burning across the chest.",
+  "expression": "four eyes burning steadily",
+  "clothes": "",
+  "weapon": "rusted iron cannonballs circling its coiling arms",
+  "colours": [
+   "rust",
+   "deep purple",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "Towering stooped horror that wrenches jagged bone blades from its own spine and hurls them.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Twice man-high, slick dark teal hide, bone blades fanned from its spine like a pale wing, arms with two elbows each, eyeless head split by a raw pink maw.",
+  "expression": "eyeless, maw slowly opening",
+  "clothes": "",
+  "weapon": "jagged bone blades hurled from its back",
+  "colours": [
+   "bone white",
+   "dark teal",
+   "raw pink"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "Ancient leviathan hunter who throws a chained harpoon and drags his catch into his tentacles.",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "bear",
+  "look": "Giant with whale-grey scarred hide, heavy brow, deep-set red eyes, curtain of ivory baleen for a mouth, broad chest above a mass of thick sucker-lined tentacles.",
+  "expression": "grim, unhurried certainty",
+  "clothes": "Whale-hide mantle hung with leviathan teeth over a bare chest, dark red wrap at the waist, broad belt of carved ivory.",
+  "weapon": "massive barbed harpoon on long iron chain",
+  "colours": [
+   "whale grey",
+   "ivory",
+   "dark red"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "Radiant champion of the drowned temple whose razor-edged gold discs curve through a squad and return.",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "athletic",
+  "look": "Violet scales, long silver eel's tail for legs, towering white fin crest spread like a sunburst, smooth noseless face, four glowing gold eyes, throat gills.",
+  "expression": "serene, merciless poise",
+  "clothes": "White wet wraps crossed over the chest and bound at the hips, gold bands on the arms, gold rings along the tail.",
+  "weapon": "two razor-edged gold throwing discs",
+  "colours": [
+   "star gold",
+   "white",
+   "violet"
+  ]
+ },
+ {
+  "id": "artillerist-normal-a",
+  "who": "Crouching mouth-horror that heaves up burning magenta bile and rains it over everyone.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Waist-high ring of five clawed black limbs around one upturned maw, tooth rows spiralling down like a rose window, magenta fire glowing deep in the throat.",
+  "expression": "maw gaping at the sky",
+  "clothes": "",
+  "weapon": "bursting clots of glowing magenta bile",
+  "colours": [
+   "sulphur yellow",
+   "bruise magenta",
+   "brown"
+  ]
+ },
+ {
+  "id": "artillerist-normal-b",
+  "who": "Hovering squid horror that swells like a dark moon and drowns the whole line in scalding ink.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cow-sized floating black sphere of taut wet skin veined with violet light, one ringed white eye, long tentacles sweeping below around a glistening siphon.",
+  "expression": "one vast pale stare",
+  "clothes": "",
+  "weapon": "jets of scalding black ink",
+  "colours": [
+   "ink black",
+   "rose pink",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "artillerist-elite-a",
+  "who": "Herald of the deep whose vast war conch sounds one note that throws everyone off their feet.",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "musclegut",
+  "look": "Kelp-green scales, huge vaulted chest, pink gills flaring open along neck and ribs, eyeless crested head, beard of long tentacles curled around the conch.",
+  "expression": "eyeless, gills flared wide",
+  "clothes": "Stack of gold neck rings, bare chest and belly, long layered skirt of black kelp and gold scales, heavy gold cuffs.",
+  "weapon": "man-sized pink war conch",
+  "colours": [
+   "conch pink",
+   "kelp green",
+   "star gold"
+  ]
+ },
+ {
+  "id": "artillerist-elite-b",
+  "who": "Shrimp-armoured siege breaker whose one giant claw snaps shut and sends shockwaves through everyone.",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "voluptuous",
+  "look": "Orange and cream banded shell plates over smooth teal skin, one arm a colossal glowing claw, stalked black eyes, whip antennae, plated tail on many slender legs.",
+  "expression": "still, predatory focus",
+  "clothes": "Cream shell breastplate cut low, strings of black pearls across the bare midriff, torn teal silk trailing from the hips.",
+  "weapon": "her own giant orange snapping claw",
+  "colours": [
+   "orange",
+   "abyss teal",
+   "cream"
+  ]
+ },
+ {
+  "id": "artillerist-boss-a",
+  "who": "House-sized abyssal crab crowned with burning sea-vents that rain boiling black water on everyone.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-sized crab of cracked volcanic black shell glowing ember-orange, jagged smoking vent spires rising like a crown, pallid worms streaming between, a hundred clustered eyes.",
+  "expression": "cold, hundred-eyed stare",
+  "clothes": "",
+  "weapon": "boiling black vent water, two crushing claws",
+  "colours": [
+   "volcanic black",
+   "ember orange",
+   "pallid flesh"
+  ]
+ },
+ {
+  "id": "artillerist-boss-b",
+  "who": "Cathedral of living throats that opens every mouth at once, its joined scream striking everyone.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Chapel-sized spires of bruise-magenta flesh rising in sweeping ranks, each a ringed throat opening into ivory teeth, pale skin veils stretched between like vaulting.",
+  "expression": "every throat screaming",
+  "clothes": "",
+  "weapon": "joined scream from dozens of toothed throats",
+  "colours": [
+   "raw pink",
+   "ivory",
+   "bruise magenta"
+  ]
+ },
+ {
+  "id": "hexer-normal-a",
+  "who": "Ink-black angler man whose swaying brow lure leaves foes drowsy, slow and drifting closer.",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "slender",
+  "look": "Ink-black skin that swallows light, wide jaw of long glass needle teeth, milky eyes, glowing green brow lure, finned eel's tail trailing below the hips.",
+  "expression": "heavy-lidded, patient hunger",
+  "clothes": "Black wet wraps slung low round the hips and streaming along the tail, thin deep purple cords crossed over the bare chest.",
+  "weapon": "glowing green lure on his brow stalk",
+  "colours": [
+   "ink black",
+   "lure green",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "hexer-normal-b",
+  "who": "Brood mother who cradles a whispering black egg, its murmurs muddling minds and slowing hands.",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "curvy",
+  "look": "Dusky rose scales, four slender webbed arms, veil of long plum fins from brow to waist, smooth mouthless face, wide turquoise eyes, skirt of fine tentacles.",
+  "expression": "hushed, jealous stare",
+  "clothes": "Wet turquoise silk crossed over the chest and knotted at the neck, bare midriff, thin gold chains hung with pearls round the hips.",
+  "weapon": "head-sized black egg, whispering through glowing cracks",
+  "colours": [
+   "egg black",
+   "turquoise",
+   "dusky rose"
+  ]
+ },
+ {
+  "id": "hexer-elite-a",
+  "who": "Ruined scholar whose floating book drips living ink and makes foes forget their training.",
+  "member": "mad prophets",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "lean",
+  "look": "Gaunt handsome brown face, short black beard, long tangled curls lifting as if underwater, both eyes wholly black with tiny stars inside, ink running from his lips.",
+  "expression": "feverish, whispering intently",
+  "clothes": "Ragged deep purple robe hanging open over a bare chest, its hem dissolving into ink, strips of written parchment bound round the waist.",
+  "weapon": "floating open book dripping living black ink",
+  "colours": [
+   "faded purple",
+   "parchment",
+   "ink black"
+  ]
+ },
+ {
+  "id": "hexer-elite-b",
+  "who": "Barefoot seer who draws glowing spirals in the air that drag every step backwards.",
+  "member": "mad prophets",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Pale freckled skin, vast cloud of chestnut hair floating weightless, one green eye and one blank glowing white, teal spirals burning along both arms.",
+  "expression": "wide-eyed, terrible certainty",
+  "clothes": "Ragged dusty plum robe slipping off both shoulders, low-cut dark teal wrap bound over chest and hips, bare legs and feet.",
+  "weapon": "glowing teal spirals drawn with her fingertips",
+  "colours": [
+   "chalk white",
+   "abyss teal",
+   "dusty plum"
+  ]
+ },
+ {
+  "id": "hexer-boss-a",
+  "who": "Vast floating mind trailing veils and feelers, each pulse of it emptying its foes of will.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wagon-sized floating brain, translucent magenta folds with stars drifting inside, a crown of lidless eyes around it, long lilac veils and feelers sweeping below.",
+  "expression": "cold, all-knowing stare",
+  "clothes": "",
+  "weapon": "rippling mind pulses and long gripping feelers",
+  "colours": [
+   "bruise magenta",
+   "pale lilac",
+   "vein blue"
+  ]
+ },
+ {
+  "id": "hexer-boss-b",
+  "who": "Towering faceless horror robed in its own flesh whose turning spiral saps all who look.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Three men tall and narrow, pallid skin falling in long robe-like folds, boneless hands reaching the ground, a slow black and purple spiral for a face.",
+  "expression": "blank, slowly turning spiral",
+  "clothes": "",
+  "weapon": "draining spiral face, long boneless hands",
+  "colours": [
+   "pallid flesh",
+   "deep purple",
+   "black"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "Trench lord who lowers his coral staff and brings the weight of the deep down on everyone.",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "hunk",
+  "look": "Midnight blue scales and pale ribbed belly, tall spined crest from brow to back, round silver lamp eyes, lipless fanged jaw, heavy tentacles below the waist.",
+  "expression": "stern, crushing glare",
+  "clothes": "Heavy gold collar covering the shoulders, gold belt with long wet midnight silk falling over the tentacles, bare chest.",
+  "weapon": "tall branching red coral staff",
+  "colours": [
+   "midnight blue",
+   "coral red",
+   "star gold"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "Glass-skinned deep woman who scatters living blue light that bursts among the whole squad.",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "slender",
+  "look": "Translucent pallid skin lit by rivers of blue light, wide black eyes without whites, long teal tentacles for hair, trailing fin veils from arms and eel's tail.",
+  "expression": "dreamy, dangerous calm",
+  "clothes": "Layered wet teal wraps, thick over chest and hips and sheer at the arms, a crown of thin white shell spines.",
+  "weapon": "drifting clouds of bursting blue light",
+  "colours": [
+   "abyss teal",
+   "glowing blue",
+   "pallid flesh"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "Crowned horror whose ring of closed eyes snaps open together in one shattering mind blast.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high lilac bloom of waxen flesh on a stem of braided tentacles, wide halo of bulging gold eyes hovering around it, magenta light burning within.",
+  "expression": "every eye wide open",
+  "clothes": "",
+  "weapon": "mind blast from its halo of eyes",
+  "colours": [
+   "pale lilac",
+   "star gold",
+   "bruise magenta"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "Drifting black storm-horror with a violet sail crest, its long stingers throwing lightning on all sides.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-sized floating body of glossy black glass, tall ribbed violet crest arched like a wing, dozens of long beaded stingers streaming with blue lightning.",
+  "expression": "faceless, silent menace",
+  "clothes": "",
+  "weapon": "long stingers crackling with lightning",
+  "colours": [
+   "black",
+   "electric blue",
+   "violet"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "Vast knot of tentacles clutching a dying star, loosening its coils to burn everything.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-sized floating knot of scorched black tentacles, violet suckers glowing, a cracked blazing gold star clenched at its heart, light spilling out in long rays.",
+  "expression": "blinding, faceless hunger",
+  "clothes": "",
+  "weapon": "burning light of the star it clutches",
+  "colours": [
+   "star gold",
+   "black",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "High priestess of the trench who opens a roaring whirlpool in the sky above her foes.",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "voluptuous",
+  "look": "Towering, sea-green scales, six gold eyes in a noseless regal face, mane of finned tentacles spreading like a halo, vast sweeping train of tentacles for legs.",
+  "expression": "haughty, exalted fury",
+  "clothes": "Tall gold headdress shaped like a breaking wave, wet royal purple silk with a deep neckline, gold belt, gold armlets.",
+  "weapon": "raised webbed hands commanding a roaring whirlpool",
+  "colours": [
+   "royal purple",
+   "star gold",
+   "sea green"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "who": "Bowed horror with a great forked head that grows a violet spark between its horns, then looses it.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high gaunt shape of grey-purple hide draped like a shroud, eyeless head parting into two tall crescent horns, thin arms with two elbows trailing the ground.",
+  "expression": "eyeless, bowed intent",
+  "clothes": "",
+  "weapon": "bright violet spark between its crescent horns",
+  "colours": [
+   "dull purple",
+   "bright violet",
+   "grey"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "who": "Rearing lamprey horror whose rings of teeth gather light into one thin searing beam.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall serpent of slick olive-black flesh rearing on its coils, seven glowing gill slits down each side, faceless round maw of ringed hooked teeth around gold light.",
+  "expression": "gaping, light-filled maw",
+  "clothes": "",
+  "weapon": "pale gold beam from its toothed maw",
+  "colours": [
+   "olive",
+   "raw pink",
+   "pale gold"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "who": "Electric-eel sorcerer who coils tight, charges his bronze staff and throws one huge lightning bolt.",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "lean",
+  "look": "Glossy eel-black skin with yellow throat and belly, long powerful eel's tail, flat noseless face, blazing yellow eyes, tall fin from brow to tail tip.",
+  "expression": "needle teeth clenched, crackling",
+  "clothes": "Coiled copper bands from wrist to elbow, copper collar, dark wet silk knotted at the hips, copper rings along the tail.",
+  "weapon": "two-pronged bronze staff crackling with lightning",
+  "colours": [
+   "electric yellow",
+   "eel black",
+   "copper"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "who": "Eyeless temple oracle who raises a horror's living eye and looses one searing red ray.",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "slender",
+  "look": "Pearl-white scales, smooth eyeless face with a thin needle-toothed mouth, tall silver fins swept back like a crown, blood-red gills, long pale tentacles beneath her gown.",
+  "expression": "eyeless, icy stillness",
+  "clothes": "High-necked silver-grey wet silk gown, backless and slit at both hips, thin silver chains across the bare back, silver claw guards.",
+  "weapon": "silver staff gripping a head-sized living red eye",
+  "colours": [
+   "pearl white",
+   "silver",
+   "blood red"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "who": "Vast three-lobed eye that unfolds its black wings and burns one chosen victim out of existence",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Three burning crimson eyes fused into one hut-sized orb, slit pupils meeting at the centre, cowled by six tattered black wings veined with magenta",
+  "expression": "burning, pitiless glare",
+  "clothes": "",
+  "weapon": "one crimson ray from the joined pupils",
+  "colours": [
+   "burning crimson",
+   "black",
+   "bruise magenta"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "who": "Mad court astronomer who turns his bronze astrolabe and calls one falling star onto one foe",
+  "member": "mad prophets",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "mature",
+  "look": "Tall human, handsome lined face, long grey-streaked black hair lifting weightlessly, thin beard, black eyes with gold star-shaped pupils, constellations glowing under his chest skin",
+  "expression": "grim, sleepless certainty",
+  "clothes": "Ragged indigo silk robe covered in gold star charts, open over a bare chest, wide bronze-buckled sash, trailing torn sleeves",
+  "weapon": "great bronze astrolabe with turning, glowing rings",
+  "colours": [
+   "indigo",
+   "star gold",
+   "bronze"
+  ]
+ },
+ {
+  "id": "summoner-normal-a",
+  "who": "Drowned caller whose deep, throbbing throat draws grasping tentacles up out of the ground",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "bear",
+  "look": "Massive grey-green scaled torso on a coiling mass of black tentacles, huge glowing throat sac, eyeless ridged head, needle teeth, barnacled shoulders",
+  "expression": "jaws open, calling",
+  "clothes": "Verdigris bronze collar, rotted sail-grey mantle hanging from the shoulders, heavy chains of green coins across the chest",
+  "weapon": "booming throat sac, black grasping tentacles",
+  "colours": [
+   "verdigris",
+   "sail grey",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "summoner-normal-b",
+  "who": "Lantern-ribbed deep one who opens her glowing side fins and releases ghostly snapping fish",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "curvy",
+  "look": "Black-teal scales, long eel tail instead of legs, rows of yellow lights along the ribs, crown of thin glowing feelers, lamp-lit eyes, needle teeth",
+  "expression": "cold, luring stare",
+  "clothes": "Shell-pink scallop plates over the chest, torn veil of silver net trailing from the hips, strings of black pearls",
+  "weapon": "swarm of ghostly, long-fanged lantern fish",
+  "colours": [
+   "abyss teal",
+   "lantern yellow",
+   "shell pink"
+  ]
+ },
+ {
+  "id": "summoner-elite-a",
+  "who": "Blinded visionary who paints doorways on the air, and the limbs of horrors reach through",
+  "member": "mad prophets",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bear",
+  "look": "Broad pale human, chest and arms covered in glowing magenta spirals, long ash-blond beard, shaved head, milk-white eyes, gold eye painted on his brow",
+  "expression": "rapt, terrible awe",
+  "clothes": "Ragged ash-grey prophet's robe fallen from the shoulders and tied at the waist, black cord belt, bare feet",
+  "weapon": "long bone brush dripping glowing magenta light",
+  "colours": [
+   "bruise magenta",
+   "ash grey",
+   "star gold"
+  ]
+ },
+ {
+  "id": "summoner-elite-b",
+  "who": "Floating sleeper whose nightmares climb out of her shadow and tear at her enemies",
+  "member": "mad prophets",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "voluptuous",
+  "look": "Deep brown human woman hanging above the ground, beautiful sleeping face, vast cloud of black hair drifting as if underwater, lilac light beneath closed eyelids",
+  "expression": "deep, dreadful sleep",
+  "clothes": "Tattered white seer's robe slipping off both shoulders, open along one thigh, long deep purple sashes floating around her",
+  "weapon": "lilac shadow nightmares, all claws and jaws",
+  "colours": [
+   "pale lilac",
+   "deep purple",
+   "white"
+  ]
+ },
+ {
+  "id": "summoner-boss-a",
+  "who": "Ship-sized mother of the abyss whose curtains of glowing eggs hatch many-eyed eels into battle",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Translucent pallid squid, ship-sized, mantle flaring into ragged teal wings, a ring of black eyes, sweeping arms draped with curtains of glowing amber eggs",
+  "expression": "ancient, merciless watching",
+  "clothes": "",
+  "weapon": "crushing arms and hatching many-eyed eels",
+  "colours": [
+   "pallid flesh",
+   "egg amber",
+   "abyss teal"
+  ]
+ },
+ {
+  "id": "summoner-boss-b",
+  "who": "Colossal seven-fingered hand reaching out of the stars, beckoning lesser horrors through its rift",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-high hand of cracked ash-white flesh, seven fingers with too many joints, starlight in every crack, a gold eye in the palm, wrist dissolving into purple night",
+  "expression": "unblinking gold palm eye",
+  "clothes": "",
+  "weapon": "seven black-clawed fingers, crawling star-filled horrors",
+  "colours": [
+   "deep purple",
+   "star gold",
+   "ash white"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "Gill-crowned spawn warden who breathes glowing slime over allies, where it hardens into crystal armour",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "hunk",
+  "look": "Turquoise scaled torso above a skirt of finned tentacles, towering crown of branching coral-pink gills, wide lipless mouth, four black eyes, long webbed claws",
+  "expression": "solemn, unblinking stare",
+  "clothes": "Wide belt of pearl-white shell plates, clear crystal pauldrons grown over the shoulders, strings of pearls across the chest",
+  "weapon": "glowing slime streaming between webbed claws",
+  "colours": [
+   "turquoise",
+   "pearl white",
+   "coral pink"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "Drowned temple priestess who pours living, glowing brine that closes the wounds of her allies",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "voluptuous",
+  "look": "Pearl-white scales, long pale tentacles falling from her head like a bridal train, no nose, slit gills, lamp-lit teal eyes, broad translucent finned tail",
+  "expression": "solemn, distant calm",
+  "clothes": "Wet white drape clinging across the chest and hips, broad gold girdle, gold bands on arms and head tentacles",
+  "weapon": "gold ewer pouring glowing teal brine",
+  "colours": [
+   "white",
+   "star gold",
+   "glowing teal"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "Many-armed weaver horror that spins glowing membrane from its body and shrouds allies in it",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall hooded column of pale lilac flesh, twelve slender arms fanned like a halo, long webbed fingers, green eyes down its front, trailing sea-green veils",
+  "expression": "many eyes, patiently watching",
+  "clothes": "",
+  "weapon": "glowing sea-green membrane spun between twelve hands",
+  "colours": [
+   "pale lilac",
+   "sea green",
+   "pallid flesh"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "Gliding thicket of crimson-plumed worms whose opening crowns shed healing golden light over allies",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Spire of twisting bone-white worms, twice man-high, each crowned with a vast blood-red feather plume, gold light deep in every throat, gliding on trailing roots",
+  "expression": "faceless, swaying as one",
+  "clothes": "",
+  "weapon": "blood-red plumes shedding healing gold light",
+  "colours": [
+   "blood red",
+   "chalk white",
+   "star gold"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "Drowned king of the sunken city whose raised sceptre wraps his whole court in shielding tides",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "mature",
+  "look": "Giant of abyss-teal scales rising from a throne-wide mass of tentacles, beard of slim feelers, spined fin crest, gill-slit neck, four burning gold eyes",
+  "expression": "majestic, ageless contempt",
+  "clothes": "Tall barnacled gold crown grown into the brow, rotted royal purple mantle trailing far behind, broad gold collar and belt",
+  "weapon": "gold sceptre holding a swirling globe of sea",
+  "colours": [
+   "star gold",
+   "royal purple",
+   "abyss teal"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "Famed oracle whose floating mirror shows each blow before it falls, warding allies in time",
+  "member": "mad prophets",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Porcelain-pale human, graceful adult face, black hair streaming far past her feet, solid magenta eyes, a third living eye open in her brow",
+  "expression": "knowing, faraway stare",
+  "clothes": "Layered frayed magenta silks fallen off bare shoulders, wide black sash, long skirt parted over one leg, halo of gold hairpins",
+  "weapon": "floating round bronze mirror glowing with visions",
+  "colours": [
+   "bruise magenta",
+   "bronze",
+   "black"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "Spine-backed curser who drives glowing quills into a foe's shadow, and the flesh burns with it",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "lean",
+  "look": "Gaunt pallid scaled body, fan of long violet urchin spines rising from back and skull, lipless needle-toothed mouth, sunken violet eyes, long eel tail",
+  "expression": "hateful, sidelong stare",
+  "clothes": "Frayed wet grey wrappings wound round the hips and forearms, cord of black shells across the chest",
+  "weapon": "long glowing violet spines plucked from his back",
+  "colours": [
+   "driftwood grey",
+   "violet",
+   "pallid flesh"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "Drowned tide witch whose shaken rattle of teeth rots flesh from within with black brine",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "thick",
+  "look": "Swamp-green ridged scales, mane of writhing black lampreys instead of hair, wide jaw of needle teeth, amber lamp eyes, heavy skirt of kelp-dark tentacles",
+  "expression": "snarling mid-curse",
+  "clothes": "Brown wet wrap across the chest, many ivory tooth necklaces, tattered kelp veil hanging from the hips",
+  "weapon": "long bone rattle strung with teeth",
+  "colours": [
+   "kelp green",
+   "tooth ivory",
+   "brown"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "Pale branching horror whose nine raised limbs bear cold violet flames that brand and burn",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ivory flesh trunk twice man-high, nine tentacles sweeping up in perfect symmetry, violet fire at each tip, one tall vertical maw glowing within, trailing purple roots",
+  "expression": "silent, gaping vertical maw",
+  "clothes": "",
+  "weapon": "nine tentacles tipped with cold violet fire",
+  "colours": [
+   "wax white",
+   "cold violet",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "Towering stilt-limbed scribe of the void that writes burning death signs upon its victims",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tapering body of liquid black night on three impossibly long backward-bent legs, faceless crescent head with one gold eye, a single many-jointed arm ending in a needle finger",
+  "expression": "looming, single-eyed scrutiny",
+  "clothes": "",
+  "weapon": "one needle finger writing ember-gold signs",
+  "colours": [
+   "black",
+   "ember gold",
+   "abyss teal"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "Notorious doomsayer whose skin blazes with star signs as he curses foes by name",
+  "member": "mad prophets",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Tall muscular tanned human covered in blazing gold star signs, long sun-bleached hair whipping upward, strong stubbled jaw, eyes and mouth pouring gold light",
+  "expression": "roaring, prophetic wrath",
+  "clothes": "Ragged faded yellow robe hanging off both shoulders, belted at the hips with deep purple cord, bare chest and feet",
+  "weapon": "pointing hand wreathed in burning gold signs",
+  "colours": [
+   "faded yellow",
+   "star gold",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "Dreaded bride of the god below, whose living ring brands her foes with burning stars",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "curvy",
+  "look": "Moon-pale scales flushed rose, long crimson tentacles pouring from her head, solid gold eyes, needle teeth, webbed ear fins, lower body a vast train of crimson tentacles",
+  "expression": "possessive, burning stare",
+  "clothes": "Drowned crimson lace bridal bodice, lined at the chest, torn veil streaming behind, tall crown of gold coral",
+  "weapon": "gold ring set with a blazing living eye",
+  "colours": [
+   "crimson",
+   "star gold",
+   "moon pale"
+  ]
+ },
+ {
+  "id": "animal-master-normal-a",
+  "who": "Mud-dwelling deep one who drives a bull-sized sea slug of many circular maws into battle",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "hunk",
+  "look": "Mud-brown armoured scales, high sail fin along the spine, eyes raised on bony ridges, broad needle-toothed jaw, long clawed arms, thick mudskipper tail for legs",
+  "expression": "jaws wide, commanding",
+  "clothes": "Torn violet sash round the hips, harness of black hide and bone hooks across the chest",
+  "weapon": "barbed lead, yellow-frilled sea slug ringed with maws",
+  "colours": [
+   "mud brown",
+   "slug yellow",
+   "violet"
+  ]
+ },
+ {
+  "id": "animal-master-normal-b",
+  "who": "Eel-blooded deep one whose thin piping sends a giant moray gliding through the air",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "athletic",
+  "look": "Moray-green skin mottled mustard, long narrow snout-like jaw, slit yellow eyes, tall ribbon fin from brow to tail tip, serpentine eel body below the waist",
+  "expression": "focused, slitted eyes",
+  "clothes": "Teal wrappings bound tight across the chest, gold rings along the fin, long wet wraps on both forearms",
+  "weapon": "bone flute, giant floating green moray",
+  "colours": [
+   "moray green",
+   "mustard yellow",
+   "abyss teal"
+  ]
+ },
+ {
+  "id": "animal-master-elite-a",
+  "who": "Scarred abyssal beast keeper who unchains a bull-sized anglerfish that stalks on taloned fins",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "bara",
+  "look": "Massive black-brown hide body studded with bone ridges, crocodile-wide tusked jaw, one green lamp eye and one scarred socket, webbed talons, heavy finned tail",
+  "expression": "grim, one-eyed glower",
+  "clothes": "Iron-grey chains wrapped across the chest, broad barnacled iron collar, ragged dark hide hanging at the hips",
+  "weapon": "long chain, bull-sized anglerfish with green lure",
+  "colours": [
+   "dark brown",
+   "lantern green",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "animal-master-elite-b",
+  "who": "Drowned noblewoman of the deep whose great violet octopus uncoils from her shoulders to strike",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "slender",
+  "look": "Deep blue glossy skin, very long gilled neck, high fan of pale lace-like fins behind the head, silver pupil-less eyes, thin needle mouth, slender blue tentacles below",
+  "expression": "cool, regal disdain",
+  "clothes": "Wet deep blue velvet corset, collar of silver and pearls, torn faded lace train spreading over the tentacles",
+  "weapon": "great violet octopus coiled round her shoulders",
+  "colours": [
+   "violet",
+   "faded lace",
+   "deep blue"
+  ]
+ },
+ {
+  "id": "animal-master-boss-a",
+  "who": "Lord of the abyssal pens who looses a three-jawed leviathan that hunts on clawed fins",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "musclegut",
+  "look": "Huge slate-grey plated body, pale scarred belly, jaws of rowed teeth reaching past the gills, black eyes, crown of thick feelers, six heavy tentacles below",
+  "expression": "bellowing, brutal command",
+  "clothes": "Tall crown of leviathan teeth, rotted dark crimson mantle with tarnished gold clasps, wide gold belt over the belly",
+  "weapon": "barbed iron goad, three-jawed eyeless leviathan",
+  "colours": [
+   "shark grey",
+   "dark crimson",
+   "tarnished gold"
+  ]
+ },
+ {
+  "id": "animal-master-boss-b",
+  "who": "Trench huntress with a barbed spear who fights beside a wagon-sized armoured isopod",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "athletic",
+  "look": "Ghost-pale glowing scales with lilac stripes, high crest of dark teal spines, solid black eyes, split needle-toothed jaw, bladed forearm fins, long finned legs with webbed talons",
+  "expression": "fearless, hunting stare",
+  "clothes": "Ridged lilac chitin plates over the chest and hips, one tall segmented shoulder guard, dark teal torn hip veil",
+  "weapon": "long barbed spear, wagon-sized lilac isopod",
+  "colours": [
+   "pallid flesh",
+   "chitin lilac",
+   "dark teal"
+  ]
+ },
+ {
+  "id": "monk-normal-a",
+  "who": "Slime-sheathed temple fighter who strikes with webbed palms while his flowing skin seals every wound",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "lean",
+  "look": "Glistening pale green flesh dripping clear slime, smooth eyeless salamander head, purple gill fans at the neck, overlong double-jointed arms, broad webbed hands, whip tail",
+  "expression": "still, eyeless calm",
+  "clothes": "Tight purple loincloth with long wet ends, pale temple wrappings round the wrists and ankles",
+  "weapon": "wide webbed palms, slick with slime",
+  "colours": [
+   "pale green",
+   "pallid flesh",
+   "purple"
+  ]
+ },
+ {
+  "id": "monk-normal-b",
+  "who": "Glass-fleshed jellyfish fighter whose stinging hands drain her foes and close her own wounds",
+  "member": "deep ones",
+  "sex": "woman",
+  "people": "deep one",
+  "body": "athletic",
+  "look": "Transparent pale blue flesh with a rose-glowing heart, wide rippling bell for a crown, blank white eyes, no mouth, legs dissolving into long drifting stingers",
+  "expression": "weightless, chilling calm",
+  "clothes": "Indigo wraps bound round the chest and hips, their long loose ends drifting among the stingers",
+  "weapon": "bare palms, long stinging finger tendrils",
+  "colours": [
+   "glassy blue",
+   "rose pink",
+   "indigo"
+  ]
+ },
+ {
+  "id": "monk-elite-a",
+  "who": "Towering octopus ascetic that parries, grips and strikes with eight arms while its skin reknits",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ochre octopus reared upright, taller than a man, tall domed head, eight arms fanned in a perfect wheel, glowing teal rings, gold slit eyes",
+  "expression": "serene, half-closed eyes",
+  "clothes": "Long string of black pearls looped round the mantle",
+  "weapon": "eight strong suckered arms",
+  "colours": [
+   "ochre",
+   "abyss teal",
+   "black"
+  ]
+ },
+ {
+  "id": "monk-elite-b",
+  "who": "Floating wheel of pallid arms around one great eye, raining blows from every side",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cart-sized wheel of pallid muscular arms, ring within ring like a rose window, magenta knuckles, one vast gold eye burning motionless at the centre",
+  "expression": "fixed, all-seeing stare",
+  "clothes": "",
+  "weapon": "dozens of clenched fists",
+  "colours": [
+   "pallid flesh",
+   "bruise magenta",
+   "gold"
+  ]
+ },
+ {
+  "id": "monk-boss-a",
+  "who": "Grandmaster of the sunken temple who fights with bare fists and four great back tentacles",
+  "member": "deep ones",
+  "sex": "man",
+  "people": "deep one",
+  "body": "bara",
+  "look": "Huge sculpted sea-green scaled body, four thick purple tentacles arching from the back, long white barbels, ridged finned skull, gill-slit ribs, gold lamp eyes, taloned webbed feet",
+  "expression": "still, commanding focus",
+  "clothes": "Long deep purple temple loincloth under a gold belt, huge gold prayer beads across the chest, gold cuffs on the tentacles",
+  "weapon": "bare scaled fists and four back tentacles",
+  "colours": [
+   "deep purple",
+   "star gold",
+   "sea green"
+  ]
+ },
+ {
+  "id": "monk-boss-b",
+  "who": "Giant sinew horror with too many elbows, striking from every angle while its wounds reknit",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Skinless giant of braided magenta sinew, three men tall, four sweeping arms with three elbows each, smooth faceless pallid head, teal light glowing along every seam",
+  "expression": "faceless, slowly tilted head",
+  "clothes": "",
+  "weapon": "four many-elbowed arms with huge bare hands",
+  "colours": [
+   "bruise magenta",
+   "pallid flesh",
+   "abyss teal"
+  ]
+ }
+]

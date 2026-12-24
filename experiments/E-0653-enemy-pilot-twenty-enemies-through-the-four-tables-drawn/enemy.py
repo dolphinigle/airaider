@@ -71,7 +71,8 @@ def person(x):
         w = next((v for g, v in UNDEAD + MADE if re.search(g, k)), None); k = re.sub(r'(ern) (ghost|zombie|wraith)', r'\1 human \2', k); return f"{a(k)}{', a' if ' of the ' in k else ''} {x['sex']}{', ' + w if w else ''}; "
     return '' if x['sex'] == 'monster' or not r else f"{a(r)} man, {m.KINW[r]}: " if x['sex'] == 'man' and r in m.KINW else f"{a(r)} {x['sex']}, {m.LOOKS[r]}; " if r in m.LOOKS else f"{a(r)} {x['sex']}; "
 cap = lambda s: s[0].upper() + s[1:]; low = lambda s: s[0].lower() + s[1:]
-def style(x): s = M().STYLE(); a = 'Expressive anime eyes, bold simple shapes in the hair and fur.'; assert a in s; return s.replace(a, 'Bold simple shapes, a strong readable monster silhouette.') if corpse(x) or strange(x) or x['sex'] == 'monster' else s
+def style(x):
+    s = M().STYLE() + (' Grim and dreadful: deep black shadows, dull colours, one sick light.' if x.get('faction') == 'Eldritch' else ' The spell shows plainly: the dazed face, the magic light on the body.' if x.get('member') == 'spellbound thralls' else ''); a = 'Expressive anime eyes, bold simple shapes in the hair and fur.'; assert a in s; return s.replace(a, 'Bold simple shapes, a strong readable monster silhouette.') if corpse(x) or strange(x) or x['sex'] == 'monster' else s
 def splashes():
     L = {x['id']: x for x in TAB('splash')}; D = {}; d = lambda s: dot(s)
     for x in TAB('concept'):
