@@ -25,10 +25,10 @@ async function uncover10(i) {
   if (way === 'each') { await wait(1250); if (r !== run) return; view = i; anim[i] = 0; drawTen(); } else if (u.c > 3) { await wait(1050); if (r !== run) return; await moment(i); } else await wait(auto ? 380 : 300);
   if (r === run) busy = false;
 }
-async function all10() { auto = true; const r = run; for (const i of free().sort((a, b) => list()[a].c - list()[b].c)) { if (r !== run) return; await uncover10(i); if (way === 'each') return; } auto = false; }
+async function all10() { if (auto && way !== 'each') return; auto = true; const r = run; while (busy) { await wait(60); if (r !== run) return; } for (const i of free().sort((a, b) => list()[a].c - list()[b].c)) { if (r !== run) return; await uncover10(i); if (way === 'each') return; } auto = false; }
 function end10(yes) { const i = view; yes ? kept[i] = true : gone[i] = true; view = -1; drawTen(); if (auto && way === 'each') { free().length ? setTimeout(all10, 350) : auto = false; } }
 function click10(b) {
-  if ('back' in b.dataset) { view = -1; auto = false; return drawTen(); } if (b.dataset.end) return end10(b.dataset.end === '1'); if (busy) return;
+  if ('back' in b.dataset) { view = -1; auto = false; return drawTen(); } if (b.dataset.end) return end10(b.dataset.end === '1'); if ('all' in b.dataset) return void all10(); if (busy) return;
   if (b.dataset.i && view < 0) { const i = +b.dataset.i; if (!open[i]) uncover10(i); else if (!kept[i]) { view = i; drawTen(); } }
-  if ('all' in b.dataset) all10(); if ('hire' in b.dataset) { list().forEach((_, i) => { if (!gone[i]) kept[i] = true; }); drawTen(); } if ('rest' in b.dataset) { list().forEach((_, i) => { if (!kept[i]) gone[i] = true; }); drawTen(); }
+   if ('hire' in b.dataset) { list().forEach((_, i) => { if (!gone[i]) kept[i] = true; }); drawTen(); } if ('rest' in b.dataset) { list().forEach((_, i) => { if (!kept[i]) gone[i] = true; }); drawTen(); }
 }

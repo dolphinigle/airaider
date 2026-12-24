@@ -78,3 +78,11 @@ header button{background:#2c231b;border:1px solid #5b4735;border-radius:8px;padd
 .who .seat{z-index:0;animation:none}.sitter.open .seat{animation:left 1.5s 0s ease-in both}@keyframes left{0%,60%{opacity:1}100%{opacity:0}}
 /* a picture enlarges inside the page: a link to one of the page's own files is blocked by the browser */
 .zoom{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}.zoom img{display:block;width:100%;height:auto}#big{border:0;padding:0;background:#000;max-width:100vw;max-height:100vh;margin:auto;cursor:zoom-out}#big img{display:block;max-width:100vw;max-height:100vh;width:auto;height:auto}#big::backdrop{background:#000d}
+/* relics */
+.rel .cover,.rel .shard,.rel .off,.rel .pillar{height:var(--h)}.rel .hit{width:calc(var(--h)*.7)!important}.who.rel .thing{height:calc(var(--h)*.7);bottom:calc(var(--h)*.06);filter:drop-shadow(0 0 2px #000) drop-shadow(0 0 14px var(--r))}
+.rel-veil.who .thing{bottom:calc(var(--h)*.42);height:calc(var(--h)*.56)}.rel .pillar{clip-path:inset(58% 0 0 0)}
+.rel .shard,.rel .off{pointer-events:none;z-index:4}.rel .l{clip-path:polygon(0 0,52% 0,44% 30%,56% 55%,46% 100%,0 100%);animation:crl .8s cubic-bezier(.2,.7,.6,1) both}.rel .r{clip-path:polygon(52% 0,100% 0,100% 100%,46% 100%,56% 55%,44% 30%);animation:crr .8s cubic-bezier(.2,.7,.6,1) both}
+@keyframes crl{60%{opacity:1}100%{opacity:0;transform:translate(-118%,-8%) rotate(-38deg)}}@keyframes crr{60%{opacity:1}100%{opacity:0;transform:translate(18%,-8%) rotate(38deg)}}
+.rel .off{animation:fly .95s cubic-bezier(.15,.7,.5,1) both}.rel-veil .off{clip-path:inset(0 0 42% 0)}
+.rpic{display:grid;place-items:center;background:radial-gradient(circle,#fff7df,#d9c08d)!important}.rpic img{object-fit:contain!important;width:82%!important;height:82%!important;margin:auto}
+[id^=r] .who.open,[id^=r] .who.shake{z-index:6}[id^=r] .tag{z-index:5}
