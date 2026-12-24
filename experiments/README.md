@@ -534,4 +534,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0654](E-0654-the-enemy-concept-table-35-factions-96-enemies-each-one-writ/) | The enemy concept table: 35 factions, 96 enemies each, one writer a faction | lab | done | Yes. 3,360 enemies; one writer a faction makes sense and seldom repeats, but only a reading across factions finds the 10% that two factions share. | 2026-12-24 |
 | [E-0655](E-0655-the-covers-second-more-creative-version-four-styles-on-five-/) | The covers' second, more creative version: four styles on five trades | lab | done | None; the designer finds heavy gear ugly and keeps the cloak with some features (D-1103 point 2318) | 2026-12-25 |
 | [E-0656](E-0656-the-covers-table-31-kinds-standing-sitting-and-captive-in-fo/) | The covers' table: 31 kinds, standing, sitting and captive, in four star versions | lab | running |  | 2026-12-25 |
+| [E-0657](E-0657-the-relic-page-for-v6-a-playable-mock-with-ninety-sample-sub/) | 'The relic page for v6: a playable mock with ninety sample subtypes, several layouts' | lab | running |  | 2026-12-25 |
 <!-- index:end -->
