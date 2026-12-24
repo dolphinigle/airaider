@@ -1,27 +1,27 @@
 {
 const $ = s => document.querySelector(s), stage = $('#stage'), wait = ms => new Promise(r => setTimeout(r, ms));
 const A = n => `art/${n}`, stars = n => `<span class="st">${'★'.repeat(n)}</span>`;
-// id, name, star, level, skills [skill, stars], the promised skill, attributes, wage, line
+// f = the little flair on the cover (pt 2247), told by the promised skill; id, name, star, level, skills [skill, stars], the promised skill, attributes, wage, line
 const U = {
   recruit: [
-    { id: 'southerner-woman--dual-wield-2', n: 'Meera', c: 4, lv: 7, sk: [['melee', 'Melee', 4], ['negotiation', 'Negotiation', 2]], at: [4, 7, 5, 6, 4], w: 14, k: 2, say: 'Two blades, one road. Is this the place that pays?' },
-    { id: 'westerner-man--crafting-3', n: 'Bertold', c: 2, lv: 5, sk: [['crafting', 'Crafting', 2], ['nature', 'Nature', 2]], at: [6, 3, 5, 3, 6], w: 8, k: 1, say: 'I build hives. The bees are not included.' },
-    { id: 'dragonkin-woman--intimidation-3', n: 'Vashti', c: 3, lv: 6, sk: [['intimidation', 'Intimidation', 3], ['leadership', 'Leadership', 2]], at: [5, 4, 5, 7, 4], w: 11, k: 2, say: 'I never shout. I have never needed to.' },
-    { id: 'wolfkin-man--roguery-4', n: 'Silvan', c: 5, lv: 8, sk: [['roguery', 'Roguery', 5], ['negotiation', 'Negotiation', 3]], at: [5, 7, 6, 8, 4], w: 18, k: 2, say: 'My salon burned down. I had nothing to do with it.' }],
+    { id: 'southerner-woman--dual-wield-2', n: 'Meera', f: 'melee', c: 4, lv: 7, sk: [['melee', 'Melee', 4], ['negotiation', 'Negotiation', 2]], at: [4, 7, 5, 6, 4], w: 14, k: 2, say: 'Two blades, one road. Is this the place that pays?' },
+    { id: 'westerner-man--crafting-3', n: 'Bertold', f: 'athletics', c: 2, lv: 5, sk: [['athletics', 'Athletics', 2], ['nature', 'Nature', 2]], at: [6, 3, 5, 3, 6], w: 8, k: 1, say: 'I build hives. The bees are not included.' },
+    { id: 'dragonkin-woman--intimidation-3', n: 'Vashti', f: 'magic', c: 3, lv: 6, sk: [['magic', 'Magic', 3], ['leadership', 'Leadership', 2]], at: [5, 4, 5, 7, 4], w: 11, k: 2, say: 'I never shout. I have never needed to.' },
+    { id: 'wolfkin-man--roguery-4', n: 'Silvan', f: 'cooking', c: 5, lv: 8, sk: [['cooking', 'Cooking', 5], ['negotiation', 'Negotiation', 3]], at: [5, 7, 6, 8, 4], w: 18, k: 2, say: 'My salon burned down. I had nothing to do with it.' }],
   captive: [
-    { id: 'northerner-man--thrall-smithing-2', n: 'Radek', c: 3, lv: 5, sk: [['smithing', 'Smithing', 3], ['roguery', 'Roguery', 2]], at: [5, 6, 6, 4, 4], k: 2, say: 'Nice cage. I could make you a better lock.' },
-    { id: 'southerner-woman--thrall-leadership-3', n: 'Amara', c: 4, lv: 7, sk: [['leadership', 'Leadership', 4], ['negotiation', 'Negotiation', 2]], at: [4, 4, 6, 7, 5], k: 1, say: 'Good. I was tired of walking.' },
-    { id: 'orc-woman--thrall-spirit-1', n: 'Zugra', c: 2, lv: 4, sk: [['spirit', 'Spirit', 2], ['mining', 'Mining', 1]], at: [6, 3, 5, 5, 6], k: 2, say: 'The sun saw what you did.' }],
+    { id: 'northerner-man--thrall-smithing-2', n: 'Radek', f: 'melee', c: 3, lv: 5, sk: [['melee', 'Melee', 3], ['roguery', 'Roguery', 2]], at: [5, 6, 6, 4, 4], k: 2, say: 'Nice cage. I could make you a better lock.' },
+    { id: 'southerner-woman--thrall-leadership-3', n: 'Amara', f: 'magic', c: 4, lv: 7, sk: [['magic', 'Magic', 4], ['negotiation', 'Negotiation', 2]], at: [4, 4, 6, 7, 5], k: 1, say: 'Good. I was tired of walking.' },
+    { id: 'orc-woman--thrall-spirit-1', n: 'Zugra', f: 'athletics', c: 2, lv: 4, sk: [['athletics', 'Athletics', 2], ['mining', 'Mining', 1]], at: [6, 3, 5, 5, 6], k: 2, say: 'The sun saw what you did.' }],
 };
-let lay = 'D', kind = 'recruit', num = 1, cur = 0, open = [], gone = [], busy = false, run = 0;
+let lay = 'D', kind = 'recruit', num = 4, cur = 0, open = [], gone = [], busy = false, run = 0;
 const cap = () => kind === 'captive', list = () => U[kind].slice(0, num === 1 ? 1 : 4);
 const HG = { bed: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 5v14M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-8v6"/><circle cx="6.5" cy="11" r="1.8"/></svg>', glass: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 3h12M6 21h12M7 3c0 5 4 6 5 9 1-3 5-4 5-9M7 21c0-5 4-6 5-9 1 3 5 4 5 9"/></svg>', bars: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 4h18M3 20h18M6 4v16M12 4v16M18 4v16"/></svg>' };
-const cover = u => cap() ? `cage-${u.c}` : `cloak-${u.c}`, frame = (u, f) => A(`${u.id}-${f}.webp`);
+const cover = u => `f-${cap() ? 'cage' : 'cloak'}-${u.f}`, frame = (u, f) => A(`${u.id}-${f}.webp`);
 // a person or a cover standing on the floor at x, y; h = how tall a person is there
 function who(i, x, y, h, st) {
   const u = list()[i], up = st !== 'wait' && st !== 'shake', H = cap() ? h * 1.42 : h;
   const inside = up ? (cap() ? `<img class="body" style="height:${h * .82}px;bottom:${h * .345}px" src="${frame(u, 5)}" data-f="${i}" alt="${u.n}"><img src="${A('cage-open.webp')}" alt="" style="height:${H}px">` : `<img class="body" src="${frame(u, 7)}" data-f="${i}" alt="${u.n}">`)
-    + (st === 'open' ? `<img class="cloth" src="${A((cap() ? 'cloth-fly-' : 'cloak-fly-') + u.c + '.webp')}" alt="" style="height:${H * .8}px"><i class="flash"></i>` : '') : `<img class="cover" src="${A(cover(u) + '.webp')}" alt="" style="height:${H}px">`;
+    + (st === 'open' ? `<img class="cloth" src="${A((cap() ? 'cloth-fly-' : 'cloak-fly-') + u.c + '.webp')}" alt="" style="height:${H * .8}px"><img class="loose" src="${A(`f-loose-${cap() ? 'cage' : 'cloak'}-${u.f}.webp`)}" alt="" style="height:${h * .5}px"><i class="flash"></i>` : '') : `<img class="cover" src="${A(cover(u) + '.webp')}" alt="" style="height:${H}px">`;
   return `<div class="who ${up ? 'seen ' : ''}${st} c${u.c}" data-w="${i}" style="left:${x}px;top:${y}px;--h:${h}px;--t:${.5 + u.c * .28}s"><i class="rays"></i><i class="glow"></i><i class="sh"></i>${`<button class="hit" data-i="${i}" aria-label="${up ? u.n : 'Uncover'}" style="z-index:3;${cap() ? `width:${h}px;height:${H}px` : ''}"></button>`}${inside}</div>`;
 }
 const hint = (u, yes) => `<span class="chips"><span class="chip ${yes ? 'yes' : ''}"><img src="${A('sk-' + u.sk[0][0] + '.webp')}" alt="${u.sk[0][1]}"></span></span>`;
@@ -70,5 +70,5 @@ document.addEventListener('click', e => { const b = e.target.closest('button'); 
   if (b.id === 'again') return reset(); if (v) { const s = b.parentElement.id; if (s === 'lay') { lay = v; if (v === 'C') num = 4; } if (s === 'kind') kind = v; if (s === 'num') num = +v; return reset(); }
   if (busy) return; if (b.dataset.i) { const i = +b.dataset.i; if (open[i]) { cur = i; draw(); } else uncover(i); } if (b.dataset.go) { cur = +b.dataset.go; draw(); } if ('all' in b.dataset) all(); if (b.dataset.end) done(); });
 const fit = () => { const w = $('#wrap').clientWidth, k = Math.min(w / 1600, (innerHeight - 70) / 900); stage.style.transform = `translateX(${(w - 1600 * k) / 2}px) scale(${k})`; $('#wrap').style.height = 900 * k + 'px'; }; addEventListener('resize', fit); fit(); reset();
-[...U.recruit, ...U.captive].forEach(u => { for (const s of [`${u.id}-splash.jpg`, `${u.id}-0.webp`, `${u.id}-7.webp`, `${u.id}-5.webp`, `cloak-fly-${u.c}.webp`, `cloth-fly-${u.c}.webp`, 'cage-open.webp', 'wool.jpg']) new Image().src = A(s); });
+[...U.recruit, ...U.captive].forEach(u => { for (const s of [`${u.id}-splash.jpg`, `f-loose-cloak-${u.f}.webp`, `${u.id}-0.webp`, `${u.id}-7.webp`, `${u.id}-5.webp`, `cloak-fly-${u.c}.webp`, `cloth-fly-${u.c}.webp`, 'cage-open.webp', 'wool.jpg']) new Image().src = A(s); });
 }
