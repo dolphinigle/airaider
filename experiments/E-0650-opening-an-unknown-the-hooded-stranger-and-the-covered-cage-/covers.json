@@ -1,33 +1,250 @@
 [
-["Plain","-","worn brown walking boots","just a head's round shape","sitting on a full travel sack, hands between the knees","standing, leaning a shoulder on a post"],
-["Melee","skill","steel greaves and armoured boots","a closed great helm, a dim eye slit","sitting on the floor, back against an upright greatsword planted behind","sitting on a dented shield laid over a low stone, leaning forward"],
-["Ranged","skill","soft laced hunting boots, dark leg wraps","a narrow leather half mask and cap","squatting on the heels, one gloved hand on a longbow stood upright","sitting on a high crate, one leg dangling, a quiver leaning beside"],
-["Magic","skill","dark violet leg wraps with faint runes, pointed boots","a high stiff collar, two dim violet sparks","sitting cross-legged on the floor, a staff across the knees","standing very straight, leaning on a tall staff"],
-["Spirit","skill","bare wrapped ankles in plain straw sandals","a cloth veil over the face, one small bell","kneeling on a small mat, bowed","standing with a ringed pilgrim's staff"],
-["Nature","skill","muddy boots with grass stuck to them","a wreath's knobbly shape, one leaf in the shadow","sitting on an upturned root basket","sitting on the floor against a hay fork's planted shaft"],
-["Athletics","skill","light tied running shoes, bandaged calves","a wrestler's padded head guard","crouching low on one knee, ready to rise","standing on one leg, the other foot propped on the knee"],
-["Cooking","skill","floury baggy trousers, wooden clogs","a tied kerchief, a scarf over mouth and nose","sitting on a big stock pot turned upside down","sitting on the floor against a full flour sack, legs crossed at the ankles"],
-["Crafting","skill","sturdy boots, knee pads with sawdust","a flat cap, a pencil's end behind the ear","sitting astride a wooden sawhorse","sitting on a tool chest, one foot on its corner"],
-["Tailoring","skill","neat buttoned ankle boots, fine striped hose","a wide brimmed cap's soft edge","sitting on two rolled bolts of cloth, ankles crossed","standing, one foot turned out, leaning on a long measuring rod"],
-["Mining","skill","dusty hobnailed boots, patched trousers","a round miner's helmet, a dim lamp","sitting on a heap of rock, a pickaxe between the knees","sitting on an upturned ore bucket, bent forward"],
-["Artistry","skill","one red and one yellow stocking, soft shoes","a soft beret's slope, a plain white half mask","lounging on the floor on one elbow, one knee up","sitting on a lute case stood on its side"],
-["Negotiation","skill","polished shoes with silver buckles, white hose","a turban's round folds","sitting on a small locked money chest, legs crossed","standing, a foot on the chest"],
-["Leadership","skill","tall riding boots with spurs","a commander's hat pressed flat under the cloth","standing with feet apart, both gloves on a sword's pommel","sitting on a field drum, back straight"],
-["Intimidation","skill","heavy black boots with iron spikes and a chain","an iron face plate with two dark holes","sitting low on a chopping block, a big axe upright between the feet","standing, wide and still, seen from the back, looking over the shoulder"],
-["Lore","skill","worn felt slippers, thick grey socks","round spectacles catching a dim light","sitting on a stack of heavy books","sitting on the floor against a pillar, an open book on the knees"],
-["Smithing","skill","scorched work boots with iron caps, a leather apron's edge","a square forge mask, a dim orange slit","sitting on a small anvil, a hammer standing by the foot","sitting on the floor against the shaft of a planted great hammer"],
-["Roguery","skill","black soft-soled shoes, tight wrapped ankles","a cloth mask up to the eyes, one glint","squatting on top of a tall crate like a cat","standing in a pillar's shadow, one sole against it"],
-["Animal Handling","skill","high boots with teeth marks, a leather guard on the shin","a netted hat's shape","sitting on the floor with a sleeping hound beside","sitting on a hay bale, a small owl on the knee"],
-["Doctor","skill","tall black waxed boots","a long beaked mask, only its tip out of the shadow","sitting on a leather doctor's case, knees together","standing with a long plain cane"],
-["Alchemy","skill","rubbered boots with coloured splashes","round goggles with a dim green shine","sitting on a small barrel with a bubbling cork","squatting, bent over one small glowing flask on the floor"],
-["Survival","skill","snowshoe straps over worn hide boots","a fur flap cap","sitting on a big bedroll pack","sitting on the floor over a tiny camp fire, knees drawn up"],
-["Northern human","race","thick fur boots bound with leather thongs, some snow","a fur cap's edge and a frosted scarf","sitting on a round wooden shield laid on the ground","sitting on the floor against a planted long axe"],
-["Western human","race","polished steel-toed knight's shoes, coloured hose","a castle guard's kettle helmet","kneeling on one knee, a sword held point down like a cross","sitting on a stone step, one leg stretched out"],
-["Eastern human","race","laced shin guards, split toed socks, straw sandals","a warrior's flared helmet, the dim edge of an iron mask","sitting on the heels, back straight, a sheathed curved sword beside","sitting on a folding camp stool, both fists on the knees"],
-["Southern human","race","open sandals, gold anklets over cloth-wrapped feet","wound head scarf folds up to the eyes","sitting cross-legged on a small rolled-out rug","sitting on a camel saddle bag, leaning back"],
-["Wolfkin","race","grey furred feet with claws, wrapped shins, a tail's tip","two pointed ears, a muzzle's end in the shadow","sitting on the floor, one knee drawn up, the tail round the feet","squatting on a log, a spear upright in one paw"],
-["Catfolk","race","slim furred feet, a long thin tail curling out","two wide set ears, two slit eyes shining faintly","curled up on a sack, feet tucked under, the tail hanging","perched on the top of a post, both feet close together"],
-["Elf","race","soft pale leather boots with a leaf-shaped cut","two long ear shapes pushing the hood out sideways","sitting on a saddle, one leg over the other","standing lightly against an unstrung bow taller than they are"],
-["Dragonkin","race","scaled legs with strong claws, a heavy tail's end","two horns swept straight back, a dim ember glow","sitting on a stone block, the tail round it","standing with the back turned, the tail lying on the floor"],
-["Orc","race","big bare green feet, bone and hide shin guards","two short tusks and a topknot's shape","squatting wide on the heels, fists on the floor","sitting on a war drum, a club leaning on the shoulder"]
+[
+"Plain",
+"-",
+"plain grey brown wool, a round clasp, no pattern",
+"nothing",
+"grey brown canvas",
+"a plain rope"
+],
+[
+"Melee",
+"skill",
+"a warrior's cloak of thick dark brown leather, scuffed and scarred, riveted leather plates over the shoulders, heavy stitched seams, a stiff leather hood",
+"a longsword slung on the back",
+"dull brick red canvas",
+"a heavy iron chain and a padlock"
+],
+[
+"Ranged",
+"skill",
+"a hunter's cloak of moss green suede with a scalloped shoulder cape, a few dull feathers sewn at the collar, a pointed hood",
+"a longbow and a quiver on the back",
+"moss green canvas",
+"a rope pinned down with three arrows"
+],
+[
+"Magic",
+"skill",
+"a mage's cloak of deep plum velvet, a border of dull silver star and moon embroidery, a dark satin lining, a softly folded hood",
+"a gnarled staff on the back",
+"dusky plum cloth, longer, in soft folds",
+"paper seals and red wax on the rope"
+],
+[
+"Spirit",
+"skill",
+"a pilgrim's cloak of undyed cream temple cloth in three straight layers, a broad plain stole with simple prayer signs down the front",
+"a string of big wooden prayer beads",
+"undyed cream cloth",
+"a straw rope with white paper streamers"
+],
+[
+"Nature",
+"skill",
+"a gardener's rain cape of woven straw and rushes in shaggy tiers over brown cloth, moss and small leaves caught in it",
+"a hay fork on the back",
+"leaf brown sacking",
+"a living vine grown round it"
+],
+[
+"Athletics",
+"skill",
+"a lumberjack's cloak of thick red and black checked wool blanket, a big fleece collar, wooden toggles",
+"a woodcutter's axe on the back",
+"coarse tan sailcloth, bulging",
+"a thick ship's rope wound three times"
+],
+[
+"Cooking",
+"skill",
+"a cook's cloak of flour dusted cream linen with a long ochre apron tied over it, a rolled kitchen towel round the neck, a soft round hood",
+"an iron frying pan on the back",
+"ochre sacking with patches",
+"a tin bowl and a wooden spoon at the knot"
+],
+[
+"Crafting",
+"skill",
+"a carpenter's cloak of tan work canvas with rows of tool pockets and wooden buttons, sawdust on the shoulders",
+"a long saw on the back",
+"brown canvas nailed to a wooden rim",
+"wooden planks nailed across"
+],
+[
+"Tailoring",
+"skill",
+"a tailor's cloak of many fine cloth samples in slate, rose and cream sewn together in neat patchwork, a measuring tape for a border",
+"a big pair of shears on the back",
+"slate cloth sewn shut with thick thread",
+"a ribbon and a big needle left in it"
+],
+[
+"Mining",
+"skill",
+"a miner's cloak of stiff grey waxed canvas, padded shoulders, stone dust and scrapes, a hard helmet shaped hood",
+"a pickaxe on the back",
+"dusty grey canvas",
+"a rope tied to two big rocks"
+],
+[
+"Artistry",
+"skill",
+"a player's cloak in two colours, faded rose and mustard, a dagged edge, small tassels, splashes of paint",
+"a lute on the back",
+"faded rose cloth with old paint splashes",
+"a rope with coloured rags"
+],
+[
+"Negotiation",
+"skill",
+"a merchant's cloak of wine red brocade with a gold thread pattern and a wide brown fur collar",
+"a pair of merchant's scales at the strap",
+"wine red cloth",
+"a rope with a price tag and a coin"
+],
+[
+"Leadership",
+"skill",
+"a commander's cape of navy cloth with braided cords, dull brass buttons and fringed shoulder boards, very straight",
+"a furled banner on the back",
+"navy cloth",
+"a rope with a torn pennant"
+],
+[
+"Intimidation",
+"skill",
+"a brute's cloak of black hide with a torn hem, iron studs and a chain across the shoulders",
+"a spiked mace on the back",
+"near black canvas",
+"a chain with iron spikes"
+],
+[
+"Lore",
+"skill",
+"a scholar's robe cloak of ink blue cloth with a wide square collar, ink stains, paper slips sticking out of its pockets",
+"a stack of tied books on the back",
+"ink grey cloth",
+"a rope with a hung parchment full of writing"
+],
+[
+"Smithing",
+"skill",
+"a smith's cloak of heavy scorched brown hide like a forge apron, big iron studs, burn holes with charred edges, a thick quilted hood",
+"a big forge hammer on the back",
+"soot grey canvas with burn holes",
+"iron bands riveted round"
+],
+[
+"Roguery",
+"skill",
+"a thief's cloak of thin charcoal cloth wrapped crosswise in layers, straps and many small pockets, a deep hood pulled low",
+"two crossed daggers on the back",
+"charcoal cloth",
+"a rope with five different locks"
+],
+[
+"Animal Handling",
+"skill",
+"a handler's cloak of thick quilted fawn cloth, claw scratches, patches of different animal furs, straw stuck to it",
+"a coiled whip and a big feed bag",
+"fawn canvas with claw marks",
+"a rope with a row of small bells"
+],
+[
+"Doctor",
+"skill",
+"a plague doctor's long coat cloak of black waxed cloth with a double row of buttons, a short stiff shoulder cape, a tight smooth hood",
+"a doctor's bag slung on the back",
+"clean white linen",
+"linen bandages wound round"
+],
+[
+"Alchemy",
+"skill",
+"an alchemist's cloak of teal oilcloth, bleached splashes and small burns, loops with corks and stoppers along the front",
+"a rack of corked bottles on the back",
+"teal cloth with bleached stains",
+"a rope with small corked bottles"
+],
+[
+"Survival",
+"skill",
+"a wanderer's cloak made of an olive tent cloth, mended with odd patches, cord lacing, a net with leaves and twigs over the shoulders, a rolled scarf",
+"a bedroll with a tin pot on the back",
+"olive tent cloth",
+"a rope with tent pegs"
+],
+[
+"Northern human",
+"race",
+"a northerner's cloak of thick grey bear pelt over blue grey wool, a huge white fur collar, bone buttons, rune stitching at the front",
+"a round painted wooden shield on the back",
+"grey hides sewn together, a fur edge",
+"a rope with a carved wooden rune board"
+],
+[
+"Western human",
+"race",
+"a knight's cape, quartered in royal red and cream, a dagged edge, a wide mantle over the shoulders",
+"a plain heater shield on the back",
+"red and cream striped cloth",
+"a rope with a castle's lead seal"
+],
+[
+"Eastern human",
+"race",
+"an eastern travelling cape of indigo cloth with a white wave pattern, wide straight shoulders, a flat knotted cord",
+"a wide straw hat hung on the back",
+"indigo cloth with a wave pattern",
+"a red silk cord in a neat flat knot"
+],
+[
+"Southern human",
+"race",
+"a desert cloak of light sun yellow cloth in long wrapped layers, striped sashes, a hood wound like a head scarf",
+"a round brass water flask on the back",
+"a patterned sand coloured carpet",
+"a tasselled cord"
+],
+[
+"Wolfkin",
+"race",
+"a cloak of shaggy grey wolf pelts, its hood shaped with two tall pointed wolf ears of fur standing up, a thick ruff round the neck",
+"a string of big fangs over the shoulder",
+"shaggy grey furs",
+"a rope with big fangs, the cloth torn by claws"
+],
+[
+"Catfolk",
+"race",
+"a cloak of soft russet striped velvet, its hood shaped with two wide triangular cat ears, a ribbon with a small bell at the neck",
+"a string of dried fish on the back",
+"russet striped cloth, frayed by claws",
+"a rope with a round bell"
+],
+[
+"Elf",
+"race",
+"a cloak of overlapping pale green leaf shaped pieces of silk, its slim hood drawn at each side into one short neat point, like a leaf's tip, slanting up and back close to the head, thin silver vine stitching",
+"a slender silver leaf brooch and a small harp on the back",
+"pale green cloth with a leaf hem",
+"a thin silver chain with a leaf lock"
+],
+[
+"Dragonkin",
+"race",
+"a tail cloak of overlapping dark red brown scales of hide with a plain round hood: the scaled cloak itself runs out at the back of its hem into one long thick tapering tail, the very same scales going on without a seam to its tip, lying on the ground and curling out to the side, a row of soft ridges down it",
+"nothing: the tail is the sign",
+"scorched scale patterned hide",
+"a hot glowing iron chain"
+],
+[
+"Orc",
+"race",
+"a cloak of raw olive and brown hides laced together with thick thongs and bone pegs, a boar bristle ridge on the hood",
+"a bone club on the back",
+"patched hides",
+"a rope with bones and a skull of a boar"
+]
 ]
