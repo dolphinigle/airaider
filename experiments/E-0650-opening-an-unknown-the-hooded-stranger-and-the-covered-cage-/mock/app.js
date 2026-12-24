@@ -5,16 +5,16 @@ const A = n => `art/${n}`, stars = n => `<span class="st">${'★'.repeat(n)}</sp
 const U = PEOPLE;
 const fit0 = u => !cap() && FIT[u.f] || [1, 0]; // ears and tails come on top of the body's height
 const fly = u => u.f ? `f-fly-${cap() ? 'cage' : 'cloak'}-${u.f}.webp` : `${cap() ? 'cloth' : 'cloak'}-fly-${u.c}.webp`;
-let lay = 'D', kind = 'recruit', num = 10, cur = 0, open = [], gone = [], busy = false, run = 0;
-const cap = () => kind === 'captive', list = () => U[kind].slice(0, num);
+let foot = 'h', solo = 5, lay = 'D', kind = 'recruit', num = 10, cur = 0, open = [], gone = [], busy = false, run = 0;
+const cap = () => kind === 'captive', list = () => num === 1 ? [U[kind][solo % 10]] : U[kind].slice(0, num);
 const HG = { bed: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 5v14M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-8v6"/><circle cx="6.5" cy="11" r="1.8"/></svg>', glass: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 3h12M6 21h12M7 3c0 5 4 6 5 9 1-3 5-4 5-9M7 21c0-5 4-6 5-9 1 3 5 4 5 9"/></svg>', bars: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M3 4h18M3 20h18M6 4v16M12 4v16M18 4v16"/></svg>' };
 const cover = u => u.f ? `f-${cap() ? 'cage' : 'cloak'}-${u.f}` : `${cap() ? 'cage' : 'cloak'}-${u.c}`, frame = (u, f) => A(`${u.id}-${f}.webp`);
 // a person or a cover standing on the floor at x, y; h = how tall a person is there
 function who(i, x, y, h, st) {
-  const u = list()[i], sits = !cap() && SIT[u.f] && (st === 'wait' || st === 'shake'), fit = sits ? SIT[u.f] : fit0(u), up = st !== 'wait' && st !== 'shake' && st !== 'jump', H = cap() ? h * 1.42 : h;
+  const u = list()[i], sitter = !cap() && SIT.n[u.f], sits = sitter && (st === 'wait' || st === 'shake'), fit = sits ? [SIT[foot][u.f][0], 0, 0] : fit0(u), seat = sitter && !sits && st !== 'seen' ? SIT.seats[u.f] : null, up = st !== 'wait' && st !== 'shake' && st !== 'jump', H = cap() ? h * 1.42 : h;
   const inside = up ? (cap() ? `<img class="body" style="height:${h * .82}px;bottom:${h * .345}px" src="${frame(u, 5)}" data-f="${i}" alt="${u.n}"><img src="${A('cage-open.webp')}" alt="" style="height:${H}px">` : `<img class="body" src="${frame(u, 7)}" data-f="${i}" alt="${u.n}">`)
-    + (st === 'open' ? `<img class="cloth" src="${A(fly(u))}" alt="" style="height:${H * .8}px">${u.f && ART[`f-loose-${cap() ? 'cage' : 'cloak'}-${u.f}.webp`] ? `<img class="loose" src="${A(`f-loose-${cap() ? 'cage' : 'cloak'}-${u.f}.webp`)}" alt="" style="height:${h * .5}px">` : ''}<i class="flash"></i>` : '') : `<img class="cover" src="${A((sits ? 'f-sit-' + u.f : cover(u)) + '.webp')}" alt="" style="height:${H * fit[0]}px;bottom:${-H * fit[1]}px;left:${H * (fit[2] || 0)}px">`;
-  return `<div class="who ${up ? 'seen ' : ''}${st} c${u.c} ${up || !u.f ? '' : 'is-' + u.f} ${!cap() && SIT[u.f] ? 'sitter' : ''} ${sits ? 'sits' : ''}" data-w="${i}" style="left:${x}px;top:${y}px;--h:${h}px;--t:${.5 + u.c * .28}s"><i class="rays"></i><i class="glow"></i><i class="sh"></i>${`<button class="hit" data-i="${i}" aria-label="${up ? u.n : 'Uncover'}" style="z-index:3;${cap() ? `width:${h}px;height:${H}px` : ''}"></button>`}${inside}</div>`;
+    + (st === 'open' ? `<img class="cloth" src="${A(fly(u))}" alt="" style="height:${H * .8}px">${u.f && ART[`f-loose-${cap() ? 'cage' : 'cloak'}-${u.f}.webp`] ? `<img class="loose" src="${A(`f-loose-${cap() ? 'cage' : 'cloak'}-${u.f}.webp`)}" alt="" style="height:${h * .5}px">` : ''}<i class="flash"></i>` : '') : `<img class="cover" src="${A((sits ? `f-sit-${foot}-${u.f}` : cover(u)) + '.webp')}" alt="" style="height:${H * fit[0]}px;bottom:${-H * fit[1]}px;left:${H * (fit[2] || 0)}px">`;
+  return `<div class="who ${up ? 'seen ' : ''}${st} c${u.c} ${up || !u.f ? '' : 'is-' + u.f} ${sitter ? 'sitter' : ''} ${sits ? 'sits' : ''}" data-w="${i}" style="left:${x}px;top:${y}px;--h:${h}px;--t:${.5 + u.c * .28}s"><i class="rays"></i><i class="glow"></i><i class="sh"></i>${seat ? `<img class="seat" src="${A(`f-seat-${u.f}.webp`)}" alt="" style="height:${h * seat[0]}px;left:${h * seat[1]}px">` : ''}${`<button class="hit" data-i="${i}" aria-label="${up ? u.n : 'Uncover'}" style="z-index:3;${cap() ? `width:${h}px;height:${H}px` : ''}"></button>`}${inside}</div>`;
 }
 const hint = (u, yes) => `<span class="chips"><span class="chip ${yes ? 'yes' : ''}"><img src="${A('sk-' + u.sk[0][0] + '.webp')}" alt="${u.sk[0][1]}"></span></span>`;
 const label = (i, x, y, seen) => { const u = list()[i]; return `<div class="lab ${lay === 'C' ? 'pl' : ''}" style="left:${x}px;top:${y}px">${!seen && lay === 'C' ? '' : `<b>${seen ? u.n : cap() ? 'Covered Cage' : 'Hooded Stranger'}</b>`}${stars(u.c)}${seen ? '' : hint(u)}</div>`; };
@@ -46,7 +46,7 @@ function calm(st) { const r = run, set = () => stage.querySelectorAll('[data-f]'
 async function uncover(i) {
   if (busy || open[i]) return; busy = true; const r = run, u = list()[i]; cur = i;
   if (lay === 'C') { st2[i] = 'shake'; draw(); } else draw('shake');
-  await wait(500 + u.c * 280); if (r !== run) return; if (lay === 'D' && !cap() && SIT[u.f]) { draw('jump'); await wait(330); if (r !== run) return; } open[i] = true;
+  await wait(500 + u.c * 280); if (r !== run) return; if (lay === 'D' && !cap() && SIT.n[u.f]) { draw('jump'); await wait(330); if (r !== run) return; } open[i] = true;
   if (lay === 'C') { st2[i] = 'open'; draw(); const t = i; setTimeout(() => { if (r === run) { st2[t] = 'seen'; const e = stage.querySelector(`[data-f="${t}"]`); if (e) e.src = frame(u, 0); } }, 1700); await wait(650); } else if (lay === 'D') { draw('open'); await wait(1150); if (r !== run) return; draw('big'); await wait(700); } else { draw('open'); await wait(1300); }
   busy = false;
 }
@@ -57,10 +57,10 @@ const NOTE = { D: 'Click the cover. The person shows where they stood, then the 
 function bar() {
   const seg = (id, o, v) => { $(id).innerHTML = o.map(([k, t]) => `<button data-v="${k}" aria-pressed="${String(k) === String(v)}">${t}</button>`).join(''); };
   $('#lay').hidden = true; // the picked one only (pt 2232); A, B and C stay in the code
-  seg('#kind', [['recruit', 'Strangers'], ['captive', 'Captives']], kind); seg('#num', [[1, 'One'], [10, 'Ten']], num); $('#way').hidden = num !== 10; seg('#way', [['all', 'Uncover all, then choose'], ['each', 'One by one']], way); $('#note').textContent = num === 10 ? (way === 'all' ? 'Click anyone, or Uncover all: everybody is uncovered on the spot, weakest first. A 4 or 5 star gets the big picture for a moment. Then click a person to see them and choose.' : 'Click anyone: the big picture comes in and you choose at once, then the next. Uncover all goes on by itself after each choice.') : NOTE[lay];
+  seg('#kind', [['recruit', 'Strangers'], ['captive', 'Captives']], kind); seg('#num', [[1, 'One'], [10, 'Ten']], num); $('#way').hidden = num !== 10; $('#hint').hidden = cap(); seg('#hint', [['h', 'Sitting: a slight hint'], ['n', 'Sitting: only the cloak']], foot); $('#again').textContent = num === 1 ? 'Next one' : 'Cover again'; seg('#way', [['all', 'Uncover all, then choose'], ['each', 'One by one']], way); $('#note').textContent = num === 10 ? (way === 'all' ? 'Click anyone, or Uncover all: everybody is uncovered on the spot, weakest first. A 4 or 5 star gets the big picture for a moment. Then click a person to see them and choose.' : 'Click anyone: the big picture comes in and you choose at once, then the next. Uncover all goes on by itself after each choice.') : NOTE[lay];
 }
 document.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const v = b.dataset.v;
-  if (b.id === 'again') return reset(); if (v) { const s = b.parentElement.id; if (s === 'lay') { lay = v; if (v === 'C') num = 4; } if (s === 'kind') kind = v; if (s === 'num') num = +v; if (s === 'way') way = v; return reset(); }
+  if (b.id === 'again') { solo++; return reset(); } if (v) { const s = b.parentElement.id; if (s === 'lay') { lay = v; if (v === 'C') num = 4; } if (s === 'kind') kind = v; if (s === 'num') num = +v; if (s === 'way') way = v; if (s === 'hint') foot = v; return reset(); }
   if (num === 10) return click10(b); if (busy) return; if (b.dataset.i) { const i = +b.dataset.i; if (open[i]) { cur = i; draw(); } else uncover(i); } if (b.dataset.go) { cur = +b.dataset.go; draw(); } if ('all' in b.dataset) all(); if (b.dataset.end) done(); });
 const fit = () => { const w = $('#wrap').clientWidth, k = Math.min(w / 1600, (innerHeight - 70) / 900); stage.style.transform = `translateX(${(w - 1600 * k) / 2}px) scale(${k})`; $('#wrap').style.height = 900 * k + 'px'; }; addEventListener('resize', fit); fit(); reset();
 for (const n of WARM) new Image().src = A(n);

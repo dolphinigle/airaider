@@ -6,16 +6,16 @@ def picture(im, key): # the sheet is the splash on the left and the faces on a k
     import numpy as np
     t = np.asarray(Image.open(key))[..., 3] < 30; x = next(x for x in range(500, im.width) if t[:, x:x + 6].mean() > .3); return (0, 0, x - 6, im.height)
 P = {'recruit': [ # id, name, cover flair, star, level, skills, wage, line
- ('southerner-woman--dual-wield-2', 'Meera', 'melee', 4, 7, 'melee 4 negotiation 2', 14, 'I fight with two swords. I heard you are hiring.'),
- ('westerner-man--athletics-5', 'Corvin', 'athletics', 2, 4, 'athletics 2 survival 1', 7, 'I can carry that. And that one too.'),
- ('easterner-man--frost-3', 'Renji', 'magic', 3, 6, 'magic 3 lore 2', 11, 'It is too hot in here. Can you open a window?'),
- ('orc-woman--cooking-2', 'Gurda', 'cooking', 2, 5, 'cooking 2 mining 2', 8, 'Where is your kitchen? I want to see it first.'),
- ('wolfkin-man--roguery-4', 'Silvan', 'wolfkin', 5, 8, 'roguery 5 negotiation 3', 18, 'My salon burned down, so I need work.'),
  ('elf-woman--bow-4', 'Ilyra', 'elf', 3, 6, 'ranged 3 nature 2', 11, 'I walked here from the forest. It took nine days.'),
+ ('westerner-man--athletics-5', 'Corvin', 'athletics', 2, 4, 'athletics 2 survival 1', 7, 'I can carry that. And that one too.'),
  ('northerner-woman--two-handed-heavy-4', 'Sigrun', 'northern', 2, 5, 'melee 2 leadership 2', 8, 'It is warm here. Do you always sweat this much?'),
- ('dragonkin-woman--intimidation-3', 'Vashti', 'dragonkin', 3, 6, 'intimidation 3 leadership 2', 11, 'People say I look angry. I am not angry.'),
  ('southerner-man--survival-4', 'Idris', 'survival', 2, 5, 'survival 2 nature 2', 8, 'I slept outside. There were many foxes.'),
- ('westerner-man--doctor-5', 'Anselm', 'doctor', 1, 3, 'doctor 1 alchemy 1', 5, 'Does anyone here have a cough?')],
+ ('westerner-man--doctor-5', 'Anselm', 'doctor', 1, 3, 'doctor 1 alchemy 1', 5, 'Does anyone here have a cough?'),
+ ('southerner-woman--dual-wield-2', 'Meera', 'melee', 4, 7, 'melee 4 negotiation 2', 14, 'I fight with two swords. I heard you are hiring.'),
+ ('easterner-man--frost-3', 'Renji', 'magic', 3, 6, 'magic 3 lore 2', 11, 'It is too hot in here. Can you open a window?'),
+ ('dragonkin-woman--intimidation-3', 'Vashti', 'dragonkin', 3, 6, 'intimidation 3 leadership 2', 11, 'People say I look angry. I am not angry.'),
+ ('orc-woman--cooking-2', 'Gurda', 'cooking', 2, 5, 'cooking 2 mining 2', 8, 'Where is your kitchen? I want to see it first.'),
+ ('wolfkin-man--roguery-4', 'Silvan', 'wolfkin', 5, 8, 'roguery 5 negotiation 3', 18, 'My salon burned down, so I need work.')],
  'captive': [
  ('southerner-man--thrall-melee-3', 'Jaro', 'melee', 3, 6, 'melee 3 athletics 2', 0, 'Give me my sword back.'),
  (ATH, 'Tavi', 'athletics', 2, 4, 'athletics 2 survival 1', 0, 'My legs are asleep. Let me out.'),

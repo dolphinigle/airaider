@@ -1,20 +1,20 @@
 {
 "recruit": [
 {
-"id": "southerner-woman--dual-wield-2",
-"n": "Meera",
-"f": "melee",
-"c": 4,
-"lv": 7,
+"id": "elf-woman--bow-4",
+"n": "Ilyra",
+"f": "elf",
+"c": 3,
+"lv": 6,
 "sk": [
 [
-"melee",
-"Melee",
-4
+"ranged",
+"Ranged",
+3
 ],
 [
-"negotiation",
-"Negotiation",
+"nature",
+"Nature",
 2
 ]
 ],
@@ -25,9 +25,9 @@
 3,
 3
 ],
-"w": 14,
+"w": 11,
 "k": 3,
-"say": "I fight with two swords. I heard you are hiring."
+"say": "I walked here from the forest. It took nine days."
 },
 {
 "id": "westerner-man--athletics-5",
@@ -59,122 +59,6 @@
 "say": "I can carry that. And that one too."
 },
 {
-"id": "easterner-man--frost-3",
-"n": "Renji",
-"f": "magic",
-"c": 3,
-"lv": 6,
-"sk": [
-[
-"magic",
-"Magic",
-3
-],
-[
-"lore",
-"Lore",
-2
-]
-],
-"at": [
-3,
-3,
-6,
-6,
-3
-],
-"w": 11,
-"k": 1,
-"say": "It is too hot in here. Can you open a window?"
-},
-{
-"id": "orc-woman--cooking-2",
-"n": "Gurda",
-"f": "cooking",
-"c": 2,
-"lv": 5,
-"sk": [
-[
-"cooking",
-"Cooking",
-2
-],
-[
-"mining",
-"Mining",
-2
-]
-],
-"at": [
-3,
-7,
-6,
-3,
-7
-],
-"w": 8,
-"k": 1,
-"say": "Where is your kitchen? I want to see it first."
-},
-{
-"id": "wolfkin-man--roguery-4",
-"n": "Silvan",
-"f": "wolfkin",
-"c": 5,
-"lv": 8,
-"sk": [
-[
-"roguery",
-"Roguery",
-5
-],
-[
-"negotiation",
-"Negotiation",
-3
-]
-],
-"at": [
-4,
-7,
-3,
-7,
-7
-],
-"w": 18,
-"k": 2,
-"say": "My salon burned down, so I need work."
-},
-{
-"id": "elf-woman--bow-4",
-"n": "Ilyra",
-"f": "elf",
-"c": 3,
-"lv": 6,
-"sk": [
-[
-"ranged",
-"Ranged",
-3
-],
-[
-"nature",
-"Nature",
-2
-]
-],
-"at": [
-3,
-4,
-3,
-7,
-4
-],
-"w": 11,
-"k": 2,
-"say": "I walked here from the forest. It took nine days."
-},
-{
 "id": "northerner-woman--two-handed-heavy-4",
 "n": "Sigrun",
 "f": "northern",
@@ -193,15 +77,131 @@
 ]
 ],
 "at": [
+3,
+3,
+6,
+6,
+3
+],
+"w": 8,
+"k": 1,
+"say": "It is warm here. Do you always sweat this much?"
+},
+{
+"id": "southerner-man--survival-4",
+"n": "Idris",
+"f": "survival",
+"c": 2,
+"lv": 5,
+"sk": [
+[
+"survival",
+"Survival",
+2
+],
+[
+"nature",
+"Nature",
+2
+]
+],
+"at": [
+3,
+7,
+6,
+3,
+7
+],
+"w": 8,
+"k": 1,
+"say": "I slept outside. There were many foxes."
+},
+{
+"id": "westerner-man--doctor-5",
+"n": "Anselm",
+"f": "doctor",
+"c": 1,
+"lv": 3,
+"sk": [
+[
+"doctor",
+"Doctor",
+1
+],
+[
+"alchemy",
+"Alchemy",
+1
+]
+],
+"at": [
+4,
+7,
+3,
+7,
+7
+],
+"w": 5,
+"k": 2,
+"say": "Does anyone here have a cough?"
+},
+{
+"id": "southerner-woman--dual-wield-2",
+"n": "Meera",
+"f": "melee",
+"c": 4,
+"lv": 7,
+"sk": [
+[
+"melee",
+"Melee",
+4
+],
+[
+"negotiation",
+"Negotiation",
+2
+]
+],
+"at": [
+3,
+4,
+3,
+7,
+4
+],
+"w": 14,
+"k": 2,
+"say": "I fight with two swords. I heard you are hiring."
+},
+{
+"id": "easterner-man--frost-3",
+"n": "Renji",
+"f": "magic",
+"c": 3,
+"lv": 6,
+"sk": [
+[
+"magic",
+"Magic",
+3
+],
+[
+"lore",
+"Lore",
+2
+]
+],
+"at": [
 6,
 4,
 7,
 3,
 7
 ],
-"w": 8,
+"w": 11,
 "k": 2,
-"say": "It is warm here. Do you always sweat this much?"
+"say": "It is too hot in here. Can you open a window?"
 },
 {
 "id": "dragonkin-woman--intimidation-3",
@@ -233,20 +233,20 @@
 "say": "People say I look angry. I am not angry."
 },
 {
-"id": "southerner-man--survival-4",
-"n": "Idris",
-"f": "survival",
+"id": "orc-woman--cooking-2",
+"n": "Gurda",
+"f": "cooking",
 "c": 2,
 "lv": 5,
 "sk": [
 [
-"survival",
-"Survival",
+"cooking",
+"Cooking",
 2
 ],
 [
-"nature",
-"Nature",
+"mining",
+"Mining",
 2
 ]
 ],
@@ -259,24 +259,24 @@
 ],
 "w": 8,
 "k": 3,
-"say": "I slept outside. There were many foxes."
+"say": "Where is your kitchen? I want to see it first."
 },
 {
-"id": "westerner-man--doctor-5",
-"n": "Anselm",
-"f": "doctor",
-"c": 1,
-"lv": 3,
+"id": "wolfkin-man--roguery-4",
+"n": "Silvan",
+"f": "wolfkin",
+"c": 5,
+"lv": 8,
 "sk": [
 [
-"doctor",
-"Doctor",
-1
+"roguery",
+"Roguery",
+5
 ],
 [
-"alchemy",
-"Alchemy",
-1
+"negotiation",
+"Negotiation",
+3
 ]
 ],
 "at": [
@@ -286,9 +286,9 @@
 6,
 7
 ],
-"w": 5,
+"w": 18,
 "k": 2,
-"say": "Does anyone here have a cough?"
+"say": "My salon burned down, so I need work."
 }
 ],
 "captive": [
