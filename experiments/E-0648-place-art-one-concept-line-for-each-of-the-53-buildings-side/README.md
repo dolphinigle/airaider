@@ -25,6 +25,8 @@ The designer wants a system, a table and a core document for building and locati
 
 First draft, 53 lines. The designer dropped the "thing seen first" column and the empty floor (pt 2215); round 2 merges the columns, adds each building's worker places from the ledger, and lets the big pieces of nineteen rooms stand out on the floor. Round 3 (pts 2221, 2222): the worker count became everyone who stands in the room and in which pose, read for all 53 from v5's `web/hold/life.ts` and the rulings, after the designer named four rooms the ledger's Job slots alone had missed. Waiting for the designer. Of the fifteen with an accepted picture, seven keep their room as drawn; eight get a new space (Tavern, Dormitory, Prison, Torture Chamber, Training Ground, Training Pit, Warehouse, Embassy). Nothing is drawn yet.
 
+**The names** (`names.tsv`, the page's Names tab): each building's name in v5, the proposed one if it changes, what it does, why, and other ideas to tap; the reader's own picks stay in the browser and copy as text. Waiting on the designer.
+
 ## Verdict
 
 Open.

@@ -131,7 +131,7 @@ The most people each room is drawn for, who they are, and their sprite pose ([th
 
 ## Steps
 
-1. **The buildings' concepts and final names** (pt 2253): what each building is, what happens in it, what each tier adds, where it may stand (any floor, the ground, below), its one foreground if any, and the name it keeps. The designer is still settling what a concept is; no rows and no room pictures until then (pts 2300, 2301). All current names are placeholders until this is settled with the designer.
+1. **The buildings' concepts and final names** (pt 2253): what each building is, what happens in it, what each tier adds, where it may stand (any floor, the ground, below), its one foreground if any, and the name it keeps. **Now: the names** (pt 2339): 14 renames proposed, E-0648 `names.tsv`, waiting on the designer; then the concepts. A name fits one room of a fort, says what you go there for, holds at every tier and below ground, and is not mixed up with another (*Claude's*). All current names are placeholders until then; no room pictures yet (pt 2300).
 2. The principles and columns, agreed. *Done.*
 3. One line for every building, side by side; the designer reads them. Redone after step 1.
 4. Full rows (the four tiers, the one foreground if any, windows and floor, a composition for the people of its row, the version below ground), then a read across the table for lookalikes.

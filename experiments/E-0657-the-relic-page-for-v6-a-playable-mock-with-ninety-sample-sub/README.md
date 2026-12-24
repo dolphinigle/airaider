@@ -27,3 +27,9 @@ The designer (D-1103 point 2335): relics are next, before loot; relic subtypes g
 Round 1: all ninety cut out whole, each one piece a cell (one sheet gives 15 subtypes, so 300 are 20 sheets).
 
 The page: https://claude.ai/artifact/3cLYen1Cpk7FsL3VP5SeQU (slug `15215ad0-71d8-4a73-8c17-565f29daac6d`). Haiku found no wrong or cut-off picture among the ninety, and no overlap after the people rows were widened. *Claude's* pick is B. **Asked, waiting for the designer:** which layout; whether a subtype is one concrete thing; how many (about 300 suggested, 50 a Type).
+
+**Round 2 (point 2338):** A chosen, B and C taken out of the mock (they are in git, commit "round 1"). A person's row now shows level, every skill, the five attributes and the relic's change on the stat itself; the game's unit selector stands over the people (`sel`, `people`); relics are cards in the approved rarity look. `node shots.cjs raw/shots A` and `acts` pass, including every person's row for every relic (23,040 lines).
+
+**The finished pictures:** `node refs2.cjs` takes the layouts from the mock at double size with their contents as JSON; `compose2.py` writes the prompts from that JSON, so every number in a prompt is the mock's; `jobs2.txt`. References: the layout, the game's finished look, the approved rarity cards, then the relic list, the people and the big card enlarged.
+
+**Pictures shown (`pics.json`):** `c2-relic-e` (c, mended by `mend2.py`: Edrik's d, Survival's half star), `c2-person-c`, `c2-best-b`. Haiku compared every row with the mock: names, numbers, faces, relics and gain colours match. Known differences: the tiny building icons on the chips are the painter's own (a mug for the Tavern, a tub for the Bathhouse); in `c2-person-c` Athletics' fourth star reads darker than half. The image tool takes at most five references; six gave no picture. `ONLY=best node refs2.cjs` takes one layout alone.
