@@ -1,5 +1,5 @@
 building	slots	who	pose
-Gate	3	the quest's squad coming home; newcomers walk in too	walk
+Gate	2	guards	idle
 Library	1	Librarian	work
 Library	1	merc visiting on a break	idle
 Colosseum	1	Gladiator	wind-up, attack
@@ -51,9 +51,9 @@ Common Room	2	mercs off duty	leisure
 Dormitory	1	Maid	work
 Dormitory	4	mercs off duty	rest
 Prison	4	thralls off duty	rest
-Torture Chamber	3	Torturers	work
-Pillory Hall	3	Punishers	wind-up, attack
-Watchtower	3	Overseers	wind-up, attack
+Torture Chamber	5	Torturers	work
+Pillory Hall	5	Punishers	wind-up, attack
+Watchtower	5	Overseers	wind-up, attack
 Thrall Mess	2	thralls off duty	leisure
 Discipline Yard	2	thralls off duty	idle
 Captive Yard	2	thralls off duty	idle
@@ -65,9 +65,9 @@ Arsenal	1	spare, nobody yet
 Inn	5	Recruiters	work
 Reliquary	1	spare, nobody yet	
 Training Ground	2	Trainers	wind-up, attack
-Training Ground	1	merc in training	wind-up, attack
+Training Ground	2	mercs in training	wind-up, attack
 Training Pit	2	Trainers	work
-Training Pit	1	thrall or captive in training	changes: surprised, rest, work, angry, idle
+Training Pit	2	thralls or captives in training	changes: surprised, rest, work, angry, idle
 Market	2	travelling traders, in later events	idle, talk
 Contracts Office	2	mercs being loaned	idle
 Warehouse	1	spare, nobody yet	
