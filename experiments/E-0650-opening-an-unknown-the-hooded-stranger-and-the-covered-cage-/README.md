@@ -82,16 +82,25 @@ A and B liked, covers vary, thralls too (pt 2226); a cover per skill and per rac
 
 ## Round 33: the reveal screen as finished pictures
 
-Asked for in points 2284 and 2298: before any is opened, one opened, a 4 and a 5 star, the summary. Seven drafts at the third foyer, on the page's Pictures tab: `c33-before`, `-opened`, `-looked-at` (hire or dismiss), `-four`, `-five`, `-sum-stand` (summary A, they stand in the hall), `-sum-cards` (summary B, rarity cards with ticks). **No verdict yet.**
+Asked for in points 2284 and 2298: before any is opened, one opened, a 4 and a 5 star, the summary. Seven drafts at the third foyer, on the page's Pictures tab: `c33-before`, `-opened`, `-looked-at` (hire or dismiss), `-four`, `-five`, `-sum-stand` (summary A, they stand in the hall), `-sum-cards` (summary B, rarity cards with ticks). **Verdict (point 2310):** the hire-or-dismiss view and both summaries drop out; round 34 replaces the set.
 - **How:** `frames33.cjs <out> <first|four|five|sum>` takes exact layouts from the packed mock (bars and plates laid on top), `compose33.py` writes the prompts, the layout goes in as the first picture and the farm screen as the style. People, places, words and numbers held.
 - **Faults mended** (`compose33fix.py`, `patch33.py`: the picture redrawn with one small change, only that spot laid over the first): Vashti's outline green for blue in summary A. First drawings kept as `c33-*-first.png`.
 - **Left:** in `before` and `opened` the first and third star rows of the back row are miscounted (should be 3 and 2); a redraw with only that change kept the fault, and the layout's rows laid in left seams, so mend it when the final is drawn; in summary A the front row's plates lie over their feet; small skill icons are approximate.
+
+## Round 34: the mixed pull
+
+Asked for in point 2310: every skill shown; below 4 stars a small plate (name, stars, skills), the card only for 4 and 5; recruits, captives and relics in one pull, opened together; the deciding elsewhere, behind "Go to ...". First as a mock (the page's mock tab, "Mixed"), then six drafts on the Pictures tab: `c34-before`, `-burst`, `-four` (a captive), `-relic`, `-five`, `-end`. **No verdict yet.**
+- **The mock:** `mock/mix.js`. Five recruits, three captives (two caged, one tied), two relics (veiled, wrapped). All below 4 stars burst at once, then the 4 and 5 stars one by one with their card. The buttons open the accepted Dormitory and Prison screens as pictures.
+- **Sizes:** most mercs have 3 or 4 starred skills (mercs.md), so a plate holds four icons of 42 px with a gold number, at 292 px spacing; back plates above the heads, front plates under the feet, so none covers a face or feet.
+- **Drawn as round 33:** `frames34.cjs <out> <a|b|c>` (layouts and checks in three parts, about 25 s together), `compose34.py`, `drawall.sh jobs34.txt` (about 2 to 3 minutes for six).
+- **Checked** (Haiku, on enlarged crops): names, stars, numbers and people right in all six but one: in `c34-before` the cage at the front right has 3 stars instead of 4; mend it when the final is drawn.
+- **Open:** the Dormitory screen has no place for recruits waiting to be hired; the Prison has its strip of pens.
 
 ## Handover: the opening mock
 
 For the session that builds the opening (pt 2298). What is settled, and how to draw more of it, is in [concept-art.md](../../docs/design/concept-art.md) section 5; this is the groundwork behind it. Motions and timings are *Claude's*, liked in the mock but never ruled on one by one.
 
-**Play it:** https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA, or `python3 pack.py`, then open `raw/page/index.html`. Switches: strangers, captives, relics; the foyer by Gate tier; one or ten; uncover all or one by one; the two versions of each.
+**Play it:** https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA, or `python3 pack.py`, then open `raw/page/index.html`. Switches: mixed (point 2310, the one that counts), strangers, captives, relics; the foyer by Gate tier; one or ten; uncover all or one by one; the two versions of each.
 
 **The code** (`mock/`): `app.js` (one person, `who()` builds a figure on the floor), `ten.js` (the ten: `place()` the ten spots, `uncover10`, `all10`, `moment`), `relic.js`, `style.css` (all motions; the last blocks win), data in `people.json` (example people), `sit.json`, `cap.json`, `tied.json`, `fit.json`, `wide.json` (sizes against a standing body). `reveal.js` and layouts A to C are dropped tries.
 
