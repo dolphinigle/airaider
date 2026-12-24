@@ -1,6 +1,7 @@
 // The ten pull (pt 2250): five in front, five behind, all on the floor; no strip. Two ways to play it. Uses app.js's pieces (list, who, pic, facts, say, frame, cap, A, stars)
 let way = 'all', view = -1, kept = [], show = -1, auto = false, anim = [];
-const spot = i => { const b = i < 5, k = i % 5 - 2, c = cap(); return b ? [800 + k * (c ? 276 : 280) - (c ? 60 : 54), c ? 640 : 634, c ? 350 : 500] : [800 + k * (c ? 276 : 280) + (c ? 60 : 54), c ? 890 : 862, c ? 380 : 540]; };
+const spot = i => { const [x, y, h] = place(i), low = y + h * fit0(list()[i])[1] - 894; return [x, y - Math.max(0, cap() ? 0 : low), h]; }; // a tail stays on the screen
+const place = i => { const b = i < 5, k = i % 5 - 2, c = cap(); return b ? [800 + k * (c ? 276 : 280) - (c ? 60 : 54), c ? 640 : 634, c ? 350 : 500] : [800 + k * (c ? 276 : 280) + (c ? 60 : 54), c ? 890 : 862, c ? 380 : 540]; };
 const tall = h => cap() ? h * 1.42 : h, free = () => list().map((_, i) => i).filter(i => !open[i] && !gone[i]);
 const tag = i => { const u = list()[i], [x, y, h] = spot(i), b = i < 5; return `<div class="tag c${u.c} ${kept[i] ? 'in' : ''}" data-t10="${i}" style="left:${x}px;top:${b ? y - tall(h) - (open[i] ? 62 : 34) : y - (open[i] ? cap() ? 50 : 24 : cap() ? 24 : -4)}px">${open[i] ? `<b>${kept[i] ? '<i>✓</i>' : ''}${u.n}</b>` : ''}${stars(u.c)}</div>`; };
 const one = i => gone[i] ? '' : who(i, ...spot(i), anim[i] || (open[i] ? 'seen' : 'wait')) + tag(i);
