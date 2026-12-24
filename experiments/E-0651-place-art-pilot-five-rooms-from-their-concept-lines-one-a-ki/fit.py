@@ -14,7 +14,7 @@ CAST = {  # the short prompts' rooms (room.py)
  'rooms/dormitory-T2': [('northerner-man--fae-1', P.REST), ('catkin-woman--alchemy-1', P.LEISURE), ('orc-man--polearm-1', P.REST), ('elf-woman--elemental-4', P.LEISURE)],
  'rooms/prison-T3': [('dragonkin-man--thrall-cooking-2', P.REST), ('orc-woman--thrall-cooking-5', P.REST), ('southerner-woman--thrall-cooking-5', P.REST), ('easterner-man--thrall-cooking-1', P.REST)],
  'rooms/prison-one-cell-T3': [('dragonkin-man--thrall-cooking-2', P.REST), ('orc-woman--thrall-cooking-5', P.REST), ('southerner-woman--thrall-cooking-5', P.REST), ('easterner-man--thrall-cooking-1', P.REST)]}
-CAST.update({k+'n': v for k, v in CAST.items() if k.startswith('rooms/')})
+CAST.update({k+s: v for k, v in list(CAST.items()) if k.startswith('rooms/') for s in 'ns'})
 HINT = {'rooms/prison-T3': ' The iron bars are drawn in front of the people: the first four places are one inside each of the four cells, behind its bars, on the cell floor.', 'rooms/dormitory-T2': ' The first four places are one near each of the four beds.'}
 def grad(a): g = N.gaussian_filter(a@[.299, .587, .114], 1.2); return np.hypot(N.sobel(g, 0), N.sobel(g, 1))
 def shift(a, b, m):  # best whole-pixel move of b onto a, by edges inside mask m; and how well they match there (1 = the same)

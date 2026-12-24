@@ -24,6 +24,31 @@ R = """The attached picture is a room of a 2D side-view game with three grown-up
 {name}: {space}; {tier}. It has {things}. At the front, out on the floor: {front}, {high}.{hang}
 
 """
+# the finishing call: the crop to scale (norm.py) cuts the edges off and is soft, so the cropped room is painted once more, sharp and with its front whole; nothing is cropped after it
+FIN = """The attached picture is a room of a 2D side-view game with three grown-ups standing in it. It was enlarged, so it is blurry and the things at its edges are cut off. Paint it again, crisp and finely detailed. The framing, the room and the three people stay exactly where they are, at exactly the same size: no zooming out.
+
+Its front pieces, nearest the viewer, are all there, whole and inside the frame. Out on the floor: {front}, {high}.{hang}
+
+"""
+# the front left to the tool (the designer: "Probably the front pieces are forced?")
+FREE = """The attached picture is a room of a 2D side-view game, {name}, with three grown-ups standing in it. It was enlarged, so it is blurry and things at its edges are cut off. Paint the same picture again, crisp and finely detailed, those things whole. The framing, the room and the three people stay exactly where they are, at exactly the same size: no zooming out.
+
+"""
+# the short one, from scratch (the designer: "You probably overspecc again"): what the room is, and two pictures
+SHORT = """{name} in a fantasy mercenary company's fort: {space}; {tier}. A wide side-view game scene, seen straight on. What is nearest the viewer belongs to this room and is where it would really be.
+
+The first attached picture is the fort: match its materials. The second shows three of the company's people: they stand in the room exactly there, at exactly that size, and the room is built to fit them.
+
+"""
+WFREE = """The attached picture is a room of a 2D side-view game. Draw one layer of it alone: only its foreground, everything nearer to the viewer than the three people: along the bottom, at the sides, and hanging into the top, in exactly the same place, size and look, in the same wide 16:9 frame. The people, the room behind them and the floor with its rugs are left out. All the rest is empty, with no floor or shadow.
+
+"""
+WBFREE = """The attached picture is a room of a 2D side-view game. Paint the same picture again with these changes:
+- The three people are gone: the room behind them shows instead.
+- Its foreground is gone, everything nearer to the viewer than the people, along the bottom, at the sides and hanging into the top: the floor and wall behind show instead. The floor and its rugs stay.{out}
+Everything else stays exactly as it is.
+
+"""
 WF = """The attached picture is a room of a 2D side-view game. Draw one layer of it alone: only the pieces nearest the viewer ({front}), in exactly the same place, size and look, in the same wide 16:9 frame. Things of the same kind farther back, on the walls or by the windows, belong to the room and are left out, and so are the people. All the rest is empty, with no floor or shadow.
 
 """
@@ -51,11 +76,15 @@ def prompts(b, t, below=False):
     if r['front'] == 'none' and not r.get('hang'):  # an empty front is fine (the designer): two calls, no front layer
         a = ' At the front, out on the floor: {front}, {high}.{hang}'; assert a in w; return {'W': w.replace(a, '').format(**f)+END, 'WB': WB.replace('\n- The pieces nearest the viewer ({front}) are gone: the floor and wall behind them show instead. Things of the same kind farther back, on the walls or by the windows, stay.', '').format(out=out)+STYLE+'\n'}
     if r['front'] == 'none': w = w.replace(' At the front, out on the floor: {front}, {high}.', '')
-    return {'W': w.format(**dict(f, front=r['front']))+END, 'R': R.format(**dict(f, front=r['front']))+END, 'WF': WF.format(**f)+STYLE+'\nBackground: fully transparent.\n', 'WB': WB.format(out=out, **f)+STYLE+'\n'}
+    return {'W': w.format(**dict(f, front=r['front']))+END, 'R': R.format(**dict(f, front=r['front']))+END, 'FIN': FIN.format(**dict(f, front=r['front']))+END, 'WF': WF.format(**f)+STYLE+'\nBackground: fully transparent.\n', 'WB': WB.format(out=out, **f)+STYLE+'\n'}
 SEASON = '\n- It is {s}: {w}.'
 YEAR = {'spring': 'young green shoots, blossom on the trees, spring flowers', 'summer': 'everything is green and in full flower', 'autumn': 'ripe crops, orange and red leaves, warm low light',
         'winter': 'bare branches, crops at rest, snow on the ground outdoors. The room itself, under its roof, is dry and free of snow'}
 OPEN_WINTER = 'cold pale light, snow lying on the floor and along the railing'
+def free(b, t):
+    r = ROWS[b]; n = 'the '+b.lower(); out = OUT_G.format(own=OWN[b]) if b in OWN else OUT
+    return {'W': FREE.format(name=n)+END, 'WF': WFREE+STYLE+'\nBackground: fully transparent.\n', 'WB': WBFREE.format(out=out)+STYLE+'\n'}
+def short(b, t): r = ROWS[b]; return SHORT.format(name='The '+b.lower(), space=r['space'], tier=TIER[t])+STYLE+' The things in the room are colourful. No text, letters or numbers anywhere.\n'
 def seasons(b, t):  # each season's background, from the whole picture; '2' = the plain picture and winter, '4' = where plants or animals show. The front pieces stay the same
     p = prompts(b, t)['WB']; a = '\nEverything else stays exactly'; assert p.count(a) == 1
     return {f'WB-{s}': p.replace(a, SEASON.format(s=s, w=OPEN_WINTER if s == 'winter' and b in ('Guard Post', 'Discipline Yard', 'Thrall Yard') else YEAR[s])+a) for s in (('spring', 'summer', 'autumn', 'winter') if ROWS[b]['seasons'] == '4' else ('winter',))}

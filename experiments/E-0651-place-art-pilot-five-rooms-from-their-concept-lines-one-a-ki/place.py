@@ -52,7 +52,7 @@ def lift(im):  # the front pieces with a real alpha: as they came (round 10 on),
 DEEP = ('library',)   # a long aisle running back: whoever is far is clearly smaller (the designer); its lines meet at 55% of the height (horizon.py)
 def size(room, y):  # a person's height at depth y, one rule for every building (the designer: "size looks good now, i think this is the target"): 50% of the picture at y 85, 47% at 76; 38% at 76 in a deep room
     n = pathlib.Path(room).name.removesuffix('-X')
-    if not n.endswith('n'): return P_H
+    if not n.endswith(('n', 's')): return P_H
     return .50*(y-47.5)/(85-47.5) if n.startswith(DEEP) else .50-(85-y)/3/100
 def show(room):
     im = Image.open(RAW/f'pics/{room}.png').convert('RGBA'); W, Hh = im.size; ps = json.loads((RAW/f'places/{room}.json').read_text())['places']; cast = CAST[room]

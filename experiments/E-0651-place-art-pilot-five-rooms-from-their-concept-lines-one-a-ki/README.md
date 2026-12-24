@@ -149,6 +149,17 @@ The Gate as the place for openings was dropped (point 2252); its accepted pictur
 - **Prison, twice:** the first redraw left the bars open in the middle and lost the rack and the rope; the prompt had dropped the line that the bars cross the whole room. With it: unbroken, door shut, all pieces there. `cells.py` now finds the four places itself, where the bars cover the least of each head (0 to 3%) and nobody overlaps.
 - One of 21 calls came back without a picture and drew at the second try.
 
+**Round 17, short prompts and a second painting** (point 2291; `full.sh`, `short-chain.py`, `size.py`, `quality.py`, `samples.py`).
+
+- **What was wrong in round 16:** the crop took front pieces off (share of the picture covered, round 12 to 16: Garden 32 to 10%, Laundry 29 to 5, Prison 28 to 15, Apothecary 27 to 14) and softened all but the Library (edge strength as drawn to cropped: Prison 10.7 to 8.9, Laundry 10.3 to 8.5). The page also compressed each picture twice; now once.
+- **Painted again after the crop** (the FIN prompt, front pieces still listed): sharp, but the front looked "somewhat stuck on" in the Garden (Haiku).
+- **"A rich natural foreground, some of it hanging into the top"** put vines and wisteria into the Kitchen, Library and Prison. Dropped; now "What is nearest the viewer belongs to this room and is where it would really be".
+- **The short prompt** is about 125 words. It ignores the size reference more (people at 54 to 96% of it), so the crop is deeper and the second painting matters more. "At exactly the same size: no zooming out" has to stay in the second painting; without it five rooms zoomed out.
+- **Final:** Garden, Laundry and Apothecary at 98 to 106% of the asked size; Kitchen and Library were still 84 to 90% and were painted three more times, the first of each (100, 98%) used. Sharpness 11.9 (Prison) to 17.2 by room, against 8.4 to 13.9 on the page before.
+- **Front still covers less than in round 12:** Garden 14%, Kitchen 18, Library 28, Laundry 11, Apothecary 11; the Prison 30, bars included.
+- **The Prison is not from the short prompt.** That one first left the bars out, then drew them so dense that they covered a quarter of every head. The one shown is round 16's room painted again with no list of front pieces (bars over 0 to 3% of each head).
+- Haiku on the six staged rooms: no face covered, sizes right, nothing doubled; the backgrounds have no person left. The Apothecary's blue potion stands awkwardly in front of the cat-girl's legs.
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict
