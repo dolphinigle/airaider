@@ -243,9 +243,9 @@ What the other buildings add:
 | `screens/building-15-gate.jpg` | Prestige only: the four gates, the last for sale. |
 | `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | Six a sheet, man then woman: 1 northerner, westerner, easterner; 2 southerner, elf, orc; 3 wolfkin, catkin, dragonkin. |
 
-### Opening an unknown: the covers of mercs, captives and relics (9)
+### Opening an unknown: the covers of mercs, captives and relics, and the foyer (15)
 
-Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295; E-0650; playable mock https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA). A merc from a ticket waits wholly hidden under a cloak, standing or sitting. **Settled: the covers only.** Not settled: the reveal's own background, how ten are played, the interface (pt 2284).
+Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295; E-0650; playable mock https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA). A merc from a ticket waits wholly hidden under a cloak, standing or sitting. **Settled: the covers, the outline and the place (the foyer, pt 2298).** Not settled: how ten are played, the interface, the Gate's number of steps (four in the data, six foyers). The mock's motions and scripts for the session that builds it: [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md), "Handover".
 
 | Picture | What it shows |
 |---|---|
@@ -258,6 +258,7 @@ Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295;
 | ![tiers 2](../img/concept-art/opening/tiers-2.jpg) `opening/tiers-2.jpg` | By tier: Cooking, Wolfkin |
 | ![captives](../img/concept-art/opening/captives.jpg) `opening/captives.jpg` | Captives: the half-draped cage; tied up in the cloak |
 | ![relics](../img/concept-art/opening/relics.jpg) `opening/relics.jpg` | Relics by tier: wrapped; veiled on a pillar |
+| `opening/foyer-T1.jpg` to `foyer-T6.jpg` | The fort's foyer, empty, by the Gate's tier: logs; timber and plaster; stone; carved stone, dark wood and gold; white marble; dark enchanted marble with silver and pale-blue lines |
 
 **The rules, for every merc cover:**
 - **Which cover:** one per skill lean and one per race lean, and a plain one; a ticket with several leans wears one of them at random (pt 2228). Two variations each at least; 1 and 2 stars may share (pt 2228). The narrow trim along the hem is the star's colour: grey, green, blue, purple, gold.
@@ -279,6 +280,8 @@ Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295;
 Prompts and cutters, all in E-0650: standing `compose17.py`, `compose19.py`, `covers6.py`; sitting `compose23.py`, `covers8.py`, `covers9.py`. `covers.json` there is a first draft of texts for all 31, not a table.
 
 **The rarity on everyone (pt 2295):** a glow in the star's colour on the floor under them, and a thin outline in the same colour round their outside, covered and uncovered, mercs, captives and relics alike. Drawn by the game, never painted in; round a cage only the outside, not the gaps between the bars.
+
+**The place: the fort's foyer (pts 2297, 2298).** Every opening, of mercs, captives and relics, happens in the entrance hall just inside the Gate, never in the gate room, in the tier of the Gate. One hall in six stages of the fort's own materials: the closed front doors in the middle of the back wall, two tall windows a side with moonlight, a hanging light a side, plain dark-blue hangings without an emblem; the floor open and empty from about 57 to 63% of the height down to the bottom edge. Night, dim, the middle calmest, so the rarity colours stand out. To draw: attach `samples/foyer-layout.webp` for layout and style, and for T1 to T4 the Hold's picture of that tier for the materials (`compose32.py`). T4's floor starts lower (about 72%): the mock enlarges it by 1.22 from the bottom edge; T4 and T5 are dimmed a little.
 
 **By tier (mercs).** The same trade at four ranks, in order at a glance by stuff, wear, shoulders and the thing on the back: 1-2 stars poor and patched, 3 the plain good cover above, 4 a proven champion's, 5 a legend's, with gold and a faint glow; old, heavy and real, never gaudy. Same size, hood and dark face at every rank. To draw: attach the accepted 3-star figure as the ruler, the other three beside it (`samples/tiers-*.webp`, prompts `compose25.py`).
 
@@ -302,7 +305,7 @@ One look for everything with a rarity: units, items, lootboxes (pt 2099; written
 
 ## 7. Next
 
-**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Now: opening an unknown** (E-0650): the covers of mercs, captives and relics are accepted (pts 2275, 2295, section 5). Next the reveal screen with a background of its own in four moments: before any is opened, one opened, a 4-star and a 5-star opened, the summary (pt 2284); then loot (E-0647). A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the reveals (the recruit draw and the box opening, half interface); the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
+**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Now: opening an unknown** (E-0650): the covers of mercs, captives and relics and the foyer are accepted (pts 2275, 2295, 2298, section 5). Next the reveal screen's pictures in the foyer in four moments: before any is opened, one opened, a 4-star and a 5-star opened, the summary (pt 2284); then loot (E-0647). A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the reveals (the recruit draw and the box opening, half interface); the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
 
 The Hold, for the mixed company: one picture at a time, each shown to the designer before the next (pt 1868):
 0. **The quest screens again, with side quests on them** (pt 2160; next): the board and the assignment screen show the Contracts Office's offers and the Broker's Hall's requests too; `screens/quest-1` to `quest-4` had only quests. **Done:** quest-1 (pt 2171); quest-3 needs none. quest-4 (pt 2172). **quest-2 stays as it was accepted** (pt 2173): the squad screen has nothing of side quests; one is filled from a small window over the board (a click on its note; E-0641's mock 1), as v5 does. Item done.

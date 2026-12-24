@@ -78,3 +78,29 @@ A and B liked, covers vary, thralls too (pt 2226); a cover per skill and per rac
 - Round 27 (`compose29.py`, `covers11.py`, `cuffs.py`, pt 2292): the open-front cage dropped. Captives' two versions now: the half-draped cage, which bursts apart, and the tied-up cloak drawn again as a person (standing defiant, head bowed, sitting, crouching), whose bonds snap; nothing stays round the captive. A small iron cuff with broken links sits on one ankle: Haiku read the ankles from gridded enlargements (its marks are eye estimates, about 10 to 20 units off), code snaps them to the leg's outline. Five of ten were wrong; asked for distances Haiku only estimates, so each was drawn in six labelled places and Haiku picked the letter (`cuffs-fix.json`): good. The elf's robe hides both ankles, so he has none.
 - Round 28 (`outline.py`, pt 2295): captives' two versions with the cuff, the merc tiers, and the relics wrapped or veiled accepted; the crust dropped. Everyone, covered or not, now has an outline in the rarity's colour beside the glow on the floor (CSS drop-shadows; the cages' is baked, outside only). Accepted pictures and rules moved to `docs/design/concept-art.md` section 5. Then five places of their own for the reveal (`compose31.py`).
 - Round 29 (`compose32.py`, `scenes.py`, pt 2297): of the five places the designer took the castle hall, as the fort's own foyer in six tiers after the Gate's: one layout (front doors in the middle, two windows a side, floor from about 57%), drawn from the picked hall enlarged (`raw/refs/hall.png`) and, for tiers 1 to 4, the Hold's picture of that tier for the materials; tiers 5 and 6 from the entrance's ladder (E-0434: white and gold marble; dark green-black marble, silver, pale-blue lines).
+- **The six foyers accepted (pt 2298).** The designer goes on with concept pictures of the reveal screen here; the mock is taken up by another session.
+
+## Handover: the opening mock
+
+For the session that builds the opening (pt 2298). What is settled, and how to draw more of it, is in [concept-art.md](../../docs/design/concept-art.md) section 5; this is the groundwork behind it. Motions and timings are *Claude's*, liked in the mock but never ruled on one by one.
+
+**Play it:** https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA, or `python3 pack.py`, then open `raw/page/index.html`. Switches: strangers, captives, relics; the foyer by Gate tier; one or ten; uncover all or one by one; the two versions of each.
+
+**The code** (`mock/`): `app.js` (one person, `who()` builds a figure on the floor), `ten.js` (the ten: `place()` the ten spots, `uncover10`, `all10`, `moment`), `relic.js`, `style.css` (all motions; the last blocks win), data in `people.json` (example people), `sit.json`, `cap.json`, `tied.json`, `fit.json`, `wide.json` (sizes against a standing body). `reveal.js` and layouts A to C are dropped tries.
+
+**The ten:** on a 1600 x 900 stage, back row feet at y 622, a person 455 high; front row at 862, 540 high; 280 apart, the rows shifted by 54 against each other. Caged captives smaller: 340 and 398, the cage 1.42 times the person.
+
+**The reveal, in order:**
+1. Shake, rays rising: 0.42 s plus 0.22 s a star (in "uncover all" 0.24 plus 0.09).
+2. A flash in the rarity's colour; the cover flies off up and to the left, turning (0.95 s), the thing from the back separately. A cage bursts, or bonds snap, in a ring of pieces (1.2 and 1.1 s).
+3. The person stands there in the celebrate pose (captives: angry); a sitter jumps up with squash and stretch (0.8 s), the seat fades. Then the calm pose.
+4. A 4 or 5 star: the big framed splash for up to 2.3 s, a click ends it. Weakest first in "uncover all".
+5. A click on a person: the splash, facts and line, Hire or Dismiss (Keep or Let go).
+
+**The outline:** `--ol` in `style.css` (four drop shadows of 2.5 px and a soft one in the star's colour); the cages' is baked by `outline.py`, outside only. **The cuff:** `cuffs.py`, places in `raw/ankle/marks.json` corrected by `cuffs-fix.json`, chosen from `cuffs-cands.py`'s labelled tries.
+
+**From drawing to art:** prompts `compose*.py`, drawn by `drawall.sh <jobs>`; cut by `covers6.py` (standing), `covers8.py` and `covers9.py` (sitting), `covers11.py` (captives), `relics.py`, `scenes.py` (foyers). Raw sheets in `raw/pics` (`~/airaider-data`, not in git); the accepted ones also in `docs/img/concept-art/opening/samples/`.
+
+**Checks:** `node mock/check-load.cjs <page>`, `check-tabs.cjs <page>`, `check-captives.cjs <page> <out>`, `check-relics.cjs`, `check-places.cjs`, `hit.cjs <page>`, `shot10.cjs <out> <recruit|captive> <all|each>`; one or two at a time, about a minute each.
+
+**Not there yet:** star versions of the covers for all trades (four are drawn, the mock shows only the 3-star ones), covers for the other skills and races, captives beyond four looks, real relic art (the icons are v5's), sound.

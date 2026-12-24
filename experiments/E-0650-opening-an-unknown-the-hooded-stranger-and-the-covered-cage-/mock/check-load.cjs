@@ -1,0 +1,2 @@
+const { chromium } = require('/home/irvan/airaider/1/v5/node_modules/playwright');
+(async()=>{const b=await chromium.launch({executablePath:'/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell'}),p=await b.newPage();p.on('pageerror',e=>console.log(e.message, e.stack));p.on('console',m=>console.log('con',m.text().slice(0,200)));await p.goto('file://'+process.argv[2]);await p.waitForTimeout(1200);await b.close()})()

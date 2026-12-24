@@ -1,0 +1,4 @@
+const { chromium } = require('/home/irvan/airaider/1/v5/node_modules/playwright');
+(async()=>{const [P,o]=process.argv.slice(2),b=await chromium.launch({executablePath:'/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell'}),p=await b.newPage({viewport:{width:1600,height:1150}}),e=[];p.on('pageerror',x=>e.push(x.message));await p.goto('file://'+P);
+for(const k of ['t1','t2','t3','t4','t5','t6']){await p.click(`#place [data-v=${k}]`);for(const q of ['recruit','captive','relic']){await p.click(`#kind [data-v=${q}]`);await p.waitForTimeout(350);if(q==='recruit'||k==='t1'||k==='t6')await p.locator('#stage').screenshot({path:`${o}/${k}-${q}.png`})}}
+await p.click('#num [data-v="1"]');await p.waitForTimeout(300);await p.locator('#stage').screenshot({path:o+'/one.png'});console.log('errors',e);await b.close()})().catch(x=>{console.log('FAIL',x.message.slice(0,300))})
