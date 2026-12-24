@@ -30,4 +30,10 @@ The mock runs in all states with no page errors. Page, updated in place by `pack
 
 - Second and third looks: in C the outer ones still stood on props, so the row is tighter and the hall 1.3 times nearer; now all on open floor. Covered ones in a row show only stars and skill.
 
-Waiting for the designer's pick.
+## Rounds 2 and 3: the concept, no interface
+
+A and B liked, covers vary, thralls too (pt 2226); a cover per skill and per race in four star versions, a ticket with several leans wearing one at random (pt 2228).
+
+- `compose2.py`, `jobs2.txt`: two sheets of first cover ideas and nine moments of A and B.
+- `covers.json`: the list of all 31 covers, recruit and captive (*Claude's*), on the page's list tab.
+- `compose3.py`, `jobs3.txt`: a pilot of four covers (Cooking, Magic, Wolfkin, Eastern human) in their four star versions, for recruits and captives, before the rest is drawn.
