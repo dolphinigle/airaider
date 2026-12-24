@@ -42,6 +42,4 @@ Games lean on cool and scary, and hardly ever on hot. Our hot enemy people are a
 
 ## Next
 
-The first page had shares for looks, clothes and poses; the designer took them out (D-1103 point 2261) and each faction now has its own. Waiting for the final archetype list; then `ideas.py fill` writes the places still empty, so every faction, archetype and rank has an idea (stopped before it wrote any).
-
-Page: https://claude.ai/artifact/64NoVc95d3dquAWusZUD1M (slug 28f65c3e-6e55-4144-8774-ca055cbba1bc). The designer approves or changes the mix and the ideas; then one faction is piloted (96 enemies, about ten drawn), then the table.
+Page "Enemy design": https://claude.ai/artifact/64NoVc95d3dquAWusZUD1M (slug 28f65c3e-6e55-4144-8774-ca055cbba1bc). The design phase, no ideas and no drawing yet: the designer checks which archetype of each class every faction leaves out (`archetypes.py`, D-1103 point 2262), then how factions feel and dress (`mix.py`, point 2261, no quotas). `ideas.json` (840) is parked for the concepts step; `ideas.py fill` still knows only the old sixteen archetypes.

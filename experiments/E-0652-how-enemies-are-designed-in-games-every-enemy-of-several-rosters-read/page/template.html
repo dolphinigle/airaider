@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Enemy mix and ideas</title>
-<meta name="claude:search" content="A proposal page for a fantasy game's enemies. One tab lists 35 factions with their share of people and monsters, how each feels and what it wears, then villain kinds, bodies and rules. The other tab lists enemy ideas per faction, with a faction menu and rank buttons. Also: enemy roster, bestiary, monster concepts.">
+<title>Enemy design</title>
+<meta name="claude:search" content="A design page for a fantasy game's enemies. One tab shows 20 combat archetypes in four classes and which four each of 35 factions leaves out. The other lists how each faction feels, what it wears, its share of people and monsters, and rules. Also: enemy roles, bestiary, enemy classes.">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#160a0f);--ink:light-dark(#1b1014,#f6ecee);--dim:light-dark(#6a5a60,#b9a5ab);--red:light-dark(#b0102b,#f04a5f);--soft:light-dark(#f8e3e6,#33141c);--game:light-dark(#a9a0a4,#7c6a71);--line:light-dark(#e6d8db,#402029)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -23,24 +23,25 @@ button,select{background:var(--bg);color:var(--ink);border:2px solid var(--line)
 .r .t .st{display:flex;height:16px;background:var(--game)}.r .t .st i{height:16px}
 .r small b{color:var(--ink);font-weight:500}.r small{grid-column:1/-1;font-size:15px;line-height:1.4;color:var(--dim);margin-bottom:10px}
 ul{padding-inline-start:20px;max-width:75ch}li{margin:6px 0}
-.pick{display:flex;flex-wrap:wrap;gap:10px;margin:20px auto}
-#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:28px 32px}
-#list article{border-top:3px solid var(--red);padding-top:10px}#list p{margin:4px 0 8px;font-size:18px;line-height:1.4}#list small{display:block;font-size:14px;color:var(--dim);line-height:1.45}#list small b{color:var(--ink);font-weight:500}
+.four{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 32px;margin-top:24px}.four p{margin:12px 0}em{font-style:normal;font-weight:700;color:var(--red)}
+table{width:100%;border-collapse:collapse;margin-top:20px}th,td{text-align:start;padding:8px 12px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
 [hidden]{display:none!important}
+@media(max-width:900px){.four{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0;padding:2px 0}.stack td:not(:first-child)::before{content:attr(data-l);float:inline-start;width:5.5em;color:var(--dim)}}
 @media(max-width:760px){header .in,.two{grid-template-columns:minmax(0,1fr)}header img{aspect-ratio:3/4}.r{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 3em}}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Grenze+Gotisch:wght@600&display=swap">
 </head><body>
-<header class="band"><div class="in"><div><h1>Enemy mix and ideas</h1>
-<p>The faction decides who is in it, what they wear and how they feel, and the writer picks whatever suits each enemy. No quotas. People are hot villains, and everyone looks ready to fight.</p>
-<p>Please check the mix. Nothing is written into the table or drawn until you approve it.</p>
-<nav><a href="#mix">The mix</a><a href="#ideas">840 ideas</a></nav></div>
+<header class="band"><div class="in"><div><h1>Enemy design</h1>
+<p>20 archetypes, five a class. Each faction leaves out the one in each class that suits it least and keeps 16.</p>
+<p>Please check the archetypes and what each faction leaves out. Nothing is being written or drawn.</p>
+<nav><a href="#archetypes">Archetypes</a><a href="#mix">Factions</a></nav></div>
 <div class="pics"><img src="s3.webp" alt="Bandit boss in a stolen crimson coat with a gallows beam as a club"><img src="s4.webp" alt="Needle mantis with a green and gold shell"><img src="s6.webp" alt="Arachne in silk with eight spider legs"></div></div></header>
-<main id="mix">
+<main id="mix" hidden>
 <section class="band"><h2>Everything follows the faction</h2>
 <div class="big" id="tot"></div>
-<p>35 factions, 16 fighting roles, three ranks, two versions of each. Red is person-shaped, which includes vampires, ghosts, angels and dryads. Grey is monsters. Skeletons, zombies, golems and constructs get only 1 or 2 living masters each, such as a necromancer. Across all factions about three in four enemies are person-shaped.</p>
-<p>Under each faction is how it feels and what it wears. The fighting role then decides how heavy: a guardian in the thickest version, a rogue in the lightest. People stay hot in whatever fits them.</p>
+<p>35 factions, 16 archetypes, three ranks, two versions of each. Red is person-shaped, which includes vampires, ghosts, angels and dryads. Grey is monsters. Skeletons, zombies, golems and constructs get only 1 or 2 living masters each, such as a necromancer. Across all factions about three in four enemies are person-shaped.</p>
+<p>Under each faction is how it feels and what it wears. The archetype then decides how heavy: a guardian in the thickest version, a berserker in the skimpiest. People stay hot in whatever fits them.</p>
 <div class="two" id="fac"></div></section>
 <section class="band soft"><h2>Kinds of villain to pick from</h2><p>For the people. The writer takes the kind that suits the faction and the role, and varies them inside a faction.</p>
 <div class="two"><div><h3>Men</h3><p id="men"></p></div><div><h3>Women</h3><p id="women"></p></div></div></section>
@@ -59,10 +60,10 @@ ul{padding-inline-start:20px;max-width:75ch}li{margin:6px 0}
 <li><b>Debuffed:</b> weak, dazed or sick in their own way. The game lays the poison or curse effect on top.</li>
 <li><b>Defeated:</b> whatever suits the enemy: fallen, slumped, or remains such as a pile of armour, bones, a puddle, an empty robe. The one thing you knew them by stays visible, as Darkest Dungeon's corpses do.</li></ul></section>
 </main>
-<main id="ideas" hidden><section class="band"><h2>Ideas by faction</h2>
-<p>24 for each faction, grown from what the seven games do but turned into our own. They are seeds for the table, so tell me which ones to drop or do more of.</p>
-<div class="pick"><select id="fsel" aria-label="Faction"></select><span id="ranks" class="pick" style="margin:0"></span></div>
-<div id="list" aria-live="polite">Loading the ideas…</div></section></main>
+<main id="archetypes"><section class="band"><h2>The 20 archetypes</h2><div class="four" id="arch"></div></section>
+<section class="band soft"><h2>What each faction leaves out</h2><p>My proposal. Everything not listed stays, so each faction keeps 16.</p>
+<table class="stack"><thead><tr><th>Faction</th><th>Melee</th><th>Ranged</th><th>Magic</th><th>Spirit</th></tr></thead><tbody id="out"></tbody></table></section>
+<section class="band"><h2>How many factions keep each one</h2><p>Out of 35.</p><div class="two" id="keep"></div></section></main>
 <script>
 {const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const M=/*MIX*/;
@@ -70,12 +71,9 @@ $('tot').innerHTML=[['Enemies',M.total.all],['Men',M.total.men],['Women',M.total
 const h=Math.ceil(M.types.length/2);$('fac').innerHTML=[M.types.slice(0,h),M.types.slice(h)].map(T=>'<div>'+T.map(t=>{const p=Math.round(t.people/.48);return `<div class="r"><span>${esc(t.name)}</span><span class="t"><span class="st"><i style="width:${p}%"></i></span></span><span>${p}%</span><small><b>${esc(t.feel)}</b> ${esc(t.wear)}</small></div>`}).join('')+'</div>').join('');
 for(const k of['men','women'])$(k).textContent=M[k].join(', ')+'.';
 for(const k of['bodymen','bodywomen']){const m=Math.max(...M[k].flatMap(x=>x.slice(1)));$(k).innerHTML=M[k].map(x=>`<div class="r"><span>${esc(x[0])}</span><span class="t"><i style="width:${x[1]/m*100}%"></i>${x.length>2?`<i class="g" style="width:${x[2]/m*100}%"></i>`:''}</span><span>${Math.round(x[1])}%</span></div>`).join('')}
-let I={},rank='all';const names=Object.fromEntries(M.ids);
-$('fsel').innerHTML=M.ids.map(([i,n])=>`<option value="${i}">${esc(n)}</option>`).join('');
-$('ranks').innerHTML=['all','normal','elite','boss'].map(r=>`<button data-r="${r}" aria-pressed="${r=='all'}">${r[0].toUpperCase()+r.slice(1)}</button>`).join('');
-const show=()=>{$('list').innerHTML=(I[$('fsel').value]||[]).filter(x=>rank=='all'||x.rank==rank).map(x=>`<article><small>${esc(x.rank[0].toUpperCase()+x.rank.slice(1))} ${esc(x.role)}, ${esc(x.who)}. Looks ${esc(x.look)}.</small><p>${esc(x.idea)}</p><small><b>Debuffed:</b> ${esc(x.debuffed)}<br><b>Defeated:</b> ${esc(x.defeated)}${x.from?`<br>Set off by ${esc(x.from)}`:''}</small></article>`).join('')};
-$('fsel').onchange=show;$('ranks').onclick=e=>{const b=e.target.closest('button');if(!b)return;rank=b.dataset.r;document.querySelectorAll('#ranks button').forEach(x=>x.setAttribute('aria-pressed',x==b));show()};
-fetch('ideas.json').then(r=>r.json()).then(j=>{I=j;show()}).catch(()=>{$('list').textContent='The ideas did not load. Reload the page.'});
-const tab=()=>{const i=location.hash=='#ideas'?'ideas':'mix';for(const k of['mix','ideas'])$(k).hidden=k!=i;document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')=='#'+i?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))};
+$('arch').innerHTML=Object.entries(M.arch).map(([c,L])=>`<div><h3>${c}</h3>`+L.map(([n,d])=>`<p><b>${esc(n)}</b><br>${esc(d).replace(/^New\./,'<em>New.</em>')}</p>`).join('')+'</div>').join('');
+$('out').innerHTML=M.types.map(t=>`<tr><td><b>${esc(t.name)}</b></td>${t.out.map((x,i)=>`<td data-l="${Object.keys(M.arch)[i]}">${esc(x)}</td>`).join('')}</tr>`).join('');
+$('keep').innerHTML=Object.entries(M.arch).map(([c,L])=>`<div><h3>${c}</h3>`+L.map(([n])=>{const k=M.types.filter(t=>!t.out.includes(n)).length;return `<div class="r"><span>${esc(n)}</span><span class="t"><i style="width:${k/.35}%"></i></span><span>${k}</span></div>`}).join('')+'</div>').join('');
+const tab=()=>{const i=location.hash=='#mix'?'mix':'archetypes';for(const k of['mix','archetypes'])$(k).hidden=k!=i;document.querySelectorAll('nav a').forEach(a=>a.getAttribute('href')=='#'+i?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))};
 addEventListener('hashchange',tab);tab()}
 </script></body></html>

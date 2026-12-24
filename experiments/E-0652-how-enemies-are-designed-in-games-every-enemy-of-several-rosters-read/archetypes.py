@@ -1,0 +1,13 @@
+"""The 20 enemy archetypes, five a class, and the one of each class a faction leaves out, so 16 stay (D-1103 point 2262; Claude's proposal for the designer). python3 -B archetypes.py"""
+import collections
+ARCH = {'Melee': [('Guardian', 'Tank, holds the front'), ('Heavyweight', 'Slow, big hits'), ('Rogue', 'Fast hits, dies fast'), ('Balanced Fighter', 'The plain fighter'), ('Berserker', 'New. Hits hard, low defence, barely dressed')],
+ 'Ranged': [('Sniper', 'Slow, big shots from the back'), ('Shooter', 'Steady, fast shots'), ('Thrower', 'Throws from the front, sturdier'), ('Alchemist', 'Bombs, poison, brews'), ('Artillerist', 'New. One big weapon that hits everyone')],
+ 'Magic': [('Hexer', 'Weakens and slows the squad'), ('Area Damage Wizard', 'Hits everyone'), ('Single Target Wizard', 'One big bolt'), ('Frontline Mage', 'Elemental blade in front'), ('Summoner', 'New. Fights through what it calls up')],
+ 'Spirit': [('Support Mage', 'Buffs, shields, small heals'), ('Witch / Shaman', 'Marks, burns, curses'), ('Paladin', 'Tank who heals and lifts the line'), ('Animal Master', 'Fights through its animal'), ('Monk', 'New. Bare-handed, fast, heals itself')]}
+SHORT = dict(G='Guardian', H='Heavyweight', R='Rogue', F='Balanced Fighter', B='Berserker', Sn='Sniper', Sh='Shooter', T='Thrower', A='Alchemist', Ar='Artillerist', X='Hexer', W='Area Damage Wizard', O='Single Target Wizard', M='Frontline Mage', Su='Summoner', S='Support Mage', Wi='Witch / Shaman', P='Paladin', An='Animal Master', Mo='Monk')
+OUT = {k: [SHORT[x] for x in v.split()] for k, v in {
+ 'Catfolk Bazaar': 'B Ar W P', 'Dragon Throne': 'R T X Wi', 'Eastern Empire': 'B Sn O P', 'Elven Woods': 'H Ar X Mo', 'Northern Jarldom': 'R A Su Mo', 'Orc Horde': 'R Sn O P', 'Southern Isles': 'G Sn O P', 'Western Kingdom': 'B T Su Wi', 'Wolfkin Tribes': 'G Ar W P',
+ 'Bandits': 'G A Su P', 'Ensorcelled thralls': 'R Ar M P', 'Greenskins': 'G Sn O P', 'Inquisitors': 'R T Su Wi', 'Slavers': 'G Ar Su P', 'Cultists': 'G Ar O Mo', 'Soldiers': 'B A Su Wi', 'Tribesmen': 'G Ar O P', 'Vampires': 'H Ar O Mo', 'Demons': 'G Sn O P', 'Devils': 'B T O Mo',
+ 'Eldritch': 'F Sn M P', 'Celestials': 'B A X Wi', 'Ghosts': 'H A O Mo', 'Mermen': 'R Ar O Mo', 'Dragons': 'F Sn X P', 'Gargoyles': 'B A Su An', 'Plants': 'B Sn M Mo', 'Spirits': 'H Ar O P', 'Slimes': 'B Sn M P', 'Insects': 'F T O P', 'Beasts': 'F A M P', 'Constructs': 'B T X Wi', 'Golems': 'R Sn X Wi', 'Skeletons': 'B A O Mo', 'Zombies': 'G Sn M Mo'}.items()}
+for t, o in OUT.items(): assert [any(n == x for n, _ in ARCH[c]) for c, x in zip(ARCH, o)] == [True] * 4, t
+if __name__ == '__main__': n = collections.Counter(x for o in OUT.values() for x in o); print(len(OUT)); [print(c, {a: 35 - n[a] for a, _ in L}) for c, L in ARCH.items()]
