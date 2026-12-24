@@ -1,0 +1,3970 @@
+[
+ {
+  "id": "plain-2-standing",
+  "kind": "Plain",
+  "star": 2,
+  "version": "standing",
+  "cloak": "thin, darned and frayed",
+  "back": ""
+ },
+ {
+  "id": "plain-2-sitting",
+  "kind": "Plain",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "patched sacking",
+  "back": "a rag bundle"
+ },
+ {
+  "id": "plain-2-caged",
+  "kind": "Plain",
+  "star": 2,
+  "version": "caged",
+  "cage": "rusty bars, a torn sheet",
+  "cloth": ""
+ },
+ {
+  "id": "plain-2-tied",
+  "kind": "Plain",
+  "star": 2,
+  "version": "tied",
+  "cloak": "thin, darned and frayed",
+  "bond": "a frayed old rope"
+ },
+ {
+  "id": "plain-3-standing",
+  "kind": "Plain",
+  "star": 3,
+  "version": "standing",
+  "cloak": "plain grey-brown wool with a round clasp, no pattern",
+  "back": ""
+ },
+ {
+  "id": "plain-3-sitting",
+  "kind": "Plain",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "undyed oat-coloured linen with a short shoulder cape",
+  "back": "a small knotted bundle"
+ },
+ {
+  "id": "plain-3-caged",
+  "kind": "Plain",
+  "star": 3,
+  "version": "caged",
+  "cage": "plain square iron bars",
+  "cloth": "grey-brown canvas"
+ },
+ {
+  "id": "plain-3-tied",
+  "kind": "Plain",
+  "star": 3,
+  "version": "tied",
+  "cloak": "plain grey-brown wool with a round clasp, no pattern",
+  "bond": "plain hemp rope"
+ },
+ {
+  "id": "plain-4-standing",
+  "kind": "Plain",
+  "star": 4,
+  "version": "standing",
+  "cloak": "thick, well-woven wool, a polished clasp",
+  "back": ""
+ },
+ {
+  "id": "plain-4-sitting",
+  "kind": "Plain",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "dense linen with a dark woven border",
+  "back": ""
+ },
+ {
+  "id": "plain-4-caged",
+  "kind": "Plain",
+  "star": 4,
+  "version": "caged",
+  "cage": "blackened bars with turned corner posts, thick canvas",
+  "cloth": ""
+ },
+ {
+  "id": "plain-4-tied",
+  "kind": "Plain",
+  "star": 4,
+  "version": "tied",
+  "cloak": "thick, well-woven wool, a polished clasp",
+  "bond": "a new thick rope with an iron ring"
+ },
+ {
+  "id": "plain-5-standing",
+  "kind": "Plain",
+  "star": 5,
+  "version": "standing",
+  "cloak": "heavy fine wool with a quiet gold edge and a gold clasp",
+  "back": ""
+ },
+ {
+  "id": "plain-5-sitting",
+  "kind": "Plain",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "cream linen with a broad gold-thread border",
+  "back": ""
+ },
+ {
+  "id": "plain-5-caged",
+  "kind": "Plain",
+  "star": 5,
+  "version": "caged",
+  "cage": "gilded corner posts and roof edge, heavy cloth with a gold edge",
+  "cloth": ""
+ },
+ {
+  "id": "plain-5-tied",
+  "kind": "Plain",
+  "star": 5,
+  "version": "tied",
+  "cloak": "heavy fine wool with a quiet gold edge and a gold clasp",
+  "bond": "a dark silk rope with gold rings"
+ },
+ {
+  "id": "melee-2-standing",
+  "kind": "Melee",
+  "star": 2,
+  "version": "standing",
+  "cloak": "thin torn hide, a rusted cap's edge",
+  "back": "one notched sword"
+ },
+ {
+  "id": "melee-2-sitting",
+  "kind": "Melee",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "a threadbare red blanket",
+  "back": "a chipped sword"
+ },
+ {
+  "id": "melee-2-caged",
+  "kind": "Melee",
+  "star": 2,
+  "version": "caged",
+  "cage": "bent rusty bars, ragged hide",
+  "cloth": ""
+ },
+ {
+  "id": "melee-2-tied",
+  "kind": "Melee",
+  "star": 2,
+  "version": "tied",
+  "cloak": "thin torn hide, a rusted cap's edge",
+  "bond": "a rusty chain with a bent lock"
+ },
+ {
+  "id": "melee-3-standing",
+  "kind": "Melee",
+  "star": 3,
+  "version": "standing",
+  "cloak": "scuffed dark-brown leather with riveted shoulder plates",
+  "back": "a longsword"
+ },
+ {
+  "id": "melee-3-sitting",
+  "kind": "Melee",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "faded brick-red wool with a broad leather collar",
+  "back": "the greatsword behind"
+ },
+ {
+  "id": "melee-3-caged",
+  "kind": "Melee",
+  "star": 3,
+  "version": "caged",
+  "cage": "thick riveted black iron bars, a big padlock",
+  "cloth": "torn brown leather with rivets"
+ },
+ {
+  "id": "melee-3-tied",
+  "kind": "Melee",
+  "star": 3,
+  "version": "tied",
+  "cloak": "scuffed dark-brown leather with riveted shoulder plates",
+  "bond": "heavy iron chain and a padlock"
+ },
+ {
+  "id": "melee-4-standing",
+  "kind": "Melee",
+  "star": 4,
+  "version": "standing",
+  "cloak": "oiled leather, polished steel shoulder plates",
+  "back": "a fine greatsword"
+ },
+ {
+  "id": "melee-4-sitting",
+  "kind": "Melee",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "deep red wool, a steel collar",
+  "back": "a broad bright sword"
+ },
+ {
+  "id": "melee-4-caged",
+  "kind": "Melee",
+  "star": 4,
+  "version": "caged",
+  "cage": "doubled steel bars, plated leather",
+  "cloth": ""
+ },
+ {
+  "id": "melee-4-tied",
+  "kind": "Melee",
+  "star": 4,
+  "version": "tied",
+  "cloak": "oiled leather, polished steel shoulder plates",
+  "bond": "a polished steel chain with two padlocks"
+ },
+ {
+  "id": "melee-5-standing",
+  "kind": "Melee",
+  "star": 5,
+  "version": "standing",
+  "cloak": "black-red leather with dark fur and gold stitching, gilded shoulder plates",
+  "back": "an ancient greatsword"
+ },
+ {
+  "id": "melee-5-sitting",
+  "kind": "Melee",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "dark crimson with a lion-fur collar and gold mail",
+  "back": "a gold-hilted greatsword"
+ },
+ {
+  "id": "melee-5-caged",
+  "kind": "Melee",
+  "star": 5,
+  "version": "caged",
+  "cage": "black steel with gilded rivets, crimson leather",
+  "cloth": ""
+ },
+ {
+  "id": "melee-5-tied",
+  "kind": "Melee",
+  "star": 5,
+  "version": "tied",
+  "cloak": "black-red leather with dark fur and gold stitching, gilded shoulder plates",
+  "bond": "a black steel chain with gilded links and a great gold lock"
+ },
+ {
+  "id": "ranged-2-standing",
+  "kind": "Ranged",
+  "star": 2,
+  "version": "standing",
+  "cloak": "patched grey-green homespun",
+  "back": "a crooked bow with three arrows"
+ },
+ {
+  "id": "ranged-2-sitting",
+  "kind": "Ranged",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "cracked old oilskin",
+  "back": "a mended crossbow"
+ },
+ {
+  "id": "ranged-2-caged",
+  "kind": "Ranged",
+  "star": 2,
+  "version": "caged",
+  "cage": "cracked staves and string",
+  "cloth": ""
+ },
+ {
+  "id": "ranged-2-tied",
+  "kind": "Ranged",
+  "star": 2,
+  "version": "tied",
+  "cloak": "patched grey-green homespun",
+  "bond": "knotted old string and twine"
+ },
+ {
+  "id": "ranged-3-standing",
+  "kind": "Ranged",
+  "star": 3,
+  "version": "standing",
+  "cloak": "moss-green waxed wool with a short shoulder cape",
+  "back": "a longbow and a quiver"
+ },
+ {
+  "id": "ranged-3-sitting",
+  "kind": "Ranged",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "pale birch-grey oilskin with a buttoned flap over the chest",
+  "back": "a crossbow"
+ },
+ {
+  "id": "ranged-3-caged",
+  "kind": "Ranged",
+  "star": 3,
+  "version": "caged",
+  "cage": "long bow staves strung with cord",
+  "cloth": "birch-grey oilskin"
+ },
+ {
+  "id": "ranged-3-tied",
+  "kind": "Ranged",
+  "star": 3,
+  "version": "tied",
+  "cloak": "moss-green waxed wool with a short shoulder cape",
+  "bond": "braided bowstring cord"
+ },
+ {
+  "id": "ranged-4-standing",
+  "kind": "Ranged",
+  "star": 4,
+  "version": "standing",
+  "cloak": "dark green suede with tooled leather shoulders",
+  "back": "a horn-tipped bow"
+ },
+ {
+  "id": "ranged-4-sitting",
+  "kind": "Ranged",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "smooth grey leather",
+  "back": "a steel-limbed crossbow"
+ },
+ {
+  "id": "ranged-4-caged",
+  "kind": "Ranged",
+  "star": 4,
+  "version": "caged",
+  "cage": "smooth staves with horn tips, grey leather",
+  "cloth": ""
+ },
+ {
+  "id": "ranged-4-tied",
+  "kind": "Ranged",
+  "star": 4,
+  "version": "tied",
+  "cloak": "dark green suede with tooled leather shoulders",
+  "bond": "waxed cord with horn rings"
+ },
+ {
+  "id": "ranged-5-standing",
+  "kind": "Ranged",
+  "star": 5,
+  "version": "standing",
+  "cloak": "near-black green with gold leaf stitching",
+  "back": "a great pale bow with a faint glow"
+ },
+ {
+  "id": "ranged-5-sitting",
+  "kind": "Ranged",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "silver-grey leather with gold inlay",
+  "back": "a gilded crossbow"
+ },
+ {
+  "id": "ranged-5-caged",
+  "kind": "Ranged",
+  "star": 5,
+  "version": "caged",
+  "cage": "carved dark yew staves with gold tips, silver-grey leather",
+  "cloth": ""
+ },
+ {
+  "id": "ranged-5-tied",
+  "kind": "Ranged",
+  "star": 5,
+  "version": "tied",
+  "cloak": "near-black green with gold leaf stitching",
+  "bond": "dark braided cord with golden arrow-shaped pins"
+ },
+ {
+  "id": "magic-2-standing",
+  "kind": "Magic",
+  "star": 2,
+  "version": "standing",
+  "cloak": "washed-out purple, much darned",
+  "back": "a crooked stick"
+ },
+ {
+  "id": "magic-2-sitting",
+  "kind": "Magic",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "worn grey wool",
+  "back": "a book without its cover"
+ },
+ {
+  "id": "magic-2-caged",
+  "kind": "Magic",
+  "star": 2,
+  "version": "caged",
+  "cage": "crooked thin bars, a faded cloth",
+  "cloth": ""
+ },
+ {
+  "id": "magic-2-tied",
+  "kind": "Magic",
+  "star": 2,
+  "version": "tied",
+  "cloak": "washed-out purple, much darned",
+  "bond": "thin string with one cracked seal"
+ },
+ {
+  "id": "magic-3-standing",
+  "kind": "Magic",
+  "star": 3,
+  "version": "standing",
+  "cloak": "deep plum velvet with a border of dull silver moons and stars",
+  "back": "a gnarled staff"
+ },
+ {
+  "id": "magic-3-sitting",
+  "kind": "Magic",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "ash-grey wool with a layered cape edged in small silver moons",
+  "back": "one thick locked book"
+ },
+ {
+  "id": "magic-3-caged",
+  "kind": "Magic",
+  "star": 3,
+  "version": "caged",
+  "cage": "slender dark-bronze bars, plain red wax seals",
+  "cloth": "faded plum cloth with silver moons"
+ },
+ {
+  "id": "magic-3-tied",
+  "kind": "Magic",
+  "star": 3,
+  "version": "tied",
+  "cloak": "deep plum velvet with a border of dull silver moons and stars",
+  "bond": "grey cords with plain red wax seals"
+ },
+ {
+  "id": "magic-4-standing",
+  "kind": "Magic",
+  "star": 4,
+  "version": "standing",
+  "cloak": "midnight-purple velvet with silver embroidery",
+  "back": "a staff with a violet crystal"
+ },
+ {
+  "id": "magic-4-sitting",
+  "kind": "Magic",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "silver-grey wool",
+  "back": "a book with silver corners"
+ },
+ {
+  "id": "magic-4-caged",
+  "kind": "Magic",
+  "star": 4,
+  "version": "caged",
+  "cage": "fine bronze with silver star shapes, purple velvet",
+  "cloth": ""
+ },
+ {
+  "id": "magic-4-tied",
+  "kind": "Magic",
+  "star": 4,
+  "version": "tied",
+  "cloak": "midnight-purple velvet with silver embroidery",
+  "bond": "silver cords with violet wax seals"
+ },
+ {
+  "id": "magic-5-standing",
+  "kind": "Magic",
+  "star": 5,
+  "version": "standing",
+  "cloak": "purple and black brocade with gold constellations",
+  "back": "a tall gold staff with a glowing crystal"
+ },
+ {
+  "id": "magic-5-sitting",
+  "kind": "Magic",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "pearl-grey silk with gold moons",
+  "back": "a glowing book with gold clasps"
+ },
+ {
+  "id": "magic-5-caged",
+  "kind": "Magic",
+  "star": 5,
+  "version": "caged",
+  "cage": "gold bars, starry black brocade",
+  "cloth": ""
+ },
+ {
+  "id": "magic-5-tied",
+  "kind": "Magic",
+  "star": 5,
+  "version": "tied",
+  "cloak": "purple and black brocade with gold constellations",
+  "bond": "golden cords with glowing seals"
+ },
+ {
+  "id": "spirit-2-standing",
+  "kind": "Spirit",
+  "star": 2,
+  "version": "standing",
+  "cloak": "thin coarse linen",
+  "back": "a few beads on a string"
+ },
+ {
+  "id": "spirit-2-sitting",
+  "kind": "Spirit",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "sun-bleached lilac cotton",
+  "back": "a cracked clay bell"
+ },
+ {
+  "id": "spirit-2-caged",
+  "kind": "Spirit",
+  "star": 2,
+  "version": "caged",
+  "cage": "bare rough slats",
+  "cloth": ""
+ },
+ {
+  "id": "spirit-2-tied",
+  "kind": "Spirit",
+  "star": 2,
+  "version": "tied",
+  "cloak": "thin coarse linen",
+  "bond": "strips of coarse linen"
+ },
+ {
+  "id": "spirit-3-standing",
+  "kind": "Spirit",
+  "star": 3,
+  "version": "standing",
+  "cloak": "undyed cream temple cloth in straight layers, a broad plain stole",
+  "back": "a string of big wooden prayer beads"
+ },
+ {
+  "id": "spirit-3-sitting",
+  "kind": "Spirit",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "dusk-lilac monk's cloth wrapped over one shoulder",
+  "back": "a small bronze temple bell on a short pole"
+ },
+ {
+  "id": "spirit-3-caged",
+  "kind": "Spirit",
+  "star": 3,
+  "version": "caged",
+  "cage": "pale wooden lattice posts",
+  "cloth": "cream temple cloth"
+ },
+ {
+  "id": "spirit-3-tied",
+  "kind": "Spirit",
+  "star": 3,
+  "version": "tied",
+  "cloak": "undyed cream temple cloth in straight layers, a broad plain stole",
+  "bond": "bands of cream temple cloth with wooden prayer beads"
+ },
+ {
+  "id": "spirit-4-standing",
+  "kind": "Spirit",
+  "star": 4,
+  "version": "standing",
+  "cloak": "white wool with a silver-thread stole",
+  "back": "beads of polished amber"
+ },
+ {
+  "id": "spirit-4-sitting",
+  "kind": "Spirit",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "deep violet-grey with a silver border",
+  "back": "a silver bell"
+ },
+ {
+  "id": "spirit-4-caged",
+  "kind": "Spirit",
+  "star": 4,
+  "version": "caged",
+  "cage": "carved white wood, silver bells",
+  "cloth": ""
+ },
+ {
+  "id": "spirit-4-tied",
+  "kind": "Spirit",
+  "star": 4,
+  "version": "tied",
+  "cloak": "white wool with a silver-thread stole",
+  "bond": "white cloth bands with silver bells"
+ },
+ {
+  "id": "spirit-5-standing",
+  "kind": "Spirit",
+  "star": 5,
+  "version": "standing",
+  "cloak": "white silk with a wide gold stole",
+  "back": "golden beads with a faint glow"
+ },
+ {
+  "id": "spirit-5-sitting",
+  "kind": "Spirit",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "pale lilac silk with gold thread",
+  "back": "a golden bell with a faint glow"
+ },
+ {
+  "id": "spirit-5-caged",
+  "kind": "Spirit",
+  "star": 5,
+  "version": "caged",
+  "cage": "white wood with gold leaf, white silk",
+  "cloth": ""
+ },
+ {
+  "id": "spirit-5-tied",
+  "kind": "Spirit",
+  "star": 5,
+  "version": "tied",
+  "cloak": "white silk with a wide gold stole",
+  "bond": "white silk bands with golden beads"
+ },
+ {
+  "id": "nature-2-standing",
+  "kind": "Nature",
+  "star": 2,
+  "version": "standing",
+  "cloak": "thin grey old straw",
+  "back": "a broken fork"
+ },
+ {
+  "id": "nature-2-sitting",
+  "kind": "Nature",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "thin faded green",
+  "back": "a cracked flower pot"
+ },
+ {
+  "id": "nature-2-caged",
+  "kind": "Nature",
+  "star": 2,
+  "version": "caged",
+  "cage": "dry dead twigs",
+  "cloth": ""
+ },
+ {
+  "id": "nature-2-tied",
+  "kind": "Nature",
+  "star": 2,
+  "version": "tied",
+  "cloak": "thin grey old straw",
+  "bond": "dry brown creeper"
+ },
+ {
+  "id": "nature-3-standing",
+  "kind": "Nature",
+  "star": 3,
+  "version": "standing",
+  "cloak": "a gardener's rain cape of straw and rushes in shaggy tiers",
+  "back": "a hay fork"
+ },
+ {
+  "id": "nature-3-sitting",
+  "kind": "Nature",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "fresh leaf-green felt grown over with moss at the shoulders",
+  "back": "a wicker basket of seedlings"
+ },
+ {
+  "id": "nature-3-caged",
+  "kind": "Nature",
+  "star": 3,
+  "version": "caged",
+  "cage": "woven living willow",
+  "cloth": "a mat of straw and rushes"
+ },
+ {
+  "id": "nature-3-tied",
+  "kind": "Nature",
+  "star": 3,
+  "version": "tied",
+  "cloak": "a gardener's rain cape of straw and rushes in shaggy tiers",
+  "bond": "a tough living vine"
+ },
+ {
+  "id": "nature-4-standing",
+  "kind": "Nature",
+  "star": 4,
+  "version": "standing",
+  "cloak": "fresh green and gold rushes with small white flowers",
+  "back": "a fine carved ash fork"
+ },
+ {
+  "id": "nature-4-sitting",
+  "kind": "Nature",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "rich green felt with fern embroidery",
+  "back": "a basket in full bloom"
+ },
+ {
+  "id": "nature-4-caged",
+  "kind": "Nature",
+  "star": 4,
+  "version": "caged",
+  "cage": "thick green willow in leaf",
+  "cloth": ""
+ },
+ {
+  "id": "nature-4-tied",
+  "kind": "Nature",
+  "star": 4,
+  "version": "tied",
+  "cloak": "fresh green and gold rushes with small white flowers",
+  "bond": "a thick green vine with thorns"
+ },
+ {
+  "id": "nature-5-standing",
+  "kind": "Nature",
+  "star": 5,
+  "version": "standing",
+  "cloak": "golden reeds with living blossom",
+  "back": "a fork of white wood in leaf"
+ },
+ {
+  "id": "nature-5-sitting",
+  "kind": "Nature",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "emerald moss with golden flowers",
+  "back": "a small glowing sapling"
+ },
+ {
+  "id": "nature-5-caged",
+  "kind": "Nature",
+  "star": 5,
+  "version": "caged",
+  "cage": "white-barked living wood with golden leaves",
+  "cloth": ""
+ },
+ {
+  "id": "nature-5-tied",
+  "kind": "Nature",
+  "star": 5,
+  "version": "tied",
+  "cloak": "golden reeds with living blossom",
+  "bond": "a living vine with golden flowers"
+ },
+ {
+  "id": "athletics-2-standing",
+  "kind": "Athletics",
+  "star": 2,
+  "version": "standing",
+  "cloak": "one thin faded blanket",
+  "back": "a chipped hatchet"
+ },
+ {
+  "id": "athletics-2-sitting",
+  "kind": "Athletics",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "stained patched canvas",
+  "back": "a few sticks tied with string"
+ },
+ {
+  "id": "athletics-2-caged",
+  "kind": "Athletics",
+  "star": 2,
+  "version": "caged",
+  "cage": "split branches, a holed blanket",
+  "cloth": ""
+ },
+ {
+  "id": "athletics-2-tied",
+  "kind": "Athletics",
+  "star": 2,
+  "version": "tied",
+  "cloak": "one thin faded blanket",
+  "bond": "one short worn rope"
+ },
+ {
+  "id": "athletics-3-standing",
+  "kind": "Athletics",
+  "star": 3,
+  "version": "standing",
+  "cloak": "thick red and black checked wool blanket, a big fleece collar, wooden toggles",
+  "back": "a woodcutter's axe"
+ },
+ {
+  "id": "athletics-3-sitting",
+  "kind": "Athletics",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "slate-blue sailcloth with rope lacing down the front",
+  "back": "a carrying frame stacked with split logs"
+ },
+ {
+  "id": "athletics-3-caged",
+  "kind": "Athletics",
+  "star": 3,
+  "version": "caged",
+  "cage": "rough-sawn thick logs",
+  "cloth": "red and black checked blankets"
+ },
+ {
+  "id": "athletics-3-tied",
+  "kind": "Athletics",
+  "star": 3,
+  "version": "tied",
+  "cloak": "thick red and black checked wool blanket, a big fleece collar, wooden toggles",
+  "bond": "thick ship's rope, wound three times"
+ },
+ {
+  "id": "athletics-4-standing",
+  "kind": "Athletics",
+  "star": 4,
+  "version": "standing",
+  "cloak": "dense new wool with a white fleece collar",
+  "back": "a great felling axe"
+ },
+ {
+  "id": "athletics-4-sitting",
+  "kind": "Athletics",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "dark blue sailcloth with white rope braid",
+  "back": "a frame of squared oak logs"
+ },
+ {
+  "id": "athletics-4-caged",
+  "kind": "Athletics",
+  "star": 4,
+  "version": "caged",
+  "cage": "squared oak beams, thick wool",
+  "cloth": ""
+ },
+ {
+  "id": "athletics-4-tied",
+  "kind": "Athletics",
+  "star": 4,
+  "version": "tied",
+  "cloak": "dense new wool with a white fleece collar",
+  "bond": "tarred ship's rope with an iron hook"
+ },
+ {
+  "id": "athletics-5-standing",
+  "kind": "Athletics",
+  "star": 5,
+  "version": "standing",
+  "cloak": "dark red wool with a bear-fur collar and gold toggles",
+  "back": "a huge axe with a gilded head"
+ },
+ {
+  "id": "athletics-5-sitting",
+  "kind": "Athletics",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "deep blue cloth with gold rope braid",
+  "back": "a frame of pale logs bound in gold"
+ },
+ {
+  "id": "athletics-5-caged",
+  "kind": "Athletics",
+  "star": 5,
+  "version": "caged",
+  "cage": "dark oak with gold bands, bear fur",
+  "cloth": ""
+ },
+ {
+  "id": "athletics-5-tied",
+  "kind": "Athletics",
+  "star": 5,
+  "version": "tied",
+  "cloak": "dark red wool with a bear-fur collar and gold toggles",
+  "bond": "thick white rope with gold clamps"
+ },
+ {
+  "id": "cooking-2-standing",
+  "kind": "Cooking",
+  "star": 2,
+  "version": "standing",
+  "cloak": "stained grey sackcloth",
+  "back": "one dented pan"
+ },
+ {
+  "id": "cooking-2-sitting",
+  "kind": "Cooking",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "thin faded yellow",
+  "back": "a cracked clay pot"
+ },
+ {
+  "id": "cooking-2-caged",
+  "kind": "Cooking",
+  "star": 2,
+  "version": "caged",
+  "cage": "a bent larder grate, a floor rag",
+  "cloth": ""
+ },
+ {
+  "id": "cooking-2-tied",
+  "kind": "Cooking",
+  "star": 2,
+  "version": "tied",
+  "cloak": "stained grey sackcloth",
+  "bond": "kitchen string and a rag"
+ },
+ {
+  "id": "cooking-3-standing",
+  "kind": "Cooking",
+  "star": 3,
+  "version": "standing",
+  "cloak": "flour-dusted cream linen under a long ochre apron, a towel round the neck",
+  "back": "an iron frying pan"
+ },
+ {
+  "id": "cooking-3-sitting",
+  "kind": "Cooking",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "quilted mustard-yellow cloth with rust-brown patches",
+  "back": "a small copper pot and a wooden ladle"
+ },
+ {
+  "id": "cooking-3-caged",
+  "kind": "Cooking",
+  "star": 3,
+  "version": "caged",
+  "cage": "rough grey iron bars with a hook, an empty bowl and a spoon",
+  "cloth": "stained cream sackcloth with a striped edge"
+ },
+ {
+  "id": "cooking-3-tied",
+  "kind": "Cooking",
+  "star": 3,
+  "version": "tied",
+  "cloak": "flour-dusted cream linen under a long ochre apron, a towel round the neck",
+  "bond": "thick hemp rope with a wooden spoon stuck in it"
+ },
+ {
+  "id": "cooking-4-standing",
+  "kind": "Cooking",
+  "star": 4,
+  "version": "standing",
+  "cloak": "thick cream wool with embroidered herbs",
+  "back": "a set of copper pans"
+ },
+ {
+  "id": "cooking-4-sitting",
+  "kind": "Cooking",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "golden-yellow quilting with a red border",
+  "back": "a bright copper cauldron"
+ },
+ {
+  "id": "cooking-4-caged",
+  "kind": "Cooking",
+  "star": 4,
+  "version": "caged",
+  "cage": "clean iron with copper fittings, thick linen",
+  "cloth": ""
+ },
+ {
+  "id": "cooking-4-tied",
+  "kind": "Cooking",
+  "star": 4,
+  "version": "tied",
+  "cloak": "thick cream wool with embroidered herbs",
+  "bond": "clean thick rope with a copper ladle stuck in it"
+ },
+ {
+  "id": "cooking-5-standing",
+  "kind": "Cooking",
+  "star": 5,
+  "version": "standing",
+  "cloak": "ivory brocade with golden wheat and a wine-red mantle",
+  "back": "one great golden pan"
+ },
+ {
+  "id": "cooking-5-sitting",
+  "kind": "Cooking",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "saffron-gold quilted silk",
+  "back": "a golden cauldron with a faint warm glow"
+ },
+ {
+  "id": "cooking-5-caged",
+  "kind": "Cooking",
+  "star": 5,
+  "version": "caged",
+  "cage": "copper and gold bars, ivory brocade",
+  "cloth": ""
+ },
+ {
+  "id": "cooking-5-tied",
+  "kind": "Cooking",
+  "star": 5,
+  "version": "tied",
+  "cloak": "ivory brocade with golden wheat and a wine-red mantle",
+  "bond": "white rope with golden hooks"
+ },
+ {
+  "id": "crafting-2-standing",
+  "kind": "Crafting",
+  "star": 2,
+  "version": "standing",
+  "cloak": "torn sackcloth with one pocket",
+  "back": "a rusty saw"
+ },
+ {
+  "id": "crafting-2-sitting",
+  "kind": "Crafting",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "worn brown rags",
+  "back": "a chipped set square"
+ },
+ {
+  "id": "crafting-2-caged",
+  "kind": "Crafting",
+  "star": 2,
+  "version": "caged",
+  "cage": "crooked nailed planks",
+  "cloth": ""
+ },
+ {
+  "id": "crafting-2-tied",
+  "kind": "Crafting",
+  "star": 2,
+  "version": "tied",
+  "cloak": "torn sackcloth with one pocket",
+  "bond": "string and one split clamp"
+ },
+ {
+  "id": "crafting-3-standing",
+  "kind": "Crafting",
+  "star": 3,
+  "version": "standing",
+  "cloak": "sawdust-blond canvas with tool pockets and wooden buttons",
+  "back": "a long saw"
+ },
+ {
+  "id": "crafting-3-sitting",
+  "kind": "Crafting",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "walnut-brown wool with a leather yoke over the shoulders",
+  "back": "a big wooden set square"
+ },
+ {
+  "id": "crafting-3-caged",
+  "kind": "Crafting",
+  "star": 3,
+  "version": "caged",
+  "cage": "neatly jointed wooden beams",
+  "cloth": "tan canvas nailed at the edge"
+ },
+ {
+  "id": "crafting-3-tied",
+  "kind": "Crafting",
+  "star": 3,
+  "version": "tied",
+  "cloak": "sawdust-blond canvas with tool pockets and wooden buttons",
+  "bond": "leather belts and wooden clamps"
+ },
+ {
+  "id": "crafting-4-standing",
+  "kind": "Crafting",
+  "star": 4,
+  "version": "standing",
+  "cloak": "fine tan leather with brass buttons",
+  "back": "a bright steel saw with a carved handle"
+ },
+ {
+  "id": "crafting-4-sitting",
+  "kind": "Crafting",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "dark wool with inlaid leather patterns",
+  "back": "an ebony and brass set square"
+ },
+ {
+  "id": "crafting-4-caged",
+  "kind": "Crafting",
+  "star": 4,
+  "version": "caged",
+  "cage": "polished carved oak",
+  "cloth": ""
+ },
+ {
+  "id": "crafting-4-tied",
+  "kind": "Crafting",
+  "star": 4,
+  "version": "tied",
+  "cloak": "fine tan leather with brass buttons",
+  "bond": "tooled leather belts with brass clamps"
+ },
+ {
+  "id": "crafting-5-standing",
+  "kind": "Crafting",
+  "star": 5,
+  "version": "standing",
+  "cloak": "honey-coloured leather with gold inlay like fine woodwork",
+  "back": "a golden saw"
+ },
+ {
+  "id": "crafting-5-sitting",
+  "kind": "Crafting",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "deep brown velvet with gold inlay",
+  "back": "a gilded set square"
+ },
+ {
+  "id": "crafting-5-caged",
+  "kind": "Crafting",
+  "star": 5,
+  "version": "caged",
+  "cage": "ebony with golden joints",
+  "cloth": ""
+ },
+ {
+  "id": "crafting-5-tied",
+  "kind": "Crafting",
+  "star": 5,
+  "version": "tied",
+  "cloak": "honey-coloured leather with gold inlay like fine woodwork",
+  "bond": "dark leather belts with golden clamps"
+ },
+ {
+  "id": "tailoring-2-standing",
+  "kind": "Tailoring",
+  "star": 2,
+  "version": "standing",
+  "cloak": "mismatched rags in crooked stitches",
+  "back": "rusty scissors"
+ },
+ {
+  "id": "tailoring-2-sitting",
+  "kind": "Tailoring",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "a thin unhemmed remnant",
+  "back": "one frayed bolt"
+ },
+ {
+  "id": "tailoring-2-caged",
+  "kind": "Tailoring",
+  "star": 2,
+  "version": "caged",
+  "cage": "broken loom slats",
+  "cloth": ""
+ },
+ {
+  "id": "tailoring-2-tied",
+  "kind": "Tailoring",
+  "star": 2,
+  "version": "tied",
+  "cloak": "mismatched rags in crooked stitches",
+  "bond": "torn cloth strips"
+ },
+ {
+  "id": "tailoring-3-standing",
+  "kind": "Tailoring",
+  "star": 3,
+  "version": "standing",
+  "cloak": "neat patchwork of slate, apricot and cream cloth, a braided border",
+  "back": "a big pair of shears"
+ },
+ {
+  "id": "tailoring-3-sitting",
+  "kind": "Tailoring",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "sage-grey herringbone wool with a wide pleated shoulder cape",
+  "back": "three bolts of coloured cloth"
+ },
+ {
+  "id": "tailoring-3-caged",
+  "kind": "Tailoring",
+  "star": 3,
+  "version": "caged",
+  "cage": "thin wooden loom frames with taut threads",
+  "cloth": "patchwork cloth"
+ },
+ {
+  "id": "tailoring-3-tied",
+  "kind": "Tailoring",
+  "star": 3,
+  "version": "tied",
+  "cloak": "neat patchwork of slate, apricot and cream cloth, a braided border",
+  "bond": "broad woven ribbons, a big needle left in the knot"
+ },
+ {
+  "id": "tailoring-4-standing",
+  "kind": "Tailoring",
+  "star": 4,
+  "version": "standing",
+  "cloak": "fine patchwork of velvets and brocades",
+  "back": "silver shears"
+ },
+ {
+  "id": "tailoring-4-sitting",
+  "kind": "Tailoring",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "fine grey-green wool with satin pleats",
+  "back": "bolts of brocade"
+ },
+ {
+  "id": "tailoring-4-caged",
+  "kind": "Tailoring",
+  "star": 4,
+  "version": "caged",
+  "cage": "polished loom wood, fine brocade",
+  "cloth": ""
+ },
+ {
+  "id": "tailoring-4-tied",
+  "kind": "Tailoring",
+  "star": 4,
+  "version": "tied",
+  "cloak": "fine patchwork of velvets and brocades",
+  "bond": "brocade ribbons with silver pins"
+ },
+ {
+  "id": "tailoring-5-standing",
+  "kind": "Tailoring",
+  "star": 5,
+  "version": "standing",
+  "cloak": "patchwork of silk and cloth of gold",
+  "back": "great golden shears"
+ },
+ {
+  "id": "tailoring-5-sitting",
+  "kind": "Tailoring",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "silver-green silk with gold pleats",
+  "back": "bolts of shining cloth of gold"
+ },
+ {
+  "id": "tailoring-5-caged",
+  "kind": "Tailoring",
+  "star": 5,
+  "version": "caged",
+  "cage": "gilded loom frames, golden cloth",
+  "cloth": ""
+ },
+ {
+  "id": "tailoring-5-tied",
+  "kind": "Tailoring",
+  "star": 5,
+  "version": "tied",
+  "cloak": "patchwork of silk and cloth of gold",
+  "bond": "cloth-of-gold ribbons with a great golden needle"
+ },
+ {
+  "id": "mining-2-standing",
+  "kind": "Mining",
+  "star": 2,
+  "version": "standing",
+  "cloak": "holed dusty sacking",
+  "back": "a pick with a split handle"
+ },
+ {
+  "id": "mining-2-sitting",
+  "kind": "Mining",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "a clay-caked rag cloak",
+  "back": "a bent shovel"
+ },
+ {
+  "id": "mining-2-caged",
+  "kind": "Mining",
+  "star": 2,
+  "version": "caged",
+  "cage": "rotten props, sacking",
+  "cloth": ""
+ },
+ {
+  "id": "mining-2-tied",
+  "kind": "Mining",
+  "star": 2,
+  "version": "tied",
+  "cloak": "holed dusty sacking",
+  "bond": "a rusty cart chain"
+ },
+ {
+  "id": "mining-3-standing",
+  "kind": "Mining",
+  "star": 3,
+  "version": "standing",
+  "cloak": "pale chalk-dusted waxed canvas with padded brown leather shoulders",
+  "back": "a pickaxe"
+ },
+ {
+  "id": "mining-3-sitting",
+  "kind": "Mining",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "rust-orange canvas stained with clay",
+  "back": "a shovel and a coil of cord"
+ },
+ {
+  "id": "mining-3-caged",
+  "kind": "Mining",
+  "star": 3,
+  "version": "caged",
+  "cage": "pit props and iron rails",
+  "cloth": "chalky waxed canvas"
+ },
+ {
+  "id": "mining-3-tied",
+  "kind": "Mining",
+  "star": 3,
+  "version": "tied",
+  "cloak": "pale chalk-dusted waxed canvas with padded brown leather shoulders",
+  "bond": "a mine cart's chain with a stone weight"
+ },
+ {
+  "id": "mining-4-standing",
+  "kind": "Mining",
+  "star": 4,
+  "version": "standing",
+  "cloak": "dark canvas with thick tooled leather shoulders",
+  "back": "a broad steel pick"
+ },
+ {
+  "id": "mining-4-sitting",
+  "kind": "Mining",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "burnt-orange leather with copper studs",
+  "back": "a copper-bladed shovel"
+ },
+ {
+  "id": "mining-4-caged",
+  "kind": "Mining",
+  "star": 4,
+  "version": "caged",
+  "cage": "steel rails with riveted joints",
+  "cloth": ""
+ },
+ {
+  "id": "mining-4-tied",
+  "kind": "Mining",
+  "star": 4,
+  "version": "tied",
+  "cloak": "dark canvas with thick tooled leather shoulders",
+  "bond": "a steel cart chain with a big stone weight"
+ },
+ {
+  "id": "mining-5-standing",
+  "kind": "Mining",
+  "star": 5,
+  "version": "standing",
+  "cloak": "black canvas veined with gold ore",
+  "back": "a golden pick with a gem set in it"
+ },
+ {
+  "id": "mining-5-sitting",
+  "kind": "Mining",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "deep copper-coloured leather set with raw gems",
+  "back": "a shining shovel"
+ },
+ {
+  "id": "mining-5-caged",
+  "kind": "Mining",
+  "star": 5,
+  "version": "caged",
+  "cage": "dark rails with gold ore and raw gems",
+  "cloth": ""
+ },
+ {
+  "id": "mining-5-tied",
+  "kind": "Mining",
+  "star": 5,
+  "version": "tied",
+  "cloak": "black canvas veined with gold ore",
+  "bond": "a dark chain with a weight of raw gold ore"
+ },
+ {
+  "id": "artistry-2-standing",
+  "kind": "Artistry",
+  "star": 2,
+  "version": "standing",
+  "cloak": "a patched cloak with washed-out colours",
+  "back": "a lute with one string"
+ },
+ {
+  "id": "artistry-2-sitting",
+  "kind": "Artistry",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "a stained old teal cloth",
+  "back": "a cracked fiddle with one string"
+ },
+ {
+  "id": "artistry-2-caged",
+  "kind": "Artistry",
+  "star": 2,
+  "version": "caged",
+  "cage": "bare wood with old paint",
+  "cloth": ""
+ },
+ {
+  "id": "artistry-2-tied",
+  "kind": "Artistry",
+  "star": 2,
+  "version": "tied",
+  "cloak": "a patched cloak with washed-out colours",
+  "bond": "faded stage string"
+ },
+ {
+  "id": "artistry-3-standing",
+  "kind": "Artistry",
+  "star": 3,
+  "version": "standing",
+  "cloak": "faded coral wool with a broad band of stitched flowers down both edges",
+  "back": "a lute"
+ },
+ {
+  "id": "artistry-3-sitting",
+  "kind": "Artistry",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "teal cloth with a broad striped ribbon border round the hem",
+  "back": "a small fiddle and its bow"
+ },
+ {
+  "id": "artistry-3-caged",
+  "kind": "Artistry",
+  "star": 3,
+  "version": "caged",
+  "cage": "bright-painted wooden bars, the paint peeling",
+  "cloth": "coral and mustard stripes"
+ },
+ {
+  "id": "artistry-3-tied",
+  "kind": "Artistry",
+  "star": 3,
+  "version": "tied",
+  "cloak": "faded coral wool with a broad band of stitched flowers down both edges",
+  "bond": "coloured stage ropes with tassels"
+ },
+ {
+  "id": "artistry-4-standing",
+  "kind": "Artistry",
+  "star": 4,
+  "version": "standing",
+  "cloak": "rich red wool with embroidered gold flower bands",
+  "back": "an inlaid lute"
+ },
+ {
+  "id": "artistry-4-sitting",
+  "kind": "Artistry",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "deep teal velvet with a painted silk lining",
+  "back": "an inlaid fiddle"
+ },
+ {
+  "id": "artistry-4-caged",
+  "kind": "Artistry",
+  "star": 4,
+  "version": "caged",
+  "cage": "carved and painted columns, red and gold cloth",
+  "cloth": ""
+ },
+ {
+  "id": "artistry-4-tied",
+  "kind": "Artistry",
+  "star": 4,
+  "version": "tied",
+  "cloak": "rich red wool with embroidered gold flower bands",
+  "bond": "red and gold ropes with thick tassels"
+ },
+ {
+  "id": "artistry-5-standing",
+  "kind": "Artistry",
+  "star": 5,
+  "version": "standing",
+  "cloak": "scarlet silk with bands of cloth of gold",
+  "back": "a golden lute with a faint glow"
+ },
+ {
+  "id": "artistry-5-sitting",
+  "kind": "Artistry",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "peacock-teal silk with golden ribbon borders",
+  "back": "a golden fiddle"
+ },
+ {
+  "id": "artistry-5-caged",
+  "kind": "Artistry",
+  "star": 5,
+  "version": "caged",
+  "cage": "golden theatre columns, scarlet velvet",
+  "cloth": ""
+ },
+ {
+  "id": "artistry-5-tied",
+  "kind": "Artistry",
+  "star": 5,
+  "version": "tied",
+  "cloak": "scarlet silk with bands of cloth of gold",
+  "bond": "golden theatre ropes with crimson tassels"
+ },
+ {
+  "id": "negotiation-2-standing",
+  "kind": "Negotiation",
+  "star": 2,
+  "version": "standing",
+  "cloak": "faded peddler's wool",
+  "back": "a wicker pack"
+ },
+ {
+  "id": "negotiation-2-sitting",
+  "kind": "Negotiation",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "a shiny worn-out green cloth",
+  "back": "tin scales with a bent beam"
+ },
+ {
+  "id": "negotiation-2-caged",
+  "kind": "Negotiation",
+  "star": 2,
+  "version": "caged",
+  "cage": "a peddler's wooden cart cage",
+  "cloth": ""
+ },
+ {
+  "id": "negotiation-2-tied",
+  "kind": "Negotiation",
+  "star": 2,
+  "version": "tied",
+  "cloak": "faded peddler's wool",
+  "bond": "grocer's string with one lead seal"
+ },
+ {
+  "id": "negotiation-3-standing",
+  "kind": "Negotiation",
+  "star": 3,
+  "version": "standing",
+  "cloak": "wine-red wool with a broad brown fur collar",
+  "back": "a small strapped strongbox"
+ },
+ {
+  "id": "negotiation-3-sitting",
+  "kind": "Negotiation",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "bottle-green cloth, smooth, with brass clasps",
+  "back": "a pair of brass merchant's scales"
+ },
+ {
+  "id": "negotiation-3-caged",
+  "kind": "Negotiation",
+  "star": 3,
+  "version": "caged",
+  "cage": "a brass-fitted caravan cage",
+  "cloth": "wine-red wool with a brown fur edge"
+ },
+ {
+  "id": "negotiation-3-tied",
+  "kind": "Negotiation",
+  "star": 3,
+  "version": "tied",
+  "cloak": "wine-red wool with a broad brown fur collar",
+  "bond": "silk cord with blank lead seals"
+ },
+ {
+  "id": "negotiation-4-standing",
+  "kind": "Negotiation",
+  "star": 4,
+  "version": "standing",
+  "cloak": "burgundy brocade with dark sable",
+  "back": "a strongbox with brass corners"
+ },
+ {
+  "id": "negotiation-4-sitting",
+  "kind": "Negotiation",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "dark green velvet with silver clasps",
+  "back": "fine silver scales"
+ },
+ {
+  "id": "negotiation-4-caged",
+  "kind": "Negotiation",
+  "star": 4,
+  "version": "caged",
+  "cage": "polished brass, burgundy brocade",
+  "cloth": ""
+ },
+ {
+  "id": "negotiation-4-tied",
+  "kind": "Negotiation",
+  "star": 4,
+  "version": "tied",
+  "cloak": "burgundy brocade with dark sable",
+  "bond": "burgundy silk rope with silver seals"
+ },
+ {
+  "id": "negotiation-5-standing",
+  "kind": "Negotiation",
+  "star": 5,
+  "version": "standing",
+  "cloak": "crimson and gold damask with white fur",
+  "back": "a gilded coffer"
+ },
+ {
+  "id": "negotiation-5-sitting",
+  "kind": "Negotiation",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "emerald velvet with gold clasps",
+  "back": "golden scales with a faint glow"
+ },
+ {
+  "id": "negotiation-5-caged",
+  "kind": "Negotiation",
+  "star": 5,
+  "version": "caged",
+  "cage": "gilded bars, crimson and gold damask",
+  "cloth": ""
+ },
+ {
+  "id": "negotiation-5-tied",
+  "kind": "Negotiation",
+  "star": 5,
+  "version": "tied",
+  "cloak": "crimson and gold damask with white fur",
+  "bond": "crimson silk rope with golden seals"
+ },
+ {
+  "id": "leadership-2-standing",
+  "kind": "Leadership",
+  "star": 2,
+  "version": "standing",
+  "cloak": "a faded uniform cloak with missing buttons",
+  "back": "a bare pole"
+ },
+ {
+  "id": "leadership-2-sitting",
+  "kind": "Leadership",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "a mud-stained grey campaign blanket",
+  "back": "a dented spyglass"
+ },
+ {
+  "id": "leadership-2-caged",
+  "kind": "Leadership",
+  "star": 2,
+  "version": "caged",
+  "cage": "old spear shafts",
+  "cloth": ""
+ },
+ {
+  "id": "leadership-2-tied",
+  "kind": "Leadership",
+  "star": 2,
+  "version": "tied",
+  "cloak": "a faded uniform cloak with missing buttons",
+  "bond": "an old belt and a torn cord"
+ },
+ {
+  "id": "leadership-3-standing",
+  "kind": "Leadership",
+  "star": 3,
+  "version": "standing",
+  "cloak": "navy cloth, very straight, with braided cords and dull brass buttons",
+  "back": "a furled plain banner"
+ },
+ {
+  "id": "leadership-3-sitting",
+  "kind": "Leadership",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "silver-grey greatcoat cloth with a dark red collar",
+  "back": "a long brass spyglass on a strap"
+ },
+ {
+  "id": "leadership-3-caged",
+  "kind": "Leadership",
+  "star": 3,
+  "version": "caged",
+  "cage": "straight steel bars like spears",
+  "cloth": "navy cloth with cords"
+ },
+ {
+  "id": "leadership-3-tied",
+  "kind": "Leadership",
+  "star": 3,
+  "version": "tied",
+  "cloak": "navy cloth, very straight, with braided cords and dull brass buttons",
+  "bond": "braided officer's cords and a leather strap"
+ },
+ {
+  "id": "leadership-4-standing",
+  "kind": "Leadership",
+  "star": 4,
+  "version": "standing",
+  "cloak": "dark navy with silver cords and broad shoulder boards",
+  "back": "a silk banner"
+ },
+ {
+  "id": "leadership-4-sitting",
+  "kind": "Leadership",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "pale grey wool with a fur collar",
+  "back": "a silver-ringed spyglass"
+ },
+ {
+  "id": "leadership-4-caged",
+  "kind": "Leadership",
+  "star": 4,
+  "version": "caged",
+  "cage": "bright spears with brass heads, navy wool",
+  "cloth": ""
+ },
+ {
+  "id": "leadership-4-tied",
+  "kind": "Leadership",
+  "star": 4,
+  "version": "tied",
+  "cloak": "dark navy with silver cords and broad shoulder boards",
+  "bond": "silver officer's cords and a black strap"
+ },
+ {
+  "id": "leadership-5-standing",
+  "kind": "Leadership",
+  "star": 5,
+  "version": "standing",
+  "cloak": "midnight navy with heavy gold cords and gold shoulder boards",
+  "back": "a golden standard"
+ },
+ {
+  "id": "leadership-5-sitting",
+  "kind": "Leadership",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "white-grey wool with a red and gold collar",
+  "back": "a golden spyglass"
+ },
+ {
+  "id": "leadership-5-caged",
+  "kind": "Leadership",
+  "star": 5,
+  "version": "caged",
+  "cage": "gilded spears, navy and gold cloth",
+  "cloth": ""
+ },
+ {
+  "id": "leadership-5-tied",
+  "kind": "Leadership",
+  "star": 5,
+  "version": "tied",
+  "cloak": "midnight navy with heavy gold cords and gold shoulder boards",
+  "bond": "heavy gold cords with gold tassels"
+ },
+ {
+  "id": "intimidation-2-standing",
+  "kind": "Intimidation",
+  "star": 2,
+  "version": "standing",
+  "cloak": "mangy black hide",
+  "back": "a bent rusty mace"
+ },
+ {
+  "id": "intimidation-2-sitting",
+  "kind": "Intimidation",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "stained cracked leather",
+  "back": "a rusty chain"
+ },
+ {
+  "id": "intimidation-2-caged",
+  "kind": "Intimidation",
+  "star": 2,
+  "version": "caged",
+  "cage": "rusty spiked wire on posts",
+  "cloth": ""
+ },
+ {
+  "id": "intimidation-2-tied",
+  "kind": "Intimidation",
+  "star": 2,
+  "version": "tied",
+  "cloak": "mangy black hide",
+  "bond": "a tarred rope full of knots"
+ },
+ {
+  "id": "intimidation-3-standing",
+  "kind": "Intimidation",
+  "star": 3,
+  "version": "standing",
+  "cloak": "black hide with a ragged hem, iron studs, a chain across the shoulders",
+  "back": "a spiked mace"
+ },
+ {
+  "id": "intimidation-3-sitting",
+  "kind": "Intimidation",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "bleached bone-pale leather with scars and thick black stitches",
+  "back": "a coil of heavy chain with a hook"
+ },
+ {
+  "id": "intimidation-3-caged",
+  "kind": "Intimidation",
+  "star": 3,
+  "version": "caged",
+  "cage": "black bars with short iron spikes",
+  "cloth": "torn black hide"
+ },
+ {
+  "id": "intimidation-3-tied",
+  "kind": "Intimidation",
+  "star": 3,
+  "version": "tied",
+  "cloak": "black hide with a ragged hem, iron studs, a chain across the shoulders",
+  "bond": "thick tarred black rope with iron rings"
+ },
+ {
+  "id": "intimidation-4-standing",
+  "kind": "Intimidation",
+  "star": 4,
+  "version": "standing",
+  "cloak": "thick black leather with a dark bristle collar",
+  "back": "a flanged steel mace"
+ },
+ {
+  "id": "intimidation-4-sitting",
+  "kind": "Intimidation",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "bone-white leather with steel buckles",
+  "back": "a bright heavy chain"
+ },
+ {
+  "id": "intimidation-4-caged",
+  "kind": "Intimidation",
+  "star": 4,
+  "version": "caged",
+  "cage": "sharp steel spikes, studded hide",
+  "cloth": ""
+ },
+ {
+  "id": "intimidation-4-tied",
+  "kind": "Intimidation",
+  "star": 4,
+  "version": "tied",
+  "cloak": "thick black leather with a dark bristle collar",
+  "bond": "black rope with heavy steel rings"
+ },
+ {
+  "id": "intimidation-5-standing",
+  "kind": "Intimidation",
+  "star": 5,
+  "version": "standing",
+  "cloak": "black leather with a black bear collar and dark gold studs",
+  "back": "a black and gold mace with a faint ember glow"
+ },
+ {
+  "id": "intimidation-5-sitting",
+  "kind": "Intimidation",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "bone-white and black leather with gold buckles",
+  "back": "a black and gold chain"
+ },
+ {
+  "id": "intimidation-5-caged",
+  "kind": "Intimidation",
+  "star": 5,
+  "version": "caged",
+  "cage": "black iron with golden spikes, dark red leather",
+  "cloth": ""
+ },
+ {
+  "id": "intimidation-5-tied",
+  "kind": "Intimidation",
+  "star": 5,
+  "version": "tied",
+  "cloak": "black leather with a black bear collar and dark gold studs",
+  "bond": "black chain and rope with dark gold rings"
+ },
+ {
+  "id": "lore-2-standing",
+  "kind": "Lore",
+  "star": 2,
+  "version": "standing",
+  "cloak": "a threadbare student's cloak",
+  "back": "two torn books"
+ },
+ {
+  "id": "lore-2-sitting",
+  "kind": "Lore",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "a moth-eaten faded cloak",
+  "back": "one crumpled scroll"
+ },
+ {
+  "id": "lore-2-caged",
+  "kind": "Lore",
+  "star": 2,
+  "version": "caged",
+  "cage": "broken shelves",
+  "cloth": ""
+ },
+ {
+  "id": "lore-2-tied",
+  "kind": "Lore",
+  "star": 2,
+  "version": "tied",
+  "cloak": "a threadbare student's cloak",
+  "bond": "frayed book ribbon"
+ },
+ {
+  "id": "lore-3-standing",
+  "kind": "Lore",
+  "star": 3,
+  "version": "standing",
+  "cloak": "ink-dark blue cloth with a wide square collar, a few ink stains",
+  "back": "a stack of tied books"
+ },
+ {
+  "id": "lore-3-sitting",
+  "kind": "Lore",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "heather-violet wool with leather shoulder patches",
+  "back": "a bundle of rolled scrolls"
+ },
+ {
+  "id": "lore-3-caged",
+  "kind": "Lore",
+  "star": 3,
+  "version": "caged",
+  "cage": "dark wood shelves turned into bars",
+  "cloth": "ink-blue cloth"
+ },
+ {
+  "id": "lore-3-tied",
+  "kind": "Lore",
+  "star": 3,
+  "version": "tied",
+  "cloak": "ink-dark blue cloth with a wide square collar, a few ink stains",
+  "bond": "book straps with buckles and a hanging bookmark"
+ },
+ {
+  "id": "lore-4-standing",
+  "kind": "Lore",
+  "star": 4,
+  "version": "standing",
+  "cloak": "dark blue velvet with silver page-like folds",
+  "back": "books with silver clasps"
+ },
+ {
+  "id": "lore-4-sitting",
+  "kind": "Lore",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "deep heather velvet with a bronze chain",
+  "back": "scrolls in bronze cases"
+ },
+ {
+  "id": "lore-4-caged",
+  "kind": "Lore",
+  "star": 4,
+  "version": "caged",
+  "cage": "carved library wood, blue velvet",
+  "cloth": ""
+ },
+ {
+  "id": "lore-4-tied",
+  "kind": "Lore",
+  "star": 4,
+  "version": "tied",
+  "cloak": "dark blue velvet with silver page-like folds",
+  "bond": "leather book straps with silver buckles"
+ },
+ {
+  "id": "lore-5-standing",
+  "kind": "Lore",
+  "star": 5,
+  "version": "standing",
+  "cloak": "blue-black velvet with layered golden page edges",
+  "back": "one huge golden book"
+ },
+ {
+  "id": "lore-5-sitting",
+  "kind": "Lore",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "dark violet velvet with a gold chain",
+  "back": "scrolls in golden cases with a faint glow"
+ },
+ {
+  "id": "lore-5-caged",
+  "kind": "Lore",
+  "star": 5,
+  "version": "caged",
+  "cage": "ebony and gold shelves, blue-black velvet",
+  "cloth": ""
+ },
+ {
+  "id": "lore-5-tied",
+  "kind": "Lore",
+  "star": 5,
+  "version": "tied",
+  "cloak": "blue-black velvet with layered golden page edges",
+  "bond": "blue straps with golden book clasps"
+ },
+ {
+  "id": "smithing-2-standing",
+  "kind": "Smithing",
+  "star": 2,
+  "version": "standing",
+  "cloak": "singed thin hide",
+  "back": "a cracked hammer"
+ },
+ {
+  "id": "smithing-2-sitting",
+  "kind": "Smithing",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "sooty holed wool",
+  "back": "bent tongs"
+ },
+ {
+  "id": "smithing-2-caged",
+  "kind": "Smithing",
+  "star": 2,
+  "version": "caged",
+  "cage": "scrap iron crudely riveted",
+  "cloth": ""
+ },
+ {
+  "id": "smithing-2-tied",
+  "kind": "Smithing",
+  "star": 2,
+  "version": "tied",
+  "cloak": "singed thin hide",
+  "bond": "scrap iron strips, badly riveted"
+ },
+ {
+  "id": "smithing-3-standing",
+  "kind": "Smithing",
+  "star": 3,
+  "version": "standing",
+  "cloak": "heavy scorched brown hide with big iron studs and burn holes",
+  "back": "a big forge hammer"
+ },
+ {
+  "id": "smithing-3-sitting",
+  "kind": "Smithing",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "charcoal wool with an ember-orange lining at the edges",
+  "back": "long tongs and a horseshoe bundle"
+ },
+ {
+  "id": "smithing-3-caged",
+  "kind": "Smithing",
+  "star": 3,
+  "version": "caged",
+  "cage": "thick hammered iron bands riveted together",
+  "cloth": "scorched hide"
+ },
+ {
+  "id": "smithing-3-tied",
+  "kind": "Smithing",
+  "star": 3,
+  "version": "tied",
+  "cloak": "heavy scorched brown hide with big iron studs and burn holes",
+  "bond": "forged iron bands with rivets"
+ },
+ {
+  "id": "smithing-4-standing",
+  "kind": "Smithing",
+  "star": 4,
+  "version": "standing",
+  "cloak": "dark hide with polished steel studs",
+  "back": "a fine steel hammer"
+ },
+ {
+  "id": "smithing-4-sitting",
+  "kind": "Smithing",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "black wool with a copper-studded border",
+  "back": "copper-bound tongs"
+ },
+ {
+  "id": "smithing-4-caged",
+  "kind": "Smithing",
+  "star": 4,
+  "version": "caged",
+  "cage": "smooth forged steel, studded hide",
+  "cloth": ""
+ },
+ {
+  "id": "smithing-4-tied",
+  "kind": "Smithing",
+  "star": 4,
+  "version": "tied",
+  "cloak": "dark hide with polished steel studs",
+  "bond": "smooth steel bands with copper rivets"
+ },
+ {
+  "id": "smithing-5-standing",
+  "kind": "Smithing",
+  "star": 5,
+  "version": "standing",
+  "cloak": "black hide with golden rivets and glowing seams",
+  "back": "a great golden hammer"
+ },
+ {
+  "id": "smithing-5-sitting",
+  "kind": "Smithing",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "black and flame-red cloth with a gold-studded border",
+  "back": "golden tongs with a faint ember glow"
+ },
+ {
+  "id": "smithing-5-caged",
+  "kind": "Smithing",
+  "star": 5,
+  "version": "caged",
+  "cage": "black steel with glowing gold seams",
+  "cloth": ""
+ },
+ {
+  "id": "smithing-5-tied",
+  "kind": "Smithing",
+  "star": 5,
+  "version": "tied",
+  "cloak": "black hide with golden rivets and glowing seams",
+  "bond": "black steel bands with glowing gold seams"
+ },
+ {
+  "id": "roguery-2-standing",
+  "kind": "Roguery",
+  "star": 2,
+  "version": "standing",
+  "cloak": "a grey ragged wrap",
+  "back": "one chipped knife"
+ },
+ {
+  "id": "roguery-2-sitting",
+  "kind": "Roguery",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "a faded beggar's blanket",
+  "back": "a frayed rope"
+ },
+ {
+  "id": "roguery-2-caged",
+  "kind": "Roguery",
+  "star": 2,
+  "version": "caged",
+  "cage": "a crate of crooked bars",
+  "cloth": ""
+ },
+ {
+  "id": "roguery-2-tied",
+  "kind": "Roguery",
+  "star": 2,
+  "version": "tied",
+  "cloak": "a grey ragged wrap",
+  "bond": "a tangle of string and one cheap lock"
+ },
+ {
+  "id": "roguery-3-standing",
+  "kind": "Roguery",
+  "star": 3,
+  "version": "standing",
+  "cloak": "thin charcoal cloth wrapped crosswise, straps and small pockets",
+  "back": "two crossed daggers"
+ },
+ {
+  "id": "roguery-3-sitting",
+  "kind": "Roguery",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "smoky blue-grey cloth with a torn, uneven hem",
+  "back": "a coil of rope with a grappling hook"
+ },
+ {
+  "id": "roguery-3-caged",
+  "kind": "Roguery",
+  "star": 3,
+  "version": "caged",
+  "cage": "old bars with five different locks",
+  "cloth": "charcoal cloth with patches"
+ },
+ {
+  "id": "roguery-3-tied",
+  "kind": "Roguery",
+  "star": 3,
+  "version": "tied",
+  "cloak": "thin charcoal cloth wrapped crosswise, straps and small pockets",
+  "bond": "thin strong cord with many small knots and three locks"
+ },
+ {
+  "id": "roguery-4-standing",
+  "kind": "Roguery",
+  "star": 4,
+  "version": "standing",
+  "cloak": "fine black cloth with silver buckles",
+  "back": "two curved silver daggers"
+ },
+ {
+  "id": "roguery-4-sitting",
+  "kind": "Roguery",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "storm-grey cloth with a silver clasp",
+  "back": "a steel grapple"
+ },
+ {
+  "id": "roguery-4-caged",
+  "kind": "Roguery",
+  "star": 4,
+  "version": "caged",
+  "cage": "clever steel lattice with fine locks",
+  "cloth": ""
+ },
+ {
+  "id": "roguery-4-tied",
+  "kind": "Roguery",
+  "star": 4,
+  "version": "tied",
+  "cloak": "fine black cloth with silver buckles",
+  "bond": "strong black cord with five fine steel locks"
+ },
+ {
+  "id": "roguery-5-standing",
+  "kind": "Roguery",
+  "star": 5,
+  "version": "standing",
+  "cloak": "black silk with a dark gold lining",
+  "back": "two golden daggers with gems"
+ },
+ {
+  "id": "roguery-5-sitting",
+  "kind": "Roguery",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "moon-grey silk with gold clasps",
+  "back": "a silk rope with a golden hook"
+ },
+ {
+  "id": "roguery-5-caged",
+  "kind": "Roguery",
+  "star": 5,
+  "version": "caged",
+  "cage": "black and gold lattice with jewelled locks",
+  "cloth": ""
+ },
+ {
+  "id": "roguery-5-tied",
+  "kind": "Roguery",
+  "star": 5,
+  "version": "tied",
+  "cloak": "black silk with a dark gold lining",
+  "bond": "black silk cord with seven golden locks"
+ },
+ {
+  "id": "animal-handling-2-standing",
+  "kind": "Animal Handling",
+  "star": 2,
+  "version": "standing",
+  "cloak": "torn quilting with straw coming out",
+  "back": "a cracked crook"
+ },
+ {
+  "id": "animal-handling-2-sitting",
+  "kind": "Animal Handling",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "a moth-eaten stable blanket",
+  "back": "a mended bridle"
+ },
+ {
+  "id": "animal-handling-2-caged",
+  "kind": "Animal Handling",
+  "star": 2,
+  "version": "caged",
+  "cage": "chewed fence rails",
+  "cloth": ""
+ },
+ {
+  "id": "animal-handling-2-tied",
+  "kind": "Animal Handling",
+  "star": 2,
+  "version": "tied",
+  "cloak": "torn quilting with straw coming out",
+  "bond": "an old halter rope"
+ },
+ {
+  "id": "animal-handling-3-standing",
+  "kind": "Animal Handling",
+  "star": 3,
+  "version": "standing",
+  "cloak": "thick quilted fawn cloth with a broad sheepskin collar",
+  "back": "a tall shepherd's crook"
+ },
+ {
+  "id": "animal-handling-3-sitting",
+  "kind": "Animal Handling",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "a chestnut horse blanket with two broad cream stripes",
+  "back": "a bridle and a row of small bells"
+ },
+ {
+  "id": "animal-handling-3-caged",
+  "kind": "Animal Handling",
+  "star": 3,
+  "version": "caged",
+  "cage": "wide stable planks and iron rings",
+  "cloth": "fawn quilting with fur patches"
+ },
+ {
+  "id": "animal-handling-3-tied",
+  "kind": "Animal Handling",
+  "star": 3,
+  "version": "tied",
+  "cloak": "thick quilted fawn cloth with a broad sheepskin collar",
+  "bond": "broad leather harness straps with small bells"
+ },
+ {
+  "id": "animal-handling-4-standing",
+  "kind": "Animal Handling",
+  "star": 4,
+  "version": "standing",
+  "cloak": "fine quilted suede with fox-fur edges",
+  "back": "a carved crook with brass rings"
+ },
+ {
+  "id": "animal-handling-4-sitting",
+  "kind": "Animal Handling",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "deep chestnut wool with braided edges",
+  "back": "a silver bridle"
+ },
+ {
+  "id": "animal-handling-4-caged",
+  "kind": "Animal Handling",
+  "star": 4,
+  "version": "caged",
+  "cage": "strong stable oak with brass rings",
+  "cloth": ""
+ },
+ {
+  "id": "animal-handling-4-tied",
+  "kind": "Animal Handling",
+  "star": 4,
+  "version": "tied",
+  "cloak": "fine quilted suede with fox-fur edges",
+  "bond": "tooled leather straps with brass bells"
+ },
+ {
+  "id": "animal-handling-5-standing",
+  "kind": "Animal Handling",
+  "star": 5,
+  "version": "standing",
+  "cloak": "golden suede with leopard-spotted fur",
+  "back": "a golden crook"
+ },
+ {
+  "id": "animal-handling-5-sitting",
+  "kind": "Animal Handling",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "chestnut velvet with gold braid",
+  "back": "a golden bridle with bells"
+ },
+ {
+  "id": "animal-handling-5-caged",
+  "kind": "Animal Handling",
+  "star": 5,
+  "version": "caged",
+  "cage": "dark oak with golden rings, spotted fur",
+  "cloth": ""
+ },
+ {
+  "id": "animal-handling-5-tied",
+  "kind": "Animal Handling",
+  "star": 5,
+  "version": "tied",
+  "cloak": "golden suede with leopard-spotted fur",
+  "bond": "dark leather straps with golden bells"
+ },
+ {
+  "id": "doctor-2-standing",
+  "kind": "Doctor",
+  "star": 2,
+  "version": "standing",
+  "cloak": "a cracked waxed cloth",
+  "back": "a bag tied with string"
+ },
+ {
+  "id": "doctor-2-sitting",
+  "kind": "Doctor",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "stained boiled linen",
+  "back": "a handful of herbs"
+ },
+ {
+  "id": "doctor-2-caged",
+  "kind": "Doctor",
+  "star": 2,
+  "version": "caged",
+  "cage": "chipped paint and rust, a sheet",
+  "cloth": ""
+ },
+ {
+  "id": "doctor-2-tied",
+  "kind": "Doctor",
+  "star": 2,
+  "version": "tied",
+  "cloak": "a cracked waxed cloth",
+  "bond": "torn sheet strips"
+ },
+ {
+  "id": "doctor-3-standing",
+  "kind": "Doctor",
+  "star": 3,
+  "version": "standing",
+  "cloak": "black waxed cloth with two rows of buttons, a stiff shoulder cape",
+  "back": "a doctor's bag"
+ },
+ {
+  "id": "doctor-3-sitting",
+  "kind": "Doctor",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "pale ice-blue linen with a folded bandage-like wrap at the neck",
+  "back": "a bundle of dried herbs and rolled bandages"
+ },
+ {
+  "id": "doctor-3-caged",
+  "kind": "Doctor",
+  "star": 3,
+  "version": "caged",
+  "cage": "white-painted iron bars",
+  "cloth": "black waxed cloth"
+ },
+ {
+  "id": "doctor-3-tied",
+  "kind": "Doctor",
+  "star": 3,
+  "version": "tied",
+  "cloak": "black waxed cloth with two rows of buttons, a stiff shoulder cape",
+  "bond": "linen bandages wound many times"
+ },
+ {
+  "id": "doctor-4-standing",
+  "kind": "Doctor",
+  "star": 4,
+  "version": "standing",
+  "cloak": "fine black leather with silver buttons",
+  "back": "a bag with silver clasps"
+ },
+ {
+  "id": "doctor-4-sitting",
+  "kind": "Doctor",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "white linen with green embroidered leaves",
+  "back": "herbs in a silver case"
+ },
+ {
+  "id": "doctor-4-caged",
+  "kind": "Doctor",
+  "star": 4,
+  "version": "caged",
+  "cage": "clean silver-grey bars, black leather",
+  "cloth": ""
+ },
+ {
+  "id": "doctor-4-tied",
+  "kind": "Doctor",
+  "star": 4,
+  "version": "tied",
+  "cloak": "fine black leather with silver buttons",
+  "bond": "clean linen bands with silver pins"
+ },
+ {
+  "id": "doctor-5-standing",
+  "kind": "Doctor",
+  "star": 5,
+  "version": "standing",
+  "cloak": "black silk and leather with gold buttons",
+  "back": "a gold-clasped bag"
+ },
+ {
+  "id": "doctor-5-sitting",
+  "kind": "Doctor",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "white silk with golden leaves",
+  "back": "a golden herb case with a faint glow"
+ },
+ {
+  "id": "doctor-5-caged",
+  "kind": "Doctor",
+  "star": 5,
+  "version": "caged",
+  "cage": "white and gold bars, white silk",
+  "cloth": ""
+ },
+ {
+  "id": "doctor-5-tied",
+  "kind": "Doctor",
+  "star": 5,
+  "version": "tied",
+  "cloak": "black silk and leather with gold buttons",
+  "bond": "white silk bands with golden pins"
+ },
+ {
+  "id": "alchemy-2-standing",
+  "kind": "Alchemy",
+  "star": 2,
+  "version": "standing",
+  "cloak": "holed greenish oilcloth",
+  "back": "two cloudy bottles"
+ },
+ {
+  "id": "alchemy-2-sitting",
+  "kind": "Alchemy",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "a scorched dirty yellow cloth",
+  "back": "a cracked glass flask"
+ },
+ {
+  "id": "alchemy-2-caged",
+  "kind": "Alchemy",
+  "star": 2,
+  "version": "caged",
+  "cage": "bent leaking pipes",
+  "cloth": ""
+ },
+ {
+  "id": "alchemy-2-tied",
+  "kind": "Alchemy",
+  "star": 2,
+  "version": "tied",
+  "cloak": "holed greenish oilcloth",
+  "bond": "stained cloth strips, one cracked bottle"
+ },
+ {
+  "id": "alchemy-3-standing",
+  "kind": "Alchemy",
+  "star": 3,
+  "version": "standing",
+  "cloak": "teal oilcloth with bleached splashes and small burns, loops with corks",
+  "back": "a rack of corked bottles"
+ },
+ {
+  "id": "alchemy-3-sitting",
+  "kind": "Alchemy",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "sulphur-yellow cloth with brown stains round the hem",
+  "back": "a round copper still with a bent pipe"
+ },
+ {
+  "id": "alchemy-3-caged",
+  "kind": "Alchemy",
+  "star": 3,
+  "version": "caged",
+  "cage": "copper pipes for bars",
+  "cloth": "teal oilcloth with splashes"
+ },
+ {
+  "id": "alchemy-3-tied",
+  "kind": "Alchemy",
+  "star": 3,
+  "version": "tied",
+  "cloak": "teal oilcloth with bleached splashes and small burns, loops with corks",
+  "bond": "rubbery oilcloth strips with small corked bottles"
+ },
+ {
+  "id": "alchemy-4-standing",
+  "kind": "Alchemy",
+  "star": 4,
+  "version": "standing",
+  "cloak": "dark teal leather with copper fittings",
+  "back": "a copper rack of bright bottles"
+ },
+ {
+  "id": "alchemy-4-sitting",
+  "kind": "Alchemy",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "gold-yellow leather with copper clasps",
+  "back": "a polished still"
+ },
+ {
+  "id": "alchemy-4-caged",
+  "kind": "Alchemy",
+  "star": 4,
+  "version": "caged",
+  "cage": "polished copper coils",
+  "cloth": ""
+ },
+ {
+  "id": "alchemy-4-tied",
+  "kind": "Alchemy",
+  "star": 4,
+  "version": "tied",
+  "cloak": "dark teal leather with copper fittings",
+  "bond": "dark teal straps with copper-capped bottles"
+ },
+ {
+  "id": "alchemy-5-standing",
+  "kind": "Alchemy",
+  "star": 5,
+  "version": "standing",
+  "cloak": "black-teal leather with gold fittings",
+  "back": "glowing bottles in a golden rack"
+ },
+ {
+  "id": "alchemy-5-sitting",
+  "kind": "Alchemy",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "bright gold silk with dark red edges",
+  "back": "a golden still with a faint glow"
+ },
+ {
+  "id": "alchemy-5-caged",
+  "kind": "Alchemy",
+  "star": 5,
+  "version": "caged",
+  "cage": "golden pipes with glowing glass",
+  "cloth": ""
+ },
+ {
+  "id": "alchemy-5-tied",
+  "kind": "Alchemy",
+  "star": 5,
+  "version": "tied",
+  "cloak": "black-teal leather with gold fittings",
+  "bond": "black straps with small glowing golden bottles"
+ },
+ {
+  "id": "survival-2-standing",
+  "kind": "Survival",
+  "star": 2,
+  "version": "standing",
+  "cloak": "a rotting tarp",
+  "back": "one rolled rag"
+ },
+ {
+  "id": "survival-2-sitting",
+  "kind": "Survival",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "a scorched thin blanket",
+  "back": "one snowshoe"
+ },
+ {
+  "id": "survival-2-caged",
+  "kind": "Survival",
+  "star": 2,
+  "version": "caged",
+  "cage": "driftwood and string",
+  "cloth": ""
+ },
+ {
+  "id": "survival-2-tied",
+  "kind": "Survival",
+  "star": 2,
+  "version": "tied",
+  "cloak": "a rotting tarp",
+  "bond": "grass cord and sticks"
+ },
+ {
+  "id": "survival-3-standing",
+  "kind": "Survival",
+  "star": 3,
+  "version": "standing",
+  "cloak": "patched olive tent cloth, a net with leaves over the shoulders",
+  "back": "a bedroll with a tin pot"
+ },
+ {
+  "id": "survival-3-sitting",
+  "kind": "Survival",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "bracken-brown wool blanket with a smoke-dark hem and cord lacing",
+  "back": "a pair of snowshoes"
+ },
+ {
+  "id": "survival-3-caged",
+  "kind": "Survival",
+  "star": 3,
+  "version": "caged",
+  "cage": "sharpened stakes tied with cord",
+  "cloth": "olive tent cloth and a leaf net"
+ },
+ {
+  "id": "survival-3-tied",
+  "kind": "Survival",
+  "star": 3,
+  "version": "tied",
+  "cloak": "patched olive tent cloth, a net with leaves over the shoulders",
+  "bond": "tent cord with wooden pegs"
+ },
+ {
+  "id": "survival-4-standing",
+  "kind": "Survival",
+  "star": 4,
+  "version": "standing",
+  "cloak": "strong dark olive canvas with leather laces",
+  "back": "a full expedition pack"
+ },
+ {
+  "id": "survival-4-sitting",
+  "kind": "Survival",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "dense brown wool with wolf-grey fur edges",
+  "back": "carved snowshoes"
+ },
+ {
+  "id": "survival-4-caged",
+  "kind": "Survival",
+  "star": 4,
+  "version": "caged",
+  "cage": "straight peeled stakes with hide joints",
+  "cloth": ""
+ },
+ {
+  "id": "survival-4-tied",
+  "kind": "Survival",
+  "star": 4,
+  "version": "tied",
+  "cloak": "strong dark olive canvas with leather laces",
+  "bond": "hide cord with iron tent pegs"
+ },
+ {
+  "id": "survival-5-standing",
+  "kind": "Survival",
+  "star": 5,
+  "version": "standing",
+  "cloak": "deep olive hide with fur and gold laces",
+  "back": "a legendary explorer's pack with a golden compass"
+ },
+ {
+  "id": "survival-5-sitting",
+  "kind": "Survival",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "russet fur with golden cords",
+  "back": "snowshoes strung with gold"
+ },
+ {
+  "id": "survival-5-caged",
+  "kind": "Survival",
+  "star": 5,
+  "version": "caged",
+  "cage": "dark hardwood stakes with gold bindings",
+  "cloth": ""
+ },
+ {
+  "id": "survival-5-tied",
+  "kind": "Survival",
+  "star": 5,
+  "version": "tied",
+  "cloak": "deep olive hide with fur and gold laces",
+  "bond": "dark hide cord with golden pegs"
+ },
+ {
+  "id": "northern-human-2-standing",
+  "kind": "Northern human",
+  "star": 2,
+  "version": "standing",
+  "cloak": "one bald old pelt",
+  "back": "a split plank shield"
+ },
+ {
+  "id": "northern-human-2-sitting",
+  "kind": "Northern human",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "worn red homespun",
+  "back": "a cracked horn"
+ },
+ {
+  "id": "northern-human-2-caged",
+  "kind": "Northern human",
+  "star": 2,
+  "version": "caged",
+  "cage": "driftwood posts, one old pelt",
+  "cloth": ""
+ },
+ {
+  "id": "northern-human-2-tied",
+  "kind": "Northern human",
+  "star": 2,
+  "version": "tied",
+  "cloak": "one bald old pelt",
+  "bond": "frayed walrus rope"
+ },
+ {
+  "id": "northern-human-3-standing",
+  "kind": "Northern human",
+  "star": 3,
+  "version": "standing",
+  "cloak": "grey bear pelt over blue-grey wool, a huge white fur collar",
+  "back": "a round painted wooden shield"
+ },
+ {
+  "id": "northern-human-3-sitting",
+  "kind": "Northern human",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "oxide-red wool with a broad woven knot border",
+  "back": "a big drinking horn on a strap"
+ },
+ {
+  "id": "northern-human-3-caged",
+  "kind": "Northern human",
+  "star": 3,
+  "version": "caged",
+  "cage": "ship's planks with carved posts",
+  "cloth": "grey bear pelts with a white rim"
+ },
+ {
+  "id": "northern-human-3-tied",
+  "kind": "Northern human",
+  "star": 3,
+  "version": "tied",
+  "cloak": "grey bear pelt over blue-grey wool, a huge white fur collar",
+  "bond": "walrus-hide rope with bone toggles"
+ },
+ {
+  "id": "northern-human-4-standing",
+  "kind": "Northern human",
+  "star": 4,
+  "version": "standing",
+  "cloak": "silver bear fur with bronze clasps",
+  "back": "a bronze-rimmed shield"
+ },
+ {
+  "id": "northern-human-4-sitting",
+  "kind": "Northern human",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "dark red wool with silver knotwork",
+  "back": "a silver-rimmed horn"
+ },
+ {
+  "id": "northern-human-4-caged",
+  "kind": "Northern human",
+  "star": 4,
+  "version": "caged",
+  "cage": "carved beast-head posts, silver fur",
+  "cloth": ""
+ },
+ {
+  "id": "northern-human-4-tied",
+  "kind": "Northern human",
+  "star": 4,
+  "version": "tied",
+  "cloak": "silver bear fur with bronze clasps",
+  "bond": "walrus rope with carved bone and bronze rings"
+ },
+ {
+  "id": "northern-human-5-standing",
+  "kind": "Northern human",
+  "star": 5,
+  "version": "standing",
+  "cloak": "white bear fur with gold clasps",
+  "back": "a golden shield with knotwork"
+ },
+ {
+  "id": "northern-human-5-sitting",
+  "kind": "Northern human",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "deep red with golden knotwork and dark bear fur",
+  "back": "a golden horn"
+ },
+ {
+  "id": "northern-human-5-caged",
+  "kind": "Northern human",
+  "star": 5,
+  "version": "caged",
+  "cage": "gilded beast-head posts, white fur",
+  "cloth": ""
+ },
+ {
+  "id": "northern-human-5-tied",
+  "kind": "Northern human",
+  "star": 5,
+  "version": "tied",
+  "cloak": "white bear fur with gold clasps",
+  "bond": "white hide rope with golden rings"
+ },
+ {
+  "id": "western-human-2-standing",
+  "kind": "Western human",
+  "star": 2,
+  "version": "standing",
+  "cloak": "a faded quartered rag",
+  "back": "a cracked shield"
+ },
+ {
+  "id": "western-human-2-sitting",
+  "kind": "Western human",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "thin faded blue homespun",
+  "back": "a splintered lance"
+ },
+ {
+  "id": "western-human-2-caged",
+  "kind": "Western human",
+  "star": 2,
+  "version": "caged",
+  "cage": "a rusty dungeon gate",
+  "cloth": ""
+ },
+ {
+  "id": "western-human-2-tied",
+  "kind": "Western human",
+  "star": 2,
+  "version": "tied",
+  "cloak": "a faded quartered rag",
+  "bond": "cracked leather straps"
+ },
+ {
+  "id": "western-human-3-standing",
+  "kind": "Western human",
+  "star": 3,
+  "version": "standing",
+  "cloak": "a cloak quartered in royal red and cream, a wide mantle over the shoulders",
+  "back": "a plain heater shield"
+ },
+ {
+  "id": "western-human-3-sitting",
+  "kind": "Western human",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "heraldic blue wool with one broad cream band",
+  "back": "a short painted jousting lance"
+ },
+ {
+  "id": "western-human-3-caged",
+  "kind": "Western human",
+  "star": 3,
+  "version": "caged",
+  "cage": "castle dungeon bars with an arched top",
+  "cloth": "quartered red and cream cloth"
+ },
+ {
+  "id": "western-human-3-tied",
+  "kind": "Western human",
+  "star": 3,
+  "version": "tied",
+  "cloak": "a cloak quartered in royal red and cream, a wide mantle over the shoulders",
+  "bond": "leather straps with a castle's blank lead seal"
+ },
+ {
+  "id": "western-human-4-standing",
+  "kind": "Western human",
+  "star": 4,
+  "version": "standing",
+  "cloak": "rich red and white wool with silver edges",
+  "back": "a steel shield"
+ },
+ {
+  "id": "western-human-4-sitting",
+  "kind": "Western human",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "deep blue velvet with a silver band",
+  "back": "a silver-tipped lance"
+ },
+ {
+  "id": "western-human-4-caged",
+  "kind": "Western human",
+  "star": 4,
+  "version": "caged",
+  "cage": "fine wrought iron with an arched roof",
+  "cloth": ""
+ },
+ {
+  "id": "western-human-4-tied",
+  "kind": "Western human",
+  "star": 4,
+  "version": "tied",
+  "cloak": "rich red and white wool with silver edges",
+  "bond": "black leather straps with silver buckles and a seal"
+ },
+ {
+  "id": "western-human-5-standing",
+  "kind": "Western human",
+  "star": 5,
+  "version": "standing",
+  "cloak": "scarlet and white silk with gold edges",
+  "back": "a golden shield"
+ },
+ {
+  "id": "western-human-5-sitting",
+  "kind": "Western human",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "royal blue velvet with a band of golden oak leaves",
+  "back": "a golden lance"
+ },
+ {
+  "id": "western-human-5-caged",
+  "kind": "Western human",
+  "star": 5,
+  "version": "caged",
+  "cage": "gilded wrought iron, scarlet silk",
+  "cloth": ""
+ },
+ {
+  "id": "western-human-5-tied",
+  "kind": "Western human",
+  "star": 5,
+  "version": "tied",
+  "cloak": "scarlet and white silk with gold edges",
+  "bond": "red leather straps with gold buckles and a golden seal"
+ },
+ {
+  "id": "eastern-human-2-standing",
+  "kind": "Eastern human",
+  "star": 2,
+  "version": "standing",
+  "cloak": "a faded thin cotton cloak",
+  "back": "a holed straw hat"
+ },
+ {
+  "id": "eastern-human-2-sitting",
+  "kind": "Eastern human",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "a pale patched cotton wrap",
+  "back": "a torn umbrella"
+ },
+ {
+  "id": "eastern-human-2-caged",
+  "kind": "Eastern human",
+  "star": 2,
+  "version": "caged",
+  "cage": "split bamboo",
+  "cloth": ""
+ },
+ {
+  "id": "eastern-human-2-tied",
+  "kind": "Eastern human",
+  "star": 2,
+  "version": "tied",
+  "cloak": "a faded thin cotton cloak",
+  "bond": "plain cotton cord"
+ },
+ {
+  "id": "eastern-human-3-standing",
+  "kind": "Eastern human",
+  "star": 3,
+  "version": "standing",
+  "cloak": "indigo cloth with a white wave pattern, a flat knotted cord",
+  "back": "a wide round straw travelling hat"
+ },
+ {
+  "id": "eastern-human-3-sitting",
+  "kind": "Eastern human",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "persimmon-orange cloth with a plain dark sash",
+  "back": "a folded paper umbrella"
+ },
+ {
+  "id": "eastern-human-3-caged",
+  "kind": "Eastern human",
+  "star": 3,
+  "version": "caged",
+  "cage": "black-lacquered wooden lattice",
+  "cloth": "indigo cloth with white waves"
+ },
+ {
+  "id": "eastern-human-3-tied",
+  "kind": "Eastern human",
+  "star": 3,
+  "version": "tied",
+  "cloak": "indigo cloth with a white wave pattern, a flat knotted cord",
+  "bond": "red silk cord in a neat flat knot"
+ },
+ {
+  "id": "eastern-human-4-standing",
+  "kind": "Eastern human",
+  "star": 4,
+  "version": "standing",
+  "cloak": "deep indigo silk with silver waves",
+  "back": "a lacquered hat"
+ },
+ {
+  "id": "eastern-human-4-sitting",
+  "kind": "Eastern human",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "deep orange silk with crane-white embroidery",
+  "back": "a red lacquered umbrella"
+ },
+ {
+  "id": "eastern-human-4-caged",
+  "kind": "Eastern human",
+  "star": 4,
+  "version": "caged",
+  "cage": "red lacquer with brass corners",
+  "cloth": ""
+ },
+ {
+  "id": "eastern-human-4-tied",
+  "kind": "Eastern human",
+  "star": 4,
+  "version": "tied",
+  "cloak": "deep indigo silk with silver waves",
+  "bond": "deep red silk cord with silver ends, in a flat knot"
+ },
+ {
+  "id": "eastern-human-5-standing",
+  "kind": "Eastern human",
+  "star": 5,
+  "version": "standing",
+  "cloak": "blue-black silk with golden waves",
+  "back": "a gold-lacquered hat"
+ },
+ {
+  "id": "eastern-human-5-sitting",
+  "kind": "Eastern human",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "vermilion silk with golden cranes",
+  "back": "a golden umbrella"
+ },
+ {
+  "id": "eastern-human-5-caged",
+  "kind": "Eastern human",
+  "star": 5,
+  "version": "caged",
+  "cage": "black and gold lacquer, golden waves",
+  "cloth": ""
+ },
+ {
+  "id": "eastern-human-5-tied",
+  "kind": "Eastern human",
+  "star": 5,
+  "version": "tied",
+  "cloak": "blue-black silk with golden waves",
+  "bond": "vermilion and gold silk cord in a great flat knot"
+ },
+ {
+  "id": "southern-human-2-standing",
+  "kind": "Southern human",
+  "star": 2,
+  "version": "standing",
+  "cloak": "bleached dusty cotton",
+  "back": "a gourd bottle"
+ },
+ {
+  "id": "southern-human-2-sitting",
+  "kind": "Southern human",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "a grey-white threadbare sheet",
+  "back": "a cracked drum"
+ },
+ {
+  "id": "southern-human-2-caged",
+  "kind": "Southern human",
+  "star": 2,
+  "version": "caged",
+  "cage": "palm-wood sticks",
+  "cloth": ""
+ },
+ {
+  "id": "southern-human-2-tied",
+  "kind": "Southern human",
+  "star": 2,
+  "version": "tied",
+  "cloak": "bleached dusty cotton",
+  "bond": "a dusty worn cord"
+ },
+ {
+  "id": "southern-human-3-standing",
+  "kind": "Southern human",
+  "star": 3,
+  "version": "standing",
+  "cloak": "light sun-yellow cloth in long wrapped layers, striped sashes",
+  "back": "a round brass water flask"
+ },
+ {
+  "id": "southern-human-3-sitting",
+  "kind": "Southern human",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "white cotton with broad turquoise stripes",
+  "back": "a long-necked hand drum"
+ },
+ {
+  "id": "southern-human-3-caged",
+  "kind": "Southern human",
+  "star": 3,
+  "version": "caged",
+  "cage": "pierced sandstone posts and brass rods",
+  "cloth": "striped sand and yellow carpets"
+ },
+ {
+  "id": "southern-human-3-tied",
+  "kind": "Southern human",
+  "star": 3,
+  "version": "tied",
+  "cloak": "light sun-yellow cloth in long wrapped layers, striped sashes",
+  "bond": "a tasselled camel cord"
+ },
+ {
+  "id": "southern-human-4-standing",
+  "kind": "Southern human",
+  "star": 4,
+  "version": "standing",
+  "cloak": "golden-yellow silk with red stripes",
+  "back": "a silver flask"
+ },
+ {
+  "id": "southern-human-4-sitting",
+  "kind": "Southern human",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "fine white wool with turquoise and silver",
+  "back": "an inlaid drum"
+ },
+ {
+  "id": "southern-human-4-caged",
+  "kind": "Southern human",
+  "star": 4,
+  "version": "caged",
+  "cage": "polished brass lattice",
+  "cloth": ""
+ },
+ {
+  "id": "southern-human-4-tied",
+  "kind": "Southern human",
+  "star": 4,
+  "version": "tied",
+  "cloak": "golden-yellow silk with red stripes",
+  "bond": "red and turquoise cord with silver tassels"
+ },
+ {
+  "id": "southern-human-5-standing",
+  "kind": "Southern human",
+  "star": 5,
+  "version": "standing",
+  "cloak": "sun-gold silk with jewelled sashes",
+  "back": "a golden flask with gems"
+ },
+ {
+  "id": "southern-human-5-sitting",
+  "kind": "Southern human",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "white silk with turquoise and gold",
+  "back": "a golden drum"
+ },
+ {
+  "id": "southern-human-5-caged",
+  "kind": "Southern human",
+  "star": 5,
+  "version": "caged",
+  "cage": "golden lattice with turquoise stones",
+  "cloth": ""
+ },
+ {
+  "id": "southern-human-5-tied",
+  "kind": "Southern human",
+  "star": 5,
+  "version": "tied",
+  "cloak": "sun-gold silk with jewelled sashes",
+  "bond": "golden cord with turquoise stones and tassels"
+ },
+ {
+  "id": "wolfkin-2-standing",
+  "kind": "Wolfkin",
+  "star": 2,
+  "version": "standing",
+  "cloak": "a patchy mud-brown hide, one torn ear shape",
+  "back": "a single bone"
+ },
+ {
+  "id": "wolfkin-2-sitting",
+  "kind": "Wolfkin",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "thin moulting brown fur",
+  "back": "one broken feather"
+ },
+ {
+  "id": "wolfkin-2-caged",
+  "kind": "Wolfkin",
+  "star": 2,
+  "version": "caged",
+  "cage": "gnawed branches",
+  "cloth": ""
+ },
+ {
+  "id": "wolfkin-2-tied",
+  "kind": "Wolfkin",
+  "star": 2,
+  "version": "tied",
+  "cloak": "a patchy mud-brown hide, one torn ear shape",
+  "bond": "chewed raw-hide strips"
+ },
+ {
+  "id": "wolfkin-3-standing",
+  "kind": "Wolfkin",
+  "star": 3,
+  "version": "standing",
+  "cloak": "shaggy grey wolf pelts, a thick ruff round the neck",
+  "back": "a string of big fangs"
+ },
+ {
+  "id": "wolfkin-3-sitting",
+  "kind": "Wolfkin",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "russet-brown and black pelts over tan hide",
+  "back": "three dark feathers at one shoulder"
+ },
+ {
+  "id": "wolfkin-3-caged",
+  "kind": "Wolfkin",
+  "star": 3,
+  "version": "caged",
+  "cage": "raw log posts and sticks lashed with hide",
+  "cloth": "shaggy grey pelts"
+ },
+ {
+  "id": "wolfkin-3-tied",
+  "kind": "Wolfkin",
+  "star": 3,
+  "version": "tied",
+  "cloak": "shaggy grey wolf pelts, a thick ruff round the neck",
+  "bond": "broad raw-hide straps and thick rope"
+ },
+ {
+  "id": "wolfkin-4-standing",
+  "kind": "Wolfkin",
+  "star": 4,
+  "version": "standing",
+  "cloak": "silver-tipped dark fur with a paler second pelt",
+  "back": "a collar of carved bone"
+ },
+ {
+  "id": "wolfkin-4-sitting",
+  "kind": "Wolfkin",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "deep red-brown fur with bead rows",
+  "back": "a fan of eagle feathers"
+ },
+ {
+  "id": "wolfkin-4-caged",
+  "kind": "Wolfkin",
+  "star": 4,
+  "version": "caged",
+  "cage": "thick carved posts with bone joints, silver fur",
+  "cloth": ""
+ },
+ {
+  "id": "wolfkin-4-tied",
+  "kind": "Wolfkin",
+  "star": 4,
+  "version": "tied",
+  "cloak": "silver-tipped dark fur with a paler second pelt",
+  "bond": "wide dark hide straps with bone rings"
+ },
+ {
+  "id": "wolfkin-5-standing",
+  "kind": "Wolfkin",
+  "star": 5,
+  "version": "standing",
+  "cloak": "a snow-white and black mane of fur, gold rings on the ear shapes",
+  "back": "a chain of gold and great fangs"
+ },
+ {
+  "id": "wolfkin-5-sitting",
+  "kind": "Wolfkin",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "flame-red and black fur with gold beads",
+  "back": "a great fan of golden feathers"
+ },
+ {
+  "id": "wolfkin-5-caged",
+  "kind": "Wolfkin",
+  "star": 5,
+  "version": "caged",
+  "cage": "dark carved posts with golden bindings, white fur",
+  "cloth": ""
+ },
+ {
+  "id": "wolfkin-5-tied",
+  "kind": "Wolfkin",
+  "star": 5,
+  "version": "tied",
+  "cloak": "a snow-white and black mane of fur, gold rings on the ear shapes",
+  "bond": "black hide straps with golden rings and fangs"
+ },
+ {
+  "id": "catfolk-2-standing",
+  "kind": "Catfolk",
+  "star": 2,
+  "version": "standing",
+  "cloak": "scratched thin striped cotton",
+  "back": "a dented tin lantern"
+ },
+ {
+  "id": "catfolk-2-sitting",
+  "kind": "Catfolk",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "a rubbed-bare dark cloth",
+  "back": "a frayed mat"
+ },
+ {
+  "id": "catfolk-2-caged",
+  "kind": "Catfolk",
+  "star": 2,
+  "version": "caged",
+  "cage": "a wicker basket cage",
+  "cloth": ""
+ },
+ {
+  "id": "catfolk-2-tied",
+  "kind": "Catfolk",
+  "star": 2,
+  "version": "tied",
+  "cloak": "scratched thin striped cotton",
+  "bond": "frayed red cotton rope"
+ },
+ {
+  "id": "catfolk-3-standing",
+  "kind": "Catfolk",
+  "star": 3,
+  "version": "standing",
+  "cloak": "sand and russet striped velvet, a silk sash across the shoulders",
+  "back": "a round pierced brass lantern"
+ },
+ {
+  "id": "catfolk-3-sitting",
+  "kind": "Catfolk",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "soft black velvet with a wide sand-coloured sash",
+  "back": "a rolled striped rug"
+ },
+ {
+  "id": "catfolk-3-caged",
+  "kind": "Catfolk",
+  "star": 3,
+  "version": "caged",
+  "cage": "woven brass strips with a domed top",
+  "cloth": "russet striped velvet"
+ },
+ {
+  "id": "catfolk-3-tied",
+  "kind": "Catfolk",
+  "star": 3,
+  "version": "tied",
+  "cloak": "sand and russet striped velvet, a silk sash across the shoulders",
+  "bond": "red silk rope with a thick tassel"
+ },
+ {
+  "id": "catfolk-4-standing",
+  "kind": "Catfolk",
+  "star": 4,
+  "version": "standing",
+  "cloak": "deep russet velvet with silver thread",
+  "back": "a pierced silver lantern"
+ },
+ {
+  "id": "catfolk-4-sitting",
+  "kind": "Catfolk",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "glossy black velvet with a silk sash",
+  "back": "a fine rug"
+ },
+ {
+  "id": "catfolk-4-caged",
+  "kind": "Catfolk",
+  "star": 4,
+  "version": "caged",
+  "cage": "polished brass, fine velvet",
+  "cloth": ""
+ },
+ {
+  "id": "catfolk-4-tied",
+  "kind": "Catfolk",
+  "star": 4,
+  "version": "tied",
+  "cloak": "deep russet velvet with silver thread",
+  "bond": "thick red silk rope with silver tassels"
+ },
+ {
+  "id": "catfolk-5-standing",
+  "kind": "Catfolk",
+  "star": 5,
+  "version": "standing",
+  "cloak": "tiger-striped velvet with gold thread",
+  "back": "a golden lantern with a faint glow"
+ },
+ {
+  "id": "catfolk-5-sitting",
+  "kind": "Catfolk",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "black velvet with golden sash and ear rings",
+  "back": "a silk rug with gold fringe"
+ },
+ {
+  "id": "catfolk-5-caged",
+  "kind": "Catfolk",
+  "star": 5,
+  "version": "caged",
+  "cage": "golden dome, tiger-striped velvet",
+  "cloth": ""
+ },
+ {
+  "id": "catfolk-5-tied",
+  "kind": "Catfolk",
+  "star": 5,
+  "version": "tied",
+  "cloak": "tiger-striped velvet with gold thread",
+  "bond": "crimson silk rope with golden tassels"
+ },
+ {
+  "id": "elf-2-standing",
+  "kind": "Elf",
+  "star": 2,
+  "version": "standing",
+  "cloak": "dry brown leaf pieces",
+  "back": "a harp with broken strings"
+ },
+ {
+  "id": "elf-2-sitting",
+  "kind": "Elf",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "grey weathered cloth",
+  "back": "a plain wooden horn"
+ },
+ {
+  "id": "elf-2-caged",
+  "kind": "Elf",
+  "star": 2,
+  "version": "caged",
+  "cage": "bent dry saplings",
+  "cloth": ""
+ },
+ {
+  "id": "elf-2-tied",
+  "kind": "Elf",
+  "star": 2,
+  "version": "tied",
+  "cloak": "dry brown leaf pieces",
+  "bond": "grey string of twisted bark"
+ },
+ {
+  "id": "elf-3-standing",
+  "kind": "Elf",
+  "star": 3,
+  "version": "standing",
+  "cloak": "pale-green silk cut like overlapping leaves",
+  "back": "a small harp"
+ },
+ {
+  "id": "elf-3-sitting",
+  "kind": "Elf",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "silver-white cloth like birch bark, with fine grey lines",
+  "back": "a slender curved horn"
+ },
+ {
+  "id": "elf-3-caged",
+  "kind": "Elf",
+  "star": 3,
+  "version": "caged",
+  "cage": "slender curved white wood",
+  "cloth": "leaf-shaped pieces of green silk"
+ },
+ {
+  "id": "elf-3-tied",
+  "kind": "Elf",
+  "star": 3,
+  "version": "tied",
+  "cloak": "pale-green silk cut like overlapping leaves",
+  "bond": "a thin silver chain with a leaf-shaped lock"
+ },
+ {
+  "id": "elf-4-standing",
+  "kind": "Elf",
+  "star": 4,
+  "version": "standing",
+  "cloak": "fresh green silk with silver leaves",
+  "back": "a silver harp"
+ },
+ {
+  "id": "elf-4-sitting",
+  "kind": "Elf",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "bright silver cloth with green vine stitching",
+  "back": "a silver horn"
+ },
+ {
+  "id": "elf-4-caged",
+  "kind": "Elf",
+  "star": 4,
+  "version": "caged",
+  "cage": "white wood with silver vines",
+  "cloth": ""
+ },
+ {
+  "id": "elf-4-tied",
+  "kind": "Elf",
+  "star": 4,
+  "version": "tied",
+  "cloak": "fresh green silk with silver leaves",
+  "bond": "a double silver chain with a leaf lock"
+ },
+ {
+  "id": "elf-5-standing",
+  "kind": "Elf",
+  "star": 5,
+  "version": "standing",
+  "cloak": "white-green silk with golden leaves",
+  "back": "a golden harp with a faint glow"
+ },
+ {
+  "id": "elf-5-sitting",
+  "kind": "Elf",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "moon-white silk with golden vines",
+  "back": "a golden horn with a faint glow"
+ },
+ {
+  "id": "elf-5-caged",
+  "kind": "Elf",
+  "star": 5,
+  "version": "caged",
+  "cage": "white wood with golden vines and leaves",
+  "cloth": ""
+ },
+ {
+  "id": "elf-5-tied",
+  "kind": "Elf",
+  "star": 5,
+  "version": "tied",
+  "cloak": "white-green silk with golden leaves",
+  "bond": "a fine golden chain with a glowing leaf lock"
+ },
+ {
+  "id": "dragonkin-2-standing",
+  "kind": "Dragonkin",
+  "star": 2,
+  "version": "standing",
+  "cloak": "dull cracked scales with gaps, a short ragged tail",
+  "back": ""
+ },
+ {
+  "id": "dragonkin-2-sitting",
+  "kind": "Dragonkin",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "dull lead-grey scales, a chipped tail",
+  "back": ""
+ },
+ {
+  "id": "dragonkin-2-caged",
+  "kind": "Dragonkin",
+  "star": 2,
+  "version": "caged",
+  "cage": "old iron with claw marks",
+  "cloth": ""
+ },
+ {
+  "id": "dragonkin-2-tied",
+  "kind": "Dragonkin",
+  "star": 2,
+  "version": "tied",
+  "cloak": "dull cracked scales with gaps, a short ragged tail",
+  "bond": "a scorched rusty chain"
+ },
+ {
+  "id": "dragonkin-3-standing",
+  "kind": "Dragonkin",
+  "star": 3,
+  "version": "standing",
+  "cloak": "dark red-brown scales of hide, the cloak running out into a long tail",
+  "back": ""
+ },
+ {
+  "id": "dragonkin-3-sitting",
+  "kind": "Dragonkin",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "slate-blue scales, the cloak running out into a long tail",
+  "back": ""
+ },
+ {
+  "id": "dragonkin-3-caged",
+  "kind": "Dragonkin",
+  "star": 3,
+  "version": "caged",
+  "cage": "thick black iron like curved claws",
+  "cloth": "dark red scales of hide"
+ },
+ {
+  "id": "dragonkin-3-tied",
+  "kind": "Dragonkin",
+  "star": 3,
+  "version": "tied",
+  "cloak": "dark red-brown scales of hide, the cloak running out into a long tail",
+  "bond": "a thick dark chain with heat-blued links"
+ },
+ {
+  "id": "dragonkin-4-standing",
+  "kind": "Dragonkin",
+  "star": 4,
+  "version": "standing",
+  "cloak": "polished dark red scales with steel edges, ridges along the tail",
+  "back": ""
+ },
+ {
+  "id": "dragonkin-4-sitting",
+  "kind": "Dragonkin",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "deep slate-blue scales with bright silver edges",
+  "back": ""
+ },
+ {
+  "id": "dragonkin-4-caged",
+  "kind": "Dragonkin",
+  "star": 4,
+  "version": "caged",
+  "cage": "dark steel claws, polished scales",
+  "cloth": ""
+ },
+ {
+  "id": "dragonkin-4-tied",
+  "kind": "Dragonkin",
+  "star": 4,
+  "version": "tied",
+  "cloak": "polished dark red scales with steel edges, ridges along the tail",
+  "bond": "a heavy dark steel chain with red-hot marks"
+ },
+ {
+  "id": "dragonkin-5-standing",
+  "kind": "Dragonkin",
+  "star": 5,
+  "version": "standing",
+  "cloak": "black-red scales with golden edges and ridges, a faint ember glow between them",
+  "back": ""
+ },
+ {
+  "id": "dragonkin-5-sitting",
+  "kind": "Dragonkin",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "midnight-blue scales with golden edges and a golden tail tip",
+  "back": ""
+ },
+ {
+  "id": "dragonkin-5-caged",
+  "kind": "Dragonkin",
+  "star": 5,
+  "version": "caged",
+  "cage": "black and gold claws, a faint ember glow",
+  "cloth": ""
+ },
+ {
+  "id": "dragonkin-5-tied",
+  "kind": "Dragonkin",
+  "star": 5,
+  "version": "tied",
+  "cloak": "black-red scales with golden edges and ridges, a faint ember glow between them",
+  "bond": "a black chain with gold links and an ember glow"
+ },
+ {
+  "id": "orc-2-standing",
+  "kind": "Orc",
+  "star": 2,
+  "version": "standing",
+  "cloak": "one stiff badly scraped hide",
+  "back": "a plain bone"
+ },
+ {
+  "id": "orc-2-sitting",
+  "kind": "Orc",
+  "star": 2,
+  "version": "sitting",
+  "cloak": "smeared cracked hide",
+  "back": "one stick"
+ },
+ {
+  "id": "orc-2-caged",
+  "kind": "Orc",
+  "star": 2,
+  "version": "caged",
+  "cage": "splintered beams, one hide",
+  "cloth": ""
+ },
+ {
+  "id": "orc-2-tied",
+  "kind": "Orc",
+  "star": 2,
+  "version": "tied",
+  "cloak": "one stiff badly scraped hide",
+  "bond": "knotted raw thongs"
+ },
+ {
+  "id": "orc-3-standing",
+  "kind": "Orc",
+  "star": 3,
+  "version": "standing",
+  "cloak": "moss-black and tan hides laced with thongs and bone pegs",
+  "back": "a bone club"
+ },
+ {
+  "id": "orc-3-sitting",
+  "kind": "Orc",
+  "star": 3,
+  "version": "sitting",
+  "cloak": "pale scraped hide with a few broad dull red strokes",
+  "back": "a big round hide drumstick pair"
+ },
+ {
+  "id": "orc-3-caged",
+  "kind": "Orc",
+  "star": 3,
+  "version": "caged",
+  "cage": "huge crossed bones and rough beams",
+  "cloth": "dark moss-black and tan hides"
+ },
+ {
+  "id": "orc-3-tied",
+  "kind": "Orc",
+  "star": 3,
+  "version": "tied",
+  "cloak": "moss-black and tan hides laced with thongs and bone pegs",
+  "bond": "raw hide thongs with bone pegs"
+ },
+ {
+  "id": "orc-4-standing",
+  "kind": "Orc",
+  "star": 4,
+  "version": "standing",
+  "cloak": "heavy dark hides with iron rings and boar tusks",
+  "back": "a club bound in iron"
+ },
+ {
+  "id": "orc-4-sitting",
+  "kind": "Orc",
+  "star": 4,
+  "version": "sitting",
+  "cloak": "fine pale hide with bone plates",
+  "back": "carved bone drumsticks"
+ },
+ {
+  "id": "orc-4-caged",
+  "kind": "Orc",
+  "star": 4,
+  "version": "caged",
+  "cage": "iron-bound beams with tusks",
+  "cloth": ""
+ },
+ {
+  "id": "orc-4-tied",
+  "kind": "Orc",
+  "star": 4,
+  "version": "tied",
+  "cloak": "heavy dark hides with iron rings and boar tusks",
+  "bond": "wide hide bands with iron rings"
+ },
+ {
+  "id": "orc-5-standing",
+  "kind": "Orc",
+  "star": 5,
+  "version": "standing",
+  "cloak": "black boar hide with golden rings and great tusks",
+  "back": "a huge club bound in gold"
+ },
+ {
+  "id": "orc-5-sitting",
+  "kind": "Orc",
+  "star": 5,
+  "version": "sitting",
+  "cloak": "white and dark red hide with golden bone plates",
+  "back": "golden drumsticks"
+ },
+ {
+  "id": "orc-5-caged",
+  "kind": "Orc",
+  "star": 5,
+  "version": "caged",
+  "cage": "black beams with gold-capped tusks",
+  "cloth": ""
+ },
+ {
+  "id": "orc-5-tied",
+  "kind": "Orc",
+  "star": 5,
+  "version": "tied",
+  "cloak": "black boar hide with golden rings and great tusks",
+  "bond": "black hide bands with golden rings and tusks"
+ }
+]
