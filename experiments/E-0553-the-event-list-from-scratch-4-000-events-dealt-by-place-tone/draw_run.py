@@ -12,6 +12,11 @@ def save(f, x): open(f + '.tmp', 'w').write(json.dumps(x, indent=1)); os.replace
 def write_prompts(L):
     G = collections.defaultdict(list); [G[x['plan']].append(x['id']) for x in L]
     for plan, ids in G.items(): A.prompts(plan, '', ids, P + '/{id}.txt')
+    for i, R in load(A.D + 'tamer.json').items():  # stories the image filter refused: a tamer scene for the picture only, the event's own text stays
+        if i in {x['id'] for x in L}:
+            p = open(f'{P}/{i}.txt').read()
+            for old, new in R: assert p.count(old) == 1, (i, old); p = p.replace(old, new)
+            open(f'{P}/{i}.txt', 'w').write(p)
 def one(i, top):
     for turn in range(200):
         while time.time() < wait[0] and not os.path.exists(STOP): time.sleep(20)
