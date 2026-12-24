@@ -2,7 +2,7 @@
 
 How a room or a quest location is conceived: its principles, its table and its steps (D-1103 point 2213). Start with [art §2](art.md#before-changing-or-testing-a-style). The layers, tiers, facade and staging of a room are in [scene-art.md](scene-art.md#for-the-rooms-when-they-are-redone); the accepted pictures in [concept-art.md](concept-art.md); the backdrop list for splashes and events, its fort rooms a pool of ideas for this table, is [places.md](places.md).
 
-**Status:** the way of drawing and the pilots of rounds 1 to 6 are approved (pt 2251); the rows, the eleven new names (v5's name in brackets) and the later pilots are *Claude's*, waiting for the designer. Page: E-0648 README.
+**Status: every building name here is a placeholder** (pt 2253). The next step is a concept pass on the buildings themselves, step 1 below, which settles what each one is and its final name; no more room art before it. The way of drawing and the pilots of rounds 1 to 6 are approved (pt 2251). The rows are *Claude's* drafts. Page: E-0648 README.
 
 ## Principles
 
@@ -15,13 +15,15 @@ How a room or a quest location is conceived: its principles, its table and its s
    - **Workers may stand behind a piece** (pt 2219). A big piece in the middle, such as a planning table, goes on the room foreground layer, so a worker stands behind it. *Claude's:* such a piece is about waist high, and a worker whose sprite holds its own low prop gets a place clear to the side of it. Three layers: room, people, front pieces (pt 2238). Nobody stands in front of a front piece, so every place is behind one or beside it.
    - **Background or front** (*Claude's*, pt 2242, E-0651 round 5): the table lists them in two columns. **Front:** one to three loose pieces, waist high or lower, standing whole on the floor, that a person can stand behind; together no more than about half the room's width, so people show between them. **Background:** everything else: on the walls, built in, taller than a waist, or far back. Nothing is in both. The Gate has no front pieces (pt 2252).
    - **The whole room first, then its layers** (pt 2248, the fort's rooms; the locations' way is open): call 1 draws the whole room, front pieces included, with the tier's fort attached. Two calls then work from that picture, side by side: the front pieces alone on magenta, and the room without them (`room.sh`). Code compares both with the whole picture (`fit.py`: edges match 0.85 or more, no shift over 3 px; *Claude's line*); a layer that fails is redrawn. Thin pieces such as the Prison's bars never come back exact, so code cuts them out of the whole picture (`thin.py`).
-   - **Below ground** (pt 2251): the same row and tier with one opening line changed: a room dug under the fort, its back wall and ceiling bare rock and earth, no windows, lamps. The row's *Below ground* column gives another space only where the usual one needs sky or a window. Never below: the Gate, the Farm, the Pasture; always below: the Mine.
+   - **Below ground** (pt 2251): the same row and tier with one opening line changed: a room dug under the fort, its back wall and ceiling bare rock and earth, no windows, lamps. The row's *Below ground* column gives another space only where the usual one needs sky or a window. Never below: the Gate, the Farm, the Pasture; always below: the Mine. On the ground floor or below: the Port (pt 2253).
+   - **Open rooms** (pt 2253): still one room of the fort, with its floor and side walls. The sky and everything outdoors, windows included, is cut out, and the game's panorama shows there. Only a room that always stands on the ground has its own land or water behind it (Farm, Pasture, Port, and the Gate's road); any other open room has nothing behind it. *Claude's way:* the background call returns the outdoors in flat magenta, `open.py` cuts it.
+   - **Seasons** (pt 2253): the Farm and the Pasture get a picture for each season; *Claude's suggestion* adds the rooms open to the weather (the table's source has a `seasons` column).
    - **A room holds everyone the game puts there, not only its workers:** the next section (pts 2221, 2222).
 4. **A standing place needs no prop of its own** (pts 1835, 2213, 2223): the worker's sprite brings what they work at (the anvil), and the table lists it apart, for the units' `work`. The room may still have such things as its own decoration: a spare anvil on the foreground of a Smithy, a desk in a Library.
 5. **Fights do not shape a room** (pt 2215). If raids turn out cramped among the furniture, they move to the corridors.
 6. **A tier grows the same room:** better made and fuller. The room itself shows its building's tier, because the facade shows the Gate's (pt 1838).
 7. **One seamless facade; the kind shows in its details** (pts 2213, 2216): the bays share one facade, in the materials of the Gate's tier, and a kind of building swaps small details on it, such as decorative pillars for Prestige. The rooms have no family look.
-8. **A location is a walk:** one landmark ties its rooms together, each room is a different space, the lair is the peak. (For step 6 below.)
+8. **A location is a walk:** one landmark ties its rooms together, each room is a different space, the lair is the peak. (For step 7 below.)
 
 ## Who stands in a room
 
@@ -118,12 +120,13 @@ The most people each room is drawn for, who they are, and their sprite pose ([th
 
 ## Steps
 
-1. The principles and columns, agreed.
-2. One line for every building, side by side; the designer reads them.
-3. Full rows (the four tiers, the front pieces, windows and floor, a composition for the people of its row, the version below ground), then a read across the table for lookalikes.
-4. Pictures one at a time: four very different rooms, then one building through its four tiers, then the facade details.
-5. The rest in bulk; the units' `work` rewritten to match (pt 1847).
-6. The locations the same way: one line for each of the 360, one whole location of twelve rooms as a pilot, then the bulk.
+1. **The buildings' concepts and final names** (pt 2253): what each building is, what happens in it, where it may stand (any floor, the ground, below), and the name it keeps. All current names are placeholders until this is settled with the designer.
+2. The principles and columns, agreed. *Done.*
+3. One line for every building, side by side; the designer reads them. Redone after step 1.
+4. Full rows (the four tiers, the front pieces, windows and floor, a composition for the people of its row, the version below ground), then a read across the table for lookalikes.
+5. Pictures one at a time: four very different rooms, then one building through its four tiers, then the facade details.
+6. The rest in bulk; the units' `work` rewritten to match (pt 1847).
+7. The locations the same way: one line for each of the 360, one whole location of twelve rooms as a pilot, then the bulk.
 
 ## Facade details by kind (*Claude's draft*)
 
