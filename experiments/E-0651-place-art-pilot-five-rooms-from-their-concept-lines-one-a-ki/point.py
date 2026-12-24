@@ -37,7 +37,7 @@ def one(k):
     if k in S.BEHIND:
         w = S.BEHIND[k]; x, y = S.behind(k); good[w] = dict(who=w, at='behind the foreground', x=x, y=y, size=100); al = S.np.asarray(front)[..., 3] > 128; X = S.np.where(al.any(0))[0]/16.72; redo = f'\n{w} is already placed at [{x/100}, {y/100}]: repeat that. Everyone else stands clear of what is in front there, x from {X.max()/100+.08:.2f} on.\n'
     for turn in range(5):
-        def go(): P = [dict(q, who=q['who'].split(':')[0].strip()) for q in S.js(raw(G, ASK.format(what=S.ROOMS[k][2], who=who, redo=redo, front=BATH if k in S.FRONT else '', lo=.72 if k in S.FRONT else .87, hidden='' )))['people']]; P.sort(key=lambda q: W.index(q['who'])); assert [q['who'] for q in P] == W; return [dict(who=q['who'], at=q['at'], x=round(float(q['feet'][0])*100, 1), y=round(float(q['feet'][1])*100, 1), size=100) for q in P]
+        def go(): P = [dict(q, who=q['who'].split(':')[0].strip()) for q in S.js(raw(G, ASK.format(what=S.ROOMS[k][2], who=who, redo=redo, front=BATH if k in S.FRONT else '', lo=.72 if k in S.FRONT else .87, hidden='' )))['people']]; P += [dict(who=w, at=g['at'], feet=[g['x']/100, g['y']/100]) for w, g in good.items() if w not in [q['who'] for q in P]]; P.sort(key=lambda q: W.index(q['who'])); assert [q['who'] for q in P] == W; return [dict(who=q['who'], at=q['at'], x=round(float(q['feet'][0])*100, 1), y=round(float(q['feet'][1])*100, 1), size=100) for q in P]
         P = S.tries(go, 3)
         P = [good.get(q['who'], q) for q in P]   # a point that passed stays
         with ThreadPoolExecutor(3) as ex: U = list(ex.map(lambda q: None if q['who'] in good else under(k, q), P))

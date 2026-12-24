@@ -4502,3 +4502,7 @@ Next: the remaining concept art (concept-art.md section 7).
 2332. **Who stays is accepted as core concept art (2026-12-25, the designer, on E-0650 round 40's three pictures).** Verbatim: "looks fine. save and record as core concept arts for this."
     - **Saved** as `docs/img/concept-art/opening/stays-1-recruit.jpg`, `stays-2-captive.jpg`, `stays-3-marked.jpg`; the rules are in concept-art.md section 5.
     - **Still open** (asked, not answered): whether a captive speaks; greetings on the accepted reveal pictures' big cards.
+
+2333. **A mood never makes the colours dark; some rooms have small background people painted in (2026-12-25, the designer, on E-0651 round 26).** Verbatim: "looks good but its way too dark? by dark i mean the COLOR is dark."; "tavern should have random people in there too / in fact, some rooms can have random ppl in it as background characters / just make sure they are small and make sense and in the background". Amends point 2328's light.
+    - **Every room is clearly lit, its colours strong;** the mood comes from the things in it and the colour of the light (*Claude's* wording).
+    - **Background people** (*Claude's:* painted into the room picture, at its back, about half as tall as the mercs in front or smaller, all clearly grown adults, the front floor free). Shown in the Tavern (guests) and the Handlers' Hall (captives in the cells, as in the picture accepted at points 1909 and 1912). Which other rooms have them: the concept table decides.
