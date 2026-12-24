@@ -527,4 +527,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0647](E-0647-reveals-loot-chests-and-tickets-first-concept-drafts/) | 'Reveals: loot, chests and "tickets", first concept drafts' | lab | running |  | 2026-12-24 |
 | [E-0648](E-0648-place-art-one-concept-line-for-each-of-the-53-buildings-side/) | Place art: one concept line for each of the 53 buildings, side by side | lab | running |  | 2026-12-24 |
 | [E-0649](E-0649-fort-data-layer-the-fort-screen-s-data-layer-options/) | The fort screen's data view, options | lab | done | "C, the colours: each room filled with one colour for how well it runs, with its key icon and one big number (D-1103 point 2217)." | 2026-12-24 |
+| [E-0650](E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/) | "Opening an unknown: the hooded stranger and the covered cage, a playable mock" | lab | running |  | 2026-12-24 |
 <!-- index:end -->
