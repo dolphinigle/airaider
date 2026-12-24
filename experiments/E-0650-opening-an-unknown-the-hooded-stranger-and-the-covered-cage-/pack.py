@@ -8,3 +8,20 @@ js = open(M + 'app.js').read(); a = 'A = n => `art/${n}`'; b = 'url(art/bg-${cap
 js = js.replace(a, 'A = n => ART[n]').replace(b, "url(${A(`bg-${cap() ? 'pens' : 'gate'}.jpg`)})")
 h = open(M + 'index.html').read().replace('<link rel="stylesheet" href="style.css">', f'<style>{css}</style>').replace('<script src="app.js"></script>', '<script>const ART = {\n' + ',\n'.join(f'{k!r}: "{v}"' for k, v in P.items()) + '};</script>\n<script>' + js + '</script>')
 assert 'art/' not in re.sub(r'data:[^"\')]+', '', h); open(H + '/raw/page/index.html', 'w').write(h); print(len(h) // 1024, 'KB')
+# Round 2: the drawn pictures as the first tab, beside the page in pics/
+from PIL import Image
+PIC = [('Covers', [('covers-strangers', 'Strangers: wool cloak, straw hat and grass cape, winter furs, carnival mask, sedan chair, patchwork blanket'), ('covers-captives', 'Captives: covered cage, crate, strongbox, canvas wagon, rolled carpet, wine barrel')]),
+ ('A. On the spot', [('a-stranger-waits', 'A stranger waits'), ('a-stranger-cloak-off', 'The cloak flies off'), ('a-stranger-hat-off', 'Another cover: the straw hat and grass cape'), ('a-captive-cloth-off', 'A captive: the cloth comes off the cage'), ('a-captive-crate-bursts', 'Another cover: the crate bursts')]),
+ ('B. The big picture', [('b-stranger-sweep', 'The cloak sweeps over the screen'), ('b-stranger-splash', 'It falls from the splash'), ('b-captive-sweep', 'A captive: the crate flies at you'), ('b-captive-splash', 'The canvas falls from the splash')])]
+os.makedirs(H + '/raw/page/pics', exist_ok=True); g = ''; miss = []
+for t, L in PIC:
+    g += f'<h2>{t}</h2><div class="gal">'
+    for k, c in L:
+        f = f'{H}/raw/pics/c2-{k}.png'
+        if not os.path.exists(f): miss.append(k); continue
+        Image.open(f).convert('RGB').save(f'{H}/raw/page/pics/{k}.jpg', quality=90); g += f'<figure><a href="pics/{k}.jpg" target="_blank"><img src="pics/{k}.jpg" alt="{c}" width="1672" height="941"></a><figcaption>{c}</figcaption></figure>'
+    g += '</div>'
+print('missing', miss)
+h = h.replace('</style>', '#pics{padding:0 16px 32px;max-width:1700px;margin:auto}#pics h2{font:700 28px/1.2 "Spectral SC",serif;margin:26px 0 10px}.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,620px),1fr));gap:18px}.gal figure{margin:0}.gal img{width:100%;height:auto;display:block;border-radius:8px}.gal figcaption{padding:6px 2px;color:#ddd0bd}#tabs{padding:12px 16px 0;display:flex;gap:8px}#tabs button{background:#2c231b;border:1px solid #5b4735;border-radius:8px;padding:9px 20px;min-height:44px;font-weight:700}#tabs button[aria-pressed=true]{background:#d9a441;color:#24180a}[hidden]{display:none!important}</style>', 1)
+h = h.replace('<body>', '<body><nav id="tabs"><button data-t="pics" aria-pressed="true">Pictures</button><button data-t="play" aria-pressed="false">Playable mock</button></nav><main id="pics">' + g + '</main><div id="play" hidden>', 1).replace('</body>', '''</div><script>document.querySelector('#tabs').addEventListener('click', e => { const t = e.target.dataset.t; if (!t) return; for (const k of ['pics', 'play']) { document.getElementById(k).hidden = k !== t; document.querySelector(`[data-t=${k}]`).setAttribute('aria-pressed', k === t); } dispatchEvent(new Event('resize')); });</script></body>''', 1)
+open(H + '/raw/page/index.html', 'w').write(h); print(len(h) // 1024, 'KB')
