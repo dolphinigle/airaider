@@ -31,7 +31,20 @@ Five rooms drawn once each, no redraws (`samples/<room>.jpg`; with their people 
 - **People:** real v6 sprites cut from E-0646's sheets, each scaled so its idle figure is 45% of the room's height.
 - **Haiku on the staged pictures** (`check.py`): no feet in the air or in water, no people painted into a room, no text or crosses; the rooms' own naturalness 7 to 8 of 10. Flagged: the Punisher behind the judge's desk may look cut off at its top; the Port's wolfman large beside his stool; a basin on the Bathhouse's back wall without a support.
 
-Waiting for the designer.
+**Round 2** (the designer, point 2236: "they look great", some rooms could be brighter, the Port's woman belongs behind the furniture).
+
+- **The Port:** its near furniture drawn as a front layer (`prompts/port-T2-front.txt`); `place.py show` now draws every front piece and person in the order of where they meet the floor. Haiku: she stands behind the workbench, legs hidden, looks right. `pieces.py` (Haiku lists each room's loose floor pieces) found no other room of the five with a person wrongly in front.
+- **Brightness** (`bright.py`; mean lightness, 0 to 1; the accepted forts are 0.45 to 0.51): only the closing style lines change.
+
+  | Room | A, round 1 | B, same style, bright light | C, light and airy finish |
+  |---|---|---|---|
+  | Mine I | 0.32 | 0.37 | 0.45 |
+  | War Room III | 0.38 | 0.39 | 0.44 |
+  | Pillory Hall III | 0.40 | 0.43 | 0.48 |
+
+  The Port (0.47) and the Bathhouse (0.49) were already there. C reaches the forts' level, B hardly moves the War Room. C also changes the finish line of Clean Cel B, so it needs the designer's pick.
+
+Waiting for the designer's pick of A, B or C.
 
 ## Verdict
 

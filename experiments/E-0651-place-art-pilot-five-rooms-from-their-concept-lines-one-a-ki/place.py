@@ -53,11 +53,17 @@ def show(room):
         if x > W*0.55 and n not in (IDLE,): f = f.transpose(Image.FLIP_LEFT_RIGHT)
         sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); r = f.width*0.36; ImageDraw.Draw(sh).ellipse([x-r, y-r*0.16, x+r, y+r*0.16], fill=(0, 0, 0, 95)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(4)))
         im.alpha_composite(f, (max(0, round(x-f.width/2)), max(0, round(y-f.height))))
-    for p, (u, n) in ppl:
-        if p.get('behind'): put(p, u, n)
-    if front: im.alpha_composite(front)
-    for p, (u, n) in ppl:
-        if not p.get('behind'): put(p, u, n)
+    # depth: every piece of the front layer and every person is drawn in the order of where it meets the floor, the nearest last
+    acts = [(p['y']/100*Hh, 1, lambda p=p, u=u, n=n: put(p, u, n)) for p, (u, n) in ppl]
+    if front:
+        import numpy as np; from scipy import ndimage as N
+        a = np.asarray(front); lab, k = N.label(a[..., 3] > 40, np.ones((3, 3)))
+        for i, sl in enumerate(N.find_objects(lab), 1):
+            m = lab == i
+            if m.sum() < 400: continue
+            q = a.copy(); q[..., 3] = np.where(m, a[..., 3], 0); piece = Image.fromarray(q, 'RGBA'); acts.append((sl[0].stop, 0, lambda piece=piece: im.alpha_composite(piece)))
+            print('  piece', [round(v, 1) for v in (sl[1].start/W*100, sl[0].start/Hh*100, sl[1].stop/W*100, sl[0].stop/Hh*100)])
+    for _, _, f in sorted(acts, key=lambda t: t[:2]): f()
     (RAW/'shown').mkdir(exist_ok=True); im.convert('RGB').save(RAW/f'shown/{room}.jpg', quality=90); print('shown', room, [(p['x'], p['y'], p.get('behind')) for p, _ in ppl])
 if __name__ == '__main__':
     what, rooms = sys.argv[1], sys.argv[2:] or list(CAST)
