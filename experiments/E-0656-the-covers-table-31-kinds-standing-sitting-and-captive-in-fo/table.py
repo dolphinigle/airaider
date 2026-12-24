@@ -162,7 +162,9 @@ CAP = {
 'Elf': ("stands slender and still, one hand on a bar", "stands still, the head turned away", "grey string of twisted bark", "a double silver chain with a leaf lock", "a fine golden chain with a glowing leaf lock"),
 'Dragonkin': ("stands, a thick tail round the feet, two swept horns", "stands proudly, the tail wound round the feet", "a scorched rusty chain", "a heavy dark steel chain with red-hot marks", "a black chain with gold links and an ember glow"),
 'Orc': ("sits filling the cage, elbows on the knees, broad and calm", "stands with the head pushed forward", "knotted raw thongs", "wide hide bands with iron rings", "black hide bands with golden rings and tusks")}
-for t in T: x = CAP[t['kind']]; t['cage']['shape'] = x[0]; t['bound'] = dict(pose=x[1], bond=t.pop('bond'), low=x[2], four=x[3], five=x[4])
+from ties import TIES # the bonds in CAP are the first, thin version; ties.py replaces them
+for t in T: x, y = CAP[t['kind']], TIES[t['kind']]; t.pop('bond'); t['cage']['shape'] = x[0]; t['bound'] = dict(low=y[0], bond=y[1], four=y[2], five=y[3])
+assert set(TIES) == set(CAP)
 assert set(CAP) == {t['kind'] for t in T}
 # the 16 entries of a kind: 2 (1 star uses it), 3, 4, 5 stars x standing, sitting, caged, tied. A tied one carries nothing, so the cloak's words are split from the thing on the back (the last part)
 E = []
@@ -178,7 +180,7 @@ if __name__ == '__main__':
     json.dump(T, open(H + '/table.json', 'w'), ensure_ascii=False, indent=1); print(len(T), 'kinds', {g: sum(t['group'] == g for t in T) for g in ('skill', 'race', 'plain')})
     json.dump(E, open(H + '/entries.json', 'w'), ensure_ascii=False, indent=1); print(len(E), 'entries'); wc = lambda x: len(x.split())
     for e in E:
-        n = sum(wc(e.get(f, '')) for f in ('cloak', 'back', 'cage', 'cloth', 'bond'))
+        n = sum(wc(e.get(f, '')) for f in (('bond',) if e['version'] == 'tied' else ('cloak', 'back', 'cage', 'cloth')))
         if n > 20: print('long', n, e['id'])
     for t in T:
         for p, f, m in (('standing', 'hood', 9), ('sitting', 'hood', 10), ('sitting', 'pose', 12), ('cage', 'shape', 12)):
@@ -191,4 +193,4 @@ if __name__ == '__main__':
     print('near colours', sorted(near)); txt = json.dumps(T); print('words to look at', sorted(set(re.findall(BAD, txt))))
     for f, ps in (('back', ('standing', 'sitting')), ('hint', ('sitting',)), ('pose', ('sitting',))):
         v = [t[p][f] for t in T for p in ps]; print(f, 'repeats', sorted({x for x in v if v.count(x) > 1}))
-    b = [t['bound'][k] for t in T for k in ('bond', 'low', 'four', 'five')]; c = [t['cage']['make'] for t in T]; print('shape/bound pose repeats', *(len(T) - len({t[a][f] for t in T}) for a, f in (('cage', 'shape'), ('bound', 'pose')))); print('bond/cage repeats', len(b) - len(set(b)), len(c) - len(set(c)))
+    b = [t['bound'][k] for t in T for k in ('bond', 'low', 'four', 'five')]; c = [t['cage']['make'] for t in T]; print('shape/bound pose repeats', *(len(T) - len({t[a][f] for t in T}) for a, f in (('cage', 'shape'),))); print('bond/cage repeats', len(b) - len(set(b)), len(c) - len(set(c)))
