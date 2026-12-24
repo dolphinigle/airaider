@@ -1,9 +1,10 @@
-"""Haiku looks at N random pictures of the bulk run, one call a picture: arms and hands person by person, the event. python3 look.py SEED N [SKIP_FIRST] -> raw/look/SEED.json and the flagged ones"""
+"""Haiku looks at N random pictures of the bulk run, one call a picture: arms and hands person by person, the event. python3 look.py SEED N [STORY ..] -> raw/look/SEED.json and the flagged ones"""
 import json, os, random, re, subprocess, sys
 from concurrent.futures import ThreadPoolExecutor
 seed, n = int(sys.argv[1]), int(sys.argv[2]); B = '/mnt/work/airaider-events/'; os.makedirs('raw/look', exist_ok=True); W = os.path.abspath('raw/look')
 seen = {i for f in os.listdir(W) if f.endswith('.json') for i in json.load(open(f'{W}/{f}'))}
 L = [i for i, v in json.load(open('table/art/drawn.json')).items() if v == 'run' and i not in seen]; L = random.Random(seed).sample(L, min(n, len(L)))
+if sys.argv[3:]: L = sys.argv[3:]  # these stories instead
 CHILD = '''Read the picture %s. Is there a child in it, in front or behind? Judge by the body, not by a smooth or pretty anime face, which every grown woman here has: a child is clearly shorter than the grown-ups standing at the same distance, with a large head on a small body, narrow shoulders and no grown-up figure. Somebody who is sitting, kneeling, bending, far away or half hidden is not a child for that reason. Answer first CHILD or NO CHILD, then who and where in at most 25 words.'''  # never ask Haiku for an age (point 2193); tested: 8 of 8 on two pictures with a child, 0 of 20 false alarms
 def ask(q): return subprocess.run(['claude', '-p', q, '--model', 'haiku', '--allowedTools', 'Read', '--add-dir', B], stdin=subprocess.DEVNULL, capture_output=True, text=True, cwd=W, timeout=240).stdout.strip()
 def child(i):
@@ -23,9 +24,10 @@ Answer with one JSON object only, short: {{"people": [{{"who": "a few words", "a
 with ThreadPoolExecutor(10) as ex:
     K = ex.map(child, L); R = dict(ex.map(look, L))
     for i, o in K: R[i]['child'] = o
+num = lambda x: int(m[0]) if (m := re.search(r'\d+', str(x))) else 0
 json.dump(R, open(f'{W}/{seed}.json', 'w'), indent=1, ensure_ascii=False); bad = 0
 for i, r in R.items():
     f = [f'{k}: {r[k]}' for k in ('child', 'stray_or_extra_limbs', 'contradicts_the_event', 'text_or_letters', 'other_fault') if not re.match(r'(none|no|yes)\W*$', str(r.get(k, '')).strip(), re.I)] if 'error' not in r else [r['error']]
-    f += [f'{p["who"]}: {p["arms"]} arms {p["hands"]} hands' for p in r.get('people', []) if (p.get('arms') or 0) > 2 or (p.get('hands') or 0) > 2 or p.get('legs_ok') is False]
+    f += [f'{p["who"]}: {p["arms"]} arms {p["hands"]} hands' for p in r.get('people', []) if num(p.get('arms')) > 2 or num(p.get('hands')) > 2 or p.get('legs_ok') is False]
     if f: bad += 1; print(i, '|', ' | '.join(f))
 print(len(R), 'looked at,', bad, 'flagged')
