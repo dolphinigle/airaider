@@ -972,3 +972,9 @@ The designer (2026-12-24), verbatim: "add note for v6: dismissing/let going a me
 The designer (2026-12-24), verbatim: "broker hall pls add note in v6 the sale should not be instant for both broker hall and contract office but triggers at week end instead" / "contract office, the unit being loaned stand there. broker hall: the captive bieng sold is displaeyd there". In v5 a captive's sale, a side quest's handover and a Supply delivery pay the moment you press them; only a Merc loan already pays at End week. Owed in v6: all of them are only marked during the week, then paid and handed over at End week, and until then the captive being sold stands in the Broker's Hall and the merc being loaned in the Contracts Office. The same idea as FT-113 (dismissing, letting go).
 
 *Claude's reading, to confirm when it is built:* the player can take a marked sale back until End week; a Supply's goods are set aside at once, so they are not spent twice; the captive keeps its pen until it leaves; the gold cannot be spent before End week.
+
+## FT-115 — Events with a travelling market
+
+**Status:** open, no date · **Reported:** 2026-12-24 (D-1103 point 2225)
+
+The designer (2026-12-24), verbatim: "market should have one or two. i think we will eventually add events on it that has traveling market". The Market's room is drawn with one or two standing places for it. *Claude's reading, to confirm when it is designed:* the people standing there are the visiting traders; what they sell and for how long is not designed.
