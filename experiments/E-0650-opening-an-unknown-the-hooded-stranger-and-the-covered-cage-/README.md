@@ -98,7 +98,7 @@ Asked for in point 2310: every skill shown; below 4 stars a small plate (name, s
 
 ## Round 35: who stays (the page behind "Go to ...")
 
-Asked for in point 2312: "design the concept for the page where player choose who to recruit / dismiss etc". Four layouts as a playable mock, before any drawing (the page's mock tab, "Who stays"; "Go to Dormitory" and "Go to Prison" at the end of the reveal now lead there). **Verdict: waiting on the designer.**
+Asked for in point 2312: "design the concept for the page where player choose who to recruit / dismiss etc". Four layouts as a playable mock, before any drawing (the page's mock tab, "Who stays"; "Go to Dormitory" and "Go to Prison" at the end of the reveal now lead there). **Verdict: dropped (point 2319):** the player's own on the right are not needed, there can be very many newcomers, and the card must show what v5's does.
 
 **What decides** (from v5's rules): everybody new is level 1 (R68) and the wage at level 1 is nothing, so neither is shown. Shown: stars, every skill, the five attributes, a personality trait, the weeks left before they leave (3, D-0605); for a captive the price once trained. The scarce thing is the room: 12 in the example, 40 late in the game; 8 pens. So the page must also answer "who leaves".
 
@@ -114,7 +114,7 @@ Asked for in point 2312: "design the concept for the page where player choose wh
 | Crusader Kings 3 | One prisoners' list with many verbs and a mass action whose effect surprised players | C shows each one's fate before Done |
 | Battle Brothers | Dismissing costs morale without compensation; players reload to see a recruit's stats | everything is shown before the choice |
 
-**The layouts** (`mock/choose.js`, data and pictures `choose_art.py`, `choose_faces.py`):
+**The layouts** (`mock/choose.js`, data and pictures in git before round 36):
 - **A. In the building:** the waiting people stand at the left, the Rooms tab at the right; a click shows them in a strip with Hire and Dismiss, or drag them into a room.
 - **B. Line-up:** everybody across the hall, the picked one in a band, the player's own as a row at the bottom.
 - **C. Cards:** all as cards, a tick each, changed freely; Done settles it at once.
@@ -122,6 +122,16 @@ Asked for in point 2312: "design the concept for the page where player choose wh
 - **In all four:** the picked skill lights up who of the player's own has it, with its stars; full means "Who leaves?", answered by a click; dismissing one of the player's own asks once; everything can be undone. *Claude's:* all of it, for the designer to judge.
 
 **Checks:** `node frames35.cjs <out> AB` and `CD`, side by side, under a minute: boxes, and hire, swap, drag, dismiss, undo, Done played through.
+
+## Round 36: who stays, for a long list
+
+Only the newcomers (point 2319), 40 in the mock, the late game's worth; Hire or Dismiss (Keep or Let go), one count of rooms left. **Verdict: waiting on the designer.**
+- **A. Card and faces:** the picked one large with everything; everybody else as small faces (main skill, stars, last week in red), 40 without a scroll.
+- **B. One by one:** one large card at a time, thrown right to hire or left to dismiss, or by the buttons; the faces in a strip below.
+- **C. Wall of cards:** six full cards at a time, all facts open, the rest by scrolling.
+- **In all three** (*Claude's*): sorted by stars; stars and one skill as filters; a filter can dismiss all it shows at once, asked once; one undo.
+- **The people are v5's own:** `dump36.mts` rolls 34 recruits and 20 captives with v5's engine and reads what its card shows; those already in the reveal keep their name, skills and line, their background set by hand to fit. Pictures: v5's, except the reveal's ten. `choose_art.py`, `choose_faces.py`.
+- **Checks:** `node frames36.cjs <out> A`, `B`, `C` side by side: boxes; every one of the 80 people on A's and B's card (nothing overlaps, nothing cut); hire, dismiss, undo, filter, dismiss all, throw played through.
 
 ## Handover: the opening mock
 
