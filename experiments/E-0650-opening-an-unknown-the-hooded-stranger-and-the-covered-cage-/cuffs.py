@@ -18,7 +18,7 @@ def put(i, f, m, snap=True): # the sprite with the cuff on, and where it sits
         t = r0 - l + 1; q = (abs(t - w) + abs(yy - y) * .6, (l + r0) / 2, yy, t)
         if best is None or q < best: best = q
     cx, cy, cw = (best[1], best[2], best[3]) if best and best[3] < w * 1.7 else (x, y, w); cw = min(max(cw, 16), 44) * m.get('s', 1); s = cw * 1.24 / RING
-    c = C.resize((round(C.width * s), round(C.height * s * .85)), Image.LANCZOS).rotate(-m.get('a', 0) * .6, Image.BICUBIC, expand=False); T = Image.new('RGBA', (W, H)); T.paste(c, (round(cx - c.width / 2), round(cy - c.height * MID)), c); im.alpha_composite(T); return im, [round(cx), round(cy), round(cw)]
+    c = C.resize((round(C.width * s), round(C.height * s * .85)), Image.LANCZOS).rotate(-m.get('a', 0) * .6, Image.BICUBIC, expand=False); e = max(0, round(c.width / 2 - cx) + 2, round(cx + c.width / 2 - W) + 2); B = Image.new('RGBA', (W + 2 * e, H)); B.paste(im, (e, 0)); T = Image.new('RGBA', B.size); T.paste(c, (round(cx - c.width / 2) + e, round(cy - c.height * MID)), c); B.alpha_composite(T); e and print('wider by', e, k); return B, [round(cx), round(cy), round(cw)]
 def low(B, z=4): W, H = B.size; q = B.crop((0, int(H * .6), W, H)); E = Image.new('RGB', (q.width * z, q.height * z), (190, 190, 190)); q = q.resize(E.size, Image.LANCZOS); E.paste(q, (0, 0), q); return E
 if __name__ == '__main__':
     os.makedirs(D + 'on', exist_ok=True)
