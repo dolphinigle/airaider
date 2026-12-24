@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Berserker",
+   "Cold, disciplined wardens never fight in a rage"
+  ],
+  "Ranged": [
+   "Artillerist",
+   "Forest archers would not haul heavy engines among great trees"
+  ],
+  "Magic": [
+   "Single Target Wizard",
+   "Their master archers already deliver the one great killing shot"
+  ],
+  "Spirit": [
+   "Monk",
+   "Elves train with blade and bow, not bare fists"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "Leaf-shield guard who holds the front with a tall leaf-shaped shield and short sword",
+   "wears": "green leather cuirass, silver shoulder guards, bare thighs",
+   "colours": [
+    "leaf green",
+    "moon silver",
+    "brown"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "athletic",
+   "enemy": "City gate guard who keeps attackers back with a round birch shield and spear",
+   "wears": "white leather bodice, short green skirt, greaves",
+   "colours": [
+    "birch white",
+    "leaf green",
+    "bronze"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "bara",
+   "enemy": "Bridge warden who carries a shield on each arm and slams attackers between them",
+   "wears": "engraved silver breastplate, leather kilt, bare arms",
+   "colours": [
+    "moon silver",
+    "deep forest",
+    "copper"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "thick",
+   "enemy": "Hedge warden who catches weapons on her thorn-rimmed shield and strikes back with a hatchet",
+   "wears": "dark bark-plate corset, thorned bracers, leather loincloth",
+   "colours": [
+    "deep forest",
+    "bark brown",
+    "dark red"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "mature",
+   "enemy": "Grey-haired captain of the leaf-shields, unmoved for centuries behind his huge golden shield",
+   "wears": "gold-engraved half plate, long green cape",
+   "colours": [
+    "autumn gold",
+    "deep forest",
+    "grey"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "The Elder's door-warden, who traps blades on her crescent shield and breaks bones with a mace",
+   "wears": "moon-crested helm, silver cuirass, slit white skirt",
+   "colours": [
+    "moon silver",
+    "birch white",
+    "midnight blue"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "athletic",
+   "enemy": "Glaive-knight who swings a long curved glaive in slow, wide, deadly arcs",
+   "wears": "silver breastplate, green hip cloth, tall boots",
+   "colours": [
+    "moon silver",
+    "leaf green",
+    "white"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "bara",
+   "enemy": "Deadwood feller who clears fallen trees and splits shields with the same long axe",
+   "wears": "open leather vest, rough brown trousers, gloves",
+   "colours": [
+    "bark brown",
+    "moss green",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "Greatsword bearer who brings down a pale blade as tall as himself",
+   "wears": "single silver pauldron, bare chest, white war-kilt",
+   "colours": [
+    "birch white",
+    "moon silver",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "thick",
+   "enemy": "Alarm-bell warden who crushes intruders with the long bronze hammer she rings it with",
+   "wears": "bronze-studded leather bodice, short trousers, ear guards",
+   "colours": [
+    "bronze",
+    "deep forest",
+    "cream"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "voluptuous",
+   "enemy": "Commander of the glaive-knights, cutting down whole ranks with a glaive bladed at both ends",
+   "wears": "gold leaf armour, plunging neckline, green half-cape",
+   "colours": [
+    "autumn gold",
+    "leaf green",
+    "black"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "bear",
+   "enemy": "Famous troll-slayer, the biggest elf alive, who kills with slow blows of a moon-shaped axe",
+   "wears": "troll-hide mantle, broad silver belt, leather kilt",
+   "colours": [
+    "stone grey",
+    "moon silver",
+    "rust"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Blade-dancer who spins through the line, slashing with two short curved blades",
+   "wears": "green leather bandeau, split skirt, anklets",
+   "colours": [
+    "leaf green",
+    "autumn gold",
+    "white"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "lean",
+   "enemy": "Branch-runner scout who drops from above and stabs quickly with two long knives",
+   "wears": "hooded leaf mantle, bare chest, climbing wraps",
+   "colours": [
+    "deep forest",
+    "bark brown",
+    "yellow"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "emissaries",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Silent emissary who bows politely, then slides a thin stiletto between armour plates",
+   "wears": "sleeveless white court coat, open chest, gloves",
+   "colours": [
+    "birch white",
+    "charcoal",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "emissaries",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Veiled emissary who appears behind her target and cuts with paired crescent knives",
+   "wears": "sheer face veil, dark leotard, thigh straps",
+   "colours": [
+    "midnight blue",
+    "deep forest",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "emissaries",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "The Elder's first emissary, who foretells a death aloud and delivers it with a white dagger",
+   "wears": "backless white gown slit high, silver circlet",
+   "colours": [
+    "birch white",
+    "moon silver",
+    "blood red"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "Greatest living blade-dancer, whose two long sabres strike five times in one leap",
+   "wears": "bare chest, flowing red sash, gold armbands",
+   "colours": [
+    "autumn gold",
+    "crimson",
+    "deep forest"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "Path patroller who fights cleanly with a leaf-bladed sword and small buckler",
+   "wears": "sleeveless green jerkin, leather kilt, bracers",
+   "colours": [
+    "leaf green",
+    "tan",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Orchard warden who guards the harvest with quick thrusts of a broad-headed spear",
+   "wears": "russet leather bodice, short skirt, leaf crown",
+   "colours": [
+    "russet",
+    "autumn gold",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "athletic",
+   "enemy": "Strict sword teacher of the wardens, punishing every mistake with one slim straight sword",
+   "wears": "high-collared white leather vest, bare legs, boots",
+   "colours": [
+    "birch white",
+    "black",
+    "gold"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "lean",
+   "enemy": "Poacher-hunter who drags men down with a hooked sword and finishes with a short spear",
+   "wears": "weathered hide coat, bare chest, trophy belt",
+   "colours": [
+    "bark brown",
+    "olive",
+    "bone white"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "bara",
+   "enemy": "High marshal of all wardens, equally deadly with either end of his sword-bladed spear",
+   "wears": "winged silver helm, engraved cuirass, golden cloak",
+   "colours": [
+    "moon silver",
+    "autumn gold",
+    "deep forest"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "voluptuous",
+   "enemy": "Feared border captain who spares no trespasser, fighting with a sabre and parrying dagger",
+   "wears": "open black-green longcoat, leather corset, thigh boots",
+   "colours": [
+    "black green",
+    "crimson",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Longbow warden who waits, breathes out, and sends one heavy arrow from far back",
+   "wears": "leaf-green leather halter, shorts, long arm guard",
+   "colours": [
+    "leaf green",
+    "brown",
+    "white"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "lean",
+   "enemy": "Treetop watchman who shoots intruders from hiding with a heavy long-barred crossbow",
+   "wears": "shaggy moss cloak, bare torso, dark trousers",
+   "colours": [
+    "moss green",
+    "deep forest",
+    "grey"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Night archer with shining pale eyes who sends silent black arrows out of the dark",
+   "wears": "black half-mask, open dark vest, leather leggings",
+   "colours": [
+    "black",
+    "midnight blue",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "athletic",
+   "enemy": "Mage-hunter who picks out spellcasters and pins them with rune-cut silver arrows",
+   "wears": "rune-stitched violet leather bodice, silver thigh plates",
+   "colours": [
+    "violet",
+    "moon silver",
+    "deep forest"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Legendary archer who has never needed a second arrow from her towering white bow",
+   "wears": "white feather mantle, silver bodice, bare thighs",
+   "colours": [
+    "birch white",
+    "moon silver",
+    "ice blue"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "mature",
+   "enemy": "One-eyed master bowman whose spear-sized arrows pass straight through two shields",
+   "wears": "eyepatch, one-shouldered leather harness, green war-kilt",
+   "colours": [
+    "deep forest",
+    "iron grey",
+    "autumn gold"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Forest archer who keeps moving and looses steady arrows from a short curved bow",
+   "wears": "sleeveless leaf tunic, bare thighs, soft boots",
+   "colours": [
+    "leaf green",
+    "autumn gold",
+    "brown"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Skirmish archer who holds three arrows in her fingers and shoots them in one breath",
+   "wears": "orange leather bustier, hip quiver, short skirt",
+   "colours": [
+    "burnt orange",
+    "deep forest",
+    "cream"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "thick",
+   "enemy": "Armoury warden who rattles off bolts from a silver-geared repeating crossbow",
+   "wears": "tool belt, leather apron-dress, rolled gloves",
+   "colours": [
+    "moon silver",
+    "tan",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "Advance archer who shoots while walking forward and slashes with his blade-edged bow",
+   "wears": "crossed quiver straps, bare chest, plated kilt",
+   "colours": [
+    "deep forest",
+    "steel grey",
+    "teal"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "bara",
+   "enemy": "Captain of the city's archers, loosing gold-fletched arrows four at a time without pause",
+   "wears": "gilded leaf breastplate, green cape, bare arms",
+   "colours": [
+    "autumn gold",
+    "leaf green",
+    "white"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Unbeaten champion of the autumn games, who shoots a silver bow while leaping and spinning",
+   "wears": "laurel wreath, ribboned scarlet leotard, silver bracers",
+   "colours": [
+    "scarlet",
+    "moon silver",
+    "autumn gold"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "athletic",
+   "enemy": "Front-line warden who throws spinning crescent blades from a rack on her hip",
+   "wears": "scaled green bodice, leather shorts, shin guards",
+   "colours": [
+    "leaf green",
+    "moon silver",
+    "black"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "bara",
+   "enemy": "Javelin warden who steps up behind his small shield and throws hard at close range",
+   "wears": "studded leather harness, short kilt, javelin case",
+   "colours": [
+    "tan",
+    "deep forest",
+    "autumn gold"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "thick",
+   "enemy": "River warden who hurls a barbed fishing spear on a cord and hauls victims in",
+   "wears": "fish-leather wrap top, knotted cord skirt",
+   "colours": [
+    "river blue",
+    "reed green",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "emissaries",
+   "sex": "man",
+   "people": "elf",
+   "body": "lean",
+   "enemy": "Emissary who opens his cloak and flings a fan of needle-thin silver knives",
+   "wears": "grey cloak lined with knives, bare chest",
+   "colours": [
+    "ash grey",
+    "moon silver",
+    "dark violet"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "Famous spear-hurler whose great shining spear flies back to his hand after every kill",
+   "wears": "silver throwing-arm armour, white loincloth, sandals",
+   "colours": [
+    "moon silver",
+    "birch white",
+    "sky blue"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Mistress of the returning blades, who keeps six golden rings circling and flying at once",
+   "wears": "gold-ringed bodice, long split green skirt",
+   "colours": [
+    "autumn gold",
+    "emerald",
+    "black"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Herb-keeper who lobs gourds of stinging nettle brew that blister everyone they splash",
+   "wears": "herb-hung green wrap dress, bare shoulders",
+   "colours": [
+    "leaf green",
+    "nettle yellow",
+    "brown"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "lean",
+   "enemy": "Mushroom-keeper who throws swollen puffballs that burst into choking clouds of spores",
+   "wears": "mushroom-cap hat, open robe, cloth mask",
+   "colours": [
+    "mushroom beige",
+    "dark red",
+    "moss green"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Arrow-poisoner who coats her own darts in nightshade and flicks them at bare skin",
+   "wears": "purple-stained gloves, dark halter gown, vial belt",
+   "colours": [
+    "nightshade purple",
+    "black",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "musclegut",
+   "enemy": "Mead-brewer who hurls clay jugs of honey spirit that burst into sticky flame",
+   "wears": "leather brewer's apron, bare arms, jug bandolier",
+   "colours": [
+    "honey gold",
+    "bark brown",
+    "cream"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "mature",
+   "enemy": "Eldest physician of the city, drowning foes in green vapour from a silver flask-staff",
+   "wears": "long open white robe, silver spectacles, sash",
+   "colours": [
+    "birch white",
+    "poison green",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "voluptuous",
+   "enemy": "Keeper of the poison garden, who throws glass blossoms filled with deadly pink perfume",
+   "wears": "petal-cut gown, lace gloves, oleander crown",
+   "colours": [
+    "oleander pink",
+    "deep forest",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Moth-keeper druidess who opens a wicker cage of pale moths whose dust makes limbs heavy",
+   "wears": "cobweb-thin grey shawl, pale green halter dress",
+   "colours": [
+    "moth grey",
+    "pale green",
+    "birch white"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Lore-reader who chants old laws from a bark scroll until intruders can barely move",
+   "wears": "scroll-hung belt, open green robe",
+   "colours": [
+    "deep forest",
+    "parchment",
+    "ink black"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "emissaries",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "Prophet emissary who calmly tells fighters how they will die, and their hands go weak",
+   "wears": "white blindfold, bare chest, long grey skirt",
+   "colours": [
+    "ash grey",
+    "birch white",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Poppy druidess who swings a smoking censer that leaves fighters drowsy and slow",
+   "wears": "poppy-red silk wraps, bare midriff, poppy crown",
+   "colours": [
+    "poppy red",
+    "smoke grey",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "voluptuous",
+   "enemy": "Chief seer who holds fighters' reflections in a black water bowl and drains their strength",
+   "wears": "star-sewn midnight gown, silver brow chains",
+   "colours": [
+    "midnight blue",
+    "moon silver",
+    "black"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "mature",
+   "enemy": "Master harper whose great black harp silences spells and freezes warriors mid-step",
+   "wears": "raven-feather collar, open dark coat, silver rings",
+   "colours": [
+    "raven black",
+    "moon silver",
+    "deep forest"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "bara",
+   "enemy": "Hail druid who raises a knotted staff and batters everyone with falling ice stones",
+   "wears": "fur-edged hide mantle, leather kilt, bare chest",
+   "colours": [
+    "ice blue",
+    "bark brown",
+    "white"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Leaf-caller who whirls razor-edged autumn leaves through the whole enemy line",
+   "wears": "layered red leaf dress, bare arms",
+   "colours": [
+    "maple red",
+    "autumn gold",
+    "brown"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "voluptuous",
+   "enemy": "Star-reader sage who points her brass star-ring upward and brings down burning star sparks",
+   "wears": "deep-blue backless gown, gold star jewellery",
+   "colours": [
+    "night blue",
+    "brass",
+    "white"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "lean",
+   "enemy": "Bramble druid who strikes his thorn staff down and bursts briars up beneath everyone",
+   "wears": "woven briar shoulder-piece, ragged green loincloth",
+   "colours": [
+    "deep forest",
+    "thorn brown",
+    "berry red"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "Archdruid of storms, who throws forked lightning across the whole field from both hands",
+   "wears": "antlered bronze crown, storm-grey cloak, bare chest",
+   "colours": [
+    "storm grey",
+    "lightning yellow",
+    "deep forest"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Keeper of midwinter, who buries whole companies beneath a howling white blizzard",
+   "wears": "frost-lace gown, white fur stole, ice crown",
+   "colours": [
+    "birch white",
+    "ice blue",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "athletic",
+   "enemy": "Frost-blade warden whose thin sword freezes whatever it cuts",
+   "wears": "pale blue leather bodice, silver hip plates",
+   "colours": [
+    "ice blue",
+    "moon silver",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "Spell-warden who leads the charge with a short spear tipped in green fire",
+   "wears": "glowing-rune chest harness, dark leather kilt",
+   "colours": [
+    "emerald",
+    "black",
+    "bronze"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Lightning duellist who crackles forward between blows of two charged slim swords",
+   "wears": "open violet jacket, silver bracers, tight trousers",
+   "colours": [
+    "violet",
+    "moon silver",
+    "white"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Wind-dancer whose curved sabre sends slicing gusts beyond the reach of its steel",
+   "wears": "floating silk ribbons, white bandeau, loose hip cloth",
+   "colours": [
+    "birch white",
+    "sky blue",
+    "autumn gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "The Moonblade, champion of the city, who fights with a sword of solid moonlight",
+   "wears": "crescent-shaped silver breastplate, translucent white cape",
+   "colours": [
+    "moon silver",
+    "birch white",
+    "lavender"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "bara",
+   "enemy": "Keeper of the autumn fire, cleaving the front with a broadsword wrapped in golden flame",
+   "wears": "copper leaf pauldrons, bare chest, scorched kilt",
+   "colours": [
+    "autumn gold",
+    "copper",
+    "ember red"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Root druid who calls knee-high creatures of twisted root to claw at his enemies",
+   "wears": "root-woven collar, muddy brown robe, bare chest",
+   "colours": [
+    "earth brown",
+    "leaf green",
+    "ochre"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Lantern sage who releases pale wisps that swarm and scorch whoever comes near",
+   "wears": "sheer-sleeved grey dress, high slits",
+   "colours": [
+    "pale teal",
+    "dove grey",
+    "deep forest"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Memory-keeper who calls the silver shades of fallen wardens to fight again",
+   "wears": "white mourning veil, silver-belted open-sided gown",
+   "colours": [
+    "moon silver",
+    "birch white",
+    "pale green"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "bara",
+   "enemy": "Wood-carver druid whose carved birch warriors stand up and fight at his word",
+   "wears": "carver's leather apron, bare back, tool roll",
+   "colours": [
+    "birch white",
+    "bark brown",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "mature",
+   "enemy": "The Tree-Waker, whose spoken command raises a towering oak giant to crush intruders",
+   "wears": "oak-leaf crown, moss-green open robe, wooden torc",
+   "colours": [
+    "oak brown",
+    "moss green",
+    "autumn gold"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "voluptuous",
+   "enemy": "Sage of the great river, who raises a huge serpent of living water around her",
+   "wears": "wet clinging blue gown, pearl shoulder chains",
+   "colours": [
+    "river blue",
+    "pearl white",
+    "deep forest"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "thick",
+   "enemy": "Dew-gatherer who sprinkles glowing water from a silver bowl to close wardens' wounds",
+   "wears": "simple white halter dress, bare thighs",
+   "colours": [
+    "birch white",
+    "pale green",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Reed-piper whose quick marching tunes make the wardens strike faster",
+   "wears": "yellow sash, open green vest, loose trousers",
+   "colours": [
+    "reed yellow",
+    "leaf green",
+    "brown"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "Ward-sage who draws glowing leaf signs in the air that shield his allies",
+   "wears": "gold-inked bare chest, long pleated skirt",
+   "colours": [
+    "autumn gold",
+    "deep forest",
+    "white"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "voluptuous",
+   "enemy": "Battle-singer whose clear, piercing voice steadies the wardens and hardens their armour",
+   "wears": "wine-red off-shoulder gown, silver throat collar",
+   "colours": [
+    "wine red",
+    "moon silver",
+    "black"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "The Elder, ruler of the tree city, whose raised sceptre strengthens every elf around her",
+   "wears": "silver branch crown, regal open-backed white gown",
+   "colours": [
+    "moon silver",
+    "birch white",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "bara",
+   "enemy": "Guardian of the healing spring, who wraps his allies in shining shells of water",
+   "wears": "turquoise loincloth, silver chest chains, wet hair",
+   "colours": [
+    "turquoise",
+    "moon silver",
+    "white"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Bramble witch who flicks glowing thorns that mark a victim and burn under armour",
+   "wears": "blackberry-dark corset, torn green skirt",
+   "colours": [
+    "blackberry purple",
+    "deep forest",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "lean",
+   "enemy": "Smoke druid who blows smouldering leaf smoke from a long pipe to burn lungs",
+   "wears": "ash-painted chest, charred leaf mantle, loincloth",
+   "colours": [
+    "ash grey",
+    "ember orange",
+    "brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "mature",
+   "enemy": "Name-burner who writes a foe's name on birch bark, sets it alight, and watches",
+   "wears": "bark-strip robe open to waist, ink-stained gloves",
+   "colours": [
+    "birch white",
+    "ink black",
+    "flame blue"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "emissaries",
+   "sex": "woman",
+   "people": "elf",
+   "body": "athletic",
+   "enemy": "Eclipse emissary who hangs a dark moon above one victim, foretelling every blow against him",
+   "wears": "black hooded half-cape, silver bodysuit",
+   "colours": [
+    "black",
+    "moon silver",
+    "dark red"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "voluptuous",
+   "enemy": "Dreaded blight druidess whose glowing green rot jumps from one cursed foe to the next",
+   "wears": "withered-leaf gown, fungus crown, bare shoulders",
+   "colours": [
+    "sickly green",
+    "withered brown",
+    "black"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "High judge of trespassers, who sentences each one with a burning silver leaf brand",
+   "wears": "tall silver mask-crown, black open judge's robe",
+   "colours": [
+    "moon silver",
+    "black",
+    "deep forest"
+   ]
+  },
+  {
+   "id": "paladin-normal-a",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "Oath-warden whose sunlit shield soaks up blows and heals those beside him",
+   "wears": "gold-trimmed breastplate, white tabard, bare arms",
+   "colours": [
+    "birch white",
+    "autumn gold",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "paladin-normal-b",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "thick",
+   "enemy": "Blossom knight whose flowering mace crushes foes and scatters healing petals over allies",
+   "wears": "engraved green half plate, petal-edged skirt",
+   "colours": [
+    "leaf green",
+    "blossom pink",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "paladin-elite-a",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "athletic",
+   "enemy": "Banner-knight who fights with a bladed standard and lifts the whole line beneath it",
+   "wears": "silver cuirass, long green-gold sash, thigh plates",
+   "colours": [
+    "moon silver",
+    "deep forest",
+    "autumn gold"
+   ]
+  },
+  {
+   "id": "paladin-elite-b",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "bara",
+   "enemy": "Night-vigil knight whose moonlit warhammer mends his comrades each time it strikes",
+   "wears": "dark blue plate, open sides, silver hood",
+   "colours": [
+    "midnight blue",
+    "moon silver",
+    "pale yellow"
+   ]
+  },
+  {
+   "id": "paladin-boss-a",
+   "member": "wardens",
+   "sex": "man",
+   "people": "elf",
+   "body": "bara",
+   "enemy": "Knight of the First Tree, whose living-wood armour blooms and heals all around him",
+   "wears": "sculpted living-wood plate, blooming branch crest",
+   "colours": [
+    "honey brown",
+    "leaf green",
+    "white"
+   ]
+  },
+  {
+   "id": "paladin-boss-b",
+   "member": "wardens",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "White Lady of the wardens, unbreakable behind her radiant longsword and swan-wing shield",
+   "wears": "swan-winged helm, white enamel armour, bare thighs",
+   "colours": [
+    "birch white",
+    "moon silver",
+    "autumn gold"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "lean",
+   "enemy": "Beast-caller who whistles his tufted grey lynx onto the throat of any straggler",
+   "wears": "spotted fur collar, bare chest, leather leggings",
+   "colours": [
+    "lynx grey",
+    "leaf green",
+    "tan"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "thick",
+   "enemy": "Boar-keeper who taps her crook and sends a bristling tusked boar charging",
+   "wears": "rough hide bustier, short skirt, muddy boots",
+   "colours": [
+    "dark brown",
+    "moss green",
+    "ivory"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Owl-mistress who raises her gloved arm and drops two great white owls on faces",
+   "wears": "white feather bodice, long falconer's glove",
+   "colours": [
+    "birch white",
+    "amber",
+    "night blue"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "bear",
+   "enemy": "Bear-friend who fights shoulder to shoulder with a huge armoured brown bear",
+   "wears": "broad leather harness, claw necklace, green kilt",
+   "colours": [
+    "bear brown",
+    "deep forest",
+    "bronze"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "druids and sages",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Lady of the white stag, whose giant silver-antlered beast scatters whole lines of soldiers",
+   "wears": "ivy-draped white gown, silver antler circlet",
+   "colours": [
+    "birch white",
+    "moon silver",
+    "ivy green"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "druids and sages",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "Serpent-lord who commands an enormous emerald forest snake to coil, crush and bite",
+   "wears": "shed-snakeskin sash, bare chest, gold armlets",
+   "colours": [
+    "emerald",
+    "autumn gold",
+    "black"
+   ]
+  }
+ ],
+ "read": true
+}

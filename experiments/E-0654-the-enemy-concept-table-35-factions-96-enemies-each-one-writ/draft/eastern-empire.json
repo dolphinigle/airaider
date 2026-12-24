@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Berserker",
+   "Drilled palace troops hold ranks; nobody here fights in a naked rage"
+  ],
+  "Ranged": [
+   "Thrower",
+   "Guards shoot, and the alchemists already throw the firepots"
+  ],
+  "Magic": [
+   "Frontline Mage",
+   "Palace scholars cast from behind the guard, who carry the blades"
+  ],
+  "Spirit": [
+   "Animal Master",
+   "The palace keeps soldiers and scholars, not fighting animals"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Gate guard who plants a tall crimson shield and stabs past it with a short spear",
+   "wears": "crimson lacquered lamellar, black trousers, iron helmet",
+   "colours": [
+    "crimson",
+    "black",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "palace guard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Corridor guard who blocks narrow halls with a round tiger-faced shield and a sabre",
+   "wears": "short black lamellar, ivory wrap skirt, tall boots",
+   "colours": [
+    "black",
+    "ivory",
+    "tiger orange"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "bara",
+   "enemy": "Treasury door guard who catches weapons in a heavy three-pronged fork and shoves attackers back",
+   "wears": "sleeveless jade-green lamellar, bare arms, gold sash",
+   "colours": [
+    "jade",
+    "gold",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "palace guard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "The Empress's parasol bearer, who turns blows aside with a great iron-ribbed parasol",
+   "wears": "high-slit crimson silk dress, gold shoulder guards",
+   "colours": [
+    "crimson",
+    "gold",
+    "ivory"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "bear",
+   "enemy": "Giant Captain of the Vermilion Gate, fighting behind a bronze-studded shield big as a door",
+   "wears": "massive vermilion lamellar, lion-faced belt, black cape",
+   "colours": [
+    "vermilion",
+    "bronze",
+    "black"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "palace guard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "voluptuous",
+   "enemy": "Lady Commander of the inner palace, unmoved behind a carved jade shield and straight sword",
+   "wears": "fitted gold lamellar bodice, slit ivory silk skirts",
+   "colours": [
+    "gold",
+    "jade",
+    "ivory"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "musclegut",
+   "enemy": "Guard axeman who fells armoured men with slow swings of a long-handled axe",
+   "wears": "open black lamellar vest, crimson trousers",
+   "colours": [
+    "black",
+    "crimson",
+    "steel"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "palace guard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "thick",
+   "enemy": "Guardswoman who breaks cavalry charges with wide cuts of a man-high two-handed sabre",
+   "wears": "crimson lamellar corset, bare shoulders, black trousers",
+   "colours": [
+    "crimson",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Hooded palace executioner who ends fights with one stroke of a broad beheading sword",
+   "wears": "black hood, bare chest, crimson waist sash, trousers",
+   "colours": [
+    "black",
+    "blood red",
+    "steel"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "palace guard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Keeper of the alarm bell, who swings its long bronze-capped striking beam at intruders",
+   "wears": "ivory chest wrap, rolled jade trousers, rope belt",
+   "colours": [
+    "jade",
+    "bronze",
+    "ivory"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "bara",
+   "enemy": "The Empress's undefeated champion, crushing shields with two huge golden melon-headed maces",
+   "wears": "one-shouldered gold lamellar, bare chest, crimson kilt",
+   "colours": [
+    "gold",
+    "crimson",
+    "black"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "palace guard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Famous one-eyed general whose enormous crescent glaive cuts down whole ranks in slow sweeps",
+   "wears": "black and jade lamellar, plumed helmet, thigh armour",
+   "colours": [
+    "black",
+    "jade",
+    "silver"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "shadow agents",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Masked palace assassin who darts in low and stabs quickly with two short daggers",
+   "wears": "sleeveless black wraps, lower-face mask, crimson sash",
+   "colours": [
+    "black",
+    "crimson",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "shadow agents",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Spy dressed as a chambermaid who stabs with long steel hairpins from her loosened hair",
+   "wears": "short jade maid's dress, half veil, slippers",
+   "colours": [
+    "jade",
+    "ivory",
+    "black"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "shadow agents",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Ceiling-climbing assassin who drops onto his target and rips with iron climbing claws",
+   "wears": "red demon half-mask, bare torso, black leggings",
+   "colours": [
+    "black",
+    "dark red",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "alchemists and physicians",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Court poisoner who slashes swiftly with long golden nail guards dripping green venom",
+   "wears": "backless black silk dress, gold collar",
+   "colours": [
+    "black",
+    "gold",
+    "venom green"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "shadow agents",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "mature",
+   "enemy": "The Empress's silver-haired spymaster, striking with a needle-thin sword hidden inside a rolled scroll",
+   "wears": "open charcoal silk robe, silver half-mask",
+   "colours": [
+    "charcoal",
+    "silver",
+    "crimson"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "shadow agents",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "The Nightingale, most feared assassin in the empire, who cuts throats with paired steel fans",
+   "wears": "feathered black mask, crimson silk bodice, leg wraps",
+   "colours": [
+    "crimson",
+    "black",
+    "steel"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Drilled spearman of the palace ranks who thrusts and guards in steady, practised rhythm",
+   "wears": "crimson lamellar, ivory trousers, red-tasselled helmet",
+   "colours": [
+    "crimson",
+    "ivory",
+    "black"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "palace guard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Courtyard guardswoman who parries with her scabbard and cuts back with a curved sabre",
+   "wears": "jade lamellar over short black dress",
+   "colours": [
+    "jade",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "bara",
+   "enemy": "Scarred drill master who hooks, chops and thrusts with a crescent-bladed halberd",
+   "wears": "black lamellar skirt, bare chest, crimson headband",
+   "colours": [
+    "black",
+    "crimson",
+    "bronze"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "palace guard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Fencing instructor of the officers, who duels with a tasselled straight sword and exact footwork",
+   "wears": "ivory split-sided fencing robe, gold bracers",
+   "colours": [
+    "ivory",
+    "gold",
+    "crimson"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "The Crown Prince, leading his guards from the front with a gold-bladed long spear",
+   "wears": "open gold lamellar, crimson cape, small crown",
+   "colours": [
+    "gold",
+    "crimson",
+    "ivory"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "palace guard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Commoner champion of the imperial sword examinations, unbeaten with a matched pair of sabres",
+   "wears": "plain black half-lamellar, bare midriff, red sash",
+   "colours": [
+    "black",
+    "red",
+    "tan"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Wall guard who spans a heavy crossbow with his foot and shoots one piercing bolt",
+   "wears": "sleeveless crimson lamellar, black leg guards",
+   "colours": [
+    "crimson",
+    "black",
+    "wood brown"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "palace guard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Tower archer who kneels, draws a tall longbow fully and waits for the clean shot",
+   "wears": "one-sleeved ivory robe, black chest guard",
+   "colours": [
+    "ivory",
+    "black",
+    "jade"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "shadow agents",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Masked shadow agent who lies motionless, then fires a single ball from a long matchlock",
+   "wears": "charcoal hooded cloak, black mask, bare arms",
+   "colours": [
+    "charcoal",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "alchemists and physicians",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "thick",
+   "enemy": "Powder alchemist whose stout bow sends one rocket-tipped arrow that bursts inside armour",
+   "wears": "scorched leather corset, crimson trousers, goggles",
+   "colours": [
+    "crimson",
+    "soot black",
+    "copper"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "bara",
+   "enemy": "The imperial archery master, who alone can draw a black iron bow taller than himself",
+   "wears": "black robe off one shoulder, gold bracer",
+   "colours": [
+    "black",
+    "gold",
+    "crimson"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "palace guard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Lady of the Watchtower, infamous for killing captains with single bolts from a jade crossbow",
+   "wears": "high-collared jade dress, slit skirt, fur mantle",
+   "colours": [
+    "jade",
+    "white",
+    "gold"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Guard crossbowman who works the lever of a repeating crossbow in a steady stream",
+   "wears": "black lamellar vest, crimson sleeves, flat helmet",
+   "colours": [
+    "black",
+    "crimson",
+    "wood brown"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "palace guard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Garden patrol archer who looses arrow after arrow from a short horn bow",
+   "wears": "jade halter tunic, hip quiver, black shorts",
+   "colours": [
+    "jade",
+    "black",
+    "horn yellow"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Guard gunner who fires a three-barrelled hand gun, turning each barrel to the match",
+   "wears": "open crimson officer's coat, black trousers",
+   "colours": [
+    "crimson",
+    "gunmetal",
+    "gold"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "alchemists and physicians",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Palace physician who shoots volleys of drugged needles from spring tubes on both wrists",
+   "wears": "short ivory physician's robe, jade sash",
+   "colours": [
+    "ivory",
+    "jade",
+    "silver"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "mature",
+   "enemy": "Grizzled Captain of Crossbows, cranking endless bolts from a great repeating crossbow propped on his pavise",
+   "wears": "black lamellar open at the chest, crimson half-cape, gold-buckled bolt belts",
+   "colours": [
+    "black",
+    "gold",
+    "crimson"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "palace guard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "voluptuous",
+   "enemy": "The Second Princess, a famed archer who looses three gilded arrows with every draw",
+   "wears": "gold-trimmed crimson riding dress, open back",
+   "colours": [
+    "crimson",
+    "gold",
+    "white"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "alchemists and physicians",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Sweating furnace worker of the imperial laboratory who lobs lit clay firepots",
+   "wears": "leather apron over bare chest, black trousers",
+   "colours": [
+    "leather brown",
+    "black",
+    "flame orange"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "alchemists and physicians",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Palace herbalist who tosses paper packets of blinding powder from her medicine box",
+   "wears": "sleeveless jade dress, cloth mouth cover",
+   "colours": [
+    "jade",
+    "ivory",
+    "mustard"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "alchemists and physicians",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Army surgeon who doses comrades with red strength elixir and flings acid at foes",
+   "wears": "ivory coat, bare chest, vial bandolier",
+   "colours": [
+    "ivory",
+    "elixir red",
+    "black"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "alchemists and physicians",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Imperial tea mistress who pours arcs of boiling poison from a very long-spouted kettle",
+   "wears": "fitted black silk dress, jade apron",
+   "colours": [
+    "black",
+    "jade",
+    "copper"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "alchemists and physicians",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "bara",
+   "enemy": "The Grand Alchemist, silver-veined from his own immortality elixirs, who hurls globes of boiling quicksilver",
+   "wears": "open black and silver robe, gourd belt",
+   "colours": [
+    "black",
+    "quicksilver",
+    "crimson"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "alchemists and physicians",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "voluptuous",
+   "enemy": "Lady of the Cinnabar Furnace, a celebrated beauty who scatters explosive red elixir pearls",
+   "wears": "sheer-sleeved cinnabar gown, pearl strands, gold belt",
+   "colours": [
+    "cinnabar red",
+    "gold",
+    "pearl"
+   ]
+  },
+  {
+   "id": "artillerist-normal-a",
+   "member": "alchemists and physicians",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "musclegut",
+   "enemy": "Powder maker who hugs a wooden rocket box and showers everyone with fire arrows",
+   "wears": "soot-stained ivory vest, crimson trousers",
+   "colours": [
+    "ivory",
+    "crimson",
+    "soot black"
+   ]
+  },
+  {
+   "id": "artillerist-normal-b",
+   "member": "alchemists and physicians",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Fire-lance tester who sweeps the squad with sparks and flame from a bamboo tube",
+   "wears": "leather chest band, jade trousers, long gloves",
+   "colours": [
+    "jade",
+    "leather brown",
+    "flame orange"
+   ]
+  },
+  {
+   "id": "artillerist-elite-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "bara",
+   "enemy": "Guard cannoneer strong enough to fire a bronze wall gun full of shot from his hip",
+   "wears": "black lamellar shoulder guards, bare torso, kilt",
+   "colours": [
+    "bronze",
+    "black",
+    "crimson"
+   ]
+  },
+  {
+   "id": "artillerist-elite-b",
+   "member": "alchemists and physicians",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Festival firework maker who drops bursting star shells on squads from a squat mortar",
+   "wears": "starry indigo halter dress, gold belt",
+   "colours": [
+    "indigo",
+    "gold",
+    "crimson"
+   ]
+  },
+  {
+   "id": "artillerist-boss-a",
+   "member": "alchemists and physicians",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "bear",
+   "enemy": "Master of the Imperial Ordnance, whose dragon-mouthed bronze cannon blasts the whole field",
+   "wears": "scorched gold-trimmed coat, bare belly, black gloves",
+   "colours": [
+    "bronze",
+    "soot black",
+    "gold"
+   ]
+  },
+  {
+   "id": "artillerist-boss-b",
+   "member": "palace guard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Siege Mistress of the palace walls, who rakes attackers with a triple-bowed great crossbow",
+   "wears": "crimson lamellar bodice, black thigh boots",
+   "colours": [
+    "crimson",
+    "black",
+    "wood brown"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "court sorcerers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Court mage who knots glowing red cords in the air to tangle legs and sword arms",
+   "wears": "loose black scholar's robe, open chest",
+   "colours": [
+    "black",
+    "cord red",
+    "ivory"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Mirror mage who catches a fighter's reflection in polished bronze and drains the strength out",
+   "wears": "strapless jade silk gown, gold armlets",
+   "colours": [
+    "jade",
+    "bronze",
+    "black"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "court sorcerers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Palace geomancer who turns a great stone compass and makes the ground drag at feet",
+   "wears": "ochre robe tied at waist, bare torso",
+   "colours": [
+    "ochre",
+    "black",
+    "jade"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Blind court musician whose low zither notes turn limbs heavy and eyelids heavier",
+   "wears": "off-shoulder ivory robe, black eye ribbon",
+   "colours": [
+    "ivory",
+    "black",
+    "plum"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "court sorcerers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "mature",
+   "enemy": "The Grand Censor, who strikes out names with red ink and leaves their owners feeble",
+   "wears": "black court robe, winged official's hat",
+   "colours": [
+    "black",
+    "ink red",
+    "ivory"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "voluptuous",
+   "enemy": "The Dowager Empress, who stamps a jade seal on the air and forces squads to kneel",
+   "wears": "low-cut black and gold gown, phoenix crown",
+   "colours": [
+    "black",
+    "gold",
+    "jade"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "court sorcerers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Court gong mage whose every strike rolls a wave of thunder over the squad",
+   "wears": "sleeveless crimson robe, gold sash",
+   "colours": [
+    "crimson",
+    "brass",
+    "storm blue"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Fan mage who sweeps a broad feathered fan and sends cutting wind across the field",
+   "wears": "light ivory dress, bare shoulders, jade ribbons",
+   "colours": [
+    "ivory",
+    "jade",
+    "sky blue"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "court sorcerers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "bara",
+   "enemy": "Imperial rainmaker who raises a jade tablet and brings hail hammering down on everyone",
+   "wears": "rain-soaked open blue robe, straw rain cape",
+   "colours": [
+    "deep blue",
+    "jade",
+    "straw"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Lantern sorceress who floats dozens of paper lanterns overhead and bursts them into fire",
+   "wears": "crimson halter dress, gold hair ornaments",
+   "colours": [
+    "crimson",
+    "lantern orange",
+    "gold"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "court sorcerers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "mature",
+   "enemy": "The Grand Astronomer, who spins a bronze armillary sphere and pulls falling stars onto armies",
+   "wears": "midnight robe with silver stars, bare chest",
+   "colours": [
+    "midnight blue",
+    "silver",
+    "bronze"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "The Empress herself, whose raised sceptre pours sheets of golden fire over the whole company",
+   "wears": "regal crimson silk gown, bare shoulders, tall crown",
+   "colours": [
+    "imperial crimson",
+    "imperial gold",
+    "black"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "court sorcerers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Scholar-mage who writes one burning character with his brush and drives it through a target",
+   "wears": "ivory scholar's robe, black cap, crimson sash",
+   "colours": [
+    "ivory",
+    "black",
+    "ember red"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Ice-cellar mage who draws a long frost spear out of a porcelain vase and hurls it",
+   "wears": "pale blue wrap dress, white fur collar",
+   "colours": [
+    "pale blue",
+    "white",
+    "porcelain blue"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "court sorcerers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Court duelling mage who sends a single flying sword at one foe with two pointed fingers",
+   "wears": "jade robe off both shoulders, black trousers",
+   "colours": [
+    "jade",
+    "silver",
+    "black"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "voluptuous",
+   "enemy": "Noon sorceress who gathers sunlight in a huge round mirror and burns one victim through",
+   "wears": "gold silk wrap top, slit ivory skirt",
+   "colours": [
+    "gold",
+    "ivory",
+    "sun yellow"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "court sorcerers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "bara",
+   "enemy": "The Minister of Thunder, who calls one colossal lightning bolt down through his bronze rod",
+   "wears": "purple court robe stripped to waist, gold belt",
+   "colours": [
+    "purple",
+    "bronze",
+    "lightning white"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "The Moon Consort, who hardens moonlight around her crescent staff into one deadly silver lance",
+   "wears": "sheer-sleeved silver gown, bare back, moon headdress",
+   "colours": [
+    "silver",
+    "midnight blue",
+    "ivory"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "court sorcerers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Court painter who shakes open his scroll and lets wet ink tigers leap out fighting",
+   "wears": "ink-splashed ivory robe, rolled sleeves",
+   "colours": [
+    "ivory",
+    "ink black",
+    "crimson"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Paper mage who folds sheets into sharp-winged cranes and sends the flock to slice foes",
+   "wears": "crimson sleeveless dress, paper-crane hairpins",
+   "colours": [
+    "crimson",
+    "paper white",
+    "gold"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "court sorcerers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Master of the palace shadow theatre, whose leather puppets cast man-sized fighting shadow warriors",
+   "wears": "black open vest, patterned crimson trousers",
+   "colours": [
+    "black",
+    "amber",
+    "crimson"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Incense sorceress who shapes smoke from her swinging censer into great biting serpents",
+   "wears": "plum silk bodice, low jade skirt, bangles",
+   "colours": [
+    "plum",
+    "jade",
+    "smoke grey"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "court sorcerers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "mature",
+   "enemy": "Keeper of the Tiger Tally, whose bronze token calls up ranks of phantom golden soldiers",
+   "wears": "heavy crimson general's robe, black sash",
+   "colours": [
+    "crimson",
+    "ghostly gold",
+    "bronze"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "voluptuous",
+   "enemy": "The Mistress of Embroidery, whose stitched phoenixes tear free of her robe and attack",
+   "wears": "trailing black robe, embroidered phoenixes, crimson bodice",
+   "colours": [
+    "black",
+    "phoenix orange",
+    "gold"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "court sorcerers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Warding scholar who slaps paper charms onto the guards' armour to turn away blows",
+   "wears": "jade scholar's robe, open collar, charm satchel",
+   "colours": [
+    "jade",
+    "paper yellow",
+    "vermilion"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Palace lantern bearer whose soft green lamplight wraps nearby guards in protective shells",
+   "wears": "ivory silk dress, side slits, jade belt",
+   "colours": [
+    "ivory",
+    "jade",
+    "soft green"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "court sorcerers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "bara",
+   "enemy": "Court ritualist who strikes a rack of bronze chimes, raising ringing shields around allies",
+   "wears": "crimson ceremonial skirt, wide gold collar, bare chest",
+   "colours": [
+    "crimson",
+    "bronze",
+    "gold"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Court flautist whose quick jade flute melodies make the guards strike and step faster",
+   "wears": "pale pink silk halter dress, floating sleeves",
+   "colours": [
+    "pale pink",
+    "jade",
+    "gold"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "alchemists and physicians",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "The Empress's Chief Physician, whose floating golden needles mend and strengthen his whole escort",
+   "wears": "white silk robe, open front, gold trim",
+   "colours": [
+    "white",
+    "gold",
+    "jade"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "thick",
+   "enemy": "The Lady Chancellor, who unrolls imperial edicts whose glowing letters armour every guard",
+   "wears": "fitted crimson court dress, black official's hat",
+   "colours": [
+    "crimson",
+    "black",
+    "glowing gold"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "court sorcerers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Brazier mage who burns slips bearing enemies' names and sets their owners smouldering",
+   "wears": "ash-grey robe off one shoulder, black trousers",
+   "colours": [
+    "ash grey",
+    "black",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Court fortune-teller who shakes a cup of sticks and marks someone with the unlucky one",
+   "wears": "short vermilion dress, black shawl, coin belt",
+   "colours": [
+    "vermilion",
+    "black",
+    "bamboo yellow"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "alchemists and physicians",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Pale curse physician who pushes long needles into wax figures to wound distant enemies",
+   "wears": "black physician's coat, bare chest, needle roll",
+   "colours": [
+    "black",
+    "wax yellow",
+    "crimson"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Court witch whose black lantern releases blue flames that cling to whoever she marks",
+   "wears": "deep-cut indigo dress, black lace veil",
+   "colours": [
+    "indigo",
+    "ghost blue",
+    "black"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "court sorcerers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "bara",
+   "enemy": "The Court Exorcist in a four-eyed golden mask, burning cursed marks with his torch-headed staff",
+   "wears": "four-eyed mask, bearskin mantle, crimson kilt",
+   "colours": [
+    "gold",
+    "crimson",
+    "bear brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "court sorcerers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "voluptuous",
+   "enemy": "The Imperial Oracle, who cracks tortoise shells over fire and splits enemies with burning cracks",
+   "wears": "bone-white wrap gown, shell necklaces, bare shoulders",
+   "colours": [
+    "bone white",
+    "tortoise brown",
+    "ember red"
+   ]
+  },
+  {
+   "id": "paladin-normal-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Standard-bearer who holds the line with a banner-spear and restores the guards' courage",
+   "wears": "crimson lamellar, gold sash, bare arms",
+   "colours": [
+    "crimson",
+    "gold",
+    "black"
+   ]
+  },
+  {
+   "id": "paladin-normal-b",
+   "member": "alchemists and physicians",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "thick",
+   "enemy": "Armoured field physician who shields the wounded and heals them from a medicine gourd",
+   "wears": "ivory lamellar, jade skirt, gourd harness",
+   "colours": [
+    "ivory",
+    "jade",
+    "gourd brown"
+   ]
+  },
+  {
+   "id": "paladin-elite-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "bara",
+   "enemy": "Oath-bound shrine guard whose jade-headed mace breaks foes and closes his comrades' wounds",
+   "wears": "jade lamellar, prayer beads, open-sided black robe",
+   "colours": [
+    "jade",
+    "black",
+    "gold"
+   ]
+  },
+  {
+   "id": "paladin-elite-b",
+   "member": "palace guard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Mirror-armoured guard whose shining breast disc heals allies while her broad sabre holds attackers",
+   "wears": "silver mirror-disc armour, crimson split skirt",
+   "colours": [
+    "silver",
+    "crimson",
+    "white"
+   ]
+  },
+  {
+   "id": "paladin-boss-a",
+   "member": "palace guard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "mature",
+   "enemy": "The long-bearded Old Marshal, whose glowing jade-bladed greatsword mends every soldier fighting beside him",
+   "wears": "battered black and gold lamellar, jade cape",
+   "colours": [
+    "black",
+    "gold",
+    "glowing jade"
+   ]
+  },
+  {
+   "id": "paladin-boss-b",
+   "member": "palace guard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "The Princess-General, who anchors the army with a white spear shedding healing light",
+   "wears": "white lamellar bodice, gold tassets, pheasant plumes",
+   "colours": [
+    "white",
+    "gold",
+    "crimson"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "fist adepts",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Academy boxer who closes in with rapid straight punches and breathes his bruises away",
+   "wears": "bare chest, black trousers, crimson sash",
+   "colours": [
+    "black",
+    "crimson",
+    "ivory"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "fist adepts",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Academy adept who slips past blades and answers with open palms and elbow strikes",
+   "wears": "ivory chest wrap, loose jade trousers",
+   "colours": [
+    "ivory",
+    "jade",
+    "black"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "fist adepts",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "musclegut",
+   "enemy": "Iron-body adept who lets swords bounce off his hardened belly, then hammers with both fists",
+   "wears": "crimson loose trousers, iron arm rings",
+   "colours": [
+    "crimson",
+    "iron grey",
+    "tan"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "alchemists and physicians",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Bone-setter physician who numbs limbs with fingertip jabs and presses her own wounds closed",
+   "wears": "sleeveless ivory dress, slit sides, jade cord",
+   "colours": [
+    "ivory",
+    "jade",
+    "ink black"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "fist adepts",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "bara",
+   "enemy": "White-haired Grandmaster of the imperial academy, whose glowing palms crack armour and heal his body",
+   "wears": "black robe tied at waist, gold sash",
+   "colours": [
+    "black",
+    "gold",
+    "white"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "fist adepts",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Undefeated champion of the Empress's tournament, feared for whirling kicks faster than sight",
+   "wears": "crimson cropped top, short split skirt, champion's belt",
+   "colours": [
+    "crimson",
+    "gold",
+    "black"
+   ]
+  }
+ ],
+ "read": true
+}

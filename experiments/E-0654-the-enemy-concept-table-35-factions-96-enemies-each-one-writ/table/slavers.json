@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "A collared orc who holds the front rank behind a door-sized iron-bound shield.",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Moss-green skin, broad flat nose, heavy jaw with two blunt tusks, black topknot, dark brown eyes, old whip scars across the shoulders",
+  "expression": "grim, jaw set",
+  "clothes": "Thick iron collar, one dented iron shoulder plate on a rope-tan strap, brown leather loincloth, rope-wrapped shins, bare feet",
+  "weapon": "door-sized wooden shield bound in iron",
+  "colours": [
+   "iron",
+   "rope tan",
+   "moss green"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "A caravan guard who braces a plank pavise and shoves rescuers back with a cudgel.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "thick",
+  "look": "Round strong face, ruddy fair skin, freckled nose, thick chestnut braid over one shoulder, hazel eyes, a split eyebrow",
+  "expression": "bored contempt",
+  "clothes": "Oxblood leather coat belted tight and open at the thigh, low-laced brown bodice, iron kettle hat, tall brown boots",
+  "weapon": "tall plank pavise and a short wooden cudgel",
+  "colours": [
+   "oxblood",
+   "iron",
+   "brown"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "An arena shieldwoman who traps blades in her notched round shield and slams back.",
+  "member": "warrior thralls",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "athletic",
+  "look": "Pale skin, square jaw, cropped white-blond hair, ice-blue eyes, a long scar from cheekbone to chin, hard muscled stomach",
+  "expression": "steady, daring stare",
+  "clothes": "Brass half-helm, plated brass sleeve on the shield arm, faded blue chest band, rope-tan leather kilt, strapped sandals, thin iron collar",
+  "weapon": "round shield with blade-catching notches, short iron mace",
+  "colours": [
+   "brass",
+   "rope tan",
+   "faded blue"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "A pen gatekeeper who catches weapons in the heavy chains wound around his scaled forearms.",
+  "member": "takers",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "hunk",
+  "look": "Copper-scaled dragon head with a blunt snout, two matching swept-back dragon horns, pale gold slit eyes, smooth copper chest, thick tail",
+  "expression": "cold, unmoved glare",
+  "clothes": "Sleeveless black leather coat open over a bare scaled chest, iron ring of big keys at the belt, black trousers, heavy boots",
+  "weapon": "heavy iron chains wound around both forearms",
+  "colours": [
+   "black",
+   "iron",
+   "copper"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "A fortress mistress in black plate who walks through blows and shackles whoever tires first.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "voluptuous",
+  "look": "Deep brown skin, high cheekbones, full dark lips, black hair in tight rows gathered into a high crown, amber eyes",
+  "expression": "regal, patient scorn",
+  "clothes": "Fitted black plate armour shaped to her figure and edged in brass, oxblood half-cape from one shoulder, bareheaded, brass gorget",
+  "weapon": "flanged black mace and heavy brass-trimmed shackles on a chain",
+  "colours": [
+   "black",
+   "oxblood",
+   "brass"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "A famed minotaur of the great pit who fights behind a torn-off iron arena gate.",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "minotaur",
+  "body": "bara",
+  "look": "Towering, bull's head with dark brown fur, wide curved horns, torn left ear, red-brown eyes, huge scarred chest, hooves",
+  "expression": "snorting, lowered fury",
+  "clothes": "Spiked iron collar, brass caps on both horn tips, dark brown leather war kilt with iron studs, broad brass-buckled belt",
+  "weapon": "barred iron arena gate carried as a shield",
+  "colours": [
+   "iron",
+   "brass",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "rogue-normal-a",
+  "who": "An alley snatcher who darts in with a leather cosh and a sack for heads.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Light tan human skin, ginger cat ears and striped ginger tail, choppy ginger bob, green slit-pupilled eyes, narrow pointed face",
+  "expression": "sharp, hungry focus",
+  "clothes": "Cropped black leather jacket over a rope-tan chest band, tight black leather shorts, coil of cord at the hip, soft black boots",
+  "weapon": "leather cosh and an open burlap sack",
+  "colours": [
+   "black",
+   "rope tan",
+   "ginger"
+  ]
+ },
+ {
+  "id": "rogue-normal-b",
+  "who": "A goblin ankle-snapper who scurries under guards and clicks iron shackles onto legs.",
+  "member": "takers",
+  "sex": "man",
+  "people": "goblin",
+  "body": "lean",
+  "look": "Small wiry grown goblin, sickly green wrinkled skin, hooked nose, big ragged ears, bald spotted head, yellow eyes, grey chin tuft",
+  "expression": "gleeful crooked grin",
+  "clothes": "Patched brown vest over a bare chest, oversized leather belt hung all round with iron shackles, rolled brown breeches, bare feet",
+  "weapon": "open iron leg shackles in each hand",
+  "colours": [
+   "iron",
+   "sickly green",
+   "brown"
+  ]
+ },
+ {
+  "id": "rogue-elite-a",
+  "who": "A handsome tavern lure who charms his marks close, then strikes with a drugged stiletto.",
+  "member": "takers",
+  "sex": "man",
+  "people": "elf",
+  "body": "slender",
+  "look": "Fine-boned face, smooth fair skin, pointed ears, loose honey-gold hair to the collarbone, warm brown eyes, small mole under one eye",
+  "expression": "smouldering, predatory gaze",
+  "clothes": "Cream silk shirt open to the waist, slim oxblood coat with gold buttons, tight dark oxblood breeches, polished shoes, gold earring",
+  "weapon": "slim gold-hilted stiletto with a wet, drugged tip",
+  "colours": [
+   "oxblood",
+   "cream",
+   "gold"
+  ]
+ },
+ {
+  "id": "rogue-elite-b",
+  "who": "An arena knife-dancer who spins past guards with two curved knives on wrist chains.",
+  "member": "warrior thralls",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Smooth golden skin, oval face, long black hair in a high swinging ponytail, dark eyes lined in crimson, bare toned midriff",
+  "expression": "cool, sidelong concentration",
+  "clothes": "Slim iron collar, brass scale top leaving the midriff bare, crimson skirt split to both hips, brass anklets, bare feet",
+  "weapon": "two curved knives on thin iron wrist chains",
+  "colours": [
+   "brass",
+   "crimson",
+   "iron"
+  ]
+ },
+ {
+  "id": "rogue-boss-a",
+  "who": "A notorious kidnapper of lords who strikes from behind with silk cord and needle dagger.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Porcelain skin, heart-shaped face, plum-painted lips, dark wine-coloured curls under the hood, grey eyes, a thin beauty scar on the chin",
+  "expression": "silken, knowing menace",
+  "clothes": "Black velvet hood and short cape, plum corset with silver clasps, black silk shorts, black thigh boots, long black gloves",
+  "weapon": "plum silk strangling cord and a silver needle dagger",
+  "colours": [
+   "black",
+   "plum",
+   "silver"
+  ]
+ },
+ {
+  "id": "rogue-boss-b",
+  "who": "The chief of the night snatchers, who rushes from the dark with hooked iron knuckle-claws.",
+  "member": "takers",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "lean",
+  "look": "Black-furred wolf head with a long narrow muzzle, burning orange eyes, one ear notched twice, rangy furred body, thin brush tail",
+  "expression": "silent, bared fangs",
+  "clothes": "Black leather harness across a bare furred chest, sooty charcoal wraps on arms and shins, ragged charcoal scarf, close black trousers",
+  "weapon": "hooked iron knuckle-claws on both fists",
+  "colours": [
+   "black",
+   "charcoal",
+   "iron"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "who": "A road taker who beats foes down with a studded club, manacles ready in hand.",
+  "member": "takers",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Tanned skin, square stubbled jaw, broken nose, short dark brown hair, blue eyes, dark chest hair on a hard chest",
+  "expression": "smug, sizing-up stare",
+  "clothes": "Oxblood leather coat hanging open over a bare chest, wide black belt with iron buckle, black leather trousers, muddy black boots",
+  "weapon": "iron-studded wooden club and a pair of open manacles",
+  "colours": [
+   "oxblood",
+   "iron",
+   "black"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "who": "A collared orc swordswoman who fights steadily with chipped short sword and small round shield.",
+  "member": "warrior thralls",
+  "sex": "woman",
+  "people": "orc",
+  "body": "athletic",
+  "look": "Olive-green skin, strong handsome face, small lower tusks, black hair shaved at the sides and braided on top, yellow-brown eyes",
+  "expression": "wary, level stare",
+  "clothes": "Iron collar, battered iron half-breastplate over a rope-tan chest wrap, skirt of hanging leather straps, one leather greave, worn sandals",
+  "weapon": "chipped short sword and small round iron shield",
+  "colours": [
+   "iron",
+   "olive",
+   "rope tan"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "who": "A raid captain who tangles sword arms with a short whip and finishes with her cutlass.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "curvy",
+  "look": "Warm bronze human skin, two matching emerald dragon horns, emerald-scaled tail, long wavy black hair, bright green slit eyes, sharp nose",
+  "expression": "commanding, raised eyebrow",
+  "clothes": "Long black coat with two rows of brass buttons, thrown open over a low black leather bodice, short leather breeches, cuffed boots",
+  "weapon": "short black whip and a brass-hilted cutlass",
+  "colours": [
+   "black",
+   "brass",
+   "emerald"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "who": "An arena favourite who snares with a weighted net and stabs with a long trident.",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Rich dark brown skin, strong clean-shaven face, close-cropped black hair, light brown eyes, oiled muscles, teal paint stripe across the nose",
+  "expression": "proud, playing the crowd",
+  "clothes": "Segmented brass guard on one shoulder, wide rope-tan leather belt with brass plates, teal loincloth, slim iron collar, laced sandals",
+  "weapon": "long brass trident and a weighted rope net",
+  "colours": [
+   "brass",
+   "rope tan",
+   "teal"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "who": "An unbeaten champion in a gilded collar who fights with longsword and hooked shield.",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Huge, fair weathered skin, long golden mane and short braided beard, steel-grey eyes, a row of tally scars across the chest",
+  "expression": "calm, crushing confidence",
+  "clothes": "Heavy gilded collar, bare chest, oxblood war kilt with an iron-plated belt, brass greaves, one leather bracer edged in gold",
+  "weapon": "longsword and iron shield with a hooked rim",
+  "colours": [
+   "gold",
+   "oxblood",
+   "iron"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "who": "An auction mistress who fights with a slim sabre and a long brass-headed gavel.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Pale ivory skin, long elegant face, black hair in a smooth knot held by a brass pin, narrow black eyes, dark red lips",
+  "expression": "cool, appraising disdain",
+  "clothes": "High-collared oxblood coat dress with brass fastenings, slit high on one leg, long black gloves, black stockings, heeled black boots",
+  "weapon": "slim sabre and a long-handled brass-headed gavel",
+  "colours": [
+   "oxblood",
+   "black",
+   "brass"
+  ]
+ },
+ {
+  "id": "berserker-normal-a",
+  "who": "A collared wolfkin let off his chain who hacks wildly with two butcher's cleavers.",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "hunk",
+  "look": "Russet-furred wolf head with cream throat, shaggy mane, wild yellow eyes, chipped fang, heavy furred chest and shoulders, bushy tail",
+  "expression": "howling, foam-flecked rage",
+  "clothes": "Iron collar with a length of broken chain trailing behind, ragged rope-tan loincloth tied with cord, nothing else",
+  "weapon": "two broad iron butcher's cleavers",
+  "colours": [
+   "iron",
+   "russet",
+   "rope tan"
+  ]
+ },
+ {
+  "id": "berserker-normal-b",
+  "who": "A scarred pit fighter who swings a two-handed axe and never once lifts a guard.",
+  "member": "warrior thralls",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "athletic",
+  "look": "Wind-reddened pale skin, lean hard face, tangled light brown hair to the shoulders, green eyes, crossed blade scars over arms and stomach",
+  "expression": "teeth clenched, wide-eyed",
+  "clothes": "Iron collar, tight off-white linen chest wrap, brown leather loincloth over short linen drawers, frayed linen around the wrists, bare feet",
+  "weapon": "long two-handed iron axe",
+  "colours": [
+   "iron",
+   "off-white",
+   "brown"
+  ]
+ },
+ {
+  "id": "berserker-elite-a",
+  "who": "A drunken gang bruiser who throws off his coat and swings a long spiked maul.",
+  "member": "takers",
+  "sex": "man",
+  "people": "orc",
+  "body": "musclegut",
+  "look": "Grey-green skin, flushed cheeks, one broken tusk, bald head, bristling black side-whiskers, bloodshot eyes, big hard belly over thick muscle",
+  "expression": "bellowing, bleary fury",
+  "clothes": "Two crossed rope-tan chest straps on bare skin, loose oxblood trousers belted with rope, clay flask at the hip, scuffed boots",
+  "weapon": "long-handled maul with iron spikes",
+  "colours": [
+   "oxblood",
+   "rope tan",
+   "grey green"
+  ]
+ },
+ {
+  "id": "berserker-elite-b",
+  "who": "An arena cat-woman who springs at throats with iron claws buckled over both hands.",
+  "member": "warrior thralls",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "Dark olive human skin, black cat ears and sleek black tail, wild black mane to the waist, glowing amber eyes, small fangs",
+  "expression": "hissing, eyes blazing",
+  "clothes": "Brass collar with a ring, strapped black leather top, black hip cloth hung from a brass chain belt, brass thigh ring, bare feet",
+  "weapon": "long iron claws buckled over both hands",
+  "colours": [
+   "black",
+   "brass",
+   "amber"
+  ]
+ },
+ {
+  "id": "berserker-boss-a",
+  "who": "A towering half-ogre pit killer who batters foes with iron balls chained to his wrists.",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "half-ogre",
+  "body": "bara",
+  "look": "Giant, slate-grey skin, heavy brow, rugged blunt face, short rust-red mohawk, small pale eyes, enormous arms, riveted iron plate on the scalp",
+  "expression": "roaring, veins standing out",
+  "clothes": "Riveted iron collar, wide belt of rusted chain, short hide loincloth, iron cuffs on both wrists, bare chest and feet",
+  "weapon": "two huge iron balls chained to his wrists",
+  "colours": [
+   "iron",
+   "slate grey",
+   "rust"
+  ]
+ },
+ {
+  "id": "berserker-boss-b",
+  "who": "The red-painted queen of the death pit, who charges with two saw-edged swords.",
+  "member": "warrior thralls",
+  "sex": "woman",
+  "people": "orc",
+  "body": "voluptuous",
+  "look": "Tall, dark green skin striped with blood-red paint, full lips around ivory tusks, long black dreadlocks strung with bone rings, red eyes",
+  "expression": "screaming, murderous war cry",
+  "clothes": "Spiked iron collar, crossed dark hide straps over a hide chest band, hide loincloth fringed with bone beads, bone armlets",
+  "weapon": "two long saw-edged swords",
+  "colours": [
+   "blood red",
+   "dark green",
+   "bone"
+  ]
+ },
+ {
+  "id": "sniper-normal-a",
+  "who": "A galley overseer who shoulders a stubby swivel gun and fires chain shot at fleeing legs.",
+  "member": "takers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bear",
+  "look": "Sun-reddened fair skin, wide salt-cracked face, bald crown, short blond beard, pale blue eyes, rope tattoo circling one thick hairy arm",
+  "expression": "one eye shut, scowling",
+  "clothes": "Sleeveless oxblood leather jerkin open on a hairy chest, padded tan shoulder pad, navy knee breeches, broad iron-buckled belt, bare feet",
+  "weapon": "stubby iron swivel gun loaded with chain shot",
+  "colours": [
+   "oxblood",
+   "iron",
+   "navy"
+  ]
+ },
+ {
+  "id": "sniper-normal-b",
+  "who": "A pen lookout who winds a heavy windlass crossbow and shoots whoever nears the gate.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "elf",
+  "body": "slender",
+  "look": "Cool fair skin, narrow angular face, pointed ears, straight pale blond hair falling from the hood, light blue eyes, thin lips",
+  "expression": "haughty, unblinking watch",
+  "clothes": "Short black hooded cape, rope-tan leather bodice laced at the front, bare shoulders, close black leggings, flat black boots",
+  "weapon": "heavy crossbow with an iron windlass",
+  "colours": [
+   "black",
+   "rope tan",
+   "pale blond"
+  ]
+ },
+ {
+  "id": "sniper-elite-a",
+  "who": "A harpooner who shoots barbed iron on a rope from a heavy gun and hauls back.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "athletic",
+  "look": "Dark bronze skin, broad cheekbones, short sun-bleached curls, sea-green eyes, wave tattoo down one arm, strong rope-burned hands",
+  "expression": "eager, locked-on stare",
+  "clothes": "Rope harness over an open leather vest and sea-green chest band, short tan breeches, wide belt with iron hooks, bare calves, deck shoes",
+  "weapon": "heavy harpoon gun with a coiled rope line",
+  "colours": [
+   "rope tan",
+   "iron",
+   "sea green"
+  ]
+ },
+ {
+  "id": "sniper-elite-b",
+  "who": "A collared archer shackled to an iron ball who draws a bow taller than himself.",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "elf",
+  "body": "hunk",
+  "look": "Light tan skin, pointed ears, chiselled jaw, long silver hair half tied back, dark green eyes, broad archer's shoulders and bare chest",
+  "expression": "bitter, distant calm",
+  "clothes": "Iron collar, leather quiver strap across the bare chest, torn faded green trousers, iron ankle shackle chained to an iron ball",
+  "weapon": "plain wooden longbow taller than himself",
+  "colours": [
+   "iron",
+   "faded green",
+   "silver"
+  ]
+ },
+ {
+  "id": "sniper-boss-a",
+  "who": "A famous panther-headed bounty hunter who kneels to aim a man-long steel arbalest.",
+  "member": "takers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "mature",
+  "look": "Black panther head with grey-frosted muzzle, pale yellow eyes, three claw scars across the brow, sleek black fur, powerful chest, long tail",
+  "expression": "unhurried, lethal focus",
+  "clothes": "Black leather half-cloak off one shoulder, bare furred chest, brass belt hung with manacles, black leather trousers, steel-capped knee guard",
+  "weapon": "man-long steel arbalest with spear-sized bolts",
+  "colours": [
+   "black",
+   "brass",
+   "steel grey"
+  ]
+ },
+ {
+  "id": "sniper-boss-b",
+  "who": "A one-eyed manhunt mistress who aims a huge wall gun slowly from a forked iron stand.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "wolfkin",
+  "body": "curvy",
+  "look": "Fair human skin, ash-grey wolf ears and full tail, long ash-grey hair in a loose side braid, one ice-pale eye, strong jaw",
+  "expression": "merciless, one-eyed stare",
+  "clothes": "Oxblood greatcoat with turned-back collar, black eyepatch, low-cut dark bodice, short leather shorts, knee-high iron-buckled boots",
+  "weapon": "huge iron wall gun on a forked stand",
+  "colours": [
+   "oxblood",
+   "iron",
+   "ash grey"
+  ]
+ },
+ {
+  "id": "shooter-normal-a",
+  "who": "A gang crossbow-woman who quickly looses blunt-headed bolts that stun more than they kill.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Creamy freckled skin, wide cheeky face, bouncing auburn curls tied with an oxblood kerchief, brown eyes, gap between the front teeth",
+  "expression": "cocky, chin up",
+  "clothes": "Tan leather bodice with bare shoulders, bandolier of blunt bolts, tight oxblood breeches, folded tan boots, fingerless gloves",
+  "weapon": "light crossbow loaded with a blunt-headed bolt",
+  "colours": [
+   "rope tan",
+   "oxblood",
+   "auburn"
+  ]
+ },
+ {
+  "id": "shooter-normal-b",
+  "who": "A collared bowman who shoots arrow after arrow from a short horn bow.",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "lean",
+  "look": "Warm brown skin, slim face with a short pointed beard, black hair in many thin braids, dark eyes, ochre dots along the cheekbones",
+  "expression": "tense, quick-eyed",
+  "clothes": "Iron collar, bare chest, brown leather bracer, pleated off-white linen kilt with an ochre sash, hip quiver, simple sandals",
+  "weapon": "short curved horn bow",
+  "colours": [
+   "iron",
+   "off-white",
+   "ochre"
+  ]
+ },
+ {
+  "id": "shooter-elite-a",
+  "who": "A cold-eyed taker who sprays drugged bolts from a lever-worked repeating crossbow.",
+  "member": "takers",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "lean",
+  "look": "Light golden skin, sharp cheekbones, black hair shaved at the temples with a long thin braid, cold black eyes, jade ear stud",
+  "expression": "blank, icy indifference",
+  "clothes": "Sleeveless black coat open on a lean bare chest, wide jade sash, black trousers, black-wrapped shins, brass vials on the belt",
+  "weapon": "lever-worked repeating crossbow with a brass bolt box",
+  "colours": [
+   "black",
+   "jade",
+   "brass"
+  ]
+ },
+ {
+  "id": "shooter-elite-b",
+  "who": "An orc pen overseer who whips lead balls from a short sling, one after another.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "orc",
+  "body": "athletic",
+  "look": "Blue-green skin, high-boned handsome face, short sharp tusks, black hair in one thick rope braid, bright yellow eyes, ropy muscled arms",
+  "expression": "taunting, chin lifted",
+  "clothes": "Oxblood leather halter, bare midriff, low belt with two fat pouches of lead balls, short black leather kilt, black shin guards, sandals",
+  "weapon": "short leather sling and grey lead balls",
+  "colours": [
+   "oxblood",
+   "lead grey",
+   "black"
+  ]
+ },
+ {
+  "id": "shooter-boss-a",
+  "who": "The silver-haired master of the great caravan, who duels with two double-barrelled brass pistols.",
+  "member": "takers",
+  "sex": "man",
+  "people": "Western human",
+  "body": "mature",
+  "look": "Lightly lined handsome face, fair skin, swept-back silver hair, trimmed silver beard, dark blue eyes, broad chest, signet ring on each hand",
+  "expression": "urbane, utterly smug",
+  "clothes": "Oxblood brocade coat with silver embroidery, black waistcoat open at the throat over a bare collarbone, black breeches, polished riding boots",
+  "weapon": "two double-barrelled brass flintlock pistols",
+  "colours": [
+   "oxblood",
+   "brass",
+   "silver"
+  ]
+ },
+ {
+  "id": "shooter-boss-b",
+  "who": "A celebrated arena trick-shot who looses three arrows at once from a gilded bow.",
+  "member": "warrior thralls",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Pearl-pale human skin, white cat ears and long fluffy white tail, waist-length white hair, one gold eye and one blue, painted crimson lips",
+  "expression": "dazzling, haughty showmanship",
+  "clothes": "Gilded collar, spangled brass-gold top, crimson skirt slit to both hips, white feathered armlet, gold anklets, bare feet",
+  "weapon": "gilded bow with three arrows nocked",
+  "colours": [
+   "gold",
+   "white",
+   "crimson"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "A net-man who hurls weighted nets over the squad, then wades in with a club.",
+  "member": "takers",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Sun-dark olive skin, broad face, thick black beard, shaved head, heavy brows, dark brown eyes, corded shoulders, hoop in one ear",
+  "expression": "scowling, ready to pounce",
+  "clothes": "Two folded rope nets slung over bare shoulders, black leather trousers, wide iron-buckled belt, heavy black boots, leather wrist straps",
+  "weapon": "iron-weighted rope net and a short club",
+  "colours": [
+   "rope tan",
+   "black",
+   "iron"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "A fleet road taker who whirls stone-weighted bolas and brings runners down by the legs.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "wolfkin",
+  "body": "athletic",
+  "look": "Light brown human skin, grey wolf ears and tail, shaggy grey hair cropped to the jaw, copper eyes, dust-streaked face, runner's legs",
+  "expression": "thrilled, chase-hungry",
+  "clothes": "Short brown hide top, coiled tan cords across the body, brown leather leggings laced down the sides, soft hide shoes",
+  "weapon": "three-stone bolas on braided cords",
+  "colours": [
+   "brown",
+   "rope tan",
+   "grey"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "A broad-shouldered arena spearwoman who casts heavy javelins from behind a small shield.",
+  "member": "warrior thralls",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "thick",
+  "look": "Milky skin with freckled shoulders, bold wide face, two thick copper-red braids, blue-green eyes, a nick in the upper lip, powerful arms",
+  "expression": "stern, taking aim",
+  "clothes": "Iron collar, dented brass breastplate, short brown leather skirt with iron studs, bare thighs, brass shin guards, javelin sheath behind",
+  "weapon": "heavy iron javelins and a small brass shield",
+  "colours": [
+   "brass",
+   "iron",
+   "copper red"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "A gang blacksmith who flings iron balls and leg chains as easily as pebbles.",
+  "member": "takers",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "Soot-black scales with ember-orange cracks at the throat, wide-jawed dragon head, two matching stubby dragon horns, orange eyes, massive arms, heavy tail",
+  "expression": "gruff, smouldering scowl",
+  "clothes": "Scorched black leather apron over a bare scaled chest, studded harness, thick smith's gloves, dark trousers, iron-toed boots",
+  "weapon": "iron balls trailing chains and leg irons",
+  "colours": [
+   "iron",
+   "soot black",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "A huge harbour-pit champion who hurls a ship's anchor and drags it back by chain.",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Giant, sea-grey-green skin, craggy face, long tusks capped with brass, wet black hair to the shoulders, pale grey eyes, kraken tattoo",
+  "expression": "thunderous, heaving snarl",
+  "clothes": "Rusted iron collar, one barnacled shoulder plate, sea-grey kilt with a big brass buckle, chain looped around the waist, bare feet",
+  "weapon": "rusted ship's anchor on a long chain",
+  "colours": [
+   "rust",
+   "sea grey",
+   "brass"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "A giant caravan queen who hurls iron cages that slam shut over whoever they hit.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "half-ogre",
+  "body": "voluptuous",
+  "look": "Towering, warm ochre skin, broad beautiful face, strong jaw, thick black hair in a high knot, turquoise eyes, enormous arms and hips",
+  "expression": "haughty, picking her catch",
+  "clothes": "Sleeveless oxblood leather coat belted under a low black bodice, turquoise headband, heavy iron rings on the belt, black breeches, huge boots",
+  "weapon": "person-sized iron cage swung by its top ring",
+  "colours": [
+   "oxblood",
+   "iron",
+   "turquoise"
+  ]
+ },
+ {
+  "id": "alchemist-normal-a",
+  "who": "A powder-seller who tosses bursting pouches of sleeping dust into the squad's faces.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Light beige skin, soft diamond-shaped face, black hair in two looped buns with loose strands, heavy-lidded brown eyes, lilac dust on the cheeks",
+  "expression": "sly, sleepy-eyed",
+  "clothes": "Lilac cloth half-mask, short tan leather apron dress with bare back, black belt of bulging pouches, black stockings, flat shoes",
+  "weapon": "cloth pouches bursting with lilac sleeping dust",
+  "colours": [
+   "rope tan",
+   "lilac",
+   "black"
+  ]
+ },
+ {
+  "id": "alchemist-normal-b",
+  "who": "A goblin tar-boiler who lobs hot sticky jars to glue runaways to the road.",
+  "member": "takers",
+  "sex": "man",
+  "people": "goblin",
+  "body": "lean",
+  "look": "Small knobbly grown goblin, yellow-green skin splashed with tar, long drooping nose, singed white tufts of hair, deep wrinkles, missing teeth",
+  "expression": "cackling, spiteful squint",
+  "clothes": "Tar-stained leather apron over ragged knee breeches, round brass goggles, huge black gloves up to the elbows, tar-caked boots",
+  "weapon": "steaming clay jars of hot black tar",
+  "colours": [
+   "tar black",
+   "brass",
+   "yellow green"
+  ]
+ },
+ {
+  "id": "alchemist-elite-a",
+  "who": "A house-clearer who lobs sulphur smoke pots to choke people out of their hiding places.",
+  "member": "takers",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Smoke-smudged fair skin, handsome hard-jawed face, cropped black hair, reddened light brown eyes, pale goggle marks, old burn along the neck",
+  "expression": "cold, waiting them out",
+  "clothes": "Black leather breathing mask hanging at the throat, crossed rope-tan straps on a bare chest, long black gauntlets, thick black trousers, iron-toed boots",
+  "weapon": "iron tongs gripping a clay pot of yellow smoke",
+  "colours": [
+   "black",
+   "sulphur yellow",
+   "rope tan"
+  ]
+ },
+ {
+  "id": "alchemist-elite-b",
+  "who": "A collared distiller who throws burning spirits from flasks chained to her belt.",
+  "member": "warrior thralls",
+  "sex": "woman",
+  "people": "elf",
+  "body": "curvy",
+  "look": "Warm peach skin, pointed ears, full face, thick caramel-brown hair pinned up messily, amber eyes, soot smudge on the jaw",
+  "expression": "defiant, smouldering glower",
+  "clothes": "Iron collar, singed brown leather corset, short brown skirt with burnt hem, long leather gloves, iron chain belt hung with amber flasks",
+  "weapon": "flaming amber glass flasks on short chains",
+  "colours": [
+   "iron",
+   "amber",
+   "brown"
+  ]
+ },
+ {
+  "id": "alchemist-boss-a",
+  "who": "The infamous roadside innkeeper who flings drugged wine in sweeping arcs from a great pewter pitcher.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "voluptuous",
+  "look": "Honey-brown human skin, full mature face, cream cat ears with brown tips, slim cream tail, loose chestnut waves, half-closed violet eyes",
+  "expression": "false, honeyed welcome",
+  "clothes": "Low-cut wine-purple bodice, cream blouse slipped off both shoulders, oxblood skirt hitched to one thigh, belt of corked bottles, buckled shoes",
+  "weapon": "great pewter pitcher spilling glowing purple wine",
+  "colours": [
+   "wine purple",
+   "pewter",
+   "cream"
+  ]
+ },
+ {
+  "id": "alchemist-boss-b",
+  "who": "The master of the pit's fighting brews, who blasts poison fumes from a bellows keg.",
+  "member": "takers",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "musclegut",
+  "look": "Large, dull brass scales stained acid green at the jaw, thick-necked dragon head, two matching ridged dragon horns, green eyes, great round belly",
+  "expression": "gloating, nostrils flared",
+  "clothes": "Black leather harness carrying a big brass keg on the back, stained black kilt, tasting ladle at the belt, black arm wraps",
+  "weapon": "brass bellows hose spewing acid-green fumes",
+  "colours": [
+   "brass",
+   "acid green",
+   "black"
+  ]
+ },
+ {
+  "id": "hexer-normal-a",
+  "who": "Ledger clerk who writes down foes' names and makes their arms grow heavy",
+  "member": "takers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Pale heart-shaped adult face, sharp cheekbones, chestnut hair pinned in a tight bun, grey eyes, ink-smudged fingertips",
+  "expression": "bored, looking down her nose",
+  "clothes": "Open black clerk's coat with parchment-coloured cuffs, low black corset, short black skirt, dark stockings, buckled ankle boots, brass spectacles",
+  "weapon": "Open iron-bound ledger and a glowing brass-nibbed quill",
+  "colours": [
+   "black",
+   "parchment",
+   "brass"
+  ]
+ },
+ {
+  "id": "hexer-normal-b",
+  "who": "Catfolk drover whose dull iron hand-bell turns the squad's legs to lead",
+  "member": "takers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Cat's head with short blue-grey fur, torn left ear, pale yellow eyes, white whiskers, lean furry chest, ringed tail",
+  "expression": "sleepy, heavy-lidded contempt",
+  "clothes": "Open sleeveless coat striped dusty blue and tan, knotted rope belt, loose tan trousers tied at the ankles, bare paws",
+  "weapon": "Heavy dull iron hand-bell with a wooden grip",
+  "colours": [
+   "rope tan",
+   "iron",
+   "dusty blue"
+  ]
+ },
+ {
+  "id": "hexer-elite-a",
+  "who": "Knot-tier who pulls a glowing red cord tight and binds a foe's limbs",
+  "member": "takers",
+  "sex": "man",
+  "people": "elf",
+  "body": "slender",
+  "look": "Ivory skin, narrow handsome face, pointed ears, straight black hair to the waist, dark red eyes, smooth bare shoulders",
+  "expression": "calm, intent stare",
+  "clothes": "Long black robe slipped off both shoulders and open to the waist, scarlet cord wound around forearms and hips, black sandals",
+  "weapon": "Long glowing scarlet cord knotted between his fingers",
+  "colours": [
+   "black",
+   "scarlet",
+   "ivory"
+  ]
+ },
+ {
+  "id": "hexer-elite-b",
+  "who": "Key-keeper who turns a great floating key and locks a foe's strength away",
+  "member": "takers",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "voluptuous",
+  "look": "Warm brown human skin, full-lipped face, two matching dragon horns, wavy violet hair, golden slit eyes, thick violet-scaled tail",
+  "expression": "haughty, one eyebrow raised",
+  "clothes": "Open oxblood leather coat hung with rows of iron keys, low brass-clasped oxblood bodice, short leather skirt, knee boots",
+  "weapon": "Arm-long brass key floating in violet light",
+  "colours": [
+   "oxblood",
+   "brass",
+   "violet"
+  ]
+ },
+ {
+  "id": "hexer-boss-a",
+  "who": "Lord of a hundred collars who sends floating iron rings to close on foes",
+  "member": "takers",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Deep brown skin, strong square jaw, short boxed black beard, close-cropped hair, amber eyes, gold stud in one eyebrow",
+  "expression": "smug, lordly half-smile",
+  "clothes": "Long black leather coat with a thick black fur collar over a bare chest, gold-buckled belt, black trousers, brass finger rings, tall boots",
+  "weapon": "Swarm of floating open iron collars with glowing gold edges",
+  "colours": [
+   "black",
+   "iron",
+   "gold"
+  ]
+ },
+ {
+  "id": "hexer-boss-b",
+  "who": "An elven pen mistress who draws foes' strength into her iron birdcage as fluttering blue lights.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "elf",
+  "body": "slender",
+  "look": "Moon-pale skin, long fine-boned face, pointed ears, smooth ash-blonde hair swept over one shoulder, pale blue eyes, dark red lips",
+  "expression": "cold, collector's fascination",
+  "clothes": "Fitted black leather coat dress, high-collared, bare at the shoulders and slit to the hip, iron waist chain, long black gloves, heeled boots",
+  "weapon": "small iron birdcage full of fluttering blue lights",
+  "colours": [
+   "black",
+   "iron",
+   "pale blue"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "Collared storm mage whose lightning leaps from his wrist chains across the whole squad",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "lean",
+  "look": "Light golden skin, gaunt handsome face, wild shoulder-length black hair standing with static, glowing blue eyes, branching lightning scars across chest",
+  "expression": "teeth clenched, straining",
+  "clothes": "Heavy iron collar, iron wrist cuffs trailing short chains, ragged rope-tan trousers torn at the knee, rope belt, bare feet",
+  "weapon": "Broken wrist chains crackling with blue lightning",
+  "colours": [
+   "iron",
+   "electric blue",
+   "rope tan"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "Collared fire-caller who rolls low sheets of arena flame over everyone before her",
+  "member": "warrior thralls",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "athletic",
+  "look": "Tanned human skin, freckled angular face, two matching dragon horns, choppy orange hair, ember eyes, red-scaled tail, soot-streaked arms",
+  "expression": "fierce, open-mouthed shout",
+  "clothes": "Iron collar, scorched oxblood cloth chest wrap, short leather strap skirt with burnt edges, iron ankle cuffs, worn sandals",
+  "weapon": "Low waves of orange flame from both open palms",
+  "colours": [
+   "iron",
+   "flame orange",
+   "oxblood"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "Frost mage who freezes the whole road under fleeing feet and bursts the ice",
+  "member": "takers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "thick",
+  "look": "Rosy fair skin, broad strong face, two thick white-blond braids, ice-blue eyes, frost on her lashes, wide hips",
+  "expression": "stern, chin raised",
+  "clothes": "Black leather coat trimmed with white fur, open over a laced black bodice, short leather breeches, high fur-topped black boots",
+  "weapon": "Iron-shod black staff crowned with jagged blue ice",
+  "colours": [
+   "black",
+   "ice blue",
+   "white"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "Quarry mage who pounds the ground with a stone hammer and raises spikes everywhere",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Grey-green skin powdered with stone dust, heavy brow, chipped left tusk, shaved head, short black chin beard, pale eyes, huge arms",
+  "expression": "grim, jaw set",
+  "clothes": "Thick iron collar, crossed rope-tan chest straps over bare chest, dusty leather apron-kilt, wrapped forearms, heavy iron-toed boots",
+  "weapon": "Huge rough stone hammer with glowing cracks",
+  "colours": [
+   "stone grey",
+   "rope tan",
+   "iron"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "Desert raid-lord whose red sandstorm swallows whole caravans before his takers move in",
+  "member": "takers",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "bara",
+  "look": "Dark bronze skin, hawk-nosed face, thick black beard bound with brass rings, kohl-lined hazel eyes, broad hairy chest",
+  "expression": "proud, narrowed eyes",
+  "clothes": "Oxblood headscarf with trailing ends, long sand-coloured coat open over bare chest, wide brass belt, loose oxblood trousers, desert boots",
+  "weapon": "Curved brass-headed staff trailing whirling red sand",
+  "colours": [
+   "oxblood",
+   "sand",
+   "brass"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "Star sorceress of the arena who fills the pit with whirling red-hot chain links",
+  "member": "warrior thralls",
+  "sex": "woman",
+  "people": "elf",
+  "body": "curvy",
+  "look": "Honey-tan skin, striking oval face, pointed ears, flowing black hair with one molten-red streak, golden eyes, gold-dusted cheekbones",
+  "expression": "dazzling, wicked smile",
+  "clothes": "Gilded collar, clinging black gown slit high on both thighs, broad brass cuffs on wrists and upper arms, gold sandals",
+  "weapon": "Ring of whirling red-hot chain links around her",
+  "colours": [
+   "black",
+   "molten red",
+   "gold"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "who": "Taker mage who aims an iron rod and fires one red-hot bolt at a time",
+  "member": "takers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Fair human skin, pointed face with small fangs, cream cat ears and tail, straight cream bob, red-orange eyes, beauty mark",
+  "expression": "one eye shut, aiming",
+  "clothes": "Short belted black leather coat with ember-red lining, black shorts, black thigh boots, one long leather glove",
+  "weapon": "Long iron rod with a glowing red-hot tip",
+  "colours": [
+   "black",
+   "ember red",
+   "cream"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "who": "A night-taker mage who snaps open his iron lantern and looses one searing white bolt.",
+  "member": "takers",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "slender",
+  "look": "Smooth brown skin, narrow clever face, thin black moustache, oiled black curls, bright hazel eyes, gold ring in one ear, lean bare chest",
+  "expression": "cold, picking his mark",
+  "clothes": "Short oxblood leather coat open over a bare chest, coil of rope across the body, iron-buckled belt, tight black trousers, soft black boots",
+  "weapon": "hooded iron lantern, one shutter open, blazing white",
+  "colours": [
+   "oxblood",
+   "iron",
+   "white"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "who": "Spell-tracker who catches one foe's scent and looses a green bolt that follows it",
+  "member": "takers",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "hunk",
+  "look": "Wolf's head with dark grey fur, pale muzzle, glowing green eyes, notched right ear, broad furry chest, bushy tail",
+  "expression": "nose lifted, sniffing keenly",
+  "clothes": "Long tan leather tracking coat open over bare fur, belt of bone and iron charms, dark trousers, leather shin wraps",
+  "weapon": "Forked wooden wand trailing ghost-green light",
+  "colours": [
+   "rope tan",
+   "ghost green",
+   "dark grey"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "who": "An arena glass-mage who melts pit sand into one long glass spear and shoots it.",
+  "member": "warrior thralls",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Rich dark brown skin, round-cheeked beautiful face, tight black curls tied high, light green eyes, glittering glass dust over shoulders and arms",
+  "expression": "fearless, measuring the throw",
+  "clothes": "Broad brass collar, sand-coloured cloth top knotted at the front, bare midriff, leather strap skirt, one scorched long leather glove, laced sandals",
+  "weapon": "floating long spear of green glass, tip still glowing",
+  "colours": [
+   "brass",
+   "sand",
+   "glass green"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "who": "Countess who owns the pits and hurls one crimson lance at whoever displeases her",
+  "member": "takers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Porcelain skin, mature aristocratic face, glossy dark red hair in an elaborate updo, green eyes, crimson lips",
+  "expression": "icy, mildly displeased",
+  "clothes": "Black velvet gown slit at the thigh, engraved brass corset, black fur stole, crimson elbow gloves, heeled black boots",
+  "weapon": "Long lance of glowing crimson light above her hand",
+  "colours": [
+   "black",
+   "crimson",
+   "brass"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "who": "Captured horned demon in a warded collar who gathers black fire into one great bolt",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "demon",
+  "body": "bara",
+  "look": "Towering, dusky red skin, brutal handsome face, two sweeping black horns, long black mane, burning white eyes, barbed tail",
+  "expression": "seething, bared fangs",
+  "clothes": "Massive iron collar cut with glowing runes, heavy chain belt, black leather loincloth, broken iron cuffs on wrists and ankles",
+  "weapon": "Great roaring ball of black fire between clawed hands",
+  "colours": [
+   "iron",
+   "black",
+   "dusky red"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-a",
+  "who": "Collared arena fighter who cuts and burns with a short sword wreathed in flame",
+  "member": "warrior thralls",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "athletic",
+  "look": "Deep brown skin, lean high-cheeked face, black hair in tight cornrows, dark eyes, burn scar along one shoulder",
+  "expression": "alert, battle-ready scowl",
+  "clothes": "Iron collar, dented brass guard on the sword arm, brown leather strap top and short strap skirt, laced sandals",
+  "weapon": "Short broad sword wreathed in orange flame",
+  "colours": [
+   "brass",
+   "flame orange",
+   "brown"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-b",
+  "who": "Taker whose frost-coated falchion numbs his catch until they can no longer run",
+  "member": "takers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Fair wind-reddened skin, rugged face, short sandy beard, swept-back sandy hair, pale blue eyes, broken nose, muscular chest",
+  "expression": "cool, sizing you up",
+  "clothes": "Oxblood leather coat with a white fur collar over a bare chest, iron-buckled belt, dark trousers, heavy boots",
+  "weapon": "Broad iron falchion coated in white frost",
+  "colours": [
+   "oxblood",
+   "frost white",
+   "iron"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-a",
+  "who": "Overseer who lashes the front line with a segmented whip-sword running with lightning",
+  "member": "takers",
+  "sex": "woman",
+  "people": "elf",
+  "body": "slender",
+  "look": "Cool pale skin, severe sharp-chinned face, pointed ears, black hair in a tight high ponytail, bright violet eyes, violet eyeshadow",
+  "expression": "cruel, commanding sneer",
+  "clothes": "Skin-tight black leather coat with brass buckles, cut high at the hips, black stockings, violet-lined collar, brass-heeled boots",
+  "weapon": "Segmented steel whip-sword crackling with violet lightning",
+  "colours": [
+   "black",
+   "violet",
+   "brass"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-b",
+  "who": "A collared salt-mine fighter whose heavy blade grows jagged salt crystals that burst on impact.",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "bara",
+  "look": "Lion's head, tawny fur, dark brown mane crusted with white salt, copper eyes, scarred muzzle, massive furred chest, tufted tail",
+  "expression": "rumbling, teeth showing",
+  "clothes": "Thick iron collar, dented iron guard on the sword arm, wide leather belt, ragged salt-stained brown loincloth, rope-wrapped paws",
+  "weapon": "broad iron sword crusted with jagged white salt crystals",
+  "colours": [
+   "salt white",
+   "iron",
+   "tawny"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-a",
+  "who": "Feared master of the river pens who duels with a curved blade of howling wind",
+  "member": "takers",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Warm tan skin, chiselled face, long black hair in a loose topknot, thin moustache, dark eyes, teal wave tattoo across chest",
+  "expression": "serene, deadly composure",
+  "clothes": "Long oxblood coat blown open over a bare chest, loose black trousers with a broad black sash, black cloth boots",
+  "weapon": "Long curved sword with a pale teal wind blade",
+  "colours": [
+   "oxblood",
+   "black",
+   "pale teal"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "who": "Undefeated gladiatrix who carves through ranks with twin swords of glowing red blood magic",
+  "member": "warrior thralls",
+  "sex": "woman",
+  "people": "wolfkin",
+  "body": "voluptuous",
+  "look": "Olive human skin, bold wide-jawed face, black wolf ears and tail, heavy black mane, glowing red eyes, scar across lips",
+  "expression": "savage, triumphant glare",
+  "clothes": "Gilded collar, fitted black chest plate edged in gold, black leather strap skirt, one black shoulder guard, tall armoured sandals",
+  "weapon": "Twin gold hilts with glowing red blood-magic blades",
+  "colours": [
+   "black",
+   "glowing red",
+   "gold"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "Collared healer who mends the other fighters with warm light from her cupped hands",
+  "member": "warrior thralls",
+  "sex": "woman",
+  "people": "elf",
+  "body": "slender",
+  "look": "Light freckled skin, delicate adult face, pointed ears, long strawberry-blonde hair in a loose side braid, soft brown eyes",
+  "expression": "wary, quietly stubborn",
+  "clothes": "Iron collar, short off-white linen wrap tied over one shoulder, knotted rope belt, linen strips around wrists, bare feet",
+  "weapon": "Soft golden light glowing in her cupped hands",
+  "colours": [
+   "off-white",
+   "rope tan",
+   "soft gold"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "Line overseer whose cracking whip showers golden sparks that quicken the fighters ahead",
+  "member": "takers",
+  "sex": "man",
+  "people": "Western human",
+  "body": "musclegut",
+  "look": "Ruddy sunburnt skin, heavy-jawed face, bald head, thick brown moustache, small blue eyes, hairy chest and solid round belly",
+  "expression": "bellowing orders",
+  "clothes": "Open brown leather vest, very wide oxblood belt with an iron buckle, brown breeches, studded wristbands, tall boots",
+  "weapon": "Long braided whip throwing golden sparks",
+  "colours": [
+   "brown",
+   "oxblood",
+   "golden yellow"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "Pitside stitcher who flings glowing bandages that wrap wounded fighters and turn blades",
+  "member": "takers",
+  "sex": "woman",
+  "people": "orc",
+  "body": "thick",
+  "look": "Bright green skin, broad handsome face, two small tusks, dark hair under a white kerchief, hazel eyes, sturdy arms",
+  "expression": "brisk, no-nonsense frown",
+  "clothes": "Long tan leather apron over a white cloth chest band and short tan breeches, bandage rolls on the belt, ankle boots",
+  "weapon": "Long glowing white bandages streaming from both hands",
+  "colours": [
+   "rope tan",
+   "white",
+   "green"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "Collared arena singer whose deep chant raises shining brass shields over his fellows",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "bara",
+  "look": "Blue-black skin, noble broad face, shaved head, full short beard, warm brown eyes, blue painted bands across a barrel chest",
+  "expression": "mouth open in song",
+  "clothes": "Broad engraved brass collar, pleated white kilt with a deep blue sash, brass upper armbands, bare feet with brass anklets",
+  "weapon": "Tall brass chanting staff and floating shining brass shields",
+  "colours": [
+   "brass",
+   "white",
+   "deep blue"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "The famous owner of a fighting stable who raises a gilded collar, its light hardening his fighters.",
+  "member": "takers",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bear",
+  "look": "Fair skin, wide handsome face, thick auburn beard, swept-back auburn hair, green eyes, crooked broken nose, huge hairy chest and arms",
+  "expression": "proud, bellowing command",
+  "clothes": "Long oxblood leather coat with a brown fur collar, open over a bare chest, broad gold-buckled belt, black leather trousers, heavy black boots",
+  "weapon": "gilded iron collar held high, blazing with golden light",
+  "colours": [
+   "oxblood",
+   "gold",
+   "black"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "Arena matron whose iron fan signals wrap her chosen fighters in shields of red light",
+  "member": "takers",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "curvy",
+  "look": "Smooth fair skin, elegant mature face, black hair in a wide bun with coral pins, dark eyes, coral-red lips",
+  "expression": "poised, judging look",
+  "clothes": "Oxblood silk robe slit to the hip and open at the shoulders, black corset sash, black stockings, lacquered black sandals",
+  "weapon": "Large black iron war fan glowing coral red",
+  "colours": [
+   "oxblood",
+   "black",
+   "coral red"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "Brand-witch who draws smouldering marks in the air that settle and burn on foes",
+  "member": "takers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "thick",
+  "look": "Pale skin flushed by heat, strong square face, short messy black hair, ember-lit brown eyes, soot smudge over nose, thick thighs",
+  "expression": "spiteful, lips pressed",
+  "clothes": "Heavy black leather apron, dark cloth chest wrap, short black breeches, long scorched leather gloves, iron-buckled boots",
+  "weapon": "Long iron branding rod with a glowing orange end",
+  "colours": [
+   "black",
+   "ember orange",
+   "iron"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "Tally-shaman who notches a long bone stick, and with every notch a foe burns",
+  "member": "takers",
+  "sex": "man",
+  "people": "orc",
+  "body": "bear",
+  "look": "Dark green skin, wide weathered face, long yellowed tusks, grey-streaked black dreadlocks, deep-set orange eyes, big hairy belly and chest",
+  "expression": "muttering, counting under breath",
+  "clothes": "Many strings of knotted rope beads over a bare chest, rough hide kilt, bone armbands, rope-wrapped shins, bare feet",
+  "weapon": "Long notched bone stick and small iron knife",
+  "colours": [
+   "bone",
+   "rope tan",
+   "dark green"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "Collared curse-writer whose skin ink crawls off him as burning black words",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Very pale skin covered in crawling black script, fine-featured face, chin-length straight black hair, sulphur-yellow eyes, bare smooth chest",
+  "expression": "haunted, hollow stare",
+  "clothes": "Iron collar, loose black trousers tied with a yellow cord, ink-stained cloth wraps on forearms, thin black slippers",
+  "weapon": "Burning black words streaming from his fingertips",
+  "colours": [
+   "ink black",
+   "iron",
+   "sulphur yellow"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "A bounty witch who sends wanted bills flying onto foes, where they stick and burn green.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "voluptuous",
+  "look": "Golden-brown skin, round sultry face, long dark brown hair under a kerchief, heavy-lidded black eyes, small gold nose ring",
+  "expression": "malicious, recognising stare",
+  "clothes": "Oxblood leather coat worn open over a low parchment-coloured blouse, short black skirt, satchel of rolled papers, black stockings, laced boots",
+  "weapon": "sheaf of parchment portraits burning with green flame",
+  "colours": [
+   "oxblood",
+   "parchment",
+   "flame green"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "A dreaded orc hand-witch who slaps the air and leaves burning red palm prints on foes.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Deep sage-green skin, gorgeous strong-boned face, two brass-capped tusks, sleek black hair shaved on one side, silver eyes, crimson-dyed palms",
+  "expression": "possessive, burning glare",
+  "clothes": "Backless black leather halter, long skirt of hanging black straps baring both legs, brass armlets stacked above the elbows, brass-studded belt, bare feet",
+  "weapon": "crimson palms blazing, red handprints floating before her",
+  "colours": [
+   "black",
+   "glowing red",
+   "brass"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "Grey-muzzled curse-caller who howls a runaway's name and sets its owner alight",
+  "member": "takers",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "mature",
+  "look": "Wolf's head with shaggy grey fur, white muzzle, glowing eerie-blue eyes, scar down the snout, tall rangy muscular frame, tail",
+  "expression": "head back, howling",
+  "clothes": "Long grey leather coat sewn all over with brass name tags, open on a furred chest, dark trousers, iron-buckled belt",
+  "weapon": "Handful of brass name tags burning with blue flame",
+  "colours": [
+   "grey",
+   "brass",
+   "eerie blue"
+  ]
+ },
+ {
+  "id": "animal-master-normal-a",
+  "who": "A road taker who slips a spotted cheetah from its rope to run people down.",
+  "member": "takers",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Dark brown skin, lean-jawed handsome face, short twisted black hair, trimmed chin beard, sharp amber eyes, thin scratch scars on forearms",
+  "expression": "intent, about to release",
+  "clothes": "Black leather vest open on a bare chest, thick rope-tan leather sleeve on one arm, tan trousers, iron-ringed belt, soft black boots",
+  "weapon": "lean spotted cheetah in iron collar, short club",
+  "colours": [
+   "rope tan",
+   "spotted gold",
+   "black"
+  ]
+ },
+ {
+  "id": "animal-master-normal-b",
+  "who": "A caravan drover who lets her foul-tempered bull camel bite, kick and trample.",
+  "member": "takers",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "athletic",
+  "look": "Sun-dark olive skin, bold hook-nosed face, long wind-blown black hair, kohl-lined brown eyes, dusty cheeks, strong bare arms",
+  "expression": "impatient, clicking her tongue",
+  "clothes": "Loose oxblood head wrap, cropped black leather vest laced over the chest, bare midriff, low rope belt, slit tan skirt, dusty boots",
+  "weapon": "huge shaggy camel baring yellow teeth, long drover's switch",
+  "colours": [
+   "oxblood",
+   "camel brown",
+   "black"
+  ]
+ },
+ {
+  "id": "animal-master-elite-a",
+  "who": "A collared arena veteran who charges shoulder to shoulder with his iron-horned bison.",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Fair skin, blunt handsome face, long dark blond hair in a warrior's braid, thick beard, grey eyes, horn scar across the ribs",
+  "expression": "head down, bracing to charge",
+  "clothes": "Iron collar, one battered iron shoulder guard strapped over a bare chest, dark brown hide kilt, wide studded belt, hide-wrapped shins, bare feet",
+  "weapon": "shaggy scarred bison with iron-capped horns, short iron mace",
+  "colours": [
+   "iron",
+   "dark brown",
+   "dark blond"
+  ]
+ },
+ {
+  "id": "animal-master-elite-b",
+  "who": "Scarred arena lion-keeper who drives a black-maned lion at foes with a long barbed pole",
+  "member": "takers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Sun-gold skin, hard beautiful face, thick tawny hair in a rough ponytail, green eyes, claw scars down neck and shoulder",
+  "expression": "daring, steely nerve",
+  "clothes": "Battered oxblood leather cuirass cut low, one thickly padded tan sleeve, short leather strap skirt, scuffed knee boots",
+  "weapon": "Black-maned tawny lion and a long barbed pole",
+  "colours": [
+   "oxblood",
+   "tawny",
+   "rope tan"
+  ]
+ },
+ {
+  "id": "animal-master-boss-a",
+  "who": "The feared master of the swamp pens, whose iron-tusked hippopotamus crushes boats and men alike.",
+  "member": "takers",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "musclegut",
+  "look": "Dragon's head with a broad blunt snout, swamp-green scales, two matching dragon horns, murky yellow eyes, pale heavy belly, thick tail",
+  "expression": "slow, heavy-lidded menace",
+  "clothes": "Long oxblood leather coat with mud-soaked hem, open over a bare scaled belly, heavy iron chain belt, rolled dark trousers, bare clawed feet",
+  "weapon": "giant hippopotamus with iron-capped tusks, long iron-shod punting pole",
+  "colours": [
+   "swamp green",
+   "oxblood",
+   "iron"
+  ]
+ },
+ {
+  "id": "animal-master-boss-b",
+  "who": "Elegant owner of the beast pits who commands a hulking iron-collared ape",
+  "member": "takers",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Pale luminous skin, long graceful face, sleek black hair to the hips with blunt fringe, dark eyes, peacock-blue eyeshadow",
+  "expression": "aloof, one finger pointing",
+  "clothes": "Fitted sleeveless black silk dress with peacock-blue feather embroidery, slit to the thigh, brass chain across the shoulders, black heels",
+  "weapon": "Hulking black ape in iron collar, slim brass baton",
+  "colours": [
+   "black",
+   "brass",
+   "peacock blue"
+  ]
+ },
+ {
+  "id": "monk-normal-a",
+  "who": "Collared pit boxer who strikes in quick flurries with rope-wrapped fists",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Bronzed sweaty skin, square handsome face, spiky short black hair, dark eyes, split eyebrow, bruised cheek, chiselled torso",
+  "expression": "focused, chin tucked",
+  "clothes": "Iron collar, short oxblood trunks with a rope-tan waistband, rope wrapped around hands and forearms, bare feet",
+  "weapon": "Rope-wrapped fists",
+  "colours": [
+   "oxblood",
+   "rope tan",
+   "iron"
+  ]
+ },
+ {
+  "id": "monk-normal-b",
+  "who": "Barefoot pit kicker who leaps, kicks twice, and steadies her breath to heal",
+  "member": "warrior thralls",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "athletic",
+  "look": "Light tan human skin, sharp-chinned face, striped grey cat ears and tail, short feathery grey hair, saffron eyes, strong legs",
+  "expression": "steady, breathing out",
+  "clothes": "Iron collar, grey linen chest wrap, short saffron trousers tied with cord, linen ankle wraps, bare feet",
+  "weapon": "Swift bare feet and hard shins",
+  "colours": [
+   "iron",
+   "grey",
+   "saffron"
+  ]
+ },
+ {
+  "id": "monk-elite-a",
+  "who": "Shaven-headed taker who catches arms, locks joints, and breathes his own bruises away",
+  "member": "takers",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "musclegut",
+  "look": "Medium brown skin, shaven head, thick neck, flat-nosed face, black goatee, dark eyes, crumpled ears, powerful round belly",
+  "expression": "patient, unimpressed stare",
+  "clothes": "Open black leather vest, wide brass-studded belt, deep red loose trousers, black leather wrist straps, flat black boots",
+  "weapon": "Huge gripping bare hands",
+  "colours": [
+   "black",
+   "brass",
+   "deep red"
+  ]
+ },
+ {
+  "id": "monk-elite-b",
+  "who": "Collared pit headbutter who charges in with brow and elbows, slapping her bruises away",
+  "member": "warrior thralls",
+  "sex": "woman",
+  "people": "orc",
+  "body": "thick",
+  "look": "Jade-green skin, bold full face, broad scarred brow painted with a white stripe, two short tusks, black crown braid, amber eyes, mighty thighs",
+  "expression": "glaring from lowered brow",
+  "clothes": "Iron collar, snug brown leather chest band, short brown leather trunks, white cloth wraps around both elbows and knees, bare feet",
+  "weapon": "Hard scarred forehead and cloth-wrapped elbows",
+  "colours": [
+   "jade green",
+   "brown",
+   "white"
+  ]
+ },
+ {
+  "id": "monk-boss-a",
+  "who": "Grey-bearded fist champion with beaten rivals' collars on his belt and golden healing breath",
+  "member": "warrior thralls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "mature",
+  "look": "Weathered fair skin, craggy handsome face, full grey beard, long grey hair tied back, steel-blue eyes, hard scarred muscles",
+  "expression": "grave, quiet confidence",
+  "clothes": "Gilded collar, bare chest, broad belt hung with many open iron collars, loose black trousers, black cloth hand wraps, bare feet",
+  "weapon": "Scarred fists glowing with warm golden breath",
+  "colours": [
+   "iron",
+   "black",
+   "warm gold"
+  ]
+ },
+ {
+  "id": "monk-boss-b",
+  "who": "Head trainer of the pits who drops the strongest fighters with fingertip nerve strikes",
+  "member": "takers",
+  "sex": "woman",
+  "people": "elf",
+  "body": "athletic",
+  "look": "Light olive skin, angular ageless face, pointed ears, pearl-white hair in a long single braid, pale grey eyes, toned arms",
+  "expression": "exacting, critical gaze",
+  "clothes": "Sleeveless oxblood wrap coat belted with a black sash, slit at both sides, tight black leggings, pearl-white finger wraps, soft shoes",
+  "weapon": "Two stiff fingers glowing pearl white at the tips",
+  "colours": [
+   "oxblood",
+   "black",
+   "pearl white"
+  ]
+ }
+]

@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Heavyweight",
+   "Crushing blows ruin the catch; pit giants fit Guardian and Berserker."
+  ],
+  "Ranged": [
+   "Artillerist",
+   "Raiding gangs travel light, and cannon fire destroys what they sell."
+  ],
+  "Magic": [
+   "Summoner",
+   "They drive captured people into battle and need no conjured ones."
+  ],
+  "Spirit": [
+   "Paladin",
+   "No holy champion would lift a line of slavers."
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Collared orc who holds the front rank behind a door-sized iron-bound shield",
+   "wears": "iron collar, dented shoulder plate, leather loincloth",
+   "colours": [
+    "iron",
+    "rope tan",
+    "moss green"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "taker",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "thick",
+   "enemy": "Caravan guard who braces a plank pavise and shoves rescuers back with a cudgel",
+   "wears": "oxblood leather coat, kettle hat, tall boots",
+   "colours": [
+    "oxblood",
+    "iron",
+    "brown"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "warrior thrall",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "athletic",
+   "enemy": "Veteran arena shieldwoman who traps blades in her notched round shield and slams back",
+   "wears": "brass half-helm, plated sleeve, chest band, leather kilt",
+   "colours": [
+    "brass",
+    "rope tan",
+    "faded blue"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "taker",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Pen gatekeeper who catches weapons in the heavy chains wound around his scaled forearms",
+   "wears": "sleeveless black leather coat, key ring, boots",
+   "colours": [
+    "black",
+    "iron",
+    "copper"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "taker",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Fortress mistress in black plate who walks through blows and shackles whoever tires first",
+   "wears": "fitted black plate armour, oxblood half-cape",
+   "colours": [
+    "black",
+    "oxblood",
+    "brass"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "minotaur",
+   "body": "bara",
+   "enemy": "Famed minotaur of the great pit who fights behind a torn-off iron arena gate",
+   "wears": "spiked iron collar, brass horn caps, war kilt",
+   "colours": [
+    "iron",
+    "brass",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "taker",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Alley snatcher who darts in with a leather cosh and a sack for heads",
+   "wears": "cropped black leather jacket, shorts, soft boots",
+   "colours": [
+    "black",
+    "rope tan",
+    "ginger"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "taker",
+   "sex": "man",
+   "people": "goblin",
+   "body": "lean",
+   "enemy": "Goblin ankle-snapper who scurries under guards and clicks iron shackles onto legs",
+   "wears": "patched vest, oversized belt hung with shackles",
+   "colours": [
+    "iron",
+    "sickly green",
+    "brown"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Handsome tavern lure who charms his marks close, then strikes with a drugged stiletto",
+   "wears": "open cream silk shirt, slim oxblood coat",
+   "colours": [
+    "oxblood",
+    "cream",
+    "gold"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "warrior thrall",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Arena knife-dancer who spins past guards with two curved knives on wrist chains",
+   "wears": "iron collar, brass scale top, split skirt",
+   "colours": [
+    "brass",
+    "crimson",
+    "iron"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "taker",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Notorious kidnapper of lords who strikes from behind with silk cord and needle dagger",
+   "wears": "black velvet hood, corset, thigh boots",
+   "colours": [
+    "black",
+    "plum",
+    "silver"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "taker",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "lean",
+   "enemy": "Chief of the night snatchers who rushes from the dark with hooked iron knuckle-claws",
+   "wears": "black leather harness, sooty wraps, ragged scarf",
+   "colours": [
+    "black",
+    "charcoal",
+    "iron"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Road taker who beats foes down with a studded club, manacles ready in hand",
+   "wears": "oxblood leather coat over bare chest, boots",
+   "colours": [
+    "oxblood",
+    "iron",
+    "black"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "warrior thrall",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "Collared orc swordswoman who fights steadily with chipped short sword and small round shield",
+   "wears": "iron collar, battered half-breastplate, strap skirt",
+   "colours": [
+    "iron",
+    "olive",
+    "rope tan"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "taker",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Raid captain who tangles sword arms with a short whip and finishes with her cutlass",
+   "wears": "long brass-buttoned black coat, leather bodice",
+   "colours": [
+    "black",
+    "brass",
+    "emerald"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Arena favourite who snares with a weighted net and stabs with a long trident",
+   "wears": "brass shoulder guard, wide belt, loincloth",
+   "colours": [
+    "brass",
+    "rope tan",
+    "teal"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bara",
+   "enemy": "Unbeaten champion in a gilded collar who fights with longsword and hooked shield",
+   "wears": "gilded collar, brass greaves, oxblood war kilt",
+   "colours": [
+    "gold",
+    "oxblood",
+    "iron"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "taker",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Auction mistress who fights with a slim sabre and a long brass-headed gavel",
+   "wears": "high-collared oxblood coat dress, black gloves",
+   "colours": [
+    "oxblood",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Collared wolfkin let off his chain who hacks wildly with two butcher's cleavers",
+   "wears": "iron collar, trailing chain, ragged loincloth",
+   "colours": [
+    "iron",
+    "russet",
+    "rope tan"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "warrior thrall",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "athletic",
+   "enemy": "Scarred pit fighter who swings a two-handed axe and never once lifts a guard",
+   "wears": "iron collar, linen chest wrap, leather loincloth",
+   "colours": [
+    "iron",
+    "off-white",
+    "brown"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "Drunken gang bruiser who throws off his coat and swings a long spiked maul",
+   "wears": "crossed chest straps, rope-belted oxblood trousers",
+   "colours": [
+    "oxblood",
+    "rope tan",
+    "grey green"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "warrior thrall",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Arena cat-woman who springs at throats with iron claws buckled over both hands",
+   "wears": "brass collar, strapped black top, hip cloth",
+   "colours": [
+    "black",
+    "brass",
+    "amber"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "half-ogre",
+   "body": "bara",
+   "enemy": "Towering half-ogre pit killer who batters foes with iron balls chained to his wrists",
+   "wears": "riveted iron collar, chain belt, hide loincloth",
+   "colours": [
+    "iron",
+    "slate grey",
+    "rust"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "warrior thrall",
+   "sex": "woman",
+   "people": "orc",
+   "body": "voluptuous",
+   "enemy": "Red-painted queen of the death pit who charges with two saw-edged swords",
+   "wears": "red body paint, spiked collar, hide straps",
+   "colours": [
+    "blood red",
+    "dark green",
+    "bone"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "Western human",
+   "body": "lean",
+   "enemy": "Patient hunter of runaways who fires a long flintlock from far behind the line",
+   "wears": "long dun coat, wide-brimmed hat, gaiters",
+   "colours": [
+    "dun",
+    "black",
+    "iron"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "taker",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Pen lookout who winds a heavy windlass crossbow and shoots whoever nears the gate",
+   "wears": "short black hooded cape, leather bodice, leggings",
+   "colours": [
+    "black",
+    "rope tan",
+    "pale blond"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "taker",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Harpooner who shoots barbed iron on a rope from a heavy gun and hauls back",
+   "wears": "rope harness, open leather vest, short breeches",
+   "colours": [
+    "rope tan",
+    "iron",
+    "sea green"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "Collared archer shackled to an iron ball who draws a bow taller than himself",
+   "wears": "iron collar, quiver strap, torn green trousers",
+   "colours": [
+    "iron",
+    "faded green",
+    "silver"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "mature",
+   "enemy": "Famous panther-headed bounty hunter who kneels to aim a man-long steel arbalest and shoots spear-sized bolts",
+   "wears": "black leather half-cloak, bare chest, manacle-hung brass belt",
+   "colours": [
+    "black",
+    "brass",
+    "steel grey"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "taker",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "One-eyed manhunt mistress who aims a huge wall gun slowly from a forked iron stand",
+   "wears": "oxblood greatcoat, eyepatch, leather shorts, boots",
+   "colours": [
+    "oxblood",
+    "iron",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "taker",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Gang crossbow-woman who quickly looses blunt-headed bolts that stun more than they kill",
+   "wears": "tan leather bodice, bolt bandolier, tight breeches",
+   "colours": [
+    "rope tan",
+    "oxblood",
+    "auburn"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "enemy": "Collared bowman who shoots arrow after arrow from a short horn bow",
+   "wears": "iron collar, leather bracer, linen kilt",
+   "colours": [
+    "iron",
+    "off-white",
+    "ochre"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Cold-eyed taker who sprays drugged bolts from a lever-worked repeating crossbow",
+   "wears": "sleeveless black coat, wide sash, wrapped shins",
+   "colours": [
+    "black",
+    "jade",
+    "brass"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "taker",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Pistol-woman who empties six flintlocks one after another from her crossed belts",
+   "wears": "cropped oxblood jacket, pistol belts, leather trousers",
+   "colours": [
+    "oxblood",
+    "brass",
+    "dark blue"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "Silver-haired master of the great caravan who duels with two double-barrelled brass pistols",
+   "wears": "brocade oxblood coat, black waistcoat, riding boots",
+   "colours": [
+    "oxblood",
+    "brass",
+    "silver"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "warrior thrall",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Celebrated arena trick-shot who looses three arrows at once from a gilded bow",
+   "wears": "gilded collar, spangled brass top, slit skirt",
+   "colours": [
+    "gold",
+    "white",
+    "crimson"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Net-man who hurls weighted nets over the squad, then wades in with a club",
+   "wears": "nets over bare shoulders, leather trousers, boots",
+   "colours": [
+    "rope tan",
+    "black",
+    "iron"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "taker",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "Fleet road taker who whirls stone-weighted bolas and brings runners down by the legs",
+   "wears": "short hide top, coiled cords, leather leggings",
+   "colours": [
+    "brown",
+    "rope tan",
+    "grey"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "warrior thrall",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "thick",
+   "enemy": "Broad-shouldered arena spearwoman who casts heavy javelins from behind a small shield",
+   "wears": "iron collar, dented brass breastplate, leather skirt",
+   "colours": [
+    "brass",
+    "iron",
+    "copper red"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "taker",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Gang blacksmith who flings iron balls and leg chains as easily as pebbles",
+   "wears": "scorched leather apron, studded harness, thick gloves",
+   "colours": [
+    "iron",
+    "soot black",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Huge harbour-pit champion who hurls a ship's anchor and drags it back by chain",
+   "wears": "iron collar, barnacled shoulder plate, brass-buckled kilt",
+   "colours": [
+    "rust",
+    "sea grey",
+    "brass"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "taker",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Arena owner who stands in front and throws razor-edged brass rings from her arms",
+   "wears": "gold-trimmed black wrap, stacked brass armlets",
+   "colours": [
+    "black",
+    "brass",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "taker",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Powder-seller who tosses bursting pouches of sleeping dust into the squad's faces",
+   "wears": "cloth half-mask, short leather apron dress",
+   "colours": [
+    "rope tan",
+    "lilac",
+    "black"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "taker",
+   "sex": "man",
+   "people": "goblin",
+   "body": "lean",
+   "enemy": "Goblin tar-boiler who lobs hot sticky jars to glue runaways to the road",
+   "wears": "tar-stained apron, brass goggles, big gloves",
+   "colours": [
+    "tar black",
+    "brass",
+    "yellow green"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "Disgraced physician who sprays numbing poison from a big brass syringe",
+   "wears": "oxblood surgeon's coat, rolled sleeves, black gloves",
+   "colours": [
+    "oxblood",
+    "brass",
+    "pale green"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "warrior thrall",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Collared distiller who throws burning spirits from flasks chained to her belt",
+   "wears": "iron collar, singed leather corset, long gloves",
+   "colours": [
+    "iron",
+    "amber",
+    "brown"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "taker",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "voluptuous",
+   "enemy": "Infamous perfumer who swings a brass censer and drowns whole villages in drowsy smoke",
+   "wears": "draped oxblood gown, brass waist chain, veil",
+   "colours": [
+    "oxblood",
+    "rose pink",
+    "brass"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "taker",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "musclegut",
+   "enemy": "Master of the pit's fighting brews who blasts poison fumes from a bellows keg",
+   "wears": "leather harness, brass keg, stained kilt",
+   "colours": [
+    "brass",
+    "acid green",
+    "black"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "taker",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Ledger clerk who writes down foes' names and makes their arms grow heavy",
+   "wears": "black clerk's coat, corset, brass spectacles",
+   "colours": [
+    "black",
+    "parchment",
+    "brass"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "taker",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Catfolk drover whose dull iron hand-bell turns the squad's legs to lead",
+   "wears": "open striped coat, rope belt, loose trousers",
+   "colours": [
+    "rope tan",
+    "iron",
+    "dusty blue"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Knot-tier who pulls a glowing red cord tight and binds a foe's limbs",
+   "wears": "black robe off shoulders, red cord windings",
+   "colours": [
+    "black",
+    "scarlet",
+    "ivory"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "taker",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "Key-keeper who turns a great floating key and locks a foe's strength away",
+   "wears": "key-hung oxblood coat, brass-clasped bodice",
+   "colours": [
+    "oxblood",
+    "brass",
+    "violet"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Lord of a hundred collars who sends floating iron rings to close on foes",
+   "wears": "black fur-collared coat, bare chest, brass rings",
+   "colours": [
+    "black",
+    "iron",
+    "gold"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "taker",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Mistress of the black mirror who shows foes themselves in chains until they falter",
+   "wears": "backless black gown, silver chain mantle",
+   "colours": [
+    "black",
+    "silver",
+    "deep purple"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Collared storm mage whose lightning leaps from his wrist chains across the whole squad",
+   "wears": "iron collar, wrist chains, ragged trousers",
+   "colours": [
+    "iron",
+    "electric blue",
+    "rope tan"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "warrior thrall",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Collared fire-caller who rolls low sheets of arena flame over everyone before her",
+   "wears": "iron collar, scorched chest wrap, leather skirt",
+   "colours": [
+    "iron",
+    "flame orange",
+    "oxblood"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "taker",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "thick",
+   "enemy": "Frost mage who freezes the whole road under fleeing feet and bursts the ice",
+   "wears": "fur-trimmed black leather coat, high boots",
+   "colours": [
+    "black",
+    "ice blue",
+    "white"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Quarry mage who pounds the ground with a stone hammer and raises spikes everywhere",
+   "wears": "iron collar, dusty leather apron-kilt, chest straps",
+   "colours": [
+    "stone grey",
+    "rope tan",
+    "iron"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Desert raid-lord whose red sandstorm swallows whole caravans before his takers move in",
+   "wears": "oxblood headscarf, open tan coat, brass belt",
+   "colours": [
+    "oxblood",
+    "sand",
+    "brass"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "warrior thrall",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Star sorceress of the arena who fills the pit with whirling red-hot chain links",
+   "wears": "gilded collar, black slit gown, brass cuffs",
+   "colours": [
+    "black",
+    "molten red",
+    "gold"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "taker",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Taker mage who aims an iron rod and fires one red-hot bolt at a time",
+   "wears": "short black leather coat, thigh boots",
+   "colours": [
+    "black",
+    "ember red",
+    "cream"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Collared battle mage who gathers one blue bolt slowly between his shackled hands",
+   "wears": "iron collar, shackles, torn robe at waist",
+   "colours": [
+    "iron",
+    "cobalt blue",
+    "grey"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Spell-tracker who catches one foe's scent and looses a green bolt that follows it",
+   "wears": "long tan tracking coat, charm belt",
+   "colours": [
+    "rope tan",
+    "ghost green",
+    "dark grey"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "warrior thrall",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Arena sun-mage who focuses one blinding beam through a polished brass disc",
+   "wears": "brass collar, short white arena wrap, sandals",
+   "colours": [
+    "brass",
+    "white",
+    "sun yellow"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "taker",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Countess who owns the pits and hurls one crimson lance at whoever displeases her",
+   "wears": "black velvet gown, brass corset, fur stole",
+   "colours": [
+    "black",
+    "crimson",
+    "brass"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "demon",
+   "body": "bara",
+   "enemy": "Captured horned demon in a warded collar who gathers black fire into one great bolt",
+   "wears": "rune-cut iron collar, chain belt, loincloth",
+   "colours": [
+    "iron",
+    "black",
+    "dusky red"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "warrior thrall",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Collared arena fighter who cuts and burns with a short sword wreathed in flame",
+   "wears": "iron collar, brass arm guard, leather strap armour",
+   "colours": [
+    "brass",
+    "flame orange",
+    "brown"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "taker",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "hunk",
+   "enemy": "Taker whose frost-coated falchion numbs his catch until they can no longer run",
+   "wears": "fur-collared oxblood coat, bare chest, boots",
+   "colours": [
+    "oxblood",
+    "frost white",
+    "iron"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "taker",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Overseer who lashes the front line with a segmented whip-sword running with lightning",
+   "wears": "tight black leather coat, brass-heeled boots",
+   "colours": [
+    "black",
+    "violet",
+    "brass"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Collared gladiator who breathes on his greatsword until it glows and drips molten",
+   "wears": "iron collar, brass shoulder guard, war kilt",
+   "colours": [
+    "brass",
+    "molten orange",
+    "dark red"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Feared master of the river pens who duels with a curved blade of howling wind",
+   "wears": "open oxblood long coat, black sash trousers",
+   "colours": [
+    "oxblood",
+    "black",
+    "pale teal"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "warrior thrall",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "voluptuous",
+   "enemy": "Undefeated gladiatrix who carves through ranks with twin swords of glowing red blood magic",
+   "wears": "gilded collar, black chest plate, strap skirt",
+   "colours": [
+    "black",
+    "glowing red",
+    "gold"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "warrior thrall",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Collared healer who mends the other fighters with warm light from her cupped hands",
+   "wears": "iron collar, short linen wrap, rope belt",
+   "colours": [
+    "off-white",
+    "rope tan",
+    "soft gold"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "taker",
+   "sex": "man",
+   "people": "Western human",
+   "body": "musclegut",
+   "enemy": "Line overseer whose cracking whip showers golden sparks that quicken the fighters ahead",
+   "wears": "open leather vest, wide belt, tall boots",
+   "colours": [
+    "brown",
+    "oxblood",
+    "golden yellow"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "taker",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Pitside stitcher who flings glowing bandages that wrap wounded fighters and turn blades",
+   "wears": "tan leather apron, chest band, bandage rolls",
+   "colours": [
+    "rope tan",
+    "white",
+    "green"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Collared arena singer whose deep chant raises shining brass shields over his fellows",
+   "wears": "broad brass collar, pleated white kilt",
+   "colours": [
+    "brass",
+    "white",
+    "deep blue"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bear",
+   "enemy": "Owner of the richest fighting stable who flicks glowing coins that strengthen his champions",
+   "wears": "fur-lined black coat, coin belts, rings",
+   "colours": [
+    "black",
+    "gold",
+    "oxblood"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "taker",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Arena matron whose iron fan signals wrap her chosen fighters in shields of red light",
+   "wears": "slit oxblood silk robe, black corset sash",
+   "colours": [
+    "oxblood",
+    "black",
+    "coral red"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "taker",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "thick",
+   "enemy": "Brand-witch who draws smouldering marks in the air that settle and burn on foes",
+   "wears": "black leather apron, chest wrap, long gloves",
+   "colours": [
+    "black",
+    "ember orange",
+    "iron"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "taker",
+   "sex": "man",
+   "people": "orc",
+   "body": "bear",
+   "enemy": "Tally-shaman who notches a long bone stick, and with every notch a foe burns",
+   "wears": "knotted rope beads, hide kilt, armbands",
+   "colours": [
+    "bone",
+    "rope tan",
+    "dark green"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Collared curse-writer whose skin ink crawls off him as burning black words",
+   "wears": "iron collar, loose black trousers, ink-stained wraps",
+   "colours": [
+    "ink black",
+    "iron",
+    "sulphur yellow"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "taker",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Wax witch who melts little figures over a candle while her foes burn alike",
+   "wears": "wax-spotted oxblood dress, candle belt",
+   "colours": [
+    "oxblood",
+    "wax cream",
+    "candle yellow"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "taker",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Dreaded smoke-witch whose long pipe breathes out shackles of smoke that mark and burn",
+   "wears": "off-shoulder black coat, brass jewellery, leather skirt",
+   "colours": [
+    "black",
+    "smoke grey",
+    "brass"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "taker",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "mature",
+   "enemy": "Grey-muzzled curse-caller who howls a runaway's name and sets its owner alight",
+   "wears": "long coat sewn with brass name tags",
+   "colours": [
+    "grey",
+    "brass",
+    "eerie blue"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bear",
+   "enemy": "Forest tracker who slips a great tusked boar off its rope to trample foes",
+   "wears": "tan leather jerkin, rope coils, muddy boots",
+   "colours": [
+    "rope tan",
+    "dark brown",
+    "iron"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "taker",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Snake-handler whose huge constrictor slides from her shoulders and binds a foe fast",
+   "wears": "black strapped top, hip wrap, brass bangles",
+   "colours": [
+    "black",
+    "mustard",
+    "brass"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bara",
+   "enemy": "Arena bear-man who fights beside the great brown bear chained to his wrist",
+   "wears": "iron collar, fur loincloth, scarred leather bracers",
+   "colours": [
+    "iron",
+    "bear brown",
+    "rope tan"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "taker",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Scarred arena lion-keeper who drives a black-maned lion at foes with a long barbed pole",
+   "wears": "battered oxblood leather cuirass, one padded sleeve, strap skirt",
+   "colours": [
+    "oxblood",
+    "tawny",
+    "rope tan"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "musclegut",
+   "enemy": "Master of the swamp pens who unmuzzles a giant crocodile and follows with a hook",
+   "wears": "crocodile-hide mantle, wading trousers, chain belt",
+   "colours": [
+    "swamp green",
+    "iron",
+    "mud brown"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "taker",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Elegant owner of the beast pits who commands a hulking iron-collared ape",
+   "wears": "fitted black silk dress, brass shoulder chain",
+   "colours": [
+    "black",
+    "brass",
+    "peacock blue"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Collared pit boxer who strikes in quick flurries with rope-wrapped fists",
+   "wears": "iron collar, rope hand wraps, oxblood trunks",
+   "colours": [
+    "oxblood",
+    "rope tan",
+    "iron"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "warrior thrall",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "athletic",
+   "enemy": "Barefoot pit kicker who leaps, kicks twice, and steadies her breath to heal",
+   "wears": "iron collar, linen chest wrap, short trousers",
+   "colours": [
+    "iron",
+    "grey",
+    "saffron"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "taker",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "musclegut",
+   "enemy": "Shaven-headed taker who catches arms, locks joints, and breathes his own bruises away",
+   "wears": "open black leather vest, brass-studded wide belt",
+   "colours": [
+    "black",
+    "brass",
+    "deep red"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "warrior thrall",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Oiled pit wrestler who throws foes flat and shrugs off every bruise",
+   "wears": "iron collar, leather wrestling straps, knee wraps",
+   "colours": [
+    "iron",
+    "jade green",
+    "brown"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "warrior thrall",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "mature",
+   "enemy": "Grey-bearded fist champion with beaten rivals' collars on his belt and golden healing breath",
+   "wears": "gilded collar, belt of collars, black trousers",
+   "colours": [
+    "iron",
+    "black",
+    "warm gold"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "taker",
+   "sex": "woman",
+   "people": "elf",
+   "body": "athletic",
+   "enemy": "Head trainer of the pits who drops the strongest fighters with fingertip nerve strikes",
+   "wears": "sleeveless oxblood wrap coat, black leggings",
+   "colours": [
+    "oxblood",
+    "black",
+    "pearl white"
+   ]
+  }
+ ],
+ "read": true
+}

@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Balanced Fighter",
+   "Greenskins rush, sneak or smash; nobody drills them in even swordplay"
+  ],
+  "Ranged": [
+   "Sniper",
+   "Patient, silent waiting for one shot suits no noisy, impatient mob"
+  ],
+  "Magic": [
+   "Single Target Wizard",
+   "Greenskin magic is wild and spills over; precise bolts need schooling"
+  ],
+  "Spirit": [
+   "Paladin",
+   "They keep no holy vows, knightly orders or sacred armour"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Orc raider holding the front behind a looted tavern door, jabbing with a short axe",
+   "wears": "one iron pauldron, hide kilt, rope belt",
+   "colours": [
+    "olive",
+    "rust",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "thick",
+   "enemy": "Stout goblin crouching behind a huge pot lid and stabbing at knees with a spit",
+   "wears": "upturned pot helmet, quilted rag tunic",
+   "colours": [
+    "moss green",
+    "copper",
+    "soot black"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "ogre",
+   "sex": "man",
+   "people": "ogre",
+   "body": "musclegut",
+   "enemy": "Ogre wagon-puller who shelters the line behind a whole wagon bed held as a shield",
+   "wears": "hauling harness, patched canvas loincloth",
+   "colours": [
+    "grey green",
+    "weathered brown",
+    "rust"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "voluptuous",
+   "enemy": "Chief's bodyguard with a tower shield of riveted breastplates and a short stabbing spear",
+   "wears": "fitted scrap-plate bodice, iron tassets, red sash",
+   "colours": [
+    "iron grey",
+    "red",
+    "olive"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Bridge toll lord blocking his crossing with a portcullis grate and an iron mace",
+   "wears": "coin-studded harness, fur mantle, plated kilt",
+   "colours": [
+    "iron black",
+    "brass",
+    "dark olive"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "ogre",
+   "sex": "woman",
+   "people": "ogre",
+   "body": "thick",
+   "enemy": "Towering ogress gatekeeper who fights with both iron-bound gate leaves as crushing shields",
+   "wears": "hide wrap dress, chain girdle, iron collar",
+   "colours": [
+    "slate green",
+    "oak brown",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "Camp woodcutter who fells people with slow overhead chops of a long felling axe",
+   "wears": "leather braces, bark-stained hide trousers",
+   "colours": [
+    "olive",
+    "bark brown",
+    "bone"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "athletic",
+   "enemy": "Goblin forge striker heaving a sledgehammer as big as herself in slow, toppling swings",
+   "wears": "scorched leather apron, rag shirt, big gloves",
+   "colours": [
+    "yellow green",
+    "charcoal",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "ogre",
+   "sex": "man",
+   "people": "ogre",
+   "body": "bear",
+   "enemy": "Shaggy hill ogre sweeping whole ranks aside with a stone-studded tree trunk",
+   "wears": "bearskin loincloth, bone toggle belt",
+   "colours": [
+    "dull green",
+    "dark brown",
+    "stone grey"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Camp butcher splitting shields with a giant two-handed cleaver forged from a plough blade",
+   "wears": "stained butcher's apron, leather halter, short breeches",
+   "colours": [
+    "olive",
+    "dark red",
+    "cream"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Undefeated duelling champion who ends every fight with one swing of an enormous notched sword",
+   "wears": "trophy-buckle belt, single plate arm, red loincloth",
+   "colours": [
+    "red",
+    "steel",
+    "deep olive"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "ogre",
+   "sex": "woman",
+   "people": "ogre",
+   "body": "voluptuous",
+   "enemy": "Ogress quarry queen who breaks fortress walls with a boulder-headed hammer",
+   "wears": "wide hide corset, slab-stone necklace, fur skirt",
+   "colours": [
+    "stone grey",
+    "ochre",
+    "pale green"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "goblin",
+   "sex": "man",
+   "people": "goblin",
+   "body": "lean",
+   "enemy": "Goblin cutpurse who slashes purses and hamstrings with two rusty shivs, then scurries off",
+   "wears": "patched hood, many-pocketed vest, ragged breeches",
+   "colours": [
+    "moss green",
+    "rust",
+    "mud brown"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "slender",
+   "enemy": "Sooty chimney burglar who drops on foes from above with a hooked knife",
+   "wears": "soot-black wraps, coiled rope, knee pads",
+   "colours": [
+    "soot black",
+    "sage green",
+    "brick red"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "lean",
+   "enemy": "Mud-blackened orc night stalker who rushes from the dark with two harvest sickles",
+   "wears": "dark hide loincloth, muffled leather bracers",
+   "colours": [
+    "mud black",
+    "olive",
+    "bone white"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "curvy",
+   "enemy": "Notorious button thief who snips armour straps and tendons with long tailor's shears",
+   "wears": "long coat covered in stolen brass buttons",
+   "colours": [
+    "brass",
+    "plum",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "goblin",
+   "sex": "man",
+   "people": "goblin",
+   "body": "slender",
+   "enemy": "Goblin king of thieves, a nimble fencer with a stolen rapier and parrying dagger",
+   "wears": "nobleman's coat too large, lace collar, bare feet",
+   "colours": [
+    "faded crimson",
+    "gold",
+    "olive"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "slender",
+   "enemy": "Infamous slayer of chieftains who strikes in blinding flurries with two curved bone knives",
+   "wears": "strapped leather bodice, split loincloth, half cloak",
+   "colours": [
+    "black",
+    "bone",
+    "blood red"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Screaming orc raider who charges ahead of everyone, hacking with a hatchet in each fist",
+   "wears": "small hide loincloth, red body paint",
+   "colours": [
+    "olive",
+    "red",
+    "tan"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "War-painted orc who leaps headlong into the line swinging a nail-spiked club",
+   "wears": "fur chest band, short fur loincloth",
+   "colours": [
+    "olive",
+    "white",
+    "rust"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "goblin",
+   "sex": "man",
+   "people": "goblin",
+   "body": "musclegut",
+   "enemy": "Goblin maddened by red mushrooms, spinning wildly with a cleaver wider than his head",
+   "wears": "mushroom-cap hat, sagging loincloth",
+   "colours": [
+    "toadstool red",
+    "lime green",
+    "white"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "Escaped quarry prisoner whipping foes with the heavy broken chains still locked to her wrists",
+   "wears": "torn sackcloth top and loincloth, iron cuffs",
+   "colours": [
+    "grey",
+    "deep green",
+    "rusted iron"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Scar-covered orc warlord who scorns armour and hews in a frenzy with a double-headed axe",
+   "wears": "skull-buckled belt, narrow red loincloth, iron armbands",
+   "colours": [
+    "dark olive",
+    "crimson",
+    "iron"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "athletic",
+   "enemy": "Goblin fury feared even by orcs, leaping face-high to tear with two meat hooks",
+   "wears": "bone-studded hide wrap, wild feather crest",
+   "colours": [
+    "acid green",
+    "bone",
+    "scarlet"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "goblin",
+   "sex": "man",
+   "people": "goblin",
+   "body": "lean",
+   "enemy": "Goblin skirmisher loosing crooked arrows from a shortbow as fast as he can grab them",
+   "wears": "leather cap, ragged tunic, overstuffed quiver",
+   "colours": [
+    "moss green",
+    "leather brown",
+    "dull yellow"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "slender",
+   "enemy": "Orc deer hunter who shoots steadily with a horn bow while pacing sideways",
+   "wears": "deerskin halter, laced hide leggings",
+   "colours": [
+    "tan",
+    "olive",
+    "antler white"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "goblin",
+   "sex": "man",
+   "people": "goblin",
+   "body": "slender",
+   "enemy": "Goblin tinkerer cranking streams of bolts from a rattling scrap-built repeating crossbow",
+   "wears": "brass goggles, tool belt, oily overalls",
+   "colours": [
+    "brass",
+    "oil black",
+    "pale green"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Orc highway robber who empties six looted flintlock pistols one after another",
+   "wears": "crossed pistol belts, cropped coat, tight breeches",
+   "colours": [
+    "wine red",
+    "gunmetal",
+    "olive"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Famous orc poacher king who shoots three arrows at once from a huge yew bow",
+   "wears": "stag-antler hood, open fur vest, hide trousers",
+   "colours": [
+    "forest green",
+    "russet",
+    "bone"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "thick",
+   "enemy": "Goblin gang boss spraying iron nails from a small crossbow in each hand",
+   "wears": "moth-eaten fur coat, gold chains, high boots",
+   "colours": [
+    "gold",
+    "dirty white",
+    "olive green"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "ogre",
+   "sex": "man",
+   "people": "ogre",
+   "body": "musclegut",
+   "enemy": "Ogre river fisherman who flings stone-weighted nets and rusty boat anchors from the front rank",
+   "wears": "net slung over shoulder, rope belt, sailcloth loincloth",
+   "colours": [
+    "river green",
+    "rust",
+    "sailcloth cream"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "curvy",
+   "enemy": "Furious goblin camp cook flinging kitchen knives, forks and skillets at everyone",
+   "wears": "greasy apron, headscarf, knife-filled belt",
+   "colours": [
+    "tomato red",
+    "grease yellow",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Orc boar hunter who hurls heavy barbed javelins from the front rank",
+   "wears": "tusk necklace, bristled boarhide kilt, javelin quiver",
+   "colours": [
+    "bristle black",
+    "ivory",
+    "olive"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "Orc axe-thrower who sends spinning hatchets out two at a time without stopping",
+   "wears": "crossed hatchet belts, leather bandeau, scrap-plate skirt",
+   "colours": [
+    "rust",
+    "steel",
+    "yellow green"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "ogre",
+   "sex": "man",
+   "people": "ogre",
+   "body": "bear",
+   "enemy": "Colossal ogre siege-breaker who hurls whole millstones over castle walls and through ranks",
+   "wears": "broken castle-gate chains, layered hide kilt",
+   "colours": [
+    "granite grey",
+    "dark green",
+    "old iron"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "voluptuous",
+   "enemy": "Marsh chieftainess who casts chained harpoons and hauls the speared toward her",
+   "wears": "eelskin wrap top, reed skirt, fishbone crown",
+   "colours": [
+    "marsh teal",
+    "bone",
+    "rust"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "goblin",
+   "sex": "man",
+   "people": "goblin",
+   "body": "slender",
+   "enemy": "Goblin gas-catcher lobbing stoppered clay pots that burst into stinking swamp fumes",
+   "wears": "nose peg, waxed smock, pot-hung bandolier",
+   "colours": [
+    "sickly yellow",
+    "clay red",
+    "moss green"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "thick",
+   "enemy": "Goblin mushroom gatherer tossing fat puffballs that choke whole groups with spores",
+   "wears": "wide straw hat, foraging basket, patched dress",
+   "colours": [
+    "mushroom beige",
+    "violet",
+    "sage green"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "Orc grog brewer spraying scalding moonshine through a hose from the still on his back",
+   "wears": "copper still harness, short leather apron",
+   "colours": [
+    "copper",
+    "amber",
+    "olive"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Orc viper milker who shatters glass vials of fresh venom over her foes",
+   "wears": "snakeskin halter, vial garter, slit snakeskin skirt",
+   "colours": [
+    "venom green",
+    "black",
+    "bronze"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "goblin",
+   "sex": "man",
+   "people": "goblin",
+   "body": "musclegut",
+   "enemy": "Goblin powder baron hurling kegs of homemade black powder on hissing short fuses",
+   "wears": "singed velvet waistcoat, fuse-cord sash, tall boots",
+   "colours": [
+    "powder black",
+    "orange",
+    "burgundy"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "voluptuous",
+   "enemy": "Orc poison matron who uncorks long-necked gourds and floods the field with toxic brews",
+   "wears": "plunging dark gown of hide, gourd girdle",
+   "colours": [
+    "aubergine",
+    "toxic green",
+    "bone"
+   ]
+  },
+  {
+   "id": "artillerist-normal-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Orc gunner who fires a looted ship's swivel cannon from the hip, spraying grapeshot",
+   "wears": "shot-bag harness, scorched leather trousers",
+   "colours": [
+    "bronze",
+    "olive",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "artillerist-normal-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "athletic",
+   "enemy": "Goblin cranking a tripod ballista that looses a wide sheaf of bolts at once",
+   "wears": "oversized iron helmet, rolled-sleeve tunic, leggings",
+   "colours": [
+    "timber brown",
+    "iron grey",
+    "bright green"
+   ]
+  },
+  {
+   "id": "artillerist-elite-a",
+   "member": "goblin",
+   "sex": "man",
+   "people": "goblin",
+   "body": "lean",
+   "enemy": "Goblin bell thief raining hot scrap from a mortar made of an upturned church bell",
+   "wears": "bell-rope belt, stolen choir robe, ear plugs",
+   "colours": [
+    "verdigris",
+    "bronze",
+    "faded white"
+   ]
+  },
+  {
+   "id": "artillerist-elite-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Orc scrap-smith blasting nails and cutlery from an enormous stovepipe scattergun",
+   "wears": "riveted leather corset, one plate sleeve, breeches",
+   "colours": [
+    "stove black",
+    "rust",
+    "olive"
+   ]
+  },
+  {
+   "id": "artillerist-boss-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "Orc siege warlord touching off a huge boar-mouthed bombard mounted on wooden skids",
+   "wears": "looted general's coat, bare belly, iron belt",
+   "colours": [
+    "faded blue",
+    "iron black",
+    "red"
+   ]
+  },
+  {
+   "id": "artillerist-boss-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "curvy",
+   "enemy": "Goblin siege-mistress working a rickety catapult that scatters burning tar pots over everyone",
+   "wears": "tar-stained captain's jacket, plumed hat, striped trousers",
+   "colours": [
+    "tar black",
+    "flame orange",
+    "mustard"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "goblin",
+   "sex": "man",
+   "people": "goblin",
+   "body": "slender",
+   "enemy": "Goblin jinxer shaking a chicken-foot rattle that makes foes fumble and trip",
+   "wears": "feathered rag cape, bone nose ring",
+   "colours": [
+    "dirty white",
+    "moss green",
+    "yellow"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "slender",
+   "enemy": "Goblin knot-witch who ties glowing knots in cord and binds distant legs and arms",
+   "wears": "shawl of knotted cords, long rag skirt",
+   "colours": [
+    "indigo",
+    "hemp tan",
+    "pale green"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "lean",
+   "enemy": "Boar-skull-masked orc blowing coils of pipe smoke that sap the strength from fighters",
+   "wears": "boar skull mask, long fringed loincloth",
+   "colours": [
+    "smoke grey",
+    "bone",
+    "olive"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "slender",
+   "enemy": "One-eyed orc seer whose single glowing stare turns arms and legs to lead",
+   "wears": "eye-painted shawl, bone headband, thin hide wraps",
+   "colours": [
+    "pale gold",
+    "dark olive",
+    "white"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "goblin",
+   "sex": "man",
+   "people": "goblin",
+   "body": "lean",
+   "enemy": "Ancient goblin hex-lord whose cracked handbell makes armour crumble and courage fail",
+   "wears": "trailing tattered robe, tall crown of keys",
+   "colours": [
+    "tarnished silver",
+    "dusty purple",
+    "grey green"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "voluptuous",
+   "enemy": "Orc bog queen whose crawling marsh mist rusts weapons and drags down whole companies",
+   "wears": "waterweed gown, heron-skull crown, bare shoulders",
+   "colours": [
+    "bog green",
+    "mist grey",
+    "bone"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "goblin",
+   "sex": "man",
+   "people": "goblin",
+   "body": "lean",
+   "enemy": "Goblin apprentice spraying uncontrolled sparks everywhere from a stolen, splintering wand",
+   "wears": "singed wizard robe cut short, rope belt",
+   "colours": [
+    "star blue",
+    "spark yellow",
+    "green"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Orc fire-keeper swinging a chained brazier that showers enchanted embers over all foes",
+   "wears": "ash-smeared leather halter, layered red skirt",
+   "colours": [
+    "ember orange",
+    "ash grey",
+    "olive"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Orc mud-caller raising both arms to send waves of boiling mud across the field",
+   "wears": "dried clay body paint, reed loincloth",
+   "colours": [
+    "clay brown",
+    "olive",
+    "steam white"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "athletic",
+   "enemy": "Goblin thunder-witch beating a great tin sheet that throws lightning in every direction",
+   "wears": "copper-wire headdress, rubbed leather tunic, big gauntlets",
+   "colours": [
+    "tin grey",
+    "electric blue",
+    "copper"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Orc mountain seer whose stamping feet and stone staff bring rockslides onto everyone",
+   "wears": "slate-scale mantle, heavy hide kilt, stone beads",
+   "colours": [
+    "slate",
+    "lichen green",
+    "ochre"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "thick",
+   "enemy": "Goblin arch-witch rolling tides of roaring green fire over whole armies",
+   "wears": "huge crooked hat, patchwork robe, bone clasps",
+   "colours": [
+    "fire green",
+    "black",
+    "patchwork red"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Orc fire-dancer chopping through the front line with an axe wrapped in orange flames",
+   "wears": "charred leather kilt, copper armbands",
+   "colours": [
+    "flame orange",
+    "olive",
+    "copper"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "athletic",
+   "enemy": "Goblin scrapper jabbing a copper pitchfork that crackles with lightning at every thrust",
+   "wears": "straw-padded vest, short trousers, thick boots",
+   "colours": [
+    "copper",
+    "pale blue",
+    "grass green"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "goblin",
+   "sex": "man",
+   "people": "goblin",
+   "body": "hunk",
+   "enemy": "Goblin from the ice caves stabbing with a long icicle blade that freezes wounds",
+   "wears": "white hare-fur hood, fur loincloth, wrapped feet",
+   "colours": [
+    "ice blue",
+    "white",
+    "blue green"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Orc forge-witch cutting through armour with a sword kept molten by her own magic",
+   "wears": "open-backed smith's apron, leather shorts, heavy gloves",
+   "colours": [
+    "molten gold",
+    "soot black",
+    "olive"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Orc spell-champion cleaving the front with a greatsword burning in green witchfire",
+   "wears": "rune-scratched half plate, torn war kilt",
+   "colours": [
+    "witchfire green",
+    "blackened iron",
+    "bone"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "Orc storm queen whirling two sabres edged with howling wind through the ranks",
+   "wears": "wind-torn sash, scrap-scale bikini armour, long braids",
+   "colours": [
+    "storm grey",
+    "white",
+    "crimson"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "goblin",
+   "sex": "man",
+   "people": "goblin",
+   "body": "musclegut",
+   "enemy": "Goblin ditch-digger who calls snapping little mud creatures from his slopping bucket",
+   "wears": "mud-caked waders, bare chest, floppy hat",
+   "colours": [
+    "wet brown",
+    "dull green",
+    "tin"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "slender",
+   "enemy": "Goblin marsh guide whose lantern lets out biting will-o'-wisps that swarm travellers",
+   "wears": "hooded reed cloak, wading boots",
+   "colours": [
+    "wisp blue",
+    "reed brown",
+    "dark green"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Orc bone-caller who raises a horned bull skull and sends ghostly aurochs charging",
+   "wears": "shaggy oxhide cape, horn belt, loincloth",
+   "colours": [
+    "ghost white",
+    "ox brown",
+    "olive"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Orc spore-witch who wakes fanged walking toadstools and drives them at her foes",
+   "wears": "moss bodice, toadstool-cap pauldrons, short skirt",
+   "colours": [
+    "toadstool red",
+    "moss green",
+    "cream"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "mature",
+   "enemy": "Grey-tusked orc elder who calls the armed ghosts of dead chieftains to his side",
+   "wears": "necklace of chiefs' tusks, long fur robe",
+   "colours": [
+    "spirit blue",
+    "grey",
+    "old bone"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "curvy",
+   "enemy": "Goblin scrap-heap queen whose sceptre raises snapping monsters out of piled junk",
+   "wears": "crown of bent spoons, gown of tin scraps",
+   "colours": [
+    "tin",
+    "rust",
+    "bright green"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "goblin",
+   "sex": "man",
+   "people": "goblin",
+   "body": "slender",
+   "enemy": "Goblin paint-dauber slapping glowing red ward signs onto allies with a long brush",
+   "wears": "paint-splattered smock, buckets on a yoke",
+   "colours": [
+    "paint red",
+    "ochre",
+    "moss green"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "voluptuous",
+   "enemy": "Orc camp healer who sends glowing moss flying onto wounded allies to close wounds",
+   "wears": "soft hide wrap dress, herb satchel",
+   "colours": [
+    "moss green",
+    "soft tan",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "bear",
+   "enemy": "Barrel-chested orc horn-blower whose blasts wrap allies in rings of golden light",
+   "wears": "giant tusk horn strap, fur shoulder cape, kilt",
+   "colours": [
+    "ivory",
+    "gold",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "thick",
+   "enemy": "Goblin stew-witch ladling out glowing broth that mends allies and makes them bold",
+   "wears": "bone hairpins, stained apron, steaming back-pot",
+   "colours": [
+    "broth orange",
+    "olive",
+    "iron black"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Orc idol-bearer lifting a carved stone idol whose red glow hardens allies' skin",
+   "wears": "red-painted chest, bone breastplate, ceremonial loincloth",
+   "colours": [
+    "glowing red",
+    "sandstone",
+    "olive"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Revered orc oracle who shields her whole warband behind floating, giant ghostly ribs",
+   "wears": "white bone-bead veil, draped pale hides",
+   "colours": [
+    "bone white",
+    "pale green",
+    "red"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Orc shaman whose slaps at the air leave burning red handprints on distant foes",
+   "wears": "red-dyed hands, fringed hide loincloth, bead collar",
+   "colours": [
+    "burning red",
+    "olive",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "thick",
+   "enemy": "Warty goblin swamp witch flicking cursed toad slime that blisters whatever it touches",
+   "wears": "lily-pad hat, damp rag dress",
+   "colours": [
+    "pond green",
+    "slime yellow",
+    "brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "goblin",
+   "sex": "man",
+   "people": "goblin",
+   "body": "lean",
+   "enemy": "Goblin effigy-burner who lights small straw dolls so his chosen victims burn too",
+   "wears": "straw cloak, doll-hung belt, sackcloth mask",
+   "colours": [
+    "straw yellow",
+    "ember red",
+    "dark green"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "slender",
+   "enemy": "Orc tattoo-witch whose glowing inked serpents leave her skin to burn and curse enemies",
+   "wears": "narrow black chest wrap, low side-slit skirt",
+   "colours": [
+    "ink black",
+    "glowing violet",
+    "olive"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Orc high shaman who hangs a small burning red moon above those marked for death",
+   "wears": "antlered skull headdress, moon-painted chest, long loincloth",
+   "colours": [
+    "moon red",
+    "midnight blue",
+    "bone"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "voluptuous",
+   "enemy": "Dreaded ash-witch blowing cursed pyre ash from her palm that never stops burning",
+   "wears": "charred feather mantle, black hide gown, urn necklace",
+   "colours": [
+    "ash grey",
+    "coal black",
+    "ember red"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "Orc swineherd goading a bristling war boar into the enemy with a long prod",
+   "wears": "pigskin vest, muddy trousers, slop pouch",
+   "colours": [
+    "pig pink",
+    "mud brown",
+    "olive"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "curvy",
+   "enemy": "Goblin rat-catcher who whistles her giant leashed rat onto throats and ankles",
+   "wears": "rat-tail braid belt, cheese pouch, ragged jacket",
+   "colours": [
+    "rat grey",
+    "cheese yellow",
+    "olive green"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "goblin",
+   "sex": "man",
+   "people": "goblin",
+   "body": "slender",
+   "enemy": "Goblin toad-keeper whose cow-sized toad snatches foes with its tongue at his command",
+   "wears": "fly-net hat, waxed cape, long feeding pole",
+   "colours": [
+    "toad orange",
+    "swamp green",
+    "black"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "Orc swamp hunter who slips the chain on her snapping crocodile and follows with a spear",
+   "wears": "crocodile-hide top and loincloth, tooth necklace",
+   "colours": [
+    "crocodile green",
+    "ivory",
+    "rust"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "bear",
+   "enemy": "Orc mountain chief fighting beside the huge armoured cave bear that shares his den",
+   "wears": "bear-claw collar, scrap pauldrons, thick fur kilt",
+   "colours": [
+    "bear brown",
+    "iron",
+    "red"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Orc beast queen who sends a red-painted woolly rhinoceros crashing through shield walls",
+   "wears": "horn tiara, woolly bodice, bronze-ringed skirt",
+   "colours": [
+    "russet",
+    "bronze",
+    "red"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "orc",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Orc camp brawler who fights with bare fists and headbutts and shrugs off bruises",
+   "wears": "rag hand wraps, short leather trunks",
+   "colours": [
+    "olive",
+    "leather brown",
+    "off-white"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "goblin",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "athletic",
+   "enemy": "Goblin scrapper who climbs up her opponents, kicking, biting and boxing their ears",
+   "wears": "cropped rag shirt, bound shins, topknot ribbon",
+   "colours": [
+    "lime green",
+    "faded red",
+    "tan"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "goblin",
+   "sex": "man",
+   "people": "goblin",
+   "body": "lean",
+   "enemy": "Moss-bearded goblin hermit bouncing between foes with flying kicks, humming his wounds closed",
+   "wears": "simple sackcloth wrap, wooden bead string",
+   "colours": [
+    "moss green",
+    "sackcloth",
+    "wood brown"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Champion mud wrestler who slams and chokes foes and heals under fresh wet mud",
+   "wears": "mud-streaked leather bandeau, wide champion's belt, trunks",
+   "colours": [
+    "wet clay",
+    "olive",
+    "brass"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "ogre",
+   "sex": "man",
+   "people": "ogre",
+   "body": "hunk",
+   "enemy": "Unbeaten ogre fist-fighter with startlingly quick slaps that send armoured knights flying",
+   "wears": "thick rope girdle, broad cloth loincloth",
+   "colours": [
+    "blue green",
+    "rope tan",
+    "red"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "orc",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "Famed orc bonebreaker striking with knees and elbows, healing herself with deep roaring breaths",
+   "wears": "red chest bindings, split fighting skirt, bone anklets",
+   "colours": [
+    "red",
+    "bone",
+    "deep olive"
+   ]
+  }
+ ],
+ "read": true
+}

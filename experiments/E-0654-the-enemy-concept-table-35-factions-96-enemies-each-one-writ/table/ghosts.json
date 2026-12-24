@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "Ghostly castle gatekeeper who bars the way with a tall shield and thrusts his spear",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "hunk",
+  "look": "Translucent blue-grey skin, square stubbled jaw, cropped dark hair, glowing pale eyes, an old cut across the nose, shins fading into mist",
+  "expression": "stern and unmoving",
+  "clothes": "Short old mail shirt, open slate tabard with a faded tower badge, wide leather belt, bare thighs, worn ankle boots",
+  "weapon": "Tall iron-rimmed shield and long spear",
+  "colours": [
+   "deep slate",
+   "mist grey-blue",
+   "tarnished silver"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "Ghostly crypt lady who blocks blows with her carved coffin lid and swings an iron candlestick",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "thick",
+  "look": "Translucent grey-white skin, broad proud face, heavy chestnut hair falling from a jewelled net, bright cyan eyes, cobwebs across one shoulder",
+  "expression": "stubborn, unwelcoming glare",
+  "clothes": "Moth-eaten bottle-green velvet burial gown, low square neckline, skirt rotted away to the thighs, tarnished girdle, bare feet",
+  "weapon": "Carved oak coffin lid as shield, heavy iron candlestick",
+  "colours": [
+   "bottle green",
+   "dark oak",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "Ghostly prisoner who blocks every blow with floating bricks and punches with brick-covered fists",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "bara",
+  "look": "Huge chalk-white body, long matted black hair and beard, sunken glowing eyes, cracks of pale light running over his chest",
+  "expression": "grim, heavy stare",
+  "clothes": "Ragged slate-grey loincloth, thick iron collar with a snapped chain, crusts of dry mortar on shoulders and forearms",
+  "weapon": "Floating wall of red bricks, brick-covered fists",
+  "colours": [
+   "chalk white",
+   "brick red",
+   "deep slate"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "Ghostly shieldmaiden who fights with a short sword inside a circling ring of floating round shields",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Northern ghost",
+  "body": "athletic",
+  "look": "Blue-grey skin, strong cheekbones, ash-blonde hair in a high braided crest, violet eyes, a band of dark war paint across them",
+  "expression": "cold and watchful",
+  "clothes": "Short mail top baring the stomach, grey fur loincloth, bronze armrings, bronze-studded belt, fur-wrapped boots",
+  "weapon": "Ring of floating painted shields, short bronze-hilted sword",
+  "colours": [
+   "mist grey-blue",
+   "old bronze",
+   "faded violet"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "Drowned castle lord who fights behind a huge rusted portcullis and crushes foes with it",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "bear",
+  "look": "Towering, sea-green skin, long dripping grey beard tangled with weed, heavy brow, milky glowing eyes, barnacles along one cheek",
+  "expression": "brooding, lordly scowl",
+  "clothes": "Rusted breastplate over a hairy bare belly, waterlogged dark fur cloak, slate kilt, weed-hung iron coronet, water streaming from everything",
+  "weapon": "Torn-out iron portcullis with spiked lower bars",
+  "colours": [
+   "sea green",
+   "rust",
+   "deep slate"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "Creeping wall of merged dead soldiers that shoves forward behind shields and stabs with pikes",
+  "member": "the restless dead",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-sized mound of fused translucent soldiers, dozens of hollow faces and gripping arms, cyan light between them, mist rolling beneath",
+  "expression": "many mouths moaning",
+  "clothes": "Fused dented helmets, overlapping battered shields and torn slate tabards sunk into the ghostly mass",
+  "weapon": "Bristling pikes and a front of locked shields",
+  "colours": [
+   "mist grey-blue",
+   "deep slate",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "rogue-normal-a",
+  "who": "Hanged cutpurse who drops from above on his rope and stabs with two knives",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "slender",
+  "look": "Paper-white skin, sharp narrow face, tousled sandy hair, dark-ringed pale eyes, purple rope burn round his crooked neck",
+  "expression": "sly sideways stare",
+  "clothes": "Hemp noose with a long floating rope, open ragged white shirt, tight slate breeches, cut purses at the belt, bare feet",
+  "weapon": "Two short thin knives",
+  "colours": [
+   "shroud white",
+   "hemp tan",
+   "deep slate"
+  ]
+ },
+ {
+  "id": "rogue-normal-b",
+  "who": "Ghostly chambermaid who slips through walls and stabs from behind with long sewing shears",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "curvy",
+  "look": "Ash-pale skin, round pretty face, black hair in a slipping bun, empty white eyes, dark tear tracks, legs thinning to smoke",
+  "expression": "blank, unblinking calm",
+  "clothes": "Short grey smock low at the neck, white apron with a dried-blood stain, crooked white cap, dark stockings",
+  "weapon": "Long steel sewing shears held like a dagger",
+  "colours": [
+   "ash grey",
+   "shroud white",
+   "dried-blood red"
+  ]
+ },
+ {
+  "id": "rogue-elite-a",
+  "who": "Dead catfolk burglar who steps straight through shields and rakes throats with his claws",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "catfolk ghost",
+  "body": "lean",
+  "look": "Man-high, black cat's head, translucent smoke-black fur over long wiry muscle, torn ear, huge cyan eyes, three trap darts glowing in his chest, tail dissolving into smoke",
+  "expression": "flat-eared, silent hiss",
+  "clothes": "Faded violet sash knotted low over tight charcoal knee breeches, leather lockpick roll strapped to one thigh, dark forearm wraps, bare paws",
+  "weapon": "Long glowing cyan claws on both hands",
+  "colours": [
+   "smoke black",
+   "pale cyan",
+   "faded violet"
+  ]
+ },
+ {
+  "id": "rogue-elite-b",
+  "who": "Ghostly masquerade guest who waltzes past the front line and opens throats with a stiletto",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "slender",
+  "look": "Pearl-white skin, dark violet lips with black veins spreading from them, swept-up auburn curls, lilac eyes behind a mask",
+  "expression": "cool, elegant disdain",
+  "clothes": "Black half mask, faded violet silk ballgown slit to the hip, bare shoulders, long black gloves, pearl choker, dancing slippers",
+  "weapon": "Long thin stiletto",
+  "colours": [
+   "faded violet",
+   "black",
+   "pearl"
+  ]
+ },
+ {
+  "id": "rogue-boss-a",
+  "who": "Gibbeted highwayman who vanishes in fog and reappears behind his victim with a sabre",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "hunk",
+  "look": "Handsome moon-pale face, long black hair tied back, trimmed moustache, burning cyan eyes, crow-peck scars down one cheek",
+  "expression": "wicked half smirk",
+  "clothes": "Broken rusted gibbet hoops round bare chest and hips, long open midnight-blue coat, black tricorne, tight breeches, tall riding boots",
+  "weapon": "Curved cavalry sabre",
+  "colours": [
+   "midnight blue",
+   "rusted iron",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "rogue-boss-b",
+  "who": "Ghost bride who flickers from victim to victim, stabbing with a long carving knife",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "curvy",
+  "look": "Beautiful white face, full red lips, long loose honey-blonde hair floating upward, glowing cyan eyes streaming black kohl",
+  "expression": "tearful, burning fury",
+  "clothes": "Torn sheer white wedding skirts over bare legs, tight white corset with a blood-red stain, very long ragged veil, withered roses",
+  "weapon": "Long carving knife",
+  "colours": [
+   "shroud white",
+   "blood red",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "who": "Ghostly foot soldier who trades steady cuts and parries with a notched longsword",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "mature",
+  "look": "Weathered grey-blue face, deep lines, short grizzled beard, tired pale eyes, spear-hole glowing in his side, boots fading to fog",
+  "expression": "weary and resolute",
+  "clothes": "Slashed mud-brown gambeson hanging open over the chest, dented steel kettle hat, patched hose, single steel knee plate",
+  "weapon": "Notched two-handed longsword",
+  "colours": [
+   "mist grey-blue",
+   "mud brown",
+   "dull steel"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "who": "Desert caravan guard ghost who cuts with a scimitar while sand pours off her",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Southern ghost",
+  "body": "athletic",
+  "look": "Dark skin dusted with pale sand, cracked lips, hawk nose, black wavy hair, white glowing eyes, fingers trailing into sand",
+  "expression": "narrow-eyed focus",
+  "clothes": "Faded indigo headscarf blowing behind, white wrapped chest cloth, loose sand-coloured trousers slit up both sides, leather sword belt, sandals",
+  "weapon": "Broad curved scimitar",
+  "colours": [
+   "pale sand",
+   "faded indigo",
+   "shroud white"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "who": "Elf ghost who fights in graceful sweeping drills with a leaf-bladed spear",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "elf ghost",
+  "body": "lean",
+  "look": "Moon-silver skin, pointed ears, fine sharp face, waist-long white hair in one plait, green glowing eyes, moss creeping over a shoulder",
+  "expression": "serene and distant",
+  "clothes": "Broken harness of silver leaf-shaped scales over one side of a bare chest, trailing silver sash, moss-green hip cloth, greaves",
+  "weapon": "Long spear with a leaf-shaped blade",
+  "colours": [
+   "moon silver",
+   "pale cyan",
+   "moss green"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "who": "Ghostly duellist who fences with a rapier and a pale glowing parrying dagger",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "slender",
+  "look": "Milk-white skin, angular face, chin-length copper hair, rose-lit eyes, beauty spot, small glowing sword wound beneath the collarbone",
+  "expression": "one eyebrow raised coolly",
+  "clothes": "White shirt open low over a chest binding and stained rose-red, tight slate breeches, high black boots, one leather glove",
+  "weapon": "Slim rapier and torch-pale parrying dagger",
+  "colours": [
+   "shroud white",
+   "dawn rose",
+   "deep slate"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "who": "Ghostly mercenary captain who fights with broadsword in one hand and flintlock pistol in the other",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "bara",
+  "look": "Massive, grey-blue skin, big curled ginger moustache and side-whiskers, eyepatch, one blazing violet eye, bullet holes glowing in his arms",
+  "expression": "proud, battle-hard glower",
+  "clothes": "Battered cuirass with tarnished gold trim, violet slashed sleeves, wide hat with broken plumes, short puffed breeches, thigh boots",
+  "weapon": "Heavy broadsword and long flintlock pistol",
+  "colours": [
+   "faded violet",
+   "tarnished gold",
+   "mist grey-blue"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "who": "Beheaded ghost queen who fights with the heavy executioner's sword that killed her",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "voluptuous",
+  "look": "White powdered skin, regal arched brows, dark red hair piled high, violet eyes, head floating a finger's width above her neck",
+  "expression": "haughty, icy contempt",
+  "clothes": "Low-cut royal violet gown split at the front over bare legs, crimson ribbon binding her neck, gold crown, torn lace collar",
+  "weapon": "Broad, blunt-tipped executioner's sword",
+  "colours": [
+   "royal violet",
+   "crimson",
+   "shroud white"
+  ]
+ },
+ {
+  "id": "berserker-normal-a",
+  "who": "Arrow-riddled raider ghost who charges straight in, chopping with a broken-hafted axe",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Northern ghost",
+  "body": "bara",
+  "look": "Huge grey-blue body stuck with a dozen arrows, wild blond beard and mane, blood-red glowing eyes, blue knot tattoos on his chest",
+  "expression": "roaring battle rage",
+  "clothes": "Torn wolf-grey fur loincloth, broad leather belt with an iron buckle, leather wrist wraps, bare feet",
+  "weapon": "Bearded axe with a broken-off haft",
+  "colours": [
+   "mist grey-blue",
+   "wolf grey",
+   "blood red"
+  ]
+ },
+ {
+  "id": "berserker-normal-b",
+  "who": "Shrieking madwoman ghost who rushes in and flails the broken chains on her wrists",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "slender",
+  "look": "Wiry, dirty-white skin, hollow cheeks, enormous sickly green eyes, black hair hacked short in uneven tufts, jaw stretched too wide",
+  "expression": "wide-mouthed shriek",
+  "clothes": "Ripped, dirty white shift ending high on the thigh, iron shackles on wrists and ankles, bare feet",
+  "weapon": "Two long broken chains swung from wrist shackles",
+  "colours": [
+   "dirty white",
+   "iron grey",
+   "sickly green"
+  ]
+ },
+ {
+  "id": "berserker-elite-a",
+  "who": "Drowned galley slave who smashes wildly all around him with a splintered oar",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Southern ghost",
+  "body": "hunk",
+  "look": "Deep brown skin with a teal sheen, shaved head, broad rower's shoulders, old lash scars, cyan eyes, water running from his mouth",
+  "expression": "teeth bared, straining",
+  "clothes": "Wet teal loincloth clinging to the hips, iron ankle chain, strands of dark seaweed over the shoulders",
+  "weapon": "Long, heavy, splintered galley oar",
+  "colours": [
+   "deep teal",
+   "driftwood brown",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "berserker-elite-b",
+  "who": "Orc raider ghost who charges without stopping, swinging an axe in each hand",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "orc ghost",
+  "body": "thick",
+  "look": "Translucent grey-green skin, heavy muscles, lower tusks, one broken, black topknot with shaved sides, violet eyes, handprint war paint on stomach",
+  "expression": "snarling, eager for blood",
+  "clothes": "Hide breast band, torn violet-grey loincloth, strings of bone beads at neck and hips, fur anklets",
+  "weapon": "Two crude single-bladed axes",
+  "colours": [
+   "grey-green",
+   "bone",
+   "faded violet"
+  ]
+ },
+ {
+  "id": "berserker-boss-a",
+  "who": "Dead arena champion who fights with the trident pulled from his own ghostly chest",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Southern ghost",
+  "body": "bara",
+  "look": "Gigantic, olive skin glowing ghostly blue, oiled muscles, three shining holes in his chest, broad scarred face, short dark beard, blazing pale blue eyes",
+  "expression": "savage, triumphant bellow",
+  "clothes": "Open-faced bronze helm with a tall red crest, single bronze shoulder guard, studded leather loincloth, red-wrapped forearms, sandals",
+  "weapon": "Long bronze trident with a bloodied head",
+  "colours": [
+   "old bronze",
+   "ghostly blue",
+   "arena red"
+  ]
+ },
+ {
+  "id": "berserker-boss-b",
+  "who": "Giant riderless warhorse ghost that gallops through the ranks and tramples everyone it reaches",
+  "member": "the restless dead",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Twice a horse's size, storm-grey translucent body, flanks full of broken lances, streaming fog mane, blazing cyan eyes and nostrils",
+  "expression": "wild-eyed, screaming",
+  "clothes": "Shredded faded crimson caparison, cracked steel head and chest armour, empty broken saddle, snapped reins",
+  "weapon": "Huge glowing iron-shod hooves and crushing chest",
+  "colours": [
+   "storm grey",
+   "pale cyan",
+   "faded crimson"
+  ]
+ },
+ {
+  "id": "sniper-normal-a",
+  "who": "Drowned marsh fowler who levels an enormously long duck gun and fires one heavy shot",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "musclegut",
+  "look": "Translucent grey-blue skin, broad weathered face, drooping wet brown moustache, one eye squinting, the other glowing pale, duckweed on his shoulders",
+  "expression": "patient one-eyed squint",
+  "clothes": "Reed-green waxed coat hanging open over a bare solid belly, flat leather cap, marsh-brown breeches, thigh-high wading boots, shot pouch",
+  "weapon": "Enormously long, wide-barrelled flintlock duck gun",
+  "colours": [
+   "reed green",
+   "marsh brown",
+   "mist grey-blue"
+  ]
+ },
+ {
+  "id": "sniper-normal-b",
+  "who": "Frozen huntress ghost who shoots long ice-coated arrows from a tall bow",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Northern ghost",
+  "body": "athletic",
+  "look": "Ice-blue skin, frost on lashes and lips, long straight white-blonde hair frozen into icicles, silver eyes, strong archer's arms",
+  "expression": "still, held breath",
+  "clothes": "Frosted fox-fur bodice, brown fur-trimmed hip wrap open at the thigh, fur boots, leather arm guard, snow clinging everywhere",
+  "weapon": "Tall yew bow with ice-coated arrows",
+  "colours": [
+   "ice blue",
+   "snow white",
+   "fox brown"
+  ]
+ },
+ {
+  "id": "sniper-elite-a",
+  "who": "Blindfolded soldier ghost who aims a long musket by the sound of heartbeats",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "lean",
+  "look": "Bone-pale skin, gaunt handsome face, shaggy light brown hair, stubble, blue glow behind the blindfold, five bullet holes in his chest",
+  "expression": "head tilted, listening",
+  "clothes": "White blindfold, faded blue uniform coat unbuttoned over a bare chest, white breeches, black gaiters, cut rope on one wrist",
+  "weapon": "Very long black-barrelled musket",
+  "colours": [
+   "faded blue",
+   "shroud white",
+   "powder black"
+  ]
+ },
+ {
+  "id": "sniper-elite-b",
+  "who": "Black-veiled widow ghost who takes slow, perfect shots with a long hunting flintlock",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "voluptuous",
+  "look": "Pearl-grey skin, mature elegant face, dark plum lips, silver-streaked black hair in a low chignon, violet eyes shining through her veil",
+  "expression": "composed, lethal sorrow",
+  "clothes": "Black lace mourning gown with a deep neckline and split skirt, short black veil, lace gloves, garters, violet brooch",
+  "weapon": "Long hunting flintlock with silver engraving",
+  "colours": [
+   "mourning black",
+   "faded violet",
+   "pearl grey"
+  ]
+ },
+ {
+  "id": "sniper-boss-a",
+  "who": "Notorious king-killing shade whose silver wheel-lock rifle sends one ghostly ball through any wall",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "shade",
+  "body": "hunk",
+  "look": "Ink-black shadow skin over carved muscle, chiselled clean-shaven face half lost in darkness, one pale cyan eye burning like a gunsight",
+  "expression": "emotionless, fixed stare",
+  "clothes": "Hooded cloak of living shadow, bare chest crossed by a silver-buckled strap, black gloves, close black breeches, soft boots",
+  "weapon": "Long silver wheel-lock rifle with glowing muzzle",
+  "colours": [
+   "ink black",
+   "silver",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "sniper-boss-b",
+  "who": "Elf lady ghost who shoots shafts of moonlight from a tall bow strung with hair",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "elf ghost",
+  "body": "slender",
+  "look": "Luminous moon-white skin, pointed ears, delicate ageless face, silver-lilac hair flowing past her feet into mist, pupil-less shining eyes",
+  "expression": "lonely, far-off gaze",
+  "clothes": "Sheer trailing silver gown, opaque leaf embroidery over chest and hips, silver leaf circlet, bare arms, one silver finger guard",
+  "weapon": "Tall silver bow strung with hair, moonlight arrows",
+  "colours": [
+   "moon white",
+   "lilac",
+   "silver"
+  ]
+ },
+ {
+  "id": "shooter-normal-a",
+  "who": "Drowned ship's marine who fires cold blue flame from a dripping pair of pistols",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "hunk",
+  "look": "Blue-white wet skin, strong jaw, dripping dark curls, sea-foam eyes, anchor tattoo on his chest, small crab on his shoulder",
+  "expression": "hard, steady frown",
+  "clothes": "Soaked navy coat open on a bare chest, tarnished brass buttons, clinging white breeches, white crossbelt, waterlogged boots",
+  "weapon": "Two dripping flintlock pistols spitting blue flame",
+  "colours": [
+   "navy blue",
+   "sea foam",
+   "tarnished brass"
+  ]
+ },
+ {
+  "id": "shooter-normal-b",
+  "who": "Ghostly hill shepherdess who whirls a sling and shoots glowing pebbles one after another",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Southern ghost",
+  "body": "athletic",
+  "look": "Translucent olive skin, strong straight nose, thick dark curls blown sideways, pale cyan eyes, scraped knees, feet fading into hill fog",
+  "expression": "steady, sharp-eyed frown",
+  "clothes": "Cropped cream fleece vest laced over the chest, short madder-red wool skirt, woven belt with a pebble pouch, laced sandals",
+  "weapon": "Long braided sling with glowing cyan pebbles",
+  "colours": [
+   "fleece cream",
+   "madder red",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "shooter-elite-a",
+  "who": "Dead fortress guard who pumps a repeating crossbow, pouring glowing bolts into the squad",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Eastern ghost",
+  "body": "bara",
+  "look": "Translucent ash-grey skin, broad hard-boned face, short black beard, black topknot coming loose, pale jade eyes, siege arrow through one shoulder, feet fading into mist",
+  "expression": "grim, tight-jawed focus",
+  "clothes": "Battered jade-green lacquered lamellar cuirass with missing plates, bare heavy arms, bronze-studded bracers, split slate battle skirt, bolt case at the hip, cloth boots",
+  "weapon": "Lever-worked repeating crossbow with a tall wooden bolt box",
+  "colours": [
+   "jade green",
+   "ash grey",
+   "old bronze"
+  ]
+ },
+ {
+  "id": "shooter-elite-b",
+  "who": "Wolfkin huntress ghost who looses shortbow arrows three at a time",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "wolfkin ghost",
+  "body": "athletic",
+  "look": "Pale human skin, grey wolf ears, bushy smoke-tipped tail, shaggy ash-grey hair, cyan eyes, small fangs, claw scar across her ribs",
+  "expression": "hungry hunter's stare",
+  "clothes": "Hide chest wrap, pine-green loincloth, leather quiver strap, wire snare biting round one ankle and trailing a broken end",
+  "weapon": "Short horn bow with three nocked arrows",
+  "colours": [
+   "ash grey",
+   "pine green",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "shooter-boss-a",
+  "who": "Notorious gambler ghost who draws and fires two flintlocks in a blink",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "mature",
+  "look": "Lean silver-haired rake, grey-blue skin, pointed goatee, gold tooth, glinting golden eyes, smoking bullet hole over his heart",
+  "expression": "crooked gambler's grin",
+  "clothes": "Wine-red brocade waistcoat open on a bare chest, lace cuffs, necklace of bone dice, black breeches, gold-buckled shoes",
+  "weapon": "Two ornate gold-inlaid flintlock pistols",
+  "colours": [
+   "wine red",
+   "tarnished gold",
+   "mist grey-blue"
+  ]
+ },
+ {
+  "id": "shooter-boss-b",
+  "who": "Ghostly fort commandant who signals with her sabre as seven floating muskets fire by turns",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "curvy",
+  "look": "Cyan-lit pale skin, proud sharp face, thick dark brown hair in a long military queue, white eyes, powder burn along her jaw",
+  "expression": "commanding, mid-shout",
+  "clothes": "Faded scarlet officer's coat worn open over a slate corset, white sash, gold epaulettes, short breeches, tall black boots",
+  "weapon": "Seven floating muskets with bayonets, slim signalling sabre",
+  "colours": [
+   "pale cyan",
+   "faded scarlet",
+   "deep slate"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "Scalded castle cook ghost, wreathed in steam, who hurls cleavers and iron pans",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "musclegut",
+  "look": "Steam-white skin with blotchy pink scalds, bald head, thick black moustache, double chin, boiling white eyes, meaty arms",
+  "expression": "red-faced, furious bawl",
+  "clothes": "Long greasy brown leather apron over a bare torso, rolled-down breeches, rag round the neck, wooden clogs",
+  "weapon": "Meat cleavers and heavy iron pans",
+  "colours": [
+   "steam white",
+   "greasy brown",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "Drowned fisherwoman ghost, tangled in her net, who throws barbed fish spears",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Southern ghost",
+  "body": "curvy",
+  "look": "Bronze skin tinted sea-green, full lips, long wet black ringlets with tiny shells, coral growing on one shoulder, aqua eyes",
+  "expression": "sullen, soaked glower",
+  "clothes": "Clinging tan fishing net draped over coral-coloured wet chest and hip wraps, cork floats, rope belt, bare feet",
+  "weapon": "Bundle of barbed fish spears",
+  "colours": [
+   "sea green",
+   "rope tan",
+   "coral"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "Gravedigger ghost who lifts whole headstones over his head and hurls them",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "bear",
+  "look": "Hulking, stone-grey skin caked in soil, scruffy dark red beard, cyan eyes, torn black fingernails, small roots tangled in his hair",
+  "expression": "heavy-browed, murderous glower",
+  "clothes": "Earth-caked brown shirt open to the waist, sagging leather braces, rough trousers, heavy hobnailed boots",
+  "weapon": "Mossy carved headstone, short spade on his back",
+  "colours": [
+   "grave brown",
+   "stone grey",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "Ghostly fairground target woman who throws glittering knives in fast, neat fans",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "slender",
+  "look": "White-powdered face, painted violet star round one eye, strawberry-blonde curls in two bunches, gold eyes, knife hilt standing in her breastbone",
+  "expression": "spiteful showgirl pout",
+  "clothes": "Faded violet spangled bodice, short white and violet striped skirt, dull gold trim, torn stockings, laced ankle boots",
+  "weapon": "Fans of balanced throwing knives",
+  "colours": [
+   "faded violet",
+   "dull gold",
+   "shroud white"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "Drowned whaling captain who hurls harpoons and hauls the wounded in by rope",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Northern ghost",
+  "body": "bara",
+  "look": "Giant, storm-blue skin, salt-white square beard without moustache, scarred blind eye, one glowing eye, whale tattoos over huge arms",
+  "expression": "merciless, wind-bitten glare",
+  "clothes": "Open slate oilskin coat streaming water, harpoon rope wound across the bare chest, whalebone buttons, sealskin breeches, sea boots",
+  "weapon": "Long barbed whaling harpoons on thick rope",
+  "colours": [
+   "storm blue",
+   "whalebone white",
+   "deep slate"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "Howling poltergeist whirlwind that hurls a whole house's furniture at its enemies",
+  "member": "the restless dead",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-high whirlwind of dusty violet mist, gaping stretched face with cyan pits for eyes, long vaporous arms, narrow spinning tail",
+  "expression": "endless gaping howl",
+  "clothes": "Whirling torn violet curtains wrapped round it like ragged sleeves",
+  "weapon": "Flying walnut chairs, doors, tables and cutlery",
+  "colours": [
+   "dusty violet",
+   "pale cyan",
+   "walnut brown"
+  ]
+ },
+ {
+  "id": "artillerist-normal-a",
+  "who": "Ghostly gunner who lobs blue-fire shells over the lines from a hand mortar",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "hunk",
+  "look": "Soot-black smudged skin, blue flame glowing through cracks along one side, singed short black hair, missing eyebrows, blue eyes",
+  "expression": "gritted teeth, bracing",
+  "clothes": "Scorched black leather apron over a bare chest, brass-tipped powder horn, thick gloves, burnt grey breeches, boots",
+  "weapon": "Stubby brass hand mortar with blue-burning shells",
+  "colours": [
+   "soot black",
+   "blue flame",
+   "brass"
+  ]
+ },
+ {
+  "id": "artillerist-normal-b",
+  "who": "Ship's powder woman ghost who sprays grapeshot from a swivel gun held at the hip",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "thick",
+  "look": "Smoke-grey skin, sturdy arms, wide freckled face, billowing grey smoke for hair with orange sparks in it, ember eyes, gapped teeth",
+  "expression": "loud, reckless yell",
+  "clothes": "Singed blue and white striped chest wrap, faded blue cut-off breeches, rope belt with powder cartridges, bare feet",
+  "weapon": "Iron swivel gun on a shoulder strap",
+  "colours": [
+   "smoke grey",
+   "ember orange",
+   "faded blue"
+  ]
+ },
+ {
+  "id": "artillerist-elite-a",
+  "who": "Drowned bell-ringer who swings a great bronze bell whose toll batters everyone",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "bara",
+  "look": "Enormous hunched shoulders, verdigris-stained slate skin, tonsured dark hair, heavy brow, cyan light in eyes and ears, dripping water",
+  "expression": "mournful, mouth hanging open",
+  "clothes": "Wet slate sackcloth kilt, thick bell ropes crossed over bare shoulders and chest, small tarnished cross, bare feet",
+  "weapon": "Huge verdigris-covered church bell on ropes",
+  "colours": [
+   "verdigris",
+   "deep slate",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "artillerist-elite-b",
+  "who": "Ghostly siege engineer whose smoking back-carried rack rains fire arrows on everyone",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Eastern ghost",
+  "body": "athletic",
+  "look": "Ash-white skin, lean toned stomach, black hair in a stubby ponytail, burn scar on her neck, red glow behind goggle lenses",
+  "expression": "sharp, calculating frown",
+  "clothes": "Short faded red work coat worn open, white chest binding, brass-rimmed goggles, slate knee trousers, tool belt, straw sandals",
+  "weapon": "Wooden back rack of smoking fire arrows",
+  "colours": [
+   "ash white",
+   "faded red",
+   "deep slate"
+  ]
+ },
+ {
+  "id": "artillerist-boss-a",
+  "who": "Ghostly lighthouse keeper who burns the whole squad with the beam of his huge lamp",
+  "member": "the restless dead",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "mature",
+  "look": "Tall, fog-white skin, rugged lined face, thick salt-and-pepper beard, both eyes blazing gold like lamps, fog pouring off his shoulders",
+  "expression": "solemn, unforgiving stare",
+  "clothes": "Heavy midnight-blue sea coat open over a bare grey-haired chest, dark knitted cap, wool trousers, tall sea boots, brass keys",
+  "weapon": "Huge brass lighthouse lamp with ribbed glass lens",
+  "colours": [
+   "lamp gold",
+   "midnight blue",
+   "fog white"
+  ]
+ },
+ {
+  "id": "artillerist-boss-b",
+  "who": "Rib-hulled ghost ship that glides over land in fog and fires whole broadsides",
+  "member": "the restless dead",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Full-sized ship, rotten teal hull open like a ribcage, cyan fire burning inside, snarling skull-faced figurehead, glowing stern-window eyes",
+  "expression": "hollow figurehead snarl",
+  "clothes": "Tattered shroud-white sails, trailing weed, snapped rigging and barnacled chains",
+  "weapon": "Rows of cannons firing cyan flame, jagged bowsprit",
+  "colours": [
+   "pale cyan",
+   "rotten teal",
+   "shroud white"
+  ]
+ },
+ {
+  "id": "hexer-normal-a",
+  "who": "Dead minstrel whose sad lute song drains the strength from every arm.",
+  "member": "ghost",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "slender",
+  "look": "Translucent grey-blue skin, narrow handsome face, shoulder-length wavy chestnut hair faded at the tips, heavy-lidded pale eyes, small pointed beard",
+  "expression": "wistful, eyes half closed",
+  "clothes": "Faded violet doublet unlaced to the navel, parted hose in dusty green and grey-blue, limp feathered cap, soft pointed shoes",
+  "weapon": "Cracked lute with glowing pale strings",
+  "colours": [
+   "faded violet",
+   "dusty green",
+   "mist grey-blue"
+  ]
+ },
+ {
+  "id": "hexer-normal-b",
+  "who": "Veiled funeral mourner whose endless weeping makes limbs heavy and slow.",
+  "member": "ghost",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "curvy",
+  "look": "Translucent white skin, soft round adult face, sleek black hair in a low knot, swollen dark eyes, glowing blue tears streaking both cheeks",
+  "expression": "weeping, lips parted",
+  "clothes": "Sheer black veil to the elbows, clinging black mourning dress with a bare low back and a trailing torn hem, black ribbon choker",
+  "weapon": "Streams of glowing blue tears, wet white handkerchief",
+  "colours": [
+   "black",
+   "tear blue",
+   "shroud white"
+  ]
+ },
+ {
+  "id": "hexer-elite-a",
+  "who": "Dead portrait painter who paints his foes thin and frail, and so they become.",
+  "member": "ghost",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "lean",
+  "look": "Translucent ochre-tinged skin, sharp cheekbones, tousled sandy hair, thin waxed moustache, one eye pale and one dark, paint-smeared fingers",
+  "expression": "cold, measuring squint",
+  "clothes": "Paint-stained cream smock hanging open over a bare chest, slouched faded violet velvet beret, loose grey-blue breeches, bare feet",
+  "weapon": "Long glowing paintbrush and a small framed canvas",
+  "colours": [
+   "pale ochre",
+   "faded violet",
+   "mist grey-blue"
+  ]
+ },
+ {
+  "id": "hexer-elite-b",
+  "who": "Tall haunted mirror with pale reaching arms, aging and weakening whoever it reflects.",
+  "member": "ghost",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high floating oval mirror, cracked silver glass rippling like water, blurred hollow-eyed face deep inside, six long pale arms reaching out",
+  "expression": "hollow, silent stare",
+  "clothes": "Cracked gilt frame carved with withered roses, torn grey dust sheet sliding off one corner and trailing below",
+  "weapon": "Six grasping pale arms and withering silver reflection",
+  "colours": [
+   "mirror silver",
+   "tarnished gold",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "hexer-boss-a",
+  "who": "Starved wraith king whose hunger drains the strength of everyone near him.",
+  "member": "wraith",
+  "sex": "man",
+  "people": "wraith",
+  "body": "lean",
+  "look": "Very tall, bone-white skin tight over wiry muscle, gaunt regal face, long thin white hair, sunken eyes burning violet, black-nailed fingers",
+  "expression": "ravenous, jaw hanging open",
+  "clothes": "Oversized old gold crown slipping over his brow, moth-eaten ermine mantle on bare shoulders, loose faded violet loincloth with a gold clasp",
+  "weapon": "Empty gold goblet sucking in violet mist",
+  "colours": [
+   "bone white",
+   "faded violet",
+   "old gold"
+  ]
+ },
+ {
+  "id": "hexer-boss-b",
+  "who": "Drifting noblewoman among floating bed curtains who drags whole squads into slumber.",
+  "member": "ghost",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "voluptuous",
+  "look": "Luminous pearl skin, full sleepy face, enormous cloud of floating dark blue-black hair, long lashes, silver eyes barely open, beauty spot by her lip",
+  "expression": "drowsy, dreaming calm",
+  "clothes": "Sheer lavender silk nightgown slipping off one shoulder, opaque at chest and hips, pearl ribbons, midnight blue bed curtains billowing around her",
+  "weapon": "Coiling midnight bed curtains and lavender sleeping mist",
+  "colours": [
+   "midnight blue",
+   "lavender",
+   "pearl"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "Dead wizard's assistant whose fatal spell still bursts from his chest at everyone.",
+  "member": "ghost",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "hunk",
+  "look": "Translucent slate skin, square clean-shaven jaw, short brown hair blown straight back and smoking, glowing cyan cracks branching across his broad chest",
+  "expression": "startled, teeth clenched",
+  "clothes": "Scorched brown robe blasted open at the front with smouldering edges, singed slate trousers torn at the knees, one leather shoulder satchel",
+  "weapon": "Branching cyan lightning bursting from his chest",
+  "colours": [
+   "electric cyan",
+   "scorched brown",
+   "deep slate"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "Dead woman from a plague pit whose spinning dance spreads freezing grave-fog over everyone.",
+  "member": "ghost",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "slender",
+  "look": "Translucent waxen skin, delicate hollow-cheeked face, long straw-blonde hair flung out by spinning, yellow-green eyes, dark violet blotches on neck and thighs",
+  "expression": "entranced, head thrown back",
+  "clothes": "Loosened white winding sheet knotted at chest and hip with long trailing ends, bare legs and feet, wilted violet flower crown",
+  "weapon": "Swirling yellow-green grave-fog from her sheet ends",
+  "colours": [
+   "shroud white",
+   "sickly yellow-green",
+   "faded violet"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "Drowned ship's wizard who brings a towering black wave down on everyone.",
+  "member": "ghost",
+  "sex": "man",
+  "people": "Southern ghost",
+  "body": "bara",
+  "look": "Dark brown skin with a blue ghostly sheen, massive wet chest, thick black locs dripping seawater, full beard, foam-white eyes, coral on one shoulder",
+  "expression": "thunderous scowl",
+  "clothes": "Soaked black-blue robe hanging open, coral pink sash knotted low, short wet breeches, strings of shell charms at neck and wrists",
+  "weapon": "Driftwood staff raising a black foaming wave",
+  "colours": [
+   "black-blue",
+   "sea foam",
+   "coral pink"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "Dead festival lantern-bearer who sends burning paper lanterns drifting down to burst over everyone",
+  "member": "ghost",
+  "sex": "woman",
+  "people": "Eastern ghost",
+  "body": "curvy",
+  "look": "Translucent ivory skin lit blue from below, heart-shaped adult face, black hair in looped coils with red cords, glowing blue eyes",
+  "expression": "hushed, sorrowful calm",
+  "clothes": "Persimmon-red festival robe slipping from one shoulder and parted high on the thigh, wide black sash, black lacquered sandals",
+  "weapon": "Swarm of floating paper lanterns burning cold blue",
+  "colours": [
+   "persimmon red",
+   "cold blue",
+   "lacquer black"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "Dead cathedral organist ringed by floating organ pipes whose thundering chords shatter whole ranks.",
+  "member": "ghost",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "mature",
+  "look": "Tall, translucent grey skin, stern lined face, swept-back iron-grey mane, thick dark brows, blazing violet eyes, silver-haired firm chest, long fingers",
+  "expression": "furious, commanding glare",
+  "clothes": "Rotted black cassock open to the waist, torn lace surplice hanging from his shoulders, faded violet stole, black trousers, bare hands",
+  "weapon": "Ring of floating silver organ pipes, spectral keyboard",
+  "colours": [
+   "black",
+   "pipe silver",
+   "faded violet"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "Ancient banshee whose towering scream breaks walls and bones alike.",
+  "member": "banshee",
+  "sex": "woman",
+  "people": "banshee",
+  "body": "voluptuous",
+  "look": "Towering, silver-pale skin, beautiful severe face with dark tear-stained eyes, huge storm of silver-white hair streaming upward, throat glowing cyan",
+  "expression": "screaming, mouth stretched wide",
+  "clothes": "Trailing storm-violet gown dissolving into thundercloud at the hem, deep neckline, slit to the hip, heavy twisted silver torc, silver armlets",
+  "weapon": "Visible rings of cyan sound from her mouth",
+  "colours": [
+   "storm violet",
+   "silver",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "who": "Ink-stained dead scholar who hurls a lance of cold light from his book.",
+  "member": "ghost",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "slender",
+  "look": "Translucent parchment-pale skin, fine-boned clean-shaven face, untidy black hair tied at the nape, ink running from fingertips to elbows, tired cyan eyes",
+  "expression": "frowning in concentration",
+  "clothes": "Ink-blue scholar's gown open over a bare slim chest, round brass spectacles, loose parchment-coloured breeches, quill behind one ear",
+  "weapon": "Open floating book firing a pale cyan lance",
+  "colours": [
+   "ink blue",
+   "parchment",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "who": "Drowned marsh woman who sends one lantern flame straight into one victim.",
+  "member": "ghost",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "curvy",
+  "look": "Translucent green-tinged skin, freckled round-cheeked adult face, long wet auburn hair threaded with reeds, glassy green eyes, mud to the knees",
+  "expression": "lost, pleading stare",
+  "clothes": "Wet marsh-green shift clinging to chest and hips, torn high on one thigh, muddy peat-brown shawl around her elbows, bare feet",
+  "weapon": "Rusty hand lantern shooting one blue flame",
+  "colours": [
+   "marsh green",
+   "blue flame",
+   "peat brown"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "who": "Living nobleman possessed by a wraith that blasts one searing beam from his eyes.",
+  "member": "mediums and the possessed",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Solid warm tan skin, chiselled stubbled face, golden-blond hair lifted as if underwater, eyes blazing cyan, translucent wraith rising from his back",
+  "expression": "agonised, straining snarl",
+  "clothes": "White silk shirt torn open to the waist, royal blue velvet doublet hanging from one arm, tight dark breeches, polished riding boots",
+  "weapon": "Searing cyan beam from his eyes",
+  "colours": [
+   "warm flesh",
+   "pale cyan",
+   "royal blue"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "who": "Dead court harpist who draws back one string and looses a piercing note at one victim",
+  "member": "ghost",
+  "sex": "woman",
+  "people": "Southern ghost",
+  "body": "slender",
+  "look": "Deep brown translucent skin, long elegant neck, high cheekbones, many thin black braids tipped with gold beads, amber eyes, glowing fingertips",
+  "expression": "cool, unhurried aim",
+  "clothes": "Peacock-green silk wrap tied at the neck, bare back, skirt slit to the hip, wide gold collar, gold anklets, bare feet",
+  "weapon": "Curved gilded hand harp loosing a golden sound-bolt",
+  "colours": [
+   "peacock green",
+   "harp gold",
+   "mist grey-blue"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "who": "Wraith judge who condemns one victim, and a great ghostly axe falls on them.",
+  "member": "wraith",
+  "sex": "man",
+  "people": "wraith",
+  "body": "bear",
+  "look": "Huge and broad, ashen skin, heavy jowled face with thick black beard, burning red eyes under a white wig, dark-haired chest",
+  "expression": "merciless, pointing glower",
+  "clothes": "Black judge's robe open over his bare chest, long curled white wig, heavy iron chain of office, blood-red sash, black breeches",
+  "weapon": "Black gavel commanding a giant floating ghostly axe",
+  "colours": [
+   "black",
+   "bone white",
+   "blood red"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "who": "Dead sorceress-queen who gathers the moon's light into a single killing bolt.",
+  "member": "ghost",
+  "sex": "woman",
+  "people": "Southern ghost",
+  "body": "voluptuous",
+  "look": "Bronze skin glowing moon-white at the edges, proud full-lipped face, straight black hair to the waist, kohl-lined lapis eyes, gold-dusted shoulders",
+  "expression": "haughty, chin raised",
+  "clothes": "Sheer white burial linen wound closely over chest and hips, broad gold and lapis collar, tall gold headdress, gold armlets, trailing loose bandages",
+  "weapon": "Gold crescent sceptre holding a blazing moonlight orb",
+  "colours": [
+   "moon white",
+   "tomb gold",
+   "lapis blue"
+  ]
+ },
+ {
+  "id": "summoner-normal-a",
+  "who": "Living medium whose incense smoke becomes clawing ghosts that fight for him.",
+  "member": "mediums and the possessed",
+  "sex": "man",
+  "people": "Western human",
+  "body": "mature",
+  "look": "Solid olive skin, handsome creased face, greying dark hair slicked back, neat salt-and-pepper beard, dark-ringed brown eyes, faint smoke at his nostrils",
+  "expression": "intent, one brow raised",
+  "clothes": "Plum velvet robe open over a hairy chest, black trousers spotted with yellow candle wax, silver rings, worn velvet slippers",
+  "weapon": "Swinging brass incense burner pouring clawed smoke ghosts",
+  "colours": [
+   "plum",
+   "smoke white",
+   "candle yellow"
+  ]
+ },
+ {
+  "id": "summoner-normal-b",
+  "who": "Dead churchyard keeper who rings a handbell to raise shades from their graves.",
+  "member": "ghost",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "slender",
+  "look": "Translucent stone-grey skin, long solemn face, thick dark brown braid over one shoulder, pale cyan eyes, fine moss growing along her collarbones",
+  "expression": "solemn, tight-lipped",
+  "clothes": "Short moss-green hooded cape, tightly laced stone-grey dress slit up one leg, large iron key ring at the hip, ankle boots",
+  "weapon": "Iron handbell raising small cyan shades",
+  "colours": [
+   "moss green",
+   "stone grey",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "summoner-elite-a",
+  "who": "Slain hornblower whose war horn calls dead comrades charging out of the mist.",
+  "member": "ghost",
+  "sex": "man",
+  "people": "Northern ghost",
+  "body": "hunk",
+  "look": "Translucent grey-blue skin, strong bearded face, copper-red hair in two war braids, blue knotwork tattoos on chest, old spear scar through his ribs",
+  "expression": "fierce, cheeks puffed blowing",
+  "clothes": "Deep brown bearskin over bare chest and shoulders, studded leather kilt, wide belt with a horn buckle, fur-wrapped boots",
+  "weapon": "Great curved ivory war horn calling misty warriors",
+  "colours": [
+   "mist grey-blue",
+   "horn ivory",
+   "deep brown"
+  ]
+ },
+ {
+  "id": "summoner-elite-b",
+  "who": "Living spirit-caller who leads bound shades to battle on ribbons of paper charms.",
+  "member": "mediums and the possessed",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "curvy",
+  "look": "Solid fair warm skin, oval face with vermilion eye paint, glossy black hair in a high ponytail with a straight fringe, dark brown eyes",
+  "expression": "calm, commanding gaze",
+  "clothes": "White wrap top cut low with loose detached sleeves, vermilion skirt slit to both hips, paper charms tucked in the waistband, white split-toed socks, sandals",
+  "weapon": "Long paper-charm ribbons leashing two violet shades",
+  "colours": [
+   "vermilion",
+   "paper white",
+   "faded violet"
+  ]
+ },
+ {
+  "id": "summoner-boss-a",
+  "who": "Ferryman of the dead whose lantern pole calls drowned passengers up to fight.",
+  "member": "shade",
+  "sex": "man",
+  "people": "shade",
+  "body": "bara",
+  "look": "Gigantic, river-black skin gleaming wet, enormous shoulders, hard shadowed face with a square jaw, green lantern-glow eyes, black water running down his chest",
+  "expression": "grim, unblinking",
+  "clothes": "Ragged black hooded cloak open over his bare torso, thick rope belt, tattered dark waist wrap, necklace of old copper coins",
+  "weapon": "Long ferry pole with a hanging green lantern",
+  "colours": [
+   "river black",
+   "lantern green",
+   "old copper"
+  ]
+ },
+ {
+  "id": "summoner-boss-b",
+  "who": "Dead countess who sends her whirling ghostly dancers spinning at the squad.",
+  "member": "ghost",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "voluptuous",
+  "look": "Powder-white translucent skin, plump-lipped painted face, rouged cheeks, heart-shaped black patch by one eye, pale cyan eyes, faint cracks across her bare shoulders",
+  "expression": "bored, heavy-lidded cruelty",
+  "clothes": "Faded rose off-shoulder ballgown with a tight bodice, skirts parted over stockinged legs, tall powdered wig with rotting roses, long white gloves",
+  "weapon": "Lace fan directing pairs of cyan phantom dancers",
+  "colours": [
+   "faded rose",
+   "powder white",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "Slain regimental piper whose droning pipes wrap the ghosts beside him in shields of mist",
+  "member": "ghost",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "hunk",
+  "look": "Translucent grey-blue skin, rugged square face, windblown dark auburn hair, short beard, pale violet eyes, glowing musket hole in one shoulder",
+  "expression": "steadfast, cheeks full of breath",
+  "clothes": "Heather-violet and moor-green checked kilt, matching plaid slung over one shoulder of a bare chest, leather sporran, wool stockings, buckled shoes",
+  "weapon": "Old bagpipes pouring glowing mist from their drones",
+  "colours": [
+   "heather violet",
+   "moor green",
+   "mist grey-blue"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "Dead washerwoman who wraps her allies in wet shrouds that turn blades aside.",
+  "member": "ghost",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "thick",
+  "look": "Translucent blue-white skin, broad handsome face, wet light-brown hair pinned up messily, strong arms, full hips, water dripping from her elbows",
+  "expression": "stubborn, jaw set",
+  "clothes": "Wet white linen blouse sliding off one shoulder, river-blue skirt tucked up to the thighs, slate laced waistband, bare legs and feet",
+  "weapon": "Long wet glowing shroud whirled in both hands",
+  "colours": [
+   "linen white",
+   "river blue",
+   "slate"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "Dead temple attendant whose crown of lit candles shields the ghosts around him.",
+  "member": "ghost",
+  "sex": "man",
+  "people": "Southern ghost",
+  "body": "hunk",
+  "look": "Warm brown translucent skin shining with oil, smooth shaven head, beautiful strong face, golden eyes, white wax trails running down his muscled chest",
+  "expression": "tranquil, eyes lowered",
+  "clothes": "Brass crown holding nine burning candles, draped white hip cloth with a faded violet border, thin gold cord across the chest, bare feet",
+  "weapon": "Long brass candle-lighter casting golden shields",
+  "colours": [
+   "candle gold",
+   "shroud white",
+   "faded violet"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "Living medium who breathes her own warmth into fading ghosts and makes them solid.",
+  "member": "mediums and the possessed",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Solid rosy skin, soft oval face, loose dark-red curls to the shoulders, warm hazel eyes, flushed cheeks, glowing rose breath leaving full lips",
+  "expression": "tender, lips parted",
+  "clothes": "Black corset dress unlaced at the front with a deep neckline, skirt split over black stockings, many silver lockets on long chains",
+  "weapon": "Glowing rose breath and an open silver locket",
+  "colours": [
+   "black",
+   "warm rose",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "Dead elf prince whose silver touch makes his whole fading court strong again.",
+  "member": "ghost",
+  "sex": "man",
+  "people": "elf ghost",
+  "body": "slender",
+  "look": "Luminous lily-white skin, exquisite fine-boned adult face, pointed ears, floor-long straight silver hair, pale lilac eyes, silver light in his palms",
+  "expression": "sorrowful, gentle gaze",
+  "clothes": "Sheer pale lilac burial mantle trailing far behind, bare smooth chest, white silk hip wrap with a silver belt, slim silver crown, white lilies",
+  "weapon": "Silver-glowing hands and a lily-topped sceptre",
+  "colours": [
+   "lily white",
+   "silver",
+   "pale lilac"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "Vast drifting shroud full of sorrowing faces that shelters lesser ghosts beneath its folds.",
+  "member": "ghost",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-sized floating white shroud, dozens of sorrowing faces pressing through the cloth, violet glow beneath, frayed edges trailing like long fingers",
+  "expression": "many faces mourning",
+  "clothes": "",
+  "weapon": "Smothering folds and long wrapping cloth tendrils",
+  "colours": [
+   "shroud white",
+   "mist grey-blue",
+   "faded violet"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "Dead village charm-maker who curses victims by driving coffin nails into wax dolls.",
+  "member": "ghost",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "musclegut",
+  "look": "Translucent yellowish skin, broad crooked-nosed face, bushy rust-brown sideburns, balding crown, solid round belly, thick arms, wax-crusted fingers",
+  "expression": "spiteful sneer",
+  "clothes": "Patched slate vest open over his bare belly, wide belt hung with yellow wax dolls, rolled rust-brown trousers, wooden clogs",
+  "weapon": "Small hammer, rusty coffin nails, wax doll",
+  "colours": [
+   "wax yellow",
+   "deep slate",
+   "rust"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "Dead fortune-teller who curses victims with black cards that cling and burn violet",
+  "member": "ghost",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "curvy",
+  "look": "Translucent dusky skin, bold full-lipped face, loose dark wavy hair with one white streak, heavy kohl, clouded silver eyes, long dark nails",
+  "expression": "knowing, ominous stare",
+  "clothes": "Deep teal fringed shawl slipping off bare shoulders, tight black bodice, layered teal skirt open over one leg, tarnished silver coin belt",
+  "weapon": "Floating fan of black cards edged in violet fire",
+  "colours": [
+   "deep teal",
+   "burning violet",
+   "tarnished silver"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "Gallows shade who marks victims with a phantom noose that slowly tightens.",
+  "member": "shade",
+  "sex": "man",
+  "people": "shade",
+  "body": "lean",
+  "look": "Smoky ink-black skin, stretched wiry torso, sharp jaw and thin lips below a hood, two sickly green eyes, pale rope burn around his neck",
+  "expression": "patient, tilted-head stare",
+  "clothes": "Dark ragged hood covering the shoulders, coils of hemp rope across his bare chest, torn black breeches, bare feet",
+  "weapon": "Hemp noose glowing sickly green",
+  "colours": [
+   "ink black",
+   "hemp tan",
+   "sickly green"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "Living woman possessed by three wraiths, whose shadow claws leave burning marks.",
+  "member": "mediums and the possessed",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Solid pale skin with dark violet veins, striking hollow-eyed face, wild tangled ash-brown hair, blood-red irises, three shadowy wraiths rising from her shoulders",
+  "expression": "twitching, wild-eyed",
+  "clothes": "Torn white nightdress hanging from one shoulder and ripped to the thigh, broken leather restraint straps dangling from wrists and waist, bare feet",
+  "weapon": "Long violet shadow claws around both hands",
+  "colours": [
+   "shroud white",
+   "shadow violet",
+   "blood red"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "Barrow lord who flings cursed grave gold that sticks to flesh and burns.",
+  "member": "wraith",
+  "sex": "man",
+  "people": "Northern wraith",
+  "body": "bara",
+  "look": "Giant, slate-grey skin over massive muscle, brutal noble face, long white-blond beard braided with gold rings, cold green eyes, green runes on arms",
+  "expression": "greedy, baleful glare",
+  "clothes": "Stacked gold torcs, rotted deep slate royal cloak with a fur collar, bare chest, short mail kilt, broad gold belt, leather-wrapped boots",
+  "weapon": "Fistfuls of green-burning gold coins",
+  "colours": [
+   "grave gold",
+   "deep slate",
+   "cold green"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "Drowned well witch who brands her victims with burning black water.",
+  "member": "ghost",
+  "sex": "woman",
+  "people": "Eastern ghost",
+  "body": "slender",
+  "look": "Wet bluish-white skin, long black hair hanging over half her lovely sharp face, one visible teal eye, black water running from fingers",
+  "expression": "cold, one-eyed stare",
+  "clothes": "Soaked white robe slipping off both shoulders and clinging to chest and hips, loose murky teal sash, frayed well rope around one ankle",
+  "weapon": "Writhing ropes of burning black water",
+  "colours": [
+   "well black",
+   "shroud white",
+   "murky teal"
+  ]
+ },
+ {
+  "id": "paladin-normal-a",
+  "who": "Fallen temple knight who shields his fellow dead and mends them with a glowing mace.",
+  "member": "ghost",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "hunk",
+  "look": "Translucent pale skin, honest square face, short-cropped blond hair, trimmed beard, clear cyan eyes, deep old scar across the bridge of his nose",
+  "expression": "resolute, steady gaze",
+  "clothes": "Dented steel half plate on shoulders, arms and legs, torn white surcoat open at the sides showing bare flanks, sword belt",
+  "weapon": "Cyan-glowing flanged mace and battered kite shield",
+  "colours": [
+   "shroud white",
+   "dull steel",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "paladin-normal-b",
+  "who": "Dead plague-house sister who holds the front with flail and shield, soothing wounded ghosts.",
+  "member": "ghost",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "thick",
+  "look": "Translucent grey-white skin, strong wide-cheeked face framed by her wimple, thick dark brows, violet eyes, powerful thighs, small pock scars on one cheek",
+  "expression": "stern, compassionate",
+  "clothes": "White wimple, faded violet habit slit to both hips over a short iron-grey mail shirt, white apron panel, tall leather boots",
+  "weapon": "Iron flail and round shield glowing violet",
+  "colours": [
+   "shroud white",
+   "faded violet",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "paladin-elite-a",
+  "who": "Dead dragonkin standard-bearer whose tattered banner heals everyone fighting beside it.",
+  "member": "ghost",
+  "sex": "man",
+  "people": "dragonkin ghost",
+  "body": "bara",
+  "look": "Dragon's head with two matching swept-back dragon horns, translucent slate-blue scales, pale belly plates, cyan eyes, thick tail, chipped fang",
+  "expression": "proud, teeth bared",
+  "clothes": "Cracked slate-blue breastplate leaving the huge arms bare, tattered gold banner sash across the chest, plated kilt, clawed bare feet",
+  "weapon": "Spear-tipped standard with a glowing tattered gold banner",
+  "colours": [
+   "slate blue",
+   "tattered gold",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "paladin-elite-b",
+  "who": "Drowned knight who fights with a greatsword while her clear water closes wounds.",
+  "member": "ghost",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "athletic",
+  "look": "Translucent lake-tinted skin, clean-cut handsome face, long wet platinum hair floating as if underwater, deep blue eyes, toned shoulders and legs",
+  "expression": "composed, distant",
+  "clothes": "Fitted silver breastplate and gauntlets, wet lake-blue skirt slit to the hip, silver greaves, white water lilies caught at waist and hair",
+  "weapon": "Silver greatsword streaming clear glowing water",
+  "colours": [
+   "lake blue",
+   "silver",
+   "lily white"
+  ]
+ },
+ {
+  "id": "paladin-boss-a",
+  "who": "Dead crusader king who holds the front with longsword, pouring healing light from his chalice.",
+  "member": "ghost",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "bear",
+  "look": "Massive, marble-white skin like a tomb statue, wide kingly face, great curly grey beard and hair, golden eyes, thick chest hair, broad belly",
+  "expression": "solemn, kingly frown",
+  "clothes": "Old gold crown, faded crimson burial mantle over his bare chest, mail leggings, broad gold-studded sword belt, steel shoes",
+  "weapon": "Longsword and gold burial chalice spilling light",
+  "colours": [
+   "faded crimson",
+   "old gold",
+   "marble white"
+  ]
+ },
+ {
+  "id": "paladin-boss-b",
+  "who": "Dead warrior saint who heals her host with light pouring from her pierced breastplate.",
+  "member": "ghost",
+  "sex": "woman",
+  "people": "Northern ghost",
+  "body": "voluptuous",
+  "look": "Tall, radiant pale skin, noble strong-jawed face, thick golden braid coiled like a crown, blazing cyan eyes, glowing halo of mist",
+  "expression": "exalted, unafraid",
+  "clothes": "Steel breastplate with small steel wings, pierced at the heart and shining cyan, short white battle skirt, bare thighs, greaves, long white cloak",
+  "weapon": "Steel war spear and winged round shield",
+  "colours": [
+   "radiant cyan",
+   "shroud white",
+   "steel"
+  ]
+ },
+ {
+  "id": "monk-normal-a",
+  "who": "Dead rope-walker who tumbles in with quick bare-footed kicks, his cracks closing with every hit",
+  "member": "ghost",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "lean",
+  "look": "Translucent chalk-white skin, supple acrobat's muscles, sharp handsome face, tousled dark blond hair, cyan eyes, glowing fracture lines across his ribs",
+  "expression": "intense, breath held",
+  "clothes": "Tight faded tights, one leg chalk blue and one mustard, frayed mustard sash, bare chest, chalk-dusted wrist wraps, bare feet",
+  "weapon": "Bare feet and chalk-dusted hands trailing cyan light",
+  "colours": [
+   "chalk blue",
+   "faded mustard",
+   "shroud white"
+  ]
+ },
+ {
+  "id": "monk-normal-b",
+  "who": "Dead temple dancer whose whirling kicks and slaps steal warmth to restore her.",
+  "member": "ghost",
+  "sex": "woman",
+  "people": "Southern ghost",
+  "body": "curvy",
+  "look": "Tawny translucent skin, round-hipped figure, almond kohl-dark eyes, black hair in a long jasmine-woven braid, gold dot on her brow, violet-stained palms",
+  "expression": "teasing half-smile",
+  "clothes": "Dull gold beaded top, sheer faded violet hip veils over a solid gold-trimmed hip wrap, belled anklets, stacked bracelets, bare feet",
+  "weapon": "Open-handed slaps and bare whirling feet",
+  "colours": [
+   "faded violet",
+   "dull gold",
+   "mist grey-blue"
+  ]
+ },
+ {
+  "id": "monk-elite-a",
+  "who": "Dead fist master who drives his open palms straight through armour.",
+  "member": "ghost",
+  "sex": "man",
+  "people": "Eastern ghost",
+  "body": "hunk",
+  "look": "Translucent golden-pale skin, sculpted bare chest, calm broad face, black topknot, long thin moustache, closed eyes glowing cyan through the lids",
+  "expression": "meditative, eyes closed",
+  "clothes": "Loose faded saffron monk's trousers tied with a deep slate sash, large wooden prayer beads around the neck, wrapped ankles, bare feet",
+  "weapon": "Open palms ringed with pale cyan light",
+  "colours": [
+   "faded saffron",
+   "pale cyan",
+   "deep slate"
+  ]
+ },
+ {
+  "id": "monk-elite-b",
+  "who": "Dead champion wrestler who grapples victims bare-handed and breathes in their squeezed-out breath to heal",
+  "member": "the restless dead",
+  "sex": "woman",
+  "people": "Southern ghost",
+  "body": "thick",
+  "look": "Deep umber translucent skin gleaming with oil, powerful shoulders and thighs, strong wide face, close-cropped black hair, cyan eyes, glowing handprints round her throat",
+  "expression": "fierce, nostrils flared",
+  "clothes": "Tight ochre chest wrap, short ochre wrestling loincloth under a broad knotted leather belt, cowrie-shell armbands, leather knee wraps, bare feet",
+  "weapon": "Bare crushing arms and strong gripping hands",
+  "colours": [
+   "ochre",
+   "deep umber",
+   "pale cyan"
+  ]
+ },
+ {
+  "id": "monk-boss-a",
+  "who": "Dead bare-knuckle champion who grows more solid with every life he beats out.",
+  "member": "ghost",
+  "sex": "man",
+  "people": "Western ghost",
+  "body": "bara",
+  "look": "Huge, grey-blue translucent skin with solid ruddy fists and forearms, broken-nosed rugged face, shaved head, thick black handlebar moustache, cauliflower ears",
+  "expression": "cocky, bruiser's grin",
+  "clothes": "Blood-red-stained hand wraps, tight mist-grey breeches, wide champion's belt with a worn gold plate, laced ankle boots, bare chest",
+  "weapon": "Huge wrapped fists",
+  "colours": [
+   "mist grey-blue",
+   "blood red",
+   "worn gold"
+  ]
+ },
+ {
+  "id": "monk-boss-b",
+  "who": "Famous White Lady of a ruined castle who glides in to steal life by touch and kiss.",
+  "member": "ghost",
+  "sex": "woman",
+  "people": "Western ghost",
+  "body": "voluptuous",
+  "look": "Glowing pearl-white skin, hauntingly beautiful mature face, waist-long snow-white waves, colourless shining eyes, pale lips breathing cyan mist, faint skull beneath her cheek",
+  "expression": "longing, inviting gaze",
+  "clothes": "Sheer white gown with a plunging neckline, opaque at chest and hips, long trailing train, bare arms, pearl circlet, pearl strands at the waist",
+  "weapon": "Bare glowing hands and a life-stealing kiss",
+  "colours": [
+   "shroud white",
+   "pearl",
+   "pale cyan"
+  ]
+ }
+]

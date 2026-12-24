@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Berserker",
+   "Devils stay cold and calculating; naked frenzy belongs to the Demons."
+  ],
+  "Ranged": [
+   "Artillerist",
+   "Devils collect debts in person; siege engines belong to the Soldiers."
+  ],
+  "Magic": [
+   "Single Target Wizard",
+   "Devil magic binds or burns wholesale; Snipers already collect single debts."
+  ],
+  "Spirit": [
+   "Monk",
+   "Bare-handed self-discipline suits nobody in a court of luxury and torment."
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "pit devil",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "bara",
+   "enemy": "Goat-legged gate guard who blocks with a round furnace lid and jabs a short fork",
+   "wears": "black leather kilt, iron collar, one pauldron",
+   "colours": [
+    "devil scarlet",
+    "iron black",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "pit devil",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "thick",
+   "enemy": "Broad toll-keeper of the pit road who shoves foes back with a spiked iron grate",
+   "wears": "studded leather bodice, short hide skirt, toll keys",
+   "colours": [
+    "brick red",
+    "rust",
+    "brass"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "imp",
+   "sex": "man",
+   "people": "imp",
+   "body": "lean",
+   "enemy": "Tiny imp working a knight's enormous empty armour from inside, hiding behind its tower shield",
+   "wears": "oversized black ornate plate, visor propped open",
+   "colours": [
+    "black steel",
+    "contract gold",
+    "devil scarlet"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "bound",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "athletic",
+   "enemy": "Sworn shieldmaiden who holds the line behind a round shield with her contract nailed on",
+   "wears": "fur-trimmed mail top, leather skirt, gold neck chain",
+   "colours": [
+    "parchment",
+    "contract gold",
+    "slate blue"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "pit devil",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Mountainous ram-horned pit beast on four hooves that bars the way with its armoured brow",
+   "wears": "iron brow plate, broken gate chains",
+   "colours": [
+    "dark crimson",
+    "iron grey",
+    "molten orange"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "curvy",
+   "enemy": "Lady Constable of the infernal keep, unmoving behind a black kite shield and warhammer",
+   "wears": "fluted black plate, wine cape, gold gorget",
+   "colours": [
+    "black",
+    "wine",
+    "contract gold"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "pit devil",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "musclegut",
+   "enemy": "Sweating coal-breaker of the pit who swings a huge sledgehammer in slow crushing arcs",
+   "wears": "scorched leather apron, loincloth, iron wristbands",
+   "colours": [
+    "devil scarlet",
+    "coal black",
+    "tan"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "pit devil",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "thick",
+   "enemy": "Muscular prisoner-hauler who whirls a massive iron ball on a length of heavy chain",
+   "wears": "chest wraps, chain belt, torn black loincloth",
+   "colours": [
+    "maroon",
+    "iron grey",
+    "black"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "hunk",
+   "enemy": "Elegant court headsman who ends arguments with one measured swing of a gilded great axe",
+   "wears": "open black silk shirt, half-mask, fitted breeches",
+   "colours": [
+    "black silk",
+    "contract gold",
+    "scarlet"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "imp",
+   "sex": "woman",
+   "people": "imp",
+   "body": "slender",
+   "enemy": "Scowling imp seal-keeper who heaves a brass stamping hammer twice her own size",
+   "wears": "ink-stained clerk's waistcoat, rolled sleeves, short breeches",
+   "colours": [
+    "brass",
+    "wax red",
+    "parchment"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "pit devil",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "bara",
+   "enemy": "Goat-headed giant bell-ringer of the pit who swings a cracked bronze bell on its chain",
+   "wears": "rope harness, bronze belt, heavy black loincloth",
+   "colours": [
+    "bronze",
+    "blood red",
+    "soot black"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "voluptuous",
+   "enemy": "High Justice of the courts below who delivers verdicts with a colossal two-handed gavel",
+   "wears": "plunging scarlet judge's robe, black corset, white jabot",
+   "colours": [
+    "devil scarlet",
+    "black",
+    "ivory"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "imp",
+   "sex": "man",
+   "people": "imp",
+   "body": "lean",
+   "enemy": "Flitting imp cutpurse who stabs at kidneys with a pair of stolen letter openers",
+   "wears": "patched velvet vest, belt of stolen purses",
+   "colours": [
+    "wine",
+    "tarnished silver",
+    "ochre"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "pit devil",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "slender",
+   "enemy": "Lean pit stalker who springs on goat legs and slashes with two hooked knives",
+   "wears": "black strap top, short split loincloth",
+   "colours": [
+    "devil scarlet",
+    "black",
+    "bone"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "lean",
+   "enemy": "Immaculate court barber who glides close and opens throats with a pearl-handled razor",
+   "wears": "striped silk waistcoat, bare forearms, white neckcloth",
+   "colours": [
+    "pearl white",
+    "wine",
+    "black"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "bound",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Contract-bound catfolk burglar who strikes from rooftops with twin curved daggers",
+   "wears": "black silk wrap top, slashed trousers, gold collar",
+   "colours": [
+    "black silk",
+    "contract gold",
+    "violet"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "imp",
+   "sex": "man",
+   "people": "imp",
+   "body": "mature",
+   "enemy": "Notorious old imp king of thieves who blinks behind victims with a stolen royal dagger",
+   "wears": "cut-down ermine robe, crown of stolen rings",
+   "colours": [
+    "royal purple",
+    "contract gold",
+    "brick red"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "slender",
+   "enemy": "Mistress of the infernal masquerade who waltzes through ranks slashing with bladed steel fans",
+   "wears": "backless scarlet ballgown, high slit, gold half-mask",
+   "colours": [
+    "scarlet",
+    "contract gold",
+    "black"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "pit devil",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "hunk",
+   "enemy": "Spade-tailed footsoldier of the pit who thrusts and parries with a long iron trident",
+   "wears": "crossed leather harness, black hip wrap",
+   "colours": [
+    "devil scarlet",
+    "black",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "pit devil",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "athletic",
+   "enemy": "Pit tormentor who drags foes in with a billhook and lashes them with short chain",
+   "wears": "riveted leather bra, wine sash, hoof guards",
+   "colours": [
+    "wine",
+    "burnt orange",
+    "black"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "imp",
+   "sex": "man",
+   "people": "imp",
+   "body": "lean",
+   "enemy": "Notorious imp duelling-master who fences in midair with a stolen nobleman's smallsword and steel buckler",
+   "wears": "plumed black hat, ruffled collar, fitted scarlet doublet",
+   "colours": [
+    "scarlet",
+    "polished silver",
+    "teal"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "curvy",
+   "enemy": "Undefeated court duellist who settles contract disputes with a slim rapier and parrying dagger",
+   "wears": "fitted black tailcoat, corset, thigh boots",
+   "colours": [
+    "black",
+    "wine",
+    "ivory"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "bara",
+   "enemy": "Grand Marshal of the hells who commands from the front with an engraved longsword",
+   "wears": "ornate black plate, scarlet sash, gold epaulettes",
+   "colours": [
+    "black steel",
+    "devil scarlet",
+    "contract gold"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "pit devil",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "athletic",
+   "enemy": "Famed champion of the pit arena who nets her prey and finishes with a spear",
+   "wears": "gilded shoulder guard, champion's belt, scarlet loincloth",
+   "colours": [
+    "crimson",
+    "contract gold",
+    "sand"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "pit devil",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "hunk",
+   "enemy": "Pit hook-shooter who winches a heavy arbalest and fires chained harpoons into fleeing debtors",
+   "wears": "leather chest strap, bolt belt, ragged kilt",
+   "colours": [
+    "dark red",
+    "iron grey",
+    "brown"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "imp",
+   "sex": "woman",
+   "people": "imp",
+   "body": "slender",
+   "enemy": "Squinting hovering imp who fires a long flintlock musket twice her own length",
+   "wears": "oversized tricorne, buttoned black jerkin",
+   "colours": [
+    "black",
+    "walnut brown",
+    "orange red"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "bound",
+   "sex": "man",
+   "people": "elf",
+   "body": "lean",
+   "enemy": "Oath-chained elf archer who lands one perfect longbow shot for every name he is given",
+   "wears": "open wine silk tunic, gold wrist chains",
+   "colours": [
+    "wine",
+    "contract gold",
+    "forest green"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "voluptuous",
+   "enemy": "Opera-going devil lady who sights through gold glasses and kills with a gilded crossbow",
+   "wears": "off-shoulder black velvet gown, long gloves",
+   "colours": [
+    "black velvet",
+    "contract gold",
+    "plum"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "mature",
+   "enemy": "Grand Huntsman of runaway debtors who drops them at any distance with an engraved rifle",
+   "wears": "scarlet hunting coat, black breeches, silver-tipped horns",
+   "colours": [
+    "hunting scarlet",
+    "silver",
+    "black"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "pit devil",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "thick",
+   "enemy": "Towering pit giantess who draws an iron greatbow and looses red-hot pitchforks as arrows",
+   "wears": "iron breastband, archer's bracers, hide skirt",
+   "colours": [
+    "devil scarlet",
+    "iron black",
+    "glowing orange"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "imp",
+   "sex": "man",
+   "people": "imp",
+   "body": "musclegut",
+   "enemy": "Potbellied imp who pelts the squad with stolen coins from a snapping slingshot",
+   "wears": "tight gold-buttoned vest, coin pouch, shorts",
+   "colours": [
+    "contract gold",
+    "brick red",
+    "moss green"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "pit devil",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "slender",
+   "enemy": "Pit lookout who puffs quick barbed darts, tips glowing with embers, through a long blowpipe",
+   "wears": "dart bandolier, black bandeau, short loincloth",
+   "colours": [
+    "rust red",
+    "black",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "pit devil",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "bara",
+   "enemy": "Hulking pit jailer who pumps a repeating crossbow loaded with glowing iron nails",
+   "wears": "open jailer's vest, key ring, iron-studded kilt",
+   "colours": [
+    "maroon",
+    "brass",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "imp",
+   "sex": "woman",
+   "people": "imp",
+   "body": "slender",
+   "enemy": "Severe grey-haired imp stenographer whose writing case spits a steady stream of burning steel-nibbed quills",
+   "wears": "pince-nez, high-collared black dress, ink cuffs",
+   "colours": [
+    "ink black",
+    "parchment",
+    "scarlet"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "hunk",
+   "enemy": "Infamous devil rake who empties two gilded many-barrelled flintlock pistols without ever hurrying",
+   "wears": "open wine brocade coat, bare chest, tight breeches",
+   "colours": [
+    "wine",
+    "contract gold",
+    "cream"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "slender",
+   "enemy": "Four-armed devil countess who looses arrows from two golden bows at the same time",
+   "wears": "sleeveless scarlet silk gown, gold arm rings",
+   "colours": [
+    "devil scarlet",
+    "contract gold",
+    "midnight blue"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "pit devil",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "hunk",
+   "enemy": "Pit skirmisher who hurls short barbed forks one after another from a back quiver",
+   "wears": "quiver strap, iron armband, black loincloth",
+   "colours": [
+    "devil scarlet",
+    "black",
+    "bronze"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "imp",
+   "sex": "woman",
+   "people": "imp",
+   "body": "thick",
+   "enemy": "Stocky imp gambler who pitches fist-sized iron dice hard enough to crack helmets",
+   "wears": "rolled-up shirt, dice-print waistcoat, striped breeches",
+   "colours": [
+    "ivory",
+    "crimson",
+    "black"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "bound",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Gold-chained orc debtor who flings heavy axes and yanks them back by their chains",
+   "wears": "gold chest chains, black silk hip wrap",
+   "colours": [
+    "olive green",
+    "contract gold",
+    "black silk"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "curvy",
+   "enemy": "Cool-eyed card dealer of the infernal tables who flicks razor-edged golden playing cards",
+   "wears": "low-cut black waistcoat, sleeve garters, slit skirt",
+   "colours": [
+    "black",
+    "contract gold",
+    "card red"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "pit devil",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "musclegut",
+   "enemy": "Gigantic master stoker of hell's furnace who hurls boulder-sized glowing coals bare-handed",
+   "wears": "charred leather apron, furnace-chain belt",
+   "colours": [
+    "molten orange",
+    "dark crimson",
+    "coal black"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "athletic",
+   "enemy": "Duchess of courtly games who sends wide, sharp-edged golden rings singing through whole formations",
+   "wears": "short pleated wine dress, gold laurel, sandals",
+   "colours": [
+    "wine",
+    "contract gold",
+    "white"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "imp",
+   "sex": "man",
+   "people": "imp",
+   "body": "lean",
+   "enemy": "Stained imp ink-maker who lobs corked bottles of burning, blinding black ink",
+   "wears": "blotched leather apron, goggles, rolled sleeves",
+   "colours": [
+    "ink black",
+    "blue violet",
+    "parchment"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "pit devil",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "voluptuous",
+   "enemy": "Pitch-boiler of the pit who smashes clay pots of bubbling tar across armoured foes",
+   "wears": "tar-stained halter, long gloves, hide skirt",
+   "colours": [
+    "brick red",
+    "tar black",
+    "terracotta"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "mature",
+   "enemy": "Silver-templed infernal vintner who pours, splashes and hurls exquisitely poisoned vintages",
+   "wears": "wine velvet tailcoat, silver tasting cup, cravat",
+   "colours": [
+    "wine",
+    "silver",
+    "bottle green"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "curvy",
+   "enemy": "Court perfumer who breaks crystal flacons and lets sweet choking mist do the killing",
+   "wears": "sheer-sleeved rose gown, belt of perfume flacons",
+   "colours": [
+    "dusky rose",
+    "crystal",
+    "contract gold"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "pit devil",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "musclegut",
+   "enemy": "Vast head cook of hell who ladles boiling brimstone stew from a cauldron he carries",
+   "wears": "greasy white apron, cleaver belt, cook's cap",
+   "colours": [
+    "sulphur yellow",
+    "devil scarlet",
+    "dirty white"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "voluptuous",
+   "enemy": "Duchess of Vices who bursts seven glowing flasks, each holding a different distilled sin",
+   "wears": "black corset gown, jewelled flask bandolier",
+   "colours": [
+    "black",
+    "emerald",
+    "magenta"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "lean",
+   "enemy": "Dry infernal notary whose recited fine print wraps limbs in glowing lines of script",
+   "wears": "tight black frock coat, gold spectacles",
+   "colours": [
+    "black",
+    "parchment",
+    "contract gold"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "imp",
+   "sex": "woman",
+   "people": "imp",
+   "body": "slender",
+   "enemy": "Spiteful imp who hugs a big brass hourglass and tips it to slow her enemies",
+   "wears": "sand-coloured shift, belt of broken watches",
+   "colours": [
+    "sand",
+    "brass",
+    "plum"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "hunk",
+   "enemy": "Fastidious court tailor who pins enemies' shadows to the ground with long silver needles",
+   "wears": "perfect scarlet suit, measuring tape, pincushion cuff",
+   "colours": [
+    "scarlet",
+    "silver",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "pit devil",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "athletic",
+   "enemy": "Pit chainwright who rattles a master shackle and loads foes with heavy ghostly chains",
+   "wears": "chain-link top, leather hip wrap, iron cuffs",
+   "colours": [
+    "dark red",
+    "ghostly blue",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "mature",
+   "enemy": "Infernal Auctioneer who rings a handbell and sells off his enemies' strength and courage",
+   "wears": "gold brocade coat, high collar, lot tags",
+   "colours": [
+    "contract gold",
+    "wine",
+    "ivory"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "slender",
+   "enemy": "Celebrated devil portraitist who paints her enemies withered and frail until they become so",
+   "wears": "paint-flecked black smock dress, bare shoulders, beret",
+   "colours": [
+    "black",
+    "vermilion",
+    "ultramarine"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "pit devil",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "bara",
+   "enemy": "Brimstone-caller who rakes the air with an iron rake and raises rows of flame geysers",
+   "wears": "singed hide kilt, bone charms, iron collar",
+   "colours": [
+    "devil scarlet",
+    "sulphur yellow",
+    "black"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "curvy",
+   "enemy": "Devil accountant who tears pages from a burning ledger and scatters them as cinder storms",
+   "wears": "white blouse, tight black bodice, pencil-pinned hair",
+   "colours": [
+    "parchment",
+    "black",
+    "flame orange"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "lean",
+   "enemy": "Wild-haired maestro who conducts rolling waves of hellfire with a slim ivory baton",
+   "wears": "black tailcoat, white waistcoat, loosened cravat",
+   "colours": [
+    "black",
+    "ivory",
+    "hellfire orange"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "imp",
+   "sex": "woman",
+   "people": "imp",
+   "body": "athletic",
+   "enemy": "Soot-caked imp chimney sweep whose smouldering brush shakes choking sparks over everyone",
+   "wears": "sooty cap, patched jacket, knotted red kerchief",
+   "colours": [
+    "soot grey",
+    "spark yellow",
+    "red"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "archdevil",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Archdevil in true form, a colossal horned scarlet serpent with six wings, raining burning stones",
+   "wears": "gold horn chains and hanging wax seals",
+   "colours": [
+    "devil scarlet",
+    "contract gold",
+    "ash black"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "voluptuous",
+   "enemy": "Great diva of the infernal opera whose soaring aria sets the whole battlefield alight",
+   "wears": "flame-hemmed scarlet stage gown, ruby choker",
+   "colours": [
+    "ruby red",
+    "flame orange",
+    "black"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "hunk",
+   "enemy": "Newly titled devil lordling who presses forward behind a sword blade of living hellfire",
+   "wears": "unlaced white shirt, black breeches, scarlet sash",
+   "colours": [
+    "white",
+    "devil scarlet",
+    "black"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "pit devil",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "curvy",
+   "enemy": "Pit brander who fights up close with a long white-hot branding iron trailing fire",
+   "wears": "leather brander's apron-top, thick gauntlets, loincloth",
+   "colours": [
+    "crimson",
+    "white-hot yellow",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "bound",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Masterless Eastern swordsman sworn to a devil, whose curved blade burns with black flame",
+   "wears": "half-off scarlet robe, black hakama, gold chain",
+   "colours": [
+    "scarlet",
+    "black",
+    "contract gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "slender",
+   "enemy": "Pale devil lady of the frozen hell who cuts with a sabre of blue ice",
+   "wears": "white fur stole, ice-blue slit gown",
+   "colours": [
+    "ice blue",
+    "white",
+    "wine"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "pit devil",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "bara",
+   "enemy": "Master smith of the pit who wields a dripping greatsword that never cools from molten",
+   "wears": "blackened half-plate, leather apron, bare arms",
+   "colours": [
+    "molten gold",
+    "black iron",
+    "devil scarlet"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "athletic",
+   "enemy": "Winged Storm Countess who dives into the ranks with paired sabres of crackling red lightning",
+   "wears": "black plate corset, wine sash, armoured boots",
+   "colours": [
+    "black steel",
+    "lightning red",
+    "violet"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "slender",
+   "enemy": "Haughty infernal butler who rings a silver bell to call up footmen made of smoke",
+   "wears": "black butler's coat, white gloves, grey waistcoat",
+   "colours": [
+    "black",
+    "white",
+    "smoke grey"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "curvy",
+   "enemy": "Devil archivist who unlocks a gold-clasped book and sends its signed souls to fight",
+   "wears": "wine velvet bodice, long skirt, key necklace",
+   "colours": [
+    "wine",
+    "contract gold",
+    "pale green"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "imp",
+   "sex": "man",
+   "people": "imp",
+   "body": "musclegut",
+   "enemy": "Portly imp showman whose painted glass slides and projecting lantern cast living shadow beasts",
+   "wears": "striped showman's coat, crooked top hat",
+   "colours": [
+    "mustard",
+    "crimson",
+    "shadow purple"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "pit devil",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "thick",
+   "enemy": "Pit cage-keeper who opens a hanging birdcage and looses the shrieking souls inside",
+   "wears": "wide key belt, cropped leather jerkin, loincloth",
+   "colours": [
+    "dark scarlet",
+    "spectral green",
+    "rust"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "mature",
+   "enemy": "Prince of Gambits who moves chessmen on a small board as man-high copies attack",
+   "wears": "chequered black and scarlet robe, slim crown",
+   "colours": [
+    "black",
+    "devil scarlet",
+    "ivory"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "voluptuous",
+   "enemy": "Seven-times-widowed devil bride who lifts her bouquet and calls her dead husbands to fight",
+   "wears": "black lace wedding gown, veil, seven gold rings",
+   "colours": [
+    "black lace",
+    "ghost white",
+    "contract gold"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "hunk",
+   "enemy": "Court toastmaster whose raised goblet spills red light and puts new strength in allies",
+   "wears": "scarlet doublet open at chest, gold sash",
+   "colours": [
+    "scarlet",
+    "contract gold",
+    "burgundy"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "imp",
+   "sex": "woman",
+   "people": "imp",
+   "body": "thick",
+   "enemy": "Fussy wrinkled imp candle-bearer who slaps glowing wax seals on comrades to shield them",
+   "wears": "wax-dripped bonnet, black apron dress",
+   "colours": [
+    "wax red",
+    "cream",
+    "black"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "pit devil",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "hunk",
+   "enemy": "Pit censer-swinger whose hot red smoke hardens the skin of every devil nearby",
+   "wears": "hooded shoulder cape, chain harness, long loincloth",
+   "colours": [
+    "devil scarlet",
+    "smoke grey",
+    "brass"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "slender",
+   "enemy": "Devil virtuoso whose black violin weaves ringing golden wards around her fellow courtiers",
+   "wears": "strapless midnight gown, one long glove",
+   "colours": [
+    "midnight blue",
+    "contract gold",
+    "black"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "imp",
+   "sex": "man",
+   "people": "imp",
+   "body": "mature",
+   "enemy": "Tiny ancient Lord Chancellor of hell who stamps glowing decrees that shield whole companies",
+   "wears": "enormous powdered wig, trailing scarlet state robes",
+   "colours": [
+    "devil scarlet",
+    "powder white",
+    "contract gold"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "voluptuous",
+   "enemy": "Hostess of the endless banquet who feeds her guests glowing pomegranates that restore and embolden",
+   "wears": "draped pomegranate-red gown, gold leaf diadem",
+   "colours": [
+    "pomegranate red",
+    "contract gold",
+    "deep green"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "imp",
+   "sex": "man",
+   "people": "imp",
+   "body": "slender",
+   "enemy": "Muttering imp who sticks hot pins in wax dolls and makes their likenesses burn",
+   "wears": "ragged hooded cape, doll-hung belt",
+   "colours": [
+    "wax yellow",
+    "dull red",
+    "black"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "curvy",
+   "enemy": "Devil noblewoman whose signet ring stamps burning seals onto enemies from across the field",
+   "wears": "scarlet corset, black lace skirt, signet ring",
+   "colours": [
+    "devil scarlet",
+    "black lace",
+    "contract gold"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "pit devil",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "lean",
+   "enemy": "White-bearded goat-headed pit elder who croaks blistering curses over a skull-topped staff",
+   "wears": "tattered black mantle, bone necklaces, loincloth",
+   "colours": [
+    "bone white",
+    "dried-blood red",
+    "black"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "bound",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Devil-sworn Southern witch who catches foes in an obsidian mirror and scorches their reflections",
+   "wears": "wine silk halter, coin-less gold hip chains",
+   "colours": [
+    "wine",
+    "contract gold",
+    "obsidian black"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "bara",
+   "enemy": "Grand Registrar of the damned who strikes out names in black ink and their owners ignite",
+   "wears": "heavy black robes open over chest, chained register",
+   "colours": [
+    "black",
+    "parchment",
+    "ember red"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "slender",
+   "enemy": "Wicked Godmother of noble houses who draws out cursed burning thread with a golden spindle",
+   "wears": "high-collared violet gown, thorned gold tiara",
+   "colours": [
+    "violet",
+    "contract gold",
+    "black"
+   ]
+  },
+  {
+   "id": "paladin-normal-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "bara",
+   "enemy": "Infernal oath-knight with mace and shield whose recited vows close his comrades' wounds",
+   "wears": "dark ornate plate hung with sealed oaths",
+   "colours": [
+    "black steel",
+    "parchment",
+    "wax red"
+   ]
+  },
+  {
+   "id": "paladin-normal-b",
+   "member": "pit devil",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "athletic",
+   "enemy": "Pit standard-bearer who fights with a bannered fork and mends allies under its glow",
+   "wears": "black breastplate, tasset skirt, bare goat legs",
+   "colours": [
+    "devil scarlet",
+    "black",
+    "contract gold"
+   ]
+  },
+  {
+   "id": "paladin-elite-a",
+   "member": "bound",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Fallen Western knight who shields devils now, his broadsword glowing with borrowed red healing",
+   "wears": "scorched silver plate, gold chains, torn surcoat",
+   "colours": [
+    "tarnished silver",
+    "contract gold",
+    "scarlet"
+   ]
+  },
+  {
+   "id": "paladin-elite-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "curvy",
+   "enemy": "Dame of the Black Chalice who swings a morning star and pours healing wine for comrades",
+   "wears": "sculpted wine-enamelled plate, black half-cape",
+   "colours": [
+    "wine",
+    "black",
+    "silver"
+   ]
+  },
+  {
+   "id": "paladin-boss-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "hunk",
+   "enemy": "Winged Grand Master of hell's knights whose greatsword and burning halo keep his order standing",
+   "wears": "gold-chased black plate, long scarlet cloak",
+   "colours": [
+    "contract gold",
+    "black steel",
+    "devil scarlet"
+   ]
+  },
+  {
+   "id": "paladin-boss-b",
+   "member": "pit devil",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "thick",
+   "enemy": "Giantess revered as saint of the pit, blocking with an iron wheel while shedding healing embers",
+   "wears": "iron plate, candle-studded horn crown, prayer strips",
+   "colours": [
+    "dark crimson",
+    "iron grey",
+    "candle gold"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "imp",
+   "sex": "man",
+   "people": "imp",
+   "body": "lean",
+   "enemy": "Yelling imp who goads a fanged, fire-bellied toad bigger than himself on a leash",
+   "wears": "mud-spattered vest, tall boots, leash belt",
+   "colours": [
+    "swamp green",
+    "orange",
+    "brick red"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "pit devil",
+   "sex": "woman",
+   "people": "pit devil",
+   "body": "curvy",
+   "enemy": "Pit goatherd with a hooked crook who sends black, ember-eyed goats charging into the line",
+   "wears": "black goat-hair wrap, shoulder strap, herding horn",
+   "colours": [
+    "devil scarlet",
+    "goat black",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "pit devil",
+   "sex": "man",
+   "people": "pit devil",
+   "body": "musclegut",
+   "enemy": "Pit drover who strains at the chain of an iron-tusked hell boar, then lets go",
+   "wears": "boar-hide shoulder pelt, wide belt, loincloth",
+   "colours": [
+    "rust red",
+    "bristle brown",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "slender",
+   "enemy": "Languid devil lady whose giant golden viper uncoils from her shoulders to strike",
+   "wears": "emerald silk gown, bare back, snake bracelets",
+   "colours": [
+    "emerald",
+    "contract gold",
+    "black"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "archdevil",
+   "sex": "man",
+   "people": "archdevil",
+   "body": "hunk",
+   "enemy": "Master of the infernal menagerie who directs a scarlet manticore with a long black whip",
+   "wears": "open gold-frogged red coat, white breeches",
+   "colours": [
+    "ringmaster red",
+    "contract gold",
+    "white"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "archdevil",
+   "sex": "woman",
+   "people": "archdevil",
+   "body": "athletic",
+   "enemy": "Mistress of hell's stables who fights on foot beside her rearing, flame-maned black nightmare",
+   "wears": "fitted black jacket, tall boots, scarlet stock",
+   "colours": [
+    "black",
+    "flame orange",
+    "scarlet"
+   ]
+  }
+ ],
+ "read": true
+}

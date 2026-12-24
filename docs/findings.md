@@ -370,6 +370,7 @@ Rules:
 - **A v6 sprite sheet draws from its splash with E-0608's sheet prompt and cuts clean, but v6 poses are not designed yet: start them from the concept arts, not v5's pose rules (feet on the line and the like are v5 legacy, the designer).** Six units, fourteen frames each from one Opus writer, all cut 14 of 14 with the game cutter; thralls' lines repeated every restraint piece in every frame. Stopped before a look (wrong session). (E-0628)
 - **A data view reads best as one colour and one number a room.** Of four options over the finished fort screen (plates with faces, a parchment plan, colours, flowing goods) the designer took the colours, for reusing the buildings' own key icons; it was also the easiest to read, while the goods' ribbons ran under rooms they did not feed. (E-0649)
 - **The four enemy tables (concept, splash, sprite ideas, art prompts) give good enemies.** Twenty piloted, people and monsters; the designer: they look fine. Every enemy gets a splash before its sheet. (E-0653)
+- **One writer a faction makes 96 enemies that make sense.** A reader for sense finds one or two faults a faction; only one reading across all factions finds the tenth that two factions share. (E-0654)
 
 ## Doesn't work
 

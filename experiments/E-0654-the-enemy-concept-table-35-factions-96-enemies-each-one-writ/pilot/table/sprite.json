@@ -1,0 +1,182 @@
+[
+ {
+  "id": "northern-jarldom-berserker-boss-a",
+  "idle": "hugs the upright pillar, gnawing its carved edge",
+  "hurt": "staggers sideways, bear pelt ripping at the hip",
+  "debuffed": "leans on the pillar, knees buckling, mane hanging",
+  "cry": "beats the painted paw with chained fists",
+  "blow": "swings the pillar round like a felled tree",
+  "defeated": "lies face down across his split pillar"
+ },
+ {
+  "id": "demons-monk-normal-a",
+  "idle": "grinds his knuckle plates together, nostrils smoking",
+  "hurt": "takes it on the jaw, spitting embers",
+  "debuffed": "coughs grey ash into his unravelling wraps",
+  "cry": "breathes embers over his own clenched fists",
+  "blow": "drives a rising horn-plated uppercut",
+  "defeated": "sits slumped, chin on chest, nostrils cold"
+ },
+ {
+  "id": "skeletons-heavyweight-boss-b",
+  "idle": "paws the earth with one pillar foot",
+  "hurt": "rears back, bronze mask cracking, ribs flying",
+  "debuffed": "sags on its forelegs, tusks propping the skull",
+  "cry": "lifts its skull skyward, tapestries billowing, trumpeting",
+  "blow": "hooks both tusks low and tosses upward",
+  "defeated": "ribcage collapsed over tusks and fallen mask"
+ },
+ {
+  "id": "spirits-summoner-normal-a",
+  "idle": "crouches, letting one leaf sparrow ride the rattle",
+  "hurt": "twists away yelping, mantle feathers scattering",
+  "debuffed": "paws at drooping ears, sparrows crumbling to leaves",
+  "cry": "throws back his muzzle and howls",
+  "blow": "whips the rattle forward, loosing the sparrow flock",
+  "defeated": "curled on his side under fallen leaves"
+ },
+ {
+  "id": "elven-woods-paladin-boss-a",
+  "idle": "rests both palms on the planted greatsword's pommel",
+  "hurt": "slides back a step, bark plate splintering",
+  "debuffed": "stoops as his crest wilts, petals dropping",
+  "cry": "lifts the greatsword skyward, bursting into blossom",
+  "blow": "brings the blossoming greatsword straight down, splitting earth",
+  "defeated": "kneels rooted to the ground, armour sprouting saplings"
+ },
+ {
+  "id": "mermen-hexer-elite-b",
+  "idle": "rolls her hips slowly, hip chains swaying",
+  "hurt": "spins off balance, net bodysuit tearing, chains flying",
+  "debuffed": "hugs her flickering belly marks, tail limp",
+  "cry": "arches backwards, flaring every mark at once",
+  "blow": "snaps from a twirl, flinging a glowing mark",
+  "defeated": "lies curled round her tail, marks dark"
+ },
+ {
+  "id": "gargoyles-single-target-wizard-normal-b",
+  "idle": "dangles the lantern from one horn, smirking",
+  "hurt": "shields the lantern, a horn tip chipping off",
+  "debuffed": "shakes her lantern, its flame barely a spark",
+  "cry": "lights her grin from below with the lantern",
+  "blow": "blows a thin fire lance through the lantern",
+  "defeated": "toppled as a stiff statue, lantern out"
+ },
+ {
+  "id": "slimes-rogue-boss-b",
+  "idle": "sways above its coils, knife fangs clicking",
+  "hurt": "splatters at the neck, spitting loose knives",
+  "debuffed": "melts out of its coils, hood sagging",
+  "cry": "spreads its hood wide, rattling swallowed blades",
+  "blow": "launches from its coils, sinking in knife fangs",
+  "defeated": "a long lime puddle strewn with knives"
+ },
+ {
+  "id": "zombies-balanced-fighter-boss-b",
+  "idle": "twirls the chain end, sabre on her shoulder",
+  "hurt": "reels, red coat ripping, gibbet irons clanging",
+  "debuffed": "drags her chain, sabre arm hanging loose",
+  "cry": "tugs an invisible noose and laughs",
+  "blow": "yanks with the chain, slashes with the sabre",
+  "defeated": "sprawled in her red coat, tangled in chain"
+ },
+ {
+  "id": "ensorcelled-thralls-thrower-boss-b",
+  "idle": "spins one hoop lazily around her gloved wrist",
+  "hurt": "stumbles on a snapped heel, cape torn",
+  "debuffed": "fumbles as her hoops roll away unheeding",
+  "cry": "snaps her fingers, hoops rising behind her",
+  "blow": "pivots and hurls a spiked hoop sidearm",
+  "defeated": "slumped on her hip inside a fallen hoop"
+ },
+ {
+  "id": "insects-guardian-normal-b",
+  "idle": "peers over her shield, forelegs tapping the ground",
+  "hurt": "skids back on eight legs, shield cracking",
+  "debuffed": "legs buckle outward, shield too heavy to lift",
+  "cry": "drums the spear shaft against her beetle shield",
+  "blow": "rams the shield, then stabs beneath it",
+  "defeated": "legs folded inward, shield covering her like a lid"
+ },
+ {
+  "id": "beasts-shooter-elite-b",
+  "idle": "squats, rolling a dart between her fingers",
+  "hurt": "tumbles off her heels, darts spilling everywhere",
+  "debuffed": "wobbles, leaning cross-eyed on her blowpipe",
+  "cry": "hoots a jungle call through the blowpipe",
+  "blow": "puffs her cheeks and spits a feathered dart",
+  "defeated": "flat on her belly, blowpipe rolled out of reach"
+ },
+ {
+  "id": "ghosts-support-mage-elite-a",
+  "idle": "floats, lighting a crown candle by touch",
+  "hurt": "bends backwards, crown flames streaming, wax splashing",
+  "debuffed": "sinks low, candles guttering, his body fading",
+  "cry": "opens his golden eyes, all nine candles blazing",
+  "blow": "draws a golden shield with the candle-lighter",
+  "defeated": "brass crown on empty cloth, candles smoking"
+ },
+ {
+  "id": "bandits-frontline-mage-boss-a",
+  "idle": "prowls hunched, greatsword trailing green fire",
+  "hurt": "snaps his jaws sideways, shoulder plate breaking off",
+  "debuffed": "clings to his unlit sword, tongue lolling",
+  "cry": "licks green flame along the blade, growling",
+  "blow": "heaves the dragged sword up in burning arc",
+  "defeated": "crumpled beneath his cape, sword smouldering out"
+ },
+ {
+  "id": "inquisitors-artillerist-elite-a",
+  "idle": "thumbs back the flintlock, gun on his hip",
+  "hurt": "doubles over the gun, vest stuffing bursting out",
+  "debuffed": "squints through smoke, volley gun sagging floorward",
+  "cry": "kicks at an unseen door, bellowing",
+  "blow": "fires all five barrels, boots skidding back",
+  "defeated": "seated against his upended gun, head bowed"
+ },
+ {
+  "id": "cultists-alchemist-elite-a",
+  "idle": "flicks bubbles out of the upright syringe",
+  "hurt": "clutches his ripped robe, syringe leaking green",
+  "debuffed": "sways, wiping his brow, syringe needle drooping",
+  "cry": "measures the squad with an embalmer's outstretched thumb",
+  "blow": "leans on the plunger, spraying burning fluid",
+  "defeated": "laid out neatly, gloved hands crossed on chest"
+ },
+ {
+  "id": "devils-area-damage-wizard-elite-b",
+  "idle": "shoulders her smoking brush, scratching her sooty nose",
+  "hurt": "bowled over in a soot puff, cap flying",
+  "debuffed": "sneezes soot, dragging a cold, bent brush",
+  "cry": "bangs the brush handle down, shouting up chimneys",
+  "blow": "twirls the brush overhead, raining sparks all round",
+  "defeated": "legs sticking out of a soot heap"
+ },
+ {
+  "id": "eastern-empire-sniper-normal-a",
+  "idle": "kneels, sighting along the loaded bolt",
+  "hurt": "jerks aside, lamellar scales popping off",
+  "debuffed": "strains at the bowstring, unable to span it",
+  "cry": "holds one bolt up, pointing out his target",
+  "blow": "looses one heavy bolt, stock kicking his shoulder",
+  "defeated": "slumped over his crossbow, foot in the stirrup"
+ },
+ {
+  "id": "western-kingdom-animal-master-normal-b",
+  "idle": "holds two straining lynxes by their gold collars",
+  "hurt": "trips over a lynx, bodice laces snapping",
+  "debuffed": "sits dizzy while the lynxes nudge her",
+  "cry": "whistles through two fingers, both lynxes yowling",
+  "blow": "slips both lynxes, lunging after with the knife",
+  "defeated": "lies on her side, lynxes curled against her"
+ },
+ {
+  "id": "eldritch-witch-shaman-elite-a",
+  "idle": "ripples its nine flames in a slow wave",
+  "hurt": "trunk dents softly, hot wax spattering loose",
+  "debuffed": "tentacles wilt downward, flames shrunk to beads",
+  "cry": "moans through its slit mouth, flames stretching tall",
+  "blow": "presses one flaming tentacle tip like a brand",
+  "defeated": "melted to a wax mound with dead wicks"
+ }
+]

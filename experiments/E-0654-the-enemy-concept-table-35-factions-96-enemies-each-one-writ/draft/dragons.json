@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Berserker",
+   "Scaled, disciplined temple servants and armoured drakes are not frail, frenzied fighters"
+  ],
+  "Ranged": [
+   "Sniper",
+   "Dragon-kind spit, swoop and breathe; patient far-off marksmanship suits few"
+  ],
+  "Magic": [
+   "Summoner",
+   "The brood already lives in the lair; nothing needs calling up"
+  ],
+  "Spirit": [
+   "Monk",
+   "Servants carry bronze and beasts use claws; bare-handed discipline belongs elsewhere"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Squat shield-browed drake that plugs the tunnel mouth with its broad plated head",
+   "wears": "nothing but thick ridged plates",
+   "colours": [
+    "crimson",
+    "cream",
+    "obsidian"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Lair-gate guard who holds the doorway behind one huge shed dragon scale",
+   "wears": "bronze scale bikini, hip plates, tall greaves",
+   "colours": [
+    "bronze",
+    "crimson",
+    "cream"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Nest warden who locks two round bronze shields together before the dragon's eggs",
+   "wears": "bronze pauldrons, scale loincloth, bare scaled chest",
+   "colours": [
+    "obsidian",
+    "bronze",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "kobolds",
+   "sex": "woman",
+   "people": "kobold",
+   "body": "thick",
+   "enemy": "Stubborn kobold doorkeeper who braces a looted iron-bound castle door against all comers",
+   "wears": "dented knight's breastplate worn like a barrel",
+   "colours": [
+    "rust red",
+    "iron grey",
+    "oak brown"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "dragons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ancient mountain dragon with granite-thick hide who closes a whole pass with its wings",
+   "wears": "nothing but craggy, moss-streaked stone-like scales",
+   "colours": [
+    "slate grey",
+    "cream",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "dragons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Hoard dragon armoured in centuries of melted coins, who never yields a step",
+   "wears": "fused coins and jewels crusting its belly",
+   "colours": [
+    "gold",
+    "crimson",
+    "emerald"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Low heavy drake that turns slowly and swings a boulder-sized bone tail club",
+   "wears": "nothing but knobbed hide and bone studs",
+   "colours": [
+    "ochre",
+    "cream",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "musclegut",
+   "enemy": "Hall-digger who widens the dragon's caverns and swings his quarry maul at intruders",
+   "wears": "leather work kilt, bronze belt, dusty wraps",
+   "colours": [
+    "brick red",
+    "bronze",
+    "dust grey"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Huge wingless drake, mostly jaw, whose slow bite shuts like a castle portcullis",
+   "wears": "nothing but scarred black scales",
+   "colours": [
+    "obsidian",
+    "bone white",
+    "crimson"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "Dragon's executioner who brings one enormous bronze cleaver down on those refusing tribute",
+   "wears": "black halter, slit crimson skirt, bronze armguards",
+   "colours": [
+    "obsidian",
+    "crimson",
+    "bronze"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "dragons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Towering muscular dragon who rears upright and brings both great fists crashing down",
+   "wears": "broken siege chains around its thick wrists",
+   "colours": [
+    "crimson",
+    "cream",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "dragons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Colossal ram-horned dragon who slowly lowers his armoured head and charges castle walls flat",
+   "wears": "nothing but burnished copper scales and battle-chipped horns",
+   "colours": [
+    "copper",
+    "cream",
+    "dark green"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "kobolds",
+   "sex": "man",
+   "people": "kobold",
+   "body": "lean",
+   "enemy": "Tunnel cutpurse who darts from wall cracks, stabs ankles with two daggers and vanishes",
+   "wears": "patched hood, belt of stolen purses",
+   "colours": [
+    "ember orange",
+    "charcoal",
+    "tan"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Slim pad-footed drake that runs along cavern ceilings and drops down biting",
+   "wears": "nothing but smooth mottled skin",
+   "colours": [
+    "cream",
+    "rust",
+    "black"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Narrow dusk wyvern that folds its wings, dives silently and slashes with hooked wing-claws",
+   "wears": "nothing but matte dusk-coloured scales",
+   "colours": [
+    "indigo",
+    "obsidian",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Dragon's hoard-avenger who stalks escaped thieves and cuts them down with paired hooked knives",
+   "wears": "backless black leotard, thigh straps, half-mask",
+   "colours": [
+    "obsidian",
+    "gold",
+    "crimson"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "kobolds",
+   "sex": "man",
+   "people": "kobold",
+   "body": "slender",
+   "enemy": "Infamous kobold master thief who robbed three kings and fights with their jewelled daggers",
+   "wears": "oversized stolen crown, trailing cut-down royal mantle",
+   "colours": [
+    "royal purple",
+    "gold",
+    "moss green"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "dragons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Sleek obsidian dragon who hunts inside his own smoke, striking and slipping away",
+   "wears": "nothing but mirror-black scales and trailing smoke",
+   "colours": [
+    "obsidian",
+    "smoke grey",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Lair spearman who fights in steady thrusts with bronze spear and small round shield",
+   "wears": "bronze collar, crimson loincloth, scale greaves",
+   "colours": [
+    "crimson",
+    "bronze",
+    "cream"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "kobolds",
+   "sex": "woman",
+   "people": "kobold",
+   "body": "athletic",
+   "enemy": "Kobold foot soldier who fights with a broken knight's sword and a pot-lid shield",
+   "wears": "soup-pot helmet, coat of stitched shed scales",
+   "colours": [
+    "ochre",
+    "copper",
+    "crimson"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Undaunted duellist who meets the dragon's challengers one by one with a curved longsword",
+   "wears": "single bronze pauldron, cream chest wrap, split skirt",
+   "colours": [
+    "cream",
+    "bronze",
+    "scarlet"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Wyrmling grown to warhorse size that claws, bites and tail-whips in quick turn",
+   "wears": "bronze training collar, too tight",
+   "colours": [
+    "ember orange",
+    "gold",
+    "cream"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Dragon's unbeaten champion who sweeps, thrusts and parries with a wing-bladed bronze glaive",
+   "wears": "bronze harness, dragon-scale war kilt, trophy belt",
+   "colours": [
+    "gold",
+    "obsidian",
+    "crimson"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "dragons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "One-eyed crimson dragon, scarred by countless knights, who mixes fang, claw, tail and flame",
+   "wears": "broken lances still lodged between back scales",
+   "colours": [
+    "crimson",
+    "obsidian",
+    "steel"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "kobolds",
+   "sex": "man",
+   "people": "kobold",
+   "body": "slender",
+   "enemy": "Kobold ledge-watcher who rattles off bolts from a small looted repeating crossbow",
+   "wears": "oversized quiver, ragged scarf, leather vest",
+   "colours": [
+    "brick red",
+    "tan",
+    "dark green"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Frilled spitting drake that pelts intruders with quick gobs of burning spittle",
+   "wears": "nothing but a flaring striped neck frill",
+   "colours": [
+    "ember orange",
+    "black",
+    "yellow"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Temple archer who looses arrows three at a time from a dragon-horn bow",
+   "wears": "cream silk wrap, bronze archer's bracer, anklets",
+   "colours": [
+    "cream",
+    "gold",
+    "teal"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "kobolds",
+   "sex": "woman",
+   "people": "kobold",
+   "body": "slender",
+   "enemy": "Notorious kobold pistoleer who fires six stolen flintlocks one after another without pause",
+   "wears": "crossed pistol belts, singed captain's coat",
+   "colours": [
+    "navy blue",
+    "brass",
+    "coral red"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Great wyvern queen who circles overhead and strafes the ground with volleys of fireballs",
+   "wears": "nothing but crown-like horns and tattered wings",
+   "colours": [
+    "scarlet",
+    "gold",
+    "obsidian"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "lean",
+   "enemy": "Famed bowman who hunts dragonslayers, sending arrow after arrow from a man-high bronze bow",
+   "wears": "slayers' medals on sash, dark hunting kilt",
+   "colours": [
+    "forest green",
+    "bronze",
+    "obsidian"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Cliff sentry who strides forward hurling barbed bronze javelins from a back quiver",
+   "wears": "scale chest band, short crimson war skirt",
+   "colours": [
+    "crimson",
+    "bronze",
+    "sand"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "kobolds",
+   "sex": "woman",
+   "people": "kobold",
+   "body": "thick",
+   "enemy": "Kobold hearth-stoker who grabs red-hot coals from her bucket and pelts everyone near",
+   "wears": "huge scorched mittens, sooty leather apron",
+   "colours": [
+    "soot black",
+    "ember orange",
+    "clay"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bristling quill-drake that cracks its tail and flings arm-long spines at its prey",
+   "wears": "nothing but rows of banded spines",
+   "colours": [
+    "cream",
+    "chestnut",
+    "crimson"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Temple athlete who spins and hurls heavy razor-edged bronze sun discs",
+   "wears": "gold armbands, short cream loincloth, sandals",
+   "colours": [
+    "gold",
+    "cream",
+    "sky blue"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "dragons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Long-armed cliff dragon who tears out boulders with both foreclaws and flings them down",
+   "wears": "nothing but chipped sandstone-coloured scales",
+   "colours": [
+    "sandstone",
+    "rust",
+    "obsidian"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "thick",
+   "enemy": "Mighty harpooner who guards her dragon's sky and hurls chained harpoons that drag foes",
+   "wears": "wyvern-leather corset, chain-wrapped hips, bronze shoulder guard",
+   "colours": [
+    "storm blue",
+    "bronze",
+    "obsidian"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "kobolds",
+   "sex": "man",
+   "people": "kobold",
+   "body": "lean",
+   "enemy": "Kobold venom-milker who lobs clay jars of drake venom collected from the pens",
+   "wears": "goggles, stained smock, jar-filled bandolier",
+   "colours": [
+    "olive",
+    "sickly yellow",
+    "clay"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Fat glossy salamander that sweats poison and sprays it from swollen neck glands",
+   "wears": "nothing but slick, warning-striped skin",
+   "colours": [
+    "black",
+    "ember orange",
+    "lime"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "kobolds",
+   "sex": "woman",
+   "people": "kobold",
+   "body": "athletic",
+   "enemy": "Soot-faced kobold powder-maker who tosses sulphur bombs brewed from the dragon's own dung",
+   "wears": "singed leather hat, bomb-hung harness",
+   "colours": [
+    "sulphur yellow",
+    "charcoal",
+    "crimson"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Armour-stripper who dissolves knights' plate for his dragon's meals with flasks of acid",
+   "wears": "open leather coat, long gloves, bronze spectacles",
+   "colours": [
+    "acid green",
+    "obsidian",
+    "brass"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "dragons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ancient marsh dragon whose dripping jaws breathe rolling clouds of green poison",
+   "wears": "nothing but wet scales and hanging waterweed",
+   "colours": [
+    "deep green",
+    "cream",
+    "poison yellow"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "Dragon's cupbearer, poisoner of three kings, who flings venomed wine from a great goblet",
+   "wears": "clinging wine-red gown slit high, gold chains",
+   "colours": [
+    "wine red",
+    "gold",
+    "violet"
+   ]
+  },
+  {
+   "id": "artillerist-normal-a",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Pot-bellied bellows drake that swells its throat and breathes fire across the whole line",
+   "wears": "nothing but a stretched, glowing throat sac",
+   "colours": [
+    "brick red",
+    "ember orange",
+    "cream"
+   ]
+  },
+  {
+   "id": "artillerist-normal-b",
+   "member": "kobolds",
+   "sex": "man",
+   "people": "kobold",
+   "body": "musclegut",
+   "enemy": "Kobold vent-sweeper who pumps giant forge bellows, blasting burning ash over everyone",
+   "wears": "soot-caked neckerchief, chimney brushes on back",
+   "colours": [
+    "ash grey",
+    "ember orange",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "artillerist-elite-a",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Fire-tube bearer who shoulders a dragon-headed bronze siphon and hoses squads with flame",
+   "wears": "bronze fuel tank harness, scorched leather kilt",
+   "colours": [
+    "bronze",
+    "obsidian",
+    "flame yellow"
+   ]
+  },
+  {
+   "id": "artillerist-elite-b",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Long-necked hot-spring drake that spouts scalding water and steam over the entire squad",
+   "wears": "nothing but mineral-crusted turquoise scales",
+   "colours": [
+    "turquoise",
+    "chalk white",
+    "rust"
+   ]
+  },
+  {
+   "id": "artillerist-boss-a",
+   "member": "dragons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Volcano dragon with a molten throat who sweeps the battlefield with streams of lava",
+   "wears": "nothing but cracked, lava-veined basalt scales",
+   "colours": [
+    "basalt black",
+    "ember orange",
+    "crimson"
+   ]
+  },
+  {
+   "id": "artillerist-boss-b",
+   "member": "kobolds",
+   "sex": "woman",
+   "people": "kobold",
+   "body": "thick",
+   "enemy": "Legendary kobold gunner whose stolen dragon-mouthed bombard has broken two castles",
+   "wears": "gunner's bandana, brass earplugs, medal-covered waistcoat",
+   "colours": [
+    "brass",
+    "powder blue",
+    "crimson"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "kobolds",
+   "sex": "man",
+   "people": "kobold",
+   "body": "slender",
+   "enemy": "Spiteful kobold tally-clerk who scratches names on slate, making their owners' limbs heavy",
+   "wears": "crooked spectacles, ink-stained cut-down judge's robe",
+   "colours": [
+    "ink black",
+    "cream",
+    "copper"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Low creeping drake whose huge ringed eyes slow anyone who meets their stare",
+   "wears": "nothing but pebbled scales and eye-ridges",
+   "colours": [
+    "dusty violet",
+    "gold",
+    "obsidian"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Temple cantor whose low droning dragon-song buckles knees and drags down sword arms",
+   "wears": "sheer black veils, gold throat collar, bikini",
+   "colours": [
+    "obsidian",
+    "gold",
+    "plum"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Pale wyvern whose eye-patterned wings beat out a grey haze that numbs limbs",
+   "wears": "nothing but moth-like patterned wing membranes",
+   "colours": [
+    "ash grey",
+    "cream",
+    "dull rose"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "dragons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Drowsing ancient dragon whose violet breath sinks whole companies into heavy, leaden sleep",
+   "wears": "nothing but dusty scales and hanging cobwebs",
+   "colours": [
+    "deep violet",
+    "silver",
+    "midnight blue"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "mature",
+   "enemy": "Hoard-priest who curses stolen gold until every coin weighs on thieves like an anvil",
+   "wears": "coin-strung mantle over bare chest, long skirt",
+   "colours": [
+    "gold",
+    "blackened green",
+    "crimson"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "lean",
+   "enemy": "Novice temple mage who raises a brazier-topped staff and rains embers on everyone",
+   "wears": "half-worn ember-holed robe, rope belt",
+   "colours": [
+    "ember orange",
+    "cream",
+    "maroon"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Broad fire lizard whose glowing back vents pulse out magic rings of heat",
+   "wears": "nothing but charred scales and glowing vents",
+   "colours": [
+    "charcoal",
+    "flame yellow",
+    "crimson"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "kobolds",
+   "sex": "woman",
+   "people": "kobold",
+   "body": "slender",
+   "enemy": "Kobold vent-witch who raps the ground with her staff and wakes geysers of flame",
+   "wears": "patchwork shawl, necklace of cooled lava beads",
+   "colours": [
+    "terracotta",
+    "obsidian",
+    "flame yellow"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "White-crested frost wyvern whose wingbeats whip a cutting blizzard over the whole squad",
+   "wears": "nothing but rime and icicle-hung wings",
+   "colours": [
+    "ice blue",
+    "white",
+    "obsidian"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "dragons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Vast storm dragon who gathers thunderheads between his wings and rains down lightning",
+   "wears": "nothing but dark scales crawling with sparks",
+   "colours": [
+    "storm blue",
+    "obsidian",
+    "electric white"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "dragons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Radiant sun dragon whose ring of blazing horns flares and scorches all before her",
+   "wears": "nothing but polished sunlit scales",
+   "colours": [
+    "gold",
+    "cream",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "kobolds",
+   "sex": "man",
+   "people": "kobold",
+   "body": "lean",
+   "enemy": "Kobold lens-mage who gathers firelight through a looted crystal lens into one bolt",
+   "wears": "telescope-tube hat, belt of spare lenses",
+   "colours": [
+    "teal",
+    "brass",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Dragon priestess who cups fire in her palms and throws one white-hot lance",
+   "wears": "crimson silk halter, bronze girdle, open skirt",
+   "colours": [
+    "crimson",
+    "bronze",
+    "white"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Stag-sized drake whose crystal brow-horn slowly charges and fires one piercing red beam",
+   "wears": "nothing but dark scales and crystal growths",
+   "colours": [
+    "obsidian",
+    "ruby red",
+    "pale grey"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Peak-dwelling storm priest who catches lightning on a bronze rod and hurls it back",
+   "wears": "copper wire armlets, windblown blue waistcloth",
+   "colours": [
+    "cobalt blue",
+    "copper",
+    "cream"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "dragons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Pale needle-snouted dragon who breathes one thin blinding ray that cuts through towers",
+   "wears": "nothing but smooth ivory scales",
+   "colours": [
+    "ivory",
+    "white gold",
+    "scarlet"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "High priestess who speaks one word in dragon-tongue and strikes with a golden thunderbolt",
+   "wears": "gold horn-crown, plunging cream gown, scale train",
+   "colours": [
+    "cream",
+    "gold",
+    "crimson"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Temple sword-dancer who kindles her sabre with a breath and whirls into the front",
+   "wears": "gold coin bra, crimson hip scarves, anklets",
+   "colours": [
+    "crimson",
+    "gold",
+    "flame yellow"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Lunging two-legged drake whose sickle foreclaws kindle into long blades of fire",
+   "wears": "nothing but sleek rust-striped scales",
+   "colours": [
+    "rust",
+    "obsidian",
+    "flame yellow"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "kobolds",
+   "sex": "man",
+   "people": "kobold",
+   "body": "lean",
+   "enemy": "Fierce kobold who swings a stolen enchanted frost longsword twice his own height",
+   "wears": "fur-trimmed glove cap, frosted scrap mail",
+   "colours": [
+    "ice blue",
+    "clay red",
+    "steel"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Lava-bather who draws molten rock over his forearm and hardens it into a sword",
+   "wears": "basalt-studded loincloth, glowing magma streaks",
+   "colours": [
+    "basalt black",
+    "ember orange",
+    "deep red"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "dragons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Muscular black dragon who stands upright and breathes flame along a colossal ancient sword",
+   "wears": "bronze sword-belt, one giant shoulder plate",
+   "colours": [
+    "obsidian",
+    "bronze",
+    "scarlet"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Dragon's chosen heir who fights with twin conjured blades, one lightning and one flame",
+   "wears": "scale bodice, bare midriff, flowing split cape",
+   "colours": [
+    "white",
+    "electric blue",
+    "crimson"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "kobolds",
+   "sex": "woman",
+   "people": "kobold",
+   "body": "slender",
+   "enemy": "Busy kobold scale-polisher who rubs glowing wax on comrades, turning blades aside",
+   "wears": "polishing rags, tin of wax, headscarf",
+   "colours": [
+    "peach",
+    "gold",
+    "sage green"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Temple bell-ringer whose bronze handbell steadies the brood and knits their small wounds",
+   "wears": "open cream vestment, crimson sash",
+   "colours": [
+    "cream",
+    "crimson",
+    "bronze"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Gentle-moving lantern drake whose glowing throat bathes the brood in mending warmth",
+   "wears": "nothing but translucent, softly lit throat skin",
+   "colours": [
+    "amber",
+    "pearl",
+    "dark bronze"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "Egg-singer whose lullaby wraps each ally in an eggshell-shaped shield of light",
+   "wears": "eggshell-plated bra, pearl chains, long cream skirt",
+   "colours": [
+    "cream",
+    "pearl",
+    "rose gold"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "dragons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ancient brood-mother dragon who shelters her servants under vast wings and breathes wounds closed",
+   "wears": "garlands of old eggshell on her horns",
+   "colours": [
+    "cream",
+    "crimson",
+    "rose"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "mature",
+   "enemy": "Heart-fire keeper who shares his dragon's living flame, making every servant near him mightier",
+   "wears": "flame-filled bronze chest amulet, open crimson robe",
+   "colours": [
+    "crimson",
+    "white",
+    "bronze"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "kobolds",
+   "sex": "woman",
+   "people": "kobold",
+   "body": "athletic",
+   "enemy": "Kobold brand-shaman who points a glowing iron and burns curse-marks through the air",
+   "wears": "claw-clipping necklace, singed hide poncho",
+   "colours": [
+    "maroon",
+    "ember orange",
+    "bone"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bear",
+   "enemy": "Ash-shaman who blows grey handprints onto foes that later burst into flame",
+   "wears": "ash body paint, bone-hung hide loincloth",
+   "colours": [
+    "ash grey",
+    "ember orange",
+    "umber"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Rune-scaled drake whose glowing sigils crawl off its hide and burn into enemies",
+   "wears": "nothing but dark scales covered in sigils",
+   "colours": [
+    "obsidian",
+    "crimson",
+    "violet"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "kobolds",
+   "sex": "man",
+   "people": "kobold",
+   "body": "slender",
+   "enemy": "Withered kobold doll-burner who sets shed-skin dolls alight so his victims smoulder",
+   "wears": "cloak of shed skins, dolls on strings",
+   "colours": [
+    "parchment",
+    "moss green",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "dragons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Gaunt cursed dragon whose violet fire clings to the marked and will not die",
+   "wears": "nothing but faded scales wreathed in violet fire",
+   "colours": [
+    "charcoal",
+    "violet flame",
+    "bone"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Smoke oracle who shapes foes' likenesses in dragon-smoke and brands them with burning doom",
+   "wears": "draped black silk, gold blindfold, bronze serpent armlets",
+   "colours": [
+    "smoke grey",
+    "gold",
+    "obsidian"
+   ]
+  },
+  {
+   "id": "paladin-normal-a",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Oath-sworn temple knight who holds with mace and shield while his prayer mends allies",
+   "wears": "bronze scale cuirass, cream tabard, greaves",
+   "colours": [
+    "bronze",
+    "cream",
+    "crimson"
+   ]
+  },
+  {
+   "id": "paladin-normal-b",
+   "member": "drakes and wyverns",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Blessed temple drake with gilded horns that stands firm and roars allies back to strength",
+   "wears": "engraved bronze barding, prayer ribbons",
+   "colours": [
+    "gold",
+    "bronze",
+    "white"
+   ]
+  },
+  {
+   "id": "paladin-elite-a",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "thick",
+   "enemy": "Banner knight whose lance-mounted standard glows, healing all who fight beneath it",
+   "wears": "bronze half-plate, bare thighs, crimson cape",
+   "colours": [
+    "crimson",
+    "gold",
+    "obsidian"
+   ]
+  },
+  {
+   "id": "paladin-elite-b",
+   "member": "kobolds",
+   "sex": "man",
+   "people": "kobold",
+   "body": "musclegut",
+   "enemy": "Kobold zealot armoured in a looted church bell, whose hammer blows on it ring healing",
+   "wears": "bronze church bell with cut armholes",
+   "colours": [
+    "verdigris",
+    "bronze",
+    "brick red"
+   ]
+  },
+  {
+   "id": "paladin-boss-a",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bear",
+   "enemy": "Grand commander of the dragon's knights whose burning greathammer heals the line he leads",
+   "wears": "massive gilded scale armour, white mane cloak",
+   "colours": [
+    "gold",
+    "white",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "paladin-boss-b",
+   "member": "dragons",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Noble silver dragon who shields the faithful with her body and heals with white flame",
+   "wears": "ancient bronze breastplate, temple bells on horns",
+   "colours": [
+    "silver",
+    "white",
+    "bronze"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "kobolds",
+   "sex": "woman",
+   "people": "kobold",
+   "body": "athletic",
+   "enemy": "Kobold lizard-walker dragged along by four leashed fire lizards that she sets on intruders",
+   "wears": "chewed leather sleeves, treat pouch, whistle",
+   "colours": [
+    "ember orange",
+    "tan",
+    "forest green"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Wyvern-falconer who casts a hawk-sized wyvern from his gloved arm at enemy faces",
+   "wears": "long falconer's glove, open vest, low trousers",
+   "colours": [
+    "russet",
+    "cream",
+    "obsidian"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Drake-tamer who drives a chained war drake into the squad with a cracking whip",
+   "wears": "black leather bustier, bronze garters, tall boots",
+   "colours": [
+    "obsidian",
+    "bronze",
+    "scarlet"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "kobolds",
+   "sex": "man",
+   "people": "kobold",
+   "body": "lean",
+   "enemy": "Cave kobold who steers an ox-sized blind salamander with a fish on a pole",
+   "wears": "waxed fishing hat, wading apron, fish basket",
+   "colours": [
+    "pale pink",
+    "slate blue",
+    "ochre"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "dragonkin",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Mistress of the wyvern roost whose horn call brings her circling flock down screaming",
+   "wears": "wing-membrane cloak, scale bikini, bronze talon gauntlets",
+   "colours": [
+    "indigo",
+    "gold",
+    "crimson"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "dragonkin",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "musclegut",
+   "enemy": "Renowned drake-breeder who looses his monstrous prize bull drake and fights beside it, goad ready",
+   "wears": "wide champion's belt, leather breeches, iron-studded suspenders",
+   "colours": [
+    "oxblood",
+    "iron grey",
+    "cream"
+   ]
+  }
+ ],
+ "read": true
+}

@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "Bull-horned gate guard who plants a round spiked shield and shoves attackers back.",
+  "member": "demon brutes",
+  "sex": "man",
+  "people": "demon",
+  "body": "bara",
+  "look": "Crimson skin, wide black bull horns, square jaw, cropped black hair, flat broken nose with a brass ring, amber eyes",
+  "expression": "stubborn glare",
+  "clothes": "Black leather loincloth, two crossed black chest straps with a brass ring at the centre, dark iron greaves, bare feet",
+  "weapon": "Round black shield with brass spikes",
+  "colours": [
+   "crimson",
+   "obsidian",
+   "brass"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "Ram-horned bruiser who catches blades on iron-plated forearms and answers with headbutts.",
+  "member": "demon brutes",
+  "sex": "woman",
+  "people": "demon",
+  "body": "thick",
+  "look": "Ash-grey skin, heavy curled ram horns with chipped ridges, short ember-orange hair, wide cheekbones, scarred brow, glowing orange eyes",
+  "expression": "daring you to try",
+  "clothes": "Dark strapped leather breastband, short grey hide skirt with an iron-studded belt, huge iron bracers from wrist to elbow, hide boots",
+  "weapon": "Iron-plated forearms and curled ram horns",
+  "colours": [
+   "ash grey",
+   "iron",
+   "ember"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "Captain of the palace guard who bars the way with a long black glaive.",
+  "member": "noble demons",
+  "sex": "man",
+  "people": "demon",
+  "body": "hunk",
+  "look": "Deep red skin, handsome hard face, straight swept-back black horns, long silver hair tied low, pale silver eyes, clean-shaven",
+  "expression": "cold, level stare",
+  "clothes": "Fitted black plate edged in silver, crimson half-cape over one shoulder, open-faced black helm with holes for his horns",
+  "weapon": "Long black glaive with a silver edge",
+  "colours": [
+   "obsidian",
+   "crimson",
+   "silver"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "Iron-scaled wing-warden who folds her wings around allies and stabs with a short spear.",
+  "member": "winged demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "athletic",
+  "look": "Bronze-brown skin, vast wings covered in dark iron scales, short upright horns, dark red braided crest, shaved temples, yellow eyes",
+  "expression": "watchful and grim",
+  "clothes": "Polished brass breastplate cut short above a bare midriff, dark red strapped leather kilt, bronze shin guards, sandals",
+  "weapon": "Short broad-bladed bronze spear and iron-scaled wings",
+  "colours": [
+   "brass",
+   "bronze",
+   "dark red"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "Giant gatekeeper who shelters behind a bronze gate door and clubs with its huge key.",
+  "member": "demon brutes",
+  "sex": "man",
+  "people": "demon",
+  "body": "musclegut",
+  "look": "Giant with dark crimson skin, four stubby black horns, bald head, thick black beard in three plaits, heavy brow, small gold eyes",
+  "expression": "bored, heavy scowl",
+  "clothes": "Wide brass belt under a big bare belly, long black loincloth, rings of bronze keys at both hips, bronze wrist cuffs",
+  "weapon": "Bronze gate door as shield, man-sized bronze key",
+  "colours": [
+   "bronze",
+   "crimson",
+   "black"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "Lady marshal of the courts whose tall shield has a living maw that bites attackers.",
+  "member": "noble demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "voluptuous",
+  "look": "Bone-white skin, tall crimson horns curving inward, long straight black hair, sharp regal face, red eyes, black line down her chin",
+  "expression": "utter contempt",
+  "clothes": "Ornate black plate shaped to her figure, open at the thighs, wide crimson sash, horned bone circlet, black plated boots",
+  "weapon": "Tall black shield with a fanged maw, longsword",
+  "colours": [
+   "obsidian",
+   "crimson",
+   "bone"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "who": "Big-bellied tusked bruiser who swings an iron-studded tree-trunk club in slow arcs.",
+  "member": "demon brutes",
+  "sex": "man",
+  "people": "demon",
+  "body": "musclegut",
+  "look": "Brick-red skin, big hairy belly, two jutting lower tusks, short thick brown horns, shaggy brown mutton chops, small dark eyes",
+  "expression": "dull, hungry stare",
+  "clothes": "Ragged brown hide loincloth, one broad leather shoulder strap with an iron buckle, rope wound around both ankles",
+  "weapon": "Tree-trunk club studded with iron",
+  "colours": [
+   "brick red",
+   "brown",
+   "iron"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "who": "Broad-shouldered quarry demoness who brings a stone-headed maul down with both hands.",
+  "member": "demon brutes",
+  "sex": "woman",
+  "people": "demon",
+  "body": "thick",
+  "look": "Dusty ash-grey skin, glowing ember freckles, blunt forward-pointing horns, copper hair in a messy knot, strong jaw, orange eyes",
+  "expression": "weary, set jaw",
+  "clothes": "Tan leather halter, heavy tool belt with chisels and wedges, torn short brown trousers, thick work boots, dusty neck cloth",
+  "weapon": "Long-hafted maul with a square stone head",
+  "colours": [
+   "ash grey",
+   "ember",
+   "tan"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "who": "Hulking bell-ringer of the lower court who swings a cracked bronze bell on a chain.",
+  "member": "demon brutes",
+  "sex": "man",
+  "people": "demon",
+  "body": "bara",
+  "look": "Obsidian-black skin with a dull shine, enormous sloping shoulders, long horns sweeping backward, square stubbled chin, cropped grey hair, burning red eyes",
+  "expression": "calm, unblinking",
+  "clothes": "Dark red cloth wound around his ears and brow, bare chest, wide bronze-buckled belt, short dark red leather kilt, black wrist wraps",
+  "weapon": "Huge cracked bronze bell on a thick chain",
+  "colours": [
+   "obsidian",
+   "bronze",
+   "dark red"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "who": "Ox-sized, boulder-backed fiend that lowers a slab of fused horn and charges.",
+  "member": "imps and fiends",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-sized four-legged beast, obsidian hide, back of ash-grey boulders with ember-glowing cracks, thick stubby legs, tiny ember eyes, blunt snout",
+  "expression": "snorting fury",
+  "clothes": "Broken iron collar with a few snapped chain links",
+  "weapon": "Wide battering slab of fused horn",
+  "colours": [
+   "obsidian",
+   "ember",
+   "ash grey"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "who": "Towering warlord who swings the axle and spiked wheel of his wrecked war chariot.",
+  "member": "noble demons",
+  "sex": "man",
+  "people": "demon",
+  "body": "bara",
+  "look": "Towering, soot-black skin with glowing ember veins, massive upswept horns with red-hot tips, long black warrior's braid, square beard, white-hot eyes",
+  "expression": "stern, kingly frown",
+  "clothes": "One huge spiked brass pauldron on a chest strap, bare chest, black plated war kilt, torn ember-orange cloak, iron-shod boots",
+  "weapon": "Iron chariot axle with one spiked brass wheel",
+  "colours": [
+   "black",
+   "ember",
+   "brass"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "who": "Haughty duchess who sweeps whole ranks aside with a towering iron candelabrum, candles still burning.",
+  "member": "noble demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "curvy",
+  "look": "Very tall, smooth crimson skin, elegant black spiral horns, golden-blonde hair in a high coil, arched brows, black eyes with gold irises",
+  "expression": "haughty, chin raised",
+  "clothes": "Crimson silk ball gown with a deep neckline, slit to both hips, black iron corset, long black gloves, black thigh boots",
+  "weapon": "Towering black iron candelabrum with burning candles",
+  "colours": [
+   "crimson",
+   "iron black",
+   "candle yellow"
+  ]
+ },
+ {
+  "id": "rogue-normal-a",
+  "who": "Wiry sharp-faced imp who darts between legs and slices hamstrings with hooked knives.",
+  "member": "imps and fiends",
+  "sex": "man",
+  "people": "imp",
+  "body": "lean",
+  "look": "Knee-high, scarlet skin, pointed weathered face, long hooked chin, tiny crooked horns, big ragged ears, yellow eyes, whip-thin tail",
+  "expression": "sneering, eyes darting",
+  "clothes": "Patched brown scrap loincloth, wide knife belt with empty sheaths, one steel hoop earring, dirty foot wraps",
+  "weapon": "Two small hooked steel knives",
+  "colours": [
+   "scarlet",
+   "brown",
+   "steel"
+  ]
+ },
+ {
+  "id": "rogue-normal-b",
+  "who": "Succubus who slips in close as a kiss and stabs with two long hairpins.",
+  "member": "succubus",
+  "sex": "woman",
+  "people": "succubus",
+  "body": "slender",
+  "look": "Rose-red skin, small black bat wings, slim curved horns, loose wavy black hair half fallen from its bun, pink eyes, beauty mark",
+  "expression": "inviting, half-lidded",
+  "clothes": "Black silk bandeau, thin black hip wrap knotted at one side with gold thread, gold anklet, bare feet",
+  "weapon": "Two long sharp gold hairpins",
+  "colours": [
+   "rose red",
+   "black",
+   "gold"
+  ]
+ },
+ {
+  "id": "rogue-elite-a",
+  "who": "Incubus knife-dancer who whirls between fighters, slashing with two blades of glowing obsidian.",
+  "member": "incubus",
+  "sex": "man",
+  "people": "incubus",
+  "body": "slender",
+  "look": "Ash-grey skin, glowing ember swirls tattooed down both arms, beautiful sharp face, long loose copper hair, thin curved horns, orange eyes, slim tail",
+  "expression": "intense, burning gaze",
+  "clothes": "Low-slung black silk dancer's skirt split at both sides over tight black trunks, ember-orange hip scarf, brass ankle bells, bare chest and feet",
+  "weapon": "Two obsidian knives with glowing orange edges",
+  "colours": [
+   "ash grey",
+   "obsidian",
+   "ember"
+  ]
+ },
+ {
+  "id": "rogue-elite-b",
+  "who": "Bat-winged raider who dives, rakes with steel-tipped wing claws and is gone again.",
+  "member": "winged demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "athletic",
+  "look": "Maroon skin, broad ragged bat wings, short spiked black hair, small swept-back horns, black stripe painted across her eyes, sharp nose",
+  "expression": "fierce, teeth bared",
+  "clothes": "Black leather flight harness covering her chest, short maroon breechcloth, black shin wraps, steel buckles, bare clawed feet",
+  "weapon": "Long steel tips on her wing claws",
+  "colours": [
+   "maroon",
+   "steel",
+   "black"
+  ]
+ },
+ {
+  "id": "rogue-boss-a",
+  "who": "Notorious grey-bearded imp thief in a stolen crown who fights with two razors.",
+  "member": "imps and fiends",
+  "sex": "man",
+  "people": "imp",
+  "body": "lean",
+  "look": "Waist-high, ash-grey wrinkled skin, long wispy grey beard, bulbous nose, one gold tooth, notched ear, sly green eyes, stubby horns",
+  "expression": "smug, one brow raised",
+  "clothes": "Oversized gold crown slipping over one ear, short clipped purple velvet cloak with fur trim, brown loincloth, stolen rings on his toes",
+  "weapon": "Two open razors with gold handles",
+  "colours": [
+   "ash grey",
+   "gold",
+   "purple"
+  ]
+ },
+ {
+  "id": "rogue-boss-b",
+  "who": "Most feared killer of the courts, striking with a punch dagger and venomous barbed tail.",
+  "member": "succubus",
+  "sex": "woman",
+  "people": "succubus",
+  "body": "curvy",
+  "look": "Crimson skin, sleek waist-length crimson-black braid, tall sharp horns, slit venom-green eyes, thin scar through her lips, long barbed tail dripping green",
+  "expression": "cool, measuring look",
+  "clothes": "Black strapped corset, black high-cut briefs, two thigh sheaths with green-stoned hilts, high black heeled boots, fingerless gloves",
+  "weapon": "Black punch dagger and green-dripping barbed tail",
+  "colours": [
+   "crimson",
+   "obsidian",
+   "venom green"
+  ]
+ },
+ {
+  "id": "berserker-normal-a",
+  "who": "Roaring goat-horned brute who hacks with two hatchets and never thinks of guarding.",
+  "member": "demon brutes",
+  "sex": "man",
+  "people": "demon",
+  "body": "bara",
+  "look": "Charcoal-black skin, tall bone-white goat horns, wild black hair and goatee, crimson eyes, bulging neck, shaggy goat legs with hooves",
+  "expression": "roaring, mouth wide",
+  "clothes": "Tiny black fur loincloth on a cord, broad crimson war paint in stripes across his bare chest, arms and face",
+  "weapon": "Two bone-handled hatchets",
+  "colours": [
+   "crimson",
+   "bone",
+   "black"
+  ]
+ },
+ {
+  "id": "berserker-normal-b",
+  "who": "Wild-maned demoness who tears into the line with a saw-toothed two-handed sword.",
+  "member": "demon brutes",
+  "sex": "woman",
+  "people": "demon",
+  "body": "athletic",
+  "look": "Ash-grey skin, huge tangled ember-orange mane, jagged uneven horns, long fangs, white eyes, claw scars across her hard stomach",
+  "expression": "snarling, eyes wild",
+  "clothes": "Rust-brown leather strap top, ragged grey loincloth, a frayed cord around one thigh, bare feet",
+  "weapon": "Rusty saw-toothed two-handed sword",
+  "colours": [
+   "ember",
+   "ash grey",
+   "rust"
+  ]
+ },
+ {
+  "id": "berserker-elite-a",
+  "who": "Flame-winged madman who crashes into the squad whirling a double-ended axe.",
+  "member": "winged demons",
+  "sex": "man",
+  "people": "demon",
+  "body": "hunk",
+  "look": "Obsidian skin split by glowing orange cracks, wings of open flame, flickering fire for hair, short brass-tipped horns, blazing yellow eyes",
+  "expression": "howling, eyes bulging",
+  "clothes": "Short scorched black loincloth with smouldering edges, heavy brass ankle rings, one brass armband",
+  "weapon": "Double-ended axe with brass-bound haft",
+  "colours": [
+   "flame orange",
+   "obsidian",
+   "brass"
+  ]
+ },
+ {
+  "id": "berserker-elite-b",
+  "who": "Furious scarred imp who spins herself around by an axe twice her size.",
+  "member": "imps and fiends",
+  "sex": "woman",
+  "people": "imp",
+  "body": "athletic",
+  "look": "Waist-high, dark red skin crossed with pale scars, sinewy arms, weathered snub face, one broken horn, bristly black topknot, bulging orange eyes",
+  "expression": "screaming with rage",
+  "clothes": "Dirty bone-coloured rag wraps around chest and hips, necklace of small bones, wide belt with iron spikes, wrapped feet",
+  "weapon": "Iron battle axe twice her own size",
+  "colours": [
+   "dark red",
+   "bone",
+   "iron"
+  ]
+ },
+ {
+  "id": "berserker-boss-a",
+  "who": "Broken-tusked pit champion, huge and scarred, who thrashes everything with a three-headed flail.",
+  "member": "demon brutes",
+  "sex": "man",
+  "people": "demon",
+  "body": "bara",
+  "look": "Huge, blood-red skin covered in old scars, one broken tusk, thick down-curving black horns, shaved head with black tattoo bands, milky left eye",
+  "expression": "savage, jutting scowl",
+  "clothes": "Great brass champion's belt with a horned skull plate, short black loincloth, one spiked black shoulder guard, black hand wraps",
+  "weapon": "Three-headed flail with spiked brass balls",
+  "colours": [
+   "blood red",
+   "brass",
+   "black"
+  ]
+ },
+ {
+  "id": "berserker-boss-b",
+  "who": "Outcast countess who has torn off her armour and slashes madly with twin broadswords.",
+  "member": "noble demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "voluptuous",
+  "look": "Ivory skin, long loose crimson hair whipping about, graceful black antelope horns, smeared black eye paint, crimson eyes, noble high-cheeked face",
+  "expression": "raging, tear-streaked",
+  "clothes": "One black steel pauldron, torn crimson silk wound around chest and hips, black greaves, a broken gold-less black collar",
+  "weapon": "Two broad black-hilted swords",
+  "colours": [
+   "ivory",
+   "crimson",
+   "obsidian"
+  ]
+ },
+ {
+  "id": "sniper-normal-a",
+  "who": "Bat-winged hunter who hovers far behind the line and draws a tall horn longbow.",
+  "member": "winged demons",
+  "sex": "man",
+  "people": "demon",
+  "body": "lean",
+  "look": "Ash-grey skin, wide black bat wings, narrow hawkish face, long black ponytail, slender backswept horns, pale yellow eyes, pointed chin",
+  "expression": "narrowed, patient eyes",
+  "clothes": "Black leather quiver harness across a bare chest, dark loincloth, bone-plated arm guard, black strapped shin guards",
+  "weapon": "Tall bone-white horn longbow with black arrows",
+  "colours": [
+   "ash grey",
+   "black",
+   "bone"
+  ]
+ },
+ {
+  "id": "sniper-normal-b",
+  "who": "Weathered imp who lies on her back and draws a huge iron bow with both feet.",
+  "member": "imps and fiends",
+  "sex": "woman",
+  "people": "imp",
+  "body": "athletic",
+  "look": "Waist-high, rust-red leathery skin, deep crow's feet, sharp little nose, frizzy grey-brown hair, short blunt horns, strong legs, long gripping toes, amber eyes",
+  "expression": "sour, patient squint",
+  "clothes": "Brown leather wrap around her chest, short patched breeches, thick leather toe guards, bundle of long arrows strapped to one hip",
+  "weapon": "Huge iron bow with spear-length arrows",
+  "colours": [
+   "rust red",
+   "brown",
+   "iron"
+  ]
+ },
+ {
+  "id": "sniper-elite-a",
+  "who": "Court astronomer who focuses hellfire through a long brass telescope into one piercing ray.",
+  "member": "noble demons",
+  "sex": "man",
+  "people": "demon",
+  "body": "mature",
+  "look": "Wine-red skin, swept-back silver hair, neat pointed silver beard, polished black ram horns, lined handsome face, one pale eye, one glowing gold",
+  "expression": "mild, bored disdain",
+  "clothes": "Sleeveless midnight-blue robe embroidered with brass stars, open over his bare chest, wide brass belt hung with lenses, black trousers, pointed shoes",
+  "weapon": "Long brass telescope firing a narrow burning ray",
+  "colours": [
+   "wine red",
+   "midnight blue",
+   "brass"
+  ]
+ },
+ {
+  "id": "sniper-elite-b",
+  "who": "Owl-eyed night watcher who shoots heavy barbed bolts from a windlass crossbow.",
+  "member": "winged demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "slender",
+  "look": "Ash-grey skin, huge round golden owl eyes, dark blue feathered wings, feather-tufted horns, short feathery blue-black hair, small pointed face",
+  "expression": "unblinking, head tilted",
+  "clothes": "Short midnight-blue hooded cape, strapped midnight-blue leather leotard with brass rings, claw-toed grey boots, bolt case on her hip",
+  "weapon": "Heavy brass windlass crossbow with barbed bolts",
+  "colours": [
+   "midnight blue",
+   "ash grey",
+   "brass"
+  ]
+ },
+ {
+  "id": "sniper-boss-a",
+  "who": "Huge scar-winged slayer of flying beasts who fires harpoons from a shoulder gun.",
+  "member": "winged demons",
+  "sex": "man",
+  "people": "demon",
+  "body": "bara",
+  "look": "Huge, dark crimson skin, tattered scar-striped bat wings, thick bone-coloured horns, braided grizzled beard, burn mark over one cheek, orange eyes",
+  "expression": "grim, jaw clenched",
+  "clothes": "Chest harness hung with giant trophy teeth, heavy brown hide kilt, one thick iron-plated gauntlet, coil of rope, fur boots",
+  "weapon": "Iron shoulder gun loaded with a barbed harpoon",
+  "colours": [
+   "dark crimson",
+   "bone",
+   "iron"
+  ]
+ },
+ {
+  "id": "sniper-boss-b",
+  "who": "Cold archer princess whose brass bow is strung with flame and burns through armour.",
+  "member": "noble demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "slender",
+  "look": "Smooth obsidian skin, long straight flame-orange hair, tall lyre-shaped horns, narrow aristocratic face, brass-gold lips, glowing orange eyes",
+  "expression": "icy, distant",
+  "clothes": "Backless black silk gown with a high slit, long brass bracer on her bow arm, fine brass chains and jewels between her horns",
+  "weapon": "Tall brass bow strung with flame",
+  "colours": [
+   "obsidian",
+   "brass",
+   "flame orange"
+  ]
+ },
+ {
+  "id": "shooter-normal-a",
+  "who": "Stocky short-horned wall guard who cranks steady bolts from a box-fed repeating crossbow.",
+  "member": "demon brutes",
+  "sex": "man",
+  "people": "demon",
+  "body": "bara",
+  "look": "Bronze skin, stocky and hairy-chested, short thick black horns, curly black hair, full moustache, flattened ears, red eyes",
+  "expression": "gruff concentration",
+  "clothes": "Black studded leather chest harness, belt with bronze-cornered bolt boxes, short scarlet loincloth, heavy black boots",
+  "weapon": "Box-fed repeating crossbow with a crank lever",
+  "colours": [
+   "bronze",
+   "scarlet",
+   "black"
+  ]
+ },
+ {
+  "id": "shooter-normal-b",
+  "who": "Winged succubus who shoots by turns with a pair of dainty brass hand crossbows.",
+  "member": "succubus",
+  "sex": "woman",
+  "people": "succubus",
+  "body": "curvy",
+  "look": "Warm cream skin, bright red bat wings and tail, bouncy strawberry-blonde curls, small red horns, freckled round cheeks, hazel eyes",
+  "expression": "playful pout",
+  "clothes": "Red strapped bodice with brass buckles, red high-cut briefs, cream garters and stockings, slim bolt bandolier across the hips",
+  "weapon": "Two dainty brass hand crossbows",
+  "colours": [
+   "red",
+   "brass",
+   "cream"
+  ]
+ },
+ {
+  "id": "shooter-elite-a",
+  "who": "Pony-sized spiny lizard fiend that arches its back and fires volleys of hot quills.",
+  "member": "imps and fiends",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pony-sized squat lizard, charcoal scales, arched back packed with long ember-tipped quills, short bowed legs, wide frilled jaw, bright yellow eyes",
+  "expression": "hissing, jaw gaping",
+  "clothes": "",
+  "weapon": "Volleys of glowing hot back quills",
+  "colours": [
+   "charcoal",
+   "ember",
+   "yellow"
+  ]
+ },
+ {
+  "id": "shooter-elite-b",
+  "who": "Flame-winged huntress who flicks a steady stream of fire darts from her wing tips.",
+  "member": "winged demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "athletic",
+  "look": "Dark brown skin, wings of layered ember flame, tight dark braids beaded with brass, short curved horns, full lips, bright orange eyes",
+  "expression": "focused, lips parted",
+  "clothes": "Brass breast cups joined by thin chains, layered brass hip plates over dark brown leather, brass shin guards, bare arms",
+  "weapon": "Fire darts flicked from burning wing tips",
+  "colours": [
+   "ember",
+   "brass",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "shooter-boss-a",
+  "who": "Famous heartbreaker and duellist who empties six flintlock pistols one after another.",
+  "member": "incubus",
+  "sex": "man",
+  "people": "incubus",
+  "body": "hunk",
+  "look": "Golden-tan skin, tousled dark auburn hair, black horns with gold rings, stubbled strong jaw, duelling scar on one cheek, crimson eyes",
+  "expression": "cocky smirk",
+  "clothes": "Long crimson coat with gold braid worn open on a bare chest, crossed black pistol belts, tight black breeches, tall boots",
+  "weapon": "Six gold-inlaid flintlock pistols",
+  "colours": [
+   "crimson",
+   "gold",
+   "black"
+  ]
+ },
+ {
+  "id": "shooter-boss-b",
+  "who": "Four-winged queen of the sky hunters who looses three arrows with every draw.",
+  "member": "winged demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "voluptuous",
+  "look": "Tall, deep purple skin, four great black bat wings, long white-streaked black hair, strong queenly face, brass paint under violet eyes",
+  "expression": "proud, commanding gaze",
+  "clothes": "Tall horned brass headdress, black strapped leather armour cupping her chest, long purple loincloth, brass armlets, black thigh boots",
+  "weapon": "Great black recurve bow, three arrows nocked",
+  "colours": [
+   "obsidian",
+   "purple",
+   "brass"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "Shaggy bone-picker who hurls heavy horned beast skulls from a net on his back.",
+  "member": "demon brutes",
+  "sex": "man",
+  "people": "demon",
+  "body": "bear",
+  "look": "Dark red skin under thick black body hair, round face, bushy black beard knotted with small bones, stubby horns, bald crown, orange eyes",
+  "expression": "grumpy, heaving grimace",
+  "clothes": "Sinew net full of skulls on one leather shoulder strap, ragged brown hide loincloth, leather hand wraps, bare feet",
+  "weapon": "Heavy horned beast skulls",
+  "colours": [
+   "dark red",
+   "bone",
+   "brown"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "Swift bat-winged skirmisher who swoops low and throws javelins from a hip quiver.",
+  "member": "winged demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "athletic",
+  "look": "Ochre skin, narrow maroon bat wings, straight black hair cut at the jaw, thin upright horns, maroon dots across her cheeks, dark eyes",
+  "expression": "keen, brows lowered",
+  "clothes": "Fitted maroon leather breastband, split black kilt, knee-laced sandals, long hip quiver on a slanted belt",
+  "weapon": "Light black-shafted javelins",
+  "colours": [
+   "ochre",
+   "maroon",
+   "black"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "Long-nosed court jester imp who juggles knives and flings them without looking.",
+  "member": "imps and fiends",
+  "sex": "man",
+  "people": "imp",
+  "body": "slender",
+  "look": "Waist-high, crimson skin, very long pointed nose, creased bony cheeks, curling thin horns, spindly limbs, yellow eyes with pinprick pupils",
+  "expression": "sly, crooked grin",
+  "clothes": "Black half-mask with yellow bells, black-and-yellow striped tights, crimson ruffled collar, knife bandolier across his narrow chest, curled shoes",
+  "weapon": "A handful of slim throwing knives",
+  "colours": [
+   "crimson",
+   "black",
+   "yellow"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "One-horned axe thrower who splits shields with heavy hatchets pulled from her belt.",
+  "member": "demon brutes",
+  "sex": "woman",
+  "people": "demon",
+  "body": "thick",
+  "look": "Ash-grey skin, one long curved horn and one snapped stub, two thick crimson plaits, crimson hand-width stripe over her nose, brown eyes",
+  "expression": "taunting, chin out",
+  "clothes": "Brown fur-trimmed leather halter, wide axe belt, tight crimson leather shorts, fur-topped boots, leather wristbands",
+  "weapon": "Heavy throwing hatchets",
+  "colours": [
+   "ash grey",
+   "crimson",
+   "fur brown"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "Mountainous brute who plucks shrieking, biting imps off his harness and hurls them.",
+  "member": "demon brutes",
+  "sex": "man",
+  "people": "demon",
+  "body": "musclegut",
+  "look": "Mountainous, oxblood skin, vast round belly, wide stubby horns, tiny head sunk in huge shoulders, underbite with four tusks, pale yellow eyes",
+  "expression": "gleeful bellow",
+  "clothes": "Thick tan rope harness hung with clinging, wriggling scarlet imps, broad tan hide loincloth, rope-bound ankles",
+  "weapon": "Shrieking, biting scarlet imps",
+  "colours": [
+   "oxblood",
+   "scarlet",
+   "tan"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "Golden-eyed marquise who sends razor-edged brass rings flying out and back to her.",
+  "member": "noble demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "curvy",
+  "look": "Deep red skin, glossy black hair in a sculpted chignon, horns curved into near-circles, golden eyes, heavy lashes, dark painted lips",
+  "expression": "amused disdain",
+  "clothes": "Black halter gown with an open back and high side slits, broad brass collar, long black gloves, brass heeled sandals",
+  "weapon": "Large razor-edged brass rings",
+  "colours": [
+   "brass",
+   "obsidian",
+   "deep red"
+  ]
+ },
+ {
+  "id": "alchemist-normal-a",
+  "who": "Pot-bellied imp who scoops burning brew from a back-carried cauldron and flings it.",
+  "member": "imps and fiends",
+  "sex": "man",
+  "people": "imp",
+  "body": "musclegut",
+  "look": "Waist-high, orange-red skin, round pot belly, warty potato nose, singed tufts of white hair, droopy ears, tiny horns, double chin",
+  "expression": "cackling, tongue out",
+  "clothes": "Green-stained canvas apron, thick copper-rimmed goggles, belt hung with ladles, copper cauldron on back straps, heavy mitts",
+  "weapon": "Long copper ladle of burning green brew",
+  "colours": [
+   "orange red",
+   "copper",
+   "green"
+  ]
+ },
+ {
+  "id": "alchemist-normal-b",
+  "who": "Heavy-lidded succubus who flings choking poison perfume in glittering arcs from a crystal flask.",
+  "member": "succubus",
+  "sex": "woman",
+  "people": "succubus",
+  "body": "voluptuous",
+  "look": "Dusky pink skin, thick plum-coloured hair over one shoulder, soft full face, heavy-lidded magenta eyes, curled black horns, small plum wings",
+  "expression": "drowsy, sultry gaze",
+  "clothes": "Sheer plum wrap slipping off both shoulders over black silk bra and briefs, black ribbon choker, black satin slippers",
+  "weapon": "Open crystal flask of pink perfume, long glass dabber",
+  "colours": [
+   "plum",
+   "black",
+   "pink"
+  ]
+ },
+ {
+  "id": "alchemist-elite-a",
+  "who": "Black-veined warlock who throws vials of boiling demon blood and drinks some himself.",
+  "member": "warlocks",
+  "sex": "man",
+  "people": "Western human",
+  "body": "mature",
+  "look": "Pale skin with black veins climbing his neck and chest, greying brown hair, short beard, hollow cheeks, blood-red eyes, stained lips",
+  "expression": "feverish, strained stare",
+  "clothes": "Long brown leather coat open on a bare chest, belt of glowing red vials, dark trousers, scuffed black boots",
+  "weapon": "Glass vials of boiling red demon blood",
+  "colours": [
+   "black",
+   "blood red",
+   "brown"
+  ]
+ },
+ {
+  "id": "alchemist-elite-b",
+  "who": "Glassmaker to the courts who blows molten glass bubbles that burst into scalding poison.",
+  "member": "noble demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "slender",
+  "look": "Ash-grey skin, silver hair in a smooth crown braid, thin horns of clear amber glass, long neck, burgundy eyes, small glowing burn freckles",
+  "expression": "poised, exacting stare",
+  "clothes": "Fitted burgundy leather halter with bare back, long split burgundy skirt, one elbow-length black glove, necklace of coloured glass drops, black boots",
+  "weapon": "Long iron blowpipe with a glowing poison-filled bubble",
+  "colours": [
+   "burgundy",
+   "ash grey",
+   "molten amber"
+  ]
+ },
+ {
+  "id": "alchemist-boss-a",
+  "who": "House-sized toad fiend whose glass-clear belly boils poison and spits up bursting sacs.",
+  "member": "imps and fiends",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-sized toad, warty obsidian hide, glass-clear belly full of bubbling green poison, crown of short horns, bulging brass-coloured eyes, wide dripping mouth",
+  "expression": "bloated, gulping stare",
+  "clothes": "Broad riveted brass bands around its swollen belly",
+  "weapon": "Spat-up bursting sacs of green poison",
+  "colours": [
+   "sickly green",
+   "obsidian",
+   "brass"
+  ]
+ },
+ {
+  "id": "alchemist-boss-b",
+  "who": "Ancient imp poisoner of the courts who hurls smoking flasks of black venom.",
+  "member": "imps and fiends",
+  "sex": "woman",
+  "people": "imp",
+  "body": "slender",
+  "look": "Waist-high, deeply wrinkled scarlet face, sharp hooked nose, thin white hair in a tight bun, long black-stained fingers, tall needle-thin horns, milky copper eyes",
+  "expression": "cold, withering glare",
+  "clothes": "High-collared black brocade gown with long sleeves, crossed ash-grey leather straps full of brass-capped venom vials, heavy brass poison ring, black slippers",
+  "weapon": "Round glass flasks of smoking black poison",
+  "colours": [
+   "scarlet",
+   "obsidian",
+   "brass"
+  ]
+ },
+ {
+  "id": "hexer-normal-a",
+  "who": "A languid incubus who breathes sweet pipe smoke that turns sword arms to lead.",
+  "member": "incubus",
+  "sex": "man",
+  "people": "incubus",
+  "body": "hunk",
+  "look": "Handsome square face, dusky red skin, long loose black curls, half-shut violet eyes, swept-back ridged horns, small folded bat wings.",
+  "expression": "drowsy, heavy-lidded stare",
+  "clothes": "Low-slung violet silk trousers, a thin plum robe hanging open over his bare chest, one gold neck chain, bare feet.",
+  "weapon": "long gold smoking pipe trailing violet smoke",
+  "colours": [
+   "violet",
+   "gold",
+   "dusky red"
+  ]
+ },
+ {
+  "id": "hexer-normal-b",
+  "who": "A succubus who traps fighters' reflections in a black hand mirror to slow them.",
+  "member": "succubus",
+  "sex": "woman",
+  "people": "succubus",
+  "body": "slender",
+  "look": "Narrow foxlike face, porcelain-white skin, straight white hair to the hips, silver eyes, thin upright black horns, slim black wings.",
+  "expression": "cool sidelong glance",
+  "clothes": "Silver chain-mesh top over black silk cups, sheer floor-length black skirt over black briefs, silver toe rings.",
+  "weapon": "black glass hand mirror in a silver frame",
+  "colours": [
+   "white",
+   "black",
+   "silver"
+  ]
+ },
+ {
+  "id": "hexer-elite-a",
+  "who": "Spiteful imp who hammers iron nails through fighters' shadows, pinning them where they stand.",
+  "member": "imps and fiends",
+  "sex": "man",
+  "people": "imp",
+  "body": "slender",
+  "look": "Knee-high to a man, wrinkled brick-red skin, huge hooked nose, yellow eyes, wispy black chin beard, stubby crooked horns, long bony fingers",
+  "expression": "spiteful squint",
+  "clothes": "Black leather carpenter's belt stuffed with long nails, short charcoal loincloth, ragged black scarf, bare clawed feet",
+  "weapon": "Small iron hammer and long glowing violet nails",
+  "colours": [
+   "brick red",
+   "black",
+   "violet"
+  ]
+ },
+ {
+  "id": "hexer-elite-b",
+  "who": "A veiled court lady whose black feather fan wafts weariness over the whole squad.",
+  "member": "noble demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "curvy",
+  "look": "Heart-shaped face, pale ash-grey skin, black hair in a high coiled bun, ruby eyes, beauty mark, horns curling around her ears.",
+  "expression": "weary contempt",
+  "clothes": "Black lace veil over the eyes, off-shoulder obsidian corset gown with a high front slit, ruby drop earrings.",
+  "weapon": "large black feather fan shedding grey mist",
+  "colours": [
+   "obsidian",
+   "ash grey",
+   "ruby"
+  ]
+ },
+ {
+  "id": "hexer-boss-a",
+  "who": "A great-horned judge who reads sentences from an iron book, each word pressing fighters down.",
+  "member": "noble demons",
+  "sex": "man",
+  "people": "demon",
+  "body": "mature",
+  "look": "Towering, stern lined face, dark crimson skin, iron-grey hair and square beard, burning orange eyes, vast stag-wide brass-capped horns.",
+  "expression": "stern, pitiless frown",
+  "clothes": "Heavy crimson judge's robe open over his broad bare chest, thick brass chain of office, black sash and trousers.",
+  "weapon": "huge iron-bound book with glowing pages",
+  "colours": [
+   "crimson",
+   "iron grey",
+   "brass"
+  ]
+ },
+ {
+  "id": "hexer-boss-b",
+  "who": "A succubus empress whose blown kisses drift as embers and drain the strength they touch.",
+  "member": "succubus",
+  "sex": "woman",
+  "people": "succubus",
+  "body": "voluptuous",
+  "look": "Tall, full-lipped regal face, rich crimson skin, floor-length wavy dark red hair, golden eyes, four gilded horns, great crimson wings.",
+  "expression": "slow, wicked smile",
+  "clothes": "Crown of living candle flames, gold body chains over a scant crimson silk bikini, long trailing silk train from the hips.",
+  "weapon": "glowing ember kisses blown from her open palm",
+  "colours": [
+   "crimson",
+   "gold",
+   "ember"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "A burning-winged demon who beats great waves of fire across the whole squad.",
+  "member": "winged demons",
+  "sex": "man",
+  "people": "demon",
+  "body": "lean",
+  "look": "Gaunt sharp-cheeked face, charcoal skin with glowing orange veins, bald head, white-hot eyes, short jagged horns, huge wings of flame.",
+  "expression": "teeth-bared snarl",
+  "clothes": "Charred black loincloth with smouldering edges, wide brass wrist cuffs, bare feet.",
+  "weapon": "broad flaming wings throwing waves of fire",
+  "colours": [
+   "flame orange",
+   "charcoal",
+   "brass"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "A warlock with glowing cracked hands who pours hellfire over everyone before her.",
+  "member": "warlocks",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Round-cheeked striking face, deep brown skin, thick black braids with brass rings, amber eyes, glowing ember cracks from fingertips to elbows.",
+  "expression": "fierce, hungry glare",
+  "clothes": "Red cloth wrap top tied at the front, long red skirt slit to both hips, stacked brass bangles, sandals.",
+  "weapon": "streams of hellfire from both cracked hands",
+  "colours": [
+   "red",
+   "ember",
+   "brass"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "An ash-skinned baron whose black staff whips up a scouring storm of hot cinders.",
+  "member": "noble demons",
+  "sex": "man",
+  "people": "demon",
+  "body": "slender",
+  "look": "Long aristocratic face, ash-grey skin, slicked-back charcoal hair, thin moustache, ember eyes, tall straight obsidian horns.",
+  "expression": "bored disdain",
+  "clothes": "Long ash-grey coat with a high stiff collar, open over his bare chest, black gloves, black trousers, polished shoes.",
+  "weapon": "tall black staff circled by glowing cinders",
+  "colours": [
+   "ash grey",
+   "obsidian",
+   "ember"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "A hoofed fire-caller who stamps the ground open so lava spouts under every foot.",
+  "member": "demon brutes",
+  "sex": "woman",
+  "people": "demon",
+  "body": "thick",
+  "look": "Broad freckled face, dark brown skin, shaggy orange mane, glowing orange eyes, ox horns, massive thighs, furred shins ending in hooves.",
+  "expression": "stubborn, jutting-jawed scowl",
+  "clothes": "Strapped brown leather halter, short hide loincloth on a bronze-studded belt, heavy bronze anklets above the hooves.",
+  "weapon": "heavy glowing hooves that spout lava",
+  "colours": [
+   "lava orange",
+   "dark brown",
+   "bronze"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "The lord of the courts below, who calls burning stones from the sky with his sceptre.",
+  "member": "noble demons",
+  "sex": "man",
+  "people": "demon",
+  "body": "hunk",
+  "look": "Huge, strong-jawed handsome face, crimson skin, shoulder-length black hair, short beard, fire-yellow eyes, sweeping black horns, vast dark wings.",
+  "expression": "cold, commanding stare",
+  "clothes": "Spiked black crown, floor-length crimson mantle, ornate black plate open over chest and belly, plated greaves.",
+  "weapon": "black sceptre topped with a burning stone",
+  "colours": [
+   "obsidian",
+   "crimson",
+   "fire yellow"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "The queen of the burning court, whose molten gown spreads into a rising tide of flame.",
+  "member": "noble demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "voluptuous",
+  "look": "Statuesque, high-cheekboned face, glossy obsidian-black skin, upswept hair of living flame, molten gold eyes, tall lyre-shaped golden horns.",
+  "expression": "imperious, chin raised",
+  "clothes": "Low-cut bodice of obsidian plates, wide gown of flowing lava parted over one thigh, tall gold crown.",
+  "weapon": "molten gown hem surging outward in burning waves",
+  "colours": [
+   "lava orange",
+   "obsidian",
+   "gold"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-a",
+  "who": "A proud court knight who lights his curved sabre with a touch and lunges.",
+  "member": "noble demons",
+  "sex": "man",
+  "people": "demon",
+  "body": "slender",
+  "look": "Clean-shaven fine-boned face, bright red skin, long black ponytail, pale orange eyes, slim horns pointing straight back, one notched ear.",
+  "expression": "haughty, narrowed eyes",
+  "clothes": "Black half-plate over chest and thighs, bare arms, broad red waist sash, slim black boots.",
+  "weapon": "curved sabre wreathed in orange flame",
+  "colours": [
+   "obsidian",
+   "red",
+   "flame orange"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-b",
+  "who": "A copper-skinned lancer who drops from the air behind a spear tipped with roaring fire.",
+  "member": "winged demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "slender",
+  "look": "Keen pointed face, gleaming copper skin, cropped dark red hair, orange eyes, short forward-curving horns, long dark red bat wings.",
+  "expression": "focused, diving glare",
+  "clothes": "Bronze bikini armour held by dark red straps, bronze greaves with small metal wings, bare midriff.",
+  "weapon": "long spear with a roaring fire tip",
+  "colours": [
+   "copper",
+   "ember",
+   "dark red"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-a",
+  "who": "An elegant incubus duellist whose thin rapier crackles with leaping red lightning.",
+  "member": "incubus",
+  "sex": "man",
+  "people": "incubus",
+  "body": "lean",
+  "look": "Beautiful angular face, chalk-white skin, tousled white hair with a black streak, glowing red eyes, small black horns, whip-thin tail.",
+  "expression": "one eyebrow raised",
+  "clothes": "Black vest unlaced to the waist, tight black trousers, one long red glove on the sword hand, buckled boots.",
+  "weapon": "thin rapier crackling with red lightning",
+  "colours": [
+   "black",
+   "lightning red",
+   "white"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-b",
+  "who": "A rock-skinned warrior who cleaves with a jagged blade of half-cooled lava.",
+  "member": "demon brutes",
+  "sex": "woman",
+  "people": "demon",
+  "body": "athletic",
+  "look": "Hard square-jawed face, charcoal skin plated with rough stone on shoulders and thighs, rust-red mohawk, orange eyes, chipped stone horns.",
+  "expression": "grim, clenched jaw",
+  "clothes": "Blackened chainmail halter, rust-brown leather tassets over short black trunks, wide belt, bare stony feet.",
+  "weapon": "jagged broad blade of half-cooled lava",
+  "colours": [
+   "charcoal",
+   "lava orange",
+   "rust"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-a",
+  "who": "An immense warlord with wings of fire who fights with a greatsword made wholly of flame.",
+  "member": "winged demons",
+  "sex": "man",
+  "people": "demon",
+  "body": "bara",
+  "look": "Giant, heavy-browed face, deep crimson skin, braided black beard, blazing eyes, huge downturned horns, claw scar across his chest, fire wings.",
+  "expression": "thunderous battle roar",
+  "clothes": "Black horned pauldrons joined by a chest strap, thick brass belt, black plated kilt, armoured boots, bare chest.",
+  "weapon": "giant greatsword made wholly of flame",
+  "colours": [
+   "crimson",
+   "flame orange",
+   "obsidian"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "who": "Many-horned storm countess who reaps the front line with a scythe of howling black wind.",
+  "member": "noble demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "curvy",
+  "look": "Tall, dusky violet skin, crown of six bone-white horns, wild black hair streaming sideways, strong-boned beautiful face, glowing white eyes",
+  "expression": "fierce, exultant glare",
+  "clothes": "Bone-plated breast armour, purple hide loincloth on a bone-buckled belt, bare midriff, ragged purple cloak whipping in the wind, bone-plated thigh boots",
+  "weapon": "Long bone scythe with a blade of black wind",
+  "colours": [
+   "purple",
+   "bone",
+   "storm black"
+  ]
+ },
+ {
+  "id": "summoner-normal-a",
+  "who": "A sharp-eyed warlock who opens a burning brass hoop and lets clawing imps climb through.",
+  "member": "warlocks",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Lean handsome face, light golden skin, long black hair half tied up, dark narrow eyes, scarlet flame tattoo down his neck.",
+  "expression": "sharp, calculating look",
+  "clothes": "Loose black robe slipping off one bare shoulder, scarlet waist cord, paper talismans hanging from the belt, black trousers.",
+  "weapon": "burning brass hoop with imps clawing through",
+  "colours": [
+   "black",
+   "brass",
+   "scarlet"
+  ]
+ },
+ {
+  "id": "summoner-normal-b",
+  "who": "A succubus who uncorks a perfume lamp to send smoky phantom suitors into the fight.",
+  "member": "succubus",
+  "sex": "woman",
+  "people": "succubus",
+  "body": "curvy",
+  "look": "Soft dimpled face, rose-pink skin, honey-blonde ringlets, smoke-grey eyes, little curled gold-tipped horns, heart-tipped tail, rosy wings.",
+  "expression": "pouting, beckoning gaze",
+  "clothes": "Rose silk bikini with gold clasps, long trailing sheer sleeves tied at the upper arms, gold anklets.",
+  "weapon": "gold perfume lamp pouring out smoky phantom men",
+  "colours": [
+   "rose",
+   "smoke grey",
+   "gold"
+  ]
+ },
+ {
+  "id": "summoner-elite-a",
+  "who": "A puff-cheeked imp herald whose oversized brass horn brings a biting swarm of tiny fiends.",
+  "member": "imps and fiends",
+  "sex": "man",
+  "people": "imp",
+  "body": "musclegut",
+  "look": "Waist-high, round-bellied, scarlet skin, bulging cheeks, bristling purple side whiskers, bloodshot eyes, bat ears, two nubby horns.",
+  "expression": "red-faced, bulging-eyed strain",
+  "clothes": "Tattered purple herald's tabard with brass trim, floppy cap with a long scarlet feather, baggy short breeches.",
+  "weapon": "brass horn longer than himself, swarming with fiends",
+  "colours": [
+   "scarlet",
+   "brass",
+   "purple"
+  ]
+ },
+ {
+  "id": "summoner-elite-b",
+  "who": "Bored baroness who tosses obsidian chess pieces that grow into man-sized burning soldiers.",
+  "member": "noble demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "slender",
+  "look": "Long-necked elegant face, dusky slate skin, sleek black chin-length bob, pale silver eyes, thin silver-ringed horns arching backward",
+  "expression": "utterly bored",
+  "clothes": "Black-and-white chequered silk dress with bare shoulders and a slit to the hip, silver choker, black silk stockings, silver-heeled shoes",
+  "weapon": "Obsidian chess pieces growing into burning soldiers",
+  "colours": [
+   "obsidian",
+   "white",
+   "ember"
+  ]
+ },
+ {
+  "id": "summoner-boss-a",
+  "who": "An infamous warlock whose glowing tattoos open so giant demon arms can reach out.",
+  "member": "warlocks",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bear",
+  "look": "Massive, weathered broad face, pale hairy skin, wild ash-blond beard, shaved temples, ember-lit eyes, glowing ring tattoos over chest and arms.",
+  "expression": "grim, unblinking glower",
+  "clothes": "Bare tattooed chest, heavy black fur mantle on the shoulders, wide iron-buckled belt, black wool trousers, fur boots.",
+  "weapon": "giant clawed demon arms reaching from glowing tattoos",
+  "colours": [
+   "black",
+   "ember",
+   "ash grey"
+  ]
+ },
+ {
+  "id": "summoner-boss-b",
+  "who": "A giant brood matriarch who cracks glowing stone eggs to loose snarling horned fiends.",
+  "member": "demon brutes",
+  "sex": "woman",
+  "people": "demon",
+  "body": "voluptuous",
+  "look": "Giantess, proud mature face, dark red skin with bronze scales on the hips, heavy black dreadlocks, ember eyes, thick spiralling horns.",
+  "expression": "fierce, possessive glare",
+  "clothes": "Bronze-plated halter, broad girdle hung with glowing stone eggs, long dark red loincloth, bronze armbands.",
+  "weapon": "glowing stone egg cracking open in her fist",
+  "colours": [
+   "dark red",
+   "bronze",
+   "ember"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "A burly cupbearer who pours burning blood-wine from a great horn to strengthen allies.",
+  "member": "demon brutes",
+  "sex": "man",
+  "people": "demon",
+  "body": "bara",
+  "look": "Ruddy broad-nosed face, ash-grey skin, short curly black hair and thick beard, wine-red eyes, stout horns with brass caps.",
+  "expression": "hearty bellow",
+  "clothes": "Wide brass collar, crossed leather straps holding two wineskins, short red loincloth, laced sandals.",
+  "weapon": "great drinking horn spilling burning wine",
+  "colours": [
+   "wine red",
+   "brass",
+   "ash grey"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "A dark-winged succubus whose bone lyre closes demon wounds and hardens their skin.",
+  "member": "succubus",
+  "sex": "woman",
+  "people": "succubus",
+  "body": "slender",
+  "look": "Delicate mournful face, pale lilac skin, long black hair over one eye, violet eyes, bone-white ribbed horns, black feathered wings.",
+  "expression": "faraway, sorrowful gaze",
+  "clothes": "Black silk draped from one shoulder across chest and hips, bare sides, brass hip chain, bare feet.",
+  "weapon": "curved bone lyre with glowing strings",
+  "colours": [
+   "obsidian",
+   "bone",
+   "lilac"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "Armourer to the great houses who hammers sparks into glowing plates that shield his allies.",
+  "member": "noble demons",
+  "sex": "man",
+  "people": "demon",
+  "body": "hunk",
+  "look": "Bold cleft-chinned face, bronze-red skin, short swept gold hair, bright gold eyes, high upright black horns, spark burns on his forearms",
+  "expression": "proud, steady gaze",
+  "clothes": "Sleeveless black leather vest open on his bare chest, belt of small brass tools, fitted dark trousers, one brass-plated glove, black boots",
+  "weapon": "Brass hammer striking sparks into floating glowing plates",
+  "colours": [
+   "bronze red",
+   "brass",
+   "spark orange"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "Fussy grey-haired imp who pumps bellows, blowing embers that harden into armour on bigger demons.",
+  "member": "imps and fiends",
+  "sex": "woman",
+  "people": "imp",
+  "body": "slender",
+  "look": "Thigh-high, lined pinched face, ash-grey skin, messy grey hair tied up in a rag, long pointed nose, red eyes, tiny straight horns",
+  "expression": "cheeks puffed, brows knitted",
+  "clothes": "Red headscarf, singed brown leather tunic to the knees, rope belt with a small coal shovel, thick mitts, oversized boots",
+  "weapon": "Leather bellows as big as herself, blowing embers",
+  "colours": [
+   "ash grey",
+   "ember",
+   "leather brown"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "A royal consort who draws fire from his glowing chest and feeds it to allies.",
+  "member": "incubus",
+  "sex": "man",
+  "people": "incubus",
+  "body": "bara",
+  "look": "Magnificent, full-lipped gentle face, warm golden-brown skin, long white hair, glowing ember chest, gold eyes, curved ivory horns, white wings.",
+  "expression": "smouldering, inviting gaze",
+  "clothes": "Broad gold collar, fine body chains set with jewels, white silk loincloth on a gold belt, gold sandals.",
+  "weapon": "ribbons of ember fire drawn from his chest",
+  "colours": [
+   "gold",
+   "ember",
+   "white"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "A high priestess of the courts whose swinging brass censer shrouds demons in protective smoke.",
+  "member": "noble demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "curvy",
+  "look": "Solemn strong-nosed face, smoke-grey skin, straight crimson hair to the waist, brass-coloured eyes, wide ram horns, black forehead markings.",
+  "expression": "solemn, lowered gaze",
+  "clothes": "Tall horned brass mitre, crimson vestments open down the front, black corset and briefs, thigh-high black stockings.",
+  "weapon": "large brass censer swinging on a long chain",
+  "colours": [
+   "crimson",
+   "brass",
+   "smoke grey"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "A scowling imp who jabs a red-hot branding iron, leaving marks that keep burning.",
+  "member": "imps and fiends",
+  "sex": "man",
+  "people": "imp",
+  "body": "lean",
+  "look": "Hip-high, sinewy, dark red skin with soot patches, flat broken nose, bald head, bushy black eyebrows, one bent horn.",
+  "expression": "deep, sour scowl",
+  "clothes": "Oversized brown leather gauntlets to the elbows, soot-stained leather kilt, bare chest and clawed feet.",
+  "weapon": "long branding iron with a red-hot head",
+  "colours": [
+   "dark red",
+   "ember",
+   "leather brown"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "A fallen elf warlock who scratches names on bones and burns them to curse their owners.",
+  "member": "warlocks",
+  "sex": "woman",
+  "people": "elf",
+  "body": "slender",
+  "look": "Hollow-cheeked lovely face, pale olive skin, pointed ears, tangled auburn hair, ember-ringed green eyes, black-stained fingertips.",
+  "expression": "bitter, burning stare",
+  "clothes": "Torn dark green dress, ragged high hem, one strap fallen from the shoulder, cords of bone charms at neck and waist.",
+  "weapon": "scratched bone burning in her fingers, iron stylus",
+  "colours": [
+   "dark green",
+   "bone",
+   "ember"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "Hulking brute shaman who whirls a burning horn on a cord, its howl raising blisters.",
+  "member": "demon brutes",
+  "sex": "man",
+  "people": "demon",
+  "body": "bear",
+  "look": "Hulking and hairy, crimson skin, black chest fur, long grizzled beard, white ash smeared across his eyes, glowing red eyes, thick bison horns",
+  "expression": "wide-eyed, open-mouthed howl",
+  "clothes": "Black-feathered hide on one shoulder, short black loincloth, strings of hollow horn tips across his chest, bone anklets",
+  "weapon": "Hollow burning horn whirled on a long cord",
+  "colours": [
+   "crimson",
+   "black",
+   "bone"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "Black-lipped succubus who throws black roses whose burning petals brand curses wherever they land.",
+  "member": "succubus",
+  "sex": "woman",
+  "people": "succubus",
+  "body": "voluptuous",
+  "look": "Sultry wide-cheeked face, fair skin flushed red at the shoulders, black lips, long loose glossy black hair, red eyes, thorny vines twined through hair and horns",
+  "expression": "smouldering, half-lidded stare",
+  "clothes": "Black lace bodice and briefs, garland of black roses around her hips, sheer black stockings, long dark green gloves",
+  "weapon": "Black roses shedding burning red petals",
+  "colours": [
+   "black",
+   "ember red",
+   "thorn green"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "Gaunt demon count whose bone violin raises burning welts on whichever listener he chooses.",
+  "member": "noble demons",
+  "sex": "man",
+  "people": "demon",
+  "body": "lean",
+  "look": "Very tall, sunken-cheeked handsome face, wax-white skin, lank purple-black hair, deep purple eyes, branching antler-like black horns, long thin fingers",
+  "expression": "quiet, hollow menace",
+  "clothes": "Purple velvet tailcoat worn open over his bare chest, high black collar, tight black trousers, purple rings, pointed black shoes",
+  "weapon": "Bone violin with glowing red strings and bow",
+  "colours": [
+   "purple",
+   "wax white",
+   "obsidian"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "A three-eyed oracle whose wings bear burning eyes that brand everyone they look upon.",
+  "member": "winged demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "curvy",
+  "look": "Tall, calm symmetrical face, smooth ash-grey skin, third yellow eye on the brow, waist-long black plaits, crescent horns, eye-covered wings.",
+  "expression": "unblinking trance",
+  "clothes": "Brass brow band below the third eye, draped ash-grey breastband and long loincloth, brass upper-arm coils, bare feet.",
+  "weapon": "vast wings covered in burning yellow eyes",
+  "colours": [
+   "ash grey",
+   "fire yellow",
+   "brass"
+  ]
+ },
+ {
+  "id": "animal-master-normal-a",
+  "who": "A horned swineherd who looses a smoking, iron-tusked hell boar from its chain.",
+  "member": "demon brutes",
+  "sex": "man",
+  "people": "demon",
+  "body": "hunk",
+  "look": "Rugged stubbled face, brick-red skin, messy brown hair, dark amber eyes, short thick horns, torn left ear, mud-spattered chest.",
+  "expression": "gruff, shouting",
+  "clothes": "Leather chest harness, rough charcoal breeches, muddy boots, iron chain wrapped around one forearm.",
+  "weapon": "smoking charcoal hell boar with iron tusks, chained",
+  "colours": [
+   "brick red",
+   "charcoal",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "animal-master-normal-b",
+  "who": "A sky huntress who flies among ember-feathered vultures and points out their prey.",
+  "member": "winged demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "slender",
+  "look": "Hawk-nosed striking face, tan skin, windblown black hair with feathers, bright orange eyes, small sharp horns, broad black bat wings.",
+  "expression": "intent, predatory stare",
+  "clothes": "Collar of black feathers, tan leather bikini with laced sides, thick falconry glove, ankle wraps.",
+  "weapon": "three ember-feathered vultures circling her pointing hand",
+  "colours": [
+   "ember",
+   "black",
+   "tan"
+  ]
+ },
+ {
+  "id": "animal-master-elite-a",
+  "who": "A bossy little imp who tugs a huge three-horned lizard about by its nose ring.",
+  "member": "imps and fiends",
+  "sex": "man",
+  "people": "imp",
+  "body": "lean",
+  "look": "Knee-high, leathery scarlet face, drooping white moustache, squinting yellow eyes, big ragged ears, horns poking through his hat.",
+  "expression": "bossy, mid-shout",
+  "clothes": "Wide-brimmed olive hat, broad belt hung with brass goads, patched brown trousers held by one brace.",
+  "weapon": "huge olive three-horned lizard on a nose-ring rope",
+  "colours": [
+   "scarlet",
+   "olive",
+   "brass"
+  ]
+ },
+ {
+  "id": "animal-master-elite-b",
+  "who": "Bronze-skinned succubus who steers hawk-sized, flame-winged moths onto fighters with a swinging lantern.",
+  "member": "succubus",
+  "sex": "woman",
+  "people": "succubus",
+  "body": "curvy",
+  "look": "Almond-eyed striking face, gleaming bronze skin, black hair in a high long ponytail, gold eyes, smooth backswept horns, furry moth-patterned wings",
+  "expression": "hypnotic, steady stare",
+  "clothes": "Ash-grey silk bandeau, low ash-grey hip wrap over matching briefs, long sheer shoulder scarf with scorched holes, brass armlets, bare feet",
+  "weapon": "Hawk-sized flame-winged moths circling her brass lantern",
+  "colours": [
+   "bronze",
+   "flame orange",
+   "ash grey"
+  ]
+ },
+ {
+  "id": "animal-master-boss-a",
+  "who": "Lord of the lava moats who drives a giant crocodile crusted with molten rock.",
+  "member": "noble demons",
+  "sex": "man",
+  "people": "demon",
+  "body": "mature",
+  "look": "Distinguished lined face, dark umber skin, salt-and-pepper hair and full beard, yellow eyes, old bite scars on one shoulder, polished spiral horns",
+  "expression": "stern, unruffled authority",
+  "clothes": "Obsidian plate harness over a broad bare chest, bare arms, crocodile-hide half-cape, black plated kilt, high iron-soled boots",
+  "weapon": "Giant lava-crusted crocodile, and a long hooked iron pole",
+  "colours": [
+   "obsidian",
+   "lava orange",
+   "dark umber"
+  ]
+ },
+ {
+  "id": "animal-master-boss-b",
+  "who": "A mighty pit keeper who hauls a wagon-sized horned scorpion into battle by chain.",
+  "member": "demon brutes",
+  "sex": "woman",
+  "people": "demon",
+  "body": "thick",
+  "look": "Towering, heavy-jawed handsome face, ash-grey skin, thick amber side braid, one milky eye, one amber eye, broad blunt horns, huge arms.",
+  "expression": "gritted teeth, straining",
+  "clothes": "Black scorpion-shell pauldrons, strapped black leather top, short hide skirt, bare midriff, heavy iron-toed boots.",
+  "weapon": "wagon-sized horned black scorpion on a thick chain",
+  "colours": [
+   "obsidian",
+   "ash grey",
+   "amber"
+  ]
+ },
+ {
+  "id": "monk-normal-a",
+  "who": "A shaven-headed brawler with horn-plated knuckles who breathes embers to seal his wounds.",
+  "member": "demon brutes",
+  "sex": "man",
+  "people": "demon",
+  "body": "hunk",
+  "look": "Blunt crooked-nosed face, crimson skin, shaven head, black eyes with ember pupils, filed-down horn stubs, bone-coloured plates on his knuckles.",
+  "expression": "hard, level stare",
+  "clothes": "Loose black trousers tied with a cord, red cloth wraps from wrist to forearm, bare chest and feet.",
+  "weapon": "bare fists with horn-plated knuckles",
+  "colours": [
+   "crimson",
+   "black",
+   "bone"
+  ]
+ },
+ {
+  "id": "monk-normal-b",
+  "who": "A nimble talon-footed fighter who launches flurries of kicks from quick wingbeats.",
+  "member": "winged demons",
+  "sex": "woman",
+  "people": "demon",
+  "body": "athletic",
+  "look": "Perky sharp-chinned adult face, teal skin, spiky ash-grey hair, brass-yellow eyes, slim curved horns, teal bat wings, bird-like taloned feet.",
+  "expression": "cocky, lifted chin",
+  "clothes": "Ash-grey cloth bindings around the chest, short split grey trousers, brass rings above the talons.",
+  "weapon": "hooked talons on fast-kicking feet",
+  "colours": [
+   "teal",
+   "ash grey",
+   "brass"
+  ]
+ },
+ {
+  "id": "monk-elite-a",
+  "who": "An oiled incubus wrestler who locks fighters in close holds and drinks their strength.",
+  "member": "incubus",
+  "sex": "man",
+  "people": "incubus",
+  "body": "bara",
+  "look": "Thick-necked handsome face, oiled dusky purple skin, short black beard, tight cornrows, glowing gold eyes, tightly curled horns, strong coiling tail.",
+  "expression": "slow, sinful smirk",
+  "clothes": "Brief black leather wrestling trunks with a gold buckle, gold armlets, black ankle wraps.",
+  "weapon": "huge bare arms and a gripping tail",
+  "colours": [
+   "dusky purple",
+   "gold",
+   "black"
+  ]
+ },
+ {
+  "id": "monk-elite-b",
+  "who": "A tough old imp who springs off bigger bodies and jabs nerves with stiff fingers.",
+  "member": "imps and fiends",
+  "sex": "woman",
+  "people": "imp",
+  "body": "athletic",
+  "look": "Waist-high, wiry, deeply wrinkled brick-red face, white topknot, long white eyebrows, sharp black eyes, short worn horns, knotted muscles.",
+  "expression": "flinty, unimpressed squint",
+  "clothes": "Sleeveless ash-grey tunic belted with white cloth, white wraps around the shins, bare clawed feet.",
+  "weapon": "stiff, bony bare fingers",
+  "colours": [
+   "brick red",
+   "ash grey",
+   "white"
+  ]
+ },
+ {
+  "id": "monk-boss-a",
+  "who": "A tattered-winged grandmaster whose calm open palms strike like bursting furnaces.",
+  "member": "winged demons",
+  "sex": "man",
+  "people": "demon",
+  "body": "mature",
+  "look": "Tall, serene weathered face, ash-grey skin, long white beard, bald crown, glowing ember palms, heavy cracked horns, tattered grey wings.",
+  "expression": "deep, dangerous calm",
+  "clothes": "Large glowing ember prayer beads around the neck, bare muscled chest, loose ash-grey trousers with a wide white sash.",
+  "weapon": "open palms glowing like furnaces",
+  "colours": [
+   "ash grey",
+   "ember",
+   "white"
+  ]
+ },
+ {
+  "id": "monk-boss-b",
+  "who": "Towering undefeated prizefighter who batters with rapid elbows and knees while molten brass seals her wounds.",
+  "member": "demon brutes",
+  "sex": "woman",
+  "people": "demon",
+  "body": "curvy",
+  "look": "Towering, jet-black skin seamed with glowing brass scars, strong full-lipped face, cropped white curls, brass-bright eyes, heavy bull horns, powerful thighs",
+  "expression": "steady, daring stare",
+  "clothes": "Crimson cloth wound tightly around her chest, short crimson fighting skirt split at both hips, broad black belt, crimson cord around her horns, bare feet",
+  "weapon": "Bare elbows and knees capped with hardened brass",
+  "colours": [
+   "obsidian",
+   "brass",
+   "crimson"
+  ]
+ }
+]

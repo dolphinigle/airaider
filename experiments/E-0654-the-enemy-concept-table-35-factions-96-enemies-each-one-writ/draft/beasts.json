@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Balanced Fighter",
+   "Each beast lives by one strong trick, none by even swordsmanship"
+  ],
+  "Ranged": [
+   "Artillerist",
+   "Wild beasts and hide-clad hunters have no cannon or siege engine"
+  ],
+  "Magic": [
+   "Single Target Wizard",
+   "Beast magic roars, stamps and bewitches; it does not aim bolts"
+  ],
+  "Spirit": [
+   "Paladin",
+   "No beast swears vows; guardians and healers already cover it"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Musk ox that plants its hooves and blocks the way with a wall of horn",
+   "wears": "Nothing but floor-length shaggy wool",
+   "colours": [
+    "dark umber",
+    "tan",
+    "slate"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Dire badger, low and broad, that holds its ground and claws whatever steps close",
+   "wears": "Nothing but coarse striped fur",
+   "colours": [
+    "slate",
+    "black",
+    "cream"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Giant pangolin that curls into a plated ball and lashes out with its scaled tail",
+   "wears": "Nothing but overlapping horny scales",
+   "colours": [
+    "tan",
+    "bronze",
+    "dark umber"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Old bighorn ram that meets every charge skull first and never gives a step",
+   "wears": "Nothing but short dusty fur",
+   "colours": [
+    "brown",
+    "cream",
+    "slate"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "herd leader",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Towering bison bull, broken spears in his mane, who stands between hunters and herd",
+   "wears": "Nothing but a huge matted mane",
+   "colours": [
+    "dark umber",
+    "brown",
+    "blood red"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Colossal cave bear mother who fills her den mouth and swats back all comers",
+   "wears": "Nothing but thick scarred fur",
+   "colours": [
+    "slate",
+    "dark umber",
+    "tan"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Brown bear that rears up slowly and brings both forepaws crashing down",
+   "wears": "Nothing but heavy brown fur",
+   "colours": [
+    "brown",
+    "tan",
+    "black"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Wild aurochs that paws the earth, then gores with long forward-swept horns",
+   "wears": "Nothing but a sleek dark hide",
+   "colours": [
+    "black",
+    "dark umber",
+    "cream"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "beast-man",
+   "sex": "man",
+   "people": "bear-man",
+   "body": "bara",
+   "enemy": "Huge bear-man who swings a whole uprooted sapling in slow, crushing sweeps",
+   "wears": "Short hide loincloth, rope belt, wrist straps",
+   "colours": [
+    "brown",
+    "tan",
+    "blood red"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Woolly rhinoceros that gathers speed slowly and flattens whole shield lines with its horn",
+   "wears": "Nothing but rust-coloured wool",
+   "colours": [
+    "rust",
+    "slate",
+    "cream"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "herd leader",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Mammoth bull with crossed, battle-chipped tusks that stamps and sweeps fighters aside",
+   "wears": "Nothing but long hanging fur",
+   "colours": [
+    "dark umber",
+    "ivory",
+    "brown"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "House-tall ground sloth that rakes down slowly with claws as long as scythes",
+   "wears": "Nothing but mossy, tangled fur",
+   "colours": [
+    "tan",
+    "moss green",
+    "black"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Lean grey wolf that darts in, bites at the hamstrings and springs away",
+   "wears": "Nothing but grey winter fur",
+   "colours": [
+    "slate",
+    "cream",
+    "dark umber"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Tuft-eared lynx that pounces from cover and rakes with quick hind claws",
+   "wears": "Nothing but spotted tawny fur",
+   "colours": [
+    "tan",
+    "cream",
+    "black"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Tiny winter stoat that races up armoured legs and bites straight for the throat",
+   "wears": "Nothing but white fur, black tail tip",
+   "colours": [
+    "white",
+    "black",
+    "blood red"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Spiral-horned blackbuck that bounds through the line, stabs twice and leaps clear",
+   "wears": "Nothing but sleek black and cream fur",
+   "colours": [
+    "black",
+    "cream",
+    "tan"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Notorious man-eating leopard, long and scarred, that strikes one victim and vanishes",
+   "wears": "Nothing but torn, rosetted fur",
+   "colours": [
+    "ochre",
+    "black",
+    "blood red"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "beastmaster",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Barefoot stalker of the wild who slashes with twin bone knives and leaps clear",
+   "wears": "Leopard-hide bandeau, tiny loincloth, claw necklace",
+   "colours": [
+    "tan",
+    "black",
+    "blood red"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Stocky wolverine that hurls itself at far bigger foes in a biting frenzy",
+   "wears": "Nothing but dark, pale-banded fur",
+   "colours": [
+    "dark umber",
+    "tan",
+    "black"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Feral fighting dog with torn ears that locks its jaws on and shakes",
+   "wears": "Broken iron collar, short snapped chain",
+   "colours": [
+    "brown",
+    "slate",
+    "rust"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "beast-man",
+   "sex": "man",
+   "people": "boar-man",
+   "body": "musclegut",
+   "enemy": "Bristling boar-man who charges squealing with two hatchets and no thought of guarding",
+   "wears": "Ragged red loincloth, tusk-hung belt",
+   "colours": [
+    "blood red",
+    "dark umber",
+    "tan"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Starved dire wolf, all ribs and teeth, that savages anything warm in reach",
+   "wears": "Nothing but patchy, mangy fur",
+   "colours": [
+    "slate",
+    "black",
+    "blood red"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "One-eyed sabre-toothed cat that leaps on its prey and stabs with enormous fangs",
+   "wears": "Nothing but scarred tawny fur",
+   "colours": [
+    "tan",
+    "ivory",
+    "blood red"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ox-high red boar that ploughs through whole companies, tusks tossing men skyward",
+   "wears": "Nothing but a crest of red bristles",
+   "colours": [
+    "blood red",
+    "black",
+    "ivory"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "athletic",
+   "enemy": "Wild huntress who draws a tall longbow slowly and drops her target from cover",
+   "wears": "Deerskin halter, short hide skirt, arm guard",
+   "colours": [
+    "brown",
+    "tan",
+    "moss green"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bearded vulture that circles high and drops heavy bones onto helmets below",
+   "wears": "Nothing but rusty breast feathers",
+   "colours": [
+    "rust",
+    "slate",
+    "cream"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-high hooded cobra that rears far back and spits blinding venom at eyes",
+   "wears": "Nothing but smooth banded scales",
+   "colours": [
+    "dark umber",
+    "ochre",
+    "black"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Pony-sized chameleon that waits motionless, then fires its clubbed tongue like a harpoon",
+   "wears": "Nothing but bark-patterned, pebbled skin",
+   "colours": [
+    "brown",
+    "moss green",
+    "blood red"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "hunter",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "hunk",
+   "enemy": "Master hunter whose giant horn bow sends spear-long arrows through two men at once",
+   "wears": "Wolf pelt over bare chest, hide kilt",
+   "colours": [
+    "slate",
+    "dark umber",
+    "blood red"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Vast golden eagle that picks one fighter from the clouds and stoops talons first",
+   "wears": "Nothing but bronze-gold plumage",
+   "colours": [
+    "dark umber",
+    "gold",
+    "ivory"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Grumpy porcupine that turns its back and shakes loose volley after volley of quills",
+   "wears": "Nothing but black-and-white quills",
+   "colours": [
+    "black",
+    "cream",
+    "brown"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "hunter",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Lean wild hunter who runs with the wolves, loosing quick arrows from a short bow",
+   "wears": "Wolf-hide loincloth, hip quiver, fur leg wraps",
+   "colours": [
+    "slate",
+    "tan",
+    "blood red"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Haughty mountain llama that spits stinging green cud fast and with perfect aim",
+   "wears": "Nothing but thick, matted wool",
+   "colours": [
+    "cream",
+    "brown",
+    "sickly green"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Jungle huntress who puffs dart after dart from a long, feathered blowpipe",
+   "wears": "Snakeskin breast wrap, thong loincloth, dart belt",
+   "colours": [
+    "moss green",
+    "tan",
+    "blood red"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Red-maned manticore with a lion's face, whipping flights of spikes from its tail",
+   "wears": "Nothing but a blood-red mane",
+   "colours": [
+    "blood red",
+    "tan",
+    "black"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ox-sized horned lizard, flat and thorny, that spits rapid jets of scalding red venom",
+   "wears": "Nothing but thorny desert scales",
+   "colours": [
+    "tan",
+    "rust",
+    "blood red"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Red-faced snow monkey that stands up front and hurls stones overarm, shrieking",
+   "wears": "Nothing but dense grey fur",
+   "colours": [
+    "slate",
+    "blood red",
+    "cream"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "thick",
+   "enemy": "Sturdy wild huntress who hurls knobbed throwing clubs from the front of the pack",
+   "wears": "Antelope-hide breast wrap, short hide skirt, club sling",
+   "colours": [
+    "brown",
+    "ochre",
+    "blood red"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "beast-man",
+   "sex": "man",
+   "people": "boar-man",
+   "body": "bara",
+   "enemy": "Thick-necked boar-man who hurls heavy boar spears from the very front",
+   "wears": "Hide kilt, back harness holding spears",
+   "colours": [
+    "dark umber",
+    "tan",
+    "slate"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Long-armed orange ape that swings heavy spiked fruit by the stalk and lets fly",
+   "wears": "Nothing but long, shaggy orange hair",
+   "colours": [
+    "burnt orange",
+    "dark umber",
+    "moss green"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "pack leader",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Mountainous silverback gorilla that beats his chest and heaves boulders two-handed",
+   "wears": "Nothing but black and silver fur",
+   "colours": [
+    "black",
+    "slate",
+    "brown"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bear-sized beaver that gnaws logs to points and bats them with its tail",
+   "wears": "Nothing but wet, glossy fur",
+   "colours": [
+    "brown",
+    "dark umber",
+    "orange"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Plump skunk that stands on its forepaws and sprays a choking yellow cloud",
+   "wears": "Nothing but fluffy striped fur",
+   "colours": [
+    "black",
+    "white",
+    "sickly yellow"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "beastmaster",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Wild herb-gatherer who flings gourds of bubbling green plant poison that burst into fumes",
+   "wears": "Rabbit-fur bandeau, hide loincloth, belt of gourds",
+   "colours": [
+    "dark umber",
+    "tan",
+    "sickly green"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Heavy monitor lizard whose dripping bite festers and whose foul breath sickens the line",
+   "wears": "Nothing but loose, beaded hide",
+   "colours": [
+    "slate",
+    "dark umber",
+    "sickly yellow"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Boar-sized fire salamander that squirts burning milky poison from glands along its back",
+   "wears": "Nothing but slick, spotted skin",
+   "colours": [
+    "black",
+    "yellow",
+    "blood red"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "beast-man",
+   "sex": "man",
+   "people": "bear-man",
+   "body": "bear",
+   "enemy": "Honey-smeared bear-man who lobs smoking wild hives that burst into angry swarms",
+   "wears": "Hide apron-loincloth, shoulder net of hives",
+   "colours": [
+    "brown",
+    "honey gold",
+    "dark umber"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Cart-sized marsh toad whose swollen back blisters pop into drifting clouds of poison",
+   "wears": "Nothing but warty, dripping skin",
+   "colours": [
+    "dark umber",
+    "moss green",
+    "sickly yellow"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Great horned owl whose glowing, unblinking stare makes arms and legs turn heavy",
+   "wears": "Nothing but barred brown feathers",
+   "colours": [
+    "brown",
+    "tan",
+    "amber"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bristling black wildcat that crosses the path and trails bad luck like smoke",
+   "wears": "Nothing but soot-black fur",
+   "colours": [
+    "black",
+    "slate",
+    "pale green"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Pale three-tailed fox whose drifting blue foxfire leads fighters astray and slows them",
+   "wears": "Nothing but silky white fur",
+   "colours": [
+    "white",
+    "pale blue",
+    "blood red"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Hunched spotted hyena whose echoing cackle drains the strength from sword arms",
+   "wears": "Nothing but coarse spotted fur",
+   "colours": [
+    "tan",
+    "dark umber",
+    "violet"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Tree-thick python whose swaying, shimmering coils lull a whole squad half asleep",
+   "wears": "Nothing but shimmering patterned scales",
+   "colours": [
+    "dark umber",
+    "gold",
+    "teal"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "herd leader",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Four-horned black he-goat, tall as a horse, whose slit-eyed gaze withers strength",
+   "wears": "Nothing but long black hair",
+   "colours": [
+    "black",
+    "blood red",
+    "gold"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Shaggy mountain ram whose crackling fleece throws sparks over everyone when it stamps",
+   "wears": "Nothing but static-puffed slate wool",
+   "colours": [
+    "slate",
+    "pale blue",
+    "brown"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ember-tailed red fox that spins and scatters burning sparks across the whole squad",
+   "wears": "Nothing but smouldering red fur",
+   "colours": [
+    "rust",
+    "orange",
+    "black"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Riderless wild stallion whose stamping hooves send cracks and stone shards rushing outward",
+   "wears": "Nothing but a wind-torn mane",
+   "colours": [
+    "slate",
+    "black",
+    "tan"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Snow leopard that sweeps its thick tail and drives a blizzard over the squad",
+   "wears": "Nothing but frosted, rosetted fur",
+   "colours": [
+    "white",
+    "slate",
+    "ice blue"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "herd leader",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Giant dark stag that gathers storms between his antlers and rains down lightning",
+   "wears": "Nothing but storm-dark fur",
+   "colours": [
+    "dark umber",
+    "slate",
+    "electric blue"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "pack leader",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Enormous lion with a mane of living flame whose roar rolls fire over everyone",
+   "wears": "Nothing but a burning mane",
+   "colours": [
+    "tan",
+    "orange",
+    "blood red"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Frost-backed boar that slashes upward with long tusks sheathed in blue ice",
+   "wears": "Nothing but frost-rimed bristles",
+   "colours": [
+    "dark umber",
+    "ice blue",
+    "slate"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Sleek pine marten that fights upright with glowing, red-hot claws",
+   "wears": "Nothing but brown fur, cream bib",
+   "colours": [
+    "brown",
+    "cream",
+    "orange"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Broad-chested reindeer that fences with sweeping antlers grown into blades of ice",
+   "wears": "Nothing but pale winter fur",
+   "colours": [
+    "cream",
+    "slate",
+    "ice blue"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "beast-man",
+   "sex": "man",
+   "people": "boar-man",
+   "body": "hunk",
+   "enemy": "Black-bristled boar-man who carves through the front with a flaming tusk-bladed sword",
+   "wears": "Scorched hide loincloth, one fur pauldron",
+   "colours": [
+    "black",
+    "orange",
+    "blood red"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Huge black bear whose long claws crackle with lightning and split shields apart",
+   "wears": "Nothing but black fur, white chest blaze",
+   "colours": [
+    "black",
+    "white",
+    "electric blue"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "beastmaster",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "curvy",
+   "enemy": "Wild queen of the herds who duels with an antler sword wreathed in green fire",
+   "wears": "Stag-hide bikini, antler crown, fur mantle",
+   "colours": [
+    "brown",
+    "cream",
+    "emerald"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Big croaking raven whose shed feathers turn into a pecking flock of shadow birds",
+   "wears": "Nothing but ragged black feathers",
+   "colours": [
+    "black",
+    "slate",
+    "violet"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Fat, badger-sized rat matriarch whose squeal brings a flood of biting rats",
+   "wears": "Nothing but greasy brown fur",
+   "colours": [
+    "brown",
+    "slate",
+    "pale pink"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "beastmaster",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "voluptuous",
+   "enemy": "Beastmistress who blows a curved horn and sends ghostly stampeding deer at the squad",
+   "wears": "Doeskin halter, low hip wrap, bone beads",
+   "colours": [
+    "tan",
+    "cream",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "herd leader",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Broad old sow that roots up the ground until charging boars of mud rise",
+   "wears": "Nothing but mud-caked bristles",
+   "colours": [
+    "dark umber",
+    "rust",
+    "clay"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "pack leader",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Giant white dire wolf whose howl calls a moonlit spirit pack to hunt beside him",
+   "wears": "Nothing but a thick white ruff",
+   "colours": [
+    "white",
+    "slate",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Immense old tiger that sends the grey ghosts of its past prey ahead to fight",
+   "wears": "Nothing but faded striped fur",
+   "colours": [
+    "burnt orange",
+    "black",
+    "ghost grey"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Stout, buck-toothed capybara whose warm golden steam closes the wounds of beasts around it",
+   "wears": "Nothing but damp, coarse brown fur",
+   "colours": [
+    "brown",
+    "tan",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Wild ewe whose drifting tufts of glowing wool wrap allies in soft, tough shields",
+   "wears": "Nothing but overgrown cream wool",
+   "colours": [
+    "cream",
+    "dark umber",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Tall red-crowned crane whose stately dance raises shining wind shields around the pack",
+   "wears": "Nothing but white and black plumage",
+   "colours": [
+    "white",
+    "black",
+    "blood red"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Grey-muzzled she-wolf who licks packmates whole and howls fresh fury into them",
+   "wears": "Nothing but silvered brown fur",
+   "colours": [
+    "brown",
+    "slate",
+    "amber"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "herd leader",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Radiant white hart, golden light in his antlers, who restores every beast around him",
+   "wears": "Nothing but gleaming white fur",
+   "colours": [
+    "white",
+    "gold",
+    "tan"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Hill-backed ancient tortoise that raises glowing shell-shaped shields over the whole pack",
+   "wears": "Nothing but a mossy, cracked shell",
+   "colours": [
+    "slate",
+    "moss green",
+    "amber"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Sharp-eyed magpie that drops burning feathers to mark one victim for the pack",
+   "wears": "Nothing but glossy pied feathers",
+   "colours": [
+    "black",
+    "white",
+    "blood red"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Thin black-backed jackal whose yapping sets cold green flames clinging to its prey",
+   "wears": "Nothing but tawny and black fur",
+   "colours": [
+    "tan",
+    "black",
+    "pale green"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "beast-man",
+   "sex": "man",
+   "people": "bear-man",
+   "body": "musclegut",
+   "enemy": "Painted bear-man shaman who shakes a smoking skull staff and curses with red fire",
+   "wears": "Bone-fringed loincloth, feather collar, red paint",
+   "colours": [
+    "dark umber",
+    "blood red",
+    "ivory"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Silver-maned baboon, bright-faced, that swings a burning bone rattle and screams curses",
+   "wears": "String of small bones around neck",
+   "colours": [
+    "slate",
+    "blood red",
+    "orange"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Horse-sized black hound with coal-red eyes; whoever it stares at begins to burn",
+   "wears": "Nothing but smoking black fur",
+   "colours": [
+    "black",
+    "blood red",
+    "orange"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "beastmaster",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Great beast-witch under a wolf skull who brands foes with glowing red paw marks",
+   "wears": "Wolf-skull headdress, fur bandeau, slit hide skirt",
+   "colours": [
+    "slate",
+    "blood red",
+    "ivory"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "beastmaster",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Broad houndsman who looses two snarling mastiffs and follows with a cudgel",
+   "wears": "Open hide vest, leather breeches, leash belt",
+   "colours": [
+    "brown",
+    "tan",
+    "blood red"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Tiny chattering honeyguide bird that leads a furious honey badger straight at its foes",
+   "wears": "Nothing but drab feathers",
+   "colours": [
+    "tan",
+    "black",
+    "cream"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "beastmaster",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "thick",
+   "enemy": "Mighty bear-keeper who sends her shaggy brown bear crashing in at a shout",
+   "wears": "Bearskin cape, hide breast band, fur shorts",
+   "colours": [
+    "dark umber",
+    "brown",
+    "blood red"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "beastmaster",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "enemy": "Long-limbed runner who points his spear and two sprinting cheetahs bring down the prey",
+   "wears": "Short spotted-hide loincloth, bead collar",
+   "colours": [
+    "ochre",
+    "black",
+    "blood red"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "beastmaster",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Famed lord of beasts who whip-cracks a scarred black-maned lion into the squad",
+   "wears": "Lion-hide kilt, mane collar, bronze armbands",
+   "colours": [
+    "tan",
+    "black",
+    "bronze"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "beastmaster",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Sow-queen of the thickets whose cart-sized tusker charges wherever her long goad points",
+   "wears": "Boar-hide corset, hide thong, tusk necklace",
+   "colours": [
+    "dark umber",
+    "blood red",
+    "ivory"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-high brown hare that boxes upright with blurring paws and kicks off to recover",
+   "wears": "Nothing but scruffy brown fur",
+   "colours": [
+    "brown",
+    "cream",
+    "amber"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bristling red panda that rears up, slaps with quick palms and licks itself whole",
+   "wears": "Nothing but red fur, ringed tail",
+   "colours": [
+    "rust",
+    "black",
+    "cream"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Muscular red kangaroo that jabs with its forepaws, then kicks with both feet",
+   "wears": "Nothing but short russet fur",
+   "colours": [
+    "rust",
+    "tan",
+    "slate"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "wild beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Helmet-crested cassowary that leaps feet first, kicking again and again with dagger claws",
+   "wears": "Nothing but black plumes, blue neck",
+   "colours": [
+    "black",
+    "bright blue",
+    "blood red"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "beast-man",
+   "sex": "man",
+   "people": "bear-man",
+   "body": "bara",
+   "enemy": "Undefeated bear-man wrestler who grapples bare-handed, throws knights and shrugs off his wounds",
+   "wears": "Red wrestling loincloth, thick rope belt",
+   "colours": [
+    "black",
+    "blood red",
+    "tan"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "beastmaster",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Wild fist-fighter who strikes like a tiger with hooked fingers and breathes herself whole",
+   "wears": "Tiger-hide breast wrap, short loincloth, wrapped shins",
+   "colours": [
+    "burnt orange",
+    "black",
+    "cream"
+   ]
+  }
+ ],
+ "read": true
+}

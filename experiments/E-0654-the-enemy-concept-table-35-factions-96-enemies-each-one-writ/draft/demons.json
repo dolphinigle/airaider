@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Balanced Fighter",
+   "Demons brawl, stalk or rage; plain drilled fighting belongs to soldiers"
+  ],
+  "Ranged": [
+   "Artillerist",
+   "Crewed siege guns suit armies; demons bring their own fire"
+  ],
+  "Magic": [
+   "Single Target Wizard",
+   "Hellfire spreads wide; careful single bolts suit scholars, and snipers cover it"
+  ],
+  "Spirit": [
+   "Paladin",
+   "A holy healing knight has no place among demons"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "demon brutes",
+   "sex": "man",
+   "people": "demon",
+   "body": "bara",
+   "enemy": "Bull-horned gate guard who plants a round spiked shield and shoves attackers back",
+   "wears": "Black leather loincloth, crossed chest straps, iron greaves",
+   "colours": [
+    "crimson",
+    "obsidian",
+    "brass"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "demon brutes",
+   "sex": "woman",
+   "people": "demon",
+   "body": "thick",
+   "enemy": "Ram-horned bruiser who catches blades on iron-plated forearms and answers with headbutts",
+   "wears": "Strapped leather breastband, short hide skirt, iron bracers",
+   "colours": [
+    "ash grey",
+    "iron",
+    "ember"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "noble demons",
+   "sex": "man",
+   "people": "demon",
+   "body": "hunk",
+   "enemy": "Captain of the palace guard who bars the way with a long black glaive",
+   "wears": "Fitted black plate, crimson half-cape, open helm",
+   "colours": [
+    "obsidian",
+    "crimson",
+    "silver"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "winged demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "athletic",
+   "enemy": "Iron-scaled wing-warden who folds her wings around allies and stabs out with a short spear",
+   "wears": "Brass breastplate, bare midriff, strapped leather kilt",
+   "colours": [
+    "brass",
+    "bronze",
+    "dark red"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "demon brutes",
+   "sex": "man",
+   "people": "demon",
+   "body": "musclegut",
+   "enemy": "Giant gatekeeper who shelters behind a bronze gate door and clubs with its huge key",
+   "wears": "Wide brass belt, black loincloth, key rings",
+   "colours": [
+    "bronze",
+    "crimson",
+    "black"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "noble demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "voluptuous",
+   "enemy": "Lady marshal of the courts whose tall shield has a living maw that bites attackers",
+   "wears": "Ornate black plate, crimson sash, horned circlet",
+   "colours": [
+    "obsidian",
+    "crimson",
+    "bone"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "demon brutes",
+   "sex": "man",
+   "people": "demon",
+   "body": "musclegut",
+   "enemy": "Big-bellied tusked bruiser who swings an iron-studded tree-trunk club in slow arcs",
+   "wears": "Ragged hide loincloth, one shoulder strap",
+   "colours": [
+    "brick red",
+    "brown",
+    "iron"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "demon brutes",
+   "sex": "woman",
+   "people": "demon",
+   "body": "thick",
+   "enemy": "Broad-shouldered quarry demoness who brings a stone-headed maul down with both hands",
+   "wears": "Leather halter, tool belt, torn short trousers",
+   "colours": [
+    "ash grey",
+    "ember",
+    "tan"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "noble demons",
+   "sex": "man",
+   "people": "demon",
+   "body": "bara",
+   "enemy": "Headsman of the lower court who takes one slow, terrible swing with a crescent axe",
+   "wears": "Black half-hood, bare chest, long leather kilt",
+   "colours": [
+    "obsidian",
+    "dark red",
+    "steel"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "imps and fiends",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ox-sized, boulder-backed fiend that lowers a slab of fused horn and charges",
+   "wears": "Broken iron collar",
+   "colours": [
+    "obsidian",
+    "ember",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "demon brutes",
+   "sex": "man",
+   "people": "demon",
+   "body": "bara",
+   "enemy": "Towering forge king who crushes whole ranks with a glowing anvil on a haft",
+   "wears": "Scorched leather apron, brass armbands, brass crown",
+   "colours": [
+    "ember",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "noble demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "curvy",
+   "enemy": "Haughty duchess who drags a greatsword taller than herself, then swings it one-handed",
+   "wears": "Slit crimson gown, black pauldrons, plated boots",
+   "colours": [
+    "crimson",
+    "obsidian",
+    "gold"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "imps and fiends",
+   "sex": "man",
+   "people": "imp",
+   "body": "lean",
+   "enemy": "Wiry sharp-faced imp who darts between legs and slices hamstrings with hooked knives",
+   "wears": "Scrap loincloth, knife belt, one earring",
+   "colours": [
+    "scarlet",
+    "brown",
+    "steel"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "succubi and incubi",
+   "sex": "woman",
+   "people": "succubus",
+   "body": "slender",
+   "enemy": "Succubus who slips in close as a kiss and stabs with two long hairpins",
+   "wears": "Black silk bandeau, thin hip wrap",
+   "colours": [
+    "rose red",
+    "black",
+    "gold"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "succubi and incubi",
+   "sex": "man",
+   "people": "incubus",
+   "body": "slender",
+   "enemy": "Pale court assassin who steps out of shadow and opens throats with a curved dagger",
+   "wears": "Open black silk shirt, tight dark breeches",
+   "colours": [
+    "obsidian",
+    "ash grey",
+    "violet"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "winged demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "athletic",
+   "enemy": "Bat-winged raider who dives, rakes with steel-tipped wing claws and is gone again",
+   "wears": "Leather flight harness, short breechcloth, shin wraps",
+   "colours": [
+    "maroon",
+    "steel",
+    "black"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "imps and fiends",
+   "sex": "man",
+   "people": "imp",
+   "body": "lean",
+   "enemy": "Notorious grey-bearded imp thief in a stolen crown who fights with two razors",
+   "wears": "Oversized stolen crown, clipped velvet cloak, loincloth",
+   "colours": [
+    "ash grey",
+    "gold",
+    "purple"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "succubi and incubi",
+   "sex": "woman",
+   "people": "succubus",
+   "body": "curvy",
+   "enemy": "Most feared killer of the courts, striking with a punch dagger and venomous barbed tail",
+   "wears": "Black strapped corset, thigh sheaths, high boots",
+   "colours": [
+    "crimson",
+    "obsidian",
+    "venom green"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "demon brutes",
+   "sex": "man",
+   "people": "demon",
+   "body": "bara",
+   "enemy": "Roaring goat-horned brute who hacks with two hatchets and never thinks of guarding",
+   "wears": "Tiny fur loincloth, red war paint",
+   "colours": [
+    "crimson",
+    "bone",
+    "black"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "demon brutes",
+   "sex": "woman",
+   "people": "demon",
+   "body": "athletic",
+   "enemy": "Wild-maned demoness who tears into the line with a saw-toothed two-handed sword",
+   "wears": "Leather strap top, ragged loincloth, bare feet",
+   "colours": [
+    "ember",
+    "ash grey",
+    "rust"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "winged demons",
+   "sex": "man",
+   "people": "demon",
+   "body": "hunk",
+   "enemy": "Flame-winged madman who crashes into the squad whirling a double-ended axe",
+   "wears": "Scorched loincloth, brass ankle rings",
+   "colours": [
+    "flame orange",
+    "obsidian",
+    "brass"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "imps and fiends",
+   "sex": "woman",
+   "people": "imp",
+   "body": "athletic",
+   "enemy": "Furious scarred imp who spins herself around by an axe twice her size",
+   "wears": "Rag wraps, bone necklace, spiked belt",
+   "colours": [
+    "dark red",
+    "bone",
+    "iron"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "demon brutes",
+   "sex": "man",
+   "people": "demon",
+   "body": "bara",
+   "enemy": "Broken-tusked pit champion, huge and scarred, who thrashes everything with a three-headed flail",
+   "wears": "Champion's brass belt, black loincloth, spiked shoulder",
+   "colours": [
+    "blood red",
+    "brass",
+    "black"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "noble demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "voluptuous",
+   "enemy": "Outcast countess who has torn off her armour and slashes madly with twin broadswords",
+   "wears": "One black pauldron, torn crimson silk, greaves",
+   "colours": [
+    "ivory",
+    "crimson",
+    "obsidian"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "winged demons",
+   "sex": "man",
+   "people": "demon",
+   "body": "lean",
+   "enemy": "Bat-winged hunter who hovers far behind the line and draws a tall horn longbow",
+   "wears": "Leather quiver harness, dark loincloth, arm guard",
+   "colours": [
+    "ash grey",
+    "black",
+    "bone"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "imps and fiends",
+   "sex": "woman",
+   "people": "imp",
+   "body": "slender",
+   "enemy": "One-eyed weathered imp who props an overlong musket on a forked rest and waits",
+   "wears": "Eyepatch, patched vest, powder horn, short breeches",
+   "colours": [
+    "rust red",
+    "brown",
+    "brass"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "noble demons",
+   "sex": "man",
+   "people": "demon",
+   "body": "mature",
+   "enemy": "Silver-haired gentleman hunter who picks off mercenaries with an engraved flintlock rifle",
+   "wears": "Black hunting coat, open collar, tall boots",
+   "colours": [
+    "obsidian",
+    "silver",
+    "wine red"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "winged demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "slender",
+   "enemy": "Owl-eyed night watcher who shoots heavy barbed bolts from a windlass crossbow",
+   "wears": "Hooded short cape, strapped leotard, claw boots",
+   "colours": [
+    "midnight blue",
+    "ash grey",
+    "brass"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "winged demons",
+   "sex": "man",
+   "people": "demon",
+   "body": "bara",
+   "enemy": "Huge scar-winged slayer of flying beasts who fires harpoons from a shoulder gun",
+   "wears": "Trophy-tooth harness, hide kilt, thick gauntlet",
+   "colours": [
+    "dark crimson",
+    "bone",
+    "iron"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "noble demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "slender",
+   "enemy": "Cold archer princess whose brass bow is strung with flame and burns through armour",
+   "wears": "Backless black gown, brass bracer, horn jewels",
+   "colours": [
+    "obsidian",
+    "brass",
+    "flame orange"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "demon brutes",
+   "sex": "man",
+   "people": "demon",
+   "body": "bara",
+   "enemy": "Stocky short-horned wall guard who cranks steady bolts from a box-fed repeating crossbow",
+   "wears": "Studded leather harness, bolt-box belt, short red loincloth, heavy boots",
+   "colours": [
+    "bronze",
+    "scarlet",
+    "black"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "succubi and incubi",
+   "sex": "woman",
+   "people": "succubus",
+   "body": "curvy",
+   "enemy": "Winged succubus who shoots by turns with a pair of dainty brass hand crossbows",
+   "wears": "Red strapped bodice, garters, bolt bandolier",
+   "colours": [
+    "red",
+    "brass",
+    "cream"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "imps and fiends",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Pony-sized spiny lizard fiend that arches its back and fires volleys of hot quills",
+   "wears": "nothing, bare spined hide",
+   "colours": [
+    "charcoal",
+    "ember",
+    "yellow"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "winged demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "athletic",
+   "enemy": "Flame-winged huntress who flicks a steady stream of fire darts from her wing tips",
+   "wears": "Brass breast cups, layered brass hip plates",
+   "colours": [
+    "ember",
+    "brass",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "succubi and incubi",
+   "sex": "man",
+   "people": "incubus",
+   "body": "hunk",
+   "enemy": "Famous heartbreaker and duellist who empties six flintlock pistols one after another",
+   "wears": "Open crimson coat, pistol belts, tight breeches",
+   "colours": [
+    "crimson",
+    "gold",
+    "black"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "winged demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "voluptuous",
+   "enemy": "Four-winged queen of the sky hunters who looses three arrows with every draw",
+   "wears": "Horned brass headdress, black strapped armour, loincloth",
+   "colours": [
+    "obsidian",
+    "purple",
+    "brass"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "demon brutes",
+   "sex": "man",
+   "people": "demon",
+   "body": "bear",
+   "enemy": "Hairy furnace stoker who hurls red-hot rocks from an iron basket on his back",
+   "wears": "Leather gloves, singed apron, loincloth",
+   "colours": [
+    "dark red",
+    "ember",
+    "iron"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "winged demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "athletic",
+   "enemy": "Swift bat-winged skirmisher who swoops low and throws javelins from a hip quiver",
+   "wears": "Leather breastband, split kilt, laced sandals",
+   "colours": [
+    "ochre",
+    "maroon",
+    "black"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "imps and fiends",
+   "sex": "man",
+   "people": "imp",
+   "body": "slender",
+   "enemy": "Long-nosed court jester imp who juggles knives and flings them without looking",
+   "wears": "Belled half-mask, striped tights, knife bandolier",
+   "colours": [
+    "crimson",
+    "black",
+    "yellow"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "demon brutes",
+   "sex": "woman",
+   "people": "demon",
+   "body": "thick",
+   "enemy": "One-horned axe thrower who splits shields with heavy hatchets pulled from her belt",
+   "wears": "Fur-trimmed halter, axe belt, leather shorts",
+   "colours": [
+    "ash grey",
+    "crimson",
+    "fur brown"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "demon brutes",
+   "sex": "man",
+   "people": "demon",
+   "body": "musclegut",
+   "enemy": "Mountainous brute who plucks shrieking, biting imps off his harness and hurls them",
+   "wears": "Rope harness hung with imps, hide loincloth",
+   "colours": [
+    "oxblood",
+    "scarlet",
+    "tan"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "noble demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "curvy",
+   "enemy": "Golden-eyed marquise who sends razor-edged brass rings flying out and back to her",
+   "wears": "Black halter gown, brass collar, long gloves",
+   "colours": [
+    "brass",
+    "obsidian",
+    "deep red"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "imps and fiends",
+   "sex": "man",
+   "people": "imp",
+   "body": "musclegut",
+   "enemy": "Pot-bellied imp who scoops burning brew from a back-carried cauldron and flings it",
+   "wears": "Stained apron, thick goggles, ladle belt",
+   "colours": [
+    "orange red",
+    "copper",
+    "green"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "succubi and incubi",
+   "sex": "woman",
+   "people": "succubus",
+   "body": "voluptuous",
+   "enemy": "Heavy-lidded succubus who sprays choking poison perfume from a crystal bottle",
+   "wears": "Sheer plum wrap over black silk underthings",
+   "colours": [
+    "plum",
+    "black",
+    "pink"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "warlocks",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "Black-veined warlock who throws vials of boiling demon blood and drinks some himself",
+   "wears": "Open leather coat, vial belt, dark trousers",
+   "colours": [
+    "black",
+    "blood red",
+    "brown"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "noble demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "slender",
+   "enemy": "Court poisoner who tosses venomous wine from a tall ewer that never empties",
+   "wears": "Burgundy velvet dress, ring-covered fingers, black choker",
+   "colours": [
+    "burgundy",
+    "silver",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "imps and fiends",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "House-sized toad fiend whose glass-clear belly boils poison and spits up bursting sacs",
+   "wears": "Brass bands around its swollen belly",
+   "colours": [
+    "sickly green",
+    "obsidian",
+    "brass"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "imps and fiends",
+   "sex": "woman",
+   "people": "imp",
+   "body": "thick",
+   "enemy": "Wrinkled old bomb-maker imp who rolls out powder kegs and lobs hissing grenades",
+   "wears": "Burnt leather apron, fuse-cord sash, iron cap",
+   "colours": [
+    "soot black",
+    "scarlet",
+    "brass"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "succubi and incubi",
+   "sex": "man",
+   "people": "incubus",
+   "body": "hunk",
+   "enemy": "Languid incubus who breathes sweet pipe smoke that turns sword arms to lead",
+   "wears": "Low silk trousers, open robe, gold chain",
+   "colours": [
+    "violet",
+    "gold",
+    "dusky red"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "succubi and incubi",
+   "sex": "woman",
+   "people": "succubus",
+   "body": "slender",
+   "enemy": "White-haired succubus who traps fighters' reflections in a black hand mirror to slow them",
+   "wears": "Silver chain top, sheer black skirt",
+   "colours": [
+    "white",
+    "black",
+    "silver"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "imps and fiends",
+   "sex": "man",
+   "people": "imp",
+   "body": "slender",
+   "enemy": "Spiteful hook-nosed imp who twists straw dolls until the fighters' own limbs seize",
+   "wears": "Doll-hung belt, tattered hood, loincloth",
+   "colours": [
+    "brick red",
+    "straw yellow",
+    "black"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "noble demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "curvy",
+   "enemy": "Veiled lady of the court whose black feather fan wafts weariness over the squad",
+   "wears": "Black lace veil, off-shoulder corset gown",
+   "colours": [
+    "obsidian",
+    "ash grey",
+    "ruby"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "noble demons",
+   "sex": "man",
+   "people": "demon",
+   "body": "mature",
+   "enemy": "Great-horned judge who reads sentences from an iron book, each word pressing fighters down",
+   "wears": "Open crimson judge's robe, heavy brass chain",
+   "colours": [
+    "crimson",
+    "iron",
+    "brass"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "succubi and incubi",
+   "sex": "woman",
+   "people": "succubus",
+   "body": "voluptuous",
+   "enemy": "Succubus empress whose blown kisses drift as embers and drain the strength they touch",
+   "wears": "Candle-flame crown, gold body chains, crimson silk",
+   "colours": [
+    "crimson",
+    "gold",
+    "ember"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "winged demons",
+   "sex": "man",
+   "people": "demon",
+   "body": "lean",
+   "enemy": "Burning-winged demon who beats great waves of fire across the whole squad",
+   "wears": "Charred loincloth, brass wrist cuffs",
+   "colours": [
+    "flame orange",
+    "charcoal",
+    "brass"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "warlocks",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Warlock with glowing cracked hands who pours hellfire over everyone before her",
+   "wears": "Red wrap top, slit skirt, brass bangles",
+   "colours": [
+    "red",
+    "ember",
+    "brass"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "noble demons",
+   "sex": "man",
+   "people": "demon",
+   "body": "slender",
+   "enemy": "Ash-skinned baron whose black staff whips up a scouring storm of hot cinders",
+   "wears": "High-collared grey coat, bare chest, black gloves",
+   "colours": [
+    "ash grey",
+    "obsidian",
+    "ember"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "demon brutes",
+   "sex": "woman",
+   "people": "demon",
+   "body": "thick",
+   "enemy": "Hoofed fire-caller who stamps the ground open so lava spouts under every foot",
+   "wears": "Bronze anklets, strapped halter, hide loincloth",
+   "colours": [
+    "lava orange",
+    "dark brown",
+    "bronze"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "noble demons",
+   "sex": "man",
+   "people": "demon",
+   "body": "hunk",
+   "enemy": "Lord of the courts below who calls burning stones from the sky with his sceptre",
+   "wears": "Black crown, crimson mantle, open black plate",
+   "colours": [
+    "obsidian",
+    "crimson",
+    "fire yellow"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "noble demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "voluptuous",
+   "enemy": "Queen of the burning court whose molten gown spreads into a rising tide of flame",
+   "wears": "Gown of flowing lava, obsidian bodice, crown",
+   "colours": [
+    "lava orange",
+    "obsidian",
+    "gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "noble demons",
+   "sex": "man",
+   "people": "demon",
+   "body": "slender",
+   "enemy": "Proud court knight who lights his curved sabre with a touch and lunges",
+   "wears": "Black half-plate, bare arms, red sash",
+   "colours": [
+    "obsidian",
+    "red",
+    "flame orange"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "winged demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "slender",
+   "enemy": "Copper-skinned lancer who drops from the air behind a spear tipped with roaring fire",
+   "wears": "Strapped bronze bikini armour, winged greaves",
+   "colours": [
+    "copper",
+    "ember",
+    "dark red"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "succubi and incubi",
+   "sex": "man",
+   "people": "incubus",
+   "body": "lean",
+   "enemy": "Elegant incubus duellist whose thin rapier crackles with leaping red lightning",
+   "wears": "Unlaced black vest, tight trousers, one glove",
+   "colours": [
+    "black",
+    "lightning red",
+    "white"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "demon brutes",
+   "sex": "woman",
+   "people": "demon",
+   "body": "athletic",
+   "enemy": "Rock-skinned warrior who cleaves with a jagged blade of half-cooled lava",
+   "wears": "Blackened chainmail halter, leather tassets",
+   "colours": [
+    "charcoal",
+    "lava orange",
+    "rust"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "winged demons",
+   "sex": "man",
+   "people": "demon",
+   "body": "bara",
+   "enemy": "Immense warlord with wings of fire who fights with a greatsword made wholly of flame",
+   "wears": "Black horned pauldrons, brass belt, armoured kilt",
+   "colours": [
+    "crimson",
+    "flame orange",
+    "obsidian"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "noble demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "curvy",
+   "enemy": "Pale lady of the frozen deep court whose ice glaive freezes whatever it cuts",
+   "wears": "Black armour rimed with frost, white fur",
+   "colours": [
+    "pale blue",
+    "obsidian",
+    "white"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "warlocks",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Sharp-eyed warlock who opens a burning brass hoop and lets clawing imps climb through",
+   "wears": "Loose black robe off one shoulder, talismans",
+   "colours": [
+    "black",
+    "brass",
+    "scarlet"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "succubi and incubi",
+   "sex": "woman",
+   "people": "succubus",
+   "body": "curvy",
+   "enemy": "Succubus who uncorks a perfume lamp to send smoky phantom suitors into the fight",
+   "wears": "Rose silk bikini, trailing sheer sleeves",
+   "colours": [
+    "rose",
+    "smoke grey",
+    "gold"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "imps and fiends",
+   "sex": "man",
+   "people": "imp",
+   "body": "musclegut",
+   "enemy": "Puff-cheeked imp herald whose oversized brass horn brings a biting swarm of tiny fiends",
+   "wears": "Tattered herald's tabard, feathered cap",
+   "colours": [
+    "scarlet",
+    "brass",
+    "purple"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "noble demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "slender",
+   "enemy": "Bored demon baroness who rings a silver handbell for burning, faceless footmen",
+   "wears": "High-necked black dress, thigh slit, pearls",
+   "colours": [
+    "obsidian",
+    "silver",
+    "ember"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "warlocks",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bear",
+   "enemy": "Infamous warlock whose glowing tattoos open so giant demon arms can reach out",
+   "wears": "Bare tattooed chest, black fur mantle, trousers",
+   "colours": [
+    "black",
+    "ember",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "demon brutes",
+   "sex": "woman",
+   "people": "demon",
+   "body": "voluptuous",
+   "enemy": "Giant brood matriarch who cracks glowing stone eggs to loose snarling horned fiends",
+   "wears": "Bronze-plated halter, egg-hung girdle, long loincloth",
+   "colours": [
+    "dark red",
+    "bronze",
+    "ember"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "demon brutes",
+   "sex": "man",
+   "people": "demon",
+   "body": "bara",
+   "enemy": "Burly cupbearer who pours burning blood-wine from a great horn to strengthen allies",
+   "wears": "Brass collar, wineskin straps, red loincloth",
+   "colours": [
+    "wine red",
+    "brass",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "succubi and incubi",
+   "sex": "woman",
+   "people": "succubus",
+   "body": "slender",
+   "enemy": "Dark-winged succubus whose bone lyre closes demon wounds and hardens their skin",
+   "wears": "Draped black silk, brass hip chain",
+   "colours": [
+    "obsidian",
+    "bone",
+    "lilac"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "noble demons",
+   "sex": "man",
+   "people": "demon",
+   "body": "hunk",
+   "enemy": "Standard-bearer of a demon house whose tall burning banner wards all beneath it",
+   "wears": "Black breastplate, bare arms, long red tabard",
+   "colours": [
+    "obsidian",
+    "red",
+    "gold"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "imps and fiends",
+   "sex": "woman",
+   "people": "imp",
+   "body": "slender",
+   "enemy": "Fussy grey-haired imp who daubs glowing shield signs on bigger demons with a brush",
+   "wears": "Paint-spattered smock, brush-stuck hair bun, spectacles",
+   "colours": [
+    "ash grey",
+    "ember",
+    "red"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "succubi and incubi",
+   "sex": "man",
+   "people": "incubus",
+   "body": "bara",
+   "enemy": "Royal consort who draws fire from his glowing chest and feeds it to allies",
+   "wears": "Gold collar, body jewels, white silk loincloth",
+   "colours": [
+    "gold",
+    "ember",
+    "white"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "noble demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "curvy",
+   "enemy": "High priestess of the courts whose swinging brass censer shrouds demons in protective smoke",
+   "wears": "Horned mitre, open crimson vestments, black corset",
+   "colours": [
+    "crimson",
+    "brass",
+    "smoke grey"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "imps and fiends",
+   "sex": "man",
+   "people": "imp",
+   "body": "lean",
+   "enemy": "Scowling imp who jabs a red-hot branding iron, leaving marks that keep burning",
+   "wears": "Leather gauntlets, soot-stained kilt",
+   "colours": [
+    "dark red",
+    "ember",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "warlocks",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Fallen elf warlock who scratches names on bones and burns them to curse their owners",
+   "wears": "Torn dark green dress, bone charms",
+   "colours": [
+    "dark green",
+    "bone",
+    "ember"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "demon brutes",
+   "sex": "man",
+   "people": "demon",
+   "body": "bear",
+   "enemy": "Skull-masked brute shaman whose slapping palms leave blazing handprints on his victims",
+   "wears": "Beast-skull mask, feathered shoulder hide, loincloth",
+   "colours": [
+    "bone",
+    "crimson",
+    "black"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "succubi and incubi",
+   "sex": "woman",
+   "people": "succubus",
+   "body": "voluptuous",
+   "enemy": "Black-lipped succubus who flicks burning red wax that seals smouldering curse marks onto skin",
+   "wears": "Black lace bodice, thigh straps, long gloves, brass seal on a chain",
+   "colours": [
+    "black",
+    "wax red",
+    "brass"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "noble demons",
+   "sex": "man",
+   "people": "demon",
+   "body": "lean",
+   "enemy": "Gaunt demon count who snuffs black candles, each one blighting the fighter it stands for",
+   "wears": "Candle-studded horns, open black velvet robe",
+   "colours": [
+    "obsidian",
+    "wax white",
+    "purple"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "winged demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "curvy",
+   "enemy": "Three-eyed oracle whose wings bear burning eyes that brand everyone they look upon",
+   "wears": "Brass brow band, draped ash-grey loincloth, breastband",
+   "colours": [
+    "ash grey",
+    "fire yellow",
+    "brass"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "demon brutes",
+   "sex": "man",
+   "people": "demon",
+   "body": "hunk",
+   "enemy": "Horned swineherd who looses a smoking, iron-tusked hell boar from its chain",
+   "wears": "Leather harness, rough breeches, chain-wrapped arm",
+   "colours": [
+    "brick red",
+    "charcoal",
+    "iron"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "winged demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "slender",
+   "enemy": "Sky huntress who flies among ember-feathered vultures and points out their prey",
+   "wears": "Feathered collar, leather bikini, falconry glove",
+   "colours": [
+    "ember",
+    "black",
+    "tan"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "imps and fiends",
+   "sex": "man",
+   "people": "imp",
+   "body": "lean",
+   "enemy": "Bossy little imp who tugs a huge three-horned lizard about by its nose ring",
+   "wears": "Wide-brimmed hat, goad belt, patched trousers",
+   "colours": [
+    "scarlet",
+    "olive",
+    "brass"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "succubi and incubi",
+   "sex": "woman",
+   "people": "succubus",
+   "body": "curvy",
+   "enemy": "Bronze-skinned charmer whose great black python slides from her shoulders to crush fighters",
+   "wears": "Snakeskin bandeau, low gold hip scarf",
+   "colours": [
+    "bronze",
+    "black",
+    "gold"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "noble demons",
+   "sex": "man",
+   "people": "demon",
+   "body": "mature",
+   "enemy": "Master of the royal menagerie who sets a giant fire-maned lion on intruders",
+   "wears": "Crimson brocade coat, black breeches, coiled whip",
+   "colours": [
+    "crimson",
+    "fire yellow",
+    "obsidian"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "demon brutes",
+   "sex": "woman",
+   "people": "demon",
+   "body": "thick",
+   "enemy": "Mighty pit keeper who hauls a wagon-sized horned scorpion into battle by chain",
+   "wears": "Scorpion-shell pauldrons, strapped top, hide skirt",
+   "colours": [
+    "obsidian",
+    "ash grey",
+    "amber"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "demon brutes",
+   "sex": "man",
+   "people": "demon",
+   "body": "hunk",
+   "enemy": "Shaven-headed brawler with horn-plated knuckles who breathes embers to seal his wounds",
+   "wears": "Loose black trousers, red hand wraps",
+   "colours": [
+    "crimson",
+    "black",
+    "bone"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "winged demons",
+   "sex": "woman",
+   "people": "demon",
+   "body": "athletic",
+   "enemy": "Nimble talon-footed fighter who launches flurries of kicks from quick wingbeats",
+   "wears": "Wrapped chest bindings, split short trousers",
+   "colours": [
+    "teal",
+    "ash grey",
+    "brass"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "succubi and incubi",
+   "sex": "man",
+   "people": "incubus",
+   "body": "bara",
+   "enemy": "Oiled incubus wrestler who locks fighters in close holds and drinks their strength",
+   "wears": "Brief leather wrestling trunks, gold armlets",
+   "colours": [
+    "dusky purple",
+    "gold",
+    "black"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "imps and fiends",
+   "sex": "woman",
+   "people": "imp",
+   "body": "athletic",
+   "enemy": "Tough old imp who springs off walls of muscle and jabs nerves with stiff fingers",
+   "wears": "Belted grey tunic, wrapped shins, topknot",
+   "colours": [
+    "brick red",
+    "ash grey",
+    "white"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "winged demons",
+   "sex": "man",
+   "people": "demon",
+   "body": "mature",
+   "enemy": "White-bearded, tattered-winged grandmaster whose calm open palms strike like bursting furnaces",
+   "wears": "Ember prayer beads, bare chest, ash-grey sash trousers",
+   "colours": [
+    "ash grey",
+    "ember",
+    "white"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "succubi and incubi",
+   "sex": "woman",
+   "people": "succubus",
+   "body": "athletic",
+   "enemy": "Undefeated succubus fighter whose spinning heel kicks steal life with every hit",
+   "wears": "Crimson strapped leotard, brass heel guards",
+   "colours": [
+    "crimson",
+    "brass",
+    "obsidian"
+   ]
+  }
+ ],
+ "read": true
+}

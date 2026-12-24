@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "An orc cellar-raider who shoves a nail-spiked ale barrel before him and punches over it.",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Olive skin, square jaw, short thick tusks, flattened nose, black mohawk, amber eyes, foam-flecked stubble, a red war-paint bar across both cheeks.",
+  "expression": "stubborn glare",
+  "clothes": "Barrel-hoop iron bands around both forearms, wide leather belt with a wooden tankard, short rust-brown hide kilt, bare chest, hide boots.",
+  "weapon": "Big nail-spiked ale barrel, iron-banded fist",
+  "colours": [
+   "olive",
+   "oak brown",
+   "rust"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "A stout goblin who crouches behind a huge pot lid and stabs at knees.",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "thick",
+  "look": "Small, moss-green skin, round weathered face, broad hooked nose, one snaggle fang, yellow eyes, frizzy black hair poking out sideways.",
+  "expression": "wary squint",
+  "clothes": "Upturned copper cooking pot as a helmet, knee-length quilted tunic of brown and soot-black rags, cord belt, bare feet.",
+  "weapon": "Huge copper pot lid, long iron roasting spit",
+  "colours": [
+   "moss green",
+   "copper",
+   "soot black"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "An ogre wagon-puller who shelters the whole line behind a wagon bed held as a shield.",
+  "member": "ogres",
+  "sex": "man",
+  "people": "ogre",
+  "body": "musclegut",
+  "look": "Huge, grey-green hide, bald blunt head, heavy brow, small dark eyes, wide lower tusks, old strap calluses across the shoulders.",
+  "expression": "dull, patient scowl",
+  "clothes": "Thick brown leather hauling harness with rusty iron rings across a bare chest and belly, patched weathered canvas loincloth, rope-wrapped shins.",
+  "weapon": "Wooden wagon bed as shield, bare fist",
+  "colours": [
+   "grey green",
+   "weathered brown",
+   "rust"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "An orc bodyguard with a tower shield of riveted breastplates and a short stabbing spear.",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "voluptuous",
+  "look": "Tall, deep olive skin, strong handsome face, neat small tusks, black hair in one tight crown braid, grey eyes, scarred chin.",
+  "expression": "cold, level stare",
+  "clothes": "Fitted bodice of riveted scrap plate, iron tassets over bare thighs, broad red sash, iron greaves, one mail sleeve.",
+  "weapon": "Tower shield of riveted breastplates, short stabbing spear",
+  "colours": [
+   "iron grey",
+   "red",
+   "olive"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "An orc road lord who bars the highway behind a stone milepost and swings a mace.",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Towering, dark olive skin, heavy handsome face, long brass-capped tusks, full black beard in three plaits, shaved scalp, pale yellow eyes.",
+  "expression": "haughty, unmoved frown",
+  "clothes": "Broad collar of strung brass coins over a bare chest, dusty red travelling cloak, fat toll purses on a wide belt, black hide kilt, iron-shod boots.",
+  "weapon": "Uprooted carved stone milepost as shield, brass-headed mace",
+  "colours": [
+   "stone grey",
+   "brass",
+   "dusty red"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "A towering ogress gatekeeper who fights with two iron-bound gate leaves as crushing shields.",
+  "member": "ogres",
+  "sex": "woman",
+  "people": "ogre",
+  "body": "thick",
+  "look": "Gigantic, slate-green skin, broad strong-boned face, two upward tusks, thick grey-brown hair in a heavy knot, deep-set orange eyes.",
+  "expression": "grim, looming scowl",
+  "clothes": "Oak-brown hide wrap dress cut off at the thigh, girdle of heavy gate chain, broad iron collar, iron bracers, bare feet.",
+  "weapon": "Two iron-bound oak gate leaves, one per arm",
+  "colours": [
+   "slate green",
+   "oak brown",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "who": "An orc woodcutter who fells people with slow overhead chops of a long felling axe.",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "musclegut",
+  "look": "Light olive skin, wide ruddy face, bushy brown sideburns, chipped tusks, brown eyes, wood chips caught in his hairy chest.",
+  "expression": "heavy-lidded, sullen look",
+  "clothes": "Leather braces over a bare chest and round belly, bark-stained brown hide trousers, bone-buckled belt, stout laced boots.",
+  "weapon": "Long-handled felling axe with a broad iron head",
+  "colours": [
+   "olive",
+   "bark brown",
+   "bone"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "who": "A goblin forge striker who heaves a huge sledgehammer in slow, toppling swings.",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "athletic",
+  "look": "Small, yellow-green skin, wiry strong arms, sharp sooty face, pointed chin, singed orange hair in a stubby tail, small burn scars.",
+  "expression": "teeth gritted with effort",
+  "clothes": "Scorched charcoal leather apron over a sleeveless grey rag shirt, short breeches, oversized leather forge gloves, wooden clogs.",
+  "weapon": "Iron sledgehammer as big as herself",
+  "colours": [
+   "yellow green",
+   "charcoal",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "who": "A shaggy hill ogre who sweeps whole ranks aside with a stone-studded tree trunk.",
+  "member": "ogres",
+  "sex": "man",
+  "people": "ogre",
+  "body": "bear",
+  "look": "Huge, dull green skin under shaggy dark brown body hair, matted mane and beard, broken left tusk, tiny black eyes.",
+  "expression": "open-mouthed bellow",
+  "clothes": "Dark bearskin loincloth held by a belt of bone toggles, strips of the same fur tied around his forearms.",
+  "weapon": "Tree trunk studded with sharp grey stones",
+  "colours": [
+   "dull green",
+   "dark brown",
+   "stone grey"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "who": "An orc butcher who splits shields with a giant two-handed cleaver.",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Warm olive skin, full lips, short sharp tusks, auburn hair pinned up with a bone skewer, green eyes, notched ear.",
+  "expression": "bored, appraising look",
+  "clothes": "Cream butcher's apron stained dark red, brown leather halter beneath it, short leather breeches, bare arms and thighs, wooden-soled boots.",
+  "weapon": "Giant two-handed cleaver forged from a plough blade",
+  "colours": [
+   "olive",
+   "dark red",
+   "cream"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "who": "An orc duelling champion who ends fights with one swing of an enormous notched sword.",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "hunk",
+  "look": "Tall, deep olive skin, chiselled face, long black topknot, clean ivory tusks, ice-grey eyes, one straight scar down the breastbone.",
+  "expression": "calm, contemptuous stare",
+  "clothes": "Broad belt hung with polished trophy buckles, single steel plate arm and shoulder, long red loincloth, bare chest, steel greaves.",
+  "weapon": "Enormous notched two-handed sword",
+  "colours": [
+   "red",
+   "steel",
+   "deep olive"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "who": "An ogress quarry queen who breaks fortress walls with a boulder-headed hammer.",
+  "member": "ogres",
+  "sex": "woman",
+  "people": "ogre",
+  "body": "voluptuous",
+  "look": "Gigantic, pale green skin dusted with stone, broad regal face, blunt tusks, long ochre-dyed dreadlocks, slate-grey eyes, cracked-stone tattoos.",
+  "expression": "proud, crushing glower",
+  "clothes": "Wide laced hide corset, necklace of flat grey stone slabs, short ochre fur skirt, leather wraps on hands and feet.",
+  "weapon": "Tree-thick hammer with a whole boulder for a head",
+  "colours": [
+   "stone grey",
+   "ochre",
+   "pale green"
+  ]
+ },
+ {
+  "id": "rogue-normal-a",
+  "who": "A goblin cutpurse who slashes hamstrings with two rusty shivs, then scurries off.",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "lean",
+  "look": "Small, moss-green skin, narrow weathered face, long crooked nose, darting yellow eyes, scruffy chin whiskers, one torn ear.",
+  "expression": "shifty sidelong glance",
+  "clothes": "Patched brown hood, sleeveless vest covered in bulging pockets, ragged mud-brown breeches, foot wraps, cut purses dangling from the belt.",
+  "weapon": "Two rusty iron shivs with rag grips",
+  "colours": [
+   "moss green",
+   "rust",
+   "mud brown"
+  ]
+ },
+ {
+  "id": "rogue-normal-b",
+  "who": "A sooty goblin burglar who drops on foes from above with a hooked knife.",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "slender",
+  "look": "Small, sage-green skin smeared with soot, sharp cheekbones, button nose, pale eyes in black smudges, cropped spiky dark hair.",
+  "expression": "wide-eyed, intent stare",
+  "clothes": "Soot-black cloth wraps from chest to thigh, brick-red neckerchief, coil of rope across the body, leather knee pads, bare toes.",
+  "weapon": "Short hooked knife",
+  "colours": [
+   "soot black",
+   "sage green",
+   "brick red"
+  ]
+ },
+ {
+  "id": "rogue-elite-a",
+  "who": "A mud-blackened orc stalker who rushes out of the dark with two harvest sickles.",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "lean",
+  "look": "Olive skin almost hidden under cracked black mud, gaunt handsome face, slim tusks, shaved head, bone-white eyes, sinewy frame.",
+  "expression": "silent, fixed stare",
+  "clothes": "Dark hide loincloth, black leather bracers muffled with cloth strips, soft hide foot wraps, thin cord with one bone bead.",
+  "weapon": "Two harvest sickles with bone handles",
+  "colours": [
+   "mud black",
+   "olive",
+   "bone white"
+  ]
+ },
+ {
+  "id": "rogue-elite-b",
+  "who": "A goblin button thief who snips armour straps and tendons with long tailor's shears.",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "curvy",
+  "look": "Small, leaf-green skin, mature pointed face, beaky nose, plum-coloured hair in two coiled buns, copper eyes, a mole beside the mouth.",
+  "expression": "sly, greedy smirk",
+  "clothes": "Long plum coat covered all over in mismatched brass buttons, brown laced waistcoat, knee breeches, striped stockings, pointed shoes.",
+  "weapon": "Long steel tailor's shears",
+  "colours": [
+   "brass",
+   "plum",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "rogue-boss-a",
+  "who": "A goblin king of thieves who fences nimbly with a rapier and parrying dagger.",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "slender",
+  "look": "Small, olive-green skin, sharp elegant face, thin waxed black moustache, slicked-back hair, gold fang, gold ring in each ear.",
+  "expression": "one eyebrow raised, disdainful",
+  "clothes": "Faded crimson nobleman's coat far too large, sleeves rolled, gold embroidery, yellowed lace collar, tight dark breeches, bare feet.",
+  "weapon": "Gold-hilted rapier and parrying dagger",
+  "colours": [
+   "faded crimson",
+   "gold",
+   "olive"
+  ]
+ },
+ {
+  "id": "rogue-boss-b",
+  "who": "An orc slayer of chieftains who strikes in blinding flurries with two curved bone knives.",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "slender",
+  "look": "Dark olive skin, striking narrow face, fine tusks, straight black hair to the waist, crimson eyes, red handprint painted across her throat.",
+  "expression": "icy, unblinking gaze",
+  "clothes": "Black strapped leather bodice, split black loincloth with blood-red lining, half cloak on one shoulder, thigh-high wrapped boots.",
+  "weapon": "Two long curved bone knives",
+  "colours": [
+   "black",
+   "bone",
+   "blood red"
+  ]
+ },
+ {
+  "id": "berserker-normal-a",
+  "who": "A stone-dusted orc quarryman who charges in whirling a boulder in a rope net.",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "hunk",
+  "look": "Olive skin powdered pale with stone dust, sweat streaks down the chest, shaved head, thick black eyebrows, jutting tusks, bloodshot brown eyes.",
+  "expression": "roaring with effort",
+  "clothes": "Short patched leather loin apron on a rope belt, bare chest, back and thighs, rag-wrapped palms, bare dusty feet.",
+  "weapon": "Jagged boulder in a knotted rope net",
+  "colours": [
+   "olive",
+   "chalk grey",
+   "leather brown"
+  ]
+ },
+ {
+  "id": "berserker-normal-b",
+  "who": "A war-painted orc who leaps headlong into the line swinging a nail-spiked club.",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Olive skin, white skull-like paint over the face, short tusks, rust-red hair in a high wild ponytail, hazel eyes, freckled shoulders.",
+  "expression": "snarling war cry",
+  "clothes": "Narrow white fur chest band, short rust-brown fur loincloth, fur anklets, white paint stripes on bare belly and thighs.",
+  "weapon": "Wooden club bristling with rusty nails",
+  "colours": [
+   "olive",
+   "white",
+   "rust"
+  ]
+ },
+ {
+  "id": "berserker-elite-a",
+  "who": "A mushroom-maddened goblin who spins wildly with a cleaver wider than his head.",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "musclegut",
+  "look": "Small and round, lime-green skin with red blotches, bulbous nose, grizzled white stubble, huge swirling pupils, tongue lolling out.",
+  "expression": "crazed, frothing howl",
+  "clothes": "Big red white-spotted mushroom cap worn as a hat, sagging dirty-white cloth loincloth, string of dried mushrooms across the chest.",
+  "weapon": "Rusty cleaver wider than his head",
+  "colours": [
+   "toadstool red",
+   "lime green",
+   "white"
+  ]
+ },
+ {
+  "id": "berserker-elite-b",
+  "who": "A frenzied orc reaper who spins through the ranks with a looted harvest scythe.",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "athletic",
+  "look": "Deep green skin, hard beautiful face, one broken tusk, loose wheat-blonde hair whipping round her, bright blue eyes, red paint from eyes to jaw.",
+  "expression": "seething, bared teeth",
+  "clothes": "Narrow red cloth chest band, short loincloth of plaited straw and hide, straw-braid armbands, red cords wound up the calves, bare feet.",
+  "weapon": "Long harvest scythe with a straightened iron blade",
+  "colours": [
+   "wheat yellow",
+   "deep green",
+   "red"
+  ]
+ },
+ {
+  "id": "berserker-boss-a",
+  "who": "A scar-covered orc warlord who hews in a frenzy with a double-headed axe.",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Enormous, dark olive skin crossed with pale scars, brutal handsome face, great curved tusks, iron-grey mane, one blind white eye.",
+  "expression": "roaring fury",
+  "clothes": "Wide belt with an iron skull buckle, narrow crimson loincloth, thick iron armbands, bare chest and legs, bare feet.",
+  "weapon": "Massive double-headed iron axe",
+  "colours": [
+   "dark olive",
+   "crimson",
+   "iron"
+  ]
+ },
+ {
+  "id": "berserker-boss-b",
+  "who": "A goblin fury who leaps face-high and tears at foes with two meat hooks.",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "athletic",
+  "look": "Small, acid-green skin, taut wiry muscle, hard hatchet face, rows of needle teeth, scarlet eyes, three claw scars over the nose.",
+  "expression": "feral, hissing snarl",
+  "clothes": "Brown hide wrap from chest to upper thigh studded with bone, towering crest of scarlet feathers, bone-ringed ankles.",
+  "weapon": "Two iron meat hooks with bone crossgrips",
+  "colours": [
+   "acid green",
+   "bone",
+   "scarlet"
+  ]
+ },
+ {
+  "id": "shooter-normal-a",
+  "who": "A goblin skirmisher who looses crooked arrows from a shortbow as fast as he can.",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "lean",
+  "look": "Small, moss-green skin, long bony face, drooping nose, gap teeth, dull yellow eyes, wispy grey-brown hair under the cap.",
+  "expression": "frantic, tongue between teeth",
+  "clothes": "Brown leather cap with ear flaps, ragged dull-yellow tunic, rope belt, overstuffed quiver on the back, one shoe.",
+  "weapon": "Rough shortbow and crooked arrows",
+  "colours": [
+   "moss green",
+   "leather brown",
+   "dull yellow"
+  ]
+ },
+ {
+  "id": "shooter-normal-b",
+  "who": "An orc deer hunter who shoots steadily with a horn bow while pacing sideways.",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "slender",
+  "look": "Light olive skin, long graceful face, tiny tusks, chestnut hair in a loose side braid, dark brown eyes, white dots across the brow.",
+  "expression": "quiet, focused gaze",
+  "clothes": "Tan deerskin halter, bare midriff, tight hide leggings laced up the sides, antler-tine necklace, slim hip quiver, soft moccasins.",
+  "weapon": "Recurved horn bow with white-fletched arrows",
+  "colours": [
+   "tan",
+   "olive",
+   "antler white"
+  ]
+ },
+ {
+  "id": "shooter-elite-a",
+  "who": "A goblin tinkerer who cranks streams of bolts from a rattling repeating crossbow.",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "slender",
+  "look": "Small, pale green skin spotted with oil, thin clever face, huge ears, tufts of white hair at the temples, magnified eyes.",
+  "expression": "twitchy, manic concentration",
+  "clothes": "Round brass goggles, oil-black canvas overalls over bare shoulders, leather tool belt with brass wrenches, bolts tucked behind one ear.",
+  "weapon": "Scrap-built repeating crossbow with brass crank and hopper",
+  "colours": [
+   "brass",
+   "oil black",
+   "pale green"
+  ]
+ },
+ {
+  "id": "shooter-elite-b",
+  "who": "An orc slinger who whips river stones from a braided sling, one after another.",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Smooth olive skin, bold pretty face, small tusks, thick black hair in two long plaits, violet eyes, white pebble studs along both ears.",
+  "expression": "cocky half-lidded stare",
+  "clothes": "Blue-grey laced hide halter, bare midriff, short split hide skirt, bulging stone pouch at each hip, leather throwing cuff, ankle-strapped sandals.",
+  "weapon": "Long braided leather sling and smooth river stones",
+  "colours": [
+   "river blue",
+   "olive",
+   "pebble white"
+  ]
+ },
+ {
+  "id": "shooter-boss-a",
+  "who": "An orc poacher king who shoots three arrows at once from a huge yew bow.",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "hunk",
+  "look": "Tall, woodland-olive skin, rugged handsome face, short russet beard, medium tusks, green eyes, leaf-green paint stripe down the nose.",
+  "expression": "narrow-eyed, taking aim",
+  "clothes": "Forest-green hood crowned with stag antlers, open russet fur vest over a bare chest, fitted hide trousers, bone-plated bracer.",
+  "weapon": "Huge yew longbow with three arrows nocked",
+  "colours": [
+   "forest green",
+   "russet",
+   "bone"
+  ]
+ },
+ {
+  "id": "shooter-boss-b",
+  "who": "A goblin gang boss who sprays iron nails from a small crossbow in each hand.",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "thick",
+  "look": "Small and wide, olive-green skin, jowly hard face, heavy painted eyelids, gold nose ring, dirty-blonde curls piled high, wart on chin.",
+  "expression": "sour, imperious sneer",
+  "clothes": "Moth-eaten dirty-white fur coat down to the shins, heavy gold chains, dark laced dress, high black boots.",
+  "weapon": "Two small gilded crossbows loaded with iron nails",
+  "colours": [
+   "gold",
+   "dirty white",
+   "olive green"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "An ogre fisherman who flings stone-weighted nets and rusty boat anchors from the front rank.",
+  "member": "ogres",
+  "sex": "man",
+  "people": "ogre",
+  "body": "musclegut",
+  "look": "Huge, river-green wet skin, wide frog-like mouth, stubby tusks, long stringy moustache, watery blue eyes, small barnacles on the shoulders.",
+  "expression": "slack-jawed glower",
+  "clothes": "Stone-weighted net slung over one shoulder, thick rope belt, cream sailcloth loincloth, bare chest and belly, bare feet.",
+  "weapon": "Rusty boat anchor on rope, stone-weighted net",
+  "colours": [
+   "river green",
+   "rust",
+   "sailcloth cream"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "A furious goblin cook who flings kitchen knives, forks and skillets at everyone.",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "curvy",
+  "look": "Small, leaf-green skin flushed at the cheeks, middle-aged sharp face, upturned nose, bristling eyebrows, curly brown hair escaping her scarf.",
+  "expression": "red-faced shouting",
+  "clothes": "Tomato-red headscarf, grease-yellow apron over a brown short-sleeved dress, wide belt stuffed with knives and forks, clogs.",
+  "weapon": "Kitchen knives, long forks and an iron skillet",
+  "colours": [
+   "tomato red",
+   "grease yellow",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "An orc boar hunter who hurls heavy barbed javelins from the front rank.",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "hunk",
+  "look": "Olive skin, lean-cheeked handsome face, long straight tusks, stiff black hair cropped like a boar's crest, brown eyes, gored-thigh scar.",
+  "expression": "steady, predatory stare",
+  "clothes": "Necklace of ivory boar tusks on a bare chest, short bristled black boarhide kilt, javelin quiver on the back, hide shin guards.",
+  "weapon": "Heavy barbed iron javelins",
+  "colours": [
+   "bristle black",
+   "ivory",
+   "olive"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "An orc axe-thrower who sends spinning hatchets out two at a time without stopping.",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "athletic",
+  "look": "Yellow-green skin, toned arms, lively angular face, small tusks, copper hair shaved on one side, ring through her brow, golden eyes.",
+  "expression": "fierce, exhilarated shout",
+  "clothes": "Two crossed belts of hatchets over a rust-brown leather bandeau, bare midriff, short skirt of steel scrap plates, strapped sandals.",
+  "weapon": "Pairs of small steel throwing hatchets",
+  "colours": [
+   "rust",
+   "steel",
+   "yellow green"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "A colossal ogre siege-breaker who hurls whole millstones over walls and through ranks.",
+  "member": "ogres",
+  "sex": "man",
+  "people": "ogre",
+  "body": "bear",
+  "look": "Colossal, dark green skin, hairy barrel body, granite-grey beard to the belly, cracked yellow tusks, sunken red eyes, dented brow.",
+  "expression": "slow, thunderous scowl",
+  "clothes": "Broken castle-gate chains draped across a bare hairy chest, layered grey hide kilt, old iron bands on the forearms.",
+  "weapon": "Granite millstones, one raised, one on his back",
+  "colours": [
+   "granite grey",
+   "dark green",
+   "old iron"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "A marsh chieftainess who casts chained harpoons and hauls the speared toward her.",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "voluptuous",
+  "look": "Tall, teal-tinged olive skin, wide-cheeked regal face, polished tusks, wet black hair in ropes, pale turquoise eyes, white scale tattoos.",
+  "expression": "commanding, hungry stare",
+  "clothes": "Glossy teal eelskin wrap top, low-slung reed skirt open over one thigh, spiked fishbone crown, bone bangles.",
+  "weapon": "Barbed iron harpoon on a long rusty chain",
+  "colours": [
+   "marsh teal",
+   "bone",
+   "rust"
+  ]
+ },
+ {
+  "id": "alchemist-normal-a",
+  "who": "A goblin gas-catcher who lobs clay pots that burst into stinking swamp fumes.",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "slender",
+  "look": "Small, blotchy moss-green skin, long pinched face, stained teeth, streaming red-rimmed eyes, a few greasy strands of black hair.",
+  "expression": "queasy grimace",
+  "clothes": "Wooden peg on the nose, sickly-yellow waxed smock to the knee, bandolier hung with clay-red pots, tall wading boots.",
+  "weapon": "Stoppered clay pots leaking yellow gas",
+  "colours": [
+   "sickly yellow",
+   "clay red",
+   "moss green"
+  ]
+ },
+ {
+  "id": "alchemist-normal-b",
+  "who": "A goblin mushroom gatherer who tosses fat puffballs that choke whole groups with spores.",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "thick",
+  "look": "Small and plump, sage-green skin, creased apple-cheeked face, potato nose, grey hair in a low bun, violet spore-stained fingers.",
+  "expression": "deceptively mild look",
+  "clothes": "Wide straw hat ringed with dried mushrooms, patched violet and beige dress, foraging basket on one arm, muddy hide shoes.",
+  "weapon": "Fat beige puffballs puffing violet spores",
+  "colours": [
+   "mushroom beige",
+   "violet",
+   "sage green"
+  ]
+ },
+ {
+  "id": "alchemist-elite-a",
+  "who": "An orc brewer who sprays scalding moonshine through a hose from his back-mounted still.",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "musclegut",
+  "look": "Olive skin shiny with sweat, broad flushed face, red nose, thick amber beard, blunt tusks, bleary eyes, scald marks on forearms.",
+  "expression": "bleary, belligerent scowl",
+  "clothes": "Harness carrying a steaming copper still on his back, short brown leather apron over a bare chest, loose breeches, leather mitts.",
+  "weapon": "Leather hose with a copper nozzle, spraying hot liquor",
+  "colours": [
+   "copper",
+   "amber",
+   "olive"
+  ]
+ },
+ {
+  "id": "alchemist-elite-b",
+  "who": "An orc war-paint maker who hurls clay bowls of caustic red pigment that blisters skin.",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Cool olive skin, heart-shaped face, slim tusks, sleek black bob, dark brown eyes, forearms stained crimson, three neat red stripes down her chin.",
+  "expression": "languid, dangerous stare",
+  "clothes": "Paint-spattered cream hide halter, low hide skirt slit over one thigh, belt of pigment pouches and bone brushes, one long leather glove.",
+  "weapon": "Clay bowls of smoking crimson pigment",
+  "colours": [
+   "crimson",
+   "cream",
+   "olive"
+  ]
+ },
+ {
+  "id": "alchemist-boss-a",
+  "who": "A goblin powder baron who hurls kegs of black powder on hissing short fuses.",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "musclegut",
+  "look": "Small and stout, dark green skin peppered with powder burns, bullish face, huge forked orange beard smoking at the tips, no eyebrows.",
+  "expression": "wicked, gap-toothed grin",
+  "clothes": "Singed burgundy velvet waistcoat straining over a bare belly, sash of coiled fuse cord, black breeches, tall polished boots.",
+  "weapon": "Small black-powder kegs with sparking fuses",
+  "colours": [
+   "powder black",
+   "orange",
+   "burgundy"
+  ]
+ },
+ {
+  "id": "alchemist-boss-b",
+  "who": "An orc poison matron who uncorks long-necked gourds and floods the field with toxic brews.",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "voluptuous",
+  "look": "Tall, greyed olive skin, mature beautiful face, ivory tusks, long silver-streaked dark hair, glowing green eyes, purple-stained lips.",
+  "expression": "serene, pitiless look",
+  "clothes": "Plunging aubergine gown of thin hide, slit to the hip, girdle hung with gourds, collar of small bones, bare shoulders.",
+  "weapon": "Long-necked gourds pouring glowing green poison",
+  "colours": [
+   "aubergine",
+   "toxic green",
+   "bone"
+  ]
+ },
+ {
+  "id": "artillerist-normal-a",
+  "who": "A pot-bellied goblin who blasts broken crockery and bones from a stovepipe cannon on a wheelbarrow.",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "musclegut",
+  "look": "Small, swamp-green skin, broad sooty face, squashed nose, blackened side whiskers, one long lower fang, bulging yellow eyes, thick hairy forearms.",
+  "expression": "flinching, teeth clenched",
+  "clothes": "Dented iron colander as a helmet, tight mustard rag vest open over a bare belly, scorched brown breeches, mismatched boots.",
+  "weapon": "Stovepipe cannon on a wheelbarrow, burning taper",
+  "colours": [
+   "soot black",
+   "swamp green",
+   "mustard"
+  ]
+ },
+ {
+  "id": "artillerist-normal-b",
+  "who": "A goblin who cranks a tripod ballista that looses a wide sheaf of bolts.",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "athletic",
+  "look": "Small, bright green skin, sinewy forearms, foxy sharp face, long thin nose, freckles, black braid, one eye squeezed shut to aim.",
+  "expression": "determined one-eyed squint",
+  "clothes": "Oversized iron-grey helmet slipping over the brow, brown tunic with rolled sleeves, belted waist, patched leggings, fingerless gloves.",
+  "weapon": "Timber tripod ballista loaded with many bolts",
+  "colours": [
+   "timber brown",
+   "iron grey",
+   "bright green"
+  ]
+ },
+ {
+  "id": "artillerist-elite-a",
+  "who": "A goblin bell thief who rains hot scrap from a mortar made of a church bell.",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "lean",
+  "look": "Small, grey-green skin, hollow-cheeked old face, hooked nose, bald spotted crown with a fringe of white hair, bulging pale eyes.",
+  "expression": "cringing, one eye shut",
+  "clothes": "Faded white choir robe with scorched hem, thick bell-rope belt with tassel, big rag plugs in both ears, sandals.",
+  "weapon": "Upturned bronze church bell mortar full of glowing scrap",
+  "colours": [
+   "verdigris",
+   "bronze",
+   "faded white"
+  ]
+ },
+ {
+  "id": "artillerist-elite-b",
+  "who": "An orc hornet-keeper who slings buzzing nests over the whole squad with a huge staff-sling.",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "thick",
+  "look": "Olive skin dotted with old sting welts, strong round face, wide tusks, honey-brown hair in a thick coiled braid, dark amber eyes.",
+  "expression": "gruff, chin-up challenge",
+  "clothes": "Wide straw hat with netting thrown back, laced honey-yellow hide bodice, short brown leather skirt, elbow-length gloves, tall boots.",
+  "weapon": "Man-high staff-sling loaded with a papery hornet nest",
+  "colours": [
+   "honey yellow",
+   "brown",
+   "olive"
+  ]
+ },
+ {
+  "id": "artillerist-boss-a",
+  "who": "An orc siege warlord who touches off a huge boar-mouthed bombard on wooden skids.",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "musclegut",
+  "look": "Huge, olive skin, heavy commanding face, iron-tipped tusks, grand black moustache and side whiskers, red paint around both eyes.",
+  "expression": "bellowing an order",
+  "clothes": "Faded blue general's coat with tarnished epaulettes, open over a bare chest and belly, wide iron belt, red breeches, black boots.",
+  "weapon": "Boar-mouthed iron bombard on skids, smoking linstock",
+  "colours": [
+   "faded blue",
+   "iron black",
+   "red"
+  ]
+ },
+ {
+  "id": "artillerist-boss-b",
+  "who": "A goblin siege-mistress who works a rickety catapult that scatters burning tar pots.",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "curvy",
+  "look": "Small, mustard-green skin, sharp lined face, jutting chin, black eyepatch, one orange eye, thick black hair in a tarred pigtail.",
+  "expression": "shrill, triumphant yell",
+  "clothes": "Tar-stained black captain's jacket with mustard cuffs, broad hat with a flame-orange plume, striped trousers, buckled shoes.",
+  "weapon": "Small rickety catapult loaded with burning tar pots",
+  "colours": [
+   "tar black",
+   "flame orange",
+   "mustard"
+  ]
+ },
+ {
+  "id": "hexer-normal-a",
+  "who": "Goblin jinxer who shakes a chicken-foot rattle to make foes fumble and trip",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "slender",
+  "look": "Moss green skin, narrow weathered face, long hooked nose, yellow eyes, sparse black hair tied in three stiff tufts, white dots across his cheeks",
+  "expression": "spiteful squint",
+  "clothes": "Short cape of dirty white chicken feathers and rags, bone nose ring, brown hide loincloth, string anklets",
+  "weapon": "Rattle of dried chicken feet on a stick",
+  "colours": [
+   "dirty white",
+   "moss green",
+   "yellow"
+  ]
+ },
+ {
+  "id": "hexer-normal-b",
+  "who": "A goblin snail-keeper whose giant snail's glowing shell slows foes to a crawl.",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "slender",
+  "look": "Small, pale green skin, sharp middle-aged face, pointed chin, sleepy dark violet eyes, grey-black hair coiled into two spirals, shiny slime trails on her arms.",
+  "expression": "slow, heavy-lidded stare",
+  "clothes": "Damp slate-blue rag shawl pinned with a snail shell, brown wrap tunic, necklace of small striped shells, bare muddy feet.",
+  "weapon": "Giant snail in her arms, spiral shell glowing pink",
+  "colours": [
+   "shell pink",
+   "slate blue",
+   "pale green"
+  ]
+ },
+ {
+  "id": "hexer-elite-a",
+  "who": "Boar-masked orc who blows coils of pipe smoke that sap the strength from fighters",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "lean",
+  "look": "Tall, olive skin, ropy muscle, strong tusked jaw below the mask, glowing pale eyes in its sockets, long loose grey hair, ash-smeared chest",
+  "expression": "heavy-lidded menace",
+  "clothes": "Boar skull mask over the upper face, long fringed grey hide loincloth, bone armbands, tobacco pouch on a thin belt",
+  "weapon": "Long bone pipe pouring thick grey smoke",
+  "colours": [
+   "smoke grey",
+   "bone",
+   "olive"
+  ]
+ },
+ {
+  "id": "hexer-elite-b",
+  "who": "One-eyed orc seer whose single glowing stare turns arms and legs to lead",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "slender",
+  "look": "Dark olive skin, elegant high-cheeked face, small tusks, one blazing pale gold eye, the other scarred shut, straight white hair to her waist",
+  "expression": "unblinking, merciless stare",
+  "clothes": "Sheer dark shawl painted with white and gold eyes, bone headband, thin hide chest wrap, low hide hip wrap, bare feet",
+  "weapon": "Glowing golden eye casting a pale beam",
+  "colours": [
+   "pale gold",
+   "dark olive",
+   "white"
+  ]
+ },
+ {
+  "id": "hexer-boss-a",
+  "who": "Ancient goblin hex-lord whose cracked handbell makes armour crumble and courage fail",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "lean",
+  "look": "Very old, grey green wrinkled skin, sunken cheeks, huge drooping ears, milky silver eyes, wispy white beard reaching his belt",
+  "expression": "withering contempt",
+  "clothes": "Trailing tattered robe of dusty purple, tall crown made of tarnished silver keys, more keys hanging from a chain belt",
+  "weapon": "Large cracked silver handbell ringing purple waves",
+  "colours": [
+   "tarnished silver",
+   "dusty purple",
+   "grey green"
+  ]
+ },
+ {
+  "id": "hexer-boss-b",
+  "who": "An orc curse queen who roots whole companies by driving glowing stakes through their shadows.",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "voluptuous",
+  "look": "Tall, deep olive skin, full lips, slim ivory tusks, solid black eyes, heavy black hair to the hips, a line of violet paint down her face.",
+  "expression": "languid, regal disdain",
+  "clothes": "Tall crown of bone stakes, black fur stole off the shoulders, dark violet hide corset, long hide skirt open over one thigh, bone armlets.",
+  "weapon": "Bone mallet and long stakes glowing violet",
+  "colours": [
+   "dark violet",
+   "bone",
+   "black"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "Goblin apprentice who sprays wild sparks everywhere from a stolen, splintering wand",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "lean",
+  "look": "Bright green skin, bony adult face, singed eyebrows, wide orange eyes, scorched brown hair standing on end, stubbled chin, soot-ringed nose",
+  "expression": "panicked gritted teeth",
+  "clothes": "Deep blue wizard robe with yellow stars, hacked short at the thigh and singed at the hems, rope belt, bare feet",
+  "weapon": "Splintering wooden wand spitting yellow sparks",
+  "colours": [
+   "deep blue",
+   "bright yellow",
+   "green"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "An orc hail-caller who shakes a hide rattle and batters every foe with jagged hailstones.",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Rain-wet olive skin, round-cheeked handsome face, short tusks, pale grey eyes, thick dark hair blown sideways, white dots painted down both arms.",
+  "expression": "fierce open-mouthed shout",
+  "clothes": "Shaggy grey goatskin shoulder cape, laced leather halter, short rust-brown hide skirt, goatskin leg wraps, string of clear quartz lumps.",
+  "weapon": "Big hide rattle, jagged hailstones whirling around it",
+  "colours": [
+   "hail white",
+   "storm grey",
+   "olive"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "Orc mud-caller who raises both arms to send waves of boiling mud across the field",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "hunk",
+  "look": "Olive skin under cracked clay paint in broad spirals, square jaw, heavy tusks, pale eyes, hair caked into thick clay ropes",
+  "expression": "straining, thunderous scowl",
+  "clothes": "Short reed loincloth on a braided grass belt, dried clay armbands, a flat clay disc hanging on his chest",
+  "weapon": "Rearing wave of steaming, boiling mud",
+  "colours": [
+   "clay brown",
+   "olive",
+   "steam white"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "Goblin thunder-witch who beats a great tin sheet, throwing lightning in every direction",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "athletic",
+  "look": "Grey green skin, angular lined face, broken nose, bright electric blue eyes, white frizzy hair floating upward, branching lightning scars on her neck",
+  "expression": "wild-eyed snarl",
+  "clothes": "Spiky copper-wire headdress, sleeveless black rubbed-leather tunic, oversized leather gauntlets to the elbow, thick-soled boots",
+  "weapon": "Big tin sheet and copper-headed mallet, crackling blue",
+  "colours": [
+   "tin grey",
+   "electric blue",
+   "copper"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "Orc mountain seer whose stamping feet and stone staff bring rockslides onto everyone",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Enormous, grey olive skin with lichen green patches on the shoulders, craggy face, one chipped tusk, ochre eyes, bald, braided grey beard",
+  "expression": "grim, immovable glare",
+  "clothes": "Mantle of overlapping slate scales, bare chest, heavy ochre hide kilt, strings of round stone beads, bare stone-dusted feet",
+  "weapon": "Tall rough stone staff, floating boulders around it",
+  "colours": [
+   "slate grey",
+   "lichen green",
+   "ochre"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "Goblin arch-witch who rolls tides of roaring green fire over whole armies",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "thick",
+  "look": "Dark green skin, broad wrinkled face, jutting chin, one long fang, blazing green eyes, great cloud of black hair streaked white",
+  "expression": "triumphant cackling grin",
+  "clothes": "Huge crooked black hat, patchwork robe of red and black squares with wide sleeves, big bone clasps, pointed boots",
+  "weapon": "Roaring green fire rolling from both hands",
+  "colours": [
+   "fire green",
+   "black",
+   "dark red"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-a",
+  "who": "Orc fire-dancer who chops through the front line with an axe wrapped in flames",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "hunk",
+  "look": "Smooth olive skin, handsome tusked face, copper eyes, black hair shaved at the sides and tied in a topknot, flame-shaped burns on his forearms",
+  "expression": "hot, daring glare",
+  "clothes": "Short charred leather kilt with a scorched hem, copper armbands and ankle rings, bare oiled chest",
+  "weapon": "Long-hafted axe wreathed in orange flames",
+  "colours": [
+   "flame orange",
+   "olive",
+   "copper"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-b",
+  "who": "Goblin scrapper who jabs with a copper pitchfork that crackles with lightning",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "athletic",
+  "look": "Grass green skin, freckled sharp face, notched left ear, pale blue eyes, straw-blonde hair chopped short and bristling with static",
+  "expression": "stubborn bared teeth",
+  "clothes": "Tan straw-padded vest leaking stuffing at the seams, short brown trousers, thick clumsy boots, twine belt",
+  "weapon": "Copper pitchfork crackling with pale blue lightning",
+  "colours": [
+   "copper",
+   "pale blue",
+   "grass green"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-a",
+  "who": "Ice-cave goblin who stabs with a long icicle blade that freezes wounds",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "hunk",
+  "look": "Small and tightly muscled, blue green skin, frost on his brows, chiselled hard face, ice white eyes, short frosted white beard",
+  "expression": "icy, narrow-eyed focus",
+  "clothes": "White hare-fur hood with the hare's ears, white fur loincloth, bare chest, feet and shins wrapped in pale rags",
+  "weapon": "Long clear icicle blade breathing frost",
+  "colours": [
+   "ice blue",
+   "white",
+   "blue green"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-b",
+  "who": "An orc bog-witch who melts through armour with a pitted iron falchion dripping magical acid.",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Mottled olive skin, strong jaw, stained yellow tusks, glowing yellow-green eyes, wet dark brown hair slicked back, muscular shoulders, speckled acid scars on one arm.",
+  "expression": "smouldering, level stare",
+  "clothes": "Warty brown toad-hide bodice with one high shoulder guard, short toad-hide skirt, long waxed gauntlet on the sword arm, muddy thigh boots.",
+  "weapon": "Pitted bog-iron falchion dripping glowing acid",
+  "colours": [
+   "acid yellow",
+   "toad brown",
+   "olive"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-a",
+  "who": "Orc spell-champion who cleaves the front with a greatsword burning in green witchfire",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Huge, dark green skin, scarred brutal handsome face, long bone white mohawk, glowing green eyes, thick upturned tusks, glowing runes down his neck",
+  "expression": "jaw-clenched fury",
+  "clothes": "Blackened iron half plate scratched with glowing runes, one massive pauldron, bare right side of the chest, torn black war kilt",
+  "weapon": "Black greatsword burning with green witchfire",
+  "colours": [
+   "witchfire green",
+   "black",
+   "bone"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "who": "Orc storm queen who whirls two wind-edged sabres through the ranks",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "athletic",
+  "look": "Tall, grey olive skin, fierce beautiful face, small sharp tusks, white eyes, very long silver braids flying in the wind, crimson stripe across her eyes",
+  "expression": "exultant war cry",
+  "clothes": "Bikini armour of grey scrap scales covering chest and hips, long wind-torn crimson sash, iron greaves and bracers",
+  "weapon": "Two curved sabres edged with white howling wind",
+  "colours": [
+   "storm grey",
+   "white",
+   "crimson"
+  ]
+ },
+ {
+  "id": "summoner-normal-a",
+  "who": "Goblin ditch-digger who calls snapping little mud creatures from his slopping bucket",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "musclegut",
+  "look": "Dull green skin, round belly, thick arms, potato-nosed weathered face, small brown eyes, bristly sideburns, mud splashed to the chest",
+  "expression": "grumpy frown",
+  "clothes": "Mud-caked brown waders held up by one strap, bare chest, floppy brown felt hat, wet rag round his neck",
+  "weapon": "Tin bucket spilling toothy little mud creatures",
+  "colours": [
+   "wet brown",
+   "dull green",
+   "tin grey"
+  ]
+ },
+ {
+  "id": "summoner-normal-b",
+  "who": "Goblin marsh guide whose lantern lets out swarms of biting will-o'-wisps",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "slender",
+  "look": "Dark green skin, gaunt sharp face, large reflective blue eyes, thin lips, lank brown hair hanging from the hood, leech-bite marks on her cheeks",
+  "expression": "eerie blank gaze",
+  "clothes": "Hooded cloak of layered brown reeds, dark green wrapped tunic, tall wading boots, coil of marsh rope at the hip",
+  "weapon": "Rusty lantern releasing fanged blue wisps",
+  "colours": [
+   "wisp blue",
+   "reed brown",
+   "dark green"
+  ]
+ },
+ {
+  "id": "summoner-elite-a",
+  "who": "Orc bone-caller who raises a horned bull skull to send ghostly aurochs charging",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Massive chest, olive skin, broad flat-nosed face, brass ring through the nose, thick brown beard, white hoofprints painted over his chest",
+  "expression": "bellowing roar",
+  "clothes": "Shaggy brown oxhide cape, wide belt hung with cattle horns, brown hide loincloth, fur-wrapped shins",
+  "weapon": "Horned bull skull, ghostly white aurochs charging from it",
+  "colours": [
+   "ghost white",
+   "ox brown",
+   "olive"
+  ]
+ },
+ {
+  "id": "summoner-elite-b",
+  "who": "Orc spore-witch who wakes fanged walking toadstools and drives them at her foes",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Light green skin with cream freckles, heart-shaped face, neat little tusks, crimson eyes, wavy dark red hair sprouting tiny mushrooms",
+  "expression": "sly raised eyebrow",
+  "clothes": "Fitted moss green bodice, red toadstool-cap pauldrons with cream spots, short ragged moss skirt, root-laced sandals",
+  "weapon": "Gnarled root switch and fanged walking toadstools",
+  "colours": [
+   "toadstool red",
+   "moss green",
+   "cream"
+  ]
+ },
+ {
+  "id": "summoner-boss-a",
+  "who": "An orc cave-painter elder whose ochre mammoths and stags leap off his painted hide and charge.",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "mature",
+  "look": "Old but powerful, faded green skin, deep lines, long grey tusks, bright ochre eyes, silver hair and beard, painted beasts running across his chest.",
+  "expression": "solemn, commanding frown",
+  "clothes": "Pale hide mantle covered in charcoal hunting scenes, bare scarred chest, belt of paint horns, long brown hide loincloth, fur-wrapped shins.",
+  "weapon": "Painted hide on a tall pole, glowing ochre beasts leaping out",
+  "colours": [
+   "glowing ochre",
+   "charcoal",
+   "pale hide"
+  ]
+ },
+ {
+  "id": "summoner-boss-b",
+  "who": "Goblin scrap-heap queen whose sceptre raises snapping monsters out of piled junk",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "curvy",
+  "look": "Bright green skin, haughty pointed face, long crooked nose, one glass eye, rust-orange curls piled high, nuts and bolts for earrings",
+  "expression": "imperious sneer",
+  "clothes": "Crown of bent spoons, clattering gown of overlapping tin scraps, rusty chain necklace, mismatched iron boots",
+  "weapon": "Rusty pipe sceptre and jagged-jawed junk monster",
+  "colours": [
+   "tin grey",
+   "rust",
+   "bright green"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "Goblin paint-dauber who slaps glowing red ward signs onto allies with a long brush",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "slender",
+  "look": "Moss green skin splashed with red, long thin face, bushy ochre eyebrows, amber eyes, bald head with one painted red handprint",
+  "expression": "fussy, busy frown",
+  "clothes": "Loose ochre smock covered in red paint splatters, rolled sleeves, wooden yoke with two paint buckets, bare feet",
+  "weapon": "Long-handled brush dripping glowing red paint",
+  "colours": [
+   "paint red",
+   "ochre",
+   "moss green"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "Orc camp healer who sends glowing moss flying onto wounded allies to close wounds",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "voluptuous",
+  "look": "Soft green skin, broad beautiful face, blunt little tusks, warm hazel eyes, long chestnut braid over one shoulder, green-stained palms",
+  "expression": "calm, steady resolve",
+  "clothes": "Soft tan hide wrap dress, low at the neck and short at the thigh, bulging herb satchel, laced hide boots",
+  "weapon": "Clumps of moss glowing pale gold in her hands",
+  "colours": [
+   "moss green",
+   "soft tan",
+   "pale gold"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "Barrel-chested orc horn-blower whose blasts wrap allies in rings of golden light",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "bear",
+  "look": "Huge hairy chest and belly, brownish green skin, puffed ruddy cheeks, gold tusk rings, small dark eyes, black beard in two plaits",
+  "expression": "cheeks puffed, brows furrowed",
+  "clothes": "Dark brown fur shoulder cape, wide leather strap with gold studs across the bare chest, brown hide kilt, fur boots",
+  "weapon": "Giant curved ivory tusk horn, golden light rings",
+  "colours": [
+   "ivory",
+   "gold",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "Goblin stew-witch who ladles out glowing broth that mends and emboldens allies",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "thick",
+  "look": "Olive skin, plump lined face, big warty nose, sharp black eyes, iron grey hair in a tight bun, steam-reddened cheeks",
+  "expression": "bossy scowl",
+  "clothes": "Broth-stained cream apron over a brown rag dress, crossed bone hairpins, black iron pot strapped to her back, steaming orange",
+  "weapon": "Long iron ladle of glowing orange broth",
+  "colours": [
+   "broth orange",
+   "olive",
+   "black"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "Orc idol-bearer who lifts a carved stone idol whose red glow hardens allies' skin",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "hunk",
+  "look": "Statuesque olive body, chest painted solid red, noble tusked face, glowing red eyes, shaved head with a long black scalp braid",
+  "expression": "stern, reverent intensity",
+  "clothes": "Breastplate of narrow bone rows open at the sides, long sandstone-coloured ceremonial loincloth with red edging, stone armbands",
+  "weapon": "Squat tusked sandstone idol glowing red",
+  "colours": [
+   "glowing red",
+   "sandstone",
+   "olive"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "Revered orc oracle who shields her warband behind giant, floating ghostly ribs",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Pale green skin, serene striking face behind the veil, slender white tusks, blank white eyes, red line painted from lip to throat, loose black hair",
+  "expression": "serene, distant gaze",
+  "clothes": "Veil of white bone beads, pale hides draped low across chest and hips with bare midriff, red cord belt, bone bangles",
+  "weapon": "Giant curved ghostly ribs floating around her",
+  "colours": [
+   "bone white",
+   "pale green",
+   "red"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "An orc cattle-thief shaman whose hot iron stamps smoking curse-brands onto distant foes.",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "hunk",
+  "look": "Olive skin, rugged tusked face, copper-brown eyes, wild shoulder-length brown hair, a spiral brand on each breast, ash smeared across the brow.",
+  "expression": "furious, wide-eyed glare",
+  "clothes": "Black-and-white cowhide loincloth, cowhide shoulder cape, brass cowbells on a leather belt, one thick leather glove, bare chest and feet.",
+  "weapon": "Long branding iron with a glowing spiral head",
+  "colours": [
+   "glowing orange",
+   "black",
+   "white"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "Warty goblin swamp witch who flicks cursed toad slime that blisters whatever it touches",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "thick",
+  "look": "Pond green skin dotted with warts, wide froglike mouth, heavy jowls, bulging yellow eyes, stringy wet green-black hair",
+  "expression": "disgusted curled lip",
+  "clothes": "Broad lily-pad hat with a wilted flower, damp brown rag dress with a dripping hem, belt of dried toads",
+  "weapon": "Fat toad oozing glowing yellow slime",
+  "colours": [
+   "pond green",
+   "slime yellow",
+   "brown"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "A goblin effigy-burner who lights straw dolls so his chosen victims burn too.",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "lean",
+  "look": "Small, dark green skin, stringy limbs, face hidden by a mask, ember-red eyes shining through its ragged holes, scorched black fingertips.",
+  "expression": "silent, burning stare",
+  "clothes": "Shaggy straw cloak, sackcloth mask with a stitched mouth, belt hung with small straw dolls, dark green rag trousers.",
+  "weapon": "Burning straw doll and a smouldering taper",
+  "colours": [
+   "straw yellow",
+   "ember red",
+   "dark green"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "Orc tattoo-witch whose glowing inked serpents leave her skin to burn enemies",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "slender",
+  "look": "Smooth olive skin covered in black serpent tattoos glowing violet, sleek narrow face, needle-thin tusks, violet eyes, black hair cropped to the jaw",
+  "expression": "cool, predatory look",
+  "clothes": "Narrow black chest wrap, low black skirt slit up both sides, thin black cords round the arms, bare feet",
+  "weapon": "Glowing violet ink serpents coiling off her arms",
+  "colours": [
+   "ink black",
+   "violet",
+   "olive"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "An orc high shaman whose antler candles each burn a foe he has marked for death.",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Towering, deep green skin, heavy brow, notched tusks, dark red eyes, long black hair, hardened tallow drips over his huge shoulders and chest.",
+  "expression": "grave, pitiless frown",
+  "clothes": "Antlered elk skull headdress crowded with burning tallow candles, smoke-black hide loincloth to the shins, belt of wax-sealed bones, bone bracers.",
+  "weapon": "Fat tallow candle in his fist, streaming red flame",
+  "colours": [
+   "tallow cream",
+   "smoke black",
+   "flame red"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "Dreaded ash-witch who blows cursed pyre ash that never stops burning",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "voluptuous",
+  "look": "Ash-dusted grey green skin, sultry sharp-boned face, blackened tusks and lips, ember red eyes, long smoke grey hair glowing at the tips",
+  "expression": "cruel parted lips",
+  "clothes": "Mantle of charred black feathers, plunging black hide gown slit to the hip, necklace of small clay urns",
+  "weapon": "Palmful of glowing ash streaming red embers",
+  "colours": [
+   "ash grey",
+   "coal black",
+   "ember red"
+  ]
+ },
+ {
+  "id": "animal-master-normal-a",
+  "who": "An orc goose-herd who throws open a wicker cage and drives savage hissing geese forward.",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "musclegut",
+  "look": "Olive skin covered in small peck marks, big solid belly, upturned nose, crooked lower tusks, brown eyes, ginger stubble, white feathers in his hair.",
+  "expression": "red-faced yelling",
+  "clothes": "Sleeveless sack shirt open over a bare belly, muddy brown trousers rolled to the knee, rope belt with a grain bag, wicker cage on his back.",
+  "weapon": "Long crooked herding stick and three big biting geese",
+  "colours": [
+   "goose white",
+   "mud brown",
+   "beak orange"
+  ]
+ },
+ {
+  "id": "animal-master-normal-b",
+  "who": "Goblin rat-catcher who whistles her giant leashed rat onto throats and ankles",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "curvy",
+  "look": "Olive green skin, sharp whiskery face, long twitchy nose, chipped front teeth, beady black eyes, mousy hair in two ragged buns",
+  "expression": "lips pursed, whistling",
+  "clothes": "Ragged grey jacket buttoned over a yellow shirt, belt of braided rat tails, cheese pouch, patched knee trousers",
+  "weapon": "Giant grey rat straining on a leash",
+  "colours": [
+   "rat grey",
+   "cheese yellow",
+   "olive green"
+  ]
+ },
+ {
+  "id": "animal-master-elite-a",
+  "who": "Goblin toad-keeper whose cow-sized toad snatches foes with its tongue at his command",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "slender",
+  "look": "Swamp green skin, hollow-cheeked elderly face, drooping white moustache, half-closed orange eyes, long knobbly fingers",
+  "expression": "bored, haughty stare",
+  "clothes": "Wide black hat hung with fly netting, long waxed black cape, green knee breeches, bare webbed-looking feet",
+  "weapon": "Long feeding pole and cow-sized orange toad",
+  "colours": [
+   "toad orange",
+   "swamp green",
+   "black"
+  ]
+ },
+ {
+  "id": "animal-master-elite-b",
+  "who": "Orc swamp hunter who looses her snapping crocodile and follows with a spear",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "athletic",
+  "look": "Dark green skin, toned stomach, lean fierce face, ivory tusks, amber slit-pupilled eyes, black dreadlocks tied back, bite-mark scar on one thigh",
+  "expression": "tense hunter's glower",
+  "clothes": "Crocodile-hide bandeau top and loincloth, crocodile-tooth necklace, rust leather bracers and shin guards",
+  "weapon": "Barbed spear and huge crocodile on a chain",
+  "colours": [
+   "crocodile green",
+   "ivory",
+   "rust"
+  ]
+ },
+ {
+  "id": "animal-master-boss-a",
+  "who": "An orc crag chief who looses a horse-sized wolverine and clubs whatever it knocks down.",
+  "member": "orcs",
+  "sex": "man",
+  "people": "orc",
+  "body": "bear",
+  "look": "Gigantic, hairy olive body, broad weathered face, one torn nostril, dark eyes, wild black mane and beard with a cream streak, red-painted tusks.",
+  "expression": "rumbling, tooth-baring growl",
+  "clothes": "Thick cream sheepskin over one shoulder, bare hairy chest, wide red war belt, dark leather kilt, long climbing rope across the body, fur boots.",
+  "weapon": "Knotted wooden club and horse-sized wolverine on a rope",
+  "colours": [
+   "dark brown",
+   "cream",
+   "red"
+  ]
+ },
+ {
+  "id": "animal-master-boss-b",
+  "who": "Orc beast queen who sends a woolly rhinoceros crashing through shield walls",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Tall, warm olive skin, proud full-lipped face, bronze-ringed tusks, golden eyes, long loose russet hair, red war paint down both arms",
+  "expression": "proud, commanding shout",
+  "clothes": "Horn tiara, tight russet woolly bodice, short hide skirt hung with bronze rings, bronze armlets, woolly boots",
+  "weapon": "Bronze-tipped goad and red-painted woolly rhinoceros",
+  "colours": [
+   "russet",
+   "bronze",
+   "red"
+  ]
+ },
+ {
+  "id": "monk-normal-a",
+  "who": "A nimble pot-bellied ogre who bowls foes over with belly-bumps and chews healing swamp roots.",
+  "member": "ogres",
+  "sex": "man",
+  "people": "ogre",
+  "body": "musclegut",
+  "look": "Huge, mossy green skin, great round drum-hard belly painted with a red spiral, wide jowly face, stubby tusks, small hazel eyes, tufty brown hair.",
+  "expression": "puffed-up, chewing scowl",
+  "clothes": "Yellow-brown hide loincloth, bundle of knobbly pale roots hanging from a thick rope belt, frayed rope anklets, bare chest and feet.",
+  "weapon": "Enormous hard belly and thick forearms",
+  "colours": [
+   "mossy green",
+   "root yellow",
+   "red"
+  ]
+ },
+ {
+  "id": "monk-normal-b",
+  "who": "Goblin scrapper who climbs up opponents, kicking, biting and boxing their ears",
+  "member": "goblins",
+  "sex": "woman",
+  "people": "goblin",
+  "body": "athletic",
+  "look": "Small and wiry, lime green skin, sharp foxy face, scarred eyebrow, jagged little teeth, magenta eyes, black topknot, both ears torn",
+  "expression": "savage, snapping snarl",
+  "clothes": "Cropped faded red rag shirt, tan short trousers, tan cloth-bound shins and wrists, long red topknot ribbon",
+  "weapon": "Bony fists, hard heels and sharp teeth",
+  "colours": [
+   "lime green",
+   "faded red",
+   "tan"
+  ]
+ },
+ {
+  "id": "monk-elite-a",
+  "who": "Moss-bearded goblin hermit who bounces between foes with flying kicks, humming wounds closed",
+  "member": "goblins",
+  "sex": "man",
+  "people": "goblin",
+  "body": "lean",
+  "look": "Old, sinewy, brownish green skin, long beard of living moss, bald spotted head, tufted ears, tiny white flowers in his eyebrows",
+  "expression": "eyes shut, humming",
+  "clothes": "Simple sackcloth wrap over one shoulder and tied at the waist, long string of big wooden beads, bare feet",
+  "weapon": "Calloused bare feet and flying kicks",
+  "colours": [
+   "moss green",
+   "sackcloth tan",
+   "wood brown"
+  ]
+ },
+ {
+  "id": "monk-elite-b",
+  "who": "Champion mud wrestler who slams and chokes foes and heals under wet mud",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "thick",
+  "look": "Powerful thighs and arms, olive skin slick with wet clay, bold square face, stubby tusks, green eyes, brown hair in tight cornrows",
+  "expression": "taunting smirk",
+  "clothes": "Mud-streaked brown leather bandeau, snug leather trunks, wide champion's belt with a great brass buckle, bare feet",
+  "weapon": "Bare hands and crushing wrestling holds",
+  "colours": [
+   "clay brown",
+   "olive",
+   "brass"
+  ]
+ },
+ {
+  "id": "monk-boss-a",
+  "who": "Unbeaten ogre fist-fighter whose startlingly quick slaps send armoured knights flying",
+  "member": "ogres",
+  "sex": "man",
+  "people": "ogre",
+  "body": "hunk",
+  "look": "Towering, sculpted blue green body, heavy handsome brow, short thick underbite tusks, dark red eyes, oiled black hair in a folded topknot",
+  "expression": "composed, piercing stare",
+  "clothes": "Thick tan rope girdle with hanging tassels, broad red cloth loincloth, rope-bound wrists, bare chest and feet",
+  "weapon": "Enormous open palms",
+  "colours": [
+   "blue green",
+   "rope tan",
+   "red"
+  ]
+ },
+ {
+  "id": "monk-boss-b",
+  "who": "A famed orc skull-cracker who fells knights with leaping headbutts and roars her bruises away.",
+  "member": "orcs",
+  "sex": "woman",
+  "people": "orc",
+  "body": "athletic",
+  "look": "Tall, deep olive skin, striking face, chalk-white painted forehead crossed with old scars, thick ringed tusks, gold eyes, black hair cropped to stubble.",
+  "expression": "chin down, glaring upward",
+  "clothes": "Cropped ochre hide wrap top, bare hard stomach, loose dark brown trousers tied at the knee, belt hung with dented knights' visors, bare feet.",
+  "weapon": "Scarred, rock-hard forehead and bare grabbing hands",
+  "colours": [
+   "ochre",
+   "chalk white",
+   "deep olive"
+  ]
+ }
+]

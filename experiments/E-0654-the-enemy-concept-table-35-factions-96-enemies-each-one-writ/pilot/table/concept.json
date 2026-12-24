@@ -1,0 +1,402 @@
+[
+ {
+  "id": "northern-jarldom-berserker-boss-a",
+  "faction": "Northern Jarldom",
+  "archetype": "Berserker",
+  "rank": "boss",
+  "who": "Giant bear-shirt chieftain who rampages through shield walls, swinging a carved oak hall-pillar.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Gigantic, wild waist-long dark brown mane, foam-flecked beard, deep-set golden eyes, enormous bare chest painted with one blood-red bear paw.",
+  "expression": "savage, snarling fury",
+  "clothes": "Brown bear pelt knotted low round the hips, bear-claw necklace, iron wrist cuffs trailing snapped chains, bare chest and feet.",
+  "weapon": "carved oak hall-pillar gripped in both arms",
+  "colours": [
+   "bear brown",
+   "blood red",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "demons-monk-normal-a",
+  "faction": "Demons",
+  "archetype": "Monk",
+  "rank": "normal",
+  "who": "A shaven-headed brawler with horn-plated knuckles who breathes embers to seal his wounds.",
+  "member": "demon brute",
+  "sex": "man",
+  "people": "demon",
+  "body": "hunk",
+  "look": "Blunt crooked-nosed face, crimson skin, shaven head, black eyes with ember pupils, filed-down horn stubs, bone-coloured plates on his knuckles.",
+  "expression": "hard, level stare",
+  "clothes": "Loose black trousers tied with a cord, red cloth wraps from wrist to forearm, bare chest and feet.",
+  "weapon": "bare fists with horn-plated knuckles",
+  "colours": [
+   "crimson",
+   "black",
+   "bone"
+  ]
+ },
+ {
+  "id": "skeletons-heavyweight-boss-b",
+  "faction": "Skeletons",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "who": "War mammoth skeleton that tramples shield lines and sweeps men aside with iron-capped tusks.",
+  "member": "skeletons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Colossal mammoth skeleton, high domed skull, huge curling tusks, pillar legs, cavernous ribcage with tufts of rotten brown wool, pale fire in the sockets",
+  "expression": "unstoppable, lowered head",
+  "clothes": "verdigris bronze war mask over its brow, rotten faded-crimson tapestries hanging from its spine and flanks",
+  "weapon": "long iron-capped tusks and trampling feet",
+  "colours": [
+   "bone",
+   "verdigris",
+   "faded crimson"
+  ]
+ },
+ {
+  "id": "spirits-summoner-normal-a",
+  "faction": "Spirits",
+  "archetype": "Summoner",
+  "rank": "normal",
+  "who": "Living wolf-headed shaman who shakes a bone rattle to call flocks of leaf sparrows.",
+  "member": "shamans and druids",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "hunk",
+  "look": "Wolf's head, thick dark grey fur over a muscled body, pale chest ruff, yellow eyes, three bone-white painted stripes across his muzzle.",
+  "expression": "ears back, low snarl",
+  "clothes": "Short mantle of dark grey and white feathers, hide loincloth beaded in leaf green, bone toggles tied in his ruff.",
+  "weapon": "bone rattle and a flock of leaf sparrows",
+  "colours": [
+   "dark grey",
+   "bone white",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "elven-woods-paladin-boss-a",
+  "faction": "Elven Woods",
+  "archetype": "Paladin",
+  "rank": "boss",
+  "who": "Knight of the First Tree whose living-wood armour blooms and heals all around him.",
+  "member": "wardens",
+  "sex": "man",
+  "people": "elf",
+  "body": "bara",
+  "look": "Majestic broad face, honey-brown skin, pointed ears, long auburn hair threaded with leaves, trimmed auburn beard, bright green glowing eyes",
+  "expression": "noble, immovable calm",
+  "clothes": "Sculpted honey-brown living-wood plate shaped to his muscles, helmet crest of blooming white branches, leaf-green half-cape, bare upper arms",
+  "weapon": "massive living-wood greatsword with white blossoms",
+  "colours": [
+   "honey brown",
+   "leaf green",
+   "white"
+  ]
+ },
+ {
+  "id": "mermen-hexer-elite-b",
+  "faction": "Mermen",
+  "archetype": "Hexer",
+  "rank": "elite",
+  "who": "A lantern-shark dancer whose glowing body marks sap the strength of those who watch.",
+  "member": "humanoid merfolk and sharkfolk",
+  "sex": "woman",
+  "people": "sharkfolk",
+  "body": "slender",
+  "look": "Smooth black sharkskin, narrow sharp-cheeked face, large pale green eyes, cropped silver hair, small dorsal fin, slim shark tail, glowing green belly and thigh marks.",
+  "expression": "cool, sidelong look",
+  "clothes": "Black net bodysuit with solid black bands across chest and hips, layered silver hip chains, thin silver anklets, bare feet.",
+  "weapon": "glowing ghost-green body marks, swaying hands",
+  "colours": [
+   "black",
+   "ghost green",
+   "silver"
+  ]
+ },
+ {
+  "id": "gargoyles-single-target-wizard-normal-b",
+  "faction": "Gargoyles",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "who": "A goat-horned stairwell gargoyle, blowing one lance of green fire out of her lantern.",
+  "member": "gargoyle",
+  "sex": "woman",
+  "people": "gargoyle",
+  "body": "slender",
+  "look": "Dark slate skin, tall ridged goat horns, long goat ears, sly angular face, chin-length blunt carved hair, slotted green eyes, small folded bat wings",
+  "expression": "sly sidelong stare",
+  "clothes": "Smooth stone halter tied behind the neck, short skirt of hanging black iron chains over a slate loincloth, iron ankle cuffs",
+  "weapon": "Black iron lantern burning with green fire",
+  "colours": [
+   "dark slate",
+   "witch-fire green",
+   "black iron"
+  ]
+ },
+ {
+  "id": "slimes-rogue-boss-b",
+  "faction": "Slimes",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "who": "A serpent-long lime ooze that strikes from its coils with swallowed knives for fangs.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ship-long snake of glossy lime jelly in stacked coils, dark green core running its length, flared hood, slit yellow-green eyes, mouth crammed with blades",
+  "expression": "jaws wide, poised to strike",
+  "clothes": "",
+  "weapon": "dozens of steel knives as fangs",
+  "colours": [
+   "lime",
+   "steel grey",
+   "dark green"
+  ]
+ },
+ {
+  "id": "zombies-balanced-fighter-boss-b",
+  "faction": "Zombies",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "who": "Famous dead outlaw who fights with a sabre and a length of cage chain",
+  "member": "shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "voluptuous",
+  "look": "Weathered tan-grey skin, bold striking face, wild dark red mane, one crow-pecked eye scarred shut, one bright green eye",
+  "expression": "defiant, raised-chin glare",
+  "clothes": "Tattered red long coat open over a tight black corset, torn tan breeches, broken gibbet irons around her waist, thigh-high boots",
+  "weapon": "curved sabre and a length of iron chain",
+  "colours": [
+   "faded red",
+   "black iron",
+   "weathered tan"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-thrower-boss-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "who": "Infamous leather mistress who throws spiked steel hoops and calls them back with a gesture",
+  "member": "mistress",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Commanding adult face, milk-pale skin, glossy black hair in a severe high ponytail, scarlet lips, ice-pale eyes",
+  "expression": "wicked, scarlet-lipped smile",
+  "clothes": "Gleaming black leather corset with steel busks, black leather briefs, opera gloves, scarlet-lined short cape, thigh-high spike-heeled boots",
+  "weapon": "Three large spiked steel hoops",
+  "colours": [
+   "black",
+   "steel",
+   "scarlet"
+  ]
+ },
+ {
+  "id": "insects-guardian-normal-b",
+  "faction": "Insects",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "who": "Arachne tunnel guard who blocks the way with a beetle-shell shield and short spear.",
+  "member": "spiders",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "athletic",
+  "look": "Olive skin, strong jaw, cropped black hair, six small green eyes, scarred chin; smooth black spider body with emerald leg bands",
+  "expression": "hard, watchful glare",
+  "clothes": "fitted emerald shell breastplate leaving the midriff bare, black silk loincloth over the front of the spider body, bone-white wrist wraps",
+  "weapon": "emerald beetle-shell shield and short bone-tipped spear",
+  "colours": [
+   "emerald",
+   "chitin black",
+   "bone white"
+  ]
+ },
+ {
+  "id": "beasts-shooter-elite-b",
+  "faction": "Beasts",
+  "archetype": "Shooter",
+  "rank": "elite",
+  "who": "Jungle huntress who puffs dart after dart from a long, feathered blowpipe",
+  "member": "beastmasters and hunters",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Warm brown skin, full lips, short curly black hair, dark green eyes, rows of white dots painted over her brow and collarbones",
+  "expression": "sly, one-eyed aim",
+  "clothes": "Moss-green snakeskin breast wrap, tan hide thong loincloth, belt of red-tufted darts, snakeskin anklets",
+  "weapon": "Long cane blowpipe hung with red feathers",
+  "colours": [
+   "moss green",
+   "tan",
+   "blood red"
+  ]
+ },
+ {
+  "id": "ghosts-support-mage-elite-a",
+  "faction": "Ghosts",
+  "archetype": "Support Mage",
+  "rank": "elite",
+  "who": "Dead temple attendant whose crown of lit candles shields the ghosts around him.",
+  "member": "ghost",
+  "sex": "man",
+  "people": "Southern ghost",
+  "body": "hunk",
+  "look": "Warm brown translucent skin shining with oil, smooth shaven head, beautiful strong face, golden eyes, white wax trails running down his muscled chest",
+  "expression": "tranquil, eyes lowered",
+  "clothes": "Brass crown holding nine burning candles, draped white hip cloth with a faded violet border, thin gold cord across the chest, bare feet",
+  "weapon": "Long brass candle-lighter casting golden shields",
+  "colours": [
+   "candle gold",
+   "shroud white",
+   "faded violet"
+  ]
+ },
+ {
+  "id": "bandits-frontline-mage-boss-a",
+  "faction": "Bandits",
+  "archetype": "Frontline Mage",
+  "rank": "boss",
+  "who": "A wolfkin black knight whose greatsword burns with cold green fire.",
+  "member": "hedge knight",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "hunk",
+  "look": "Tall furry wolf man with a black-furred wolf's head, grey muzzle, glowing ghost-green eyes, torn ear, broad chest with a white scar.",
+  "expression": "low growl, fangs showing",
+  "clothes": "Broken black plate on the shoulders, arms and legs, bare furred chest, iron-grey belt, long tattered black cape.",
+  "weapon": "a black greatsword burning with green fire",
+  "colours": [
+   "black",
+   "ghost green",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "inquisitors-artillerist-elite-a",
+  "faction": "Inquisitors",
+  "archetype": "Artillerist",
+  "rank": "elite",
+  "who": "A breacher of heretic strongholds who clears whole rooms with a volley gun of splayed barrels.",
+  "member": "inquisitor",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Dark brown skin, shaved head, thick black beard, heavy arms, light brown eyes, a burst of pale powder scars across one cheek",
+  "expression": "braced, clenched teeth",
+  "clothes": "Thick crimson quilted vest open on a bare chest, broad leather bandolier of powder charges, wax-brown breeches, leather shin guards, heavy boots",
+  "weapon": "Heavy green-bronze flintlock volley gun, five barrels fanned wide",
+  "colours": [
+   "crimson",
+   "verdigris green",
+   "wax brown"
+  ]
+ },
+ {
+  "id": "cultists-alchemist-elite-a",
+  "faction": "Cultists",
+  "archetype": "Alchemist",
+  "rank": "elite",
+  "who": "Embalmer of the cult's dead who sprays burning preserving fluid from a big brass syringe",
+  "member": "cultist",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "mature",
+  "look": "Dignified creased face, sallow skin, silver-streaked black hair tied back, thin long moustache, dark eyes, green-stained collarbones",
+  "expression": "detached, professional calm",
+  "clothes": "Bone-coloured linen robe open at the chest, elbow-long black gloves, stained brown leather apron tied at the waist, linen foot-wraps",
+  "weapon": "Arm-long brass syringe of sickly green fluid",
+  "colours": [
+   "bone",
+   "brass",
+   "sickly green"
+  ]
+ },
+ {
+  "id": "devils-area-damage-wizard-elite-b",
+  "faction": "Devils",
+  "archetype": "Area Damage Wizard",
+  "rank": "elite",
+  "who": "A soot-caked imp chimney sweep whose smouldering brush shakes choking sparks over everyone.",
+  "member": "imp",
+  "sex": "woman",
+  "people": "imp",
+  "body": "athletic",
+  "look": "Waist-high, brick-red skin black with soot, wiry arms, weathered face, broken nose, cropped grey hair, chipped horns, singed little wings",
+  "expression": "scowling, one eye squinted",
+  "clothes": "Flat sooty cap with horn holes, patched grey jacket, knotted red kerchief, rolled trousers, coil of rope over one shoulder",
+  "weapon": "Long round chimney brush, bristles smouldering with sparks",
+  "colours": [
+   "soot grey",
+   "spark yellow",
+   "red"
+  ]
+ },
+ {
+  "id": "eastern-empire-sniper-normal-a",
+  "faction": "Eastern Empire",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "who": "A wall guard who spans a heavy crossbow with his foot and shoots one piercing bolt.",
+  "member": "palace guard",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Rugged oblong face, brown skin, short black beard along the jaw, wind-tousled collar-length hair, one eye squinted, thick biceps.",
+  "expression": "one-eyed aiming squint",
+  "clothes": "Sleeveless crimson lamellar vest, wood-brown leather shooting glove, black trousers, black lacquered leg guards, brown bolt case at the hip.",
+  "weapon": "heavy wooden crossbow with a foot stirrup",
+  "colours": [
+   "crimson",
+   "black",
+   "wood brown"
+  ]
+ },
+ {
+  "id": "western-kingdom-animal-master-normal-b",
+  "faction": "Western Kingdom",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "who": "Hunting-cat keeper who slips a pair of collared lynxes and follows with a knife.",
+  "member": "royal huntsmen",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Golden-tan skin, wide cheekbones, long wavy black hair in a side tail, bright green eyes, small scratches on her forearms.",
+  "expression": "sharp, eager look",
+  "clothes": "Tightly laced russet bodice with a low neckline, short navy breeches, bare thighs, gold-buckled belt, tall russet leather boots.",
+  "weapon": "two gold-collared lynxes and a long hunting knife",
+  "colours": [
+   "russet",
+   "royal navy",
+   "lion gold"
+  ]
+ },
+ {
+  "id": "eldritch-witch-shaman-elite-a",
+  "faction": "Eldritch",
+  "archetype": "Witch / Shaman",
+  "rank": "elite",
+  "who": "Branching candelabra horror whose tentacle tips hold cold violet flames that brand and burn",
+  "member": "horror",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Twice man-high, wax-white dripping trunk splitting into nine upcurved tentacles, violet flame at each tip, purple root-like feet, one drooping slit mouth",
+  "expression": "mournful, sagging mouth",
+  "clothes": "",
+  "weapon": "nine tentacles tipped with cold violet flames",
+  "colours": [
+   "wax white",
+   "cold violet",
+   "deep purple"
+  ]
+ }
+]

@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Balanced Fighter",
+   "zealots are knife-wielders, brutes or temple guards, never evenly drilled soldiers"
+  ],
+  "Ranged": [
+   "Artillerist",
+   "a hidden cult keeps no cannon or siege engine"
+  ],
+  "Magic": [
+   "Frontline Mage",
+   "their casters stand at the rite while fanatics hold the front"
+  ],
+  "Spirit": [
+   "Monk",
+   "they trust knives, fire and blood, not trained fists"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Shrine doorkeeper who blocks the way with an iron-banded door-shield and a cudgel",
+   "wears": "black hood, open sleeveless robe, rope belt",
+   "colours": [
+    "black",
+    "rust brown",
+    "bone"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "athletic",
+   "enemy": "Altar guard who turns blows with a great bronze offering dish and stabs with a short spear",
+   "wears": "blood-red robe slit to both hips, half-mask",
+   "colours": [
+    "blood red",
+    "bronze",
+    "bone"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "anointed champion",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Sealed warden who plants a tower shield covered in wax seals and will not step back",
+   "wears": "black plate hung with red wax seals",
+   "colours": [
+    "black",
+    "blood red",
+    "steel grey"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "thick",
+   "enemy": "Reliquary bearer who shields herself with a gilt relic chest and strikes with a mace",
+   "wears": "violet halter robe, gold hip chains, hood",
+   "colours": [
+    "violet",
+    "tarnished gold",
+    "black"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "anointed champion",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bear",
+   "enemy": "Keeper of the Black Gate, holding the sanctum with a huge spiked shield and heavy flail",
+   "wears": "gilded black plate, bone-white tabard, iron face-mask",
+   "colours": [
+    "black",
+    "tarnished gold",
+    "bone"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "summoned thing",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Colossal black altar ram, armoured in hardened candle wax, that shoves and crushes whole ranks",
+   "wears": "thick wax crust set with burning candles",
+   "colours": [
+    "black",
+    "wax ivory",
+    "candle orange"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "musclegut",
+   "enemy": "Altar slaughterman who fells oxen and mercenaries alike with one swing of a long poleaxe",
+   "wears": "dark red leather apron, bare chest, hood",
+   "colours": [
+    "dark red",
+    "black",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Temple bell-ringer who swings a bronze bell on a pole like a great maul",
+   "wears": "cropped black robe, red sash, bare midriff",
+   "colours": [
+    "black",
+    "bronze",
+    "blood red"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Idol-bearer who hammers foes with a carved stone idol head fixed to a beam",
+   "wears": "bone-coloured loin robe, gold collar, shoulder ropes",
+   "colours": [
+    "bone",
+    "stone grey",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "Tomb-opener who smashes crypt doors and shieldmen with a long iron sledgehammer",
+   "wears": "dusty violet wrap top, slit skirt, hand-wraps",
+   "colours": [
+    "dusty violet",
+    "iron grey",
+    "bone"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "anointed champion",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "The cult's masked executioner, who ends every rite with one stroke of a giant axe",
+   "wears": "eyeless gold mask, black pauldrons, red war-skirt",
+   "colours": [
+    "tarnished gold",
+    "black",
+    "blood red"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Mother of the Great Censer, whirling a smoking cauldron-sized censer on a heavy chain",
+   "wears": "open crimson priestess robe, gold breast-bands, headdress",
+   "colours": [
+    "crimson",
+    "tarnished gold",
+    "smoke grey"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Knife acolyte who rushes in low, slashing with two curved sacrificial knives",
+   "wears": "open black robe, red loincloth, painted chest",
+   "colours": [
+    "black",
+    "blood red",
+    "silver"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Bloodletter who darts past guards, cuts with a lancet and catches blood in a bowl",
+   "wears": "short bone-white robe, red-stained sleeves, hood",
+   "colours": [
+    "bone",
+    "blood red",
+    "brass"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "elf",
+   "body": "lean",
+   "enemy": "False pilgrim who limps close, then draws a narrow blade from his walking staff",
+   "wears": "ragged grey pilgrim cloak, bare torso, beads",
+   "colours": [
+    "ash grey",
+    "violet",
+    "silver"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "summoned thing",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-sized winged horror, eyeless and thin, that swoops, rakes with hooked claws and flits away",
+   "wears": "",
+   "colours": [
+    "black",
+    "raw pink",
+    "bone"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "The Night Hand, the cult's most wanted murderer, striking from shadow with paired black daggers",
+   "wears": "black half-cloak, tight trousers, red handprint facepaint",
+   "colours": [
+    "black",
+    "blood red",
+    "midnight blue"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "The Red Bride, promised to the cult's god, who stabs with long golden hairpins",
+   "wears": "sheer red veil, slit bridal robe, gold",
+   "colours": [
+    "scarlet",
+    "gold",
+    "black"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Western human",
+   "body": "lean",
+   "enemy": "Blood-painted fanatic who charges screaming with a harvest sickle in each hand",
+   "wears": "torn red loincloth, rope belt, blood paint",
+   "colours": [
+    "blood red",
+    "bone",
+    "rust brown"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "athletic",
+   "enemy": "Torch-runner who throws herself at the line, beating foes with two blazing torches",
+   "wears": "black breast-wrap, tattered hip cloth, soot stripes",
+   "colours": [
+    "black",
+    "flame orange",
+    "bone"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "anointed champion",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Branded brute whose burns glow as he batters foes with a red-hot giant branding iron",
+   "wears": "iron collar, one spiked pauldron, leather kilt",
+   "colours": [
+    "ember red",
+    "iron grey",
+    "black"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Trance dancer who whirls through the ranks with two broad cleavers, blind to pain",
+   "wears": "violet hip scarves, bead top, gold anklets",
+   "colours": [
+    "violet",
+    "tarnished gold",
+    "blood red"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "hunk",
+   "enemy": "The Unburnt, who walked out of his own pyre and swings its smouldering stake",
+   "wears": "scorched loincloth, broken chains, ash",
+   "colours": [
+    "charcoal",
+    "ember orange",
+    "bone"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "summoned thing",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "House-high boar shaped from clotted sacrificial blood, goring madly and splashing apart when struck",
+   "wears": "",
+   "colours": [
+    "blood red",
+    "dark maroon",
+    "bone"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "Grey-bearded belfry watcher who picks off intruders with a heavy winched crossbow",
+   "wears": "long black hooded robe, open collar, spectacles",
+   "colours": [
+    "black",
+    "grey",
+    "walnut brown"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Forest-born convert who looses one long black arrow at a time from a tall bow",
+   "wears": "backless violet robe, bone half-mask, thigh straps",
+   "colours": [
+    "violet",
+    "black",
+    "bone"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Prayer marksman who murmurs over each ball before firing a paper-wrapped long matchlock",
+   "wears": "red robe off one shoulder, prayer strips",
+   "colours": [
+    "blood red",
+    "paper white",
+    "gunmetal"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Ossuary keeper who shoots sharpened thighbone bolts from a massive bone-trimmed arbalest",
+   "wears": "bone-bead bodice, black slit skirt, hood",
+   "colours": [
+    "bone",
+    "black",
+    "dull green"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "lean",
+   "enemy": "The Quiet Verdict, who kills whoever the altar names with one shot from a flintlock rifle",
+   "wears": "long black coat-robe, gold eyepatch, red scarf",
+   "colours": [
+    "black",
+    "tarnished gold",
+    "dark red"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "The Comet Priestess, stargazer who draws a giant gold bow and looses one blazing violet arrow",
+   "wears": "star-sewn indigo robe, open sides, gold diadem",
+   "colours": [
+    "indigo",
+    "tarnished gold",
+    "violet"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Shrine lookout who crouches low and rattles off quick arrows from a short bow",
+   "wears": "cropped red hood, bare chest, dark breeches",
+   "colours": [
+    "blood red",
+    "charcoal",
+    "tan"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Night-watch convert who fires and reloads a short flintlock carbine without pause",
+   "wears": "unlaced black robe, red corset, cartridge belt",
+   "colours": [
+    "black",
+    "blood red",
+    "brass"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "enemy": "Masked piper who puffs a stream of poisoned thorns through a long carved blowpipe",
+   "wears": "tall wooden mask, violet loincloth, white bodypaint",
+   "colours": [
+    "violet",
+    "white",
+    "wood brown"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Litany shooter who works a repeating crossbow's lever in time with her chanting",
+   "wears": "sleeveless bone robe, red sash, veil",
+   "colours": [
+    "bone",
+    "blood red",
+    "black lacquer"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "The Arrow Prophet, who preaches while loosing endless red arrows grown from his own blood",
+   "wears": "open white robe, blood-streaked arms, thorn circlet",
+   "colours": [
+    "white",
+    "blood red",
+    "silver"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "thick",
+   "enemy": "Notorious highway robber turned believer, emptying six flintlock pistols one after another",
+   "wears": "red robe as coat, leather bodice, holsters",
+   "colours": [
+    "dark red",
+    "leather brown",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bear",
+   "enemy": "Leader of the cult's stonings, who hurls jagged rocks from a heavy sling-apron",
+   "wears": "sackcloth hood, stone-filled apron, bare arms",
+   "colours": [
+    "sackcloth tan",
+    "stone grey",
+    "dark red"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "athletic",
+   "enemy": "Altar servant who flings slim sacrificial knives from bandoliers crossed over her chest",
+   "wears": "short black robe, knife bandoliers, red stockings",
+   "colours": [
+    "black",
+    "silver",
+    "blood red"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Grave-robber who hurls spiked iron railings torn from cemetery fences like javelins",
+   "wears": "ragged violet mantle, black kilt, grave charms",
+   "colours": [
+    "grey",
+    "violet",
+    "iron black"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "summoned thing",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Hunched, long-armed horror that scoops burning coals from its hollow chest and hurls them",
+   "wears": "",
+   "colours": [
+    "soot black",
+    "coal orange",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "The Sun-Plate Bearer, who throws razor-edged golden altar discs that curve back to him",
+   "wears": "gold sun collar, red pleated skirt, bodypaint",
+   "colours": [
+    "gold",
+    "blood red",
+    "black"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "The Nailer, infamous for pinning heretics to church doors with thrown foot-long iron nails",
+   "wears": "black leather apron-dress, nail belt, bone choker",
+   "colours": [
+    "black",
+    "iron grey",
+    "olive green"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Cult candle-maker who lobs clay pots of boiling black tallow that sticks and burns",
+   "wears": "wax-spattered red robe, rolled sleeves, open front",
+   "colours": [
+    "dark red",
+    "wax ivory",
+    "black"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Cupbearer of the last communion who splashes poisoned wine from a tall gilt jug",
+   "wears": "wine-coloured draped gown, bare shoulders, gold armlets",
+   "colours": [
+    "wine purple",
+    "tarnished gold",
+    "bone"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "mature",
+   "enemy": "Embalmer of the cult's dead who sprays burning preserving fluid from a big brass syringe",
+   "wears": "bone linen robe, black gloves, leather apron",
+   "colours": [
+    "bone",
+    "brass",
+    "sickly green"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Incense brewer who smashes glass globes of violet dream-smoke among her enemies",
+   "wears": "sheer violet robe, mouth veil, globe belt",
+   "colours": [
+    "violet",
+    "glass blue",
+    "silver"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "musclegut",
+   "enemy": "The Cauldron Father, ladling scalding blood-brew from the huge iron pot strapped to his back",
+   "wears": "leather harness, red kitchen-robe, bare belly",
+   "colours": [
+    "blood red",
+    "iron black",
+    "copper"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "voluptuous",
+   "enemy": "Mother Nightshade, proof against every poison, who drinks half a vial and throws the rest",
+   "wears": "black velvet slit gown, vial garters, hood",
+   "colours": [
+    "black",
+    "nightshade purple",
+    "poison green"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Western human",
+   "body": "lean",
+   "enemy": "Hollow-cheeked whisperer who sticks pins in wax dolls to cripple the people they resemble",
+   "wears": "patched black robe open to waist, dolls",
+   "colours": [
+    "black",
+    "wax yellow",
+    "blood red"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Cord-binder who knots red thread between her fingers and slows her enemies' limbs",
+   "wears": "white side-slit robe, red cord wrappings",
+   "colours": [
+    "bone",
+    "scarlet",
+    "black"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "summoned thing",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Tall horned shade of drifting smoke that grips men's shadows and drags them to a crawl",
+   "wears": "",
+   "colours": [
+    "black",
+    "violet",
+    "pale white"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Mirror-bearer who drains the strength of anyone caught in her black polished mirror",
+   "wears": "low-cut black robe, silver mask, hip chains",
+   "colours": [
+    "black",
+    "silver",
+    "deep violet"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "elf",
+   "body": "mature",
+   "enemy": "The Yoke-Maker, who hangs glowing violet stone yokes on his enemies' necks, bending them down",
+   "wears": "tall-collared violet robe, bare chest, bronze yoke-shaped collar",
+   "colours": [
+    "violet",
+    "bronze",
+    "stone grey"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "The Sleepless Oracle, who drowns whole companies in drowsiness with smoke from a golden bowl",
+   "wears": "crimson wrap, gold eye-veil, horn chains",
+   "colours": [
+    "crimson",
+    "tarnished gold",
+    "smoke violet"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Fire-rite priest who sweeps sheets of flame across the field from a brazier-topped staff",
+   "wears": "open red robe, ash-painted chest, gold belt",
+   "colours": [
+    "blood red",
+    "flame orange",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Pyre-sweeper who empties a funeral urn into a howling storm of hot ash",
+   "wears": "grey hooded wrap, bare thighs, soot paint",
+   "colours": [
+    "ash grey",
+    "black",
+    "ember red"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bear",
+   "enemy": "Blood-rain caller who lifts a silver bowl and brings scalding red rain on everyone",
+   "wears": "white robe soaked red, fur-less mantle, circlet",
+   "colours": [
+    "white",
+    "blood red",
+    "silver"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "summoned thing",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bound lion-shaped fire-beast, bull-sized, that roars burning breath over the whole squad",
+   "wears": "brass collar and broken binding chains",
+   "colours": [
+    "flame orange",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Gold-mitred High Priest who tips a great bronze font, flooding everyone with boiling black blood",
+   "wears": "gold mitre, bone stole on bare chest, black-stained skirt",
+   "colours": [
+    "bone",
+    "black",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "The Eclipse Priestess, who hangs a small black sun overhead and scorches everyone with violet light",
+   "wears": "backless black gown, gold ring halo-headdress",
+   "colours": [
+    "black",
+    "violet",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "lean",
+   "enemy": "Scroll-reader who speaks one forbidden word and sends a black bolt at one victim",
+   "wears": "sleeveless violet robe, scroll cases, bare chest",
+   "colours": [
+    "violet",
+    "parchment",
+    "black"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "curvy",
+   "enemy": "Blood-giver who cuts her palm with a thorn dagger and throws a hardened lance of blood",
+   "wears": "bone-white slit robe, red-wrapped hands",
+   "colours": [
+    "bone",
+    "blood red",
+    "silver"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Candle-snuffer who puts out a flame with his long pole as lightning strikes one foe",
+   "wears": "black short robe, candle belt, gold earrings",
+   "colours": [
+    "black",
+    "candle yellow",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "summoned thing",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Hovering eyeless serpent with a ring-shaped mouth that gathers and spits one huge violet bolt",
+   "wears": "",
+   "colours": [
+    "pale bone",
+    "violet",
+    "raw red"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "The Accuser, whose hand-topped gilded sceptre calls red lightning onto whoever it points at",
+   "wears": "black judge's robe worn open, gold cap",
+   "colours": [
+    "black",
+    "tarnished gold",
+    "lightning red"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "The Heart-Taker, who squeezes a burning crystal heart and hurls its fire through one chest",
+   "wears": "plunging scarlet gown, black lace mask, gloves",
+   "colours": [
+    "scarlet",
+    "black",
+    "ruby"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "Circle-drawer who scrawls chalk rings from which smoky clawed hands grab at foes",
+   "wears": "chalk-dusted black robe, open front, satchel",
+   "colours": [
+    "black",
+    "chalk white",
+    "violet"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "athletic",
+   "enemy": "Lantern-keeper who opens her red lantern and sends out a swarm of biting ember moths",
+   "wears": "short red robe, moth-wing mask, bare legs",
+   "colours": [
+    "dark red",
+    "ember orange",
+    "black"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Tattooed ritualist whose inked snakes crawl off his skin and strike as living shadows",
+   "wears": "violet loin robe, bone bracers, snake tattoos",
+   "colours": [
+    "violet",
+    "ink black",
+    "olive green"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Mask-keeper who wakes the spirits in her floating painted masks and sends them to bite",
+   "wears": "layered open robe, black bodice, painted face",
+   "colours": [
+    "bone",
+    "vermilion",
+    "black"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "The Doorman, who unlocks thin air with a great key so a monstrous arm reaches through",
+   "wears": "floor-length violet robe, bare chest, key chains",
+   "colours": [
+    "violet",
+    "tarnished gold",
+    "black"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "voluptuous",
+   "enemy": "The Red Matriarch, whose lantern casts a towering horned shadow that fights in her place",
+   "wears": "fitted blood-red robe, high slit, black hood",
+   "colours": [
+    "blood red",
+    "black",
+    "lantern gold"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Censer-swinger whose thick sweet smoke hangs around his fellows and softens every blow",
+   "wears": "bone robe tied at waist, face cloth",
+   "colours": [
+    "bone",
+    "smoke grey",
+    "brass"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "thick",
+   "enemy": "Anointer who paints glowing blood sigils on fanatics with a long brush to strengthen them",
+   "wears": "red apron-robe, bare back, paint-stained hands",
+   "colours": [
+    "blood red",
+    "bone",
+    "wood brown"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bara",
+   "enemy": "Call-to-rite trumpeter whose long bone horn raises red wards around the faithful",
+   "wears": "black shoulder cape, red kilt, bone necklace",
+   "colours": [
+    "bone",
+    "black",
+    "blood red"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Vigil-keeper with candles burning on her horns, whose steady light shields and mends the congregation",
+   "wears": "white strapless robe, wax drips, gold belt",
+   "colours": [
+    "wax ivory",
+    "candle gold",
+    "violet"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "The Living Idol, a gold-painted man worshipped as a god, whose raised hands make followers fearless",
+   "wears": "gold body paint, jewelled loincloth, sunray headdress",
+   "colours": [
+    "gold",
+    "blood red",
+    "black"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "The Veiled Foundress, first of the cult, who wraps her followers in glowing violet veils",
+   "wears": "long black veil, clinging violet robe, rings",
+   "colours": [
+    "violet",
+    "black",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "orc",
+   "body": "lean",
+   "enemy": "Ash-marker who flicks cinders from a smouldering wand, branding foes for the others to kill",
+   "wears": "ash-grey hood, open vest, black wrap",
+   "colours": [
+    "ash grey",
+    "ember orange",
+    "black"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Name-burner who writes an enemy's name on parchment and burns it until he burns too",
+   "wears": "off-shoulder black robe, ink-stained fingers, quill belt",
+   "colours": [
+    "black",
+    "parchment",
+    "flame orange"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Cult tattooist who jabs the air with long needles, leaving smouldering red marks on distant skin",
+   "wears": "sleeveless bone robe, red tattoos, needle rolls",
+   "colours": [
+    "bone",
+    "blood red",
+    "ink blue"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "thick",
+   "enemy": "Curse-singer who howls the condemned's sins and shakes a rattle filled with teeth",
+   "wears": "soot paint, red breast-wrap, ragged black skirt",
+   "colours": [
+    "soot black",
+    "dark red",
+    "tooth white"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "summoned thing",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "The Candle Stag, a giant skull-faced shade whose antler flames brand and burn all they light",
+   "wears": "",
+   "colours": [
+    "black",
+    "candle orange",
+    "bone"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Witch of the Red Moon, whose crescent staff hangs a burning red moon over the condemned",
+   "wears": "sheer-sleeved dark robe, bare midriff, moon circlet",
+   "colours": [
+    "moon red",
+    "midnight blue",
+    "silver"
+   ]
+  },
+  {
+   "id": "paladin-normal-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Chalice-bearer who fights with a flanged mace and heals comrades with sips of blood",
+   "wears": "sleeveless red robe, leather shoulder guard, hood",
+   "colours": [
+    "blood red",
+    "tarnished gold",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "paladin-normal-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Procession banner-bearer who jabs with a bannered spear and mends all who rally beneath",
+   "wears": "violet side-slit robe, bronze breastband, face paint",
+   "colours": [
+    "violet",
+    "bronze",
+    "bone"
+   ]
+  },
+  {
+   "id": "paladin-elite-a",
+   "member": "anointed champion",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Oath-sworn champion who holds the front with a warhammer while his spilled blood heals others",
+   "wears": "dark red half-plate, bare arms, oath scrolls",
+   "colours": [
+    "dark red",
+    "black",
+    "parchment"
+   ]
+  },
+  {
+   "id": "paladin-elite-b",
+   "member": "anointed champion",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Vigil champion who fights by longsword behind a shield whose set lantern heals the line",
+   "wears": "blackened breastplate, slit bone tabard, thigh plates",
+   "colours": [
+    "black steel",
+    "bone",
+    "lantern gold"
+   ]
+  },
+  {
+   "id": "paladin-boss-a",
+   "member": "anointed champion",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "The Chosen Wolf, oil-anointed champion whose glowing greatsword cuts foes and closes his followers' wounds",
+   "wears": "gilded pauldrons and greaves, violet war-skirt",
+   "colours": [
+    "tarnished gold",
+    "violet",
+    "white"
+   ]
+  },
+  {
+   "id": "paladin-boss-b",
+   "member": "anointed champion",
+   "sex": "woman",
+   "people": "orc",
+   "body": "voluptuous",
+   "enemy": "The Saint of Wounds, who takes her flock's injuries on herself and answers with a morningstar",
+   "wears": "red-enamelled plate, open midriff, thorn crown",
+   "colours": [
+    "blood red",
+    "steel grey",
+    "bone"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Crypt rat-keeper who whistles on a bone flute and sends black rats swarming over foes",
+   "wears": "tattered brown robe, bare chest, rat pouches",
+   "colours": [
+    "dirty brown",
+    "black",
+    "bone"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "curvy",
+   "enemy": "Goat-warden who looses the cult's black altar goat to butt and gore, guiding it by crook",
+   "wears": "laced red bodice, short black robe, bells",
+   "colours": [
+    "black",
+    "blood red",
+    "brass"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "enemy": "Offering-tower keeper whose huge vulture tears at anyone he points out with a meat hook",
+   "wears": "feathered bone mantle, falconer's glove, loincloth",
+   "colours": [
+    "bone",
+    "dark brown",
+    "raw red"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Pit-priestess whose man-long red centipede uncoils from her shoulders to bite and paralyse",
+   "wears": "backless black robe, lacquered mask, arm wraps",
+   "colours": [
+    "black",
+    "lacquer red",
+    "venom yellow"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "cultist",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "Keeper of the Holy Bull, who drives a giant gilt-horned black bull through the enemy",
+   "wears": "red shoulder cloth, gold nose ring, kilt",
+   "colours": [
+    "black",
+    "tarnished gold",
+    "blood red"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "cultist",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "Mistress of the Feeding Pool, commanding a monstrous gold-collared temple crocodile with a hooked goad",
+   "wears": "wet violet wrap, gold collar, bare midriff",
+   "colours": [
+    "violet",
+    "swamp green",
+    "tarnished gold"
+   ]
+  }
+ ],
+ "read": true
+}

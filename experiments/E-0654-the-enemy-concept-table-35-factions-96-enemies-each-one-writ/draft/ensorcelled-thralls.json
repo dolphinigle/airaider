@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Rogue",
+   "The spell takes away the cunning and self-preservation a rogue lives by"
+  ],
+  "Ranged": [
+   "Artillerist",
+   "Enchanters keep a household of captives, not siege guns and crews"
+  ],
+  "Magic": [
+   "Frontline Mage",
+   "Enchanters stay behind their thralls and never lead with a blade"
+  ],
+  "Spirit": [
+   "Paladin",
+   "A holy vow needs a free will; the spell removes it"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Spellbound castle guard who plants a tower shield before his mistress and never steps back",
+   "wears": "steel collar, leather chest harness, loincloth, greaves",
+   "colours": [
+    "steel",
+    "dark grey",
+    "wine"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Spellbound orc gatekeeper who blocks blows with the heavy wooden wrist stocks locked on her",
+   "wears": "iron-bound stocks, rawhide bandeau, hide loincloth",
+   "colours": [
+    "oak brown",
+    "faded cream",
+    "dark grey"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Dragon-headed vault thrall who walls off a whole corridor with two iron door-shields",
+   "wears": "chain harness, broad iron collar, wine loincloth",
+   "colours": [
+    "bronze",
+    "wine",
+    "dark grey"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "athletic",
+   "enemy": "Captured shieldmaiden who shields whoever holds her leash and batters attackers with the rim",
+   "wears": "leashed collar, steel breastplate, leather straps, fur boots",
+   "colours": [
+    "steel",
+    "faded cream",
+    "slate blue"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bara",
+   "enemy": "The house's towering first champion, a thrall who carries an iron portcullis as his shield",
+   "wears": "crossed chain harness, spiked collar, steel-plated kilt",
+   "colours": [
+    "black iron",
+    "violet",
+    "steel"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Castellan enchantress who holds her own gate with a spiked tower shield and mace",
+   "wears": "plated steel corset, thigh-high leather boots, key belt",
+   "colours": [
+    "steel",
+    "wine",
+    "black"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Spellbound orc mill-hand who swings a millstone on its chain in slow wide arcs",
+   "wears": "rawhide shoulder harness, iron cuffs, sackcloth loincloth",
+   "colours": [
+    "faded cream",
+    "stone grey",
+    "rust"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "thick",
+   "enemy": "Spellbound quarry worker who lifts a stone-breaking maul high and drops it with full weight",
+   "wears": "leather bandeau, work-strap harness, short grey skirt",
+   "colours": [
+    "dark grey",
+    "chalk white",
+    "violet"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Huge wolf-headed thrall who swings the broken stone pillar still chained to his cuffs",
+   "wears": "heavy manacles, chain collar, torn wine loincloth",
+   "colours": [
+    "charcoal",
+    "wine",
+    "steel"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Dragonkin house executioner, spellbound and veiled, who ends punishments with one slow axe stroke",
+   "wears": "sheer black veil, leather corset, chain skirt",
+   "colours": [
+    "black",
+    "crimson",
+    "steel"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "musclegut",
+   "enemy": "Former pit wrestler turned thrall-master who breaks rebels with a huge iron sceptre",
+   "wears": "broad studded belt, open leather coat, trousers",
+   "colours": [
+    "wine",
+    "old gold",
+    "black"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "giant",
+   "body": "curvy",
+   "enemy": "Spellbound giantess, the house's proudest prize, who smashes lines with a chained ship's anchor",
+   "wears": "ship-chain harness, sailcloth bandeau and wrap, collar",
+   "colours": [
+    "faded cream",
+    "rust",
+    "violet"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Spellbound caravan guard who fights with his old sabre in smooth, sleepwalking strokes",
+   "wears": "leather collar, crossed straps, loose grey trousers",
+   "colours": [
+    "dark grey",
+    "faded cream",
+    "teal"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "athletic",
+   "enemy": "Spellbound mercenary who still keeps her old company's sword-and-buckler drill, eyes blank and glowing",
+   "wears": "strapped leather bustier, steel cuffs, torn breeches",
+   "colours": [
+    "wine",
+    "steel",
+    "tan"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "enemy": "Cat-headed duelling thrall, lent out for wagers, who fences with a long rapier",
+   "wears": "violet silk sash, buckled harness, tight breeches",
+   "colours": [
+    "violet",
+    "ginger",
+    "black"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Leather-clad overseer who trips runaways with a hooked leash, then stabs with a short sword",
+   "wears": "wine leather corset, long gloves, laced boots",
+   "colours": [
+    "wine",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "Famous elven sword-champion, now an enchantress's treasure, who beats every challenger with a silver longsword",
+   "wears": "fine silver chain harness, one pauldron, white loincloth",
+   "colours": [
+    "silver",
+    "white",
+    "violet"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "athletic",
+   "enemy": "Enchantress captain who drills the thralls and leads their every charge with a longsword",
+   "wears": "steel-boned corset, half cape, armoured boots",
+   "colours": [
+    "dark grey",
+    "wine",
+    "steel"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bara",
+   "enemy": "Spellbound raider whose fear was taken from him, charging bare-chested with two hand axes",
+   "wears": "rawhide harness, iron collar, fur loincloth",
+   "colours": [
+    "russet",
+    "dark grey",
+    "faded cream"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "Spellbound wolfkin hunter who rushes in on a snapped leash, slashing with hooked blades",
+   "wears": "strap bandeau, trailing leash, ragged hide shorts",
+   "colours": [
+    "ash grey",
+    "violet",
+    "tan"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "goblin",
+   "body": "lean",
+   "enemy": "Small goblin thrall who leaps at throats, whirling the broken shackles on both wrists",
+   "wears": "oversized iron collar, shackles, patched loincloth",
+   "colours": [
+    "moss green",
+    "rusty iron",
+    "wine"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Spellbound favourite of the fighting pit who swings a greatsword without rest until she drops",
+   "wears": "gilded chain bikini, thigh cuffs, collar",
+   "colours": [
+    "gold",
+    "wine",
+    "black"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Crimson dragon-headed pit champion whose glowing collar feeds him fury, swinging two huge cleavers",
+   "wears": "glowing collar, broken chains, spiked belt, loincloth",
+   "colours": [
+    "crimson",
+    "violet",
+    "black iron"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Captured orc warlady, five broken leashes trailing, who cleaves whole lines with a great axe",
+   "wears": "leather strap harness, bone-buckled bandeau, short pelt",
+   "colours": [
+    "olive green",
+    "bone white",
+    "wine"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Spellbound elven archer who holds his longbow fully drawn until he is told to loose",
+   "wears": "slim leather harness, cuffs, faded green wrap",
+   "colours": [
+    "faded green",
+    "faded cream",
+    "steel"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Spellbound huntress who kneels at the back and fires a heavy crossbow on command",
+   "wears": "laced leather bodice, collar, garters, tall boots",
+   "colours": [
+    "brown",
+    "wine",
+    "dark grey"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "Monocled mesmerist who holds a target still with his gaze, then fires a long flintlock",
+   "wears": "leather waistcoat over bare chest, gloves, breeches",
+   "colours": [
+    "dark grey",
+    "violet",
+    "brass"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Cat-eared rooftop thrall who sits motionless for hours, then kills with one long musket",
+   "wears": "black strap bodysuit, belled collar, thigh boots",
+   "colours": [
+    "black",
+    "midnight blue",
+    "silver"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Enchanter archer whose violet-threaded arrows fly straight to whoever his thralls have touched",
+   "wears": "one-shouldered silk robe, leather chest straps",
+   "colours": [
+    "violet",
+    "ink black",
+    "faded cream"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Elven enchantress with a great silver bow, whose every arrow trails a tightening glowing chain",
+   "wears": "silver-laced corset, split grey skirt, arm rings",
+   "colours": [
+    "silver",
+    "dove grey",
+    "rose"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "enemy": "Spellbound ship's marine who fires and reloads his pistols in a steady unbroken rhythm",
+   "wears": "pistol harness, cuffs, faded striped sailor trousers",
+   "colours": [
+    "faded cream",
+    "navy blue",
+    "steel"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "curvy",
+   "enemy": "Short goblin thrall who cranks a repeating crossbow nearly her size without ever blinking",
+   "wears": "buckled leather corset, bolt belt, striped stockings",
+   "colours": [
+    "leaf green",
+    "violet",
+    "brown"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Pampered cat-headed thrall, dressed by his mistress, who shoots quick arrows from a short bow",
+   "wears": "pearl body chains, velvet collar, silk loincloth",
+   "colours": [
+    "pearl white",
+    "wine",
+    "gold"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Mistress of the leash-room who peppers enemies with sleeping darts from a repeating hand crossbow",
+   "wears": "high-collared leather dress, side slits, gloves",
+   "colours": [
+    "black",
+    "jade",
+    "steel"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Notorious thrall-collecting rake who fires six flintlocks in turn, each handed up by spell",
+   "wears": "open wine coat, pistol straps, tight breeches",
+   "colours": [
+    "wine",
+    "gold",
+    "black"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Famed dragonkin sharpshooter, now spellbound, who cranks volley after volley from a great triple-bowed crossbow",
+   "wears": "steel-ringed leather harness, bustier, armoured skirt, hip quivers",
+   "colours": [
+    "cobalt blue",
+    "steel",
+    "violet"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "musclegut",
+   "enemy": "Spellbound whaler who hurls barbed harpoons and hauls them back by their chains",
+   "wears": "shoulder-loop chains, sealskin loincloth, heavy boots",
+   "colours": [
+    "dark grey",
+    "sea blue",
+    "faded cream"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Spellbound fisherwoman who tangles enemies in weighted nets, then throws short javelins",
+   "wears": "knotted rope harness, cream bandeau, short wrap",
+   "colours": [
+    "faded cream",
+    "coral",
+    "steel"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Orc collar-thrower who hurls open iron collars that snap shut around enemy necks",
+   "wears": "bandolier of collars, cuffs, leather kilt",
+   "colours": [
+    "black iron",
+    "olive green",
+    "violet"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "elf",
+   "body": "athletic",
+   "enemy": "Elven show thrall who throws rows of slim knives without once looking at her target",
+   "wears": "sequinned violet leotard, knife garters, velvet collar",
+   "colours": [
+    "violet",
+    "silver",
+    "rose"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Wolf-headed thrall-master who hurls hooked chains and drags his chosen prize from the line",
+   "wears": "studded leather vest, chain-wrapped arms, black trousers",
+   "colours": [
+    "silver grey",
+    "black",
+    "wine"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Infamous leather mistress who throws spiked steel hoops and calls them back with a gesture",
+   "wears": "black leather corset, opera gloves, spike-heeled boots",
+   "colours": [
+    "black",
+    "steel",
+    "scarlet"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Spellbound perfume-seller who throws glass vials of drowsy violet scent from his belt",
+   "wears": "vial-hung chest straps, collar, cream breeches",
+   "colours": [
+    "faded cream",
+    "violet",
+    "amber"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Spellbound cupbearer who flings goblets of burning wine at her mistress's unwelcome guests",
+   "wears": "wine silk bandeau, chained cuffs, slit skirt",
+   "colours": [
+    "wine",
+    "gold",
+    "faded cream"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bear",
+   "enemy": "Philtre brewer who hurls round flasks of obedience potion that leave fighters dazed and helpless",
+   "wears": "leather apron over bare torso, flask belt",
+   "colours": [
+    "brown",
+    "magenta",
+    "copper"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "slender",
+   "enemy": "Goblin potion mistress who blows stinging violet powder over enemies from a brass bellows",
+   "wears": "tiny leather corset, goggles, puffed short skirt",
+   "colours": [
+    "violet",
+    "brass",
+    "moss green"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "elf",
+   "body": "mature",
+   "enemy": "Renowned elven perfumer whose swinging censer drowns the whole field in will-dissolving smoke",
+   "wears": "open brocade robe, leather waist cincher",
+   "colours": [
+    "plum",
+    "silver",
+    "smoke grey"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Mistress of the stillroom who brews the thralls' nightly draught and hurls it boiling",
+   "wears": "copper-buckled corset, rolled gloves, leather half-apron",
+   "colours": [
+    "copper",
+    "dark grey",
+    "poison green"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "Western human",
+   "body": "lean",
+   "enemy": "Travelling mesmerist who swings a silver pendulum until his enemies' arms grow heavy",
+   "wears": "shabby violet tailcoat, bare chest, leather belt",
+   "colours": [
+    "violet",
+    "dark grey",
+    "silver"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Cat-eared charmer whose slowly turning spiral parasol makes fighters dizzy, slow and clumsy",
+   "wears": "cream lace corset, short ruffled skirt, choker",
+   "colours": [
+    "faded cream",
+    "black",
+    "wine"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Spellbound mirror-bearer who shows enemies their own blank-eyed reflections and drains their courage",
+   "wears": "silver blindfold, body chains, long grey loincloth",
+   "colours": [
+    "silver",
+    "dark grey",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Rope enchantress who knots a violet cord, tightening the limbs of whoever she watches",
+   "wears": "rope-laced leather bodice, bare legs, sandals",
+   "colours": [
+    "violet",
+    "tan",
+    "black"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Handsome lord mesmerist whose glowing gaze makes a whole squad lower its weapons",
+   "wears": "fur-collared cloak, chest harness, black leather trousers",
+   "colours": [
+    "black",
+    "violet",
+    "silver"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Veiled enchantress who drops seven veils in turn, each one slowing her enemies further",
+   "wears": "layered sheer veils, jewelled bodice, hip chains",
+   "colours": [
+    "wine",
+    "rose",
+    "gold"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Spellbound court mage who looses a storm on everyone whenever his leash is tugged",
+   "wears": "glowing leashed collar, torn half-robe, cuffs",
+   "colours": [
+    "storm blue",
+    "dark grey",
+    "violet"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "siren",
+   "body": "slender",
+   "enemy": "Pale siren whose song rolls over the whole squad in crushing violet waves",
+   "wears": "shell-grey corset, wet silk skirt, pearl choker",
+   "colours": [
+    "pearl grey",
+    "violet",
+    "sea green"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Orc enchanter who strikes a great bronze gong, sending shockwaves of light through everyone",
+   "wears": "wine sash, bronze arm rings, leather kilt",
+   "colours": [
+    "bronze",
+    "wine",
+    "olive green"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Elven thrall chained to her hand harp, whose chords slash everyone standing before her",
+   "wears": "fine wrist chains, cream silk slip, collar",
+   "colours": [
+    "faded cream",
+    "gold",
+    "pale violet"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "siren",
+   "body": "hunk",
+   "enemy": "Siren prince, idol of a hundred thralls, whose rising chorus shatters armour across the field",
+   "wears": "pearl chest chains, low midnight silk wrap",
+   "colours": [
+    "midnight blue",
+    "pearl white",
+    "violet"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Weaver enchantress whose hundreds of glowing violet threads lash every enemy at once",
+   "wears": "thread-laced grey corset, long split skirt",
+   "colours": [
+    "dark grey",
+    "violet",
+    "bone white"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Spellbound fire mage, hands cuffed together, who gathers and hurls one huge fireball",
+   "wears": "glowing joined cuffs, shoulder chains, scorched trousers",
+   "colours": [
+    "ember orange",
+    "dark grey",
+    "steel"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "House mesmerist who levels a crystal-tipped riding crop and fires one piercing violet mind-bolt",
+   "wears": "laced wine corset, slit leather skirt, cream off-shoulder sleeves",
+   "colours": [
+    "wine",
+    "faded cream",
+    "violet"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Elven gaze-enchanter who focuses his stare through a great hand lens into one beam",
+   "wears": "sleeveless grey coat, leather corset belt, gloves",
+   "colours": [
+    "dove grey",
+    "amethyst",
+    "brass"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Spellbound dragonkin sorceress whose unlocked collar releases one roaring lance of wine-red flame",
+   "wears": "open steel collar, scale-leather bikini, arm chains",
+   "colours": [
+    "wine",
+    "black",
+    "steel"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "enemy": "Cat-headed arch-mesmerist who whispers one deadly bolt at each rival and rarely needs another",
+   "wears": "velvet cloak, bare chest, jewelled leather belt",
+   "colours": [
+    "midnight purple",
+    "white",
+    "emerald"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Heart-stealing enchantress who draws light from kneeling thralls into a single killing spear",
+   "wears": "gold-chained wine corset, sheer train, heart locket",
+   "colours": [
+    "wine",
+    "gold",
+    "violet"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Spellbound candle-bearer whose violet candle smoke coils into chained phantom serpents that strike for him",
+   "wears": "iron collar, candle-studded shoulder harness, wrist chains, cream loincloth",
+   "colours": [
+    "faded cream",
+    "violet",
+    "dark grey"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "curvy",
+   "enemy": "Bell mistress who rings once, and ghostly collared servants rise to fight around her",
+   "wears": "bell-hung corset, dark hooded capelet, garters",
+   "colours": [
+    "dark grey",
+    "silver",
+    "pale violet"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "goblin",
+   "body": "slender",
+   "enemy": "Goblin leash-keeper whose empty collars float up and fight as unseen captives",
+   "wears": "leash-draped harness, big key ring, short trousers",
+   "colours": [
+    "wine",
+    "moss green",
+    "steel"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Sleepwalking thrall whose nightmares climb out of her long shadow to fight for her",
+   "wears": "satin blindfold, cream nightslip, trailing ankle chain",
+   "colours": [
+    "faded cream",
+    "black",
+    "violet"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Grand puppet-master who fights through five armoured life-sized marionettes strung from his fingers",
+   "wears": "ringed gauntlets, open theatre coat, leather harness",
+   "colours": [
+    "scarlet",
+    "black",
+    "steel"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Mistress of mirrors who calls glassy copies of her past favourites out to fight",
+   "wears": "mirror-studded corset, silver gown slit high",
+   "colours": [
+    "silver",
+    "violet",
+    "ice blue"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Spellbound lamp-bearer whose violet lantern wraps nearby thralls in a soft glowing shield",
+   "wears": "brass collar, chest chains, dark grey wrap",
+   "colours": [
+    "brass",
+    "violet",
+    "dark grey"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Spellbound healer who silently binds her allies' wounds with glowing cream bandages",
+   "wears": "wrapped bandage bandeau, leather straps, short skirt",
+   "colours": [
+    "faded cream",
+    "wine",
+    "steel"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Ribbon-binder enchanter who ties glowing violet ribbons round thralls' arms, making them strike harder",
+   "wears": "black leather harness, ribbon-wound forearms, wine sash, loose silk trousers",
+   "colours": [
+    "black",
+    "violet",
+    "wine"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Orc harness mistress who tightens her thralls' straps and hardens them with spell-light",
+   "wears": "tooled leather corset, buckle belt, high boots",
+   "colours": [
+    "tan",
+    "olive green",
+    "violet"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bara",
+   "enemy": "Adored enchanter whose touch under the chin leaves each thrall shielded, healed and fearless",
+   "wears": "white fur mantle, broad leather harness, trousers",
+   "colours": [
+    "white",
+    "wine",
+    "silver"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "High mistress of collars whose giant silver key unlocks hidden strength in every thrall",
+   "wears": "keyhole-cut leather gown, steel waist cincher",
+   "colours": [
+    "dark grey",
+    "silver",
+    "wine"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "lean",
+   "enemy": "Spellbound wolf-headed shaman who shakes a chain rattle, marking enemies with burning signs",
+   "wears": "bone-hung collar, rawhide harness, hide loincloth",
+   "colours": [
+    "brown",
+    "bone white",
+    "violet"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Candle witch who drips hot wax on little effigies, and her enemies burn",
+   "wears": "wax-spattered corset, candle belt, ragged grey skirt",
+   "colours": [
+    "dark grey",
+    "candle yellow",
+    "wine"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "mature",
+   "enemy": "Ink enchanter who writes a name in wine-red ink, and its owner starts burning",
+   "wears": "loose dark robe off shoulders, leather bracers",
+   "colours": [
+    "ink black",
+    "wine",
+    "parchment"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Kiss-witch whose blown kisses leave burning violet lip marks on whoever they reach",
+   "wears": "plunging rose corset, lace gloves, stockings",
+   "colours": [
+    "rose",
+    "violet",
+    "black"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Dragon-headed curse-lord whose floating red-hot chains burn everyone who will not kneel",
+   "wears": "spiked leather mantle, chain belt, long loincloth",
+   "colours": [
+    "black",
+    "molten red",
+    "steel"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Many-times-widowed enchantress whose stolen wedding rings each hold a different burning curse",
+   "wears": "black mourning veil, laced corset, slit gown",
+   "colours": [
+    "black",
+    "gold",
+    "violet"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Spellbound menagerie keeper chained by the wrist to the black panther that hunts for him",
+   "wears": "wrist-to-collar chain, leather straps, cream loincloth",
+   "colours": [
+    "black",
+    "faded cream",
+    "amber"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Spellbound elven owl-keeper whose huge glowing-eyed owl dives at faces on her silent signal",
+   "wears": "long falconry glove, feathered bodice, collar",
+   "colours": [
+    "tawny brown",
+    "violet",
+    "faded cream"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bear",
+   "enemy": "Bear-tamer enchanter who sends a collared, blank-eyed brown bear lumbering in ahead of him",
+   "wears": "open fur coat, chest harness, leather trousers",
+   "colours": [
+    "brown",
+    "dark grey",
+    "wine"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Moth enchantress who smothers enemies under hundreds of dusty violet-winged moths",
+   "wears": "pale silk corset, wing-patterned sheer shawl",
+   "colours": [
+    "dusty violet",
+    "faded cream",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Lion-tamer lord who commands three spellbound white lions with a snapping whip",
+   "wears": "braided wine jacket worn open, high boots",
+   "colours": [
+    "wine",
+    "white",
+    "gold"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Menagerie queen whose spellbound griffin, collared in steel, tears apart anyone she points at",
+   "wears": "feathered leather corset, talon gauntlet, thigh boots",
+   "colours": [
+    "bronze",
+    "steel",
+    "violet"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Spellbound temple boxer who strikes in a trance, bruises fading whenever his collar glows",
+   "wears": "glowing collar, wrapped fists, faded saffron trousers",
+   "colours": [
+    "saffron",
+    "violet",
+    "faded cream"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Spellbound wrestler who feels no pain, throwing enemies bare-handed while her wounds close",
+   "wears": "leather wrestling harness, bandeau, short trunks",
+   "colours": [
+    "wine",
+    "brown",
+    "steel"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "spellbound thralls",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Elven dancer thrall, wrists cuffed behind his back, who fights with whirling barefoot kicks",
+   "wears": "steel wrist cuffs, ankle bells, violet loincloth",
+   "colours": [
+    "violet",
+    "steel",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "masters and mistresses",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Pressure-point mistress who numbs limbs with two fingers and drinks in the lost strength",
+   "wears": "backless grey leather bodice, slit trousers, barefoot",
+   "colours": [
+    "dark grey",
+    "jade",
+    "wine"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "masters and mistresses",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Undefeated orc wrestling-master who crushes challengers in his arms and drains their vigour",
+   "wears": "champion's steel belt, studded bracers, leather trunks",
+   "colours": [
+    "slate green",
+    "steel",
+    "wine"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "spellbound thralls",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "The house's unbeaten wolfkin favourite, whose bare fists break shields and whose wounds vanish",
+   "wears": "white leather harness bodice, silver collar, hand wraps",
+   "colours": [
+    "white",
+    "silver",
+    "violet"
+   ]
+  }
+ ],
+ "read": true
+}

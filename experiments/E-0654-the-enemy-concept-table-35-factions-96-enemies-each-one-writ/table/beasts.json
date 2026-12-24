@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "Musk ox that plants its hooves and blocks the way with a wall of horn",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bull-sized, humped and square, dark umber wool hanging to its hooves, pale tan saddle, slate horn plate across the brow, small black eyes",
+  "expression": "stubborn, lowered glare",
+  "clothes": "",
+  "weapon": "Thick helmet-like horns with down-curved, upturned tips",
+  "colours": [
+   "dark umber",
+   "tan",
+   "slate"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "Dire badger, low and broad, that holds its ground and claws whatever steps close",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pony-heavy and flat-backed, coarse slate fur, black legs and belly, cream face with two bold black stripes, tiny round ears",
+  "expression": "teeth-bared snarl",
+  "clothes": "",
+  "weapon": "Long cream digging claws and crushing jaws",
+  "colours": [
+   "slate",
+   "black",
+   "cream"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "Giant pangolin that curls into a plated ball and lashes out with its scaled tail",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cart-sized, covered in overlapping bronze scales with sharp dark umber edges, narrow bare tan snout, small wet black eyes",
+  "expression": "wary, sidelong stare",
+  "clothes": "",
+  "weapon": "Broad, heavy tail edged with razor scales",
+  "colours": [
+   "tan",
+   "bronze",
+   "dark umber"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "Old bighorn ram that meets every charge skull first and never gives a step",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pony-sized, deep-chested, short dusty brown fur, cream muzzle and rump, a long crack down his scarred brow, yellow eyes with bar pupils",
+  "expression": "calm, immovable stare",
+  "clothes": "",
+  "weapon": "Massive full-curl slate horns, chipped and ridged",
+  "colours": [
+   "brown",
+   "cream",
+   "slate"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "Towering bison bull, broken spears in his mane, who stands between hunters and herd",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-high at the hump, brown hindquarters, huge matted dark umber mane bristling with snapped spear shafts and faded red rags, steaming nostrils",
+  "expression": "grim, smouldering fury",
+  "clothes": "",
+  "weapon": "Short thick black horns and a battering-ram forehead",
+  "colours": [
+   "dark umber",
+   "brown",
+   "blood red"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "Colossal cave bear mother who fills her den mouth and swats back all comers",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Elephant-sized, high-shouldered, domed forehead, thick slate fur with dark umber legs, bald tan scars raked across her muzzle and shoulder",
+  "expression": "roaring, protective rage",
+  "clothes": "",
+  "weapon": "Shield-wide forepaws with blunt dark claws",
+  "colours": [
+   "slate",
+   "dark umber",
+   "tan"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "who": "Brown bear that rears up slowly and brings both forepaws crashing down",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Twice a man's height when upright, heavy brown fur, tan muzzle and chest, hanging belly, round ears, one ear notched",
+  "expression": "heavy-browed scowl",
+  "clothes": "",
+  "weapon": "Two huge forepaws with long black claws",
+  "colours": [
+   "brown",
+   "tan",
+   "black"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "who": "Wild aurochs that paws the earth, then gores with long forward-swept horns",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high at the shoulder, sleek black hide, dark umber stripe along the spine, cream ring around the muzzle, thick corded neck",
+  "expression": "snorting, white-eyed anger",
+  "clothes": "",
+  "weapon": "Long cream horns with black tips, swept forward",
+  "colours": [
+   "black",
+   "dark umber",
+   "cream"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "who": "Huge bear-man who swings a whole uprooted sapling in slow, crushing sweeps",
+  "member": "beast-men",
+  "sex": "man",
+  "people": "bear-man",
+  "body": "bara",
+  "look": "Brown bear's head, short brown fur over massive shoulders and chest, tan muzzle, amber eyes, three pale claw scars across one pectoral",
+  "expression": "low, rumbling growl",
+  "clothes": "Short tan hide loincloth, thick rope belt with a blood-red rag knotted at the hip, tan leather wrist straps",
+  "weapon": "Uprooted sapling, root ball as the club head",
+  "colours": [
+   "brown",
+   "tan",
+   "blood red"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "who": "Woolly rhinoceros that gathers speed slowly and flattens whole shield lines with its horn",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wagon-sized, humped, shaggy rust-coloured wool, wrinkled bare slate face and feet, tiny cream-lashed eyes, frayed ears",
+  "expression": "short-sighted, ill-tempered squint",
+  "clothes": "",
+  "weapon": "Long flat cream front horn, shorter one behind",
+  "colours": [
+   "rust",
+   "slate",
+   "cream"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "who": "Mammoth bull with crossed, battle-chipped tusks that stamps and sweeps fighters aside",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tower-tall, high domed head, long dark umber fur hanging in ropes, brown wrinkled trunk, small amber eyes under a shaggy fringe",
+  "expression": "trumpeting, ancient wrath",
+  "clothes": "",
+  "weapon": "Enormous curling ivory tusks, crossed and chipped",
+  "colours": [
+   "dark umber",
+   "ivory",
+   "brown"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "who": "House-tall ground sloth that rakes down slowly with claws as long as scythes",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Upright on thick hind legs and tail, tangled tan fur streaked with green moss, small blunt head, black eye-stripes, long grey tongue",
+  "expression": "drowsy, heavy-lidded menace",
+  "clothes": "",
+  "weapon": "Black, scythe-long hooked claws on both forelimbs",
+  "colours": [
+   "tan",
+   "moss green",
+   "black"
+  ]
+ },
+ {
+  "id": "rogue-normal-a",
+  "who": "Lean grey wolf that darts in, bites at the hamstrings and springs away",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Long-legged and narrow, slate winter fur, cream cheeks and belly, dark umber saddle along the back, pale yellow eyes",
+  "expression": "fixed, hungry stare",
+  "clothes": "",
+  "weapon": "Snapping jaws with long white fangs",
+  "colours": [
+   "slate",
+   "cream",
+   "dark umber"
+  ]
+ },
+ {
+  "id": "rogue-normal-b",
+  "who": "Tuft-eared lynx that pounces from cover and rakes with quick hind claws",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Large-dog-sized, tawny fur with black spots, cream cheek ruffs, tall black ear tufts, stub tail, oversized paws, green-gold eyes",
+  "expression": "ears-flat hiss",
+  "clothes": "",
+  "weapon": "Hooked claws on powerful hind legs",
+  "colours": [
+   "tan",
+   "cream",
+   "black"
+  ]
+ },
+ {
+  "id": "rogue-elite-a",
+  "who": "Man-long winter stoat that spirals up armoured fighters in a blink and bites the throat",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Long as a tall man, rope-supple and low-slung, pure white fur, black tail tip, flat narrow head, bead-black eyes, blood-red stained muzzle and throat",
+  "expression": "bright-eyed, murderous focus",
+  "clothes": "",
+  "weapon": "Needle-sharp fangs and a coiling, gripping body",
+  "colours": [
+   "white",
+   "black",
+   "blood red"
+  ]
+ },
+ {
+  "id": "rogue-elite-b",
+  "who": "Spiral-horned blackbuck that bounds through the line, stabs twice and leaps clear",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Slim antelope, glossy black back and neck, cream belly and eye rings, tan knees, fine thin legs, large dark eyes",
+  "expression": "proud, nostrils flared",
+  "clothes": "",
+  "weapon": "Two long spiral horns, sharp as rapiers",
+  "colours": [
+   "black",
+   "cream",
+   "tan"
+  ]
+ },
+ {
+  "id": "rogue-boss-a",
+  "who": "Notorious man-eating leopard, long and scarred, that strikes one victim and vanishes",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-long, low-slung, ochre fur with black rosettes, torn hide along the ribs, split upper lip, blood-red muzzle, pale gold eyes",
+  "expression": "cold, patient stare",
+  "clothes": "",
+  "weapon": "Long yellowed fangs and hooked black claws",
+  "colours": [
+   "ochre",
+   "black",
+   "blood red"
+  ]
+ },
+ {
+  "id": "rogue-boss-b",
+  "who": "Infamous leopard queen who drops on chieftains by night, slashing with iron-clawed gauntlets",
+  "member": "beastmasters and hunters",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "slender",
+  "look": "Striking adult face, deep brown skin, high cheekbones, long thin black braids, one gold eye, one milky, three pale claw scars crossing the blind side",
+  "expression": "haughty, predatory calm",
+  "clothes": "Black leopard pelt worn as hood and cape, its fanged upper jaw over her brow, black hide bandeau, tiny loincloth on a blood-red cord, bare feet",
+  "weapon": "Two bronze-banded gauntlets with long curved iron claws",
+  "colours": [
+   "black",
+   "bronze",
+   "blood red"
+  ]
+ },
+ {
+  "id": "berserker-normal-a",
+  "who": "Stocky wolverine that hurls itself at far bigger foes in a biting frenzy",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Knee-high, thick-necked and bow-legged, shaggy dark umber fur, tan bands along the flanks, black mask, bushy tail",
+  "expression": "frothing, wide-jawed snarl",
+  "clothes": "",
+  "weapon": "Bone-cracking teeth and long curved claws",
+  "colours": [
+   "dark umber",
+   "tan",
+   "black"
+  ]
+ },
+ {
+  "id": "berserker-normal-b",
+  "who": "Feral fighting dog with torn ears that locks its jaws on and shakes",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Barrel-chested, short brown coat, slate muzzle and chest, ragged torn ears, wide blocky jaw, bite scars over the shoulders",
+  "expression": "drooling, wild-eyed rage",
+  "clothes": "Broken rust-coloured iron collar with a short snapped chain",
+  "weapon": "Wide locking jaws with thick teeth",
+  "colours": [
+   "brown",
+   "slate",
+   "rust"
+  ]
+ },
+ {
+  "id": "berserker-elite-a",
+  "who": "Bristling boar-man who charges squealing with two hatchets and no thought of guarding",
+  "member": "beast-men",
+  "sex": "man",
+  "people": "boar-man",
+  "body": "musclegut",
+  "look": "Boar's head, dark umber bristles raised in a mohawk down his back, tan hairy belly, thick arms, one tusk broken, bloodshot eyes",
+  "expression": "squealing, mouth-wide fury",
+  "clothes": "Ragged blood-red loincloth, wide dark leather belt hung with tusks",
+  "weapon": "Two notched iron hatchets with tan wooden hafts",
+  "colours": [
+   "blood red",
+   "dark umber",
+   "tan"
+  ]
+ },
+ {
+  "id": "berserker-elite-b",
+  "who": "Starved dire wolf, all ribs and teeth, that savages anything warm in reach",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-tall and gaunt, ribs and hips jutting, patchy slate fur over bare black skin, sunken blood-red eyes, hanging tongue",
+  "expression": "crazed, starving leer",
+  "clothes": "",
+  "weapon": "Oversized jaws crowded with long crooked teeth",
+  "colours": [
+   "slate",
+   "black",
+   "blood red"
+  ]
+ },
+ {
+  "id": "berserker-boss-a",
+  "who": "One-eyed sabre-toothed cat that leaps on its prey and stabs with enormous fangs",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-sized, huge forequarters, sloping back, scarred tawny fur, bobbed tail, blood-red chin, one amber eye, the other a sealed scar",
+  "expression": "jaws-agape, savage roar",
+  "clothes": "",
+  "weapon": "Two sword-long ivory fangs and heavy forepaws",
+  "colours": [
+   "tan",
+   "ivory",
+   "blood red"
+  ]
+ },
+ {
+  "id": "berserker-boss-b",
+  "who": "Ox-high red boar that ploughs through whole companies, tusks tossing men skyward",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Mountain of muscle, blood-red hide, tall crest of red bristles from brow to tail, black snout and hooves, tiny burning eyes",
+  "expression": "blind, foaming rage",
+  "clothes": "",
+  "weapon": "Four upswept ivory tusks, the lower pair arm-long",
+  "colours": [
+   "blood red",
+   "black",
+   "ivory"
+  ]
+ },
+ {
+  "id": "sniper-normal-a",
+  "who": "Wild huntress who draws a tall longbow slowly and drops her target from cover",
+  "member": "beastmasters and hunters",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Freckled fair skin, strong jaw, loose chestnut hair with leaves caught in it, hazel eyes, a green paint stripe across the nose",
+  "expression": "steady, breath-held focus",
+  "clothes": "Tan deerskin halter, short brown hide skirt, moss-green cloth belt, brown leather arm guard, soft ankle boots",
+  "weapon": "Tall yew longbow and long goose-feathered arrows",
+  "colours": [
+   "brown",
+   "tan",
+   "moss green"
+  ]
+ },
+ {
+  "id": "sniper-normal-b",
+  "who": "Bearded vulture that circles high and drops heavy bones onto helmets below",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-wide body, vast narrow slate wings, rust-coloured breast, cream head, black bristle beard under the beak, red-ringed eyes",
+  "expression": "cold, measuring glance",
+  "clothes": "",
+  "weapon": "Heavy leg bone gripped in its talons",
+  "colours": [
+   "rust",
+   "slate",
+   "cream"
+  ]
+ },
+ {
+  "id": "sniper-elite-a",
+  "who": "Man-high hooded cobra that rears far back and spits blinding venom at eyes",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Thigh-thick coils, smooth dark umber scales with ochre bands, wide spread hood marked with two black eyespots, glossy black eyes",
+  "expression": "still, unblinking threat",
+  "clothes": "",
+  "weapon": "Forward-spitting fangs shooting thin jets of venom",
+  "colours": [
+   "dark umber",
+   "ochre",
+   "black"
+  ]
+ },
+ {
+  "id": "sniper-elite-b",
+  "who": "Pony-sized chameleon that waits motionless, then fires its clubbed tongue like a harpoon",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pebbled skin patterned like brown bark and green moss, tall head casque, turret eyes pointing different ways, pincer feet, coiled tail",
+  "expression": "blank, swivel-eyed patience",
+  "clothes": "",
+  "weapon": "Very long blood-red tongue with a clubbed tip",
+  "colours": [
+   "brown",
+   "moss green",
+   "blood red"
+  ]
+ },
+ {
+  "id": "sniper-boss-a",
+  "who": "Notorious wild trapper who lies in wait and fells one captain with each long-barrelled shot",
+  "member": "beastmasters and hunters",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Rugged adult face, frost-reddened fair skin, wavy dark auburn hair to the jaw, heavy stubble, pale green eyes, powder burn across one cheekbone",
+  "expression": "cold, one-eyed aim",
+  "clothes": "White hare-fur hood and short shoulder cape over a bare muscled chest, snug dark umber buckskin breeches, blood-red sash, powder horn on a strap",
+  "weapon": "Very long flintlock rifle, its stock wrapped in snakeskin",
+  "colours": [
+   "white",
+   "dark umber",
+   "blood red"
+  ]
+ },
+ {
+  "id": "sniper-boss-b",
+  "who": "Vast golden eagle that hovers far behind the pack and drops boulders onto one fighter",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wings as wide as a barn, dark umber plumage, gleaming gold hackles on head and neck, heavy hooked beak, thick feathered legs, fierce gold eyes",
+  "expression": "regal, measuring glare",
+  "clothes": "",
+  "weapon": "Ox-sized slate boulder clutched in huge black talons",
+  "colours": [
+   "dark umber",
+   "gold",
+   "slate"
+  ]
+ },
+ {
+  "id": "shooter-normal-a",
+  "who": "Grumpy porcupine that turns its back and shakes loose volley after volley of quills",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Sheep-sized and round, huge fan of black-and-cream banded quills, blunt brown face, stubby legs, long whiskers, small dark eyes",
+  "expression": "grumpy over-the-shoulder scowl",
+  "clothes": "",
+  "weapon": "Rattling back and tail of loose, barbed quills",
+  "colours": [
+   "black",
+   "cream",
+   "brown"
+  ]
+ },
+ {
+  "id": "shooter-normal-b",
+  "who": "Lean wild hunter who runs with the wolves, loosing quick arrows from a short bow",
+  "member": "beastmasters and hunters",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "lean",
+  "look": "Sun-browned skin, wiry muscle, shaggy shoulder-length black hair, clean-shaven narrow face, dark eyes, red paint fangs on his cheeks",
+  "expression": "keen, wolfish alertness",
+  "clothes": "Slate wolf-hide loincloth, tan hip quiver on a blood-red cord, slate fur leg wraps, bare chest",
+  "weapon": "Short recurved bow with red-fletched arrows",
+  "colours": [
+   "slate",
+   "tan",
+   "blood red"
+  ]
+ },
+ {
+  "id": "shooter-elite-a",
+  "who": "Man-high crag hoopoe whose beating wings whip out volley after volley of razor-edged feathers",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high bird, rust breast and neck, tall fanned crest of black-tipped blade feathers, broad black-and-cream barred wings, long curved black bill, orange eyes",
+  "expression": "crest-raised, piercing glare",
+  "clothes": "",
+  "weapon": "Razor-edged black-and-cream feathers flung from both wings",
+  "colours": [
+   "rust",
+   "black",
+   "cream"
+  ]
+ },
+ {
+  "id": "shooter-elite-b",
+  "who": "Jungle huntress who puffs dart after dart from a long, feathered blowpipe",
+  "member": "beastmasters and hunters",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Warm brown skin, full lips, short curly black hair, dark green eyes, rows of white dots painted over her brow and collarbones",
+  "expression": "sly, one-eyed aim",
+  "clothes": "Moss-green snakeskin breast wrap, tan hide thong loincloth, belt of red-tufted darts, snakeskin anklets",
+  "weapon": "Long cane blowpipe hung with red feathers",
+  "colours": [
+   "moss green",
+   "tan",
+   "blood red"
+  ]
+ },
+ {
+  "id": "shooter-boss-a",
+  "who": "Red-maned manticore with a lion's face, whipping flights of spikes from its tail",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Elephant-sized lion body, tan hide, wild blood-red mane, three rows of teeth, black segmented tail arched over its back, yellow eyes",
+  "expression": "gloating, many-toothed snarl",
+  "clothes": "",
+  "weapon": "Whipping tail with a bulb of black spikes",
+  "colours": [
+   "blood red",
+   "tan",
+   "black"
+  ]
+ },
+ {
+  "id": "shooter-boss-b",
+  "who": "Ox-sized horned lizard, flat and thorny, that spits rapid jets of scalding red venom",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wide pancake-flat body, tan scales blotched with rust, thorn fringes along the flanks, crown of head horns, red-rimmed swollen eyes",
+  "expression": "sour, wide-mouthed scowl",
+  "clothes": "",
+  "weapon": "Steaming jets of blood-red venom from its mouth",
+  "colours": [
+   "tan",
+   "rust",
+   "blood red"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "Red-faced snow monkey that stands up front and hurls stones overarm, shrieking",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Waist-high and stout, dense slate fur, cream belly and cheek ruff, bare blood-red face, long yellow canines, amber eyes",
+  "expression": "shrieking, indignant fury",
+  "clothes": "",
+  "weapon": "Fist-sized grey stones, one in each hand",
+  "colours": [
+   "slate",
+   "blood red",
+   "cream"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "Sturdy wild huntress who hurls knobbed throwing clubs from the front of the pack",
+  "member": "beastmasters and hunters",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "thick",
+  "look": "Dark umber skin, broad shoulders and powerful thighs, shaved head, wide nose, brown eyes, ochre bands painted around her upper arms",
+  "expression": "jaw-set, challenging glare",
+  "clothes": "Brown antelope-hide breast wrap, short ochre hide skirt, blood-red woven club sling across her back, bare feet",
+  "weapon": "Knobbed hardwood throwing clubs",
+  "colours": [
+   "brown",
+   "ochre",
+   "blood red"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "Thick-necked boar-man who hurls heavy boar spears from the very front",
+  "member": "beast-men",
+  "sex": "man",
+  "people": "boar-man",
+  "body": "bara",
+  "look": "Boar's head on a massive neck, short dark umber bristles, slate snout, long even tusks, small black eyes, notched left ear",
+  "expression": "sullen, snorting glower",
+  "clothes": "Tan hide kilt, dark leather back harness holding a fan of spears, slate fur shin wraps, bare chest",
+  "weapon": "Heavy boar spears with crossbarred slate-grey heads",
+  "colours": [
+   "dark umber",
+   "tan",
+   "slate"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "Long-armed orange ape that swings heavy spiked fruit by the stalk and lets fly",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-tall with ground-length arms, shaggy burnt-orange hair, broad dark umber face with wide cheek flanges, pot belly, deep-set brown eyes",
+  "expression": "thoughtful, pursed-lipped malice",
+  "clothes": "",
+  "weapon": "Heavy spiked green fruit swung by its stalk",
+  "colours": [
+   "burnt orange",
+   "dark umber",
+   "moss green"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "Mountainous silverback gorilla that beats his chest and heaves boulders two-handed",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Three men tall, black fur with a silver-slate saddle, bare leathery black chest, towering crested skull, brown eyes under a heavy brow",
+  "expression": "bellowing, fangs bared",
+  "clothes": "",
+  "weapon": "Barrel-sized brown boulder held in both hands",
+  "colours": [
+   "black",
+   "slate",
+   "brown"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "Giant bull moose that scoops up fallen trees on shovel-wide antlers and hurls them",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-high at the shoulder, humped, shaggy dark umber hide, long pale slate legs, heavy drooping muzzle, swinging throat beard, scarred tan antlers, dark eyes",
+  "expression": "head-low, bellowing fury",
+  "clothes": "",
+  "weapon": "Vast shovel-shaped antlers heaving a splintered tree trunk",
+  "colours": [
+   "dark umber",
+   "slate",
+   "tan"
+  ]
+ },
+ {
+  "id": "alchemist-normal-a",
+  "who": "Plump skunk that stands on its forepaws and sprays a choking yellow cloud",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Terrier-sized and plump, fluffy black fur, two broad white stripes, enormous plumed tail held high, pink nose, shiny black eyes",
+  "expression": "smug, upside-down stare",
+  "clothes": "",
+  "weapon": "Choking yellow spray from under its raised tail",
+  "colours": [
+   "black",
+   "white",
+   "sickly yellow"
+  ]
+ },
+ {
+  "id": "alchemist-normal-b",
+  "who": "Wild herb-gatherer who flings gourds of bubbling green plant poison that burst into fumes",
+  "member": "beastmasters and hunters",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Pale skin, delicate pointed chin, long tousled dark red hair, grey eyes, green-stained fingers, a smear of green across one cheek",
+  "expression": "cool, raised-brow contempt",
+  "clothes": "Tan rabbit-fur bandeau, dark umber hide loincloth, belt of small stoppered gourds, thin leather sandals",
+  "weapon": "Stoppered gourds bubbling over with green poison",
+  "colours": [
+   "dark umber",
+   "tan",
+   "sickly green"
+  ]
+ },
+ {
+  "id": "alchemist-elite-a",
+  "who": "Heavy monitor lizard whose dripping bite festers and whose foul breath sickens the line",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Longer than a rowing boat, loose beaded slate hide, dark umber legs, sagging throat, forked yellow tongue, strings of yellow drool",
+  "expression": "dull, open-mouthed hunger",
+  "clothes": "",
+  "weapon": "Dripping serrated teeth and yellow, reeking breath",
+  "colours": [
+   "slate",
+   "dark umber",
+   "sickly yellow"
+  ]
+ },
+ {
+  "id": "alchemist-elite-b",
+  "who": "Boar-sized fire salamander that squirts burning milky poison from glands along its back",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Slick black skin with bright yellow blotches, blood-red throat and toes, blunt round head, bulging black eyes, two rows of back glands",
+  "expression": "placid, wide-mouthed blankness",
+  "clothes": "",
+  "weapon": "Milky poison jets from its back glands",
+  "colours": [
+   "black",
+   "yellow",
+   "blood red"
+  ]
+ },
+ {
+  "id": "alchemist-boss-a",
+  "who": "Honey-smeared bear-man who lobs smoking wild hives that burst into angry swarms",
+  "member": "beast-men",
+  "sex": "man",
+  "people": "bear-man",
+  "body": "bear",
+  "look": "Black-nosed bear's head, shaggy dark umber fur, great round belly, honey dripping from muzzle and chest, golden eyes, bees circling his ears",
+  "expression": "greedy, lip-licking grin",
+  "clothes": "Brown hide apron-loincloth stained with honey, rope shoulder net bulging with golden wild hives",
+  "weapon": "Smoking wild beehive in one raised paw",
+  "colours": [
+   "brown",
+   "honey gold",
+   "dark umber"
+  ]
+ },
+ {
+  "id": "alchemist-boss-b",
+  "who": "Cart-sized marsh toad whose swollen back blisters pop into drifting clouds of poison",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Squat and sagging, warty dark umber skin with moss-green patches, back crowded with glowing yellow blisters, copper eyes with slit pupils",
+  "expression": "bloated, baleful glower",
+  "clothes": "",
+  "weapon": "Bursting back blisters that release yellow poison clouds",
+  "colours": [
+   "dark umber",
+   "moss green",
+   "sickly yellow"
+  ]
+ },
+ {
+  "id": "hexer-normal-a",
+  "who": "Great horned owl whose glowing, unblinking stare makes arms and legs turn heavy.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Knee-high owl, barrel-bodied, barred brown feathers, tan face disc, tall ear tufts, huge glowing amber eyes ringed in black",
+  "expression": "unblinking, stern stare",
+  "clothes": "",
+  "weapon": "glowing amber stare, hooked black talons",
+  "colours": [
+   "brown",
+   "tan",
+   "amber"
+  ]
+ },
+ {
+  "id": "hexer-normal-b",
+  "who": "Bristling black wildcat that crosses the path and trails bad luck like smoke.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Lean, knee-high wildcat, arched back, soot-black fur on end, bottlebrush tail dissolving into slate smoke, pale green eyes, one notched ear",
+  "expression": "flat-eared, spiteful hiss",
+  "clothes": "",
+  "weapon": "trailing curse-smoke, needle claws",
+  "colours": [
+   "black",
+   "slate",
+   "pale green"
+  ]
+ },
+ {
+  "id": "hexer-elite-a",
+  "who": "Pale three-tailed fox whose drifting blue foxfire leads fighters astray and slows them.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wolf-sized slender fox, silky white fur, three long plumed tails, narrow muzzle, blood-red eyes, red crescent mark on the brow",
+  "expression": "cool, sidelong gaze",
+  "clothes": "",
+  "weapon": "floating balls of pale blue foxfire",
+  "colours": [
+   "white",
+   "pale blue",
+   "blood red"
+  ]
+ },
+ {
+  "id": "hexer-elite-b",
+  "who": "Hunched spotted hyena whose echoing cackle drains the strength from sword arms.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Chest-high hyena, massive sloping shoulders, coarse tan fur with umber spots, stiff mane, round ears, violet light glowing in the open throat",
+  "expression": "wide, cackling grin",
+  "clothes": "",
+  "weapon": "violet rippling cackle, bone-cracking jaws",
+  "colours": [
+   "tan",
+   "dark umber",
+   "violet"
+  ]
+ },
+ {
+  "id": "hexer-boss-a",
+  "who": "Tree-thick python whose swaying, shimmering coils lull a whole squad half asleep.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-long python, body thick as an oak, umber scales with gold diamonds shimmering teal, broad flat head, swirling gold eyes",
+  "expression": "calm, hypnotic stare",
+  "clothes": "",
+  "weapon": "shimmering, swaying coils that crush",
+  "colours": [
+   "dark umber",
+   "gold",
+   "teal"
+  ]
+ },
+ {
+  "id": "hexer-boss-b",
+  "who": "Four-horned black he-goat, tall as a horse, whose slit-eyed gaze withers strength.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-tall goat, floor-sweeping black hair, long braided-looking beard, two upright and two down-curling horns, gold slit-pupilled eyes, blood-red tongue",
+  "expression": "cold, lordly contempt",
+  "clothes": "",
+  "weapon": "withering golden gaze, four ridged horns",
+  "colours": [
+   "black",
+   "blood red",
+   "gold"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "Shaggy mountain ram whose crackling fleece throws sparks over everyone when it stamps.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Waist-high stocky ram, slate wool puffed into a huge static ball, brown face and legs, tight-curled horns, pale blue sparks",
+  "expression": "bug-eyed, stubborn glare",
+  "clothes": "",
+  "weapon": "sparking fleece, stamping hooves",
+  "colours": [
+   "slate",
+   "pale blue",
+   "brown"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "Ember-tailed red fox that spins and scatters burning sparks across the whole squad.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Small wiry fox, smouldering rust fur, black legs and ears, singed whiskers, bright orange eyes, bushy tail glowing like a stirred fire",
+  "expression": "eager, sharp-toothed snarl",
+  "clothes": "",
+  "weapon": "burning tail flinging embers",
+  "colours": [
+   "rust",
+   "orange",
+   "black"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "Riderless wild stallion whose stamping hooves send cracks and stone shards rushing outward.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall, heavy-muscled slate stallion, wind-torn black mane and tail, tan muzzle, rolling dark eyes, huge feathered hooves crusted with stone",
+  "expression": "flared nostrils, wild-eyed",
+  "clothes": "",
+  "weapon": "stone-crusted hooves that split the earth",
+  "colours": [
+   "slate",
+   "black",
+   "tan"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "Snow leopard that sweeps its thick tail and drives a blizzard over the squad.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Long, low, powerful cat, frosted white fur with slate rosettes, broad paws, ice-blue eyes, very thick tail streaming snow",
+  "expression": "silent, measuring stare",
+  "clothes": "",
+  "weapon": "blizzard-sweeping tail, broad clawed paws",
+  "colours": [
+   "white",
+   "slate",
+   "ice blue"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "Giant dark stag that gathers storms between his antlers and rains down lightning.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Stag twice a horse's height, storm-dark umber fur, shaggy slate throat, vast many-tined antlers cradling a thundercloud, electric blue eyes",
+  "expression": "grim, towering wrath",
+  "clothes": "",
+  "weapon": "lightning from vast cloud-wreathed antlers",
+  "colours": [
+   "dark umber",
+   "slate",
+   "electric blue"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "Enormous lion with a mane of living flame whose roar rolls fire over everyone.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Elephant-sized lion, tan hide, deep chest, mane of orange and blood-red flame, white-hot eyes, soot-black muzzle, burning tail tuft",
+  "expression": "full-throated, furious roar",
+  "clothes": "",
+  "weapon": "rolling fire roar, massive claws",
+  "colours": [
+   "tan",
+   "orange",
+   "blood red"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-a",
+  "who": "Frost-backed boar that slashes upward with long tusks sheathed in blue ice.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Waist-high boar, wedge-shaped shoulders, dark umber bristles rimed with frost, spine crest of icicles, slate snout steaming, small pale eyes",
+  "expression": "head-down, surly glower",
+  "clothes": "",
+  "weapon": "long tusks sheathed in blue ice",
+  "colours": [
+   "dark umber",
+   "ice blue",
+   "slate"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-b",
+  "who": "Sleek pine marten that fights upright with glowing, red-hot claws.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Knee-high, long-bodied marten standing upright, glossy brown fur, cream bib, round ears, bright black eyes, smoke curling from its forepaws",
+  "expression": "bold, bared needle teeth",
+  "clothes": "",
+  "weapon": "glowing, red-hot foreclaws",
+  "colours": [
+   "brown",
+   "cream",
+   "orange"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-a",
+  "who": "Broad-chested reindeer that fences with sweeping antlers grown into blades of ice.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-sized reindeer, deep chest, pale cream winter fur, thick slate neck ruff, frosted muzzle, wide splayed hooves, antlers tipped with clear ice blades",
+  "expression": "proud, narrowed eyes",
+  "clothes": "",
+  "weapon": "sweeping antlers bladed with ice",
+  "colours": [
+   "cream",
+   "slate",
+   "ice blue"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-b",
+  "who": "Black-bristled boar-man who carves through the front with a flaming tusk-bladed sword.",
+  "member": "beast-men",
+  "sex": "man",
+  "people": "boar-man",
+  "body": "hunk",
+  "look": "Boar's head, short black bristles over a chiselled body, swept-back mohawk crest, one tusk ringed with iron, orange eyes, ash-streaked chest",
+  "expression": "hard, smouldering scowl",
+  "clothes": "Scorched black hide loincloth on a plain leather belt, one shaggy black fur pauldron strapped across the bare chest, blood-red wrist wraps",
+  "weapon": "flaming sword with a giant tusk blade",
+  "colours": [
+   "black",
+   "orange",
+   "blood red"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-a",
+  "who": "Huge black bear whose long claws crackle with lightning and split shields apart.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cottage-high black bear, massive humped shoulders, white jagged chest blaze like a lightning bolt, torn left ear, electric blue sparks along the forelegs",
+  "expression": "low, rumbling snarl",
+  "clothes": "",
+  "weapon": "sword-long claws crackling with lightning",
+  "colours": [
+   "black",
+   "white",
+   "electric blue"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "who": "Wild queen of the herds who duels with an antler sword wreathed in green fire.",
+  "member": "beastmasters and hunters",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Striking adult face, high cheekbones, fair freckled skin, waist-long chestnut hair in loose waves, emerald eyes, white fawn spots painted across the shoulders",
+  "expression": "regal, level challenge",
+  "clothes": "Brown stag-hide bikini laced with sinew, tall antler crown, cream fur mantle off the shoulders, soft knee-high hide boots",
+  "weapon": "antler sword wreathed in green fire",
+  "colours": [
+   "brown",
+   "cream",
+   "emerald"
+  ]
+ },
+ {
+  "id": "summoner-normal-a",
+  "who": "Big croaking raven whose shed feathers turn into a pecking flock of shadow birds.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Eagle-sized raven, ragged black feathers, shaggy throat hackles, heavy chipped slate beak, one violet eye and one milky blind one",
+  "expression": "beak agape, scolding",
+  "clothes": "",
+  "weapon": "flock of violet-edged shadow birds",
+  "colours": [
+   "black",
+   "slate",
+   "violet"
+  ]
+ },
+ {
+  "id": "summoner-normal-b",
+  "who": "Fat, badger-sized rat matriarch whose squeal brings a flood of biting rats.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Badger-sized, pear-shaped rat, greasy brown fur, slate belly, ragged pink ears, long bare pink tail, yellow chisel teeth, beady black eyes",
+  "expression": "bossy, shrill squeal",
+  "clothes": "",
+  "weapon": "swarm of brown rats, chisel teeth",
+  "colours": [
+   "brown",
+   "slate",
+   "pale pink"
+  ]
+ },
+ {
+  "id": "summoner-elite-a",
+  "who": "Beastmistress who blows a curved horn and sends ghostly stampeding deer at the squad.",
+  "member": "beastmasters and hunters",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "voluptuous",
+  "look": "Heart-shaped adult face, full lips, warm ivory skin, black hair in two thick looped braids, dark eyes, pale blue hoofprints painted down one thigh",
+  "expression": "serene, half-lidded focus",
+  "clothes": "Soft tan doeskin halter, low-slung cream hip wrap open at one side, strings of bone beads at neck and waist, bare feet",
+  "weapon": "curved horn, pale blue ghostly deer",
+  "colours": [
+   "tan",
+   "cream",
+   "pale blue"
+  ]
+ },
+ {
+  "id": "summoner-elite-b",
+  "who": "Broad old sow that roots up the ground until charging boars of mud rise.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-broad sow, sagging belly, rust bristles caked in cracked clay, floppy torn ears, wrinkled long snout, short yellowed tusks, tiny dark eyes",
+  "expression": "grumpy, wrinkled squint",
+  "clothes": "",
+  "weapon": "digging snout, charging boars of mud",
+  "colours": [
+   "dark umber",
+   "rust",
+   "clay"
+  ]
+ },
+ {
+  "id": "summoner-boss-a",
+  "who": "Giant white dire wolf whose howl calls a moonlit spirit pack to hunt beside him.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wolf taller than a warhorse, long-legged, white fur, thick slate-tipped ruff, claw scars across the muzzle, pale blue moonlit eyes",
+  "expression": "solemn, commanding gaze",
+  "clothes": "",
+  "weapon": "pale blue spirit wolves, great fangs",
+  "colours": [
+   "white",
+   "slate",
+   "pale blue"
+  ]
+ },
+ {
+  "id": "summoner-boss-b",
+  "who": "Immense old tiger that sends the grey ghosts of its past prey ahead to fight.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Elephant-long tiger, faded burnt-orange fur, broken black stripes, loose jowls, long white whiskers, one chipped fang, clouded grey eyes",
+  "expression": "weary, patient menace",
+  "clothes": "",
+  "weapon": "grey ghosts of deer, oxen and soldiers",
+  "colours": [
+   "burnt orange",
+   "black",
+   "ghost grey"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "Stout, buck-toothed capybara whose warm golden steam closes the wounds of beasts around it.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Thigh-high, barrel-shaped capybara, damp coarse brown fur, blunt tan muzzle, big orange buck teeth, small round ears, golden steam rising off its back",
+  "expression": "utterly unbothered, sleepy eyes",
+  "clothes": "",
+  "weapon": "healing golden steam, big buck teeth",
+  "colours": [
+   "brown",
+   "tan",
+   "pale gold"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "Wild ewe whose drifting tufts of glowing wool wrap allies in soft, tough shields.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Waist-high ewe nearly round with overgrown cream wool, narrow dark umber face, thin umber legs, short back-swept horns, gold-lit fleece tips",
+  "expression": "prim, wary frown",
+  "clothes": "",
+  "weapon": "floating tufts of glowing wool",
+  "colours": [
+   "cream",
+   "dark umber",
+   "pale gold"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "Tall red-crowned crane whose stately dance raises shining wind shields around the pack.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-tall crane, snowy plumage, black neck and trailing wing feathers, blood-red crown, long spear-like bill, stilt-thin black legs",
+  "expression": "poised, haughty calm",
+  "clothes": "",
+  "weapon": "shining wind from wide wings, sharp bill",
+  "colours": [
+   "white",
+   "black",
+   "blood red"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "Grey-muzzled she-wolf who licks packmates whole and howls fresh fury into them.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Large rangy she-wolf, brown fur silvered along back and face, grey muzzle, split ear, deep amber eyes, amber glow on her tongue",
+  "expression": "fierce, protective glare",
+  "clothes": "",
+  "weapon": "amber-glowing howl, worn fangs",
+  "colours": [
+   "brown",
+   "slate",
+   "amber"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "Radiant white hart, golden light in his antlers, who restores every beast around him.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall, graceful hart, gleaming white fur, tan hooves and nose, slender high antlers strung with golden light, liquid gold eyes",
+  "expression": "still, majestic composure",
+  "clothes": "",
+  "weapon": "golden healing light, high sharp antlers",
+  "colours": [
+   "white",
+   "gold",
+   "tan"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "Hill-backed ancient tortoise that raises glowing shell-shaped shields over the whole pack.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-sized tortoise, towering cracked slate shell thick with moss and ferns, amber light in the cracks, wrinkled neck, hooked beak, heavy-lidded amber eyes",
+  "expression": "slow, immovable frown",
+  "clothes": "",
+  "weapon": "glowing amber shell shields, hooked beak",
+  "colours": [
+   "slate",
+   "moss green",
+   "amber"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "Sharp-eyed magpie that drops burning feathers to mark one victim for the pack.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Hawk-sized magpie, glossy black and white feathers, long wedge tail with smouldering red tips, stout black bill, glinting red eyes",
+  "expression": "cocked head, scheming look",
+  "clothes": "",
+  "weapon": "burning red-tipped feathers",
+  "colours": [
+   "black",
+   "white",
+   "blood red"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "Thin black-backed jackal whose yapping sets cold green flames clinging to its prey.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Thin, long-legged jackal, tawny fur, jagged black saddle, oversized pointed ears, narrow muzzle, pale green flame flickering between its teeth",
+  "expression": "frantic, snapping yap",
+  "clothes": "",
+  "weapon": "cold green flames, snapping jaws",
+  "colours": [
+   "tan",
+   "black",
+   "pale green"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "Painted bear-man shaman who shakes a smoking skull staff and curses with red fire.",
+  "member": "beast-men",
+  "sex": "man",
+  "people": "bear-man",
+  "body": "musclegut",
+  "look": "Bear's head, dark umber fur, thick arms and heavy round belly, blood-red spiral painted on the gut, red handprint across the muzzle",
+  "expression": "mid-chant, bellowing",
+  "clothes": "Dark hide loincloth fringed with small ivory bones, wide collar of umber and blood-red feathers, bone anklets",
+  "weapon": "skull-topped staff trailing smoke and red fire",
+  "colours": [
+   "dark umber",
+   "blood red",
+   "ivory"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "Silver-maned baboon, bright-faced, that swings a burning bone rattle and screams curses.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Chest-high baboon, huge silver-slate shoulder mane, bright red and orange ridged face, long yellow fangs, close-set burning eyes, wiry limbs",
+  "expression": "screaming, fangs bared",
+  "clothes": "String of small bones around the neck",
+  "weapon": "burning bone rattle on a long shank",
+  "colours": [
+   "slate",
+   "blood red",
+   "orange"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "Horse-sized black hound with coal-red eyes; whoever it stares at begins to burn.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-sized gaunt hound, smoking short black fur, ember-orange cracks along the ribs, long heavy jaws, cropped-looking ears, blazing coal-red eyes",
+  "expression": "fixed, deathly quiet stare",
+  "clothes": "",
+  "weapon": "burning red stare, smoking jaws",
+  "colours": [
+   "black",
+   "blood red",
+   "orange"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "Great beast-witch under a wolf skull who brands foes with glowing red paw marks.",
+  "member": "beastmasters and hunters",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Mature, sharply beautiful face, pale skin, wild ash-grey hair to the hips, dark-smudged eyes, red paw print painted above the breasts",
+  "expression": "slow, wicked smile",
+  "clothes": "Ivory wolf-skull headdress with a trailing slate pelt, slate fur bandeau, long hide skirt slit to both hips, blood-red cord belt",
+  "weapon": "glowing red paw mark above her open palm",
+  "colours": [
+   "slate",
+   "blood red",
+   "ivory"
+  ]
+ },
+ {
+  "id": "animal-master-normal-a",
+  "who": "Broad houndsman who looses two snarling mastiffs and follows with a cudgel.",
+  "member": "beastmasters and hunters",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "Square-jawed rugged face, ruddy tanned skin, cropped brown hair, thick short beard, broken nose, hairy chest, old bite scars on one forearm",
+  "expression": "gruff, barking shout",
+  "clothes": "Open brown hide vest over a bare chest, snug tan leather breeches, blood-red leash belt, scuffed boots",
+  "weapon": "knotted cudgel, two brindled mastiffs",
+  "colours": [
+   "brown",
+   "tan",
+   "blood red"
+  ]
+ },
+ {
+  "id": "animal-master-normal-b",
+  "who": "Wild badger-keeper who slips the leash on her raging honey badger, then hooks ankles",
+  "member": "beastmasters and hunters",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Bronze skin, round-cheeked adult face, thick honey-streaked brown curls to the shoulders, light brown eyes, broad cream stripe painted from brow to nape",
+  "expression": "fierce, teeth-gritted snarl",
+  "clothes": "Black fur bandeau edged in cream, short tan hide wrap skirt slit at one hip, thick leather forearm guards, bare feet",
+  "weapon": "Long hooked stick, black-and-cream honey badger on a rope leash",
+  "colours": [
+   "black",
+   "cream",
+   "tan"
+  ]
+ },
+ {
+  "id": "animal-master-elite-a",
+  "who": "Mighty bear-keeper who sends her shaggy brown bear crashing in at a shout.",
+  "member": "beastmasters and hunters",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "thick",
+  "look": "Broad handsome face, wind-reddened fair skin, copper hair in one heavy braid, grey eyes, strong thighs and arms, claw scar over one shoulder",
+  "expression": "booming war shout",
+  "clothes": "Dark umber bearskin cape clasped at the throat, brown hide breast band, short fur shorts, blood-red sash, fur-topped boots",
+  "weapon": "shaggy brown bear, heavy iron-shod staff",
+  "colours": [
+   "dark umber",
+   "brown",
+   "blood red"
+  ]
+ },
+ {
+  "id": "animal-master-elite-b",
+  "who": "Long-limbed runner who points his spear and two sprinting cheetahs bring down the prey.",
+  "member": "beastmasters and hunters",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "lean",
+  "look": "Fine-boned adult face, deep brown skin, close-shaved head, ochre stripe from brow to chin, long corded legs, black tear lines painted under the eyes",
+  "expression": "keen, locked on target",
+  "clothes": "Short ochre spotted-hide loincloth, wide blood-red and black bead collar, beaded ankle bands, bare feet",
+  "weapon": "slim long spear, two sprinting cheetahs",
+  "colours": [
+   "ochre",
+   "black",
+   "blood red"
+  ]
+ },
+ {
+  "id": "animal-master-boss-a",
+  "who": "Famed lord of beasts who sends a huge scarred water buffalo charging by voice alone",
+  "member": "beastmasters and hunters",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Strikingly handsome adult face, rich dark skin, long black locs tied back, trimmed beard, golden-brown eyes, long pale horn scar curving across his ribs",
+  "expression": "proud, mid-shout command",
+  "clothes": "Slate buffalo-hide kilt slung low on a wide bronze-buckled belt, bronze armbands, small curved horn pendant, bare chest, laced hide sandals",
+  "weapon": "Snorting slate water buffalo with vast crescent horns",
+  "colours": [
+   "slate",
+   "black",
+   "bronze"
+  ]
+ },
+ {
+  "id": "animal-master-boss-b",
+  "who": "Sow-queen of the thickets whose cart-sized tusker charges wherever her long goad points.",
+  "member": "beastmasters and hunters",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "curvy",
+  "look": "Sharp-chinned adult face, golden skin, black hair in a high topknot pinned with tusks, blood-red paint across the eyes, beauty mark by the lips",
+  "expression": "imperious, chin raised",
+  "clothes": "Dark umber boar-hide corset laced in blood red, matching hide thong, ivory tusk necklace, bristled fur shoulder trim, thigh-high hide boots",
+  "weapon": "long ivory-hooked goad, cart-sized tusked boar",
+  "colours": [
+   "dark umber",
+   "blood red",
+   "ivory"
+  ]
+ },
+ {
+  "id": "monk-normal-a",
+  "who": "Man-high brown hare that boxes upright with blurring paws and kicks off to recover.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high upright hare, rangy, scruffy brown fur, cream belly, long black-tipped ears, one bent, huge hind feet, wide amber eyes",
+  "expression": "wild-eyed, twitchy scowl",
+  "clothes": "",
+  "weapon": "blurring forepaws, huge kicking hind feet",
+  "colours": [
+   "brown",
+   "cream",
+   "amber"
+  ]
+ },
+ {
+  "id": "monk-normal-b",
+  "who": "Bristling red panda that rears up, slaps with quick palms and licks itself whole.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Knee-high, fluffy red panda standing upright, rust fur, black belly and legs, cream face mask, thick ringed tail, shiny black eyes",
+  "expression": "puffed-up, tiny snarl",
+  "clothes": "",
+  "weapon": "quick slapping palms with hooked claws",
+  "colours": [
+   "rust",
+   "black",
+   "cream"
+  ]
+ },
+ {
+  "id": "monk-elite-a",
+  "who": "Long-limbed golden langur that somersaults in, strikes with open palms and licks its cuts closed",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-tall, lean, wiry monkey, silky pale gold fur, bare black face and hands, swept-up cream brow tufts, very long tufted tail, amber eyes",
+  "expression": "cool, level concentration",
+  "clothes": "",
+  "weapon": "Hard black open palms and a whipping tail",
+  "colours": [
+   "pale gold",
+   "black",
+   "cream"
+  ]
+ },
+ {
+  "id": "monk-elite-b",
+  "who": "Helmet-crested cassowary that leaps feet first, kicking again and again with dagger claws.",
+  "member": "wild beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high flightless bird, shaggy black plumes, bare bright blue neck, blood-red wattles, tall horn casque, thick scaly legs, glaring orange eyes",
+  "expression": "mad, beady glare",
+  "clothes": "",
+  "weapon": "dagger-long inner toe claws",
+  "colours": [
+   "black",
+   "bright blue",
+   "blood red"
+  ]
+ },
+ {
+  "id": "monk-boss-a",
+  "who": "Undefeated bear-man wrestler who grapples bare-handed, throws knights and shrugs off his wounds.",
+  "member": "beast-men",
+  "sex": "man",
+  "people": "bear-man",
+  "body": "bara",
+  "look": "Black bear's head, glossy black fur, tan muzzle, tan crescent across an enormous chest, notched ears, huge shoulders and thighs",
+  "expression": "confident, steady stare-down",
+  "clothes": "Blood-red wrestling loincloth, thick tan rope belt knotted at the front, bare chest and feet",
+  "weapon": "bare, massive clawed hands",
+  "colours": [
+   "black",
+   "blood red",
+   "tan"
+  ]
+ },
+ {
+  "id": "monk-boss-b",
+  "who": "Wild fist-fighter who strikes like a tiger with hooked fingers and breathes herself whole.",
+  "member": "beastmasters and hunters",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "athletic",
+  "look": "Fierce angular adult face, sun-browned skin, choppy jaw-length black hair, amber-brown eyes, black tiger stripes painted on arms and toned stomach",
+  "expression": "intense, controlled breath",
+  "clothes": "Burnt-orange tiger-hide breast wrap, short striped loincloth with a black sash, cream cloth wraps on shins and forearms, bare feet",
+  "weapon": "bare hands hooked like tiger claws",
+  "colours": [
+   "burnt orange",
+   "black",
+   "cream"
+  ]
+ }
+]

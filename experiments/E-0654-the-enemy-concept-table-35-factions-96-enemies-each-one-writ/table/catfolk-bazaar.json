@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "Tiger gate guard who bars the way with a tall brass-bound shield and short sword",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "bara",
+  "look": "Tiger head with broad white cheek ruffs, orange fur with thick black stripes, amber eyes, a nick in the left ear",
+  "expression": "stern, unblinking stare",
+  "clothes": "Open sleeveless light mail vest over a bare furred chest, wide violet sash with a gold key, baggy cream trousers",
+  "weapon": "tall brass-bound shield and a short sword",
+  "colours": [
+   "bazaar violet",
+   "brass",
+   "tiger orange"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "Caravan guard who plants a round hide shield and stabs past it with a spear",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "athletic",
+  "look": "Tanned human skin, sandy cat ears and tail, short windblown sand-blonde hair, pale green eyes, freckled nose, strong jaw",
+  "expression": "squinting, wary focus",
+  "clothes": "Cropped steel mail top, saffron wrap knotted low on the hips, leather forearm wraps, laced sandals",
+  "weapon": "round hide shield and a leaf-bladed spear",
+  "colours": [
+   "saffron",
+   "steel grey",
+   "sand"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "Black panther bodyguard who turns blades aside with two spiked steel bucklers",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "hunk",
+  "look": "Panther head, glossy black fur with faint rosettes, bright yellow eyes, square muzzle, three pale claw scars across the chest",
+  "expression": "cold, bored menace",
+  "clothes": "Broad gold collar on a bare chest, separate steel mail sleeves, indigo silk trousers with a narrow gold belt",
+  "weapon": "two spiked steel bucklers, one on each fist",
+  "colours": [
+   "black",
+   "indigo silk",
+   "key gold"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "Auction-house guard who traps blades between the long horns of her parrying shield",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "thick",
+  "look": "Warm brown human skin, rounded tawny lion ears, tufted lion tail, heavy tawny braid over one shoulder, dark eyes, full lips",
+  "expression": "chin raised, daring",
+  "clothes": "Fitted mail bustier, broad rose silk sash over short mail hip skirt, gold thigh bands, leather sandals",
+  "weapon": "small steel shield with two long antelope horns",
+  "colours": [
+   "rose silk",
+   "tawny",
+   "steel grey"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "White-maned lion Warden of the Market Gong who blocks with it and rams foes flat",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "bara",
+  "look": "Huge lion head, pale fur, vast white mane bound with bronze rings, ice-grey eyes, scar across the muzzle",
+  "expression": "heavy-browed glower",
+  "clothes": "Light mail collar over bare shoulders and chest, wide violet sash with a gold key, white silk trousers, bronze arm guards",
+  "weapon": "huge round bronze gong carried as a shield",
+  "colours": [
+   "bronze",
+   "white",
+   "bazaar violet"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "Keeper of the Keys who blocks and batters with an enormous solid gold key",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "voluptuous",
+  "look": "Bronze human skin with dark tiger stripes on shoulders and thighs, orange striped ears and tail, waist-long black-streaked orange hair, gold eyes",
+  "expression": "haughty, half-lidded glare",
+  "clothes": "Gilded mail bikini, heavy belt hung with dozens of keys, long indigo silk skirt panels front and back, gold armlets",
+  "weapon": "enormous solid gold key, tall as she is",
+  "colours": [
+   "key gold",
+   "indigo silk",
+   "burnt orange"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "who": "Ginger tomcat debt enforcer who breaks bones with slow swings of an iron-studded club",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "musclegut",
+  "look": "Broad ginger tomcat head with fat jowls, orange tabby fur, cream belly, copper eyes, one torn ear, crooked nose",
+  "expression": "surly, jaw thrust out",
+  "clothes": "Open indigo vest straining at the shoulders, thick rope sash with a small ledger tucked in, loose grey trousers",
+  "weapon": "long iron-studded wooden club",
+  "colours": [
+   "ginger",
+   "indigo silk",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "who": "Calico warehouse guard who chops down intruders with a broad long-handled bale cleaver",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "thick",
+  "look": "Fair human skin, one orange and one black cat ear, calico tail, white bob patched orange and black, hazel eyes",
+  "expression": "flat, unimpressed scowl",
+  "clothes": "Tight saffron chest wrap, wide leather work belt with a bale hook, cream trousers slit open along the thighs",
+  "weapon": "broad bale cleaver on a long wooden handle",
+  "colours": [
+   "saffron",
+   "leather brown",
+   "cream"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "who": "Black-maned lion spice-pounder who crushes foes with slow swings of a man-tall bronze pestle",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "bara",
+  "look": "Lion head, tawny fur, thick near-black mane tied back in a rough tail, burning orange eyes, heavy muzzle, red-dusted forearms",
+  "expression": "sullen, heavy-lidded glare",
+  "clothes": "Crimson cloth knotted round the neck, bare chest, broad leather lifting belt, crimson silk loincloth, gold arm rings, bare feet",
+  "weapon": "man-tall bronze pestle with a bulbous head",
+  "colours": [
+   "crimson",
+   "bronze",
+   "tawny"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "who": "Debt collector who swings a huge brass merchant's weight on a long chain",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "athletic",
+  "look": "Olive human skin, smoke-grey cat ears and tail, slicked-back grey ponytail, pale yellow eyes, thin scar through the upper lip",
+  "expression": "cool, measuring look",
+  "clothes": "Violet silk halter baring the midriff, short steel mail skirt, brass chain wrapped round both forearms, ankle boots",
+  "weapon": "huge brass merchant's weight on a long chain",
+  "colours": [
+   "brass",
+   "bazaar violet",
+   "smoke grey"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "who": "Towering Persian vault-breaker who swings a bronze-capped battering ram on chains from his shoulders",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "musclegut",
+  "look": "Giant with a flat-faced Persian head, long smoky grey fur, huge ruff, deep orange eyes, one broken lower fang",
+  "expression": "snorting, wrinkled-nose snarl",
+  "clothes": "Heavy leather shoulder harness across a bare chest, violet sash, silk trousers rolled to the knee, bronze anklets",
+  "weapon": "bronze-capped battering ram slung on shoulder chains",
+  "colours": [
+   "smoke grey",
+   "bazaar violet",
+   "bronze"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "who": "Dealer in stolen idols who swings a massive golden cat statue by its long tail",
+  "member": "fences and spies",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "Porcelain human skin, dark brown cat ears and plume tail, glossy walnut hair tumbling over one shoulder, green eyes, beauty mark by the mouth",
+  "expression": "greedy, blazing glare",
+  "clothes": "Rose silk bandeau, walnut-brown silk trousers slit open along the thighs, wide gold belt, mismatched looted necklaces, rings on every finger",
+  "weapon": "massive golden cat idol gripped by its straight tail",
+  "colours": [
+   "rose silk",
+   "dark walnut",
+   "key gold"
+  ]
+ },
+ {
+  "id": "rogue-normal-a",
+  "who": "Brown tabby cutpurse who darts in low, slashing with a hooked knife",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "lean",
+  "look": "Narrow tabby cat head, brown fur with dark mackerel stripes, big yellow-green eyes, long whiskers, one snapped short",
+  "expression": "darting, sharp-eyed",
+  "clothes": "Short dusty blue hooded vest open on the chest, saffron sash hung with cut purses, cropped trousers, bare paws",
+  "weapon": "small hooked knife",
+  "colours": [
+   "tabby brown",
+   "saffron",
+   "dusty blue"
+  ]
+ },
+ {
+  "id": "rogue-normal-b",
+  "who": "Veiled dancing cutthroat who whips out two thin daggers and strikes in spins",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Golden-brown human skin, chestnut cat ears and tail, long loose chestnut curls, kohl-rimmed amber eyes above a veil",
+  "expression": "sultry, narrowed eyes",
+  "clothes": "Rose face veil, bra of gold coins, low sheer rose skirt over silk briefs, sash with dagger sheaths, bare feet",
+  "weapon": "two thin straight daggers",
+  "colours": [
+   "rose silk",
+   "key gold",
+   "chestnut"
+  ]
+ },
+ {
+  "id": "rogue-elite-a",
+  "who": "Cheetah roof-runner who sprints through the line, stabbing with a pair of punch daggers",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "lean",
+  "look": "Small cheetah head with black tear lines, spotted yellow fur, deep chest, very long legs, copper eyes",
+  "expression": "teeth bared, straining",
+  "clothes": "Short indigo loincloth with a narrow belt, black cloth wraps round shins and forearms, small gold hoop earrings",
+  "weapon": "pair of triangular punch daggers",
+  "colours": [
+   "spotted yellow",
+   "indigo silk",
+   "black"
+  ]
+ },
+ {
+  "id": "rogue-elite-b",
+  "who": "Informer who slips behind her mark and strikes with a long hairpin stiletto",
+  "member": "fences and spies",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Creamy human skin, dark-tipped Siamese ears, slim dark tail, straight cream hair half fallen from its knot, vivid blue eyes",
+  "expression": "cool sidelong glance",
+  "clothes": "Backless midnight blue silk dress slit at one thigh, long matching gloves, thin silver half-mask, soft slippers",
+  "weapon": "long silver hairpin stiletto",
+  "colours": [
+   "midnight blue",
+   "cream",
+   "silver"
+  ]
+ },
+ {
+  "id": "rogue-boss-a",
+  "who": "Panther Prince of Cutpurses who cuts everyone in reach with two curved jeweled daggers",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "hunk",
+  "look": "Sleek panther head, short velvet-black fur, brilliant emerald eyes, silver-white whiskers, a row of gold studs along one ear",
+  "expression": "lazy, fanged grin",
+  "clothes": "Open violet silk coat on a bare chest, a tangle of mismatched gold necklaces, tight black trousers, soft boots",
+  "weapon": "two curved daggers with emerald-set hilts",
+  "colours": [
+   "black",
+   "bazaar violet",
+   "emerald"
+  ]
+ },
+ {
+  "id": "rogue-boss-b",
+  "who": "Snow leopard assassin who slices throats with a pair of razor-edged gold fans",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "Pale human skin with faint grey rosettes on the shoulders, thick spotted white tail, white ears, silver-white hair to the waist, ice-blue eyes",
+  "expression": "serene, icy gaze",
+  "clothes": "White silk wrap gown slit to the hip and bare at the shoulders, broad gold choker, white heeled sandals",
+  "weapon": "two razor-edged folding gold fans",
+  "colours": [
+   "white",
+   "key gold",
+   "ice blue"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "who": "Leopard caravan sword who trades steady cuts with a sabre behind a small brass buckler",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "hunk",
+  "look": "Leopard head, golden fur with crisp dark rosettes, hazel eyes, strong square chin tufted white, sun-bleached brow",
+  "expression": "steady, level gaze",
+  "clothes": "Saffron head wrap with a trailing end, open brown leather vest, wide cream trousers, tall dusty riding boots",
+  "weapon": "curved sabre and a small brass buckler",
+  "colours": [
+   "saffron",
+   "spotted gold",
+   "brown"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "who": "Market patrol fighter who parries with a dagger and answers with a curved sword",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "athletic",
+  "look": "Light tan human skin, auburn tabby-striped ears and ringed tail, twin auburn braids, grey eyes, scar on one cheekbone",
+  "expression": "alert, lips pressed tight",
+  "clothes": "Short sleeveless steel mail vest, indigo sash over snug dark shorts, black leather thigh boots, fingerless gloves",
+  "weapon": "curved sword and a wide-guarded parrying dagger",
+  "colours": [
+   "indigo silk",
+   "steel grey",
+   "auburn"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "who": "Serval duelist for hire who lunges with a slim rapier behind a swirling cloak",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "lean",
+  "look": "Small neat serval head with huge upright ears, ochre fur with black spots, very long legs, pale gold eyes",
+  "expression": "one brow arched, disdainful",
+  "clothes": "Short rose silk cloak over one arm, white shirt open to the waist, fitted ochre breeches, tall slim boots",
+  "weapon": "slim rapier with a swept gold hilt",
+  "colours": [
+   "rose silk",
+   "ochre",
+   "white"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "who": "Famed sword dancer who turns every step into a cut from two broad scimitars",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "Deep bronze human skin, black cat ears ringed in gold, sleek black tail, long high ponytail, violet-painted eyelids, golden eyes",
+  "expression": "proud, eyes flashing",
+  "clothes": "Top sewn with gold coins, violet silk scarf tied low over gold briefs, stacked gold anklets and bangles, bare feet",
+  "weapon": "two broad scimitars",
+  "colours": [
+   "bazaar violet",
+   "key gold",
+   "bronze"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "who": "White tiger champion duelist who beats all comers with one jeweled sabre",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "hunk",
+  "look": "White tiger head, snowy fur with charcoal stripes, pale blue eyes, long sword scar slanting down the chest",
+  "expression": "calm, regal contempt",
+  "clothes": "Single gold lion-faced pauldron strapped across a bare chest, wide indigo silk sash, white trousers, gold-tipped boots",
+  "weapon": "long sabre with a ruby-studded gold hilt",
+  "colours": [
+   "white",
+   "indigo silk",
+   "ruby red"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "who": "Caravan mistress who drives foes back with a long sabre and a cracking whip",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "athletic",
+  "look": "Sun-browned human skin, sand-brown ears and tail, wild dark-gold mane of hair with turquoise beads, turquoise eyes, crow's feet",
+  "expression": "commanding, mid-shout",
+  "clothes": "Long saffron coat hanging open, laced brown leather bustier, slim leather trousers, turquoise belt buckle, tall boots",
+  "weapon": "long sabre and a braided leather whip",
+  "colours": [
+   "saffron",
+   "leather brown",
+   "turquoise"
+  ]
+ },
+ {
+  "id": "sniper-normal-a",
+  "who": "Caracal roof watchman who takes slow, careful shots with a long flintlock musket",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "lean",
+  "look": "Caracal head with long black ear tufts, plain russet fur, white chin, dark-lined green eyes, sinewy arms",
+  "expression": "one eye shut, aiming",
+  "clothes": "Dusty indigo shawl round the neck and shoulders, bare chest, brass-capped powder belt, loose brown knee trousers",
+  "weapon": "long brass-fitted flintlock musket",
+  "colours": [
+   "indigo silk",
+   "russet",
+   "brass"
+  ]
+ },
+ {
+  "id": "sniper-normal-b",
+  "who": "Caravan lookout who draws a longbow to full stretch and drops leaders from afar",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Dusky human skin, ash-grey striped ears poking through a hood, grey ringed tail, short ashy fringe, light brown eyes",
+  "expression": "breath held, intent",
+  "clothes": "Sand-coloured hood and short cape, tightly wrapped linen bodice, short saffron skirt, leather arm guard, soft ankle boots",
+  "weapon": "tall plain longbow and a hip quiver",
+  "colours": [
+   "sand",
+   "ash grey",
+   "saffron"
+  ]
+ },
+ {
+  "id": "sniper-elite-a",
+  "who": "Hairless sphynx poisoner who puffs venom darts from a very long blowpipe",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Hairless sphynx cat head, wrinkled brow, dusky pink skin, enormous bat-like ears, slanted venom-green eyes, no whiskers",
+  "expression": "unnerving, wide-eyed stare",
+  "clothes": "Gold ear cuffs, violet silk loincloth, chest sash lined with green-feathered darts and tiny venom vials",
+  "weapon": "blowpipe longer than he is tall, venom darts",
+  "colours": [
+   "dusky pink",
+   "bazaar violet",
+   "venom green"
+  ]
+ },
+ {
+  "id": "sniper-elite-b",
+  "who": "Contract killer who punches bolts through armour with a heavy steel winch crossbow",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "athletic",
+  "look": "Pale human skin, tufted silver lynx ears, short bobbed tail, blunt-cut black hair to the jaw, steel-grey eyes, rose-painted lips",
+  "expression": "emotionless, dead-eyed",
+  "clothes": "Black half-veil over the lower face, laced black leather top, snug leather shorts, thigh garters holding steel bolts, rose silk belt",
+  "weapon": "heavy steel crossbow with a winch",
+  "colours": [
+   "black",
+   "silver",
+   "rose silk"
+  ]
+ },
+ {
+  "id": "sniper-boss-a",
+  "who": "One-eyed snow leopard master of rooftops who looses spear-long arrows from a giant horn bow",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "mature",
+  "look": "Snow leopard head, pale grey fur with smoky rosettes, long white chin beard, one gold eye, the other scarred shut",
+  "expression": "patient, hawkish stare",
+  "clothes": "Indigo half-cape over one shoulder, bare muscled chest, broad gold bracer, pale grey silk trousers, thick braided belt",
+  "weapon": "giant horn bow with spear-long arrows",
+  "colours": [
+   "pale grey",
+   "indigo silk",
+   "key gold"
+  ]
+ },
+ {
+  "id": "sniper-boss-b",
+  "who": "Veiled markswoman of the highest minaret who fells champions with a gigantic panther-mouthed wall gun",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "voluptuous",
+  "look": "Rich dark human skin, black cat ears with pearl drops, long black tail, glossy waist-long black hair, glowing violet eyes above a veil",
+  "expression": "still, merciless stare",
+  "clothes": "Sheer violet face veil, ivory silk bustier, long violet silk skirt slit to both hips, padded gold shoulder guard, ropes of pearls",
+  "weapon": "gigantic ivory-inlaid wall gun on a gilded forked rest",
+  "colours": [
+   "bazaar violet",
+   "ivory",
+   "black"
+  ]
+ },
+ {
+  "id": "shooter-normal-a",
+  "who": "Tuxedo-furred stall guard who fires a pair of flintlock pistols turn and turn about",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "hunk",
+  "look": "Black cat head with white muzzle, white chest blaze and white paws, round yellow eyes, neat white whiskers",
+  "expression": "cocky, head tilted",
+  "clothes": "Open rose silk vest, crossed leather holsters over a bare chest, dark fitted trousers, white sash, buckled shoes",
+  "weapon": "pair of flintlock pistols",
+  "colours": [
+   "black",
+   "white",
+   "rose silk"
+  ]
+ },
+ {
+  "id": "shooter-normal-b",
+  "who": "Toll guard who snaps off quick bolts from a small one-handed crossbow",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "Freckled fair human skin, ginger ears and fluffy ginger tail, bouncy shoulder-length copper curls, bright green eyes, snub nose",
+  "expression": "impatient pout",
+  "clothes": "Indigo silk halter tied at the neck, gold-buckled belt of short bolts, indigo skirt slit on both sides, sandals",
+  "weapon": "small one-handed crossbow",
+  "colours": [
+   "indigo silk",
+   "ginger",
+   "key gold"
+  ]
+ },
+ {
+  "id": "shooter-elite-a",
+  "who": "Ocelot caravan archer who looses three arrows at a time from a short curved bow",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Ocelot head with striped cheeks, tan fur with chained dark blotches, pink nose, huge dark brown eyes, slim limber build",
+  "expression": "quick, lively focus",
+  "clothes": "Long saffron scarf blowing behind, turquoise-beaded quiver belt, saffron loincloth, leather finger guards, bead anklets",
+  "weapon": "short curved bow, three arrows nocked",
+  "colours": [
+   "saffron",
+   "dark spotted tan",
+   "turquoise"
+  ]
+ },
+ {
+  "id": "shooter-elite-b",
+  "who": "Jewel fence who snaps off rapid lead shot from a brass-limbed pellet bow",
+  "member": "fences and spies",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Honey-coloured human skin, mottled black-and-orange ears and tail, long brown side braid streaked orange, one green eye, one amber",
+  "expression": "shrewd, lips pursed",
+  "clothes": "Bottle-green silk headscarf behind the ears, bodice sewn with brass coins, short brown wrap skirt, shot pouches on the hips",
+  "weapon": "brass-limbed pellet bow and lead shot",
+  "colours": [
+   "bottle green",
+   "brass",
+   "tortoiseshell brown"
+  ]
+ },
+ {
+  "id": "shooter-boss-a",
+  "who": "Lion pistol king who empties eight gilded pistols from his chest, one after another",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "bara",
+  "look": "Lion head, golden-brown fur, enormous dark brown mane with powder-singed ends, one gold fang, fierce yellow eyes",
+  "expression": "roaring, fangs bared",
+  "clothes": "Open long dark brown coat with gold trim, eight-holster bandolier over a bare chest, crimson sash, black trousers, boots",
+  "weapon": "eight gilded flintlock pistols",
+  "colours": [
+   "crimson",
+   "dark brown",
+   "key gold"
+  ]
+ },
+ {
+  "id": "shooter-boss-b",
+  "who": "Smuggler queen who rakes the field with a repeating crossbow in each hand",
+  "member": "fences and spies",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "Tawny human skin with leopard spots along the neck, spotted ears and tail, tousled golden hair, teal eyes, gold nose ring",
+  "expression": "reckless, blazing eyes",
+  "clothes": "Violet corset, teal captain's coat open and slipping off the shoulders, short black breeches, high cuffed boots, wide belt",
+  "weapon": "two repeating crossbows with top-loading boxes",
+  "colours": [
+   "bazaar violet",
+   "teal",
+   "spotted gold"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "Grey tomcat cutthroat who flings balanced knives from the belts across his chest",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "lean",
+  "look": "Lean tomcat head, marbled grey fur with dark swirls on the flanks, orange eyes, notched right ear, hollow cheeks",
+  "expression": "sneering, eyes slitted",
+  "clothes": "Two crossed belts of knives on a bare chest, violet sash, loose charcoal trousers tied at the ankle, bare paws",
+  "weapon": "balanced steel throwing knives",
+  "colours": [
+   "marbled grey",
+   "bazaar violet",
+   "steel"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "Stall guard who spins sharpened steel rings off her forearms and throws them edge-on",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "athletic",
+  "look": "Dark brown human skin, dark brown ears and tail, close-cropped curly hair, bright copper eyes, toned arms, broad cheekbones",
+  "expression": "concentrated frown",
+  "clothes": "Rose silk wrap top knotted in front, short dark brown shorts, leather sleeves under stacked steel rings, sandals",
+  "weapon": "sharpened steel throwing rings stacked on her forearms",
+  "colours": [
+   "rose silk",
+   "steel grey",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "Jaguar caravan veteran who hurls short heavy javelins over the rim of a small shield",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "bara",
+  "look": "Massive blunt jaguar head, deep gold fur with dotted black rosettes, greying muzzle, brown eyes, arrow scar on the shoulder",
+  "expression": "gruff, brow furrowed",
+  "clothes": "Steel mail collar over a bare chest, back quiver of javelins, saffron waist wrap to the knee, dark red leg wraps",
+  "weapon": "short heavy javelins and a small round shield",
+  "colours": [
+   "saffron",
+   "jaguar gold",
+   "dark red"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "Street juggler who keeps five sickles in the air and sends them flying at foes",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "Light human skin, silver-grey ears and curling tail, silver hair in two high buns, painted star over one bright orange eye",
+  "expression": "mischievous, tongue tip out",
+  "clothes": "Tight silk bodysuit, half indigo and half saffron, thighs bare, collar of small silver bells, pointed soft shoes",
+  "weapon": "five small silver sickles",
+  "colours": [
+   "indigo silk",
+   "saffron",
+   "silver"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "Scarred tiger blade-hurler who throws whole scimitars drawn from a rack on his back",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "bara",
+  "look": "Tiger head with a black-striped beard ruff, deep orange fur crossed by pale scars, green eyes, one ear half gone",
+  "expression": "savage, nose-wrinkling snarl",
+  "clothes": "Leather harness holding a fan-shaped scimitar rack behind the shoulders, heavy gold belt, short violet kilt, steel shin guards",
+  "weapon": "scimitars thrown from a fan-shaped back rack",
+  "colours": [
+   "tiger orange",
+   "bazaar violet",
+   "steel"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "Black-market queen who hurls jeweled hatchets from the lining of her long coat",
+  "member": "fences and spies",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "thick",
+  "look": "Pale olive human skin, black cat ears, sleek black tail with a gold ring, scarlet-streaked black bob, scarlet lips, amber eyes",
+  "expression": "hard, daring stare",
+  "clothes": "Long black coat thrown open, scarlet silk lining hung with rows of hatchets, scarlet bustier, black silk shorts, tall black boots",
+  "weapon": "jeweled gold-hafted throwing hatchets",
+  "colours": [
+   "black",
+   "scarlet",
+   "key gold"
+  ]
+ },
+ {
+  "id": "alchemist-normal-a",
+  "who": "Soot-stained tabby bomb-maker who lobs clay powder pots with short hissing fuses",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "musclegut",
+  "look": "Round grey-brown tabby head, soot-blackened fur, singed frizzled whiskers, wide yellow eyes, thick forearms, hairy round belly",
+  "expression": "manic, wide-eyed glee",
+  "clothes": "Scorched leather apron over a bare torso, brass goggles pushed up on the brow, baggy saffron trousers, heavy sandals",
+  "weapon": "round terracotta powder pots with burning fuses",
+  "colours": [
+   "soot black",
+   "saffron",
+   "terracotta"
+  ]
+ },
+ {
+  "id": "alchemist-normal-b",
+  "who": "Perfume-seller who sprays choking poison scent from a cut-glass flask with a silk bulb",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "Peachy human skin, fluffy cream-white ears and tail, long wavy ash-blonde hair with a rose tucked in, pale green eyes",
+  "expression": "coy, lashes lowered",
+  "clothes": "Sheer rose robe falling from the shoulders, rose silk bandeau and briefs, girdle hung with little crystal perfume bottles",
+  "weapon": "cut-glass perfume flask with a silk squeeze bulb",
+  "colours": [
+   "rose silk",
+   "pale green",
+   "crystal white"
+  ]
+ },
+ {
+  "id": "alchemist-elite-a",
+  "who": "Tea-seller who pours scalding poisoned tea from a tall copper urn on his back",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "mature",
+  "look": "Dignified silver-grey cat head, very long drooping silver whiskers, tufted brows, dark amber eyes, trim greying chest",
+  "expression": "polite, chilly courtesy",
+  "clothes": "Tall spouted copper urn strapped to the back, belt of little cups, open indigo vest, grey silk trousers, small round cap",
+  "weapon": "copper back-urn with a long spout, poisoned tea",
+  "colours": [
+   "copper",
+   "indigo silk",
+   "silver"
+  ]
+ },
+ {
+  "id": "alchemist-elite-b",
+  "who": "Spice merchant who throws blinding, burning clouds of pepper and red powder from open bowls",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "voluptuous",
+  "look": "Warm dark-brown human skin dusted with yellow powder, red-brown ears and tail, thick black braid to the hips, fiery orange eyes",
+  "expression": "fierce, nostrils flared",
+  "clothes": "Saffron silk wrap crossed over the chest and knotted at the hip, bare midriff, gold nose chain, red-stained bangles",
+  "weapon": "two open brass bowls of burning spice powder",
+  "colours": [
+   "saffron",
+   "chilli red",
+   "turmeric yellow"
+  ]
+ },
+ {
+  "id": "alchemist-boss-a",
+  "who": "White Persian smoke-house master who breathes thick coloured poisons from a gilded water pipe",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "mature",
+  "look": "Flat-faced Persian head, long silky white fur, combed ruff, half-shut poison-green eyes, green smoke curling from the nostrils",
+  "expression": "drowsy, sinister calm",
+  "clothes": "Violet brocade robe hanging open on a broad furred chest, white silk trousers, heavy rings on every finger, curled slippers",
+  "weapon": "tall gilded water pipe with a long hose",
+  "colours": [
+   "white",
+   "bazaar violet",
+   "poison green"
+  ]
+ },
+ {
+  "id": "alchemist-boss-b",
+  "who": "Firework mistress who hurls shrieking rockets and bursting star shells from her hip racks",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "Light brown human skin, dark ears with singed tips, dark tail, big wind-tossed hot-pink hair, spark-gold eyes, powder smudge on one cheek",
+  "expression": "exhilarated, eyes alight",
+  "clothes": "Star-spangled indigo silk bodice, short ruffled indigo skirt, wide belt with rocket racks at the hips, singed leather gloves, boots",
+  "weapon": "paper rockets and round star shells",
+  "colours": [
+   "indigo silk",
+   "hot pink",
+   "spark gold"
+  ]
+ },
+ {
+  "id": "hexer-normal-a",
+  "who": "Siamese curse-broker who snaps glowing phantom padlocks onto enemy wrists, ankles and weapons",
+  "member": "fences and spies",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Siamese cat head, cream fur, dark brown mask, ears and hands, narrow muzzle, pale blue eyes, long nimble fingers",
+  "expression": "cool, appraising stare",
+  "clothes": "Open bazaar violet silk vest over a bare cream-furred chest, brass chain belt hung with small padlocks, slim dark brown trousers",
+  "weapon": "large brass ring of glowing violet padlocks",
+  "colours": [
+   "cream",
+   "bazaar violet",
+   "brass"
+  ]
+ },
+ {
+  "id": "hexer-normal-b",
+  "who": "An evil-eye charm-seller whose strings of blue glass eyes stare foes into sluggish weakness.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "olive skin, thick black braid over one shoulder, dark brown cat ears and tail, heavy kohl, bright cobalt eyes",
+  "expression": "wide, unblinking stare",
+  "clothes": "bead top strung with blue and white glass eyes, low indigo silk wrap skirt open at one thigh, blue bead anklets",
+  "weapon": "long strings of glowing blue glass eyes",
+  "colours": [
+   "cobalt blue",
+   "white",
+   "indigo"
+  ]
+ },
+ {
+  "id": "hexer-elite-a",
+  "who": "A red-furred lute player whose slow glowing notes drag at the legs of all who hear.",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "hunk",
+  "look": "handsome cat's head, long fox-red fur, white chin and chest blaze, tufted cheeks, half-lidded honey eyes, one gold fang",
+  "expression": "drowsy, seductive gaze",
+  "clothes": "rose silk scarf loose round the neck, bare muscular torso, low honey-coloured silk trousers with rose tassels down the seams",
+  "weapon": "long-necked inlaid lute trailing slow glowing notes",
+  "colours": [
+   "rose",
+   "fox red",
+   "honey"
+  ]
+ },
+ {
+  "id": "hexer-elite-b",
+  "who": "A spiral-eyed hypnotist who swings a gold pendulum until weapons droop in enemy hands.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "pale skin, sleek black chin-length bob with straight fringe, black cat ears, thin black tail, amethyst eyes with glowing spiral pupils",
+  "expression": "calm, commanding stare",
+  "clothes": "tight black silk sheath dress slit to the hip, gold spiral earrings, coiled gold armbands, gold spiral ring on the tail",
+  "weapon": "heavy gold pendulum on a fine chain",
+  "colours": [
+   "black",
+   "gold",
+   "amethyst"
+  ]
+ },
+ {
+  "id": "hexer-boss-a",
+  "who": "Grey-maned lion seller of stolen hours whose giant hourglass slows enemies to a crawl",
+  "member": "fences and spies",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "mature",
+  "look": "Great lion head, long loose iron-grey mane and beard, dull tawny fur, deep lines, amber eyes glowing like lit sand",
+  "expression": "patient, pitiless stare",
+  "clothes": "Saffron silk robe slipped off both shoulders and belted at the waist, bare broad chest, tiny sand-filled vials braided into the mane",
+  "weapon": "giant brass hourglass streaming glowing golden sand",
+  "colours": [
+   "saffron",
+   "iron grey",
+   "glowing gold"
+  ]
+ },
+ {
+  "id": "hexer-boss-b",
+  "who": "A grand curse-broker who uncorks bottled curses, loosing grasping violet shades that sap all strength.",
+  "member": "fences and spies",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "voluptuous",
+  "look": "deep brown skin, silver-streaked black hair piled high, smoky-furred cat ears and plume tail, violet lips, pale green eyes",
+  "expression": "haughty, half-lidded contempt",
+  "clothes": "low-cut black velvet gown slit up one thigh, wide belt hung with corked smoked-green bottles, long violet silk gloves",
+  "weapon": "uncorked green glass bottle pouring out violet shades",
+  "colours": [
+   "violet",
+   "black",
+   "smoked green"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "A spotted djinn-lamp mage who pours a spreading wave of blue fire from a brass lamp.",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "lean",
+  "look": "spotted cat's head, silver-buff fur with charcoal spots, long whiskers singed at the tips, wide copper eyes",
+  "expression": "fierce, fire-lit concentration",
+  "clothes": "wound indigo turban with ears poking through, short open indigo vest, loose pale trousers, brass-buckled pointed slippers",
+  "weapon": "long-spouted brass djinn lamp pouring blue fire",
+  "colours": [
+   "flame blue",
+   "brass",
+   "indigo"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "A scarf dancer whose whirling silks raise a stinging sandstorm over the whole enemy line.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "golden-tan skin dusted with sand, long loose sandy-blonde hair, pale sand-coloured ears and tail, green eyes, coral-painted lips",
+  "expression": "wild, breathless focus",
+  "clothes": "coral beaded bra, low sheer saffron trousers gathered at the ankle over a coral loincloth, bare midriff, thin gold belly chain",
+  "weapon": "two long saffron silk scarves whirling glowing sand",
+  "colours": [
+   "saffron",
+   "sand",
+   "coral"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "A Bengal lantern-seller who floats coloured paper lanterns over his foes and bursts them into flame.",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "hunk",
+  "look": "Bengal cat's head, golden-orange fur with dark marbled rosettes, square jaw, jade-green eyes, jade stud in one ear",
+  "expression": "intent upward glare",
+  "clothes": "leather chest harness holding a tall lantern-hung pole behind him, wide rose silk sash, short jade trousers, bare chest and feet",
+  "weapon": "floating coloured paper lanterns filled with fire",
+  "colours": [
+   "rose",
+   "lantern orange",
+   "jade"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "A storm-seller who uncorks bottled thunderclouds that rain lightning on everyone before her.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "cool brown skin, wind-tossed storm-grey curls with a white streak, fluffy grey ears and tail, bright electric-white eyes",
+  "expression": "exultant snarl",
+  "clothes": "slate silk halter baring the midriff, slanting bandolier of cloud-filled bottles, wind-blown violet skirt open at the front, grey sandals",
+  "weapon": "uncorked bottle spilling a lightning-lit thundercloud",
+  "colours": [
+   "storm grey",
+   "lightning white",
+   "violet"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "A black tiger Lord of Lamps, whose seven chained djinn-lamps pour out one roaring firestorm.",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "bara",
+  "look": "huge tiger's head, black fur with thin ember-orange stripes, thick ruff, long white fangs, eyes glowing like coals",
+  "expression": "roaring fury",
+  "clothes": "long violet silk loin-drape edged in gold, broad gold collar, gold chains across the bare chest, heavy gold wrist cuffs",
+  "weapon": "seven golden djinn-lamps on long chains, all blazing",
+  "colours": [
+   "black",
+   "flame orange",
+   "violet"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "A jewel sorceress circled by great floating gems that burn the field with crossing coloured beams.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "voluptuous",
+  "look": "warm bronze skin, floor-length wine-red hair, white cat ears hung with rubies, white tail, one ruby eye, one sapphire eye",
+  "expression": "imperious, glittering stare",
+  "clothes": "body-hugging gold lattice with large rubies and sapphires covering chest and hips, sheer white silk train from the waist",
+  "weapon": "fist-sized floating rubies and sapphires firing coloured beams",
+  "colours": [
+   "ruby red",
+   "sapphire blue",
+   "gold"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-a",
+  "who": "A blue-grey lamp guard who dips his scimitar in lampfire and fights with the blade burning.",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "hunk",
+  "look": "broad round cat's head, dense plush blue-grey fur, thick neck, small ears, orange eyes, scar across the nose",
+  "expression": "steady, hard-jawed glare",
+  "clothes": "light mail over one shoulder on a leather strap, bare chest, indigo silk trousers, wide belt with a hanging brass lamp",
+  "weapon": "scimitar wreathed in blue lampfire",
+  "colours": [
+   "blue-grey",
+   "flame blue",
+   "indigo"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-b",
+  "who": "A fire dancer who leaps into the front rank with a burning short sword in each hand.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "athletic",
+  "look": "dark brown skin gleaming with oil, high copper-red ponytail, rust-red ears and tail, amber eyes, soot stripe across the cheeks",
+  "expression": "bared-teeth battle shout",
+  "clothes": "scarlet silk bandeau, short scarlet loin-skirt hung with gold hip chains, gold armbands, cloth-wrapped feet",
+  "weapon": "two short swords with burning blades",
+  "colours": [
+   "flame orange",
+   "scarlet",
+   "gold"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-a",
+  "who": "A puma glassblower who fights with a glowing greatsword of molten glass drawn from his pipe.",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "bara",
+  "look": "puma's head, short dun fur, pale muzzle, heavy jaw, sea-green eyes, old burn marks on the massive shoulders",
+  "expression": "sweating, clenched-teeth effort",
+  "clothes": "heavy brown leather apron over bare chest and back, thick elbow-length gloves, rolled linen trousers, sea-glass beads at the neck",
+  "weapon": "greatsword of glowing molten glass on an iron blowpipe",
+  "colours": [
+   "molten orange",
+   "sea-glass green",
+   "leather brown"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-b",
+  "who": "A white-haired wind duelist whose long glaive trails a cutting desert gale with every sweep.",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "fair skin, waist-long straight white hair streaming loose, slim white ears and tail, pale turquoise eyes, fine scar on the chin",
+  "expression": "serene, distant focus",
+  "clothes": "pale rose silk wrap top and split hip drapes, bare midriff, single bright mail sleeve, turquoise cord belt, laced sandals",
+  "weapon": "long slender glaive trailing pale turquoise wind",
+  "colours": [
+   "rose",
+   "white",
+   "pale turquoise"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-a",
+  "who": "A clouded leopard champion who holds a captured storm djinn in his crackling lightning halberd.",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "hunk",
+  "look": "clouded leopard's head, cloud-grey fur with large dark-edged blotches, very long fangs, electric violet eyes, fur standing on end",
+  "expression": "proud, thunderous scowl",
+  "clothes": "gilded greaves and bracers, wide violet war sash over a short gold-hemmed kilt, storm-lamp pendant on the bare chest",
+  "weapon": "gilded halberd crackling with violet djinn lightning",
+  "colours": [
+   "electric violet",
+   "gold",
+   "cloud grey"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "who": "A desert ice merchant who freezes and shatters her foes with a huge scimitar of clear ice.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "rich dark skin with frost on the shoulders, short ice-white curls, frosted white ears, fluffy tail, pale icy blue eyes",
+  "expression": "frigid, disdainful look",
+  "clothes": "thick white fur stole round the shoulders, silver bikini, sheer ice-blue veils from a silver hip chain, high white boots",
+  "weapon": "huge two-handed scimitar of clear ice",
+  "colours": [
+   "ice blue",
+   "white",
+   "silver"
+  ]
+ },
+ {
+  "id": "summoner-normal-a",
+  "who": "A cream-furred relic-seller who rattles a funeral urn and raises bandaged tomb guards with bronze spears.",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "weathered adult cat's head, cream fur with apricot ears, bent whiskers, drooping moustache tufts, sharp yellow eyes, dust-grey hands",
+  "expression": "crafty sideways squint",
+  "clothes": "saffron vest open on the bare chest, strings of blue-green scarab beads, linen kilt, rope belt hung with small tomb relics",
+  "weapon": "painted clay funeral urn, man-sized bandaged catfolk guards with bronze spears",
+  "colours": [
+   "saffron",
+   "linen cream",
+   "scarab blue-green"
+  ]
+ },
+ {
+  "id": "summoner-normal-b",
+  "who": "A carpet-seller whose flying rugs swoop out to slap, trip and roll up her enemies.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "warm tan skin, freckled shoulders, two thick dark-brown braids, cream ears and ringed tail, hazel eyes, beauty mark by the mouth",
+  "expression": "bossy raised eyebrow",
+  "clothes": "bustier of woven madder-red carpet pattern, low indigo skirt with cream tassels and a high slit, stacked wooden bangles",
+  "weapon": "three flying patterned rugs with snapping tassels",
+  "colours": [
+   "madder red",
+   "indigo",
+   "cream"
+  ]
+ },
+ {
+  "id": "summoner-elite-a",
+  "who": "Black-furred silk-seller whose empty embroidered robes rise up and strangle foes with their sleeves",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "lean",
+  "look": "Gaunt long-faced cat head, matte black fur, tall narrow ears, long fingers, pale lilac eyes, silver pins along one ear",
+  "expression": "eerie, hollow stare",
+  "clothes": "Long rose silk scarf hanging over a bare chest, low black silk trousers, silver pincushion cuff, sash hung with coloured thread spools",
+  "weapon": "long silver needle with glowing thread, floating empty silk robes",
+  "colours": [
+   "black",
+   "rose silk",
+   "silver"
+  ]
+ },
+ {
+  "id": "summoner-elite-b",
+  "who": "A mirror-seller who calls silvery copies of her enemies out of a tall hand mirror.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "porcelain skin, long wavy ash-silver hair parted in the middle, silver tabby ears and tail, mirror-bright pale eyes, rose lips",
+  "expression": "vain, cold glance",
+  "clothes": "short rose silk slip dress sewn with mirror sequins, thin straps, open back, silver circlet, pale blue ribbon sandals",
+  "weapon": "tall silver hand mirror, silvery mirror-copies stepping out",
+  "colours": [
+   "silver",
+   "rose",
+   "pale blue"
+  ]
+ },
+ {
+  "id": "summoner-boss-a",
+  "who": "A fat-cheeked orange djinn-master who commands a towering smoke djinn from his great golden lamp.",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "musclegut",
+  "look": "huge tomcat's head with broad round cheeks, marmalade-striped fur, torn left ear, big belly, thick arms, gold-green eyes",
+  "expression": "smug, wicked grin",
+  "clothes": "jeweled indigo turban with a gold plume, open indigo silk robe over the bare belly, wide gold sash, baggy trousers",
+  "weapon": "great golden lamp and towering indigo smoke djinn",
+  "colours": [
+   "indigo",
+   "marmalade orange",
+   "gold"
+  ]
+ },
+ {
+  "id": "summoner-boss-b",
+  "who": "A pawnbroker queen who summons a hundred unredeemed swords to fly and fight around her.",
+  "member": "fences and spies",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "voluptuous",
+  "look": "mature adult face, light olive skin, rust-red hair in a tall rolled updo, rust ears and thick tail, steel-grey eyes",
+  "expression": "shrewd, pitiless glare",
+  "clothes": "violet corset hung with paper pawn tickets, long violet bustle open at the front over bare thighs, steel-rimmed monocle, black stockings",
+  "weapon": "swarm of flying mismatched swords with pawn tickets",
+  "colours": [
+   "violet",
+   "steel",
+   "rust red"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "A fluffy brown amulet-seller who throws glowing ward charms round the necks of his allies.",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "bear",
+  "look": "big shaggy long-haired cat's head, chestnut fur, huge neck ruff, tufted ears, barrel chest, warm copper eyes",
+  "expression": "gruff, watchful frown",
+  "clothes": "dozens of turquoise amulets on cords round neck and arms, open brown vest, rose silk sash, loose cream trousers",
+  "weapon": "handful of glowing turquoise ward amulets on cords",
+  "colours": [
+   "chestnut",
+   "rose",
+   "turquoise"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "A tambourine dancer whose glowing beat quickens the blades of every fighter beside her.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "copper-brown skin, bouncing dark curls to the shoulder, orange-and-black patched ears and tail, bright gold eyes, painted cheek dots",
+  "expression": "fiery, open-mouthed cry",
+  "clothes": "saffron silk bra fringed with copper jingles, layered rose and saffron skirt slit at both hips, ribbons on wrists and tail",
+  "weapon": "large ribboned tambourine pulsing with glowing rings",
+  "colours": [
+   "saffron",
+   "rose",
+   "copper"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "A cream-furred incense-bearer who swings a gold censer, closing his comrades' wounds with sweet smoke.",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "hunk",
+  "look": "noble smooth-furred cat's head, pale cream fur, faint golden brow stripes, strong chin, lavender eyes rimmed with kohl",
+  "expression": "solemn, lowered gaze",
+  "clothes": "white silk loin-drape on a gold belt, fine gold chains across shoulders and bare chest, gold ankle rings",
+  "weapon": "swinging gold censer pouring glowing lavender smoke",
+  "colours": [
+   "cream",
+   "gold",
+   "lavender"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "A henna artist whose brush paints glowing shield patterns onto her allies' skin and armour.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "honey-brown skin covered in glowing red henna vines, black hair in a loose low knot, auburn ears and tail, dark eyes",
+  "expression": "absorbed, narrowed eyes",
+  "clothes": "white silk wrapped round chest and hips, bare arms, back and legs, gold-buckled belt of brushes and henna pots",
+  "weapon": "long gold-handled brush dripping glowing red henna",
+  "colours": [
+   "henna red",
+   "white",
+   "gold"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "A sleek golden lion, the Bazaar Master himself, tossing enchanted coins that shield and heal his guards.",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "mature",
+  "look": "regal lion's head, glossy tawny fur, long oiled golden mane with gold rings, silvered muzzle, sharp yellow eyes, powerful build",
+  "expression": "sly, knowing smirk",
+  "clothes": "violet brocade coat open over a bare muscular chest, heavy necklace of gold keys, gold silk sash, dark violet trousers",
+  "weapon": "stream of glowing enchanted gold coins",
+  "colours": [
+   "violet",
+   "gold",
+   "tawny"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "The First Dancer of the bazaar, whose endless floating veils wrap her fighters in shining shields.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "luminous light-brown skin, hip-length rose-tinted dark hair, pearl-white ears and long silky tail, violet eyes, gold-dusted eyelids",
+  "expression": "regal, smouldering gaze",
+  "clothes": "pearl-and-gold jeweled bra, low gold hip belt, seven rose silk veils hanging and floating from hips and arms, gold tiara",
+  "weapon": "long floating rose veils shining with shield light",
+  "colours": [
+   "rose",
+   "pearl white",
+   "gold"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "A notch-eared dice-caster whose rolled bone dice mark a foe with green burning numbers.",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "lean",
+  "look": "scruffy alley cat's head, dirty white fur with grey patches, notched ears, crooked whiskers, witchfire-green eyes",
+  "expression": "feverish gambler's stare",
+  "clothes": "necklace of bone dice, ragged indigo vest open on the wiry chest, frayed grey sash, knee-length indigo trousers",
+  "weapon": "handful of bone dice burning with green fire",
+  "colours": [
+   "bone white",
+   "indigo",
+   "witchfire green"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "A card-reading fortune-teller whose turned cards set violet flames on the one they name.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "light brown skin, long wavy dark-red hair under a coin headband, dark red ears and tail, golden eyes, black-painted nails",
+  "expression": "ominous, level look",
+  "clothes": "tight violet bodice, dark red fringed shawl slipping off bare shoulders, short tiered violet skirt, big gold hoop earrings",
+  "weapon": "fan of fortune cards edged in violet flame",
+  "colours": [
+   "violet",
+   "dark red",
+   "gold"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "A pale hairless candle-seller who melts wax figures so that his enemies burn with them.",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "hairless cat's head, wax-white wrinkled skin, enormous bat-like ears, sunken cheeks, no whiskers, flame-yellow eyes",
+  "expression": "ghoulish, fixed stare",
+  "clothes": "wooden shoulder yoke studded with lit dripping candles, bare chest, long black loincloth to the ankles, black cord belt",
+  "weapon": "melting wax figure held over a black candle",
+  "colours": [
+   "wax white",
+   "black",
+   "flame yellow"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "A white-eyed seer whose floating crystal ball marks victims with a searing eye of light.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "dusky skin, blank glowing white eyes, straight blue-black hair spilling from the hood, dark grey ears and tail, silver forehead dot",
+  "expression": "blank, trance-like stillness",
+  "clothes": "sheer indigo silk hooded robe open down the front, silver bikini beneath, thin silver chains across the hips",
+  "weapon": "floating crystal ball glowing with a white eye",
+  "colours": [
+   "indigo",
+   "crystal white",
+   "silver"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "A blindfolded pale lion astrologer who turns a great brass astrolabe and drops burning stars on foes.",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "mature",
+  "look": "lion's head, nearly white fur, long loose starlight-white mane, braided chin beard, blindfolded eyes, constellation dots shining on the chest",
+  "expression": "solemn, lifted face",
+  "clothes": "midnight-blue mantle embroidered with white stars, bare chest, midnight silk blindfold, long dark skirt-wrap with a brass belt",
+  "weapon": "great brass astrolabe ringed with small burning stars",
+  "colours": [
+   "midnight blue",
+   "brass",
+   "star white"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "A black-eared jinx queen who brands foes with burning paw-marks from her great smoking seal staff.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "voluptuous",
+  "look": "ivory skin, huge mane of black curls, black ears, bristling black tail, ember-red eyes, glowing paw-mark brand on one shoulder",
+  "expression": "venomous, curled-lip sneer",
+  "clothes": "black silk gown slit to the hip with a plunging neck, violet sash, crown of broken iron horseshoes, black thigh-high stockings",
+  "weapon": "tall iron staff with a red-hot paw-shaped seal",
+  "colours": [
+   "black",
+   "ember red",
+   "violet"
+  ]
+ },
+ {
+  "id": "animal-master-normal-a",
+  "who": "A mangy grey rat-catcher who pipes a tide of fat biting rats over his enemies.",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "lean",
+  "look": "bony cat's head, patchy rat-grey fur, one milky eye, one yellow eye, chewed ear, broken whiskers, wiry muscles",
+  "expression": "sour, suspicious scowl",
+  "clothes": "frayed saffron vest open on the chest, belt hung with dried rat tails, cropped dull-brown trousers, bare feet",
+  "weapon": "wooden pipe and a swarm of fat grey rats",
+  "colours": [
+   "rat grey",
+   "saffron",
+   "dull brown"
+  ]
+ },
+ {
+  "id": "animal-master-normal-b",
+  "who": "A street performer whose knife-wielding monkey leaps at faces while she whips out its lead.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "athletic",
+  "look": "tawny-brown skin, short choppy dark hair, brown tabby ears, long striped tail, sharp green eyes, red-painted star on one cheek",
+  "expression": "cocky, daring stare",
+  "clothes": "tight scarlet-and-rose striped silk top baring the midriff, short puffed scarlet trousers, small red fez between the ears, soft shoes",
+  "weapon": "long whip-like lead and a knife-wielding brown monkey",
+  "colours": [
+   "scarlet",
+   "rose",
+   "monkey brown"
+  ]
+ },
+ {
+  "id": "animal-master-elite-a",
+  "who": "A sand cat venom-dealer who goads a pony-sized black scorpion forward with a long hooked rod.",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "hunk",
+  "look": "broad flat cat's head, pale sand fur, wide low-set ears, dark cheek streaks, black leg bands, cold pale green eyes",
+  "expression": "cold, patient menace",
+  "clothes": "glossy black chitin bracers, slanting sash of venom vials across the bare chest, indigo silk waist wrap, tall sandals",
+  "weapon": "long hooked iron rod and pony-sized black scorpion",
+  "colours": [
+   "glossy black",
+   "indigo",
+   "sand"
+  ]
+ },
+ {
+  "id": "animal-master-elite-b",
+  "who": "Exotic-beast seller who looses a towering fighting ostrich to kick her foes down",
+  "member": "fences and spies",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "thick",
+  "look": "Dark umber human skin, tight black cornrows with gold beads, spotted ears and tail, yellow-green eyes, peck scar on one thigh",
+  "expression": "tough, set-jawed glower",
+  "clothes": "Tangerine silk halter baring the midriff, short black leather skirt, white ostrich-plume collar, one long leather glove, laced knee boots",
+  "weapon": "long braided lead, towering black ostrich with steel-tipped claws",
+  "colours": [
+   "tangerine",
+   "black",
+   "plume white"
+  ]
+ },
+ {
+  "id": "animal-master-boss-a",
+  "who": "A bronze-maned lion caravan lord who walks beside his gold-tusked war elephant and directs its charges.",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "bara",
+  "look": "massive lion's head, windswept bronze mane, sun-bleached fur, split lower lip, thick forearms, claw scar across the chest, brown eyes",
+  "expression": "bellowing command",
+  "clothes": "saffron drape over one shoulder, bare chest, broad gold belt, saffron war kilt, heavy bronze armlets, travel-worn sandals",
+  "weapon": "bronze-hooked elephant goad and gold-tusked grey war elephant",
+  "colours": [
+   "saffron",
+   "elephant grey",
+   "bronze"
+  ]
+ },
+ {
+  "id": "animal-master-boss-b",
+  "who": "The serpent mistress of the poison market whose giant white python crushes whoever she points at.",
+  "member": "poisoners and charm-sellers",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "voluptuous",
+  "look": "smooth golden-brown skin, very long straight black hair, cream ears tipped with gold, slender cream tail, emerald slit-pupilled eyes",
+  "expression": "languid, deadly calm",
+  "clothes": "gold bra shaped as coiled snakes, low emerald silk skirt open on both thighs, gold snake armlets, thin gold brow chain",
+  "weapon": "giant white python coiled around and before her",
+  "colours": [
+   "emerald",
+   "white",
+   "gold"
+  ]
+ },
+ {
+  "id": "monk-normal-a",
+  "who": "An oiled bicolour bathhouse wrestler who slams foes bare-handed, then breathes deep to mend his bruises.",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "musclegut",
+  "look": "wide cat's head, white fur with big orange patches slicked with oil, cauliflower ears, bull neck, round hard belly, blue eyes",
+  "expression": "puffing, stubborn glare",
+  "clothes": "short blue-and-white striped bath wrap knotted at the hip, brown leather wrist straps, otherwise bare",
+  "weapon": "big bare grappling hands",
+  "colours": [
+   "white",
+   "orange",
+   "bath blue"
+  ]
+ },
+ {
+  "id": "monk-normal-b",
+  "who": "A barefoot street acrobat who cartwheels into the line and strikes with quick, whipping kicks.",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "light tan skin, two high black hair buns, black ears with white tips, thin black tail, dark orange eyes, long legs",
+  "expression": "bright-eyed, fierce focus",
+  "clothes": "rose silk crop top, tight black silk shorts, saffron sash, saffron ribbons wound round the ankles, bare feet",
+  "weapon": "bare feet and fast whipping kicks",
+  "colours": [
+   "rose",
+   "saffron",
+   "black"
+  ]
+ },
+ {
+  "id": "monk-elite-a",
+  "who": "A scarred lynx pit fighter who batters faces with rapid wrapped fists and shakes off wounds.",
+  "member": "bazaar knives",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "lean",
+  "look": "lynx's head, silver-brown fur, long black ear tufts, pointed cheek ruffs, crooked nose, old white scars over ribs, icy eyes",
+  "expression": "grim, chin-down stare",
+  "clothes": "clean white hand wraps to the elbow, torn indigo silk trousers tied with rope, bare chest and feet",
+  "weapon": "white-wrapped fists",
+  "colours": [
+   "silver-brown",
+   "indigo",
+   "white"
+  ]
+ },
+ {
+  "id": "monk-elite-b",
+  "who": "Bazaar Master's unarmed bodyguard who shatters ribs with open palms and heals herself with their glow",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "Peach human skin, mature sharp-cheeked face, honey-brown hair in a tight high topknot, fluffy honey ears and tail, brown eyes, strong thighs",
+  "expression": "composed, daring stare",
+  "clothes": "Rose silk halter crossed over the chest, bare midriff, long rose loin-drape on a gold key belt, stacked gold forearm rings, bare feet",
+  "weapon": "bare open palms glowing soft rose",
+  "colours": [
+   "rose silk",
+   "honey",
+   "key gold"
+  ]
+ },
+ {
+  "id": "monk-boss-a",
+  "who": "A grizzled golden tiger bonesetter who snaps blades and joints bare-handed, then sets himself right again.",
+  "member": "poisoners and charm-sellers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "bara",
+  "look": "old tiger's head, golden fur with faded cinnamon stripes, white beard tufts, one broken fang, enormous hands, deep amber eyes",
+  "expression": "weary, unshakeable frown",
+  "clothes": "string of heavy amber beads on the bare chest, wide violet silk sash, loose dark-gold trousers, bare feet",
+  "weapon": "enormous bare hands glowing faintly amber",
+  "colours": [
+   "tiger gold",
+   "violet",
+   "amber"
+  ]
+ },
+ {
+  "id": "monk-boss-b",
+  "who": "A cheetah-tailed claw fighter who rakes foes in a blur of gold-lacquered nails, licking her wounds closed.",
+  "member": "bazaar knives",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "athletic",
+  "look": "bronze skin, cropped golden-blonde hair, small round cheetah ears, long spotted tail, black tear-lines down the cheeks, orange eyes",
+  "expression": "hungry, fang-baring hiss",
+  "clothes": "backless crimson silk halter, high-slit crimson loin-drape on a gold cord, broad gold armlets, gold toe rings",
+  "weapon": "long, sharp gold-lacquered fingernails",
+  "colours": [
+   "crimson",
+   "spotted yellow",
+   "gold"
+  ]
+ }
+]

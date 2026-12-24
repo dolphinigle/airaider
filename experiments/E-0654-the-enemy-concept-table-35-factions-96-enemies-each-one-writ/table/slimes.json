@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "A broad lime slime that holds a swallowed oak door upright in its front as a shield.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cow-sized squat blob of glossy lime jelly, bright rim, dark green core, two round black eyes peering over the door's top edge",
+  "expression": "stubborn wide-eyed stare",
+  "clothes": "",
+  "weapon": "iron-banded oak door, heavy shoving bulk",
+  "colours": [
+   "lime",
+   "oak brown",
+   "dark green"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "A sturdy teal slime woman who blocks with a cauldron lid and shoves foes back.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "thick",
+  "look": "Glossy translucent teal skin, round adult face, full cheeks, pale aqua eyes, two fat jelly braids, dark core glowing in her belly",
+  "expression": "cheeks puffed, brows set",
+  "clothes": "Short teal slime apron-dress with a low square neck and dripping hem, dented iron cooking pot worn as a helmet, bare feet",
+  "weapon": "big round iron cauldron lid",
+  "colours": [
+   "teal",
+   "iron grey",
+   "pale aqua"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "A dead knight's plate armour filled with violet slime, holding the line behind a greatshield.",
+  "member": "slime-ridden hosts",
+  "sex": "man",
+  "people": "slime-ridden armour",
+  "body": "",
+  "look": "No face, only violet jelly bulging through the visor slit with one glowing lilac eye-spot, thick drips hanging from every joint",
+  "expression": "blank, unblinking glow",
+  "clothes": "Dented full plate in steel grey, closed great helm, torn black surcoat, violet slime oozing out at neck, elbows and knees",
+  "weapon": "tall black steel greatshield, short heavy mace",
+  "colours": [
+   "violet",
+   "steel grey",
+   "black"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "A massive amber slime man who hardens his forearms into resin shields and crushes attackers between them.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "bara",
+  "look": "Translucent amber skin over huge muscles, square jaw, thick jelly beard, swept-back honey hair, gold eyes, dark honey core in his chest",
+  "expression": "calm, heavy-lidded glare",
+  "clothes": "Low amber slime loincloth, ridged plates of hardened dark resin over both shoulders, bare chest and thighs",
+  "weapon": "two slab-like resin shields grown over his forearms",
+  "colours": [
+   "amber",
+   "dark honey",
+   "gold"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "A colossal teal moat ooze that carries a ruined gatehouse like a snail shell and withdraws inside.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Castle-sized snail-shaped teal ooze, deep blue core, two thick eyestalks with pale round eyes, crumbling twin-towered gatehouse on its back, trailing waterweed",
+  "expression": "slow, ancient stare",
+  "clothes": "",
+  "weapon": "crushing jelly foot, dropping iron portcullis",
+  "colours": [
+   "teal",
+   "mossy stone grey",
+   "deep blue"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "A rose slime giantess whose vast wobbling skirt shelters slimelings and swallows every blow.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "voluptuous",
+  "look": "House-tall, glossy rose skin, mature lovely face, crimson eyes, towering piled-up jelly curls, pale pink rim light, beauty spot by her lips",
+  "expression": "haughty, one brow raised",
+  "clothes": "Strapless rose slime ballgown with a deep neckline and an enormous see-through skirt, tiny pink slimelings peeping out of its folds",
+  "weapon": "engulfing skirt, great soft slapping hands",
+  "colours": [
+   "rose",
+   "crimson",
+   "pale pink"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "who": "A tall teal slime that stretches upward and slams down the anvil it has swallowed.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high pillar of glossy teal jelly, narrow waist, bulging top sagging around a black anvil, small aqua eyes low on its front",
+  "expression": "cross-eyed with effort",
+  "clothes": "",
+  "weapon": "black iron anvil inside its heavy head",
+  "colours": [
+   "teal",
+   "black iron",
+   "aqua"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "who": "A big-bellied amber slime man who swells his fists into huge mauls and pounds slowly.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "bear",
+  "look": "Glossy amber skin, great round belly with trapped bubbles, broad face, drooping walrus moustache of jelly, bald head, orange eyes",
+  "expression": "grumpy, lower lip out",
+  "clothes": "Short tight amber slime trunks, wide brown leather belt half sunk into his belly, bare chest and feet",
+  "weapon": "fists swollen into barrel-sized amber mauls",
+  "colours": [
+   "amber",
+   "brown",
+   "orange"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "who": "A long violet ooze that swings a swallowed church bell at the end of its tail.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wagon-long salamander-shaped violet ooze, four stubby legs, blunt eyeless head, dark purple core, arched tail thick around a green-stained bronze bell",
+  "expression": "mouth hanging slackly open",
+  "clothes": "",
+  "weapon": "bronze church bell on its swinging tail",
+  "colours": [
+   "violet",
+   "bronze",
+   "dark purple"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "who": "A powerful lime slime woman who heaves a ship's anchor in crushing overhead swings.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "thick",
+  "look": "Glossy lime skin, strong arms and thighs, bold square face, rust-orange eyes, wet wavy jelly hair to her waist, barnacles on one shoulder",
+  "expression": "teeth gritted, eyes blazing",
+  "clothes": "Lime slime bandeau, ragged canvas-white sailcloth wrap knotted low on her hips, thick rope belt, bare legs",
+  "weapon": "rusty ship's anchor with a short chain",
+  "colours": [
+   "lime",
+   "rust",
+   "canvas white"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "who": "A giant dead cave bear filled with amber slime, mauling with dripping, overlong jelly claws.",
+  "member": "slime-ridden hosts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cottage-sized rearing bear, dark brown hide split along ribs and belly by glowing amber jelly, bare white skull muzzle, amber-filled eye sockets",
+  "expression": "silent, dripping roar",
+  "clothes": "",
+  "weapon": "sword-long amber jelly claws, bony jaws",
+  "colours": [
+   "dark brown",
+   "amber",
+   "bone white"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "who": "A towering rose slime man who swings a marble temple column like a club.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "hunk",
+  "look": "Twice man-height, glossy rose skin, statue-handsome face, straight nose, short tight jelly curls, blank glowing white eyes, deep rose core",
+  "expression": "cold, lordly frown",
+  "clothes": "Short rose slime toga over one shoulder, chest half bare, wide gold armbands sunk into both arms, bare feet",
+  "weapon": "broken fluted white marble column",
+  "colours": [
+   "rose",
+   "marble white",
+   "gold"
+  ]
+ },
+ {
+  "id": "rogue-normal-a",
+  "who": "A thin violet drip that drops from ceilings and stabs with sudden needle spines.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Arm-long stretched teardrop of glossy violet jelly, stringy tail above, indigo core, one large lilac eye, needles bristling from its fat lower end",
+  "expression": "pupil shrunk to a pinprick",
+  "clothes": "",
+  "weapon": "bristling pale lilac needle spines",
+  "colours": [
+   "violet",
+   "indigo",
+   "pale lilac"
+  ]
+ },
+ {
+  "id": "rogue-normal-b",
+  "who": "A quick teal slime woman who pours under doors and stabs with two swallowed stilettos.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "slender",
+  "look": "Glossy teal skin, sharp-chinned face, narrow silver eyes, short sleek bob of jelly hair, midnight-blue core, feet melting into a thin puddle",
+  "expression": "sly sideways glance",
+  "clothes": "Clinging backless teal slime leotard, high at the hips, midnight-blue slime wraps around both forearms",
+  "weapon": "two slim silver stilettos",
+  "colours": [
+   "teal",
+   "silver",
+   "midnight blue"
+  ]
+ },
+ {
+  "id": "rogue-elite-a",
+  "who": "A nearly clear slime man, only his core showing, who cuts throats with a glass dagger.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "lean",
+  "look": "Body clear as water with pale teal edges, sinewy muscles, hollow-cheeked handsome face, smooth head, faint white eyes, rose core glowing in his chest",
+  "expression": "eerily empty stare",
+  "clothes": "Clear slime loincloth rippled like wet glass with a pale teal edge, nothing else",
+  "weapon": "long dagger of clear glass",
+  "colours": [
+   "clear glass",
+   "pale teal",
+   "rose"
+  ]
+ },
+ {
+  "id": "rogue-elite-b",
+  "who": "A flat black puddle that lies still, then snaps shut around legs like toothed jaws.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cartwheel-wide puddle of tar-black ooze, violet sheen, rim curling up into two rows of hooked teeth, cluster of tiny lime eyes in the middle",
+  "expression": "many eyes, patiently watching",
+  "clothes": "",
+  "weapon": "snapping ring of hooked black teeth",
+  "colours": [
+   "black",
+   "violet",
+   "lime"
+  ]
+ },
+ {
+  "id": "rogue-boss-a",
+  "who": "A famous amber slime jewel thief who flows through keyholes and lunges with a needle-thin rapier.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "curvy",
+  "look": "Glossy amber skin, heart-shaped face, ruby-red eyes, long side-swept jelly ponytail, darker amber mask-shaped mark across her eyes, gems floating in her thighs",
+  "expression": "wicked, knowing smirk",
+  "clothes": "Low-cut amber slime corset with high-cut hips, gold and ruby necklaces half sunk into her chest, glossy dark amber thigh boots",
+  "weapon": "needle-thin gold-hilted rapier",
+  "colours": [
+   "amber",
+   "ruby red",
+   "gold"
+  ]
+ },
+ {
+  "id": "rogue-boss-b",
+  "who": "A serpent-long lime ooze that strikes from its coils with swallowed knives for fangs.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ship-long snake of glossy lime jelly in stacked coils, dark green core running its length, flared hood, slit yellow-green eyes, mouth crammed with blades",
+  "expression": "jaws wide, poised to strike",
+  "clothes": "",
+  "weapon": "dozens of steel knives as fangs",
+  "colours": [
+   "lime",
+   "steel grey",
+   "dark green"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "who": "A muscular lime slime man who fights plainly with a swallowed short sword and round shield.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "hunk",
+  "look": "Glossy lime skin, broad chest, handsome open face, strong chin, short spiky jelly hair, brown eyes, bright rim along his shoulders",
+  "expression": "steady, focused look",
+  "clothes": "Knee-short lime slime kilt with a dripping hem, one brown leather strap from shoulder to hip, bare chest and feet",
+  "weapon": "steel short sword, small round leather-faced shield",
+  "colours": [
+   "lime",
+   "leather brown",
+   "steel grey"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "who": "A knee-high rose slime that swats and pokes with a rusty sword in one stubby tentacle.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Knee-high gumdrop of glossy rose jelly, pale pink rim, darker core, big shiny black eyes, tiny fang, one stubby tentacle",
+  "expression": "fierce little scowl",
+  "clothes": "Dented rust-spotted soup bowl worn as a helmet, tilted over one eye",
+  "weapon": "rusty sword longer than itself",
+  "colours": [
+   "rose",
+   "rust",
+   "pale pink"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "who": "A violet slime duellist who fences with a sabre hardened out of her own arm.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "athletic",
+  "look": "Glossy violet skin, high cheekbones, silver eyes, jelly hair in a tight low knot with one loose curl, pale duelling scar on her cheek",
+  "expression": "cool, chin lifted",
+  "clothes": "Open violet slime tailcoat with silver buttons, low lavender slime bodice, high-cut hips, tall glossy violet boots",
+  "weapon": "hardened violet slime sabre growing from her right hand",
+  "colours": [
+   "violet",
+   "lavender",
+   "silver"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "who": "An upright bell-shaped teal slime that parries and slashes with two long hardened blade-arms.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high smooth bell of teal jelly gliding on a rippling hem, navy core, single upright ice-white eye slit, two mantis-like blade-arms",
+  "expression": "narrow, unmoving eye",
+  "clothes": "",
+  "weapon": "two long ice-white hardened jelly blades",
+  "colours": [
+   "teal",
+   "ice white",
+   "navy"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "who": "A giant amber slime king who fights with a hardened amber broadsword and a treasure-chest lid.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "bara",
+  "look": "Twice man-height, glossy amber skin, colossal chest and arms, rugged broken-nosed face, short jelly beard, emerald eyes, swallowed crown and coins adrift inside his chest",
+  "expression": "proud, challenging glare",
+  "clothes": "Short emerald velvet loincloth under a heavy gold chain belt, emerald half-cape clasped at one shoulder, bare chest, thighs and feet",
+  "weapon": "broad hardened amber sword, gold-bound treasure-chest lid as shield",
+  "colours": [
+   "amber",
+   "coin gold",
+   "emerald"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "who": "A teal slime captain who leads the charge with longsword and buckler, bending around parries.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "curvy",
+  "look": "Glossy teal skin, proud oval face, scarlet eyes, long loose jelly hair streaming like a banner, waist bent impossibly far, bright aqua rim",
+  "expression": "shouting a command",
+  "clothes": "Polished steel officer's breastplate cut short above a bare waist, scarlet sash, teal slime hip wrap, glossy teal thigh-boots",
+  "weapon": "polished steel longsword and small round buckler",
+  "colours": [
+   "teal",
+   "polished steel",
+   "scarlet"
+  ]
+ },
+ {
+  "id": "shooter-normal-a",
+  "who": "A plump lime acid spitter with a spout mouth that fires quick stinging pellets.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pig-sized pear-shaped lime slime, puckered tube mouth, bulging cheeks full of yellow acid beads, dark green core, wide-set beady eyes",
+  "expression": "squinting to take aim",
+  "clothes": "",
+  "weapon": "spout mouth spitting yellow acid pellets",
+  "colours": [
+   "lime",
+   "yellow",
+   "dark green"
+  ]
+ },
+ {
+  "id": "shooter-normal-b",
+  "who": "A slim amber slime man who shoots hardened amber arrows from a springy slime bow.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "slender",
+  "look": "Glossy amber skin, fine-boned pretty face, honey-yellow eyes, chin-length jelly hair tucked behind one ear, leaves and a feather floating in his chest",
+  "expression": "one eye closed, aiming",
+  "clothes": "Amber slime hip wrap tied at one side, long brown slime glove on his drawing arm, bare chest and legs",
+  "weapon": "springy amber slime bow, hardened amber arrows",
+  "colours": [
+   "amber",
+   "honey yellow",
+   "brown"
+  ]
+ },
+ {
+  "id": "shooter-elite-a",
+  "who": "A violet slime woman who flicks bullet-hard droplets from all ten fingertips in rapid bursts.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "slender",
+  "look": "Glossy violet skin, long neck, cat-like magenta eyes, black lips, jelly hair in two high buns, fingertips glowing magenta",
+  "expression": "bored, half-lidded gaze",
+  "clothes": "Halter dress of violet slime with a bare back and a slit to the hip, black slime choker, bare feet",
+  "weapon": "hard magenta droplets flicked from ten fingertips",
+  "colours": [
+   "violet",
+   "magenta",
+   "black"
+  ]
+ },
+ {
+  "id": "shooter-elite-b",
+  "who": "A pinecone-shaped rose jelly that shoots off its hardened scales in steady volleys and regrows them.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Chest-high pinecone of rose jelly covered in overlapping burgundy scales with cream tips, soft bare patches regrowing, small eyes glinting between scales",
+  "expression": "wary, bristling glare",
+  "clothes": "",
+  "weapon": "volleys of sharp cream-tipped scales",
+  "colours": [
+   "rose",
+   "burgundy",
+   "cream"
+  ]
+ },
+ {
+  "id": "shooter-boss-a",
+  "who": "A notorious lime slime highwayman who fires acid shot from a pair of swallowed flintlock pistols.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "hunk",
+  "look": "Glossy lime skin, chiselled face, thin jelly moustache and pointed goatee, long hair tied at the nape, black eyes with lime pupils",
+  "expression": "cocky, one brow cocked",
+  "clothes": "Black tricorn with a brass pin, open black greatcoat over a bare lime chest, tight dark lime slime breeches",
+  "weapon": "two brass-trimmed flintlock pistols dripping acid",
+  "colours": [
+   "lime",
+   "black",
+   "brass"
+  ]
+ },
+ {
+  "id": "shooter-boss-b",
+  "who": "A huge toad-shaped teal ooze that pumps its throat and spits rapid streams of acid globs.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Barn-sized squatting toad of glossy teal jelly, deep green core, bulging pale eyes, back studded with glassy warts, see-through throat sac glowing acid yellow",
+  "expression": "unblinking, fixed on its prey",
+  "clothes": "",
+  "weapon": "wide puckered mouth spitting rapid yellow acid globs",
+  "colours": [
+   "teal",
+   "acid yellow",
+   "deep green"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "A playful rose slime woman who scoops sticky balls from her own hips and hurls them.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "athletic",
+  "look": "Glossy rose skin, lively adult face, coral eyes, bouncy high jelly pigtails, white freckle-like bubbles over her nose and shoulders",
+  "expression": "gleeful, toothy grin",
+  "clothes": "Rose slime bandeau, short flared coral slime skirt with a scooped, dripping edge, bare feet",
+  "weapon": "sticky rose slime ball in each hand",
+  "colours": [
+   "rose",
+   "coral",
+   "white"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "A squat amber slime with two long ape-like arms that lobs the river stones it swallowed.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Waist-high amber blob packed with smooth grey stones, two long thick arms dragging knuckles, brown core, heavy brow over tiny eyes",
+  "expression": "dim, sulky frown",
+  "clothes": "",
+  "weapon": "smooth grey river stones, heavy knuckles",
+  "colours": [
+   "amber",
+   "stone grey",
+   "brown"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "A broad teal slime man who throws a whaler's harpoon and yanks it back on slime cord.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "bara",
+  "look": "Glossy teal skin, huge shoulders, weathered handsome face, full jelly beard, short cropped hair, iron-grey eyes, small fish skeleton floating in his belly",
+  "expression": "grim, eyes locked ahead",
+  "clothes": "Knotted tan fishing-net kilt over a short teal slime wrap, thick coil of tan rope across his bare chest",
+  "weapon": "barbed iron harpoon on a stretchy teal cord",
+  "colours": [
+   "teal",
+   "rope tan",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "A star-shaped lime slime that spins and flings off its own sharp arms, then regrows them.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Shield-wide five-pointed star of glossy lime jelly standing on two points, hardened white edges, turquoise core with one round central eye",
+  "expression": "wild, whirling eye",
+  "clothes": "",
+  "weapon": "razor-edged star arms, thrown spinning",
+  "colours": [
+   "lime",
+   "turquoise",
+   "white"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "A great violet graveyard ooze that hurls the coffins and headstones it has swallowed.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Chapel-sized hunched heap of violet ooze, coffins and grey headstones jutting out, two massive dripping arms, pale lights for eyes deep inside",
+  "expression": "mournful, sagging gape",
+  "clothes": "",
+  "weapon": "rotten coffins and carved headstones",
+  "colours": [
+   "violet",
+   "gravestone grey",
+   "rotten brown"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "A beer-gold slime queen of a flooded cellar who hurls full oak kegs one-handed.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "voluptuous",
+  "look": "Giant, beer-gold skin with bubbles rising through it, flushed full-lipped face, oak-brown eyes, billowing hair of white foam heaped like a crown",
+  "expression": "roaring with rowdy fury",
+  "clothes": "Low foam-white frothy bodice slipping off both shoulders, short amber slime skirt with a foamy hem, bare legs",
+  "weapon": "full iron-hooped oak keg",
+  "colours": [
+   "beer gold",
+   "foam white",
+   "oak brown"
+  ]
+ },
+ {
+  "id": "alchemist-normal-a",
+  "who": "A round violet slime full of swallowed potion bottles that spits out their fizzing mixtures.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Barrel-sized ball of violet jelly crowded with corked green bottles, orange fizz swirling around its core, swollen cheeks, watery round eyes",
+  "expression": "queasy, about to burst",
+  "clothes": "",
+  "weapon": "fizzing orange potion spit",
+  "colours": [
+   "violet",
+   "bottle green",
+   "orange"
+  ]
+ },
+ {
+  "id": "alchemist-normal-b",
+  "who": "A lime slime woman who squeezes poison from her palms into flasks and throws them.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "curvy",
+  "look": "Glossy lime skin, soft round face, glass-blue eyes, thick jelly hair in one over-the-shoulder plait, blue poison veins running down her arms",
+  "expression": "tongue out in concentration",
+  "clothes": "Short clinging lime slime minidress with a scooped neck, brown leather belt of blue flasks half sunk into her hips",
+  "weapon": "blue glass flask of dripping poison",
+  "colours": [
+   "lime",
+   "glass blue",
+   "leather brown"
+  ]
+ },
+ {
+  "id": "alchemist-elite-a",
+  "who": "An amber slime apothecary who brews acid inside his clear belly and sprays it from a syringe.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "lean",
+  "look": "Glossy amber skin, gaunt clever face, slicked-back jelly hair, thin sideburns, green eyes, clear belly bubbling with acid green liquid",
+  "expression": "cold, clinical curiosity",
+  "clothes": "Dark leather apron open at the sides over a short amber slime wrap, round brass spectacles, bare back and arms",
+  "weapon": "arm-long brass syringe of green acid",
+  "colours": [
+   "amber",
+   "dark leather",
+   "acid green"
+  ]
+ },
+ {
+  "id": "alchemist-elite-b",
+  "who": "A rose slime living in a cracked apothecary's urn, flinging ladlefuls of the acid brewing inside.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high white porcelain urn painted with cobalt flowers, glossy rose jelly bulging through its cracks and creeping out below, two pale eyes on short stalks",
+  "expression": "eyes peeping over the rim",
+  "clothes": "",
+  "weapon": "fizzing rose acid, long porcelain ladle in one tentacle",
+  "colours": [
+   "rose",
+   "porcelain white",
+   "cobalt blue"
+  ]
+ },
+ {
+  "id": "alchemist-boss-a",
+  "who": "A house-sized rose ooze around a swallowed copper distillery, piping out poison fumes and burning spirits.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-sized rose ooze, round copper stills and coiled pipes glowing inside, pipe ends poking out like quills, smoke-grey fumes, two gauge-round pale eyes",
+  "expression": "drunken, lopsided leer",
+  "clothes": "",
+  "weapon": "copper pipes spewing fumes and flaming spirits",
+  "colours": [
+   "rose",
+   "copper",
+   "smoke grey"
+  ]
+ },
+ {
+  "id": "alchemist-boss-b",
+  "who": "An infamous violet slime plague-brewer who wades in her bronze vat and breathes out rolling poison clouds.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "slender",
+  "look": "Giant, glossy deep violet skin, elegant mature face, wine-red eyes and lips, sculpted waves of jelly hair, wine-red vapour swirling inside her clear chest",
+  "expression": "lips parted, deadly calm",
+  "clothes": "Violet slime gown plunging to the waist, bare back, skirt melting into the brew of a huge clawfooted bronze vat around her hips",
+  "weapon": "rolling wine-red poison breath, long bronze stirring paddle",
+  "colours": [
+   "violet",
+   "wine red",
+   "bronze"
+  ]
+ },
+ {
+  "id": "artillerist-normal-a",
+  "who": "A squat mortar-shaped teal slime that lobs one great splattering glob over the whole squad.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-sized squat teal slime, wide round mouth opening straight up like a mortar, lime glob swelling inside, dark blue core, four stubby bracing feet",
+  "expression": "eyes squeezed shut, bracing",
+  "clothes": "",
+  "weapon": "huge lime glob from its upturned mouth",
+  "colours": [
+   "teal",
+   "lime",
+   "dark blue"
+  ]
+ },
+ {
+  "id": "artillerist-normal-b",
+  "who": "A heavy lime slime man who shoulders a swallowed bronze cannon and blasts out acid slugs.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "musclegut",
+  "look": "Glossy lime skin, thick arms and firm round gut, broad jaw, bushy jelly mutton chops, flat-topped hair, bronze eyes, black powder smudges",
+  "expression": "one eye squinting, scowling",
+  "clothes": "Loose lime slime trousers slung under his gut, black leather gunner's bandolier across his bare chest",
+  "weapon": "short bronze cannon carried on his shoulder",
+  "colours": [
+   "lime",
+   "bronze",
+   "black"
+  ]
+ },
+ {
+  "id": "artillerist-elite-a",
+  "who": "A long violet slug-ooze whose huge back blister bursts and rains acid on everyone.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-long violet slug, frilled plum underside, short knobbed eyestalks, stretched see-through blister on its back swirling with sickly yellow acid",
+  "expression": "strained, eyestalks trembling",
+  "clothes": "",
+  "weapon": "bursting back blister of yellow acid",
+  "colours": [
+   "violet",
+   "sickly yellow",
+   "plum"
+  ]
+ },
+ {
+  "id": "artillerist-elite-b",
+  "who": "A rose slime bombardier who fires a hand mortar stuffed with giggling, popping slimelings.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "thick",
+  "look": "Glossy rose skin, wide hips and strong thighs, dimpled adult face, navy eyes, short messy curls of jelly, tiny slimeling riding on her shoulder",
+  "expression": "excited, mouth wide open",
+  "clothes": "Open navy blue gunner's jacket with brass buttons, rose slime bandeau, very short rose slime shorts, bare legs",
+  "weapon": "brass hand mortar crammed with pink slimelings",
+  "colours": [
+   "rose",
+   "navy blue",
+   "brass"
+  ]
+ },
+ {
+  "id": "artillerist-boss-a",
+  "who": "A huge amber ooze that swallowed a catapult and flings boulder-sized lumps of itself with it.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Hill-sized amber ooze, whole timber catapult upright inside like a skeleton, throwing arm rising from its back, iron wheels in its flanks, three dark eyes",
+  "expression": "ponderous, brooding glower",
+  "clothes": "",
+  "weapon": "timber catapult flinging boulder-sized amber lumps",
+  "colours": [
+   "amber",
+   "timber brown",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "artillerist-boss-b",
+  "who": "A giant teal slime man whose chest opens into a spout, sweeping everyone with a crushing jet.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "hunk",
+  "look": "Three times man-height, glossy teal skin, noble strong-browed face, long flowing jelly hair and moustache like running water, foam-white eyes, round spout in his chest",
+  "expression": "stern, head thrown back",
+  "clothes": "Heavy collar of carved grey fountain stone around his neck and shoulders, low teal slime loincloth streaming like water",
+  "weapon": "crushing foam-white water jet from his chest",
+  "colours": [
+   "teal",
+   "stone grey",
+   "foam white"
+  ]
+ },
+ {
+  "id": "hexer-normal-a",
+  "who": "Drifting violet jelly bell whose trailing threads numb and slow whoever they brush.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Barrel-sized floating bell of glossy violet jelly, dark plum core, bright pink rim, dozens of long pale blue threads hanging beneath",
+  "expression": "eyeless, silent drifting",
+  "clothes": "",
+  "weapon": "long numbing pale blue threads",
+  "colours": [
+   "violet",
+   "pale blue",
+   "pink"
+  ]
+ },
+ {
+  "id": "hexer-normal-b",
+  "who": "Honey-thick amber slime woman who drips enchanted syrup that glues boots and slows sword arms.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "voluptuous",
+  "look": "Glossy translucent amber skin, full-cheeked adult face, heavy-lidded golden eyes, thick hair pouring in slow honey ropes to her waist",
+  "expression": "drowsy, sultry stare",
+  "clothes": "Strapless honey-gold slime dress clinging to chest and hips, its hem melting into long cream-tipped drips, bare shoulders",
+  "weapon": "glowing enchanted syrup stringing from both hands",
+  "colours": [
+   "amber",
+   "honey gold",
+   "cream"
+  ]
+ },
+ {
+  "id": "hexer-elite-a",
+  "who": "Violet slime man with a glowing spiral turning in his clear chest that dazes onlookers.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "slender",
+  "look": "Clear violet skin, sharp cheekbones, short swept-back slime hair, blank white eyes, a bright electric blue spiral glowing inside his chest",
+  "expression": "cold, unblinking gaze",
+  "clothes": "Floor-length violet slime robe hanging wide open over his bare chest, low white sash tied at the hips, bare feet",
+  "weapon": "hypnotic glowing spiral in his chest",
+  "colours": [
+   "violet",
+   "white",
+   "electric blue"
+  ]
+ },
+ {
+  "id": "hexer-elite-b",
+  "who": "Small rose slime around a swallowed music box whose tinkling tune makes fighters drowsy.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cat-sized dome of glossy rose jelly, two sleepy midnight blue eyes, an open gilded music box with turning cylinder glowing inside",
+  "expression": "half-asleep, eerily calm",
+  "clothes": "",
+  "weapon": "gilded music box ringing out sleepy golden notes",
+  "colours": [
+   "rose",
+   "gold",
+   "midnight blue"
+  ]
+ },
+ {
+  "id": "hexer-boss-a",
+  "who": "Pale teal drowned slime bride whose reaching veil makes limbs heavy as wet cloth.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "slender",
+  "look": "Pale teal see-through skin, gaunt beautiful adult face, hollow violet glowing eyes, dark lips, long straight wet hair floating as if underwater",
+  "expression": "mournful, hungry longing",
+  "clothes": "Torn ivory lace wedding dress, off the shoulders and split up both thighs, with an immensely long dripping veil",
+  "weapon": "long veil reaching out like wet hands",
+  "colours": [
+   "pale teal",
+   "ivory",
+   "violet"
+  ]
+ },
+ {
+  "id": "hexer-boss-b",
+  "who": "Towering mirror-smooth violet ooze that shows foes their own melting faces, sapping their strength.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-high pillar of dark violet ooze, front smooth as a silver mirror, warped melting faces reflected in it, black slime pooling below",
+  "expression": "many silently screaming reflections",
+  "clothes": "",
+  "weapon": "strength-draining mirror skin",
+  "colours": [
+   "dark violet",
+   "mirror silver",
+   "black"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "Round rose jelly that swells up and bursts magic sparks out on every side.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pumpkin-sized rose jelly ball swollen tight, stubby feet, bulging magenta eyes, puffed cheeks, bright yellow sparks crackling under its skin",
+  "expression": "straining, about to burst",
+  "clothes": "",
+  "weapon": "bursts of yellow magic sparks",
+  "colours": [
+   "rose",
+   "bright yellow",
+   "magenta"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "Teal slime man who sweeps up both arms and sends stinging waves over the squad.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "hunk",
+  "look": "Glossy teal muscular body, square-jawed handsome face, sea green eyes, shoulder-length hair curling like breaking surf, small bubbles rising through his chest",
+  "expression": "bold, playful challenge",
+  "clothes": "Knee-length sea green slime sarong knotted low on one hip, white seashell necklace half sunk into his bare chest",
+  "weapon": "stinging waves of teal slime from both arms",
+  "colours": [
+   "teal",
+   "sea green",
+   "shell white"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "Lime slime sorceress who twirls a swallowed parasol and calls acid rain on everyone.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "curvy",
+  "look": "Bright lime glossy skin, pointed chin, arched brows, lemon yellow eyes, hair in two thick drilled ringlets, a dark beauty spot",
+  "expression": "haughty, amused disdain",
+  "clothes": "Frilled low-cut lime slime bodice, short layered skirt edged with black lace, black lace choker, lime slime stockings",
+  "weapon": "black lace parasol dripping lemon yellow acid",
+  "colours": [
+   "lime",
+   "black lace",
+   "lemon yellow"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "Boiling orange ooze heaped over a swallowed cauldron, venting scalding steam across the field.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-sized heap of bubbling orange ooze, sooty black iron cauldron sunk in its middle, blistered skin, crater vents gushing white steam",
+  "expression": "furious, boiling over",
+  "clothes": "",
+  "weapon": "jets of scalding steam from its vents",
+  "colours": [
+   "orange",
+   "steam white",
+   "soot black"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "Giant violet slime storm-lord with a thundercloud in his chest, hurling lightning at everyone.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "bara",
+  "look": "Giant with translucent violet skin, heavy brow, blazing white eyes, flowing slime beard and wild mane, dark thundercloud flashing inside his huge chest",
+  "expression": "thunderous, commanding rage",
+  "clothes": "Green-tinged copper crown sunk into his hair, long violet slime war-skirt split at the thighs, bare chest and feet",
+  "weapon": "white lightning bolts thrown from both fists",
+  "colours": [
+   "violet",
+   "lightning white",
+   "copper"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "Pond-wide lime ooze that rears into towering waves of acid and crashes over everyone.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pond-wide sheet of lime ooze rearing into a curling wave, swamp green depths, white bones and driftwood tumbling inside, foaming hissing crest",
+  "expression": "faceless, overwhelming hunger",
+  "clothes": "",
+  "weapon": "towering crashing waves of acid",
+  "colours": [
+   "lime",
+   "bone white",
+   "swamp green"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-a",
+  "who": "Agile teal slime man who slashes with a thin, whirling blade of rushing water.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "slender",
+  "look": "Sleek teal skin, narrow fine-boned face, sapphire blue eyes, hair in a high ponytail that streams off into droplets",
+  "expression": "sharp, focused glare",
+  "clothes": "Short teal slime waistcloth, long sapphire blue slime scarf streaming from his neck, bare chest, bare legs",
+  "weapon": "thin curved blade of rushing white-edged water",
+  "colours": [
+   "teal",
+   "sapphire blue",
+   "white"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-b",
+  "who": "Waist-high amber slime with a burning back fin that it swings like a fiery sword.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Waist-high teardrop of amber jelly, charcoal lumps smouldering inside, narrow glowing eyes, one tall blade-shaped back fin wreathed in orange flame",
+  "expression": "hot-tempered scowl",
+  "clothes": "",
+  "weapon": "long burning back fin, swung like a sword",
+  "colours": [
+   "amber",
+   "flame orange",
+   "charcoal"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-a",
+  "who": "Violet slime swordswoman who dashes in with two crackling blades of lightning.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "athletic",
+  "look": "Glossy violet toned body, strong jaw, electric yellow eyes, short spiky hair standing on end, yellow lightning-shaped veins glowing down her arms",
+  "expression": "fierce, eager snarl",
+  "clothes": "Tight indigo slime breast-wrap, violet slime loincloth with hardened hip guards, long indigo gloves, bare midriff and thighs",
+  "weapon": "two short crackling yellow lightning blades",
+  "colours": [
+   "violet",
+   "electric yellow",
+   "indigo"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-b",
+  "who": "Eastern lacquered armour filled with lime slime, cutting with a curved sword of glowing acid.",
+  "member": "slime-ridden hosts",
+  "sex": "man",
+  "people": "slime-ridden armour",
+  "body": "",
+  "look": "No flesh, only glossy lime slime bulging between armour plates, two bright lime eyes burning behind the mask, drips at every cord",
+  "expression": "frozen mask snarl",
+  "clothes": "Full red lacquered Eastern plate armour with black lacing, horned black helmet, snarling red face mask, wide shoulder guards",
+  "weapon": "long curved sword of glowing lime acid",
+  "colours": [
+   "lacquer red",
+   "lime",
+   "black"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-a",
+  "who": "Furnace-hot amber slime woman, cleaving knights with a molten glass greatsword.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "voluptuous",
+  "look": "Towering body of glowing molten orange slime, broad regal face, white-hot eyes, long hair flowing upward like furnace flame, black crusts on shoulders",
+  "expression": "proud, searing contempt",
+  "clothes": "Moulded black-glass breastplate cut low and cracked with gold light, black-glass hip plates, bare glowing belly and legs",
+  "weapon": "huge greatsword of molten orange glass",
+  "colours": [
+   "molten orange",
+   "black glass",
+   "gold"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "who": "Huge half-frozen teal slime with a crest of ice blades that it scythes through ranks.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Barn-sized teal slime, one half frozen into jagged ice blue plates, tall crest of curved ice blades, frosty breath, deep-set white eyes",
+  "expression": "pitiless, frozen glower",
+  "clothes": "",
+  "weapon": "sweeping crest of scythe-like ice blades",
+  "colours": [
+   "ice blue",
+   "teal",
+   "white"
+  ]
+ },
+ {
+  "id": "summoner-normal-a",
+  "who": "Lumpy lime mother blob that buds off little slimelings and sends them hopping at foes.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cow-sized lumpy lime blob, forest green core, small weary eyes, skin covered in round mint buds swelling into beady-eyed sharp-toothed slimelings",
+  "expression": "weary, protective frown",
+  "clothes": "",
+  "weapon": "hopping, biting mint slimelings",
+  "colours": [
+   "lime",
+   "mint",
+   "forest green"
+  ]
+ },
+ {
+  "id": "summoner-normal-b",
+  "who": "Rose slime woman who pinches droplets from her hair and wakes them as biting slimelings.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "curvy",
+  "look": "Glossy rose skin, heart-shaped adult face, cherry red eyes and lips, big cloud of bubbly curls with droplets breaking loose",
+  "expression": "mischievous raised eyebrow",
+  "clothes": "Off-shoulder peach-tinted rose slime dress, tight at the waist and short at the thigh, cherry red droplet earrings",
+  "weapon": "fanged cherry red slimelings hopping from her fingers",
+  "colours": [
+   "rose",
+   "peach",
+   "cherry red"
+  ]
+ },
+ {
+  "id": "summoner-elite-a",
+  "who": "Violet slime man who splashes the ground and raises faceless copies of himself to brawl.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "hunk",
+  "look": "Deep violet muscular body, rugged broken-nosed face, pale grey eyes, close-cropped slime hair with one thick forelock, ripples running over his skin",
+  "expression": "cocky, hard stare",
+  "clothes": "Tight grape-violet slime breeches, tall stiff open slime collar framing his neck, bare chest and arms",
+  "weapon": "two faceless pale grey slime copies of himself",
+  "colours": [
+   "violet",
+   "grape",
+   "pale grey"
+  ]
+ },
+ {
+  "id": "summoner-elite-b",
+  "who": "Quivering teal heap of glowing eggs that hatches swarms of toothy tadpole slimes.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high quivering heap of clear teal eggs, each glowing egg yellow around a wriggling black tadpole, split eggs oozing at the top",
+  "expression": "countless black staring eyes",
+  "clothes": "",
+  "weapon": "swarms of black needle-toothed tadpole slimes",
+  "colours": [
+   "teal",
+   "egg yellow",
+   "black"
+  ]
+ },
+ {
+  "id": "summoner-boss-a",
+  "who": "Amber slime queen who commands a jelly court of guards rising from her long train.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "voluptuous",
+  "look": "Tall, radiant amber skin, imperious mature face, royal purple eyes, hair piled high in glossy coils, golden core shining between her breasts",
+  "expression": "regal, imperious calm",
+  "clothes": "Tall gold crown half sunk in her hair, plunging amber slime gown slit to the hip, vast purple-edged train",
+  "weapon": "amber jelly guards with spears rising from her train",
+  "colours": [
+   "amber",
+   "royal purple",
+   "gold"
+  ]
+ },
+ {
+  "id": "summoner-boss-b",
+  "who": "Mountainous murky ooze that pushes out jelly copies of every beast it has eaten.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Hill-sized mound of murky green ooze, white beast skulls and ribs drifting inside, rose core pulsing deep, half-formed animal heads bulging outward",
+  "expression": "many gaping beast mouths",
+  "clothes": "",
+  "weapon": "jelly wolves, boars and bears bursting from it",
+  "colours": [
+   "murky green",
+   "bone white",
+   "rose"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "Little lamp-bright amber jelly that coats its friends in a shell of hard resin.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Melon-sized amber jelly drop glowing like a lamp, brilliant white core, round dark eyes, two tiny nub arms dripping warm yellow resin",
+  "expression": "earnest, determined pout",
+  "clothes": "",
+  "weapon": "gobs of glowing, fast-hardening resin",
+  "colours": [
+   "amber",
+   "warm yellow",
+   "white"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "Teal slime bath-maid who pours soothing, shielding jelly over allies from a tall jug.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "slender",
+  "look": "Dewy teal skin, long oval adult face, soft aqua eyes, hair in a loose wet bun with dripping strands, bubbles in her shoulders",
+  "expression": "serene, attentive gaze",
+  "clothes": "Short wrapped towel of thick white foam from chest to upper thigh, terracotta ribbon tied in her hair, barefoot",
+  "weapon": "tall terracotta jug pouring glowing teal jelly",
+  "colours": [
+   "teal",
+   "foam white",
+   "terracotta"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "Rose slime camp cook who ladles strengthening broth over allies and clubs intruders with the ladle.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "musclegut",
+  "look": "Rose skin, thick arms and big firm belly, ruddy broad face, bushy slime moustache, bald glossy head, carrots and onions floating inside him",
+  "expression": "gruff, bristling scowl",
+  "clothes": "Stained linen-white cook's apron over his bare chest, short rose slime trousers, white cloth knotted around his neck",
+  "weapon": "huge copper ladle brimming with steaming broth",
+  "colours": [
+   "rose",
+   "linen white",
+   "copper"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "Many-armed lime slime that slaps glowing healing patches onto allies and whips foes away.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high onion-shaped lime slime, sky blue core, pale gold rim, eight long tentacles ending in flat paddles, glowing blue jelly patches, stern round eyes",
+  "expression": "fussy, no-nonsense glare",
+  "clothes": "",
+  "weapon": "eight whipping paddle-tipped tentacles, sticky glowing blue jelly patches",
+  "colours": [
+   "lime",
+   "sky blue",
+   "pale gold"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "Radiant rose slime princess who throws shimmering jelly veils over her band to ward blows.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "curvy",
+  "look": "Luminous rose skin with opal shimmer, elegant high-cheeked adult face, lilac eyes, floor-length wavy hair fading to opal white at the tips",
+  "expression": "gracious, unshaken poise",
+  "clothes": "Layered rose slime gown, sheer over the legs and solid at chest and hips, crystal tiara, lilac slime ribbons",
+  "weapon": "shimmering opal jelly veils spread from both hands",
+  "colours": [
+   "rose",
+   "opal white",
+   "lilac"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "Enormous clear teal dome that carries its slimes inside, mending them before spilling them out.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cathedral-sized dome of clear teal jelly, small lime and rose slimes floating inside in glowing bubbles, wide slow eyes, thick rippling skirt",
+  "expression": "vast, motherly watchfulness",
+  "clothes": "",
+  "weapon": "crushing bulk and freshly mended slimes",
+  "colours": [
+   "clear teal",
+   "lime",
+   "rose"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "Lime slime shaman who slaps burning handprints onto foes and shakes a bone rattle.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "lean",
+  "look": "Wiry lime body, burning yellow-green eyes and a hard jaw beneath the mask, matted slime dreadlocks, white handprints glowing across his ribs",
+  "expression": "wild, feverish stare",
+  "clothes": "Bone-white ram-skull mask with curled horns over his upper face, short brown reed loincloth, reed bands at the ankles",
+  "weapon": "bone rattle and one glowing, burning palm",
+  "colours": [
+   "lime",
+   "bone white",
+   "reed brown"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "Waxy rose slime stuck with lit candles that flicks burning, clinging drips at foes.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Knee-high waxy rose slime, a dozen lit cream candles stuck in its top, layered wax drips down its sides, small flame yellow eyes",
+  "expression": "sullen, flickering glare",
+  "clothes": "",
+  "weapon": "burning drips of wax flicked from two tentacles",
+  "colours": [
+   "waxy rose",
+   "cream",
+   "flame yellow"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "Violet slime witch who blows sticky curse-marks that glow and burn on the skin.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "curvy",
+  "look": "Dark violet glossy skin, sly foxlike adult face, poison green eyes and lips, chin-length bob with a blunt dripping fringe",
+  "expression": "wicked, narrow smirk",
+  "clothes": "Crooked wide-brimmed black pointed hat, short low-cut violet slime dress with ragged hem, black slime stockings",
+  "weapon": "glowing poison green curse-marks blown from her palm",
+  "colours": [
+   "violet",
+   "black",
+   "poison green"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "Dead stag filled with teal slime, its dripping antlers marking foes with glowing curses.",
+  "member": "slime-ridden hosts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Large dead stag, patchy grey brown hide torn over glowing teal slime, bare bone muzzle, teal eye sockets, slime curtains hanging from antlers",
+  "expression": "vacant, dead stare",
+  "clothes": "",
+  "weapon": "wide bone-white antlers dripping cursed teal slime",
+  "colours": [
+   "grey brown",
+   "teal",
+   "bone white"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "Huge bog ooze around a swallowed stone idol whose glowing eyes curse and burn.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tower-high mound of moss green ooze shaggy with bog moss, squat grey stone idol standing inside, its carved eyes blazing ember red",
+  "expression": "grim carved stone frown",
+  "clothes": "",
+  "weapon": "burning ember red gaze of the idol",
+  "colours": [
+   "moss green",
+   "stone grey",
+   "ember red"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "Ancient amber slime seer with insects trapped in his body, branding foes with burning signs.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "slender",
+  "look": "Clear amber skin with black beetles and wasps suspended inside, ageless hollow-cheeked handsome face, solid black eyes, very long centre-parted straight hair",
+  "expression": "remote, knowing stare",
+  "clothes": "Long amber slime mantle hanging open to the floor, old gold loincloth, thin old gold bands on upper arms",
+  "weapon": "burning golden signs drawn with one fingertip",
+  "colours": [
+   "amber",
+   "beetle black",
+   "old gold"
+  ]
+ },
+ {
+  "id": "paladin-normal-a",
+  "who": "Amber slime woman who guards allies with a swallowed chapel shield and splashes their wounds closed.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "athletic",
+  "look": "Polished amber skin, strong shoulders, honest square adult face, pale bright eyes, thick braid over one shoulder, white glow in her palms",
+  "expression": "steadfast, set jaw",
+  "clothes": "Steel grey pauldrons sunk into her shoulders, amber slime breastband, pleated amber slime battle-skirt with white trim, steel greaves",
+  "weapon": "tall white chapel shield and one healing hand",
+  "colours": [
+   "amber",
+   "white",
+   "steel grey"
+  ]
+ },
+ {
+  "id": "paladin-normal-b",
+  "who": "Stout teal slime around a stone chapel font that blocks blows and spouts healing water.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Chest-high stout teal slime, carved pale stone font standing inside with its basin open on top, silver water bubbling over, stern little eyes",
+  "expression": "solemn, stubborn frown",
+  "clothes": "",
+  "weapon": "heavy stone font and spouts of silver water",
+  "colours": [
+   "teal",
+   "pale stone",
+   "silver"
+  ]
+ },
+ {
+  "id": "paladin-elite-a",
+  "who": "Huge rose slime man who swings a flanged mace and seals allies' wounds with his jelly.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "bara",
+  "look": "Massive rose-skinned man, thick neck, short full slime beard, undercut hair slicked back, warm white eyes, a sealed sword scar across his chest",
+  "expression": "grave, resolute look",
+  "clothes": "Single steel grey pauldron on the right shoulder, long white tabard open at the bare sides, wide steel-buckled belt",
+  "weapon": "heavy steel flanged mace and one healing palm",
+  "colours": [
+   "rose",
+   "white",
+   "steel grey"
+  ]
+ },
+ {
+  "id": "paladin-elite-b",
+  "who": "Gilded parade armour filled with violet slime, warding with a tall banner and dripping healing jelly.",
+  "member": "slime-ridden hosts",
+  "sex": "woman",
+  "people": "slime-ridden armour",
+  "body": "",
+  "look": "No flesh, only glossy violet slime filling the plates, a soft violet glow behind the visor, long jelly strands falling like hair behind",
+  "expression": "blank golden visor",
+  "clothes": "Full gilded woman's plate armour with narrow waist, winged gold helm with closed visor, tattered white cape stained violet",
+  "weapon": "tall gold-tipped pole with a white banner",
+  "colours": [
+   "gold",
+   "violet",
+   "white"
+  ]
+ },
+ {
+  "id": "paladin-boss-a",
+  "who": "Giant lime slime champion with a greatsword who tears off his own jelly to mend allies.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "hunk",
+  "look": "Giant with radiant lime skin, noble straight-nosed clean-shaven face, silver eyes, short wavy hair, a ragged glowing hollow in his left side",
+  "expression": "heroic, defiant glare",
+  "clothes": "Polished silver breastplate half sunk into his chest, laurel green leaf crown, pleated lime slime kilt, silver greaves",
+  "weapon": "broad silver greatsword and a handful of healing jelly",
+  "colours": [
+   "lime",
+   "silver",
+   "laurel green"
+  ]
+ },
+ {
+  "id": "paladin-boss-b",
+  "who": "Violet slime abbess who shields her flock beneath spreading sleeves and strikes with a heavy crozier.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "voluptuous",
+  "look": "Very tall, smooth violet skin, stately mature face, full dark lips, glowing gold eyes, a gold sun-shaped core shining in her chest",
+  "expression": "stern, benevolent authority",
+  "clothes": "Clinging violet slime habit slit high on both thighs, enormous hanging sleeves, white wimple with gold edging, gold cord belt",
+  "weapon": "heavy gold crozier with a curled head",
+  "colours": [
+   "violet",
+   "white",
+   "gold"
+  ]
+ },
+ {
+  "id": "monk-normal-a",
+  "who": "Nimble lime slime man who strikes with rapid palms while his cuts flow shut.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "slender",
+  "look": "Lithe lime body, smooth shaven head, calm angular face, narrow white eyes, three round white dots on his brow, half-closed cuts",
+  "expression": "calm, concentrated look",
+  "clothes": "Loose lime slime trousers gathered at the calves, saffron cloth sash around the waist, white wrist wraps, bare chest",
+  "weapon": "bare open palms",
+  "colours": [
+   "lime",
+   "saffron",
+   "white"
+  ]
+ },
+ {
+  "id": "monk-normal-b",
+  "who": "Bouncing round teal slime that punches out fist-shaped bumps and jiggles its dents away.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Waist-high round teal slime, light aqua rim, dark core, thick angry brows over small eyes, fist-shaped bumps shooting from its sides",
+  "expression": "fired-up, scrappy frown",
+  "clothes": "Knotted red cloth headband, half sunk into its jelly, tails flying",
+  "weapon": "fist-shaped bumps of its own jelly",
+  "colours": [
+   "teal",
+   "red",
+   "light aqua"
+  ]
+ },
+ {
+  "id": "monk-elite-a",
+  "who": "Rose slime woman whose legs stretch like whips through long, snapping barefoot kicks.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "slender",
+  "look": "Glossy rose skin, very long stretching legs, delicate sharp-eyed adult face, scarlet eyes, hair in two round buns with gold pins",
+  "expression": "cool, daring look",
+  "clothes": "Sleeveless high-collared rose slime dress slit to both hips, scarlet edging, gold clasps at the collar, barefoot",
+  "weapon": "long whip-like stretching bare legs",
+  "colours": [
+   "rose",
+   "scarlet",
+   "gold"
+  ]
+ },
+ {
+  "id": "monk-elite-b",
+  "who": "Armless violet ball on two stout legs that spins through kicks and reknits when split.",
+  "member": "slimes and oozes",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high armless violet jelly ball on two thick muscular legs, one huge dark purple eye, a glowing half-knit split down its middle",
+  "expression": "intense one-eyed glare",
+  "clothes": "Thick straw yellow rope belt knotted around its middle, frayed ends swinging",
+  "weapon": "two stout, heavy-footed kicking legs",
+  "colours": [
+   "violet",
+   "straw yellow",
+   "dark purple"
+  ]
+ },
+ {
+  "id": "monk-boss-a",
+  "who": "Six-armed teal slime grandmaster who rains open-handed blows and melts his wounds away.",
+  "member": "slime-bodied people",
+  "sex": "man",
+  "people": "slime",
+  "body": "hunk",
+  "look": "Towering six-armed teal body, chiselled mature face, glowing orange eyes, long thin moustache and pointed beard, hair in a tight topknot",
+  "expression": "severe, unshakable composure",
+  "clothes": "Large dark wood prayer beads around his neck, draped orange waistcloth to the knees, bare chest, bare feet",
+  "weapon": "six bare open hands",
+  "colours": [
+   "teal",
+   "orange",
+   "dark wood"
+  ]
+ },
+ {
+  "id": "monk-boss-b",
+  "who": "Famous amber slime wrestler who engulfs fighters in crushing holds and springs back from every throw.",
+  "member": "slime-bodied people",
+  "sex": "woman",
+  "people": "slime",
+  "body": "thick",
+  "look": "Huge powerful amber woman, broad shoulders, massive thighs, bold strong-nosed adult face, crimson eyes, long hair tied in one swinging tail",
+  "expression": "fearless, bellowing roar",
+  "clothes": "Wide white rope champion's belt with crimson tassels, tight amber slime chest wrap and hip wrap, crimson ankle ties",
+  "weapon": "bare hands and engulfing jelly arms",
+  "colours": [
+   "amber",
+   "rope white",
+   "crimson"
+  ]
+ }
+]

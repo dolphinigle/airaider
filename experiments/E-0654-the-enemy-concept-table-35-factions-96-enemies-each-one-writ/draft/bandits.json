@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Guardian",
+   "Bandits ambush and run; nobody stands still to hold a line."
+  ],
+  "Ranged": [
+   "Artillerist",
+   "A gang on the run cannot haul cannon through the woods."
+  ],
+  "Magic": [
+   "Summoner",
+   "Hedge wizards know cheap tricks, not the calling up of creatures."
+  ],
+  "Spirit": [
+   "Paladin",
+   "No holy knight robs coaches; the fallen ones have lost their blessing."
+  ]
+ },
+ "rows": [
+  {
+   "id": "heavyweight-normal-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "Western human",
+   "body": "musclegut",
+   "enemy": "Toll-bridge thug who breaks cart wheels and knees with a long sledgehammer",
+   "wears": "open leather vest, patched trousers, iron-studded belt",
+   "colours": [
+    "brown",
+    "cream",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Timber thief who fells trees across the road, then swings the same great axe",
+   "wears": "knotted cream shirt, short leather breeches, work gloves",
+   "colours": [
+    "cream",
+    "forest green",
+    "brown"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "hedge knight",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "hunk",
+   "enemy": "Fallen knight for hire who brings his greatsword down in slow, killing strokes",
+   "wears": "dented black plate, torn dark red cloak",
+   "colours": [
+    "black",
+    "dark red",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "Strongbox breaker who swings a stolen anvil on a chain through doors and guards",
+   "wears": "leather bustier, scorched half-apron, thick bracers",
+   "colours": [
+    "brown",
+    "iron grey",
+    "copper"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Bandit king of the mountain pass who flattens caravan guards with a stone maul",
+   "wears": "stolen fur-trimmed royal mantle, bare chest, leather kilt",
+   "colours": [
+    "dark red",
+    "gold",
+    "brown"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "athletic",
+   "enemy": "Executioner turned outlaw chief who ends fights with one stroke of her beheading sword",
+   "wears": "black half-hood, backless leather corset, long gloves",
+   "colours": [
+    "black",
+    "dark red",
+    "steel"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Cutpurse who darts in, slashes belts and tendons with a hooked knife, and runs",
+   "wears": "sleeveless green hood, tight patched trousers",
+   "colours": [
+    "forest green",
+    "brown",
+    "cream"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Inn maid in the gang's pay who stabs rich guests with a carving knife",
+   "wears": "off-shoulder blouse, laced red bodice, short apron",
+   "colours": [
+    "cream",
+    "dark red",
+    "brown"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "elf",
+   "body": "lean",
+   "enemy": "Roof burglar who drops from above and stabs with a pair of iron climbing spikes",
+   "wears": "open charcoal shirt, rope harness, soft boots",
+   "colours": [
+    "charcoal",
+    "iron grey",
+    "rust"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Crooked card dealer who slides two razors from her sleeves and cuts in a blink",
+   "wears": "loose wine silk robe, bare thighs, garters",
+   "colours": [
+    "wine red",
+    "black",
+    "ivory"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Famous gentleman highwayman who kills coach guards with a lightning-quick rapier and dagger",
+   "wears": "long red coat, open lace shirt, half-mask",
+   "colours": [
+    "dark red",
+    "cream",
+    "black"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Legendary jewel thief who slips through the fight and kills with two slim stilettos",
+   "wears": "stolen emerald ballgown slit high, heaped necklaces",
+   "colours": [
+    "emerald",
+    "gold",
+    "cream"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Army deserter who still fights by the drill with his issued sword and buckler",
+   "wears": "unbuttoned faded army coat, bare chest, breeches",
+   "colours": [
+    "dark red",
+    "cream",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Caravan guard who sold out her caravan and now robs others with a spear",
+   "wears": "cropped quilted jacket, wrapped waist, bare midriff",
+   "colours": [
+    "ochre",
+    "brown",
+    "forest green"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "hedge knight",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "mature",
+   "enemy": "Grey-bearded hedge knight for hire who wears foes down with a patient bastard sword",
+   "wears": "black mail shirt, scratched-out surcoat, one pauldron",
+   "colours": [
+    "black",
+    "iron grey",
+    "faded blue"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Gang lieutenant who keeps robbers and victims in line with a heavy cutlass",
+   "wears": "stolen officer's coat, leather bra, tight breeches",
+   "colours": [
+    "navy",
+    "brass",
+    "brown"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "bara",
+   "enemy": "Lion-headed outlaw captain, wanted on every road, fighting with broad sabre and stolen shield",
+   "wears": "odd gilded breastplate, green sash, leather trousers",
+   "colours": [
+    "forest green",
+    "gold",
+    "brown"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "hedge knight",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Black lady knight who bars a river ford and duels all comers with longsword",
+   "wears": "fitted black breastplate, thigh plates, ragged skirt",
+   "colours": [
+    "black",
+    "silver",
+    "dark red"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bear",
+   "enemy": "Drunken tavern brawler who charges bare-chested, swinging a club full of nails",
+   "wears": "unlaced breeches, broad belt, one boot",
+   "colours": [
+    "brown",
+    "cream",
+    "ale gold"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Escaped galley convict who whirls her own broken chains in a rage",
+   "wears": "torn cream chest wrap, ragged loincloth, shackles",
+   "colours": [
+    "cream",
+    "iron grey",
+    "rust"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "outcast",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Hermit-mad wild man who leaps from the brush and hacks with a rusty billhook",
+   "wears": "badger-pelt loincloth, leaves tangled in rope",
+   "colours": [
+    "moss green",
+    "rust",
+    "brown"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "orc",
+   "body": "voluptuous",
+   "enemy": "Runaway pit fighter who trades wound for wound with a massive cleaver",
+   "wears": "studded leather bikini, single spiked shoulder guard",
+   "colours": [
+    "dark red",
+    "brown",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "outcast",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Exiled dragonkin champion who roars into the thick of it with a notched two-handed axe",
+   "wears": "tattered crimson loincloth, broken gold armlets",
+   "colours": [
+    "crimson",
+    "black",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "thick",
+   "enemy": "Dreaded red-haired gang mother who rushes in nearly bare with two woodcutter's hatchets",
+   "wears": "fur chest band, low hide skirt, red paint",
+   "colours": [
+    "blood red",
+    "cream",
+    "brown"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "Western human",
+   "body": "lean",
+   "enemy": "Marsh wildfowler turned robber who rests a huge duck gun on a driftwood stump",
+   "wears": "open oilskin cape stuck with reeds, bare chest, thigh-high waders",
+   "colours": [
+    "reed tan",
+    "dark brown",
+    "marsh green"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Road lookout who braces a heavy crossbow on a milestone and picks off drivers",
+   "wears": "hooded short cloak, laced leather vest, shorts",
+   "colours": [
+    "brown",
+    "dark red",
+    "stone grey"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Notorious poacher of royal deer who shoots from high branches with a great yew longbow",
+   "wears": "deerskin vest open to waist, moss-green hose",
+   "colours": [
+    "moss green",
+    "tan",
+    "cream"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "Wagon-stopper who draws a giant bow with her feet and shoots spear-long arrows",
+   "wears": "leather halter, hip wrap, bare feet",
+   "colours": [
+    "brown",
+    "ochre",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "Deserter sergeant hunted by his army who drops officers with a long rifled flintlock",
+   "wears": "weathered greatcoat, stripped medals, open shirt",
+   "colours": [
+    "iron grey",
+    "dark red",
+    "brass"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "outcast",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Banished elf noblewoman who closes whole valleys from the cliffs with a gilded arbalest",
+   "wears": "torn white court gown, black leather corset",
+   "colours": [
+    "white",
+    "black",
+    "gold"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Roadside robber who shoots and respans a light crossbow without a pause",
+   "wears": "sleeveless jerkin, quiver belt, neck scarf",
+   "colours": [
+    "brown",
+    "dark red",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Shepherdess turned sheep thief who whips lead shot from a whirling sling without a pause",
+   "wears": "cropped fleece vest, short patched skirt, shot pouch, laced sandals",
+   "colours": [
+    "cream",
+    "dark red",
+    "brown"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Smuggler who keeps a repeating crossbow clattering from behind his stolen crates",
+   "wears": "loose indigo jacket, bare chest, rope belt",
+   "colours": [
+    "indigo",
+    "brown",
+    "cream"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Coach robber who draws and fires six pistols strapped around her hips in turn",
+   "wears": "low ruffled blouse, crossed gunbelts, slit skirt",
+   "colours": [
+    "dark red",
+    "cream",
+    "brass"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Prince of the forest outlaws who has three arrows flying before the first lands",
+   "wears": "sleeveless green leather coat, feathered hood, bracers",
+   "colours": [
+    "forest green",
+    "gold",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Smuggling-ring captain who blazes away with a matched pair of double-barrelled pistols",
+   "wears": "black long coat, red corset, thigh boots",
+   "colours": [
+    "black",
+    "scarlet",
+    "brass"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Fairground knife thrower gone bad who keeps blades flying from his chest belts",
+   "wears": "crossed knife belts, striped faded trousers",
+   "colours": [
+    "dark red",
+    "cream",
+    "steel"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "thick",
+   "enemy": "Quarry runaway who hurls jagged stones from a hip sack at close range",
+   "wears": "dusty rolled-up shirt, leather kilt, hand wraps",
+   "colours": [
+    "stone grey",
+    "brown",
+    "cream"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bara",
+   "enemy": "River pirate who throws a barbed harpoon and drags the victim in by rope",
+   "wears": "oiled leather harness, coiled rope, wading boots",
+   "colours": [
+    "dark brown",
+    "sea grey",
+    "rust"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "athletic",
+   "enemy": "Road ambusher who tangles a guard in her net, then throws javelins into him",
+   "wears": "leaf-dyed bandeau, net sash, laced leggings",
+   "colours": [
+    "forest green",
+    "tan",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Huge gang chief who hurls axe after axe from a rack on his back",
+   "wears": "axe harness, ragged red half-cape, hide trousers",
+   "colours": [
+    "dark red",
+    "iron grey",
+    "brown"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "athletic",
+   "enemy": "Infamous tournament robber who hurls the stolen lances of knights like javelins",
+   "wears": "mismatched tourney pauldrons, checkered cloth wrap",
+   "colours": [
+    "gold",
+    "dark red",
+    "white"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "hedge wizard",
+   "sex": "man",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Back-room poisoner who lobs corked bottles that burst into blistering green slop",
+   "wears": "stained leather apron over bare chest, gloves",
+   "colours": [
+    "sickly green",
+    "brown",
+    "cream"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "curvy",
+   "enemy": "Woodland still-keeper who throws flaming jugs of her own raw spirits",
+   "wears": "tied-up shirt, patched short skirt, braces",
+   "colours": [
+    "cream",
+    "copper",
+    "forest green"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Gunpowder thief who bites fuses alight and tosses small black-powder kegs",
+   "wears": "scorched open vest, keg straps, baggy trousers",
+   "colours": [
+    "black",
+    "orange",
+    "brown"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "hedge wizard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "voluptuous",
+   "enemy": "False perfume-seller who puffs sweet poison mist from a squeezed glass flask",
+   "wears": "plum wrap dress, bare shoulders, vial belt",
+   "colours": [
+    "plum",
+    "rose",
+    "gold"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "hedge wizard",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "mature",
+   "enemy": "Master poisoner of noble feasts who flings deadly venoms from silver wine cups",
+   "wears": "stolen velvet banquet coat, bare chest, rings",
+   "colours": [
+    "burgundy",
+    "silver",
+    "poison green"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Brewer queen of the outlaw camp who ladles scalding brew from a dragged cauldron",
+   "wears": "wet leather corset, rolled skirts, copper ladle belt",
+   "colours": [
+    "copper",
+    "brown",
+    "amber"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "hedge wizard",
+   "sex": "man",
+   "people": "Western human",
+   "body": "lean",
+   "enemy": "Crooked charm-seller who rattles strings of bones and bent nails to weaken sword arms",
+   "wears": "charm-hung open coat, no shirt, patched hose",
+   "colours": [
+    "brown",
+    "bone",
+    "dark red"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "False fortune-teller who turns a bad card and makes a fighter stumble",
+   "wears": "fringed shawl, coin bra, layered slit skirt",
+   "colours": [
+    "violet",
+    "gold",
+    "cream"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "outcast",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Exiled elf enchanter who ties knots in a silver cord and stiffens distant limbs",
+   "wears": "frayed grey-green robe open to the waist",
+   "colours": [
+    "grey-green",
+    "silver",
+    "brown"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Swindler who swings a glowing stolen pendant and leaves guards swaying on their feet",
+   "wears": "stolen noble's silk dressing gown, laced underbodice",
+   "colours": [
+    "teal",
+    "gold",
+    "cream"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "hedge wizard",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Wizard who survived his hanging and chokes foes by tightening his own severed noose",
+   "wears": "cut noose, open black coat, torn breeches",
+   "colours": [
+    "black",
+    "hemp",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "hedge wizard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Blackmailer sorceress who writes names in a chained ledger and drains their strength",
+   "wears": "tight dark red gown, fur stole, inked gloves",
+   "colours": [
+    "dark red",
+    "black",
+    "parchment"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "hedge wizard",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Fairground fire-breather who blows sheets of flame across the whole road",
+   "wears": "soot-streaked sash, loose trousers, brass cuffs",
+   "colours": [
+    "orange",
+    "dark red",
+    "soot black"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "hedge wizard",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Runaway firework maker who showers everyone with enchanted squibs and screaming sparks",
+   "wears": "singed short jacket, chest wrap, rocket quiver",
+   "colours": [
+    "scarlet",
+    "yellow",
+    "brown"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "outcast",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bear",
+   "enemy": "Cave hermit who stamps his staff and brings the hillside down on everyone",
+   "wears": "mud-caked goatskin wrap, stone beads",
+   "colours": [
+    "clay brown",
+    "stone grey",
+    "moss green"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "hedge wizard",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "Smugglers' wind-caller who whips up howling gales full of stinging grit",
+   "wears": "streaming scarves, leather halter, wrapped leggings",
+   "colours": [
+    "slate blue",
+    "cream",
+    "brown"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "outcast",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "Banished court mage who robs whole convoys beneath his rolling thunderstorm",
+   "wears": "ragged blue court robe, bared chest, iron circlet",
+   "colours": [
+    "storm blue",
+    "iron grey",
+    "white"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "hedge wizard",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "Infamous arsonist who burns whole villages with one sweep of her iron lantern",
+   "wears": "ash-edged red dress, iron belt, bare legs",
+   "colours": [
+    "ember red",
+    "black",
+    "orange"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "House thief with a stolen court wand that spits one bright bolt at a time",
+   "wears": "oversized stolen wizard's coat, leather shorts",
+   "colours": [
+    "royal blue",
+    "brown",
+    "silver"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "hedge wizard",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Fire-trickster who gathers a torch flame in her palm and hurls one fat fireball",
+   "wears": "singed cream blouse, red corset, single glove",
+   "colours": [
+    "cream",
+    "dark red",
+    "flame orange"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "hedge wizard",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Lightning-trickster who catches a storm on his copper rod and throws it at one target",
+   "wears": "copper wire armbands, sleeveless leather long coat",
+   "colours": [
+    "copper",
+    "dark brown",
+    "pale yellow"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "outcast",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Exiled elf mage who grows one long thorn of green light and drives it home",
+   "wears": "torn leaf-green shift, bark bracers",
+   "colours": [
+    "leaf green",
+    "ivory",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bara",
+   "enemy": "Robber of wizards who fires a bundle of their stolen staves as one huge beam",
+   "wears": "patchwork of wizard robes, bare arms, chains",
+   "colours": [
+    "purple",
+    "iron grey",
+    "gold"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "hedge wizard",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Coach-robbing sorceress who melts armour with a sunbeam from her great burning-glass",
+   "wears": "wide hat, white open riding coat, bodice",
+   "colours": [
+    "white",
+    "brass",
+    "sun yellow"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "hedge wizard",
+   "sex": "man",
+   "people": "Western human",
+   "body": "musclegut",
+   "enemy": "Crooked blacksmith who charms his short sword red-hot and wades in",
+   "wears": "leather smith's apron, bare back, thick gloves",
+   "colours": [
+    "glowing red",
+    "brown",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "River smuggler whose charmed cutlass is sheathed in rushing water with every slash",
+   "wears": "wet cream shirt knotted high, canvas shorts",
+   "colours": [
+    "river blue",
+    "cream",
+    "brown"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "hedge knight",
+   "sex": "man",
+   "people": "elf",
+   "body": "lean",
+   "enemy": "Elf black knight for hire whose narrow blade crackles with blue lightning",
+   "wears": "slim black half-armour, torn blue sash",
+   "colours": [
+    "black",
+    "electric blue",
+    "silver"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Sword-dancer turned robber who spins through the front with two burning sabres",
+   "wears": "red dancer's top, hip scarf, ankle bells",
+   "colours": [
+    "scarlet",
+    "orange",
+    "brown"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "hedge knight",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Fallen wolfkin knight whose black greatsword burns with cold green fire",
+   "wears": "broken black plate, bare furred chest, tattered cape",
+   "colours": [
+    "black",
+    "ghost green",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "outcast",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "athletic",
+   "enemy": "Outlawed jarl's daughter whose ice-bladed glaive freezes whatever it cuts",
+   "wears": "white fur mantle, leather bikini, frosted bracers",
+   "colours": [
+    "ice blue",
+    "white",
+    "brown"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "hedge wizard",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bear",
+   "enemy": "Camp tooth-puller who slaps glowing salve on robbers and shoves them back in",
+   "wears": "bloodstained apron, rolled sleeves, tool belt",
+   "colours": [
+    "cream",
+    "dark red",
+    "soft gold"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "hedge wizard",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Amulet peddler who throws up shimmering shields by snapping her cheap trinkets",
+   "wears": "dozens of amulets, green halter dress",
+   "colours": [
+    "forest green",
+    "brass",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "outcast",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Cast-out priest who blesses robbers' blades for a share of the loot",
+   "wears": "ripped cassock open to navel, stolen censer",
+   "colours": [
+    "black",
+    "cream",
+    "gold"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Gang tattooist whose inked wards light up and harden her comrades' skin",
+   "wears": "backless leather vest, needle roll, short skirt",
+   "colours": [
+    "ink blue",
+    "brown",
+    "cream"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "outcast",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "Banished elf prince who hides his outlaw band behind walls of golden light",
+   "wears": "cracked gold circlet, open green mantle, leather kilt",
+   "colours": [
+    "forest green",
+    "pale gold",
+    "cream"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "thick",
+   "enemy": "Bandit matriarch who mends and shields her whole gang with warm hearth-light",
+   "wears": "patchwork shawl, low red gown, key ring",
+   "colours": [
+    "dark red",
+    "amber",
+    "brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "outcast",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Cast-out orc shaman who flings marking ash, then makes the marks burn",
+   "wears": "ash paint, hide loincloth, bone necklace",
+   "colours": [
+    "ash grey",
+    "ember orange",
+    "brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "hedge wizard",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Hedge witch who sticks hot pins in straw dolls and makes victims burn",
+   "wears": "crooked hat, ragged green dress, bare legs",
+   "colours": [
+    "forest green",
+    "straw",
+    "black"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "lean",
+   "enemy": "Grave robber who flicks cursed burial coins that stick and brand the skin",
+   "wears": "dirt-stained funeral coat, no shirt, shovel strap",
+   "colours": [
+    "grave brown",
+    "tarnished silver",
+    "black"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "outcast",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "thick",
+   "enemy": "Bog-dwelling outcast who lights black candles that set slow curses smouldering",
+   "wears": "reed skirt, damp moss shawl, candle belt",
+   "colours": [
+    "bog green",
+    "black",
+    "wax yellow"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "hedge wizard",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Brand-scarred outlaw warlock who sears curses onto distant foes with a glowing iron",
+   "wears": "heavy leather collar-coat, bare chest, iron rings",
+   "colours": [
+    "dark brown",
+    "molten orange",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "outcast",
+   "sex": "woman",
+   "people": "elf",
+   "body": "voluptuous",
+   "enemy": "Dreaded crossroads witch who nails foes' shadows down and burns them where they stand",
+   "wears": "clinging black gown, necklace of coffin nails",
+   "colours": [
+    "black",
+    "violet",
+    "rust"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "Western human",
+   "body": "musclegut",
+   "enemy": "Swineherd turned robber who drives a scarred, tusked boar into travellers",
+   "wears": "straw hat, muddy open smock, rope belt",
+   "colours": [
+    "mud brown",
+    "cream",
+    "straw"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Pickpocket whose trained ravens dive at eyes while she whistles from behind",
+   "wears": "feather-collared vest, thick falconer's glove, shorts",
+   "colours": [
+    "raven black",
+    "dark red",
+    "brown"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bear",
+   "enemy": "Runaway showman whose dancing bear fights for him on a long chain",
+   "wears": "faded showman's waistcoat, bare arms, striped sash",
+   "colours": [
+    "dark red",
+    "brown",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Snake smuggler who sends a giant python to coil around her victims",
+   "wears": "sand-coloured wrap top, low skirt, snakeskin belt",
+   "colours": [
+    "sand",
+    "olive",
+    "brass"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Famous menagerie robber who fights beside the great maned lion he stole",
+   "wears": "long leather coat, no shirt, coiled whip",
+   "colours": [
+    "brown",
+    "gold",
+    "forest green"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "outcast",
+   "sex": "woman",
+   "people": "elf",
+   "body": "athletic",
+   "enemy": "Exiled elf huntress who fights alongside an enormous stag with iron-tipped antlers",
+   "wears": "deerskin bandeau, antler headdress, fringed loincloth",
+   "colours": [
+    "tan",
+    "iron grey",
+    "forest green"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Bare-knuckle prizefighter who robs travellers with fast fists and shrugs off cuts",
+   "wears": "hand wraps, high-waisted breeches, red sash",
+   "colours": [
+    "dark red",
+    "cream",
+    "brown"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "outcast",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Runaway temple nun who kicks in quick flurries and breathes her wounds closed",
+   "wears": "torn saffron robe, chest bindings, prayer beads",
+   "colours": [
+    "saffron",
+    "brown",
+    "cream"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "outlaw",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Dockside wrestler who grabs, slams and throws guards, then shakes off his bruises",
+   "wears": "leather wrestling briefs, wide belt, wrist straps",
+   "colours": [
+    "dark brown",
+    "iron grey",
+    "olive"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "voluptuous",
+   "enemy": "Smugglers' den bouncer who fights with elbows, knees and a vicious headbutt",
+   "wears": "straining cream shirt, leather underbust corset, breeches",
+   "colours": [
+    "cream",
+    "brown",
+    "forest green"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "outcast",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "mature",
+   "enemy": "Fist master cast out by his temple who breaks armoured knights bare-handed",
+   "wears": "half-worn black robe, rope belt, bare feet",
+   "colours": [
+    "black",
+    "dark red",
+    "bone"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "outlaw",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "Unbeaten champion of the outlaw fighting ring who wins with whirling barefoot kicks",
+   "wears": "gold champion's belt, leather chest wrap, shorts",
+   "colours": [
+    "gold",
+    "dark red",
+    "charcoal"
+   ]
+  }
+ ],
+ "read": true
+}

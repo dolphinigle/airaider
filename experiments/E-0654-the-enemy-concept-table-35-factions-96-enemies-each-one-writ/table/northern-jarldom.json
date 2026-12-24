@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "Hall-door guard who locks his round shield and chops over it with a bearded axe.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Square ruddy face, thick chestnut beard in one plait, grey eyes, nose broken flat, heavy shoulders and forearms.",
+  "expression": "flat, unwelcoming stare",
+  "clothes": "Knee-length slate mail with short sleeves, brown fur collar, plain iron cap, blood-red belt sash, brown leather boots.",
+  "weapon": "bearded axe and red round shield with iron boss",
+  "colours": [
+   "slate",
+   "bear brown",
+   "blood red"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "Front-rank shieldmaiden who braces a painted round shield and stabs with a short spear.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "athletic",
+  "look": "Freckled fair skin, ash-blonde hair in two tight braids, green eyes, a band of red paint across the nose, strong bare arms.",
+  "expression": "teeth gritted, eyes level",
+  "clothes": "Sleeveless slate mail shirt cut at the hip, short dark leather shorts, red cloth belt, tall white fur boots.",
+  "weapon": "short spear and red-and-white painted round shield",
+  "colours": [
+   "blood red",
+   "snow white",
+   "slate"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "Twin-shield huscarl who hides behind one iron-rimmed shield and batters with the other.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bear",
+  "look": "Shaven head, huge black forked beard, pale blue eyes, thick hairy arms, blue knotwork tattooed over the scalp.",
+  "expression": "scowling over the rim",
+  "clothes": "Black iron scale vest open at the sides, studded black leather kilt, broad iron bracers, frost-blue waist cloth, heavy boots.",
+  "weapon": "two iron-rimmed round shields, one with a spiked boss",
+  "colours": [
+   "black",
+   "frost blue",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "Notorious raider who shelters behind her ship's carved dragon figurehead and hacks with a hand axe.",
+  "member": "sea-raiders",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "thick",
+  "look": "Broad wind-tanned face, cropped sandy curls, hazel eyes, a split eyebrow, wide hips, powerful thighs and shoulders.",
+  "expression": "stubborn, jaw thrust forward",
+  "clothes": "Slate mail bodice, bare arms, one brown bearskin shoulder cape, short blood-red wool skirt, black leather bracers, tall fur-topped boots.",
+  "weapon": "red-painted dragon figurehead strapped as a shield, hand axe",
+  "colours": [
+   "blood red",
+   "slate",
+   "bear brown"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "Captain of the hall-guard who stands immovable behind a gilded shield and broad sword.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Very tall, long golden hair below the helm, short trimmed beard, cold steel-blue eyes, strong jaw scarred at the chin.",
+  "expression": "calm, commanding glare",
+  "clothes": "Fitted gilded mail to the thigh, slate iron helm with a gold half-mask, long blood-red cloak, gold-buckled belt, dark boots.",
+  "weapon": "broad sword and large gilded round shield",
+  "colours": [
+   "blood red",
+   "gold",
+   "slate"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "Commander of the shield wall who breaks charges on a whalebone shield and flanged mace.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "voluptuous",
+  "look": "Statuesque, pale skin, thick silver-white braid to the waist, ice-blue eyes, a thin scar down one cheek, full lips.",
+  "expression": "proud and icy",
+  "clothes": "White-lacquered scale corselet shaped to the chest, silver winged helm, white fur mantle, short frost-blue skirt, silver greaves.",
+  "weapon": "silver flanged mace and tall carved whalebone shield",
+  "colours": [
+   "snow white",
+   "frost blue",
+   "silver"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "who": "Dane-axe huscarl who steps from the wall for wide, slow, shield-splitting swings.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Copper-red hair tied in a topknot, shaved sides, short red beard, brown eyes, freckled muscular chest.",
+  "expression": "grim, measuring squint",
+  "clothes": "Slate mail vest hanging open over a bare chest, brown leather trousers, copper belt plates, brown fur wraps on the shins.",
+  "weapon": "long two-handed Dane axe with copper inlay",
+  "colours": [
+   "slate",
+   "bear brown",
+   "copper"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "who": "Longship carpenter who swings a two-handed oak maul at planks and ribs alike.",
+  "member": "sea-raiders",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "thick",
+  "look": "Round strong face smudged with pitch, dark brown hair under a red kerchief, amber eyes, brawny arms, heavy thighs.",
+  "expression": "snorting with effort",
+  "clothes": "Tan leather apron over a blood-red wool chest wrap, short pitch-stained breeches, nail pouch, black ankle boots.",
+  "weapon": "two-handed oak maul bound with black iron",
+  "colours": [
+   "tan",
+   "blood red",
+   "pitch black"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "who": "Anchor-hauler who swings the ship's iron anchor in huge, slow, crushing arcs.",
+  "member": "sea-raiders",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "musclegut",
+  "look": "Mountainous, bald and sunburnt, long grey-streaked walrus moustache, small dark eyes, massive belly and arms, whale tattoo on the chest.",
+  "expression": "cheeks puffed, bellowing",
+  "clothes": "Bare chest, sea-grey sealskin trousers, very wide brown belt, rusty anchor chain looped over one shoulder, bare feet.",
+  "weapon": "rusted iron ship's anchor on a short chain",
+  "colours": [
+   "rust",
+   "sea grey",
+   "bear brown"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "who": "Whale-flenser who swings a long-hafted blubber blade in slow arcs that open mail.",
+  "member": "sea-raiders",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "voluptuous",
+  "look": "Tall, cold-flushed fair skin, thick black hair in a loose side braid, pale grey eyes, strong nose, whale-tail tattoo on one shoulder.",
+  "expression": "cold, unhurried gaze",
+  "clothes": "Low-cut dark blue whale-hide bodice, bare shoulders, bone-toggled hide skirt slit to the hip, white fur belt, spiked sea boots.",
+  "weapon": "long-hafted flensing blade, broad and curved",
+  "colours": [
+   "dark blue",
+   "bone white",
+   "steel grey"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "who": "The Jarl's duelling champion, who ends each bout with one swing of a runed greatsword.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Towering, long dark brown hair half tied back, stubbled chiselled face, bright blue eyes, crossed sword scars over a broad chest.",
+  "expression": "quiet, absolute confidence",
+  "clothes": "One mail sleeve strapped across a bare chest, short frost-blue duelling cloak, gold belt, brown leather trousers and boots.",
+  "weapon": "huge greatsword with glowing frost-blue runes",
+  "colours": [
+   "frost blue",
+   "gold",
+   "bear brown"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "who": "The Jarl's towering daughter, whose great iron hammer cracks the ground beneath her enemies.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Giant grown woman, rosy skin, wild strawberry-blonde mane with small braids, fierce blue eyes, bold cheekbones, mighty arms.",
+  "expression": "haughty, chin raised",
+  "clothes": "Iron-grey mail bodice, snow-white bear-head pauldron, blood-red skirt slit to the hip, wide iron belt, white fur boots.",
+  "weapon": "great iron hammer with a knot-carved head",
+  "colours": [
+   "snow white",
+   "blood red",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "who": "Oarsman who leaps the rail with a boarding axe and a small wooden buckler.",
+  "member": "sea-raiders",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "lean",
+  "look": "Sharp tanned face, shaggy straw-blond hair, light stubble, blue-green eyes, a chipped front tooth, ropy rower's arms.",
+  "expression": "wild-eyed battle yell",
+  "clothes": "Mustard sleeveless wool tunic open to the breastbone, slate-striped trousers, brown leather headband, rope belt, soft shoes.",
+  "weapon": "boarding axe and small wooden buckler",
+  "colours": [
+   "mustard",
+   "slate",
+   "bear brown"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "who": "Shieldmaiden who trades steady cuts with a straight sword behind a blue round shield.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Light skin, honey-brown hair in a thick side braid, dark blue eyes, dimpled chin, blue paint stripes under one eye.",
+  "expression": "steady, narrowed eyes",
+  "clothes": "Cropped silver mail over a dark band, bare midriff, brown leather strip skirt, brown fur shoulder cape, knee boots.",
+  "weapon": "straight sword and frost-blue round shield",
+  "colours": [
+   "frost blue",
+   "bear brown",
+   "silver"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "who": "Hall weapon-teacher who hooks shields aside with a bearded axe, then thrusts a seax.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "mature",
+  "look": "Handsome weathered face, swept-back iron-grey hair, neat salt-and-pepper beard, dark brown eyes, a notched ear, wiry strong arms.",
+  "expression": "stern, one brow raised",
+  "clothes": "Fitted slate leather jerkin without sleeves, short mail skirt, bronze arm rings, blood-red sash, dark trousers and boots.",
+  "weapon": "bearded axe and a long seax",
+  "colours": [
+   "slate",
+   "blood red",
+   "bronze"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "who": "Prow-fighter who is first aboard, cutting and thrusting with a broad hewing spear.",
+  "member": "sea-raiders",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "slender",
+  "look": "Salt-bleached white-blonde hair cut to the jaw, sun-gold skin, sea-green eyes, wave tattoos down both arms, long legs.",
+  "expression": "eager, hungry stare",
+  "clothes": "Sea-green sharkskin bodice, short white trousers, bronze-banded boots to the knee, thin bronze neck ring.",
+  "weapon": "broad-bladed hewing spear with bronze-wrapped shaft",
+  "colours": [
+   "sea green",
+   "snow white",
+   "bronze"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "who": "The Jarl himself, fighting ahead of his guard with a gold-hilted longsword.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Kingly, broad and tall, dark blond mane greying at the temples, full braided beard with gold rings, piercing amber eyes.",
+  "expression": "fierce, lordly roar",
+  "clothes": "Snow-bear cloak worn open, gilded mail split at the chest, iron circlet, blood-red war kilt, gold belt, white fur boots.",
+  "weapon": "gold-hilted longsword",
+  "colours": [
+   "snow white",
+   "gold",
+   "blood red"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "who": "Sea-queen of forty longships, who fights with a boarding sabre and a parrying axe.",
+  "member": "sea-raiders",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Bronzed skin, long windblown auburn waves threaded with gold beads, storm-grey eyes, a scar through the lip, gold earrings.",
+  "expression": "arrogant, half-lidded look",
+  "clothes": "Long red sailcloth coat worn open, low sea-grey laced bodice, three gold belts, tight trousers, folded sea boots.",
+  "weapon": "curved boarding sabre and a small parrying axe",
+  "colours": [
+   "blood red",
+   "gold",
+   "sea grey"
+  ]
+ },
+ {
+  "id": "berserker-normal-a",
+  "who": "Bare-chested berserker who bites leather and rushes in with two hand axes.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Tangled dark hair over the face, short rough beard, bloodshot hazel eyes, red and ash paint streaked over hard muscle.",
+  "expression": "biting down, eyes bulging",
+  "clothes": "Bearskin kilt on a rope belt, leather strap clenched in the teeth, brown leather wrist wraps, bare feet.",
+  "weapon": "two iron hand axes",
+  "colours": [
+   "bear brown",
+   "blood red",
+   "ash grey"
+  ]
+ },
+ {
+  "id": "berserker-normal-b",
+  "who": "Newly blooded berserker woman who swings a broad axe two-handed and carries no shield.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "athletic",
+  "look": "Lean adult face, copper hair shaved on one side, light brown eyes, blue handprint painted over the mouth, toned stomach.",
+  "expression": "screaming, brows knotted",
+  "clothes": "Brown fur chest band, hide loincloth with a copper buckle, leather shin wraps, blue paint spirals on arms and thighs.",
+  "weapon": "broad axe gripped in both hands",
+  "colours": [
+   "frost blue",
+   "bear brown",
+   "copper"
+  ]
+ },
+ {
+  "id": "berserker-elite-a",
+  "who": "Mead-soaked hall brawler who roars and flails an iron-studded bench-leg club.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "musclegut",
+  "look": "Flushed red cheeks and nose, bushy ginger beard dripping mead, balding curls, bleary green eyes, big hard belly, hairy chest.",
+  "expression": "drunken, open-mouthed roar",
+  "clothes": "Bare chest, low-slung brown leather breeches, broad blood-red belt, amber-banded drinking horn on a strap, one untied boot.",
+  "weapon": "heavy bench-leg club studded with iron",
+  "colours": [
+   "amber",
+   "bear brown",
+   "blood red"
+  ]
+ },
+ {
+  "id": "berserker-elite-b",
+  "who": "Boar-hooded raider who charges in low, slashing wildly with two long seaxes.",
+  "member": "sea-raiders",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "slender",
+  "look": "Sinewy and pale, ragged black hair, rust-red paint smeared round yellow-brown eyes, sharp cheekbones, a boar tusk tattoo on each hip.",
+  "expression": "mad, toothy grin",
+  "clothes": "Black bristled boar-hide hood with white tusks, wide crossed leather chest straps, rust hide loincloth, bare legs, ankle wraps.",
+  "weapon": "two long seaxes with bone grips",
+  "colours": [
+   "black",
+   "rust",
+   "bone white"
+  ]
+ },
+ {
+  "id": "berserker-boss-a",
+  "who": "Giant bear-shirt chieftain who rampages through shield walls, swinging a carved oak hall-pillar.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Gigantic, wild waist-long dark brown mane, foam-flecked beard, deep-set golden eyes, enormous bare chest painted with one blood-red bear paw.",
+  "expression": "savage, snarling fury",
+  "clothes": "Brown bear pelt knotted low round the hips, bear-claw necklace, iron wrist cuffs trailing snapped chains, bare chest and feet.",
+  "weapon": "carved oak hall-pillar gripped in both arms",
+  "colours": [
+   "bear brown",
+   "blood red",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "berserker-boss-b",
+  "who": "Red-haired berserker captain who whirls a huge broadsword and never raises a guard.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "voluptuous",
+  "look": "Blazing scarlet-red hair loose to the hips, milk-white skin, emerald eyes, red war paint down the throat, strong thighs.",
+  "expression": "blazing, head-thrown-back shout",
+  "clothes": "Gold-studded red leather chest band, white fur hip wrap, heavy gold torc, gold bracers, white fur-topped boots.",
+  "weapon": "huge two-handed broadsword with a gold hilt",
+  "colours": [
+   "blood red",
+   "snow white",
+   "gold"
+  ]
+ },
+ {
+  "id": "sniper-normal-a",
+  "who": "Mast-top bowman who draws a long yew bow slowly and drops helmsmen from afar.",
+  "member": "sea-raiders",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "lean",
+  "look": "Narrow wind-burnt face, mousy hair in a short tail, thin moustache, squinting pale eyes, long arms, rope-burned hands.",
+  "expression": "one eye shut, focused",
+  "clothes": "Slate wool vest open over a bare chest, tarred sea-grey trousers, tan climbing straps round waist and thighs, bare feet.",
+  "weapon": "long yew bow and grey-fletched arrows",
+  "colours": [
+   "slate",
+   "tan",
+   "sea grey"
+  ]
+ },
+ {
+  "id": "sniper-normal-b",
+  "who": "Snow scout who kneels motionless, then looses one bolt from a heavy crossbow.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "slender",
+  "look": "Very pale skin with wind-pinked cheeks, short platinum fringe under the hood, frost-blue eyes, a small mole by the lip.",
+  "expression": "still, breath held",
+  "clothes": "White hooded fur cape, tight pale grey leathers laced low at the front, frost-blue scarf, white fur boots.",
+  "weapon": "heavy crossbow wrapped in white cloth",
+  "colours": [
+   "snow white",
+   "pale grey",
+   "frost blue"
+  ]
+ },
+ {
+  "id": "sniper-elite-a",
+  "who": "Seal hunter who holds his breath over a very long flintlock, then fires once.",
+  "member": "sea-raiders",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Tan skin, thick black hair to the shoulders, high cheekbones, close black beard, dark eyes, powder burn on one cheek.",
+  "expression": "patient, unblinking",
+  "clothes": "Silver-grey spotted sealskin coat open over a bare muscular chest, powder horn on a strap, brown trousers, black boots.",
+  "weapon": "very long flintlock with a bone-inlaid stock",
+  "colours": [
+   "silver grey",
+   "bear brown",
+   "black"
+  ]
+ },
+ {
+  "id": "sniper-elite-b",
+  "who": "The Jarl's huntress, who sends heavy arrows through visors from an antler bow.",
+  "member": "huscarls",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Warm fair skin, fox-orange hair in a high ponytail, moss-green eyes, freckled shoulders, three small dots tattooed on the brow.",
+  "expression": "cool, sidelong appraisal",
+  "clothes": "Pine-green suede bodice, red fox stole over the shoulders, short green hunting skirt, brown thigh boots, bone buttons.",
+  "weapon": "recurved antler bow and heavy iron-tipped arrows",
+  "colours": [
+   "pine green",
+   "fox red",
+   "bone white"
+  ]
+ },
+ {
+  "id": "sniper-boss-a",
+  "who": "Famous one-eyed archer who shoots iron shafts from a bow taller than himself.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Immense back and shoulders, long ash-grey hair, clean-shaven craggy jaw, one bright blue eye, old scar running under the eyepatch.",
+  "expression": "grim, one-eyed glower",
+  "clothes": "Single iron shoulder plate strapped over a bare chest, black eyepatch, frost-blue waist sash, brown leather trousers, archer's bracer.",
+  "weapon": "giant iron-bound bow and long iron shafts",
+  "colours": [
+   "frost blue",
+   "iron grey",
+   "bear brown"
+  ]
+ },
+ {
+  "id": "sniper-boss-b",
+  "who": "Rune-carver markswoman who kneels behind a huge rune-carved crossbow, loosing single glowing iron bolts.",
+  "member": "rune-callers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "voluptuous",
+  "look": "Olive-fair skin, dark hair in a loose bun pinned with chisels, orange-lit brown eyes, small runes tattooed along the collarbones.",
+  "expression": "absorbed, lips pursed",
+  "clothes": "Slate silk halter with bare shoulders, white fur-trimmed coat slipped to the elbows, carver's tool belt, slit skirt, dark boots.",
+  "weapon": "huge rune-carved crossbow with a glowing iron bolt",
+  "colours": [
+   "slate",
+   "ember orange",
+   "snow white"
+  ]
+ },
+ {
+  "id": "shooter-normal-a",
+  "who": "Longship bowman who keeps quick arrows flying from a short bow and hip quiver.",
+  "member": "sea-raiders",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "slender",
+  "look": "Fine-boned handsome face, curly light brown hair, clean-shaven, bright hazel eyes, a gold ear stud, sunburnt nose.",
+  "expression": "quick, alert glance",
+  "clothes": "Red-and-cream striped sleeveless shirt open at the neck, slate wool breeches, red belt, dark sea boots.",
+  "weapon": "short bow and a full hip quiver",
+  "colours": [
+   "blood red",
+   "cream",
+   "slate"
+  ]
+ },
+ {
+  "id": "shooter-normal-b",
+  "who": "Second-rank archer who looses steady arrows over the heads of the shield wall.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Peach skin, wheat-blonde braids pinned in a crown, round grey eyes, strong nose, a scratch across one cheek.",
+  "expression": "brisk, counting under breath",
+  "clothes": "Brown leather bustier, small mail collar, short frost-blue wool skirt, cream thigh stockings, leather arm guard, brown boots.",
+  "weapon": "plain ash bow and cream-fletched arrows",
+  "colours": [
+   "bear brown",
+   "frost blue",
+   "cream"
+  ]
+ },
+ {
+  "id": "shooter-elite-a",
+  "who": "Boarding raider who empties a chest full of flintlock pistols, one after another.",
+  "member": "sea-raiders",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Slick black undercut, long sideburns joined to a moustache, sooty cheeks, ice-grey eyes, sculpted chest with a kraken tattoo.",
+  "expression": "reckless, wide-eyed glee",
+  "clothes": "Black pistol bandoliers crossed over a bare chest, tight black leather trousers, blood-red neckerchief, brass-buckled belt and boots.",
+  "weapon": "brass-fitted flintlock pistols, one in each hand",
+  "colours": [
+   "black",
+   "brass",
+   "blood red"
+  ]
+ },
+ {
+  "id": "shooter-elite-b",
+  "who": "Speed-archer who holds four arrows in her draw hand and empties them in one breath.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "athletic",
+  "look": "Pale skin, ash-grey hair in many thin tight braids, reddish-brown eyes, red paint on the fingertips, sharply muscled back.",
+  "expression": "sharp, breathless focus",
+  "clothes": "White backless leather top tied at the neck, bracers edged with red feathers, fitted ash-grey trousers, light ankle boots.",
+  "weapon": "slim white bow, four arrows between her fingers",
+  "colours": [
+   "snow white",
+   "blood red",
+   "ash grey"
+  ]
+ },
+ {
+  "id": "shooter-boss-a",
+  "who": "Famous oar-running longship captain who shoots nonstop, reusing arrows plucked from his shield.",
+  "member": "sea-raiders",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Dazzlingly handsome, long sun-gold hair, short golden beard, sea-green eyes, bronzed chest, a sea serpent tattoo circling the waist.",
+  "expression": "daring, brows lifted",
+  "clothes": "Wolf-grey fur coat open over a bare chest, gold armbands, sea-green sash, close dark trousers, soft-soled boots.",
+  "weapon": "gilded short bow and arrow-stuck shield on his forearm",
+  "colours": [
+   "sea green",
+   "gold",
+   "wolf grey"
+  ]
+ },
+ {
+  "id": "shooter-boss-b",
+  "who": "Notorious harbour-burner who shoots flaming arrows without pause from a red bow.",
+  "member": "sea-raiders",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "slender",
+  "look": "Soot-smudged pale skin, choppy black hair with singed orange tips, glowing amber eyes, flame tattoos licking up one side.",
+  "expression": "wicked, crooked smirk",
+  "clothes": "Soot-black cropped leather top, bare midriff, low black leather trousers, blood-red scarf, small iron fire-pot on the hip.",
+  "weapon": "red bow and flaming pitch-tipped arrows",
+  "colours": [
+   "black",
+   "blood red",
+   "flame orange"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "Raider who hurls light spears from a back bundle and shelters behind a round shield.",
+  "member": "sea-raiders",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Dirty-blond hair in a short warrior's braid, square stubbled jaw, green eyes, tanned chest, white paint bars on one shoulder.",
+  "expression": "snarling, aiming down arm",
+  "clothes": "Brown leather harness over a bare chest, sea-green wool kilt, bone toggles, brown fur boots, spear bundle on the back.",
+  "weapon": "light throwing spears and sea-green round shield",
+  "colours": [
+   "sea green",
+   "bear brown",
+   "bone white"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "Raider who spins small throwing axes from a full belt at close range.",
+  "member": "sea-raiders",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "athletic",
+  "look": "Rust-brown hair in a messy knot, heavily freckled face, slate-blue eyes, gap between the front teeth, firm shoulders and stomach.",
+  "expression": "cocky, tongue in cheek",
+  "clothes": "Short cream sheepskin vest, slate chest wrap, rust-coloured knee breeches, broad axe belt, laced leather shoes.",
+  "weapon": "small throwing axes, more on her belt",
+  "colours": [
+   "cream",
+   "slate",
+   "rust"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "Whaler who casts a barbed harpoon and drags the target back on its rope.",
+  "member": "sea-raiders",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Weather-beaten tan face, black chinstrap beard, cropped black hair, deep brown eyes, colossal arms ringed with white rope scars.",
+  "expression": "dour, set jaw",
+  "clothes": "Ochre oiled hide overalls over a bare chest, coiled grey rope across the body, sea-grey knit cap, black boots.",
+  "weapon": "barbed iron harpoon on a long rope",
+  "colours": [
+   "sea grey",
+   "yellow ochre",
+   "black"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "Hall-games champion who flicks heavy seaxes from a harness crossed over her chest.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "slender",
+  "look": "Glossy raven hair in one long whip braid, creamy skin, violet-blue eyes, arched brows, silver rings along one ear.",
+  "expression": "disdainful, bored look",
+  "clothes": "Blood-red bodice under a crossed black knife harness with silver buckles, black trousers laced open down the sides, heeled boots.",
+  "weapon": "heavy silver-hilted seaxes, fanned in one hand",
+  "colours": [
+   "blood red",
+   "silver",
+   "black"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "Mountain-sized stone-putter who hurls iron-ringed millstones through shield walls.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "musclegut",
+  "look": "Mountain-sized, stone-dusted skin, brown mutton-chop whiskers, shaved crown, small blue eyes, tree-thick arms, vast solid belly.",
+  "expression": "red-faced, straining growl",
+  "clothes": "Bare chest, very wide iron belt, brown fur kilt, thick slate leather pad on one shoulder, iron-shod boots.",
+  "weapon": "iron-ringed millstone, a second slung behind",
+  "colours": [
+   "slate",
+   "iron grey",
+   "bear brown"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "First spear of the shieldmaidens, who casts great gilded spears through shield and bearer.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "voluptuous",
+  "look": "Radiant and tall, pale gold hair in a thick crown braid with loose lengths, clear sky-blue eyes, gold paint on the eyelids.",
+  "expression": "serene, merciless stare",
+  "clothes": "Low-necked gilded mail shirt cut at the hip, white fur mantle, short frost-blue wool skirt, gold arm rings, white fur-topped boots.",
+  "weapon": "great gilded throwing spears, one raised to cast",
+  "colours": [
+   "gold",
+   "snow white",
+   "frost blue"
+  ]
+ },
+ {
+  "id": "artillerist-normal-a",
+  "who": "Ship's gunner who sprays scrap iron across the line from a bronze swivel gun.",
+  "member": "sea-raiders",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bear",
+  "look": "Stout and hairy, singed brown beard, frizzled hair, one eyebrow burnt off, merry blue eyes, powder-black hands.",
+  "expression": "wincing, braced for bang",
+  "clothes": "Scorched brown leather vest over a bare hairy chest, blood-red neckerchief, baggy slate trousers, bronze-buckled belt, boots.",
+  "weapon": "bronze swivel gun held at the hip",
+  "colours": [
+   "bronze",
+   "slate",
+   "blood red"
+  ]
+ },
+ {
+  "id": "artillerist-normal-b",
+  "who": "Raider who cranks a wide arbalest that looses five bolts in one spreading fan.",
+  "member": "sea-raiders",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Tawny skin, chocolate-brown bob with a thin beaded braid, sea-green eyes, full cheeks, anchor tattoo on the upper arm.",
+  "expression": "impatient, lip bitten",
+  "clothes": "Brown laced hide bodice, short sea-green wool shorts, iron-grey shoulder pad, crank hook on the belt, rolled boots.",
+  "weapon": "wide iron arbalest loaded with five bolts",
+  "colours": [
+   "bear brown",
+   "sea green",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "artillerist-elite-a",
+  "who": "Whaling gunner whose wide-mouthed whale gun blasts chain and harpoon heads at everyone.",
+  "member": "sea-raiders",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "White-blond buzz cut, thick blond moustache, leathery tan skin, one milky eye and one blue, barrel chest scarred by hooks.",
+  "expression": "hard, lopsided sneer",
+  "clothes": "Long dark blue whale-hide coat open over a bare chest, whale-tooth necklace, rust-brown trousers, heavy sea boots.",
+  "weapon": "wide-mouthed whale gun stuffed with chain and harpoon heads",
+  "colours": [
+   "dark blue",
+   "bone white",
+   "rust"
+  ]
+ },
+ {
+  "id": "artillerist-elite-b",
+  "who": "Siege-maiden who lobs bursting iron shells into the squad from a stout hand mortar.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "thick",
+  "look": "Pale skin dusted with soot, short white-blonde hair swept back, orange-brown eyes, burn scar on the neck, big hips and arms.",
+  "expression": "deadpan, one eye squinting",
+  "clothes": "Blackened mail bodice, thick black gloves, belt of iron shells, short black skirt, white fur boots, ember-orange scarf.",
+  "weapon": "stout iron hand mortar and round fused shells",
+  "colours": [
+   "black",
+   "snow white",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "artillerist-boss-a",
+  "who": "Siege-master of the fleet who rakes the whole line with a wheeled, dragon-prowed ballista.",
+  "member": "sea-raiders",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Dark auburn hair slicked back, pointed auburn beard, sharp green eyes, broad bare chest, a ship tattooed over the heart.",
+  "expression": "imperious, shouting the order",
+  "clothes": "Long blood-red coat open over a bare chest, bronze gorget, tight brown leather trousers, bronze-studded belt, high boots.",
+  "weapon": "wheeled ballista with a carved bronze dragon prow",
+  "colours": [
+   "blood red",
+   "bronze",
+   "bear brown"
+  ]
+ },
+ {
+  "id": "artillerist-boss-b",
+  "who": "Keeper of the Jarl's huge bronze war horn, whose blast flattens the entire squad.",
+  "member": "rune-callers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "voluptuous",
+  "look": "Regal, luminous fair skin, ankle-long flaxen hair in bronze rings, deep blue eyes, blue rune tattoos down the bare back.",
+  "expression": "solemn, drawing deep breath",
+  "clothes": "Frost-blue open-backed gown slit up one thigh, white fur round the arms, broad bronze collar, bronze girdle, white boots.",
+  "weapon": "huge curling bronze war horn carved with runes",
+  "colours": [
+   "frost blue",
+   "bronze",
+   "snow white"
+  ]
+ },
+ {
+  "id": "hexer-normal-a",
+  "who": "Mocking skald whose glowing insults sap sword arms as he shakes a bone rattle-staff.",
+  "member": "rune-callers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "slender",
+  "look": "Narrow handsome face, pale freckled skin, chin-length copper hair, pointed goatee, hazel eyes, small red runes glowing on his lips",
+  "expression": "sly, taunting smirk",
+  "clothes": "Mustard and red patchwork tunic open to the waist, tight slate hose, slate cap with a long feather, soft ankle boots",
+  "weapon": "tall staff hung with rattling bones",
+  "colours": [
+   "blood red",
+   "mustard",
+   "slate"
+  ]
+ },
+ {
+  "id": "hexer-normal-b",
+  "who": "Apprentice rune-carver who flings bone slips whose binding runes freeze feet in place.",
+  "member": "rune-callers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "slender",
+  "look": "Sharp-cheeked adult face, fair skin, ash-blonde hair in a loose knot, grey eyes, a blue rune inked beneath one eye",
+  "expression": "narrow-eyed concentration",
+  "clothes": "Ash grey wrap dress slit high on one thigh, pouches of bone slips on a belt, grey fur cuffs, laced sandals-boots",
+  "weapon": "handful of bone slips with glowing blue runes",
+  "colours": [
+   "ash grey",
+   "bone white",
+   "frost blue"
+  ]
+ },
+ {
+  "id": "hexer-elite-a",
+  "who": "Scorn-pole bearer whose raised horse skull weakens everyone it is turned to face.",
+  "member": "rune-callers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "lean",
+  "look": "Gaunt striking face, chalk-pale skin, long straight black hair, shaved jaw, sunken green eyes, a black stripe painted across them",
+  "expression": "cold, unblinking contempt",
+  "clothes": "Black horsehide cape with the mane along the shoulders, bare chest, belt of horse bones, tight black hide trousers",
+  "weapon": "long pole topped with a green-glowing horse skull",
+  "colours": [
+   "black",
+   "bone white",
+   "sickly green"
+  ]
+ },
+ {
+  "id": "hexer-elite-b",
+  "who": "Knot-witch who ties glowing red cord, and every knot tightens around enemy limbs.",
+  "member": "rune-callers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Full-lipped round face, warm fair skin, thick chestnut braid threaded with red cord, dark brown eyes, a mole above her lip",
+  "expression": "heavy-lidded, cruel patience",
+  "clothes": "Halter of woven red cord covering her chest, layered skirt of red and cream cords, wide brown leather belt, bare feet",
+  "weapon": "long glowing red cord knotted between her hands",
+  "colours": [
+   "blood red",
+   "bear brown",
+   "cream"
+  ]
+ },
+ {
+  "id": "hexer-boss-a",
+  "who": "The Jarl's lawspeaker, whose rune-cut staff drains the strength of those he declares outlaw.",
+  "member": "rune-callers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "mature",
+  "look": "Stern noble face, lined brow, swept-back iron-grey hair, short silver beard, pale steel eyes, broad chest with grey hair",
+  "expression": "grave, merciless judgement",
+  "clothes": "Floor-length slate robe open over his bare chest, heavy silver chain of office, white wolf-fur stole, dark fitted trousers",
+  "weapon": "tall squared staff cut with glowing silver runes",
+  "colours": [
+   "slate",
+   "silver",
+   "snow white"
+  ]
+ },
+ {
+  "id": "hexer-boss-b",
+  "who": "Fate-spinner who winds the speed out of warriors as shining thread on her spindle.",
+  "member": "rune-callers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "voluptuous",
+  "look": "Serene oval face, milk-pale skin, floor-length silver-blonde hair, glowing violet eyes, fine silver lines painted down her throat",
+  "expression": "calm, distant menace",
+  "clothes": "Pale blue gown with a deep neckline and sheer sleeves, silver girdle, veil of hanging silver threads over her hair",
+  "weapon": "silver spindle trailing glowing violet thread",
+  "colours": [
+   "frost blue",
+   "silver",
+   "violet"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "Storm-drummer whose broad hide drum sends thunder rolling through the whole squad.",
+  "member": "rune-callers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Square-jawed face, wind-tanned skin, short sandy hair shaved at the sides, blue eyes, glowing blue runes painted across chest and arms",
+  "expression": "roaring aloud",
+  "clothes": "Tan reindeer-hide kilt, wide brown drum strap across his bare chest, fur-topped boots, leather wristbands",
+  "weapon": "broad hide drum and bone beater",
+  "colours": [
+   "storm blue",
+   "tan",
+   "bear brown"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "Weather-seeress who sweeps a carved ash staff and brings hail down on everyone.",
+  "member": "rune-callers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Heart-shaped face, rosy fair skin, windblown wheat-blonde hair to her waist, pale blue eyes, frost on her lashes",
+  "expression": "stormy glare",
+  "clothes": "Low-cut slate wool dress with a front slit, short white fur capelet, plaited belt, grey fur-lined boots",
+  "weapon": "carved ash staff circled by hailstones",
+  "colours": [
+   "slate",
+   "snow white",
+   "pale blue"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "Rune-carver who scatters handfuls of glowing rune-stones that burst into frost spikes under everyone.",
+  "member": "rune-callers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "mature",
+  "look": "Lean weathered face, long ash-brown hair streaked grey, short forked beard, bright blue eyes, frost-whitened fingers, old chisel nicks on his knuckles.",
+  "expression": "sharp, calculating frown",
+  "clothes": "Slate wool coat with rolled sleeves, open to the belt, brown fur collar, heavy stone-pouches on both hips, dark trousers, boots.",
+  "weapon": "handfuls of flat rune-stones glowing frost blue",
+  "colours": [
+   "slate",
+   "frost blue",
+   "bear brown"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "Hall-fire keeper who slings waves of living embers from a long-handled iron fire-bowl.",
+  "member": "rune-callers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "thick",
+  "look": "Broad handsome face, flushed skin smudged with soot, curly dark auburn hair tied up in a rag, amber eyes, strong arms",
+  "expression": "fierce, gritted teeth",
+  "clothes": "Red dress with a scorched, knee-high ragged hem, brown leather corselet, bare shoulders, long charcoal gloves, heavy clogs",
+  "weapon": "long-handled iron fire-bowl heaped with glowing embers",
+  "colours": [
+   "ember orange",
+   "blood red",
+   "charcoal"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "White-bearded mountain-caller who strikes his stone-headed staff and brings down an avalanche.",
+  "member": "rune-callers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bear",
+  "look": "Huge, craggy-faced, ruddy skin, vast white beard in three plaits, bald crown, bushy brows, granite-grey eyes, thick white chest hair",
+  "expression": "thunderous scowl",
+  "clothes": "Shaggy grey goat-hair cloak, bare chest hung with rune-cut stone amulets, wide brown belt, hide kilt, massive fur boots",
+  "weapon": "thick staff headed with a rough granite boulder",
+  "colours": [
+   "snow white",
+   "granite grey",
+   "bear brown"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "Northern-lights seeress who pulls curtains of green sky-fire down over the battlefield.",
+  "member": "rune-callers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "slender",
+  "look": "Long elegant face, moon-pale skin, straight blue-black hair to her hips, luminous green eyes, silver star dots across her cheekbones",
+  "expression": "rapt, eerie stare",
+  "clothes": "Backless midnight blue gown with a high thigh slit, tall silver antler crown, silver cuffs, long trailing hem",
+  "weapon": "rippling green sky-fire drawn from her raised hands",
+  "colours": [
+   "midnight blue",
+   "aurora green",
+   "silver"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "who": "Spear-skald who sings one rune-lit ash spear off his open palm and through a foe.",
+  "member": "rune-callers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "lean",
+  "look": "Clean-shaven hollow-cheeked face, fair skin, shoulder-length brown hair half tied back, grey eyes, a line of blue runes tattooed down his throat.",
+  "expression": "mid-note, taking aim",
+  "clothes": "Fitted blood-red wool tunic with bare arms and a deep open neck, slate half-cloak pinned with silver, brown trousers, laced boots.",
+  "weapon": "floating ash spear with burning amber runes",
+  "colours": [
+   "blood red",
+   "slate",
+   "amber"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "who": "Apprentice seeress who levels an antler wand and fires one crackling red rune-bolt.",
+  "member": "rune-callers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "slender",
+  "look": "Lean adult face with a crooked nose, freckled skin, cropped strawberry-blonde hair, green-grey eyes, red rune painted on her forehead",
+  "expression": "one eye squinting, defiant",
+  "clothes": "Short ash grey hooded tunic belted at the waist, cream wool stockings to the thigh, red rune pendants, grey shoes",
+  "weapon": "forked antler wand crackling with red light",
+  "colours": [
+   "blood red",
+   "ash grey",
+   "cream"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "who": "Thunder-caller who raises a small iron hammer and drops lightning on one enemy.",
+  "member": "rune-callers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Rugged face, tanned skin, golden-blond mane standing with static, cropped beard, bright pale yellow eyes, branching lightning scars across one shoulder",
+  "expression": "proud, blazing glare",
+  "clothes": "Leather harness over his bare chest, stacked iron arm rings, dark storm blue kilt, iron-buckled boots",
+  "weapon": "short iron hammer wreathed in lightning",
+  "colours": [
+   "storm blue",
+   "iron grey",
+   "pale yellow"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "who": "Ship's pathfinder who gathers daylight in a sunstone and burns one foe with it.",
+  "member": "sea-raiders",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Keen face, sun-browned skin, wavy honey-brown hair under a knotted scarf, golden-brown eyes, compass star tattooed on her collarbone",
+  "expression": "cool, measuring squint",
+  "clothes": "Short dark blue navigator's coat, laced brown leather top, bare midriff, snug brown shorts, brass instruments on her belt, sea boots",
+  "weapon": "glowing golden sunstone in a brass ring",
+  "colours": [
+   "dark blue",
+   "sun gold",
+   "brown"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "who": "Runemaster who chisels one giant burning rune in the air and drives it at his target.",
+  "member": "rune-callers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Massive, heavy-jawed, dusky-fair skin, shaved head, thick black braided beard, molten gold eyes, glowing gold rune tattoos over his huge chest",
+  "expression": "brooding, absolute certainty",
+  "clothes": "Slate leather carver's apron tied low at the hips, bare chest, broad gold armbands, dark red trousers, heavy boots",
+  "weapon": "great iron chisel and gold-banded mallet",
+  "colours": [
+   "slate",
+   "molten gold",
+   "blood red"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "who": "Frost-seeress who points a narwhal-tusk staff and calls one wrecking comet of blue ice.",
+  "member": "rune-callers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "voluptuous",
+  "look": "Regal full-cheeked face, pearly skin, snow-white hair in a high coiled braid, ice-blue eyes without pupils, pale blue lips",
+  "expression": "haughty, freezing disdain",
+  "clothes": "Plunging white gown slit to the hip, high collar of ice-blue crystals, long white fur train, pearl-strung belt",
+  "weapon": "spiral narwhal-tusk staff tipped with blue frostlight",
+  "colours": [
+   "snow white",
+   "ice blue",
+   "pearl"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-a",
+  "who": "Rune-sworn huscarl whose frost-edged sword leaves rime on everything it cuts.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Strong straight-nosed face, fair skin, dark blond hair in a warrior's topknot, trimmed beard, blue eyes, rime on his knuckles",
+  "expression": "grim, set jaw",
+  "clothes": "Short-sleeved slate mail shirt, frost blue sash, brown leather trousers, tall brown fur boots, rune-stamped bracers",
+  "weapon": "straight sword with a frost-coated, rune-lit edge",
+  "colours": [
+   "frost blue",
+   "slate",
+   "bear brown"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-b",
+  "who": "Shieldmaiden who swings a rune-lit axe with a blade that burns like coals.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "athletic",
+  "look": "Hard-boned face, lightly tanned skin, black hair in tight rows to a tail, burnished brown eyes, soot stripe across her nose",
+  "expression": "snarling battle cry",
+  "clothes": "Fitted brown leather chestguard, bare midriff, short black mail skirt, one long black glove, strapped knee boots",
+  "weapon": "bearded axe with glowing coal-orange blade",
+  "colours": [
+   "ember orange",
+   "black",
+   "bear brown"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-a",
+  "who": "Raider who sweeps a hooked glaive trailing arcs of freezing black seawater.",
+  "member": "sea-raiders",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Broad brutal handsome face, wet pale skin, slicked long dark-brown hair, sea-green eyes, wave tattoos circling enormous arms, split eyebrow",
+  "expression": "hungry, lowered stare",
+  "clothes": "Dripping black sharkskin trousers slung low, white seal pelt over one shoulder, strings of sea-green coral beads, bare chest",
+  "weapon": "hooked glaive trailing black seawater",
+  "colours": [
+   "black",
+   "sea green",
+   "snow white"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-b",
+  "who": "Blade-dancer whose two rune-carved seaxes cut with howling, snow-filled wind.",
+  "member": "rune-callers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "slender",
+  "look": "Fine-boned face, porcelain skin, platinum hair cut sharply at the jaw, light grey eyes, a red line painted down her chin",
+  "expression": "poised, icy focus",
+  "clothes": "White silk wraps across chest and hips with trailing ends, pale grey fur bolero, red cord belt, silver ankle bells, bare feet",
+  "weapon": "two rune-carved seaxes streaming snowy wind",
+  "colours": [
+   "snow white",
+   "pale grey",
+   "blood red"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-a",
+  "who": "Rune-scarred warlord whose glacier-bladed great axe freezes the ground wherever it lands.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Towering, scarred square face, weathered pale skin, long black hair streaked white, full frosted beard, glacier-blue eyes, blue-glowing rune scars on his torso",
+  "expression": "silent, crushing glower",
+  "clothes": "One frosted steel pauldron strapped over his bare chest, dark slate war kilt, silver belt, heavy slate cloak, iron greaves",
+  "weapon": "great axe with a blade of glacier ice",
+  "colours": [
+   "glacier blue",
+   "dark slate",
+   "silver"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "who": "Storm-maiden whose winged spear cracks with lightning at every thrust.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Bold beautiful face, fair skin, two thick golden braids lifting in the charged air, electric blue eyes, small scar through her lip",
+  "expression": "exultant battle shout",
+  "clothes": "Polished steel corselet, bare shoulders, storm-blue skirt slit on both sides, winged steel circlet, steel greaves and bracers",
+  "weapon": "winged spear crackling with yellow lightning",
+  "colours": [
+   "storm blue",
+   "steel grey",
+   "bright yellow"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "Marching skald whose bone flute wraps his comrades in thin shells of light.",
+  "member": "rune-callers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "slender",
+  "look": "Fine-featured adult face, light stubble, fair skin, tousled light-brown curls, moss-green eyes, a gold ring in one ear",
+  "expression": "alert, sidelong glance",
+  "clothes": "Cream embroidered shirt open down the chest, short pine green cape, fitted green trousers, gold-buckled belt, marching boots",
+  "weapon": "long bone flute breathing golden light",
+  "colours": [
+   "pine green",
+   "cream",
+   "gold"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "Banner-bearer whose woven raven banner glows and spreads pale wards over the shield wall.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Soft square face, peachy skin, light-red hair in a loose braid over one shoulder, blue eyes, a small black raven painted on one cheek.",
+  "expression": "stubborn, rallying shout",
+  "clothes": "Snow-white wool bodice laced in front, short slate mail skirt, brown leather banner harness, frost-blue armbands, grey fur boots.",
+  "weapon": "tall spear-tipped raven banner with glowing blue threads",
+  "colours": [
+   "snow white",
+   "frost blue",
+   "raven black"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "Hall cupbearer who ladles glowing mead from his back-cask, mending and heartening warriors.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "musclegut",
+  "look": "Big ruddy face, broken nose, bushy ginger beard and moustache, thinning ginger hair, merry brown eyes, hairy chest and firm round belly",
+  "expression": "loud, wicked grin",
+  "clothes": "Leather cask harness over an open blood red vest, bare belly, brown wool trousers, wide belt hung with cups",
+  "weapon": "long iron ladle of glowing mead, back-cask",
+  "colours": [
+   "honey gold",
+   "bear brown",
+   "blood red"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "Battle-singer whose war drum quickens every axe and hardens every shield around her.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "athletic",
+  "look": "High-cheeked face, tawny skin, dark brown hair shaved on one side and braided on the other, slate-blue eyes, red-painted throat",
+  "expression": "singing at full voice",
+  "clothes": "Cropped blood red leather top, slate mail scarf tied over short tan breeches, broad drum belt, tan wrapped boots",
+  "weapon": "hip-slung war drum and two carved sticks",
+  "colours": [
+   "blood red",
+   "tan",
+   "slate"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "The Jarl's chief skald, whose golden harp and booming saga make guards nearly unbreakable.",
+  "member": "rune-callers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "mature",
+  "look": "Majestic face with laugh lines, fair skin, flowing salt-and-pepper hair, long combed beard with gold beads, deep blue eyes, powerful chest",
+  "expression": "commanding, mid-verse",
+  "clothes": "Royal blue velvet robe open over his bare chest, thick gold torc, brown fur mantle, gold belt, dark trousers",
+  "weapon": "golden hand-harp with shining strings",
+  "colours": [
+   "royal blue",
+   "gold",
+   "bear brown"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "Lady of the hall whose floating gold arm rings ward and mend her sworn warriors.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "voluptuous",
+  "look": "Imperious mature face, creamy skin, dark-blonde hair in a braided crown, warm hazel eyes, crimson lips, beauty mark on one cheek",
+  "expression": "composed, queenly warning",
+  "clothes": "Off-shoulder crimson gown fitted to the hips with a long slit, white ermine wrap, gold belt hung with hall keys",
+  "weapon": "circling gold arm rings glowing with wards",
+  "colours": [
+   "blood red",
+   "gold",
+   "snow white"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "Antler-masked shaman who marks enemies with glowing red handprints that burn.",
+  "member": "rune-callers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Strong stubbled jaw below the mask, tanned skin, long tangled brown hair, dark eyes, ochre handprints painted over his muscled chest",
+  "expression": "teeth bared, feral",
+  "clothes": "Bone white half-mask with antlers, brown deerskin loincloth, thong belt with hooves, hide leg wraps, bare chest",
+  "weapon": "red-painted palms glowing with fire",
+  "colours": [
+   "ochre red",
+   "bear brown",
+   "bone white"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "Smoke-seeress who swings smouldering juniper bundles, leaving burning marks where the smoke settles.",
+  "member": "rune-callers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "slender",
+  "look": "Thin foxlike face, ashen skin, long loose smoky-grey hair, reddened amber eyes, ash smeared across her eyelids",
+  "expression": "dreamy, half-lidded threat",
+  "clothes": "Fringed smoke-grey shawl, short grey hide dress, belt strung with blue juniper berries, bare legs, soft hide shoes",
+  "weapon": "two smouldering juniper bundles on cords",
+  "colours": [
+   "smoke grey",
+   "juniper blue",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "Curse-carver who cuts a rune into a wooden stave, and it burns on his foe.",
+  "member": "rune-callers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Heavy handsome face, pale skin, dark red hair in two thin braids, cropped beard, yellow-green eyes, black soot runes drawn over his broad chest.",
+  "expression": "flat, pitiless stare",
+  "clothes": "Spotted grey lynx-pelt hood and shoulders over a bare chest, belt hung with carved curse-staves, dark brown hide trousers, fur boots.",
+  "weapon": "short carving knife and red-burning rune stave",
+  "colours": [
+   "lynx grey",
+   "dark brown",
+   "blood red"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "Grave-mound seeress whose blue corpse-lights drift from a lantern, cling and burn.",
+  "member": "rune-callers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Haunting full face, bloodless white skin, wild raven curls with moss caught in them, glowing pale blue eyes, dark-shadowed lids",
+  "expression": "hollow, inviting gaze",
+  "clothes": "Tattered black gown, low-cut and ragged at the thigh, tarnished burial necklaces and rings, moss green cloak",
+  "weapon": "old iron lantern spilling blue corpse-lights",
+  "colours": [
+   "black",
+   "ghost blue",
+   "moss green"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "Offering-priest whose bronze bowl sends glowing blood runes flying onto those he condemns.",
+  "member": "rune-callers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Sculpted body, smooth fair skin, long pale-blond hair oiled straight back, full lips below the mask, red-glowing eyes, bronze-dusted shoulders",
+  "expression": "solemn, parted lips",
+  "clothes": "White robe wrapped at the hips, long blood red stole over his bare chest, bronze upper-face mask, bronze armlets",
+  "weapon": "wide bronze bowl of floating, glowing red runes",
+  "colours": [
+   "snow white",
+   "blood red",
+   "bronze"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "Veiled doom-seeress whose iron staff sets a burning death-mark above her chosen victim.",
+  "member": "rune-callers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "voluptuous",
+  "look": "Shadowed sultry face, pale skin, dark plum-black hair falling past her waist, crimson eyes shining through the veil, black-painted lips",
+  "expression": "unblinking, death-cold stare",
+  "clothes": "Dark translucent veil over head and shoulders, deep purple robe slit to the hip, black catskin gloves, red-stoned belt",
+  "weapon": "tall iron staff topped by a red-burning rune",
+  "colours": [
+   "deep purple",
+   "black",
+   "blood red"
+  ]
+ },
+ {
+  "id": "animal-master-normal-a",
+  "who": "Warden who looses a snarling wolverine from its chain and follows with a goad.",
+  "member": "beast-wardens",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "lean",
+  "look": "Wiry, scruffy face, dirt-streaked tan skin, shaggy mouse-brown hair, patchy beard, yellow-hazel eyes, claw scratches across his ribs",
+  "expression": "twitchy, sneering",
+  "clothes": "Ragged dark brown fur vest over a bare chest, chewed leather bracers, mustard neckcloth, slate hide trousers",
+  "weapon": "chained wolverine and spiked iron goad",
+  "colours": [
+   "dark brown",
+   "mustard",
+   "slate"
+  ]
+ },
+ {
+  "id": "animal-master-normal-b",
+  "who": "Boar-keeper who whistles her iron-tusked war boar straight into the enemy line.",
+  "member": "beast-wardens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "thick",
+  "look": "Wide apple-cheeked face, sunburnt freckled skin, two short rust-red braids, brown eyes, gap in her teeth, sturdy shoulders and thighs",
+  "expression": "whistling through two fingers",
+  "clothes": "Laced brown pigskin bodice, patched short rust skirt, blood red neckerchief, muddy knee boots, studded leather wristbands",
+  "weapon": "bristling war boar with iron-capped tusks",
+  "colours": [
+   "bear brown",
+   "rust",
+   "blood red"
+  ]
+ },
+ {
+  "id": "animal-master-elite-a",
+  "who": "Drover who runs beside an armoured musk ox, steering its charge with a long pole.",
+  "member": "beast-wardens",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Broad flat-cheeked face, wind-burnt skin, waist-long black braid, drooping black moustache, grey eyes, huge hairy chest",
+  "expression": "bellowing, brows down",
+  "clothes": "Shaggy black ox-wool mantle, bare chest, broad brown belt with iron plates, brown hide trousers, wrapped boots",
+  "weapon": "iron-plated musk ox and long steering pole",
+  "colours": [
+   "black",
+   "bear brown",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "animal-master-elite-b",
+  "who": "Raven-keeper who points a bone whistle and sends her black flock at enemy eyes.",
+  "member": "beast-wardens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "slender",
+  "look": "Sharp beaky beautiful face, white skin, glossy black hair with feathers cut short at the nape, one black eye, one milky",
+  "expression": "head tilted, birdlike stare",
+  "clothes": "Cape of black raven feathers, dark slate bodice, tight black leather trousers, heavy leather gauntlets, bird-bone necklace",
+  "weapon": "bone whistle and a flock of ravens",
+  "colours": [
+   "raven black",
+   "slate",
+   "bone white"
+  ]
+ },
+ {
+  "id": "animal-master-boss-a",
+  "who": "The Jarl's bear-warden, who fights shoulder to shoulder with a huge armoured snow bear.",
+  "member": "beast-wardens",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Giant, wide-jawed, fair skin, thick white-blond hair and beard like a mane, frost-blue eyes, four claw scars across his chest",
+  "expression": "low, warning growl",
+  "clothes": "White fur kilt, iron chain harness crossed over his bare chest, frost blue sash, iron-plated fur boots",
+  "weapon": "clawed iron gauntlets and huge armoured snow bear",
+  "colours": [
+   "snow white",
+   "frost blue",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "animal-master-boss-b",
+  "who": "Mistress of the war beasts, who commands a colossal pale elk with bronze-tipped antlers.",
+  "member": "beast-wardens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Proud long-necked beauty, golden-fair skin, loose caramel hair to her waist, large dark doe-brown eyes, red stripe painted on each cheek",
+  "expression": "chin raised, imperious",
+  "clothes": "Fawn suede corset, short suede skirt slit at the side, bronze antler circlet, blood red cloak, tall fawn boots",
+  "weapon": "bronze command rod and colossal bronze-antlered elk",
+  "colours": [
+   "pale fawn",
+   "bronze",
+   "blood red"
+  ]
+ },
+ {
+  "id": "monk-normal-a",
+  "who": "Hall wrestler who grips, trips and throws foes, closing his cuts with deep rune-breaths.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Cheerful blunt face, cauliflower ears, oiled tan skin, buzzed blond hair, chin beard, blue eyes, thick neck, faint rune glowing on his breastbone",
+  "expression": "eager, tight-lipped glare",
+  "clothes": "Tan leather wrestling harness around waist and thighs, short slate leather breeches, blood red sash, bare chest and feet",
+  "weapon": "bare gripping hands",
+  "colours": [
+   "tan",
+   "blood red",
+   "slate"
+  ]
+ },
+ {
+  "id": "monk-normal-b",
+  "who": "Shieldmaiden pugilist who throws quick hide-wrapped punches, her healing amulet glowing as she fights.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "athletic",
+  "look": "Tough oval face, bruised cheekbone, fair skin, light-brown hair in one high braid, bright blue eyes, defined stomach and shoulders",
+  "expression": "cocky, chin-down stare",
+  "clothes": "Cream linen chest wrap, brown hide shorts, brown hand wraps, frost blue glowing amulet, bare feet with ankle wraps",
+  "weapon": "hide-wrapped fists",
+  "colours": [
+   "cream",
+   "bear brown",
+   "frost blue"
+  ]
+ },
+ {
+  "id": "monk-elite-a",
+  "who": "Ice-swimmer who strikes with swift kicks while healing frost seals his steaming skin.",
+  "member": "sea-raiders",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "lean",
+  "look": "Chiselled clean-shaven face, pink cold-flushed skin steaming, wet white-blond hair to his nape, ice-blue eyes, frost patches along swimmer's muscles",
+  "expression": "bracing, sharp exhale",
+  "clothes": "Short sea grey sealskin trunks, cord of white fish teeth around his neck, thin ankle cords, bare chest and feet",
+  "weapon": "frost-rimed feet and shins",
+  "colours": [
+   "ice blue",
+   "sea grey",
+   "bone white"
+  ]
+ },
+ {
+  "id": "monk-elite-b",
+  "who": "Rune-fisted seeress whose tattooed knuckles flare, feeding her strength with each blow.",
+  "member": "rune-callers",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "slender",
+  "look": "Severe narrow face, cool pale skin, dark red hair in a sleek long tail, silver eyes, red-glowing rune tattoos from knuckles to elbows",
+  "expression": "calm, deadly glare",
+  "clothes": "Sleeveless slate tunic split to the hips on both sides, wide blood red sash, silver clasps, bare legs, flat shoes",
+  "weapon": "bare fists with flaring red knuckle runes",
+  "colours": [
+   "slate",
+   "blood red",
+   "silver"
+  ]
+ },
+ {
+  "id": "monk-boss-a",
+  "who": "Grizzled bare-handed bear-killer who smashes shields with heavy swipes, healed by his glowing claw scars.",
+  "member": "huscarls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "mature",
+  "look": "Hulking, grizzled face, leathery skin, wild grey hair and short rough beard, one blind white eye, blue-glowing claw scars across his torso",
+  "expression": "weary, murderous scowl",
+  "clothes": "Black bearskin loincloth with a wide belt, hide wrist wraps, cord of white bear teeth, black fur boots, bare chest",
+  "weapon": "huge bare hands, fingers hooked like claws",
+  "colours": [
+   "black",
+   "frost blue",
+   "bone white"
+  ]
+ },
+ {
+  "id": "monk-boss-b",
+  "who": "Giant shieldmaiden wrestler who crushes armoured warriors in her arms, healing as she squeezes.",
+  "member": "shieldmaidens",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "thick",
+  "look": "Giant grown woman, sun-bronzed broad-cheeked face, copper hair in a thick coiled braid, deep green eyes, huge arms circled by red-glowing knotwork tattoos.",
+  "expression": "jaw clenched, eyes blazing",
+  "clothes": "Brown bearskin chest band, wide copper-plated wrestling belt, short blood-red wool loincloth, copper armbands, hide shin wraps, bare feet.",
+  "weapon": "huge bare arms locked in a crushing hug",
+  "colours": [
+   "copper",
+   "bear brown",
+   "blood red"
+  ]
+ }
+]

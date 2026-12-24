@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Heavyweight",
+   "The weightless dead slip and drain; crushing bulk suits them least."
+  ],
+  "Ranged": [
+   "Alchemist",
+   "Ghosts brew nothing, and poison means little to the dead."
+  ],
+  "Magic": [
+   "Frontline Mage",
+   "Elemental spellblades are trained living fighters, not lingering dead."
+  ],
+  "Spirit": [
+   "Animal Master",
+   "The dead haunt alone; no living animal stays near them."
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "hunk",
+   "enemy": "Dead castle gatekeeper who still bars the way with tall shield and spear",
+   "wears": "old mail shirt, open slate tabard, bare thighs",
+   "colours": [
+    "deep slate",
+    "mist grey-blue",
+    "tarnished silver"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "thick",
+   "enemy": "Dead townswoman holding her street behind a torn-off house door and a hatchet",
+   "wears": "torn linen shift, laced leather bodice",
+   "colours": [
+    "shroud white",
+    "weathered brown",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "bara",
+   "enemy": "Prisoner walled up alive, blocking blows with the floating bricks of his cell",
+   "wears": "ragged loincloth, iron collar, mortar dust",
+   "colours": [
+    "chalk white",
+    "brick red",
+    "deep slate"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Northern ghost",
+   "body": "athletic",
+   "enemy": "Shieldmaiden guarding a burial mound inside a circling ring of dead men's shields",
+   "wears": "short mail top, fur loincloth, bronze armrings",
+   "colours": [
+    "mist grey-blue",
+    "old bronze",
+    "faded violet"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "bear",
+   "enemy": "Lord of a drowned castle who fights behind his own torn-out iron portcullis",
+   "wears": "rusted breastplate, waterlogged fur cloak, weed-hung coronet",
+   "colours": [
+    "sea green",
+    "rust",
+    "deep slate"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "ghost",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Huge knot of battlefield dead merged into one creeping wall of shields and pikes",
+   "wears": "fused helmets, shields and torn tabards",
+   "colours": [
+    "mist grey-blue",
+    "deep slate",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "slender",
+   "enemy": "Hanged cutpurse who drops from above on his rope and stabs with two knives",
+   "wears": "noose, open ragged shirt, tight breeches",
+   "colours": [
+    "shroud white",
+    "hemp tan",
+    "deep slate"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "curvy",
+   "enemy": "Murdered chambermaid who slips through walls and stabs with long sewing shears",
+   "wears": "short grey smock, stained white apron, cap",
+   "colours": [
+    "ash grey",
+    "shroud white",
+    "dried-blood red"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "ghost animal",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Small graveyard ghost cat that walks through shields and rakes at throats",
+   "wears": "frayed funeral ribbon round its neck",
+   "colours": [
+    "smoke black",
+    "pale cyan",
+    "faded violet"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "slender",
+   "enemy": "Poisoned masquerade guest who waltzes past the front line and opens throats by stiletto",
+   "wears": "black half mask, slit violet ballgown",
+   "colours": [
+    "faded violet",
+    "black",
+    "pearl"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "hunk",
+   "enemy": "Famous gibbeted highwayman who vanishes in fog and reappears with sabre behind his victim",
+   "wears": "gibbet hoops, open long coat, tricorne hat",
+   "colours": [
+    "midnight blue",
+    "rusted iron",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "curvy",
+   "enemy": "Bride murdered on her wedding night, flickering from victim to victim with a carving knife",
+   "wears": "torn sheer wedding gown, corset, long veil",
+   "colours": [
+    "shroud white",
+    "blood red",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "mature",
+   "enemy": "Fallen foot soldier still fighting his last battle with a notched longsword",
+   "wears": "slashed gambeson, dented kettle hat",
+   "colours": [
+    "mist grey-blue",
+    "mud brown",
+    "dull steel"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Southern ghost",
+   "body": "athletic",
+   "enemy": "Caravan guard lost in the desert, cutting with a scimitar as sand pours off her",
+   "wears": "headscarf, wrapped chest cloth, slit loose trousers",
+   "colours": [
+    "pale sand",
+    "faded indigo",
+    "shroud white"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "elf ghost",
+   "body": "lean",
+   "enemy": "Elf spearman of a forgotten war, fighting in graceful drills with a leaf-bladed spear",
+   "wears": "broken leaf-scale harness, trailing silver sash",
+   "colours": [
+    "moon silver",
+    "pale cyan",
+    "moss green"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "slender",
+   "enemy": "Duellist killed at dawn, fencing with a rapier and a torch-pale parrying dagger",
+   "wears": "open bloodstained shirt, high boots, tight breeches",
+   "colours": [
+    "shroud white",
+    "dawn rose",
+    "deep slate"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "bara",
+   "enemy": "Mercenary captain whose whole company died, fighting on with broadsword and flintlock pistol",
+   "wears": "battered cuirass, slashed sleeves, plumed hat",
+   "colours": [
+    "faded violet",
+    "tarnished gold",
+    "mist grey-blue"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "voluptuous",
+   "enemy": "Beheaded queen, neck bound by ribbon, wielding the very sword that killed her",
+   "wears": "low-cut royal gown, red neck ribbon, crown",
+   "colours": [
+    "royal violet",
+    "crimson",
+    "shroud white"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Northern ghost",
+   "body": "bara",
+   "enemy": "Raider stuck full of arrows who keeps charging with a broken-hafted axe",
+   "wears": "torn fur loincloth, leather belt",
+   "colours": [
+    "mist grey-blue",
+    "wolf grey",
+    "blood red"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "slender",
+   "enemy": "Dead madwoman who rushes shrieking and flails the broken chains on her wrists",
+   "wears": "ripped short shift, broken shackles",
+   "colours": [
+    "dirty white",
+    "iron grey",
+    "sickly green"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Southern ghost",
+   "body": "hunk",
+   "enemy": "Galley slave drowned at his bench, smashing wildly with a splintered oar",
+   "wears": "wet loincloth, ankle chain, seaweed",
+   "colours": [
+    "deep teal",
+    "driftwood brown",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "orc ghost",
+   "body": "thick",
+   "enemy": "Orc raider slain in mid-charge, still charging with an axe in each hand",
+   "wears": "hide breast band, torn loincloth, bone beads",
+   "colours": [
+    "grey-green",
+    "bone",
+    "faded violet"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Southern ghost",
+   "body": "bara",
+   "enemy": "Dead arena champion who tears the trident from his own chest to fight",
+   "wears": "crested helm, single shoulder guard, studded loincloth",
+   "colours": [
+    "old bronze",
+    "ghostly blue",
+    "arena red"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "ghost animal",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Giant riderless warhorse ghost, flanks full of broken lances, trampling everyone it reaches",
+   "wears": "shredded caparison, cracked horse armour",
+   "colours": [
+    "storm grey",
+    "pale cyan",
+    "faded crimson"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "musclegut",
+   "enemy": "Dead rampart crossbowman who slowly winds a heavy siege crossbow and never misses",
+   "wears": "mail coif, open padded jack",
+   "colours": [
+    "deep slate",
+    "mustard",
+    "mist grey-blue"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Northern ghost",
+   "body": "athletic",
+   "enemy": "Huntress frozen in the snow, shooting long ice-coated arrows from her tall bow",
+   "wears": "frosted fur bodice, fur-trimmed hip wrap",
+   "colours": [
+    "ice blue",
+    "snow white",
+    "fox brown"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "lean",
+   "enemy": "Blindfolded deserter, shot by his own side, aiming a long musket at heartbeats",
+   "wears": "white blindfold, unbuttoned uniform coat, breeches",
+   "colours": [
+    "faded blue",
+    "shroud white",
+    "powder black"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "voluptuous",
+   "enemy": "Black-veiled widow who haunts high windows and shoots with her husband's hunting flintlock",
+   "wears": "black lace mourning gown, short veil",
+   "colours": [
+    "mourning black",
+    "faded violet",
+    "pearl grey"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "shade",
+   "sex": "man",
+   "people": "shade",
+   "body": "hunk",
+   "enemy": "Famous king-killer whose silver wheel-lock rifle sends one ghostly ball through any wall",
+   "wears": "hooded shadow cloak, bare chest, black gloves",
+   "colours": [
+    "ink black",
+    "silver",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "elf ghost",
+   "body": "slender",
+   "enemy": "Elf lady of a ruined tower, shooting moonlight from a bow strung with her hair",
+   "wears": "sheer trailing silver gown, leaf circlet",
+   "colours": [
+    "moon white",
+    "lilac",
+    "silver"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "hunk",
+   "enemy": "Drowned ship's marine whose dripping pair of pistols spits cold blue flame",
+   "wears": "soaked open naval coat, white breeches",
+   "colours": [
+    "navy blue",
+    "sea foam",
+    "tarnished brass"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Eastern ghost",
+   "body": "slender",
+   "enemy": "Dead garrison woman in burial white, rattling off bolts from a repeating crossbow",
+   "wears": "loose white burial robe, bare shoulders",
+   "colours": [
+    "shroud white",
+    "lacquer black",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "bear",
+   "enemy": "Dead coach guard who steps out of fog firing four pistols one after another",
+   "wears": "caped greatcoat, wide hat, pistol belts",
+   "colours": [
+    "bottle green",
+    "fog grey",
+    "worn leather brown"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "wolfkin ghost",
+   "body": "athletic",
+   "enemy": "Wolfkin huntress who died in a wire snare, loosing shortbow arrows three at once",
+   "wears": "hide chest wrap, loincloth, snare on ankle",
+   "colours": [
+    "ash grey",
+    "pine green",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "mature",
+   "enemy": "Notorious gambler shot over a dice game, drawing two flintlocks faster than anyone living",
+   "wears": "open brocade waistcoat, lace cuffs, dice necklace",
+   "colours": [
+    "wine red",
+    "tarnished gold",
+    "mist grey-blue"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "curvy",
+   "enemy": "Commandant of a massacred fort whose seven floating muskets fire by turns at her signal",
+   "wears": "officer's coat worn open, corset, sash",
+   "colours": [
+    "pale cyan",
+    "faded scarlet",
+    "deep slate"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "musclegut",
+   "enemy": "Scalded castle cook wreathed in steam, hurling cleavers and iron pans",
+   "wears": "long leather apron, rolled-down breeches",
+   "colours": [
+    "steam white",
+    "greasy brown",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Southern ghost",
+   "body": "curvy",
+   "enemy": "Drowned fisherwoman tangled in her own net, throwing barbed fish spears",
+   "wears": "clinging fishing net, wet chest and hip wraps",
+   "colours": [
+    "sea green",
+    "rope tan",
+    "coral"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "bear",
+   "enemy": "Gravedigger buried alive by accident, tearing up headstones and hurling them",
+   "wears": "earth-caked open shirt, braces, heavy boots",
+   "colours": [
+    "grave brown",
+    "stone grey",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "slender",
+   "enemy": "Fairground target woman, killed by a bad throw, returning every knife with interest",
+   "wears": "spangled bodice, striped short skirt, stockings",
+   "colours": [
+    "faded violet",
+    "dull gold",
+    "shroud white"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Northern ghost",
+   "body": "bara",
+   "enemy": "Drowned whaling captain who hurls harpoons and hauls the wounded in by rope",
+   "wears": "open oilskin coat, harpoon rope across chest",
+   "colours": [
+    "storm blue",
+    "whalebone white",
+    "deep slate"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "poltergeist",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Howling poltergeist, a whirlwind with a gaping face, hurling a whole house's furniture",
+   "wears": "whirling curtains, chairs, doors and cutlery",
+   "colours": [
+    "dusty violet",
+    "pale cyan",
+    "walnut brown"
+   ]
+  },
+  {
+   "id": "artillerist-normal-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "hunk",
+   "enemy": "Gunner killed by his own burst gun, lobbing blue-fire shells from a hand mortar",
+   "wears": "scorched leather apron, bare arms, powder horn",
+   "colours": [
+    "soot black",
+    "blue flame",
+    "brass"
+   ]
+  },
+  {
+   "id": "artillerist-normal-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "thick",
+   "enemy": "Ship's powder woman with smoke for hair, firing a swivel gun from the hip",
+   "wears": "singed striped chest wrap, cut-off breeches",
+   "colours": [
+    "smoke grey",
+    "ember orange",
+    "faded blue"
+   ]
+  },
+  {
+   "id": "artillerist-elite-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "bara",
+   "enemy": "Bell-ringer of a sunken church, swinging a great bell whose toll batters everyone",
+   "wears": "wet sackcloth kilt, bell ropes over shoulders",
+   "colours": [
+    "verdigris",
+    "deep slate",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "artillerist-elite-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Eastern ghost",
+   "body": "athletic",
+   "enemy": "Dead siege engineer whose smoking rack of fire arrows rains down upon everyone",
+   "wears": "short open work coat, chest binding, goggles",
+   "colours": [
+    "ash white",
+    "faded red",
+    "deep slate"
+   ]
+  },
+  {
+   "id": "artillerist-boss-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "mature",
+   "enemy": "Lighthouse keeper who turns his huge lamp on the squad and burns them all",
+   "wears": "open heavy sea coat, knitted cap",
+   "colours": [
+    "lamp gold",
+    "midnight blue",
+    "fog white"
+   ]
+  },
+  {
+   "id": "artillerist-boss-b",
+   "member": "ghost ship",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Rib-hulled ghost ship gliding over land in its own fog, firing whole broadsides",
+   "wears": "tattered sails, trailing weed and rigging",
+   "colours": [
+    "pale cyan",
+    "rotten teal",
+    "shroud white"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "slender",
+   "enemy": "Dead minstrel whose sad lute song drains the strength from every arm",
+   "wears": "unlaced doublet, parted hose, limp feathered cap",
+   "colours": [
+    "faded violet",
+    "dusty green",
+    "mist grey-blue"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "curvy",
+   "enemy": "Veiled funeral mourner whose endless weeping makes limbs heavy and slow",
+   "wears": "sheer black veil, low-backed mourning dress",
+   "colours": [
+    "black",
+    "tear blue",
+    "shroud white"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "lean",
+   "enemy": "Dead portrait painter who paints his foes thin and frail, and so they become",
+   "wears": "paint-stained open smock, velvet beret",
+   "colours": [
+    "pale ochre",
+    "faded violet",
+    "mist grey-blue"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "haunted thing",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Tall haunted mirror with pale reaching arms, aging and weakening whoever it reflects",
+   "wears": "cracked gilt frame, torn dust sheet",
+   "colours": [
+    "mirror silver",
+    "tarnished gold",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "wraith",
+   "sex": "man",
+   "people": "wraith",
+   "body": "lean",
+   "enemy": "Starved king of an empty hall whose hunger drains the strength of everyone near",
+   "wears": "oversized crown, moth-eaten ermine, loose loincloth",
+   "colours": [
+    "bone white",
+    "faded violet",
+    "old gold"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "voluptuous",
+   "enemy": "Noblewoman who died asleep, drifting among bed curtains and dragging whole squads into slumber",
+   "wears": "sheer silk nightgown, floating bed curtains",
+   "colours": [
+    "midnight blue",
+    "lavender",
+    "pearl"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "hunk",
+   "enemy": "Wizard's assistant killed by his own spell, which still bursts from his chest",
+   "wears": "blasted-open robe, singed trousers",
+   "colours": [
+    "electric cyan",
+    "scorched brown",
+    "deep slate"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "slender",
+   "enemy": "Dead woman from a plague pit whose spinning dance spreads freezing grave-fog over everyone",
+   "wears": "loosened winding sheet knotted at chest and hip, bare legs, wilted flower crown",
+   "colours": [
+    "shroud white",
+    "sickly yellow-green",
+    "faded violet"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Southern ghost",
+   "body": "bara",
+   "enemy": "Drowned ship's wizard who brings the black wave that killed him down on everyone",
+   "wears": "soaked open robe, shell charms, sash",
+   "colours": [
+    "black-blue",
+    "sea foam",
+    "coral pink"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Eastern ghost",
+   "body": "curvy",
+   "enemy": "Traveller lost on a mountain pass, whose breath now becomes a killing blizzard",
+   "wears": "white kimono off shoulders, ice-blue sash",
+   "colours": [
+    "snow white",
+    "ice blue",
+    "plum"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "mature",
+   "enemy": "Cathedral organist ringed by floating organ pipes, whose thundering chords shatter whole ranks",
+   "wears": "rotted black cassock open to the waist, torn lace surplice, bare hands",
+   "colours": [
+    "black",
+    "pipe silver",
+    "faded violet"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "banshee",
+   "sex": "woman",
+   "people": "banshee",
+   "body": "voluptuous",
+   "enemy": "Ancient banshee who foretells royal deaths, her towering scream breaking walls and bones alike",
+   "wears": "trailing storm-cloud gown, silver torc",
+   "colours": [
+    "storm violet",
+    "silver",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "slender",
+   "enemy": "Ink-stained dead scholar who hurls a lance of cold light from his book",
+   "wears": "open scholar's gown, spectacles, loose breeches",
+   "colours": [
+    "ink blue",
+    "parchment",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "curvy",
+   "enemy": "Woman lost in the marsh, sending one lantern flame straight into one victim",
+   "wears": "wet clinging shift, reeds, muddy shawl",
+   "colours": [
+    "marsh green",
+    "blue flame",
+    "peat brown"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "possessed",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Living nobleman possessed by a wraith that blasts one searing beam from his eyes",
+   "wears": "torn open silk shirt, hanging velvet doublet, tight breeches",
+   "colours": [
+    "warm flesh",
+    "pale cyan",
+    "royal blue"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Southern ghost",
+   "body": "slender",
+   "enemy": "Stargazer who fell from her tower, calling one falling star onto one head",
+   "wears": "star-sewn sheer wrap, brass astrolabe girdle",
+   "colours": [
+    "night blue",
+    "star white",
+    "brass"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "wraith",
+   "sex": "man",
+   "people": "wraith",
+   "body": "bear",
+   "enemy": "Hanging judge who condemns one victim, and a great ghostly axe falls on them",
+   "wears": "black judge's robe, white wig, iron chain",
+   "colours": [
+    "black",
+    "bone white",
+    "blood red"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Southern ghost",
+   "body": "voluptuous",
+   "enemy": "Entombed sorceress-queen who gathers the moon's light into a single killing bolt",
+   "wears": "sheer burial linen, broad gold collar, headdress",
+   "colours": [
+    "moon white",
+    "tomb gold",
+    "lapis blue"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "medium",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "Living medium whose incense smoke becomes clawing ghosts that fight for him",
+   "wears": "open velvet robe, candle-wax-stained trousers",
+   "colours": [
+    "plum",
+    "smoke white",
+    "candle yellow"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "slender",
+   "enemy": "Dead churchyard keeper who rings a handbell to raise shades from their graves",
+   "wears": "hooded short cape, laced dress, key ring",
+   "colours": [
+    "moss green",
+    "stone grey",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Northern ghost",
+   "body": "hunk",
+   "enemy": "Slain hornblower whose war horn calls his dead comrades charging out of mist",
+   "wears": "bearskin over bare chest, leather kilt",
+   "colours": [
+    "mist grey-blue",
+    "horn ivory",
+    "deep brown"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "medium",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Living spirit-caller who leads bound shades to battle on ribbons of paper charms",
+   "wears": "white wrap top, slit red skirt, charms",
+   "colours": [
+    "vermilion",
+    "paper white",
+    "faded violet"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "shade",
+   "sex": "man",
+   "people": "shade",
+   "body": "bara",
+   "enemy": "Ferryman of the dead whose lantern pole calls his drowned passengers up to fight",
+   "wears": "hooded ragged cloak, rope belt, coin necklace",
+   "colours": [
+    "river black",
+    "lantern green",
+    "old copper"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "voluptuous",
+   "enemy": "Countess whose ghostly ball never ended, sending her whirling dead dancers at the squad",
+   "wears": "off-shoulder ballgown, tall powdered wig, fan",
+   "colours": [
+    "faded rose",
+    "powder white",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "lean",
+   "enemy": "Dead army surgeon who stitches torn ghosts together with needle and glowing thread",
+   "wears": "bloodstained apron, rolled sleeves, open collar",
+   "colours": [
+    "shroud white",
+    "old blood",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "thick",
+   "enemy": "Dead washerwoman who wraps her allies in wet shrouds that turn blades aside",
+   "wears": "wet blouse, tucked-up skirt, bare legs",
+   "colours": [
+    "linen white",
+    "river blue",
+    "slate"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Southern ghost",
+   "body": "hunk",
+   "enemy": "Dead temple attendant with a crown of candles whose lit flames shield nearby ghosts",
+   "wears": "candle crown, draped white hip cloth",
+   "colours": [
+    "candle gold",
+    "shroud white",
+    "faded violet"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "medium",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Living medium who breathes her own warmth into fading ghosts and makes them solid",
+   "wears": "unlaced black corset dress, silver lockets",
+   "colours": [
+    "black",
+    "warm rose",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "elf ghost",
+   "body": "slender",
+   "enemy": "Beautiful dead elf prince whose silver touch makes his whole fading court strong again",
+   "wears": "sheer burial mantle, silver crown, white lilies",
+   "colours": [
+    "lily white",
+    "silver",
+    "pale lilac"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "wraith",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Vast drifting shroud full of sorrowing faces, sheltering lesser ghosts beneath its folds",
+   "wears": "nothing but its own endless cloth",
+   "colours": [
+    "shroud white",
+    "mist grey-blue",
+    "faded violet"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "musclegut",
+   "enemy": "Dead village charm-maker who curses victims by driving coffin nails into wax dolls",
+   "wears": "patched open vest, doll-hung belt",
+   "colours": [
+    "wax yellow",
+    "deep slate",
+    "rust"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "curvy",
+   "enemy": "Witch burned at the stake, setting her victims alight with pale clinging embers",
+   "wears": "charred shift, scorched ropes round waist",
+   "colours": [
+    "charcoal",
+    "ember orange",
+    "ash white"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "shade",
+   "sex": "man",
+   "people": "shade",
+   "body": "lean",
+   "enemy": "Gallows shade who marks victims with a phantom noose that slowly tightens",
+   "wears": "dark hood, coils of rope, ragged breeches",
+   "colours": [
+    "ink black",
+    "hemp tan",
+    "sickly green"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "possessed",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Living woman possessed by three wraiths, whose shadow claws leave burning marks",
+   "wears": "torn white nightdress, broken restraint straps",
+   "colours": [
+    "shroud white",
+    "shadow violet",
+    "blood red"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "wraith",
+   "sex": "man",
+   "people": "Northern wraith",
+   "body": "bara",
+   "enemy": "Barrow lord who flings cursed grave gold that sticks to flesh and burns",
+   "wears": "gold torcs, rotted royal cloak, mail kilt",
+   "colours": [
+    "grave gold",
+    "deep slate",
+    "cold green"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Eastern ghost",
+   "body": "slender",
+   "enemy": "Drowned witch who climbs from old wells and brands victims with burning black water",
+   "wears": "soaked white robe slipping off shoulders",
+   "colours": [
+    "well black",
+    "shroud white",
+    "murky teal"
+   ]
+  },
+  {
+   "id": "paladin-normal-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "hunk",
+   "enemy": "Fallen temple knight who shields his fellow dead and mends them with a glowing mace",
+   "wears": "dented half plate, torn white surcoat",
+   "colours": [
+    "shroud white",
+    "dull steel",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "paladin-normal-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "thick",
+   "enemy": "Plague-house sister who holds the front with flail and shield, soothing wounded ghosts",
+   "wears": "white wimple, slit habit over mail",
+   "colours": [
+    "shroud white",
+    "faded violet",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "paladin-elite-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "dragonkin ghost",
+   "body": "bara",
+   "enemy": "Dragonkin standard-bearer who died under his banner, which still heals all beside it",
+   "wears": "cracked breastplate, banner sash, plated kilt",
+   "colours": [
+    "slate blue",
+    "tattered gold",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "paladin-elite-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "athletic",
+   "enemy": "Knight drowned in a lake, fighting with greatsword while her clear water closes wounds",
+   "wears": "silver breastplate, wet slit skirt, water lilies",
+   "colours": [
+    "lake blue",
+    "silver",
+    "lily white"
+   ]
+  },
+  {
+   "id": "paladin-boss-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "bear",
+   "enemy": "Dead crusader king who holds the front with longsword, pouring healing light from his burial chalice",
+   "wears": "gold crown, crimson burial mantle over bare chest, mail leggings, broad sword belt",
+   "colours": [
+    "faded crimson",
+    "old gold",
+    "marble white"
+   ]
+  },
+  {
+   "id": "paladin-boss-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Northern ghost",
+   "body": "voluptuous",
+   "enemy": "Warrior saint killed on the walls, healing her host with light from her pierced breastplate",
+   "wears": "pierced winged armour, bare thighs, white cloak",
+   "colours": [
+    "radiant cyan",
+    "shroud white",
+    "steel"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Southern ghost",
+   "body": "lean",
+   "enemy": "Drowned pearl diver whose quick bare hands pull the breath out of victims",
+   "wears": "small wet loincloth, pearl cord",
+   "colours": [
+    "deep teal",
+    "pearl",
+    "pale cyan"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Southern ghost",
+   "body": "curvy",
+   "enemy": "Dead temple dancer whose whirling kicks and slaps steal warmth to restore her",
+   "wears": "beaded top, sheer hip veils, anklets",
+   "colours": [
+    "faded violet",
+    "dull gold",
+    "mist grey-blue"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Eastern ghost",
+   "body": "hunk",
+   "enemy": "Fist master who died in meditation, driving open palms straight through armour",
+   "wears": "loose monk's trousers, prayer beads, bare chest",
+   "colours": [
+    "faded saffron",
+    "pale cyan",
+    "deep slate"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "wraith",
+   "sex": "woman",
+   "people": "wraith",
+   "body": "slender",
+   "enemy": "Swift wraith with shadow-black hands who reaches into chests and drinks the life there",
+   "wears": "backless smoke gown, thin silver chains",
+   "colours": [
+    "shadow black",
+    "faded violet",
+    "moon grey"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "ghost",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "bara",
+   "enemy": "Undefeated bare-knuckle champion who grows more solid with every life he beats out",
+   "wears": "bloodied hand wraps, tight breeches, champion's belt",
+   "colours": [
+    "mist grey-blue",
+    "blood red",
+    "worn gold"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "ghost",
+   "sex": "woman",
+   "people": "Western ghost",
+   "body": "voluptuous",
+   "enemy": "Famous White Lady of a ruined castle, gliding in to steal life by touch and kiss",
+   "wears": "sheer white gown, bare arms, pearl circlet",
+   "colours": [
+    "shroud white",
+    "pearl",
+    "pale cyan"
+   ]
+  }
+ ],
+ "read": true
+}

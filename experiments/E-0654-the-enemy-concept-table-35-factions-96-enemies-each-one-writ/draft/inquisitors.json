@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Rogue",
+   "They accuse, arrest and execute openly; they do not stab from shadows"
+  ],
+  "Ranged": [
+   "Thrower",
+   "They shoot or burn; the alchemists already throw the flasks"
+  ],
+  "Magic": [
+   "Summoner",
+   "They burn people for calling things up"
+  ],
+  "Spirit": [
+   "Animal Master",
+   "Their natural animal is the hound, and dogs belong to Beasts"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "knight",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Tribunal door knight who blocks the way with a tall tower shield and mace",
+   "wears": "blackened half-plate, white surcoat, open helm",
+   "colours": [
+    "white",
+    "black",
+    "gold"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "knight",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Broad orc knight who shoves attackers back with a spiked round shield",
+   "wears": "steel breastplate, crimson half-cape, plated skirt",
+   "colours": [
+    "crimson",
+    "steel grey",
+    "brown"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bear",
+   "enemy": "Tribunal gaoler who shelters behind a torn-off cell door and strikes with an iron door bar",
+   "wears": "open leather jerkin, bare chest, studded belt",
+   "colours": [
+    "wax brown",
+    "iron grey",
+    "crimson"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "knight",
+   "sex": "woman",
+   "people": "elf",
+   "body": "athletic",
+   "enemy": "Reliquary guard who blocks with a golden shrine-shield and stabs with a short sword",
+   "wears": "fitted white plate, gold-trimmed tabard, bare thighs",
+   "colours": [
+    "gold",
+    "white",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "knight",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Castellan of the prison fortress who locks two great shields into a ramming wall",
+   "wears": "massive black plate, crimson mantle, gold chain",
+   "colours": [
+    "black",
+    "crimson",
+    "gold"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "knight",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Lady commander who holds a bridge alone with kite shield and morning star",
+   "wears": "engraved white plate, long crimson cloak, gold circlet",
+   "colours": [
+    "white",
+    "crimson",
+    "silver"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Door-breaker for witch raids who swings a handled iron battering ram at people",
+   "wears": "sleeveless white coat, leather harness, black breeches",
+   "colours": [
+    "white",
+    "black",
+    "moss green"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "knight",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "thick",
+   "enemy": "Heavy knight of the order who brings down a two-handed axe in slow chops",
+   "wears": "blackened cuirass, white tabard, fur collar",
+   "colours": [
+    "blackened steel",
+    "white",
+    "wheat blonde"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "penitent",
+   "sex": "man",
+   "people": "Western human",
+   "body": "musclegut",
+   "enemy": "Silent hooded giant who carries a charred pyre stake and swings it as a club",
+   "wears": "crimson hood, torn robe tied at waist",
+   "colours": [
+    "crimson",
+    "charcoal",
+    "wax brown"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Tribunal headswoman who ends each case with one stroke of a broad square-tipped sword",
+   "wears": "black leather corset, crimson hood, long gloves",
+   "colours": [
+    "black",
+    "crimson",
+    "silver"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "knight",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bara",
+   "enemy": "Champion of the order who wields a cathedral bell's bronze clapper as a maul",
+   "wears": "white shoulder plates, bare chest, plated kilt",
+   "colours": [
+    "bronze",
+    "white",
+    "red"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "knight",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Siege marshal who smashes gates and shield walls with a wrecking ball on chain",
+   "wears": "black plate bodice, gold pauldrons, crimson sash",
+   "colours": [
+    "black",
+    "gold",
+    "olive green"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "knight",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Plain brother-knight of the order who fights with a longsword held in both hands",
+   "wears": "mail, white surcoat, steel gauntlets",
+   "colours": [
+    "white",
+    "steel grey",
+    "crimson"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Night-patrol witch hunter who cuts with a sabre and dazzles with a raised lantern",
+   "wears": "short brown coat, white bodice, thigh boots",
+   "colours": [
+    "wax brown",
+    "white",
+    "amber"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "lean",
+   "enemy": "Arresting officer who parries with open iron manacles and thrusts with a rapier",
+   "wears": "fitted white uniform jacket, crimson sash, boots",
+   "colours": [
+    "white",
+    "crimson",
+    "ginger"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "knight",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Eastern knight of the order who sweeps a curved glaive to control the ground",
+   "wears": "black lamellar, white split skirt, gold cord",
+   "colours": [
+    "black",
+    "white",
+    "gold"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "The Grand Inquisitor, a cold swordsman who duels with the tribunal's golden sword of office",
+   "wears": "long crimson coat, white uniform, black gloves",
+   "colours": [
+    "crimson",
+    "white",
+    "gold"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "knight",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Undefeated champion of trials by combat who fights with bastard sword and steel buckler",
+   "wears": "gilded breastplate, white loin-drape, plated greaves",
+   "colours": [
+    "gold",
+    "white",
+    "deep brown"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "flagellant",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Scar-backed flagellant who charges in whirling a knotted rope scourge at everyone near",
+   "wears": "ragged white loincloth, rope belt",
+   "colours": [
+    "dirty white",
+    "rope tan",
+    "crimson"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "flagellant",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "athletic",
+   "enemy": "Chanting flagellant who hammers with two short wooden flails and never guards herself",
+   "wears": "crimson chest wraps, torn short skirt",
+   "colours": [
+    "crimson",
+    "ash grey",
+    "copper"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "flagellant",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Huge scourged orc who swings long penance chains, an iron weight on each end",
+   "wears": "iron belt, brown loincloth, chain wraps",
+   "colours": [
+    "iron grey",
+    "wax brown",
+    "green"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "knight",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Knight doing penance without her armour who attacks wildly with a greatsword",
+   "wears": "white linen bandeau, loin-drape, one steel gauntlet",
+   "colours": [
+    "white",
+    "silver",
+    "wolf grey"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "flagellant",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Master of the flagellant procession who swings its huge iron-bound cross in wild circles",
+   "wears": "open crimson hood, gold-studded belt, white loincloth",
+   "colours": [
+    "crimson",
+    "gold",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "flagellant",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "Famed scourged zealot who leaps at foes with a pair of pyre-wood splitting axes",
+   "wears": "torn white wraps, hip chains, prayer ribbons",
+   "colours": [
+    "white",
+    "ember orange",
+    "black"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "Western human",
+   "body": "lean",
+   "enemy": "Patient witch hunter who picks off spellcasters from afar with a long flintlock musket",
+   "wears": "wide black hat, long brown coat, open shirt",
+   "colours": [
+    "wax brown",
+    "black",
+    "white"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Kneeling elf witch hunter who shoots silver bolts from a heavy cranked crossbow",
+   "wears": "white leotard uniform, crimson capelet, long boots",
+   "colours": [
+    "white",
+    "crimson",
+    "silver"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "enemy": "Night catcher of fleeing witches who shoots barbed, chained harpoons from a massive steel crossbow",
+   "wears": "black sleeveless coat, leather straps, dark breeches",
+   "colours": [
+    "black",
+    "brass",
+    "midnight blue"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "knight",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Vow-bound archer knight who draws a towering longbow with prayer strips on every arrow",
+   "wears": "white one-shouldered robe, black shoulder plate",
+   "colours": [
+    "white",
+    "black",
+    "vermilion"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "mature",
+   "enemy": "Famous killer of sorcerers who fires a huge fortress wall-gun braced on his shoulder",
+   "wears": "grey fur-lined greatcoat, bare chest, trophy medallions",
+   "colours": [
+    "storm grey",
+    "crimson",
+    "iron"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "knight",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "The order's arbalest mistress who pins targets with bolts as long as pyre stakes",
+   "wears": "black plate corset, white hooded cloak, greaves",
+   "colours": [
+    "black",
+    "white",
+    "auburn"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Street-raid witch hunter who fires a pair of flintlock pistols by turns",
+   "wears": "open white uniform coat, crossed holsters",
+   "colours": [
+    "white",
+    "wax brown",
+    "crimson"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Brisk witch hunter who peppers suspects with a lever-worked repeating crossbow",
+   "wears": "brown leather bodice, white shorts, tricorn hat",
+   "colours": [
+    "brown",
+    "white",
+    "gold"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "knight",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Elf knight-archer who looses three arrows at once from a short recurved bow",
+   "wears": "white half-cape, gold breastplate, bare midriff",
+   "colours": [
+    "gold",
+    "white",
+    "black"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Agile fugitive-catcher who fires small crossbows strapped to both of her forearms",
+   "wears": "black catsuit, open sides, crimson scarf",
+   "colours": [
+    "black",
+    "crimson",
+    "cream"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Notorious witch-hunter captain who fires and drops pistol after pistol from a dozen on ribbons",
+   "wears": "long black coat hung with ribboned pistols, open shirt",
+   "colours": [
+    "black",
+    "silver",
+    "crimson"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Travelling judge famed for quick verdicts, shooting steadily with a revolving flintlock carbine",
+   "wears": "crimson tailcoat, white corset, plumed hat",
+   "colours": [
+    "crimson",
+    "white",
+    "brass"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "Western human",
+   "body": "musclegut",
+   "enemy": "Pyre-builder who hurls clay pots of burning oil taken from the execution grounds",
+   "wears": "scorched leather apron, bare arms, brown breeches",
+   "colours": [
+    "soot black",
+    "wax brown",
+    "flame orange"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Interrogation apothecary who breaks vials of choking truth serum at people's feet",
+   "wears": "short white uniform dress, long brown gloves",
+   "colours": [
+    "white",
+    "brown",
+    "sickly yellow"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "enemy": "Smoker-out of hidden covens who swings brimstone smoke pots from a long pole",
+   "wears": "lowered beaked mask, open grey coat",
+   "colours": [
+    "sulphur yellow",
+    "grey",
+    "black"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "penitent",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Silent censer bearer who swings drugged incense that sickens everyone breathing it",
+   "wears": "torn white robe, crimson hood, bare legs",
+   "colours": [
+    "white",
+    "crimson",
+    "smoke violet"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Master of tribunal fire who sprays burning pitch from a brass siphon and back tank",
+   "wears": "black leather harness, crimson kilt, brass collar",
+   "colours": [
+    "brass",
+    "black",
+    "red"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "elf",
+   "body": "voluptuous",
+   "enemy": "Chief poisoner of the tribunal who pours rolling green venom fumes from a great chained goblet",
+   "wears": "black high-slit gown, gold collar, long white gloves",
+   "colours": [
+    "black",
+    "poison green",
+    "gold"
+   ]
+  },
+  {
+   "id": "artillerist-normal-a",
+   "member": "knight",
+   "sex": "man",
+   "people": "orc",
+   "body": "bear",
+   "enemy": "Stout orc knight who lobs exploding shells from a squat hand mortar",
+   "wears": "blackened breastplate, rolled sleeves, white sash",
+   "colours": [
+    "black",
+    "white",
+    "green"
+   ]
+  },
+  {
+   "id": "artillerist-normal-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "athletic",
+   "enemy": "Crowd-clearing witch hunter who fires silver scrap from a swivel gun at her hip",
+   "wears": "sleeveless brown coat, white wraps, shoulder strap",
+   "colours": [
+    "brown",
+    "silver",
+    "white"
+   ]
+  },
+  {
+   "id": "artillerist-elite-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Rocket gunner who launches a whole wooden box of hissing fire-arrows at once",
+   "wears": "open crimson jacket, black trousers, powder belt",
+   "colours": [
+    "crimson",
+    "black",
+    "bamboo yellow"
+   ]
+  },
+  {
+   "id": "artillerist-elite-b",
+   "member": "knight",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Dragonkin gun-knight who sweeps the field with a nine-barrelled organ gun",
+   "wears": "white plate bodice, scaled skirt, gold bracers",
+   "colours": [
+    "white",
+    "gold",
+    "ruby red"
+   ]
+  },
+  {
+   "id": "artillerist-boss-a",
+   "member": "knight",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bara",
+   "enemy": "Master of ordnance who wheels a double-barrelled bronze cannon into place by hand",
+   "wears": "black gorget, bare chest, white officer's cloak",
+   "colours": [
+    "bronze",
+    "black",
+    "white"
+   ]
+  },
+  {
+   "id": "artillerist-boss-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Mistress of the burning mirror who sweeps scorching sunlight over everyone from a great brass dish",
+   "wears": "fitted white uniform coat, gilded breastplate, smoked-glass visor",
+   "colours": [
+    "brass",
+    "white",
+    "sun yellow"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Tribunal clerk who flings glowing wax seals that stick and make limbs heavy",
+   "wears": "fitted white uniform, brown document satchel",
+   "colours": [
+    "wax brown",
+    "white",
+    "glowing red"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "priest",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Confessor who casts her long glowing crimson stole like a living ribbon, binding sword arms",
+   "wears": "black slit habit, white collar, crimson stole",
+   "colours": [
+    "black",
+    "white",
+    "crimson"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "elf",
+   "body": "lean",
+   "enemy": "Weigher of guilt who tips glowing scales until his victims' weapons grow too heavy",
+   "wears": "sleeveless ivory robe, gold shoulder collar",
+   "colours": [
+    "ivory",
+    "gold",
+    "violet"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "penitent",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Silent bell ringer whose dull hand bell slows footsteps and muffles spells",
+   "wears": "crimson hood, ragged cropped robe, ankle ropes",
+   "colours": [
+    "crimson",
+    "bronze",
+    "dusty brown"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "priest",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "hunk",
+   "enemy": "The High Confessor, whose lowered hand presses a whole squad to its knees",
+   "wears": "open black cassock, gold stole, heavy rings",
+   "colours": [
+    "black",
+    "gold",
+    "ice blue"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Judge of last hours who turns a great hourglass and slows the condemned to stillness",
+   "wears": "white judge's mantle, black bodysuit, gold cuffs",
+   "colours": [
+    "white",
+    "black",
+    "sand gold"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "priest",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "mature",
+   "enemy": "Pyre-priest who strikes down his torch-staff and sends out a ring of fire",
+   "wears": "crimson robe open to waist, rope belt",
+   "colours": [
+    "crimson",
+    "flame orange",
+    "black"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Lamp-bearing inquisitor who opens a blessed lantern and sears everyone with white light",
+   "wears": "short white uniform coat, brown stockings",
+   "colours": [
+    "white",
+    "pale yellow",
+    "brown"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "priest",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Orc pyre-priest who shovels up burning embers and rains them over the enemy",
+   "wears": "charred stole, bare chest, black skirted robe",
+   "colours": [
+    "ember orange",
+    "charcoal",
+    "green"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Burner of forbidden books who sends swarms of flaming pages across the field",
+   "wears": "wax-brown corset dress, white sleeves, book chains",
+   "colours": [
+    "wax brown",
+    "parchment",
+    "orange"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Lord of the pyres who raises a circle of spectral burning stakes around his foes",
+   "wears": "crimson mantle, black plate kilt, iron crown",
+   "colours": [
+    "crimson",
+    "black",
+    "white flame"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "priest",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "voluptuous",
+   "enemy": "Storm abbess who draws holy lightning down on everyone with a tall iron rod",
+   "wears": "white open-sided vestments, silver headdress",
+   "colours": [
+    "white",
+    "silver",
+    "electric blue"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "hunk",
+   "enemy": "Battle inquisitor who shapes a spear of white light and hurls it at one target",
+   "wears": "open white coat, black trousers, gold gauntlet",
+   "colours": [
+    "white",
+    "black",
+    "gold"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Candle-bearing inquisitor who blows its flame into one long piercing needle of fire",
+   "wears": "crimson halter top, white uniform skirt",
+   "colours": [
+    "crimson",
+    "white",
+    "candle yellow"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "knight",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "bara",
+   "enemy": "Lion-headed knight who points his sword and shoots a golden lance of light",
+   "wears": "gold pauldrons, white tabard, bare arms",
+   "colours": [
+    "gold",
+    "tawny",
+    "white"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Verdict writer who paints one burning black character that flies and strikes like a cannonball",
+   "wears": "white wrapped robe, bare shoulders, black sash",
+   "colours": [
+    "white",
+    "ink black",
+    "vermilion"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "elf",
+   "body": "mature",
+   "enemy": "Supreme judge whose gavel stroke drops a giant hammer of light on one person",
+   "wears": "crimson judge's robe, bare chest, gold chain",
+   "colours": [
+    "crimson",
+    "gold",
+    "silver"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Legendary witch hunter who lifts her eyepatch and looses one searing beam",
+   "wears": "black leather coat, white corset, gold eyepatch",
+   "colours": [
+    "black",
+    "white",
+    "burning gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "knight",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Knight of the pyre who fights in the front line with a burning longsword",
+   "wears": "scorched steel cuirass, crimson half-skirt",
+   "colours": [
+    "crimson",
+    "blackened steel",
+    "orange"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "knight",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "athletic",
+   "enemy": "Vigil knight who fences with a blade of white light grown from an empty hilt",
+   "wears": "white breastplate, short tabard, steel boots",
+   "colours": [
+    "white",
+    "pale gold",
+    "steel grey"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Keeper of seized relics who cuts foes down with a sorcerer's confiscated frost sword",
+   "wears": "sleeveless black coat, sealed evidence tags",
+   "colours": [
+    "black",
+    "frost blue",
+    "wax brown"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "knight",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Storm-blessed orc knight who cleaves with a broad glaive crackling with holy lightning",
+   "wears": "white cropped plate, blue sash, bare midriff",
+   "colours": [
+    "white",
+    "storm blue",
+    "green"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "knight",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Dragon-headed knight commander who breathes fire along his greatsword before every swing",
+   "wears": "gilded shoulder plates, bare scaled chest, white cape",
+   "colours": [
+    "gold",
+    "white",
+    "scarlet"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "knight",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Famed blade-saint who dances with twin sabres, one trailing fire and one trailing light",
+   "wears": "gold filigree plate, sheer white skirts",
+   "colours": [
+    "gold",
+    "white",
+    "crimson"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Notary who throws glowing writs onto comrades, where they turn into shields",
+   "wears": "fitted white tunic, scroll belt, crimson cord",
+   "colours": [
+    "white",
+    "crimson",
+    "parchment"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "priest",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Field chaplain who anoints comrades with glowing oil that closes their wounds",
+   "wears": "white slit habit, crimson veil, oil flasks",
+   "colours": [
+    "white",
+    "crimson",
+    "amber"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "knight",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Standard bearer whose great crimson banner sheds a protecting light over the line",
+   "wears": "gold breastplate, white pteruge kilt, sandals",
+   "colours": [
+    "crimson",
+    "gold",
+    "white"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "penitent",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Silent penitent crowned with lit candles whose warm glow mends her allies",
+   "wears": "tattered white shift, candle crown, wax drips",
+   "colours": [
+    "white",
+    "wax brown",
+    "candle yellow"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "priest",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "Warlike cardinal who raises golden domes over his whole company with a tall crozier",
+   "wears": "crimson open cope, gold mitre, white kilt",
+   "colours": [
+    "crimson",
+    "gold",
+    "white"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "voluptuous",
+   "enemy": "Lady inquisitor whose thunderous war hymns quicken and strengthen every ally",
+   "wears": "white gold-braided uniform, deep neckline, crimson cape",
+   "colours": [
+    "white",
+    "gold",
+    "platinum blonde"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Tribunal brander whose glowing iron marks the guilty with a burning sign",
+   "wears": "leather apron, bare chest, heavy gloves",
+   "colours": [
+    "wax brown",
+    "glowing red",
+    "black"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Witch-sniffer whose pointed finger sets a burning crimson sigil on whoever she accuses",
+   "wears": "crimson short cloak, white fitted bodice, breeches",
+   "colours": [
+    "crimson",
+    "white",
+    "russet"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "enemy": "Effigy burner who sets straw figures alight so that his victims burn with them",
+   "wears": "open brown robe, straw effigies on belt",
+   "colours": [
+    "straw yellow",
+    "brown",
+    "flame orange"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "priest",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "slender",
+   "enemy": "Excommunicator who snuffs black candles one by one, each laying a worse curse",
+   "wears": "long black slit vestment, silver veil",
+   "colours": [
+    "black",
+    "silver",
+    "ghost white"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "The Witch-Finder General, who hurls burning death warrants that cling to the condemned",
+   "wears": "huge black coat, bare chest, tall buckled hat",
+   "colours": [
+    "black",
+    "burning red",
+    "dark green"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Pardoned witch in tribunal white who turns crimson curse-flames on the tribunal's enemies",
+   "wears": "backless white uniform dress, pointed crimson hat",
+   "colours": [
+    "white",
+    "crimson",
+    "raven black"
+   ]
+  },
+  {
+   "id": "paladin-normal-a",
+   "member": "knight",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Oath knight who guards the line with sword and shield and heals by touch",
+   "wears": "full white plate, crimson hood",
+   "colours": [
+    "white",
+    "crimson",
+    "gold"
+   ]
+  },
+  {
+   "id": "paladin-normal-b",
+   "member": "knight",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "curvy",
+   "enemy": "Sister-knight whose glowing mace strengthens nearby comrades whenever it lands",
+   "wears": "steel breastplate, white skirt, fur-trimmed cape",
+   "colours": [
+    "steel grey",
+    "white",
+    "honey gold"
+   ]
+  },
+  {
+   "id": "paladin-elite-a",
+   "member": "knight",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Hospitaller knight who carries a healing lantern on his shield and fights with a warhammer",
+   "wears": "black plate, white hospital tabard, bandage rolls",
+   "colours": [
+    "black",
+    "white",
+    "lantern green"
+   ]
+  },
+  {
+   "id": "paladin-elite-b",
+   "member": "knight",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Chalice knight who fights with a spear and pours healing light from a golden cup",
+   "wears": "bronze cuirass, white wrap skirt, arm rings",
+   "colours": [
+    "bronze",
+    "white",
+    "gold"
+   ]
+  },
+  {
+   "id": "paladin-boss-a",
+   "member": "knight",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Grand Master of the order whose planted greatsword makes healing ground around his knights",
+   "wears": "gold-inlaid white plate, winged helm, crimson cloak",
+   "colours": [
+    "white",
+    "gold",
+    "crimson"
+   ]
+  },
+  {
+   "id": "paladin-boss-b",
+   "member": "knight",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Lioness marshal who fights with a golden war sceptre and roars fallen knights upright",
+   "wears": "gold plate bodice, black cloak, plated thigh boots",
+   "colours": [
+    "gold",
+    "black",
+    "tawny"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "penitent",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "hunk",
+   "enemy": "Silent hooded brother who fights with bandaged fists and prays his bruises away",
+   "wears": "brown hood, torn half-robe, hand wraps",
+   "colours": [
+    "brown",
+    "linen white",
+    "crimson"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "flagellant",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Barefoot flagellant with old scars who strikes in fast kicks and rope-wrapped punches",
+   "wears": "white chest wraps, ragged crimson loincloth",
+   "colours": [
+    "crimson",
+    "white",
+    "rope tan"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "inquisitor",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Master interrogator who numbs arms and legs with precise jabs of two gloved fingers",
+   "wears": "sleeveless white uniform, black gloves",
+   "colours": [
+    "white",
+    "black",
+    "jade green"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "penitent",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Silent orc wrestler who seizes and throws sinners, iron prayer beads around her fists",
+   "wears": "crimson hood, torn cropped tunic, bead ropes",
+   "colours": [
+    "crimson",
+    "iron grey",
+    "sage green"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "penitent",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Abbot of the silent brothers whose glowing palms shatter shields and close his wounds",
+   "wears": "white hood, bare chest, frayed crimson sash",
+   "colours": [
+    "white",
+    "crimson",
+    "black"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "inquisitor",
+   "sex": "woman",
+   "people": "elf",
+   "body": "voluptuous",
+   "enemy": "Dreaded mistress of questions who breaks every guard with white-gloved palms and snapping heel kicks",
+   "wears": "white high-cut uniform, crimson coat, thigh boots",
+   "colours": [
+    "white",
+    "crimson",
+    "gold"
+   ]
+  }
+ ],
+ "read": true
+}

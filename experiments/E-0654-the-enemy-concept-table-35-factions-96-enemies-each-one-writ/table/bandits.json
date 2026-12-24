@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "heavyweight-normal-a",
+  "who": "Toll-bridge thug who breaks cart wheels and knees with slow swings of a long sledgehammer.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Western human",
+  "body": "musclegut",
+  "look": "Broad ruddy face, twice-broken nose, shaved head, thick brown handlebar moustache, small grey eyes, hairy chest and heavy round belly.",
+  "expression": "bored, heavy-lidded menace",
+  "clothes": "Open brown leather vest with no shirt, cream trousers patched at both knees, wide iron-studded belt, scuffed hobnailed boots.",
+  "weapon": "long-handled iron sledgehammer",
+  "colours": [
+   "brown",
+   "cream",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "who": "Timber thief who fells trees across the road, then swings the same great axe at travellers.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "orc",
+  "body": "thick",
+  "look": "Moss-green skin, strong square jaw, short lower tusks, thick black braid over one shoulder, amber eyes, freckled nose, wood chips in her hair.",
+  "expression": "cocky, chin raised",
+  "clothes": "Cream shirt knotted under the bust with sleeves torn off, short brown leather breeches, forest green neckerchief, heavy work gloves, tall boots.",
+  "weapon": "huge two-handed felling axe",
+  "colours": [
+   "cream",
+   "forest green",
+   "brown"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "who": "Fallen knight for hire who brings his greatsword down in slow, killing strokes.",
+  "member": "hedge knights",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Pale chiselled face, long ash-blond hair falling loose, short stubble, ice-blue eyes, a deep scar from brow to cheek.",
+  "expression": "cold, weary stare",
+  "clothes": "Dented black plate on shoulders, arms and legs, chest plate hanging open on one strap over bare muscle, torn dark red cloak.",
+  "weapon": "broad, nicked two-handed greatsword",
+  "colours": [
+   "black",
+   "dark red",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "who": "Strongbox breaker who swings a stolen anvil on a chain through doors and guards.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "voluptuous",
+  "look": "Warm tan human skin, two matching swept-back copper dragon horns, thick copper-scaled tail, choppy auburn bob, slit golden eyes, soot-smudged cheek.",
+  "expression": "teeth gritted, eager",
+  "clothes": "Brown leather bustier with iron buckles, scorched half-apron over tiny leather shorts, thick riveted bracers, heavy ankle boots.",
+  "weapon": "iron anvil swung on a thick chain",
+  "colours": [
+   "brown",
+   "iron grey",
+   "copper"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "who": "Bandit king of the mountain pass who flattens caravan guards with a giant stone maul.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Towering, dark olive-green skin, huge gold-capped tusks, black topknot, braided beard, red eyes, claw scars across massive chest.",
+  "expression": "lordly, scornful glare",
+  "clothes": "Stolen dark red royal mantle trimmed with white fur over bare chest, gold chain across the shoulders, brown leather kilt, fur boots.",
+  "weapon": "massive stone-headed maul bound in gold bands",
+  "colours": [
+   "dark red",
+   "gold",
+   "brown"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "who": "Murderous innkeeper and gang chief who flattens her guests with a long iron-bound oak bench.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Tall and big-armed, flushed fair skin, glossy black hair in a loose high bun with one white streak, dark brown eyes, scarred knuckles.",
+  "expression": "welcoming look, murderous eyes",
+  "clothes": "Low-cut cream blouse with rolled sleeves, dark red laced bodice, brown skirt hitched to the thigh, wine-stained apron, sturdy buckled boots.",
+  "weapon": "long oak bench bound in iron",
+  "colours": [
+   "dark red",
+   "cream",
+   "oak brown"
+  ]
+ },
+ {
+  "id": "rogue-normal-a",
+  "who": "Footpad who yanks a sack over a traveller's head and stabs fast with a dagger.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Sharp-cheeked adult face, pale freckled skin, messy dark auburn hair, light brown eyes, thin stubble, a nick through his upper lip.",
+  "expression": "tense, ready to spring",
+  "clothes": "Short forest green hooded cape over a bare chest, cream scarf pulled down at the neck, tight patched brown breeches, soft cloth-wrapped shoes.",
+  "weapon": "short dagger and an open burlap sack",
+  "colours": [
+   "forest green",
+   "burlap brown",
+   "cream"
+  ]
+ },
+ {
+  "id": "rogue-normal-b",
+  "who": "Inn maid in the gang's pay who stabs rich guests with a carving knife.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Rosy heart-shaped face, honey-blonde hair in a messy bun with loose curls, big hazel eyes, a beauty mark by her mouth.",
+  "expression": "sweet, evil smile",
+  "clothes": "Off-shoulder cream blouse, tightly laced dark red bodice, short brown skirt, small cream apron with a red spatter, dark stockings, buckled shoes.",
+  "weapon": "long kitchen carving knife",
+  "colours": [
+   "cream",
+   "dark red",
+   "brown"
+  ]
+ },
+ {
+  "id": "rogue-elite-a",
+  "who": "Roof burglar who drops from above and stabs with a pair of iron climbing spikes.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "elf",
+  "body": "lean",
+  "look": "Sharp-boned olive face, pointed ears, cropped rust-red hair, narrow dark eyes, charcoal smeared across nose and cheeks, wiry stomach.",
+  "expression": "silent, locked-on focus",
+  "clothes": "Charcoal shirt open to the waist, rope harness with iron rings around chest and thighs, tight dark grey hose, soft rust-brown boots.",
+  "weapon": "pair of iron climbing spikes",
+  "colours": [
+   "charcoal",
+   "iron grey",
+   "rust"
+  ]
+ },
+ {
+  "id": "rogue-elite-b",
+  "who": "Crooked card dealer who slides two razors from her sleeves and cuts in a blink.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Smooth ivory skin, sleek black hair cut blunt at the jaw with a straight fringe, dark almond eyes, wine-red lips and nails.",
+  "expression": "unreadable card-table stare",
+  "clothes": "Loose wine silk robe slipping off one shoulder, black silk underbodice and short briefs, bare thighs with garters holding ivory playing cards, black heeled slippers.",
+  "weapon": "two folding razors with ivory handles",
+  "colours": [
+   "wine red",
+   "black",
+   "ivory"
+  ]
+ },
+ {
+  "id": "rogue-boss-a",
+  "who": "Famous gentleman highwayman who kills coach guards with a lightning-quick rapier and dagger.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Handsome tanned face, strong cleft chin, dark wavy hair tied with a ribbon, thin moustache, vivid blue eyes behind the mask.",
+  "expression": "one eyebrow raised, cocky",
+  "clothes": "Long dark red coat with wide cuffs, cream lace shirt open to the navel, black half-mask, tight black breeches, polished riding boots.",
+  "weapon": "slim rapier and parrying dagger",
+  "colours": [
+   "dark red",
+   "cream",
+   "black"
+  ]
+ },
+ {
+  "id": "rogue-boss-b",
+  "who": "Legendary jewel thief who slips through the fight and kills with two slim stilettos.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Deep brown skin, high cheekbones, black curls piled up and pinned with jewels, gold-painted eyelids, dark eyes, full lips.",
+  "expression": "haughty, half-closed eyes",
+  "clothes": "Emerald satin ballgown slit to the hip with a low neckline, heaped gold and pearl necklaces, one long cream glove, gold sandals.",
+  "weapon": "two slim gold-hilted stilettos",
+  "colours": [
+   "emerald",
+   "gold",
+   "cream"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "who": "Army deserter who still fights by the drill with his issued sword and buckler.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Square, weathered adult face, grown-out sandy crew cut, unshaven jaw, tired green eyes, split eyebrow, smooth muscled chest with a small blue regimental tattoo.",
+  "expression": "steady, wary frown",
+  "clothes": "Unbuttoned faded dark red army coat with badges torn off, bare chest, cream breeches, crossed sword belt, worn marching boots.",
+  "weapon": "plain infantry sword and iron buckler",
+  "colours": [
+   "dark red",
+   "cream",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "who": "Crooked caravan guard who robs travellers with quick, well-trained spear thrusts.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "athletic",
+  "look": "Sun-browned round face, black hair in a high ponytail, sharp brown eyes, a thin scar across her chin, tight flat stomach.",
+  "expression": "tight-lipped, daring you",
+  "clothes": "Cropped ochre quilted jacket open at the throat, forest green cloth wound around the waist, bare midriff, fitted brown trousers, dusty wrapped boots.",
+  "weapon": "long spear with an ochre tassel",
+  "colours": [
+   "ochre",
+   "brown",
+   "forest green"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "who": "Grey-bearded hedge knight for hire who wears foes down with a patient bastard sword.",
+  "member": "hedge knights",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "mature",
+  "look": "Dark brown weathered skin, neat grey beard, close-cropped silver hair, deep-set black eyes, crow's feet, an old notch in one ear.",
+  "expression": "patient, measuring look",
+  "clothes": "Black mail shirt with open collar, faded blue surcoat with its crest scratched out, one iron pauldron, black leather gloves and boots.",
+  "weapon": "well-worn bastard sword",
+  "colours": [
+   "black",
+   "iron grey",
+   "faded blue"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "who": "Gang lieutenant who keeps robbers and victims in line with a heavy cutlass.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Grey-green skin, full lips over small tusks, undercut with long dark hair swept to one side, yellow eyes, brass ring through one tusk.",
+  "expression": "barking an order",
+  "clothes": "Stolen navy officer's coat with brass buttons and epaulettes worn open, brown leather bra, tight brown breeches, wide brass-buckled belt, tall boots.",
+  "weapon": "heavy brass-hilted cutlass",
+  "colours": [
+   "navy",
+   "brass",
+   "brown"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "who": "Lion-headed outlaw captain who fights with a broad sabre and a stolen knight's shield.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "bara",
+  "look": "Huge furry beast man with a lion's head, tawny fur, thick dark-brown braided mane, golden eyes, scarred muzzle, tufted tail.",
+  "expression": "proud, fangs bared",
+  "clothes": "Gilded breastplate too small for his chest, wide forest green sash, brown leather trousers, one mismatched iron greave, gold ear hoops.",
+  "weapon": "broad sabre and dented knight's shield",
+  "colours": [
+   "forest green",
+   "gold",
+   "brown"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "who": "Robber queen of the high road who fights with a stolen hunting sword and hatchet.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Sun-warmed skin, thick chestnut hair loose to the waist, sharp green eyes, strong brows, a pale sword scar across her collarbone.",
+  "expression": "amused, utterly sure",
+  "clothes": "Patched forest green riding coat worn open, low cream shirt, brown leather underbust corset, tight fawn breeches, stolen gold chain, tall boots.",
+  "weapon": "stag-hilted hunting sword and iron hatchet",
+  "colours": [
+   "forest green",
+   "brown",
+   "gold"
+  ]
+ },
+ {
+  "id": "berserker-normal-a",
+  "who": "Ruined gambler who rushes in slashing madly with a broken bottle and long knife.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Handsome unshaven face, dark circles under bloodshot brown eyes, tousled black hair, wine-splashed muscular chest, one gold stud earring.",
+  "expression": "wild, desperate snarl",
+  "clothes": "Cream silk shirt ripped open and hanging off one arm, loosened dark red cravat, tight black breeches with pockets turned out, bare feet.",
+  "weapon": "broken green wine bottle and long knife",
+  "colours": [
+   "cream",
+   "dark red",
+   "bottle green"
+  ]
+ },
+ {
+  "id": "berserker-normal-b",
+  "who": "Rabbit poacher who rushes in with a skinning knife, swinging an iron trap by its chain.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Sunburnt nose and shoulders, tangled wheat-blonde hair tied with twine, bright hazel eyes, scratched arms and thighs, hard flat stomach.",
+  "expression": "shrieking, teeth bared",
+  "clothes": "Grey rabbit-fur chest band, short brown hide loincloth with rabbit tails hanging from the belt, one fur shoulder wrap, bare muddy feet.",
+  "weapon": "skinning knife and toothed iron trap on a chain",
+  "colours": [
+   "rabbit grey",
+   "brown",
+   "rust"
+  ]
+ },
+ {
+  "id": "berserker-elite-a",
+  "who": "Hermit-mad wild man who leaps from the brush and hacks with a rusty billhook.",
+  "member": "outcasts",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Mud-streaked muscled body, long matted brown hair full of twigs, tangled short beard, wide pale green eyes, bite scar on shoulder.",
+  "expression": "wide-eyed, feral snarl",
+  "clothes": "Badger-pelt loincloth, rope wound around chest and arms with green leaves tangled in it, moss-stained foot wraps.",
+  "weapon": "rusty long-handled billhook",
+  "colours": [
+   "moss green",
+   "rust",
+   "brown"
+  ]
+ },
+ {
+  "id": "berserker-elite-b",
+  "who": "Runaway pit fighter who trades wound for wound with a massive cleaver.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "orc",
+  "body": "voluptuous",
+  "look": "Deep green skin crossed with pale scars, wild dark red mohawk, one broken tusk, orange eyes, powerful thighs and shoulders.",
+  "expression": "bloodied snarl, nostrils flared",
+  "clothes": "Brown leather bikini with iron studs, single spiked iron shoulder guard on a chest strap, dark red wraps on fists and shins.",
+  "weapon": "massive, chipped iron cleaver",
+  "colours": [
+   "dark red",
+   "brown",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "berserker-boss-a",
+  "who": "Exiled dragonkin champion who roars into the thick of it with a notched two-handed axe.",
+  "member": "outcasts",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "Gigantic, black-scaled body with a dragon's head, crimson throat and belly scales, two matching curved dragon horns, burning yellow eyes, heavy tail.",
+  "expression": "roaring, jaws wide",
+  "clothes": "Tattered crimson loincloth on a wide black belt, broken gold armlets, one cracked gold collar, bare clawed feet.",
+  "weapon": "enormous notched two-handed axe",
+  "colours": [
+   "crimson",
+   "black",
+   "tarnished gold"
+  ]
+ },
+ {
+  "id": "berserker-boss-b",
+  "who": "Dreaded red-haired gang mother who rushes in nearly bare with two woodcutter's hatchets.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "thick",
+  "look": "Mature freckled face, huge mane of loose fiery red hair, pale green eyes, blood-red paint across eyes and arms, strong belly and thighs.",
+  "expression": "howling, eyes blazing",
+  "clothes": "Cream fur chest band, low brown hide skirt split at the hips, leather cord necklace of stolen wedding rings, fur-topped boots.",
+  "weapon": "two woodcutter's hatchets",
+  "colours": [
+   "blood red",
+   "cream",
+   "brown"
+  ]
+ },
+ {
+  "id": "sniper-normal-a",
+  "who": "Marsh wildfowler turned robber who fires a huge duck gun rested on a driftwood stump.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Western human",
+  "body": "lean",
+  "look": "Narrow wind-burnt face, long straw-brown hair under stuck reeds, scruffy goatee, squinting grey-green eyes, mud stripes on cheeks, sinewy chest.",
+  "expression": "one eye squinting",
+  "clothes": "Open dark brown oilskin cape stuck all over with tan reeds, bare chest, marsh-green breeches, thigh-high leather waders.",
+  "weapon": "enormously long flintlock duck gun on driftwood stump",
+  "colours": [
+   "reed tan",
+   "dark brown",
+   "marsh green"
+  ]
+ },
+ {
+  "id": "sniper-normal-b",
+  "who": "Road lookout who braces a heavy crossbow on a milestone and picks off drivers.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Light olive skin, chestnut hair in two loose braids, sleepy dark brown eyes, full cheeks, a small nose ring.",
+  "expression": "lazy, confident smirk",
+  "clothes": "Short dark red hooded cloak, brown leather vest laced low over the chest, tight brown shorts, bolt case on the thigh, grey stockings.",
+  "weapon": "heavy crossbow braced on a stone milestone",
+  "colours": [
+   "brown",
+   "dark red",
+   "stone grey"
+  ]
+ },
+ {
+  "id": "sniper-elite-a",
+  "who": "Notorious poacher of royal deer who shoots from high branches with a great yew longbow.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "elf",
+  "body": "slender",
+  "look": "Golden-tan skin, pointed ears, long light brown hair half braided with a deer-bone pin, leaf-green eyes, green paint across the nose.",
+  "expression": "still, breath held",
+  "clothes": "Tan deerskin vest open to the waist over a bare chest, tight moss-green hose, cream fletched arrows at the hip, bare feet.",
+  "weapon": "great yew longbow",
+  "colours": [
+   "moss green",
+   "tan",
+   "cream"
+  ]
+ },
+ {
+  "id": "sniper-elite-b",
+  "who": "Wagon-stopper who draws a giant bow with her feet and shoots spear-long arrows.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "orc",
+  "body": "athletic",
+  "look": "Ochre-green skin, long muscled legs, black hair in many tight thin braids, neat small tusks, brown eyes, white dots painted down her thighs.",
+  "expression": "straining, jaw clenched",
+  "clothes": "Brown leather halter, short ochre hip wrap tied at the side, iron-grey forearm guards, leather ankle straps, bare feet.",
+  "weapon": "giant foot-braced bow with spear-long arrows",
+  "colours": [
+   "brown",
+   "ochre",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "sniper-boss-a",
+  "who": "Hunted deserter sergeant who drops officers from far away with a long rifled flintlock.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Western human",
+  "body": "mature",
+  "look": "Rugged lined face, iron-grey hair combed back, thick grey sideburns, steel-blue eyes, powder burns on the right cheek, broad hairy chest.",
+  "expression": "grim, unblinking aim",
+  "clothes": "Weathered iron-grey greatcoat with torn threads where medals hung, dark red shirt open to the belt, brass powder horn, grey breeches, tall boots.",
+  "weapon": "long rifled flintlock with brass fittings",
+  "colours": [
+   "iron grey",
+   "dark red",
+   "brass"
+  ]
+ },
+ {
+  "id": "sniper-boss-b",
+  "who": "Banished elf noblewoman who closes whole valleys from the cliffs with a gilded arbalest.",
+  "member": "outcasts",
+  "sex": "woman",
+  "people": "elf",
+  "body": "slender",
+  "look": "Tall, moon-pale skin, pointed ears with gold cuffs, floor-length silver-white hair, pale gold eyes, a black tear painted under one eye.",
+  "expression": "disdainful, distant gaze",
+  "clothes": "Torn white silk court gown slit to the hip, black leather corset over it, bare shoulders, long black gloves, gold chain belt.",
+  "weapon": "tall gilded arbalest with white bolts",
+  "colours": [
+   "white",
+   "black",
+   "gold"
+  ]
+ },
+ {
+  "id": "shooter-normal-a",
+  "who": "Roadside robber who shoots and respans a light crossbow without a pause.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "orc",
+  "body": "hunk",
+  "look": "Olive-green skin, handsome blunt face, short tusks, short black curls, dark brown eyes, a notched ear, thick bare arms.",
+  "expression": "scowling over the sights",
+  "clothes": "Sleeveless brown leather jerkin open at the chest, dark red scarf at the neck, quiver belt full of bolts, iron-grey trousers, short boots.",
+  "weapon": "light crossbow with iron spanning lever",
+  "colours": [
+   "brown",
+   "dark red",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "shooter-normal-b",
+  "who": "Hedgerow archer who looses short arrows fast from a fistful held against her bow.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Sun-freckled fair face, fluffy short strawberry-blonde curls, wide blue eyes, chipped front tooth, long bare legs with grass-stained knees.",
+  "expression": "brazen, one brow cocked",
+  "clothes": "Sleeveless patched brown leather jerkin laced over bare skin, forest green neckerchief, short dark red breeches, hip quiver, cream stockings, ankle boots.",
+  "weapon": "small ash shortbow and a fistful of arrows",
+  "colours": [
+   "brown",
+   "forest green",
+   "dark red"
+  ]
+ },
+ {
+  "id": "shooter-elite-a",
+  "who": "Night smuggler who shoots two small hand crossbows in turn, respanning each on his belt hook.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "lean",
+  "look": "Tanned angular face, long black hair in a low tail, narrow brown eyes, thin scar through one brow, sinewy bare arms.",
+  "expression": "cool, unhurried sneer",
+  "clothes": "Fitted sleeveless indigo waistcoat buttoned at the waist, smuggled cream silk scarf, two crossed bolt belts with iron hooks, dark trousers, soft boots.",
+  "weapon": "pair of small hand crossbows",
+  "colours": [
+   "indigo",
+   "cream",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "shooter-elite-b",
+  "who": "Coach robber who draws and fires six pistols strapped around her hips in turn.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "voluptuous",
+  "look": "Warm bronze skin, long loose black waves with a red rose tucked in, smoky dark eyes, arched brows, gold hoop earrings.",
+  "expression": "sultry, dangerous pout",
+  "clothes": "Low cream ruffled blouse off both shoulders, crossed brown gunbelts with brass buckles, dark red skirt slit to the hip, heeled ankle boots.",
+  "weapon": "six brass-trimmed flintlock pistols",
+  "colours": [
+   "dark red",
+   "cream",
+   "brass"
+  ]
+ },
+ {
+  "id": "shooter-boss-a",
+  "who": "Prince of the forest outlaws who has three arrows flying before the first lands.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Sun-kissed handsome face, copper-brown hair falling over the brow, trimmed short beard, bright green eyes, broad bare arms, arrow scar on chest.",
+  "expression": "bold, laughing eyes",
+  "clothes": "Sleeveless forest green leather coat open over a bare chest, green hood with gold pheasant feathers, dark brown bracers, tight breeches, soft boots.",
+  "weapon": "gold-inlaid recurve bow, three arrows at once",
+  "colours": [
+   "forest green",
+   "gold",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "shooter-boss-b",
+  "who": "Smuggling-ring captain who rakes the road with a seven-barrelled flintlock, turning barrel after barrel.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "curvy",
+  "look": "Light human skin, two matching tall black dragon horns with brass rings, black-scaled tail, long straight scarlet hair, slit red eyes.",
+  "expression": "fierce, commanding shout",
+  "clothes": "Long black coat worn off the shoulders, tight scarlet corset, tiny black shorts, broad brass-buckled gun strap across the chest, black thigh boots.",
+  "weapon": "heavy seven-barrelled flintlock with hand-turned brass-bound barrels",
+  "colours": [
+   "black",
+   "scarlet",
+   "brass"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "Fairground knife thrower gone bad who keeps blades flying from his chest belts.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Smooth dark brown skin, oiled muscles, short black locs tied back, waxed pointed moustache, bright amber eyes, small gold earring.",
+  "expression": "showy, taunting look",
+  "clothes": "Two crossed leather belts full of knives over a bare chest, faded dark red and cream striped trousers, red sash, pointed shoes.",
+  "weapon": "steel throwing knives, fanned in each hand",
+  "colours": [
+   "dark red",
+   "cream",
+   "steel"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "Quarry runaway who hurls jagged stones from a hip sack at close range.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "thick",
+  "look": "Broad pale face grey with stone dust, short messy platinum hair under a rag, stormy grey eyes, strong nose, big round shoulders.",
+  "expression": "stubborn, furrowed glower",
+  "clothes": "Dusty cream shirt with rolled sleeves tied above the navel, brown leather kilt, bulging hip sack, grey hand wraps, heavy clogs.",
+  "weapon": "jagged quarry stones",
+  "colours": [
+   "stone grey",
+   "brown",
+   "cream"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "Deserted army gunner who hurls stolen iron cannonballs at guards with his bare arms.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Gigantic arms and shoulders, powder-blackened fair skin, cropped white-blond hair, short thick beard, pale blue eyes, burn scar on one cheek.",
+  "expression": "straining, eager glower",
+  "clothes": "Mustard gunner's jacket with sleeves torn off, open over a bare chest, leather sling loaded with cannonballs, dark grey breeches, heavy boots.",
+  "weapon": "iron cannonballs, one in each hand",
+  "colours": [
+   "mustard",
+   "iron grey",
+   "brown"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "Road ambusher who tangles a guard in her net, then throws javelins into him.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "athletic",
+  "look": "Tan human skin with green leaf-paint stripes, lynx ears with black tufts, short bobbed tail, shaggy sandy hair, yellow-green eyes.",
+  "expression": "crouched, pouncing glare",
+  "clothes": "Leaf-dyed forest green bandeau, net worn as a sash with iron weights, short tan hide skirt, laced leggings, bare toes.",
+  "weapon": "weighted net and iron-tipped javelins",
+  "colours": [
+   "forest green",
+   "tan",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "Huge gang chief who hurls axe after axe from a rack on his back.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "bara",
+  "look": "Massive furry beast man with a wolf's head, iron-grey fur, white scarred muzzle, one blind milky eye, one orange eye, bushy tail.",
+  "expression": "snarling, ears flattened",
+  "clothes": "Thick leather harness holding a wooden rack of axes on the back, ragged dark red half-cape, brown hide trousers, iron belt buckle.",
+  "weapon": "many iron throwing axes",
+  "colours": [
+   "dark red",
+   "iron grey",
+   "brown"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "Infamous tournament robber who hurls short gilded boar spears stolen from royal hunts.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Tall and long-armed, golden skin, wavy golden-blonde hair to the waist, proud straight nose, cornflower-blue eyes, red stripe painted on each cheek.",
+  "expression": "victorious, chin high",
+  "clothes": "One gold and one white tourney pauldron, dark red and white checkered cloth wrapped over chest and hips, bare midriff, leather back quiver, gilded greaves.",
+  "weapon": "short gilded boar spears with broad steel heads",
+  "colours": [
+   "gold",
+   "dark red",
+   "white"
+  ]
+ },
+ {
+  "id": "alchemist-normal-a",
+  "who": "Back-room poisoner who lobs corked bottles that burst into blistering green slop.",
+  "member": "hedge wizards",
+  "sex": "man",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Sallow handsome face, limp black hair to the chin, dark-ringed hazel eyes, green-stained fingertips, slim smooth chest and arms.",
+  "expression": "thin, spiteful sneer",
+  "clothes": "Stained brown leather apron over a bare chest, cream breeches splashed green, long leather gloves tucked in the belt, bottle-lined strap.",
+  "weapon": "corked bottles of bubbling green poison",
+  "colours": [
+   "sickly green",
+   "brown",
+   "cream"
+  ]
+ },
+ {
+  "id": "alchemist-normal-b",
+  "who": "Woodland still-keeper who throws flaming jugs of her own raw spirits.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Pink-cheeked round face, thick ginger hair in a crown braid, singed eyebrows, sky-blue eyes, dimpled chin, freckled shoulders.",
+  "expression": "tipsy, reckless glee",
+  "clothes": "Cream shirt tied up under the bust, short forest green skirt with patches, leather braces, copper cup on the belt, unlaced boots.",
+  "weapon": "clay spirit jugs with burning rags",
+  "colours": [
+   "cream",
+   "copper",
+   "forest green"
+  ]
+ },
+ {
+  "id": "alchemist-elite-a",
+  "who": "Gunpowder thief who bites fuses alight and tosses small black-powder kegs.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "hunk",
+  "look": "Muscular, burnt-orange scales with a dragon's head, soot-black snout, two matching short straight dragon horns, ember-orange eyes, smoke curling from nostrils.",
+  "expression": "manic, fuse in teeth",
+  "clothes": "Scorched black vest open over a scaled chest, brown leather straps holding small kegs, baggy brown trousers with burn holes, bare clawed feet.",
+  "weapon": "small black-powder kegs with lit fuses",
+  "colours": [
+   "black",
+   "orange",
+   "brown"
+  ]
+ },
+ {
+  "id": "alchemist-elite-b",
+  "who": "Travelling quack who throws bottles of fizzing miracle tonic that eats through armour.",
+  "member": "hedge wizards",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "voluptuous",
+  "look": "Creamy smooth skin, dark brown hair in one thick rolled bun, bright black eyes, plum-painted lips, mole beneath the left eye.",
+  "expression": "bright, brazen sales patter",
+  "clothes": "Plum tailcoat with mustard stripes worn open, low mustard corset, short black breeches, garters, chest straps full of labelled bottles, tilted tall hat.",
+  "weapon": "labelled glass bottles of fizzing yellow tonic",
+  "colours": [
+   "plum",
+   "mustard",
+   "black"
+  ]
+ },
+ {
+  "id": "alchemist-boss-a",
+  "who": "Master poisoner of noble feasts who flings deadly venoms from silver wine cups.",
+  "member": "hedge wizards",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "mature",
+  "look": "Elegant lined face, deep bronze skin, slicked black hair with silver temples, pointed silver-streaked beard, venom-green eyes, trim hairy chest.",
+  "expression": "courteous, coldly expectant stare",
+  "clothes": "Burgundy velvet banquet coat with silver embroidery over a bare chest, tight black breeches, silver rings on every finger, buckled shoes.",
+  "weapon": "silver wine cups brimming with green venom",
+  "colours": [
+   "burgundy",
+   "silver",
+   "poison green"
+  ]
+ },
+ {
+  "id": "alchemist-boss-b",
+  "who": "Brewer queen of the outlaw camp who ladles scalding brew from a dragged cauldron.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "orc",
+  "body": "thick",
+  "look": "Large, warm brown-green skin shiny with steam, curly dark hair under a copper band, copper-capped tusks, honey-amber eyes, mighty arms.",
+  "expression": "bossy, bellowing laugh",
+  "clothes": "Wet brown leather corset, amber-stained skirts rolled up to the thighs, belt hung with copper ladles, thick leather mitts, wooden-soled boots.",
+  "weapon": "long copper ladle and steaming cauldron on chain",
+  "colours": [
+   "copper",
+   "brown",
+   "amber"
+  ]
+ },
+ {
+  "id": "hexer-normal-a",
+  "who": "A crooked charm-seller who rattles strings of bones and bent nails to weaken sword arms.",
+  "member": "hedge wizards",
+  "sex": "man",
+  "people": "Western human",
+  "body": "lean",
+  "look": "Narrow handsome face, pale freckled skin, greasy chestnut hair to the jaw, hazel eyes, one gold tooth, wiry bare torso.",
+  "expression": "sly sideways squint",
+  "clothes": "Long open brown coat hung all over with charms, no shirt, patched dark red and brown hose, worn ankle boots.",
+  "weapon": "rattling strings of bones and bent nails",
+  "colours": [
+   "brown",
+   "bone",
+   "dark red"
+  ]
+ },
+ {
+  "id": "hexer-normal-b",
+  "who": "A catfolk fortune-teller who turns a bad card and makes a fighter stumble.",
+  "member": "hedge wizards",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "Human olive skin, calico cat ears and tail, thick black curls, amber slit-pupilled eyes, heavy violet eye paint, beauty mark by the lips.",
+  "expression": "mock-sorrowful pout",
+  "clothes": "Fringed violet shawl slipping off the shoulders, gold coin bra, layered cream and violet skirt slit to the hip, bare feet.",
+  "weapon": "a deck of worn, glowing fortune cards",
+  "colours": [
+   "violet",
+   "gold",
+   "cream"
+  ]
+ },
+ {
+  "id": "hexer-elite-a",
+  "who": "Exiled elf who puffs numbing blue powder through a hollow reed until guards' limbs drag.",
+  "member": "outcasts",
+  "sex": "man",
+  "people": "elf",
+  "body": "slender",
+  "look": "Fine sharp face, pointed ears, light brown skin, short tousled white hair, pale grey eyes, blue powder stains on lips and fingers.",
+  "expression": "cheeks drawn, eyes cold",
+  "clothes": "Short ragged brown hooded cape, bare smooth chest crossed by a strap of powder pouches, tight grey-green hose, soft ankle boots.",
+  "weapon": "long hollow reed and glowing blue powder",
+  "colours": [
+   "grey-green",
+   "brown",
+   "powder blue"
+  ]
+ },
+ {
+  "id": "hexer-elite-b",
+  "who": "Mirror thief who traps a fighter's reflection in stolen silver, leaving the body slow and weak.",
+  "member": "hedge wizards",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "voluptuous",
+  "look": "Deep brown skin, round beautiful face, black hair in a full soft cloud, dark eyes lit by the mirror, berry-painted lips.",
+  "expression": "vain, taunting pout",
+  "clothes": "Stolen teal velvet gown cut low and hacked short at mid-thigh, mismatched long gloves in cream and brown, silver choker, muddy riding boots.",
+  "weapon": "ornate silver hand mirror glowing pale teal",
+  "colours": [
+   "teal",
+   "silver",
+   "cream"
+  ]
+ },
+ {
+  "id": "hexer-boss-a",
+  "who": "A hanged wizard who chokes his foes by tightening the severed noose around his own neck.",
+  "member": "hedge wizards",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Strong-jawed face, deathly pale skin, dark rope burn around the throat, wild black hair, bloodshot eyes with glowing pale blue irises.",
+  "expression": "wide-eyed, bared teeth",
+  "clothes": "Cut hemp noose around the neck, open black coat with torn sleeves over a bare chest, ragged black breeches, bare feet.",
+  "weapon": "his own noose, trailing pale blue ghostly ropes",
+  "colours": [
+   "black",
+   "hemp",
+   "pale blue"
+  ]
+ },
+ {
+  "id": "hexer-boss-b",
+  "who": "Beggar queen whose empty alms bowl drags the strength out of everyone she holds it to.",
+  "member": "hedge wizards",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "curvy",
+  "look": "Smooth oval face, light skin with a smudge of dirt on one cheek, very long loose black hair, narrow black eyes, dark red lips.",
+  "expression": "mock-pitiful, cruel eyes",
+  "clothes": "Crown of bent brass spoons, trailing gown of grey rags and dark red velvet patches, low neckline, slit to the hip, bare feet.",
+  "weapon": "battered brass alms bowl swirling with grey light",
+  "colours": [
+   "rag grey",
+   "dark red",
+   "brass"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "Forest charcoal-burner who flings shovelfuls of enchanted coals that burst over the whole squad.",
+  "member": "hedge wizards",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Dark bronze skin streaked with soot, short tight black curls dusted with ash, broad jaw, brown eyes reddened by smoke, thick forearms.",
+  "expression": "squinting, teeth clenched",
+  "clothes": "Scorched brown leather shoulder cape over a bare chest, cream neckcloth, coal basket on the back, patched dark trousers, thick wooden-soled boots.",
+  "weapon": "long iron shovel heaped with glowing coals",
+  "colours": [
+   "soot black",
+   "ember orange",
+   "brown"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "A firework maker who showers everyone with enchanted squibs and screaming sparks.",
+  "member": "hedge wizards",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Pert heart-shaped face, golden skin, black hair in two short messy buns with singed ends, bright brown eyes, powder smudge across the nose.",
+  "expression": "gleeful, tongue between teeth",
+  "clothes": "Singed scarlet short jacket worn open, yellow chest wrap, short brown trousers, a quiver of paper rockets on the back.",
+  "weapon": "handfuls of lit, sparking paper rockets",
+  "colours": [
+   "scarlet",
+   "yellow",
+   "brown"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "Church robber who hammers a stolen enchanted bell, battering everyone with waves of sound.",
+  "member": "hedge wizards",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bear",
+  "look": "Huge and hairy, ruddy skin, bald crown with long brown side hair, bushy brown beard, wax-plugged ears, pale green eyes.",
+  "expression": "bellowing, brow furrowed",
+  "clothes": "Stolen dark red altar cloth worn as a cape, bare hairy chest under thick rope harness, wide brown belt, cream trousers, heavy boots.",
+  "weapon": "great bronze bell on ropes and iron hammer",
+  "colours": [
+   "bronze",
+   "dark red",
+   "brown"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "A wolfkin wind-caller who whips up howling gales full of stinging grit.",
+  "member": "hedge wizards",
+  "sex": "woman",
+  "people": "wolfkin",
+  "body": "athletic",
+  "look": "Tanned human skin, grey wolf ears and bushy tail, long silver-grey hair blowing sideways, ice-blue eyes, wind-chapped cheeks, toned stomach.",
+  "expression": "howling, head thrown back",
+  "clothes": "Long slate-blue and cream scarves streaming in the wind, brown leather halter, low belt, cream wrapped leggings, light boots.",
+  "weapon": "a carved wind whistle and swirling grit",
+  "colours": [
+   "slate blue",
+   "cream",
+   "brown"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "Robber baron and wizard whose hoard of stolen coins whirls up into a cutting golden storm.",
+  "member": "hedge wizards",
+  "sex": "man",
+  "people": "Western human",
+  "body": "mature",
+  "look": "Proud hawk-nosed face, swept-back iron-grey hair, trimmed black-and-grey beard, eyes glowing gold, firm chest marked by many tiny cuts.",
+  "expression": "haughty, possessive glare",
+  "clothes": "Threadbare forest green brocade coat with a black fur collar, open over a bare chest, heavy gold rings, black breeches, tall boots.",
+  "weapon": "whirling storm of sharp gold coins",
+  "colours": [
+   "gold",
+   "forest green",
+   "black"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "A dragonkin arsonist who burns whole villages with one sweep of her iron lantern.",
+  "member": "hedge wizards",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "voluptuous",
+  "look": "Warm brown human skin, black dragon horns, thick red-scaled tail, long black hair glowing ember-orange at the tips, burning orange eyes.",
+  "expression": "rapt, smouldering glare",
+  "clothes": "Low-cut ember-red dress with charred, smouldering ragged hem cut high in front, broad black iron belt, bare legs, black anklets.",
+  "weapon": "a great iron lantern on a chain",
+  "colours": [
+   "ember red",
+   "black",
+   "orange"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "who": "A catfolk house thief whose court wand spits one bright bolt at a time.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Furry cat man with a sleek grey tabby cat's head, white throat and belly, big yellow eyes, one notched ear, striped tail.",
+  "expression": "startled, ears pricked",
+  "clothes": "Royal blue wizard's coat with silver stars, far too big and falling open, bare furred chest, tight brown leather shorts.",
+  "weapon": "a slim silver court wand",
+  "colours": [
+   "royal blue",
+   "brown",
+   "silver"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "who": "A fire-trickster who gathers a torch flame in her palm and hurls one fat fireball.",
+  "member": "hedge wizards",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Rosy fair skin, round dimpled face, bouncy strawberry-blonde curls, one half-singed eyebrow, bright green eyes, freckled chest.",
+  "expression": "cocky, chin lifted",
+  "clothes": "Singed cream blouse pushed off both shoulders, dark red laced corset, short brown skirt, one thick leather glove, scuffed boots.",
+  "weapon": "a torch and a fat fireball",
+  "colours": [
+   "cream",
+   "dark red",
+   "flame orange"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "who": "Horse thief who spins a lucky horseshoe white-hot around his finger and hurls it like a comet.",
+  "member": "hedge wizards",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Chiselled wind-tanned face, black hair shaved at the sides with a long plait behind, dark eyes reflecting white light, short chin beard.",
+  "expression": "jaw clenched, eyes locked",
+  "clothes": "Sheepskin-edged brown leather vest open over a bare chest, bridle straps slung across the shoulder, dark red sash, loose trousers, riding boots.",
+  "weapon": "spinning white-hot iron horseshoe trailing pale fire",
+  "colours": [
+   "brown",
+   "dark red",
+   "white-hot yellow"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "who": "An elf mage who grows one long thorn of green light and drives it home.",
+  "member": "outcasts",
+  "sex": "woman",
+  "people": "elf",
+  "body": "slender",
+  "look": "Delicate ivory face, pointed ears, tangled honey-brown hair with twigs caught in it, leaf-green eyes, fine scratches over bare shoulders.",
+  "expression": "silent, wounded glare",
+  "clothes": "Torn leaf-green shift with one strap gone and a ragged thigh-high hem, bark bracers tied with ivory ribbon, bare feet.",
+  "weapon": "a spear-long thorn of green light",
+  "colours": [
+   "leaf green",
+   "ivory",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "who": "A giant robber who fires a bundle of wizards' staves as one huge beam.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Towering, massively muscled, ruddy skin, blond mohawk, thick braided blond moustache, broken nose, blue eyes, purple burn marks up both forearms.",
+  "expression": "booming, greedy roar",
+  "clothes": "Sleeveless patchwork of purple and gold wizard robes, open at the chest, iron chains across the torso, heavy fur-topped boots.",
+  "weapon": "many wizard staves chained into one bundle",
+  "colours": [
+   "purple",
+   "iron grey",
+   "gold"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "who": "A coach-robbing sorceress who melts armour with a sunbeam from her great burning-glass.",
+  "member": "hedge wizards",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Sun-kissed skin, long platinum-blonde waves, golden eyes shaded by the hat brim, high cheekbones, small sun tattoo on the breastbone.",
+  "expression": "serene, merciless gaze",
+  "clothes": "Wide white hat with a yellow plume, white riding coat worn open, low brass-buttoned bodice, tight white breeches, tall boots.",
+  "weapon": "a great brass-framed burning-glass on a pole",
+  "colours": [
+   "white",
+   "brass",
+   "sun yellow"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-a",
+  "who": "A crooked blacksmith who charms his short sword red-hot and wades in.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Western human",
+  "body": "musclegut",
+  "look": "Thick arms, heavy round belly, sweaty flushed skin with spark burns, bald crown, bushy black mutton chops, small brown eyes.",
+  "expression": "gritted teeth, sweating",
+  "clothes": "Scorched brown leather smith's apron over a bare back, thick iron-grey gauntlet gloves, rough brown breeches, iron-capped boots.",
+  "weapon": "a short, broad sword glowing red-hot",
+  "colours": [
+   "glowing red",
+   "brown",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-b",
+  "who": "An orc river smuggler who slashes with a cutlass sheathed in rushing water.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "orc",
+  "body": "athletic",
+  "look": "Wet sage-green skin, short lower tusks, dripping dark hair cropped on one side, river-blue eyes, blue wave tattoo around the thigh.",
+  "expression": "bold, snarling grin",
+  "clothes": "Soaked cream shirt knotted high under the chest, short brown canvas shorts, rope belt, bare feet, blue bead anklet.",
+  "weapon": "a cutlass wrapped in rushing water",
+  "colours": [
+   "river blue",
+   "cream",
+   "brown"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-a",
+  "who": "An elf black knight for hire whose narrow blade crackles with blue lightning.",
+  "member": "hedge knights",
+  "sex": "man",
+  "people": "elf",
+  "body": "lean",
+  "look": "Gaunt elegant face, pointed ears, moon-pale skin, straight jet-black hair to the shoulders, electric blue eyes, thin scar across the lips.",
+  "expression": "bored, deadly calm",
+  "clothes": "Slim black half-armour on the arms, shoulders and chest, silver edging, torn blue sash, tight black hose, plated boots.",
+  "weapon": "a narrow longsword crackling with blue lightning",
+  "colours": [
+   "black",
+   "electric blue",
+   "silver"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-b",
+  "who": "Catfolk rooftop thief whose hooked sword trails a shrieking wind that cuts like steel.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "Fair human skin, smoke-grey cat ears and long grey tail, windblown short silver hair, copper slit-pupilled eyes, chimney soot on one cheek.",
+  "expression": "sharp, sidelong challenge",
+  "clothes": "Dusty grey hood and short flying cape, brown leather bustier, grey shorts with a coiled rope on the hip, thigh-high soft leather boots.",
+  "weapon": "short hooked sword wrapped in whistling pale wind",
+  "colours": [
+   "dust grey",
+   "brown",
+   "pale sky"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-a",
+  "who": "A wolfkin black knight whose greatsword burns with cold green fire.",
+  "member": "hedge knights",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "hunk",
+  "look": "Tall furry wolf man with a black-furred wolf's head, grey muzzle, glowing ghost-green eyes, torn ear, broad chest with a white scar.",
+  "expression": "low growl, fangs showing",
+  "clothes": "Broken black plate on the shoulders, arms and legs, bare furred chest, iron-grey belt, long tattered black cape.",
+  "weapon": "a black greatsword burning with green fire",
+  "colours": [
+   "black",
+   "ghost green",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "who": "Fallen lady knight whose broken sword grows a huge jagged blade of stone.",
+  "member": "hedge knights",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "athletic",
+  "look": "Tall, deep brown skin, black hair in tight rows ending in a long braid, light brown eyes, stone-grey cracks marking her sword arm.",
+  "expression": "stern, immovable stare",
+  "clothes": "Blackened pauldrons and plated gauntlets, black leather halter, bare midriff, torn ochre surcoat worn as a hip cloth, black greaves over bare thighs.",
+  "weapon": "broken sword hilt with giant jagged stone blade",
+  "colours": [
+   "black",
+   "stone grey",
+   "ochre"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "A camp tooth-puller who slaps glowing salve on robbers and shoves them back in.",
+  "member": "hedge wizards",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bear",
+  "look": "Big hairy-armed man, broad ruddy face, full auburn beard, thinning auburn hair, tired blue eyes, a string of teeth round his neck.",
+  "expression": "gruff, impatient frown",
+  "clothes": "Bloodstained cream apron over a dark red shirt open at the chest with rolled sleeves, tool belt, brown breeches.",
+  "weapon": "iron tooth pliers and glowing golden salve",
+  "colours": [
+   "cream",
+   "dark red",
+   "soft gold"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "Camp seamstress who mends torn robbers and hardens their coats with glowing enchanted thread.",
+  "member": "hedge wizards",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "curvy",
+  "look": "Peachy human skin, two small matching turquoise dragon horns, turquoise-scaled tail, wavy brown bob, golden eyes, scales on the shoulders.",
+  "expression": "brisk, pins between lips",
+  "clothes": "Short halter dress patched from dark red, cream and green scraps, brown leather belt with shears and thread spools, bare legs, laced ankle boots.",
+  "weapon": "long bone needle trailing glowing turquoise thread",
+  "colours": [
+   "dark red",
+   "cream",
+   "turquoise"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "A crooked priest who swings his smoking censer and blesses robbers' blades.",
+  "member": "outcasts",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Dark brown skin, handsome square face, close-cropped black hair, neat stubble, warm brown eyes, gold ring in one eyebrow, sculpted chest.",
+  "expression": "false, solemn piety",
+  "clothes": "Black cassock ripped open to the navel, cream stole with gold thread hanging loose, bulging coin purse, black boots.",
+  "weapon": "a gold censer trailing glowing smoke",
+  "colours": [
+   "black",
+   "cream",
+   "gold"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "A gang tattooist whose inked wards light up and harden her comrades' skin.",
+  "member": "hedge wizards",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Pale skin with glowing blue tattoos over the back, arms and thighs, blunt-fringed blue-black hair, dark eyes, silver lip ring.",
+  "expression": "cool, concentrated stare",
+  "clothes": "Backless brown leather vest tied at the neck, short cream skirt, needle roll strapped to the thigh, laced sandals.",
+  "weapon": "long tattoo needles dripping glowing blue ink",
+  "colours": [
+   "ink blue",
+   "brown",
+   "cream"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "An elf outlaw prince who hides his band behind walls of golden light.",
+  "member": "outcasts",
+  "sex": "man",
+  "people": "elf",
+  "body": "hunk",
+  "look": "Noble square-jawed face, pointed ears, golden skin, long wavy golden-blond hair, bright amber eyes, broad smooth chest, old arrow scar.",
+  "expression": "proud, defiant stare",
+  "clothes": "Cracked pale gold circlet, open forest green mantle lined in cream, brown leather kilt, gold arm ring, tall soft boots.",
+  "weapon": "a raised hand casting golden light walls",
+  "colours": [
+   "forest green",
+   "pale gold",
+   "cream"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "A bandit matriarch who mends and shields her whole gang with warm hearth-light.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "thick",
+  "look": "Mature, handsome full face, rich brown skin, heavy black braid streaked with grey, amber eyes, crow's feet, big gold hoop earrings.",
+  "expression": "stern, daring you",
+  "clothes": "Patchwork amber and brown shawl, low-cut dark red gown hitched up over one thigh, wide belt with a great key ring.",
+  "weapon": "an iron fire-pot glowing with hearth-light",
+  "colours": [
+   "dark red",
+   "amber",
+   "brown"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "Orc trapper-shaman who throws cursed wire snares that tighten and burn around foes.",
+  "member": "outcasts",
+  "sex": "man",
+  "people": "orc",
+  "body": "hunk",
+  "look": "Grey-green skin, strong lower tusks, black dreadlocks tied back with wire, deep-set yellow eyes, ring-shaped scars around both forearms.",
+  "expression": "muttering, eyes fixed",
+  "clothes": "Brown hide loincloth, mangy fox pelt over one shoulder, coils of copper snare wire hung with small bones across a bare chest, hide foot wraps.",
+  "weapon": "copper wire snares glowing red-hot",
+  "colours": [
+   "brown",
+   "copper",
+   "fox red"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "A hedge witch who sticks hot pins in straw dolls and makes victims burn.",
+  "member": "hedge wizards",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Pointed pretty face, milky skin, long messy straw-blonde hair, wide green eyes ringed with dark shadow, dirt-smudged knees.",
+  "expression": "spiteful, crooked smirk",
+  "clothes": "Crooked black pointed hat, ragged forest green dress with a torn short hem and loose neckline, straw belt, bare legs, clogs.",
+  "weapon": "a straw doll and red-hot pins",
+  "colours": [
+   "forest green",
+   "straw",
+   "black"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "A catfolk grave robber who flicks cursed burial coins that stick and brand the skin.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "lean",
+  "look": "Furry cat man with a bony black cat's head, one milky eye and one yellow eye, white whiskers, ragged tail, visible ribs.",
+  "expression": "unblinking, hungry stare",
+  "clothes": "Long black funeral coat stained with grave dirt, no shirt, brown shovel strap across the chest, narrow brown trousers.",
+  "weapon": "tarnished silver burial coins, shovel on back",
+  "colours": [
+   "grave brown",
+   "tarnished silver",
+   "black"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "A wolfkin bog witch who lights black candles that set slow curses smouldering.",
+  "member": "outcasts",
+  "sex": "woman",
+  "people": "wolfkin",
+  "body": "thick",
+  "look": "Light brown human skin damp with mist, dark brown wolf ears and tail, long wet umber hair, yellow eyes, black wax on fingers.",
+  "expression": "brooding, lips parted",
+  "clothes": "Damp moss-green shawl knotted over the chest, short bog-green reed skirt, belt hung with black candles, bare muddy feet.",
+  "weapon": "lit black candles with yellow flames",
+  "colours": [
+   "bog green",
+   "black",
+   "wax yellow"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "Outlaw warlock who draws foes on wanted posters, then burns the paper and them with it.",
+  "member": "hedge wizards",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "bara",
+  "look": "Colossal, dark umber skin, shaved head, thick black beard with ember-lit tips, glowing orange eyes, charcoal-black fingers.",
+  "expression": "grim, smouldering menace",
+  "clothes": "Wide-brimmed black hat, long black coat pasted all over with torn wanted posters, bare chest, broad brown belt, black trousers, heavy boots.",
+  "weapon": "burning wanted poster and a thick charcoal stick",
+  "colours": [
+   "black",
+   "parchment",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "An elf crossroads witch who nails foes' shadows down and burns them where they stand.",
+  "member": "outcasts",
+  "sex": "woman",
+  "people": "elf",
+  "body": "voluptuous",
+  "look": "Striking pale face, pointed ears, floor-length straight raven hair, glowing violet eyes, black lips, black veins creeping up both hands.",
+  "expression": "hushed, hollow-eyed stare",
+  "clothes": "Clinging black gown cut low in front and slit to the hip, violet lining, necklace of rusty coffin nails, bare feet.",
+  "weapon": "rusty coffin nails and an iron hammer",
+  "colours": [
+   "black",
+   "violet",
+   "rust"
+  ]
+ },
+ {
+  "id": "animal-master-normal-a",
+  "who": "A swineherd robber who drives a scarred, tusked boar into travellers.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Western human",
+  "body": "musclegut",
+  "look": "Sunburnt broad face, stubbled double chin, shaggy sandy hair, squinting blue eyes, gap in the front teeth, meaty arms, hairy belly.",
+  "expression": "hollering, red-faced",
+  "clothes": "Frayed straw hat, muddy cream smock hanging open, rope belt, brown knee breeches, bare mud-caked feet.",
+  "weapon": "a scarred, tusked boar and droving stick",
+  "colours": [
+   "mud brown",
+   "cream",
+   "straw"
+  ]
+ },
+ {
+  "id": "animal-master-normal-b",
+  "who": "Catfolk pickpocket whose trained ferrets dart up sleeves and bite fingers, throats and ears.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Fair human skin, black cat ears and tail, choppy short black hair with a dark red streak, orange eyes, sharp little chin.",
+  "expression": "sly, fingers snapping",
+  "clothes": "Oversized brown coat with many bulging pockets slipping off bare shoulders, dark red bandeau, bare midriff, short black shorts, striped stockings, ankle boots.",
+  "weapon": "three sharp-toothed cream ferrets",
+  "colours": [
+   "brown",
+   "dark red",
+   "cream"
+  ]
+ },
+ {
+  "id": "animal-master-elite-a",
+  "who": "A runaway showman whose dancing bear fights for him on a long chain.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bear",
+  "look": "Burly, thick-furred chest and arms, huge waxed brown moustache, slicked centre-parted hair, grey eyes, claw scars across one shoulder.",
+  "expression": "grand, theatrical shout",
+  "clothes": "Faded dark red showman's waistcoat with tarnished gold braid, bare arms, striped sash, brown trousers tucked into high boots.",
+  "weapon": "a great brown bear on a chain",
+  "colours": [
+   "dark red",
+   "brown",
+   "tarnished gold"
+  ]
+ },
+ {
+  "id": "animal-master-elite-b",
+  "who": "A snake smuggler who sends a giant python to coil around her victims.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Glowing copper-brown skin, long thin black braids with brass rings, heavy-lidded olive eyes, green paint on the eyelids, two-dot bite scar.",
+  "expression": "drowsy, dangerous calm",
+  "clothes": "Sand-coloured wrap top tied between the breasts, low olive skirt open at one side, snakeskin belt, brass serpent armlets.",
+  "weapon": "a giant olive python around her shoulders",
+  "colours": [
+   "sand",
+   "olive",
+   "brass"
+  ]
+ },
+ {
+  "id": "animal-master-boss-a",
+  "who": "A dragonkin menagerie robber who cracks his whip beside a great maned lion.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "hunk",
+  "look": "Tall scaled man with a bronze-scaled dragon's head, matching swept-back dragon horns, gold eyes, cream belly scales, thick muscular tail.",
+  "expression": "commanding, jaws half open",
+  "clothes": "Long brown leather coat with forest green lining, no shirt, gold-buckled belt, fitted brown trousers, golden cage key on a cord.",
+  "weapon": "a great maned lion and long whip",
+  "colours": [
+   "brown",
+   "gold",
+   "forest green"
+  ]
+ },
+ {
+  "id": "animal-master-boss-b",
+  "who": "Cattle-rustler queen who fights beside an enormous black bull with iron-capped horns.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Tanned skin, long windblown dark brown hair, fierce blue eyes, straight nose, a hoof-shaped scar on one hip, strong bare thighs.",
+  "expression": "wild, challenging glare",
+  "clothes": "Black-and-white cowhide vest laced low over the chest, bare midriff, dark red cloth wrapped at the hips, brown leather leg guards, spurless boots.",
+  "weapon": "enormous iron-horned black bull and long goad",
+  "colours": [
+   "black",
+   "dark red",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "monk-normal-a",
+  "who": "A bare-knuckle prizefighter who robs travellers with fast fists and shrugs off cuts.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Rugged bruised face, crooked nose, short dark brown hair, curled moustache, blue eyes, one swollen eyebrow, heavily muscled bare torso.",
+  "expression": "cocky, beckoning sneer",
+  "clothes": "Cream hand wraps spotted with blood, high-waisted brown breeches, wide dark red sash, flat laced boots, no shirt.",
+  "weapon": "wrapped bare fists",
+  "colours": [
+   "dark red",
+   "cream",
+   "brown"
+  ]
+ },
+ {
+  "id": "monk-normal-b",
+  "who": "A runaway temple nun who kicks in quick flurries and breathes her wounds closed.",
+  "member": "outcasts",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "athletic",
+  "look": "Clean fine-boned face, warm beige skin, black hair shorn to soft fuzz, calm brown eyes, six small dots on the brow, strong legs.",
+  "expression": "focused, slow exhale",
+  "clothes": "Torn saffron robe hanging from one shoulder and slit to the hip, cream chest bindings, brown prayer beads, bare feet.",
+  "weapon": "bare feet and quick kicks",
+  "colours": [
+   "saffron",
+   "brown",
+   "cream"
+  ]
+ },
+ {
+  "id": "monk-elite-a",
+  "who": "Pickpocket who slips behind guards, chops their throats bare-handed and swigs stolen brandy to recover.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "lean",
+  "look": "Wiry, light brown skin, long-fingered hands, wavy black hair tied in a dark cloth, hooked nose, quick black eyes, gold front tooth.",
+  "expression": "innocent look, raised brows",
+  "clothes": "Forest green waistcoat open over a bare chest, stolen pocket watches dangling on gold chains, silver brandy flask, snug brown breeches, thin-soled shoes.",
+  "weapon": "quick, open bare hands",
+  "colours": [
+   "forest green",
+   "brown",
+   "gold"
+  ]
+ },
+ {
+  "id": "monk-elite-b",
+  "who": "A smugglers' den bouncer who fights with elbows, knees and a vicious headbutt.",
+  "member": "outlaws",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "voluptuous",
+  "look": "Tall and strong, pink-cheeked fair skin, thick dirty-blonde side braid, green eyes, bruised forehead, small scar through the upper lip.",
+  "expression": "flat, unimpressed stare",
+  "clothes": "Straining cream shirt with sleeves rolled and buttons open, brown leather underbust corset, tight forest green breeches, heavy boots.",
+  "weapon": "elbows, knees and forehead",
+  "colours": [
+   "cream",
+   "brown",
+   "forest green"
+  ]
+ },
+ {
+  "id": "monk-boss-a",
+  "who": "Huge escaped galley convict who beats armoured knights down with his bare fists and manacled forearms.",
+  "member": "outlaws",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "Mountainous rower's shoulders, sun-leathered skin, cropped grey hair, thick salt-and-pepper beard, sea-blue eyes, prisoner number tattooed across the chest.",
+  "expression": "calm, crushing stare",
+  "clothes": "Broken iron manacles on both wrists, ragged cream sailcloth breeches cut at the knee, faded dark red sash, bare chest and feet.",
+  "weapon": "bare fists and iron-cuffed forearms",
+  "colours": [
+   "iron grey",
+   "cream",
+   "dark red"
+  ]
+ },
+ {
+  "id": "monk-boss-b",
+  "who": "A wolfkin knight-robber who rips shields apart with clawed hands and licks her wounds closed.",
+  "member": "outcasts",
+  "sex": "woman",
+  "people": "wolfkin",
+  "body": "curvy",
+  "look": "Dark brown human skin, snow-white wolf ears and bushy tail, long wild white hair, pale amber eyes, three claw scars across her stomach.",
+  "expression": "lips curled, fangs bared",
+  "clothes": "Stolen steel gorget, low brown leather halter, hip skirt of torn blue and white knights' banners open at both sides, fur-topped boots.",
+  "weapon": "bare hands with long black claws",
+  "colours": [
+   "white",
+   "heraldic blue",
+   "brown"
+  ]
+ }
+]

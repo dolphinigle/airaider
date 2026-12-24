@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Berserker",
+   "soft, playful jelly has no rage and no armour to shed"
+  ],
+  "Ranged": [
+   "Sniper",
+   "slimes spit and lob; patient long-range aiming does not suit them"
+  ],
+  "Magic": [
+   "Single Target Wizard",
+   "slime magic splashes, clings and spreads, never one clean bolt"
+  ],
+  "Spirit": [
+   "Animal Master",
+   "slimes swallow animals; their helpers are slimelings, covered by Summoner"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Broad lime blob holding a swallowed oak door upright in its front as a shield",
+   "wears": "nothing but the oak door inside it",
+   "colours": [
+    "lime",
+    "oak brown",
+    "dark green"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "thick",
+   "enemy": "Sturdy teal slime woman who blocks with a cauldron lid and shoves foes back",
+   "wears": "teal slime apron-dress, swallowed iron cooking pot helmet",
+   "colours": [
+    "teal",
+    "iron grey",
+    "pale aqua"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "slime-ridden hosts",
+   "sex": "man",
+   "people": "slime-ridden armour",
+   "body": "",
+   "enemy": "Dead knight's plate armour filled with violet slime, holding the line behind a greatshield",
+   "wears": "dented full plate oozing at every joint",
+   "colours": [
+    "violet",
+    "steel grey",
+    "black"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "bara",
+   "enemy": "Massive amber slime man who hardens both forearms into resin shields and crushes attackers between",
+   "wears": "low amber slime loincloth, hardened resin shoulders",
+   "colours": [
+    "amber",
+    "dark honey",
+    "gold"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Colossal teal moat ooze carrying a ruined gatehouse like a snail shell, withdrawing inside to block",
+   "wears": "crumbling twin-towered stone gatehouse on its back, trailing waterweed",
+   "colours": [
+    "teal",
+    "mossy stone grey",
+    "deep blue"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "voluptuous",
+   "enemy": "Rose slime giantess whose vast wobbling skirt shelters slimelings and swallows every blow",
+   "wears": "strapless rose slime ballgown with enormous skirt",
+   "colours": [
+    "rose",
+    "crimson",
+    "pale pink"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Tall teal blob that stretches upward and slams down the anvil it has swallowed",
+   "wears": "nothing but the anvil inside it",
+   "colours": [
+    "teal",
+    "black iron",
+    "aqua"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "bear",
+   "enemy": "Big-bellied amber slime man who swells his fists into huge mauls and pounds slowly",
+   "wears": "swallowed leather belt, amber slime trunks",
+   "colours": [
+    "amber",
+    "brown",
+    "orange"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Long violet ooze that swings a swallowed church bell at the end of its tail",
+   "wears": "nothing but the bronze bell inside it",
+   "colours": [
+    "violet",
+    "bronze",
+    "dark purple"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "thick",
+   "enemy": "Powerful lime slime woman from a shipwreck, heaving a ship's anchor in overhead swings",
+   "wears": "lime slime bandeau, sailcloth wrap, rope belt",
+   "colours": [
+    "lime",
+    "rust",
+    "canvas white"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "slime-ridden hosts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Giant dead cave bear filled with amber slime, mauling with dripping, overlong jelly claws",
+   "wears": "torn bear hide split by slime",
+   "colours": [
+    "dark brown",
+    "amber",
+    "bone white"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "hunk",
+   "enemy": "Towering rose slime man from a ruined temple, swinging a marble column like a club",
+   "wears": "short rose slime toga, swallowed gold armbands",
+   "colours": [
+    "rose",
+    "marble white",
+    "gold"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Thin violet drip that drops from ceilings and stabs with sudden needle spines",
+   "wears": "nothing but its own jelly",
+   "colours": [
+    "violet",
+    "indigo",
+    "pale lilac"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "slender",
+   "enemy": "Quick teal slime woman who pours under doors and stabs with two swallowed stilettos",
+   "wears": "clinging backless teal slime leotard",
+   "colours": [
+    "teal",
+    "silver",
+    "midnight blue"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "lean",
+   "enemy": "Nearly clear slime man, only his core showing, who cuts throats with a glass dagger",
+   "wears": "clear slime loincloth, nothing that shows",
+   "colours": [
+    "clear glass",
+    "pale teal",
+    "rose"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Flat black puddle that lies still, then snaps shut around legs like toothed jaws",
+   "wears": "nothing but its own ooze",
+   "colours": [
+    "black",
+    "violet",
+    "lime"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "curvy",
+   "enemy": "Famous amber jewel thief who flows through keyholes and lunges with a needle-thin rapier",
+   "wears": "amber slime corset, half-sunken stolen necklaces, thigh boots",
+   "colours": [
+    "amber",
+    "ruby red",
+    "gold"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Serpent-long lime ooze that strikes from its coils with swallowed knives for fangs",
+   "wears": "nothing but the knives in its mouth",
+   "colours": [
+    "lime",
+    "steel grey",
+    "dark green"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "hunk",
+   "enemy": "Muscular lime slime man fighting plainly with a swallowed short sword and round shield",
+   "wears": "lime slime kilt, one leather shoulder strap",
+   "colours": [
+    "lime",
+    "leather brown",
+    "steel grey"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Knee-high rose slime that swats and pokes with a rusty sword in one stubby tentacle",
+   "wears": "swallowed dented soup-bowl helmet",
+   "colours": [
+    "rose",
+    "rust",
+    "pale pink"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "athletic",
+   "enemy": "Violet slime duellist who fences with a sabre hardened out of her own arm",
+   "wears": "open violet slime tailcoat, bodice, high boots",
+   "colours": [
+    "violet",
+    "lavender",
+    "silver"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Upright bell-shaped teal slime that parries and slashes with two long hardened blade-arms",
+   "wears": "nothing but its own jelly",
+   "colours": [
+    "teal",
+    "ice white",
+    "navy"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "bara",
+   "enemy": "Undefeated amber slime pit champion who snares with a sticky net and thrusts a trident",
+   "wears": "champion's bronze belt, loincloth, one arm guard",
+   "colours": [
+    "amber",
+    "bronze",
+    "dark red"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "curvy",
+   "enemy": "Teal slime captain who leads the charge with longsword and buckler, bending around parries",
+   "wears": "swallowed officer's breastplate, red sash, slime thigh-boots",
+   "colours": [
+    "teal",
+    "polished steel",
+    "scarlet"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Plump lime acid spitter with a spout mouth that fires quick stinging pellets",
+   "wears": "nothing but its own jelly",
+   "colours": [
+    "lime",
+    "yellow",
+    "dark green"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "slender",
+   "enemy": "Slim amber slime man who shoots hardened amber arrows from a springy slime bow",
+   "wears": "amber slime hip wrap, one slime glove",
+   "colours": [
+    "amber",
+    "honey yellow",
+    "brown"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "slender",
+   "enemy": "Violet slime woman who flicks bullet-hard droplets from all ten fingertips in rapid bursts",
+   "wears": "halter dress of violet slime, high slit",
+   "colours": [
+    "violet",
+    "magenta",
+    "black"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Pinecone-shaped rose jelly that shoots off its hardened scales in steady volleys and regrows them",
+   "wears": "nothing but its own hardened scales",
+   "colours": [
+    "rose",
+    "burgundy",
+    "cream"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "hunk",
+   "enemy": "Notorious lime slime highwayman who fires acid shot from a pair of swallowed flintlock pistols",
+   "wears": "swallowed tricorn, open black greatcoat, slime breeches",
+   "colours": [
+    "lime",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Huge teal ooze with seven spouted necks that spit burning acid turn by turn",
+   "wears": "nothing but its own jelly",
+   "colours": [
+    "teal",
+    "acid yellow",
+    "deep green"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "athletic",
+   "enemy": "Playful rose slime woman who scoops sticky balls from her own hips and hurls them",
+   "wears": "rose slime bandeau and short skirt",
+   "colours": [
+    "rose",
+    "coral",
+    "white"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Squat amber blob with two long ape-like arms that lobs the river stones it swallowed",
+   "wears": "nothing but the stones inside it",
+   "colours": [
+    "amber",
+    "stone grey",
+    "brown"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "bara",
+   "enemy": "Broad teal slime man who throws a whaler's harpoon and yanks it back on slime cord",
+   "wears": "swallowed fishing-net kilt, rope across chest",
+   "colours": [
+    "teal",
+    "rope tan",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Star-shaped lime slime that spins and flings off its own sharp arms, then regrows them",
+   "wears": "nothing but its own jelly",
+   "colours": [
+    "lime",
+    "turquoise",
+    "white"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Great violet graveyard ooze that hurls the coffins and headstones it has swallowed",
+   "wears": "nothing but coffins and headstones inside it",
+   "colours": [
+    "violet",
+    "gravestone grey",
+    "rotten brown"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "voluptuous",
+   "enemy": "Beer-gold slime queen of a flooded cellar who hurls full oak kegs one-handed",
+   "wears": "foam-white frothy bodice, short amber slime skirt",
+   "colours": [
+    "beer gold",
+    "foam white",
+    "oak brown"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Round violet slime full of swallowed potion bottles that spits out their fizzing mixtures",
+   "wears": "nothing but corked bottles inside it",
+   "colours": [
+    "violet",
+    "bottle green",
+    "orange"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "curvy",
+   "enemy": "Lime slime woman who squeezes poison from her palms into flasks and throws them",
+   "wears": "lime slime minidress, swallowed belt of flasks",
+   "colours": [
+    "lime",
+    "glass blue",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "lean",
+   "enemy": "Amber slime apothecary who brews acid inside his clear belly and sprays it from a syringe",
+   "wears": "swallowed leather apron, round spectacles, bare back",
+   "colours": [
+    "amber",
+    "dark leather",
+    "acid green"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "slime-ridden hosts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-high pitcher plant filled with rose slime, creeping on roots and tipping out acid nectar",
+   "wears": "nothing but its own leaves",
+   "colours": [
+    "leaf green",
+    "rose",
+    "maroon"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "House-sized rose ooze around a swallowed copper distillery, piping out poison fumes and burning spirits",
+   "wears": "nothing but copper stills and pipes inside it",
+   "colours": [
+    "rose",
+    "copper",
+    "smoke grey"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "slender",
+   "enemy": "Infamous violet slime poisoner who pours deadly liqueurs from her fingertips and flings them from goblets",
+   "wears": "plunging violet slime evening gown, swallowed pearls",
+   "colours": [
+    "violet",
+    "wine red",
+    "pearl white"
+   ]
+  },
+  {
+   "id": "artillerist-normal-a",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Squat mortar-shaped teal slime that lobs one great splattering glob over the whole squad",
+   "wears": "nothing but its own jelly",
+   "colours": [
+    "teal",
+    "lime",
+    "dark blue"
+   ]
+  },
+  {
+   "id": "artillerist-normal-b",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "musclegut",
+   "enemy": "Heavy lime slime man who shoulders a swallowed bronze cannon and blasts out acid slugs",
+   "wears": "lime slime trousers, swallowed gunner's bandolier",
+   "colours": [
+    "lime",
+    "bronze",
+    "black"
+   ]
+  },
+  {
+   "id": "artillerist-elite-a",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Long violet slug-ooze whose huge back blister bursts and rains acid on everyone",
+   "wears": "nothing but its own swollen blister",
+   "colours": [
+    "violet",
+    "sickly yellow",
+    "plum"
+   ]
+  },
+  {
+   "id": "artillerist-elite-b",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "thick",
+   "enemy": "Rose slime bombardier who fires a hand mortar stuffed with giggling, popping slimelings",
+   "wears": "rose slime shorts, open swallowed gunner's jacket, bandeau",
+   "colours": [
+    "rose",
+    "navy blue",
+    "brass"
+   ]
+  },
+  {
+   "id": "artillerist-boss-a",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Huge amber ooze that swallowed a catapult and flings boulder-sized lumps of itself with it",
+   "wears": "nothing but the timber catapult inside it",
+   "colours": [
+    "amber",
+    "timber brown",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "artillerist-boss-b",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "hunk",
+   "enemy": "Giant teal slime man whose chest opens into a spout, sweeping everyone with a crushing jet",
+   "wears": "swallowed fountain-stone collar, teal slime loincloth",
+   "colours": [
+    "teal",
+    "stone grey",
+    "foam white"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Drifting violet jelly bell whose trailing threads numb and slow whoever they brush",
+   "wears": "nothing but its own jelly",
+   "colours": [
+    "violet",
+    "pale blue",
+    "pink"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "voluptuous",
+   "enemy": "Honey-thick amber slime woman who drips enchanted syrup that glues boots and slows sword arms",
+   "wears": "dripping honey-slime dress, bare shoulders",
+   "colours": [
+    "amber",
+    "honey gold",
+    "cream"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "slender",
+   "enemy": "Violet slime man with a glowing spiral turning in his clear chest that dazes onlookers",
+   "wears": "open violet slime robe, low sash",
+   "colours": [
+    "violet",
+    "white",
+    "electric blue"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Small rose slime around a swallowed music box whose tinkling tune makes fighters drowsy",
+   "wears": "nothing but the gilded music box inside",
+   "colours": [
+    "rose",
+    "gold",
+    "midnight blue"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "slender",
+   "enemy": "Pale teal drowned-looking slime bride whose reaching veil makes limbs heavy as wet cloth",
+   "wears": "swallowed torn wedding dress, long dripping veil",
+   "colours": [
+    "pale teal",
+    "ivory",
+    "violet"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Towering mirror-smooth violet ooze that shows foes their own melting faces, sapping their strength",
+   "wears": "nothing but its own mirror skin",
+   "colours": [
+    "dark violet",
+    "mirror silver",
+    "black"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Round rose jelly that swells up and bursts magic sparks out on every side",
+   "wears": "nothing but its own jelly",
+   "colours": [
+    "rose",
+    "bright yellow",
+    "magenta"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "hunk",
+   "enemy": "Teal slime man who sweeps up both arms and sends stinging waves over the squad",
+   "wears": "teal slime sarong, swallowed shell necklace",
+   "colours": [
+    "teal",
+    "sea green",
+    "shell white"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "curvy",
+   "enemy": "Lime slime sorceress who twirls a swallowed parasol and calls acid rain on everyone",
+   "wears": "frilled lime slime bodice, short layered skirt",
+   "colours": [
+    "lime",
+    "black lace",
+    "lemon yellow"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Boiling orange ooze heaped over a swallowed cauldron, venting scalding steam across the field",
+   "wears": "nothing but the iron cauldron inside it",
+   "colours": [
+    "orange",
+    "steam white",
+    "soot black"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "bara",
+   "enemy": "Giant violet slime storm-lord with a thundercloud in his chest, hurling lightning at everyone",
+   "wears": "swallowed copper crown, violet slime war-skirt",
+   "colours": [
+    "violet",
+    "lightning white",
+    "copper"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Pond-wide lime ooze that rears into towering waves of acid and crashes over everyone",
+   "wears": "nothing but floating bones and driftwood",
+   "colours": [
+    "lime",
+    "bone white",
+    "swamp green"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "slender",
+   "enemy": "Agile teal slime man who slashes with a thin, whirling blade of rushing water",
+   "wears": "teal slime waistcloth, streaming slime scarf",
+   "colours": [
+    "teal",
+    "sapphire blue",
+    "white"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Waist-high amber slime with a burning back fin that it swings like a fiery sword",
+   "wears": "nothing but its own flames",
+   "colours": [
+    "amber",
+    "flame orange",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "athletic",
+   "enemy": "Violet slime swordswoman who dashes in with two crackling blades of lightning",
+   "wears": "violet slime breast-wrap, hip guards, long gloves",
+   "colours": [
+    "violet",
+    "electric yellow",
+    "indigo"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "slime-ridden hosts",
+   "sex": "man",
+   "people": "slime-ridden armour",
+   "body": "",
+   "enemy": "Eastern lacquered armour filled with lime slime, cutting with a curved sword of glowing acid",
+   "wears": "red lacquered armour, horned helmet, snarling mask",
+   "colours": [
+    "lacquer red",
+    "lime",
+    "black"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "voluptuous",
+   "enemy": "Furnace-hot amber slime woman from a glassworks, cleaving knights with a molten glass greatsword",
+   "wears": "cooled black-glass breastplate and hip plates",
+   "colours": [
+    "molten orange",
+    "black glass",
+    "gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Huge half-frozen teal slime with a crest of ice blades that it scythes through ranks",
+   "wears": "nothing but plates of frost",
+   "colours": [
+    "ice blue",
+    "teal",
+    "white"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Lumpy lime mother blob that buds off little slimelings and sends them hopping at foes",
+   "wears": "nothing but her budding slimelings",
+   "colours": [
+    "lime",
+    "mint",
+    "forest green"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "curvy",
+   "enemy": "Rose slime woman who pinches droplets from her hair and wakes them as biting slimelings",
+   "wears": "rose slime off-shoulder dress, droplet earrings",
+   "colours": [
+    "rose",
+    "peach",
+    "cherry red"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "hunk",
+   "enemy": "Violet slime man who splashes the ground and raises faceless copies of himself to brawl",
+   "wears": "tight violet slime breeches, high collar",
+   "colours": [
+    "violet",
+    "grape",
+    "pale grey"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Quivering teal heap of glowing eggs that hatches swarms of toothy tadpole slimes",
+   "wears": "nothing but its clustered eggs",
+   "colours": [
+    "teal",
+    "egg yellow",
+    "black"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "voluptuous",
+   "enemy": "Amber slime queen who commands a jelly court of guards rising from her long train",
+   "wears": "swallowed gold crown, amber slime gown and train",
+   "colours": [
+    "amber",
+    "royal purple",
+    "gold"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Mountainous murky ooze that pushes out jelly copies of every beast it has eaten",
+   "wears": "nothing but beast bones inside it",
+   "colours": [
+    "murky green",
+    "bone white",
+    "rose"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Little lamp-bright amber jelly that coats its friends in a shell of hard resin",
+   "wears": "nothing but its own glow",
+   "colours": [
+    "amber",
+    "warm yellow",
+    "white"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "slender",
+   "enemy": "Teal slime bath-maid who pours soothing, shielding jelly over allies from a tall jug",
+   "wears": "wrapped towel of white foam, hair ribbon",
+   "colours": [
+    "teal",
+    "foam white",
+    "terracotta"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "musclegut",
+   "enemy": "Rose slime camp cook who ladles strengthening broth over allies and clubs intruders with the ladle",
+   "wears": "swallowed cook's apron over bare chest",
+   "colours": [
+    "rose",
+    "linen white",
+    "copper"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Rope-long lime slime that loops around its allies and shares their wounds among them",
+   "wears": "nothing but its strung glowing cores",
+   "colours": [
+    "lime",
+    "sky blue",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "curvy",
+   "enemy": "Radiant rose slime princess who throws shimmering jelly veils over her band to ward blows",
+   "wears": "sheer layered rose slime gown, crystal tiara",
+   "colours": [
+    "rose",
+    "opal white",
+    "lilac"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Enormous clear teal dome that carries its slimes inside, mending them before spilling them out",
+   "wears": "nothing but the small slimes inside",
+   "colours": [
+    "clear teal",
+    "lime",
+    "rose"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "lean",
+   "enemy": "Lime slime shaman who slaps burning handprints onto foes and shakes a bone rattle",
+   "wears": "swallowed ram-skull mask, reed loincloth",
+   "colours": [
+    "lime",
+    "bone white",
+    "reed brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Waxy rose slime stuck with lit candles that flicks burning, clinging drips at foes",
+   "wears": "nothing but lit candles stuck in it",
+   "colours": [
+    "waxy rose",
+    "cream",
+    "flame yellow"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "curvy",
+   "enemy": "Violet slime witch who blows sticky curse-marks that glow and burn on the skin",
+   "wears": "swallowed pointed hat, short violet slime dress",
+   "colours": [
+    "violet",
+    "black",
+    "poison green"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "slime-ridden hosts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Dead stag filled with teal slime, its dripping antlers marking foes with glowing curses",
+   "wears": "patchy hide, slime hanging from antlers",
+   "colours": [
+    "grey brown",
+    "teal",
+    "bone white"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Huge bog ooze around a swallowed stone idol whose glowing eyes curse and burn",
+   "wears": "nothing but moss and the stone idol",
+   "colours": [
+    "moss green",
+    "stone grey",
+    "ember red"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "slender",
+   "enemy": "Ancient amber slime seer with insects trapped in his body, branding foes with burning signs",
+   "wears": "long open amber slime mantle, gold loincloth",
+   "colours": [
+    "amber",
+    "beetle black",
+    "old gold"
+   ]
+  },
+  {
+   "id": "paladin-normal-a",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "athletic",
+   "enemy": "Amber slime woman who guards allies with a swallowed chapel shield and splashes their wounds closed",
+   "wears": "swallowed steel pauldrons, amber slime battle-skirt",
+   "colours": [
+    "amber",
+    "white",
+    "steel grey"
+   ]
+  },
+  {
+   "id": "paladin-normal-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Stout teal slime around a stone chapel font that blocks blows and spouts healing water",
+   "wears": "nothing but the carved font inside it",
+   "colours": [
+    "teal",
+    "pale stone",
+    "silver"
+   ]
+  },
+  {
+   "id": "paladin-elite-a",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "bara",
+   "enemy": "Huge rose slime man who swings a flanged mace and seals allies' wounds with his jelly",
+   "wears": "single steel pauldron, white tabard, bare sides",
+   "colours": [
+    "rose",
+    "white",
+    "steel grey"
+   ]
+  },
+  {
+   "id": "paladin-elite-b",
+   "member": "slime-ridden hosts",
+   "sex": "woman",
+   "people": "slime-ridden armour",
+   "body": "",
+   "enemy": "Gilded parade armour filled with violet slime, warding with a tall banner and dripping healing jelly",
+   "wears": "gilded woman's plate, winged helm, tattered cape",
+   "colours": [
+    "gold",
+    "violet",
+    "white"
+   ]
+  },
+  {
+   "id": "paladin-boss-a",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "hunk",
+   "enemy": "Giant lime slime champion with a greatsword who tears off his own jelly to mend allies",
+   "wears": "swallowed silver breastplate, laurel crown, slime kilt",
+   "colours": [
+    "lime",
+    "silver",
+    "laurel green"
+   ]
+  },
+  {
+   "id": "paladin-boss-b",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "voluptuous",
+   "enemy": "Violet slime abbess who shields her flock beneath spreading sleeves and strikes with a heavy crozier",
+   "wears": "violet slime habit slit high, white wimple",
+   "colours": [
+    "violet",
+    "white",
+    "gold"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "slender",
+   "enemy": "Nimble lime slime man who strikes with rapid palms while his cuts flow shut",
+   "wears": "loose lime slime trousers, cloth waist sash",
+   "colours": [
+    "lime",
+    "saffron",
+    "white"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bouncing round teal slime that punches out fist-shaped bumps and jiggles its dents away",
+   "wears": "swallowed red headband",
+   "colours": [
+    "teal",
+    "red",
+    "light aqua"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "slender",
+   "enemy": "Rose slime woman whose legs stretch like whips through long, snapping barefoot kicks",
+   "wears": "high-slit sleeveless rose slime dress",
+   "colours": [
+    "rose",
+    "scarlet",
+    "gold"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "slimes and oozes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Armless violet ball on two stout legs that spins through kicks and reknits when split",
+   "wears": "swallowed rope belt around its middle",
+   "colours": [
+    "violet",
+    "straw yellow",
+    "dark purple"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "slime-bodied people",
+   "sex": "man",
+   "people": "slime",
+   "body": "hunk",
+   "enemy": "Six-armed teal slime grandmaster who rains open-handed blows and melts his wounds away",
+   "wears": "swallowed prayer beads, draped orange waistcloth",
+   "colours": [
+    "teal",
+    "orange",
+    "dark wood"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "slime-bodied people",
+   "sex": "woman",
+   "people": "slime",
+   "body": "thick",
+   "enemy": "Famous amber slime wrestler who engulfs fighters in crushing holds and springs back from every throw",
+   "wears": "wide rope champion's belt, amber slime wrap",
+   "colours": [
+    "amber",
+    "rope white",
+    "crimson"
+   ]
+  }
+ ],
+ "read": true
+}

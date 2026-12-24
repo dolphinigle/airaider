@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Berserker",
+   "Ghouls already bring speed and savagery; the shambling dead never rage"
+  ],
+  "Ranged": [
+   "Shooter",
+   "Stiff rotting hands cannot reload quickly enough for steady shooting"
+  ],
+  "Magic": [
+   "Frontline Mage",
+   "Rot and mould spread through the air, not along elemental blades"
+  ],
+  "Spirit": [
+   "Paladin",
+   "Nothing holy rises here; guards and bloats already hold the line"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie",
+   "body": "hunk",
+   "enemy": "Dead town guard who blocks the street behind a dented kite shield and short sword",
+   "wears": "torn green tabard, rusted mail, open helmet",
+   "colours": [
+    "mould green",
+    "rust",
+    "linen"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "curvy",
+   "enemy": "Dead housewife who shoves foes back with the red-crossed door of her plague house",
+   "wears": "torn linen shift, plum bodice, bare feet",
+   "colours": [
+    "linen",
+    "bruise plum",
+    "dried blood"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "plague bloat",
+   "sex": "man",
+   "people": "plague bloat",
+   "body": "musclegut",
+   "enemy": "Swollen gatekeeper whose hooped belly stops blades while he pushes with a cemetery gate",
+   "wears": "iron belly hoops, leather apron, key ring",
+   "colours": [
+    "sallow green",
+    "black iron",
+    "peat brown"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie dragonkin",
+   "body": "athletic",
+   "enemy": "Dead dragonkin vault guard who plants a tarnished tower shield and stabs around it",
+   "wears": "corroded bronze breastplate, split plum skirt, greaves",
+   "colours": [
+    "verdigris",
+    "bruise plum",
+    "tarnished bronze"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie",
+   "body": "bara",
+   "enemy": "Dead knight risen from his crypt, bearing his carved tomb slab as a shield",
+   "wears": "mould-eaten plate armour, rotted burial cloak",
+   "colours": [
+    "stone grey",
+    "mould green",
+    "dried blood"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "plague bloat",
+   "sex": "woman",
+   "people": "plague bloat",
+   "body": "voluptuous",
+   "enemy": "Towering matriarch of the plague pit who shelters lesser dead behind two iron-rimmed cartwheels",
+   "wears": "iron hoops, stitched shroud gown, rope girdle",
+   "colours": [
+    "shroud linen",
+    "bruise plum",
+    "black iron"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "plague bloat",
+   "sex": "man",
+   "people": "plague bloat",
+   "body": "bear",
+   "enemy": "Swollen brewery drayman who swings a full ale barrel on a length of chain",
+   "wears": "split breeches, leather braces, iron hoops",
+   "colours": [
+    "grey-green",
+    "oak brown",
+    "rust"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "plague bloat",
+   "sex": "woman",
+   "people": "plague bloat",
+   "body": "thick",
+   "enemy": "Swollen miller's wife who slowly whirls a small millstone on a thick rope",
+   "wears": "floury torn dress, iron waist hoop, headscarf",
+   "colours": [
+    "flour white",
+    "sallow green",
+    "dull ochre"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie orc",
+   "body": "bara",
+   "enemy": "Dead orc quarryman who lifts a huge stone-breaking sledge and drops it on shields",
+   "wears": "ragged loincloth, stone-dusted harness, wrist wraps",
+   "colours": [
+    "dark moss",
+    "slate grey",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "shambling dead",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bog-drowned plough ox, shoulders plated in shelf fungus, that tramples and gores with great weight",
+   "wears": "broken wooden yoke, trailing plough chains",
+   "colours": [
+    "bog peat",
+    "fungus orange",
+    "wet black"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "plague bloat",
+   "sex": "man",
+   "people": "plague bloat",
+   "body": "musclegut",
+   "enemy": "Giant dead bell-ringer who swings the plague town's cracked church bell by its rope",
+   "wears": "torn sexton's robe, hoops, coiled bell rope",
+   "colours": [
+    "green bronze",
+    "bruise plum",
+    "linen"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "athletic",
+   "enemy": "Infamous dead headswoman who drags her great beheading sword, then fells with one stroke",
+   "wears": "black half-hood, red leather bodice, torn skirt",
+   "colours": [
+    "black",
+    "dried blood",
+    "corpse grey"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "ghoul",
+   "sex": "man",
+   "people": "ghoul",
+   "body": "lean",
+   "enemy": "Hairless ditch ghoul who darts in low and rakes the backs of knees",
+   "wears": "scrap of shroud around his hips",
+   "colours": [
+    "ash grey",
+    "linen",
+    "dried blood"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "ghoul",
+   "sex": "woman",
+   "people": "ghoul",
+   "body": "slender",
+   "enemy": "Roof-crawling ghoul who drops from the rafters, claws at throats and springs away",
+   "wears": "wound linen strips across chest and hips",
+   "colours": [
+    "pale grey",
+    "soot black",
+    "linen"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie",
+   "body": "slender",
+   "enemy": "Freshly hanged cutpurse, still quick, who slips behind foes with two narrow knives",
+   "wears": "cut noose, open shirt, patched plum hose",
+   "colours": [
+    "bruise plum",
+    "rope tan",
+    "pallid green"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "ghoul",
+   "sex": "woman",
+   "people": "ghoul",
+   "body": "curvy",
+   "enemy": "Ring-stealing ghoul with gold on every claw who slashes at wrists and hands",
+   "wears": "stolen necklaces, burgundy velvet wrap, many rings",
+   "colours": [
+    "stone grey",
+    "burgundy",
+    "old gold"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "ghoul",
+   "sex": "man",
+   "people": "ghoul",
+   "body": "hunk",
+   "enemy": "Scarred ghoul pack-chief who hunts by night with claws as long as sickles",
+   "wears": "cured hide loincloth, collar of stolen buckles",
+   "colours": [
+    "charcoal grey",
+    "dried blood",
+    "brass"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "ghoul",
+   "sex": "woman",
+   "people": "ghoul",
+   "body": "slender",
+   "enemy": "Notorious wedding-feast killer ghoul who flickers between stolen veils and opens throats with claws",
+   "wears": "layered stolen bridal veils, blood-stained lace",
+   "colours": [
+    "ivory",
+    "blood red",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie",
+   "body": "bara",
+   "enemy": "Dead farmer who trudges straight ahead, hacking steadily with a long hedging billhook",
+   "wears": "open linen shirt, muddy breeches, straw hat",
+   "colours": [
+    "linen",
+    "peat brown",
+    "mould green"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "ghoul",
+   "sex": "woman",
+   "people": "ghoul",
+   "body": "athletic",
+   "enemy": "Ghoul pack-hunter who circles with a stolen boar spear, thrusting and falling back",
+   "wears": "ragged hide top, short hide skirt",
+   "colours": [
+    "blue-grey",
+    "hide brown",
+    "rust"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie wolfkin",
+   "body": "hunk",
+   "enemy": "Dead wolfkin sellsword with mouldering fur who trades measured blows with a notched longsword",
+   "wears": "torn plum gambeson, sword belt, one pauldron",
+   "colours": [
+    "mangy grey",
+    "bruise plum",
+    "mould green"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "curvy",
+   "enemy": "Dead bride who cuts and parries with the ceremonial sword from her wedding",
+   "wears": "torn low-cut wedding gown, withered flower crown",
+   "colours": [
+    "yellowed ivory",
+    "mould green",
+    "faded rose"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie",
+   "body": "mature",
+   "enemy": "Grey-bearded dead watch captain who leads his fallen watchmen with a rusted halberd",
+   "wears": "dented cuirass, green sash, plumed kettle hat",
+   "colours": [
+    "dark green",
+    "rusted steel",
+    "dried blood"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "voluptuous",
+   "enemy": "Famous outlaw risen from her gibbet, fighting with a sabre and the cage chain",
+   "wears": "tattered red coat, corset, broken gibbet irons",
+   "colours": [
+    "faded red",
+    "black iron",
+    "weathered tan"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie",
+   "body": "bear",
+   "enemy": "Dead wall sentry who slowly winds a heavy windlass crossbow and never misses twice",
+   "wears": "sodden brown watch cloak, padded jack",
+   "colours": [
+    "peat brown",
+    "grey-green",
+    "iron"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie elf",
+   "body": "slender",
+   "enemy": "Bog-drowned elf archer who draws her blackened longbow slowly for one deep-piercing arrow",
+   "wears": "moss-hung leaf tunic, wet leather bracers",
+   "colours": [
+    "moss green",
+    "peat black",
+    "copper"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "plague bloat",
+   "sex": "man",
+   "people": "plague bloat",
+   "body": "musclegut",
+   "enemy": "Swollen rampart gunner whose great weight steadies a long wall-gun for single heavy shots",
+   "wears": "burst blue uniform coat, hoops, powder horn",
+   "colours": [
+    "faded blue",
+    "sallow green",
+    "brass"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "athletic",
+   "enemy": "Shrouded markswoman who lies among corpses, then rises to fire one long flintlock rifle",
+   "wears": "hooded burial shroud, bandolier, bare legs",
+   "colours": [
+    "shroud linen",
+    "gunmetal",
+    "bruise plum"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "bog body",
+   "body": "bara",
+   "enemy": "Ancient bog hunter whose man-tall yew bow shoots the stakes that once pinned him",
+   "wears": "fur loincloth, bronze torc, braided leather cap",
+   "colours": [
+    "tanned peat",
+    "bronze",
+    "fox red"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "curvy",
+   "enemy": "Dead countess, a celebrated shot, who fells champions with her engraved wheellock hunting gun",
+   "wears": "mouldy green hunting dress, feathered hat, gloves",
+   "colours": [
+    "hunter green",
+    "tarnished silver",
+    "bruise plum"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "plague bloat",
+   "sex": "man",
+   "people": "plague bloat",
+   "body": "bear",
+   "enemy": "Swollen pit corpse who tears ripe rot-sacs from his shoulders and hurls them",
+   "wears": "shroud loincloth, two iron hoops",
+   "colours": [
+    "bile yellow",
+    "bruise plum",
+    "linen"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "ghoul",
+   "sex": "woman",
+   "people": "ghoul",
+   "body": "athletic",
+   "enemy": "Grave-breaking ghoul who flings handfuls of long coffin spikes from the front rank",
+   "wears": "torn sackcloth wrap, spike-filled belt",
+   "colours": [
+    "ash grey",
+    "sackcloth brown",
+    "rust"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie",
+   "body": "musclegut",
+   "enemy": "Dead town butcher who pulls cleavers from his belt and throws them end over end",
+   "wears": "blood-stiff apron, rolled sleeves, cleaver belt",
+   "colours": [
+    "dried blood",
+    "dirty white",
+    "steel"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "thick",
+   "enemy": "Drowned eel-fisher who hurls barbed eel spears and drags them back by cords",
+   "wears": "wet cropped blouse, hitched skirt, reed net",
+   "colours": [
+    "eel black",
+    "reed green",
+    "peat brown"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "plague bloat",
+   "sex": "man",
+   "people": "plague bloat",
+   "body": "bara",
+   "enemy": "Colossal pit bloat who plucks shrouded corpses off his back and flings them whole",
+   "wears": "huge iron hoops, corpse-laden rope harness",
+   "colours": [
+    "sickly green",
+    "shroud linen",
+    "black iron"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie orc",
+   "body": "athletic",
+   "enemy": "Dead orc raid-chief who wrenches hatchets from her own back and hurls them",
+   "wears": "slashed leather chest band, studded war kilt",
+   "colours": [
+    "dark olive",
+    "dried blood",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie",
+   "body": "slender",
+   "enemy": "Dead apothecary who shuffles forward lobbing glass flasks of cloudy plague water",
+   "wears": "stained ochre gown, vial belt, skullcap",
+   "colours": [
+    "dull ochre",
+    "glass green",
+    "linen"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "plague bloat",
+   "sex": "woman",
+   "people": "plague bloat",
+   "body": "voluptuous",
+   "enemy": "Swollen alewife who ladles scalding corpse-brew from a hanging cauldron over her foes",
+   "wears": "burst laced bodice, wet apron, hoops",
+   "colours": [
+    "foam yellow",
+    "copper",
+    "bruise plum"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "Eastern zombie",
+   "body": "mature",
+   "enemy": "Dead Eastern physician who throws poisoned needles and clay jars of choking smoke",
+   "wears": "rotted indigo silk robe, medicine box",
+   "colours": [
+    "indigo",
+    "jade",
+    "clay red"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "ghoul",
+   "sex": "woman",
+   "people": "ghoul",
+   "body": "curvy",
+   "enemy": "Ghoul embalmer who throws jars of burning brine and claws those left blinded",
+   "wears": "oiled leather apron dress, jar sling",
+   "colours": [
+    "pale grey",
+    "oiled brown",
+    "brine green"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "plague bloat",
+   "sex": "man",
+   "people": "plague bloat",
+   "body": "musclegut",
+   "enemy": "Infamous swollen well-poisoner who slings brimming buckets of black plague water on chains",
+   "wears": "dripping hooded cape, hoops, bucket chains",
+   "colours": [
+    "wet black",
+    "algae green",
+    "rust"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "voluptuous",
+   "enemy": "Infamous dead court poisoner who flings arcs of flesh-eating venom from a great silver wine ewer",
+   "wears": "rotting low-cut lilac silk banquet gown, black lace gloves, garnet choker",
+   "colours": [
+    "faded lilac",
+    "tarnished silver",
+    "venom green"
+   ]
+  },
+  {
+   "id": "artillerist-normal-a",
+   "member": "plague bloat",
+   "sex": "man",
+   "people": "plague bloat",
+   "body": "bear",
+   "enemy": "Swollen fire-warden who sprays the whole line with bile from a brass fire-squirt",
+   "wears": "scorched leather coat, hoops, kettle helmet",
+   "colours": [
+    "brass",
+    "bile yellow",
+    "scorched brown"
+   ]
+  },
+  {
+   "id": "artillerist-normal-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "thick",
+   "enemy": "Dead militia gunner who fires a hand-held swivel gun packed with coffin nails",
+   "wears": "sleeveless buff coat, powder sash, torn breeches",
+   "colours": [
+    "buff leather",
+    "gunmetal",
+    "dried blood"
+   ]
+  },
+  {
+   "id": "artillerist-elite-a",
+   "member": "shambling dead",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Crawling heap of shrouded corpses grown around a mangonel that lobs plague barrels",
+   "wears": "tangled shrouds and siege ropes",
+   "colours": [
+    "shroud linen",
+    "weathered timber",
+    "mould green"
+   ]
+  },
+  {
+   "id": "artillerist-elite-b",
+   "member": "shambling dead",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ox-sized dead bog toad, bloated tight, that belches burning marsh gas over everyone",
+   "wears": "nothing but hanging bog weed",
+   "colours": [
+    "bog peat",
+    "sulphur yellow",
+    "bruise plum"
+   ]
+  },
+  {
+   "id": "artillerist-boss-a",
+   "member": "plague bloat",
+   "sex": "man",
+   "people": "plague bloat",
+   "body": "bara",
+   "enemy": "Giant dead siege gunner who cradles the city's great bombard and blasts whole companies",
+   "wears": "gun-carriage hoops, powder-black breeches, chains",
+   "colours": [
+    "powder black",
+    "green bronze",
+    "corpse grey"
+   ]
+  },
+  {
+   "id": "artillerist-boss-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "curvy",
+   "enemy": "Notorious dead gunsmith's widow who sweeps the field with a many-barrelled volley gun",
+   "wears": "torn black mourning dress, veil, cartridge belts",
+   "colours": [
+    "mourning black",
+    "brass",
+    "pallid green"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie",
+   "body": "lean",
+   "enemy": "Dead parish clerk who reads names from the plague roll, making each limb heavy",
+   "wears": "ink-stained black gown, linen collar",
+   "colours": [
+    "ink black",
+    "parchment",
+    "grey-green"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "slender",
+   "enemy": "Dead hired mourner whose hoarse wail drains the strength from sword arms",
+   "wears": "sheer black veil, clinging plum mourning dress",
+   "colours": [
+    "bruise plum",
+    "black",
+    "tear-stain white"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "plague bloat",
+   "sex": "man",
+   "people": "plague bloat",
+   "body": "musclegut",
+   "enemy": "Swollen hanging judge whose hammered sentence binds foes with unseen crushing weight",
+   "wears": "burst scarlet judge's robe, hoops, grey wig",
+   "colours": [
+    "faded scarlet",
+    "wig grey",
+    "sallow green"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "ghoul",
+   "sex": "woman",
+   "people": "ghoul",
+   "body": "voluptuous",
+   "enemy": "Ghoul candle-maker whose corpse-fat candles shed a dull light that numbs the living",
+   "wears": "wax-dripped linen wrap, candle crown",
+   "colours": [
+    "tallow yellow",
+    "ash grey",
+    "smoke black"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie",
+   "body": "mature",
+   "enemy": "Dead plague bishop whose raised crozier lays weakness and rot on the whole company",
+   "wears": "mould-grown plum cope, tall mitre, stole",
+   "colours": [
+    "bishop purple",
+    "tarnished gold",
+    "mould green"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "bog body",
+   "body": "curvy",
+   "enemy": "Sunken bog queen whose stare makes foes sink and struggle as if in mud",
+   "wears": "bronze circlet, peat-dark wool wrap, amber beads",
+   "colours": [
+    "bog peat",
+    "amber",
+    "bronze green"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "shambling dead",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-high dead ram whose mouldering fleece shakes out clouds of lung-burning spores",
+   "wears": "frayed collar with cracked sheep bell",
+   "colours": [
+    "mould green",
+    "dirty wool",
+    "dark horn"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "athletic",
+   "enemy": "Dead rain-caller who lifts her forked staff and brings down flesh-eating black rain",
+   "wears": "soaked clinging shift, reed cape",
+   "colours": [
+    "storm grey",
+    "reed brown",
+    "wet linen"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "plague bloat",
+   "sex": "man",
+   "people": "plague bloat",
+   "body": "bara",
+   "enemy": "Swollen charnel stoker who sweeps green pyre-fire across the field with his iron rake",
+   "wears": "scorched leather apron, hoops, sooty gloves",
+   "colours": [
+    "soot black",
+    "pyre green",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "plague bloat",
+   "sex": "woman",
+   "people": "plague bloat",
+   "body": "thick",
+   "enemy": "Swollen fever nurse whose opened rot-sacs flood the battlefield with scalding red mist",
+   "wears": "stained nurse's wimple, split linen gown, hoops",
+   "colours": [
+    "fever red",
+    "shroud linen",
+    "sallow green"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie elf",
+   "body": "hunk",
+   "enemy": "Dead elf archmage who sends black mould racing across the ground to devour everyone",
+   "wears": "open rotted silver robe, fungus-grown diadem",
+   "colours": [
+    "black mould",
+    "tarnished silver",
+    "pale green"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "shambling dead",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "House-high wave of fused plague-pit dead whose many mouths breathe out rolling miasma",
+   "wears": "torn shrouds and quicklime crust",
+   "colours": [
+    "lime white",
+    "bruise plum",
+    "grey-green"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie",
+   "body": "hunk",
+   "enemy": "Dead university scholar who gathers green grave-light in his palm and throws one bolt",
+   "wears": "open midnight-blue academic robe, torn hose, book satchel",
+   "colours": [
+    "midnight blue",
+    "grave-light green",
+    "parchment"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "ghoul",
+   "sex": "woman",
+   "people": "ghoul",
+   "body": "slender",
+   "enemy": "Ghoul marsh-light eater who swallows glowing wisps and spits one searing bolt",
+   "wears": "tattered reed skirt, crossed linen bands",
+   "colours": [
+    "slate grey",
+    "wisp blue",
+    "reed brown"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie dragonkin",
+   "body": "bara",
+   "enemy": "Dead dragonkin fire priest whose rotten throat spits a single lance of green flame",
+   "wears": "charred red priest's kilt, corroded gold collar",
+   "colours": [
+    "charred red",
+    "flame green",
+    "corroded gold"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "Eastern zombie",
+   "body": "curvy",
+   "enemy": "Dead Eastern sorceress whose floating paper talismans join into one piercing spear",
+   "wears": "faded crimson silk robe, talisman sash",
+   "colours": [
+    "faded crimson",
+    "talisman yellow",
+    "corpse grey"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie",
+   "body": "bear",
+   "enemy": "Dead tower wizard, scarred by lightning, who hurls the same killing bolt at foes",
+   "wears": "scorched dark robe, twisted copper rod",
+   "colours": [
+    "scorched violet",
+    "lightning white",
+    "copper"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "ghoul",
+   "sex": "woman",
+   "people": "ghoul",
+   "body": "voluptuous",
+   "enemy": "Ancient ghoul sorceress who draws old blood from the soil into one enormous spear",
+   "wears": "blood-red draped shroud, jet necklace",
+   "colours": [
+    "blood red",
+    "chalk grey",
+    "jet black"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie",
+   "body": "bear",
+   "enemy": "Dead town crier whose handbell calls dead townsfolk out of houses street by street",
+   "wears": "mouldy red crier's coat, tricorn hat",
+   "colours": [
+    "faded red",
+    "bell brass",
+    "mould green"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "plague bloat",
+   "sex": "woman",
+   "people": "plague bloat",
+   "body": "thick",
+   "enemy": "Swollen corpse-carter who tips crawling dead out of her handcart onto the field",
+   "wears": "rough brown smock, hoops, rope belt",
+   "colours": [
+    "earth brown",
+    "sallow green",
+    "linen"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "ghoul",
+   "sex": "man",
+   "people": "ghoul",
+   "body": "hunk",
+   "enemy": "Burrow-dwelling ghoul who pounds a coffin lid to bring his pack from underground",
+   "wears": "clay-caked loincloth, coffin-handle necklace",
+   "colours": [
+    "clay brown",
+    "ash grey",
+    "tarnished brass"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "slender",
+   "enemy": "Dead shroud-weaver whose empty burial cloths rise, walk and strangle at her gesture",
+   "wears": "sheer woven linen gown, bobbin belt",
+   "colours": [
+    "shroud linen",
+    "thread black",
+    "pale green"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "corpse-caller",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Living orc rot-priest who sows mould in fresh graves and commands what climbs out",
+   "wears": "open moss-green robe, fungus mantle, seed pouches",
+   "colours": [
+    "moss green",
+    "fungus orange",
+    "bog peat"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "corpse-caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Living bog-witch who hauls the drowned dead from black water with a long hook",
+   "wears": "slit plum robe, reed headdress, wet hem",
+   "colours": [
+    "bruise plum",
+    "reed gold",
+    "black water"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie",
+   "body": "hunk",
+   "enemy": "Dead gravedigger who spades cursed earth onto his fellows, closing wounds and hardening skin",
+   "wears": "rolled linen shirt, braces, clay-caked boots",
+   "colours": [
+    "grave clay",
+    "linen",
+    "mould green"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "curvy",
+   "enemy": "Dead seamstress whose floating needles sew torn corpses shut in the middle of battle",
+   "wears": "patchwork corset dress, thread spools, thimbles",
+   "colours": [
+    "dusty blue",
+    "thread red",
+    "linen"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "plague bloat",
+   "sex": "man",
+   "people": "plague bloat",
+   "body": "musclegut",
+   "enemy": "Swollen dead friar whose swinging censer wraps the dead in thick protective mould",
+   "wears": "burst brown habit, hoops, rope cord",
+   "colours": [
+    "friar brown",
+    "smoke green",
+    "black iron"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "athletic",
+   "enemy": "Dead beekeeper who seals the wounds of the dead with enchanted black honey and wax",
+   "wears": "netted straw hat, waxed linen wrap",
+   "colours": [
+    "honey black",
+    "wax yellow",
+    "straw"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "Southern zombie",
+   "body": "lean",
+   "enemy": "Dead master embalmer whose flying resin-soaked bandages bind the fallen back into fighting shape",
+   "wears": "linen kilt, resin-stained wraps, turquoise collar",
+   "colours": [
+    "resin amber",
+    "shroud linen",
+    "dull turquoise"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "plague bloat",
+   "sex": "woman",
+   "people": "plague bloat",
+   "body": "voluptuous",
+   "enemy": "Enormous dead abbess whose droning litany knits rotten flesh and shields her whole flock",
+   "wears": "torn black habit, white wimple, iron hoops",
+   "colours": [
+    "habit black",
+    "yellowed white",
+    "bruise plum"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie",
+   "body": "lean",
+   "enemy": "Dead hedge-charmer who burns straw effigies, setting the same fire in his foes",
+   "wears": "straw-stuffed sheepskin vest, ragged trousers",
+   "colours": [
+    "straw yellow",
+    "char black",
+    "grey-green"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "ghoul",
+   "sex": "woman",
+   "people": "ghoul",
+   "body": "athletic",
+   "enemy": "Ghoul tracker whose bloody handprint marks one victim for every dead thing nearby",
+   "wears": "blood-painted hide bands, short loincloth",
+   "colours": [
+    "dove grey",
+    "fresh red",
+    "hide brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "corpse-caller",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Living rot-priest who blows mould from his palm, cursing skin to blister and burn",
+   "wears": "open grey-green robe, prayer cords, sandals",
+   "colours": [
+    "grey-green",
+    "black",
+    "spore white"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "corpse-caller",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "voluptuous",
+   "enemy": "Living wolfkin bog-witch who marks foes with burning peat from her smoking bowl",
+   "wears": "low-cut peat-brown robe, moss shawl",
+   "colours": [
+    "bog peat",
+    "ember orange",
+    "moss green"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "plague bloat",
+   "sex": "man",
+   "people": "plague bloat",
+   "body": "bear",
+   "enemy": "Monstrous dead pox lord whose pointing sceptre raises burning boils on the marked",
+   "wears": "stained ermine mantle, gilded hoops, silk breeches",
+   "colours": [
+    "pox red",
+    "stained ermine",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "slender",
+   "enemy": "Drowned witch in trial chains whose curse fills the lungs of marked foes with water",
+   "wears": "wet white trial shift, iron chains, weights",
+   "colours": [
+    "pond green",
+    "wet white",
+    "black iron"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie",
+   "body": "slender",
+   "enemy": "Dead ratcatcher who points his pole and sends three cat-sized grave rats biting",
+   "wears": "patched brown long coat, trap-hung belt",
+   "colours": [
+    "rat brown",
+    "rust",
+    "pallid green"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "slender",
+   "enemy": "Dead gallows crow-keeper who whistles her carrion crows down onto eyes and faces",
+   "wears": "black feather capelet, ragged grey dress",
+   "colours": [
+    "crow black",
+    "weather grey",
+    "dried blood"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "plague bloat",
+   "sex": "man",
+   "people": "plague bloat",
+   "body": "bara",
+   "enemy": "Swollen leech-gatherer who peels arm-long leeches off his skin and sets them on foes",
+   "wears": "rolled wading breeches, hoops, leech jars",
+   "colours": [
+    "leech black",
+    "marsh green",
+    "bruise plum"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "ghoul",
+   "sex": "woman",
+   "people": "ghoul",
+   "body": "athletic",
+   "enemy": "Ghoul huntress who looses a risen, moss-furred lynx and finishes whatever it pins",
+   "wears": "spotted pelt wrap, claw-scratched leather collar",
+   "colours": [
+    "ash grey",
+    "tawny",
+    "moss green"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "zombie",
+   "body": "musclegut",
+   "enemy": "Dreaded dead swineherd who drives a wagon-sized corpse-eating boar with an iron goad",
+   "wears": "pigskin apron, mud-crusted breeches, hog-hide hood",
+   "colours": [
+    "mud brown",
+    "raw pink",
+    "bristle black"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "bog body",
+   "body": "voluptuous",
+   "enemy": "Bog-drowned lady who commands a tree-thick dead marsh serpent coiling at her side",
+   "wears": "clinging green velvet gown, waterweed crown",
+   "colours": [
+    "waterweed green",
+    "peat black",
+    "old pearl"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "ghoul",
+   "sex": "man",
+   "people": "ghoul",
+   "body": "hunk",
+   "enemy": "Starving ghoul brawler who strikes with open claws and heals with every bite",
+   "wears": "knotted grave-cloth breeches",
+   "colours": [
+    "stone grey",
+    "dirty linen",
+    "blood red"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "zombie",
+   "body": "curvy",
+   "enemy": "Dead barefoot pilgrim who strikes with wrapped fists and knees while shelf fungus closes her wounds",
+   "wears": "torn russet pilgrim's tunic slit to the hips, linen fist wraps, scallop-shell cord",
+   "colours": [
+    "russet",
+    "fungus cream",
+    "grey-green"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "shambling dead",
+   "sex": "man",
+   "people": "Eastern zombie",
+   "body": "bara",
+   "enemy": "Dead Eastern fist adept whose quick palms strike while living mould mends his wounds",
+   "wears": "torn saffron trousers, prayer beads, hand wraps",
+   "colours": [
+    "faded saffron",
+    "mould green",
+    "dark wood"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "shambling dead",
+   "sex": "woman",
+   "people": "Northern zombie",
+   "body": "thick",
+   "enemy": "Dead Northern pit-wrestler who grapples fast and draws warmth from those she crushes",
+   "wears": "leather chest band, wrestling belt, fur boots",
+   "colours": [
+    "frost blue",
+    "dark leather",
+    "pallid green"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "ghoul",
+   "sex": "man",
+   "people": "ghoul",
+   "body": "lean",
+   "enemy": "Ghoul abbot of the charnel house whose claw strikes steal life in a blur",
+   "wears": "grey half-robe, nail-studded rope belt",
+   "colours": [
+    "charnel grey",
+    "dried blood",
+    "tallow yellow"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "ghoul",
+   "sex": "woman",
+   "people": "ghoul",
+   "body": "athletic",
+   "enemy": "Walled-in anchoress turned ghoul who shatters stone barehanded and regrows her torn flesh",
+   "wears": "shredded white penitent's shift, broken shackles",
+   "colours": [
+    "plaster white",
+    "blue-grey",
+    "rust"
+   ]
+  }
+ ],
+ "read": true
+}

@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "Brass gatekeeper automaton who plants a door-shaped shield and shoves attackers back.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "bara",
+  "look": "Square-jawed brass face, riveted beard plate, glowing orange eyes, huge bare brass arms, a keyhole in the middle of his forehead",
+  "expression": "stony, unmoved stare",
+  "clothes": "Riveted brass chest plate, soot-black hip plates on a broad belt, a ring of iron keys, heavy black boots",
+  "weapon": "door-shaped iron-bound tower shield",
+  "colours": [
+   "brass",
+   "soot black",
+   "furnace orange"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "Hollow suit of a lady knight, blocking corridors with kite shield and short sword.",
+  "member": "animated armours and golems",
+  "sex": "woman",
+  "people": "living armour",
+  "body": "",
+  "look": "No body inside, only darkness and two pale blue lights behind the open visor, thin blue mist leaking from the neck",
+  "expression": "cold, watchful blue gaze",
+  "clothes": "Slim fluted iron plate with a narrow waist, copper-edged pauldrons, pointed tassets, an open-visored helm with a copper crest",
+  "weapon": "iron kite shield and short sword",
+  "colours": [
+   "iron grey",
+   "copper",
+   "pale blue"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "Four-legged walking portcullis that drops its spiked iron grille in the squad's way.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall black iron gate frame on four thick jointed legs, big side gears, hanging chains, two rust-red lamps on the top beam",
+  "expression": "blank lamp glare",
+  "clothes": "",
+  "weapon": "heavy spiked iron grille that drops",
+  "colours": [
+   "soot black",
+   "iron grey",
+   "rust red"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "Bull-sized clockwork armadillo that rolls into a banded ball and jams the passage shut.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bull-sized armadillo of overlapping copper bands streaked verdigris, long riveted snout, notched brass ears, small round glass eyes, thick digging claws",
+  "expression": "stubborn, lowered glower",
+  "clothes": "",
+  "weapon": "rolling banded body and thick brass digging claws",
+  "colours": [
+   "copper",
+   "verdigris green",
+   "brass"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "Giant granite bridge-keeper golem who walls off the road with two slab-shield forearms.",
+  "member": "animated armours and golems",
+  "sex": "man",
+  "people": "stone golem",
+  "body": "bara",
+  "look": "Giant of rough grey granite, heavy brow, broken nose, short carved beard, orange runes burning across his bare chest and shoulders",
+  "expression": "grim, immovable scowl",
+  "clothes": "Wide iron belt with a ring buckle, grey stone slabs hung on iron chains around his hips, iron ankle bands",
+  "weapon": "two huge granite slab shields on his forearms",
+  "colours": [
+   "granite grey",
+   "iron grey",
+   "furnace orange"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "Towering treasury automaton who hauls attackers in on chains and pins them beneath her strongbox.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "voluptuous",
+  "look": "Towering, polished brass skin, full dark lips, steel-blue eyes, hair of coiled steel cable piled high, a combination dial on her throat",
+  "expression": "haughty, possessive glare",
+  "clothes": "Low-cut polished brass bodice, bolted blue steel hip plates with lock faces, black chain wound around her waist, steel-blue thigh guards",
+  "weapon": "hooked chains and a massive iron strongbox",
+  "colours": [
+   "brass",
+   "steel blue",
+   "soot black"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "who": "Squat two-legged pile-driver that winds up its iron ram and drops it on heads.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high iron frame on two squat bent legs, rusty chains and brass winch at its sides, one round lamp eye low down",
+  "expression": "dull, stubborn stare",
+  "clothes": "",
+  "weapon": "heavy iron ram on a winding chain",
+  "colours": [
+   "iron grey",
+   "rust red",
+   "brass"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "who": "Heavy-bellied foundry golem who swings a maul made from one great iron ingot.",
+  "member": "animated armours and golems",
+  "sex": "man",
+  "people": "iron golem",
+  "body": "musclegut",
+  "look": "Rough cast-iron skin with seam lines, bald head, thick iron moustache, round hard belly, orange glow in his eyes and mouth",
+  "expression": "sullen, heavy frown",
+  "clothes": "Scorched iron apron plate slung below his bare belly, thick grey rune collar, black iron wristbands",
+  "weapon": "long maul with an iron ingot head",
+  "colours": [
+   "soot black",
+   "iron grey",
+   "furnace orange"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "who": "Forge-striker automaton with piston arms, bringing down a long anvil-headed hammer in huge arcs.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "thick",
+  "look": "Cream enamel face with strong cheekbones, soot smudge across the nose, copper wire hair in a thick braid, broad piston-driven arms",
+  "expression": "fierce, gritted teeth",
+  "clothes": "Hammered copper bodice baring her cream midriff, copper hip guards over broad thighs, soot-black knee plates and heavy boots",
+  "weapon": "long hammer with an anvil for a head",
+  "colours": [
+   "copper",
+   "soot black",
+   "cream enamel"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "who": "Walking millstone press that pins its prey and grinds down with two turning stones.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cart-sized oak press on four beam legs, iron-banded, a great wooden screw on top, two scarred millstones turning like a mouth",
+  "expression": "gaping, grinding maw",
+  "clothes": "",
+  "weapon": "two turning millstones and oak clamp arms",
+  "colours": [
+   "stone grey",
+   "oak brown",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "who": "Colossal harbour crane on four legs that swings a ship's anchor on a chain.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tower-high crane of tarred timber and rusty girders on four splayed legs, long beaked jib, barnacles and weed, green lantern eyes",
+  "expression": "looming, hungry glare",
+  "clothes": "",
+  "weapon": "ship's anchor on a long rusty chain",
+  "colours": [
+   "tar black",
+   "rust red",
+   "sea green"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "who": "Empty armour forged for a giant, dragging an enormous greatsword before each overhead blow.",
+  "member": "animated armours and golems",
+  "sex": "man",
+  "people": "living armour",
+  "body": "",
+  "look": "Twice a man's height, hollow inside, ember-red light glowing through the visor slit and through deep dents and cracks",
+  "expression": "slow, smouldering menace",
+  "clothes": "Massive dented dark iron plate, tarnished gold trim, huge round pauldrons, great helm with two curving bull horns, torn mail skirt",
+  "weapon": "enormous notched greatsword",
+  "colours": [
+   "dark iron",
+   "tarnished gold",
+   "ember red"
+  ]
+ },
+ {
+  "id": "rogue-normal-a",
+  "who": "Music-box dancer who whirls through the line on pointed toes with razor-edged fans.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "slender",
+  "look": "Ivory porcelain skin, adult heart-shaped face, painted rose lips, brass hair in a tight bun, jointed limbs, winding key in her back",
+  "expression": "serene, chilly half-smile",
+  "clothes": "Rose enamel bodice with brass edging, very short pleated brass skirt, rose ribbons of enamel up her calves, pointed brass shoes",
+  "weapon": "two razor-edged brass folding fans",
+  "colours": [
+   "rose pink",
+   "brass",
+   "ivory"
+  ]
+ },
+ {
+  "id": "rogue-normal-b",
+  "who": "Cat-sized clockwork weasel that darts between legs and snips tendons with scissor jaws.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cat-sized long weasel of tiny copper scales, bendy segmented spine, short steel claws, round amber glass eyes, small winding key on its back",
+  "expression": "eager, beady-eyed malice",
+  "clothes": "",
+  "weapon": "steel scissor jaws",
+  "colours": [
+   "copper",
+   "steel grey",
+   "amber"
+  ]
+ },
+ {
+  "id": "rogue-elite-a",
+  "who": "Silent black-iron assassin automaton whose smooth forearms split open into long folding blades.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "slender",
+  "look": "Smooth matte black iron skin, handsome narrow face without a mouth, slanted pale green eyes, hairless head with one thin green seam",
+  "expression": "empty, unblinking focus",
+  "clothes": "Close matte black shoulder and chest plates, bare gunmetal waist, narrow black hip guard, soft-soled black foot plates",
+  "weapon": "long folding blades from both forearms",
+  "colours": [
+   "soot black",
+   "gunmetal",
+   "pale green"
+  ]
+ },
+ {
+  "id": "rogue-elite-b",
+  "who": "Headless dressmaker's mannequin on clockwork legs that stabs and slashes with great tailor's shears.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "mannequin",
+  "body": "curvy",
+  "look": "No head, a turned brass knob on the neck, stitched linen skin, jointed brass arms and legs, crimson pins stuck in one shoulder",
+  "expression": "faceless, eerily poised",
+  "clothes": "White linen torso cover laced tight with crimson cord, open cage skirt of brass wire over linen shorts, crimson measuring tape",
+  "weapon": "great tailor's shears held like a sword",
+  "colours": [
+   "linen white",
+   "brass",
+   "crimson"
+  ]
+ },
+ {
+  "id": "rogue-boss-a",
+  "who": "Giant cathedral weathercock come down from its spire, slashing in leaping flurries with razor spurs.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Twice man-high lean rooster of soot-streaked gilded copper, sickle-shaped tail blades, jagged crimson enamel comb, coiled spring thighs, burning orange eyes",
+  "expression": "furious, head-cocked glare",
+  "clothes": "",
+  "weapon": "long razor spurs and hooked iron beak",
+  "colours": [
+   "gilded copper",
+   "crimson",
+   "soot black"
+  ]
+ },
+ {
+  "id": "rogue-boss-b",
+  "who": "Clock-tower striking figure who fences with its giant minute and hour hands as blades.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "lean",
+  "look": "Tall, ivory enamel skin, sharp elegant face, pointed gold moustache, swept gold hair, a small clock dial for his left eye",
+  "expression": "cool, raised-brow disdain",
+  "clothes": "Midnight blue enamel half-cape with gold stars on one shoulder, bare ivory chest, gilded hip plates, tall midnight blue boots",
+  "weapon": "giant gilded minute hand and hour hand",
+  "colours": [
+   "midnight blue",
+   "gold",
+   "ivory"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "who": "Hall-stand suit of armour, stepped off its plinth, fighting with a plain longsword.",
+  "member": "animated armours and golems",
+  "sex": "man",
+  "people": "living armour",
+  "body": "",
+  "look": "Empty man-sized suit, dusty and cobwebbed at the joints, two small orange lights deep inside a closed pointed visor",
+  "expression": "blank visor, steady lights",
+  "clothes": "Plain iron grey plate from neck to foot, pointed-visor helm with a drooping faded red plume, faded red sword belt",
+  "weapon": "plain iron longsword",
+  "colours": [
+   "iron grey",
+   "faded red",
+   "furnace orange"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "who": "Brass drill-yard soldier who cuts and parries in perfect time with sabre and buckler.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "athletic",
+  "look": "Brushed brass skin, firm chin, navy painted eyes, short bobbed hair of dark iron strips, a stamped star on one cheek",
+  "expression": "stern, eyes-front stare",
+  "clothes": "Fitted brass cuirass with navy blue collar, short plated iron skirt, navy enamel gauntlets, high iron greaves",
+  "weapon": "curved sabre and small round buckler",
+  "colours": [
+   "brass",
+   "navy blue",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "who": "Copper arena gladiatrix built for show bouts, stabbing with spear behind a small shield.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "curvy",
+  "look": "Gleaming copper skin, bold arched nose, turquoise glass eyes, long tail of copper chains for hair, turquoise stripes painted down her thighs",
+  "expression": "proud, challenging glare",
+  "clothes": "Gold helm with a turquoise crest, moulded copper breastplate, bare midriff, gold-edged hip plates, one armoured sleeve, strapped copper sandals",
+  "weapon": "short-bladed spear and small round shield",
+  "colours": [
+   "copper",
+   "turquoise",
+   "gold"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "who": "Four-armed fencing-school automaton who attacks and parries at once with four matching sabres.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "hunk",
+  "look": "Polished steel skin, four muscled arms, handsome lean-cheeked face, slicked-back engraved hair, thin steel goatee, oxblood lacquered eyes",
+  "expression": "calm, calculating look",
+  "clothes": "Quilt-patterned steel chest plate, oxblood red sash, brass-buckled hip guard, bare steel thighs, knee-high oxblood boots",
+  "weapon": "four matching brass-hilted sabres",
+  "colours": [
+   "polished steel",
+   "brass",
+   "oxblood red"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "who": "Famous hollow duelling armour, plated in beaten champions' pieces, fencing with longsword and parrying dagger.",
+  "member": "animated armours and golems",
+  "sex": "man",
+  "people": "living armour",
+  "body": "",
+  "look": "Tall, narrow-waisted empty suit, no two plates alike, steady white light behind a slitted duelling visor, old sword scratches across the breastplate",
+  "expression": "poised, measuring stare",
+  "clothes": "Bright steel breastplate, one bottle-green pauldron, one gilded lion-faced pauldron, mismatched gauntlets, one fluted and one plain leg, short green shoulder cape",
+  "weapon": "slender longsword and long parrying dagger",
+  "colours": [
+   "bright steel",
+   "bottle green",
+   "tarnished gold"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "who": "Undefeated tournament machine with silver face, answering every stroke with a flawless bastard sword.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "athletic",
+  "look": "Flawless silver face with high cheekbones, violet jewel eyes, long straight hair of fine silver wire, brass joints at neck and elbows",
+  "expression": "perfectly calm, superior gaze",
+  "clothes": "Silvered cuirass cut high over a bare silver waist, violet champion's sash, short plated skirt with brass edges, silver greaves",
+  "weapon": "flawless silver bastard sword",
+  "colours": [
+   "silver",
+   "violet",
+   "brass"
+  ]
+ },
+ {
+  "id": "sniper-normal-a",
+  "who": "Three-legged creeping crossbow with one glass eye, slowly cranking back for heavy bolts.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Waist-high oak crossbow body on three thin brass legs, one bulging green glass eye above the groove, small crank turning behind",
+  "expression": "squinting, patient eye",
+  "clothes": "",
+  "weapon": "its own heavy steel-armed crossbow",
+  "colours": [
+   "oak brown",
+   "brass",
+   "glass green"
+  ]
+ },
+ {
+  "id": "sniper-normal-b",
+  "who": "Kneeling markswoman automaton with a lens for one eye, firing a long flintlock rifle.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "slender",
+  "look": "Burnished bronze skin, narrow face, black lens tube for a right eye, green left eye, black wire hair in a low ponytail",
+  "expression": "still, narrowed eye",
+  "clothes": "Burnished bronze bodice, forest green shoulder cape, soot-black hip plates, black thigh straps with cartridges, one padded knee plate",
+  "weapon": "long-barrelled flintlock rifle",
+  "colours": [
+   "bronze",
+   "forest green",
+   "soot black"
+  ]
+ },
+ {
+  "id": "sniper-elite-a",
+  "who": "Whaling-dock automaton whose right arm is a harpoon gun that reels its victims in.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "lean",
+  "look": "Weathered iron skin with white salt stains, gaunt cheeks, rope-fibre beard, sea-green lamp eyes, a winch drum set in his shoulder",
+  "expression": "bleak, far-off stare",
+  "clothes": "Salt-stained iron plate over one shoulder, bare iron ribs, tan rope wound thick around his hips over an iron guard",
+  "weapon": "harpoon gun arm with barbed harpoon and rope",
+  "colours": [
+   "iron grey",
+   "sea green",
+   "rope tan"
+  ]
+ },
+ {
+  "id": "sniper-elite-b",
+  "who": "Stork-legged watch engine, tall as a house, sighting down its single long gun-barrel neck.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-tall bird shape, thin iron stilt legs, small round brass body, very long gun-barrel neck, red signal lamp eye by the muzzle",
+  "expression": "aloof, searching stare",
+  "clothes": "",
+  "weapon": "long gun-barrel neck",
+  "colours": [
+   "iron grey",
+   "brass",
+   "signal red"
+  ]
+ },
+ {
+  "id": "sniper-boss-a",
+  "who": "Huge walking observatory telescope that tracks one target and shoots iron spikes through its tube.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Huge engraved brass telescope rising from a verdigris dome shell, six crablike legs, a deep midnight blue lens glinting like an eye",
+  "expression": "vast, unblinking stare",
+  "clothes": "",
+  "weapon": "telescope tube that shoots iron spikes",
+  "colours": [
+   "brass",
+   "midnight blue",
+   "verdigris green"
+  ]
+ },
+ {
+  "id": "sniper-boss-b",
+  "who": "Towering siege automaton who kneels, unfolds the ballista on her back and shoots spear-long bolts.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "curvy",
+  "look": "Giantess with pearl-white enamel skin, long-jawed elegant face, burgundy lips, steel cable hair in one long plait, ruby lens eyes",
+  "expression": "patient, pitiless stare",
+  "clothes": "Burgundy enamel corset plate with steel edging, bare white shoulders, steel hip plates, one heavy kneeling greave, burgundy thigh-high boots",
+  "weapon": "shoulder-mounted ballista, steel arms spread like wings",
+  "colours": [
+   "pearl white",
+   "burgundy",
+   "steel grey"
+  ]
+ },
+ {
+  "id": "shooter-normal-a",
+  "who": "Squat round turret that waddles on four stub legs, spitting short bolts without pause.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Waist-high round iron dome on four stubby brass feet, one short snout barrel, two orange slit eyes, rows of fat rivets",
+  "expression": "cross little scowl",
+  "clothes": "",
+  "weapon": "short snout barrel spitting iron bolts",
+  "colours": [
+   "iron grey",
+   "furnace orange",
+   "brass"
+  ]
+ },
+ {
+  "id": "shooter-normal-b",
+  "who": "Wall-guard automaton cranking a repeating crossbow fed from the bolt drum on his back.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "hunk",
+  "look": "Warm brass skin, broad clean-shaven face, cropped hair of black iron bristles, brick-red painted band across his eyes, bare muscled chest",
+  "expression": "hard, set jaw",
+  "clothes": "Big brass shoulder plates, brick red cross-straps holding a bolt drum, black studded hip guard, black shin plates",
+  "weapon": "cranked repeating crossbow with belt-fed bolts",
+  "colours": [
+   "brass",
+   "brick red",
+   "soot black"
+  ]
+ },
+ {
+  "id": "shooter-elite-a",
+  "who": "Copper pistoleer automaton whose wrists turn like wheels, bringing up flintlock barrel after barrel.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "curvy",
+  "look": "Rosy copper skin, beauty-spot rivet by full lips, teal enamel eyelids, wavy gunmetal hair falling over one eye, wheel-shaped wrists",
+  "expression": "sultry, dangerous glance",
+  "clothes": "Engraved copper corset with teal inlay, gunmetal hip plates, teal garter bands, thigh-high gunmetal boots",
+  "weapon": "rings of flintlock barrels turning on both wrists",
+  "colours": [
+   "copper",
+   "gunmetal",
+   "teal"
+  ]
+ },
+ {
+  "id": "shooter-elite-b",
+  "who": "Walking weaver's loom that clatters without pause, shooting pointed steel shuttles across the field.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wagon-tall dark oak loom on four jointed iron legs, taut indigo threads like a veil, two lamp eyes glowing behind them",
+  "expression": "veiled, flickering stare",
+  "clothes": "",
+  "weapon": "stream of pointed steel shuttles trailing indigo thread",
+  "colours": [
+   "dark oak",
+   "indigo",
+   "steel grey"
+  ]
+ },
+ {
+  "id": "shooter-boss-a",
+  "who": "Wagon-sized iron spider-walker with a turning ring of musket barrels firing from its belly.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wagon-sized spider of blackened iron plates, eight dagger-tipped legs with brass joints, cluster of eight blood-red glass eyes",
+  "expression": "cold, many-eyed stare",
+  "clothes": "",
+  "weapon": "turning ring of musket barrels under its belly",
+  "colours": [
+   "soot black",
+   "brass",
+   "blood red"
+  ]
+ },
+ {
+  "id": "shooter-boss-b",
+  "who": "Hollow musketeer captain whose floating spare gauntlets each fire and reload pistols around him.",
+  "member": "animated armours and golems",
+  "sex": "man",
+  "people": "living armour",
+  "body": "",
+  "look": "Tall empty suit, a swirl of white powder smoke where the face should be, two gold sparks for eyes, six gauntlets floating around",
+  "expression": "swaggering, smoke-veiled stare",
+  "clothes": "Blued steel cuirass with gold trim, broad-brimmed steel helm with white plumes, white lace collar, gold sash, tall blued boots",
+  "weapon": "flintlock pistols in many floating gauntlets",
+  "colours": [
+   "blued steel",
+   "gold",
+   "white"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "Sandstone quarry golem who hurls cut blocks from the iron basket on his back.",
+  "member": "animated armours and golems",
+  "sex": "man",
+  "people": "stone golem",
+  "body": "bara",
+  "look": "Layered yellow sandstone skin, blocky handsome face, flat chiselled hair, chalk-white quarry marks across his huge chest, hollow white eyes",
+  "expression": "stolid, heavy-browed stare",
+  "clothes": "Iron harness across his bare chest holding a back basket, a sandstone hip slab hung on grey chains",
+  "weapon": "cut sandstone blocks from a back basket",
+  "colours": [
+   "sandstone yellow",
+   "iron grey",
+   "chalk white"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "Bronze discus-thrower automaton who spins at the waist and flings saw-edged discs.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "athletic",
+  "look": "Smooth bronze skin, straight-nosed statue face, blank steel eyes, short curled bronze hair with an olive wreath, geared turning waist",
+  "expression": "concentrated, lips parted",
+  "clothes": "Plain bronze chest band, short plated kilt in olive green enamel, steel wrist guard, bare bronze legs and flat sandals",
+  "weapon": "saw-edged steel throwing discs",
+  "colours": [
+   "bronze",
+   "steel grey",
+   "olive green"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "Pony-sized frog-legged catapult that hops into range and flings iron balls from its spoon arm.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pony-sized squat frog body of green copper, folded ash-wood hind legs, wide slot mouth, bulging iron eyes, long spoon arm on its back",
+  "expression": "wide-mouthed, goggling stare",
+  "clothes": "",
+  "weapon": "catapult spoon arm loaded with iron balls",
+  "colours": [
+   "verdigris green",
+   "ash wood",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "Hollow axeman's armour throwing rune-cut axes that fly back into its waiting gauntlets.",
+  "member": "animated armours and golems",
+  "sex": "man",
+  "people": "living armour",
+  "body": "",
+  "look": "Broad empty suit, ice-blue runes hanging in the dark where a face would be, frosty blue light in the open gauntlet cuffs",
+  "expression": "cold, hollow glower",
+  "clothes": "Knee-length iron scale coat, brown leather ringed belt with axe loops, nasal helm with mail curtain, brown leather boots",
+  "weapon": "rune-cut throwing axes glowing ice blue",
+  "colours": [
+   "iron grey",
+   "ice blue",
+   "leather brown"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "Enormous clockwork ape from the foundry yard, pounding forward and hurling anvils and crucibles.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-high ape of riveted dark iron, massive long arms, wrinkled copper face, orange fire behind the teeth, smoking chimney pipes on its shoulders",
+  "expression": "roaring, bared-teeth rage",
+  "clothes": "",
+  "weapon": "hurled anvils and glowing crucibles",
+  "colours": [
+   "dark iron",
+   "copper",
+   "furnace orange"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "Six-armed fairground juggler automaton who keeps knives and spiked balls whirling, then lets fly.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "voluptuous",
+  "look": "Towering, six graceful arms, cream enamel skin, cherry diamonds painted over both eyes, big cherry-red lacquered curls, brass finger joints",
+  "expression": "wide-eyed, manic stare",
+  "clothes": "Cherry and cream striped enamel bodice cut low, scalloped short brass skirt, striped stockings of enamel, brass ruff at her neck",
+  "weapon": "juggled throwing knives and spiked brass balls",
+  "colours": [
+   "cherry red",
+   "cream enamel",
+   "brass"
+  ]
+ },
+ {
+  "id": "artillerist-normal-a",
+  "who": "Cart-sized iron crab that braces its legs and lobs shells from a mortar on its back.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cart-sized crab with a pitted iron carapace, rusty red joints, wide digging claws, stalked lamp eyes, fat black mortar on its back",
+  "expression": "sideways, suspicious glare",
+  "clothes": "",
+  "weapon": "back-mounted mortar and heavy iron claws",
+  "colours": [
+   "iron grey",
+   "rust red",
+   "soot black"
+  ]
+ },
+ {
+  "id": "artillerist-normal-b",
+  "who": "Barrel-bellied automaton who swings his gut hatch open and fires the bombard inside.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "musclegut",
+  "look": "Ruddy brass skin, jowly rugged face, dark brown bristle sideburns, bald riveted head, thick arms, orange glow leaking from his round belly",
+  "expression": "puffed cheeks, furious eyes",
+  "clothes": "Hinged round belly plate standing open, dark brown shoulder straps, brass hip guard, dark brown boots with iron spikes",
+  "weapon": "short bombard inside his belly",
+  "colours": [
+   "brass",
+   "furnace orange",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "artillerist-elite-a",
+  "who": "Broad-hipped rampart gunner automaton who fires sprays of grapeshot from a shoulder-borne ship's cannon.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "thick",
+  "look": "Dark gunmetal skin, wide strong face, scar-like weld across one brow, royal blue eyes, brass hair cropped at the sides",
+  "expression": "bold, chin-up defiance",
+  "clothes": "Gunmetal breastplate, brass shoulder cradle, bare gunmetal stomach, royal blue sash, wide brass tassets over heavy thighs",
+  "weapon": "ship's cannon carried on her shoulder",
+  "colours": [
+   "gunmetal",
+   "brass",
+   "royal blue"
+  ]
+ },
+ {
+  "id": "artillerist-elite-b",
+  "who": "Self-rolling wheeled rack that tilts back and looses a hundred fire-arrows in one volley.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wagon-sized red lacquered box rack on spiked iron wheels, honeycomb front packed with arrows, smouldering fuses, two painted angry eyes",
+  "expression": "painted, furious glare",
+  "clothes": "",
+  "weapon": "rack of a hundred fire-arrows",
+  "colours": [
+   "lacquer red",
+   "iron grey",
+   "furnace orange"
+  ]
+ },
+ {
+  "id": "artillerist-boss-a",
+  "who": "Six-legged great bombard with a roaring lion's muzzle, blasting stone shot through whole lines.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ship-long cast bronze barrel on six clawed black iron legs, muzzle shaped as a lion's head with gilded mane and eyes",
+  "expression": "gaping lion's roar",
+  "clothes": "",
+  "weapon": "lion-mouthed bombard firing stone shot",
+  "colours": [
+   "bronze",
+   "soot black",
+   "gold"
+  ]
+ },
+ {
+  "id": "artillerist-boss-b",
+  "who": "Walking iron keep on elephantine legs, opening every gunport to fire a full broadside.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Castle-sized round iron tower on four elephantine legs, green copper roof, smoking chimneys, rows of gunports glowing orange, gate like a jaw",
+  "expression": "looming, fire-lit scowl",
+  "clothes": "",
+  "weapon": "rows of cannons behind iron gunports",
+  "colours": [
+   "iron grey",
+   "verdigris green",
+   "furnace orange"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "A pot-bellied walking stove that sweeps three flame nozzles across everyone in front.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Chest-high cast-iron stove, round sooty belly, bandy clawed legs, crooked chimney, two glowing vent eyes above a grated furnace mouth",
+  "expression": "grumpy glowing glare",
+  "clothes": "",
+  "weapon": "three copper flame nozzles on jointed pipe arms",
+  "colours": [
+   "soot black",
+   "furnace orange",
+   "copper"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "A copper automaton with spinning rune rings who throws forked lightning at everybody.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "curvy",
+  "look": "Smooth copper skin, heart-shaped adult face, swept-up hair of fine copper wire, electric blue eyes, thin sparks crossing her cheeks",
+  "expression": "cool, parted lips",
+  "clothes": "Bodice of tightly coiled copper wire, soot-black hip plates, three rune-cut copper rings floating round her waist like a skirt",
+  "weapon": "forked blue lightning from her fingertips",
+  "colours": [
+   "copper",
+   "electric blue",
+   "soot black"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "A basalt golem veined with molten rock who stamps fire runes beneath the squad.",
+  "member": "animated armours and golems",
+  "sex": "man",
+  "people": "stone golem",
+  "body": "hunk",
+  "look": "Black basalt skin split by glowing lava veins, square handsome face, cropped ridged stone hair, burning red eyes, steaming shoulders",
+  "expression": "jaw set, scowling",
+  "clothes": "Cracked basalt slabs hung round his hips on an iron belt, wide iron wristbands, bare chest and legs",
+  "weapon": "stamping feet that light erupting fire runes",
+  "colours": [
+   "basalt black",
+   "lava red",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "A walking pipe organ that plays itself, blasting scalding steam from all its pipes.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wagon-tall walnut organ on six carved clawed legs, ranks of tin pipes like a crown, yellowed keys gaping like teeth",
+  "expression": "wide toothy gape",
+  "clothes": "",
+  "weapon": "scalding steam from rows of tin pipes",
+  "colours": [
+   "walnut brown",
+   "tin silver",
+   "gold"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "A vast floating orrery whose circling planets catch fire and crash down upon everyone.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-sized nest of turning brass rings around a blazing glass sun with one dark slit pupil, coloured glass planets circling it",
+  "expression": "cold unblinking stare",
+  "clothes": "",
+  "weapon": "burning glass planets flung from its rings",
+  "colours": [
+   "brass",
+   "deep blue",
+   "fiery orange"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "A towering blast-furnace matron whose skirt of iron doors opens to pour out fire.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "voluptuous",
+  "look": "Giantess with rose-copper skin, full-lipped mature face, hair of rolling black smoke pinned by iron spikes, white-hot eyes",
+  "expression": "haughty, heavy-lidded",
+  "clothes": "Blackened iron corset with glowing seams, bare copper shoulders, wide skirt of hinged furnace doors open at the front over long legs",
+  "weapon": "waves of fire from her furnace-door skirt",
+  "colours": [
+   "soot black",
+   "furnace orange",
+   "rose copper"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "who": "A scribe automaton who pens one glowing rune in the air and sends it flying.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "slender",
+  "look": "White porcelain skin with brass joints, fine narrow face, painted side-parted black hair, ink-blue glass eyes, ink-stained fingertips",
+  "expression": "calm, exact focus",
+  "clothes": "Fitted porcelain chest plate with blue painted scrollwork, long ink-blue loincloth trimmed with brass, inkwell on a thin belt",
+  "weapon": "long brass pen drawing a glowing blue rune",
+  "colours": [
+   "porcelain white",
+   "ink blue",
+   "brass"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "who": "A floating burning-glass ringed with claws that focuses one searing white beam.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Shield-sized thick round lens like a huge eye, held in a brass ring with eight hooked claws, white glare at its centre",
+  "expression": "piercing blank stare",
+  "clothes": "",
+  "weapon": "searing white beam from its lens",
+  "colours": [
+   "brass",
+   "clear glass",
+   "white gold"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "who": "A polished obsidian golem who draws power into her chest gem and releases one bolt.",
+  "member": "animated armours and golems",
+  "sex": "woman",
+  "people": "stone golem",
+  "body": "curvy",
+  "look": "Glossy black obsidian skin, sharp-cheeked face, long hair of smooth volcanic glass shards, glowing violet eyes, large violet gem in her breastbone",
+  "expression": "icy, chin raised",
+  "clothes": "Faceted obsidian bodice bound with silvered iron bands, matching high-cut hip plates, silver armlets, bare glassy thighs",
+  "weapon": "violet bolt from her chest gem",
+  "colours": [
+   "obsidian black",
+   "violet",
+   "silver"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "who": "A hollow robed armour that lifts its visor and looses a lance of green fire.",
+  "member": "animated armours and golems",
+  "sex": "man",
+  "people": "living armour",
+  "body": "",
+  "look": "Tall gaunt suit with nothing inside, long beaked helm, green fire burning where a face should be, smoke leaking from the gorget",
+  "expression": "blazing faceless stare",
+  "clothes": "Tarnished silver plate etched with fine runes, ragged ash-grey hooded mantle, long torn grey robe skirts hanging below the breastplate",
+  "weapon": "lance of green fire from its open visor",
+  "colours": [
+   "tarnished silver",
+   "ash grey",
+   "green"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "who": "A tall sundial-crowned automaton who gathers daylight between her palms and strikes one foe down.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "slender",
+  "look": "Towering, ivory enamel skin, long serene face, straight floor-length hair of gold thread, pale sky-blue eyes, great golden sundial crown",
+  "expression": "serene, merciless gaze",
+  "clothes": "Sunray collar of gold blades, gilded bodice bare at the midriff, ivory plate skirt slit to both hips, gold sandals",
+  "weapon": "blazing shaft of daylight between her palms",
+  "colours": [
+   "gold",
+   "ivory",
+   "sky blue"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "who": "House-high talking bronze head that crawls on iron struts and speaks one killing rune.",
+  "member": "animated armours and golems",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Colossal bearded bronze head on six crooked iron struts, verdigris tear streaks, hinged jaw, blank white eyes, crimson light deep in its throat",
+  "expression": "solemn, mouth falling open",
+  "clothes": "",
+  "weapon": "crimson rune bolt spoken from its hinged mouth",
+  "colours": [
+   "dark bronze",
+   "crimson",
+   "verdigris green"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-a",
+  "who": "A furnace-chested automaton who heats his broad sword in his own ribs, then charges.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "hunk",
+  "look": "Warm copper skin, strong-jawed face with riveted cheekbones, short swept-back copper hair, orange eyes, fire glowing between his ribs",
+  "expression": "fierce, teeth bared",
+  "clothes": "Soot-black grated chest plate open over the furnace, copper hip guard, black forearm plates, bare copper thighs",
+  "weapon": "broad sword heated glowing orange",
+  "colours": [
+   "copper",
+   "furnace orange",
+   "soot black"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-b",
+  "who": "A frost-rimed hollow armour that cuts with a rune-frozen blade of ice.",
+  "member": "animated armours and golems",
+  "sex": "woman",
+  "people": "living armour",
+  "body": "",
+  "look": "Slim empty suit furred with frost, smooth helm with a narrow slit, pale blue light within, cold mist spilling from every joint",
+  "expression": "blank, frozen stillness",
+  "clothes": "Slender white-frosted plate with a narrow waist, small pointed shoulder plates, tassets hung with icicles, stiff frozen scarf at the neck",
+  "weapon": "long ice blade on a rune-cut iron hilt",
+  "colours": [
+   "frost white",
+   "pale blue",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-a",
+  "who": "A smelter golem whose molten forearms pour into glowing blades and harden midswing.",
+  "member": "animated armours and golems",
+  "sex": "man",
+  "people": "iron golem",
+  "body": "bara",
+  "look": "Huge dark iron body, blunt heavy-browed face, bald head, beard of hanging slag drips, molten yellow eyes, forearms glowing liquid",
+  "expression": "smouldering, brows lowered",
+  "clothes": "Broad slag-crusted iron belt, thick hip plates rimmed with hardened drips, bare iron chest and legs",
+  "weapon": "two long molten blades flowing from his forearms",
+  "colours": [
+   "dark iron",
+   "molten yellow",
+   "slag grey"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-b",
+  "who": "A lightning-rod automaton who leaps in swinging a crackling copper glaive.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "athletic",
+  "look": "White enamel skin, angular face, short spiked copper hair standing on end, tall copper rod on her back, white glowing eyes",
+  "expression": "wild, wide-eyed",
+  "clothes": "Storm-blue enamel cuirass cut above the navel, copper hip plates, blue knee-high greaves, copper chain trailing from one ankle",
+  "weapon": "copper glaive crackling with white lightning",
+  "colours": [
+   "storm blue",
+   "copper",
+   "white"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-a",
+  "who": "A giant black chess queen who sweeps forward with a flaming greatsword.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "curvy",
+  "look": "Giantess with glossy ivory skin, regal arched-browed face, black lacquer hair in a smooth coiled bun, flame-orange eyes, black painted lips",
+  "expression": "imperious, looking down",
+  "clothes": "Tall notched chess-queen crown, strapless black lacquer bodice edged in ivory, flared black plate skirt split high over ivory legs",
+  "weapon": "flaming black greatsword",
+  "colours": [
+   "lacquer black",
+   "ivory",
+   "flame orange"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "who": "A walking windmill that wades into the fight, its four bladed sails wheeling with fire.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tower-tall charred timber windmill on two thick beam legs, cracked shingle cap, two burning windows for eyes, door like a splintered maw",
+  "expression": "burning, gaping rage",
+  "clothes": "",
+  "weapon": "four wheeling iron sail-blades wreathed in fire",
+  "colours": [
+   "charred brown",
+   "flame orange",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "summoner-normal-a",
+  "who": "A walking brass beehive that sends out swarms of needle-tailed clockwork wasps.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Waist-high ribbed brass hive on five spindly black legs, honey-yellow light in its round door, tiny wasps crawling over it",
+  "expression": "humming, twitchy menace",
+  "clothes": "",
+  "weapon": "swarm of needle-tailed clockwork wasps",
+  "colours": [
+   "brass",
+   "honey yellow",
+   "soot black"
+  ]
+ },
+ {
+  "id": "summoner-normal-b",
+  "who": "A painted nesting-doll automaton who opens at the waist, releasing smaller knife-carrying copies of herself.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "thick",
+  "look": "Glossy painted wood skin, broad-cheeked mature face, black painted hair with centre parting, dark lined eyes, round red cheek spots, waist seam",
+  "expression": "blank, sideways painted stare",
+  "clothes": "Black bodice painted with poppies and gold leaves, wide rounded poppy-red enamel skirt, red painted headscarf edged in gold",
+  "weapon": "smaller painted dolls carrying knives",
+  "colours": [
+   "poppy red",
+   "black",
+   "gold"
+  ]
+ },
+ {
+  "id": "summoner-elite-a",
+  "who": "A puppet-theatre automaton with wire-spooled fingers who sends armed marionettes to fight for him.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "lean",
+  "look": "Pale carved wooden face with hinged jaw, high cheekbones, slick plum-black lacquered hair, thin painted moustache, half-closed brass eyes, long spooled fingers",
+  "expression": "sly, one brow raised",
+  "clothes": "Plum enamel waistcoat plate open over a bare wooden chest, brass hip guard, plum cravat, brass-buttoned cuffs",
+  "weapon": "two sword-armed wooden marionettes on wires",
+  "colours": [
+   "plum purple",
+   "brass",
+   "pale wood"
+  ]
+ },
+ {
+  "id": "summoner-elite-b",
+  "who": "A walking iron armoury cabinet that throws its doors wide and marches out empty suits.",
+  "member": "animated armours and golems",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Twice man-high studded iron cabinet on four clawed feet, dark green painted panels, cold blue light and helmets crowding inside",
+  "expression": "yawning, hungry darkness",
+  "clothes": "",
+  "weapon": "empty armoured suits with halberds, slamming iron doors",
+  "colours": [
+   "iron grey",
+   "dark green",
+   "cold blue"
+  ]
+ },
+ {
+  "id": "summoner-boss-a",
+  "who": "A renegade master artificer who calls up war machines with a brass command gauntlet.",
+  "member": "artificers",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Tanned, soot-smudged skin, ruggedly handsome stubbled face, tousled chestnut hair, amber eyes, old burn scar across his left chest",
+  "expression": "cocky, crooked smirk",
+  "clothes": "Brown leather apron hanging open over a bare muscled chest, loaded tool belt, tight dark breeches, heavy buckled boots",
+  "weapon": "glowing brass command gauntlet, small clockwork war machines",
+  "colours": [
+   "leather brown",
+   "brass",
+   "furnace orange"
+  ]
+ },
+ {
+  "id": "summoner-boss-b",
+  "who": "Infamous toymaker who blows a brass whistle, marching out ranks of knee-high tin soldiers.",
+  "member": "artificers",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Deep brown skin, striking full-lipped mature face, cloud of black curls pinned with tiny brass gears, dark eyes, jeweller's loupe over one",
+  "expression": "cool, commanding stare",
+  "clothes": "Oxblood leather waistcoat laced low over a bare midriff, short tan leather work apron, tight black breeches, brass-buckled boots",
+  "weapon": "brass whistle and clockwork tin soldiers with sharp bayonets",
+  "colours": [
+   "oxblood red",
+   "brass",
+   "tin silver"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "A hunched brass repair spider that welds damaged machines and casts rune shields over them.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Calf-sized hunched spider of scorched brass plates, six hooked legs, two long raised welding claws, one smoked-glass eye, yellow runes along its back",
+  "expression": "cold, fixed one-eyed glare",
+  "clothes": "",
+  "weapon": "white-hot welding claws, glowing yellow rune shields",
+  "colours": [
+   "scorched brass",
+   "soot black",
+   "rune yellow"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "A winding-maid automaton with a huge brass key who winds up allies to strike faster.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "curvy",
+  "look": "White enamel skin, pretty oval face, black lacquered chin-length bob, brass-ringed grey eyes, tiny beauty spot, small winding key in her back",
+  "expression": "prim, lips pursed",
+  "clothes": "Low-cut black enamel bodice, short white apron plate over black hip plates, white frilled metal headband, black thigh-high leg plates",
+  "weapon": "huge brass winding key held like a staff",
+  "colours": [
+   "black",
+   "white enamel",
+   "brass"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "A field engineer who patches broken machines midfight and hammers glowing ward plates onto them.",
+  "member": "artificers",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Fair ruddy skin, broad bearded face, thick braided red beard, shaved sides with a short red topknot, grey eyes, hairy scarred chest",
+  "expression": "gruff, brow furrowed",
+  "clothes": "Tan leather harness strapped across a bare chest, heavy riveted gloves, patched grey work trousers low on the hips, iron-toed boots",
+  "weapon": "riveting hammer and glowing orange ward plates",
+  "colours": [
+   "tan leather",
+   "iron grey",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "A rune-tuner who strikes a tall tuning fork, making every machine's runes blaze stronger.",
+  "member": "artificers",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Light golden skin, elegant fine-boned face, long straight black hair in a high ponytail, narrow dark eyes, jade ear studs",
+  "expression": "cool, listening intently",
+  "clothes": "Cropped dark red leather vest with a bare midriff, brass-buckled red leather shorts, long gloves, soft knee boots, jade belt charm",
+  "weapon": "staff-tall brass tuning fork and small striker",
+  "colours": [
+   "dark red leather",
+   "brass",
+   "jade green"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "A towering grandfather clock that turns its hands backward, undoing its allies' damage.",
+  "member": "clockwork machines",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Three-man-high mahogany clock on four brass lion feet, white moon-faced dial with moving painted eyes, heavy pendulum swinging behind cracked glass",
+  "expression": "solemn sidelong stare",
+  "clothes": "",
+  "weapon": "great swinging brass pendulum, backward-turning glowing hands",
+  "colours": [
+   "mahogany red",
+   "brass",
+   "moon white"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "A towering war-drummer automaton whose rune-lit kettledrums quicken machines and raise shields with every beat.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "hunk",
+  "look": "Giant with burnished black iron skin, proud broad-nosed face, long silver wire dreadlocks, warm amber eyes, silver rune bands inlaid on his arms",
+  "expression": "stern, roaring the beat",
+  "clothes": "Black iron shoulder plates, silver drum harness crossing a bare chest, plated black hip guard, silver shin guards",
+  "weapon": "two rune-lit kettledrums and heavy silver-headed mallets",
+  "colours": [
+   "soot black",
+   "silver",
+   "warm amber"
+  ]
+ },
+ {
+  "id": "paladin-normal-a",
+  "who": "A hollow crypt-guard armour with warhammer and lamp-set shield whose glow closes rents in metal.",
+  "member": "animated armours and golems",
+  "sex": "man",
+  "people": "living armour",
+  "body": "",
+  "look": "Broad empty suit of ancient bronze, round-topped helm with a cross-shaped slit, soft gold light inside, cobwebs at the joints",
+  "expression": "solemn, empty gaze",
+  "clothes": "Old bronze plate with worn engraving, tattered ash-grey tabard to the knees, dented round shoulder plates, heavy bronze boots",
+  "weapon": "bronze warhammer, round shield with a glowing lamp",
+  "colours": [
+   "old bronze",
+   "ash grey",
+   "lamp gold"
+  ]
+ },
+ {
+  "id": "paladin-normal-b",
+  "who": "A white-enamelled infirmary guardian who shields damaged allies, mends their plates and swings a mace.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "athletic",
+  "look": "Pale brass skin, firm square-jawed face, brass hair in a neat crown braid, glowing mint-green eyes, hairline chip across one brow",
+  "expression": "steady, unyielding",
+  "clothes": "White enamel cuirass with a mint-green rune, short brass-edged white plate skirt, white pauldrons, bare brass thighs above white greaves",
+  "weapon": "flanged brass mace, tall white enamel shield",
+  "colours": [
+   "white enamel",
+   "brass",
+   "mint green"
+  ]
+ },
+ {
+  "id": "paladin-elite-a",
+  "who": "A marble temple-porch golem who fights with a broken column and pulses with mending runes.",
+  "member": "animated armours and golems",
+  "sex": "woman",
+  "people": "stone golem",
+  "body": "voluptuous",
+  "look": "Tall white marble woman, classical straight-nosed face, carved wavy hair bound up, blank softly glowing blue eyes, gold-filled cracks across her body",
+  "expression": "grave, distant calm",
+  "clothes": "Carved marble drapery clinging over chest and hips, one shoulder and leg bare, gold seams running through the folds",
+  "weapon": "broken fluted marble column swung two-handed",
+  "colours": [
+   "marble white",
+   "gold",
+   "soft blue"
+  ]
+ },
+ {
+  "id": "paladin-elite-b",
+  "who": "A bell-bodied automaton who strikes his own chest with a hammer, each toll mending allies.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "bear",
+  "look": "Wide bronze body shaped like a great bell, weathered broad face, bushy cast-bronze beard, bald green-stained head, deep-set dull gold eyes",
+  "expression": "heavy, mournful frown",
+  "clothes": "Great bronze bell torso with raised lettering bands, iron hip plates on a thick chain belt, iron wrist cuffs",
+  "weapon": "long-handled iron bell hammer",
+  "colours": [
+   "bell bronze",
+   "iron grey",
+   "verdigris green"
+  ]
+ },
+ {
+  "id": "paladin-boss-a",
+  "who": "A gilded colossus with an undying furnace heart who relights fallen machines and sweeps a greatmace.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "hunk",
+  "look": "Colossal golden body, noble heroic face, curling cast-gold hair and short beard, blazing orange eyes, furnace heart burning behind a chest grate",
+  "expression": "majestic, wrathful",
+  "clothes": "Gilded shoulder and arm plates, open heart grate on a bare golden chest, deep red enamel tassets, gilded greaves",
+  "weapon": "enormous golden greatmace with a burning head",
+  "colours": [
+   "gold",
+   "furnace orange",
+   "deep red"
+  ]
+ },
+ {
+  "id": "paladin-boss-b",
+  "who": "A towering hollow standard-bearer whose banner-spear rallies and mends every suit behind her shield.",
+  "member": "animated armours and golems",
+  "sex": "woman",
+  "people": "living armour",
+  "body": "",
+  "look": "Giant empty suit of mirror-bright steel, tall winged helm, purple light behind a graceful face-shaped visor, long purple horsehair crest",
+  "expression": "proud, unmoving mask",
+  "clothes": "Bright steel plate edged in gold, shaped breastplate, long plated skirts, royal purple sash, steel wings on the helm",
+  "weapon": "spear with long purple banner, steel tower shield",
+  "colours": [
+   "bright steel",
+   "royal purple",
+   "gold"
+  ]
+ },
+ {
+  "id": "animal-master-normal-a",
+  "who": "A falconer automaton who launches a clockwork falcon from his fist to tear at faces.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "lean",
+  "look": "Brushed steel skin, hawk-nosed narrow face, steel hair tied at the nape, sharp yellow glass eyes, talon scratches down one cheek",
+  "expression": "keen, narrowed eyes",
+  "clothes": "Hunter-green enamel chest plate, long brass falconer's glove, green hip guard with a brass lure, slim steel greaves",
+  "weapon": "clockwork falcon with razor talons and steel feathers",
+  "colours": [
+   "hunter green",
+   "brass",
+   "steel grey"
+  ]
+ },
+ {
+  "id": "animal-master-normal-b",
+  "who": "A stable-hand automaton who holds a snorting clockwork boar by its chain, then lets it charge.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "thick",
+  "look": "Ruddy copper skin, strong round-cheeked mature face, two thick braids of copper cable, brown glass eyes, dented nose, powerful arms",
+  "expression": "tough, jaw clenched",
+  "clothes": "Riveted copper bodice with bare shoulders, barn-red neckerchief, iron hip plates, heavy iron boots, barn-red cuffs",
+  "weapon": "iron clockwork boar with sickle tusks, on a chain",
+  "colours": [
+   "copper",
+   "iron grey",
+   "barn red"
+  ]
+ },
+ {
+  "id": "animal-master-elite-a",
+  "who": "Arena beast-keeper automaton who cracks a wire whip and drives her brass lion onto foes.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "curvy",
+  "look": "Dark bronze skin, striking full-lipped face, long loose waves of black wire hair, golden eyes, three claw gouges across her bare stomach",
+  "expression": "fierce, commanding glare",
+  "clothes": "Open-faced bronze helm with a scarlet crest, scarlet enamel breastplate cut above the midriff, bronze-studded hip plates, one clawed-up bronze arm guard, scarlet greaves",
+  "weapon": "long black wire whip and roaring brass lion",
+  "colours": [
+   "scarlet",
+   "dark bronze",
+   "brass"
+  ]
+ },
+ {
+  "id": "animal-master-elite-b",
+  "who": "A hollow huntsman's armour that sounds a horn to send its iron stag goring through ranks.",
+  "member": "animated armours and golems",
+  "sex": "man",
+  "people": "living armour",
+  "body": "",
+  "look": "Tall lean empty suit of dark iron, helm crowned with branching antlers, ghost-blue light behind the eye slits, dead leaves caught in joints",
+  "expression": "hollow, haunting stare",
+  "clothes": "Dark iron plate etched with oak leaves, ragged autumn-brown half-cloak, wide brown belt, tall iron boots",
+  "weapon": "hunting horn and iron stag with bladed antlers",
+  "colours": [
+   "dark iron",
+   "autumn brown",
+   "ghost blue"
+  ]
+ },
+ {
+  "id": "animal-master-boss-a",
+  "who": "A royal menagerie keeper automaton who walks beside a clockwork war elephant, directing it by goad.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "bara",
+  "look": "Massive polished brass body, handsome wide face, thick curled brass moustache, smooth head with a ruby set in the brow, dark red eyes",
+  "expression": "lordly, unimpressed",
+  "clothes": "Broad ruby-jewelled collar, brass chest straps over a bare metal chest, ruby-red plated kilt, heavy brass bracelets and anklets",
+  "weapon": "long hooked goad, clockwork war elephant with bladed tusks",
+  "colours": [
+   "brass",
+   "ruby red",
+   "elephant grey"
+  ]
+ },
+ {
+  "id": "animal-master-boss-b",
+  "who": "A serpent-charmer automaton whose piping raises two giant iron cobras that strike at her command.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "voluptuous",
+  "look": "Gleaming dark gold skin, sultry face, heavy-lidded emerald eyes, waist-length hair of fine gold chains, emerald scales inlaid along her hips",
+  "expression": "hypnotic, sultry gaze",
+  "clothes": "Gold filigree bra plate, coin-hung hip plates with a long emerald-green chain veil behind, bare belly, stacked gold bangles",
+  "weapon": "long golden pipe and two giant iron cobras",
+  "colours": [
+   "gold",
+   "emerald green",
+   "dark iron"
+  ]
+ },
+ {
+  "id": "monk-normal-a",
+  "who": "An iron-banded sparring-hall golem who strikes with rapid palms and knits its own splinters.",
+  "member": "animated armours and golems",
+  "sex": "man",
+  "people": "wooden golem",
+  "body": "hunk",
+  "look": "Polished hardwood body with flowing grain, calm carved face, smooth bald head, warm glowing knothole eyes, practice dents across his chest",
+  "expression": "composed, watchful",
+  "clothes": "Iron bands round chest, arms and shins, thick tan rope belt, carved wooden hip plates, bare wooden feet",
+  "weapon": "bare hardwood palms",
+  "colours": [
+   "polished wood",
+   "iron grey",
+   "rope tan"
+  ]
+ },
+ {
+  "id": "monk-normal-b",
+  "who": "A spring-fisted boxer automaton who punches in flurries, then turns her own key to recover.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "athletic",
+  "look": "Bright brass skin, scrappy face with a bent nose, copper hair in tight rows of braids, cobalt eyes, large key in her side",
+  "expression": "cocky, chin tucked",
+  "clothes": "Scuffed brass chest plate leaving the belly bare, short cobalt-blue enamel trunks, copper ankle guards, wide copper belt",
+  "weapon": "copper fists on coiled springs",
+  "colours": [
+   "brass",
+   "cobalt blue",
+   "copper"
+  ]
+ },
+ {
+  "id": "monk-elite-a",
+  "who": "Lean iron pit-fighter automaton who strikes with elbows and knees, rewinding his mainspring between flurries.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "lean",
+  "look": "Dark iron skin over sinewy cable muscles, gaunt handsome face, shaved head, saffron eyes, great blue steel mainspring coiled in his open belly",
+  "expression": "hard, unblinking glare",
+  "clothes": "Saffron enamel hip guard with a short front plate, saffron bands on both upper arms, blued steel caps on elbows and knees, bare feet",
+  "weapon": "blued steel elbows, knees and open iron palms",
+  "colours": [
+   "dark iron",
+   "tempered blue",
+   "saffron"
+  ]
+ },
+ {
+  "id": "monk-elite-b",
+  "who": "A jade temple-guardian golem who fights with sweeping high kicks, drinking light from floor runes to heal.",
+  "member": "animated armours and golems",
+  "sex": "woman",
+  "people": "stone golem",
+  "body": "slender",
+  "look": "Translucent jade skin, fine adult face with high cheekbones, carved hair in a looped topknot, glowing white eyes, light rising through long legs",
+  "expression": "fierce, disdainful focus",
+  "clothes": "Carved jade halter wrap baring the waist, bronze sash, narrow jade loincloth panels open at both hips, bronze anklets, bare feet",
+  "weapon": "stone-hard jade shins and heels trailing white light",
+  "colours": [
+   "jade green",
+   "bronze",
+   "soft white"
+  ]
+ },
+ {
+  "id": "monk-boss-a",
+  "who": "A huge bronze wrestler automaton who slams foes and welds his wounds with furnace breath.",
+  "member": "clockwork machines",
+  "sex": "man",
+  "people": "automaton",
+  "body": "musclegut",
+  "look": "Giant bronze body with a heavy round belly, thick-necked face, short cast beard, small oiled topknot, orange glow in mouth, weld-scarred shoulders",
+  "expression": "snorting, fiery glower",
+  "clothes": "Wide embossed bronze wrestling belt, indigo enamel plated loincloth, indigo cord round the topknot, bare chest and feet",
+  "weapon": "huge grappling bronze hands and furnace breath",
+  "colours": [
+   "bronze",
+   "furnace orange",
+   "indigo"
+  ]
+ },
+ {
+  "id": "monk-boss-b",
+  "who": "A mirror-bright automaton who strikes in a blur as liquid metal refills her cracks.",
+  "member": "clockwork machines",
+  "sex": "woman",
+  "people": "automaton",
+  "body": "slender",
+  "look": "Flawless mirror-silver skin, sleek ageless face, slicked-back liquid silver hair, ice-blue eyes without pupils, black joints beading with quicksilver",
+  "expression": "utterly still, detached",
+  "clothes": "Seamless high-necked silver bodice with open back, smooth high-cut silver hip plates, soot-black bands at wrists, waist and knees",
+  "weapon": "bare silver hands with quicksilver-edged fingers",
+  "colours": [
+   "mirror silver",
+   "soot black",
+   "ice blue"
+  ]
+ }
+]

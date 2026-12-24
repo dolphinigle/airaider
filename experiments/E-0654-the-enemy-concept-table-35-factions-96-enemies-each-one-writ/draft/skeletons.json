@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Rogue",
+   "Rattling bones cannot sneak, and old champions fight face to face"
+  ],
+  "Ranged": [
+   "Alchemist",
+   "The dead do not brew, and poison means nothing to them"
+  ],
+  "Magic": [
+   "Hexer",
+   "Their curses already belong to the dead witches and shamans"
+  ],
+  "Spirit": [
+   "Monk",
+   "Dry finger bones make poor fists, with no flesh to heal"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead shield-bearer who plants a tall rotting pavise and jabs around it with a spear",
+   "wears": "rusted kettle hat, torn mail shirt",
+   "colours": [
+    "bone",
+    "rust",
+    "faded red"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Ancient shieldwoman who holds the line behind a round bronze shield, stabbing with a shortsword",
+   "wears": "crested bronze helmet, green bronze breastplate, ragged skirt",
+   "colours": [
+    "verdigris",
+    "bone",
+    "dark crimson"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "skeletal beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Giant tortoise skeleton that blocks the way with its cracked shell and snaps with its beak",
+   "wears": "iron plates riveted on its shell",
+   "colours": [
+    "bone",
+    "moss green",
+    "old iron"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead tomb bodyguard who catches every blow on two shields and bashes with their rims",
+   "wears": "black lacquered scale armour, bronze face mask",
+   "colours": [
+    "black",
+    "bronze",
+    "grave blue"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead bridge captain who never gave ground, with an arrow-studded tower shield and heavy mace",
+   "wears": "dented black plate, arrows stuck through it",
+   "colours": [
+    "old iron",
+    "bone",
+    "grave blue"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "bone construct",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Walking ossuary wall of stacked skulls and thighbones that shuts off the field and crushes",
+   "wears": "rusted cemetery gates across its chest",
+   "colours": [
+    "bone",
+    "rust",
+    "earth brown"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead foot soldier who drags a two-handed iron maul and swings it in slow arcs",
+   "wears": "rusted sallet, rotten padded coat",
+   "colours": [
+    "old iron",
+    "bone",
+    "mustard"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "orc skeleton",
+   "body": "",
+   "enemy": "Broad tusked orc skeleton who brings a studded iron club down with both hands",
+   "wears": "hide chest wrap, spiked iron shoulder plate",
+   "colours": [
+    "yellowed bone",
+    "rust",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead headsman who lines up one slow, terrible chop with his wide execution axe",
+   "wears": "torn black hood, broad belt, dark breeches",
+   "colours": [
+    "black",
+    "bone",
+    "dried-blood red"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "bone construct",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Lopsided troll-sized bone golem that pounds with one huge club arm of fused thighbones",
+   "wears": "rusty chains binding its joints",
+   "colours": [
+    "bone",
+    "rust",
+    "grave blue"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "cyclops skeleton",
+   "body": "",
+   "enemy": "Towering cyclops skeleton, one blue light in his skull, who swings a stone-headed hammer",
+   "wears": "kilt of hides, belt of dented shields",
+   "colours": [
+    "bone",
+    "slate grey",
+    "grave blue"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "skeletal beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "War mammoth skeleton that tramples shield lines and sweeps men aside with iron-capped tusks",
+   "wears": "bronze war mask, rotten hanging tapestries",
+   "colours": [
+    "bone",
+    "verdigris",
+    "faded crimson"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead man-at-arms who fights steadily with a notched longsword and a plain heater shield",
+   "wears": "rusted breastplate, mail coif, blue tabard rags",
+   "colours": [
+    "rust",
+    "bone",
+    "grave blue"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead hired swordswoman who cuts with a curved sabre and parries with a small buckler",
+   "wears": "open barbute, leather corselet, green sash",
+   "colours": [
+    "old iron",
+    "faded green",
+    "bone"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead duelling master who fences in perfect form with a rapier and parrying dagger",
+   "wears": "wide plumed hat, moth-eaten blue doublet, lace",
+   "colours": [
+    "grave blue",
+    "bone",
+    "tarnished silver"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead eastern blade mistress who draws, cuts and turns with one long curved sword",
+   "wears": "cracked red lacquer armour, tattered dark sleeves",
+   "colours": [
+    "lacquer red",
+    "bone",
+    "black"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead knight champion of a hundred duels, unmatched with longsword cut, thrust and pommel",
+   "wears": "engraved full plate, long tattered blue cloak",
+   "colours": [
+    "old iron",
+    "grave blue",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Famous dead mercenary captain who fights with a broadsword and a heavy flintlock pistol",
+   "wears": "black half-plate, torn red banner as sash",
+   "colours": [
+    "black",
+    "blood red",
+    "bone"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead prisoner buried in irons who rushes in, whipping his broken shackle chains",
+   "wears": "iron manacles, ragged prison trousers",
+   "colours": [
+    "bone",
+    "rust",
+    "dirty grey"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "skeletal beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Riderless warhorse skeleton that charges into the ranks, kicking, stamping and biting",
+   "wears": "rusted horse face-plate, shredded blue cloth",
+   "colours": [
+    "bone",
+    "rust",
+    "grave blue"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Headless skeleton who whirls his own howling skull on a chain like a flail",
+   "wears": "iron neck collar, ragged plaid kilt",
+   "colours": [
+    "bone",
+    "old iron",
+    "dull green"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "skeletal beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Great boar skeleton, stuck with broken hunting spears, that gores in one mad charge",
+   "wears": "snapped spears, frayed hunting ropes",
+   "colours": [
+    "dark bone",
+    "rust",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead arena champion who spins through her foes with two hooked swords and no shield",
+   "wears": "finned bronze helmet, one armguard, red loincloth",
+   "colours": [
+    "verdigris",
+    "bone",
+    "arena red"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "minotaur skeleton",
+   "body": "",
+   "enemy": "Huge minotaur skeleton who charges horns first, then hacks with a double-headed bronze axe",
+   "wears": "bronze nose ring, rope belt, short loincloth",
+   "colours": [
+    "bone",
+    "bronze",
+    "deep brown"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead crossbowman who kneels at the back and shoots slow, heavy bolts through armour",
+   "wears": "mail hood, faded quilted gambeson",
+   "colours": [
+    "ochre",
+    "bone",
+    "old iron"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead huntress who bends a tall yew longbow and looses one broad barbed arrow",
+   "wears": "mossy hooded cloak, cracked leather bodice",
+   "colours": [
+    "moss green",
+    "bone",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead regimental marksman who picks off officers with a very long flintlock rifle",
+   "wears": "tall mitre cap, faded blue long coat",
+   "colours": [
+    "faded blue",
+    "bone",
+    "tarnished brass"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead archer who pulls out her own ribs and shoots them from a bone bow",
+   "wears": "bronze circlet, torn pale draped dress",
+   "colours": [
+    "bone",
+    "verdigris",
+    "pale lilac"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Infamous dead kingslayer who ends one life at a time with a massive windlass crossbow",
+   "wears": "black hooded mantle, stolen royal signet rings",
+   "colours": [
+    "black",
+    "tarnished gold",
+    "bone"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "centaur skeleton",
+   "body": "",
+   "enemy": "Dead centaur chieftain, half horse skeleton, who shoots spear-long arrows from a giant bow",
+   "wears": "bronze chest plate, beaded harness, feathered headband",
+   "colours": [
+    "bone",
+    "bronze",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "goblin skeleton",
+   "body": "",
+   "enemy": "Tiny big-skulled goblin skeleton who peppers foes with quick arrows from a short bow",
+   "wears": "oversized rusty helmet, scrap leather vest",
+   "colours": [
+    "bone",
+    "rust",
+    "swamp green"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead steppe horsewoman on foot who looses arrow after arrow from a small curved horn bow",
+   "wears": "fur-trimmed felt cap, frayed sky-blue kaftan, hip quiver",
+   "colours": [
+    "faded sky blue",
+    "felt brown",
+    "bone"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead eastern guardsman who pumps the lever of a box-fed repeating crossbow without pause",
+   "wears": "pointed iron helmet, laced plate coat",
+   "colours": [
+    "old iron",
+    "bone",
+    "faded violet"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "bone construct",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ox-sized porcupine of sharpened bones that rattles its back and shoots streams of quills",
+   "wears": "nothing but copper wire at the joints",
+   "colours": [
+    "bone",
+    "copper",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Famous hanged highwaywoman, noose still on her neck, who fires two silver pistols rapidly",
+   "wears": "black tricorn, long scarlet coat, cut noose",
+   "colours": [
+    "scarlet",
+    "black",
+    "silver"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "skeletal beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Manticore skeleton, lion-bodied with bare bone wings, that lashes out volleys of tail spines",
+   "wears": "nothing but scraps of dark mane",
+   "colours": [
+    "bone",
+    "dark red",
+    "black"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead skirmisher who steps up behind a hide shield and hurls javelins from a bundle",
+   "wears": "bronze cap, short undyed tunic, sandals",
+   "colours": [
+    "verdigris",
+    "undyed linen",
+    "bone"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "dwarf skeleton",
+   "body": "",
+   "enemy": "Stout dwarf skeleton with dusty red braids who throws hatchets from her loaded belt",
+   "wears": "iron shoulder plates, quilted coat, hatchet belt",
+   "colours": [
+    "old iron",
+    "copper red",
+    "bone"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Big-boned dead gravedigger who hurls broken headstones from the stack on his back",
+   "wears": "flat cap, muddy leather apron, rope straps",
+   "colours": [
+    "earth brown",
+    "stone grey",
+    "bone"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead temple dancer who spins sharp steel rings off her finger bones into the enemy",
+   "wears": "tarnished bangles, saffron silk rags, anklet bells",
+   "colours": [
+    "saffron",
+    "bone",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead champion of the ancient games who hurls heavy razor-edged bronze discs",
+   "wears": "green bronze laurel wreath, white victor's sash",
+   "colours": [
+    "verdigris",
+    "bone",
+    "chalk white"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "skeletal beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "House-high ape skeleton that beats its hollow ribs and hurls boulders at the squad",
+   "wears": "snapped iron cage bars around its neck",
+   "colours": [
+    "dark bone",
+    "old iron",
+    "jungle green"
+   ]
+  },
+  {
+   "id": "artillerist-normal-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead gunner who fires a crude hand cannon packed with coffin nails across the line",
+   "wears": "sooty jerkin, iron gorget, cloth coif",
+   "colours": [
+    "soot black",
+    "bone",
+    "rust"
+   ]
+  },
+  {
+   "id": "artillerist-normal-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead eastern rocketeer who sends fire arrows hissing from a wooden launcher on her shoulder",
+   "wears": "split straw hat, faded indigo jacket",
+   "colours": [
+    "indigo",
+    "straw yellow",
+    "bone"
+   ]
+  },
+  {
+   "id": "artillerist-elite-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead bombardier who lobs bursting iron shells from a squat mortar hugged against his hip",
+   "wears": "spiked burgonet, dented cuirass, shell satchel",
+   "colours": [
+    "old iron",
+    "bone",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "artillerist-elite-b",
+   "member": "bone construct",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Four-legged walking ballista built from giant ribs and sinew that shoots fans of spears",
+   "wears": "rusty brackets, sinew cords, iron bolts",
+   "colours": [
+    "bone",
+    "rust",
+    "sinew brown"
+   ]
+  },
+  {
+   "id": "artillerist-boss-a",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead siege mistress who carries a lion-mouthed bronze cannon under one arm and rakes everyone",
+   "wears": "plumed morion, slashed puffed sleeves, steel tassets",
+   "colours": [
+    "bronze",
+    "wine red",
+    "bone"
+   ]
+  },
+  {
+   "id": "artillerist-boss-b",
+   "member": "bone construct",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Hulking bone golem that opens its ribs and fires the great bombard set inside",
+   "wears": "iron hoops around chest and arms",
+   "colours": [
+    "bone",
+    "old iron",
+    "furnace orange"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead scholar who reads from a mouldy spellbook and rolls blue grave-fire over everyone",
+   "wears": "mouldy brown scholar's gown, soft square cap",
+   "colours": [
+    "mould brown",
+    "grave blue",
+    "bone"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead crypt sister who swings a smoking censer and chokes the whole squad with grave-dust",
+   "wears": "grey habit in tatters, white wimple",
+   "colours": [
+    "ash grey",
+    "bone",
+    "verdigris"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Hunched dead bell-ringer who strikes a great cracked bell, its shockwave hitting everyone",
+   "wears": "bell ropes over chest, coarse brown hood",
+   "colours": [
+    "verdigris",
+    "bone",
+    "coarse brown"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead desert sorceress who raises both hands and whips up a flaying storm of tomb-sand",
+   "wears": "gilt cobra headdress, loose linen strips",
+   "colours": [
+    "sand",
+    "lapis blue",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "bone construct",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Vast skeletal wyrm with tattered wing-skin that breathes freezing blue fire over the whole field",
+   "wears": "old lances and chains between its ribs",
+   "colours": [
+    "bone",
+    "grave blue",
+    "old iron"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead archmage with a long white beard who whirls a cutting storm of bone splinters",
+   "wears": "star-stitched midnight robe, tall crooked hat",
+   "colours": [
+    "midnight blue",
+    "tarnished silver",
+    "bone"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead war mage who levels an iron-shod staff and fires one hard blue bolt",
+   "wears": "torn short blue robe, one rusty pauldron",
+   "colours": [
+    "grave blue",
+    "rust",
+    "bone"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead mourner who gathers corpse-light in a tall candle and throws it as one lance",
+   "wears": "black lace mourning veil, long black gown",
+   "colours": [
+    "black",
+    "candle white",
+    "pale green"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead judge who points an iron rod at the condemned and calls down one thunderbolt",
+   "wears": "dusty curled wig, red-black judge's robe",
+   "colours": [
+    "dark red",
+    "black",
+    "powder white"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead astrologer who focuses starlight through a green brass astrolabe into one burning ray",
+   "wears": "threadbare purple gown, crescent moon headpiece",
+   "colours": [
+    "verdigris",
+    "dusk purple",
+    "bone"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "skeletal beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Crested eight-legged basilisk skeleton whose glowing stare burns a single victim to stone",
+   "wears": "grave roots tangled through its ribs",
+   "colours": [
+    "bone",
+    "poison green",
+    "stone grey"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead eastern emperor whose raised palm sends one great spear of green light",
+   "wears": "burial suit of jade plates, gold wire",
+   "colours": [
+    "jade green",
+    "tarnished gold",
+    "bone"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead spellsword whose snapped sword grows a new blade of blue corpse-fire",
+   "wears": "rusted half breastplate, scorched short cape",
+   "colours": [
+    "rust",
+    "grave blue",
+    "bone"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead tomb warrior who slashes with a hooked bronze sword dripping green corroding magic",
+   "wears": "bronze scale collar, pleated linen kilt",
+   "colours": [
+    "verdigris",
+    "linen white",
+    "bone"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "dragonkin skeleton",
+   "body": "",
+   "enemy": "Dragon-skulled dragonkin skeleton with dragon horns who carves with a red-hot glaive",
+   "wears": "blackened scale coat, torn orange waistcloth",
+   "colours": [
+    "charcoal",
+    "ember orange",
+    "bone"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead spearwoman once struck by lightning who thrusts with a spear of crackling sparks",
+   "wears": "half-melted plate, singed yellow surcoat",
+   "colours": [
+    "scorched iron",
+    "lightning yellow",
+    "bone"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead barrow lord who freezes the ground and cleaves with a frost-covered greatsword",
+   "wears": "gold torc, frozen bearskin, ancient mail",
+   "colours": [
+    "ice blue",
+    "dark fur brown",
+    "bone"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead bride-knight who sweeps the front with a lance-long blade of pure moonlight",
+   "wears": "silver plate, tattered wedding veil and train",
+   "colours": [
+    "silver",
+    "ivory white",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead piper whose bone flute makes crawling skeletal hands swarm out of the soil",
+   "wears": "faded patchwork motley, drooping feathered cap",
+   "colours": [
+    "faded red",
+    "mustard",
+    "bone"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead tomb-keeper who shakes a huge key ring until crypt guards climb up beside her",
+   "wears": "grey hooded shawl, long skirt, iron keys",
+   "colours": [
+    "dust grey",
+    "rust",
+    "bone"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead war-herald who blows a cracked horn and raises a rank of ghost-lit spearmen",
+   "wears": "quartered herald's tabard, rusted winged cap",
+   "colours": [
+    "grave blue",
+    "tarnished gold",
+    "bone"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "bone construct",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Lumbering cage-bellied bone beast that drops small clawing skeletons out of its open ribs",
+   "wears": "burial shrouds hanging from its back",
+   "colours": [
+    "bone",
+    "shroud white",
+    "earth brown"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "necromancer",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Living necromancer lord who raises dead champions around him with a black iron sceptre",
+   "wears": "open blue grave robe, bare chest, bone belt",
+   "colours": [
+    "grave blue",
+    "black",
+    "bone"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "necromancer",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Living necromancer lady whose funeral bells call giant skeletal arms out of the earth",
+   "wears": "slit white funeral robe, bone hairpins, sash",
+   "colours": [
+    "funeral white",
+    "verdigris",
+    "black"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead standard-bearer whose ragged banner sheds blue light that hardens his comrades' bones",
+   "wears": "rusted brigandine, open helmet, banner harness",
+   "colours": [
+    "grave blue",
+    "rust",
+    "bone"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead choir singer whose hollow song wraps nearby skeletons in shields of pale light",
+   "wears": "yellowed white choir robe, dried flower garland",
+   "colours": [
+    "yellowed white",
+    "dusty rose",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "necromancer",
+   "sex": "man",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Living necromancer bonesetter who wires broken skeletons back together with glowing copper thread",
+   "wears": "sleeveless grey grave robe, leather tool harness",
+   "colours": [
+    "grave grey",
+    "copper",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "necromancer",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Living necromancer embalmer who paints shielding signs on the dead with glowing blue salve",
+   "wears": "low-cut black grave robe, linen wraps, jars",
+   "colours": [
+    "black",
+    "glowing blue",
+    "linen"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Legendary dead bard whose silver-strung bone harp keeps a whole army on its feet",
+   "wears": "rotted emerald velvet cloak, silver brooch",
+   "colours": [
+    "dark emerald",
+    "silver",
+    "bone"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "skeletal beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Giant elk skeleton with blue-burning candles along its antlers, whose light mends broken bones",
+   "wears": "melted candles, trailing prayer ribbons",
+   "colours": [
+    "bone",
+    "candle blue",
+    "wax white"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead tribal shaman who shakes a tooth-filled rattle and brands foes with burning marks",
+   "wears": "ragged feather cloak, painted wooden mask, loincloth",
+   "colours": [
+    "ochre red",
+    "crow black",
+    "bone"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead village witch who pushes coffin nails into a wax doll to hurt its likeness",
+   "wears": "crumpled pointed hat, patched green dress",
+   "colours": [
+    "bottle green",
+    "rust",
+    "bone"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead plague doctor who marks victims with a smoking cane, setting fevers burning inside them",
+   "wears": "beaked leather mask, long waxed black coat",
+   "colours": [
+    "waxed black",
+    "sickly yellow",
+    "bone"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead oracle who casts glowing knucklebones and lays the doom they show on one foe",
+   "wears": "sheer violet veil, draped gown, coin belt",
+   "colours": [
+    "faded violet",
+    "bone",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Notorious burned witch, still chained to her charred stake, who spreads clinging green curse-fire",
+   "wears": "charred stake on back, chains, scorched shift",
+   "colours": [
+    "charcoal",
+    "curse green",
+    "ash white"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "bone construct",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Enormous bone serpent whose rattle of skulls curses all who hear, before its fangs strike",
+   "wears": "bronze burial rings along its spine",
+   "colours": [
+    "bone",
+    "verdigris",
+    "venom yellow"
+   ]
+  },
+  {
+   "id": "paladin-normal-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead temple knight who holds with mace and shield while his prayer knits bones",
+   "wears": "rusted mail, great helm, faded sun surcoat",
+   "colours": [
+    "rust",
+    "faded gold",
+    "bone"
+   ]
+  },
+  {
+   "id": "paladin-normal-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead sister-at-arms who swings a flanged hammer and mends the line with blue light",
+   "wears": "mail dress, rotten white tabard, iron circlet",
+   "colours": [
+    "old iron",
+    "shroud white",
+    "grave blue"
+   ]
+  },
+  {
+   "id": "paladin-elite-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead crusader who shelters comrades behind his own coffin lid and fights with a warpick",
+   "wears": "flat-topped helm, heavy plate, funeral wreath",
+   "colours": [
+    "coffin brown",
+    "old iron",
+    "faded green"
+   ]
+  },
+  {
+   "id": "paladin-elite-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead relic-bearer with a glowing shrine on her back that heals while her sword guards",
+   "wears": "gilded shrine harness, blue mantle, plate skirt",
+   "colours": [
+    "tarnished gold",
+    "grave blue",
+    "bone"
+   ]
+  },
+  {
+   "id": "paladin-boss-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead grandmaster of a fallen order whose warhammer blows send healing light through his knights",
+   "wears": "white enamelled plate, winged helm, fur mantle",
+   "colours": [
+    "chipped white",
+    "grave blue",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "paladin-boss-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead martyr saint who draws the swords from her ribs to fight, mending as she goes",
+   "wears": "tarnished halo, bloodstained white robe, breastplate",
+   "colours": [
+    "ivory",
+    "old blood red",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead falconer who casts a skeletal hawk from his glove to rake at eyes",
+   "wears": "long falconer's glove, russet hunting tunic",
+   "colours": [
+    "russet",
+    "bone",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead shepherdess who points her crook and sends a skeletal ram charging headfirst",
+   "wears": "woollen shawl, faded blue dress, straw bonnet",
+   "colours": [
+    "wool white",
+    "faded blue",
+    "bone"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead bear-keeper who lets a towering bear skeleton off its chain to maul the front",
+   "wears": "studded leather harness, striped breeches, chain",
+   "colours": [
+    "rust",
+    "dark brown",
+    "faded yellow"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead snake charmer whose reed pipe sends bone cobras gliding from her basket to bite",
+   "wears": "teal turban, beaded top, sheer trousers",
+   "colours": [
+    "teal",
+    "bone",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "skeleton",
+   "sex": "woman",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead barbarian chieftain who hunts beside a huge sabre-toothed cat skeleton, finishing prey by spear",
+   "wears": "spotted pelt, tooth necklaces, fur loincloth",
+   "colours": [
+    "tawny",
+    "bone",
+    "warpaint red"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "skeleton",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "enemy": "Dead river priest who commands a boat-long crocodile skeleton with taps of his hooked staff",
+   "wears": "crocodile-skin mantle, broad turquoise collar, white kilt",
+   "colours": [
+    "river green",
+    "turquoise",
+    "bone"
+   ]
+  }
+ ],
+ "read": true
+}

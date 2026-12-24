@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Heavyweight",
+   "Barefoot, quick-bladed islanders do not lug slow, heavy weapons"
+  ],
+  "Ranged": [
+   "Alchemist",
+   "Their powder-crafters throw firepots; nobody here brews poisons"
+  ],
+  "Magic": [
+   "Single Target Wizard",
+   "Tides and storms sweep everyone, not one chosen foe"
+  ],
+  "Spirit": [
+   "Paladin",
+   "No holy knights here; tide callers and singers do the healing"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "Prince's guard",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Harbour gate guard who blocks with a gilded round shield and jabs a short spear",
+   "wears": "gilded shoulder guard, saffron sarong, teal sash",
+   "colours": [
+    "saffron",
+    "gold",
+    "sea teal"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "ship crew",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "thick",
+   "enemy": "Broad deckhand who holds the boarding line behind a wooden hatch cover, cutlass ready",
+   "wears": "coral breast wrap, rolled canvas trousers, rope belt",
+   "colours": [
+    "coral",
+    "sand",
+    "brown"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "Prince's guard",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "The Prince's banquet bodyguard, who parries and punches with two small spiked round shields",
+   "wears": "open white silk vest, deep blue sarong",
+   "colours": [
+    "deep sea blue",
+    "white",
+    "gold"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "reef hunter",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Reef diver who shelters behind a giant turtle shell and stabs with a barbed spear",
+   "wears": "sharkskin breast band, short woven-reed skirt",
+   "colours": [
+    "sea green",
+    "sand",
+    "grey"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "Prince's guard",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "mature",
+   "enemy": "Grey-bearded captain of the palace guard, whose mirror-bright sun shield blinds all who attack",
+   "wears": "gilded half-breastplate, long saffron sarong, sun collar",
+   "colours": [
+    "gold",
+    "saffron",
+    "white"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "Prince's guard",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "The Prince's elder sister, holding the stair with a giant clamshell shield and curved sword",
+   "wears": "pearl-sewn bodice, slit coral sarong, gold armlets",
+   "colours": [
+    "coral",
+    "pearl white",
+    "gold"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "ship crew",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "enemy": "Nimble rigger who drops from the ropes and slashes with two short sail knives",
+   "wears": "ragged teal knee breeches, coral headscarf",
+   "colours": [
+    "sea teal",
+    "coral",
+    "sand"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "ship crew",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Night smuggler who snares an arm with a rope loop and stabs with a fishing knife",
+   "wears": "dark blue halter, short knotted black sarong",
+   "colours": [
+    "deep sea blue",
+    "black",
+    "sand"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "Prince's guard",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "The Prince's fencing partner, whose thin curved blade cuts three times before one parry",
+   "wears": "open saffron silk shirt, tight white breeches",
+   "colours": [
+    "saffron",
+    "white",
+    "silver"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "ship crew",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Notorious tavern card cheat who draws twin stilettos from her garters and strikes first",
+   "wears": "red laced bodice, high-slit skirt, thigh garters",
+   "colours": [
+    "crimson",
+    "black",
+    "gold"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "ship crew",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Famous smuggler king who darts through lamp smoke with a crescent knife in each hand",
+   "wears": "open plum waistcoat, black sash, loose trousers",
+   "colours": [
+    "plum",
+    "black",
+    "saffron"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "Prince's guard",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "The Prince's bedchamber guard, a silent killer with two long wavy-bladed daggers",
+   "wears": "sheer teal veil, gold bandeau, low sarong",
+   "colours": [
+    "sea teal",
+    "gold",
+    "black"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "ship crew",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Boarding sailor who fights with a plain broad cutlass and an easy, steady swing",
+   "wears": "open white shirt, teal sash, sand breeches",
+   "colours": [
+    "white",
+    "sea teal",
+    "sand"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "Prince's guard",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Harbour patrol guard who cuts with a curved sword and turns blows with a buckler",
+   "wears": "gilded breast guard, short deep blue sarong",
+   "colours": [
+    "deep sea blue",
+    "gold",
+    "coral"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "ship crew",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "mature",
+   "enemy": "Hard-bitten boatswain who parries with a wooden belaying pin and answers with his cutlass",
+   "wears": "sleeveless blue coat, bare chest, striped trousers",
+   "colours": [
+    "deep sea blue",
+    "sand",
+    "brass"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "ship crew",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Notorious boarding mate who fires one flintlock pistol, then closes in with her cutlass",
+   "wears": "saffron off-shoulder blouse, corset, short breeches",
+   "colours": [
+    "saffron",
+    "brown",
+    "coral"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "Prince's guard",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "The Prince of the Isles himself, a dazzling swordsman with a jewelled curved sword",
+   "wears": "saffron silk sarong, open gold-stitched robe, gold circlet",
+   "colours": [
+    "saffron",
+    "gold",
+    "sea teal"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "ship crew",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Famous corsair captain who duels with a heavy cutlass and catches blades on her dagger",
+   "wears": "plumed hat, open coral coat, black bodice",
+   "colours": [
+    "coral",
+    "black",
+    "gold"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "ship crew",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "First man over the rail, hacking wildly with a boarding axe in each fist",
+   "wears": "coral loincloth, rope belt",
+   "colours": [
+    "coral",
+    "sand",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "ship crew",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Howling cargo loader who tears into the enemy with an iron cargo hook in each fist",
+   "wears": "torn sailcloth bandeau, tiny teal wrap",
+   "colours": [
+    "sea teal",
+    "off-white",
+    "rust"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "reef hunter",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Bite-scarred shark hunter who charges with a wooden club edged in shark teeth",
+   "wears": "sharkskin loincloth, shark-tooth necklace",
+   "colours": [
+    "grey",
+    "deep sea blue",
+    "bone white"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "Prince's guard",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Palace sword dancer who whirls two curved swords without pause and never carries a shield",
+   "wears": "gold coin bra, saffron hip sash",
+   "colours": [
+    "saffron",
+    "gold",
+    "crimson"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "ship crew",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Soot-streaked fireship captain who rushes in swinging two cutlasses wrapped in burning tar",
+   "wears": "scorched black breeches, singed red sash",
+   "colours": [
+    "black",
+    "flame orange",
+    "crimson"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "ship crew",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "thick",
+   "enemy": "Undefeated deck-fight champion who sweeps a long two-handed curved sword with reckless strength",
+   "wears": "gold chain top over bandeau, white loincloth",
+   "colours": [
+    "white",
+    "gold",
+    "deep sea blue"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "ship crew",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "enemy": "Crow's-nest marksman who takes slow, careful shots with a long flintlock musket",
+   "wears": "wide straw hat, open sand shirt, breeches",
+   "colours": [
+    "sand",
+    "deep sea blue",
+    "brown"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "Prince's guard",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Harbour tower guard who cranks a heavy crossbow and pins one target at a time",
+   "wears": "gilded collar, teal wrap top, saffron sarong",
+   "colours": [
+    "sea teal",
+    "saffron",
+    "gold"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "reef hunter",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Huge spear-fisher who draws a man-high bow and shoots barbed arrows long as spears",
+   "wears": "woven-reed kilt, coral bead bracers",
+   "colours": [
+    "coral",
+    "reed green",
+    "sand"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "reef hunter",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Notorious whale hunter who kneels behind a tripod harpoon gun and skewers one chosen officer",
+   "wears": "oiled sealskin bodice, deep blue hip wrap, bone earrings",
+   "colours": [
+    "deep sea blue",
+    "seal brown",
+    "bone white"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "Prince's guard",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "mature",
+   "enemy": "One-eyed master marksman of the palace, whose gold-inlaid giant musket fells captains from afar",
+   "wears": "gold eyepatch, open white robe, saffron sarong",
+   "colours": [
+    "white",
+    "saffron",
+    "gold"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "tide caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Storm-singer archer who hums thunder into each arrow and looses it as lightning",
+   "wears": "storm-blue halter, feathered hip wrap",
+   "colours": [
+    "storm blue",
+    "white",
+    "violet"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "ship crew",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Boarding sailor who fires and swiftly reloads a short flintlock carbine, paper cartridge between his teeth",
+   "wears": "coral sash, cartridge belt, open teal vest, breeches",
+   "colours": [
+    "coral",
+    "sea teal",
+    "brown"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "Prince's guard",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Sea-wall archer who sends quick, steady arrows from a short curved horn bow",
+   "wears": "saffron wrap top, white sarong, gilt bracer",
+   "colours": [
+    "saffron",
+    "white",
+    "gold"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "Prince's guard",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Bodyguard of the royal barge who shoots two small gilded hand crossbows in turn",
+   "wears": "gold chest harness, deep blue silk trousers",
+   "colours": [
+    "deep sea blue",
+    "gold",
+    "coral"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "ship crew",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Silent ship's lookout who puffs sea-urchin spines rapidly from a long bamboo blowpipe",
+   "wears": "spine-stuck headband, purple breast wrap, short sarong",
+   "colours": [
+    "urchin purple",
+    "sand",
+    "black"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "ship crew",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bear",
+   "enemy": "Dreaded pirate captain who empties eight pistols strapped across his broad hairy chest",
+   "wears": "crossed pistol belts, tricorn hat, crimson breeches",
+   "colours": [
+    "crimson",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "Prince's guard",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Captain of the palace archers, who looses three arrows at once from a golden bow",
+   "wears": "gilded bust plate, sheer teal sarong, sunray headdress",
+   "colours": [
+    "gold",
+    "sea teal",
+    "saffron"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "firepot maker",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "musclegut",
+   "enemy": "Stout workshop hand who lights clay firepots and lobs them from the front line",
+   "wears": "scorched leather apron, saffron loincloth",
+   "colours": [
+    "clay red",
+    "saffron",
+    "brown"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "ship crew",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Sturdy ship's cook who hurls cleavers and galley knives from a hanging belt",
+   "wears": "striped halter, knife belt, rolled teal breeches",
+   "colours": [
+    "sea teal",
+    "white",
+    "coral"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "Prince's guard",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Champion of the palace games who hurls gilded javelins from a quiver on his back",
+   "wears": "short white kilt, gold laurel, gilt bracers",
+   "colours": [
+    "white",
+    "gold",
+    "coral"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "firepot maker",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Expert fuse-cutter who tosses round iron grenades, timing each to burst in the air",
+   "wears": "goggles, leather bustier, fuse-cord hip wrap",
+   "colours": [
+    "black",
+    "flame orange",
+    "sand"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "reef hunter",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Legendary harpooner who hurls a massive roped harpoon and hauls his catch back in",
+   "wears": "whalebone belt, deep blue sarong, coiled rope",
+   "colours": [
+    "deep sea blue",
+    "bone white",
+    "sand"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "Prince's guard",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Champion of the sun-gilded guard, who sends razor-edged golden rings spinning through whole ranks",
+   "wears": "gilded scale bikini, saffron loin panels",
+   "colours": [
+    "gold",
+    "saffron",
+    "deep sea blue"
+   ]
+  },
+  {
+   "id": "artillerist-normal-a",
+   "member": "ship crew",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bear",
+   "enemy": "Hairy deck gunner who blasts scrap iron across everyone with a wide-mouthed blunderbuss",
+   "wears": "powder-stained open vest, sand breeches, coral bandana",
+   "colours": [
+    "sand",
+    "coral",
+    "brass"
+   ]
+  },
+  {
+   "id": "artillerist-normal-b",
+   "member": "firepot maker",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Rocket maker who shoulders a bamboo rack and launches a fan of fire arrows",
+   "wears": "soot-smudged saffron wrap, short leather apron skirt",
+   "colours": [
+    "saffron",
+    "bamboo green",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "artillerist-elite-a",
+   "member": "ship crew",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Giant gunner who carries a bronze rail gun on a strap and sprays grapeshot",
+   "wears": "wide leather shoulder strap, teal loincloth",
+   "colours": [
+    "bronze",
+    "sea teal",
+    "brown"
+   ]
+  },
+  {
+   "id": "artillerist-elite-b",
+   "member": "Prince's guard",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Festival gunner of the palace who lobs bursting star shells from a gilded hand mortar",
+   "wears": "deep blue silk bodice, star-stitched sarong",
+   "colours": [
+    "deep sea blue",
+    "gold",
+    "magenta"
+   ]
+  },
+  {
+   "id": "artillerist-boss-a",
+   "member": "firepot maker",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "musclegut",
+   "enemy": "Master of the fire workshops, who pumps burning oil from a serpent-mouthed bronze siphon",
+   "wears": "bronze oil tank harness, singed leather kilt",
+   "colours": [
+    "bronze",
+    "flame orange",
+    "black"
+   ]
+  },
+  {
+   "id": "artillerist-boss-b",
+   "member": "ship crew",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "thick",
+   "enemy": "Master gunner of the flagship, who fires all barrels of a seven-barrelled volley gun",
+   "wears": "open captain's coat, coral bustier, tight breeches",
+   "colours": [
+    "coral",
+    "deep sea blue",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "tide caller",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Island knot-witch who ties enchanted cords, and with each knot a foe's limbs stiffen",
+   "wears": "knotted cord harness, long teal sarong",
+   "colours": [
+    "sea teal",
+    "rope brown",
+    "white"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "tide caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Beach witch who shakes a shell rattle until enemy feet drag as in wet sand",
+   "wears": "cowrie-shell top, low sand-coloured sarong",
+   "colours": [
+    "sand",
+    "coral",
+    "shell white"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "tide caller",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "mature",
+   "enemy": "Fog-caller who breathes cold sea mist from a long pipe, dulling eyes and slowing arms",
+   "wears": "loose grey robe open to the waist",
+   "colours": [
+    "fog grey",
+    "pale blue",
+    "silver"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "ship crew",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Ship's luck-reader who casts glowing bone dice and turns every enemy's luck sour",
+   "wears": "purple headscarf, laced blouse, layered coral skirt",
+   "colours": [
+    "purple",
+    "coral",
+    "gold"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "tide caller",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Master of the ebb tide, whose moon-pearl staff draws the strength out of whole squads",
+   "wears": "silver moon collar, midnight blue sarong",
+   "colours": [
+    "midnight blue",
+    "silver",
+    "pearl white"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "tide caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "The Prince's court sea-witch, whose black-pearl mirror weakens every fighter it reflects",
+   "wears": "black pearl gown slit to the hip",
+   "colours": [
+    "black",
+    "sea teal",
+    "gold"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "tide caller",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Storm drummer who beats a hand drum, and sparks rain down on everybody",
+   "wears": "deep blue hip wrap, white feather armbands",
+   "colours": [
+    "deep sea blue",
+    "white",
+    "yellow"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "tide caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Salt-witch who scatters salt from a bowl and whips it into a cutting whirlwind",
+   "wears": "white crossed halter, pale coral sarong",
+   "colours": [
+    "salt white",
+    "pale coral",
+    "sea teal"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "tide caller",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Reef-raiser who pounds a coral staff down and drives sharp coral up beneath everyone",
+   "wears": "branching coral shoulder piece, sand loincloth",
+   "colours": [
+    "coral",
+    "sand",
+    "rose pink"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "tide caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Celebrated storm-singer whose one high note brings thunderbolts down along the whole line",
+   "wears": "backless violet dress, silver throat collar",
+   "colours": [
+    "violet",
+    "silver",
+    "deep sea blue"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "tide caller",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bear",
+   "enemy": "Feared hurricane-keeper who unstops a great clay jar and lets the whole storm out",
+   "wears": "wind-torn teal cloak, rope belt, sarong",
+   "colours": [
+    "sea teal",
+    "storm grey",
+    "clay red"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "tide caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Witch-queen of the volcano isle, who rains lava and boiling seawater upon everyone",
+   "wears": "obsidian bead top, ember-red slit sarong",
+   "colours": [
+    "obsidian black",
+    "ember red",
+    "saffron"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "tide caller",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Barefoot surf-fighter whose empty sword hilt grows a cutlass of rushing seawater",
+   "wears": "wet teal sarong, shell necklace",
+   "colours": [
+    "sea teal",
+    "foam white",
+    "sand"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "ship crew",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Storm-touched topmast sailor whose cutlass crackles with lightning at every cut",
+   "wears": "cropped blue shirt, copper armlets, short breeches",
+   "colours": [
+    "deep sea blue",
+    "copper",
+    "yellow"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "Prince's guard",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Dawn guard of the palace whose broad curved sword burns with golden sunfire",
+   "wears": "sun-disc chest harness, saffron sarong",
+   "colours": [
+    "saffron",
+    "gold",
+    "white"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "tide caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Coral-witch who thrusts a living coral spear that branches inside shields and armour",
+   "wears": "coral-branch bustier, sheer rose sarong",
+   "colours": [
+    "coral",
+    "rose pink",
+    "deep sea blue"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "tide caller",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Notorious storm-raider who wades into battle with a trident of solid lightning",
+   "wears": "tattered storm-grey sarong, silver arm rings",
+   "colours": [
+    "storm grey",
+    "electric blue",
+    "silver"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "tide caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Night-tide champion who swings a great curved blade of glowing blue-green sea light",
+   "wears": "black wrap top, glowing-bead hip sash",
+   "colours": [
+    "black",
+    "glowing teal",
+    "deep sea blue"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "tide caller",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "enemy": "Shoal-caller who blows a shell whistle and sends sharp-finned flying fish at the enemy",
+   "wears": "fishnet shawl, short coral sarong",
+   "colours": [
+    "coral",
+    "silver",
+    "sea teal"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "tide caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Well-witch who tips a clay jug, and a serpent of water rises to fight",
+   "wears": "saffron bandeau, long wet blue sarong",
+   "colours": [
+    "saffron",
+    "deep sea blue",
+    "clay red"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "ship crew",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Ship's carver who taps his mallet and wakes a painted wooden lion figurehead to fight",
+   "wears": "tool belt, open canvas vest, sand breeches",
+   "colours": [
+    "sand",
+    "painted red",
+    "gold"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "tide caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Lagoon witch who lifts a lantern and calls drifting jellyfish that sting whoever comes near",
+   "wears": "sheer pink capelet, pearl bandeau, sarong",
+   "colours": [
+    "jellyfish pink",
+    "pearl white",
+    "violet"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "tide caller",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Dreaded deep-caller who opens dark whirlpools from which giant octopus arms grab and crush",
+   "wears": "octopus-tattooed chest, ink-black sarong, bronze rings",
+   "colours": [
+    "ink black",
+    "deep red",
+    "bronze"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "tide caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Shell-crowned high sea-witch who commands a giant shark formed of dark seawater",
+   "wears": "shell crown, scallop bodice, trailing blue sarong",
+   "colours": [
+    "deep sea blue",
+    "shell white",
+    "coral"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "ship crew",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Shanty singer whose enchanted lute songs hearten his crewmates and close small wounds",
+   "wears": "open coral shirt, saffron sash, white breeches",
+   "colours": [
+    "coral",
+    "saffron",
+    "white"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "tide caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Spring-water healer who pours from a gourd, raising clear water shields around allies",
+   "wears": "pale teal wrap dress, flower garland",
+   "colours": [
+    "pale teal",
+    "white",
+    "hibiscus red"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "Prince's guard",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Royal standard bearer whose glowing sun banner strengthens every guard fighting beneath it",
+   "wears": "gilded shoulder plates, crimson sash, saffron sarong",
+   "colours": [
+    "saffron",
+    "crimson",
+    "gold"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "tide caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Fair-wind caller who sweeps a great feather fan and speeds her allies' every strike",
+   "wears": "feathered bodice, sky-blue split sarong",
+   "colours": [
+    "sky blue",
+    "white",
+    "coral"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "tide caller",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "mature",
+   "enemy": "High blesser of the Prince's fleet, whose mother-of-pearl bowl pours shields of sea light",
+   "wears": "open pearl-trimmed robe, deep blue sarong",
+   "colours": [
+    "pearl white",
+    "deep sea blue",
+    "silver"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "Prince's guard",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "The Prince's mother, commanding her household guards and shielding them with a golden lantern's light",
+   "wears": "gold sunray crown, draped saffron silk gown",
+   "colours": [
+    "saffron",
+    "gold",
+    "coral"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "tide caller",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "enemy": "Ink-witch who flings squid ink that marks foes with burning black handprints",
+   "wears": "ink-stained loincloth, squid-beak necklace",
+   "colours": [
+    "ink black",
+    "sand",
+    "sea teal"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "tide caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Mast-fire witch whose driftwood wand sends clinging blue flames onto enemy weapons and skin",
+   "wears": "teal halter, ragged net skirt over sarong",
+   "colours": [
+    "sea teal",
+    "flame blue",
+    "driftwood grey"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "tide caller",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Effigy-burner who holds a driftwood doll over his fire bowl, and the foe blisters",
+   "wears": "carved wooden half-mask, seaweed-green kilt",
+   "colours": [
+    "seaweed green",
+    "driftwood grey",
+    "flame orange"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "tide caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Sail-stitcher witch who sews glowing curses into sailcloth with a long fishbone needle",
+   "wears": "patchwork sailcloth bodice and short skirt",
+   "colours": [
+    "off-white",
+    "crimson",
+    "deep sea blue"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "tide caller",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Infamous shark-jawed sorcerer who brands foes with moon marks that burn ever hotter",
+   "wears": "shark-jaw headdress, bone collar, black sarong",
+   "colours": [
+    "black",
+    "bone white",
+    "moon blue"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "tide caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Great pearl-witch whose nine floating pearls fasten upon enemies and burst into flame",
+   "wears": "pearl-string top, plum sarong, pearl hairnet",
+   "colours": [
+    "pearl white",
+    "plum",
+    "flame orange"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "ship crew",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Ship's rat-catcher who looses a huge, bad-tempered monitor lizard from its rope leash",
+   "wears": "bite-torn sand breeches, teal neckerchief",
+   "colours": [
+    "sand",
+    "sea teal",
+    "lizard green"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "ship crew",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Cheeky deckhand whose three ship's monkeys swarm the enemy with teeth and stolen knives",
+   "wears": "saffron knotted blouse, coral short sarong",
+   "colours": [
+    "saffron",
+    "coral",
+    "brown"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "Prince's guard",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Keeper of the palace menagerie who sends a black panther springing from its gilded chain",
+   "wears": "gilt claw-proof bracers, deep blue sarong",
+   "colours": [
+    "deep sea blue",
+    "gold",
+    "black"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "reef hunter",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Bay fisher whose scarred bull sea lion slams and bites on her whistle",
+   "wears": "sealskin breast band, teal wrap, fish pouch",
+   "colours": [
+    "sea teal",
+    "seal brown",
+    "silver"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "reef hunter",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Famed river-mouth hunter whose monstrous saltwater crocodile drags down whatever his hooked pole touches",
+   "wears": "crocodile-hide kilt, tooth necklace",
+   "colours": [
+    "swamp green",
+    "sand",
+    "bone white"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "reef hunter",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Reef mistress who commands a cart-sized armoured crab with taps of a long bamboo rod",
+   "wears": "crab-shell bra, shoulder shell, coral sarong",
+   "colours": [
+    "coral",
+    "crab red",
+    "deep sea blue"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "reef hunter",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "enemy": "Barefoot pearl diver who slips under blades, strikes with elbows and knees, and recovers with long breaths",
+   "wears": "short white loincloth, woven pearl pouch, coral cord",
+   "colours": [
+    "white",
+    "coral",
+    "deep sea blue"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "ship crew",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Dockside boxer who batters foes with rope-wrapped fists and spits out the pain",
+   "wears": "canvas breast wrap, rope handwraps, blue breeches",
+   "colours": [
+    "deep sea blue",
+    "rope brown",
+    "off-white"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "ship crew",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Famous deck kick-fighter who spins on his hands and strikes with both bare feet",
+   "wears": "loose white trousers, coral sash, ankle bells",
+   "colours": [
+    "white",
+    "coral",
+    "brass"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "tide caller",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Wave-dancer who strikes with open palms while ribbons of seawater wash her bruises away",
+   "wears": "teal crossed wrap top, split sarong",
+   "colours": [
+    "sea teal",
+    "foam white",
+    "pearl white"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "tide caller",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "mature",
+   "enemy": "Silver-haired island fist master whose punches clap like thunder and whose deep breaths heal",
+   "wears": "low storm-blue trousers, prayer-shell beads",
+   "colours": [
+    "storm blue",
+    "silver",
+    "sand"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "Prince's guard",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "thick",
+   "enemy": "Unbeaten champion of the palace wrestling ring, who crushes warriors in her bare arms",
+   "wears": "wide gold champion's belt, crimson bandeau, loincloth",
+   "colours": [
+    "crimson",
+    "gold",
+    "saffron"
+   ]
+  }
+ ],
+ "read": true
+}

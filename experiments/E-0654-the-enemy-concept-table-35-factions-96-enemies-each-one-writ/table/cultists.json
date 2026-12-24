@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "Orc shrine doorkeeper who blocks the way with an iron-banded door-shield and a cudgel",
+  "member": "cultists",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Broad square face, dull green skin, short tusks, shaved head, amber eyes, a bone-white handprint painted across his bare chest",
+  "expression": "stony, unmoved glare",
+  "clothes": "Black hood pushed back, open sleeveless black robe over a bare chest, thick rope belt, rust-brown loincloth, leather sandals",
+  "weapon": "Iron-banded wooden door as shield, knotted wooden cudgel",
+  "colours": [
+   "black",
+   "rust brown",
+   "bone"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "Altar guard who turns blows with a great bronze offering dish and stabs with a spear",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "athletic",
+  "look": "Strong-jawed adult face, pale freckled skin, thick blonde braid over one shoulder, ice-blue eyes, three red lines down her chin",
+  "expression": "cold, watchful stare",
+  "clothes": "Blood-red sleeveless robe slit to both hips, bone half-mask over the eyes, bronze belt, red-wrapped shins, bare feet",
+  "weapon": "Great round bronze offering dish, short spear",
+  "colours": [
+   "blood red",
+   "bronze",
+   "bone"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "Sealed warden who plants a wax-sealed tower shield and will not step back",
+  "member": "anointed champions",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Handsome hard face, olive skin, cropped dark brown hair, grey eyes, a red wax seal pressed on his forehead",
+  "expression": "grim, locked jaw",
+  "clothes": "Fitted black plate armour without a helmet, dozens of red wax seals on ribbons hanging from chest and shoulders, short black tabard",
+  "weapon": "Black tower shield covered in red wax seals, shortsword",
+  "colours": [
+   "black",
+   "blood red",
+   "steel grey"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "Dragonkin reliquary bearer who shields herself with a gilt relic chest and strikes with a mace",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "thick",
+  "look": "Round-cheeked adult face, warm brown skin, dragon horns, long plum-coloured hair, golden slit eyes, thick violet-scaled tail",
+  "expression": "haughty, protective scowl",
+  "clothes": "Violet halter robe with open sides and bare thighs, draped gold hip chains, sheer violet hood behind her horns, gold sandals",
+  "weapon": "Gilt relic chest strapped to her forearm, gold-headed mace",
+  "colours": [
+   "violet",
+   "tarnished gold",
+   "black"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "Keeper of the Black Gate, holding the sanctum with a huge spiked shield and heavy flail",
+  "member": "anointed champions",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bear",
+  "look": "Giant of a man, ruddy skin, long braided grey-blond beard spilling below his mask, pale eyes burning through the eyeholes",
+  "expression": "silent, crushing stare",
+  "clothes": "Massive gilded black plate, thick upper arms bare, bone-white tabard with a black gate painted on it, iron face-mask",
+  "weapon": "Huge spiked black shield shaped like a gate, heavy flail",
+  "colours": [
+   "black",
+   "tarnished gold",
+   "bone"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "Colossal black altar ram armoured in hardened candle wax that shoves and crushes whole ranks",
+  "member": "summoned things",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-high black ram, massive neck and shoulders, huge curled horns, glowing orange eyes, ivory wax plates dripping over its back and brow",
+  "expression": "dull, heavy menace",
+  "clothes": "Thick crust of ivory wax over head, shoulders and back, set with rows of burning candles",
+  "weapon": "Huge curled horns, armoured brow, crushing hooves",
+  "colours": [
+   "black",
+   "wax ivory",
+   "candle orange"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "who": "Altar slaughterman who fells oxen and mercenaries alike with one swing of a long poleaxe",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "musclegut",
+  "look": "Heavy-browed face, deep brown skin, thick black moustache, dark eyes, huge arms, round hard belly, red paint to the elbows",
+  "expression": "bored, heavy-lidded menace",
+  "clothes": "Long dark red leather apron over a bare chest and back, black hood, black loincloth, iron-buckled belt, heavy boots",
+  "weapon": "Long-hafted iron slaughterer's poleaxe",
+  "colours": [
+   "dark red",
+   "black",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "who": "Orc temple bell-ringer who swings a bronze bell on a pole like a great maul",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "orc",
+  "body": "thick",
+  "look": "Wide-cheeked adult face, moss-green skin, small tusks, black hair in a high topknot, brown eyes, bronze rings in both ears",
+  "expression": "teeth-bared effort",
+  "clothes": "Cropped black robe covering her chest, bare midriff, wide red sash, short black skirt split at both thighs, bronze bracelets",
+  "weapon": "Great bronze bell fixed on a long pole",
+  "colours": [
+   "black",
+   "bronze",
+   "blood red"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "who": "Dragonkin idol-bearer who hammers foes with a carved stone idol head fixed to a beam",
+  "member": "cultists",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "Blunt dragon's head, dragon horns, slate-grey scales with a cream belly, orange slit eyes, gold paint around the eye ridges",
+  "expression": "solemn, flared nostrils",
+  "clothes": "Bone-coloured loin robe hanging to the knees, broad gold collar, thick carrying ropes crossed over bare scaled shoulders and chest",
+  "weapon": "Scowling carved stone idol head on a wooden beam",
+  "colours": [
+   "bone",
+   "stone grey",
+   "tarnished gold"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "who": "Wolfkin tomb-opener who smashes crypt doors and shieldmen with a long iron sledgehammer",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "wolfkin",
+  "body": "athletic",
+  "look": "Sharp adult face, tanned dusty skin, grey wolf ears and bushy tail, choppy silver-grey hair, yellow eyes, scar through one brow",
+  "expression": "hungry, focused snarl",
+  "clothes": "Dusty violet wrap top, bare muscled midriff, violet skirt slit up both legs, bone-coloured hand-wraps, crypt keys on her belt",
+  "weapon": "Long-handled iron sledgehammer",
+  "colours": [
+   "dusty violet",
+   "iron grey",
+   "bone"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "who": "The cult's masked executioner, who ends every rite with one stroke of a giant axe",
+  "member": "anointed champions",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "Towering man, pale skin over enormous muscles, long straight black hair falling behind his mask, black tally marks painted down his chest",
+  "expression": "blank golden calm",
+  "clothes": "Smooth eyeless gold mask, spiked black pauldrons on a chest strap, bare torso, long red war-skirt, black greaves",
+  "weapon": "Giant broad-bladed executioner's axe",
+  "colours": [
+   "tarnished gold",
+   "black",
+   "blood red"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "who": "Mother of the Great Censer, whirling a smoking cauldron-sized censer on a heavy chain",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "voluptuous",
+  "look": "Regal full-lipped adult face, dark brown skin, long black locs ringed with gold, amber eyes, gold dots across her brow",
+  "expression": "imperious, heavy-lidded",
+  "clothes": "Open crimson priestess robe trailing behind her, gold bands covering her chest, low crimson hip wrap, tall fan-shaped gold headdress",
+  "weapon": "Cauldron-sized smoking gold censer on a heavy chain",
+  "colours": [
+   "crimson",
+   "tarnished gold",
+   "smoke grey"
+  ]
+ },
+ {
+  "id": "rogue-normal-a",
+  "who": "Knife acolyte who rushes in low, slashing with two curved sacrificial knives",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Fine-boned adult face, light golden skin, chin-length black hair, narrow dark eyes, red spiral painted over his lean chest",
+  "expression": "wide-eyed, breathless zeal",
+  "clothes": "Short black robe hanging fully open, blood-red loincloth, thin red cord at the waist, black-wrapped ankles, bare feet",
+  "weapon": "Two curved silver sacrificial knives",
+  "colours": [
+   "black",
+   "blood red",
+   "silver"
+  ]
+ },
+ {
+  "id": "rogue-normal-b",
+  "who": "Catfolk bloodletter who darts past guards, cuts with a lancet and catches blood in a bowl",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Pointed adult face, fair skin, white cat ears and slim tail, short copper-red hair, green slit eyes, red-dipped fingertips",
+  "expression": "cool, clinical interest",
+  "clothes": "Short bone-white robe belted tight and ending high on her thighs, red-stained sleeves, loose white hood with ear openings",
+  "weapon": "Long steel lancet, small brass bowl",
+  "colours": [
+   "bone",
+   "blood red",
+   "brass"
+  ]
+ },
+ {
+  "id": "rogue-elite-a",
+  "who": "Limping false pilgrim, an elf who draws a narrow blade from his walking staff",
+  "member": "cultists",
+  "sex": "man",
+  "people": "elf",
+  "body": "lean",
+  "look": "Gaunt handsome face, pointed ears, ashen skin, long tangled white hair, violet eyes, a thin scar across his throat",
+  "expression": "sidelong, patient look",
+  "clothes": "Ragged ash-grey pilgrim cloak over a bare torso, strings of violet prayer beads, torn grey trousers, frayed foot-wraps",
+  "weapon": "Narrow silver blade drawn from a hollow walking staff",
+  "colours": [
+   "ash grey",
+   "violet",
+   "silver"
+  ]
+ },
+ {
+  "id": "rogue-elite-b",
+  "who": "Thin eyeless winged horror that swoops, rakes with hooked claws and flits away",
+  "member": "summoned things",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-sized, starved black body, smooth eyeless head split by a needle-toothed mouth, ragged raw-pink wing membranes, bone spurs along the spine",
+  "expression": "gaping silent shriek",
+  "clothes": "",
+  "weapon": "Long hooked bone claws on feet and wings",
+  "colours": [
+   "black",
+   "raw pink",
+   "bone"
+  ]
+ },
+ {
+  "id": "rogue-boss-a",
+  "who": "The Night Hand, the cult's most wanted murderer, striking from shadow with paired black daggers",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Chiselled face, dark bronze skin, close-shaved black hair and stubble, pale hazel eyes, a red handprint painted over his mouth",
+  "expression": "calm killer's stare",
+  "clothes": "Black half-cloak lined midnight blue over one shoulder, bare sculpted chest, tight black trousers, crossed dagger belts, soft boots",
+  "weapon": "Paired long black daggers",
+  "colours": [
+   "black",
+   "blood red",
+   "midnight blue"
+  ]
+ },
+ {
+  "id": "rogue-boss-b",
+  "who": "The Red Bride of the cult's god, who stabs with long golden hairpins",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "curvy",
+  "look": "Beautiful adult face, porcelain skin, glossy black hair in a high coil full of golden pins, scarlet lips, dark red eyes",
+  "expression": "thin, evil smile",
+  "clothes": "Sheer red veil thrown back, scarlet bridal robe slit to the hip with bare shoulders, gold embroidery, black sash, gold bangles",
+  "weapon": "Two dagger-long golden hairpins",
+  "colours": [
+   "scarlet",
+   "gold",
+   "black"
+  ]
+ },
+ {
+  "id": "berserker-normal-a",
+  "who": "Blood-painted fanatic who charges screaming with a harvest sickle in each hand",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Western human",
+  "body": "lean",
+  "look": "Hollow-cheeked face, sunburnt skin, wild straw-blond hair, bulging blue eyes, sinewy body smeared with stripes of red blood paint",
+  "expression": "screaming, wild-eyed frenzy",
+  "clothes": "Torn blood-red loincloth, frayed rope belt with small bones knotted into it, otherwise only paint, bare feet",
+  "weapon": "Two rust-brown harvest sickles",
+  "colours": [
+   "blood red",
+   "bone",
+   "rust brown"
+  ]
+ },
+ {
+  "id": "berserker-normal-b",
+  "who": "Torch-runner who throws herself at the line, beating foes with two blazing torches",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "athletic",
+  "look": "Sharp-cheeked adult face, fair skin streaked with soot, short windblown ginger hair, bright green eyes, broad soot band across her eyes",
+  "expression": "howling battle cry",
+  "clothes": "Black cloth breast-wrap, bare hard midriff, tattered black hip cloth with singed edges, bone bead anklet, bare legs",
+  "weapon": "Two long blazing torches",
+  "colours": [
+   "black",
+   "flame orange",
+   "bone"
+  ]
+ },
+ {
+  "id": "berserker-elite-a",
+  "who": "Branded orc brute whose burns glow as he swings a red-hot giant branding iron",
+  "member": "anointed champions",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Brutal square face, dark grey-green skin, one broken tusk, black mohawk, red eyes, old brand scars glowing ember red across his chest",
+  "expression": "roaring, veins standing out",
+  "clothes": "Heavy iron collar, one spiked iron pauldron on a leather strap, bare scarred torso, short black leather kilt, iron bracers",
+  "weapon": "Giant branding iron with a red-hot head",
+  "colours": [
+   "ember red",
+   "iron grey",
+   "black"
+  ]
+ },
+ {
+  "id": "berserker-elite-b",
+  "who": "Shaven-headed devotee bound in inked prayer wrappings who stabs wildly with a long sacrificial spike",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Striking bony adult face, shaved head, pale skin, dark-ringed grey eyes, black script painted over scalp and cheeks, hard lean muscles",
+  "expression": "shrieking, unblinking fervour",
+  "clothes": "Bone linen strips covered in black script, wound tightly around chest and hips, loose ends flying, bare midriff, thighs and feet",
+  "weapon": "Arm-long iron sacrificial spike, gripped in both hands",
+  "colours": [
+   "bone",
+   "ink black",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "berserker-boss-a",
+  "who": "The Unburnt, an ash-covered giant of a man who swings a smouldering pyre stake",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "hunk",
+  "look": "Rugged handsome face, ash-grey dusted skin with ember-lit cracks, long singed auburn hair and short beard, glowing orange eyes",
+  "expression": "furious, burning glare",
+  "clothes": "Scorched charcoal loincloth, broken iron chains trailing from wrists and waist, a cord of small bones around his neck",
+  "weapon": "Man-long smouldering pyre stake, charred and glowing",
+  "colours": [
+   "charcoal",
+   "ember orange",
+   "bone"
+  ]
+ },
+ {
+  "id": "berserker-boss-b",
+  "who": "House-high boar of clotted sacrificial blood, goring madly and splashing apart when struck",
+  "member": "summoned things",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-high boar of glistening clotted blood, dripping bristles, humped maroon shoulders, melting flanks, white-hot pinprick eyes, jagged bone tusks",
+  "expression": "frothing, blind rage",
+  "clothes": "",
+  "weapon": "Jagged bone tusks and crushing bulk",
+  "colours": [
+   "blood red",
+   "dark maroon",
+   "bone"
+  ]
+ },
+ {
+  "id": "sniper-normal-a",
+  "who": "Grey-bearded belfry watcher who picks off intruders with a heavy winched crossbow",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Western human",
+  "body": "mature",
+  "look": "Distinguished lined face, weathered fair skin, neat grey beard, swept-back grey hair, sharp brown eyes, grey chest hair",
+  "expression": "squinting, patient frown",
+  "clothes": "Long black hooded robe open at the collar down to mid-chest, small round spectacles, walnut-brown belt with bolt case, worn boots",
+  "weapon": "Heavy walnut crossbow with a winch",
+  "colours": [
+   "black",
+   "grey",
+   "walnut brown"
+  ]
+ },
+ {
+  "id": "sniper-normal-b",
+  "who": "Elf convert who looses one long black arrow at a time from a tall bow",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "elf",
+  "body": "slender",
+  "look": "Delicate adult face, pointed ears, pale olive skin, long moss-brown hair in a loose tail, silver eyes, black tears painted below them",
+  "expression": "distant, unblinking focus",
+  "clothes": "Backless violet robe with a high neck, skirt open at both sides, bone half-mask over nose and mouth, black thigh straps",
+  "weapon": "Tall black bow, long black arrows",
+  "colours": [
+   "violet",
+   "black",
+   "bone"
+  ]
+ },
+ {
+  "id": "sniper-elite-a",
+  "who": "Prayer marksman who murmurs over each ball before firing a paper-wrapped long matchlock",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Strong clean-shaven face, tan skin, black hair in a tight topknot, one eye clouded white, brushed black prayers down his bare arm",
+  "expression": "murmuring, half-closed eyes",
+  "clothes": "Blood-red robe worn off one shoulder baring half his muscled chest, white paper prayer strips pinned along sash and sleeve",
+  "weapon": "Long matchlock wrapped in paper prayers",
+  "colours": [
+   "blood red",
+   "paper white",
+   "gunmetal"
+  ]
+ },
+ {
+  "id": "sniper-elite-b",
+  "who": "Dragonkin ossuary keeper who shoots sharpened thighbone bolts from a massive bone-trimmed arbalest",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "curvy",
+  "look": "Sultry adult face, pale skin, dragon horns, straight ash-blonde hair with a blunt fringe, green slit eyes, dull green scaled tail",
+  "expression": "cool, appraising look",
+  "clothes": "Tight bodice of woven bone beads, long black skirt slit to the hip, black hood resting behind her horns, bone bracelets",
+  "weapon": "Massive bone-trimmed arbalest, sharpened thighbone bolts",
+  "colours": [
+   "bone",
+   "black",
+   "dull green"
+  ]
+ },
+ {
+  "id": "sniper-boss-a",
+  "who": "The Quiet Verdict, a catfolk killer who needs one shot from his flintlock rifle",
+  "member": "cultists",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "lean",
+  "look": "Panther's head, sleek black fur with faint rosettes, one bright yellow eye, white-scarred muzzle, notched ear, long black tail",
+  "expression": "utterly still, cold gaze",
+  "clothes": "Long black coat-robe open over a furred bare chest, gold eyepatch, dark red scarf, slim black trousers, gold buckles",
+  "weapon": "Long gold-inlaid flintlock rifle",
+  "colours": [
+   "black",
+   "tarnished gold",
+   "dark red"
+  ]
+ },
+ {
+  "id": "sniper-boss-b",
+  "who": "The Comet Priestess, who draws a giant gold bow and looses one blazing violet arrow",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "voluptuous",
+  "look": "Majestic adult face, deep ebony skin sprinkled with gold star freckles, great cloud of black curls, luminous violet eyes",
+  "expression": "lofty, far-seeing calm",
+  "clothes": "Indigo robe sewn with gold stars, sides open from underarm to hip under gold clasps, gold diadem with a trailing comet",
+  "weapon": "Giant gold bow, blazing violet arrow",
+  "colours": [
+   "indigo",
+   "tarnished gold",
+   "violet"
+  ]
+ },
+ {
+  "id": "shooter-normal-a",
+  "who": "Catfolk shrine lookout who crouches low and rattles off quick arrows from a short bow",
+  "member": "cultists",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Lynx's head with tufted ears, tan spotted fur, cream chest, alert orange eyes, red stripe painted down his nose, short tail",
+  "expression": "alert, ears pricked",
+  "clothes": "Cropped blood-red hood covering only the shoulders, bare furred chest, tight charcoal breeches, hip quiver, wrapped paws",
+  "weapon": "Short recurved bow, red-fletched arrows",
+  "colours": [
+   "blood red",
+   "charcoal",
+   "tan"
+  ]
+ },
+ {
+  "id": "shooter-normal-b",
+  "who": "Night-watch convert who fires and reloads a short flintlock carbine without pause",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Pretty tired-eyed adult face, rosy fair skin, chestnut hair in a messy bun, hazel eyes, powder smudge on one cheek",
+  "expression": "tense, bitten lip",
+  "clothes": "Unlaced black robe sliding off her shoulders, blood-red corset, short black skirt, brass-buckled cartridge belt, tall black boots",
+  "weapon": "Short brass-fitted flintlock carbine",
+  "colours": [
+   "black",
+   "blood red",
+   "brass"
+  ]
+ },
+ {
+  "id": "shooter-elite-a",
+  "who": "Masked piper who puffs a stream of poisoned thorns through a long carved blowpipe",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "lean",
+  "look": "Long wiry body, very dark skin covered in white painted ribs and rings, thin beaded braids, glinting eyes behind his mask",
+  "expression": "hollow, staring mask-face",
+  "clothes": "Tall narrow wooden mask with round eyeholes and an open mouth, violet loincloth, wooden bead necklaces, thorn pouch at his hip",
+  "weapon": "Long carved wooden blowpipe, poisoned thorns",
+  "colours": [
+   "violet",
+   "white",
+   "wood brown"
+  ]
+ },
+ {
+  "id": "shooter-elite-b",
+  "who": "Litany shooter who works a repeating crossbow's lever in time with her chanting",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "athletic",
+  "look": "High-cheekboned adult face, warm beige skin, long black hair with one white streak, black eyes, a red dot between her brows",
+  "expression": "chanting, fixed stare",
+  "clothes": "Sleeveless bone-coloured robe split high at the front, wide blood-red sash, sheer red veil over nose and mouth, black arm guards",
+  "weapon": "Black-lacquered repeating crossbow with a lever",
+  "colours": [
+   "bone",
+   "blood red",
+   "black"
+  ]
+ },
+ {
+  "id": "shooter-boss-a",
+  "who": "The Arrow Prophet, an elf who preaches while loosing endless red arrows of glowing blood",
+  "member": "cultists",
+  "sex": "man",
+  "people": "elf",
+  "body": "hunk",
+  "look": "Radiant handsome face, pointed ears, fair unscarred skin, flowing platinum hair, crimson eyes, glowing red streaks painted down both arms",
+  "expression": "rapturous, mid-sermon",
+  "clothes": "Long white robe open to the waist over a sculpted chest, silver belt, silver thorn circlet, bare feet",
+  "weapon": "Silver longbow, glowing arrows of hardened blood",
+  "colours": [
+   "white",
+   "blood red",
+   "silver"
+  ]
+ },
+ {
+  "id": "shooter-boss-b",
+  "who": "The Pistol Saint, who fires six blessed flintlocks in turn, one for each cult martyr",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "thick",
+  "look": "Bold broad adult face, wind-reddened skin, big loose strawberry-blonde curls, steel-blue eyes, bullet scar on her jaw, red prayers painted across her chest",
+  "expression": "fervent, unblinking glare",
+  "clothes": "Dark red ritual robe worn open as a coat, low black bodice, black hip cloth, bare thighs, spiked gold halo headdress, gold-buckled holsters",
+  "weapon": "Six flintlock pistols with carved bone skull grips",
+  "colours": [
+   "dark red",
+   "bone",
+   "tarnished gold"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "Leader of the cult's stonings, who hurls jagged rocks from a heavy sling-apron",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "bear",
+  "look": "Burly hairy body, sun-browned skin, bushy black beard jutting under his hood, small dark eyes, dusty scarred knuckles",
+  "expression": "righteous, accusing scowl",
+  "clothes": "Rough sackcloth hood, heavy sackcloth apron slung full of stones over a bare hairy chest, dark red loincloth, sandals",
+  "weapon": "Jagged grey rocks, thrown by hand",
+  "colours": [
+   "sackcloth tan",
+   "stone grey",
+   "dark red"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "Altar servant who flings slim sacrificial knives from bandoliers crossed over her chest",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Heart-shaped adult face, ivory skin, sleek black bob, grey eyes ringed in smudged black paint, small red crescent on one cheek",
+  "expression": "sharp, taunting pout",
+  "clothes": "Short sleeveless black robe, two knife bandoliers crossed over her chest, blood-red thigh-high stockings, black ankle boots",
+  "weapon": "Slim silver sacrificial throwing knives",
+  "colours": [
+   "black",
+   "silver",
+   "blood red"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "Wolfkin grave-robber who hurls spiked iron cemetery railings like javelins",
+  "member": "cultists",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "bara",
+  "look": "Wolf's head, shaggy dark grey fur with a pale throat, pale blue eyes, torn left ear, grave dirt caked on huge forearms",
+  "expression": "low, rumbling growl",
+  "clothes": "Ragged violet mantle over bare furred shoulders and chest, black kilt, grave charms and coffin nails on neck cords",
+  "weapon": "Spiked iron fence railings, bundle on his back",
+  "colours": [
+   "grey",
+   "violet",
+   "iron black"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "Hunched, long-armed horror that scoops burning coals from its hollow chest and hurls them",
+  "member": "summoned things",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ogre-sized, hunched, crusted soot-black hide, arms reaching the ground, open ribcage full of glowing coals, small sunken head, ash-grey hands",
+  "expression": "slack, smouldering gape",
+  "clothes": "",
+  "weapon": "Burning coals thrown from huge shovel-like hands",
+  "colours": [
+   "soot black",
+   "coal orange",
+   "ash grey"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "The Sun-Plate Bearer, who throws razor-edged golden altar discs that curve back to him",
+  "member": "anointed champions",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Noble sharp face, bronze skin, long black hair in a high tail, golden-brown eyes, black sun rays painted across his bare chest",
+  "expression": "proud, narrowed eyes",
+  "clothes": "Broad gold sun-ray collar over a bare muscled torso, short red pleated skirt, black sash, gold forearm guards, sandals",
+  "weapon": "Two razor-edged golden altar discs",
+  "colours": [
+   "gold",
+   "blood red",
+   "black"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "The Nailer, orc terror who pins heretics to church doors with thrown foot-long nails",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "orc",
+  "body": "thick",
+  "look": "Handsome hard adult face, olive-green skin, iron-capped tusks, shaved sides with long dark dreadlocks, yellow eyes, nail-shaped scar on her cheek",
+  "expression": "scornful, curled lip",
+  "clothes": "Tight black leather apron-dress, bare back and thighs, wide belt bristling with iron nails, bone choker, heavy black gloves",
+  "weapon": "Foot-long iron nails, fanned between her fingers",
+  "colours": [
+   "black",
+   "iron grey",
+   "olive green"
+  ]
+ },
+ {
+  "id": "alchemist-normal-a",
+  "who": "Cult candle-maker who lobs clay pots of boiling black tallow that sticks and burns",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Narrow good-looking face, pale skin, floppy light brown hair, tired blue eyes, drops of ivory wax dried on cheek and forearms",
+  "expression": "feverish, twitchy glance",
+  "clothes": "Dark red robe spattered with ivory wax, open to the waist, sleeves rolled up, black waist cloth, wicks hanging from his belt",
+  "weapon": "Clay pots of boiling black tallow",
+  "colours": [
+   "dark red",
+   "wax ivory",
+   "black"
+  ]
+ },
+ {
+  "id": "alchemist-normal-b",
+  "who": "Cupbearer of the last communion who splashes poisoned wine from a tall gilt jug",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Lovely rounded adult face, golden-brown skin, long wavy dark brown hair, warm brown eyes, lips and fingertips stained wine purple",
+  "expression": "inviting, half-lidded gaze",
+  "clothes": "Wine-purple draped gown with bare shoulders and one bare leg, gold snake armlets, bone pendant, thin gold belt",
+  "weapon": "Tall gilt jug of poisoned wine",
+  "colours": [
+   "wine purple",
+   "tarnished gold",
+   "bone"
+  ]
+ },
+ {
+  "id": "alchemist-elite-a",
+  "who": "Embalmer of the cult's dead who sprays burning preserving fluid from a big brass syringe",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "mature",
+  "look": "Dignified creased face, sallow skin, silver-streaked black hair tied back, thin long moustache, dark eyes, green-stained collarbones",
+  "expression": "detached, professional calm",
+  "clothes": "Bone-coloured linen robe open at the chest, elbow-long black gloves, stained brown leather apron tied at the waist, linen foot-wraps",
+  "weapon": "Arm-long brass syringe of sickly green fluid",
+  "colours": [
+   "bone",
+   "brass",
+   "sickly green"
+  ]
+ },
+ {
+  "id": "alchemist-elite-b",
+  "who": "Elf incense brewer who smashes glass globes of violet dream-smoke among her enemies",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "elf",
+  "body": "slender",
+  "look": "Dreamy long adult face, pointed ears, cool grey-brown skin, very long silver hair, pale blue eyes with huge pupils",
+  "expression": "drowsy, drifting stare",
+  "clothes": "Sheer violet robe over a violet breast-wrap and hip cloth, silver-edged mouth veil, belt of hanging blue glass globes, bare feet",
+  "weapon": "Blue glass globes full of violet smoke",
+  "colours": [
+   "violet",
+   "glass blue",
+   "silver"
+  ]
+ },
+ {
+  "id": "alchemist-boss-a",
+  "who": "The Cauldron Father, dragonkin who ladles scalding blood-brew from the huge pot on his back",
+  "member": "cultists",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "musclegut",
+  "look": "Broad-jawed dragon's head, sooty dragon horns, copper-red scales, great round tan belly, small golden eyes, steam curling from his nostrils",
+  "expression": "booming, open-jawed bellow",
+  "clothes": "Black leather harness holding the pot, blood-red kitchen-robe hanging open around a bare belly, copper-buckled belt, black loincloth",
+  "weapon": "Long iron ladle, huge steaming cauldron on back",
+  "colours": [
+   "blood red",
+   "iron black",
+   "copper"
+  ]
+ },
+ {
+  "id": "alchemist-boss-b",
+  "who": "Mother Nightshade, a poison-proof catfolk who drinks half a vial and throws the rest",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "voluptuous",
+  "look": "Ripe, elegant adult face, dusky skin, black cat ears and tail, long dark purple hair, glowing poison-green eyes, green-stained lips",
+  "expression": "sly, poisonous smirk",
+  "clothes": "Black velvet gown with a deep neckline and slit to the hip, garters full of vials, purple-lined black hood, long gloves",
+  "weapon": "Glass vials of glowing green poison",
+  "colours": [
+   "black",
+   "nightshade purple",
+   "poison green"
+  ]
+ },
+ {
+  "id": "hexer-normal-a",
+  "who": "Hollow-cheeked whisperer who sticks pins in wax dolls to cripple the people they resemble.",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Western human",
+  "body": "lean",
+  "look": "Handsome gaunt face, hollow cheeks, pale skin, lank black hair to the jaw, grey eyes ringed with dark paint, sinewy chest",
+  "expression": "whispering, intent stare",
+  "clothes": "Patched black hooded robe open to the waist, frayed red cord belt hung with little wax dolls, bare feet",
+  "weapon": "Yellow wax doll and long iron pins",
+  "colours": [
+   "black",
+   "wax yellow",
+   "blood red"
+  ]
+ },
+ {
+  "id": "hexer-normal-b",
+  "who": "Fast-keeper who beats a cracked black gong, its toll leaving hearers weak with hunger",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Sharp-cheeked adult face, porcelain skin, straight black hair cut at the jaw, sunken dark eyes, black band painted across her mouth",
+  "expression": "hollow, accusing stare",
+  "clothes": "Dull violet robe tied at one shoulder and open down one side, plain rope belt with an empty wooden bowl, bare feet",
+  "weapon": "Cracked black hand gong and padded wooden beater",
+  "colours": [
+   "dull violet",
+   "black",
+   "wood brown"
+  ]
+ },
+ {
+  "id": "hexer-elite-a",
+  "who": "Tall horned shade of drifting smoke that grips men's shadows and drags them to a crawl.",
+  "member": "summoned things",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Twice man-height, thin body of black smoke trailing to nothing, long curved horns, blank pale face with two violet eye-slits, arms reaching the ground",
+  "expression": "blank, silent stare",
+  "clothes": "",
+  "weapon": "Long smoky fingers that hook into shadows",
+  "colours": [
+   "black",
+   "violet",
+   "pale white"
+  ]
+ },
+ {
+  "id": "hexer-elite-b",
+  "who": "Silent choir-sister whose raised palms open glowing golden eyes that sap the courage of foes",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "voluptuous",
+  "look": "Full-cheeked adult face, deep brown skin, close-cropped black hair, own eyes closed under gold-painted lids, eye tattoos climbing both arms",
+  "expression": "sealed lips, eerie calm",
+  "clothes": "Bone-coloured choir robe with a deep neckline, slit to both hips, wide plum collar, plum sash, bare arms",
+  "weapon": "Glowing golden eyes open in both palms",
+  "colours": [
+   "bone",
+   "plum",
+   "glowing gold"
+  ]
+ },
+ {
+  "id": "hexer-boss-a",
+  "who": "The Yoke-Maker, who hangs glowing violet stone yokes on his enemies' necks, bending them down.",
+  "member": "cultists",
+  "sex": "man",
+  "people": "elf",
+  "body": "mature",
+  "look": "Stern, handsome lined face, pointed ears, iron-grey hair swept back, short grey beard, pale violet eyes, broad chest marked with bronze paint",
+  "expression": "stern, merciless calm",
+  "clothes": "Floor-length violet robe with a tall stiff collar, open over his bare chest, heavy bronze yoke-shaped collar, wide bronze belt",
+  "weapon": "Floating stone yokes glowing violet above his raised hands",
+  "colours": [
+   "violet",
+   "bronze",
+   "stone grey"
+  ]
+ },
+ {
+  "id": "hexer-boss-b",
+  "who": "The Sleepless Oracle, who drowns whole companies in drowsiness with smoke from a golden bowl.",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "curvy",
+  "look": "Warm olive human skin, crimson dragon horns, scaled crimson tail, loose wine-red waves to the waist, wide golden eyes glowing through her veil",
+  "expression": "wide-eyed, entranced stare",
+  "clothes": "Crimson silk wrap knotted at one hip and baring her legs, sheer gold eye-veil, fine gold chains strung between her horns",
+  "weapon": "Golden bowl pouring heavy violet smoke",
+  "colours": [
+   "crimson",
+   "tarnished gold",
+   "smoke violet"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "Crypt diviner who tosses up carved knucklebones and bursts them into a storm of splinters",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Strong broad-nosed face, dark brown skin, shoulder-length black locs, short beard, pale brown eyes, dusty violet paint covering his lower jaw",
+  "expression": "tense, upturned stare",
+  "clothes": "Black robe dropped to the waist, muscled chest bare, dusty violet sash, bone-bead necklaces, hide pouch of knucklebones, sandals",
+  "weapon": "Carved knucklebones whirling above his open hand",
+  "colours": [
+   "black",
+   "bone",
+   "dusty violet"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "Pyre-sweeper who empties a funeral urn into a howling storm of hot ash.",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "orc",
+  "body": "thick",
+  "look": "Grey-green skin, short tusks, heavy brow, coarse black hair in one rough side braid, yellow eyes, soot smeared across her cheeks",
+  "expression": "grim, gritted teeth",
+  "clothes": "Ash-grey hooded wrap crossed over her chest and tied at the hip, bare thighs, soot-black cloth bindings on her shins",
+  "weapon": "Big black funeral urn spewing glowing ash",
+  "colours": [
+   "ash grey",
+   "black",
+   "ember red"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "Bell-hung rite caller whose stamping dance brings burning violet sparks raining on the whole squad",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bear",
+  "look": "Huge hairy chest, ruddy fair skin, wild dark-brown hair, forked beard tied with small bells, ice-blue eyes, violet spirals painted on his belly",
+  "expression": "rapturous, bellowing chant",
+  "clothes": "Short bone-coloured shoulder cape sewn with rows of brass bells, bare chest, heavy violet kilt, bell straps around bare calves",
+  "weapon": "Tall antler-topped bone staff spitting violet sparks",
+  "colours": [
+   "violet",
+   "bone",
+   "brass"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "Bound furnace-bellied toad, bull-sized, that belches rolling waves of violet fire over the squad",
+  "member": "summoned things",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bull-sized squat toad, warty black hide, swollen belly glowing violet through stretched skin, enormous wide mouth, stubby horns, bulging gold eyes",
+  "expression": "bloated, baleful glower",
+  "clothes": "Tarnished gold binding rings around its thick legs, short broken chains hanging from them",
+  "weapon": "Vast mouth belching violet fire",
+  "colours": [
+   "black",
+   "violet",
+   "tarnished gold"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "Gold-mitred High Priest who tips a great bronze font, flooding everyone with boiling black blood.",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "Massive muscled torso, square handsome face, thick black moustache and stubble, black-stained forearms, pale skin, eyes solid black",
+  "expression": "commanding, solemn scowl",
+  "clothes": "Tall tarnished-gold mitre, long bone-coloured stole over his bare chest, floor-length skirt stained black, wide gold belt",
+  "weapon": "Great bronze font brimming with boiling black blood",
+  "colours": [
+   "bone",
+   "black",
+   "tarnished gold"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "The Eclipse Priestess, who hangs a small black sun overhead and scorches everyone with violet light.",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "elf",
+  "body": "slender",
+  "look": "Moon-pale skin, pointed ears, ankle-length white-gold hair, violet eyes with ringed pupils, black crescent painted on her brow",
+  "expression": "serene, distant contempt",
+  "clothes": "Clinging backless black gown slit to the hip, great pale-gold ring headdress standing like a halo, thin gold arm rings",
+  "weapon": "Small floating black sun rimmed in violet light",
+  "colours": [
+   "black",
+   "violet",
+   "pale gold"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "who": "Scroll-reader who speaks one forbidden word and sends a black bolt at one victim.",
+  "member": "cultists",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "lean",
+  "look": "Narrow dragon's head, dusty purple scales, paler belly plates, swept-back dragon horns, slit yellow eyes, black ink stains around the jaws",
+  "expression": "jaws open, speaking",
+  "clothes": "Sleeveless violet robe open over a bare scaled chest, black sash, leather scroll cases slung on crossed straps",
+  "weapon": "Unrolled parchment scroll crackling with black light",
+  "colours": [
+   "violet",
+   "parchment",
+   "black"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "who": "Masked idol-bearer who lifts a squat black idol that spits one green bolt",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Freckled fair skin, loose copper-red hair to the waist, green eyes behind a mask, full bare lips, black-painted hands",
+  "expression": "reverent, parted lips",
+  "clothes": "Black wooden half-mask with small horns, oxblood robe with a deep neckline and one bare leg, black cord belt",
+  "weapon": "Squat horned black stone idol, mouth glowing green",
+  "colours": [
+   "oxblood",
+   "black",
+   "jade green"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "who": "Candle-snuffer who puts out a flame with his long pole as lightning strikes one foe.",
+  "member": "cultists",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Sleek black panther head and fur, gold rings in both ears, large candle-yellow eyes, white whiskers, long thin tail",
+  "expression": "cool, narrowed eyes",
+  "clothes": "Short black robe open at the chest and belted high on the thigh, belt of lit yellow candles, gold anklets",
+  "weapon": "Long brass-capped candle-snuffer pole crackling with lightning",
+  "colours": [
+   "black",
+   "candle yellow",
+   "tarnished gold"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "who": "Floating altar-stone woken by the rites, whose carved face opens and fires one red beam",
+  "member": "summoned things",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-sized floating slab of dark grey stone, huge scowling face carved in its front, blood-stained grooves, red light burning in eyes and mouth",
+  "expression": "stone jaw grinding open",
+  "clothes": "Heavy black iron chains wrapped around the slab, loose ends hanging",
+  "weapon": "Carved stone mouth firing a thick red beam",
+  "colours": [
+   "stone grey",
+   "blood red",
+   "iron black"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "who": "The Accuser, whose hand-topped gilded sceptre calls red lightning onto whoever it points at.",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Sharp handsome face, golden skin, long black topknot, thin moustache, red-lit eyes, jagged red lightning marks painted across a sculpted chest",
+  "expression": "accusing, lowered brows",
+  "clothes": "Black judge's robe with wide sleeves worn open over black trousers, stiff winged gold cap, gold plaque belt",
+  "weapon": "Gilded sceptre topped with a pointing hand",
+  "colours": [
+   "black",
+   "tarnished gold",
+   "lightning red"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "who": "The Heart-Taker, who squeezes a burning crystal heart and hurls its fire through one chest.",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Creamy skin, glossy chestnut hair pinned up with loose curls, ruby-red lips, hazel eyes behind lace, beauty mark on her cheek",
+  "expression": "jealous, burning glare",
+  "clothes": "Plunging scarlet gown with a thigh-high slit, black lace eye-mask, long black gloves, ruby choker",
+  "weapon": "Burning ruby-red crystal heart in her fist",
+  "colours": [
+   "scarlet",
+   "black",
+   "ruby"
+  ]
+ },
+ {
+  "id": "summoner-normal-a",
+  "who": "Circle-drawer who scrawls chalk rings from which smoky clawed hands grab at foes.",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Western human",
+  "body": "mature",
+  "look": "Weathered handsome face, salt-and-pepper curls, thick stubble, crooked nose, brown eyes, white chalk fingerprints across his brow and greying chest hair",
+  "expression": "feverish concentration",
+  "clothes": "Chalk-dusted black robe open down the front, dark breeches, leather satchel of chalk at his hip, rolled sleeves",
+  "weapon": "Thick chalk stick and smoky violet clawed hands",
+  "colours": [
+   "black",
+   "chalk white",
+   "violet"
+  ]
+ },
+ {
+  "id": "summoner-normal-b",
+  "who": "Lantern-keeper who opens her red lantern and sends out a swarm of biting ember moths.",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "athletic",
+  "look": "Tawny human skin, orange tabby cat ears and tail, short tousled orange hair, green slit-pupilled eyes behind a mask, toned legs",
+  "expression": "alert, lips parted",
+  "clothes": "Short dark-red robe belted at the waist and ending at the upper thigh, black moth-wing eye-mask, bare legs, black ankle wraps",
+  "weapon": "Red glass lantern pouring out glowing moths",
+  "colours": [
+   "dark red",
+   "ember orange",
+   "black"
+  ]
+ },
+ {
+  "id": "summoner-elite-a",
+  "who": "Wolfkin jar-breaker who smashes sealed clay jars, freeing squat horned spirits to maul his foes",
+  "member": "cultists",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "hunk",
+  "look": "Wolf's head, russet fur with a cream chest, amber eyes, grey muzzle scar, clay-dusted hands, violet ring painted around one eye",
+  "expression": "ears flat, teeth bared",
+  "clothes": "Black hood with ear openings, bare furred chest, terracotta loin robe, rope harness hung with sealed clay jars",
+  "weapon": "Short iron hammer and squat horned smoke spirits",
+  "colours": [
+   "terracotta",
+   "black",
+   "smoke violet"
+  ]
+ },
+ {
+  "id": "summoner-elite-b",
+  "who": "Mask-keeper who wakes the spirits in her floating painted masks and sends them to bite.",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "curvy",
+  "look": "White-painted face with vermilion eye corners and small red lips, black hair in high looped buns with bone pins, dark eyes",
+  "expression": "sly, sideways look",
+  "clothes": "Layered bone and vermilion robes slipping off both shoulders, tight black bodice, wide vermilion sash, bare thighs",
+  "weapon": "Three floating painted masks with snapping teeth",
+  "colours": [
+   "bone",
+   "vermilion",
+   "black"
+  ]
+ },
+ {
+  "id": "summoner-boss-a",
+  "who": "The Doorman, who unlocks thin air with a great key so a monstrous arm reaches through.",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "slender",
+  "look": "Elegant bronze-skinned face, high cheekbones, shoulder-length black locks tied back, gold keyhole painted on his forehead, calm dark eyes",
+  "expression": "polite, chilling calm",
+  "clothes": "Floor-length violet robe open over a smooth bare chest, black sash, long tarnished-gold chains hung with dozens of keys",
+  "weapon": "Arm-long gold key and huge black clawed arm",
+  "colours": [
+   "violet",
+   "tarnished gold",
+   "black"
+  ]
+ },
+ {
+  "id": "summoner-boss-b",
+  "who": "The Red Matriarch, whose lantern casts a towering horned shadow that fights in her place.",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "voluptuous",
+  "look": "Regal mature face, snow-white skin, long silver-blonde braid over one shoulder, pale blue eyes, dark red lips, red stripe across both eyes",
+  "expression": "regal, icy stare",
+  "clothes": "Fitted blood-red robe with a deep neckline and high slit, wide black hood and shoulder cape, black thigh boots",
+  "weapon": "Gold lantern casting a giant horned shadow",
+  "colours": [
+   "blood red",
+   "black",
+   "lantern gold"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "Censer-swinger whose thick sweet smoke hangs around his fellows and softens every blow.",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "lean",
+  "look": "Light tan skin, close-cropped black hair, thick straight brows, calm brown eyes above a face cloth, grey dots painted down his chest",
+  "expression": "calm, lowered eyes",
+  "clothes": "Bone-coloured robe dropped from the shoulders and tied at the waist, smoke-grey cloth over nose and mouth, straw sandals",
+  "weapon": "Brass censer swinging on a long chain",
+  "colours": [
+   "bone",
+   "smoke grey",
+   "brass"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "Anointer who paints glowing blood sigils on fanatics with a long brush to strengthen them.",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "thick",
+  "look": "Rosy skin, broad pretty face, honey-brown hair in a messy bun stuck with small brushes, blue eyes, red-stained hands",
+  "expression": "rapt, bitten lip",
+  "clothes": "Blood-red apron-robe tied at neck and waist, back and hips' sides bare, bone-coloured short under-skirt, wooden paint pots at the belt",
+  "weapon": "Long wooden brush dripping glowing blood",
+  "colours": [
+   "blood red",
+   "bone",
+   "wood brown"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "Call-to-rite trumpeter whose long bone horn raises red wards around the faithful.",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Enormous chest and arms, pale skin, auburn mohawk, thick sideburns, black paint band across grey eyes, black runes down his ribs",
+  "expression": "proud, chin raised",
+  "clothes": "Black shoulder cape clasped at the throat, blood-red pleated kilt, heavy necklace of carved bones, black leather bracers",
+  "weapon": "Man-long curved bone horn glowing red inside",
+  "colours": [
+   "bone",
+   "black",
+   "blood red"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "Vigil-keeper with candles burning on her horns, whose steady light shields and mends the congregation.",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "athletic",
+  "look": "Tan human skin, ivory dragon horns crusted with lit candles, slim ivory-scaled tail, short dark violet bob, glowing gold eyes",
+  "expression": "solemn, unblinking",
+  "clothes": "White strapless robe slit up the front, hardened wax drips over the bust, broad gold belt, violet ribbon around one thigh",
+  "weapon": "Cupped hands holding a ball of candlelight",
+  "colours": [
+   "wax ivory",
+   "candle gold",
+   "violet"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "The Living Idol, a gold-painted man worshipped as a god, whose raised hands make followers fearless.",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Statue-perfect muscled body painted gold all over, full lips, smooth-shaven regal face, black-lined eyes, red palms, no hair showing",
+  "expression": "godlike, tranquil gaze",
+  "clothes": "Jewelled blood-red loincloth with a long front panel, towering gold sunray headdress, black and gold collar, gold anklets",
+  "weapon": "Raised red palms shining with golden light",
+  "colours": [
+   "gold",
+   "blood red",
+   "black"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "The Veiled Foundress, first of the cult, who wraps her followers in glowing violet veils.",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "elf",
+  "body": "curvy",
+  "look": "Ageless adult face half seen through black gauze, grey-brown skin, pointed ears, hip-length raven waves, luminous lilac eyes, gold-painted eyelids",
+  "expression": "tender, unsettling gaze",
+  "clothes": "Long sheer black veil trailing to the floor, clinging violet robe cut low and slit high, tarnished-gold rings on every finger",
+  "weapon": "Long glowing violet veils floating from her hands",
+  "colours": [
+   "violet",
+   "black",
+   "tarnished gold"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "Ash-marker who flicks cinders from a smouldering wand, branding foes for the others to kill.",
+  "member": "cultists",
+  "sex": "man",
+  "people": "orc",
+  "body": "lean",
+  "look": "Dull moss-green skin, long angular face, one broken tusk, stringy dark-brown hair, orange eyes, grey ash circles smeared on his chest",
+  "expression": "spiteful sneer",
+  "clothes": "Ash-grey hood with a ragged shoulder piece, open grey vest, black knee-length wrap knotted at the hip, bare feet",
+  "weapon": "Smouldering wooden wand shedding orange cinders",
+  "colours": [
+   "ash grey",
+   "ember orange",
+   "black"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "Name-burner who writes an enemy's name on parchment and burns it until he burns too.",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Fair skin, heart-shaped adult face, long dark-blonde hair falling over one eye, brown eyes lit orange, black ink stains to the wrists",
+  "expression": "vengeful, steady glare",
+  "clothes": "Off-shoulder black robe laced under the bust and open at one leg, belt of black quills and ink bottles",
+  "weapon": "Burning parchment strip and long black quill",
+  "colours": [
+   "black",
+   "parchment",
+   "flame orange"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "Cult tattooist who jabs the air with long needles, leaving smouldering red marks on distant skin.",
+  "member": "cultists",
+  "sex": "man",
+  "people": "elf",
+  "body": "slender",
+  "look": "Delicate sharp face, pointed ears, ivory skin covered in fine red tattoos, ash-brown undercut, dark blue eyes, ring through his lower lip",
+  "expression": "precise, unfeeling gaze",
+  "clothes": "Sleeveless bone-coloured robe open to the navel, ink-blue sash, leather needle rolls strapped to both forearms",
+  "weapon": "Long steel tattoo needles with glowing red tips",
+  "colours": [
+   "bone",
+   "blood red",
+   "ink blue"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "Curse-singer who howls the condemned's sins and shakes a rattle filled with teeth.",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "wolfkin",
+  "body": "thick",
+  "look": "Brown human skin, black wolf ears and bushy tail, wild black mane streaked white, yellow eyes, soot paint from eyes to jaw",
+  "expression": "howling, head back",
+  "clothes": "Dark-red cloth breast-wrap, ragged black skirt torn high on both thighs, strings of white teeth at neck and hips",
+  "weapon": "Big gourd rattle filled with teeth",
+  "colours": [
+   "soot black",
+   "dark red",
+   "tooth white"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "The Candle Stag, a giant skull-faced shade whose antler flames brand and burn all they light.",
+  "member": "summoned things",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-high stag of black shadow, bare bone skull face, vast branching antlers tipped with candle flames, wax dripping, thin legs fading to smoke",
+  "expression": "hollow, looming stare",
+  "clothes": "",
+  "weapon": "Huge antlers bearing dozens of burning candle flames",
+  "colours": [
+   "black",
+   "candle orange",
+   "bone"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "The Brand-Mother, who presses a glowing iron seal into wax faces, branding distant foes.",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Elegant mature face, fine lines, pale beige skin, silver-grey hair in a severe high knot, black eyes, red square seal-mark painted on her brow",
+  "expression": "severe, unforgiving stare",
+  "clothes": "Oxblood robe with wide sleeves, open in a deep narrow neckline and slit to one hip, broad black sash hung with ivory wax face-masks",
+  "weapon": "Long-handled iron seal glowing red-hot, ivory wax face-mask",
+  "colours": [
+   "oxblood",
+   "wax ivory",
+   "iron black"
+  ]
+ },
+ {
+  "id": "paladin-normal-a",
+  "who": "Chalice-bearer who fights with a flanged mace and heals comrades with sips of blood.",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Lightly tanned skin, wavy golden-brown hair under a hood, clean square jaw, blue-grey eyes, red-stained lips, scar through one eyebrow",
+  "expression": "resolute, set jaw",
+  "clothes": "Sleeveless blood-red hooded robe slashed open at the chest, brown leather shoulder guard, wide leather belt, tall brown boots",
+  "weapon": "Flanged mace and gold chalice of glowing blood",
+  "colours": [
+   "blood red",
+   "tarnished gold",
+   "leather brown"
+  ]
+ },
+ {
+  "id": "paladin-normal-b",
+  "who": "Procession banner-bearer who jabs with a bannered spear and mends all who rally beneath.",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "athletic",
+  "look": "Rich copper-brown skin, black hair in tight rows ending in a high tail, bone-white paint across nose and cheeks, strong shoulders",
+  "expression": "shouting a rally cry",
+  "clothes": "Violet robe slit up both sides and worn off the shoulders, moulded bronze breastband, bronze greaves, bone beads",
+  "weapon": "Long bronze spear flying a glowing violet banner",
+  "colours": [
+   "violet",
+   "bronze",
+   "bone"
+  ]
+ },
+ {
+  "id": "paladin-elite-a",
+  "who": "Oath-sworn champion who holds the front with a warhammer while his glowing blood heals others.",
+  "member": "anointed champions",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "Broad-snouted dragon's head, black scales with red throat, thick curling dragon horns, ember-red eyes, huge scaled arms, chipped front fang",
+  "expression": "snarling, unyielding",
+  "clothes": "Dark-red breastplate, tassets and greaves over black cloth, scaled arms bare, parchment oath scrolls pinned to the armour",
+  "weapon": "Heavy two-handed warhammer trailing glowing blood",
+  "colours": [
+   "dark red",
+   "black",
+   "parchment"
+  ]
+ },
+ {
+  "id": "paladin-elite-b",
+  "who": "Vigil champion who fights by longsword behind a shield whose set lantern heals the line.",
+  "member": "anointed champions",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Olive skin, sharp cheekbones, chin-length jet-black hair, tired smoky eyes of pale green, thin scar across her lips",
+  "expression": "weary, unbroken resolve",
+  "clothes": "Fitted blackened breastplate, bone-coloured tabard slit to the hips, black thigh plates and gauntlets, bare upper thighs",
+  "weapon": "Longsword and black shield with a gold lantern",
+  "colours": [
+   "black steel",
+   "bone",
+   "lantern gold"
+  ]
+ },
+ {
+  "id": "paladin-boss-a",
+  "who": "The Chosen Wolf, oil-anointed champion whose glowing greatsword cuts foes and closes his followers' wounds.",
+  "member": "anointed champions",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "bara",
+  "look": "Towering white wolf's head and fur gleaming with oil, massive bare chest, violet eyes, gold sun sign painted on his brow",
+  "expression": "noble, bared fangs",
+  "clothes": "Gilded pauldrons and greaves, floor-length violet war-skirt split at the thighs, wide gold belt, bare furred chest",
+  "weapon": "Huge greatsword glowing with white light",
+  "colours": [
+   "tarnished gold",
+   "violet",
+   "white"
+  ]
+ },
+ {
+  "id": "paladin-boss-b",
+  "who": "The Saint of Wounds, who draws her flock's injuries away as red light and swings a morningstar.",
+  "member": "anointed champions",
+  "sex": "woman",
+  "people": "orc",
+  "body": "voluptuous",
+  "look": "Deep green skin crossed with glowing red scars, small polished tusks, long loose dark-red hair, warm golden eyes, strong handsome face",
+  "expression": "beatific, tearful gaze",
+  "clothes": "Red-enamelled breastplate and shoulder plates, open midriff, bone-coloured hip cloth, steel thigh boots, steel thorn crown",
+  "weapon": "Long-hafted steel morningstar glowing red",
+  "colours": [
+   "blood red",
+   "steel grey",
+   "bone"
+  ]
+ },
+ {
+  "id": "animal-master-normal-a",
+  "who": "Crypt rat-keeper who whistles on a bone flute and sends black rats swarming over foes.",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Pallid skin, pointed foxy face, shaggy mouse-brown hair, dark-ringed hazel eyes, wispy goatee, black rat perched on his shoulder",
+  "expression": "crooked, nasty smirk",
+  "clothes": "Tattered brown hooded robe hanging open over a bare chest, rope belt with wriggling rat pouches, patched black breeches",
+  "weapon": "Bone flute and swarm of black rats",
+  "colours": [
+   "dirty brown",
+   "black",
+   "bone"
+  ]
+ },
+ {
+  "id": "animal-master-normal-b",
+  "who": "Goat-warden who looses the cult's black altar goat to butt and gore, guiding it by crook.",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Wind-flushed fair skin, twin thick flaxen braids, strong nose, dark blue eyes, red goat-horn shapes painted on her forehead",
+  "expression": "stubborn, daring glare",
+  "clothes": "Tightly laced blood-red bodice, short black robe open in front and ending mid-thigh, belt of brass bells, black boots",
+  "weapon": "Brass-tipped crook and big black horned goat",
+  "colours": [
+   "black",
+   "blood red",
+   "brass"
+  ]
+ },
+ {
+  "id": "animal-master-elite-a",
+  "who": "Offering-tower keeper whose huge vulture tears at anyone he points out with a meat hook.",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "lean",
+  "look": "Sun-darkened brown skin, hawk nose, bald crown with long black hair behind, one milky eye, raw-red paint around the mouth",
+  "expression": "hungry, hard stare",
+  "clothes": "Mantle of bone-coloured feathers over bare shoulders, thick dark-brown falconer's glove, raw-red loincloth, leather shin wraps",
+  "weapon": "Iron meat hook and huge bald vulture",
+  "colours": [
+   "bone",
+   "dark brown",
+   "raw red"
+  ]
+ },
+ {
+  "id": "animal-master-elite-b",
+  "who": "Pit-priestess whose man-long red centipede uncoils from her shoulders to bite and paralyse.",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Pale gold skin, very long black hair in a low tail, yellow-painted eyelids above a half-mask, centipede tattoo down her bare spine",
+  "expression": "still, venomous stare",
+  "clothes": "Backless black robe with a high neck and hip-high slits, red lacquered lower-face mask, black arm wraps, yellow cord belt",
+  "weapon": "Man-long red centipede with yellow venomous fangs",
+  "colours": [
+   "black",
+   "lacquer red",
+   "venom yellow"
+  ]
+ },
+ {
+  "id": "animal-master-boss-a",
+  "who": "The Moth Hierophant, whose silver handbell sends a giant sacred moth down upon his enemies",
+  "member": "cultists",
+  "sex": "man",
+  "people": "Western human",
+  "body": "lean",
+  "look": "Gaunt, beautiful face, chalk-pale skin, long straight ash-white hair, pale grey eyes, violet eye shapes painted down his bare chest",
+  "expression": "hushed, exalted stare",
+  "clothes": "Floor-length pale grey robe open to the waist, thick white fur collar, tall silver headdress with feathery antennae, violet sash",
+  "weapon": "Silver handbell and house-wide hook-legged moth with eye-patterned wings",
+  "colours": [
+   "pale grey",
+   "silver",
+   "violet"
+  ]
+ },
+ {
+  "id": "animal-master-boss-b",
+  "who": "Mistress of the Feeding Pool, commanding a monstrous gold-collared temple crocodile with a hooked goad.",
+  "member": "cultists",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "voluptuous",
+  "look": "Wet bronze human skin, dark green dragon horns, thick green-scaled tail, slicked-back black-green hair, slit emerald eyes, gold-painted lips",
+  "expression": "languid, predatory gaze",
+  "clothes": "Wet violet silk wrap clinging to bust and hips, one leg bare, bare midriff, broad tarnished-gold collar, gold armlets",
+  "weapon": "Long hooked goad and monstrous gold-collared crocodile",
+  "colours": [
+   "violet",
+   "swamp green",
+   "tarnished gold"
+  ]
+ }
+]

@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "Cow-sized stag beetle that plants its legs and locks attackers in its antler jaws.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cow-sized stag beetle, low and broad, polished black shell, amber joints, chestnut antler-shaped jaws longer than its head, small amber eyes",
+  "expression": "stubborn blank stare",
+  "clothes": "",
+  "weapon": "huge branching antler jaws",
+  "colours": [
+   "chitin black",
+   "amber",
+   "chestnut brown"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "Arachne tunnel guard who blocks the way with a beetle-shell shield and short spear.",
+  "member": "spiders",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "athletic",
+  "look": "Olive skin, strong jaw, cropped black hair, six small green eyes, scarred chin; smooth black spider body with emerald leg bands",
+  "expression": "hard, watchful glare",
+  "clothes": "fitted emerald shell breastplate leaving the midriff bare, black silk loincloth over the front of the spider body, bone-white wrist wraps",
+  "weapon": "emerald beetle-shell shield and short bone-tipped spear",
+  "colours": [
+   "emerald",
+   "chitin black",
+   "bone white"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "Door-headed ant that plugs the passage with its flat, round, plate-like head.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bull-sized rust-brown ant, enormous flat disc-shaped head ridged like a shield, tiny amber eyes at the rim, short thick black legs",
+  "expression": "dull, immovable stare",
+  "clothes": "",
+  "weapon": "plate-like ramming head and short, blunt jaws",
+  "colours": [
+   "rust brown",
+   "amber",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "Trapdoor spider that holds its burrow's thick lid before it and bites around the edge.",
+  "member": "spiders",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-sized squat spider, glossy black-brown shell, stout digging front legs, blunt ridged abdomen, eight close-set black eyes, long downward fangs",
+  "expression": "wary, peering menace",
+  "clothes": "",
+  "weapon": "round earth-crusted silk door and long fangs",
+  "colours": [
+   "earth brown",
+   "chitin black",
+   "silk white"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "Ancient ironclad beetle, big as a barn, that no blade has ever pierced.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Barn-sized beetle, knobbled iron-grey shell like hammered rock, snapped swords stuck in its back, thick black legs, dim yellow eyes",
+  "expression": "ancient, unbothered scowl",
+  "clothes": "",
+  "weapon": "crushing weight, blunt jaws and pillar-like legs",
+  "colours": [
+   "iron grey",
+   "chitin black",
+   "venom yellow"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "Arachne captain of the queen's guard, walling off foes with two tall shell shields.",
+  "member": "spiders",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "voluptuous",
+  "look": "Deep brown skin, high cheekbones, long white braid, glowing violet eyes, full dark lips; massive armoured black spider body with gold-tipped legs",
+  "expression": "proud, cold command",
+  "clothes": "violet scorpion-plate cuirass shaped to her full chest, horned black shell helm with open face, gold-edged shoulder plates, short violet silk hip drape",
+  "weapon": "two tall violet shell shields with spiked rims",
+  "colours": [
+   "iridescent violet",
+   "chitin black",
+   "gold"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "who": "Rhinoceros beetle that scoops a fighter up on its horn and slams him down.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-sized beetle, glossy chestnut dome shell, one great upcurved horn with a forked tip, amber underside, hooked black legs",
+  "expression": "bullish, lowered glare",
+  "clothes": "",
+  "weapon": "long upcurved forked horn",
+  "colours": [
+   "chestnut brown",
+   "amber",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "who": "Fat wingless weta that turns slowly and kicks with huge spiked hind legs.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bear-sized wingless cricket-like insect, fat amber belly banded dark brown, cream underside, very long feelers, oversized hind thighs with thorn rows",
+  "expression": "sullen, gaping jaws",
+  "clothes": "",
+  "weapon": "huge hind legs with thorn-like spikes",
+  "colours": [
+   "amber",
+   "dark brown",
+   "cream"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "who": "Infested orc who pounds foes flat with a right arm swollen into a beetle claw.",
+  "member": "the infested",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Moss-green skin, broad handsome tusked face, one broken tusk, shaved head, yellow insect eyes, black chitin through shoulders, pale parasite at nape",
+  "expression": "clenched, vacant fury",
+  "clothes": "torn brown hide loincloth on a thick rope belt, frayed leather wraps around the shins, bare chest and feet",
+  "weapon": "giant black beetle claw grown from right arm",
+  "colours": [
+   "moss green",
+   "chitin black",
+   "venom yellow"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "who": "Goliath spider, heavy as an ox, that rears high and drops fangs first.",
+  "member": "spiders",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-heavy spider rearing on four thick legs, smooth dark plum shell, swollen round abdomen, black joints, cluster of small red eyes",
+  "expression": "looming, open-fanged threat",
+  "clothes": "",
+  "weapon": "blood-red fangs as long as swords",
+  "colours": [
+   "dark plum",
+   "chitin black",
+   "blood red"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "who": "Colossal millipede, flattener of villages, that rears up and crashes down on the whole line.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Street-long millipede, thick as a cottage, domed olive-green plates edged venom yellow, hundreds of short black legs, blunt armoured head, stubby feelers",
+  "expression": "blind, unstoppable calm",
+  "clothes": "",
+  "weapon": "crushing weight of its reared, armoured front half",
+  "colours": [
+   "olive green",
+   "venom yellow",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "who": "Emperor scorpion, long as a wagon, that breaks shields in its claws before stinging.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wagon-long scorpion, blue-black plates with deep teal sheen, pebbled boulder-thick claws, heavy arched tail, amber stinger, tiny amber eyes",
+  "expression": "grim, patient threat",
+  "clothes": "",
+  "weapon": "boulder-thick claws and an amber tail stinger",
+  "colours": [
+   "blue-black",
+   "deep teal",
+   "amber"
+  ]
+ },
+ {
+  "id": "rogue-normal-a",
+  "who": "Long-legged tiger beetle that sprints in, slashes with sickle jaws and sprints away.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Goat-sized slim beetle, metallic emerald shell with cream spots, very long thin copper legs, bulging dark eyes, crossed cream jaws",
+  "expression": "twitchy, hungry alertness",
+  "clothes": "",
+  "weapon": "crossed, toothed sickle jaws",
+  "colours": [
+   "emerald",
+   "copper",
+   "cream"
+  ]
+ },
+ {
+  "id": "rogue-normal-b",
+  "who": "Arachne cutthroat who drops down a thread and stabs with two fang daggers.",
+  "member": "spiders",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "slender",
+  "look": "Ash-pale skin, narrow face, short choppy grey hair, sharp yellow eyes; small light spider body, smoke-grey, on thin quick legs",
+  "expression": "narrowed, murderous focus",
+  "clothes": "tight black silk chest wrap, black half mask over nose and mouth, fingerless grey gloves, thin knife belt at the bare waist",
+  "weapon": "two curved fang daggers dripping yellow venom",
+  "colours": [
+   "chitin black",
+   "smoke grey",
+   "venom yellow"
+  ]
+ },
+ {
+  "id": "rogue-elite-a",
+  "who": "Orchid mantis that hides as a flower and lunges out with hooked arms.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high delicate mantis, white shell flushed orchid pink, petal-shaped lobes on its legs, upcurled belly, leaf-green collar, pointed pink eyes",
+  "expression": "serene, tilted-head stare",
+  "clothes": "",
+  "weapon": "folding forelegs lined with pink hooks",
+  "colours": [
+   "orchid pink",
+   "white",
+   "leaf green"
+  ]
+ },
+ {
+  "id": "rogue-elite-b",
+  "who": "Infested catfolk thief darting on dragonfly wings, stabbing with stingers grown from her wrists.",
+  "member": "the infested",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Human tan skin, black cat ears and tail, tousled dark bob, faceted amber eyes, chitin along collarbones, four glassy dragonfly wings, nape parasite",
+  "expression": "glassy, parted-lipped trance",
+  "clothes": "ragged teal bandeau, short teal thief's wrap knotted at one hip, empty pouch belt, black cord anklets, bare feet",
+  "weapon": "long black stingers grown from both wrists",
+  "colours": [
+   "teal",
+   "chitin black",
+   "amber"
+  ]
+ },
+ {
+  "id": "rogue-boss-a",
+  "who": "Assassin bug that creeps up under a heap of husks and stabs with its beak.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-sized lean bug, blood-red body with black bands, narrow head, bead-like black eyes, long thin legs, back piled high with corpses",
+  "expression": "cold, sly peering",
+  "clothes": "towering glued heap of drained, dusty tan insect husks, hollow heads and curled legs carried on its back",
+  "weapon": "long curved stabbing beak",
+  "colours": [
+   "blood red",
+   "chitin black",
+   "dusty tan"
+  ]
+ },
+ {
+  "id": "rogue-boss-b",
+  "who": "Black widow arachne, famed killer of lords, who strangles with silk and bites once.",
+  "member": "spiders",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "curvy",
+  "look": "Ivory skin, heart-shaped face, long glossy black waves, scarlet eyes and lips, small fangs; gleaming round black spider body with red hourglass",
+  "expression": "slow, inviting smile",
+  "clothes": "backless black silk gown clinging to her chest and waist, slit where the spider body begins, red hourglass brooch, long black lace gloves",
+  "weapon": "silk strangling cord and venomous fangs",
+  "colours": [
+   "chitin black",
+   "scarlet",
+   "pale ivory"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "who": "Pony-sized soldier ant that marches in, bites with broad jaws and holds on.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pony-sized ant, dark amber shell, big square head, black legs, dark red jaws, elbowed feelers held stiffly forward",
+  "expression": "mindless, driven aggression",
+  "clothes": "",
+  "weapon": "broad saw-toothed jaws",
+  "colours": [
+   "amber",
+   "chitin black",
+   "dark red"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "who": "Arachne web warrior who cuts and thrusts with a mantis-bladed glaive.",
+  "member": "spiders",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "athletic",
+  "look": "Sun-tanned skin, freckled nose, high auburn ponytail, jade-green eyes, toned stomach; amber spider body striped black, long sturdy legs",
+  "expression": "steady, ready scowl",
+  "clothes": "amber silk halter tied at the neck, black shell pauldrons, black forearm guards, jade-green sash around the bare waist",
+  "weapon": "long glaive tipped with a jade-green mantis blade",
+  "colours": [
+   "amber",
+   "chitin black",
+   "jade green"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "who": "Man-sized hornet that duels at arm's length, parrying with jaws and jabbing its sting.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-sized hornet hovering upright, broad orange head, yellow and black banded belly, narrow waist, smoky wings, long dangling legs",
+  "expression": "fierce, measuring stare",
+  "clothes": "",
+  "weapon": "rapier-long sting and heavy black jaws",
+  "colours": [
+   "venom yellow",
+   "chitin black",
+   "orange"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "who": "Infested man-at-arms still swinging his longsword while beetle wings split his back plate.",
+  "member": "the infested",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Fair skin, square stubbled jaw, messy brown hair, solid emerald insect eyes, black chitin ridges across chest, emerald wing-cases, nape parasite",
+  "expression": "slack, unblinking stare",
+  "clothes": "broken steel half-armour, split back plate hanging by its straps, one dented pauldron, steel greaves, torn dark-grey breeches, bare chest",
+  "weapon": "notched steel longsword held in both hands",
+  "colours": [
+   "steel grey",
+   "emerald",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "who": "Giant mole cricket warlord, breaker of city walls, that hews and parries with toothed digging claws.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Elephant-sized mole cricket reared upright, velvety dark umber shell, helmet-like domed collar scored with pale scars, small crimson eyes, short folded amber wings",
+  "expression": "battle-hardened, hateful glare",
+  "clothes": "",
+  "weapon": "two huge shovel-broad claws edged with black teeth",
+  "colours": [
+   "dark umber",
+   "crimson",
+   "amber"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "who": "Four-armed arachne warlady who fences with four curved swords of polished shell.",
+  "member": "spiders",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "athletic",
+  "look": "Golden-bronze skin, four toned arms, aquiline nose, long dark-green hair, gold eyes, scar across one brow; large emerald spider body",
+  "expression": "haughty, fearless challenge",
+  "clothes": "emerald scale bustier, tall gold shell crest on the brow, gold bands on all four upper arms, black silk waist sash",
+  "weapon": "four curved swords of polished emerald shell",
+  "colours": [
+   "emerald",
+   "gold",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "sniper-normal-a",
+  "who": "Spitting scorpion that aims its thick tail and squirts venom at distant eyes.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Calf-sized scorpion, sand-yellow plates, dark brown claws kept small and slim, very thick tail raised forward, bulb glowing venom green",
+  "expression": "still, squinting aim",
+  "clothes": "",
+  "weapon": "thick tail squirting green venom",
+  "colours": [
+   "sand yellow",
+   "dark brown",
+   "venom green"
+  ]
+ },
+ {
+  "id": "sniper-normal-b",
+  "who": "Arachne archer who waits still in her web, then looses a silk-strung longbow.",
+  "member": "spiders",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "slender",
+  "look": "Pale greenish skin, long oval face, straight silver hair, colourless grey eyes; slim lichen-mottled spider body with very long thin legs",
+  "expression": "calm, breath-held focus",
+  "clothes": "grey-green silk hood and short shoulder cape, slim lichen-green chest wrap, black archer's bracer, silver-grey quiver strap across the bare back",
+  "weapon": "tall black longbow strung with silver silk",
+  "colours": [
+   "lichen green",
+   "silver grey",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "sniper-elite-a",
+  "who": "Infested elf bowman with great faceted eyes who shoots stinger-tipped arrows without blinking.",
+  "member": "the infested",
+  "sex": "man",
+  "people": "elf",
+  "body": "slender",
+  "look": "Pointed ears, fine-boned handsome face, loose copper-brown hair, great faceted violet eyes, violet chitin down throat and ribs, parasite at nape",
+  "expression": "empty, unblinking gaze",
+  "clothes": "tattered leaf-green half-cloak over one shoulder, low bark-brown leather breeches, worn soft boots, bare lean chest, hip quiver",
+  "weapon": "carved wooden recurve bow, arrows tipped with stingers",
+  "colours": [
+   "leaf green",
+   "iridescent violet",
+   "bark brown"
+  ]
+ },
+ {
+  "id": "sniper-elite-b",
+  "who": "Round weevil that braces its long barrel-like snout and shoots a bone-hard dart.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Boar-sized round weevil, bronze shell speckled cream, straight black snout longer than its body, elbowed feelers, stout splayed legs, beady eyes",
+  "expression": "solemn, cross-eyed concentration",
+  "clothes": "",
+  "weapon": "long barrel snout shooting cream bone darts",
+  "colours": [
+   "bronze",
+   "cream",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "sniper-boss-a",
+  "who": "Arachne markswoman, dreaded on every road, with a giant crossbow of mantis limbs.",
+  "member": "spiders",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "voluptuous",
+  "look": "Rich dark skin, beauty mark by full lips, thick violet curls pinned to one side, amber eyes; broad black spider body, violet sheen",
+  "expression": "cool, one-eyed appraisal",
+  "clothes": "violet silk corset laced with brass, single black shell eyepiece on a brass band, black elbow gloves, bolt case at the waist",
+  "weapon": "giant crossbow built from black mantis limbs",
+  "colours": [
+   "iridescent violet",
+   "chitin black",
+   "brass"
+  ]
+ },
+ {
+  "id": "sniper-boss-b",
+  "who": "Pelican spider on tower-high legs, spitting fang-long darts from a craning neck.",
+  "member": "spiders",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tower-high spider, small rust-red body on stilt-thin amber legs, stretched upright neck, tiny head with pale eyes, enormously long hanging jaws",
+  "expression": "eerie, downward peering",
+  "clothes": "",
+  "weapon": "long swinging jaws spitting bone-white darts",
+  "colours": [
+   "rust red",
+   "amber",
+   "bone white"
+  ]
+ },
+ {
+  "id": "shooter-normal-a",
+  "who": "Hovering dart wasp that curls its belly forward and fires stinger after stinger.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Swan-sized slim wasp, thread-thin waist, yellow-banded black belly curled forward beneath it, narrow smoky-brown wings, wedge-shaped yellow face",
+  "expression": "irritable, fixed glare",
+  "clothes": "",
+  "weapon": "curled belly firing black stingers",
+  "colours": [
+   "venom yellow",
+   "chitin black",
+   "smoky brown"
+  ]
+ },
+ {
+  "id": "shooter-normal-b",
+  "who": "Dome-backed spitting spider that sprays quick zigzag jets of venomous glue from its fangs.",
+  "member": "spiders",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Sheep-sized spider, high domed cream back with black spots, thin black-ringed legs, six dark eyes in pairs, short fangs dripping green",
+  "expression": "round-eyed, eager menace",
+  "clothes": "",
+  "weapon": "short fangs spraying green venomous glue",
+  "colours": [
+   "cream",
+   "chitin black",
+   "venom green"
+  ]
+ },
+ {
+  "id": "shooter-elite-a",
+  "who": "Arachne skirmisher who scuttles sideways, firing two hand crossbows reloaded by her forelegs.",
+  "member": "spiders",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "athletic",
+  "look": "Light skin, pointed chin, blonde hair shaved at the sides, dark red eyes, pierced lip; flat crab-like black spider body with crimson markings",
+  "expression": "brash, daring sneer",
+  "clothes": "crimson silk crop top, black leather bolt bandolier with brass buckles, black fingerless gloves, crimson scarf tied at the throat",
+  "weapon": "two brass-fitted hand crossbows",
+  "colours": [
+   "crimson",
+   "chitin black",
+   "brass"
+  ]
+ },
+ {
+  "id": "shooter-elite-b",
+  "who": "Spiny leaf beetle that flicks volleys of barbed quills off its bristling back.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pig-sized black beetle, back and sides crowded with long amber-tipped quills like a hedgehog, dark red eyes and feet, stubby feelers",
+  "expression": "prickly, hunched hostility",
+  "clothes": "",
+  "weapon": "volleys of long barbed amber-tipped quills",
+  "colours": [
+   "chitin black",
+   "amber",
+   "dark red"
+  ]
+ },
+ {
+  "id": "shooter-boss-a",
+  "who": "Ancient dragonfly, long as a boat, that crunches beetles and spits the shards in flight.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Boat-long dragonfly, midnight-blue shell with turquoise bands, four tattered glassy wings, huge amber eyes covering its head, spiny gathered legs",
+  "expression": "ravenous, wide-jawed stare",
+  "clothes": "",
+  "weapon": "crunching jaws spitting sharp beetle-shell shards",
+  "colours": [
+   "midnight blue",
+   "turquoise",
+   "amber"
+  ]
+ },
+ {
+  "id": "shooter-boss-b",
+  "who": "Jade arachne huntress who draws three bows at once with arms and front legs.",
+  "member": "spiders",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "curvy",
+  "look": "Porcelain skin, soft round face, almond-shaped green eyes, black hair in a high looped knot; translucent jade-green spider body, gold-ringed legs",
+  "expression": "serene, deadly poise",
+  "clothes": "jade silk drape crossed over her chest and tied at the waist, crossed white quiver straps, gold hairpins, gold archer's thumb rings",
+  "weapon": "three slender white bows with gold-tipped arrows",
+  "colours": [
+   "jade green",
+   "white",
+   "gold"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "Stout dung beetle that rolls hard clay balls and kicks them at the squad.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Calf-sized round beetle, blue-black shell, shovel-shaped notched head, strong bowed hind legs caked in ochre mud, short clubbed feelers",
+  "expression": "grumpy, busy determination",
+  "clothes": "",
+  "weapon": "big hard-baked clay ball kicked by hind legs",
+  "colours": [
+   "blue-black",
+   "clay brown",
+   "ochre"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "Arachne who whirls a sticky silk bolas and flings it at legs and throats.",
+  "member": "spiders",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "curvy",
+  "look": "Warm brown skin, wide cheeks, honey-blonde dreadlocks, bright gold eyes, gap in her teeth; plump cream spider body with black speckles",
+  "expression": "playful, wicked grin",
+  "clothes": "honey-coloured silk sash wound around her chest and knotted behind, bare midriff, cream cord belt, black wrist cuffs",
+  "weapon": "whirling silk bolas with sticky honey-gold balls",
+  "colours": [
+   "honey gold",
+   "chitin black",
+   "cream"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "Bloated antlion grub that shovels rocks onto its flat head and flings them hard.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Hippo-sized fat grub, dusty grey bristled hide, sand-coloured belly folds, flat shovel head, six short legs, dark brown sickle jaws",
+  "expression": "greedy, gaping scowl",
+  "clothes": "",
+  "weapon": "flat flinging head, rocks and sickle jaws",
+  "colours": [
+   "dust grey",
+   "sand",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "Ogre-faced spider that stretches a net between its legs and throws it over prey.",
+  "member": "spiders",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high stick-thin spider, twig-brown shell, two enormous glossy black eyes filling a scowling face, long front legs spread wide",
+  "expression": "huge-eyed, haunting stare",
+  "clothes": "",
+  "weapon": "glowing pale-blue silk net held between front legs",
+  "colours": [
+   "twig brown",
+   "pale blue",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "Infested sea-raider, once famous, leaping on locust legs and hurling silk-roped harpoons.",
+  "member": "the infested",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bear",
+  "look": "Weathered fair skin, big hairy chest, braided blond beard, ice-blue faceted eyes, olive locust legs from the knees down, parasite at nape",
+  "expression": "roaring, sightless rage",
+  "clothes": "torn grey sealskin kilt with a wide belt, black chitin plates grown over both shoulders, ice-blue woollen arm wraps, bare chest",
+  "weapon": "heavy barbed iron harpoons on silk ropes",
+  "colours": [
+   "ice blue",
+   "olive green",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "Arachne beast-slayer who charges up walls and hurls javelins made of giant wasp stings.",
+  "member": "spiders",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "athletic",
+  "look": "Bronzed skin, muscular arms, wild burnt-orange mane, yellow eyes, three claw scars across her stomach; powerful black spider body, orange-kneed",
+  "expression": "savage battle cry",
+  "clothes": "yellow and black striped wasp-shell bikini top and hip plates, trophy belt hung with claws and mandibles, black leather throwing glove",
+  "weapon": "long javelins tipped with giant wasp stings",
+  "colours": [
+   "venom yellow",
+   "chitin black",
+   "burnt orange"
+  ]
+ },
+ {
+  "id": "alchemist-normal-a",
+  "who": "Bombardier beetle that swings its rear around and blasts out boiling caustic spray.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Hog-sized beetle, narrow orange head and legs, steel-blue ridged wing-cases, blunt swivelling rear end wreathed in white steam",
+  "expression": "nervous, backward glare",
+  "clothes": "",
+  "weapon": "swivelling rear nozzle blasting boiling spray",
+  "colours": [
+   "orange",
+   "steel blue",
+   "steam white"
+  ]
+ },
+ {
+  "id": "alchemist-normal-b",
+  "who": "Arachne venom-milker who throws glass vials of her own yellow poison.",
+  "member": "spiders",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "slender",
+  "look": "Very pale skin, delicate face, white hair with a blunt fringe, large black eyes, yellow-stained fingertips; glossy black spider body, yellow-striped",
+  "expression": "detached, clinical curiosity",
+  "clothes": "short white silk apron-dress with bare shoulders and open back, black leather harness holding rows of glass vials, thin white gloves",
+  "weapon": "glass vials of glowing yellow venom",
+  "colours": [
+   "silk white",
+   "venom yellow",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "alchemist-elite-a",
+  "who": "Bomb ant that plucks swollen toxic sacs off its back and lobs them.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-sized ant reared on its hind legs, red-brown shell, back clustered with glowing yellow sacs, black feet, small narrow head",
+  "expression": "frantic, reckless stare",
+  "clothes": "",
+  "weapon": "glowing yellow toxic sacs held in its forelegs",
+  "colours": [
+   "red-brown",
+   "venom yellow",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "alchemist-elite-b",
+  "who": "Infested physician with wasp wings, throwing smoking gourds brewed from crushed insects.",
+  "member": "the infested",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "curvy",
+  "look": "Light golden skin, elegant mature face, black hair slipping from a low bun, amber insect eyes, chitin-crusted forearms, wasp wings, nape parasite",
+  "expression": "dreamy, hollow calm",
+  "clothes": "plum physician's robe hanging open off both shoulders, amber silk breast wrap, short plum underskirt, black sash strung with small gourds",
+  "weapon": "stoppered gourds trailing amber smoke",
+  "colours": [
+   "plum",
+   "amber",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "alchemist-boss-a",
+  "who": "Arachne poison-mistress ladling out death from a bubbling cauldron strapped to her spider back.",
+  "member": "spiders",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "thick",
+  "look": "Rosy skin, broad sensual face, loose copper hair to the waist, heavy-lidded emerald eyes, soft wide waist; huge black spider body",
+  "expression": "smug, heavy-lidded relish",
+  "clothes": "emerald silk wrap knotted low over her full chest, long black shell-scaled gloves, copper hoop earrings, copper chain belt",
+  "weapon": "long copper ladle and bubbling copper cauldron",
+  "colours": [
+   "emerald",
+   "copper",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "alchemist-boss-b",
+  "who": "Monstrous whip scorpion that floods the field with acid mist from its lashing tail.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Barn-long flat whip scorpion, acid-pitted oxblood plates, thick spiked black pincers, long thin feeler-like front legs, thread-thin whip tail, green eyes",
+  "expression": "seething, spiteful menace",
+  "clothes": "",
+  "weapon": "lashing whip tail spraying green acid, spiked pincers",
+  "colours": [
+   "oxblood",
+   "acid green",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "hexer-normal-a",
+  "who": "Death's-head moth that shakes glowing dust onto fighters, weighing down their sword arms.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Eagle-sized moth, broad dusk-brown wings thick with pale glowing dust, ochre-banded fat belly, bone-white skull marking on its back, round black eyes",
+  "expression": "blank, ghostly stare",
+  "clothes": "",
+  "weapon": "clinging bone-white dust shaken from its wings",
+  "colours": [
+   "dusk brown",
+   "ochre",
+   "bone white"
+  ]
+ },
+ {
+  "id": "hexer-normal-b",
+  "who": "An arachne hex-weaver whose finger-strung violet threads tighten around far-off limbs.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "slender",
+  "look": "Pale grey skin, narrow face, straight silver hair to the waist, six small violet eyes, smooth black spider body with thin legs.",
+  "expression": "cool, absorbed stare",
+  "clothes": "Tight black silk bodice laced in silver, sheer violet sleeves hanging loose from bare shoulders, thin silver chain around the hips.",
+  "weapon": "glowing violet threads strung between her fingers",
+  "colours": [
+   "iridescent violet",
+   "chitin black",
+   "silver"
+  ]
+ },
+ {
+  "id": "hexer-elite-a",
+  "who": "A drum-bellied cicada whose pounding drone drags every step to a crawl.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bull-sized cicada, blunt wide head, bulging red eyes far apart, moss-green shell, hollow ribbed amber drum belly, long clear veined wings.",
+  "expression": "dull, relentless stare",
+  "clothes": "",
+  "weapon": "throbbing drum plates on its hollow belly",
+  "colours": [
+   "moss green",
+   "amber",
+   "red"
+  ]
+ },
+ {
+  "id": "hexer-elite-b",
+  "who": "A slim jewel wasp whose careful sting to the neck leaves fighters dull and slow.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-long slender wasp, mirror-bright emerald shell shading to turquoise, crimson thighs, needle waist, smoky narrow wings, large dark oval eyes.",
+  "expression": "cold, precise focus",
+  "clothes": "",
+  "weapon": "long, thin, curved stinger dripping turquoise venom",
+  "colours": [
+   "emerald",
+   "crimson",
+   "turquoise"
+  ]
+ },
+ {
+  "id": "hexer-boss-a",
+  "who": "A peacock arachne dancer who raises a dazzling patterned fan and leaves men swaying helplessly.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "voluptuous",
+  "look": "Warm brown skin, full lips, black curls piled high, gold-painted eyelids, turquoise spider body raising a huge scarlet-and-gold patterned fan behind her.",
+  "expression": "sultry half-lidded gaze",
+  "clothes": "Low-cut turquoise dancer's top hung with gold beads, stacked gold bangles on both arms, scarlet silk sash knotted low around the hips.",
+  "weapon": "hypnotic patterned fan raised from her spider back",
+  "colours": [
+   "turquoise",
+   "scarlet",
+   "gold"
+  ]
+ },
+ {
+  "id": "hexer-boss-b",
+  "who": "A huge thorn-backed orb-weaver whose glowing wheel webs drain strength from all they touch.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cottage-sized spider, broad flat white shell edged with long crimson thorns, black pits across its back, short banded legs, violet eye cluster.",
+  "expression": "still, hungry stare",
+  "clothes": "",
+  "weapon": "glowing violet wheel web held between its forelegs",
+  "colours": [
+   "white",
+   "crimson",
+   "iridescent violet"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "Lantern click beetle that snaps upright and bursts with scorching green light.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Calf-sized long narrow beetle, dark brown grooved shell, two round glowing green spots behind the head, amber feelers, hinged arching back",
+  "expression": "blank, tensed to snap",
+  "clothes": "",
+  "weapon": "bursts of scorching light from its glowing spots",
+  "colours": [
+   "dark brown",
+   "glowing green",
+   "amber"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "An arachne storm-spinner who casts wide threads and sends lightning crackling down them all.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "curvy",
+  "look": "Dusky blue-grey skin, wild white hair standing with static, glowing white eyes, branching pale scars on her arms, midnight-blue spider body.",
+  "expression": "fierce, teeth bared",
+  "clothes": "Midnight-blue silk halter leaving the midriff bare, copper rings on every finger and spider leg, wide copper collar, short blue hip wrap.",
+  "weapon": "fan of copper-bright threads crackling with lightning",
+  "colours": [
+   "midnight blue",
+   "copper",
+   "electric white"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "A black plague locust whose magic wingbeats whip up a storm of cutting dust.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-sized black locust, long flat face, grinding side jaws, dull yellow eyes, yellow-striped wings spread wide, saw-edged jumping legs caked with dust.",
+  "expression": "ravenous, empty glare",
+  "clothes": "",
+  "weapon": "beating striped wings that whirl razor dust",
+  "colours": [
+   "chitin black",
+   "venom yellow",
+   "dust brown"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "An infested woman with honeycombed shoulders who pours burning, glowing gnats over the whole squad.",
+  "member": "the infested",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "voluptuous",
+  "look": "Deep brown skin, thick black braids, amber faceted eyes, black chitin honeycomb opening across her shoulders, small gnat wings, parasite gripping her nape.",
+  "expression": "entranced, lips parted",
+  "clothes": "Frayed coral sarong tied low on one hip, small top of strung cowrie shells and amber beads, coral anklets, bare feet.",
+  "weapon": "swarm of burning gnats pouring from her shoulders",
+  "colours": [
+   "coral",
+   "amber",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "An atlas moth, wide as a ship's sail, shedding burning scales over the whole field.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Vast moth, russet wings patterned in cream, edges glowing like embers, wingtips shaped like snake heads, thick banded body, comb-like feelers.",
+  "expression": "serene, pitiless",
+  "clothes": "",
+  "weapon": "burning scales falling from its vast wings",
+  "colours": [
+   "ember orange",
+   "russet",
+   "cream"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "An arachne sorceress who gathers a green cloud overhead and rains burning venom on everyone.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "voluptuous",
+  "look": "Ivory skin, sharp cheekbones, long wavy black hair with one yellow streak, green slit eyes, black lips, huge emerald-marbled black spider body.",
+  "expression": "haughty, chin raised",
+  "clothes": "Black silk bodice plunging to the navel, long emerald silk mantle trailing over her spider back, yellow gem at the throat.",
+  "weapon": "seething green venom cloud between her raised hands",
+  "colours": [
+   "emerald",
+   "chitin black",
+   "venom yellow"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "who": "A plump firefly that charges its glowing tail and looses one searing bolt.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Sheep-sized firefly, soft black shell, red collar plate shading big round eyes, stubby legs, fat segmented tail glowing bright yellow.",
+  "expression": "earnest, wide-eyed glare",
+  "clothes": "",
+  "weapon": "glowing tail curled forward, charging a yellow bolt",
+  "colours": [
+   "chitin black",
+   "glowing yellow",
+   "red"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "who": "An arachne spellspinner who twists venom and silk into one hissing green lance.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "slender",
+  "look": "Milk-white skin, freckled nose, short ash-blonde bob, four pale green eyes, black fingertips, small neat black spider body with white knees.",
+  "expression": "sharp, narrowed eyes",
+  "clothes": "Short pale-green silk shift with thin straps, slit at both sides, cord belt hung with wooden spools of white thread.",
+  "weapon": "hissing lance of twisted silk and green venom",
+  "colours": [
+   "pale green",
+   "chitin black",
+   "silk white"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "who": "Infested dragonkin battle-mage who draws glowing amber into one great spike and hurls it.",
+  "member": "the infested",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "Glossy sapphire scales, dragon's head, two matching black dragon horns, amber faceted eyes, black chitin over shoulders, clear cicada wings, parasite at nape",
+  "expression": "cold, entranced stare",
+  "clothes": "Sapphire silk mage's mantle slipping off one shoulder, long sapphire loincloth on a wide black belt, black chitin bracers, bare chest and feet",
+  "weapon": "spear-long spike of glowing amber floating above his palm",
+  "colours": [
+   "sapphire blue",
+   "amber",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "who": "A bright-eyed jumping spider that stares at one victim and fires from both great eyes.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pony-sized compact spider, smooth black shell, two huge round shining front eyes, smaller eyes beside them, metallic green fangs, white-banded stout legs.",
+  "expression": "curious, unblinking stare",
+  "clothes": "",
+  "weapon": "white beam fired from its two great eyes",
+  "colours": [
+   "chitin black",
+   "metallic green",
+   "white"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "who": "An arachne archmage who sends a spear-long needle of violet light through one heart.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "curvy",
+  "look": "Pale lilac skin, elegant mature face, silver-streaked black hair in a high coil, eight violet eyes, tall black spider body veined with silver.",
+  "expression": "calm, exacting",
+  "clothes": "High-collared violet silk gown with a keyhole neckline, tight at the waist and split over her spider body, long silver needle hairpins.",
+  "weapon": "spear-long needle of violet light trailing thread",
+  "colours": [
+   "iridescent violet",
+   "silver",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "who": "A titan longhorn beetle gathering a thunderbolt between feelers as long as ship masts.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-long slate-blue beetle with black bands, spined shoulders, heavy shearing jaws, enormous curved black-tufted feelers sparking at their tips.",
+  "expression": "grim, ancient glower",
+  "clothes": "",
+  "weapon": "thunderbolt gathered between its enormous feelers",
+  "colours": [
+   "slate blue",
+   "chitin black",
+   "lightning white"
+  ]
+ },
+ {
+  "id": "summoner-normal-a",
+  "who": "A wolf spider whose broad back is crowded with cat-sized spiders that pour off to bite.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-sized low spider, ash-grey shell striped dark brown, sturdy legs, two large pale yellow eyes, back heaped with clinging cat-sized spiders.",
+  "expression": "wary, protective glare",
+  "clothes": "",
+  "weapon": "swarming brood of small spiders, dark fangs",
+  "colours": [
+   "ash grey",
+   "dark brown",
+   "pale yellow"
+  ]
+ },
+ {
+  "id": "summoner-normal-b",
+  "who": "An arachne egg-keeper who slits silk egg sacs open and sends hatchlings at the squad.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "thick",
+  "look": "Tawny skin, round strong face, chestnut hair in one heavy side braid, amber eyes, wide hips above a broad amber-banded black spider body.",
+  "expression": "tender, menacing",
+  "clothes": "Cream silk shawl crossed over a full chest and tied behind, bare belly, amber hip cloth, net slings holding round egg sacs.",
+  "weapon": "small hooked shell knife and bulging egg sacs",
+  "colours": [
+   "cream",
+   "amber",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "summoner-elite-a",
+  "who": "A long-legged paper wasp clutching a grey nest and shaking angry workers out of it.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-tall lanky wasp, russet shell with thin yellow rings, long dangling legs, narrow folded wings, triangular yellow face, dark kidney-shaped eyes.",
+  "expression": "furious, jaws open",
+  "clothes": "",
+  "weapon": "papery grey nest spilling fist-sized wasps",
+  "colours": [
+   "russet",
+   "paper grey",
+   "yellow"
+  ]
+ },
+ {
+  "id": "summoner-elite-b",
+  "who": "An arachne puppeteer who makes hollow insect husks fight on strings from her fingers.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "slender",
+  "look": "Chalk-white skin, long sly face, dark red hair cropped at the jaw, black diamond painted under one eye, glossy black spider body.",
+  "expression": "wicked, crooked grin",
+  "clothes": "Fitted silk doublet in dark red and black quarters, cut off the shoulders and open to the breastbone, bone-white ruff around the neck.",
+  "weapon": "hollow mantis and beetle husks on finger strings",
+  "colours": [
+   "dark red",
+   "chitin black",
+   "bone white"
+  ]
+ },
+ {
+  "id": "summoner-boss-a",
+  "who": "A vast termite queen, belly pulsing like a pale hill, birthing soldiers without pause.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Barn-long swollen ivory belly crossed by dark brown bands, small amber armoured head and chest in front, short legs, beady black eyes.",
+  "expression": "weary, imperious",
+  "clothes": "",
+  "weapon": "big-jawed termite soldiers crawling from her belly",
+  "colours": [
+   "ivory",
+   "dark brown",
+   "amber"
+  ]
+ },
+ {
+  "id": "summoner-boss-b",
+  "who": "The Arachne Broodmother, queen of the webs, calling giant spiders down from the dark.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "voluptuous",
+  "look": "Moon-pale skin, regal mature face, floor-long black hair, eight blood-red eyes, black-tipped fingers, colossal black spider body with a violet sheen.",
+  "expression": "regal, devouring gaze",
+  "clothes": "Tall spiked crown of black shell, sheer violet silk draped over a black shell bustier, blood-red jewels at the throat and hips.",
+  "weapon": "giant black spiders descending on threads she holds",
+  "colours": [
+   "chitin black",
+   "iridescent violet",
+   "blood red"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "A plump nurse bee that feeds glowing jelly to wounded nestmates and buzzes them stronger.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Sheep-sized round bee, honey-gold and dark brown bands, stubby clear wings, cream pollen dusting its legs, big glossy eyes, small barbed sting.",
+  "expression": "fussy, determined",
+  "clothes": "",
+  "weapon": "glob of glowing jelly in its forelegs, sting",
+  "colours": [
+   "honey gold",
+   "dark brown",
+   "cream"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "An arachne silk-mender who stitches wounds shut and wraps allies in glowing thread.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "curvy",
+  "look": "Rosy fair skin, soft oval face, pale gold hair in a loose bun, four black eyes, ivory spider body with black-tipped legs.",
+  "expression": "gentle, watchful",
+  "clothes": "Soft white silk wrap dress falling open at the neckline and thigh-high at the front, black belt holding rows of golden needles.",
+  "weapon": "long curved gold needle trailing glowing thread",
+  "colours": [
+   "silk white",
+   "pale gold",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "A honeypot ant with a glowing belly, spitting enchanted nectar that hardens allies' shells.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cow-sized black ant, small neat head, bent feelers, thin legs straining under a huge round see-through amber belly swirling with gold light.",
+  "expression": "placid, dutiful",
+  "clothes": "",
+  "weapon": "stream of glowing golden nectar from its jaws",
+  "colours": [
+   "amber",
+   "chitin black",
+   "gold"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "A pale green lacewing whose fanned, shimmering wings cast veils of light over its allies.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-long delicate insect, thin mint-green body, four huge netted wings shimmering pearl and rainbow, round metallic gold eyes, thread-fine feelers, hooked jaws.",
+  "expression": "tranquil, distant",
+  "clothes": "",
+  "weapon": "veils of pearly light cast from fanned wings",
+  "colours": [
+   "mint green",
+   "pearl",
+   "gold"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "A great queen bee whose golden hum drives the hive to fight on through any wound.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wagon-long bee, polished gold shell, crown-like ridge on her head, long tapering belly banded black and deep orange, short amber wings.",
+  "expression": "commanding, severe",
+  "clothes": "",
+  "weapon": "rippling golden hum, long smooth sting",
+  "colours": [
+   "gold",
+   "chitin black",
+   "deep orange"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "An arachne high weaver whose golden orb web hangs as a shield before her whole court.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "slender",
+  "look": "Dark umber skin, long graceful neck, shaved head painted with gold web lines, golden eyes, slim black spider body with gold-banded legs.",
+  "expression": "solemn, serene",
+  "clothes": "Floor-length golden silk robe with sides open from armpit to hip, ivory silk chest band beneath, broad flat gold collar.",
+  "weapon": "great shining golden orb web, ivory shuttle",
+  "colours": [
+   "gold",
+   "chitin black",
+   "ivory"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "An arachne sign-painter who flicks violet venom runes onto foes, where they sizzle and spread.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "slender",
+  "look": "Ash-grey skin, pointed chin, messy black hair pinned up with a brush, violet eyes, violet-stained fingers, black spider body painted with runes.",
+  "expression": "mischievous, brow raised",
+  "clothes": "Sleeveless smoke-grey silk top splashed with violet ink and knotted under the chest, black hip wrap, leather holder full of brushes.",
+  "weapon": "long brush dripping glowing violet venom",
+  "colours": [
+   "smoke grey",
+   "iridescent violet",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "A fat saddleback caterpillar whose glowing spines brand anyone near with burning welts.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pig-sized stubby caterpillar, lime skin, chocolate-brown saddle spot ringed white, four fleshy horns bristling with glowing spines, tiny brown face.",
+  "expression": "sulky, stubborn",
+  "clothes": "",
+  "weapon": "glowing white-hot stinging spines",
+  "colours": [
+   "lime green",
+   "chocolate brown",
+   "white"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "A soft-bodied blister beetle oozing cursed oil that catches fire on a marked foe.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bull-long soft black beetle, swollen dragging belly ringed with scarlet bands, tiny useless wing-cases, drooping head, oily yellow drops at every joint.",
+  "expression": "sullen, baleful",
+  "clothes": "",
+  "weapon": "burning yellow oil oozing from its leg joints",
+  "colours": [
+   "chitin black",
+   "scarlet",
+   "oily yellow"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "An arachne doll-witch who winds silk effigies of her foes and pricks them with stingers.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "curvy",
+  "look": "Olive skin, heart-shaped face, bushy rust-red hair tied with string, one milky blind eye, one green eye, mottled moss-green spider body.",
+  "expression": "spiteful, pursed lips",
+  "clothes": "Moss-green silk corset patched with rust-red squares, low neckline, ragged short hip skirt, bone-white silk dolls hanging from the belt.",
+  "weapon": "bone-white silk doll and long wasp stinger",
+  "colours": [
+   "moss green",
+   "bone white",
+   "rust red"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "An arachne fate-witch who ties a thread to each foe and sets the threads alight.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "thick",
+  "look": "Pale lilac-grey skin, heavy-lidded mature face, long loose white hair, glowing orange eyes, massive black spider body cracked with ember-orange lines.",
+  "expression": "mournful, merciless",
+  "clothes": "Long black lace veil over hair and shoulders, low-cut black mourning gown tight over full hips, pale lilac ribbon at the throat.",
+  "weapon": "handful of long threads burning ember orange",
+  "colours": [
+   "chitin black",
+   "ember orange",
+   "pale lilac"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "A giant deathwatch beetle that knocks its head slowly, each knock deepening a deadly curse.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Hut-sized coffin-brown beetle, dusty grey patches, hooded shell hunched over a blunt battered head, sunken sickly green eyes, short tucked legs.",
+  "expression": "patient, deathly",
+  "clothes": "",
+  "weapon": "blunt knocking head pulsing sickly green rings",
+  "colours": [
+   "coffin brown",
+   "dust grey",
+   "sickly green"
+  ]
+ },
+ {
+  "id": "animal-master-normal-a",
+  "who": "An arachne hunter who looses a leashed, boar-sized huntsman spider and follows with a knife.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "athletic",
+  "look": "Sun-browned skin, lean scarred cheek, dark brown ponytail, emerald eyes, toned bare stomach, long-legged tan spider body with black joints.",
+  "expression": "keen, stalking",
+  "clothes": "Tan silk hunting wrap tied across the chest, short tan hip cloth, emerald shell bracers, black cord necklace of fangs.",
+  "weapon": "leashed flat brown huntsman spider, long shell knife",
+  "colours": [
+   "tan",
+   "chitin black",
+   "emerald"
+  ]
+ },
+ {
+  "id": "animal-master-normal-b",
+  "who": "A herder ant that taps a fat, bad-tempered horned aphid forward to butt and spray.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Goat-sized glossy black ant, slim waist, long tapping feelers, honey-gold eyes, driving an apple-green horned aphid twice its size.",
+  "expression": "bossy, impatient",
+  "clothes": "",
+  "weapon": "fat horned aphid spraying sticky honeydew",
+  "colours": [
+   "chitin black",
+   "apple green",
+   "honey gold"
+  ]
+ },
+ {
+  "id": "animal-master-elite-a",
+  "who": "An infested wolfkin tracker, feelers between his ears, driving a giant centipede on a chain.",
+  "member": "the infested",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "hunk",
+  "look": "Wolf's head, grey fur, two long feelers between the ears, orange faceted eyes, black chitin crusting his chest, parasite on nape, folded wings.",
+  "expression": "glazed, snarling",
+  "clothes": "Ragged brown hide kilt with a burnt-orange sash, leather wrist straps, torn strips of hide around the shins, chest bare.",
+  "weapon": "giant burnt-orange centipede on a heavy iron chain",
+  "colours": [
+   "wolf grey",
+   "burnt orange",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "animal-master-elite-b",
+  "who": "An arachne whip-mistress who goads a pale yellow deathstalker scorpion into the front line.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "curvy",
+  "look": "Creamy skin, strong jaw, slicked-back platinum hair in a tight high tail, dark red lips, red eyes, polished oxblood spider body.",
+  "expression": "domineering sneer",
+  "clothes": "Oxblood shell corset pushing up the chest, black silk gloves above the elbow, black choker, narrow black hip skirt with buckles.",
+  "weapon": "long black whip, pale yellow scorpion",
+  "colours": [
+   "oxblood",
+   "pale yellow",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "animal-master-boss-a",
+  "who": "An arachne princess with a towering black mantis on a silk leash that kills at her nod.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "voluptuous",
+  "look": "Pearl-white skin, proud adult face, long white hair in jewelled ringlets, bright emerald eyes, glossy pearl-white spider body with black claws.",
+  "expression": "spoiled, bored disdain",
+  "clothes": "White silk gown sewn with emeralds, deep neckline, high slits over the hips, slim emerald tiara, long strings of pearls.",
+  "weapon": "towering black mantis on a white silk leash",
+  "colours": [
+   "pearl white",
+   "chitin black",
+   "emerald"
+  ]
+ },
+ {
+  "id": "animal-master-boss-b",
+  "who": "An arachne hornet-keeper, notorious poacher of men, flying one giant tethered hornet from her glove.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "slender",
+  "look": "Golden-brown skin, gaunt handsome face, burnt-orange hair in thin braids, sting scars across one cheek, black eyes, black-and-amber striped spider body.",
+  "expression": "hard, measuring squint",
+  "clothes": "Wide hat with a black netted veil thrown back, amber silk vest open over a black chest band, one thick shoulder-length leather glove.",
+  "weapon": "giant orange hornet tethered to her gloved fist",
+  "colours": [
+   "amber",
+   "chitin black",
+   "burnt orange"
+  ]
+ },
+ {
+  "id": "monk-normal-a",
+  "who": "A man-high green mantis that sways, then boxes with rapid jabs of its folded forelegs.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high slim mantis, leaf-green shell, pale yellow belly, pink inner forelegs, triangular head cocked sideways, large pale eyes, long folded wings.",
+  "expression": "alert, head tilted",
+  "clothes": "",
+  "weapon": "folded spiked forelegs held like fists",
+  "colours": [
+   "leaf green",
+   "pale yellow",
+   "pink"
+  ]
+ },
+ {
+  "id": "monk-normal-b",
+  "who": "An arachne palm-fighter who strikes nerves with open hands and seals her cuts with silk.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "athletic",
+  "look": "Copper skin, firm square face, black hair in a tight topknot, saffron dot on her brow, dark eyes, defined abs, compact black spider body.",
+  "expression": "composed, steady",
+  "clothes": "Saffron silk chest band, saffron sash around the hips, white silk wrapped from wrist to elbow, bare shoulders and stomach.",
+  "weapon": "open bare palms with black-tipped fingers",
+  "colours": [
+   "saffron",
+   "chitin black",
+   "silk white"
+  ]
+ },
+ {
+  "id": "monk-elite-a",
+  "who": "A fighting cricket, pit champion, that springs high and lands flurries of two-legged kicks.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-sized stocky cricket, glossy umber shell, big round black head with gold stripes, notched short wings, whip-long feelers, massive spurred hind legs.",
+  "expression": "cocky, spoiling to fight",
+  "clothes": "",
+  "weapon": "massive spurred hind legs",
+  "colours": [
+   "umber",
+   "chitin black",
+   "gold"
+  ]
+ },
+ {
+  "id": "monk-elite-b",
+  "who": "A towering stick insect that strikes with staff-like limbs and regrows any it loses.",
+  "member": "giant insects",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tree-tall thin insect, knotted bark-brown shell, lichen-green leafy flaps at the joints, tiny head, pale yellow eyes, one foreleg freshly regrown pale.",
+  "expression": "impassive, unhurried",
+  "clothes": "",
+  "weapon": "long, hard, staff-like forelegs",
+  "colours": [
+   "bark brown",
+   "lichen green",
+   "pale yellow"
+  ]
+ },
+ {
+  "id": "monk-boss-a",
+  "who": "An infested temple master, famed fist-fighter, striking with four arms while chitin seals his wounds.",
+  "member": "the infested",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "bara",
+  "look": "Tanned skin, shaven head, short black beard, violet faceted eyes, two extra chitin arms, violet chitin ridges across his chest, parasite on nape.",
+  "expression": "stern, trance-like",
+  "clothes": "Ragged crimson monk's trousers tied with a black rope belt, heavy string of dark wooden prayer beads, bare chest and bare feet.",
+  "weapon": "four bare fists, two armoured in black chitin",
+  "colours": [
+   "crimson",
+   "iridescent violet",
+   "chitin black"
+  ]
+ },
+ {
+  "id": "monk-boss-b",
+  "who": "An arachne wrestling champion who pins foes with eight legs and breaks joints bare-handed.",
+  "member": "arachne",
+  "sex": "woman",
+  "people": "arachne",
+  "body": "curvy",
+  "look": "Rich bronze skin, broken nose, bold beautiful face, thick wine-red braid coiled round her head, gold eyes, powerful arms, thick-legged black spider body.",
+  "expression": "bold, daring glare",
+  "clothes": "Wine-red silk wrestling wrap tight over chest and hips, wide gold champion's belt with a spider plate, gold bands on the upper arms.",
+  "weapon": "bare gripping hands and eight thick pinning legs",
+  "colours": [
+   "wine red",
+   "gold",
+   "chitin black"
+  ]
+ }
+]

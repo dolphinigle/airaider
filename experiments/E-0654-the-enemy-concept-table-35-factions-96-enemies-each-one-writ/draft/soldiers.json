@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Berserker",
+   "a drilled company punishes anyone who breaks rank half-armoured"
+  ],
+  "Ranged": [
+   "Alchemist",
+   "poisons and brews are not army issue; grenadiers handle the powder"
+  ],
+  "Magic": [
+   "Summoner",
+   "an army musters real troops instead of calling up creatures"
+  ],
+  "Spirit": [
+   "Witch / Shaman",
+   "curses and spirit rites have no place beside a chaplain"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Shield-line soldier who locks his tower shield and stabs over the rim",
+   "wears": "steel breastplate, blue tabard, open helmet",
+   "colours": [
+    "royal blue",
+    "steel",
+    "white"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Pavise bearer who plants a body-high shield and shoves attackers off their feet",
+   "wears": "sleeveless oxblood gambeson, steel shoulder plates, greaves",
+   "colours": [
+    "oxblood",
+    "steel",
+    "brass"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "knights",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Gatehouse knight who fights with a heavy shield on each arm, battering and blocking",
+   "wears": "blackened full plate, short blue cape",
+   "colours": [
+    "black",
+    "royal blue",
+    "brass"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "siege engines",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Walking siege mantlet, a spiked oak wall on iron legs that pushes enemies back",
+   "wears": "riveted steel bands, painted blue planks",
+   "colours": [
+    "oak brown",
+    "steel",
+    "royal blue"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "knights",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "musclegut",
+   "enemy": "Castellan of the great fortress, blocking with a gate-sized shield and chopping with an axe",
+   "wears": "massive white-enamelled plate, fur collar, key ring",
+   "colours": [
+    "white",
+    "brass",
+    "royal blue"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Famous bridge-holding champion who stops whole warbands with kite shield and long spear",
+   "wears": "fitted full plate, oxblood surcoat, winged helm",
+   "colours": [
+    "steel",
+    "oxblood",
+    "brass"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "Siege pioneer who fells palisades and people alike with slow swings of a long timber axe",
+   "wears": "bare chest, leather apron, steel knee plates",
+   "colours": [
+    "leather brown",
+    "steel",
+    "oxblood"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "athletic",
+   "enemy": "Double-pay greatsword soldier who cleaves through pike shafts and the people holding them",
+   "wears": "slashed blue-white doublet, half breastplate, bare thighs",
+   "colours": [
+    "royal blue",
+    "white",
+    "steel"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "knights",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Tournament knight who fells opponents with slow, crushing blows of a long poleaxe",
+   "wears": "fluted tournament plate, crested great helm",
+   "colours": [
+    "steel",
+    "oxblood",
+    "white"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Army headswoman who brings a broad execution sword down in one measured stroke",
+   "wears": "oxblood leather corset, black hood, long gloves",
+   "colours": [
+    "oxblood",
+    "black",
+    "steel"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "siege engines",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Rolling ram-tower that grinds forward and slams its bronze-headed ram through anything",
+   "wears": "wet hides, iron plates, blue pennants",
+   "colours": [
+    "dark oak",
+    "bronze",
+    "royal blue"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Gate-breaking champion who smashes castle doors alone with an enormous flanged mace",
+   "wears": "brass-trimmed heavy plate, bare arms, blue sash",
+   "colours": [
+    "brass",
+    "steel",
+    "royal blue"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Night scout who slips past the pickets and strikes quickly with two daggers",
+   "wears": "dark blue hood, light leather vest, breeches",
+   "colours": [
+    "dark blue",
+    "leather brown",
+    "steel"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Light skirmisher who darts out of the line with a short sabre and buckler",
+   "wears": "cropped blue jacket, small cuirass, tight breeches",
+   "colours": [
+    "royal blue",
+    "white",
+    "brass"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Siege-tunnel fighter who kills in the dark with a hooked knife and short spike",
+   "wears": "bare dusty chest, iron skullcap, rolled trousers",
+   "colours": [
+    "earth brown",
+    "steel",
+    "oxblood"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Wall-climber, first over every rampart, slashing with a pair of hooked shortswords",
+   "wears": "oxblood leather bodice, rope harness, thigh straps",
+   "colours": [
+    "oxblood",
+    "brass",
+    "steel"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "Notorious scout-captain who steals enemy banners and cuts down their guards with long knives",
+   "wears": "open grey coat, captured-banner sash, leather trousers",
+   "colours": [
+    "slate grey",
+    "royal blue",
+    "oxblood"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Undefeated duelling knight who ends fights in seconds with rapier and parrying dagger",
+   "wears": "light white half-plate, blue silk half-cape",
+   "colours": [
+    "white",
+    "royal blue",
+    "brass"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Line infantryman who thrusts, hooks and chops with a halberd in steady drill",
+   "wears": "blue-white striped tunic, breastplate, kettle helmet",
+   "colours": [
+    "royal blue",
+    "white",
+    "steel"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "Foot soldier who trades solid blows with an arming sword and round shield",
+   "wears": "short mail shirt, oxblood sash, steel greaves",
+   "colours": [
+    "steel",
+    "oxblood",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Scarred veteran sergeant who barks the drill and fights by it with a longsword",
+   "wears": "battered cuirass, sergeant's oxblood sash, bare arms",
+   "colours": [
+    "steel",
+    "oxblood",
+    "brass"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Foot knight who fights at every distance with a sweeping, long-bladed glaive",
+   "wears": "blue lacquered plate, white waist sash",
+   "colours": [
+    "royal blue",
+    "steel",
+    "white"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "Colonel of the company who leads from the front with broadsword and flintlock pistol",
+   "wears": "gilded cuirass, long blue officer's coat",
+   "colours": [
+    "royal blue",
+    "brass",
+    "white"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "voluptuous",
+   "enemy": "Champion of the lists who answers every attack perfectly with a bastard sword",
+   "wears": "polished plate, bare head, victor's oxblood mantle",
+   "colours": [
+    "steel",
+    "oxblood",
+    "white"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Kneeling crossbowman who winds a heavy windlass crossbow for one armour-piercing shot",
+   "wears": "padded blue jack, kettle helmet, bolt quiver",
+   "colours": [
+    "royal blue",
+    "leather brown",
+    "steel"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Company marksman who picks off targets patiently with a long flintlock rifle",
+   "wears": "fitted white shirt, blue waistcoat, high boots",
+   "colours": [
+    "white",
+    "royal blue",
+    "brass"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Rampart gunner who fires a huge wall-musket from a forked iron rest",
+   "wears": "open oxblood coat, bare chest, powder horns",
+   "colours": [
+    "oxblood",
+    "brass",
+    "black"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Tower knight who slowly draws a man-tall steel longbow, dropping heavy arrows from far behind",
+   "wears": "steel half-plate, white hood, blue tabard",
+   "colours": [
+    "steel",
+    "white",
+    "royal blue"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "siege engines",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Giant crewless ballista that stalks on four iron legs, loosing spear-long bolts",
+   "wears": "brass fittings, blue-painted timber frame",
+   "colours": [
+    "royal blue",
+    "brass",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Legendary sharpshooter who has killed nine generals with one long, brass-barrelled rifle",
+   "wears": "grey cloak, blue corset, nine stolen medals",
+   "colours": [
+    "grey",
+    "royal blue",
+    "brass"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Musketeer who fires, reloads and fires again to the beat of the drill",
+   "wears": "blue coat, white crossbelts, wide-brimmed hat",
+   "colours": [
+    "royal blue",
+    "white",
+    "brass"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Light crossbow soldier who looses quick, steady bolts from behind the shield line",
+   "wears": "short oxblood tunic, steel gorget, bolt belt",
+   "colours": [
+    "oxblood",
+    "steel",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "knights",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Black-armoured carbine knight who walks forward firing a double-barrelled flintlock",
+   "wears": "black three-quarter plate, blue sash, bandolier",
+   "colours": [
+    "black",
+    "royal blue",
+    "steel"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "elf",
+   "body": "athletic",
+   "enemy": "Archer corporal who puts three arrows in the air before the first lands",
+   "wears": "sleeveless white tunic, brass bracer, blue hip-wrap",
+   "colours": [
+    "white",
+    "brass",
+    "royal blue"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "mature",
+   "enemy": "Captain of musketeers who draws and fires six loaded pistols one after another",
+   "wears": "oxblood long coat, pistol harness, plumed hat",
+   "colours": [
+    "oxblood",
+    "brass",
+    "black"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "voluptuous",
+   "enemy": "Commander of crossbows who sweeps the field with a repeating crossbow in each hand",
+   "wears": "blue-enamelled half-plate, split white skirt",
+   "colours": [
+    "royal blue",
+    "white",
+    "steel"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Western human",
+   "body": "musclegut",
+   "enemy": "Front-rank grenadier who lights and hurls round iron grenades at close range",
+   "wears": "tall blue cap, open coat, grenade satchel",
+   "colours": [
+    "royal blue",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "athletic",
+   "enemy": "Javelin soldier who throws from the front rank behind a small steel shield",
+   "wears": "short white tunic, mail collar, leather greaves",
+   "colours": [
+    "white",
+    "steel",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "knights",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bara",
+   "enemy": "Armoured knight who hurls all-steel throwing axes from racks on his back",
+   "wears": "heavy plate, axe racks, oxblood half-cape",
+   "colours": [
+    "steel",
+    "oxblood",
+    "black"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Grenadier sergeant who whirls fused grenades over walls with a long staff sling",
+   "wears": "blue cropped jacket, thick gloves, bomb belt",
+   "colours": [
+    "royal blue",
+    "brass",
+    "oxblood"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Famous giant of the gun crews who hurls iron cannonballs with bare hands",
+   "wears": "bare chest, cannonball harness, blue kilt",
+   "colours": [
+    "iron black",
+    "royal blue",
+    "brass"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "voluptuous",
+   "enemy": "Knight-captain who pins shields and soldiers to the ground with heavy pennoned spears",
+   "wears": "white-trimmed plate, open midriff, spear quiver",
+   "colours": [
+    "white",
+    "steel",
+    "oxblood"
+   ]
+  },
+  {
+   "id": "artillerist-normal-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Sweating gunner who braces a swivel gun at his hip and sprays grapeshot",
+   "wears": "bare chest, blue headscarf, leather gun harness",
+   "colours": [
+    "royal blue",
+    "brass",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "artillerist-normal-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Rocket soldier who fires a wooden rack of powder rockets across the whole squad",
+   "wears": "oxblood wrap jacket, short trousers, scorched gloves",
+   "colours": [
+    "oxblood",
+    "wood brown",
+    "white"
+   ]
+  },
+  {
+   "id": "artillerist-elite-a",
+   "member": "siege engines",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Squat bronze mortar on thick iron legs that lobs bursting shells over shields",
+   "wears": "riveted steel skirt, blue-painted bands",
+   "colours": [
+    "bronze",
+    "iron grey",
+    "royal blue"
+   ]
+  },
+  {
+   "id": "artillerist-elite-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Master gunner who fires a wheeled organ gun, twelve barrels in one roar",
+   "wears": "white rolled-sleeve shirt, brass-buckled corset, breeches",
+   "colours": [
+    "white",
+    "brass",
+    "oxblood"
+   ]
+  },
+  {
+   "id": "artillerist-boss-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bear",
+   "enemy": "Master of ordnance who flattens towns with his beloved, lion-mouthed great bombard",
+   "wears": "open blue coat, hairy chest, brass chain",
+   "colours": [
+    "royal blue",
+    "bronze",
+    "black"
+   ]
+  },
+  {
+   "id": "artillerist-boss-b",
+   "member": "siege engines",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Huge armoured war-wagon that rolls up sideways and fires a full cannon broadside",
+   "wears": "oxblood-painted planks, steel plates, spiked wheels",
+   "colours": [
+    "oxblood",
+    "steel",
+    "brass"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Company drummer whose enchanted slow march drags at every enemy's feet",
+   "wears": "blue-white striped doublet, drum harness, tight hose",
+   "colours": [
+    "royal blue",
+    "white",
+    "brass"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Muster clerk who strikes enemies from a glowing roll, draining their strength",
+   "wears": "fitted oxblood coat, white cravat, ink belt",
+   "colours": [
+    "oxblood",
+    "white",
+    "brass"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "mature",
+   "enemy": "Provost-mage who clamps shackles of blue light on wrists, ankles and weapons",
+   "wears": "black half-coat, steel gorget, hanging keys",
+   "colours": [
+    "black",
+    "steel",
+    "royal blue"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "Signaller whose two spell-stitched flags confuse, blind and slow whoever watches them",
+   "wears": "white cropped tunic, blue shorts, tall boots",
+   "colours": [
+    "white",
+    "royal blue",
+    "oxblood"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Master of sieges whose swinging plumb weight makes whole armies too heavy to move",
+   "wears": "open engineer's coat, brass instruments, leather trousers",
+   "colours": [
+    "lead grey",
+    "brass",
+    "royal blue"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "elf",
+   "body": "voluptuous",
+   "enemy": "Judge of the army whose burning seal sentences enemies to weakness and silence",
+   "wears": "low-cut oxblood robe, steel collar, white gloves",
+   "colours": [
+    "oxblood",
+    "white",
+    "steel"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "hunk",
+   "enemy": "Battle mage of the line who drops volleys of jagged hail across the field",
+   "wears": "fur-lined blue coat, bare chest, breastplate straps",
+   "colours": [
+    "royal blue",
+    "ice white",
+    "steel"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Trench-clearing mage who rolls a low wall of flame over enemy ranks",
+   "wears": "oxblood halter jacket, scorched leather skirt",
+   "colours": [
+    "oxblood",
+    "flame orange",
+    "brass"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Sapper-mage who pounds an iron staff until the ground heaves and splits",
+   "wears": "bare chest, iron pauldron, dusty work trousers",
+   "colours": [
+    "earth brown",
+    "iron grey",
+    "royal blue"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Storm mage whose copper rod sends lightning leaping from one armoured enemy to another",
+   "wears": "short blue mantle, white leotard, copper bracelets",
+   "colours": [
+    "royal blue",
+    "copper",
+    "white"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "Archmage-general who directs a barrage of burning stones with his marshal's baton",
+   "wears": "white general's coat, brass epaulettes, half-cuirass",
+   "colours": [
+    "white",
+    "brass",
+    "flame orange"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Knight-magister who sweeps the field with a hundred flying swords of conjured steel",
+   "wears": "silver plate bodice, long blue train",
+   "colours": [
+    "silver",
+    "royal blue",
+    "white"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "lean",
+   "enemy": "Mage-musketeer who fires one bolt of blue force through a barrel-long wand",
+   "wears": "blue sleeveless coat, white crossbelt, breeches",
+   "colours": [
+    "royal blue",
+    "white",
+    "wood brown"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "slender",
+   "enemy": "Battle mage who shapes a single long ice lance and launches it",
+   "wears": "white fur-collared bodice, steel bracers, short skirt",
+   "colours": [
+    "white",
+    "ice blue",
+    "steel"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "knights",
+   "sex": "man",
+   "people": "elf",
+   "body": "hunk",
+   "enemy": "Lance knight on foot who levels his weapon and releases one white thunderbolt",
+   "wears": "slim fluted plate, blue shoulder cape",
+   "colours": [
+    "steel",
+    "royal blue",
+    "white"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Signal-tower mage who burns one target with sunlight through a great brass lens",
+   "wears": "sleeveless oxblood jacket, smoked goggles, white trousers",
+   "colours": [
+    "brass",
+    "oxblood",
+    "white"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Breach-mage who melts holes in castle walls with one white-hot beam from his palms",
+   "wears": "bare chest, brass arm-guards, oxblood kilt",
+   "colours": [
+    "oxblood",
+    "brass",
+    "white"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Commander-killing knight-sorceress who drops one colossal spear of light on her chosen target",
+   "wears": "black-and-brass plate, bare shoulders, blue cape",
+   "colours": [
+    "black",
+    "brass",
+    "royal blue"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Spellsword of the front rank who cuts with a flame-wreathed straight sword",
+   "wears": "oxblood sleeveless brigandine, steel bracers",
+   "colours": [
+    "oxblood",
+    "steel",
+    "flame orange"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "Spell-spearwoman whose broad blade crackles with lightning at every thrust",
+   "wears": "blue cropped gambeson, steel pauldron, short kilt",
+   "colours": [
+    "royal blue",
+    "steel",
+    "lightning yellow"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "knights",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Winter-garrison knight who freezes shields solid, then shatters them with a frosted falchion",
+   "wears": "frost-rimed plate, white fur mantle",
+   "colours": [
+    "white",
+    "steel",
+    "ice blue"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Light-armoured knight whose slender sabre throws cutting blades of wind",
+   "wears": "brass half-plate, flowing white silk skirt",
+   "colours": [
+    "brass",
+    "white",
+    "royal blue"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "knights",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Champion knight whose dark stone greatsword tears rows of rock spikes from the earth",
+   "wears": "massive granite-grey plate, oxblood cloak",
+   "colours": [
+    "granite grey",
+    "oxblood",
+    "brass"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "Captain of the spellblade knights, whirling two longswords that burn with blue fire",
+   "wears": "blue-steel plate, open thighs, horned circlet",
+   "colours": [
+    "royal blue",
+    "black",
+    "steel"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Field surgeon who closes soldiers' wounds with glowing thread and a silver needle",
+   "wears": "rolled white shirt, oxblood apron, instrument belt",
+   "colours": [
+    "white",
+    "oxblood",
+    "steel"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Ward-caster who hangs panes of blue light in front of the shield line",
+   "wears": "short blue robe, steel collar, white stockings",
+   "colours": [
+    "royal blue",
+    "white",
+    "steel"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Company armourer who hammers glowing runes onto his comrades' plate mid-battle",
+   "wears": "bare chest, leather smith's apron, brass armband",
+   "colours": [
+    "leather brown",
+    "brass",
+    "steel"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "Standard-bearer whose enchanted banner hardens armour and quickens every blade beneath it",
+   "wears": "parade cuirass, white sash, oxblood hose",
+   "colours": [
+    "oxblood",
+    "white",
+    "brass"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "elf",
+   "body": "mature",
+   "enemy": "Field marshal who moves glowing map pieces to shield, speed and reposition his troops",
+   "wears": "long blue marshal's coat, white gloves, medals",
+   "colours": [
+    "royal blue",
+    "white",
+    "brass"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Surgeon-general who puts dying soldiers back in line with a staff of white light",
+   "wears": "white officer's coat, oxblood corset, high boots",
+   "colours": [
+    "white",
+    "oxblood",
+    "steel"
+   ]
+  },
+  {
+   "id": "paladin-normal-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Company chaplain who fights with mace and shield while his prayers mend the line",
+   "wears": "white surcoat over mail, prayer scroll belt",
+   "colours": [
+    "white",
+    "steel",
+    "brass"
+   ]
+  },
+  {
+   "id": "paladin-normal-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Hospital knight who guards the wounded with sword, shield and warm healing light",
+   "wears": "steel plate, oxblood tabard, white coif",
+   "colours": [
+    "oxblood",
+    "white",
+    "steel"
+   ]
+  },
+  {
+   "id": "paladin-elite-a",
+   "member": "knights",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bear",
+   "enemy": "Old warrior-chaplain whose bell-headed hammer rings healing into friends and stuns foes",
+   "wears": "brass-edged plate, brown monk's cowl",
+   "colours": [
+    "brass",
+    "earth brown",
+    "steel"
+   ]
+  },
+  {
+   "id": "paladin-elite-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Oath-sworn knight who leads the advance with a shining lance and tall shield",
+   "wears": "blue-enamelled plate, white shoulder cape",
+   "colours": [
+    "royal blue",
+    "white",
+    "brass"
+   ]
+  },
+  {
+   "id": "paladin-boss-a",
+   "member": "knights",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Grand master of the knights whose radiant longsword heals his brothers with every blow",
+   "wears": "white and gilded plate, long blue mantle",
+   "colours": [
+    "white",
+    "brass",
+    "royal blue"
+   ]
+  },
+  {
+   "id": "paladin-boss-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "voluptuous",
+   "enemy": "Beloved lady-champion whose blazing halberd brings fallen knights back to their feet",
+   "wears": "oxblood-lacquered plate, sunburst brass halo crest",
+   "colours": [
+    "oxblood",
+    "brass",
+    "white"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Baggage-train muleteer who sends his bad-tempered armoured mule in to kick and bite",
+   "wears": "open linen shirt, blue neckerchief, whip belt",
+   "colours": [
+    "royal blue",
+    "linen white",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Message-raven keeper who whistles her steel-beaked birds down onto enemy faces",
+   "wears": "blue short cape, feathered bodice, leather glove",
+   "colours": [
+    "dark blue",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Boar sergeant who looses a steel-barded war boar to break open enemy lines",
+   "wears": "bare chest, studded harness, oxblood kilt",
+   "colours": [
+    "oxblood",
+    "steel",
+    "bristle brown"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "curvy",
+   "enemy": "Dismounted knight who fights beside her riderless warhorse, trained to rear and trample",
+   "wears": "steel half-plate, blue riding skirt",
+   "colours": [
+    "steel",
+    "royal blue",
+    "white"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bear",
+   "enemy": "Grizzled sergeant-major who commands the regiment's famous mascot, a towering bear in armour",
+   "wears": "open blue greatcoat, medals, bare hairy chest",
+   "colours": [
+    "royal blue",
+    "brass",
+    "fur brown"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "elf",
+   "body": "athletic",
+   "enemy": "Knight-captain who directs a steel-taloned griffin from the ground with spear and whistle",
+   "wears": "feather-etched plate, bare thighs, white cape",
+   "colours": [
+    "white",
+    "steel",
+    "gold"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Off-duty camp wrestler who grabs, slams and shrugs off every bruise",
+   "wears": "bare chest, blue breeches, linen hand-wraps",
+   "colours": [
+    "royal blue",
+    "linen white",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Unarmed-drill instructor who breaks guards with quick, precise kicks and calm breathing",
+   "wears": "white chest wrap, oxblood drill trousers",
+   "colours": [
+    "white",
+    "oxblood",
+    "brass"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "bara",
+   "enemy": "Regimental prizefighter who bobs, weaves and lands blinding runs of bare-knuckle punches",
+   "wears": "oxblood trunks, brass champion's belt, wrapped fists",
+   "colours": [
+    "oxblood",
+    "brass",
+    "white"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "soldiers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Provost's sergeant who drags deserters home with crushing throws and choking holds",
+   "wears": "steel gorget, black leather bodice, blue armband",
+   "colours": [
+    "black",
+    "steel",
+    "royal blue"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "soldiers",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Drillmaster of the whole army who beats armed squads with open palms and steady breath",
+   "wears": "blue open vest, white sash, loose trousers",
+   "colours": [
+    "royal blue",
+    "white",
+    "steel"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "knights",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Famous swordless knight who catches blades barehanded and shatters breastplates with her fists",
+   "wears": "steel leg plates, blue chest wrap, bare arms",
+   "colours": [
+    "steel",
+    "royal blue",
+    "oxblood"
+   ]
+  }
+ ],
+ "read": true
+}

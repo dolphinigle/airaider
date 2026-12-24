@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Berserker",
+   "Drilled, armoured knights prize composure; nobody here fights raging and undressed."
+  ],
+  "Ranged": [
+   "Thrower",
+   "The levy has longbows, crossbows and guns; nobody needs javelins."
+  ],
+  "Magic": [
+   "Hexer",
+   "Court curses belong to the astrologers, who fill the witch role."
+  ],
+  "Spirit": [
+   "Monk",
+   "Nobles fight with swords; bare-handed brawling is beneath them."
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "men-at-arms",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Pavise-bearer who plants a man-high painted shield and stabs around it with a short sword",
+   "wears": "kettle hat, sleeveless mail, navy tabard",
+   "colours": [
+    "royal navy",
+    "lion gold",
+    "polished steel"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "knights of the court",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Castle gate knight who locks the doorway with her heater shield and arming sword",
+   "wears": "fitted plate, white surcoat slit to the hip",
+   "colours": [
+    "ermine white",
+    "polished steel",
+    "sky blue"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "knights of the court",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Bridge-warden knight who bars the King's crossing with a long kite shield and flail",
+   "wears": "blackened plate, green surcoat with silver tower",
+   "colours": [
+    "forest green",
+    "silver",
+    "black"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "knights of the court",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "athletic",
+   "enemy": "Queen's bodyguard who catches blows on a round steel shield and thrusts a short partisan",
+   "wears": "gilt breastplate, crimson half-cape, plated thigh boots",
+   "colours": [
+    "crimson velvet",
+    "lion gold",
+    "polished steel"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "knights of the court",
+   "sex": "man",
+   "people": "Western human",
+   "body": "musclegut",
+   "enemy": "Lord Constable, huge, who holds a shield like a castle door and swings a mace",
+   "wears": "massive riveted plate, key-ring belt, navy mantle",
+   "colours": [
+    "royal navy",
+    "iron grey",
+    "lion gold"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "knights of the court",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Castellan lady famed for unbroken sieges, fighting behind a spiked portcullis shield with a warhammer",
+   "wears": "dented silver plate, ermine collar, burgundy skirts",
+   "colours": [
+    "burgundy",
+    "ermine white",
+    "polished steel"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "knights of the court",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Foot knight who cleaves the line with slow, sweeping cuts of a two-handed greatsword",
+   "wears": "half plate, open visor, quartered crimson surcoat",
+   "colours": [
+    "crimson velvet",
+    "ermine white",
+    "polished steel"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "royal huntsmen",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "White royal aurochs bull that lowers steel-tipped horns and tramples whatever stands before it",
+   "wears": "steel head-plate and navy heraldic barding",
+   "colours": [
+    "ermine white",
+    "royal navy",
+    "polished steel"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "men-at-arms",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "King's headsman who takes one patient, terrible swing with a broad beheading axe",
+   "wears": "black hood, bare chest, leather apron, crimson hose",
+   "colours": [
+    "black",
+    "crimson velvet",
+    "polished steel"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "men-at-arms",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "thick",
+   "enemy": "Siege sergeant who breaks gates and shield walls alike with an iron-bound maul",
+   "wears": "steel cuirass, bare arms, dusty yellow hose",
+   "colours": [
+    "mustard yellow",
+    "polished steel",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "knights of the court",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bear",
+   "enemy": "Lord Marshal of the realm, a giant who crushes ranks with a crowned two-handed mace",
+   "wears": "gilded great plate, bearskin mantle, crimson sash",
+   "colours": [
+    "lion gold",
+    "crimson velvet",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "knights of the court",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "thick",
+   "enemy": "Undefeated queen of the tourney who swings a full tilting lance on foot like a club",
+   "wears": "lopsided jousting plate, plumed helm, striped skirt",
+   "colours": [
+    "ermine white",
+    "rose pink",
+    "polished steel"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "courtiers",
+   "sex": "man",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Haughty court duellist who lunges fast with rapier and parrying dagger",
+   "wears": "unlaced navy doublet, lace shirt, tight hose",
+   "colours": [
+    "royal navy",
+    "ermine white",
+    "silver"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "courtiers",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Court poisoner who slips in close and pricks with a green-wet stiletto",
+   "wears": "backless emerald gown slit high, long gloves",
+   "colours": [
+    "emerald green",
+    "black",
+    "lion gold"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "courtiers",
+   "sex": "man",
+   "people": "Western human",
+   "body": "lean",
+   "enemy": "Royal envoy who draws a thin blade from his sealed scroll case mid-bow",
+   "wears": "white travelling coat, gold chain, riding boots",
+   "colours": [
+    "ermine white",
+    "lion gold",
+    "crimson velvet"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "courtiers",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Masquerade spy who whirls through the ranks slashing with two razor-edged steel fans",
+   "wears": "swan half-mask, corset, feathered short skirts",
+   "colours": [
+    "ermine white",
+    "black",
+    "silver"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "courtiers",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "The King's spymaster, who blinds foes with a swirling cloak and stabs with a long dagger",
+   "wears": "charcoal velvet doublet, heavy grey cloak, silver signet",
+   "colours": [
+    "charcoal grey",
+    "silver",
+    "royal navy"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "courtiers",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Scandalous duellist countess who has killed forty suitors, fighting with a rapier in each hand",
+   "wears": "plumed hat, plunging crimson doublet, thigh boots",
+   "colours": [
+    "crimson velvet",
+    "lion gold",
+    "black"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "men-at-arms",
+   "sex": "man",
+   "people": "Western human",
+   "body": "lean",
+   "enemy": "Levy halberdier who chops, hooks and thrusts in step with his fellows",
+   "wears": "sallet, padded jack, navy and white hose",
+   "colours": [
+    "royal navy",
+    "ermine white",
+    "polished steel"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "knights of the court",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Household knight who fights by the book with longsword and steel-shod kicks",
+   "wears": "breastplate, mail skirt, lion-gold half surcoat",
+   "colours": [
+    "lion gold",
+    "polished steel",
+    "crimson velvet"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "knights of the court",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Celebrated tourney knight who half-swords through armour, a dozen ladies' ribbons on his arm",
+   "wears": "mirror-bright plate, violet surcoat, many ribbons",
+   "colours": [
+    "violet",
+    "polished steel",
+    "ermine white"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "men-at-arms",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "athletic",
+   "enemy": "Scarred veteran sergeant who holds and strikes with a broad winged spear",
+   "wears": "brigandine vest, bare arms, faded crimson hose",
+   "colours": [
+    "crimson velvet",
+    "leather brown",
+    "polished steel"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "knights of the court",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "The Crown Prince, who leads from the front with a jewelled longsword and crested shield",
+   "wears": "gilded lion plate, circlet, navy cape",
+   "colours": [
+    "lion gold",
+    "royal navy",
+    "ermine white"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "knights of the court",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "athletic",
+   "enemy": "The King's Champion, who throws down her gauntlet and duels with a black bastard sword",
+   "wears": "fluted black plate, one bare hand, crimson plume",
+   "colours": [
+    "black",
+    "crimson velvet",
+    "lion gold"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "men-at-arms",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Broad-shouldered longbowman who draws a yew war bow to the ear for each heavy arrow",
+   "wears": "open sleeveless jerkin, bracer, green hose",
+   "colours": [
+    "moss green",
+    "leather brown",
+    "ermine white"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "men-at-arms",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Siege crossbowwoman who winds her heavy windlass crossbow and punches bolts through shields",
+   "wears": "kettle hat, laced crimson jack, short breeches",
+   "colours": [
+    "crimson velvet",
+    "polished steel",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "men-at-arms",
+   "sex": "man",
+   "people": "Western human",
+   "body": "lean",
+   "enemy": "Tower marksman who picks off captains with a very long flintlock rifle",
+   "wears": "navy greatcoat, bare chest beneath, tricorne",
+   "colours": [
+    "royal navy",
+    "silver",
+    "walnut brown"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "men-at-arms",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Winner of the royal archery prize who looses single golden arrows at the eye-slit",
+   "wears": "champion's gold sash, white tunic, bare legs",
+   "colours": [
+    "lion gold",
+    "ermine white",
+    "sky blue"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "knights of the court",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Border baron who shoulders a steel arbalest meant for castle walls and shoots spear-long bolts",
+   "wears": "dark green plate, boar-crest helm, wolf-grey cloak",
+   "colours": [
+    "dark green",
+    "polished steel",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "men-at-arms",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "athletic",
+   "enemy": "Captain of the royal archers who braces a giant greatbow with her foot to shoot",
+   "wears": "navy half-cape, gilt corselet, thigh-high boots",
+   "colours": [
+    "royal navy",
+    "lion gold",
+    "ermine white"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "men-at-arms",
+   "sex": "man",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Levy crossbowman who spans his light crossbow with a lever and shoots without pause",
+   "wears": "mail coif, navy tabard, parti-coloured hose",
+   "colours": [
+    "royal navy",
+    "crimson velvet",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "men-at-arms",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "athletic",
+   "enemy": "Skirmishing archer who keeps arrows in her bow hand and shoots a short bow quickly",
+   "wears": "cropped white gambeson, feathered cap, tight breeches",
+   "colours": [
+    "ermine white",
+    "lion gold",
+    "chestnut brown"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "men-at-arms",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Palace musketeer who fires, swaps and fires again with two short flintlock muskets",
+   "wears": "crimson tabard-cloak, open shirt, bandolier, high boots",
+   "colours": [
+    "crimson velvet",
+    "ermine white",
+    "black"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "men-at-arms",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Rampart sergeant who pumps a stream of bolts from a box-fed repeating crossbow",
+   "wears": "polished cuirass, teal sleeves, short mail skirt",
+   "colours": [
+    "teal",
+    "polished steel",
+    "brass"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "men-at-arms",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Grand Master of Crossbowmen who shoots two war crossbows one-handed, turn about",
+   "wears": "gold-studded brigandine, bare arms, wide plumed beret",
+   "colours": [
+    "lion gold",
+    "royal navy",
+    "ermine white"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "knights of the court",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Marcher countess who shoots men for sport with a chestful of silver flintlock pistols",
+   "wears": "plum riding coat, gilt breastplate, pistol belts",
+   "colours": [
+    "plum purple",
+    "silver",
+    "lion gold"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Junior court alchemist who lobs hissing flasks of green acid from his belt",
+   "wears": "scorched leather apron, open shirt, navy velvet cap",
+   "colours": [
+    "royal navy",
+    "acid green",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "men-at-arms",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Levy grenadier who lights iron powder bombs from a smouldering cord and hurls them",
+   "wears": "steel cap, bomb satchel, short crimson jack",
+   "colours": [
+    "crimson velvet",
+    "iron grey",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "Royal physician who squirts numbing venom from a great brass syringe",
+   "wears": "white fur-trimmed robe, rolled sleeves, round spectacles",
+   "colours": [
+    "ermine white",
+    "brass",
+    "sickly violet"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "court mages",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Royal perfumer who sprays choking rose-pink clouds from an ornate crystal atomiser",
+   "wears": "off-shoulder rose gown, belt of scent bottles",
+   "colours": [
+    "rose pink",
+    "lion gold",
+    "ermine white"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "musclegut",
+   "enemy": "The King's gold-maker, who flings molten gold from a long smoking crucible ladle",
+   "wears": "gold-spattered apron, bare torso, crimson velvet cap",
+   "colours": [
+    "lion gold",
+    "crimson velvet",
+    "soot black"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "courtiers",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Dowager duchess, five times widowed, who splashes burning poison wine from a jewelled decanter",
+   "wears": "low-cut black mourning gown, veil, pearls",
+   "colours": [
+    "black",
+    "wine red",
+    "pearl white"
+   ]
+  },
+  {
+   "id": "artillerist-normal-a",
+   "member": "men-at-arms",
+   "sex": "man",
+   "people": "Western human",
+   "body": "musclegut",
+   "enemy": "Levy gunner who blasts scattering shot from a stout hand-cannon on a pole",
+   "wears": "steel cap, powder-stained vest, navy breeches",
+   "colours": [
+    "royal navy",
+    "bronze",
+    "soot black"
+   ]
+  },
+  {
+   "id": "artillerist-normal-b",
+   "member": "men-at-arms",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Gun-cart crewwoman who fires a wheeled row of nine small barrels all at once",
+   "wears": "rolled-sleeve shirt, leather bodice, striped breeches",
+   "colours": [
+    "ermine white",
+    "crimson velvet",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "artillerist-elite-a",
+   "member": "men-at-arms",
+   "sex": "man",
+   "people": "Western human",
+   "body": "lean",
+   "enemy": "Siege engineer who cranks a wheeled springald and looses a sheaf of burning bolts",
+   "wears": "tool harness, sleeveless ochre tunic, goggles",
+   "colours": [
+    "ochre",
+    "leather brown",
+    "polished steel"
+   ]
+  },
+  {
+   "id": "artillerist-elite-b",
+   "member": "knights of the court",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "thick",
+   "enemy": "Broad ship-castle knight who fires a bronze swivel gun from her armoured shoulder",
+   "wears": "one-shouldered heavy plate, sea-blue surcoat",
+   "colours": [
+    "sea blue",
+    "bronze",
+    "polished steel"
+   ]
+  },
+  {
+   "id": "artillerist-boss-a",
+   "member": "men-at-arms",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Master of the King's Ordnance, who hauls and fires a giant lion-mouthed bronze bombard",
+   "wears": "open crimson coat, gold chains, thick gauntlets",
+   "colours": [
+    "crimson velvet",
+    "bronze",
+    "lion gold"
+   ]
+  },
+  {
+   "id": "artillerist-boss-b",
+   "member": "court mages",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Grand Optician who sweeps the field with a wheel-mounted burning mirror taller than herself",
+   "wears": "sheer white gown, dark spectacles, sunburst collar",
+   "colours": [
+    "ermine white",
+    "lion gold",
+    "blazing yellow"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Weather magister who shakes a clouded orb and pelts the whole field with hail",
+   "wears": "open grey-blue velvet robe, fur collar",
+   "colours": [
+    "storm grey",
+    "royal navy",
+    "ice white"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "court mages",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Chapel-glass magistra who scatters whirling shards of coloured light from a glazed staff",
+   "wears": "jewel-paned bodice, slit navy velvet skirt",
+   "colours": [
+    "royal navy",
+    "ruby red",
+    "amber"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Royal geomancer who slams down an iron-shod staff and splits the whole field with earthquakes",
+   "wears": "malachite velvet robe open to waist, fur collar",
+   "colours": [
+    "malachite green",
+    "lion gold",
+    "earth brown"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "court mages",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "athletic",
+   "enemy": "Royal trumpeter-mage whose long silver trumpet blasts rolling walls of sound",
+   "wears": "short quartered tabard, white hose, winged cap",
+   "colours": [
+    "lion gold",
+    "crimson velvet",
+    "silver"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "Archmagister of the royal college who calls forking lightning down with a crystal-crowned staff",
+   "wears": "open navy velvet robe, ermine mantle",
+   "colours": [
+    "royal navy",
+    "ermine white",
+    "electric blue"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "court mages",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Mistress of the Revels who buries the field under enchanted fireworks from twin sparkling batons",
+   "wears": "tall ruff, spangled corset, trailing crimson skirts",
+   "colours": [
+    "crimson velvet",
+    "lion gold",
+    "spark violet"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "lean",
+   "enemy": "Court magister who aims a short sceptre and looses one arrow of starlight",
+   "wears": "belted navy robe open to the waist",
+   "colours": [
+    "royal navy",
+    "silver",
+    "ermine white"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "court mages",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Cool magistra who flicks her ringed hand and drives a long icicle through one foe",
+   "wears": "pale blue velvet gown, white fur stole",
+   "colours": [
+    "pale blue",
+    "ermine white",
+    "silver"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Notorious wand-duellist who salutes, turns and burns one opponent with a scarlet fire bolt",
+   "wears": "unbuttoned scarlet waistcoat, black breeches, duelling glove",
+   "colours": [
+    "scarlet",
+    "black",
+    "lion gold"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "court mages",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Crown judge who raps her gavel and drops a huge blade of light on the condemned",
+   "wears": "black robe over corset, white judicial collar",
+   "colours": [
+    "black",
+    "ermine white",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Duke-magister who conjures one blazing tilting lance and hurls it clean through plate",
+   "wears": "ducal coronet, violet velvet coat, bare chest",
+   "colours": [
+    "violet",
+    "lion gold",
+    "ermine white"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "court mages",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Keeper of the Crown Jewels who fires a killing red ray through a fist-sized ruby",
+   "wears": "gem-hung black gown, diamond headdress",
+   "colours": [
+    "ruby red",
+    "black",
+    "lion gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "knights of the court",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Spell-trained knight who wades in with a longsword sheathed in orange flame",
+   "wears": "soot-edged half plate, crimson surcoat",
+   "colours": [
+    "crimson velvet",
+    "flame orange",
+    "polished steel"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "court mages",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Battle magistra who fences in the front rank with a rapier of clear frost",
+   "wears": "silver breastplate, short white velvet coat",
+   "colours": [
+    "ermine white",
+    "ice blue",
+    "silver"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "knights of the court",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Mountain-border knight who grows jagged stone over his falchion and shield arm",
+   "wears": "slate plate, sleeveless, brown fur mantle",
+   "colours": [
+    "slate grey",
+    "earth brown",
+    "lion gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "knights of the court",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "athletic",
+   "enemy": "Light-footed knight who spins a glaive that throws cutting crescents of wind",
+   "wears": "winged light plate, mint silk streamers",
+   "colours": [
+    "mint green",
+    "polished steel",
+    "ermine white"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "knights of the court",
+   "sex": "man",
+   "people": "Western human",
+   "body": "musclegut",
+   "enemy": "The Lord Admiral, whose huge cutlass drags a crashing wave of seawater behind every cut",
+   "wears": "sea-worn plate, navy admiral's coat, gold sash",
+   "colours": [
+    "royal navy",
+    "sea green",
+    "lion gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "knights of the court",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "The Crown Princess, who dances through the line with twin swords crackling with white lightning",
+   "wears": "tiara, sculpted gold corselet, split navy skirt",
+   "colours": [
+    "royal navy",
+    "lion gold",
+    "lightning white"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Court illuminator who opens a bestiary and sends inked beasts leaping off the page",
+   "wears": "ink-stained shirt, loose navy velvet robe",
+   "colours": [
+    "royal navy",
+    "ink black",
+    "parchment"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "court mages",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Tapestry-mage who tugs a thread and calls a woven white stag to charge",
+   "wears": "embroidered crimson bodice, layered thread shawl",
+   "colours": [
+    "crimson velvet",
+    "ermine white",
+    "sage green"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "The King's chess-master, who sends man-high ivory chessmen forward from a floating board",
+   "wears": "chequered velvet coat, open collar, black gloves",
+   "colours": [
+    "ivory",
+    "black",
+    "crimson velvet"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "court mages",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Vain illusionist who steps glassy doubles of herself out of a gilt hand mirror",
+   "wears": "clinging silver gown, bare back, mirrored collar",
+   "colours": [
+    "silver",
+    "lion gold",
+    "lilac"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "The King of Arms, whose great banner releases a golden lion and a crimson griffin",
+   "wears": "stiff heraldic tabard, bare arms, herald's crown",
+   "colours": [
+    "lion gold",
+    "crimson velvet",
+    "royal navy"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "court mages",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Grand Magistra of the Heavens who calls down a star-made bear and archer with an armillary",
+   "wears": "midnight gown sewn with diamonds, star diadem",
+   "colours": [
+    "midnight blue",
+    "starlight silver",
+    "ermine white"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Ward-magister who reads from a heavy book and sets golden shields before the knights",
+   "wears": "white velvet robe, bare shoulders, gold stole",
+   "colours": [
+    "ermine white",
+    "lion gold",
+    "royal navy"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "court mages",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Field-mender who stitches soldiers' wounds shut from afar with a needle of glowing thread",
+   "wears": "laced navy bodice, white apron, rolled sleeves",
+   "colours": [
+    "royal navy",
+    "ermine white",
+    "soft gold"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Court minstrel whose enchanted lute quickens every sword arm that hears it",
+   "wears": "open peacock-blue doublet, tight hose, feathered cap",
+   "colours": [
+    "peacock blue",
+    "lion gold",
+    "chestnut brown"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "court mages",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "thick",
+   "enemy": "Royal armourer-mage who hardens her side's steel with ringing strokes of a rune-lit hammer",
+   "wears": "leather apron over breast-band, thick gloves",
+   "colours": [
+    "leather brown",
+    "polished steel",
+    "glowing blue"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bear",
+   "enemy": "Lord Chancellor who stamps floating decrees with the Great Seal, making his guards untouchable",
+   "wears": "vast crimson robe, ermine cape, chain of office",
+   "colours": [
+    "crimson velvet",
+    "ermine white",
+    "lion gold"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "courtiers",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "The Queen, who raises her sceptre and crowns every knight before her with shielding light",
+   "wears": "crown, plunging white and gold gown, train",
+   "colours": [
+    "ermine white",
+    "lion gold",
+    "royal navy"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "lean",
+   "enemy": "Court astrologer who marks a foe with an unlucky burning star using his astrolabe",
+   "wears": "star-embroidered indigo robe open at the chest",
+   "colours": [
+    "indigo",
+    "brass",
+    "ember red"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "court mages",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Seal-keeper magistra who flicks scalding red wax that brands and keeps on burning",
+   "wears": "wax-red velvet dress, ribboned seals, black stockings",
+   "colours": [
+    "wax red",
+    "black",
+    "parchment"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Court fortune-teller who deals burning picture cards that stick to the doomed",
+   "wears": "sleeveless patterned velvet coat, gold rings, sash",
+   "colours": [
+    "deep purple",
+    "lion gold",
+    "flame orange"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "court mages",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Court portraitist who paints her enemy's likeness, then curses him by slashing the canvas",
+   "wears": "paint-flecked smock off one shoulder, velvet beret",
+   "colours": [
+    "ermine white",
+    "crimson velvet",
+    "olive green"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "court mages",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "Royal Genealogist who burns names off a vast family-tree scroll, setting their bearers alight",
+   "wears": "black velvet robe, ermine collar, gold signet rings",
+   "colours": [
+    "black",
+    "parchment",
+    "ember red"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "court mages",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "The King's sorceress mistress, whose cursed crimson roses root in flesh and burst into flame",
+   "wears": "backless crimson velvet gown, thorned gold choker",
+   "colours": [
+    "crimson velvet",
+    "thorn green",
+    "lion gold"
+   ]
+  },
+  {
+   "id": "paladin-normal-a",
+   "member": "knights of the court",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Sworn chapel knight who holds with mace and shield while his light closes comrades' wounds",
+   "wears": "heavy plate, white tabard with gold sun",
+   "colours": [
+    "ermine white",
+    "lion gold",
+    "polished steel"
+   ]
+  },
+  {
+   "id": "paladin-normal-b",
+   "member": "knights of the court",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Hospitaller knight who fights with a broadsword and heals by a shining silver lantern",
+   "wears": "mail, fitted cuirass, dark blue mantle",
+   "colours": [
+    "royal navy",
+    "silver",
+    "warm yellow"
+   ]
+  },
+  {
+   "id": "paladin-elite-a",
+   "member": "knights of the court",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Knight-banneret who spears with his house standard and lifts the whole line beneath it",
+   "wears": "plate, crimson and white surcoat, laurel circlet",
+   "colours": [
+    "crimson velvet",
+    "ermine white",
+    "polished steel"
+   ]
+  },
+  {
+   "id": "paladin-elite-b",
+   "member": "knights of the court",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "athletic",
+   "enemy": "Vigil knight who kneels in prayer, then rises unhurt behind a great shining sword",
+   "wears": "bare-shouldered silver plate, long white veil",
+   "colours": [
+    "silver",
+    "ermine white",
+    "dawn pink"
+   ]
+  },
+  {
+   "id": "paladin-boss-a",
+   "member": "knights of the court",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "The King himself, whose royal touch heals his knights and whose crowned broadsword breaks foes",
+   "wears": "royal crown, gold-chased plate, ermine-lined crimson cloak",
+   "colours": [
+    "crimson velvet",
+    "lion gold",
+    "ermine white"
+   ]
+  },
+  {
+   "id": "paladin-boss-b",
+   "member": "knights of the court",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Grand Mistress of the Lion Order, whose lion-faced shield roars healing courage over her ranks",
+   "wears": "white enamelled plate, lion-mane mantle",
+   "colours": [
+    "ermine white",
+    "tawny gold",
+    "royal navy"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "royal huntsmen",
+   "sex": "man",
+   "people": "Western human",
+   "body": "lean",
+   "enemy": "Royal falconer who casts a white gyrfalcon from his fist at enemy eyes",
+   "wears": "sleeveless green jerkin, long hawking glove",
+   "colours": [
+    "hunter green",
+    "ermine white",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "royal huntsmen",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Hunting-cat keeper who slips a pair of collared lynxes and follows with a knife",
+   "wears": "laced russet bodice, short breeches, tall boots",
+   "colours": [
+    "russet",
+    "royal navy",
+    "lion gold"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "royal huntsmen",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Menagerie keeper who drives a huge spotted leopard forward with chain and whip",
+   "wears": "bare chest, claw scars, crimson kilted breeches",
+   "colours": [
+    "crimson velvet",
+    "tawny gold",
+    "black"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "royal huntsmen",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "athletic",
+   "enemy": "King's boar-huntress who looses an armoured, great-tusked boar and follows with a broad boar spear",
+   "wears": "quilted bottle-green doublet, short breeches, tall boots",
+   "colours": [
+    "bottle green",
+    "bristle brown",
+    "polished steel"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "royal huntsmen",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bear",
+   "enemy": "Master of the King's Hunt, whose horn sends a mountainous black aurochs crashing into the line",
+   "wears": "antlered cap, open fur coat, gold baldric",
+   "colours": [
+    "dark brown",
+    "black",
+    "lion gold"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "royal huntsmen",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Huntress duchess who points her ivory crop and lets the royal white lion do the killing",
+   "wears": "navy hunting habit, slit skirt, ermine shoulder cape",
+   "colours": [
+    "royal navy",
+    "ermine white",
+    "silver"
+   ]
+  }
+ ],
+ "read": true
+}

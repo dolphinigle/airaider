@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Heavyweight",
+   "Vampires kill with speed and poise; their werewolves rage, never plod."
+  ],
+  "Ranged": [
+   "Artillerist",
+   "Nobody drags a cannon through a ballroom; nobles hunt with fine guns."
+  ],
+  "Magic": [
+   "Area Damage Wizard",
+   "Vampires single out one victim; blasting a crowd wastes good blood."
+  ],
+  "Spirit": [
+   "Paladin",
+   "No holy healer-knight here; nobles let servants bleed for them."
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "thrall",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bara",
+   "enemy": "Towering manor doorman who blocks the way with a tall crested shield and short mace",
+   "wears": "open black livery vest, tight breeches, silver collar",
+   "colours": [
+    "black",
+    "tarnished silver",
+    "ivory"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "thrall",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Bought orc bodyguard who catches blows meant for her mistress on two steel bucklers",
+   "wears": "plum halter dress, steel shoulder guards, collar",
+   "colours": [
+    "deep plum",
+    "steel grey",
+    "moss green"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "hunk",
+   "enemy": "Vampire crypt knight who shelters behind a carved coffin lid and strikes with a broadsword",
+   "wears": "blackened half plate, bare chest, torn crimson cape",
+   "colours": [
+    "black",
+    "blood crimson",
+    "dark walnut"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "curvy",
+   "enemy": "Vampire castellan who holds the gate with a barred iron shield and heavy key-shaped mace",
+   "wears": "steel corset, slit grey gown, ring of keys",
+   "colours": [
+    "tarnished silver",
+    "slate grey",
+    "blood crimson"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "thrall",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Famous knight, now collared, who shields his vampire mistress with greatshield and warhammer",
+   "wears": "ornate ivory plate, crimson sash, spiked silver collar",
+   "colours": [
+    "ivory",
+    "blood crimson",
+    "tarnished silver"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "voluptuous",
+   "enemy": "Dowager duchess whose vast wing-shaped cloak hardens like iron and batters attackers away",
+   "wears": "low black velvet gown, huge winged cloak, tiara",
+   "colours": [
+    "black",
+    "deep plum",
+    "old gold"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "giant bat",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Lean man-sized black bat that darts in, slashes with hooked thumbs and flits away",
+   "wears": "nothing",
+   "colours": [
+    "black",
+    "rust red",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "thrall",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Charmed catfolk chambermaid who slips behind foes and stabs with two long silver hairpins",
+   "wears": "short sheer black maid's dress, ivory apron, collar",
+   "colours": [
+    "black",
+    "ivory",
+    "ginger"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "thrall",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Elf valet and barber who opens throats with quick flicks of a straight razor",
+   "wears": "open silver waistcoat, black breeches, thin collar",
+   "colours": [
+    "tarnished silver",
+    "black",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "curvy",
+   "enemy": "Masquerade guest who glides close and slashes with a razor-edged steel fan",
+   "wears": "plum half mask, backless plum gown, long gloves",
+   "colours": [
+    "deep plum",
+    "tarnished silver",
+    "black"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "lean",
+   "enemy": "Dreaded court assassin who dissolves into mist between thrusts of his long needle dagger",
+   "wears": "open charcoal shirt, high-collared short cape, tight breeches",
+   "colours": [
+    "charcoal",
+    "mist grey",
+    "blood crimson"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "slender",
+   "enemy": "Notorious husband-killing bride who crosses the room in a blink with her wedding knife",
+   "wears": "blood-hemmed ivory wedding gown, torn veil, garter",
+   "colours": [
+    "ivory",
+    "blood crimson",
+    "silver"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "hunk",
+   "enemy": "Hot-tempered vampire cavalier who settles every quarrel with quick cuts of a curved sabre",
+   "wears": "open ivory shirt, black breeches, crimson waist sash",
+   "colours": [
+    "ivory",
+    "black",
+    "blood crimson"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "thrall",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "athletic",
+   "enemy": "Bitten house guard, well drilled, who fights with arming sword and parrying dagger",
+   "wears": "crimson leather corset, short tabard, collar, tall boots",
+   "colours": [
+    "blood crimson",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "mature",
+   "enemy": "Grey-haired vampire fencing master who wears foes down with a perfect rapier, one-handed",
+   "wears": "unbuttoned grey fencing jacket, white cravat, black hose",
+   "colours": [
+    "dove grey",
+    "ivory",
+    "black"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "curvy",
+   "enemy": "Court champion who settles her family's disputes with a two-handed silver longsword",
+   "wears": "silver breastplate, high-slit midnight blue gown, gauntlets",
+   "colours": [
+    "midnight blue",
+    "silver",
+    "ivory"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "bara",
+   "enemy": "Vampire count, lord of the castle, who meets intruders himself with an ancestral greatsword",
+   "wears": "fur-collared crimson coat, bare chest, count's chain",
+   "colours": [
+    "blood crimson",
+    "black",
+    "old gold"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "athletic",
+   "enemy": "Vampire general of the night guard who fights with cavalry sword and spiked pauldron",
+   "wears": "black officer's coat, plunging bodice, one spiked pauldron",
+   "colours": [
+    "black",
+    "tarnished silver",
+    "deep plum"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "werewolf",
+   "sex": "man",
+   "people": "werewolf",
+   "body": "bara",
+   "enemy": "Freshly changed brown werewolf who charges headlong and tears with claws, ignoring every wound",
+   "wears": "shredded livery breeches, burst collar",
+   "colours": [
+    "dark brown",
+    "black",
+    "blood crimson"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "slender",
+   "enemy": "Starved vampire debutante who hacks wildly at anything warm with a kitchen cleaver",
+   "wears": "ragged rose ball gown, torn stockings",
+   "colours": [
+    "dusty rose",
+    "blood crimson",
+    "ivory"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "thrall",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Orc pit fighter kept for the nobles' sport, swinging two hooked axes without guard",
+   "wears": "leather chest straps, crimson loincloth, iron collar",
+   "colours": [
+    "moss green",
+    "blood crimson",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "curvy",
+   "enemy": "Blood-drunk baroness who reels through the fight with great sweeps of a heavy falchion",
+   "wears": "unlaced black corset, wine-stained short petticoat",
+   "colours": [
+    "black",
+    "wine red",
+    "ivory"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "werewolf",
+   "sex": "man",
+   "people": "werewolf",
+   "body": "bara",
+   "enemy": "Giant black werewolf from the castle dungeon who flails broken chains and rips with claws",
+   "wears": "broken shackles with chains, ragged plum loincloth",
+   "colours": [
+    "black",
+    "rusted iron",
+    "deep plum"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "voluptuous",
+   "enemy": "Infamous blood-bathing countess who steps from her bath swinging a headsman's axe",
+   "wears": "clinging blood-soaked bath sheet, ruby necklace",
+   "colours": [
+    "blood crimson",
+    "ivory",
+    "ruby red"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "lean",
+   "enemy": "Vampire gentleman on a night hunt who picks off prey with a long flintlock rifle",
+   "wears": "bottle-green hunting coat, open shirt, riding boots",
+   "colours": [
+    "bottle green",
+    "ivory",
+    "black"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "thrall",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Spell-charmed elf archer who draws a great black longbow slowly and seldom misses",
+   "wears": "thin silver-grey slip, collar, leather arm guard",
+   "colours": [
+    "silver grey",
+    "black",
+    "honey gold"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "thrall",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Estate gamekeeper who stalks trespassers and drops them with a heavy winched crossbow",
+   "wears": "sleeveless leather coat, bare chest, collar, dark trousers",
+   "colours": [
+    "dark brown",
+    "black",
+    "brass"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "voluptuous",
+   "enemy": "Theatre-box lady who sights through a lorgnette and kills with a slim silver-chased long gun",
+   "wears": "off-shoulder crimson opera gown, black feather stole",
+   "colours": [
+    "blood crimson",
+    "black",
+    "silver"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "bara",
+   "enemy": "Master of the Hunt who runs down human quarry with a giant antler-limbed crossbow",
+   "wears": "antlered half mask, open crimson hunting coat",
+   "colours": [
+    "blood crimson",
+    "bone",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "curvy",
+   "enemy": "Moonlit huntress queen whose bone bow looses long arrows shaped from her own blood",
+   "wears": "sheer ivory draped gown, crescent crown, thigh boots",
+   "colours": [
+    "ivory",
+    "blood crimson",
+    "moon silver"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "thrall",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Handsome footman who carries his master's brace of pistols and fires them turn by turn",
+   "wears": "ivory breeches, open plum livery coat, collar",
+   "colours": [
+    "deep plum",
+    "ivory",
+    "brass"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "curvy",
+   "enemy": "Idle vampire lady who treats people as targets for her light hand crossbow",
+   "wears": "short lilac day gown, black lace gloves, choker",
+   "colours": [
+    "lilac",
+    "black",
+    "silver"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "slender",
+   "enemy": "Notorious pistol duellist who stands side-on and fires a pair of long-barrelled pistols",
+   "wears": "black tailcoat, unbuttoned white shirt, single glove",
+   "colours": [
+    "black",
+    "white",
+    "blood crimson"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "thrall",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Prized court archer who looses three quick arrows from a short lacquered bow",
+   "wears": "thin crimson silk wrap, gold collar, sandals",
+   "colours": [
+    "blood crimson",
+    "gold",
+    "black"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "hunk",
+   "enemy": "Ruthless marquis who sweeps the hall with bolts from an ornate repeating crossbow",
+   "wears": "sleeveless black brocade coat, bare chest, signet rings",
+   "colours": [
+    "black",
+    "old gold",
+    "deep plum"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "athletic",
+   "enemy": "Musketeer duchess who strides forward firing steady shots from a double-barrelled carbine",
+   "wears": "plumed hat, ivory corset, crimson coat, thigh boots",
+   "colours": [
+    "blood crimson",
+    "ivory",
+    "tarnished silver"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "thrall",
+   "sex": "man",
+   "people": "goblin",
+   "body": "lean",
+   "enemy": "Spiteful goblin scullion who pelts intruders with stolen table knives and carving forks",
+   "wears": "greasy apron, patched breeches, oversized collar",
+   "colours": [
+    "olive green",
+    "dirty ivory",
+    "tarnished silver"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "thrall",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "Collared wolfkin beater from the noble hunt who hurls short barbed javelins",
+   "wears": "brown leather bandeau, slit hide skirt, collar",
+   "colours": [
+    "russet",
+    "dark brown",
+    "silver"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "slender",
+   "enemy": "Vampire gambler famous for cheating who flicks razor-edged silver playing cards",
+   "wears": "crimson brocade waistcoat, rolled ivory sleeves",
+   "colours": [
+    "blood crimson",
+    "silver",
+    "ivory"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "curvy",
+   "enemy": "Much-courted vampire lady who answers suitors by throwing long-stemmed steel roses like darts",
+   "wears": "black rose-trimmed low gown, thorned garter",
+   "colours": [
+    "black",
+    "rose red",
+    "steel grey"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "werewolf",
+   "sex": "man",
+   "people": "werewolf",
+   "body": "bara",
+   "enemy": "Colossal grey werewolf gravedigger of the family cemetery who hurls whole headstones",
+   "wears": "tattered black burial coat, rope belt, torn trousers",
+   "colours": [
+    "ash grey",
+    "black",
+    "stone grey"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "slender",
+   "enemy": "Celebrated star of the midnight theatre who throws fans of gleaming stage knives",
+   "wears": "plum sequined bodice, knife-strapped thighs, feathered collar",
+   "colours": [
+    "deep plum",
+    "silver",
+    "black"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "thrall",
+   "sex": "man",
+   "people": "Western human",
+   "body": "musclegut",
+   "enemy": "Burly castle cellarer who lobs bottles of burning brandy from a belt of bottles",
+   "wears": "open wine-stained shirt, leather apron, collar",
+   "colours": [
+    "wine red",
+    "dark brown",
+    "amber"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "thrall",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "The nobles' perfumer who shatters crystal scent flasks that choke and drowse",
+   "wears": "sheer lilac robe, flask belt, silver collar",
+   "colours": [
+    "lilac",
+    "silver",
+    "rose pink"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "mature",
+   "enemy": "Vampire court physician who jabs with a brass syringe and throws jars of poisonous leeches",
+   "wears": "black physician's coat, bare chest, crimson gloves",
+   "colours": [
+    "black",
+    "brass",
+    "blood crimson"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "thrall",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Dragonkin distiller who heats copper flasks with her breath and hurls them scalding",
+   "wears": "copper-buckled leather bustier, short skirt, collar",
+   "colours": [
+    "copper",
+    "black",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "slender",
+   "enemy": "Lord embalmer of the family crypts who swings a fuming urn of corpse-preserving poison",
+   "wears": "ivory linen wrappings, long black open robe",
+   "colours": [
+    "ivory",
+    "black",
+    "sickly green"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "voluptuous",
+   "enemy": "Marchioness of the poison garden who throws vials brewed from her own nightshade",
+   "wears": "deep green low gown, nightshade wreath, long gloves",
+   "colours": [
+    "deep green",
+    "deep plum",
+    "black"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "slender",
+   "enemy": "Languid vampire charmer whose glowing red stare turns a fighter's limbs to lead",
+   "wears": "loose black silk shirt, plum velvet breeches",
+   "colours": [
+    "black",
+    "deep plum",
+    "glowing red"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "thrall",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Charmed house dancer who swings a silver censer whose sweet smoke makes foes drowsy",
+   "wears": "crimson veils, jewelled bralette, silver collar",
+   "colours": [
+    "blood crimson",
+    "silver",
+    "smoke grey"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "thrall",
+   "sex": "man",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Gifted court violinist, kept on a collar, whose slow waltz drags at every foot",
+   "wears": "ruffled ivory shirt, open to waist, collar",
+   "colours": [
+    "ivory",
+    "black",
+    "chestnut"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "slender",
+   "enemy": "Vain vampire lady who catches foes in her silver hand mirror and steals their strength",
+   "wears": "mirror-beaded silver gown, bare back",
+   "colours": [
+    "silver",
+    "ice blue",
+    "black"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "hunk",
+   "enemy": "Archduke of the masquerade who changes masks, each one spreading fear, sloth or weakness",
+   "wears": "gold sun mask, open plum robe, mask belt",
+   "colours": [
+    "deep plum",
+    "old gold",
+    "black"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "voluptuous",
+   "enemy": "Vampire queen whose glowing red puppet threads, strung from her fingers, drag armed men kneeling",
+   "wears": "low black velvet gown, high lace collar, ruby crown",
+   "colours": [
+    "black",
+    "blood crimson",
+    "ruby red"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "lean",
+   "enemy": "Bookish vampire scholar who reads from a chained grimoire and looses one violet fire bolt",
+   "wears": "spectacles, open plum dressing gown, black trousers",
+   "colours": [
+    "deep plum",
+    "violet",
+    "parchment"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "thrall",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Bitten apprentice who drips blood into a silver bowl and shoots it as one bolt",
+   "wears": "thin ivory shift, bandaged wrists, collar",
+   "colours": [
+    "ivory",
+    "blood crimson",
+    "silver"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "giant bat",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bull-sized grey bat with huge funnel ears that aims one crushing shriek at one foe",
+   "wears": "nothing",
+   "colours": [
+    "ash grey",
+    "flesh pink",
+    "black"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "thrall",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Enslaved elf stargazer who points a brass astrolabe and calls down one beam of moonlight",
+   "wears": "star-embroidered midnight blue sheer gown, silver collar",
+   "colours": [
+    "midnight blue",
+    "brass",
+    "moon white"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "hunk",
+   "enemy": "Sorcerer duke who draws a great blood spear from his own scarred chest and throws",
+   "wears": "floor-length crimson mantle, bare chest, silver belt",
+   "colours": [
+    "blood crimson",
+    "silver",
+    "black"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "curvy",
+   "enemy": "Lady in mourning who hurls one cold black flame from a tall funeral candelabrum",
+   "wears": "sheer black mourning veil, tight black lace gown",
+   "colours": [
+    "black",
+    "ivory",
+    "tarnished silver"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "hunk",
+   "enemy": "Vampire swordsman who cuts his palm and fights with the hardened blade of blood",
+   "wears": "torn-sleeved black shirt, crimson sash, tall boots",
+   "colours": [
+    "black",
+    "blood crimson",
+    "ivory"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "thrall",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "athletic",
+   "enemy": "Bitten northern swordswoman whose broad blade is coated in biting frost by witchcraft",
+   "wears": "fur-trimmed steel bra, ivory skirt, collar",
+   "colours": [
+    "ice blue",
+    "ivory",
+    "steel grey"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "thrall",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Dragonkin bodyguard who sets his curved sword alight with his breath and wades in",
+   "wears": "gold-chained harness, black silk trousers, heavy collar",
+   "colours": [
+    "dark red",
+    "black",
+    "flame orange"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "slender",
+   "enemy": "Queen's deadliest lady-in-waiting, who duels up close with a slim sword wreathed in cold blue flame",
+   "wears": "high-slit crimson court gown, bare shoulders, black lace gloves",
+   "colours": [
+    "blood crimson",
+    "cold blue",
+    "black"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "bara",
+   "enemy": "Vampire storm lord of the high tower whose longsword draws down lightning at every stroke",
+   "wears": "storm-grey cape, silver half armour, bare midriff",
+   "colours": [
+    "storm grey",
+    "silver",
+    "electric violet"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "voluptuous",
+   "enemy": "Night marquise who wields a blade of pure shadow that swallows candlelight and warmth",
+   "wears": "plunging plum gown melting into shadow, silver diadem",
+   "colours": [
+    "deep plum",
+    "black",
+    "tarnished silver"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "slender",
+   "enemy": "Theatrical vampire who throws open his cloak and sends out swarms of small bats",
+   "wears": "red-lined black cloak, ruffled shirt, tight breeches",
+   "colours": [
+    "black",
+    "blood crimson",
+    "white"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "thrall",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Wolfkin parlour maid who rings a silver bell, and armed shadow servants come",
+   "wears": "low black maid's bodice, short skirt, belled collar",
+   "colours": [
+    "black",
+    "silver",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "thrall",
+   "sex": "man",
+   "people": "orc",
+   "body": "bear",
+   "enemy": "Old orc crypt keeper whose lantern wakes misty shapes of the family's buried dead",
+   "wears": "hooded brown mantle, bare belly, keys, collar",
+   "colours": [
+    "moss green",
+    "dark brown",
+    "pale lantern green"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "curvy",
+   "enemy": "Vampire portrait painter whose brushstrokes in blood step out as sword-bearing ancestors",
+   "wears": "paint-smeared open ivory smock, black corset",
+   "colours": [
+    "ivory",
+    "black",
+    "blood crimson"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "mature",
+   "enemy": "Ancient patriarch who tips his great chalice, and knights of blood rise from the spill",
+   "wears": "ermine-trimmed crimson robe, bare chest, old crown",
+   "colours": [
+    "blood crimson",
+    "ermine white",
+    "old gold"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "giant bat",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "House-sized brood mother bat who unfolds her wings and looses clinging broods to fight",
+   "wears": "nothing",
+   "colours": [
+    "deep plum",
+    "black",
+    "flesh pink"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "thrall",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Captive elf harpist whose soft playing wraps his masters in a shimmering ward",
+   "wears": "sheer ivory open robe, silver collar, bare feet",
+   "colours": [
+    "ivory",
+    "silver",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "thrall",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Devoted cupbearer who heals wounded vampires by pouring warm blood from a silver ewer",
+   "wears": "thin crimson draped gown, collar, bitten bare neck",
+   "colours": [
+    "blood crimson",
+    "silver",
+    "chestnut"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "thrall",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "mature",
+   "enemy": "Trusted majordomo who raps his crested staff and raises glowing wards around the household",
+   "wears": "gold-braided plum coat, bare chest, ornate collar",
+   "colours": [
+    "deep plum",
+    "old gold",
+    "black"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "slender",
+   "enemy": "Vampire surgeon who closes allies' wounds from afar with a needle and threads of blood",
+   "wears": "white high-collared corset dress, crimson gloves",
+   "colours": [
+    "white",
+    "blood crimson",
+    "steel grey"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "hunk",
+   "enemy": "Conductor of the Red Ball whose silver baton quickens and shields every fighter present",
+   "wears": "long-tailed crimson coat, open shirt, white gloves",
+   "colours": [
+    "blood crimson",
+    "white",
+    "silver"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "voluptuous",
+   "enemy": "Matriarch of the whole bloodline whose floating drops of ancient blood restore her kin",
+   "wears": "gold-embroidered black gown, open front, heavy pearls",
+   "colours": [
+    "black",
+    "old gold",
+    "pearl"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "lean",
+   "enemy": "Vampire notary who writes a foe's name on parchment and burns it over a candle",
+   "wears": "ink-black velvet doublet, unlaced, lace cuffs",
+   "colours": [
+    "ink black",
+    "parchment",
+    "wax red"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "thrall",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "slender",
+   "enemy": "Sharp-faced goblin seamstress who sticks long pins into wax dolls of her enemies",
+   "wears": "patched plum dress, pincushion bracelet, collar",
+   "colours": [
+    "olive green",
+    "deep plum",
+    "wax yellow"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "thrall",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Wolfkin brander who marks prey with the glowing house crest, which keeps on burning",
+   "wears": "scorched leather apron, wrapped forearms, iron collar",
+   "colours": [
+    "charcoal",
+    "ember orange",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "curvy",
+   "enemy": "Scandalous vampire courtesan whose blown kisses leave burning crimson lip marks on foes",
+   "wears": "crimson lace negligee, black fur stole, stockings",
+   "colours": [
+    "blood crimson",
+    "black",
+    "rose pink"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "slender",
+   "enemy": "Exiled count of black roses whose curse grows burning thorns under the victim's skin",
+   "wears": "black rose crown, open thorn-embroidered green coat",
+   "colours": [
+    "black",
+    "dark green",
+    "blood crimson"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "curvy",
+   "enemy": "Eldest blood witch who stirs a silver basin and boils the blood in marked foes",
+   "wears": "ragged ancient crimson silks, bone jewellery, bare shoulders",
+   "colours": [
+    "dried-blood brown",
+    "bone",
+    "tarnished silver"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "thrall",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "enemy": "Catfolk keeper of the castle ravens who whistles the black flock onto one target",
+   "wears": "feather-shouldered open vest, leather glove, collar",
+   "colours": [
+    "black",
+    "tawny",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "slender",
+   "enemy": "Vampire falconer lady who casts a great pale hunting owl from her gloved fist",
+   "wears": "slit plum hunting dress, long leather gauntlet",
+   "colours": [
+    "deep plum",
+    "snow white",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "thrall",
+   "sex": "man",
+   "people": "goblin",
+   "body": "lean",
+   "enemy": "Infamous goblin rat-catcher who pipes a tide of sleek red-eyed cellar rats into battle",
+   "wears": "oversized cast-off velvet coat, collar, rat-skull pipe",
+   "colours": [
+    "olive green",
+    "faded crimson",
+    "rat grey"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "voluptuous",
+   "enemy": "Vampire baroness who slips a black panther from its silver chain to pull foes down",
+   "wears": "backless black velvet gown, emerald choker",
+   "colours": [
+    "black",
+    "silver",
+    "emerald"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "bara",
+   "enemy": "Vampire landgrave of the winter forest who commands three enormous black wolves by gesture",
+   "wears": "white fur mantle, bare chest, black leather breeches",
+   "colours": [
+    "snow white",
+    "black",
+    "silver"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "slender",
+   "enemy": "Bat countess of the belfry who hunts beside a gigantic scarred red bat she raised",
+   "wears": "wing-cut crimson gown, silver ear cuffs, bare legs",
+   "colours": [
+    "blood crimson",
+    "russet",
+    "tarnished silver"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "vampire noble",
+   "sex": "man",
+   "people": "vampire",
+   "body": "hunk",
+   "enemy": "Vampire boxing gentleman who strikes with bare clawed hands and drinks to close wounds",
+   "wears": "bare chest, ivory breeches, crimson hand wraps",
+   "colours": [
+    "ivory",
+    "blood crimson",
+    "black"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "thrall",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Blood-fed house tumbler who fights with flying kicks while her cuts knit shut",
+   "wears": "black silk bandeau, short plum trousers, collar",
+   "colours": [
+    "black",
+    "deep plum",
+    "bronze"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "werewolf",
+   "sex": "man",
+   "people": "werewolf",
+   "body": "bara",
+   "enemy": "Calm old white werewolf who fights with measured open-claw strikes, his wounds closing quickly",
+   "wears": "loose black silk trousers, silver prayer beads",
+   "colours": [
+    "snow white",
+    "black",
+    "silver"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "slender",
+   "enemy": "Vampire prima ballerina whose pointed kicks open veins and whose hands catch the blood",
+   "wears": "black feathered ballet bodice, short tulle skirt",
+   "colours": [
+    "black",
+    "ivory",
+    "wine red"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "giant bat",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Gigantic old white vampire bat that grapples with clawed wings and drinks itself whole",
+   "wears": "nothing",
+   "colours": [
+    "bone white",
+    "blood crimson",
+    "flesh pink"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "vampire noble",
+   "sex": "woman",
+   "people": "vampire",
+   "body": "athletic",
+   "enemy": "Barefoot ancient vampire whose open palms pull blood through the skin at every touch",
+   "wears": "sleeveless grey silk wrap, gold arm bands",
+   "colours": [
+    "pearl grey",
+    "gold",
+    "blood crimson"
+   ]
+  }
+ ],
+ "read": true
+}

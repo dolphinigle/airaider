@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "Squat shield-browed drake that plugs a tunnel mouth with its broad plated head",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-sized, wide and low; crimson ridged plates, cream underbelly, obsidian claws, a flat bony shield of a brow, tiny deep-set yellow eyes",
+  "expression": "stubborn glower",
+  "clothes": "",
+  "weapon": "broad plated battering head and thick foreclaws",
+  "colours": [
+   "crimson",
+   "cream",
+   "obsidian"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "Lair-gate guard who holds the doorway behind one huge shed dragon scale",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "curvy",
+  "look": "Warm tan skin, thick auburn braid, amber slit eyes, pointed ears, two swept-back cream dragon horns, heavy crimson-scaled tail",
+  "expression": "cool, daring stare",
+  "clothes": "Bronze scale bikini, curved bronze hip plates over a narrow crimson loincloth, tall bronze greaves, cream wraps on the forearms",
+  "weapon": "man-high crimson dragon scale shield, short bronze spear",
+  "colours": [
+   "bronze",
+   "crimson",
+   "cream"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "Egg-warden who plants himself before the nest behind a huge curved piece of dragon eggshell",
+  "member": "dragonkin",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "Dark jade scales, cream throat and huge chest, broad blunt-snouted dragon head, two thick curled dragon horns, glowing orange eyes",
+  "expression": "grim, protective scowl",
+  "clothes": "Short kilt of woven golden nest straw, wide jade leather belt, thick straw-padded wraps on forearms and shins, bare chest",
+  "weapon": "man-high curved shield of thick speckled cream eggshell",
+  "colours": [
+   "dark jade",
+   "cream",
+   "straw gold"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "Stubborn kobold doorkeeper who braces a looted iron-bound castle door against all comers",
+  "member": "kobolds",
+  "sex": "woman",
+  "people": "kobold",
+  "body": "thick",
+  "look": "Small and stout, rust-red scales, weathered square-jawed snout, stubby grey horns, one chipped fang jutting up, narrow green eyes",
+  "expression": "flat, unimpressed frown",
+  "clothes": "Dented iron-grey knight's breastplate worn like a barrel down to the knees, rope belt with a ring of big keys, brown foot wraps",
+  "weapon": "iron-bound oak castle door held as a shield",
+  "colours": [
+   "rust red",
+   "iron grey",
+   "oak brown"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "Ancient mountain dragon with granite-thick hide who closes a whole pass with its wings",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Hill-sized; craggy slate-grey scales streaked with moss, cream belly plates, cliff-like wings, two blunt stone-grey dragon horns, ember-orange eyes",
+  "expression": "ancient, immovable calm",
+  "clothes": "",
+  "weapon": "wall-like wings, massive foreclaws and stone-heavy tail",
+  "colours": [
+   "slate grey",
+   "cream",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "Hoard dragon armoured in centuries of melted coins, who never yields a step",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-sized and heavy-bellied; deep crimson scales, thick neck, broad jowled head, two gold-tipped dragon horns, bright emerald eyes",
+  "expression": "possessive, haughty glare",
+  "clothes": "A crust of fused gold coins, goblets and emeralds plating the belly, chest and shoulders like armour",
+  "weapon": "gold-crusted foreclaws, crushing bulk and fiery jaws",
+  "colours": [
+   "gold",
+   "crimson",
+   "emerald"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "who": "Low heavy drake that turns slowly and swings a boulder-sized bone tail club",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wagon-long, low-slung; knobbed ochre hide, rows of cream bone studs, dark brown legs like tree trunks, small beaked head, dull black eyes",
+  "expression": "dull, sour menace",
+  "clothes": "",
+  "weapon": "boulder-sized bone club on a muscular tail",
+  "colours": [
+   "ochre",
+   "cream",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "who": "Hall-digger who widens the dragon's caverns and swings his quarry maul at intruders",
+  "member": "dragonkin",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "musclegut",
+  "look": "Brick-red scales dulled by stone dust, wide-jawed dragon head, two short ridged dragon horns, pale round belly, tired copper eyes",
+  "expression": "weary, annoyed grimace",
+  "clothes": "Short brown leather work kilt, wide bronze belt with chisels tucked in, dusty grey wraps on hands and feet, bare chest",
+  "weapon": "long-hafted quarry maul with a bronze-banded stone head",
+  "colours": [
+   "brick red",
+   "bronze",
+   "dust grey"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "who": "Huge wingless drake, mostly jaw, whose slow bite shuts like a castle portcullis",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Elephant-sized, a third of it jaw; scarred obsidian scales, interlocking bone-white teeth, crimson gums, thick hind legs, small milky eyes",
+  "expression": "gaping, patient hunger",
+  "clothes": "",
+  "weapon": "enormous jaws with interlocking portcullis teeth",
+  "colours": [
+   "obsidian",
+   "bone white",
+   "crimson"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "who": "Dragon's executioner who brings one enormous bronze cleaver down on those refusing tribute",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "voluptuous",
+  "look": "Deep brown skin, black hair in a severe high knot, crimson slit eyes, pointed ears, two upright obsidian dragon horns, black-scaled tail",
+  "expression": "cold, heavy-lidded contempt",
+  "clothes": "Black halter tied at the neck, long crimson skirt slit to both hips, broad bronze armguards, black leather sandals",
+  "weapon": "enormous square-ended bronze executioner's cleaver, two-handed",
+  "colours": [
+   "obsidian",
+   "crimson",
+   "bronze"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "who": "Towering muscular dragon who rears upright and brings both great fists crashing down",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tower-tall on two legs; crimson scales over massive shoulders and arms, cream ridged abdomen, small folded wings, two forward-curving dragon horns",
+  "expression": "roaring fury",
+  "clothes": "Broken iron-grey siege chains hanging from thick iron cuffs around both wrists",
+  "weapon": "two gigantic clawed fists trailing broken chains",
+  "colours": [
+   "crimson",
+   "cream",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "who": "Colossal ram-horned dragon who slowly lowers his armoured head and charges castle walls flat",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Castle-high, hump-shouldered; burnished copper scales, dark green back ridge, cream throat, two colossal coiled battle-chipped dragon horns, thick skull plate",
+  "expression": "lowered, brooding glare",
+  "clothes": "",
+  "weapon": "colossal coiled horns and armoured skull",
+  "colours": [
+   "copper",
+   "cream",
+   "dark green"
+  ]
+ },
+ {
+  "id": "rogue-normal-a",
+  "who": "Tunnel cutpurse who darts from wall cracks, stabs ankles with two daggers and vanishes",
+  "member": "kobolds",
+  "sex": "man",
+  "people": "kobold",
+  "body": "lean",
+  "look": "Small and wiry, ember-orange scales, narrow sharp snout, notched ear frill, thin whip tail, quick yellow eyes",
+  "expression": "shifty sidelong squint",
+  "clothes": "Patched charcoal hood with horn holes, tan sleeveless tunic, belt hung with stolen purses, soft charcoal foot wraps",
+  "weapon": "two thin mismatched daggers",
+  "colours": [
+   "ember orange",
+   "charcoal",
+   "tan"
+  ]
+ },
+ {
+  "id": "rogue-normal-b",
+  "who": "Slim pad-footed drake that runs along cavern ceilings and drops down biting",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Panther-sized, slender and long-tailed; smooth cream skin mottled with rust, wide sticky toe pads, bulging black eyes, needle teeth",
+  "expression": "unblinking, poised stare",
+  "clothes": "",
+  "weapon": "needle-toothed bite and small hooked claws",
+  "colours": [
+   "cream",
+   "rust",
+   "black"
+  ]
+ },
+ {
+  "id": "rogue-elite-a",
+  "who": "Narrow dusk wyvern that folds its wings, dives silently and slashes with hooked wing-claws",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-sized, blade-thin; matte indigo scales, obsidian swept-back wings, two slim legs, long smooth hornless head, ember-orange slit eyes",
+  "expression": "silent, fixed focus",
+  "clothes": "",
+  "weapon": "long hooked claws at the wing joints",
+  "colours": [
+   "indigo",
+   "obsidian",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "rogue-elite-b",
+  "who": "Dragon's hoard-avenger who stalks escaped thieves and cuts them down with paired hooked knives",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "slender",
+  "look": "Pale skin, chin-length straight black hair, gold slit eyes, pointed ears, two thin backswept dragon horns, slender obsidian-scaled tail",
+  "expression": "icy, narrowed gaze",
+  "clothes": "Backless black leather leotard, crimson thigh straps with small sheaths, gold half-mask over nose and mouth, soft black boots",
+  "weapon": "pair of hooked gold-hilted knives",
+  "colours": [
+   "obsidian",
+   "gold",
+   "crimson"
+  ]
+ },
+ {
+  "id": "rogue-boss-a",
+  "who": "Notorious old kobold trap-master who bursts from hidden trapdoors, slashing with two sharpened dragon scales",
+  "member": "kobolds",
+  "sex": "man",
+  "people": "kobold",
+  "body": "lean",
+  "look": "Small, sinewy and old; dark teal scales, long scarred snout, white chin spines, one torn ear frill, piercing pale yellow eyes",
+  "expression": "cold, calculating stare",
+  "clothes": "Short ragged cloak stitched from torn crimson knights' banners, singed black leather jerkin, belt of trap springs and wire coils, bare feet",
+  "weapon": "two crimson dragon scales ground to razor edges",
+  "colours": [
+   "dark teal",
+   "crimson",
+   "black"
+  ]
+ },
+ {
+  "id": "rogue-boss-b",
+  "who": "Sleek obsidian dragon who hunts inside his own smoke, striking and slipping away",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Long as a ship, lean and serpentine; mirror-black scales, narrow wings, smoke pouring from nostrils and gills, two blade-straight dragon horns, ember-orange eyes",
+  "expression": "predatory, half-hidden stare",
+  "clothes": "",
+  "weapon": "razor foreclaws, darting fangs and choking smoke",
+  "colours": [
+   "obsidian",
+   "smoke grey",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "who": "Lair spearman who fights in steady thrusts with bronze spear and small round shield",
+  "member": "dragonkin",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "hunk",
+  "look": "Crimson scales, cream scales down throat and stomach, handsome long-snouted dragon head, two straight backswept dragon horns, steady hazel eyes",
+  "expression": "alert, disciplined focus",
+  "clothes": "Broad bronze collar, crimson loincloth on a bronze-ringed belt, bronze scale greaves, bare chest and thighs",
+  "weapon": "bronze-headed spear and small round bronze shield",
+  "colours": [
+   "crimson",
+   "bronze",
+   "cream"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "who": "Kobold foot soldier who fights with a broken knight's sword and a pot-lid shield",
+  "member": "kobolds",
+  "sex": "woman",
+  "people": "kobold",
+  "body": "athletic",
+  "look": "Small and sinewy, ochre scales with brown freckles, short scarred snout, torn left ear frill, fierce round orange eyes",
+  "expression": "gritted, battle-ready snarl",
+  "clothes": "Copper soup-pot helmet strapped under the chin, knee-length coat of stitched crimson shed scales, rope belt, bare clawed feet",
+  "weapon": "broken knight's sword and copper pot-lid shield",
+  "colours": [
+   "ochre",
+   "copper",
+   "crimson"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "who": "Undaunted duellist who meets the dragon's challengers one by one with a curved longsword",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "athletic",
+  "look": "Olive skin, long scarlet ponytail, scar across the nose, green slit eyes, pointed ears, two short curved bronze dragon horns, cream-scaled tail",
+  "expression": "level, challenging look",
+  "clothes": "Single bronze pauldron on the sword arm, tight cream chest wrap, bare midriff, scarlet skirt split at both sides, cream leg wraps",
+  "weapon": "long curved single-edged sword with a bronze guard",
+  "colours": [
+   "cream",
+   "bronze",
+   "scarlet"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "who": "Wyrmling grown to warhorse size that claws, bites and tail-whips in quick turn",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Warhorse-sized, four-legged and rangy; ember-orange scales, cream belly, gold eyes, small stubby wings, oversized paws, two short dragon horns",
+  "expression": "eager, bristling snarl",
+  "clothes": "Tight bronze training collar with a broken ring, digging into the thick neck",
+  "weapon": "foreclaws, snapping jaws and whipping tail",
+  "colours": [
+   "ember orange",
+   "gold",
+   "cream"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "who": "Dragon's unbeaten champion who sweeps, thrusts and parries with a wing-bladed bronze glaive",
+  "member": "dragonkin",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "Gleaming gold scales, regal square-jawed dragon head, four claw scars across the chest, two tall obsidian dragon horns, crimson eyes",
+  "expression": "proud, unshaken calm",
+  "clothes": "Bronze harness crossed over a bare chest, obsidian dragon-scale war kilt, crimson sash, belt hung with broken sword hilts, bronze greaves",
+  "weapon": "long bronze glaive with a dragon-wing-shaped blade",
+  "colours": [
+   "gold",
+   "obsidian",
+   "crimson"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "who": "One-eyed crimson dragon, covered in scars, who mixes fang, claw, tail and flame",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Barn-sized, rawboned; scarred crimson scales, obsidian spines, one burning yellow eye and one sealed scar, ragged wings, two chipped dragon horns",
+  "expression": "hateful one-eyed glare",
+  "clothes": "Broken steel lances and snapped shafts lodged between the back scales",
+  "weapon": "fangs, claws, spiked tail and fire breath",
+  "colours": [
+   "crimson",
+   "obsidian",
+   "steel"
+  ]
+ },
+ {
+  "id": "shooter-normal-a",
+  "who": "Kobold ledge-watcher who rattles off bolts from a small looted repeating crossbow",
+  "member": "kobolds",
+  "sex": "man",
+  "people": "kobold",
+  "body": "slender",
+  "look": "Small and thin-limbed, brick-red scales, long bony snout, two uneven little horns, large pale-green eyes, one squinting",
+  "expression": "tense, squinting concentration",
+  "clothes": "Ragged dark green scarf, tan leather vest, short patched breeches, oversized quiver of bolts bumping at the heels",
+  "weapon": "small repeating crossbow with a wooden magazine",
+  "colours": [
+   "brick red",
+   "tan",
+   "dark green"
+  ]
+ },
+ {
+  "id": "shooter-normal-b",
+  "who": "Frilled spitting drake that pelts intruders with quick gobs of burning spittle",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high on two springy legs; ember-orange scales, wide neck frill striped black and yellow, narrow tubular snout, dripping glowing spittle",
+  "expression": "hissing outrage",
+  "clothes": "",
+  "weapon": "rapid gobs of burning spittle",
+  "colours": [
+   "ember orange",
+   "black",
+   "yellow"
+  ]
+ },
+ {
+  "id": "shooter-elite-a",
+  "who": "Fire-spitter who blows quick darts of flame through a bronze ring held before her lips",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "slender",
+  "look": "Rosy brown skin, short tousled copper hair, turquoise slit eyes, pointed ears, two slim upright charcoal dragon horns, long turquoise-scaled tail",
+  "expression": "pursed lips, sharp focus",
+  "clothes": "Backless charcoal leather halter, tiny charcoal shorts, turquoise sash trailing from one hip, copper scale thigh guards, bare feet",
+  "weapon": "rapid flame darts blown through a hand-held bronze ring",
+  "colours": [
+   "charcoal",
+   "turquoise",
+   "copper"
+  ]
+ },
+ {
+  "id": "shooter-elite-b",
+  "who": "Notorious kobold pistoleer who fires six stolen flintlocks one after another without pause",
+  "member": "kobolds",
+  "sex": "woman",
+  "people": "kobold",
+  "body": "slender",
+  "look": "Small and rakish, coral-red scales, powder-blackened snout, brass ring through one nostril, spiky crest, hard blue eyes",
+  "expression": "cocky, raised brow",
+  "clothes": "Singed navy blue captain's coat with brass buttons and rolled sleeves, crossed pistol belts, cream shirt, baggy knee breeches",
+  "weapon": "six brass-fitted flintlock pistols, two drawn",
+  "colours": [
+   "navy blue",
+   "brass",
+   "coral red"
+  ]
+ },
+ {
+  "id": "shooter-boss-a",
+  "who": "Great wyvern queen who circles overhead and strafes the ground with volleys of fireballs",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wings as wide as a great hall, two taloned legs; scarlet scales, tattered obsidian wing membranes, crown-like ring of gold horns, golden eyes",
+  "expression": "imperious, shrieking wrath",
+  "clothes": "",
+  "weapon": "volleys of fireballs from her jaws",
+  "colours": [
+   "scarlet",
+   "gold",
+   "obsidian"
+  ]
+ },
+ {
+  "id": "shooter-boss-b",
+  "who": "Famed bowman who hunts dragonslayers, sending arrow after arrow from a man-high bronze bow",
+  "member": "dragonkin",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "lean",
+  "look": "Forest-green scales, narrow hawkish dragon head, long corded arms, two backswept obsidian dragon horns, pale scar over the brow, bright yellow eyes",
+  "expression": "merciless, measuring stare",
+  "clothes": "Dark green hunting kilt, obsidian leather sash pinned with rows of slayers' medals, bronze bracer, hip quiver, bare chest",
+  "weapon": "man-high bronze bow with long black-fletched arrows",
+  "colours": [
+   "forest green",
+   "bronze",
+   "obsidian"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "Drake-feeder who strides up hurling the heavy cleavers she uses to joint oxen",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "athletic",
+  "look": "Sun-browned skin, cropped sandy hair, freckled strong shoulders, copper slit eyes, pointed ears, two stubby ridged dragon horns, oxblood-scaled tail",
+  "expression": "fierce, shouting effort",
+  "clothes": "Oxblood leather butcher's apron over a cream chest wrap and short cream breeches, broad belt hung with cleavers, sturdy brown boots",
+  "weapon": "heavy square iron meat cleavers, thrown overarm",
+  "colours": [
+   "oxblood",
+   "cream",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "Kobold hearth-stoker who grabs red-hot coals from her bucket and pelts everyone near",
+  "member": "kobolds",
+  "sex": "woman",
+  "people": "kobold",
+  "body": "thick",
+  "look": "Small and round-hipped, clay-brown scales smudged with soot, wrinkled broad snout, singed ear frills, watery orange eyes",
+  "expression": "cross, puffing scowl",
+  "clothes": "Huge scorched leather mittens, sooty black leather apron over a clay-coloured smock, black kerchief knotted between the horns",
+  "weapon": "iron bucket of red-hot coals, thrown by hand",
+  "colours": [
+   "soot black",
+   "ember orange",
+   "clay"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "Bristling quill-drake that cracks its tail and flings arm-long spines at its prey",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bull-sized, high-backed; chestnut scales, dense rows of arm-long spines banded cream and crimson, thick lashing tail, blunt snout, small red eyes",
+  "expression": "prickly, teeth-bared warning",
+  "clothes": "",
+  "weapon": "arm-long banded spines flung from the tail",
+  "colours": [
+   "cream",
+   "chestnut",
+   "crimson"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "Temple athlete who spins and hurls heavy razor-edged bronze sun discs",
+  "member": "dragonkin",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "hunk",
+  "look": "Polished gold scales, sculpted oiled muscles, sleek short-snouted dragon head, two small curled cream dragon horns, sky-blue eyes",
+  "expression": "confident, focused poise",
+  "clothes": "Gold armbands on both biceps, short cream loincloth with a sky-blue sash, laced leather sandals, otherwise bare",
+  "weapon": "heavy razor-edged bronze sun discs",
+  "colours": [
+   "gold",
+   "cream",
+   "sky blue"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "Long-armed cliff dragon who tears out boulders with both foreclaws and flings them down",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tower-sized, ape-like stance; chipped sandstone scales banded with rust, hugely long forelimbs, obsidian claws, short wings, two broken-tipped dragon horns",
+  "expression": "bellowing, territorial rage",
+  "clothes": "",
+  "weapon": "huge boulders gripped in long foreclaws",
+  "colours": [
+   "sandstone",
+   "rust",
+   "obsidian"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "Mighty harpooner who guards her dragon's sky and hurls chained harpoons that drag foes",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "thick",
+  "look": "Dark umber skin, silver-white hair shaved at one side, storm-blue slit eyes, pointed ears, two heavy down-curved dragon horns, blue-scaled tail",
+  "expression": "hard, commanding glare",
+  "clothes": "Storm-blue wyvern-leather corset, black leather shorts, bronze chain wrapped around the hips, one bronze shoulder guard, black knee boots",
+  "weapon": "heavy barbed bronze harpoon on a long chain",
+  "colours": [
+   "storm blue",
+   "bronze",
+   "obsidian"
+  ]
+ },
+ {
+  "id": "alchemist-normal-a",
+  "who": "Kobold venom-milker who lobs clay jars of drake venom collected from the pens",
+  "member": "kobolds",
+  "sex": "man",
+  "people": "kobold",
+  "body": "lean",
+  "look": "Small and stooped, olive scales with pale splash marks, long drooping snout, bite-scarred fingers, jaundiced yellow eyes",
+  "expression": "nervous, twitchy wince",
+  "clothes": "Round leather goggles pushed onto the brow, stained sickly-yellow smock, bandolier of stoppered clay jars, thick leather gloves",
+  "weapon": "clay jars of drake venom",
+  "colours": [
+   "olive",
+   "sickly yellow",
+   "clay"
+  ]
+ },
+ {
+  "id": "alchemist-normal-b",
+  "who": "Squat wingless drake that lobs sticky bile from its chin pouch, bursting into choking fumes",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pony-sized, bow-legged and lumpy; mustard scales, plum-blotched back, huge sagging pelican-like chin pouch sloshing with bile, wide underbite, tiny white eyes",
+  "expression": "queasy, bulging glower",
+  "clothes": "",
+  "weapon": "sticky globs of fuming bile from its chin pouch",
+  "colours": [
+   "mustard",
+   "plum",
+   "cream"
+  ]
+ },
+ {
+  "id": "alchemist-elite-a",
+  "who": "Soot-faced kobold powder-maker who tosses sulphur bombs brewed from the dragon's own dung",
+  "member": "kobolds",
+  "sex": "woman",
+  "people": "kobold",
+  "body": "athletic",
+  "look": "Small and wiry-strong, crimson scales, soot-black face with clean goggle rings, burnt-off crest, wide sulphur-yellow eyes",
+  "expression": "wild, toothy grin",
+  "clothes": "Singed wide-brimmed charcoal leather hat, harness hung with round bombs, scorched yellow shirt with cut sleeves, charcoal breeches",
+  "weapon": "round clay sulphur bombs with sparking fuses",
+  "colours": [
+   "sulphur yellow",
+   "charcoal",
+   "crimson"
+  ]
+ },
+ {
+  "id": "alchemist-elite-b",
+  "who": "Armour-stripper who dissolves knights' plate for his dragon's meals with flasks of acid",
+  "member": "dragonkin",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "slender",
+  "look": "Smooth obsidian scales, acid-green streaks along the neck, fine tapering dragon head, two thin spiralled dragon horns, pale green eyes",
+  "expression": "clinical, fussy disdain",
+  "clothes": "Open black leather coat over a bare toned chest, long green-stained gloves, small bronze spectacles, tight dark trousers, brass-buckled belt",
+  "weapon": "brass-capped glass flasks of green acid",
+  "colours": [
+   "acid green",
+   "obsidian",
+   "brass"
+  ]
+ },
+ {
+  "id": "alchemist-boss-a",
+  "who": "Ancient marsh dragon whose dripping jaws breathe rolling clouds of green poison",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Barge-long and sagging; wet deep green scales draped in waterweed, cream throat, webbed claws, two mossy dragon horns, poison-yellow eyes",
+  "expression": "drooling, sleepy malice",
+  "clothes": "",
+  "weapon": "rolling poison breath and dripping fangs",
+  "colours": [
+   "deep green",
+   "cream",
+   "poison yellow"
+  ]
+ },
+ {
+  "id": "alchemist-boss-b",
+  "who": "Dragon's cupbearer, poisoner of three kings, who flings venomed wine from a great goblet",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "voluptuous",
+  "look": "Light olive skin, glossy dark plum curls, violet slit eyes, wine-dark lips, pointed ears, two gold-ringed dragon horns, wine-red tail",
+  "expression": "slow, poisonous smile",
+  "clothes": "Clinging wine-red silk gown with a deep neckline and high slit, gold chains across the hips, violet sash, gold sandals",
+  "weapon": "great gold goblet of glowing violet wine",
+  "colours": [
+   "wine red",
+   "gold",
+   "violet"
+  ]
+ },
+ {
+  "id": "artillerist-normal-a",
+  "who": "Pot-bellied bellows drake that swells its throat and breathes fire across the whole line",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cow-sized, squat on bowed legs; brick-red scales, round cream belly, huge stretched throat sac glowing ember orange, smoke-stained nostrils",
+  "expression": "bulging, straining glare",
+  "clothes": "",
+  "weapon": "wide sheet of fire breath",
+  "colours": [
+   "brick red",
+   "ember orange",
+   "cream"
+  ]
+ },
+ {
+  "id": "artillerist-normal-b",
+  "who": "Kobold vent-sweeper who pumps giant forge bellows, blasting burning ash over everyone",
+  "member": "kobolds",
+  "sex": "man",
+  "people": "kobold",
+  "body": "musclegut",
+  "look": "Small and barrel-bellied, ash-grey scales, thick forearms, squashed snout with bristly grey chin spines, red-rimmed orange eyes",
+  "expression": "grumpy, clenched jaw",
+  "clothes": "Soot-caked neckerchief, wide leather braces over a bare belly, patched brown trousers, bundle of chimney brushes strapped on the back",
+  "weapon": "giant leather forge bellows spewing burning ash",
+  "colours": [
+   "ash grey",
+   "ember orange",
+   "leather brown"
+  ]
+ },
+ {
+  "id": "artillerist-elite-a",
+  "who": "Crater lava-bearer who swings a giant obsidian ladle, slinging molten rock over the whole squad",
+  "member": "dragonkin",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "Pewter-grey scales, cream throat, heavy-browed dragon head, burn-scarred shoulders, massive arms, two thick forward-swept dragon horns, bright orange eyes",
+  "expression": "straining, bared fangs",
+  "clothes": "Wine-red cloth tied low around the hips, thick quilted wine-red mitts to the elbows, heavy stone-soled sandals, bare chest and thighs",
+  "weapon": "giant long-handled obsidian ladle brimming with lava",
+  "colours": [
+   "pewter grey",
+   "wine red",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "artillerist-elite-b",
+  "who": "Long-necked hot-spring drake that spouts scalding water and steam over the entire squad",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall as a house, swan-necked, wide-bodied; turquoise scales crusted with chalk-white minerals, rust-stained belly, steaming nostrils, round pale eyes",
+  "expression": "lofty, irritated stare",
+  "clothes": "",
+  "weapon": "scalding water jet and bursts of steam",
+  "colours": [
+   "turquoise",
+   "chalk white",
+   "rust"
+  ]
+ },
+ {
+  "id": "artillerist-boss-a",
+  "who": "Volcano dragon with a molten throat who sweeps the battlefield with streams of lava",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Hill-sized, broad and jagged; cracked basalt-black scales veined with orange lava, molten glowing throat, crimson wing membranes, two craggy smoking dragon horns",
+  "expression": "seething, open-jawed wrath",
+  "clothes": "",
+  "weapon": "streams of lava from its molten throat",
+  "colours": [
+   "basalt black",
+   "ember orange",
+   "crimson"
+  ]
+ },
+ {
+  "id": "artillerist-boss-b",
+  "who": "Legendary kobold gunner whose stolen dragon-mouthed bombard has broken two castles",
+  "member": "kobolds",
+  "sex": "woman",
+  "people": "kobold",
+  "body": "thick",
+  "look": "Small and broad-shouldered, powder-blue scales, weathered snout with a burn scar, heavy grey brow ridges, one brass-capped horn, steely eyes",
+  "expression": "stern, squinting pride",
+  "clothes": "Crimson gunner's bandana, brass earplugs on a cord, crimson waistcoat covered in medals, rolled cream sleeves, stout black boots",
+  "weapon": "huge brass dragon-mouthed bombard and smoking linstock",
+  "colours": [
+   "brass",
+   "powder blue",
+   "crimson"
+  ]
+ },
+ {
+  "id": "hexer-normal-a",
+  "who": "Spiteful kobold tally-clerk who scratches names on slate, making their owners' limbs heavy.",
+  "member": "kobolds",
+  "sex": "man",
+  "people": "kobold",
+  "body": "slender",
+  "look": "Small, stooped, copper-scaled adult kobold; pinched weathered face, long thin snout, short back-swept horns, narrow yellow eyes, ink-black fingertips",
+  "expression": "sour, accusing squint",
+  "clothes": "Crooked brass spectacles, ink-stained black judge's robe cut down and ragged at the hem, limp cream lace collar",
+  "weapon": "Framed slate and a sharp copper stylus",
+  "colours": [
+   "ink black",
+   "cream",
+   "copper"
+  ]
+ },
+ {
+  "id": "hexer-normal-b",
+  "who": "Low creeping drake whose huge ringed eyes slow anyone who meets their stare",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Goat-sized, belly-low drake; pebbled dusty violet scales, splayed toes, obsidian ridges framing two enormous eyes ringed in gold bands",
+  "expression": "fixed, unblinking stare",
+  "clothes": "",
+  "weapon": "huge gold-ringed eyes and small needle teeth",
+  "colours": [
+   "dusty violet",
+   "gold",
+   "obsidian"
+  ]
+ },
+ {
+  "id": "hexer-elite-a",
+  "who": "Temple binder who whirls a gold prayer chain, its ghostly plum links dragging down foes' limbs",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "curvy",
+  "look": "Deep brown skin, full plum lips, heavy-lidded gold eyes, waist-length black braids, pointed ears, two gold-ringed obsidian dragon horns, thick black-scaled tail",
+  "expression": "solemn, merciless stare",
+  "clothes": "Obsidian-scaled bikini under sheer black veils hanging from hips and arms, wide gold throat collar, plum silk sash, bare feet",
+  "weapon": "long claw-weighted gold chain trailing glowing plum ghost-links",
+  "colours": [
+   "obsidian",
+   "gold",
+   "plum"
+  ]
+ },
+ {
+  "id": "hexer-elite-b",
+  "who": "Pale wyvern whose eye-patterned wings beat out a grey haze that numbs limbs.",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-sized ash grey wyvern; cream fur-like ruff, feathery brow crests, broad soft-edged wings marked with four dull rose eyespots",
+  "expression": "blank, eerie calm",
+  "clothes": "",
+  "weapon": "Haze-shedding wings and hooked hind talons",
+  "colours": [
+   "ash grey",
+   "cream",
+   "dull rose"
+  ]
+ },
+ {
+  "id": "hexer-boss-a",
+  "who": "Drowsing ancient dragon whose violet breath sinks whole companies into heavy, leaden sleep.",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Hill-sized, long-bodied dragon; dusty midnight blue scales, silver whiskers and chin spines, cobwebs strung between drooping dragon horns, half-shut violet eyes",
+  "expression": "drowsy, ancient menace",
+  "clothes": "",
+  "weapon": "Rolling violet sleep-breath and slow, massive claws",
+  "colours": [
+   "deep violet",
+   "silver",
+   "midnight blue"
+  ]
+ },
+ {
+  "id": "hexer-boss-b",
+  "who": "Hoard-priest who curses stolen gold until every coin weighs on thieves like an anvil.",
+  "member": "dragonkin",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "mature",
+  "look": "Tall, broad-chested; heavy dragon's head, blackened green scales with gilded edges, long beard of chin spines, curling dragon horns, crimson eyes",
+  "expression": "cold, judging glare",
+  "clothes": "Heavy mantle strung with hundreds of gold coins over a bare scaled chest, long blackened green skirt, crimson sash",
+  "weapon": "Gold balance scales glowing with crimson curse-light",
+  "colours": [
+   "gold",
+   "blackened green",
+   "crimson"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "Novice scale-mage who whirls glowing shed dragon scales into a cutting storm around the squad",
+  "member": "dragonkin",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "lean",
+  "look": "Grown, wiry and long-necked; narrow dragon head, emerald scales, white throat, short straight dragon horns, wide crimson eyes, nicked cheeks",
+  "expression": "tense, fierce concentration",
+  "clothes": "Short white sleeveless jacket hanging open and full of cuts, low emerald sash, loose white knee-length trousers, bare clawed feet",
+  "weapon": "whirling storm of glowing, razor-edged crimson dragon scales",
+  "colours": [
+   "emerald",
+   "crimson",
+   "white"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "Broad fire lizard whose glowing back vents pulse out magic rings of heat.",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-wide, flat-bodied lizard; charred charcoal scales, stubby legs, blunt crimson-lipped head, two rows of glowing yellow vents along its back",
+  "expression": "sullen, smouldering glower",
+  "clothes": "",
+  "weapon": "Heat rings from its glowing back vents",
+  "colours": [
+   "charcoal",
+   "flame yellow",
+   "crimson"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "Kobold vent-witch who raps the ground with her staff and wakes geysers of flame.",
+  "member": "kobolds",
+  "sex": "woman",
+  "people": "kobold",
+  "body": "slender",
+  "look": "Small, terracotta-scaled adult kobold; sharp lined face, one snapped horn, bright yellow eyes, burn-speckled snout, frizzled crest of black spines",
+  "expression": "shrill, wild-eyed shout",
+  "clothes": "Patchwork shawl of terracotta and yellow scraps pinned over a dark wrapped dress, necklace of cooled lava beads, singed foot wraps",
+  "weapon": "Knobbed obsidian-tipped walking staff",
+  "colours": [
+   "terracotta",
+   "obsidian",
+   "flame yellow"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "White-crested frost wyvern whose wingbeats whip a cutting blizzard over the whole squad.",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Large lean wyvern; ice blue scales furred with rime, tall white feathered crest, obsidian talons and beak-like snout, icicles fringing both wings",
+  "expression": "piercing, icy screech",
+  "clothes": "",
+  "weapon": "Blizzard-beating wings and black talons",
+  "colours": [
+   "ice blue",
+   "white",
+   "obsidian"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "Vast storm dragon who gathers thunderheads between his wings and rains down lightning.",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Immense, deep-chested dragon; storm blue scales crawling with sparks, obsidian wings spread like clouds, jagged dragon horns, blazing white eyes",
+  "expression": "towering, thunderous wrath",
+  "clothes": "",
+  "weapon": "Lightning called from thunderclouds between his wings",
+  "colours": [
+   "storm blue",
+   "obsidian",
+   "electric white"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "Radiant sun dragon whose ring of blazing horns flares and scorches all before her.",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Colossal, swan-necked dragon; mirror-polished gold scales, cream belly, a full ring of blazing horns circling her head like sunrays",
+  "expression": "serene, merciless majesty",
+  "clothes": "",
+  "weapon": "Scorching flare from her ring of horns",
+  "colours": [
+   "gold",
+   "cream",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "who": "Kobold lens-mage who gathers firelight through a looted crystal lens into one bolt.",
+  "member": "kobolds",
+  "sex": "man",
+  "people": "kobold",
+  "body": "lean",
+  "look": "Small, teal-scaled adult kobold; bony angular face, one eye squeezed shut, the other orange, notched ear-frills, drooping whisker-like barbels",
+  "expression": "one-eyed aiming squint",
+  "clothes": "Hat made from a brass telescope tube, belt of spare lenses, short brown tunic, small oil lamp hung at the chest",
+  "weapon": "Large brass-rimmed crystal lens on a handle",
+  "colours": [
+   "teal",
+   "brass",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "who": "Fang-keeper who aims a sword-long dragon tooth and fires one great bolt of blue dragonfire",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "curvy",
+  "look": "Fair freckled skin, round-cheeked adult face, sapphire slit eyes, long wavy black hair, pointed ears, two ivory dragon horns, sapphire-scaled tail",
+  "expression": "intent, burning gaze",
+  "clothes": "Sapphire silk bandeau, necklace of ivory dragon teeth, low black wrap skirt open over one leg, black elbow gloves, bare feet",
+  "weapon": "sword-long ivory dragon fang, its tip blazing blue",
+  "colours": [
+   "sapphire blue",
+   "ivory",
+   "black"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "who": "Stag-sized drake whose crystal brow-horn slowly charges and fires one piercing red beam.",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Slender, long-legged, stag-sized drake; obsidian scales, pale grey throat, ruby crystals sprouting along its spine, one long glowing crystal brow-horn",
+  "expression": "still, deadly focus",
+  "clothes": "",
+  "weapon": "Red beam from its crystal brow-horn",
+  "colours": [
+   "obsidian",
+   "ruby red",
+   "pale grey"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "who": "Peak-dwelling storm priest who catches lightning on a bronze rod and hurls it back.",
+  "member": "dragonkin",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "hunk",
+  "look": "Tall, chiselled; sleek dragon's head, cobalt scales, cream chest plates, windswept white mane, swept-back dragon horns, branching pale lightning scar across chest",
+  "expression": "defiant, bared-fang roar",
+  "clothes": "Coiled copper wire armlets and anklets, short cobalt blue waistcloth blown sideways, copper-studded belt, bare chest and feet",
+  "weapon": "Long bronze rod crackling with caught lightning",
+  "colours": [
+   "cobalt blue",
+   "copper",
+   "cream"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "who": "Pale needle-snouted dragon who breathes one thin blinding ray that cuts through towers.",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Huge, slim, smooth-bodied dragon; seamless ivory scales, long needle-thin snout, white gold wing membranes, straight dragon horns, small scarlet eyes",
+  "expression": "detached, surgical coldness",
+  "clothes": "",
+  "weapon": "Thin blinding ray from its needle snout",
+  "colours": [
+   "ivory",
+   "white gold",
+   "scarlet"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "who": "High priestess who speaks one word in dragon-tongue and strikes with a golden thunderbolt.",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "voluptuous",
+  "look": "Tall, golden-olive skin, regal high-cheeked face, crimson lips, molten gold eyes, floor-length cream-white hair, ivory dragon horns, heavy gold-scaled tail",
+  "expression": "imperious, commanding stare",
+  "clothes": "Gold crown joining her horns, plunging cream gown slit to the hip, long train of gold scales, crimson jewelled belt",
+  "weapon": "Golden thunderbolt leaping from her raised hand",
+  "colours": [
+   "cream",
+   "gold",
+   "crimson"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-a",
+  "who": "Temple sword-dancer who kindles her sabre with a breath and whirls into the front.",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "athletic",
+  "look": "Bronzed skin, sharp jaw, kohl-lined green eyes, long black ponytail whipping behind, slim crimson dragon horns, whip-thin crimson tail",
+  "expression": "fierce sidelong glare",
+  "clothes": "Gold coin bra, layered crimson hip scarves over short crimson trunks, jingling gold anklets, bare midriff and feet",
+  "weapon": "Curved sabre wreathed in yellow flame",
+  "colours": [
+   "crimson",
+   "gold",
+   "flame yellow"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-b",
+  "who": "Lunging two-legged drake whose sickle foreclaws kindle into long blades of fire.",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high, two-legged running drake; sleek rust scales striped obsidian, long stiff tail, narrow toothy head, one great sickle claw per foreleg",
+  "expression": "hungry, open-jawed snarl",
+  "clothes": "",
+  "weapon": "Sickle foreclaws burning as long fire blades",
+  "colours": [
+   "rust",
+   "obsidian",
+   "flame yellow"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-a",
+  "who": "Fierce kobold who swings a stolen enchanted frost longsword twice his own height.",
+  "member": "kobolds",
+  "sex": "man",
+  "people": "kobold",
+  "body": "lean",
+  "look": "Small, clay red, stringy-muscled adult kobold; scarred blunt snout, chipped front fang, frost-whitened brows, pale blue eyes, thick stubby horns",
+  "expression": "straining, gritted-teeth fury",
+  "clothes": "Cap made from a fur-trimmed glove with its fingers sticking up, frosted scrap mail shirt, thick wool hand wraps",
+  "weapon": "Oversized human longsword coated in glowing frost",
+  "colours": [
+   "ice blue",
+   "clay red",
+   "steel"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-b",
+  "who": "Lava-bather who draws molten rock over his forearm and hardens it into a sword.",
+  "member": "dragonkin",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "Hulking; broad blunt dragon's head, craggy basalt black scales split by glowing magma streaks, thick stubby dragon horns, ember orange eyes",
+  "expression": "heavy, smouldering scowl",
+  "clothes": "Deep red loincloth studded with basalt, wide stone-buckled belt, bare chest and legs dripping with cooling lava",
+  "weapon": "Black stone sword with molten edges, sheathing his forearm",
+  "colours": [
+   "basalt black",
+   "ember orange",
+   "deep red"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-a",
+  "who": "Muscular black dragon who stands upright and breathes flame along a colossal ancient sword.",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tower-tall, upright, massively muscled dragon; glossy obsidian scales, scarlet wing membranes, bull-thick neck, forward-curving dragon horns, burning scarlet eyes",
+  "expression": "proud, battle-ready snarl",
+  "clothes": "Broad bronze sword-belt slung across the hips, one giant dented bronze shoulder plate strapped over the chest",
+  "weapon": "Colossal ancient bronze sword sheathed in flame",
+  "colours": [
+   "obsidian",
+   "bronze",
+   "scarlet"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "who": "Dragon's chosen heir who fights with twin conjured blades, one lightning and one flame.",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "slender",
+  "look": "Porcelain skin, fine-boned adult face, one blue eye and one red, chin-length silver hair, white dragon horns, long white-scaled tail",
+  "expression": "haughty, unflinching calm",
+  "clothes": "Fitted white scale bodice, bare midriff, low white hip skirt, flowing split cape half electric blue and half crimson, thigh boots",
+  "weapon": "Twin conjured blades, blue lightning and crimson flame",
+  "colours": [
+   "white",
+   "electric blue",
+   "crimson"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "Busy kobold scale-polisher who rubs glowing wax on comrades, turning blades aside.",
+  "member": "kobolds",
+  "sex": "woman",
+  "people": "kobold",
+  "body": "slender",
+  "look": "Small, peach-scaled adult kobold buffed to a high shine; crow's-footed hazel eyes, pointed snout, tiny nub horns, wax-smeared cheeks",
+  "expression": "brisk, fussy frown",
+  "clothes": "Sage green headscarf knotted behind the horns, long wax-spotted apron over a cream shift, polishing rags tucked in the belt",
+  "weapon": "Tin of glowing gold wax and polishing rag",
+  "colours": [
+   "peach",
+   "gold",
+   "sage green"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "Temple bell-ringer whose bronze handbell steadies the brood and knits their small wounds.",
+  "member": "dragonkin",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "slender",
+  "look": "Graceful, long-limbed; slim dragon's head, pale cream scales, crimson-freckled cheeks, thin ribbed dragon horns, soft brown eyes",
+  "expression": "quiet, steady composure",
+  "clothes": "Open cream vestment baring the chest and stomach, crimson sash, loose cream trousers, small bronze bells at the wrists",
+  "weapon": "Large bronze handbell ringing with soft light",
+  "colours": [
+   "cream",
+   "crimson",
+   "bronze"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "Gentle-moving lantern drake whose glowing throat bathes the brood in mending warmth.",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Pony-sized, long-necked drake; dark bronze scales, pearl belly, translucent amber throat glowing like a paper lantern, trailing fin-like whiskers, large luminous eyes",
+  "expression": "watchful, tender stillness",
+  "clothes": "",
+  "weapon": "Mending throat-glow and a sweeping finned tail",
+  "colours": [
+   "amber",
+   "pearl",
+   "dark bronze"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "Egg-singer whose lullaby wraps each ally in an eggshell-shaped shield of light.",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "voluptuous",
+  "look": "Fair freckled skin, full soft mature face, rose-pink eyes, loose rose gold curls, pearl-white dragon horns, plump cream-scaled tail",
+  "expression": "hushed, protective gaze",
+  "clothes": "Bra plated with polished cream eggshell, draped pearl chains across a bare waist, long cream skirt slit up one side",
+  "weapon": "Lullaby and a glowing eggshell cupped in hand",
+  "colours": [
+   "cream",
+   "pearl",
+   "rose gold"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "Ancient brood-mother dragon who shelters her servants under vast wings and breathes wounds closed.",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Enormous, broad-bellied dragon; worn crimson scales, cream underside, vast rose-tinted wings curved like tents, drooping dragon horns, deep-creased eyes",
+  "expression": "stern, motherly warning",
+  "clothes": "Garlands of old cream eggshell pieces strung along both horns",
+  "weapon": "Healing rose breath, sheltering wings, huge foreclaws",
+  "colours": [
+   "cream",
+   "crimson",
+   "rose"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "Heart-fire keeper who shares his dragon's living flame, making every servant near him mightier.",
+  "member": "dragonkin",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "mature",
+  "look": "Tall, thick-chested; noble dragon's head, deep crimson scales faded white at the muzzle, long white mane, tall ridged dragon horns, white-gold eyes",
+  "expression": "grave, fatherly resolve",
+  "clothes": "Large flame-filled bronze amulet on a bare chest, open floor-length crimson robe edged in white, bronze belt, white loincloth",
+  "weapon": "Living white flame streaming from amulet to palms",
+  "colours": [
+   "crimson",
+   "white",
+   "bronze"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "Kobold brand-shaman who points a glowing iron and burns curse-marks through the air.",
+  "member": "kobolds",
+  "sex": "woman",
+  "people": "kobold",
+  "body": "athletic",
+  "look": "Small, wiry, maroon-scaled adult kobold; hard hatchet face, orange eyes, bone ring through the snout, brand marks down both arms",
+  "expression": "hissing, narrow-eyed threat",
+  "clothes": "Singed hide poncho painted with bone-white signs, belted at the waist, long necklace of dragon claw clippings, hide leg wraps",
+  "weapon": "Long branding iron with a glowing curse-mark",
+  "colours": [
+   "maroon",
+   "ember orange",
+   "bone"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "Ash-shaman who blows grey handprints onto foes that later burst into flame.",
+  "member": "dragonkin",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bear",
+  "look": "Big, heavy-bellied; wide dragon's head, umber scales covered in grey ash handprints, shaggy dark mane down the chest, blunt dragon horns, orange eyes",
+  "expression": "brooding, hollow stare",
+  "clothes": "Hide loincloth hung with small bones, thick cord necklace of ash pouches, grey body paint, bare feet",
+  "weapon": "Palmful of glowing ash blown from his hand",
+  "colours": [
+   "ash grey",
+   "ember orange",
+   "umber"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "Rune-scaled drake whose glowing sigils crawl off its hide and burn into enemies.",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bull-sized, sinuous six-horned drake; dull obsidian scales, each flank crowded with crimson and violet sigils that peel off and float",
+  "expression": "sinister, knowing leer",
+  "clothes": "",
+  "weapon": "Floating burning sigils and long curved fangs",
+  "colours": [
+   "obsidian",
+   "crimson",
+   "violet"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "Withered kobold doll-burner who sets shed-skin dolls alight so his victims smoulder.",
+  "member": "kobolds",
+  "sex": "man",
+  "people": "kobold",
+  "body": "slender",
+  "look": "Small, shrivelled, elderly kobold; moss green scales flaking at the edges, sunken cheeks, milky left eye, long crooked horns, few teeth",
+  "expression": "gloating, crooked sneer",
+  "clothes": "Trailing hooded cloak of papery parchment-coloured shed skins, moss green waist wrap, a dozen little dolls dangling on strings",
+  "weapon": "Burning shed-skin doll and a lit taper",
+  "colours": [
+   "parchment",
+   "moss green",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "Gaunt cursed dragon whose violet fire clings to the marked and will not die.",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Gigantic, starved-thin dragon; faded charcoal scales tight over ribs, tattered wings, bone-pale dragon horns, violet fire licking from eyes and spine",
+  "expression": "tormented, hateful snarl",
+  "clothes": "",
+  "weapon": "Clinging violet fire and long bony claws",
+  "colours": [
+   "charcoal",
+   "violet",
+   "bone"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "Smoke oracle who shapes foes' likenesses in dragon-smoke and brands them with burning doom.",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "curvy",
+  "look": "Dark umber skin, sculpted cheekbones, gold-painted lips, long smoke grey hair drifting upward, spiralled obsidian dragon horns, slender black tail",
+  "expression": "distant, prophetic calm",
+  "clothes": "Draped black silk tied at one shoulder and open along the hip, gold blindfold, coiled bronze serpent armlets, bare feet",
+  "weapon": "Smoke figures from a hanging gold censer",
+  "colours": [
+   "smoke grey",
+   "gold",
+   "obsidian"
+  ]
+ },
+ {
+  "id": "paladin-normal-a",
+  "who": "Kobold egg-warmer who blocks blows with a giant copper warming pan, its glowing embers healing allies",
+  "member": "kobolds",
+  "sex": "man",
+  "people": "kobold",
+  "body": "bear",
+  "look": "Small, stout and thick-armed; chocolate-brown scales, broad weathered snout, bushy cream brow spines, short blunt horns, warm amber eyes",
+  "expression": "gruff, steadfast frown",
+  "clothes": "Thick quilted straw-yellow nest blanket belted as a tunic, padded brown mitts, straw-stuffed cloth cap with horn holes, foot wraps",
+  "weapon": "giant long-handled copper warming pan full of glowing embers",
+  "colours": [
+   "copper",
+   "straw yellow",
+   "chocolate brown"
+  ]
+ },
+ {
+  "id": "paladin-normal-b",
+  "who": "Blessed temple drake with gilded horns that stands firm and roars allies back to strength.",
+  "member": "drakes and wyverns",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Sturdy, warhorse-sized, four-legged drake; clean white scales, thick arched neck, two gilded ram-like horns, gold eyes, lion-like tufted tail",
+  "expression": "noble, full-throated roar",
+  "clothes": "Engraved bronze barding over chest, back and brow, long white prayer ribbons tied to the horns and tail",
+  "weapon": "Gilded horns, heavy forefeet, glowing healing roar",
+  "colours": [
+   "gold",
+   "bronze",
+   "white"
+  ]
+ },
+ {
+  "id": "paladin-elite-a",
+  "who": "Banner knight whose lance-mounted standard glows, healing all who fight beneath it.",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "thick",
+  "look": "Rich brown skin, strong broad face, dark crimson eyes, cropped black curls, gold-tipped obsidian dragon horns, powerful black-scaled tail",
+  "expression": "bold, rallying shout",
+  "clothes": "Obsidian-trimmed bronze breastplate and pauldrons, short scale battle skirt, bare thick thighs, bronze knee boots, long crimson cape",
+  "weapon": "Long lance flying a glowing crimson-gold standard",
+  "colours": [
+   "crimson",
+   "gold",
+   "obsidian"
+  ]
+ },
+ {
+  "id": "paladin-elite-b",
+  "who": "Kobold zealot who braces a dragon's broken horn as a tower shield and blows healing notes through it",
+  "member": "kobolds",
+  "sex": "man",
+  "people": "kobold",
+  "body": "musclegut",
+  "look": "Small, barrel-chested; lavender-grey scales, puffed heavy jowls, broad flat snout, bulging yellow eyes, thick arms, one cracked horn",
+  "expression": "puffed-cheeked, zealous glare",
+  "clothes": "Saffron cloth wrapped over one shoulder and belted with rope, saffron headband, bracers cut from obsidian dragon scales, bare feet",
+  "weapon": "huge hollow obsidian dragon horn, taller than himself",
+  "colours": [
+   "obsidian",
+   "saffron",
+   "lavender grey"
+  ]
+ },
+ {
+  "id": "paladin-boss-a",
+  "who": "Ancient wingless earth dragon who shields the brood with its bulk while its glowing heartbeat heals them",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Hill-long, low and wingless; loam-brown scales, amethyst crystals along the back, two matching amethyst dragon horns, soft green heart-glow through translucent chest plates",
+  "expression": "solemn, unyielding watchfulness",
+  "clothes": "",
+  "weapon": "broad digging foreclaws, crystal-ridged tail and glowing healing heartbeat",
+  "colours": [
+   "loam brown",
+   "amethyst",
+   "soft green"
+  ]
+ },
+ {
+  "id": "paladin-boss-b",
+  "who": "Armoured silver temple dragon who fights upright, each blow of his great mace healing his line",
+  "member": "dragons",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tower-tall, upright, broad-chested dragon; bright silver scales, thick muscular arms, white spined crest, folded white wings, two upswept dragon horns, pale blue eyes",
+  "expression": "stern, righteous challenge",
+  "clothes": "Ancient engraved bronze breastplate, bronze plates down both forearms and thighs, long white temple cloth hanging from a bronze belt",
+  "weapon": "colossal bronze mace with a white-glowing sunburst head",
+  "colours": [
+   "silver",
+   "bronze",
+   "white"
+  ]
+ },
+ {
+  "id": "animal-master-normal-a",
+  "who": "Kobold lizard-walker dragged along by four leashed fire lizards that she sets on intruders.",
+  "member": "kobolds",
+  "sex": "woman",
+  "people": "kobold",
+  "body": "athletic",
+  "look": "Small, tan-scaled adult kobold; weather-beaten face, bitten ear-frill, wide-set green eyes, dark spotted snout, strong wiry legs",
+  "expression": "harried, teeth-clenched yell",
+  "clothes": "Forest green jerkin with thick chewed leather sleeves, bulging treat pouch, tin whistle on a cord, patched knee breeches",
+  "weapon": "Four leashed, snapping ember orange fire lizards",
+  "colours": [
+   "ember orange",
+   "tan",
+   "forest green"
+  ]
+ },
+ {
+  "id": "animal-master-normal-b",
+  "who": "Wyvern-falconer who casts a hawk-sized wyvern from his gloved arm at enemy faces.",
+  "member": "dragonkin",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "slender",
+  "look": "Tall, elegant; hawkish dragon's head with a hooked snout, russet scales barred in cream, obsidian dragon horns, keen yellow eyes",
+  "expression": "sharp, hunting focus",
+  "clothes": "Shoulder-long obsidian leather falconer's glove, open russet vest on a bare chest, low cream trousers, soft boots",
+  "weapon": "Hawk-sized russet wyvern on his gloved arm",
+  "colours": [
+   "russet",
+   "cream",
+   "obsidian"
+  ]
+ },
+ {
+  "id": "animal-master-elite-a",
+  "who": "Drake-tamer who hauls back her snarling war drake by its chain, then looses it on foes",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "athletic",
+  "look": "Pale olive skin, lean angular face, claw scar through one brow, scarlet eyes, wild black mane, pointed ears, two bronze-capped dragon horns, black spiked tail",
+  "expression": "hard, straining glare",
+  "clothes": "Bronze scale halter, short claw-torn scarlet hide skirt, heavy tooth-dented bronze bite-guard covering one whole arm, black hide shin wraps, bare feet",
+  "weapon": "bull-sized obsidian war drake on a thick bronze chain",
+  "colours": [
+   "obsidian",
+   "bronze",
+   "scarlet"
+  ]
+ },
+ {
+  "id": "animal-master-elite-b",
+  "who": "Deep-cave kobold stalker whose clacking bone clappers send a huge blind salamander lunging at prey",
+  "member": "kobolds",
+  "sex": "man",
+  "people": "kobold",
+  "body": "lean",
+  "look": "Small, sinewy, slate blue adult kobold; gaunt sharp face, huge pale cave eyes, torn ear frill, bite scars across one shoulder, webbed fingers",
+  "expression": "cold, listening stillness",
+  "clothes": "Ochre salamander-hide hood and short cape, slate wrapped loincloth, belt strung with cave-fish jawbones, bare webbed feet",
+  "weapon": "bone clappers and an ox-sized, eyeless, fanged pink salamander",
+  "colours": [
+   "pale pink",
+   "slate blue",
+   "ochre"
+  ]
+ },
+ {
+  "id": "animal-master-boss-a",
+  "who": "Mistress of the wyvern roost whose horn call brings her circling flock down screaming.",
+  "member": "dragonkin",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "curvy",
+  "look": "Tawny skin, striking full-lipped face, bright gold eyes, wild windblown indigo hair, tall indigo dragon horns, long crimson-finned tail",
+  "expression": "wild, exultant fury",
+  "clothes": "Sweeping indigo wing-membrane cloak, crimson scale bikini edged in gold, bronze talon gauntlets, thigh-high wrapped sandals",
+  "weapon": "Great gold-banded war horn and diving indigo wyverns",
+  "colours": [
+   "indigo",
+   "gold",
+   "crimson"
+  ]
+ },
+ {
+  "id": "animal-master-boss-b",
+  "who": "Renowned drake-breeder who looses his monstrous prize bull drake and fights beside it, goad ready.",
+  "member": "dragonkin",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "musclegut",
+  "look": "Massive, round-bellied; bull-necked dragon's head, oxblood scales, cream belly, iron ring in the snout, wide dragon horns, small dark eyes",
+  "expression": "gruff, challenging scowl",
+  "clothes": "Wide iron champion's belt with a cream enamel drake, oxblood leather breeches, iron-studded suspenders over a bare chest, heavy boots",
+  "weapon": "Long iron goad and a monstrous horned bull drake",
+  "colours": [
+   "oxblood",
+   "iron grey",
+   "cream"
+  ]
+ }
+]

@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Berserker",
+   "the host kills calmly and coldly; frenzy is beneath it"
+  ],
+  "Ranged": [
+   "Alchemist",
+   "heaven brews no poisons and throws no bombs"
+  ],
+  "Magic": [
+   "Hexer",
+   "the host judges and strikes; it does not wear foes down"
+  ],
+  "Spirit": [
+   "Witch / Shaman",
+   "curses and witch-marks belong to earthly folk, not angels"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "hunk",
+   "enemy": "Swan-winged gate sentinel who holds the front with a tall shield and spear",
+   "wears": "gold breastplate, white kilt, gold greaves",
+   "colours": [
+    "pearl",
+    "white gold",
+    "sky azure"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Broad winged white bull that lowers gilded horns and lets nobody past",
+   "wears": "gold brow plate and azure neck cord",
+   "colours": [
+    "pearl",
+    "white gold",
+    "sky azure"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "athletic",
+   "enemy": "Angel with silver-plated wings that close around her like a wall, stabbing between them",
+   "wears": "silver wing plates, short white drape, silver girdle",
+   "colours": [
+    "silver",
+    "pearl",
+    "dawn rose"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "the anointed",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "Haloed orc who carries a gilded temple door as his shield and swings a mace",
+   "wears": "white loincloth, broad gold belt, gold collar",
+   "colours": [
+    "moss green",
+    "white gold",
+    "pearl"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "bara",
+   "enemy": "Towering Keeper of the Gate who blocks with a sun shield and clubs with a giant key",
+   "wears": "gold half-plate, long white hip drape",
+   "colours": [
+    "white gold",
+    "pearl",
+    "deep blue"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "House-high winged lion of heaven's threshold, its gold-plated mane turning every blade",
+   "wears": "overlapping gold plates through the mane",
+   "colours": [
+    "pearl",
+    "white gold",
+    "amber"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "bara",
+   "enemy": "Huge heron-winged angel who swings a gold-headed maul in slow crushing arcs",
+   "wears": "white wrapped kilt, single gold pauldron",
+   "colours": [
+    "storm grey",
+    "white gold",
+    "pearl"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Thick white constrictor of the host that slowly rears, drops and crushes in its coils",
+   "wears": "three gold rings around its neck",
+   "colours": [
+    "pearl",
+    "silver",
+    "dawn rose"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Star-dusted midnight bull with vast wings whose single slow charge flattens a shield line",
+   "wears": "silver horn caps and silver nose ring",
+   "colours": [
+    "midnight blue",
+    "silver",
+    "pearl"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "the anointed",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "thick",
+   "enemy": "Haloed, blank-eyed northern shieldmaiden who heaves a two-handed white-gold axe",
+   "wears": "white fur mantle, gold bodice, short drape",
+   "colours": [
+    "white gold",
+    "pearl",
+    "ice blue"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "mature",
+   "enemy": "Heaven's headsman, silver-bearded and rose-winged, who ends sentences with one enormous square-tipped sword",
+   "wears": "white half-hood, gold gorget, long rose waistcloth",
+   "colours": [
+    "dawn rose",
+    "silver",
+    "pearl"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "throne",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Colossal winged wheel with one great eye that rolls slowly over whole ranks",
+   "wears": "nothing but its white-gold rims",
+   "colours": [
+    "white gold",
+    "pearl",
+    "sky azure"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "slender",
+   "enemy": "Swift-winged messenger who drops from above, stabs with twin daggers and is gone",
+   "wears": "short azure drape, gold sandals, arm rings",
+   "colours": [
+    "sky azure",
+    "pearl",
+    "white gold"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Lean sky lynx with cloud-soft fur that springs, rakes twice and leaps away",
+   "wears": "nothing but a thin gold halo",
+   "colours": [
+    "pearl",
+    "pale blue",
+    "white gold"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "slender",
+   "enemy": "Swallow-winged thread-cutter who snips lives short with two halves of golden shears",
+   "wears": "backless white slip, gold thread belt",
+   "colours": [
+    "blue black",
+    "white gold",
+    "pearl"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "the anointed",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Haloed former bazaar thief who darts in silently with two curved gold knives",
+   "wears": "white silk bandeau, slit skirt, gold anklets",
+   "colours": [
+    "pearl",
+    "white gold",
+    "tawny"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "lean",
+   "enemy": "Falcon-winged bearer of death warrants who delivers each with a flurry of his needle-thin sword",
+   "wears": "open white half-cape, gold hip scales",
+   "colours": [
+    "slate grey",
+    "white gold",
+    "dawn rose"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Winged queen of the sky lynxes, horse-sized, slashing from three sides in one breath",
+   "wears": "a silver crescent collar",
+   "colours": [
+    "dawn rose",
+    "pearl",
+    "silver"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "athletic",
+   "enemy": "Dove-winged soldier of the host who fights in line with spear and round shield",
+   "wears": "gold cuirass, short white skirt, bare shoulders",
+   "colours": [
+    "pearl",
+    "white gold",
+    "sky azure"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "hunk",
+   "enemy": "Bronze-skinned, brown-winged footsoldier who trades clean cuts with a straight broadsword",
+   "wears": "white hip drape, crossed gold chest straps",
+   "colours": [
+    "bronze",
+    "pearl",
+    "white gold"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Winged white war lion that pounces, bites and guards beside the spear line",
+   "wears": "gold chest barding, azure tassels",
+   "colours": [
+    "pearl",
+    "white gold",
+    "sky azure"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "the anointed",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Haloed fallen knight with empty glowing eyes who duels flawlessly with a longsword",
+   "wears": "polished white plate, bare head, azure sash",
+   "colours": [
+    "silver",
+    "pearl",
+    "sky azure"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "voluptuous",
+   "enemy": "Eagle-winged captain of the host who leads every attack with sword and winged spear",
+   "wears": "gold breastplate, slit white skirt, laurel crown",
+   "colours": [
+    "white gold",
+    "pearl",
+    "dawn rose"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "hunk",
+   "enemy": "Undefeated duelling champion with silver wings who whirls a glaive bladed at both ends",
+   "wears": "silver thigh plates, narrow azure waistcloth",
+   "colours": [
+    "silver",
+    "sky azure",
+    "ebony"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "slender",
+   "enemy": "Kneeling white-winged archer who looses slow heavy arrows from a bow taller than herself",
+   "wears": "one-shouldered white tunic, gold bracer",
+   "colours": [
+    "pearl",
+    "white gold",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "lean",
+   "enemy": "Grey-winged wall watcher who winds a heavy silver crossbow for one deep-punching shot",
+   "wears": "sleeveless azure tabard, silver belt",
+   "colours": [
+    "sky azure",
+    "silver",
+    "dove grey"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "the anointed",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Haloed elf warden, motionless at the back, whose white horn bow never wastes an arrow",
+   "wears": "sheer-layered white drape, gold leaf circlet",
+   "colours": [
+    "pearl",
+    "white gold",
+    "pale green"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "slender",
+   "enemy": "Owl-winged night watchman with star-dusted skin who shoots star-tipped arrows out of darkness",
+   "wears": "midnight half-cloak, silver loincloth",
+   "colours": [
+    "midnight blue",
+    "silver",
+    "pearl"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "athletic",
+   "enemy": "Hovering archangel who bends a gigantic gold bow with her feet to loose spear-long arrows",
+   "wears": "gold bandeau, short rose drape, gold greaves",
+   "colours": [
+    "white gold",
+    "dawn rose",
+    "pearl"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "mature",
+   "enemy": "Raven-winged blind archer of heaven who aims by heartbeat, drawing a black bow strung with moonlight",
+   "wears": "silver eye-cloth, white robe off both shoulders",
+   "colours": [
+    "black",
+    "silver",
+    "pearl"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "slender",
+   "enemy": "Kestrel-winged skirmisher who hovers and looses quick arrows from a short gold bow",
+   "wears": "white hip wrap, hip quiver, gold armlets",
+   "colours": [
+    "russet",
+    "pearl",
+    "white gold"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Round-eyed halo-owl that flicks needle-sharp feathers from its wings in steady volleys",
+   "wears": "nothing but its bright gold halo",
+   "colours": [
+    "pearl",
+    "white gold",
+    "silver"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "curvy",
+   "enemy": "Court musician whose golden lyre looses an arrow of light with every plucked string",
+   "wears": "rose silk drape, gold neck ring",
+   "colours": [
+    "dawn rose",
+    "white gold",
+    "pearl"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Slim winged white serpent that hovers upright and spits glowing darts one after another",
+   "wears": "a small gold tail ring",
+   "colours": [
+    "pearl",
+    "sky azure",
+    "white gold"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "voluptuous",
+   "enemy": "Six-winged, star-dusted mistress of archers who looses three arrows with every draw",
+   "wears": "silver star corset, long slit azure skirt",
+   "colours": [
+    "midnight blue",
+    "silver",
+    "sky azure"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Giant white peacock whose fanned tail of golden eyes fires endless piercing plumes",
+   "wears": "a tall gold crest crown",
+   "colours": [
+    "pearl",
+    "white gold",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "hunk",
+   "enemy": "Tawny-winged javelin man who stands in front and hurls gold-tipped javelins",
+   "wears": "white kilt, back quiver, gold shoulder guard",
+   "colours": [
+    "tawny",
+    "pearl",
+    "white gold"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "athletic",
+   "enemy": "White-winged ring thrower who spins razor-edged gold hoops off her wrists",
+   "wears": "white chest wrap, azure hip drape",
+   "colours": [
+    "white gold",
+    "sky azure",
+    "pearl"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "thick",
+   "enemy": "Gull-winged fisher of souls who casts a weighted gold net, then hurls her harpoon",
+   "wears": "knotted white wrap, pearl strings, gold belt",
+   "colours": [
+    "pearl",
+    "sea blue",
+    "white gold"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Massive white eagle that hurls glowing lumps of star-iron from its talons",
+   "wears": "gold talon sheaths and leg bands",
+   "colours": [
+    "pearl",
+    "white gold",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "bara",
+   "enemy": "Storm-winged archangel with a white beard who hurls forked golden thunderbolts by the fistful",
+   "wears": "azure waistcloth, heavy gold collar",
+   "colours": [
+    "storm grey",
+    "white gold",
+    "sky azure"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "curvy",
+   "enemy": "Weigher of souls who hurls the massive gold weights from her great hanging scales",
+   "wears": "draped pearl gown, bare shoulders, gold corselet",
+   "colours": [
+    "pearl",
+    "white gold",
+    "wine red"
+   ]
+  },
+  {
+   "id": "artillerist-normal-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "athletic",
+   "enemy": "Sturdy angel who braces a silver hand-ballista and scatters bolts across the whole squad",
+   "wears": "silver half-cuirass, white shorts, thick bracers",
+   "colours": [
+    "silver",
+    "pearl",
+    "sky azure"
+   ]
+  },
+  {
+   "id": "artillerist-normal-b",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Shaggy winged bull that swings the huge bronze bell at its neck, deafening everyone",
+   "wears": "wide azure harness carrying a bronze bell",
+   "colours": [
+    "cream",
+    "bronze",
+    "sky azure"
+   ]
+  },
+  {
+   "id": "artillerist-elite-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "bara",
+   "enemy": "Smoke-winged censer bearer who whirls a cauldron-sized censer, raining burning coals on all",
+   "wears": "white waistcloth, gold chain harness",
+   "colours": [
+    "smoke grey",
+    "white gold",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "artillerist-elite-b",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "slender",
+   "enemy": "Pale angel who tilts a gold-framed burning-glass and sweeps sunfire along the line",
+   "wears": "backless pearl gown, gold finger rings",
+   "colours": [
+    "pearl",
+    "white gold",
+    "pale yellow"
+   ]
+  },
+  {
+   "id": "artillerist-boss-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "hunk",
+   "enemy": "The Last Trumpeter, whose twelve-foot gold trumpet flattens an army with one note",
+   "wears": "white toga off one shoulder, gold laurel",
+   "colours": [
+    "white gold",
+    "pearl",
+    "dawn rose"
+   ]
+  },
+  {
+   "id": "artillerist-boss-b",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "voluptuous",
+   "enemy": "Bearer of the Flood who tips an enormous silver jar and drowns the whole field",
+   "wears": "clinging azure drape, silver shell girdle",
+   "colours": [
+    "sky azure",
+    "silver",
+    "deep blue"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "curvy",
+   "enemy": "Star-dusted angel who lifts both hands and pulls a shower of falling stars down",
+   "wears": "midnight silk wrap, silver star chains",
+   "colours": [
+    "midnight blue",
+    "silver",
+    "pearl"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Heavy barn-faced halo-owl that spreads its wings and flares its halo, scorching everyone",
+   "wears": "nothing but a blazing double halo",
+   "colours": [
+    "cream",
+    "white gold",
+    "dawn rose"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "throne",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-high winged wheel that spins around its staring eye, flinging white sparks everywhere",
+   "wears": "nothing but rose-gold rims",
+   "colours": [
+    "rose gold",
+    "pearl",
+    "violet"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "slender",
+   "enemy": "Storm-choir singer whose raised silver baton and one high note call lightning on all",
+   "wears": "open grey choir robe, silver waistcloth",
+   "colours": [
+    "storm grey",
+    "silver",
+    "electric blue"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "voluptuous",
+   "enemy": "Lady of the False Dawn who raises a small sun overhead and burns the field",
+   "wears": "rose drape, gold sunray crown and bodice",
+   "colours": [
+    "dawn rose",
+    "white gold",
+    "orange"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Immense feather-maned white serpent coiled in thundercloud, breathing hail over the entire battlefield",
+   "wears": "nothing but a storm-lit halo",
+   "colours": [
+    "pearl",
+    "storm grey",
+    "ice blue"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "lean",
+   "enemy": "Ibis-winged scribe who writes one name on his tablet, and lightning strikes its owner",
+   "wears": "white scholar's skirt, gold ink belt",
+   "colours": [
+    "pearl",
+    "ink black",
+    "white gold"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "slender",
+   "enemy": "Candle-bearer who blows across her tall candle, sending its flame as one white lance",
+   "wears": "thin white halter gown, gold hair net",
+   "colours": [
+    "pearl",
+    "candle yellow",
+    "dawn rose"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Hooded white cobra with a halo behind its hood that spits one blinding lightning bolt",
+   "wears": "a gold band below the hood",
+   "colours": [
+    "pearl",
+    "white gold",
+    "electric blue"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "the anointed",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Haloed, pearl-scaled former fire priest who breathes one narrow spear of white flame",
+   "wears": "white priest's waistcloth, gold horn rings",
+   "colours": [
+    "pearl",
+    "white gold",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "throne",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Vast nest of wheels whose lone unblinking eye pierces one sinner with a beam",
+   "wears": "nothing but interlocked silver rings",
+   "colours": [
+    "silver",
+    "sky azure",
+    "pearl"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "mature",
+   "enemy": "High Judge of the host whose gold gavel falls once, dropping a pillar of light",
+   "wears": "open white judge's robe, gold chest chain",
+   "colours": [
+    "pearl",
+    "white gold",
+    "royal purple"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "hunk",
+   "enemy": "Red-gold winged swordsman who fights in front with a blade of dawn fire",
+   "wears": "white kilt, gold forearm guards",
+   "colours": [
+    "dawn rose",
+    "white gold",
+    "pearl"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "athletic",
+   "enemy": "Frost-winged fighter who chills all she cuts with a glaive of clear sky-ice",
+   "wears": "silver breastplate, short pale blue drape",
+   "colours": [
+    "ice blue",
+    "silver",
+    "pearl"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "curvy",
+   "enemy": "Kingfisher-winged rain dancer whose long curved sword is running water that lashes and cuts",
+   "wears": "wet white wrap, silver hip chains",
+   "colours": [
+    "turquoise",
+    "silver",
+    "pearl"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Winged lion that grips a lightning-wreathed greatsword in its jaws and slashes while leaping",
+   "wears": "silver shoulder plates and collar",
+   "colours": [
+    "pearl",
+    "silver",
+    "electric blue"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "curvy",
+   "enemy": "Warden of the Closed Garden whose turning sword draws a ring of flame around her",
+   "wears": "gold leaf bodice, sheer-layered white skirt",
+   "colours": [
+    "white gold",
+    "flame orange",
+    "pearl"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "bara",
+   "enemy": "Star-dusted giant whose greatsword is a slab of night sky, trailing freezing starlight",
+   "wears": "silver war belt, midnight waistcloth, silver greaves",
+   "colours": [
+    "midnight blue",
+    "silver",
+    "violet"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "slender",
+   "enemy": "Lark-winged horn caller whose notes bring down ghostly spearmen of light",
+   "wears": "short white drape, azure horn strap",
+   "colours": [
+    "pearl",
+    "sky azure",
+    "white gold"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "slender",
+   "enemy": "Star-reader who unrolls a dark chart and lets glowing constellation beasts step out",
+   "wears": "deep blue sarong, silver spectacles, star rings",
+   "colours": [
+    "deep blue",
+    "silver",
+    "pearl"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Enormous mother halo-owl whose hoots gather swarms of small bright owls to attack",
+   "wears": "a necklace of tiny gold halos",
+   "colours": [
+    "silver",
+    "pearl",
+    "pale yellow"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "the anointed",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Haloed island dancer who lifts a great gold hoop, through which lions of light leap",
+   "wears": "white bandeau, low wrap skirt, gold bangles",
+   "colours": [
+    "white gold",
+    "pearl",
+    "coral"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "mature",
+   "enemy": "Marshal of Heaven who plants his great standard and brings down ranks of shining warriors",
+   "wears": "gold parade cuirass, white cape, azure skirt",
+   "colours": [
+    "sky azure",
+    "white gold",
+    "pearl"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "throne",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Gate-sized winged wheel whose eye opens like a door, letting burning little wheels roll out",
+   "wears": "nothing but rims studded with small eyes",
+   "colours": [
+    "white gold",
+    "dawn rose",
+    "deep blue"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "slender",
+   "enemy": "Dove-winged lyre player whose soft song wraps the host in shimmering shields",
+   "wears": "pale rose gown, bare shoulders, gold ribbons",
+   "colours": [
+    "dawn rose",
+    "pearl",
+    "white gold"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Winged white stag whose antlers carry candle-like flames that drift off to shield allies",
+   "wears": "gold antler tips and candle flames",
+   "colours": [
+    "pearl",
+    "candle yellow",
+    "white gold"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Gentle-moving opal serpent that loops around wounded angels, its glowing scales closing their wounds",
+   "wears": "a slim silver head circlet",
+   "colours": [
+    "opal white",
+    "dawn rose",
+    "silver"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "the anointed",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bear",
+   "enemy": "Haloed white-furred wolfkin whose howl has become a hymn that strengthens the host",
+   "wears": "white shoulder sash, gold belt, loincloth",
+   "colours": [
+    "snow white",
+    "white gold",
+    "sky azure"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "curvy",
+   "enemy": "Six-winged Mistress of the Choir whose conducting hands weave golden song into armour",
+   "wears": "gold-laced corset, trailing pearl drapes",
+   "colours": [
+    "pearl",
+    "white gold",
+    "lavender"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "bara",
+   "enemy": "Halo-smith of heaven who hammers fresh halos from light and throws them over allies",
+   "wears": "white leather apron, gold arm bands",
+   "colours": [
+    "white gold",
+    "copper",
+    "pearl"
+   ]
+  },
+  {
+   "id": "paladin-normal-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "hunk",
+   "enemy": "White-winged line holder with a flanged mace whose sun-disc shield warms allies' wounds shut",
+   "wears": "gold plate, bare arms, white tabard",
+   "colours": [
+    "white gold",
+    "pearl",
+    "amber"
+   ]
+  },
+  {
+   "id": "paladin-normal-b",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "thick",
+   "enemy": "Broad-hipped cup bearer who swings a warhammer and spills healing light from a chalice",
+   "wears": "silver breastplate, white slit skirt",
+   "colours": [
+    "silver",
+    "pearl",
+    "dawn rose"
+   ]
+  },
+  {
+   "id": "paladin-elite-a",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Old scarred winged lion whose sunlit mane heals those who fight close beside it",
+   "wears": "faded azure ribbons braided in the mane",
+   "colours": [
+    "cream",
+    "amber",
+    "sky azure"
+   ]
+  },
+  {
+   "id": "paladin-elite-b",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "athletic",
+   "enemy": "Crane-winged banner bearer who stands fast with a short sword while her banner mends allies",
+   "wears": "gold scale top, azure hip drape",
+   "colours": [
+    "sky azure",
+    "white gold",
+    "pearl"
+   ]
+  },
+  {
+   "id": "paladin-boss-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "hunk",
+   "enemy": "Archangel of the Two-Fold Lance, whose point kills foes and whose butt revives allies",
+   "wears": "white-gold plate, open sides, rose cape",
+   "colours": [
+    "white gold",
+    "dawn rose",
+    "pearl"
+   ]
+  },
+  {
+   "id": "paladin-boss-b",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Crowned winged bull, temple-tall, that tramples the front while its golden breath heals the host",
+   "wears": "tall gold crown, curled gold-bound beard",
+   "colours": [
+    "pearl",
+    "white gold",
+    "lapis blue"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "curvy",
+   "enemy": "Lynx keeper who points a silver wand and sends her sky lynx at throats",
+   "wears": "short white tunic, silver leash belt",
+   "colours": [
+    "pearl",
+    "silver",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "lean",
+   "enemy": "Night falconer of the host who casts a fierce halo-owl from his gold gauntlet",
+   "wears": "grey half-cloak, white hip wrap, gold gauntlet",
+   "colours": [
+    "dove grey",
+    "white gold",
+    "pearl"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "musclegut",
+   "enemy": "Burly herdsman of heaven who drives a winged bull into the enemy with a long goad",
+   "wears": "rolled white kilt, broad gold belt",
+   "colours": [
+    "cream",
+    "white gold",
+    "chestnut"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "slender",
+   "enemy": "Pale serpent tender whose great white snake strikes from around her bare shoulders",
+   "wears": "silver scale bandeau, long slit skirt",
+   "colours": [
+    "silver",
+    "pearl",
+    "jade green"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "voluptuous",
+   "enemy": "Mistress of Lions who looses two huge winged lions from golden chains",
+   "wears": "gold lion-clasp corset, white drapes",
+   "colours": [
+    "white gold",
+    "pearl",
+    "amber"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "bear",
+   "enemy": "Star-dusted Shepherd of the High Pastures whose crook commands a gigantic winged ram",
+   "wears": "fleece shoulder wrap, azure kilt",
+   "colours": [
+    "midnight blue",
+    "fleece white",
+    "white gold"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "lean",
+   "enemy": "Magpie-winged boxer who jabs fast with gold-wrapped fists and breathes his cuts closed",
+   "wears": "azure knee-length trousers, gold hand wraps",
+   "colours": [
+    "sky azure",
+    "black",
+    "white gold"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "slender",
+   "enemy": "Rose-winged temple dancer who strikes with glowing open palms and mends herself between blows",
+   "wears": "white chest wraps, loose rose trousers",
+   "colours": [
+    "dawn rose",
+    "pearl",
+    "white gold"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "the anointed",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "lean",
+   "enemy": "Haloed fist adept with empty silver eyes whose rapid punches draw healing light inward",
+   "wears": "white sash trousers, gold prayer beads",
+   "colours": [
+    "pearl",
+    "silver",
+    "white gold"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "heavenly beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-tall white crane that kicks and jabs in quick flurries, then preens its wounds closed",
+   "wears": "gold leg rings above sharp talons",
+   "colours": [
+    "pearl",
+    "black",
+    "dawn rose"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "angel",
+   "sex": "man",
+   "people": "angel",
+   "body": "bara",
+   "enemy": "The Daybreak Wrestler, who throws champions bare-handed and grows whole again with each sunrise glow",
+   "wears": "gold champion's belt, short white loincloth",
+   "colours": [
+    "bronze",
+    "white gold",
+    "dawn rose"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "angel",
+   "sex": "woman",
+   "people": "angel",
+   "body": "athletic",
+   "enemy": "Six-winged sister of the empty hand who strikes with fists, heels and wingtips, healing as she spins",
+   "wears": "azure breast band, split skirt, silver anklets",
+   "colours": [
+    "sky azure",
+    "silver",
+    "pearl"
+   ]
+  }
+ ],
+ "read": true
+}

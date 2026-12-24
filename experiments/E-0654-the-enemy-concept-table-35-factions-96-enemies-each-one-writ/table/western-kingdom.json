@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "A pavise-bearer who plants a man-high painted shield and stabs around it with a short sword.",
+  "member": "men-at-arms",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "Square-jawed face, fair ruddy skin, short sandy beard, cropped sandy hair, grey eyes, thick bare arms, broken nose",
+  "expression": "stolid, heavy-lidded glare",
+  "clothes": "Polished steel kettle hat, sleeveless mail shirt, navy tabard with a gold lion, broad brown belt, navy hose, steel knee plates",
+  "weapon": "Man-high navy pavise with gold lion, short sword",
+  "colours": [
+   "royal navy",
+   "lion gold",
+   "polished steel"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "A castle gate knight who locks the doorway with her heater shield and arming sword.",
+  "member": "knights of the court",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Oval face, porcelain skin, high cheekbones, ash-blonde hair in a tight crown braid, pale blue eyes, small beauty mark",
+  "expression": "cool, unimpressed stare",
+  "clothes": "Fitted steel breastplate and pauldrons, white surcoat with a sky-blue tower slit to the hip, plated greaves, bare thigh showing",
+  "weapon": "Sky-blue and white heater shield, straight arming sword",
+  "colours": [
+   "ermine white",
+   "polished steel",
+   "sky blue"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "A tourney-barrier knight who hooks blades with a spiked parrying shield and stabs back over it.",
+  "member": "knights of the court",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Face hidden behind a narrow eye slit, olive skin, long black hair spilling from under the helm, thick scarred bare upper arms",
+  "expression": "faceless, daring stillness",
+  "clothes": "Towering blackened frog-mouthed jousting helm with a silver stag crest, black breastplate, forest-green waist cloth, green hose, black steel leg plates",
+  "weapon": "Tall narrow steel shield with hooked spiked ends, stiff estoc",
+  "colours": [
+   "forest green",
+   "silver",
+   "black"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "The Queen's bodyguard, who catches blows on a round steel shield and thrusts a short partisan.",
+  "member": "knights of the court",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Sharp angular face, warm tan skin, copper-red hair cut to the jaw, amber eyes, strong shoulders, freckled nose",
+  "expression": "watchful, narrowed eyes",
+  "clothes": "Gilt breastplate leaving the midriff bare, crimson velvet half-cape on one shoulder, short crimson battle skirt, steel-plated thigh boots",
+  "weapon": "Round polished steel shield, short gold-tasselled partisan",
+  "colours": [
+   "crimson velvet",
+   "lion gold",
+   "polished steel"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "The Lord Constable, a huge knight who holds a shield like a castle door and swings a mace.",
+  "member": "knights of the court",
+  "sex": "man",
+  "people": "Western human",
+  "body": "musclegut",
+  "look": "Enormous man, broad weathered face, shaved head, thick iron-grey moustache, deep-set dark eyes, bull neck, notched ear",
+  "expression": "immovable, contemptuous scowl",
+  "clothes": "Massive riveted iron-grey plate rounded over a great belly, belt hung with a ring of huge gold keys, heavy navy mantle",
+  "weapon": "Iron-banded door-sized shield, heavy flanged mace",
+  "colours": [
+   "royal navy",
+   "iron grey",
+   "lion gold"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "A castellan lady who fights from behind a spiked portcullis shield with a warhammer.",
+  "member": "knights of the court",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Handsome mature face, fair skin, long dark brown hair with one white streak, hazel eyes, full lips, scarred chin",
+  "expression": "haughty, lifted chin",
+  "clothes": "Dented silver breastplate shaped to a full bust, ermine collar, heavy burgundy skirts split in front over steel leg plates",
+  "weapon": "Portcullis-shaped shield with iron spikes, long-beaked warhammer",
+  "colours": [
+   "burgundy",
+   "ermine white",
+   "polished steel"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "who": "A foot knight who cleaves the line with slow, sweeping cuts of a two-handed greatsword.",
+  "member": "knights of the court",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Chiselled face, light tan skin, wavy chestnut hair falling over the brow, brown eyes, clean-shaven, cleft chin",
+  "expression": "proud, set jaw",
+  "clothes": "Open-visored steel helmet, steel breastplate and shoulder plates, surcoat quartered crimson and white, tight white hose, plated boots",
+  "weapon": "Two-handed greatsword with a broad straight blade",
+  "colours": [
+   "crimson velvet",
+   "ermine white",
+   "polished steel"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "who": "A tall levy woman-at-arms who swings a huge two-handed war flail in slow, bone-breaking arcs.",
+  "member": "men-at-arms",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Tall, broad-shouldered woman, strong long-jawed face, sun-browned olive skin, thick dark brown hair in a loose low tail, hazel eyes, scar across the chin",
+  "expression": "slow, scornful glower",
+  "clothes": "Steel gorget and shoulder plates, bare muscular arms, sleeveless navy tabard with a white lion, slit to both hips, oak-brown belt, bare thighs, steel-kneed brown boots",
+  "weapon": "Man-high oak war flail with an iron-spiked striking head",
+  "colours": [
+   "royal navy",
+   "ermine white",
+   "oak brown"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "who": "The King's headsman, who takes one patient, terrible swing with a broad beheading axe.",
+  "member": "men-at-arms",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "Hooded face with only pale grey eyes and a heavy black-stubbled jaw showing, pale skin, vast hairy chest, corded forearms",
+  "expression": "calm, unblinking patience",
+  "clothes": "Black cloth hood covering the upper face, bare chest, long black leather apron, tight crimson hose, black boots, leather wristbands",
+  "weapon": "Long-hafted beheading axe with a broad crescent blade",
+  "colours": [
+   "black",
+   "crimson velvet",
+   "polished steel"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "who": "A siege sergeant who breaks gates and shield walls alike with an iron-bound maul.",
+  "member": "men-at-arms",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "thick",
+  "look": "Round strong face, sunburnt skin, dirty-blonde hair in two short thick braids, blue eyes, chipped tooth, powerful arms and thighs",
+  "expression": "snarling with effort",
+  "clothes": "Scratched steel cuirass, bare arms, leather bracers, tight dusty mustard-yellow hose, wide brown belt, heavy brown boots, yellow neckerchief",
+  "weapon": "Huge iron-bound oak maul",
+  "colours": [
+   "mustard yellow",
+   "polished steel",
+   "leather brown"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "who": "The Lord Marshal, a giant who crushes whole ranks with a crowned two-handed mace.",
+  "member": "knights of the court",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bear",
+  "look": "Giant with a broad craggy face, ruddy skin, huge braided auburn beard, swept-back auburn mane, fierce blue eyes, scarred brow",
+  "expression": "roaring command",
+  "clothes": "Gilded great plate chased with lions, dark brown bearskin mantle over the shoulders, wide crimson sash, gilded steel boots",
+  "weapon": "Two-handed mace with a gold crown-shaped head",
+  "colours": [
+   "lion gold",
+   "crimson velvet",
+   "dark brown"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "who": "The undefeated queen of the tourney, who fells champions with slow, crushing blows of a massive poleaxe.",
+  "member": "knights of the court",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "thick",
+  "look": "Tall, heavy-hipped woman, bold square face, rosy fair skin, long strawberry-blonde ponytail, bright green eyes, crooked nose",
+  "expression": "brash, challenging glare",
+  "clothes": "Scarred lopsided jousting plate with one enormous left pauldron, gold victor's wreath, short rose-and-white battle skirt, bare thighs, steel greaves",
+  "weapon": "Massive two-handed poleaxe with hammer back and top spike",
+  "colours": [
+   "polished steel",
+   "deep rose",
+   "ermine white"
+  ]
+ },
+ {
+  "id": "rogue-normal-a",
+  "who": "A haughty court duellist who lunges fast with rapier and parrying dagger.",
+  "member": "courtiers",
+  "sex": "man",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Fine-boned face, pale skin, long platinum hair tied with a navy ribbon, ice-blue eyes, thin moustache, sharp cheekbones",
+  "expression": "bored, sneering disdain",
+  "clothes": "Navy velvet doublet unlaced to the waist, white lace shirt open on a smooth chest, tight white hose, silver-buckled shoes",
+  "weapon": "Slim silver-hilted rapier, parrying dagger",
+  "colours": [
+   "royal navy",
+   "ermine white",
+   "silver"
+  ]
+ },
+ {
+  "id": "rogue-normal-b",
+  "who": "A court poisoner who slips in close and pricks with a green-wet stiletto.",
+  "member": "courtiers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Heart-shaped face, creamy skin, glossy black hair in a low chignon, heavy-lidded green eyes, dark painted lips",
+  "expression": "sly sidelong glance",
+  "clothes": "Backless emerald silk gown slit high on one leg, long black gloves, thin gold belt hung with tiny vials, gold earrings",
+  "weapon": "Needle-thin stiletto dripping green poison",
+  "colours": [
+   "emerald green",
+   "black",
+   "lion gold"
+  ]
+ },
+ {
+  "id": "rogue-elite-a",
+  "who": "The King's stag-finisher, who ducks under spears and opens throats with two short hunting knives.",
+  "member": "royal huntsmen",
+  "sex": "man",
+  "people": "Western human",
+  "body": "lean",
+  "look": "Long sharp-boned face, golden-tan skin, honey-brown hair tied back, dark brown eyes, short pointed beard, thin antler scar across his ribs",
+  "expression": "cold, unhurried focus",
+  "clothes": "Short forest-green half-cape with gold trim, bare chest crossed by a knife belt, tight buff deerskin breeches, soft knee boots",
+  "weapon": "Two short broad hunting knives with staghorn grips",
+  "colours": [
+   "forest green",
+   "lion gold",
+   "buff"
+  ]
+ },
+ {
+  "id": "rogue-elite-b",
+  "who": "A royal courier who sprints straight through the ranks, slashing with a light curved sabre.",
+  "member": "courtiers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Bold heart-shaped face, wind-flushed fair skin, long loose caramel-brown hair, violet eyes, black beauty spot, strong runner's thighs",
+  "expression": "breathless, scornful glance",
+  "clothes": "Cropped crimson velvet jacket with gold braid, open over a low white bodice, tiny white breeches, sealed letter satchel, long tan boots",
+  "weapon": "Light curved sabre with a gold knuckle guard",
+  "colours": [
+   "crimson velvet",
+   "ermine white",
+   "tan"
+  ]
+ },
+ {
+  "id": "rogue-boss-a",
+  "who": "The King's spymaster, who blinds foes with a swirling cloak and stabs with a long dagger.",
+  "member": "courtiers",
+  "sex": "man",
+  "people": "Western human",
+  "body": "mature",
+  "look": "Gaunt handsome face, lined pale skin, short silver hair, trimmed silver goatee, one steel-grey eye, the other milky white",
+  "expression": "quiet, knowing stare",
+  "clothes": "Fitted charcoal velvet doublet, navy silk shirt open at the throat, heavy weighted grey cloak, silver signet ring, soft black boots",
+  "weapon": "Long narrow silver-hilted dagger, weighted grey cloak",
+  "colours": [
+   "charcoal grey",
+   "silver",
+   "royal navy"
+  ]
+ },
+ {
+  "id": "rogue-boss-b",
+  "who": "A scandalous duellist countess who fights with a rapier in each hand.",
+  "member": "courtiers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Striking face, warm ivory skin, loose cascading dark red curls, golden-brown eyes, crimson lips, thin duelling scar on one cheek",
+  "expression": "smouldering, murderous stare",
+  "clothes": "Wide black hat with crimson plumes, plunging crimson velvet doublet with gold buttons, short black breeches, black leather thigh boots",
+  "weapon": "Two gold-hilted rapiers, one in each hand",
+  "colours": [
+   "crimson velvet",
+   "lion gold",
+   "black"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "who": "A knight's squire who cuts and parries with a plain arming sword and small tilting shield.",
+  "member": "knights of the court",
+  "sex": "man",
+  "people": "Western human",
+  "body": "lean",
+  "look": "Plain rugged adult face, freckled fair skin, ginger stubble, short ginger hair, pale green eyes, long sinewy neck, bruised cheekbone",
+  "expression": "stubborn, tight-lipped focus",
+  "clothes": "Short sleeveless tabard halved navy and gold, open at the sides over bare flanks, one borrowed steel shoulder plate, white hose, brown boots",
+  "weapon": "Plain arming sword, small notched navy-and-gold tilting shield",
+  "colours": [
+   "royal navy",
+   "lion gold",
+   "ermine white"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "who": "A household knight who fights by the book with longsword and steel-shod kicks.",
+  "member": "knights of the court",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Neat oval face, light olive skin, straight dark brown hair in a high ponytail, dark eyes, strong straight brows",
+  "expression": "crisp, disciplined frown",
+  "clothes": "Steel breastplate, short mail skirt over bare thighs, lion-gold half surcoat with a crimson chevron, steel greaves and pointed steel shoes",
+  "weapon": "Straight longsword, pointed steel shoes",
+  "colours": [
+   "lion gold",
+   "polished steel",
+   "crimson velvet"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "who": "A celebrated tourney knight who grips his longsword by the blade and drives it through armour.",
+  "member": "knights of the court",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Dazzlingly handsome face, bronzed skin, flowing golden-blond hair to the shoulders, violet-blue eyes, dimpled chin, perfect teeth",
+  "expression": "vain, half-lidded look",
+  "clothes": "Mirror-bright steel plate, short violet surcoat with a white swan, a dozen coloured ladies' ribbons tied along one arm",
+  "weapon": "Stiff-bladed longsword gripped at hilt and mid-blade",
+  "colours": [
+   "violet",
+   "polished steel",
+   "ermine white"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "who": "A scarred veteran sergeant who holds and strikes with a broad winged spear.",
+  "member": "men-at-arms",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Weathered lean face, deep tan, short-cropped greying black hair, leather patch over one eye, one brown eye, scarred muscular arms",
+  "expression": "hard, weary glower",
+  "clothes": "Brown leather brigandine vest with steel rivets, bare arms, steel elbow plates, faded crimson hose, worn brown boots, crimson sergeant's sash",
+  "weapon": "Broad-bladed winged spear on an ash shaft",
+  "colours": [
+   "crimson velvet",
+   "leather brown",
+   "polished steel"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "who": "The Crown Prince, who leads from the front with a jewelled longsword and a crested shield.",
+  "member": "knights of the court",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Regal strong-jawed face, fair skin, thick tawny curls, bright blue eyes, short golden beard, broad shoulders",
+  "expression": "arrogant, raised brow",
+  "clothes": "Gold circlet, gilded plate with roaring lion pauldrons, long navy cape lined with ermine, white hose, gilded greaves",
+  "weapon": "Jewelled longsword, navy shield with crowned gold lion",
+  "colours": [
+   "lion gold",
+   "royal navy",
+   "ermine white"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "who": "The King's Champion, who throws down her gauntlet and duels with a black bastard sword.",
+  "member": "knights of the court",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Severe beautiful face, very pale skin, black hair shaved at one side and long on the other, dark red-brown eyes",
+  "expression": "icy, deadly challenge",
+  "clothes": "Fluted black plate edged in gold, fitted close to the waist, one hand bare without its gauntlet, tall crimson plume at the shoulder",
+  "weapon": "Black-bladed bastard sword with gold crossguard",
+  "colours": [
+   "black",
+   "crimson velvet",
+   "lion gold"
+  ]
+ },
+ {
+  "id": "sniper-normal-a",
+  "who": "A broad-shouldered longbowman who draws a yew war bow to the ear for each heavy arrow.",
+  "member": "men-at-arms",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Open rugged face, tanned skin, shaggy brown hair, full brown beard, hazel eyes, hairy chest, massive back and shoulders",
+  "expression": "squinting, held breath",
+  "clothes": "Sleeveless brown leather jerkin open on a bare chest, leather bracer, moss-green hose, white linen arrow bag at the belt",
+  "weapon": "Tall yew war bow, heavy white-fletched arrows",
+  "colours": [
+   "moss green",
+   "leather brown",
+   "ermine white"
+  ]
+ },
+ {
+  "id": "sniper-normal-b",
+  "who": "A siege crossbowwoman who winds her heavy windlass crossbow and punches bolts through shields.",
+  "member": "men-at-arms",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Full-cheeked face, peachy skin, wheat-blonde hair in one long side braid, grey-green eyes, smudge of grease on one cheek",
+  "expression": "cool, one-eyed aim",
+  "clothes": "Steel kettle hat, crimson padded jack laced tight over the bust, short brown breeches, bare thighs, tall brown leather boots",
+  "weapon": "Heavy steel-bowed crossbow with a windlass crank",
+  "colours": [
+   "crimson velvet",
+   "polished steel",
+   "leather brown"
+  ]
+ },
+ {
+  "id": "sniper-elite-a",
+  "who": "A tower marksman who picks off captains with a very long flintlock rifle.",
+  "member": "men-at-arms",
+  "sex": "man",
+  "people": "Western human",
+  "body": "lean",
+  "look": "Narrow hollow-cheeked face, wind-burnt skin, long straight dark hair tied at the nape, pale silver eyes, unshaven jaw",
+  "expression": "still, predatory stare",
+  "clothes": "Navy greatcoat with silver buttons hanging open over a bare chest, black tricorne, silver powder horn, tight grey breeches, tall boots",
+  "weapon": "Very long walnut flintlock rifle with silver fittings",
+  "colours": [
+   "royal navy",
+   "silver",
+   "walnut brown"
+  ]
+ },
+ {
+  "id": "sniper-elite-b",
+  "who": "A royal archery champion who looses single golden arrows at the eye-slit.",
+  "member": "men-at-arms",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Delicate long face, sun-kissed skin, light auburn hair in a loose bun with a gold pin, sky-blue eyes, long legs",
+  "expression": "serene, superior gaze",
+  "clothes": "Short white sleeveless tunic, wide gold champion's sash across the chest, sky-blue belt, bare legs, laced white ankle boots",
+  "weapon": "Slender white longbow, golden arrows",
+  "colours": [
+   "lion gold",
+   "ermine white",
+   "sky blue"
+  ]
+ },
+ {
+  "id": "sniper-boss-a",
+  "who": "A border baron who shoulders a steel arbalest made for castle walls and shoots spear-long bolts.",
+  "member": "knights of the court",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "Heavy-browed brutal handsome face, weathered skin, thick black sideburns, coal-black eyes, three claw scars down one cheek",
+  "expression": "brooding, savage frown",
+  "clothes": "Dark green plate armour, steel helm crested with a tusked boar, ash-grey fur cloak, broad belt, dark steel greaves",
+  "weapon": "Enormous steel wall arbalest loaded with a spear-long bolt",
+  "colours": [
+   "dark green",
+   "polished steel",
+   "ash grey"
+  ]
+ },
+ {
+  "id": "sniper-boss-b",
+  "who": "The captain of the royal archers, who braces a giant greatbow with her foot to shoot.",
+  "member": "men-at-arms",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Noble aquiline face, light brown tan, long black braid bound with gold rings, piercing gold-hazel eyes, powerful thighs",
+  "expression": "commanding, level gaze",
+  "clothes": "Navy velvet half-cape, gilt corselet with a lion's face, short white pleated skirt, navy thigh-high boots, one gold arm guard",
+  "weapon": "Giant gold-tipped greatbow taller than herself, spear-sized arrows",
+  "colours": [
+   "royal navy",
+   "lion gold",
+   "ermine white"
+  ]
+ },
+ {
+  "id": "shooter-normal-a",
+  "who": "A levy crossbowman who spans his light crossbow with a lever and shoots without pause.",
+  "member": "men-at-arms",
+  "sex": "man",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Thin foxy face, pale skin, long nose, dark brown fringe under the mail, quick dark eyes, patchy moustache",
+  "expression": "brisk, pursed lips",
+  "clothes": "Steel mail coif, short navy tabard belted with brown leather, hose with one crimson and one navy leg, bolt quiver at the hip",
+  "weapon": "Light wooden crossbow with an iron lever",
+  "colours": [
+   "royal navy",
+   "crimson velvet",
+   "leather brown"
+  ]
+ },
+ {
+  "id": "shooter-normal-b",
+  "who": "A skirmishing archer who keeps arrows in her bow hand and shoots a short bow quickly.",
+  "member": "men-at-arms",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Lively sharp-chinned face, freckled tan skin, short tousled chestnut hair, bright brown eyes, toned bare stomach",
+  "expression": "alert, cocky glance",
+  "clothes": "Cropped white quilted gambeson baring the midriff, chestnut cap with a gold feather, tight chestnut breeches, soft leather boots",
+  "weapon": "Short recurved bow, sheaf of arrows in hand",
+  "colours": [
+   "ermine white",
+   "lion gold",
+   "chestnut brown"
+  ]
+ },
+ {
+  "id": "shooter-elite-a",
+  "who": "A palace musketeer who fires, swaps and fires again with two short flintlock muskets.",
+  "member": "men-at-arms",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Rakish face, olive-tan skin, wavy black hair to the collar, curled black moustache, small chin beard, dark brown eyes",
+  "expression": "swaggering, narrowed eyes",
+  "clothes": "Crimson tabard-cloak with a white cross, white shirt open to the navel, black bandolier, tight black breeches, high black boots",
+  "weapon": "Two short flintlock muskets",
+  "colours": [
+   "crimson velvet",
+   "ermine white",
+   "black"
+  ]
+ },
+ {
+  "id": "shooter-elite-b",
+  "who": "A rampart sergeant who pumps a stream of bolts from a box-fed repeating crossbow.",
+  "member": "men-at-arms",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Wide-cheeked bold face, warm beige skin, thick curly brown hair held by a teal headband, dark blue eyes, scarred eyebrow",
+  "expression": "shouting, fierce joy",
+  "clothes": "Polished steel cuirass, puffed teal sleeves, short mail skirt over bare thighs, brass-buckled belt, knee-high steel greaves",
+  "weapon": "Brass-fitted repeating crossbow with a top bolt box",
+  "colours": [
+   "teal",
+   "polished steel",
+   "brass"
+  ]
+ },
+ {
+  "id": "shooter-boss-a",
+  "who": "The Grand Master of Crossbowmen, who shoots two war crossbows one-handed, turn about.",
+  "member": "men-at-arms",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "Broad proud face, tanned skin, forked blond beard, long blond moustache, bald under the hat, light blue eyes, gigantic bare arms",
+  "expression": "lofty, booming laugh",
+  "clothes": "Navy brigandine studded with gold, bare arms with gold armbands, wide navy beret with white plumes, slashed gold-and-navy breeches",
+  "weapon": "Two gilded steel war crossbows, one in each hand",
+  "colours": [
+   "lion gold",
+   "royal navy",
+   "ermine white"
+  ]
+ },
+ {
+  "id": "shooter-boss-b",
+  "who": "A marcher countess who shoots men for sport with a chestful of silver flintlock pistols.",
+  "member": "courtiers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Lush mature face, rosy fair skin, silver-blonde hair in a sweeping side roll, plum-painted lips, cold grey eyes",
+  "expression": "amused, pitiless stare",
+  "clothes": "Plum velvet riding coat open over a low gilt breastplate, crossed belts full of pistols, tight white breeches, tall black boots",
+  "weapon": "Pair of engraved silver flintlock pistols, more holstered",
+  "colours": [
+   "plum purple",
+   "silver",
+   "lion gold"
+  ]
+ },
+ {
+  "id": "alchemist-normal-a",
+  "who": "A junior court alchemist who lobs hissing flasks of green acid from his belt.",
+  "member": "court mages",
+  "sex": "man",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Bony adult face, sallow skin, messy mouse-brown hair, shadowed hazel eyes, singed eyebrows, stained fingertips, light stubble",
+  "expression": "nervous, spiteful squint",
+  "clothes": "Navy velvet cap, loose white shirt open to the waist, scorched brown leather apron, navy hose, belt of glowing green flasks",
+  "weapon": "Round glass flasks of hissing green acid",
+  "colours": [
+   "royal navy",
+   "acid green",
+   "leather brown"
+  ]
+ },
+ {
+  "id": "alchemist-normal-b",
+  "who": "A levy grenadier who lights iron powder bombs from a smouldering cord and hurls them.",
+  "member": "men-at-arms",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Snub-nosed bold face, soot-smudged fair skin, bright orange-red hair in a stubby tail, brown eyes, burn scar on one forearm",
+  "expression": "gritted teeth, wild eyes",
+  "clothes": "Round steel cap, short crimson jack unbuttoned at the chest, iron-grey short breeches, leather bomb satchel, grey stockings, black boots",
+  "weapon": "Round iron powder bombs, smouldering match cord",
+  "colours": [
+   "crimson velvet",
+   "iron grey",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "alchemist-elite-a",
+  "who": "The royal physician, who squirts numbing venom from a great brass syringe.",
+  "member": "court mages",
+  "sex": "man",
+  "people": "Western human",
+  "body": "mature",
+  "look": "Distinguished long face, pale lined skin, combed-back salt-and-pepper hair, short grey beard, pale violet-grey eyes behind lenses",
+  "expression": "detached, clinical interest",
+  "clothes": "White velvet robe trimmed with ermine and open at the chest, sleeves rolled to the elbow, round brass spectacles, violet sash",
+  "weapon": "Arm-long brass syringe filled with violet venom",
+  "colours": [
+   "ermine white",
+   "brass",
+   "violet"
+  ]
+ },
+ {
+  "id": "alchemist-elite-b",
+  "who": "The royal perfumer, who swings a pierced gold censer and chokes foes in rose-pink smoke.",
+  "member": "court mages",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Plump-lipped round face, milky skin, honey-blonde ringlets pinned with roses, soft green eyes, rouged cheeks",
+  "expression": "languid, pouting scorn",
+  "clothes": "Off-shoulder rose-pink silk gown slit high at the side, white fur trim, gold chain belt hung with stoppered scent vials, gold slippers",
+  "weapon": "Pierced gold censer on a long chain, trailing rose-pink smoke",
+  "colours": [
+   "rose pink",
+   "lion gold",
+   "ermine white"
+  ]
+ },
+ {
+  "id": "alchemist-boss-a",
+  "who": "The King's gold-maker, who flings molten gold from a long smoking crucible ladle.",
+  "member": "court mages",
+  "sex": "man",
+  "people": "Western human",
+  "body": "musclegut",
+  "look": "Heavy-jowled strong face, sweat-shining red-tan skin flecked with gold, bushy black beard, gold-capped teeth, glittering yellow-brown eyes",
+  "expression": "greedy, bulging glare",
+  "clothes": "Crimson velvet cap, bare hairy torso and belly, black leather apron spattered with gold, thick black gauntlets, crimson breeches",
+  "weapon": "Long iron crucible ladle brimming with molten gold",
+  "colours": [
+   "lion gold",
+   "crimson velvet",
+   "soot black"
+  ]
+ },
+ {
+  "id": "alchemist-boss-b",
+  "who": "A dowager duchess who splashes burning poison wine from a jewelled decanter.",
+  "member": "courtiers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Elegant mature face, moon-pale skin, raven hair swept up under a veil, wine-dark lips, black eyes, one painted tear",
+  "expression": "slow, poisonous smile",
+  "clothes": "Low-cut black satin mourning gown slit to the thigh, sheer black veil, ropes of white pearls, black lace gloves",
+  "weapon": "Jewelled crystal decanter of flaming dark red wine",
+  "colours": [
+   "black",
+   "wine red",
+   "pearl white"
+  ]
+ },
+ {
+  "id": "artillerist-normal-a",
+  "who": "A levy gunner who blasts scattering shot from a stout hand-cannon on a pole.",
+  "member": "men-at-arms",
+  "sex": "man",
+  "people": "Western human",
+  "body": "musclegut",
+  "look": "Fleshy blunt face, powder-blackened fair skin, thick brown walrus moustache, small blue eyes, big hairy arms, round hard belly",
+  "expression": "wincing, bracing grimace",
+  "clothes": "Dented steel cap, sleeveless powder-stained linen vest straining over the belly, navy knee breeches, black belt with powder flasks, black shoes",
+  "weapon": "Stout bronze hand-cannon on a wooden pole",
+  "colours": [
+   "royal navy",
+   "bronze",
+   "soot black"
+  ]
+ },
+ {
+  "id": "artillerist-normal-b",
+  "who": "A gun-cart crewwoman who fires a wheeled row of nine small barrels all at once.",
+  "member": "men-at-arms",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Wide-mouthed handsome face, light brown tan, dark curls tied in a crimson kerchief, brown eyes, soot across the nose",
+  "expression": "eager, bared teeth",
+  "clothes": "White shirt with rolled sleeves slipping off one shoulder, brown leather bodice, tight crimson-and-white striped breeches, grey leather boots",
+  "weapon": "Wheeled cart of nine iron barrels, smouldering linstock",
+  "colours": [
+   "ermine white",
+   "crimson velvet",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "artillerist-elite-a",
+  "who": "A siege engineer who cranks a wheeled springald and looses a sheaf of burning bolts.",
+  "member": "men-at-arms",
+  "sex": "man",
+  "people": "Western human",
+  "body": "lean",
+  "look": "Clever hawk-nosed face, tawny skin, spiky dark blond hair, grey stubble, light brown eyes, wiry arms with old burns",
+  "expression": "calculating, furrowed brow",
+  "clothes": "Brass-rimmed goggles pushed up on the brow, sleeveless ochre tunic, leather harness hung with steel tools, brown breeches, brown boots",
+  "weapon": "Wheeled wooden springald loaded with burning bolts",
+  "colours": [
+   "ochre",
+   "leather brown",
+   "polished steel"
+  ]
+ },
+ {
+  "id": "artillerist-elite-b",
+  "who": "A broad ship-castle knight who fires a bronze swivel gun from her armoured shoulder.",
+  "member": "knights of the court",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "thick",
+  "look": "Large sturdy woman, square salt-weathered face, bronzed skin, short windblown white-blonde hair, sea-green eyes, gold hoop earring",
+  "expression": "gruff, sidelong scowl",
+  "clothes": "Heavy steel plate built up over one shoulder and arm, other arm bare, sea-blue surcoat with a bronze ship, plated boots",
+  "weapon": "Bronze swivel gun resting on her shoulder",
+  "colours": [
+   "sea blue",
+   "bronze",
+   "polished steel"
+  ]
+ },
+ {
+  "id": "artillerist-boss-a",
+  "who": "The Master of the King's Ordnance, who hauls and fires a giant lion-mouthed bronze bombard.",
+  "member": "men-at-arms",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "Towering man, wide scarred face, ruddy tan skin, dark red mohawk, braided dark red beard, orange-brown eyes, burn-marked chest",
+  "expression": "bellowing, savage pride",
+  "clothes": "Long crimson coat hanging open on a bare chest, heavy gold chains, thick bronze gauntlets, black breeches, gold-buckled boots",
+  "weapon": "Giant bronze bombard with a roaring lion's-head muzzle",
+  "colours": [
+   "crimson velvet",
+   "bronze",
+   "lion gold"
+  ]
+ },
+ {
+  "id": "artillerist-boss-b",
+  "who": "The Grand Optician, who sweeps the field with a wheel-mounted burning mirror taller than herself.",
+  "member": "court mages",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Long-necked graceful woman, narrow refined face, luminous pale skin, straight waist-length white-gold hair, eyes hidden by dark lenses",
+  "expression": "aloof, tilted head",
+  "clothes": "Sheer white gown over a white bodice and short underskirt, round dark spectacles, tall gold sunburst collar, gold sandals",
+  "weapon": "Tall round gold-framed burning mirror on wheels",
+  "colours": [
+   "ermine white",
+   "lion gold",
+   "blazing yellow"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "Weather magister who shakes a clouded orb and pelts the whole field with hail.",
+  "member": "court mages",
+  "sex": "man",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Pale narrow face, high cheekbones, damp ash-blond hair to the jaw, light grey eyes, frost on his lashes.",
+  "expression": "bored disdain",
+  "clothes": "Grey-blue velvet robe hanging open over a bare smooth chest, white fur collar, navy sash, tight navy hose, soft grey boots.",
+  "weapon": "head-sized glass orb full of churning storm cloud",
+  "colours": [
+   "storm grey",
+   "royal navy",
+   "ice white"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "Chapel-glass magistra who scatters whirling shards of coloured light across every foe from a glazed staff.",
+  "member": "court mages",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Olive skin, strong nose, full lips, black hair in a thick crown braid, amber eyes, flecks of coloured light on her cheeks.",
+  "expression": "cool, level stare",
+  "clothes": "Tight bodice of leaded ruby and amber glass panes, bare shoulders, navy velvet skirt slit to the hip, gold sandals.",
+  "weapon": "tall staff topped with a round stained-glass window",
+  "colours": [
+   "royal navy",
+   "ruby red",
+   "amber"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "Royal geomancer who slams down an iron-shod staff and splits the whole field with earthquakes.",
+  "member": "court mages",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Tanned square face, short brown beard, cropped curly brown hair, green eyes, glowing green cracks running over his broad chest.",
+  "expression": "stern, heavy frown",
+  "clothes": "Malachite-green velvet robe open to the waist, sleeves torn away, brown fur collar, wide gold belt, earth-brown breeches, iron-toed boots.",
+  "weapon": "thick oak staff shod with a heavy iron block",
+  "colours": [
+   "malachite green",
+   "lion gold",
+   "earth brown"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "Royal trumpeter-mage whose long silver trumpet blasts rolling walls of sound over the whole squad.",
+  "member": "court mages",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Freckled fair skin, sharp jaw, copper hair in a high ponytail, bright hazel eyes, a gold stripe painted across her lips.",
+  "expression": "haughty, chin raised",
+  "clothes": "Short sleeveless tabard quartered crimson and gold, belted tight and open at the sides, skin-tight white hose, silver winged cap, ankle boots.",
+  "weapon": "man-long silver trumpet hung with a crimson banner",
+  "colours": [
+   "lion gold",
+   "crimson velvet",
+   "silver"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "Archmagister of the royal college who calls forking lightning down with a crystal-crowned staff.",
+  "member": "court mages",
+  "sex": "man",
+  "people": "Western human",
+  "body": "mature",
+  "look": "Handsome lined face, swept-back silver hair, trimmed white beard, glowing electric-blue eyes, branching lightning scars across his firm chest.",
+  "expression": "cold, absolute command",
+  "clothes": "Navy velvet robe embroidered with silver bolts, open down the chest, broad ermine mantle, silver chain of office, black hose.",
+  "weapon": "tall silver staff crowned with crackling blue crystals",
+  "colours": [
+   "royal navy",
+   "ermine white",
+   "electric blue"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "Mistress of the Revels who buries the field under enchanted fireworks from twin sparkling batons.",
+  "member": "courtiers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Powdered fair face, beauty spot, arched brows, towering strawberry-blonde curls pinned with sparklers, violet eyes, gold glitter over her shoulders.",
+  "expression": "wicked, delighted smile",
+  "clothes": "Tall white ruff, gold-spangled corset pushing up her bust, crimson skirts open in front and trailing behind, gold stockings, heeled shoes.",
+  "weapon": "two gilded batons spitting violet and gold sparks",
+  "colours": [
+   "crimson velvet",
+   "lion gold",
+   "spark violet"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "who": "Court magister who aims a short sceptre and looses one arrow of starlight.",
+  "member": "court mages",
+  "sex": "man",
+  "people": "Western human",
+  "body": "lean",
+  "look": "Brown skin, long elegant face, close-cropped black hair, thin moustache, dark eyes, a small silver star painted on his brow.",
+  "expression": "one eyebrow raised",
+  "clothes": "Navy velvet robe open to a silver belt over a lean bare chest, narrow ermine trim, navy hose, pointed black shoes.",
+  "weapon": "short silver sceptre with a glowing star tip",
+  "colours": [
+   "royal navy",
+   "silver",
+   "ermine white"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "who": "A heraldic magistra who hurls one glowing golden fleur-de-lis through a single foe like a dart.",
+  "member": "court mages",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Porcelain skin, fine pointed chin, straight platinum hair to the waist, pale blue eyes, gold-painted eyelids, gold light on her fingers",
+  "expression": "icy indifference",
+  "clothes": "Sleeveless navy velvet gown scattered with gold lilies, deep neckline, both sides slit to the hip, thin gold circlet, gold slippers",
+  "weapon": "Spearhead-sized fleur-de-lis of golden light above her palm",
+  "colours": [
+   "royal navy",
+   "lion gold",
+   "platinum"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "who": "Notorious wand-duellist who salutes, turns and burns one opponent with a scarlet fire bolt.",
+  "member": "court mages",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Rugged tanned face, stubbled jaw, tousled dark auburn hair, brown eyes, an old burn scar across one cheekbone.",
+  "expression": "insolent, heavy-lidded stare",
+  "clothes": "Sleeveless scarlet waistcoat unbuttoned over a muscled bare chest, tight black breeches, gold buttons, one long black duelling glove, polished black boots.",
+  "weapon": "slim blackwood wand burning scarlet at the tip",
+  "colours": [
+   "scarlet",
+   "black",
+   "lion gold"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "who": "A falconer-sorceress who casts one blazing falcon of light from her glove at one foe.",
+  "member": "court mages",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Dark brown skin, regal face, tight black curls pinned high with a white feather, golden eyes, dark painted lips",
+  "expression": "merciless, unblinking stare",
+  "clothes": "Cream velvet hunting bodice laced low over the bust, short russet-orange skirt, bare thighs, long gold-stitched falconry glove, cream boots",
+  "weapon": "Blazing falcon of white-gold light on her gloved fist",
+  "colours": [
+   "cream",
+   "russet orange",
+   "blazing gold"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "who": "Duke-magister who conjures one blazing tilting lance and hurls it clean through plate.",
+  "member": "court mages",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "Broad heavy-jawed face, thick black beard, long black hair tied back, violet eyes, dark hair over a massive chest.",
+  "expression": "proud, scornful glare",
+  "clothes": "Long violet velvet coat with ermine lapels worn open on a bare chest, gold ducal coronet, gold belt, white breeches, tall boots.",
+  "weapon": "full-length tilting lance made of blazing violet light",
+  "colours": [
+   "violet",
+   "lion gold",
+   "ermine white"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "who": "Keeper of the Crown Jewels who fires a killing red ray through a fist-sized ruby.",
+  "member": "court mages",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Golden-olive skin, heavy-lidded dark eyes, long nose, sleek black hair coiled at the nape, ruby-red lips, a red glow under her chin.",
+  "expression": "languid contempt",
+  "clothes": "Tight black gown with a plunging neckline, hung all over with rubies and gold chains, high slit, glittering diamond headdress, black gloves.",
+  "weapon": "fist-sized glowing ruby in a gold claw mount",
+  "colours": [
+   "ruby red",
+   "black",
+   "lion gold"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-a",
+  "who": "A spell-trained knight whose sword hilt pours out a lashing, lengthening blade of living quicksilver.",
+  "member": "knights of the court",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Fair skin, strong chin, short sandy hair, blue eyes, bright silver veins running up his sword hand and bare arm",
+  "expression": "gritted, burning focus",
+  "clothes": "Polished steel breastplate, one arm armoured and the other bare, navy waist cloth edged in white, tight white hose, steel greaves",
+  "weapon": "Gold sword hilt with a rippling liquid quicksilver blade",
+  "colours": [
+   "quicksilver",
+   "royal navy",
+   "ermine white"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-b",
+  "who": "Battle magistra who fences in the front rank with a rapier of clear frost.",
+  "member": "court mages",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Light brown skin, narrow face, chin-length chestnut bob, grey eyes, a thin white scar through her upper lip.",
+  "expression": "calm, measuring gaze",
+  "clothes": "Fitted silver breastplate, short white velvet coat with ice-blue lining, tight white breeches, silver knee-guards, slim white boots.",
+  "weapon": "rapier with a blade of clear ice",
+  "colours": [
+   "ermine white",
+   "ice blue",
+   "silver"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-a",
+  "who": "Mountain-border knight who grows jagged stone over his falchion and shield arm.",
+  "member": "knights of the court",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "Weathered ruddy face, broken nose, shaved head, heavy brown moustache, dark eyes, grey stone crusting one shoulder and arm.",
+  "expression": "grim, immovable scowl",
+  "clothes": "Slate-grey breastplate with no sleeves over huge bare arms, brown fur mantle, gold ram-shaped clasp, thick leather kilt, plated boots.",
+  "weapon": "stone-crusted falchion and a forearm shield of jagged rock",
+  "colours": [
+   "slate grey",
+   "earth brown",
+   "lion gold"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-b",
+  "who": "Light-footed knight who spins a glaive that throws cutting crescents of wind.",
+  "member": "knights of the court",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Sun-kissed skin, long oval face, windblown honey-blonde hair shaved on one side, sea-green eyes, a mint stripe across her nose.",
+  "expression": "keen, narrowed eyes",
+  "clothes": "Light polished breastplate with small steel wings at the shoulders, bare midriff, white hip skirt, mint silk streamers, winged greaves.",
+  "weapon": "long slender glaive trailing pale crescents of wind",
+  "colours": [
+   "mint green",
+   "polished steel",
+   "ermine white"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-a",
+  "who": "The Lord Admiral, whose huge cutlass drags a crashing wave of seawater behind every cut.",
+  "member": "knights of the court",
+  "sex": "man",
+  "people": "Western human",
+  "body": "musclegut",
+  "look": "Leathery sunburnt face, long grey-streaked brown beard dripping water, eyepatch, one sea-green eye, anchor tattoo on his thick chest.",
+  "expression": "roaring fury",
+  "clothes": "Navy admiral's coat with gold braid, open over a sea-worn belly plate and bare hairy chest, gold sash, white breeches, sea boots.",
+  "weapon": "huge broad cutlass trailing a curling wave",
+  "colours": [
+   "royal navy",
+   "sea green",
+   "lion gold"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "who": "The Crown Princess, who dances through the line with twin swords crackling with white lightning.",
+  "member": "knights of the court",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Creamy skin, proud fine-boned adult face, long golden hair lifting with static, brilliant blue eyes, sparks at her temples.",
+  "expression": "regal, daring glare",
+  "clothes": "Gold tiara, sculpted gold corselet with a low neckline, bare shoulders, navy silk skirt split on both sides, gold thigh-high greaves.",
+  "weapon": "two slim swords crackling with white lightning",
+  "colours": [
+   "royal navy",
+   "lion gold",
+   "lightning white"
+  ]
+ },
+ {
+  "id": "summoner-normal-a",
+  "who": "Court illuminator who opens a bestiary and sends inked beasts leaping off the page.",
+  "member": "court mages",
+  "sex": "man",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Pale tired face, hooked nose, messy black hair with a quill stuck in it, brown eyes, ink-black fingers.",
+  "expression": "dry, weary sneer",
+  "clothes": "Ink-stained parchment-coloured shirt unlaced to the navel, loose navy velvet robe sliding off one shoulder, black hose, soft shoes.",
+  "weapon": "open illuminated bestiary with an ink wolf leaping out",
+  "colours": [
+   "royal navy",
+   "ink black",
+   "parchment"
+  ]
+ },
+ {
+  "id": "summoner-normal-b",
+  "who": "Tapestry-mage who tugs a thread and calls a woven white stag to charge.",
+  "member": "court mages",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Rosy fair skin, round cheeks, heavy-lidded green eyes, long light-brown braid with coloured threads woven through it.",
+  "expression": "sly sidelong glance",
+  "clothes": "Low-cut crimson bodice embroidered with white flowers, layered sage thread shawl, short crimson skirt over bare legs, laced sage ankle boots.",
+  "weapon": "glowing thread leading to a woven white stag",
+  "colours": [
+   "crimson velvet",
+   "ermine white",
+   "sage green"
+  ]
+ },
+ {
+  "id": "summoner-elite-a",
+  "who": "The royal topiarist, who snips golden shears and sends clipped hedge beasts prowling into battle.",
+  "member": "court mages",
+  "sex": "man",
+  "people": "Western human",
+  "body": "mature",
+  "look": "Gaunt handsome face, sun-browned skin, sharp grey goatee, slicked salt-and-pepper hair, near-black eyes, thorn scratches on lean forearms",
+  "expression": "fussy, critical stare",
+  "clothes": "Leaf-green velvet waistcoat open on a grey-haired chest, white shirtsleeves rolled up, long buff leather apron, gold neck chain, tall boots",
+  "weapon": "Long golden shears, leafy hedge lion and hedge unicorn",
+  "colours": [
+   "leaf green",
+   "lion gold",
+   "buff"
+  ]
+ },
+ {
+  "id": "summoner-elite-b",
+  "who": "The mistress of the royal fountains, who pours rearing water stallions from a silver ewer.",
+  "member": "court mages",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Flawless pale skin, swan neck, wet silver-blonde hair combed straight back, aquamarine eyes, water beads glittering on her shoulders",
+  "expression": "languid, superior gaze",
+  "clothes": "Clinging wet aquamarine silk gown with a bare back and thigh slit, white bodice beneath, silver shell collar, bare feet, silver anklets",
+  "weapon": "Tall silver ewer, two rearing stallions of foaming water",
+  "colours": [
+   "aquamarine",
+   "silver",
+   "foam white"
+  ]
+ },
+ {
+  "id": "summoner-boss-a",
+  "who": "The King of Arms, whose great banner releases a golden lion and a crimson griffin.",
+  "member": "court mages",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Deep bronze skin, noble broad face, short black beard, shoulder-length black waves, gold eyes, heraldic lion tattooed on one arm.",
+  "expression": "solemn, commanding shout",
+  "clothes": "Stiff heraldic tabard quartered navy, crimson and gold, open at the sides over bare flanks and arms, gold herald's crown, navy hose.",
+  "weapon": "great banner with a glowing golden lion and crimson griffin",
+  "colours": [
+   "lion gold",
+   "crimson velvet",
+   "royal navy"
+  ]
+ },
+ {
+  "id": "summoner-boss-b",
+  "who": "Grand Magistra of the Heavens who calls down a star-made bear and archer with an armillary.",
+  "member": "court mages",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Rich dark skin dusted with silver freckles, full lips, floating cloud of black hair full of tiny stars, white glowing eyes.",
+  "expression": "serene, distant majesty",
+  "clothes": "Midnight-blue gown sewn with diamonds, plunging neckline, sheer starry sleeves, high slit, white fur hem, tall silver star diadem.",
+  "weapon": "spinning silver armillary, bear and archer made of stars",
+  "colours": [
+   "midnight blue",
+   "starlight silver",
+   "ermine white"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "Ward-magister who reads from a heavy book and sets golden shields before the knights.",
+  "member": "court mages",
+  "sex": "man",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Smooth warm-beige skin, gentle long face, wavy blond hair to the collarbone, blue eyes, thin gold-rimmed spectacles.",
+  "expression": "prim, unruffled calm",
+  "clothes": "White velvet robe cut wide to bare his shoulders and collarbones, gold embroidered stole, navy belt, white hose, gold slippers.",
+  "weapon": "heavy gold-clasped book, small golden shields floating around",
+  "colours": [
+   "ermine white",
+   "lion gold",
+   "royal navy"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "Field-mender who stitches soldiers' wounds shut from afar with a needle of glowing thread.",
+  "member": "court mages",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Freckled peach skin, snub nose, dark red hair in a loose bun under a white kerchief, brown eyes, needle between her lips.",
+  "expression": "brisk, no-nonsense look",
+  "clothes": "Tightly laced navy bodice over a low white blouse with rolled sleeves, short white apron, navy skirt hitched to the thigh, brown boots.",
+  "weapon": "hand-long needle trailing glowing gold thread",
+  "colours": [
+   "royal navy",
+   "ermine white",
+   "soft gold"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "Court minstrel whose enchanted lute quickens every sword arm that hears it.",
+  "member": "courtiers",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Sunny tan skin, dimpled chin, thick chestnut curls, bright blue eyes, single gold earring, smooth muscled chest.",
+  "expression": "smouldering sidelong look",
+  "clothes": "Peacock-blue doublet unlaced to the waist with slashed gold sleeves, tight parti-coloured hose, codpiece, feathered blue cap, soft boots.",
+  "weapon": "chestnut lute with glowing gold strings",
+  "colours": [
+   "peacock blue",
+   "lion gold",
+   "chestnut brown"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "Royal armourer-mage who hardens her side's steel with ringing strokes of a rune-lit hammer.",
+  "member": "court mages",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "thick",
+  "look": "Soot-streaked brown skin, wide jaw, black hair in short thick braids, glowing blue eyes, small spark burns on powerful arms.",
+  "expression": "hard, determined scowl",
+  "clothes": "Brown leather apron over a tight linen breast-band, bare strong shoulders and waist, thick elbow gloves, leather breeches, steel-capped boots.",
+  "weapon": "heavy forge hammer lit with blue runes",
+  "colours": [
+   "leather brown",
+   "polished steel",
+   "glowing blue"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "The Lord High Treasurer, who flings enchanted gold coins that swell into shields before his guards.",
+  "member": "court mages",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bear",
+  "look": "Massive florid face, forked iron-grey beard threaded with gold rings, balding crown, bushy brows, small pale eyes, thick hairy forearms",
+  "expression": "pompous, thunderous frown",
+  "clothes": "Bottle-green velvet coat with a sable collar, open over a broad hairy chest and belly, gold-plated belt, black breeches, buckled shoes",
+  "weapon": "Iron-bound coin coffer, giant glowing gold coins floating around",
+  "colours": [
+   "bottle green",
+   "lion gold",
+   "sable brown"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "The Queen, who raises her sceptre and crowns every knight before her with shielding light.",
+  "member": "courtiers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Ivory skin, majestic mature face, long rich brown hair in gold netting, cool blue-grey eyes, dark rose lips.",
+  "expression": "gracious, chilling hauteur",
+  "clothes": "Tall gold crown, plunging white gown with gold lions down the skirt, thigh slit, navy sash, long ermine-edged train.",
+  "weapon": "long gold sceptre topped with a shining crown",
+  "colours": [
+   "ermine white",
+   "lion gold",
+   "royal navy"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "A herald-magister who paints a burning black bar of disgrace across a foe's shield and chest.",
+  "member": "court mages",
+  "sex": "man",
+  "people": "Western human",
+  "body": "lean",
+  "look": "Sallow skin, hollow cheeks, long straight dark brown hair, amber eyes, one black painted stripe running down over his left eye",
+  "expression": "withering, formal contempt",
+  "clothes": "Stiff lion-gold herald's tabard with a black eagle, open sides over bare flanks and arms, flat black cap, black hose",
+  "weapon": "Spear-long brush dripping smoking black paint, small paint pail",
+  "colours": [
+   "lion gold",
+   "black",
+   "smoke grey"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "Seal-keeper magistra who flicks scalding red wax that brands and keeps on burning.",
+  "member": "court mages",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Milk-white skin, sharp cheekbones, glossy black hair with a blunt fringe, dark eyes, red-lacquered nails, beauty mark by her mouth.",
+  "expression": "disdainful pout",
+  "clothes": "Short wax-red velvet dress with a square low neckline, parchment ribbons and wax seals hanging at the hips, black stockings, black heels.",
+  "weapon": "long-handled ladle of glowing red wax, brass seal",
+  "colours": [
+   "wax red",
+   "black",
+   "parchment"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "The court jester, whose carved puppet-head stick shrieks insults that scorch whoever they name.",
+  "member": "courtiers",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Warm brown skin, chiselled face, close black beard, golden eyes, white diamond painted over one eye, smooth muscled chest",
+  "expression": "mocking, stuck-out tongue",
+  "clothes": "Three-horned crimson and turquoise cap with gold bells, wide pointed collar on a bare torso, tight diamond-patterned hose, curled shoes",
+  "weapon": "Jester's stick with a shrieking, fire-breathing carved puppet head",
+  "colours": [
+   "crimson velvet",
+   "turquoise",
+   "lion gold"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "Court portraitist who paints her enemy's likeness, then curses him by slashing the canvas.",
+  "member": "courtiers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Pale olive skin, long angular face, short tousled brown hair, piercing green eyes, a smear of crimson paint on one cheek.",
+  "expression": "critical, squinting glare",
+  "clothes": "Loose white paint-flecked smock slipping off one shoulder, belted short over bare legs, crimson velvet beret, olive stockings, flat shoes.",
+  "weapon": "small framed portrait and a sharp palette knife",
+  "colours": [
+   "ermine white",
+   "crimson velvet",
+   "olive green"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "The Lord Chamberlain, who lights a black candle for each foe and burns them from afar.",
+  "member": "courtiers",
+  "sex": "man",
+  "people": "Western human",
+  "body": "mature",
+  "look": "Candle-pale lined face, aquiline nose, long white hair combed straight back, clean-shaven, eyes glowing cold blue like small flames",
+  "expression": "quiet, deadly contempt",
+  "clothes": "Long fitted navy velvet coat with silver frogging, unfastened over a lean bare chest, white silk sash, silver key, white breeches, black shoes",
+  "weapon": "Man-high silver candelabrum of black candles burning blue",
+  "colours": [
+   "royal navy",
+   "silver",
+   "flame blue"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "The King's sorceress mistress, whose cursed crimson roses root in flesh and burst into flame.",
+  "member": "courtiers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Luminous fair skin, sultry adult face, cascading deep-red hair pinned with roses, emerald eyes, thorny vine tattoo down her bare back.",
+  "expression": "slow, poisonous smile",
+  "clothes": "Backless crimson velvet gown clinging to her hips, plunging front, high slit, thorned gold choker, long thorn-green gloves, gold heels.",
+  "weapon": "long-stemmed burning crimson roses on writhing thorned vines",
+  "colours": [
+   "crimson velvet",
+   "thorn green",
+   "lion gold"
+  ]
+ },
+ {
+  "id": "paladin-normal-a",
+  "who": "Sworn chapel knight who holds with mace and shield while his light closes comrades' wounds.",
+  "member": "knights of the court",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "Broad ruddy face, thick neck, short blond beard, cropped blond hair, calm grey eyes, a notch in one eyebrow.",
+  "expression": "steadfast, stony calm",
+  "clothes": "Heavy polished plate stretched over a huge chest, helmet off, white tabard with a gold sun, mail collar, gold-edged gauntlets.",
+  "weapon": "flanged mace and glowing white shield with gold sun",
+  "colours": [
+   "ermine white",
+   "lion gold",
+   "polished steel"
+  ]
+ },
+ {
+  "id": "paladin-normal-b",
+  "who": "Hospitaller knight who fights with a broadsword and heals by a shining silver lantern.",
+  "member": "knights of the court",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Deep brown skin, soft strong face, black hair in neat rows of braids, warm dark eyes, lantern light on her cheek.",
+  "expression": "watchful, unyielding gaze",
+  "clothes": "Fitted silver cuirass over a short mail shirt, dark blue hooded mantle with a silver star, bare thighs, silver greaves.",
+  "weapon": "broadsword and a silver lantern shining warm yellow",
+  "colours": [
+   "royal navy",
+   "silver",
+   "warm yellow"
+  ]
+ },
+ {
+  "id": "paladin-elite-a",
+  "who": "Knight-banneret who spears with his house standard and lifts the whole line beneath it.",
+  "member": "knights of the court",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Tan skin, straight nose, cleft chin, shoulder-length wavy black hair, blue eyes, sword scar running from ear to jaw.",
+  "expression": "triumphant battle cry",
+  "clothes": "Polished plate with bare upper arms, surcoat halved crimson and white with a black eagle, silver laurel circlet, long crimson scarf.",
+  "weapon": "spear-tipped standard flying a crimson and white banner",
+  "colours": [
+   "crimson velvet",
+   "ermine white",
+   "polished steel"
+  ]
+ },
+ {
+  "id": "paladin-elite-b",
+  "who": "Vigil knight who kneels in prayer, then rises unhurt behind a great shining sword.",
+  "member": "knights of the court",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Pale luminous skin, austere lovely face, cropped white-blonde hair under a veil, rose-pink eyes, faint glowing halo of dawn light.",
+  "expression": "silent, eerie devotion",
+  "clothes": "Silver breastplate and gauntlets with bare muscular shoulders, long sheer white veil, white loin-panels over plated thighs, silver sabatons.",
+  "weapon": "great two-handed sword shining dawn pink",
+  "colours": [
+   "silver",
+   "ermine white",
+   "dawn pink"
+  ]
+ },
+ {
+  "id": "paladin-boss-a",
+  "who": "The King himself, whose royal touch heals his knights and whose crowned broadsword breaks foes.",
+  "member": "knights of the court",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "Magnificent square face, full golden beard streaked grey, thick golden mane to the shoulders, amber eyes, one hand glowing gold.",
+  "expression": "imperious, lordly glower",
+  "clothes": "Heavy royal crown, gold-chased plate over an enormous chest, lion-headed shoulders, crimson velvet cloak lined with ermine, jewelled sword belt.",
+  "weapon": "massive broadsword with a crown-shaped gold hilt",
+  "colours": [
+   "crimson velvet",
+   "lion gold",
+   "ermine white"
+  ]
+ },
+ {
+  "id": "paladin-boss-b",
+  "who": "Grand Mistress of the Lion Order, whose lion-faced shield roars healing courage over her ranks.",
+  "member": "knights of the court",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Bronzed skin, bold handsome face, huge tawny curls, fierce gold-brown eyes, three claw scars across her collarbone.",
+  "expression": "fierce, bared-teeth snarl",
+  "clothes": "White enamelled plate shaped to her full figure, open neckline, tawny lion-mane mantle, navy hip cloth, gold-clawed gauntlets, white thigh greaves.",
+  "weapon": "roaring gold lion-faced shield and a heavy arming sword",
+  "colours": [
+   "ermine white",
+   "tawny gold",
+   "royal navy"
+  ]
+ },
+ {
+  "id": "animal-master-normal-a",
+  "who": "Royal falconer who casts a white gyrfalcon from his fist at enemy eyes.",
+  "member": "royal huntsmen",
+  "sex": "man",
+  "people": "Western human",
+  "body": "lean",
+  "look": "Wind-tanned narrow face, light stubble, dark blond hair tied at the nape, sharp hazel eyes, thin talon scars on one shoulder.",
+  "expression": "intent, hawkish stare",
+  "clothes": "Sleeveless hunter-green jerkin open at the throat, long brown leather hawking glove, white falcon badge, tight brown hose, soft boots.",
+  "weapon": "white gyrfalcon with spread wings on his gloved fist",
+  "colours": [
+   "hunter green",
+   "ermine white",
+   "leather brown"
+  ]
+ },
+ {
+  "id": "animal-master-normal-b",
+  "who": "Hunting-cat keeper who slips a pair of collared lynxes and follows with a knife.",
+  "member": "royal huntsmen",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Golden-tan skin, wide cheekbones, long wavy black hair in a side tail, bright green eyes, small scratches on her forearms.",
+  "expression": "sharp, eager look",
+  "clothes": "Tightly laced russet bodice with a low neckline, short navy breeches, bare thighs, gold-buckled belt, tall russet leather boots.",
+  "weapon": "two gold-collared lynxes and a long hunting knife",
+  "colours": [
+   "russet",
+   "royal navy",
+   "lion gold"
+  ]
+ },
+ {
+  "id": "animal-master-elite-a",
+  "who": "Menagerie keeper who drives a huge spotted leopard forward with chain and whip.",
+  "member": "royal huntsmen",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "Dark brown skin, heavy brow, shaved head, thick black beard, deep claw scars across a massive bare chest, one clouded eye.",
+  "expression": "menacing, hard glare",
+  "clothes": "Bare torso with black leather shoulder straps, crimson kilted breeches, broad gold-studded belt, black iron-studded wrist guards, black boots.",
+  "weapon": "huge spotted leopard on a chain, long black whip",
+  "colours": [
+   "crimson velvet",
+   "tawny gold",
+   "black"
+  ]
+ },
+ {
+  "id": "animal-master-elite-b",
+  "who": "King's boar-huntress who looses an armoured, great-tusked boar and follows with a broad boar spear.",
+  "member": "royal huntsmen",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Ruddy fair skin, square jaw, thick ginger braid over one shoulder, steel-grey eyes, tusk scar down one bare thigh.",
+  "expression": "tense, ready to charge",
+  "clothes": "Quilted bottle-green doublet, sleeveless and unbuttoned at the neck, short brown breeches, steel knee-guards, tall mud-flecked brown boots.",
+  "weapon": "steel-plated bristling boar and a broad crossbarred boar spear",
+  "colours": [
+   "bottle green",
+   "bristle brown",
+   "polished steel"
+  ]
+ },
+ {
+  "id": "animal-master-boss-a",
+  "who": "Master of the King's Hunt, whose horn sends a mountainous black aurochs crashing into the line.",
+  "member": "royal huntsmen",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bear",
+  "look": "Huge weather-beaten man, wild dark brown beard, long shaggy hair, deep-set brown eyes, thick dark fur over chest and belly.",
+  "expression": "bellowing, wild-eyed",
+  "clothes": "Dark fur coat hanging open on a bare hairy chest, brown cap with stag antlers, broad gold baldric, black leather breeches, fur boots.",
+  "weapon": "gold-banded hunting horn, mountainous black aurochs beside him",
+  "colours": [
+   "dark brown",
+   "black",
+   "lion gold"
+  ]
+ },
+ {
+  "id": "animal-master-boss-b",
+  "who": "Huntress duchess who points her ivory crop and lets the royal white lion do the killing.",
+  "member": "royal huntsmen",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Alabaster skin, exquisite aristocratic face, jet-black hair in a smooth low chignon, silver-grey eyes, thin arched brows, pale lips.",
+  "expression": "utterly bored, imperious",
+  "clothes": "Fitted navy velvet hunting habit with a deep neckline, skirt slit to the hip, ermine shoulder cape, silver buttons, tall black boots.",
+  "weapon": "slim ivory crop, great white lion in silver collar",
+  "colours": [
+   "royal navy",
+   "ermine white",
+   "silver"
+  ]
+ }
+]

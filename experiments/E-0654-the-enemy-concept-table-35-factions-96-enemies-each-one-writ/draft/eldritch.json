@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Berserker",
+   "The deep is cold and patient; hot frenzy belongs to other factions"
+  ],
+  "Ranged": [
+   "Alchemist",
+   "Their ink and venom come from their bodies, not from bottles"
+  ],
+  "Magic": [
+   "Frontline Mage",
+   "They kill with minds and tides, never with a flaming blade"
+  ],
+  "Spirit": [
+   "Paladin",
+   "Nothing here is a holy knight who lifts a battle line"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "bara",
+   "enemy": "Broad reef warden who plants a giant clam shell as his shield and stands fast",
+   "wears": "barnacled shell pauldrons, wet teal loincloth",
+   "colours": [
+    "abyss teal",
+    "pallid flesh",
+    "shell white"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "thick",
+   "enemy": "Crab-armed gate guard who catches blades between two huge spiny claw gauntlets",
+   "wears": "red crab-shell breastplate, short wrapped skirt",
+   "colours": [
+    "crab red",
+    "abyss teal",
+    "old bronze"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ox-sized nautilus horror that plugs any gap with its shell and grips whoever comes close",
+   "wears": "its own striped spiral shell",
+   "colours": [
+    "bruise magenta",
+    "ivory",
+    "deep purple"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Walking slab of thick hide, covered in heavy eyelids that open to glare blows back",
+   "wears": "nothing but folded, lidded hide",
+   "colours": [
+    "slate purple",
+    "pallid flesh",
+    "star gold"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "musclegut",
+   "enemy": "Keeper of the sunken temple who carries its bronze door as shield, with a mace",
+   "wears": "verdigris bronze harness, gold chains, wet kilt",
+   "colours": [
+    "verdigris",
+    "star gold",
+    "dark teal"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Towering arch of braided tentacles, its opening full of stars, that walks and bars everything",
+   "wears": "nothing, slick braided tentacles",
+   "colours": [
+    "deep purple",
+    "midnight blue",
+    "star gold"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "musclegut",
+   "enemy": "Toadfish-skinned wreck hauler who swings a rusted ship's anchor in slow crushing arcs",
+   "wears": "rope belt, torn sailcloth trousers",
+   "colours": [
+    "mottled brown",
+    "rust",
+    "abyss teal"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "thick",
+   "enemy": "Strong quarry woman of the seabed who brings down a maul made from mooring stone",
+   "wears": "wet chest wraps, sharkskin hip apron",
+   "colours": [
+    "stone grey",
+    "pallid flesh",
+    "sea green"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Hunched trunk-legged horror with one tentacle grown enormous, its bony end falling like a hammer",
+   "wears": "nothing, rubbery wrinkled hide",
+   "colours": [
+    "bruise magenta",
+    "bone white",
+    "deep purple"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Eyeless long-necked horror that swings its anvil-heavy skull down on whatever it hears",
+   "wears": "nothing, translucent pallid skin",
+   "colours": [
+    "pallid flesh",
+    "vein blue",
+    "bone white"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Tower-high sea colossus with a beard of tentacles that flattens whole ranks under both fists",
+   "wears": "hanging weed and crusted barnacles",
+   "colours": [
+    "abyss teal",
+    "black green",
+    "ember gold"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "athletic",
+   "enemy": "Very tall executioner of the trench who beheads with a sharpened ship's rudder",
+   "wears": "black wet hood, gold collar, slit skirt",
+   "colours": [
+    "ink black",
+    "pallid flesh",
+    "star gold"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "lean",
+   "enemy": "Eel-skinned cutter who slips between shields and slashes with two red coral knives",
+   "wears": "low wrapped loincloth, thigh straps",
+   "colours": [
+    "eel black",
+    "coral red",
+    "olive"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "slender",
+   "enemy": "Lionfish-finned stabber who darts in, pricks with venom-spine daggers, and is gone",
+   "wears": "striped wet wraps, bare midriff",
+   "colours": [
+    "russet red",
+    "cream",
+    "deep purple"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Paper-flat ray horror that slides along the floor and rears up, full of hooked mouths",
+   "wears": "nothing, velvety flat skin",
+   "colours": [
+    "shadow violet",
+    "pallid flesh",
+    "raw pink"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Stilt-thin angular horror that turns edge-on to vanish, then unfolds behind you with needle fingers",
+   "wears": "nothing, glassy folded limbs",
+   "colours": [
+    "ice violet",
+    "black",
+    "bruise magenta"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Huge colour-shifting stalker, only its gold eyes showing before eight hooked limbs close in",
+   "wears": "nothing, skin patterned like wet stone",
+   "colours": [
+    "wet slate",
+    "star gold",
+    "abyss teal"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "slender",
+   "enemy": "Dreaded harbour murderess, skin marked with bright blue rings, whose thin stiletto kills by venom",
+   "wears": "sheer wet gown slit high, pearls",
+   "colours": [
+    "bright blue",
+    "sand yellow",
+    "deep purple"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "hunk",
+   "enemy": "Shore raider with tentacle hair who fights in line with a barbed bronze trident",
+   "wears": "scale-hide kilt, one shell shoulder guard",
+   "colours": [
+    "abyss teal",
+    "bronze",
+    "pallid flesh"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "athletic",
+   "enemy": "Finned raider who fences with a swordfish bill and parries with a small turtle-shell buckler",
+   "wears": "sharkskin top, wrapped loincloth",
+   "colours": [
+    "silver blue",
+    "sea green",
+    "ivory"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Upright squid-headed horror that lashes with two whip arms and cuts with two bone-bladed ones",
+   "wears": "nothing, glistening spotted skin",
+   "colours": [
+    "bruise magenta",
+    "deep purple",
+    "bone white"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-high starfish horror that cartwheels into the fight, striking with any of five barbed limbs",
+   "wears": "nothing, pebbled spiny skin",
+   "colours": [
+    "star gold",
+    "orange",
+    "deep purple"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "bara",
+   "enemy": "Undefeated champion of the sunken city who duels all comers with a long coral glaive",
+   "wears": "gold shell half-armour, purple sash, bare chest",
+   "colours": [
+    "star gold",
+    "royal purple",
+    "coral pink"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "curvy",
+   "enemy": "Raider captain with a cutlass, her long hair tentacles each wielding a dagger of their own",
+   "wears": "drowned admiral's open coat, bandeau, tall boots",
+   "colours": [
+    "navy blue",
+    "tarnished gold",
+    "bruise magenta"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Low crawling horror with a long barrel snout that takes aim and spits one hard black pearl",
+   "wears": "nothing, ribbed leathery hide",
+   "colours": [
+    "murky teal",
+    "black",
+    "pallid flesh"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Knee-high cone snail horror that waits quite still, then fires a single venomed harpoon tooth",
+   "wears": "its patterned cone shell",
+   "colours": [
+    "amber",
+    "cream",
+    "bruise magenta"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "lean",
+   "enemy": "White-eyed trench archer who feels ripples in the air and looses heavy whalebone arrows",
+   "wears": "grey eel-leather bracers, low loincloth",
+   "colours": [
+    "pallid flesh",
+    "charcoal",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "athletic",
+   "enemy": "Whale killer who braces a huge salvaged ship's arbalest and shoots one harpoon through two men",
+   "wears": "oiled sealskin corset, hip wraps, boots",
+   "colours": [
+    "seal brown",
+    "abyss teal",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Colossal gaunt horror that draws its own splayed ribs like a bow, loosing one bone shaft",
+   "wears": "nothing, taut grey hide over long bones",
+   "colours": [
+    "storm grey",
+    "bone white",
+    "deep purple"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "mad prophet",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Blindfolded stargazer who shoots a star-iron longbow at where her visions say you will stand",
+   "wears": "ragged star-sewn robe open at thighs, blindfold",
+   "colours": [
+    "midnight blue",
+    "star gold",
+    "silver"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "slender",
+   "enemy": "Quick reef hunter who rattles off urchin-spine arrows from a short horn bow",
+   "wears": "net sash, short wet wrap",
+   "colours": [
+    "sea green",
+    "urchin purple",
+    "tan"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "curvy",
+   "enemy": "Puffer-cheeked needle shooter who blows dart after dart from a long reed-coral pipe",
+   "wears": "spotted fishskin bikini, dart bandolier",
+   "colours": [
+    "sand yellow",
+    "white",
+    "abyss teal"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Barrel-sized rolling urchin horror that stops, bristles, and looses its long spines in volleys",
+   "wears": "nothing but black glossy spines",
+   "colours": [
+    "black",
+    "violet",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Creeping anemone horror with a head of eye-stalks, each flicking thin violet rays in turn",
+   "wears": "nothing, soft fleshy column",
+   "colours": [
+    "bruise magenta",
+    "acid green",
+    "pallid flesh"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "hunk",
+   "enemy": "Infamous wreck corsair firing two hand crossbows while his tentacle beard reloads them",
+   "wears": "rotted velvet coat, bare chest, sash",
+   "colours": [
+    "wine red",
+    "abyss teal",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Tree-tall feather star horror whose swaying plumed arms fling barbs without ever stopping",
+   "wears": "nothing, feathery jointed arms",
+   "colours": [
+    "crimson",
+    "star gold",
+    "black"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "bara",
+   "enemy": "Front-rank spearfisher who hurls barbed bone harpoons from a quiver on his back",
+   "wears": "wide sharkskin belt, wet loincloth",
+   "colours": [
+    "shark grey",
+    "bone white",
+    "abyss teal"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "thick",
+   "enemy": "Sturdy shell gatherer who pelts foes with heavy spiked murex shells from her net bag",
+   "wears": "knotted net over wet wraps",
+   "colours": [
+    "shell pink",
+    "murex purple",
+    "sea green"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Barrel-chested horror with long coiling arms that hurls the cannonballs it gathers from wrecks",
+   "wears": "rusted chains tangled round its body",
+   "colours": [
+    "rust",
+    "deep purple",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Squat spinning horror that whirls about and lets fly bone discs grown along its back",
+   "wears": "rows of overlapping bone discs",
+   "colours": [
+    "bone white",
+    "teal",
+    "raw pink"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "bear",
+   "enemy": "Legendary leviathan hunter who throws a chained harpoon and drags his catch to him",
+   "wears": "whale-hide mantle, tooth necklace, heavy kilt",
+   "colours": [
+    "whale grey",
+    "ivory",
+    "dark red"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "athletic",
+   "enemy": "Temple games champion whose razor-edged gold discs curve through a whole squad and return",
+   "wears": "gold bands, white wet wraps, bare legs",
+   "colours": [
+    "star gold",
+    "white",
+    "violet"
+   ]
+  },
+  {
+   "id": "artillerist-normal-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Waist-high barrel sponge horror on stubby feet that lobs bursting clots of bile over everyone",
+   "wears": "nothing, porous ribbed body",
+   "colours": [
+    "sulphur yellow",
+    "bruise magenta",
+    "brown"
+   ]
+  },
+  {
+   "id": "artillerist-normal-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bloated bellows-bodied squid horror that swells up and hoses the whole line with scalding ink",
+   "wears": "nothing, stretched shiny skin",
+   "colours": [
+    "ink black",
+    "rose pink",
+    "deep purple"
+   ]
+  },
+  {
+   "id": "artillerist-elite-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "musclegut",
+   "enemy": "Barrel-lunged horn blower whose man-sized war conch blasts everyone off their feet",
+   "wears": "gold neck rings, wide kelp skirt",
+   "colours": [
+    "conch pink",
+    "kelp green",
+    "star gold"
+   ]
+  },
+  {
+   "id": "artillerist-elite-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "voluptuous",
+   "enemy": "Siege breaker who hefts a giant pistol-shrimp claw, its snap sending shockwaves through all",
+   "wears": "shell bustier, leather straps, short trousers",
+   "colours": [
+    "orange",
+    "abyss teal",
+    "cream"
+   ]
+  },
+  {
+   "id": "artillerist-boss-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "House-sized crab horror with smoking sea-vents on its back that rain boiling black water",
+   "wears": "chimneys of crusted black rock",
+   "colours": [
+    "volcanic black",
+    "ember orange",
+    "pallid flesh"
+   ]
+  },
+  {
+   "id": "artillerist-boss-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Huge heap of upright throats, ranked like organ pipes, whose joined scream strikes everyone",
+   "wears": "nothing, ringed wet gullets",
+   "colours": [
+    "raw pink",
+    "ivory",
+    "bruise magenta"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "slender",
+   "enemy": "Dark-skinned angler man whose swaying brow lure leaves foes drowsy and slow",
+   "wears": "black wet wraps low on hips",
+   "colours": [
+    "ink black",
+    "lure green",
+    "deep purple"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "curvy",
+   "enemy": "Cuttlefish-skinned dancer whose rippling colour bands dazzle eyes and weaken sword arms",
+   "wears": "thin gold chains, small wet silks",
+   "colours": [
+    "bruise magenta",
+    "turquoise",
+    "star gold"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "mad prophet",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "enemy": "Handsome ruined scholar who reads from a dripping book and makes foes forget their training",
+   "wears": "torn purple scholar's robe, bare chest",
+   "colours": [
+    "faded purple",
+    "parchment",
+    "ink black"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "mad prophet",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Wild-haired geometer who draws glowing spirals in the air that drag every step backwards",
+   "wears": "chalk-stained open robe, laced bodice",
+   "colours": [
+    "chalk white",
+    "abyss teal",
+    "dusty plum"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Wagon-sized floating brain trailing veils and feelers, each pulse of it emptying minds of will",
+   "wears": "nothing, drifting translucent veils",
+   "colours": [
+    "bruise magenta",
+    "pale lilac",
+    "vein blue"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Tall horror of hanging skin folds whose turning spiral face saps all who look",
+   "wears": "nothing, robe-like folds of flesh",
+   "colours": [
+    "pallid flesh",
+    "deep purple",
+    "black"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "hunk",
+   "enemy": "Trench caster who lowers his coral staff and brings deep-sea pressure down on everyone",
+   "wears": "heavy gold collar, long wet loincloth",
+   "colours": [
+    "midnight blue",
+    "coral red",
+    "star gold"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "slender",
+   "enemy": "Glow-freckled caster who scatters clouds of sea sparkle that burst among the whole squad",
+   "wears": "sheer teal wraps, shell hairpins",
+   "colours": [
+    "abyss teal",
+    "glowing blue",
+    "pallid flesh"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Goblet-shaped horror ringed with eyes that all snap open together in one mind blast",
+   "wears": "nothing, waxy stemmed body",
+   "colours": [
+    "pale lilac",
+    "star gold",
+    "bruise magenta"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Drifting black man-o'-war with a sail crest, its long stingers throwing lightning on all sides",
+   "wears": "nothing, taut bladder and stingers",
+   "colours": [
+    "black",
+    "electric blue",
+    "violet"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Vast knot of tentacles clutching a dying star, loosening its coils to burn everything",
+   "wears": "nothing, scorched black tentacles",
+   "colours": [
+    "star gold",
+    "black",
+    "deep purple"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "voluptuous",
+   "enemy": "High priestess of the trench who opens a roaring whirlpool in the sky above her foes",
+   "wears": "tall gold headdress, purple gown slit high",
+   "colours": [
+    "royal purple",
+    "star gold",
+    "sea green"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Stooped horror with a forked head that grows a violet spark between its prongs, then looses it",
+   "wears": "nothing, damp hanging hide",
+   "colours": [
+    "dull purple",
+    "bright violet",
+    "grey"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Rearing lamprey horror whose ring of teeth gathers light into one thin searing beam",
+   "wears": "nothing, slimy banded skin",
+   "colours": [
+    "olive",
+    "raw pink",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "lean",
+   "enemy": "Electric-eel sorcerer who charges a two-pronged bronze staff and throws one huge lightning bolt",
+   "wears": "copper armbands, dark wet hip wrap",
+   "colours": [
+    "electric yellow",
+    "eel black",
+    "copper"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "slender",
+   "enemy": "Cold-eyed pearl witch who squeezes a black pearl's water into one spear-thin piercing jet",
+   "wears": "backless pearl-strung gown, long gloves",
+   "colours": [
+    "pearl white",
+    "black",
+    "abyss teal"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Giant three-lobed eye cowled in leathery wings that opens fully to burn one victim away",
+   "wears": "nothing, enfolding bat-like wings",
+   "colours": [
+    "burning crimson",
+    "black",
+    "bruise magenta"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "mad prophet",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "mature",
+   "enemy": "Disgraced court astronomer who turns his bronze astrolabe and drops a falling star on one foe",
+   "wears": "ragged indigo silk robe, bare chest",
+   "colours": [
+    "indigo",
+    "star gold",
+    "bronze"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "bear",
+   "enemy": "Wreck ringer who tolls a drowned ship's bell, and grasping tentacles rise from the ground",
+   "wears": "ragged sailcloth cloak, rope-tied loincloth",
+   "colours": [
+    "verdigris",
+    "sail grey",
+    "deep purple"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "curvy",
+   "enemy": "Casket keeper who opens a shell-crusted box and lets out ghostly snapping lantern fish",
+   "wears": "fishnet shawl, scalloped top, long skirt",
+   "colours": [
+    "abyss teal",
+    "lantern yellow",
+    "shell pink"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "mad prophet",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bear",
+   "enemy": "Paint-smeared visionary who brushes doorways onto the air, through which horrors' limbs reach out",
+   "wears": "paint-stained robe tied at the waist",
+   "colours": [
+    "bruise magenta",
+    "ash grey",
+    "star gold"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "mad prophet",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "voluptuous",
+   "enemy": "Sleepwalking seer with closed eyes whose nightmares step out and fight around her",
+   "wears": "tattered sheer nightgown, trailing purple blanket",
+   "colours": [
+    "pale lilac",
+    "deep purple",
+    "white"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ship-sized squid mother whose glowing egg strings hatch many-eyed eels into the fight",
+   "wears": "long curtains of glowing eggs",
+   "colours": [
+    "pallid flesh",
+    "egg amber",
+    "abyss teal"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Giant seven-fingered hand reaching from a starry rift, an eye in its palm, beckoning horrors through",
+   "wears": "nothing, starlit cracked skin",
+   "colours": [
+    "deep purple",
+    "star gold",
+    "ash white"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "hunk",
+   "enemy": "Frilled bubble blower who puffs hard shimmering spheres around his allies from a curved horn",
+   "wears": "shell-bead belt, short teal wrap",
+   "colours": [
+    "turquoise",
+    "pearl white",
+    "coral pink"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "voluptuous",
+   "enemy": "Temple bearer who pours glowing brine from a gold ewer to close her allies' wounds",
+   "wears": "wet white drape, gold girdle",
+   "colours": [
+    "white",
+    "star gold",
+    "glowing teal"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bulbous many-handed horror that spins glowing membrane and drapes it over allies as armour",
+   "wears": "loose sheets of glowing membrane",
+   "colours": [
+    "pale lilac",
+    "sea green",
+    "pallid flesh"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Shuffling cluster of giant tube worms whose red plumes fan healing gold light over allies",
+   "wears": "chalky white tubes, crusted together",
+   "colours": [
+    "blood red",
+    "chalk white",
+    "star gold"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "mature",
+   "enemy": "King of the sunken city whose raised sceptre wraps his whole court in shielding tides",
+   "wears": "barnacled crown, rotted royal mantle, gold belt",
+   "colours": [
+    "star gold",
+    "royal purple",
+    "abyss teal"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "mad prophet",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Famed oracle with a bronze mirror who foresees each blow and wards allies before it lands",
+   "wears": "frayed magenta silks, bare shoulders, gold hairpins",
+   "colours": [
+    "bruise magenta",
+    "bronze",
+    "black"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "lean",
+   "enemy": "Ink-fingered curser who slaps glowing handprints onto foes, where they smoulder and burn",
+   "wears": "ink-stained wrappings on arms and hips",
+   "colours": [
+    "ink black",
+    "violet",
+    "pallid flesh"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "thick",
+   "enemy": "Swamp-green tide witch who shakes a rattle of sailors' teeth and rots flesh with brine",
+   "wears": "kelp skirt, tooth necklaces, chest wrap",
+   "colours": [
+    "kelp green",
+    "tooth ivory",
+    "brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Branching candelabra horror whose tentacle tips hold cold violet flames that brand and burn",
+   "wears": "nothing, dripping wax-like skin",
+   "colours": [
+    "wax white",
+    "cold violet",
+    "deep purple"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Heron-legged horror that writes burning signs on its victims with one long inky finger",
+   "wears": "nothing, sparse wet black feelers",
+   "colours": [
+    "black",
+    "ember gold",
+    "abyss teal"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "mad prophet",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "enemy": "Notorious doomsayer covered in star signs that blaze as he curses foes by name",
+   "wears": "ragged gold-yellow robe off both shoulders",
+   "colours": [
+    "faded yellow",
+    "star gold",
+    "deep purple"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "curvy",
+   "enemy": "Octopus-haired sea witch whose spectral tentacles leave burning sucker marks on everyone they touch",
+   "wears": "plunging black gown, gold octopus brooch",
+   "colours": [
+    "black",
+    "bruise magenta",
+    "abyss teal"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "hunk",
+   "enemy": "Crab herder with a hooked pole who sets his pony-sized snapping crab on foes",
+   "wears": "crab-shell knee guards, rope harness, loincloth",
+   "colours": [
+    "crab orange",
+    "sea green",
+    "rope tan"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "athletic",
+   "enemy": "Eel tamer who whistles through a bone flute, sending a moray gliding through the air",
+   "wears": "eelskin halter, long forearm wraps",
+   "colours": [
+    "moray green",
+    "mustard yellow",
+    "abyss teal"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "bara",
+   "enemy": "Scarred lantern keeper who unchains a bull-sized anglerfish walking on thick fin legs",
+   "wears": "chain wrapped chest, heavy leather kilt",
+   "colours": [
+    "dark brown",
+    "lantern green",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "slender",
+   "enemy": "Elegant tamer whose great violet octopus lies across her shoulders and leaps at faces",
+   "wears": "wet velvet corset, torn lace skirt",
+   "colours": [
+    "violet",
+    "faded lace",
+    "deep blue"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "musclegut",
+   "enemy": "Lord of the beast pens who goads a three-jawed shark horror that walks on its fins",
+   "wears": "sharktooth crown, open sea-lord's coat",
+   "colours": [
+    "shark grey",
+    "dark crimson",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "athletic",
+   "enemy": "Trench huntress with a barbed spear who fights beside a wagon-sized armoured isopod",
+   "wears": "pale chitin bikini armour, tall greaves",
+   "colours": [
+    "pallid flesh",
+    "chitin lilac",
+    "dark teal"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "lean",
+   "enemy": "Slippery temple wrestler who strikes with webbed palms while his slime seals every wound",
+   "wears": "tight wrapped loincloth, wrapped ankles",
+   "colours": [
+    "pale green",
+    "pallid flesh",
+    "purple"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "deep one",
+   "sex": "woman",
+   "people": "deep one",
+   "body": "athletic",
+   "enemy": "Mantis-shrimp-shelled boxer whose hard knuckles punch faster than the eye can follow",
+   "wears": "bright wrapped top, short split skirt",
+   "colours": [
+    "peacock green",
+    "vermilion",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Calm upright octopus horror that parries, grips and strikes with eight arms while its skin heals",
+   "wears": "one string of black prayer pearls",
+   "colours": [
+    "ochre",
+    "abyss teal",
+    "black"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Rolling ball of pallid arms with one central eye that pummels foes with dozens of fists",
+   "wears": "nothing, bare pallid arms",
+   "colours": [
+    "pallid flesh",
+    "bruise magenta",
+    "gold"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "deep one",
+   "sex": "man",
+   "people": "deep one",
+   "body": "bara",
+   "enemy": "Grandmaster of the sunken temple who fights with bare fists and four tentacles from his back",
+   "wears": "purple sash trousers, gold prayer beads",
+   "colours": [
+    "deep purple",
+    "star gold",
+    "sea green"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "horror",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Giant sinewy horror with too many elbows, striking bare-handed from every angle while its wounds reknit",
+   "wears": "nothing, glistening skinless-looking cords of muscle",
+   "colours": [
+    "bruise magenta",
+    "pallid flesh",
+    "abyss teal"
+   ]
+  }
+ ],
+ "read": true
+}

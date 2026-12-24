@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Berserker",
+   "Stone is patient and hard; raging with low defence contradicts it."
+  ],
+  "Ranged": [
+   "Alchemist",
+   "Statues and roof beasts neither brew, bottle nor carry potions."
+  ],
+  "Magic": [
+   "Summoner",
+   "Each one wakes by itself; none calls up the others."
+  ],
+  "Spirit": [
+   "Animal Master",
+   "Stone beasts here are members themselves, nobody's trained animals."
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "hunk",
+   "enemy": "Tomb knight risen from his slab, holding the line behind a tall carved shield",
+   "wears": "carved granite plate, open-faced helm",
+   "colours": [
+    "granite grey",
+    "pale lichen",
+    "dull iron"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "gargoyle",
+   "sex": "woman",
+   "people": "gargoyle",
+   "body": "curvy",
+   "enemy": "Horned porch gargoyle who locks broad wings before her like a wall and shoves",
+   "wears": "carved slate breastband and short hip drape",
+   "colours": [
+    "slate blue",
+    "moss green",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "living statue",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ox-sized stone tortoise bearing an inscribed tablet, blocks the path and bites hard",
+   "wears": "",
+   "colours": [
+    "moss green",
+    "limestone cream",
+    "faded red"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "voluptuous",
+   "enemy": "City-gate goddess with a crown of towers, stops charges with her gate-shaped shield",
+   "wears": "tower crown, clinging sandstone gown, carved girdle",
+   "colours": [
+    "honey sandstone",
+    "terracotta",
+    "weathered bronze"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "gargoyle",
+   "sex": "man",
+   "people": "gargoyle",
+   "body": "bara",
+   "enemy": "The cathedral giant, a towering horned gargoyle sheltering others behind a bronze church door",
+   "wears": "carved stone loincloth, heavy buttress-shaped pauldrons",
+   "colours": [
+    "dark granite",
+    "verdigris",
+    "pale lichen"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "living statue",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Winged bull colossus with a bearded king's face, walls off roads and tramples attackers",
+   "wears": "tall horned crown, carved braided harness",
+   "colours": [
+    "pale alabaster",
+    "lapis blue",
+    "ochre"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "bara",
+   "enemy": "Balcony-bearing atlas who left his post, slowly swinging a length of fluted column",
+   "wears": "knotted limestone loincloth",
+   "colours": [
+    "limestone cream",
+    "soot black",
+    "moss green"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "gargoyle",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Squat ox-headed gutter beast that rears slowly and drops both forehooves on one foe",
+   "wears": "",
+   "colours": [
+    "dark slate",
+    "rust brown",
+    "pale lichen"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "curvy",
+   "enemy": "Blindfolded courthouse Justice who lifts a huge sword slowly and never misses its fall",
+   "wears": "blindfold, one-shouldered marble gown, bronze belt",
+   "colours": [
+    "white marble",
+    "weathered bronze",
+    "wine red"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "musclegut",
+   "enemy": "Bronze smith from the guildhall front, bringing down a sledgehammer big as an anvil",
+   "wears": "cast bronze apron, heavy bracers",
+   "colours": [
+    "weathered bronze",
+    "verdigris",
+    "soot black"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "living statue",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Temple elephant colossus that stamps the ground flat and swings great bronze-capped tusks",
+   "wears": "carved stone saddlecloth, bronze brow plate",
+   "colours": [
+    "red sandstone",
+    "weathered bronze",
+    "faded turquoise"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "hunk",
+   "enemy": "Bronze harbour colossus, wading ashore to bring a ship's anchor down on one fighter",
+   "wears": "sunray crown, bronze hip drape, barnacles",
+   "colours": [
+    "sea-green verdigris",
+    "dark bronze",
+    "barnacle white"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "gargoyle",
+   "sex": "woman",
+   "people": "gargoyle",
+   "body": "slender",
+   "enemy": "Bat-winged roof-croucher who drops without a sound and rakes with long stone claws",
+   "wears": "cropped carved wrap, thin stone loincloth",
+   "colours": [
+    "charcoal",
+    "slate blue",
+    "amber"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "gargoyle",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Cat-sized, bat-eared gutter grotesque that scuttles low and snaps at ankles and knees",
+   "wears": "",
+   "colours": [
+    "moss green",
+    "granite grey",
+    "yellow"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "gargoyle",
+   "sex": "man",
+   "people": "gargoyle",
+   "body": "slender",
+   "enemy": "Shingle-skinned gargoyle who lies flat as roofing, then springs up with twin hooked knives",
+   "wears": "overlapping slate kilt, stone half-mask",
+   "colours": [
+    "blue-black slate",
+    "ash grey",
+    "copper"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "curvy",
+   "enemy": "Temple-frieze dancer who whirls between foes, cutting with a pair of curved bronze knives",
+   "wears": "carved jewelled bodice, hip chains, ankle bells",
+   "colours": [
+    "rose sandstone",
+    "gold",
+    "peacock blue"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "gargoyle",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Great winged panther of polished basalt that pounces from belfries and vanishes back upward",
+   "wears": "",
+   "colours": [
+    "polished black",
+    "violet grey",
+    "pale green"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "gargoyle",
+   "sex": "man",
+   "people": "gargoyle",
+   "body": "hunk",
+   "enemy": "Notorious scar-faced roof killer, dives on wide wings and stabs with an iron spire-tip",
+   "wears": "torn stone half-cloak, carved low-slung loincloth",
+   "colours": [
+    "storm grey",
+    "oxblood",
+    "black iron"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "gargoyle",
+   "sex": "man",
+   "people": "gargoyle",
+   "body": "hunk",
+   "enemy": "Curl-horned chapel gargoyle keeping watch over the porch with a plain, well-handled halberd",
+   "wears": "carved shoulder plate, stone kilt",
+   "colours": [
+    "granite grey",
+    "moss green",
+    "dull iron"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "athletic",
+   "enemy": "Marble sentinel from a treasury stair, fighting steadily with spear and round shield",
+   "wears": "crested helm, carved cuirass, short pleated skirt",
+   "colours": [
+    "white marble",
+    "faded crimson",
+    "weathered bronze"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "mature",
+   "enemy": "Terracotta captain from an emperor's buried army, fencing coolly with a straight bronze sword",
+   "wears": "terracotta lamellar coat, knotted scarf, topknot cap",
+   "colours": [
+    "terracotta",
+    "faded teal",
+    "bronze"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "gargoyle",
+   "sex": "woman",
+   "people": "gargoyle",
+   "body": "curvy",
+   "enemy": "Ram-horned bridge gargoyle who fights with trident and lashing tail against all toll-breakers",
+   "wears": "carved scale top, split stone skirt",
+   "colours": [
+    "river-stone brown",
+    "moss green",
+    "pewter"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "voluptuous",
+   "enemy": "Bronze warrior queen from the city square, down from her pedestal with a longsword",
+   "wears": "crown, bronze breastplate, thigh-split cast skirt",
+   "colours": [
+    "dark bronze",
+    "verdigris",
+    "gold"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "gargoyle",
+   "sex": "man",
+   "people": "gargoyle",
+   "body": "bara",
+   "enemy": "Broken-horned captain of the cathedral roofs, fighting with stone falchion, wings and tail",
+   "wears": "lead-trimmed gorget, belted stone loincloth",
+   "colours": [
+    "dark slate",
+    "lead grey",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "slender",
+   "enemy": "Bronze huntress from a palace garden, holding perfectly still before each long bow shot",
+   "wears": "short bronze tunic, crescent circlet, sandals",
+   "colours": [
+    "weathered bronze",
+    "leaf green",
+    "silver"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "gargoyle",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Heron-necked spout gargoyle that aims for ages, then spits one heavy stone bolt",
+   "wears": "",
+   "colours": [
+    "pale limestone",
+    "grey-blue",
+    "water-stain black"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "gargoyle",
+   "sex": "man",
+   "people": "gargoyle",
+   "body": "lean",
+   "enemy": "Hooded one-eyed steeple gargoyle, picking off captains with a massive stone-stocked crossbow",
+   "wears": "carved hood and mantle, stone loincloth",
+   "colours": [
+    "ash grey",
+    "dark moss",
+    "brass"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "athletic",
+   "enemy": "Desert tomb archer in a carved falcon headdress, killing across dunes with a greatbow",
+   "wears": "falcon headdress, broad collar, narrow linen-carved skirt",
+   "colours": [
+    "golden sandstone",
+    "lapis blue",
+    "black"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "bara",
+   "enemy": "Hill-top granite colossus, a kneeling archer whose every arrow is long as a lance",
+   "wears": "carved lion pelt, stone loincloth, archer's bracer",
+   "colours": [
+    "pink granite",
+    "tawny",
+    "pale lichen"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "gargoyle",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Giant horned belfry owl that fixes one victim, then launches a sword-long slate feather",
+   "wears": "",
+   "colours": [
+    "blue slate",
+    "bone white",
+    "orange"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "gargoyle",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-long serpent spout, coiled upright and spitting a rapid stream of sharp gravel",
+   "wears": "",
+   "colours": [
+    "moss green",
+    "wet slate",
+    "lead grey"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "lean",
+   "enemy": "Glazed-tile archer stepped out of a palace wall, loosing arrows in even rhythm",
+   "wears": "patterned glazed robe open to waist, headband",
+   "colours": [
+    "turquoise",
+    "ochre",
+    "cream"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "gargoyle",
+   "sex": "woman",
+   "people": "gargoyle",
+   "body": "slender",
+   "enemy": "Swallow-winged tower gargoyle, hovering out of reach while working a quick repeating crossbow",
+   "wears": "carved bandeau, bolt belts, stone hip wrap",
+   "colours": [
+    "dove grey",
+    "rust red",
+    "brass"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "hunk",
+   "enemy": "Bronze war-memorial officer, striding forward and firing a pair of flintlock pistols by turns",
+   "wears": "cast open greatcoat, sash, tall boots",
+   "colours": [
+    "dark bronze",
+    "verdigris",
+    "powder black"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "gargoyle",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Seven-necked gutter hydra off a cathedral roof, each lead-lipped mouth spitting stones by turns",
+   "wears": "",
+   "colours": [
+    "lead grey",
+    "granite",
+    "algae green"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "curvy",
+   "enemy": "Marble mistress of the great fountain, shooting rapid water needles from two tilted urns",
+   "wears": "wet-look marble drape, shell diadem",
+   "colours": [
+    "white marble",
+    "aqua",
+    "rose gold"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "hunk",
+   "enemy": "Marble athlete from an old arena, spinning on his heel to hurl bronze discuses",
+   "wears": "narrow carved loincloth, laurel wreath",
+   "colours": [
+    "cream marble",
+    "weathered bronze",
+    "olive green"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "gargoyle",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Long-armed monkey gargoyle that hugs a stack of roof slates and flings them edge-on",
+   "wears": "",
+   "colours": [
+    "brown stone",
+    "blue slate",
+    "yellow lichen"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "voluptuous",
+   "enemy": "Harvest goddess from a granary front, sending bronze sickles spinning through the front rank",
+   "wears": "wheat crown, low-draped sandstone gown",
+   "colours": [
+    "warm sandstone",
+    "wheat gold",
+    "poppy red"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "gargoyle",
+   "sex": "man",
+   "people": "gargoyle",
+   "body": "bara",
+   "enemy": "Tusked roof gargoyle carrying a bundle of iron railings, throwing them like javelins",
+   "wears": "chain sash, ragged stone loincloth",
+   "colours": [
+    "dark granite",
+    "rust orange",
+    "black iron"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "bear",
+   "enemy": "Bearded sea god from a harbour fountain, hurling a chained trident and hauling it back",
+   "wears": "seaweed-carved hip drape, coral crown",
+   "colours": [
+    "verdigris",
+    "deep teal",
+    "coral"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "living statue",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "House-sized temple toad that scoops up boulders and slings them with its stone tongue",
+   "wears": "carved necklace of huge round coins",
+   "colours": [
+    "jade green",
+    "dull gold",
+    "moss"
+   ]
+  },
+  {
+   "id": "artillerist-normal-a",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "bear",
+   "enemy": "Bronze fortress gunner, bracing a fat hand cannon that sprays everyone with stone shot",
+   "wears": "cast sleeveless jerkin, kettle hat, breeches",
+   "colours": [
+    "brown bronze",
+    "verdigris",
+    "soot black"
+   ]
+  },
+  {
+   "id": "artillerist-normal-b",
+   "member": "gargoyle",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Pot-bellied, wide-mouthed spout gargoyle that heaves molten lead over the whole enemy line",
+   "wears": "",
+   "colours": [
+    "scorched grey",
+    "molten orange",
+    "lead grey"
+   ]
+  },
+  {
+   "id": "artillerist-elite-a",
+   "member": "gargoyle",
+   "sex": "woman",
+   "people": "gargoyle",
+   "body": "thick",
+   "enemy": "Broad-shouldered belfry gargoyle swinging a great bronze bell whose toll batters everyone",
+   "wears": "rope-carved harness top, stone hip cloth",
+   "colours": [
+    "warm grey",
+    "weathered bronze",
+    "faded violet"
+   ]
+  },
+  {
+   "id": "artillerist-elite-b",
+   "member": "living statue",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bronze crocodile cast as a fortress cannon, crawling forward to blast from its throat",
+   "wears": "",
+   "colours": [
+    "verdigris",
+    "dark bronze",
+    "fire orange"
+   ]
+  },
+  {
+   "id": "artillerist-boss-a",
+   "member": "gargoyle",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Vast hunched organ-loft gargoyle, organ pipes rising from its back and blasting the squad",
+   "wears": "",
+   "colours": [
+    "black granite",
+    "tarnished silver",
+    "deep red"
+   ]
+  },
+  {
+   "id": "artillerist-boss-b",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "voluptuous",
+   "enemy": "Winged Victory from a triumphal arch, flattening whole ranks with her long war trumpet",
+   "wears": "windblown marble gown slit high, laurel crown",
+   "colours": [
+    "white marble",
+    "gold",
+    "storm blue"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "curvy",
+   "enemy": "Snake-haired temple statue whose slow stare stiffens arms and legs like setting plaster",
+   "wears": "draped green-marble skirt, serpent breastband",
+   "colours": [
+    "green marble",
+    "ivory",
+    "copper"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "living statue",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Knee-high squatting soapstone idol with huge eyes, humming until weapons droop in hands",
+   "wears": "carved feather headdress, bead collar",
+   "colours": [
+    "soapstone green",
+    "faded red",
+    "bone white"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "lean",
+   "enemy": "Cloister saint with one finger to his lips, stealing voices and slowing every step",
+   "wears": "carved open cowl, rope-belted stone skirt",
+   "colours": [
+    "pale limestone",
+    "umber",
+    "candle yellow"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "slender",
+   "enemy": "Veiled marble mourner whose sheer drifting stone veil dims eyes and saps strength",
+   "wears": "sheer-carved full veil, clinging mourning drape",
+   "colours": [
+    "ghost white",
+    "lavender grey",
+    "black"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "gargoyle",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Huge eight-legged crested basilisk whose glare turns armour and flesh heavy and grey",
+   "wears": "",
+   "colours": [
+    "basalt grey",
+    "sulphur yellow",
+    "dark green"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "mature",
+   "enemy": "Black basalt lawgiver king whose lowered sceptre presses the whole squad to its knees",
+   "wears": "ribbed long beard, law-carved kilt, round crown",
+   "colours": [
+    "black basalt",
+    "dull gold",
+    "brick red"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "gargoyle",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ram-headed ridge gargoyle with copper horns, catching storms and scattering lightning over everyone",
+   "wears": "",
+   "colours": [
+    "storm grey",
+    "copper",
+    "electric blue"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "slender",
+   "enemy": "Winter from a garden of the four seasons, breathing killing frost across the squad",
+   "wears": "slipping marble shawl, icicle crown, thin drape",
+   "colours": [
+    "ice white",
+    "pale blue",
+    "holly green"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "bara",
+   "enemy": "Basalt fire idol who tips his burning offering bowl and rains embers on all",
+   "wears": "flame-carved crown, bronze pectoral, stone loincloth",
+   "colours": [
+    "black basalt",
+    "ember orange",
+    "bronze"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "gargoyle",
+   "sex": "woman",
+   "people": "gargoyle",
+   "body": "curvy",
+   "enemy": "Canyon-shrine gargoyle whose four beating wings whip up a flaying storm of grit",
+   "wears": "wind-worn sandstone wrap, carved armlets",
+   "colours": [
+    "red sandstone",
+    "dusty rose",
+    "tan"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "musclegut",
+   "enemy": "Cliff-carved giant king who strikes his staff down, driving stone spikes under everyone",
+   "wears": "square stone crown, strata-striped royal kilt",
+   "colours": [
+    "ochre",
+    "rust red",
+    "pale limestone"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "gargoyle",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Towering cathedral peacock whose stained-glass tail fans open and pours burning coloured light",
+   "wears": "",
+   "colours": [
+    "dark lead",
+    "ruby red",
+    "cobalt blue"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "mature",
+   "enemy": "Library-front scholar who reads one glowing rune off his stone book and hurls it",
+   "wears": "off-shoulder carved toga, scholar's fillet",
+   "colours": [
+    "grey marble",
+    "rune blue",
+    "parchment"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "gargoyle",
+   "sex": "woman",
+   "people": "gargoyle",
+   "body": "slender",
+   "enemy": "Goat-horned stairwell gargoyle, blowing one lance of green fire out of her lantern",
+   "wears": "stone halter, hanging-chain skirt",
+   "colours": [
+    "dark slate",
+    "witch-fire green",
+    "black iron"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "living statue",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Rearing cobra idol, tall as a man, burning one foe with its golden sun-disc",
+   "wears": "gold sun-disc between striped hood ridges",
+   "colours": [
+    "sandstone",
+    "gold",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "slender",
+   "enemy": "Jade oracle from an eastern shrine, focusing moonlight into one bolt with a bronze mirror",
+   "wears": "flowing jade robe bare at shoulders, hairpins",
+   "colours": [
+    "pale jade",
+    "moon silver",
+    "vermilion"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "living statue",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Winged lioness sphinx with a woman's proud face, felling one victim with a thunderous word",
+   "wears": "striped royal headcloth, jewelled collar",
+   "colours": [
+    "desert gold",
+    "indigo",
+    "carnelian"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "gargoyle",
+   "sex": "man",
+   "people": "gargoyle",
+   "body": "hunk",
+   "enemy": "Star-gazing gargoyle of the observatory dome, pulling one burning star down with his astrolabe",
+   "wears": "star-carved open mantle, stone sash",
+   "colours": [
+    "midnight blue",
+    "silver",
+    "white fire"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "bara",
+   "enemy": "Fierce eastern temple-gate guardian, cutting in the front rank with a blade of fire",
+   "wears": "wind-lifted stone scarf, knotted hip skirt",
+   "colours": [
+    "faded vermilion",
+    "dark wood-brown",
+    "flame orange"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "gargoyle",
+   "sex": "woman",
+   "people": "gargoyle",
+   "body": "athletic",
+   "enemy": "Frost-crusted eaves gargoyle, duelling with a long icicle that freezes whatever it cuts",
+   "wears": "icicle-fringed stone top, short carved wrap",
+   "colours": [
+    "blue-grey",
+    "frost white",
+    "dark slate"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "gargoyle",
+   "sex": "man",
+   "people": "gargoyle",
+   "body": "hunk",
+   "enemy": "Weathervane gargoyle with copper-veined skin, sweeping a glaive that crackles with captured lightning",
+   "wears": "copper collar, carved feathered kilt",
+   "colours": [
+    "granite grey",
+    "bright copper",
+    "violet"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "curvy",
+   "enemy": "River goddess from a bathing stair, slashing with a scimitar of rushing water",
+   "wears": "lotus-carved bodice, clinging wave-pleated skirt",
+   "colours": [
+    "blue-green stone",
+    "lotus pink",
+    "gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "voluptuous",
+   "enemy": "Obsidian volcano goddess, breaking lines with a flat war club edged in running lava",
+   "wears": "plumed stone headdress, obsidian bikini armour",
+   "colours": [
+    "obsidian black",
+    "lava red",
+    "gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "gargoyle",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Giant stone stag from an abbey gable, charging with antler blades of green fire",
+   "wears": "",
+   "colours": [
+    "mossy granite",
+    "emerald fire",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "curvy",
+   "enemy": "Stairway lamp-bearer whose raised light coats allies in a hard shell of stone",
+   "wears": "bronze off-shoulder gown, slender tiara",
+   "colours": [
+    "weathered bronze",
+    "lamp gold",
+    "deep green"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "musclegut",
+   "enemy": "Mason saint from the builders' chapel, filling allies' cracks with glowing mortar and trowel",
+   "wears": "carved leather-look apron, rolled cap",
+   "colours": [
+    "limestone cream",
+    "mortar gold",
+    "brick red"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "living statue",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bronze incense-burner beast, squat and curly-maned, puffing scented smoke that turns blows aside",
+   "wears": "",
+   "colours": [
+    "old bronze",
+    "smoke lilac",
+    "ember red"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "gargoyle",
+   "sex": "man",
+   "people": "gargoyle",
+   "body": "bear",
+   "enemy": "Deep-chested choir-loft gargoyle whose low chant raises stone shields around his allies",
+   "wears": "carved choir stole, pleated stone kilt",
+   "colours": [
+    "warm granite",
+    "cream",
+    "burgundy"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "voluptuous",
+   "enemy": "The cathedral's towering patron saint, spreading her starry stone mantle to shield and mend",
+   "wears": "star-carved mantle, fitted alabaster gown, ring halo",
+   "colours": [
+    "alabaster",
+    "faded blue",
+    "gold leaf"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "gargoyle",
+   "sex": "man",
+   "people": "gargoyle",
+   "body": "bara",
+   "enemy": "Vault-dwelling gargoyle king, a glowing keystone at his chest, raising strengthening arches over allies",
+   "wears": "keystone pectoral, rib-vaulted crown, stone loincloth",
+   "colours": [
+    "dark granite",
+    "amber glow",
+    "pale lichen"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "gargoyle",
+   "sex": "woman",
+   "people": "gargoyle",
+   "body": "slender",
+   "enemy": "Raven-winged gable witch who scratches burning marks in the air with one claw",
+   "wears": "feather-carved shawl, ragged stone skirt",
+   "colours": [
+    "black slate",
+    "ember red",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "lean",
+   "enemy": "Standing-stone man from a moorland ring, branding foes with the glowing spirals he bears",
+   "wears": "carved spirals, moss mantle, rough stone loincloth",
+   "colours": [
+    "weathered grey",
+    "moss green",
+    "spiral blue"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "voluptuous",
+   "enemy": "Three-faced crossroads goddess holding two torches, cursing whoever any of her faces sees",
+   "wears": "key girdle, high-slit black marble gown",
+   "colours": [
+    "black marble",
+    "torch orange",
+    "silver"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "gargoyle",
+   "sex": "man",
+   "people": "gargoyle",
+   "body": "hunk",
+   "enemy": "Soot-stained chimney gargoyle, breathing black curses that cling to skin and smoulder",
+   "wears": "brick-patterned collar, scorched stone loincloth",
+   "colours": [
+    "soot black",
+    "brick red",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "living statue",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Barn-high graveyard raven of cracked granite whose croak marks the next to burn",
+   "wears": "",
+   "colours": [
+    "dark granite",
+    "sickly green",
+    "pale lichen"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "curvy",
+   "enemy": "Death-lady of the royal tombs, turning a great hourglass to set burning dooms",
+   "wears": "stone crown of poppies, backless funeral gown",
+   "colours": [
+    "grey alabaster",
+    "deep plum",
+    "tarnished gold"
+   ]
+  },
+  {
+   "id": "paladin-normal-a",
+   "member": "gargoyle",
+   "sex": "man",
+   "people": "gargoyle",
+   "body": "hunk",
+   "enemy": "Cloister gargoyle sworn to its altar, holding with a holy mace and healing neighbours",
+   "wears": "sleeveless carved tabard, stone pauldrons",
+   "colours": [
+    "pale granite",
+    "holy gold",
+    "faded blue"
+   ]
+  },
+  {
+   "id": "paladin-normal-b",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "athletic",
+   "enemy": "Armoured maiden saint whose spear-hung stone banner steadies and mends the front line",
+   "wears": "carved fitted plate, short surcoat",
+   "colours": [
+    "cream limestone",
+    "faded crimson",
+    "gold leaf"
+   ]
+  },
+  {
+   "id": "paladin-elite-a",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "curvy",
+   "enemy": "Sun saint with a ray-shaped halo, smashing with a warhammer while its glow heals",
+   "wears": "carved half-plate, open-sided marble skirt",
+   "colours": [
+    "white marble",
+    "sun yellow",
+    "weathered bronze"
+   ]
+  },
+  {
+   "id": "paladin-elite-b",
+   "member": "living statue",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Heraldic unicorn off an abbey gate, bulling into the front while its horn heals",
+   "wears": "carved crown collar, broken stone chain",
+   "colours": [
+    "chalk white",
+    "faded azure",
+    "old gold"
+   ]
+  },
+  {
+   "id": "paladin-boss-a",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "bear",
+   "enemy": "Giant abbey bishop, striking with an iron-hard crozier and blessing his whole line",
+   "wears": "tall mitre, open carved cope, stone skirt",
+   "colours": [
+    "grey limestone",
+    "faded purple",
+    "gold leaf"
+   ]
+  },
+  {
+   "id": "paladin-boss-b",
+   "member": "gargoyle",
+   "sex": "woman",
+   "people": "gargoyle",
+   "body": "thick",
+   "enemy": "Matriarch of the cathedral gargoyles, sheltering her line under vast wings, morning star swinging",
+   "wears": "tracery-carved breastplate, long split loincloth",
+   "colours": [
+    "dark slate",
+    "rose-window pink",
+    "pale lichen"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "slender",
+   "enemy": "Mountain-temple disciple statue, bursting from perfect stillness into quick rows of punches",
+   "wears": "one-shouldered carved robe, prayer beads",
+   "colours": [
+    "grey stone",
+    "faded saffron",
+    "moss green"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "gargoyle",
+   "sex": "woman",
+   "people": "gargoyle",
+   "body": "athletic",
+   "enemy": "Long-tailed cornice gargoyle who vaults off her hands and kicks with taloned feet",
+   "wears": "carved chest wraps, stone shorts",
+   "colours": [
+    "tawny stone",
+    "slate blue",
+    "cream"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "living statue",
+   "sex": "man",
+   "people": "living statue",
+   "body": "musclegut",
+   "enemy": "Bronze wrestling champion from an old bathhouse, grappling fast and kneading his dents smooth",
+   "wears": "wide bronze belt, wrestling loincloth",
+   "colours": [
+    "polished bronze",
+    "verdigris",
+    "deep red"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "living statue",
+   "sex": "woman",
+   "people": "living statue",
+   "body": "curvy",
+   "enemy": "Lotus-crowned cave-temple saint whose flowing palm strikes draw strength to close her cracks",
+   "wears": "lotus crown, thin draped sash, long skirt",
+   "colours": [
+    "ochre sandstone",
+    "lotus pink",
+    "malachite green"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "living statue",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Enormous white-maned temple ape, bounding between foes with open-palmed blows and mending itself",
+   "wears": "huge carved prayer beads, stone waistcloth",
+   "colours": [
+    "pale granite",
+    "chalk white",
+    "vermilion"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "gargoyle",
+   "sex": "woman",
+   "people": "gargoyle",
+   "body": "slender",
+   "enemy": "Undefeated pagoda-roof gargoyle master, striking with fingertips and wing edges faster than sight",
+   "wears": "high-collared carved sash dress, bare sides",
+   "colours": [
+    "blue-black stone",
+    "jade green",
+    "dull gold"
+   ]
+  }
+ ],
+ "read": true
+}

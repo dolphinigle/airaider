@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "Dead town guard who blocks the street behind a dented kite shield and short sword",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "hunk",
+  "look": "Grey-green skin, square stubbled jaw, short brown hair, clouded white eyes, a crust of green mould down one side of his neck",
+  "expression": "blank, stubborn stare",
+  "clothes": "Torn mould-green tabard open over a bare muscled chest, one sleeve of rusted mail, open-faced iron helmet, linen breeches, worn boots",
+  "weapon": "dented kite shield and rusty short sword",
+  "colours": [
+   "mould green",
+   "rust",
+   "linen"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "Dead housewife who shoves foes back with the red-crossed door of her plague house",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "curvy",
+  "look": "Pallid green skin, round cheeks, loose auburn braid, milky blue eyes, dark plum plague blotches on her throat and shoulders",
+  "expression": "grim, set jaw",
+  "clothes": "Torn off-shoulder linen shift ripped to the thigh, tightly laced plum bodice, dried blood on the hem, bare feet",
+  "weapon": "heavy plank door painted with a red cross",
+  "colours": [
+   "linen",
+   "bruise plum",
+   "dried blood"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "Swollen gatekeeper whose hooped belly stops blades while he pushes with a cemetery gate",
+  "member": "plague bloats",
+  "sex": "man",
+  "people": "plague bloat",
+  "body": "musclegut",
+  "look": "Huge, sallow green, bald with thick black mutton chops, small yellow eyes, rot-sacs clustered along his massive shoulders",
+  "expression": "sullen, heavy-lidded glower",
+  "clothes": "Three black iron hoops riveted around his bare belly, peat-brown leather apron over the hips, big ring of cemetery keys, heavy boots",
+  "weapon": "spiked wrought-iron cemetery gate held in both hands",
+  "colours": [
+   "sallow green",
+   "black iron",
+   "peat brown"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "Dead corpse-ferrywoman who blocks with the broken bow of her punt and jabs with a boat pole",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "athletic",
+  "look": "River-grey skin, strong long-jawed face, wet dark-blonde hair in a thick rope braid, pale green eyes, small brown shelf fungus along one shoulder",
+  "expression": "cold, immovable stare",
+  "clothes": "Tarred black leather bodice laced over the chest, bare muscled arms, peat-brown skirt torn to both hips, rope belt, soaked linen leg wraps",
+  "weapon": "broken punt bow as shield, iron-shod boat pole",
+  "colours": [
+   "tar black",
+   "weathered wood",
+   "river grey"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "Towering dead knight who bears his own carved tomb slab as a shield",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "bara",
+  "look": "Seven feet tall, stone-grey skin, strong hollow-cheeked face, long black hair, short beard, pale green glowing eyes, moss on his brow",
+  "expression": "proud, deathly calm",
+  "clothes": "Mould-eaten grey plate on arms, shoulders and legs, breastplate split open over his broad chest, rotted blood-brown burial cloak",
+  "weapon": "carved stone tomb slab and a pitted broadsword",
+  "colours": [
+   "stone grey",
+   "mould green",
+   "dried blood"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "Towering plague-pit matriarch who shelters lesser dead behind two iron-rimmed cartwheels",
+  "member": "plague bloats",
+  "sex": "woman",
+  "people": "plague bloat",
+  "body": "voluptuous",
+  "look": "Ten feet tall, pale plum-mottled skin, broad handsome face, heavy silver-grey plaits, black eyes, rot-sacs hanging like a collar over her shoulders",
+  "expression": "fierce, protective scowl",
+  "clothes": "Low-cut gown stitched from many linen shrouds, slit to the thigh, black iron hoops around waist and hips, thick rope girdle",
+  "weapon": "two iron-rimmed cartwheels, one on each arm",
+  "colours": [
+   "shroud linen",
+   "bruise plum",
+   "black iron"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "who": "Swollen brewery drayman who swings a full ale barrel on a length of chain",
+  "member": "plague bloats",
+  "sex": "man",
+  "people": "plague bloat",
+  "body": "bear",
+  "look": "Huge, grey-green, hairy chest and arms, bushy ginger beard, broken nose, bloodshot eyes, rot-sacs down his back",
+  "expression": "dull, drunken scowl",
+  "clothes": "Oak-brown breeches split at the thighs, leather braces over a bare chest, two rusty iron hoops around his belly",
+  "weapon": "full oak ale barrel on a rusty chain",
+  "colours": [
+   "grey-green",
+   "oak brown",
+   "rust"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "who": "Swollen miller's wife who slowly whirls a small millstone on a thick rope",
+  "member": "plague bloats",
+  "sex": "woman",
+  "people": "plague bloat",
+  "body": "thick",
+  "look": "Tall and broad, sallow green skin dusted with flour, full lips, straw-blonde curls, pale grey eyes, rot-sacs on one shoulder",
+  "expression": "slow, sour frown",
+  "clothes": "Flour-white dress torn at the neckline and hitched above heavy thighs, iron waist hoop, dull ochre headscarf, wooden clogs",
+  "weapon": "small millstone tied to a thick rope",
+  "colours": [
+   "flour white",
+   "sallow green",
+   "dull ochre"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "who": "Dead orc quarryman who lifts a huge stone-breaking sledge and drops it on shields",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie orc",
+  "body": "bara",
+  "look": "Dark moss-green skin caked in stone dust, one broken tusk, shaved head with a black topknot, filmy orange eyes, enormous shoulders",
+  "expression": "grinding, clenched jaw",
+  "clothes": "Ragged brown loincloth, stone-dusted leather harness crossed over a bare chest, thick wrist wraps, heavy hobnailed boots",
+  "weapon": "huge slate-headed sledgehammer with a long haft",
+  "colours": [
+   "dark moss",
+   "slate grey",
+   "leather brown"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "who": "Bog-drowned plough ox that tramples and gores with its great fungus-plated weight",
+  "member": "the shambling dead",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox twice common size, peat-black leathery hide, shoulders plated in thick orange shelf fungus, wide mud-caked horns, blank white eyes, dripping muzzle",
+  "expression": "heavy, mindless glare",
+  "clothes": "Broken wooden yoke across the neck, rusty plough chains trailing from it, strands of wet bog weed",
+  "weapon": "wide horns and crushing hooves",
+  "colours": [
+   "bog peat",
+   "fungus orange",
+   "wet black"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "who": "Giant dead bell-ringer who swings a cracked church bell by its rope",
+  "member": "plague bloats",
+  "sex": "man",
+  "people": "plague bloat",
+  "body": "musclegut",
+  "look": "Eleven feet tall, plum-mottled skin, long lank white hair, heavy brow, one sealed eye, one pale eye, rot-sacs behind his ears",
+  "expression": "open-mouthed, silent roar",
+  "clothes": "Sexton's plum robe torn down to the waist, linen sash, iron hoops around a bare belly, bell rope coiled over one shoulder",
+  "weapon": "cracked green bronze church bell on thick rope",
+  "colours": [
+   "green bronze",
+   "bruise plum",
+   "linen"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "who": "Towering dead harvest queen who slowly hauls back a giant scythe and mows down whole ranks",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "athletic",
+  "look": "Eight feet tall, grey-green skin, proud wide-cheeked face, waist-long wheat-blonde hair gone dull, glowing amber eyes, black blight veins climbing both arms",
+  "expression": "regal, merciless glare",
+  "clothes": "Tall crown of blackened rye, dried-blood-red harvest dress cut low and torn high on both thighs, wide straw-rope girdle, bare earthy feet",
+  "weapon": "giant rust-eaten scythe on a rough tree-limb haft",
+  "colours": [
+   "blighted rye",
+   "dried blood",
+   "grey-green"
+  ]
+ },
+ {
+  "id": "rogue-normal-a",
+  "who": "Hairless ditch ghoul who darts in low and rakes the backs of knees",
+  "member": "ghouls",
+  "sex": "man",
+  "people": "ghoul",
+  "body": "lean",
+  "look": "Ash-grey skin, wiry muscles, hairless, narrow face, torn pointed ears, small yellow eyes, sharp teeth, dried blood to the elbows",
+  "expression": "hungry, sidelong leer",
+  "clothes": "Only a dirty scrap of linen shroud knotted low around his hips, bare feet",
+  "weapon": "long hooked black finger claws",
+  "colours": [
+   "ash grey",
+   "linen",
+   "dried blood"
+  ]
+ },
+ {
+  "id": "rogue-normal-b",
+  "who": "Roof-crawling ghoul who drops from the rafters, claws at throats and springs away",
+  "member": "ghouls",
+  "sex": "woman",
+  "people": "ghoul",
+  "body": "slender",
+  "look": "Pale grey skin, hairless, fine-boned face, huge black eyes, thin dark lips, soot smeared across her brow and forearms",
+  "expression": "unblinking, tilted-head stare",
+  "clothes": "Linen burial strips wound tightly across chest and hips, loose ends trailing behind, soot-blackened foot wraps",
+  "weapon": "thin needle-sharp claws on hands and feet",
+  "colours": [
+   "pale grey",
+   "soot black",
+   "linen"
+  ]
+ },
+ {
+  "id": "rogue-elite-a",
+  "who": "Dead town barber who slips inside a foe's guard and slashes with two open razors",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "slender",
+  "look": "Waxy pale-green skin, handsome narrow face, slicked black hair, thin waxed moustache, ice-grey eyes, plum plague blotches down one side of his chest",
+  "expression": "fussy, murderous sneer",
+  "clothes": "Wine-plum waistcoat open over a bare slim chest, blood-spotted linen towel over one shoulder, tight black breeches, leather razor strop at the belt",
+  "weapon": "two open steel razors",
+  "colours": [
+   "wine plum",
+   "razor steel",
+   "linen"
+  ]
+ },
+ {
+  "id": "rogue-elite-b",
+  "who": "Ring-stealing ghoul with gold on every claw who slashes at wrists and hands",
+  "member": "ghouls",
+  "sex": "woman",
+  "people": "ghoul",
+  "body": "curvy",
+  "look": "Stone-grey skin, hairless, full-lipped haughty face, amber cat-slit eyes, heavy gold hoops in notched pointed ears",
+  "expression": "greedy, narrowed eyes",
+  "clothes": "Burgundy velvet wrapped around chest and hips and slit up one thigh, layers of stolen gold necklaces, rings on every finger and toe",
+  "weapon": "long claws sheathed in gold rings",
+  "colours": [
+   "stone grey",
+   "burgundy",
+   "old gold"
+  ]
+ },
+ {
+  "id": "rogue-boss-a",
+  "who": "Ghoul in a devoured lord's finery who darts in and slashes with two silver carving knives",
+  "member": "ghouls",
+  "sex": "man",
+  "people": "ghoul",
+  "body": "hunk",
+  "look": "Tall, charcoal-grey skin, hairless, handsome heavy-jawed face with jutting fangs, burning orange eyes, dried blood from lips to chest",
+  "expression": "cold, ravenous stare",
+  "clothes": "Midnight-blue velvet court coat open over a bare muscled chest, blood-soaked lace cravat, black silk breeches, leathery flayed faces hanging from his belt, bare clawed feet",
+  "weapon": "two long silver carving knives",
+  "colours": [
+   "midnight blue",
+   "tarnished silver",
+   "dried blood"
+  ]
+ },
+ {
+  "id": "rogue-boss-b",
+  "who": "Ghoul pack-queen in stolen human braids who leaps onto shoulders and tears with sickle-long claws",
+  "member": "ghouls",
+  "sex": "woman",
+  "people": "ghoul",
+  "body": "slender",
+  "look": "Tall, near-black grey skin, hairless under her stolen braids, beautiful sharp-boned face, glowing white eyes, long needle fangs, blood-wet chin",
+  "expression": "coiled, fang-baring hiss",
+  "clothes": "Headdress and long mantle of victims' braids in blonde, red and brown, narrow black hide wraps across chest and hips, bare clawed feet",
+  "weapon": "sickle-long black claws on both hands",
+  "colours": [
+   "charcoal grey",
+   "braid auburn",
+   "blood red"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "who": "Dead farmer who trudges straight ahead, hacking steadily with a long hedging billhook",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "bara",
+  "look": "Mould-green skin, broad sunken-eyed face, sandy beard, clouded brown eyes, small shelf fungus growing along one shoulder",
+  "expression": "slack, tireless stare",
+  "clothes": "Linen shirt hanging open over a massive chest, muddy peat-brown breeches held by rope, frayed straw hat, bare feet",
+  "weapon": "long-hafted rusty hedging billhook",
+  "colours": [
+   "linen",
+   "peat brown",
+   "mould green"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "who": "Ghoul pack-hunter who circles with a stolen boar spear, thrusting and falling back",
+  "member": "ghouls",
+  "sex": "woman",
+  "people": "ghoul",
+  "body": "athletic",
+  "look": "Blue-grey skin, hairless, lean angular face, pale silver eyes, one ear bitten ragged, three dark stripes of mud across her cheeks",
+  "expression": "intent, predatory focus",
+  "clothes": "Ragged brown hide top tied between the breasts, short hide skirt with a frayed hem, rust-stained leg wraps",
+  "weapon": "broad-bladed boar spear with a crossbar",
+  "colours": [
+   "blue-grey",
+   "hide brown",
+   "rust"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "who": "Dead wolfkin sellsword who trades measured blows with a notched longsword",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie wolfkin",
+  "body": "hunk",
+  "look": "Furry beast man with a wolf's head, mangy grey fur patched with green mould, torn ear, one white eye, one yellow",
+  "expression": "weary, curled-lip snarl",
+  "clothes": "Torn plum gambeson hanging open over a furred chest, one dented steel pauldron, wide sword belt, dark ragged breeches",
+  "weapon": "notched longsword held in both hands",
+  "colours": [
+   "mangy grey",
+   "bruise plum",
+   "mould green"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "who": "Dead bride who cuts and parries with a gilt-hilted ceremonial wedding sword",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "curvy",
+  "look": "Pale greenish skin, lovely heart-shaped face, long honey-blonde waves threaded with mould, white eyes, dark tear tracks down both cheeks",
+  "expression": "mournful, accusing stare",
+  "clothes": "Yellowed ivory wedding gown, low-cut and torn open to the hip, faded rose sash, withered flower crown, one lace stocking",
+  "weapon": "slim ceremonial sword with a gilt hilt",
+  "colours": [
+   "yellowed ivory",
+   "mould green",
+   "faded rose"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "who": "Grey-bearded dead watch captain who leads his fallen watchmen with a rusted halberd",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "mature",
+  "look": "Tall, green-grey skin, craggy noble face, full grey beard spotted with mould, steely pale eyes, old sword scar through one eyebrow",
+  "expression": "stern, commanding glare",
+  "clothes": "Dented steel cuirass with bare muscular arms, dark green sash crusted with dried blood, plumed kettle hat, dark breeches, high boots",
+  "weapon": "long rusted halberd",
+  "colours": [
+   "dark green",
+   "rusted steel",
+   "dried blood"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "who": "Famous dead outlaw who fights with a sabre and a length of cage chain",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "voluptuous",
+  "look": "Weathered tan-grey skin, bold striking face, wild dark red mane, one crow-pecked eye scarred shut, one bright green eye",
+  "expression": "defiant, raised-chin glare",
+  "clothes": "Tattered red long coat open over a tight black corset, torn tan breeches, broken gibbet irons around her waist, thigh-high boots",
+  "weapon": "curved sabre and a length of iron chain",
+  "colours": [
+   "faded red",
+   "black iron",
+   "weathered tan"
+  ]
+ },
+ {
+  "id": "sniper-normal-a",
+  "who": "Dead wall sentry who slowly winds a heavy windlass crossbow for single deadly shots",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "bear",
+  "look": "Grey-green skin, thick wet black beard, heavy brows, one eye filmed white, the other sharp and dark, moss in his chest hair",
+  "expression": "patient, one-eyed squint",
+  "clothes": "Sodden peat-brown watch cloak with the hood back, padded jack unlaced over a hairy chest, iron-studded belt, wool breeches",
+  "weapon": "heavy windlass crossbow with thick iron-tipped bolts",
+  "colours": [
+   "peat brown",
+   "grey-green",
+   "iron"
+  ]
+ },
+ {
+  "id": "sniper-normal-b",
+  "who": "Bog-drowned elf archer who slowly draws a blackened longbow for one deep-piercing arrow",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie elf",
+  "body": "slender",
+  "look": "Peat-stained brown skin, pointed ears, narrow elegant face, dripping copper hair to the hips, glassy pale green eyes",
+  "expression": "distant, empty gaze",
+  "clothes": "Short moss-green leaf tunic hung with dripping moss, open at the sides, wet black leather bracers, bare muddy legs",
+  "weapon": "blackened longbow and long copper-tipped arrows",
+  "colours": [
+   "moss green",
+   "peat black",
+   "copper"
+  ]
+ },
+ {
+  "id": "sniper-elite-a",
+  "who": "Swollen rampart gunner whose great weight steadies a long wall-gun for heavy shots",
+  "member": "plague bloats",
+  "sex": "man",
+  "people": "plague bloat",
+  "body": "musclegut",
+  "look": "Giant, sallow green, curled brown moustache, shaved scalp, powder burns on one cheek, squinting hazel eyes, rot-sacs bulging along his neck",
+  "expression": "calm, calculating squint",
+  "clothes": "Faded blue uniform coat burst open over a hooped bare belly, brass buttons dangling, powder horn, white breeches, buckled boots",
+  "weapon": "very long, heavy wall-gun with brass fittings",
+  "colours": [
+   "faded blue",
+   "sallow green",
+   "brass"
+  ]
+ },
+ {
+  "id": "sniper-elite-b",
+  "who": "Shrouded dead markswoman who rises from the ground to fire one long flintlock rifle",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "athletic",
+  "look": "Waxy white skin with plum shadows, lean severe face, short ash-brown hair, violet eyes, a dark bullet scar on her forehead",
+  "expression": "cold, held-breath focus",
+  "clothes": "Hooded linen burial shroud belted at the waist and open down both thighs, plum chest wrap, leather bandolier, bare legs",
+  "weapon": "long flintlock rifle with a gunmetal barrel",
+  "colours": [
+   "shroud linen",
+   "gunmetal",
+   "bruise plum"
+  ]
+ },
+ {
+  "id": "sniper-boss-a",
+  "who": "Ancient bog hunter whose man-tall yew bow shoots heavy sharpened wooden stakes",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "bog body",
+  "body": "bara",
+  "look": "Huge, skin tanned peat-brown and glossy like leather, bright fox-red braids and beard, amber eyes, round puckered stake scars on chest",
+  "expression": "grave, ancient stare",
+  "clothes": "Shaggy dark fur loincloth, heavy twisted bronze torc, braided leather cap, bronze armbands, stakes in a hide quiver, bare feet",
+  "weapon": "man-tall yew bow shooting sharpened stakes",
+  "colours": [
+   "tanned peat",
+   "bronze",
+   "fox red"
+  ]
+ },
+ {
+  "id": "sniper-boss-b",
+  "who": "Dead countess and crack shot who fells champions with her engraved wheellock hunting gun",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "curvy",
+  "look": "Porcelain-pale skin with green veins, aristocratic face, rolled chestnut hair, silver-white eyes, dark beauty mark, mould blooming along one collarbone",
+  "expression": "disdainful, half-lidded look",
+  "clothes": "Mouldy hunter-green riding dress, low-cut and split to the thigh, plum-feathered wide hat, silver buttons, long gloves, tall boots",
+  "weapon": "long wheellock hunting gun with silver engraving",
+  "colours": [
+   "hunter green",
+   "tarnished silver",
+   "bruise plum"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "Swollen pit corpse who tears ripe rot-sacs from his shoulders and hurls them",
+  "member": "plague bloats",
+  "sex": "man",
+  "people": "plague bloat",
+  "body": "bear",
+  "look": "Huge, plum-blotched skin, shaggy dark hair hiding his brow, thick stubble, jaundiced eyes, glowing bile-yellow sacs heaped on both shoulders",
+  "expression": "gaping, groaning mouth",
+  "clothes": "Dirty linen shroud knotted as a loincloth, two rusty iron hoops tight around his bare belly, bare feet",
+  "weapon": "ripe bile-yellow rot-sacs, one in each hand",
+  "colours": [
+   "bile yellow",
+   "bruise plum",
+   "linen"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "Grave-breaking ghoul who flings handfuls of long coffin spikes from the front rank",
+  "member": "ghouls",
+  "sex": "woman",
+  "people": "ghoul",
+  "body": "athletic",
+  "look": "Ash-grey skin, hairless, strong square jaw, deep-set red-brown eyes, blunt fangs, rust-stained hands, earth smeared over muscular shoulders",
+  "expression": "angry, wrinkled-nose snarl",
+  "clothes": "Torn brown sackcloth wrapped around chest and hips, wide leather belt full of rusty spikes, rope around both forearms",
+  "weapon": "handfuls of long rusty coffin spikes",
+  "colours": [
+   "ash grey",
+   "sackcloth brown",
+   "rust"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "Dead town butcher who pulls cleavers from his belt and throws them end over end",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "musclegut",
+  "look": "Ruddy grey skin, bull neck, bald head, thick blond walrus moustache, tiny pale blue eyes, stitched gash across his scalp",
+  "expression": "flat, businesslike glare",
+  "clothes": "Dirty white shirt with sleeves rolled over huge arms, open at the chest, blood-stiff leather apron, wide belt hung with cleavers",
+  "weapon": "heavy steel butcher's cleavers",
+  "colours": [
+   "dried blood",
+   "dirty white",
+   "steel"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "Drowned eel-fisher who hurls barbed eel spears and drags them back by cords",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "thick",
+  "look": "Water-pale greenish skin, broad cheekbones, dripping black hair in a side knot, fish-white eyes, dark blue lips, water beading everywhere",
+  "expression": "grim, tight-lipped scowl",
+  "clothes": "Wet eel-black blouse cropped under the bust, peat-brown skirt hitched up on strong thighs, reed-green net over one shoulder",
+  "weapon": "barbed eel spears on long cords",
+  "colours": [
+   "eel black",
+   "reed green",
+   "peat brown"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "Colossal pit bloat who plucks shrouded corpses off his back and flings them whole",
+  "member": "plague bloats",
+  "sex": "man",
+  "people": "plague bloat",
+  "body": "bara",
+  "look": "Fourteen feet tall, sickly green, vast arms, brutal handsome face, matted moss-coloured mane, glowing yellow eyes, rot-sacs along his spine",
+  "expression": "thunderous, bellowing rage",
+  "clothes": "Huge black iron hoops around chest and waist, thick rope harness loaded with linen-wrapped corpses, ragged linen kilt",
+  "weapon": "linen-shrouded corpses thrown whole",
+  "colours": [
+   "sickly green",
+   "shroud linen",
+   "black iron"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "Dead orc raid-chief who wrenches hatchets from her own back and hurls them",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie orc",
+  "body": "athletic",
+  "look": "Tall, dark olive skin, sharp short tusks, black mohawk braided down her neck, pale yellow eyes, hatchets standing in her muscled back",
+  "expression": "furious, bared-tusk glare",
+  "clothes": "Slashed dark leather chest band, iron-studded war kilt split at the thigh, blood-brown sash, iron bracers, heavy boots",
+  "weapon": "many iron throwing hatchets",
+  "colours": [
+   "dark olive",
+   "dried blood",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "alchemist-normal-a",
+  "who": "Dead apothecary who shuffles forward lobbing glass flasks of cloudy plague water",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "slender",
+  "look": "Yellowish-grey skin, gaunt clever face, thin pointed goatee, round cracked spectacles over milky eyes, fingertips stained bright green",
+  "expression": "vacant, parted lips",
+  "clothes": "Stained dull-ochre gown hanging open over a bare slim chest, linen hose, belt of glass vials, close-fitting ochre skullcap",
+  "weapon": "round glass flasks of cloudy green water",
+  "colours": [
+   "dull ochre",
+   "glass green",
+   "linen"
+  ]
+ },
+ {
+  "id": "alchemist-normal-b",
+  "who": "Swollen alewife who ladles scalding corpse-brew from a hanging cauldron over her foes",
+  "member": "plague bloats",
+  "sex": "woman",
+  "people": "plague bloat",
+  "body": "voluptuous",
+  "look": "Large, plum-flushed skin, double-chinned pretty face, frizzy copper hair in a loose bun, bleary golden eyes, small rot-sacs along her arms",
+  "expression": "mean, puffy-eyed glare",
+  "clothes": "Plum bodice with burst lacing over a low foam-yellow blouse, wet linen apron, short skirt, two copper-bound hoops around her waist",
+  "weapon": "steaming copper cauldron on a chain, long ladle",
+  "colours": [
+   "foam yellow",
+   "copper",
+   "bruise plum"
+  ]
+ },
+ {
+  "id": "alchemist-elite-a",
+  "who": "Dead Eastern physician who throws poisoned needles and clay jars of choking smoke",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "Eastern zombie",
+  "body": "mature",
+  "look": "Jade-tinged grey skin, dignified lined face, long grey-streaked topknot, thin drooping moustache, black eyes with white pupils",
+  "expression": "composed, clinical stare",
+  "clothes": "Rotted indigo silk robe slipped off one muscular shoulder, jade belt clasp, dark trousers, lacquered clay-red medicine box on his back",
+  "weapon": "long poisoned needles and clay smoke jars",
+  "colours": [
+   "indigo",
+   "jade",
+   "clay red"
+  ]
+ },
+ {
+  "id": "alchemist-elite-b",
+  "who": "Dead plague-pit limer who hurls bursting bags of quicklime that blind and burn the living",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "curvy",
+  "look": "Grey-green skin powdered chalk-white, full-cheeked striking face, dark red hair stiff with lime, bleached white eyes, raw plum burns across her forearms",
+  "expression": "harsh, red-rimmed glare",
+  "clothes": "Linen scarf pulled down around her neck, sleeveless sackcloth dress low at the chest and torn to the thigh, heavy leather gauntlets, tall clogs",
+  "weapon": "burlap bags of smoking quicklime, slung in a basket",
+  "colours": [
+   "lime white",
+   "sackcloth brown",
+   "bruise plum"
+  ]
+ },
+ {
+  "id": "alchemist-boss-a",
+  "who": "Huge swollen well-poisoner who slings brimming buckets of black plague water on chains",
+  "member": "plague bloats",
+  "sex": "man",
+  "people": "plague bloat",
+  "body": "musclegut",
+  "look": "Ten feet tall, algae-green dripping skin, hollow brooding face, wet black hair plastered down, faintly glowing green eyes, dark swollen rot-sacs",
+  "expression": "brooding, malicious stare",
+  "clothes": "Dripping black hooded cape, rusty hoops around a bare belly, bucket chains crossed over his chest, soaked black breeches",
+  "weapon": "two brimming wooden well buckets on rusty chains",
+  "colours": [
+   "wet black",
+   "algae green",
+   "rust"
+  ]
+ },
+ {
+  "id": "alchemist-boss-b",
+  "who": "Dead court poisoner who flings arcs of flesh-eating venom from a great silver ewer",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "voluptuous",
+  "look": "Lavender-pale skin, seductive heavy-lidded face, piled raven curls with silver pins, venom-green eyes, black veins spreading from her lips",
+  "expression": "cruel, appraising stare",
+  "clothes": "Rotting faded-lilac silk banquet gown, very low-cut and slit to the hip, black lace gloves, garnet choker, silver slippers",
+  "weapon": "great silver wine ewer pouring green venom",
+  "colours": [
+   "faded lilac",
+   "tarnished silver",
+   "venom green"
+  ]
+ },
+ {
+  "id": "artillerist-normal-a",
+  "who": "Swollen fire-warden who sprays the whole line with bile from a brass fire-squirt",
+  "member": "plague bloats",
+  "sex": "man",
+  "people": "plague bloat",
+  "body": "bear",
+  "look": "Large, yellow-green skin with old burn scars, singed grey beard, wide flat nose, watery orange eyes, rot-sacs at his hips",
+  "expression": "straining, puffed-cheek grimace",
+  "clothes": "Scorched brown leather coat open over a hairy hooped belly, dented brass-trimmed kettle helmet, thick breeches, wet boots",
+  "weapon": "big two-handled brass fire-squirt full of bile",
+  "colours": [
+   "brass",
+   "bile yellow",
+   "scorched brown"
+  ]
+ },
+ {
+  "id": "artillerist-normal-b",
+  "who": "Dead militia gunner who fires a hand-held swivel gun packed with coffin nails",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "thick",
+  "look": "Mottled grey-green skin, freckled blunt face, short choppy brown hair, one eye clouded, one hazel, black powder smudged over her nose",
+  "expression": "braced, gritted teeth",
+  "clothes": "Sleeveless buff leather coat laced low over the chest, blood-brown powder sash, breeches torn off at the thigh, scuffed boots",
+  "weapon": "stubby iron swivel gun and a smouldering match",
+  "colours": [
+   "buff leather",
+   "gunmetal",
+   "dried blood"
+  ]
+ },
+ {
+  "id": "artillerist-elite-a",
+  "who": "Crawling heap of shrouded corpses grown around a mangonel that lobs plague barrels",
+  "member": "the shambling dead",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wagon-sized mound of fused grey-green corpses, dozens of arms crawling beneath, mould and shelf fungus binding them to a weathered timber mangonel",
+  "expression": "many slack, moaning faces",
+  "clothes": "Tangled linen shrouds wound through the bodies, thick siege ropes lashing flesh to timber",
+  "weapon": "timber mangonel arm loaded with a plague barrel",
+  "colours": [
+   "shroud linen",
+   "weathered timber",
+   "mould green"
+  ]
+ },
+ {
+  "id": "artillerist-elite-b",
+  "who": "Ox-sized dead bog toad that belches burning marsh gas over everyone",
+  "member": "the shambling dead",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-sized toad bloated tight, warty peat-brown hide, plum rot-blisters, bulging clouded eyes, huge throat sac glowing sulphur yellow, strings of bog weed",
+  "expression": "bulging, baleful glare",
+  "clothes": "",
+  "weapon": "wide mouth belching burning yellow gas",
+  "colours": [
+   "bog peat",
+   "sulphur yellow",
+   "bruise plum"
+  ]
+ },
+ {
+  "id": "artillerist-boss-a",
+  "who": "Giant dead siege gunner who cradles a great bronze bombard and blasts whole companies",
+  "member": "plague bloats",
+  "sex": "man",
+  "people": "plague bloat",
+  "body": "bara",
+  "look": "Twelve feet tall, corpse-grey skin black with powder, cropped iron-grey hair, scarred square face, ember-red eyes, rot-sacs between his shoulder blades",
+  "expression": "grim, deafened scowl",
+  "clothes": "Iron-bound gun-carriage hoops around his bare torso, powder-black breeches, heavy chains over both shoulders holding the gun, thick gloves",
+  "weapon": "enormous green bronze bombard held in both arms",
+  "colours": [
+   "powder black",
+   "green bronze",
+   "corpse grey"
+  ]
+ },
+ {
+  "id": "artillerist-boss-b",
+  "who": "Dead gunsmith's widow who sweeps the field with a many-barrelled volley gun",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "curvy",
+  "look": "Pallid green skin, elegant sharp-chinned face, sleek platinum hair pinned low, smoky grey eyes ringed in black, scorch mark on one cheek",
+  "expression": "icy, unforgiving glare",
+  "clothes": "Torn black mourning dress with a deep neckline and one leg bare, short black veil, crossed brass-studded cartridge belts, laced boots",
+  "weapon": "many-barrelled brass volley gun",
+  "colours": [
+   "mourning black",
+   "brass",
+   "pallid green"
+  ]
+ },
+ {
+  "id": "hexer-normal-a",
+  "who": "Dead parish clerk who reads names from the plague roll, making each limb heavy",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "lean",
+  "look": "Gaunt handsome face, grey-green skin, sunken milky eyes, lank black hair tied back, ink-black lips, fine mould creeping up his neck",
+  "expression": "cold, droning calm",
+  "clothes": "Ink-stained black clerk's gown hanging open over his bare lean chest, yellowed linen collar, black knee breeches, split shoes",
+  "weapon": "long unrolled parchment plague roll, black quill",
+  "colours": [
+   "ink black",
+   "parchment",
+   "grey-green"
+  ]
+ },
+ {
+  "id": "hexer-normal-b",
+  "who": "Dead washerwoman who wrings out a plague sheet, sending fever chills into her foes' arms",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "slender",
+  "look": "Pale blue-green skin, thin pretty face, limp light-brown hair under a kerchief, sunken violet-ringed eyes, water-wrinkled hands, mould freckling her shoulders",
+  "expression": "weary, hateful stare",
+  "clothes": "Faded blue kerchief, wet linen shift slipping off one shoulder, faded-blue laced bodice, skirt knotted up high on one thigh, bare wet feet",
+  "weapon": "twisted plague-stained bedsheet dripping cold plum vapour",
+  "colours": [
+   "faded blue",
+   "wet linen",
+   "bruise plum"
+  ]
+ },
+ {
+  "id": "hexer-elite-a",
+  "who": "Swollen hanging judge who casts glowing green nooses that tighten around foes' necks and arms",
+  "member": "plague bloats",
+  "sex": "man",
+  "people": "plague bloat",
+  "body": "musclegut",
+  "look": "Giant, heavy-jawed stern face, sallow green skin, thick brows, one eye clouded yellow, purple rot-sacs clustered along his shoulders",
+  "expression": "merciless scowl",
+  "clothes": "Faded scarlet judge's robe burst open over a huge hard belly bound with iron hoops, long curled grey wig, black breeches",
+  "weapon": "coiled gallows rope branching into glowing green nooses",
+  "colours": [
+   "faded scarlet",
+   "noose green",
+   "wig grey"
+  ]
+ },
+ {
+  "id": "hexer-elite-b",
+  "who": "Ghoul candle-maker whose corpse-fat candles shed a dull light that numbs the living",
+  "member": "ghouls",
+  "sex": "woman",
+  "people": "ghoul",
+  "body": "voluptuous",
+  "look": "Hairless ash-grey skin, full dark lips, heavy-lidded pale yellow eyes, pointed teeth, drips of hardened tallow down her scalp and shoulders",
+  "expression": "drowsy, hungry stare",
+  "clothes": "Wax-dripped linen wrap knotted low over chest and hips, crown of burning tallow candles, cord of spare candles at her waist",
+  "weapon": "branched iron candlestick with smoking tallow candles",
+  "colours": [
+   "tallow yellow",
+   "ash grey",
+   "smoke black"
+  ]
+ },
+ {
+  "id": "hexer-boss-a",
+  "who": "Dead plague bishop whose raised crozier lays weakness and rot on the whole company",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "mature",
+  "look": "Tall, hollow-cheeked noble face, short white beard furred with green mould, grey skin, glowing pale green eyes, shelf fungus along his jaw",
+  "expression": "solemn, pitiless",
+  "clothes": "Mould-grown purple cope with tarnished gold borders, open over a bare grey chest, tall rotting mitre, gold stole, long linen skirt",
+  "weapon": "tall gold crozier, its crook overgrown with mould",
+  "colours": [
+   "bishop purple",
+   "tarnished gold",
+   "mould green"
+  ]
+ },
+ {
+  "id": "hexer-boss-b",
+  "who": "Sunken bog queen whose stare makes foes sink and struggle as if in mud",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "bog body",
+  "body": "curvy",
+  "look": "Smooth peat-tanned leathery skin, high cheekbones, glowing amber eyes, long rust-red plaits dripping bog water, spiral tattoos on her arms",
+  "expression": "unblinking royal stare",
+  "clothes": "Bronze circlet, peat-dark wool wrap pinned at one shoulder and open along the thigh, heavy strings of amber beads, bronze armlets",
+  "weapon": "glowing amber stare, bronze ritual staff",
+  "colours": [
+   "bog peat",
+   "amber",
+   "bronze green"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "Man-high dead ram whose mouldering fleece shakes out clouds of lung-burning spores",
+  "member": "the shambling dead",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Man-high ram, matted dirty fleece swollen with green mould and puffballs, great curled dark horns, sunken black face, blank white eyes",
+  "expression": "blank, lowered glare",
+  "clothes": "Frayed leather collar with a cracked sheep bell",
+  "weapon": "spore clouds from its fleece, curled horns",
+  "colours": [
+   "mould green",
+   "dirty wool",
+   "dark horn"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "Dead rain-caller who lifts her forked staff and brings down flesh-eating black rain",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "athletic",
+  "look": "Strong square face, storm-grey skin streaked with black rain, cropped wet brown hair, pale silver eyes, lichen spots across her shoulders",
+  "expression": "grim, face upturned",
+  "clothes": "Soaked clinging linen shift torn off at mid-thigh, short cape of bundled reeds, rope belt, bare muddy feet",
+  "weapon": "forked wooden staff dripping black rain",
+  "colours": [
+   "storm grey",
+   "reed brown",
+   "wet linen"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "Swollen charnel stoker who sweeps green pyre-fire across the field with his iron rake",
+  "member": "plague bloats",
+  "sex": "man",
+  "people": "plague bloat",
+  "body": "bara",
+  "look": "Giant, broad soot-smeared face, burnt-off brows, shaved head, thick black moustache, glowing orange eyes, rot-sacs lit green from within",
+  "expression": "teeth-bared glower",
+  "clothes": "Scorched leather apron over a bare massive chest, iron hoops around the waist, sooty elbow-length gloves, heavy charred boots",
+  "weapon": "long iron furnace rake trailing green fire",
+  "colours": [
+   "soot black",
+   "pyre green",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "Swollen fever nurse whose steaming rot-sacs flood the battlefield with scalding red mist",
+  "member": "plague bloats",
+  "sex": "woman",
+  "people": "plague bloat",
+  "body": "thick",
+  "look": "Towering, round-cheeked handsome face flushed red over sallow green skin, bloodshot eyes, damp auburn curls, glowing red rot-sacs on her back",
+  "expression": "feverish, fixed stare",
+  "clothes": "Stained white nurse's wimple, linen gown split at both thighs and low at the chest, iron hoops cinching her waist",
+  "weapon": "scalding red mist venting from her rot-sacs",
+  "colours": [
+   "fever red",
+   "shroud linen",
+   "sallow green"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "Dead elf archmage who sends black mould racing across the ground to devour everyone",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie elf",
+  "body": "hunk",
+  "look": "Beautiful sharp face, pointed ears, pale green skin, long silver-white hair, solid black eyes, black mould veining his chest and arms",
+  "expression": "haughty, icy contempt",
+  "clothes": "Rotted silver robe hanging open to the waist, tarnished belt, trailing torn sleeves, silver diadem overgrown with small shelf fungus",
+  "weapon": "black mould pouring from both open hands",
+  "colours": [
+   "black mould",
+   "tarnished silver",
+   "pale green"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "House-high wave of fused plague-pit dead whose many mouths breathe out rolling miasma",
+  "member": "the shambling dead",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-high curling wave of melted-together grey-green corpses, dozens of reaching arms, blind faces and gaping mouths leaking plum-coloured fog",
+  "expression": "many mouths moaning",
+  "clothes": "Torn linen shrouds stretched across it, thick cracked crust of white quicklime",
+  "weapon": "rolling miasma, crushing weight, grasping hands",
+  "colours": [
+   "lime white",
+   "bruise plum",
+   "grey-green"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "who": "Dead lamplighter who gathers green grave-light at his pole's tip and flings one searing bolt",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "hunk",
+  "look": "Ashen green skin, handsome square face smudged with soot, wavy dark-blond hair, eyes glowing lamp-green, green light showing through the veins of his neck",
+  "expression": "fixed, unblinking aim",
+  "clothes": "Short brick-red shoulder cape over a bare muscular chest, soot-black breeches, wide belt with an oil flask, worn ankle boots",
+  "weapon": "long hooked lamplighter's pole tipped with green grave-light",
+  "colours": [
+   "grave-light green",
+   "soot black",
+   "brick red"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "who": "Ghoul marsh-light eater who swallows glowing wisps and spits one searing bolt",
+  "member": "ghouls",
+  "sex": "woman",
+  "people": "ghoul",
+  "body": "slender",
+  "look": "Hairless slate-grey skin, narrow sharp face, huge black eyes, throat and belly glowing blue from within, blue light between pointed teeth",
+  "expression": "wide-eyed, feral snarl",
+  "clothes": "Crossed linen bands over her chest, tattered low-slung reed skirt, wound linen strips around her ankles",
+  "weapon": "searing blue bolt spat from her mouth, claws",
+  "colours": [
+   "slate grey",
+   "wisp blue",
+   "reed brown"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "who": "Dead dragonkin fire priest whose rotten throat spits a single lance of green flame",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie dragonkin",
+  "body": "bara",
+  "look": "Dragon's head with two matching dragon horns, dull red scales patched with mould, burning green eyes, throat glowing through thin hide",
+  "expression": "jaws wide, furious",
+  "clothes": "Charred red priest's kilt with a corroded gold belt, broad corroded gold collar, bare scaled chest, gold arm rings",
+  "weapon": "lance of green flame from his jaws",
+  "colours": [
+   "charred red",
+   "flame green",
+   "corroded gold"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "who": "Dead Eastern sorceress whose floating paper talismans join into one piercing spear",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "Eastern zombie",
+  "body": "curvy",
+  "look": "Elegant oval face, corpse-grey skin, straight black hair half pinned up, faded red lips, white eyes, one talisman stuck to her forehead",
+  "expression": "serene, deadly focus",
+  "clothes": "Faded crimson silk robe slipping off both shoulders and slit high on the thigh, broad sash hung with yellow paper talismans",
+  "weapon": "floating yellow talismans forming a glowing spear",
+  "colours": [
+   "faded crimson",
+   "talisman yellow",
+   "corpse grey"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "who": "Dead tower wizard, scarred by lightning, who hurls the same killing bolt at foes",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "bear",
+  "look": "Burly, wild singed grey beard and hair standing on end, blazing white eyes, branching lightning scars glowing across his hairy chest",
+  "expression": "roaring with rage",
+  "clothes": "Scorched dark violet robe burnt open to the belt, smoking ragged hem, broad leather belt, copper bracers melted out of shape",
+  "weapon": "twisted copper rod crackling with white lightning",
+  "colours": [
+   "scorched violet",
+   "lightning white",
+   "copper"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "who": "Ancient ghoul sorceress who draws old blood from the soil into one enormous spear",
+  "member": "ghouls",
+  "sex": "woman",
+  "people": "ghoul",
+  "body": "voluptuous",
+  "look": "Tall, hairless chalk-grey skin, regal mature face, glowing crimson eyes, long black claws, dark red spiral markings over scalp and arms",
+  "expression": "imperious, chin raised",
+  "clothes": "Blood-red shroud draped low across her chest and hips with one leg bare, many-stranded jet necklace, jet ear drops",
+  "weapon": "enormous floating spear of glowing blood",
+  "colours": [
+   "blood red",
+   "chalk grey",
+   "jet black"
+  ]
+ },
+ {
+  "id": "summoner-normal-a",
+  "who": "Dead town crier whose handbell calls dead townsfolk out of houses street by street",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "bear",
+  "look": "Broad ruddy-grey face, bushy brown side-whiskers, cloudy blue eyes, mould blooming over one cheek, thick hairy chest, mouth open mid-shout",
+  "expression": "bellowing, empty-eyed",
+  "clothes": "Mouldy faded red crier's coat with brass buttons, open over his bare chest, battered tricorn hat, sagging white breeches",
+  "weapon": "large brass handbell",
+  "colours": [
+   "faded red",
+   "bell brass",
+   "mould green"
+  ]
+ },
+ {
+  "id": "summoner-normal-b",
+  "who": "Swollen corpse-carter who tips crawling dead out of her handcart onto the field",
+  "member": "plague bloats",
+  "sex": "woman",
+  "people": "plague bloat",
+  "body": "thick",
+  "look": "Huge and big-armed, blunt handsome face, sallow green skin, thick blonde braid gone dingy, dull brown eyes, rot-sacs on her upper arms",
+  "expression": "sullen, tired glare",
+  "clothes": "Rough brown smock torn sleeveless and hitched to the thigh, two iron hoops around her belly, rope belt, linen neckerchief",
+  "weapon": "wooden handcart heaped with crawling shrouded dead",
+  "colours": [
+   "earth brown",
+   "sallow green",
+   "linen"
+  ]
+ },
+ {
+  "id": "summoner-elite-a",
+  "who": "Burrow-dwelling ghoul who pounds a coffin lid to bring his pack from underground",
+  "member": "ghouls",
+  "sex": "man",
+  "people": "ghoul",
+  "body": "hunk",
+  "look": "Hairless ash-grey skin caked in dried clay, flat broken nose, small glinting orange eyes, heavy shoulders, thick blunt digging claws",
+  "expression": "howling, fangs bared",
+  "clothes": "Clay-caked loincloth on a cord, necklace of tarnished brass coffin handles, strips of grave linen around his forearms",
+  "weapon": "coffin lid beaten like a drum, digging claws",
+  "colours": [
+   "clay brown",
+   "ash grey",
+   "tarnished brass"
+  ]
+ },
+ {
+  "id": "summoner-elite-b",
+  "who": "Dead shroud-weaver whose empty burial cloths rise, walk and strangle at her gesture",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "slender",
+  "look": "Delicate pale green face, black thread stitched along one cheek, ash-blonde hair in a loose knot, colourless eyes, long thin fingers",
+  "expression": "quiet, eerie concentration",
+  "clothes": "Sheer woven linen gown over linen breast and hip wraps, trailing loose black threads, belt of wooden bobbins, bare feet",
+  "weapon": "empty walking shrouds led by black threads",
+  "colours": [
+   "shroud linen",
+   "thread black",
+   "pale green"
+  ]
+ },
+ {
+  "id": "summoner-boss-a",
+  "who": "Living orc rot-priest who sows mould in fresh graves and commands what climbs out",
+  "member": "corpse-callers",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Massive living orc, deep green skin, one broken tusk, long black dreadlocks threaded with mushrooms, bright orange eyes, spore-dusted scarred chest",
+  "expression": "commanding snarl",
+  "clothes": "Moss-green robe open to the waist, mantle of orange shelf fungus across both shoulders, bulging leather seed pouches on his belt",
+  "weapon": "gnarled sowing staff, handfuls of glowing spores",
+  "colours": [
+   "moss green",
+   "fungus orange",
+   "bog peat"
+  ]
+ },
+ {
+  "id": "summoner-boss-b",
+  "who": "Living bog-witch who hauls the drowned dead from black water with a long hook",
+  "member": "corpse-callers",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Warm deep-brown living skin, striking full-lipped face, long black coils of wet hair, gold-green eyes, white dotted paint across her brow",
+  "expression": "sly, knowing smile",
+  "clothes": "Plum robe slit to the hip and low at the chest, wet black hem, tall fan-shaped headdress of golden reeds, cord bracelets",
+  "weapon": "long boat hook dripping black water",
+  "colours": [
+   "bruise plum",
+   "reed gold",
+   "black water"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "Dead gravedigger who spades cursed earth onto his fellows, closing wounds and hardening skin",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "hunk",
+  "look": "Rugged stubbled face, mould-green skin, short dirty sandy hair, dim yellow eyes, earth-crusted muscular forearms, moss growing on one shoulder",
+  "expression": "dour, heavy-browed",
+  "clothes": "Linen shirt unbuttoned with sleeves rolled high, leather braces, earth-stained brown trousers, clay-caked boots",
+  "weapon": "long-handled spade heaped with glowing green earth",
+  "colours": [
+   "grave clay",
+   "linen",
+   "mould green"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "Dead seamstress whose floating needles sew torn corpses shut in the middle of battle",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "curvy",
+  "look": "Heart-shaped grey face, neat red stitches around her throat and one shoulder, copper hair in a messy bun, pale blue eyes",
+  "expression": "pursed, exacting frown",
+  "clothes": "Low-cut patchwork corset dress in dusty blue and linen, skirt pinned up over one thigh, belt of thread spools, silver thimbles",
+  "weapon": "floating long needles trailing red thread",
+  "colours": [
+   "dusty blue",
+   "thread red",
+   "linen"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "Swollen dead friar whose swinging censer wraps the dead in thick protective mould",
+  "member": "plague bloats",
+  "sex": "man",
+  "people": "plague bloat",
+  "body": "musclegut",
+  "look": "Giant, tonsured dark hair, wide jowled face with a cleft chin, olive-grey skin, half-closed white eyes, puffballs sprouting on his shoulders",
+  "expression": "heavy, trance-like gloom",
+  "clothes": "Brown friar's habit burst down the front, black iron hoops around his great belly, knotted rope cord, sandals",
+  "weapon": "iron censer on chain, pouring green smoke",
+  "colours": [
+   "friar brown",
+   "smoke green",
+   "black iron"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "Dead beekeeper who seals the wounds of the dead with enchanted black honey and wax",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "athletic",
+  "look": "Freckled greyish face behind netting, wax-sealed honeycomb hollows along one shoulder, honey-blonde braid, glossy black eyes, black honey on her fingers",
+  "expression": "still, watchful",
+  "clothes": "Wide straw hat with torn netting, waxed linen wrap crossed over her chest and tied short at the hips, straw sandals",
+  "weapon": "dripping honey dipper, crock of black honey",
+  "colours": [
+   "honey black",
+   "wax yellow",
+   "straw"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "Dead master embalmer whose flying resin-soaked bandages bind the fallen back into fighting shape",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "Southern zombie",
+  "body": "lean",
+  "look": "Dark brown skin dried taut over lean muscle, shaved head, long aquiline face, glowing amber eyes, glossy resin streaks down his chest",
+  "expression": "severe, masterful calm",
+  "clothes": "Pleated linen kilt, broad dull turquoise collar, resin-stained linen wraps around forearms, waist and shins, sandals",
+  "weapon": "flying resin-soaked bandages, bronze embalming hook",
+  "colours": [
+   "resin amber",
+   "shroud linen",
+   "dull turquoise"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "Enormous dead abbess whose droning litany knits rotten flesh and shields her whole flock",
+  "member": "plague bloats",
+  "sex": "woman",
+  "people": "plague bloat",
+  "body": "voluptuous",
+  "look": "Twice man-height, majestic full face, waxy plum-mottled skin, closed dark-ringed eyes, black lips parted, rot-sacs hanging like beads at her hips",
+  "expression": "rapt, eyes closed",
+  "clothes": "Black habit torn open at the neckline and up one thigh, yellowed white wimple, iron hoops around her waist, huge wooden rosary",
+  "weapon": "great iron-bound litany book glowing plum",
+  "colours": [
+   "habit black",
+   "yellowed white",
+   "bruise plum"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "Dead cattle drover who points a glowing branding iron, burning its mark onto distant foes",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "lean",
+  "look": "Leathery grey-green skin, long weathered face, drooping dark moustache, shoulder-length brown hair, one eye clouded, one glowing dull red, old horn scar across his ribs",
+  "expression": "slow, vengeful scowl",
+  "clothes": "Sleeveless cowhide coat open over a bare wiry chest, wide-brimmed felt hat, mud-stained tan breeches, coiled rope at the hip, cracked boots",
+  "weapon": "long branding iron with a red-glowing spiral head",
+  "colours": [
+   "cowhide tan",
+   "brand red",
+   "grey-green"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "Ghoul tracker whose bloody handprint marks one victim for every dead thing nearby",
+  "member": "ghouls",
+  "sex": "woman",
+  "people": "ghoul",
+  "body": "athletic",
+  "look": "Hairless dove-grey skin, wide cheekbones, flared nostrils, pale red eyes, red handprint painted across her face, red-stained claws",
+  "expression": "sniffing, locked on prey",
+  "clothes": "Blood-painted hide bands across her chest and upper arms, short hide loincloth, small gourd of red paint at the hip",
+  "weapon": "glowing red palm, long claws",
+  "colours": [
+   "dove grey",
+   "fresh red",
+   "hide brown"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "Living rot-priest who blows mould from his palm, cursing skin to blister and burn",
+  "member": "corpse-callers",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Warm living skin, handsome angular face, long black hair in a high tail, dark eyes, black mould-pattern tattoos over his chest",
+  "expression": "cool, lips pursed",
+  "clothes": "Grey-green robe open to the sash and off one shoulder, black prayer cords around his neck and wrists, straw sandals",
+  "weapon": "palmful of white spores, lacquered mould box",
+  "colours": [
+   "grey-green",
+   "black",
+   "spore white"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "Living elf bog-witch whose lash of grave-nettles leaves cursed welts that burn and spread",
+  "member": "corpse-callers",
+  "sex": "woman",
+  "people": "elf",
+  "body": "voluptuous",
+  "look": "Living ivory skin flushed at the cheeks, pointed ears, haughty full-lipped face, loose black hair streaked white, bright violet eyes, green nettle tattoos up both arms",
+  "expression": "scornful, raised eyebrow",
+  "clothes": "Bruise-plum robe open deep at the chest and split to the hip, collar of dark nettle leaves, long black gloves, muddy bare feet",
+  "weapon": "long braided lash of glowing green nettles",
+  "colours": [
+   "nettle green",
+   "bruise plum",
+   "ivory"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "Monstrous dead pox lord whose pointing sceptre raises burning boils on the marked",
+  "member": "plague bloats",
+  "sex": "man",
+  "people": "plague bloat",
+  "body": "bear",
+  "look": "Gigantic and hairy-chested, forked black beard, proud heavy face, purplish skin, glowing pox-red boils over shoulders and belly, bloodshot eyes",
+  "expression": "lordly, disgusted sneer",
+  "clothes": "Stained ermine mantle over a bare chest, tarnished gilded hoops around his belly, pox-red silk breeches, buckled shoes, rings",
+  "weapon": "tarnished gold sceptre with a glowing red tip",
+  "colours": [
+   "pox red",
+   "stained ermine",
+   "tarnished gold"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "Dreaded dead midwife whose black flies settle on one marked foe and fester the flesh",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "slender",
+  "look": "Very tall, waxen grey skin, gaunt lovely face, silver hair in a severe crown braid, eyes solid glossy green-black, flies crawling over her bare shoulders",
+  "expression": "tender, chilling calm",
+  "clothes": "Fly-black gown with a shimmering green sheen, bare-shouldered and slit up one leg, blood-stained linen apron, ring of iron keys and shears",
+  "weapon": "swarm of black flies pouring from a leather bag",
+  "colours": [
+   "fly black",
+   "iridescent green",
+   "dried blood"
+  ]
+ },
+ {
+  "id": "animal-master-normal-a",
+  "who": "Dead ratcatcher who points his pole and sends three cat-sized grave rats biting",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "slender",
+  "look": "Narrow sharp-chinned face, pallid green skin, greasy dark hair under a flat cap, reddish eyes, old bite marks along his neck",
+  "expression": "shifty, tight-lipped",
+  "clothes": "Patched brown long coat open over a bare slim chest, belt hung with rusty traps, tight worn breeches, tall boots",
+  "weapon": "ratcatcher's pole, three cat-sized mangy grave rats",
+  "colours": [
+   "rat brown",
+   "rust",
+   "pallid green"
+  ]
+ },
+ {
+  "id": "animal-master-normal-b",
+  "who": "Dead gallows crow-keeper who whistles her carrion crows down onto eyes and faces",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "slender",
+  "look": "Pale grey hollow-cheeked face, choppy black hair with feathers stuck in it, one eye lost behind a scar, the other jet black",
+  "expression": "lips pursed, whistling",
+  "clothes": "Black feather capelet, ragged weather-grey dress with a torn short hem and laced front, long leather falconry glove",
+  "weapon": "flock of ragged carrion crows",
+  "colours": [
+   "crow black",
+   "weather grey",
+   "dried blood"
+  ]
+ },
+ {
+  "id": "animal-master-elite-a",
+  "who": "Swollen leech-gatherer who peels arm-long leeches off his skin and sets them on foes",
+  "member": "plague bloats",
+  "sex": "man",
+  "people": "plague bloat",
+  "body": "bara",
+  "look": "Giant, marsh-green skin with round plum sucker marks, bald head, short grey-brown beard, square jaw, watery pale eyes, leeches clinging everywhere",
+  "expression": "dead-eyed, jaw set",
+  "clothes": "Wading breeches rolled to the thigh, two iron hoops around his bare belly, shoulder strap of glass leech jars, bare feet",
+  "weapon": "arm-long glistening black leeches",
+  "colours": [
+   "leech black",
+   "marsh green",
+   "bruise plum"
+  ]
+ },
+ {
+  "id": "animal-master-elite-b",
+  "who": "Ghoul huntress who looses a risen, moss-furred lynx and finishes whatever it pins",
+  "member": "ghouls",
+  "sex": "woman",
+  "people": "ghoul",
+  "body": "athletic",
+  "look": "Hairless ash-grey skin, feline slanted green eyes, strong jaw, four parallel claw scars over her scalp and brow, long toned limbs",
+  "expression": "crouched, predatory calm",
+  "clothes": "Tawny spotted pelt wrapped over one shoulder and short around the hips, claw-scratched leather collar, hide shin wraps",
+  "weapon": "large dead moss-furred lynx, hooked claws",
+  "colours": [
+   "ash grey",
+   "tawny",
+   "moss green"
+  ]
+ },
+ {
+  "id": "animal-master-boss-a",
+  "who": "Dreaded dead swineherd who drives a wagon-sized corpse-eating boar with an iron goad",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "musclegut",
+  "look": "Thick-necked, broad brutal handsome face, blotched pink-grey skin, black stubble, split lip, small dark eyes, tusk scars across his huge arms",
+  "expression": "brutish, menacing scowl",
+  "clothes": "Pigskin apron over a bare chest and heavy gut, mud-crusted breeches, bristled hog-hide hood with ears, rope-tied boots",
+  "weapon": "iron goad, wagon-sized rotting black-bristled boar",
+  "colours": [
+   "mud brown",
+   "raw pink",
+   "bristle black"
+  ]
+ },
+ {
+  "id": "animal-master-boss-b",
+  "who": "Bog-drowned lady who commands a tree-thick dead marsh serpent coiling at her side",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "bog body",
+  "body": "voluptuous",
+  "look": "Peat-darkened glossy skin, soft aristocratic face, heavy waves of bog-reddened hair, pearl-white eyes, tiny water snails along her collarbones",
+  "expression": "languid, cold disdain",
+  "clothes": "Clinging waterweed-green velvet gown off both shoulders and split at the leg, waterweed crown, ropes of old pearls",
+  "weapon": "tree-thick rotting peat-black marsh serpent",
+  "colours": [
+   "waterweed green",
+   "peat black",
+   "old pearl"
+  ]
+ },
+ {
+  "id": "monk-normal-a",
+  "who": "Dead fairground prizefighter who throws fast bare-knuckle punches while green mould closes his cuts",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie",
+  "body": "hunk",
+  "look": "Bruised grey-green skin, square face, flattened nose, swollen ear, cropped black hair, pale blue eyes, bright mould knitting his split brow and knuckles",
+  "expression": "dogged, chin-down glare",
+  "clothes": "Tight mustard-yellow fighting breeches torn at the knee, wide dried-blood-red sash, hemp rope wound around both forearms, bare chest, flat laced boots",
+  "weapon": "rope-wrapped fists with mould-crusted bare knuckles",
+  "colours": [
+   "mustard yellow",
+   "mould green",
+   "dried blood"
+  ]
+ },
+ {
+  "id": "monk-normal-b",
+  "who": "Dead fairground rope-dancer who spins through fast barefoot kicks while wet bog moss closes her wounds",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "zombie",
+  "body": "curvy",
+  "look": "Grey-green skin, pretty snub-nosed face, long dark-brown ponytail, clouded hazel eyes, faded painted diamonds on her cheeks, wet green moss filling gashes on thigh and waist",
+  "expression": "cold, level stare",
+  "clothes": "Faded teal laced bodice cut low, ragged linen hip skirt split at both sides, torn peat-brown stockings without feet, tarnished ankle bells",
+  "weapon": "bare hardened feet, whirling high kicks",
+  "colours": [
+   "faded teal",
+   "moss green",
+   "linen"
+  ]
+ },
+ {
+  "id": "monk-elite-a",
+  "who": "Dead catfolk kick-fighter who strikes in flurries while pale grave-roots stitch his wounds shut",
+  "member": "the shambling dead",
+  "sex": "man",
+  "people": "zombie catfolk",
+  "body": "hunk",
+  "look": "Furry beast man with a cat's head, patchy rust-orange striped fur, one torn ear, milky gold eyes, white roots threading across his chest and thighs",
+  "expression": "flat-eared, hissing snarl",
+  "clothes": "Short peat-brown fighting kilt split at the sides, frayed linen wraps on shins and forearms, tarnished brass ring in one ear, bare chest",
+  "weapon": "linen-wrapped shins, bare fists and hooked claws",
+  "colours": [
+   "rust orange",
+   "root white",
+   "bog peat"
+  ]
+ },
+ {
+  "id": "monk-elite-b",
+  "who": "Dead Northern pit-wrestler who grapples fast and draws warmth from those she crushes",
+  "member": "the shambling dead",
+  "sex": "woman",
+  "people": "Northern zombie",
+  "body": "thick",
+  "look": "Powerful, frost-blue pallid skin, crooked broken nose, white-blonde crown braids rimed with ice, ice-blue eyes, thick arms with knotwork tattoos",
+  "expression": "fierce, eager glare",
+  "clothes": "Dark leather chest band, broad studded wrestling belt over short leather trunks, shaggy fur boots, bare midriff",
+  "weapon": "bare crushing arms, frosted hands",
+  "colours": [
+   "frost blue",
+   "dark leather",
+   "pallid green"
+  ]
+ },
+ {
+  "id": "monk-boss-a",
+  "who": "Ghoul abbot of the charnel house whose claw strikes steal life in a blur",
+  "member": "ghouls",
+  "sex": "man",
+  "people": "ghoul",
+  "body": "lean",
+  "look": "Tall, hairless charnel-grey skin, ascetic high-cheeked face, glowing tallow-yellow eyes, rows of old burn dots on his scalp, very long fingers",
+  "expression": "austere, murderous stillness",
+  "clothes": "Grey half-robe covering one shoulder and falling to the knees, rope belt studded with coffin nails, bare feet",
+  "weapon": "long dark-stained claws trailing red light",
+  "colours": [
+   "charnel grey",
+   "dried blood",
+   "tallow yellow"
+  ]
+ },
+ {
+  "id": "monk-boss-b",
+  "who": "Walled-in anchoress turned ghoul who shatters stone barehanded and regrows her torn flesh",
+  "member": "ghouls",
+  "sex": "woman",
+  "people": "ghoul",
+  "body": "athletic",
+  "look": "Hairless blue-grey skin dusted with white plaster, gaunt beautiful face, pale glowing eyes, corded muscles, fresh pink seams of regrown flesh",
+  "expression": "screaming with fury",
+  "clothes": "Shredded white penitent's shift barely covering chest and hips, broken rusty shackles on both wrists and ankles",
+  "weapon": "bare stone-breaking fists, broken shackles",
+  "colours": [
+   "plaster white",
+   "blue-grey",
+   "rust"
+  ]
+ }
+]

@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Rogue",
+   "Rooted, heavy things lie in wait; none dart about with knives."
+  ],
+  "Ranged": [
+   "Sniper",
+   "Plants scatter seed and thorn; patient marksmen belong to the elves."
+  ],
+  "Magic": [
+   "Frontline Mage",
+   "They grow their own thorns and need no conjured elemental blade."
+  ],
+  "Spirit": [
+   "Monk",
+   "Bark and vine are born weapons; nobody here trains fists."
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Walking wall of blackberry vines that blocks the path and snags whoever pushes through",
+   "wears": "nothing, only woven thorny canes and berries",
+   "colours": [
+    "leaf green",
+    "bark brown",
+    "blackberry purple"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Squat oak stump treant that digs in its roots and takes blows on thick bark",
+   "wears": "nothing, only ridged bark and shelf moss",
+   "colours": [
+    "bark brown",
+    "moss green",
+    "pale wood"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "bara",
+   "enemy": "Ironwood dryad who braces behind a slab of living bark and shoves attackers back",
+   "wears": "dark bark breastplate, greaves, leaf loincloth",
+   "colours": [
+    "dark bark",
+    "iron grey",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "thick",
+   "enemy": "Giant waterlily dryad who guards allies with a huge lily pad spined underneath",
+   "wears": "white petal bodice, wet lily-leaf skirt",
+   "colours": [
+    "pond green",
+    "petal white",
+    "petal pink"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ancient towering yew treant whose split trunk closes like a gate upon attackers",
+   "wears": "nothing, only red flaking bark and needles",
+   "colours": [
+    "red bark",
+    "dark green",
+    "berry red"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "curvy",
+   "enemy": "Holly dryad queen who holds the grove path behind a tall, spiked holly shield",
+   "wears": "glossy holly-leaf armour, red berry crown",
+   "colours": [
+    "holly green",
+    "berry red",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Lumbering gourd vine that swings its heaviest warty gourd like a slow flail",
+   "wears": "nothing, only broad leaves and curling tendrils",
+   "colours": [
+    "gourd orange",
+    "leaf green",
+    "pollen yellow"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Top-heavy ash treant that slowly raises both log arms and drops them on foes",
+   "wears": "nothing, only grey bark and sparse leaves",
+   "colours": [
+    "ash grey",
+    "leaf green",
+    "pale wood"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "musclegut",
+   "enemy": "Chestnut dryad who heaves a great maul headed with a giant spiked chestnut burr",
+   "wears": "bark belt, long toothed-leaf kilt",
+   "colours": [
+    "chestnut brown",
+    "spiky green",
+    "cream"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "thick",
+   "enemy": "Very tall redwood dryad who crushes shields with a two-handed hammer of knotted burl",
+   "wears": "red bark corset, fern hip wrap",
+   "colours": [
+    "redwood red",
+    "fern green",
+    "dark bark"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Hollow strangler fig titan that wraps prey in ropy roots and slowly crushes them",
+   "wears": "nothing, only braided roots around empty darkness",
+   "colours": [
+    "pale root",
+    "deep green",
+    "fig purple"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Moss-hung swamp cypress giant that wades forward, smashing with huge gnarled root fists",
+   "wears": "nothing, only curtains of hanging grey moss",
+   "colours": [
+    "swamp brown",
+    "grey green",
+    "rust orange"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-high walking thorn that jabs and parries with two spikes as long as spears",
+   "wears": "nothing, only green stems and red thorns",
+   "colours": [
+    "leaf green",
+    "thorn red",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "slender",
+   "enemy": "Sawgrass dryad who fights with a saw-edged grass blade and a seedpod buckler",
+   "wears": "woven grass halter and short split skirt",
+   "colours": [
+    "grass green",
+    "straw yellow",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "bara",
+   "enemy": "Thistle dryad who trades steady blows with a spiked thistle mace and bark shield",
+   "wears": "spiny leaf pauldrons, purple thistledown kilt",
+   "colours": [
+    "thistle purple",
+    "silver green",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "athletic",
+   "enemy": "Gladiolus dryad who fences with two long, stiff leaves as keen as swords",
+   "wears": "ruffled coral petal bodice, leaf hip plates",
+   "colours": [
+    "coral",
+    "leaf green",
+    "cream"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "hunk",
+   "enemy": "Oak dryad king who fights in the front rank with a heartwood greatsword",
+   "wears": "oak-leaf mantle, bark war belt, acorn crown",
+   "colours": [
+    "oak brown",
+    "leaf green",
+    "acorn gold"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "curvy",
+   "enemy": "Notorious crimson rose dryad duellist who pairs a thorn rapier with a briar whip",
+   "wears": "crimson petal gown slit high, thorn collar",
+   "colours": [
+    "crimson bloom",
+    "dark green",
+    "thorn black"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Starved walking flytrap that charges on root legs, snapping its toothed jaws at everyone",
+   "wears": "nothing, only a red-throated trap and stems",
+   "colours": [
+    "leaf green",
+    "crimson bloom",
+    "pale yellow"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Rolling tangle of dry briar that lashes wildly in all directions around a soft bud",
+   "wears": "nothing, only whipping canes and hooked thorns",
+   "colours": [
+    "dry brown",
+    "bud pink",
+    "thorn red"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "hunk",
+   "enemy": "Nettle dryad with stinging bare skin who rushes in swinging two hooked thorn axes",
+   "wears": "small nettle-leaf loincloth, vine armbands",
+   "colours": [
+    "nettle green",
+    "white",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "athletic",
+   "enemy": "Red poppy dryad, drunk on her own milk, who hacks madly with twin thorn sickles",
+   "wears": "scarlet petal chest wrap and torn petal loincloth",
+   "colours": [
+    "poppy red",
+    "soot black",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Huge pitcher-bellied vine hydra whose seven toothed bloom heads bite in a hungry frenzy",
+   "wears": "nothing, only thick necks and fanged petals",
+   "colours": [
+    "crimson bloom",
+    "venom green",
+    "petal pink"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "alraune",
+   "sex": "woman",
+   "people": "alraune",
+   "body": "voluptuous",
+   "enemy": "Ravenous flytrap alraune queen who leaps on prey while toothed traps snap from her hips",
+   "wears": "red trap-leaf bikini, fringe of green teeth",
+   "colours": [
+    "flesh red",
+    "lime green",
+    "pale yellow"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bristly squirting cucumber vine that spits quick streams of hard seeds from fat pods",
+   "wears": "nothing, only hairy leaves and swollen pods",
+   "colours": [
+    "cucumber green",
+    "pollen yellow",
+    "pale cream"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Knee-high barrel cactus that turns on stubby roots, shooting steady volleys of needles",
+   "wears": "nothing, only ribs, spines and pink flower",
+   "colours": [
+    "dusty green",
+    "needle white",
+    "petal pink"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "lean",
+   "enemy": "Osage dryad archer who looses thorn arrows fast from a bow grown of himself",
+   "wears": "bark bracers, leaf quiver, short leaf kilt",
+   "colours": [
+    "orange wood",
+    "leaf green",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "slender",
+   "enemy": "Bamboo dryad who puffs dart after dart from a long green cane blowpipe",
+   "wears": "bamboo-leaf wrap top, split cane skirt",
+   "colours": [
+    "bamboo green",
+    "straw yellow",
+    "black"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "House-tall sunflower giant whose great dark face sprays rattling volleys of black seeds",
+   "wears": "nothing, only ragged petals and hairy stalks",
+   "colours": [
+    "pollen yellow",
+    "seed black",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "alraune",
+   "sex": "woman",
+   "people": "alraune",
+   "body": "curvy",
+   "enemy": "Passionflower alraune whose four tendrils bend like bows and shoot thorns in turn",
+   "wears": "fringed violet petal bodice, trailing vine skirt",
+   "colours": [
+    "violet",
+    "white",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Stocky spruce treant that plucks heavy cones from its own branches and hurls them",
+   "wears": "nothing, only shaggy needles and hanging cones",
+   "colours": [
+    "spruce green",
+    "cone brown",
+    "resin amber"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "thick",
+   "enemy": "Crab apple dryad who pelts the front rank with rock-hard fruit from her basket",
+   "wears": "blossom halter, leaf apron skirt, hip basket",
+   "colours": [
+    "apple red",
+    "blossom white",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "bara",
+   "enemy": "Palm dryad who wades into range and hurls coconuts hard enough to dent helmets",
+   "wears": "palm-frond kilt, coconut-fibre shoulder net",
+   "colours": [
+    "palm green",
+    "husk brown",
+    "sand"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "athletic",
+   "enemy": "Agave dryad who snaps spiked leaves from her back and throws them as javelins",
+   "wears": "blue agave-leaf breastband and hip guards",
+   "colours": [
+    "agave blue",
+    "pale green",
+    "spine red"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Broad durian treant that shrugs off blows and hurls barrel-sized, spike-covered fruit",
+   "wears": "nothing, only knobbed bark and spiked fruit",
+   "colours": [
+    "durian green",
+    "custard yellow",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "hunk",
+   "enemy": "Scarlet maple dryad lord who throws huge razor-winged seeds that spin back to him",
+   "wears": "scarlet leaf cape, bark belt, leaf loincloth",
+   "colours": [
+    "maple scarlet",
+    "sugar gold",
+    "grey bark"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Fat walking spore pod that squeezes its sides to puff out choking clouds",
+   "wears": "nothing, only leathery warts and puffing holes",
+   "colours": [
+    "tan",
+    "spore yellow",
+    "moss green"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Waddling pitcher plant that tips forward to splash foes with its own digestive acid",
+   "wears": "nothing, only veined pitcher and flapping lid",
+   "colours": [
+    "lime green",
+    "vein red",
+    "acid yellow"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "druid",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "Wild druid brewer who tosses clay pots of boiling poison sap among the squad",
+   "wears": "open woven green robe, belt of gourds",
+   "colours": [
+    "leaf green",
+    "clay red",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "alraune",
+   "sex": "woman",
+   "people": "alraune",
+   "body": "slender",
+   "enemy": "Foxglove alraune who plucks bell blossoms full of poison and flings them like flasks",
+   "wears": "speckled magenta bell-petal dress, leaf stockings",
+   "colours": [
+    "foxglove magenta",
+    "cream",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Colossal corpse flower that strides on roots, belching rotten fumes from its frilled throat",
+   "wears": "nothing, only one vast meat-red ruffled petal",
+   "colours": [
+    "meat red",
+    "sickly yellow",
+    "pale green"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "alraune",
+   "sex": "woman",
+   "people": "alraune",
+   "body": "voluptuous",
+   "enemy": "Belladonna alraune mistress who flings glossy black berries that burst into deadly vapour",
+   "wears": "dusky purple petal gown, black berry necklace",
+   "colours": [
+    "dusky purple",
+    "berry black",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "artillerist-normal-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Squat spiny trunk walker whose ribbed pods explode and shower the whole squad",
+   "wears": "nothing, only cone spikes and pumpkin-shaped pods",
+   "colours": [
+    "grey bark",
+    "pod brown",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "artillerist-normal-b",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Crouching trumpet vine whose single huge flower blasts wide bursts of seed like a cannon",
+   "wears": "nothing, only coiled vines and flared blossom",
+   "colours": [
+    "trumpet orange",
+    "leaf green",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "artillerist-elite-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Back-bent elm treant that whips its springy crown forward to sling earthen boulders",
+   "wears": "nothing, only creaking bark and root slings",
+   "colours": [
+    "elm brown",
+    "earth black",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "artillerist-elite-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "curvy",
+   "enemy": "Balsam dryad who shoulders a giant touch-me-not pod that bursts seeds over everyone",
+   "wears": "pink petal bodice, leafy shorts, vine harness",
+   "colours": [
+    "petal pink",
+    "pod green",
+    "pollen yellow"
+   ]
+  },
+  {
+   "id": "artillerist-boss-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Towering cannonball tree that whirls its hanging vines, flinging iron-hard round fruit at everyone",
+   "wears": "nothing, only fruiting vines and red flowers",
+   "colours": [
+    "rust brown",
+    "crimson bloom",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "artillerist-boss-b",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "bear",
+   "enemy": "Elderwood dryad lord who blasts loads of thorns from an enormous hollow elder trunk",
+   "wears": "elderflower mantle, broad bark belt, leaf kilt",
+   "colours": [
+    "elderberry black",
+    "blossom cream",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "slender",
+   "enemy": "Teasel dryad who flings clinging burrs that mat together and drag sword arms down",
+   "wears": "prickly teasel-head bandeau, split skirt of long leaves",
+   "colours": [
+    "teasel lilac",
+    "dry straw",
+    "silver green"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Low creeping ivy mound with glowing buds that tangles ankles and drains strength",
+   "wears": "nothing, only layered ivy and glowing buds",
+   "colours": [
+    "ivy green",
+    "white",
+    "eerie yellow"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Swaying giant fiddlehead fern whose slowly uncoiling spiral dazes everyone who watches it",
+   "wears": "nothing, only brown fuzz and coiled fronds",
+   "colours": [
+    "fern green",
+    "fuzz brown",
+    "glowing lime"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "slender",
+   "enemy": "Wisteria dryad whose trailing blossom chains settle on foes and weigh their limbs down",
+   "wears": "open robe of hanging lilac blossoms",
+   "colours": [
+    "lilac",
+    "twisted grey",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "hunk",
+   "enemy": "Lotus dryad prince whose golden perfume makes warriors lower their weapons and forget battle",
+   "wears": "lotus-petal hip wrap, seedpod necklace",
+   "colours": [
+    "lotus pink",
+    "gold",
+    "pond green"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "alraune",
+   "sex": "woman",
+   "people": "alraune",
+   "body": "voluptuous",
+   "enemy": "Pale moonflower alraune queen who opens at night and saps strength with silver pollen",
+   "wears": "sheer-edged white petal gown, dark vine sleeves",
+   "colours": [
+    "moon white",
+    "silver",
+    "midnight green"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "curvy",
+   "enemy": "Cottonwood dryad who smothers the whole squad in a stinging blizzard of glowing fluff",
+   "wears": "white seed-fluff stole, green leaf slip",
+   "colours": [
+    "fluff white",
+    "leaf green",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "lean",
+   "enemy": "Lightning-scarred larch dryad who sends green sparks leaping from foe to foe",
+   "wears": "charred bark shoulder guard, yellow needle kilt",
+   "colours": [
+    "char black",
+    "larch yellow",
+    "spark green"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "druid",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bear",
+   "enemy": "Wild druid who strikes the ground and raises a thorn thicket beneath the squad",
+   "wears": "sleeveless woven brown robe, bramble shoulder wreath",
+   "colours": [
+    "bark brown",
+    "leaf green",
+    "thorn red"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Tall nodding ragweed that shakes its many heads, filling the air with burning pollen",
+   "wears": "nothing, only feathery leaves and dusty tassels",
+   "colours": [
+    "pollen yellow",
+    "weed green",
+    "ochre"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Hollow elder oak treant, green light burning inside, whose roots erupt under every foe",
+   "wears": "nothing, only cracked bark leaking green light",
+   "colours": [
+    "ancient brown",
+    "glowing green",
+    "moss green"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "curvy",
+   "enemy": "Autumn beech dryad queen who sweeps all before her in gales of cutting leaves",
+   "wears": "copper leaf gown, bare shoulders, twig crown",
+   "colours": [
+    "copper",
+    "russet",
+    "smooth grey"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "hunk",
+   "enemy": "Hazel dryad who points a forked rod and looses one heavy green bolt",
+   "wears": "ruffled hazel-leaf kilt, catkin necklace",
+   "colours": [
+    "hazel brown",
+    "leaf green",
+    "catkin yellow"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "slender",
+   "enemy": "Snowdrop dryad who gathers winter chill in her blossom wand and throws one frost lance",
+   "wears": "drooping white petal dress, green leaf gloves",
+   "colours": [
+    "snow white",
+    "pale green",
+    "ice blue"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Stalking giant sundew that focuses sunlight through one great dewdrop into a scorching beam",
+   "wears": "nothing, only red hairs tipped with dew",
+   "colours": [
+    "sundew red",
+    "amber",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "alraune",
+   "sex": "woman",
+   "people": "alraune",
+   "body": "athletic",
+   "enemy": "Tiger lily alraune who draws glowing pollen into a spear and hurls it",
+   "wears": "black-spotted orange petal bikini and train",
+   "colours": [
+    "tiger orange",
+    "spot black",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "slender",
+   "enemy": "Mistletoe dryad lord who fells champions with one enchanted, gold-glowing mistletoe dart",
+   "wears": "white-berry collar, draped pale green leaf robe",
+   "colours": [
+    "pale green",
+    "pearl white",
+    "gold"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "alraune",
+   "sex": "woman",
+   "people": "alraune",
+   "body": "curvy",
+   "enemy": "Black dahlia alraune countess whose closing petals gather power for one dark crimson bolt",
+   "wears": "layered black-red petal ballgown, open front",
+   "colours": [
+    "dahlia black",
+    "crimson bloom",
+    "dark green"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Sagging, thorn-ribbed milkweed pod that splits open and spills out crawling, hook-legged seedlings",
+   "wears": "nothing, only thorny husk and trailing white silk",
+   "colours": [
+    "grey green",
+    "silk white",
+    "seed brown"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "druid",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Novice druid who sows handfuls of seed that spring up as little bramble beasts",
+   "wears": "short woven green robe, seed pouch sash",
+   "colours": [
+    "leaf green",
+    "undyed linen",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "hunk",
+   "enemy": "Grapevine dryad who beckons great grasping vine arms out of the soil to fight",
+   "wears": "vine-leaf loincloth, grape cluster garland",
+   "colours": [
+    "grape purple",
+    "vine green",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "alraune",
+   "sex": "woman",
+   "people": "alraune",
+   "body": "thick",
+   "enemy": "Strawberry alraune who sends out creeping runners that sprout into biting berry plants",
+   "wears": "seed-dotted red bodice, white blossom skirt",
+   "colours": [
+    "strawberry red",
+    "blossom white",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Enormous crawling aspen root mass that raises pale trunk walkers marked with staring eyes",
+   "wears": "nothing, only white eye-marked bark and roots",
+   "colours": [
+    "aspen white",
+    "eye black",
+    "trembling gold"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "voluptuous",
+   "enemy": "Pomegranate dryad queen who scatters glowing seeds that grow into red husk warriors",
+   "wears": "split red rind corset, ruby seed veil",
+   "colours": [
+    "pomegranate red",
+    "ruby",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Little waddling aloe that squeezes cool glowing gel over wounded plants to close cuts",
+   "wears": "nothing, only plump, toothed, dripping leaves",
+   "colours": [
+    "aloe green",
+    "clear lime",
+    "coral"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "slender",
+   "enemy": "Daisy dryad who twirls her flower staff and rings allies with glowing petal shields",
+   "wears": "white petal skirt, yellow blossom halter",
+   "colours": [
+    "daisy white",
+    "pollen yellow",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Arching lily-of-the-valley walker whose glowing bells ring out shields for its allies",
+   "wears": "nothing, only broad leaves and hanging bells",
+   "colours": [
+    "bell white",
+    "deep green",
+    "soft gold"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "druid",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Wild druid who pours enchanted rainwater from a bowl, growing hard bark over allies",
+   "wears": "sleeveless woven yellow robe, fern shawl",
+   "colours": [
+    "pollen yellow",
+    "fern green",
+    "rain blue"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "mature",
+   "enemy": "Linden dryad patriarch who shelters his whole grove beneath spreading boughs of golden light",
+   "wears": "long open heart-leaf robe, blossom beard",
+   "colours": [
+    "linden green",
+    "honey gold",
+    "grey bark"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "thick",
+   "enemy": "Peach dryad matriarch who tosses allies glowing fruit that mends and hardens their bodies",
+   "wears": "pink blossom wrap gown, fruiting branch crown",
+   "colours": [
+    "peach",
+    "petal pink",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Knee-high mandrake with a wrinkled old face that croaks curses which smoulder on skin",
+   "wears": "nothing, only hairy roots and leaf topknot",
+   "colours": [
+    "root tan",
+    "leaf green",
+    "flower violet"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "athletic",
+   "enemy": "Poison sumac dryad who marks foes from afar with blistering, glowing red leaf prints",
+   "wears": "red leaflet bandeau, long feathered leaf loincloth",
+   "colours": [
+    "sumac red",
+    "venom green",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "lean",
+   "enemy": "Henbane dryad shaman who shakes a dry seedpod rattle, setting fevers burning in foes",
+   "wears": "purple-veined petal hood, ragged leaf kilt",
+   "colours": [
+    "sickly yellow",
+    "vein purple",
+    "dull green"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "alraune",
+   "sex": "woman",
+   "people": "alraune",
+   "body": "slender",
+   "enemy": "Water hemlock alraune witch who curses from beneath a white flower parasol, dripping pale fire",
+   "wears": "lacy white floret dress, purple-spotted stem stockings",
+   "colours": [
+    "lace white",
+    "spotted purple",
+    "hemlock green"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "druid",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Archdruid in a branch-antlered wooden mask who brands foes with burning green signs",
+   "wears": "wooden mask, open woven robe, root belt",
+   "colours": [
+    "bark brown",
+    "burning green",
+    "bone white"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "voluptuous",
+   "enemy": "Blackthorn dryad witch queen who fixes glowing curses on foes with long black thorns",
+   "wears": "black bark corset gown, white blossom veil",
+   "colours": [
+    "thorn black",
+    "sloe blue",
+    "blossom white"
+   ]
+  },
+  {
+   "id": "paladin-normal-a",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "bara",
+   "enemy": "Willow dryad who stands before allies with a bark shield and eases their wounds",
+   "wears": "woven withy breastplate, trailing willow-leaf kilt",
+   "colours": [
+    "willow green",
+    "withy brown",
+    "silver"
+   ]
+  },
+  {
+   "id": "paladin-normal-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "athletic",
+   "enemy": "Marigold dryad whose round blossom shield stops blows and shines healing light on allies",
+   "wears": "layered orange petal cuirass, leaf skirt",
+   "colours": [
+    "marigold orange",
+    "pollen yellow",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "paladin-elite-a",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Broad mossy sycamore treant that shelters allies in its hollow and drips healing sap",
+   "wears": "nothing, only patchwork bark and thick moss",
+   "colours": [
+    "mottled cream",
+    "moss green",
+    "sap amber"
+   ]
+  },
+  {
+   "id": "paladin-elite-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "curvy",
+   "enemy": "Magnolia dryad knight who leads the line with a blossoming mace that heals allies",
+   "wears": "waxy white petal plate, glossy leaf tassets",
+   "colours": [
+    "magnolia white",
+    "blush pink",
+    "glossy green"
+   ]
+  },
+  {
+   "id": "paladin-boss-a",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "hunk",
+   "enemy": "Golden laurel dryad champion who raises his flowering warhammer and mends the whole line",
+   "wears": "gilded bark cuirass, laurel wreath, leaf cape",
+   "colours": [
+    "laurel gold",
+    "deep green",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "paladin-boss-b",
+   "member": "walking plant",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Great cherry treant, forever in bloom, that takes every blow and showers healing petals",
+   "wears": "nothing, only scarred bark beneath blossom clouds",
+   "colours": [
+    "petal pink",
+    "dark cherry bark",
+    "soft white"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "druid",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Wild druid who whistles his tusked wild boar into the charge and follows with a staff",
+   "wears": "woven green waist robe, bare chest, vine bandolier",
+   "colours": [
+    "leaf green",
+    "boar brown",
+    "ivory"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "alraune",
+   "sex": "woman",
+   "people": "alraune",
+   "body": "curvy",
+   "enemy": "Clover alraune who sends angry bumblebees streaming out of her blossoms at foes",
+   "wears": "pink clover-puff bodice, three-leaf skirt",
+   "colours": [
+    "clover pink",
+    "leaf green",
+    "bee yellow"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "bear",
+   "enemy": "Shaggy juniper dryad who fights beside a huge brown bear fed on his berries",
+   "wears": "shredded bark kilt, juniper sprig mantle",
+   "colours": [
+    "juniper green",
+    "berry blue",
+    "bear brown"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "dryad",
+   "sex": "woman",
+   "people": "dryad",
+   "body": "slender",
+   "enemy": "Honeysuckle dryad who directs a darting flock of needle-beaked hummingbirds at enemy eyes",
+   "wears": "coral trumpet-flower top, twining vine skirt",
+   "colours": [
+    "honeysuckle coral",
+    "jewel green",
+    "cream yellow"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "dryad",
+   "sex": "man",
+   "people": "dryad",
+   "body": "bara",
+   "enemy": "Rowan dryad lord who commands a gigantic elk with moss-hung antlers to trample foes",
+   "wears": "rowan-berry mantle, bark belt, long leaf kilt",
+   "colours": [
+    "rowan red",
+    "moss green",
+    "silver bark"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "alraune",
+   "sex": "woman",
+   "people": "alraune",
+   "body": "voluptuous",
+   "enemy": "Orchid alraune queen who sends the enormous green python around her shoulders to crush foes",
+   "wears": "spotted orchid-petal bikini, long petal train",
+   "colours": [
+    "orchid purple",
+    "python green",
+    "petal pink"
+   ]
+  }
+ ],
+ "read": true
+}

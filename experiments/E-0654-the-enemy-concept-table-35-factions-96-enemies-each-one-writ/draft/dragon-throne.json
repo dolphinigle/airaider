@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Rogue",
+   "Proud plated guards face thieves openly; sneaking is what they punish."
+  ],
+  "Ranged": [
+   "Sniper",
+   "Vault halls are short, and wardens shoot in ranks, not from hiding."
+  ],
+  "Magic": [
+   "Summoner",
+   "Their fire is their own; they call nothing to fight for them."
+  ],
+  "Spirit": [
+   "Animal Master",
+   "The throne keeps no beasts; its halls hold only dragonkin."
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Vault door guard who plants a man-high bronze shield and stabs with a short spear",
+   "wears": "black iron breastplate, bronze pauldrons, crimson loincloth",
+   "colours": [
+    "throne black",
+    "forge bronze",
+    "deep crimson"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "vault wardens",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Corridor guard who blocks with a round shield and jabs a short sword over its rim",
+   "wears": "bronze scale corselet, bare thighs, plated greaves",
+   "colours": [
+    "forge bronze",
+    "ember orange",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bear",
+   "enemy": "Treasury stair keeper with a shield on each arm, battering intruders back down the steps",
+   "wears": "spiked black shoulder plates, wide bronze belt, kilt",
+   "colours": [
+    "throne black",
+    "ash grey",
+    "hoard gold"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "forge-masters",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "thick",
+   "enemy": "Shield smith who proves her newest shield in battle, answering blows with her forging hammer",
+   "wears": "leather apron, bandeau, one bronze plate arm",
+   "colours": [
+    "forge bronze",
+    "soot brown",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Captain of the Vault, carrying a round vault door as shield and a key-shaped mace",
+   "wears": "massive gilded black plate, ring of keys",
+   "colours": [
+    "hoard gold",
+    "throne black",
+    "deep crimson"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "vault wardens",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "The Hoardlord's bodyguard, closing two wing-shaped shields around herself and slashing with their bladed edges",
+   "wears": "gold scale bodice, black silk train, plated legs",
+   "colours": [
+    "hoard gold",
+    "ivory",
+    "throne black"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "musclegut",
+   "enemy": "Tunnel guard who swings a two-handed bronze maul to crush thieves and their shields",
+   "wears": "open bronze harness, heavy belt, black trousers",
+   "colours": [
+    "forge bronze",
+    "throne black",
+    "moss green"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "vault wardens",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "thick",
+   "enemy": "Broad-hipped hall guard who heaves a long-hafted great axe in slow, wide cuts",
+   "wears": "black half-plate, crimson hip silks",
+   "colours": [
+    "throne black",
+    "deep crimson",
+    "steel grey"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Executioner of vault thieves who ends fights with one stroke of a square-tipped greatsword",
+   "wears": "crimson half-cape, black leather straps, plated kilt",
+   "colours": [
+    "deep crimson",
+    "throne black",
+    "bone white"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Shrine bell-bearer who swings a great bronze bell hung on a thick pole",
+   "wears": "orange wrapped silks, rope sash, gold armbands",
+   "colours": [
+    "ember orange",
+    "forge bronze",
+    "cream"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "forge-masters",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bear",
+   "enemy": "Lord of the oldest mountain forge, bringing down a hammer headed with a whole anvil",
+   "wears": "scorched apron, bronze collar, gold beard-spike rings",
+   "colours": [
+    "iron grey",
+    "ember orange",
+    "forge bronze"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "vault wardens",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Keeper of the mountain gate who drags, then drops, a greatsword taller than herself",
+   "wears": "gilded breastplate, bare midriff, huge black gauntlets",
+   "colours": [
+    "throne black",
+    "hoard gold",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Patrol guard who fights by the drill book with longsword and small bronze buckler",
+   "wears": "bronze scale vest, black sash, plated boots",
+   "colours": [
+    "forge bronze",
+    "deep crimson",
+    "throne black"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "vault wardens",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Treasury sentry who keeps thieves at a distance with quick halberd thrusts and hooks",
+   "wears": "black scale leotard, bronze shoulder guards",
+   "colours": [
+    "throne black",
+    "forge bronze",
+    "teal"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "lean",
+   "enemy": "Sword teacher of the guard, parrying and cutting with a curved sabre, one hand behind him",
+   "wears": "open crimson silk coat, black trousers",
+   "colours": [
+    "deep crimson",
+    "silver grey",
+    "throne black"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Procession guard of the shrine who strikes with ritual sword and parries with gilt scabbard",
+   "wears": "white silk tabard, gold chest plate, sandals",
+   "colours": [
+    "ivory",
+    "hoard gold",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "The Hoardlord's heir, serving in the guard, fighting with gold-inlaid longsword and parrying dagger",
+   "wears": "gold scale mantle, bare chest, jewelled belt",
+   "colours": [
+    "hoard gold",
+    "deep crimson",
+    "ivory"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "vault wardens",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Famous thief-catcher captain who sweeps, blocks and trips whole gangs with a broad glaive",
+   "wears": "fitted black plate, slit crimson skirt",
+   "colours": [
+    "throne black",
+    "deep crimson",
+    "hoard gold"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "fire priests",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Shrine zealot smeared with holy ash who charges, hacking with two ritual hatchets",
+   "wears": "orange loincloth, bone beads, ash paint",
+   "colours": [
+    "ash grey",
+    "ember orange",
+    "deep crimson"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "vault wardens",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Hot-blooded vault guard who throws off her heavy plate and hacks wildly with a broad falchion",
+   "wears": "crimson chest band, bronze pauldron, black loincloth",
+   "colours": [
+    "deep crimson",
+    "forge bronze",
+    "rose red"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Disgraced guard stripped of his plate, charging alone with a notched greataxe to win it back",
+   "wears": "torn black loincloth, broken gorget",
+   "colours": [
+    "throne black",
+    "rust red",
+    "pale grey"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Whirling festival fire-dancer who slashes through the line with two burning sickles",
+   "wears": "gold chain top, short flame-coloured veils",
+   "colours": [
+    "ember orange",
+    "hoard gold",
+    "magenta"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "fire priests",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Crater hermit famed for bathing in lava, cleaving foes with two smoking slabs of iron",
+   "wears": "scorched hide loincloth, glowing cracks in scales",
+   "colours": [
+    "charcoal black",
+    "ember orange",
+    "sulphur yellow"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "vault wardens",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Champion of the throne's duelling ring who leaps in spinning a double-bladed staff axe",
+   "wears": "champion's gold belt, crimson chest wrap",
+   "colours": [
+    "deep crimson",
+    "hoard gold",
+    "white"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Gallery guard who looses steady crossbow bolts over the heads of the shield line",
+   "wears": "bronze half-breastplate, bolt bandolier, black kilt",
+   "colours": [
+    "forge bronze",
+    "throne black",
+    "olive green"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "vault wardens",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Counting-house guard who fires a pair of flintlock pistols, drawing fresh ones from her belts",
+   "wears": "black corset, crossed pistol belts, thigh boots",
+   "colours": [
+    "throne black",
+    "deep crimson",
+    "brass yellow"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "lean",
+   "enemy": "Rampart archer who sends arrow after arrow from a short, gold-tipped horn bow",
+   "wears": "bare torso, archer's arm guard, orange sash",
+   "colours": [
+    "ember orange",
+    "horn brown",
+    "hoard gold"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "forge-masters",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Weapon smith field-testing the lever-fed repeating crossbow she built, showering foes with short bolts",
+   "wears": "raised goggles, leather bandeau, tool-hung trousers",
+   "colours": [
+    "soot brown",
+    "forge bronze",
+    "copper green"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "mature",
+   "enemy": "Commander of the gold convoys who fires and reloads his short carbine faster than anyone",
+   "wears": "long black coat, gold scale waistcoat",
+   "colours": [
+    "throne black",
+    "hoard gold",
+    "midnight blue"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "High archer of the sun shrine, pouring burning arrows from a tall gilded bow",
+   "wears": "sun-disc headdress, white draped silks",
+   "colours": [
+    "white",
+    "hoard gold",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Front-rank guard who hurls heavy bronze javelins from a quiver on his back",
+   "wears": "single plated shoulder, chest strap, crimson kilt",
+   "colours": [
+    "deep crimson",
+    "forge bronze",
+    "sand"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Shrine attendant who lobs glowing ember-glass globes that shatter into flame",
+   "wears": "sheer orange shawl, gold bandeau, wrap skirt",
+   "colours": [
+    "ember orange",
+    "hoard gold",
+    "plum purple"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "forge-masters",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "musclegut",
+   "enemy": "Furnace smith who flings red-hot iron wedges with a swing of his long tongs",
+   "wears": "burnt leather apron, thick gloves, bare back",
+   "colours": [
+    "iron grey",
+    "ember orange",
+    "soot brown"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "vault wardens",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Gallery guard who spins razor-edged gold discs off her fingers and catches them returning",
+   "wears": "gold scale halter, black hip plates",
+   "colours": [
+    "hoard gold",
+    "throne black",
+    "jade green"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Notorious thief-hauler who casts a chained harpoon and drags runaways back to the vault",
+   "wears": "chain wrapped over bare chest, black tassets",
+   "colours": [
+    "throne black",
+    "forge bronze",
+    "blood red"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "appraisers",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "thick",
+   "enemy": "Mistress of Weights who hurls bronze scale-weights the size of melons from her belt",
+   "wears": "high-collared crimson robe, weight-hung girdle",
+   "colours": [
+    "deep crimson",
+    "forge bronze",
+    "cream"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "fire priests",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "mature",
+   "enemy": "Shrine oil-bearer who flings burning lamp oil from a long bronze ladle",
+   "wears": "oil-stained orange robe, off one shoulder",
+   "colours": [
+    "ember orange",
+    "forge bronze",
+    "dark olive"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Incense mixer who swings a chained censer, choking the squad in poisonous red smoke",
+   "wears": "crimson veil, gold bodice, low-slung skirt",
+   "colours": [
+    "deep crimson",
+    "hoard gold",
+    "smoke grey"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "appraisers",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Gold assayer who splashes metal-eating test acid from a rack of glass vials",
+   "wears": "black silk waistcoat, eyepiece, rolled sleeves",
+   "colours": [
+    "throne black",
+    "acid green",
+    "hoard gold"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Ember-glass blower who puffs molten glass bubbles from her pipe that burst over foes",
+   "wears": "leather bandeau, scorched silk trousers, arm wraps",
+   "colours": [
+    "ember orange",
+    "amber",
+    "soot brown"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "fire priests",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "musclegut",
+   "enemy": "Brewmaster of the great shrine who gulps fiery elixirs and spits them as burning venom",
+   "wears": "gourd-hung belt, open gold-trimmed robe",
+   "colours": [
+    "wine purple",
+    "hoard gold",
+    "toxic green"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "Perfumer of the throne shrine who uncorks sleeping vapours and bursting powders from jewelled flasks",
+   "wears": "clinging black silk gown, flask necklace",
+   "colours": [
+    "throne black",
+    "rose pink",
+    "hoard gold"
+   ]
+  },
+  {
+   "id": "artillerist-normal-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bear",
+   "enemy": "Rampart gunner who fires sprays of shot from a small bronze cannon on his shoulder",
+   "wears": "padded shoulder plate, powder horns, black breeches",
+   "colours": [
+    "forge bronze",
+    "throne black",
+    "brick red"
+   ]
+  },
+  {
+   "id": "artillerist-normal-b",
+   "member": "vault wardens",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Gate gunner who lights a hand-held rack of powder rockets and showers everyone",
+   "wears": "short scale jacket, bare legs, tall boots",
+   "colours": [
+    "deep crimson",
+    "brass yellow",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "artillerist-elite-a",
+   "member": "forge-masters",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Bellows smith who pumps a great nozzle under his arm, flooding the front with flame",
+   "wears": "bronze bellows harness, bare chest, leather kilt",
+   "colours": [
+    "forge bronze",
+    "ember orange",
+    "charcoal black"
+   ]
+  },
+  {
+   "id": "artillerist-elite-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Festival fire-mistress who launches bursting fireworks from a painted tube over the whole squad",
+   "wears": "bright layered festival silks, gold anklets",
+   "colours": [
+    "vermilion",
+    "turquoise",
+    "hoard gold"
+   ]
+  },
+  {
+   "id": "artillerist-boss-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Master gunner of the citadel, firing a dragon-mouthed siege bombard slung at his hip",
+   "wears": "gilded gunner's cuirass, crimson cape, chain sling",
+   "colours": [
+    "hoard gold",
+    "deep crimson",
+    "gunmetal grey"
+   ]
+  },
+  {
+   "id": "artillerist-boss-b",
+   "member": "forge-masters",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "thick",
+   "enemy": "Matriarch of a mountain house, raking all before her with her twelve-barrelled volley gun",
+   "wears": "bronze corset, fur-collared coat, smith's gloves",
+   "colours": [
+    "forge bronze",
+    "wine red",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "appraisers",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Contract-keeper who reads debts aloud from a chained ledger until foes' limbs grow heavy",
+   "wears": "black silk robe, gold ink-stained cuffs",
+   "colours": [
+    "throne black",
+    "parchment",
+    "hoard gold"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Ash priestess who blows grey ash from her palm, blinding eyes and dulling blades",
+   "wears": "tattered grey veils, bronze collar",
+   "colours": [
+    "ash grey",
+    "forge bronze",
+    "dull violet"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "fire priests",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "lean",
+   "enemy": "Candle-snuffer priest who puts out one flame after another, and a foe's strength with each",
+   "wears": "high-collared black robe, open to waist",
+   "colours": [
+    "throne black",
+    "candle yellow",
+    "deep crimson"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "appraisers",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Keeper of deadlines who turns a great gold hourglass and slows everyone caught in its glow",
+   "wears": "backless crimson gown, spectacles on chain",
+   "colours": [
+    "deep crimson",
+    "hoard gold",
+    "sand"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "appraisers",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "mature",
+   "enemy": "Chief Appraiser who weighs foes on golden scales and strips away whatever strength he finds",
+   "wears": "gold brocade mantle, black sash, jewelled monocle",
+   "colours": [
+    "hoard gold",
+    "throne black",
+    "emerald green"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "Oracle of the dead hearth whose cold blue brazier draws the warmth out of living blood",
+   "wears": "black lace veil, silver-blue draped silks",
+   "colours": [
+    "throne black",
+    "ice blue",
+    "silver"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "fire priests",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Brazier-bearer who tosses up a bowl of coals and rains sparks on everyone",
+   "wears": "gold pectoral, orange pleated kilt",
+   "colours": [
+    "ember orange",
+    "hoard gold",
+    "copper red"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Altar maid who sweeps rolling waves of flame across the field with two gilt fans",
+   "wears": "crimson halter dress, slit both sides",
+   "colours": [
+    "deep crimson",
+    "ember orange",
+    "hoard gold"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Battle mage of the guard who pounds an iron staff, splitting the ground with lava",
+   "wears": "black plate shoulders, rune-cut greaves, loincloth",
+   "colours": [
+    "throne black",
+    "lava orange",
+    "slate grey"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Mirror priestess who catches sunfire in a great bronze disc and scatters it over all",
+   "wears": "white cropped silks, bronze sun collar",
+   "colours": [
+    "forge bronze",
+    "white",
+    "sun yellow"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "fire priests",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "mature",
+   "enemy": "High priest of the great fire, calling burning stones from the sky with his flame-topped crozier",
+   "wears": "towering gold mitre, embroidered crimson vestments",
+   "colours": [
+    "deep crimson",
+    "hoard gold",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Volcano prophetess who tips two gold bowls and sends a tide of lava over everyone",
+   "wears": "obsidian bead bikini, trailing smoke-black cape",
+   "colours": [
+    "obsidian black",
+    "lava orange",
+    "hoard gold"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "lean",
+   "enemy": "Spell-trained guard who levels a hollow bronze spear and shoots a lance of flame",
+   "wears": "bronze gorget, sleeveless black coat",
+   "colours": [
+    "forge bronze",
+    "throne black",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Ember priestess who presses one coal white-hot between her palms and shoots it forward",
+   "wears": "gold-hemmed crimson bodice, sheer sleeves",
+   "colours": [
+    "deep crimson",
+    "white",
+    "hoard gold"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "fire priests",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "mature",
+   "enemy": "Lens-keeper who focuses shrine fire through a disc of ember-glass into one piercing beam",
+   "wears": "bronze-ringed robe, bare arms, lens harness",
+   "colours": [
+    "amber",
+    "forge bronze",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "vault wardens",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Storm-scaled throne guard who hurls one crackling thunderbolt from a forked golden rod",
+   "wears": "gilded scale leotard, dark blue cape",
+   "colours": [
+    "storm blue",
+    "hoard gold",
+    "throne black"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "fire priests",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Famed gate-melter who draws one enormous breath and exhales a narrow jet of blue fire",
+   "wears": "gold throat rings, heavy crimson hip-wrap",
+   "colours": [
+    "cobalt blue",
+    "deep crimson",
+    "hoard gold"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "appraisers",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "Keeper of the Golden Seal who melts an ingot mid-air and hurls it as a spear",
+   "wears": "molten-gold gown, black opera gloves",
+   "colours": [
+    "hoard gold",
+    "throne black",
+    "ruby red"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Flame guard who lights his longsword with his own breath and cuts in burning arcs",
+   "wears": "black scale harness, bare abdomen, plated kilt",
+   "colours": [
+    "throne black",
+    "ember orange",
+    "forge bronze"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Shrine blade-keeper who fights up close with two glowing short swords of ember-glass",
+   "wears": "orange chest wrap, split skirt, gold bracers",
+   "colours": [
+    "ember orange",
+    "amber",
+    "deep crimson"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "forge-masters",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bear",
+   "enemy": "Smith whose great self-made gauntlets pour out molten metal and shape it into blades",
+   "wears": "oversized bronze gauntlets, leather harness, rough trousers",
+   "colours": [
+    "forge bronze",
+    "molten yellow",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "vault wardens",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "thick",
+   "enemy": "Lower-vault guard who carves with an obsidian-edged glaive that trails dripping lava",
+   "wears": "cracked black plate, glowing seams, bare thighs",
+   "colours": [
+    "obsidian black",
+    "lava orange",
+    "dusky red"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "fire priests",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "lean",
+   "enemy": "Keeper of the sun-hilt, a bladeless grip from which he draws a sword of sunfire",
+   "wears": "ivory silk robe tied at waist",
+   "colours": [
+    "ivory",
+    "sun yellow",
+    "hoard gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "vault wardens",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Commander of the flame guard whose rapier leaves burning white lines hanging in the air",
+   "wears": "fitted crimson officer's coat, gold scale tights",
+   "colours": [
+    "deep crimson",
+    "white",
+    "hoard gold"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "fire priests",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Lamp-bearer who lifts a hanging gold lamp whose warm light shields his comrades",
+   "wears": "cream silk wrap, gold shoulder chain",
+   "colours": [
+    "cream",
+    "hoard gold",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Shrine cupbearer who splashes healing fire-wine from a wide gold bowl over wounded guards",
+   "wears": "wine-red draped silks, bare shoulders",
+   "colours": [
+    "wine red",
+    "hoard gold",
+    "peach"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Standard-bearer whose glowing war banner hardens the scales of every guard beneath it",
+   "wears": "parade cuirass, black silk hip-drape",
+   "colours": [
+    "deep crimson",
+    "throne black",
+    "hoard gold"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "appraisers",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Seal-bearer of the hoard who stamps glowing wax wards onto allies to turn aside blows",
+   "wears": "backless black court silks, gilded scale collar, ribboned seals",
+   "colours": [
+    "throne black",
+    "sealing-wax red",
+    "hoard gold"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "fire priests",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bear",
+   "enemy": "Hymn-master of the great shrine whose booming chant wraps his side in golden flame",
+   "wears": "open gold cope, heavy prayer beads",
+   "colours": [
+    "hoard gold",
+    "burnt orange",
+    "dark green"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "thick",
+   "enemy": "Matriarch of the eternal hearth who spreads a cloak of living fire over her defenders",
+   "wears": "flame mantle, bronze bodice, long skirt",
+   "colours": [
+    "ember orange",
+    "forge bronze",
+    "deep crimson"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "fire priests",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Brand-priest who jabs a glowing iron at foes, leaving burning marks that spread",
+   "wears": "leather half-apron, branded gold armbands",
+   "colours": [
+    "rust red",
+    "throne black",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Name-burner who drops paper names into a fire bowl, setting their owners alight",
+   "wears": "paper-slip skirt, crimson silk chest band",
+   "colours": [
+    "parchment",
+    "deep crimson",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "fire priests",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "mature",
+   "enemy": "Scale-reader who casts heated ancestral scales, cursing foes according to how they crack",
+   "wears": "cloak of shed scales, bronze torc",
+   "colours": [
+    "dark green",
+    "forge bronze",
+    "bone white"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Wax witch with lit candles on her horns who melts small effigies of her enemies",
+   "wears": "wax-dripped black corset dress",
+   "colours": [
+    "throne black",
+    "candle ivory",
+    "deep crimson"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "appraisers",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "musclegut",
+   "enemy": "Auctioneer of the condemned whose gavel brands one foe as sold, doubling every wound",
+   "wears": "gold-embroidered open coat, crimson cravat",
+   "colours": [
+    "deep crimson",
+    "hoard gold",
+    "plum purple"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "Notorious smoke witch who breathes curses from a long pipe, coiling them around her victims",
+   "wears": "loose black silk robe, ember tattoos",
+   "colours": [
+    "throne black",
+    "smoke violet",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "paladin-normal-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Sworn chapel guard who fights with mace and sun-faced shield, mending wounds by prayer",
+   "wears": "bronze plate, orange tabard, prayer cords",
+   "colours": [
+    "forge bronze",
+    "ember orange",
+    "cream"
+   ]
+  },
+  {
+   "id": "paladin-normal-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Shrine templar whose brazier-headed mace burns foes and warms wounded allies back to strength",
+   "wears": "gold half-plate over crimson silk",
+   "colours": [
+    "hoard gold",
+    "deep crimson",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "paladin-elite-a",
+   "member": "fire priests",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Shrine-carrier with a burning altar strapped to his back, holding the front with a poleaxe",
+   "wears": "altar harness, bronze thigh plates, silk loincloth",
+   "colours": [
+    "forge bronze",
+    "flame yellow",
+    "throne black"
+   ]
+  },
+  {
+   "id": "paladin-elite-b",
+   "member": "vault wardens",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Shield-sister whose ember-glass kite shield turns every blow it takes into healing light",
+   "wears": "white-enamelled plate, gold scale skirt",
+   "colours": [
+    "white",
+    "amber",
+    "hoard gold"
+   ]
+  },
+  {
+   "id": "paladin-boss-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "mature",
+   "enemy": "Grand oathkeeper of the throne whose raised flaming greatsword puts fallen guards back on their feet",
+   "wears": "ancient gilded plate, long crimson cloak",
+   "colours": [
+    "hoard gold",
+    "deep crimson",
+    "silver grey"
+   ]
+  },
+  {
+   "id": "paladin-boss-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "Living saint of the first flame, ringed by a fire halo, fighting with a long gold spear",
+   "wears": "gold breastplate, flowing white silk",
+   "colours": [
+    "hoard gold",
+    "white",
+    "ember orange"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "fire priests",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Shrine boxer who heats his bare fists in coals and strikes in quick flurries",
+   "wears": "orange wrapped trousers, wrist cords",
+   "colours": [
+    "ember orange",
+    "charcoal black",
+    "copper red"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "enemy": "Coal-walker whose hardened bare feet deliver fast, smoking kicks from every side",
+   "wears": "short crimson wrap, gold ankle rings",
+   "colours": [
+    "deep crimson",
+    "hoard gold",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "vault wardens",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "musclegut",
+   "enemy": "Vault wrestler who grabs thieves bare-handed, slams them down and shrugs off his wounds",
+   "wears": "wide bronze wrestling belt, black trunks",
+   "colours": [
+    "throne black",
+    "forge bronze",
+    "brick red"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "slender",
+   "enemy": "Silent palm-fighter who strikes from flowing sleeves and seals her own cuts with flame",
+   "wears": "long-sleeved ivory silk, bare legs",
+   "colours": [
+    "ivory",
+    "ember orange",
+    "jade green"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "fire priests",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Abbot of the summit shrine who breaks armour with burning fists, elbows and heavy tail",
+   "wears": "huge prayer beads, crimson sash, loose trousers",
+   "colours": [
+    "deep crimson",
+    "hoard gold",
+    "snow white"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "vault wardens",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "The Hoardlord's silent throne attendant, a hidden bodyguard who kills with bare claws and heals herself",
+   "wears": "black court silk dress, gold claw rings",
+   "colours": [
+    "throne black",
+    "hoard gold",
+    "ruby red"
+   ]
+  }
+ ],
+ "read": true
+}

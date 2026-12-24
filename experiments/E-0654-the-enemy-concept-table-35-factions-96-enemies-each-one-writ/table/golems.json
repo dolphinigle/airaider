@@ -1,0 +1,1634 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "who": "Broad clay gate-warden who plants his slab shield and lets blades stick in him.",
+  "member": "clay golems",
+  "sex": "man",
+  "people": "clay golem",
+  "body": "bara",
+  "look": "Handsome square clay face, short moulded curls and beard, finger-marked brown skin, moss on the shoulders, binding word cut in the brow.",
+  "expression": "calm, stubborn stare",
+  "clothes": "A short loincloth moulded from the same river clay, pressed with thumb-marks, a strip of green moss along its hem.",
+  "weapon": "thick man-high slab shield of baked clay",
+  "colours": [
+   "river clay",
+   "slip grey",
+   "moss green"
+  ]
+ },
+ {
+  "id": "guardian-normal-b",
+  "who": "Cast-iron tomb keeper who blocks the passage with a man-high iron shield.",
+  "member": "iron golems",
+  "sex": "woman",
+  "people": "iron golem",
+  "body": "thick",
+  "look": "Strong full-lipped iron face, two heavy cast braids, seamless black skin with rust streaks, pale blue glowing eyes, runes down both thighs.",
+  "expression": "cold, unblinking gaze",
+  "clothes": "A plain breastband and a long iron skirt split to both hips, cast in one piece with her body.",
+  "weapon": "man-high iron shield shaped like a tomb door",
+  "colours": [
+   "cast iron",
+   "rust brown",
+   "pale blue"
+  ]
+ },
+ {
+  "id": "guardian-elite-a",
+  "who": "Stitched laboratory porter who blocks and shoves with the heavy operating slab he was made on.",
+  "member": "flesh golems",
+  "sex": "man",
+  "people": "flesh golem",
+  "body": "musclegut",
+  "look": "Heavy-jawed rugged face, shaved head, one brown eye and one white, brass neck bolts, black sutures circling the neck, iron staples down a thick belly.",
+  "expression": "grim, heavy scowl",
+  "clothes": "A short scrubbed-linen loincloth under a wide buckled surgical strap, more cut leather straps hanging from both wrists, bare chest and feet.",
+  "weapon": "man-high oak operating slab with dangling leather straps",
+  "colours": [
+   "pallid flesh",
+   "scrubbed oak",
+   "brass"
+  ]
+ },
+ {
+  "id": "guardian-elite-b",
+  "who": "Hut-sized walking brick kiln that bars the way with slab arms and belches furnace heat.",
+  "member": "clay golems",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Hut-sized domed kiln of soot-streaked red brick, arched fire-filled mouth, two squat clay legs, two slab-like brick arms, binding word above the mouth.",
+  "expression": "glowing, wide-mouthed glower",
+  "clothes": "",
+  "weapon": "slab-like brick arms and blasts of kiln heat",
+  "colours": [
+   "brick red",
+   "river clay",
+   "kiln orange"
+  ]
+ },
+ {
+  "id": "guardian-boss-a",
+  "who": "Towering four-armed temple idol who catches weapons with two hands and crushes with two.",
+  "member": "iron golems",
+  "sex": "man",
+  "people": "iron golem",
+  "body": "hunk",
+  "look": "Tower-high four-armed iron man, beautiful stern face, tall cast topknot, long earlobes, glowing red eyes, gold-rubbed runes across a broad chest.",
+  "expression": "serene, merciless stare",
+  "clothes": "A pleated cast iron waistcloth edged in tarnished gold, a heavy tiered collar, and thick bangles on all four wrists.",
+  "weapon": "four huge bare iron hands",
+  "colours": [
+   "cast iron",
+   "tarnished gold",
+   "deep red"
+  ]
+ },
+ {
+  "id": "guardian-boss-b",
+  "who": "Colossal dam-keeper who joins her huge forearms into a wall and shoves armies back.",
+  "member": "clay golems",
+  "sex": "woman",
+  "people": "clay golem",
+  "body": "voluptuous",
+  "look": "Colossal wet grey clay woman, broad beautiful face, long hair of dripping reeds, forearms wide as walls, water running from her brow word.",
+  "expression": "proud, immovable frown",
+  "clothes": "Clinging wet clay drapery across her chest and hips, falling in heavy folds at one side, green reeds knotted at the waist.",
+  "weapon": "enormous slab-shaped forearms that lock into a wall",
+  "colours": [
+   "slip grey",
+   "river clay",
+   "reed green"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "who": "Hairy stitched quarry giant who swings a stone-breaking maul in slow, crushing arcs.",
+  "member": "flesh golems",
+  "sex": "man",
+  "people": "flesh golem",
+  "body": "bear",
+  "look": "Hairy giant with a broad rough face, bushy brown beard, broken nose, patches of paler and darker skin joined by thick twine.",
+  "expression": "dull, brooding glower",
+  "clothes": "A rough brown sackcloth loincloth held by a knotted rope belt, grey stone dust over bare feet and chest.",
+  "weapon": "long-handled stone-breaking maul",
+  "colours": [
+   "pallid flesh",
+   "sackcloth brown",
+   "stone grey"
+  ]
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "who": "Heavy-hipped clay pounder who stamps foes flat with fists shaped like great mallets.",
+  "member": "clay golems",
+  "sex": "woman",
+  "people": "clay golem",
+  "body": "thick",
+  "look": "Round-cheeked handsome clay face, hair moulded in a thick bun, cream slip handprints on wide hips, brow word filled with dark umber.",
+  "expression": "bored, heavy-lidded look",
+  "clothes": "A moulded clay wrap crossing her chest and tied low on the hips, its edges pinched like a pie crust.",
+  "weapon": "two huge mallet-shaped clay fists",
+  "colours": [
+   "river clay",
+   "dark umber",
+   "cream"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "who": "Iron bridge-builder who heaves up a huge timber pile and drops it on foes.",
+  "member": "iron golems",
+  "sex": "man",
+  "people": "iron golem",
+  "body": "musclegut",
+  "look": "Huge black iron man, wide moustached face, bald crown, thick neck, dried ochre river mud up to the thighs, rune rings around his belly.",
+  "expression": "solemn, clenched jaw",
+  "clothes": "A short cast iron kilt caked with ochre mud at the hem, a broad plain iron belt, bare chest, arms and feet.",
+  "weapon": "tarred oak bridge pile with a pointed iron shoe",
+  "colours": [
+   "cast iron",
+   "tarred oak",
+   "mud ochre"
+  ]
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "who": "Stitched headswoman whose one massive green orc arm brings down a huge execution axe.",
+  "member": "flesh golems",
+  "sex": "woman",
+  "people": "flesh golem",
+  "body": "voluptuous",
+  "look": "Pale beautiful face, straight black hair, dark lips, a red suture around the throat, one massive green orc arm stitched at the shoulder.",
+  "expression": "cool, condemning stare",
+  "clothes": "A low black leather bodice, a short black hip wrap, and an open black hood lying back from her face.",
+  "weapon": "huge broad-bladed execution axe",
+  "colours": [
+   "pallid flesh",
+   "orc green",
+   "black"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "who": "Unfinished clay colossus who drags one gigantic arm and drops it like a landslide.",
+  "member": "clay golems",
+  "sex": "man",
+  "people": "clay golem",
+  "body": "bara",
+  "look": "Colossus with half his handsome face finished, half still rough clay, straw sticking from his chest, right arm gigantic, left arm ordinary.",
+  "expression": "blank, one-eyed glare",
+  "clothes": "Rough unshaped lumps of wet clay and straw around the hips, scored with deep tool-marks.",
+  "weapon": "one gigantic dragging clay arm",
+  "colours": [
+   "wet umber",
+   "slip grey",
+   "straw ochre"
+  ]
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "who": "Iron bull idol, tall as a gatehouse, that charges through walls and shield lines.",
+  "member": "iron golems",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Gatehouse-tall black iron bull cast in one piece, mountainous shoulders, wide horns, ember light in its nostrils, eyes and deep-cut runes.",
+  "expression": "smouldering, lowered glare",
+  "clothes": "",
+  "weapon": "vast iron horns and trampling hooves",
+  "colours": [
+   "cast iron",
+   "ember orange",
+   "soot black"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "who": "Handsome cast-iron hall guard who trades steady, tireless blows with a heavy longsword.",
+  "member": "iron golems",
+  "sex": "man",
+  "people": "iron golem",
+  "body": "hunk",
+  "look": "Chiselled clean-shaven iron face, swept-back cast hair, smooth dark skin worn bright at the knuckles, dull red runes along the collarbones.",
+  "expression": "level, watchful gaze",
+  "clothes": "A cast iron loin-guard and two plain rounded shoulder plates, all one piece with his body, chest and legs bare.",
+  "weapon": "heavy two-handed iron longsword",
+  "colours": [
+   "cast iron",
+   "steel grey",
+   "dull red"
+  ]
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "who": "Stitched woman sewn from fallen soldiers who fights cleanly with falchion and buckler.",
+  "member": "flesh golems",
+  "sex": "woman",
+  "people": "flesh golem",
+  "body": "athletic",
+  "look": "Sharp-cheeked face, cropped straw-blonde hair, grey eyes, neat stitches across the nose, arms of two different skin tones, old sword scars.",
+  "expression": "focused, narrowed eyes",
+  "clothes": "Tight linen wraps around the chest, a torn faded blue soldier's skirt cut high at one side, worn ankle boots.",
+  "weapon": "broad falchion and small steel buckler",
+  "colours": [
+   "pallid flesh",
+   "faded blue",
+   "straw ochre"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "who": "Tall clay bridge-ward who hooks, trips and chops travellers with a long billhook.",
+  "member": "clay golems",
+  "sex": "man",
+  "people": "clay golem",
+  "body": "lean",
+  "look": "Very tall grey clay man, long narrow handsome face, shoulder-length hair of trailing reeds, dark waterline stain at the thighs, carved brow word.",
+  "expression": "sly, sidelong look",
+  "clothes": "A moulded clay kilt with a ragged hem, green river reeds stuffed through the belt, bare chest and feet.",
+  "weapon": "long-shafted rusty billhook",
+  "colours": [
+   "slip grey",
+   "reed green",
+   "rust brown"
+  ]
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "who": "Scarred iron fencing partner from a duelling school who parries everything and thrusts back.",
+  "member": "iron golems",
+  "sex": "woman",
+  "people": "iron golem",
+  "body": "curvy",
+  "look": "Elegant polished black iron face, high cast ponytail, beauty spot, hundreds of bright silver blade scratches across her arms, waist and thighs.",
+  "expression": "haughty, raised eyebrow",
+  "clothes": "A fitted cast iron corset with wine-red enamel edging and short tassets over the hips, legs bare.",
+  "weapon": "slim iron rapier and parrying dagger",
+  "colours": [
+   "polished black",
+   "silver",
+   "wine red"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "who": "Magnificent giant sewn from nine dead swordmasters who fights in all their styles.",
+  "member": "flesh golems",
+  "sex": "man",
+  "people": "flesh golem",
+  "body": "hunk",
+  "look": "Giant with a noble scarred face, long silver-streaked dark hair, mismatched blue and amber eyes, fine white stitches dividing nine skin tones.",
+  "expression": "supremely confident stare",
+  "clothes": "A clean white loincloth, a wide sword belt hung with empty scabbards, and one engraved steel pauldron.",
+  "weapon": "greatsword in one hand, curved sabre in the other",
+  "colours": [
+   "pallid flesh",
+   "white",
+   "steel grey"
+  ]
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "who": "Terracotta war-queen of a buried army who leads from the front with a glaive.",
+  "member": "clay golems",
+  "sex": "woman",
+  "people": "clay golem",
+  "body": "athletic",
+  "look": "Larger-than-life terracotta woman, regal oval face, high looped topknot, flaking vermilion on lips and eyelids, jade green eyes, crack across one cheek.",
+  "expression": "imperious, commanding glare",
+  "clothes": "Sculpted terracotta scale armour fitted to the body, open at the thighs, with flaking vermilion paint and a jade green sash.",
+  "weapon": "long bronze-bladed glaive",
+  "colours": [
+   "terracotta",
+   "faded vermilion",
+   "jade green"
+  ]
+ },
+ {
+  "id": "berserker-normal-a",
+  "who": "Stitched brute with bursting seams who flails wildly with his own snapped chains.",
+  "member": "flesh golems",
+  "sex": "man",
+  "people": "flesh golem",
+  "body": "musclegut",
+  "look": "Thick-necked brute, wild ginger hair, square stubbled jaw, bloodshot eyes, raw red seams bursting open across his chest and gut.",
+  "expression": "roaring, bared teeth",
+  "clothes": "A ragged grey loincloth and broken iron shackles on wrists and ankles.",
+  "weapon": "snapped iron chains hanging from both wrists",
+  "colours": [
+   "pallid flesh",
+   "raw red",
+   "cast iron"
+  ]
+ },
+ {
+  "id": "berserker-normal-b",
+  "who": "Cracked clay woman with a half-scratched brow word who rakes foes with hardened claws.",
+  "member": "clay golems",
+  "sex": "woman",
+  "people": "clay golem",
+  "body": "curvy",
+  "look": "Dry cracked clay skin, fierce pretty face, wild hair of jagged clay strands, amber light in the cracks, brow word half scratched away.",
+  "expression": "wide-eyed, snarling fury",
+  "clothes": "Crumbling bands of dry clay over chest and hips, flaking at the edges.",
+  "weapon": "long hardened clay claws on both hands",
+  "colours": [
+   "dry clay",
+   "slip grey",
+   "glowing amber"
+  ]
+ },
+ {
+  "id": "berserker-elite-a",
+  "who": "Half-cooled iron giant, chest still orange, who pounds foes with dripping molten fists.",
+  "member": "iron golems",
+  "sex": "man",
+  "people": "iron golem",
+  "body": "bara",
+  "look": "Huge man of black crusted iron, chest and forearms glowing orange, brutal handsome face, short flame-like hair, white-hot eyes.",
+  "expression": "open-mouthed, furious bellow",
+  "clothes": "A rough black iron crust around the hips, glowing at its cracked edges.",
+  "weapon": "two dripping molten iron fists",
+  "colours": [
+   "soot black",
+   "molten orange",
+   "cast iron"
+  ]
+ },
+ {
+  "id": "berserker-elite-b",
+  "who": "Pit fighter sewn from dead gladiators who hacks with two hatchets, staples popping loose.",
+  "member": "flesh golems",
+  "sex": "woman",
+  "people": "flesh golem",
+  "body": "athletic",
+  "look": "Hard-muscled woman, red-brown mohawk, split eyebrow, green eyes, brown and pale skin joined by popping iron staples, blood-red war stripe.",
+  "expression": "savage, gritted teeth",
+  "clothes": "A tan leather chest strap, a short studded leather loincloth, and one wrapped forearm.",
+  "weapon": "two notched hatchets",
+  "colours": [
+   "pallid flesh",
+   "tan leather",
+   "blood red"
+  ]
+ },
+ {
+  "id": "berserker-boss-a",
+  "who": "House-high heap of leftover torsos on four legs that grabs and tears with six arms.",
+  "member": "flesh golems",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-high mound of fused muscular torsos on four thick legs, six long arms, one sunken eyeless head with a huge mouth, bruised purple seams.",
+  "expression": "gaping, soundless howl",
+  "clothes": "",
+  "weapon": "six huge grabbing hands and gaping jaws",
+  "colours": [
+   "pallid flesh",
+   "bruise purple",
+   "cast iron"
+  ]
+ },
+ {
+  "id": "berserker-boss-b",
+  "who": "Infamous runaway giant who gouged out his brow word and smashes everything bare-handed.",
+  "member": "clay golems",
+  "sex": "man",
+  "people": "clay golem",
+  "body": "bara",
+  "look": "Red clay giant, ruggedly handsome bearded face, deep ragged gouge in the brow, charcoal scorch marks, straw showing through cracked shoulders.",
+  "expression": "defiant, burning glare",
+  "clothes": "A torn red clay loincloth, with snapped straw binding ropes trailing from his neck, wrists and waist.",
+  "weapon": "massive bare clay fists",
+  "colours": [
+   "red clay",
+   "charcoal",
+   "straw ochre"
+  ]
+ },
+ {
+  "id": "sniper-normal-a",
+  "who": "Motionless iron rampart sentinel who looses one heavy bolt from a siege arbalest.",
+  "member": "iron golems",
+  "sex": "man",
+  "people": "iron golem",
+  "body": "lean",
+  "look": "Gaunt handsome iron face with hollow cheeks, narrow slate-blue glowing eyes, yellow lichen on shoulders and forearms, runes along the ribs.",
+  "expression": "still, distant stare",
+  "clothes": "A cast iron hood around the face and a long narrow loin-guard to the knees, bare chest and arms.",
+  "weapon": "heavy siege arbalest with a steel bow",
+  "colours": [
+   "cast iron",
+   "lichen yellow",
+   "slate blue"
+  ]
+ },
+ {
+  "id": "sniper-normal-b",
+  "who": "Stitched markswoman with two sewn-in elf eyes who fires a very long flintlock.",
+  "member": "flesh golems",
+  "sex": "woman",
+  "people": "flesh golem",
+  "body": "slender",
+  "look": "Delicate pale face, two large bright leaf-green eyes ringed with tiny stitches, long walnut hair in a loose side braid.",
+  "expression": "quiet, unblinking focus",
+  "clothes": "Linen bandages wound over the chest, a short brown hide skirt, a powder horn on a thin strap.",
+  "weapon": "very long walnut-stocked flintlock rifle",
+  "colours": [
+   "pallid flesh",
+   "leaf green",
+   "walnut brown"
+  ]
+ },
+ {
+  "id": "sniper-elite-a",
+  "who": "Clay giant who bends a bow made from a ship's mast and shoots sharpened stakes.",
+  "member": "clay golems",
+  "sex": "man",
+  "people": "clay golem",
+  "body": "hunk",
+  "look": "Brown clay giant, strong-nosed face, hair moulded in short thick ropes, rope-burn grooves on his fingers, brow word crusted with river shells.",
+  "expression": "steady, measuring squint",
+  "clothes": "A moulded clay loincloth and a hemp rope quiver of stakes slung across his bare back.",
+  "weapon": "mast-wood greatbow with sharpened stakes",
+  "colours": [
+   "river clay",
+   "driftwood grey",
+   "hemp yellow"
+  ]
+ },
+ {
+  "id": "sniper-elite-b",
+  "who": "Tall iron battlement golem who shoulders a heavy wall-gun and fires one armour-splitting ball.",
+  "member": "iron golems",
+  "sex": "woman",
+  "people": "iron golem",
+  "body": "curvy",
+  "look": "Tall iron woman, bold square-jawed beauty, chin-length cast bob, brass-bright eyes, a brick-red rune stripe down one cheek and arm.",
+  "expression": "stern, one eye closed",
+  "clothes": "A cast iron breastband, a short skirt split at the thigh, and a leather shot pouch on a brass-buckled belt.",
+  "weapon": "heavy brass-fitted flintlock wall-gun",
+  "colours": [
+   "cast iron",
+   "brass",
+   "brick red"
+  ]
+ },
+ {
+  "id": "sniper-boss-a",
+  "who": "Towering iron huntress idol whose great bow no living arm can draw pierces whole ranks.",
+  "member": "iron golems",
+  "sex": "woman",
+  "people": "iron golem",
+  "body": "athletic",
+  "look": "Towering iron woman, flawless cold face, crown of coiled cast braids, moon-silver eyes, silver crescent on the brow, green-stained runes on long legs.",
+  "expression": "aloof, icy gaze",
+  "clothes": "A short cast iron tunic leaving one shoulder bare, its folds stained pine green, and tall cast sandals.",
+  "weapon": "colossal iron greatbow with silver spear-long arrows",
+  "colours": [
+   "cast iron",
+   "moon silver",
+   "pine green"
+  ]
+ },
+ {
+  "id": "sniper-boss-b",
+  "who": "Stitched giant with five eagle eyes sewn in his face who shoots whaling harpoons.",
+  "member": "flesh golems",
+  "sex": "man",
+  "people": "flesh golem",
+  "body": "lean",
+  "look": "Rangy giant, weathered hawk-nosed face with five golden eagle eyes, slicked black hair, salt-pale skin, blue wave tattoos cut by sutures.",
+  "expression": "piercing, predatory stare",
+  "clothes": "An oiled leather loin-apron and a sea-blue harpoon sling across his bare chest.",
+  "weapon": "giant shoulder-held harpoon gun with barbed harpoons",
+  "colours": [
+   "pallid flesh",
+   "eagle gold",
+   "sea blue"
+  ]
+ },
+ {
+  "id": "thrower-normal-a",
+  "who": "Clay man who scoops heavy lumps from his own shoulders and hurls them hard.",
+  "member": "clay golems",
+  "sex": "man",
+  "people": "clay golem",
+  "body": "hunk",
+  "look": "Warm brown clay skin, boyish-jawed adult face, tousled moulded hair, scooped finger-hollows in both big shoulders, grey slip on his hands.",
+  "expression": "cocky, lifted chin",
+  "clothes": "A smooth clay loincloth covered in the maker's finger-marks, one end hanging long at the side.",
+  "weapon": "heavy lumps of hard clay",
+  "colours": [
+   "river clay",
+   "chestnut",
+   "slip grey"
+  ]
+ },
+ {
+  "id": "thrower-normal-b",
+  "who": "Broad stitched quarrywoman who heaves cut stone blocks overhand from the front line.",
+  "member": "flesh golems",
+  "sex": "woman",
+  "people": "flesh golem",
+  "body": "thick",
+  "look": "Broad strong shoulders, freckled face with a wide nose, curly auburn hair tied up, heavy twine stitches around both upper arms.",
+  "expression": "straining, set jaw",
+  "clothes": "A tan canvas halter, a short canvas work skirt, grey wrist wraps, and stone dust on her bare legs.",
+  "weapon": "square-cut stone blocks",
+  "colours": [
+   "pallid flesh",
+   "canvas tan",
+   "stone grey"
+  ]
+ },
+ {
+  "id": "thrower-elite-a",
+  "who": "Barrel-chested iron harbour idol who hurls an anchor and hauls it back by chain.",
+  "member": "iron golems",
+  "sex": "man",
+  "people": "iron golem",
+  "body": "bear",
+  "look": "Barrel-chested iron man, great wavy cast beard, chest hair cast in curls, white salt crust on his shoulders, sea-green glowing eyes.",
+  "expression": "stormy, deep frown",
+  "clothes": "A cast iron kilt patterned like fish scales and crusted with white salt, barnacles along the belt.",
+  "weapon": "ship's anchor on a long iron chain",
+  "colours": [
+   "cast iron",
+   "salt white",
+   "sea green"
+  ]
+ },
+ {
+  "id": "thrower-elite-b",
+  "who": "Kiln-hardened clay woman who pulls fired-clay javelins from sockets in her own back.",
+  "member": "clay golems",
+  "sex": "woman",
+  "people": "clay golem",
+  "body": "athletic",
+  "look": "Smooth orange terracotta skin, fine narrow face, tight rows of moulded braids, blue-glazed lips and eyes, javelin shafts rising from her back.",
+  "expression": "keen, hunting look",
+  "clothes": "A shiny blue-glazed clay breastband and a short pleated kilt with cream painted zigzags.",
+  "weapon": "sharp fired-clay javelins",
+  "colours": [
+   "terracotta",
+   "blue glaze",
+   "cream"
+  ]
+ },
+ {
+  "id": "thrower-boss-a",
+  "who": "Three-armed stitched giant from a ruined mill who flings millstones like plates.",
+  "member": "flesh golems",
+  "sex": "man",
+  "people": "flesh golem",
+  "body": "bara",
+  "look": "Massive giant with three arms, two on the right side, blunt handsome face, shaggy flour-dusted blond hair, thick straw-coloured stitches.",
+  "expression": "sullen, thunderous scowl",
+  "clothes": "A loincloth of patched flour sacks under a thick rope belt, white flour over his chest and arms.",
+  "weapon": "three heavy round millstones",
+  "colours": [
+   "pallid flesh",
+   "flour white",
+   "straw ochre"
+  ]
+ },
+ {
+  "id": "thrower-boss-b",
+  "who": "Great iron arena idol who spins and hurls a bladed discus wide as a cartwheel.",
+  "member": "iron golems",
+  "sex": "woman",
+  "people": "iron golem",
+  "body": "curvy",
+  "look": "Giant iron woman, proud straight-nosed face, short cast ringlets, bronze eyes, powerful hips, sand-scoured bright patches on shoulders and thighs.",
+  "expression": "triumphant, fierce stare",
+  "clothes": "A short cast iron wrap knotted at one hip and crossing the chest, a bronze laurel band, wide bronze bracers.",
+  "weapon": "bladed bronze discus wide as a cartwheel",
+  "colours": [
+   "cast iron",
+   "sand yellow",
+   "bronze"
+  ]
+ },
+ {
+  "id": "alchemist-normal-a",
+  "who": "Spiteful knee-high mannikin who scurries between golem legs lobbing flasks of green acid.",
+  "member": "homunculus",
+  "sex": "man",
+  "people": "homunculus",
+  "body": "lean",
+  "look": "Knee-high waxy yellow man, sharp middle-aged face, hooked nose, pointed goatee, bald shiny head, acid-green eyes, wax drips on his elbows.",
+  "expression": "spiteful, curled lip",
+  "clothes": "A stiff waxed brown loincloth and a leather bandolier of corked green flasks across his bare chest.",
+  "weapon": "small glass flasks of green acid",
+  "colours": [
+   "wax yellow",
+   "acid green",
+   "cork brown"
+  ]
+ },
+ {
+  "id": "alchemist-normal-b",
+  "who": "Stitched embalmer's helper who smashes jars of embalming fluid that stiffen living limbs.",
+  "member": "flesh golems",
+  "sex": "woman",
+  "people": "flesh golem",
+  "body": "voluptuous",
+  "look": "Soft heart-shaped pale face, dark teal hair pinned under a linen band, heavy-lashed cloudy eyes, tidy stitches along jaw and cleavage.",
+  "expression": "dreamy, vacant stare",
+  "clothes": "A stained low linen bodice, a short white waist apron over bare thighs, and long teal-stained gloves.",
+  "weapon": "glass jars of murky teal embalming fluid",
+  "colours": [
+   "pallid flesh",
+   "linen white",
+   "murky teal"
+  ]
+ },
+ {
+  "id": "alchemist-elite-a",
+  "who": "Pot-bellied clay jar-man who ladles burning pitch from the open vat of his gut.",
+  "member": "clay golems",
+  "sex": "man",
+  "people": "clay golem",
+  "body": "musclegut",
+  "look": "Big-armed clay man, round belly open like a jar and full of burning pitch, jowly rakish face, curled moulded moustache, soot-black brow word.",
+  "expression": "greedy, gleaming eyes",
+  "clothes": "A clay loin-drape streaked with shiny black pitch, tied under the rim of his belly.",
+  "weapon": "long iron ladle of burning pitch",
+  "colours": [
+   "river clay",
+   "pitch black",
+   "flame orange"
+  ]
+ },
+ {
+  "id": "alchemist-elite-b",
+  "who": "Hollow iron plague idol who opens her chest doors and rolls choking sulphur smoke over foes.",
+  "member": "iron golems",
+  "sex": "woman",
+  "people": "iron golem",
+  "body": "slender",
+  "look": "Slim tall iron woman, fine-boned face, hair smooth and close to the skull, dim yellow eyes, sulphur crust around lips and fingers.",
+  "expression": "languid, poisonous look",
+  "clothes": "Two small cast iron doors covering her chest like a bodice, plague-black enamel along their edges, a narrow iron skirt open at one leg.",
+  "weapon": "rolling yellow sulphur smoke from her hollow chest",
+  "colours": [
+   "cast iron",
+   "sulphur yellow",
+   "plague black"
+  ]
+ },
+ {
+  "id": "alchemist-boss-a",
+  "who": "Vat-born stitched giant with flasks sewn along his spine who sprays acid and mutating brews.",
+  "member": "flesh golems",
+  "sex": "man",
+  "people": "flesh golem",
+  "body": "hunk",
+  "look": "Sculpted giant, wet violet hair to the jaw, seductive sharp face, glowing green veins, bubbling glass flasks sewn along his spine.",
+  "expression": "feverish, hungry stare",
+  "clothes": "A black leather loin-harness with brass buckles, and coiled gut tubes running from his back around both arms.",
+  "weapon": "two brass spray nozzles fed by gut tubes",
+  "colours": [
+   "pallid flesh",
+   "poison violet",
+   "glass green"
+  ]
+ },
+ {
+  "id": "alchemist-boss-b",
+  "who": "Colossal iron distillery idol, furnace glowing in her belly, who pours boiling poison from shoulder spouts.",
+  "member": "iron golems",
+  "sex": "woman",
+  "people": "iron golem",
+  "body": "voluptuous",
+  "look": "Colossal iron woman, sultry broad face, hair of coiled copper pipes, green-lit eyes, furnace grate glowing in her belly, spouts on her shoulders.",
+  "expression": "smouldering, half-lidded contempt",
+  "clothes": "A cast iron breastband, a hip drape slung low under the furnace, and copper pipes coiled around arms and thighs.",
+  "weapon": "copper shoulder spouts pouring boiling green poison",
+  "colours": [
+   "cast iron",
+   "copper",
+   "poison green"
+  ]
+ },
+ {
+  "id": "artillerist-normal-a",
+  "who": "Heavy iron fortress golem who braces a stubby mortar on his hip and shells everyone.",
+  "member": "iron golems",
+  "sex": "man",
+  "people": "iron golem",
+  "body": "bara",
+  "look": "Massive iron man, blunt face with thick cast sideburns, flat-cropped hair, arms black with powder, brass-filled runes across his shoulders.",
+  "expression": "gruff, squinting scowl",
+  "clothes": "A heavy cast iron loin-guard with a brass rim, bare chest, powder-black arms and hands.",
+  "weapon": "stubby brass-banded mortar held at the hip",
+  "colours": [
+   "cast iron",
+   "powder black",
+   "brass"
+  ]
+ },
+ {
+  "id": "artillerist-normal-b",
+  "who": "Sturdy clay siege-hauler who fires the timber catapult on her back, showering everyone with rubble.",
+  "member": "clay golems",
+  "sex": "woman",
+  "people": "clay golem",
+  "body": "thick",
+  "look": "Sturdy clay woman, wide cheekbones, full lips, one fat moulded braid over the shoulder, straw flecks in her skin, deep brow word.",
+  "expression": "determined, puffed cheeks",
+  "clothes": "A moulded clay breastband, a short clay skirt over strong thighs, and a thick straw-coloured rope harness on the shoulders.",
+  "weapon": "small timber catapult on her back, pull-rope in hand",
+  "colours": [
+   "river clay",
+   "timber brown",
+   "straw ochre"
+  ]
+ },
+ {
+  "id": "artillerist-elite-a",
+  "who": "Burn-scarred stitched gunner whose right arm is a ship's cannon stapled to the shoulder.",
+  "member": "flesh golems",
+  "sex": "man",
+  "people": "flesh golem",
+  "body": "bear",
+  "look": "Hairy broad man, singed black beard, gold earring, red burn scars over half his face and chest, heavy staples around the right shoulder.",
+  "expression": "wild, one-eyed squint",
+  "clothes": "A tarred black sailcloth loincloth and a wide belt hung with iron shot and a powder bag.",
+  "weapon": "ship's cannon as his right arm, burning match",
+  "colours": [
+   "pallid flesh",
+   "tar black",
+   "burn red"
+  ]
+ },
+ {
+  "id": "artillerist-elite-b",
+  "who": "Squat ox-sized iron toad whose gaping mouth is a mortar lobbing bursting shells.",
+  "member": "iron golems",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ox-sized squat toad of rusty black iron, enormous round mortar mouth, bulging yellow eyes, rune-cut warts, thick splayed legs.",
+  "expression": "grumpy, bulging glare",
+  "clothes": "",
+  "weapon": "mortar mouth firing round bursting shells",
+  "colours": [
+   "cast iron",
+   "rust brown",
+   "fuse yellow"
+  ]
+ },
+ {
+  "id": "artillerist-boss-a",
+  "who": "Tower-tall elephant of fired clay whose trunk is a bombard that sweeps the whole field.",
+  "member": "clay golems",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tower-tall elephant of brick-red fired clay, trunk a thick bombard barrel, broad cracked ears, long tusks, binding word glowing on its forehead.",
+  "expression": "majestic, wrathful glare",
+  "clothes": "A turquoise-glazed clay blanket moulded over its back, with ochre tassels, and wide ochre rings on both tusks.",
+  "weapon": "bombard trunk, long tusks and stamping feet",
+  "colours": [
+   "brick red",
+   "turquoise glaze",
+   "straw ochre"
+  ]
+ },
+ {
+  "id": "artillerist-boss-b",
+  "who": "Stitched giantess who carries a twelve-barrelled organ gun and fires it in one roar.",
+  "member": "flesh golems",
+  "sex": "woman",
+  "people": "flesh golem",
+  "body": "voluptuous",
+  "look": "Towering giantess, glamorous scarred face, huge mane of dark red curls, smoky eyes, powder-burn freckles, thick black sutures around arms and thighs.",
+  "expression": "bold, daring glare",
+  "clothes": "An oxblood leather gunner's corset, a short hip wrap, a broad shoulder strap for the gun, and tall gunmetal-buckled boots.",
+  "weapon": "twelve-barrelled organ gun on a shoulder strap",
+  "colours": [
+   "pallid flesh",
+   "oxblood",
+   "gunmetal"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "who": "Dripping clay golem who lifts both hands and brings down a storm of scalding mud",
+  "member": "clay golems",
+  "sex": "man",
+  "people": "clay golem",
+  "body": "lean",
+  "look": "Wet umber clay skin running in streaks, narrow handsome face, hair of dripping mud strands, pale blue eyes, brow word half washed over",
+  "expression": "calm upward stare",
+  "clothes": "Thick running wet clay gathered around the hips like a soaked loincloth, dripping down both thighs",
+  "weapon": "Raised hands trailing ropes of steaming mud",
+  "colours": [
+   "wet umber",
+   "slip grey",
+   "rain blue"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "who": "Slender iron temple golem who tips her brazier and sends a wave of flame over everyone",
+  "member": "iron golems",
+  "sex": "woman",
+  "people": "iron golem",
+  "body": "slender",
+  "look": "Smooth black iron skin, long oval face, iron hair cast in a high coiled knot, orange glowing eyes, runes down both arms",
+  "expression": "serene and pitiless",
+  "clothes": "Cast iron temple drape pinned at one shoulder, covering chest and hips, slit along one leg, arms bare, hem dusted with ash",
+  "weapon": "Wide iron brazier of burning coals on short chains",
+  "colours": [
+   "cast iron",
+   "flame orange",
+   "ash white"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "who": "Stitched storm-catcher with copper rods in his shoulders who arcs lightning through everyone",
+  "member": "flesh golems",
+  "sex": "man",
+  "people": "flesh golem",
+  "body": "lean",
+  "look": "Pallid patchwork skin with branching blue burn scars, sharp cheekbones, white hair standing on end, one blue eye, one milky eye",
+  "expression": "wide-eyed, teeth clenched",
+  "clothes": "Scorched linen loincloth with burnt edges, bare chest, copper wire wound tightly around forearms, waist and calves",
+  "weapon": "Tall copper shoulder rods, lightning arcing between his hands",
+  "colours": [
+   "pallid flesh",
+   "copper",
+   "lightning blue"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "who": "Rune-covered clay dancer who stamps the ground so it bursts under the whole squad",
+  "member": "clay golems",
+  "sex": "woman",
+  "people": "clay golem",
+  "body": "curvy",
+  "look": "Polished red clay skin, amber runes glowing from throat to ankles, full lips, heavy sculpted braids, half-closed amber eyes",
+  "expression": "proud, heavy-lidded stare",
+  "clothes": "Broad collar of sculpted clay beads covering the chest, low straw-coloured hip drape open at both sides, thick clay anklets, bare feet",
+  "weapon": "Stamping bare feet that split the ground with amber light",
+  "colours": [
+   "red clay",
+   "straw ochre",
+   "glowing amber"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "who": "Colossal three-faced iron idol whose mouths breathe fire, frost and storm over the battlefield",
+  "member": "iron golems",
+  "sex": "man",
+  "people": "iron golem",
+  "body": "hunk",
+  "look": "Black iron giant, three handsome bearded faces around one head: one mouth glowing red, one rimed with frost, one crackling white",
+  "expression": "three mouths open, roaring",
+  "clothes": "Pleated cast iron waistcloth with a broad rune-cut belt, tall tiered iron crown shared by all three faces, bare muscled chest",
+  "weapon": "Three mouths breathing fire, frost and lightning",
+  "colours": [
+   "cast iron",
+   "ember red",
+   "frost blue"
+  ]
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "who": "Giant stitched sorceress with two witches' faces sewn on her shoulders, all chanting one firestorm",
+  "member": "flesh golems",
+  "sex": "woman",
+  "people": "flesh golem",
+  "body": "curvy",
+  "look": "Pallid giantess, beautiful stitched face, long wine-dark hair, golden eyes; an old hooked-nose face and a gaunt freckled face on her shoulders",
+  "expression": "chanting with cold fury",
+  "clothes": "Tattered royal purple silk wrapped across chest and hips, one long leg bare, choker of thick black thread, gold thread seams",
+  "weapon": "Swirling ring of golden fire between her raised hands",
+  "colours": [
+   "pallid flesh",
+   "royal purple",
+   "fire gold"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "who": "Stitched man with a tattooed wizard's hand sewn on, which fires violet bolts",
+  "member": "flesh golems",
+  "sex": "man",
+  "people": "flesh golem",
+  "body": "slender",
+  "look": "Pallid smooth skin, neat stitches around neck and right wrist, limp black hair, sunken grey eyes, darker right hand covered in violet tattoos",
+  "expression": "blank, tired stare",
+  "clothes": "Shroud grey burial loincloth knotted at one hip, a single wide violet wizard's sleeve tied onto the right arm, bare chest",
+  "weapon": "Tattooed right hand gathering a violet bolt",
+  "colours": [
+   "pallid flesh",
+   "violet",
+   "shroud grey"
+  ]
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "who": "Slim clay woman whose brow word brightens slowly, then shoots one searing beam",
+  "member": "clay golems",
+  "sex": "woman",
+  "people": "clay golem",
+  "body": "slender",
+  "look": "Pale fine-grained clay skin, delicate long face, short smooth cap of moulded hair, blank white eyes, large brow word blazing white gold",
+  "expression": "still, unblinking focus",
+  "clothes": "Thin moulded clay folds clinging from chest to upper thigh like wet cloth, maker's thumbprints along the hem, bare shoulders and legs",
+  "weapon": "White-gold beam from the word on her brow",
+  "colours": [
+   "pale clay",
+   "white gold",
+   "slip grey"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "who": "Flawless iron golem who shoots a white-hot metal lance from his rune-cut palm",
+  "member": "iron golems",
+  "sex": "man",
+  "people": "iron golem",
+  "body": "hunk",
+  "look": "Mirror-smooth dark iron skin, square jaw, short swept-back iron hair, yellow-white eyes, right arm glowing hot from palm to elbow",
+  "expression": "level, aiming glare",
+  "clothes": "Cast iron loin-guard with a dark red enamelled front plate, thick foundry collar cut with runes, bare chest and thighs",
+  "weapon": "White-hot metal lance bursting from his open palm",
+  "colours": [
+   "cast iron",
+   "white-hot yellow",
+   "dark red"
+  ]
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "who": "Little wax mannikin who uncorks a bottled thunderbolt at one chosen victim",
+  "member": "homunculus",
+  "sex": "man",
+  "people": "homunculus",
+  "body": "lean",
+  "look": "Knee-high, shiny yellow wax skin, wrinkled adult face, long crooked nose, melted drip of a beard, singed wick of hair, beady eyes",
+  "expression": "wicked sharp-toothed grin",
+  "clothes": "Patched plum waistcoat, stiff waxed knee breeches, leather harness holding corked bottles that flicker blue, tiny buckled shoes",
+  "weapon": "Glass bottle as big as his chest, spitting lightning",
+  "colours": [
+   "wax yellow",
+   "lightning blue",
+   "plum"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "who": "House-sized clay hand that creeps on its fingers, points at one person and blasts them",
+  "member": "clay golems",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Huge severed-looking hand of cracked river clay, giant fingerprints pressed everywhere, bone white nails, blunt closed wrist, red rune burning in the palm",
+  "expression": "poised like a hunting spider",
+  "clothes": "",
+  "weapon": "Pointing forefinger firing a red blast, crushing grip",
+  "colours": [
+   "river clay",
+   "bone white",
+   "glowing red"
+  ]
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "who": "Colossal blindfolded iron judge who lowers her sword to call down one thunderbolt",
+  "member": "iron golems",
+  "sex": "woman",
+  "people": "iron golem",
+  "body": "curvy",
+  "look": "Towering black iron woman, strong straight nose, full stern mouth, long cast waves of hair, pale gold runes across her collarbones",
+  "expression": "stern, tight-lipped",
+  "clothes": "Cast iron robe crossed over the chest and slit high to the hip, solid iron blindfold, pale gold girdle, iron sandals",
+  "weapon": "Long straight judgement sword crackling with storm-blue lightning",
+  "colours": [
+   "cast iron",
+   "pale gold",
+   "storm blue"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-a",
+  "who": "Long-limbed iron forge guard who cuts with a glaive whose runes keep it red-hot",
+  "member": "iron golems",
+  "sex": "man",
+  "people": "iron golem",
+  "body": "lean",
+  "look": "Rough sand-cast iron skin dusted with ash, bald head, narrow hard face, pointed iron chin beard, dull red eyes",
+  "expression": "cool sidelong glare",
+  "clothes": "Cast iron half-kilt hanging over one thigh, plain high gorget, rune-cut belt, bare chest and arms, bare iron feet",
+  "weapon": "Long iron glaive with a red-hot runed blade",
+  "colours": [
+   "cast iron",
+   "forge red",
+   "ash grey"
+  ]
+ },
+ {
+  "id": "frontline-mage-normal-b",
+  "who": "Frost-rimed clay woman who slashes with a blade of river ice grown from her wrist",
+  "member": "clay golems",
+  "sex": "woman",
+  "people": "clay golem",
+  "body": "athletic",
+  "look": "Frozen grey clay skin furred with frost, broad cheekbones, icicle-hung shoulder-length hair, ice blue eyes, brow word filled with ice",
+  "expression": "hard, cold stare",
+  "clothes": "Frozen clay breastband cracked with white frost, stiff short hip wrap fringed with icicles, bare midriff and legs",
+  "weapon": "Long clear blade of ice growing from her wrist",
+  "colours": [
+   "slip grey",
+   "ice blue",
+   "frost white"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-a",
+  "who": "Copper-stapled stitched bruiser who chops with a great axe crackling with his own sparks",
+  "member": "flesh golems",
+  "sex": "man",
+  "people": "flesh golem",
+  "body": "bara",
+  "look": "Massive pallid chest crossed by copper staples, broken nose, thick ginger moustache and shaved scalp, copper neck bolts, glowing electric blue eyes",
+  "expression": "snarling through gritted teeth",
+  "clothes": "Electric blue loincloth under a wide leather belt, heavy copper bands on both upper arms and wrists, bare chest and feet",
+  "weapon": "Double-bladed great axe wreathed in blue sparks",
+  "colours": [
+   "pallid flesh",
+   "copper",
+   "electric blue"
+  ]
+ },
+ {
+  "id": "frontline-mage-elite-b",
+  "who": "Wet iron golem who fights in clouds of steam with a scalding water blade",
+  "member": "iron golems",
+  "sex": "woman",
+  "people": "iron golem",
+  "body": "athletic",
+  "look": "Glistening blue-black iron skin beaded with water, angular face, iron hair slicked back to the nape, white eyes, steam from her lips",
+  "expression": "narrow-eyed and intent",
+  "clothes": "Wet cast iron bodice cut low at the back, long skirt split on both sides, deep teal patina along every edge",
+  "weapon": "Curved sword of boiling water on an iron hilt",
+  "colours": [
+   "cast iron",
+   "steam white",
+   "deep teal"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-a",
+  "who": "Giant of volcano clay with lava in his cracks who wields a molten greatsword",
+  "member": "clay golems",
+  "sex": "man",
+  "people": "clay golem",
+  "body": "hunk",
+  "look": "Towering black clay body split by glowing lava cracks, heavy brow, brick red face, mane and beard of slow flames, brow word burning",
+  "expression": "smouldering, furious glower",
+  "clothes": "Hardened black lava crust over the hips like a jagged kilt, crusted plates on the shoulders, glowing chest bare",
+  "weapon": "Enormous greatsword of dripping molten rock",
+  "colours": [
+   "volcanic black",
+   "lava orange",
+   "brick red"
+  ]
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "who": "Stitched giantess with a scaled dragonkin arm that sets her greatsword burning as she strikes",
+  "member": "flesh golems",
+  "sex": "woman",
+  "people": "flesh golem",
+  "body": "athletic",
+  "look": "Pallid muscular giantess, crimson-scaled clawed right arm sewn at the shoulder, scarred cheek, cropped golden hair, one reptile-slit yellow eye",
+  "expression": "fierce battle shout",
+  "clothes": "Scorched brown leather halter, long red loincloth on a studded belt, singed wrappings on the left forearm, tall leather boots",
+  "weapon": "Two-handed greatsword sheathed in golden fire",
+  "colours": [
+   "pallid flesh",
+   "scale crimson",
+   "flame gold"
+  ]
+ },
+ {
+  "id": "summoner-normal-a",
+  "who": "Sagging river-mud man whose fallen clots stand up as small, biting mudlings",
+  "member": "clay golems",
+  "sex": "man",
+  "people": "clay golem",
+  "body": "bear",
+  "look": "Big round-bellied body of glossy brown mud, broad weathered face, long beard of green river weed, small pebble eyes, snail shells stuck in",
+  "expression": "sullen, drooping scowl",
+  "clothes": "Heavy mud folds sagging around the hips, belt and shoulder sash of tangled green river weed",
+  "weapon": "Knee-high mudlings with wide toothy mouths",
+  "colours": [
+   "river mud",
+   "weed green",
+   "slip grey"
+  ]
+ },
+ {
+  "id": "summoner-normal-b",
+  "who": "Stitched seamstress who sews spare hands together and sends them crawling to strangle.",
+  "member": "flesh golems",
+  "sex": "woman",
+  "people": "flesh golem",
+  "body": "curvy",
+  "look": "Pallid skin with neat red cross-stitches, heart-shaped face, glossy black hair in a pinned bun, dark-ringed green eyes, seam across the throat.",
+  "expression": "cool, appraising look",
+  "clothes": "Low-laced undyed linen bodice, ragged madder red wool skirt torn open over one thigh, thread spools and shears hung on a cord belt, bare feet.",
+  "weapon": "long curved needle and crawling pairs of sewn hands",
+  "colours": [
+   "pallid flesh",
+   "undyed linen",
+   "madder red"
+  ]
+ },
+ {
+  "id": "summoner-elite-a",
+  "who": "Iron foundry porter who cracks open the moulds on his back and releases iron soldiers",
+  "member": "iron golems",
+  "sex": "man",
+  "people": "iron golem",
+  "body": "bara",
+  "look": "Huge-shouldered iron body crusted with tan casting sand, blunt flat-nosed face, thick iron sideburns, ember orange eyes, rough casting seam down his chest",
+  "expression": "grim, straining frown",
+  "clothes": "Cast iron loin-guard, broad harness straps of iron across a bare chest, thick iron wrist cuffs, sand-caked bare feet",
+  "weapon": "Back-borne moulds spilling waist-high, ember-hot iron soldiers",
+  "colours": [
+   "cast iron",
+   "casting-sand tan",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "summoner-elite-b",
+  "who": "Bull-sized clay urn on four stumpy legs from which swarms of angry homunculi climb",
+  "member": "clay golems",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bull-sized round urn, glossy ochre glaze over raw river clay, four thick stumpy legs, wide lipped mouth on top, deep word on its belly",
+  "expression": "gaping, rattling lid",
+  "clothes": "Broken red wax seals around the rim, knotted cord netting slung about the belly",
+  "weapon": "Swarming wax homunculi with pins, stamping clay legs",
+  "colours": [
+   "ochre glaze",
+   "river clay",
+   "wax red"
+  ]
+ },
+ {
+  "id": "summoner-boss-a",
+  "who": "Dragon-headed master founder who carves burning words in air and wakes buried iron giants",
+  "member": "rune-binders",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "hunk",
+  "look": "Bronze-scaled muscular man with a dragon's head, two matching swept-back dragon horns, soot-darkened snout, ember orange eyes, heavy scaled tail",
+  "expression": "commanding, jaws parted",
+  "clothes": "Long rune-marked leather apron tied over a bare scaled chest, dark work trousers, wide gold armlets, thick belt of founder's tools",
+  "weapon": "Glowing rune-chisel, huge iron arms rising at his call",
+  "colours": [
+   "bronze scales",
+   "cast iron",
+   "ember orange"
+  ]
+ },
+ {
+  "id": "summoner-boss-b",
+  "who": "Curvy orc sculptress who strikes the earth with mallet and chisel, freeing clay giants",
+  "member": "rune-binders",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Green skin smeared with drying clay, strong handsome face, small tusks, one gold-ringed, thick dark dreadlocks tied up, straw-yellow eyes",
+  "expression": "bold, demanding stare",
+  "clothes": "Rune-marked straw ochre apron hanging open at the sides, tight linen chest wrap, clay-smeared short breeches, sturdy work boots",
+  "weapon": "Heavy mallet and long chisel, half-carved clay giants",
+  "colours": [
+   "orc green",
+   "river clay",
+   "straw ochre"
+  ]
+ },
+ {
+  "id": "support-mage-normal-a",
+  "who": "Slender clay mender who smooths wet slip over cracked allies and hardens it with a word",
+  "member": "clay golems",
+  "sex": "man",
+  "people": "clay golem",
+  "body": "slender",
+  "look": "Cream-smooth clay skin with many mended gold cracks, gentle long face, moulded curls, soft gold eyes, hands wet with grey slip",
+  "expression": "quiet, careful attention",
+  "clothes": "Short moulded clay loincloth, plaited strap across the bare chest carrying a round slip pot at the hip",
+  "weapon": "Broad wooden smoothing paddle and pot of slip",
+  "colours": [
+   "slip grey",
+   "cream",
+   "soft gold"
+  ]
+ },
+ {
+  "id": "support-mage-normal-b",
+  "who": "Stout iron workshop golem who strikes a rune-cut chime plate, its hum hardening allies' skins.",
+  "member": "iron golems",
+  "sex": "woman",
+  "people": "iron golem",
+  "body": "thick",
+  "look": "Broad-hipped iron body, round full-cheeked mature face, thick iron plait over one shoulder, cornflower blue eyes, white chalk marks on arms and thighs.",
+  "expression": "steady, listening gaze",
+  "clothes": "A fitted cast iron bodice with bare shoulders and a short iron skirt split over strong thighs, both edged in cornflower blue enamel.",
+  "weapon": "hanging rune-cut iron chime plate and short striking hammer",
+  "colours": [
+   "cast iron",
+   "cornflower blue",
+   "chalk white"
+  ]
+ },
+ {
+  "id": "support-mage-elite-a",
+  "who": "Muscular elf rune-carver who chisels fresh words into golems mid-fight, making them stronger",
+  "member": "rune-binders",
+  "sex": "man",
+  "people": "elf",
+  "body": "hunk",
+  "look": "Tanned skin powdered with stone dust, fine-boned face, pointed ears, long straw-blond hair tied back, green eyes, blue runes tattooed on both forearms",
+  "expression": "concentrated, brows drawn",
+  "clothes": "Forest green rune-marked apron over a bare torso, straw-coloured linen trousers rolled at the calf, tool belt, soft leather shoes",
+  "weapon": "Blue-glowing chisel and small steel hammer",
+  "colours": [
+   "forest green",
+   "straw ochre",
+   "rune blue"
+  ]
+ },
+ {
+  "id": "support-mage-elite-b",
+  "who": "Eastern word-painter whose giant ink brush writes shielding characters across her golems' skins",
+  "member": "rune-binders",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "curvy",
+  "look": "Fair skin with ink splashes, elegant adult face, vermilion lips, long black hair held up by two brushes, dark eyes, beauty mark",
+  "expression": "poised, one brow raised",
+  "clothes": "Open-backed slip grey rune-marked apron tied at neck and waist, black silk wrap skirt slit to the thigh, vermilion sash, sandals",
+  "weapon": "Spear-long ink brush dripping glowing vermilion characters",
+  "colours": [
+   "ink black",
+   "vermilion",
+   "slip grey"
+  ]
+ },
+ {
+  "id": "support-mage-boss-a",
+  "who": "Giant stitched surgeon who sews fallen golems back into battle with a spear-long needle",
+  "member": "flesh golems",
+  "sex": "man",
+  "people": "flesh golem",
+  "body": "bear",
+  "look": "Huge hairy pallid giant, thick uneven self-made sutures, full brown beard, heavy jowled face, small round spectacles stapled at the temples",
+  "expression": "grave, squinting focus",
+  "clothes": "Bloodstained brown butcher's apron over a bare hairy chest, rolled canvas breeches, bandolier of silver thread spools, heavy boots",
+  "weapon": "Spear-long silver needle trailing thick thread",
+  "colours": [
+   "pallid flesh",
+   "dried-blood brown",
+   "silver"
+  ]
+ },
+ {
+  "id": "support-mage-boss-b",
+  "who": "Ancient clay matriarch who speaks the binding words covering her body to harden every golem",
+  "member": "clay golems",
+  "sex": "woman",
+  "people": "clay golem",
+  "body": "curvy",
+  "look": "Towering ochre clay woman, finely crackled skin written all over in glowing gold, regal mature face, high ringed hair, solid gold eyes",
+  "expression": "solemn, lips parted speaking",
+  "clothes": "Long skirt of hanging inscribed clay tablets parting over one leg, breastplate of smaller tablets strung on cord, broad clay bracelets",
+  "weapon": "Golden words streaming from her mouth and hands",
+  "colours": [
+   "ancient ochre",
+   "river clay",
+   "glowing gold"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "who": "Gaunt iron brander who presses a glowing rune on foes that keeps burning them",
+  "member": "iron golems",
+  "sex": "man",
+  "people": "iron golem",
+  "body": "lean",
+  "look": "Soot-black iron body with visible ribs, hollow cheeks, long hooked nose, straight iron hair to the jaw, orange pinpoint eyes",
+  "expression": "cold, sunken glare",
+  "clothes": "Narrow cast iron loin-guard, iron rack on the back holding spare brands, soot-stained leather mitts, bare chest and legs",
+  "weapon": "Long branding iron with a glowing orange rune",
+  "colours": [
+   "cast iron",
+   "brand orange",
+   "soot black"
+  ]
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "who": "Pale stitched woman who jabs pins into a skin poppet, opening wounds on her victim.",
+  "member": "flesh golems",
+  "sex": "woman",
+  "people": "flesh golem",
+  "body": "slender",
+  "look": "Pallid skin with fine charcoal stitches at the mouth corners, large red-rimmed grey eyes, long ash-blonde hair, a patch of darker cheek.",
+  "expression": "dreamy, spiteful stare",
+  "clothes": "Torn grey burial shroud wound over chest and hips and knotted at the waist, black pins stuck through its folds, bare legs and feet.",
+  "weapon": "stitched skin poppet and long black pins",
+  "colours": [
+   "pallid flesh",
+   "shroud grey",
+   "charcoal"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "who": "Clay grave-scribe who scratches a victim's name on a tablet and snaps it in half",
+  "member": "clay golems",
+  "sex": "man",
+  "people": "clay golem",
+  "body": "lean",
+  "look": "Dry flaking clay skin, stern hollow-eyed face, square-cut braided beard, shaven head, sickly green light in the eyes and brow word",
+  "expression": "dour, judging look",
+  "clothes": "Knee-length clay scribe's kilt hung with rows of bone white name tablets, cord necklace of broken shards, bare chest",
+  "weapon": "Bone stylus and green-glowing clay tablet",
+  "colours": [
+   "dry clay",
+   "bone white",
+   "sickly green"
+  ]
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "who": "Weeping iron mourner whose flicked molten tears mark foes and burn through armour",
+  "member": "iron golems",
+  "sex": "woman",
+  "people": "iron golem",
+  "body": "voluptuous",
+  "look": "Dark iron skin, lovely downcast face, molten silver tears running from violet eyes down the cheeks and throat, loose cast curls",
+  "expression": "weeping, bitter sorrow",
+  "clothes": "Thin-cast iron mourning veil thrown back over the hair, low-cut iron gown clinging to chest and hips, violet enamel roses",
+  "weapon": "Molten silver tears flicked from her fingertips",
+  "colours": [
+   "cast iron",
+   "molten silver",
+   "mourning violet"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "who": "Giant sewn from sorcerers' tattooed skins, whose tattoos crawl off and curse the living",
+  "member": "flesh golems",
+  "sex": "man",
+  "people": "flesh golem",
+  "body": "hunk",
+  "look": "Pallid giant patched from many skin tones, indigo tattoos of snakes and eyes crawling everywhere, rope-scarred neck, long black hair, solid indigo eyes",
+  "expression": "brooding, menacing stare",
+  "clothes": "Black loincloth hanging to the knees, belt of knotted tan noose ropes, rope wound around both forearms, bare tattooed chest",
+  "weapon": "Indigo tattoo serpents peeling off his arms",
+  "colours": [
+   "pallid flesh",
+   "tattoo indigo",
+   "rope tan"
+  ]
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "who": "Huge nail-studded bog idol who pulls out one nail for each person she curses",
+  "member": "clay golems",
+  "sex": "woman",
+  "people": "clay golem",
+  "body": "voluptuous",
+  "look": "Towering glossy black clay woman, rusted nails bristling from shoulders and back, wide full-lipped face, reed-yellow eyes, crown of nails for hair",
+  "expression": "baleful, unblinking glare",
+  "clothes": "Smooth black clay breastband ringed with nail heads, long yellow reed skirt open over one thigh, rusted iron neck rings",
+  "weapon": "Forearm-long rusted nail pulled from her shoulder",
+  "colours": [
+   "bog black",
+   "rusted iron",
+   "reed yellow"
+  ]
+ },
+ {
+  "id": "paladin-normal-a",
+  "who": "Clay shrine guard who takes blows on a prayer-carved shield and mends allies with light",
+  "member": "clay golems",
+  "sex": "man",
+  "people": "clay golem",
+  "body": "hunk",
+  "look": "Warm river clay skin striped with white lime, broad honest face, short moulded beard, close-cropped hair, brow word shining soft gold",
+  "expression": "resolute, steady gaze",
+  "clothes": "Moulded clay tabard open at both sides to show muscled flanks, whitewashed border, thick clay belt, bare arms and legs",
+  "weapon": "Tall prayer-carved clay shield and short stone mace",
+  "colours": [
+   "river clay",
+   "white lime",
+   "soft gold"
+  ]
+ },
+ {
+  "id": "paladin-normal-b",
+  "who": "Stitched woman of many fallen knights whose blessed warhammer heals comrades as it lands",
+  "member": "flesh golems",
+  "sex": "woman",
+  "people": "flesh golem",
+  "body": "athletic",
+  "look": "Pallid muscular body, one brown arm and one fair arm, straight scar-seam down the face, chestnut hair in a short braid, hazel eyes",
+  "expression": "determined, jaw set",
+  "clothes": "Polished half breastplate strapped over a short white tabard, bare stitched shoulders and thighs, steel greaves, leather gloves",
+  "weapon": "Long-hafted steel warhammer glowing white",
+  "colours": [
+   "pallid flesh",
+   "white",
+   "steel grey"
+  ]
+ },
+ {
+  "id": "paladin-elite-a",
+  "who": "Massive iron saint who swings a smoking censer that mends his line",
+  "member": "iron golems",
+  "sex": "man",
+  "people": "iron golem",
+  "body": "bara",
+  "look": "Enormous iron chest, fatherly square face, long wavy cast beard, flat old-gold halo disc behind the head, blue smoke curling from his eyes",
+  "expression": "stern, benevolent frown",
+  "clothes": "Long cast iron stole with old gold crosses framing a bare chest, heavy pleated loin-drape, iron rope belt, bare feet",
+  "weapon": "Boulder-sized iron censer on a long chain",
+  "colours": [
+   "cast iron",
+   "incense blue",
+   "old gold"
+  ]
+ },
+ {
+  "id": "paladin-elite-b",
+  "who": "Clay well-keeper who blocks with a stone well-lid and pours healing water from her jar",
+  "member": "clay golems",
+  "sex": "woman",
+  "people": "clay golem",
+  "body": "curvy",
+  "look": "Damp grey clay skin with moss on the shoulders, round soft-featured face, long wavy hair running with water, clear blue eyes",
+  "expression": "composed, guarded look",
+  "clothes": "Wet clay wrap clinging to chest and hips, tied at one side, moss green cord around the waist, bare legs and feet",
+  "weapon": "Round stone well-lid shield and tall water jar",
+  "colours": [
+   "slip grey",
+   "water blue",
+   "moss green"
+  ]
+ },
+ {
+  "id": "paladin-boss-a",
+  "who": "Gold-stitched giant made of martyrs' relics who holds the front and revives the fallen",
+  "member": "flesh golems",
+  "sex": "man",
+  "people": "flesh golem",
+  "body": "bara",
+  "look": "Colossal pallid body joined by shining gold sutures, noble bearded face, long ivory hair, warm gold eyes, glass-covered relic bones set in his chest",
+  "expression": "exalted, solemn gaze",
+  "clothes": "Huge gilded pauldrons on a bare chest, belt of small gold reliquaries, long white loincloth with gold hem, gilded greaves",
+  "weapon": "Gilded tower shield and heavy golden mace",
+  "colours": [
+   "pallid flesh",
+   "gold",
+   "ivory"
+  ]
+ },
+ {
+  "id": "paladin-boss-b",
+  "who": "Colossal iron sun-idol whose blazing halo heals her army behind a great round shield",
+  "member": "iron golems",
+  "sex": "woman",
+  "people": "iron golem",
+  "body": "athletic",
+  "look": "Gigantic black iron woman, high-cheeked commanding face, short cast locks swept upward like flames, blazing sun-gold eyes, sun rune on the throat",
+  "expression": "radiant, imperious stare",
+  "clothes": "Moulded cast iron breastplate, short pleated iron skirt, tall greaves, blazing golden sunburst halo fixed behind the head",
+  "weapon": "Great round sun-faced shield and iron spear",
+  "colours": [
+   "cast iron",
+   "sun gold",
+   "warm white"
+  ]
+ },
+ {
+  "id": "monk-normal-a",
+  "who": "Supple clay wrestler who strikes with open palms and smooths his own dents away.",
+  "member": "clay golems",
+  "sex": "man",
+  "people": "clay golem",
+  "body": "lean",
+  "look": "Honey brown clay skin, wiry muscles marked by thumb-strokes, mature hard-cheeked face, short moulded beard, flattened ears, small topknot, palm-shaped dent in the chest.",
+  "expression": "alert, relaxed focus",
+  "clothes": "Thick moulded clay wrestling belt with a covering front fold, nothing else, bare feet coated in slip.",
+  "weapon": "broad open clay palms",
+  "colours": [
+   "river clay",
+   "honey brown",
+   "slip grey"
+  ]
+ },
+ {
+  "id": "monk-normal-b",
+  "who": "Cast-iron sparring golem who answers every blow with rapid elbows and knees",
+  "member": "iron golems",
+  "sex": "woman",
+  "people": "iron golem",
+  "body": "athletic",
+  "look": "Dark iron skin worn silver at elbows, knees and knuckles, sharp-jawed face, shaved scalp with a ring of runes, saffron eyes",
+  "expression": "focused, daring look",
+  "clothes": "Cast iron chest wraps, short saffron sash skirt over iron loin-guard, iron bands around the shins, bare midriff",
+  "weapon": "Silver-worn iron elbows and knees",
+  "colours": [
+   "cast iron",
+   "saffron",
+   "worn silver"
+  ]
+ },
+ {
+  "id": "monk-elite-a",
+  "who": "Giant stitched pit-wrestler who breaks foes in his grip and tugs his split seams shut.",
+  "member": "flesh golems",
+  "sex": "man",
+  "people": "flesh golem",
+  "body": "hunk",
+  "look": "Pallid giant with mismatched skin patches, thick neck, handsome bruised face, crooked nose, cropped black hair, loose suture ends dangling from chest and shoulders.",
+  "expression": "hard, challenging stare",
+  "clothes": "Plain dark hide loincloth tied with a gut cord, yellowed grave linen wrapped around hands and forearms, bare chest, legs and feet.",
+  "weapon": "huge linen-wrapped grappling hands",
+  "colours": [
+   "pallid flesh",
+   "hide brown",
+   "grave-linen yellow"
+  ]
+ },
+ {
+  "id": "monk-elite-b",
+  "who": "Wet clay woman whose arms stretch into whipping strikes and flow whole again",
+  "member": "clay golems",
+  "sex": "woman",
+  "people": "clay golem",
+  "body": "slender",
+  "look": "Glossy wet grey clay skin with pearly sheen, narrow fox-like face, long hair flowing like poured slip, dark umber eyes, stretched rubbery arms",
+  "expression": "sly, unreadable stare",
+  "clothes": "Rippling opaque wet slip over chest and hips like a short dress, dark umber streaks swirling through it, bare legs",
+  "weapon": "Long stretching clay arms cracking like whips",
+  "colours": [
+   "slip grey",
+   "pearl white",
+   "dark umber"
+  ]
+ },
+ {
+  "id": "monk-boss-a",
+  "who": "Vast iron abbot-idol whose lightning-quick palms ring like gongs and close his cracks",
+  "member": "iron golems",
+  "sex": "man",
+  "people": "iron golem",
+  "body": "musclegut",
+  "look": "Mountainous black iron man, great round belly rubbed gold, thick arms, shaven head, long earlobes, broad jowled face, gold light in healing cracks",
+  "expression": "wide, unsettling smile",
+  "clothes": "Cast iron robe fallen to the waist, folds painted temple red, massive iron prayer beads around the neck, bare chest and belly",
+  "weapon": "Enormous gold-worn iron palms",
+  "colours": [
+   "cast iron",
+   "temple red",
+   "rubbed gold"
+  ]
+ },
+ {
+  "id": "monk-boss-b",
+  "who": "Giant stitched kick-fighter with striped catfolk legs whose wounds knit closed between leaps",
+  "member": "flesh golems",
+  "sex": "woman",
+  "people": "flesh golem",
+  "body": "curvy",
+  "look": "Pallid curvy giantess, powerful orange legs with black tiger stripes sewn at mid-thigh, wild black hair, amber eyes, scar across the nose",
+  "expression": "fearless, predatory glare",
+  "clothes": "Bright orange chest wrap, black-edged orange loincloth, black cord belt, loose bandages around the ankles, bare clawed feet",
+  "weapon": "Striped clawed legs delivering flying kicks",
+  "colours": [
+   "pallid flesh",
+   "tiger orange",
+   "black"
+  ]
+ }
+]

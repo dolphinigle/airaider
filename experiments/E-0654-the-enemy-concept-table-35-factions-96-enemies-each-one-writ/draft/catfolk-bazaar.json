@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Berserker",
+   "Paid blades fight slyly and guard their skins, never in blind rage"
+  ],
+  "Ranged": [
+   "Artillerist",
+   "Cannon would wreck the stalls; guns here are personal and concealed"
+  ],
+  "Magic": [
+   "Single Target Wizard",
+   "Lamp magic spills wide; single killings are done with knives"
+  ],
+  "Spirit": [
+   "Paladin",
+   "Nobody here serves a holy cause, only gold and the Master"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "bara",
+   "enemy": "Tiger gate guard who bars the way with a tall brass-bound shield and short sword",
+   "wears": "open light mail vest, violet sash, baggy trousers",
+   "colours": [
+    "bazaar violet",
+    "brass",
+    "tiger orange"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "athletic",
+   "enemy": "Sandy-eared caravan guard who plants a round hide shield and stabs past it with a spear",
+   "wears": "cropped mail top, saffron hip wrap, sandals",
+   "colours": [
+    "saffron",
+    "steel grey",
+    "sand"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "enemy": "Black panther bodyguard to a moneychanger, turning blades aside with two spiked steel bucklers",
+   "wears": "gold collar, mail sleeves, indigo silk trousers",
+   "colours": [
+    "black",
+    "indigo silk",
+    "key gold"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "thick",
+   "enemy": "Lion-tailed auction-house guard who traps blades between the long horns of her parrying shield",
+   "wears": "mail bustier, rose sash, gold thigh bands",
+   "colours": [
+    "rose silk",
+    "tawny",
+    "steel grey"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "bara",
+   "enemy": "White-maned lion strongroom warden who blocks and rams with a round bronze vault door",
+   "wears": "gilded mail collar, violet sash, bronze arm guards",
+   "colours": [
+    "bronze",
+    "white",
+    "bazaar violet"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "voluptuous",
+   "enemy": "Tiger-striped Keeper of the Keys who blocks and batters with an enormous solid gold key",
+   "wears": "gilded mail bikini, key-hung belt, indigo skirt panels",
+   "colours": [
+    "key gold",
+    "indigo silk",
+    "burnt orange"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "musclegut",
+   "enemy": "Ginger tomcat debt enforcer who breaks bones with slow swings of an iron-studded club",
+   "wears": "open indigo vest, rope sash, loose trousers",
+   "colours": [
+    "ginger",
+    "indigo silk",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "thick",
+   "enemy": "Calico warehouse guard who chops down intruders with a broad long-handled bale cleaver",
+   "wears": "saffron chest wrap, leather belt, slit trousers",
+   "colours": [
+    "saffron",
+    "leather brown",
+    "cream"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "bara",
+   "enemy": "Maned lion headsman of the market court, felling foes with a broad two-handed scimitar",
+   "wears": "black half-hood, crimson sash, gold arm rings",
+   "colours": [
+    "crimson",
+    "black",
+    "tawny"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "athletic",
+   "enemy": "Grey-eared debt collector who swings a huge brass merchant's weight on a long chain",
+   "wears": "violet halter, mail skirt, chain-wrapped forearms",
+   "colours": [
+    "brass",
+    "bazaar violet",
+    "smoke grey"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "musclegut",
+   "enemy": "Towering smoky Persian vault-breaker who swings a bronze-capped battering ram on chains from his shoulders",
+   "wears": "leather shoulder harness, violet sash, rolled silk trousers",
+   "colours": [
+    "smoke grey",
+    "bazaar violet",
+    "bronze"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "fences and spies",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Auction mistress of stolen goods who ends every bid with a giant two-handed gavel",
+   "wears": "rose silk corset, gold-hemmed slit skirt, rings",
+   "colours": [
+    "rose silk",
+    "dark walnut",
+    "key gold"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "lean",
+   "enemy": "Brown tabby cutpurse who darts in low, slashing belts and bellies with a hooked knife",
+   "wears": "short hooded vest, saffron sash, cropped trousers",
+   "colours": [
+    "tabby brown",
+    "saffron",
+    "dusty blue"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Veiled dancing cutthroat who whips two thin daggers from her sash and strikes in spins",
+   "wears": "rose face veil, coin bra, sheer skirt",
+   "colours": [
+    "rose silk",
+    "key gold",
+    "chestnut"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "lean",
+   "enemy": "Cheetah roof-runner who sprints straight through a line, stabbing with a pair of punch daggers",
+   "wears": "indigo loincloth, wrapped shins, gold earrings",
+   "colours": [
+    "spotted yellow",
+    "indigo silk",
+    "black"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "fences and spies",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Siamese-eared informer who slips behind her mark and strikes with a long hairpin stiletto",
+   "wears": "backless midnight dress, long gloves, thin half-mask",
+   "colours": [
+    "midnight blue",
+    "cream",
+    "silver"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "enemy": "Sleek black panther Prince of Cutpurses, cutting everyone in reach with two curved jeweled daggers",
+   "wears": "open violet silk coat, stolen necklaces, tight trousers",
+   "colours": [
+    "black",
+    "bazaar violet",
+    "emerald"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Snow leopard assassin, the Bazaar Master's favourite, slicing throats with paired razor-edged gold fans",
+   "wears": "white silk wrap gown slit high, gold choker",
+   "colours": [
+    "white",
+    "key gold",
+    "ice blue"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "enemy": "Leopard caravan sword who trades steady cuts with a sabre behind a small brass buckler",
+   "wears": "saffron head wrap, open vest, wide trousers",
+   "colours": [
+    "saffron",
+    "spotted gold",
+    "brown"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "athletic",
+   "enemy": "Tabby-tailed market patrol fighter who parries with a dagger and answers with a curved sword",
+   "wears": "short mail vest, indigo sash, thigh boots",
+   "colours": [
+    "indigo silk",
+    "steel grey",
+    "auburn"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "lean",
+   "enemy": "Long-legged serval duelist for hire who lunges with a slim rapier behind a swirling cloak",
+   "wears": "short rose cloak, open shirt, fitted breeches",
+   "colours": [
+    "rose silk",
+    "ochre",
+    "white"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Famed sword dancer who turns every step into a cut from two broad scimitars",
+   "wears": "gold coin top, violet hip scarf, anklets",
+   "colours": [
+    "bazaar violet",
+    "key gold",
+    "bronze"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "enemy": "White tiger champion duelist of the bazaar, beating all comers with one jeweled sabre",
+   "wears": "indigo silk sash, champion's gold pauldron, trousers",
+   "colours": [
+    "white",
+    "indigo silk",
+    "ruby red"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "athletic",
+   "enemy": "Sun-browned caravan mistress who drives foes back with a long sabre and a cracking whip",
+   "wears": "open saffron coat, leather bustier, slim trousers",
+   "colours": [
+    "saffron",
+    "leather brown",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "lean",
+   "enemy": "Tuft-eared caracal roof watchman who takes slow, careful shots with a long flintlock musket",
+   "wears": "dusty indigo shawl, bare chest, powder belt",
+   "colours": [
+    "indigo silk",
+    "russet",
+    "brass"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Grey-striped caravan lookout who draws a longbow to full stretch and drops leaders from afar",
+   "wears": "sand-coloured hood, wrapped bodice, short skirt",
+   "colours": [
+    "sand",
+    "ash grey",
+    "saffron"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Hairless sphynx poisoner who puffs venom darts from a blowpipe longer than he is tall",
+   "wears": "gold ear cuffs, dart sash, violet loincloth",
+   "colours": [
+    "dusky pink",
+    "bazaar violet",
+    "venom green"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "athletic",
+   "enemy": "Lynx-eared contract killer who punches bolts through armour with a heavy steel winch crossbow",
+   "wears": "black half-veil, laced leather top, bolt garters",
+   "colours": [
+    "black",
+    "silver",
+    "rose silk"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "mature",
+   "enemy": "One-eyed snow leopard master of rooftops, loosing spear-long arrows from a giant horn bow",
+   "wears": "indigo half-cape, gold bracer, silk trousers",
+   "colours": [
+    "pale grey",
+    "indigo silk",
+    "key gold"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "fences and spies",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "voluptuous",
+   "enemy": "Black-market gun dealer who fells one costly target at a time with an ivory-inlaid musket",
+   "wears": "plunging violet silk robe, pearl ropes, stockings",
+   "colours": [
+    "bazaar violet",
+    "ivory",
+    "black"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "enemy": "Tuxedo-furred stall guard who fires a pair of flintlock pistols turn and turn about",
+   "wears": "open rose vest, crossed holsters, dark trousers",
+   "colours": [
+    "black",
+    "white",
+    "rose silk"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Ginger-eared toll guard who snaps off quick bolts from a small one-handed crossbow",
+   "wears": "indigo halter, bolt belt, slit silk skirt",
+   "colours": [
+    "indigo silk",
+    "ginger",
+    "key gold"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Ocelot caravan archer who looses three arrows at a time from a short curved bow",
+   "wears": "saffron scarf, beaded quiver belt, loincloth",
+   "colours": [
+    "saffron",
+    "dark spotted tan",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "fences and spies",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Tortoiseshell-eared jewel fence who snaps off rapid lead shot from a brass-limbed pellet bow",
+   "wears": "bottle-green silk headscarf, coin-sewn bodice, shot pouches",
+   "colours": [
+    "bottle green",
+    "brass",
+    "tortoiseshell brown"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "bara",
+   "enemy": "Dark-maned lion pistol king who empties eight gilded pistols from his chest, one after another",
+   "wears": "eight-holster bandolier, crimson sash, open long coat",
+   "colours": [
+    "crimson",
+    "dark brown",
+    "key gold"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Leopard-tailed smuggler queen who rakes the field with a repeating crossbow in each hand",
+   "wears": "violet corset, open captain's coat, high boots",
+   "colours": [
+    "bazaar violet",
+    "teal",
+    "spotted gold"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "lean",
+   "enemy": "Marbled grey tomcat cutthroat who flings balanced knives from the belts across his bare chest",
+   "wears": "crossed knife belts, violet sash, loose trousers",
+   "colours": [
+    "marbled grey",
+    "bazaar violet",
+    "steel"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "athletic",
+   "enemy": "Stall guard who spins sharpened steel rings off her forearms and throws them edge-on",
+   "wears": "stacked steel rings, rose wrap top, shorts",
+   "colours": [
+    "rose silk",
+    "steel grey",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "bara",
+   "enemy": "Jaguar caravan veteran who hurls short heavy javelins over the rim of a small shield",
+   "wears": "mail collar, javelin quiver, saffron waist wrap",
+   "colours": [
+    "saffron",
+    "jaguar gold",
+    "dark red"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Street juggler who keeps five sickles in the air and sends them flying at foes",
+   "wears": "two-coloured silk bodysuit, bare thighs, bell collar",
+   "colours": [
+    "indigo silk",
+    "saffron",
+    "silver"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "bara",
+   "enemy": "Scarred tiger blade-hurler who throws whole scimitars drawn from a fan-shaped rack on his back",
+   "wears": "scimitar back-rack, gold belt, short violet kilt",
+   "colours": [
+    "tiger orange",
+    "bazaar violet",
+    "steel"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "thick",
+   "enemy": "Gambling-house owner who deals razor-edged gold cards into her enemies by the handful",
+   "wears": "black silk waistcoat, garters, jeweled cuffs",
+   "colours": [
+    "black",
+    "key gold",
+    "scarlet"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "musclegut",
+   "enemy": "Soot-stained tabby bomb-maker who lobs clay powder pots with short hissing fuses",
+   "wears": "scorched leather apron, goggles, saffron trousers",
+   "colours": [
+    "soot black",
+    "saffron",
+    "terracotta"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Perfume-seller who sprays choking poison scent from a cut-glass flask with a silk bulb",
+   "wears": "sheer rose robe, bandeau, bottle-hung girdle",
+   "colours": [
+    "rose silk",
+    "pale green",
+    "crystal white"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "mature",
+   "enemy": "Silver-whiskered tea-seller who pours scalding poisoned tea from a tall copper back-urn",
+   "wears": "copper back-urn, cup belt, open indigo vest",
+   "colours": [
+    "copper",
+    "indigo silk",
+    "silver"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "voluptuous",
+   "enemy": "Spice merchant who throws blinding, burning clouds of pepper and red powder from open bowls",
+   "wears": "spice-dusted saffron wrap, bare midriff, nose chain",
+   "colours": [
+    "saffron",
+    "chilli red",
+    "turmeric yellow"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "mature",
+   "enemy": "White Persian smoke-house master who breathes thick coloured poisons from a gilded water pipe",
+   "wears": "violet brocade robe hanging open, ring-heavy fingers",
+   "colours": [
+    "white",
+    "bazaar violet",
+    "poison green"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Firework mistress who hurls shrieking rockets and bursting star shells from her hip racks",
+   "wears": "star-spangled indigo bodice, rocket belt, singed gloves",
+   "colours": [
+    "indigo silk",
+    "hot pink",
+    "spark gold"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "fences and spies",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Siamese curse-broker who unrolls contracts whose glowing script winds round enemy limbs",
+   "wears": "scroll-hung sash, spectacles, open violet robe",
+   "colours": [
+    "cream",
+    "bazaar violet",
+    "parchment"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Evil-eye charm-seller whose strings of blue glass eyes stare foes into sluggish weakness",
+   "wears": "glass-eye bead top, indigo wrap skirt",
+   "colours": [
+    "cobalt blue",
+    "white",
+    "indigo silk"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "enemy": "Red-furred lute player whose slow glowing notes drag at the legs of all who hear",
+   "wears": "rose silk scarf, bare torso, tasselled trousers",
+   "colours": [
+    "rose silk",
+    "fox red",
+    "honey"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Spiral-eyed hypnotist who swings a gold pendulum until weapons droop in enemy hands",
+   "wears": "black silk sheath dress, gold spiral jewellery",
+   "colours": [
+    "black",
+    "key gold",
+    "amethyst"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "mature",
+   "enemy": "Grey-maned lion Weigher whose enchanted scales pile crushing weight upon his enemies' limbs",
+   "wears": "long saffron stole, bare chest, gold pectoral",
+   "colours": [
+    "saffron",
+    "iron grey",
+    "key gold"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "fences and spies",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "voluptuous",
+   "enemy": "Grand curse-broker who uncorks bottled curses, loosing grasping violet shades that sap all strength",
+   "wears": "low-cut black velvet gown, corked-bottle belt",
+   "colours": [
+    "bazaar violet",
+    "black",
+    "smoked glass green"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "lean",
+   "enemy": "Spotted djinn-lamp mage who pours a spreading wave of blue fire from a brass lamp",
+   "wears": "indigo turban, open vest, pointed slippers",
+   "colours": [
+    "flame blue",
+    "brass",
+    "indigo silk"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Scarf dancer whose whirling silks raise a stinging sandstorm over the whole enemy line",
+   "wears": "saffron scarves, beaded bra, low sheer trousers",
+   "colours": [
+    "saffron",
+    "sand",
+    "coral"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "enemy": "Bengal lantern-seller who floats coloured paper lanterns over his foes and bursts them into flame",
+   "wears": "lantern pole harness, rose sash, short trousers",
+   "colours": [
+    "rose silk",
+    "lantern orange",
+    "jade"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Storm-seller who uncorks bottled thunderclouds that rain lightning on everyone before her",
+   "wears": "slate silk halter, bottle bandolier, wind-blown skirt",
+   "colours": [
+    "storm grey",
+    "lightning white",
+    "bazaar violet"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "bara",
+   "enemy": "Black tiger Lord of Lamps, whose seven chained djinn-lamps pour out one roaring firestorm",
+   "wears": "seven chained lamps, violet loin-drape, gold collar",
+   "colours": [
+    "black",
+    "flame orange",
+    "bazaar violet"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "voluptuous",
+   "enemy": "Jewel sorceress circled by great floating gems that burn the field with crossing coloured beams",
+   "wears": "strategic gem-studded gold lattice, sheer white train",
+   "colours": [
+    "ruby red",
+    "sapphire blue",
+    "key gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "enemy": "Blue-grey lamp guard who dips his scimitar in lampfire and fights with the blade burning",
+   "wears": "one mail shoulder, belt lamp, indigo trousers",
+   "colours": [
+    "blue-grey",
+    "flame blue",
+    "indigo silk"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "athletic",
+   "enemy": "Fire dancer who leaps into the front rank with a burning short sword in each hand",
+   "wears": "red bandeau, gold hip chains, wrapped feet",
+   "colours": [
+    "flame orange",
+    "scarlet",
+    "key gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "bara",
+   "enemy": "Puma glassblower who fights with a glowing greatsword of molten glass drawn from his pipe",
+   "wears": "heavy leather apron, bare back, thick gloves",
+   "colours": [
+    "molten orange",
+    "sea-glass green",
+    "leather brown"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "White-haired wind duelist whose long glaive trails a cutting desert gale with every sweep",
+   "wears": "pale rose silks, single mail sleeve, sandals",
+   "colours": [
+    "rose silk",
+    "white",
+    "pale turquoise"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "enemy": "Clouded leopard champion who holds a captured storm djinn in his crackling lightning halberd",
+   "wears": "gilded greaves, violet war sash, storm-lamp pendant",
+   "colours": [
+    "electric violet",
+    "key gold",
+    "cloud grey"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Desert ice merchant who freezes and shatters her foes with a huge scimitar of clear ice",
+   "wears": "white fur stole, silver bikini, blue veils",
+   "colours": [
+    "ice blue",
+    "white",
+    "silver"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Cream-furred toy-seller whose glowing key wakes knee-high brass soldiers that march out and stab",
+   "wears": "toy-hung shoulder tray, patched saffron vest, short trousers",
+   "colours": [
+    "brass",
+    "saffron",
+    "cream"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Carpet-seller whose flying rugs swoop out to slap, trip and roll up her enemies",
+   "wears": "woven-pattern bustier, tasselled skirt, bangles",
+   "colours": [
+    "madder red",
+    "indigo silk",
+    "cream"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "lean",
+   "enemy": "Black-furred shadow puppeteer whose flat puppets on sticks cast life-sized shadow warriors that fight",
+   "wears": "black silk trousers, puppet belt, chest lantern",
+   "colours": [
+    "black",
+    "lamplight amber",
+    "bazaar violet"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Mirror-seller who calls silvery copies of her enemies out of a tall hand mirror",
+   "wears": "mirror-sequined slip dress, silver circlet",
+   "colours": [
+    "silver",
+    "rose silk",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "musclegut",
+   "enemy": "Fat-cheeked orange djinn-master who commands a towering smoke djinn from his great golden lamp",
+   "wears": "jeweled turban, open indigo robe, wide sash",
+   "colours": [
+    "indigo silk",
+    "marmalade orange",
+    "key gold"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "fences and spies",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "voluptuous",
+   "enemy": "Pawnbroker queen who summons a hundred unredeemed swords to fly and fight around her",
+   "wears": "ticket-hung violet corset, monocle, long bustle",
+   "colours": [
+    "bazaar violet",
+    "steel",
+    "rust red"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "bear",
+   "enemy": "Fluffy brown amulet-seller who throws glowing ward charms round the necks of his allies",
+   "wears": "dozens of amulets, open vest, rose sash",
+   "colours": [
+    "chestnut",
+    "rose silk",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Tambourine dancer whose glowing beat quickens the blades of every fighter beside her",
+   "wears": "jingling saffron bra, layered skirt, ribbons",
+   "colours": [
+    "saffron",
+    "rose silk",
+    "copper"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "enemy": "Cream-furred incense-bearer who swings a gold censer, closing his comrades' wounds with sweet smoke",
+   "wears": "white silk loin-drape, gold shoulder chains",
+   "colours": [
+    "cream",
+    "key gold",
+    "lavender"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Henna artist whose brush paints glowing shield patterns onto her allies' skin and armour",
+   "wears": "glowing henna, wrapped white silk, brush belt",
+   "colours": [
+    "henna red",
+    "white",
+    "key gold"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "fences and spies",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "mature",
+   "enemy": "Sleek golden lion, the Bazaar Master himself, tossing enchanted coins that shield and heal his guards",
+   "wears": "open violet brocade coat, gold key necklace",
+   "colours": [
+    "bazaar violet",
+    "key gold",
+    "tawny"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "First Dancer of the bazaar, whose endless floating veils wrap her fighters in shining shields",
+   "wears": "seven rose veils, jeweled bra, gold tiara",
+   "colours": [
+    "rose silk",
+    "pearl white",
+    "key gold"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "lean",
+   "enemy": "Notch-eared dice-caster whose rolled bone dice mark a foe with green burning numbers",
+   "wears": "dice necklace, ragged indigo vest, sash",
+   "colours": [
+    "bone white",
+    "indigo silk",
+    "witchfire green"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Card-reading fortune-teller whose turned cards set violet flames on the one they name",
+   "wears": "fringed shawl, violet bodice, hoop earrings",
+   "colours": [
+    "bazaar violet",
+    "dark red",
+    "key gold"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Pale hairless candle-seller who melts wax figures so that his enemies burn with them",
+   "wears": "candle-studded shoulder yoke, long black loincloth",
+   "colours": [
+    "wax white",
+    "black",
+    "flame yellow"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "White-eyed seer whose floating crystal ball marks victims with a searing eye of light",
+   "wears": "sheer indigo hooded robe, silver bikini",
+   "colours": [
+    "indigo silk",
+    "crystal white",
+    "silver"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "mature",
+   "enemy": "Blindfolded pale lion astrologer who turns a great brass astrolabe and drops burning stars on foes",
+   "wears": "star-embroidered midnight mantle, bare chest, blindfold",
+   "colours": [
+    "midnight blue",
+    "brass",
+    "star white"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "voluptuous",
+   "enemy": "Black-eared jinx queen who brands foes with burning paw-marks from her great smoking seal staff",
+   "wears": "black silk gown slit high, broken-horseshoe crown",
+   "colours": [
+    "black",
+    "ember red",
+    "bazaar violet"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "lean",
+   "enemy": "Mangy grey rat-catcher who pipes a tide of fat biting rats over his enemies",
+   "wears": "rat-tail belt, frayed saffron vest, cropped trousers",
+   "colours": [
+    "rat grey",
+    "saffron",
+    "dull brown"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "athletic",
+   "enemy": "Street performer whose knife-wielding monkey leaps at faces while she whips out its lead",
+   "wears": "striped silk top, short puffed trousers, fez",
+   "colours": [
+    "scarlet",
+    "rose silk",
+    "monkey brown"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "enemy": "Sand cat venom-dealer who goads a pony-sized black scorpion forward with a long hooked rod",
+   "wears": "chitin bracers, vial sash, indigo waist wrap",
+   "colours": [
+    "glossy black",
+    "indigo silk",
+    "sand"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "thick",
+   "enemy": "Exotic-beast seller who lets a gold-collared crocodile lunge on the end of its chain",
+   "wears": "crocodile-leather bustier, violet hip wrap, gauntlet",
+   "colours": [
+    "swamp green",
+    "bazaar violet",
+    "key gold"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "bara",
+   "enemy": "Bronze-maned lion caravan lord who walks beside his gold-tusked war elephant and directs its charges",
+   "wears": "saffron shoulder drape, elephant goad, gold belt",
+   "colours": [
+    "saffron",
+    "elephant grey",
+    "bronze"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "voluptuous",
+   "enemy": "Serpent mistress of the poison market whose giant white python crushes whoever she points at",
+   "wears": "gold snake-coil bra, emerald silk skirt",
+   "colours": [
+    "emerald",
+    "white",
+    "key gold"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "musclegut",
+   "enemy": "Oiled bicolour bathhouse wrestler who slams foes bare-handed, then breathes deep to mend his bruises",
+   "wears": "short striped bath wrap, leather wrist straps",
+   "colours": [
+    "white",
+    "orange",
+    "bath blue"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Barefoot street acrobat who cartwheels into the line and strikes with quick, whipping kicks",
+   "wears": "rose crop top, tight silk shorts, ankle ribbons",
+   "colours": [
+    "rose silk",
+    "saffron",
+    "black"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "bazaar knives",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "lean",
+   "enemy": "Scarred lynx pit fighter who batters faces with rapid wrapped fists and shakes off wounds",
+   "wears": "bloodless white hand wraps, torn indigo trousers",
+   "colours": [
+    "silver-brown",
+    "indigo silk",
+    "white"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "poisoners and charm-sellers",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Bathhouse healer who numbs limbs with glowing fingertip jabs and presses her own hurts closed",
+   "wears": "knotted white bath silk, jade beads, hairpins",
+   "colours": [
+    "white",
+    "jade",
+    "peach"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "poisoners and charm-sellers",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "bara",
+   "enemy": "Grizzled golden tiger bonesetter who snaps blades and joints bare-handed, then sets himself right again",
+   "wears": "heavy amber beads, wide violet sash, loose trousers",
+   "colours": [
+    "tiger gold",
+    "bazaar violet",
+    "amber"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "bazaar knives",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "athletic",
+   "enemy": "Cheetah-tailed claw fighter who rakes foes in a blur of gold-lacquered nails, licking her wounds closed",
+   "wears": "backless crimson silk halter, high-slit loin-drape, gold armlets",
+   "colours": [
+    "crimson",
+    "spotted yellow",
+    "key gold"
+   ]
+  }
+ ],
+ "read": true
+}

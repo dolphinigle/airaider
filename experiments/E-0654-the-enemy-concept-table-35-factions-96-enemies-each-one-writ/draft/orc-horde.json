@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Rogue",
+   "Huge, loud orcs win by weight, not by quick hidden knives"
+  ],
+  "Ranged": [
+   "Alchemist",
+   "No brewers here; raiders and takers trust iron, powder and nets"
+  ],
+  "Magic": [
+   "Single Target Wizard",
+   "Their magic drives or breaks crowds; no scholar aims careful bolts"
+  ],
+  "Spirit": [
+   "Paladin",
+   "No holy orders; drummers and shamans already lift the line"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Front-rank raider who blocks with a looted oak door and stabs with a short spear",
+   "wears": "red loincloth, iron shoulder plate, hide straps",
+   "colours": [
+    "horde red",
+    "oak brown",
+    "black iron"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "cage-takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Cage-wagon guard who holds attackers off with a barred cage door and an iron goad",
+   "wears": "raw hide chest wrap, iron-plated skirt, key belt",
+   "colours": [
+    "raw hide",
+    "black iron",
+    "rust orange"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "mature",
+   "enemy": "Grey-bearded guard of the Warchief's tent who traps weapons between two hooked iron shields",
+   "wears": "black iron half-plate, wolf-fur mantle, red kilt",
+   "colours": [
+    "black iron",
+    "ash grey",
+    "horde red"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "Sapper who covers the diggers and rams foes with a spiked siege screen of hide",
+   "wears": "iron cap, leather chest band, dusty hide breeches",
+   "colours": [
+    "raw hide",
+    "clay brown",
+    "black iron"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Giant breach-holder who shoves whole ranks back behind a spiked portcullis torn from a castle",
+   "wears": "plates hammered from castle gates, gate-chain belt, red sash",
+   "colours": [
+    "black iron",
+    "horde red",
+    "old bronze"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "voluptuous",
+   "enemy": "Captain of the Warchief's bodyguard, immovable behind a tusk-rimmed round shield and flanged mace",
+   "wears": "fitted black breastplate, red cape, bare thighs",
+   "colours": [
+    "horde red",
+    "bone",
+    "black iron"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "Big-bellied bruiser who brings a black iron maul down in slow, bone-breaking swings",
+   "wears": "wide iron belly plate, hide loincloth",
+   "colours": [
+    "dark orc green",
+    "black iron",
+    "raw hide"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Tunnel sapper who splits armour open with an enormous two-handed iron pick",
+   "wears": "red chest wrap, tool belt, short hide apron",
+   "colours": [
+    "horde red",
+    "chalk white",
+    "raw hide"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "cage-takers",
+   "sex": "man",
+   "people": "orc",
+   "body": "bear",
+   "enemy": "Hairy chain-hauler who whirls the prisoners' great iron ball on its anchor chain",
+   "wears": "crossed chains, black leather kilt, iron bracers",
+   "colours": [
+    "black iron",
+    "rust orange",
+    "olive green"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "Warband headswoman who finishes the wounded with one stroke of a broad, square-tipped execution sword",
+   "wears": "black half-hood, black leather bodice, red loincloth",
+   "colours": [
+    "black",
+    "horde red",
+    "steel grey"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Famous gate-breaker who swings a whole iron-capped battering ram alone like a club",
+   "wears": "thick rope harness, red loincloth, iron collar",
+   "colours": [
+    "dark orc green",
+    "timber brown",
+    "horde red"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "cage-takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Towering mistress of the cage train who swings an iron cage on a chain as a flail",
+   "wears": "iron-boned hide corset, slit red skirt, keys",
+   "colours": [
+    "black iron",
+    "horde red",
+    "brass"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Warband axe-man who fights steadily with a bearded axe and red-tusked round shield",
+   "wears": "hide straps, red loincloth, one iron pauldron",
+   "colours": [
+    "horde red",
+    "dark orc green",
+    "black iron"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "cage-takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Column guard who herds captives and jabs attackers with a forked goad and spiked buckler",
+   "wears": "hide halter, red hip cloth, iron shin guards",
+   "colours": [
+    "raw hide",
+    "horde red",
+    "moss green"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "lean",
+   "enemy": "Scarred warband captain who cuts, hooks and trips with a long black halberd",
+   "wears": "open iron-scaled vest, red sash, hide trousers",
+   "colours": [
+    "black iron",
+    "horde red",
+    "grey green"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "cage-takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "slender",
+   "enemy": "Notorious catcher who clamps necks with a spring-jawed man-catcher pole, then draws a cleaver",
+   "wears": "tight black leathers, bare midriff, red scarf",
+   "colours": [
+    "black",
+    "horde red",
+    "pale green"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "The Warchief himself, cutting down champions with a double-bitted greataxe at the horde's head",
+   "wears": "tusk-crowned helm, red fur cloak, iron plates",
+   "colours": [
+    "horde red",
+    "black iron",
+    "bone"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Rival chieftain who fights for the throne with a broad sabre and a hooked axe",
+   "wears": "bone-plated bodice, long red loincloth, gold rings",
+   "colours": [
+    "bone",
+    "horde red",
+    "gold"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Howling, scar-chested raider who charges ahead of the line chopping with two hatchets",
+   "wears": "torn red loincloth, red tusk paint",
+   "colours": [
+    "dark orc green",
+    "horde red",
+    "bone"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "Paint-streaked raider who hurls herself into spears behind a long two-handed axe",
+   "wears": "leather chest straps, tiny hide loincloth",
+   "colours": [
+    "bright green",
+    "horde red",
+    "raw hide"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "cage-takers",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "The takers' cage fighter, loosed on enemies to flail them with broken wrist chains",
+   "wears": "iron collar, broken shackles, ragged black loincloth",
+   "colours": [
+    "black iron",
+    "olive green",
+    "raw hide"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "slender",
+   "enemy": "Death-sworn raider painted as a skeleton who batters foes with paired spiked maces",
+   "wears": "white bone paint, black chest wrap, black loincloth",
+   "colours": [
+    "bone white",
+    "black",
+    "dark orc green"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "Unkillable champion bristling with snapped arrows who hacks with a saw-toothed greatsword",
+   "wears": "hide loincloth, arrow shafts, spiked belt",
+   "colours": [
+    "dark orc green",
+    "blood red",
+    "raw hide"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Legendary first-over-the-wall raider who leaps in tearing with two huge iron scaling hooks",
+   "wears": "coiled rope harness, red chest band, red loincloth",
+   "colours": [
+    "horde red",
+    "rope tan",
+    "black iron"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "Patient raider who cranks a heavy windlass crossbow and shoots through shields from behind",
+   "wears": "iron cap, hide vest, thick leather kilt",
+   "colours": [
+    "black iron",
+    "raw hide",
+    "moss green"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "Broad-shouldered archer who looses heavy arrows from a horn bow taller than herself",
+   "wears": "one-shouldered hide top, archer's bracer, red loincloth",
+   "colours": [
+    "bone",
+    "raw hide",
+    "horde red"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "cage-takers",
+   "sex": "man",
+   "people": "orc",
+   "body": "lean",
+   "enemy": "Runaway-hunter who shoots barbed harpoons on a chain and reels his target in",
+   "wears": "wide hide hat, chain bandolier, leather trousers",
+   "colours": [
+    "dusty brown",
+    "black iron",
+    "grey green"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "cage-takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "slender",
+   "enemy": "Silent taker who drops prized captives from afar with a man-long bone blowpipe",
+   "wears": "dart-filled bandolier, black chest wrap, hide skirt",
+   "colours": [
+    "bone",
+    "black",
+    "olive green"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Famous tower-clearer who alone can bend the iron bow that shoots whole spears",
+   "wears": "iron arm guards, red hood, hide loincloth",
+   "colours": [
+    "black iron",
+    "horde red",
+    "dark orc green"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "voluptuous",
+   "enemy": "One-eyed killer of generals who fires a huge long-barrelled flintlock from the ridge",
+   "wears": "stolen officer's red coat, bone corset, eyepatch",
+   "colours": [
+    "horde red",
+    "tarnished gold",
+    "bone"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "lean",
+   "enemy": "Quick-handed raider who keeps black-feathered arrows flying from a short horn bow",
+   "wears": "hip quivers, red headband, hide loincloth",
+   "colours": [
+    "dark orc green",
+    "horde red",
+    "black"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "cage-takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Wagon outrunner who shoots fleeing legs with a pair of small hand crossbows",
+   "wears": "laced hide bodice, bolt belts, thigh boots",
+   "colours": [
+    "raw hide",
+    "black iron",
+    "brick red"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Swaggering plunderer who empties one looted flintlock pistol after another at close range",
+   "wears": "open looted waistcoat, pistol belts, black breeches",
+   "colours": [
+    "wine red",
+    "brass",
+    "black"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "Deadly slinger who whips iron shot into faces without ever breaking her stride",
+   "wears": "red cloth halter, shot pouches, short hide skirt",
+   "colours": [
+    "horde red",
+    "iron grey",
+    "raw hide"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "cage-takers",
+   "sex": "man",
+   "people": "orc",
+   "body": "bear",
+   "enemy": "Dreaded road-master who sweeps the roads with a great lever-worked repeating crossbow",
+   "wears": "black iron breastplate, bear-fur collar, key chains",
+   "colours": [
+    "black iron",
+    "dark brown",
+    "brass"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "slender",
+   "enemy": "Infamous village-burner who looses three arrows at once from a blood-red recurve bow",
+   "wears": "red silk wraps, bone armlets, gold hoops",
+   "colours": [
+    "blood red",
+    "bone",
+    "gold"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Front-line raider who hurls short iron axes from a chest rack, then wades in",
+   "wears": "axe-hung chest harness, red loincloth",
+   "colours": [
+    "black iron",
+    "horde red",
+    "dark orc green"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "cage-takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Sturdy taker who whirls iron-balled bolas and tangles runners at the knees",
+   "wears": "hide bandeau, bola belt, iron-studded kilt",
+   "colours": [
+    "raw hide",
+    "iron grey",
+    "olive green"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "Soot-black sapper who lobs fizzing iron powder balls into packed ranks",
+   "wears": "scorched leather apron, fuse cords, iron gorget",
+   "colours": [
+    "soot black",
+    "ember orange",
+    "scorched brown"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Renowned spear-woman who skewers shieldmen with heavy bone-tipped javelins from ten paces",
+   "wears": "bone breast guard, red loincloth, javelin quiver",
+   "colours": [
+    "bone",
+    "horde red",
+    "forest green"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "bear",
+   "enemy": "Enormous wall-wrecker who hurls castle stones from an iron basket on his back",
+   "wears": "iron basket harness, hide kilt, stone-dust paint",
+   "colours": [
+    "stone grey",
+    "raw hide",
+    "dark orc green"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "cage-takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Feared collar-queen who sends sharpened iron collars spinning through a whole line",
+   "wears": "collar-stacked arms, black leather bodice, red skirt",
+   "colours": [
+    "polished iron",
+    "black",
+    "horde red"
+   ]
+  },
+  {
+   "id": "artillerist-normal-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Raider gunner who fires grapeshot from a stubby iron hand cannon on his shoulder",
+   "wears": "padded shoulder hide, powder horn, red loincloth",
+   "colours": [
+    "black iron",
+    "horde red",
+    "smoke grey"
+   ]
+  },
+  {
+   "id": "artillerist-normal-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Scrap-gatherer who sprays nails and broken links from a giant wide-mouthed blunderbuss",
+   "wears": "scrap-iron bodice, hide shorts, nail pouches",
+   "colours": [
+    "rust orange",
+    "raw hide",
+    "moss green"
+   ]
+  },
+  {
+   "id": "artillerist-elite-a",
+   "member": "cage-takers",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "Mass-catcher who fires wide weighted chain nets from a squat mortar on his belly",
+   "wears": "leather belly harness, iron skullcap, net-draped kilt",
+   "colours": [
+    "black iron",
+    "rope tan",
+    "dark orc green"
+   ]
+  },
+  {
+   "id": "artillerist-elite-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "slender",
+   "enemy": "Singed sapper who looses a screaming rack of fire rockets from a wooden frame",
+   "wears": "singed red wrap, leather gauntlets, short breeches",
+   "colours": [
+    "fire orange",
+    "horde red",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "artillerist-boss-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Colossal wall-taker who fires a captured bronze castle cannon from under one arm",
+   "wears": "cannon chain harness, iron pauldron, red loincloth",
+   "colours": [
+    "bronze",
+    "horde red",
+    "black iron"
+   ]
+  },
+  {
+   "id": "artillerist-boss-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "The horde's siege mistress, loosing a fan of spears from a harness-borne ballista",
+   "wears": "iron-ribbed harness, red chest wrap, hide kilt",
+   "colours": [
+    "timber brown",
+    "black iron",
+    "horde red"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "cage-takers",
+   "sex": "man",
+   "people": "orc",
+   "body": "lean",
+   "enemy": "Chain-rattler whose rune-cut shackles send ghostly irons to drag at enemy ankles",
+   "wears": "draped rune chains, long black loincloth",
+   "colours": [
+    "black iron",
+    "ghost blue",
+    "grey green"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "cage-takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Bell-woman of the captive column whose cursed iron bell turns limbs to lead",
+   "wears": "hide halter, bell-hung hip belt, red veil",
+   "colours": [
+    "dull iron",
+    "horde red",
+    "raw hide"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Trophy-breaker who snaps captured swords by hand, breaking the strength of enemy arms",
+   "wears": "broken-blade necklace, red war kilt, iron gloves",
+   "colours": [
+    "steel grey",
+    "horde red",
+    "dark orc green"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "cage-takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "slender",
+   "enemy": "Key-witch who turns a glowing iron key in the air and locks enemy joints",
+   "wears": "keyhole-cut black dress, iron key crown",
+   "colours": [
+    "black",
+    "pale violet",
+    "brass"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "cage-takers",
+   "sex": "man",
+   "people": "orc",
+   "body": "mature",
+   "enemy": "Lord of the captive markets who squeezes an enchanted collar and chokes everyone's strength",
+   "wears": "open red robe, iron rings, black loincloth",
+   "colours": [
+    "horde red",
+    "black iron",
+    "silver grey"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "blood-shamans and war-drummers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "voluptuous",
+   "enemy": "Shaman matriarch who binds whole squads with crawling cords of living blood",
+   "wears": "red cord wraps, bone headdress, long loincloth",
+   "colours": [
+    "blood red",
+    "bone",
+    "deep green"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "blood-shamans and war-drummers",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Kettle-drummer whose pounding on a belly-slung iron drum sends shockwaves through every rank",
+   "wears": "drum harness, red loincloth, bone armbands",
+   "colours": [
+    "horde red",
+    "black iron",
+    "raw hide"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "Rune-sapper who strikes the ground with a glowing pick and bursts stone spikes everywhere",
+   "wears": "dusty chest wrap, knee plates, hide loincloth",
+   "colours": [
+    "stone grey",
+    "amber",
+    "raw hide"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Village-burner who swings a chained brazier and rolls waves of fire over everyone",
+   "wears": "scorched iron mask, ash paint, charred kilt",
+   "colours": [
+    "flame orange",
+    "ash grey",
+    "black iron"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "cage-takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Storm-taker who lashes long iron chains while lightning leaps between everyone they pass",
+   "wears": "copper-studded bodice, chain skirt, leather gloves",
+   "colours": [
+    "storm blue",
+    "copper",
+    "black iron"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "blood-shamans and war-drummers",
+   "sex": "man",
+   "people": "orc",
+   "body": "mature",
+   "enemy": "High blood-shaman who lifts a skull bowl and calls down boiling red rain",
+   "wears": "bone mantle, long red loincloth, ritual scars",
+   "colours": [
+    "blood red",
+    "bone",
+    "black"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "The horde's great horn-blower whose giant bone horn blasts armies flat with howling wind",
+   "wears": "iron-plated corset, red pelt, throat rings",
+   "colours": [
+    "bone",
+    "horde red",
+    "dust yellow"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Raider with a rime-crusted cleaver plundered from a frozen barrow, freezing what he cuts",
+   "wears": "white fur shoulder, frosted straps, hide loincloth",
+   "colours": [
+    "ice blue",
+    "white",
+    "dark orc green"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "Storm-marked axe-woman whose crackling black axe throws sparks with every chop",
+   "wears": "red chest wrap, copper bracers, iron-plated belt",
+   "colours": [
+    "spark yellow",
+    "black iron",
+    "horde red"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "blood-shamans and war-drummers",
+   "sex": "man",
+   "people": "orc",
+   "body": "lean",
+   "enemy": "Blood-shaman who draws a long hardened blade from his cut palm and duels",
+   "wears": "red scar tattoos, black sash, thin loincloth",
+   "colours": [
+    "blood red",
+    "black",
+    "pale green"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Deep-tunnel sapper whose stone-grown greatsword regrows its jagged edge after every blow",
+   "wears": "rock-crusted pauldrons, clay paint, hide wrap",
+   "colours": [
+    "slate grey",
+    "clay red",
+    "moss green"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "The horde's master smith, fighting with a white-hot greatsword from a furnace scabbard",
+   "wears": "furnace backpack, leather apron, iron gauntlets",
+   "colours": [
+    "molten orange",
+    "black iron",
+    "scorched brown"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "cage-takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "slender",
+   "enemy": "Terror of the captive roads who dances with a segmented chain-sword of burning links",
+   "wears": "black iron bikini plates, red trailing sash",
+   "colours": [
+    "ember red",
+    "black iron",
+    "gold"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "cage-takers",
+   "sex": "man",
+   "people": "orc",
+   "body": "bear",
+   "enemy": "Ghost-trapper who opens a small iron cage and sends caged wraiths at enemies",
+   "wears": "cage-hung hide cloak, black loincloth",
+   "colours": [
+    "ghost green",
+    "black iron",
+    "raw hide"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Last of her band, clashing her dead comrades' helmets together to call their ghosts",
+   "wears": "helmet-hung belt, red mourning paint, chest straps",
+   "colours": [
+    "smoke red",
+    "dented iron",
+    "dark orc green"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "blood-shamans and war-drummers",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Ink-shaman whose beast tattoos peel off his skin and pounce as living black ink",
+   "wears": "full-body beast tattoos, bone-pinned loincloth",
+   "colours": [
+    "ink black",
+    "bright green",
+    "bone"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "cage-takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "voluptuous",
+   "enemy": "Cage-maker who wakes empty cages to scuttle on iron legs and snap shut",
+   "wears": "riveted leather bodice, smith's gloves, slit skirt",
+   "colours": [
+    "black iron",
+    "ember orange",
+    "raw hide"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "mature",
+   "enemy": "Old deposed Warchief whose skull-topped standard raises the ghost horde he once led",
+   "wears": "tattered red cloak, cracked crown, ancient plates",
+   "colours": [
+    "faded red",
+    "bone",
+    "ghost white"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "blood-shamans and war-drummers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Boar-mother shaman who pours out a cauldron and raises a giant boar of blood",
+   "wears": "boar-skull headdress, bone bra, red hip cloth",
+   "colours": [
+    "blood red",
+    "bone",
+    "dark orc green"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "blood-shamans and war-drummers",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "Marching drummer whose slow beat on a wooden barrel drum hardens raiders' skin",
+   "wears": "drum strap, hide loincloth, red belly paint",
+   "colours": [
+    "timber brown",
+    "horde red",
+    "olive green"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "War-painter who daubs glowing red tusk marks that shield raiders from blades",
+   "wears": "paint-smeared hide halter, pot belt, loincloth",
+   "colours": [
+    "horde red",
+    "raw hide",
+    "bright green"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Warband standard-bearer whose glowing tusk banner wards allies and doubles as a spear",
+   "wears": "polished iron pauldrons, red cape, leather kilt",
+   "colours": [
+    "horde red",
+    "polished iron",
+    "bone"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "blood-shamans and war-drummers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "slender",
+   "enemy": "Dancing drummer who closes allies' wounds with quick rhythms on two small hip drums",
+   "wears": "red fringe skirt, bone-bead halter, ankle rattles",
+   "colours": [
+    "horde red",
+    "bone",
+    "leaf green"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "blood-shamans and war-drummers",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Master of the war-drums whose thighbone mallets make a giant copper kettle drive armies",
+   "wears": "copper-plated harness, horned iron helm, red loincloth",
+   "colours": [
+    "copper",
+    "horde red",
+    "black iron"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "voluptuous",
+   "enemy": "The Warchief's wife, sending floating rune-cut iron plates to guard every raider near her",
+   "wears": "tusk tiara, black iron bodice, red gown",
+   "colours": [
+    "black iron",
+    "horde red",
+    "rune gold"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "blood-shamans and war-drummers",
+   "sex": "man",
+   "people": "orc",
+   "body": "lean",
+   "enemy": "Wiry, hard-faced blood-shaman who flings red handprints that stick to enemies and burn",
+   "wears": "red-dipped arms, bone necklace, hide loincloth",
+   "colours": [
+    "blood red",
+    "raw hide",
+    "grey green"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "cage-takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "Brand-woman whose glowing iron stamps burning marks through the air onto distant foes",
+   "wears": "leather apron over chest wrap, heavy gloves",
+   "colours": [
+    "ember orange",
+    "dark leather",
+    "olive green"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "cage-takers",
+   "sex": "man",
+   "people": "orc",
+   "body": "mature",
+   "enemy": "Cold-eyed captive appraiser whose chalked price marks flare and burn on living bodies",
+   "wears": "looted fur-trimmed vest, tally cords, black kilt",
+   "colours": [
+    "chalk white",
+    "black",
+    "plum"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "blood-shamans and war-drummers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "slender",
+   "enemy": "Scar-shaman who scratches her own skin with a bone knife and opens enemies' wounds",
+   "wears": "patterned scars, narrow black wraps, bone pins",
+   "colours": [
+    "pale green",
+    "black",
+    "blood red"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Burn-scarred raider who walked out of a pyre and curses foes with thrown embers",
+   "wears": "ash body paint, charred red loincloth, cinders",
+   "colours": [
+    "ash white",
+    "ember red",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "blood-shamans and war-drummers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Eldest daughter of the shaman tents who hangs a burning blood-moon rune over the doomed",
+   "wears": "tusked half-mask, crescent bodice, sheer red skirt",
+   "colours": [
+    "moon red",
+    "bone",
+    "midnight black"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "bear",
+   "enemy": "Boar-handler who looses an iron-tusked war boar and follows it with a hog spear",
+   "wears": "boar-hide shoulders, red loincloth, chain leash",
+   "colours": [
+    "bristle brown",
+    "horde red",
+    "black iron"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "cage-takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "slender",
+   "enemy": "Runaway-tracker whose man-long monitor lizard scents, chases and bites whoever she points at",
+   "wears": "lizard-skin bandeau, hide skirt, long gloves",
+   "colours": [
+    "sand yellow",
+    "raw hide",
+    "forest green"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "cage-takers",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Beast-cager who unmuzzles a scarred cave bear and steers it with a hooked pole",
+   "wears": "clawed leather harness, iron arm guard, kilt",
+   "colours": [
+    "dark brown",
+    "black iron",
+    "dark orc green"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "athletic",
+   "enemy": "Battlefield scavenger whose two great vultures tear at whatever she marks with red cloth",
+   "wears": "black feather mantle, bone bodice, falconer's glove",
+   "colours": [
+    "black",
+    "bone",
+    "horde red"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Lord of the war herds whose towering black bull gores ranks with iron-capped horns",
+   "wears": "bull-hide cape, iron nose ring, red loincloth",
+   "colours": [
+    "black",
+    "horde red",
+    "black iron"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "cage-takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "voluptuous",
+   "enemy": "Famed beast-seller who fights beside her own sabre-toothed tigress with a long iron goad",
+   "wears": "striped pelt bra, pelt skirt, gold armlets",
+   "colours": [
+    "tawny orange",
+    "black",
+    "gold"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Camp wrestler who slams armoured men down bare-handed and shakes off every bruise",
+   "wears": "red wrestling loincloth, wide hide belt",
+   "colours": [
+    "horde red",
+    "raw hide",
+    "bright green"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Campfire prizefighter who throws rapid punches from red-wrapped fists and breathes away pain",
+   "wears": "red hand wraps, chest band, short breeches",
+   "colours": [
+    "horde red",
+    "olive green",
+    "bone"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "cage-takers",
+   "sex": "man",
+   "people": "orc",
+   "body": "lean",
+   "enemy": "Bare-handed snatcher who slips behind guards and squeezes them senseless without a mark",
+   "wears": "black half-mask, forearm wraps, fitted trousers",
+   "colours": [
+    "black",
+    "grey green",
+    "raw hide"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "warband raiders",
+   "sex": "woman",
+   "people": "orc",
+   "body": "slender",
+   "enemy": "Long-legged warband kicker who shatters shields with spinning kicks from hardened bare shins",
+   "wears": "bone-beaded halter, slit red loincloth, anklets",
+   "colours": [
+    "jade green",
+    "horde red",
+    "bone"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "warband raiders",
+   "sex": "man",
+   "people": "orc",
+   "body": "mature",
+   "enemy": "Grey-braided pit legend who shatters blades on iron-hard bare forearms and breathes his wounds shut",
+   "wears": "string of broken tusks, long raw hide loincloth, bare scarred chest",
+   "colours": [
+    "raw hide",
+    "ash grey",
+    "dark orc green"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "cage-takers",
+   "sex": "woman",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Unbeaten owner of the fighting cage who fells challengers with lightning-fast open palms",
+   "wears": "black leather bandeau, key necklace, gold-trimmed loincloth",
+   "colours": [
+    "black",
+    "gold",
+    "emerald green"
+   ]
+  }
+ ],
+ "read": true
+}

@@ -55,16 +55,17 @@ def check():
         if os.path.exists(f'{HERE}/table/{k}.json'): t = TAB(k); print(k, {f: (min(v), round(sum(v) / len(v), 1), max(v)) for f in F for v in [[n(x[f]) for x in t]]}); print('  look at', [(x['id'], m.group(0)) for x in t for f in F for m in [re.search(r'\b(feet|foot|fingers?|eyebrows?|brows?|camera|smil\w+|grin\w*|dogs?|hounds?|rid(es|ing))\b', x[f], re.I)] if m])
     K = TAB('concept'); print([collections.Counter(x[k] for x in K) for k in ('rank', 'archetype', 'sex', 'body')])
 RACE = {t['name']: t['faction'] for t in DATA}
+def race(x): p = x.get('people', ''); return RACE[x['faction']] or ({f'{k.capitalize()} human': k + 'er' for k in ('western', 'eastern', 'northern', 'southern')}.get(p) or (p if p in ('elf', 'orc', 'wolfkin', 'catfolk', 'dragonkin') else None))   # E-0654's table says each one's people
 def person(x):
     """the race words of the merc prompts, for the nine factions of one people; the others are told by their look"""
-    r, m = RACE[x['faction']], M(); r = {k + 'er': k.capitalize() + ' human' for k in ('western', 'eastern', 'northern', 'southern')}.get(r, 'catkin' if r == 'catfolk' else r); a = lambda w: ('an ' if w[0] in 'aeiou' else 'a ') + w
+    r, m = race(x), M(); r = {k + 'er': k.capitalize() + ' human' for k in ('western', 'eastern', 'northern', 'southern')}.get(r, 'catkin' if r == 'catfolk' else r); a = lambda w: ('an ' if w[0] in 'aeiou' else 'a ') + w
     return '' if x['sex'] == 'monster' or not r else f"{a(r)} man, {m.KINW[r]}: " if x['sex'] == 'man' and r in m.KINW else f"{a(r)} {x['sex']}, {m.LOOKS[r]}; " if r in m.LOOKS else f"{a(r)} {x['sex']}; "
 cap = lambda s: s[0].upper() + s[1:]; low = lambda s: s[0].lower() + s[1:]
 def splashes():
     L = {x['id']: x for x in TAB('splash')}; D = {}; d = lambda s: dot(s)
     for x in TAB('concept'):
-        l = L[x['id']]; mo = x['sex'] == 'monster'; he = {'man': 'He', 'woman': 'She', 'monster': 'It'}[x['sex']]; who = x['who'].strip().rstrip('.'); who = who[0].lower() + who[1:]; pose = l['pose'].strip(); r = RACE[x['faction']]
-        body = '' if mo else '; ' + M(x['sex']).BODY[x['body']]; look = x['look'].strip().rstrip('.')
+        l = L[x['id']]; mo = x['sex'] == 'monster'; he = {'man': 'He', 'woman': 'She', 'monster': 'It'}[x['sex']]; who = x['who'].strip().rstrip('.'); who = who[0].lower() + who[1:]; pose = l['pose'].strip(); r = race(x)
+        body = '' if mo or not x['body'] else '; ' + M(x['sex']).BODY[x['body']]; look = x['look'].strip().rstrip('.')
         p = f"A square 1024 × 1024 PNG: an anime game splash{', kemono' if x['sex'] == 'man' and r in M().KINW else ''} of an enemy, a full painted scene to every edge, with the whole figure from {'end to end' if mo else 'head to feet'}. The danger is plain at a glance; the enemy is alone in the picture. {'A monster' if mo else 'An attractive foe'}: {who}. {'' if mo else cap(person(x) or 'a ' + x['sex'] + ', ')}{cap(look) if mo else low(look)}{body}."
         p += M().P.SCALES if x['sex'] == 'man' and r == 'dragonkin' else ''
         p += '' if mo else f" {he} is a grown adult with a mature adult face and adult proportions."
@@ -85,10 +86,10 @@ def template():
     d.rectangle((0, 501, 1279, 506), fill='#00ffff'); o.save(W + '/in/template.png'); return m.size
 def text(x, k, words=False):
     """words: no splash; the concept row says what the enemy looks like (normal and elite foes have no splash in play)"""
-    mo = k['sex'] == 'monster'; r = RACE[k['faction']]; g = GRIP[x['grip']]; st = S.STYLE['proportions'] if not mo else 'Super-deformed anime miniatures. Keep the anatomy of the creature in the splash.'
+    mo = k['sex'] == 'monster'; r = race(k); g = GRIP[x['grip']]; st = S.STYLE['proportions'] if not mo else 'Super-deformed anime miniatures. Keep the anatomy of the creature in the splash.'
     skin = {'wolfkin': 'fur', 'catkin': 'fur', 'catfolk': 'fur', 'dragonkin': 'scales'}.get(r) if k['sex'] == 'man' else None; under = f' His whole body is covered in {skin}: where the clothes are torn, the same {skin} as on his arms {"shows" if skin == "fur" else "show"}.' if skin else ''
     torn = f" {'Broken' if mo else 'Torn'}, plain to see: {x['torn'].strip().rstrip('.')}.{under}" if x['torn'].strip() else ''
-    he = {'man': 'He', 'woman': 'She', 'monster': 'It'}[k['sex']]; c = lambda f: k[f].strip().rstrip('.'); full = (c('look') if mo else 'an attractive adult ' + re.sub(r'^an? ', '', person(k) or k['sex'] + ', ') + low(c('look')) + '; ' + M(k['sex']).BODY[k['body']]) + (f". {he} wears {low(c('clothes'))}" if k['clothes'] else '') + f". Weapon: {c('weapon')}. Usual expression: {c('expression')}"
+    he = {'man': 'He', 'woman': 'She', 'monster': 'It'}[k['sex']]; c = lambda f: k[f].strip().rstrip('.'); full = (c('look') if mo else 'an attractive adult ' + re.sub(r'^an? ', '', person(k) or k['sex'] + ', ') + low(c('look')) + ('; ' + M(k['sex']).BODY[k['body']] if k['body'] else '')) + (f". {he} wears {low(c('clothes'))}" if k['clothes'] else '') + f". Weapon: {c('weapon')}. Usual expression: {c('expression')}"
     return f'''Draw a 2D RPG sprite sheet, 1280 × 1008 pixels (80:63): seven full-body pictures of one enemy in a side-view battle. {'The attached picture' if words else 'Input 1'} is the layout: keep its thin cyan lines and cells exactly, and put the enemy, at the same scale in every picture, in place of the placeholder figures.{'' if words else ' Input 2 is the splash of the enemy: take the face, build, colours, clothes and gear from it and leave its scenery out.'}
 {st} {S.STYLE['rendering']}
 The enemy: {full if words else ('' if mo else 'adult ') + x['who'].strip().rstrip('.')}.

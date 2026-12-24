@@ -1,0 +1,43 @@
+---
+id: E-0654
+title: The enemy concept table: 35 factions, 96 enemies each, one writer a faction
+date: 2026-12-24
+status: done
+type: lab
+question: Can one writer a faction make a whole faction of enemies that makes sense, 35 times over?
+verdict: Yes. 3,360 enemies; one writer a faction makes sense and seldom repeats, but only a reading across factions finds the 10% that two factions share.
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+The designer (D-1103 point 2276): write the enemy concepts faction by faction, "while ensuring that they MAKE SENSE. variety is less important here but still good to have. like mercs do them with one writer so they can vary among the rows"; then "do checks after first 50, 200, etc. once done pilot 20 then show me".
+
+## Setup
+
+`faction.py` (its docstring has the commands), briefs `concept.md`, `fields.md`, `reader.md`; rules: `docs/design/unit-art.md` section 13. For each faction:
+
+1. **Draft** (Opus medium, one call): the writer sees the whole faction and leaves out one role a class with a reason, then plans all 96 (16 roles × 3 ranks × 2 versions) in a line each -> `draft/`.
+2. **Read** (Opus low): what makes no sense, what comes twice, an elite that is the normal one better equipped. The writer mends those lines.
+3. **Fill** (Opus medium, two calls of 48, each seeing the whole draft) -> `table/`.
+4. **Read and mend** the full rows the same way.
+
+Then once over all: `across` (20 calls, one a role) finds the same enemy under two flags, `mendacross` has the faction's writer replace the weaker, and every faction is read and mended once more. Code rolls nothing; it checks fields, words and standing rules.
+
+**One new field, `people`** (Claude's): what a man or woman is (Western human, elf, goblin, vampire ...), so the picture prompt can use the mercs' own race words.
+
+## Result
+
+- **`table/<faction>.json`: 3,360 enemies, 35 × 96.** 1,425 men, 1,449 women, 486 monsters. No rule breaks left. Who, look, clothes and weapon average 14, 21, 17 and 7 words.
+- **Checks at 48, 192, 576, 1,344 and 3,264 rows.** What they changed in the briefs, in order: smiles at most four a faction; weapons without the scenery they rest on; Skeletons had 17 living necromancers, so the four "dead or made" factions now hold two to four living masters; nobody lacks a limb; small folk are plainly grown and never the seductive ones, none among the Ensorcelled thralls; blood magic without wounds (such pictures were refused before, E-0206); body words by sex.
+- **The same enemy in two factions: 332 of 3,360 (10%)**, replaced (a dead wigged judge in Skeletons and Ghosts, a chained dancing bear in Bandits and Slavers, a castle gate as a shield in four). Written among its own faction, each made sense; only the reading across could see it. The replacements were read once more within their faction, not across again.
+- The readers name one or two faults a faction at each reading, so a third reading would still find some.
+
+## Verdict
+
+Yes. One writer that plans the whole faction, a reader for sense, then one reading across all factions gives a table that makes sense and rarely repeats. Twenty picked at random were taken through tables 2 to 4 and drawn (`twenty.py`, `pilot/`): [Enemy concepts](https://claude.ai/artifact/NFVMaoMWfQ9SuTRMByR2hh). Haiku (`see.py`): no wrong limbs, no second people, all 20 sheets hold seven pictures with nothing cut off and every attack to the right; one sheet was drawn again (a torn skirt showed too much); on two splashes (the ghost attendant, the lantern-shark dancer) it saw no threat in the pose. The designer has not judged them yet.
+
+## Next
+
+Tables 2 to 4 for the whole set, then drawing, on the designer's word.

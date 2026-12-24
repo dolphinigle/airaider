@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Heavyweight",
+   "A pack wins by speed and numbers; berserkers carry the great clubs."
+  ],
+  "Ranged": [
+   "Artillerist",
+   "Forest hunters travel light and drag no engines or cannon."
+  ],
+  "Magic": [
+   "Frontline Mage",
+   "Witches sing behind the line; warriors trust axes, not spellblades."
+  ],
+  "Spirit": [
+   "Paladin",
+   "No holy knights here; hide shields and healers are separate people."
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Front-rank shield-bearer who blocks with a man-high hide shield and jabs a short spear",
+   "wears": "fur loincloth, hide shoulder guard, leg wraps",
+   "colours": [
+    "wolf grey",
+    "pelt brown",
+    "ochre"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "pack warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "thick",
+   "enemy": "Den guard who plants herself behind a round hide shield and swings a stone mace",
+   "wears": "fur chest wrap, short hide skirt, fur boots",
+   "colours": [
+    "pelt brown",
+    "bone",
+    "forest green"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "musclegut",
+   "enemy": "Big-bellied ford keeper who shoves attackers back with a shield faced with a bear skull",
+   "wears": "bearskin over one shoulder, wide belt, loincloth",
+   "colours": [
+    "black",
+    "bone",
+    "pelt brown"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "pack warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "Blade-catcher who traps swords in the tines of two small antler shields",
+   "wears": "laced hide top, hip furs, bone bracers",
+   "colours": [
+    "bone",
+    "russet",
+    "forest green"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bear",
+   "enemy": "Huge old warden of the winter camp with a mammoth shoulder-blade shield and heavy axe",
+   "wears": "white fur mantle, bone-plated belt, hide kilt",
+   "colours": [
+    "white",
+    "bone",
+    "slate blue"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "pack warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "voluptuous",
+   "enemy": "Towering gate-breaker who shelters the pack behind a torn-off fort gate and crushes attackers beneath it",
+   "wears": "bone-scale bra, long split hide loincloth, wolf-fur mantle, thick forearm wraps",
+   "colours": [
+    "wolf grey",
+    "weathered oak",
+    "dark red"
+   ]
+  },
+  {
+   "id": "rogue-normal-a",
+   "member": "outcast raider",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "Skinny runaway who darts in, slashes with two stolen knives, and darts away",
+   "wears": "ragged green hood, torn short breeches",
+   "colours": [
+    "forest green",
+    "sandy brown",
+    "steel grey"
+   ]
+  },
+  {
+   "id": "rogue-normal-b",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "Fern stalker who creeps close on all fours and leaps with a bone dagger",
+   "wears": "leaf-stitched hide bikini, fern-covered shoulder cape",
+   "colours": [
+    "forest green",
+    "bone",
+    "pelt brown"
+   ]
+  },
+  {
+   "id": "rogue-elite-a",
+   "member": "outcast raider",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Notorious exile who slips behind fighters and cuts their hamstrings with a hooked skinning knife",
+   "wears": "open leather vest, low hide trousers, neck scarf",
+   "colours": [
+    "charcoal",
+    "rust red",
+    "bone"
+   ]
+  },
+  {
+   "id": "rogue-elite-b",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Night scout smeared with soot who rakes sleeping sentries with curved claw-shaped knives",
+   "wears": "black hide strapped top, loincloth, soft footwraps",
+   "colours": [
+    "soot black",
+    "wolf grey",
+    "amber"
+   ]
+  },
+  {
+   "id": "rogue-boss-a",
+   "member": "outcast raider",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "lean",
+   "enemy": "Famous outlaw of the forest road who fences fast with stolen sabre and bone dagger",
+   "wears": "stolen red coat worn open, hide breeches",
+   "colours": [
+    "faded red",
+    "silver grey",
+    "pelt brown"
+   ]
+  },
+  {
+   "id": "rogue-boss-b",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "White-haired killer who steps out of falling snow and stabs with twin boar-tusk daggers",
+   "wears": "white fur bandeau, hip fur, long white hood",
+   "colours": [
+    "snow white",
+    "bone",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "War band axeman who trades blows with a hand axe and small hide shield",
+   "wears": "crossed hide straps, fur kilt, ankle furs",
+   "colours": [
+    "pelt brown",
+    "ochre",
+    "wolf grey"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "pack warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "War band spearwoman who thrusts and sweeps with a broad-bladed ash spear",
+   "wears": "green chest wrap, hide shorts, fur collar",
+   "colours": [
+    "forest green",
+    "wolf grey",
+    "bone"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Shield-breaker who hooks shields aside with a bearded long axe, then chops the gap",
+   "wears": "studded hide harness, bone kneecaps, short loincloth",
+   "colours": [
+    "black",
+    "ochre",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "pack warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Knight-slayer who fights with a captured longsword and wears her victims' broken armour",
+   "wears": "one steel pauldron, hide bra, torn blue tabard-skirt",
+   "colours": [
+    "steel grey",
+    "royal blue",
+    "pelt brown"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "War chief of the gathered packs who leads every charge with a jawbone-headed great axe",
+   "wears": "huge grey fur mantle, tooth necklace, hide kilt",
+   "colours": [
+    "wolf grey",
+    "bone",
+    "ochre"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "pack warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Raven-haired chieftainess who spins a double-ended spear and calls her warriors to the kill",
+   "wears": "antler circlet, bone-trimmed bra, long pelt train",
+   "colours": [
+    "raven black",
+    "forest green",
+    "bone"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "lean",
+   "enemy": "Ochre-painted youth who hurls himself at the line, hacking with two hatchets",
+   "wears": "scrap of fur loincloth, red handprints",
+   "colours": [
+    "ochre red",
+    "sandy brown",
+    "bone"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "pack warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Wild-haired warrior who charges howling and swings a giant thighbone in both hands",
+   "wears": "tiny fur bikini, tooth anklets",
+   "colours": [
+    "pelt brown",
+    "bone",
+    "moss green"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "musclegut",
+   "enemy": "Drunken feast-hall brawler who smashes everything near him with a gnarled tree-root maul",
+   "wears": "rope belt, hide loincloth, drinking horn",
+   "colours": [
+    "russet",
+    "dark brown",
+    "honey yellow"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "pack warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "Heavily scarred whirling fighter who lashes all around her with a flail of jawbones",
+   "wears": "narrow hide chest strap, ragged hip cloth",
+   "colours": [
+    "bone",
+    "ash grey",
+    "dark red"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Giant black-furred champion, bristling with broken arrows, who cleaves with a massive stone axe",
+   "wears": "bone-buckled fur loincloth, iron neck ring",
+   "colours": [
+    "black",
+    "stone grey",
+    "blood red"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "outcast raider",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "voluptuous",
+   "enemy": "Red-maned exile feared by her own tribe who butchers with two heavy cleavers",
+   "wears": "torn hide bandeau, broken shackles, fur thong-skirt",
+   "colours": [
+    "flame red",
+    "pelt brown",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "hunter",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Patient deer hunter who kneels at the back and looses heavy longbow arrows",
+   "wears": "green half-cloak, hide loincloth, arm guard",
+   "colours": [
+    "forest green",
+    "wolf grey",
+    "pelt brown"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "Treetop watcher who takes slow, careful shots with a heavy yew crossbow",
+   "wears": "bark-brown laced top, hide shorts, climbing wraps",
+   "colours": [
+    "bark brown",
+    "moss green",
+    "cream"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "outcast raider",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "lean",
+   "enemy": "One-eyed poacher who drops officers with a stolen long flintlock wrapped in hide",
+   "wears": "battered tricorne, open waistcoat, patched breeches",
+   "colours": [
+    "dark brown",
+    "mustard",
+    "gunmetal"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "Marsh huntress caked in pale mud who shoots barbed arrows from a bow taller than herself",
+   "wears": "reed cape, eelskin bikini, bare feet",
+   "colours": [
+    "mud grey",
+    "reed green",
+    "ochre"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "hunter",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "mature",
+   "enemy": "Grizzled master hunter who shoots spear-length arrows from a giant bow of elk antler",
+   "wears": "elk-hide mantle, trophy belt, fur leggings",
+   "colours": [
+    "silver grey",
+    "bone",
+    "pelt brown"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Queen of the great hunt who kills with one black-feathered arrow from a white horn bow",
+   "wears": "antler crown, dark green fur-trimmed split gown",
+   "colours": [
+    "forest green",
+    "ivory",
+    "black"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "hunter",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "Fleet-footed pack runner who keeps moving and shoots a short bow without pause",
+   "wears": "fur loincloth, back quiver, calf wraps",
+   "colours": [
+    "sandy brown",
+    "ochre",
+    "forest green"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Bird hunter who holds spare arrows between her fingers and shoots them in quick succession",
+   "wears": "feather-trimmed hide bra, short skirt, hip quiver",
+   "colours": [
+    "chestnut",
+    "cream",
+    "teal"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "hunter",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Silent thicket hunter who puffs dart after dart from a long carved blowpipe",
+   "wears": "dart bandolier, leaf-green loincloth, green body paint",
+   "colours": [
+    "leaf green",
+    "black",
+    "bone"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "outcast raider",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Runaway highwaywoman who fires a whole belt of stolen flintlock pistols one after another",
+   "wears": "short leather jacket, pistol belts, tight breeches",
+   "colours": [
+    "oxblood",
+    "wolf grey",
+    "brass"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "hunter",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Golden-furred hunt leader whose curved horn bow has five arrows flying at once",
+   "wears": "one-shouldered green pelt, gold armband, hide kilt",
+   "colours": [
+    "golden tan",
+    "forest green",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "Leader of the autumn fire-hunt who rains burning pitch arrows to drive prey together",
+   "wears": "scorched hide top, fire-pot belt, fox-fur skirt",
+   "colours": [
+    "burnt orange",
+    "charcoal",
+    "pelt brown"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "hunter",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Broad-shouldered boar hunter who flings javelins from the bundle on his back",
+   "wears": "boar-hide shoulder pad, short hide kilt",
+   "colours": [
+    "pelt brown",
+    "bristle black",
+    "ochre"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "pack warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "Hatchet thrower who stands in the front line and always has another at her belt",
+   "wears": "cropped fur vest, hatchet belts, hide shorts",
+   "colours": [
+    "wolf grey",
+    "rust red",
+    "bone"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "hunter",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Elk catcher who tangles legs with thrown stone bolas, then finishes with a cudgel",
+   "wears": "coiled cords across chest, elk-hide loincloth",
+   "colours": [
+    "tawny",
+    "stone grey",
+    "dark green"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "Wildfowl huntress whose sharpened curved throwing bones spin out and return to her hand",
+   "wears": "duck-feather collar, hide bandeau, wrapped skirt",
+   "colours": [
+    "bone",
+    "mallard green",
+    "warm brown"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "musclegut",
+   "enemy": "Mountainous boulder-thrower who heaves head-sized rocks from a hide sack over his shoulder",
+   "wears": "stone-bead necklace, thick belt, patched hide kilt",
+   "colours": [
+    "granite grey",
+    "pelt brown",
+    "lichen yellow"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "thick",
+   "enemy": "Legendary bear-killer who throws a barbed spear on a rope and hauls victims in",
+   "wears": "bear-pelt hood, claw necklace, fur bikini",
+   "colours": [
+    "dark brown",
+    "ivory",
+    "deep red"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "hunter",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "lean",
+   "enemy": "Honey gatherer who lobs corked gourds full of furious wasps into the squad",
+   "wears": "gourd belt, woven grass cape, loincloth",
+   "colours": [
+    "honey yellow",
+    "black",
+    "straw"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Mushroom gatherer who bursts giant puffballs over foes in clouds of choking spores",
+   "wears": "mushroom-hung bodice, short hide skirt, basket",
+   "colours": [
+    "cream",
+    "toadstool red",
+    "moss green"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "hunter",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Tribal hide tanner who hurls clay jars of tanning lye that burn through armour",
+   "wears": "stained leather apron, long hide gloves",
+   "colours": [
+    "tan",
+    "acid yellow",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "Wolfsbane poisoner who throws bone vials of purple venom and stabs with coated needles",
+   "wears": "purple flower garland, black hide halter dress",
+   "colours": [
+    "wolfsbane purple",
+    "black",
+    "bone"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Fort-burning pitch boiler who swings and hurls flaming pots of pine tar on chains",
+   "wears": "tar-blackened harness, singed hide trousers",
+   "colours": [
+    "tar black",
+    "flame orange",
+    "pine green"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "voluptuous",
+   "enemy": "Mistress of the war cauldron who slings scalding green brew from a long skull ladle",
+   "wears": "herb-hung corset, split hide skirt, bone hairpins",
+   "colours": [
+    "bubbling green",
+    "copper",
+    "pelt brown"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "Lean bone-caster who tosses carved knucklebones that make enemy limbs heavy as stone",
+   "wears": "knucklebone strings, long hide loincloth",
+   "colours": [
+    "bone",
+    "wolf grey",
+    "dusk blue"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "Knot-witch who ties sinew cords in the air to bind arms and legs",
+   "wears": "knotted cord top, corded hip wrap",
+   "colours": [
+    "rust red",
+    "cream",
+    "pelt brown"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Low-voiced lullaby singer whose soft howling and chiming bone staff drag fighters toward sleep",
+   "wears": "moth-wing patterned mantle, hide wrap skirt",
+   "colours": [
+    "dusty mauve",
+    "wolf grey",
+    "bone"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Doll-maker who drives long bone needles through little hide dolls to lame her enemies",
+   "wears": "patchwork hide bodice, doll belt, thigh wraps",
+   "colours": [
+    "tan",
+    "blood red",
+    "black"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "mature",
+   "enemy": "Frost-furred elder whose freezing breath steals the strength from every sword arm",
+   "wears": "icicle-hung white mantle, bone breastplate, robe skirt",
+   "colours": [
+    "frost white",
+    "ice blue",
+    "bone"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "Pale famine witch who shakes an empty skull bowl and withers enemies with sudden hunger",
+   "wears": "rib-bone corset, tattered black veil, long skirt",
+   "colours": [
+    "black",
+    "bone",
+    "sickly green"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Howl-singer whose great howl bursts out in rings that batter the whole squad",
+   "wears": "bone throat collar, fur shoulder wrap, loincloth",
+   "colours": [
+    "wolf grey",
+    "ochre",
+    "bone"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Drum-witch who pounds a painted hide drum until the ground splits under everyone",
+   "wears": "beaded hide bra, fringed skirt, ankle bones",
+   "colours": [
+    "ochre",
+    "pelt brown",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "lean",
+   "enemy": "Gale-caller who whirls a roaring bone on a cord, whipping up storms of splinters",
+   "wears": "wind-torn green cape, corded hide kilt",
+   "colours": [
+    "pine green",
+    "storm grey",
+    "bone"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "Hail-piper whose shrill bone flute brings jagged ice down on the entire line",
+   "wears": "pale fur stole, blue-beaded bikini, fur boots",
+   "colours": [
+    "ice blue",
+    "silver",
+    "bone"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Great white howler of the high peaks whose voice brings avalanches crashing over armies",
+   "wears": "ram-horn necklace, heavy fur kilt, bone armbands",
+   "colours": [
+    "snow white",
+    "slate grey",
+    "deep blue"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "voluptuous",
+   "enemy": "Wildfire witch with burning antler crown who howls a forest fire across the battlefield",
+   "wears": "ember-edged hide gown, slit high, ash paint",
+   "colours": [
+    "fire orange",
+    "ash grey",
+    "black"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "lean",
+   "enemy": "Rib-caster who floats a sharpened rib before his palm and shoots it like a spear",
+   "wears": "rib-bone necklace, grey hide wrap",
+   "colours": [
+    "bone",
+    "ash grey",
+    "ochre"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Forest witch who gathers green witchlight in a forked antler wand and fires one bolt",
+   "wears": "mossy fur shawl, laced hide bodice, loincloth",
+   "colours": [
+    "witchlight green",
+    "pelt brown",
+    "bone"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Lightning-scarred witch who throws a single thunderbolt from a charred, split oak staff",
+   "wears": "singed half-robe, copper arm rings",
+   "colours": [
+    "charcoal",
+    "lightning blue",
+    "copper"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "Ember-keeper who blows one white-hot dart of fire from a smouldering aurochs horn",
+   "wears": "soot-stained hide halter, ember pouch, short kilt",
+   "colours": [
+    "ember red",
+    "soot grey",
+    "horn yellow"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Massive skull-bearer who aims a giant elk skull whose eye sockets blast a killing beam",
+   "wears": "vertebra-studded harness, long green loincloth",
+   "colours": [
+    "bone",
+    "forest green",
+    "dark grey"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Silver-haired moon witch who pulls moonlight into one long lance and hurls it",
+   "wears": "crescent bone headdress, sheer-sleeved white split dress",
+   "colours": [
+    "moon silver",
+    "midnight blue",
+    "bone"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "musclegut",
+   "enemy": "Boar-caller who raises a tusked skull and sends a charging ghost boar from it",
+   "wears": "boar-bristle mantle, tusk belt, loincloth",
+   "colours": [
+    "bristle brown",
+    "ghost blue",
+    "ivory"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "Crow-witch who rattles a bag of bones into a pecking flock of skeleton crows",
+   "wears": "black feather capelet, hide bandeau, ragged skirt",
+   "colours": [
+    "crow black",
+    "bone",
+    "wolf grey"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Stag-raiser whose jangling hoof rattle wakes an antlered deer skeleton to gore his foes",
+   "wears": "deerskin cape, hoof-bone belt, hide kilt",
+   "colours": [
+    "fawn",
+    "bone",
+    "moss green"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "voluptuous",
+   "enemy": "Smoke-caller who swings a burning herb bowl and shapes dead warriors from its smoke",
+   "wears": "smoke-grey draped wrap, ancestor-tooth necklaces",
+   "colours": [
+    "smoke grey",
+    "ochre",
+    "dark purple"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bear",
+   "enemy": "Barrow shaman who commands a towering cave-bear skeleton bound together with living roots",
+   "wears": "bear-skull shoulder piece, root-tied robe, bone charms",
+   "colours": [
+    "earth brown",
+    "bone",
+    "root green"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Mother of the ghost pack whose howl brings spectral wolves streaming from her cloak",
+   "wears": "vast spectral grey cloak, bone bra, loincloth",
+   "colours": [
+    "wolf grey",
+    "ghost white",
+    "teal"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Pack drummer whose steady beat on a hip drum quickens and strengthens the warriors",
+   "wears": "drum strap, ochre chest stripes, fringed loincloth",
+   "colours": [
+    "ochre",
+    "dark brown",
+    "cream"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Paint-bearer who daubs glowing ochre wards on packmates to turn blades aside",
+   "wears": "paint-smeared hide top, pigment pots, short wrap",
+   "colours": [
+    "bright ochre",
+    "white",
+    "pelt brown"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "mature",
+   "enemy": "Gentle-handed bonesetter who knits wounds with glowing moss and cracks attackers with a splint staff",
+   "wears": "moss-lined satchel, open hide robe, spectacles",
+   "colours": [
+    "moss green",
+    "silver grey",
+    "linen"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "Ward-singer whose long clear howl wraps the pack in a shimmering spirit hide",
+   "wears": "carved bone gorget, wolf-grey halter, open skirt",
+   "colours": [
+    "wolf grey",
+    "pale gold",
+    "forest green"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Totem-bearer who plants a carved pole of wolf faces and fills the pack with strength",
+   "wears": "painted hide stole, antler armbands, ceremonial kilt",
+   "colours": [
+    "ochre red",
+    "forest green",
+    "bone"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "voluptuous",
+   "enemy": "Mead-mother of all the tribes who pours glowing honey mead that heals whole war bands",
+   "wears": "amber beads, low fur-trimmed dress, bee brooch",
+   "colours": [
+    "amber",
+    "cream",
+    "pelt brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Hunt shaman who slaps ghostly ochre handprints onto prey that smoulder and burn",
+   "wears": "handprinted hide apron, bone earrings",
+   "colours": [
+    "ochre",
+    "wolf grey",
+    "black"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "Brand-witch who draws claw marks in the air with hot bone, searing them into flesh",
+   "wears": "scorch-patterned hide bikini, long finger bones",
+   "colours": [
+    "ember orange",
+    "bone",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "lean",
+   "enemy": "Gaunt death-singer who points a raven-skull staff at one foe and makes wounds fester",
+   "wears": "raven-feather cloak, black hide wrap",
+   "colours": [
+    "raven black",
+    "bruise purple",
+    "bone"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Bone-reader who burns shoulder blades so that every crack opens on her victim's body",
+   "wears": "scapula breastplate, rune-painted skin, green sash skirt",
+   "colours": [
+    "bone",
+    "forest green",
+    "glowing red"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "bone witch",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "High shaman of the great hunt who brands one quarry with green flame for all",
+   "wears": "stag-skull headdress, long pelt cape, bone-hung loincloth",
+   "colours": [
+    "ghost green",
+    "pelt brown",
+    "bone"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "bone witch",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "voluptuous",
+   "enemy": "Blood-moon witch who paints red crescents on the doomed and makes their blood boil",
+   "wears": "crimson hide wrap, red moon circlet, tooth chains",
+   "colours": [
+    "crimson",
+    "black",
+    "bone"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "hawk-master",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Forest tracker who casts his goshawk at enemy faces and follows with a short spear",
+   "wears": "long falconry glove, hide vest, loincloth",
+   "colours": [
+    "wolf grey",
+    "forest green",
+    "tan"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "hawk-master",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "Dusk tracker whose two small tawny owls swoop silently and claw at enemy eyes",
+   "wears": "owl-feather hood, brown laced top, hide shorts",
+   "colours": [
+    "tawny brown",
+    "cream",
+    "dusk blue"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "hawk-master",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Night hunter with an enormous eagle-owl that knocks fighters flat before his club falls",
+   "wears": "padded shoulder perch, dark fur cape, kilt",
+   "colours": [
+    "dark brown",
+    "amber",
+    "black"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "hawk-master",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Snow-forest tracker whose big tufted lynx pounces wherever she points her bone whistle",
+   "wears": "spotted fur bra, hip pelt, tall fur boots",
+   "colours": [
+    "silver grey",
+    "spotted cream",
+    "pine green"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "hawk-master",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "hunk",
+   "enemy": "Famed cliff-dweller whose man-sized grey hawk seizes fighters and drops them from above",
+   "wears": "massive clawed arm guard, feather mantle, hide trousers",
+   "colours": [
+    "slate grey",
+    "white",
+    "ochre"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "hawk-master",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "Mistress of seven hawks who directs their diving attacks with a branching antler perch-staff",
+   "wears": "hawk-feather cape, hide corset, green split skirt",
+   "colours": [
+    "forest green",
+    "russet",
+    "gold"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Pack-ring wrestler who grabs, throws and pins foes with quick, clawed bare hands",
+   "wears": "wide wrestling belt, small hide loincloth",
+   "colours": [
+    "wolf grey",
+    "tan",
+    "ochre"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "pack warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "Claw-dancer who spins through the fight with raking nails and high, fast kicks",
+   "wears": "ribboned hide top, side-tied loincloth, ankle bells",
+   "colours": [
+    "russet",
+    "forest green",
+    "bone"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "outcast raider",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "lean",
+   "enemy": "Exiled waterfall hermit who strikes with open palms and closes his wounds by slow breathing",
+   "wears": "wet moss-green wrap, wooden prayer beads",
+   "colours": [
+    "moss green",
+    "river blue",
+    "pale grey"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "hunter",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "athletic",
+   "enemy": "Barehanded deer-runner who chases prey down and breaks it with flying knees",
+   "wears": "tight hide bandeau, tiny shorts, knee wraps",
+   "colours": [
+    "fawn",
+    "white",
+    "ochre"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "pack warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Undefeated champion of the pack ring whose thundering fists fly while his cuts close",
+   "wears": "champion's bone belt, fist wraps, short loincloth",
+   "colours": [
+    "dark grey",
+    "bone",
+    "ochre red"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "pack warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Silver-maned claw teacher who counters every blow with one precise strike and heals between them",
+   "wears": "crossed green chest wrap, long open hide skirt",
+   "colours": [
+    "silver",
+    "forest green",
+    "pelt brown"
+   ]
+  }
+ ],
+ "read": true
+}

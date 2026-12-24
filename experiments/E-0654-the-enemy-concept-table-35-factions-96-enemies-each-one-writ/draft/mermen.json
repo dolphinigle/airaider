@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Rogue",
+   "Sea ambushers need deep water; on land they fight openly"
+  ],
+  "Ranged": [
+   "Artillerist",
+   "Folk living underwater have no cannon, powder or siege engines"
+  ],
+  "Magic": [
+   "Summoner",
+   "They keep real sea beasts; Animal Masters already bring them"
+  ],
+  "Spirit": [
+   "Paladin",
+   "Reef guards hold the line; tide priests do the healing"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "bara",
+   "enemy": "Reef gate guard who blocks with a turtle-shell shield and jabs with a short trident",
+   "wears": "teal loincloth, shell pauldron, rope belt",
+   "colours": [
+    "deep teal",
+    "tortoise brown",
+    "sea green"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "curvy",
+   "enemy": "Palace guard who plants a giant scallop shield and thrusts a spear over its rim",
+   "wears": "coral breastplate, scalloped hip plates, pearl strings",
+   "colours": [
+    "coral",
+    "pearl",
+    "sea green"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ox-sized hermit crab living in a sunken bronze bell, blocking the way with thick claws",
+   "wears": "a barnacled bronze ship's bell as shell",
+   "colours": [
+    "verdigris",
+    "rust orange",
+    "sunken gold"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Huge spiked sea turtle that shoves forward behind its shell and snaps with a hooked beak",
+   "wears": "red coral growing over its own shell",
+   "colours": [
+    "moss green",
+    "coral",
+    "sand"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "bara",
+   "enemy": "Towering whale-shark man who keeps the deep gate behind a whale-skull shield",
+   "wears": "net kilt, whalebone shoulder plates, gold chain",
+   "colours": [
+    "slate blue",
+    "bone white",
+    "sunken gold"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Cart-wide horseshoe crab that digs in its armoured rim and stabs with its tail spike",
+   "wears": "nothing but its ancient domed shell",
+   "colours": [
+    "dark bronze",
+    "olive",
+    "black"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "musclegut",
+   "enemy": "Hammerhead shark man who swings a brain-coral maul in slow, crushing overhead blows",
+   "wears": "sailcloth loincloth, wide rope belt",
+   "colours": [
+    "storm grey",
+    "coral",
+    "sailcloth cream"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "thick",
+   "enemy": "Strong grouper-spotted wreck hauler who swings a small ship's anchor by its shank",
+   "wears": "knotted net top, brown sealskin shorts",
+   "colours": [
+    "russet",
+    "iron grey",
+    "sea green"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bull-sized blue lobster that slowly raises one oversized crusher claw and smashes shields flat",
+   "wears": "nothing but thick blue plates",
+   "colours": [
+    "cobalt blue",
+    "pale orange",
+    "black"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "athletic",
+   "enemy": "Striped tiger-shark woman, a famed ship breaker, swinging a whale's jawbone as a great club",
+   "wears": "sharkskin breast band, tooth-hung hip wrap",
+   "colours": [
+    "tiger-stripe grey",
+    "bone white",
+    "deep teal"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Mountainous scarred elephant seal that rears up and drops its whole weight on fighters",
+   "wears": "nothing; barnacles and old harpoon scars",
+   "colours": [
+    "mud brown",
+    "scar pink",
+    "slate grey"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "House-sized old kraken that hauls itself ashore and pounds the ground with mast-thick arms",
+   "wears": "nothing; tangled ship's rigging on its arms",
+   "colours": [
+    "dark crimson",
+    "deep teal",
+    "ivory"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "hunk",
+   "enemy": "Reef patrol fighter who thrusts, parries and hooks legs with a long bronze trident",
+   "wears": "sea-green waist wrap, shell armband",
+   "colours": [
+    "sea green",
+    "bronze",
+    "pearl"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "athletic",
+   "enemy": "Clownfish-striped shore raider who fights with a coral-bladed glaive in quick sweeping cuts",
+   "wears": "white shell bra, short orange wrap",
+   "colours": [
+    "orange",
+    "white",
+    "black"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "lean",
+   "enemy": "Swift mako-shark arena champion who cuts and thrusts with a toothed sawfish-bill sword",
+   "wears": "indigo loincloth, single coral pauldron, trophy cord",
+   "colours": [
+    "indigo",
+    "silver",
+    "coral"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "slender",
+   "enemy": "Court duellist who fences with a salvaged rapier and parries with a nautilus shell",
+   "wears": "pearl-strung bodice, sheer teal side skirt",
+   "colours": [
+    "pearl",
+    "deep teal",
+    "rose"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "bara",
+   "enemy": "Bearded sea king who leads from the front with a great golden trident",
+   "wears": "coral crown, gold scale kilt, kelp-green cape",
+   "colours": [
+    "sunken gold",
+    "deep teal",
+    "coral"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "curvy",
+   "enemy": "Great-white warlord who united the shark clans, fighting with a double-ended tooth-edged spear",
+   "wears": "black coral chestplate, split sharkskin skirt",
+   "colours": [
+    "white",
+    "gunmetal grey",
+    "blood red"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "hunk",
+   "enemy": "Blacktip shark man in feeding frenzy, hacking with two shark-tooth clubs",
+   "wears": "scrap of red net loincloth",
+   "colours": [
+    "sand grey",
+    "black",
+    "red"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Waist-high kraken spawn that flings itself onto fighters, squeezing and biting with its beak",
+   "wears": "nothing; wet warty skin",
+   "colours": [
+    "angry red",
+    "cream",
+    "purple"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Mast-thick moray eel that slithers across land and lunges wildly with needle-toothed double jaws",
+   "wears": "nothing; slick spotted hide",
+   "colours": [
+    "mustard yellow",
+    "dark brown",
+    "pink"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Long scarred leopard seal that charges on its belly and shakes prey in gaping jaws",
+   "wears": "nothing; sleek spotted fur",
+   "colours": [
+    "silver grey",
+    "charcoal",
+    "dark red"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "bara",
+   "enemy": "One-eyed bull-shark outlaw who rages through crews with two axes made from anchor flukes",
+   "wears": "chain belt, torn black loincloth",
+   "colours": [
+    "ash grey",
+    "rust",
+    "black"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ship-long paddle-limbed sea lizard that thrashes up the beach, biting everything before it",
+   "wears": "nothing; ridged dark scales",
+   "colours": [
+    "blue black",
+    "pale yellow",
+    "sea green"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "lean",
+   "enemy": "Patient seal hunter who shoots heavy barbed bolts from a whalebone harpoon crossbow",
+   "wears": "sealskin trunks, bolt bandolier",
+   "colours": [
+    "seal brown",
+    "bone white",
+    "teal"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "slender",
+   "enemy": "Cliff watcher who kneels to loose long stingray-barb arrows from a tall driftwood bow",
+   "wears": "grey-blue shell top, kelp loin wrap",
+   "colours": [
+    "grey blue",
+    "kelp green",
+    "driftwood"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Pony-sized cone snail that aims its long snout and fires a venomous harpoon tooth",
+   "wears": "its own patterned cone shell",
+   "colours": [
+    "amber",
+    "cream",
+    "chestnut"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-sized pistol shrimp that cocks one swollen claw and snaps out a distant shock blast",
+   "wears": "nothing; glossy banded shell",
+   "colours": [
+    "lime green",
+    "violet",
+    "white"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "hunk",
+   "enemy": "Sail-finned marlin merman, legendary ship hunter, shooting swordfish-bill spears from a giant bow",
+   "wears": "cobalt hip wrap, gold archer's bracer",
+   "colours": [
+    "cobalt blue",
+    "silver",
+    "sunken gold"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "slender",
+   "enemy": "Long-tailed thresher-shark assassin who kills captains with black pearl bolts from a long crossbow",
+   "wears": "violet sharkskin bodice, high-cut hip plates",
+   "colours": [
+    "dark violet",
+    "black pearl",
+    "silver"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "slender",
+   "enemy": "Flying-fish skirmisher who looses urchin-spine arrows quickly from a short horn bow",
+   "wears": "pale blue loincloth, net quiver strap",
+   "colours": [
+    "sky blue",
+    "silver",
+    "urchin purple"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "curvy",
+   "enemy": "Lionfish-finned mermaid who puffs venomous spines one after another from a reed blowpipe",
+   "wears": "striped red bandeau, fringed hip scarf",
+   "colours": [
+    "crimson",
+    "cream",
+    "maroon"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Barrel-sized black urchin that rolls into range and shoots volleys of long spines",
+   "wears": "nothing; a coat of black spines",
+   "colours": [
+    "black",
+    "electric blue",
+    "orange"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Horse-tall spiny seahorse that bobs on its curled tail and spits rapid hard water jets",
+   "wears": "nothing; bony golden ridges",
+   "colours": [
+    "golden yellow",
+    "teal",
+    "white"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "hunk",
+   "enemy": "Blue-shark wreck plunderer who shoots in turn with two gilded, salvaged hand crossbows",
+   "wears": "open captain's coat, gold sash, sharkskin trunks",
+   "colours": [
+    "royal blue",
+    "sunken gold",
+    "wine red"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "athletic",
+   "enemy": "Captain of the queen's archers who looses three pearl-tipped arrows at every draw",
+   "wears": "mother-of-pearl corselet, emerald loin drape, shell tiara",
+   "colours": [
+    "mother-of-pearl",
+    "emerald",
+    "gold"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "musclegut",
+   "enemy": "Burly net thrower who tangles fighters in weighted mesh, then hurls short javelins",
+   "wears": "rope harness, olive fishskin kilt",
+   "colours": [
+    "olive",
+    "hemp",
+    "coral"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Knee-high decorator crab that plucks shells and urchins off its back and throws them",
+   "wears": "sponges, weed and shells stuck on it",
+   "colours": [
+    "pink",
+    "seaweed green",
+    "yellow"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "bara",
+   "enemy": "Lemon-shark hauler who hurls chained harpoons and drags struck fighters toward him",
+   "wears": "chain-wrapped forearms, tan leather loincloth",
+   "colours": [
+    "dull yellow",
+    "iron grey",
+    "tan"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "athletic",
+   "enemy": "Angelfish-finned arena performer who spins and throws razor-edged abalone rings in curving arcs",
+   "wears": "abalone bikini, disc belt, ankle pearls",
+   "colours": [
+    "abalone blue",
+    "yellow",
+    "black"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Wagon-sized harbour octopus that hurls boulders, barrels and broken masts with every arm",
+   "wears": "nothing; mottled, stone-textured skin",
+   "colours": [
+    "burnt orange",
+    "stone grey",
+    "white"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "voluptuous",
+   "enemy": "Notorious man-catcher queen who casts a huge hooked golden net and throws barbed tridents",
+   "wears": "gold mesh gown, slit high, coral girdle",
+   "colours": [
+    "sunken gold",
+    "coral red",
+    "ink black"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Knee-high bobtail squid that hops on stubby arms and spits blinding, burning ink globs",
+   "wears": "nothing; speckled shimmering skin",
+   "colours": [
+    "ink black",
+    "turquoise",
+    "copper"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "slender",
+   "enemy": "Reef apothecary who throws stoppered shells full of stinging jellyfish brew",
+   "wears": "lilac wrap top, apron skirt, shell pouches",
+   "colours": [
+    "lilac",
+    "sea green",
+    "pearl"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Cow-sized frilled sea hare that oozes forward, squirting clouds of purple acid",
+   "wears": "nothing; soft ruffled mantle",
+   "colours": [
+    "purple",
+    "olive brown",
+    "magenta"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Boulder-round spiny pufferfish that waddles on thick fins and belches poison gas",
+   "wears": "nothing; bristling yellow spines",
+   "colours": [
+    "yellow",
+    "dark brown",
+    "sickly green"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "mature",
+   "enemy": "Stonefish-spined master poisoner who hurls clay venom bombs brewed for sinking whole crews",
+   "wears": "brown fishskin robe open at chest, vials",
+   "colours": [
+    "brick red",
+    "stone brown",
+    "toxic green"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "curvy",
+   "enemy": "Blue-ringed plague queen who tips a huge cauldron-shell, flooding the ground with creeping, glowing venom",
+   "wears": "yellow silk drapes, blue glass jewellery",
+   "colours": [
+    "pale yellow",
+    "electric blue",
+    "black"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-long hagfish that rears up and sprays ropes of clinging slime, dragging down limbs and weapons",
+   "wears": "nothing; loose, slime-dripping skin",
+   "colours": [
+    "dusky pink",
+    "milky white",
+    "slate violet"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "curvy",
+   "enemy": "Reef siren whose low lullaby makes sword arms heavy and eyelids droop",
+   "wears": "pink shell bra, sheer sea-green sarong",
+   "colours": [
+    "shell pink",
+    "sea green",
+    "pearl"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Horse-sized cuttlefish whose skin ripples in hypnotic bands that slow everyone watching",
+   "wears": "nothing; ever-shifting striped skin",
+   "colours": [
+    "violet",
+    "gold",
+    "teal"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "slender",
+   "enemy": "Lantern-shark dancer whose glowing body marks sap the strength of those who watch",
+   "wears": "black net bodysuit, silver hip chains",
+   "colours": [
+    "black",
+    "ghost green",
+    "silver"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "hunk",
+   "enemy": "Siren prince whose voice and coral harp buckle the knees of whole companies",
+   "wears": "white silk hip drape, pearl collar, circlet",
+   "colours": [
+    "pearl white",
+    "rose coral",
+    "sunken gold"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Hulking anglerfish horror crawling on clawed fins, its sickly lamp draining strength and sight",
+   "wears": "nothing; ragged black hide",
+   "colours": [
+    "abyss black",
+    "sickly green",
+    "bone"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "lean",
+   "enemy": "Apprentice tide caller who lifts a driftwood staff and sweeps the ground with waves",
+   "wears": "aqua half-robe, open chest, shell necklace",
+   "colours": [
+    "aqua",
+    "foam white",
+    "driftwood"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "athletic",
+   "enemy": "Squall caller who blows a great conch to bring stinging salt hail on everyone",
+   "wears": "grey-violet wrap top, wind-torn short skirt",
+   "colours": [
+    "storm violet",
+    "white",
+    "coral"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "musclegut",
+   "enemy": "Basking-shark drummer whose sharkskin drum raises a whirlpool beneath the whole squad",
+   "wears": "blue-grey kilt, drum strap, bone beads",
+   "colours": [
+    "blue grey",
+    "deep teal",
+    "bone"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "voluptuous",
+   "enemy": "Deep-vent sorceress who splits the ground with scalding geysers under every foot",
+   "wears": "black pumice bodice, ember-red split skirt",
+   "colours": [
+    "pumice black",
+    "ember red",
+    "steam white"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Tower-tall finned sea serpent that rears up and spews a flood over all below",
+   "wears": "nothing; shining scales and sail crest",
+   "colours": [
+    "emerald",
+    "sunken gold",
+    "deep teal"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Pale storm kraken that lifts its crackling arms and rains lightning across the field",
+   "wears": "nothing; translucent skin lit from within",
+   "colours": [
+    "ghost white",
+    "lightning violet",
+    "midnight blue"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "hunk",
+   "enemy": "Coral-wand mage who gathers water into one hard, piercing lance",
+   "wears": "coral-red waistcloth, one draped sleeve",
+   "colours": [
+    "coral red",
+    "sea green",
+    "clear blue"
+   ]
+  },
+  {
+   "id": "single-target-wizard-normal-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "slender",
+   "enemy": "Pearl diviner who shoots a bolt of moonlight from a large floating pearl",
+   "wears": "silver halter, long white loin drape",
+   "colours": [
+    "moon silver",
+    "pearl",
+    "night blue"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-a",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Thick coiled electric eel that builds a charge and releases one deafening thunderbolt",
+   "wears": "nothing; smooth crackling hide",
+   "colours": [
+    "dark olive",
+    "orange",
+    "electric yellow"
+   ]
+  },
+  {
+   "id": "single-target-wizard-elite-b",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Ancient floating nautilus whose spiral shell gathers light and fires one burning beam",
+   "wears": "its own rune-marked striped shell",
+   "colours": [
+    "ivory",
+    "rust red",
+    "bright turquoise"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "mature",
+   "enemy": "Centuries-old Greenland-shark sorcerer who shapes and hurls one great spear of black ice",
+   "wears": "white sealskin mantle, bare chest, ice-blue kilt",
+   "colours": [
+    "ice blue",
+    "white",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "single-target-wizard-boss-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "curvy",
+   "enemy": "Pale abyss oracle who crushes one victim with deep-sea pressure through a black pearl",
+   "wears": "black veil, sheer indigo gown, pearl girdle",
+   "colours": [
+    "indigo",
+    "black pearl",
+    "pale lilac"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "hunk",
+   "enemy": "Surf fighter who wades in slashing with a blade of rushing water on a coral hilt",
+   "wears": "turquoise loincloth, coral forearm guards",
+   "colours": [
+    "turquoise",
+    "coral",
+    "foam white"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "athletic",
+   "enemy": "Porbeagle-shark fighter from cold water who stabs with twin daggers of blue ice",
+   "wears": "white fur-trimmed bra, navy hip wrap",
+   "colours": [
+    "navy",
+    "ice blue",
+    "white"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "slender",
+   "enemy": "Vain duelling mage with flowing betta fins who thrusts a lightning-wreathed two-pronged spear",
+   "wears": "royal purple sash, jewelled shell codpiece",
+   "colours": [
+    "royal purple",
+    "scarlet",
+    "electric white"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "curvy",
+   "enemy": "Scarlet-finned vent fighter who lashes a long whip-blade of scalding steam",
+   "wears": "copper bikini armour, scorched leather gloves",
+   "colours": [
+    "scarlet",
+    "copper",
+    "steam grey"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "bara",
+   "enemy": "Saw-snouted sawshark champion whose toothed greatsword drags a roaring whirlpool behind it",
+   "wears": "deep-green coral greaves, gold-studded war kilt",
+   "colours": [
+    "sandy brown",
+    "deep green",
+    "sunken gold"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "athletic",
+   "enemy": "Warrior princess whose halberd of living red coral sprouts glowing branches through shields it strikes",
+   "wears": "mother-of-pearl breastplate, pearl circlet, open sapphire skirt",
+   "colours": [
+    "blood coral",
+    "sapphire",
+    "pearl"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "slender",
+   "enemy": "Temple acolyte who raises a pearl staff and wraps allies in tough shining bubbles",
+   "wears": "white hip robe, pearl shoulder strings",
+   "colours": [
+    "pearl white",
+    "pale aqua",
+    "gold"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "thick",
+   "enemy": "Kelp-garden healer who pours glowing water from a shell bowl over wounded allies",
+   "wears": "kelp-leaf top, green wrap skirt",
+   "colours": [
+    "kelp green",
+    "amber",
+    "aqua"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Calf-sized cleaner shrimp that cleans allies' wounds with glowing claws and waving white feelers",
+   "wears": "nothing; candy-striped shell",
+   "colours": [
+    "scarlet",
+    "white",
+    "honey yellow"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Plump ear-finned deep octopus that hovers behind the line, blowing shielding bubbles over allies",
+   "wears": "nothing; soft webbed arms",
+   "colours": [
+    "peach",
+    "pale pink",
+    "bubble blue"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "mature",
+   "enemy": "High priest of the tide whose great silver conch strengthens and heals his whole congregation",
+   "wears": "teal ceremonial stole, silver kilt, coral mitre",
+   "colours": [
+    "deep teal",
+    "silver",
+    "coral"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "voluptuous",
+   "enemy": "Pearl queen who raises a glowing nacre dome over her guards with a sceptre",
+   "wears": "plunging pearl gown, scallop collar, tall crown",
+   "colours": [
+    "pearl",
+    "champagne gold",
+    "blush pink"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "lean",
+   "enemy": "Dogfish-shark shaman who shakes a bone rattle, marking prey with a glowing red scent",
+   "wears": "fishbone necklace, ragged grey-green loincloth",
+   "colours": [
+    "grey green",
+    "bone",
+    "blood red"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "slender",
+   "enemy": "Kelp-haired marsh mermaid who ties curses into a knotted cord, tightening them on victims",
+   "wears": "tattered net dress, hanging fishhook charms",
+   "colours": [
+    "murky green",
+    "brown",
+    "tarnished silver"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "lean",
+   "enemy": "Lanternfish wizard of the trenches who burns fighters with cold blue fire from a skull lantern",
+   "wears": "midnight hooded shawl, bare torso, fishskin trunks",
+   "colours": [
+    "midnight blue",
+    "cold blue",
+    "bone"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "curvy",
+   "enemy": "Leopard-shark fortune teller who casts carved teeth that brand victims with burning marks",
+   "wears": "ochre halter, tooth belt, layered open skirt",
+   "colours": [
+    "ochre",
+    "dark brown",
+    "burning orange"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Huge ancient octopus that paints glowing curse signs in the air with its own ink",
+   "wears": "nothing; white tattoo-like sigils on skin",
+   "colours": [
+    "plum",
+    "ink black",
+    "glowing green"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "voluptuous",
+   "enemy": "Infamous sea witch with tentacle hair who brands ships and sailors with green flame",
+   "wears": "black corset gown, high slits, gold rings",
+   "colours": [
+    "black",
+    "sea-fire green",
+    "violet"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "bara",
+   "enemy": "Crab keeper who prods a chained, table-sized fighting crab forward with a hooked pole",
+   "wears": "rust leather apron-kilt, thick gauntlets",
+   "colours": [
+    "crab red",
+    "rust",
+    "sea green"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "slender",
+   "enemy": "Snake charmer whose banded sea snakes strike from her arms at a flute's note",
+   "wears": "black-and-white banded bikini, coiled silver armlets",
+   "colours": [
+    "black",
+    "white",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "hunk",
+   "enemy": "Shark handler who looses two leashed sharks that walk on their fins, biting at legs",
+   "wears": "leash harness, spotted tan loincloth",
+   "colours": [
+    "spotted tan",
+    "dark leather",
+    "teal"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "athletic",
+   "enemy": "Octopus trainer who whistles commands while her man-sized octopus grapples and disarms fighters",
+   "wears": "orange coral bra, laced sealskin leggings",
+   "colours": [
+    "bright orange",
+    "seal grey",
+    "aqua"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "bara",
+   "enemy": "Famed kraken tamer who commands a towering half-grown kraken with a gold goad and horn",
+   "wears": "sucker-scarred bare chest, krakenhide kilt, gold collar",
+   "colours": [
+    "maroon",
+    "sunken gold",
+    "dark teal"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "curvy",
+   "enemy": "Shark-clan huntress whose great silver sea serpent coils around her and strikes where she points",
+   "wears": "serpent-scale bodice, side-slit silver skirt",
+   "colours": [
+    "silver",
+    "crimson",
+    "slate blue"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "merfolk",
+   "body": "hunk",
+   "enemy": "Surf-temple novice who fights with flowing kicks and palms, closing his bruises with seawater",
+   "wears": "white hand wraps, short blue temple trousers",
+   "colours": [
+    "sea blue",
+    "white",
+    "sand"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "sharkfolk",
+   "body": "athletic",
+   "enemy": "Epaulette-shark pit fighter who strikes with quick elbows and knees, her cuts closing as she moves",
+   "wears": "sand-coloured chest wrap, short teal hip cloth",
+   "colours": [
+    "sand",
+    "dark brown",
+    "teal"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-tall mantis shrimp that cracks armour with blindingly fast punches from clubbed forelimbs",
+   "wears": "nothing; rainbow-bright armour plates",
+   "colours": [
+    "peacock green",
+    "scarlet",
+    "bright blue"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-sized sea star that cartwheels into fighters, grapples them and swiftly closes its wounds",
+   "wears": "nothing; knobbly studded skin",
+   "colours": [
+    "royal violet",
+    "orange",
+    "cream"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "merfolk and sharkfolk",
+   "sex": "man",
+   "people": "sharkfolk",
+   "body": "musclegut",
+   "enemy": "Undefeated nurse-shark wrestler who throws armoured men bare-handed and shrugs off his wounds",
+   "wears": "thick rope champion's belt, bronze loincloth",
+   "colours": [
+    "warm bronze",
+    "cream",
+    "coral red"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "merfolk and sharkfolk",
+   "sex": "woman",
+   "people": "merfolk",
+   "body": "athletic",
+   "enemy": "Peacock-scaled mistress of the surf temple whose rapid bare-handed strikes crash like breaking waves",
+   "wears": "jade chest wrap, split sash, gold bangles",
+   "colours": [
+    "jade",
+    "peacock blue",
+    "sunken gold"
+   ]
+  }
+ ],
+ "read": true
+}

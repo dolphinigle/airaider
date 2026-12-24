@@ -1,0 +1,1367 @@
+{
+ "drop": {
+  "Melee": [
+   "Rogue",
+   "Proud masked warriors charge openly; the Berserker already covers fast, fragile attackers"
+  ],
+  "Ranged": [
+   "Artillerist",
+   "Hunters carry what they make by hand, never siege weapons"
+  ],
+  "Magic": [
+   "Single Target Wizard",
+   "Their magic is drum, dance and spirits, not aimed bolts"
+  ],
+  "Spirit": [
+   "Paladin",
+   "No holy knights here; shield-bearers hold and singers heal"
+  ]
+ },
+ "rows": [
+  {
+   "id": "guardian-normal-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Village gate guard who braces a tall hide shield and jabs with a short spear",
+   "wears": "ochre loincloth, feather armbands, wooden half mask",
+   "colours": [
+    "ochre red",
+    "bone white",
+    "earth brown"
+   ]
+  },
+  {
+   "id": "guardian-normal-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Broad shield-bearer who shoves foes back with a plank shield and cracks them with a club",
+   "wears": "hide chest wrap, short hide skirt, tusk necklace",
+   "colours": [
+    "earth brown",
+    "charcoal",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "guardian-elite-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "River-ford defender who blocks and batters with a turtle-shell shield strapped on each arm",
+   "wears": "reed loincloth, shell belt, turquoise beads",
+   "colours": [
+    "turquoise",
+    "moss green",
+    "bone white"
+   ]
+  },
+  {
+   "id": "guardian-elite-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "athletic",
+   "enemy": "Shield-woman hidden behind a giant carved face, stabbing a long spear through its open mouth",
+   "wears": "fur chest band, fur loincloth, white body paint",
+   "colours": [
+    "bone white",
+    "charcoal",
+    "ochre red"
+   ]
+  },
+  {
+   "id": "guardian-boss-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "Old gate-chief who plants his door-sized ironwood shield and has never once stepped back",
+   "wears": "boar-tusk collar, broad beaded belt, long loincloth",
+   "colours": [
+    "charcoal",
+    "ochre red",
+    "ivory"
+   ]
+  },
+  {
+   "id": "guardian-boss-b",
+   "member": "war beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "House-sized plated lizard that blocks the war trail and sweeps attackers away with its tail",
+   "wears": "painted war stripes, bead ropes round its neck",
+   "colours": [
+    "earth brown",
+    "turquoise",
+    "bone white"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Western human",
+   "body": "musclegut",
+   "enemy": "Big-bellied woodcutter who swings a knotted tree-root club in slow, crushing arcs",
+   "wears": "bark-cloth loincloth, rope belt, red face paint",
+   "colours": [
+    "earth brown",
+    "ochre red",
+    "straw yellow"
+   ]
+  },
+  {
+   "id": "heavyweight-normal-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "thick",
+   "enemy": "Village grain-pounder who brings her man-high ironwood pestle down on helmets like millet",
+   "wears": "patterned chest wrap, short wrap skirt, copper bangles",
+   "colours": [
+    "ochre red",
+    "copper",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-a",
+   "member": "war beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Bull-sized war boar that paws the earth, then rams straight through a shield line",
+   "wears": "carved wooden forehead mask, red handprints",
+   "colours": [
+    "charcoal",
+    "ochre red",
+    "bone white"
+   ]
+  },
+  {
+   "id": "heavyweight-elite-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "voluptuous",
+   "enemy": "Tree-feller who hews down armoured men with a huge two-handed polished stone axe",
+   "wears": "leather chest band, slit hide skirt, bone earrings",
+   "colours": [
+    "ash grey",
+    "jade green",
+    "earth brown"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "ogre",
+   "body": "musclegut",
+   "enemy": "Tribe-raised ogre champion who swings a boulder in a net of vines around his head",
+   "wears": "patched hide loincloth, wooden ox mask",
+   "colours": [
+    "clay red",
+    "leaf green",
+    "stone grey"
+   ]
+  },
+  {
+   "id": "heavyweight-boss-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "voluptuous",
+   "enemy": "Famed mammoth-slayer who smashes whole ranks with a curved mammoth tusk used as a club",
+   "wears": "mammoth-fur mantle, fur chest wrap, fur loincloth",
+   "colours": [
+    "ivory",
+    "russet brown",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Rank-and-file warrior who fights with an iron-tipped spear and a small round hide shield",
+   "wears": "brown loincloth, feather headband, white chest stripes",
+   "colours": [
+    "earth brown",
+    "bone white",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "balanced-fighter-normal-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Grassland huntress who thrusts a two-handed hunting spear and springs back out of reach",
+   "wears": "beaded bandeau, short fringed loincloth, anklets",
+   "colours": [
+    "tawny gold",
+    "ochre red",
+    "bone white"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "elf",
+   "body": "lean",
+   "enemy": "Undefeated duellist who parries with a feathered buckler and slashes with an obsidian-edged wooden sword",
+   "wears": "jade-green loincloth, tall plume crest, jade earplugs",
+   "colours": [
+    "jade green",
+    "black",
+    "scarlet"
+   ]
+  },
+  {
+   "id": "balanced-fighter-elite-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "athletic",
+   "enemy": "Captain of the lion-hunters, fighting with a long leaf-bladed iron spear and a painted oval shield",
+   "wears": "red shoulder cloth, chest wrap, wide bead collar",
+   "colours": [
+    "ochre red",
+    "turquoise",
+    "iron grey"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "War chief of all the villages, leading from the front with broad spear and knobbed club",
+   "wears": "leopard-skin loincloth, feather crown, bone breastplate",
+   "colours": [
+    "bone white",
+    "tawny gold",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "balanced-fighter-boss-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "War queen who hooks shields aside with a beaked war club, then strikes with a hatchet",
+   "wears": "tusk crown, turquoise bead top, split loincloth",
+   "colours": [
+    "turquoise",
+    "ochre red",
+    "ivory"
+   ]
+  },
+  {
+   "id": "berserker-normal-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Howling charger who runs ahead of the line, hammering with a short club in each hand",
+   "wears": "tiny hide loincloth, skull-pattern white body paint",
+   "colours": [
+    "bone white",
+    "charcoal",
+    "olive green"
+   ]
+  },
+  {
+   "id": "berserker-normal-b",
+   "member": "war beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-high flightless war bird that sprints in, kicks with hooked claws and hacks with its beak",
+   "wears": "red cord collar, painted beak",
+   "colours": [
+    "charcoal",
+    "scarlet",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "berserker-elite-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Trance-dancer lost to the drums who hacks without pause with two stone hatchets",
+   "wears": "raffia loincloth, raffia knee fringes, ochre-streaked fur",
+   "colours": [
+    "straw yellow",
+    "ochre red",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "berserker-elite-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "Red-painted raider who tears into armour with a long club studded with boar tusks",
+   "wears": "thin hide bandeau, hide loincloth, red handprints",
+   "colours": [
+    "ochre red",
+    "ivory",
+    "earth brown"
+   ]
+  },
+  {
+   "id": "berserker-boss-a",
+   "member": "war beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Horse-sized sabre-toothed great cat, tamed for war, that pounces from one victim to the next",
+   "wears": "turquoise bead collar, white painted ribs",
+   "colours": [
+    "tawny gold",
+    "bone white",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "berserker-boss-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "voluptuous",
+   "enemy": "Dreaded war-dancer who whirls through the ranks with two broad jungle blades",
+   "wears": "scarlet feather top, feather loincloth, gold anklets",
+   "colours": [
+    "scarlet",
+    "gold",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "sniper-normal-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "lean",
+   "enemy": "Patient forest hunter who fells one target at a time with a very long blowgun",
+   "wears": "leaf-green loincloth, dart pouch, striped face paint",
+   "colours": [
+    "leaf green",
+    "earth brown",
+    "bone white"
+   ]
+  },
+  {
+   "id": "sniper-normal-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Quiet river archer who draws a bow taller than herself and shoots arm-long arrows",
+   "wears": "woven bark bandeau, bark skirt, heron feathers",
+   "colours": [
+    "heron grey",
+    "turquoise",
+    "earth brown"
+   ]
+  },
+  {
+   "id": "sniper-elite-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Western human",
+   "body": "mature",
+   "enemy": "Grizzled adopted hunter who picks off officers with a looted long flintlock hung with feathers",
+   "wears": "buckskin loincloth, powder horn, blue eye-stripe paint",
+   "colours": [
+    "buckskin tan",
+    "turquoise",
+    "gunmetal grey"
+   ]
+  },
+  {
+   "id": "sniper-elite-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Plains huntress whose notched throwing-stick hurls long feathered darts clean through a breastplate",
+   "wears": "fringed hide top, fringed loincloth, antelope-horn headdress",
+   "colours": [
+    "ochre red",
+    "sand yellow",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "sniper-boss-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "enemy": "Legendary elephant-hunter whose giant bow, which nobody else can bend, looses spear-sized arrows",
+   "wears": "elephant-hide loincloth, ivory armlets, elephant mask",
+   "colours": [
+    "stone grey",
+    "ivory",
+    "ochre red"
+   ]
+  },
+  {
+   "id": "sniper-boss-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Ruler of the crags whose long staff sling cracks helmets from across a valley",
+   "wears": "eagle-feather cape, turquoise bandeau, beaded loincloth",
+   "colours": [
+    "turquoise",
+    "snow white",
+    "slate grey"
+   ]
+  },
+  {
+   "id": "shooter-normal-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "lean",
+   "enemy": "Trail hunter who keeps up a steady patter of arrows from a short bow",
+   "wears": "hide loincloth, hip quiver, bone-bead braids",
+   "colours": [
+    "earth brown",
+    "ash grey",
+    "bone white"
+   ]
+  },
+  {
+   "id": "shooter-normal-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Goat-herder turned warrior who whirls a woven sling and pelts foes with clay bullets",
+   "wears": "yellow chest wrap, short skirt, bullet pouch",
+   "colours": [
+    "sunflower yellow",
+    "clay red",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "shooter-elite-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "slender",
+   "enemy": "Speed archer who holds six arrows in his bow hand and empties them in a breath",
+   "wears": "white fur loincloth, owl-face half mask",
+   "colours": [
+    "snow white",
+    "charcoal",
+    "amber"
+   ]
+  },
+  {
+   "id": "shooter-elite-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "goblin",
+   "body": "slender",
+   "enemy": "Spiteful little treetop hunter who puffs dart after dart from a stubby blowpipe",
+   "wears": "parrot-feather vest, leaf skirt, big bone earrings",
+   "colours": [
+    "parrot green",
+    "scarlet",
+    "bone white"
+   ]
+  },
+  {
+   "id": "shooter-boss-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Masked bow-chief who looses two arrows at once and never lets the air clear",
+   "wears": "hawk mask, feathered arm-fringes, ochre loincloth",
+   "colours": [
+    "ochre red",
+    "hawk brown",
+    "gold"
+   ]
+  },
+  {
+   "id": "shooter-boss-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Masked raid-queen who pours poisoned arrows from a short horn bow without ever pausing",
+   "wears": "fanged wooden half mask, turquoise bead top, hide loincloth",
+   "colours": [
+    "turquoise",
+    "ochre red",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "thrower-normal-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "hunk",
+   "enemy": "Front-line skirmisher who strides in hurling javelins from the bundle in his fist",
+   "wears": "ochre loincloth, wrist beads, white-dotted fur",
+   "colours": [
+    "ochre red",
+    "bone white",
+    "tawny gold"
+   ]
+  },
+  {
+   "id": "thrower-normal-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "enemy": "Bird-hunter who sends knob-headed throwing clubs spinning into faces and kneecaps",
+   "wears": "woven grass top, grass skirt, club belt",
+   "colours": [
+    "straw yellow",
+    "olive green",
+    "earth brown"
+   ]
+  },
+  {
+   "id": "thrower-elite-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Plains cattle-catcher who whirls corded stone bolas to break ribs and tangle legs",
+   "wears": "cowhide loincloth, horned leather cap, red scarf",
+   "colours": [
+    "ochre red",
+    "cream",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "thrower-elite-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Smith's daughter who throws many-bladed iron knives that wheel over shield rims",
+   "wears": "indigo chest wrap, indigo loincloth, iron neck rings",
+   "colours": [
+    "indigo",
+    "iron grey",
+    "copper"
+   ]
+  },
+  {
+   "id": "thrower-boss-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bear",
+   "enemy": "Great boar-hunter who hurls a roped heavy spear and hauls it back for another cast",
+   "wears": "boar-hide loincloth, boar-skull mask, rope coils",
+   "colours": [
+    "russet brown",
+    "bone white",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "thrower-boss-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Feared headhunter whose great curved hardwood throwing-blade sweeps down a whole rank and returns",
+   "wears": "small carved-skull belt, red feather bandeau, hide loincloth",
+   "colours": [
+    "ochre red",
+    "bone white",
+    "dark wood brown"
+   ]
+  },
+  {
+   "id": "alchemist-normal-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "goblin",
+   "body": "lean",
+   "enemy": "Small wild-honey gatherer who lobs stoppered gourds full of angry hornets",
+   "wears": "bark loincloth, woven beekeeper's veil, gourd belt",
+   "colours": [
+    "honey yellow",
+    "black",
+    "bark brown"
+   ]
+  },
+  {
+   "id": "alchemist-normal-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "voluptuous",
+   "enemy": "Tribal cook who hurls clay pots of burning pepper that choke and blind the squad",
+   "wears": "red cloth bandeau, wrap skirt, pepper strings",
+   "colours": [
+    "pepper red",
+    "clay brown",
+    "bone white"
+   ]
+  },
+  {
+   "id": "alchemist-elite-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Forest powder-maker who blows clouds of sleeping dust from a long hollow bone",
+   "wears": "violet flower garland, leaf loincloth, powder pouches",
+   "colours": [
+    "violet",
+    "leaf green",
+    "bone white"
+   ]
+  },
+  {
+   "id": "alchemist-elite-b",
+   "member": "war beast",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "enemy": "Man-long frilled lizard, fed on poison berries, that spits blinding venom at the squad",
+   "wears": "woven neck harness, white paint dots",
+   "colours": [
+    "poison green",
+    "ochre red",
+    "bone white"
+   ]
+  },
+  {
+   "id": "alchemist-boss-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "orc",
+   "body": "musclegut",
+   "enemy": "Feast brew-master who ladles scalding, burning brew over foes from a cauldron on his back",
+   "wears": "leather apron-loincloth, cauldron straps, wooden pig mask",
+   "colours": [
+    "charcoal",
+    "ember orange",
+    "earth brown"
+   ]
+  },
+  {
+   "id": "alchemist-boss-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Feared snake-milker who throws venom-filled gourds while live vipers coil along her arms",
+   "wears": "snakeskin bandeau, snakeskin loincloth, fang necklace",
+   "colours": [
+    "emerald green",
+    "black",
+    "ivory"
+   ]
+  },
+  {
+   "id": "hexer-normal-a",
+   "member": "shaman",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "Masked shaman whose seed-pod rattles make enemy arms and legs turn heavy",
+   "wears": "tall long-faced wooden mask, raffia skirt",
+   "colours": [
+    "bone white",
+    "charcoal",
+    "straw yellow"
+   ]
+  },
+  {
+   "id": "hexer-normal-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "curvy",
+   "enemy": "Net-weaver who ties knots in a glowing cord, and each knot tightens round a foe's limbs",
+   "wears": "knotted cord top over cloth, cord skirt",
+   "colours": [
+    "turquoise",
+    "sand yellow",
+    "earth brown"
+   ]
+  },
+  {
+   "id": "hexer-elite-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "lean",
+   "enemy": "Black-furred ritual hunter who whirls a bullroarer whose deep drone slows and sickens the squad",
+   "wears": "white spiral paint, dark loincloth, bone collar",
+   "colours": [
+    "black",
+    "bone white",
+    "ochre red"
+   ]
+  },
+  {
+   "id": "hexer-elite-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "voluptuous",
+   "enemy": "Potter who squeezes small wet clay figures of her foes until they buckle and gasp",
+   "wears": "clay-smeared chest wrap, low skirt, clay beads",
+   "colours": [
+    "clay red",
+    "cream",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "hexer-boss-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Keeper of the masks who swaps one carved face for another, each bringing a different curse",
+   "wears": "belt of masks, two-faced mask, long loincloth",
+   "colours": [
+    "ochre red",
+    "turquoise",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "hexer-boss-b",
+   "member": "shaman",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Night shaman whose cloak of living moths sheds pale dust that drags warriors into sleep",
+   "wears": "moth cloak, black bead veil, silk loincloth",
+   "colours": [
+    "moth grey",
+    "black",
+    "pale gold"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Festival fire-breather who drinks from a gourd and sweeps flame across the whole line",
+   "wears": "red loincloth, charcoal flame paint, brass armlets",
+   "colours": [
+    "flame orange",
+    "charcoal",
+    "ochre red"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-normal-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "orc",
+   "body": "thick",
+   "enemy": "Stamping dancer whose bare feet send cracking shock waves through the ground",
+   "wears": "seed-pod ankle rattles, hide top, fringe skirt",
+   "colours": [
+    "earth brown",
+    "ochre red",
+    "bone white"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-a",
+   "member": "shaman",
+   "sex": "man",
+   "people": "elf",
+   "body": "lean",
+   "enemy": "Rain-caller who tips a long rain stick and brings sharp hail down on everyone",
+   "wears": "frog mask, blue-beaded loincloth, reed cape",
+   "colours": [
+    "rain blue",
+    "reed green",
+    "bone white"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-elite-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "athletic",
+   "enemy": "War-drummer whose bone beaters roll visible thunder out of a great hide drum",
+   "wears": "fur bandeau, drum harness, blue lightning paint",
+   "colours": [
+    "storm blue",
+    "earth brown",
+    "bone white"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "bara",
+   "enemy": "Chief of the fire-mountain people who lifts his basalt staff and rains burning stones",
+   "wears": "black stone collar, ember-red loincloth, ash paint",
+   "colours": [
+    "basalt black",
+    "ember red",
+    "ash grey"
+   ]
+  },
+  {
+   "id": "area-damage-wizard-boss-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Sun-queen who turns a polished copper disc and scorches the whole field with its glare",
+   "wears": "rayed sun mask, copper bikini, white loincloth",
+   "colours": [
+    "copper",
+    "sun gold",
+    "white"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "hunk",
+   "enemy": "Fire-keeper who fights in the front rank with a spear whose hardened tip burns",
+   "wears": "singed hide loincloth, soot stripes, ember pouch",
+   "colours": [
+    "soot black",
+    "ember orange",
+    "earth brown"
+   ]
+  },
+  {
+   "id": "frontline-mage-normal-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "slender",
+   "enemy": "River warrior who winds lashing water round a short spear and strikes with both",
+   "wears": "blue wrap top, wet loincloth, river-shell beads",
+   "colours": [
+    "turquoise",
+    "pearl white",
+    "river brown"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "catfolk",
+   "body": "slender",
+   "enemy": "Masked harvest dancer whose curved sickle-sword throws cutting wind at every turn",
+   "wears": "antelope mask, swirling raffia skirt, ankle bells",
+   "colours": [
+    "straw yellow",
+    "pale green",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "frontline-mage-elite-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "curvy",
+   "enemy": "Lava-field warrior who swings a stone-edged club whose cracks glow with molten rock",
+   "wears": "black leather bandeau, obsidian-bead loincloth",
+   "colours": [
+    "obsidian black",
+    "lava orange",
+    "ochre red"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bara",
+   "enemy": "Storm-scarred champion whose war club, cut from a lightning-split tree, cracks with sparks",
+   "wears": "blue-painted fur, bone shoulder guard, charred loincloth",
+   "colours": [
+    "storm blue",
+    "charcoal",
+    "bone white"
+   ]
+  },
+  {
+   "id": "frontline-mage-boss-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "voluptuous",
+   "enemy": "High-peak chieftain who fights with an ice-bladed glaive and freezes whatever it touches",
+   "wears": "white fur bikini, goat-horn crown, fur boots",
+   "colours": [
+    "ice blue",
+    "snow white",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "summoner-normal-a",
+   "member": "shaman",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "mature",
+   "enemy": "Grey-bearded shaman who shakes a mask-staff and sends floating spirit masks to bite",
+   "wears": "long bark-cloth kilt, cowrie-shell cap, white paint",
+   "colours": [
+    "bone white",
+    "earth brown",
+    "spirit blue"
+   ]
+  },
+  {
+   "id": "summoner-normal-b",
+   "member": "shaman",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "slender",
+   "enemy": "Flute-playing shaman whose bone pipe draws glowing spirit snakes out of the grass",
+   "wears": "grass-fringe top, beaded loincloth, snake-rib necklace",
+   "colours": [
+    "spirit green",
+    "bone white",
+    "earth brown"
+   ]
+  },
+  {
+   "id": "summoner-elite-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Dance-leader who claps wooden sticks and commands empty straw costumes that walk and fight",
+   "wears": "straw shoulder cape, red loincloth, painted eyes",
+   "colours": [
+    "straw yellow",
+    "ochre red",
+    "black"
+   ]
+  },
+  {
+   "id": "summoner-elite-b",
+   "member": "shaman",
+   "sex": "woman",
+   "people": "elf",
+   "body": "curvy",
+   "enemy": "Sand-painter who pours coloured sand beasts on the ground and wakes them to fight",
+   "wears": "ochre bandeau, sand pouches, long split loincloth",
+   "colours": [
+    "ochre red",
+    "turquoise",
+    "sand yellow"
+   ]
+  },
+  {
+   "id": "summoner-boss-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bear",
+   "enemy": "Old hunting chief whose great ivory horn calls a ghostly mammoth to trample the squad",
+   "wears": "shaggy hide mantle, ivory belt, hide loincloth",
+   "colours": [
+    "ivory",
+    "ghost blue",
+    "dark brown"
+   ]
+  },
+  {
+   "id": "summoner-boss-b",
+   "member": "shaman",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Great river shaman who raises a huge spirit crocodile out of her water bowl",
+   "wears": "crocodile-tooth crown, turquoise drapes, pearl beads",
+   "colours": [
+    "turquoise",
+    "pearl white",
+    "deep green"
+   ]
+  },
+  {
+   "id": "support-mage-normal-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Drummer whose hand drum quickens his comrades' feet and steadies their spear arms",
+   "wears": "fringed loincloth, drum strap, feather headband",
+   "colours": [
+    "earth brown",
+    "ochre red",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "support-mage-normal-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "curvy",
+   "enemy": "War-painter who draws glowing ward signs on fellow warriors with quick fingers and brush",
+   "wears": "paint-stained bandeau, short skirt, paint-pot belt",
+   "colours": [
+    "turquoise",
+    "ochre red",
+    "bone white"
+   ]
+  },
+  {
+   "id": "support-mage-elite-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "orc",
+   "body": "hunk",
+   "enemy": "Totem-bearer whose carved ancestor pole wraps nearby warriors in shields of pale light",
+   "wears": "shoulder harness, woven loincloth, wooden bird mask",
+   "colours": [
+    "cedar red",
+    "bone white",
+    "pale blue"
+   ]
+  },
+  {
+   "id": "support-mage-elite-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "orc",
+   "body": "voluptuous",
+   "enemy": "Praise-singer who chants warriors' names over a thumb harp, closing cuts and stirring courage",
+   "wears": "layered bead collar, purple wrap, gold tusk-caps",
+   "colours": [
+    "royal purple",
+    "gold",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "support-mage-boss-a",
+   "member": "shaman",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "mature",
+   "enemy": "High elder whose long pipe breathes smoke that hardens like stone round his warriors",
+   "wears": "eagle-feather bonnet, open blanket robe, loincloth",
+   "colours": [
+    "smoke grey",
+    "white",
+    "ochre red"
+   ]
+  },
+  {
+   "id": "support-mage-boss-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "thick",
+   "enemy": "Hearth-mother who carries the tribe's sacred fire bowl, its warmth healing and shielding her people",
+   "wears": "red bead halter, long hide skirt, hearth-ash paint",
+   "colours": [
+    "hearth orange",
+    "earth brown",
+    "bone white"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-a",
+   "member": "shaman",
+   "sex": "man",
+   "people": "goblin",
+   "body": "slender",
+   "enemy": "Tiny shaman in a huge mask who points a long bone, burning whoever it chooses",
+   "wears": "oversized round wooden mask, moss loincloth",
+   "colours": [
+    "moss green",
+    "bone white",
+    "ochre red"
+   ]
+  },
+  {
+   "id": "witch-shaman-normal-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "curvy",
+   "enemy": "Ochre-digger who throws handfuls of red powder that marks foes and then smoulders",
+   "wears": "powder-red chest wrap, hide loincloth, powder basket",
+   "colours": [
+    "ochre red",
+    "earth brown",
+    "cream"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-a",
+   "member": "shaman",
+   "sex": "man",
+   "people": "wolfkin",
+   "body": "bear",
+   "enemy": "Smoke shaman who swings a smouldering gourd and sends ember-eyed smoke spirits to scorch foes",
+   "wears": "ash-dusted fur, bone apron, juniper wreath",
+   "colours": [
+    "ash grey",
+    "ember red",
+    "juniper green"
+   ]
+  },
+  {
+   "id": "witch-shaman-elite-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "slender",
+   "enemy": "Crow-dancer who flings cursed black feathers that stick to armour and burn slowly through",
+   "wears": "crow-skull half mask, black feather bikini, feather cloak",
+   "colours": [
+    "crow black",
+    "bone white",
+    "violet"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-a",
+   "member": "shaman",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "bara",
+   "enemy": "Great shaman of all tribes whose jawbone-hung staff brands foes with turquoise spirit fire",
+   "wears": "horned buffalo mask, bone breast-strings, raffia loincloth",
+   "colours": [
+    "turquoise",
+    "bone white",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "witch-shaman-boss-b",
+   "member": "shaman",
+   "sex": "woman",
+   "people": "Southern human",
+   "body": "curvy",
+   "enemy": "Bone-reader who tosses glowing knucklebones, and each one that lands dooms somebody nearby",
+   "wears": "white bead veil, bone-bead bikini, red mantle",
+   "colours": [
+    "bone white",
+    "dark red",
+    "gold"
+   ]
+  },
+  {
+   "id": "animal-master-normal-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "slender",
+   "enemy": "Forest tracker who slips a leopard from its beaded leash and follows with a spear",
+   "wears": "spotted loincloth, claw necklace, dotted paint",
+   "colours": [
+    "tawny gold",
+    "black",
+    "turquoise"
+   ]
+  },
+  {
+   "id": "animal-master-normal-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Western human",
+   "body": "thick",
+   "enemy": "Boar-herder who drives a bristling war boar into the enemy with a long prod",
+   "wears": "pigskin top, muddy hide skirt, tusk earrings",
+   "colours": [
+    "mud brown",
+    "charcoal",
+    "ivory"
+   ]
+  },
+  {
+   "id": "animal-master-elite-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Eastern human",
+   "body": "hunk",
+   "enemy": "Python-keeper who sends the giant snake from his shoulders to coil round and crush foes",
+   "wears": "green loincloth, scale-pattern body paint, gold armlet",
+   "colours": [
+    "jungle green",
+    "gold",
+    "earth brown"
+   ]
+  },
+  {
+   "id": "animal-master-elite-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "elf",
+   "body": "athletic",
+   "enemy": "Bird-trainer who directs a pair of tall, kicking war birds with a bone whistle",
+   "wears": "plume headdress, feather-trimmed top, feather loincloth",
+   "colours": [
+    "scarlet",
+    "charcoal",
+    "sunflower yellow"
+   ]
+  },
+  {
+   "id": "animal-master-boss-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "dragonkin",
+   "body": "hunk",
+   "enemy": "Swamp chief who fights beside a giant crested lizard, guiding its bites with a gong",
+   "wears": "lizard-crest headdress, reed loincloth, bronze bracers",
+   "colours": [
+    "swamp green",
+    "bronze",
+    "ochre red"
+   ]
+  },
+  {
+   "id": "animal-master-boss-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "voluptuous",
+   "enemy": "Lion queen who sets two black-maned lions on her enemies with a crack of her whip",
+   "wears": "mane-fur collar, gold bead bikini, long loincloth",
+   "colours": [
+    "gold",
+    "black",
+    "ochre red"
+   ]
+  },
+  {
+   "id": "monk-normal-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Western human",
+   "body": "bara",
+   "enemy": "Oiled village wrestler who grabs, throws and pins, then breathes deep to recover",
+   "wears": "thick wrestling belt, short loincloth, chalk dust",
+   "colours": [
+    "chalk white",
+    "earth brown",
+    "ochre red"
+   ]
+  },
+  {
+   "id": "monk-normal-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "Eastern human",
+   "body": "athletic",
+   "enemy": "Kick-dancer who spins on her hands and strikes with fast, sweeping heels",
+   "wears": "tight cloth bandeau, short wrap trousers, anklets",
+   "colours": [
+    "bone white",
+    "turquoise",
+    "ochre red"
+   ]
+  },
+  {
+   "id": "monk-elite-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Southern human",
+   "body": "hunk",
+   "enemy": "Prize boxer who guards with an open palm and hammers with one cord-wrapped fist",
+   "wears": "blue loincloth, corded fist wrap, charm armband",
+   "colours": [
+    "indigo",
+    "rope tan",
+    "charcoal"
+   ]
+  },
+  {
+   "id": "monk-elite-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "wolfkin",
+   "body": "curvy",
+   "enemy": "Leopard-dancer who prowls on all fours, springs, and strikes with curled bare hands",
+   "wears": "rosette body paint, spotted bandeau, spotted loincloth",
+   "colours": [
+    "tawny gold",
+    "black",
+    "bone white"
+   ]
+  },
+  {
+   "id": "monk-boss-a",
+   "member": "tribal warrior",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "musclegut",
+   "enemy": "Scarred old bone-breaker who cracks helmets with headbutts and crushes armoured men in bear-hugs",
+   "wears": "carved wooden bear mask, bear-fur loincloth, claw necklace",
+   "colours": [
+    "dark bear brown",
+    "bone white",
+    "ochre red"
+   ]
+  },
+  {
+   "id": "monk-boss-b",
+   "member": "tribal warrior",
+   "sex": "woman",
+   "people": "elf",
+   "body": "slender",
+   "enemy": "Undefeated crane-dance master who strikes with fingertips and knees, mending herself between steps",
+   "wears": "white crane mask, winged sleeves, white loincloth",
+   "colours": [
+    "crane white",
+    "black",
+    "scarlet"
+   ]
+  }
+ ],
+ "read": true
+}
