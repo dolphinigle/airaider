@@ -35,6 +35,8 @@ Then once over all: `across` (20 calls, one a role) finds the same enemy under t
 - The readers name one or two faults a faction at each reading, so a third reading would still find some.
 
 - **The ghost and the zombie of the pilot looked like living people** (the designer, point 2293). The prompt left out the kind of being, and the looks were a living person's. Fixed in E-0653 `enemy.py` (`person`, `foe`, `small`) and by `undead.py` (looks of the dead written again; the ones before in `notes/looks-before-*.json`). Six drawn (`PILOT=pilot-dead`). Haiku, not told what they are (`kind.py`): "human" for both old ones; for the new splashes ghost, ghost, spirit, zombie, zombie-like, and "troll" for the frozen wrestler.
+- **Those zombies still looked like sick people** (point 2296). Rot on a human face and a shapely build reads as illness; a skull-like face, bare bone and a lurching body read as undead. Haiku's mark for "nobody could take it for a living person" (`human.py`): 6, 7, 6 before; 9, 9, 9 now.
+- **One sample for each of the 35 types**, picked at random among each type's most common kind (`PILOT=pilot-types`), drawn to be kept: `keep.py` -> `drawn.json` (39 enemies with their four tables) and `/mnt/work/airaider-enemies-v6/`. Three splashes were drawn again on the way: an automaton that looked like a goddess, an orc that looked like an elf, a vampire in a bloody bath sheet.
 
 ## Verdict
 

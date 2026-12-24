@@ -12,3 +12,4 @@ THE LINES for each enemy:
 - "movement": true if it is a big movement they could not hold for a minute.
 - "place": the hour, the weather if outdoors, and a plain place in common words, 6 to 14 words ("At dusk, in rain, in a war camp in the woods."). It is where you would run into this enemy, built of old materials. No two places alike.
 Everyone is a grown adult, safe for work. Nobody else is in the picture. Nothing written or numbered in it.
+The body moves as its kind moves. The rotting dead (zombie, ghoul, plague bloat, bog body) lurch, stoop, drag a leg, let the head loll and the jaw hang, claw or topple into a blow; never a proud, graceful or charming human pose. Ghosts float.

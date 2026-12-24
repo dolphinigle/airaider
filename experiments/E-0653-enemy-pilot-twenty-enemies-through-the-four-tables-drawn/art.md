@@ -20,3 +20,4 @@ The fields:
 - "grip": where the weapon is in the blow: "right hand", "left hand", "both hands", "one weapon in each hand", or "body" when it fights with its body or bare hands.
 A smile is rare, and evil. No smoke, sparks or light: the game adds those too.
 Each is alone in its pictures, except for an animal or a called creature that is part of how it fights. Grown adults, safe for work.
+The body moves as its kind moves. The rotting dead (zombie, ghoul, plague bloat, bog body) lurch, stoop, drag a leg, let the head loll and the jaw hang, claw or topple into a blow; never a proud, graceful or charming human pose. Ghosts float.

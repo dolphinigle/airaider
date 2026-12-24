@@ -56,25 +56,29 @@ def check():
     K = TAB('concept'); print([collections.Counter(x[k] for x in K) for k in ('rank', 'archetype', 'sex', 'body')])
 RACE = {t['name']: t['faction'] for t in DATA}
 def race(x): p = x.get('people', ''); return RACE[x['faction']] or ({f'{k.capitalize()} human': k + 'er' for k in ('western', 'eastern', 'northern', 'southern')}.get(p) or (p if p in ('elf', 'orc', 'wolfkin', 'catfolk', 'dragonkin') else None))   # E-0654's table says each one's people
-UNDEAD = [(r'ghost|shade|wraith|banshee', 'a dead spirit with a see-through, faintly glowing body whose edges trail off into mist'), (r'zombie|bloat|ghoul|bog body', 'a walking corpse with rotting, sunken flesh, torn skin and dead eyes')]
+UNDEAD = [(r'ghost|shade|wraith|banshee', 'a dead spirit with a see-through, faintly glowing body whose edges trail off into mist'), (r'zombie|bloat|ghoul|bog body', 'a walking corpse, seen at once as an undead monster and never as a sick person')]
+MADE = [(r'living armour', 'an empty suit of armour that walks, with nobody inside'), (r'automaton|mannequin', 'a built machine and seen at once as one: hard plates with open seams, ball joints at the neck, shoulders, elbows and knees, clockwork turning in the gaps'), (r'golem', 'a built body, the same hard material all through, with cracks and joints'), (r'living statue|gargoyle', 'made of the same stone or metal all through, hair too'), (r'^slime$', 'a body of clear, dripping slime all through')]   # the made ones are no people in paint either
+def corpse(x): return x['sex'] != 'monster' and bool(re.search(UNDEAD[1][0], x.get('people', '')))
+FRAME = {'slender': 'a thin, wasted frame', 'lean': 'a thin, wasted frame', 'athletic': 'a wiry frame', 'hunk': 'a big, broad-shouldered frame', 'bara': 'a towering, massive frame', 'bear': 'a huge, heavy frame', 'musclegut': 'a huge, heavy frame', 'mature': 'a tall frame', 'curvy': 'a wide-hipped frame', 'voluptuous': 'a wide-hipped frame', 'thick': 'a heavy, broad frame'}   # a corpse gets no beauty line
 def foe(x): return 'A monster' if x['sex'] == 'monster' else 'A frightening undead foe' if any(re.search(g, x.get('people', '')) for g, _ in UNDEAD) else 'An attractive foe'
 def person(x):
     """the race words of the merc prompts, for the nine factions of one people; the others are told by their look"""
     r, m = race(x), M(); r = {k + 'er': k.capitalize() + ' human' for k in ('western', 'eastern', 'northern', 'southern')}.get(r, 'catkin' if r == 'catfolk' else r); a = lambda w: ('an ' if w[0] in 'aeiou' else 'a ') + w
     k = x.get('people', '')
     if x['sex'] != 'monster' and not r and k:   # a kind of being: always named, the dead with a line on how they look (point: "it looks like a person not a ghost")
-        w = next((v for g, v in UNDEAD if re.search(g, k)), None); k = re.sub(r'(ern) (ghost|zombie|wraith)', r'\1 human \2', k); return f"{a(k)} {x['sex']}{', ' + w if w else ''}; "
+        w = next((v for g, v in UNDEAD + MADE if re.search(g, k)), None); k = re.sub(r'(ern) (ghost|zombie|wraith)', r'\1 human \2', k); return f"{a(k)} {x['sex']}{', ' + w if w else ''}; "
     return '' if x['sex'] == 'monster' or not r else f"{a(r)} man, {m.KINW[r]}: " if x['sex'] == 'man' and r in m.KINW else f"{a(r)} {x['sex']}, {m.LOOKS[r]}; " if r in m.LOOKS else f"{a(r)} {x['sex']}; "
 cap = lambda s: s[0].upper() + s[1:]; low = lambda s: s[0].lower() + s[1:]
+def style(x): s = M().STYLE(); a = 'Expressive anime eyes, bold simple shapes in the hair and fur.'; assert a in s; return s.replace(a, 'Bold simple shapes, a strong readable monster silhouette.') if corpse(x) else s
 def splashes():
     L = {x['id']: x for x in TAB('splash')}; D = {}; d = lambda s: dot(s)
     for x in TAB('concept'):
         l = L[x['id']]; mo = x['sex'] == 'monster'; he = {'man': 'He', 'woman': 'She', 'monster': 'It'}[x['sex']]; who = x['who'].strip().rstrip('.'); who = who[0].lower() + who[1:]; pose = l['pose'].strip(); r = race(x)
-        body = '' if mo or not x['body'] else '; ' + M(x['sex']).BODY[x['body']]; look = x['look'].strip().rstrip('.')
+        body = '' if mo or not x['body'] else '; ' + FRAME[x['body']] if corpse(x) else '; ' + M(x['sex']).BODY[x['body']]; look = x['look'].strip().rstrip('.')
         p = f"A square 1024 × 1024 PNG: an anime game splash{', kemono' if x['sex'] == 'man' and r in M().KINW else ''} of an enemy, a full painted scene to every edge, with the whole figure from {'end to end' if mo else 'head to feet'}. The danger is plain at a glance; the enemy is alone in the picture. {foe(x)}: {who}. {'' if mo else cap(person(x) or 'a ' + x['sex'] + ', ')}{cap(look) if mo else low(look)}{body}."
         p += M().P.SCALES if x['sex'] == 'man' and r == 'dragonkin' else ''
-        p += '' if mo else f" {he} is a grown adult with a mature adult face and adult proportions."
-        p += (f" {he} wears {low(x['clothes'].strip().rstrip('.'))}." if x['clothes'] else '') + f" Weapon: {x['weapon'].strip().rstrip('.')}. Expression: {x['expression'].strip().rstrip('.')}. {'Dynamic action shot: ' if l['movement'] else ''}{d(pose)} {d(l['place'])}\n{M().STYLE()}\nBackground: a fully opaque image. The painted scene fills the whole square right up to every edge and corner, with no margin, border or frame.\n"
+        p += '' if mo else f" {he} was a grown adult." if corpse(x) else f" {he} is a grown adult with a mature adult face and adult proportions."
+        p += (f" {he} wears {low(x['clothes'].strip().rstrip('.'))}." if x['clothes'] else '') + f" Weapon: {x['weapon'].strip().rstrip('.')}. Expression: {x['expression'].strip().rstrip('.')}. {'Dynamic action shot: ' if l['movement'] else ''}{d(pose)} {d(l['place'])}\n{style(x)}\nBackground: a fully opaque image. The painted scene fills the whole square right up to every edge and corner, with no margin, border or frame.\n"
         open(f"{HERE}/prompts/splash-{x['id']}.txt", 'w').write(p); D['splash-' + x['id']] = []; print(x['id'], n(p))
     json.dump(D, open(W + '/splash.json', 'w'), indent=1)
 ROWS = [[315, 315, 316, 316], [330, 560, 378]]; G = 6
@@ -90,11 +94,11 @@ def template():
             if c < len(R) - 1: d.rectangle((x, 507 * r, x + G - 1, 507 * r + 500), fill='#00ffff'); x += G
     d.rectangle((0, 501, 1279, 506), fill='#00ffff'); o.save(W + '/in/template.png'); return m.size
 # in the small pictures: no see-through paint on magenta, so a ghost is told by its colours and its tail of mist (the game makes it see-through)
-SMALL = [(r'ghost|shade|wraith|banshee', " Plainly a ghost at a glance: the whole body, hair and clothes painted in the pale glowing blue-greens of a spirit, lit from within, blank shining eyes; below the hips there are no legs or feet, the body narrows into one curling tail of mist, drawn solid with an outline, and it always floats."), (r'zombie|bloat|ghoul|bog body', ' Plainly a walking corpse at a glance: rotting flesh, torn skin, dead eyes.')]
-def small(k): return next((v for g, v in SMALL if k['sex'] != 'monster' and re.search(g, k.get('people', ''))), '')
+SMALL = [(r'automaton|mannequin', ' Plainly a clockwork robot at a glance: big round brass ball joints at the shoulders, elbows, hips and knees, thick black seams between the hard plates, bare brass gears where the waist should be, a plate mask for a face with glowing lamp eyes; no skin anywhere.'), (r'ghost|shade|wraith|banshee', " Plainly a ghost at a glance: the whole body, hair and clothes painted in the pale glowing blue-greens of a spirit, lit from within, blank shining eyes; below the hips there are no legs or feet, the body narrows into one curling tail of mist, drawn solid with an outline, and it always floats."), (r'zombie|bloat|ghoul|bog body', ' Plainly an undead monster at a glance and never a sick person: green dead flesh, a skull-like face with bared teeth and burning eyes, bare bones showing, a hunched body, clawed hands.')]
+def small(k): return next((v for g, v in SMALL + [(g, f' Plainly at a glance {v}; no human skin anywhere.') for g, v in MADE] if k['sex'] != 'monster' and re.search(g, k.get('people', ''))), '')
 def text(x, k, words=False):
     """words: no splash; the concept row says what the enemy looks like (normal and elite foes have no splash in play)"""
-    mo = k['sex'] == 'monster'; r = race(k); g = GRIP[x['grip']]; st = S.STYLE['proportions'] if not mo else 'Super-deformed anime miniatures. Keep the anatomy of the creature in the splash.'
+    mo = k['sex'] == 'monster'; r = race(k); g = GRIP[x['grip']]; st = S.STYLE['proportions'].replace('expressive mature faces', 'gruesome corpse faces') if corpse(k) else S.STYLE['proportions'] if not mo else 'Super-deformed anime miniatures. Keep the anatomy of the creature in the splash.'
     skin = {'wolfkin': 'fur', 'catkin': 'fur', 'catfolk': 'fur', 'dragonkin': 'scales'}.get(r) if k['sex'] == 'man' else None; under = f' His whole body is covered in {skin}: where the clothes are torn, the same {skin} as on his arms {"shows" if skin == "fur" else "show"}.' if skin else ''
     torn = f" {'Broken' if mo else 'Torn'}, plain to see: {x['torn'].strip().rstrip('.')}.{under}" if x['torn'].strip() else ''
     he = {'man': 'He', 'woman': 'She', 'monster': 'It'}[k['sex']]; c = lambda f: k[f].strip().rstrip('.'); full = (c('look') if mo else 'an attractive adult ' + re.sub(r'^an? ', '', person(k) or k['sex'] + ', ') + low(c('look')) + ('; ' + M(k['sex']).BODY[k['body']] if k['body'] else '')) + (f". {he} wears {low(c('clothes'))}" if k['clothes'] else '') + f". Weapon: {c('weapon')}. Usual expression: {c('expression')}"

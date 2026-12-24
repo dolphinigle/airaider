@@ -10,4 +10,6 @@ What each picture is for:
 - blow: how it hits, one blow with what it fights with. A caster's blow is its spell, a summoner's its call, a helper's its help.
 - defeated: what is left of it on the ground: fallen, slumped, kneeling, collapsed into a heap, or only remains (an empty armour, a puddle, a scatter of bones). It suits what it is made of.
 
+The body moves as its kind moves. The rotting dead (zombie, ghoul, plague bloat, bog body) lurch, stoop, drag a leg, let the head loll and the jaw hang, claw or topple into a blow; never a proud, graceful or charming human pose. Ghosts float.
+
 IDEAS. A handful for each picture, from other games and old books, dealt at random. Hundreds of other enemies are dealt the same lines, so a line taken as it stands is a repeat. Let them wake up your own, or leave them all for what only this enemy would do. The ideas for the blow come as start / finish; yours is one phrase for the whole movement. No two of these enemies do the same thing.
