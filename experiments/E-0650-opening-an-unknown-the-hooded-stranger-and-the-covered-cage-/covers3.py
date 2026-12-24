@@ -16,3 +16,11 @@ if __name__ == '__main__':
         for f, im in zip(FL, cut('c14-' + w, 4)): dye(im, stars[f]).save(f'{O}f-{w}-{f}.webp', quality=92, method=5)
     if os.path.exists(H + '/raw/pics/c14-loose.png'):
         for i, im in enumerate(cut('c14-loose', 8)): im.save(f"{O}f-loose-{'cage' if i > 3 else 'cloak'}-{FL[i % 4]}.webp", quality=92, method=5)
+    # Round 15: the varied covers, their flying cloths and the races' loose things
+    R = ['wolfkin', 'elf', 'northern', 'dragonkin']
+    ST = {'cloak': dict(melee=4, athletics=2, magic=3, cooking=2, wolfkin=5, elf=3, northern=2, dragonkin=3), 'cage': dict(melee=3, athletics=2, magic=4, cooking=2, wolfkin=3, elf=2, northern=3, dragonkin=2)}
+    for g, names in (('skill', FL), ('race', R)):
+        for w in ('cloak', 'cage'):
+            for part, suf in (('', ''), ('fly-', '-fly')):
+                for f, im in zip(names, cut(f'c15-{g}-{w}{suf}', 4)): dye(im, ST[w][f]).save(f'{O}f-{part}{w}-{f}.webp', quality=92, method=5)
+    for i, im in enumerate(cut('c15-race-loose', 8)): im.save(f"{O}f-loose-{'cage' if i > 3 else 'cloak'}-{R[i % 4]}.webp", quality=92, method=5)
