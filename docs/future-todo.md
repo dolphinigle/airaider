@@ -964,3 +964,11 @@ The designer (2026-12-20), verbatim: "add a todo: for v6 quests, we just want on
 The designer (2026-12-24), verbatim: "add note for v6: dismissing/let going a merc/captive should only let go after you press end week". In v5 they are gone the moment you press it. Owed in v6: Dismiss (a merc) and Let go (a captive) only mark the person; they leave when the player presses End week.
 
 *Claude's reading, to confirm when it is built:* until End week the person shows as leaving and the player can take it back; the same holds for a Stranger turned away on the Unknowns screen (point 1884). Open: whether the bed or cell, the Job and the relic free up at once or at End week.
+
+## FT-114 — v6: sales at the Broker's Hall and the Contracts Office happen at End week
+
+**Status:** open, v6 · **Reported:** 2026-12-24 (D-1103 point 2221)
+
+The designer (2026-12-24), verbatim: "broker hall pls add note in v6 the sale should not be instant for both broker hall and contract office but triggers at week end instead" / "contract office, the unit being loaned stand there. broker hall: the captive bieng sold is displaeyd there". In v5 a captive's sale, a side quest's handover and a Supply delivery pay the moment you press them; only a Merc loan already pays at End week. Owed in v6: all of them are only marked during the week, then paid and handed over at End week, and until then the captive being sold stands in the Broker's Hall and the merc being loaned in the Contracts Office. The same idea as FT-113 (dismissing, letting go).
+
+*Claude's reading, to confirm when it is built:* the player can take a marked sale back until End week; a Supply's goods are set aside at once, so they are not spent twice; the captive keeps its pen until it leaves; the gold cannot be spent before End week.

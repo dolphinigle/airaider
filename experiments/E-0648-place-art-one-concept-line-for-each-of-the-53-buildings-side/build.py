@@ -15,7 +15,7 @@ def mark(r): return '' if not r['accepted'] else ('accepted picture, kept' if r[
 # the core page's table
 md = []
 for k in KINDS:
-    md += [f'\n#### {k}\n', '| Building | The space | Its things | Workers | In the worker\'s sprite, never in the room |', '|---|---|---|---|---|']
+    md += [f'\n#### {k}\n', '| Building | The space | Its things | Who stands there | In the worker\'s sprite, never in the room |', '|---|---|---|---|---|']
     for r in rows:
         if r['kind'] == k: md.append(f"| **{r['building']}**{' ('+mark(r)+')' if mark(r) else ''} | {r['space']} | {r['things']} | {r['workers']} | {r['sprite']} |")
 doc = R/'docs/design/place-art.md'; t = doc.read_text(); a, b = '<!-- table:start -->', '<!-- table:end -->'
@@ -25,7 +25,7 @@ e = html.escape
 def row(r):
     pic = f'<img src="{uri(src(r["accepted"]), 420, 78)}" alt="The accepted picture of the {e(r["building"])}">' if r['accepted'] else ''
     m = f'<small>{e(mark(r)).capitalize()}</small>' if mark(r) else ''
-    return f'<article id="{e(r["building"]).lower().replace(" ","-").replace("&#x27;","")}">{pic}<div class="n"><h3>{e(r["building"])}</h3>{m}</div><p class="s"><b>{e(r["space"][0].upper()+r["space"][1:])}.</b></p><p class="t">{e(r["things"][0].upper()+r["things"][1:])}.</p><p class="w">Workers: {e(r["workers"])}. Sprite: {e(r["sprite"])}</p></article>'
+    return f'<article id="{e(r["building"]).lower().replace(" ","-").replace("&#x27;","")}">{pic}<div class="n"><h3>{e(r["building"])}</h3>{m}</div><p class="s"><b>{e(r["space"][0].upper()+r["space"][1:])}.</b></p><p class="t">{e(r["things"][0].upper()+r["things"][1:])}.</p><p class="w">Who stands there: {e(r["workers"])}. Sprite: {e(r["sprite"])}</p></article>'
 secs = ''.join(f'<section id="{k.split()[0].lower()}" class="band"><h2>{k} <span>{sum(r["kind"]==k for r in rows)}</span></h2><p class="f"><b>Facade details.</b> {e(FACADE[k])}</p><div class="g">{"".join(row(r) for r in rows if r["kind"]==k)}</div></section>' for k in KINDS)
 page = (H/'page.src.html').read_text().replace('{{HERO}}', uri(IMG/'final/mixed-T3.jpg', 1500, 82)).replace('{{SECS}}', secs).replace('{{NAV}}', ''.join(f'<a href="#{k.split()[0].lower()}">{k}</a>' for k in KINDS))
 (H/'raw').mkdir(exist_ok=True); (H/'raw/page.html').write_text(page); print(len(rows), 'rows;', len(page)//1024, 'KB')
