@@ -3742,5 +3742,605 @@
    "defeated": "She lies sprawled on her back under her long musket, the tricorne over her eye.",
    "grip": "both hands"
   }
+ },
+ "demons-guardian-normal-a": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "demons-guardian-normal-a",
+   "faction": "Demons",
+   "archetype": "Guardian",
+   "rank": "normal",
+   "who": "Squat tortoise-shelled brute that turns its spiked back to every blow, then snaps with its beak.",
+   "member": "demon brutes",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Man-high and twice as wide, domed obsidian shell set with brass-tipped spikes, wrinkled crimson hide, horned snapping-turtle head, thick muscled arms, pillar-like clawed legs",
+   "expression": "grumpy, immovable glower",
+   "clothes": "Broad black leather belt with a heavy brass ring buckle",
+   "weapon": "Spiked shell and heavy hooked beak",
+   "colours": [
+    "obsidian",
+    "crimson",
+    "brass"
+   ]
+  },
+  "splash": {
+   "pose": "It hunches with its spiked shell turned to the viewer, glowering back over its shoulder and snapping its hooked beak.",
+   "movement": false,
+   "place": "Grey morning drizzle, on a narrow stone causeway through a marsh."
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "ghosts-sniper-elite-a": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "ghosts-sniper-elite-a",
+   "faction": "Ghosts",
+   "archetype": "Sniper",
+   "rank": "elite",
+   "who": "Blindfolded soldier ghost who aims a long musket by the sound of heartbeats",
+   "member": "the restless dead",
+   "sex": "man",
+   "people": "Western ghost",
+   "body": "lean",
+   "look": "Five bullet holes glowing through his chest, blue light in empty eye sockets, gaunt bone-pale face, stubble, shaggy light brown hair, see-through body",
+   "expression": "head tilted, listening",
+   "clothes": "White blindfold, faded blue uniform coat unbuttoned over a bare chest, white breeches, black gaiters, cut rope on one wrist",
+   "weapon": "Very long black-barrelled musket",
+   "colours": [
+    "faded blue",
+    "shroud white",
+    "powder black"
+   ]
+  },
+  "splash": {
+   "pose": "he turns one ear toward the viewer, listening with blindfolded face tilted aside, while his long musket swings slowly to the sound",
+   "movement": false,
+   "place": "At first light in thin fog, against a pocked brick barracks wall"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "northern-jarldom-animal-master-boss-b": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "northern-jarldom-animal-master-boss-b",
+   "faction": "Northern Jarldom",
+   "archetype": "Animal Master",
+   "rank": "boss",
+   "who": "Mistress of the war beasts, who commands a colossal pale elk with bronze-tipped antlers.",
+   "member": "beast-wardens",
+   "sex": "woman",
+   "people": "Northern human",
+   "body": "curvy",
+   "look": "Proud long-necked beauty, golden-fair skin, loose caramel hair to her waist, large dark doe-brown eyes, red stripe painted on each cheek",
+   "expression": "chin raised, imperious",
+   "clothes": "Fawn suede corset, short suede skirt slit at the side, bronze antler circlet, blood red cloak, tall fawn boots",
+   "weapon": "bronze command rod and colossal bronze-antlered elk",
+   "colours": [
+    "pale fawn",
+    "bronze",
+    "blood red"
+   ]
+  },
+  "splash": {
+   "pose": "She strides at the viewer, chin raised, imperious, bronze rod swung forward as her colossal pale bronze-antlered elk rears behind her.",
+   "movement": true,
+   "place": "red autumn evening, light rain, wide gravel riverbed below dark pines"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "beasts-area-damage-wizard-elite-a": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "beasts-area-damage-wizard-elite-a",
+   "faction": "Beasts",
+   "archetype": "Area Damage Wizard",
+   "rank": "elite",
+   "who": "Riderless wild stallion whose stamping hooves send cracks and stone shards rushing outward.",
+   "member": "wild beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Tall, heavy-muscled slate stallion, wind-torn black mane and tail, tan muzzle, rolling dark eyes, huge feathered hooves crusted with stone",
+   "expression": "flared nostrils, wild-eyed",
+   "clothes": "",
+   "weapon": "stone-crusted hooves that split the earth",
+   "colours": [
+    "slate",
+    "black",
+    "tan"
+   ]
+  },
+  "splash": {
+   "pose": "It smashes both stone-crusted forehooves down, cracks and shards bursting towards the viewer, wild-eyed, nostrils flared.",
+   "movement": true,
+   "place": "On a windy, bright afternoon, in an abandoned stone quarry."
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "greenskins-monk-normal-a": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "greenskins-monk-normal-a",
+   "faction": "Greenskins",
+   "archetype": "Monk",
+   "rank": "normal",
+   "who": "A nimble pot-bellied ogre who bowls foes over with belly-bumps and chews healing swamp roots.",
+   "member": "ogres",
+   "sex": "man",
+   "people": "ogre",
+   "body": "musclegut",
+   "look": "Huge, mossy green skin, great round drum-hard belly painted with a red spiral, wide jowly face, stubby tusks, small hazel eyes, tufty brown hair.",
+   "expression": "puffed-up, chewing scowl",
+   "clothes": "Yellow-brown hide loincloth, bundle of knobbly pale roots hanging from a thick rope belt, frayed rope anklets, bare chest and feet.",
+   "weapon": "Enormous hard belly and thick forearms",
+   "colours": [
+    "mossy green",
+    "root yellow",
+    "red"
+   ]
+  },
+  "splash": {
+   "pose": "He sails through the air belly first at the viewer, thick arms thrown back, chewing a root with a puffed-up scowl.",
+   "movement": true,
+   "place": "Sunny late morning, mild, in a trampled turnip field"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "celestials-heavyweight-normal-b": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "celestials-heavyweight-normal-b",
+   "faction": "Celestials",
+   "archetype": "Heavyweight",
+   "rank": "normal",
+   "who": "Thick white constrictor of the host that slowly rears, drops and crushes in its coils.",
+   "member": "heavenly beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Wagon-long white serpent, barrel-thick body, smooth pearl scales, dawn-rose belly, blunt heavy head, milky pink eyes, small gold halo.",
+   "expression": "sleepy, patient stare",
+   "clothes": "Three broad gold rings stacked around its neck just below the head.",
+   "weapon": "Crushing coils and a heavy blunt head",
+   "colours": [
+    "pearl",
+    "silver",
+    "dawn rose"
+   ]
+  },
+  "splash": {
+   "pose": "It rears high on its thick coils, blunt head hanging over the viewer, ready to drop, with a sleepy, patient stare.",
+   "movement": false,
+   "place": "Warm noon, in a dry stone cistern with light falling from above"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "plants-support-mage-elite-a": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "plants-support-mage-elite-a",
+   "faction": "Plants",
+   "archetype": "Support Mage",
+   "rank": "elite",
+   "who": "An arching lily-of-the-valley walker whose glowing bells ring out shields for its allies.",
+   "member": "walking plants",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Tall arching stem like a shepherd's crook, rows of head-sized white bells glowing soft gold, two broad cloak-like leaves, creeping white roots",
+   "expression": "bowed, solemn stillness",
+   "clothes": "",
+   "weapon": "ringing golden bells and broad sweeping leaves",
+   "colours": [
+    "bell white",
+    "deep green",
+    "soft gold"
+   ]
+  },
+  "splash": {
+   "pose": "It bows its tall stem solemnly toward the viewer, two broad leaves spread like a cloak, golden rings of light spreading from its bells.",
+   "movement": false,
+   "place": "Hushed grey dawn, a shadowy cloister garden with stone arches"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "bandits-balanced-fighter-elite-b": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "bandits-balanced-fighter-elite-b",
+   "faction": "Bandits",
+   "archetype": "Balanced Fighter",
+   "rank": "elite",
+   "who": "Gang lieutenant who keeps robbers and victims in line with a heavy cutlass.",
+   "member": "outlaws",
+   "sex": "woman",
+   "people": "orc",
+   "body": "curvy",
+   "look": "Grey-green skin, full lips over small tusks, undercut with long dark hair swept to one side, yellow eyes, brass ring through one tusk.",
+   "expression": "barking an order",
+   "clothes": "Stolen navy officer's coat with brass buttons and epaulettes worn open, brown leather bra, tight brown breeches, wide brass-buckled belt, tall boots.",
+   "weapon": "heavy brass-hilted cutlass",
+   "colours": [
+    "navy",
+    "brass",
+    "brown"
+   ]
+  },
+  "splash": {
+   "pose": "She points her heavy cutlass straight at the viewer and barks the order to attack, glaring at them along the blade.",
+   "movement": false,
+   "place": "morning, clear sky, a log stockade gate in the woods"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "dragon-throne-frontline-mage-normal-b": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "dragon-throne-frontline-mage-normal-b",
+   "faction": "Dragon Throne",
+   "archetype": "Frontline Mage",
+   "rank": "normal",
+   "who": "Shrine blade-keeper who fights up close with two glowing short swords of ember-glass.",
+   "member": "fire priests",
+   "sex": "woman",
+   "people": "dragonkin",
+   "body": "athletic",
+   "look": "Olive skin, chestnut hair in a high ponytail, amber eyes, ridged brown dragon horns, pointed ears, orange tail, amber-scaled shoulders",
+   "expression": "alert, set lips",
+   "clothes": "Orange chest wrap, deep crimson skirt split at both hips, gold bracers, flat laced sandals",
+   "weapon": "Two glowing amber ember-glass short swords",
+   "colours": [
+    "ember orange",
+    "amber",
+    "deep crimson"
+   ]
+  },
+  "splash": {
+   "pose": "She crosses two glowing ember-glass short swords in front of her, alert amber eyes watching the viewer between the blades.",
+   "movement": false,
+   "place": "dusk, a shrine sword room with wooden racks and paper screens"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "mermen-hexer-elite-a": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "mermen-hexer-elite-a",
+   "faction": "Mermen",
+   "archetype": "Hexer",
+   "rank": "elite",
+   "who": "A horse-sized cuttlefish whose skin ripples in hypnotic bands that slow everyone watching.",
+   "member": "krakens and sea beasts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Horse-sized broad oval body, rippling skirt fin, skin striped in moving violet, gold and teal, huge W-shaped pupils, eight short arms held forward.",
+   "expression": "cold, unblinking stare",
+   "clothes": "",
+   "weapon": "hypnotic flashing skin, two long snatching tentacles",
+   "colours": [
+    "violet",
+    "gold",
+    "teal"
+   ]
+  },
+  "splash": {
+   "pose": "It hovers head-on, skin flashing in hypnotic bands, two long tentacles snaking out toward the viewer, its cold eyes never blinking.",
+   "movement": false,
+   "place": "Afternoon, underwater in a clear blue lagoon with shafts of sun"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "devils-shooter-boss-a": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "devils-shooter-boss-a",
+   "faction": "Devils",
+   "archetype": "Shooter",
+   "rank": "boss",
+   "who": "Archdevil poet of hell whose wings of golden quill pens loose volleys of needle-sharp nibs",
+   "member": "archdevils",
+   "sex": "man",
+   "people": "devil",
+   "body": "hunk",
+   "look": "Golden-tan lord with two great wings made of golden quills, curling wine-dark horns, honey-blond curls, light stubble, wine-red eyes, ink-black fingertips",
+   "expression": "lazy, smouldering gaze",
+   "clothes": "Cream silk shirt open to the waist and slipping off one shoulder, tight wine breeches, black neck ribbon, gold-embroidered sash",
+   "weapon": "golden wing quills with needle-sharp nibs",
+   "colours": [
+    "cream",
+    "contract gold",
+    "wine"
+   ]
+  },
+  "splash": {
+   "pose": "He reclines in the air, great quill wings fanned with every golden nib pointed at the viewer, giving them a lazy, smouldering gaze.",
+   "movement": false,
+   "place": "At warm sunset, on the marble balcony of a seaside palace"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "vampires-rogue-normal-a": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "vampires-rogue-normal-a",
+   "faction": "Vampires",
+   "archetype": "Rogue",
+   "rank": "normal",
+   "who": "Lean man-sized black bat that darts in, slashes with hooked thumbs and flits away.",
+   "member": "giant bats",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "man-sized narrow bat, sleek black fur, rust red throat, ash grey wing skin, ragged notched ears, short wrinkled snout, small bright red eyes",
+   "expression": "twitchy, bared needle teeth",
+   "clothes": "",
+   "weapon": "hooked thumb claws on its wings",
+   "colours": [
+    "black",
+    "rust red",
+    "ash grey"
+   ]
+  },
+  "splash": {
+   "pose": "It dives from above with wings folded back and hooked thumb claws reaching, needle teeth bared, red eyes on the viewer.",
+   "movement": true,
+   "place": "Dusk, under the rafters of an abandoned hay barn"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "constructs-single-target-wizard-normal-b": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "constructs-single-target-wizard-normal-b",
+   "faction": "Constructs",
+   "archetype": "Single Target Wizard",
+   "rank": "normal",
+   "who": "A floating burning-glass ringed with claws that focuses one searing white beam.",
+   "member": "clockwork machines",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Shield-sized glass lens floating like a huge eye, geared brass ring around it, eight hooked claws closing like lashes, white glare at its centre",
+   "expression": "piercing blank stare",
+   "clothes": "",
+   "weapon": "searing white beam from its lens",
+   "colours": [
+    "brass",
+    "clear glass",
+    "white gold"
+   ]
+  },
+  "splash": {
+   "pose": "It hovers at eye height with all its hooked claws spread open, a searing white beam starting from its blank, piercing lens.",
+   "movement": false,
+   "place": "On a cloudless noon, in a stone courtyard with a dry fountain."
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "zombies-summoner-boss-a": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "zombies-summoner-boss-a",
+   "faction": "Zombies",
+   "archetype": "Summoner",
+   "rank": "boss",
+   "who": "Living orc rot-priest who sows mould in fresh graves and commands what climbs out",
+   "member": "corpse-callers",
+   "sex": "man",
+   "people": "orc",
+   "body": "bara",
+   "look": "Massive living orc, deep green skin, one broken tusk, long black dreadlocks threaded with mushrooms, bright orange eyes, spore-dusted scarred chest",
+   "expression": "commanding snarl",
+   "clothes": "Moss-green robe open to the waist, mantle of orange shelf fungus across both shoulders, bulging leather seed pouches on his belt",
+   "weapon": "gnarled sowing staff, handfuls of glowing spores",
+   "colours": [
+    "moss green",
+    "fungus orange",
+    "bog peat"
+   ]
+  },
+  "splash": {
+   "pose": "He flings a handful of glowing spores wide, his gnarled sowing staff held upright, snarling an order with orange eyes on the viewer.",
+   "movement": true,
+   "place": "Damp dusk, among rows of fresh graves at a forest edge"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "skeletons-berserker-normal-a": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "skeletons-berserker-normal-a",
+   "faction": "Skeletons",
+   "archetype": "Berserker",
+   "rank": "normal",
+   "who": "Skeleton prisoner in irons who rushes in, whipping his broken shackle chains.",
+   "member": "skeletons",
+   "sex": "man",
+   "people": "skeleton",
+   "body": "",
+   "look": "Bent wiry skeleton, tally marks scratched all over the ribs, long matted grey beard, cracked skull, wild white eye-lights",
+   "expression": "screaming, jaw wide",
+   "clothes": "heavy rusty iron manacles at wrists and ankles, ragged dirty-grey prison trousers torn at the knee",
+   "weapon": "two long broken shackle chains on his wrists",
+   "colours": [
+    "bone",
+    "rust",
+    "dirty grey"
+   ]
+  },
+  "splash": {
+   "pose": "he sprints at the viewer, both broken chains whipping above his head, jaw wide in a scream, white eyes wild.",
+   "movement": true,
+   "place": "midnight, a long dungeon corridor with open iron cell doors"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "slimes-witch-shaman-elite-b": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "slimes-witch-shaman-elite-b",
+   "faction": "Slimes",
+   "archetype": "Witch / Shaman",
+   "rank": "elite",
+   "who": "A dead stag worn by teal slime, flicking burning curse-drips from its antlers to mark foes.",
+   "member": "slime-ridden hosts",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Tall dead stag, grey-brown hide hanging open over bare ribs, glowing teal slime packed inside, bone-white skull face, slime curtains strung between wide antlers",
+   "expression": "vacant, glowing sockets",
+   "clothes": "",
+   "weapon": "wide bone-white antlers dripping cursed teal slime",
+   "colours": [
+    "grey brown",
+    "teal",
+    "bone white"
+   ]
+  },
+  "splash": {
+   "pose": "It lowers its wide antlers at the viewer, burning teal drips swinging from them, its glowing sockets vacant.",
+   "movement": false,
+   "place": "At dawn, in silver mist, in a birch wood with bare branches"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "inquisitors-paladin-boss-a": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "inquisitors-paladin-boss-a",
+   "faction": "Inquisitors",
+   "archetype": "Paladin",
+   "rank": "boss",
+   "who": "The Grand Master of the order, whose planted greatsword makes healing ground around his knights.",
+   "member": "knights",
+   "sex": "man",
+   "people": "Western human",
+   "body": "hunk",
+   "look": "Classically handsome face, light tan skin, dark wavy hair greying at the temples, short dark beard, luminous grey eyes",
+   "expression": "solemn, unshakable resolve",
+   "clothes": "Sculpted white plate inlaid with gold, open-faced winged helm, long crimson cloak, gold sword belt",
+   "weapon": "Gold-hilted greatsword shining along the blade",
+   "colours": [
+    "white",
+    "gold",
+    "crimson"
+   ]
+  },
+  "splash": {
+   "pose": "He kneels on one knee, driving the shining greatsword into the floor, cracks of light racing toward the viewer, his gaze solemn and unshakable.",
+   "movement": true,
+   "place": "At dawn, a great stone hall with a long crimson carpet"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "eldritch-artillerist-boss-b": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "eldritch-artillerist-boss-b",
+   "faction": "Eldritch",
+   "archetype": "Artillerist",
+   "rank": "boss",
+   "who": "Cathedral come alive that opens every throat at once, its joined scream striking everyone.",
+   "member": "the changed",
+   "sex": "monster",
+   "people": "",
+   "body": "",
+   "look": "Black stone and bruise-magenta flesh grown into a crooked cathedral, spires opening as ringed throats, doors lined with ivory teeth, rose window an eye, buttresses crawling like legs.",
+   "expression": "every throat screaming",
+   "clothes": "",
+   "weapon": "joined scream from dozens of toothed throats",
+   "colours": [
+    "raw pink",
+    "ivory",
+    "bruise magenta"
+   ]
+  },
+  "splash": {
+   "pose": "It drags itself forward on crawling buttresses, every toothed throat screaming at once, its great rose window eye glaring at the viewer.",
+   "movement": true,
+   "place": "At midnight, under racing clouds, in an empty old city square"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "insects-thrower-boss-a": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "insects-thrower-boss-a",
+   "faction": "Insects",
+   "archetype": "Thrower",
+   "rank": "boss",
+   "who": "Infested sea-raider, once famous, leaping on locust legs and hurling silk-roped harpoons.",
+   "member": "the infested",
+   "sex": "man",
+   "people": "Northern human",
+   "body": "bear",
+   "look": "Weathered fair skin, big hairy chest, braided blond beard, ice-blue faceted eyes, olive locust legs from the knees down, parasite at nape",
+   "expression": "roaring, sightless rage",
+   "clothes": "torn grey sealskin kilt with a wide belt, black chitin plates grown over both shoulders, ice-blue woollen arm wraps, bare chest",
+   "weapon": "heavy barbed iron harpoons on silk ropes",
+   "colours": [
+    "ice blue",
+    "olive green",
+    "chitin black"
+   ]
+  },
+  "splash": {
+   "pose": "He leaps high on his locust legs with a barbed harpoon drawn back to hurl, roaring in sightless rage.",
+   "movement": true,
+   "place": "Stormy grey morning, a rocky beach with a wrecked longship"
+  },
+  "sprite": {},
+  "art": {}
+ },
+ "cultists-alchemist-boss-b": {
+  "round": "pilot-poses",
+  "concept": {
+   "id": "cultists-alchemist-boss-b",
+   "faction": "Cultists",
+   "archetype": "Alchemist",
+   "rank": "boss",
+   "who": "Mother Nightshade, a poison-proof catfolk who drinks half a vial and throws the rest",
+   "member": "cultists",
+   "sex": "woman",
+   "people": "catfolk",
+   "body": "voluptuous",
+   "look": "Ripe, elegant adult face, dusky skin, black cat ears and tail, long dark purple hair, glowing poison-green eyes, green-stained lips",
+   "expression": "sly, poisonous smirk",
+   "clothes": "Black velvet gown with a deep neckline and slit to the hip, garters full of vials, purple-lined black hood, long gloves",
+   "weapon": "Glass vials of glowing green poison",
+   "colours": [
+    "black",
+    "nightshade purple",
+    "poison green"
+   ]
+  },
+  "splash": {
+   "pose": "She holds a half-drunk glowing vial at her green lips and another ready to throw, smirking slyly at the viewer.",
+   "movement": false,
+   "place": "Moonrise, a glass-roofed poison garden full of purple flowers"
+  },
+  "sprite": {},
+  "art": {}
  }
 }

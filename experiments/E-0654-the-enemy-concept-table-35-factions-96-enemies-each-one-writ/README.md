@@ -51,4 +51,8 @@ Yes. One writer that plans the whole faction, a reader for sense, then one readi
 
 ## Next
 
-Tables 3 and 4 for the whole set, then drawing, on the designer's word.
+The designer accepted table 2 and its 20 samples (`PILOT=pilot-poses`, `pick2.py`; point 2331) and wants the other tables written.
+
+1. **Table 3, sprite ideas, then table 4, sprite sentences, for all 3,360,** the way `splashes.py` did table 2: one writer a faction (Opus low), a reader a faction, one reading across the factions, the older rules by code. Briefs that worked in the pilots: E-0653 `sprite.md` and `art.md` (steps `sprite`, `art` in its `enemy.py`; six ideas of 3 to 8 words, seven sentences of 8 to 16 words plus who, torn, grip). **No overspecifying** (the designer: "pls ensure you dont overspeccc for these tables as well"): what the enemy does in plain words, one action a sprite; no feet, fingers, angles, brows or left and right limbs, no list of details, nothing the splash already shows; let the model compose. Cut the two briefs before adding to them, and have a reader name overspecified lines. Try two factions first, read them, then the rest. Drawn enemies keep their rows (`drawn.json`); the 20 of `pilot-poses` have a splash and no rows yet.
+2. Then a pilot of about 20 sheets, the 20 of `pilot-poses` first, since their splashes are done.
+3. Bulk drawing only on the designer's word (on the API about $83 for all on Batch, bosses $28, one a faction and rank $3).
