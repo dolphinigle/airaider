@@ -2,11 +2,11 @@
 id: E-0642
 title: Building screen for v6: several layouts as a clickable mock, a production building with its tiles and a general one
 date: 2026-12-23
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: "How should v6's building screen be laid out, for a production building with its tiles and for a general one?"
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: "The room in close-up with its crew and cards, toggles at the top left, one tabbed panel at the right; production tiles are little places of work in v5's plain grid, and every other kind of building keeps the same frame with its own panel. All fifteen screens accepted (pt 2210)."
+decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -172,3 +172,5 @@ The banner numeral takes the star tiers' colours (I bronze, II green, III blue, 
 **Drawn and checked** (Haiku against the mockups, doubtful claims looked at twice). The three edits had changed more than the mark (the smithy lost its skill requirements), so only the marks were pasted onto the accepted pictures (`merge-marks.py`, boxes measured from where the two differ). First draws turned people into others: Fenn a human, Rakh and Jaro wolves, Kell another man, Nahir missing from his room. Redrawn with the people's real portraits as the last reference and each one's kind named (`compose-fix18.py`): all right. The War Room's crossed-out goods pasted from an edit. Left: Bjarn's stars are 5 for 4 in the Broker's Hall and Prison, Tarek's 3 for 4 in the Hall; Bjarn looks like a woman among the Prison's pens.
 
 Lesson: a screen with named people needs their portraits attached and their kind said in words; a mockup's 60-pixel face is not enough.
+
+**Accepted** (point 2210): "looks good. save and record, they are going to be the acepted concept arts". The fifteen screens and the six sheets of rooms and cells are in `docs/img/concept-art/screens/`; what they settle and their small slips stand in [concept-art.md](../../docs/design/concept-art.md) section 5.
