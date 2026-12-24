@@ -1,0 +1,251 @@
+"""E-0658: the one functional read of the drawn v6 sheets: one Haiku call for each row of the sheet (the first one also reads the height), answers kept in
+FX/raw, turned into data by code (build), so a better rule never needs a new read.
+  python3 -B read.py pilot|bulk                resumable; FX/STOP ends it; no call starts after END_AT
+  python3 -B read.py build [names]             FX/raw -> FX/data/<sheet>.json, FX/points.json (all), FX/failed.json
+  python3 -B read.py overlay names             FX/overlay/<sheet>.jpg"""
+import glob, queue, random, threading; from fxlib import *; from cuts import load
+G = [NM[:5], NM[5:10], NM[10:]]; RAW, DATA, OVER = FX + '/raw', FX + '/data', FX + '/overlay'; [os.makedirs(d, exist_ok=True) for d in (RAW, DATA, OVER)]
+ART = {'work': 'a', 'work-b': 'b'}; EXTRA = ['crown', 'shoulderF', 'shoulderB', 'footR', 'footL']; CORE = {'crown': .06, 'head': .24, 'neck': .42, 'chest': .5, 'belt': .68}   # E-0634 endtoend.py: where they are on a standing chibi
+UP = {'idle', 'talk', 'walk', 'walk-b', 'windup'}; _T = {}; SLOTS = threading.Semaphore(3)     # never more than 3 calls at once; two more threads make the next pictures ready
+def rows(t):
+    if t not in _T:
+        A = {r['id']: r['art'] for r in json.load(open(glob.glob(REPO + '/experiments/E-0646*/table/' + t + '.json')[0]))}; R = {}
+        for f in glob.glob(glob.glob(REPO + '/experiments/E-0564*')[0] + f'/tables/{t}/rows/*.json'):
+            d = json.load(open(f))
+            for r in d if isinstance(d, list) else [d]: R[r['id']] = r
+        _T[t] = A, R
+    return _T[t]
+def person(u): t, i = u.split('--', 1); A, R = rows(t); return R[i], A[i]
+def hint(u, g):
+    r, a = person(u); h = f"{r['name']}. Gear: {r['kit']}. What each cell shows: " + ' '.join(f"{n}: {a[ART.get(n, n)]}" for n in g if a.get(ART.get(n, n)))
+    if g is G[2]: h += f" walk, walk-b: carries {a['carry']}." if a.get('carry') else ''
+    if g is G[1] and a.get('other'): h += ' The flat dark silhouette in the work cells is another person: never give points of it.'
+    return h
+HEIGHT = """You get 2 images of ONE character sprite from a 2D side-view fantasy game.
+
+Task 1, the height (image 1). Image 1 shows the idle pose, enlarged, with a ruler on both sides that counts pixels from the top of the image: a tick every 10, a line and a number every 50. Give two ruler readings, each to 5 pixels:
+- "skull_top": the top of the character's head: the skull with the hair lying on it counted; not ears, horns, a hood's point, a hat's or helmet's crest, a plume, spikes, hair sticking straight up, or anything held up. Under a hat, helmet or hood give the place where the top of the skull must be.
+- "feet_bottom": the bottom of the feet (the soles), where the character stands.
+
+Task 2, the points (image 2). """
+def ask(u, k, fr, tag=''):
+    f = f'{RAW}/{u}-{k}{tag}.json'
+    if os.path.exists(f): return
+    g = G[k]; j = f'{FX}/tmp/{u}-{k}{tag}.jpg'; at = montage([(n, fr[n]['im']) for n in g], j); size = Image.open(j).size; q = question(g, size, hint(u, g)); im = [(j, '')]
+    if k == 0:
+        jr = f'{FX}/tmp/{u}-ruler{tag}.jpg'; z = ruler(fr['idle']['im'], jr); im = [(jr, 'Image 1, for task 1: the idle frame on its ruler.'), (j, 'Image 2, for task 2: the cells ' + ', '.join(g) + '.')]
+        a, b = q.split('Answer with only JSON: '); q = HEIGHT + rep(a, 'This image shows', 'Image 2 shows').replace('The whole image is', 'Image 2 is').replace('PIXELS OF THE WHOLE IMAGE', 'PIXELS OF THE WHOLE IMAGE 2') + 'Answer with only JSON, one object: ' + b.replace('{"cells"', '{"height": {"skull_top": 0, "feet_bottom": 0}, "cells"', 1)
+    bad = wait = 0; best = None
+    while bad < 3:
+        if os.path.exists(FX + '/STOP'): raise Stop
+        m = {}
+        try:
+            with SLOTS: t = call(im, q, m)
+            d = js(t)
+        except Limit as e:
+            wait += 1; print('LIMIT', e, flush=True); time.sleep(max(0, min(600, 30 * wait, END_AT - time.time()))); continue
+        except Stop: raise
+        except Exception as e: d = None; t = 'EXC ' + repr(e)[:200]
+        c = {x.get('cell'): x for x in (d or {}).get('cells') or [] if isinstance(x, dict)} if isinstance(d, dict) else {}; hit = tot = 0
+        for n in g:       # the answer must speak of this picture: its points inside their own cells
+            if n not in c: continue
+            x0, y0, s = at[n]; w, h = fr[n]['im'].width * s, fr[n]['im'].height * s
+            for v in (c[n].get('points') or {}).values():
+                if isinstance(v, list) and len(v) == 2 and all(isinstance(z, (int, float)) for z in v): tot += 1; hit += x0 - 12 <= v[0] <= x0 + w + 12 and y0 - 12 <= v[1] <= y0 + h + 12
+        ok = len([n for n in g if n in c]); r = {'answer': d, 'at': at, 'size': size, 'meta': m, 'tries': bad + 1, 'inside': [hit, tot], 'ruler': z if k == 0 else None}
+        if c and (best is None or (ok, hit) > (best[0], best[1])): best = (ok, hit, r)
+        if ok == len(g) and tot and hit >= .85 * tot: break
+        bad += 1; print('again', u, k, 'cells', ok, 'inside', hit, tot, '' if d else t[:120].replace('\n', ' '), flush=True); time.sleep(2)
+    if best: json.dump(best[2], open(f + '.part', 'w')); os.replace(f + '.part', f)
+    else: open(FX + '/noanswer.txt', 'a').write(f'{u} {k}\n')
+    if not tag and not os.path.exists(FX + '/KEEP'): [os.remove(p) for p, _ in im if os.path.exists(p)]
+
+# ---------- code: from the answer to data
+def soles(a):
+    """E-0634 endtoend.py feet(): the soles that touch the ground, left to right, from the outline"""
+    y1 = int(np.where(a.any(1))[0].max()); b = max(8, round(.075 * a.shape[0])); l, k = N.label(a[max(0, y1 - b):y1 + 1].any(0)); return [[float(np.where(l == i)[0].mean()), y1 - 4.0] for i in range(1, k + 1) if (l == i).sum() > .06 * a.shape[0]]
+def torso_x(a):
+    """v5 cut.py scale_for(): the figure's anchor across, the median of its body between 55 and 85% of its height"""
+    ys = np.where(a.any(1))[0]; g, h = ys.max(), ys.max() - ys.min(); x = np.where(a[int(max(0, g - .85 * h)):max(1, int(g - .55 * h))])[1]; return float(np.median(x)) if len(x) else a.shape[1] / 2
+num = lambda v, n=2: isinstance(v, list) and len(v) == n and all(isinstance(z, (int, float)) and not isinstance(z, bool) for z in v)
+def frame(n, c, fr, at, flags, tmp):
+    im = fr['im']; W, H = im.size; x0, y0, s = at; a = np.asarray(im.getchannel('A')) > 40; ys, xs = np.nonzero(a); bx = [int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max())]; big = max(bx[2] - bx[0], bx[3] - bx[1]); dist, ix = N.distance_transform_edt(~a, return_indices=True); how = {}
+    def put(v, name, reach=.06):     # montage px -> frame px, moved onto the figure when a little off; None when far off
+        if not num(v): return None
+        x, y = (v[0] - x0) / s, (v[1] - y0) / s; X, Y = min(max(x, 0), W - 1), min(max(y, 0), H - 1); d = float(np.hypot(x - X, y - Y)) + float(dist[int(Y), int(X)]); how[name] = 'read'
+        if d > .02 * big:
+            if d > reach * big: flags.append(f'{n}: {name} off the figure'); how[name] = 'failed'; return None
+            Y, X = (float(q) for q in ix[:, int(Y), int(X)]); how[name] = 'moved'
+        return [X, Y]
+    P = {}
+    for k in F.BODY + EXTRA:
+        v = (c.get('points') or {}).get(k)
+        if v is None: continue
+        if k == 'ground':
+            if not num(v): continue
+            x, y = (v[0] - x0) / s, (v[1] - y0) / s; how[k] = 'read' if abs(y - bx[3]) <= .04 * (bx[3] - bx[1]) else 'moved' if abs(y - bx[3]) <= .15 * (bx[3] - bx[1]) else 'fallback'; P[k] = [min(max(x, bx[0]), bx[2]), float(bx[3])]
+        else:
+            p = put(v, k)
+            if p: P[k] = p
+    fx = {'points': {k: [P[k][0] / W, P[k][1] / H] for k in F.BODY if k in P}, 'items': [], 'sources': []}; ih = []
+    for it in [i for i in c.get('items') or [] if isinstance(i, dict)][:2]:
+        q = {'slot': it.get('slot', 'main'), 'shape': it.get('shape')}; mine = {}
+        for k in ('grip', 'base', 'tip', 'head', 'emit', 'face', 'rim', 'strike', 'swing'):
+            v = it.get(k)
+            if not num(v): continue
+            if k == 'swing': p = [(v[0] - x0) / s, (v[1] - y0) / s]; mine[k] = 'read'
+            else:
+                nm = f'{q["shape"]} {k}'; p = put(v, nm); mine[k] = how.pop(nm, 'failed')
+                if p is None and k == F.END.get(q['shape']): p = [(v[0] - x0) / s, (v[1] - y0) / s]; flags.pop()     # the end far off: fx-read's own check pulls it back along the handle, or fails the item
+            if p: q[k] = [p[0] / W, p[1] / H]
+        if isinstance(it.get('glow'), list): q['glow'] = [[(v[0] - x0) / s / W, (v[1] - y0) / s / H, v[2] / s / H] for v in it['glow'] if num(v, 3)]
+        fx['items'].append(q)
+        if q['shape'] in F.END: ih.append(mine)
+    for z in [i for i in c.get('sources') or [] if isinstance(i, dict)]:
+        try: fx['sources'].append({**z, 'x': (z['x'] - x0) / s / W, 'y': (z['y'] - y0) / s / H, 'w': z['w'] / s / W, 'h': z['h'] / s / H})
+        except (KeyError, TypeError): pass
+    p = f'{tmp}/{n}.webp'; im.save(p, lossless=True, method=0); f, fl = F.check(n, p, fx); flags += [x for x in fl if not re.search(r': (head|mouth|neck|chest|handF|handB|belt|ground) off', x)]; f['points'].pop('_fallback', None)
+    for k in F.BODY + EXTRA:
+        if k in P: f['points'][k] = P[k]
+        elif k in f['points'] and k in ('head', 'chest'): f['points'].pop(k)
+    for q, m in zip(f['items'], ih):
+        e = F.END[q['shape']]
+        if m.get(e) == 'failed': m[e] = 'moved' if any(x.startswith(f'{n}: {q["shape"]} {e} pulled') for x in fl) else 'failed'
+        if q.get('baseFrom') == 'code': m['base'] = 'code'
+        q['from'] = m
+    Q = f['points']
+    if 'handF' in Q and 'handB' in Q and Q['handF'][0] < Q['handB'][0]:     # F is by its definition the one further right; the shoulders go with their hands
+        for x, y in (('handF', 'handB'), ('shoulderF', 'shoulderB')):
+            for z in (Q, how): p, q = z.pop(x, None), z.pop(y, None); z.update({k: v for k, v in ((x, q), (y, p)) if v is not None})
+    top, h = bx[1], bx[3] - bx[1]
+    # a head read under its own crown's place, a belt above the neck, on a standing figure: the wrong thing was read
+    if n in UP:
+        for k, u, lo in (('crown', 'neck', 0), ('head', 'belt', .05), ('neck', 'belt', .02)):
+            if k in Q and u in Q and Q[k][1] > Q[u][1] - lo * h: flags.append(f'{n}: {k} not above {u}')
+    for k, v in CORE.items():     # these five always have a value
+        if k not in Q:
+            b = Q.get('head') or Q.get('crown') or Q.get('neck') or Q.get('chest'); how[k] = 'fallback'; x, y = (b[0] if b else torso_x(a)), top + v * h
+            if b and n not in UP: y = min(bx[3], next(Q[z][1] + (v - CORE[z]) * h for z in ('head', 'crown', 'neck', 'chest') if z in Q))
+            Y, X = (float(q) for q in ix[:, int(min(max(y, 0), H - 1)), int(min(max(x, 0), W - 1))]); Q[k] = [X, Y]
+    if 'ground' not in how: how['ground'] = 'fallback'
+    sl = soles(a); L, R = Q.get('footL'), Q.get('footR'); swap = L and R and L[0] > R[0]
+    if swap: L, R = R, L
+    still = [z for z in (put(v, 'still') for v in (c.get('still') or [])[:8]) if z]; how.pop('still', None)
+    if n in ('walk', 'walk-b') and len(sl) >= 2:
+        for k, v, z in (('footL', L, sl[0]), ('footR', R, sl[-1])): how[k] = 'read' if v and np.hypot(v[0] - z[0], v[1] - z[1]) < .03 * h else 'moved'; Q[k] = z
+    elif L and R:
+        if len(sl) >= 2 and not still:
+            z = [min(sl, key=lambda q: abs(q[0] - v[0])) for v in (L, R)]
+            if z[0] != z[1] and all(abs(q[0] - v[0]) < .1 * h and abs(q[1] - v[1]) < .1 * h for q, v in zip(z, (L, R))): how['footL'] = how['footR'] = 'moved' if max(np.hypot(q[0] - v[0], q[1] - v[1]) for q, v in zip(z, (L, R))) > .03 * h else 'read'; L, R = z
+        Q['footL'], Q['footR'] = L, R
+    lo = []
+    for l in [i for i in c.get('loose') or [] if isinstance(i, dict)][:4]:
+        A, B = put(l.get('root'), 'loose root'), put(l.get('end'), 'loose end'); w = [how.pop('loose root', None), how.pop('loose end', None)]
+        if A and B: lo.append({'name': str(l.get('name'))[:40], 'root': A, 'end': B, 'from': 'moved' if 'moved' in w else 'read'})
+    f.update(at=fr['at'], cell=fr['cell'], loose=lo, still=still, how={k: v for k, v in how.items() if k in Q or v == 'failed'}, hidden=[k for k in F.BODY + EXTRA if k not in Q and how.get(k) != 'failed'], anchor=[torso_x(a), float(bx[3])]); return f
+def height(u, d, fr, f, cm, z):
+    """v5's height read and its check (unit-redraw.md step 8); a read it throws away is kept when the crown read on the other picture says the same (tall hats), else that crown, else the outline"""
+    a = np.asarray(fr['idle']['im'])[..., 3] > 40; ys = np.where(a.any(1))[0]; t, b = int(ys.min()), int(ys.max()); r = {'alpha_top_px': t, 'alpha_bottom_px': b, 'wide_top_px': CUT.wide_top(a, CUT.HEAD_WIDE * (b - t + 1)), 'height_cm': cm}
+    r = CUT.evaluate_height_read(r, json.dumps({k: v / z for k, v in d['height'].items() if isinstance(v, (int, float))}) if isinstance((d or {}).get('height'), dict) else None, 'read'); r.pop('answer', None); H = b - t; cr = f['points']['crown'][1] if f and f['how'].get('crown') in ('read', 'moved') else None; sk, ft = r.get('skull_top_read_px'), r.get('feet_bottom_read_px'); r['crown_px'] = cr
+    if r['source'] == 'alpha':
+        if sk is not None and cr is not None and abs(sk - cr) <= .08 * H and sk < b - .5 * H: r.update(source='read', kept='the crown point agrees', skull_top_px=sk, feet_bottom_px=ft if abs(ft - b) <= CUT.READ_OFF_PX else float(b))
+        elif cr is not None and cr < t + .35 * H: r.update(source='crown', skull_top_px=cr, feet_bottom_px=float(b))
+        r['px_per_cm'] = round((r['feet_bottom_px'] - r['skull_top_px']) / cm, 4)
+    return r
+rnd = lambda o: round(float(o), 1) if isinstance(o, (float, np.floating)) else [rnd(x) for x in o] if isinstance(o, (list, tuple)) else {k: (v if k in ('w', 'h', 'x', 'y', 'px_per_cm', 'idle_px_per_cm', 'idle_to_standing') else rnd(v)) for k, v in o.items()} if isinstance(o, dict) else o
+def build(u, tag='', fr=None):
+    if fr is None: fr, size, notes = load(u)
+    else: size, notes = None, []
+    flags, fs, miss, cost = [], {}, [], 0
+    with tempfile.TemporaryDirectory(dir=FX + '/tmp') as tmp:
+        for k, g in enumerate(G):
+            p = f'{RAW}/{u}-{k}{tag}.json'
+            if not os.path.exists(p): miss += g; continue
+            r = json.load(open(p)); cost += r['meta'].get('usd') or 0; C = {c.get('cell'): c for c in r['answer'].get('cells') or [] if isinstance(c, dict)}
+            if k == 0: h, z = r['answer'], r.get('ruler') or 1
+            for n in g:
+                if n not in C: miss.append(n); continue
+                fs[n] = frame(n, C[n], fr[n], r['at'][n], flags, tmp)
+    row, art = person(u); cm = row['heightCm']; H = height(u, h, fr, fs.get('idle'), cm, z) if os.path.exists(f'{RAW}/{u}-0{tag}.json') else None; arcs = {}
+    F.derive({k: {**v, 'items': [i for i in v['items'] if i['ok']]} for k, v in fs.items()}, flags) if fs else None; flags = [x for x in flags if 'swing point' not in x and 'ends behind' not in x]
+    for a, b in (('windup', 'attack'), ('work', 'work-b')):      # the arc in the second picture's pixels: the first one laid over it, anchor on anchor
+        if a not in fs or b not in fs: continue
+        dx, dy = fs[b]['anchor'][0] - fs[a]['anchor'][0], fs[b]['anchor'][1] - fs[a]['anchor'][1]; A = json.loads(json.dumps(fs[a], default=float))
+        for i in A['items']:
+            for k in ('grip', 'base', 'tip', 'head', 'emit', 'face', 'rim', 'strike'):
+                if k in i: i[k] = [i[k][0] + dx, i[k][1] + dy]
+        arcs.update(F.derive({a: A, b: fs[b]}, flags))
+    if H:       # an idle that sits or crouches is no height: then the standing pictures (talk, the two steps) say it, from their crown to the ground
+        S = [f['points']['ground'][1] - f['points']['crown'][1] for n, f in fs.items() if n in ('talk', 'walk', 'walk-b') and f['how'].get('crown') in ('read', 'moved')]; H['idle_to_standing'] = round((H['feet_bottom_px'] - H['skull_top_px']) / float(np.median(S)), 3) if len(S) > 1 else None
+        low = re.search(r'^(He|She)\W+(\w+ly\W+)?(sits|squats|crouches|kneels|perches|lounges|lies)\b', art['idle']); q = H['idle_to_standing']; H['idle_px_per_cm'] = H['px_per_cm']
+        if q and (low or not .88 <= q <= 1.12): H.update(source='standing', px_per_cm=round(float(np.median(S)) / cm, 4)); flags.append('height: ' + ('the idle does not stand' if low else 'the idle is drawn at another size') + ', taken from talk and the walk')
+    if notes: flags += notes
+    D = rnd({'v': 1, 'sheet': u, 'size': size, 'height': H, 'px_per_cm': H and H['px_per_cm'], 'frames': fs, 'arcs': arcs, 'missing': miss, 'flags': flags, 'usd': round(cost, 4)})
+    if D['height']: D['height']['px_per_cm'] = D['px_per_cm'] = H['px_per_cm']
+    if not tag: json.dump(D, open(f'{DATA}/{u}.json', 'w'), default=float, separators=(',', ':'))
+    return D
+
+COL = {'read': (255, 220, 40), 'moved': (90, 255, 120), 'fallback': (255, 70, 70)}
+def overlay(u, out=None, only=None, z=2.0):
+    fr, _, _ = load(u); D = json.load(open(f'{DATA}/{u}.json')); T = []
+    for n in only or NM:
+        im = fr[n]['im']; f = D['frames'].get(n); b = Image.new('RGBA', im.size, (110, 112, 118, 255)); b.alpha_composite(im); b = b.resize((int(im.width * z), int(im.height * z)), Image.LANCZOS).convert('RGB'); d = ImageDraw.Draw(b); xy = lambda p: (p[0] * z, p[1] * z); fo = font(12)
+        def dot(p, c, t='', r=5): x, y = xy(p); d.ellipse([x - r, y - r, x + r, y + r], fill=c, outline=(0, 0, 0)); t and d.text((x + r + 1, y - 7), t, fill=(255, 255, 255), font=fo, stroke_width=2, stroke_fill=(0, 0, 0))
+        if f:
+            if n == 'idle' and D['height']:
+                for k in ('skull_top_px', 'feet_bottom_px'): y = D['height'][k] * z; d.line([(0, y), (b.width, y)], fill=(255, 0, 200), width=2)
+            for k, v in D['arcs'].items():
+                if k.split(':')[0] != n: continue
+                p0, p2 = v['from'], v['to']; m = v.get('via'); c = [2 * m[0] - (p0[0] + p2[0]) / 2, 2 * m[1] - (p0[1] + p2[1]) / 2] if m else [(p0[0] + p2[0]) / 2, min(p0[1], p2[1]) - 40]; d.line([xy([(1 - t) ** 2 * p0[i] + 2 * (1 - t) * t * c[i] + t * t * p2[i] for i in (0, 1)]) for t in np.linspace(0, 1, 30)], fill=(255, 130, 30), width=3)
+            for i in f['items']:
+                e = i.get(F.END[i['shape']]); c = (60, 220, 255) if i['ok'] else (255, 60, 60)
+                if 'grip' in i and e: d.line([xy(i['grip']), xy(e)], fill=c, width=3); dot(i['grip'], c)
+                if e: dot(e, c, i['shape'])
+                for x, y, r in i.get('glow') or []: d.ellipse([(x - r) * z, (y - r) * z, (x + r) * z, (y + r) * z], outline=(255, 160, 60))
+            for s in f['sources']: x, y = s['x'] * im.width, s['y'] * im.height; d.rectangle([(x - s['w'] * im.width / 2) * z, (y - s['h'] * im.height / 2) * z, (x + s['w'] * im.width / 2) * z, (y + s['h'] * im.height / 2) * z], outline=(255, 90, 255), width=2); d.text((x * z, y * z), s['type'], fill=(255, 150, 255), font=fo, stroke_width=2, stroke_fill=(0, 0, 0))
+            for l in f['loose']: d.line([xy(l['root']), xy(l['end'])], fill=(190, 120, 255), width=3); dot(l['end'], (190, 120, 255), l['name'], 4)
+            for p in f['still']: dot(p, (160, 160, 160), '', 4)
+            for k, p in f['points'].items(): dot(p, COL.get(f['how'].get(k), COL['fallback']), k)
+        T.append((n, b))
+    W = 1900; rs, row, x = [], [], 0
+    for t in T:
+        if row and (x + t[1].width > W or t[0] in ('angry', 'walk')): rs.append(row); row, x = [], 0
+        row.append(t); x += t[1].width + 8
+    rs.append(row); S = Image.new('RGB', (max(sum(t[1].width + 8 for t in r) for r in rs), sum(max(t[1].height for t in r) + 24 for r in rs)), (30, 32, 38)); d = ImageDraw.Draw(S); y = 0
+    for r in rs:
+        x = 0; h = max(t[1].height for t in r) + 24
+        for n, b in r: S.paste(b, (x, y + h - b.height)); d.text((x + 4, y + 3), n, fill=(255, 230, 120), font=font(14)); x += b.width + 8
+        y += h
+    out = out or f'{OVER}/{u}.jpg'; S.save(out, quality=86); return out
+
+def order():
+    """every table in turn, mercs and thralls mixed, so a stopped run is an even sample"""
+    T = {}
+    for f in sorted(os.listdir(P10 + '/out')):
+        if f.endswith('.png'): T.setdefault(f.split('--')[0], []).append(f[:-4])
+    for t in T: random.Random(t).shuffle(T[t])
+    return [T[t][i] for i in range(max(map(len, T.values()))) for t in sorted(T) if i < len(T[t])]
+PILOT = json.load(open(HERE + '/pilot.json')) if os.path.exists(HERE + '/pilot.json') else []
+def bulk(U, w):
+    q = queue.Queue(); done = [0, 0]; t0 = time.time(); todo = [u for u in U if not all(os.path.exists(f'{RAW}/{u}-{k}.json') for k in range(3))]; [q.put(u) for u in todo]; print(len(U), 'sheets,', len(todo), 'to read', time.strftime('%H:%M'), flush=True)
+    def go():
+        while time.time() < END_AT and not os.path.exists(FX + '/STOP'):
+            try: u = q.get_nowait()
+            except queue.Empty: return
+            try:
+                fr = load(u)[0]; [ask(u, k, fr) for k in range(3)]; done[0] += 1
+            except Stop: return
+            except Exception as e: done[1] += 1; print('ERR', u, repr(e)[:300], flush=True)
+            if done[0] % 20 == 0: print(time.strftime('%H:%M'), done[0], 'of', len(todo), 'errors', done[1], f'{(time.time() - t0) / max(1, done[0]):.1f} s each', flush=True)
+    X = [threading.Thread(target=go) for _ in range(w)]; [x.start() for x in X]; [x.join() for x in X]; print('END', time.strftime('%H:%M'), done, 'left', q.qsize(), flush=True)
+if __name__ == '__main__':
+    m = sys.argv[1]
+    if m == 'pilot': bulk(PILOT, 3)
+    if m == 'bulk': bulk(order(), 5)
+    if m == 'overlay': [print(overlay(u)) for u in sys.argv[2:]]
+    if m == 'build':
+        U = sys.argv[2:] or [u for u in order() if any(os.path.exists(f'{RAW}/{u}-{k}.json') for k in range(3))]; ALL = {}
+        from concurrent.futures import ProcessPoolExecutor
+        with ProcessPoolExecutor(2) as X:
+            for u, d in zip(U, X.map(build, U, chunksize=4)): ALL[u] = d
+        if not sys.argv[2:]: json.dump(ALL, open(FX + '/points.json', 'w'), separators=(',', ':')); print(len(ALL), 'sheets merged')
