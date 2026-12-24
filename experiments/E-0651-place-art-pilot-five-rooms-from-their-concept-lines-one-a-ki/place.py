@@ -41,12 +41,16 @@ def cut():
     for u in U:
         if not (RAW/f'units/pub/s/{u}-13.webp').exists(): print(m.go(u))
 def frame(u, n): return Image.open(RAW/f'units/pub/s/{u}-{n}.webp').convert('RGBA')
+def lift(im):  # the front pieces with a real alpha: as they came (round 10 on), or keyed off the older magenta
+    import numpy as np
+    if im.mode == 'RGBA' and (np.asarray(im)[..., 3] < 8).mean() > .2: return im
+    sys.path.insert(0, str(H.parents[1]/'v5/server/unitart')); import magenta_key as K
+    k = K.key(np.asarray(im.convert('RGB'))); return Image.fromarray(np.asarray(k[0] if isinstance(k, tuple) else k).astype('uint8'), 'RGBA')
 def show(room):
     im = Image.open(RAW/f'pics/{room}.png').convert('RGBA'); W, Hh = im.size; ps = json.loads((RAW/f'places/{room}.json').read_text())['places']; cast = CAST[room]
     fp = RAW/f'pics/{room}-front.png'; front = None
     if fp.exists():
-        sys.path.insert(0, str(H.parents[1]/'v5/server/unitart')); import magenta_key as K, numpy as np
-        k = K.key(np.asarray(Image.open(fp).convert('RGB').resize(im.size, Image.LANCZOS))); front = Image.fromarray(np.asarray(k[0] if isinstance(k, tuple) else k).astype('uint8'), 'RGBA')
+        front = lift(Image.open(fp)).resize(im.size, Image.LANCZOS)
     ppl = sorted(zip(ps, cast), key=lambda t: t[0]['y']); idle = {u: frame(u, IDLE).getbbox() for u, _ in cast}
     def put(p, u, n):
         s = P_H*Hh/(idle[u][3]-idle[u][1]); f = frame(u, n); f = f.crop(f.getbbox()); f = f.resize((round(f.width*s), round(f.height*s)), Image.LANCZOS)

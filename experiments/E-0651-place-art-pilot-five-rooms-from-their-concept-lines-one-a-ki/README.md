@@ -80,7 +80,39 @@ Five rooms drawn once each, no redraws (`samples/<room>.jpg`; with their people 
 - The background's colours drift by 9 to 14 of 255 from the whole picture, evenly.
 - The pieces fit their rooms better than in round 5: the desk is 29% of the width, and all five Punishers show. Haiku: nobody floats, nobody hidden, 7 to 8 of 10 for a believable room.
 
-Waiting for the designer's read of the layers and the four tiers.
+**Round 7, short prompts and more pilots** (point 2251). `room.py` builds the prompts from a building's row, `room.sh` draws the three pictures, `whole-only.sh` the whole room alone; `look.py`, `ask.py` for Haiku; `gate.py` stages an opening.
+
+- **Overspecified before:** six or seven things a room, places in the picture, one warm-and-cool light for all. Now 272 to about 185 words, the rows 24 to 17 words. Colourfulness 68 to 77 in the five first ones (round 6: 60 to 75), nobody painted in, no text.
+- **Below ground** took three wordings. D-1197's ladder (cellar, vault, undercroft) and one line in the middle of the prompt both gave ordinary halls without windows; the same line in the opening sentence made all eight read as dug underground.
+- **Dormitory II:** four beds, front match 0.90, background 0.96. **Prison III:** four cells, one thrall in each. Its bars came back wrong three times (0.23 to 0.50), so `thin.py` cuts them from the whole picture: whole and clean by Haiku.
+- **Gate III and I:** about 60% of the width is clear floor; two strangers and a cage (E-0650's cut-outs) with two guards fit, also with one uncovered.
+- Haiku on Dormitory and Prison people: nobody floats, sizes fit. The Garden above ground shows the attached fort's winter behind its glass; in play the land comes from the land layer.
+
+The Gate as the place for openings was dropped (point 2252); its accepted picture stands, `gate.py` and the gate pilots are history.
+
+**Round 8, open backs, seasons, the Prison two ways** (point 2253).
+
+- **See-through:** the background call returns the outdoors in flat magenta, `open.py` cuts it with its own key (only flat, near-exact magenta, so pink flowers stay), `land.py` lays v5's panorama behind. One sentence inside the paragraph left the sky painted in 3 of 12 (Guard Post, Pasture, Port); written as a short list of changes, all of them cut. Haiku: edges clean, no gaps; a faint pink rim on the Captive Yard's fig tree and the Port's far sails.
+- **Seasons:** Farm I and Pasture II in four seasons, each painted from the one whole picture with one more sentence: all eight cut clean, the room stays in place. Haiku names autumn and winter at once; spring and summer look alike, the spring needs a clearer sign (bare beds with shoots). The winter Farm still has flowers along its fence.
+- **Open rooms:** the first try gave free-standing yards; "one room of the fort, with the fort's own floor and side walls" and "nothing behind it but empty sky" mended it. The Guard Post has no roof.
+- **Prison III:** four cells and one big cell, each with four thralls behind bars cut by `thin.py`. The first cast had a tied, barely dressed rest sprite (easterner-woman--thrall-cooking-2); swapped for dressed ones.
+- v5's panorama is made for the ground floor: from a higher floor only a low strip of land shows.
+
+**Round 9, the designer's corrections** (point 2258): the Port only underground on a river, two or four seasons, balconies, the Farm's own crops and flowers, one big cell.
+
+- **Real transparency against magenta:** the front pieces came back clean and in place each time (match 0.90 on both measured), and the Garden's glass half see-through. The first three backgrounds looked fine too, so all were switched; then 8 of 20 came back with the sky hazy (alpha 40 to 220) or still painted. Magenta cut in all of the redraws. So: front pieces and glass transparent, other backgrounds magenta. `alpha.py` measures it.
+- **The cut:** `open.py` now also takes small gaps (between spokes and beams) and removes the pink cast within 9 pixels of a cut. Left: a faint tint in the Discipline Yard's wheel and cages.
+- **Seasons:** one sentence naming both snow and leaves put snow in the autumn Farm. Each season now names only its own signs, and the winter one says the room under its roof is dry: no snow indoors in the Farm or Pasture (Haiku). The beds inside keep their ripe crops all year; spring still shows pumpkins.
+- **Balconies:** the Archery Range and Discipline Yard have a railing and only sky beyond; the Work Yard's floor ends at the sky with no railing.
+
+**Round 10, more in front** (point 2263): Garden IV, Library IV, Kitchen II, Laundry II, Apothecary II, each with floor pieces and something hanging at the top.
+
+- **Hanging pieces:** "above everyone's heads" alone let the Library's banners reach 40 to 45% of the height; "short, within the top fifth" brought them to 21 to 27%. Haiku: no face covered in any of the five, nothing drawn twice.
+- **Match with the whole picture:** no layer moved more than 1 pixel. Front match 0.88 Kitchen, 0.66 to 0.72 the others; background 0.90 to 0.93, the Garden 0.69. Under the 0.85 line (soft herbs, cloth, flowers and leaves repaint differently), but with no doubles to see.
+- **Glass:** see point 2263. Real transparency worked in 4 of 4 open gaps with a plainer sentence, but in 2 of 5 tries at glazed rooms; magenta plus a pane laid by code worked in 2 of 2.
+- **Left:** the Apothecary's background keeps a plant basket and a planter near the front.
+
+Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict
 
