@@ -23,4 +23,6 @@ The designer (D-1103 point 2212): the concept art for loot and captives; "ticket
 
 ## Result
 
-Being drawn.
+Round 1: all eighteen drawn. The page: https://claude.ai/artifact/EGg5MkaooEBEqux9RvSUgJ. Waiting for the designer's picks: what a ticket becomes, and the order of the moments.
+
+Haiku's read: no serious mistake; every word and star count right, everyone adult, the people recognisable. Small slips: the stranger's face partly lit (a1), the captive's scarred eye looks open (m8).

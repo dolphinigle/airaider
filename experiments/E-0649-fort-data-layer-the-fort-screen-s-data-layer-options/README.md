@@ -23,4 +23,6 @@ The designer (D-1103 point 2214): a "data" version of the fort screen, like Civi
 
 ## Result
 
-Being drawn.
+Round 1 drawn first try, about two minutes each. The page: https://claude.ai/artifact/Re9TJdqKZeh6SG5Mczp4zA (a tab an option, a button flips to the pretty view). Waiting for the designer's pick.
+
+Haiku's read: names, numbers and the interface round the fort hold in all four; everyone adult. C reads easiest; A's second lines and level discs are small. Slips: A has extra empty places in five rooms; B's Smithy is yellow, not green, and its Cellar not faded; D kept a fourth layer button, has wrong tiers, and its books ribbon runs under two other rooms, so it reads as feeding them.
