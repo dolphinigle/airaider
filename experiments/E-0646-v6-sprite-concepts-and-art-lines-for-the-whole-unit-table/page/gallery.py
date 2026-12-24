@@ -36,5 +36,9 @@ if __name__ == '__main__':
     for t in T.TABLES:
         for k in ('merc', 'thrall'):
             I = [s for s in U if s in G and s.startswith(t + '/') and ('/thrall-' in s) == (k == 'thrall')]; N[f'{t}-{k}'] = len(I); json.dump([unit(s) for s in I], open(f'{PUB}/d/{t}-{k}.json', 'w'), ensure_ascii=False, indent=0)
-    page = open(H + '/page/gallery.html').read().replace('/*GROUPS*/', json.dumps([[t, nm(t), N[t + '-merc'], N[t + '-thrall']] for t in T.TABLES])).replace('/*DONE*/', f'{len(G):,} of {len(U):,} sheets'); open(PUB + '/index.html', 'w').write(page)
+    MEN, WOMEN = 'https://claude.ai/artifact/V5bZWcvGhrsQd8ZLoT2dAH', 'https://claude.ai/artifact/5UEbGhAETmLp8c3KKR3xh1'   # one artifact holds 256 MB at most, so the men and the women have a page each
+    for f, end, title, other in (('index.html', '-man', 'Finished sprites', f'<a href="{WOMEN}">The women are on their own page.</a>' if WOMEN else ''), ('women.html', '-woman', 'Finished sprites, women', f'<a href="{MEN}">The men are on their own page.</a>')):
+        g = [[t, nm(t), N[t + '-merc'], N[t + '-thrall']] for t in T.TABLES if t.endswith(end)]; page = open(H + '/page/gallery.html').read()
+        for a, b in (('/*GROUPS*/', json.dumps(g)), ('/*DONE*/', f'{sum(x[2] + x[3] for x in g):,} of {sum(s.split("/")[0].endswith(end) for s in U):,} sheets'), ('/*TITLE*/', title), ('/*OTHER*/', other)): page = page.replace(a, b)
+        open(f'{PUB}/{f}', 'w').write(page)
     z = [os.path.getsize(f'{PUB}/d/{f}') for f in os.listdir(PUB + '/d')]; print(len(G), 'shown;', len(z), 'packs,', sum(z) >> 20, 'MB, largest', max(z) >> 20, 'MB')
