@@ -2,10 +2,10 @@
 id: E-0653
 title: Enemy pilot: twenty enemies through the four tables, drawn
 date: 2026-12-24
-status: running
+status: done
 type: lab
 question: Do the four agreed enemy tables give good enemies, and does a sheet drawn without a splash hold up?
-verdict:
+verdict: Yes, the four tables give good enemies; every enemy gets a splash all the same.
 decisions: [D-1103]
 commit:
 ---
@@ -32,4 +32,4 @@ Whether the four tables of D-1103 point 2268 work as written, before the whole e
 
 ## Next
 
-The designer's read. Then the whole concept table, faction by faction, only on their word.
+The designer: "they look fine", and a splash for every enemy (D-1103 point 2273). After the drawing, `art.md` and `enemy.py` got the stronger wind-up wording (one movement, two key frames; the same part of the body strikes); not drawn yet with it. Open: one whole faction planned side by side (16 archetypes, the four left out, repeats); the sheets moving in Godot, monsters above all. Only on the designer's word.

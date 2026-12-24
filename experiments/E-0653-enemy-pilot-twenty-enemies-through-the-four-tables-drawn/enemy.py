@@ -9,7 +9,7 @@ P, S, Q = T.P, T.S, T.Q; W = '/mnt/work/airaider-splash/pages/enemy1'; J = lambd
 TAB = lambda k: J(f'{HERE}/table/{k}.json'); os.makedirs(HERE + '/table', exist_ok=True); os.makedirs(HERE + '/prompts', exist_ok=True)
 ARCH = {}; src = open(X(652) + '/archetypes.py').read(); exec(src[src.index('ARCH = '):src.index('SHORT = ')], ARCH); ARCH = ARCH['ARCH']; MIX = J(X(652) + '/mix.json'); DATA = J(HERE + '/../../docs/design/enemy-concepts-data.json')['types']; slug = lambda s: re.sub(r'[^a-z]+', '-', s.lower()).strip('-')
 C = ['faction', 'archetype', 'rank', 'who', 'member', 'sex', 'body', 'look', 'expression', 'clothes', 'weapon', 'colours']; SP = ['pose', 'movement', 'place']; I = ['idle', 'hurt', 'debuffed', 'cry', 'blow', 'defeated']; A = ['who', 'idle', 'hurt', 'torn', 'debuffed', 'cry', 'windup', 'attack', 'defeated', 'grip']; LINES = ['idle', 'hurt', 'debuffed', 'cry', 'windup', 'attack', 'defeated']
-GRIP = T.GRIP | {'body': ''}; YOUNG = re.compile(r'\b(child|children|kids?|bab(y|ies)|boys?|girls?|teen\w*|young\w*|petite|doll-like)\b', re.I); BAD = re.compile(r'crotch|bulge|genital|nipple|naked|nude|\bbleed', re.I)
+GRIP = T.GRIP | {'body': 'the same part of the body strikes'}; YOUNG = re.compile(r'\b(child|children|kids?|bab(y|ies)|boys?|girls?|teen\w*|young\w*|petite|doll-like)\b', re.I); BAD = re.compile(r'crotch|bulge|genital|nipple|naked|nude|\bbleed', re.I)
 def factions():
     D = {t['name']: t for t in DATA}; Z = [x for f in sorted(glob.glob(X(652) + '/ideas/spark-*.json')) for x in J(f)]; r = random.Random(653); o = ''
     for t in MIX['types']:

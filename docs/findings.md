@@ -369,6 +369,7 @@ Rules:
 - **Number the pictures of a sprite sheet in the prompt ('1.** Idle.', 'pictures 1 to 5, one in each cell'): without numbers an idle that is an action also got a plain standing figure, six in a five-cell row (10 of 12 sheets of two characters wrong, then 8 of 8 right). (E-0646)
 - **A v6 sprite sheet draws from its splash with E-0608's sheet prompt and cuts clean, but v6 poses are not designed yet: start them from the concept arts, not v5's pose rules (feet on the line and the like are v5 legacy, the designer).** Six units, fourteen frames each from one Opus writer, all cut 14 of 14 with the game cutter; thralls' lines repeated every restraint piece in every frame. Stopped before a look (wrong session). (E-0628)
 - **A data view reads best as one colour and one number a room.** Of four options over the finished fort screen (plates with faces, a parchment plan, colours, flowing goods) the designer took the colours, for reusing the buildings' own key icons; it was also the easiest to read, while the goods' ribbons ran under rooms they did not feed. (E-0649)
+- **The four enemy tables (concept, splash, sprite ideas, art prompts) give good enemies.** Twenty piloted, people and monsters; the designer: they look fine. Every enemy gets a splash before its sheet. (E-0653)
 
 ## Doesn't work
 
