@@ -21,7 +21,6 @@ async function moment(i) { // a 4 or 5 star: the big picture comes in over the o
 }
 async function uncover10(i) {
   if (busy || open[i] || gone[i]) return; busy = true; const r = run, u = list()[i]; cur = i; anim[i] = 'shake'; put(i); await wait((auto ? 240 : 420) + u.c * (auto ? 90 : 220)); if (r !== run) return;
-  if (!cap() && SIT.a[u.f]) { anim[i] = 'jump'; put(i); await wait(330); if (r !== run) return; }
   open[i] = true; anim[i] = 'open'; put(i); setTimeout(() => { if (r === run) anim[i] = 0; }, 1500); top10();
   if (way === 'each') { await wait(1250); if (r !== run) return; view = i; anim[i] = 0; drawTen(); } else if (u.c > 3) { await wait(1050); if (r !== run) return; await moment(i); } else await wait(auto ? 380 : 300);
   if (r === run) busy = false;
