@@ -15,7 +15,7 @@ P = {'recruit': [ # id, name, cover flair, star, level, skills, wage, line
  ('northerner-woman--two-handed-heavy-4', 'Sigrun', 'northern', 2, 5, 'melee 2 leadership 2', 8, 'It is warm here. Do you always sweat this much?'),
  ('dragonkin-woman--intimidation-3', 'Vashti', 'dragonkin', 3, 6, 'intimidation 3 leadership 2', 11, 'People say I look angry. I am not angry.'),
  ('southerner-man--survival-4', 'Idris', 'survival', 2, 5, 'survival 2 nature 2', 8, 'I slept outside. There were many foxes.'),
- ('westerner-woman--doctor-3', 'Maren', 'doctor', 1, 3, 'doctor 1 alchemy 1', 5, 'Does anyone here have a cough?')],
+ ('westerner-man--doctor-5', 'Anselm', 'doctor', 1, 3, 'doctor 1 alchemy 1', 5, 'Does anyone here have a cough?')],
  'captive': [
  ('southerner-man--thrall-melee-3', 'Jaro', 'melee', 3, 6, 'melee 3 athletics 2', 0, 'Give me my sword back.'),
  (ATH, 'Tavi', 'athletics', 2, 4, 'athletics 2 survival 1', 0, 'My legs are asleep. Let me out.'),

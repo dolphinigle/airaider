@@ -69,3 +69,4 @@ header button{background:#2c231b;border:1px solid #5b4735;border-radius:8px;padd
 .bg.far{background-size:150%}[id^=f] .who .hit{width:calc(var(--h)*var(--w,.46))!important}#t10{top:10px}#t10 .all,#t10 .room{min-height:52px}.tag b{font-size:28px}.tag{font-size:19px}
 [id^=f] .who.shake,[id^=f] .who.open{z-index:6}[id^=f] .who.shake+.tag,[id^=f] .who.open+.tag{z-index:7}#t10{z-index:8}
 #stage:not(.cap) [id^=f] .who .hit{clip-path:polygon(28% 0,72% 0,80% 26%,100% 42%,100% 100%,0 100%,0 42%,20% 26%)}
+[id^=f] .who.wait.is-dragonkin{z-index:2}[id^=f] .tag{z-index:3}
