@@ -21,13 +21,14 @@ How a room or a quest location is conceived: its principles, its table and its s
 
 ## Who stands in a room
 
-The most people each room is drawn for, who they are, and their sprite pose ([the frames](unit-art.md)). Taken from v5's base screen (`v5/src/web/hold/life.ts`) and the designer's points 2221 to 2229; at most five a room (pt 2198). Built from E-0648 `slots.tsv`: edit the source, never this table.
+The most people each room is drawn for, who they are, and their sprite pose ([the frames](unit-art.md)). Taken from v5's base screen (`v5/src/web/hold/life.ts`) and the designer's points 2221 to 2230; at most five a room (pt 2198). Built from E-0648 `slots.tsv`: edit the source, never this table.
 
 - **Two poses with a comma** play one after the other, or switch.
 - **Control rooms** (Torture Chamber, Pillory Hall, Watchtower) draw five workers (pt 2229; v5 drew three); any more stand right behind a thrall in that thrall's room (pts 1448, 1786), so a room with a thrall in it may hold a pair.
 - **Breaks:** a worker now and then walks out to a Morale or Prestige room (a thrall to the Prison or a thrall room) and stands there idle; its own place is empty meanwhile.
 - **The Gate** has two guards (pt 2229). Newcomers walking in (pt 1826) and the squad coming home (pt 1818) take no places: they move past the guards, so the road and the middle stay open. *Claude's:* the guards are two mercs off duty, and the Gate gets no Job.
 - **The training rooms** are drawn for two Trainers and two trainees (pt 2229); v5's rule is still one trainee a building.
+- **The Embassy** has three places for Envoys and two flex places, for more Envoys or for guests an event brings (pt 2230). *Claude's:* a guest takes the place first, and the fourth and fifth Envoy are not drawn meanwhile; their work goes on.
 - **The Contracts Office** takes over the loaned mercs, who waited at the Gate in v5 (pt 1177).
 - *Claude's, open to change:* two places in the thrall rooms, two captives at the Broker's Hall (up to five with its Handlers), the traders' poses, and the Marksman's attack pose, after the Gladiator's and the Watchtower's (pt 2121).
 - An attack pose is the sprite's widest, so those rooms need width beside each place (*Claude's*).
@@ -107,7 +108,8 @@ The most people each room is drawn for, who they are, and their sprite pose ([th
 | **Market** | 2 | travelling traders, in later events | idle, talk |
 | **Contracts Office** | 2 | mercs being loaned | idle |
 | **Warehouse** | 1 | spare, nobody yet | none |
-| **Embassy** | 5 | Envoys | work |
+| **Embassy** | 3 | Envoys | work |
+|  | 2 | flex: more Envoys, or guests from events | work; guests idle, talk |
 <!-- slots:end -->
 
 ## Steps
@@ -219,5 +221,5 @@ Built from `buildings.tsv` by E-0648 `build.py`: edit the source, never this tab
 | **Market** | a covered street of stalls, running back | overlapping cloth awnings in every colour, baskets of fruit and spice, hung pots, rugs, big brass scales | 2 travelling traders, in later events (idle, talk) | the trader's own pack or small cart |
 | **Contracts Office** | a clerks' office with a long counter toward the back | a wall of pigeonholes stuffed with tied papers, brass grilles, a waiting bench, a strongbox, a wall clock | 2 mercs being loaned (idle) | none: they stand at rest in their own gear |
 | **Warehouse** (accepted picture, new space) | a deep storehouse, racks on two levels | the loading crane with its hook, crates, casks, sacks, cloth bales, a cat | 1 spare, nobody yet | none |
-| **Embassy** (accepted picture, new space) | a reception hall lined with foreign flags | the two rows of hanging flags, a wall map, letter racks, gift chests, a carpet | 5 Envoys (work) | a small desk, seal and letters |
+| **Embassy** (accepted picture, new space) | a reception hall lined with foreign flags | the two rows of hanging flags, a wall map, letter racks, gift chests, a carpet | 3 Envoys (work); 2 flex: more Envoys, or guests from events (work; guests idle, talk) | a small desk, seal and letters |
 <!-- table:end -->
