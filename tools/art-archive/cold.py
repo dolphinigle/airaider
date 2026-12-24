@@ -32,8 +32,11 @@ def digest(path):
     return h.hexdigest()
 
 
-def media(root):
-    for here, dirs, files in os.walk(root):
+def media(root, under=None):
+    """The media files of a folder; under: a text file naming the only folders inside it to take, one a line."""
+    tops = [Path(root, l.strip()) for l in open(under) if l.strip()] if under else [root]
+    if missing := [str(t) for t in tops if not Path(t).is_dir()]: sys.exit(f'No such folder: {missing[:3]}')
+    for here, dirs, files in (w for t in tops for w in os.walk(t)):
         dirs[:] = sorted(d for d in dirs if d != '.git')
         for f in sorted(files):
             p = Path(here, f)
@@ -87,7 +90,7 @@ def cmd_store(a):
         def close():
             nonlocal tar, members
             if tar: tar.close(); jobs.append(pool.submit(ship, Path(tar.name), members)); tar, members = None, {}
-        for p in media(root):
+        for p in media(root, a.under):
             size = p.stat().st_size
             if size > PART: sha, data = digest(p), None
             else: data = p.read_bytes(); sha, size = hashlib.sha256(data).hexdigest(), len(data)
@@ -142,12 +145,12 @@ def cmd_restore(a):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter); sub = ap.add_subparsers(dest='cmd', required=True)
-    p = sub.add_parser('plan'); p.add_argument('folder')
-    p = sub.add_parser('store'); p.add_argument('name'); p.add_argument('folder'); p.add_argument('--note', default=''); p.add_argument('--work', default=None)
+    p = sub.add_parser('plan'); p.add_argument('folder'); p.add_argument('--under')
+    p = sub.add_parser('store'); p.add_argument('name'); p.add_argument('folder'); p.add_argument('--note', default=''); p.add_argument('--work', default=None); p.add_argument('--under', help='a text file: the only folders inside it to take, one a line')
     sub.add_parser('list'); p = sub.add_parser('show'); p.add_argument('name')
     p = sub.add_parser('restore'); p.add_argument('name'); p.add_argument('--to', required=True); p.add_argument('--only')
     a = ap.parse_args()
-    if a.cmd == 'plan': z = [p.stat().st_size for p in media(a.folder)]; print(f'{len(z)} files, {sum(z) / 1e9:.2f} GB')
+    if a.cmd == 'plan': z = [p.stat().st_size for p in media(a.folder, a.under)]; print(f'{len(z)} files, {sum(z) / 1e9:.2f} GB')
     if a.cmd == 'store': cmd_store(a)
     if a.cmd == 'list':
         for p in sorted((STATE / 'sets').glob('*.json')): d = json.loads(p.read_text()); print(d['name'], d['date'], len(d['files']), 'files', f"{sum(f[2] for f in d['files']) / 1e9:.2f} GB", d['note'])

@@ -40,6 +40,7 @@ The designer moved the media of finished experiments to Backblaze (D-1103 point 
 ```bash
 python3 tools/art-archive/cold.py plan <folder>             # how much would go
 python3 tools/art-archive/cold.py store <set> <folder> --note "what it is"
+python3 tools/art-archive/cold.py store <set> <folder> --under dirs.txt   # only the folders named in a text file, one a line
 python3 tools/art-archive/cold.py list                      # the sets
 python3 tools/art-archive/cold.py show <set>                # its files
 python3 tools/art-archive/cold.py restore <set> --to <new folder> --only <text in the path>
