@@ -2,6 +2,7 @@
 import sys, numpy as np
 from PIL import Image; from scipy import signal, ndimage as N
 from concurrent.futures import ProcessPoolExecutor
+# the size the tool draws well; the game shows people 20 to 30% larger (place.py size, the designer)
 PEOPLE = (('left', 20, 85, 42), ('middle', 50, 76, 36), ('right', 80, 85, 42)); Z = 3   # work at a third of the size
 def grad(im): a = N.gaussian_filter(np.asarray(im.convert('L')).astype(float), .8); return np.hypot(N.sobel(a, 0), N.sobel(a, 1))
 def one(r):

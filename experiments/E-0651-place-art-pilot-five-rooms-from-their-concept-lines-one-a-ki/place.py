@@ -49,8 +49,8 @@ def lift(im):  # the front pieces with a real alpha: as they came (round 10 on),
     if im.mode == 'RGBA' and (np.asarray(im)[..., 3] < 8).mean() > .2: return im
     sys.path.insert(0, str(H.parents[1]/'v5/server/unitart')); import magenta_key as K
     k = K.key(np.asarray(im.convert('RGB'))); return Image.fromarray(np.asarray(k[0] if isinstance(k, tuple) else k).astype('uint8'), 'RGBA')
-def size(room, y):  # a person's height at depth y, the same in every room brought to the guide's scale (norm.py): 42% of the picture at y 85, 36% at 76 (raw/ref/people.png)
-    return (.42*(y-22)/(85-22)) if pathlib.Path(room).name.removesuffix('-X').endswith('n') else P_H
+def size(room, y):  # a person's height at depth y, the same in every room brought to the guide's scale (norm.py): 50% of the picture at y 85, 47% at 76 (raw/ref/people.png), the shrink kept slight since most stand behind the front (the designer: 20 to 30% larger than 42 and 36)
+    return (.50-(85-y)/3/100) if pathlib.Path(room).name.removesuffix('-X').endswith('n') else P_H
 def show(room):
     im = Image.open(RAW/f'pics/{room}.png').convert('RGBA'); W, Hh = im.size; ps = json.loads((RAW/f'places/{room}.json').read_text())['places']; cast = CAST[room]
     fp = RAW/f'pics/{room}-front.png'; front = None

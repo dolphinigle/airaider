@@ -137,6 +137,11 @@ The Gate as the place for openings was dropped (point 2252); its accepted pictur
 - **Haiku:** no person left in any of the twelve layers; the furniture nearest a character reaches knee to waist in 17 of 18 readings, chest in one. Its verdicts are mixed for the Kitchen, Laundry and Garden and "adults" for the Apothecary and Prison.
 - The guide also fixes where people stand, the same three places in every room.
 
+**Round 15, people 20 to 30% larger** (point 2283), two ways.
+
+- **Kept: larger sprites in round 14's rooms,** 50% near the front, 47% behind. Haiku: no face covered, no head cut by the hanging pieces, nobody a giant; one child-sized (the crouching elf in the Laundry), the Kitchen's orc bulky.
+- **Dropped: the rooms redrawn around a 50 / 47% guide** (18 calls). The tool drew the people at 68 to 84% of it, so the crop to scale would cut the top 8 to 25% of the room, hanging pieces with it. The guide stays at 42 / 36%.
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict
