@@ -168,3 +168,7 @@ Round 14: the unique bonus has its own gold-framed box: what it counts with a ga
 ## Round 18: every building drawn
 
 The banner numeral takes the star tiers' colours (I bronze, II green, III blue, IV purple), and stands in ui-language.md; the Embassy's tiles are the wagons. `compose-final3.py`, `draw18.sh`: twelve new drawings from the mock's screenshots with the accepted farm as the sister screen, and the three accepted ones edited so only the tier's mark changes.
+
+**Drawn and checked** (Haiku against the mockups, doubtful claims looked at twice). The three edits had changed more than the mark (the smithy lost its skill requirements), so only the marks were pasted onto the accepted pictures (`merge-marks.py`, boxes measured from where the two differ). First draws turned people into others: Fenn a human, Rakh and Jaro wolves, Kell another man, Nahir missing from his room. Redrawn with the people's real portraits as the last reference and each one's kind named (`compose-fix18.py`): all right. The War Room's crossed-out goods pasted from an edit. Left: Bjarn's stars are 5 for 4 in the Broker's Hall and Prison, Tarek's 3 for 4 in the Hall; Bjarn looks like a woman among the Prison's pens.
+
+Lesson: a screen with named people needs their portraits attached and their kind said in words; a mockup's 60-pixel face is not enough.
