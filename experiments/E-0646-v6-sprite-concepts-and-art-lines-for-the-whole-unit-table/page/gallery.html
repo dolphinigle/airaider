@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Finished sprites</title>
+<meta name="claude:search" content="A gallery of finished sprite sheets for a fantasy mercenary game, one race and gender at a time, mercenaries and thralls apart. Each entry shows the splash, who the character is, the work movement flipping between its two pictures, and the full sheet of fourteen poses.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f3ead9,#211c26);--ink:light-dark(#2a1f2e,#f1e8da);--soft:light-dark(#6d5a66,#b9a9b4);--key:light-dark(#8a1f4b,#f2a7c3);--on:light-dark(#fff,#2a1020);--line:light-dark(#cdbba6,#4b4152)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1440px;margin:auto;padding:24px 16px 60px}
+h1{margin:0;font-size:36px;line-height:1.1}h2{margin:0;font-size:22px;line-height:1.2}p{margin:4px 0;max-width:70ch}
+.soft{color:var(--soft)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:6px;min-height:44px;padding:6px 12px;cursor:pointer}
+button[aria-pressed=true]{background:var(--key);color:var(--on);border-color:var(--key)}
+button:focus-visible{outline:3px solid var(--key);outline-offset:2px}
+article{margin:0 0 56px;padding-top:20px;border-top:1px solid var(--line)}
+.hd{display:flex;gap:18px;align-items:flex-end;margin:0 0 10px}
+.hd div{flex:1}
+.hd img{height:170px;width:auto;max-width:40%;object-fit:contain;border-radius:6px;flex:none}
+.sheet{display:block;width:100%;height:auto;border-radius:6px}
+@media(max-width:700px){.hd{flex-wrap:wrap}.hd div{flex-basis:100%;order:2}}
+</style>
+</head>
+<body>
+<main>
+<h1>Finished sprites</h1>
+<p>/*DONE*/. The small picture on the right of each character flips between the two work pictures.</p>
+<nav id="who" aria-label="Race and gender"></nav>
+<nav id="kind" aria-label="Mercenaries or thralls"></nav>
+<p id="state" class="soft" role="status"></p>
+<div id="list"></div>
+</main>
+<script>
+{
+const groups = /*GROUPS*/;
+const $ = id => document.getElementById(id);
+const packs = {};
+let who = groups[0][0], kind = 'merc', urls = [];
+const picture = (b64, alt, cls) => {
+  const i = document.createElement('img'), u = URL.createObjectURL(new Blob([Uint8Array.from(atob(b64), c => c.charCodeAt(0))], {type: 'image/webp'}));
+  urls.push(u); i.src = u; i.alt = alt; if (cls) i.className = cls; return i;
+};
+const el = (tag, text, cls) => { const n = document.createElement(tag); n.textContent = text; if (cls) n.className = cls; return n; };
+const entry = u => {
+  const a = document.createElement('article'), h = document.createElement('div'), t = document.createElement('div');
+  h.className = 'hd';
+  t.append(el('h2', u.name), el('p', u.twist), el('p', `Skill: ${u.job}. Work: ${u.work}.`, 'soft'));
+  h.append(picture(u.p, 'Splash'), t); if (u.w) h.append(picture(u.w, 'Work, both pictures in turn'));
+  a.append(h, picture(u.s, 'Sheet of fourteen sprites', 'sheet')); return a;
+};
+async function load(key) {
+  if (packs[key]) return packs[key];
+  const r = await fetch(`d/${key}.json`); if (!r.ok) throw new Error(r.status);
+  const parts = []; let n = 0; const rd = r.body.getReader();
+  for (;;) { const {done, value} = await rd.read(); if (done) break; parts.push(value); n += value.length; if (key === `${who}-${kind}`) $('state').textContent = `Loading, ${(n / 1048576).toFixed(1)} MB so far`; }
+  return packs[key] = JSON.parse(await new Blob(parts).text());
+}
+async function show() {
+  const key = `${who}-${kind}`, g = groups.find(x => x[0] === who);
+  buttons(); $('list').replaceChildren(); urls.forEach(URL.revokeObjectURL); urls = [];
+  $('state').textContent = 'Loading';
+  try { const p = await load(key); if (key !== `${who}-${kind}`) return; $('list').replaceChildren(...p.map(entry)); $('state').textContent = p.length ? `${g[1]}, ${p.length} ${kind === 'merc' ? 'mercenaries' : 'thralls'}` : 'None drawn yet.'; }
+  catch (e) { if (key === `${who}-${kind}`) $('state').textContent = 'This part did not load. Click its button again.'; }
+}
+const button = (text, on, go) => { const b = el('button', text); b.setAttribute('aria-pressed', on); b.onclick = go; return b; };
+function buttons() {
+  const g = groups.find(x => x[0] === who);
+  $('who').replaceChildren(...groups.map(x => button(`${x[1]} (${x[2] + x[3]})`, x[0] === who, () => { who = x[0]; show(); })));
+  $('kind').replaceChildren(button(`Mercenaries (${g[2]})`, kind === 'merc', () => { kind = 'merc'; show(); }), button(`Thralls (${g[3]})`, kind === 'thrall', () => { kind = 'thrall'; show(); }));
+}
+show();
+}
+</script>
+</body>
+</html>
