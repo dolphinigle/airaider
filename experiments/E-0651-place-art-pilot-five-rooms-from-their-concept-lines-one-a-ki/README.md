@@ -67,7 +67,20 @@ Five rooms drawn once each, no redraws (`samples/<room>.jpg`; with their people 
 - **The Mine's background** drew a cart of its own, unasked.
 - Every building now has a Background and a Front column in E-0648 `buildings.tsv`.
 
-Waiting for the designer's read of the two layers and the four tiers.
+**Round 6, the whole room first** (point 2248). `whole.py`, `whole.sh` (W whole, WF front, WB background), `fit.py` (alignment, then people). It replaces round 5's way.
+
+| Room | Front: match, shift | Background: match, shift |
+|---|---|---|
+| War Room III | 0.95, 1 px (third try) | 0.93, 0 px |
+| Mine I | 0.94, 1 px | 0.95, 0 px |
+| Pillory Hall III | 0.92, 1 px | 0.90, 0 px |
+| Port II | 0.88, 1 px | 0.88, 0 px |
+
+- The War Room's table came back larger twice (match 0.20 and 0.09) and exact the third time: the check finds it, a redraw mends it.
+- The background's colours drift by 9 to 14 of 255 from the whole picture, evenly.
+- The pieces fit their rooms better than in round 5: the desk is 29% of the width, and all five Punishers show. Haiku: nobody floats, nobody hidden, 7 to 8 of 10 for a believable room.
+
+Waiting for the designer's read of the layers and the four tiers.
 
 ## Verdict
 
