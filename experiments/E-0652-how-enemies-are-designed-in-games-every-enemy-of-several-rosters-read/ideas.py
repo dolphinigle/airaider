@@ -1,6 +1,7 @@
 """E-0652 step 6: enemy ideas out of the study (the designer: "from that research also get enemy ideas").
   RUN=1 python3 -B ideas.py spark [LANES]   the borrowable idea in each described enemy, in our own words -> ideas/spark-NN.json
   RUN=1 python3 -B ideas.py type [LANES]    24 ideas a faction from the sparks tagged with it -> ideas/type-ID.json
+  RUN=1 python3 -B ideas.py fill [LANES]    the places still empty, so all 48 role x rank of a faction have one -> ideas/fill-ID.json
   python3 -B ideas.py merge                 -> ideas.json"""
 import collections, glob, json, os, random, re, sys
 from concurrent.futures import ThreadPoolExecutor as Pool
@@ -45,6 +46,22 @@ One JSON object per line, nothing else:
     r = lines(ask(s, u, effort='low', writes=False)[0], ('rank', 'role', 'who', 'idea', 'look', 'debuffed', 'defeated')); assert len(r) == 24, (i, len(r))
     for x in r: n = x.pop('from', 0); x['from'] = S[n - 1]['from'] if isinstance(n, int) and 0 < n <= len(S) else ''
     json.dump(r, open(f, 'w'), indent=0, ensure_ascii=False); print('type', i, len(r), flush=True)
+def fill(i):   # every role at every rank has its idea (the designer: one enemy per faction x archetype x rank): the first 24 keep their places, the rest are written round them
+    f = f'ideas/fill-{i}.json'
+    if os.path.exists(f): return
+    mix = {t['name']: t for t in json.load(open('mix.json'))['types']}[TY[i]['name']]; t = TY[i]; roles = [a[1] for a in D['arch']]; have = {}
+    for x in json.load(open(f'ideas/type-{i}.json')): have.setdefault((x['role'], x['rank']), x)
+    miss = [(a, k) for a in roles for k in ('normal', 'elite', 'boss') if (a, k) not in have]; p = max(0, mix['people'] - sum(x['who'] != 'monster' for x in have.values())); S = [x for x in sparks() if i in x['types']]; random.Random(i + 'f').shuffle(S); S = S[:50]
+    s = WORLD + 'You think up the enemies of one faction. The sentences become the seeds of a character table; the pictures come later.\n\n' + RULES
+    u = f"The faction: {t['name']}. {t['look']}.\nHow it feels: {mix['feel']}\nWhat it wears: {mix['wear']}\nWho belongs to it:\n" + '\n'.join(f'- {m[0]}: {m[2]}' for m in t['members']) + '\n\nThe fighting roles:\n' + '\n'.join(f'- {a[1]} ({a[0]}): {a[2]}' for a in D['arch']) + '\n\nAlready there:\n' + '\n'.join(f"- {k[1]} {k[0]}, {x['who']}: {x['idea']}" for k, x in have.items()) + '\n\nIdeas found in other games, to be set thinking by where one fits:\n' + '\n'.join(f"{n}. {x['idea']}" for n, x in enumerate(S, 1)) + '\n\nStill missing:\n' + '\n'.join(f'{n}. {k} {a}' for n, (a, k) in enumerate(miss, 1)) + f"""
+
+Write one enemy for each missing place, in that order. About {p} of these {len(miss)} are people or person-shaped, men and women about equal, the rest monsters or creatures. Whoever makes sense in this faction in that role: it should fit, never forced. Each one a different idea and silhouette from all the others, the ones already there included. An elite is its own character, never a normal one with more armour. A boss is a ruler, a champion or a great beast.
+One JSON object per line, nothing else:
+{{"n": number of the place, "who": "man|woman|monster", "idea": "the sentence", "look": "", "debuffed": "how it stands while weakened, dazed or sick, 4 to 10 words", "defeated": "what is left lying there, 4 to 10 words, whatever suits it: fallen, slumped, a heap with its one well-known thing on top, or its own remains", "from": number of the idea it grew from, or 0}}
+{KEYS}"""
+    r = {x['n']: x for x in lines(ask(s, u, effort='low', writes=False)[0], ('n', 'who', 'idea', 'look', 'debuffed', 'defeated'))}; assert set(r) == set(range(1, len(miss) + 1)), (i, len(r), len(miss))
+    for n, x in r.items(): x['role'], x['rank'] = miss[x.pop('n') - 1]; m = x.pop('from', 0); x['from'] = S[m - 1]['from'] if isinstance(m, int) and 0 < m <= len(S) else ''
+    json.dump(list(have.values()) + list(r.values()), open(f, 'w'), indent=0, ensure_ascii=False); print('fill', i, len(have), '+', len(r), 'people', sum(x['who'] != 'monster' for x in have.values()) + sum(x['who'] != 'monster' for x in r.values()), 'of', mix['people'], flush=True)
 def run(fn, J, k):
     def go(j):
         for a in range(3):
@@ -55,4 +72,5 @@ if __name__ == '__main__':
     k = int(sys.argv[2]) if len(sys.argv) > 2 else 4
     if sys.argv[1] == 'spark': run(spark, range(16), k)
     if sys.argv[1] == 'type': run(typ, list(TY), k)
-    if sys.argv[1] == 'merge': r = {i: json.load(open(f'ideas/type-{i}.json')) for i in TY}; [x.update(idea=re.sub(r'^A (?=[aeiou])', 'An ', x['idea'].replace(' young ', ' '))) for v in r.values() for x in v if x['who'] != 'monster' and ' young ' in x['idea']]; json.dump(r, open('ideas.json', 'w'), indent=0, ensure_ascii=False); print(len(r), sum(map(len, r.values())))
+    if sys.argv[1] == 'fill': run(fill, list(TY), k)
+    if sys.argv[1] == 'merge': r = {i: json.load(open(f'ideas/fill-{i}.json')) for i in TY}; O = [a[1] for a in D['arch']]; [v.sort(key=lambda x: (O.index(x['role']), ('normal', 'elite', 'boss').index(x['rank']))) for v in r.values()]; assert all(len({(x['role'], x['rank']) for x in v}) == len(v) == 48 for v in r.values()); [x.update(idea=re.sub(r'^A (?=[aeiou])', 'An ', x['idea'].replace(' young ', ' '))) for v in r.values() for x in v if x['who'] != 'monster' and ' young ' in x['idea']]; json.dump(r, open('ideas.json', 'w'), indent=0, ensure_ascii=False); print(len(r), sum(map(len, r.values())))

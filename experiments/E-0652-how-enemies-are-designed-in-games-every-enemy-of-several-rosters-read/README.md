@@ -42,4 +42,6 @@ Games lean on cool and scary, and hardly ever on hot. Our hot enemy people are a
 
 ## Next
 
+The first page had shares for looks, clothes and poses; the designer took them out (D-1103 point 2261) and each faction now has its own. Waiting for the final archetype list; then `ideas.py fill` writes the places still empty, so every faction, archetype and rank has an idea (stopped before it wrote any).
+
 Page: https://claude.ai/artifact/64NoVc95d3dquAWusZUD1M (slug 28f65c3e-6e55-4144-8774-ca055cbba1bc). The designer approves or changes the mix and the ideas; then one faction is piloted (96 enemies, about ten drawn), then the table.

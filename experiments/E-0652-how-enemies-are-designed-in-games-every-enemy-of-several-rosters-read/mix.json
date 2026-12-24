@@ -24,7 +24,9 @@
     "#2a2e6a",
     "#e09a2a",
     "#b8405a"
-   ]
+   ],
+   "wear": "Silks, sashes, open vests and gold jewellery. The guards wear light mail.",
+   "feel": "Sly, rich and dangerous."
   },
   {
    "name": "Dragon Throne",
@@ -54,7 +56,9 @@
     "#d8a83a",
     "#8a5a2a",
     "#7a1a1a"
-   ]
+   ],
+   "wear": "Gilded scale armour and court silks that leave the scales showing.",
+   "feel": "Proud and majestic."
   },
   {
    "name": "Eastern Empire",
@@ -88,7 +92,9 @@
     "#3a8a6a",
     "#c8a040",
     "#ece4d0"
-   ]
+   ],
+   "wear": "Lamellar armour for the ranks, robes and silk dresses for the court.",
+   "feel": "Cool and disciplined."
   },
   {
    "name": "Elven Woods",
@@ -114,7 +120,9 @@
     "#b8bcc4",
     "#1f3a2a",
     "#c89a3a"
-   ]
+   ],
+   "wear": "Leaf-green leather, bare arms and thighs, light engraved armour.",
+   "feel": "Beautiful and cold."
   },
   {
    "name": "Northern Jarldom",
@@ -148,7 +156,9 @@
     "#8aa8c0",
     "#6a4e36",
     "#8e2a22"
-   ]
+   ],
+   "wear": "Furs, mail and leather, bare chests on the berserkers.",
+   "feel": "Fierce and rowdy."
   },
   {
    "name": "Orc Horde",
@@ -174,7 +184,9 @@
     "#8a6a4a",
     "#ddd2b8",
     "#3f5a2e"
-   ]
+   ],
+   "wear": "Loincloths, straps, war paint and rough iron plates.",
+   "feel": "Brutal, huge and sure of winning."
   },
   {
    "name": "Southern Isles",
@@ -208,7 +220,9 @@
     "#e0705a",
     "#e4d2a8",
     "#1e3a5a"
-   ]
+   ],
+   "wear": "Sarongs, open shirts, sashes and bare feet. Little metal.",
+   "feel": "Bold and carefree, quick to draw a blade."
   },
   {
    "name": "Western Kingdom",
@@ -242,7 +256,9 @@
     "#f2eee4",
     "#8a1e2e",
     "#b4b8be"
-   ]
+   ],
+   "wear": "Plate and mail with tabards. Doublets and gowns for the nobles.",
+   "feel": "Noble, cool and arrogant."
   },
   {
    "name": "Wolfkin Tribes",
@@ -276,7 +292,9 @@
     "#2e4a32",
     "#6a5038",
     "#b07a3a"
-   ]
+   ],
+   "wear": "Furs, hide and bone. Little armour, a lot of fur showing.",
+   "feel": "Wild and close as a pack."
   },
   {
    "name": "Bandits",
@@ -306,7 +324,9 @@
     "#7a2420",
     "#3a5a3a",
     "#5a5c60"
-   ]
+   ],
+   "wear": "Stolen, mismatched clothes: open coats, patched leather, the odd breastplate.",
+   "feel": "Rough, cocky bad boys and girls."
   },
   {
    "name": "Ensorcelled thralls",
@@ -328,7 +348,9 @@
     "#9aa0a8",
     "#d8d0bc",
     "#6a2030"
-   ]
+   ],
+   "wear": "Harnesses, collars, cuffs and very little else. Leather and corsets on the masters.",
+   "feel": "Seductive and eerie, with empty or adoring eyes."
   },
   {
    "name": "Greenskins",
@@ -354,7 +376,9 @@
     "#5d6066",
     "#d9cfb4",
     "#a8302a"
-   ]
+   ],
+   "wear": "Scrap armour, hide and rags.",
+   "feel": "Savage and mischievous. The small goblins can be cute."
   },
   {
    "name": "Inquisitors",
@@ -388,7 +412,9 @@
     "#c9a13b",
     "#2b2d33",
     "#7a6248"
-   ]
+   ],
+   "wear": "Blessed plate, long coats and fitted white uniforms. Torn robes on the penitents.",
+   "feel": "Stern, righteous and frightening."
   },
   {
    "name": "Slavers",
@@ -410,7 +436,9 @@
     "#6a2020",
     "#1c1a1a",
     "#b08a3a"
-   ]
+   ],
+   "wear": "Leather coats, straps and boots. Battered gladiator gear on the warrior thralls.",
+   "feel": "Cruel and smug."
   },
   {
    "name": "Cultists",
@@ -436,7 +464,9 @@
     "#d8ccb0",
     "#5a2a7a",
     "#a8883a"
-   ]
+   ],
+   "wear": "Hooded robes, open or slit, masks and painted skin. Armour only on the champions.",
+   "feel": "Eerie and fanatical."
   },
   {
    "name": "Soldiers",
@@ -462,7 +492,9 @@
     "#ecece6",
     "#b8963a",
     "#6e2420"
-   ]
+   ],
+   "wear": "Uniform armour nearly everywhere, heaviest on the knights.",
+   "feel": "Cool, hard and professional."
   },
   {
    "name": "Tribesmen",
@@ -488,7 +520,9 @@
     "#b04a2a",
     "#2fa0a0",
     "#2a2624"
-   ]
+   ],
+   "wear": "Loincloths, feathers, beads, body paint and wooden masks.",
+   "feel": "Wild, proud and scary behind the masks."
   },
   {
    "name": "Vampires",
@@ -518,7 +552,9 @@
     "#ece3d2",
     "#9ea3a8",
     "#4a2040"
-   ]
+   ],
+   "wear": "Fine old court clothes, open shirts and low gowns. Thin collared wear on their thralls.",
+   "feel": "Elegant, seductive and cold."
   },
   {
    "name": "Demons",
@@ -556,7 +592,9 @@
     "#b08a3c",
     "#ff5a1a",
     "#6a6460"
-   ]
+   ],
+   "wear": "Bare skin, horns and straps. Black armour on the nobles, almost nothing on the succubi and incubi.",
+   "feel": "Scary brutes, seductive succubi and incubi, cute spiteful imps."
   },
   {
    "name": "Devils",
@@ -586,7 +624,9 @@
     "#d4a838",
     "#e4d4ae",
     "#5c1630"
-   ]
+   ],
+   "wear": "Tailored suits, gowns and dark ornate plate.",
+   "feel": "Charming and sinister. Pit devils are plainly scary."
   },
   {
    "name": "Eldritch",
@@ -612,7 +652,9 @@
     "#c9b8c0",
     "#8a2a6a",
     "#d8b03a"
-   ]
+   ],
+   "wear": "Wet wrappings, shell and old sea finery on the deep ones. Ragged robes on the prophets.",
+   "feel": "Eerie and wrong. The horrors are the scariest things in the game."
   },
   {
    "name": "Celestials",
@@ -642,7 +684,9 @@
     "#e2c878",
     "#b4bcc8",
     "#e4a8a4"
-   ]
+   ],
+   "wear": "White drapes, gold plate and bare shoulders.",
+   "feel": "Beautiful, distant and merciless."
   },
   {
    "name": "Ghosts",
@@ -664,7 +708,9 @@
     "#e8eef0",
     "#2b3440",
     "#7d6f9a"
-   ]
+   ],
+   "wear": "What they died in: uniforms, gowns, old mail.",
+   "feel": "Eerie and sad, some beautiful."
   },
   {
    "name": "Mermen",
@@ -686,7 +732,9 @@
     "#e8e4d8",
     "#e0705a",
     "#c8a03a"
-   ]
+   ],
+   "wear": "Shells, pearls, nets and coral armour over bare scales.",
+   "feel": "Beautiful merfolk, scary sharkfolk and sea beasts."
   },
   {
    "name": "Dragons",
@@ -716,7 +764,9 @@
     "#d8a83a",
     "#221c1c",
     "#ff7a2a"
-   ]
+   ],
+   "wear": "Scale and bronze on the dragonkin, scavenged bits on the kobolds.",
+   "feel": "Cool and majestic. Kobolds can be cute."
   },
   {
    "name": "Gargoyles",
@@ -738,7 +788,9 @@
     "#5f7a3a",
     "#8a6f3a",
     "#c9c8a8"
-   ]
+   ],
+   "wear": "Carved stone drapery and carved stone armour.",
+   "feel": "Cool and still, then suddenly scary."
   },
   {
    "name": "Plants",
@@ -764,7 +816,9 @@
     "#e8c83a",
     "#5a3e2a",
     "#e890b0"
-   ]
+   ],
+   "wear": "Petals, leaves, vines and bark. Simple woven robes on the druids.",
+   "feel": "Beautiful dryads and scary, hungry plants."
   },
   {
    "name": "Spirits",
@@ -790,7 +844,9 @@
     "#3fbf8f",
     "#e6e2d0",
     "#e0a23a"
-   ]
+   ],
+   "wear": "Old ceremonial dress of their people, thin and drifting.",
+   "feel": "Beautiful and strange, the small ones cute."
   },
   {
    "name": "Slimes",
@@ -816,7 +872,9 @@
     "#8a5ad1",
     "#e2a73a",
     "#e889b4"
-   ]
+   ],
+   "wear": "Their own slime shaped like clothes, or things they have swallowed.",
+   "feel": "Often cute, sometimes eerie. Slime people are playful."
   },
   {
    "name": "Insects",
@@ -842,7 +900,9 @@
     "#e0c82a",
     "#c8782a",
     "#5a4a9a"
-   ]
+   ],
+   "wear": "Shell and spun silk.",
+   "feel": "Sleek and scary. The spider women are seductive."
   },
   {
    "name": "Beasts",
@@ -868,12 +928,14 @@
     "#c8a878",
     "#5a5e62",
     "#8a2a20"
-   ]
+   ],
+   "wear": "None on the animals. Hides and furs on the beastmasters.",
+   "feel": "Cool and powerful, a few cute until they bite."
   },
   {
    "name": "Constructs",
    "race": false,
-   "people": 5,
+   "people": 2,
    "members": [
     [
      "clockwork machines",
@@ -894,12 +956,14 @@
     "#b0623a",
     "#22201e",
     "#ff7a1c"
-   ]
+   ],
+   "wear": "None: the plates are the body. Work leathers and brass on the artificers.",
+   "feel": "Cool and cold, a little eerie."
   },
   {
    "name": "Golems",
    "race": false,
-   "people": 5,
+   "people": 2,
    "members": [
     [
      "clay golems",
@@ -928,12 +992,14 @@
     "#28282c",
     "#c8a48e",
     "#c4a454"
-   ]
+   ],
+   "wear": "None: clay, iron or stitched skin. Rune-marked aprons on the rune-binders.",
+   "feel": "Huge, cool and unstoppable."
   },
   {
    "name": "Skeletons",
    "race": false,
-   "people": 5,
+   "people": 2,
    "members": [
     [
      "skeletons",
@@ -954,12 +1020,14 @@
     "#2e3f5c",
     "#4f8a7a",
     "#55585e"
-   ]
+   ],
+   "wear": "The rusted armour or rags they were buried in. Grave robes on the necromancers.",
+   "feel": "Scary and cool, like old champions."
   },
   {
    "name": "Zombies",
    "race": false,
-   "people": 5,
+   "people": 2,
    "members": [
     [
      "the shambling dead",
@@ -984,208 +1052,47 @@
     "#4e3448",
     "#6e2a24",
     "#2e2a22"
-   ]
+   ],
+   "wear": "The torn clothes of who they were: farmer, guard, bride. Robes on the corpse-callers.",
+   "feel": "Scary and grim, never comic."
   }
  ],
  "men": [
-  [
-   "warlord or tyrant",
-   9
-  ],
-  [
-   "cold killer",
-   9
-  ],
-  [
-   "brute who loves to smash",
-   8
-  ],
-  [
-   "berserker",
-   8
-  ],
-  [
-   "black knight, fallen hero",
-   7
-  ],
-  [
-   "bad boy, thug",
-   7
-  ],
-  [
-   "silent enforcer",
-   7
-  ],
-  [
-   "sadist",
-   6
-  ],
-  [
-   "arrogant noble",
-   6
-  ],
-  [
-   "smiling schemer",
-   5
-  ],
-  [
-   "zealot",
-   5
-  ],
-  [
-   "mocking duelist",
-   5
-  ],
-  [
-   "seducer",
-   4
-  ],
-  [
-   "masked stranger",
-   4
-  ],
-  [
-   "mad genius",
-   4
-  ],
-  [
-   "old war veteran",
-   3
-  ],
-  [
-   "spellbound puppet",
-   3
-  ]
+  "warlord or tyrant",
+  "cold killer",
+  "brute who loves to smash",
+  "berserker",
+  "black knight, fallen hero",
+  "bad boy, thug",
+  "silent enforcer",
+  "sadist",
+  "arrogant noble",
+  "smiling schemer",
+  "zealot",
+  "mocking duelist",
+  "seducer",
+  "masked stranger",
+  "mad genius",
+  "old war veteran",
+  "spellbound puppet"
  ],
  "women": [
-  [
-   "femme fatale",
-   10
-  ],
-  [
-   "cruel mistress",
-   9
-  ],
-  [
-   "cold killer",
-   9
-  ],
-  [
-   "warlord or queen",
-   8
-  ],
-  [
-   "wicked witch",
-   8
-  ],
-  [
-   "haughty noble",
-   7
-  ],
-  [
-   "mad laughing one",
-   7
-  ],
-  [
-   "amazon bruiser",
-   6
-  ],
-  [
-   "smiling schemer",
-   6
-  ],
-  [
-   "silent guardian",
-   5
-  ],
-  [
-   "berserker",
-   5
-  ],
-  [
-   "fallen heroine",
-   5
-  ],
-  [
-   "zealot",
-   4
-  ],
-  [
-   "mocking trickster",
-   4
-  ],
-  [
-   "masked stranger",
-   4
-  ],
-  [
-   "spellbound puppet",
-   3
-  ]
- ],
- "monster": [
-  [
-   "cool",
-   40,
-   8
-  ],
-  [
-   "scary",
-   30,
-   29
-  ],
-  [
-   "cute",
-   12,
-   6
-  ],
-  [
-   "eerie",
-   10,
-   18
-  ],
-  [
-   "beautiful",
-   8,
-   0
-  ],
-  [
-   "funny",
-   0,
-   21
-  ],
-  [
-   "gross",
-   0,
-   11
-  ],
-  [
-   "plain",
-   0,
-   6
-  ]
- ],
- "pose": [
-  [
-   "Looming, threatening, weapon up",
-   60,
-   51
-  ],
-  [
-   "In the middle of an attack",
-   25,
-   12
-  ],
-  [
-   "Calm but dangerous: on a throne, crouched, floating",
-   15,
-   14
-  ],
-  [
-   "Just standing there",
-   0,
-   22
-  ]
+  "femme fatale",
+  "cruel mistress",
+  "cold killer",
+  "warlord or queen",
+  "wicked witch",
+  "haughty noble",
+  "mad laughing one",
+  "amazon bruiser",
+  "smiling schemer",
+  "silent guardian",
+  "berserker",
+  "fallen heroine",
+  "zealot",
+  "mocking trickster",
+  "masked stranger",
+  "spellbound puppet"
  ],
  "bodymen": [
   [
@@ -1239,87 +1146,11 @@
    2.2
   ]
  ],
- "clothmen": [
-  [
-   "armoured",
-   35
-  ],
-  [
-   "revealing",
-   16.5
-  ],
-  [
-   "skimpy",
-   12.9
-  ],
-  [
-   "body-hugging",
-   11.0
-  ],
-  [
-   "plain",
-   8.5
-  ],
-  [
-   "skintight",
-   7.4
-  ],
-  [
-   "military",
-   4.1
-  ],
-  [
-   "uniform",
-   3.9
-  ],
-  [
-   "costume",
-   0.7
-  ]
- ],
- "clothwomen": [
-  [
-   "armoured",
-   20
-  ],
-  [
-   "revealing",
-   21.7
-  ],
-  [
-   "skintight",
-   18.3
-  ],
-  [
-   "skimpy",
-   13.4
-  ],
-  [
-   "uniform",
-   13.6
-  ],
-  [
-   "body-hugging",
-   6.2
-  ],
-  [
-   "military",
-   4.9
-  ],
-  [
-   "plain",
-   1.7
-  ],
-  [
-   "costume",
-   0.2
-  ]
- ],
  "total": {
   "types": 35,
   "all": 3360,
-  "men": 1242,
-  "women": 1242,
-  "monsters": 876
+  "men": 1230,
+  "women": 1230,
+  "monsters": 900
  }
 }

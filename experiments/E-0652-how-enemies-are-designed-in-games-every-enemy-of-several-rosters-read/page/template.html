@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Enemy mix and ideas</title>
-<meta name="claude:search" content="A proposal page for a fantasy game's enemies. One tab shows the planned mix as bars: people and monsters per faction, villain types, bodies, clothes, monster looks and splash poses, beside what seven other games do. The other tab lists enemy ideas per faction, with a faction menu and rank buttons. Also: enemy roster, bestiary, monster concepts.">
+<meta name="claude:search" content="A proposal page for a fantasy game's enemies. One tab lists 35 factions with their share of people and monsters, how each feels and what it wears, then villain kinds, bodies and rules. The other tab lists enemy ideas per faction, with a faction menu and rank buttons. Also: enemy roster, bestiary, monster concepts.">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#160a0f);--ink:light-dark(#1b1014,#f6ecee);--dim:light-dark(#6a5a60,#b9a5ab);--red:light-dark(#b0102b,#f04a5f);--soft:light-dark(#f8e3e6,#33141c);--game:light-dark(#a9a0a4,#7c6a71);--line:light-dark(#e6d8db,#402029)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -21,6 +21,7 @@ button,select{background:var(--bg);color:var(--ink);border:2px solid var(--line)
 .big{display:flex;flex-wrap:wrap;gap:12px 48px;margin:20px auto}.big b{display:block;font:600 46px/1 "Grenze Gotisch",serif;color:var(--red)}
 .r{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.4em;gap:10px;align-items:center;padding:3px 0}.r .t{display:grid;gap:3px}.r i{display:block;height:13px;background:var(--red);min-width:1px}.r i.g{height:7px;background:var(--game)}.r span:last-child{text-align:end;font-variant-numeric:tabular-nums}
 .r .t .st{display:flex;height:16px;background:var(--game)}.r .t .st i{height:16px}
+.r small b{color:var(--ink);font-weight:500}.r small{grid-column:1/-1;font-size:15px;line-height:1.4;color:var(--dim);margin-bottom:10px}
 ul{padding-inline-start:20px;max-width:75ch}li{margin:6px 0}
 .pick{display:flex;flex-wrap:wrap;gap:10px;margin:20px auto}
 #list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:28px 32px}
@@ -31,29 +32,32 @@ ul{padding-inline-start:20px;max-width:75ch}li{margin:6px 0}
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Grenze+Gotisch:wght@600&display=swap">
 </head><body>
 <header class="band"><div class="in"><div><h1>Enemy mix and ideas</h1>
-<p>Enemy people are hot villains with the mercs' bodies. Monsters are mostly cool and scary, with some cute and some beautiful. Everyone looks ready to fight.</p>
+<p>The faction decides who is in it, what they wear and how they feel, and the writer picks whatever suits each enemy. No quotas. People are hot villains, and everyone looks ready to fight.</p>
 <p>Please check the mix. Nothing is written into the table or drawn until you approve it.</p>
 <nav><a href="#mix">The mix</a><a href="#ideas">840 ideas</a></nav></div>
 <div class="pics"><img src="s3.webp" alt="Bandit boss in a stolen crimson coat with a gallows beam as a club"><img src="s4.webp" alt="Needle mantis with a green and gold shell"><img src="s6.webp" alt="Arachne in silk with eight spider legs"></div></div></header>
 <main id="mix">
-<section class="band"><h2>Three in four enemies are people</h2>
+<section class="band"><h2>Everything follows the faction</h2>
 <div class="big" id="tot"></div>
-<p>35 factions, 16 fighting roles, three ranks, two versions of each. The split follows the faction members you already approved. Red is people, grey is monsters.</p>
+<p>35 factions, 16 fighting roles, three ranks, two versions of each. Red is person-shaped, which includes vampires, ghosts, angels and dryads. Grey is monsters. Skeletons, zombies, golems and constructs get only 1 or 2 living masters each, such as a necromancer. Across all factions about three in four enemies are person-shaped.</p>
+<p>Under each faction is how it feels and what it wears. The fighting role then decides how heavy: a guardian in the thickest version, a rogue in the lightest. People stay hot in whatever fits them.</p>
 <div class="two" id="fac"></div></section>
-<section class="band soft"><h2>What kind of villain</h2><p>Share of the enemy men and women. The merc families were built to be liked; these are built to be hot and dangerous.</p>
-<div class="two"><div><h3>Men</h3><div id="men"></div></div><div><h3>Women</h3><div id="women"></div></div></div></section>
-<section class="band"><h2>Bodies are the mercs'. Clothes get more armour.</h2><p>Armour goes from about 20 to 35 in 100 men and from 10 to 20 in 100 women, since they come to fight. Everything else keeps the mercs' proportions, so there is still plenty of skin.</p>
-<div class="two"><div><h3>Men's bodies</h3><div id="bodymen"></div></div><div><h3>Women's bodies</h3><div id="bodywomen"></div></div><div><h3>Men's clothes</h3><div id="clothmen"></div></div><div><h3>Women's clothes</h3><div id="clothwomen"></div></div></div></section>
-<section class="band soft"><h2>Compared with other games</h2><p>I had every enemy picture I could get from seven games described one by one: Darkest Dungeon 1 and 2, Shin Megami Tensei V, Dragon Quest XI, Hades, Slay the Spire 1 and 2, Arknights and Live A Hero. 1,694 enemies in all. Red is my proposal, grey is those games.</p>
-<div class="two"><div><h3>How monsters look</h3><div id="monster"></div></div><div><h3>Splash pose</h3><div id="pose"></div></div></div>
-<p>Their enemy people are rarely hot, 3 in 100, and nearly all of those are in Shin Megami Tensei V. Ours all are, so this is where we stand out. A cheap model did the describing; on a second look at 150 of them it gave the same first impression 69 times in 100, so read the grey bars as rough.</p></section>
+<section class="band soft"><h2>Kinds of villain to pick from</h2><p>For the people. The writer takes the kind that suits the faction and the role, and varies them inside a faction.</p>
+<div class="two"><div><h3>Men</h3><p id="men"></p></div><div><h3>Women</h3><p id="women"></p></div></div></section>
+<section class="band"><h2>Bodies are the mercs'</h2><p>A guide across all enemy people. The faction and the fighting role come first.</p>
+<div class="two"><div><h3>Men's bodies</h3><div id="bodymen"></div></div><div><h3>Women's bodies</h3><div id="bodywomen"></div></div></div></section>
+<section class="band soft"><h2>What other games do</h2><p>I had 1,694 enemies from seven games described one by one: Darkest Dungeon 1 and 2, Shin Megami Tensei V, Dragon Quest XI, Hades, Slay the Spire 1 and 2, Arknights and Live A Hero.</p><ul>
+<li>Their enemies mostly look cool or scary. Only 3 in 100 of the person-shaped ones look hot, so ours will stand out.</li>
+<li>About half pose threatening and only 12 in 100 are attacking. Looming works.</li>
+<li>Bosses are bigger and rarely funny.</li></ul><p class="dim">A cheap model did the describing, so the numbers are rough.</p></section>
 <section class="band"><h2>Rules for every enemy</h2><ul>
+<li><b>Splash pose:</b> looming, attacking or calm but dangerous, whichever suits the enemy.</li>
 <li><b>Normal:</b> one clear idea and one thing you know them by.</li>
 <li><b>Elite:</b> a different character, with a stronger silhouette. Never the normal one with more armour.</li>
 <li><b>Boss:</b> a ruler, a champion or the one great beast. Dragons only here.</li>
 <li><b>Colours:</b> each faction gets three colour schemes, and each enemy uses one of them loosely.</li>
 <li><b>Debuffed:</b> weak, dazed or sick in their own way. The game lays the poison or curse effect on top.</li>
-<li><b>Defeated:</b> about half fallen or slumped, half remains: a pile of armour, bones, a puddle, an empty robe. The one thing you knew them by stays visible, as Darkest Dungeon's corpses do.</li></ul></section>
+<li><b>Defeated:</b> whatever suits the enemy: fallen, slumped, or remains such as a pile of armour, bones, a puddle, an empty robe. The one thing you knew them by stays visible, as Darkest Dungeon's corpses do.</li></ul></section>
 </main>
 <main id="ideas" hidden><section class="band"><h2>Ideas by faction</h2>
 <p>24 for each faction, grown from what the seven games do but turned into our own. They are seeds for the table, so tell me which ones to drop or do more of.</p>
@@ -63,8 +67,9 @@ ul{padding-inline-start:20px;max-width:75ch}li{margin:6px 0}
 {const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const M=/*MIX*/;
 $('tot').innerHTML=[['Enemies',M.total.all],['Men',M.total.men],['Women',M.total.women],['Monsters',M.total.monsters]].map(([a,b])=>`<div><b>${b.toLocaleString('en')}</b>${a}</div>`).join('');
-const h=Math.ceil(M.types.length/2);$('fac').innerHTML=[M.types.slice(0,h),M.types.slice(h)].map(T=>'<div>'+T.map(t=>{const p=Math.round(t.people/.48);return `<div class="r"><span>${esc(t.name)}</span><span class="t"><span class="st"><i style="width:${p}%"></i></span></span><span>${p}%</span></div>`}).join('')+'</div>').join('');
-for(const k of['men','women','bodymen','bodywomen','clothmen','clothwomen','monster','pose']){const m=Math.max(...M[k].flatMap(x=>x.slice(1)));$(k).innerHTML=M[k].map(x=>`<div class="r"><span>${esc(x[0])}</span><span class="t"><i style="width:${x[1]/m*100}%"></i>${x.length>2?`<i class="g" style="width:${x[2]/m*100}%"></i>`:''}</span><span>${Math.round(x[1])}%</span></div>`).join('')}
+const h=Math.ceil(M.types.length/2);$('fac').innerHTML=[M.types.slice(0,h),M.types.slice(h)].map(T=>'<div>'+T.map(t=>{const p=Math.round(t.people/.48);return `<div class="r"><span>${esc(t.name)}</span><span class="t"><span class="st"><i style="width:${p}%"></i></span></span><span>${p}%</span><small><b>${esc(t.feel)}</b> ${esc(t.wear)}</small></div>`}).join('')+'</div>').join('');
+for(const k of['men','women'])$(k).textContent=M[k].join(', ')+'.';
+for(const k of['bodymen','bodywomen']){const m=Math.max(...M[k].flatMap(x=>x.slice(1)));$(k).innerHTML=M[k].map(x=>`<div class="r"><span>${esc(x[0])}</span><span class="t"><i style="width:${x[1]/m*100}%"></i>${x.length>2?`<i class="g" style="width:${x[2]/m*100}%"></i>`:''}</span><span>${Math.round(x[1])}%</span></div>`).join('')}
 let I={},rank='all';const names=Object.fromEntries(M.ids);
 $('fsel').innerHTML=M.ids.map(([i,n])=>`<option value="${i}">${esc(n)}</option>`).join('');
 $('ranks').innerHTML=['all','normal','elite','boss'].map(r=>`<button data-r="${r}" aria-pressed="${r=='all'}">${r[0].toUpperCase()+r.slice(1)}</button>`).join('');
