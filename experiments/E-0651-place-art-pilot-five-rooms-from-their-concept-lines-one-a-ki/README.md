@@ -123,6 +123,13 @@ The Gate as the place for openings was dropped (point 2252); its accepted pictur
 - Haiku: the backgrounds' front floor is empty in all but the Prison (a barrel and a planter at the right edge); no face covered.
 - The people's places: Haiku's own were crowded in the Garden and the Laundry, set by hand there; `cells.py` for the Prison.
 
+**Round 13, people sized by depth** (point 2278). They had all been pasted at 45% of the height, wherever they stood.
+
+- **Size near the front:** the same man at six sizes, Haiku picks the one that fits (`depth.py`, three shuffled tries). Noisy: 24 to 47% by room, pooled 37%. Each room uses the middle of its own and the pooled figure (31 to 42%).
+- **Shrink with depth:** `horizon.py` reads the eye line from the room's edges. Only the Library's is sure (43% of its edges meet at one point, 55% down); the other five are too mixed (6 to 12%) and use 42%, *Claude's* figure.
+- Haiku on the restaged rooms (`people.py`, `cells.py`): sizes right in all six, the far ones naturally smaller, no face covered.
+- **Cost:** the people are smaller on the screen than the 0.47 of the accepted fort bay (concept-art.md). The tool draws furniture smaller than the prompt's "a little under half the picture's height" asks.
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict

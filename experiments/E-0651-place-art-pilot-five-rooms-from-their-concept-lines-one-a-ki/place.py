@@ -49,6 +49,10 @@ def lift(im):  # the front pieces with a real alpha: as they came (round 10 on),
     if im.mode == 'RGBA' and (np.asarray(im)[..., 3] < 8).mean() > .2: return im
     sys.path.insert(0, str(H.parents[1]/'v5/server/unitart')); import magenta_key as K
     k = K.key(np.asarray(im.convert('RGB'))); return Image.fromarray(np.asarray(k[0] if isinstance(k, tuple) else k).astype('uint8'), 'RGBA')
+def size(room, y):  # a person's height at depth y, as a share of the picture's: smaller the nearer the feet are to the room's eye line (depth.py, horizon.py); P_H for a room not measured
+    f = RAW/f'depth/{pathlib.Path(room).name.removesuffix("-X")}.json'
+    if not f.exists() or 'eye' not in (d := json.loads(f.read_text())): return P_H
+    return d['front85']/100*(y-d['eye'])/(85-d['eye'])
 def show(room):
     im = Image.open(RAW/f'pics/{room}.png').convert('RGBA'); W, Hh = im.size; ps = json.loads((RAW/f'places/{room}.json').read_text())['places']; cast = CAST[room]
     fp = RAW/f'pics/{room}-front.png'; front = None
@@ -56,7 +60,7 @@ def show(room):
         front = lift(Image.open(fp)).resize(im.size, Image.LANCZOS)
     ppl = sorted(zip(ps, cast), key=lambda t: t[0]['y']); idle = {u: frame(u, IDLE).getbbox() for u, _ in cast}
     def put(p, u, n):
-        s = P_H*Hh/(idle[u][3]-idle[u][1]); f = frame(u, n); f = f.crop(f.getbbox()); f = f.resize((round(f.width*s), round(f.height*s)), Image.LANCZOS)
+        s = size(room, p['y'])*Hh/(idle[u][3]-idle[u][1]); f = frame(u, n); f = f.crop(f.getbbox()); f = f.resize((round(f.width*s), round(f.height*s)), Image.LANCZOS)
         x, y = p['x']/100*W, p['y']/100*Hh
         if x > W*0.55 and n not in (IDLE,): f = f.transpose(Image.FLIP_LEFT_RIGHT)
         sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); r = f.width*0.36; ImageDraw.Draw(sh).ellipse([x-r, y-r*0.16, x+r, y+r*0.16], fill=(0, 0, 0, 95)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(4)))
