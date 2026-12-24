@@ -11,10 +11,10 @@ const HG = { bed: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" st
 const cover = u => u.f ? `f-${cap() ? 'cage' : 'cloak'}-${u.f}` : `${cap() ? 'cage' : 'cloak'}-${u.c}`, frame = (u, f) => A(`${u.id}-${f}.webp`);
 // a person or a cover standing on the floor at x, y; h = how tall a person is there
 function who(i, x, y, h, st) {
-  const u = list()[i], up = st !== 'wait' && st !== 'shake', H = cap() ? h * 1.42 : h;
+  const u = list()[i], sits = !cap() && SIT[u.f] && (st === 'wait' || st === 'shake'), fit = sits ? SIT[u.f] : fit0(u), up = st !== 'wait' && st !== 'shake' && st !== 'jump', H = cap() ? h * 1.42 : h;
   const inside = up ? (cap() ? `<img class="body" style="height:${h * .82}px;bottom:${h * .345}px" src="${frame(u, 5)}" data-f="${i}" alt="${u.n}"><img src="${A('cage-open.webp')}" alt="" style="height:${H}px">` : `<img class="body" src="${frame(u, 7)}" data-f="${i}" alt="${u.n}">`)
-    + (st === 'open' ? `<img class="cloth" src="${A(fly(u))}" alt="" style="height:${H * .8}px">${u.f && ART[`f-loose-${cap() ? 'cage' : 'cloak'}-${u.f}.webp`] ? `<img class="loose" src="${A(`f-loose-${cap() ? 'cage' : 'cloak'}-${u.f}.webp`)}" alt="" style="height:${h * .5}px">` : ''}<i class="flash"></i>` : '') : `<img class="cover" src="${A(cover(u) + '.webp')}" alt="" style="height:${H * fit0(u)[0]}px;bottom:${-H * fit0(u)[1]}px;left:${H * (fit0(u)[2] || 0)}px">`;
-  return `<div class="who ${up ? 'seen ' : ''}${st} c${u.c} ${up || !u.f ? '' : 'is-' + u.f}" data-w="${i}" style="left:${x}px;top:${y}px;--h:${h}px;--t:${.5 + u.c * .28}s"><i class="rays"></i><i class="glow"></i><i class="sh"></i>${`<button class="hit" data-i="${i}" aria-label="${up ? u.n : 'Uncover'}" style="z-index:3;${cap() ? `width:${h}px;height:${H}px` : ''}"></button>`}${inside}</div>`;
+    + (st === 'open' ? `<img class="cloth" src="${A(fly(u))}" alt="" style="height:${H * .8}px">${u.f && ART[`f-loose-${cap() ? 'cage' : 'cloak'}-${u.f}.webp`] ? `<img class="loose" src="${A(`f-loose-${cap() ? 'cage' : 'cloak'}-${u.f}.webp`)}" alt="" style="height:${h * .5}px">` : ''}<i class="flash"></i>` : '') : `<img class="cover" src="${A((sits ? 'f-sit-' + u.f : cover(u)) + '.webp')}" alt="" style="height:${H * fit[0]}px;bottom:${-H * fit[1]}px;left:${H * (fit[2] || 0)}px">`;
+  return `<div class="who ${up ? 'seen ' : ''}${st} c${u.c} ${up || !u.f ? '' : 'is-' + u.f} ${!cap() && SIT[u.f] ? 'sitter' : ''} ${sits ? 'sits' : ''}" data-w="${i}" style="left:${x}px;top:${y}px;--h:${h}px;--t:${.5 + u.c * .28}s"><i class="rays"></i><i class="glow"></i><i class="sh"></i>${`<button class="hit" data-i="${i}" aria-label="${up ? u.n : 'Uncover'}" style="z-index:3;${cap() ? `width:${h}px;height:${H}px` : ''}"></button>`}${inside}</div>`;
 }
 const hint = (u, yes) => `<span class="chips"><span class="chip ${yes ? 'yes' : ''}"><img src="${A('sk-' + u.sk[0][0] + '.webp')}" alt="${u.sk[0][1]}"></span></span>`;
 const label = (i, x, y, seen) => { const u = list()[i]; return `<div class="lab ${lay === 'C' ? 'pl' : ''}" style="left:${x}px;top:${y}px">${!seen && lay === 'C' ? '' : `<b>${seen ? u.n : cap() ? 'Covered Cage' : 'Hooded Stranger'}</b>`}${stars(u.c)}${seen ? '' : hint(u)}</div>`; };
@@ -46,7 +46,7 @@ function calm(st) { const r = run, set = () => stage.querySelectorAll('[data-f]'
 async function uncover(i) {
   if (busy || open[i]) return; busy = true; const r = run, u = list()[i]; cur = i;
   if (lay === 'C') { st2[i] = 'shake'; draw(); } else draw('shake');
-  await wait(500 + u.c * 280); if (r !== run) return; open[i] = true;
+  await wait(500 + u.c * 280); if (r !== run) return; if (lay === 'D' && !cap() && SIT[u.f]) { draw('jump'); await wait(330); if (r !== run) return; } open[i] = true;
   if (lay === 'C') { st2[i] = 'open'; draw(); const t = i; setTimeout(() => { if (r === run) { st2[t] = 'seen'; const e = stage.querySelector(`[data-f="${t}"]`); if (e) e.src = frame(u, 0); } }, 1700); await wait(650); } else if (lay === 'D') { draw('open'); await wait(1150); if (r !== run) return; draw('big'); await wait(700); } else { draw('open'); await wait(1300); }
   busy = false;
 }

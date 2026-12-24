@@ -71,3 +71,7 @@ header button{background:#2c231b;border:1px solid #5b4735;border-radius:8px;padd
 #stage:not(.cap) [id^=f] .who .hit{clip-path:polygon(28% 0,72% 0,80% 26%,100% 42%,100% 100%,0 100%,0 42%,20% 26%)}
 [id^=f] .who.wait.is-dragonkin{z-index:4}[id^=f] .tag{z-index:5}
 .who img{pointer-events:none}
+/* a sitter crouches, springs up in the cloak, it bursts off at the top, they land */
+.sitter.shake .cover{animation:shake .13s linear infinite}.jump .cover{animation:spring .33s cubic-bezier(.15,.7,.4,1) both}@keyframes spring{0%{transform:translate(-50%,0) scale(1.16,.62)}100%{transform:translate(-50%,calc(var(--h)*-.3)) scale(.95,1.06)}}
+.sitter.open .body{animation:land .62s linear both}@keyframes land{0%{transform:translate(-50%,calc(var(--h)*-.3)) scale(.95,1.06);filter:brightness(4);animation-timing-function:cubic-bezier(.3,0,.6,.3)}18%{transform:translate(-50%,calc(var(--h)*-.33)) scale(1);filter:none;animation-timing-function:cubic-bezier(.5,0,.9,.5)}62%{transform:translate(-50%,0) scale(.97,1.04)}76%{transform:translate(-50%,0) scale(1.1,.86)}100%{transform:translate(-50%,0)}}
+.sitter.open .cloth{bottom:calc(var(--h)*.3)}.sitter.open .loose{bottom:calc(var(--h)*.3)}.sitter.open .flash{bottom:calc(var(--h)*-.1)}[id^=f] .who.jump{z-index:6}[id^=f] .who.jump+.tag{z-index:7}.sits .hit{height:calc(var(--h)*.72)!important}

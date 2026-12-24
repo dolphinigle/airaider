@@ -243,6 +243,20 @@ What the other buildings add:
 | `screens/building-15-gate.jpg` | Prestige only: the four gates, the last for sale. |
 | `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | Six a sheet, man then woman: 1 northerner, westerner, easterner; 2 southerner, elf, orc; 3 wolfkin, catkin, dragonkin. |
 
+### Opening an unknown: the cloaks (3)
+
+Accepted (pt 2275, E-0650; playable mock https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA). A recruit waits wholly hidden under a cloak; at the reveal it flies off, the sprite celebrates, then the big framed splash comes in (pts 2232, 2240). The captives' cages, the sitting recruits and the interface are still being made.
+
+| Picture | What it shows |
+|---|---|
+| ![covers 1](../img/concept-art/opening/covers-1.jpg) `opening/covers-1.jpg` | Melee, Athletics, Magic, Cooking |
+| ![covers 2](../img/concept-art/opening/covers-2.jpg) `opening/covers-2.jpg` | Survival, Doctor, Smithing, Roguery |
+| ![covers 3](../img/concept-art/opening/covers-3.jpg) `opening/covers-3.jpg` | Wolfkin, Elf, Northern human, Dragonkin |
+
+**What they settle:** one cover per skill and per race lean, and a plain one (pt 2228); a ticket with several leans wears one at random. Each cloak is its trade's or people's own garment in its own stuff, with one thing on the back (pts 2247, 2249, 2259). Nothing of the wearer shows, nor man or woman. One height, one build, one full-size head for all; only the hood's shape differs, never squished (pts 2259, 2269). The wolfkin's hood has wolf ears (pt 2269); the dragonkin's cloak runs out into a tail and carries nothing (pt 2259); the elf's has no points (pt 2264). The trim along the hem is the star's colour.
+
+**How to draw more** (for the session that makes the full table and the set, pt 2266): supply the sample (`opening/samples/cloak.webp` for body and style, a finished `sheet-*.webp` for the family); four a sheet, on magenta, the trim in flat blue #0050FF for the dye. Then a second pass on that sheet that changes only the heads. Say that every crown stands as high as the sample's; never call a hood low, flat or squat, the whole head shrinks. Draw a failed one alone, without its failed try attached. Measure every figure's height and waist (`measure.py`); sheets of two or three come out a tenth broader. Prompts and cutters: E-0650 `compose17.py`, `compose19.py`, `covers6.py`; `covers.json` is a first draft of texts for all 31, not a table.
+
 ### The rarity look (2)
 
 One look for everything with a rarity: units, items, lootboxes (pt 2099; written out in [ui-language.md](ui-language.md) section 2, "Rarity"). `rarity/rarity-card-six-words.jpg` (P5): six unit cards, Common to Mythic, on clean parchment, each with a painted border band in its rarity colour and a wash of the same colour behind the face, gold leaf from Legendary. `rarity/rarity-card-thirteen-tiers.jpg` (H4): all thirteen tiers, the "+" tiers' bands striped in their own colour and the next one's, Mythic++ black ink and gold. Every picture with unit cards is redone with this card (pt 2084): quest squad selection (pt 2102), the fort (pt 2107), the paper's faces (pt 2112).
@@ -255,7 +269,7 @@ One look for everything with a rarity: units, items, lootboxes (pt 2099; written
 
 ## 7. Next
 
-**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Next: the reveals.** A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the reveals (the recruit draw and the box opening, half interface); the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
+**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Now: opening an unknown** (E-0650): the cloaks are accepted (pt 2275, section 5); the sitting recruits, the captives' cages and the interface follow, then loot (E-0647). A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the reveals (the recruit draw and the box opening, half interface); the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
 
 The Hold, for the mixed company: one picture at a time, each shown to the designer before the next (pt 1868):
 0. **The quest screens again, with side quests on them** (pt 2160; next): the board and the assignment screen show the Contracts Office's offers and the Broker's Hall's requests too; `screens/quest-1` to `quest-4` had only quests. **Done:** quest-1 (pt 2171); quest-3 needs none. quest-4 (pt 2172). **quest-2 stays as it was accepted** (pt 2173): the squad screen has nothing of side quests; one is filled from a small window over the board (a click on its note; E-0641's mock 1), as v5 does. Item done.
