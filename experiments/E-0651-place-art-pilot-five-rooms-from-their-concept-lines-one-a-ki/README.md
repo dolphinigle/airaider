@@ -24,7 +24,14 @@ The designer, 2026-12-24: "ok go ahead and pilot about 4-5 rooms". Step 4 of [pl
 
 ## Result
 
-Open.
+Five rooms drawn once each, no redraws (`samples/<room>.jpg`; with their people `samples/<room>-people.jpg`), on the first tab of https://claude.ai/artifact/1ojtRVYEQ2LSqnvftK9zN4. A zero-context Opus read of the prompts came first; taken: "a room", not "an empty room"; the ship on its slipway with the water behind; the pool's spouts on its own rim; the cart on its rails; plain-dyed banners; carved markers, not armies.
+
+- **Places** (`place.py`, Haiku, one call a room): the first ask gave places too low (under the walkway) and none behind the table. Asked again with a lowest line (89% of the height) and "behind a waist-high piece is a good place", it gave five usable places in every room; the War Room got one line of its own saying where its first two stand.
+- **People behind a piece:** the piece is drawn again alone on magenta from the finished room (`prompts/*-front.txt`, about 50 seconds each) and laid over the people: the War Room's table, the Mine's cart, the Pillory Hall's desk.
+- **People:** real v6 sprites cut from E-0646's sheets, each scaled so its idle figure is 45% of the room's height.
+- **Haiku on the staged pictures** (`check.py`): no feet in the air or in water, no people painted into a room, no text or crosses; the rooms' own naturalness 7 to 8 of 10. Flagged: the Punisher behind the judge's desk may look cut off at its top; the Port's wolfman large beside his stool; a basin on the Bathhouse's back wall without a support.
+
+Waiting for the designer.
 
 ## Verdict
 
