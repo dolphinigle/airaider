@@ -25,7 +25,7 @@ function who(i, x, y, h, st) {
   return `<div class="who ${up ? 'seen ' : ''}${st} c${u.c}" data-w="${i}" style="left:${x}px;top:${y}px;--h:${h}px;--t:${.5 + u.c * .28}s"><i class="rays"></i><i class="glow"></i><i class="sh"></i>${`<button class="hit" data-i="${i}" aria-label="${up ? u.n : 'Uncover'}" style="z-index:3;${cap() ? `width:${h}px;height:${H}px` : ''}"></button>`}${inside}</div>`;
 }
 const hint = (u, yes) => `<span class="chips"><span class="chip ${yes ? 'yes' : ''}"><img src="${A('sk-' + u.sk[0][0] + '.webp')}" alt="${u.sk[0][1]}"></span></span>`;
-const label = (i, x, y, seen) => { const u = list()[i]; return `<div class="lab" style="left:${x}px;top:${y}px"><b>${seen ? u.n : cap() ? 'Covered Cage' : 'Hooded Stranger'}</b>${stars(u.c)}${seen ? '' : hint(u)}</div>`; };
+const label = (i, x, y, seen) => { const u = list()[i]; return `<div class="lab ${lay === 'C' ? 'pl' : ''}" style="left:${x}px;top:${y}px"><b>${seen ? u.n : cap() ? 'Covered Cage' : 'Hooded Stranger'}</b>${stars(u.c)}${seen ? '' : hint(u)}</div>`; };
 const facts = (u, st) => `<div class="glass" style="${st}"><div class="hd"><i class="lv">${u.lv}</i><b>${u.n}</b><span style="margin-left:auto">${stars(u.c)}</span></div>
  <div class="sks">${u.sk.map(([k, n, s]) => `<div class="sk"><img src="${A('sk-' + k + '.webp')}" alt="">${n}${stars(s)}</div>`).join('')}</div>
  <div class="at">${['str', 'dex', 'int', 'cha', 'con'].map((a, i) => `<span><img src="${A('at-' + a + '.webp')}" alt="${a}">${u.at[i]}</span>`).join('')}</div>
@@ -37,13 +37,13 @@ const mini = (x, y) => num === 1 ? '' : `<div class="strip" style="left:${x}px;t
 function draw(st) { // st: wait, shake, open, seen, of the one in hand
   const L = list(), u = L[cur], bg = `<div class="bg" style="background-image:url(art/bg-${cap() ? 'pens' : 'gate'}.jpg)"></div>`; st = st || (open[cur] ? 'seen' : 'wait'); const up = st === 'open' || st === 'seen', now = st === 'seen' ? ' now' : ''; let h = '';
   if (L.every((_, i) => gone[i])) { stage.className = ''; stage.innerHTML = bg; return; }
-  if (lay === 'A') h = who(cur, up ? 470 : 800, 800, cap() ? 440 : up ? 560 : 540, st) + (up ? facts(u, 'left:1010px;top:300px;width:540px').replace('"glass"', `"glass${now}"`) + pic(u, `position:absolute;left:1010px;top:36px;width:196px;height:248px${now ? ';animation:none' : ''}`) + say(u, 660, 120) : label(cur, 800, cap() ? 44 : 118)) + mini(24, 764);
-  if (lay === 'B') h = up ? `<div class="frame${now}" style="left:60px;top:40px">${pic(u, 'width:620px;height:820px')}</div>` + `<div class="frame${now}" style="left:0;top:0">${who(cur, 800, 846, 400, 'seen')}</div>` + facts(u, 'left:1010px;top:250px;width:540px').replace('"glass"', `"glass${now}"`) + say(u, 1010, 90) + (st === 'open' ? `<div class="sheet c${u.c}"></div>` : '') + mini(1010, 764) : who(cur, 800, 800, cap() ? 440 : 540, st) + label(cur, 800, cap() ? 44 : 118) + mini(24, 764);
+  if (lay === 'A') h = who(cur, up ? 470 : 800, 800, cap() ? 440 : up ? 560 : 540, st) + (up ? facts(u, 'left:1010px;top:300px;width:540px').replace('"glass"', `"glass${now}"`) + pic(u, `position:absolute;left:1010px;top:36px;width:196px;height:248px${now ? ';animation:none' : ''}`) + (cap() ? say(u, 630, 160) : say(u, 660, 120)) : label(cur, 800, cap() ? 44 : 118)) + mini(24, 764);
+  if (lay === 'B') h = up ? `<div class="frame${now}" style="left:60px;top:40px">${pic(u, 'width:620px;height:820px')}</div>` + `<div class="frame${now}" style="left:0;top:0">${who(cur, cap() ? 848 : 800, 846, 400, 'seen')}</div>` + facts(u, 'left:1010px;top:250px;width:540px').replace('"glass"', `"glass${now}"`) + say(u, 1010, 90) + (st === 'open' ? `<div class="sheet c${u.c}"></div>` : '') + mini(1010, 764) : who(cur, 800, 800, cap() ? 440 : 540, st) + label(cur, 800, cap() ? 44 : 118) + mini(24, 764);
   if (lay === 'C') {
-    const n = L.length, any = open[cur] && !gone[cur], y = 610, hh = cap() ? 310 : 390, X = i => n === 1 ? 800 : 800 + (i - (n - 1) / 2) * (cap() ? 460 : 370);
-    h = L.map((v, i) => gone[i] ? '' : (i === cur && any ? `<div class="lab c${v.c}" style="left:${X(i)}px;top:${y - 20}px;width:300px;height:60px;border-radius:50%;border:4px solid #fff;opacity:.8"></div>` : '') + who(i, X(i), y, hh, st2[i] || (open[i] ? 'seen' : 'wait')) + label(i, X(i), y - hh * (cap() ? 1.42 : 1) - (open[i] ? 84 : 124), open[i])).join('');
-    if (any) h += pic(u, 'position:absolute;left:40px;top:660px;width:176px;height:220px') + facts(u, 'left:232px;top:660px;width:1328px;height:220px;animation:none').replace('"glass"', '"glass wide"');
-    else if (n > 1) h += `<button class="all" data-all style="left:800px;top:740px;transform:translateX(-50%)">Uncover all</button>`;
+    const n = L.length, any = open[cur] && !gone[cur], y = 648, hh = cap() ? 330 : 420, X = i => n === 1 ? 800 : 800 + (i - (n - 1) / 2) * (cap() ? 400 : 300);
+    h = L.map((v, i) => gone[i] ? '' : (i === cur && any ? `<div class="lab c${v.c}" style="left:${X(i)}px;top:${y - 14}px;width:250px;height:38px;border-radius:50%;border:4px solid #fff;opacity:.8"></div>` : '') + who(i, X(i), y, hh, st2[i] || (open[i] ? 'seen' : 'wait')) + label(i, X(i), y - hh * (cap() ? 1.42 : 1) - (open[i] ? 84 : 124), open[i])).join('');
+    if (any) h += pic(u, 'position:absolute;left:40px;top:676px;width:164px;height:208px') + facts(u, 'left:220px;top:676px;width:1340px;height:208px;animation:none').replace('"glass"', '"glass wide"');
+    else if (n > 1) h += `<button class="all" data-all style="left:800px;top:750px;transform:translateX(-50%)">Uncover all</button>`;
   }
   stage.className = lay === 'B' && up ? 'blur' : up || st === 'shake' ? 'dim' : ''; stage.innerHTML = bg + h; if (lay !== 'C') calm(up ? st : '');
 }

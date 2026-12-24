@@ -23,4 +23,9 @@ D-1103 point 2220: under a cover is the idea for v5's "ticket"; the reveal may o
 
 ## Result
 
-The mock runs in all states with no page errors.
+The mock runs in all states with no page errors. Page, updated in place by `pack.py` (one file): https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA (slug `3e152643-85ab-4a0f-a9ff-1620166c295d`, first version `1798085425-a4f2`).
+
+- One blind Haiku read of the covers: man or woman 50/50, no people hinted at, nothing of the cage's inside shows.
+- Haiku on the 30 states, fixed since: in C the labels ran into the lantern and the feet stood on barrels (row moved down, labels on a plate); in B the cage lay over the painting's frame; the captive's bubble pointed at the cage's corner. It also saw "two people" in Amara's cage: her five frames checked alone show one person each (a shield and feathers on her pack).
+
+Waiting for the designer's pick.
