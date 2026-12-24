@@ -34,6 +34,8 @@ def floor(k):   # a hard room: numbered dots on it, and which of them Haiku call
 def one(k):
     im, front = S.room(k); F = S.full(k); whole = im.copy(); front and whole.alpha_composite(front); G = [grid(im)]+([whole] if front and k in S.FRONT else []) if k in S.FRONT else [grid(whole)]; W = S.roles(k); cast = S.ROOMS[k][3]; n = len(cast)
     who = '\n'.join(f'{i+1}. {r}: {d}.' for i, (r, d) in enumerate([(r, d) for r, d, *_ in cast]+[(r, 'one more person, wherever there is good room left') for r in W[n:]])); redo, first, good, miss, fl = '', None, {}, [], None
+    if k in S.BEHIND:
+        w = S.BEHIND[k]; x, y = S.behind(k); good[w] = dict(who=w, at='behind the foreground', x=x, y=y, size=100); al = S.np.asarray(front)[..., 3] > 128; X = S.np.where(al.any(0))[0]/16.72; redo = f'\n{w} is already placed at [{x/100}, {y/100}]: repeat that. Everyone else stands clear of what is in front there, x from {X.max()/100+.08:.2f} on.\n'
     for turn in range(5):
         def go(): P = [dict(q, who=q['who'].split(':')[0].strip()) for q in S.js(raw(G, ASK.format(what=S.ROOMS[k][2], who=who, redo=redo, front=BATH if k in S.FRONT else '', lo=.72 if k in S.FRONT else .87, hidden='' )))['people']]; P.sort(key=lambda q: W.index(q['who'])); assert [q['who'] for q in P] == W; return [dict(who=q['who'], at=q['at'], x=round(float(q['feet'][0])*100, 1), y=round(float(q['feet'][1])*100, 1), size=100) for q in P]
         P = S.tries(go, 3)
@@ -41,7 +43,9 @@ def one(k):
         with ThreadPoolExecutor(3) as ex: U = list(ex.map(lambda q: None if q['who'] in good else under(k, q), P))
         why = {}
         for q, u in zip(P, U):
+            if k in S.BEHIND and q['who'] == S.BEHIND[k]: continue
             if u: why[q['who']] = f"[{q['x']/100}, {q['y']/100}] is on {u}"
+            elif k in S.BEHIND and al[max(0, round((q['y']-F)*9.41)):round(q['y']*9.41), max(0, round((q['x']-6)*16.72)):round((q['x']+6)*16.72)].mean() > .03: why[q['who']] = f"[{q['x']/100}, {q['y']/100}] is hidden by the thing in front"
             elif q['y'] > 93.5 or q['y'] < (71 if k in S.FRONT else 86): why[q['who']] = f"[{q['x']/100}, {q['y']/100}] is too far {'down' if q['y'] > 93.5 else 'back'}"
         for a, b in itertools.combinations(P, 2):
             if abs(a['x']-b['x']) < (15 if b in P[:n] else 8) and a['who'] not in why and b['who'] not in why: why[b['who']] = f"[{b['x']/100}, {b['y']/100}] is too close to {a['who']}"
@@ -56,7 +60,7 @@ def sizes(k):   # who should be smaller, asked with the sprites in view; only so
     def sz(_): a = {p['who']: min(100, float(p['size'])) for p in S.js(S.ask([im], S.SIZE.format(what=S.ROOMS[k][2], n=n, who=', '.join(order))))['people']}; return [a[w] for w in S.roles(k)[:n]]
     with ThreadPoolExecutor(3) as ex: Z = list(ex.map(lambda _: S.tries(lambda: sz(_)), range(3)))
     m = [St.median(z[i] for z in Z) for i in range(n)]; near = max(q['y'] for q in P[:n])
-    for i in range(n): P[i]['size'] = round(m[i]/max(m)*100) if P[i]['y'] < near-3 else 100
+    for i in range(n): P[i]['size'] = round(m[i]/max(m)*100) if P[i]['y'] < near-3 and P[i]['who'] != S.BEHIND.get(k) else 100   # half hidden behind a foreground he looks small to Haiku: he keeps full size
     j.update(chosen=P, sizes=Z); f.write_text(json.dumps(j, indent=1)); S.stage(k).convert('RGB').save(S.RAW/f'shown/spots/{k}.jpg', quality=90); print(k, 'sizes', [(q['who'], q['x'], q['y'], q['size']) for q in P[:n]], 'read', Z, flush=True)
 if __name__ == '__main__':
     for k in sys.argv[1:] or S.ROOMS: one(k); sizes(k)

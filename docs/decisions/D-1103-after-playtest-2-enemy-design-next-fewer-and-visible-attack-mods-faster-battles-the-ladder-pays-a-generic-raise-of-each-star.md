@@ -4462,3 +4462,7 @@ Next: the remaining concept art (concept-art.md section 7).
 2321. **Who stays: the big card is good; the list beside it carries each person's information as v5's rows do; dismissing and letting go only mark, and happen when the week ends (2026-12-25, the designer, on E-0650 round 36).** Verbatim: "ok the big info card is good, but the selector ont he right is not good. selecotr hsould be like v5 that it has the information too" / "so you can take a look at the gancle from the selctor" / "also pls note that dismissing / let going only happens at WEEK END, and should just mark the card so player knows. they can undo before"
     - **Changes v5**, where Dismiss and Let go remove the person at once.
     - *Claude's:* hiring and keeping still happen at once, as in v5; v5's rows = the Roster's list (point 1490), one unit a row; no "are you sure", since a mark comes off again.
+
+2322. **The Library in one storey, an aisle going back from the middle (B), is good; three more rooms shown (2026-12-25, the designer, on E-0651 round 24).** Verbatim: "B is good. with B its good now. ok demo a few more, in paritcular tavern and torture chamber and broker hall".
+    - **Shown** (E-0651 round 25): Tavern, Torture Chamber, Handlers' Hall (v5's Broker's Hall), with the people their rows name.
+    - *Claude's:* the counter is the Tavern demo's one foreground, the barkeep behind it (point 2304's example); the table maker still decides the row.

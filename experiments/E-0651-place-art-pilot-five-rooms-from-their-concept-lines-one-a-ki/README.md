@@ -190,6 +190,8 @@ All eight have a ceiling, 10 to 25% of the picture by Haiku: the prompt asked fo
 
 **Round 24, the Library again, feet close to the bottom** (point 2317): the blank screen's five at 92% down; three rooms with the gallery (c1 to c3), then two with one storey (d1, d2). All five got every feet point right at the first try, at 92%, since open floor crosses the whole front. Haiku's opinion on giants is no use (it passed the old Library), so `scalecheck.py` has it measure the nearest bookcase on the grid: c1 to c3 0.9, 0.8, 0.8 of a person tall, the old one 1.3, d1 1.6 or more (runs out of the picture), d2 1.2. d1 and d2 wait on the designer. The other four rooms keep round 23's points (feet at 80 to 89% down).
 
+**Round 25, Tavern, Torture Chamber, Handlers' Hall** (point 2322): the designer took Library d2. Torture Chamber IV and Handlers' Hall III: one drawing each, all ten feet points right at the first try, everyone at full size, no ceiling, no gore. The Tavern took four drawings: "a low taproom", then "high walls", then "that wall alone fills the top edge" all came back with ceiling beams; "a back wall stacked with huge casks, row over row, to the very top edge" did not. Its counter was lifted twice (the first lift took the arch and the hanging hams too). Haiku shrank the barkeep to 80% because the counter hides him; he now keeps full size and shows from the chest up.
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict
