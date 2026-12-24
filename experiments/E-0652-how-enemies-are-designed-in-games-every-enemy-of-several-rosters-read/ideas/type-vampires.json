@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "man",
+"idea": "A broad-shouldered manor doorman, charmed into service, who fights behind a heavy iron door.",
+"look": "hot, cool",
+"debuffed": "leans on his door, head drooping",
+"defeated": "flat on his back beneath the iron door",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "woman",
+"idea": "A young vampire heiress who kneels calmly, then darts in with long black claws.",
+"look": "hot, scary",
+"debuffed": "crouched low, one hand steadying her on the floor",
+"defeated": "curled on her side, claws loosely folded",
+"from": "SMT V: Scathach"
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "A bitten fencing tutor whose sabre punishes anyone who attacks the same way twice.",
+"look": "hot, cool",
+"debuffed": "sabre tip dragging, free hand on his brow",
+"defeated": "slumped against a wall, sabre across his knees",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "woman",
+"idea": "A lean elf thrall with a repeating crossbow who aims by the sound of heartbeats.",
+"look": "hot, eerie",
+"debuffed": "covers one ear, crossbow hanging low",
+"defeated": "face down among a spill of unused bolts",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "man",
+"idea": "A polite, handsome butler who flings sharp table knives from a silver tray.",
+"look": "hot, cool",
+"debuffed": "sways stiffly, tray tilting, knives sliding off",
+"defeated": "a crumpled tailcoat with the silver tray on top",
+"from": "Darkest Dungeon: Manservant"
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "woman",
+"idea": "A bold cellar mistress who hurls drugged wine that makes fighters strike their own friends.",
+"look": "hot, beautiful",
+"debuffed": "hugs a bottle, knees knocking together",
+"defeated": "sprawled among corks and empty green bottles",
+"from": "SMT V: Mother Harlot"
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "man",
+"idea": "A hulking werewolf gravedigger who slowly swings a marble headstone on a thick chain.",
+"look": "scary",
+"debuffed": "hunched over, panting, chain slack at his feet",
+"defeated": "a great furry heap under his own headstone",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "woman",
+"idea": "A charmed court violinist whose slow waltz drags every nearby fighter down to its pace.",
+"look": "beautiful",
+"debuffed": "violin lowered, bow trembling in her fingers",
+"defeated": "lying gracefully beside a violin with snapped strings",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "man",
+"idea": "A bought physician who turns vials of noble blood into glowing red shields for allies.",
+"look": "hot, eerie",
+"debuffed": "bent double, clutching his rattling vial case",
+"defeated": "seated against his open case, chin on chest",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Witch",
+"who": "monster",
+"idea": "A fluffy white giant bat whose spiteful bite marks one victim for the whole colony.",
+"look": "cute",
+"debuffed": "wobbles on folded wings, ears flopped down",
+"defeated": "a round white fluff ball wrapped in its wings",
+"from": "Dragon Quest XI: Silvapithecus"
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "woman",
+"idea": "A veiled vampire widow whose long musket always answers the last person who hurt her.",
+"look": "hot, eerie",
+"debuffed": "props herself upright on the long musket",
+"defeated": "a black veil spread over her and the musket",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "man",
+"idea": "A bare-chested vampire duelist whose blade of frozen blood grows longer with every hit.",
+"look": "hot, cool",
+"debuffed": "down on one knee, red blade dripping and shrinking",
+"defeated": "on his back amid melting red ice shards",
+"from": "Hades: Brightsword"
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "woman",
+"idea": "A towering orc thrall knight whose oath lets her take every wound meant for nobles.",
+"look": "hot, cool",
+"debuffed": "braced behind her shield, shoulders heaving",
+"defeated": "kneeling still, forehead resting on her planted shield",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Animal Master",
+"who": "woman",
+"idea": "A vampire huntmistress whose silent whistle sends a huge white wolf after the weakest fighter.",
+"look": "hot, scary",
+"debuffed": "grips the wolf's ruff to stay standing",
+"defeated": "lying with the white wolf curled around her",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "man",
+"idea": "A vampire astronomer who gathers moonlight in a brass lens and fires one burning beam.",
+"look": "hot, cool",
+"debuffed": "shields his eyes, lens drifting off target",
+"defeated": "star charts scattered over him, cracked lens on top",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Witch",
+"who": "woman",
+"idea": "A pale witch who bottles the tears of the wounded and turns them into burning curses.",
+"look": "beautiful",
+"debuffed": "weeping black tears, bottles clinking at her belt",
+"defeated": "a dark gown ringed by tiny broken bottles",
+"from": "Arknights: The Tear Weaver"
+},
+{
+"rank": "elite",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "A werewolf prizefighter in a silk waistcoat who punches faster each time he is hurt.",
+"look": "hot, scary",
+"debuffed": "guard dropped, swaying on heavy paws",
+"defeated": "knocked out flat, arms wide, waistcoat burst open",
+"from": "SMT V: Loup-garou"
+},
+{
+"rank": "elite",
+"role": "Hexer",
+"who": "man",
+"idea": "A masked vampire dancing master whose deep bow forces one fighter to approach him alone.",
+"look": "hot, eerie",
+"debuffed": "stumbles mid-step, mask slipping sideways",
+"defeated": "folded forward in a last bow, mask beside him",
+"from": "Darkest Dungeon: Courtesan"
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "woman",
+"idea": "The vampire queen whose floating ruby crown drains strength from every enemy at once.",
+"look": "beautiful",
+"debuffed": "clutches her throat, crown sinking and flickering",
+"defeated": "a red silk train with the dull crown on top",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Guardian",
+"who": "man",
+"idea": "A handsome archduke whose cloak opens into vast bat wings that wall off every escape.",
+"look": "hot, scary",
+"debuffed": "wings drooping, one arm wrapped around his ribs",
+"defeated": "lying wrapped in his own wings like a shroud",
+"from": "Darkest Dungeon: Archduke"
+},
+{
+"rank": "boss",
+"role": "Heavyweight",
+"who": "man",
+"idea": "The silver-maned werewolf king who snapped his prison chains and now fights with them.",
+"look": "cool",
+"debuffed": "on all fours, chains pooled around his wrists",
+"defeated": "toppled like a tree, tangled in broken chains",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Thrower",
+"who": "woman",
+"idea": "A smiling vampire countess whose thrown razor fans cut once going out and again returning.",
+"look": "hot, cool",
+"debuffed": "hides a grimace behind a half-closed fan",
+"defeated": "reclining on the floor, open fan covering her face",
+"from": "Darkest Dungeon: Countess"
+},
+{
+"rank": "boss",
+"role": "Support Mage",
+"who": "woman",
+"idea": "The oldest vampire matriarch, forever youthful, whose glass bell calls fallen servants back to fight.",
+"look": "eerie",
+"debuffed": "sits heavily, muffling the bell in her lap",
+"defeated": "a neat pile of ash, glass bell on top",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Single Target Wizard",
+"who": "monster",
+"idea": "A colossal black bat that stores lightning in its chest and screams it out as one bolt.",
+"look": "scary",
+"debuffed": "hangs its head, weak sparks crackling between ribs",
+"defeated": "huge wings spread flat, chest glow fading out",
+"from": "Arknights: Vesperwing"
+}
+]

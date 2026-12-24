@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "man",
+"idea": "A broad stone-skinned gatekeeper locks his tower shield into the ground and cannot be moved.",
+"look": "hot, cool",
+"debuffed": "leans on his shield, head hanging low",
+"defeated": "flat on his back beneath his tower shield",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "woman",
+"idea": "A slim winged gargoyle woman drops from rooftops and stabs whoever stands furthest back.",
+"look": "hot, scary",
+"debuffed": "crouches unsteadily with both wings drooping",
+"defeated": "curled on her side under folded stone wings",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "monster",
+"idea": "A serpent-shaped rain spout spits a steady stream of sharp pebbles from its perch.",
+"look": "cool",
+"debuffed": "neck sags, only a thin trickle dripping out",
+"defeated": "broken pipe segments with the serpent head on top",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "man",
+"idea": "A horned gargoyle man tears roof tiles loose and hurls them in spinning handfuls.",
+"look": "hot, cool",
+"debuffed": "sways on his feet, tiles slipping from his fingers",
+"defeated": "face down among his scattered roof tiles",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "woman",
+"idea": "A marble swordswoman stands perfectly still, then strikes the moment her opponent looks away.",
+"look": "hot, eerie",
+"debuffed": "stuck half-turned, sword arm trembling",
+"defeated": "toppled stiffly, still holding her fencing pose",
+"from": "SMT V: Shiisaa"
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "monster",
+"idea": "A small stone toad blows bubbles of sleeping poison and looks pleased when they burst.",
+"look": "cute",
+"debuffed": "squats low, cheeks flat, eyes half shut",
+"defeated": "belly up beside one last unburst bubble",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "woman",
+"idea": "A tall caryatid holds a stone roof slab over her allies, stopping arrows and bolts.",
+"look": "hot, beautiful",
+"debuffed": "knees bent, the slab tilting on her shoulders",
+"defeated": "slumped against her fallen slab as if asleep",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Witch",
+"who": "monster",
+"idea": "A floating stone face marks whoever meets its stare, and the mark slowly burns.",
+"look": "eerie",
+"debuffed": "hovers crookedly near the ground, eyes flickering",
+"defeated": "a cracked mask lying face up, eyes dark",
+"from": "Hades: Bawlder"
+},
+{
+"rank": "normal",
+"role": "Single Target Wizard",
+"who": "man",
+"idea": "A bare-chested sundial statue gathers daylight in his bronze disc and looses one burning beam.",
+"look": "hot, beautiful",
+"debuffed": "shades his eyes, the disc dull and lowered",
+"defeated": "sprawled on the steps, bronze disc on his chest",
+"from": "Slay the Spire: Sentry"
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "monster",
+"idea": "A hunched stone ram charges slowly, but its curled horns break any shield wall.",
+"look": "scary",
+"debuffed": "stands splay-legged, horns resting on the ground",
+"defeated": "a mound of boulders crowned by two curled horns",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Animal Master",
+"who": "woman",
+"idea": "A bronze huntress statue commands a stone lion that pounces on anyone who touches her.",
+"look": "hot, cool",
+"debuffed": "steadies herself with one hand on the lion's mane",
+"defeated": "lying against her lion, both gone still",
+"from": "Dragon Quest XI: Foo dog"
+},
+{
+"rank": "elite",
+"role": "Hexer",
+"who": "man",
+"idea": "A handsome tomb effigy wakes from his slab and makes nearby fighters heavy as lead.",
+"look": "hot, eerie",
+"debuffed": "sits hunched on his slab, eyes closing",
+"defeated": "laid out straight, hands folded, asleep again",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "woman",
+"idea": "A copper weathervane archer turns with the wind and never misses a target downwind.",
+"look": "hot, cool",
+"debuffed": "spins slowly off balance, bow pointing nowhere",
+"defeated": "draped over her bent weathervane pole, bow beside her",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "man",
+"idea": "A black iron knight statue carries a furnace inside, and his sword grows hotter each turn.",
+"look": "hot, scary",
+"debuffed": "down on one knee, chest glow fading, smoke leaking",
+"defeated": "cold iron knight slumped over a grey sword",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "woman",
+"idea": "A marble temple saint takes her allies' wounds as golden cracks in her own skin.",
+"look": "hot, beautiful",
+"debuffed": "clutches her side, gold cracks glowing too brightly",
+"defeated": "kneeling with bowed head, every golden crack gone dark",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Guardian",
+"who": "monster",
+"idea": "A walking stone gate swings open, swallows one fighter and locks him inside.",
+"look": "scary",
+"debuffed": "doors hang ajar, hinges creaking, archway leaning",
+"defeated": "a collapsed archway with its great lock on top",
+"from": "SMT V: Mot"
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "monster",
+"idea": "A gargoyle bat with stained-glass wings throws burning coloured light over the whole squad.",
+"look": "beautiful",
+"debuffed": "flutters low, its wing colours washed out",
+"defeated": "a glittering spread of coloured glass around small horns",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "monster",
+"idea": "A tower of stacked stone imps splits into quick little thieves when struck hard.",
+"look": "cute",
+"debuffed": "the stack wobbles, each imp clinging to the next",
+"defeated": "a pile of imps, the smallest sulking on top",
+"from": "Arknights: Iron Burdenbeast of Ilion"
+},
+{
+"rank": "boss",
+"role": "Heavyweight",
+"who": "monster",
+"idea": "A cathedral-sized gargoyle swings a whole bell tower as its club, slowly but unstoppably.",
+"look": "scary",
+"debuffed": "props itself on the bell tower, wings sagging",
+"defeated": "a hill of masonry with a great bell on top",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Hexer",
+"who": "monster",
+"idea": "A true dragon turned to stone long ago breathes grey dust that slowly petrifies the squad.",
+"look": "cool",
+"debuffed": "head sunk low, dust spilling weakly between its teeth",
+"defeated": "a long ridge of stone coils, jaws shut",
+"from": "Arknights: Spherical Colossus"
+},
+{
+"rank": "boss",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "A four-armed bronze champion copies the fighting style of whoever struck him last.",
+"look": "hot, cool",
+"debuffed": "four arms lowered, each in a different clumsy guard",
+"defeated": "stretched out on his back, four weapons around him",
+"from": "SMT V: Atavaka"
+},
+{
+"rank": "boss",
+"role": "Witch",
+"who": "woman",
+"idea": "A beautiful sculptress queen carves a fighter's likeness, and every chisel stroke wounds the real one.",
+"look": "hot, eerie",
+"debuffed": "grips her workbench, the chisel shaking in her hand",
+"defeated": "collapsed beside an unfinished statue, chisel near her fingers",
+"from": "Slay the Spire: Slay the Spire 2:Devoted Sculptor"
+},
+{
+"rank": "boss",
+"role": "Paladin",
+"who": "man",
+"idea": "The gargoyle king rises whole from his own rubble while any of his guards stand.",
+"look": "hot, scary",
+"debuffed": "slouches on one knee, crown slipping, wings cracked",
+"defeated": "a heap of dark rubble topped by his crown",
+"from": "SMT V: Erthys"
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "woman",
+"idea": "A towering idol queen wears a stone halo that breaks apart and rains on everyone.",
+"look": "hot, beautiful",
+"debuffed": "one hand to her brow, halo pieces drifting loose",
+"defeated": "lying serenely inside a ring of broken halo stones",
+"from": ""
+}
+]

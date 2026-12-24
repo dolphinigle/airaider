@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "woman",
+"idea": "A lean orc javelin-woman who sprints at the line and throws without ever slowing down.",
+"look": "hot, cool",
+"debuffed": "bent over, hands on knees, javelins slipping loose",
+"defeated": "face down beside a spilled quiver of javelins",
+"from": "Darkest Dungeon: Fulgore"
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "A scarred orc axeman who hooks shields aside so the raider beside him can strike.",
+"look": "hot, scary",
+"debuffed": "swaying, axe head dragging in the dirt",
+"defeated": "flat on his back, axe across his chest",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "woman",
+"idea": "A quick orc cage-taker who snaps a manacle on your wrist and stabs while you pull.",
+"look": "hot, cool",
+"debuffed": "tangled in her own chain, blinking hard",
+"defeated": "curled on her side, open manacles around her",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "man",
+"idea": "A broad orc sapper whose heavy pick splits armour that no sword can scratch.",
+"look": "hot, scary",
+"debuffed": "leaning on his pick, head hanging low",
+"defeated": "slumped against his pick, its point in the ground",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "woman",
+"idea": "An orc crossbow-woman whose hooked bolts trail chains that drag fighters out of their line.",
+"look": "hot, cool",
+"debuffed": "fumbling a bolt, crossbow drooping at her hip",
+"defeated": "a heap of slack chain, her crossbow on top",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "man",
+"idea": "A massive orc jailer who carries a cage door as a shield and traps blades in it.",
+"look": "hot, scary",
+"debuffed": "sagging behind the bars, gripping them to stand",
+"defeated": "pinned beneath his own iron cage door",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "woman",
+"idea": "A strong-armed orc kettle-drummer whose steady beat turns blades away from every raider nearby.",
+"look": "hot, beautiful",
+"debuffed": "missing the beat, one hand on her ear",
+"defeated": "draped over her silent drum, sticks on the ground",
+"from": "Darkest Dungeon: Swine Drummer"
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "man",
+"idea": "A smirking orc brewer whose pots of red smoke make fighters swing at their own friends.",
+"look": "hot, eerie",
+"debuffed": "coughing in his own smoke, eyes watering",
+"defeated": "sprawled among cracked pots, red smoke thinning out",
+"from": "SMT V: Dionysus"
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "woman",
+"idea": "A tattooed orc shaman who draws your likeness on her arm, then binds its legs.",
+"look": "hot, eerie",
+"debuffed": "clutching her arm as the ink runs",
+"defeated": "kneeling, slumped forward, her tattoos faded to grey",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Animal Master",
+"who": "man",
+"idea": "An orc drover whose iron-tusked boar charges whoever he points at with his goad.",
+"look": "hot, cool",
+"debuffed": "propped against his boar, goad hanging limp",
+"defeated": "lying still, the boar nudging his shoulder",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "woman",
+"idea": "A patient orc markswoman who loads one huge musket ball and always picks the strongest fighter.",
+"look": "hot, cool",
+"debuffed": "squinting, long musket barrel wavering side to side",
+"defeated": "a red cloak with the long musket on top",
+"from": "Arknights: Ye Wuqing, Rooftop Runner"
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "man",
+"idea": "A towering orc drummer whose twin war drums crack the ground under the whole squad.",
+"look": "hot, scary",
+"debuffed": "arms hanging heavy, drums humming out of tune",
+"defeated": "on his back between two split drums",
+"from": "Darkest Dungeon: Swine Drummer"
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "woman",
+"idea": "An orc blade-shaman whose raised scars glow and pour fire down her curved sword.",
+"look": "hot, beautiful",
+"debuffed": "scars flickering, sword smoking but unlit",
+"defeated": "lying on scorched earth, her cold sword beside her",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "man",
+"idea": "An orc storm-shaman with iron-capped tusks who gathers lightning there and spits one deadly bolt.",
+"look": "hot, scary",
+"debuffed": "jaw clenched, stray sparks jumping between his tusks",
+"defeated": "slumped sideways, last sparks crawling over his tusks",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Witch",
+"who": "woman",
+"idea": "An orc brand-witch whose burning tusk mark jumps to anyone who tries to help the victim.",
+"look": "hot, scary",
+"debuffed": "hugging herself, branding iron gone dull",
+"defeated": "a pile of red cloth, branding iron on top",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "man",
+"idea": "A bare-chested orc catcher who vaults the front line to throw his net over the healer.",
+"look": "hot, cool",
+"debuffed": "crouched on one knee, net trailing behind him",
+"defeated": "wrapped in his own weighted net, motionless",
+"from": "SMT V: Flauros"
+},
+{
+"rank": "elite",
+"role": "Heavyweight",
+"who": "woman",
+"idea": "A giant orc woman who whirls an iron cage on a chain, keeping everyone at bay.",
+"look": "hot, scary",
+"debuffed": "dizzy, stumbling after the weight of her cage",
+"defeated": "stretched out beside a dented, empty cage",
+"from": "Dragon Quest XI: Hooper trooper"
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "man",
+"idea": "An armoured orc banner-bearer who brings fallen raiders back to their feet while his banner stands.",
+"look": "hot, cool",
+"debuffed": "clinging to the tilting banner pole with both hands",
+"defeated": "covered by his torn red banner, pole snapped",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "The Warchief himself, whose black great blade hits harder each time one of his warriors falls.",
+"look": "hot, scary",
+"debuffed": "down on one knee, glaring, blade planted upright",
+"defeated": "seated against his planted blade, chin on chest",
+"from": "Dragon Quest XI: Loss leader"
+},
+{
+"rank": "boss",
+"role": "Guardian",
+"who": "woman",
+"idea": "The Horde's unbeaten pit queen, who saves up every blow she takes for one answering punch.",
+"look": "hot, beautiful",
+"debuffed": "guard lowered, shaking her head to clear it",
+"defeated": "flat out, champion's iron belt lying unbuckled beside her",
+"from": "Dragon Quest XI: Hunkorvus"
+},
+{
+"rank": "boss",
+"role": "Hexer",
+"who": "woman",
+"idea": "The mistress of cages, who holds a key for each enemy and turns it to freeze them.",
+"look": "hot, eerie",
+"debuffed": "searching her key ring with trembling fingers",
+"defeated": "a fallen black coat, great key ring on top",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Support Mage",
+"who": "man",
+"idea": "The Warchief's master drummer, whose beat lets nobody on the field stop attacking or defend.",
+"look": "hot, eerie",
+"debuffed": "drumming half-time, sweat dripping, shoulders sinking",
+"defeated": "lying inside the broken rim of his great drum",
+"from": "Dragon Quest XI: Bingo bango bongo"
+},
+{
+"rank": "boss",
+"role": "Thrower",
+"who": "man",
+"idea": "The Horde's gate-breaker, a colossal orc who hurls lit powder kegs as easily as stones.",
+"look": "hot, scary",
+"debuffed": "hugging an unlit keg, legs buckling under him",
+"defeated": "buried under burst barrels, one boot showing",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Single Target Wizard",
+"who": "woman",
+"idea": "The high blood-shaman, who draws her warriors' pain into her tattoos and returns it as one bolt.",
+"look": "hot, beautiful",
+"debuffed": "hunched, red ink crawling wildly over her skin",
+"defeated": "lying pale and unmarked in a pool of ink",
+"from": ""
+}
+]

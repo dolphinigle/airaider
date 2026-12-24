@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "monster",
+"idea": "A walking slab of plated wall that plants its feet and shelters everyone behind it.",
+"look": "cool",
+"debuffed": "tilts to one side, plates hanging loose",
+"defeated": "a toppled wall section, iron feet in the air",
+"from": "Hades: Talos"
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "monster",
+"idea": "A three-legged brass turret that fires crossbow bolts faster the longer it stands still.",
+"look": "cool",
+"debuffed": "barrel drooping, legs splayed, gears clicking emptily",
+"defeated": "three bent legs under a cracked brass drum",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "monster",
+"idea": "A small clockwork spider that poses as a jewel box and stabs any reaching hand.",
+"look": "cute",
+"debuffed": "wobbles on curled legs, lid half open",
+"defeated": "a shut jewel box with legs folded tight",
+"from": "Arknights: Mimic Machine"
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "monster",
+"idea": "A clockwork hawk that flings its own steel feathers like a volley of knives.",
+"look": "beautiful",
+"debuffed": "hops on the ground, one wing dragging",
+"defeated": "a fallen hawk among scattered steel feathers",
+"from": "Live A Hero: fg_kaibutsuBirdBigEarth_h01"
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "monster",
+"idea": "An empty suit of armour that answers every sword stroke with the very same stroke.",
+"look": "eerie",
+"debuffed": "sways with helmet turned backwards, sword tip dragging",
+"defeated": "a heap of armour with the helmet on top",
+"from": "Slay the Spire: Slay the Spire 2:Battle Friend"
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "monster",
+"idea": "A walking copper still that brews green poison and vents it over tightly packed fighters.",
+"look": "scary",
+"debuffed": "leans and rattles, thin vapour leaking from its seams",
+"defeated": "a split copper kettle in a green puddle",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "monster",
+"idea": "A faceless wooden puppet that ties its strings to fighters and slows their every move.",
+"look": "eerie",
+"debuffed": "hangs limp from its own tangled strings",
+"defeated": "loose wooden limbs knotted in slack string",
+"from": "Dragon Quest XI: Magic marionette"
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "monster",
+"idea": "A floating brass hourglass that flips over to undo the latest wounds of its allies.",
+"look": "beautiful",
+"debuffed": "floats low and sideways, its sand stuck",
+"defeated": "a cracked hourglass lying in spilled golden sand",
+"from": "Slay the Spire: Slay the Spire 2:Aeonglass"
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "monster",
+"idea": "A door-high spiked iron wheel that rolls slowly, then crashes straight through shield lines.",
+"look": "scary",
+"debuffed": "wobbles in a slow circle, nearly tipping over",
+"defeated": "a flat iron wheel, its spikes bent inward",
+"from": "Hades: Nemean Chariot"
+},
+{
+"rank": "normal",
+"role": "Frontline Mage",
+"who": "monster",
+"idea": "A slim blue stone golem whose ice sword freezes the armour of whoever it hits.",
+"look": "beautiful",
+"debuffed": "kneels on its melting sword, runes flickering",
+"defeated": "blue rubble around an ice sword stuck upright",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "man",
+"idea": "A handsome, broad-shouldered artificer in clockwork plate whose ringing hammer mends every machine nearby.",
+"look": "hot",
+"debuffed": "leans heavily on his hammer, jaw clenched, breathing hard",
+"defeated": "lies on his back, hammer resting beside his open hand",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "monster",
+"idea": "A tall iron marksman with one glass eye whose long musket never misses standing targets.",
+"look": "cool",
+"debuffed": "glass eye spinning, musket propping up its weight",
+"defeated": "slumped over its long musket, glass eye dark",
+"from": "Arknights: Pothelm Marksman"
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "monster",
+"idea": "A white bell tower on iron legs that strikes the whole squad with every toll.",
+"look": "beautiful",
+"debuffed": "squats on bent legs, bells clanking out of tune",
+"defeated": "white panels collapsed around one great cracked bell",
+"from": "Arknights: Aubade"
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "monster",
+"idea": "Two floating stone spikes that focus a blue orb into one beam that melts shields.",
+"look": "eerie",
+"debuffed": "spikes drift apart, the orb between them dimming",
+"defeated": "two fallen spikes with a dull orb between",
+"from": "Slay the Spire: Sentry"
+},
+{
+"rank": "elite",
+"role": "Witch",
+"who": "monster",
+"idea": "A one-eyed walking lantern that steals a fighter's courage and burns them with it.",
+"look": "eerie",
+"debuffed": "flame shrunk to a spark, eye half shut",
+"defeated": "a tipped lantern, cage open, one smoke curl rising",
+"from": "Dragon Quest XI: Lampling"
+},
+{
+"rank": "elite",
+"role": "Heavyweight",
+"who": "monster",
+"idea": "A hulking clay golem with a bronze cannon for a head, slow to aim but devastating.",
+"look": "scary",
+"debuffed": "cannon head sagging to its chest, clay cracking",
+"defeated": "a mound of broken clay topped by a bronze cannon",
+"from": "Arknights: Experimental Subject R-044"
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "monster",
+"idea": "A silver clockwork mantis that folds flat against walls and strikes the weakest fighter first.",
+"look": "cool",
+"debuffed": "scythe arms twitching, unable to fold away",
+"defeated": "on its side, silver scythes crossed over its body",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Guardian",
+"who": "monster",
+"idea": "A walking iron furnace that spits hotter flames with every blow it takes.",
+"look": "scary",
+"debuffed": "door swinging open, coals fading, stance unsteady",
+"defeated": "a cold furnace face down in grey ash",
+"from": "SMT V: Mada"
+},
+{
+"rank": "boss",
+"role": "Animal Master",
+"who": "woman",
+"idea": "The stunning ruler of the artificers, whose huge clockwork panther kills at her whistle.",
+"look": "hot",
+"debuffed": "one hand on her brow, glaring, barely standing upright",
+"defeated": "lies on her side, silver whistle fallen from her fingers",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "monster",
+"idea": "A golden clockwork dragon whose red gem heart glows before its fire fills the battlefield.",
+"look": "beautiful",
+"debuffed": "wings sagging, gem flickering, smoke dribbling from its jaws",
+"defeated": "a sprawled golden frame around a dark red gem",
+"from": "Dragon Quest XI: Mechan-o'-wyrm"
+},
+{
+"rank": "boss",
+"role": "Balanced Fighter",
+"who": "monster",
+"idea": "A six-armed bronze champion that changes weapons to beat whoever struck it last.",
+"look": "cool",
+"debuffed": "arms hanging at odd angles, weapons scraping the floor",
+"defeated": "face down in bronze, six weapons fanned around it",
+"from": "SMT V: Atavaka"
+},
+{
+"rank": "boss",
+"role": "Hexer",
+"who": "monster",
+"idea": "A haunted clock tower whose stone hands steal turns from everyone who hears it tick.",
+"look": "eerie",
+"debuffed": "leaning badly, both clock hands shaking in place",
+"defeated": "tumbled masonry with the stopped clock face on top",
+"from": "Arknights: Enemy 10190 pppham 2"
+},
+{
+"rank": "boss",
+"role": "Heavyweight",
+"who": "monster",
+"idea": "A giant iron serpent whose plated rings spin faster and crush harder every turn.",
+"look": "scary",
+"debuffed": "rings grinding slowly, head swaying close to the ground",
+"defeated": "a long trail of separate, motionless iron rings",
+"from": "Arknights: AMa-10 Isomer"
+},
+{
+"rank": "boss",
+"role": "Thrower",
+"who": "monster",
+"idea": "The first rune golem ever carved, a stone giant that hurls broken castle towers.",
+"look": "cool",
+"debuffed": "down on one knee, runes blinking out of order",
+"defeated": "a hill of boulders with one faint rune glowing",
+"from": ""
+}
+]

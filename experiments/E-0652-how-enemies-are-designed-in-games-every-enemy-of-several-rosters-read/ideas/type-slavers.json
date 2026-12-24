@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "A broad-shouldered taker who hooks an ankle with his chain, then clubs the fallen.",
+"look": "hot",
+"debuffed": "leaning on his club, chain dragging in the dirt",
+"defeated": "fallen face down, tangled in his own hooked chain",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "woman",
+"idea": "A tanned net-caster whose weighted net pins two fighters together at once.",
+"look": "hot, cool",
+"debuffed": "swaying, the net slipping loose from her shoulder",
+"defeated": "lying on her side under her own spread net",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "man",
+"idea": "A collared thrall who holds the front behind the cell door chained to his arm.",
+"look": "hot, cool",
+"debuffed": "on one knee, propped up behind the tilted door",
+"defeated": "the cell door lying flat, one hand showing beneath",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "woman",
+"idea": "A quick elven taker who snaps manacles on wrists before anyone can draw steel.",
+"look": "hot, cool",
+"debuffed": "crouched low, blinking, manacles dangling from slack fingers",
+"defeated": "curled on the ground among scattered open manacles",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "man",
+"idea": "A lean taker with a repeating crossbow who shoots at the legs of anyone running.",
+"look": "hot, cool",
+"debuffed": "shoulders sagging, crossbow pointed at his own boots",
+"defeated": "slumped against a post, crossbow across his lap",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "woman",
+"idea": "A calm drug-brewer who throws flasks of sleeping smoke and collects whoever drops.",
+"look": "hot, eerie",
+"debuffed": "yawning and unsteady, one hand over her mask",
+"defeated": "asleep-looking on her back in thin violet smoke",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Animal Master",
+"who": "man",
+"idea": "A patient trapper whose trained vulture circles over the fighter he wants caught next.",
+"look": "hot, eerie",
+"debuffed": "hunched over, the vulture flapping crookedly on his arm",
+"defeated": "a heap of feathered cloak with his whistle on top",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "woman",
+"idea": "A towering orc thrall who swings the iron ball still chained to her ankle.",
+"look": "hot, scary",
+"debuffed": "bent over, both hands resting on the iron ball",
+"defeated": "stretched out flat beside the half-buried iron ball",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "man",
+"idea": "A handsome drummer whose steady beat keeps exhausted thralls shielded and on their feet.",
+"look": "hot, cool",
+"debuffed": "head hanging, tapping the drum out of time",
+"defeated": "slumped forward over his split war drum",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Witch",
+"who": "woman",
+"idea": "A brand-witch whose glowing iron marks one fighter, and every taker then hunts that mark.",
+"look": "hot, scary",
+"debuffed": "clutching her side, the branding iron gone dull",
+"defeated": "a heap of dark robes, cooling iron on top",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "man",
+"idea": "A chained sorcerer thrall whose single lightning bolt grows stronger with each chain he breaks.",
+"look": "hot, scary",
+"debuffed": "sagging in his chains, weak sparks on his fingers",
+"defeated": "on his back in a ring of broken links",
+"from": "Arknights: Caster Prisoner"
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "woman",
+"idea": "A fire-blooded thrall who heats her own chains red and whips them through the front line.",
+"look": "hot, beautiful",
+"debuffed": "arms hanging, her chains faded from red to grey",
+"defeated": "kneeling slumped, blackened chains smoking around her",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Hexer",
+"who": "woman",
+"idea": "A dark elf auctioneer who names a price, and the named fighter grows slow and weak.",
+"look": "hot, beautiful",
+"debuffed": "fanning herself weakly, her gavel hanging at her side",
+"defeated": "fallen in her long gown, gavel snapped beside her",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "man",
+"idea": "A dwarf harpooner whose huge crossbow drags the fighter it hits across the field.",
+"look": "hot, cool",
+"debuffed": "sitting heavily against his crossbow, rope gone slack",
+"defeated": "toppled crossbow, his boots sticking out behind it",
+"from": "Arknights: Wandering Tamer"
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "man",
+"idea": "An oath-bound thrall captain who takes the blows meant for those chained beside him.",
+"look": "hot, cool",
+"debuffed": "bowed but upright, fist pressed to his collar",
+"defeated": "lying straight, sword on chest, collar cracked open",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "woman",
+"idea": "A hooded thrall fights blind, following the small bells takers clip onto their prey.",
+"look": "hot, eerie",
+"debuffed": "turning her head about, hands covering her ears",
+"defeated": "an empty-looking hood and cloak, one silver bell on top",
+"from": "Dragon Quest XI: Blind Hatred"
+},
+{
+"rank": "elite",
+"role": "Heavyweight",
+"who": "man",
+"idea": "A minotaur wrestler who lifts one fighter and swings him at his own friends.",
+"look": "hot, scary",
+"debuffed": "swaying on wide legs, horns drooping low",
+"defeated": "a huge fallen body, one horn stuck in the ground",
+"from": "Live A Hero: fg_villainWrestlerEarth_s01"
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "woman",
+"idea": "A sea-born taker who floods the ground and drags the whole squad down at once.",
+"look": "beautiful",
+"debuffed": "dripping and shivering, water trickling from her palms",
+"defeated": "washed out flat in a shallow, still pool",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Guardian",
+"who": "woman",
+"idea": "A prison mistress raises iron bars from the ground and fights whoever is locked inside.",
+"look": "hot, scary",
+"debuffed": "gripping her own bent bars to stay standing",
+"defeated": "slumped inside a ring of twisted iron bars",
+"from": "Dragon Quest XI: Dora-in-Grey"
+},
+{
+"rank": "boss",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "The undefeated pit champion keeps his collar by choice and fights harder with every wound.",
+"look": "hot, scary",
+"debuffed": "breathing hard, sword tip resting in the sand",
+"defeated": "fallen on his back, champion's belt beside him",
+"from": "Darkest Dungeon: Pit Fighter"
+},
+{
+"rank": "boss",
+"role": "Support Mage",
+"who": "woman",
+"idea": "The takers' queen cracks a glowing whip, and her exhausted thralls rise to attack again.",
+"look": "hot, beautiful",
+"debuffed": "crown crooked, the whip flickering in her hand",
+"defeated": "a pile of rich furs, her dead whip coiled on top",
+"from": "Slay the Spire: Taskmaster"
+},
+{
+"rank": "boss",
+"role": "Hexer",
+"who": "man",
+"idea": "A silver-haired warden turns a key in the air and locks one fighter's strength away.",
+"look": "hot, eerie",
+"debuffed": "stooped, fumbling through his great ring of keys",
+"defeated": "sprawled on the steps, keys scattered all around",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Animal Master",
+"who": "woman",
+"idea": "The hunt mistress sends a giant white python to coil around whoever she points at.",
+"look": "beautiful",
+"debuffed": "leaning on the python, her pointing arm lowered",
+"defeated": "lying still within the python's loose white coils",
+"from": "Slay the Spire: Spire Growth"
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "man",
+"idea": "A giant chain-mage binds the whole squad to one chain, so every wound is shared.",
+"look": "hot, scary",
+"debuffed": "down on both knees, ghostly chains fading around him",
+"defeated": "a mountain of heavy chain, his iron crown on top",
+"from": "SMT V: Hecatoncheires"
+}
+]

@@ -1,0 +1,491 @@
+[
+{
+"n": 2,
+"idea": "A squat iron cannon haunted by its dead crew, which aims and fires itself.",
+"types": [
+"ghosts",
+"constructs"
+],
+"look": "eerie",
+"dead": "a cracked cannon barrel leaking cold smoke",
+"from": "Darkest Dungeon: Brigand Pounder"
+},
+{
+"n": 3,
+"idea": "A grinning goblin tinkerer who unbolts your armour in the middle of the fight.",
+"types": [
+"greenskins"
+],
+"look": "cute",
+"dead": "a spilled tool belt and stolen armour buckles",
+"from": "SMT V: Gremlin"
+},
+{
+"n": 4,
+"idea": "A giant spider whose shell bears a horned face that whispers to its prey.",
+"types": [
+"insects",
+"demons"
+],
+"look": "scary",
+"dead": "an empty shell with its horned face asleep",
+"from": "Dragon Quest XI: Arachtagon"
+},
+{
+"n": 6,
+"idea": "A golden slime that swallows weapons and fights back with whatever it has swallowed.",
+"types": [
+"slimes"
+],
+"look": "cool",
+"dead": "a golden puddle full of swords and forks",
+"from": "Dragon Quest XI: Fromage fray"
+},
+{
+"n": 7,
+"idea": "A button-eyed straw doll with a long needle that stitches shadows to the ground.",
+"types": [
+"cultists",
+"constructs"
+],
+"look": "cute",
+"dead": "loose straw, two buttons and a bent needle",
+"from": "Dragon Quest XI: Needler"
+},
+{
+"n": 9,
+"idea": "A grinning tree stump that roots itself in place and trips everyone who passes.",
+"types": [
+"plants",
+"spirits"
+],
+"look": "cute",
+"dead": "a quiet stump with one green shoot",
+"from": "Dragon Quest XI: Stump champ"
+},
+{
+"n": 10,
+"idea": "A pale stag with crystal wings whose steady gaze slowly freezes whoever meets it.",
+"types": [
+"spirits",
+"northern-jarldom"
+],
+"look": "beautiful",
+"dead": "shattered crystal feathers melting on the grass",
+"from": "Arknights: Ice Wingbeast"
+},
+{
+"n": 12,
+"idea": "A huge, handsome pit champion who hits harder every time the crowd hears him bleed.",
+"types": [
+"demons",
+"orc-horde",
+"slavers"
+],
+"look": "hot, scary",
+"dead": "a fallen giant beside two spiked gauntlets",
+"from": "Darkest Dungeon: Pit Fighter"
+},
+{
+"n": 14,
+"idea": "A blue-skinned warlock king who opens a small void that drags fighters towards him.",
+"types": [
+"demons",
+"eldritch"
+],
+"look": "hot, eerie",
+"dead": "a spiked crown beside a dimming black orb",
+"from": "SMT V: Bishamonten (demon)"
+},
+{
+"n": 16,
+"idea": "A grave rat with glowing spines that light up just before it bursts into poison.",
+"types": [
+"zombies",
+"beasts"
+],
+"look": "scary",
+"dead": "a curled rat with its spines gone dark",
+"from": "Hades: Crawler"
+},
+{
+"n": 20,
+"idea": "A wolfkin duellist whose fur burns with pale fire that spreads along his twin swords.",
+"types": [
+"wolfkin-tribes"
+],
+"look": "hot, cool",
+"dead": "a singed warrior beside two smoking swords",
+"from": "Arknights: Jade Twin-Swords"
+},
+{
+"n": 21,
+"idea": "A calm court beauty who shapes soldiers from river clay faster than you break them.",
+"types": [
+"eastern-empire",
+"golems"
+],
+"look": "hot, eerie",
+"dead": "a still lady among half-shaped clay soldiers",
+"from": "SMT V: Nuwa"
+},
+{
+"n": 22,
+"idea": "A vampire countess who hides her smile behind a fan edged with razors.",
+"types": [
+"vampires"
+],
+"look": "hot, scary",
+"dead": "a torn silk fan lying in grey ash",
+"from": "Darkest Dungeon: Countess"
+},
+{
+"n": 24,
+"idea": "A six-armed skeleton that parries with four swords while it strikes with two.",
+"types": [
+"skeletons"
+],
+"look": "cool",
+"dead": "a heap of bones and six curved swords",
+"from": "Dragon Quest XI: Skeleton swordsman (Dragon Quest III)"
+},
+{
+"n": 25,
+"idea": "A round, spiny shade that swells with every blow and then shoots its spikes everywhere.",
+"types": [
+"ghosts",
+"spirits"
+],
+"look": "cute",
+"dead": "a flat shadow ringed with fallen spikes",
+"from": "Hades: Bloat-Shade"
+},
+{
+"n": 27,
+"idea": "A dead duellist in a beaked mask whose pistol ball carries the plague.",
+"types": [
+"zombies",
+"ghosts"
+],
+"look": "hot, eerie",
+"dead": "a beaked mask and a cold flintlock pistol",
+"from": "Darkest Dungeon: Esquire"
+},
+{
+"n": 29,
+"idea": "A fluffy rabbit with a golden horn that charges straight through shields.",
+"types": [
+"beasts",
+"spirits"
+],
+"look": "cute",
+"dead": "a tuft of fur and a golden horn",
+"from": "Dragon Quest XI: 24-carrot bunicorn"
+},
+{
+"n": 30,
+"idea": "A pink flower whose many snapping vines each bite at a different target.",
+"types": [
+"plants"
+],
+"look": "scary",
+"dead": "a wilted pink bloom among limp vines",
+"from": "Slay the Spire: Snake Plant"
+},
+{
+"n": 32,
+"idea": "A lovely orchard keeper whose golden apples bring fallen enemies back to their feet.",
+"types": [
+"northern-jarldom",
+"elven-woods",
+"celestials"
+],
+"look": "hot, beautiful",
+"dead": "a tipped basket and withered golden apples",
+"from": "SMT V: Idun"
+},
+{
+"n": 33,
+"idea": "A treasure chest with teeth that steals your gold and runs from the fight.",
+"types": [
+"constructs",
+"catfolk-bazaar"
+],
+"look": "scary",
+"dead": "a splintered chest spilling stolen coins",
+"from": "Dragon Quest XI: Mega mimic"
+},
+{
+"n": 34,
+"idea": "A cluster of pretty pink crystals that explodes when any spell is cast nearby.",
+"types": [
+"golems",
+"dragon-throne"
+],
+"look": "beautiful",
+"dead": "pink dust glittering around a scorched hole",
+"from": "Hades: Brimstone"
+},
+{
+"n": 37,
+"idea": "A proud devil lord whose peacock cloak opens its eyes and reads your next move.",
+"types": [
+"devils"
+],
+"look": "hot, beautiful",
+"dead": "scattered green feathers with their eyes closed",
+"from": "SMT V: Adramelech"
+},
+{
+"n": 38,
+"idea": "A woman of living water who collapses into a puddle whenever a blade touches her.",
+"types": [
+"mermen",
+"spirits"
+],
+"look": "hot, beautiful",
+"dead": "a wide, still pool that reflects no one",
+"from": "SMT V: Aquans"
+},
+{
+"n": 39,
+"idea": "A floating ghost warlord's head whose long black hair strangles anyone within reach.",
+"types": [
+"ghosts",
+"eastern-empire"
+],
+"look": "eerie",
+"dead": "a coil of black hair, slowly fading",
+"from": "SMT V: Masakado"
+},
+{
+"n": 41,
+"idea": "A hooded rat-master whose swarm carries off potions, keys and dropped weapons.",
+"types": [
+"cultists",
+"bandits"
+],
+"look": "hot, eerie",
+"dead": "an empty red robe and fleeing rats",
+"from": "Hades: The Verminancer"
+},
+{
+"n": 42,
+"idea": "A silent white bird that hushes the battlefield so that no spell can be spoken.",
+"types": [
+"spirits",
+"celestials"
+],
+"look": "eerie",
+"dead": "white plumes and the sudden return of sound",
+"from": "Arknights: Scantwords"
+},
+{
+"n": 46,
+"idea": "A grinning cloud of green smoke that slips inside armour and chokes its wearer.",
+"types": [
+"devils",
+"spirits"
+],
+"look": "scary",
+"dead": "a thin green haze drifting away downwind",
+"from": "Dragon Quest XI: Smog"
+},
+{
+"n": 47,
+"idea": "A floating skull that sees through every disguise and screams to wake the others.",
+"types": [
+"skeletons",
+"ghosts"
+],
+"look": "eerie",
+"dead": "a cracked skull with two dark sockets",
+"from": "Hades: Wardens"
+},
+{
+"n": 49,
+"idea": "A blue-skinned giant who grows stronger each time one of his binding chains breaks.",
+"types": [
+"demons",
+"ensorcelled-thralls"
+],
+"look": "hot, scary",
+"dead": "a sleeping giant among heaps of broken chain",
+"from": "SMT V: Zaou-Gongen"
+},
+{
+"n": 50,
+"idea": "A drifting jellyfish full of starlight whose hooked tentacles pull out memories.",
+"types": [
+"eldritch",
+"mermen"
+],
+"look": "beautiful",
+"dead": "a clear, empty bell with fading stars",
+"from": "Live A Hero: fg_kaibutsuJellyfishEarth_h01"
+},
+{
+"n": 51,
+"idea": "A blindfolded winged woman in chains who strikes at the smallest sound you make.",
+"types": [
+"celestials",
+"ensorcelled-thralls"
+],
+"look": "hot, eerie",
+"dead": "a slack chain, a blindfold and white feathers",
+"from": "SMT V: Divine"
+},
+{
+"n": 54,
+"idea": "A huge worm that tunnels under the battle and swallows the ground beneath you.",
+"types": [
+"insects",
+"eldritch"
+],
+"look": "scary",
+"dead": "a long still ridge beside a collapsed tunnel",
+"from": "Darkest Dungeon: Creatures"
+},
+{
+"n": 55,
+"idea": "A pool of living silver that rises as a copy of whoever stands nearest.",
+"types": [
+"slimes",
+"golems"
+],
+"look": "eerie",
+"dead": "silver beads rolling apart across the floor",
+"from": "Dragon Quest XI: Hardy hand"
+},
+{
+"n": 60,
+"idea": "A silver-skinned swordsman who sits perfectly still while a ring of blades fights for him.",
+"types": [
+"eastern-empire",
+"spirits"
+],
+"look": "hot, cool",
+"dead": "a circle of swords stuck in the earth",
+"from": "SMT V: Futsunushi"
+},
+{
+"n": 66,
+"idea": "A floating golden mask that settles on a fallen fighter and makes them rise.",
+"types": [
+"ghosts",
+"ensorcelled-thralls"
+],
+"look": "eerie",
+"dead": "a split mask with its amber eyes dark",
+"from": "Hades: Goldwraith"
+},
+{
+"n": 68,
+"idea": "A tall lady of pure night sky whose skirts swallow every light around her.",
+"types": [
+"eldritch",
+"spirits"
+],
+"look": "hot, eerie",
+"dead": "a patch of stars fading from the floor",
+"from": "Live A Hero: fg_kaibutsuShizuku_h01"
+},
+{
+"n": 73,
+"idea": "A gaunt, handsome fishmonger guided by a giant floating eye that spots every weakness.",
+"types": [
+"eldritch",
+"cultists"
+],
+"look": "hot, scary",
+"dead": "an overturned stall and a closed giant eye",
+"from": "Darkest Dungeon: Fish Monger"
+},
+{
+"n": 75,
+"idea": "A nest of glossy blue eggs that hatches something worse every few turns.",
+"types": [
+"dragons",
+"insects"
+],
+"look": "eerie",
+"dead": "broken blue shells in a trampled nest",
+"from": "Arknights: Nest"
+},
+{
+"n": 77,
+"idea": "A smiling little snow spirit whose bright parasol calls down a killing blizzard.",
+"types": [
+"spirits",
+"northern-jarldom"
+],
+"look": "cute",
+"dead": "a small snow heap under a torn parasol",
+"from": "SMT V: Jack Frost"
+},
+{
+"n": 78,
+"idea": "A horned moneylender whose shield of coins turns every blow into a debt you owe.",
+"types": [
+"devils",
+"dragon-throne"
+],
+"look": "hot, cool",
+"dead": "a burnt ledger under a spill of coins",
+"from": "Arknights: Prosperity"
+},
+{
+"n": 81,
+"idea": "A small blue imp whose spiral eyes make fighters turn and walk the wrong way.",
+"types": [
+"devils"
+],
+"look": "cute",
+"dead": "a puff of blue smoke and tiny horns",
+"from": "Dragon Quest XI: Spawny devil"
+},
+{
+"n": 85,
+"idea": "A mound of vines that keeps regrowing until someone reaches its glowing red heart.",
+"types": [
+"plants"
+],
+"look": "scary",
+"dead": "dry vines around a dull red stone",
+"from": "Slay the Spire: Writhing Mass"
+},
+{
+"n": 94,
+"idea": "A golden-skinned dancer whose ribbons cut, and whose rhythm forces enemies to keep step.",
+"types": [
+"demons",
+"ensorcelled-thralls",
+"catfolk-bazaar"
+],
+"look": "hot, beautiful",
+"dead": "a still dancer under her settling ribbons",
+"from": "SMT V: Dakini"
+},
+{
+"n": 96,
+"idea": "A faceless wooden puppet that ties its strings to you and steals your movements.",
+"types": [
+"constructs",
+"ensorcelled-thralls"
+],
+"look": "eerie",
+"dead": "jointed wooden limbs in a tangle of string",
+"from": "Dragon Quest XI: Magic marionette"
+},
+{
+"n": 98,
+"idea": "A squat stone idol that throws back harm until its glowing eyes are put out.",
+"types": [
+"gargoyles",
+"tribesmen"
+],
+"look": "scary",
+"dead": "a toppled idol with two dark eyes",
+"from": "SMT V: Arahabaki"
+}
+]

@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "man",
+"idea": "A broad-shouldered leaf-shield guard whose tall shield grows roots, so nothing can push him back.",
+"look": "hot",
+"debuffed": "leaning heavily on his shield, head bowed",
+"defeated": "fallen flat beneath his big leaf-shaped shield",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "woman",
+"idea": "A proud warden swordswoman who strikes back whenever the ally beside her is hit.",
+"look": "hot",
+"debuffed": "sword point dragging, one hand on her knee",
+"defeated": "lying on her side, curved sword still in hand",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "man",
+"idea": "A lean, grinning elf archer who quickly shoots two arrows at whoever moved last.",
+"look": "hot, cool",
+"debuffed": "swaying, fumbling an arrow against the string",
+"defeated": "slumped over his bow among spilled arrows",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Sniper",
+"who": "woman",
+"idea": "A calm longbow woman with a painted brow who shoots people hiding behind cover.",
+"look": "hot, eerie",
+"debuffed": "rubbing her eyes, longbow hanging low",
+"defeated": "a folded green cloak with a snapped longbow on top",
+"from": "SMT V: Sukuna-Hikona"
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "woman",
+"idea": "A graceful blade-dancer whose long green sashes tangle ankles as she cuts and leaps past.",
+"look": "beautiful",
+"debuffed": "stumbling, wrapped in her own loose sashes",
+"defeated": "curled on the ground under spread green sashes",
+"from": "SMT V: Kushinada-Hime"
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "man",
+"idea": "A bare-armed warden who throws curved wooden blades that hit again on their way back.",
+"look": "hot, cool",
+"debuffed": "arms hanging, squinting for his returning blade",
+"defeated": "sprawled on his back, curved blades scattered around",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "woman",
+"idea": "A lovely orchard keeper who throws golden fruit that bursts into choking, poisonous pollen.",
+"look": "beautiful",
+"debuffed": "coughing into her sleeve, basket tipping over",
+"defeated": "an overturned basket and golden fruit on her apron",
+"from": "SMT V: Idun"
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "man",
+"idea": "A handsome harper whose steady tune covers his allies in a hard skin of bark.",
+"look": "hot",
+"debuffed": "hunched over the harp, fingers missing strings",
+"defeated": "slumped against a root, harp silent in his lap",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "man",
+"idea": "A drowsy, silver-haired sage whose slow yawn spreads through the squad and steals their speed.",
+"look": "hot, eerie",
+"debuffed": "nodding on his feet, robe slipping from one shoulder",
+"defeated": "stretched out as if asleep, cheek on his arm",
+"from": "SMT V: Silky"
+},
+{
+"rank": "normal",
+"role": "Animal Master",
+"who": "woman",
+"idea": "A sharp-eyed beast-caller whose huge horned owl snatches weapons out of fighters' hands.",
+"look": "hot, cool",
+"debuffed": "crouching, gloved arm raised, owl flapping confused",
+"defeated": "face down, one large owl feather on her back",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Heavyweight",
+"who": "man",
+"idea": "A towering bark-skinned druid whose thorned mace makes roots burst up wherever it lands.",
+"look": "hot, scary",
+"debuffed": "bent double, mace head resting in the dirt",
+"defeated": "a heap of cracked bark with the thorned mace on top",
+"from": "Darkest Dungeon: Bishop"
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "woman",
+"idea": "A mossy-armoured glaive-knight who heals herself and nearby wardens while she stands on bare soil.",
+"look": "hot, cool",
+"debuffed": "down on one knee, gripping her upright glaive",
+"defeated": "moss-grown armour lying still, white flowers sprouting from it",
+"from": "Darkest Dungeon: Knight"
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "man",
+"idea": "A smug elven scholar who reads one fighter's plan and answers it with a single bolt.",
+"look": "hot",
+"debuffed": "clutching his temples, smile gone, book slipping",
+"defeated": "flat on his back under loose, drifting pages",
+"from": "Arknights: Fremont, Enlightener of Minds"
+},
+{
+"rank": "elite",
+"role": "Witch",
+"who": "woman",
+"idea": "A calm red-haired witch whose glowing thread ties two fighters together, sharing every wound.",
+"look": "hot, eerie",
+"debuffed": "tangled in dimming thread, shoulders sagging",
+"defeated": "a dark robe topped by a spool of fading thread",
+"from": "SMT V: Clotho"
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "man",
+"idea": "A silent emissary in grey silk who steps out of his victim's own shadow, knife first.",
+"look": "hot, scary",
+"debuffed": "half faded into shadow, holding his side",
+"defeated": "an empty grey cloak pinned down by one thin knife",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "woman",
+"idea": "A cold, tall spearwoman whose crystal spear freezes the ground around everyone she fights.",
+"look": "beautiful",
+"debuffed": "shivering, frost creeping up her own arms",
+"defeated": "lying in melting frost beside a cracked crystal spear",
+"from": "Dragon Quest XI: Krystalinda"
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "man",
+"idea": "A wild-haired storm sage whose lightning jumps between all fighters, growing stronger with each jump.",
+"look": "hot, scary",
+"debuffed": "twitching with stray sparks, staff held crookedly",
+"defeated": "slumped in a scorched ring, staff still smoking",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Guardian",
+"who": "woman",
+"idea": "A sleek shieldbearer whose polished silver shield sends every spell back at its caster.",
+"look": "hot, cool",
+"debuffed": "shield lowered, blinking at her blurred reflection",
+"defeated": "on her back, bright shield covering her chest",
+"from": "Hades: Greatshield"
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "man",
+"idea": "The ageless, handsome Elder, whose raised hand makes the great trees strike every enemy together.",
+"look": "beautiful",
+"debuffed": "gripping his living throne-staff, leaves falling around him",
+"defeated": "seated dead still against a trunk, wooden crown fallen",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Support Mage",
+"who": "woman",
+"idea": "The leaf-crowned high druidess whose loud heartbeat heals every warden who can hear it.",
+"look": "beautiful",
+"debuffed": "both hands pressed to her chest, breathing hard",
+"defeated": "resting in wilted flowers, leaf crown turned brown",
+"from": "SMT V: Danu"
+},
+{
+"rank": "boss",
+"role": "Animal Master",
+"who": "man",
+"idea": "A powerful antlered beast-lord whose own spirit fights beside him as a giant glowing stag.",
+"look": "hot, cool",
+"debuffed": "staggering, the ghostly stag flickering behind him",
+"defeated": "fallen on his front, pale light leaving his antlers",
+"from": "Arknights: Revered Grandmaster"
+},
+{
+"rank": "boss",
+"role": "Witch",
+"who": "woman",
+"idea": "The Elder's veiled chief emissary, who names the fighter that will fall in three turns.",
+"look": "hot, eerie",
+"debuffed": "veil askew, whispering the wrong names",
+"defeated": "a long white veil spread over a still figure",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Heavyweight",
+"who": "woman",
+"idea": "The blade-dancers' undefeated champion, who swings a huge greatsword with closed eyes and never misses.",
+"look": "hot, scary",
+"debuffed": "eyes open and unfocused, greatsword dragging behind her",
+"defeated": "kneeling slumped against her greatsword, planted in the earth",
+"from": "Arknights: Enemy 10229 agactr"
+},
+{
+"rank": "boss",
+"role": "Sniper",
+"who": "man",
+"idea": "The wardens' bird-masked master archer, who hunts one chosen target with ever stronger arrows.",
+"look": "hot, scary",
+"debuffed": "mask tilted, bow arm shaking, aim drifting",
+"defeated": "a feathered cloak with a pale bird mask on top",
+"from": "Arknights: Street Hunter"
+}
+]

@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "monster",
+"idea": "A broad beetle whose locked wing-cases form a wall for the insects behind it.",
+"look": "cool",
+"debuffed": "sagging low, wing-cases half open and trembling",
+"defeated": "an empty domed shell, tipped on its side",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "monster",
+"idea": "A thin pale mantis that strikes only at the fighter who has turned away.",
+"look": "eerie",
+"debuffed": "swaying on thin legs, scythes hanging loose",
+"defeated": "folded flat like a dry leaf, scythes crossed",
+"from": "Arknights: Tidelinked Archon"
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "monster",
+"idea": "A hovering hornet that shoots a steady stream of thin stingers from its tail.",
+"look": "scary",
+"debuffed": "dipping in the air, one wing out of beat",
+"defeated": "on its back among a scatter of unused stingers",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "monster",
+"idea": "A big-eyed jumping spider that gleefully throws sticky web balls to glue boots down.",
+"look": "cute",
+"debuffed": "sitting tangled in its own web, eyes unfocused",
+"defeated": "curled into a small ball beside one web ball",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "monster",
+"idea": "A honeypot ant whose glowing amber belly brews acid that softens steel armour.",
+"look": "beautiful",
+"debuffed": "leaning on its dimmed belly, feelers drooping",
+"defeated": "a cracked amber globe with the light gone out",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "monster",
+"idea": "A plump, smug firefly whose warm light closes the cracks in its allies' shells.",
+"look": "cute",
+"debuffed": "flickering weakly and bumping along the ground",
+"defeated": "lying belly up, its lamp fading to grey",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "An infested swordsman who cannot be flanked, because the parasite at his nape sees behind him.",
+"look": "hot, eerie",
+"debuffed": "one hand at his nape, sword point dragging",
+"defeated": "fallen face down, the parasite still at his nape",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Witch",
+"who": "monster",
+"idea": "A black moth that marks one fighter with ember dust that burns hotter each turn.",
+"look": "beautiful",
+"debuffed": "clinging to the ground, wing-tips barely smouldering",
+"defeated": "a heap of ash with one black wing on top",
+"from": "Darkest Dungeon: Swarm"
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "woman",
+"idea": "An infested dancer whose humming wings make every soldier nearby slow and sleepy.",
+"look": "hot, beautiful",
+"debuffed": "stumbling out of step, clear wings stuck together",
+"defeated": "lying on her side, wings spread like a cloak",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "monster",
+"idea": "A stag beetle that lifts armoured fighters in its jaws and slams them down.",
+"look": "cool",
+"debuffed": "great jaws resting on the ground, legs splayed",
+"defeated": "a pile of dark plates topped by antlered jaws",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "woman",
+"idea": "An arachne archer who feels footsteps through her web and shoots targets she cannot see.",
+"look": "hot, scary",
+"debuffed": "spider legs buckling, bow propping her upright",
+"defeated": "slumped over her folded legs, silk bow unstrung",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "monster",
+"idea": "A glass-winged dragonfly that gathers sunlight for one turn, then burns a single target.",
+"look": "beautiful",
+"debuffed": "perched low, its glass wings clouded and dull",
+"defeated": "four clear wings lying in a patch of light",
+"from": "Arknights: Crystalline Titanibeast"
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "man",
+"idea": "An infested knight with beetle horns whose chitin blade burns with cold green fire.",
+"look": "hot, cool",
+"debuffed": "down on one knee, green flame guttering",
+"defeated": "sprawled on his back, the dark blade beside him",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "monster",
+"idea": "An old white scorpion whose raised, shining tail makes every insect near it stand firm.",
+"look": "cool",
+"debuffed": "tail lowered and dim, pincers shielding its face",
+"defeated": "a still white husk, its tail laid straight",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "monster",
+"idea": "A giant cicada that stays silent for two turns, then screams at the whole squad.",
+"look": "scary",
+"debuffed": "rasping hoarsely, wings pressed tight to its body",
+"defeated": "a hollow cicada shell, split down the back",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Animal Master",
+"who": "woman",
+"idea": "An infested beekeeper who fights through one huge bee that rages when she is hurt.",
+"look": "hot, cool",
+"debuffed": "leaning on her bee, veil hanging crooked",
+"defeated": "collapsed beside her smoke pot, the bee gone",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "monster",
+"idea": "A trapdoor spider that pulls one fighter into its burrow until the squad breaks the lid.",
+"look": "scary",
+"debuffed": "stuck halfway out of its burrow, legs slack",
+"defeated": "a broken burrow lid with curled legs beneath it",
+"from": "Arknights: Quicksand Beast"
+},
+{
+"rank": "elite",
+"role": "Balanced Fighter",
+"who": "monster",
+"idea": "A long armoured centipede that splits into two smaller fighters when it is cut.",
+"look": "scary",
+"debuffed": "coiled loosely, its many legs out of rhythm",
+"defeated": "a broken line of empty armour rings",
+"from": "Slay the Spire: Slay the Spire 2:Decimillipede"
+},
+{
+"rank": "boss",
+"role": "Hexer",
+"who": "woman",
+"idea": "The infested hive queen, a crowned beauty whose perfume makes mercenaries step in to protect her.",
+"look": "hot, beautiful",
+"debuffed": "chitin crown slipping, one hand pressed to her brow",
+"defeated": "lying against her throne steps, crown rolled away",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Heavyweight",
+"who": "man",
+"idea": "An infested warlord with locust wings who leaps and lands hammer-first on the strongest mercenary.",
+"look": "hot, scary",
+"debuffed": "bent over his hammer, wings dragging behind him",
+"defeated": "fallen across his great hammer, wings folded",
+"from": "SMT V: Pazuzu"
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "monster",
+"idea": "A giant dying mayfly whose light burns the whole squad harder with every turn.",
+"look": "beautiful",
+"debuffed": "drifting low, long tails trailing, light stuttering",
+"defeated": "a drift of bright dust under two pale wings",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Animal Master",
+"who": "monster",
+"idea": "A huge ant queen who barely moves but sends her giant soldier ant to fight.",
+"look": "scary",
+"debuffed": "head bowed, feelers twitching without giving orders",
+"defeated": "her vast body slumped still across the nest mound",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Alchemist",
+"who": "monster",
+"idea": "A house-sized bombardier beetle that mixes two brews in its shell and fires the blast.",
+"look": "cool",
+"debuffed": "leaking harmless coloured steam, legs half folded",
+"defeated": "a burst, smoking shell as big as a hut",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Witch",
+"who": "monster",
+"idea": "An ancient spider that ties mercenaries together with red thread so they share every wound.",
+"look": "eerie",
+"debuffed": "tangled in slack red thread, eyes blinking unevenly",
+"defeated": "long legs drawn in under a tangle of thread",
+"from": ""
+}
+]

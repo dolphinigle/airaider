@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "man",
+"idea": "A broad goat-legged jailer carries an iron cell door and locks attackers behind it.",
+"look": "hot, scary",
+"debuffed": "leans on his door, horned head hanging low",
+"defeated": "flat on his back beneath his own cell door",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "woman",
+"idea": "A muscular red-skinned devil smith swings a glowing anvil on a long chain.",
+"look": "hot, scary",
+"debuffed": "drags the cooling anvil, shoulders sagging, tail limp",
+"defeated": "slumped over her anvil, its glow gone dark",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "woman",
+"idea": "A slim horned thief steals a lucky charm with every quick cut of her knives.",
+"look": "hot, cool",
+"debuffed": "sways on her toes, stolen charms slipping loose",
+"defeated": "curled on her side among scattered stolen charms",
+"from": "SMT V: Halphas"
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "A gold-collared human swordsman whose contract makes him stand up again after his first fall.",
+"look": "hot, eerie",
+"debuffed": "on one knee, tugging at his tight gold collar",
+"defeated": "face down, the gold collar finally snapped open",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "woman",
+"idea": "A gold-chained crossbow woman shoots sharpened coins quickly, paying off her debt with every hit.",
+"look": "hot, cool",
+"debuffed": "fumbles her coins, crossbow drooping toward the ground",
+"defeated": "sitting against her empty coin box, chin down",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "man",
+"idea": "A lean spade-tailed devil throws chained forks and drags his catch out of line.",
+"look": "hot, scary",
+"debuffed": "stumbles about, tangled in his own slack chains",
+"defeated": "sprawled in a tangle of chains and bent forks",
+"from": "Hades: Wringer/Hades II"
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "monster",
+"idea": "A small spiteful imp flings boiling sealing wax that glues soldiers' boots to the ground.",
+"look": "cute",
+"debuffed": "sits dizzy in its ladle, wings drooping",
+"defeated": "a hardened wax puddle with a ladle on top",
+"from": "Arknights: Fountainboil"
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "monster",
+"idea": "A sly winged imp flips a big hourglass and steals time from the fastest enemy.",
+"look": "cute",
+"debuffed": "hugs its hourglass, blinking slowly, barely hovering",
+"defeated": "a heap of sand topped by a cracked hourglass",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "woman",
+"idea": "A gold-chained clerk with a floating ledger lends extra strength to the devils beside her.",
+"look": "hot, beautiful",
+"debuffed": "clutches her closed ledger, ink running down the cover",
+"defeated": "lying on loose pages, quill still in hand",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Witch",
+"who": "man",
+"idea": "A handsome horned notary stamps a burning seal on one victim, and every devil attacks it.",
+"look": "hot, cool",
+"debuffed": "bent double, his stamp smoking weakly at his side",
+"defeated": "fallen across his writing case, the great stamp cold",
+"from": "Dragon Quest XI: Hellbound hunter"
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "man",
+"idea": "A masked bound hunter writes one name on each musket ball and never misses its owner.",
+"look": "hot, eerie",
+"debuffed": "props himself on his musket, mask tilted sideways",
+"defeated": "on his back, musket across his chest, mask beside him",
+"from": "Arknights: Demon's Blade"
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "woman",
+"idea": "A proud horned fencer whose hellfire sabre passes through armour and burns only the wearer.",
+"look": "hot, beautiful",
+"debuffed": "guard lowered, her sabre flickering like a candle",
+"defeated": "collapsed on her fine coat beside a bladeless hilt",
+"from": "Hades: Brightsword"
+},
+{
+"rank": "elite",
+"role": "Animal Master",
+"who": "woman",
+"idea": "A goat-legged beast tamer cracks her whip to send a huge fire-horned ram charging.",
+"look": "hot, scary",
+"debuffed": "holds on to her ram's neck to stay upright",
+"defeated": "lying against her fallen ram, whip loosely coiled",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "man",
+"idea": "A smiling devil gambler rolls burning dice, and their total decides how hard his firebolt hits.",
+"look": "hot, cool",
+"debuffed": "squints at blurry dice, collar open, smile gone",
+"defeated": "stretched out beside two dice showing single pips",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "man",
+"idea": "A disgraced knight in gold chains whose broken oath shields every devil fighting near him.",
+"look": "hot, beautiful",
+"debuffed": "kneels behind his shield, chains pulling him down",
+"defeated": "slumped upright over his planted sword, chains slack",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "woman",
+"idea": "A red-skinned dancer whose stamping hooves send rings of hellfire under every enemy's feet.",
+"look": "hot, beautiful",
+"debuffed": "misses her steps, hooves giving off only smoke",
+"defeated": "lying gracefully inside a ring of scorched ground",
+"from": "SMT V: Mephisto"
+},
+{
+"rank": "elite",
+"role": "Guardian",
+"who": "monster",
+"idea": "A towering living contract wraps its parchment around attackers and holds them to its terms.",
+"look": "eerie",
+"debuffed": "sags in loose folds, its writing smudged and fading",
+"defeated": "a pile of torn parchment under one red seal",
+"from": "Slay the Spire: Slay the Spire 2:Scroll of Biting"
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "woman",
+"idea": "A lovely horned spy wears the face of one of your fighters and stabs from behind.",
+"look": "hot, eerie",
+"debuffed": "her borrowed face flickers while she holds her head",
+"defeated": "fallen in her true shape, a blank mask nearby",
+"from": "Arknights: Damazti Cluster"
+},
+{
+"rank": "boss",
+"role": "Hexer",
+"who": "man",
+"idea": "A charming archdevil gives each enemy one mighty blow, then takes their strength as payment.",
+"look": "hot, cool",
+"debuffed": "leans on his cane, straightening a crooked silk collar",
+"defeated": "an empty fine coat with his gold cane on top",
+"from": "Arknights: Faust"
+},
+{
+"rank": "boss",
+"role": "Single Target Wizard",
+"who": "woman",
+"idea": "The horned queen of the pits throws a hotter fire lance for every subject she loses.",
+"look": "hot, scary",
+"debuffed": "her burning crown gutters as she clutches her throne",
+"defeated": "lying on the throne steps, crown rolled away",
+"from": "Arknights: 'Amiya', Furnace's Finale"
+},
+{
+"rank": "boss",
+"role": "Heavyweight",
+"who": "man",
+"idea": "The undefeated pit champion swings a giant bronze bell whose toll knocks whole lines over.",
+"look": "hot, scary",
+"debuffed": "sways with both hands pressed over his ears",
+"defeated": "toppled like a tree beside his cracked bell",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Witch",
+"who": "woman",
+"idea": "An archdevil lady auctions off your fighters mid-battle, and whoever she sells fights for her.",
+"look": "hot, beautiful",
+"debuffed": "grips her auction stand, gavel trembling in her hand",
+"defeated": "draped over her broken auction stand, gavel on the floor",
+"from": "SMT V: Lilim"
+},
+{
+"rank": "boss",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "The first mortal ever bound, a crowned warlord, passes his wounds to his chained followers.",
+"look": "hot, eerie",
+"debuffed": "staggers as his gold chains drag behind him",
+"defeated": "a heap of gold chains with an old crown on top",
+"from": "SMT V: Azazel"
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "monster",
+"idea": "The ancient dragon of the devils' vault breathes molten gold that hardens over whole squads.",
+"look": "scary",
+"debuffed": "head low, gold dripping slowly from its closed jaws",
+"defeated": "its vast body cooled into a still golden statue",
+"from": "Dragon Quest XI: All-Consuming Greed"
+}
+]

@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "man",
+"idea": "A broad wolfkin hunter who plants his hide shield and pins attackers with a boar spear.",
+"look": "hot, cool",
+"debuffed": "leaning on his planted shield, head hanging low",
+"defeated": "fallen on his back beneath his hide shield",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "woman",
+"idea": "A lean wolfkin archer who has three arrows flying before the first one lands.",
+"look": "hot, cool",
+"debuffed": "bow lowered, blinking hard, fumbling for an arrow",
+"defeated": "lying on her side among spilled arrows",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "woman",
+"idea": "A wolfkin runaway with two skinning knives who always goes for the most tired fighter.",
+"look": "hot, scary",
+"debuffed": "crouched low, swaying, one hand on the ground",
+"defeated": "curled on the ground, both knives dropped nearby",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "man",
+"idea": "A bare-chested javelin hunter who throws harder with every running step he takes forward.",
+"look": "hot, cool",
+"debuffed": "bent over, hands on knees, breathing heavily",
+"defeated": "face down, a full quiver across his back",
+"from": "Darkest Dungeon: Fulgore"
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "woman",
+"idea": "A war band axewoman who answers every missed swing with a quick cut of her own.",
+"look": "hot, cool",
+"debuffed": "axe dragging, shoulders slack, ears folded back",
+"defeated": "slumped on her knees over her planted axe",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "woman",
+"idea": "An outcast herb brewer who throws clay pots of stinging smoke to hide her friends.",
+"look": "beautiful",
+"debuffed": "coughing into her sleeve, pots clinking at her belt",
+"defeated": "a heap of herb pouches, one smoking pot on top",
+"from": "Arknights: Ash Spear"
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "man",
+"idea": "A bone-painted drummer whose slow beat drags every enemy's steps down to match it.",
+"look": "eerie",
+"debuffed": "hugging his drum, tapping out of time",
+"defeated": "sprawled beside a drum with a split skin",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Animal Master",
+"who": "woman",
+"idea": "A quiet tracker whose lynx slips around the front line and pounces on the archers.",
+"look": "hot, cool",
+"debuffed": "kneeling dizzily, one arm around her worried lynx",
+"defeated": "lying still while the lynx sits guard",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "man",
+"idea": "A silver-haired howl-singer whose low song closes small wounds and steadies shaking hands.",
+"look": "beautiful",
+"debuffed": "holding his throat, mouth open without a sound",
+"defeated": "slumped against a stone, chin on his chest",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "man",
+"idea": "A huge pack warrior whose tree-root club knocks people clean out of their line.",
+"look": "hot, scary",
+"debuffed": "propped on his club, knees slowly buckling",
+"defeated": "flat on his back, club across his chest",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "woman",
+"idea": "An exiled markswoman whose long musket always answers whoever last hurt one of her pack.",
+"look": "hot, cool",
+"debuffed": "squinting, musket barrel wavering toward the ground",
+"defeated": "seated against a stump, musket across her lap",
+"from": "Darkest Dungeon: Brigand Hunter"
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "man",
+"idea": "An outcast swordsman whose twin blades carry pale fire that jumps between people standing close.",
+"look": "hot, scary",
+"debuffed": "blades crossed low, their fire nearly gone out",
+"defeated": "two crossed swords smoking on his folded cloak",
+"from": "Arknights: Jade Twin-Swords"
+},
+{
+"rank": "elite",
+"role": "Witch",
+"who": "woman",
+"idea": "An antler-crowned witch who marks one enemy with ash, making every later wound burn.",
+"look": "beautiful",
+"debuffed": "antler crown tilted, ash running through her fingers",
+"defeated": "a heap of furs with the antler crown on top",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Animal Master",
+"who": "man",
+"idea": "A scarred hawk-master whose steel-beaked hawk dives straight through raised shields.",
+"look": "hot, cool",
+"debuffed": "gloved arm sagging, hawk flapping to keep its perch",
+"defeated": "fallen forward, the hawk perched on his shoulder",
+"from": "Hades: Bronzebeak"
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "woman",
+"idea": "A white-haired bone witch who gathers moonlight in a wolf skull and looses one bolt.",
+"look": "eerie",
+"debuffed": "skull flickering dimly, her free hand over her eyes",
+"defeated": "lying in pale dust around a dark wolf skull",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "woman",
+"idea": "A tall oath-keeper wearing old chiefs' bone tokens, whose war cry gets beaten fighters standing again.",
+"look": "hot, beautiful",
+"debuffed": "down on one knee, clutching her bone tokens",
+"defeated": "on her side, bone tokens scattered around her",
+"from": "Hades: Goldwraith"
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "man",
+"idea": "A wild storm-caller whose antler staff brings hailstones down on the whole squad at once.",
+"look": "scary",
+"debuffed": "shivering under his own hail, staff held crooked",
+"defeated": "a mound of melting hail, antler staff on top",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "A patient trapper who ropes one fighter out of the line and finishes him with a hatchet.",
+"look": "hot, cool",
+"debuffed": "stumbling, his own rope looped around his boots",
+"defeated": "tangled in his rope, hatchet just out of reach",
+"from": "Arknights: Wandering Tamer"
+},
+{
+"rank": "boss",
+"role": "Paladin",
+"who": "man",
+"idea": "The Chieftain of all the tribes, who grows stronger each time one of his hunters falls.",
+"look": "hot, scary",
+"debuffed": "head bowed, great spear holding him upright",
+"defeated": "kneeling lifeless, both hands still on his spear",
+"from": "SMT V: Loup-garou"
+},
+{
+"rank": "boss",
+"role": "Guardian",
+"who": "woman",
+"idea": "The war band's champion, whose great horned shield stores blows and returns them in one slam.",
+"look": "hot, cool",
+"debuffed": "shield arm drooping, teeth gritted, feet sliding apart",
+"defeated": "a great cracked shield lying over her furs",
+"from": "Live A Hero: fg_villainEarth_h01"
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "woman",
+"idea": "The eldest bone witch, ageless and lovely, whose howl sends a ghost pack through everyone.",
+"look": "beautiful",
+"debuffed": "swaying with eyes shut, ghost wolves fading around her",
+"defeated": "an empty bone-sewn robe, her necklace laid on top",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Sniper",
+"who": "man",
+"idea": "The Chieftain's master hunter, whose giant horn bow nails a fighter's shadow to the ground.",
+"look": "hot, eerie",
+"debuffed": "bowstring slack, one shoulder against a tree",
+"defeated": "stretched out long beside his unstrung horn bow",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Rogue",
+"who": "woman",
+"idea": "The outlaw queen of the exiles, who snatches your weapon mid-fight and uses it better.",
+"look": "hot, cool",
+"debuffed": "staggering, stolen blades slipping from her belt",
+"defeated": "a pile of stolen weapons, her red scarf on top",
+"from": "Arknights: Allotropic Hoarder"
+},
+{
+"rank": "boss",
+"role": "Hexer",
+"who": "man",
+"idea": "The silent lord of the hawk-masters, whose white owl freezes whoever it stares at.",
+"look": "eerie",
+"debuffed": "feathered cloak askew, groping for his owl's perch",
+"defeated": "face down under his spread cloak of white feathers",
+"from": "Darkest Dungeon: Deacon"
+}
+]

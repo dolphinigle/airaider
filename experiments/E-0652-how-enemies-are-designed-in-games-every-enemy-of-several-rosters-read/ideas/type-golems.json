@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "monster",
+"idea": "A broad river-clay golem whose wet chest swallows blades and holds them fast.",
+"look": "cool",
+"debuffed": "sagging at the knees, clay running down its legs",
+"defeated": "a flattened mud mound with trapped swords sticking out",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "monster",
+"idea": "A knee-high wax homunculus that darts behind soldiers and stabs them with a sculptor's needle.",
+"look": "cute",
+"debuffed": "wobbling on softened legs, needle dragging behind it",
+"defeated": "a small wax puddle with the needle upright in it",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "monster",
+"idea": "A long-armed clay golem that tears lumps off itself to throw, growing thinner and faster.",
+"look": "eerie",
+"debuffed": "hunched over, long arms trailing on the ground",
+"defeated": "two long clay arms crossed over scattered lumps",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "monster",
+"idea": "A clay homunculus that carries its own birth flask and splashes burning brew from it.",
+"look": "cute",
+"debuffed": "leaning on its flask, hiccuping green bubbles",
+"defeated": "curled up beside a tipped and empty flask",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "monster",
+"idea": "A four-armed stitched golem that loads one crossbow while it shoots the other.",
+"look": "scary",
+"debuffed": "arms tangled together, both crossbows pointing at the ground",
+"defeated": "slumped face down across two crossbows and spilled bolts",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "monster",
+"idea": "A slim black iron golem with sword-shaped forearms that repeats the last attack it suffered.",
+"look": "cool",
+"debuffed": "stuck halfway through a swing, runes flickering",
+"defeated": "lying stiff as a toppled statue, blades crossed",
+"from": "Dragon Quest XI: Gold-plated puppet"
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "monster",
+"idea": "A jar-bodied clay golem whose low hum makes arms heavy and feet slow.",
+"look": "eerie",
+"debuffed": "tilting to one side, its hum cracked and thin",
+"defeated": "a broken jar with its round lid on top",
+"from": "Slay the Spire: Lagavulin"
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "monster",
+"idea": "A spidery wax homunculus that climbs over bigger golems and recuts their fading runes.",
+"look": "eerie",
+"debuffed": "clinging to its chisel with thin legs shaking",
+"defeated": "on its back, thin legs folded around a chisel",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Single Target Wizard",
+"who": "monster",
+"idea": "A tall stitched golem that stores lightning in its spine staples and spends it on one target.",
+"look": "scary",
+"debuffed": "twitching upright, weak sparks jumping between its staples",
+"defeated": "sprawled on its side, staples smoking in a row",
+"from": "Slay the Spire: Slay the Spire 2:Globe Head"
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "monster",
+"idea": "A lopsided iron golem that drags one anvil-sized fist and needs only one good swing.",
+"look": "cool",
+"debuffed": "pinned in place by its own huge fist",
+"defeated": "fallen forward over the great fist, runes dark",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "monster",
+"idea": "A kneeling iron golem with a cannon barrel for an arm that punishes anyone standing still.",
+"look": "cool",
+"debuffed": "barrel drooping, its single eye blinking slowly",
+"defeated": "a tipped iron body, the long barrel still smoking",
+"from": "Arknights: Pothelm Marksman"
+},
+{
+"rank": "elite",
+"role": "Animal Master",
+"who": "monster",
+"idea": "A smug homunculus with a tin whistle that commands a huge stitched bear with iron jaws.",
+"look": "cute",
+"debuffed": "wheezing into its whistle while the bear sways",
+"defeated": "a tin whistle resting on a heap of patched fur",
+"from": "Arknights: Big Sad Lock"
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "monster",
+"idea": "A hollow iron golem full of fire whose glowing blade gets hotter with every blow it takes.",
+"look": "scary",
+"debuffed": "dull grey and steaming, its blade gone dark",
+"defeated": "a cold iron shell with embers in its chest",
+"from": "SMT V: Mada"
+},
+{
+"rank": "elite",
+"role": "Witch",
+"who": "monster",
+"idea": "A veiled flesh golem that ties red thread to a victim and shares every wound it takes.",
+"look": "eerie",
+"debuffed": "swaying under its veil, tangled in red thread",
+"defeated": "a crumpled veil over a loose nest of red thread",
+"from": "Dragon Quest XI: Haystack needler"
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "monster",
+"idea": "A towering iron golem whose rune-cut door shield puts fallen golems back on their feet.",
+"look": "beautiful",
+"debuffed": "down on one knee, propped against its shield",
+"defeated": "lying flat beneath its own great door shield",
+"from": "Hades: Talos"
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "monster",
+"idea": "A bell-shaped iron golem that strikes its own body and shakes everyone within hearing.",
+"look": "cool",
+"debuffed": "rocking unevenly, giving off a flat dull note",
+"defeated": "a cracked iron bell on its side, gently humming",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "monster",
+"idea": "A faceless wet-clay golem that takes the shape of your comrade before it strikes.",
+"look": "eerie",
+"debuffed": "half-formed, two borrowed faces sliding into each other",
+"defeated": "a smooth clay puddle with one borrowed face on it",
+"from": "Dragon Quest XI: Hardy hand"
+},
+{
+"rank": "elite",
+"role": "Hexer",
+"who": "man",
+"idea": "A handsome, bare-armed rune-binder who carves words that turn your own armour against you.",
+"look": "hot",
+"debuffed": "leaning on one knee, chisel loose in his fingers",
+"defeated": "fallen on his back, chisel beside his open hand",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Support Mage",
+"who": "woman",
+"idea": "The beautiful mistress of the rune-binders, who shapes new clay soldiers faster than you break them.",
+"look": "hot",
+"debuffed": "braced against her worktable, clay drying on her hands",
+"defeated": "slumped among unfinished clay soldiers, eyes closed",
+"from": "SMT V: Nuwa"
+},
+{
+"rank": "boss",
+"role": "Balanced Fighter",
+"who": "monster",
+"idea": "A six-armed flesh golem made from dead champions, each arm still using its own fighting style.",
+"look": "scary",
+"debuffed": "six arms pulling in different directions, seams straining",
+"defeated": "a kneeling giant with six weapons lying around it",
+"from": "SMT V: Atavaka"
+},
+{
+"rank": "boss",
+"role": "Guardian",
+"who": "monster",
+"idea": "A seated black iron idol that cannot be harmed until it rises to strike.",
+"look": "eerie",
+"debuffed": "stuck half risen, light leaking from its runes",
+"defeated": "toppled from its plinth, still in its seated pose",
+"from": "Slay the Spire: Bronze Automaton"
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "monster",
+"idea": "A giant of old riverbed clay that opens its chest and floods the whole field.",
+"look": "beautiful",
+"debuffed": "dried and cracking, only a trickle from its chest",
+"defeated": "a long clay bank with a quiet stream running through",
+"from": "Slay the Spire: Slay the Spire 2:Waterfall Giant"
+},
+{
+"rank": "boss",
+"role": "Single Target Wizard",
+"who": "monster",
+"idea": "A house-sized clay head that counts down aloud, then speaks one word that breaks its target.",
+"look": "scary",
+"debuffed": "eyes half shut, mumbling the numbers out of order",
+"defeated": "a split clay face, its mouth open and silent",
+"from": "Slay the Spire: Giant Head"
+},
+{
+"rank": "boss",
+"role": "Alchemist",
+"who": "monster",
+"idea": "The first homunculus, grown giant inside its walking glass flask, who brews poison from its bathwater.",
+"look": "eerie",
+"debuffed": "pressed against the glass in cloudy, bubbling liquid",
+"defeated": "a huge shattered flask with a wax crown on top",
+"from": ""
+}
+]

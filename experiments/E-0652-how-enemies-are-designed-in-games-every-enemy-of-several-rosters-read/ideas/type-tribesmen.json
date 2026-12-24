@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "A broad-shouldered spearman in red war paint who strikes back whenever a blow misses him.",
+"look": "hot",
+"debuffed": "leans on his spear, head low, breathing hard",
+"defeated": "fallen on his back beside his snapped spear",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "woman",
+"idea": "A long-legged javelin runner who throws harder with every step she takes toward you.",
+"look": "hot, cool",
+"debuffed": "stumbles in place, javelin tip dragging the ground",
+"defeated": "face down, spilled javelins fanned out around her",
+"from": "Darkest Dungeon: Fulgore"
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "woman",
+"idea": "A lithe scout painted black and grey who stabs from the shadows with bone knives.",
+"look": "hot, scary",
+"debuffed": "crouches unsteadily, one hand on the ground",
+"defeated": "curled on her side, two bone knives nearby",
+"from": "Arknights: Di Beast"
+},
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "man",
+"idea": "A huge warrior with a man-high hide shield who steps in front of wounded friends.",
+"look": "hot, cool",
+"debuffed": "sags behind his shield, knees bent and shaking",
+"defeated": "a great hide shield lying flat over him",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "man",
+"idea": "A lean blowpipe hunter whose quick darts leave arms and legs numb.",
+"look": "hot, cool",
+"debuffed": "sways with blowpipe lowered, blinking slowly",
+"defeated": "slumped against a stump, blowpipe across his lap",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "woman",
+"idea": "A proud war drummer whose steady beat closes wounds and hardens skin.",
+"look": "hot, beautiful",
+"debuffed": "hugs her drum, beating slowly and out of time",
+"defeated": "slumped forward over her silent painted drum",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "man",
+"idea": "A young shaman in a wooden owl mask whose bone rattle makes legs feel like stone.",
+"look": "eerie, hot",
+"debuffed": "mask askew, rattle hanging loose from his fingers",
+"defeated": "a feathered cloak heap with an owl mask on top",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "woman",
+"idea": "A sly herb gatherer who lobs gourds of yellow pollen that put fighters to sleep.",
+"look": "hot, beautiful",
+"debuffed": "yawns and rubs her eyes, gourd belt slipping",
+"defeated": "asleep-looking among cracked gourds and drifting yellow pollen",
+"from": "Dragon Quest XI: Wight bulb"
+},
+{
+"rank": "normal",
+"role": "Animal Master",
+"who": "man",
+"idea": "A bare-chested falconer whose great hawk snatches weapons out of people's hands.",
+"look": "hot, cool",
+"debuffed": "shields his face while the hawk clings to him",
+"defeated": "sprawled on his back, one long hawk feather on his chest",
+"from": "Hades: Aetos"
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "monster",
+"idea": "A tall flightless war bird with painted feathers that kicks fast and never stands still.",
+"look": "cool",
+"debuffed": "wobbles on long legs, neck drooping, feathers ruffled",
+"defeated": "a mound of painted feathers, long legs folded",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "woman",
+"idea": "A calm huntress with a carved throwing stick whose long spears pin fighters in place.",
+"look": "hot, cool",
+"debuffed": "squints and lowers her arm, spear trembling",
+"defeated": "kneeling slumped, held up by her planted long spear",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Heavyweight",
+"who": "woman",
+"idea": "A towering strongwoman in a bear hood who swings a whole tree trunk through shield lines.",
+"look": "hot, scary",
+"debuffed": "rests on her tree trunk, bear hood over her eyes",
+"defeated": "flat on her front beneath the fallen tree trunk",
+"from": "Arknights: Uproot Mountain"
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "man",
+"idea": "A silver-haired storm shaman whose horned staff sends lightning at whoever wears the most metal.",
+"look": "hot, scary",
+"debuffed": "clutches his staff as weak sparks fizzle out",
+"defeated": "a scorched cloak heap with the horned staff on top",
+"from": "Dragon Quest XI: Voodoogooder"
+},
+{
+"rank": "elite",
+"role": "Witch",
+"who": "woman",
+"idea": "An antlered woman paints burning handprints on her victims that spread to anyone standing near.",
+"look": "eerie, hot",
+"debuffed": "bows under her antlers, glowing palms gone dim",
+"defeated": "on her side, antler headdress rolled away, palms ash-grey",
+"from": "Darkest Dungeon: Dedicant"
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "man",
+"idea": "A grinning fire dancer whose spinning spear burns at both ends and never goes out.",
+"look": "hot, cool",
+"debuffed": "staggers mid-step, his spear flames shrunk to embers",
+"defeated": "sprawled beside a spear smoking at both ends",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "man",
+"idea": "A scarred veteran carries the ancestors' totem on his back, and nobody near it feels fear.",
+"look": "hot, cool",
+"debuffed": "down on one knee under the totem's weight",
+"defeated": "the carved totem standing crooked above his still body",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "woman",
+"idea": "A masked rain dancer whose finished dance brings hail down on the whole enemy squad.",
+"look": "beautiful, hot",
+"debuffed": "loses her footing, arms wrapped around herself",
+"defeated": "lying in melting hail, blue mask beside her",
+"from": "Dragon Quest XI: Heedoo voodoo"
+},
+{
+"rank": "elite",
+"role": "Animal Master",
+"who": "woman",
+"idea": "A silent huntress and her black great cat always attack the same victim from both sides.",
+"look": "hot, scary",
+"debuffed": "grips the cat's scruff to stay standing",
+"defeated": "fallen with an empty beaded cat collar in hand",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "The high chief names one opponent for a duel and punishes anyone who interferes.",
+"look": "hot, cool",
+"debuffed": "stands stiffly, feather crown crooked, spear held low",
+"defeated": "a lion-skin cloak heap with his feather crown on top",
+"from": "SMT V: Metatron"
+},
+{
+"rank": "boss",
+"role": "Thrower",
+"who": "woman",
+"idea": "The war queen throws one golden javelin, and every warrior behind her throws at its mark.",
+"look": "hot, beautiful",
+"debuffed": "one hand on her brow, golden javelin lowered",
+"defeated": "fallen beside her golden javelin, planted upright in earth",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "man",
+"idea": "The master of the great drum cracks the ground under everyone with each slow beat.",
+"look": "hot, scary",
+"debuffed": "slouches against the great drum, drumsticks hanging",
+"defeated": "a split giant drum with him slumped against it",
+"from": "Arknights: OpFor Fissure"
+},
+{
+"rank": "boss",
+"role": "Support Mage",
+"who": "woman",
+"idea": "The spirit mother in a white bone mask calls fallen warriors back to fight as ghosts.",
+"look": "eerie, hot",
+"debuffed": "hunches over, bone mask cracked, ghost lights flickering",
+"defeated": "a pale robe heap with a cracked white mask on top",
+"from": "Darkest Dungeon: Dedicant"
+},
+{
+"rank": "boss",
+"role": "Heavyweight",
+"who": "man",
+"idea": "The undefeated champion wears seven stone rings and grows faster each time one breaks.",
+"look": "hot, scary",
+"debuffed": "arms hanging, dragged down by his stone rings",
+"defeated": "flat on his back among broken stone rings",
+"from": "SMT V: Hecatoncheires"
+},
+{
+"rank": "boss",
+"role": "Guardian",
+"who": "monster",
+"idea": "A giant armoured lizard, honoured by the tribe, swallows fighters whole until it is hurt enough.",
+"look": "scary, cool",
+"debuffed": "belly on the ground, jaws open, eyelids drooping",
+"defeated": "its huge scaled body stretched out, flower garlands crushed",
+"from": "Slay the Spire: Slay the Spire 2:The Insatiable"
+}
+]

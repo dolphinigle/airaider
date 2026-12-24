@@ -1,0 +1,1325 @@
+{
+ "types": [
+  {
+   "name": "Catfolk Bazaar",
+   "race": true,
+   "people": 48,
+   "members": [
+    [
+     "bazaar knives",
+     "main"
+    ],
+    [
+     "poisoners and charm-sellers",
+     "main"
+    ],
+    [
+     "fences and spies",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#5b2a6e",
+    "#d9b44a",
+    "#2a2e6a",
+    "#e09a2a",
+    "#b8405a"
+   ]
+  },
+  {
+   "name": "Dragon Throne",
+   "race": true,
+   "people": 48,
+   "members": [
+    [
+     "vault wardens",
+     "main"
+    ],
+    [
+     "fire priests",
+     "main"
+    ],
+    [
+     "forge-masters",
+     "minor"
+    ],
+    [
+     "appraisers",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#1d1d1d",
+    "#d9672b",
+    "#d8a83a",
+    "#8a5a2a",
+    "#7a1a1a"
+   ]
+  },
+  {
+   "name": "Eastern Empire",
+   "race": true,
+   "people": 48,
+   "members": [
+    [
+     "palace guard",
+     "main"
+    ],
+    [
+     "court sorcerers",
+     "main"
+    ],
+    [
+     "alchemists and physicians",
+     "main"
+    ],
+    [
+     "shadow agents",
+     "minor"
+    ],
+    [
+     "fist adepts",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#8e2a2a",
+    "#1b1b1b",
+    "#3a8a6a",
+    "#c8a040",
+    "#ece4d0"
+   ]
+  },
+  {
+   "name": "Elven Woods",
+   "race": true,
+   "people": 48,
+   "members": [
+    [
+     "wardens",
+     "main"
+    ],
+    [
+     "druids and sages",
+     "main"
+    ],
+    [
+     "emissaries",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#3f6b3a",
+    "#e9ece4",
+    "#b8bcc4",
+    "#1f3a2a",
+    "#c89a3a"
+   ]
+  },
+  {
+   "name": "Northern Jarldom",
+   "race": true,
+   "people": 48,
+   "members": [
+    [
+     "huscarls",
+     "main"
+    ],
+    [
+     "shieldmaidens",
+     "main"
+    ],
+    [
+     "sea-raiders",
+     "main"
+    ],
+    [
+     "rune-callers",
+     "main"
+    ],
+    [
+     "beast-wardens",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#4a5560",
+    "#f1f1ec",
+    "#8aa8c0",
+    "#6a4e36",
+    "#8e2a22"
+   ]
+  },
+  {
+   "name": "Orc Horde",
+   "race": true,
+   "people": 48,
+   "members": [
+    [
+     "warband raiders",
+     "main"
+    ],
+    [
+     "cage-takers",
+     "main"
+    ],
+    [
+     "blood-shamans and war-drummers",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#8f2b22",
+    "#3b3b3b",
+    "#8a6a4a",
+    "#ddd2b8",
+    "#3f5a2e"
+   ]
+  },
+  {
+   "name": "Southern Isles",
+   "race": true,
+   "people": 48,
+   "members": [
+    [
+     "ship crews",
+     "main"
+    ],
+    [
+     "the Prince's guard",
+     "main"
+    ],
+    [
+     "tide callers",
+     "main"
+    ],
+    [
+     "reef hunters",
+     "minor"
+    ],
+    [
+     "firepot makers",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#d99a2b",
+    "#1f7a73",
+    "#e0705a",
+    "#e4d2a8",
+    "#1e3a5a"
+   ]
+  },
+  {
+   "name": "Western Kingdom",
+   "race": true,
+   "people": 48,
+   "members": [
+    [
+     "knights of the court",
+     "main"
+    ],
+    [
+     "men-at-arms",
+     "main"
+    ],
+    [
+     "court mages",
+     "main"
+    ],
+    [
+     "courtiers",
+     "minor"
+    ],
+    [
+     "royal huntsmen",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#1f3a5f",
+    "#d9b44a",
+    "#f2eee4",
+    "#8a1e2e",
+    "#b4b8be"
+   ]
+  },
+  {
+   "name": "Wolfkin Tribes",
+   "race": true,
+   "people": 48,
+   "members": [
+    [
+     "hunters",
+     "main"
+    ],
+    [
+     "pack warriors",
+     "main"
+    ],
+    [
+     "bone witches",
+     "main"
+    ],
+    [
+     "hawk-masters",
+     "minor"
+    ],
+    [
+     "outcast raiders",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#6b6f72",
+    "#e8e0cc",
+    "#2e4a32",
+    "#6a5038",
+    "#b07a3a"
+   ]
+  },
+  {
+   "name": "Bandits",
+   "race": false,
+   "people": 48,
+   "members": [
+    [
+     "outlaws",
+     "main"
+    ],
+    [
+     "hedge knights",
+     "minor"
+    ],
+    [
+     "hedge wizards",
+     "minor"
+    ],
+    [
+     "outcasts",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#6a4a30",
+    "#e0d4b8",
+    "#7a2420",
+    "#3a5a3a",
+    "#5a5c60"
+   ]
+  },
+  {
+   "name": "Ensorcelled thralls",
+   "race": false,
+   "people": 48,
+   "members": [
+    [
+     "spellbound thralls",
+     "main"
+    ],
+    [
+     "masters and mistresses",
+     "main"
+    ]
+   ],
+   "cols": [
+    "#3a3a40",
+    "#6a3a9a",
+    "#9aa0a8",
+    "#d8d0bc",
+    "#6a2030"
+   ]
+  },
+  {
+   "name": "Greenskins",
+   "race": false,
+   "people": 48,
+   "members": [
+    [
+     "orcs",
+     "main"
+    ],
+    [
+     "goblins",
+     "main"
+    ],
+    [
+     "ogres",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#6f7f3a",
+    "#8a4b2a",
+    "#5d6066",
+    "#d9cfb4",
+    "#a8302a"
+   ]
+  },
+  {
+   "name": "Inquisitors",
+   "race": false,
+   "people": 48,
+   "members": [
+    [
+     "inquisitors",
+     "main"
+    ],
+    [
+     "knights",
+     "main"
+    ],
+    [
+     "priests",
+     "minor"
+    ],
+    [
+     "penitents",
+     "minor"
+    ],
+    [
+     "flagellants",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#f2efe6",
+    "#9e1f2a",
+    "#c9a13b",
+    "#2b2d33",
+    "#7a6248"
+   ]
+  },
+  {
+   "name": "Slavers",
+   "race": false,
+   "people": 48,
+   "members": [
+    [
+     "takers",
+     "main"
+    ],
+    [
+     "warrior thralls",
+     "main"
+    ]
+   ],
+   "cols": [
+    "#4a4c50",
+    "#b89a6a",
+    "#6a2020",
+    "#1c1a1a",
+    "#b08a3a"
+   ]
+  },
+  {
+   "name": "Cultists",
+   "race": false,
+   "people": 43,
+   "members": [
+    [
+     "cultists",
+     "main"
+    ],
+    [
+     "summoned things",
+     "minor"
+    ],
+    [
+     "anointed champions",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#7e1820",
+    "#1a1618",
+    "#d8ccb0",
+    "#5a2a7a",
+    "#a8883a"
+   ]
+  },
+  {
+   "name": "Soldiers",
+   "race": false,
+   "people": 43,
+   "members": [
+    [
+     "soldiers",
+     "main"
+    ],
+    [
+     "knights",
+     "main"
+    ],
+    [
+     "siege engines",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#2a4a9a",
+    "#a0a6ae",
+    "#ecece6",
+    "#b8963a",
+    "#6e2420"
+   ]
+  },
+  {
+   "name": "Tribesmen",
+   "race": false,
+   "people": 43,
+   "members": [
+    [
+     "tribal warriors",
+     "main"
+    ],
+    [
+     "shamans",
+     "minor"
+    ],
+    [
+     "war beasts",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#6a4a2e",
+    "#e6dcc4",
+    "#b04a2a",
+    "#2fa0a0",
+    "#2a2624"
+   ]
+  },
+  {
+   "name": "Vampires",
+   "race": false,
+   "people": 43,
+   "members": [
+    [
+     "vampire nobles",
+     "main"
+    ],
+    [
+     "thralls",
+     "main"
+    ],
+    [
+     "werewolves",
+     "minor"
+    ],
+    [
+     "giant bats",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#1c1418",
+    "#8e1b2c",
+    "#ece3d2",
+    "#9ea3a8",
+    "#4a2040"
+   ]
+  },
+  {
+   "name": "Demons",
+   "race": false,
+   "people": 41,
+   "members": [
+    [
+     "demon brutes",
+     "main"
+    ],
+    [
+     "winged demons",
+     "main"
+    ],
+    [
+     "noble demons",
+     "main"
+    ],
+    [
+     "succubi and incubi",
+     "main"
+    ],
+    [
+     "imps and fiends",
+     "main"
+    ],
+    [
+     "warlocks",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#9a1c1c",
+    "#1e1a1c",
+    "#b08a3c",
+    "#ff5a1a",
+    "#6a6460"
+   ]
+  },
+  {
+   "name": "Devils",
+   "race": false,
+   "people": 40,
+   "members": [
+    [
+     "archdevils",
+     "main"
+    ],
+    [
+     "pit devils",
+     "main"
+    ],
+    [
+     "imps",
+     "main"
+    ],
+    [
+     "the bound",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#c41e2a",
+    "#18121c",
+    "#d4a838",
+    "#e4d4ae",
+    "#5c1630"
+   ]
+  },
+  {
+   "name": "Eldritch",
+   "race": false,
+   "people": 35,
+   "members": [
+    [
+     "horrors",
+     "main"
+    ],
+    [
+     "deep ones",
+     "main"
+    ],
+    [
+     "mad prophets",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#3a1f4f",
+    "#1f5a5f",
+    "#c9b8c0",
+    "#8a2a6a",
+    "#d8b03a"
+   ]
+  },
+  {
+   "name": "Celestials",
+   "race": false,
+   "people": 34,
+   "members": [
+    [
+     "angels",
+     "main"
+    ],
+    [
+     "heavenly beasts",
+     "main"
+    ],
+    [
+     "thrones",
+     "minor"
+    ],
+    [
+     "the anointed",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#f0ece4",
+    "#6aa6dc",
+    "#e2c878",
+    "#b4bcc8",
+    "#e4a8a4"
+   ]
+  },
+  {
+   "name": "Ghosts",
+   "race": false,
+   "people": 33,
+   "members": [
+    [
+     "the restless dead",
+     "main"
+    ],
+    [
+     "mediums and the possessed",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#8ea4b8",
+    "#bfeef0",
+    "#e8eef0",
+    "#2b3440",
+    "#7d6f9a"
+   ]
+  },
+  {
+   "name": "Mermen",
+   "race": false,
+   "people": 33,
+   "members": [
+    [
+     "humanoid merfolk and sharkfolk",
+     "main"
+    ],
+    [
+     "krakens and sea beasts",
+     "main"
+    ]
+   ],
+   "cols": [
+    "#2f8a7a",
+    "#1f5a6a",
+    "#e8e4d8",
+    "#e0705a",
+    "#c8a03a"
+   ]
+  },
+  {
+   "name": "Dragons",
+   "race": false,
+   "people": 32,
+   "members": [
+    [
+     "drakes and wyverns",
+     "main"
+    ],
+    [
+     "kobolds",
+     "main"
+    ],
+    [
+     "dragonkin",
+     "main"
+    ],
+    [
+     "dragons",
+     "bossonly"
+    ]
+   ],
+   "cols": [
+    "#a8201c",
+    "#ecdcb8",
+    "#d8a83a",
+    "#221c1c",
+    "#ff7a2a"
+   ]
+  },
+  {
+   "name": "Gargoyles",
+   "race": false,
+   "people": 30,
+   "members": [
+    [
+     "gargoyles",
+     "main"
+    ],
+    [
+     "living statues",
+     "main"
+    ]
+   ],
+   "cols": [
+    "#6e6c6a",
+    "#3f4448",
+    "#5f7a3a",
+    "#8a6f3a",
+    "#c9c8a8"
+   ]
+  },
+  {
+   "name": "Plants",
+   "race": false,
+   "people": 30,
+   "members": [
+    [
+     "walking plants",
+     "main"
+    ],
+    [
+     "dryads and alraune",
+     "main"
+    ],
+    [
+     "druids",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#3f7a2f",
+    "#a8203a",
+    "#e8c83a",
+    "#5a3e2a",
+    "#e890b0"
+   ]
+  },
+  {
+   "name": "Spirits",
+   "race": false,
+   "people": 30,
+   "members": [
+    [
+     "nature spirits",
+     "main"
+    ],
+    [
+     "ancestor spirits",
+     "main"
+    ],
+    [
+     "shamans and druids",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#4f7a3a",
+    "#6a4a2e",
+    "#3fbf8f",
+    "#e6e2d0",
+    "#e0a23a"
+   ]
+  },
+  {
+   "name": "Slimes",
+   "race": false,
+   "people": 16,
+   "members": [
+    [
+     "slimes and oozes",
+     "main"
+    ],
+    [
+     "slime-bodied people",
+     "main"
+    ],
+    [
+     "slime-ridden hosts",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#9ed64a",
+    "#3fb8a6",
+    "#8a5ad1",
+    "#e2a73a",
+    "#e889b4"
+   ]
+  },
+  {
+   "name": "Insects",
+   "race": false,
+   "people": 14,
+   "members": [
+    [
+     "giant insects",
+     "main"
+    ],
+    [
+     "spiders",
+     "main"
+    ],
+    [
+     "the infested",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#2f8a4a",
+    "#1a1c1a",
+    "#e0c82a",
+    "#c8782a",
+    "#5a4a9a"
+   ]
+  },
+  {
+   "name": "Beasts",
+   "race": false,
+   "people": 10,
+   "members": [
+    [
+     "wild beasts",
+     "main"
+    ],
+    [
+     "beastmasters and hunters",
+     "minor"
+    ],
+    [
+     "beast-men",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#6a4a30",
+    "#3a2a20",
+    "#c8a878",
+    "#5a5e62",
+    "#8a2a20"
+   ]
+  },
+  {
+   "name": "Constructs",
+   "race": false,
+   "people": 5,
+   "members": [
+    [
+     "clockwork machines",
+     "main"
+    ],
+    [
+     "animated armours and golems",
+     "main"
+    ],
+    [
+     "artificers",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#b58a3a",
+    "#5a5e63",
+    "#b0623a",
+    "#22201e",
+    "#ff7a1c"
+   ]
+  },
+  {
+   "name": "Golems",
+   "race": false,
+   "people": 5,
+   "members": [
+    [
+     "clay golems",
+     "main"
+    ],
+    [
+     "flesh golems",
+     "main"
+    ],
+    [
+     "iron golems",
+     "main"
+    ],
+    [
+     "rune-binders",
+     "minor"
+    ],
+    [
+     "homunculi",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#8a6a4e",
+    "#a8a092",
+    "#28282c",
+    "#c8a48e",
+    "#c4a454"
+   ]
+  },
+  {
+   "name": "Skeletons",
+   "race": false,
+   "people": 5,
+   "members": [
+    [
+     "skeletons",
+     "main"
+    ],
+    [
+     "necromancers",
+     "minor"
+    ],
+    [
+     "bone constructs",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#e3d8bd",
+    "#8a4f2c",
+    "#2e3f5c",
+    "#4f8a7a",
+    "#55585e"
+   ]
+  },
+  {
+   "name": "Zombies",
+   "race": false,
+   "people": 5,
+   "members": [
+    [
+     "the shambling dead",
+     "main"
+    ],
+    [
+     "plague bloats",
+     "main"
+    ],
+    [
+     "ghouls",
+     "main"
+    ],
+    [
+     "corpse-callers",
+     "minor"
+    ]
+   ],
+   "cols": [
+    "#6b7a52",
+    "#b8ae8c",
+    "#4e3448",
+    "#6e2a24",
+    "#2e2a22"
+   ]
+  }
+ ],
+ "men": [
+  [
+   "warlord or tyrant",
+   9
+  ],
+  [
+   "cold killer",
+   9
+  ],
+  [
+   "brute who loves to smash",
+   8
+  ],
+  [
+   "berserker",
+   8
+  ],
+  [
+   "black knight, fallen hero",
+   7
+  ],
+  [
+   "bad boy, thug",
+   7
+  ],
+  [
+   "silent enforcer",
+   7
+  ],
+  [
+   "sadist",
+   6
+  ],
+  [
+   "arrogant noble",
+   6
+  ],
+  [
+   "smiling schemer",
+   5
+  ],
+  [
+   "zealot",
+   5
+  ],
+  [
+   "mocking duelist",
+   5
+  ],
+  [
+   "seducer",
+   4
+  ],
+  [
+   "masked stranger",
+   4
+  ],
+  [
+   "mad genius",
+   4
+  ],
+  [
+   "old war veteran",
+   3
+  ],
+  [
+   "spellbound puppet",
+   3
+  ]
+ ],
+ "women": [
+  [
+   "femme fatale",
+   10
+  ],
+  [
+   "cruel mistress",
+   9
+  ],
+  [
+   "cold killer",
+   9
+  ],
+  [
+   "warlord or queen",
+   8
+  ],
+  [
+   "wicked witch",
+   8
+  ],
+  [
+   "haughty noble",
+   7
+  ],
+  [
+   "mad laughing one",
+   7
+  ],
+  [
+   "amazon bruiser",
+   6
+  ],
+  [
+   "smiling schemer",
+   6
+  ],
+  [
+   "silent guardian",
+   5
+  ],
+  [
+   "berserker",
+   5
+  ],
+  [
+   "fallen heroine",
+   5
+  ],
+  [
+   "zealot",
+   4
+  ],
+  [
+   "mocking trickster",
+   4
+  ],
+  [
+   "masked stranger",
+   4
+  ],
+  [
+   "spellbound puppet",
+   3
+  ]
+ ],
+ "monster": [
+  [
+   "cool",
+   40,
+   8
+  ],
+  [
+   "scary",
+   30,
+   29
+  ],
+  [
+   "cute",
+   12,
+   6
+  ],
+  [
+   "eerie",
+   10,
+   18
+  ],
+  [
+   "beautiful",
+   8,
+   0
+  ],
+  [
+   "funny",
+   0,
+   21
+  ],
+  [
+   "gross",
+   0,
+   11
+  ],
+  [
+   "plain",
+   0,
+   6
+  ]
+ ],
+ "pose": [
+  [
+   "Looming, threatening, weapon up",
+   60,
+   51
+  ],
+  [
+   "In the middle of an attack",
+   25,
+   12
+  ],
+  [
+   "Calm but dangerous: on a throne, crouched, floating",
+   15,
+   14
+  ],
+  [
+   "Just standing there",
+   0,
+   22
+  ]
+ ],
+ "bodymen": [
+  [
+   "hunk",
+   35.3
+  ],
+  [
+   "bara",
+   31.1
+  ],
+  [
+   "musclegut",
+   13.3
+  ],
+  [
+   "bear",
+   7.9
+  ],
+  [
+   "lean",
+   4.7
+  ],
+  [
+   "mature",
+   4.2
+  ],
+  [
+   "slender",
+   3.5
+  ]
+ ],
+ "bodywomen": [
+  [
+   "curvy",
+   37.3
+  ],
+  [
+   "slender",
+   27.4
+  ],
+  [
+   "voluptuous",
+   23.2
+  ],
+  [
+   "athletic",
+   9.9
+  ],
+  [
+   "thick",
+   2.2
+  ]
+ ],
+ "clothmen": [
+  [
+   "armoured",
+   35
+  ],
+  [
+   "revealing",
+   16.5
+  ],
+  [
+   "skimpy",
+   12.9
+  ],
+  [
+   "body-hugging",
+   11.0
+  ],
+  [
+   "plain",
+   8.5
+  ],
+  [
+   "skintight",
+   7.4
+  ],
+  [
+   "military",
+   4.1
+  ],
+  [
+   "uniform",
+   3.9
+  ],
+  [
+   "costume",
+   0.7
+  ]
+ ],
+ "clothwomen": [
+  [
+   "armoured",
+   20
+  ],
+  [
+   "revealing",
+   21.7
+  ],
+  [
+   "skintight",
+   18.3
+  ],
+  [
+   "skimpy",
+   13.4
+  ],
+  [
+   "uniform",
+   13.6
+  ],
+  [
+   "body-hugging",
+   6.2
+  ],
+  [
+   "military",
+   4.9
+  ],
+  [
+   "plain",
+   1.7
+  ],
+  [
+   "costume",
+   0.2
+  ]
+ ],
+ "total": {
+  "types": 35,
+  "all": 3360,
+  "men": 1242,
+  "women": 1242,
+  "monsters": 876
+ }
+}

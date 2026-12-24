@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "man",
+"idea": "A broad, handsome bark-skinned man who grows a wall of vines from his shield.",
+"look": "hot",
+"debuffed": "leaning on his shield while its vines droop",
+"defeated": "fallen on his back under a wilted vine shield",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "woman",
+"idea": "A lithe dryad with thorn daggers who steps into one tree and out of another.",
+"look": "hot",
+"debuffed": "swaying on her toes, one dagger hanging low",
+"defeated": "curled on her side among scattered leaves",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "A lean wild druid whose hooked sickle cuts deeper each time he draws blood.",
+"look": "hot",
+"debuffed": "bent forward, hand on knee, sickle dragging",
+"defeated": "face down in the grass beside his sickle",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "woman",
+"idea": "A confident petal-haired alraune whose living bow grows a new thorn arrow after every shot.",
+"look": "hot",
+"debuffed": "petals closed, bow lowered, blinking slowly",
+"defeated": "slumped against a root, bow across her lap",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "monster",
+"idea": "A hunched mushroom giant that tears spore pods off its back and throws them.",
+"look": "cool",
+"debuffed": "cap sagging, arms hanging, leaking thin spores",
+"defeated": "a collapsed giant cap with unburst pods around it",
+"from": "Darkest Dungeon: Fungal Artillery"
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "woman",
+"idea": "A beautiful druid brewer who throws flasks of sweet nectar that turns to poison in sunlight.",
+"look": "hot",
+"debuffed": "coughing into her sleeve, clutching her flask belt",
+"defeated": "lying among cracked flasks and spilled golden nectar",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "man",
+"idea": "A calm, handsome druid gardener who wraps wounded allies in healing leaves that also turn blades.",
+"look": "hot",
+"debuffed": "kneeling on one knee, leaves falling from his hands",
+"defeated": "sprawled on a bed of his own leaves",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "monster",
+"idea": "A spined cactus brute with club arms that shoots needles at anyone who hits it.",
+"look": "scary",
+"debuffed": "tilting sideways, spines flat, clubs resting on the ground",
+"defeated": "a split green trunk with one flower on top",
+"from": "Dragon Quest XI: Cactolotl"
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "monster",
+"idea": "A smiling little bulb that hums fighters to sleep and steals their boots for flowerpots.",
+"look": "cute",
+"debuffed": "wobbling in circles with its sprout bent over",
+"defeated": "a wrinkled bulb tucked inside a stolen boot",
+"from": "Dragon Quest XI: Wight bulb"
+},
+{
+"rank": "normal",
+"role": "Animal Master",
+"who": "man",
+"idea": "A scarred, smirking druid who keeps a walking flytrap on a chain and picks its prey.",
+"look": "hot",
+"debuffed": "gripping the slack chain, head hanging, legs unsteady",
+"defeated": "lying still with the empty chain around his wrist",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "man",
+"idea": "A tall, silent reed hunter whose huge longbow plants a seed that roots its target.",
+"look": "hot",
+"debuffed": "propped on his longbow, rubbing his blurred eyes",
+"defeated": "a longbow standing upright over his fallen body",
+"from": "Hades: Reed-Stalker"
+},
+{
+"rank": "elite",
+"role": "Witch",
+"who": "woman",
+"idea": "A proud priestess whose curse makes red flowers bloom on victims and drink their strength.",
+"look": "hot",
+"debuffed": "holding her brow while her red flowers fade",
+"defeated": "stretched out in a ring of red petals",
+"from": "Arknights: Zümrütrüyası Priestess"
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "woman",
+"idea": "A pale winter dryad whose sword of frozen sap freezes any blade that blocks it.",
+"look": "hot",
+"debuffed": "shivering, sword dripping, frost melting off her shoulders",
+"defeated": "lying in melting frost beside a cracked amber sword",
+"from": "Arknights: Corrupted Golem"
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "man",
+"idea": "A handsome moss-cloaked knight whose wounds, and his allies', close while he stands on soil.",
+"look": "hot",
+"debuffed": "down on one knee, moss browning on his cloak",
+"defeated": "an armoured body already half covered in moss",
+"from": "Darkest Dungeon: Knight"
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "woman",
+"idea": "A golden-skinned sunflower woman who stores daylight and releases it in one burning beam.",
+"look": "hot",
+"debuffed": "her flower crown turned down, her glow flickering",
+"defeated": "face to the sky, crown closed, light gone out",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "monster",
+"idea": "A drifting giant dandelion whose glowing seeds float over everyone and burst together.",
+"look": "beautiful",
+"debuffed": "sinking low, half its seeds dull and drooping",
+"defeated": "a bare stalk lying in white fluff",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Guardian",
+"who": "monster",
+"idea": "A crawling vine wall that keeps regrowing until someone reaches its glowing red heart.",
+"look": "scary",
+"debuffed": "vines hanging loose, red heart showing through the gaps",
+"defeated": "a heap of dry vines with a dark heart on top",
+"from": "Slay the Spire: Writhing Mass"
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "monster",
+"idea": "A quick black root with one red eye that snatches weapons and fights with them all.",
+"look": "eerie",
+"debuffed": "coiled tight, eye half shut, stolen blades slipping",
+"defeated": "a limp black root among a pile of swords",
+"from": "Arknights: Allotropic Hoarder"
+},
+{
+"rank": "boss",
+"role": "Paladin",
+"who": "woman",
+"idea": "The leaf-crowned druid queen leads from the front, and her heartbeat heals every plant nearby.",
+"look": "hot",
+"debuffed": "hand pressed to her chest, crown slipping, still upright",
+"defeated": "her leaf crown resting beside her open hand",
+"from": "SMT V: Danu"
+},
+{
+"rank": "boss",
+"role": "Hexer",
+"who": "man",
+"idea": "A handsome general asleep in walking roots, whose dreams drag his enemies into slow sleep.",
+"look": "hot",
+"debuffed": "frowning in his sleep, roots twitching around him",
+"defeated": "slumped in broken roots, his old helmet at his feet",
+"from": "Darkest Dungeon: Dreaming General"
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "woman",
+"idea": "A golden woman wakes inside a giant bloom and floods the whole field with burning pollen.",
+"look": "hot",
+"debuffed": "sagging against her petals, golden pollen thinning around her",
+"defeated": "lying across the open bloom, its petals turned brown",
+"from": "Arknights: Nature's Compromise"
+},
+{
+"rank": "boss",
+"role": "Heavyweight",
+"who": "monster",
+"idea": "An ancient dragon overgrown with forest that poses as a hill until its tail falls.",
+"look": "cool",
+"debuffed": "head low, wings folded, trees on its back leaning",
+"defeated": "a long green hill with two horns showing",
+"from": "Arknights: Vanillawing"
+},
+{
+"rank": "boss",
+"role": "Support Mage",
+"who": "monster",
+"idea": "A huge black heart-shaped tree beats like a drum, and each beat shields its forest.",
+"look": "eerie",
+"debuffed": "beating slow and uneven, black branches hanging down",
+"defeated": "a silent split trunk with one green shoot on top",
+"from": "Darkest Dungeon: Heart of Darkness"
+},
+{
+"rank": "boss",
+"role": "Balanced Fighter",
+"who": "monster",
+"idea": "A towering pink bloom with seven snapping vine heads that each hunt a different fighter.",
+"look": "scary",
+"debuffed": "vine heads tangled together, jaws hanging open",
+"defeated": "seven limp vines spread around a closed pink flower",
+"from": "Slay the Spire: Snake Plant"
+}
+]

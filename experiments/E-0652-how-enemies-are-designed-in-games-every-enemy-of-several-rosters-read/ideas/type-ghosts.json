@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "man",
+"idea": "A broad drowned gate guard whose tower shield pours freezing seawater over anyone who strikes it.",
+"look": "hot",
+"debuffed": "leaning on his shield, water draining from his armour",
+"defeated": "a tower shield face down in a spreading puddle",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "woman",
+"idea": "A smirking dead pickpocket who reaches through armour and squeezes hearts until they falter.",
+"look": "hot",
+"debuffed": "flickering, clutching one wrist, her smirk gone",
+"defeated": "curled on her side among spilled stolen coins",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "A handsome fallen swordsman who relives his last battle and remembers every move used against him.",
+"look": "hot",
+"debuffed": "sword lowered, staring about for a battle long over",
+"defeated": "flat on his back, sword resting on his chest",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "woman",
+"idea": "A cool-headed dead crossbow woman whose ghostly bolts pass straight through shields.",
+"look": "cool",
+"debuffed": "down on one knee, fumbling with a fading bolt",
+"defeated": "slumped over her crossbow, its string gone slack",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "monster",
+"idea": "A small round kitchen ghost that hurls stolen plates and giggles at every hit.",
+"look": "cute",
+"debuffed": "sagging low in the air, plates wobbling around it",
+"defeated": "a crumpled little sheet on a heap of broken plates",
+"from": "SMT V: Poltergeist"
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "woman",
+"idea": "A beautiful living medium who lends ghosts her breath, making them solid and harder to banish.",
+"look": "beautiful",
+"debuffed": "swaying with eyes half shut, breath coming in wisps",
+"defeated": "fallen on her side, a last pale breath rising",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "man",
+"idea": "A lean living undertaker who bottles last breaths and throws them as choking grey fog.",
+"look": "eerie",
+"debuffed": "coughing into his sleeve, bottles clinking at his belt",
+"defeated": "face down beside an open case of leaking bottles",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "monster",
+"idea": "A fluffy cat-eared spirit that purrs fighters drowsy and then steals their warmth.",
+"look": "cute",
+"debuffed": "fur flattened, ears drooping, purring out of tune",
+"defeated": "a small tuft of frosted fur, slowly melting",
+"from": "Arknights: Fluffy Snowball"
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "man",
+"idea": "A huge dead bell ringer who swings a cracked bronze bell that shakes armour loose.",
+"look": "hot",
+"debuffed": "bent double, holding his ears, bell dragging behind him",
+"defeated": "a heap of rope with the cracked bell on top",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Single Target Wizard",
+"who": "monster",
+"idea": "A floating ring of six grave candles that looses one huge bolt when the last lights.",
+"look": "eerie",
+"debuffed": "ring tilted, flames shrunken, wax dripping fast",
+"defeated": "six snuffed candles scattered in a smoking circle",
+"from": "Slay the Spire: Hexaghost"
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "woman",
+"idea": "A dead dancer with a blade of blue fire who leaves burning doubles behind her.",
+"look": "hot",
+"debuffed": "stumbling out of step, her blade burning low",
+"defeated": "stretched out gracefully in a ring of scorched floor",
+"from": "Arknights: Lady of the Twin Moons"
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "man",
+"idea": "An elegant dead duellist whose single musket ball always follows the person he has named.",
+"look": "hot",
+"debuffed": "propped on his long musket, blinking to see straight",
+"defeated": "slumped against his musket, hat tipped over his face",
+"from": "Dragon Quest XI: Hellbound hunter"
+},
+{
+"rank": "elite",
+"role": "Animal Master",
+"who": "woman",
+"idea": "A proud living falconer whose huge ghost owl tears the courage from anyone it flies through.",
+"look": "cool",
+"debuffed": "glove arm hanging, the owl fading on her shoulder",
+"defeated": "fallen with her glove open, one pale feather on it",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Witch",
+"who": "woman",
+"idea": "A dead widow in black who ties fighters together with ribbons so they share every wound.",
+"look": "beautiful",
+"debuffed": "tangled in her own ribbons, veil slipping sideways",
+"defeated": "a black gown lying flat under loose ribbons",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "man",
+"idea": "A steadfast dead knight whose blue lantern brings back fallen ghosts while it stays lit.",
+"look": "hot",
+"debuffed": "shielding the guttering lantern with his whole body",
+"defeated": "empty plate armour piled beneath a dark lantern",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "monster",
+"idea": "A drifting knot of ghostly faces whose shared scream strikes every fighter at once.",
+"look": "scary",
+"debuffed": "faces drifting apart, some mumbling, some asleep",
+"defeated": "thin mist with one quiet face fading in it",
+"from": "SMT V: Legion"
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "monster",
+"idea": "A living shadow that hides under one fighter and turns his own blows against his friends.",
+"look": "eerie",
+"debuffed": "stretched thin and pale, edges trembling on the ground",
+"defeated": "a dark stain shaped like an outstretched hand",
+"from": "Dragon Quest XI: Shadow"
+},
+{
+"rank": "elite",
+"role": "Guardian",
+"who": "monster",
+"idea": "An abandoned market cart whose many ghostly hands drag fighters under its torn canvas.",
+"look": "scary",
+"debuffed": "tipped on one wheel, its hands hanging limp",
+"defeated": "splintered boards and a wheel under torn canvas",
+"from": "Arknights: Enemy 10191 pppgst 2"
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "woman",
+"idea": "The stunning banshee queen wails three times, and the third fells everyone still standing.",
+"look": "beautiful",
+"debuffed": "one hand at her throat, her voice cracking",
+"defeated": "lying in her spread white hair, lips finally closed",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Support Mage",
+"who": "man",
+"idea": "A commanding dead general whose war drum wakes his buried regiment with every beat.",
+"look": "hot",
+"debuffed": "leaning on his drum, beating a broken rhythm",
+"defeated": "sitting slumped against his split war drum",
+"from": "Darkest Dungeon: Dreaming General"
+},
+{
+"rank": "boss",
+"role": "Heavyweight",
+"who": "monster",
+"idea": "A vast ghost whale that swims through fog and crashes down on whole battle lines.",
+"look": "cool",
+"debuffed": "listing to one side, its glow dim and patchy",
+"defeated": "great pale ribs settling into the last fog",
+"from": "Arknights: Iceball"
+},
+{
+"rank": "boss",
+"role": "Shooter",
+"who": "woman",
+"idea": "A bold drowned pirate queen whose sunken ship fires ghostly cannons wherever her sabre points.",
+"look": "hot",
+"debuffed": "braced on her sabre, coughing up seawater",
+"defeated": "sprawled in wet sand, sabre upright beside her",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Single Target Wizard",
+"who": "man",
+"idea": "A stern dead judge who reads one name aloud and calls lightning down on its owner.",
+"look": "scary",
+"debuffed": "squinting at his scroll, stammering over the names",
+"defeated": "a heap of black robes under a burned scroll",
+"from": "Darkest Dungeon: Gatekeeper"
+},
+{
+"rank": "boss",
+"role": "Hexer",
+"who": "monster",
+"idea": "A walking gallows tree whose empty nooses choke the magic out of anyone they catch.",
+"look": "scary",
+"debuffed": "roots buckling, nooses swinging loose and tangled",
+"defeated": "a toppled grey trunk draped in frayed rope",
+"from": ""
+}
+]

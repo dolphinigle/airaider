@@ -1,0 +1,491 @@
+[
+{
+"n": 1,
+"idea": "A living treasure chest that snaps shut on any hand reaching for its gold.",
+"types": [
+"constructs",
+"bandits"
+],
+"look": "scary",
+"dead": "a splintered chest and scattered gold coins",
+"from": "Dragon Quest XI: Penny pincher (monster)"
+},
+{
+"n": 2,
+"idea": "A calm sorceress whose glowing cord ties two fighters together so both feel every wound.",
+"types": [
+"eastern-empire",
+"elven-woods"
+],
+"look": "hot, eerie",
+"dead": "a slack golden cord around a fallen staff",
+"from": "SMT V: Clotho"
+},
+{
+"n": 3,
+"idea": "A four-armed drake warrior who blocks with one arm and strikes with three.",
+"types": [
+"dragons"
+],
+"look": "cool",
+"dead": "a scaled body among four dropped weapons",
+"from": "SMT V: Chi You"
+},
+{
+"n": 4,
+"idea": "A walking iron furnace that burns hotter and hits harder with every blow it takes.",
+"types": [
+"golems",
+"constructs"
+],
+"look": "scary",
+"dead": "a cold iron shell full of grey ash",
+"from": "SMT V: Mada"
+},
+{
+"n": 6,
+"idea": "A pale witch who collects the tears of the wounded and brews them into curses.",
+"types": [
+"cultists",
+"vampires"
+],
+"look": "hot, eerie",
+"dead": "a dark robe and a cracked tear vial",
+"from": "Arknights: The Tear Weaver"
+},
+{
+"n": 7,
+"idea": "A pale floating star that freezes the ground beneath it and slowly drifts closer.",
+"types": [
+"spirits",
+"eldritch"
+],
+"look": "beautiful",
+"dead": "a dull glass orb on frosted ground",
+"from": "SMT V: Cocytus Star"
+},
+{
+"n": 9,
+"idea": "A sweet pink jelly that heals its friends and stings anyone who tries to pet it.",
+"types": [
+"slimes"
+],
+"look": "cute",
+"dead": "a flat pink puddle, still faintly glowing",
+"from": "Dragon Quest XI: Cureslime"
+},
+{
+"n": 10,
+"idea": "A small pale ghost that steals weapons from belts and throws them at their owners.",
+"types": [
+"ghosts"
+],
+"look": "cute",
+"dead": "a heap of stolen knives and fading mist",
+"from": "SMT V: Poltergeist"
+},
+{
+"n": 12,
+"idea": "A huge slime covered in eyes that sees every sneak attack coming from any side.",
+"types": [
+"slimes",
+"eldritch"
+],
+"look": "eerie",
+"dead": "a wide teal puddle of closed eyes",
+"from": "Slay the Spire: Slay the Spire 2:Slimed Berserker"
+},
+{
+"n": 13,
+"idea": "A masked storm shaman whose horned staff calls lightning onto whoever wears the most metal.",
+"types": [
+"tribesmen",
+"greenskins"
+],
+"look": "hot, scary",
+"dead": "a cracked mask beside a smoking staff",
+"from": "Dragon Quest XI: Voodoogooder"
+},
+{
+"n": 14,
+"idea": "A drowned captain who keeps calling his dead crew back up until he falls himself.",
+"types": [
+"zombies",
+"ghosts",
+"skeletons"
+],
+"look": "scary",
+"dead": "a soaked captain's coat on wet bones",
+"from": "Darkest Dungeon: Drowned Crew"
+},
+{
+"n": 17,
+"idea": "A hooded judge inside spinning rings of fire that burn anyone who steps close.",
+"types": [
+"celestials"
+],
+"look": "eerie",
+"dead": "scorched metal rings around an empty robe",
+"from": "SMT V: Throne"
+},
+{
+"n": 21,
+"idea": "A cracked statue of a handsome reaper that stands still until someone turns their back.",
+"types": [
+"gargoyles"
+],
+"look": "eerie",
+"dead": "broken marble and a long stone scythe",
+"from": "Slay the Spire: Slay the Spire 2:Bygone Effigy"
+},
+{
+"n": 22,
+"idea": "A clockwork bird of prey that sheds its blade feathers like a volley of knives.",
+"types": [
+"constructs"
+],
+"look": "cool",
+"dead": "bent steel wings and scattered blade feathers",
+"from": "Live A Hero: fg_kaibutsuBirdBigEarth_h01"
+},
+{
+"n": 23,
+"idea": "A one-eyed hunter spirit that hides in tall reeds and strikes with very long claws.",
+"types": [
+"spirits",
+"plants"
+],
+"look": "scary",
+"dead": "a bundle of dry reeds and black claws",
+"from": "Hades: Reed-Stalker"
+},
+{
+"n": 26,
+"idea": "A masked rebel knight whose speeches turn the King's own soldiers against their captains.",
+"types": [
+"western-kingdom",
+"bandits",
+"soldiers"
+],
+"look": "hot, cool",
+"dead": "a horned helm and a torn royal banner",
+"from": "Arknights: Rebellion Instigator"
+},
+{
+"n": 27,
+"idea": "A spiked hourglass construct that steals a turn from someone whenever its sand runs out.",
+"types": [
+"constructs",
+"eldritch"
+],
+"look": "eerie",
+"dead": "broken glass and a spill of pale sand",
+"from": "Hades: Tempus"
+},
+{
+"n": 29,
+"idea": "A muscular demon drummer whose beat forces everyone who hears it to keep attacking.",
+"types": [
+"demons",
+"orc-horde"
+],
+"look": "hot, scary",
+"dead": "a split war drum and two heavy clubs",
+"from": "Dragon Quest XI: Bingo bango bongo"
+},
+{
+"n": 30,
+"idea": "A six-armed iron temple guardian that swings a different weapon with every hand.",
+"types": [
+"golems",
+"gargoyles"
+],
+"look": "cool",
+"dead": "a toppled iron giant and six weapons",
+"from": "Dragon Quest XI: Naumannborg"
+},
+{
+"n": 33,
+"idea": "A crowned noblewoman in a steel cage skirt whose song pulls armoured men toward her.",
+"types": [
+"vampires",
+"ghosts"
+],
+"look": "hot, eerie",
+"dead": "an empty steel cage and a thorn crown",
+"from": "Dragon Quest XI: Steel siren"
+},
+{
+"n": 35,
+"idea": "A huge masked pit wrestler who grabs one fighter and uses him as a shield.",
+"types": [
+"bandits",
+"slavers"
+],
+"look": "hot, scary",
+"dead": "a torn mask and two spiked gauntlets",
+"from": "Live A Hero: fg_villainWrestlerEarth_h01"
+},
+{
+"n": 38,
+"idea": "A golden devil that grows stronger with every coin its enemies carry into the fight.",
+"types": [
+"devils",
+"demons"
+],
+"look": "scary",
+"dead": "a horned golden husk, hollow inside",
+"from": "Dragon Quest XI: All-Consuming Greed"
+},
+{
+"n": 39,
+"idea": "A blindfolded swordswoman with two curved blades who strikes at the slightest sound.",
+"types": [
+"ensorcelled-thralls",
+"eastern-empire"
+],
+"look": "hot, scary",
+"dead": "a silk blindfold across two crossed blades",
+"from": "Dragon Quest XI: Blind Hatred"
+},
+{
+"n": 41,
+"idea": "A bright blue bird whose cold flame freezes whatever it touches instead of burning it.",
+"types": [
+"spirits",
+"beasts"
+],
+"look": "beautiful",
+"dead": "blue feathers in a patch of frost",
+"from": "Dragon Quest XI: Snowbird"
+},
+{
+"n": 42,
+"idea": "A giant mosquito that drinks from the wounded and carries the strength to its queen.",
+"types": [
+"insects"
+],
+"look": "scary",
+"dead": "a curled striped shell with crumpled wings",
+"from": "Darkest Dungeon: Banquet"
+},
+{
+"n": 43,
+"idea": "A barefoot dancer whose long silk ribbons catch blades and pull them from their owners.",
+"types": [
+"eastern-empire",
+"ensorcelled-thralls"
+],
+"look": "hot, beautiful",
+"dead": "white robes tangled in long green ribbons",
+"from": "SMT V: Ame-no-Uzume"
+},
+{
+"n": 47,
+"idea": "A living burst of fire that is born from anger and grows when it is struck.",
+"types": [
+"spirits",
+"demons"
+],
+"look": "scary",
+"dead": "a scorched ring and a few embers",
+"from": "Arknights: Fume of Anger"
+},
+{
+"n": 50,
+"idea": "A slow crystal slug whose glowing cracks warn that it will explode when killed.",
+"types": [
+"insects",
+"slimes"
+],
+"look": "cool",
+"dead": "a smoking crater ringed with dark crystal shards",
+"from": "Arknights: Blackwater Originium Slug α"
+},
+{
+"n": 52,
+"idea": "A painted reveller whose wine and dancing make his enemies forget which side they are on.",
+"types": [
+"cultists",
+"devils"
+],
+"look": "hot, eerie",
+"dead": "a red cape and a spilled wine cup",
+"from": "SMT V: Dionysus"
+},
+{
+"n": 53,
+"idea": "A horned brute who keeps heavy iron balls circling him so nobody can get near.",
+"types": [
+"demons"
+],
+"look": "scary",
+"dead": "a long chain and cracked iron balls",
+"from": "Dragon Quest XI: Hoopthorne"
+},
+{
+"n": 55,
+"idea": "A hooded fortune teller whose floating wheel decides who is blessed and who is cursed.",
+"types": [
+"devils",
+"catfolk-bazaar",
+"spirits"
+],
+"look": "hot, eerie",
+"dead": "a broken wheel under grey silk ribbons",
+"from": "SMT V: Fortuna"
+},
+{
+"n": 57,
+"idea": "A cursed wizard's hat that takes over any creature and casts spells through it.",
+"types": [
+"ensorcelled-thralls",
+"spirits"
+],
+"look": "cute",
+"dead": "a crumpled pointed hat with singed edges",
+"from": "Dragon Quest XI: Ham shamwitch"
+},
+{
+"n": 61,
+"idea": "A serpent charmer whose living snake guards her body and bites whoever strikes her.",
+"types": [
+"cultists",
+"catfolk-bazaar"
+],
+"look": "hot, scary",
+"dead": "a shed snakeskin over a silk sash",
+"from": "SMT V: Night"
+},
+{
+"n": 63,
+"idea": "A sly little imp whose spiral eyes send anyone who meets them walking the wrong way.",
+"types": [
+"devils"
+],
+"look": "cute",
+"dead": "a pinch of soot and a barbed tail",
+"from": "Dragon Quest XI: Side winder"
+},
+{
+"n": 65,
+"idea": "A masked bog wraith wrapped in rotting green cloth that drags people under the moss.",
+"types": [
+"ghosts",
+"plants"
+],
+"look": "eerie",
+"dead": "a pale mask sinking in wet moss",
+"from": "SMT V: Pellaidh"
+},
+{
+"n": 72,
+"idea": "A blank-eyed lady whose spiked iron skirt swings open and locks a victim inside.",
+"types": [
+"golems",
+"vampires",
+"ensorcelled-thralls"
+],
+"look": "hot, scary",
+"dead": "an open iron cage and red velvet",
+"from": "Dragon Quest XI: Iron maiden"
+},
+{
+"n": 73,
+"idea": "A bright drifting shell with dark trailing threads that numb every limb they brush.",
+"types": [
+"mermen",
+"eldritch"
+],
+"look": "beautiful",
+"dead": "a painted shell on limp dark threads",
+"from": "Slay the Spire: Slay the Spire 2:Sludge Spinner"
+},
+{
+"n": 75,
+"idea": "An antlered tree giant whose mushrooms sprout on the fallen and make them fight again.",
+"types": [
+"plants",
+"elven-woods"
+],
+"look": "eerie",
+"dead": "a mossy fallen trunk crowned with antlers",
+"from": "Darkest Dungeon: Custode"
+},
+{
+"n": 76,
+"idea": "A shy blue spirit that hides in a brass pot no blade can pierce.",
+"types": [
+"spirits",
+"slimes"
+],
+"look": "cute",
+"dead": "a dented brass pot, empty and cold",
+"from": "SMT V: Agathion"
+},
+{
+"n": 83,
+"idea": "A veiled duelist whose long staff has a curved blade at each end and never stops.",
+"types": [
+"catfolk-bazaar",
+"southern-isles"
+],
+"look": "hot, cool",
+"dead": "a snapped twin-bladed staff and dark veil",
+"from": "Hades: Strongbow"
+},
+{
+"n": 84,
+"idea": "A huge old crab that sleeps as a boulder and wakes furious when anyone hits it.",
+"types": [
+"mermen",
+"insects"
+],
+"look": "cool",
+"dead": "a split boulder shell and orange claws",
+"from": "Slay the Spire: Slay the Spire 2:Lagavulin Matriarch"
+},
+{
+"n": 89,
+"idea": "A floating bone ring with a red orb that splits in two whenever it is cut.",
+"types": [
+"eldritch"
+],
+"look": "eerie",
+"dead": "a cracked bone ring and dull red orb",
+"from": "Hades: Splitter"
+},
+{
+"n": 92,
+"idea": "A haunted cabinet whose smoking drawers hold the rings of everyone it has swallowed.",
+"types": [
+"ghosts",
+"constructs"
+],
+"look": "eerie",
+"dead": "two broken drawers and a pile of rings",
+"from": "Arknights: Forethought"
+},
+{
+"n": 98,
+"idea": "A fire dancer in a white mask who conducts flames like music with bare hands.",
+"types": [
+"eastern-empire",
+"cultists"
+],
+"look": "hot, cool",
+"dead": "a scorched white mask and curling smoke",
+"from": "Arknights: Streetside Fire Maestro"
+},
+{
+"n": 101,
+"idea": "A fallen star of living crystal whose floating shards block arrows and then fly back.",
+"types": [
+"golems",
+"eldritch"
+],
+"look": "beautiful",
+"dead": "a heap of dim green crystal shards",
+"from": "Live A Hero: fg_kaibutsuMeteorEarth_h01"
+}
+]

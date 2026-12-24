@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "monster",
+"idea": "A skeleton soldier with a tower shield that grows harder to move beside other shields.",
+"look": "cool",
+"debuffed": "sagging behind its tilted shield, skull drooping",
+"defeated": "a tower shield lying flat over scattered bones",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "monster",
+"idea": "A lean bone archer who never runs out, because his own ribs regrow as arrows.",
+"look": "eerie",
+"debuffed": "bow lowered, fumbling at his ribs for an arrow",
+"defeated": "slumped on his knees over an unstrung bow",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "monster",
+"idea": "A skeleton footman with a rusty sword who always gets up once after falling.",
+"look": "scary",
+"debuffed": "leaning on his sword, jaw hanging loose",
+"defeated": "face down in grave-dirt, rusty sword still in hand",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "monster",
+"idea": "A small skeleton cat that trips fighters on purpose, then claws them while they are down.",
+"look": "cute",
+"debuffed": "wobbling in circles with its tail bones drooping",
+"defeated": "a tiny curled skeleton with a bell collar",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "monster",
+"idea": "A bearded skeleton veteran who pulls old javelins from his shield and throws them back.",
+"look": "cool",
+"debuffed": "bent over, shield dragging in the dirt",
+"defeated": "fallen backwards beneath a shield bristling with javelins",
+"from": "Darkest Dungeon: Bone Defender"
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "monster",
+"idea": "A skeleton gravedigger who lobs burial jars full of choking grey dust.",
+"look": "eerie",
+"debuffed": "propped on his shovel, dust leaking from his jars",
+"defeated": "a bone heap with an upright shovel in it",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "monster",
+"idea": "A skeletal owl with pale glowing eyes whose stare makes arms and legs feel heavy.",
+"look": "beautiful",
+"debuffed": "head twisted sideways, eyes flickering, wings hanging low",
+"defeated": "folded wing bones around a dark, empty skull",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "monster",
+"idea": "A skeleton drummer whose steady beat pulls cracked bones back together all along the line.",
+"look": "cool",
+"debuffed": "swaying out of rhythm, one drumstick dropped",
+"defeated": "a split war drum with a skull resting inside",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "monster",
+"idea": "A skeletal war ox in rusted plate that starts slowly and smashes through anything ahead.",
+"look": "scary",
+"debuffed": "front knees buckling, horns scraping the ground",
+"defeated": "a great horned skull among sheets of rusted plate",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Witch",
+"who": "monster",
+"idea": "A big skull on bony spider legs whose sticky grave-thread marks victims and slowly burns.",
+"look": "scary",
+"debuffed": "legs splayed wide, skull tipped against the floor",
+"defeated": "an overturned skull with its thin legs curled up",
+"from": "Dragon Quest XI: Skullrider"
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "monster",
+"idea": "A skeleton markswoman who rests her long musket on her own gravestone and punishes standing still.",
+"look": "cool",
+"debuffed": "slouched against her gravestone, musket barrel wavering",
+"defeated": "a long musket lying across a cracked gravestone",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Animal Master",
+"who": "man",
+"idea": "A handsome grave-robed necromancer whose skeletal lion takes every wound meant for him.",
+"look": "hot, cool",
+"debuffed": "pale and swaying, one hand gripping the lion's mane-bones",
+"defeated": "lying on his side against his collapsed lion",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "monster",
+"idea": "A skeleton duelist with a blade of blue grave-frost that freezes any weapon it parries.",
+"look": "beautiful",
+"debuffed": "stooped in guard, frost dripping off a thinning blade",
+"defeated": "frost-covered bones around an empty sword hilt",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "monster",
+"idea": "A skeleton knight whose golden bones turn blades and shield nearby dead until the gold cracks.",
+"look": "beautiful",
+"debuffed": "down on one knee, gold flaking from his shoulders",
+"defeated": "broken gold shell around plain grey bones",
+"from": "Dragon Quest XI: Gyldenaut"
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "monster",
+"idea": "A tall mantis built of ribs and scythe blades that always strikes the weakest fighter first.",
+"look": "scary",
+"debuffed": "scythe arms drooping, thin legs trembling apart",
+"defeated": "two crossed scythe blades atop a pile of ribs",
+"from": "Hades: Master-Slicer"
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "monster",
+"idea": "A walking cage of bones around a cracked funeral bell whose toll hurts everyone who hears it.",
+"look": "eerie",
+"debuffed": "listing to one side, bell clanking dully",
+"defeated": "a cracked bell on its side among bent ribs",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "monster",
+"idea": "Nine skulls circle an empty hood and chant together to fire one huge violet bolt.",
+"look": "eerie",
+"debuffed": "skulls bobbing low and chanting out of time",
+"defeated": "an empty hood on the ground, nine skulls around it",
+"from": "Hades: Doomstone"
+},
+{
+"rank": "elite",
+"role": "Hexer",
+"who": "monster",
+"idea": "A creeping tree of bones whose hanging skulls each whisper a different weakness into the squad.",
+"look": "scary",
+"debuffed": "branches sagging, skulls mumbling with closed jaws",
+"defeated": "a toppled bone trunk with silent skulls scattered around",
+"from": "Darkest Dungeon: Body of Work"
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "monster",
+"idea": "The raised skeleton of an ancient dragon breathes blue cold over the whole battlefield at once.",
+"look": "scary",
+"debuffed": "neck hanging low, thin mist leaking between its teeth",
+"defeated": "a huge horned skull resting on frosted wing bones",
+"from": "Dragon Quest XI: Skelegon"
+},
+{
+"rank": "boss",
+"role": "Support Mage",
+"who": "woman",
+"idea": "A beautiful pale necromancer queen who raises any fallen soldier by calling his name.",
+"look": "hot, eerie",
+"debuffed": "head bowed, one hand at her throat, voice failing",
+"defeated": "lying still in spread grave robes, crown beside her",
+"from": "Dragon Quest XI: Wight prince"
+},
+{
+"rank": "boss",
+"role": "Heavyweight",
+"who": "monster",
+"idea": "A giant bone serpent that coils around whole shield lines and slowly crushes them together.",
+"look": "cool",
+"debuffed": "coils slack, head swaying close to the ground",
+"defeated": "a long broken spiral of vertebrae, fanged skull at centre",
+"from": "Live A Hero: fg_idReplica_h01"
+},
+{
+"rank": "boss",
+"role": "Guardian",
+"who": "monster",
+"idea": "A towering bone golem that carries a crypt door as its shield and rebuilds from nearby bones.",
+"look": "scary",
+"debuffed": "hunched against its door, loose bones trickling down",
+"defeated": "a hill of mixed bones under a stone crypt door",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Balanced Fighter",
+"who": "monster",
+"idea": "The skeletons' six-armed champion parries with three swords while it cuts with three more.",
+"look": "cool",
+"debuffed": "all six arms hanging, sword tips dragging",
+"defeated": "slumped sitting upright, six swords fanned around it",
+"from": "Dragon Quest XI: One-man army"
+},
+{
+"rank": "boss",
+"role": "Witch",
+"who": "monster",
+"idea": "A huge skeletal stag with grave candles on its antlers curses someone whenever a flame dies.",
+"look": "beautiful",
+"debuffed": "antlers dipped low, candles guttering and dripping wax",
+"defeated": "great antlers on the ground, one candle still smoking",
+"from": ""
+}
+]

@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "monster",
+"idea": "A lean grey wolf that circles quietly and only bites people who look away.",
+"look": "scary",
+"debuffed": "head low, legs splayed, ears flat, swaying",
+"defeated": "lying on its side, legs stretched out",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "monster",
+"idea": "A dire badger that digs its claws in and cannot be pushed back.",
+"look": "cool",
+"debuffed": "slumped over its claws, blinking slowly",
+"defeated": "flat on its belly in its own trench",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "monster",
+"idea": "A thick-necked wild boar that takes a long run-up and then shatters any shield.",
+"look": "scary",
+"debuffed": "front knees buckled, snout resting on the ground",
+"defeated": "toppled on its flank among shield splinters",
+"from": "Darkest Dungeon: Uca Major"
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "monster",
+"idea": "A bristling porcupine that rattles its back and shoots quills in steady volleys.",
+"look": "cool",
+"debuffed": "quills drooping, turning in slow, unsteady circles",
+"defeated": "a mound of loose quills, striped ones on top",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "monster",
+"idea": "A young brown bear that stands upright and trades blow for blow like a boxer.",
+"look": "cool",
+"debuffed": "sitting back heavily, paws hanging, head lolling",
+"defeated": "sprawled on its back, paws open",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "monster",
+"idea": "A fluffy white hare whose thumping foot makes every soldier's legs heavy and slow.",
+"look": "cute",
+"debuffed": "one ear folded down, wobbling, still glaring",
+"defeated": "curled up small, long ears over its face",
+"from": "Dragon Quest XI: Bunicorn"
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "monster",
+"idea": "A spiteful pine marten that steals knives from belts and throws them back.",
+"look": "cute",
+"debuffed": "hugging one knife, tail dragging, eyes half shut",
+"defeated": "a heap of stolen knives, bushy tail on top",
+"from": "Dragon Quest XI: Pilferpithecus"
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "woman",
+"idea": "A wild huntress who throws clay pots of wolfsbane smoke to choke out her prey.",
+"look": "hot",
+"debuffed": "bent forward, hand on knee, coughing",
+"defeated": "fallen on her side beside cracked clay pots",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "monster",
+"idea": "A silver doe whose warm breath closes the wounds of the beasts around her.",
+"look": "beautiful",
+"debuffed": "trembling on thin legs, silver coat gone dull",
+"defeated": "lying folded in grass, neck laid down gently",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Witch",
+"who": "monster",
+"idea": "A blue-black raven that calls out one victim, and the whole pack turns on them.",
+"look": "eerie",
+"debuffed": "wings trailing, beak open, hopping crookedly",
+"defeated": "a scatter of blue-black feathers around one still wing",
+"from": "Dragon Quest XI: Stark raven"
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "woman",
+"idea": "A tall huntress with a giant horn bow who waits all day for one shot.",
+"look": "hot",
+"debuffed": "leaning on her bow, one hand shading her eyes",
+"defeated": "slumped against a stump, great bow across her lap",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "monster",
+"idea": "A snow leopard whose claws grow into long ice blades that freeze whatever they cut.",
+"look": "beautiful",
+"debuffed": "crouched low, ice blades cracked and dripping",
+"defeated": "stretched out in meltwater among broken ice claws",
+"from": "Dragon Quest XI: Snowbird"
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "monster",
+"idea": "A storm stag that gathers lightning between its antlers and looses it in one bolt.",
+"look": "cool",
+"debuffed": "antlers sagging to one side, sparks sputtering out",
+"defeated": "collapsed on scorched ground, antlers still smoking",
+"from": "Arknights: Vesperwing"
+},
+{
+"rank": "elite",
+"role": "Heavyweight",
+"who": "man",
+"idea": "A broad boar-man whose huge stone maul hits harder each time he misses.",
+"look": "hot",
+"debuffed": "propped on his maul handle, tusked head bowed",
+"defeated": "face down, both arms around his stone maul",
+"from": "Dragon Quest XI: Brownie"
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "monster",
+"idea": "A golden-horned ram that shields the herd and charges whoever last hurt one of them.",
+"look": "beautiful",
+"debuffed": "kneeling on its forelegs, golden horns dimmed",
+"defeated": "a heap of pale wool, golden horns on top",
+"from": "SMT V: Xiezhai"
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "monster",
+"idea": "A black panther that swallows lantern light and pounces once everything is dark.",
+"look": "eerie",
+"debuffed": "flickering at the edges, light leaking from its jaws",
+"defeated": "a panther-shaped shadow around one relit lantern",
+"from": "Dragon Quest XI: Gloomnivore"
+},
+{
+"rank": "elite",
+"role": "Thrower",
+"who": "monster",
+"idea": "A giant cave bear that rips boulders from the ground and hurls them at the squad.",
+"look": "scary",
+"debuffed": "clutching a boulder it can no longer lift",
+"defeated": "slumped forward over its last boulder",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "monster",
+"idea": "An ember fox that shakes its burning coat and showers the whole squad with sparks.",
+"look": "beautiful",
+"debuffed": "fur faded to grey, tail smouldering weakly",
+"defeated": "a soft pile of ash, one glowing tail tip",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Animal Master",
+"who": "woman",
+"idea": "The queen of the beastmasters, whose giant white wolf obeys her every small hand sign.",
+"look": "hot",
+"debuffed": "on one knee, signing hand shaking",
+"defeated": "lying still, a white wolf pelt cloak over her",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Guardian",
+"who": "man",
+"idea": "The bear-man king, who blocks the pass alone and grows stronger with every wound.",
+"look": "hot",
+"debuffed": "arms hanging heavy, shoulders heaving, crown crooked",
+"defeated": "seated against the rock, chin on his chest",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "monster",
+"idea": "The great winter wolf whose howl drops a blizzard on every enemy at once.",
+"look": "scary",
+"debuffed": "muzzle down, howl broken, frost falling from its mane",
+"defeated": "a long snowdrift shaped like a sleeping wolf",
+"from": "Arknights: Cadejo, Blackflow Genesis"
+},
+{
+"rank": "boss",
+"role": "Hexer",
+"who": "monster",
+"idea": "A huge white tiger whose living snake tail stares fighters into forgetting how to strike.",
+"look": "eerie",
+"debuffed": "staggering sideways, snake tail limp and dragging",
+"defeated": "rolled on its side, snake tail coiled asleep",
+"from": "SMT V: Wilder"
+},
+{
+"rank": "boss",
+"role": "Witch",
+"who": "monster",
+"idea": "An ancient black stag that lays a burning curse on anyone who harms its forest.",
+"look": "eerie",
+"debuffed": "neck bent, dead leaves dropping from its antlers",
+"defeated": "a mossy mound crowned with huge black antlers",
+"from": "SMT V: Unicorn"
+},
+{
+"rank": "boss",
+"role": "Heavyweight",
+"who": "monster",
+"idea": "A boar as big as a hill, with trees on its back, that flattens whole forts.",
+"look": "cool",
+"debuffed": "leaning to one side, trees on its back tilting",
+"defeated": "a still green hill with two great tusks",
+"from": ""
+}
+]

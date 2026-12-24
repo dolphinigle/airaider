@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "man",
+"idea": "A broad dwarf thrall who blocks every blow with the heavy stocks locking his wrists.",
+"look": "cool",
+"debuffed": "sags forward, the stocks dragging his arms down",
+"defeated": "slumped on his knees over the cracked stocks",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "woman",
+"idea": "A collared swordswoman whose leash glows whenever her distant master corrects her stance.",
+"look": "hot",
+"debuffed": "sways with lowered sword, her leash flickering",
+"defeated": "lying on her side, the leash gone dark",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "woman",
+"idea": "A blindfolded elf thrall with two short knives who strikes at the smallest sound.",
+"look": "hot",
+"debuffed": "turns her head about, one hand feeling ahead",
+"defeated": "face down, both knives just beyond her fingers",
+"from": "Dragon Quest XI: Blind Hatred"
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "man",
+"idea": "A harnessed crossbowman who never blinks and keeps shooting until someone breaks his trance.",
+"look": "eerie",
+"debuffed": "blinks hard, crossbow drooping towards the ground",
+"defeated": "on his back, eyes closed at last",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "woman",
+"idea": "A tall thrall in shoulder chains who hurls their weighted ends and yanks them back.",
+"look": "hot",
+"debuffed": "stoops with slack chains trailing at her feet",
+"defeated": "curled up in a ring of loose chain",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "man",
+"idea": "A handsome collared cupbearer who tosses goblets of sleeping wine that burst into mist.",
+"look": "hot",
+"debuffed": "yawns and stumbles, spilling wine down his arm",
+"defeated": "asleep among tipped goblets and a dented tray",
+"from": "Darkest Dungeon: Manservant"
+},
+{
+"rank": "normal",
+"role": "Sniper",
+"who": "woman",
+"idea": "A musket thrall in a leather corset who holds her breath until the shot lands.",
+"look": "cool",
+"debuffed": "leans on her musket, gasping for breath",
+"defeated": "slumped against her musket rest, head bowed",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "man",
+"idea": "A cuffed flute player whose tune keeps wounded thralls on their feet and fighting.",
+"look": "beautiful",
+"debuffed": "hunches over, flute shaking in his cuffed hands",
+"defeated": "a heap of silks with the flute on top",
+"from": "Arknights: Witch King's Orchestra Flautist"
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "man",
+"idea": "An orc thrall in a chain harness who swings the iron post he was tied to.",
+"look": "scary",
+"debuffed": "props himself on the post, knees buckling",
+"defeated": "flat on his back beneath the bent post",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "woman",
+"idea": "A veiled dancer in ankle cuffs whose bells make enemies slow to her rhythm.",
+"look": "beautiful",
+"debuffed": "misses her steps, arms out for balance",
+"defeated": "a fallen veil spread over her, bells silent",
+"from": "SMT V: Dakini"
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "woman",
+"idea": "A red-haired captive duellist whose cuff chains burn white-hot and lash like twin blades.",
+"look": "hot",
+"debuffed": "crouches low, her chains cooled to dull grey",
+"defeated": "sprawled between two smoking lines of chain",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "man",
+"idea": "A chained sorcerer whose single lightning bolt grows stronger with each chain that breaks.",
+"look": "cool",
+"debuffed": "hangs in his chains, sparks sputtering from his fingers",
+"defeated": "lying free at last among scattered broken links",
+"from": "Arknights: Caster Prisoner"
+},
+{
+"rank": "elite",
+"role": "Witch",
+"who": "woman",
+"idea": "A horned enchantress who ties red cords in knots, and each knot burns its victim.",
+"look": "hot",
+"debuffed": "tugs weakly at cords tangled around her wrists",
+"defeated": "a heap of red cord, her horned circlet on top",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "man",
+"idea": "A spellbound knight in a gilded collar who takes every wound meant for his mistress.",
+"look": "hot",
+"debuffed": "down on one knee, holding his sword upright",
+"defeated": "fallen forward over his shield, the collar split open",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Animal Master",
+"who": "woman",
+"idea": "A siren huntress who sends a hooded hawk to drop snares on her chosen captives.",
+"look": "beautiful",
+"debuffed": "holds her head, the hawk fluttering at her shoulder",
+"defeated": "lying still, the hawk's empty hood beside her",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "man",
+"idea": "A puppet-master in black gloves whose falling threads jerk every enemy off their feet at once.",
+"look": "eerie",
+"debuffed": "stands twisted, his own threads knotted around him",
+"defeated": "sprawled like a dropped puppet under slack threads",
+"from": "Dragon Quest XI: Magic marionette"
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "man",
+"idea": "A slim mesmerist who steps out of mirrors and collars his target from behind.",
+"look": "eerie",
+"debuffed": "wavers like a reflection, clutching his temples",
+"defeated": "mirror shards around him, an open collar in hand",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Guardian",
+"who": "woman",
+"idea": "A towering thrall lady behind a cage-door shield that locks shut around whoever strikes it.",
+"look": "scary",
+"debuffed": "leans on her shield, its door hanging open",
+"defeated": "a big barred shield lying over her still form",
+"from": "Dragon Quest XI: Iron maiden"
+},
+{
+"rank": "boss",
+"role": "Hexer",
+"who": "woman",
+"idea": "The siren queen whose song makes one mercenary at a time fight for her.",
+"look": "beautiful",
+"debuffed": "clutches her throat, her song a hoarse whisper",
+"defeated": "draped across her throne steps, crown rolled away",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Heavyweight",
+"who": "man",
+"idea": "The undefeated pit champion in a locked iron mask hits harder the more he is hurt.",
+"look": "scary",
+"debuffed": "staggers with heavy arms, breath rasping behind the mask",
+"defeated": "toppled full length, the iron mask finally unlocked",
+"from": "Darkest Dungeon: Swordsman"
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "woman",
+"idea": "A captive archmage floating in silver ropes whose dreams fall as storms on everyone.",
+"look": "eerie",
+"debuffed": "sinks almost to the ground, ropes drooping",
+"defeated": "sleeping peacefully on a bed of loosened silver rope",
+"from": "Dragon Quest XI: Hellbound horror"
+},
+{
+"rank": "boss",
+"role": "Witch",
+"who": "man",
+"idea": "The enchanter lord with a third eye whose gaze marks fighters to walk towards him.",
+"look": "hot",
+"debuffed": "covers his third eye, reeling backwards",
+"defeated": "crumpled in his long coat, all three eyes shut",
+"from": "SMT V: Gogmagog"
+},
+{
+"rank": "boss",
+"role": "Balanced Fighter",
+"who": "woman",
+"idea": "The leather-clad whip mistress who drags fighters from their line and finishes them with a sabre.",
+"look": "hot",
+"debuffed": "bent over, whip limp, glaring through loose hair",
+"defeated": "on her back, tangled in her own whip",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Support Mage",
+"who": "man",
+"idea": "The puppet king who shares every wound among the thralls leashed to his throne.",
+"look": "cool",
+"debuffed": "slouches sideways, pulling at leashes that no longer glow",
+"defeated": "an overturned throne, cut leashes and his fallen body",
+"from": "Dragon Quest XI: Hellbound heretic"
+}
+]

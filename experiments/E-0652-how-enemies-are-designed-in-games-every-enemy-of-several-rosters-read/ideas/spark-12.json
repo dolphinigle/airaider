@@ -1,0 +1,487 @@
+[
+{
+"n": 1,
+"idea": "A pink slime that swallowed a knight's shield and pushes it toward every blow.",
+"types": [
+"slimes"
+],
+"look": "cute",
+"dead": "a pink puddle around a dented shield",
+"from": "Dragon Quest XI: Snooty slime knight"
+},
+{
+"n": 3,
+"idea": "A towering bare-chested fanatic in a skull mask who hits harder with every wound.",
+"types": [
+"cultists"
+],
+"look": "hot, scary",
+"dead": "a cracked skull mask beside a still giant",
+"from": "Darkest Dungeon: Rapturous Cultist"
+},
+{
+"n": 4,
+"idea": "A treasure chest that waits to be opened, then grabs thieves with its long tongue.",
+"types": [
+"eldritch",
+"bandits"
+],
+"look": "scary",
+"dead": "a splintered chest spilling old coins",
+"from": "Dragon Quest XI: Colossal cannibox"
+},
+{
+"n": 5,
+"idea": "A many-headed demon that swings its own broken chains to drag fighters close.",
+"types": [
+"demons"
+],
+"look": "scary",
+"dead": "a heap of cooling chains and dark horns",
+"from": "SMT V: Primal"
+},
+{
+"n": 6,
+"idea": "An abandoned market cart whose ghostly hands pull passers-by in under the canvas.",
+"types": [
+"ghosts",
+"catfolk-bazaar"
+],
+"look": "eerie",
+"dead": "an empty cart with one wheel still turning",
+"from": "Arknights: Enemy 10191 pppgst 2"
+},
+{
+"n": 8,
+"idea": "A tall scaled priestess whose spear leaves wounds that sprout red flowers and drain strength.",
+"types": [
+"dragons",
+"plants"
+],
+"look": "beautiful",
+"dead": "a spear standing in a patch of red flowers",
+"from": "Arknights: Zümrütrüyası Priestess"
+},
+{
+"n": 9,
+"idea": "A hunched marsh bird whose shriek makes soldiers drop whatever they are holding.",
+"types": [
+"beasts",
+"spirits"
+],
+"look": "eerie",
+"dead": "a pile of long grey feathers, finally silent",
+"from": "Darkest Dungeon: The Shrieker"
+},
+{
+"n": 10,
+"idea": "A burned knight in spiked armour who rises again unless his embers are put out.",
+"types": [
+"skeletons",
+"ghosts"
+],
+"look": "scary",
+"dead": "blackened armour full of cold wet ash",
+"from": "Arknights: Kindling Revenant"
+},
+{
+"n": 11,
+"idea": "A lean hooded assassin who names her target aloud and ignores everyone else until he falls.",
+"types": [
+"catfolk-bazaar",
+"bandits"
+],
+"look": "hot, cool",
+"dead": "two daggers and an unfinished contract",
+"from": "Arknights: Sargonian Contract Assassin"
+},
+{
+"n": 12,
+"idea": "A gilded suit of clockwork armour that keeps fighting long after its wearer has fled.",
+"types": [
+"constructs"
+],
+"look": "cool",
+"dead": "gold plates and scattered cogs, still ticking",
+"from": "Arknights: Armor of the Empire"
+},
+{
+"n": 13,
+"idea": "A cracked boulder with glowing green veins that puts anyone resting near it to sleep.",
+"types": [
+"golems",
+"spirits"
+],
+"look": "eerie",
+"dead": "split grey stone with its green light fading",
+"from": "Darkest Dungeon: Sleeper's Dream"
+},
+{
+"n": 15,
+"idea": "A stone giant whose bright crystal heart heals it until someone breaks the chest plates.",
+"types": [
+"golems"
+],
+"look": "cool",
+"dead": "a hill of rubble around a dull crystal",
+"from": "Arknights: Lost Colossus"
+},
+{
+"n": 16,
+"idea": "A crowned skeleton preacher with two long blades whose sermon raises the freshly fallen.",
+"types": [
+"skeletons",
+"cultists"
+],
+"look": "scary",
+"dead": "a bent crown on a torn red robe",
+"from": "Darkest Dungeon: Evangelist"
+},
+{
+"n": 17,
+"idea": "A smug old kobold scholar who studies each spell cast at him and throws it back.",
+"types": [
+"dragons"
+],
+"look": "cool",
+"dead": "a cracked orb and scattered pages of notes",
+"from": "Dragon Quest XI: Professaurus"
+},
+{
+"n": 18,
+"idea": "A bronzed winged spearman who dives first and marks where the heavenly host will strike.",
+"types": [
+"celestials"
+],
+"look": "hot, cool",
+"dead": "a bent spear among drifting orange feathers",
+"from": "SMT V: Herald"
+},
+{
+"n": 19,
+"idea": "A spiked iron wheel with a grinning face that rolls straight through shield lines.",
+"types": [
+"devils",
+"constructs"
+],
+"look": "scary",
+"dead": "a toppled wheel, its grin gone slack",
+"from": "Hades: Nemean Chariot"
+},
+{
+"n": 23,
+"idea": "A smiling floating beauty whose endless hair creeps along the ground and binds ankles.",
+"types": [
+"spirits",
+"elven-woods"
+],
+"look": "hot, eerie",
+"dead": "a long coil of dark hair turning grey",
+"from": "SMT V: Leanan Sidhe"
+},
+{
+"n": 24,
+"idea": "The raised bones of an ancient dragon, breathing blue cold where it once breathed fire.",
+"types": [
+"skeletons",
+"dragons"
+],
+"look": "scary",
+"dead": "a frosted field of giant bones",
+"from": "Dragon Quest XI: Skelegon"
+},
+{
+"n": 25,
+"idea": "A faceless drowned priest whose staff lifts the tide wherever he walks, even far inland.",
+"types": [
+"mermen",
+"eldritch"
+],
+"look": "eerie",
+"dead": "a soaked empty robe in a salt pool",
+"from": "Arknights: Tidelinked Bishop"
+},
+{
+"n": 31,
+"idea": "A drifting bloom with one red eye that ties two fighters' souls to share pain.",
+"types": [
+"eldritch",
+"plants"
+],
+"look": "eerie",
+"dead": "limp tendrils around a closed red eye",
+"from": "Slay the Spire: Slay the Spire 2:Soul Nexus"
+},
+{
+"n": 34,
+"idea": "A golden altar whose pale hands reach up and snatch the blessings off your fighters.",
+"types": [
+"ghosts",
+"cultists"
+],
+"look": "eerie",
+"dead": "a cracked altar with pale dust on top",
+"from": "Arknights: Enemy 10220 kljbp 2"
+},
+{
+"n": 35,
+"idea": "A chained sorceress in red armour whose spells grow wilder as each chain is broken.",
+"types": [
+"ensorcelled-thralls",
+"slavers"
+],
+"look": "hot, scary",
+"dead": "snapped chains and a sleeping woman, free at last",
+"from": "Arknights: Deadly Caster Prisoner"
+},
+{
+"n": 36,
+"idea": "A smug little bulb sprite that heals its enemies slightly, then steals back twice as much.",
+"types": [
+"plants",
+"spirits"
+],
+"look": "cute",
+"dead": "a wilted bulb with crumpled petal wings",
+"from": "Dragon Quest XI: Sprite bulb"
+},
+{
+"n": 39,
+"idea": "A pale huntress in a wide black hat who kneels calmly before her clawed gloves strike.",
+"types": [
+"vampires",
+"inquisitors"
+],
+"look": "hot, eerie",
+"dead": "a wide black hat resting on ash",
+"from": "SMT V: Scathach"
+},
+{
+"n": 41,
+"idea": "A living shadow that hides beneath a fighter's feet and strikes whenever he does.",
+"types": [
+"ghosts",
+"demons"
+],
+"look": "eerie",
+"dead": "a dark stain that fades in daylight",
+"from": "Dragon Quest XI: Shadow"
+},
+{
+"n": 43,
+"idea": "A broad-shouldered orc gunner behind a many-barrelled volley gun that empties in one terrible blast.",
+"types": [
+"orc-horde",
+"greenskins"
+],
+"look": "hot, cool",
+"dead": "a smoking gun tipped over on its frame",
+"from": "Slay the Spire: Slay the Spire 2:Turret Operator"
+},
+{
+"n": 45,
+"idea": "An enchanted training dummy that copies the last sword stroke anyone used against it.",
+"types": [
+"constructs",
+"soldiers"
+],
+"look": "cute",
+"dead": "split planks, loose straw and old arrows",
+"from": "Slay the Spire: Slay the Spire 2:Battle Friend"
+},
+{
+"n": 49,
+"idea": "A maned spirit beast in a golden mask whose roar drives curses out into bystanders.",
+"types": [
+"spirits",
+"tribesmen"
+],
+"look": "beautiful",
+"dead": "a silent gold mask on dry grass",
+"from": "SMT V: Barong"
+},
+{
+"n": 50,
+"idea": "A graceful dead dancer in linen wraps whose slow moonlit dance forces others to follow.",
+"types": [
+"zombies",
+"ghosts"
+],
+"look": "hot, eerie",
+"dead": "loose linen ribbons around a silver charm",
+"from": "SMT V: Khonsu"
+},
+{
+"n": 56,
+"idea": "A golden coffin that opens a crack, grabs one fighter and locks him inside.",
+"types": [
+"zombies",
+"gargoyles"
+],
+"look": "scary",
+"dead": "an open gold coffin, empty and dark",
+"from": "SMT V: Mot"
+},
+{
+"n": 57,
+"idea": "A masked alchemist with powerful arms who sprays choking yellow smoke from a brass hose.",
+"types": [
+"eastern-empire",
+"soldiers"
+],
+"look": "hot, scary",
+"dead": "a leaking brass tank and a cracked mask",
+"from": "Arknights: Tumor"
+},
+{
+"n": 58,
+"idea": "A tall hollow growth whose purple heartbeat quickens each turn until something hatches from it.",
+"types": [
+"eldritch",
+"insects"
+],
+"look": "eerie",
+"dead": "a dry hollow husk, dark and silent",
+"from": "Darkest Dungeon: Gestating Heart"
+},
+{
+"n": 60,
+"idea": "A walking cluster of yellow mushrooms whose glowing spores turn friends against each other.",
+"types": [
+"plants"
+],
+"look": "beautiful",
+"dead": "flattened yellow caps under settling spores",
+"from": "Slay the Spire: Slay the Spire 2:Flyconid"
+},
+{
+"n": 63,
+"idea": "A sulky horned devil maid who tidies the battlefield by sweeping away dropped weapons and potions.",
+"types": [
+"devils",
+"ensorcelled-thralls"
+],
+"look": "hot, cool",
+"dead": "a scorched apron and a broken broom",
+"from": "Live A Hero: fg_villainMaidEarth_s01"
+},
+{
+"n": 66,
+"idea": "A scorpion-bodied arena champion who pins one opponent with his pincers and duels him alone.",
+"types": [
+"insects"
+],
+"look": "hot, scary",
+"dead": "a curled tail and a cracked champion's mask",
+"from": "Darkest Dungeon: Templar Gladiator"
+},
+{
+"n": 70,
+"idea": "A bearded skeleton miller whose ghostly scythe reaps years of life from entire ranks.",
+"types": [
+"skeletons",
+"ghosts"
+],
+"look": "eerie",
+"dead": "a wide straw hat on a heap of flour",
+"from": "Darkest Dungeon: Miller"
+},
+{
+"n": 71,
+"idea": "A horned shrine of blue candles that strengthens the cultists until every flame is snuffed.",
+"types": [
+"cultists",
+"demons"
+],
+"look": "eerie",
+"dead": "cold wax and thin smoke over fallen horns",
+"from": "Darkest Dungeon: Altar"
+},
+{
+"n": 72,
+"idea": "A pale deep-sea creature whose glowing blue fronds mark prey for everything in the water.",
+"types": [
+"mermen",
+"eldritch"
+],
+"look": "beautiful",
+"dead": "dim blue fronds spread on wet sand",
+"from": "Arknights: Nethersea Brandguider"
+},
+{
+"n": 74,
+"idea": "A grinning silver slime that shrugs off blades and flees with your gold inside it.",
+"types": [
+"slimes"
+],
+"look": "cute",
+"dead": "a hard silver puddle studded with coins",
+"from": "Dragon Quest XI: Liquid metal slime"
+},
+{
+"n": 76,
+"idea": "A crow-headed duelist in fine ruffles who steals a trinket with every elegant cut.",
+"types": [
+"devils",
+"bandits"
+],
+"look": "hot, cool",
+"dead": "a plumed hat full of stolen rings",
+"from": "SMT V: Halphas"
+},
+{
+"n": 78,
+"idea": "A floating pale crystal that hangs red orbs in the air, each bursting when passed.",
+"types": [
+"constructs",
+"eldritch"
+],
+"look": "beautiful",
+"dead": "pale shards and red glass on the ground",
+"from": "Hades: Spreader"
+},
+{
+"n": 84,
+"idea": "A horned shape of broken light seen only in snowfall, closer each time you look.",
+"types": [
+"spirits",
+"northern-jarldom"
+],
+"look": "eerie",
+"dead": "orange and purple splinters melting into snow",
+"from": "Arknights: Shadow in the Snow"
+},
+{
+"n": 86,
+"idea": "A golden war machine steered by a spiteful goblin sealed inside its glass head.",
+"types": [
+"constructs",
+"greenskins"
+],
+"look": "cool",
+"dead": "a slumped gold machine with a shattered dome",
+"from": "Slay the Spire: Slay the Spire 2:Mecha Knight"
+},
+{
+"n": 94,
+"idea": "A red-haired elf floating cross-legged whose flute lulls guards while her allies walk past them.",
+"types": [
+"elven-woods",
+"spirits"
+],
+"look": "hot, beautiful",
+"dead": "a golden flute lying in the moss",
+"from": "SMT V: Deity"
+},
+{
+"n": 100,
+"idea": "A furious red spirit drop that swells with every blow and bursts at its angriest.",
+"types": [
+"spirits",
+"slimes"
+],
+"look": "cute",
+"dead": "a small red splash, steaming and finally calm",
+"from": "SMT V: Ara Mitama"
+}
+]

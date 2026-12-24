@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "man",
+"idea": "A bull-horned demon smith who swings a glowing anvil on a short chain.",
+"look": "hot, scary",
+"debuffed": "bent over, leaning on the cooling anvil",
+"defeated": "face down beside his anvil, chain still in hand",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "woman",
+"idea": "A broad-shouldered horned demoness whose shield is a furnace door that burns whoever strikes it.",
+"look": "hot, cool",
+"debuffed": "on one knee behind the dimming furnace door",
+"defeated": "lying flat beneath her cold furnace door",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "woman",
+"idea": "A smiling succubus who steals a fighter's dagger and stabs him with it.",
+"look": "hot, beautiful",
+"debuffed": "swaying, wings drooping, one hand on her brow",
+"defeated": "curled on her side among scattered stolen daggers",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "man",
+"idea": "A bat-winged demon hunter who hovers above shield walls and never stops firing his crossbow.",
+"look": "hot, cool",
+"debuffed": "grounded, wings dragging, crossbow pointed at the dirt",
+"defeated": "sprawled on his back across his spread wings",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "monster",
+"idea": "A round-eyed little imp who throws hot coals and always aims for the wounded.",
+"look": "cute",
+"debuffed": "sitting down dizzily, ears flat, coals gone grey",
+"defeated": "a small ash pile topped with its coal bucket",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "woman",
+"idea": "A warlock brewer who sold her soul for a poison that no healer can cure.",
+"look": "hot, eerie",
+"debuffed": "coughing into her sleeve, clutching her bottle belt",
+"defeated": "slumped against her satchel in a green puddle",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "A lean horned soldier whose hellfire sword sets alight any blade that parries it.",
+"look": "hot, cool",
+"debuffed": "stooped, sword tip down, its flame flickering low",
+"defeated": "fallen on his side, smoke rising from his sword",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "man",
+"idea": "A handsome incubus whose soft voice makes fighters too drowsy to lift their weapons.",
+"look": "hot, beautiful",
+"debuffed": "hand at his throat, wings folded tight",
+"defeated": "lying as if asleep, wrapped in his wings",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Witch",
+"who": "woman",
+"idea": "A warlock woman who lights a black candle for each enemy, and they burn with it.",
+"look": "hot, eerie",
+"debuffed": "hunched around her last candle, shielding its flame",
+"defeated": "crumpled in her robe among snuffed black candles",
+"from": "Darkest Dungeon: Altar"
+},
+{
+"rank": "normal",
+"role": "Single Target Wizard",
+"who": "man",
+"idea": "A tattooed warlock who burns a page of his contract to throw one terrible bolt.",
+"look": "hot, cool",
+"debuffed": "kneeling, tattoos faded, gripping a crumpled page",
+"defeated": "flat on his back under drifting burnt pages",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "woman",
+"idea": "A flame-winged huntress who plucks her own burning feathers and shoots them from a greatbow.",
+"look": "hot, beautiful",
+"debuffed": "wings burned down to embers, leaning on her bow",
+"defeated": "her greatbow lying across a heap of glowing feathers",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "man",
+"idea": "A duelist made of living fire who burns hotter whenever steel touches him.",
+"look": "hot, cool",
+"debuffed": "dim and smoky, flames shrunk close to his chest",
+"defeated": "a man-shaped scorch mark with a rapier on it",
+"from": "SMT V: Saturnus"
+},
+{
+"rank": "elite",
+"role": "Support Mage",
+"who": "woman",
+"idea": "A horned countess who shields her servants with magic and takes their strength when they fall.",
+"look": "hot, beautiful",
+"debuffed": "stiffly upright, crushed fan hiding a pained face",
+"defeated": "collapsed in a wide pool of silk skirts",
+"from": "Arknights: Sarkaz Altar Nourisher"
+},
+{
+"rank": "elite",
+"role": "Animal Master",
+"who": "man",
+"idea": "A brawny demon jailer who unchains a hungry iron-jawed toad that swallows shields whole.",
+"look": "hot, scary",
+"debuffed": "slouching, held upright by the taut toad chain",
+"defeated": "slumped against his sleeping toad, keys spilled out",
+"from": "Dragon Quest XI: Bongo bango"
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "woman",
+"idea": "A ram-horned demon knight whose burning banner keeps every ally standing while she holds it.",
+"look": "hot, cool",
+"debuffed": "clinging to the banner pole with both hands",
+"defeated": "a heap of black armour under a scorched banner",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "monster",
+"idea": "A living shadow that hides beneath a fighter's feet and strikes whenever he does.",
+"look": "eerie",
+"debuffed": "thin and grey, fluttering at the edges",
+"defeated": "a pale stain with two fading yellow eyes",
+"from": "Dragon Quest XI: Shadow"
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "monster",
+"idea": "A floating stone demon head that breathes fire over the whole squad when its eyes open.",
+"look": "scary",
+"debuffed": "tilted, sinking low, eyes half shut",
+"defeated": "cracked in two halves, smoke leaking out",
+"from": "Arknights: Breakfast"
+},
+{
+"rank": "elite",
+"role": "Balanced Fighter",
+"who": "woman",
+"idea": "A four-armed swordswoman who parries with two blades while the other two attack.",
+"look": "hot, scary",
+"debuffed": "all four arms hanging, blades scraping the ground",
+"defeated": "kneeling lifeless between four swords stuck upright",
+"from": "SMT V: Marici"
+},
+{
+"rank": "boss",
+"role": "Guardian",
+"who": "man",
+"idea": "The demon king wears a crown that turns every wound he takes into thicker black armour.",
+"look": "hot, scary",
+"debuffed": "armour cracked, one hand steadying his crown",
+"defeated": "a mound of broken black plates, crown on top",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Hexer",
+"who": "woman",
+"idea": "The succubus queen chooses one fighter as her favourite, and his comrades cannot harm her.",
+"look": "hot, beautiful",
+"debuffed": "wings wrapped around herself, glaring over one shoulder",
+"defeated": "stretched gracefully on her torn wings, tiara fallen",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Heavyweight",
+"who": "man",
+"idea": "The giant champion of the demon arena hits harder each time his allies cheer.",
+"look": "hot, cool",
+"debuffed": "hands on knees, gold helm hanging low",
+"defeated": "toppled full length, gold helm rolled away",
+"from": "Dragon Quest XI: Jerkules"
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "woman",
+"idea": "A sleeping horned princess floats above the fight while her nightmares attack everyone below.",
+"look": "hot, eerie",
+"debuffed": "tossing in the air, drifting close to the floor",
+"defeated": "lying still on her long hair, eyes finally open",
+"from": "SMT V: Ishtar"
+},
+{
+"rank": "boss",
+"role": "Single Target Wizard",
+"who": "man",
+"idea": "The first warlock owns a hundred souls and spends them all in single black lightning bolts.",
+"look": "hot, eerie",
+"debuffed": "doubled over as pale lights leak from his coat",
+"defeated": "an empty long coat with a cracked soul lantern",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Thrower",
+"who": "monster",
+"idea": "A colossal horned beast that hurls its red-hot armour plates and grows faster without them.",
+"look": "scary",
+"debuffed": "legs splayed, loose plates rattling, head low",
+"defeated": "a hill of cooling plates with two huge horns",
+"from": "Arknights: Mon2tr"
+}
+]

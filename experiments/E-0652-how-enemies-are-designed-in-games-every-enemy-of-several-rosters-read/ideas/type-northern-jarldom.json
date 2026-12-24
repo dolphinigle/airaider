@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "man",
+"idea": "A broad huscarl who hooks shields down with his bearded axe and never steps back.",
+"look": "hot",
+"debuffed": "leaning on his shield rim, head low",
+"defeated": "fallen on his back beneath his round shield",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "woman",
+"idea": "A tall shieldmaiden who strikes harder for every ally still standing beside her.",
+"look": "hot",
+"debuffed": "swaying, axe lowered, shield held too wide",
+"defeated": "lying on her side, braid across her shield",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "woman",
+"idea": "A lean sea-raider with two seaxes who vaults shield walls and cuts from behind.",
+"look": "hot, cool",
+"debuffed": "crouched on one knee, one blade propping her",
+"defeated": "face down, two seaxes crossed beside her",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "man",
+"idea": "A grinning deckhand who catches spears in flight and throws them straight back.",
+"look": "hot, cool",
+"debuffed": "stooped over, using a spear as a crutch",
+"defeated": "sprawled among a scatter of throwing spears",
+"from": "Darkest Dungeon: Bone Defender"
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "woman",
+"idea": "A longship archer who looses arrows to a rowing beat that keeps getting faster.",
+"look": "hot",
+"debuffed": "bow drooping, blinking hard, feet out of step",
+"defeated": "slumped against her spilled quiver, bow unstrung",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "man",
+"idea": "A handsome young skald whose marching song closes the warband's wounds while he sings.",
+"look": "hot, beautiful",
+"debuffed": "clutching his throat, lyre hanging from its strap",
+"defeated": "curled on his side around a broken lyre",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "woman",
+"idea": "A pale seeress whose rattling bone staff slows every heartbeat that falls in with it.",
+"look": "hot, eerie",
+"debuffed": "clinging to her staff, eyes half shut",
+"defeated": "a heap of grey shawls, bone staff on top",
+"from": "Arknights: Fallen Snowpriest"
+},
+{
+"rank": "normal",
+"role": "Animal Master",
+"who": "man",
+"idea": "A scarred beast-warden whose wolverine grows wilder each time either of them is hurt.",
+"look": "hot, scary",
+"debuffed": "hunched, gripping a slack leash with both hands",
+"defeated": "flat on his back, empty leash in hand",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "woman",
+"idea": "A bold hall brewer who hurls drinking horns of mead that burst into blue fire.",
+"look": "hot",
+"debuffed": "coughing into her sleeve, horns clinking loose",
+"defeated": "slumped over her cracked, leaking mead cask",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "man",
+"idea": "A huge huscarl whose Dane axe swings slowly but splits any raised shield in two.",
+"look": "hot, scary",
+"debuffed": "bent double, axe head resting on the ground",
+"defeated": "a mail-clad heap, long axe laid on top",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "woman",
+"idea": "A cold-eyed seal hunter whose whalebone crossbow never misses anyone who stands still.",
+"look": "hot, cool",
+"debuffed": "kneeling, crossbow wavering, hood fallen over her eyes",
+"defeated": "lying in white furs, crossbow under one arm",
+"from": "Arknights: Icefield Hunter Leader"
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "man",
+"idea": "A bare-armed swordsman whose ice blade shatters on each hit and regrows longer.",
+"look": "hot, cool",
+"debuffed": "shivering, holding a dripping, half-melted blade",
+"defeated": "on his knees, slumped over a bare hilt",
+"from": "Dragon Quest XI: Krystalinda"
+},
+{
+"rank": "elite",
+"role": "Witch",
+"who": "woman",
+"idea": "A smiling rune-carver who cuts your name in bone, then burns it piece by piece.",
+"look": "hot, eerie",
+"debuffed": "dropping bone chips, one hand pressed to her brow",
+"defeated": "fallen among charred bone tags and a small knife",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "man",
+"idea": "A bare-chested war drummer whose every seventh beat brings hail down on the whole field.",
+"look": "hot, scary",
+"debuffed": "sagging over his drum, sticks missing the beat",
+"defeated": "a split war drum with two sticks on top",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "woman",
+"idea": "A golden-haired banner-bearer who takes every wound meant for warriors near her standard.",
+"look": "hot, beautiful",
+"debuffed": "hanging from her banner pole, knees buckling",
+"defeated": "lying still, covered by her torn banner",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "man",
+"idea": "A silver-bearded rune-caller who sends one great lightning bolt at whoever wears most metal.",
+"look": "hot, cool",
+"debuffed": "staggering, small sparks sputtering from his stave",
+"defeated": "stretched out beside a smoking, split stave",
+"from": "SMT V: Thor"
+},
+{
+"rank": "elite",
+"role": "Animal Master",
+"who": "woman",
+"idea": "A black-cloaked raven-keeper whose birds snatch away weapons and drop them at her feet.",
+"look": "hot, eerie",
+"debuffed": "arms wrapped around herself, ravens circling in confusion",
+"defeated": "a feathered cloak spread flat, one raven perched there",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "man",
+"idea": "A red-bearded boarder who drags fighters out of line with a hook and rope.",
+"look": "hot",
+"debuffed": "stumbling, tangled in his own slack rope",
+"defeated": "face down in coils of rope, hook beside him",
+"from": "SMT V: Rakshasa"
+},
+{
+"rank": "boss",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "The Jarl himself, who learns each attack used on him and answers with the same.",
+"look": "hot, cool",
+"debuffed": "one hand on his knee, still glaring upward",
+"defeated": "seated against his shield, iron circlet in his lap",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Guardian",
+"who": "woman",
+"idea": "The shield wall's captain, guarded by floating shields of every warrior she has outlived.",
+"look": "hot, eerie",
+"debuffed": "head bowed, her shields drifting low and crooked",
+"defeated": "lying in a ring of fallen round shields",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Thrower",
+"who": "man",
+"idea": "The Jarl's giant champion, who tears up carved hall pillars and throws them at groups.",
+"look": "hot, scary",
+"debuffed": "swaying, hugging a pillar to stay upright",
+"defeated": "sprawled full length across a broken carved pillar",
+"from": "Arknights: Uproot Mountain"
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "woman",
+"idea": "The high seeress, who foretells aloud where her blizzard will strike and is never wrong.",
+"look": "hot, beautiful",
+"debuffed": "covering her eyes, thin snow circling her unevenly",
+"defeated": "lying under fresh snow, silver veil beside her",
+"from": "SMT V: Jack Frost"
+},
+{
+"rank": "boss",
+"role": "Heavyweight",
+"who": "woman",
+"idea": "The raider fleet's queen, who swings a ship's anchor on its chain like a flail.",
+"look": "hot, scary",
+"debuffed": "dragging her anchor behind her, shoulders sagging",
+"defeated": "slumped against her anchor, chain pooled around her",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Paladin",
+"who": "man",
+"idea": "The oldest huscarl, whose glowing rune-mail heats with every blow and rallies the hall-guard.",
+"look": "hot, cool",
+"debuffed": "down on one knee, his runes flickering dimly",
+"defeated": "a pile of dark mail, crested helmet on top",
+"from": "Arknights: Sverdsmeltr, Guardian Ember of the King"
+}
+]

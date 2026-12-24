@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "man",
+"idea": "A broad palace guardsman whose tall lacquered shield covers the spearman standing beside him.",
+"look": "hot",
+"debuffed": "leaning hard on his shield, head bowed",
+"defeated": "lying flat beneath his own tall shield",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "woman",
+"idea": "A proud palace spearwoman whose very long spear strikes from behind her comrades' shields.",
+"look": "hot",
+"debuffed": "propped on her spear, knees trembling",
+"defeated": "fallen on her side, long spear across her",
+"from": "Dragon Quest XI: Bamboozler"
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "woman",
+"idea": "A sharp-eyed wall guard who empties her repeating crossbow without ever pausing to aim.",
+"look": "hot",
+"debuffed": "crossbow hanging low, blinking to clear her eyes",
+"defeated": "slumped against her emptied bolt case",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "man",
+"idea": "A grinning bare-armed firepot soldier who lights each fuse from the last one's flame.",
+"look": "hot",
+"debuffed": "swaying, one unlit firepot hugged to his chest",
+"defeated": "sprawled among rolling clay pots, fuses out",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "woman",
+"idea": "A calm court physician who throws poisoned needles and sells the cure mid-battle.",
+"look": "beautiful",
+"debuffed": "one hand on her brow, checking her pulse",
+"defeated": "curled beside an open case of scattered needles",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "man",
+"idea": "A lean masked spy dressed as a palace servant, with thin knives in his sleeves.",
+"look": "hot",
+"debuffed": "crouched low, mask crooked, one sleeve torn",
+"defeated": "face down, thin knives fanned from both sleeves",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "woman",
+"idea": "A young court scholar whose brush paints heavy ink chains around her enemies' feet.",
+"look": "beautiful",
+"debuffed": "brush dripping, shoulders sagging, ink on her cheek",
+"defeated": "a silk robe pooled in ink, brush on top",
+"from": "Arknights: Raise Tide"
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "man",
+"idea": "A handsome lantern bearer whose warm light wraps nearby guards in a protective glow.",
+"look": "hot",
+"debuffed": "kneeling, shielding his flickering lantern with one hand",
+"defeated": "on his back beside a dark paper lantern",
+"from": "SMT V: Kishin"
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "man",
+"idea": "A huge academy fighter who swings an iron-bound temple beam as his staff.",
+"look": "hot",
+"debuffed": "bent double, dragging the beam behind him",
+"defeated": "toppled like a tree, arms around his beam",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Single Target Wizard",
+"who": "woman",
+"idea": "A haughty mirror mage who gathers daylight in bronze and releases it as one beam.",
+"look": "beautiful",
+"debuffed": "squinting, her clouded mirror held at arm's length",
+"defeated": "seated against rubble, cracked mirror in her lap",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "woman",
+"idea": "A wide-hatted assassin whose long musket never fires twice from the same rooftop.",
+"look": "cool",
+"debuffed": "sitting back on her heels, hat over eyes",
+"defeated": "a wide hat resting on a long musket",
+"from": "Arknights: Ye Wuqing, Rooftop Runner"
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "man",
+"idea": "A cold palace officer whose halberd leaves walls of ice wherever its blade passes.",
+"look": "hot",
+"debuffed": "shivering, frost creeping up his own armour",
+"defeated": "kneeling still, frozen to his planted halberd",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Witch",
+"who": "woman",
+"idea": "A veiled court sorceress whose red cord makes two enemies share every wound.",
+"look": "eerie",
+"debuffed": "tangled in her own slack red cord",
+"defeated": "lying under her veil, red cord unwound",
+"from": "SMT V: Clotho"
+},
+{
+"rank": "elite",
+"role": "Animal Master",
+"who": "man",
+"idea": "The palace crane keeper, whose tall white cranes dance around enemies and stab with steel-tipped beaks.",
+"look": "beautiful",
+"debuffed": "steadying himself on a worried crane's neck",
+"defeated": "lying in white feathers, his silver whistle nearby",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "woman",
+"idea": "A storm scholar whose great folding fan brings hail down on the whole battlefield.",
+"look": "beautiful",
+"debuffed": "hair windblown, hiding a cough behind her fan",
+"defeated": "fallen among melting hail, fan spread open",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "man",
+"idea": "A scarred veteran standard-bearer whose guards cannot be frightened while his banner stands.",
+"look": "hot",
+"debuffed": "gripping the banner pole with both hands",
+"defeated": "covered by his fallen banner, one gauntlet showing",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "woman",
+"idea": "A barefoot academy prodigy whose quick finger strikes make sword arms go numb.",
+"look": "hot",
+"debuffed": "guard dropped, shaking feeling back into her hands",
+"defeated": "stretched out flat, hand wraps trailing loose",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Alchemist",
+"who": "man",
+"idea": "A disgraced imperial alchemist who throws caged lightning in glass globes and notes the results.",
+"look": "cool",
+"debuffed": "hair on end, sparks jumping between his fingers",
+"defeated": "slumped over his notebook amid dull glass globes",
+"from": "Arknights: Wanted Researcher"
+},
+{
+"rank": "boss",
+"role": "Hexer",
+"who": "woman",
+"idea": "The Empress herself, whose spoken commands force even hardened mercenaries to their knees.",
+"look": "beautiful",
+"debuffed": "upright by will alone, one hand at her throat",
+"defeated": "collapsed on her golden train, crown rolled away",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Guardian",
+"who": "man",
+"idea": "The Lord Marshal of the Guard, who holds the palace gate alone with twin shields.",
+"look": "hot",
+"debuffed": "shields lowered, breathing hard, still blocking the way",
+"defeated": "sitting dead still between two planted shields",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Single Target Wizard",
+"who": "man",
+"idea": "The silver-haired Court Archmage, who catches a spell in his sleeve and returns it doubled.",
+"look": "cool",
+"debuffed": "sleeves smoking, his smile gone thin",
+"defeated": "an empty long robe, sleeves still faintly glowing",
+"from": "Darkest Dungeon: Perfect Reflection"
+},
+{
+"rank": "boss",
+"role": "Thrower",
+"who": "woman",
+"idea": "The Mistress of Rockets, who hurls blazing rocket-spears that burst into smaller rockets.",
+"look": "hot",
+"debuffed": "soot-streaked, stamping out sparks on her coat",
+"defeated": "sprawled beneath a last fizzling rocket-spear",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Witch",
+"who": "man",
+"idea": "The masked Spymaster, who writes a name in his black book and curses its owner.",
+"look": "scary",
+"debuffed": "clutching his book shut, mask cracked down one side",
+"defeated": "a black cloak heap with an open book on top",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Balanced Fighter",
+"who": "woman",
+"idea": "The undefeated Grandmistress of the academy, who learns any fighting style after seeing it once.",
+"look": "hot",
+"debuffed": "stance wavering, wiping her lip with her thumb",
+"defeated": "lying peacefully, broken staff at her side",
+"from": ""
+}
+]

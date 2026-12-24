@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "woman",
+"idea": "A broad-shouldered shieldwoman who locks shields with her neighbours and will not be pushed back.",
+"look": "hot",
+"debuffed": "leans on her shield rim, knees shaking",
+"defeated": "lying flat beneath her own tall shield",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "man",
+"idea": "A lean crossbowman who keeps two crossbows loaded and never stops shooting.",
+"look": "hot",
+"debuffed": "fumbles a bolt, both crossbows pointing down",
+"defeated": "slumped sideways over two empty crossbows",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "A seasoned spearman who strikes back whenever someone attacks the soldier beside him.",
+"look": "hot",
+"debuffed": "props himself on his spear, head hanging",
+"defeated": "face down, spear lying straight beside him",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "woman",
+"idea": "A grinning dwarf grenadier whose powder pots bounce over the front line before they burst.",
+"look": "hot",
+"debuffed": "sways and blinks, hugging one unlit pot",
+"defeated": "on her back among rolling, unlit powder pots",
+"from": "Arknights: Impetuous Grenadier"
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "man",
+"idea": "A broad army chaplain who rings a hand bell to close his soldiers' wounds.",
+"look": "hot",
+"debuffed": "down on one knee, muffling the bell",
+"defeated": "a heap of robes with the bell on top",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "woman",
+"idea": "A catfolk skirmisher who slips out between the shields, stabs twice and slips back.",
+"look": "hot",
+"debuffed": "crouches low, ears flat, daggers drooping",
+"defeated": "curled on her side, two daggers dropped nearby",
+"from": "SMT V: Hanuman"
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "man",
+"idea": "A huge ogre sapper whose siege hammer breaks shields before it breaks lines.",
+"look": "hot",
+"debuffed": "bent double, dragging the hammer behind him",
+"defeated": "sprawled wide, the hammer standing on its head",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "woman",
+"idea": "A cool-headed field surgeon who throws sleeping draughts at enemies and strong tonics to friends.",
+"look": "hot",
+"debuffed": "yawns and staggers, clutching her satchel strap",
+"defeated": "asleep against her open satchel, bottles scattered",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "man",
+"idea": "A tall war drummer whose slow beat makes enemy legs heavy and late.",
+"look": "hot",
+"debuffed": "slouches over his drum, sticks hanging loose",
+"defeated": "a split drum with crossed sticks on top",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Animal Master",
+"who": "woman",
+"idea": "A company falconer whose trained hawk dives out of the sun at enemy eyes.",
+"look": "hot",
+"debuffed": "shields her eyes, hawk huddled on her glove",
+"defeated": "fallen on her cloak, the hawk standing guard",
+"from": "SMT V: Horus"
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "woman",
+"idea": "An elven markswoman whose long musket always picks out the most wounded fighter.",
+"look": "hot",
+"debuffed": "squints and sways, musket barrel wandering",
+"defeated": "slumped over her musket, its barrel still smoking",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "woman",
+"idea": "A tall knight whose sword burns hotter each turn she stands her ground.",
+"look": "hot",
+"debuffed": "stooped, her blade faded to dull red",
+"defeated": "kneeling still, her cold black sword planted ahead",
+"from": "Arknights: Dublinn Heavy Defender Leader"
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "man",
+"idea": "A shining knight who takes the blows meant for any soldier near his banner.",
+"look": "hot",
+"debuffed": "clings to the banner pole, helmet askew",
+"defeated": "lying under his fallen banner like a blanket",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "man",
+"idea": "A battle mage who plants an iron pike and calls lightning down on heavy armour.",
+"look": "hot",
+"debuffed": "twitches with small sparks, gripping the pike",
+"defeated": "a scorched coat beneath an upright iron pike",
+"from": "Slay the Spire: Slay the Spire 2:Globe Head"
+},
+{
+"rank": "elite",
+"role": "Witch",
+"who": "man",
+"idea": "A stern provost who writes names in a black book, and the named ones burn.",
+"look": "hot, scary",
+"debuffed": "rubs his brow, pages slipping from the book",
+"defeated": "on his back, the black book closed on his chest",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "woman",
+"idea": "A lightly armoured duellist knight who dodges the first blow each turn and answers it.",
+"look": "hot, cool",
+"debuffed": "off balance, rapier tip trailing in the dirt",
+"defeated": "stretched out gracefully, rapier just beyond her fingers",
+"from": "SMT V: Dis"
+},
+{
+"rank": "elite",
+"role": "Thrower",
+"who": "woman",
+"idea": "A horned javelin captain who hooks runaways with a chained spear and drags them back.",
+"look": "hot, scary",
+"debuffed": "tangled in her own chain, breathing hard",
+"defeated": "a coil of chain around her still form",
+"from": "SMT V: Femme"
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "monster",
+"idea": "A crewless ballista on four wooden legs that stalks its target before shooting.",
+"look": "eerie",
+"debuffed": "legs splayed, bowstring slack, creaking softly",
+"defeated": "broken beams and a snapped bowstring",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "woman",
+"idea": "The company's master gunner, whose enchanted mortar shells split in the air and hit everyone.",
+"look": "hot, cool",
+"debuffed": "coughs in smoke, leaning on her mortar",
+"defeated": "slumped against a cracked mortar, hat over her eyes",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Heavyweight",
+"who": "monster",
+"idea": "A huge ram-tower on wheels that opens its gate to let fresh soldiers out.",
+"look": "scary",
+"debuffed": "tilts on a jammed wheel, gate hanging half open",
+"defeated": "a timber heap with the iron ram head on top",
+"from": "Arknights: Wooden Burdenbeast of Ilion"
+},
+{
+"rank": "boss",
+"role": "Guardian",
+"who": "man",
+"idea": "An undefeated knight champion whose mirror-bright shield throws spells back at their casters.",
+"look": "hot, beautiful",
+"debuffed": "hunched behind a fogged and dull shield",
+"defeated": "fallen beside his shield, its mirror cracked across",
+"from": "Hades: Greatshield"
+},
+{
+"rank": "boss",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "The company's general, who changes formation each turn and fights differently in every one.",
+"look": "hot, cool",
+"debuffed": "one hand on his temple, sabre lowered",
+"defeated": "seated against a broken standard, sabre across his lap",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Paladin",
+"who": "woman",
+"idea": "A golden-haired marshal whose speeches make beaten soldiers stand up and fight once more.",
+"look": "hot, beautiful",
+"debuffed": "hoarse, hand at her throat, mace hanging low",
+"defeated": "lying in her spread cape, mace at her side",
+"from": "Arknights: Rebellion Instigator"
+},
+{
+"rank": "boss",
+"role": "Hexer",
+"who": "man",
+"idea": "A silver-haired paymaster whose cursed coins make one mercenary fight for him each turn.",
+"look": "hot, eerie",
+"debuffed": "stoops unsteadily, coins dripping through his fingers",
+"defeated": "a fine coat under a spilled chest of coins",
+"from": ""
+}
+]

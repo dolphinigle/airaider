@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "man",
+"idea": "A broad-shouldered pavise-bearer plants his tall shield and covers every archer behind him.",
+"look": "hot, cool",
+"debuffed": "leaning his whole weight on the tilting shield",
+"defeated": "flat on his back beneath his own pavise",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "woman",
+"idea": "A tall longbowwoman looses three arrows before the first one lands.",
+"look": "hot, cool",
+"debuffed": "bow lowered, fumbling at her quiver",
+"defeated": "curled on her side among spilled arrows",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "A scarred halberdier hooks shields aside so the next man can strike.",
+"look": "hot, scary",
+"debuffed": "propped on his halberd, knees bending",
+"defeated": "face down, one hand still on the halberd",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "woman",
+"idea": "A royal huntswoman throws weighted nets that pin the quickest fighter in place.",
+"look": "hot, cool",
+"debuffed": "swaying, net dragging loose from one hand",
+"defeated": "sprawled and tangled in her own net",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "man",
+"idea": "A young court alchemist lobs glass flasks of sleeping smoke into tight groups.",
+"look": "hot, eerie",
+"debuffed": "yawning behind his sleeve, eyes half shut",
+"defeated": "asleep on his satchel in thinning blue smoke",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "woman",
+"idea": "A court duellist in a silk half-cape strikes first whenever someone misses her.",
+"look": "hot, beautiful",
+"debuffed": "rapier point trailing, free hand on her brow",
+"defeated": "a silk half-cape spread over her still form",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Animal Master",
+"who": "man",
+"idea": "A royal falconer sends his white falcon at the eyes of enemy marksmen.",
+"look": "hot, cool",
+"debuffed": "gloved arm sagging, falcon flapping for balance",
+"defeated": "slumped forward, the falcon perched on his shoulder",
+"from": "Hades: Prometheus"
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "woman",
+"idea": "A velvet-robed magister rings a silver bell that wraps wounded soldiers in light.",
+"look": "hot, beautiful",
+"debuffed": "hunched, holding the silent bell to her chest",
+"defeated": "a heap of velvet with the bell on top",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "man",
+"idea": "A bare-armed man-at-arms swings a gate-breaking maul that knocks fighters out of line.",
+"look": "hot, scary",
+"debuffed": "bent double, maul head resting on the ground",
+"defeated": "seated against his upright maul, chin on chest",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Witch",
+"who": "woman",
+"idea": "A veiled court poisoner marks one fighter with perfume that makes every wound burn.",
+"look": "hot, eerie",
+"debuffed": "coughing into her veil, one arm outstretched",
+"defeated": "lying under her veil beside a cracked perfume bottle",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "woman",
+"idea": "A patient crossbow captain spends two turns aiming one bolt that pierces any shield.",
+"look": "hot, cool",
+"debuffed": "kneeling, blinking hard, crossbow aimed too low",
+"defeated": "slumped over her great crossbow, string snapped",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Hexer",
+"who": "man",
+"idea": "A smiling envoy reads out the King's terms, and each clause weakens the listeners.",
+"look": "hot, eerie",
+"debuffed": "smile gone, squinting at a shaking scroll",
+"defeated": "stretched out beneath his long unrolled scroll",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "man",
+"idea": "A fur-cloaked magister catches one spell and returns it as a single heavier bolt.",
+"look": "hot, scary",
+"debuffed": "clutching his wrist as sparks leak between fingers",
+"defeated": "a smoking fur cloak over his fallen body",
+"from": "Darkest Dungeon: Perfect Reflection"
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "woman",
+"idea": "A court spellblade's frost sword grows longer with every spell cast near her.",
+"look": "hot, beautiful",
+"debuffed": "shivering, her ice blade dripping and short",
+"defeated": "on her side in a pool of meltwater",
+"from": "Arknights: Sarkaz Caster Leader"
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "man",
+"idea": "A knight banner-bearer whose line cannot be driven back while his banner stands.",
+"look": "hot, cool",
+"debuffed": "on one knee, both hands gripping the pole",
+"defeated": "covered by the King's fallen banner, pole broken",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Animal Master",
+"who": "woman",
+"idea": "A huntress walks beside an armoured aurochs that charges wherever her horn points.",
+"look": "hot, scary",
+"debuffed": "leaning on the aurochs, its head hanging low",
+"defeated": "resting against the fallen aurochs, horn in her lap",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "man",
+"idea": "A handsome spy wears the mercenaries' colours and strikes from inside their own line.",
+"look": "hot, eerie",
+"debuffed": "stolen coat slipping, glancing round for a way out",
+"defeated": "face up, royal badge showing under the stolen coat",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Heavyweight",
+"who": "woman",
+"idea": "A tourney champion with a poleaxe hits harder each time the same foe survives her.",
+"look": "hot, scary",
+"debuffed": "helm askew, dragging the poleaxe behind her",
+"defeated": "a heap of plate with her plumed helm on top",
+"from": "Arknights: Champion of Lost Agonies"
+},
+{
+"rank": "boss",
+"role": "Guardian",
+"who": "man",
+"idea": "The King himself fights in gilded plate, and his guards take every blow for him.",
+"look": "hot, cool",
+"debuffed": "crown crooked, one hand braced on his shield",
+"defeated": "fallen on his cloak, the crown lying beside him",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "woman",
+"idea": "The King's high astrologer calls down falling stars on places she marked a turn earlier.",
+"look": "hot, beautiful",
+"debuffed": "head bowed, star lights flickering out around her",
+"defeated": "lying in a shallow crater beside her bent astrolabe",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "The Lord Marshal claims ground with planted pennons and punishes anyone who stands on it.",
+"look": "hot, scary",
+"debuffed": "holding himself up by a planted pennon",
+"defeated": "prone among a ring of toppled pennons",
+"from": "Arknights: De León, El Conquistador"
+},
+{
+"rank": "boss",
+"role": "Hexer",
+"who": "woman",
+"idea": "The Queen names one fighter her champion, and he must face her alone.",
+"look": "hot, beautiful",
+"debuffed": "standing stiffly, fingers pressed to her temple",
+"defeated": "sunk down in her wide skirts, sceptre dropped",
+"from": "Darkest Dungeon: Courtesan"
+},
+{
+"rank": "boss",
+"role": "Alchemist",
+"who": "man",
+"idea": "The royal alchemist tends a great copper still whose poison grows stronger every turn.",
+"look": "hot, eerie",
+"debuffed": "green-faced, holding the still's pipe for support",
+"defeated": "slumped against the burst still, goggles pushed up",
+"from": "Darkest Dungeon: Cauldron"
+},
+{
+"rank": "boss",
+"role": "Shooter",
+"who": "woman",
+"idea": "The King's Huntmistress shoots one marked arrow, and her leopards chase whoever it hits.",
+"look": "hot, scary",
+"debuffed": "crouched low, steadied by a leopard at each side",
+"defeated": "laid out still, two leopards lying quietly beside her",
+"from": ""
+}
+]

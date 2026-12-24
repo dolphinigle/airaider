@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "monster",
+"idea": "A drowned bog corpse plants a coffin lid in the mud and will not budge.",
+"look": "eerie",
+"debuffed": "sags against the lid, knees sinking in mud",
+"defeated": "face down beneath its own mossy coffin lid",
+"from": "Darkest Dungeon: Pelagic Guardian"
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "monster",
+"idea": "A risen plague-town watchman still walks his round and strikes anyone out after dark.",
+"look": "scary",
+"debuffed": "turns in small circles, halberd dragging behind",
+"defeated": "slumped against a wall as if asleep on duty",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "monster",
+"idea": "A lean grey ghoul sprints on all fours and always claws the most wounded fighter.",
+"look": "scary",
+"debuffed": "crouches low, panting, claws scraping the ground",
+"defeated": "curled on its side, long claws folded in",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "monster",
+"idea": "A plague bloat throws its own loose iron hoops, which pin arms to sides.",
+"look": "cool",
+"debuffed": "wobbles, holding its last hoops up with both hands",
+"defeated": "a wide still mound ringed by scattered hoops",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "monster",
+"idea": "A dead militiaman, his hands grown into his crossbow by fungus, never stops shooting.",
+"look": "eerie",
+"debuffed": "head lolling, crossbow clicking without a bolt",
+"defeated": "fallen backward, crossbow still pointing at the sky",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "monster",
+"idea": "A shrouded corpse covered in pale puffballs bursts them to fill the air with sleep.",
+"look": "eerie",
+"debuffed": "sways drowsily, its puffballs shrunken and grey",
+"defeated": "an empty shroud sprouting a ring of mushrooms",
+"from": "Slay the Spire: Fungi Beast"
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "monster",
+"idea": "A dead plague crier tolls a cracked handbell that makes living legs heavy and slow.",
+"look": "eerie",
+"debuffed": "clutches the bell silent against its chest",
+"defeated": "a heap of grave-clothes with the cracked bell on top",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "monster",
+"idea": "A knee-high walking shelf fungus patches up torn corpses and spitefully trips the living.",
+"look": "cute",
+"debuffed": "cap drooping over its eyes, stubby legs crossed",
+"defeated": "tipped upside down, little legs in the air",
+"from": "Slay the Spire: Fungi Beast"
+},
+{
+"rank": "normal",
+"role": "Heavyweight",
+"who": "monster",
+"idea": "A hulking dead gravedigger swings a headstone on a chain in slow, crushing circles.",
+"look": "scary",
+"debuffed": "bent double, headstone resting on the ground",
+"defeated": "flat on its back, headstone standing at its head",
+"from": "Darkest Dungeon: Docker"
+},
+{
+"rank": "normal",
+"role": "Witch",
+"who": "monster",
+"idea": "A huge grave moth dusts one victim with glowing mould that every ghoul can smell.",
+"look": "beautiful",
+"debuffed": "flutters just above the ground, wings half shut",
+"defeated": "two folded wings in a patch of glowing dust",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "monster",
+"idea": "A patient ghoul lies under the bog water and rises only to loose one harpoon.",
+"look": "scary",
+"debuffed": "kneels in the shallows, blinking, bow lowered",
+"defeated": "floating among reeds beside its great bow",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Area Damage Wizard",
+"who": "monster",
+"idea": "A hoop-bound bloat hums until its iron rings and the sound batters everyone at once.",
+"look": "eerie",
+"debuffed": "hums off-key, hands pressed over its ears",
+"defeated": "rolled onto its side, hoops still faintly ringing",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "monster",
+"idea": "A drowned lamplighter gathers wandering marsh lights in his lantern and fires them as one bolt.",
+"look": "beautiful",
+"debuffed": "shields a flickering lantern with a trembling hand",
+"defeated": "sunk in moss, small lights drifting from the lantern",
+"from": "Darkest Dungeon: Crypt Keeper"
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "monster",
+"idea": "A peat-black bog corpse draws a sword of cold green fire from its own chest.",
+"look": "cool",
+"debuffed": "leans on a sword burned down to a stub",
+"defeated": "a dark peat shape with one green ember glowing",
+"from": "Darkest Dungeon: Masterful Kinred"
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "monster",
+"idea": "A dead standard-bearer wears his lost town's banner, and no corpse near it falls easily.",
+"look": "cool",
+"debuffed": "down on one knee, gripping the banner pole",
+"defeated": "lying still, covered completely by the torn banner",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Animal Master",
+"who": "monster",
+"idea": "A silent dead falconer sends a giant mould-feathered heron to spear fighters from above.",
+"look": "eerie",
+"debuffed": "arm sinking while the heron hunches beside him",
+"defeated": "slumped over, the heron folded across his lap",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Hexer",
+"who": "monster",
+"idea": "A dead dancer in trailing grave-linen forces anyone she touches to copy her steps.",
+"look": "beautiful",
+"debuffed": "stumbles mid-turn, tangled in her own linen",
+"defeated": "lies in a final bow, linen spread around her",
+"from": "SMT V: Khonsu"
+},
+{
+"rank": "elite",
+"role": "Witch",
+"who": "woman",
+"idea": "A bold bog-witch ties red thread to one fighter, and all the dead follow it.",
+"look": "hot, eerie",
+"debuffed": "one hand on her brow, threads hanging slack",
+"defeated": "fallen among reeds, red thread loose around her fingers",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Support Mage",
+"who": "man",
+"idea": "A handsome rot-priest breathes golden mould into fallen corpses, and each rises stronger than before.",
+"look": "hot, scary",
+"debuffed": "leans on his staff, coughing up golden dust",
+"defeated": "sprawled on his robes, golden mould fading around him",
+"from": "Dragon Quest XI: Wight prince"
+},
+{
+"rank": "boss",
+"role": "Heavyweight",
+"who": "monster",
+"idea": "The oldest plague giant swings the town gate that was once barred to keep him out.",
+"look": "scary",
+"debuffed": "props himself on the gate, hoops creaking loose",
+"defeated": "a hill of iron hoops under a broken gate",
+"from": "Arknights: Uproot Mountain"
+},
+{
+"rank": "boss",
+"role": "Guardian",
+"who": "monster",
+"idea": "A walking burial mound opens its stone door and shuts one fighter inside with the dead.",
+"look": "cool",
+"debuffed": "tilts to one side, door hanging ajar",
+"defeated": "a quiet grassy mound, its stone door wide open",
+"from": "SMT V: Mot"
+},
+{
+"rank": "boss",
+"role": "Rogue",
+"who": "monster",
+"idea": "The ghoul queen snuffs every torch, then strikes whoever breathes loudest in the dark.",
+"look": "scary",
+"debuffed": "shrinks from the light, claws over her eyes",
+"defeated": "stretched out grey and still among smoking torches",
+"from": "Arknights: Dor-1 Failure"
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "monster",
+"idea": "A dead marsh dragon with moss-hung wings breathes plague fog over the whole squad.",
+"look": "cool",
+"debuffed": "neck low, wings dragging, thin fog leaking out",
+"defeated": "a vast mossy body, already looking like an island",
+"from": ""
+},
+{
+"rank": "boss",
+"role": "Single Target Wizard",
+"who": "monster",
+"idea": "A dead queen sleeps inside a walking willow, and her nightmares strike one chosen fighter.",
+"look": "beautiful",
+"debuffed": "stirs uneasily while the willow sheds its leaves",
+"defeated": "a split willow trunk with her crown among the roots",
+"from": "Darkest Dungeon: Dreaming General"
+}
+]

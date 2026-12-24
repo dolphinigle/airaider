@@ -1,0 +1,242 @@
+[
+{
+"rank": "normal",
+"role": "Guardian",
+"who": "man",
+"idea": "A broad-shouldered cultist who blocks the way with a temple door of hot bronze.",
+"look": "hot, cool",
+"debuffed": "leaning on his door, head low, knees shaking",
+"defeated": "flat on his back beneath the bronze door",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Rogue",
+"who": "woman",
+"idea": "A lean knife dancer who gets faster each time an enemy misses her.",
+"look": "hot, cool",
+"debuffed": "swaying off beat, one knife hanging loosely",
+"defeated": "curled on her side, two curved knives beside her",
+"from": "SMT V: Macabre"
+},
+{
+"rank": "normal",
+"role": "Balanced Fighter",
+"who": "man",
+"idea": "A bare-chested swordsman whose painted eyes see anyone hiding or sneaking behind him.",
+"look": "hot, eerie",
+"debuffed": "hunched over, painted eyes half shut, sword dragging",
+"defeated": "face down, the painted eyes on his back closed",
+"from": "Hades: Polyphemus"
+},
+{
+"rank": "normal",
+"role": "Shooter",
+"who": "woman",
+"idea": "A quick crossbow woman whose candle-tipped bolts keep burning wherever they land.",
+"look": "hot, cool",
+"debuffed": "crossbow lowered, her candles guttering and smoking",
+"defeated": "slumped against her quiver, one candle still lit",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Thrower",
+"who": "woman",
+"idea": "A snake-hooded priestess whose thrown daggers turn into biting snakes when they land.",
+"look": "hot, scary",
+"debuffed": "clutching her stomach, limp snakes around her wrists",
+"defeated": "an empty snake hood on a heap of robes",
+"from": "Slay the Spire: Reptomancer"
+},
+{
+"rank": "normal",
+"role": "Alchemist",
+"who": "man",
+"idea": "A handsome incense burner who swings smoking pots that put whole groups to sleep.",
+"look": "hot, eerie",
+"debuffed": "yawning and stumbling in his own smoke",
+"defeated": "asleep on the ground around a cracked incense pot",
+"from": ""
+},
+{
+"rank": "normal",
+"role": "Hexer",
+"who": "woman",
+"idea": "A cult seamstress who pins shadows to the ground with an arm-long needle.",
+"look": "hot, eerie",
+"debuffed": "propped on her needle, tangled in black thread",
+"defeated": "sprawled among loose thread, the needle standing upright",
+"from": "Dragon Quest XI: Needler"
+},
+{
+"rank": "normal",
+"role": "Support Mage",
+"who": "man",
+"idea": "A masked singer whose hymn shields his allies more with every verse he finishes.",
+"look": "hot, beautiful",
+"debuffed": "holding his throat, coughing between broken notes",
+"defeated": "kneeling, chin on chest, his singing mask cracked",
+"from": "Arknights: Leithanian Psalmist"
+},
+{
+"rank": "normal",
+"role": "Witch",
+"who": "woman",
+"idea": "A pale witch who catches the tears of the wounded and brews curses from them.",
+"look": "hot, eerie",
+"debuffed": "crying into her sleeve, tiny bottles rattling",
+"defeated": "a pile of grey veils topped with tear bottles",
+"from": "Arknights: The Tear Weaver"
+},
+{
+"rank": "normal",
+"role": "Area Damage Wizard",
+"who": "man",
+"idea": "A graceful fire dancer who sweeps flames across the whole squad with bare hands.",
+"look": "hot, beautiful",
+"debuffed": "arms drooping, small sparks sputtering from his fingers",
+"defeated": "stretched out inside a ring of cooling ash",
+"from": "Arknights: Streetside Fire Maestro"
+},
+{
+"rank": "elite",
+"role": "Heavyweight",
+"who": "man",
+"idea": "A towering branded brute whose glowing brands make him hit harder with every wound.",
+"look": "hot, scary",
+"debuffed": "down on one knee, brands flickering, breathing hard",
+"defeated": "a fallen giant, his brands gone dark and cold",
+"from": "Darkest Dungeon: Rapturous Cultist"
+},
+{
+"rank": "elite",
+"role": "Sniper",
+"who": "woman",
+"idea": "A veiled markswoman whose musket never misses a person whose name she has burned.",
+"look": "hot, cool",
+"debuffed": "veil askew, squinting, the long barrel wavering",
+"defeated": "lying across her long musket among burnt name slips",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Frontline Mage",
+"who": "woman",
+"idea": "A hooded swordswoman whose black glass blade drinks nearby spells and strikes with them.",
+"look": "hot, cool",
+"debuffed": "gripping her dull blade with both hands, staggering",
+"defeated": "a crumpled hood beside a shattered glass sword",
+"from": "Arknights: Sarkaz Caster Leader"
+},
+{
+"rank": "elite",
+"role": "Single Target Wizard",
+"who": "man",
+"idea": "A gaunt sorcerer who feeds one lightning bolt for three turns, then throws it.",
+"look": "hot, scary",
+"debuffed": "shivering, with stray lightning crawling over his sleeves",
+"defeated": "collapsed in a scorched circle, his fingers still sparking",
+"from": ""
+},
+{
+"rank": "elite",
+"role": "Paladin",
+"who": "man",
+"idea": "A silver-haired preacher in plate who takes his followers' wounds and strikes back with them.",
+"look": "hot, beautiful",
+"debuffed": "bowed under his armor, one hand on his heart",
+"defeated": "sitting dead still against his planted mace",
+"from": "Dragon Quest XI: Hellbound heretic"
+},
+{
+"rank": "elite",
+"role": "Animal Master",
+"who": "woman",
+"idea": "A tall priestess whose giant white moth blinds enemies with dust from its wings.",
+"look": "hot, beautiful",
+"debuffed": "sheltering under the moth's drooping wing",
+"defeated": "lying still, covered by one folded white wing",
+"from": "Darkest Dungeon: Mother's Familiar"
+},
+{
+"rank": "elite",
+"role": "Rogue",
+"who": "monster",
+"idea": "A horned shade that steals a fighter's shadow and copies their last attack.",
+"look": "eerie",
+"debuffed": "thin and ragged, its horns fading in and out",
+"defeated": "a dark stain on the floor with two horns",
+"from": "Hades: Wastrel"
+},
+{
+"rank": "elite",
+"role": "Alchemist",
+"who": "woman",
+"idea": "A jeweled cupbearer whose splashed wine makes enemies turn on their own friends.",
+"look": "hot, beautiful",
+"debuffed": "tipsy and flushed, spilling wine down her gown",
+"defeated": "draped over the steps, a golden cup rolling away",
+"from": "SMT V: Mother Harlot"
+},
+{
+"rank": "boss",
+"role": "Heavyweight",
+"who": "man",
+"idea": "The cult's masked executioner, who announces the exact turn his great axe will fall.",
+"look": "hot, scary",
+"debuffed": "stooped, mask tilted, his axe head resting down",
+"defeated": "a black robe heap with the iron mask on top",
+"from": "SMT V: Mithras"
+},
+{
+"rank": "boss",
+"role": "Area Damage Wizard",
+"who": "woman",
+"idea": "The high priestess, whose crown of lanterns burns everyone brighter as her followers fall.",
+"look": "hot, beautiful",
+"debuffed": "steadying her crown, half its lanterns blown out",
+"defeated": "a broken lantern crown smoking on scattered gold robes",
+"from": "Darkest Dungeon: Her Ladyship"
+},
+{
+"rank": "boss",
+"role": "Hexer",
+"who": "man",
+"idea": "The cult's calm prophet, who reads your next move aloud and forbids it.",
+"look": "hot, eerie",
+"debuffed": "flipping through blank pages, blinking and lost",
+"defeated": "slouched on his seat, an open book covering his face",
+"from": "SMT V: Thoth"
+},
+{
+"rank": "boss",
+"role": "Guardian",
+"who": "woman",
+"idea": "A summoned horned queen whose cloak of ghostly hands grabs anyone who comes near.",
+"look": "hot, eerie",
+"debuffed": "sagging while the ghostly hands hold her upright",
+"defeated": "an empty cloak, its pale hands folded over horns",
+"from": "Slay the Spire: Slay the Spire 2:Queen"
+},
+{
+"rank": "boss",
+"role": "Frontline Mage",
+"who": "man",
+"idea": "The cult's living god, a beautiful swordsman whose blade changes element after every wound.",
+"look": "hot, beautiful",
+"debuffed": "doubled over, his blade flashing between frost and flame",
+"defeated": "laid out like a statue, a grey blade beside him",
+"from": "Arknights: Essence of Evolution"
+},
+{
+"rank": "boss",
+"role": "Balanced Fighter",
+"who": "monster",
+"idea": "A huge bull of black stone and fire that rages harder as its chains snap.",
+"look": "scary",
+"debuffed": "head hanging, inner fire dim, chains dragging",
+"defeated": "a mound of cold black rock wrapped in chains",
+"from": ""
+}
+]
