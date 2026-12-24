@@ -31,7 +31,10 @@ def haiku(room):
     env = {k: v for k, v in os.environ.items() if k != 'ANTHROPIC_API_KEY' and not k.startswith('CLAUDE')}
     p = subprocess.run([shutil.which('claude'), '-p', '--model', 'haiku', '--system-prompt', SYS, '--input-format', 'stream-json', '--output-format', 'stream-json', '--verbose', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=json.dumps(dict(type='user', message=dict(role='user', content=c)))+'\n', capture_output=True, text=True, timeout=150, env=env, cwd=tempfile.gettempdir())
     r = [json.loads(l) for l in p.stdout.splitlines() if l.startswith('{')]; r = [x for x in r if x.get('type') == 'result'][-1]['result']
-    j = json.loads(re.search(r'\{.*\}', r, re.S).group(0)); (RAW/'places').mkdir(exist_ok=True); (RAW/f'places/{room}.json').write_text(json.dumps(j, indent=1)); return room, j
+    j = json.loads(re.search(r'\{.*\}', r, re.S).group(0));
+    for q in j['places']:   # sometimes it answers in pixels of the picture it was shown
+        q['x'], q['y'] = (round(q['x']/im.width*100, 1) if q['x'] > 100 else q['x']), (round(q['y']/im.height*100, 1) if q['y'] > 100 else q['y'])
+    (RAW/'places').mkdir(exist_ok=True); (RAW/f'places/{room}.json').write_text(json.dumps(j, indent=1)); return room, j
 def cut():
     U = sorted({u for c in CAST.values() for u, _ in c}); d = RAW/'units/out'; d.mkdir(parents=True, exist_ok=True)
     for u in U:
@@ -41,15 +44,26 @@ def cut():
     for u in U:
         if not (RAW/f'units/pub/s/{u}-13.webp').exists(): print(m.go(u))
 def frame(u, n): return Image.open(RAW/f'units/pub/s/{u}-{n}.webp').convert('RGBA')
+def lift(im):  # the front pieces with a real alpha: as they came (round 10 on), or keyed off the older magenta
+    import numpy as np
+    if im.mode == 'RGBA' and (np.asarray(im)[..., 3] < 8).mean() > .2: return im
+    sys.path.insert(0, str(H.parents[1]/'v5/server/unitart')); import magenta_key as K
+    k = K.key(np.asarray(im.convert('RGB'))); return Image.fromarray(np.asarray(k[0] if isinstance(k, tuple) else k).astype('uint8'), 'RGBA')
+LINE = {}   # room: (slope, constant) of a person's height by feet y, in percent of the picture
+DEEP = ('library',)   # a long aisle running back: whoever is far is clearly smaller (the designer); its lines meet at 55% of the height (horizon.py)
+def size(room, y):  # a person's height at depth y, one rule for every building (the designer: "size looks good now, i think this is the target"): 50% of the picture at y 85, 47% at 76; 38% at 76 in a deep room
+    n = pathlib.Path(room).name.removesuffix('-X')
+    if n in LINE: return max(.12, (LINE[n][0]*y+LINE[n][1])/100)   # Haiku's own reading of the room (scale.py)
+    if not n.endswith(('n', 's')): return P_H
+    return .50*(y-47.5)/(85-47.5) if n.startswith(DEEP) else .50-(85-y)/3/100
 def show(room):
     im = Image.open(RAW/f'pics/{room}.png').convert('RGBA'); W, Hh = im.size; ps = json.loads((RAW/f'places/{room}.json').read_text())['places']; cast = CAST[room]
     fp = RAW/f'pics/{room}-front.png'; front = None
     if fp.exists():
-        sys.path.insert(0, str(H.parents[1]/'v5/server/unitart')); import magenta_key as K, numpy as np
-        k = K.key(np.asarray(Image.open(fp).convert('RGB').resize(im.size, Image.LANCZOS))); front = Image.fromarray(np.asarray(k[0] if isinstance(k, tuple) else k).astype('uint8'), 'RGBA')
+        front = lift(Image.open(fp)).resize(im.size, Image.LANCZOS)
     ppl = sorted(zip(ps, cast), key=lambda t: t[0]['y']); idle = {u: frame(u, IDLE).getbbox() for u, _ in cast}
     def put(p, u, n):
-        s = P_H*Hh/(idle[u][3]-idle[u][1]); f = frame(u, n); f = f.crop(f.getbbox()); f = f.resize((round(f.width*s), round(f.height*s)), Image.LANCZOS)
+        s = size(room, p['y'])*Hh/(idle[u][3]-idle[u][1]); f = frame(u, n); f = f.crop(f.getbbox()); f = f.resize((round(f.width*s), round(f.height*s)), Image.LANCZOS)
         x, y = p['x']/100*W, p['y']/100*Hh
         if x > W*0.55 and n not in (IDLE,): f = f.transpose(Image.FLIP_LEFT_RIGHT)
         sh = Image.new('RGBA', im.size, (0, 0, 0, 0)); r = f.width*0.36; ImageDraw.Draw(sh).ellipse([x-r, y-r*0.16, x+r, y+r*0.16], fill=(0, 0, 0, 95)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(4)))
