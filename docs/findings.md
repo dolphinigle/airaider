@@ -136,6 +136,7 @@ Rules:
 - **A moderation block clears by dropping stacked cues, not by retrying.** Seduction words stacked on one outfit, or any wound or blood from the skin, blocked; dropping them passed first try. (E-0041, E-0354)
 - **Popular gacha art mixes set the unit-art table's standard mix.** Live A Hero men mostly hunk/bara/musclegut and covered; NIKKE women curvy, slender, voluptuous, athletic, no petite; genki tops both. (E-0048)
 - **Unit-art bulge: name the hidden genital, not fullness.** 'whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape', on a garment and pose that show the front. It drew all 602 large-bulge men on the Codex subscription with one output refusal, drawn on a second try; saying the trousers are "tight" changed little, with or without the line. (E-0354, E-0627, D-0837)
+- **A Codex image refusal is mostly chance: try the same prompt again before rewording.** All 13 splashes the filter refused in E-0626 (sexual, violence, self-harm) drew unchanged, 11 on a second try and 2 on a third. (E-0627)
 - **A bare man's lower garment must differ from his skin, fur or scales in colour and pattern.** Sea-green scale-patterned trunks on sea-green scales vanished into the body and the man read as naked. (E-0627)
 - **Human races read apart when the face line names concrete features and each race keeps its own hair palette.** (E-0354)
 - **A unit-art gear line says only what is carried; poses place the items.** (E-0213)
