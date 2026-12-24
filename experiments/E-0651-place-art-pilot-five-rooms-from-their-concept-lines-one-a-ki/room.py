@@ -37,12 +37,13 @@ def prompts(b, t, below=False):
     r = ROWS[b]; assert not (below and r['below'] == '-'), b+' stands on the ground floor only'
     r = dict(r, space=(below and r['below']) or r['space'])
     out = '' if below else OUT_G.format(own=OWN[b]) if b in OWN else OUT
-    both = r['front']+(', and hanging at the top: '+r['hang'] if r.get('hang') else '')
+    both = ', and hanging at the top: '.join(x for x in (r['front'] if r['front'] != 'none' else '', r.get('hang')) if x) or 'none'
     f = dict(hang=f" Hanging from the top of the picture, nearest of all: {r['hang']}, short, within the top fifth of the picture, above everyone's heads." if r.get('hang') else '', open=IN_FORT['' if below else r['open']], high=TALL.get(b, 'waist high to a person or lower, with open floor behind'), name='The '+r['building'], tier=TIER[t], front=both, **{k: r[k] for k in ('space', 'things')})
     w = W
     for a, c in DEEP if below else []: assert w.count(a) == 1, a; w = w.replace(a, c)
-    if r['front'] == 'none':  # no front pieces: one picture, nothing to lift
+    if r['front'] == 'none' and not r.get('hang'):  # an empty front is fine (the designer): two calls, no front layer
         a = ' At the front, out on the floor: {front}, {high}.{hang}'; assert a in w; return {'W': w.replace(a, '').format(**f)+END, 'WB': WB.replace('\n- The pieces nearest the viewer ({front}) are gone: the floor and wall behind them show instead. Things of the same kind farther back, on the walls or by the windows, stay.', '').format(out=out)+STYLE+'\n'}
+    if r['front'] == 'none': w = w.replace(' At the front, out on the floor: {front}, {high}.', '')
     return {'W': w.format(**dict(f, front=r['front']))+END, 'WF': WF.format(**f)+STYLE+'\nBackground: fully transparent.\n', 'WB': WB.format(out=out, **f)+STYLE+'\n'}
 SEASON = '\n- It is {s}: {w}.'
 YEAR = {'spring': 'young green shoots, blossom on the trees, spring flowers', 'summer': 'everything is green and in full flower', 'autumn': 'ripe crops, orange and red leaves, warm low light',

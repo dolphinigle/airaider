@@ -117,6 +117,12 @@ The Gate as the place for openings was dropped (point 2252); its accepted pictur
 - **Apothecary:** with the same wording its background came back with the front floor empty (round 10 had left a basket and a planter there).
 - **Prison:** the first bars had gaps of 5% of the width, narrower than a face, so a bar crossed two of four; "as wide apart as a person" gave 6 to 9%. `cells.py` puts each head in a gap. Haiku: no bar over a face, bars whole.
 
+**Round 12, six rooms from scratch, three calls each** (point 2271; `three.sh`): Garden IV, Kitchen II, Library IV, Laundry II, Apothecary II, Prison III. 18 of 18 pictures came back at the first try, and all layers were used as drawn: no piece dropped, no bars cut by code.
+
+- No layer moved more than 1 pixel. Front match 0.81 to 0.90 (Apothecary 0.70), background 0.81 to 0.92 (Garden 0.66, its glass wall now magenta).
+- Haiku: the backgrounds' front floor is empty in all but the Prison (a barrel and a planter at the right edge); no face covered.
+- The people's places: Haiku's own were crowded in the Garden and the Laundry, set by hand there; `cells.py` for the Prison.
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict
