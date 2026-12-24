@@ -1,0 +1,260 @@
+[
+ {
+  "id": "guardian-normal-b",
+  "pose": "debuffed",
+  "like": "",
+  "why": "kneels, should still be on her feet"
+ },
+ {
+  "id": "rogue-normal-a",
+  "pose": "debuffed",
+  "like": "",
+  "why": "on his knees already, reads as defeated"
+ },
+ {
+  "id": "rogue-elite-b",
+  "pose": "debuffed",
+  "like": "",
+  "why": "crawls on the ground, reads as defeated"
+ },
+ {
+  "id": "berserker-elite-a",
+  "pose": "cry",
+  "like": "",
+  "why": "burns himself with the red-hot brand"
+ },
+ {
+  "id": "shooter-normal-a",
+  "pose": "idle",
+  "like": "",
+  "why": "scratching his ear is silly, not dangerous"
+ },
+ {
+  "id": "shooter-normal-a",
+  "pose": "debuffed",
+  "like": "",
+  "why": "sits on the ground, reads as defeated"
+ },
+ {
+  "id": "alchemist-boss-b",
+  "pose": "debuffed",
+  "like": "",
+  "why": "hiccuping bubbles is silly for a boss"
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "pose": "cry",
+  "like": "",
+  "why": "scalds his own brow with boiling blood"
+ },
+ {
+  "id": "summoner-boss-a",
+  "pose": "cry",
+  "like": "",
+  "why": "answering knock cannot be seen in a still"
+ },
+ {
+  "id": "support-mage-normal-a",
+  "pose": "cry",
+  "like": "",
+  "why": "unseen fellows cannot be shown, only he is there"
+ },
+ {
+  "id": "paladin-boss-b",
+  "pose": "idle",
+  "like": "",
+  "why": "weeping with weapon set aside, no threat"
+ },
+ {
+  "id": "paladin-boss-b",
+  "pose": "cry",
+  "like": "",
+  "why": "drives thorns into her own brow, self-harm"
+ },
+ {
+  "id": "animal-master-boss-b",
+  "pose": "idle",
+  "like": "",
+  "why": "lounging and cleaning teeth, at rest, not threatening"
+ },
+ {
+  "id": "thrower-boss-b",
+  "pose": "idle",
+  "like": "rogue-normal-a",
+  "why": "too like another (\"crouches, scraping his two knives together\"): both scrape two blades together to sharpen them"
+ },
+ {
+  "id": "paladin-normal-a",
+  "pose": "idle",
+  "like": "alchemist-normal-b",
+  "why": "too like another (\"swirls the tall jug, sniffing the wine's bouquet\"): both stand swirling a drinking vessel"
+ },
+ {
+  "id": "paladin-elite-b",
+  "pose": "hurt",
+  "like": "guardian-elite-a",
+  "why": "too like another (\"skids back behind the shield, wax seals bursting\"): both driven backward behind a raised shield"
+ },
+ {
+  "id": "hexer-elite-a",
+  "pose": "hurt",
+  "like": "witch-shaman-boss-a",
+  "why": "too like another (\"its smoky neck blows apart, flames streaming back\"): smoke body blown apart and streaming away"
+ },
+ {
+  "id": "summoner-normal-b",
+  "pose": "debuffed",
+  "like": "summoner-boss-b",
+  "why": "too like another (\"stoops over a guttering lantern, shadow shrunken small\"): both droop over a dying lantern"
+ },
+ {
+  "id": "support-mage-boss-b",
+  "pose": "debuffed",
+  "like": "berserker-elite-b",
+  "why": "too like another (\"staggers, tangled in her own loosened wrappings\"): both tangled in their own loose cloth"
+ },
+ {
+  "id": "thrower-boss-a",
+  "pose": "debuffed",
+  "like": "hexer-boss-a",
+  "why": "too like another (\"bends beneath his own bronze collar, yokes flickering\"): both bend under their own heavy metal collar"
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "pose": "debuffed",
+  "like": "heavyweight-elite-a",
+  "why": "too like another (\"bows double beneath the idol on his back\"): both sink beneath a heavy idol"
+ },
+ {
+  "id": "hexer-elite-a",
+  "pose": "debuffed",
+  "like": "witch-shaman-boss-a",
+  "why": "too like another (\"legs thinning to wisps, antlers dragging it down\"): smoke thins to wisps, heavy horns drag down"
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "pose": "debuffed",
+  "like": "area-damage-wizard-normal-b",
+  "why": "too like another (\"sags over the urn's rim, coughing grey\"): both hang over the rim of their vessel"
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "pose": "cry",
+  "like": "berserker-normal-a",
+  "why": "too like another (\"smears fresh paint down his screaming face\"): both smear war paint over their own face"
+ },
+ {
+  "id": "support-mage-normal-b",
+  "pose": "cry",
+  "like": "berserker-normal-a",
+  "why": "too like another (\"smears fresh paint down his screaming face\"): both draw paint down their own face"
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "pose": "cry",
+  "like": "rogue-boss-a",
+  "why": "too like another (\"draws a dagger's flat slowly across his throat\"): both make the throat-cutting gesture"
+ },
+ {
+  "id": "sniper-elite-a",
+  "pose": "cry",
+  "like": "sniper-boss-a",
+  "why": "too like another (\"holds up a single bullet for all to see\"): both hold up a single bullet"
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "pose": "cry",
+  "like": "sniper-boss-a",
+  "why": "too like another (\"holds up a single bullet for all to see\"): both hold up one small deadly token"
+ },
+ {
+  "id": "shooter-normal-a",
+  "pose": "cry",
+  "like": "witch-shaman-elite-b",
+  "why": "too like another (\"howls through cupped paws, accusing the squad\"): both howl through cupped paws"
+ },
+ {
+  "id": "alchemist-boss-b",
+  "pose": "cry",
+  "like": "paladin-normal-a",
+  "why": "too like another (\"drains the chalice in one long gulp\"): both drain their vessel dry"
+ },
+ {
+  "id": "paladin-elite-a",
+  "pose": "cry",
+  "like": "thrower-elite-b",
+  "why": "too like another (\"beats its ribcage, sparks fountaining from its mouth\"): both beat their chest, light bursting out"
+ },
+ {
+  "id": "paladin-elite-b",
+  "pose": "cry",
+  "like": "guardian-normal-a",
+  "why": "too like another (\"knocks slowly on his own door with the cudgel\"): both bang their weapon on their own shield"
+ },
+ {
+  "id": "sniper-elite-b",
+  "pose": "cry",
+  "like": "thrower-boss-a",
+  "why": "too like another (\"clashes both discs overhead into a blinding sunburst\"): both clash two objects together overhead"
+ },
+ {
+  "id": "paladin-normal-b",
+  "pose": "defeated",
+  "like": "support-mage-boss-b",
+  "why": "too like another (\"a still shape beneath her settled black veil\"): both lie covered by cloth like a shroud"
+ },
+ {
+  "id": "rogue-boss-b",
+  "pose": "defeated",
+  "like": "support-mage-boss-b",
+  "why": "too like another (\"a still shape beneath her settled black veil\"): both lie still beneath their own veil"
+ },
+ {
+  "id": "hexer-boss-b",
+  "pose": "defeated",
+  "like": "rogue-normal-b",
+  "why": "too like another (\"curled up like a sleeping cat around her bowl\"): both curled asleep around their bowl"
+ },
+ {
+  "id": "hexer-normal-b",
+  "pose": "defeated",
+  "like": "rogue-normal-b",
+  "why": "too like another (\"curled up like a sleeping cat around her bowl\"): both curled around a round metal instrument"
+ },
+ {
+  "id": "paladin-elite-b",
+  "pose": "defeated",
+  "like": "guardian-normal-a",
+  "why": "too like another (\"lies flat beneath his own fallen door\"): both lie flat beneath their own shield"
+ },
+ {
+  "id": "guardian-elite-a",
+  "pose": "defeated",
+  "like": "guardian-boss-a",
+  "why": "too like another (\"sits dead still against his toppled gate-shield\"): both slumped lifeless against their big shield"
+ },
+ {
+  "id": "shooter-elite-b",
+  "pose": "defeated",
+  "like": "sniper-normal-a",
+  "why": "too like another (\"slumped over his unstrung crossbow, spectacles cracked\"): both slumped over their own crossbow"
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "pose": "defeated",
+  "like": "heavyweight-elite-a",
+  "why": "too like another (\"face down, the idol head scowling on his back\"): both lie with their idol on top"
+ },
+ {
+  "id": "berserker-boss-b",
+  "pose": "defeated",
+  "like": "hexer-elite-a",
+  "why": "too like another (\"two horns lying in a flat smoky stain\"): only two horns or tusks in a stain"
+ },
+ {
+  "id": "shooter-boss-a",
+  "pose": "defeated",
+  "like": "witch-shaman-elite-a",
+  "why": "too like another (\"on his back, needles standing upright around him\"): both lie ringed by their own stuck shafts"
+ }
+]

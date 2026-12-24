@@ -1,0 +1,866 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "idle": "peeks through the barely opened clam shell",
+  "hurt": "skids back, tentacles tearing loose, shell rim cracking",
+  "debuffed": "gasps with dry gills, slumped against his shell",
+  "cry": "beats the coral mace on the shell like a drum",
+  "blow": "vaults up on his tentacles, coral mace crashing down",
+  "defeated": "lies beneath the closed clam, tentacles spilling out"
+ },
+ {
+  "id": "guardian-normal-b",
+  "idle": "peers through the narrowing gap between its claws",
+  "hurt": "claw spines snap, black pearls scattering",
+  "debuffed": "drags both claws, too heavy to lift",
+  "cry": "clacks both claws in a slow deathly rhythm",
+  "blow": "rams one spined claw forward like a door",
+  "defeated": "a hollow split shell between two fallen claws"
+ },
+ {
+  "id": "guardian-elite-a",
+  "idle": "shuffles its shields, eyes blinking through gaps",
+  "hurt": "buckles inward, helmets and rivets popping loose",
+  "debuffed": "shields droop apart, showing tangled pale arms",
+  "cry": "rattles broken spears against its own rims",
+  "blow": "topples forward, crushing with its whole wall",
+  "defeated": "a flat row of shields, eyes shut"
+ },
+ {
+  "id": "guardian-elite-b",
+  "idle": "hovers folded, one eye watching between feathers",
+  "hurt": "snaps its wings shut, bone edges chipping",
+  "debuffed": "wings hang uneven, eyes clouded and weeping light",
+  "cry": "beats its bone-edged wings, light pulsing between feathers",
+  "blow": "throws its wings open, gold glare blazing out",
+  "defeated": "a mound of folded wings, eyes gone grey"
+ },
+ {
+  "id": "guardian-boss-a",
+  "idle": "rests its chins on the gate's top edge",
+  "hurt": "bronze gate dents, belly rippling behind it",
+  "debuffed": "slumps sideways, gate propping up its bulk",
+  "cry": "heaves the temple gate overhead, belly booming",
+  "blow": "swats the flanged mace backhanded past the gate",
+  "defeated": "buried beneath its own fallen temple gate"
+ },
+ {
+  "id": "guardian-boss-b",
+  "idle": "raises and lowers its portcullis like slow breathing",
+  "hurt": "arch stones burst loose, stars spilling out",
+  "debuffed": "leans crookedly, portcullis jammed, its stars dimming",
+  "cry": "hoists its portcullis, the void swelling wide",
+  "blow": "drags the foe toward its void with tentacles",
+  "defeated": "a heap of gate stones, the void gone"
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "idle": "strokes the idol's many eyes with a thumb",
+  "hurt": "shoulder chain snaps, venomous hump spines crumpling",
+  "debuffed": "drags the idol behind him, hump sagging",
+  "cry": "lifts the idol to stare down the squad",
+  "blow": "topples the stone idol forward like a pillar",
+  "defeated": "face down, the idol standing upright over him"
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "idle": "hunches over the anchor, chewing its rope",
+  "hurt": "hammer head knocked sideways, net ripping, barnacles flying",
+  "debuffed": "leans on the upright anchor, tail limp",
+  "cry": "beats the anchor with an iron ring",
+  "blow": "spins with his tail, anchor sweeping knee-low",
+  "defeated": "belly down like a stranded shark, pinned under anchor"
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "idle": "drags its bone tip in slow circles",
+  "hurt": "empty hood caves in, tentacle recoiling",
+  "debuffed": "tentacle lies limp, pulling its shoulder down",
+  "cry": "raises its tentacle until it towers, quivering",
+  "blow": "drops its colossal tentacle straight down",
+  "defeated": "a crumpled hood under its own coiled tentacle"
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "idle": "turns its eyeless skull toward a faint sound",
+  "hurt": "rears back, plough collar splitting, chains flying",
+  "debuffed": "legs splayed, skull too heavy to raise",
+  "cry": "stamps one hoof, jaw unhinging far too wide",
+  "blow": "swings its spired skull down like a hammer",
+  "defeated": "on its side, long neck looped around itself"
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "idle": "leans on its knuckles, seawater dripping steadily",
+  "hurt": "stone crust shatters off its raised forearm",
+  "debuffed": "ember eyes gutter, sinking onto its elbows",
+  "cry": "exhales a thousand years of held breath",
+  "blow": "heaves one house-sized fist up from the seabed",
+  "defeated": "asleep again, a still hill of stone"
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "idle": "lets the bronze bell sway like a pendulum",
+  "hurt": "bell cracks further, belly eyes squeezing shut",
+  "debuffed": "kneels against the bell, waist ropes unravelling",
+  "cry": "hauls a waist rope, tolling his own arm",
+  "blow": "heaves his bell arm sideways, body dragged after",
+  "defeated": "hangs slumped backward over his upright, silent bell"
+ },
+ {
+  "id": "rogue-normal-a",
+  "idle": "swallows a coral knife, slowly draws it out",
+  "hurt": "body kinks sharply, spare knives spilling out",
+  "debuffed": "huge jaw drags along the ground, knives drooping",
+  "cry": "inflates its gulper throat like a black sail",
+  "blow": "pours forward low, dragging a coral knife upward",
+  "defeated": "a limp knotted eel tangled in its net"
+ },
+ {
+  "id": "rogue-normal-b",
+  "idle": "crouches flat, back spines rising and settling",
+  "hurt": "curls into a ball, spines breaking off",
+  "debuffed": "squats swaying, venom spines dripping onto its feet",
+  "cry": "flares its full spine fan, quills rattling",
+  "blow": "jabs a venom spine up from below",
+  "defeated": "on its back, limbs folded, spines flattened"
+ },
+ {
+  "id": "rogue-elite-a",
+  "idle": "ripples flat, one mouth lifting its hem",
+  "hurt": "rips down a seam, mouths clenching shut",
+  "debuffed": "hangs in slack wrinkles, mouths drooling seawater",
+  "cry": "billows full, all its mouths whispering together",
+  "blow": "cracks its hooked hem forward like a whip",
+  "defeated": "a torn empty sail, rope feelers slack"
+ },
+ {
+  "id": "rogue-elite-b",
+  "idle": "turns edge-on, thinning to a single line",
+  "hurt": "cracks across like a mirror, slivers hanging",
+  "debuffed": "stuck half unfolded, its outline flickering",
+  "cry": "multiplies its magenta eye across every splinter",
+  "blow": "fans its black needle fingers out of nothing",
+  "defeated": "scattered black glass, one shard holding the eye"
+ },
+ {
+  "id": "rogue-boss-a",
+  "idle": "stands half vanished, gold eyes opening one by one",
+  "hurt": "mist tears away, baring its ribbed flank",
+  "debuffed": "hooked legs tangle, antlers sinking low",
+  "cry": "spreads its antlers, gold eyes filling the mist",
+  "blow": "snaps its hooked legs closed like a cage",
+  "defeated": "shed antlers and black hooks in thinning mist"
+ },
+ {
+  "id": "rogue-boss-b",
+  "idle": "floats upright as if underwater, eels circling",
+  "hurt": "net bag bursts, pearls flying, eels recoiling",
+  "debuffed": "clutches her throat, eels dangling limp",
+  "cry": "screams silent bubbles, all eight eels gaping",
+  "blow": "dives forward, shell blade slicing ahead of her",
+  "defeated": "curled around her lifeline, eels lying still"
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "idle": "holds its halberd level, swaying like a hovering fish",
+  "hurt": "shell pauldron shatters, head wrenched sideways",
+  "debuffed": "fanged jaw sags unlocked, halberd dragging behind",
+  "cry": "unlocks its fangs, halberd thrust overhead",
+  "blow": "hooks the halberd down in a hard chop",
+  "defeated": "slumped kneeling over its snapped bone halberd"
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "idle": "peers over his shield, feelers tasting the blade",
+  "hurt": "breastplate splits wider, eyes squeezing shut",
+  "debuffed": "shield arm sags, eyes rolling separate ways",
+  "cry": "salutes with his sword, feelers bursting upward",
+  "blow": "shoves shield aside, stabs straight through the gap",
+  "defeated": "empty split armour, growths shrivelled around the shield"
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "idle": "one half stands guard while the other sleeps",
+  "hurt": "both torsos wrench apart, jacket tearing lower",
+  "debuffed": "one torso hangs limp, the other holds it",
+  "cry": "both half-faces count the touches aloud",
+  "blow": "lunges, both bone blades thrusting side by side",
+  "defeated": "two torsos collapsed in each other's arms"
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "idle": "balances on two barbs, maw smouldering",
+  "hurt": "one limb bends backward, maw spitting embers",
+  "debuffed": "wobbles like a dying coin, fire sputtering",
+  "cry": "stretches all limbs rigid, maw flaring white-hot",
+  "blow": "cartwheels forward, barbed limbs raking down",
+  "defeated": "flat as a stranded starfish, maw cold ash"
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "idle": "paws the ground, glaive resting on his shoulder",
+  "hurt": "breastplate caves in, forelegs skidding sideways",
+  "debuffed": "hooves splay, faceless helm sunk against his chest",
+  "cry": "rears up, glaive raised to a vanished crowd",
+  "blow": "sweeps the coral glaive low at full gallop",
+  "defeated": "fallen on his flank, coral glaive shattered beneath"
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "idle": "sways like a moored ship, sharpening cutlasses together",
+  "hurt": "mast spine cracks, timber and sailors shaken loose",
+  "debuffed": "lists sideways, arms dangling, faces seasick",
+  "cry": "captain raises his hat, all blades lift",
+  "blow": "crashes down like surf, every blade hacking",
+  "defeated": "a beached wreck, captain's hat on top"
+ },
+ {
+  "id": "sniper-normal-a",
+  "idle": "rolls a black pearl around its throat",
+  "hurt": "gun snout knocked skyward, barnacles bursting off",
+  "debuffed": "snout droops to the ground, dribbling dull pearls",
+  "cry": "gurgles a drowned drum march through its barrel",
+  "blow": "spits one black pearl from its gun snout",
+  "defeated": "face down, propped on its own long barrel"
+ },
+ {
+  "id": "sniper-normal-b",
+  "idle": "turns its frilled ear, counting a distant heartbeat",
+  "hurt": "ear frill tears, bone bow limb splinters",
+  "debuffed": "folds its great ear shut, crossbow sinking",
+  "cry": "raises one bone needle, commanding total silence",
+  "blow": "kicks back as the bone crossbow fires",
+  "defeated": "curled around its crossbow, ear pressed to earth"
+ },
+ {
+  "id": "sniper-elite-a",
+  "idle": "rests its feelers on the taut bowstring",
+  "hurt": "crumples backward over its bow, whalebone arrows spilling",
+  "debuffed": "feelers knotted, aiming its bow at nothing",
+  "cry": "bows the string into a low whale song",
+  "blow": "skewers forward with a whalebone arrow held like a pike",
+  "defeated": "stretched out straight, feelers limp across scattered whalebone arrows"
+ },
+ {
+  "id": "sniper-elite-b",
+  "idle": "sweeps a thin beam slowly across the ground",
+  "hurt": "lamp glass cracks, long neck whips backward",
+  "debuffed": "props up his drooping lamp, light flickering",
+  "cry": "opens his coat, lamp flaring blindingly bright",
+  "blow": "narrows the lamp shutters, fires one searing beam",
+  "defeated": "folded in his oilskin, lamp dark and smoking"
+ },
+ {
+  "id": "sniper-boss-a",
+  "idle": "opens and closes its splayed ribs in silence",
+  "hurt": "a rib snaps, glowing sinew whipping loose",
+  "debuffed": "ribs sag inward, sinew hanging slack and dim",
+  "cry": "strums its rib sinew, whole skeleton humming",
+  "blow": "looses a bone shaft from its drawn ribs",
+  "defeated": "an empty ribcage arched over its unshot shaft"
+ },
+ {
+  "id": "sniper-boss-b",
+  "idle": "traces tomorrow's footprints with an arrow tip",
+  "hurt": "hood torn back, tarnished stars ripping free",
+  "debuffed": "clutches her blindfold, arm eyes rolling blindly",
+  "cry": "names the doomed, pointing at each empty place",
+  "blow": "shoots a black arrow where you will stand",
+  "defeated": "lies among fallen cloth stars, arm eyes closed"
+ },
+ {
+  "id": "shooter-normal-a",
+  "idle": "feeds black barbs to the squid's beak",
+  "hurt": "shell plates crack, squid squirting ink in fright",
+  "debuffed": "stalked eyes drift apart, squid aiming at itself",
+  "cry": "drums its many legs, squid flushing blazing orange",
+  "blow": "thrusts out the squid, spitting black barbs",
+  "defeated": "rolled on its side, squid wrapped over its face"
+ },
+ {
+  "id": "shooter-normal-b",
+  "idle": "preens itself with several beaks at once",
+  "hurt": "bursts apart at one shoulder, crows scattering",
+  "debuffed": "moults in clumps, heads hanging, beaks shut",
+  "cry": "caws one human word from every beak",
+  "blow": "whips all its necks forward, spitting bone barbs",
+  "defeated": "a heap of black feathers and still beaks"
+ },
+ {
+  "id": "shooter-elite-a",
+  "idle": "passes one whisper from mouth to mouth",
+  "hurt": "ring breaks open, eyes and loose teeth tumbling",
+  "debuffed": "rings tilt and scrape, mouths mumbling toothlessly",
+  "cry": "chatters all its teeth in rising unison",
+  "blow": "pours a stream of splintered teeth forward",
+  "defeated": "a broken ring lying among scattered teeth"
+ },
+ {
+  "id": "shooter-elite-b",
+  "idle": "glides in place, one eye-stalk inspecting its lead tokens",
+  "hurt": "bends like a reed, scallop badges flying off",
+  "debuffed": "eye-stalks wilt over its folded hands",
+  "cry": "unfolds its praying hands, every eye igniting",
+  "blow": "sweeps its eye-stalks across, violet rays firing",
+  "defeated": "a long flat cloak strewn with pilgrim badges"
+ },
+ {
+  "id": "shooter-boss-a",
+  "idle": "drums its oars, gunports opening and closing",
+  "hurt": "hull planks stave in, one mast toppling",
+  "debuffed": "rides low on bowed oars, spikes dribbling out",
+  "cry": "fills its dead sails without any wind",
+  "blow": "fires a broadside of black spikes",
+  "defeated": "keel up, broken oars curled like legs"
+ },
+ {
+  "id": "shooter-boss-b",
+  "idle": "ripples its arms ring by ring, barbs glinting",
+  "hurt": "snaps its arms shut around the gold-eyed heart",
+  "debuffed": "arms droop out of step, gold eyes crossing",
+  "cry": "freezes every arm outstretched, all eyes opening",
+  "blow": "wheels its arms round, scattering gold barbs outward",
+  "defeated": "arms curled inward like a dead spider, plumes strewn"
+ },
+ {
+  "id": "thrower-normal-a",
+  "idle": "gnaws a ship's rib to a point",
+  "hurt": "sailcloth coat splits, hinge plate torn away",
+  "debuffed": "bowed under its roped load of ribs",
+  "cry": "cracks a ship's timber between its jaws",
+  "blow": "hurls a splintered ship's rib overarm",
+  "defeated": "sprawled under its own spilled load of timbers"
+ },
+ {
+  "id": "thrower-normal-b",
+  "idle": "weighs a murex shell, its venom dripping",
+  "hurt": "shoulder reef crumbles, purple shells breaking off",
+  "debuffed": "reef bleached white, shells hanging loose",
+  "cry": "blows a shrill hiss through a hollow murex",
+  "blow": "slings a spiked shell sidearm from its shoulder",
+  "defeated": "a dead reef mound, net draped over it"
+ },
+ {
+  "id": "thrower-elite-a",
+  "idle": "reads a headstone's name with one feeler tip",
+  "hurt": "a headstone shatters against its chest, lantern swinging",
+  "debuffed": "drags its headstones behind on slack feelers",
+  "cry": "knocks two headstones together like a death knell",
+  "blow": "whirls a headstone round and lets it fly",
+  "defeated": "lies as a grave mound, headstone at its head"
+ },
+ {
+  "id": "thrower-elite-b",
+  "idle": "fingers along its spine, choosing a blade",
+  "hurt": "spine blades shear off, long back buckling",
+  "debuffed": "bent to the ground, back blades hanging loose",
+  "cry": "raises every spine blade, maw peeling wide",
+  "blow": "flings a jagged spine blade over its head",
+  "defeated": "collapsed on its front, blades standing like grave markers"
+ },
+ {
+  "id": "thrower-boss-a",
+  "idle": "slowly reels a rusted chain through its tentacles",
+  "hurt": "old harpoons wrench loose, barnacled hide splitting",
+  "debuffed": "sways upright, harpoons slipping from its loosening tentacles",
+  "cry": "sprays black seawater from its blowhole, chains rattling",
+  "blow": "casts a chained harpoon with one black tentacle",
+  "defeated": "sunk into its own blubber, tentacles still holding chains"
+ },
+ {
+  "id": "thrower-boss-b",
+  "idle": "turns one halo slowly around a long finger",
+  "hurt": "mitre flies off, feelers snapping shut over the eye",
+  "debuffed": "halos wobble low, feelers wilting over his chest",
+  "cry": "blesses the squad, head flower opening wide",
+  "blow": "unfolds one jointed arm, sends a halo skimming",
+  "defeated": "vestments spread flat, dulled halos ringed around them"
+ },
+ {
+  "id": "artillerist-normal-a",
+  "idle": "lowers its own bucket down its throat",
+  "hurt": "rim stones knocked out, magenta bile slopping over",
+  "debuffed": "tilts on bent limbs, bile dribbling thinly",
+  "cry": "echoes drowned village voices up its shaft",
+  "blow": "heaves a clot of burning bile from its maw",
+  "defeated": "a ring of tumbled stones around glowing dregs"
+ },
+ {
+  "id": "artillerist-normal-b",
+  "idle": "simmers softly, black drops falling from its pipes",
+  "hurt": "copper belly dents deep, rivets and steam escaping",
+  "debuffed": "copper turned green, pipes clogged and sagging",
+  "cry": "presses its moaning face outward through the copper",
+  "blow": "squeezes its copper belly, spraying scalding brew",
+  "defeated": "a burst copper still leaking cold black brew"
+ },
+ {
+  "id": "artillerist-elite-a",
+  "idle": "listens to the sea inside its conch",
+  "hurt": "throat sac slackens, gold neck rings springing apart",
+  "debuffed": "gills stuck shut, conch light almost gone",
+  "cry": "lifts the conch overhead, calling up the tide",
+  "blow": "blasts one crushing note from the war conch",
+  "defeated": "a deflated bulk draped over the silent conch"
+ },
+ {
+  "id": "artillerist-elite-b",
+  "idle": "ratchets its giant claw open, notch by notch",
+  "hurt": "shell splits along the back, anchor chain snapping",
+  "debuffed": "giant claw hangs unhinged, its glow flickering",
+  "cry": "scrapes its anchor chain across its shell",
+  "blow": "snaps the giant claw shut, shockwave bursting out",
+  "defeated": "an upturned shell, giant claw locked open"
+ },
+ {
+  "id": "artillerist-boss-a",
+  "idle": "lights its village windows one after another",
+  "hurt": "rooftops cave in, chimney bricks raining down",
+  "debuffed": "windows going dark, chimneys coughing weak steam",
+  "cry": "rings the drowned village's bells, shutters flying open",
+  "blow": "bows its shell, chimneys hurling boiling black water",
+  "defeated": "a silent ruined village on a sunken shell"
+ },
+ {
+  "id": "artillerist-boss-b",
+  "idle": "breathes organ notes through half-closed throats",
+  "hurt": "rose window eye cracks, a spire breaking off",
+  "debuffed": "buttresses buckle, throats wheezing out of tune",
+  "cry": "swings open its great doors, a choir humming",
+  "blow": "screams from every throat in one shattering chord",
+  "defeated": "a roofless ruin, rose window eye gone dark"
+ },
+ {
+  "id": "hexer-normal-a",
+  "idle": "dangles its green lure before its empty hood",
+  "hurt": "yanked half out of its shell, cloak ripping",
+  "debuffed": "sinks under its shell, lure barely glowing",
+  "cry": "rattles its strung badges, lure flaring sickly bright",
+  "blow": "swings the green lure in a drowsy arc",
+  "defeated": "giant shell settled over an empty soaked cloak"
+ },
+ {
+  "id": "hexer-normal-b",
+  "idle": "rocks the black egg against her veiled cheek",
+  "hurt": "curls all four arms around the egg, lace ripping",
+  "debuffed": "egg slipping low in her trembling arms",
+  "cry": "lifts her veil to let the egg whisper",
+  "blow": "thrusts the whispering egg out at arms' length",
+  "defeated": "collapsed gown wrapped round a dark, silent egg"
+ },
+ {
+  "id": "hexer-elite-a",
+  "idle": "feeds a parchment strip to his floating book",
+  "hurt": "ink splashes from his chest, hood thrown back",
+  "debuffed": "ink runs backward up his arms, book sinking",
+  "cry": "reads the forbidden line aloud, letters lifting off",
+  "blow": "sweeps a wave of living ink off the pages",
+  "defeated": "robe dissolved into an ink pool, book face down"
+ },
+ {
+  "id": "hexer-elite-b",
+  "idle": "stirs a slow spiral around her bare ankles",
+  "hurt": "her half-drawn spiral shatters, hood tearing back",
+  "debuffed": "feeler hand droops, scrawling broken, crooked loops",
+  "cry": "opens all five eyes inside one vast spiral",
+  "blow": "uncoils her feeler, whipping a teal spiral outward",
+  "defeated": "crumpled on her side, feeler curled into a spiral"
+ },
+ {
+  "id": "hexer-boss-a",
+  "idle": "drifts while sleeping faces surface and sink",
+  "hurt": "its dome dents deep, sleeping faces grimacing",
+  "debuffed": "sags lopsided, its magenta light stuttering",
+  "cry": "wakes all hundred faces at the same instant",
+  "blow": "clenches its whole bulk, bursting out a magenta pulse",
+  "defeated": "a sunken, lightless mound of peacefully sleeping faces"
+ },
+ {
+  "id": "hexer-boss-b",
+  "idle": "sways in place, fingers coiling on the ground",
+  "hurt": "folds sideways like cloth, its spiral smeared crooked",
+  "debuffed": "its spiral unravels, dripping down its chest",
+  "cry": "parts its flesh folds, baring more turning spirals",
+  "blow": "cups the foe in boneless hands, spiral draining",
+  "defeated": "an empty robe of skin, spiral stopped"
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "idle": "presses dents into the air with its staff",
+  "hurt": "gold collar buckles, strings of fish skulls snapping",
+  "debuffed": "crushed low by its own weight, clutching the staff",
+  "cry": "raises its fish skulls, their jaws all chattering",
+  "blow": "lowers the coral staff, crushing the air flat",
+  "defeated": "flattened under wet silk, coral staff snapped beside it"
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "idle": "watches blue lights drift through its glass belly",
+  "hurt": "glass flesh cracks, shell crown spines breaking",
+  "debuffed": "belly clouded murky, blue light dribbling out",
+  "cry": "swells until its whole body shines blue",
+  "blow": "heaves forward, spewing clouds of bursting blue light",
+  "defeated": "a deflated clear skin, last blue sparks fading"
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "idle": "drags its folded tail, a few eyes peering out",
+  "hurt": "tail feathers rip away, their eyes squeezing shut",
+  "debuffed": "tail fan hangs broken, gold eyes rolling back",
+  "cry": "shrieks a peacock's scream through its split beak",
+  "blow": "sweeps its tail fan forward, every eye blasting",
+  "defeated": "sprawled neck-long across its fan of closed eyes"
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "idle": "revolves slowly, relighting its candles with violet sparks",
+  "hurt": "swings wildly, candle arms bending, crystals flying",
+  "debuffed": "tilts low, candles guttering, stingers dragging",
+  "cry": "flares every candle into tall violet flame",
+  "blow": "spins its long stingers outward, lightning lashing",
+  "defeated": "crashed brass frame, black flesh oozing between the arms"
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "idle": "cradles the dying star, embers sifting through its tentacles",
+  "hurt": "tower masonry splits, starlight stabbing through the cracks",
+  "debuffed": "star dims to dull red, tower stooping",
+  "cry": "hoists the star out above its lamp room",
+  "blow": "heaves its tower round, the star's beam sweeping",
+  "defeated": "toppled tower, tentacles curled round a black cinder"
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "idle": "stirs a small whirlpool above her open palm",
+  "hurt": "wave headdress cracks, shells torn from her vestments",
+  "debuffed": "headdress drags her head down, water slipping from her fingers",
+  "cry": "sings to the deep, spray circling her headdress",
+  "blow": "hauls the roaring whirlpool down with both hands",
+  "defeated": "prostrate in a shallow pool, gold headdress rolled away"
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "idle": "scrapes sparks between its inward-curling antler tips",
+  "hurt": "an antler tine snaps, split skull gaping wider",
+  "debuffed": "legs quiver, spark sputtering between lowered antlers",
+  "cry": "bellows through both halves of its split head",
+  "blow": "tosses its antlers, flinging the violet spark",
+  "defeated": "legs folded under, one faint spark in its antlers"
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "idle": "rotates its rings of teeth against each other",
+  "hurt": "coils thrown open, broken teeth spraying out",
+  "debuffed": "hangs its slack maw, light drooling out",
+  "cry": "rears to full height, maw glowing ring by ring",
+  "blow": "lashes its head forward, spitting a thin gold beam",
+  "defeated": "a loosened knot of coils, toothed maw gone dark"
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "idle": "stares up at cold lights circling inside its skull",
+  "hurt": "clear skull fractures, silver collar bending open",
+  "debuffed": "skull fogged white, withered arms twitching",
+  "cry": "speaks a prophecy, frost creeping over its collar",
+  "blow": "snaps its head down, an icy bolt piercing out",
+  "defeated": "kneeling upright, its clear skull empty and dark"
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "idle": "stands rigid, her huge eye narrowed to a slit",
+  "hurt": "linen headdress crumples, great eye clenched tight",
+  "debuffed": "covers her clouded, streaming eye with a sleeve",
+  "cry": "spreads her dragging sleeves, pupil swelling black",
+  "blow": "opens her single eye, a red ray searing out",
+  "defeated": "lies in state, headdress folded over her closed eye"
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "idle": "drums his giant fingers on the splintered bench",
+  "hurt": "bench splits apart, black cap knocked away",
+  "debuffed": "slumps across his bench, palm eye half shut",
+  "cry": "holds up a noose, pronouncing the sentence",
+  "blow": "thrusts down his enormous palm, crimson eye burning",
+  "defeated": "draped over the broken bench, huge palm upturned"
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "idle": "measures the squad through his astrolabe's sights",
+  "hurt": "astrolabe ring springs loose, star-chart sleeve ripping",
+  "debuffed": "astrolabe rings jam, his sleepless head nodding",
+  "cry": "holds the astrolabe aloft, its rings blazing open",
+  "blow": "wrenches the astrolabe's ring down, dragging a star",
+  "defeated": "face down across his dead, stopped astrolabe"
+ },
+ {
+  "id": "summoner-normal-a",
+  "idle": "throbs its violet throat, one tentacle tip answering",
+  "hurt": "throat sac buckles, green coins flying off chains",
+  "debuffed": "croaks airlessly, throat sac hanging wrinkled",
+  "cry": "slaps its swollen throat like a war drum",
+  "blow": "bellows black tentacles up out of the ground",
+  "defeated": "belly up, throat sac flat, tentacles withered around it"
+ },
+ {
+  "id": "summoner-normal-b",
+  "idle": "lets one ghost fish nibble its fingers",
+  "hurt": "a rib lantern cracks, frightened fish darting out",
+  "debuffed": "holds its sagging ribs shut, yellow light failing",
+  "cry": "rakes its claws along its ribs, light flashing",
+  "blow": "swings its rib cage open, ghost fish pouring out",
+  "defeated": "ribs hanging open and unlit, tangled in its net"
+ },
+ {
+  "id": "summoner-elite-a",
+  "idle": "stirs a paint pot while something inside stirs back",
+  "hurt": "paint pots shatter, magenta splashing his torn robe",
+  "debuffed": "gropes for his brush, paint running colourless",
+  "cry": "paints a glowing eye over his blind face",
+  "blow": "slashes a magenta doorway open with his brush",
+  "defeated": "kneels slumped, a painted doorway fading above him"
+ },
+ {
+  "id": "summoner-elite-b",
+  "idle": "floats asleep while her shadow paces beneath her",
+  "hurt": "jolts in midair, veil tearing, still asleep",
+  "debuffed": "her own nightmares cling to her, weighing down sashes",
+  "cry": "talks in her sleep, her shadow growing jaws",
+  "blow": "arches her back, nightmares surging from her shadow",
+  "defeated": "lies truly asleep, sashes settled, casting no shadow"
+ },
+ {
+  "id": "summoner-boss-a",
+  "idle": "nudges her glowing eggs gently with her jaw feelers",
+  "hurt": "vast flank ripples, unhatched eggs shaken loose",
+  "debuffed": "sinks tail first, her eggs clouding over",
+  "cry": "moans one long note, eels stirring inside eggs",
+  "blow": "rolls her huge belly, flinging out hatching eels",
+  "defeated": "a stranded giant among burst, unlit egg skins"
+ },
+ {
+  "id": "summoner-boss-b",
+  "idle": "walks its fingertips along the rift's torn edge",
+  "hurt": "black claws splinter, fingers recoiling over the palm eye",
+  "debuffed": "hangs limp-wristed from its narrowing rift",
+  "cry": "splays all seven fingers, palm eye glaring gold",
+  "blow": "crooks one huge finger, dragging horrors through",
+  "defeated": "lies severed by its closed rift, fingers curled upward"
+ },
+ {
+  "id": "support-mage-normal-a",
+  "idle": "stretches a slime strand, watching it set",
+  "hurt": "crystal crust bursts off its shoulders",
+  "debuffed": "slime runs thin and watery through its claws",
+  "cry": "fans its gill crown, humming through slime",
+  "blow": "breathes out a glowing sheet of hardening slime",
+  "defeated": "sealed kneeling inside its own clouded crystal"
+ },
+ {
+  "id": "support-mage-normal-b",
+  "idle": "tilts the ewer, letting single drops fall",
+  "hurt": "tall fishbone headdress snaps, brine sloshing out",
+  "debuffed": "hugs the ewer, its brine gone dull",
+  "cry": "raises the ewer high in drowned benediction",
+  "blow": "pours a long arc of glowing brine",
+  "defeated": "wet vestments crumpled around a tipped ewer"
+ },
+ {
+  "id": "support-mage-elite-a",
+  "idle": "plucks its membrane threads, feeling for tremors",
+  "hurt": "loom beam splits, membrane tearing down the middle",
+  "debuffed": "twelve hands tangled in its own snarled weave",
+  "cry": "beats its loom timbers in a dreadful rhythm",
+  "blow": "winds glowing membrane around an ally's empty outline",
+  "defeated": "a collapsed loom shrouded in its own membrane"
+ },
+ {
+  "id": "support-mage-elite-b",
+  "idle": "counts his grown-on flock with the crook's tip",
+  "hurt": "fleece tears loose, sheep bells flying off",
+  "debuffed": "sinks beneath his flock, crook's eye half shut",
+  "cry": "all the sheep skulls bleat while he bows",
+  "blow": "sweeps the crook over, shedding gold light",
+  "defeated": "a mound of still fleece, crook lying across"
+ },
+ {
+  "id": "support-mage-boss-a",
+  "idle": "slowly swirls the captive sea in his sceptre",
+  "hurt": "coral throne arm shatters, his mantle ripping",
+  "debuffed": "slides low in his throne, sceptre globe draining",
+  "cry": "rises from his throne, seawater rising with him",
+  "blow": "sweeps his sceptre round, drawing up a tidal wall",
+  "defeated": "crown resting on an empty, crumbled coral throne"
+ },
+ {
+  "id": "support-mage-boss-b",
+  "idle": "parts its door flaps with two long fingers",
+  "hurt": "tent pole snaps, canopy lurching inward",
+  "debuffed": "canopy sags on trembling arms, eye half lidded",
+  "cry": "flings its flaps wide, horrors' hands reaching out",
+  "blow": "lowers a sick-gold shield on long arms, like a lid",
+  "defeated": "flattened canopy, bent bronze crown on the cloth"
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "idle": "rolls a plucked violet spine between its claws",
+  "hurt": "shell cord snaps, back spines bending flat",
+  "debuffed": "spines dimmed and drooping over its face",
+  "cry": "drags a glowing spine across its own shadow",
+  "blow": "drives a violet spine down into a shadow",
+  "defeated": "lies pinned through its shadow by dead spines"
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "idle": "tells the teeth on its rope like beads",
+  "hurt": "tooth ropes burst, ivory scattering everywhere",
+  "debuffed": "black brine creeps back up its own legs",
+  "cry": "gnashes along with its rattle's clattering teeth",
+  "blow": "whips the rattle down, black brine surging",
+  "defeated": "toppled over her hump, clutching a toothless rattle"
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "idle": "passes one violet flame from hand to hand",
+  "hurt": "trunk splits, one pilgrim's face half torn free",
+  "debuffed": "arms droop like wilted boughs, flames shrinking",
+  "cry": "joins all nine flames above its gaping maw",
+  "blow": "bows its trunk, hurling nine violet flames",
+  "defeated": "a felled trunk, nine open hands burnt out"
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "idle": "folds and refolds its stilt legs, reading faces",
+  "hurt": "one stilt leg buckles, unfinished sign shattering",
+  "debuffed": "needle finger scratches signs that will not light",
+  "cry": "strikes out a burning name with one line",
+  "blow": "slashes an ember-gold death sign downward",
+  "defeated": "folded up like broken compasses, ember eye out"
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "idle": "writes a burning name in the air",
+  "hurt": "robe rips, star signs scattering off his skin",
+  "debuffed": "paws at dimming signs, hooded eyes half closed",
+  "cry": "points at the sky, howling down the stars",
+  "blow": "crushes a written name, gold fire bursting forward",
+  "defeated": "curled on his side, skin blank, signs burnt out"
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "idle": "turns the living ring round her finger",
+  "hurt": "gold coral crown breaks, lace bodice ripping",
+  "debuffed": "ring hand hangs heavy, its eye rolling white",
+  "cry": "parts her veil, crimson feelers spilling forth",
+  "blow": "thrusts out her ring, a burning star bursting",
+  "defeated": "an empty wedding gown, the ring eye closed"
+ },
+ {
+  "id": "animal-master-normal-a",
+  "idle": "scratches the slug's yellow frill with a hook",
+  "hurt": "bone hooks tear loose, slug recoiling into folds",
+  "debuffed": "slumps against his slug, both oozing grey mud",
+  "cry": "yanks the lead, every slug maw croaking along",
+  "blow": "drives the slug forward, its ringed maws biting",
+  "defeated": "half buried in mud beneath his flattened slug"
+ },
+ {
+  "id": "animal-master-normal-b",
+  "idle": "fingers silent notes, the moray coiling round it",
+  "hurt": "fish skull string breaks, moray flinching into a knot",
+  "debuffed": "flute dribbles water, moray sinking to the ground",
+  "cry": "pipes one shrill note, moray's jaws stretching open",
+  "blow": "pipes the moray into a straight, biting dart",
+  "defeated": "curled face down, the moray draped over its hump"
+ },
+ {
+  "id": "animal-master-elite-a",
+  "idle": "winds chain round its fist, anglerfish straining",
+  "hurt": "barnacled collar cracks, chest chains bursting apart",
+  "debuffed": "hangs off its own chain, anglerfish lure flickering",
+  "cry": "hauls the anglerfish upright, green lure blazing",
+  "blow": "slips the chain, anglerfish pouncing jaws first",
+  "defeated": "sprawled over its anglerfish, chain still in hand"
+ },
+ {
+  "id": "animal-master-elite-b",
+  "idle": "strokes a violet tentacle draped like a stole",
+  "hurt": "lace ruff crumbles, octopus clutching her tighter",
+  "debuffed": "octopus slides down her back, pale and slack",
+  "cry": "lifts her chin, octopus spreading behind like a ruff",
+  "blow": "bends low, the octopus lashing over her shoulders",
+  "defeated": "velvet gown pooled under the octopus's curled arms"
+ },
+ {
+  "id": "animal-master-boss-a",
+  "idle": "jangles his pen keys, leviathan's jaws twitching",
+  "hurt": "tooth crown splinters, gold mantle clasps popping",
+  "debuffed": "tooth crown slides over his eyes, chains slackening",
+  "cry": "hammers his goad on his chains, leviathan howling",
+  "blow": "swings his goad down, leviathan lunging three-jawed",
+  "defeated": "lies between the leviathan's jaws, keys spilled out"
+ },
+ {
+  "id": "animal-master-boss-b",
+  "idle": "tightens the chain as eight hooves shift restlessly",
+  "hurt": "horn head dents, dead leaves bursting from his cloak",
+  "debuffed": "slumps in his chains, dead leaves trickling out",
+  "cry": "winds a hollow hunting call through his head",
+  "blow": "thrusts the boar spear low like a tusk",
+  "defeated": "empty coat and boots beside the folded horse"
+ },
+ {
+  "id": "monk-normal-a",
+  "idle": "slides one slick palm slowly over the other",
+  "hurt": "habit splits down the back, slime spattering off",
+  "debuffed": "slime dries to flakes, long arms dragging",
+  "cry": "claps its webbed palms, slime strings stretching between",
+  "blow": "slaps one overlong arm out, palm first",
+  "defeated": "a sodden habit spread on settling green slime"
+ },
+ {
+  "id": "monk-normal-b",
+  "idle": "balances on one leg, finger threads drifting",
+  "hurt": "bell head squashed sideways, robe tearing lower",
+  "debuffed": "bell deflates over its shoulders, threads knotted",
+  "cry": "flushes its bell deep rose, threads standing upright",
+  "blow": "rakes its stinging finger threads down like rain",
+  "defeated": "seated cross-legged, its bell melted over its lap"
+ },
+ {
+  "id": "monk-elite-a",
+  "idle": "ties and unties its arms in slow knots",
+  "hurt": "boneless body dents deep around the blow",
+  "debuffed": "arms slip from their wheel, trailing in loops",
+  "cry": "slaps eight arms down in one thunderous beat",
+  "blow": "wrings all eight arms round in a crushing twist",
+  "defeated": "a boneless pile within a deep empty cowl"
+ },
+ {
+  "id": "monk-elite-b",
+  "idle": "rocks back and forth, knuckles cracking round its rim",
+  "hurt": "wheel spokes snap, fists flying open",
+  "debuffed": "arms prop up the tilting wheel, eye glazed",
+  "cry": "knocks all its fists together around the hub",
+  "blow": "whips a cluster of fists over its rim",
+  "defeated": "wheel lying flat, open hands ringed around it"
+ },
+ {
+  "id": "monk-boss-a",
+  "idle": "sits cross-legged, lifted off the ground by tentacles",
+  "hurt": "carved bone beads shatter across his chest",
+  "debuffed": "props himself on two tentacles, two hanging withered",
+  "cry": "stamps one bare foot, tentacles snapping rigid",
+  "blow": "drops one barnacled fist like a temple stone",
+  "defeated": "toppled backward, tentacles splayed beneath him like roots"
+ },
+ {
+  "id": "monk-boss-b",
+  "idle": "bends its elbows one by one, wrong way",
+  "hurt": "corded flesh unravels, an elbow popping backward",
+  "debuffed": "arms locked in knots, blank head lolling",
+  "cry": "folds its huge hands over its blank face",
+  "blow": "unfolds one many-elbowed arm into a hooking punch",
+  "defeated": "a tangle of slack cords and jutting elbows"
+ }
+]

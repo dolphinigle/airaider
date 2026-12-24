@@ -1,0 +1,158 @@
+[
+ {
+  "id": "berserker-elite-b",
+  "pose": "cry",
+  "like": "",
+  "why": "she hits herself in the jaw"
+ },
+ {
+  "id": "shooter-normal-b",
+  "pose": "cry",
+  "like": "",
+  "why": "slapping her rump is silly, not a threat"
+ },
+ {
+  "id": "sniper-elite-b",
+  "pose": "debuffed",
+  "like": "",
+  "why": "sits on the ground, not still on her feet"
+ },
+ {
+  "id": "thrower-boss-a",
+  "pose": "debuffed",
+  "like": "",
+  "why": "crawls on the ground, too close to his defeated"
+ },
+ {
+  "id": "alchemist-normal-b",
+  "pose": "defeated",
+  "like": "",
+  "why": "snoring on a pillow is asleep, not beaten"
+ },
+ {
+  "id": "alchemist-boss-b",
+  "pose": "hurt",
+  "like": "",
+  "why": "sitting in her own scalding cauldron is slapstick"
+ },
+ {
+  "id": "hexer-boss-a",
+  "pose": "blow",
+  "like": "",
+  "why": "he strangles himself with his own noose"
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "pose": "hurt",
+  "like": "",
+  "why": "dodges her own torch, no blow taken"
+ },
+ {
+  "id": "animal-master-normal-a",
+  "pose": "defeated",
+  "like": "",
+  "why": "needs mud, which is scenery"
+ },
+ {
+  "id": "animal-master-boss-b",
+  "pose": "cry",
+  "like": "",
+  "why": "standing on the bull's back is riding"
+ },
+ {
+  "id": "thrower-boss-a",
+  "pose": "idle",
+  "like": "sniper-elite-b",
+  "why": "too like another (\"picks her teeth with a spear-long arrow\"): both pick their teeth with their own weapon"
+ },
+ {
+  "id": "berserker-boss-b",
+  "pose": "hurt",
+  "like": "rogue-boss-b",
+  "why": "too like another (\"arches back, pearl strand bursting everywhere\"): necklace snaps, its pieces spraying everywhere"
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "pose": "hurt",
+  "like": "rogue-boss-b",
+  "why": "too like another (\"arches back, pearl strand bursting everywhere\"): recoils as her necklace bursts apart"
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "pose": "hurt",
+  "like": "balanced-fighter-boss-a",
+  "why": "too like another (\"too-small breastplate bursts open at the buckles\"): breastplate fastenings give way, plate bursting off"
+ },
+ {
+  "id": "rogue-boss-a",
+  "pose": "debuffed",
+  "like": "balanced-fighter-elite-a",
+  "why": "too like another (\"stoops like an old man, sword as crutch\"): leans on his sword like a walking stick"
+ },
+ {
+  "id": "shooter-boss-a",
+  "pose": "debuffed",
+  "like": "sniper-elite-a",
+  "why": "too like another (\"hangs onto his upright longbow, bare feet dragging\"): droops against his own upright bow"
+ },
+ {
+  "id": "rogue-elite-a",
+  "pose": "debuffed",
+  "like": "support-mage-normal-b",
+  "why": "too like another (\"wobbles, wound up in her own snarled thread\"): barely standing, tangled in own cord"
+ },
+ {
+  "id": "animal-master-boss-a",
+  "pose": "debuffed",
+  "like": "support-mage-normal-b",
+  "why": "too like another (\"wobbles, wound up in her own snarled thread\"): stands wrapped up in his own line"
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "pose": "debuffed",
+  "like": "support-mage-normal-b",
+  "why": "too like another (\"wobbles, wound up in her own snarled thread\"): stumbles, bound by his own wire"
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "pose": "debuffed",
+  "like": "support-mage-boss-b",
+  "why": "too like another (\"huddles over the dying pot, shawl pulled tight\"): huddles around a dying fire in its vessel"
+ },
+ {
+  "id": "berserker-elite-b",
+  "pose": "cry",
+  "like": "monk-normal-a",
+  "why": "too like another (\"taps his own chin, offering a free punch\"): touches own jaw, inviting a punch"
+ },
+ {
+  "id": "alchemist-boss-b",
+  "pose": "cry",
+  "like": "hexer-boss-b",
+  "why": "too like another (\"beats the empty bowl with a crown spoon\"): bangs a spoon against an empty-sounding vessel"
+ },
+ {
+  "id": "support-mage-elite-a",
+  "pose": "blow",
+  "like": "area-damage-wizard-boss-b",
+  "why": "too like another (\"wheels the blazing lantern overhead on its chain\"): whirls a burning metal vessel on its chain"
+ },
+ {
+  "id": "sniper-boss-a",
+  "pose": "defeated",
+  "like": "heavyweight-elite-a",
+  "why": "too like another (\"kneels dead still, slumped against his planted greatsword\"): kneels dead, slumped against his upright weapon"
+ },
+ {
+  "id": "animal-master-boss-a",
+  "pose": "defeated",
+  "like": "animal-master-elite-a",
+  "why": "too like another (\"lies pillowed on his fallen bear, chain slack\"): lies against his big beast, lead gone slack"
+ },
+ {
+  "id": "support-mage-boss-b",
+  "pose": "defeated",
+  "like": "area-damage-wizard-boss-b",
+  "why": "too like another (\"lies coiled around her cold, dented lantern\"): body curled around her cold fire vessel"
+ }
+]

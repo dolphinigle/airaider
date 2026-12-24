@@ -1,0 +1,290 @@
+[
+ {
+  "id": "animal-master-boss-b",
+  "pose": "blow",
+  "like": "",
+  "why": "she is riding the bat"
+ },
+ {
+  "id": "animal-master-boss-b",
+  "pose": "hurt",
+  "like": "",
+  "why": "knocked off her bat means she was riding"
+ },
+ {
+  "id": "animal-master-boss-b",
+  "pose": "debuffed",
+  "like": "",
+  "why": "lies limp on the bat, mounted and looks defeated"
+ },
+ {
+  "id": "berserker-boss-b",
+  "pose": "blow",
+  "like": "",
+  "why": "full spin, then downward chop: two movements"
+ },
+ {
+  "id": "sniper-normal-b",
+  "pose": "idle",
+  "like": "",
+  "why": "asleep, at rest instead of dangerous"
+ },
+ {
+  "id": "sniper-elite-b",
+  "pose": "blow",
+  "like": "",
+  "why": "yawning while firing is silly, two actions at once"
+ },
+ {
+  "id": "summoner-boss-b",
+  "pose": "idle",
+  "like": "",
+  "why": "hanging needs a ceiling or beam to hang from"
+ },
+ {
+  "id": "support-mage-boss-b",
+  "pose": "cry",
+  "like": "",
+  "why": "shows her kin, who are not there"
+ },
+ {
+  "id": "monk-boss-b",
+  "pose": "idle",
+  "like": "hexer-boss-b",
+  "why": "too like another (\"weaves a red cat's cradle between her fingers\"): red thread stretched between both hands"
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "pose": "idle",
+  "like": "support-mage-boss-b",
+  "why": "too like another (\"counts her floating blood drops like children\"): calmly watching blood drops float around"
+ },
+ {
+  "id": "support-mage-normal-a",
+  "pose": "hurt",
+  "like": "hexer-elite-a",
+  "why": "too like another (\"shields the violin with his back, shirt ripping\"): body shields the instrument, clothing rips"
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "pose": "hurt",
+  "like": "support-mage-boss-b",
+  "why": "too like another (\"sways back, pearl strands bursting everywhere\"): rocks back as necklace bursts apart"
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "pose": "debuffed",
+  "like": "frontline-mage-elite-a",
+  "why": "too like another (\"struggles with a greatsword sagging like taffy\"): held weapon goes soft and bends"
+ },
+ {
+  "id": "alchemist-boss-a",
+  "pose": "debuffed",
+  "like": "witch-shaman-normal-b",
+  "why": "too like another (\"wobbles, tangled in her own measuring tape\"): tangled in own loose strips"
+ },
+ {
+  "id": "hexer-boss-b",
+  "pose": "debuffed",
+  "like": "witch-shaman-normal-b",
+  "why": "too like another (\"wobbles, tangled in her own measuring tape\"): tangled in own working thread or tape"
+ },
+ {
+  "id": "guardian-boss-a",
+  "pose": "debuffed",
+  "like": "thrower-boss-a",
+  "why": "too like another (\"carries the headstone on his bowed back\"): bowed under own heavy slab on back"
+ },
+ {
+  "id": "guardian-normal-a",
+  "pose": "debuffed",
+  "like": "guardian-elite-a",
+  "why": "too like another (\"hangs over the coffin lid, sword trailing\"): sags over the top of his shield"
+ },
+ {
+  "id": "berserker-elite-b",
+  "pose": "debuffed",
+  "like": "berserker-elite-b",
+  "why": "too like another (\"hugs the upright falchion, queasy and drooping\"): weakly hugs her own big weapon"
+ },
+ {
+  "id": "animal-master-elite-a",
+  "pose": "debuffed",
+  "like": "animal-master-boss-b",
+  "why": "too like another (\"lies limp across the bat's drooping back\"): slumped limp across the beast's back"
+ },
+ {
+  "id": "alchemist-elite-b",
+  "pose": "cry",
+  "like": "alchemist-normal-a",
+  "why": "too like another (\"spits brandy over a flame, breathing fire\"): breathes out a burst of fire"
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "pose": "cry",
+  "like": "berserker-elite-a",
+  "why": "too like another (\"beats his bare chest with the axe butts\"): beats own chest"
+ },
+ {
+  "id": "thrower-normal-b",
+  "pose": "cry",
+  "like": "thrower-normal-a",
+  "why": "too like another (\"clangs two horseshoes together like a bell\"): bangs two of own weapons together"
+ },
+ {
+  "id": "guardian-normal-b",
+  "pose": "cry",
+  "like": "thrower-normal-a",
+  "why": "too like another (\"clangs two horseshoes together like a bell\"): clashes paired metal gear together"
+ },
+ {
+  "id": "guardian-normal-a",
+  "pose": "cry",
+  "like": "guardian-elite-a",
+  "why": "too like another (\"raps the coffin lid with his sword pommel\"): knocks on own shield with weapon"
+ },
+ {
+  "id": "alchemist-normal-b",
+  "pose": "cry",
+  "like": "witch-shaman-boss-b",
+  "why": "too like another (\"drums the ladle on the basin, wailing\"): bangs ladle on own vessel"
+ },
+ {
+  "id": "rogue-elite-b",
+  "pose": "cry",
+  "like": "shooter-boss-b",
+  "why": "too like another (\"sweeps off her plumed hat, rallying the musketeers\"): waves hat to rally the others"
+ },
+ {
+  "id": "summoner-boss-b",
+  "pose": "cry",
+  "like": "animal-master-boss-b",
+  "why": "too like another (\"shrieks in chorus with the gigantic red bat\"): shrieks in chorus with her bats"
+ },
+ {
+  "id": "summoner-normal-a",
+  "pose": "blow",
+  "like": "summoner-boss-b",
+  "why": "too like another (\"snaps her enormous wings open, brood hurtling out\"): wings or cloak snap open, bats burst out"
+ },
+ {
+  "id": "animal-master-normal-b",
+  "pose": "blow",
+  "like": "animal-master-normal-a",
+  "why": "too like another (\"flings out his gloved arm, ravens streaming forth\"): launches bird from the gloved arm"
+ },
+ {
+  "id": "animal-master-elite-b",
+  "pose": "blow",
+  "like": "animal-master-elite-a",
+  "why": "too like another (\"lets the chain run, crocodile lunging jaws-first\"): releases chain, beast lunges forward"
+ },
+ {
+  "id": "alchemist-normal-b",
+  "pose": "blow",
+  "like": "witch-shaman-boss-b",
+  "why": "too like another (\"flings boiling blood with the bone ladle\"): flings scalding liquid with a ladle"
+ },
+ {
+  "id": "monk-boss-b",
+  "pose": "blow",
+  "like": "monk-elite-a",
+  "why": "too like another (\"pushes one open claw slowly, heavily forward\"): open palm pushed straight forward"
+ },
+ {
+  "id": "rogue-elite-a",
+  "pose": "defeated",
+  "like": "shooter-boss-b",
+  "why": "too like another (\"lies on her back, plumed hat over her face\"): lies with own item covering the face"
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "pose": "defeated",
+  "like": "shooter-boss-b",
+  "why": "too like another (\"lies on her back, plumed hat over her face\"): on back, own item over the face"
+ },
+ {
+  "id": "shooter-elite-a",
+  "pose": "defeated",
+  "like": "support-mage-elite-a",
+  "why": "too like another (\"lies at attention, the bat crest snapped off\"): lies rigidly straight, as if at attention"
+ },
+ {
+  "id": "thrower-normal-b",
+  "pose": "defeated",
+  "like": "rogue-normal-b",
+  "why": "too like another (\"curled up like a cat among crystal shards\"): curled up like a sleeping animal"
+ },
+ {
+  "id": "summoner-boss-b",
+  "pose": "defeated",
+  "like": "summoner-normal-a",
+  "why": "too like another (\"flat under his cloak, one small bat perched on top\"): flat under wings, small bats on top"
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "pose": "defeated",
+  "like": "guardian-boss-a",
+  "why": "too like another (\"kneels lifeless, forehead against the upright greatshield\"): kneels dead, propped on upright gear"
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "pose": "defeated",
+  "like": "guardian-boss-a",
+  "why": "too like another (\"kneels lifeless, forehead against the upright greatshield\"): dead on knees against grounded gear"
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "pose": "defeated",
+  "like": "summoner-boss-a",
+  "why": "too like another (\"a crimson robe of dust, crown inside the chalice\"): empty garment of ash beside signature item"
+ },
+ {
+  "id": "hexer-boss-a",
+  "pose": "defeated",
+  "like": "summoner-boss-a",
+  "why": "too like another (\"a crimson robe of dust, crown inside the chalice\"): only an empty robe and items remain"
+ },
+ {
+  "id": "rogue-boss-a",
+  "pose": "defeated",
+  "like": "summoner-boss-a",
+  "why": "too like another (\"a crimson robe of dust, crown inside the chalice\"): body gone, empty cape and weapon left"
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "pose": "defeated",
+  "like": "summoner-boss-a",
+  "why": "too like another (\"a crimson robe of dust, crown inside the chalice\"): only crimson cloth and blood vessel left"
+ },
+ {
+  "id": "monk-boss-b",
+  "pose": "defeated",
+  "like": "summoner-boss-a",
+  "why": "too like another (\"a crimson robe of dust, crown inside the chalice\"): crumbled to dust, only adornments left"
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "pose": "defeated",
+  "like": "shooter-normal-a",
+  "why": "too like another (\"sits slumped, blunderbuss in his lap, smoking faintly\"): sits slumped, weapon across the lap"
+ },
+ {
+  "id": "alchemist-boss-b",
+  "pose": "defeated",
+  "like": "witch-shaman-boss-a",
+  "why": "too like another (\"lies overgrown by withered vines and black roses\"): body overgrown by own plants"
+ },
+ {
+  "id": "animal-master-normal-b",
+  "pose": "defeated",
+  "like": "animal-master-boss-b",
+  "why": "too like another (\"covered by the fallen red bat's scarred wing\"): lies covered by the creature's wing"
+ },
+ {
+  "id": "shooter-elite-b",
+  "pose": "defeated",
+  "like": "monk-elite-b",
+  "why": "too like another (\"folded over one outstretched leg, a dying swan\"): folded forward over outstretched legs"
+ }
+]

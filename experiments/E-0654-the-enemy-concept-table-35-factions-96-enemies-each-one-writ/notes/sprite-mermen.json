@@ -1,0 +1,164 @@
+[
+ {
+  "id": "monk-boss-a",
+  "pose": "blow",
+  "like": "",
+  "why": "shows the foe who is being thrown"
+ },
+ {
+  "id": "berserker-elite-b",
+  "pose": "blow",
+  "like": "",
+  "why": "side-to-side shaking, not one movement; implies seized prey"
+ },
+ {
+  "id": "sniper-elite-a",
+  "pose": "idle",
+  "like": "",
+  "why": "tasting the water needs water around it"
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "pose": "debuffed",
+  "like": "",
+  "why": "lies on the ground, reads like defeated"
+ },
+ {
+  "id": "support-mage-elite-a",
+  "pose": "cry",
+  "like": "",
+  "why": "frantic applause is silly, not a battle cry"
+ },
+ {
+  "id": "animal-master-elite-b",
+  "pose": "hurt",
+  "like": "animal-master-boss-a",
+  "why": "too like another (\"slams back against the kraken, gold collar cracking\"): both knocked back into their own octopus's arms"
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "pose": "debuffed",
+  "like": "sniper-normal-b",
+  "why": "too like another (\"clings to her tall bow like a railing\"): both cling to a tall upright weapon for support"
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "pose": "debuffed",
+  "like": "frontline-mage-normal-a",
+  "why": "too like another (\"shakes his hilt, the blade only dribbling\"): both fuss over a water weapon that only drips"
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "pose": "debuffed",
+  "like": "witch-shaman-boss-b",
+  "why": "too like another (\"blows on sputtering green sparks in her palms\"): both blow on their failing hands to rekindle them"
+ },
+ {
+  "id": "sniper-boss-a",
+  "pose": "cry",
+  "like": "frontline-mage-elite-a",
+  "why": "too like another (\"snaps his betta fins open, flaunting his spear\"): both snap showy fins fully open"
+ },
+ {
+  "id": "support-mage-boss-a",
+  "pose": "cry",
+  "like": "animal-master-boss-a",
+  "why": "too like another (\"sounds the gold horn, kraken arms rising\"): both sound a long horn blast"
+ },
+ {
+  "id": "shooter-normal-b",
+  "pose": "cry",
+  "like": "animal-master-boss-a",
+  "why": "too like another (\"sounds the gold horn, kraken arms rising\"): pipe blown as a war horn, same horn call"
+ },
+ {
+  "id": "sniper-normal-b",
+  "pose": "cry",
+  "like": "animal-master-elite-b",
+  "why": "too like another (\"whistles two-fingered, octopus brandishing stolen weapons\"): both whistle through their fingers"
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "pose": "cry",
+  "like": "monk-boss-b",
+  "why": "too like another (\"sweeps both arms up, a wave cresting behind\"): both spread arms as water rises behind"
+ },
+ {
+  "id": "thrower-normal-b",
+  "pose": "cry",
+  "like": "witch-shaman-normal-a",
+  "why": "too like another (\"stomps in a circle, rattling above his head\"): both shake rattles as their war cry"
+ },
+ {
+  "id": "animal-master-normal-a",
+  "pose": "cry",
+  "like": "guardian-normal-a",
+  "why": "too like another (\"bangs trident shaft against the turtle shell\"): both bang a weapon shaft on a shell"
+ },
+ {
+  "id": "frontline-mage-normal-b",
+  "pose": "cry",
+  "like": "berserker-normal-a",
+  "why": "too like another (\"rakes both toothed clubs together, howling\"): both scrape paired weapons together, teeth bared or howling"
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "pose": "cry",
+  "like": "area-damage-wizard-normal-a",
+  "why": "too like another (\"heaves his staff up, water climbing around it\"): both raise a rod with water climbing it"
+ },
+ {
+  "id": "guardian-boss-a",
+  "pose": "cry",
+  "like": "heavyweight-elite-b",
+  "why": "too like another (\"holds the jawbone open around her snarling face\"): both roar through a whale's open jaws"
+ },
+ {
+  "id": "thrower-normal-a",
+  "pose": "blow",
+  "like": "thrower-elite-a",
+  "why": "too like another (\"hurls a barbed harpoon, chain streaming behind it\"): both hurl a javelin-like shaft; the chain adds character"
+ },
+ {
+  "id": "thrower-boss-b",
+  "pose": "defeated",
+  "like": "thrower-normal-a",
+  "why": "too like another (\"lies netted like his own catch, javelins strewn\"): both lie caught in their own net"
+ },
+ {
+  "id": "thrower-elite-a",
+  "pose": "defeated",
+  "like": "witch-shaman-normal-b",
+  "why": "too like another (\"lies wound in her own unravelled cord\"): both lie wound in their own line"
+ },
+ {
+  "id": "support-mage-boss-b",
+  "pose": "defeated",
+  "like": "balanced-fighter-boss-a",
+  "why": "too like another (\"lies under his cape, broken crown beside him\"): both lie with fallen crown beside them"
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "pose": "defeated",
+  "like": "single-target-wizard-normal-b",
+  "why": "too like another (\"lies curled around her dull, grounded pearl\"): both lie curled round their dead magic item"
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "pose": "defeated",
+  "like": "alchemist-elite-b",
+  "why": "too like another (\"lies empty as a burst, prickly bag\"): both lie flat like an emptied bag"
+ },
+ {
+  "id": "monk-elite-a",
+  "pose": "defeated",
+  "like": "sniper-elite-b",
+  "why": "too like another (\"lies on its back, legs folded, claw agape\"): both crustaceans on their backs, limbs folded"
+ },
+ {
+  "id": "frontline-mage-normal-a",
+  "pose": "defeated",
+  "like": "frontline-mage-normal-b",
+  "why": "too like another (\"lies on her front, daggers melted to puddles\"): both lie face down, blades turned to puddles"
+ }
+]

@@ -1,0 +1,866 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "idle": "traces his own name carved in the slab",
+  "hurt": "skids backward, slab chipping, cloak shredding into sparks",
+  "debuffed": "moss swallows his slab, gold light flickering thin",
+  "cry": "pounds the slab's carvings with his fist",
+  "blow": "shoves the grave slab forward like a ram",
+  "defeated": "lies flat beneath his slab, properly buried"
+ },
+ {
+  "id": "guardian-normal-b",
+  "idle": "restacks its own top stone, slowly turning",
+  "hurt": "middle stone knocked out, the rest wobbling",
+  "debuffed": "stones sink low, barely hovering, cord slack",
+  "cry": "clacks all its stones together in rhythm",
+  "blow": "slings its heaviest stone out on the cord",
+  "defeated": "stones lying in a neat row, eyes shut"
+ },
+ {
+  "id": "guardian-elite-a",
+  "idle": "chews a tuft of its own moss",
+  "hurt": "shell cracks, clods and paper strips flying",
+  "debuffed": "moss browning, chin dragging along the ground",
+  "cry": "stamps its forefeet, shaking the straw rope",
+  "blow": "barges sideways, ramming with its hill shell",
+  "defeated": "shell lies overturned like an empty bowl"
+ },
+ {
+  "id": "guardian-elite-b",
+  "idle": "drums plank fingers while its faces take watches",
+  "hurt": "three faces knocked askew, paint chips flying",
+  "debuffed": "faces droop asleep, plank hands scraping the ground",
+  "cry": "claps its plank hands, all three faces chanting",
+  "blow": "swats one plank hand flat like a flyswatter",
+  "defeated": "three separate heads scattered beside split planks"
+ },
+ {
+  "id": "guardian-boss-a",
+  "idle": "rests both slabs like gateposts, cloud circling him",
+  "hurt": "cliff chest splits, snow mantle sliding off",
+  "debuffed": "ivy withers, slabs slipping down his thighs",
+  "cry": "grinds slab on slab, shedding an avalanche",
+  "blow": "drives a slate slab edge-first into the ground",
+  "defeated": "a rockslide heap, jade belt draped over it"
+ },
+ {
+  "id": "guardian-boss-b",
+  "idle": "strokes new leaves sprouting on her shield",
+  "hurt": "recoils as bark splinters and acorn strands snap",
+  "debuffed": "shield leaves yellow and fall, antlers bowing",
+  "cry": "rattles her golden acorns, shield bursting into leaf",
+  "blow": "rams the bark shield forward, roots trailing",
+  "defeated": "lies beneath her fallen shield, oak saplings sprouting through"
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "idle": "sways side to side, log arms creaking",
+  "hurt": "spins half round, charms and splinters flying",
+  "debuffed": "tilts like a rotten post, mushrooms sprouting",
+  "cry": "snaps its carved jaws, charms rattling like teeth",
+  "blow": "swings one log up from below",
+  "defeated": "split lengthwise into firewood, carved snarl in halves"
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "idle": "squats low, throat pouch slowly swelling",
+  "hurt": "flips onto its boulder, pale belly showing",
+  "debuffed": "tongue lolling, skin dried dull and cracked",
+  "cry": "balloons its throat with a thunderous croak",
+  "blow": "belly-flops down from a high leap",
+  "defeated": "a mossy boulder sitting in a puddle"
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "idle": "rolls hailstones around in its huge palms",
+  "hurt": "cloud punched hollow, bronze mask spinning loose",
+  "debuffed": "fists melting, drizzling thin grey rain",
+  "cry": "beats its cloud chest, lightning flickering inside",
+  "blow": "hurls a hail fist in a straight punch",
+  "defeated": "two great hail fists half melted, cloud rained out"
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "idle": "sits on her standing stone, tossing an ember",
+  "hurt": "doubles over, bead necklaces bursting, skirt tearing",
+  "debuffed": "drags the stone behind her, embers greying",
+  "cry": "slaps the glowing runes and bellows ancestral names",
+  "blow": "swings the standing stone round at hip height",
+  "defeated": "standing stone upright over a mound of ash"
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "idle": "rakes its claws down its own bark",
+  "hurt": "bark bursts from its shoulder, amber light spilling",
+  "debuffed": "yawns, swaying half into hibernation, amber light dimming",
+  "cry": "slams both forepaws down, roots erupting around them",
+  "blow": "scoops a root-clawed paw upward through the earth",
+  "defeated": "empty bark bear-skin spread flat like a rug"
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "idle": "breathes slow fog through its raised trunk",
+  "hurt": "stumbles sideways, tusk chipped, blanket ripping",
+  "debuffed": "legs thinning to mist, tusks dragging it down",
+  "cry": "trumpets a rolling bank of fog",
+  "blow": "sweeps its stone tusks sideways, ploughing up slabs",
+  "defeated": "stone tusks curving up from an empty blanket"
+ },
+ {
+  "id": "rogue-normal-a",
+  "idle": "grooms its thorn claws, leaf tail twitching",
+  "hurt": "bursts half apart into tumbling leaves",
+  "debuffed": "leaves turn brown and soggy, tail limp",
+  "cry": "yaps, whipping its tail into a leaf whirlwind",
+  "blow": "pounces nose-down, thorn claws first",
+  "defeated": "a raked leaf pile with thorns poking out"
+ },
+ {
+  "id": "rogue-normal-b",
+  "idle": "whets its blackthorn on the acorn cap",
+  "hurt": "tumbles through the air, cap knocked off",
+  "debuffed": "glows faintly, blackthorn too heavy to lift",
+  "cry": "salutes with its blackthorn, squeaking a duel challenge",
+  "blow": "slashes the blackthorn down in a tiny arc",
+  "defeated": "acorn cap upturned, a wisp of smoke rising"
+ },
+ {
+  "id": "rogue-elite-a",
+  "idle": "crouches motionless, daggers crossed over his knees",
+  "hurt": "arches backward, collar tiles scattering, smoke torn",
+  "debuffed": "smoke clings like bandages, binding his legs",
+  "cry": "scrapes dagger along dagger, eyes blazing jade",
+  "blow": "drags one bronze dagger upward, claw-like",
+  "defeated": "tiled collar and crossed daggers in thinning smoke"
+ },
+ {
+  "id": "rogue-elite-b",
+  "idle": "balances a hairpin blade on one fingertip",
+  "hurt": "reels, a long sleeve ripping into petals",
+  "debuffed": "tangled in her own sleeves, petals wilting",
+  "cry": "throws both sleeves skyward, raining petals",
+  "blow": "stabs a hairpin backward beneath her arm",
+  "defeated": "sunk in a dancer's last bow, sleeves pooled"
+ },
+ {
+  "id": "rogue-boss-a",
+  "idle": "sits half invisible, only its front showing",
+  "hurt": "twists in midair, birch bark peeling away",
+  "debuffed": "flickers in patches, unable to vanish, limping",
+  "cry": "screams with ears flat, bark bristling upright",
+  "blow": "springs with jaws open for the throat",
+  "defeated": "curls of empty birch bark around white fangs"
+ },
+ {
+  "id": "rogue-boss-b",
+  "idle": "hangs wrapped in her wings, sickles peeking out",
+  "hurt": "spirals downward, wing torn, dust puffing out",
+  "debuffed": "wings bald of dust, fluttering just off the ground",
+  "cry": "flares her wings, their eyespots glaring",
+  "blow": "spins like a falling seed, sickles whirling",
+  "defeated": "folded beneath her wings like a grey shroud"
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "idle": "trims a stray hawthorn twig from his wreath",
+  "hurt": "staggers, waistcoat ripping, blossom knocked loose",
+  "debuffed": "brambles creep up his legs, blossoms browning",
+  "cry": "raises the billhook, a hawthorn hedge springing up",
+  "blow": "hooks the billhook low, reaping at the ankles",
+  "defeated": "slumped against his planted billhook, turning to leaves"
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "idle": "rests a foot on the spear's crossbar",
+  "hurt": "folds around the blow, girdle tearing, snowflakes bursting",
+  "debuffed": "shivers, frost creeping along her spear",
+  "cry": "beats the spear butt on the ground, singing",
+  "blow": "drives the boar spear upward from a crouch",
+  "defeated": "kneels bowed over her spear, melting into snow"
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "idle": "hovers on one toe, glaive balanced behind his shoulders",
+  "hurt": "bursts into mist at the waist, mask cracking",
+  "debuffed": "flickers faintly, glaive slipping through his fading fingers",
+  "cry": "traces a full moon overhead with the glaive",
+  "blow": "pirouettes low, glaive sweeping a full silver circle",
+  "defeated": "silver leaf mask lying beside the dimmed glaive"
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "idle": "sniffs the air, sickle sword over his shoulder",
+  "hurt": "thrown onto all fours, necklace teeth scattering",
+  "debuffed": "wolf tracks fade from his body, ears drooping",
+  "cry": "bites the bronze blade, glowing tracks racing outward",
+  "blow": "yanks the sickle sword back in a hooking cut",
+  "defeated": "curled like a sleeping wolf, crumbling to ash"
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "idle": "lets a songbird perch on his antlers",
+  "hurt": "skull wrenched aside, antler tine snapping, leaves flying",
+  "debuffed": "leaf mantle turns autumn-bare, greatsword dragging behind",
+  "cry": "points the greatsword outward, demanding a challenger",
+  "blow": "cleaves the greatsword diagonally from shoulder to hip",
+  "defeated": "greatsword standing in a leaf mound, skull against it"
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "idle": "sits on empty air as if enthroned",
+  "hurt": "phoenix crown flies off, robe tearing at the sash",
+  "debuffed": "light flickers, crown slipping, jade sword clouding",
+  "cry": "unfurls phoenix wings of light behind her",
+  "blow": "sweeps the jade sword level, crimson tassel streaming",
+  "defeated": "empty robe spread around crown and jade sword"
+ },
+ {
+  "id": "sniper-normal-a",
+  "idle": "kneels in mist, bow laid across his lap",
+  "hurt": "topples sideways, robe tearing into indigo wisps",
+  "debuffed": "nocks an arrow of light that droops limp",
+  "cry": "claps twice in prayer, indigo mist surging up",
+  "blow": "looses one level arrow, bow spinning in his grip",
+  "defeated": "unstrung bow lying across empty pleated trousers"
+ },
+ {
+  "id": "sniper-normal-b",
+  "idle": "lets a golden leaf settle on her bow",
+  "hurt": "whirls round, gown hem ripping into leaves",
+  "debuffed": "honey light clots, her bow arm turning wooden",
+  "cry": "kisses an amber arrowhead until it blazes",
+  "blow": "looses a high shot, bending back like a reed",
+  "defeated": "gown emptied into drifting leaves, one amber arrowhead glowing"
+ },
+ {
+  "id": "sniper-elite-a",
+  "idle": "stands on one leg, preening its reed feathers",
+  "hurt": "buckles backward, woven reeds snapping loose",
+  "debuffed": "neck sags in a knot, reeds fraying",
+  "cry": "spreads its reed wings, jade light blazing between",
+  "blow": "thrusts its neck straight, beak firing jade light",
+  "defeated": "an unravelled reed bundle with a silver beak"
+ },
+ {
+  "id": "sniper-elite-b",
+  "idle": "swivels its floating head slowly all the way round",
+  "hurt": "head knocked upside down, bone beads flying",
+  "debuffed": "one eye dark, head sinking onto its post",
+  "cry": "hoots, eyes flashing wide like twin beacons",
+  "blow": "jabs its head forward, eyes lancing one beam",
+  "defeated": "carved head face down, eye sockets empty"
+ },
+ {
+  "id": "sniper-boss-a",
+  "idle": "scrapes frost off a spear-long arrow",
+  "hurt": "lurches back, frosted ivy shattering off his shoulders",
+  "debuffed": "hunches under heavy ice, bowstring frozen stiff",
+  "cry": "caws, raising a blizzard from his mantle",
+  "blow": "stoops and shoots an arrow straight down",
+  "defeated": "raven skull in a snowdrift, black horns jutting"
+ },
+ {
+  "id": "sniper-boss-b",
+  "idle": "balances a man-long dart upright on her palm",
+  "hurt": "staggers, heron feathers and sparks bursting from her crown",
+  "debuffed": "wilted heron plumes blind her, long dart wobbling",
+  "cry": "ululates, heron crown fanning out in blazing light",
+  "blow": "whips the spear-thrower overhead, launching the dart",
+  "defeated": "sprawls beside her snapped dart, heron crown fallen"
+ },
+ {
+  "id": "shooter-normal-a",
+  "idle": "nudges its slipping pinecone helmet back up",
+  "hurt": "rolls away like a ball, needles shedding",
+  "debuffed": "sneezes, quills dropping out in bald patches",
+  "cry": "stamps tiny feet, rattling every quill",
+  "blow": "somersaults forward, quills shooting off its spinning back",
+  "defeated": "flat on its belly, bald, under the pinecone"
+ },
+ {
+  "id": "shooter-normal-b",
+  "idle": "sharpens its chisel beak on its own foot",
+  "hurt": "tumbles tail over crest, neck beads scattering",
+  "debuffed": "totters dizzily, beak hanging crooked, crest faded",
+  "cry": "drums its beak on its own hollow chest",
+  "blow": "jerks its head forward, spitting a splinter stream",
+  "defeated": "a tipped wooden peg, stubby feet sticking up"
+ },
+ {
+  "id": "shooter-elite-a",
+  "idle": "stalks in place, blowpipe balanced across his shoulders",
+  "hurt": "jaguar mask knocked sideways, dart case bursting",
+  "debuffed": "turquoise light ripples apart, blowpipe trailing behind him",
+  "cry": "drops to all fours, jaguar mask snarling",
+  "blow": "whips the blowpipe sideways, spitting darts mid-sweep",
+  "defeated": "slumped over his upright blowpipe, turquoise light fading"
+ },
+ {
+  "id": "shooter-elite-b",
+  "idle": "warms her horn bow over a smouldering hem",
+  "hurt": "skids backward, hip cloth ripping into cinders",
+  "debuffed": "blows on dying ember arrows, shoulders sagging",
+  "cry": "breathes fire along her bow until it glows",
+  "blow": "snaps off an ember arrow in mid-leap",
+  "defeated": "kneels slumped, burnt to a crimson-veined ash figure"
+ },
+ {
+  "id": "shooter-boss-a",
+  "idle": "coils and uncoils its bramble arms like whips",
+  "hurt": "bramble arm torn open, red haws spraying",
+  "debuffed": "brambles tangle round its own body, leaves shrivelling",
+  "cry": "spreads its leaf cloak, thorns sprouting all over",
+  "blow": "lashes a bramble arm forward, thorns streaming off",
+  "defeated": "a collapsed bramble thicket, red eyes gone dark"
+ },
+ {
+  "id": "shooter-boss-b",
+  "idle": "hovers in place, wings a jade blur",
+  "hurt": "bowls over in midair, jade plumage bursting",
+  "debuffed": "perches grounded and ruffled, wings trailing, colour dulled",
+  "cry": "shrills, fanning every feather into a blazing halo",
+  "blow": "dives beak-first, feathers streaking ahead like daggers",
+  "defeated": "crumpled on its breast, beak stuck in earth"
+ },
+ {
+  "id": "thrower-normal-a",
+  "idle": "juggles one acorn, cheeks stuffed with others",
+  "hurt": "somersaults, satchel bursting, acorns bouncing everywhere",
+  "debuffed": "clutches a sputtering acorn, tail shedding red leaves",
+  "cry": "chatters, drumming two acorns together",
+  "blow": "hurls both acorns down from overhead",
+  "defeated": "asleep-looking in its spilled satchel, tail over nose"
+ },
+ {
+  "id": "thrower-normal-b",
+  "idle": "rolls a river stone across its belly",
+  "hurt": "splashes apart at the side, scarf unravelling",
+  "debuffed": "tail drags like lead, body turning muddy",
+  "cry": "slaps its broad tail, whistling through its teeth",
+  "blow": "bats a river stone with its swinging tail",
+  "defeated": "a puddle with waterweed scarf and smooth stones"
+ },
+ {
+  "id": "thrower-elite-a",
+  "idle": "rubs a sprouting antler against its shoulder",
+  "hurt": "stumbles, belt bells tearing off, moss flying",
+  "debuffed": "stunted antlers sprout crooked, bells hanging silent",
+  "cry": "clashes its two broken antlers above its skull",
+  "blow": "flings a broken antler spinning sidearm",
+  "defeated": "antlerless skull sunk in a cream moss mound"
+ },
+ {
+  "id": "thrower-elite-b",
+  "idle": "picks its needle teeth with a spear prong",
+  "hurt": "one stilt leg snaps, shells flying off",
+  "debuffed": "stilt legs splay wide, back spears wilting",
+  "cry": "gurgles, swinging its shell-hung net overhead",
+  "blow": "hurls a three-pronged spear, stilt legs striding wide",
+  "defeated": "long reed legs folded under a fishing net"
+ },
+ {
+  "id": "thrower-boss-a",
+  "idle": "tosses a boulder lightly like an apple",
+  "hurt": "ram horn cracks off, granite chips showering",
+  "debuffed": "sinks to one knee, granite crumbling to gravel",
+  "cry": "butts its own boulder with its ram horns",
+  "blow": "slings the boulder up from between its knees",
+  "defeated": "sits slumped, turned to plain rock, boulder in lap"
+ },
+ {
+  "id": "thrower-boss-b",
+  "idle": "glides back and forth, ice spear shouldered",
+  "hurt": "wipes out, one ski flying, fur collar torn",
+  "debuffed": "wobbles on crossed skis, ice spear melting thin",
+  "cry": "yodels, thumping her ice spear against a ski",
+  "blow": "hurls an ice spear from a gliding lunge",
+  "defeated": "crossed skis upright beside her snow-dusted body"
+ },
+ {
+  "id": "alchemist-normal-a",
+  "idle": "blows smoke rings, peeking under its lily hat",
+  "hurt": "squashed flat like a cushion, gas squirting out",
+  "debuffed": "deflates wrinkled, reed pipe dribbling weak bubbles",
+  "cry": "lights its own gas, cackling inside blue flame",
+  "blow": "puffs a flaming gas bubble from its pipe",
+  "defeated": "lily pad hat over a fizzling bog puddle"
+ },
+ {
+  "id": "alchemist-normal-b",
+  "idle": "stirs the sap inside its own pot shell",
+  "hurt": "ducks into its cracking pot, sap leaking",
+  "debuffed": "eyestalks droop crossed, pot shell sliding off sideways",
+  "cry": "boils its pot over, eyestalks stiff with rage",
+  "blow": "cracks a sap string like a whip",
+  "defeated": "broken red potsherds in a cooled amber pool"
+ },
+ {
+  "id": "alchemist-elite-a",
+  "idle": "juggles three dripping gourds without blinking",
+  "hurt": "reels, bandolier snapping, gourds popping green",
+  "debuffed": "sways green-faced, hugging a leaking gourd",
+  "cry": "belches a towering plume of green fire",
+  "blow": "spits green liquor in a burning arc",
+  "defeated": "flat on his back, empty gourd on his belly"
+ },
+ {
+  "id": "alchemist-elite-b",
+  "idle": "feeds herself a glowing grape from her wreath",
+  "hurt": "jar shatters in her arms, linen shift splitting",
+  "debuffed": "grapes shrivel to raisins, wine slopping from her jar",
+  "cry": "treads phantom grapes, violet juice splashing high",
+  "blow": "flings a slim wine jar backhanded",
+  "defeated": "wreath floating on a spreading violet wine pool"
+ },
+ {
+  "id": "alchemist-boss-a",
+  "idle": "studies a trapped insect in his amber necklace",
+  "hurt": "amber mask chips, necklaces bursting into golden beads",
+  "debuffed": "bows under his amber necklaces, flask gone cloudy",
+  "cry": "crushes raw amber in his fist, light erupting",
+  "blow": "sweeps his flask round, boiling resin ribboning out",
+  "defeated": "sealed kneeling inside a lump of clouded amber"
+ },
+ {
+  "id": "alchemist-boss-b",
+  "idle": "lies sprawled, poison bubbling through its glassy belly",
+  "hurt": "glassy belly dents, bog flowers flung off",
+  "debuffed": "belly clouded grey, legs sliding out sideways",
+  "cry": "rears up, belly glowing, gargling its poison",
+  "blow": "clamps its wide toothless jaws shut, poison squirting",
+  "defeated": "a deflated glassy skin beneath white bog flowers"
+ },
+ {
+  "id": "hexer-normal-a",
+  "idle": "dozes, bell rocking like a cradle",
+  "hurt": "bell dented and spinning, wisp rattled inside",
+  "debuffed": "bell sags to the ground, glow barely showing",
+  "cry": "tolls its bell until the air ripples",
+  "blow": "swings the clapper sideways into its bell",
+  "defeated": "cracked bell on its side, white cord limp"
+ },
+ {
+  "id": "hexer-normal-b",
+  "idle": "hangs dead still, only its grass fringe drifting",
+  "hurt": "wood splits between the eyes, straw flying",
+  "debuffed": "tilts askew, one ringed eye flickering out",
+  "cry": "flares its grass fringe wide like a mane",
+  "blow": "pours a beam of pale light from its eyes",
+  "defeated": "toppled face down, grass fringe splayed like roots"
+ },
+ {
+  "id": "hexer-elite-a",
+  "idle": "writes a slow column of characters on air",
+  "hurt": "gauze cap knocked off, silk sleeve tearing into ink",
+  "debuffed": "his own written words crawl over him, weighing",
+  "cry": "paints a giant glaring eye in the air",
+  "blow": "slashes one long brushstroke of black ink",
+  "defeated": "court cap and snapped brush in an ink pool"
+ },
+ {
+  "id": "hexer-elite-b",
+  "idle": "reclines on her own train of fog",
+  "hurt": "mist veils blown ragged, silver girdle snapping open",
+  "debuffed": "thins to a faint outline, clutching her veils",
+  "cry": "raises a wall of fog with lifted arms",
+  "blow": "pours a long breath of mist along the ground",
+  "defeated": "silver girdle lying in a last low mist"
+ },
+ {
+  "id": "hexer-boss-a",
+  "idle": "paws the fog, lanterns swaying from its antlers",
+  "hurt": "rears away, lanterns tearing and ribbons flying loose",
+  "debuffed": "drags its antlers low, lanterns guttering out",
+  "cry": "lights every lantern at once, standing utterly silent",
+  "blow": "sweeps its antlers sideways, lanterns sucking out pale strength",
+  "defeated": "bare skull and antlers among burnt-out lanterns"
+ },
+ {
+  "id": "hexer-boss-b",
+  "idle": "drapes her veil over the harp's gilded neck",
+  "hurt": "harp strings snap, her sheer veil ripping away",
+  "debuffed": "fades to an outline, girdle and crown sinking",
+  "cry": "sings a funeral dirge, veil streaming upward",
+  "blow": "tips the great harp forward, spilling violet soundwaves",
+  "defeated": "gold crown hung on a stringless, toppled harp"
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "idle": "spins lazily, sorting its sharpest twigs",
+  "hurt": "whirl knocked open, leaves spilling from the gap",
+  "debuffed": "slows to a wobble, dropping leaves",
+  "cry": "stretches tall and thin, howling like a chimney",
+  "blow": "whips a sickle-shaped gust of leaves forward",
+  "defeated": "a flat ring of leaves and broken twigs"
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "idle": "polishes its round belly with one paw",
+  "hurt": "bowls over backward, straw hat brim ripping",
+  "debuffed": "belly glow dims, sagging over its rope belt",
+  "cry": "puffs its belly up huge, tassels bouncing",
+  "blow": "slams both paws onto its drum belly",
+  "defeated": "flat on its back, straw hat covering its face"
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "idle": "runs a stream of water between his hands",
+  "hurt": "chest bursts into spray, pebble belt scattering",
+  "debuffed": "runs shallow and silty, waterweed bands drooping",
+  "cry": "stamps up a ring of roaring rapids",
+  "blow": "sweeps a curling wave round with both arms",
+  "defeated": "lies as a dry, cracked riverbed shaped like him"
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "idle": "grows a frost flower on her fingertip",
+  "hurt": "huge sleeve rips at the shoulder, spilling snow",
+  "debuffed": "thaws and drips, her great sleeve hanging sodden",
+  "cry": "shakes her sleeve, icicles chiming a cold warning",
+  "blow": "sweeps her frozen sleeve round in an icy arc",
+  "defeated": "an empty frozen sleeve across a patch of snow"
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "idle": "folds its plank wings, sparks crawling between them",
+  "hurt": "wing plank splits, a copper eye ring flying off",
+  "debuffed": "wings hang on loose joints, paint peeling",
+  "cry": "spreads its painted wings and screams thunder",
+  "blow": "claps both wings forward, throwing forked lightning",
+  "defeated": "a scorched pile of painted planks, beak on top"
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "idle": "combs her endless falling hair with her fingers",
+  "hurt": "hair torrent bursts sideways, moss and ferns tearing",
+  "debuffed": "her hair dwindles to a trickle, moss drying",
+  "cry": "spreads her arms, a rainbow blazing around her",
+  "blow": "flings her hair down in a crashing torrent",
+  "defeated": "kneels bowed under her hair, a still pool spreading"
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "idle": "bobs, chewing on a mouthful of sparks",
+  "hurt": "squeezed lopsided, leaf collar shedding, sparks leaking",
+  "debuffed": "hiccups weak sparks, shrunken inside its loose collar",
+  "cry": "gargles its glow, sparks fountaining from its mouth",
+  "blow": "spits its whole glow as one amber bolt",
+  "defeated": "a tiny ember asleep in its leaf collar"
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "idle": "buffs its crystal antlers with its fluffy tail",
+  "hurt": "tumbles over its tail, an antler tip chipping",
+  "debuffed": "antlers fizzle, sparks zapping its own tail",
+  "cry": "stands on tiptoe, squeaking, fur crackling with static",
+  "blow": "butts forward, one jade bolt leaving its antlers",
+  "defeated": "curled in a ball, antlers dull as pebbles"
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "idle": "tips his silver bowl, rolling one dewdrop around",
+  "hurt": "bowl jolted, dew splashing, thin robe ripping",
+  "debuffed": "stares into his dry bowl, rose light paling",
+  "cry": "rings the silver bowl's rim with a fingertip",
+  "blow": "flicks a blazing dewdrop off his fingertip",
+  "defeated": "upturned silver bowl among scattered rose dewdrops"
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "idle": "scratches her flame cat under its chin",
+  "hurt": "flame cat leaps off, fur puffed, skirt ripping",
+  "debuffed": "flame cat shrunk to a kitten, she sways",
+  "cry": "hisses with her flame cat, both backs arched",
+  "blow": "blows the lamp flame into a leaping cat",
+  "defeated": "empty shawl, a last flame kitten asleep on it"
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "idle": "basks with arms folded, wheat ears ripening",
+  "hurt": "wheat ears and poppies burst off his shoulders",
+  "debuffed": "sun face eclipsed to a thin ring, wheat drooping",
+  "cry": "lifts both palms, his face blazing like noon",
+  "blow": "drives a sunbeam straight down like a stake",
+  "defeated": "a fallen wheat sheaf bound in green sash"
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "idle": "slides its coils through one another, gold rings glinting",
+  "hurt": "neck splashes open, a gold ring tumbling out",
+  "debuffed": "jade water turns murky, horned head sagging onto coils",
+  "cry": "rears up and spreads its jaws, roaring spray",
+  "blow": "spits one crushing torrent from its jaws",
+  "defeated": "tarnished gold rings and horns in a wide puddle"
+ },
+ {
+  "id": "summoner-normal-a",
+  "idle": "crouches, letting one leaf sparrow ride the rattle",
+  "hurt": "twists away yelping, mantle feathers scattering",
+  "debuffed": "paws at drooping ears, sparrows crumbling to leaves",
+  "cry": "throws back his muzzle and howls",
+  "blow": "whips the rattle forward, loosing the sparrow flock",
+  "defeated": "curled on his side under fallen leaves"
+ },
+ {
+  "id": "summoner-normal-b",
+  "idle": "rests her jug on a stone spirit's head",
+  "hurt": "topples over a stone spirit, flower wreath bursting",
+  "debuffed": "sits slumped on a stone spirit, jug dribbling",
+  "cry": "claps a marching beat, stone spirits stomping along",
+  "blow": "slings spring water and stone spirits from her jug",
+  "defeated": "lies among plain mossy stones, clay jug broken"
+ },
+ {
+  "id": "summoner-elite-a",
+  "idle": "mends a hole in his glowing net",
+  "hurt": "shirt rips open, cork floats popping off",
+  "debuffed": "tangled in his own net, pike drifting belly up",
+  "cry": "hoists a thrashing spirit pike above his head",
+  "blow": "casts his net wide, spirit pike bursting out",
+  "defeated": "empty net and cork floats sinking into mist"
+ },
+ {
+  "id": "summoner-elite-b",
+  "idle": "opens one little door, a carved bird peeping out",
+  "hurt": "shutters torn off their hinges, birch cap splitting",
+  "debuffed": "doors hang ajar, wooden birds drooping on sills",
+  "cry": "slams all its shutters in a clattering racket",
+  "blow": "bursts its belly doors open, carved birds shooting out",
+  "defeated": "a split barrel trunk among motionless wooden birds"
+ },
+ {
+  "id": "summoner-boss-a",
+  "idle": "warms the drum skin with his palm",
+  "hurt": "antler headdress cracks, bone charms and fringe flying",
+  "debuffed": "leans over a slack drum, elk spirit fading",
+  "cry": "chants skyward, eagle spirit spreading wings behind him",
+  "blow": "strikes the great drum, elk spirit charging out",
+  "defeated": "face down across his split drum, headdress fallen"
+ },
+ {
+  "id": "summoner-boss-b",
+  "idle": "lets a shining fawn nuzzle her palm",
+  "hurt": "silver leaves torn loose, lichen strands snapping",
+  "debuffed": "black rot creeps up her birch limbs, leaves tarnishing",
+  "cry": "tilts back her skull, a ghostly stag's bellow rising",
+  "blow": "lowers her lifted hand, the deer herd charging",
+  "defeated": "kneels rooted, a small fawn curled against her"
+ },
+ {
+  "id": "support-mage-normal-a",
+  "idle": "tugs its grass collar straight with its beak",
+  "hurt": "tumbles tail-up, golden shell shattering around it",
+  "debuffed": "croaks out one cracked, flickering shell",
+  "cry": "scolds its own side, wings on hips",
+  "blow": "sings a golden shell out from its beak",
+  "defeated": "on its back, feet up, among shell shards"
+ },
+ {
+  "id": "support-mage-normal-b",
+  "idle": "twirls its leaf umbrella, shedding drops of light",
+  "hurt": "umbrella blown inside out, moss tufts flying",
+  "debuffed": "huddles under a wilted, hole-riddled umbrella",
+  "cry": "thumps the umbrella stem down, refusing to budge",
+  "blow": "pops its leaf umbrella open, light bursting out",
+  "defeated": "a flat moss cushion beneath its folded leaf"
+ },
+ {
+  "id": "support-mage-elite-a",
+  "idle": "breathes in the steam from his teapot lid",
+  "hurt": "teapot lid flies off, tea splashing his torn robe",
+  "debuffed": "pours only cold, cloudy drips",
+  "cry": "lifts the teapot high, steam whistling shrilly",
+  "blow": "pours a long amber ribbon of tea",
+  "defeated": "carved mask beside a tipped, still-steaming teapot"
+ },
+ {
+  "id": "support-mage-elite-b",
+  "idle": "coaxes a staff bud open with her breath",
+  "hurt": "birch corset splits, white bark curls flying",
+  "debuffed": "bark creeps over her arms, stiffening them",
+  "cry": "strikes the staff down, every bud bursting green",
+  "blow": "sweeps the budding staff across, bark plates sprouting",
+  "defeated": "curled on her side around the rooted staff"
+ },
+ {
+  "id": "support-mage-boss-a",
+  "idle": "blows stray petals out of his flute",
+  "hurt": "blossom crown bursts, a great bough cracking",
+  "debuffed": "blossoms brown and drop, flute hanging silent",
+  "cry": "bursts from bare branches into full bloom",
+  "blow": "sweeps the playing flute round, streaming petals",
+  "defeated": "a toppled cherry trunk, flute sprouting one blossom"
+ },
+ {
+  "id": "support-mage-boss-b",
+  "idle": "knots a loose spark into her shawl's fringe",
+  "hurt": "shawl rips down the middle, bangles bursting",
+  "debuffed": "shawl unravels, dragging heavily from her shoulders",
+  "cry": "clashes her stacked bangles, ancestral faces lighting the shawl",
+  "blow": "billows her vast shawl outward, a glowing wall",
+  "defeated": "the great shawl settled over an empty mound"
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "idle": "inks a fresh talisman against his knee",
+  "hurt": "horned mask splits, ochre robe ripping off one shoulder",
+  "debuffed": "talismans smoulder in his belt, he sags coughing",
+  "cry": "pulls the horned mask down and stomps",
+  "blow": "slaps a flaring talisman onto the foe",
+  "defeated": "face down under a scatter of scorched papers"
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "idle": "lets one burning bee walk along her finger",
+  "hurt": "fumbles her dented hive, bees scattering, skirt ripping",
+  "debuffed": "bees drop dimly from her sagging hive",
+  "cry": "hums until the swarm forms a giant face",
+  "blow": "tips the hive forward, pouring out bees",
+  "defeated": "straw hat over a hive leaking cold honey"
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "idle": "picks the staff skull's teeth with a bone",
+  "hurt": "bone rods snap loose from his chest",
+  "debuffed": "clings to the staff, green smoke leaking away",
+  "cry": "rattles the skull's jaws into cackling",
+  "blow": "jabs the skull staff forward, spewing green smoke",
+  "defeated": "bone breastplate collapsed around the skull-topped staff"
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "idle": "feeds a twig to a scowling ember spirit",
+  "hurt": "bead strings burst, embers clinging to her wrap",
+  "debuffed": "coughs soot, ember spirits drooping over the bowl",
+  "cry": "dances, embers leaping in a ring around her",
+  "blow": "swings the firebowl forward, flinging ember spirits",
+  "defeated": "lies beside the cracked bowl, embers asleep on her"
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "idle": "scorches smoking rings with one pawing hoof",
+  "hurt": "a charred flank splits, coals spilling out",
+  "debuffed": "staggers stiff-legged, hooves cold, white ash flaking off",
+  "cry": "rears, its cracks flaring from black to white",
+  "blow": "slams a white-hot forehoof down",
+  "defeated": "a burnt-out log pile between two curled horns"
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "idle": "trails her fingers through the circling ghostfires",
+  "hurt": "weed-lace tears, black water bursting from her side",
+  "debuffed": "duckweed clogs her, ghostfires sputtering low",
+  "cry": "draws the ghostfires into a blazing crown",
+  "blow": "sweeps one arm out, hurling the ghostfire ring",
+  "defeated": "white waterlilies closing on a still black pool"
+ },
+ {
+  "id": "animal-master-normal-a",
+  "idle": "reins in the restless ram with his crook",
+  "hurt": "fleece torn from his shoulder, wrap shredding into grass",
+  "debuffed": "slumps against the ram, both thinning to haze",
+  "cry": "knocks crook against the ram's horns, ringing them",
+  "blow": "hooks the crook low and yanks legs away",
+  "defeated": "crook lying across a fleece in flattened grass"
+ },
+ {
+  "id": "animal-master-normal-b",
+  "idle": "lounges on the python's coils, twirling her flute",
+  "hurt": "tumbles off the coils, hip-scarf coins scattering",
+  "debuffed": "sags under the limp python's weight, leaves yellowing",
+  "cry": "trills high, the python swaying up behind her",
+  "blow": "spins, the python's coils cinching tight around foes",
+  "defeated": "bone flute inside a ring of shed leaf skin"
+ },
+ {
+  "id": "animal-master-elite-a",
+  "idle": "tosses necklace acorns to his snuffling boar",
+  "hurt": "boar skull cracks, acorns and bramble spraying",
+  "debuffed": "leans on his wilting boar, moss kilt browning",
+  "cry": "bangs staff against skull, the boar squealing along",
+  "blow": "whacks the boar's rump, driving it forward",
+  "defeated": "boar skull in ferns, bark boar crumbled beside it"
+ },
+ {
+  "id": "animal-master-elite-b",
+  "idle": "hides her mask behind the fan, crane mirroring",
+  "hurt": "silks rip into a burst of white feathers",
+  "debuffed": "fan droops featherless, crane folding its legs",
+  "cry": "opens fan and sleeves as the crane spreads wings",
+  "blow": "snaps the fan down, the crane stabbing",
+  "defeated": "folded fan and red cord on fallen feathers"
+ },
+ {
+  "id": "animal-master-boss-a",
+  "idle": "leans an elbow on the yawning tiger's head",
+  "hurt": "turban unravels, amber jewel spinning away",
+  "debuffed": "chain links wink out, the tiger straining away",
+  "cry": "cracks the chain overhead, the tiger roaring",
+  "blow": "slips the chain long, the tiger pouncing",
+  "defeated": "plumed turban between a fading tiger's paws"
+ },
+ {
+  "id": "animal-master-boss-b",
+  "idle": "strokes the panther winding around her hips",
+  "hurt": "owl mask knocked askew, black leaves ripping loose",
+  "debuffed": "veils bleach grey, panther shedding its leaves",
+  "cry": "lifts one finger, the panther roaring for her",
+  "blow": "sweeps a veil aside, the panther springing out",
+  "defeated": "owl mask on black leaves, gold eyes closing"
+ },
+ {
+  "id": "monk-normal-a",
+  "idle": "picks moss from its arm and nibbles it",
+  "hurt": "cartwheels away, bark chips and prayer beads flying",
+  "debuffed": "bark peels off in patches, knuckles dragging",
+  "cry": "bounces on all fours, screeching through bared teeth",
+  "blow": "swings a bark-knuckled fist in a tumbling hook",
+  "defeated": "sprawled face down, prayer beads over its head"
+ },
+ {
+  "id": "monk-normal-b",
+  "idle": "bounces on the spot, tightening its cloth belt",
+  "hurt": "cap squashed flat over its eyes, spores puffing",
+  "debuffed": "cap goes slimy and droops past its feet",
+  "cry": "stomps in a circle, little mushrooms popping up",
+  "blow": "launches headfirst, ramming with its scarlet cap",
+  "defeated": "cap upside down, stalk limp beside it"
+ },
+ {
+  "id": "monk-elite-a",
+  "idle": "scatters a handful of glowing salt",
+  "hurt": "folds over his belt, straw rope bursting apart",
+  "debuffed": "blazing palms gutter out, wrestler's crouch buckling",
+  "cry": "slaps his belly and thighs in thunderous rhythm",
+  "blow": "shoves upward with both palms, heaving foes off",
+  "defeated": "sits slumped inside a ring of straw rope"
+ },
+ {
+  "id": "monk-elite-b",
+  "idle": "breathes out slowly, a glowing bruise fading",
+  "hurt": "spun by a blow, headband and cords unwinding",
+  "debuffed": "limps on one dimmed shin, guard sinking",
+  "cry": "drives her knee into her palm, sparks cracking",
+  "blow": "drives one blazing knee up through the guard",
+  "defeated": "braided headband and red cords among dying sparks"
+ },
+ {
+  "id": "monk-boss-a",
+  "idle": "cracks his neck, licking one massive paw",
+  "hurt": "jade studs burst from his belt, mane torn",
+  "debuffed": "mane dulls and thins, wounds of light gaping",
+  "cry": "beats his glowing chest, mane flaring sunlike",
+  "blow": "slams both open paws down together",
+  "defeated": "flat on his back, arms flung wide, mane dimming"
+ },
+ {
+  "id": "monk-boss-b",
+  "idle": "lets dew trickle down her jointed bamboo arm",
+  "hurt": "bends double sideways, bamboo bodice splintering",
+  "debuffed": "yellowed and hollow, her joints split and creaking",
+  "cry": "shoots up taller, new stalks spearing around her",
+  "blow": "whips her bent-back body forward, palm first",
+  "defeated": "a felled bamboo bundle, one green shoot rising"
+ }
+]

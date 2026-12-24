@@ -1,0 +1,500 @@
+[
+ {
+  "id": "guardian-normal-b",
+  "pose": "cry",
+  "like": "",
+  "why": "she hits her own forehead with the stocks"
+ },
+ {
+  "id": "guardian-boss-a",
+  "pose": "debuffed",
+  "like": "",
+  "why": "sits on the ground, reads as defeated"
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "pose": "debuffed",
+  "like": "",
+  "why": "down on all fours, not on his feet"
+ },
+ {
+  "id": "berserker-elite-b",
+  "pose": "debuffed",
+  "like": "",
+  "why": "pulled down onto her knees, reads as defeated"
+ },
+ {
+  "id": "shooter-elite-a",
+  "pose": "idle",
+  "like": "",
+  "why": "lounging and tickling his nose is silly, not dangerous"
+ },
+ {
+  "id": "alchemist-elite-b",
+  "pose": "cry",
+  "like": "",
+  "why": "pours scalding oil over her own head"
+ },
+ {
+  "id": "support-mage-elite-a",
+  "pose": "idle",
+  "like": "",
+  "why": "lies asleep in a hammock, at rest, no foe"
+ },
+ {
+  "id": "monk-normal-b",
+  "pose": "blow",
+  "like": "",
+  "why": "shows the seized foe being thrown"
+ },
+ {
+  "id": "guardian-normal-a",
+  "pose": "idle",
+  "like": "guardian-elite-a",
+  "why": "too like another (\"sleeps with his chin hooked over the table's edge\"): Asleep standing, head propped on his upright shield"
+ },
+ {
+  "id": "shooter-boss-a",
+  "pose": "idle",
+  "like": "witch-shaman-boss-a",
+  "why": "too like another (\"hangs in midair, red-hot chains circling like sharks\"): Dangles in midair while own weapons circle him"
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "pose": "idle",
+  "like": "witch-shaman-boss-a",
+  "why": "too like another (\"hangs in midair, red-hot chains circling like sharks\"): Hangs in midair while own weapons circle him"
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "pose": "idle",
+  "like": "single-target-wizard-boss-a",
+  "why": "too like another (\"buffs his emerald rings on his velvet cloak\"): Polishes his magic treasure on his own coat"
+ },
+ {
+  "id": "shooter-normal-a",
+  "pose": "hurt",
+  "like": "balanced-fighter-normal-a",
+  "why": "too like another (\"sash unravels as he spins, still sleeping\"): Reels from the hit without waking"
+ },
+ {
+  "id": "monk-normal-a",
+  "pose": "hurt",
+  "like": "balanced-fighter-normal-a",
+  "why": "too like another (\"sash unravels as he spins, still sleeping\"): Wraps unravel from the hit, still asleep"
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "pose": "hurt",
+  "like": "monk-boss-b",
+  "why": "too like another (\"wobbles, bodice rings popping, besotted gaze unbroken\"): Lovestruck gaze stays unbroken through the hit"
+ },
+ {
+  "id": "summoner-elite-a",
+  "pose": "hurt",
+  "like": "sniper-elite-a",
+  "why": "too like another (\"swings like a hanging coat, chest straps splitting\"): Hanging body swings from the blow"
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "pose": "hurt",
+  "like": "sniper-elite-a",
+  "why": "too like another (\"swings like a hanging coat, chest straps splitting\"): Hanging body swings back from the blow"
+ },
+ {
+  "id": "sniper-boss-b",
+  "pose": "hurt",
+  "like": "sniper-elite-a",
+  "why": "too like another (\"swings like a hanging coat, chest straps splitting\"): Hanging body swings back from the blow"
+ },
+ {
+  "id": "shooter-boss-a",
+  "pose": "hurt",
+  "like": "monk-elite-b",
+  "why": "too like another (\"spins on her threads, petticoat tearing, corset bone springing\"): Suspended body spins round, skirt tearing"
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "pose": "hurt",
+  "like": "support-mage-elite-a",
+  "why": "too like another (\"ribbons yank him sideways, chest harness splitting\"): Own bindings yank him sideways"
+ },
+ {
+  "id": "sniper-normal-b",
+  "pose": "hurt",
+  "like": "sniper-elite-b",
+  "why": "too like another (\"tips over stiffly, still crouched, side straps snapping\"): Tips over sideways, frozen in her firing crouch"
+ },
+ {
+  "id": "hexer-boss-b",
+  "pose": "debuffed",
+  "like": "support-mage-normal-b",
+  "why": "too like another (\"tangled in her own greying bandages, swaying\"): Tangled in her own limp cloth strips"
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "pose": "debuffed",
+  "like": "support-mage-normal-b",
+  "why": "too like another (\"tangled in her own greying bandages, swaying\"): Wrapped up in her own weapon, wobbling"
+ },
+ {
+  "id": "summoner-boss-a",
+  "pose": "debuffed",
+  "like": "support-mage-normal-b",
+  "why": "too like another (\"tangled in her own greying bandages, swaying\"): Tangled in his own strings"
+ },
+ {
+  "id": "shooter-elite-a",
+  "pose": "debuffed",
+  "like": "support-mage-normal-b",
+  "why": "too like another (\"tangled in her own greying bandages, swaying\"): Tangled in his own strands"
+ },
+ {
+  "id": "animal-master-normal-b",
+  "pose": "debuffed",
+  "like": "support-mage-normal-b",
+  "why": "too like another (\"tangled in her own greying bandages, swaying\"): Tangled in her own chains, everything drooping"
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "pose": "debuffed",
+  "like": "area-damage-wizard-boss-b",
+  "why": "too like another (\"picks at knots binding her own fingers\"): Fingers caught in her own magic strings"
+ },
+ {
+  "id": "support-mage-boss-b",
+  "pose": "debuffed",
+  "like": "shooter-elite-b",
+  "why": "too like another (\"ears flat, blowpipe propping her up like a cane\"): Props herself up on her long weapon"
+ },
+ {
+  "id": "berserker-boss-b",
+  "pose": "debuffed",
+  "like": "shooter-elite-b",
+  "why": "too like another (\"ears flat, blowpipe propping her up like a cane\"): Props herself up on her long weapon"
+ },
+ {
+  "id": "sniper-normal-b",
+  "pose": "debuffed",
+  "like": "support-mage-normal-a",
+  "why": "too like another (\"lantern sinks low, dragging him bent over\"): Floating weapon sinks, dragging its bearer down"
+ },
+ {
+  "id": "berserker-elite-b",
+  "pose": "debuffed",
+  "like": "support-mage-normal-a",
+  "why": "too like another (\"lantern sinks low, dragging him bent over\"): Floating weapon sinks, dragging its bearer down"
+ },
+ {
+  "id": "thrower-boss-a",
+  "pose": "debuffed",
+  "like": "berserker-boss-a",
+  "why": "too like another (\"collar sputters, cleavers trailing behind like anchors\"): Drags both heavy weapons along behind"
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "pose": "debuffed",
+  "like": "berserker-boss-a",
+  "why": "too like another (\"collar sputters, cleavers trailing behind like anchors\"): Fire dying, drags both weapons behind"
+ },
+ {
+  "id": "guardian-normal-b",
+  "pose": "debuffed",
+  "like": "guardian-normal-b",
+  "why": "too like another (\"arm runes flicker, stocks dragging her double\"): Glow fades, heavy shackles drag the arms down"
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "pose": "debuffed",
+  "like": "guardian-normal-b",
+  "why": "too like another (\"arm runes flicker, stocks dragging her double\"): Magic fizzles, heavy cuffs drag the arms down"
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "pose": "debuffed",
+  "like": "guardian-normal-b",
+  "why": "too like another (\"arm runes flicker, stocks dragging her double\"): Chained arms drag her body low"
+ },
+ {
+  "id": "hexer-elite-b",
+  "pose": "debuffed",
+  "like": "guardian-normal-b",
+  "why": "too like another (\"arm runes flicker, stocks dragging her double\"): Heavy cuffs drag her down"
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "pose": "debuffed",
+  "like": "balanced-fighter-boss-b",
+  "why": "too like another (\"sinks onto flat feet, script halo stuttering\"): Floating lady sinks to her feet, light failing"
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "pose": "debuffed",
+  "like": "shooter-normal-b",
+  "why": "too like another (\"floating deck sags, cards dropping one by one\"): Floating blades lose power and drop around"
+ },
+ {
+  "id": "summoner-boss-b",
+  "pose": "cry",
+  "like": "hexer-elite-a",
+  "why": "too like another (\"raises the mirror overhead, reflected faces wailing\"): Mirror held high, figures crowding its glass"
+ },
+ {
+  "id": "hexer-boss-b",
+  "pose": "cry",
+  "like": "animal-master-normal-b",
+  "why": "too like another (\"peacocks fan their tails, a wall of eyes\"): Peacock tail fans open behind her"
+ },
+ {
+  "id": "guardian-normal-a",
+  "pose": "cry",
+  "like": "guardian-elite-b",
+  "why": "too like another (\"threads make her ring the platter like a dinner gong\"): Puppeted arm beats own shield as an instrument"
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "pose": "cry",
+  "like": "guardian-elite-b",
+  "why": "too like another (\"threads make her ring the platter like a dinner gong\"): Puppeted arm beats own shield as an instrument"
+ },
+ {
+  "id": "berserker-boss-a",
+  "pose": "cry",
+  "like": "berserker-boss-a",
+  "why": "too like another (\"crashes his cleavers together, collar fire erupting\"): Crashes his two huge irons together"
+ },
+ {
+  "id": "shooter-elite-a",
+  "pose": "cry",
+  "like": "hexer-elite-b",
+  "why": "too like another (\"stretches tall in one enormous, glowing yawn\"): One enormous, magical yawn"
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "pose": "cry",
+  "like": "thrower-boss-a",
+  "why": "too like another (\"cords pull his jaws open into a howl\"): Bound beast throws open its jaws and howls"
+ },
+ {
+  "id": "berserker-boss-b",
+  "pose": "cry",
+  "like": "thrower-boss-a",
+  "why": "too like another (\"cords pull his jaws open into a howl\"): Beast throws open its jaws and howls"
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "pose": "cry",
+  "like": "balanced-fighter-elite-b",
+  "why": "too like another (\"collar hauls her up, presenting her to the crowd\"): Hauled up into the air by the neck"
+ },
+ {
+  "id": "support-mage-boss-a",
+  "pose": "cry",
+  "like": "balanced-fighter-elite-b",
+  "why": "too like another (\"collar hauls her up, presenting her to the crowd\"): Hauled up into the air by the neck"
+ },
+ {
+  "id": "support-mage-elite-a",
+  "pose": "cry",
+  "like": "witch-shaman-elite-a",
+  "why": "too like another (\"threads whirl him inside a ring of burning script\"): Bindings spin him inside a glowing swirl"
+ },
+ {
+  "id": "hexer-normal-b",
+  "pose": "cry",
+  "like": "witch-shaman-elite-a",
+  "why": "too like another (\"threads whirl him inside a ring of burning script\"): Magic spins the helpless body round"
+ },
+ {
+  "id": "berserker-elite-b",
+  "pose": "cry",
+  "like": "witch-shaman-elite-a",
+  "why": "too like another (\"threads whirl him inside a ring of burning script\"): Entranced whirl inside a rising swirl"
+ },
+ {
+  "id": "shooter-boss-b",
+  "pose": "cry",
+  "like": "witch-shaman-boss-a",
+  "why": "too like another (\"chains spread behind him like burning wings\"): Own magic spreads behind as glowing wings"
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "pose": "cry",
+  "like": "summoner-normal-b",
+  "why": "too like another (\"thread shakes the bell madly above her head\"): Shakes a noisemaker madly overhead"
+ },
+ {
+  "id": "summoner-boss-b",
+  "pose": "blow",
+  "like": "hexer-elite-a",
+  "why": "too like another (\"heaves the mirror forward, a reflection lunging out\"): Mirror pushed out, a glass figure leaping forth"
+ },
+ {
+  "id": "animal-master-boss-b",
+  "pose": "blow",
+  "like": "animal-master-boss-a",
+  "why": "too like another (\"points his flute, the two-headed cobra lunging\"): Points, and the great beast lunges"
+ },
+ {
+  "id": "summoner-boss-a",
+  "pose": "blow",
+  "like": "animal-master-boss-a",
+  "why": "too like another (\"points his flute, the two-headed cobra lunging\"): Arm points forward, the minion charges"
+ },
+ {
+  "id": "support-mage-normal-b",
+  "pose": "blow",
+  "like": "support-mage-elite-b",
+  "why": "too like another (\"flings both cuff chains out like striking snakes\"): Both arm bindings shoot forward together"
+ },
+ {
+  "id": "hexer-normal-a",
+  "pose": "blow",
+  "like": "alchemist-boss-a",
+  "why": "too like another (\"swings the silver censer out on its cuff chain\"): Swings a dangling weight out on its chain"
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "pose": "blow",
+  "like": "alchemist-normal-b",
+  "why": "too like another (\"flings a flaming goblet overarm, wine trailing fire\"): Lobs a burning object overarm"
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "pose": "blow",
+  "like": "alchemist-normal-b",
+  "why": "too like another (\"flings a flaming goblet overarm, wine trailing fire\"): Lobs a burning object, fiery liquid trailing"
+ },
+ {
+  "id": "thrower-elite-a",
+  "pose": "blow",
+  "like": "thrower-elite-a",
+  "why": "too like another (\"slings an open iron collar like a discus\"): Slings a metal ring like a discus"
+ },
+ {
+  "id": "shooter-normal-a",
+  "pose": "defeated",
+  "like": "guardian-normal-b",
+  "why": "too like another (\"curled asleep, using the stocks as a pillow\"): Asleep with his weapon as a pillow"
+ },
+ {
+  "id": "monk-normal-a",
+  "pose": "defeated",
+  "like": "guardian-normal-b",
+  "why": "too like another (\"curled asleep, using the stocks as a pillow\"): Asleep, cheek pillowed on his weapons"
+ },
+ {
+  "id": "hexer-elite-b",
+  "pose": "defeated",
+  "like": "guardian-normal-b",
+  "why": "too like another (\"curled asleep, using the stocks as a pillow\"): Asleep, cheek pillowed on her restraints"
+ },
+ {
+  "id": "support-mage-normal-a",
+  "pose": "defeated",
+  "like": "heavyweight-elite-a",
+  "why": "too like another (\"curled like a dog around his broken pillar\"): Lies curled around his ruined weapon"
+ },
+ {
+  "id": "sniper-elite-b",
+  "pose": "defeated",
+  "like": "heavyweight-elite-a",
+  "why": "too like another (\"curled like a dog around his broken pillar\"): Lies curled around her weapon"
+ },
+ {
+  "id": "shooter-elite-b",
+  "pose": "defeated",
+  "like": "heavyweight-elite-a",
+  "why": "too like another (\"curled like a dog around his broken pillar\"): Lies on her side hugging her weapon"
+ },
+ {
+  "id": "alchemist-normal-b",
+  "pose": "defeated",
+  "like": "heavyweight-elite-a",
+  "why": "too like another (\"curled like a dog around his broken pillar\"): Lies curled around her jug"
+ },
+ {
+  "id": "berserker-boss-b",
+  "pose": "defeated",
+  "like": "berserker-elite-b",
+  "why": "too like another (\"hangs draped over her planted greatsword's crossguard\"): Draped over her own great weapon"
+ },
+ {
+  "id": "shooter-boss-b",
+  "pose": "defeated",
+  "like": "berserker-elite-b",
+  "why": "too like another (\"hangs draped over her planted greatsword's crossguard\"): Slumped over her own great weapon"
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "pose": "defeated",
+  "like": "berserker-elite-b",
+  "why": "too like another (\"hangs draped over her planted greatsword's crossguard\"): Draped over her own great weapon"
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "pose": "defeated",
+  "like": "berserker-elite-b",
+  "why": "too like another (\"hangs draped over her planted greatsword's crossguard\"): Draped over her own great weapon"
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "pose": "defeated",
+  "like": "berserker-elite-b",
+  "why": "too like another (\"hangs draped over her planted greatsword's crossguard\"): Lies draped across her own weapon"
+ },
+ {
+  "id": "sniper-normal-a",
+  "pose": "defeated",
+  "like": "berserker-elite-b",
+  "why": "too like another (\"hangs draped over her planted greatsword's crossguard\"): Folded over his own weapon"
+ },
+ {
+  "id": "sniper-boss-a",
+  "pose": "defeated",
+  "like": "berserker-elite-b",
+  "why": "too like another (\"hangs draped over her planted greatsword's crossguard\"): Bowed over his own great weapon"
+ },
+ {
+  "id": "guardian-elite-b",
+  "pose": "defeated",
+  "like": "berserker-elite-b",
+  "why": "too like another (\"hangs draped over her planted greatsword's crossguard\"): Folded over her own weapon"
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "pose": "defeated",
+  "like": "berserker-elite-b",
+  "why": "too like another (\"hangs draped over her planted greatsword's crossguard\"): Slumped over her own silent instrument"
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "pose": "defeated",
+  "like": "guardian-normal-a",
+  "why": "too like another (\"lies flat beneath his shield like a lid\"): Flat beneath his own fallen metal slab"
+ },
+ {
+  "id": "guardian-boss-b",
+  "pose": "defeated",
+  "like": "guardian-boss-b",
+  "why": "too like another (\"kneels against her planted shield, head finally bowed\"): Kneels slumped at his planted shields"
+ },
+ {
+  "id": "animal-master-normal-a",
+  "pose": "defeated",
+  "like": "animal-master-elite-a",
+  "why": "too like another (\"sprawled asleep atop his flattened, snoring bear\"): Asleep against his own resting beast"
+ },
+ {
+  "id": "summoner-boss-a",
+  "pose": "defeated",
+  "like": "thrower-elite-b",
+  "why": "too like another (\"crumpled like a dropped marionette, knives standing around her\"): Crumpled like a puppet with cut strings"
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "pose": "defeated",
+  "like": "single-target-wizard-boss-b",
+  "why": "too like another (\"lies on her spread train, last sunlight leaving her\"): Stretched on spread finery, the glow gone"
+ }
+]

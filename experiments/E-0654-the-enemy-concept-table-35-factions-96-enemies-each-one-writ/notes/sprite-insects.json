@@ -1,0 +1,200 @@
+[
+ {
+  "id": "guardian-normal-b",
+  "pose": "blow",
+  "like": "",
+  "why": "two movements: shield ram, then spear stab"
+ },
+ {
+  "id": "guardian-boss-a",
+  "pose": "idle",
+  "like": "",
+  "why": "dozing, at rest instead of dangerous"
+ },
+ {
+  "id": "rogue-normal-b",
+  "pose": "cry",
+  "like": "",
+  "why": "dagger at own throat reads as self-harm"
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "pose": "debuffed",
+  "like": "",
+  "why": "needs ground to be buried in; body hidden"
+ },
+ {
+  "id": "shooter-elite-a",
+  "pose": "idle",
+  "like": "",
+  "why": "two actions at once: spinning one, loading other"
+ },
+ {
+  "id": "alchemist-normal-a",
+  "pose": "hurt",
+  "like": "",
+  "why": "jumps in fright, no blow taken"
+ },
+ {
+  "id": "alchemist-elite-a",
+  "pose": "debuffed",
+  "like": "",
+  "why": "flattened on the ground, reads as defeated"
+ },
+ {
+  "id": "hexer-elite-b",
+  "pose": "blow",
+  "like": "",
+  "why": "stings into a neck, shows the victim"
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "pose": "cry",
+  "like": "",
+  "why": "sets its own feelers on fire, hurting itself"
+ },
+ {
+  "id": "monk-boss-b",
+  "pose": "blow",
+  "like": "",
+  "why": "throw needs a victim; invisible foe cannot be drawn"
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "pose": "idle",
+  "like": "monk-boss-a",
+  "why": "too like another (\"tells his prayer beads with one chitin hand\"): both pass prayer beads through their fingers"
+ },
+ {
+  "id": "support-mage-normal-b",
+  "pose": "idle",
+  "like": "single-target-wizard-boss-a",
+  "why": "too like another (\"threads a floating light needle with violet silk\"): both thread a glowing needle"
+ },
+ {
+  "id": "summoner-boss-b",
+  "pose": "idle",
+  "like": "animal-master-normal-a",
+  "why": "too like another (\"scratches her flat huntsman spider behind its eyes\"): both pet a big spider on its face"
+ },
+ {
+  "id": "monk-normal-b",
+  "pose": "idle",
+  "like": "rogue-boss-b",
+  "why": "too like another (\"winds the silk cord slowly around one finger\"): both wind silk around their own hand"
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "pose": "hurt",
+  "like": "area-damage-wizard-boss-a",
+  "why": "too like another (\"vast wing rips like sailcloth, scales spilling\"): patterned wing rips, scales and dust spilling"
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "pose": "hurt",
+  "like": "shooter-boss-b",
+  "why": "too like another (\"silk drape tears, hairpins flying from loosened hair\"): silk tears and hairpins fly loose"
+ },
+ {
+  "id": "sniper-normal-b",
+  "pose": "debuffed",
+  "like": "balanced-fighter-normal-b",
+  "why": "too like another (\"leans on her glaive like a crutch\"): both sag against their upright long weapon"
+ },
+ {
+  "id": "summoner-boss-b",
+  "pose": "debuffed",
+  "like": "animal-master-normal-a",
+  "why": "too like another (\"slumps across her spider's back, knife trailing\"): both slump against their giant spider"
+ },
+ {
+  "id": "summoner-elite-b",
+  "pose": "debuffed",
+  "like": "witch-shaman-elite-b",
+  "why": "too like another (\"hangs limp in the same pose as her doll\"): both hang limp like a doll"
+ },
+ {
+  "id": "alchemist-normal-b",
+  "pose": "debuffed",
+  "like": "monk-normal-b",
+  "why": "too like another (\"stares at her numb, hanging hands\"): both stare at their own failing hands"
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "pose": "debuffed",
+  "like": "sniper-normal-a",
+  "why": "too like another (\"tail sags onto its head, dribbling venom\"): scorpion tail sags limp over its own body"
+ },
+ {
+  "id": "hexer-boss-b",
+  "pose": "cry",
+  "like": "support-mage-boss-b",
+  "why": "too like another (\"raises the orb web overhead like a sun\"): both raise a glowing round web overhead"
+ },
+ {
+  "id": "alchemist-boss-b",
+  "pose": "blow",
+  "like": "sniper-normal-a",
+  "why": "too like another (\"snaps its tail forward, squirting venom\"): tail whips forward, spraying caustic liquid"
+ },
+ {
+  "id": "summoner-elite-b",
+  "pose": "blow",
+  "like": "animal-master-boss-a",
+  "why": "too like another (\"flicks the silk leash, sending the mantis striking\"): tug on silk sends a mantis striking"
+ },
+ {
+  "id": "thrower-boss-b",
+  "pose": "blow",
+  "like": "thrower-boss-a",
+  "why": "too like another (\"hurls a roped harpoon overarm, mid-leap\"): both hurl a long spear overarm"
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "pose": "blow",
+  "like": "thrower-boss-a",
+  "why": "too like another (\"hurls a roped harpoon overarm, mid-leap\"): both hurl a long spear overarm"
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "pose": "blow",
+  "like": "area-damage-wizard-boss-a",
+  "why": "too like another (\"sweeps its vast wings down, raining burning scales\"): both sweep wings, showering wing dust"
+ },
+ {
+  "id": "hexer-normal-a",
+  "pose": "blow",
+  "like": "area-damage-wizard-boss-a",
+  "why": "too like another (\"sweeps its vast wings down, raining burning scales\"): both sweep wings, showering wing dust"
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "pose": "blow",
+  "like": "monk-elite-a",
+  "why": "too like another (\"mule-kicks with both spurred hind legs\"): both kick backward with spiked hind legs"
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "pose": "blow",
+  "like": "heavyweight-elite-a",
+  "why": "too like another (\"hammers the giant claw down overhead\"): both bring one huge claw crashing down"
+ },
+ {
+  "id": "hexer-boss-b",
+  "pose": "blow",
+  "like": "thrower-elite-b",
+  "why": "too like another (\"casts its glowing net down over prey\"): both bring a glowing web down on prey"
+ },
+ {
+  "id": "monk-normal-a",
+  "pose": "defeated",
+  "like": "monk-boss-a",
+  "why": "too like another (\"kneels forehead to the ground, four arms spread\"): both end bowed forward in prayer"
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "pose": "defeated",
+  "like": "sniper-elite-b",
+  "why": "too like another (\"tipped forward, balanced dead on its snout\"): both tip forward, propped on their head spike"
+ }
+]

@@ -1,0 +1,200 @@
+[
+ {
+  "id": "balanced-fighter-elite-b",
+  "pose": "cry",
+  "like": "",
+  "why": "salutes one after another, not one still picture"
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "pose": "debuffed",
+  "like": "",
+  "why": "repeating a stroke cannot show in one still"
+ },
+ {
+  "id": "sniper-normal-b",
+  "pose": "hurt",
+  "like": "",
+  "why": "losing its grip needs a wall"
+ },
+ {
+  "id": "shooter-boss-b",
+  "pose": "idle",
+  "like": "",
+  "why": "two actions at once; card-playing gauntlets are silly"
+ },
+ {
+  "id": "artillerist-elite-a",
+  "pose": "blow",
+  "like": "",
+  "why": "three shots in turn, not one movement"
+ },
+ {
+  "id": "frontline-mage-normal-a",
+  "pose": "blow",
+  "like": "",
+  "why": "shoulder charge plus upward sword cut, two movements"
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "pose": "blow",
+  "like": "",
+  "why": "sails go through the enemy, showing the victim"
+ },
+ {
+  "id": "animal-master-normal-b",
+  "pose": "debuffed",
+  "like": "",
+  "why": "dozing boar is at rest, not afflicted"
+ },
+ {
+  "id": "monk-elite-a",
+  "pose": "cry",
+  "like": "",
+  "why": "cannot stand with both knees raised to elbows"
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "pose": "idle",
+  "like": "frontline-mage-normal-a",
+  "why": "too like another (\"toasts his sword blade in his open ribs\"): heats weapon in his own body fire"
+ },
+ {
+  "id": "paladin-boss-a",
+  "pose": "idle",
+  "like": "frontline-mage-normal-a",
+  "why": "too like another (\"toasts his sword blade in his open ribs\"): heats weapon in his own chest fire"
+ },
+ {
+  "id": "guardian-normal-a",
+  "pose": "cry",
+  "like": "monk-boss-a",
+  "why": "too like another (\"slaps his bronze belly, flame snorting from his grate\"): slaps own metal belly loudly"
+ },
+ {
+  "id": "artillerist-normal-b",
+  "pose": "cry",
+  "like": "monk-boss-a",
+  "why": "too like another (\"slaps his bronze belly, flame snorting from his grate\"): slaps own belly, booming"
+ },
+ {
+  "id": "thrower-normal-a",
+  "pose": "cry",
+  "like": "thrower-boss-a",
+  "why": "too like another (\"pounds two anvils together above its head\"): bangs two heavy blocks together"
+ },
+ {
+  "id": "thrower-elite-b",
+  "pose": "cry",
+  "like": "artillerist-elite-b",
+  "why": "too like another (\"bristles every arrow upright, tips catching fire\"): bristles back weapons upright, all igniting"
+ },
+ {
+  "id": "paladin-normal-a",
+  "pose": "cry",
+  "like": "support-mage-elite-a",
+  "why": "too like another (\"hammers a ward plate like an alarm gong\"): bangs hammer on own protective plate"
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "pose": "debuffed",
+  "like": "rogue-normal-a",
+  "why": "too like another (\"winds down mid-curtsy, bent stiffly at the waist\"): clockwork lady winds down mid-gesture"
+ },
+ {
+  "id": "sniper-elite-a",
+  "pose": "debuffed",
+  "like": "animal-master-normal-b",
+  "why": "too like another (\"wound up in its own chain, boar dozing\"): tangled up in own line"
+ },
+ {
+  "id": "rogue-elite-b",
+  "pose": "debuffed",
+  "like": "animal-master-normal-b",
+  "why": "too like another (\"wound up in its own chain, boar dozing\"): tangled up in own line"
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "pose": "debuffed",
+  "like": "frontline-mage-elite-b",
+  "why": "too like another (\"short-circuiting, limbs twitching, propped on her glaive\"): props herself on own polearm"
+ },
+ {
+  "id": "frontline-mage-elite-b",
+  "pose": "debuffed",
+  "like": "frontline-mage-elite-b",
+  "why": "too like another (\"short-circuiting, limbs twitching, propped on her glaive\"): leans wearily on own weapon"
+ },
+ {
+  "id": "support-mage-elite-a",
+  "pose": "debuffed",
+  "like": "frontline-mage-elite-b",
+  "why": "too like another (\"short-circuiting, limbs twitching, propped on her glaive\"): propped wearily on own weapon"
+ },
+ {
+  "id": "support-mage-normal-b",
+  "pose": "debuffed",
+  "like": "frontline-mage-elite-b",
+  "why": "too like another (\"short-circuiting, limbs twitching, propped on her glaive\"): sags on own long weapon"
+ },
+ {
+  "id": "animal-master-elite-a",
+  "pose": "debuffed",
+  "like": "animal-master-boss-a",
+  "why": "too like another (\"sags against the elephant's leg, its trunk limp\"): tamer leans weakly against her beast"
+ },
+ {
+  "id": "paladin-normal-a",
+  "pose": "debuffed",
+  "like": "heavyweight-normal-b",
+  "why": "too like another (\"belly fire smoking black, maul head dragging\"): fire smoking, heavy hammer dragging"
+ },
+ {
+  "id": "shooter-boss-a",
+  "pose": "defeated",
+  "like": "single-target-wizard-normal-b",
+  "why": "too like another (\"cracked lens face up, claws curled like a dead spider\"): legs curled inward like a dead spider"
+ },
+ {
+  "id": "monk-boss-b",
+  "pose": "defeated",
+  "like": "frontline-mage-elite-a",
+  "why": "too like another (\"melted down to a cooling pool, shoulders jutting out\"): body sunk in pool of liquid metal"
+ },
+ {
+  "id": "support-mage-normal-a",
+  "pose": "defeated",
+  "like": "frontline-mage-elite-a",
+  "why": "too like another (\"melted down to a cooling pool, shoulders jutting out\"): remains in a puddle of melted metal"
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "pose": "defeated",
+  "like": "paladin-boss-b",
+  "why": "too like another (\"purple banner draped over her empty armour like a pall\"): own cloth spread over empty armour"
+ },
+ {
+  "id": "thrower-normal-a",
+  "pose": "defeated",
+  "like": "guardian-normal-a",
+  "why": "too like another (\"a heap of bricks under the fallen millstone\"): collapsed into a heap of masonry"
+ },
+ {
+  "id": "paladin-boss-a",
+  "pose": "defeated",
+  "like": "paladin-boss-a",
+  "why": "too like another (\"kneels hollow-chested, one ember left in the grate\"): slumped upright, chest fire burned out"
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "pose": "defeated",
+  "like": "paladin-boss-a",
+  "why": "too like another (\"kneels hollow-chested, one ember left in the grate\"): on his knees, body fire gone cold"
+ },
+ {
+  "id": "animal-master-elite-a",
+  "pose": "defeated",
+  "like": "animal-master-boss-a",
+  "why": "too like another (\"seated dead against his fallen elephant, goad snapped\"): tamer dead against the fallen beast"
+ }
+]

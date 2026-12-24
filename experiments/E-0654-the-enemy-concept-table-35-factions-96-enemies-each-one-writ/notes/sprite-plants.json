@@ -1,0 +1,218 @@
+[
+ {
+  "id": "guardian-elite-b",
+  "pose": "cry",
+  "like": "",
+  "why": "needs water around her to ring outward"
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "pose": "debuffed",
+  "like": "",
+  "why": "belly flat on the ground reads as defeated"
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "pose": "blow",
+  "like": "",
+  "why": "two movements: hooks low, then tosses upward"
+ },
+ {
+  "id": "berserker-normal-a",
+  "pose": "blow",
+  "like": "",
+  "why": "three movements: pounces, clamps, then wrenches sideways"
+ },
+ {
+  "id": "shooter-normal-b",
+  "pose": "cry",
+  "like": "",
+  "why": "tiny tantrum is silly, not a threatening cry"
+ },
+ {
+  "id": "thrower-normal-b",
+  "pose": "cry",
+  "like": "",
+  "why": "two actions, bites then spits; no battle cry"
+ },
+ {
+  "id": "thrower-elite-a",
+  "pose": "debuffed",
+  "like": "",
+  "why": "walking in a circle cannot show in one still"
+ },
+ {
+  "id": "hexer-normal-b",
+  "pose": "blow",
+  "like": "",
+  "why": "needs the victim's ankles in the picture"
+ },
+ {
+  "id": "hexer-elite-b",
+  "pose": "blow",
+  "like": "",
+  "why": "drapes then pulls down; shows the foe"
+ },
+ {
+  "id": "summoner-normal-a",
+  "pose": "idle",
+  "like": "",
+  "why": "peeks out, then pulled back: two moments"
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "pose": "cry",
+  "like": "",
+  "why": "yanks its own leaves, hurting itself"
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "pose": "debuffed",
+  "like": "",
+  "why": "scratches her own blistering skin, hurting herself"
+ },
+ {
+  "id": "paladin-normal-a",
+  "pose": "idle",
+  "like": "",
+  "why": "chewing cud is grazing at rest, not dangerous"
+ },
+ {
+  "id": "support-mage-elite-b",
+  "pose": "blow",
+  "like": "summoner-boss-b",
+  "why": "too like another (\"strews ruby seeds in one sweeping arc\"): Also scatters a handful of seeds in an arc"
+ },
+ {
+  "id": "summoner-normal-b",
+  "pose": "blow",
+  "like": "summoner-boss-b",
+  "why": "too like another (\"strews ruby seeds in one sweeping arc\"): Same sowing throw of glowing seeds"
+ },
+ {
+  "id": "thrower-elite-b",
+  "pose": "blow",
+  "like": "single-target-wizard-elite-b",
+  "why": "too like another (\"springs up on her stem, hurling the pollen spear\"): Same spear throw by a plant woman"
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "pose": "blow",
+  "like": "single-target-wizard-elite-b",
+  "why": "too like another (\"springs up on her stem, hurling the pollen spear\"): Same spear throw, only made of ice"
+ },
+ {
+  "id": "thrower-normal-a",
+  "pose": "blow",
+  "like": "thrower-normal-b",
+  "why": "too like another (\"pitches a crab apple with her whole weight\"): Same hard throw of one round tree fruit"
+ },
+ {
+  "id": "thrower-elite-a",
+  "pose": "blow",
+  "like": "thrower-normal-b",
+  "why": "too like another (\"pitches a crab apple with her whole weight\"): Same one-armed throw of a round fruit"
+ },
+ {
+  "id": "artillerist-normal-a",
+  "pose": "blow",
+  "like": "artillerist-elite-a",
+  "why": "too like another (\"whips its crown forward, slinging a boulder\"): Same tree whipping its crown forward to launch"
+ },
+ {
+  "id": "paladin-elite-a",
+  "pose": "blow",
+  "like": "paladin-boss-b",
+  "why": "too like another (\"sweeps one massive bough sideways\"): Same old tree sweeping one broad bough sideways"
+ },
+ {
+  "id": "paladin-boss-b",
+  "pose": "cry",
+  "like": "thrower-boss-b",
+  "why": "too like another (\"shakes his crown, raising a scarlet leaf storm\"): Same tree shaking its crown into a storm"
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "pose": "cry",
+  "like": "area-damage-wizard-boss-a",
+  "why": "too like another (\"green flame roars up out of its crown\"): Same tree with its crown bursting into flame"
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "pose": "cry",
+  "like": "shooter-boss-a",
+  "why": "too like another (\"flares its petals open like a blazing sun\"): Same great flower flaring open with blazing light"
+ },
+ {
+  "id": "alchemist-boss-b",
+  "pose": "cry",
+  "like": "summoner-elite-a",
+  "why": "too like another (\"wrings grapes in its fists, juice streaming\"): Same dark fruit crushed in a fist"
+ },
+ {
+  "id": "thrower-elite-a",
+  "pose": "cry",
+  "like": "artillerist-boss-a",
+  "why": "too like another (\"clangs its hanging fruit together like great bells\"): Same hard round fruits banged together"
+ },
+ {
+  "id": "guardian-elite-b",
+  "pose": "debuffed",
+  "like": "witch-shaman-elite-b",
+  "why": "too like another (\"huddles beneath her parasol, collapsed and dripping black\"): Same slump under a wilted canopy covering her"
+ },
+ {
+  "id": "alchemist-boss-b",
+  "pose": "debuffed",
+  "like": "single-target-wizard-elite-b",
+  "why": "too like another (\"wilts over her lily's edge, spear crumbling to dust\"): Same woman drooping over her own wilted flower"
+ },
+ {
+  "id": "shooter-elite-b",
+  "pose": "debuffed",
+  "like": "balanced-fighter-boss-b",
+  "why": "too like another (\"leans on her bending rapier, whip arm trailing\"): Same weary lean on her long, thin weapon"
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "pose": "defeated",
+  "like": "single-target-wizard-boss-b",
+  "why": "too like another (\"her great bloom closed over her, one hand out\"): Same woman shut inside her closed flower"
+ },
+ {
+  "id": "alchemist-elite-b",
+  "pose": "defeated",
+  "like": "single-target-wizard-boss-b",
+  "why": "too like another (\"her great bloom closed over her, one hand out\"): Same fallen flower with one arm trailing out"
+ },
+ {
+  "id": "guardian-boss-b",
+  "pose": "defeated",
+  "like": "paladin-elite-b",
+  "why": "too like another (\"kneels, brow against her closed magnolia mace\"): Same kneeling bow against her own planted gear"
+ },
+ {
+  "id": "hexer-normal-b",
+  "pose": "defeated",
+  "like": "guardian-normal-a",
+  "why": "too like another (\"a flattened bramble mat strewn with squashed berries\"): Same creeping plant flattened into a mat"
+ },
+ {
+  "id": "paladin-boss-a",
+  "pose": "defeated",
+  "like": "guardian-normal-a",
+  "why": "too like another (\"a flattened bramble mat strewn with squashed berries\"): Same flattened thorny thicket dotted with berries"
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "pose": "defeated",
+  "like": "guardian-boss-a",
+  "why": "too like another (\"two split trunk halves fallen apart, red yew berries between\"): Same trunk split into two fallen halves"
+ },
+ {
+  "id": "shooter-boss-b",
+  "pose": "defeated",
+  "like": "animal-master-elite-b",
+  "why": "too like another (\"lies tangled in vines, one hummingbird hovering over\"): Same woman lying tangled in her own vines"
+ }
+]

@@ -1,0 +1,230 @@
+[
+ {
+  "id": "rogue-normal-a",
+  "pose": "cry",
+  "like": "",
+  "why": "strangles himself with his own noose"
+ },
+ {
+  "id": "berserker-normal-b",
+  "pose": "cry",
+  "like": "",
+  "why": "tears at her own hair, hurting herself"
+ },
+ {
+  "id": "sniper-normal-a",
+  "pose": "cry",
+  "like": "",
+  "why": "quacking like a duck is silly, no threat"
+ },
+ {
+  "id": "sniper-elite-a",
+  "pose": "blow",
+  "like": "",
+  "why": "two movements: swings the musket round, then fires"
+ },
+ {
+  "id": "shooter-normal-b",
+  "pose": "debuffed",
+  "like": "",
+  "why": "sits on the ground, not on her feet"
+ },
+ {
+  "id": "thrower-elite-a",
+  "pose": "defeated",
+  "like": "",
+  "why": "needs a grave mound as scenery"
+ },
+ {
+  "id": "thrower-boss-b",
+  "pose": "idle",
+  "like": "",
+  "why": "laying a dinner table is housework, not menace"
+ },
+ {
+  "id": "artillerist-normal-b",
+  "pose": "cry",
+  "like": "",
+  "why": "rides her gun barrel; silly, and riding"
+ },
+ {
+  "id": "artillerist-elite-a",
+  "pose": "cry",
+  "like": "",
+  "why": "hits his own head on the bell"
+ },
+ {
+  "id": "artillerist-boss-a",
+  "pose": "blow",
+  "like": "",
+  "why": "side-to-side sweep cannot show in one still"
+ },
+ {
+  "id": "hexer-boss-b",
+  "pose": "idle",
+  "like": "",
+  "why": "asleep in a hammock, at rest, not dangerous"
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "pose": "debuffed",
+  "like": "",
+  "why": "needs deep mud as scenery"
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "pose": "defeated",
+  "like": "",
+  "why": "needs marsh reeds as scenery"
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "pose": "blow",
+  "like": "",
+  "why": "beam goes into the sky, hits no foe"
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "pose": "cry",
+  "like": "",
+  "why": "needs the moon in the sky as scenery"
+ },
+ {
+  "id": "support-mage-elite-a",
+  "pose": "hurt",
+  "like": "",
+  "why": "only guards his candles, no blow visible"
+ },
+ {
+  "id": "monk-normal-a",
+  "pose": "cry",
+  "like": "",
+  "why": "cannot clap while standing on one hand"
+ },
+ {
+  "id": "sniper-normal-a",
+  "pose": "idle",
+  "like": "shooter-normal-a",
+  "why": "too like another (\"tips seawater out of one pistol, other aimed\"): both pour water out of a gun barrel"
+ },
+ {
+  "id": "support-mage-normal-b",
+  "pose": "idle",
+  "like": "hexer-normal-b",
+  "why": "too like another (\"wrings glowing tears from her handkerchief\"): both wring out a wet cloth"
+ },
+ {
+  "id": "monk-boss-b",
+  "pose": "hurt",
+  "like": "rogue-elite-b",
+  "why": "too like another (\"spins off balance, pearls bursting from her choker\"): both have worn pearls bursting off"
+ },
+ {
+  "id": "paladin-normal-b",
+  "pose": "hurt",
+  "like": "guardian-normal-a",
+  "why": "too like another (\"skids backwards behind his buckling shield\"): both are driven back behind their shield"
+ },
+ {
+  "id": "paladin-elite-a",
+  "pose": "debuffed",
+  "like": "area-damage-wizard-elite-a",
+  "why": "too like another (\"clings to his staff like a shipwreck's mast\"): both cling to an upright pole"
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "pose": "debuffed",
+  "like": "area-damage-wizard-elite-a",
+  "why": "too like another (\"clings to his staff like a shipwreck's mast\"): both cling limply to an upright shaft"
+ },
+ {
+  "id": "monk-normal-b",
+  "pose": "debuffed",
+  "like": "area-damage-wizard-normal-b",
+  "why": "too like another (\"staggers giddily, legs bound by her winding sheet\"): dancer stumbling, own cloth wound round her legs"
+ },
+ {
+  "id": "shooter-elite-b",
+  "pose": "debuffed",
+  "like": "witch-shaman-boss-b",
+  "why": "too like another (\"dragged backwards by the well rope round her ankle\"): line round the ankle drags her back"
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "pose": "debuffed",
+  "like": "single-target-wizard-elite-a",
+  "why": "too like another (\"hangs like a puppet from the drooping wraith\"): both dangle like puppets from weary wraiths"
+ },
+ {
+  "id": "rogue-boss-b",
+  "pose": "debuffed",
+  "like": "support-mage-normal-b",
+  "why": "too like another (\"stoops beneath a sodden shroud grown too heavy\"): both stoop under a heavy, wet-looking cloth"
+ },
+ {
+  "id": "berserker-elite-b",
+  "pose": "cry",
+  "like": "summoner-elite-a",
+  "why": "too like another (\"pounds his bare chest, misty warriors answering\"): both pound their own chest"
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "pose": "cry",
+  "like": "berserker-normal-b",
+  "why": "too like another (\"tears at her hair, shrieking at the sky\"): wild-haired woman shrieking at the sky"
+ },
+ {
+  "id": "summoner-normal-b",
+  "pose": "cry",
+  "like": "thrower-elite-a",
+  "why": "too like another (\"stamps the ground, skeletal hands sprouting around him\"): both stamp the ground to wake the dead"
+ },
+ {
+  "id": "thrower-normal-b",
+  "pose": "blow",
+  "like": "thrower-boss-a",
+  "why": "too like another (\"flings a harpoon, its rope uncoiling behind\"): both hurl a barbed fishing spear"
+ },
+ {
+  "id": "sniper-boss-b",
+  "pose": "defeated",
+  "like": "monk-boss-b",
+  "why": "too like another (\"an empty white gown, pearl circlet on its breast\"): empty pale gown with a circlet left behind"
+ },
+ {
+  "id": "hexer-boss-a",
+  "pose": "defeated",
+  "like": "single-target-wizard-boss-a",
+  "why": "too like another (\"white wig and gavel on an empty robe\"): headpiece and hand prop on an empty robe"
+ },
+ {
+  "id": "support-mage-normal-b",
+  "pose": "defeated",
+  "like": "rogue-boss-b",
+  "why": "too like another (\"lies beneath her spread veil, roses crumbling\"): both lie covered by their own spread cloth"
+ },
+ {
+  "id": "summoner-elite-b",
+  "pose": "defeated",
+  "like": "witch-shaman-normal-b",
+  "why": "too like another (\"lies beneath a scatter of face-down, smouldering cards\"): both lie under scattered paper slips"
+ },
+ {
+  "id": "shooter-normal-b",
+  "pose": "defeated",
+  "like": "rogue-elite-a",
+  "why": "too like another (\"curled up like a sleeping cat, lockpicks scattered\"): curled like a sleeping animal among scattered bits"
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "pose": "defeated",
+  "like": "guardian-normal-b",
+  "why": "too like another (\"laid out on her coffin lid, candlestick on her breast\"): laid out for burial, own weapon on breast"
+ },
+ {
+  "id": "sniper-elite-b",
+  "pose": "defeated",
+  "like": "guardian-normal-b",
+  "why": "too like another (\"laid out on her coffin lid, candlestick on her breast\"): laid out for burial, own weapon clasped"
+ }
+]

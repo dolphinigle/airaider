@@ -1,0 +1,206 @@
+[
+ {
+  "id": "heavyweight-normal-b",
+  "pose": "cry",
+  "like": "",
+  "why": "two actions: spits on palms, then slaps them"
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "pose": "debuffed",
+  "like": "",
+  "why": "sits on the ground, reads as defeated"
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "pose": "defeated",
+  "like": "",
+  "why": "looks like calm meditation, not a beaten enemy"
+ },
+ {
+  "id": "berserker-elite-a",
+  "pose": "defeated",
+  "like": "",
+  "why": "snoring and cuddling club: asleep and silly, not beaten"
+ },
+ {
+  "id": "berserker-elite-b",
+  "pose": "debuffed",
+  "like": "",
+  "why": "crawls on the ground, not on her feet"
+ },
+ {
+  "id": "berserker-boss-b",
+  "pose": "cry",
+  "like": "",
+  "why": "two actions: kisses the hilt, then howls"
+ },
+ {
+  "id": "sniper-normal-a",
+  "pose": "idle",
+  "like": "",
+  "why": "dangling in straps needs a mast to hang from"
+ },
+ {
+  "id": "sniper-normal-a",
+  "pose": "hurt",
+  "like": "",
+  "why": "swinging from straps needs a mast above"
+ },
+ {
+  "id": "sniper-normal-a",
+  "pose": "debuffed",
+  "like": "",
+  "why": "hanging in straps needs a mast; not standing"
+ },
+ {
+  "id": "thrower-elite-b",
+  "pose": "cry",
+  "like": "",
+  "why": "a yawn shows boredom, not a battle cry"
+ },
+ {
+  "id": "hexer-normal-a",
+  "pose": "cry",
+  "like": "",
+  "why": "waggling his backside is silly, no threat"
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "pose": "cry",
+  "like": "",
+  "why": "drumming with his forehead is silly, hurts himself"
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "pose": "idle",
+  "like": "",
+  "why": "scratching her back with the wand is silly"
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "pose": "cry",
+  "like": "",
+  "why": "burns his own chest with his handprints"
+ },
+ {
+  "id": "animal-master-elite-b",
+  "pose": "debuffed",
+  "like": "",
+  "why": "sits on the ground, reads as defeated"
+ },
+ {
+  "id": "monk-normal-a",
+  "pose": "blow",
+  "like": "",
+  "why": "needs the grabbed foe shown in the picture"
+ },
+ {
+  "id": "animal-master-normal-b",
+  "pose": "hurt",
+  "like": "animal-master-elite-a",
+  "why": "too like another (\"slams into the ox, wool mantle ripping\"): both knocked against their own beast's side, clothing tearing"
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "pose": "debuffed",
+  "like": "frontline-mage-boss-b",
+  "why": "too like another (\"clings to her grounded spear, sparks stinging her\"): both cling weakly to an upright planted spear"
+ },
+ {
+  "id": "thrower-boss-b",
+  "pose": "debuffed",
+  "like": "frontline-mage-boss-b",
+  "why": "too like another (\"clings to her grounded spear, sparks stinging her\"): both cling, sagging, to an upright spear"
+ },
+ {
+  "id": "sniper-elite-b",
+  "pose": "debuffed",
+  "like": "shooter-normal-b",
+  "why": "too like another (\"leans on her ash bow like a walking stick\"): both prop themselves wearily on their own bow"
+ },
+ {
+  "id": "hexer-boss-a",
+  "pose": "debuffed",
+  "like": "single-target-wizard-normal-a",
+  "why": "too like another (\"clutches his hoarse throat, spear wobbling low\"): both clutch their throat, voice lost, weapon magic failing"
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "pose": "debuffed",
+  "like": "shooter-boss-b",
+  "why": "too like another (\"coughs over her smoking, guttering fire-pot\"): both cough in smoke from their own gear"
+ },
+ {
+  "id": "guardian-normal-b",
+  "pose": "cry",
+  "like": "thrower-normal-a",
+  "why": "too like another (\"clatters a spear round inside his shield bowl\"): both rattle a spear against their own shield"
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "pose": "cry",
+  "like": "frontline-mage-boss-a",
+  "why": "too like another (\"drags the ice blade in a circle around himself\"): both mark the ground by dragging a great axe"
+ },
+ {
+  "id": "sniper-elite-b",
+  "pose": "cry",
+  "like": "single-target-wizard-normal-b",
+  "why": "too like another (\"holds the wand to her brow like antlers, bellowing\"): both hold an antler weapon up as stag antlers"
+ },
+ {
+  "id": "thrower-normal-a",
+  "pose": "blow",
+  "like": "thrower-boss-b",
+  "why": "too like another (\"casts the great gilded spear in a striding throw\"): both throw a spear at the foe"
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "pose": "blow",
+  "like": "support-mage-elite-a",
+  "why": "too like another (\"slings a ladleful of glowing mead forward\"): both sling glowing contents from a long-handled scoop"
+ },
+ {
+  "id": "hexer-boss-b",
+  "pose": "defeated",
+  "like": "witch-shaman-boss-b",
+  "why": "too like another (\"lies beneath her veil like a shroud, staff cold\"): both lie covered by their veil, tool beside them"
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "pose": "defeated",
+  "like": "shooter-boss-a",
+  "why": "too like another (\"lies on his back, arrow-stuck shield on chest\"): both lie on their back, shield on top"
+ },
+ {
+  "id": "thrower-boss-b",
+  "pose": "defeated",
+  "like": "hexer-boss-a",
+  "why": "too like another (\"sits robed and bowed, staff broken across his lap\"): both bowed low, broken shaft across the lap"
+ },
+ {
+  "id": "shooter-normal-b",
+  "pose": "defeated",
+  "like": "hexer-boss-a",
+  "why": "too like another (\"sits robed and bowed, staff broken across his lap\"): both sit slumped, snapped weapon across the lap"
+ },
+ {
+  "id": "animal-master-normal-b",
+  "pose": "defeated",
+  "like": "animal-master-boss-b",
+  "why": "too like another (\"lies against the fallen elk, antler circlet slipped\"): both lie against their own fallen beast"
+ },
+ {
+  "id": "animal-master-elite-a",
+  "pose": "defeated",
+  "like": "animal-master-boss-b",
+  "why": "too like another (\"lies against the fallen elk, antler circlet slipped\"): both lie at the side of their fallen beast"
+ },
+ {
+  "id": "hexer-elite-b",
+  "pose": "defeated",
+  "like": "thrower-elite-a",
+  "why": "too like another (\"lies netted in rope, cap beside the harpoon\"): both lie wrapped up in their own rope"
+ }
+]

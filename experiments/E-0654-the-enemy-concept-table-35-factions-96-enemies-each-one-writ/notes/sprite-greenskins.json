@@ -1,0 +1,278 @@
+[
+ {
+  "id": "heavyweight-normal-a",
+  "pose": "cry",
+  "like": "",
+  "why": "needs a tree trunk; at work, not a foe"
+ },
+ {
+  "id": "rogue-elite-b",
+  "pose": "blow",
+  "like": "",
+  "why": "needs the victim's strap in the picture"
+ },
+ {
+  "id": "monk-elite-b",
+  "pose": "blow",
+  "like": "",
+  "why": "a suplex needs the gripped victim shown"
+ },
+ {
+  "id": "berserker-boss-b",
+  "pose": "debuffed",
+  "like": "",
+  "why": "crawling on the ground, not on her feet"
+ },
+ {
+  "id": "animal-master-normal-a",
+  "pose": "debuffed",
+  "like": "",
+  "why": "sits on the ground, not on his feet"
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "pose": "hurt",
+  "like": "",
+  "why": "only a fright, no blow taken"
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "pose": "hurt",
+  "like": "",
+  "why": "puts out sparks, no blow taken"
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "pose": "hurt",
+  "like": "",
+  "why": "bats at smouldering robe, no blow taken"
+ },
+ {
+  "id": "frontline-mage-normal-a",
+  "pose": "blow",
+  "like": "",
+  "why": "twirl then chop, two movements in a row"
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "pose": "idle",
+  "like": "heavyweight-boss-b",
+  "why": "too like another (\"sits enthroned on her boulder hammer's head\"): both sit on their upright hammer's head"
+ },
+ {
+  "id": "animal-master-normal-b",
+  "pose": "idle",
+  "like": "hexer-normal-b",
+  "why": "too like another (\"feeds a limp leaf to her giant snail\"): both hand-feed a giant pet"
+ },
+ {
+  "id": "animal-master-boss-a",
+  "pose": "hurt",
+  "like": "animal-master-elite-a",
+  "why": "too like another (\"bounces off the toad's flank, netting torn\"): knocked against own beast, clothing torn"
+ },
+ {
+  "id": "animal-master-boss-b",
+  "pose": "hurt",
+  "like": "animal-master-elite-a",
+  "why": "too like another (\"bounces off the toad's flank, netting torn\"): knocked against own beast's flank"
+ },
+ {
+  "id": "thrower-elite-a",
+  "pose": "debuffed",
+  "like": "heavyweight-normal-a",
+  "why": "too like another (\"props himself on the axe handle, nodding off\"): leans weakly on own upright weapon"
+ },
+ {
+  "id": "berserker-elite-b",
+  "pose": "debuffed",
+  "like": "heavyweight-normal-a",
+  "why": "too like another (\"props himself on the axe handle, nodding off\"): leans weakly on own weapon's pole"
+ },
+ {
+  "id": "shooter-normal-b",
+  "pose": "debuffed",
+  "like": "heavyweight-normal-a",
+  "why": "too like another (\"props himself on the axe handle, nodding off\"): leans dazed on own upright weapon"
+ },
+ {
+  "id": "support-mage-elite-b",
+  "pose": "debuffed",
+  "like": "heavyweight-normal-a",
+  "why": "too like another (\"props himself on the axe handle, nodding off\"): leans wearily on own long-handled tool"
+ },
+ {
+  "id": "hexer-boss-b",
+  "pose": "debuffed",
+  "like": "heavyweight-normal-a",
+  "why": "too like another (\"props himself on the axe handle, nodding off\"): leans weakly on an upright stake"
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "pose": "debuffed",
+  "like": "frontline-mage-normal-a",
+  "why": "too like another (\"drags a smoking axe, dance steps faltering\"): trails a heavy weapon along the ground"
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "pose": "debuffed",
+  "like": "frontline-mage-normal-a",
+  "why": "too like another (\"drags a smoking axe, dance steps faltering\"): drags a burnt-out fiery weapon"
+ },
+ {
+  "id": "thrower-normal-a",
+  "pose": "debuffed",
+  "like": "berserker-normal-a",
+  "why": "too like another (\"trudges, netted boulder dragging at his heels\"): trudges, dragging a roped weight behind"
+ },
+ {
+  "id": "animal-master-normal-b",
+  "pose": "debuffed",
+  "like": "animal-master-elite-a",
+  "why": "too like another (\"droops over the toad's back, cape trailing\"): slumps limply on own giant pet"
+ },
+ {
+  "id": "shooter-normal-a",
+  "pose": "debuffed",
+  "like": "rogue-normal-b",
+  "why": "too like another (\"stumbles, tangled in her own uncoiled rope\"): tangled in own slack cord"
+ },
+ {
+  "id": "shooter-elite-b",
+  "pose": "debuffed",
+  "like": "rogue-normal-b",
+  "why": "too like another (\"stumbles, tangled in her own uncoiled rope\"): unsteady, tangled in own cord"
+ },
+ {
+  "id": "shooter-elite-a",
+  "pose": "debuffed",
+  "like": "artillerist-normal-b",
+  "why": "too like another (\"hangs from a crank that won't turn\"): both strain at a stuck crossbow crank"
+ },
+ {
+  "id": "monk-elite-b",
+  "pose": "debuffed",
+  "like": "area-damage-wizard-elite-a",
+  "why": "too like another (\"stands stiff, mud drying hard over his limbs\"): both stiffened by mud drying on them"
+ },
+ {
+  "id": "monk-boss-b",
+  "pose": "debuffed",
+  "like": "artillerist-elite-a",
+  "why": "too like another (\"holds his ringing head, earplugs dangling\"): both clutch their ringing head"
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "pose": "debuffed",
+  "like": "berserker-elite-a",
+  "why": "too like another (\"totters cross-eyed beneath a wilting mushroom cap\"): droops under a wilting plant hat"
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "pose": "cry",
+  "like": "frontline-mage-boss-a",
+  "why": "too like another (\"beats his breastplate until every rune blazes green\"): both beat their own chest"
+ },
+ {
+  "id": "guardian-normal-a",
+  "pose": "cry",
+  "like": "summoner-normal-a",
+  "why": "too like another (\"drums on the tin bucket, mud creatures yapping\"): both drum on their own container"
+ },
+ {
+  "id": "thrower-normal-b",
+  "pose": "cry",
+  "like": "guardian-normal-b",
+  "why": "too like another (\"clangs the roasting spit against her pot helmet\"): bangs a cooking tool on cookware"
+ },
+ {
+  "id": "support-mage-elite-b",
+  "pose": "cry",
+  "like": "guardian-normal-b",
+  "why": "too like another (\"clangs the roasting spit against her pot helmet\"): bangs a cooking tool on a worn pot"
+ },
+ {
+  "id": "berserker-normal-b",
+  "pose": "cry",
+  "like": "support-mage-normal-a",
+  "why": "too like another (\"paints red war stripes down his own face\"): both put war paint on own face"
+ },
+ {
+  "id": "thrower-elite-b",
+  "pose": "cry",
+  "like": "frontline-mage-boss-b",
+  "why": "too like another (\"crosses her sabres overhead, whistling up a gale\"): paired blades crossed together overhead"
+ },
+ {
+  "id": "monk-elite-b",
+  "pose": "cry",
+  "like": "berserker-boss-a",
+  "why": "too like another (\"slaps his old scars, daring another blow\"): slaps own body, daring the enemy"
+ },
+ {
+  "id": "hexer-normal-b",
+  "pose": "cry",
+  "like": "witch-shaman-normal-b",
+  "why": "too like another (\"holds the toad aloft, both croaking loudly\"): both hold their pet up high"
+ },
+ {
+  "id": "berserker-boss-a",
+  "pose": "defeated",
+  "like": "heavyweight-elite-b",
+  "why": "too like another (\"folded over the cleaver stuck in the ground\"): slumped over own planted blade"
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "pose": "defeated",
+  "like": "heavyweight-elite-b",
+  "why": "too like another (\"folded over the cleaver stuck in the ground\"): slumped against own planted blade"
+ },
+ {
+  "id": "thrower-elite-a",
+  "pose": "defeated",
+  "like": "heavyweight-elite-b",
+  "why": "too like another (\"folded over the cleaver stuck in the ground\"): slumped forward over own planted weapon"
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "pose": "defeated",
+  "like": "heavyweight-elite-b",
+  "why": "too like another (\"folded over the cleaver stuck in the ground\"): draped limp over own grounded weapon"
+ },
+ {
+  "id": "alchemist-normal-b",
+  "pose": "defeated",
+  "like": "berserker-elite-a",
+  "why": "too like another (\"out cold beneath his big spotted mushroom cap\"): out cold beneath a big mushroomy hat"
+ },
+ {
+  "id": "guardian-normal-b",
+  "pose": "defeated",
+  "like": "artillerist-elite-a",
+  "why": "too like another (\"trapped under the toppled bell, sandals sticking out\"): under round metal, only feet sticking out"
+ },
+ {
+  "id": "summoner-normal-b",
+  "pose": "defeated",
+  "like": "hexer-boss-a",
+  "why": "too like another (\"an empty purple robe, bell and scattered keys\"): empty garment beside its dropped magic item"
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "pose": "defeated",
+  "like": "hexer-boss-a",
+  "why": "too like another (\"an empty purple robe, bell and scattered keys\"): only an empty heap of clothes remains"
+ },
+ {
+  "id": "thrower-boss-a",
+  "pose": "defeated",
+  "like": "berserker-normal-a",
+  "why": "too like another (\"on his back, netted boulder on his belly\"): on back, own great stone on top"
+ },
+ {
+  "id": "monk-elite-a",
+  "pose": "defeated",
+  "like": "hexer-elite-a",
+  "why": "too like another (\"slumped cross-legged, last smoke leaking from the mask\"): both slumped dead while sitting cross-legged"
+ }
+]

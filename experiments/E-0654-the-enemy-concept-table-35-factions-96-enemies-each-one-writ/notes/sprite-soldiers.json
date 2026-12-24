@@ -1,0 +1,290 @@
+[
+ {
+  "id": "heavyweight-normal-a",
+  "pose": "idle",
+  "like": "",
+  "why": "sits resting and rubbing his neck, no threat"
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "pose": "blow",
+  "like": "",
+  "why": "shows the pike row being hit"
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "pose": "defeated",
+  "like": "",
+  "why": "rump in the air is silly for a champion"
+ },
+ {
+  "id": "rogue-boss-b",
+  "pose": "hurt",
+  "like": "",
+  "why": "only looks at her cape, no blow lands"
+ },
+ {
+  "id": "balanced-fighter-boss-b",
+  "pose": "blow",
+  "like": "",
+  "why": "parry then cut, two movements"
+ },
+ {
+  "id": "thrower-normal-a",
+  "pose": "hurt",
+  "like": "",
+  "why": "pats out burning moustache, silly, no blow seen"
+ },
+ {
+  "id": "artillerist-boss-a",
+  "pose": "idle",
+  "like": "",
+  "why": "scratching his back is silly, not dangerous"
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "pose": "cry",
+  "like": "",
+  "why": "spotlight on a victim shows the target"
+ },
+ {
+  "id": "support-mage-normal-a",
+  "pose": "cry",
+  "like": "",
+  "why": "biting off thread is work, not a battle cry"
+ },
+ {
+  "id": "paladin-boss-a",
+  "pose": "idle",
+  "like": "",
+  "why": "sewing with hammer put away, at work, no foe"
+ },
+ {
+  "id": "animal-master-elite-b",
+  "pose": "idle",
+  "like": "",
+  "why": "checking a hoof is stable work, not threatening"
+ },
+ {
+  "id": "monk-normal-a",
+  "pose": "defeated",
+  "like": "",
+  "why": "tapping out is still acting, not defeated remains"
+ },
+ {
+  "id": "monk-elite-b",
+  "pose": "blow",
+  "like": "",
+  "why": "shows the seized foe being thrown"
+ },
+ {
+  "id": "rogue-elite-a",
+  "pose": "idle",
+  "like": "thrower-elite-a",
+  "why": "too like another (\"grinds two axe edges together, sparks dropping\"): both scrape their two blades together"
+ },
+ {
+  "id": "frontline-mage-normal-b",
+  "pose": "idle",
+  "like": "heavyweight-normal-b",
+  "why": "too like another (\"lounges on her greatsword's crossguard, ankles crossed\"): both sit perched on their own planted weapon"
+ },
+ {
+  "id": "guardian-boss-b",
+  "pose": "idle",
+  "like": "balanced-fighter-normal-a",
+  "why": "too like another (\"stands at attention, halberd grounded at his side\"): both stand parade-still with a grounded polearm"
+ },
+ {
+  "id": "artillerist-boss-a",
+  "pose": "hurt",
+  "like": "artillerist-elite-b",
+  "why": "too like another (\"slams against the catapult wheel, headscarf flying\"): both are knocked into their own siege engine"
+ },
+ {
+  "id": "guardian-boss-b",
+  "pose": "debuffed",
+  "like": "balanced-fighter-elite-b",
+  "why": "too like another (\"droops like a wilted stem round her glaive\"): both sag clinging to an upright polearm"
+ },
+ {
+  "id": "support-mage-boss-b",
+  "pose": "debuffed",
+  "like": "balanced-fighter-elite-b",
+  "why": "too like another (\"droops like a wilted stem round her glaive\"): both hang limply on an upright shaft"
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "pose": "debuffed",
+  "like": "balanced-fighter-elite-b",
+  "why": "too like another (\"droops like a wilted stem round her glaive\"): both droop hugging their weapon's shaft"
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "pose": "debuffed",
+  "like": "balanced-fighter-elite-b",
+  "why": "too like another (\"droops like a wilted stem round her glaive\"): both slump against their upright long weapon"
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "pose": "debuffed",
+  "like": "balanced-fighter-elite-b",
+  "why": "too like another (\"droops like a wilted stem round her glaive\"): both lean wearily on an upright long shaft"
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "pose": "debuffed",
+  "like": "balanced-fighter-elite-b",
+  "why": "too like another (\"droops like a wilted stem round her glaive\"): both prop themselves on an upright shaft"
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "pose": "debuffed",
+  "like": "heavyweight-normal-b",
+  "why": "too like another (\"stumbles along, greatsword tip ploughing behind her\"): both drag sword points scoring the ground"
+ },
+ {
+  "id": "thrower-elite-b",
+  "pose": "debuffed",
+  "like": "rogue-elite-b",
+  "why": "too like another (\"sags in her tangled climbing ropes\"): both are tangled in their own cords"
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "pose": "debuffed",
+  "like": "rogue-elite-b",
+  "why": "too like another (\"sags in her tangled climbing ropes\"): both stand tangled in their own line"
+ },
+ {
+  "id": "support-mage-normal-a",
+  "pose": "debuffed",
+  "like": "rogue-elite-b",
+  "why": "too like another (\"sags in her tangled climbing ropes\"): both are tangled in their own line"
+ },
+ {
+  "id": "guardian-normal-a",
+  "pose": "debuffed",
+  "like": "guardian-boss-a",
+  "why": "too like another (\"hangs over his shield top, axe drooping\"): both slump their weight onto their own shield"
+ },
+ {
+  "id": "animal-master-elite-b",
+  "pose": "debuffed",
+  "like": "animal-master-normal-a",
+  "why": "too like another (\"sags over the drowsy ox's lowered neck\"): both lean on their drooping hoofed beast"
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "pose": "cry",
+  "like": "rogue-elite-b",
+  "why": "too like another (\"clashes her hooked swords together overhead, yowling\"): both cross two swords together overhead"
+ },
+ {
+  "id": "thrower-normal-b",
+  "pose": "cry",
+  "like": "sniper-elite-b",
+  "why": "too like another (\"strikes the shield like a bell with her harpoon\"): both beat their shield with a throwing shaft"
+ },
+ {
+  "id": "paladin-boss-a",
+  "pose": "cry",
+  "like": "rogue-boss-a",
+  "why": "too like another (\"waves his stolen banner sash like a trophy\"): both wave a banner about"
+ },
+ {
+  "id": "guardian-normal-b",
+  "pose": "cry",
+  "like": "guardian-boss-a",
+  "why": "too like another (\"slams his shield down like a falling portcullis\"): both slam a big shield into the ground"
+ },
+ {
+  "id": "support-mage-boss-b",
+  "pose": "cry",
+  "like": "hexer-boss-b",
+  "why": "too like another (\"raps the seal's butt for silence in court\"): both pound a shaft's butt to command"
+ },
+ {
+  "id": "shooter-normal-a",
+  "pose": "cry",
+  "like": "hexer-boss-b",
+  "why": "too like another (\"raps the seal's butt for silence in court\"): both rap their weapon's butt on the ground"
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "pose": "cry",
+  "like": "area-damage-wizard-normal-a",
+  "why": "too like another (\"beats his bare chest with a fistful of ice\"): both beat their own chest"
+ },
+ {
+  "id": "monk-normal-a",
+  "pose": "cry",
+  "like": "area-damage-wizard-normal-a",
+  "why": "too like another (\"beats his bare chest with a fistful of ice\"): both beat their own bare chest"
+ },
+ {
+  "id": "paladin-boss-b",
+  "pose": "cry",
+  "like": "balanced-fighter-normal-a",
+  "why": "too like another (\"pumps his halberd high, tassel whirling\"): both raise a halberd high to rally"
+ },
+ {
+  "id": "thrower-normal-b",
+  "pose": "blow",
+  "like": "thrower-boss-b",
+  "why": "too like another (\"hurls a heavy spear steeply down, pennon streaming\"): both hurl a spear"
+ },
+ {
+  "id": "frontline-mage-boss-a",
+  "pose": "defeated",
+  "like": "guardian-boss-b",
+  "why": "too like another (\"kneels lifeless, propped upright by her planted spear\"): both sink down propped by a planted polearm"
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "pose": "defeated",
+  "like": "guardian-boss-b",
+  "why": "too like another (\"kneels lifeless, propped upright by her planted spear\"): both die kneeling, held to their own weapon"
+ },
+ {
+  "id": "guardian-normal-b",
+  "pose": "defeated",
+  "like": "guardian-boss-a",
+  "why": "too like another (\"sits dead-still against his shield, keys spilled\"): both sit dead against their standing shield"
+ },
+ {
+  "id": "sniper-elite-b",
+  "pose": "defeated",
+  "like": "guardian-normal-a",
+  "why": "too like another (\"flat beneath his own tower shield, boots showing\"): both lie flat beneath their own shield"
+ },
+ {
+  "id": "paladin-elite-b",
+  "pose": "defeated",
+  "like": "guardian-normal-a",
+  "why": "too like another (\"flat beneath his own tower shield, boots showing\"): both lie flat beneath their own tall shield"
+ },
+ {
+  "id": "sniper-boss-b",
+  "pose": "defeated",
+  "like": "rogue-normal-a",
+  "why": "too like another (\"a limp curl under his dark hood\"): both lie curled up in their dark cloth"
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "pose": "defeated",
+  "like": "sniper-normal-a",
+  "why": "too like another (\"slumped over his crossbow, windlass rope unspooled\"): both slump over their own long shooting weapon"
+ },
+ {
+  "id": "animal-master-elite-b",
+  "pose": "defeated",
+  "like": "animal-master-normal-a",
+  "why": "too like another (\"lies against the collapsed ox, goad broken\"): both lie beside their collapsed hoofed beast"
+ },
+ {
+  "id": "support-mage-normal-b",
+  "pose": "defeated",
+  "like": "single-target-wizard-normal-b",
+  "why": "too like another (\"lies among melting lance shards, skirt soaked\"): both lie among fading shards of their magic"
+ }
+]

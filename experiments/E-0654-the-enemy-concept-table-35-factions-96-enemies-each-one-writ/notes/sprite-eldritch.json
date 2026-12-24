@@ -1,0 +1,230 @@
+[
+ {
+  "id": "balanced-fighter-normal-b",
+  "pose": "blow",
+  "like": "",
+  "why": "two movements: shoves shield aside, then stabs"
+ },
+ {
+  "id": "hexer-boss-b",
+  "pose": "blow",
+  "like": "",
+  "why": "shows the foe held in its hands"
+ },
+ {
+  "id": "monk-elite-b",
+  "pose": "blow",
+  "like": "",
+  "why": "shows the foe; rolling and pounding at once"
+ },
+ {
+  "id": "rogue-elite-a",
+  "pose": "blow",
+  "like": "",
+  "why": "shows the prey being smothered"
+ },
+ {
+  "id": "rogue-elite-b",
+  "pose": "blow",
+  "like": "",
+  "why": "shows the prey being pierced"
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "pose": "blow",
+  "like": "",
+  "why": "shows whole ranks being hit"
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "pose": "cry",
+  "like": "",
+  "why": "needs village rooftops as scenery"
+ },
+ {
+  "id": "support-mage-normal-a",
+  "pose": "blow",
+  "like": "",
+  "why": "needs an ally in the picture"
+ },
+ {
+  "id": "shooter-boss-a",
+  "pose": "debuffed",
+  "like": "",
+  "why": "already lies on the ground like the defeated"
+ },
+ {
+  "id": "thrower-boss-a",
+  "pose": "debuffed",
+  "like": "",
+  "why": "down on its belly, reads as the beached defeated"
+ },
+ {
+  "id": "rogue-normal-b",
+  "pose": "debuffed",
+  "like": "",
+  "why": "crawls on the ground, not on its feet"
+ },
+ {
+  "id": "rogue-normal-a",
+  "pose": "idle",
+  "like": "balanced-fighter-boss-b",
+  "why": "too like another (\"sways like a moored ship, sharpening cutlasses together\"): both scrape their own two blades together"
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "pose": "idle",
+  "like": "balanced-fighter-boss-b",
+  "why": "too like another (\"sways like a moored ship, sharpening cutlasses together\"): both work their own blades against each other"
+ },
+ {
+  "id": "monk-elite-a",
+  "pose": "idle",
+  "like": "witch-shaman-normal-b",
+  "why": "too like another (\"tells the teeth on its rope like beads\"): both pass prayer beads through their hands"
+ },
+ {
+  "id": "shooter-elite-b",
+  "pose": "idle",
+  "like": "witch-shaman-normal-b",
+  "why": "too like another (\"tells the teeth on its rope like beads\"): both count along a prayer string"
+ },
+ {
+  "id": "shooter-normal-a",
+  "pose": "idle",
+  "like": "animal-master-elite-b",
+  "why": "too like another (\"strokes a violet tentacle draped like a stole\"): both stroke the tentacled pet they wear"
+ },
+ {
+  "id": "monk-elite-a",
+  "pose": "hurt",
+  "like": "witch-shaman-normal-b",
+  "why": "too like another (\"tooth ropes burst, ivory scattering everywhere\"): bead string bursts and scatters"
+ },
+ {
+  "id": "hexer-normal-a",
+  "pose": "hurt",
+  "like": "shooter-elite-b",
+  "why": "too like another (\"bends like a reed, scallop badges flying off\"): pilgrim badges fly off in both"
+ },
+ {
+  "id": "balanced-fighter-normal-a",
+  "pose": "debuffed",
+  "like": "balanced-fighter-boss-a",
+  "why": "too like another (\"forelegs folded, leaning heavily on his glaive\"): legs give way, propped on upright polearm"
+ },
+ {
+  "id": "animal-master-boss-a",
+  "pose": "debuffed",
+  "like": "balanced-fighter-boss-a",
+  "why": "too like another (\"forelegs folded, leaning heavily on his glaive\"): both lean wearily on a long pole weapon"
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "pose": "debuffed",
+  "like": "balanced-fighter-boss-a",
+  "why": "too like another (\"forelegs folded, leaning heavily on his glaive\"): both lean wearily on their upright weapon"
+ },
+ {
+  "id": "monk-elite-b",
+  "pose": "debuffed",
+  "like": "balanced-fighter-elite-b",
+  "why": "too like another (\"wobbles like a dying coin, fire sputtering\"): both wobble like a wheel losing its spin"
+ },
+ {
+  "id": "shooter-normal-a",
+  "pose": "debuffed",
+  "like": "animal-master-elite-b",
+  "why": "too like another (\"octopus slides down her back, pale and slack\"): worn tentacled pet hangs pale and limp"
+ },
+ {
+  "id": "guardian-boss-a",
+  "pose": "cry",
+  "like": "guardian-boss-a",
+  "why": "too like another (\"tolls the bronze gate with its mace\"): both beat their own shield with a mace"
+ },
+ {
+  "id": "monk-boss-a",
+  "pose": "cry",
+  "like": "monk-elite-b",
+  "why": "too like another (\"knocks all its fists together around the hub\"): both knock their own fists together"
+ },
+ {
+  "id": "sniper-normal-b",
+  "pose": "cry",
+  "like": "sniper-elite-a",
+  "why": "too like another (\"bows the string into a low whale song\"): both play their bowstring as an instrument"
+ },
+ {
+  "id": "guardian-elite-b",
+  "pose": "cry",
+  "like": "guardian-elite-b",
+  "why": "too like another (\"spreads all six wings, every eye widening\"): all limbs spread wide, every eye opening"
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "pose": "cry",
+  "like": "balanced-fighter-elite-a",
+  "why": "too like another (\"both halves give one fencing salute, feelers cracking\"): both give a sword salute with feelers flaring"
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "pose": "cry",
+  "like": "rogue-normal-b",
+  "why": "too like another (\"flares its full spine fan, quills rattling\"): both raise and rattle their quills"
+ },
+ {
+  "id": "monk-normal-b",
+  "pose": "blow",
+  "like": "monk-normal-a",
+  "why": "too like another (\"slaps one overlong arm out, palm first\"): both strike forward with an open palm"
+ },
+ {
+  "id": "guardian-normal-b",
+  "pose": "blow",
+  "like": "artillerist-elite-b",
+  "why": "too like another (\"snaps the giant claw shut, shockwave bursting out\"): both snap giant claws shut"
+ },
+ {
+  "id": "monk-elite-b",
+  "pose": "blow",
+  "like": "balanced-fighter-elite-b",
+  "why": "too like another (\"cartwheels forward, barbed limbs raking down\"): both wheel over the foe, limbs striking down"
+ },
+ {
+  "id": "sniper-normal-b",
+  "pose": "blow",
+  "like": "sniper-boss-a",
+  "why": "too like another (\"looses a bone shaft from its drawn ribs\"): both loose a bone shaft from a grown bow"
+ },
+ {
+  "id": "sniper-elite-a",
+  "pose": "blow",
+  "like": "sniper-boss-a",
+  "why": "too like another (\"looses a bone shaft from its drawn ribs\"): both loose a bone arrow from a bow"
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "pose": "defeated",
+  "like": "monk-normal-a",
+  "why": "too like another (\"a sodden habit spread on settling green slime\"): empty wet garment lying in its own puddle"
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "pose": "defeated",
+  "like": "balanced-fighter-boss-a",
+  "why": "too like another (\"empty tournament plate draped in purple horse-cloth\"): only empty armour left behind"
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "pose": "defeated",
+  "like": "heavyweight-boss-b",
+  "why": "too like another (\"covered by his bell, only feelers showing\"): trapped under own gear, only feelers poking out"
+ },
+ {
+  "id": "monk-boss-a",
+  "pose": "defeated",
+  "like": "monk-normal-b",
+  "why": "too like another (\"seated cross-legged, its bell melted over its lap\"): both die still seated in meditation"
+ }
+]
