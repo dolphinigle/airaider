@@ -2,6 +2,9 @@
 import json, os, sys, random
 from PIL import Image
 H = os.path.dirname(os.path.abspath(__file__)); A = H + '/mock/art/'; S = H + '/raw/sheets/pub/s/'; ATH = sys.argv[1]; R = random.Random(7)
+def picture(im, key): # the sheet is the splash on the left and the faces on a keyed panel on the right: the splash ends where the clear columns begin
+    import numpy as np
+    t = np.asarray(Image.open(key))[..., 3] < 30; x = next(x for x in range(500, im.width) if t[:, x:x + 6].mean() > .3); return (0, 0, x - 6, im.height)
 P = {'recruit': [ # id, name, cover flair, star, level, skills, wage, line
  ('southerner-woman--dual-wield-2', 'Meera', 'melee', 4, 7, 'melee 4 negotiation 2', 14, 'I fight with two swords. I heard you are hiring.'),
  ('westerner-man--athletics-5', 'Corvin', 'athletics', 2, 4, 'athletics 2 survival 1', 7, 'I can carry that. And that one too.'),
@@ -9,7 +12,7 @@ P = {'recruit': [ # id, name, cover flair, star, level, skills, wage, line
  ('orc-woman--cooking-2', 'Gurda', 'cooking', 2, 5, 'cooking 2 mining 2', 8, 'Where is your kitchen? I want to see it first.'),
  ('wolfkin-man--roguery-4', 'Silvan', 'wolfkin', 5, 8, 'roguery 5 negotiation 3', 18, 'My salon burned down, so I need work.'),
  ('elf-woman--bow-4', 'Ilyra', 'elf', 3, 6, 'ranged 3 nature 2', 11, 'I walked here from the forest. It took nine days.'),
- ('northerner-woman--weapon-and-shield-2', 'Sigrun', 'northern', 2, 5, 'melee 2 leadership 2', 8, 'It is warm here. Do you always sweat this much?'),
+ ('northerner-woman--two-handed-heavy-4', 'Sigrun', 'northern', 2, 5, 'melee 2 leadership 2', 8, 'It is warm here. Do you always sweat this much?'),
  ('dragonkin-woman--intimidation-3', 'Vashti', 'dragonkin', 3, 6, 'intimidation 3 leadership 2', 11, 'People say I look angry. I am not angry.'),
  ('westerner-man--crafting-3', 'Bertold', '', 2, 5, 'crafting 2 nature 2', 8, 'I build beehives. I left the bees at home.'),
  ('catkin-woman--tailoring-4', 'Minka', '', 1, 3, 'tailoring 1 artistry 1', 5, 'I made this coat myself. Do you like it?')],
@@ -29,5 +32,5 @@ json.dump(out, open(H + '/mock/people.json', 'w'), indent=0)
 for k, L in out.items():
     for u in L:
         for f in (0, 5 if k == 'captive' else 7): Image.open(f"{S}{u['id']}-{f}.webp").save(f"{A}{u['id']}-{f}.webp", quality=90, method=5)
-        rg, sk = u['id'].split('--'); im = Image.open(f'/mnt/work/airaider-splash-v6/pics/{rg}/{sk}.png').convert('RGB'); w, h = im.size; c = h * 620 / 820; im.crop((int((w - c) / 2), 0, int((w + c) / 2), h)).resize((682, 902), Image.LANCZOS).save(f"{A}{u['id']}-s.jpg", quality=84)
+        rg, sk = u['id'].split('--'); im = Image.open(f'/mnt/work/airaider-splash-v6/pics/{rg}/{sk}.png').convert('RGB'); im = im.crop(picture(im, f'/mnt/work/airaider-splash-v6/keyed/{rg}/{sk}.png')); print(u['n'], im.size, end='; '); w, h = im.size; c = min(w, h * 620 / 820); im.crop((int((w - c) / 2), 0, int((w + c) / 2), int(c * 820 / 620))).resize((682, 902), Image.LANCZOS).save(f"{A}{u['id']}-s.jpg", quality=84)
 print({k: len(v) for k, v in out.items()})

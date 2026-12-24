@@ -65,3 +65,4 @@ header button{background:#2c231b;border:1px solid #5b4735;border-radius:8px;padd
 .mom{position:absolute;inset:0;z-index:20;border:0;background:#0009;display:grid;place-content:center;justify-items:center;gap:10px;animation:momin .25s ease-out both}.mom .pic{animation:come .55s cubic-bezier(.2,1.25,.4,1) both}.mom .tag{font-size:30px}.mom .tag b{font-size:40px}.mom.off{opacity:0;transition:opacity .25s}@keyframes momin{from{opacity:0}}
 .who.open{z-index:6}
 #stage,#wrap{overflow:clip}
+#f0 .sh,#f1 .sh,#f2 .sh,#f3 .sh,#f4 .sh{background:radial-gradient(closest-side,#000,#000a 55%,#0000);height:calc(var(--h)*.13)}
