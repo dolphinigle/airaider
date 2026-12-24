@@ -38,8 +38,17 @@ B = {'c-back': """All six are seen straight from behind. From left to right:
 5. a short cape only: whole plain plate armour from behind, helm with a small crest, the sword across the back.
 6. the full knight of the third attached picture as seen from behind: worn full plate with its straps and joints, a torn surcoat, a greatsword on the back."""}
 ONE = """Concept art for a desktop fantasy game, 16:9 landscape, with no interface at all: no panel, icon, letter or number. The gatehouse hall of the first attached picture at dusk. One mysterious fighter stands alone in the middle of the floor with the back turned to the viewer, seen straight from behind, whole from head to foot, about two thirds of the picture tall, looking out through the open gate into the evening: a smooth closed helm, plain steel shoulder plates, a long worn grey cloak with a broad purple trim falling to the ground, a long sword slung straight down the back. No skin or hair shows, and a medium build leaves open whether it is a man or a woman. A soft purple light lies on the floor round the hem and a few purple sparks rise; the rest of the hall is dim. A held breath before they turn round."""
+SIT = G.replace("stands six times side by side", "sits six times side by side").replace("about three fifths of the picture tall", "about half the picture tall").replace("a little turned to the right, calm", "each on the same plain low wooden crate, a little turned to the right, calm and waiting")
+assert SIT.count("sits six") == 1 and SIT.count("wooden crate") == 1
+B['e-sit'] = """All six sit, still wrapped in the cloak; since they sit, the cloak's lower edge parts or rides up and the steel greaves and armoured boots show under it. From left to right:
+1. a hooded cloak drawn close round the whole body, black shadow under the hood, only the toes of two steel boots under the hem.
+2. the same, the hood up with the edge of a helm in its shadow, the greaves showing to the shins.
+3. the hood down, a smooth closed helm, the closed cloak over the body, the greaves showing to the knees, a sword in its scabbard leaning at the shoulder.
+4. leaning forward, elbows on the knees, both gauntlets on the hilt of a sword standing point down between the boots, the cloak over shoulders and back, greaves and knee plates showing.
+5. the cloak thrown back over one shoulder: plain breastplate, one steel arm on the knee, whole legs in plain plate, the sword across the lap.
+6. the full knight of the third attached picture, sitting: worn full plate with its straps and joints, a torn surcoat, the greatsword held upright, the cloak only behind."""
 J = []
-for k, t in B.items(): open(f'{H}/prompts/c10-{k}.txt', 'w').write(GB + t + FIN); J.append(f'c10-{k} raw/refs/bg-gate.jpg raw/refs/knight-vague.png raw/refs/knight-full.png')
+for k, t in B.items(): open(f'{H}/prompts/c10-{k}.txt', 'w').write((SIT if k == 'e-sit' else GB) + t + FIN); J.append(f'c10-{k} raw/refs/bg-gate.jpg raw/refs/knight-vague.png raw/refs/knight-full.png')
 open(f'{H}/prompts/c10-d-back-one.txt', 'w').write(ONE + FIN.replace("They are the game's sprites", "The fighter is the game's sprite")); J.append('c10-d-back-one raw/refs/bg-gate.jpg raw/refs/knight-vague.png')
 open(f'{H}/jobs10b.txt', 'w').write('\n'.join(J) + '\n')
 J = []

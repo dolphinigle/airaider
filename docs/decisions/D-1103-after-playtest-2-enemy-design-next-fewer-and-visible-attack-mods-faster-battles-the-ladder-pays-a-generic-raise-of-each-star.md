@@ -4260,4 +4260,6 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2243. **Round 9 is too vague; settle the level on the knight alone, a scale from very vague to the full knight (2026-12-24, the designer, on E-0650).** Verbatim: "its too vague now." and "i think you want to start with the knight only / give several options / from very vague to the fully non vague (the knight one)". So: one figure, several steps between round 9's helm over a plain cloak and round 7's full plate knight; the picked step sets the level for every other lean.
 
-2244. **Also try the knight seen from the back (2026-12-24, the designer, on E-0650 round 10).** Verbatim: "also try if viewed from the back".
+2244. **Also try the knight seen from the back (2026-12-24, the designer, on E-0650 round 10).** Verbatim: "also try if viewed from the back". And sitting: "sitting too, so eg still cloak, but since they are sitting the greaves are shown".
+
+2245. **The level: all wear a cloak, head included; the greaves show under it and the helmet's shape shows a little (2026-12-24, the designer, on E-0650 round 10; settles the scale of point 2243).** Verbatim: "so they just all wear cloaks include head, but the greaves show, and the helmet shape shows a little bit". So: a plain hooded cloak over head and body; the lean is told only by what shows below it (the legs and feet) and by the shape under the hood. *Claude's:* the same recipe for every skill and race: its own footwear, its own head shape.
