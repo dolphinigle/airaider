@@ -1,0 +1,45 @@
+<style>
+#dbox{position:relative;width:100%;overflow:hidden;border-radius:10px;background:#1a1420}#dst{position:relative;width:1600px;height:900px;transform-origin:0 0;background:center/cover url(img/d-bg.webp);overflow:hidden}
+#dbar{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 14px}#dbar button{font:inherit;font-weight:700;min-height:48px;padding:10px 20px;border-radius:8px;border:2px solid var(--go);background:var(--go);color:var(--panel);cursor:pointer}#dbar button[aria-pressed=false],#dbar #dagain{background:none;color:var(--go)}
+.dw{position:absolute;width:0;height:0;--ol:drop-shadow(0 0 1px #000) drop-shadow(2.5px 0 0 var(--r)) drop-shadow(-2.5px 0 0 var(--r)) drop-shadow(0 2.5px 0 var(--r)) drop-shadow(0 -2.5px 0 var(--r)) drop-shadow(0 0 7px var(--r))}
+.s2{--r:#6fbf5a}.s3{--r:#5f9bf0}.s4{--r:#b274ee}.s5{--r:#ffc044}
+.dw>*{position:absolute;bottom:0;left:0;pointer-events:none;border:0}.dw img{width:auto;max-width:none;height:var(--h);transform:translateX(-50%);transform-origin:50% 100%}
+.dw .sh{width:calc(var(--h)*.62);height:calc(var(--h)*.12);bottom:calc(var(--h)*-.04);transform:translateX(-50%);background:radial-gradient(closest-side,#000c,#0000)}
+.dw .gl{width:calc(var(--h)*1.05);height:calc(var(--h)*.2);bottom:calc(var(--h)*-.08);transform:translateX(-50%);background:radial-gradient(closest-side,var(--r),#0000);opacity:.75}
+.dw .ry{width:calc(var(--h)*2.4);height:calc(var(--h)*2.4);bottom:calc(var(--h)*-.7);transform:translateX(-50%);opacity:0;-webkit-mask:radial-gradient(closest-side,#000 10%,#0000);mask:radial-gradient(closest-side,#000 10%,#0000);background:repeating-conic-gradient(var(--r) 0 5deg,#0000 5deg 15deg)}
+.dw .fl{width:calc(var(--h)*1.8);height:calc(var(--h)*1.8);bottom:calc(var(--h)*-.4);transform:translateX(-50%);opacity:0;background:radial-gradient(closest-side,#fff,var(--r) 35%,#0000)}
+.dw button{width:calc(var(--h)*.6);height:var(--h);transform:translateX(-50%);background:none;cursor:pointer;pointer-events:auto;z-index:4;border-radius:20px}.dw button:focus-visible{outline:4px solid #fff}
+.dw .co,.dw .bo{filter:var(--ol)}.dw.caged .co{filter:drop-shadow(0 0 7px var(--r))}
+.dw .tg{left:0;transform:translateX(-50%);white-space:nowrap;color:#fff;font:700 24px/1.1 system-ui,sans-serif;text-align:center;text-shadow:0 2px 4px #000,0 0 3px #000;z-index:7}.dw .tg i{font-style:normal;color:var(--r);display:block;font-size:26px}
+.dw.shake .co{animation:dsh .13s linear infinite}@keyframes dsh{0%,100%{transform:translateX(-50%)}25%{transform:translateX(-51%) rotate(-1deg)}75%{transform:translateX(-49%) rotate(1deg)}}
+.dw.shake .ry{animation:dri .9s ease-in both}@keyframes dri{from{opacity:0;transform:translateX(-50%) scale(.3)}to{opacity:.7;transform:translateX(-50%)}}
+.dw.open{z-index:6}.dw.open .ry{animation:dbu 1.8s ease-out both}@keyframes dbu{0%{opacity:1;transform:translateX(-50%) scale(1.15)}100%{opacity:.16;transform:translateX(-50%) rotate(24deg)}}
+.dw.open .fly{z-index:3;animation:dfl .95s cubic-bezier(.15,.7,.5,1) both}@keyframes dfl{0%{opacity:1;transform:translate(-50%,0) scale(.9)}70%{opacity:1}100%{opacity:0;transform:translate(-105%,-85%) scale(1.25) rotate(-24deg)}}
+.dw.open .bo{animation:dpo .5s cubic-bezier(.2,1.6,.4,1) both}@keyframes dpo{0%{transform:translateX(-50%) scale(.86,.8);filter:brightness(4)}100%{transform:translateX(-50%)}}
+.dw.open.sitting .bo,.dw.open.tied .bo,.dw.open.caged .bo{animation:dho .8s linear both}@keyframes dho{0%{transform:translate(-50%,0) scale(1.16,.62);filter:brightness(4)}12%{transform:translate(-50%,0) scale(1.2,.6)}40%{transform:translate(-50%,-14%) scale(.9,1.14);filter:var(--ol)}65%{transform:translate(-50%,0) scale(1.1,.88)}82%{transform:translate(-50%,-2%) scale(.98,1.03)}100%{transform:translate(-50%,0)}}
+.dw.open .th{z-index:5;animation:dlo 1.25s linear both}@keyframes dlo{0%{opacity:1;transform:translate(-50%,-70%) rotate(0);animation-timing-function:cubic-bezier(.1,.6,.5,1)}45%{opacity:1;transform:translate(60%,-190%) rotate(200deg);animation-timing-function:cubic-bezier(.5,0,.9,.5)}90%{opacity:1;transform:translate(170%,0%) rotate(430deg)}100%{opacity:0;transform:translate(175%,0%) rotate(435deg)}}
+.dw.open .bi{z-index:5;animation:dbi 1.2s cubic-bezier(.1,.7,.4,1) both}@keyframes dbi{0%{opacity:1;transform:translateX(-50%) scale(.75)}65%{opacity:1}100%{opacity:0;transform:translate(-50%,6%) scale(1.8)}}
+.dw.open .fl{z-index:4;animation:dfs .5s ease-out both}@keyframes dfs{0%{opacity:1}100%{opacity:0}}
+.dw.open .se{animation:dse 1.6s ease-in both}@keyframes dse{0%,65%{opacity:1}100%{opacity:0}}
+</style>
+<main id="demo"><section>
+<h2>Ten covers, opened</h2>
+<p>Click one cover, or open all ten. Slow motion shows what flies off.</p>
+<div id="dbar"><button id="dall">Open all</button><button id="dagain">Cover again</button><button id="dslow" aria-pressed="false">Slow motion</button></div>
+<div id="dbox"><div id="dst"></div></div>
+</section></main>
+<script>
+(()=>{const D=/*LIST*/[],st=document.getElementById('dst'),box=document.getElementById('dbox'),V={standing:'Standing',sitting:'Sitting',caged:'In a cage',tied:'Cloaked and tied'},K={ranged:'Ranged',negotiation:'Negotiation',catfolk:'Catfolk','eastern-human':'Eastern human'};
+let slow=1,run=0;const on=[],P=(i,n)=>`img/d-${i}-${n}.webp`,wait=ms=>new Promise(r=>setTimeout(r,ms*slow)),fit=()=>{const s=box.clientWidth/1600;st.style.transform=`scale(${s})`;box.style.height=900*s+'px'};
+const pl=i=>{const b=i<5,e=D[i],h=(b?300:370)*(e.v=='caged'?.9:1);return[800+(i%5-2)*300+(b?-30:30),b?545:845,h]};
+const im=(c,i,n,h,x='')=>`<img class="${c}" src="${P(i,n)}" alt="" style="height:${h}px${x}">`;
+function put(i,s){const e=D[i],[x,y,h]=pl(i),el=st.children[i],up=s=='open'||s=='seen';el.className=`dw s${e.s} ${e.v} ${s}`;el.style.cssText=`left:${x}px;top:${y}px;--h:${h}px`;const top=(up?h*(e.v=='caged'?1.05:1):h*e.ch)+10;
+el.innerHTML=`<i class="ry"></i><i class="gl"></i><i class="sh"></i>`+(up?(s=='open'&&e.sh?im('se',i,'seat',h*e.sh):'')+im('bo',i,s=='open'?'a':'b',h)+(s=='open'?im('fly',i,'fly',h*.85)+(e.v=='standing'||e.v=='sitting'?im('th',i,'thing',h*.45):'')+(e.v=='caged'||e.v=='tied'?im('bi',i,'bits',h*1.35):'')+'<i class="fl"></i>':''):im('co',i,'cover',h*e.ch)+`<button data-d="${i}" aria-label="Open: ${K[e.k]}, ${V[e.v]}, ${e.s} stars"></button>`)+`<div class="tg" style="bottom:${top}px"><i>${'★'.repeat(e.s)}</i>${up?e.n:K[e.k]}</div>`;
+if(slow>1)el.getAnimations({subtree:true}).forEach(a=>a.playbackRate=1/slow)}
+async function open(i){if(on[i])return;on[i]=1;const r=run;put(i,'shake');await wait(420+D[i].s*160);if(r!=run)return;put(i,'open');await wait(1750);if(r!=run)return;put(i,'seen')}
+async function all(){const r=run;for(const s of [2,3,4,5]){const g=D.map((e,i)=>i).filter(i=>D[i].s==s&&!on[i]);if(!g.length)continue;g.forEach((i,n)=>setTimeout(()=>r==run&&open(i),n*90*slow));await wait(2000);if(r!=run)return}}
+function again(){run++;on.length=0;D.forEach((e,i)=>put(i,'wait'))}
+st.innerHTML=D.map(()=>'<div class="dw"></div>').join('');again();addEventListener('resize',fit);new ResizeObserver(fit).observe(box);fit();
+st.onclick=e=>{const b=e.target.closest('[data-d]');if(b)open(+b.dataset.d)};document.getElementById('dall').onclick=all;document.getElementById('dagain').onclick=again;document.getElementById('dslow').onclick=e=>{slow=slow>1?1:4;e.currentTarget.setAttribute('aria-pressed',slow>1)};
+D.forEach((e,i)=>['fly','a','b',...(e.sh?['seat']:[]),...(e.v=='caged'||e.v=='tied'?['bits']:['thing'])].forEach(n=>{new Image().src=P(i,n)}));window.demoState=()=>[...st.children].map(x=>x.className);window.demoAll=all})();
+</script>

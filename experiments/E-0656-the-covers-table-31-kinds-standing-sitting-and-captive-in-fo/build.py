@@ -120,5 +120,9 @@ s = s[:i] + """<main id="plan" hidden><section>
 s = s.replace('id="t-plan" aria-selected="false">The plan<', 'id="t-plan" aria-selected="false">How to draw<').replace('</style>', """.how .hd,.how .r{grid-template-columns:1.4fr 1.4fr 90px 1.8fr}
 @media(max-width:760px){.how .r{grid-template-columns:minmax(0,1fr)}}
 </style>""", 1)
+# the Demo tab: ten covers opened (demo.py), first
+d = open(H + '/demo.html').read(); st, rest = d.split('</style>', 1); mk, sc = rest.split('<script>', 1)
+s = s.replace('</style>', st.replace('<style>', '') + '</style>', 1).replace('<main id="table">', mk.strip() + '\n<main id="table" hidden>', 1); k = s.rindex('</script>') + 9; s = s[:k] + '\n<script>' + sc + s[k:]
+s = s.replace('<button role="tab" id="t-table" aria-selected="true">', '<button role="tab" id="t-demo" aria-selected="true">Demo</button><button role="tab" id="t-table" aria-selected="false">', 1).replace("['table','open',", "['demo','table','open',").replace("$('t-table').onclick", "$('t-demo').onclick=()=>show('demo');$('t-table').onclick", 1)
 i = s.index('content="', s.index('claude:search')) + 9; j = s.index('"', i); s = s[:i] + 'A concept table of 31 hooded cloaks that hide recruits and captives before they are revealed in a fantasy game. One card a kind describes the standing cloak, the sitting cloak, the cage and the star versions, with colour swatches and accepted pictures. Other tabs show dropped styles and the plan.' + s[j:]
 open(sys.argv[1], 'w').write(s); print(len(s))
