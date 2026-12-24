@@ -1,6 +1,6 @@
 """Places the four prisoners: each head where the bars cover the least of it, nobody over anybody.  python3 cells.py prison-T3n"""
 import sys, json, itertools, numpy as np, fit as F; from PIL import Image
-P = F.P; r = 'rooms/'+sys.argv[1]; k = r+'-X'; W, H = 1672, 941; front = np.asarray(P.lift(Image.open(F.RAW/f'pics/{r}-WF.png')).convert('RGBA').resize((W, H)))[..., 3] > 128
+P = F.P; r = 'rooms/'+sys.argv[1]; k = r+'-X'; W, H = 1672, 941; front = np.asarray(P.lift(Image.open(next(q for q in (F.RAW/f'pics/{r}-FX.png', F.RAW/f'pics/{r}-WF.png') if q.exists()))).convert('RGBA').resize((W, H)))[..., 3] > 128
 def pose(u, n, y, flip):   # the sprite as place.py will paste it
     b = P.frame(u, P.IDLE).getbbox(); s = P.size(k, y)*H/(b[3]-b[1]); f = P.frame(u, n); f = f.crop(f.getbbox()); f = f.resize((round(f.width*s), round(f.height*s))); a = np.asarray(f)[..., 3] > 128; return a[:, ::-1] if flip else a
 best = None; cast = F.CAST[r]; Y = (80, 76, 80, 76)

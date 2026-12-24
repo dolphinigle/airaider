@@ -170,6 +170,14 @@ The Gate as the place for openings was dropped (point 2252); its accepted pictur
 - **Behind the real corridor:** the arch hides the beam's two corners, about half of it. The walker is the size of the people in the rooms. The T2 rooms stand behind T3 pieces; no T2 pieces exist.
 - **The first Prison's bars are close-set:** 0 to 21% of a head covered at the best places, and Haiku sees a bar on three of four faces. The new one (86% of the size) is no better, 6 to 30%.
 
+**Round 19, one foreground at most, scale room by room** (point 2299; `rooms.py`, `scale.py`, `stage.py`): Library, Garden IV; Laundry, Kitchen, Apothecary, Bathhouse II; Prison, War Room III.
+
+- **Painted with no people, a room comes out vast:** Haiku read a grown-up at 13 to 31% of the picture in the five rooms with no foreground (28 to 55 in the other three). With the stand-ins and "the ceiling is low above them": 76 to 100% of the asked size in 16 tries, the ones used 82 to 100. Without that line: 66 to 90.
+- "Where a corridor passes" painted a ledge or a railing along the bottom in most tries; "the room's own floor fills the bottom of the picture to its very edge" gave none in 16.
+- **Scale:** with the painted people as its measure Haiku's readings agree far better than on an empty room (Library, front: 47 to 53% in seven readings). A person at y 85 and y 65: Library 52 and 28%, Laundry 51 and 37, Kitchen 44 and 34, Bathhouse 44 and 38.
+- **Foregrounds named in their own call** came back whole. The tool drew the War Room's table 29% too large and one bath 8% too large; `stage.py` finds the size and shift by colour and undoes it. The bath was lifted again and then fitted exactly.
+- Haiku on the finished views: nobody a giant or tiny. The Kitchen's orc looks large to it; in the Prison one bar still cuts a face (bars over 16 to 19% of each head).
+
 Room art stops here until the buildings' concepts and names are designed (point 2253).
 
 ## Verdict

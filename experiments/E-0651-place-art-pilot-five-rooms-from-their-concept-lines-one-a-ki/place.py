@@ -49,9 +49,11 @@ def lift(im):  # the front pieces with a real alpha: as they came (round 10 on),
     if im.mode == 'RGBA' and (np.asarray(im)[..., 3] < 8).mean() > .2: return im
     sys.path.insert(0, str(H.parents[1]/'v5/server/unitart')); import magenta_key as K
     k = K.key(np.asarray(im.convert('RGB'))); return Image.fromarray(np.asarray(k[0] if isinstance(k, tuple) else k).astype('uint8'), 'RGBA')
+LINE = {}   # room: (slope, constant) of a person's height by feet y, in percent of the picture
 DEEP = ('library',)   # a long aisle running back: whoever is far is clearly smaller (the designer); its lines meet at 55% of the height (horizon.py)
 def size(room, y):  # a person's height at depth y, one rule for every building (the designer: "size looks good now, i think this is the target"): 50% of the picture at y 85, 47% at 76; 38% at 76 in a deep room
     n = pathlib.Path(room).name.removesuffix('-X')
+    if n in LINE: return max(.12, (LINE[n][0]*y+LINE[n][1])/100)   # Haiku's own reading of the room (scale.py)
     if not n.endswith(('n', 's')): return P_H
     return .50*(y-47.5)/(85-47.5) if n.startswith(DEEP) else .50-(85-y)/3/100
 def show(room):
