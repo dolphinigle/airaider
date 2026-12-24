@@ -2,6 +2,7 @@
   RUN=1 python3 -B table.py concept|art [N workers] [table-kind regex]   every batch not yet written -> concept|art/<table>-<kind>/<batch>.json
   python3 -B table.py pilot concept|art|prompts | draw N                 the sheets of PILOT
   python3 -B table.py merge                                              -> table/<table>.json, one object an id
+  python3 -B table.py new ID..                                           both passes for people added later
   python3 -B table.py state"""
 import collections, concurrent.futures as cf, functools, glob, json, os, random, re, sys, time
 HERE = os.path.dirname(os.path.abspath(__file__)); X = lambda n: glob.glob(f'{HERE}/../E-0{n}-*')[0]; sys.path.insert(0, X(640)); import poses as Q
@@ -141,6 +142,11 @@ def prompts():
     os.makedirs(HERE + '/prompts', exist_ok=True); os.makedirs(W + '/in', exist_ok=True); Q.template(); S.HERE = W; D = {}
     for x in J(HERE + '/pilot/art.json'): s = x['id']; m = Q.Q8(s); S.cut(s); D[m] = [f'{W}/in/template.png', f'{W}/raw/inputs/{m}.png']; open(f'{HERE}/prompts/{m}.txt', 'w').write(text(x))
     json.dump(D, open(W + '/jobs.json', 'w'), indent=1); print(len(D), 'prompts', [n(open(f'{HERE}/prompts/{m}.txt').read()) for m in D])
+def new(ids):
+    """people added to the unit table later: both passes, up to nine a call -> concept/new, art/new"""
+    for w in ('concept', 'art'):
+        os.makedirs(f'{HERE}/{w}/new', exist_ok=True)
+        for i in range(0, len(ids), 9): b = ids[i:i + 9]; f = f"{HERE}/{w}/new/{b[0].replace('/', '--')}.json"; os.path.exists(f) or json.dump(write(w, b, f'{w} {b[0]}'), open(f, 'w'), indent=1, ensure_ascii=False)
 def merge():
     A = {x['id']: x for f in sorted(glob.glob(HERE + '/art/*/*.json')) + [HERE + '/pilot/art.json', HERE + '/pilot/art-new.json'] for x in J(f)}; K = concepts()   # the pilot's people keep the lines they were drawn with
     for i, d in (J(HERE + '/mend.json') if os.path.exists(HERE + '/mend.json') else {}).items(): A[i].update(d)   # final.py
@@ -153,4 +159,4 @@ def state():
 if __name__ == '__main__':
     a = sys.argv[1]
     if a in ('concept', 'art'): bulk(a)
-    else: {'pilot': lambda: pilot(sys.argv[2]), 'retest': lambda: retest(sys.argv[2:]), 'draw': lambda: Q.draw(int(sys.argv[2])), 'merge': merge, 'state': state}[a]()
+    else: {'pilot': lambda: pilot(sys.argv[2]), 'retest': lambda: retest(sys.argv[2:]), 'draw': lambda: Q.draw(int(sys.argv[2])), 'merge': merge, 'new': lambda: new(sys.argv[2:]), 'state': state}[a]()

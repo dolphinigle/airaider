@@ -9,7 +9,9 @@ def pick(n):
         A = {f"{t}/{x['id']}": x['art'] for x in T.J(f'{T.HERE}/table/{t}.json')}; G = collections.defaultdict(list)
         for i, r in T.table(t)[0].items(): G[r['group']].append(f'{t}/{i}')
         for g in sorted(G):
-            I = sorted(G[g], key=lambda s: (s not in demo, s in P, R.random())); s = I[n - 1]; assert os.path.exists(f"{H.V6}/{s}.png"), s; U.append((s, A[s]))
+            I = sorted(G[g], key=lambda s: (s not in demo, s in P, R.random()))
+            if len(I) < n or n > 1 and any(os.path.exists(f'/mnt/work/airaider-splash/pages/{d}/out/{Q.Q8(I[n - 1])}.png') for d in ('pose9', 'pose10')): continue   # a small group, or drawn by name
+            s = I[n - 1]; assert os.path.exists(f"{H.V6}/{s}.png"), s; U.append((s, A[s]))
     old = T.J(W + '/units.json') if os.path.exists(W + '/units.json') else []; H.prompts(U); json.dump(old + [s for s, _ in U if s not in old], open(W + '/units.json', 'w'), indent=1); os.makedirs(W + '/out', exist_ok=True)
     for s, _ in U:
         m = Q.Q8(s); f = f'{OLD}/out/{m}.png'

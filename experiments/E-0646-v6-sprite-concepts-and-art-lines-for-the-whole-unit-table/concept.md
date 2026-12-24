@@ -11,7 +11,7 @@ What each picture is for:
 - angry: how this person gets angry, loud or cold.
 - surprised: one picture for a blow in a fight and a shock in a story, their clothes torn; the daring one, chest and hips of a woman and hips of a man covered. Nobody bleeds, in any picture.
 - celebrate: their own kind of joy, for a won fight, good news or a feast.
-- work: one movement of the row's "work" that starts and finishes, seen at a glance. When the job is done to or with somebody, that person, always a grown adult, is in it.
+- work: one movement of the row's "work" that can be played over and over (hammer up, hammer down), seen at a glance, at one small thing. They work alone, unless the job is done to or with somebody (punisher, doctor, intimidation, negotiation, roguery, gladiator, a leader who commands or teaches): then that person, always a grown adult, is in it.
 - walk: only what they carry and in which hand or on which shoulder, or what their free hands do. The steps and the turn of the body are settled.
 - blow: how they hit, one blow with what they carry. Someone who is no fighter hits too, and it hurts.
 
