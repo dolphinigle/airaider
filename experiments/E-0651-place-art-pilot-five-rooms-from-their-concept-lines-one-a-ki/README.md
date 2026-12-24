@@ -80,7 +80,17 @@ Five rooms drawn once each, no redraws (`samples/<room>.jpg`; with their people 
 - The background's colours drift by 9 to 14 of 255 from the whole picture, evenly.
 - The pieces fit their rooms better than in round 5: the desk is 29% of the width, and all five Punishers show. Haiku: nobody floats, nobody hidden, 7 to 8 of 10 for a believable room.
 
-Waiting for the designer's read of the layers and the four tiers.
+**Round 7, short prompts and more pilots** (point 2251). `room.py` builds the prompts from a building's row, `room.sh` draws the three pictures, `whole-only.sh` the whole room alone; `look.py`, `ask.py` for Haiku; `gate.py` stages an opening.
+
+- **Overspecified before:** six or seven things a room, places in the picture, one warm-and-cool light for all. Now 272 to about 185 words, the rows 24 to 17 words. Colourfulness 68 to 77 in the five first ones (round 6: 60 to 75), nobody painted in, no text.
+- **Below ground** took three wordings. D-1197's ladder (cellar, vault, undercroft) and one line in the middle of the prompt both gave ordinary halls without windows; the same line in the opening sentence made all eight read as dug underground.
+- **Dormitory II:** four beds, front match 0.90, background 0.96. **Prison III:** four cells, one thrall in each. Its bars came back wrong three times (0.23 to 0.50), so `thin.py` cuts them from the whole picture: whole and clean by Haiku.
+- **Gate III and I:** about 60% of the width is clear floor; two strangers and a cage (E-0650's cut-outs) with two guards fit, also with one uncovered.
+- Haiku on Dormitory and Prison people: nobody floats, sizes fit. The Garden above ground shows the attached fort's winter behind its glass; in play the land comes from the land layer.
+
+The Gate as the place for openings was dropped (point 2252); its accepted picture stands, `gate.py` and the gate pilots are history.
+
+Waiting for the designer's read of the other pilots and the names.
 
 ## Verdict
 

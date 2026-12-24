@@ -4,6 +4,10 @@ import sys, json, pathlib, numpy as np
 from PIL import Image; from scipy import ndimage as N; from concurrent.futures import ThreadPoolExecutor
 import layers as L, place as P
 H = pathlib.Path(__file__).resolve().parent; RAW = H/'raw'; sys.path.insert(0, str(H.parents[1]/'v5/server/unitart')); import magenta_key as K
+CAST = {  # the short prompts' rooms (room.py)
+ 'rooms/dormitory-T2': [('northerner-man--fae-1', P.REST), ('catkin-woman--alchemy-1', P.LEISURE), ('orc-man--polearm-1', P.REST), ('elf-woman--elemental-4', P.LEISURE)],
+ 'rooms/prison-T3': [('orc-man--thrall-mining-4', P.REST), ('elf-woman--thrall-lore-3', P.REST), ('wolfkin-man--thrall-smithing-3', P.REST), ('easterner-woman--thrall-cooking-2', P.REST)]}
+HINT = {'rooms/prison-T3': ' The iron bars are drawn in front of the people: the first four places are one inside each of the four cells, behind its bars, on the cell floor.', 'rooms/dormitory-T2': ' The first four places are one near each of the four beds.'}
 def grad(a): g = N.gaussian_filter(a@[.299, .587, .114], 1.2); return np.hypot(N.sobel(g, 0), N.sobel(g, 1))
 def shift(a, b, m):  # best whole-pixel move of b onto a, by edges inside mask m; and how well they match there (1 = the same)
     best = (-9, 0, 0); ga, gb = grad(a), grad(b); y, x = np.nonzero(m); k = slice(None, None, max(1, len(y)//60000)); y, x = y[k], x[k]; h, w = m.shape; va = ga[y, x]
@@ -23,7 +27,7 @@ def prep(r):
     lab, n = N.label(m, np.ones((3, 3)))
     for s in N.find_objects(lab):
         if (s[0].stop-s[0].start)*(s[1].stop-s[1].start) > 4000: print('   piece x', *(round(v/S[0]*100) for v in (s[1].start, s[1].stop)), ' y', *(round(v/S[1]*100) for v in (s[0].start, s[0].stop)))
-    Q = Image.fromarray(q, 'RGBA'); k = r+'-X'; (RAW/'cut').mkdir(exist_ok=True); Q.save(RAW/f'cut/{k}-front.png'); f.save(RAW/f'pics/{k}-front.png'); w.save(RAW/f'pics/{k}.png'); P.CAST[k] = P.CAST[r]; P.HINT[k] = P.HINT.get(r, ''); return k, b
+    Q = Image.fromarray(q, 'RGBA'); k = r+'-X'; (RAW/f'cut/{k}').parent.mkdir(parents=True, exist_ok=True); (RAW/f'shown/{k}').parent.mkdir(exist_ok=True); (RAW/f'places/{k}').parent.mkdir(exist_ok=True); Q.save(RAW/f'cut/{k}-front.png'); f.save(RAW/f'pics/{k}-front.png'); w.save(RAW/f'pics/{k}.png'); P.CAST[k] = P.CAST.get(r) or CAST[r]; P.HINT[k] = P.HINT.get(r) or HINT.get(r, ''); return k, b
 if __name__ == '__main__':
     with ThreadPoolExecutor(2) as ex: got = list(ex.map(prep, sys.argv[1:] or L.R))
     with ThreadPoolExecutor(4) as ex: pl = dict(ex.map(P.haiku, [k for k, _ in got]))   # places are read off the whole picture
