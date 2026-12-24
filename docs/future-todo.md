@@ -978,3 +978,11 @@ The designer (2026-12-24), verbatim: "broker hall pls add note in v6 the sale sh
 **Status:** open, no date · **Reported:** 2026-12-24 (D-1103 point 2225)
 
 The designer (2026-12-24), verbatim: "market should have one or two. i think we will eventually add events on it that has traveling market". The Market's room is drawn with one or two standing places for it. *Claude's reading, to confirm when it is designed:* the people standing there are the visiting traders; what they sell and for how long is not designed.
+
+## FT-116 — v6: the background behind a dialogue portrait shows the feeling
+
+**Status:** open, v6 · **Reported:** 2026-12-25
+
+The designer (2026-12-25), verbatim: "btw pls add idea for v6: when mercs are in dialogue, the background behind their character portrait should be used to indicate their feeling. e..g, angry, the background is like fire or something. when dreamy its clouds with happy face, etc."
+
+So in v6 the picture behind the speaker's face changes with how they feel in that line: fire when angry, clouds with the happy face when dreamy. *Claude's:* the drawn faces are cut out from their backgrounds, so one shared set of feeling backgrounds serves every unit and no face is redrawn; and since there are only four faces (neutral, happy, angry or serious, surprised), one face with different backgrounds can say more feelings (happy with clouds is dreamy, happy with something else is proud). Open for the design: the list of feelings, whether the backgrounds move, and who picks the feeling for a line (the AI that writes the line, which already picks the face, or the engine).
