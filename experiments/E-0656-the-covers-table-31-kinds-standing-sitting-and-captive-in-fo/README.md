@@ -22,7 +22,11 @@ The set of covers (concept-art.md section 5, "Opening an unknown") needs a table
 
 ## Result
 
-Running.
+First draft: 31 kinds, 62 cloaks, no carried thing, seat, hem hint, cage or bond twice; cloaks nearer than 13 in colour changed unless an accepted one is in the pair or the stuff differs.
+
+The Opus reader found faults in 18 kinds, all taken over (79 texts): costumes (a jester for Artistry, a garden gnome or Santa for the northerner, pet-cat jokes, tusks on a hood), a nun's veil on Spirit, Artistry as a painter (the skill is performance only, unit-art.md), carried things two trades shared (ledgers, map case, mallet), metal shoulder plates after heavy armour was dropped (pt 2318), star versions that changed the tool, two pairs of cages alike. Accepted texts untouched.
+
+Waiting for the designer to read it.
 
 ## Verdict
 
