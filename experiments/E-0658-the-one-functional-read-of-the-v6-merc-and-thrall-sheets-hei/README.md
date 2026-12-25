@@ -2,7 +2,7 @@
 id: E-0658
 title: "The one functional read of the v6 merc and thrall sheets: height, effect points and bending points"
 date: 2026-12-25
-status: running
+status: done
 type: lab
 question: Can one Haiku read a row of the sheet give the height, the effect points and the bending points of all 1,189 drawn v6 sheets, well enough to use without a look at each?
 verdict: 'Yes: all 1,189 sheets have a height and points for all 14 pictures; points lie about 19 px from the corrected ones on a figure of 430, heights repeat within 3%, and a reader finds 6% of the points on the wrong part, mostly the front shoulder.'

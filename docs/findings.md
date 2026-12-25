@@ -371,6 +371,7 @@ Rules:
 - **A data view reads best as one colour and one number a room.** Of four options over the finished fort screen (plates with faces, a parchment plan, colours, flowing goods) the designer took the colours, for reusing the buildings' own key icons; it was also the easiest to read, while the goods' ribbons ran under rooms they did not feed. (E-0649)
 - **The four enemy tables (concept, splash, sprite ideas, art prompts) give good enemies.** Twenty piloted, people and monsters; the designer: they look fine. Every enemy gets a splash before its sheet. (E-0653)
 - **One writer a faction makes 96 enemies that make sense.** A reader for sense finds one or two faults a faction; only one reading across all factions finds the tenth that two factions share. (E-0654)
+- **Haiku places sprite points best in pixels on one ruler over the whole picture, one sheet row a call.** 19 px median on a figure of 430, against 25 px with eight pictures a call; all 1,189 v6 merc and thrall sheets read. A height ruler must count the picture's own pixels. (E-0658)
 
 ## Doesn't work
 
