@@ -84,7 +84,7 @@ def shares(n, kind):
         if T == 'northerner-man': out.append(f'Body hair: {say(counts({"standard": 25, "light": 25, "none": 50}, n))}. About half bearded.')
         out.append("Personalities lean the way section 3's table says for this race, as a lean only.")
     if RACE in B.HAIR and GEN == 'man': out.append(f'Head hair in its own style and colour: about {round(n * B.HAIR[RACE])}; the rest only short fur over the crown. Every one a furry anthro.' if RACE != 'dragonkin' else f'Head hair: about {round(n * B.HAIR[RACE])}.')
-    if T == 'dragonkin-man': out.append('Heads: most are horned dragons; of 100 men about 3 are true crocodiles (a long, broad, heavy crocodile snout, bony ridges, no horns, no ears, no hair, a heavy ridged tail; cool and dangerous men: sellswords, hunters, pit champions) and 2 are T-rex men (no horns).')  # D-1103 point 2367
+    if T == 'dragonkin-man': out.append('Heads: most are horned dragons; of 100 men about 6 are true crocodiles (a long, broad, heavy crocodile snout, bony ridges, no horns, no ears, no hair, a heavy ridged tail; cool and dangerous men: sellswords, hunters, pit champions) and 2 are T-rex men (no horns).')  # D-1103 point 2367
     tw = {x['family']: x['twists'] for x in csv.DictReader(open(glob.glob(X + 'E-0048-*/samples/ideal-archetypes.csv')[0])) if x['gender'] == GEN}; tw = {k: ' · '.join(y for y in v.split(' · ') if not re.search(YOUNG, y)) for k, v in tw.items()}; fam = sorted(MIX['archetypes'][GEN]['families'], key=lambda x: -x['proposed'])
     if kind == 'thrall':
         t = MIX['thralls'][GEN]; w = {'none': 20, 'very light': 18, 'light': 22, 'middle': 24, 'heavy': 20 if GEN == 'man' else 12}

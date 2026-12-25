@@ -4621,3 +4621,5 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2370. **The underground is what a mercenary company digging under its own fort would really make; no found caverns, crypts, temples or geodes (2026-12-25, the designer, on the design for point 2368).** Verbatim: "t1 cellar should just be dirt with wooden scaffolds or something. great cavern makes no sense for a mercenary comapny buidling a fort. same for the underground concepts, they make no sense"
     - Tier 1's underground: dirt walls held by wooden scaffolds. The others are open.
+
+2371. **Fifteen more crocodiles: ten mercs, five thralls (2026-12-25, the designer).** Verbatim: "there should be an intimidation one too and a barbarian oen. lets go with 10 and 5. most are bara, maybe 1 hunk. write their concepts first, ensure variety, then tell me their core concepts only (the 1-2 sentene)". With point 2367's three that is 18 of 323 dragonkin men (5.6%). The concepts, waiting for the designer's word: E-0564 `tables/dragonkin-man/crocodiles-2.json`; not in the rows yet.
