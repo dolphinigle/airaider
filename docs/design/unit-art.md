@@ -650,7 +650,6 @@ Shares in % of a gender's looks, to one decimal. **Source:** E-0564 `distributio
 
 - **Who runs each step:** [section 2](#who-runs-each-step-pt-1720).
 - **Codex subscription:** one fresh `codex exec` call per image, the prompt file passed word for word (E-0553 `draw.sh` pattern; pt 1689). Splash first, then the sheet with the splash as reference.
-- **On the paid API, bulk work goes through the Batch API**, half price (pt 2374; [art.md](art.md) section 7): all the splashes as one batch, then the sheets as the next. Mercs, thralls and enemies alike.
 - **Checks** (pts 1692, 1701): code first (size, separator position, panel crop, opacity to the edges, keyed share, edge touches). A vision read only when a function needs it: the sheet's height and particle-effect anchors. Egregious mistakes piggyback on that one read (an extra arm, a missing hand, broken anatomy, real clipping, a visible genital; D-1251, D-1266). No read for quality alone, so no splash or face read. Haiku when Claude runs it, Luna when the designer runs Codex (pt 1691).
 - **No re-rolls on a placeholder run**; on the final set Claude proposes re-rolls and the designer picks (memory).
 - **Refusals** are held, never reworded around the filter (D-1259); "slave", stacked sultry cues, and a gag plus chains together have drawn refusals (pts 245, 314, 1599).
