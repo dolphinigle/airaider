@@ -1,5 +1,5 @@
 """The drawings behind the paper screens, one black ink on white, in the words of E-0667's compose2.py. Writes prompts/dr-*.txt and jobs.txt"""
-import os
+import glob, os
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 END = '''
 
@@ -179,6 +179,37 @@ REL = ('the list of people at the right, with the small count, sort and filter b
 P['sel-relic1'] = SEL % (REL[0], REL[1], REL[2] % '', REL[3])
 P['sel-relic2'] = SEL % (REL[0], REL[1], REL[2] % '; the chosen person\'s row, Silvan\'s, lies on a soft gold wash with a gold ink outline', REL[3])
 for k, f in dict(quest='screens/quest-2-assignment', relic1='relics/relic-page-1-relic-picked', relic2='relics/relic-page-2-person-picked').items(): REF['sel-' + k] = f'raw/look/before-{k}.jpg raw/pics/dr-b3.png'
+# the first two relic lists lost what their colours say (thrall, rarity, main skill, sorted by): the rows spelled out from E-0657's own prompts
+def rows(f):
+    t = open(glob.glob('../E-0657*/prompts/' + f)[0]).read(); a = t.index('The rows from the top:') + 23; t = t[a:t.index('Every person is a grown adult', a)].strip()
+    for x, y in (('dark brown row', 'on the bare paper'), ('steel-blue row', 'on a clear pale slate-blue wash from edge to edge of the row'), ('portrait frame', 'thick painted portrait frame in'), (' (framed in gold) (white outline)', ' (on a gold wash in a thick gold frame, with a second dark ink outline round it)'), ('(framed in gold)', '(on a gold wash in a thick gold frame)'), ('this row is the chosen one, with a white outline', 'this row is the chosen one, on a soft gold wash with a thick dark ink outline')): t = t.replace(x, y)
+    return t
+for k, f in dict(relic1='c4-relic-b.txt', relic2='c4-person-b.txt').items():
+    P['sel2-' + k] = (SEL % (REL[0], REL[1], REL[2] % '' + '\n\nThe colours of the rows carry meaning and stay, translated to ink and paint on paper. A row on a pale slate-blue wash is a thrall. The thick painted frame round each portrait is the person\'s rarity: warm grey, green, rich blue or amber gold, strong and matte. A chip in a gold frame is the person\'s main skill. The rows from the top, exactly as in the first picture:\n' + rows(f), REL[3])).replace(' and have no dark or blue ground of their own', '')
+    REF['sel2-' + k] = REF['sel-' + k]
+# "the relic papers should also have decorations behidn them. ... one single image for the tneire paper instead of one per merc" (the designer, on sel2-*)
+def relics(f): t = open(glob.glob('../E-0657*/prompts/' + f)[0]).read(); a = t.index('The cards from the top:') + 25; return t[a:t.index('In the middle the big card', a)].strip()
+for k, f, name, cut in (('relic1', 'c4-relic-b.txt', 'Stag Tapestry', 'a weavers\' workshop: a tall loom with threads, baskets of yarn, two grown women weaving'), ('relic2', 'c4-person-b.txt', 'Moonstone Teardrop', 'a jeweller\'s workshop: a grown man at a bench with a lens and small tools, strings of beads and chains hanging above him')):
+    P['sel3-' + k] = """The first attached picture is a finished, approved game screen. Draw the same screen again and change ONLY what is named here. Everything else stays exactly as it is, in the same place, size and colour: the top bar, the dark vault behind, every relic, face, name, star, icon, number and button, every row and its colours.
+
+1. The relic list at the left. The seven relics now stand on ONE tall sheet of thick plain handmade paper, like the sheet of the people list at the right: warm ivory, soft uneven deckled edges, a soft shadow. Each relic keeps its place and size, its picture on its soft coloured wash, its name, stars and powers, and its painted border band in its own colour; but inside the band there is no card of its own any more, only the sheet itself. Behind all seven lies ONE single old woodcut, one large picture that spans the whole sheet from its top edge to its bottom edge and runs on from one relic to the next without repeating: a caravan of treasure hunters with torches climbing a tall ruined temple on a mountain, its gate at the top, the camp and the mules at the bottom. The relics from the top:
+""" + relics(f) + """
+
+2. The big card of "%s" in the middle keeps its parchment, its band, its picture and all its words and buttons. Behind its words, over the whole parchment under the picture, lies ONE woodcut: %s.
+
+""" % (name, cut) + ("""3. The people list at the right keeps its sheet, its rows and all that stands on them, but the woodcut behind it is now ONE single large picture that spans the whole sheet from top to bottom and runs on from one row to the next without repeating, as in the second attached picture: one tall old treasure room with high shelves of crowns, urns and swords, a great tapestry and an open chest on the floor.
+
+""" if k == 'relic1' else """3. The people list at the right stays exactly as it is.
+
+""") + """All the woodcuts are bold carved lines in one soft brown ink, very faint, like a watermark, so that everything on top is easy to read; they leave no room of their own. All lettering is horizontal and crisp. No new words, numbers, buttons, relics or people beside the faint woodcuts. The mouse pointer is not shown."""
+    REF['sel3-' + k] = f'raw/look/was2-{k}.png' + (' raw/look/was2-relic2.png' if k == 'relic1' else '')
+# "for things with rarity, the woodchip behind them should be colored with that rarity. use two colors for half stars" (point 2535): sel3 with the ink by rarity, a striped band's in two
+INK = {'relic1': (['amber gold', 'deep purple', 'amber gold', 'rich blue', 'rich blue', 'green on its left half and rich blue on its right half', 'warm grey on its left half and green on its right half'], ['warm grey', 'green', 'green', 'green', 'warm grey', 'warm grey', 'rich blue']),
+ 'relic2': (['deep purple', 'amber gold', 'amber gold', 'deep purple', 'green on its left half and rich blue on its right half', 'rich blue', 'rich blue on its left half and deep purple on its right half'], ['green', 'rich blue', 'green', 'green', 'amber gold', 'green', None])}
+for k, (a, b) in INK.items():
+    o, w = 'All the woodcuts are bold carved lines in one soft brown ink, very faint, like a watermark, so that everything on top is easy to read; they leave no room of their own.', ['first', 'second', 'third', 'fourth', 'fifth', 'sixth', 'seventh']; t = P['sel3-' + k]; assert o in t
+    P['sel4-' + k] = t.replace(o, 'All the woodcuts are bold carved lines, faint like a watermark, so that everything on top is easy to read; they leave no room of their own. Their INK has the colour of the rarity of the thing that stands on them, the colour of its painted band or frame, clearly to be seen but pale. The picture itself runs on unbroken from row to row, only its ink changes at each border. Relic list, from the top: ' + '; '.join(f'behind the {n} relic {c}' for n, c in zip(w, a)) + '. The big card: deep purple. People list, from the top: ' + '; '.join(f'behind the {n} person {c}' for n, c in zip(w, b) if c) + '.' + (' On the people list only the ink of its woodcut changes.' if k == 'relic2' else '')).replace('beside the faint woodcuts', 'beside the woodcuts').replace('stays exactly as it is.\n', 'keeps its sheet, its rows, its picture and all that stands on them.\n')
+    REF['sel4-' + k] = REF['sel3-' + k]
 if __name__ == '__main__':
     for k, t in P.items(): open(f'prompts/dr-{k}.txt', 'w').write(t)
     open('jobs.txt', 'w').writelines(f'dr-{k} {REF.get(k, "")}'.strip() + '\n' for k in P)
