@@ -64,6 +64,8 @@ Haiku: in all four every fact is right and Silvan is unchanged. A 8 of 10 (small
 
 Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. Haiku: every fact right in all six. E 8.5 (the edge sinks into the blue; a little flat), F 7.5 (strokes run behind the attack and the strip), G 7 (a hard gold line at the portrait, crowded dividers), H 8 (the sheets hang at different heights), I 8.5 (blossoms busy near the top icons), J 7.5 (lines behind numbers). *Claude's pick:* E.
 
+**The pick (point 2420): F, its brush strokes in each unit's own three colours,** and a different UI for thralls and captives. Neither is drawn yet.
+
 ## Next
 
 The designer's pick of the ground, then the concept pictures saved with the implementor's notes; then relations and memories, the thrall's and the captive's page, the look side (redraws).
