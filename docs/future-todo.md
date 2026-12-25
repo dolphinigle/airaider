@@ -1062,7 +1062,7 @@ The designer (2026-12-25), verbatim: "excellent they will do well as concept art
 
 **Status:** open, v6 art · **Reported:** 2026-12-25 (D-1103 point 2486)
 
-**Replaced in scope (point 2490):** one drawing for each race, gender, skill or fighting style, and kind: 1,566, from a table written first; 54 of them now, one for each race, gender and kind, the rest when there are tokens (point 2494). The plan and its state: [E-0668](../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md). The 54 below are the older plan; its prompt and colouring stand.
+**Replaced in scope (point 2490):** one drawing for each race, gender and skill or fighting style, the same for merc, thrall and captive: 810 (point 2515), from a table written first; one for each race and gender now, the rest when there are tokens (point 2494). The plan and its state: [E-0668](../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md). The 54 below are the older plan; its prompt and colouring stand.
 
 The designer (2026-12-25), verbatim: "Then add a notice todo to draw the background images." The line drawing behind the facts, one for each race and gender as merc, thrall and captive: 9 x 2 x 3 = **54 drawings, 11 drawn, 43 to draw**, about $0.11 each, $4.70 in all.
 

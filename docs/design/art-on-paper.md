@@ -4,7 +4,7 @@ A light sheet of paper with a large woodcut-like line drawing in its background,
 
 ![The wolfkin man's paper, behind a merc's facts](../img/concept-art/paper/art-on-paper-wolf.jpg)
 
-**Accepted:** the drawing on paper (points 2466, 2469), the colours mixed over it at random (point 2472), the strength (point 2473: number 2 of five). **To draw:** one for each race, gender, skill or fighting style, and kind, 1,566 in all, from a table written first (point 2490; the plan: [E-0668](../../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md)); eleven early ones by race and kind are in `docs/img/concept-art/paper/drawings/`. The animals are settled (point 2508, below); the style is the woodcut (point 2510); **open:** what makes a thrall's and a captive's drawing different.
+**Accepted:** the drawing on paper (points 2466, 2469), the colours mixed over it at random (point 2472), the strength (point 2473: number 2 of five). **To draw:** one for each race, gender and skill or fighting style, 810 in all, the same for merc, thrall and captive: the strip beside it tells them apart (point 2515); from a table written first ([E-0668](../../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md)); eleven early ones by race and kind are in `docs/img/concept-art/paper/drawings/`. The animals are settled (point 2508, below); the style is the woodcut (point 2510).
 
 **Paper is the whole game's look for reports and lists** (point 2496; [ui-language.md](ui-language.md) principle 12). Next on paper: Morale and Terror (E-0667), the end of the week, the goods list.
 
@@ -17,8 +17,8 @@ A light sheet of paper with a large woodcut-like line drawing in its background,
 3. **Faint and dull beats rich.** The text comes first. The first version was "a bit too colorful which makes reading the text a little hard", and so were the next two.
 4. **The paper keeps one even colour.** The drawing's lines fade behind the words; the paper never gets a lighter patch there (point 2439).
    Boxes on it have an outline and no fill, so the drawing runs through them (point 2485).
-5. **The subject says who it is about.** On a unit's page race and gender choose the creature and its plants, merc, thrall or captive its state.
-6. **It must make sense at a glance.** A thrall's cat on a collar and chain was senseless: now no creature wears or is tied to anything. A thrall's lies at rest while a chain winds through the plants like a vine; a captive's looks straight out, bars and a rope along the sheet's edges.
+5. **The subject says who it is about:** the animal the race, the thing beside it the job. Merc, thrall or captive is the strip's work alone (point 2515).
+6. **It must make sense at a glance.** A cat on a collar and chain was senseless: no creature wears or is tied to anything.
 
 ## The animals
 
@@ -38,13 +38,15 @@ Approved (point 2508), from 559 judged one by one (E-0668 `animals/`). No two ra
 
 ## Asking for the drawing
 
-GPT Image 2.6 Sunburst, High, 2048 x 2048, about $0.11 a picture, no reference picture. The table of creatures and the text: `compose14.py` in [E-0663](../../experiments/E-0663-a-merc-s-full-page-for-v6-first-concept-pictures/README.md). The prompt, with its two changing parts in capitals:
+GPT Image 2.6 Sunburst, High, 2048 x 2048, about $0.11 a picture, no reference picture. The table and the text: `table/`, `prompts.py` in [E-0668](../../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md). The prompt, with its two changing parts in capitals:
 
-> A decoration for the background of a sheet of paper, 1:1 square, seen flat: a line drawing like a fine old woodcut, of CREATURE, with PLANTS. STATE
+> A decoration for the background of a sheet of paper, 1:1 square, seen flat: a line drawing like a fine old woodcut. PICTURE Around the edges grow PLANTS.
 >
-> The creature is very large, in the right half of the sheet; its head is in the middle of its height, its face clear and easy to know. The lowest tenth of the sheet holds only plants. The plants grow from there along the right edge, the bottom edge and up into the upper left corner, in long elegant curves; the drawing reaches all four edges. Clear confident lines, open and airy: much of the sheet stays empty white between them, no large filled areas.
+> The animal is very large and shown whole, toward the right of the sheet; its head is in the middle of its height, its face clear and easy to know. The things beside it are large and simple. The lowest tenth of the sheet holds only plants. The plants grow from there along the right edge, the bottom edge and up into the upper left corner, in long elegant curves; the drawing reaches all four edges.
 >
-> The drawing is printed with one ink, pure black, on pure white: no grey, no shading, no colour.
+> Clear confident lines, open and airy. Much of the sheet stays empty white, no large filled areas.
+>
+> The drawing is printed with one ink, pure black, on pure white: no grey, no colour.
 >
 > No words, no letters, no frame. Background: pure white, opaque.
 

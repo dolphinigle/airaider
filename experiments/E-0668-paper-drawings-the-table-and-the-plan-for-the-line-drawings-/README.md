@@ -45,6 +45,6 @@ One read each, so a hint, not a proof. Reading is disturbed 2 to 3 of 10 in all;
 
 **The woodcut is picked** (point 2510; its words: `styles.py`, `woodcut`).
 
-**Open, before the table is written: what makes a thrall's and a captive's drawing different** (point 2510). Claude's proposal is there: wild, tamed, caught.
+**One drawing for merc, thrall and captive** (point 2515): 810 in all, 9 races x 2 genders x 45 jobs; the woodblock strip tells the kind. The drawing holds nothing of laurel, chain or bars.
 
-**Then the table** (nothing written yet): one Opus call at medium for each race and gender, all 66 groups side by side, each with its four or five people from E-0564 `tables/<race>-<gender>/rows/<group>.json` (`name`, `job`, `kit`, `work`; the first words of `face` for the men of the kin races, so the animal can match them); the animals from art-on-paper.md; later parts also see the finished parts' pictures for the same job. Wolfkin men first, read and checked, then the other 17.
+**The table** (`brief.md`, `table.py`, `table/<race>-<gender>.json`): one Opus call at medium for each race and gender, all 45 jobs side by side, each with its four to ten people from E-0564; a later part also sees the finished pictures for the same job (same gender, or same race). A row: animal, thing, plants, the picture in one sentence. Wolfkin men first, read by the session, then the other 17.
