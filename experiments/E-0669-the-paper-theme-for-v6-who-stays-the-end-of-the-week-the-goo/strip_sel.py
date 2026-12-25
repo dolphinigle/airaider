@@ -30,3 +30,12 @@ for k, rows in Y.items():
             u = (r & (p[..., 0] - p[..., 2] > 30))[..., None]; l = (p @ np.array([.3, .59, .11]))[..., None] / 165; p[:] = np.where(u, (np.array([140., 82, 172]) * l).clip(0, 255), p)
     im = Image.fromarray(a.clip(0, 255).astype('u1')); im.save(f'raw/pics/sel-{k}.png')
     for n, (u, v) in dict(list=(0, 760), people=(1100, 2048)).items(): im.crop((u, 60, v, 1152)).resize((int((v - u) * 1.35), 1474), Image.LANCZOS).save(f'raw/look/s5-{k}-{n}.jpg', quality=92)
+# the relic a merc carries has the relics' carving too (point 2546): at the left edge of its small picture
+WORN = dict(relic1=[(1801, 1900, 740, 833, C), (1802, 1900, 881, 977, R), (1804, 1901, 1017, 1110, U)], relic2=[(1806, 1903, 197, 297, L), (1806, 1904, 345, 444, U), (1807, 1905, 625, 727, U), (1805, 1904, 919, 1020, R)])
+for k, S in WORN.items():
+    im = Image.open(f'raw/pics/sel-{k}.png').convert('RGB')
+    for x0, x1, y0, y1, rar in S:
+        w, h, s = 15, y1 - y0 + 2, 4; z = Image.open(f'{D}relic-{rar}.webp').convert('RGBA'); z = z.resize((w * s, round(z.height * w * s / z.width)), Image.LANCZOS); t = Image.new('RGBA', (w * s, h * s), (238, 222, 190, 255))
+        for y in range(0, h * s, z.height): t.alpha_composite(z, (0, y)) if y + z.height <= h * s else t.alpha_composite(z.crop((0, 0, z.width, h * s - y)), (0, y))
+        o = Image.new('RGB', ((w + 2) * s, (h + 2) * s), '#4a3018'); o.paste(t.convert('RGB'), (s, s)); im.paste(o.resize((w + 2, h + 2), Image.LANCZOS), (x0 - 6, y0 - 2))
+    im.save(f'raw/pics/sel-{k}.png'); im.crop((1100, 60, 2048, 1152)).resize((1280, 1474), Image.LANCZOS).save(f'raw/look/s5-{k}-people.jpg', quality=92); im.crop((1690, 160, 2030, 1130)).resize((1020, 2910), Image.LANCZOS).save(f'raw/look/s6-{k}-worn.jpg', quality=92)
