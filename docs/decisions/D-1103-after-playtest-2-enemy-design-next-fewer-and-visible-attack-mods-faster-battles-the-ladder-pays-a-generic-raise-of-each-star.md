@@ -4788,3 +4788,9 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2436. **The Broker's Hall is a classroom: Captive Classroom, then Obedience School (2026-12-25, the designer; closes the Broker's Hall of point 2433; E-0648).** Verbatim: "im thinking jailer room should be Classroom themed or something? what do you think?"; on Claude's pair: "yes captive classroom and obedience school is a good idea. its still bondage themed but more explicit in that its teaching". The restraints stay in the room; the teaching leads.
     - *Claude's:* the six rooms: desks with rings and cuffs, a board of chalk drawings (no lettering), a place to practise serving and bowing. The pupils are grown captives; the picture shows none (point 2336). The accepted picture of the old hall (point 2337, `handlers-hall`) no longer shows this room. Still open from point 2433: the Training Pit, the Farm's tier 3, the "Famous" names.
+
+2434. **The unit pages: all three colours at the portrait, the captive's droplets good, the thrall's paint ugly (2026-12-25, the designer, on E-0663 round 9).** Verbatim: "merc page now only has one color?"; "captive one looking like droplets is good."; "thrall one is ugly".
+    - *Claude's:* the paint past the portrait is three layers, one a colour, each a different edge. The thrall's scraped bars, sawteeth, lattice and iron corners are gone; five softer patterns wait for the pick, smoke shown first.
+
+2435. **An icon beside the name says merc, thrall or captive (2026-12-25, the designer, on E-0663 round 9).** Verbatim: "however, i think next to the name you should add icon whether they are merc/thrall/captive".
+    - *Claude's:* the markers of Who stays (points 2325, 2329): crossed swords on gold, open cuffs on steel; new for a thrall, a chain on dark violet. The captive's two big buttons carry the same icons.

@@ -1,0 +1,18 @@
+"""Round 10: the thrall's scraped bars were ugly (point 2434): five softer patterns to choose from, two edges and one sheet of small marks each. Writes prompts/th-*.txt and jobs7.txt"""
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+B = 'A flat scan of paint work for a game artist, seen straight from above, 16:9 landscape: pure black ink on a pure white sheet, nothing else, natural and beautiful, made by a skilled hand. '
+L = 'The attached picture shows only the layout: solid black at the left, empty white at the right. Do not copy its strokes. The left part of the sheet, from the left edge to the middle of the sheet, is solid black from the very top to the very bottom, without any gap. '; R = ' The whole right half of the sheet is empty white.'
+S = 'The attached picture shows only the material, black paint on white. Do not copy its marks. '; M = ' Each mark stands alone with much white around it, scattered over the whole sheet; four fifths of the sheet stay empty white.'
+E = '\n\nEverything painted is black and grey, everything unpainted is pure even white. No picture, no words.\n\nBackground: pure white, opaque.'
+P = {
+'bleed': ('Its right side bleeds outward into wet paper: soft feathered watercolour blooms with delicate branching fronts and darker rims, like ink dropped on damp paper.', 'Its right side ends in a few large round watercolour blooms, each with a crisp darker rim and a feathered inside, overlapping, of different sizes.', 'Six small watercolour blooms, each with a crisp darker rim and a soft feathered inside, of different sizes.'),
+'runs': ('Its right side ends in tall uneven columns of paint that has run down the sheet: many slim vertical drips side by side, of different lengths and widths, each ending in a rounded bead, reaching unevenly to the right.', 'Its right side is a ragged wet edge from which slim streams of ink have run downward, some long, some short, each with a rounded bead at its end, with thin gaps of white between them.', 'Seven slim drips of ink, each a small blot from which one thin line has run straight down and ends in a rounded bead, of different lengths.'),
+'smoke': ('Its right side dissolves into soft curling charcoal smoke: wisps that rise and curl to the right, dense near the black and fine at the ends.', 'Its right side dissolves into slow drifting ink in water: long soft curling ribbons with fine threads at their ends.', 'Five small curling wisps of soft charcoal smoke, each fine at the ends.'),
+'scratch': ('Its right side is drawn out into long, fast, slightly curved scratches, like the strokes of a stiff wire brush, in groups of three to five that run together to the right and thin to hair-fine points.', 'Its right side breaks into bold calligraphy slashes, each a single fast curved stroke that starts heavy and ends in a sharp dry point, in different directions, all reaching right.', 'Six groups of three fast slightly curved scratches, each starting heavy and ending in a hair-fine point.'),
+'burn': ('Its right side has the outline of burnt paper: irregular bays and capes with a fine ashen rim, and small loose flakes of ash drifting off to the right.', 'Its right side crumbles into embers and ash: a ragged coastline that breaks into many small irregular flakes, bigger near the black, finer further out.', 'A loose drift of small irregular ash flakes of many sizes, in three light clouds.'),
+}
+J = []
+for k, (a, b, m) in P.items():
+    for i, p, r in ((f'th-{k}-e1', L + a + R, 'edge'), (f'th-{k}-e2', L + b + R, 'edge'), (f'th-{k}-a1', S + m + M, 'three')): open(f'prompts/{i}.txt', 'w').write(B + p + E); J.append(f'{i} raw/pics/st-{r}.png\n')
+open('jobs7.txt', 'w').writelines(J); print(len(J))

@@ -89,6 +89,12 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **Mended:** a rounding slip shrank a name to its smallest size on five captives, five thralls and 22 mercs; the two big buttons of a captive stand in line.
 - **Checked:** all fifty-six fit; worst contrast where words stand 5.3 to 1; the built page clicks through.
 
+**Round 10 (points 2434, 2435): three colours at the portrait, a new paint for the thrall, an icon beside the name,** version `1798199742-0819`.
+- **Three colours:** round 9 had dropped the washes that carried two of them. Now three different edges lie one over the other (`#w5` palest, `#w1` lively, `#w6` third). By count (`mock/colours.cjs`) each covers at least 12% of the painted strip on all fifty-six; two near twins in a palette are pushed apart in lightness. A unit whose table colours are all greys and browns (Jaro) stays so.
+- **The thrall's paint, five to choose from** (`compose7.py`, `jobs7.txt`, `prompts/th-*.txt`; 15 pictures, $0.83; switch A to E on the thrall's tab): A smoke, B ink bleeding into wet paper, C paint running down, D scratches, E burnt paper. Haiku: smoke 8, bleed 6, scratch 5, runs 5, burn 4. No iron corners.
+- **The icon:** point 2435's.
+- `mock/strokes.py` builds each kind on its own and keeps it (6 seconds; `strokes.py smoke` builds one again).
+
 ## Next
 
-The designer's look at the new splotches; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
+The designer's pick of the thrall's paint (then six drawings of it, as the other two kinds have); then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).

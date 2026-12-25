@@ -1,11 +1,11 @@
 """The shared paint of the unit pages: raw/pics/sp-*.png (compose6.py) and st-edge/st-paper -> mock/play/strokes.js. Black paint becomes alpha, the page tints it.
 For each kind (m merc, t thrall, c captive): six edges, each two drawings one above the other (turned over or not, joined where their tips agree best) as --K-pN, which cuts the portrait, and --K-eN, the paint just past its tips; and four sheets of small marks --K-aN"""
-import base64, io, itertools, os, random
+import base64, io, json, multiprocessing, os, random, sys
 import numpy as np
 from PIL import Image
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); W, H, S = 1920, 1080, .55; TIP, IN = 846, 715 # the longest tips, the shortest ones
 def ink(f, w, h): a = np.asarray(Image.open(f'raw/pics/{f}.png').convert('L').resize((w, h), Image.LANCZOS)).astype(float); return np.clip((238 - a) / 190, 0, 1)
-def uri(a, scale=1.0): im = Image.new('RGBA', (a.shape[1], a.shape[0]), 'black'); im.putalpha(Image.fromarray((np.clip(a, 0, 1) * 255).astype('u1'))); im = im.resize((int(im.width * scale), int(im.height * scale)), Image.LANCZOS); b = io.BytesIO(); im.save(b, 'WEBP', quality=70, alpha_quality=75, method=6); return 'url(data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode() + ')'
+def uri(a, scale=1.0): im = Image.new('RGBA', (a.shape[1], a.shape[0]), 'black'); im.putalpha(Image.fromarray((np.clip(a, 0, 1) * 255).astype('u1'))); im = im.resize((int(im.width * scale), int(im.height * scale)), Image.LANCZOS); b = io.BytesIO(); im.save(b, 'WEBP', quality=70, alpha_quality=75, method=3); return 'url(data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode() + ')'
 ramp = lambda w, *p: np.interp(np.arange(w), [a for a, _ in p], [b for _, b in p])[None, :]
 def ends(a): return np.array([(np.nonzero(r > .5)[0].max(initial=0)) for r in a], float)
 def edge(f): # a drawing at the page's size: its longest tips at TIP, its shortest no further in than IN; solid left of them
@@ -14,12 +14,25 @@ def edge(f): # a drawing at the page's size: its longest tips at TIP, its shorte
     s = np.asarray(Image.fromarray((a * 255).astype('u1')).resize((w, h), Image.LANCZOS)).astype(float) / 255; x0 = int(TIP - hi * sx); c = np.zeros((h, 1000)); x = np.arange(1000) - x0; ok = (x >= 0) & (x < w); c[:, ok] = s[:, x[ok]]; c[:, :max(0, x0 + 8)] = 1; c[:, :620] = 1; print(f, 'sx', round(sx, 2), 'tips', *(np.percentile(e, [8, 50, 95]) * sx + x0).round().astype(int)); return c
 def join(a, b): # b below a, at the height where their tips agree best
     h = a.shape[0]; ea, eb = ends(a), ends(b); best = min(range(H - h, h - 24), key=lambda y: np.abs(ea[y - 12:y + 12] - eb[y + h - H - 12:y + h - H + 12]).mean() if y + h - H >= 12 else 9e9); c = np.zeros((H, a.shape[1])); t = np.clip((np.arange(H) - best + 5) / 10, 0, 1)[:, None]; A = np.zeros_like(c); A[:h] = a; A[h:] = a[-1]; B = np.zeros_like(c); B[H - h:] = b; B[:H - h] = b[0]; return A * (1 - t) + B * t
-V = {}
-for k, E in (('m', ['st-edge', 'sp-m-e1', 'sp-m-e2', 'sp-m-e3', 'sp-m-e4']), ('t', [f'sp-t-e{i}' for i in range(1, 7)]), ('c', [f'sp-c-e{i}' for i in (1, 2, 5, 4, 6)])):
+def kind(k):
+    V = {}; E = dict((('m', ['st-edge', 'sp-m-e1', 'sp-m-e2', 'sp-m-e3', 'sp-m-e4']), ('t', [f'sp-t-e{i}' for i in range(1, 7)]), ('c', [f'sp-c-e{i}' for i in (1, 2, 5, 4, 6)])))[k]
     D = [edge(f) for f in E]; R = random.Random(k + '5'); P = dict(m=[(0, 1), (2, 3), (4, 0), (1, 4), (3, 1), (4, 2)], t=[(0, 4), (5, 1), (2, 3), (4, 1), (3, 5), (2, 0)], c=[(0, 1), (2, 3), (4, 0), (1, 2), (3, 4), (2, 0)])[k]; J = [join(D[a][::R.choice((1, -1))], D[b][::R.choice((1, -1))]) for a, b in P]
     for i, j in enumerate(J):
         V[f'{k}-p{i}'] = uri(j[:, :860] * ramp(860, (846, 1), (859, 0)), .8); q = J[(i + 2) % 6][::-1]; q = np.hstack([np.ones((H, 38)), q])[:, :1000]; V[f'{k}-e{i}'] = uri(q * ramp(1000, (600, 0), (640, 1), (862, .95), (900, .6), (935, 0)), .8)
     for i in range(1, 5): V[f'{k}-a{i - 1}'] = uri(ink(f'sp-{k}-a{i}', W, H), .6)
+    return V
+OPT = ('bleed', 'runs', 'smoke', 'scratch', 'burn') # round 10: the thrall's five patterns to choose from, four edges and one sheet of marks each; paint that runs down is never turned over
+def option(k):
+    V = {}; D = [edge(f'th-{k}-e{i}') for i in (1, 2)]; u = (lambda a: a) if k == 'runs' else (lambda a: a[::-1]); J = [join(D[0], D[1]), join(D[1], D[0]), join(u(D[0]), D[0]), join(u(D[1]), D[1])]
+    for i, j in enumerate(J):
+        q = np.hstack([np.ones((H, 38)), u(J[(i + 1) % 4])])[:, :1000]; V[f'{k}-p{i}'] = uri(j[:, :860] * ramp(860, (846, 1), (859, 0)), .8); V[f'{k}-e{i}'] = uri(q * ramp(1000, (600, 0), (640, 1), (862, .95), (900, .6), (935, 0)), .8)
+    V[f'{k}-a0'] = uri(ink(f'th-{k}-a1', W, H), .6); return V
+def part(k): # each kind on its own, kept in raw/strokes, drawn again only when named on the command line or missing
+    f = f'raw/strokes/{k}.json'
+    if k in sys.argv[1:] or not os.path.exists(f): json.dump(kind(k) if len(k) == 1 else option(k), open(f, 'w'))
+    return json.load(open(f))
+os.makedirs('raw/strokes', exist_ok=True)
+with multiprocessing.Pool(3) as pool: V = {a: b for d in pool.map(part, ('m', 'c') + OPT, 1) for a, b in d.items()}
 b = io.BytesIO(); Image.open('raw/pics/st-paper.png').convert('RGB').resize((W, H), Image.LANCZOS).save(b, 'JPEG', quality=84); V['paper'] = 'url(data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode() + ')'
 i = Image.open('raw/pics/pp-iron.png').convert('RGB'); g = np.asarray(i).astype(float).min(2); al = np.clip((246 - g) / 60, 0, 1)
 for k, box in (('iron', (0, 0, int(i.width * .74), i.height)), ('nail', (int(i.width * .76), 0, i.width, i.height))):
