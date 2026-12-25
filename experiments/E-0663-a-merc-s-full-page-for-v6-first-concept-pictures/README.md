@@ -72,6 +72,14 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **Readable by measure** (`mock/contrast.cjs`): where the words stand, ink at least 11 to 1, the green, red and grey at least 5.4 to 1, on the worst of the forty. The paper lies a little thicker behind the facts, and the paint thins out there.
 - *Mended on the way:* strokes at full strength behind the first column (2 to 1), a soft straight fade that read as a seam, paint multiplied over paint (muddy).
 
+**Round 8 (point 2422, "then demo the thrall then captive"): the thrall's and the captive's page as working screens,** version `1798196303-c61a`, on the same page: eight thralls and eight captives join the forty mercs in the strip.
+- **Same everywhere:** the portrait ending in brush strokes in the unit's own colours, the small figure with its greeting and poses, attributes, skills, the strip.
+- **The thrall:** dark slate paper, chalky paint, black iron corners. Terror (a chain) in Morale's place, from Food, Discipline and Wellbeing with their goods, the moodlets, the relic and "Too few masters" (Control short); no wage; a "back to the pens" button.
+- **The captive:** two record sheets nailed onto brown wrapping paper, little paint. The price, Obedience ("Trained" at the end) with the Broker's Hall and its weeks, the side quest that wants them (name, gold, weeks), and two big buttons with the trainer's face and the weeks: Make a thrall, Win over. A "let go" button. No level, Morale, HP, wage, injuries, attack or relic, as in v5's `CaptiveCard`.
+- **Making:** three pictures (`compose5.py`, `jobs5.txt`, `prompts/pp-*.txt`: slate, wrapping paper, iron; $0.17). People: `dump.mts others` (v5's engine for HP, price and Terror's table; greetings of v5's pool for thralls; a captive's Obedience, weeks to train and client are made up for the sample).
+- **Checked:** all fifty-six fit (`look.cjs`); worst contrast where words stand 5.3 to 1 (`contrast.cjs`); the built page clicks through (`click.cjs`).
+- *Mended on the way:* goods pictures ran into their numbers (the thrall's needs now take the whole width), the palest paint glowed on slate, and the captive first looked like the merc's page in brown with its lower half empty (now a sheet ends where its facts end). The loudest paints (Renji's red, Thessa's purple) are held to one strength, on the mercs' pages too (`calm`).
+
 ## Next
 
-The designer's pick of the ground, then the concept pictures saved with the implementor's notes; then relations and memories, the thrall's and the captive's page, the look side (redraws).
+The designer's look at the thrall and the captive; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).

@@ -3,7 +3,7 @@ import glob, json, os, re, shutil
 from PIL import Image, ImageFilter
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(H); O = 'mock/play/art/'; V = '../../v5/public/img/'; A = glob.glob('../E-0650*/mock/art')[0] + '/'; B = glob.glob('../E-0657*/raw/art')[0] + '/'
 S = '/mnt/work/airaider/airaider-splash-v6/'; FX = '/mnt/work/airaider-splash/pages/fx/'; import numpy as np
-P = json.load(open('mock/people.json')); PT = json.load(open(FX + 'points.json')); used = {p['pid'] for p in P if p.get('pid')}; slug = lambda s: s.lower().replace(' ', '-').replace("'", ''); BA = dict(Melee=['single-weapon', 'two-handed-heavy', 'polearm', 'weapon-and-shield', 'dual-wield', 'unarmed'], Ranged=['bow', 'crossbow', 'throwing', 'firearm'], Magic=['fire', 'frost', 'lightning', 'dark', 'elemental'], Spirit=['holy', 'faith', 'spirit-nature', 'blood'])
+P = json.load(open('mock/people.json')); M = len(P); P += json.load(open('mock/others.json')); PT = json.load(open(FX + 'points.json')); used = {p['pid'] for p in P if p.get('pid')}; slug = lambda s: s.lower().replace(' ', '-').replace("'", ''); BA = dict(Melee=['single-weapon', 'two-handed-heavy', 'polearm', 'weapon-and-shield', 'dual-wield', 'unarmed'], Ranged=['bow', 'crossbow', 'throwing', 'firearm'], Magic=['fire', 'frost', 'lightning', 'dark', 'elemental'], Spirit=['holy', 'faith', 'spirit-nature', 'blood'])
 BODY = dict(bara='Massive', hunk='Muscular', musclegut='Stout', bear='Burly', thick='Heavy') # plain words for the table's body types
 import sys; FACES = 'faces' in sys.argv
 def icon(src, n, w=96):
@@ -20,7 +20,9 @@ def faces(rg, sk, x, i): # the sheet's four, parted at the emptiest row near eac
 for p in P:
     rg = f"{dict(catfolk='catkin').get(p['race'].lower(), p['race'].lower())}-{p['gender']}"
     if not p.get('pid'):
-        st = [slug(n) for k, n in p['traits'] if k == 'style']; want = (st + BA[p['main']]) if p['main'] in BA else [slug(p['main'])]; L = [s for s in PT if s.startswith(rg + '--') and 'thrall' not in s and s not in used and os.path.exists(f"{S}pics/{rg}/{s.split('--')[1]}.png")]
+        st = [slug(n) for k, n in p['traits'] if k == 'style']; want = (st + BA[p['main']]) if p['main'] in BA else [slug(p['main'])]
+        if 'kind' in p: want = ['thrall-' + slug(p['main'])]
+        L = [s for s in PT if s.startswith(rg + '--') and ('thrall' in s) == ('kind' in p) and s not in used and os.path.exists(f"{S}pics/{rg}/{s.split('--')[1]}.png")]
         p['pid'] = next((s for w in want for s in L if s.split('--')[1].rsplit('-', 1)[0] == w), None) or L[0]; used.add(p['pid'])
     i, sk = p['pid'], p['pid'].split('--')[1]; J = json.load(open(f'{FX}cut/{i}.json')); p['f'] = {k: v['box'] for k, v in J['frames'].items()}; p['z'] = J['size']; g = json.load(open(glob.glob('../E-0564*/tables')[0] + f"/{rg}/rows/{sk.rsplit('-', 1)[0]}.json")); r = next(y for y in (g if isinstance(g, list) else g['rows']) if y['id'] == sk); p['cm'] = r['heightCm']; p['pal'] = [c for _, c in r['palette']]; p['body'] = BODY.get(r['body'], r['body'].capitalize())
     if not os.path.exists(f'{O}{i}.webp'):
@@ -31,15 +33,16 @@ for p in P:
     for k, n in p['traits']: 
         f = V + f'traits/{k}-{slug(n)}.png'; p.setdefault('ti', []).append(os.path.exists(f)); os.path.exists(f) and icon(f, f'tr-{k}-{slug(n)}.webp')
     for k, *_ in p['sk']: icon(V + f'skills/{slug(k)}.png', f'sk-{slug(k)}.webp')
-    for _, _, G in p['needs']: [icon(V + f'goods/{x}.png', f'g-{x}.webp') for x in G]
+    for _, _, G in p.get('needs', []): [icon(V + f'goods/{x}.png', f'g-{x}.webp') for x in G]
     icon(V + f"traits/race-{slug(p['race'])}.png", f"tr-race-{slug(p['race'])}.webp"); icon(V + f"traits/gender-{p['gender']}.png", f"tr-gender-{p['gender']}.webp")
-    shutil.copy(B + f"bd-{slug(p['work'])}.webp", O)
+    if p.get('work'): shutil.copy(B + f"bd-{slug(p['work'])}.webp", O)
     if p.get('rel'):
         shutil.copy(B + f"rel-{p['rel']['id']}.webp", O)
         for t, n, _ in p['rel']['m']: t == 'building' and shutil.copy(B + f'bd-{slug(n)}.webp', O); t == 'skill' and icon(V + f'skills/{slug(n)}.png', f'sk-{slug(n)}.webp')
+    if not p.get('atk'): continue
     if p['n'] == 'Ilyra': p['atk'].update(hit='53 every 2s', dps='26 a second')
     else: z = p['hp'] / 45 * .85; f = lambda t: re.sub(r'\d+(\.\d+)?(?!s|\.|\d)', lambda m: str(round(float(m[0]) * z)), t); p['atk'].update(hit=f(p['atk']['hit']), dps=f(p['atk']['dps']))
 for a in ('str', 'dex', 'int', 'cha', 'con'): shutil.copy(B + f'at-{a}.webp', O)
 for a in ('melee', 'ranged', 'magic', 'spirit'): icon(V + f'skills/{a}.png', f'sk-{a}.webp')
-shutil.copy(B + 'bd-training-ground.webp', O)
-open('mock/play/people.js', 'w').write('const PEOPLE = ' + json.dumps(P, ensure_ascii=False, separators=(',', ':')) + ';\n'); print(len(P), sum(os.path.getsize(O + f) for f in os.listdir(O)) // 1e6, 'MB', [(p['n'], p['pid'], p['w']) for p in P][:12], 'no icon:', {n for p in P for (k, n), t in zip(p['traits'], p['ti']) if not t}, 'long:', max((p['n'] for p in P), key=len))
+for a in ('training-ground', 'brokers-hall', 'training-pit'): shutil.copy(B + f'bd-{a}.webp', O)
+open('mock/play/people.js', 'w').write('const PEOPLE = ' + json.dumps(P[:M], ensure_ascii=False, separators=(',', ':')) + ';\n'); open('mock/play/others.js', 'w').write('PEOPLE.push(...' + json.dumps(P[M:], ensure_ascii=False, separators=(',', ':')) + ');\n'); print(len(P), sum(os.path.getsize(O + f) for f in os.listdir(O)) // 1e6, 'MB', [(p['n'], p['pid'], p['w']) for p in P][:12], 'no icon:', {n for p in P for (k, n), t in zip(p['traits'], p['ti']) if not t}, 'long:', max((p['n'] for p in P), key=len))
