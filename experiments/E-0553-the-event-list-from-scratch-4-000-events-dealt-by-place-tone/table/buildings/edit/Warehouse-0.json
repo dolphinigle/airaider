@@ -1,0 +1,59 @@
+{
+"n": 39,
+"done": 39,
+"ids": [
+"e0050-1",
+"e0050-2",
+"e0050-3",
+"e0050-4",
+"e0375-1",
+"e0375-2",
+"e0375-3",
+"e0375-4",
+"e0992-1",
+"e0992-2",
+"e0992-3",
+"e0992-4",
+"e1873-1",
+"e1873-2",
+"e1873-3",
+"e1873-4",
+"e2398-1",
+"e2398-2",
+"e2398-4",
+"e2647-1",
+"e2647-2",
+"e2647-3",
+"e2647-4",
+"e3267-1",
+"e3267-2",
+"e3267-3",
+"e3267-4",
+"e3577-1",
+"e3577-2",
+"e3577-3",
+"e3577-4",
+"e4197-2",
+"e4197-3",
+"e4197-4",
+"e4629-1",
+"e4629-2",
+"e4629-3",
+"e4629-4",
+"n0677-1"
+],
+"changed": [
+{
+"id": "e2647-2",
+"title": "Dry Just in Time",
+"text": "We had just opened our new {warehouse} when it began to pour. A silk caravan was passing, and its owner begged us for a dry place. We carried all her silk inside, and she paid us well.",
+"why": "Wagons cannot drive into a room inside the fort"
+},
+{
+"id": "e3267-2",
+"title": "No More Cellar Stairs",
+"text": "Our mercs used to carry every sack down the steep cellar stairs. This week our new {warehouse} opened, right beside the yard, and the sacks go straight in from the wagons. The work goes much faster now.",
+"why": "Wagons cannot drive into a room inside the fort"
+}
+]
+}

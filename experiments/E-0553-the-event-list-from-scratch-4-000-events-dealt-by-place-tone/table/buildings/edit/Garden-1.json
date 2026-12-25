@@ -1,0 +1,67 @@
+{
+"n": 23,
+"done": 23,
+"ids": [
+"e4215-3",
+"e4215-4",
+"e4574-1",
+"e4574-2",
+"e4574-3",
+"e4574-4",
+"e4664-1",
+"e4664-2",
+"e4664-3",
+"e4664-4",
+"e4696-1",
+"e4696-2",
+"e4696-3",
+"e4696-4",
+"e5109-1",
+"e5109-2",
+"e5109-3",
+"e5109-4",
+"e5152-1",
+"e5152-2",
+"e5152-3",
+"e5152-4",
+"n0593-1"
+],
+"changed": [
+{
+"id": "e4215-4",
+"title": "Under the Big Tree",
+"text": "A summer shower drums on the glass of our {garden}, and the mercs all sit down under the big tree. Nobody wants to leave. They sit close together, smell the flowers, and watch the rain until it stops.",
+"why": "The garden is indoors; rain cannot catch the mercs there"
+},
+{
+"id": "e4664-2",
+"title": "Apples over the Fire",
+"text": "The autumn apples in our {garden} were ripe, so a few mercs roasted some over a small fire of twigs. They ate them hot, with burnt fingers, and the whole room smelled sweet.",
+"why": "Smoke going straight up needs open sky; this is a room"
+},
+{
+"id": "e4664-4",
+"title": "Wild Geese at Dusk",
+"text": "Wild geese flew south past the glass of our {garden} at dusk, calling loudly. Everybody on the paths stopped to watch, and nobody said a word until the last one was out of sight.",
+"why": "Indoors, the geese are seen through the glass, not overhead"
+},
+{
+"id": "e4696-2",
+"title": "The Starlings Came at Dawn",
+"text": "The cherries in our {garden} were ripe, but {A}, the gardener, wanted them a little sweeter and waited one more day. Starlings got in at dawn. By breakfast, they had eaten nearly all of them.",
+"why": "The garden is a room, so the birds must get in"
+},
+{
+"id": "e5109-2",
+"title": "They Have Washed Three Times",
+"text": "Our mercs were at drill in the yard when the compost for our {garden} was carted past. Then the wind turned and blew it all over them. They have washed three times, and the soap is running down fast.",
+"why": "Wind cannot blow compost out of an indoor garden"
+},
+{
+"id": "e5109-3",
+"title": "Rain on the Compost",
+"text": "Heavy rain fell on the fresh compost waiting outside our {garden}, and washed it across the yard and in under the bunks. The mercs are scrubbing themselves and their blankets. It takes a lot of extra soap.",
+"why": "Rain cannot fall inside an indoor garden"
+}
+]
+}

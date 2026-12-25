@@ -1,0 +1,82 @@
+{
+"n": 50,
+"done": 50,
+"ids": [
+"e0602-1",
+"e0602-2",
+"e0602-3",
+"e0602-4",
+"e0705-1",
+"e0705-2",
+"e0705-3",
+"e0705-4",
+"e0782-1",
+"e0782-2",
+"e0782-3",
+"e0782-4",
+"e0815-1",
+"e0815-2",
+"e0815-4",
+"e1062-1",
+"e1062-2",
+"e1062-3",
+"e1062-4",
+"e1166-1",
+"e1166-2",
+"e1166-3",
+"e1166-4",
+"e1496-1",
+"e1496-2",
+"e1496-3",
+"e1496-4",
+"e2180-1",
+"e2180-2",
+"e2180-3",
+"e2180-4",
+"e2876-1",
+"e2876-2",
+"e2876-3",
+"e2876-4",
+"e3237-1",
+"e3237-2",
+"e3237-3",
+"e3237-4",
+"e3466-1",
+"e3466-2",
+"e3466-3",
+"e3466-4",
+"e3480-1",
+"e3480-2",
+"e3480-3",
+"e3480-4",
+"e3512-1",
+"e3512-2",
+"e3512-3"
+],
+"changed": [
+{
+"id": "e0782-1",
+"title": "The Right Size of Bowl",
+"text": "The {cookhouse} has painted bowls for everybody, so each merc has one of his own. The big eaters have big ones, and the small eaters have small ones. Hardly anything is left over, and our food lasts longer.",
+"why": "Old upgrade name \"crockery\" replaced with painted bowls"
+},
+{
+"id": "e0782-2",
+"title": "Nothing for the Mice",
+"text": "Mice got into the {cookhouse} last night to look for leftovers. But we have good painted bowls now, and there was one turned over every dish. We ate the rest for lunch, and saved a whole meal.",
+"why": "Old upgrade name \"crockery\" replaced; plate becomes a bowl"
+},
+{
+"id": "e0782-3",
+"title": "No More Fighting Over the Pot",
+"text": "Two of our mercs used to fight over the soup pot, and half of it ended up on the floor. With the {cookhouse}'s painted bowls, each gets a full one. Now all the soup gets eaten, and we need less.",
+"why": "Old upgrade name \"crockery\" replaced with painted bowls"
+},
+{
+"id": "e0782-4",
+"title": "A Picture Under the Food",
+"text": "The potter painted a little animal at the bottom of every bowl in our {cookhouse}. Everybody wants to see which one they have, so they eat up everything. Nothing is thrown away, and our food lasts longer.",
+"why": "The upgrade is Painted Bowls now, not plates"
+}
+]
+}

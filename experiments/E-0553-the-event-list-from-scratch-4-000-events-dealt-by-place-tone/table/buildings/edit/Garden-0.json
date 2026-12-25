@@ -1,0 +1,142 @@
+{
+"n": 50,
+"done": 50,
+"ids": [
+"e0025-1",
+"e0025-2",
+"e0025-3",
+"e0025-4",
+"e0301-1",
+"e0301-2",
+"e0301-3",
+"e0301-4",
+"e0576-1",
+"e0576-2",
+"e0576-3",
+"e0576-4",
+"e1017-1",
+"e1017-2",
+"e1017-3",
+"e1017-4",
+"e1521-1",
+"e1521-2",
+"e1521-3",
+"e1521-4",
+"e1987-1",
+"e1987-2",
+"e1987-3",
+"e1987-4",
+"e2706-1",
+"e2706-2",
+"e2706-3",
+"e2706-4",
+"e3081-1",
+"e3081-2",
+"e3081-3",
+"e3081-4",
+"e3291-1",
+"e3291-2",
+"e3291-3",
+"e3291-4",
+"e3389-1",
+"e3389-2",
+"e3389-3",
+"e3389-4",
+"e3863-1",
+"e3863-2",
+"e3863-3",
+"e3863-4",
+"e4095-1",
+"e4095-2",
+"e4095-3",
+"e4095-4",
+"e4215-1",
+"e4215-2"
+],
+"changed": [
+{
+"id": "e0301-1",
+"title": "Goats in the {garden}",
+"text": "{A}, our gardener, went to lunch and forgot to shut the {garden} door. A neighbour's goats walked straight in. When he came back, they had eaten the best flower bed down to the ground.",
+"why": "The garden is a room, so a door, not a gate"
+},
+{
+"id": "e0576-2",
+"title": "Rain on the Glass",
+"text": "A light, warm rain is falling on the glass of our {garden}. Three mercs are standing close together under the biggest tree, listening to it. None of them is in a hurry to leave.",
+"why": "Rain cannot fall inside a room; it falls on the glass"
+},
+{
+"id": "e0576-3",
+"title": "Lanterns in the {garden}",
+"text": "Somebody hung lanterns in the {garden} trees this evening. The mercs carried their supper in and ate it on the grass, and they stayed until the last lantern went out.",
+"why": "The garden is indoors, so no mild evening and no going out"
+},
+{
+"id": "e1017-3",
+"title": "The Thief in the Night",
+"text": "Every night fruit disappeared from our {garden}. {A}, our gardener, hid in the hedge, and saw a badger squeeze in through a hole in the wall. He closed the hole, and now we have all the fruit ourselves.",
+"why": "A room has a wall, not a fence"
+},
+{
+"id": "e1521-1",
+"title": "Washed Away by Noon",
+"text": "Our gardener {A} spent all morning spreading fertilizer on the beds. At noon the big water barrel burst and washed it right out of the {garden}. All that good fertilizer is gone.",
+"why": "A rain shower cannot reach beds inside a room"
+},
+{
+"id": "e2706-2",
+"title": "Hail in the Night",
+"text": "Our gardener, {A}, heard the hail breaking the glass of the {garden} at night, and ran to cover the beds with old sacks. In the morning every flower was still standing, and we had plenty to cut.",
+"why": "Indoors, hail only reaches the beds through broken glass"
+},
+{
+"id": "e3291-1",
+"title": "Petals on Their Helmets",
+"text": "The fruit trees in our {garden} are in bloom this spring, and the petals fall on everybody who walks under them. The guards went on watch with pink helmets, and nobody wanted to brush them off.",
+"why": "No wind blows in a room; guards on watch are elsewhere"
+},
+{
+"id": "e3291-3",
+"title": "Until the First Stars",
+"text": "The spring evenings are light again. The mercs carried their bowls to the {garden} and ate on the grass, and they were still sitting there when the first stars showed through the glass.",
+"why": "The garden is indoors; stars are seen through its glass"
+},
+{
+"id": "e3291-4",
+"title": "After the Warm Rain",
+"text": "The first warm rain of spring has just stopped, and somebody has opened the {garden} windows. The mercs stand there with their work forgotten, and breathe in the smell of wet earth.",
+"why": "Rain wets the earth outside, so the smell comes in"
+},
+{
+"id": "e3389-1",
+"title": "Sword Practice in the Crystal Cave",
+"text": "One of our mercs likes how his sword sparkles in the Crystal Cave of our {garden}, so he practised there today. The place is narrow, and he hit the wall again and again. Several gems are broken.",
+"why": "Old upgrade name, in title and text"
+},
+{
+"id": "e3389-2",
+"title": "A Name in the Wall",
+"text": "A merc in love wanted to carve her sweetheart's name into the wall of the Crystal Cave in our {garden}. At the second letter the wall cracked, and a whole row of gems fell out and broke.",
+"why": "Old upgrade name; avoids two crystal names side by side"
+},
+{
+"id": "e3389-3",
+"title": "The Magpies Found It",
+"text": "Magpies love anything shiny, and today they found the Crystal Cave in our {garden}. Our mercs shouted and waved their arms, but the birds were faster. They flew off to their nests with some of our gems.",
+"why": "Old upgrade name"
+},
+{
+"id": "e3389-4",
+"title": "Holes in the Wall",
+"text": "A polite visitor asked to see the Crystal Cave in our {garden}, and stayed in there for a very long time. Only after he had left did our mercs notice the holes in the wall. He had taken the gems.",
+"why": "Old upgrade name"
+},
+{
+"id": "e3863-2",
+"title": "A Bad Day for a Fire",
+"text": "{A} was burning old leaves in our {garden} when somebody opened the door and the wind blew in. The fire ran straight into the herb beds. She put it out with buckets of water, but most of the herbs were gone.",
+"why": "Indoors, wind needs a way in"
+}
+]
+}

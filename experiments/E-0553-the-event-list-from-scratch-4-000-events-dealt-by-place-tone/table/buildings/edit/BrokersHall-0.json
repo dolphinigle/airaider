@@ -1,0 +1,68 @@
+{
+"n": 30,
+"done": 30,
+"ids": [
+"e0355-1",
+"e0355-2",
+"e0355-3",
+"e0355-4",
+"e1050-1",
+"e1050-2",
+"e1050-3",
+"e1050-4",
+"e1824-2",
+"e1824-3",
+"e1824-4",
+"e2704-1",
+"e2704-2",
+"e2704-3",
+"e2704-4",
+"e3444-2",
+"e3444-3",
+"e3621-2",
+"e4220-1",
+"e4220-3",
+"e4220-4",
+"e4432-1",
+"e4432-2",
+"e4432-4",
+"e4578-3",
+"e4651-1",
+"e4651-4",
+"e4908-1",
+"e4908-2",
+"e4908-4"
+],
+"changed": [
+{
+"id": "e4220-1",
+"title": "Too Big for the Cage",
+"text": "The handler squeezed a very big thrall into a small Detention Cage. In the evening nobody at our {obedience classroom} could get him out again. They had to cut the bars, and the cage is scrap.",
+"why": "Old upgrade name; the handler works here, not a broker"
+},
+{
+"id": "e4220-3",
+"title": "Stacked to the Ceiling",
+"text": "The handler wanted more room in our {obedience classroom}, so he stacked the Detention Cages up to the ceiling. The oldest one was at the bottom, and it gave way. We have to replace it.",
+"why": "Old upgrade name; the handler works here, not a broker"
+},
+{
+"id": "e4220-4",
+"title": "One Kick Too Many",
+"text": "A buyer at our {obedience classroom} asked if the Detention Cages were strong. The handler gave one a hard kick to show him, and the rusty bottom fell out. We have to replace it.",
+"why": "Old upgrade name; the handler works here, not a broker"
+},
+{
+"id": "e4432-2",
+"title": "A Reader for the Dragon",
+"text": "An old dragon landed in our yard. Its eyes were failing, and it wanted a thrall to read to it. {A}, the handler at our {obedience classroom}, found one with a lovely voice, and it paid a mountain of gold.",
+"why": "A dragon cannot land at a room inside the fort"
+},
+{
+"id": "e4578-3",
+"title": "Caught Without Paying",
+"text": "A man tried to sneak a thrall out of our {obedience classroom} without paying. He could not get the shackles off the desk, and the guards caught him pulling. He paid the price, and a little more.",
+"why": "The shackles are on the desks now, not the wall"
+}
+]
+}

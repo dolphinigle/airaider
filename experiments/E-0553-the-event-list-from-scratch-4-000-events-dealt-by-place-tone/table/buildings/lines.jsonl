@@ -1,0 +1,64 @@
+{"id": "e0026", "needs": "our {thrall exercise yard} has a trainer: {A}; we have at least one thrall", "does": [{"t": "xp", "who": "thralls"}], "general": "Our trainer finds the right way to teach, and a thrall learns a lot.", "effect": "a thrall gains XP"}
+{"id": "e0166", "general": "The Ore Hoist at our {quarry} causes trouble today, and parts of the machinery must be replaced."}
+{"id": "e0214", "general": "Something goes wrong with the Hardwood Pillory in our {whipping yard} this week, and mending it takes good hardwood."}
+{"id": "e0324", "general": "The mercs are rubbed with holy oil at our {shrine}, and come out in a better mood."}
+{"id": "e0817", "general": "The paint powders in our {studio} make the work a pleasure, and more gets finished than usual."}
+{"id": "e0901", "needs": "our {thrall exercise yard} has a trainer: {A}; we have at least one thrall", "general": "Our trainer has a good day at the {thrall exercise yard}, and we have more practice weapons.", "effect": "+ practice weapons"}
+{"id": "e1206", "general": "The mercs are sparring in our {training hall}, and one of them learns something from it."}
+{"id": "e1344", "general": "The Runestone Circle in our {exhibit room} draws visitors today, and they pay to see it."}
+{"id": "e1363", "general": "It is a quiet moment in our {training hall}, and it does everybody good to be there."}
+{"id": "e1409", "general": "People pay good money to learn fighting from real mercenaries in our {training hall}."}
+{"id": "e1613", "general": "The silk loom at our {sewing room} runs well, and there are extra fine clothes."}
+{"id": "e1644", "general": "Washing the cloth with soap goes wrong at our {sewing room}, and less gets finished this week."}
+{"id": "e1657", "needs": "our {obedience classroom} has a handler: {A}; captives in training", "general": "Our handler teaches a good lesson at the {obedience classroom}, and we earn a little gold.", "effect": "+ gold"}
+{"id": "e1754", "general": "The Holy Bell blesses our herd, but this week the blessing makes trouble, and the {pasture} gives less."}
+{"id": "e1821", "general": "The bows at our {guard post} have strings of silk, and the guards shoot better with them."}
+{"id": "e1824", "needs": "our {obedience classroom} has a handler: {A}; captives in training", "general": "Our handler does good work at the {obedience classroom}, and we get chains out of it.", "effect": "+ chains"}
+{"id": "e1998", "needs": "our {obedience classroom} has its Opium Burner switched on; captives in training", "does": [{"t": "training", "by": "sooner"}], "general": "The opium smoke in our {obedience classroom} makes the captives calm, and they learn to obey sooner.", "effect": "the captives in training obey sooner"}
+{"id": "e2000", "general": "Our apothecary has a bad day at work, and less than usual is made at the {herbalist} this week."}
+{"id": "e2089", "general": "The mead tent at our {archery range} is busy today, and it brings in a little gold."}
+{"id": "e2215", "general": "The strong herb drops made at our {herbalist} do their work, and our other medicines last longer."}
+{"id": "e2379", "general": "The priests wear their robes at our {shrine}, and it does the mercs good."}
+{"id": "e2410", "needs": "our {thrall exercise yard} has Masterwork Weapons switched on; we have at least one thrall", "does": [{"t": "xp", "who": "thralls"}], "general": "The thralls train with real masterwork weapons in our {thrall exercise yard}, and it makes them better.", "effect": "the thralls training there gain XP"}
+{"id": "e2414", "general": "Somebody spends a day with the Forbidden Books, and we get some magic scrolls."}
+{"id": "e2619", "general": "The mandrake roots at our {herbalist} do their work well, and more gets made this week."}
+{"id": "e2682", "general": "Our overseer learns something useful about the work up at the {guard post}."}
+{"id": "e2735", "general": "The brick wall at our {guard post} needs more bricks than it should."}
+{"id": "e2834", "general": "Our Tea Ship is out on the water, and we get good sugar from it."}
+{"id": "e2908", "needs": "our {thrall exercise yard} has a trainer: {A}; we have at least one thrall", "general": "Our trainer's lessons for the thralls are such fun to watch that the mercs need nothing else."}
+{"id": "e3024", "general": "Our mages read the Chained Spellbook in the {mage's study}, and it leaves us a little more mana."}
+{"id": "e3192", "general": "Something goes wrong in our {discipline yard}, and the thralls are less afraid of {discipline yard|it|them}."}
+{"id": "e3195", "general": "Our alchemist lives through the worst day of a working life, and the {alchemy lab} is in ruins."}
+{"id": "e3345", "general": "The perfumes in our {parlor} smell wonderful today, and they bring in a little gold."}
+{"id": "e3389", "general": "It is an ordinary day in the Crystal Cave of our {garden}, and some of the gems are lost."}
+{"id": "e3421", "general": "The Miners' Grog goes down too well at our {quarry} today, and there is less ore."}
+{"id": "e3444", "needs": "our {obedience classroom} has a handler: {A}, a merc; captives in training", "general": "A lesson by our handler at the {obedience classroom} goes wrong, and the Catfolk Bazaar is offended.", "effect": "favour down with the Catfolk Bazaar"}
+{"id": "e3501", "general": "Something goes wrong with the Inked Magic Circle, and our {mage's study} makes less this week."}
+{"id": "e3506", "general": "The black flame in our {alchemy lab} does strange things, and the thralls are frightened."}
+{"id": "e3621", "needs": "our {obedience classroom} has a handler: {A}, a merc; captives in training", "general": "Our handler learns something useful at the {obedience classroom}, and a job that brings us a captive comes of it.", "effect": "an extra quest on our board that brings a captive"}
+{"id": "e3636", "general": "The mercs practise from the books in our {training hall}, and learn something new."}
+{"id": "e3669", "general": "It is a warm summer night at our {guard post}, and whoever is up there feels better."}
+{"id": "e3808", "general": "The animals on our {pasture} get warm feed, and this week far too much gruel goes into it."}
+{"id": "e3862", "general": "Our {guild hall} has cushioned seats and fine furniture, and some of it does not survive the week."}
+{"id": "e3934", "needs": "our {thrall exercise yard} has a trainer: {A}; we have at least one thrall", "general": "Our trainer has a bad day at the {thrall exercise yard}, and a lot of bandages are needed.", "effect": "- bandages"}
+{"id": "e3987", "needs": "our {thrall exercise yard} stands, with Chained Weapons switched on; we have at least one thrall", "does": [{"t": "xp", "who": "thralls"}], "general": "The thralls practise with real weapons on chains in our {thrall exercise yard}, and get better at fighting.", "effect": "the thralls gain XP"}
+{"id": "e4038", "general": "The signal fire at our {guard post} helps somebody out there, and we are thanked with mead."}
+{"id": "e4153", "general": "People like to come to the Portrait Wall in our {exhibit room}, and it brings in a little gold."}
+{"id": "e4220", "needs": "our {obedience classroom} has its Detention Cages in use; captives in training", "general": "The Detention Cages in our {obedience classroom} take a beating this week, and we need a new one."}
+{"id": "e4346", "needs": "our {thrall exercise yard} has a trainer: {A}; we have at least one thrall", "does": [{"t": "work", "who": "thralls", "by": "up"}], "general": "Our trainer has a very good week at the {thrall exercise yard}, and the thralls get more done.", "effect": "the thralls work more this week"}
+{"id": "e4366", "general": "Nobody slips in iron-soled boots, and our {work yard} gets more done this week."}
+{"id": "e4432", "needs": "our {obedience classroom} has a handler: {A}; captives in training"}
+{"id": "e4578", "needs": "our {obedience classroom} has Desk Shackles switched on; captives in training", "general": "The Desk Shackles keep every pupil at our {obedience classroom} in their seat, and it earns us a little gold.", "effect": "+ gold"}
+{"id": "e4651", "needs": "our {obedience classroom} has a handler: {A}, a merc; captives in training", "general": "A lesson by our handler at the {obedience classroom} goes wrong, and it costs us gold.", "effect": "- gold"}
+{"id": "e4773", "general": "Our {beast pens} keeper has something to show that everybody wants to see, and the {beast pens} {beast pens|are|is} full all week."}
+{"id": "e4845", "general": "Everything goes well at our {archery range} this week, and {archery range|it brings|they bring} in more than usual."}
+{"id": "e4908", "needs": "our {obedience classroom} has a handler: {A}; captives in training; we have many thralls"}
+{"id": "e5016", "general": "The rain cloaks have a hard week at our {work yard}, and some of them are ruined."}
+{"id": "e5051", "general": "The salted food barrels are a good thing to have at our {dock}, which makes more than usual this week."}
+{"id": "e5107", "general": "The champions use our fine weapons at the {archery range}, and some are lost."}
+{"id": "e5140", "general": "Our overseer makes a bad mistake up at the {guard post}, and we lose a lot of steel."}
+{"id": "e5228", "general": "The yeast in our {brewhouse} works better than ever today, and we can brew more."}
+{"id": "e5235", "needs": "our {thrall exercise yard} has a trainer: {A}; we have at least one thrall", "general": "Our trainer is so good at the {thrall exercise yard} that somebody wants to join us.", "effect": "a recruit"}
+{"id": "e5321", "general": "The Tall Bookcases in our {reading room} are well used, and some of our books do not survive it."}
+{"id": "e5332", "general": "The animals in the Iron Enclosures of our {beast pens} do not care what a cage costs, and some are ruined."}
+{"id": "n0038", "needs": "we have at least one thrall"}

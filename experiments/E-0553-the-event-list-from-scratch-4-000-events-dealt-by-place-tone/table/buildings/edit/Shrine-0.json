@@ -1,0 +1,94 @@
+{
+"n": 50,
+"done": 50,
+"ids": [
+"e0140-1",
+"e0140-2",
+"e0140-3",
+"e0140-4",
+"e0322-1",
+"e0322-2",
+"e0322-3",
+"e0322-4",
+"e0324-1",
+"e0324-2",
+"e0324-3",
+"e0324-4",
+"e0820-1",
+"e0820-2",
+"e0820-3",
+"e0820-4",
+"e0921-1",
+"e0921-2",
+"e0921-3",
+"e0921-4",
+"e1030-1",
+"e1030-2",
+"e1030-3",
+"e1030-4",
+"e1260-1",
+"e1260-2",
+"e1260-3",
+"e1260-4",
+"e1319-1",
+"e1319-2",
+"e1319-3",
+"e1319-4",
+"e1479-1",
+"e1479-2",
+"e1479-3",
+"e1479-4",
+"e2159-1",
+"e2159-2",
+"e2159-3",
+"e2159-4",
+"e2363-1",
+"e2363-2",
+"e2363-3",
+"e2363-4",
+"e2533-1",
+"e2533-2",
+"e2533-3",
+"e2533-4",
+"e2561-1",
+"e2561-2"
+],
+"changed": [
+{
+"id": "e0324-1",
+"title": "Asleep at the {shrine}",
+"text": "A gruff old fighter had his scars rubbed with holy oil at our {shrine}, and fell asleep on the bench with a smile. The others tiptoed around him, and were in a good mood all day.",
+"why": "upgrade is now Holy Oils, not lotion"
+},
+{
+"id": "e0324-2",
+"title": "No More Sore Shoulders",
+"text": "The drill was long this morning, and our mercs came to the {shrine} with sore shoulders. The holy oil was rubbed in, and the pain went away. They walked out chatting and in high spirits.",
+"why": "upgrade is now Holy Oils, not lotion"
+},
+{
+"id": "e0324-3",
+"title": "Everybody Smells Nice",
+"text": "Our mercs were all at the {shrine} today to be rubbed with holy oil. At supper the whole hall smelled of it instead of sweat, and everybody was in a better mood.",
+"why": "upgrade is now Holy Oils, not lotion"
+},
+{
+"id": "e0324-4",
+"title": "Only There for the Oil",
+"text": "One of our mercs never prays, and only goes to the {shrine} for the holy oil. Today she stayed afterwards and sang along with the others, loudly and badly. They all came out smiling.",
+"why": "upgrade is now Holy Oils, title and text"
+},
+{
+"id": "e1319-4",
+"title": "The Flower Seller's Cart",
+"text": "A flower seller put her cart in our yard on the holy day, and sold flowers to the visitors of our {shrine} until evening. The rest would have wilted on the long way home, so she gave them to us.",
+"why": "a cart cannot stand beside a room inside the fort"
+},
+{
+"id": "e2159-4",
+"title": "As Dark as Night",
+"text": "Black clouds hung over the fort on the holy day, and by noon it was as dark as night. Nobody in our {shrine} could read the prayers without a light, so we burned far more candles than planned.",
+"why": "clouds hang over the fort, not over a room in it"
+}
+]
+}

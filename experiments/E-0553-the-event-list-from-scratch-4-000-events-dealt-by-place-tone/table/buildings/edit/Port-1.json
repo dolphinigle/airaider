@@ -1,0 +1,75 @@
+{
+"n": 25,
+"done": 25,
+"ids": [
+"e4184-4",
+"e4283-1",
+"e4283-2",
+"e4283-3",
+"e4283-4",
+"e4701-1",
+"e4701-2",
+"e4701-3",
+"e4917-1",
+"e4917-2",
+"e4917-3",
+"e4917-4",
+"e4922-1",
+"e4922-2",
+"e4922-3",
+"e4922-4",
+"e5051-1",
+"e5051-2",
+"e5051-3",
+"e5051-4",
+"n0320-1",
+"n0371-1",
+"n0681-1",
+"n0695-1",
+"n0759-1"
+],
+"changed": [
+{
+"id": "e4701-2",
+"title": "Asleep by the River",
+"text": "The bunk room was too hot to sleep in on this summer night. Some of our mercs carried their blankets down to the {dock}, and fell asleep to the sound of the river.",
+"why": "Underground river has no waves; one goes down to it"
+},
+{
+"id": "e4917-1",
+"title": "The Cat and the Net",
+"text": "It is a mild spring morning at our {dock}. Two mercs sit on the jetty and mend a net, and a cat waits beside them for the first fish.",
+"why": "No sun below the ground"
+},
+{
+"id": "e4917-3",
+"title": "The First Ship of Spring",
+"text": "The first ship of spring comes up the river into our {dock} with all its lanterns lit. Everybody puts down their work and walks to the water to wave.",
+"why": "No ship runs under full sail underground"
+},
+{
+"id": "e5051-1",
+"title": "Rotten Food on Board",
+"text": "A captain was ready to sail when he saw that his food was rotten. Our barrels of salted food stood on the pier, still good, and he bought them all. Our {dock} had a very good week.",
+"why": "Salted cargo is the upgrade's old name"
+},
+{
+"id": "e5051-2",
+"title": "Two Days in the Sea",
+"text": "One of our salted barrels fell off the pier and drifted down the river to the sea. Two days later the fish inside was still good. The buyer ordered more, and our {dock} is busier than ever.",
+"why": "The pier is on a river, not in the sea"
+},
+{
+"id": "e5051-3",
+"title": "Nothing for the Rats",
+"text": "The rats tore open every sack on the quay, but they could not get into our salted barrels. All of that cargo was sold, and our {dock} made more than usual this week.",
+"why": "Gulls do not fit an underground quay"
+},
+{
+"id": "n0320-1",
+"title": "A Fire in the Fog",
+"text": "The Northern Jarldom has begun to trade with the Southern Isles, and its first ship got lost in thick fog. We lit a fire at the river mouth to guide it to our {dock}. The sailors left us barrels of fish.",
+"why": "A fire underground cannot be seen from the sea"
+}
+]
+}

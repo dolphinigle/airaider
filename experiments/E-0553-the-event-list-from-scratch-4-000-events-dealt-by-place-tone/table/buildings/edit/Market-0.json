@@ -1,0 +1,62 @@
+{
+"n": 36,
+"done": 36,
+"ids": [
+"e1447-1",
+"e1447-2",
+"e1447-3",
+"e1447-4",
+"e1780-1",
+"e1780-2",
+"e1780-3",
+"e1780-4",
+"e2337-1",
+"e2337-2",
+"e2337-3",
+"e2337-4",
+"e2982-1",
+"e2982-2",
+"e2982-3",
+"e2982-4",
+"e3528-1",
+"e3528-2",
+"e3528-3",
+"e3528-4",
+"e4860-1",
+"e4860-2",
+"e4860-3",
+"e4860-4",
+"n0042-2",
+"n0042-6",
+"n0042-7",
+"n0042-9",
+"n0042-10",
+"n0095-1",
+"n0232-1",
+"n0383-1",
+"n0409-1",
+"n0433-1",
+"n0588-1",
+"n0767-1"
+],
+"changed": [
+{
+"id": "e1780-2",
+"title": "The First Lamps",
+"text": "It is still dark, and the first stalls of our {market} are opening. The lamps light up one after another. Two women from the night watch stop to look on their way to bed.",
+"why": "Mist does not fit a room inside the fort"
+},
+{
+"id": "e1780-3",
+"title": "Out of the Rain",
+"text": "Rain pours down outside, and our {market} is warm and dry. Buyers, sellers and mercs stand close together between the stalls, and somebody passes around hot pies. Nobody is in a hurry to leave.",
+"why": "The room is indoors, so no rain falls on its awnings"
+},
+{
+"id": "n0767-1",
+"title": "The Orcs Sell Here Now",
+"text": "The Catfolk Bazaar and the Orc Horde are in a trade war, and the catfolk turn orcs away. They sell their loot at our {market} instead, and buyers come from everywhere. It is busier than ever.",
+"why": "\"The Bazaar\" clashed with our own Bazaar"
+}
+]
+}

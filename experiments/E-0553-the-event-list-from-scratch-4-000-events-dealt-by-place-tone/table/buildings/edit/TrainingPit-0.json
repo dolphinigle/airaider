@@ -1,0 +1,134 @@
+{
+"n": 48,
+"done": 48,
+"ids": [
+"e0026-1",
+"e0026-2",
+"e0026-3",
+"e0026-4",
+"e0901-1",
+"e0901-2",
+"e0901-3",
+"e0901-4",
+"e1026-1",
+"e1026-2",
+"e1026-3",
+"e1340-1",
+"e1340-2",
+"e1340-3",
+"e1340-4",
+"e2072-1",
+"e2072-2",
+"e2072-3",
+"e2072-4",
+"e2410-1",
+"e2410-2",
+"e2410-3",
+"e2410-4",
+"e2908-1",
+"e2908-2",
+"e2908-3",
+"e2908-4",
+"e3247-1",
+"e3247-2",
+"e3247-3",
+"e3247-4",
+"e3934-1",
+"e3934-2",
+"e3934-3",
+"e3934-4",
+"e3987-1",
+"e3987-2",
+"e3987-3",
+"e3987-4",
+"e4346-1",
+"e4346-2",
+"e4346-3",
+"e4346-4",
+"e5235-1",
+"e5235-2",
+"e5235-3",
+"e5235-4",
+"n0038-1"
+],
+"changed": [
+{
+"id": "e2072-2",
+"title": "The Bent Wooden Swords",
+"text": "{A}, the trainer at our {thrall exercise yard}, was so tired after the lesson that she left the wooden swords outside. It rained all night. In the morning they were bent and split, and we had to throw them away.",
+"why": "It is a room indoors, so rain cannot fall in it"
+},
+{
+"id": "e2410-1",
+"title": "A New Weapon Every Hour",
+"text": "Our men train with masterwork weapons, and get another one every hour: sword, spear, axe, hammer. By evening each man in the {thrall exercise yard} had found the one that suits him, and they all fight better.",
+"why": "Old upgrade name Masterwork Drill"
+},
+{
+"id": "e2410-2",
+"title": "No More Excuses",
+"text": "Our women used to blame their old swords whenever a blow went wrong. The masterwork swords in our {thrall exercise yard} are perfect, so they could only blame themselves. They practised harder, and all got better.",
+"why": "Old upgrade name Masterwork Drill"
+},
+{
+"id": "e2410-3",
+"title": "Cutting Falling Straws",
+"text": "The drill master stood on a ladder in the {thrall exercise yard} and dropped straws, and the mercs had to cut them in the air with masterwork swords. By evening even the slowest of them could do it.",
+"why": "Standing above it fits only a pit, not a yard"
+},
+{
+"id": "e2410-4",
+"title": "Sweaty Hands, Fine Swords",
+"text": "It was hot in the {thrall exercise yard} all day, but the training with masterwork weapons went on. The fine swords kept slipping out of sweaty hands, until the mercs had learned to hold them properly.",
+"why": "No rain indoors; old upgrade name Masterwork Drill"
+},
+{
+"id": "e2908-1",
+"title": "Mud in the {thrall exercise yard}",
+"text": "The roof had leaked and turned our {thrall exercise yard} into mud, so {A}, the trainer, taught wrestling instead. The whole company came to watch and cheer. Nobody needed any other fun this week.",
+"why": "It is a room indoors, so rain needs a leaking roof"
+},
+{
+"id": "e3247-3",
+"title": "The Thrall Who Boasted",
+"text": "A strong thrall boasted that he could beat any merc. {A}, our trainer, called him into the {thrall exercise yard} and knocked him out with one blow. The other thralls saw it, and were terrified.",
+"why": "\"Down into\" fits only a pit, not a yard"
+},
+{
+"id": "e3934-3",
+"title": "A Boar for a Teacher",
+"text": "Our trainer {A} let a wild boar into the {thrall exercise yard} to teach his pupils quick feet. The boar was quicker, and knocked them down one after another. We needed a lot of bandages.",
+"why": "\"Pit\" in the title is wrong with the first name"
+},
+{
+"id": "e3987-1",
+"title": "Winning with Half a Sword",
+"text": "A sword snapped in the middle of weapons practice in our {thrall exercise yard}. Its owner fought on with the stump and won. Then all the mercs wanted to try it, and they learned a lot.",
+"why": "Old upgrade name Weapons Drill, now plain words"
+},
+{
+"id": "e3987-2",
+"title": "Weapons Practice in the Mud",
+"text": "A water barrel burst and turned our {thrall exercise yard} to mud, but weapons practice went on all the same. The mercs slipped and fell all morning. By noon they could all fight without losing their footing.",
+"why": "No rain indoors; old upgrade name Weapons Drill"
+},
+{
+"id": "e3987-3",
+"title": "Swap Weapons!",
+"text": "At weapons practice in our {thrall exercise yard}, the mercs had to swap weapons every time the captain shouted. By evening, everybody had learned to use one that was new to them.",
+"why": "Old upgrade name Weapons Drill, now plain words"
+},
+{
+"id": "e3987-4",
+"title": "The Ones Who Lasted Longest",
+"text": "The mercs fought one against three at weapons practice in the {thrall exercise yard} today. The few who lasted longest showed the others how they did it, and everybody fights better now.",
+"why": "Old upgrade name Weapons Drill, now plain words"
+},
+{
+"id": "n0038-1",
+"title": "The First Ones In",
+"text": "Our {thrall exercise yard} is ready, with ropes round the edge and fresh sand. Two mercs who had argued for weeks were the first ones in, and the trainer let them wrestle. They came out tired and laughing.",
+"why": "\"Pit\" and \"climbed out\" do not fit a yard"
+}
+]
+}

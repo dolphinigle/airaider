@@ -1,0 +1,37 @@
+{
+"n": 17,
+"done": 17,
+"ids": [
+"e0132-1",
+"e0132-2",
+"e0132-3",
+"e0132-4",
+"e2144-1",
+"e2144-2",
+"e2144-3",
+"e2144-4",
+"e3879-1",
+"e3879-2",
+"e3879-3",
+"e3879-4",
+"e4466-1",
+"e4466-2",
+"e4466-3",
+"e4466-4",
+"n0017-1"
+],
+"changed": [
+{
+"id": "e0132-2",
+"title": "Kittens in the Bandages",
+"text": "A cat had her kittens in the bandage box in our {supply room}. Nobody works there, so we only noticed when the bandages were torn and dirty. The cat may keep the box, but the bandages are lost.",
+"why": "It is a room inside the fort: \"in\", not \"at\""
+},
+{
+"id": "e4466-2",
+"title": "The Leaking Roof",
+"text": "Rain dripped onto a rack of spears in our {supply room} for days. Every merc who saw it thought that somebody else had reported it. The spears have rusted, and we had to throw them out.",
+"why": "A room inside the fort has no roof of its own"
+}
+]
+}

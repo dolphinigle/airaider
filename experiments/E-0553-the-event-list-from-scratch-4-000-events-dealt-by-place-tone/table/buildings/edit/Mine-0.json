@@ -1,0 +1,88 @@
+{
+"n": 50,
+"done": 50,
+"ids": [
+"e0134-1",
+"e0134-2",
+"e0134-3",
+"e0134-4",
+"e0166-1",
+"e0166-2",
+"e0166-3",
+"e0166-4",
+"e0365-1",
+"e0365-2",
+"e0365-3",
+"e0365-4",
+"e1162-1",
+"e1162-2",
+"e1162-3",
+"e1162-4",
+"e1326-1",
+"e1326-2",
+"e1326-3",
+"e1326-4",
+"e1490-1",
+"e1490-2",
+"e1490-3",
+"e1490-4",
+"e1936-1",
+"e1936-2",
+"e1936-3",
+"e1936-4",
+"e2495-1",
+"e2495-2",
+"e2495-3",
+"e2495-4",
+"e2731-1",
+"e2731-2",
+"e2731-3",
+"e2731-4",
+"e2857-1",
+"e2857-2",
+"e2857-3",
+"e2857-4",
+"e3053-1",
+"e3053-2",
+"e3053-3",
+"e3053-4",
+"e3421-1",
+"e3421-2",
+"e3421-3",
+"e3421-4",
+"e3524-1",
+"e3524-2"
+],
+"changed": [
+{
+"id": "e0166-2",
+"title": "The Hoist Race",
+"text": "The women at our {quarry} were bored and raced the ore hoist against their fastest climber, again and again. It overheated and broke down. The repairs used up some of our machinery.",
+"why": "The upgrade is now a single Ore Hoist, not two hoists"
+},
+{
+"id": "e3421-1",
+"title": "The Crooked Tunnel",
+"text": "The miners' grog at our {quarry} was much stronger than usual today. They dug all afternoon and never noticed that their tunnel was going in a circle. We get less ore this week.",
+"why": "Old upgrade name Grog Rations"
+},
+{
+"id": "e3421-2",
+"title": "The Beetle Races",
+"text": "At noon the women at our {quarry} started betting their grog on beetle races. Whoever was losing wanted one more race, and hardly anybody dug after that. There is less ore this week.",
+"why": "Old upgrade name Grog Rations"
+},
+{
+"id": "e3421-3",
+"title": "The Barrel Rolled Away",
+"text": "Somebody let go of the grog barrel at our {quarry}, and it rolled down the shaft. The whole shift climbed after it to save what they could. Hardly any ore came up.",
+"why": "Rations belonged to the old upgrade name"
+},
+{
+"id": "e3421-4",
+"title": "One Cup Short",
+"text": "When the miners' grog was handed out at our {quarry}, there was one cup too few. The miners argued until evening about who had drunk twice, and nobody dug. The {quarry} makes less this week.",
+"why": "Old upgrade name Grog Rations"
+}
+]
+}

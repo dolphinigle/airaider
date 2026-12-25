@@ -1,0 +1,87 @@
+{
+"n": 49,
+"done": 49,
+"ids": [
+"e0087-1",
+"e0087-2",
+"e0087-3",
+"e0087-4",
+"e0144-1",
+"e0144-2",
+"e0144-3",
+"e0144-4",
+"e0728-1",
+"e0728-2",
+"e0728-3",
+"e0728-4",
+"e1119-1",
+"e1119-2",
+"e1119-3",
+"e1119-4",
+"e1198-1",
+"e1198-2",
+"e1198-3",
+"e1198-4",
+"e1393-1",
+"e1393-2",
+"e1393-3",
+"e1393-4",
+"e1890-1",
+"e1890-2",
+"e1890-3",
+"e1890-4",
+"e2685-1",
+"e2685-2",
+"e2685-3",
+"e2685-4",
+"e3811-1",
+"e3811-2",
+"e3811-3",
+"e3811-4",
+"e4239-1",
+"e4239-2",
+"e4239-3",
+"e4239-4",
+"e4898-1",
+"e4898-2",
+"e4898-3",
+"e4898-4",
+"e5317-1",
+"e5317-2",
+"e5317-3",
+"e5317-4",
+"n0791-1"
+],
+"changed": [
+{
+"id": "e0728-3",
+"title": "On the Fort's Roof",
+"text": "The river broke its banks and flooded the whole land in one night. {A}, our launderer, saved himself on the roof of the fort. From there he watched nearly all the linen from our {laundry} float away.",
+"why": "A room inside the fort has no roof of its own"
+},
+{
+"id": "e1198-1",
+"title": "A Leak over the Soap",
+"text": "It rained all night, and the fort's roof leaked right onto the soap in the {laundry}. In the morning {A}, our launderer, found nothing but white slime on his shelf. All that soap is gone.",
+"why": "The roof is the fort's, not the room's"
+},
+{
+"id": "e1198-4",
+"title": "A Horse in the Washing",
+"text": "{A} had just hung the washing from our {laundry} out in the yard when a loose horse ran right through it. Everything fell in the dirt, and washing it all again took twice the soap.",
+"why": "The room is indoors; the horse needs the yard"
+},
+{
+"id": "e1393-1",
+"title": "Waiting for the Shirts",
+"text": "Rain drums on the roof of the fort. In the {laundry}, the mercs sit around the warm tubs, wrapped in blankets, and wait for their shirts to dry. Nobody is in a hurry.",
+"why": "The roof is the fort's, not the room's"
+},
+{
+"id": "e1393-3",
+"title": "Breakfast Between the Sheets",
+"text": "White sheets from our {laundry} blow on the long lines outside the fort in the morning wind. A few mercs have sat down in the grass between them, and are sharing bread and cheese in the sun.",
+"why": "No grass behind a room inside the fort"
+}
+]
+}

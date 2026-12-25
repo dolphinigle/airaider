@@ -1,0 +1,51 @@
+{
+"n": 7,
+"done": 7,
+"ids": [
+"e4773-3",
+"e4773-4",
+"e5332-1",
+"e5332-2",
+"e5332-3",
+"e5332-4",
+"n0634-1"
+],
+"changed": [
+{
+"id": "e4773-3",
+"title": "Lizards That Glow",
+"text": "{A}, keeper of our {beast pens}, was working late and found out that the fire lizards glow in the dark. He opened the {beast pens} at night to show them, and has sold every ticket each evening this week.",
+"why": "\"Our Beast Pens keeper\" reads wrong; name no longer part of trade"
+},
+{
+"id": "e4773-4",
+"title": "The Bear and the Goose",
+"text": "A goose walked into the bear's cage at our {beast pens}, and the two became friends. {A}, the keeper, let them stay together. Now visitors queue all the way to the road, and the tickets earn far more.",
+"why": "\"Beast Pens earns\" breaks grammar; \"pen at our Beast Pens\" repeats"
+},
+{
+"id": "e5332-1",
+"title": "The Bear Had an Itch",
+"text": "The bear in the Iron Enclosures of our {beast pens} had an itch, and rubbed its back against the bars all morning. It feels much better now. The cage is bent flat, and we have to replace it.",
+"why": "Old upgrade name Enclosures is now Iron Enclosures"
+},
+{
+"id": "e5332-2",
+"title": "The Growing Snake",
+"text": "The big snake in the Iron Enclosures of our {beast pens} has grown so fat that it no longer fits through its door. The keepers had to cut the cage open to move it, and that cage is ruined.",
+"why": "Old upgrade name Enclosures is now Iron Enclosures"
+},
+{
+"id": "e5332-3",
+"title": "Two Boars, One Wall",
+"text": "Somebody put the two male boars side by side in the Iron Enclosures of our {beast pens}. They hated each other at first sight and charged straight through the bars. The boars are fine, but both cages are broken.",
+"why": "Old upgrade name Enclosures is now Iron Enclosures"
+},
+{
+"id": "e5332-4",
+"title": "The Monkeys Were Watching",
+"text": "The monkeys in the Iron Enclosures of our {beast pens} pulled at every pin and hinge until their cages came apart. The keepers found them sitting on the pile in the morning. We need new cages now.",
+"why": "Old upgrade name Enclosures is now Iron Enclosures"
+}
+]
+}

@@ -1,0 +1,35 @@
+{
+"n": 15,
+"done": 15,
+"ids": [
+"e0364-1",
+"e0364-3",
+"e0364-4",
+"e2247-1",
+"e2247-2",
+"e2247-3",
+"e2247-4",
+"e3290-1",
+"e3290-2",
+"e3290-3",
+"e3290-4",
+"e4679-1",
+"e4679-2",
+"e4679-4",
+"n0130-1"
+],
+"changed": [
+{
+"id": "e0364-3",
+"title": "Stuck in the Gate",
+"text": "A loaded wagon got stuck in the gate of our {captive yard}. The guards took the chains down from the wall to pull it free. The wagon came out, but many of the chains snapped.",
+"why": "\"Yard\" in the title is wrong with the second name"
+},
+{
+"id": "n0130-1",
+"title": "First Day in the Open Air",
+"text": "We have finished our {captive yard}, with high walls and a strong gate. The first captives were led out of their dark cells into it. They stood blinking at the sky while the guard locked the gate.",
+"why": "\"Grounds is\" breaks; \"Yard\" in title; a roof contradicts the open sky"
+}
+]
+}

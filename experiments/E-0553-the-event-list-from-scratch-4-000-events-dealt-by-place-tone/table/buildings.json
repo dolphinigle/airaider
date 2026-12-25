@@ -1,0 +1,1132 @@
+[
+ {
+  "v5": "Gate",
+  "first": "Gate",
+  "second": "Gatehouse",
+  "what": "The way in and out of the fort. Everyone passes it.",
+  "where": "ground",
+  "tiers": [
+   "Gate",
+   "Stone Gate",
+   "Castle Gate",
+   "Gatehouse",
+   "Royal Gatehouse",
+   "Mithril Gatehouse"
+  ],
+  "switches": {}
+ },
+ {
+  "v5": "Library",
+  "first": "Reading Room",
+  "second": "Library",
+  "what": "Librarians study here, and it opens research.",
+  "where": "any",
+  "tiers": [
+   "Reading Room",
+   "Quiet Reading Room",
+   "Scholars' Reading Room",
+   "Library",
+   "Royal Library",
+   "Arcane Library"
+  ],
+  "switches": {
+   "Copy Desks": "Copy Desks",
+   "Reading Room": "Tall Bookcases",
+   "Arcane Archive": "Forbidden Books"
+  }
+ },
+ {
+  "v5": "Colosseum",
+  "first": "Arena",
+  "second": "Colosseum",
+  "what": "Thrall gladiators fight here for a crowd.",
+  "where": "any",
+  "tiers": [
+   "Arena",
+   "Stone Arena",
+   "Gladiator Arena",
+   "Colosseum",
+   "Royal Colosseum",
+   "Legendary Colosseum"
+  ],
+  "switches": {
+   "Arena Sand": "Clean Sand",
+   "Beer Stands": "Beer Stands",
+   "Arena Elixirs": "Arena Elixirs"
+  }
+ },
+ {
+  "v5": "Salon",
+  "first": "Parlor",
+  "second": "Salon",
+  "what": "Courtiers entertain the nobility here with games, wine and perfume.",
+  "where": "any",
+  "tiers": [
+   "Parlor",
+   "Fine Parlor",
+   "Nobles' Parlor",
+   "Salon",
+   "Royal Salon",
+   "Enchanted Salon"
+  ],
+  "switches": {
+   "Gaming Tables": "Gaming Tables",
+   "Wine Tastings": "Wine Tasting Table",
+   "Perfumed Rooms": "Perfume Tray"
+  }
+ },
+ {
+  "v5": "Tournament Grounds",
+  "first": "Archery Range",
+  "second": "Tournament Grounds",
+  "what": "Marksmen shoot for prizes while a crowd watches.",
+  "where": "open",
+  "tiers": [
+   "Archery Range",
+   "Soldiers' Archery Range",
+   "Champions' Archery Range",
+   "Tournament Grounds",
+   "Royal Tournament Grounds",
+   "Legendary Tournament Grounds"
+  ],
+  "switches": {
+   "Mead Tents": "Mead Tent",
+   "Steel-Tipped Arrows": "Steel-Tipped Arrows",
+   "Champions' Arms": "Champions' Bows"
+  }
+ },
+ {
+  "v5": "Museum",
+  "first": "Exhibit Room",
+  "second": "Museum",
+  "what": "Old finds, cleaned by Archaeologists and shown to visitors.",
+  "where": "any",
+  "tiers": [
+   "Exhibit Room",
+   "Explorers' Exhibit Room",
+   "Treasure Exhibit Room",
+   "Museum",
+   "Royal Museum",
+   "Legendary Museum"
+  ],
+  "switches": {
+   "Sketches": "Pinned Sketches",
+   "Runestone Hall": "Runestone Circle",
+   "Portrait Gallery": "Portrait Wall"
+  }
+ },
+ {
+  "v5": "Garden",
+  "first": "Garden",
+  "second": "Crystal Garden",
+  "what": "A garden kept by Gardeners for visitors to admire. Its back is all glass; below ground it grows by lamps.",
+  "where": "any",
+  "tiers": [
+   "Garden",
+   "Flower Garden",
+   "Fountain Garden",
+   "Crystal Garden",
+   "Royal Crystal Garden",
+   "Enchanted Crystal Garden"
+  ],
+  "switches": {
+   "Compost": "Compost Heap",
+   "Statuary": "Garden Statues",
+   "Crystal Grotto": "Crystal Cave"
+  }
+ },
+ {
+  "v5": "Zoo",
+  "first": "Beast Pens",
+  "second": "Menagerie",
+  "what": "Keepers care for strange beasts, shown to paying visitors.",
+  "where": "any",
+  "tiers": [
+   "Beast Pens",
+   "Sturdy Beast Pens",
+   "Exotic Beast Pens",
+   "Menagerie",
+   "Royal Menagerie",
+   "Mythical Menagerie"
+  ],
+  "switches": {
+   "Feeding Time": "Feeding Trough",
+   "Enclosures": "Iron Enclosures",
+   "New Stock": "Rare Beasts"
+  }
+ },
+ {
+  "v5": "Guild Hall",
+  "first": "Guild Hall",
+  "second": "Great Hall",
+  "what": "The company's big open hall, where all the mercs can gather. A Steward runs it.",
+  "where": "any",
+  "tiers": [
+   "Guild Hall",
+   "Fine Guild Hall",
+   "Stately Guild Hall",
+   "Great Hall",
+   "Royal Great Hall",
+   "Legendary Great Hall"
+  ],
+  "switches": {
+   "Fine Carpets": "Fine Carpets",
+   "Velvet Banners": "Velvet Banners",
+   "Grand Hall": "Cushioned Hall Seats"
+  }
+ },
+ {
+  "v5": "Armory",
+  "first": "Weapon Room",
+  "second": "Armory",
+  "what": "Your finest arms, polished by a Quartermaster and shown off.",
+  "where": "any",
+  "tiers": [
+   "Weapon Room",
+   "Soldiers' Weapon Room",
+   "Knights' Weapon Room",
+   "Armory",
+   "Royal Armory",
+   "Mithril Armory"
+  ],
+  "switches": {
+   "Oiling": "Oiling Bench",
+   "Weapon Racks": "Weapon Racks",
+   "Armour Fittings": "Suits of Armor"
+  }
+ },
+ {
+  "v5": "Port",
+  "first": "Dock",
+  "second": "Port",
+  "what": "Shipwrights build and berth your ships on an underground river.",
+  "where": "below",
+  "tiers": [
+   "Dock",
+   "Stone Dock",
+   "Merchant Dock",
+   "Port",
+   "Royal Port",
+   "Legendary Port"
+  ],
+  "switches": {
+   "Sailor Charms": "Sailors' Charms",
+   "Salted Cargo": "Salted Food Barrels",
+   "Tea Clippers": "Tea Ship"
+  }
+ },
+ {
+  "v5": "Farm",
+  "first": "Farm",
+  "second": "Farmstead",
+  "what": "Farmers grow vegetables, grain, flax, fruit, flowers and smokeleaf.",
+  "where": "ground",
+  "tiers": [
+   "Farm",
+   "Orchard Farm",
+   "Bountiful Farm",
+   "Farmstead",
+   "Royal Farmstead",
+   "Enchanted Farmstead"
+  ],
+  "switches": {
+   "Manure Carts": "Manure Cart",
+   "Weed Killer": "Weed Killer",
+   "Growth Serum": "Growth Serum"
+  }
+ },
+ {
+  "v5": "Pasture",
+  "first": "Pasture",
+  "second": "Ranch",
+  "what": "Herders keep animals for eggs, milk, meat, wool and silk.",
+  "where": "ground",
+  "tiers": [
+   "Pasture",
+   "Green Pasture",
+   "Lush Pasture",
+   "Ranch",
+   "Royal Ranch",
+   "Enchanted Ranch"
+  ],
+  "switches": {
+   "Mash": "Warm Animal Feed",
+   "Salt Lick": "Salt Lick",
+   "Blessed Herd": "Holy Bell"
+  }
+ },
+ {
+  "v5": "Hunter's Lodge",
+  "first": "Hunter's Hut",
+  "second": "Hunter's Lodge",
+  "what": "In an open-fronted hut, hunters bring in hides, herbs, fish, mushrooms and wild beasts.",
+  "where": "open",
+  "tiers": [
+   "Hunter's Hut",
+   "Skilled Hunter's Hut",
+   "Master Hunter's Hut",
+   "Hunter's Lodge",
+   "Royal Hunter's Lodge",
+   "Dragon Hunter's Lodge"
+  ],
+  "switches": {
+   "Snares": "Snares",
+   "Trail Rations": "Trail Rations",
+   "Steel Traps": "Steel Traps"
+  }
+ },
+ {
+  "v5": "Work Yard",
+  "first": "Work Yard",
+  "second": "Supply Yard",
+  "what": "Laborers bring in wood, water, sand, clay, bricks and hardwood.",
+  "where": "open",
+  "tiers": [
+   "Work Yard",
+   "Busy Work Yard",
+   "Orderly Work Yard",
+   "Supply Yard",
+   "Royal Supply Yard",
+   "Legendary Supply Yard"
+  ],
+  "switches": {
+   "Work Boots": "Work Boots",
+   "Work Cloaks": "Rain Cloaks",
+   "Hobnailed Boots": "Iron-Soled Boots"
+  }
+ },
+ {
+  "v5": "Mine",
+  "first": "Quarry",
+  "second": "Mine",
+  "what": "Miners dig stone, ore, salt, coal and gems.",
+  "where": "below",
+  "tiers": [
+   "Quarry",
+   "Busy Quarry",
+   "Deep Quarry",
+   "Mine",
+   "Gold Mine",
+   "Mithril Mine"
+  ],
+  "switches": {
+   "Grog Rations": "Miners' Grog",
+   "Blasting Charges": "Blasting Charges",
+   "Hoists": "Ore Hoist"
+  }
+ },
+ {
+  "v5": "Workshop",
+  "first": "Woodshop",
+  "second": "Workshop",
+  "what": "Carpenters make planks, rope, furniture and glassware.",
+  "where": "any",
+  "tiers": [
+   "Woodshop",
+   "Busy Woodshop",
+   "Craftsmen's Woodshop",
+   "Workshop",
+   "Royal Workshop",
+   "Enchanted Workshop"
+  ],
+  "switches": {
+   "Blueprints": "Blueprints",
+   "Iron Chisels": "Iron Chisels",
+   "Lightning Lathes": "Lightning Lathes"
+  }
+ },
+ {
+  "v5": "Tailor",
+  "first": "Sewing Room",
+  "second": "Tailor's Shop",
+  "what": "Tailors make linen, clothes, boots and leather.",
+  "where": "any",
+  "tiers": [
+   "Sewing Room",
+   "Fine Sewing Room",
+   "Tailors' Sewing Room",
+   "Tailor's Shop",
+   "Royal Tailor's Shop",
+   "Enchanted Tailor's Shop"
+  ],
+  "switches": {
+   "Fulling": "Lye Tub",
+   "Scouring": "Soap Tub",
+   "Silk Weaving": "Silk Loom"
+  }
+ },
+ {
+  "v5": "Smithy",
+  "first": "Smithy",
+  "second": "Foundry",
+  "what": "Smiths make iron, steel, tools, chains, arms and armor.",
+  "where": "any",
+  "tiers": [
+   "Smithy",
+   "Iron Smithy",
+   "Steel Smithy",
+   "Foundry",
+   "Royal Foundry",
+   "Dragonfire Foundry"
+  ],
+  "switches": {
+   "Coal Hearth": "Coal Hearth",
+   "Smith's Gloves": "Smith's Gloves",
+   "Fire Forge": "Magic Forge"
+  }
+ },
+ {
+  "v5": "Alchemy Lab",
+  "first": "Alchemy Lab",
+  "second": "Laboratory",
+  "what": "Alchemists make oil, soap, dyes, bombs, acid and elixirs.",
+  "where": "any",
+  "tiers": [
+   "Alchemy Lab",
+   "Busy Alchemy Lab",
+   "Advanced Alchemy Lab",
+   "Laboratory",
+   "Royal Laboratory",
+   "Arcane Laboratory"
+  ],
+  "switches": {
+   "Wax Seals": "Wax-Sealed Bottles",
+   "Glass Retorts": "Glass Tubes",
+   "Catalysts": "Black Flame Jar"
+  }
+ },
+ {
+  "v5": "Apothecary",
+  "first": "Herbalist",
+  "second": "Apothecary",
+  "what": "Apothecaries make bandages, salves, potions, tea and medicines.",
+  "where": "any",
+  "tiers": [
+   "Herbalist",
+   "Skilled Herbalist",
+   "Master Herbalist",
+   "Apothecary",
+   "Royal Apothecary",
+   "Miracle Apothecary"
+  ],
+  "switches": {
+   "Wooden Mortars": "Wooden Mortars",
+   "Tinctures": "Herb Drops",
+   "Mandrake Root": "Mandrake Roots"
+  }
+ },
+ {
+  "v5": "Kitchen",
+  "first": "Cookhouse",
+  "second": "Kitchen",
+  "what": "Cooks make gruel, soup, bread, cheese, meals and feasts.",
+  "where": "any",
+  "tiers": [
+   "Cookhouse",
+   "Busy Cookhouse",
+   "Castle Cookhouse",
+   "Kitchen",
+   "Royal Kitchen",
+   "Magic Kitchen"
+  ],
+  "switches": {
+   "Firewood": "Firewood Stack",
+   "Crockery": "Painted Bowls",
+   "Ice Cellar": "Ice Cellar"
+  }
+ },
+ {
+  "v5": "Brewery",
+  "first": "Brewhouse",
+  "second": "Brewery",
+  "what": "Brewers make juice, grog, mead, beer, wine and liqueur.",
+  "where": "any",
+  "tiers": [
+   "Brewhouse",
+   "Stone Brewhouse",
+   "Great Brewhouse",
+   "Brewery",
+   "Royal Brewery",
+   "Legendary Brewery"
+  ],
+  "switches": {
+   "Priming Sugar": "Sugar Sacks",
+   "Bread Starter": "Yeast Jar",
+   "Aged Casks": "Aged Casks"
+  }
+ },
+ {
+  "v5": "Shrine",
+  "first": "Shrine",
+  "second": "Temple",
+  "what": "Priests make honey, charms, candles, incense and holy water.",
+  "where": "any",
+  "tiers": [
+   "Shrine",
+   "Stone Shrine",
+   "Holy Shrine",
+   "Temple",
+   "Royal Temple",
+   "Heavenly Temple"
+  ],
+  "switches": {
+   "Vestments": "Priests' Robes",
+   "Incense": "Incense Burners",
+   "Holy Unguents": "Holy Oils"
+  }
+ },
+ {
+  "v5": "Mage Tower",
+  "first": "Mage's Study",
+  "second": "Sanctum",
+  "what": "Mages make mana, runestones, wands, scrolls and essences.",
+  "where": "any",
+  "tiers": [
+   "Mage's Study",
+   "Skilled Mage's Study",
+   "Master Mage's Study",
+   "Sanctum",
+   "Royal Sanctum",
+   "Arcane Sanctum"
+  ],
+  "switches": {
+   "Scribed Sigils": "Inked Magic Circle",
+   "Brewed Reagents": "Spell Ingredients",
+   "Spellbooks": "Chained Spellbook"
+  }
+ },
+ {
+  "v5": "Scriptorium",
+  "first": "Scribe's Room",
+  "second": "Scriptorium",
+  "what": "Scribes make parchment, ink, books and tomes.",
+  "where": "any",
+  "tiers": [
+   "Scribe's Room",
+   "Skilled Scribe's Room",
+   "Master Scribe's Room",
+   "Scriptorium",
+   "Royal Scriptorium",
+   "Magic Scriptorium"
+  ],
+  "switches": {
+   "Candlelight": "Desk Candles",
+   "Book Clasps": "Book Clasps",
+   "Jeweled Covers": "Jeweled Book Covers"
+  }
+ },
+ {
+  "v5": "Atelier",
+  "first": "Studio",
+  "second": "Atelier",
+  "what": "Artists make games, rugs, pottery, paintings, figurines and jewelry.",
+  "where": "any",
+  "tiers": [
+   "Studio",
+   "Bright Studio",
+   "Artists' Studio",
+   "Atelier",
+   "Royal Atelier",
+   "Enchanted Atelier"
+  ],
+  "switches": {
+   "Egg Tempera": "Egg Paint",
+   "Pigments": "Paint Powders",
+   "Lapis Blue": "Lapis Blue Paint"
+  }
+ },
+ {
+  "v5": "Mess Hall",
+  "first": "Mess Hall",
+  "second": "Dining Hall",
+  "what": "Mercs eat here, served by a Server.",
+  "where": "any",
+  "tiers": [
+   "Mess Hall",
+   "Hearty Mess Hall",
+   "Great Mess Hall",
+   "Dining Hall",
+   "Royal Dining Hall",
+   "Legendary Dining Hall"
+  ],
+  "switches": {
+   "Fruit": "Fruit Basket",
+   "Cooked Meals": "Cooked Meals",
+   "Grilled Meat": "Meat Grill",
+   "Fresh Bread": "Fresh Bread",
+   "Jerky Strips": "Jerky Strips",
+   "Pickle Jars": "Pickle Jars",
+   "Cheesecakes": "Dessert Table",
+   "Feast Nights": "Feast Table",
+   "Herb Roast": "Herb Roast"
+  }
+ },
+ {
+  "v5": "Tavern",
+  "first": "Taproom",
+  "second": "Tavern",
+  "what": "Mercs drink here, served by a Barkeep.",
+  "where": "any",
+  "tiers": [
+   "Taproom",
+   "Cozy Taproom",
+   "Minstrels' Taproom",
+   "Tavern",
+   "Royal Tavern",
+   "Legendary Tavern"
+  ],
+  "switches": {
+   "Fresh Milk": "Fresh Milk",
+   "Pressed Juice": "Pressed Juice",
+   "Grog": "Grog Keg",
+   "House Ale": "Ale Keg",
+   "Red Wine": "Wine Rack",
+   "Honey Mead": "Mead Jugs",
+   "Sweet Liqueur": "Liqueur Shelf",
+   "Mulled Wine": "Mulled Wine Pot",
+   "Iced Drinks": "Ice Bucket"
+  }
+ },
+ {
+  "v5": "Bathhouse",
+  "first": "Wash House",
+  "second": "Bathhouse",
+  "what": "Mercs wash here, helped by an Attendant.",
+  "where": "any",
+  "tiers": [
+   "Wash House",
+   "Warm Wash House",
+   "Tiled Wash House",
+   "Bathhouse",
+   "Royal Bathhouse",
+   "Enchanted Bathhouse"
+  ],
+  "switches": {
+   "Salt scrub": "Salt Scrub",
+   "Privy Paper": "Privy Paper",
+   "Lye Wash": "Lye Wash",
+   "Soap Bars": "Soap Bars",
+   "Incense Steam": "Bath Incense",
+   "Wool Towels": "Wool Towels",
+   "Perfume": "Bath Perfume",
+   "Lotions": "Lotions",
+   "Ember Steam Room": "Steam Room"
+  }
+ },
+ {
+  "v5": "Laundry",
+  "first": "Laundry",
+  "second": "Wardrobe",
+  "what": "What mercs wear: a Launderer washes it, mends it and hands it out.",
+  "where": "any",
+  "tiers": [
+   "Laundry",
+   "Tidy Laundry",
+   "Fine Laundry",
+   "Wardrobe",
+   "Royal Wardrobe",
+   "Enchanted Wardrobe"
+  ],
+  "switches": {
+   "Hats": "Hat Basket",
+   "Work Clothes": "Work Clothes",
+   "Sturdy Boots": "Sturdy Boots",
+   "Travel Cloaks": "Travel Cloaks",
+   "Wool-lined Gloves": "Wool-Lined Gloves",
+   "Belts and Buckles": "Belts and Buckles",
+   "Fine Clothes": "Fine Clothes",
+   "Fine Boots": "Fine Boots",
+   "Jewelry": "Jewelry Case"
+  }
+ },
+ {
+  "v5": "Infirmary",
+  "first": "Infirmary",
+  "second": "Hospital",
+  "what": "Wounds are treated here by a Doctor.",
+  "where": "any",
+  "tiers": [
+   "Infirmary",
+   "Clean Infirmary",
+   "Surgeons' Infirmary",
+   "Hospital",
+   "Royal Hospital",
+   "Miracle Hospital"
+  ],
+  "switches": {
+   "Clean Bandages": "Clean Bandages",
+   "Patient Beds": "Patient Beds",
+   "Healing Salve": "Salve Pots",
+   "Candles": "Bedside Candles",
+   "Potions": "Potion Shelf",
+   "Wound Wash": "Wound Wash",
+   "Holy Water": "Holy Water Basin",
+   "Medicines": "Medicine Cabinet",
+   "Blessed Rites": "Healing Lamp",
+   "Elixir": "Elixir Case"
+  }
+ },
+ {
+  "v5": "Common Room",
+  "first": "Common Room",
+  "second": "Lounge",
+  "what": "Mercs play, smoke and listen to music after work.",
+  "where": "any",
+  "tiers": [
+   "Common Room",
+   "Cozy Common Room",
+   "Lively Common Room",
+   "Lounge",
+   "Royal Lounge",
+   "Magic Lounge"
+  ],
+  "switches": {
+   "Dice and Cards": "Dice and Cards",
+   "Sketch Corner": "Sketch Corner",
+   "Pipe Nights": "Pipe Rack",
+   "Resin Pipes": "Resin Burner",
+   "Reading Nights": "Storybooks",
+   "Painted Figures": "Painted Figures",
+   "Opium Den": "Opium Pipes",
+   "Gallery Wall": "Fine Paintings",
+   "Magic Shows": "Magician's Table"
+  }
+ },
+ {
+  "v5": "Dormitory",
+  "first": "Dormitory",
+  "second": "Quarters",
+  "what": "Mercs sleep and rest here. A Maid keeps it tidy.",
+  "where": "any",
+  "tiers": [
+   "Dormitory",
+   "Warm Dormitory",
+   "Officers' Dormitory",
+   "Knights' Quarters",
+   "Royal Quarters",
+   "Legendary Quarters"
+  ],
+  "switches": {
+   "Plank bunks": "Plank Bunks",
+   "Chairs and Cots": "Bedside Chairs",
+   "Cushions": "Cushions",
+   "Velvet Drapes": "Velvet Bedcovers",
+   "Upholstered Suites": "Soft Armchairs",
+   "Armour stands": "Armor Stands"
+  }
+ },
+ {
+  "v5": "Prison",
+  "first": "Prison",
+  "second": "Dungeon",
+  "what": "Thralls sleep here, and captives are kept until you decide.",
+  "where": "any",
+  "tiers": [
+   "Prison",
+   "Stone Prison",
+   "Iron Prison",
+   "Dungeon",
+   "Royal Dungeon",
+   "Inescapable Dungeon"
+  ],
+  "switches": {}
+ },
+ {
+  "v5": "Torture Chamber",
+  "first": "Torture Room",
+  "second": "Torture Chamber",
+  "what": "Torturers keep the thralls in line, by fear.",
+  "where": "any",
+  "tiers": [
+   "Torture Room",
+   "Stone Torture Room",
+   "Inquisitor's Torture Room",
+   "Torture Chamber",
+   "Royal Torture Chamber",
+   "Nightmare Torture Chamber"
+  ],
+  "switches": {
+   "Whips": "Whip Rack",
+   "Acid Drip": "Acid Drip",
+   "Iron Locks": "Iron Locks",
+   "Shock": "Shock Coil"
+  }
+ },
+ {
+  "v5": "Pillory Hall",
+  "first": "Whipping Yard",
+  "second": "Pillory Square",
+  "what": "Punishers keep the thralls in line, in front of everyone.",
+  "where": "open",
+  "tiers": [
+   "Whipping Yard",
+   "Stone Whipping Yard",
+   "Dreaded Whipping Yard",
+   "Pillory Square",
+   "Royal Pillory Square",
+   "Legendary Pillory Square"
+  ],
+  "switches": {
+   "Bone Clubs": "Bone Clubs",
+   "Branding Irons": "Branding Irons",
+   "Leg Irons": "Leg Irons",
+   "Hardwood Pillories": "Hardwood Pillory"
+  }
+ },
+ {
+  "v5": "Watchtower",
+  "first": "Guard Post",
+  "second": "Battlements",
+  "what": "Overseers with bows keep watch over the thralls.",
+  "where": "open",
+  "tiers": [
+   "Guard Post",
+   "Stone Guard Post",
+   "Castle Guard Post",
+   "Battlements",
+   "Royal Battlements",
+   "All-Seeing Battlements"
+  ],
+  "switches": {
+   "Brick Battlements": "Brick Wall",
+   "Signal Fires": "Signal Fire",
+   "Night Patrols": "Patrol Lanterns",
+   "Silk Bowstrings": "Silk Bowstrings"
+  }
+ },
+ {
+  "v5": "Thrall Mess",
+  "first": "Thrall Mess",
+  "second": "Thrall Dining Hall",
+  "what": "Thralls eat here.",
+  "where": "any",
+  "tiers": [
+   "Thrall Mess",
+   "Warm Thrall Mess",
+   "Clean Thrall Mess",
+   "Thrall Dining Hall",
+   "Royal Thrall Dining Hall",
+   "Magic Thrall Dining Hall"
+  ],
+  "switches": {
+   "Gruel Pot": "Gruel Pot",
+   "Rough Grog": "Thin Grog Barrel",
+   "Skimmed Milk": "Skimmed Milk",
+   "Salt Fish": "Salt Fish",
+   "Black Bread": "Black Bread",
+   "Meat Scraps": "Meat Scraps",
+   "Cheese Rinds": "Cheese Rinds",
+   "Small Beer": "Weak Beer Keg",
+   "Roast Reward": "Reward Roast",
+   "Hot Meals": "Thrall Suppers",
+   "Watered Wine": "Watered Wine",
+   "Pickled Rations": "Pickled Rations"
+  }
+ },
+ {
+  "v5": "Discipline Yard",
+  "first": "Discipline Yard",
+  "second": "Punishment Grounds",
+  "what": "Hard labor and punishment for thralls.",
+  "where": "open",
+  "tiers": [
+   "Discipline Yard",
+   "Strict Discipline Yard",
+   "Harsh Discipline Yard",
+   "Punishment Grounds",
+   "Royal Punishment Grounds",
+   "Nightmare Punishment Grounds"
+  ],
+  "switches": {
+   "Rope Binds": "Binding Ropes",
+   "Breaking Stone": "Rock Pile",
+   "Scrubbing the Yard": "Scrubbing Buckets",
+   "Ink marks": "Tattoo Table",
+   "Chains": "Ball and Chain",
+   "Acid Burns": "Acid Jars",
+   "Hanging Cages": "Hanging Cages",
+   "Cudgels": "Wooden Clubs",
+   "Steel Irons": "Steel Cuffs",
+   "The Pit Beasts": "Chained Beast",
+   "Dark Rites": "Dark Altar",
+   "Branding Irons": "Magic Branding Iron"
+  }
+ },
+ {
+  "v5": "Captive Yard",
+  "first": "Captive Yard",
+  "second": "Captive Grounds",
+  "what": "Rest and care for thralls: herbs, cots, rugs, salve.",
+  "where": "open",
+  "tiers": [
+   "Captive Yard",
+   "Quiet Captive Yard",
+   "Comfortable Captive Yard",
+   "Captive Grounds",
+   "Royal Captive Grounds",
+   "Enchanted Captive Grounds"
+  ],
+  "switches": {
+   "Candles": "Yard Candles",
+   "Cots": "Cots",
+   "Sleeping rugs": "Sleeping Rugs",
+   "Salve Pots": "Bruise Cream",
+   "Straw Cushions": "Straw Cushions",
+   "Tonics": "Tonic Bottles",
+   "Chamber Pots": "Chamber Pots",
+   "Soap": "Washing Trough",
+   "Medicine Chest": "Thrall Medicines",
+   "Cooling compresses": "Cooling Cloths",
+   "Cloaks": "Warm Cloaks",
+   "Work Gloves": "Work Gloves"
+  }
+ },
+ {
+  "v5": "Captive Market",
+  "first": "Captive Market",
+  "second": "Auction House",
+  "what": "Traffickers bring captives in, and you can sell yours.",
+  "where": "any",
+  "tiers": [
+   "Captive Market",
+   "Busy Captive Market",
+   "Thriving Captive Market",
+   "Auction House",
+   "Royal Auction House",
+   "Legendary Auction House"
+  ],
+  "switches": {
+   "Order Book": "Captive Order Book",
+   "Catch List": "Catch List",
+   "Keen Spotters": "Captive Sketches",
+   "Master Hunters": "Traffickers' Map"
+  }
+ },
+ {
+  "v5": "Broker's Hall",
+  "first": "Obedience Classroom",
+  "second": "Obedience School",
+  "what": "Handlers, mercs with Intimidation, teach captives to obey here. A trained captive sells for gold.",
+  "where": "any",
+  "tiers": [
+   "Obedience Classroom",
+   "Strict Obedience Classroom",
+   "Harsh Obedience Classroom",
+   "Obedience School",
+   "Royal Obedience School",
+   "Legendary Obedience School"
+  ],
+  "switches": {
+   "Shackles": "Desk Shackles",
+   "Punishment Cages": "Detention Cages",
+   "Opium Haze": "Opium Burner"
+  }
+ },
+ {
+  "v5": "War Room",
+  "first": "Map Room",
+  "second": "War Room",
+  "what": "Quests are planned here, and the squad waits here before it leaves.",
+  "where": "any",
+  "tiers": [
+   "Map Room",
+   "Captain's Map Room",
+   "Commander's Map Room",
+   "War Room",
+   "Royal War Room",
+   "Conqueror's War Room"
+  ],
+  "switches": {
+   "Medium Quests": "Region Map",
+   "Scout Reports": "Scout Reports",
+   "Hard Quests": "Danger Map",
+   "Informants": "Informants' Letters",
+   "Standing Orders": "Captain's Orders",
+   "Nightmare Quests": "Nightmare Map",
+   "Spymaster": "Spymaster's Desk"
+  }
+ },
+ {
+  "v5": "Training Ground",
+  "first": "Training Hall",
+  "second": "War Academy",
+  "what": "Trainers teach your mercs here.",
+  "where": "any",
+  "tiers": [
+   "Training Hall",
+   "Soldiers' Training Hall",
+   "Masters' Training Hall",
+   "War Academy",
+   "Royal War Academy",
+   "Legendary War Academy"
+  ],
+  "switches": {
+   "Sparring": "Sparring Ring",
+   "Manuals": "Fighting Manuals",
+   "Armoured Drill": "Practice Armor"
+  }
+ },
+ {
+  "v5": "Training Pit",
+  "first": "Thrall Exercise Yard",
+  "second": "Training Pit",
+  "what": "Trainers teach thralls here, and turn captives into thralls or mercs.",
+  "where": "any",
+  "tiers": [
+   "Thrall Exercise Yard",
+   "Walled Thrall Exercise Yard",
+   "Harsh Thrall Exercise Yard",
+   "Training Pit",
+   "Royal Training Pit",
+   "Legendary Training Pit"
+  ],
+  "switches": {
+   "Leashes": "Leashes",
+   "Weapons Drill": "Chained Weapons",
+   "Masterwork Drill": "Masterwork Weapons"
+  }
+ },
+ {
+  "v5": "Market",
+  "first": "Market",
+  "second": "Bazaar",
+  "what": "Buy goods here from traveling traders.",
+  "where": "any",
+  "tiers": [
+   "Market",
+   "Busy Market",
+   "Merchants' Market",
+   "Bazaar",
+   "Royal Bazaar",
+   "Magic Bazaar"
+  ],
+  "switches": {
+   "Winter Stall": "Winter Stall"
+  }
+ },
+ {
+  "v5": "Contracts Office",
+  "first": "Contracts Office",
+  "second": "Trading House",
+  "what": "Clients order supplies or trained captives here, or hire your mercs for a while.",
+  "where": "any",
+  "tiers": [
+   "Contracts Office",
+   "Busy Contracts Office",
+   "Well-Run Contracts Office",
+   "Trading House",
+   "Royal Trading House",
+   "Legendary Trading House"
+  ],
+  "switches": {
+   "Second Offer": "Second Notice Board",
+   "Buyer Ledgers": "Captive Buyers' Board"
+  }
+ },
+ {
+  "v5": "Warehouse",
+  "first": "Warehouse",
+  "second": "Treasury",
+  "what": "Goods and gold are kept here, safe from wasting away.",
+  "where": "any",
+  "tiers": [
+   "Warehouse",
+   "Sturdy Warehouse",
+   "Guarded Warehouse",
+   "Treasury",
+   "Royal Treasury",
+   "Dragon's Treasury"
+  ],
+  "switches": {
+   "Combinator": "Relic Combining Bench",
+   "Guild Vaults": "Hundred-Lock Vault"
+  }
+ },
+ {
+  "v5": "Embassy",
+  "first": "Envoy's Office",
+  "second": "Embassy",
+  "what": "Envoys win the favor of the factions here.",
+  "where": "any",
+  "tiers": [
+   "Envoy's Office",
+   "Fine Envoy's Office",
+   "High Envoy's Office",
+   "Embassy",
+   "Royal Embassy",
+   "Legendary Embassy"
+  ],
+  "switches": {
+   "Sealed Letters": "Sealed Letters",
+   "Diplomatic Wine": "Guest Wine",
+   "Gifts of State": "Gifts of State"
+  }
+ },
+ {
+  "v5": "Arsenal",
+  "first": "Supply Room",
+  "second": "Arsenal",
+  "what": "Rope, maps, potions and bombs to pack for a quest.",
+  "where": "any",
+  "tiers": [
+   "Supply Room",
+   "Well-Stocked Supply Room",
+   "Adventurers' Supply Room",
+   "Arsenal",
+   "Royal Arsenal",
+   "Legendary Arsenal"
+  ],
+  "switches": {
+   "Climbing rope": "Climbing Ropes",
+   "Padded jack": "Padded Jackets",
+   "Map": "Map Shelf",
+   "Healing draught": "Healing Draughts",
+   "Smelling salts": "Smelling Salts",
+   "Bombs": "Bomb Bins",
+   "Scrolls": "Scroll Rack",
+   "Coatings": "Weapon Coating Jars",
+   "Blessings": "Blessing Bowl",
+   "Turn undead scroll": "Turn Undead Scrolls",
+   "Coating: Melting": "Acid Weapon Coating",
+   "Chilling elixir": "Chilling Elixirs",
+   "Blinding smoke": "Smoke Bombs"
+  }
+ },
+ {
+  "v5": "Inn",
+  "first": "Hostel",
+  "second": "Inn",
+  "what": "Recruiters find new mercs here and sign them.",
+  "where": "any",
+  "tiers": [
+   "Hostel",
+   "Cozy Hostel",
+   "Mercenary Hostel",
+   "Inn",
+   "Royal Inn",
+   "Legendary Inn"
+  ],
+  "switches": {
+   "Wanted Notice": "Mercs Wanted Sign",
+   "Kin Notice": "Races Wanted Notice",
+   "Sharp-Eyed Notice": "Sketched Notice",
+   "Exact Description": "Painted Notice"
+  }
+ },
+ {
+  "v5": "Reliquary",
+  "first": "Relic Room",
+  "second": "Reliquary",
+  "what": "Opens the relics your people hold, and makes every relic stronger.",
+  "where": "any",
+  "tiers": [
+   "Relic Room",
+   "Sealed Relic Room",
+   "Guarded Relic Room",
+   "Reliquary",
+   "Royal Reliquary",
+   "Divine Reliquary"
+  ],
+  "switches": {}
+ }
+]

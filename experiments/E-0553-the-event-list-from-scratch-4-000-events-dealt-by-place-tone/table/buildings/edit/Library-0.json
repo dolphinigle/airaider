@@ -1,0 +1,100 @@
+{
+"n": 50,
+"done": 50,
+"ids": [
+"e0467-1",
+"e0467-2",
+"e0467-3",
+"e0467-4",
+"e0849-1",
+"e0849-2",
+"e0849-3",
+"e0849-4",
+"e1222-1",
+"e1222-2",
+"e1222-3",
+"e1222-4",
+"e1343-1",
+"e1343-2",
+"e1343-3",
+"e1343-4",
+"e2396-1",
+"e2396-2",
+"e2396-3",
+"e2396-4",
+"e2414-1",
+"e2414-2",
+"e2414-3",
+"e2414-4",
+"e2840-1",
+"e2840-2",
+"e2840-3",
+"e2840-4",
+"e3191-1",
+"e3191-2",
+"e3191-3",
+"e3191-4",
+"e4044-1",
+"e4044-2",
+"e4044-3",
+"e4044-4",
+"e4045-1",
+"e4045-2",
+"e4045-3",
+"e4045-4",
+"e4250-1",
+"e4250-2",
+"e4250-3",
+"e4250-4",
+"e4776-1",
+"e4776-2",
+"e4776-3",
+"e4776-4",
+"e4787-1",
+"e4787-2"
+],
+"changed": [
+{
+"id": "e2414-1",
+"title": "Every Stroke Was Right",
+"text": "A copied spell only works if every stroke is right. Three men each copied one from our Forbidden Books, and bet on whose would work. All of them did, and we have new magic scrolls.",
+"why": "Arcane Archive is now Forbidden Books"
+},
+{
+"id": "e2414-2",
+"title": "Two Halves of a Spell",
+"text": "Two of our Forbidden Books lay open side by side, and a merc saw that each held half of the same spell. She put the halves together and copied them out. That gave us some new magic scrolls.",
+"why": "Arcane Archive is now Forbidden Books"
+},
+{
+"id": "e2414-3",
+"title": "Written by Moonlight",
+"text": "One of our Forbidden Books can only be read by moonlight. The sky was clear last night, so the mercs stayed up and copied until dawn. They came to breakfast yawning, with a few new magic scrolls.",
+"why": "Arcane Archive is now Forbidden Books"
+},
+{
+"id": "e2414-4",
+"title": "A Mage Came to Read",
+"text": "A travelling mage had heard of our Forbidden Books and asked to look something up in them. The mercs let him read all afternoon. He thanked them with a few magic scrolls that he wrote himself.",
+"why": "Arcane Archive is now Forbidden Books"
+},
+{
+"id": "e4045-4",
+"title": "The Paper Was Not Blank",
+"text": "A pedlar sold us a stack of old blank paper for our {reading room}. {A}, our librarian, held a sheet close to her candle, and writing appeared on it. All of them are magic scrolls, and they are ours.",
+"why": "A pedlar sells to people, not to a room"
+},
+{
+"id": "e4776-2",
+"title": "Riddles with a Dragon",
+"text": "A dragon landed at our fort and challenged {A}, our librarian, to a night of riddles. She had read every book in our {reading room}, and she won. The dragon paid with half its hoard of tomes.",
+"why": "A dragon cannot land at a room inside the fort"
+},
+{
+"id": "e4776-4",
+"title": "The Buried Library",
+"text": "{A}, our librarian, noticed that the notes in our oldest books fit together into a map. We followed it and dug up a library buried for a thousand years, with all its tomes.",
+"why": "The title means the ancient library, not our building"
+}
+]
+}

@@ -91,4 +91,6 @@ def main():
     n = collections.Counter(c['title'].lower() for c in cards); print(sum(v - 1 for v in n.values()), 'titles used twice'); n = collections.Counter(c['text'] for c in cards); print(sum(v - 1 for v in n.values()), 'texts twice'); print('stars', sorted(collections.Counter(e['star'] for e in four).items()), 'sides', collections.Counter(e['side'] for e in four))
     print(len(bad), 'to look at', collections.Counter(b[0] for b in bad)); open('raw/final-look.txt', 'w').write('\n'.join(map(str, bad)))
 if __name__ == '__main__':
-    main(); import rewrite_apply; rewrite_apply.main()
+    main(); import rewrite_apply; rewrite_apply.main(); import subprocess, sys
+    for f in ('embassy_cut.py', 'need_thralls.py'): subprocess.run([sys.executable, f], check=True, stdout=subprocess.DEVNULL)  # done by hand until 2026-12-25; left out, a new run lost them
+    import buildings, shutil; os.makedirs('raw/before-buildings', exist_ok=True); [shutil.copy(f'{OUT}{n}.jsonl', 'raw/before-buildings/') for n in ('four', 'one', 'fame')]; buildings.main()  # the buildings' v6 names (E-0666)

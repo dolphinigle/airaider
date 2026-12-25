@@ -1,0 +1,118 @@
+{
+"n": 50,
+"done": 50,
+"ids": [
+"e0284-1",
+"e0284-2",
+"e0284-3",
+"e0284-4",
+"e0798-1",
+"e0798-2",
+"e0798-3",
+"e0798-4",
+"e0853-1",
+"e0853-3",
+"e0853-4",
+"e1307-1",
+"e1307-2",
+"e1307-3",
+"e1307-4",
+"e1960-1",
+"e1960-2",
+"e1960-3",
+"e1960-4",
+"e2522-1",
+"e2522-2",
+"e2522-3",
+"e2522-4",
+"e2630-1",
+"e2630-2",
+"e2630-3",
+"e2630-4",
+"e2834-1",
+"e2834-2",
+"e2834-3",
+"e2834-4",
+"e2906-1",
+"e2906-2",
+"e2906-3",
+"e2906-4",
+"e3124-1",
+"e3124-2",
+"e3124-3",
+"e3124-4",
+"e3214-1",
+"e3214-2",
+"e3214-3",
+"e3214-4",
+"e3837-1",
+"e3837-2",
+"e3837-3",
+"e3837-4",
+"e4184-1",
+"e4184-2",
+"e4184-3"
+],
+"changed": [
+{
+"id": "e0284-3",
+"title": "The Floating Oak",
+"text": "A huge oak trunk came floating down the river past our {dock}. {A}, our shipwright, jumped into the water, swam out with a rope and tied it up. It gave us a good pile of hardwood.",
+"why": "River underground, so it floats down the river, no high tide"
+},
+{
+"id": "e0798-2",
+"title": "Gone down the River",
+"text": "Our shipwright {A} left a stack of new planks at the edge of the {dock} overnight. The river rose higher than she expected and carried them away.",
+"why": "The building is on a river, not at the open sea"
+},
+{
+"id": "e0853-1",
+"title": "Lunch with the Ducks",
+"text": "At noon the men put down their crates and shared a loaf of bread on the pier of our {dock}. The ducks swam up in a row in front of them and waited. Every one of them got a crust.",
+"why": "Gulls do not fit an underground river; ducks swim in"
+},
+{
+"id": "e0853-4",
+"title": "A Seal on the Pier",
+"text": "A fat seal fell asleep right in the middle of our {dock}'s pier. The mercs carried their crates around it on tiptoe all afternoon, smiling every time they passed.",
+"why": "No sun below the ground"
+},
+{
+"id": "e1307-3",
+"title": "One More Boat",
+"text": "An old wreck had been lying on the river bank near our {dock} for years. Our shipwright {A} saw that most of its wood was still good, and he rebuilt it. The {dock} has one more boat at work.",
+"why": "An underground river has a bank, not a beach"
+},
+{
+"id": "e2834-1",
+"title": "No Tea Left on Board",
+"text": "Our tea ship met a sugar ship out at sea. Its crew had run out of tea days ago and missed it badly. They gladly swapped some of their sugar for ours.",
+"why": "Old upgrade name: tea clippers is now Tea Ship"
+},
+{
+"id": "e2834-2",
+"title": "First Into the {dock}",
+"text": "A sugar merchant bet that his ship was faster than our tea ship, and they raced each other back to our {dock}. Ours won by the length of a boat. He paid up in sugar.",
+"why": "Old upgrade name: tea clipper is now Tea Ship"
+},
+{
+"id": "e2834-3",
+"title": "We Threw Them a Rope",
+"text": "Our tea ship had just left the {dock} when it passed a sugar boat stuck on a sandbank. The crew threw over a rope and pulled it free. The boatman thanked them with some of his sugar.",
+"why": "Old upgrade name: tea clipper is now Tea Ship"
+},
+{
+"id": "e2834-4",
+"title": "Room for the Way Home",
+"text": "Our tea ship sold all its tea across the sea, and its hold was empty for the way home. Sugar is cheap over there, so the crew filled it up. Now we have plenty of sugar.",
+"why": "Old upgrade name: clipper is now Tea Ship"
+},
+{
+"id": "e3214-2",
+"title": "A Whale in the River Mouth",
+"text": "A great whale has settled down to sleep in the mouth of our river. No captain dares to sail past it, so our dock workers sit and wait, and the {dock} earns little.",
+"why": "We lie on an underground river, so the whale blocks its mouth"
+}
+]
+}

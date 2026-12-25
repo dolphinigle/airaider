@@ -1,0 +1,100 @@
+{
+"n": 50,
+"done": 50,
+"ids": [
+"e0643-1",
+"e0643-2",
+"e0643-3",
+"e0643-4",
+"e0794-1",
+"e0794-2",
+"e0794-3",
+"e0794-4",
+"e1138-1",
+"e1138-2",
+"e1138-3",
+"e1138-4",
+"e1461-1",
+"e1461-2",
+"e1461-3",
+"e1461-4",
+"e1484-1",
+"e1484-2",
+"e1484-3",
+"e1484-4",
+"e1613-1",
+"e1613-2",
+"e1613-3",
+"e1613-4",
+"e1644-1",
+"e1644-2",
+"e1644-3",
+"e1644-4",
+"e2108-1",
+"e2108-2",
+"e2108-3",
+"e2108-4",
+"e2320-1",
+"e2320-2",
+"e2320-3",
+"e2320-4",
+"e2668-1",
+"e2668-2",
+"e2668-3",
+"e2668-4",
+"e3131-1",
+"e3131-2",
+"e3131-3",
+"e3131-4",
+"e3587-1",
+"e3587-2",
+"e3587-3",
+"e3587-4",
+"e3823-1",
+"e3823-2"
+],
+"changed": [
+{
+"id": "e1613-1",
+"title": "Rain on the Roof",
+"text": "It poured all day, and nobody wanted to go outside. The weavers at our {sewing room} stayed at the silk loom until midnight instead, and finished a few more fine clothes than planned.",
+"why": "Clumsy double possessive; a room inside the fort has no own roof"
+},
+{
+"id": "e1644-1",
+"title": "Too Much Soap",
+"text": "Somebody at our {sewing room} put far too much soap into the soap tub. Foam filled the whole room, and cleaning it up took all day. Less got sewn this week.",
+"why": "Scouring is the old upgrade name; now the soap tub"
+},
+{
+"id": "e1644-2",
+"title": "The Cloth Shrank",
+"text": "The water in the soap tub was much too hot, and every piece of cloth shrank. The workers at our {sewing room} spent days stretching it again, and finished fewer clothes this week.",
+"why": "Scouring is the old upgrade name; now the soap tub"
+},
+{
+"id": "e1644-3",
+"title": "Slipped on the Soap",
+"text": "The floor of our {sewing room} was soapy from washing the cloth. A worker slipped, grabbed a rack of finished clothes, and pulled it down. Everything had to be washed again, so less got done this week.",
+"why": "Scouring is the old upgrade name; plain words instead"
+},
+{
+"id": "e1644-4",
+"title": "Sore Red Hands",
+"text": "The new soap for washing the cloth was far too strong. By evening, everybody at our {sewing room} had sore red hands and could hardly hold a needle. Less got sewn there this week.",
+"why": "Scouring is the old upgrade name; plain words instead"
+},
+{
+"id": "e2320-3",
+"title": "Between the Long Cloths",
+"text": "Long strips of fresh cloth from our {sewing room} hang in the yard, red and blue and yellow. The mercs walk home between them in the evening sun, with one hand out to feel the cloth.",
+"why": "A room inside the fort has no yard behind it"
+},
+{
+"id": "e3823-2",
+"title": "A Knock at the {sewing room}",
+"text": "There was a knock at our {sewing room}, and {A} put down her hot iron to open the door. She stayed to chat, and the iron burned through a whole stack of linen. None of it can be used now.",
+"why": "The title's extra 's breaks with both names"
+}
+]
+}

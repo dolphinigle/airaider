@@ -1,0 +1,100 @@
+{
+"n": 50,
+"done": 50,
+"ids": [
+"e0146-1",
+"e0146-2",
+"e0146-3",
+"e0146-4",
+"e0914-1",
+"e0914-2",
+"e0914-3",
+"e0914-4",
+"e1449-1",
+"e1449-2",
+"e1449-3",
+"e1449-4",
+"e2089-1",
+"e2089-2",
+"e2089-3",
+"e2089-4",
+"e2196-1",
+"e2196-2",
+"e2196-3",
+"e2196-4",
+"e2389-1",
+"e2389-2",
+"e2389-3",
+"e2389-4",
+"e2890-1",
+"e2890-2",
+"e2890-3",
+"e2890-4",
+"e2899-1",
+"e2899-2",
+"e2899-3",
+"e2899-4",
+"e3297-1",
+"e3297-2",
+"e3297-3",
+"e3297-4",
+"e4016-1",
+"e4016-2",
+"e4016-3",
+"e4016-4",
+"e4337-1",
+"e4337-2",
+"e4337-3",
+"e4337-4",
+"e4613-1",
+"e4613-2",
+"e4613-3",
+"e4613-4",
+"e4845-2",
+"e4845-3"
+],
+"changed": [
+{
+"id": "e0146-4",
+"title": "No Wind at Sunrise",
+"text": "At sunrise there was nobody else at our {archery range}, and no wind at all. {A}, the marksman there, shot arrow after arrow in perfect peace. She went in to breakfast happy.",
+"why": "\"Archery Range were empty\" broke the grammar"
+},
+{
+"id": "e2089-1",
+"title": "Shelter in the Mead Tent",
+"text": "A sudden shower hit our {archery range} in the middle of a match. The whole crowd ran into the mead tent and kept buying cups until it stopped. We earned a little gold.",
+"why": "The upgrade is now one Mead Tent"
+},
+{
+"id": "e2089-3",
+"title": "A Wedding Dance Stops By",
+"text": "A wedding party was passing our {archery range} and saw that the mead tent was open. They held their dance right there and drank until dark, and we made a little gold.",
+"why": "The upgrade is now one Mead Tent"
+},
+{
+"id": "e2089-4",
+"title": "The Brewer Admits It",
+"text": "A brewer came to the mead tent at our {archery range}, sure that his own mead was better. After three cups he admitted that ours was, and paid us gold for a few jugs.",
+"why": "The upgrade is now one Mead Tent"
+},
+{
+"id": "e2389-1",
+"title": "After the Last Match",
+"text": "The last match is over at our {archery range}. The archers sit on the fence with their bows beside them and watch the coloured flags move in the wind. Nobody is in a hurry to leave.",
+"why": "No jousting here; now a shooting match with archers"
+},
+{
+"id": "e4845-2",
+"title": "Who Is the Masked Archer?",
+"text": "A masked archer beat everybody on the first day at our {archery range}, and would not give a name. People came back all week to find out who it was, and we sold far more seats.",
+"why": "Marksmen compete here, not riders"
+},
+{
+"id": "e4845-3",
+"title": "The Champion Got Bored",
+"text": "A famous champion archer had to wait here for fresh horses. To pass the time, he shot against our mercs at the {archery range}. Word spread fast, people hurried in to watch, and we earned well.",
+"why": "The building is for shooting, not sword fights"
+}
+]
+}

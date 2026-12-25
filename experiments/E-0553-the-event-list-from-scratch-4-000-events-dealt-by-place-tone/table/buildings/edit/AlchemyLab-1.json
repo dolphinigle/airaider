@@ -1,0 +1,33 @@
+{
+"n": 13,
+"done": 13,
+"ids": [
+"e3737-3",
+"e3737-4",
+"e4707-1",
+"e4707-2",
+"e4707-3",
+"e4707-4",
+"e4994-1",
+"e4994-2",
+"e4994-3",
+"e4994-4",
+"n0477-1",
+"n0477-2",
+"n0755-1"
+],
+"changed": [
+{
+"id": "e4707-2",
+"title": "Through the Open Window",
+"text": "{A} tested one bomb outside the {alchemy lab}, to be sure the batch was good. A spark flew in through the open window, and a whole shelf of bombs exploded. Luckily, nobody was inside.",
+"why": "It is a room inside the fort, so \"behind\" it is odd"
+},
+{
+"id": "n0477-2",
+"title": "Nobody Opened the Crates",
+"text": "Robbers stopped our wagon on the way to the buyer. The driver told them that the crates came from our {alchemy lab}, and none of them dared to open one. Everything was delivered.",
+"why": "\"an\" breaks before Laboratory; \"our\" works with both names"
+}
+]
+}

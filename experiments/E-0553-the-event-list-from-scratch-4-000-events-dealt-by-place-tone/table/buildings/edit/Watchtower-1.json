@@ -1,0 +1,40 @@
+{
+"n": 14,
+"done": 14,
+"ids": [
+"e4474-4",
+"e4716-1",
+"e4716-2",
+"e4716-3",
+"e4716-4",
+"e5140-1",
+"e5140-2",
+"e5140-3",
+"e5140-4",
+"e5214-1",
+"e5214-2",
+"e5214-3",
+"e5214-4",
+"n0274-1"
+],
+"changed": [
+{
+"id": "e4716-4",
+"title": "Stars above the Snow",
+"text": "A merc could not sleep on a clear winter night, and climbed up to our {guard post}. The guard shared his blanket with her. They sat and looked at the stars above the snow until it got light.",
+"why": "\"climbed our Battlements\" sounds like scaling the wall"
+},
+{
+"id": "e5214-1",
+"title": "The Geese Fly South",
+"text": "At sunset the wild geese flew south, right past the top of our {guard post}. They were so close that the guards could hear their wings. Everybody stopped talking and watched them go.",
+"why": "title said \"the Tower\"; the building is no longer a tower"
+},
+{
+"id": "n0274-1",
+"title": "A Lamp on the {guard post}",
+"text": "The work on our {guard post} is finished, and tonight the overseer's lamp is burning up there. The thralls used to whisper in the yard after dark. Now they look up at the light and keep quiet.",
+"why": "\"Battlements is\" broke grammar; open-air place has no window"
+}
+]
+}

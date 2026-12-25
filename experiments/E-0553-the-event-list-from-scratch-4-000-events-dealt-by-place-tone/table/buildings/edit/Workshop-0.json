@@ -1,0 +1,82 @@
+{
+"n": 50,
+"done": 50,
+"ids": [
+"e0489-1",
+"e0489-2",
+"e0489-3",
+"e0489-4",
+"e0859-1",
+"e0859-2",
+"e0859-3",
+"e0859-4",
+"e1454-1",
+"e1454-2",
+"e1454-3",
+"e1454-4",
+"e1680-1",
+"e1680-2",
+"e1680-3",
+"e1680-4",
+"e1763-1",
+"e1763-2",
+"e1763-3",
+"e1763-4",
+"e2404-1",
+"e2404-2",
+"e2404-3",
+"e2404-4",
+"e2745-1",
+"e2745-2",
+"e2745-3",
+"e2745-4",
+"e2848-1",
+"e2848-2",
+"e2848-3",
+"e2848-4",
+"e2960-1",
+"e2960-2",
+"e2960-3",
+"e2960-4",
+"e3144-1",
+"e3144-2",
+"e3144-3",
+"e3144-4",
+"e3428-1",
+"e3428-2",
+"e3428-3",
+"e3428-4",
+"e3749-1",
+"e3749-2",
+"e3749-3",
+"e3749-4",
+"e3959-1",
+"e3959-2"
+],
+"changed": [
+{
+"id": "e2960-1",
+"title": "The Old Man's New Chisel",
+"text": "The oldest worker in our {woodshop} finally put down his worn old chisel and tried a new iron one. Now he is faster than the young ones, and they hurry to keep up. The {woodshop} makes more this week.",
+"why": "The upgrade is Iron Chisels, not an iron hammer"
+},
+{
+"id": "e2960-2",
+"title": "The Log Nobody Could Split",
+"text": "A big log full of knots had been in the way at our {woodshop} for weeks. Today the workers drove the iron chisels into it, and it split at last. There is room to work again, and more gets made.",
+"why": "The upgrade is Iron Chisels, not iron wedges"
+},
+{
+"id": "e2960-3",
+"title": "The Carving Race",
+"text": "Two workers in our {woodshop} raced each other with the iron chisels, and the others cheered. All the chair legs for the day were carved by noon. The {woodshop} is making more than usual this week.",
+"why": "Chisels carve, they do not saw"
+},
+{
+"id": "e2960-4",
+"title": "A Hook for Every Chisel",
+"text": "The workers put up a hook for every iron chisel on the {woodshop} wall. Nobody has to spend the morning looking for the right one any more. They start earlier, and make more this week.",
+"why": "The upgrade is Iron Chisels, not iron tools and hammers"
+}
+]
+}

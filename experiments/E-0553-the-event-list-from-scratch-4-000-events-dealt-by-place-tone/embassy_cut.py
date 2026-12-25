@@ -9,5 +9,5 @@ for e in L:
     out.append({**e, 'needs': f'our new Embassy opens; the {f} {"send" if f[-1] == "s" else "sends"} the first envoy', 'when': [{'t': 'opens', 'is': 'embassy'}, {'t': 'envoy', 'f': f.lower()}], 'effect': f'+10 favour with the {f}'})
 assert len(cut) in (18, 0) and len(out) + len(cut) == len(L)
 if cut:
-    open('table/cut.jsonl', 'a').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in cut)); open(p, 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in out))
+    open('table/cut.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in cut)); open(p, 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in out))
 print(len(L), '->', len(out))

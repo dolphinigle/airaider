@@ -14,9 +14,14 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 The designer (2026-12-25): "get the event table, and check if the events that are associated with these buildings need to be changed: minor renames, or total concept changes." The buildings: [place-art.md](../../docs/design/place-art.md), E-0648. The events: E-0553 `table/final/`. If nearly all needed new stories, a new writing run would be better than mending.
 
-## START HERE (the plan the designer read on 2026-12-25; D-1103 point 2468)
+## START HERE
 
-Nothing is changed yet. Order: the table first, pictures after.
+**The table is done (2026-12-25); the pictures wait for the designer's word on four samples:** https://claude.ai/artifact/SpR1CFrSnT4xm9LgaUG8QW (`samples.html`; ids e1824-4, e1363-3, e0549-3, e2491-3, already in `airaider-events/redraw/`, $0.17).
+
+- **Done in the table, in E-0553** (its README "The buildings' names in the stories" says how to run it): the names are slots in 2,970 stories; 319 stories got a few new words, 129 level-up stories the new level names, 119 are new. 24 of the new ones are the stories where mercs trained in the Training Pit: only thralls train there. Trigger, star and good or bad side stay; ten Classroom events need captives in training, eight Exercise Yard ones a thrall.
+- **Left, pictures** (`pictures.tsv`, 119 rows): 39 with a new story, 53 of the wrong place, 27 borderline, 8 whose story was kept after all (look first, they may do). Write each one's place in E-0553 `table/art/rooms.json`, then `pictures_rooms.py ID ..` and `redraw_api.py ID ..`; Haiku looks (`redraw_check.sh`); the designer; take-over by hand (E-0553 README). **e1054-4 has an older redraw in the way:** move it to `redraw/tries/` first. The level-up pictures wait for the rooms, the Port's 18 for the designer (may it open onto the sea?).
+
+## The plan as the designer read it (2026-12-25; D-1103 point 2468)
 
 0. **Before touching E-0553's files, ask folder 4's session** (its session made them). Never edit `table/final/` by hand: mend the source tables, then `finalize.py`. Read docs/design/prompts.md ("The core tenet", "What good writing is", "Writing events") and events.md before writing any story.
 1. **Names, 847 events:** each building name in a story, title, general line and trigger becomes a slot with the two names (first at tiers 1 to 3, second from 4). Upgrade names change to E-0648 `upgrades.txt` (64 of the 92 matched switch events have a renamed upgrade; seven did not match by code: e0640, e1913, e2857, e2960, e3244, e4787, e5043). Code swaps, then checks that no old name is left and that each sentence reads right with both names: plurals (Beast Pens, Battlements, Grounds), "a/an", "on our" against "in our", a name used for a person ("our Tailor", "Zoo keeper"), titles in capitals, lower-case leftovers ("the tower", "the lodge").
@@ -25,7 +30,7 @@ Nothing is changed yet. Order: the table first, pictures after.
 4. **Check and save:** a fresh reader over every changed story with both names; `finalize.py`; push.
 5. **Pictures, 107** (`pictures.tsv`: 27 new story, 53 wrong place, 27 borderline; the designer on the borderline ones: "redo the borderlines, its fine"). Five first for the designer, then the rest; about $4.60 at $0.0433 each (E-0553 `redraw_api.py`, 2.6 High). Old pictures stay until the new are accepted. The Port's 18 last: it is drawn underground as designed; the designer was asked whether it may open onto the sea and has not said.
 
-**Waits for the rooms, being written again (pt 2456):** the level-up stories and every picture that shows one room. The rest can go now.
+**Waits for the rooms, being written again (pt 2456):** every picture that shows one room of one level. The level-up stories were done without the rooms: they stand on people, the building's purpose and its named upgrades.
 
 **Not in the plan, told to the designer:** no events exist for growing to levels 2, 5 and 6 (each building has three cards, for levels 3 and 4), and none for captive requests at the Contracts Office (FT-125).
 

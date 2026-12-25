@@ -1,0 +1,106 @@
+{
+"n": 50,
+"done": 50,
+"ids": [
+"e0044-1",
+"e0044-2",
+"e0044-3",
+"e0044-4",
+"e0231-1",
+"e0231-2",
+"e0231-3",
+"e0231-4",
+"e0539-1",
+"e0539-2",
+"e0539-3",
+"e0539-4",
+"e1231-1",
+"e1231-2",
+"e1231-3",
+"e1231-4",
+"e1264-1",
+"e1264-2",
+"e1264-3",
+"e1264-4",
+"e1437-1",
+"e1437-2",
+"e1437-3",
+"e1437-4",
+"e1700-1",
+"e1700-2",
+"e1700-3",
+"e1700-4",
+"e1970-1",
+"e1970-2",
+"e1970-3",
+"e1970-4",
+"e2048-1",
+"e2048-2",
+"e2048-3",
+"e2048-4",
+"e3041-1",
+"e3041-2",
+"e3041-3",
+"e3041-4",
+"e3301-1",
+"e3301-2",
+"e3301-3",
+"e3301-4",
+"e3772-1",
+"e3772-2",
+"e3772-3",
+"e3772-4",
+"e3924-1",
+"e3924-2"
+],
+"changed": [
+{
+"id": "e0044-2",
+"title": "A Better Knot",
+"text": "Animals kept slipping out of our hunters' snares, until the oldest of them showed the others a better knot. Last night nothing got away. This morning, good hides are drying all along the wall of the {hunter's hut}.",
+"why": "\"lodge wall\" is wrong while it is a hut"
+},
+{
+"id": "e0231-2",
+"title": "The Old Woman's Secret",
+"text": "{A}, our hunter, was out hunting when she met an old woman who had lost her way. She walked her home. To thank her, the old woman showed {A} her secret place for mushrooms.",
+"why": "\"the Lodge\" is wrong while it is a hut"
+},
+{
+"id": "e0231-4",
+"title": "Afraid of the Wolf",
+"text": "The villagers wanted to pick mushrooms, but were afraid of a wolf. {A}, our hunter, went along with her bow and kept watch. They gave her half of all they found.",
+"why": "\"our Lodge\" is wrong while it is a hut"
+},
+{
+"id": "e0539-1",
+"title": "The Bear Took the Bag",
+"text": "One of our hunters hung his bag of jerky on a branch and lay down for a nap. A bear came by and took it, so we had to hand out more jerky.",
+"why": "\"the lodge\" is wrong while it is a hut"
+},
+{
+"id": "e1231-3",
+"title": "Somebody Robs the Traps",
+"text": "Every morning {A}, the hunter at our {hunter's hut}, found his traps opened and empty. He lay in wait for the thief night after night, and had no time to hunt. He brought in very little this week.",
+"why": "\"The lodge\" clashes with the name Hunter's Hut"
+},
+{
+"id": "e1970-1",
+"title": "Hides Left in the Rain",
+"text": "{A} hung the hides out to dry behind our {hunter's hut}, and went off hunting. It poured all afternoon, and he was too far away to bring them in. Some of them are ruined.",
+"why": "Title said \"Lodge\" while the building may be a hut"
+},
+{
+"id": "e2048-4",
+"title": "A Day for Mending Traps",
+"text": "Our hunters were stuck at home for a day, so they finally mended all the broken traps in the {hunter's hut}. The next morning nearly every trap had caught something. Our hunters bring in more this week.",
+"why": "\"The Lodge\" clashes with Hunter's Hut; open-fronted, so not \"stuck inside\""
+},
+{
+"id": "e3301-4",
+"title": "Poachers Emptied the Pens",
+"text": "While our hunter {A} was out checking her traps, poachers came to the {hunter's hut}. They emptied half the pens, and all she found when she came home was the tracks of their wagon.",
+"why": "Title said \"Lodge\" while the building may be a hut"
+}
+]
+}

@@ -1,0 +1,124 @@
+{
+"n": 50,
+"done": 50,
+"ids": [
+"e0470-1",
+"e0470-2",
+"e0470-3",
+"e0470-4",
+"e0675-1",
+"e0675-2",
+"e0675-3",
+"e0675-4",
+"e0697-1",
+"e0697-2",
+"e0697-3",
+"e0697-4",
+"e1210-1",
+"e1210-2",
+"e1210-3",
+"e1210-4",
+"e1540-1",
+"e1540-2",
+"e1540-3",
+"e1540-4",
+"e1754-1",
+"e1754-2",
+"e1754-3",
+"e1754-4",
+"e2195-1",
+"e2195-2",
+"e2195-3",
+"e2195-4",
+"e2483-1",
+"e2483-2",
+"e2483-3",
+"e2483-4",
+"e3028-1",
+"e3028-2",
+"e3028-3",
+"e3028-4",
+"e3095-1",
+"e3095-2",
+"e3095-3",
+"e3095-4",
+"e3726-1",
+"e3726-2",
+"e3726-3",
+"e3726-4",
+"e3808-1",
+"e3808-2",
+"e3808-3",
+"e3808-4",
+"e3827-1",
+"e3827-2"
+],
+"changed": [
+{
+"id": "e0675-1",
+"title": "Asleep with a Calf",
+"text": "The biggest, toughest merc we have fell asleep at the {pasture}. A calf lay down too, with its head on his boots. The others came to look, and stayed in the sun all afternoon.",
+"why": "\"in the Ranch\" reads wrong"
+},
+{
+"id": "e0675-3",
+"title": "The Lamb Stood Up",
+"text": "A lamb was born at the {pasture} this morning. A dozen hardened mercs stood around it and held their breath while it tried to get up. When it finally stood, they all cheered.",
+"why": "\"in the Ranch\" reads wrong"
+},
+{
+"id": "e1754-1",
+"title": "Everybody Wants to Touch Them",
+"text": "Word got round that a holy bell blesses the herd at our {pasture}. Villagers came all week to stroke the animals for luck, and they hardly had time to graze. The {pasture} gave less than usual.",
+"why": "Blessed Herd is now Holy Bell; \"in our Ranch\" reads wrong"
+},
+{
+"id": "e1754-2",
+"title": "The Proud Ram",
+"text": "Since our holy bell blessed the herd, the biggest ram thinks he is something special. He chased away everybody who came with the shears, and nobody could get near the sheep. The {pasture} gave less this week.",
+"why": "Blessed Herd is now Holy Bell"
+},
+{
+"id": "e1754-3",
+"title": "Cows That Glow",
+"text": "The holy bell's blessing on our herd was very strong this week, and some of the cows glowed all night. The other animals could not sleep beside so much light. They were tired, and the {pasture} gave less.",
+"why": "Blessed Herd is now Holy Bell"
+},
+{
+"id": "e1754-4",
+"title": "The Neighbours' Cows Moved In",
+"text": "Animals can feel that our holy bell blessed the herd. The neighbours' cows and goats broke into the {pasture} all week to be near it, and ate most of the grass. Our own animals gave less.",
+"why": "Blessed Herd is now Holy Bell"
+},
+{
+"id": "e3095-3",
+"title": "The Cows Are Out",
+"text": "This morning the cows at our {pasture} were let out for the first time since winter. They kicked up their legs and jumped about like calves. The guards on the wall cheered for every jump.",
+"why": "Cows already live at the Ranch, so cannot go out to it"
+},
+{
+"id": "e3808-1",
+"title": "Fed Twice Every Day",
+"text": "Two of our men look after the warm feed for the animals on our {pasture}. Each thought that the other had forgotten it, so the animals were fed twice every day. A lot of gruel went into all that feed.",
+"why": "Mash is now Warm Animal Feed"
+},
+{
+"id": "e3808-2",
+"title": "The Ram and the Buckets",
+"text": "The ram on our {pasture} could not wait for its warm feed, and butted everybody who came with a bucket. Three full ones were spilled before it was tied up. We had to use more gruel to make new feed.",
+"why": "Mash is now Warm Animal Feed"
+},
+{
+"id": "e3808-3",
+"title": "The Pig Opened the Bin",
+"text": "One of the pigs on our {pasture} has learned to open the feed bin. Last night all the others ate too, and by morning it was empty. Refilling it took a lot of gruel.",
+"why": "Mash is now Warm Animal Feed"
+},
+{
+"id": "e3808-4",
+"title": "Left Out in the Sun",
+"text": "Somebody left the warm feed for our {pasture} standing in the sun all day. It turned so sour that not even the goats would touch it. We threw it away, and all the gruel in it was wasted.",
+"why": "Mash is now Warm Animal Feed"
+}
+]
+}

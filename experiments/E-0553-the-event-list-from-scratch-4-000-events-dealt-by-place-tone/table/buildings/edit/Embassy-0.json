@@ -1,0 +1,88 @@
+{
+"n": 50,
+"done": 50,
+"ids": [
+"e0105-1",
+"e0105-2",
+"e0105-3",
+"e0105-4",
+"e0317-1",
+"e0317-2",
+"e0317-3",
+"e0317-4",
+"e0447-1",
+"e0447-2",
+"e0447-3",
+"e0447-4",
+"e0666-1",
+"e0666-2",
+"e0666-3",
+"e0666-4",
+"e0839-1",
+"e0839-2",
+"e0839-3",
+"e0839-4",
+"e0881-1",
+"e0881-2",
+"e0881-3",
+"e0881-4",
+"e0906-1",
+"e0906-2",
+"e0906-3",
+"e0906-4",
+"e1187-1",
+"e1187-2",
+"e1187-3",
+"e1187-4",
+"e1209-1",
+"e1209-2",
+"e1209-3",
+"e1209-4",
+"e1384-1",
+"e1384-2",
+"e1384-3",
+"e1384-4",
+"e1607-1",
+"e1607-2",
+"e1607-3",
+"e1607-4",
+"e2204-1",
+"e2204-2",
+"e2204-3",
+"e2204-4",
+"e2328-1",
+"e2328-2"
+],
+"changed": [
+{
+"id": "e0105-3",
+"title": "A Tent in the Yard",
+"text": "Our new {envoy's office} has opened, and its first envoy, from the Wolfkin Tribes, could not sleep under a roof. We put up a tent in the yard for him instead. He left well rested, and likes us.",
+"why": "it is one room, so it has no guest room"
+},
+{
+"id": "e1187-1",
+"title": "A Day Too Early",
+"text": "The envoy of the Eastern Empire arrived in heavy rain, a day before our new {envoy's office} was to open. Our mercs lent him dry clothes, and finished the room overnight. The Empire thinks better of us for it.",
+"why": "a room inside the fort; no need to wait in the rain"
+},
+{
+"id": "e1209-1",
+"title": "The Seal Was Unbroken",
+"text": "A ruler told us a secret, and was afraid that spies would read our answer. The letter from our {envoy's office} arrived with its seal unbroken. He knows that his secrets are safe with us, and likes us better.",
+"why": "clumsy double possessive with the first name"
+},
+{
+"id": "e1209-3",
+"title": "The Letter Without a Seal",
+"text": "Somebody sent a ruler a letter full of insults and signed it with our name. But it did not have the seal of our {envoy's office}, so he knew it was false. He trusts us even more now.",
+"why": "clumsy double possessive with the first name"
+},
+{
+"id": "e1384-1",
+"title": "The Tree We Left Standing",
+"text": "Our new {envoy's office} is open, and the Elven Woods sent the first envoy. The envoy saw the old tree in our yard, which we had never cut down. The elves were delighted to hear it, and like us better.",
+"why": "a room inside the fort is not built around a tree"
+}
+]
+}

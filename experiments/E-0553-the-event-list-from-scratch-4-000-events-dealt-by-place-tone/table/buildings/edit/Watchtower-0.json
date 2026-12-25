@@ -1,0 +1,166 @@
+{
+"n": 50,
+"done": 50,
+"ids": [
+"e0690-1",
+"e0690-2",
+"e0690-3",
+"e0690-4",
+"e0706-1",
+"e0706-2",
+"e0706-3",
+"e0706-4",
+"e1152-1",
+"e1152-2",
+"e1152-3",
+"e1152-4",
+"e1451-1",
+"e1451-2",
+"e1451-3",
+"e1451-4",
+"e1821-1",
+"e1821-2",
+"e1821-3",
+"e1821-4",
+"e2307-1",
+"e2307-2",
+"e2307-3",
+"e2307-4",
+"e2682-1",
+"e2682-2",
+"e2682-3",
+"e2682-4",
+"e2735-1",
+"e2735-2",
+"e2735-3",
+"e2735-4",
+"e3381-1",
+"e3381-2",
+"e3381-3",
+"e3381-4",
+"e3669-1",
+"e3669-2",
+"e3669-3",
+"e3669-4",
+"e3736-1",
+"e3736-2",
+"e3736-3",
+"e3736-4",
+"e4038-1",
+"e4038-2",
+"e4038-3",
+"e4474-1",
+"e4474-2",
+"e4474-3"
+],
+"changed": [
+{
+"id": "e0706-1",
+"title": "Fog Like a Lake",
+"text": "At dawn, fog lay over the whole land like a lake, and only the treetops showed. The guard at the {guard post} woke the others to see it. They stood there smiling until the sun came through.",
+"why": "\"On the Guard Post\" reads wrong; \"at\" fits both"
+},
+{
+"id": "e0706-2",
+"title": "A Wish for Every Star",
+"text": "The night was clear and full of shooting stars. The women took blankets up to our {guard post} and made a wish for each one, some of them very rude. They came down laughing.",
+"why": "\"Up our Guard Post\" is broken; \"up to\" fits both"
+},
+{
+"id": "e1451-3",
+"title": "Water in the Lamp Oil",
+"text": "The rain barrel and the oil barrel stand side by side at our {guard post}. In the dark {A}, the overseer, emptied his bucket of water into the wrong one, and the lamp oil was spoiled.",
+"why": "Open air; \"in our Battlements\" is wrong"
+},
+{
+"id": "e1821-1",
+"title": "Practice in the Rain",
+"text": "It poured all day, but the bows at our {guard post} have silk strings, and the wet does not hurt them. The guards kept on shooting until supper. They are better archers for it.",
+"why": "\"On our Guard Post\" reads wrong; \"at\" fits both"
+},
+{
+"id": "e1821-2",
+"title": "No Sore Fingers",
+"text": "Rough bowstrings soon make the fingers sore, but ours at the {guard post} are smooth silk. So the guards had a shooting contest that lasted all day. Every one of them shoots better now.",
+"why": "\"On the Guard Post\" reads wrong; \"at\" fits both"
+},
+{
+"id": "e1821-4",
+"title": "Too Quick for the Crow",
+"text": "A crow kept stealing food from our wagons, and it was always gone before an arrow came. The guards at the {guard post} practised with their fast silk bowstrings until they got it. They all shoot quicker now.",
+"why": "\"The Battlements guards\" is clumsy"
+},
+{
+"id": "e2307-3",
+"title": "He Heard Every Song",
+"text": "Down in the yard the mercs sang and drank around a fire all evening. {A}, the overseer at our {guard post}, had to stay up there and watch the dark road. He heard every song, and felt very lonely.",
+"why": "\"Battlements's\" is broken"
+},
+{
+"id": "e2735-1",
+"title": "Bricks at the Crows",
+"text": "Crows have been sitting on our {guard post} all week, and it annoys the guards. They threw loose bricks from the wall at them. They never hit a single crow, and a lot of bricks are broken.",
+"why": "Upgrade is now Brick Wall; \"battlements\" clashed with the name"
+},
+{
+"id": "e2735-2",
+"title": "A Bench Up There",
+"text": "The guards at our {guard post} were tired of standing. They secretly built themselves a bench out of the bricks meant for the wall. The captain found it very comfortable, but we need new bricks.",
+"why": "Upgrade is now Brick Wall; \"at\" fits both names"
+},
+{
+"id": "e2735-3",
+"title": "After the Storm",
+"text": "A storm shook our {guard post} all night. In the morning, half of the brick wall was lying in the ditch. We rebuilt it before supper, and that took a good many of our bricks.",
+"why": "Upgrade is now Brick Wall; \"its\" broke with the plural name"
+},
+{
+"id": "e2735-4",
+"title": "Leaning Over to Chat",
+"text": "A guard at our {guard post} leaned over the brick wall to chat with a friend below. A whole row of bricks came loose and fell. The friend jumped aside in time, but the bricks are in pieces.",
+"why": "Upgrade is now Brick Wall; \"battlements\" repeated the second name"
+},
+{
+"id": "e3669-2",
+"title": "Cherries at the {guard post}",
+"text": "The warm night wind smells of cut hay. Up at the {guard post}, two guards share a bowl of summer cherries, and spit the stones over the wall to see whose flies farther.",
+"why": "\"On the Guard Post\" reads wrong; \"at\" fits both"
+},
+{
+"id": "e3669-3",
+"title": "Cold Water on the Steps",
+"text": "The summer night was too hot for sleeping indoors, so the mercs sat on the steps of the {guard post}. A jug of cold water went from hand to hand. Now and then a little wind came up.",
+"why": "Title \"On the Battlements Steps\" is clumsy"
+},
+{
+"id": "e3669-4",
+"title": "Asleep Under the Sky",
+"text": "Somebody carried a blanket up to the {guard post} to sleep under the summer sky, and others did the same. Now the whole top is full of sleeping mercs. The guard steps between them on tiptoe.",
+"why": "\"Up the Guard Post\" is broken; \"up to\" fits both"
+},
+{
+"id": "e3736-4",
+"title": "The Hawk and the Open Pen",
+"text": "A hawk landed on our {guard post}, and {A}, the overseer, fed it and watched it all morning. She did not see that the pen below was open. Some of our beasts walked off for good.",
+"why": "Title still called the building a tower"
+},
+{
+"id": "e4038-1",
+"title": "Carters Lost in the Fog",
+"text": "Carters lost the road in thick fog and nearly drove into the river. Then they saw the signal fire at our {guard post} and steered by it to our gate. They thanked the guards with mead.",
+"why": "Upgrade is now one Signal Fire; \"at\" fits both names"
+},
+{
+"id": "e4038-2",
+"title": "A Barn Was Burning",
+"text": "At night, our guards saw a barn burning in the village and lit the signal fire at the {guard post}. All the neighbours woke up and came running in time. The farmer sent us mead.",
+"why": "Upgrade is now one Signal Fire; \"at\" fits both names"
+},
+{
+"id": "e4038-3",
+"title": "Robbers on the Night Road",
+"text": "Robbers stopped a trader on the road at night. Our guards saw it, and lit the signal fire at the {guard post}. The robbers fled, and the trader thanked us with a barrel of mead.",
+"why": "Now one Signal Fire, and a fire is lit, not set off"
+}
+]
+}

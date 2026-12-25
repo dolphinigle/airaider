@@ -1,0 +1,106 @@
+{
+"n": 50,
+"done": 50,
+"ids": [
+"e0407-1",
+"e0407-2",
+"e0407-3",
+"e0407-4",
+"e0448-1",
+"e0448-2",
+"e0448-3",
+"e0448-4",
+"e1034-1",
+"e1034-2",
+"e1034-3",
+"e1034-4",
+"e1098-1",
+"e1098-2",
+"e1098-3",
+"e1098-4",
+"e1513-1",
+"e1513-2",
+"e1513-3",
+"e1513-4",
+"e1913-1",
+"e1913-2",
+"e1913-3",
+"e1913-4",
+"e2040-1",
+"e2040-2",
+"e2040-3",
+"e2040-4",
+"e2905-1",
+"e2905-2",
+"e2905-3",
+"e2905-4",
+"e3370-1",
+"e3370-2",
+"e3370-3",
+"e3370-4",
+"e3530-1",
+"e3530-2",
+"e3530-3",
+"e3530-4",
+"e4156-1",
+"e4156-2",
+"e4156-3",
+"e4156-4",
+"e4616-1",
+"e4616-2",
+"e4616-3",
+"e4616-4",
+"e4773-1",
+"e4773-2"
+],
+"changed": [
+{
+"id": "e0407-3",
+"title": "He Opened Every Cage",
+"text": "A dragon landed on the fort, right above our {beast pens}, and the walls began to break. {A}, the keeper, ran from cage to cage and let all the beasts out in time. Only the smallest ones came back to him.",
+"why": "It is a room inside the fort; kept under 40 words"
+},
+{
+"id": "e1034-3",
+"title": "Deer in the Empty Pen",
+"text": "One pen in our {beast pens} was empty, so {A}, the keeper, put fresh hay in it and left the doors open overnight. In the morning some wild deer were asleep inside. He closed the doors very quietly.",
+"why": "Indoors: wild deer need open doors, not only a pen gate"
+},
+{
+"id": "e1098-1",
+"title": "The Animals Wake Up",
+"text": "The night watch was over, and the tired men stopped at our {beast pens} on the way to bed. The sun came up, and they watched the animals wake one by one.",
+"why": "Title broke with the plural name"
+},
+{
+"id": "e1098-2",
+"title": "Out of the Rain",
+"text": "A sudden rain sent some of our women running into the {beast pens}. They stayed long after it had stopped, watching the birds fluff up their feathers.",
+"why": "A room indoors: no roof of its own, no wet birds"
+},
+{
+"id": "e1513-4",
+"title": "Guess the Boar's Weight",
+"text": "{A}, the keeper of our {beast pens}, asked the mercs to guess how much the big boar weighs. They argued about it at the fence every evening until she weighed it. It kept them amused all week.",
+"why": "\"Our Beast Pens keeper\" reads wrong"
+},
+{
+"id": "e2040-4",
+"title": "The Lion Held Still",
+"text": "A painter needed a lion that would hold still. {A}, the keeper of our {beast pens}, gave ours so much meat from her bucket that it dozed off. He painted until dark, and paid us for every hour.",
+"why": "\"Our Beast Pens keeper\" reads wrong"
+},
+{
+"id": "e4773-1",
+"title": "The Lion Likes the Lute",
+"text": "{A}, the keeper of our {beast pens}, plays the lute to the old lion every evening. It lies down beside him and listens. People come from far away to see it, and we earn a great deal.",
+"why": "\"The Beast Pens earns\" broke the grammar"
+},
+{
+"id": "e4773-2",
+"title": "Scolded by a Parrot",
+"text": "{A}, the keeper of our {beast pens}, scolds the animals all day. Now her parrot does it too, in her voice. Everybody wants to be scolded by a bird, and visitors fill the {beast pens} all week.",
+"why": "\"The Beast Pens is full\" broke the grammar"
+}
+]
+}

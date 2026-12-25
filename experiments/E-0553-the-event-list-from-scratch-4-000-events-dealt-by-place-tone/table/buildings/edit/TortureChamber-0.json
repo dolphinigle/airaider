@@ -1,0 +1,100 @@
+{
+"n": 50,
+"done": 50,
+"ids": [
+"e0339-1",
+"e0339-2",
+"e0339-3",
+"e0339-4",
+"e1191-1",
+"e1191-2",
+"e1191-3",
+"e1191-4",
+"e1283-1",
+"e1283-2",
+"e1283-3",
+"e1283-4",
+"e1480-1",
+"e1480-2",
+"e1480-3",
+"e1480-4",
+"e2131-1",
+"e2131-2",
+"e2131-3",
+"e2131-4",
+"e2293-1",
+"e2293-2",
+"e2293-3",
+"e2293-4",
+"e2525-1",
+"e2525-2",
+"e2525-3",
+"e2525-4",
+"e2918-1",
+"e2918-2",
+"e2918-3",
+"e2918-4",
+"e3486-1",
+"e3486-2",
+"e3486-3",
+"e3486-4",
+"e3876-1",
+"e3876-2",
+"e3876-3",
+"e3876-4",
+"e4333-1",
+"e4333-2",
+"e4333-3",
+"e4333-4",
+"e4868-1",
+"e4868-2",
+"e4868-3",
+"e4868-4",
+"e5189-1",
+"e5189-2"
+],
+"changed": [
+{
+"id": "e2131-4",
+"title": "The Torturer and the Mouse",
+"text": "A mouse ran through our {torture room}, and {A}, our torturer, jumped onto a table and screamed. The captives saw it all. They are less afraid of her now, and will take longer to obey.",
+"why": "Title said Chamber, wrong while it is the Torture Room"
+},
+{
+"id": "e2918-4",
+"title": "The Jar Without a Label",
+"text": "{A}, our torturer, cleaned the chains in the {torture room} with something strong from a jar without a label. It was acid. In the morning the chains were full of holes, and we had to throw them away.",
+"why": "It is a room: in it, not at it"
+},
+{
+"id": "e3486-1",
+"title": "The Rack Fell Apart",
+"text": "{A}, our torturer, lined up the thralls in the {torture room} to show them the terrible rack. He turned the wheel once, and the whole thing fell to pieces. The thralls are less afraid of us now.",
+"why": "It is a room: in it, not at it"
+},
+{
+"id": "e4868-1",
+"title": "The Yard Turned Blue",
+"text": "Last night the Shock Coil in our {torture room} flashed so brightly that the whole yard lit up blue, again and again. By morning, everybody who wears our collar was more afraid of us.",
+"why": "Lightning inside a room was unexplained; names the upgrade"
+},
+{
+"id": "e4868-2",
+"title": "Humming Like the Coil",
+"text": "The Shock Coil in our {torture room} hums loudly before it strikes. Two of our women hummed the same note on their rounds today. The thralls went quiet at once, and fear us more now.",
+"why": "Lightning inside a room was unexplained; names the upgrade"
+},
+{
+"id": "e4868-3",
+"title": "The Jailer Tests the Coil",
+"text": "The jailer tried out the Shock Coil in our {torture room} on an iron bucket. It flew off the table with a bang that shook the whole fort. Word got around, and the thralls fear us more.",
+"why": "Lightning inside a room was unexplained; names the upgrade"
+},
+{
+"id": "e4868-4",
+"title": "Nobody Dared to Laugh",
+"text": "A guard stood too close to the Shock Coil in our {torture room}, and came out with his hair standing on end. No thrall dared to laugh. They fear that room more than ever.",
+"why": "Lightning inside a room was unexplained; names the upgrade"
+}
+]
+}

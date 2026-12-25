@@ -1,0 +1,37 @@
+{
+"n": 17,
+"done": 17,
+"ids": [
+"e0842-1",
+"e0842-2",
+"e0842-3",
+"e0842-4",
+"e1590-1",
+"e1590-2",
+"e1590-3",
+"e1590-4",
+"e3192-1",
+"e3192-2",
+"e3192-3",
+"e3192-4",
+"e4217-1",
+"e4217-2",
+"e4217-3",
+"e4217-4",
+"n0703-1"
+],
+"changed": [
+{
+"id": "e1590-1",
+"title": "A Race with Logs",
+"text": "Two mercs had to haul new logs into our {discipline yard}, and made a race of it. At the last corner they crashed into each other. The logs split from end to end, and that wood is ruined.",
+"why": "The place punishes thralls, not mercs; the mercs now only deliver logs"
+},
+{
+"id": "n0703-1",
+"title": "The First Log",
+"text": "We have built our {discipline yard}, and a thrall who refused to work was sent there first. He hauled a log up and down until dark. Next morning he was the first to pick up a bucket.",
+"why": "\"Punishment Grounds is built\" breaks the grammar"
+}
+]
+}

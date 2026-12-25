@@ -316,6 +316,8 @@ What surely follows from what the player did or the week brought: a building sta
 
 ### How events are made now (E-0553)
 
+**A building's name in an event is a slot** (D-1103 point 2468): `{arena}` shows the first name (Arena) at tiers 1 to 3 and the second (Colosseum) from tier 4; `{beast pens|are|is}` is a word that changes with the name. So every sentence must read right with both, and no story leans on how the room looks at one level. Form and list: E-0553 README, "The buildings' names in the stories".
+
 **Phase 1 is finished (2026-12-23, D-1103 point 2069):** every event has its text, 23,678 stories, in `experiments/E-0553-*/table/final/` (`four.jsonl`, `one.jsonl`, `fame.jsonl`). The art prompts are next.
 
 **The pipeline from point 1750 on (the designer: "you should start with event concepts ONLY. once we have that table fixed THEN..."; replaces the one-pass deal-and-write below).** Each phase reads only the phase before it, and each runs: a pilot of the real script, my own read and statistics, the designer's OK, then the bulk (point 1742).
