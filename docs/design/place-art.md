@@ -2,7 +2,7 @@
 
 How a room or a quest location is conceived: its principles, its table and its steps (D-1103 point 2213). Start with [art §2](art.md#before-changing-or-testing-a-style). The layers, tiers, facade and staging of a room are in [scene-art.md](scene-art.md#for-the-rooms-when-they-are-redone); the accepted pictures in [concept-art.md](concept-art.md); the backdrop list for splashes and events, its fort rooms a pool of ideas for this table, is [places.md](places.md).
 
-**Status: the 53 buildings' names and room concepts at all six tiers are agreed** (pt 2431): the table below, and every room in [place-rooms.md](place-rooms.md). Next: a building drawn through its six tiers, step 5. The way of drawing and the pilots of rounds 1 to 6 are approved (pt 2251). Page: E-0648 README.
+**Status: the 53 buildings' names and room concepts at all six tiers are agreed** (pt 2431), except the fixes the designer has not seen yet (pt 2433: Broker's Hall, Training Pit, Farm tier 3, the former "Famous" names): the table below, and every room in [place-rooms.md](place-rooms.md). Next: a building drawn through its six tiers, step 5. The way of drawing and the pilots of rounds 1 to 6 are approved (pt 2251). Page: E-0648 README.
 
 ## Principles
 
