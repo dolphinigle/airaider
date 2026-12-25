@@ -1,4 +1,4 @@
-"""True crocodiles among the planned dragonkin men (D-1103 point 2512): about 6 of 100 over ALL dragonkin men of the plans, changed only in pictures that are not drawn yet.
+"""True crocodiles among the planned dragonkin men (D-1103 point 2512): about 6 of 100 over ALL dragonkin men of the plans, changed only in pictures that are not drawn yet. MEN ONLY (the designer): never a woman, and behind only where the story has men.
 python3 crocodiles.py ask -> table/art/recast/crocNN.jsonl (Opus chooses who) ; put -> writes them into run/ and rest/ (people, and the painter's choices behind) ; count"""
 import collections, glob, json, os, random, sys
 from concurrent.futures import ThreadPoolExecutor
@@ -30,12 +30,13 @@ if __name__ == '__main__':
         with ThreadPoolExecutor(N) as ex: list(ex.map(ask, range(N)))
     if sys.argv[1] == 'put':
         N = {x['id']: x for f in sorted(glob.glob(O + 'croc*.jsonl')) for x in A.load(f)}; R = random.Random(2508); c = collections.Counter()
-        kinds = lambda L: [(o, r) for r in L for o in r['others'] if isinstance(o, list) and o[0] == 'dragonkin']; every = sum(len(o[1].split(', ')) for o, _ in kinds(LIVE))
+        kinds = lambda L: [(o, r) for r in L if E[r['id']][1].get('v') != 2 for o in r['others'] if isinstance(o, list) and o[0] == 'dragonkin']; every = sum(len(o[1].split(', ')) for o, _ in kinds(LIVE))
         for i, r, p in U:
             if i in N: p[4], p[3] = N[i]['kind'], N[i]['build']; c[p[3]] += 1
         free = [o for o, r in kinds([r for r in LIVE if r['id'] not in DRAWN]) if 'crocodile' not in o[1] and not any(p[4].startswith('crocodile') for p in r['people'])]; have = sum('crocodile' in o[1] for o, _ in kinds(LIVE))
         for o in R.sample(free, max(0, round(.06 * every) - have)): k = o[1].split(', '); k[-1] = 'crocodile'; o[1] = ', '.join(k); c['behind'] += 1  # one of the three or four the painter picks from
         for f in FILES: open(f, 'w').write('\n'.join(json.dumps(r, ensure_ascii=False) for r in RS[f]) + '\n')
         print(dict(c))
-    cr = [p for _, _, p in men(LIVE) if p[4].startswith('crocodile')]; b = [k for r in LIVE for o in r['others'] if isinstance(o, list) and o[0] == 'dragonkin' for k in o[1].split(', ')]
+    cr = [p for _, _, p in men(LIVE) if p[4].startswith('crocodile')]; b = [k for r in LIVE if E[r['id']][1].get('v') != 2 for o in r['others'] if isinstance(o, list) and o[0] == 'dragonkin' for k in o[1].split(', ')]
+    assert not [r['id'] for r in LIVE for p in r['people'] if p[2] == 'woman' and p[4].startswith('crocodile')] + [r['id'] for r in LIVE if E[r['id']][1].get('v') == 2 and 'crocodile' in str(r['others'])], 'crocodiles are men only'
     print('crocodiles', len(cr), 'of', len(a), f'= {100 * len(cr) / len(a):.1f}%', dict(collections.Counter(p[3] for p in cr)), '| behind', b.count('crocodile'), 'of', len(b), f'= {100 * b.count("crocodile") / len(b):.1f}%', '| in drawn pictures', sum(p[4].startswith('crocodile') for _, _, p in men([r for r in LIVE if r['id'] in DRAWN])))
