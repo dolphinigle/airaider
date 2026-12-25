@@ -28,4 +28,13 @@ open('prompts/st-plate.txt', 'w').write('''The attached picture is a finished ga
 
 Everything else stays exactly the same, at the same place and the same size: every word, name, number, star, icon, face, button, frame and band, the top bar and the dark vault behind.''')
 J.append('st-plate 2048x1152 ../../docs/img/concept-art/relics/relic-page-1-relic-picked.jpg')
+# clean cel, round 2 (the designer: "doesnt look like clean cel at all"): sheet 1 in three wordings, x and z with an accepted Clean Cel B illustration attached
+B = json.load(open('../../v5/src/unitart/illustration-style.json'))['rendering'].replace('Style: ', '')
+SHADE = "Shade every material, wood, cloth, fur, metal and stone alike, as anime cel art: one clean base colour, then one or two darker shadow shapes with crisp edges, then a few small sharp white highlights. Even, smooth colour inside each shape. Detail comes from drawn lines. Thin dark coloured outlines."
+REF = "The attached picture shows the art style: copy only its line, its colouring and its hard-edged shading, none of its people or things."
+PROP = "Anime cel art, like the hand-inked props of an animated film: a clean dark ink outline of even weight around every form, thinner ink lines inside. Each material has one even base colour and one darker shadow colour, meeting in a crisp edge, and shiny things get one or two small sharp white highlights. Fur, leaves, folds and wood grain are a few big simple drawn shapes. Clear bright colours."
+RPG = "Japanese mobile RPG anime art, cel-shaded in two tones. Clean dark ink outlines, sharp controlled linework, smooth even colour, hard-edged cel shadows and small sharp white highlights. Fur, leaves, folds and wood grain are a few big simple drawn shapes, each with one crisp shadow."
+for k, w in dict(x=B + ' ' + REF, y=B + ' ' + SHADE, z=B + ' ' + SHADE + ' ' + REF, p=PROP, q=RPG).items():
+  for n in ((1, 2, 3) if k == 'q' else (1,)):  # q is the pick: all three sheets
+    open(f'prompts/st-cel{k}-{n}.txt', 'w').write(text('cel', S[n]).replace(WAY['cel'], w).replace(', old and used,', ',')); J.append(f'st-cel{k}-{n} 1536x1536' + ('' if k in 'ypq' else ' raw/style/ref-cel.png'))
 open('jobs-style.txt', 'w').write('\n'.join(J) + '\n')

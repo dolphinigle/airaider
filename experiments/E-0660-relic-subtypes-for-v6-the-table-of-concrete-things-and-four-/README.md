@@ -35,7 +35,7 @@ The designer (D-1103 point 2353): the relic subtypes are designed next, before l
 
 **Next:** "START HERE" below.
 
-## The effects for v6 (points 2558 to 2578): START HERE
+## The effects for v6 (points 2558 to 2583): START HERE
 
 **Settled by the designer:**
 - **Value 1★:** the 21 skills, +0.5 level a star.
@@ -54,11 +54,12 @@ For v6's builder: the Reliquary multiplies every effect (up to x1.3), so Prodigy
 
 **NEXT: the things for each effect,** below.
 
-**The art style comes before the subtypes (point 2578): waiting for the designer's pick.** Five styles, twelve relics each, on the page's first tab, Art styles: colour woodcut (the icons'), fine colour woodcut (more inks, thinner lines), clean cel (characters, decorations, curios), ink and watercolour, painted (the test relics so far).
-- **How it is made:** `style.py` writes the prompts (one frame, only the style paragraph changes) and `jobs-style.txt`; `python3 api.py jobs-style.txt [id…]` draws (1536 px, $0.076 a sheet, about 50 s); `cutst.py` cuts by alpha; `mockst.py` sets each style's relics into the accepted relic page and writes `raw/page/style-<way>.json`. The page without its relics is `st-plate`, a redraw used only inside the relics' own boxes; every other pixel is the accepted picture.
-- **Seen (Haiku):** no paste faults, no broken relic. Painted sits softest on the page with colour woodcut close behind; clean cel stands out most, like stickers; watercolour's stag and boar are faint; the two woodcuts look close at small size.
-- Clean Cel B's own wording gave a soft painted render on objects; the shared cut-out wording (`sprite-prompt.json` `rendering`) gives real cel. Cost of the round, redraws included: about $1.4.
-- *Claude's recommendation:* the fine colour woodcut: the same hand as the paper and the icons, with more colour, so a relic still looks like a treasure beside an icon.
+**The art style comes before the subtypes (points 2578, 2583): colour woodcut or clean cel, waiting for the designer's pick.** Both on the page's first tab, Art styles, twelve relics each. Fine woodcut, watercolour and painted were drawn too and are out.
+- **How it is made:** `style.py` writes the prompts (one frame, only the style paragraph changes) and `jobs-style.txt`; `python3 api.py jobs-style.txt [id…]` draws (1536 px, $0.077 a sheet, about 45 s); `python3 cutst.py [way…]` cuts by alpha; `mockst.py` sets each style's relics into the accepted relic page and writes `raw/page/style-<way>.json`. The page without its relics is `st-plate`, a redraw used only inside the relics' own boxes; every other pixel is the accepted picture.
+- **Clean cel took three rounds** (the designer on the first: "doesnt look like clean cel at all"). Clean Cel B's own words and the sprites' `rendering` both give a soft painted render on lone objects, with an E-0585 picture attached too (Haiku 3 to 5 of 10). What helped: drop "richly detailed", ask for two tones, and say that fur, leaves, folds and wood grain are "a few big simple drawn shapes, each with one crisp shadow" (`st-celq`, 7 on the first sheet; `st-celp` is purer, 8, but plain like a sticker).
+- **Seen (Haiku):** no paste faults or broken relics. All twelve cel relics together score 6: it finds the tapestry, the ruby and the folding screen still soft and without outlines. If clean cel wins, fix those three before the table is drawn.
+- Cost of the style rounds: about $2.
+- *Claude's recommendation:* colour woodcut, the same hand as the paper and the icons.
 
 **The goal for the pictures (point 2575, the designer's):** two drawings for every pair of (subtype, effect), four relics to a sheet (nine was weighed and dropped: "9 has issues with ai not drawing them nicely").
 

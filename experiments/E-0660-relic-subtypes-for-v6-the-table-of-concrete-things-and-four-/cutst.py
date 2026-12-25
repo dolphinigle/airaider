@@ -1,4 +1,4 @@
-"""Cuts every st-<way>-<sheet>.png into its four relics by its own alpha -> raw/style/<way>-<n>.png (n 0-11, cropped); prints what touches the edge or has parts apart"""
+"""python3 cutst.py [way ..]: cuts every st-<way>-<sheet>.png into its four relics by its own alpha -> raw/style/<way>-<n>.png (n 0-11, cropped); prints what touches the edge or has parts apart"""
 import glob, os, sys, numpy as np
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image
@@ -12,4 +12,4 @@ def cut(f):
         m = a.copy(); m[~np.isin(l, js)] = 0; r = Image.fromarray(m, 'RGBA'); r = r.crop(r.getbbox()); r.save(f'raw/style/{w}-{(int(k) - 1) * 4 + i}.png'); out.append(f'  {(int(k) - 1) * 4 + i} {r.size} parts {len(js)}')
     return '\n'.join(out)
 if __name__ == '__main__':
-    with ProcessPoolExecutor(3) as ex: print('\n'.join(ex.map(cut, sorted(glob.glob('raw/pics/st-*-[123].png')))))
+    with ProcessPoolExecutor(3) as ex: print('\n'.join(ex.map(cut, sorted(f for f in glob.glob('raw/pics/st-*-[123].png') if not sys.argv[1:] or f.split('st-')[-1].split('-')[0] in sys.argv[1:]))))

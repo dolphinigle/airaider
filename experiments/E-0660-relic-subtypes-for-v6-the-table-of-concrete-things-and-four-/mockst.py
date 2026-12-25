@@ -3,7 +3,7 @@ import base64, io, json, numpy as np
 from concurrent.futures import ProcessPoolExecutor
 from PIL import Image
 from scipy import ndimage as N
-WAYS = ['wood', 'fine', 'cel', 'water', 'paint']; S = (2048, 1152)
+WAYS = ['wood', 'celq']  # celq = the true clean cel; cel (the sprites' wording), fine, water, paint are out; S = (2048, 1152)
 # where a relic lies on the page: relic number, the box inside its frame (x0, y0, x1, y1), and how much of it the relic may fill
 AT = [(1, 77, 146, 198, 261, .96), (0, 77, 299, 197, 415, .96), (2, 77, 452, 200, 558, .98), (3, 78, 598, 200, 700, .94), (4, 78, 740, 200, 836, .98), (5, 78, 875, 201, 970, .98), (6, 78, 1009, 201, 1111, .98),
       (0, 735, 124, 1070, 446, .99), (7, 1804, 745, 1897, 827, .96), (8, 1804, 886, 1897, 972, .86)]

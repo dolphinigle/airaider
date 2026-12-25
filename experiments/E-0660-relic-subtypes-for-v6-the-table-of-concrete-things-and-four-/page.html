@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Relic subtypes</title>
-<meta name="claude:search" content="Relics of a fantasy game. The first tab shows the same relics in five art styles, each set into the relic page; the next holds the relic effects settled for v6, the one after every effect a relic has today, with sizes, chances and the buildings behind each skill. The other tabs are a draft of 300 relic subtypes: furniture, clothing, metalwork, baubles, literature and artwork, some with a painted picture.">
+<meta name="claude:search" content="Relics of a fantasy game. The first tab shows the same relics in two art styles, each set into the relic page; the next holds the relic effects settled for v6, the one after every effect a relic has today, with sizes, chances and the buildings behind each skill. The other tabs are a draft of 300 relic subtypes: furniture, clothing, metalwork, baubles, literature and artwork, some with a painted picture.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;600&family=Spectral+SC:wght@700&display=swap">
 <style>
@@ -84,10 +84,10 @@ const ideas=()=>{
   h('Turned down');p('Whole kinds of building, less manpower, working while away, less Defiance, better work or Morale for others in the building, and ten more: Bodyguard, Soldier, Best skill, One need, Boss killer, Brawler, Late bloomer, Quest gold, Loner, Heirloom. Earlier: faster XP, faster healing, lighter injuries, better loot, better at every quest check, friendships, extra fight abilities, and Prestige from relics.');
 };
 // the art styles, each a file made by mockst.py: the relic page with that style's relics, and its twelve relics
-const STYLES=[['wood','1. Colour woodcut','The icons’ style: bold carved lines and two or three flat inks.'],['fine','2. Fine colour woodcut','The same carving with thinner lines and five or six inks.'],['cel','3. Clean cel','The style of the characters, decorations and curios: dark outlines, hard shadows, small highlights.'],['water','4. Ink and watercolour','A brown ink line with soft washes.'],['paint','5. Painted','The look of the test relics so far.']];
+const STYLES=[['wood','Colour woodcut','The icons’ style: bold carved lines and two or three flat inks.'],['celq','Clean cel','The style of everything else: clean dark outlines, crisp-edged shadows, small sharp highlights.']];
 let way='wood';const sty={},load=w=>sty[w]??=fetch(`style-${w}.json`).then(r=>r.json());
 const styles=()=>{
-  m.append(el('h1','','Five art styles for the relics'),el('p','t','The same relics in each, set into the accepted relic page. Switch between them; press the picture for full size.'));
+  m.append(el('h1','','Two art styles for the relics'),el('p','t','The same relics in both, set into the accepted relic page. Switch between them; press the picture for full size.'));
   const bar=el('div','pick'),note=el('p','t note'),big=el('button','full'),im=el('img'),z=el('dialog'),zi=el('img'),pa=el('div','paper'),sm=el('div','small');
   big.setAttribute('aria-label','Open the relic page at full size');im.alt='The relic page';zi.alt='The relic page at full size';big.append(im);z.append(zi);big.onclick=()=>{zi.src=im.src;z.showModal()};z.onclick=()=>z.close();
   const set=async w=>{way=w;for(const b of bar.children)b.setAttribute('aria-pressed',b.dataset.w===w);const [,t,d]=STYLES.find(s=>s[0]===w);note.textContent=d;const s=await load(w);if(way!==w)return;im.src=s.mock;
