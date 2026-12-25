@@ -26,3 +26,5 @@ The designer (D-1103 point 2212): the concept art for loot and captives; "ticket
 Round 1: all eighteen drawn. The page: https://claude.ai/artifact/EGg5MkaooEBEqux9RvSUgJ. Waiting for the designer's picks: what a ticket becomes, and the order of the moments.
 
 Haiku's read: no serious mistake; every word and star count right, everyone adult, the people recognisable. Small slips: the stranger's face partly lit (a1), the captive's scarred eye looks open (m8).
+
+**The loot drafts still open (2026-12-25, new account):** the covers, the recruit, the captive and the relic were settled in E-0650, so only six wait: the find, the haul, the five chests, a chest waiting, opening, its contents. `loot_page.py` builds `raw/loot-page/`; https://claude.ai/artifact/KFmaW5giDvY8AyfA62CZAb (slug `93d4616e-3a5c-4a5a-a2e7-fc5481802cd4`).
