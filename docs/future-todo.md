@@ -1051,3 +1051,20 @@ The designer (2026-12-25), verbatim: "remove power. power is deprecated, rmeov e
 - None appears before the Obedience Classroom is built.
 - Its upgrade for one captive request more moves along (v5: Second Request, shown as Buyer Ledgers; v6's name in E-0648 `upgrades.txt`).
 - *Claude's, open:* the classroom's screen keeps the training queue and "train and fulfill"; which building's tier and Effectiveness set the captive requests' stars and pay is for the balance pass (v5 reads the Prestige tier).
+
+## FT-124 — v6: build a unit's own page (merc, thrall, captive)
+
+**Status:** open, v6 · **Reported:** 2026-12-25 (D-1103 point 2486)
+
+The designer (2026-12-25), verbatim: "excellent they will do well as concept arts. just use them straight i think as concept art slash mocks." **Start at [concept-art.md, "A unit's own page"](design/concept-art.md#a-units-own-page-notes-for-the-v6-implementor-ft-124).** The woodblock strips are ready to use in `docs/img/concept-art/merc/strips/` (point 2487: "do save the wood separator too / we can use it fr v6").
+
+## FT-127 — NOTICE: draw the background images of the unit pages (art on paper)
+
+**Status:** open, v6 art · **Reported:** 2026-12-25 (D-1103 point 2486)
+
+The designer (2026-12-25), verbatim: "Then add a notice todo to draw the background images." The line drawing behind the facts, one for each race and gender as merc, thrall and captive: 9 x 2 x 3 = **54 drawings, 11 drawn, 43 to draw**, about $0.11 each, $4.70 in all.
+
+- **How:** [art-on-paper.md](design/art-on-paper.md): the prompt, one black ink on white, the colouring by code. The table and the script are `compose14.py` in [E-0663](../experiments/E-0663-a-merc-s-full-page-for-v6-first-concept-pictures/README.md) (`python3 compose14.py all`, then `api.py jobs14.txt`; what is drawn is skipped), then `mock/deco.py`.
+- **Drawn** (`docs/img/concept-art/paper/drawings/`): wolfkin man and woman, all three kinds; dragonkin woman, all three; catkin woman, thrall; orc woman, captive. The wolfkin man merc, the dragonkin woman's three, the cat and the orc are early ones in three inks: they work, redraw them only if they look different beside the rest.
+- **Ask the designer first: what stands for elves, orcs and the four human peoples.** Animals for everybody, as the table has now (stag, boar, bear, crane, lion, war horse ...), or animals only for wolfkin, catkin and dragonkin and something of their own for the rest (*Claude's* suggestion: a great tree and a moonlit glade for elves, crossed axes and a bone drum for orcs, a longship, a pagoda, a domed palace, a castle for the humans). Not answered yet (2026-12-25).
+- Draw one of a new race first and look, then the rest.

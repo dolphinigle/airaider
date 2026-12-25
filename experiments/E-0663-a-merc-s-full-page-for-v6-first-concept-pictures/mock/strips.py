@@ -8,6 +8,7 @@ for d in ('merc', 'thrall', 'captive'):
         s = np.asarray(im.crop((x, 0, y, im.height))).astype(float); p = s[..., :3] * s[..., 3:] / 255; H = len(p); w = 24
         q, t, l = min((np.abs(p[t:t + w] - p[t + l:t + l + w]).mean(), t, l) for t in range(6, 330, 4) for l in range(420, H - w - t - 6, 2)); seams.append((round(float(q)), int(l)))
         z = s[t:t + l + w].copy(); f = np.linspace(0, 1, w)[:, None, None]; z[:w] = s[t + l:t + l + w] * (1 - f) + z[:w] * f; z = z[:l] # the last rows melt into the first
+        F = f'../../docs/img/concept-art/merc/strips/{d}-{("common", "uncommon", "rare", "epic", "legendary")[i]}.webp'; os.makedirs(os.path.dirname(F), exist_ok=True); Image.fromarray(z.astype('u1'), 'RGBA').save(F, lossless=True, method=6) # the piece for v6, at the size it was drawn
         z = Image.fromarray(z.astype('u1'), 'RGBA').resize((W, round(l * W / (y - x))), Image.LANCZOS)
         b = io.BytesIO(); z.save(b, 'WEBP', quality=88); out[f'wb-{d}-{i + 1}.webp'] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
     print(d, 'seam difference and repeat of each:', seams)

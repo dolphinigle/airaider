@@ -2,10 +2,10 @@
 id: E-0663
 title: "A merc's full page for v6: first concept pictures"
 date: 2026-12-25
-status: running
+status: done
 type: lab
 question: What does a merc's own page look like in v6, with everything v5's page carries and the company's fifty people one click away?
-verdict:
+verdict: "Accepted as working screens: the whole portrait, a woodblock strip in the rarity's colour with an ornament by kind, and facts on light paper over a faint woodcut drawing in the unit's three colours; nothing painted over the portrait survived."
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -186,6 +186,8 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 
 **Round 26 (point 2485): the boxes see-through,** an outline and no fill, on the paper and over the portrait. All 56 fit; behind the words at worst 8.6 for ink and 5.3 for small grey words, the tags over the portrait at worst 6.5 (`mock/tags.cjs`; `mock/boxes.cjs` lists whatever still has a ground of its own).
 
+**Accepted (points 2486, 2487).** Six screens saved as concept art (`docs/img/concept-art/merc/`), the strips as pieces for v6 (`merc/strips/`), the eleven drawings (`paper/drawings/`); notes for the implementor in concept-art.md (FT-124), the 43 drawings left are FT-127.
+
 ## Next
 
-What stands for elves, orcs and humans; the rest of the drawings as concept or as notes for the v6 implementor; the three pages saved as concept pictures (FT-124); then relations and memories, the look side (redraws).
+Relations and memories, and the redraw side, when the designer comes to them.

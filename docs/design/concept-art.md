@@ -32,6 +32,8 @@ This page lists and points. The rules that the pictures settle live in one home 
 | The lootbox: the list in the Warehouse (1), the opening (9), fifteen boxes cut out, closed and open | `lootbox/*.jpg` (10), `lootbox/boxes/` | pts 2379, 2381 (pts 2356, 2366, 2372, 2373) | [E-0647](../../experiments/E-0647-reveals-loot-chests-and-tickets-first-concept-drafts/README.md) rounds 2 to 4 | [Loot drafts](https://claude.ai/artifact/KFmaW5giDvY8AyfA62CZAb): Play it, and Pictures |
 | Loot on cards everywhere: found on a quest, the quest's end, any other prize (3); the small cards on the quest screens, mid-quest and the end of week (13, the old files replaced) | `loot/*.jpg` (3); `screens/quest-1..4`, `midquest-1..7`, `week-1..2` | pts 2386, 2388 (pts 2383, 2384) | [E-0661](../../experiments/E-0661-loot-on-cards-everywhere-rarity-on-the-quest-notices-a-find-/README.md) round 2 | [Loot on cards](https://claude.ai/artifact/4S1mCUvFRCeP1CSZGH8xLW) |
 | The Prestige screens: the menu (4), a tier's painting by the AI (2), a small step (3), a major tier (2), and four art pieces | `prestige/*.jpg` (11), `prestige/pieces/` | pt 2403 (pts 2391, 2393, 2394, 2399, 2400) | [E-0662](../../experiments/E-0662-prestige-screens-for-v6-the-menu-a-small-step-and-a-major-ti/README.md) rounds 2 to 5 | [Prestige screens](https://claude.ai/artifact/Y8M1Y8ypMff2twWTcLZG2J) |
+| A unit's own page: merc, thrall, captive (6), the woodblock strips beside the portrait (15 pieces, 3 sheets) | `merc/unit-page-1..6-*.jpg`, `merc/strips/` | pts 2486, 2487 (interface pts 2414, 2415; look pts 2442, 2472, 2473, 2482, 2485) | [E-0663](../../experiments/E-0663-a-merc-s-full-page-for-v6-first-concept-pictures/README.md) | [A mercenary's page](https://claude.ai/artifact/V3JDYk6TTZHFVVDe7s8ad8): working screens |
+| Art on paper: the line drawings behind the facts (11 drawn of 54) | `paper/*`, `paper/drawings/` | pts 2472, 2476 | E-0663; [art-on-paper.md](art-on-paper.md) | the same page |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
 
@@ -517,6 +519,32 @@ Accepted as working screens (D-1103 point 2403): open [the page](https://claude.
 
 - **In the pictures only:** the forts are drawn stand-ins for the game's screenshots, tiers 10 up have none; tier 20 shows the old tier 6 fort, since sent back for a redesign (pt 2396); the numbers are one example (186 held, tier 8).
 
+### A unit's own page: notes for the v6 implementor (FT-124)
+
+Accepted as it is, as concept art and as working mock (D-1103 point 2486; "just use them straight i think as concept art slash mocks"): open [the page](https://claude.ai/artifact/V3JDYk6TTZHFVVDe7s8ad8) and click. The code to look at is `mock/play/merc.html` in [E-0663](../../experiments/E-0663-a-merc-s-full-page-for-v6-first-concept-pictures/README.md) (`#Silvan`, `#Tala`, `#Ruzga`, `#full` ...).
+
+| Picture | Shows |
+|---|---|
+| `merc/unit-page-1-merc.jpg`, `-2-merc-with-everything.jpg` | A merc, and the most one can have in v5 (7 skills, 8 traits, 3 injuries, 18 Morale rows, a relic) |
+| `merc/unit-page-3-thrall.jpg`, `-4-thrall-with-everything.jpg` | A thrall, and the most one can have |
+| `merc/unit-page-5-captive.jpg`, `-6-captive-wolfkin.jpg` | Two captives |
+
+**What is on it**
+- **Left:** the whole splash, uncut; the painted shield of the kind beside the level (pt 2442; a captive has no level), name, epithet in quotes (a click changes it), stars, traits as tags, height and body type in grey. The small figure greets in a bubble, then idles; a click shows its poses and faces, a click on the splash shows it whole.
+- **Middle:** attributes, skills with level, grey natural cap, stars and XP; the main skill and its attribute outlined in the accent colour; a skill at its cap has a red MAX with a star (its stars' cap) or Morale's face (Morale's); the attack. **Right:** XP and Morale toward the next level, what makes the Morale, the relic, HP, wage, injuries, the buttons.
+- **A thrall** has Terror in Morale's place and "back to the pens", no wage. **A captive** has its price, Obedience, the side quest that wants it, Make a thrall and Win over with their weeks, Let go; no level, Morale, HP, wage, injuries, attack or relic.
+- **Bottom:** everybody's face in one strip, outlined in their rarity; arrow keys go on to the next. **No Power** (FT-123).
+
+**How it looks**
+- **The paper** is one even light sheet with a woodcut drawing in the unit's three colours: [art-on-paper.md](art-on-paper.md) has the numbers. The drawings are FT-127.
+- **The strip between portrait and paper** (pts 2482, 2487) is a woodblock print: laurel for a merc, a chain for a thrall, bars with a knotted rope for a captive, its ground in the rarity's colour, gold leaf at Legendary. **Use the fifteen pieces in `merc/strips/` (`KIND-RARITY.webp`)**: cut out, at drawn size (about 142 px wide), each repeats downward without a seam. On a 1080-high screen 56 px wide with a soft shadow to the right. Their original sheets are `strip-KIND.webp`. A half star has none yet: two rarities in one strip, as the "+" tiers are striped (ui-language.md section 2).
+- **Neither picture runs under the strip** (pt 2482): on 1920 px the portrait takes 0 to 804, the strip 800 to 856, the drawing starts at 854.
+- **Boxes have an outline and no fill** (pt 2485), on the paper and over the portrait; bars, the relic's card and round buttons keep theirs.
+- **The interface's accent** is the most colourful of the unit's three colours; stars, Morale's teal and MAX's red are the same for everybody.
+- **Measure** after a change: words against the ground right behind them at least 5 to 1 (`mock/contrast.cjs`, `tags.cjs`), nothing overlaps for all people (`look.cjs`, `over.cjs`).
+
+**Not settled:** relations and memories (the designer: the main screen first), the redraw screen, whether a captive speaks. *In the mock only:* attack numbers are scaled roughly, a captive's Obedience and client are made up, most buttons do nothing.
+
 ### The rarity look (2)
 
 One look for everything with a rarity: units, items, lootboxes (pt 2099; written out in [ui-language.md](ui-language.md) section 2, "Rarity"). `rarity/rarity-card-six-words.jpg` (P5): six unit cards, Common to Mythic, on clean parchment, each with a painted border band in its rarity colour and a wash of the same colour behind the face, gold leaf from Legendary. `rarity/rarity-card-thirteen-tiers.jpg` (H4): all thirteen tiers, the "+" tiers' bands striped in their own colour and the next one's, Mythic++ black ink and gold. Every picture with unit cards is redone with this card (pt 2084): quest squad selection (pt 2102), the fort (pt 2107), the paper's faces (pt 2112).
@@ -529,7 +557,7 @@ One look for everything with a rarity: units, items, lootboxes (pt 2099; written
 
 ## 7. Next
 
-**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Now: opening an unknown** (E-0650): the covers of mercs, captives and relics and the foyer are accepted (pts 2275, 2295, 2298, section 5). The reveal screen (pt 2365) and the page where the player decides who stays (pt 2332) are accepted. So is the relic page (pt 2351, E-0657). So is the lootbox (E-0647), opened by hand, one at a time (pt 2366): accepted (pts 2379, 2381). So are loot on cards everywhere and the rarity colours on the quest screens (pt 2386, E-0661). So are the Prestige screens (pt 2403, E-0662). A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
+**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Now: opening an unknown** (E-0650): the covers of mercs, captives and relics and the foyer are accepted (pts 2275, 2295, 2298, section 5). The reveal screen (pt 2365) and the page where the player decides who stays (pt 2332) are accepted. So is the relic page (pt 2351, E-0657). So is the lootbox (E-0647), opened by hand, one at a time (pt 2366): accepted (pts 2379, 2381). So are loot on cards everywhere and the rarity colours on the quest screens (pt 2386, E-0661). So are the Prestige screens (pt 2403, E-0662). So is a unit's own page (pt 2486, E-0663). A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
 
 The Hold, for the mixed company: one picture at a time, each shown to the designer before the next (pt 1868):
 0. **The quest screens again, with side quests on them** (pt 2160; next): the board and the assignment screen show the Contracts Office's offers and the Broker's Hall's requests too; `screens/quest-1` to `quest-4` had only quests. **Done:** quest-1 (pt 2171); quest-3 needs none. quest-4 (pt 2172). **quest-2 stays as it was accepted** (pt 2173): the squad screen has nothing of side quests; one is filled from a small window over the board (a click on its note; E-0641's mock 1), as v5 does. Item done.
@@ -553,6 +581,7 @@ On 2026-12-25 the designer moved this work to another Claude account; the old ar
 
 - **The relic page** (REMADE on the new account 2026-12-25, https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF; accepted, pt 2351): E-0657 `raw/page/` (index.html, art.js, pics/ as `pics.json` names them).
 - **Loot drafts** (the lootbox; the playable opening, the fifteen boxes, the pictures, https://claude.ai/artifact/KFmaW5giDvY8AyfA62CZAb): E-0647 `loot_page.py`, `raw/loot-page/`; all eighteen in `raw/page/`.
+- **A mercenary's page** (https://claude.ai/artifact/V3JDYk6TTZHFVVDe7s8ad8): E-0663 `page2.py`, `raw/page/` (first `mock/deco.py`, `mock/strips.py`, `mock/strokes.py`).
 - **Prestige screens** (https://claude.ai/artifact/Y8M1Y8ypMff2twWTcLZG2J): E-0662 `page2.py`, `raw/page/`.
 - **Loot on cards** (https://claude.ai/artifact/4S1mCUvFRCeP1CSZGH8xLW): E-0661 `page.py`, `raw/page/`.
 - **Opening an unknown,** with Who stays (REMADE on the new account 2026-12-25, https://claude.ai/artifact/HRgxCMeD6AUtjbQhS2joHN; 41 files, 41 MB, the older rounds left off): E-0650 `raw/page/`.

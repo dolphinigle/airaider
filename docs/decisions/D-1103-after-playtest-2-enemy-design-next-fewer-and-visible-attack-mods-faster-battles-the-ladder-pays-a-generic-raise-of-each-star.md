@@ -4923,3 +4923,7 @@ Next: the remaining concept art (concept-art.md section 7).
     - *Claude's reading:* a good picked as a brush, then put on tile after tile by click or drag, where v5 opens a list for each tile; how the brush looks is still open.
 
 2485. **The boxes on a unit's page are see-through (2026-12-25, the designer; E-0663).** Verbatim: "so you have boxes, e.g., [heavy], or [hp 305] things right? its opaque. make them transparent." So an outline and no fill: the chips, the lit skill and attribute, a captive's want and its two buttons, and (*Claude's reading*) the trait tags over the portrait. Bars, the relic's card and the round buttons keep their ground.
+
+2486. **A unit's own page is accepted, its working screens are the concept art; the background drawings are a todo (2026-12-25, the designer; E-0663).** Verbatim: "excellent they will do well as concept arts. just use them straight i think as concept art slash mocks. Then add a notice todo to draw the background images." Saved in `docs/img/concept-art/merc/`; to build FT-124, the drawings FT-127.
+
+2487. **The woodblock strips are kept for v6 (2026-12-25, the designer).** Verbatim: "do save the wood separator too"; "we can use it fr v6". Fifteen cut-out repeating pieces and their three sheets in `docs/img/concept-art/merc/strips/`.
