@@ -1079,3 +1079,10 @@ The designer (2026-12-25), on whether every level-up should have its own picture
 
 - **Levels 5 and 6:** no stories and no pictures: 106 of each (53 buildings, two levels). Start once the levels' concepts and upgrades are designed. The way: E-0553 `buildings_steps2.py` and `buildings_steps2_pick.py` for the stories, `steps2_art.py` and `art_lean.py` for the picture table.
 - **Levels 3 and 4:** every story is written; each building has one picture for the two (35 at level 3, 18 at level 4), so 53 more are to draw, and 21 of the drawn ones show an old room. Both wait for the rooms' looks. About $0.0433 a picture: $2.30 and $0.90; give the cost and ask first.
+
+## FT-129 — v6: icons drawn on paper, and a font that fits them
+
+**Status:** noted, waiting for the designer to call it · **Reported:** 2026-12-25 (D-1103 points 2524, 2525)
+
+- **Icons:** every icon of the v6 interface (goods, skills, traits, gold, Prestige, Morale, Terror, weeks, arrows) in the style of the end of the week's version A, "looks like drawn on paper". The model: `docs/img/concept-art/paper/icons-on-paper.jpg`; the rule: design/ui-language.md, principle 13. v5's painted icons and the inline SVG icons of the concept mocks are stand-ins until then. First one sheet of a few icons for the designer, then the list, then all.
+- **Font:** one with a free licence for a Steam game (OFL) close to the lettering in version A (`experiments/E-0669-*/raw/pics/dr-a2.png`): compare a handful side by side on the real screen, with numbers, minus signs and accents; Spectral is the stand-in.
