@@ -42,6 +42,11 @@ Pictures: `samples/` (`fort`, `tavern`, `torture`, T1 to T6; accepted ones: fort
 
 **Stopped by the usage limit** of the Codex subscription (until 2026-12-30 16:20). The prompts are ready, `jobs5.txt`: ceilings to paint out of Tavern 2, Torture Chamber 1, 2, 3 (cropping does not cure them); another Tavern 4 (now close to 5, both with a raised bar in the middle); `free/fort-T5b`, `fort-T6b` (6 has a healer with a red cross on the arm).
 
+**Round 6, the whole fort by building material** (pt 2357; `matfort.py`, `prompts/mat/`, `api.py`: paid Sunburst 2.6 medium, 12 pictures, $0.68). The designer on round 5: 1 and 2 too similar, 3 and 4 kinda similar, basements of 5 and 6 like the earlier ones, uppers of 5 and 6 great. Each tier now takes the materials the game builds with there (balance.md R122) and an underground of its own, 7 to 15 rooms.
+- First draw: materials distinct, but Haiku gave 6 of 10 above ground: 3 and 4 were both an upright front with the gate in the middle. **An outline of its own for each** (a sprawling camp, a long saw-tooth works, a climb to one glass tower, a galleon's stern) made it 8. Underground 7 both times; the closest pair is now 1 and 4 (both wood, a bath).
+- Tiers 5 and 6: the accepted upper half (cut at the ground line, `raw/ref/upper-T5.png`, `-T6`) on a taller grey canvas, "paint the grey". Tier 5's first came back zoomed in without its gate; naming what stays (every wing, the gate, the sky at both sides) held it.
+- Used: `T1b T2b T3b T4b T5c T6` (`samples/fort-T1..6.jpg`). Not final: drawn at High once accepted.
+
 ## Verdict
 
-A drawing of its own for each tier, with one line for the kind of place. Waits for the designer.
+Each tier a drawing of its own: its material, its outline and the kind of place it is, each in one line. The forts of round 6 wait for the designer; the Tavern and Torture Chamber wait behind them.
