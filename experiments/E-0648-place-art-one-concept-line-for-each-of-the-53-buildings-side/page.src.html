@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Fort building concepts</title>
-<meta name="claude:search" content="What the six tiers of a fantasy fort look like, on the whole fort and in two rooms, one big picture for each tier, which opens on the full screen. First tab: what each of the 53 buildings of a fantasy fort game is, with a proposed name and a room concept for each of its six tiers, 318 in all; type over any name or leave a note, and a button copies the changes. Further tabs hold room pictures, slots and room concepts. A dark blue reading page.">
+<meta name="claude:search" content="What the six tiers of a fantasy fort look like, on the whole fort and in two rooms, one big picture for each tier, which opens on the full screen. First tab: what each of the 53 buildings of a fantasy fort game is, with its agreed name and a room concept for each of its six tiers, 318 in all; type over any name or leave a note, and a button copies the changes. Further tabs hold room pictures, slots and room concepts. A dark blue reading page.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Alegreya:wght@700&display=swap" rel="stylesheet">
 <style>
@@ -68,7 +68,7 @@ T.forEach(k=>document.getElementById('t-'+k).addEventListener('click',()=>show(k
 const P=[...document.querySelectorAll('.sx button')],pp=document.getElementById('ppl'),D=document.getElementById('full'),big=D.querySelector('img'),cap=document.getElementById('f-cap');let k='fort',n=0;
 const pics=()=>[...document.querySelectorAll('#s-'+k+' img')],at=i=>!pp.checked&&i.dataset.e||i.dataset.p;
 document.querySelectorAll('.big img').forEach(i=>i.dataset.p=i.getAttribute('src'));
-const go=()=>{P.forEach(b=>{const on=b.dataset.s===k;b.setAttribute('aria-pressed',on);document.getElementById('s-'+b.dataset.s).hidden=!on});document.getElementById('ppl-l').hidden=k==='fort'};go();
+const go=()=>{P.forEach(b=>{const on=b.dataset.s===k;b.setAttribute('aria-pressed',on);document.getElementById('s-'+b.dataset.s).hidden=!on});document.getElementById('ppl-l').hidden=!document.querySelector('#s-'+k+' img[data-e]')};go();
 P.forEach(b=>b.addEventListener('click',()=>{k=b.dataset.s;go()}));pp.addEventListener('change',()=>document.querySelectorAll('.big img').forEach(i=>i.src=at(i)));
 const put=()=>{const i=pics()[n];big.src=at(i);big.alt=i.alt;cap.textContent=i.dataset.c},step=d=>{n=(n+d+6)%6;put()};
 document.querySelectorAll('.big button').forEach(b=>b.addEventListener('click',()=>{n=pics().indexOf(b.querySelector('img'));put();D.showModal()}));
@@ -84,7 +84,7 @@ const n=diff().length;cnt.textContent=n?n+(n===1?' change':' changes')+' by you'
 const set=(f,v)=>{if(v&&v!==f.dataset.pick)S[f.dataset.k]=v;else delete S[f.dataset.k];try{localStorage.setItem(K,JSON.stringify(S))}catch{}draw()};
 for(const f of F){f.addEventListener('input',()=>set(f,f.value.trim()));f.addEventListener('blur',()=>setTimeout(draw))}
 for(const b of B)b.addEventListener('click',()=>{const f=document.getElementById(b.dataset.for),v=f.value===b.textContent?f.dataset.pick:b.textContent;f.value=v;set(f,v)});
-document.getElementById('copy').addEventListener('click',async()=>{const L=diff().map(f=>{const [n,t]=f.dataset.k.split('|');return t==='note'?n+', note: '+S[f.dataset.k]:n+', tier '+t+': '+S[f.dataset.k]+' (not '+f.dataset.pick+')'}),x=L.length?'My changes to the names (all others as proposed; buildings by today\'s name):\n'+L.join('\n'):'All names as proposed.',o=document.getElementById('out');try{await navigator.clipboard.writeText(x);cnt.textContent='Copied. Paste it in the chat.'}catch{o.hidden=false;o.value=x;o.select()}});
+document.getElementById('copy').addEventListener('click',async()=>{const L=diff().map(f=>{const [n,t]=f.dataset.k.split('|');return t==='note'?n+', note: '+S[f.dataset.k]:n+', tier '+t+': '+S[f.dataset.k]+' (not '+f.dataset.pick+')'}),x=L.length?'My changes to the names (all others as agreed; buildings by today\'s name):\n'+L.join('\n'):'All names as proposed.',o=document.getElementById('out');try{await navigator.clipboard.writeText(x);cnt.textContent='Copied. Paste it in the chat.'}catch{o.hidden=false;o.value=x;o.select()}});
 for(const b of R)b.addEventListener('click',()=>{const o=b.dataset.renOnly==='1';for(const x of R)x.setAttribute('aria-pressed',x===b);for(const n of document.querySelectorAll('.nm'))n.hidden=o&&n.dataset.ren!=='1'});
 draw()}
 </script>
