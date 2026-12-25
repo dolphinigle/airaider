@@ -1136,7 +1136,7 @@ The designer (2026-12-25), verbatim: "yup looks good. pls record as final concep
 
 **Status:** open, v6 · **Reported:** 2026-12-26 (D-1103 point 2598)
 
-The designer (2026-12-26), verbatim: "we are going to remoev (pls note this) those texts in v6. only actual quests have texts. ordinary requests only have the quest giver as flavor". Leave out v5's sentences on requests (`contracts/index.ts` and `contracts/broker.ts`, `o.text` / `r.text`): a goods, relic, loan or captive request shows its giver (`quest-givers.json`) and its data. A quest's text comes from the pool by location, enemy and faction (E-0673), which replaces v5's one `HOOK` a faction (`factions/deals.ts`).
+The designer (2026-12-26), verbatim: "we are going to remoev (pls note this) those texts in v6. only actual quests have texts. ordinary requests only have the quest giver as flavor". Leave out v5's sentences on requests (`contracts/index.ts` and `contracts/broker.ts`, `o.text` / `r.text`): a goods, relic, loan or captive request shows its giver (`quest-givers.json`) and its data. A quest's text comes from the pool by location, enemy and faction (E-0673): `experiments/E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/quest-texts.jsonl`, a line for each place and enemy, 2 texts a faction and 4 for nobody's; " / " in the woods' texts is a line break, which replaces v5's one `HOOK` a faction (`factions/deals.ts`).
 
 ## FT-135 — v6: draw the eighteen envoys, and the nine faction homes
 
