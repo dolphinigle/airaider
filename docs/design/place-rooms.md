@@ -629,7 +629,7 @@ Mercs drink here, served by a Barkeep. Its gold level: Bigger Kegs.
    - *Wine Rack:* a rack of dark bottles
    - *Mead Jugs:* clay jugs of amber mead on a shelf
 4. **Tavern.**
-   - **Upper floors.** A grand white brick room with a long carved bar of dark hardwood in the middle, and red booths down both sides. *Space:* a grand room, a long carved bar in the middle of it and high-backed booths down both sides. *Mood:* rich and lively. *Some of its things:* bottles of liqueur, crystal glasses, silver candlesticks, bowls of fruit.
+   - **Upper floors.** A grand white brick room with a long carved bar of dark hardwood along the back, and red booths full of guests down both sides. *Space:* a grand room, a long carved bar along its back and high-backed booths down both sides. *Mood:* rich and lively. *Some of its things:* bottles of liqueur, crystal glasses, silver candlesticks, bowls of fruit.
    - **Underground.** A white brick tavern in a cavern of glowing stone, with a round hardwood bar in the center and red booths against the rock. *Space:* a tavern in a cavern of glowing stone, a round bar in its center. *Mood:* rich and lively. *Some of its things:* bottles of liqueur, crystal glasses, silver candlesticks, bowls of fruit.
    - *Liqueur Shelf:* small colored bottles before the mirror
    - *Mulled Wine Pot:* a copper pot steaming on the hearth

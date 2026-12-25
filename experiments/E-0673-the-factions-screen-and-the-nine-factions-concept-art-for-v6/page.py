@@ -2,7 +2,7 @@
 import json, os, html
 from PIL import Image
 H = os.path.dirname(os.path.abspath(__file__)); R = H + '/../../'; O = os.path.realpath(H + '/raw') + '/page'; os.makedirs(O, exist_ok=True)
-EV = '/mnt/work/airaider/airaider-events/pics/'; CA = R + 'docs/img/concept-art/'
+EV = '/mnt/work/airaider/airaider-events/pics/'; CA = R + 'docs/img/concept-art/'; NEW = '/mnt/work/airaider/airaider-events/redraw/n0148-1.png'
 E553 = R + 'experiments/' + [d for d in os.listdir(R + 'experiments') if d.startswith('E-0553')][0]
 F = json.load(open(H + '/raw/factions.json')); ONE = {r['id']: r for r in map(json.loads, open(E553 + '/table/final/one.jsonl'))}
 def jpg(src, out, w, q=84):
@@ -14,7 +14,7 @@ FAV = dict(jarldom=172, kingdom=96, empire=655, isles=44, tribes=25, bazaar=12, 
 PEOPLE = dict(jarldom='Northern', kingdom='Western', empire='Eastern', isles='Southern', tribes='Wolfkin', bazaar='Catfolk', woods='Elf', throne='Dragonkin', horde='Orc')
 LEAN = {'Recruit ticket': 'often a recruit', 'Gold': 'often gold', 'Items': 'often potions and tools', 'Goods': 'often goods', None: 'a bit of everything', 'Lootbox': 'often a lootbox', 'XP items': 'often books of experience', 'Relic ticket': 'often a relic', 'Captive ticket': 'often a captive'}
 def tell(p):
-    c = ONE[p[:5]]['cards'][int(p[6]) - 1]; return dict(img=jpg(EV + p + '.png', p, 1200), t=c['title'], x=c['text'].replace('{cookhouse}', 'kitchen'))
+    c = ONE[p[:5]]['cards'][int(p[6]) - 1]; return dict(img=jpg(NEW if p == 'n0148-1' and os.path.exists(NEW) else EV + p + '.png', 'wagon-new' if p == 'n0148-1' else p, 1200), t=c['title'], x=c['text'].replace('{cookhouse}', 'kitchen'))
 D = []
 for f in F:
     Image.open(R + f'v5/public/img/factions/seal-{f["id"]}.webp').convert('RGBA').resize((160, 160)).save(f'{O}/seal-{f["id"]}.png')
@@ -28,19 +28,26 @@ seals = '<div class="nine">' + ''.join(f'<img src="seal-{f["id"]}.png" alt="{f["
 pic = lambda src, alt: f'<button class="z" aria-label="Enlarge: {alt}"><img src="{src}" alt="{alt}" loading="lazy"></button>'
 none = '<div class="none">Nothing drawn yet</div>'
 DRAW = [
- ('The Factions screen', 'The one roughed out above. <b>Start here.</b>', none),
+ ('The Factions screen', 'The one roughed out above, with a small mark for a war or a debt. <b>Start here.</b>', none),
  ('The nine marks', 'Seal, banner and paper for each, in v6’s style. These seals are v5’s.', seals),
  ('The nine homes', 'The snow city, the castle, the city in the trees and so on. Each would be the big picture on its faction’s page, and the place for quests there.', none),
- ('The nine envoys', 'Who brings their jobs. One is drawn, the Northern shieldbearer.', pic(S('quest/snow-wastes/snow-wastes-1-faction-envoy.jpg'), 'The Northern envoy gives a quest')),
- ('War and friendship', 'Two factions in a war, a trade war or a cold war, or allied in one of those three ways. It has to show on both of them.', none),
- ('In debt', 'Below 0 their jobs stop. From −10 their soldiers may come to collect.', none),
- ('A new blueprint', 'The prize when it arrives.', none)]
+ ('The nine envoys', 'Who brings their jobs. One is drawn, the Northern shieldbearer.', pic(S('quest/snow-wastes/snow-wastes-1-faction-envoy.jpg'), 'The Northern envoy gives a quest'))]
 DONE = [
  ('Embassy', 'Where you win their favour', S('screens/building-13-embassy.jpg')),
  ('Their quests', 'On their own paper', S('screens/quest-1-selection.jpg')),
  ('Quests in a war', 'One side gains, the other loses', S('screens/quest-4-complications.jpg')),
- ('Their stories', 'All 90 “first times” and 279 on wars, alliances and raids, each with a picture', D[4]['a']['img'])]
+ ('Their first times', '90 events: first job, gifts, people', D[4]['a']['img']),
+ ('War and friendship', '330 events: brewing, starting, ending', jpg(EV + 'n0002-1.png', 'n0002-1', 1200)),
+ ('Debt', 'Warnings, soldiers at the gate, debts settled', jpg(EV + 'e0057-3.png', 'e0057-3', 1200)),
+ ('A new blueprint', 'Comes with its own event, two for each faction', D[6]['b']['img'])]
 draw = ''.join(f'<li><h3>{i+1}. {t}</h3><p>{x}</p>{p}</li>' for i, (t, x, p) in enumerate(DRAW))
 done = ''.join(f'<figure>{pic(s, t)}<figcaption><b>{t}</b> {x}</figcaption></figure>' for t, x, s in DONE)
-page = open(H + '/page.html').read().replace('/*DATA*/', json.dumps(D, ensure_ascii=False).replace('</', '<\\/')).replace('<!--DRAW-->', draw).replace('<!--DONE-->', done)
+LOC = {l['dir']: l['name'] for l in json.load(open(R + 'v5/src/engine/data/locations.json'))['locations']}
+from core import CORE
+Q = {v: [dict(dir=d, foe=e, t=t) for d, e, t in r] for v, r in CORE.items()}
+def card(v, name, c, seal, line=''):
+    return f'<article style="background:{c["light"]};color:{c["ink"]}"><h3>{seal}{name}</h3>' + (f'<div class="sam"><small>The sample from their story</small><p>{html.escape(line).replace(" / ", "<br>")}</p></div>' if line else '') + ''.join(f'<div><small>{"War with the " if q["foe"] in LOCF else ""}{q["foe"]}, {LOC[q["dir"]][0].lower() + LOC[q["dir"]][1:]}</small><p>{html.escape(q["t"]).replace(" / ", "<br>")}</p></div>' for q in Q[v]) + '</article>'
+LOCF = {f['name'] for f in F}
+ask = ''.join(card(f['id'], f['name'], f['colors'], f'<img src="seal-{f["id"]}.png" alt="">', f['line']) for f in F) + card('none', 'No faction', dict(light='#efe3c6', ink='#2a1c08'), '')
+page = open(H + '/page.html').read().replace('/*DATA*/', json.dumps(D, ensure_ascii=False).replace('</', '<\\/')).replace('<!--ASK-->', ask).replace('<!--DRAW-->', draw).replace('<!--DONE-->', done)
 open(O + '/index.html', 'w').write(page); print(sum(os.path.getsize(f'{O}/{x}') for x in os.listdir(O)) // 1024, 'KB', len(os.listdir(O)), 'files')

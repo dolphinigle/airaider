@@ -1,4 +1,4 @@
-"""A room of rooms.txt, drawn: python3 demo.py ask <id> -> the measure picture and the prompt for E-0664 api.py; demo.py put <id> -> the room with its people. id: the name, -below underground."""
+"""A room of rooms.txt, drawn: python3 demo.py ask <id> -> the measure picture and the prompt for E-0664 api.py; demo.py lift <id> -> the call that lifts its front piece; demo.py put <id> -> the room with its people. id: the name, -below underground."""
 import sys, re, os, glob, pathlib, tempfile, importlib.util, numpy as np; import rooms as R, place_five as F, cast as C; from PIL import Image, ImageDraw
 H = os.path.dirname(os.path.abspath(__file__)); DEP = {'front': (48, 92), 'a bit back': (43, 85), 'far back': (38, 78), 'up at the back': (34, 66)}   # height of a 185 cm person, feet, % of the picture
 MOVED = {'comfortable-captive-yard': [(23, (37, 75), False), (34, (48, 94), False), (69, (37, 74), True), (88, (46, 90), True), (56, (48, 94), True)],
@@ -12,14 +12,24 @@ MOVED = {'comfortable-captive-yard': [(23, (37, 75), False), (34, (48, 94), Fals
  'warm-dormitory': [(62, (40, 79), False), (16, (48, 95), False), (46, (48, 95), False), (75, (48, 95), True), (30, (41, 80), False)],
  'knights-quarters': [(13, (42, 81), False), (23, (48, 96), False), (46, (48, 95), False), (69, (48, 95), True), (87, (46, 92), True)],
  'officers-dormitory': [(13, (42, 82), False), (84, (48, 95), True), (57, (48, 95), True), (29, (48, 95), False), (72, (42, 82), True)],
+ 'taproom': [(40, (48, 69), False), (22, (47, 96), False), (86, (46, 94), True), (70, (46, 92), True), (53, (46, 90), False)],
+ 'cozy-taproom': [(69, (47, 70), True), (19, (47, 95), False), (45, (46, 91), True), (59, (47, 96), True), (32, (45, 88), False)],
+ 'minstrels-taproom': [(23, (50, 71), False), (56, (47, 96), True), (89, (46, 95), True), (73, (47, 94), True), (39, (46, 90), False)],
+ 'tavern': [(53, (40, 56), False), (22, (47, 95), False), (82, (46, 91), True), (64, (47, 95), True), (40, (46, 90), False)],
  'dormitory': [(50, (43, 85), False), (14, (48, 92), False), (32, (38, 78), False), (83, (48, 93), True), (67, (38, 78), True)],
  'shrine-below': [(57, (42, 82), True), (33, (48, 94), False), (70, (42, 83), True), (45, (47, 93), False), (81, (48, 94), True)],
  'menagerie-below': [(51, (39, 77), False), (80, (46, 91), True), (25, (39, 76), False), (39, (48, 94), False), (65, (47, 92), True)]}   # id -> [(across, (height, feet), left)] in the cast's order, after the drawing
 IDS = {re.sub('[^a-z]+', '-', r['name'].lower()) + ('-below' if r['v'] == 'underground' else ''): r for r in R.load()}
 def people(i):
     r = IDS[i]; P = [(a, DEP[d], f == 'left') for _, a, d, f in R.places(r)]; return [(k, f, x, h, y, l) for (k, f), (x, (h, y), l) in zip(C.five(r['b']), MOVED.get(i, P))]
-def stand(im, i):
-    for p in sorted(people(i), key=lambda p: p[4]): print(p[0], p[1], F.put(im, *p))
+def stand(im, i, fr=None):   # fr: the front piece; who stands lower than its foot stands in front of it
+    P = sorted(people(i), key=lambda p: p[4]); A = fr and np.asarray(fr)[..., 3] > 128; W, H = im.size
+    foot = lambda p: max((np.flatnonzero(c)[-1]/H*100 for c in A[:, int(max(0, p[2]-6)*W/100):int(min(100, p[2]+6)*W/100)].T if c.any()), default=101)
+    late = [p for p in P if fr and p[4] > foot(p)]
+    for p in P:
+        if p not in late: print(p[0], p[1], F.put(im, *p))
+    if fr: im.alpha_composite(fr)
+    for p in late: print(p[0], p[1], F.put(im, *p), 'before the front piece')
     return im
 def frame(f): im = Image.open(f'{F.X}/raw/pics/tall/{f}').convert('RGB'); return im.crop((0, im.height-1728, im.width, im.height)).resize((1672, 941), Image.LANCZOS).convert('RGBA')
 def load(p, n): s = importlib.util.spec_from_file_location(n, p); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
@@ -32,18 +42,27 @@ def bars(i):   # the front piece's own picture, bars alone on magenta, laid over
     a = np.asarray(frame(f'{i}-bars.png').convert('RGB')).astype(float); al = np.clip((np.abs(a-[255, 0, 255]).sum(-1)-70)/110, 0, 1); ex = np.clip(np.minimum(a[..., 0], a[..., 2])-a[..., 1]-4, 0, None)
     a[..., 0] -= ex; a[..., 2] -= ex   # the magenta's light on the iron
     print('bars cover %.1f%%' % (100*(al > .5).mean())); return Image.fromarray(np.dstack([a, al*255]).clip(0, 255).astype('uint8'), 'RGBA')
-def front(i):   # a solid front piece (a battlement, a counter): the shape from its own picture (<id>-front, the room with all the rest magenta), the pixels the room's own
-    a = np.asarray(frame(f'{i}-front.png').convert('RGB')).astype(float); al = np.clip((np.abs(a-[255, 0, 255]).sum(-1)-70)/110, 0, 1); w = np.asarray(frame(f'{i}.png').convert('RGB')).astype(float)
-    print('front piece covers %.1f%%, off by %.0f of 255' % (100*(al > .5).mean(), np.abs(a-w).mean(-1)[al > .9].mean())); return Image.fromarray(np.dstack([w, al*255]).astype('uint8'), 'RGBA')
+def lined(f, w):   # the lifted piece may come back moved or a little larger: the scale and shift whose colours fit the room best, coarse then fine
+    W, H = w.size; R = np.asarray(w).astype(float)
+    def at(k, x, y): c = Image.new('RGB', (W, H), (255, 0, 255)); c.paste(f.resize((round(W*k), round(H*k)), Image.BILINEAR), (x, y)); return c
+    def off(k, x, y, st): a = np.asarray(at(k, x, y))[::st, ::st].astype(float); m = np.abs(a-[255, 0, 255]).sum(-1) > 150; return np.abs(a-R[::st, ::st]).mean(-1)[m].mean()
+    best = min((off(k, x, y, 8), k, x, y) for k in (.97, 1, 1.03) for x in range(-60, 61, 12) for y in range(-36, 37, 12))
+    for st, d, dk in ((6, 6, .01), (4, 3, .005), (3, 1, 0)): _, k, x, y = best; best = min((off(q, x+u*d, y+v*d, st), q, x+u*d, y+v*d) for q in {k-dk, k, k+dk} for u in (-1, 0, 1) for v in (-1, 0, 1))
+    print('front piece: off by %.0f of 255, scale %.2f, moved %d,%d' % best); assert best[0] < 45, 'the lifted piece does not fit the room: lift it again'; return at(*best[1:])
+def front(i):   # a solid front piece (a bar, a counter): the shape from its own picture (<id>-front, the room with all the rest magenta), the pixels the room's own
+    w = frame(f'{i}.png').convert('RGB'); a = np.asarray(lined(frame(f'{i}-front.png').convert('RGB'), w)).astype(float); al = np.clip((np.abs(a-[255, 0, 255]).sum(-1)-70)/110, 0, 1)
+    return Image.fromarray(np.dstack([np.asarray(w).astype(float), al*255]).astype('uint8'), 'RGBA')
+LIFT = 'Edit the attached picture, a room of a side-view game: keep {} exactly as it is, every pixel in its place, with only what stands on its top or on the floor right in front of it. Paint all the rest of the picture over with one flat, even magenta, #FF00FF: the wall, shelves, barrels and bottles behind it, the floor, the furniture, the people. The frame stays the same: nothing is moved, enlarged or drawn again.\n'
 if __name__ == '__main__':
     k, i = sys.argv[1:3]
+    if k == 'lift':   # after the room is drawn: the second call's prompt and picture -> api.py <id>-front:raw/mercs/<id>-whole.png
+        f = IDS[i]['front']; Image.open(f'{F.X}/raw/pics/tall/{i}.png').convert('RGB').save(f'{F.X}/raw/mercs/{i}-whole.png'); open(f'{F.X}/prompts/{i}-front.txt', 'w').write(LIFT.format(f[0].lower() + f[1:])); sys.exit()
     if k == 'ask':
         im = Image.new('RGBA', (1672, 941), (214, 212, 208)); ImageDraw.Draw(im).rectangle([0, 62*9.41, 1672, 941], fill=(176, 172, 166)); stand(im, i)
         t = Image.new('RGB', (1672, 1115), (214, 212, 208)); t.paste(im.convert('RGB'), (0, 174)); t.save(f'{F.X}/raw/mercs/{i}.png'); open(f'{F.X}/prompts/{i}.txt', 'w').write(R.text(IDS[i]))
     else:   # put: the outdoors cut out and the game's land laid behind it, the people, then the front piece
         im = frame(f'{i}-open.png' if os.path.exists(f'{F.X}/raw/pics/tall/{i}-open.png') else f'{i}.png'); im.convert('RGB').resize((2560, 1440), Image.LANCZOS).save(f'{F.X}/raw/mercs/{i}-empty.png')
         if IDS[i]['back'] not in ('rock', 'sea'): im = land(im, IDS[i]['back'] != 'windows')
-        im.convert('RGB').resize((2560, 1440), Image.LANCZOS).save(f'{F.X}/raw/mercs/{i}-land.png'); im = stand(im, i)
+        im.convert('RGB').resize((2560, 1440), Image.LANCZOS).save(f'{F.X}/raw/mercs/{i}-land.png'); im = stand(im, i, front(i) if os.path.exists(f'{F.X}/raw/pics/tall/{i}-front.png') else None)
         if os.path.exists(b := f'{F.X}/raw/pics/tall/{i}-bars.png'): im.alpha_composite(bars(i))
-        if os.path.exists(f'{F.X}/raw/pics/tall/{i}-front.png'): im.alpha_composite(front(i))
         im.convert('RGB').resize((2560, 1440), Image.LANCZOS).save(f'{F.X}/raw/mercs/{i}-put.png')

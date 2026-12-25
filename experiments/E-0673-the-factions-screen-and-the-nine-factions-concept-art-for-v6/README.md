@@ -26,9 +26,22 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 - **Stories:** v5's `faction-events.json` is empty, but v6's event set has them, each event with a picture (E-0553 `table/final/one.jsonl`, pictures `airaider-events/pics/<id>-<telling>.png`): 90 first times, 216 starts and 54 ends of a conflict or alliance, 9 raid warnings. More in `four.jsonl`.
 - **Drawn:** the Embassy, quests on their papers, quests in a conflict, one envoy.
 
-**To draw (Claude's list, waiting for the designer):** the Factions screen; the nine marks; the nine homes (already wanted by the world map, `world-map.artifact.html` "Faction homes"); the nine envoys; war and friendship; in debt; a new blueprint.
+**To draw (Claude's list, waiting for the designer):** the Factions screen; the nine marks; the nine homes (already wanted by the world map, `world-map.artifact.html` "Faction homes"); the nine envoys. **Taken off the list** after the designer: "wait, war and friendship between factions arent they already drawn by events? same with debt?" Yes: 330 events on conflicts and alliances (60 brewing, 216 starting, 54 ending), 9 where a faction comes to collect, 9 raid warnings, all with pictures; and, Claude's reading, a new blueprint (18 events) the same way. On the Factions screen they only need a small mark.
 
 **Starting point (Claude's):** the Factions screen, one faction at a time: the nine down the left, the home as a big picture, its paper at the right, the steps along the bottom. The favour a player works for stays on the Embassy's screen, as in v5.
+
+**The texts (point 2579), now the work.** v5 has one request text a faction and none for wars. The goal: 100 general texts a faction (900) and 5 for each asking faction, other side and kind of war (72 x 3 x 5 = 1,080). `texts.py` holds the first samples, 81, Claude's own, on the page: four ordinary requests, one a kind of war, one when they like the company, one when it owes them.
+- *Claude's:* a request is written for its enemy type and leaves the place out, since the card shows it; no counts of enemies.
+- A Trade war deals Supply and relic requests, a Cold war merc loans and captive sales (points 390, 391): their texts ask for goods, or for somebody, never a fight. Where v5 deals a fight for them because there is no Contracts Office (point 1444), it needs a War text instead.
+- Then: the designer's look, a pilot of the real writer's script, the rest ([prompts.md](../../docs/design/prompts.md)).
+
+**By location, enemy and faction (point 2580).** 360 locations, 1,568 location and enemy pairs, 13,977 combinations with the asking faction (none against its own people); one each 13,977 texts, two each 27,954. Quests of no faction get four each: 6,272. With 720 for Trade and Cold wars: 34,946 in all, or 20,969 at one each for the factions. 1,080 of them are against another faction's own forces: those are the War texts. A company sees about one faction deal a week (point 407), two in three of them quests. The designer: v5's places are final.
+
+**The writer (point 2585):** `quests.py`, Opus medium, a voice at a time, resumes. `python3 quests.py pilot` -> `raw/quests/pilot/` (50 texts, 4 lanes, under a minute, on the page); `LANES=4 python3 quests.py all` -> `raw/quests/all/`; `check`. Seen in the pilot: one place told alike by many voices (the ghosts of the Abyss are "our own fallen" for six of ten). *To do before the bulk:* each writer also gets what the other voices said of that place and enemy.
+
+**The core samples (point 2589):** `core.py`, five a faction beside its story's line, six for nobody's; `quests.py` gives them to the writer and holds each voice to the length of its own line (`span`). The first pilot had one limit for all, 10 to 35 words, and every voice filled it: the Tribes wrote 28 words beside a sample of 10. They wait for the designer's check; then the bulk.
+
+**The wagon picture:** `airaider-events/redraw/n0148-1.png` (3 tries, $0.13); it goes into `pics/` when the designer accepts it.
 
 ## Verdict
 

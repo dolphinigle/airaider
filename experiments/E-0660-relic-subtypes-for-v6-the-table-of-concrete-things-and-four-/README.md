@@ -35,7 +35,7 @@ The designer (D-1103 point 2353): the relic subtypes are designed next, before l
 
 **Next:** "START HERE" below.
 
-## The effects for v6 (points 2558 to 2575): START HERE
+## The effects for v6 (points 2558 to 2591): START HERE
 
 **Settled by the designer:**
 - **Value 1★:** the 21 skills, +0.5 level a star.
@@ -54,10 +54,16 @@ For v6's builder: the Reliquary multiplies every effect (up to x1.3), so Prodigy
 
 **NEXT: the things for each effect,** below.
 
-**The goal for the pictures (point 2575, the designer's):** two drawings for every pair of (subtype, effect), four relics to a sheet (nine was weighed and dropped: "9 has issues with ai not drawing them nicely").
+**The art style is colour woodcut (points 2578, 2583, 2584).** Picked over clean cel; both are on the page's first tab, Art styles, twelve relics each. Fine woodcut, watercolour and painted were out before. The prompt to use: `prompts/st-wood-1.txt`, changing only the four objects.
+- **How it is made:** `style.py` writes the prompts (one frame, only the style paragraph changes) and `jobs-style.txt`; `python3 api.py jobs-style.txt [id…]` draws (1536 px, $0.077 a sheet, about 45 s); `python3 cutst.py [way…]` cuts by alpha; `mockst.py` sets each style's relics into the accepted relic page and writes `raw/page/style-<way>.json`. The page without its relics is `st-plate`, a redraw used only inside the relics' own boxes; every other pixel is the accepted picture.
+- **Clean cel took three rounds** (the designer on the first: "doesnt look like clean cel at all"). Clean Cel B's own words and the sprites' `rendering` both give a soft painted render on lone objects, with an E-0585 picture attached too (Haiku 3 to 5 of 10). What helped: drop "richly detailed", ask for two tones, and say that fur, leaves, folds and wood grain are "a few big simple drawn shapes, each with one crisp shadow" (`st-celq`, 7 on the first sheet; `st-celp` is purer, 8, but plain like a sticker).
+- **Seen (Haiku):** no paste faults or broken relics. All twelve cel relics together score 6: it finds the tapestry, the ruby and the folding screen still soft and without outlines.
+- Cost of the style rounds: about $2.
 
-**Waiting for the designer, Claude's proposal:** 12 subtypes, two a Type (Chair, Chest; Hat, Cloak; Weapon, Tool; Charm, Bottle; Book, Scroll; Statue, Painting), kinds that can carry any effect, x 34 looks (21 skills, a building using its skill's; 5 attributes; Damage, HP; the six of Value 4★) x 2 = 816 drawings, 204 sheets, about $18 at $0.08 a sheet with a tenth redrawn. All 66 effects apart: 1,584, about $35. v5's 34 subtypes: 2,312, about $51. The two drawings of a pair are two different things (Cooking + Weapon: a cleaver, a roasting fork). **Then:** three effects written in full (72 things) for the designer to check, one test sheet, the rest.
-
-**The subtypes:** the things for each effect (`table.txt` as the stock, 300), then the relic share (R72) again on paper. *Claude's proposals, not answered:* a building effect uses its skill's things; a relic with several bonuses takes the thing of its rarest one when it is made; a rerolled relic turns into a new thing; any star for any subtype.
+**The relics to write and draw (points 2588, 2591, the designer's):** the six Types and the subtypes are gone; nothing read them. Instead the offline AI writes, for every effect at 2, 3, 4 and 5★, **two relics: a type** (a plain generic name such as "Enchanted Cooking Pot") **and its look**, the concept its icon is drawn from. The in-game AI gets the type, so it knows what the thing is, and writes the flavour text.
+- **How many:** 66 effects x 4 stars x 2 = 528 icons, 132 sheets of four, about $12 with redraws. With buildings sharing their skill's: 34 x 4 x 2 = 272, 68 sheets, about $6.
+- *Claude's proposals, not answered:* all 66 apart; the higher the star, the finer the thing; a half star takes the star below and a 1★ relic the 2★ icons; a relic with several bonuses takes the thing of its rarest one when it is made; a rerolled relic turns into a new thing.
+- E-0553's 136 gift events that name a relic's kind ("a sword", `deals-gifts.jsonl`) find it by the type's words.
+- Next: three effects written in full for the designer (24 relics), one test sheet, then the rest; then the relic share (R72) again on paper. `table.txt` (300 draft things) is stock. Subtype plans before this: points 2575, 2587.
 
 **The page:** https://claude.ai/artifact/ANrUnFmrj5a6UTJdu9sHTN, first tab Effects for v6 (`ideas.json`, `effects.mts`, `page.html`; to update: copy `page.html` to `raw/page/index.html`, run `effects.mts` from v5/, `check.cjs`, then `publish_files` with index.html, effects.json and ideas.json). Folder 1 is behind main: work in `tools/code-checkout.sh` with `sparse-checkout add` of E-0660 and E-0648's `tiers.txt`.

@@ -387,6 +387,7 @@ Rules:
 - **Changing part of a planned cast (crocodiles into the dragonkin men): count the share over all plans, let an AI choose WHO by role and story from the undrawn rows, and let code only count and compare the files before and after.** 171 of 2,869 in 44 s, no drawn row touched (E-0553)
 
 - **Picture sentences for a painter: plain words, no comparisons.** "As if greeting a giant cousin" was drawn as a second animal and the weapon vanished; "a giant standing stone hammer" became a pillar. Read side by side across the races, 810 rows gave 50 repeats in the first read and 45 looser ones in the second. (E-0668)
+- **A lone object comes out as clean cel only when its detail is asked for as shapes.** Clean Cel B's words gave a soft painted render on relics, even with an accepted-style picture attached; two tones, dark ink outlines and "fur, leaves, folds and wood grain are a few big simple drawn shapes, each with one crisp shadow" raised Haiku's score from 3 to 7 of 10 (E-0660)
 
 ## Doesn't work
 
