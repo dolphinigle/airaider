@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Relic subtypes</title>
-<meta name="claude:search" content="Relics of a fantasy game. The first tab lists every effect a relic can have, with sizes, chances and the buildings behind each skill. The other tabs are a draft of 300 relic subtypes: furniture, clothing, metalwork, baubles, literature and artwork, some with a painted picture.">
+<meta name="claude:search" content="Relics of a fantasy game. The first tab holds ideas for new relic effects, the second every effect a relic has today, with sizes, chances and the buildings behind each skill. The other tabs are a draft of 300 relic subtypes: furniture, clothing, metalwork, baubles, literature and artwork, some with a painted picture.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;600&family=Spectral+SC:wght@700&display=swap">
 <style>
@@ -29,7 +29,7 @@ td small{display:block;font-size:14px;color:var(--sub)}
 <script>{
 const TYPES=['Furniture','Clothing','Metalwork','Baubles','Literature','Artwork'];
 const TEST=['katana','grandfather-clock','harp','pearl-necklace','hourglass','tricorn-hat','music-box','orc-war-mask'];
-let data=[],pics={},fx;
+let data=[],pics={},fx,idea;
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
 const m=document.getElementById('m'),n=document.getElementById('n');
 // a row: [type, kind, name, look, picture or '']
@@ -62,14 +62,30 @@ const effects=()=>{
   m.append(el('h2','','How many bonuses a relic starts with'),table(['Relic','One','Two','Three'],[1,2,3,4,5].map(k=>[k+'★',...s[k].map(x=>x?x+'%':'never')])));
   m.append(el('p','t','A reroll orb replaces every bonus on a relic. An exalt orb adds one to an empty place, up to three.'));
 };
+// the ideas for v6, from ideas.json
+const ideas=()=>{
+  const all=fx.skills.flatMap(s=>s.buildings.map(b=>({...b,skill:s.name}))),on=all.filter(b=>b.toggles),off=all.filter(b=>!b.toggles),w=idea.weights,h=x=>m.append(el('h2','',x)),p=x=>m.append(el('p','t',x)),tag=t=>t==='now'?'In the game now':t==='new'?'New':'Moved from Value 4★';
+  m.append(el('h1','','Relic effects for v6: ideas'));p('Nothing here is final. New sizes are first guesses.');
+  m.append(table(['Opens at','Effects','How many','Chance of each bonus'],[['Value 1★','Skills',String(w[0]),idea.share[0]+'%'],['Value 2★','Buildings with toggles',[String(on.length),'42 today'],idea.share[1]+'%'],['Value 3★','Attributes, whole kinds of building, Damage, HP',[String(w[2]),'5 today'],idea.share[2]+'%'],['Value 4★','Special ones',[String(w[3]),'4 today'],idea.share[3]+'%']]));
+  p(`The chances are for a relic of Value 4★ or more. Every Value 3★ and 4★ effect is equally likely, about ${idea.each}% each.`);
+  h(`Value 2★: the ${on.length} buildings with toggles`);p('+6% a star on the holder’s own work there, as now.');
+  const kinds=[['Prestige','Prestige'],['Gatherers','Gatherers'],['Workshops','Workshops'],['Captives','Captives'],['Quest and other','Others']];
+  m.append(table(['Kind','How many','Buildings'],kinds.map(([k,x])=>{const l=on.filter(b=>b.kind===k);return [x,String(l.length),l.map(b=>b.name.join(' / ')).join(', ')]})));
+  p(`The ${off.length} that lose it, having no toggles: ${off.map(b=>b.name.join(' / ')).join(', ')}.`);
+  const T=(k)=>m.append(table(['Effect','Per star','At 5★','Who it helps',''],idea[k].map(r=>[r[0],r[1],r[2],r[3],tag(r[4])])));
+  h(`Value 3★: ${w[2]} effects`);T('three');
+  h(`Value 4★: ${w[3]} effects`);T('four');
+  h('Left out, because you turned them down before');p('Faster XP, faster healing, lighter injuries, better loot, better at every quest check, friendships, extra fight abilities, and Prestige from relics.');
+};
 const show=k=>{
   for(const b of n.children)b.setAttribute('aria-pressed',b.dataset.k===k);
   m.replaceChildren();scrollTo(0,0);
+  if(k==='ideas')return ideas();
   if(k==='fx')return effects();
   if(k==='test'){const g=el('div','g big');for(const p of TEST){const r=data.find(r=>r[4]==='pics/'+p+'.webp');if(r)g.append(card(r))}m.append(g);return}
   let g,last;
   for(const r of data.filter(r=>r[0]===k)){if(r[1]!==last){last=r[1];m.append(el('h2','',last));g=el('div','g');m.append(g)}g.append(card(r))}
 };
-for(const [k,x] of [['fx','All effects'],['test','Test pictures'],...TYPES.map(t=>[t,t])]){const b=el('button','',x);b.dataset.k=k;b.onclick=()=>show(k);n.append(b)}
-Promise.all(['subtypes.json','pics.json','effects.json'].map(f=>fetch(f).then(r=>r.json()))).then(([d,p,e])=>{data=d;pics=p;fx=e;show('fx')}).catch(()=>m.append(el('p','','The list did not load. Reload the page.')));
+for(const [k,x] of [['ideas','Ideas for v6'],['fx','Effects today'],['test','Test pictures'],...TYPES.map(t=>[t,t])]){const b=el('button','',x);b.dataset.k=k;b.onclick=()=>show(k);n.append(b)}
+Promise.all(['subtypes.json','pics.json','effects.json','ideas.json'].map(f=>fetch(f).then(r=>r.json()))).then(([d,p,e,i])=>{data=d;pics=p;fx=e;idea=i;show('ideas')}).catch(()=>m.append(el('p','','The list did not load. Reload the page.')));
 }</script></body></html>

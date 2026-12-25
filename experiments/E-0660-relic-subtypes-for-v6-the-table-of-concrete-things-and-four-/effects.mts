@@ -2,6 +2,7 @@
 // Usage, from v5/: npx tsx ../experiments/E-0660-*/effects.mts
 import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
 import { P, terrorScale } from '../../v5/src/engine/params';
+import * as DATA from '../../v5/src/engine/data';
 import { ALL_SKILLS, isBattleSkill, SKILL_ATTR, ATTR_NAME } from '../../v5/src/engine/data/content';
 import { RELIC_MODS, HALF_STARS, RELIC_MOD_BUILDINGS } from '../../v5/src/engine/data/relicMods';
 import { tierOdds, boxIr } from '../../v5/src/engine/loot/table';
@@ -17,7 +18,9 @@ const share = (star: number, val: number) => {
   for (const d of RELIC_MODS) if (val >= modGate(d)) for (const x of HALF_STARS) if (x <= star && hasEntry(d, x)) { const y = (o[entryTier(d, x)] ?? 0) * (P.relic.kindWeight[d.kind] ?? 1); w[d.kind] = (w[d.kind] ?? 0) + y; t += y; }
   return KINDS.map(k => +((100 * (w[k] ?? 0)) / t).toFixed(1));
 };
-const b = RELIC_MOD_BUILDINGS.map(n => { const j = jobsOf(n).find(j => j.kind === 'worker')!; if (!v6[n]) throw new Error('no v6 name: ' + n); return { was: n, name: v6[n]!, job: j.name, who: j.who ?? 'any', skill: j.skill! }; });
+// the buildings with toggles (goods used for more output; a Morale building's goods are no toggles, D-1103 point 1082)
+const TOG = new Set((Object.values(DATA).find((x: any) => Array.isArray(x?.toggles) && x.toggles[0]?.building) as any).toggles.map((t: any) => t.building));
+const b = RELIC_MOD_BUILDINGS.map(n => { const j = jobsOf(n).find(j => j.kind === 'worker')!; if (!v6[n]) throw new Error('no v6 name: ' + n); return { was: n, kind: DATA.BUILDINGS[n]!.category, toggles: TOG.has(n), name: v6[n]!, job: j.name, who: j.who ?? 'any', skill: j.skill! }; });
 const z = P.relic.size;
 const out = {
   counts: Object.fromEntries(KINDS.map(k => [k, RELIC_MODS.filter(d => d.kind === k).length])), total: RELIC_MODS.length,
@@ -28,5 +31,8 @@ const out = {
   skills: ALL_SKILLS.map(s => ({ name: s, battle: isBattleSkill(s), buildings: b.filter(x => x.skill === s) })),
 };
 if (out.skills.reduce((a, s) => a + s.buildings.length, 0) !== b.length) throw new Error('a building fell out');
+// v6's proposal: the building effects stay as common together as now (16 mods' weight), every other effect weighs 1
+const ideas = JSON.parse(fs.readFileSync(path.join(H, 'ideas.json'), 'utf8')), n3 = ideas.three.length + 4, w = [21, 16, n3, ideas.four.length], T = w.reduce((a, x) => a + x, 0);
+fs.writeFileSync(path.join(H, 'raw/page/ideas.json'), JSON.stringify({ ...ideas, weights: w, share: w.map(x => +((100 * x) / T).toFixed(0)), each: +(100 / T).toFixed(1) }, null, 1));
 fs.writeFileSync(path.join(H, 'raw/page/effects.json'), JSON.stringify(out, null, 1));
-console.log(JSON.stringify({ ...out, skills: out.skills.map(s => `${s.name}: ${s.buildings.map(x => x.name.join('/')).join(', ')}`) }, null, 1));
+console.log(b.filter(x => x.toggles).length, 'with toggles; without:', b.filter(x => !x.toggles).map(x => x.name[0]).join(', '), w);
