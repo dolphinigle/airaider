@@ -1,6 +1,6 @@
 """Cuts and shrinks every picture the working screens use -> mock/play/art + mercs.js. Usage: art.py"""
 import os, sys, glob, json, random, shutil
-from PIL import Image
+from PIL import Image, ImageOps
 import numpy as np
 from scipy import ndimage as nd
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(H); O = 'mock/play/art'; os.makedirs(O, exist_ok=True)
@@ -12,7 +12,7 @@ def save(im, n, w=None, q=88):
 g = lambda n: Image.open(f'raw/pics/g-{n}.png')
 f = g('frame').convert('RGBA'); a = np.asarray(f)[..., 3] > 128; ys, xs = np.nonzero(a); bx = (xs.min(), ys.min(), xs.max() + 1, ys.max() + 1); f = f.crop(bx)
 l, k = nd.label(np.asarray(f)[..., 3] < 128); o = nd.find_objects(l)[l[f.height // 2, f.width // 2] - 1]; hole = [o[1].start / f.width, o[0].start / f.height, o[1].stop / f.width, o[0].stop / f.height]
-save(f, 'frame', 1200); c = g('cloth').convert('RGBA'); save(c.crop(c.getbbox()), 'cloth', 1000)
+save(f, 'frame', 1200); c = g('cloth').convert('RGBA'); c = c.crop(c.getbbox()); w = c.width // 2; m = Image.new('RGBA', (w * 2, c.height)); m.paste(c.crop((0, 0, w, c.height)), (0, 0)); m.paste(ImageOps.mirror(c.crop((0, 0, w, c.height))), (w, 0)); m = m.crop(m.getbbox()); save(m, 'cloth', 1000)  # its lifted right corner showed the frame: the left half, mirrored
 im = g('items').convert('RGBA'); w, h = im.width / 4, im.height / 2
 for i, n in enumerate(('any', 'raise', 'orb', 'exalt', 'trade', 'attack', 'annul', 'men')):
     p = im.crop((int(i % 4 * w), int(i // 4 * h), int((i % 4 + 1) * w), int((i // 4 + 1) * h))); save(p.crop(p.getbbox()), 'it-' + n, 260)
