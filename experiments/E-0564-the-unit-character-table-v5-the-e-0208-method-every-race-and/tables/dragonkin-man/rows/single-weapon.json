@@ -148,5 +148,42 @@
   "kit": "a heavy scimitar with a broad, deeply curved blade, a gilt hilt and a magenta silk tassel",
   "variant": "heavy scimitar",
   "work": "Roguery: charms and entertains the guests as a courtier at the Salon"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-5",
+  "name": "Dragonkin crocodile river war god",
+  "archetypeFamily": "divine entity",
+  "twist": "An old crocodile river god of war who walks the earth again with his bronze sickle-sword.",
+  "personality": "majestic, proud, commanding, ageless",
+  "expression": "a calm, regal look down the snout",
+  "face": "a true crocodile head: a long, broad, heavy crocodile snout with raised nostrils at its tip, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down the back of his neck, no horns, smooth sides to his head, no ears, no head hair, glossy deep-green scales edged in gold, a golden lower jaw and throat, glowing gold eyes with slit pupils, red ochre stripes painted on the snout",
+  "body": "bara",
+  "bodyText": "a towering, godlike bara build, a massive chest, sculpted abs, mighty arms and thighs, glossy deep-green scales edged in gold with a golden scaled chest and belly, rows of bony ridges down his back, a mighty deep-green crocodile tail with gold-edged ridges",
+  "mark": "",
+  "heightCm": 200,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "tribal loincloth, feathers and beads",
+  "clothes": "a tall mane of red and turquoise feathers behind the shoulders, a broad collar of bone, turquoise and gold beads over a bare painted chest, gold and bone arm bands with hanging feathers, a woven red loincloth with a beaded belt, beaded bands under the knees, bare clawed feet",
+  "palette": [
+   [
+    "feather turquoise",
+    "#1fa7a0"
+   ],
+   [
+    "ochre red",
+    "#b5402a"
+   ],
+   [
+    "bead bone",
+    "#efe4c8"
+   ]
+  ],
+  "kit": "a great bronze sickle-sword",
+  "variant": "bronze sickle-sword",
+  "work": "pillories: keeps the locked thralls meek"
  }
 ]

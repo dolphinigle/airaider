@@ -121,7 +121,7 @@ def prompts(ids):
             h = next((c for c in re.split('[,;]', L[i]['look']) if m and re.search(r'\bhorns?\b', c)), ''); g = h.strip()
             if g and not re.search(r'dragon horn|no horns|bull|bison|buffalo|\box\b|yak|aurochs|\bram\b|antler|stag', g): assert g in p, (i, g); p = p.replace(g, re.sub(r'\b(horns?)\b', r'dragon \1', g, count=1), 1)
             a = 'the skin never shows.'; assert p.count(a) == 1, i; two = ' He has two matching %s, one on each side of his head.' % ('antlers' if 'antler' in L[i]['look'] else 'horns') if re.search(r'\b(?:horns|antlers)\b', L[i]['look']) and not re.search(r'no horns|snapped|broken|\bstump|\bstub\b', L[i]['look']) else ''  # "horns in one long backward curve" was drawn as a single horn ("extremely weird", the designer, 2026-12-23)
-            p = p.replace(a, a + two + " His head is a beast's head: a full, heavy muzzle juts out well in front of his eyes.")  # one was drawn with a man's flat face (the designer, 2026-12-23, E-0625)
+            p = p.replace(a, a + two + " His head is a beast's head: a full, heavy %s juts out well in front of his eyes." % ('snout' if 'true crocodile head' in L[i]['look'] else 'muzzle'))  # one was drawn with a man's flat face (the designer, 2026-12-23, E-0625)
         open(f'{O}/prompts/{i}.txt', 'w').write(p)
 def noears(s): return ', '.join(c for c in s.rstrip('.').split(', ') if not re.search(r'\bears\b', c)) if RACE == 'elf' else s
 def ears():

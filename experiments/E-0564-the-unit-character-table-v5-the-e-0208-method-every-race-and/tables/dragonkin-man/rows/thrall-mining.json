@@ -227,5 +227,50 @@
   "restraint": "none",
   "jobPiece": "a short shovel",
   "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-6",
+  "name": "Dragonkin crocodile rock-breaker thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A betrayed crocodile soldier who breaks rock without a word and remembers who sent him here.",
+  "personality": "grim, silent, bitter, enduring",
+  "expression": "a grim, tired glare",
+  "face": "a true crocodile head: a long, broad, heavy crocodile snout with raised nostrils at its tip, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down the back of his neck, no horns, smooth sides to his head, no ears, no head hair, rough stone-grey scales dusted with rust-red, a pale grey lower jaw and throat, dull yellow eyes with slit pupils; one old burn mark across the left cheek",
+  "body": "bara",
+  "bodyText": "a hard, brutally strong bara build, a massive chest, sculpted abs, huge arms and shoulders, rough stone-grey scales with a pale grey scaled chest and belly, rows of bony ridges down his back, a heavy stone-grey crocodile tail with chipped ridges",
+  "mark": "face scar: an old burn mark across the left cheek",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "torn canvas trousers tied with rope, ragged at the knees, grimy cloth bands wound round both forearms, a ripped rust-red soldier's scarf round the neck, bare scaled chest, abs and shoulders grey with dust, bare clawed feet",
+  "palette": [
+   [
+    "mine canvas",
+    "#a08d6c"
+   ],
+   [
+    "scarf rust",
+    "#9c4427"
+   ],
+   [
+    "stone dust",
+    "#6e6f72"
+   ]
+  ],
+  "kit": "a heavy long-handled stone maul",
+  "variant": "heavy stone maul",
+  "work": "Mining: breaks rock in the mine",
+  "disposition": "Resentful",
+  "before": "A soldier sold to the mines by his own commander",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A plain rough iron cuff sits on each wrist with no chain between them, and an iron ring on one ankle is chained to a heavy iron ball.",
+  "jobPiece": "heavy stone maul",
+  "keepsake": "a ripped rust-red soldier's scarf"
  }
 ]

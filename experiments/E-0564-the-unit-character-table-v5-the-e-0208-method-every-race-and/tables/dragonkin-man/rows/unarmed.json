@@ -147,5 +147,42 @@
   "kit": "fists and feet bound in sage cloth strips",
   "variant": "high-kick fighting",
   "work": "athletics: saws logs into lengths in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-5",
+  "name": "Dragonkin crocodile river barbarian",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A hulking crocodile barbarian whose eyes burn with bloodlust and who tears into battle with bare claws and jaws.",
+  "personality": "savage, bloodthirsty, fearless, unstoppable",
+  "expression": "a wild, burning stare, jaws shut hard",
+  "face": "a true crocodile head: a long, broad, heavy crocodile snout with raised nostrils at its tip, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down the back of his neck, no horns, smooth sides to his head, no ears, no head hair, rough rust-brown scales, an ochre lower jaw and throat, burning orange-red eyes with slit pupils, bright blue war paint across the snout",
+  "body": "bara",
+  "bodyText": "a hulking, gigantic bara build, a mountain of shoulders and back, a massive chest, sculpted abs, enormous arms, rough rust-brown scales with an ochre scaled chest and belly, rows of bony ridges down his back, a massive rust-brown crocodile tail with high ragged ridges",
+  "mark": "",
+  "heightCm": 200,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with a shoulder pelt",
+  "clothes": "a ragged black beast pelt over the shoulders, bright blue war paint across a bare scaled chest and abs, a wide belt of beast teeth, a short tan hide loincloth, bone and cord bands round the upper arms, bare clawed feet",
+  "palette": [
+   [
+    "pelt black",
+    "#1c1816"
+   ],
+   [
+    "hide tan",
+    "#b98a4e"
+   ],
+   [
+    "war-paint blue",
+    "#1f5fd0"
+   ]
+  ],
+  "kit": "only his bare claws and jaws",
+  "variant": "bare claws and jaws",
+  "work": "pillories: keeps the locked thralls meek"
  }
 ]

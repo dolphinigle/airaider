@@ -227,5 +227,50 @@
   "restraint": "none",
   "jobPiece": "iron ring of storehouse keys",
   "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-6",
+  "name": "Dragonkin crocodile rebel-general thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A captured crocodile rebel general who still gives the orders in the thrall pens, and is obeyed.",
+  "personality": "commanding, unbroken, brave, stern",
+  "expression": "a proud, level glare",
+  "face": "a true crocodile head: a long, broad, heavy crocodile snout with raised nostrils at its tip, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down the back of his neck, no horns, smooth sides to his head, no ears, no head hair, matt dark red-brown scales, a tan lower jaw and throat, bronze eyes with slit pupils",
+  "body": "bara",
+  "bodyText": "a tall, commanding bara build, a broad chest, sculpted abs, thick arms, matt dark red-brown scales with a tan scaled chest and belly, rows of bony ridges down his back, a strong red-brown crocodile tail with one broken ridge",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "torn officer's coat, sleeves gone",
+  "clothes": "a faded olive officer's coat with its sleeves torn off and its brass buttons gone, hanging open over a bare scaled chest and abs, a frayed red general's sash, worn grey breeches, cracked black boots",
+  "palette": [
+   [
+    "faded olive",
+    "#6b6e42"
+   ],
+   [
+    "sash red",
+    "#a83a32"
+   ],
+   [
+    "breech grey",
+    "#85868a"
+   ]
+  ],
+  "kit": "a rolled work roster pushed through his sash",
+  "variant": "rolled roster",
+  "work": "Leadership: runs the work crews",
+  "disposition": "Defiant",
+  "before": "A general who led a rebellion against his king",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A thick dark iron manacle sits on each wrist with a short heavy chain between them, and a riveted iron collar is closed round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "rolled work roster",
+  "keepsake": "a frayed red general's sash"
  }
 ]

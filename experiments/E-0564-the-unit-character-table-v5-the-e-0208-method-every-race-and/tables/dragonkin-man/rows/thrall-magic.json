@@ -224,5 +224,50 @@
   "restraint": "A plain rough hide collar sits round his neck above the shawl, its front smooth and plain all the way round.",
   "jobPiece": "a cupped hearth flame",
   "keepsake": "a little dark iron stove-door charm on a cord at the hip"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-magic-6",
+  "name": "Dragonkin crocodile river-sorcerer thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "An ancient crocodile river sorcerer who has outlived empires and patiently waits for this one to end.",
+  "personality": "ancient, patient, wry, unhurried",
+  "expression": "a calm, faintly amused look",
+  "face": "a true crocodile head: a long, broad, heavy crocodile snout with raised nostrils at its tip, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down the back of his neck, no horns, smooth sides to his head, no ears, no head hair, weathered grey-green scales worn smooth, a pale jade lower jaw and throat, milky jade eyes with slit pupils",
+  "body": "bara",
+  "bodyText": "a big, still powerful bara build, a broad chest and thick arms, weathered grey-green scales with a pale jade scaled chest and belly, rows of bony ridges down his back, a long, heavy, weathered grey-green crocodile tail with worn ridges and a little moss",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "temple robe folded down to the waist",
+  "clothes": "a long faded jade temple robe folded down and tied at the waist with a plaited cord, chest and arms bare, strings of river stones round one wrist, a pale straw-coloured shoulder cloth, plain straw sandals",
+  "palette": [
+   [
+    "faded jade",
+    "#7fae96"
+   ],
+   [
+    "pale straw",
+    "#dccf9d"
+   ],
+   [
+    "river stone",
+    "#5d6b73"
+   ]
+  ],
+  "kit": "a slow ribbon of floating river water",
+  "variant": "ribbon of river water",
+  "work": "mage: makes magic goods",
+  "disposition": "Unruffled",
+  "before": "The sorcerer of a river temple older than the city",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat iron collar cut all round with deep magic seals is closed round his neck.",
+  "jobPiece": "ribbon of river water",
+  "keepsake": "a string of river stones"
  }
 ]

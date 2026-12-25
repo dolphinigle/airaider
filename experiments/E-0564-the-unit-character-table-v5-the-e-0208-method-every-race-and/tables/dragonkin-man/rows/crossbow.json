@@ -148,5 +148,42 @@
   "kit": "an oversized rampart crossbow with a thick steel bow and a plain iron-bound stock, spanned by hand without a crank, a deep quiver of long bolts with dawn-orange feathers",
   "variant": "hand-spanned rampart crossbow",
   "work": "crafting: twists heavy rope and planes planks at the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-5",
+  "name": "Dragonkin crocodile bounty hunter",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A relentless crocodile bounty hunter who reels his targets in with a barbed bolt on a chain.",
+  "personality": "relentless, practical, unhurried, hard",
+  "expression": "a flat, patient stare, jaws shut",
+  "face": "a true crocodile head: a long, broad, heavy crocodile snout with raised nostrils at its tip, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down the back of his neck, no horns, smooth sides to his head, no ears, no head hair, matt dusty-sand scales with darker bands, a cream lower jaw and throat, pale blue eyes with slit pupils",
+  "body": "bara",
+  "bodyText": "a broad, powerful bara build, a huge chest and thick arms plain under tight cloth, matt dusty-sand scales with darker bands, rows of bony ridges down his back, a long, thick, dark-banded sand-coloured crocodile tail with a ridged top",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight closed shirt under a harness",
+  "clothes": "a tight black high-necked shirt with long sleeves, closed to the throat and stretched over his chest, abs and arms, a crossed brown leather bolt harness over it, khaki trousers tight over the thighs, dusty brown boots, a sun-faded orange cloth round the neck",
+  "palette": [
+   [
+    "shirt black",
+    "#26262a"
+   ],
+   [
+    "trouser khaki",
+    "#b9a67c"
+   ],
+   [
+    "faded orange",
+    "#d9803f"
+   ]
+  ],
+  "kit": "a heavy crossbow whose barbed bolt runs on a long chain",
+  "variant": "chain-bolt crossbow",
+  "work": "overseer: watches the thralls at work from the tower"
  }
 ]

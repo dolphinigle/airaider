@@ -148,5 +148,42 @@
   "work": "Artistry: performs staff-spinning dances and juggling tricks for the tavern crowd",
   "lowerGarment": "snug sea-green scale-patterned cloth trunks",
   "wings": "long narrow sea-green gliding wings spread wide in his vault"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-5",
+  "name": "Dragonkin crocodile delta warlord",
+  "archetypeFamily": "ambitious",
+  "twist": "A crocodile warlord who conquered the whole river delta and wants the rest of the map.",
+  "personality": "ambitious, fierce, proud, tireless",
+  "expression": "a hard, hungry gaze",
+  "face": "a true crocodile head: a long, broad, heavy crocodile snout with raised nostrils at its tip, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down the back of his neck, no horns, smooth sides to his head, no ears, no head hair, dark bronze scales, a black lower jaw and throat, amber eyes with slit pupils",
+  "body": "bara",
+  "bodyText": "a towering, massive bara build, dark bronze scales with a black scaled chest and belly, rows of bony ridges down his back, a huge dark-bronze crocodile tail with tall black ridges",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "blackened lamellar with a war cape",
+  "clothes": "a full suit of blackened lamellar plates laced with dark maroon cords, closed over chest and belly, big layered shoulder plates, plated sleeves and gauntlets, a plated skirt to the knees over armoured greaves, a long torn dark maroon war cape",
+  "palette": [
+   [
+    "blackened plate",
+    "#2b2d33"
+   ],
+   [
+    "cord maroon",
+    "#5a1a1a"
+   ],
+   [
+    "bronze edge",
+    "#b07a3c"
+   ]
+  ],
+  "kit": "a huge crescent-bladed halberd",
+  "variant": "crescent halberd",
+  "work": "pillories: keeps the locked thralls meek"
  }
 ]

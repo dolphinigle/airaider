@@ -225,5 +225,50 @@
   "jobPiece": "a coiled bundle of snare wires",
   "keepsake": "",
   "wings": "long narrow glacier-white gliding wings folded close along his back"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-6",
+  "name": "Dragonkin crocodile swamp-outlaw thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A grinning crocodile swamp outlaw who has slipped every chain and stays only because it amuses him.",
+  "personality": "cocky, clever, playful, untamed",
+  "expression": "a wide, cocky grin, jaws shut",
+  "face": "a true crocodile head: a long, broad, heavy crocodile snout with raised nostrils at its tip, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down the back of his neck, no horns, smooth sides to his head, no ears, no head hair, glossy bright moss-green scales with yellow stripes, a yellow lower jaw and throat, bright yellow eyes with slit pupils",
+  "body": "bara",
+  "bodyText": "a thick, powerful bara build, a broad chest, sculpted abs, strong arms and thighs, glossy bright moss-green scales with yellow stripes and a yellow scaled chest and belly, rows of bony ridges down his back, a long, thick, yellow-striped moss-green crocodile tail with saw-tooth ridges",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open patched vest and cut-off trousers",
+  "clothes": "an open patched brick-red vest over a bare scaled chest and abs, cut-off faded indigo trousers rolled at the knee, a rope belt, a reed hat pushed back on his neck, bare clawed feet",
+  "palette": [
+   [
+    "patched brick",
+    "#b4553f"
+   ],
+   [
+    "faded indigo",
+    "#4a5a94"
+   ],
+   [
+    "reed yellow",
+    "#d3b75a"
+   ]
+  ],
+  "kit": "a small skinning knife in his belt",
+  "variant": "skinning knife",
+  "work": "Survival: traps and skins game",
+  "disposition": "Schemer",
+  "before": "An outlaw who ruled the back channels of a great swamp",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "One rough iron cuff sits on his right wrist with a short broken chain hanging from it.",
+  "jobPiece": "small skinning knife",
+  "keepsake": ""
  }
 ]

@@ -1,0 +1,192 @@
+[
+ {
+  "id": "unarmed-5",
+  "plan": "charging at us through the shallows, claws out",
+  "kind": "movement",
+  "shape": "leap",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He charges straight at us through the shallows, water exploding round him, claws spread, jaws open, eyes burning with bloodlust at the viewer.",
+  "place": "At a red dawn, in misty river shallows strewn with broken spears.",
+  "out": "a ragged black beast pelt over his shoulders, bright blue war paint across his bare scaled chest and abs, a wide belt of beast teeth, a short tan hide loincloth, bone and cord arm bands",
+  "kit": "only his bare claws and jaws",
+  "look": "true crocodile head with a long broad heavy snout, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over the brows and down the neck, no horns, smooth head with no ears, rough rust-brown scales, ochre throat and chest, bright blue war paint across the snout, burning orange-red slit eyes",
+  "faces": [
+   "a wild, burning stare, jaws shut",
+   "a savage, hungry grin",
+   "a roar, jaws fully open",
+   "eyes snapped wide, head jerked back"
+  ]
+ },
+ {
+  "id": "intimidation-9",
+  "plan": "leaning on a cell door, sneering down at us",
+  "kind": "attitude",
+  "shape": "lean",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He leans one shoulder on a cell door, thick arms crossed, chin high, sneering down his long snout at the viewer.",
+  "place": "By torchlight, in a damp stone dungeon corridor lined with cell doors.",
+  "out": "a fitted black leather vest with iron studs, buckled shut over chest and belly, a high stiff collar, bare upper arms, a broad brass-buckled belt, dark teal trousers, tall black boots",
+  "kit": "big iron gauntlets with heavy knuckles",
+  "look": "true crocodile head with a long broad heavy snout, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over the brows and down the neck, no horns, smooth head with no ears, polished charcoal scales, dark red throat, orange slit eyes",
+  "faces": [
+   "a scornful sneer, chin high",
+   "a smug, crooked grin",
+   "lip curled, eyes narrowed in contempt",
+   "sneer gone, jaw hanging"
+  ]
+ },
+ {
+  "id": "firearm-5",
+  "plan": "swinging over the rail on a rope, pistol firing",
+  "kind": "movement",
+  "shape": "leap",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He swings over a ship's rail on a rope, firing a pistol with his free hand, coat flying, grinning at the viewer.",
+  "place": "On a stormy evening, on the deck of a wooden ship at sea.",
+  "out": "a long purple captain's coat with gold braid, open over his bare scaled chest and abs, heavy gold chains, a wide black sash, snug cream breeches, tall black sea boots, a black three-cornered hat",
+  "kit": "two long brass-bound pistols, one of them in his sash",
+  "look": "true crocodile head with a long broad heavy snout, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over the brows and down the neck, no horns, smooth head with no ears, glossy deep sea-teal scales, pale gold throat and chest, a gold ring through one nostril, bright gold slit eyes",
+  "faces": [
+   "a cocky half-grin",
+   "laughing loudly, head thrown back",
+   "a cold, dangerous glare",
+   "one eye squinting, jaw dropped"
+  ]
+ },
+ {
+  "id": "crossbow-5",
+  "plan": "firing the barbed bolt on its chain",
+  "kind": "movement",
+  "shape": "draw or aim",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He fires his heavy crossbow from the hip, the barbed bolt flying out on its rattling chain, his calm pale eyes on the viewer.",
+  "place": "At high noon, in the dusty street of a walled desert town.",
+  "out": "a tight black high-necked long-sleeved shirt, closed to the throat, stretched over his huge chest, abs and arms, a crossed brown leather bolt harness, tight khaki trousers, dusty brown boots, a faded orange neck cloth",
+  "kit": "a heavy crossbow whose barbed bolt runs on a long chain",
+  "look": "true crocodile head with a long broad heavy snout, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over the brows and down the neck, no horns, smooth head with no ears, matt dusty-sand scales with darker bands, cream throat, pale blue slit eyes",
+  "faces": [
+   "a flat, patient stare",
+   "one corner of the mouth lifted",
+   "jaw set, eyes like ice",
+   "eyes wide, jaws parted"
+  ]
+ },
+ {
+  "id": "single-weapon-5",
+  "plan": "enthroned in a flooded temple",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He sits enthroned in the flooded temple, his great sickle-sword resting across his knees, his glowing eyes calmly judging the viewer.",
+  "place": "At golden sunset, in a flooded stone temple with fallen pillars.",
+  "out": "tribal dress: tall red and turquoise feathers behind his shoulders, a broad collar of bone, turquoise and gold beads, red ochre paint on his bare scaled chest and abs, feathered arm bands, a woven red loincloth with a beaded belt",
+  "kit": "a great bronze sickle-sword",
+  "look": "true crocodile head with a long broad heavy snout, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over the brows and down the neck, no horns, smooth head with no ears, glossy deep-green scales edged in gold, golden throat and chest, red ochre stripes on the snout, glowing gold slit eyes",
+  "faces": [
+   "a calm, regal look",
+   "a slow, gracious smile",
+   "eyes blazing, nostrils flared",
+   "head drawn back, eyes round"
+  ]
+ },
+ {
+  "id": "dual-wield-5",
+  "plan": "crouched on a ledge over the canal, knives drawn",
+  "kind": "quiet",
+  "shape": "kneel or crouch",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He crouches on a wet stone ledge, both hooked knives drawn, water dripping from his jaws, his unblinking eyes on the viewer.",
+  "place": "On a foggy night, above a dark city canal beside a stone bridge.",
+  "out": "a skintight sleeveless midnight-blue suit closed to the neck, grey bands wrapped round forearms, waist and shins, a dark plum hood thrown back, soft dark shoes",
+  "kit": "two hooked knives",
+  "look": "true crocodile head with a long broad heavy snout, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over the brows and down the neck, no horns, smooth head with no ears, smooth blue-black scales, slate throat, pale green slit eyes",
+  "faces": [
+   "an empty, unblinking look",
+   "eyes half closed, faint smile",
+   "jaws parted, eyes like needles",
+   "pupils thin, nostrils flared"
+  ]
+ },
+ {
+  "id": "polearm-5",
+  "plan": "on a captured wall, halberd planted, claiming the land",
+  "kind": "attitude",
+  "shape": "power stance",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He stands on the captured wall, halberd planted beside him, one arm flung wide over the land below, his proud eyes on the viewer.",
+  "place": "At stormy noon, on a broken castle wall with army tents far below.",
+  "out": "a full suit of blackened lamellar plates laced with dark maroon cords, closed over chest and belly, big layered shoulder plates, plated sleeves, gauntlets and greaves, a plated skirt, a long torn dark maroon war cape",
+  "kit": "a huge crescent-bladed halberd",
+  "look": "true crocodile head with a long broad heavy snout, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over the brows and down the neck, no horns, smooth head with no ears, dark bronze scales, black throat, fierce amber slit eyes",
+  "faces": [
+   "a hard, hungry gaze",
+   "a fierce, winner's grin",
+   "bellowing an order, jaws wide",
+   "stunned, jaw slack"
+  ]
+ },
+ {
+  "id": "weapon-and-shield-5",
+  "plan": "arrows shattering on the planted tower shield",
+  "kind": "movement",
+  "shape": "brace or block",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He slams his tower shield down as arrows shatter against it, mace drawn back, his steady eyes on the viewer over the rim.",
+  "place": "At grey dusk, in the rain, on an old stone bridge.",
+  "out": "a full suit of plain riveted steel plate, closed over chest and belly, round heavy shoulder plates, plated arms and legs, a high steel neck guard, a broad midnight-blue sash, a short blue half-cape",
+  "kit": "a man-high iron tower shield and a spiked mace",
+  "look": "true crocodile head with a long broad heavy snout, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over the brows and down the neck, no horns, smooth head with no ears, matt steel-grey scales, white throat, warm dark-brown slit eyes",
+  "faces": [
+   "a steady, watchful look",
+   "a small, warm smile",
+   "a low growl, brow ridge down",
+   "eyes wide, breath held"
+  ]
+ },
+ {
+  "id": "dark-5",
+  "plan": "raising a wall of black water in the swamp",
+  "kind": "movement",
+  "shape": "cast",
+  "low": false,
+  "eyes": "viewer",
+  "pose": "He lifts both arms and a towering wall of black water rears up behind him, smiling cruelly at the viewer.",
+  "place": "At midnight, in a drowned swamp among dead trees.",
+  "out": "a torn dark-violet robe slipped off both shoulders and tied at the waist with a swamp-green cord, bare scaled chest and abs, strings of small bones round neck and wrists, dark trousers",
+  "kit": "black water that rises and grasps at his call",
+  "look": "true crocodile head with a long broad heavy snout, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over the brows and down the neck, no horns, smooth head with no ears, purple-black scales, dull violet throat and chest, pale painted runes down the snout, glowing violet slit eyes",
+  "faces": [
+   "a slow, cruel smile",
+   "a delighted, wicked laugh",
+   "eyes flaring, jaws parted in a hiss",
+   "smile frozen, eyes wide"
+  ]
+ },
+ {
+  "id": "negotiation-6",
+  "plan": "lounging behind a table of gold",
+  "kind": "attitude",
+  "shape": "sit",
+  "low": true,
+  "eyes": "viewer",
+  "pose": "He lounges in a carved chair, chin on one ringed hand, smiling at the viewer over a table heaped with gold coins.",
+  "place": "Late at night, by candlelight, in the back room of a rich tavern.",
+  "out": "an emerald-green brocade waistcoat buttoned to the throat and straining over his huge chest, a white shirt tight on his thick arms, a long black coat with a black fur collar over his shoulders, snug black trousers, heavy gold rings",
+  "kit": "a black account book and a pile of gold coins",
+  "look": "true crocodile head with a long broad heavy snout, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over the brows and down the neck, no horns, smooth head with no ears, glossy olive-gold scales, cream throat, sharp hazel slit eyes",
+  "faces": [
+   "a smooth, knowing smile",
+   "a rich, rumbling laugh",
+   "smile gone, voiceless cold stare",
+   "one eye wide, mouth open"
+  ]
+ }
+]

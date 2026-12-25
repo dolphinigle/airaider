@@ -226,5 +226,50 @@
   "restraint": "He wears only a rough rope belt knotted round his waist over the armour, with one small, plain, blank wooden tag at the hip.",
   "jobPiece": "a heavy ring lantern",
   "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-6",
+  "name": "Dragonkin crocodile deepest-cell thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A nameless crocodile kept muzzled in the deepest cell, where even the guards keep their voices down.",
+  "personality": "silent, unreadable, dangerous, still",
+  "expression": "a pale, unblinking stare over the muzzle",
+  "face": "a true crocodile head: a long, broad, heavy crocodile snout with raised nostrils at its tip, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down the back of his neck, no horns, smooth sides to his head, no ears, no head hair, ash-black scales with pale ghostly stripes, pale white eyes with slit pupils, his snout shut in a heavy iron muzzle of open bars",
+  "body": "bara",
+  "bodyText": "a gigantic bara build, a massive chest, sculpted abs, huge arms and shoulders, ash-black scales with pale ghostly stripes across the chest and back, rows of bony ridges down his back, a massive ash-black crocodile tail with pale stripes and jagged ridges",
+  "mark": "",
+  "heightCm": 200,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "ragged black breeches cut off at the knees, a strip of dirty bone-white cloth tied round the waist, bare scaled chest, belly and arms, bare clawed feet",
+  "palette": [
+   [
+    "cell black",
+    "#34343a"
+   ],
+   [
+    "dirty bone",
+    "#bfb8a6"
+   ],
+   [
+    "rusted iron",
+    "#7a4a34"
+   ]
+  ],
+  "kit": "a length of his own heavy chain",
+  "variant": "length of heavy chain",
+  "work": "Intimidation: stands in the dark where the new thralls can see him",
+  "disposition": "Cold",
+  "before": "Nobody knows; he was found chained in a sunken ship",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy iron muzzle of open bars is locked round his long snout, a dark iron harness crosses his bare chest, and a thick cuff on each wrist is chained to a ring in the wall.",
+  "jobPiece": "length of heavy chain",
+  "keepsake": ""
  }
 ]

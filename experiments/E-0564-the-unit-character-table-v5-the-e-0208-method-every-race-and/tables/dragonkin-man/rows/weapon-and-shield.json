@@ -148,5 +148,42 @@
   "variant": "heater shield, war hammer",
   "work": "Negotiation: trader who haggles down the price of the company's grain and supplies at the trading post",
   "lowerGarment": "tight brown wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-5",
+  "name": "Dragonkin crocodile tower-shield bodyguard",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A steadfast crocodile bodyguard behind a tower shield who has never lost anyone in his care.",
+  "personality": "loyal, steady, watchful, unshakable",
+  "expression": "a steady, watchful look",
+  "face": "a true crocodile head: a long, broad, heavy crocodile snout with raised nostrils at its tip, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down the back of his neck, no horns, smooth sides to his head, no ears, no head hair, matt steel-grey scales, a white lower jaw and throat, warm dark-brown eyes with slit pupils",
+  "body": "bara",
+  "bodyText": "a massive, solid bara build like a wall, matt steel-grey scales with a white scaled chest and belly, rows of bony ridges down his back, a thick, solid steel-grey crocodile tail with blunt square ridges",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "armored, heavy",
+  "clothingSubtype": "riveted plate with a sash",
+  "clothes": "a full suit of plain riveted steel plate, closed over chest and belly, round heavy shoulder plates, plated arms and legs, a high steel neck guard, a broad midnight-blue sash and a short blue half-cape with an orange border",
+  "palette": [
+   [
+    "riveted steel",
+    "#a9b2bb"
+   ],
+   [
+    "guard blue",
+    "#24407f"
+   ],
+   [
+    "border orange",
+    "#e06a2b"
+   ]
+  ],
+  "kit": "a man-high iron tower shield and a spiked mace",
+  "variant": "tower shield, spiked mace",
+  "work": "pillories: keeps the locked thralls meek"
  }
 ]

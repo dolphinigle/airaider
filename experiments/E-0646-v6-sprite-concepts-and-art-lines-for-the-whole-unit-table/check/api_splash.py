@@ -13,5 +13,5 @@ def one(i):
     open(o + '.part', 'wb').write(base64.b64decode(j['data'][0]['b64_json'])); os.replace(o + '.part', o); u = j['usage']
     p = subprocess.run(['python3', '-B', glob.glob(H + '/../../E-0619-*/facekey.py')[0], o, k], capture_output=True, text=True); print(i, 'faces', 'cut' if p.returncode == 0 else 'NOT CUT ' + p.stderr[-200:], flush=True)
     return i, dict(usd=(u['input_tokens'] * 5 + u['output_tokens'] * 30) / 1e6, out=u['output_tokens'], inp=u['input_tokens'], s=int(time.time() - t))
-with ThreadPoolExecutor(4) as ex: N = [x for x in ex.map(one, sys.argv[1:]) if x]
+with ThreadPoolExecutor(int(os.environ.get("LANES", 4))) as ex: N = [x for x in ex.map(one, sys.argv[1:]) if x]
 D = json.load(open(C)) if os.path.exists(C) else {}; D.update(N); json.dump(D, open(C, 'w'), indent=1); print(N, '$%.3f in all' % sum(x['usd'] for x in D.values()))

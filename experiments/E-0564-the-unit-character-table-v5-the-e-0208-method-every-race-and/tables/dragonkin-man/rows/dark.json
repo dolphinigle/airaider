@@ -148,5 +148,42 @@
   "kit": "one small, wavering orb of violet-black shadow",
   "variant": "shadow orb",
   "work": "Alchemy: stirs, strains and bottles salves in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-5",
+  "name": "Dragonkin crocodile black-water warlock",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel crocodile swamp warlock who raises black water and slowly drags his enemies under.",
+  "personality": "cruel, patient, mocking, sinister",
+  "expression": "a slow, cruel smile",
+  "face": "a true crocodile head: a long, broad, heavy crocodile snout with raised nostrils at its tip, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down the back of his neck, no horns, smooth sides to his head, no ears, no head hair, purple-black scales, a dull violet lower jaw and throat, glowing violet eyes with slit pupils, pale rune marks painted down the snout",
+  "body": "bara",
+  "bodyText": "a big, imposing bara build, a broad chest, sculpted abs, thick arms, purple-black scales with a dull violet scaled chest and belly, rows of bony ridges down his back, a long purple-black crocodile tail with thorn-sharp ridges, dripping black water",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "torn robe off the shoulders",
+  "clothes": "a torn dark-violet robe slipped off both shoulders and tied at the waist with a swamp-green cord, chest and abs bare, strings of small bones and bog glass round the neck and wrists, a ragged hem over dark trousers, bare clawed feet",
+  "palette": [
+   [
+    "robe violet",
+    "#3f2560"
+   ],
+   [
+    "swamp green",
+    "#6f8f3a"
+   ],
+   [
+    "old bone",
+    "#d8ceb0"
+   ]
+  ],
+  "kit": "black water that rises and grasps at his call",
+  "variant": "grasping black water",
+  "work": "mage: makes magic goods"
  }
 ]

@@ -148,5 +148,42 @@
   "kit": "a pair of heavy forging hammers, one square-faced and one wedge-faced, with dark iron heads and pale birch handles",
   "variant": "paired forging hammers",
   "work": "smithing: forges hammers, tongs and chisels for the company's workshops at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-5",
+  "name": "Dragonkin crocodile canal assassin",
+  "archetypeFamily": "masked mystery",
+  "twist": "A silent crocodile assassin who comes out of the canals at night with two hooked knives.",
+  "personality": "silent, precise, cold, elusive",
+  "expression": "an empty, unblinking look",
+  "face": "a true crocodile head: a long, broad, heavy crocodile snout with raised nostrils at its tip, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down the back of his neck, no horns, smooth sides to his head, no ears, no head hair, smooth blue-black scales, a slate lower jaw and throat, pale green eyes with slit pupils",
+  "body": "hunk",
+  "bodyText": "a tall, athletic hunk build, hard lean muscle, strong shoulders, a narrow waist, smooth blue-black scales with a slate scaled chest, rows of bony ridges down his back, a long, sleek blue-black crocodile tail with low even ridges",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped assassin's suit",
+  "clothes": "a skintight midnight-blue suit wrapped with grey bands round the forearms, waist and shins, sleeveless, closed to the neck, a dark plum hood thrown back and a plum cloth round the throat, soft dark shoes",
+  "palette": [
+   [
+    "midnight",
+    "#1d2a4d"
+   ],
+   [
+    "band grey",
+    "#8f97a3"
+   ],
+   [
+    "dark plum",
+    "#5a2d55"
+   ]
+  ],
+  "kit": "two hooked knives",
+  "variant": "twin hooked knives",
+  "work": "pillories: keeps the locked thralls meek"
  }
 ]

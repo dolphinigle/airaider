@@ -297,5 +297,42 @@
   "kit": "a stout shoulder-high wooden staff with an iron-framed lantern at its top, and a rolled wool blanket",
   "variant": "guard's lantern staff",
   "work": "intimidation: night guard who watches over newly arrived thralls for the thrall master"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-9",
+  "name": "Dragonkin crocodile dungeon enforcer",
+  "archetypeFamily": "rival",
+  "twist": "An arrogant crocodile enforcer who sneers down at everyone in the cells and has never met his match.",
+  "personality": "arrogant, sneering, domineering, vain",
+  "expression": "a scornful sneer, chin high",
+  "face": "a true crocodile head: a long, broad, heavy crocodile snout with raised nostrils at its tip, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down the back of his neck, no horns, smooth sides to his head, no ears, no head hair, polished charcoal scales, a dark red lower jaw and throat, orange eyes with slit pupils",
+  "body": "bara",
+  "bodyText": "a huge, heavily muscled bara build, broad chest, thick neck and arms, polished charcoal scales with a dark red scaled chest and belly, rows of bony ridges down his back, a heavy charcoal crocodile tail with a row of polished ridges",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "armored, light",
+  "clothingSubtype": "studded vest and iron gauntlets",
+  "clothes": "a fitted black leather vest set with iron studs, buckled shut over chest and belly down to the hips, a high stiff collar, bare upper arms, big iron gauntlets with heavy knuckles, a broad brass-buckled belt, dark teal trousers, tall black boots",
+  "palette": [
+   [
+    "vest black",
+    "#1c1c20"
+   ],
+   [
+    "trouser teal",
+    "#1f8f8a"
+   ],
+   [
+    "buckle brass",
+    "#c79a3b"
+   ]
+  ],
+  "kit": "big iron gauntlets with heavy knuckles",
+  "variant": "iron-knuckled gauntlets",
+  "work": "intimidation: keeps the thralls in the cells afraid and quiet"
  }
 ]

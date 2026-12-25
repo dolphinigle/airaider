@@ -184,5 +184,42 @@
   "kit": "a small wooden tea chest with brass corners and a stack of little celadon tasting cups",
   "variant": "tea chest and cups",
   "work": "negotiation: trader, selling tea and settling supply deals with nervous customers"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-6",
+  "name": "Dragonkin crocodile underworld boss",
+  "archetypeFamily": "sly rogue",
+  "twist": "A smiling crocodile boss of the city's underworld whose offers nobody dares refuse.",
+  "personality": "charming, shrewd, dangerous, patient",
+  "expression": "a smooth, knowing smile",
+  "face": "a true crocodile head: a long, broad, heavy crocodile snout with raised nostrils at its tip, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down the back of his neck, no horns, smooth sides to his head, no ears, no head hair, glossy olive-gold scales, a cream lower jaw and throat, hazel eyes with slit pupils",
+  "body": "bara",
+  "bodyText": "a huge, well-fed, powerful bara build, a massive chest and thick arms filling his coat, glossy olive-gold scales with a cream scaled chest, rows of bony ridges down his back, a thick olive-gold crocodile tail with smooth ridges and one heavy gold band",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight buttoned waistcoat under a fur-collared coat",
+  "clothes": "an emerald-green brocade waistcoat buttoned to the throat and straining over his chest, a white shirt tight round the arms, a long black coat with a thick black fur collar worn over the shoulders, snug black trousers, polished shoes, heavy gold rings",
+  "palette": [
+   [
+    "brocade emerald",
+    "#0f5b46"
+   ],
+   [
+    "fur black",
+    "#1b1b20"
+   ],
+   [
+    "ring gold",
+    "#d6a531"
+   ]
+  ],
+  "kit": "a black account book and a pile of gold coins",
+  "variant": "account book and gold",
+  "work": "negotiation: closes the company's hardest deals"
  }
 ]
