@@ -21,8 +21,9 @@ The attached picture is only a measure: a bare wall, a bare floor, and five of t
 Style: Richly detailed Japanese mobile RPG anime art in vibrant colour. Smooth digital colouring, sharp controlled linework, hard-edged cel shadows. The whole room is brightly and clearly lit, its colours strong and clean. No text, letters or numbers anywhere.
 """
 def save(i, t): [(H/f'prompts/{i}{v}.txt').write_text(t) for v in 'ab']
-for n in range(1, 7):
-    name, c = B['Tavern']['t'][n-1]
-    save(f'tavern-T{n}', A.format(name=name, concept=c, bar=' The bar stands at the left, nearest the viewer, as wide as a third of the picture and hip high to a person, with floor behind it.', guest=GUEST, place=PLACE[n], mat=UP[n], mood='loud, merry and warm, an evening after a good day.', top=TOP[0].format(m=UP[n].split(',')[0]), who='The one at the left is the barkeep, who stands behind the bar. '))
-    name, c = B['Torture Chamber']['t'][n-1]
-    save(f'torture-T{n}', A.format(name=name, concept=c, bar=' All of it stands along the back wall.', guest='', place=DREAD[n]+' below the ground, without windows', mat=DOWN[n], mood=f'dread; this room exists to frighten whoever is brought in. {FIRE[n]} {VERB[n]} every cruel thing in it plainly. The room is empty of people and scrubbed clean, waiting.', top=TOP[1].format(m=DOWN[n].split(',')[0]), who=''))
+if __name__ == '__main__':
+  for n in range(1, 7):
+      name, c = B['Tavern']['t'][n-1]
+      save(f'tavern-T{n}', A.format(name=name, concept=c, bar=' The bar stands at the left, nearest the viewer, as wide as a third of the picture and hip high to a person, with floor behind it.', guest=GUEST, place=PLACE[n], mat=UP[n], mood='loud, merry and warm, an evening after a good day.', top=TOP[0].format(m=UP[n].split(',')[0]), who='The one at the left is the barkeep, who stands behind the bar. '))
+      name, c = B['Torture Chamber']['t'][n-1]
+      save(f'torture-T{n}', A.format(name=name, concept=c, bar=' All of it stands along the back wall.', guest='', place=DREAD[n]+' below the ground, without windows', mat=DOWN[n], mood=f'dread; this room exists to frighten whoever is brought in. {FIRE[n]} {VERB[n]} every cruel thing in it plainly. The room is empty of people and scrubbed clean, waiting.', top=TOP[1].format(m=DOWN[n].split(',')[0]), who=''))
