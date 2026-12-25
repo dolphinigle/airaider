@@ -73,12 +73,12 @@
  },
  {
   "id": "rogue-elite-a",
-  "idle": "balances the stiletto upright on one fingertip",
-  "hurt": "twists away, silk shirt slashed, gold buttons flying",
-  "debuffed": "fans his flushed face, stiletto dangling loosely",
-  "cry": "blows a kiss along the stiletto blade",
-  "blow": "flicks the stiletto up under the chin",
-  "defeated": "lies pricked by his own stiletto, sleeping prettily"
+  "idle": "balances in a one-handed handstand, collar chain coiled",
+  "hurt": "is flung into a backward roll, forearm chain unspooling",
+  "debuffed": "teeters as if on a rope, collar chain dragging",
+  "cry": "scrapes the snapped blade along his iron collar",
+  "blow": "stabs the snapped blade down out of a somersault",
+  "defeated": "lies in a broken split, collar chain unwound"
  },
  {
   "id": "rogue-elite-b",
@@ -226,12 +226,12 @@
  },
  {
   "id": "sniper-normal-b",
-  "idle": "watches unblinking, chin propped on her upright crossbow",
-  "hurt": "spins aside, crossbow string snapping loose",
-  "debuffed": "rubs her blurred eyes, crossbow nose sinking",
-  "cry": "throws back her hood, shouting the gate shut",
-  "blow": "shoots a heavy bolt, crossbow braced at her shoulder",
-  "defeated": "lies curled inside her hooded cape, crossbow unstrung"
+  "idle": "slowly cranks the windlass, shackle chains clinking",
+  "hurt": "folds over her crossbow, shackle chains whipping up",
+  "debuffed": "sags against the windlass, too weak to turn it",
+  "cry": "lets the windlass spin loose, ratchet shrieking",
+  "blow": "fires the heavy crossbow, recoil snapping her chains taut",
+  "defeated": "lies on her side, still chained to her crossbow"
  },
  {
   "id": "sniper-elite-a",
@@ -253,12 +253,12 @@
  },
  {
   "id": "sniper-boss-a",
-  "idle": "polishes a spear-sized bolt with his half-cloak",
-  "hurt": "slides back on his knee guard, manacles scattering",
-  "debuffed": "slumps over the arbalest, its nose sinking",
-  "cry": "unrolls a wanted poster toward the squad",
-  "blow": "looses a spear-sized bolt from one knee",
-  "defeated": "sits bowed, wrists caught in his own manacles"
+  "idle": "kneels motionless, arbalest resting on one iron ball",
+  "hurt": "takes it kneeling, chest ring cracking, chains swinging",
+  "debuffed": "paws at his muzzle, struggling for breath",
+  "cry": "drags a giant bolt's tip across his muzzle bars",
+  "blow": "fires the man-long arbalest, recoil rocking his crossed chains",
+  "defeated": "lies curled like a sleeping cat around his arbalest"
  },
  {
   "id": "sniper-boss-b",
@@ -271,12 +271,12 @@
  },
  {
   "id": "shooter-normal-a",
-  "idle": "bounces a blunt bolt on her palm",
-  "hurt": "drops onto her rump, bodice lacing snapped",
-  "debuffed": "squints cross-eyed at a bolt loaded backward",
-  "cry": "raps a blunt bolt against her own skull",
-  "blow": "snaps off a blunt bolt one-handed",
-  "defeated": "lies flat out among her spilled blunt bolts"
+  "idle": "plucks a spare bolt from her rope harness",
+  "hurt": "hops back in short shackles, bodice patches tearing",
+  "debuffed": "hangs forward in her harness, bolts slipping out",
+  "cry": "bites her numbered tag, wrenching it against the ropes",
+  "blow": "whips the light crossbow up, loosing from the hip",
+  "defeated": "lies trussed in her harness like a snared rabbit"
  },
  {
   "id": "shooter-normal-b",
@@ -352,12 +352,12 @@
  },
  {
   "id": "thrower-elite-b",
-  "idle": "bends a leg iron straight with bare hands",
-  "hurt": "grunts, apron ripped, dark scales chipping off",
-  "debuffed": "coughs up weak sparks, iron ball slipping",
-  "cry": "breathes on a chain until it glows red",
-  "blow": "bowls an iron ball along the ground",
-  "defeated": "lies like a cold forge, smoke leaving his jaws"
+  "idle": "picks an iron bar from his basket, horn chains taut",
+  "hurt": "head wrenched sideways, a horn chain snapping loose",
+  "debuffed": "head dragged low by horn chains, coughing soot",
+  "cry": "roars flame upward, horn chains glowing red",
+  "blow": "hurls a glowing iron bar end over end",
+  "defeated": "kneels, horns chained low over bars gone grey"
  },
  {
   "id": "thrower-boss-a",
@@ -388,12 +388,12 @@
  },
  {
   "id": "alchemist-normal-b",
-  "idle": "wipes tar off his goggles, smearing them worse",
-  "hurt": "is bowled over, tar jar landing on his head",
-  "debuffed": "struggles, both gloves stuck fast to his jar",
-  "cry": "stretches sticky tar strings between his gloves, cackling",
-  "blow": "heaves the tar jar two-handed from overhead",
-  "defeated": "lies curled in the shards of his jar"
+  "idle": "sits on his iron ball, hugging a puffball",
+  "hurt": "ducks into his spiked collar, helmet spinning round",
+  "debuffed": "staggers blindly, helmet sunk down to his collar",
+  "cry": "squeals, shaking his basket until the spores puff",
+  "blow": "lobs a fat puffball overarm, collar tilting",
+  "defeated": "lies under his upturned basket, ankle ball beside him"
  },
  {
   "id": "alchemist-elite-a",
@@ -424,21 +424,21 @@
  },
  {
   "id": "alchemist-boss-b",
-  "idle": "raps the back keg, listening how full",
-  "hurt": "pitches forward, brass keg spouting from a dent",
-  "debuffed": "droops green-faced, bellows hose leaking at his feet",
-  "cry": "pumps the bellows until the keg shrieks",
-  "blow": "rams the brass nozzle forward, belching green fumes",
-  "defeated": "lies tipped over his keg like a stranded turtle"
+  "idle": "stirs a yoke kettle with his long ladle",
+  "hurt": "lurches, yoke kettles colliding and slopping green acid",
+  "debuffed": "lists sideways, one kettle dragging along the ground",
+  "cry": "beats both yoke kettles with his ladle like gongs",
+  "blow": "slings boiling acid from the ladle in an arc",
+  "defeated": "lies face down under his yoke, both kettles overturned"
  },
  {
   "id": "hexer-normal-a",
-  "idle": "polishes her brass spectacles on her coat cuff",
-  "hurt": "loses her spectacles, loose ledger pages flying",
-  "debuffed": "squints at ink sliding off her pages",
-  "cry": "reads a name aloud over her spectacles",
-  "blow": "stabs the glowing quill down into the ledger",
-  "defeated": "sits slumped under a scatter of torn-out pages"
+  "idle": "props the huge book on her hip, neck chain drooping",
+  "hurt": "reels behind her book, lead letters spraying loose",
+  "debuffed": "is bent double by the book on her neck chain",
+  "cry": "reads her own tag number aloud, letters rising",
+  "blow": "heaves the chained book open, lead letters pouring out",
+  "defeated": "lies with her cheek on the open book, chain slack"
  },
  {
   "id": "hexer-normal-b",
@@ -451,12 +451,12 @@
  },
  {
   "id": "hexer-elite-a",
-  "idle": "slides one knot along the cord, counting breaths",
-  "hurt": "spins as cord unwinds from his arms",
-  "debuffed": "wavers, scarlet cord fraying dull between his fingers",
-  "cry": "dangles a tiny noose, slowly drawing it shut",
-  "blow": "casts the knotted scarlet loop overarm like a lasso",
-  "defeated": "lies face down, one cut cord end in hand"
+  "idle": "tilts his blindfolded head, wrist bar resting across his shoulders",
+  "hurt": "twists backward, iron bar wrenching both arms sideways",
+  "debuffed": "kneels propped on his wrist bar, shadows thinning",
+  "cry": "whispers to his shadow, which rises rattling chains",
+  "blow": "swings the iron bar down, shadow chains lashing out",
+  "defeated": "lies outstretched along his iron bar, shadow chains fading"
  },
  {
   "id": "hexer-elite-b",
@@ -550,12 +550,12 @@
  },
  {
   "id": "single-target-wizard-normal-b",
-  "idle": "trims the lantern's wick with a small knife",
-  "hurt": "shields the lantern as its glass shatters",
-  "debuffed": "shakes his sputtering lantern, half blinded",
-  "cry": "swings the blazing lantern overhead like a signal",
-  "blow": "flicks the shutter open, loosing a white bolt",
-  "defeated": "lies stretched toward his snuffed-out lantern"
+  "idle": "breathes on his shackled lens, wiping it clear",
+  "hurt": "whirls half round, neck chains and stakes flying",
+  "debuffed": "squints through a clouded lens, leaning on a stake",
+  "cry": "flashes the lens skyward like a lighthouse, stakes rattling",
+  "blow": "sweeps the lens down, its white beam searing across",
+  "defeated": "lies between his two stakes, lens dark on his chest"
  },
  {
   "id": "single-target-wizard-elite-a",
@@ -667,12 +667,12 @@
  },
  {
   "id": "support-mage-elite-a",
-  "idle": "rolls a glowing bandage tight against her thigh",
-  "hurt": "reels as her bandage rolls burst and unspool",
-  "debuffed": "fumbles, thumbs stuck in her own dull bandages",
-  "cry": "rips a bandage with her tusks, barking orders",
-  "blow": "snaps both glowing bandages out straight ahead",
-  "defeated": "lies half wrapped like her own patient"
+  "idle": "winds golden thread around her long iron cuffs",
+  "hurt": "blocks with both iron cuffs, golden threads snapping",
+  "debuffed": "stands snarled in dull thread, empty shackles dragging",
+  "cry": "stamps, hoisting the three empty shackles for her fellows",
+  "blow": "whirls the spindle round, spinning out a golden shield",
+  "defeated": "lies on her cuffed arms, spindle unravelled beside her"
  },
  {
   "id": "support-mage-elite-b",
@@ -730,12 +730,12 @@
  },
  {
   "id": "witch-shaman-elite-b",
-  "idle": "leafs through portraits, comparing them to the squad",
-  "hurt": "spins, satchel strap snapping, papers bursting out",
-  "debuffed": "stares at blank parchments, their green flames dying",
-  "cry": "burns a portrait slowly from its corner",
-  "blow": "flings a flock of burning portraits from her satchel",
-  "defeated": "lies under a drift of charred portraits"
+  "idle": "lights one yoke candle from another, wrist chains dangling",
+  "hurt": "yoke jolts, candles toppling, hot wax splashing",
+  "debuffed": "sags under the yoke, its candles melted to stubs",
+  "cry": "tosses her yoked head, every candle flaring tall",
+  "blow": "flicks a pinched green flame off her fingertips",
+  "defeated": "lies face down under her yoke, candle wicks smoking"
  },
  {
   "id": "witch-shaman-boss-a",
@@ -766,12 +766,12 @@
  },
  {
   "id": "animal-master-normal-b",
-  "idle": "elbows the camel's nose off her head wrap",
-  "hurt": "clings to the bucking camel's neck, skirt torn",
-  "debuffed": "tugs the camel, which has sat down",
-  "cry": "clicks her tongue, the camel braying and spitting",
-  "blow": "slashes the switch, sending the camel lunging",
-  "defeated": "lies against the collapsed camel's shaggy hump"
+  "idle": "scratches the ostrich's neck with her crook, chain swaying",
+  "hurt": "staggers into the ostrich, black feathers bursting, chain flailing",
+  "debuffed": "hangs by her wrist chain from the ostrich's neck",
+  "cry": "pounds her crook on her iron ball, ostrich hissing",
+  "blow": "thrusts the crook forward, the ostrich kicking high",
+  "defeated": "lies beneath the fallen ostrich's wing, ankle ball outside"
  },
  {
   "id": "animal-master-elite-a",
