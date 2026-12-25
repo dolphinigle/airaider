@@ -2412,5 +2412,22 @@
    "total_tokens": 2082
   },
   "usd": 0.0543
+ },
+ {
+  "name": "splash-ensorcelled-thralls-heavyweight-boss-a",
+  "usage": {
+   "input_tokens": 514,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 514
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2270
+  },
+  "usd": 0.0553
  }
 ]

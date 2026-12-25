@@ -70,6 +70,7 @@ def person(x):
     if x['sex'] != 'monster' and not r and k:   # a kind of being: always named, the dead with a line on how they look (point: "it looks like a person not a ghost")
         w = next((v for g, v in UNDEAD + MADE if re.search(g, k)), None); k = re.sub(r'(ern) (ghost|zombie|wraith)', r'\1 human \2', k); return f"{a(k)}{', a' if ' of the ' in k else ''} {x['sex']}{', ' + w if w else ''}; "
     return '' if x['sex'] == 'monster' or not r else f"{a(r)} man, {m.KINW[r]}: " if x['sex'] == 'man' and r in m.KINW else f"{a(r)} {x['sex']}, {m.LOOKS[r]}; " if r in m.LOOKS else f"{a(r)} {x['sex']}; "
+def croc(p, k): return p if 'true crocodile head' not in k.get('look', '') else p.replace('a fully scaled anthro dragon', 'a fully scaled anthro crocodile, a crocodile man', 1).replace('a fully scaled anthro dragon', 'a fully scaled anthro crocodile').replace('a thick dragon tail', 'a heavy ridged crocodile tail')   # a crocodile is introduced as one, never as a dragon (D-1103 point 2367)
 cap = lambda s: s[0].upper() + s[1:]; low = lambda s: s[0].lower() + s[1:]
 def style(x):
     s = M().STYLE() + (' Grim and dreadful: deep black shadows, dull colours, one sick light.' if x.get('faction') == 'Eldritch' else ' The spell shows plainly: the dazed face, the magic light on the body.' if x.get('member') == 'spellbound thralls' else ''); a = 'Expressive anime eyes, bold simple shapes in the hair and fur.'; assert a in s; return s.replace(a, 'Bold simple shapes, a strong readable monster silhouette.') if corpse(x) or strange(x) or x['sex'] == 'monster' else s
@@ -82,6 +83,7 @@ def splashes():
         p += M().P.SCALES if x['sex'] == 'man' and r == 'dragonkin' else ''
         p += '' if mo else f" {he} was a grown adult." if corpse(x) else f" {he} is full-grown." if strange(x) else f" {he} is a grown adult with a mature adult face and adult proportions."
         p += (f" {he} wears {low(x['clothes'].strip().rstrip('.'))}." if x['clothes'] else '') + f" Weapon: {x['weapon'].strip().rstrip('.')}. Expression: {x['expression'].strip().rstrip('.')}. {'Dynamic action shot: ' if l['movement'] else ''}{d(pose)} {d(l['place'])}\n{style(x)}\nBackground: a fully opaque image. The painted scene fills the whole square right up to every edge and corner, with no margin, border or frame.\n"
+        p = croc(p, x)
         open(f"{HERE}/prompts/splash-{x['id']}.txt", 'w').write(p); D['splash-' + x['id']] = []; print(x['id'], n(p))
     json.dump(D, open(W + '/splash.json', 'w'), indent=1)
 ROWS = [[315, 315, 316, 316], [330, 560, 378]]; G = 6
@@ -105,7 +107,7 @@ def text(x, k, words=False):
     skin = {'wolfkin': 'fur', 'catkin': 'fur', 'catfolk': 'fur', 'dragonkin': 'scales'}.get(r) if k['sex'] == 'man' else None; under = f' His whole body is covered in {skin}: where the clothes are torn, the same {skin} as on his arms {"shows" if skin == "fur" else "show"}.' if skin else ''
     torn = f" {'Broken' if mo else 'Torn'}, plain to see: {x['torn'].strip().rstrip('.')}.{under}" if x['torn'].strip() else ''
     he = {'man': 'He', 'woman': 'She', 'monster': 'It'}[k['sex']]; c = lambda f: k[f].strip().rstrip('.'); full = (c('look') if mo else 'an attractive adult ' + re.sub(r'^an? ', '', person(k) or k['sex'] + ', ') + low(c('look')) + ('; ' + M(k['sex']).BODY[k['body']] if k['body'] else '')) + (f". {he} wears {low(c('clothes'))}" if k['clothes'] else '') + f". Weapon: {c('weapon')}. Usual expression: {c('expression')}"
-    return f'''Draw a 2D RPG sprite sheet, 1280 × 1008 pixels (80:63): seven full-body pictures of one enemy in a side-view battle. {'The attached picture' if words else 'Input 1'} is the layout: keep its thin cyan lines and cells exactly, and put the enemy, at the same scale in every picture, in place of the placeholder figures.{'' if words else ' Input 2 is the splash of the enemy: take the face, build, colours, clothes and gear from it and leave its scenery out.'}
+    return croc(f'''Draw a 2D RPG sprite sheet, 1280 × 1008 pixels (80:63): seven full-body pictures of one enemy in a side-view battle. {'The attached picture' if words else 'Input 1'} is the layout: keep its thin cyan lines and cells exactly, and put the enemy, at the same scale in every picture, in place of the placeholder figures.{'' if words else ' Input 2 is the splash of the enemy: take the face, build, colours, clothes and gear from it and leave its scenery out.'}
 {st} {S.STYLE['rendering']}
 The enemy: {full if words else ('' if mo else 'adult ') + x['who'].strip().rstrip('.')}.{small(k)}
 Top row, pictures 1 to 4, one in each cell.
@@ -121,7 +123,7 @@ In every picture the face, the size, the colours and the gear stay the same{'; o
 Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes. Every figure, and everything with it, is drawn whole and small enough to stand inside its own cell with free magenta on all sides.
 Effects: none, no lines, marks, letters or sparkles; the game adds them later.
 Background: solid uniform vivid magenta #FF00FF edge to edge behind every sprite, no magenta on any figure.
-'''
+''', k)
 def sheets():
     print(template()); K = {x['id']: x for x in TAB('concept')}; D = {}
     for x in TAB('art'):

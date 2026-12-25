@@ -429,7 +429,7 @@
   "debuffed": "droops green-faced, bellows hose leaking at his feet",
   "cry": "pumps the bellows until the keg shrieks",
   "blow": "rams the brass nozzle forward, belching green fumes",
-  "defeated": "lies tipped over his keg like a stranded turtle"
+  "defeated": "lies tipped over his keg, hose slack"
  },
  {
   "id": "hexer-normal-a",
@@ -794,11 +794,11 @@
  {
   "id": "animal-master-boss-a",
   "idle": "rests an elbow on the hippopotamus's broad snout",
-  "hurt": "staggers belly-first, iron chain belt bursting its links",
+  "hurt": "staggers sideways, iron chain belt bursting its links",
   "debuffed": "sinks against his pole, the hippopotamus drowsing",
   "cry": "pries the hippopotamus's jaws wide with his pole",
   "blow": "prods the hippopotamus into one crushing bite",
-  "defeated": "lies belly up beside the hippopotamus, pole snapped"
+  "defeated": "lies on his back beside the hippopotamus, pole snapped"
  },
  {
   "id": "animal-master-boss-b",

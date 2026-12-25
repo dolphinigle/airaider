@@ -55,12 +55,12 @@
  },
  {
   "id": "heavyweight-normal-a",
-  "idle": "yawns, belly resting on the upright maul",
-  "hurt": "doubles over his gut, harness buckle flying",
-  "debuffed": "dozes on his feet, trousers slipping down",
-  "cry": "belches a rumbling cloud of smoke",
+  "idle": "yawns, leaning on the upright maul",
+  "hurt": "doubles over, harness buckle flying",
+  "debuffed": "dozes on his feet, propped on his maul",
+  "cry": "thumps the maul down, jaws roaring wide",
   "blow": "rams the maul's head forward like a piston",
-  "defeated": "sits slumped, chin on gut, maul head broken off"
+  "defeated": "sits slumped, maul head broken off beside him"
  },
  {
   "id": "heavyweight-normal-b",
@@ -290,11 +290,11 @@
  {
   "id": "thrower-elite-a",
   "idle": "blows on the wedge, keeping it red",
-  "hurt": "hops backward out of one clog, tongs flailing",
+  "hurt": "twists away, the red wedge dropping from his tongs",
   "debuffed": "sweats over tongs holding a cold, grey wedge",
   "cry": "clacks the long tongs like snapping jaws",
   "blow": "slings a red-hot wedge sideways from the tongs",
-  "defeated": "lies on his back, clogs up, tongs open"
+  "defeated": "lies on his back, tongs fallen open"
  },
  {
   "id": "thrower-elite-b",
@@ -362,9 +362,9 @@
  {
   "id": "alchemist-boss-a",
   "idle": "squats, drumming his claws on the giant gourd",
-  "hurt": "gags, belly chain snapping, elixir splashing out",
-  "debuffed": "holds his gurgling belly, cheeks swollen",
-  "cry": "guzzles the gourd dry, belly glowing green",
+  "hurt": "gags, waist chain snapping, elixir splashing out",
+  "debuffed": "clutches his gourd, venom dribbling from slack jaws",
+  "cry": "guzzles the gourd dry, throat glowing green",
   "blow": "spews a torrent of burning green venom",
   "defeated": "slumps over his burst gourd, green elixir pooling"
  },
@@ -740,11 +740,11 @@
  {
   "id": "witch-shaman-boss-a",
   "idle": "polishes a gold tooth using the gavel's reflection",
-  "hurt": "clutches his belly, coat seams and rings bursting",
+  "hurt": "doubles over, coat seams and rings bursting",
   "debuffed": "mops his brow, gavel sagging against his knee",
   "cry": "points out bidders, shouting up the price",
   "blow": "bangs the great gavel down: sold",
-  "defeated": "lies belly-up, gavel's head broken off"
+  "defeated": "lies on his back, gavel's head broken off"
  },
  {
   "id": "witch-shaman-boss-b",
@@ -834,7 +834,7 @@
   "debuffed": "sways, huge arms hanging like wet ropes",
   "cry": "flexes both arms, steam blasting from nostrils",
   "blow": "slams an invisible thief down from overhead",
-  "defeated": "sits slumped like a spent bull, steam fading"
+  "defeated": "sits slumped and spent, steam fading"
  },
  {
   "id": "monk-elite-b",

@@ -612,15 +612,15 @@
  },
  {
   "id": "alchemist-boss-b",
-  "who": "Huge big-bellied dragonkin man, dull brass scales, two ridged horns, thick neck, big brass keg strapped on his back, brass nozzle on a hose.",
+  "who": "Huge bara crocodile man, dull brass scales, long heavy snout, no horns, thick neck, big brass keg strapped on his back, brass nozzle on a hose.",
   "idle": "He raps the brass keg on his back with his knuckles and listens, gloating.",
   "hurt": "He pitches forward onto one knee, green brew spouting from a dent in his keg.",
   "torn": "harness strap snapped, kilt ripped up one thigh, arm wraps hanging in tatters",
-  "debuffed": "He droops queasily under his heavy keg, holding his belly, the hose dripping at his feet.",
-  "cry": "He pumps the bellows of his keg with all his weight, roaring, horns thrown back.",
+  "debuffed": "He droops queasily under his heavy keg, head low, the hose dripping at his feet.",
+  "cry": "He pumps the bellows of his keg with all his weight, roaring, head thrown back.",
   "windup": "He rears back to the left, the brass nozzle drawn back at his hip in both hands.",
   "attack": "He rams the brass nozzle out to the right with both hands, green fumes blasting from it.",
-  "defeated": "He lies helpless on his back, tipped over his round keg, arms and legs dangling.",
+  "defeated": "He lies on his back, tipped over his round keg, arms and legs limp.",
   "grip": "both hands"
  },
  {
@@ -1145,15 +1145,15 @@
  },
  {
   "id": "animal-master-boss-a",
-  "who": "Massive big-bellied dragonkin man with a blunt-snouted dragon head, two horns, swamp-green scales and thick tail, beside his giant hippopotamus with iron-capped tusks.",
+  "who": "Massive bara crocodile man with a long heavy snout, no horns, swamp-green scales and ridged tail, beside his giant hippopotamus with iron-capped tusks.",
   "idle": "He rests an elbow on his hippopotamus's broad snout, punting pole upright, watching with heavy-lidded menace.",
-  "hurt": "He staggers back belly-first, arms and tail flung wide, as his chain belt bursts apart.",
+  "hurt": "He staggers sideways, arms and tail flung wide, as his chain belt bursts apart.",
   "torn": "iron chain belt burst, long coat ripped down one side, trouser leg split",
   "debuffed": "He sinks heavily against his upright pole, eyelids falling, while his hippopotamus dozes beside him.",
   "cry": "He pries his hippopotamus's huge jaws wide open with his pole, showing the tusks, smug.",
   "windup": "He leans back to the left, pole raised high in both hands, his hippopotamus gaping beside him.",
   "attack": "He jabs the pole to the right as his hippopotamus surges forward and bites down hard.",
-  "defeated": "He lies belly up beside his slumped hippopotamus, tail limp, the pole snapped in two.",
+  "defeated": "He lies flat on his back beside his slumped hippopotamus, tail limp, the pole snapped in two.",
   "grip": "both hands"
  },
  {
