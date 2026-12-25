@@ -123,7 +123,7 @@ art: A square fighting floor with stepped stone benches on three sides of it: th
 special: -
 - 3 | above | Gladiator Arena
 space: a half circle of sand, an iron portcullis in the middle of its curved wall
-concept: A half circle of sand before a curved grey stone wall, with an iron portcullis for the fighters and crowded stands above it.
+concept: A half circle of sand before a curved grey stone wall, with an iron portcullis for the fighters and rows of stands above it.
 mood: Fierce and thrilling.
 props: fire bowls, a beer stand, chains, a rack of nets and spears
 places: 1 30 front right; 2 68 far back left; 3 86 front left; 4 12 far back right; 5 54 a bit back right
@@ -146,12 +146,12 @@ places: 1 46 front right; 2 14 a bit back right; 3 74 far back left; 4 90 front 
 art: A round fighting floor dug in the earth under a log fort, with a log fence and plank benches along its rim at the back: the first arena of a mercenary company. Logs shore up the bank behind it, and sawdust covers the floor. A bell on a post, wooden clubs, a bucket and rags and a patched banner are all it needs. The place is rowdy and rough.
 special: -
 - 2 | underground | Stone Arena
-space: a wide cave, a natural rock shelf curving behind it for the crowd
-concept: A wide cave of brown rock with a sandy floor, and a natural shelf curving behind it where the crowd sits on timber benches.
+space: a wide cave, a natural rock shelf curving behind it as a stand
+concept: A wide cave of brown rock with a sandy floor, and a natural shelf curving behind it with timber benches on it.
 mood: Tense and loud.
 props: painted shields, a drum, water jugs, a rack of practice swords
 places: 1 74 a bit back right; 2 36 a bit back left; 3 16 front right; 4 88 front left; 5 54 far back right
-art: A wide cave with a natural rock shelf curving behind it for the crowd: the arena under a mercenary company's small castle. The rock is rough and brown, the floor deep raked sand, and timber benches stand along the shelf. Painted shields, a drum, water jugs and a rack of practice swords wait for the next fight. The place feels tense and loud.
+art: A wide cave with a natural rock shelf curving behind it as a stand: the arena under a mercenary company's small castle. The rock is rough and brown, the floor deep raked sand, and timber benches stand along the shelf. Painted shields, a drum, water jugs and a rack of practice swords wait for the next fight. The place feels tense and loud.
 special: -
 - 3 | underground | Gladiator Arena
 space: a long fighting floor between two barred gates that face each other, stands along the back
@@ -239,9 +239,9 @@ special: -
 space: a long, narrow balcony, straw targets at its far end
 concept: A long balcony of planks and logs with round straw targets at its far end, open along the back past a log rail.
 mood: Simple and sporting.
-props: a rope to hold back the crowd, a prize ham on a pole, bundles of arrows, a log bench
+props: a rope on posts, a prize ham on a pole, bundles of arrows, a log bench
 places: 1 20 front right; 2 82 a bit back left; 3 40 far back right; 4 62 front left; 5 90 far back left
-art: A long, narrow balcony high on a log fort, with straw targets at its far end, open along the back past a rough log rail: the first archery range of a mercenary company. The floor is planks and the targets stand on log frames. A rope to hold back the crowd, a prize ham on a pole, bundles of arrows and a log bench are all it has. The place is simple and sporting.
+art: A long, narrow balcony high on a log fort, with straw targets at its far end, open along the back past a rough log rail: the first archery range of a mercenary company. The floor is planks and the targets stand on log frames. A rope on posts, a prize ham on a pole, bundles of arrows and a log bench are all it has. The place is simple and sporting.
 special: -
 - 2 | above | Soldiers' Archery Range
 space: a deep balcony, three shooting lanes running back to its low wall
@@ -271,9 +271,9 @@ special: -
 space: a long tunnel, straw targets in the lamplight at its far end
 concept: A long tunnel of packed earth and log props, running back to three straw targets lit by lamps at the far end.
 mood: Simple and sporting.
-props: a rope to hold back the crowd, a prize ham on a pole, bundles of arrows, a log bench
+props: a rope on posts, a prize ham on a pole, bundles of arrows, a log bench
 places: 1 78 front left; 2 30 front right; 3 14 a bit back right; 4 58 far back left; 5 90 a bit back left
-art: A long tunnel dug under a log fort, running back to straw targets in the lamplight at its far end: the first archery range of a mercenary company. Log props hold up the packed earth on both sides. A rope to hold back the crowd, a prize ham on a pole, bundles of arrows and a log bench are all it has. The place is simple and sporting.
+art: A long tunnel dug under a log fort, running back to straw targets in the lamplight at its far end: the first archery range of a mercenary company. Log props hold up the packed earth on both sides. A rope on posts, a prize ham on a pole, bundles of arrows and a log bench are all it has. The place is simple and sporting.
 special: -
 - 2 | underground | Soldiers' Archery Range
 space: a tall cave with rock ledges at three heights, a target on each
@@ -311,10 +311,10 @@ special: -
 - 2 | above | Explorers' Exhibit Room
 space: a room full of cabinets, a crooked path winding between them to a window
 concept: A brown stone room crowded with timber cabinets of shells and masks, with a crooked path winding between them to the window.
-mood: Adventurous and crowded.
+mood: Adventurous and crammed.
 props: one giant tooth, strange coins, a ship's wheel, carved masks
 places: 1 66 front right; 2 18 a bit back left; 3 44 far back right; 4 90 front left; 5 30 front left
-art: A room full of cabinets, with a crooked path winding between them to a window: the explorers' exhibit room in a mercenary company's small castle. The walls are rough brown stone, the cabinets sturdy timber, no two of them the same height. One giant tooth, strange coins, a ship's wheel and carved masks spill out onto every surface. The place is adventurous and crowded.
+art: A room full of cabinets, with a crooked path winding between them to a window: the explorers' exhibit room in a mercenary company's small castle. The walls are rough brown stone, the cabinets sturdy timber, no two of them the same height. One giant tooth, strange coins, a ship's wheel and carved masks spill out onto every surface. The place is adventurous and crammed.
 special: -
 - 3 | above | Treasure Exhibit Room
 space: a hall with a raised round floor in the middle, standing runestones around it
@@ -343,10 +343,10 @@ special: -
 - 2 | underground | Explorers' Exhibit Room
 space: a cave with small niches all over its walls, one find in each
 concept: A brown rock cave with dozens of small niches cut all over its walls, each holding one find and one candle.
-mood: Adventurous and crowded.
+mood: Adventurous and crammed.
 props: one giant tooth, strange coins, a ship's wheel, carved masks
 places: 1 36 a bit back right; 2 64 front right; 3 12 front right; 4 86 a bit back left; 5 50 far back left
-art: A cave with small niches cut all over its walls and one find in each: the explorers' exhibit room under a mercenary company's small castle. The rock is rough and brown, and timber steps lean here and there to reach the upper niches. One giant tooth, strange coins, a ship's wheel and carved masks look out of the walls. The place is adventurous and crowded.
+art: A cave with small niches cut all over its walls and one find in each: the explorers' exhibit room under a mercenary company's small castle. The rock is rough and brown, and timber steps lean here and there to reach the upper niches. One giant tooth, strange coins, a ship's wheel and carved masks look out of the walls. The place is adventurous and crammed.
 special: -
 - 3 | underground | Treasure Exhibit Room
 space: an old burial chamber, a huge carved doorway at the back
@@ -1704,7 +1704,7 @@ front: The iron-trimmed oak bar
 special: The one at the far left stands behind the bar.
 - 4 | above | Tavern
 space: a grand room, a long carved bar along its back and high-backed booths down both sides
-concept: A grand white brick room with a long carved bar of dark hardwood along the back, and red booths full of guests down both sides.
+concept: A grand white brick room with a long carved bar of dark hardwood along the back, and red booths down both sides.
 mood: Rich and lively.
 props: bottles of liqueur, crystal glasses, silver candlesticks, bowls of fruit
 places: 1 50 up at the back right; 2 26 front right; 3 80 front left; 4 66 a bit back left; 5 10 a bit back right
@@ -2549,10 +2549,10 @@ special: -
 - 2 | above | Busy Captive Market
 space: a square room, a round stone block with steps in the middle and benches by the walls
 concept: A square brown stone room with a round block in the middle, timber steps up to it, and benches along the walls.
-mood: Busy and hard.
+mood: Brisk and hard.
 props: a gavel on a barrel, holding pens, bundles of rope, money boxes
 places: 1 80 a bit back left; 2 32 a bit back right; 3 14 front right; 4 60 far back left; 5 90 front left
-art: A square room with a round stone block with steps in the middle and benches by the walls: the busy captive market in a mercenary company's small castle, where captives are sold. The walls and block are rough brown stone, the steps and benches timber. A gavel on a barrel, holding pens, bundles of rope and money boxes surround it. The place is busy and hard.
+art: A square room with a round stone block with steps in the middle and benches by the walls: the captive market in a mercenary company's small castle, where captives are sold. The walls and block are rough brown stone, the steps and benches timber. A gavel on a barrel, holding pens, bundles of rope and money boxes surround it. The place is brisk and hard.
 special: -
 - 3 | above | Thriving Captive Market
 space: a half circle of stone benches rising at the back, a raised block on the floor before them
@@ -2581,10 +2581,10 @@ special: -
 - 2 | underground | Busy Captive Market
 space: a cave crossroads, holding pens in the side caves around it
 concept: A brown rock cave where four side caves meet, closed with timber bars as holding pens, with a round block in the center.
-mood: Busy and hard.
+mood: Brisk and hard.
 props: a gavel on a barrel, holding pens, bundles of rope, money boxes
 places: 1 28 front right; 2 40 far back left; 3 82 front left; 4 14 a bit back right; 5 68 a bit back left
-art: A cave crossroads with holding pens in the side caves around it: the busy captive market under a mercenary company's small castle, where captives are sold. The rock is rough and brown, timber bars close the side caves, and a round stone block stands in the center. A gavel on a barrel, holding pens, bundles of rope and money boxes surround it. The place is busy and hard.
+art: A cave crossroads with holding pens in the side caves around it: the captive market under a mercenary company's small castle, where captives are sold. The rock is rough and brown, timber bars close the side caves, and a round stone block stands in the center. A gavel on a barrel, holding pens, bundles of rope and money boxes surround it. The place is brisk and hard.
 special: -
 - 3 | underground | Thriving Captive Market
 space: a long platform before a row of iron gates, each gate with its own lantern
@@ -2882,10 +2882,10 @@ special: -
 - 2 | above | Busy Market
 space: a crooked covered lane of stalls, striped awnings nearly touching over it
 concept: A crooked lane of timber stalls between brown stone walls, with striped awnings nearly touching over it.
-mood: Busy and colorful.
+mood: Cheerful and colorful.
 props: rugs, spice sacks, clay pots, strings of peppers
 places: 1 58 front right; 2 82 a bit back left; 3 14 front right; 4 36 far back right; 5 68 far back left
-art: A crooked covered lane of stalls with striped awnings nearly touching over it: the busy market in a mercenary company's small castle. The walls are rough brown stone, the stalls sturdy timber, and the lane winds away toward a bright open window. Rugs, spice sacks, clay pots and strings of peppers spill out on both sides. The place is busy and colorful.
+art: A crooked covered lane of stalls with striped awnings nearly touching over it: the market in a mercenary company's small castle. The walls are rough brown stone, the stalls sturdy timber, and the lane winds away toward a bright open window. Rugs, spice sacks, clay pots and strings of peppers spill out on both sides. The place is cheerful and colorful.
 special: -
 - 3 | above | Merchants' Market
 space: a hall of little shops, each in its own stone arch with an iron sign
@@ -2914,10 +2914,10 @@ special: -
 - 2 | underground | Busy Market
 space: a cave market around an old well, stalls leaning on the rock in a ring
 concept: A brown rock cave with an old well in the middle, and timber stalls under striped awnings leaning on the rock around it.
-mood: Busy and colorful.
+mood: Cheerful and colorful.
 props: rugs, spice sacks, clay pots, strings of peppers
 places: 1 28 front right; 2 56 a bit back left; 3 84 far back left; 4 72 front left; 5 14 far back right
-art: A cave market around an old well, its stalls leaning on the rock in a ring: the busy market under a mercenary company's small castle. The rock is rough and brown, and striped awnings and lanterns hang over the timber stalls. Rugs, spice sacks, clay pots and strings of peppers spill out toward the well. The place is busy and colorful.
+art: A cave market around an old well, its stalls leaning on the rock in a ring: the market under a mercenary company's small castle. The rock is rough and brown, and striped awnings and lanterns hang over the timber stalls. Rugs, spice sacks, clay pots and strings of peppers spill out toward the well. The place is cheerful and colorful.
 special: -
 - 3 | underground | Merchants' Market
 space: a market square deep in the rock, a bridge with little shops on it leading away at the back
