@@ -62,6 +62,8 @@ Haiku: in all four every fact is right and Silvan is unchanged. A 8 of 10 (small
 
 **Round 6 (point 2418): six more in the spirit of B and D** (`compose3.py`, `jobs3.txt`, `prompts/m3-*.txt`): one rich made thing for everybody, ornament at the edges only. `m3-a` a midnight-blue illuminated page; `m3-b` painting paper, the portrait ending in brush strokes; `m3-c` emerald velvet with a gold embroidered border; `m3-d` parchment sheets on the brocade (B and D together); `m3-e` a lacquer and gold-leaf folding screen; `m3-f` a painted star chart.
 
+Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. Haiku: every fact right in all six. E 8.5 (the edge sinks into the blue; a little flat), F 7.5 (strokes run behind the attack and the strip), G 7 (a hard gold line at the portrait, crowded dividers), H 8 (the sheets hang at different heights), I 8.5 (blossoms busy near the top icons), J 7.5 (lines behind numbers). *Claude's pick:* E.
+
 ## Next
 
 The designer's pick of the ground, then the concept pictures saved with the implementor's notes; then relations and memories, the thrall's and the captive's page, the look side (redraws).
