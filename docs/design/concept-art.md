@@ -380,6 +380,21 @@ H is the figure from head to feet, never the sprite's canvas, which has empty ma
 
 **Open, for the designer:** a ticket's star can differ from the person's own; the pictures show one star throughout. *Claude's reading:* the cover wears the ticket's star, the plate and the card the person's.
 
+### The relic page: notes for the v6 implementor
+
+Layout accepted (pts 2338, 2346); its pictures wait for the designer's word (E-0657). The playable mock https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF is the reference for behaviour, its code in E-0657 `mock/app.js`. The rules of relics themselves: [relics.md](relics.md).
+
+- **Three columns:** the relics, the picked relic's card, the people. The page itself never scrolls, only the two lists.
+- **No Hunt and no Best fit** (pt 2346): v5's page has both, v6 leaves them out. The reroll and exalt orbs stay on the card, with Take off and Sell.
+- **A person's row shows only what the picked relic is about** (pt 2346): portrait, level, name, then at most a few stats, each with its present number and the change the swap makes ("Survival 9 +0.9"); at the right the net gain, the relic they wear, Give or Swap (Off for its wearer). Never all their skills and attributes.
+  - *Claude's rule for "about":* the relic's skills and attributes, then the skill each of its buildings works with (`jobsOf` in the engine: Hunter's Lodge is Survival); each once. A relic with none of these (Farm only, any worker) shows its own power instead.
+  - *Claude's:* sorted by another skill or attribute, that one is shown too, outlined. A skill the person lacks: a faded icon and a dash. Their main skill and its attribute keep the gold frame. A change can be a loss (red), when the relic they wear gives more of it.
+  - The relic's other bonuses (Morale, Damage, HP, a building's percent) stand on its card only.
+- **Over the people:** the game's unit selector, icon filters and one sort button (pts 2007, 2014, 2338). It sorts by gain first; also by level, any attribute, any skill.
+- **Relic cards** are the approved merc cards' style: cream parchment, the rarity's painted band and wash, striped for a "+" (pts 2094, 2099, 2338); rarity is never a word (pt 994).
+- **Picking a person** sorts the relics by what each gives them, its bonuses lit or faded. A relic can also be dragged onto a person.
+- **Many more subtypes** are coming, for variety (pt 2335); how many is still open.
+
 ### The rarity look (2)
 
 One look for everything with a rarity: units, items, lootboxes (pt 2099; written out in [ui-language.md](ui-language.md) section 2, "Rarity"). `rarity/rarity-card-six-words.jpg` (P5): six unit cards, Common to Mythic, on clean parchment, each with a painted border band in its rarity colour and a wash of the same colour behind the face, gold leaf from Legendary. `rarity/rarity-card-thirteen-tiers.jpg` (H4): all thirteen tiers, the "+" tiers' bands striped in their own colour and the next one's, Mythic++ black ink and gold. Every picture with unit cards is redone with this card (pt 2084): quest squad selection (pt 2102), the fort (pt 2107), the paper's faces (pt 2112).
@@ -414,7 +429,7 @@ When the designer accepts a concept picture: copy it into `docs/img/concept-art/
 
 On 2026-12-25 the designer moved this work to another Claude account; the old artifact links will probably not open or update there. Make a page again only when it is next needed: publish its folder below as a NEW artifact (no slug, no base_version), then replace the old link in `docs/now/5.md`, this page and the experiment's README. The folders were checked against the live pages on 2026-12-25 (the mocks by checksum, the building screen's `look/` by samples, the rest by file list and size) and matched; send only the files the page uses (E-0642 `look/` has a few extra). Folders are in `experiments/`; `publish_files` needs the real path (`realpath`):
 
-- **The relic page** (REMADE on the new account 2026-12-25, https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF; waiting for the designer's word): E-0657 `raw/page/` (index.html, art.js, pics/ c2-relic-e, c2-person-c, c2-best-b).
+- **The relic page** (REMADE on the new account 2026-12-25, https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF; waiting for the designer's word): E-0657 `raw/page/` (index.html, art.js, pics/ as `pics.json` names them).
 - **Loot and reveals drafts** (next topic): E-0647 `raw/page/`.
 - Opening an unknown, with Who stays: E-0650 `raw/page/` (78 MB, over one call's 64 MB: send in two).
 - Making the cloaks (the covers' tables, all the pictures, the animated demo; finished): E-0656 `raw/page-final/` (50 MB; index.html, img/).

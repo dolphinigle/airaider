@@ -2,6 +2,8 @@
 
 > The spec since [D-1236](../decisions/D-1236-relics-roll-path-of-exile-mods-a-base-star-and-value-mods-wi.md) (the system), [D-1237](../decisions/D-1237-relic-mods-sizes-and-rarities-58-merc-mods-nine-half-star-en.md) (the mods, sizes, rarities, orbs) and [D-1238](../decisions/D-1238-relic-build-value-gates-mod-types-and-the-relic-s-star-sets-.md) (Value gates mod types; the build's readings). The proposal page: https://claude.ai/artifact/3pejfaxe19Bw3bVnDf8gok (E-0449). The old system (qualities, the wanted Type, the Artisan's craft: D-1178 to D-1183) is in git before the build.
 
+> **For v6:** the relic page is redesigned, without the hunt and Best fit (D-1103 points 2338, 2346): [concept-art.md](concept-art.md), "The relic page: notes for the v6 implementor". This page describes v5.
+
 ## 1. A relic
 
 - **Its star** (half stars, 1★-5★): how many of its three slots start filled (P.relic.count: 1★ 85 / 15 / 0%, 5★ 10 / 40 / 50%), the cap on its mods' stars (1 draw in 100 a star over) and how rare its mods roll (a lootbox's draw at its star, `tierOdds(boxCap, boxIr(star))`).
