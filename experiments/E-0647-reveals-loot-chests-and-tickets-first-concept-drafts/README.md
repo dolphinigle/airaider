@@ -28,3 +28,5 @@ Round 1: all eighteen drawn. The page: https://claude.ai/artifact/EGg5MkaooEBEqu
 Haiku's read: no serious mistake; every word and star count right, everyone adult, the people recognisable. Small slips: the stranger's face partly lit (a1), the captive's scarred eye looks open (m8).
 
 **The loot drafts still open (2026-12-25, new account):** the covers, the recruit, the captive and the relic were settled in E-0650, so only six wait: the find, the haul, the five chests, a chest waiting, opening, its contents. `loot_page.py` builds `raw/loot-page/`; https://claude.ai/artifact/KFmaW5giDvY8AyfA62CZAb (slug `93d4616e-3a5c-4a5a-a2e7-fc5481802cd4`).
+
+**The lootbox next (points 2356, 2366):** in v6 a won box waits until the player opens it, one at a time. Mock first (v5: `BoxReveal.tsx`, a box holds gold and at most two finds: goods, a relic, recruit or captive, an item), then draw with E-0650's `api.py`.
