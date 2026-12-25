@@ -29,6 +29,10 @@ First draft, 53 lines. The designer dropped the "thing seen first" column and th
 
 *Blind test:* Haiku saw the 159 names of tiers 2 to 4 shuffled, with the 53 buildings, and said which building each belongs to: 133 right; after 24 names were changed, 153 (a fresh reader). Left: Grand Wardrobe, Playhouse, Feast Hall, Champions' Pit, Expedition Room, Supply Room. Then Soup Line, a queue and not a room, went back to v5's Slop Hall. Answers in `raw/names-blind*`.
 
+**Six names and concepts a building** (pt 2411, 2026-12-25; `tiers.txt`, the page's first tab, in place of `names.tsv`, which is in git history). Written in one pass by the session (Opus), all 53 side by side, from the ledger's goods and upgrades by tier and the accepted fort materials. Code: 318 names, none twice, 24 letters at most; concepts 13 to 22 words; no gold, marble or granite walls below tier 5, no emerald or mithril below 6.
+
+*Blind reads by Haiku* (`blind_names.py`): which building a shuffled name of tiers 2 to 6 belongs to: 232 of 265, then 237 after 17 names were changed (left: near neighbors, such as Feast Hall for the Kitchen). Putting a building's six names in order: 210 of 318 in place, then 197, 95 one step off, 26 more; the runs differ about as much as the edit, so this read says only that no ladder is upside down. Scriptorium became tier 4 (tier 1 Scribes' Room), Atelier tier 5 (tier 1 Art Studio).
+
 ### Remaking the page
 
 The page belongs to the Claude account that made it (the designer switches account on or after 2026-12-25). On another account:
