@@ -86,6 +86,10 @@ Put the creature where the screen has the most empty paper; the text above is fo
 
 Strength 3 (lines 20%, tint 3%) is accepted too, for a place where 2 is still too much. Measure the contrast only right behind the words (`mock/contrast.cjs`), never over the whole sheet.
 
+## When a paper has no woodcut (point 2537)
+
+**A paper with greyed-out things on it stays plain.** Locked, empty or switched-off items are pale, and pale lines behind them make both hard to read. So the goods list is plain paper (point 2536). A woodcut goes only where everything on the paper is in full ink, or where the pale things stand on opaque cards of their own (*Claude's*, as in the quest's unit selector).
+
 ## Behind a list (point 2534)
 
 A list of people or relics is one sheet, with one large woodcut spanning the whole sheet behind all its rows. Never one picture a row: it repeats. The rows have no ground of their own except a wash that means something (a thrall's row pale slate-blue, the chosen one gold). While the list scrolls, the woodcut stays still (*Claude's*).
