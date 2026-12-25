@@ -5016,3 +5016,7 @@ Next: the remaining concept art (concept-art.md section 7).
 2524. **v6's icons look drawn on paper, like version A's (2026-12-25, the designer; E-0669).** Verbatim: "btw pls add note, i think for icons, we want the artstyle of icons in A. the "looks like drawn on paper" style"; "since our UI is "paper based" it shoud fit the most". The model: `docs/img/concept-art/paper/icons-on-paper.jpg`; ui-language.md principle 13; the work is FT-129.
 
 2525. **v6's font: one like version A's lettering, to be found later (2026-12-25, the designer; E-0669).** Verbatim: "you should also find a font similar to A eventually". In FT-129.
+
+2526. **Morale and Prestige menu: excellent; back to it after the end of the week (2026-12-25, the designer; E-0667).** Verbatim: "btw i forgot to tell u, but the morale/prestige menu is excellent. we'll get back to it after this, dont forget. the core thing is the background image should be woodchip style". *Claude's reading:* the Morale and Terror screens of E-0667; to confirm when we return to it.
+
+2527. **The end of the week: the woodcut lies behind the facts, which fill the paper; no room is kept for it (2026-12-25, the designer; E-0669).** Verbatim: "you should redraw that end of scren from scratch so the drawing sits BEHIND the things insdead of below them and wasting space". On this screen it replaces the standing art of point 2519 and the art along the bottom of point 2520. *Claude's:* where a paper changes length, the woodcut behind it is fixed to the bottom edge and cropped at the top.

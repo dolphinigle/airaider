@@ -2,8 +2,9 @@
 import glob, os, re, shutil, sys
 H = os.path.dirname(os.path.abspath(__file__)); O = os.path.realpath(H + '/raw') + '/page'; os.makedirs(O, exist_ok=True); on = sys.argv[1:] or ['weekart', 'week', 'stays', 'goods', 'steps']
 for f in os.listdir(O): os.remove(f'{O}/{f}')
-from PIL import Image; Image.open(f'{H}/raw/pics/dr-a2.png').convert('RGB').save(f'{O}/week-a2.jpg', quality=93)
-T = dict(weekart=('End of the week, drawn', [('week-a2.jpg', 'Handmade papers, the woodcut behind the facts')]), stays=('Who stays', [('stays.html', 'Forty waiting'), ('stays.html#captive', 'A captive'), ('stays.html#marked', 'Some marked to leave'), ('stays.html#full', 'No bed or pen free')]), week=('End of the week, working', [('week.html#merc,many', 'A paper for each subject'), ('week.html#thrall,many', 'A company with thralls')]), goods=('Goods list', [('goods.html', 'Everything'), ('goods.html#hidden', 'Locked goods hidden')]), steps=('Small Prestige step', [('step.html#all', 'The twenty papers, one for each tier. Click one'), ('step.html#1', 'In play: Take goes on to the next tier'), ('step.html#14-two', 'Two steps in one week')]))
+from PIL import Image
+for k in ('b3', 'b4'): Image.open(f'{H}/raw/pics/dr-{k}.png').convert('RGB').save(f'{O}/week-{k}.jpg', quality=93)
+T = dict(weekart=('End of the week, drawn', [('week-b3.jpg', '1. The woodcut in one brown ink'), ('week-b4.jpg', '2. The woodcut in three pale inks')]), stays=('Who stays', [('stays.html', 'Forty waiting'), ('stays.html#captive', 'A captive'), ('stays.html#marked', 'Some marked to leave'), ('stays.html#full', 'No bed or pen free')]), week=('End of the week, working', [('week.html#merc,many', 'A paper for each subject'), ('week.html#thrall,many', 'A company with thralls')]), goods=('Goods list', [('goods.html', 'Everything'), ('goods.html#hidden', 'Locked goods hidden')]), steps=('Small Prestige step', [('step.html#all', 'The twenty papers, one for each tier. Click one'), ('step.html#1', 'In play: Take goes on to the next tier'), ('step.html#14-two', 'Two steps in one week')]))
 for f in glob.glob(H + '/mock/play/*'):
     if os.path.isfile(f): shutil.copy(f, O)
 css = re.search(r'<style>(.*?)</style>', open(glob.glob(H + '/../E-0662*/page2.py')[0]).read(), re.S)[1]
