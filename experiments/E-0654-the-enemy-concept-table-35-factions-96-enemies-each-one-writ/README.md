@@ -63,4 +63,4 @@ The designer accepted table 2 and its 20 samples (`PILOT=pilot-poses`, `pick2.py
 
 1. **Drawing** only on the designer's word: about $72 of their $80 API budget is left (5.5 cents a splash; direct, no Batch: point 2374 withdrawn); Codex draws again from 2026-12-30 16:20.
 2. Keep the drawn ones: `pilot-sheets` and `pilot-three` into `keep.py` once accepted; ten of `pilot-poses` still need sheets.
-3. Bulk drawing only on the designer's word (on the API about $83 for all on Batch, bosses $28, one a faction and rank $3).
+3. **The plan (point 2378):** on the API only one enemy of each faction and archetype, once the designer says yes to the price: 434 splashes left $23.70, 468 sheets left $32.60, together $56.20. Everything else on Codex after its reset. No check of the splashes for mistakes is wanted.
