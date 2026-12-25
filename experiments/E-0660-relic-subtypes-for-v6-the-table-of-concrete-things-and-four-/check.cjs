@@ -10,7 +10,7 @@ const s = http.createServer((q, r) => {
   for (const w of [1240, 390]) {
     const p = await b.newPage({viewport: {width: w, height: 900}}), o = [];
     p.on('pageerror', e => E.push(e.message)); p.on('response', r => r.status() >= 400 && !r.url().includes('favicon') && E.push(r.url()));
-    await p.goto('http://localhost:' + s.address().port); await p.waitForSelector('.c');
+    await p.goto('http://localhost:' + s.address().port); await p.waitForSelector('table'); if (process.argv[2]) await p.screenshot({path: `${process.argv[2]}/fx-${w}.png`, fullPage: true});
     for (const t of await p.$$('nav button')) { await t.click(); o.push(await p.evaluate(() => [document.querySelectorAll('.c').length, document.querySelectorAll('.c img').length, document.documentElement.scrollWidth - innerWidth].join('/'))); }
     console.log(w, o.join('  '));
   }
