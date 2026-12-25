@@ -402,7 +402,7 @@ In both, the tiny building icons on the chips are the painter's own: use the gam
 - **Over the people:** the game's unit selector, icon filters and one sort button (pts 2007, 2014, 2338). It sorts by who gains most first (v5's `relicPower` over what they wear, never shown as a number); also by level, any attribute, any skill.
 - **Relic cards** are the approved merc cards' style: cream parchment, the rarity's painted band and wash, striped for a "+" (pts 2094, 2099, 2338); rarity is never a word (pt 994).
 - **Picking a person** sorts the relics by what each gives them, its bonuses lit or faded. A relic can also be dragged onto a person.
-- **Many more subtypes** are coming, for variety (pt 2335); how many, and whether each is one concrete thing with its own picture, is still open. Ninety samples, 15 a Type: E-0657 `raw/art/rel-*.webp`.
+- **Many more subtypes** are coming, for variety (pt 2335), each with its own picture, four to a square sheet (pt 2353). The draft of 300 waits for the designer: E-0660 `table.txt`, https://claude.ai/artifact/ANrUnFmrj5a6UTJdu9sHTN.
 
 ### The rarity look (2)
 

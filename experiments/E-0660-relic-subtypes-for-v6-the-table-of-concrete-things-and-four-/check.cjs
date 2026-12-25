@@ -1,0 +1,18 @@
+// Opens every tab of raw/page/ at two widths; prints cards/pictures/sideways overflow a tab, then errors. Usage: node check.cjs
+const {chromium} = require('/home/irvan/airaider/1/v5/node_modules/playwright'), http = require('http'), fs = require('fs'), path = require('path');
+const R = path.join(__dirname, 'raw/page'), mime = {'.html': 'text/html', '.json': 'application/json', '.webp': 'image/webp'};
+const s = http.createServer((q, r) => {
+  const f = path.join(R, q.url === '/' ? 'index.html' : decodeURIComponent(q.url));
+  if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); }
+  r.writeHead(200, {'content-type': mime[path.extname(f)]}); fs.createReadStream(f).pipe(r);
+}).listen(0, async () => {
+  const b = await chromium.launch({executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell'}), E = [];
+  for (const w of [1240, 390]) {
+    const p = await b.newPage({viewport: {width: w, height: 900}}), o = [];
+    p.on('pageerror', e => E.push(e.message)); p.on('response', r => r.status() >= 400 && !r.url().includes('favicon') && E.push(r.url()));
+    await p.goto('http://localhost:' + s.address().port); await p.waitForSelector('.c');
+    for (const t of await p.$$('nav button')) { await t.click(); o.push(await p.evaluate(() => [document.querySelectorAll('.c').length, document.querySelectorAll('.c img').length, document.documentElement.scrollWidth - innerWidth].join('/'))); }
+    console.log(w, o.join('  '));
+  }
+  console.log('errors', E); await b.close(); s.close();
+});

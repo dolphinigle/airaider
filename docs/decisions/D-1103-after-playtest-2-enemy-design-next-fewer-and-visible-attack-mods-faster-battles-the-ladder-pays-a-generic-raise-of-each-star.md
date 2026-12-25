@@ -4561,3 +4561,5 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2351. **The v6 relic page is accepted, its two pictures as core concept art (2026-12-25, the designer, on E-0657 round 4).** Verbatim: "yes these are good. save and record. then rdy for /compact save as concept art these two are good". The pictures: `docs/img/concept-art/relics/`; the notes for the v6 implementor: [concept-art.md](../design/concept-art.md), "The relic page".
     - Still open: whether a subtype is one concrete thing with its own picture, and how many (*Claude* suggested about 300, 50 a Type). Next is loot (point 2335).
+2353. **Relic subtypes are designed next, before loot; each has its own picture, drawn four to a square sheet (2026-12-25, the designer; E-0660).** Verbatim: "Next is relic design first. the subtypes. each API call can fit 4 drawn relics comfortably right? divide by 4 on a square image?" Changes point 2335's order (loot comes after).
+    - *Claude's:* yes, four fit: about 590 px a relic, the biggest use is 512 at 4K. The draft is 300 concrete things, 50 a Type; the list waits for the designer.
