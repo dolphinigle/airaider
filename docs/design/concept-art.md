@@ -494,7 +494,7 @@ Accepted as working screens (D-1103 point 2403): open [the page](https://claude.
 | Picture | Shows |
 |---|---|
 | ![the menu](../img/concept-art/prestige/menu-1.jpg) `prestige/menu-1.jpg` | The menu as it opens, at the tier the company holds |
-| `prestige/menu-2-earlier.jpg`, `menu-3-future.jpg` | Scrolled to past tiers ("Earlier") and to far ones |
+| `prestige/menu-2-earlier.jpg`, `menu-3-future.jpg` | Scrolled to past tiers ("Earlier") and to coming ones |
 | `prestige/menu-4-painting.jpg`, `menu-5-ai-painting.jpg` | A painting opened: the game's own picture, and the AI's |
 | ![a small step](../img/concept-art/prestige/step-1-manpower.jpg) `prestige/step-1-manpower.jpg` | A small step with manpower; `step-2-prize.jpg` a prize only, `step-3-two-steps.jpg` two in one week |
 | ![a major tier](../img/concept-art/prestige/tier-1.jpg) `prestige/tier-1.jpg` | A new tier; `tier-2-late.jpg` with 36 mercs |

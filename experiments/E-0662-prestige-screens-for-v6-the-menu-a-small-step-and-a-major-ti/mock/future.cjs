@@ -1,0 +1,4 @@
+// The coming tiers: the menu scrolled three rows past the held one -> raw/look/f-far.png
+const p = require('/home/irvan/airaider/1/v5/node_modules/playwright'), path = require('path');
+(async () => { const b = await p.chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' }), g = await b.newPage({ viewport: { width: 1920, height: 1080 } });
+  await g.goto('file://' + path.resolve(__dirname, 'play/menu.html')); await g.waitForTimeout(500); await g.evaluate(() => { document.querySelector('#sc').scrollTop += 334 * 3; }); await g.waitForTimeout(900); console.log(await g.evaluate(() => [...document.querySelectorAll('.t:not([hidden])')].filter(e => { const r = e.getBoundingClientRect(); return r.top > 40 && r.bottom < 1100; }).map(e => e.innerText.replace(/\s+/g, ' ')))); await g.screenshot({ path: path.resolve(__dirname, '../raw/look/f-far.png') }); await b.close(); })();
