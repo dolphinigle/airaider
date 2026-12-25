@@ -165,6 +165,20 @@ for k in ('3', '4'):
 
 All lettering is horizontal, dark brown, crisp. No new words or numbers."""
     REF['b' + k] = f'raw/pics/dr-a{k}.png'
+# the merc selectors on paper (point 2530): the accepted pictures with only that panel changed
+SEL = """The first attached picture is a finished, approved game screen. Draw the same screen again and change ONLY one panel: %s. Everything else stays exactly as it is, in the same place, size and colour: %s.
+
+That panel now is ONE tall sheet of thick plain handmade paper, like the papers of the second attached picture: warm ivory, matte, with fine fibres, soft, slightly uneven deckled edges and a soft shadow under it. It fills the same space as the dark panel did; nothing dark is left behind its contents. %s
+
+Behind them, over the whole sheet from its top edge to its bottom edge, lies one old woodcut, %s: bold carved lines in one soft brown ink, very faint, like a watermark, showing only in the gaps, so that everything on top is easy to read. No room is kept for it.
+
+From the second picture take only the paper, the ink and the faint brown woodcut; nothing else of it appears. All lettering on the sheet is dark brown ink, crisp and horizontal. No new words, numbers, buttons or people. The mouse pointer is not shown."""
+C = '../../docs/img/concept-art/'
+P['sel-quest'] = SEL % ('the unit selector at the right, the dark framed panel with the icon filters and the twelve unit cards in three rows of four', 'the quest tabs along the top, the quest notice at the left, the snowy scene, the route, the three seats, the summary with Clear, Auto-Pick and Send', 'On it lie the same contents in the same places: on top the same row of icon filters and the sort button, now small painted ink icons in thin brown ink outlines, the chosen one on a light gold wash; under them the same twelve unit cards, each with the same face, name, level badge, seat badge, number, bar and band colour, the same ones dimmed, the same one in a gold frame. The cards are cream parchment with their painted bands and stand out from the sheet by a soft shadow. The slim scroll bar is brown ink.', 'a company of mercenaries marching out of a fort gate with spears, packs and a banner')
+REL = ('the list of people at the right, with the small count, sort and filter buttons above it', 'the top bar, the relic cards at the left, the big relic card in the middle with its buttons, the dark vault behind', 'On it stand the same rows in the same places and heights, each with the same portrait, level badge, name, chips, icons, numbers, worn relic and button "Give", "Swap" or "Off"; the rows are parted by thin brown ink lines and have no dark or blue ground of their own%s. The chips are light with a thin ink outline, green numbers a deep green, red ones a deep red. The buttons are small, of light gold with a brown ink outline and brown lettering. The count and the small buttons above the list stand on the same sheet, in brown ink. The slim scroll bar is brown ink. The last row is cut by the lower edge of the screen as before.', 'an old treasure room: shelves with crowns, urns, swords and a tapestry')
+P['sel-relic1'] = SEL % (REL[0], REL[1], REL[2] % '', REL[3])
+P['sel-relic2'] = SEL % (REL[0], REL[1], REL[2] % '; the chosen person\'s row, Silvan\'s, lies on a soft gold wash with a gold ink outline', REL[3])
+for k, f in dict(quest='screens/quest-2-assignment', relic1='relics/relic-page-1-relic-picked', relic2='relics/relic-page-2-person-picked').items(): REF['sel-' + k] = f'raw/look/before-{k}.jpg raw/pics/dr-b3.png'
 if __name__ == '__main__':
     for k, t in P.items(): open(f'prompts/dr-{k}.txt', 'w').write(t)
     open('jobs.txt', 'w').writelines(f'dr-{k} {REF.get(k, "")}'.strip() + '\n' for k in P)
