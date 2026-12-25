@@ -13,7 +13,7 @@ def parts(b, head, n, r):
     return [('fixed', 'Scenery for a medieval fantasy game seen from the side, 3072 × 2048 pixels (3:2)' + ('.' if op else '; the room is open towards us, as if its front wall were taken away.')),
       ('row', f'{what}: {c[0].lower() + c[1:]} {mood}'),
       ('mix', f"Make it richly detailed and full of things that belong there; {', '.join(a)} and {z} are only a few of them."),
-      ('mix', "The attached picture only shows how big our people are, and roughly where five of them will stand later. " + ('' if needs == '-' else needs + ' ') + f"Build the {pl} to their size, with furniture and things close behind and between them, out on the floor too. Leave the five out, with everything they hold. " + ('Nobody is in the picture.' if guests == 'nobody' else guests)),
+      ('mix', "The attached picture only shows how big our people are, and roughly where five of them will stand later. " + ('' if needs == '-' else needs + ' ') + f"Build the {pl} to their size; furniture and things may stand right behind and beside them. Leave the five out, with everything they hold. " + ('Nobody is in the picture.' if guests == 'nobody' else guests)),
       ('fixed', '\n'.join(ST[k] for k in ('rendering', 'setting', 'lighting', 'constraints'))),
       ('fixed', f"Bright, vibrant and clearly lit. The {'ground' if op else 'floor'} runs level to the bottom edge" + ('.' if op else '; the back wall is one very tall storey that fills the whole top edge.'))]
 def every():

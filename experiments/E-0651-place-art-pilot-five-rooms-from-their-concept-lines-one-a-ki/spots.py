@@ -48,9 +48,9 @@ def behind(k):   # in the middle of the foreground, its top edge at the person's
 def full(k):   # full size = a person at the front line, feet at 84
     if ROOMS[k][1]: return ROOMS[k][1]
     m, c = json.loads((RAW/f'places/rooms/{ROOMS[k][0].removesuffix("-X")}-W.json').read_text())['line']; return m*84+c
-def paste(im, u, n, x, y, h, light=(1, 1, 1)):
+def paste(im, u, n, x, y, h, light=(1, 1, 1), left=None):   # left: turned to face left, None: the old rule
     i = P.frame(u, I).getbbox(); f = tint(P.frame(u, n), light); f = f.crop(f.getbbox()); s = h*9.41/(i[3]-i[1]); f = f.resize((round(f.width*s), round(f.height*s)), Image.LANCZOS); X, Y = min(max(x*16.72, f.width/2+12), 1672-f.width/2-12), y*9.41   # a wide sprite moves in from the edge until it is whole
-    if x > 55 and n != I: f = f.transpose(Image.FLIP_LEFT_RIGHT)
+    if left if left is not None else x > 55 and n != I: f = f.transpose(Image.FLIP_LEFT_RIGHT)
     sh = Image.new('RGBA', im.size); r = f.width*.36; ImageDraw.Draw(sh).ellipse([X-r, Y-r*.16, X+r, Y+r*.16], fill=(0, 0, 0, 95)); im.alpha_composite(sh.filter(ImageFilter.GaussianBlur(4))); t = Image.new('RGBA', im.size); t.paste(f, (round(X-f.width/2), round(Y-f.height))); im.alpha_composite(t)
 def ask(ims, q):
     c = []

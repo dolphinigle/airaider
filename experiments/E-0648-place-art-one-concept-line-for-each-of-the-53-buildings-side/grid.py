@@ -11,6 +11,6 @@ q = 'Numbered magenta dots are drawn on the lower part of a game room. For each 
 with ThreadPoolExecutor(5) as ex: R = list(ex.map(lambda j: ask([j[1]], q), J))
 V = collections.defaultdict(list)
 for (L, _), a in zip(J, R):
-    for n, v in json.loads(re.search(r'\{.*\}', a, re.S)[0]).items(): V[L[int(n)]].append(v.lower())
+    for n, v in json.loads(re.search(r'\{.*\}', a, re.S)[0]).items(): V[L.get(int(n))].append(str(v).lower())
 for y in YS: print(y, *['%-14s' % (lambda v: 'FLOOR' if sum('floor' in q or 'rug' in q or 'carpet' in q for q in v) >= 2 else 'step' if sum('step' in q or 'platform' in q for q in v) >= 2 else collections.Counter(v).most_common(1)[0][0][:13])(V[x, y]) for x in XS])
 print('x ', *['%-14s' % x for x in XS])
