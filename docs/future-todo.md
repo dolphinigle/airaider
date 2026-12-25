@@ -1094,3 +1094,9 @@ The designer (2026-12-25), verbatim: "v6 needs to add the ability to undo a purc
 - **Where it stands in v5:** nothing can be undone. v5 had a Disable switch, removed on 2026-12-09 ("Remove Disable", point 1291) with the dimming of upgrades; the Morale and Terror penalty for a Prestige shortfall stays. Only production buildings hold Prestige (point 1635). design/prestige.md "Spending and shortfall".
 - *Claude's reading, to confirm:* undoing gives the Prestige it held back at once, which is the point of it (a way out of a shortfall).
 - **To ask the designer when it is built:** whether the gold and goods come back (today's rule: never, D-0307); whether buying it again costs the full price; whether Job slots count (they hold Prestige too, and workers may stand in them); what happens to a toggle that is switched on when it is undone.
+
+## FT-131 — v6: build the paper screens: Who stays, the relic page, the quest's unit list, the goods list, the end of the week, the small Prestige step, Morale and Terror
+
+**Status:** open, v6 · **Reported:** 2026-12-25 (D-1103 points 2549, 2550, 2552)
+
+The designer (2026-12-25), verbatim: "all the choosing people, who stays, etc are good and finalized, pls save them as the up-to-date concept arts". **Start at [concept-art.md](design/concept-art.md)** (the section of each screen) and [art-on-paper.md](design/art-on-paper.md) for the rules (where a woodcut may stand, the wood carving a row). Working mocks to copy from: E-0669 `mock/play/` (`stays.html`, `goods.html`, `step.html`) and E-0667 `mock/play/mood.html`; the end of the week and the relic page follow their pictures. Most woodcuts are printed fainter than in the pictures (point 2538).

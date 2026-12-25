@@ -122,11 +122,16 @@ From `rooms.txt`, one take each, GPT Image 2.6 High: Comfortable Captive Yard an
 
 **Four in the Prison and the Dormitory (points 2224, 2532):** `cast.py` had filled the Prison up to five; it holds four now, the drawn cell has four bunks and lost its visitor, not redrawn. `rooms.txt` says four beds in both, and `rooms.py` checks it. The Dormitory's four upper-floor rows are new.
 
-### NEXT, START HERE: `rooms.txt` for all 53 buildings (tables 2 and 3 together)
+### NEXT, START HERE: the Rooms and Art prompts tables wait for the designer
 
-404 rows, 24 written (Farm, Port, Captive Yard whole; Dormitory and Prison upper floors only, their underground rows are missing). Text only: no pictures before the designer has seen the tables.
+**Written in full (2026-12-25, on the designer's "go ahead and write table 2"):** `rooms.txt`, 404 rows, all 53 buildings, tiers 1 to 4, both versions; tables 2 and 3 together, since each art prompt comes from its row. No pictures drawn. Page: tab "Rooms and art prompts", one building at a time.
 
-1. Read place-art.md "Writing a room's prompt", the 24 rows, `tiers.txt` (names, what each building is) and `cast.txt` (who works there, in which animation). Names are final; the old tier sentences are material, not law.
-2. Write a few buildings first and show them, then the rest in groups. A row: space first, then concept, mood (feeling only), four props, free places with facing, the art prompt opening with the space. The two versions share name, mood, props and people, not the places. Backs: `windows`, `railing`, `land`, `road`, `sea`; underground `rock`, no windows and no farming.
-3. `python3 rooms.py` checks and builds the prompts, `concepts.py` the page (tab "Sample rows"; add a line to `T` in `rooms.py` `page()` for each building).
-4. Read all the spaces side by side for lookalikes, then a cold reader on the full prompts. The Prison and Dormitory rows and the bars' wording have had no cold reader yet.
+- **Checks in `rooms.py`:** names, lengths, props and mood in the prompt, the space opening it, no space or arrangement twice, spaces too alike, no windows underground, no earth, pond or lawn on upper floors, no gold before tier 5, no clock, mirror, portrait, curtain or ceiling, nobody in front of a Guard Post's battlement, no two people on one spot, four beds in Prison and Dormitory.
+- **Guests:** ten public buildings (tiers.txt's last column) have a third field in their `=` line: the background people, half size, in place of "Nobody is in the picture".
+- **Front pieces:** the six buildings of point 2299 name theirs in `front:`, and `special:` says who stands behind it. The Guard Post has all five behind its battlement, which runs along the whole front.
+- **Cold Opus readers** (all 404 rows, twice for lookalikes, once for the prompts; the last 14 rewrites had no reader after them): about 55 rows written again, mostly brown caves with a fire and tables, rooms of the same shape in one tier, people standing where the middle thing or the water is, and guards in front of their own battlement.
+- *Claude's:* where a room has a big thing in its middle, the places leave the middle free or put somebody in front of it.
+
+1. The designer reads the page; change only the rows named, in `rooms.txt`, then `rooms.py`, `concepts.py`, the page test.
+2. On the designer's yes: one picture first, then a few, then bulk (404 at about $0.11, some $44).
+3. Not tried yet: the Prison in two calls (open cell first, bars alone after). `rooms.py` still writes the bars into the room's prompt.

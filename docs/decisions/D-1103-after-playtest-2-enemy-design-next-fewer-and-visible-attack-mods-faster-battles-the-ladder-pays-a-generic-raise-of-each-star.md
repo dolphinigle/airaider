@@ -5065,6 +5065,16 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2548. **Morale and Terror: the woodcut only on the borders or in empty spaces (2026-12-25, the designer).** Verbatim: "remember morale/terror has greyed out things, so the woodchip has to be on the borders only or empyt spaces only". So it stands behind the top row, and (Claude's) in the space left under the people when the company is small; never behind or beside a good.
 
+2549. **Who stays and every screen for choosing people are final (2026-12-25, the designer; E-0669).** Verbatim, for this point and the next three: "who stays is good. prestige paper is fine, keep all those and save and record them. morale and terror loosk good. draw concept art them. btw that means all the choosing people, who stays, etc are good and finalized, pls save them as the up-to-date concept arts. relic pae: DONT put the wood carving there. what i meant isnt there, thats a SQUARE not a horizontal card. what i meant is put it in https://claude.ai/artifact/V3JDYk6TTZHFVVDe7s8ad8". Who stays on paper with its list on a sheet of its own, who to send on a quest, and the relic page are the up-to-date concept art; the older pictures are replaced.
+
+2550. **The twenty Prestige papers are kept, all of them (2026-12-25, the designer; E-0669).** "prestige paper is fine, keep all those and save and record them". Saved as `docs/img/concept-art/prestige/papers/`.
+
+2551. **The wood carving is for horizontal cards, not for a square picture (2026-12-25, the designer).** The small square of the relic a person carries, on the relic page, has none: Claude had put it there from point 2546 by mistake, and it is out again. Point 2546 means the relic's horizontal card on a unit's own page.
+
+2552. **Morale and Terror look good; their concept art is drawn from the working screens (2026-12-25, the designer; E-0667).** "morale and terror loosk good. draw concept art them."
+
+2555. **Morale and Terror are accepted as concept art and saved (2026-12-25, the designer; E-0667).** Verbatim: "yes very good. save and record them." `docs/img/concept-art/screens/mood-1-morale.jpg`, `mood-2-terror.jpg`; notes for v6 in concept-art.md, the build is FT-131.
+
 2553. **A building's icon is one object, never a house or a room (2026-12-25, the designer; E-0670).** Verbatim: "for buildings definitley (3), because (1) and (2) are not visible from a glance. for these icons they are going to be used in a lot fo places, so (3) definitely the way". (1) was a small house, (2) a tiny room with its front open, (3) one object: a wheat sheaf with a sickle for the Farm, an anvil for the Smithy, a mug for the Tavern, a padlock for the Prison.
 
 2554. **Icons are drawn four to a call (2026-12-25, the designer).** Verbatim: "also pls rmb, for generating icons, we want to generate either 4 or 9 icons per image call. 4 is probably the way, 9 is a bit risky since ai can get confused". So a 2 x 2 sheet for v6's icons, in place of v5's nine (D-0550). The sixteen of E-0670's first sheets were for comparing styles only.

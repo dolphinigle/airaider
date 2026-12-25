@@ -2,10 +2,10 @@
 id: E-0667
 title: Morale and Terror screens for v6: first concept pictures
 date: 2026-12-25
-status: running
+status: done
 type: lab
 question: What do the Morale and the Terror screen look like in v6, readable at a glance with fifty people?
-verdict:                  # one line, filled in when done: the answer
+verdict: On light paper, every good of every need by tier with the locked ones behind an eye button, who is held back first at the right; accepted as concept art. # one line, filled in when done: the answer
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -50,4 +50,10 @@ Haiku: every number, name, good and padlock right in all six. Marks: A 6 (small 
 
 **Round 4: plain paper under the goods** (points 2537, 2544): they show greyed-out ones, so the woodcut stands behind the top row only (`prompts/w-tavern2.txt`, `w-yard2.txt`, two rows a sheet set end to end; brown, 17%). The other place is the empty space under the people when the company is small (point 2548: borders or empty spaces only); `mock/empty.cjs` finds it touching no good, need or person in all twelve views. The held-back people are horizontal cards, so each row has its wood carving (point 2545). Nothing sticks out in all twelve views; contrast at worst 6.2 to 1.
 
+**Round 5: drawn from the working screens** (point 2552, "looks good. draw concept art them"; `mock/refs.cjs`, `prompts/r2-*.txt`, `jobs6.txt`, $0.19): `r2-morale`, `r2-terror`, every row, good and number where the working screen has it. Haiku: all numbers, names, goods and padlocks as in the working screens, woodcuts only at the top and bottom right, 8 of 10 each. On the page's first tab, version `1798215132-d5d4`. **Accepted (point 2555)** and saved as `screens/mood-1-morale.jpg`, `mood-2-terror.jpg`.
+
 **All concept art on one page** (`allart.py`; `numbers.json` keeps each picture's number for good, `paper.json` says which have paper): https://claude.ai/artifact/TMR6JUZEBENpSXS2tiygnA (slug `d56753d1-5ede-41e1-8d94-5ef395ad72a7`, version `1798209457-deb5`). Pictures drawn before the figures' style was settled, or replaced since, are on its Older tab: the Sky Isles, the first whole forts, the first rooms and the Hold's details.
+
+## Verdict
+
+Accepted (point 2555): the working screens and the two pictures drawn from them. **Lesson:** settle the screen as a working one with all the real content first, then have it painted from its screenshot with every number and state spelled out: both came right at the first try ($0.19), while the free first pictures left out most of the goods.
