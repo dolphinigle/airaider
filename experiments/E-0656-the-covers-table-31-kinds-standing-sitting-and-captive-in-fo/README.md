@@ -38,19 +38,19 @@ The Opus reader found faults in 18 kinds, all taken over (79 texts): costumes (a
 
 **Ten covers opened, animated** (page, tab Demo; `demo.py`): the designer: "ok looks good. that should be it i think, next is just generate?"
 
-## Handover: generate the rest
+**The rest (2026-12-25, night):** all 31 kinds and the relics are drawn, about 300 requests with the pilot and the redraws. 496 covers, 1,396 cut pictures in all (`set.json` lists them with their sizes; `python3 whole.py` counts what is missing). Every sheet was looked at by Haiku beside its table row or its cover; drawn again: 2 bonds of the pilot, 21 cover sheets (17 of them tied), 3 flying-cloak sheets, 7 cloth sheets, 1 seat sheet. Lessons, in the scripts now:
+- Tied captives' huge bonds reach into the neighbour on two sheets of three. "Each captive with all its bonds keeps to its own fifth of the width, clear background between them" cured most; `touch.py` finds the rest before the slow cut, and `cut.py` parts those along the black outlines (a seam), not with a straight line.
+- A thing "on the back" disappears behind a wide cloak (shears, shields, harps): say that its top stands up past the shoulder. Adding it to the finished sheet ("the same sheet back, one thing new") kept every cloak, so the tied sheets still match.
+- A faint gold glow over the magenta comes out salmon: `halo.py` turns it back into see-through gold. Dust and flour come out pink: never ask for them.
+- Royal blue cloth was dyed with the hem: `SPOT` in `cut.py` and `OWN` in `open_cut.py` hold the few with their own limits.
+- Cage cloths took spikes, knobs and bells along until the prompt said that the cage stays behind with them.
 
-About 240 requests, five at a time on the Codex subscription (about 16 s a request on average). `kinds-left.txt` has the 27 kinds. In this folder, in order:
+## Where the pictures are
 
-1. `./drawall.sh jobs-rest-1.txt` (81: standing, sitting, cage), then `./drawall.sh jobs-rest-2.txt` (27 tied, from the finished standing sheets), and `./drawall.sh jobs-redo.txt` (2 bonds of the pilot).
-2. `python3 cut.py <sheets>` in parts of about six (the first cut of a sheet takes 20 to 40 s of CPU; keys are kept in `raw/key`). It prints height, width, head width against the sample and trim pixels. Look for: standing about 1.0, sitting 0.8 to 0.9 (0.97 and up = standing or too high a seat), cages 1.25 to 1.45, trim under 1,000 = the hem was not found.
-3. Haiku looks at every sheet (`raw/page/img/<kind>-<version>.webp`): pose, star order, nothing of the wearer showing, believable, tied ones persons and held four ways. Draw the bad ones again, afresh. **The opening pieces copy the covers, so check first.**
-4. `mapfile -t R < kinds-left.txt; python3 open_prompts.py kinds "${R[@]}"; python3 open_prompts.py shared "${R[@]}"`, then `./drawall.sh jobs-open-kinds.txt` and `jobs-open-shared.txt` (cloths two kinds a sheet, seats eight a sheet, relics two sheets). Dragonkin has no things; Melee's sitting thing is its seat (the planted greatsword, four stars).
-5. `python3 open_cut.py <sheets>` in parts; Haiku compares with the covers; draw bad ones again.
-6. Show the set on the page (`build.py <page folder>/index.html` picks up `img/<kind>-<version>.webp`; `demo.py` packs the ten), then the designer picks re-rolls.
+In `raw/` (not in git): `raw/cut/<kind>-<star>-<standing|sitting|caged|tied>.webp`; `raw/open/<kind>-<star>-<fly-standing|fly-sitting|thing-standing|thing-sitting|cloth|burst|snap>.webp`; `raw/open/<kind>-seat.webp` (one for all stars; Melee has none, its planted greatsword is its thing-sitting); `raw/open/relics-<star>-<cloth-wrapped|cloth-veiled|ties|pillar>.webp`. Star 2 serves 1 star too. Tied captives throw off `fly-standing`. Plain has things only sitting at 1 to 3 stars, Dragonkin none. All pieces of a sheet share its scale; a cover's own scale is its sheet's grey sample (`cut.py` prints heights against it). Next: the designer's re-roll picks, then the accepted set goes to the assets repo for v6.
 
-Open: the designer has not answered whether Eastern human's tied 3 stars (kneeling in knotted red rope) and Catfolk's tied bells and post should change; a reader found them bondage-like and pet jokes. The pictures were passed, so they stay. The 23 tied lines replaced after the second reader have had no third reading.
+Open: the designer has not answered whether Eastern human's tied 3 stars (kneeling in knotted red rope) and Catfolk's tied bells and post should change; a reader found them bondage-like and pet jokes. The pictures were passed, so they stay.
 
 ## Verdict
 
-Open.
+The method held for the whole set; open until the designer has picked what to draw again.

@@ -21,11 +21,11 @@ s = s.replace('</style>', '''.kind{display:grid;gap:18px}
 summary{cursor:pointer;min-height:44px;padding:10px 0;font-weight:700;color:var(--go);border-top:1px solid var(--line)}
 .jump{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 18px}
 </style>''', 1)
-s = s.replace('<p>Every kind of merc and captive gets two versions: a cloak, and something more creative in the same style. Here are four styles for the creative one, tried on five trades.</p>', '<p>Every cover stays a cloak with some features of its trade. Below is what each of the 31 kinds would wear: a merc standing or sitting, a captive in a cage or cloaked and bound. Four kinds are drawn as a test.</p>')
+s = s.replace('<p>Every kind of merc and captive gets two versions: a cloak, and something more creative in the same style. Here are four styles for the creative one, tried on five trades.</p>', '<p>Every cover stays a cloak with some features of its trade. Below is what each of the 31 kinds would wear: a merc standing or sitting, a captive in a cage or cloaked and bound. All of it is drawn: see the Pictures tab.</p>')
 s = s.replace('<button role="tab" id="t-looks" aria-selected="true">Looks to choose</button>', '<button role="tab" id="t-table" aria-selected="true">The table</button><button role="tab" id="t-looks" aria-selected="false">Dropped styles</button>')
 s = s.replace('<main id="looks">', '''<main id="table"><section>
 <h2>What each kind wears</h2>
-<p>Tell me which ones you don't like, by name. Each kind has 16 covers: four star levels, each standing, sitting, in a cage, and cloaked and tied. 1 and 2 stars share one. A small picture means that standing cloak is already accepted.</p>
+<p>Tell me which ones you don't like, by name. Each kind has 16 covers: four star levels, each standing, sitting, in a cage, and cloaked and tied. 1 and 2 stars share one.</p>
 <h3 style="margin-top:22px">Skills</h3><div class="kind" id="k-skill"></div>
 <h3 style="margin-top:34px">Races, and the plain one</h3><div class="kind" id="k-race"></div>
 </section></main>
@@ -34,7 +34,7 @@ i = s.index('<h2>Which style should'); j = s.index('<ul class="styles">', i); s 
 s = re.sub(r'<p style="margin-top:20px"><b>My pick.*?</p>', '', s)
 s = s.replace("<li><b>A second, creative version</b>Beside the cloak, once you have picked its style.</li>", "<li><b>Always a cloak</b>With some features of the trade. The creative styles are out.</li>")
 i = s.index('<section>\n<h2>What I would write for each kind</h2>'); j = s.index('</section>', i) + 10; s = s[:i] + s[j:]
-i = s.index('const rows='); j = s.index("const L=[['melee'", i); s = s[:i] + 'const T=' + J(T) + ';\nconst E=' + J({e['id']: {k: v for k, v in e.items() if k in ('cloak', 'back', 'cage', 'cloth', 'bond') and v} for e in json.load(open(H + '/entries.json'))}) + ';\nconst PICS=' + J(PICS) + ''';
+i = s.index('const rows='); j = s.index("const L=[['melee'", i); s = s[:i] + 'const T=' + J(T) + ';\nconst E=' + J({e['id']: {k: v for k, v in e.items() if k in ('cloak', 'back', 'cage', 'cloth', 'bond') and v} for e in json.load(open(H + '/entries.json'))}) + ';\nconst PICS={}' + '' + ''';
 const img={Melee:'melee',Athletics:'athletics',Magic:'magic',Cooking:'cooking',Survival:'survival',Doctor:'doctor',Smithing:'smithing',Roguery:'roguery',Wolfkin:'wolfkin',Elf:'elf','Northern human':'northern',Dragonkin:'dragonkin'};
 const sw=c=>c.map(x=>`<span class="sw" style="background:${x}"></span>`).join(''),up=t=>t[0].toUpperCase()+t.slice(1);
 const thing=b=>b.startsWith('nothing')?'':` On the back: ${b}.`;
@@ -42,7 +42,7 @@ const V=['standing','sitting','caged','tied'],N=['Standing','Sitting','In a cage
 const say=e=>e.cage?up(e.cage)+(e.cloth?`, half covered by ${e.cloth}`:''):up(e.cloak)+(e.bond?`. ${up(e.bond)}`:e.back?`. On the back: ${e.back}`:'');
 const card=t=>{const k=t.kind.toLowerCase().replaceAll(' ','-'),a=t.standing,b=t.sitting,c=t.cage,d=t.bound,al=[up(a.hood),`${up(b.pose)}. ${up(b.hood)}. At the hem: ${b.hint}`,`The dark shape ${c.shape}`,'Huge bonds, a different way of being held at each star'];
 const cell=(n,x)=>`<div><b class="v">${N[n]}</b>${x}.</div>`;
-return `<article class="card"><div class="top">${img[t.kind]?`<span class="pic"><img src="img/f-cloak-${img[t.kind]}.webp" alt=""></span>`:''}<div><h3>${t.kind}</h3><small>${PICS[k]?'New drawings below':t.drawn?'Accepted pictures: '+(t.drawn.includes('1-5')?'standing in all stars, sitting, captive':'standing'):'Not drawn yet'}</small></div></div>
+return `<article class="card"><div class="top">${img[t.kind]?`<span class="pic"><img src="img/f-cloak-${img[t.kind]}.webp" alt=""></span>`:''}<div><h3>${t.kind}</h3><small>${PICS[k]?'New drawings below':'Drawn: see the Pictures tab'}</small></div></div>
 <div class="grid"><div class="hd"><i></i>${N.map(x=>`<b>${x}</b>`).join('')}</div>${[2,3,4,5].map(s=>`<div class="r"><strong>${s==2?'1-2':s}★</strong>${V.map((v,n)=>cell(n,say(E[`${k}-${s}-${v}`]))).join('')}</div>`).join('')}<div class="r al"><strong>All stars</strong>${al.map((x,n)=>cell(n,x)).join('')}</div></div>${PICS[k]?`<div class="shots">${V.filter(v=>PICS[k].includes(v)).map(v=>`<figure><figcaption>${N[V.indexOf(v)]}: 1-2, 3, 4 and 5 stars</figcaption><button class="zoom"><img src="img/${k}-${v}.webp" width="1672" height="941" alt="${t.kind}, ${N[V.indexOf(v)]}, four star versions"></button></figure>`).join('')}</div>`:''}</article>`};
 $('k-skill').innerHTML=T.filter(t=>t.group=='skill').map(card).join('');$('k-race').innerHTML=T.filter(t=>t.group!='skill').map(card).join('');
 ''' + s[j:]
@@ -124,5 +124,14 @@ s = s.replace('id="t-plan" aria-selected="false">The plan<', 'id="t-plan" aria-s
 d = open(H + '/demo.html').read(); st, rest = d.split('</style>', 1); mk, sc = rest.split('<script>', 1)
 s = s.replace('</style>', st.replace('<style>', '') + '</style>', 1).replace('<main id="table">', mk.strip() + '\n<main id="table" hidden>', 1); k = s.rindex('</script>') + 9; s = s[:k] + '\n<script>' + sc + s[k:]
 s = s.replace('<button role="tab" id="t-table" aria-selected="true">', '<button role="tab" id="t-demo" aria-selected="true">Demo</button><button role="tab" id="t-table" aria-selected="false">', 1).replace("['table','open',", "['demo','table','open',").replace("$('t-table').onclick", "$('t-demo').onclick=()=>show('demo');$('t-table').onclick", 1)
+# the Pictures tab, first: every kind's sheets, covers and then the opening pieces as they are done
+F = os.path.dirname(os.path.abspath(sys.argv[1])) + '/img/'; ks = [t['kind'] for t in T]; sl = lambda k: k.lower().replace(' ', '-')
+SH = [('covers', 'Covers: standing, sitting, in a cage, tied'), ('opening', 'Opening: cloaks and things flying off, cages and bonds breaking, cage cloths, and the seat that stays')]
+HT = {'covers': 1476, 'opening': 1916}
+def pic(k, v, n): return f'<figure><figcaption>{n}</figcaption><button class="zoom"><img loading="lazy" src="img/{v}-{sl(k)}.webp" width="2612" height="{HT[v]}" alt="{k}. {n}"></button></figure>' if os.path.exists(f'{F}{v}-{sl(k)}.webp') else ''
+s = s.replace('<main id="demo"', '<main id="pics"><section><h2>All covers and their opening</h2><p>Each picture shows one kind. Every row of four goes from 1-2 stars at the left to 5 stars at the right. Click one to see it large. Tell me which to draw again, such as "Lore sitting 4".</p><nav class="jump">' + ''.join(f'<a href="#p-{sl(k)}">{k}</a>' for k in ks) + '<a href="#p-relics">Relics</a></nav>' + ''.join(f'<h3 id="p-{sl(k)}" style="margin-top:30px">{k}</h3><div class="shots">' + ''.join(pic(k, v, n) for v, n in SH) + '</div>' for k in ks) + '<h3 id="p-relics" style="margin-top:30px">Relics</h3><div class="shots">' + ''.join(f'<figure><figcaption>{n}</figcaption><button class="zoom"><img loading="lazy" src="img/{f}.webp" width="1672" height="941" alt="{n}"></button></figure>' for f, n in (('relics-cloth', 'Cloths flying off: wrapped above, veiled below'), ('relics-rest', 'Broken ties above, the pillars that stay below')) if os.path.exists(F + f + '.webp')) + '</div></section></main>\n<main id="demo" hidden', 1)
+s = s.replace('<button role="tab" id="t-demo" aria-selected="true">', '<button role="tab" id="t-pics" aria-selected="true">Pictures</button><button role="tab" id="t-demo" aria-selected="false">', 1).replace("['demo','table',", "['pics','demo','table',").replace("$('t-demo').onclick", "$('t-pics').onclick=()=>show('pics');$('t-demo').onclick", 1)
+# the plan is done: its tab goes
+s = re.sub(r'<button role="tab" id="t-plan".*?</button>', '', s, 1); i = s.index('<main id="plan"'); s = s[:i] + s[s.index('</main>', i) + 7:]; s = s.replace(",'plan']", ']'); s = re.sub(r";?\$\('t-plan'\)\.onclick=\(\)=>show\('plan'\)", '', s)
 i = s.index('content="', s.index('claude:search')) + 9; j = s.index('"', i); s = s[:i] + 'A concept table of 31 hooded cloaks that hide recruits and captives before they are revealed in a fantasy game. One card a kind describes the standing cloak, the sitting cloak, the cage and the star versions, with colour swatches and accepted pictures. Other tabs show dropped styles and the plan.' + s[j:]
 open(sys.argv[1], 'w').write(s); print(len(s))
