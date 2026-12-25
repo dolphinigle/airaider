@@ -546,4 +546,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0666](E-0666-the-events-after-the-buildings-new-names-what-changes-in-the/) | "The events after the buildings' new names: what changes in the stories and pictures" | research | running |  | 2026-12-25 |
 | [E-0667](E-0667-morale-and-terror-screens-for-v6-first-concept-pictures/) | Morale and Terror screens for v6: first concept pictures | lab | running |  | 2026-12-25 |
 | [E-0668](E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/) | "Paper drawings: the table and the plan for the line drawings behind a unit's facts" | lab | running |  | 2026-12-25 |
+| [E-0669](E-0669-the-paper-theme-for-v6-who-stays-the-end-of-the-week-the-goo/) | The paper theme for v6: who stays, the end of the week, the goods list and the small Prestige steps on paper | sim | planned |  | 2026-12-25 |
 <!-- index:end -->

@@ -6,6 +6,8 @@ A light sheet of paper with a large woodcut-like line drawing in its background,
 
 **Accepted:** the drawing on paper (points 2466, 2469), the colours mixed over it at random (point 2472), the strength (point 2473: number 2 of five). **To draw:** one for each race, gender, skill or fighting style, and kind, 1,566 in all, from a table written first (point 2490; the plan: [E-0668](../../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md)); eleven early ones by race and kind are in `docs/img/concept-art/paper/drawings/`. Every race has several animals (point 2494); **open:** the list, proposed in E-0668.
 
+**Paper is the whole game's look for reports and lists** (point 2496; [ui-language.md](ui-language.md) principle 12). Next on paper: Morale and Terror (E-0667), the end of the week, the goods list.
+
 **Beside a picture** (point 2482): a strip printed from a woodblock in the same hand stands between the two, and neither the picture nor the drawing runs under it.
 
 ## What makes it work

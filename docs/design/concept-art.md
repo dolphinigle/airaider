@@ -6,6 +6,8 @@ This page lists and points. The rules that the pictures settle live in one home 
 
 ## 1. What is accepted
 
+**All of it on one page, numbered:** https://claude.ai/artifact/TMR6JUZEBENpSXS2tiygnA (E-0667 `allart.py`; rerun it when a picture is added). Its Older tab holds what has been replaced since or was drawn before the figures' style (E-0608): the Sky Isles, the Hold's twelve finals (their look now: the six forts), its first fourteen rooms and its details; they still count for the rules they settle, not for how things look.
+
 | Set | Files | Accepted | Made in | Page tab |
 |---|---|---|---|---|
 | The Hold, whole base: a merc, a thrall and a mixed company at T1 to T4 | `hold/final/{merc,thrall,mixed}-T1..T4.jpg` (12) | pt 1864; tiered walkways, rails and stairs pt 1865 | [E-0605](../../experiments/E-0605-hold-concept-decorations-ladders-and-the-panorama-then-the-n/README.md) finals | Final: merc / thrall / mixed company |
@@ -184,6 +186,8 @@ Final concept pictures of two screens, drawn as the finished game would show the
 
 ### The fort screen (5)
 
+**The goods list is to be redone on paper (pt 2496).**
+
 The fort, the company's home screen, for v6 (pts 2063-2079; the designer asked for the final versions, pt 2079). The fort painting fills the screen and runs under a thin interface with no wooden backs, only a dark see-through shade (pt 2074): the top bar carries v5's numbers (the date and the next upcoming event, gold, prestige, morale, manpower, terror, Control, captives, the warnings, End Week; pt 2067); the menus are an icon strip at the left whose hovered button extends with its word (pt 2074); the layer switch alone sits at the fort's top right under the top bar (pt 2074); the goods are RimWorld's see-through column at the right, all the way down, with the weekly change and v5's shortage and out marks, the full list opening over the screen (pts 2067, 2071, 2076, 2077); the units are cards along the bottom from the left edge, in one or two rows, with the quest selector's filters and one sort at the tray's left, the active sort's stat on each card, level and workplace on the face (pts 2071, 2074, 2077). The early game hides what is not yet relevant: menus locked with a padlock and a hover reason, no Terror, Control or captives (pt 2077). How it got there: research into how other games lay this screen out (E-0624 `research-goods.md`, `research-hud.md`; the world gets about 90% of the screen, pt 2065).
 
 | File | Shows |
@@ -209,6 +213,8 @@ The quest's watched screen with its interface, for v6, accepted as the final con
 | `screens/midquest-7-merc-speaks.jpg` | A merc speaks at an important moment, here after a won fight in the robbers' woods with the fallen left lying: a plain cream parchment bubble over the speaker's head, its tail to him, above his health bar. Mercs speak after a fight, before a curio, never mid-strike (pt 2127). The woods squad: Nia (Epic, Weak: the bandits are weak to Fire), Oren, Torv. |
 
 ### The end-of-week screen (2)
+
+**To be redone on paper (pt 2496):** the content below stays, the dark panels go.
 
 The screen after End Week, for v6, designed from scratch and settled on a clickable mock (pts 2130-2167; E-0636 `mock/`, https://claude.ai/artifact/WyEUKv1y1bVtdzX2YnXSNR). It must still tell something after 100 weeks (pt 2135), repeats nothing the paper tells (pt 2134), suggests nothing to the player (pt 2146) and uses as few words as it can: no headings, icons and pictures instead (pt 2152). Three columns over the fort at night and a strip along the bottom:
 
@@ -290,6 +296,8 @@ Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295;
 - **The end: an info card under each,** edged in the star's colour: name, stars, recruit or captive, race, gender, every trait, the main skill lit, the other skills as icons with numbers, the five attributes; a relic's card is short, only its bonuses. Each person's greeting in a bubble over the head. Tested with 8 traits, 6 skills, the longest name and line. No button but the back arrow.
 - **The order** (*Claude's*): everyone below 4 stars at the same moment, then the 4 stars, then the 5 stars, one after another; a click ends a card.
 - **Nothing is decided here:** no hire, dismiss, wage, gold or tick. No "Go to ..." buttons (pt 2362); relics are simply kept.
+
+**Who stays is to be redone on paper, like a unit's page (pt 2496);** what it shows, below, stays.
 
 **Who stays, the page after it (pts 2319, 2321, 2323, 2325, 2329, 2332):** where the player hires, dismisses, captures and lets go. The reveal has no button to it any more (pt 2362); where it is opened from is settled with the interface.
 - **Only the newcomers,** recruits and captives together in one list, built for very many of them; the player's own people and rooms are not on it, only the count of beds and pens.

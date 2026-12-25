@@ -34,3 +34,16 @@ Page: https://claude.ai/artifact/JxHrWgfgreqRKdfMoDPQmd (slug `9163a6a8-0af3-47a
 
 Haiku: every number, name, good and padlock right in all six. Marks: A 6 (small plates, busy), B 8, C 8, D 5 (crowded); Terror rooms 7, Terror paper 8.
 - **To mend on the picked one:** "-8" beside 51 against 64 reads as a wrong subtraction; the rule is a share, so show 80%. In C the Morale gauge runs past the tick at 12 a little too far, and one "+2" is yellow. In D two bubbles hang over the wrong people (Claude's prompt described Ilyra and Renji wrongly), invented "+2" to "+4" chips stand over the heads, and three small figures look young.
+
+**Verdict on round 1 (point 2495): C, on paper,** with every good and the locked ones.
+
+**Round 2: working screens on paper** (`mock/play/mood.html`, hashes `#morale`, `#morale-late`, `#morale-start`, `#terror`, `#terror-late`, `#terror-start`). Same page, version `1798209443-e9fa` (`page2.py`).
+- **Every item of v5's needs** (`items.mts`: 10 a need for mercs, 7 for Rooms, 14 for a thrall's need), in columns by tier under the tiers' colours. States: on, some (amber, "10/20"), off (crossed circle), out of stock (red stripes, 0), locked (pale, dashed, padlock). A need without its building shows a padlock on the building.
+- **The eye button** hides what is locked, the plates grow; its number is how many are locked.
+- **A press on a good:** its v6 name, building, tier, stock, what it gives; everyone, nobody, or face by face, and what newcomers get (v5's access modes). Locked: go to the building, or build it. All numbers follow at once.
+- **Right:** who is held back first, with the bar and what is missing (turns green when a change is enough), then everybody by level.
+- **Terror:** Control against Defiance as a printed tug of war (`prompts/band.txt`) with the three guard places, the share as a bar in percent.
+- *Claude's:* +2 an item for a merc, +3 for a thrall (v5 +2, +3.3); the company's numbers follow from the goods; v5's spending level of a good is left out (v6: the building's gold level); the drawings (`compose2.py`): a tavern evening, a prison yard, at 20% strength.
+- **Checks:** `mock/look.cjs` (six companies, shown and hidden: nothing sticks out or touches; the numbers move), `mock/contrast.cjs` (worst 4.6 to 1, on the small level numbers). Haiku: 7 to 8 of 10; on and out looked alike on Terror (now striped), the popup covered the people (now it opens to the left).
+
+**All concept art on one page** (`allart.py`; `numbers.json` keeps each picture's number for good, `paper.json` says which have paper): https://claude.ai/artifact/TMR6JUZEBENpSXS2tiygnA (slug `d56753d1-5ede-41e1-8d94-5ef395ad72a7`, version `1798209457-deb5`). Pictures drawn before the figures' style was settled, or replaced since, are on its Older tab: the Sky Isles, the first whole forts, the first rooms and the Hold's details.
