@@ -5093,3 +5093,11 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2559. **v6's icons are colour woodcuts (2026-12-25, the designer; E-0670).** Verbatim: "colour woodcut is definitely the best. lets use that as the main ICON artstyle." Picked from three ways of the same sixteen icons (ink and watercolour, colour woodcut, ink and solid paint). The list and the drawing of all icons wait: "not yet, lets finalize the tile artstyle", to be judged in the production building concept art itself.
 2556. **A concept art directory: everything that needs concept art, done and not done, read out of v5 (2026-12-25, the designer).** Verbatim: "next, i want you to create a concept art directory, in particular, a COMPLETE AND THOROUGH list of all things we need to do concept arts, what is done and what not. instead of looking thoruhg memory, look through v5."
+
+2564. **The relic effects for v6, first picks (2026-12-25, the designer, on the ideas tab; E-0660).** Verbatim: "training pit, thrall exercise yard should not be included. all gatherers etc are OP, so no. moving damage and hp there is a good idea. all skills is a ogod idea but it must be less than the 1* version, e.g., say 1* gives 2.5 max, this gives 1.5 max. manpower one bad. works while away no, thats too op wtf. Obedient too powerful, no. good company too OP. squad leader is a good idea. add All attributes too, again 1.5 max instead of 2.5.  any other ideas? pls scour the entire v5 game for it, but rdy for compact fist". So:
+    - Buildings: the 33 with toggles less the Training Pit (v6: Thrall Exercise Yard, then Training Pit), 32.
+    - Value 3★: the five attributes, Damage and HP (down from 4★). No boost for a whole kind of building.
+    - Value 4★: Morale, Thrifty, All skills and All attributes (each +0.3 a star, 1.5 at 5★, against 2.5 for a single one), Squad leader.
+    - Out: less manpower, works while away, Obedient, Good company.
+    - Not answered: Good teacher (others in the same building work 2% better a star).
+    - Next: more ideas, from a search through the whole of v5.
