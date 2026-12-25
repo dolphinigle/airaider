@@ -47,8 +47,8 @@ Thrall gladiators fight here for a crowd. Its gold level: Grander Games.
 
 Courtiers entertain the nobility here with games, wine and perfume. Its gold level: Finer Wine.
 
-1. **Parlor.** A cosy plank parlor: mismatched armchairs, a rug, a small table set for two, a borrowed harp.
-2. **Fine Parlor.** Card tables and a dice table round a warm stone hearth. A chalk board of who is winning.
+1. **Parlor.** A cozy plank parlor: mismatched armchairs, a rug, a small table set for two, a borrowed harp.
+2. **Fine Parlor.** Card tables and a dice table round a warm stone hearth. Small stacks of coins at every seat, a bowl of nuts.
    - *Gaming Tables:* card and dice tables
 3. **Nobles' Parlor.** A long tasting table of glasses and decanters. Tall oak chairs, a wine rack, a grey stone fireplace, iron chandeliers.
    - *Wine Tasting Table:* a long table of glasses and decanters
@@ -62,7 +62,7 @@ Courtiers entertain the nobility here with games, wine and perfume. Its gold lev
 Marksmen shoot for prizes while a crowd watches. Its gold level: Finer Targets.
 
 1. **Archery Range.** Straw targets on log stands, a rope to keep the crowd back, a prize ham on a pole.
-2. **Soldiers' Archery Range.** Painted round targets at three distances. A striped mead tent, a timber scoreboard, a table of prizes.
+2. **Soldiers' Archery Range.** Painted round targets at three distances. A striped mead tent, a timber stand for the judge, a table of prizes.
    - *Mead Tent:* a striped tent with a mead barrel
 3. **Champions' Archery Range.** Moving targets on chains and wheels between stone pillars. Racks of steel-tipped arrows by the shooting line, iron medals on a post.
    - *Steel-Tipped Arrows:* racks of shining arrows by the shooting line
@@ -75,7 +75,7 @@ Marksmen shoot for prizes while a crowd watches. Its gold level: Finer Targets.
 
 Old finds, cleaned by Archaeologists and shown to visitors. Its gold level: Better Lighting.
 
-1. **Exhibit Room.** A plank table of odd finds with handwritten labels. A big mystery bone, a cracked helmet, a stuffed goose.
+1. **Exhibit Room.** A plank table of odd finds, a candle beside each. A big mystery bone, a cracked helmet, a stuffed goose.
 2. **Explorers' Exhibit Room.** Timber cabinets full of masks, shells and strange coins. Sketches pinned beside each find, one giant tooth.
    - *Pinned Sketches:* a drawing beside every find
 3. **Treasure Exhibit Room.** Old treasure in glass cases: a king's crown, jeweled cups, strange coins. A ring of standing runestones, a rope barrier.
@@ -87,7 +87,7 @@ Old finds, cleaned by Archaeologists and shown to visitors. Its gold level: Bett
 
 ### Garden / Crystal Garden
 
-A garden kept by Gardeners for visitors to admire. Its back is all glass; below ground it grows by lamps. Its gold level: Trimmed Hedges.
+A garden kept by Gardeners for visitors to admire. Its back is all glass; below ground it grows by lamps. Its gold level: Brighter Flowers.
 
 1. **Garden.** Herb beds edged with logs, a bench, a bean arch, sunflowers, a scarecrow in a good hat.
 2. **Flower Garden.** Climbing roses over a timber arch. A mossy brown stone path, a small pond, a compost heap steaming behind the beds.
@@ -115,7 +115,7 @@ Keepers care for strange beasts, shown to paying visitors. Its gold level: Bigge
 
 ### Guest Hall / Audience Hall
 
-A Steward receives your guests here, under your banner. Its gold level: Polished Brass.
+A Steward receives your guests here, under your banner. Its gold level: Better Manners.
 
 1. **Guest Hall.** A plank table with your best chairs, a clean cloth, the company's banner nailed up behind it.
 2. **Fine Guest Hall.** A brown stone hall hung with old company banners. Carpets on the floor, a high-backed chair, a warm hearth.
@@ -129,21 +129,21 @@ A Steward receives your guests here, under your banner. Its gold level: Polished
 
 ### Weapon Room / Armory
 
-Your finest arms, polished by a Quartermaster and shown off. Its gold level: Polished Steel.
+Your finest arms, polished by a Quartermaster and shown off. Its gold level: Brighter Steel.
 
 1. **Weapon Room.** Swords and shields on wooden pegs, a grindstone, a straw dummy in the one good suit of mail.
 2. **Soldiers' Weapon Room.** Timber racks of oiled spears and axes. Round shields in a row, a bench of oil and rags.
    - *Oiling Bench:* a bench of oil jars and rags
 3. **Knights' Weapon Room.** A great sunburst of swords round one shield. Stone stands, iron weapon racks, a famous broken sword.
    - *Weapon Racks:* iron racks full of blades
-4. **Armory.** Full suits of armor in two lines on red carpet. One stands on a carved wooden horse.
+4. **Armory.** Full suits of armor in two lines on red carpet. One sits on a carved wooden horse.
    - *Suits of Armor:* full suits of armor in two lines
 5. **Royal Armory.** Golden armor under glass, a wall of jeweled hilts, a black granite stand for the king's own sword.
 6. **Mithril Armory.** Mithril blades float slowly round an emerald pillar. Each named weapon has its own softly lit niche.
 
 ### Dock / Port
 
-Shipwrights build and berth your ships on an underground river. Its gold level: Tarred Hulls.
+Shipwrights build and berth your ships on an underground river. Its gold level: Stronger Hulls.
 
 1. **Dock.** A short plank jetty on a dug-out river bank. One rowboat, coils of rope, a lantern on a pole.
 2. **Stone Dock.** A half-built fishing ship on timber props. A tar pot, stacked planks, a stone quay, lucky charms on a post.
@@ -177,17 +177,17 @@ Herders keep animals for eggs, milk, meat, wool and silk. Its gold level: Fatter
 
 1. **Pasture.** A log barn open to a small meadow. Hens, two goats, a milking stool, a heap of hay.
 2. **Green Pasture.** A stone and timber barn full of sheep. A shearing stand, sacks of wool, a trough of steaming mash.
-   - *Warm Feed Trough:* a trough of warm mash
+   - *Warm Animal Feed:* a trough of warm mash
 3. **Lush Pasture.** A big stone stable for cattle and sheep. Iron gates, a big white salt block on a post, tall milk cans.
    - *Salt Lick:* a big white salt block on a post
 4. **Ranch.** Trays of silkworms on hardwood racks, hanging skeins of silk. Glossy white cattle in stalls under a softly glowing bell.
    - *Holy Bell:* a softly glowing bell over the stalls
 5. **Royal Ranch.** Rams with golden fleece in marble stalls. A golden bell, a trough of black granite, spotless straw.
-6. **Enchanted Ranch.** Pale deer with glowing antlers graze among ordinary sheep. A silver stream, flowers that shine at dusk.
+6. **Enchanted Ranch.** Pale deer with glowing antlers graze among ordinary sheep by a pale stone barn. A silver stream, an emerald trough, shining flowers.
 
 ### Hunter's Hut / Hunter's Lodge
 
-In an open-fronted hut, hunters bring in hides, herbs, fish, mushrooms and wild beasts. Its gold level: Keener Eyes.
+In an open-fronted hut, hunters bring in hides, herbs, fish, mushrooms and wild beasts. Its gold level: Quieter Steps.
 
 1. **Hunter's Hut.** Hides stretched on branch frames. A smoking fire, drying fish and herbs, snowshoes on the wall.
 2. **Skilled Hunter's Hut.** Snares and nets on every peg. A stone hearth, bundled furs, a big stuffed boar.
@@ -207,7 +207,7 @@ Laborers bring in wood, water, sand, clay, bricks and hardwood. Its gold level: 
 2. **Busy Work Yard.** A round brick kiln glowing at its mouth. Stacks of drying bricks, a clay pit, muddy boots under a bench.
    - *Work Boots:* a row of muddy boots under a bench
 3. **Orderly Work Yard.** A tall treadwheel crane lifting stone. Neat stacks of timber and brick, a cloak rack, a tool wall.
-   - *Work Cloaks:* thick cloaks on a rack
+   - *Rain Cloaks:* thick cloaks on a rack
 4. **Supply Yard.** Giant hardwood trunks on rollers. A two-man saw taller than a man, a bronze-fitted crane, iron-soled boots on a stand.
    - *Iron-Soled Boots:* fine iron-soled boots on their own stand
 5. **Royal Supply Yard.** Marble blocks hang from a golden crane. Black granite slabs, plans on a stone table, a scale model of the fort.
@@ -231,7 +231,7 @@ Miners dig stone, ore, salt, coal and gems. Its gold level: Deeper Shafts.
 
 ### Woodshop / Workshop
 
-Carpenters make planks, rope, furniture and glassware. Its gold level: Steady Hands.
+Carpenters make planks, rope, furniture and glassware. Its gold level: Smoother Wood.
 
 1. **Woodshop.** A log on a saw stand, a rough workbench, wood shavings on the floor, coils of new rope.
 2. **Busy Woodshop.** Half-finished chairs and tables everywhere. Clamps, glue pots, plans on the wall, wooden practice swords.
@@ -277,7 +277,7 @@ Alchemists make oil, soap, dyes, bombs, acid and elixirs. Its gold level: Purer 
 
 1. **Alchemy Lab.** An oil press and one bubbling pot. Clay jars with chalk marks, a scorched table, a bucket of sand.
 2. **Busy Alchemy Lab.** A fat copper still on a stone hearth. Jars of lye, wax-sealed bottles, a drying rack.
-   - *Wax-Sealed Bottles:* bottles closed with coloured wax
+   - *Wax-Sealed Bottles:* bottles closed with colored wax
 3. **Advanced Alchemy Lab.** Coils of glass tubes full of bright colors. Dye tubs, a stack of round bombs, one sooty burn mark.
    - *Glass Tubes:* coils and bulbs of glass, bubbling
 4. **Laboratory.** Glowing elixirs in a hardwood cabinet, a black flame in a sealed jar. Bronze stills, a stuffed crocodile, a singed red carpet.
@@ -308,20 +308,20 @@ Cooks make gruel, soup, bread, cheese, meals and feasts. Its gold level: Bigger 
    - *Firewood Stack:* split logs piled by the hearth
 3. **Castle Cookhouse.** Two round bread ovens full of loaves. Shelves of painted pots and bowls, wheels of cheese, sacks of flour.
    - *Painted Bowls:* shelves of painted pots and bowls
-4. **Kitchen.** A whole ox on a great turning spit. Towers of sweets, copper pans, an ice cellar's frosty door.
+4. **Kitchen.** A whole ox on a great turning spit. Towers of sweets on a hardwood table, copper pans, an ice cellar's frosty door.
    - *Ice Cellar:* a frosty little door in the wall
 5. **Royal Kitchen.** Marble counters, golden pans, and a wedding cake as tall as a door. A black granite range with six fires.
 6. **Magic Kitchen.** A mithril cauldron that never empties. Emerald ovens, knives chopping on their own, fruit of every season.
 
 ### Brewhouse / Brewery
 
-Brewers make juice, grog, mead, beer, wine and liqueur. Its gold level: Older Casks.
+Brewers make juice, grog, mead, beer, wine and liqueur. Its gold level: Stronger Brews.
 
 1. **Brewhouse.** A wooden fruit press and two open tubs. Baskets of apples, clay jugs, a wet plank floor.
 2. **Stone Brewhouse.** A round timber vat with honey pots all round it. Straining cloths, sugar sacks, a stone hearth.
    - *Sugar Sacks:* sugar sacks with a wooden scoop
 3. **Great Brewhouse.** A grape-treading tub and rows of oak barrels on stone stands. A tall copper beer kettle, a bubbling crock under a cloth.
-   - *Yeast Crock:* a bubbling crock under a cloth
+   - *Yeast Jar:* a bubbling crock under a cloth
 4. **Brewery.** Shining copper stills joined by curling pipes. Aged casks with carved fronts, a hardwood tasting bar.
    - *Aged Casks:* dark casks with carved fronts
 5. **Royal Brewery.** Golden-lidded vats on white marble. A black granite bottling table, the king's own cask on a pedestal.
@@ -346,9 +346,9 @@ Priests make honey, charms, candles, incense and holy water. Its gold level: Lon
 Mages make mana, runestones, wands, scrolls and essences. Its gold level: Deeper Magic.
 
 1. **Mage's Study.** A crooked desk under piles of notes. A jar of blue mana, a chalk circle, a toad on a cushion.
-2. **Skilled Mage's Study.** A ring of runestones being carved, two already glowing. Wands drying on a rack, sigils on the stone floor.
+2. **Skilled Mage's Study.** Runestones being carved, two already glowing, round a black magic circle inked on the stone floor. Wands drying on a rack.
    - *Inked Magic Circle:* a black magic circle inked on the floor
-3. **Master Mage's Study.** Magic scrolls hanging to dry, their letters shining. A bubbling reagent table, star charts, a crystal ball.
+3. **Master Mage's Study.** Magic scrolls hanging to dry, their strange signs shining. A bubbling reagent table, star charts, a crystal ball.
    - *Spell Ingredients:* a table of bubbling bottles
 4. **Sanctum.** Four hardwood stands hold fire, frost, lightning and darkness in glass. A red carpet circle, a chained spellbook.
    - *Chained Spellbook:* a huge spellbook chained to its stand
@@ -379,7 +379,7 @@ Artists make games, rugs, pottery, paintings, figurines and jewelry. Its gold le
 3. **Artists' Studio.** A stone giant half out of its block, with a ladder against it. Shelves of tiny figurines, bright pigments.
    - *Paint Powders:* heaps of bright powder in dishes
 4. **Atelier.** One huge battle painting on a hardwood frame. A jeweler's bench, lapis blue in glass jars, a red couch for the sitter.
-   - *Lapis Blue:* deep blue stones and powder in jars
+   - *Lapis Blue Paint:* deep blue stones and powder in jars
 5. **Royal Atelier.** A crown on its stand, nearly finished. Trays of jewels on black granite, a small golden furnace, golden statues.
 6. **Enchanted Atelier.** Paintings you could step into: wind and water move inside the frames. Colors float in mithril bowls.
 
@@ -387,7 +387,7 @@ Artists make games, rugs, pottery, paintings, figurines and jewelry. Its gold le
 
 ### Mess Hall / Dining Hall
 
-Mercs eat here, served by a Server. Its gold level: Hearty Portions.
+Mercs eat here, served by a Server. Its gold level: Bigger Portions.
 
 1. **Mess Hall.** One long plank table with log stools. A soup pot, a fruit basket, wooden plates.
    - *Fruit Basket:* a basket of apples and pears
@@ -419,7 +419,7 @@ Mercs drink here, served by a Barkeep. Its gold level: Bigger Kegs.
    - *Wine Rack:* a rack of dark bottles
    - *Mead Jugs:* clay jugs of amber mead on a shelf
 4. **Tavern.** A dark bar with colored bottles before its mirror and a frosty silver bucket. Red booths, a copper pot on the hearth.
-   - *Liqueur Shelf:* small coloured bottles before the mirror
+   - *Liqueur Shelf:* small colored bottles before the mirror
    - *Mulled Wine Pot:* a copper pot steaming on the hearth
    - *Ice Bucket:* a frosty silver bucket on the bar
 5. **Royal Tavern.** A curved black granite bar edged in gold. A fountain of wine, marble tables, golden tankards.
@@ -435,7 +435,7 @@ Mercs wash here, helped by an Attendant. Its gold level: Hotter Water.
    - *Privy Paper:* rolled paper by the privy door
    - *Lye Wash:* clay jugs of lye by the pool
 3. **Tiled Wash House.** A square pool in blue and white tiles. Water runs from stone lions, incense, a shelf of soaps.
-   - *Soap Bars:* a shelf of coloured soaps
+   - *Soap Bars:* a shelf of colored soaps
    - *Bath Incense:* an incense burner on the pool's edge
    - *Wool Towels:* thick towels in a stack
 4. **Bathhouse.** A steam room of dark hardwood with hot stones, beside a deep warm pool. Perfume bottles, thick red towels.
@@ -456,7 +456,7 @@ What mercs wear: a Launderer washes it, mends it and hands it out. Its gold leve
    - *Sturdy Boots:* rows of boots by size
 3. **Fine Laundry.** Cloaks along a rail, gloves on small pegs, belts over a bar. Stone washtubs at the side, a tall mirror, a stool.
    - *Travel Cloaks:* cloaks along a rail
-   - *Wool-lined Gloves:* pairs of gloves on small pegs
+   - *Wool-Lined Gloves:* pairs of gloves on small pegs
    - *Belts and Buckles:* belts hung over a bar
 4. **Wardrobe.** Carved hardwood wardrobes standing open, full of fine clothes. A jewelry case, a steaming bronze wash boiler.
    - *Fine Clothes:* open wardrobes of fine coats
@@ -467,7 +467,7 @@ What mercs wear: a Launderer washes it, mends it and hands it out. Its gold leve
 
 ### Infirmary / Hospital
 
-Wounds are treated here by a Doctor. Its gold level: Clean Linens.
+Wounds are treated here by a Doctor. Its gold level: Cleaner Linens.
 
 1. **Infirmary.** Straw beds under clean blankets. Herbs drying, a basin, rolls of bandages, a carved crutch.
    - *Clean Bandages:* rolls of white bandage
@@ -497,7 +497,7 @@ Mercs play, smoke and listen to music after work. Its gold level: Livelier Night
    - *Pipe Rack:* a rack of long pipes
 3. **Lively Common Room.** A small stone stage with a harp and drums. Cushioned benches, a shelf of storybooks, little painted soldiers on a table.
    - *Resin Burner:* a small burner of sweet resin
-   - *Bookshelf:* a shelf of worn storybooks
+   - *Storybooks:* a shelf of worn storybooks
    - *Painted Figures:* little painted soldiers on a table
 4. **Lounge.** Deep red couches round a magician's table of tricks. Hardwood card tables, water pipes, fine paintings.
    - *Opium Pipes:* tall water pipes among the cushions
@@ -546,14 +546,14 @@ Torturers keep the thralls in line, by fear. Its gold level: Sharper Irons.
 3. **Inquisitor's Torture Room.** The inquisitor's desk before a spiked iron chair, an acid jar dripping above it. Iron cages with heavy locks, chains.
    - *Acid Drip:* a jar dripping over an iron chair
    - *Iron Locks:* heavy locks on door and cage
-4. **Torture Chamber.** A round pit of glowing coals. A standing iron coffin, blades in neat rows, a copper coil spitting small sparks.
+4. **Torture Chamber.** A pit of glowing coals ringed in white brick. An iron coffin, blades on red cloth, a copper coil spitting small sparks.
    - *Shock Coil:* a copper coil spitting small sparks
 5. **Royal Torture Chamber.** One black marble table under a bright lamp. Golden tools laid out in perfect order, a high judge's chair.
-6. **Nightmare Torture Chamber.** Cold blue fire and tall mithril mirrors full of dark, reaching shadows. One empty chair faces them on a pale stone floor.
+6. **Nightmare Torture Chamber.** One empty chair on a pale stone floor, ringed by cold blue fire. Huge dark shadows reach across the walls, mithril chains.
 
 ### Whipping Yard / Pillory Square
 
-Punishers keep the thralls in line, in front of everyone. Its gold level: Heavier Clubs.
+Punishers keep the thralls in line, in front of everyone. Its gold level: Bigger Crowds.
 
 1. **Whipping Yard.** A whipping post on a low plank stand. One rough log pillory, a bell on a post, a basket of rotten cabbages.
 2. **Stone Whipping Yard.** A whipping post on a brown stone step. Timber pillories, a drum, bone clubs in a basket.
@@ -579,11 +579,11 @@ Overseers with bows keep watch over the thralls. Its gold level: Sharper Eyes.
 4. **Battlements.** A trained eagle on a hardwood perch. White battlements, a bronze spyglass, fine bows on red cloth.
    - *Silk Bowstrings:* fine bows with shining strings
 5. **Royal Battlements.** A golden spyglass as long as a man, on black granite. Marble battlements with golden eagles.
-6. **All-Seeing Battlements.** A huge crystal eye turns slowly in mithril rings and shows every corner of the fort.
+6. **All-Seeing Battlements.** A huge crystal eye turns slowly on a mithril stand above pale battlements. Emerald signal lamps, glowing arrows in racks.
 
 ### Thrall Mess / Thrall Dining Hall
 
-Thralls eat here. Its gold level: Fuller Troughs.
+Thralls eat here. Its gold level: Fuller Bowls.
 
 1. **Thrall Mess.** A trough of raw vegetables and a water barrel. Straw floor, a few rough bowls.
 2. **Warm Thrall Mess.** A big gruel pot on a stone hearth. Split-log benches, tin cups, a barrel of thin grog.
@@ -598,11 +598,11 @@ Thralls eat here. Its gold level: Fuller Troughs.
    - *Weak Beer Keg:* a small keg on a stand
 4. **Thrall Dining Hall.** A plain scrubbed hardwood table with steaming real plates. One roast on show for the best, a jug of pale wine.
    - *Reward Roast:* one roast on show, for the best
-   - *Hot Meals:* real plates, steaming
+   - *Thrall Suppers:* real plates, steaming
    - *Watered Wine:* a jug of pale wine
    - *Pickled Rations:* jars along a high shelf
 5. **Royal Thrall Dining Hall.** A white marble table with simple food and one golden roast at the far end, for the best of them.
-6. **Magic Thrall Dining Hall.** Pale stone tables that fill with whatever each thrall has earned. A mithril bell for silence.
+6. **Magic Thrall Dining Hall.** A great mithril ladle floats from bowl to bowl along pale stone tables, serving by itself. Emerald lamps, a silver bell.
 
 ### Discipline Yard / Punishment Grounds
 
@@ -636,14 +636,14 @@ Rest and care for thralls: herbs, cots, rugs, salve. Its gold level: Kinder Guar
    - *Shelter Candles:* candles along the wall
    - *Cots:* simple cots under the roof
    - *Sleeping Rugs:* woven rugs in a row
-   - *Wound Salve:* small pots on a shelf
+   - *Bruise Cream:* small pots on a shelf
 3. **Comfortable Thrall Shelter.** Little doors round a stone court. A fig tree through the paving, cushions, a washing trough.
    - *Straw Cushions:* plain cushions on the benches
    - *Tonic Bottles:* a tray of brown bottles
    - *Chamber Pots:* a neat row of pots
    - *Washing Trough:* a stone trough with soap
 4. **Thrall Lodge.** A white court with flower beds and a small pond. Warm cloaks on hooks, a medicine chest, a hardwood swing seat.
-   - *Medicine Chest:* an open chest of medicines
+   - *Thrall Medicines:* an open chest of medicines
    - *Cooling Cloths:* cloths in a bowl of frost
    - *Warm Cloaks:* cloaks on hooks by the door
    - *Work Gloves:* gloves in a basket
@@ -676,7 +676,7 @@ Handlers, mercs with Intimidation, teach captives to obey here. A trained captiv
    - *Detention Cages:* a cage in the corner for bad pupils
 4. **Obedience School.** Polished hardwood desks with steel cuffs before a big slate board. A burner smoking on the teacher's desk, red banners, serving trays.
    - *Opium Burner:* a burner smoking on the teacher's desk
-5. **Royal Obedience School.** Black granite desks edged in gold, a golden chain at each. A marble floor for practicing bows, the handler's golden chair.
+5. **Royal Obedience School.** Black granite desks edged in gold, a golden chain at each. A marble floor for bowing practice, the handler's golden chair.
 6. **Legendary Obedience School.** Chalk draws the lesson by itself on an emerald board. Rows of pale stone desks, mithril cuffs opening by themselves.
 
 ## Quest and other
@@ -701,7 +701,7 @@ Quests are planned here, and the squad waits here before it leaves. Its gold lev
 
 ### Supply Room / Arsenal
 
-Rope, maps, potions and bombs to pack for a quest. Its gold level: Oiled Racks.
+Rope, maps, potions and bombs to pack for a quest. Its gold level: Fuller Packs.
 
 1. **Supply Room.** Packs on pegs, coils of climbing rope, a whetstone, a padded jacket on a stand.
    - *Climbing Ropes:* coils of rope on pegs
@@ -717,7 +717,7 @@ Rope, maps, potions and bombs to pack for a quest. Its gold level: Oiled Racks.
    - *Blessing Bowl:* a bowl of pale light
 4. **Arsenal.** Hardwood drawers for every kind of gear. Frosty elixirs, smoke bombs, a fitted travel trunk, a red bench.
    - *Turn Undead Scrolls:* white scrolls in a glass case
-   - *Melting Weapon Coating:* a jar that has burned its shelf
+   - *Acid Weapon Coating:* a jar that has burned its shelf
    - *Chilling Elixirs:* bottles white with frost
    - *Smoke Bombs:* grey bombs in a padded drawer
 5. **Royal Arsenal.** A golden set of gear on a marble stand. Black granite shelves of rare flasks, gilded lanterns.
@@ -729,7 +729,7 @@ Recruiters find new mercs here and sign them. Its gold level: Warmer Welcome.
 
 1. **Hostel.** Plank bunks behind a cloth screen, one long table. A sword-and-coin sign by the door, a notice of drawn heads.
    - *Mercs Wanted Sign:* a painted sign of a sword and a coin by the door
-   - *Kin Notice:* a notice with a row of drawn heads, one for each people
+   - *Races Wanted Notice:* a notice with a row of drawn heads, one for each people
 2. **Cozy Hostel.** A stone hearth with a stew pot and a few beds. A wall of notices, travelers' packs, a sleeping dog.
 3. **Mercenary Hostel.** A stone hall with a front desk and key board. A ring for testing new mercs, a notice with a sketched face.
    - *Sketched Notice:* a notice with a sketched face
@@ -747,7 +747,7 @@ Opens the relics your people hold, and makes every relic stronger. Its gold leve
 3. **Guarded Relic Room.** A stone casket inside a ring of glowing runes. Iron grilles, relics on stands, chains.
 4. **Reliquary.** Relics under glass on dark hardwood pillars. A bronze door with turning rings, old masks, a red-draped plinth.
 5. **Royal Reliquary.** A golden casket on black granite steps. White marble niches, one relic in each, lit from below.
-6. **Divine Reliquary.** A relic floats inside turning mithril rings over an emerald well. The whole room hums and seems to breathe.
+6. **Divine Reliquary.** A relic floats inside turning mithril rings over an emerald well. Pale stone niches glow all round, a smaller relic in each.
 
 ### Training Hall / War Academy
 
@@ -787,7 +787,7 @@ Buy goods here from traveling traders. Its gold level: Louder Criers.
 4. **Bazaar.** Hardwood shopfronts of silk, glass and tea on red carpet. Bronze lamps, one winter stall with a stove and a snowy roof.
    - *Winter Stall:* a stall of furs with a stove, enchanted snow on its roof
 5. **Royal Bazaar.** Marble shop counters with golden scales. A fountain full of coins, jewel cases on black granite.
-6. **Magic Bazaar.** Every stall opens on another land: snow, desert, sea. Emerald paving, floating mithril price tags.
+6. **Magic Bazaar.** Every stall opens on another land: snow, desert, sea. Emerald paving, mithril lanterns floating over the counters.
 
 ### Contracts Office / Trading House
 
@@ -821,9 +821,9 @@ Envoys win the favor of the factions here. Its gold level: Finer Gifts.
 
 1. **Envoy's Office.** A plank room made as nice as possible. Three small foreign flags, a letter desk, a plate of cookies.
 2. **Fine Envoy's Office.** A timber reception desk with sealed letters. Carpets from abroad, a brown stone hearth, gifts on a shelf.
-   - *Sealed Letters:* letters with coloured wax seals
+   - *Sealed Letters:* letters with colored wax seals
 3. **High Envoy's Office.** A round treaty table with a flag at each seat. Stone pillars, a wine stand, a rack of sealed treaties.
-   - *Wine Stand:* a stand of fine bottles for guests
+   - *Guest Wine:* a stand of fine bottles for guests
 4. **Embassy.** Tall banners of every faction over red carpet. A hardwood world map, gifts of state in glass cases.
    - *Gifts of State:* jeweled gifts in glass cases
 5. **Royal Embassy.** A marble reception hall with golden chairs. A golden globe, black granite busts of allied rulers.

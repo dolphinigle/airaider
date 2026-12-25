@@ -4805,3 +4805,6 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2440. **One even paper behind the facts (2026-12-25, the designer, on the same page).** Verbatim: "i notice the paper change color a little white closer to the texts? dont do that i htnk".
     - *Claude's:* the lighter patch behind each column is gone; the marks behind the words are half as strong and the grey, green and red inks a little darker, so that everything still reads.
+
+2441. **The 53 buildings' names and rooms are agreed, the last fixes included (2026-12-25, the designer; closes point 2433).** Verbatim: "ok rest looks fine. pls save and record, another session will pick up from these room names to do other works". Said before the upgrades (point 2438), which wait for the designer's look.
+    - *Claude's:* while the upgrades were reviewed, two of the agreed names changed because they misread: Stone Thrall Exercise Yard is Walled, Orderly Thrall Mess is Clean; and about 95 room texts now show their upgrades. The designer is told of both.

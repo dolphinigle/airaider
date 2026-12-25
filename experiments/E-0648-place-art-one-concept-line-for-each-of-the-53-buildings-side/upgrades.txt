@@ -26,7 +26,7 @@ gold | Better Lighting | = | -
 3 | Runestone Hall | Runestone Circle | a circle of standing runestones
 4 | Portrait Gallery | Portrait Wall | portraits in heavy frames
 = Garden
-gold | Trimmed Hedges | = | -
+gold | Trimmed Hedges | Brighter Flowers | -
 2 | Compost | Compost Heap | a steaming heap behind the beds
 3 | Statuary | Garden Statues | mossy statues among the hedges
 4 | Crystal Grotto | Crystal Cave | a small cave of real crystals
@@ -36,17 +36,17 @@ gold | Bigger Pens | = | -
 3 | Enclosures | Iron Enclosures | roomy cages with rocks and small trees
 4 | New Stock | Rare Beasts | a white tiger and bright parrots
 = Guild Hall
-gold | Polished Brass | = | -
+gold | Polished Brass | Better Manners | -
 2 | Fine Carpets | = | patterned carpets up to the high seat
 3 | Velvet Banners | = | long velvet banners behind the high seat
 4 | Grand Hall | Carved Guest Seats | rows of cushioned hardwood seats
 = Armory
-gold | Polished Steel | = | -
+gold | Polished Steel | Brighter Steel | -
 2 | Oiling | Oiling Bench | a bench of oil jars and rags
 3 | Weapon Racks | = | iron racks full of blades
 4 | Armour Fittings | Suits of Armor | full suits of armor in two lines
 = Port
-gold | Tarred Hulls | = | -
+gold | Tarred Hulls | Stronger Hulls | -
 2 | Sailor Charms | Sailors' Charms | lucky charms hanging on a post
 3 | Salted Cargo | Salted Food Barrels | barrels of salted food on the quay
 4 | Tea Clippers | Tea Ship | a sleek ship and its crates of tea
@@ -58,18 +58,18 @@ gold | Richer Harvest | = | -
 4 | Growth Serum | = | green bottles dripping into the soil
 = Pasture
 gold | Fatter Herds | = | -
-2 | Mash | Warm Feed Trough | a trough of warm mash
+2 | Mash | Warm Animal Feed | a trough of warm mash
 3 | Salt Lick | = | a big white salt block on a post
 4 | Blessed Herd | Holy Bell | a softly glowing bell over the stalls
 = Hunter's Lodge
-gold | Keener Eyes | = | -
+gold | Keener Eyes | Quieter Steps | -
 2 | Snares | = | rope snares on every peg
 3 | Trail Rations | = | rows of packed jerky on a shelf
 4 | Steel Traps | = | open steel jaws hung along the wall
 = Work Yard
 gold | Sharper Axes | = | -
 2 | Work Boots | = | a row of muddy boots under a bench
-3 | Work Cloaks | = | thick cloaks on a rack
+3 | Work Cloaks | Rain Cloaks | thick cloaks on a rack
 4 | Hobnailed Boots | Iron-Soled Boots | fine iron-soled boots on their own stand
 = Mine
 gold | Deeper Shafts | = | -
@@ -77,7 +77,7 @@ gold | Deeper Shafts | = | -
 3 | Blasting Charges | = | marked barrels with long fuses
 4 | Hoists | Ore Hoist | a geared hoist over the shaft
 = Workshop
-gold | Steady Hands | = | -
+gold | Steady Hands | Smoother Wood | -
 2 | Blueprints | = | plans pinned all over the wall
 3 | Iron Chisels | = | chisels in neat rows by size
 4 | Lightning Lathes | = | lathes that crackle with small lightning
@@ -93,7 +93,7 @@ gold | Hotter Fire | = | -
 4 | Fire Forge | Magic Forge | a roaring forge of magic flame
 = Alchemy Lab
 gold | Purer Reagents | Purer Ingredients | -
-2 | Wax Seals | Wax-Sealed Bottles | bottles closed with coloured wax
+2 | Wax Seals | Wax-Sealed Bottles | bottles closed with colored wax
 3 | Glass Retorts | Glass Tubes | coils and bulbs of glass, bubbling
 4 | Catalysts | Black Flame Jar | a black flame in a sealed jar
 = Apothecary
@@ -107,9 +107,9 @@ gold | Bigger Pots | = | -
 3 | Crockery | Painted Bowls | shelves of painted pots and bowls
 4 | Ice Cellar | = | a frosty little door in the wall
 = Brewery
-gold | Older Casks | = | -
+gold | Older Casks | Stronger Brews | -
 2 | Priming Sugar | Sugar Sacks | sugar sacks with a wooden scoop
-3 | Bread Starter | Yeast Crock | a bubbling crock under a cloth
+3 | Bread Starter | Yeast Jar | a bubbling crock under a cloth
 4 | Aged Casks | = | dark casks with carved fronts
 = Shrine
 gold | Longer Prayers | = | -
@@ -130,9 +130,9 @@ gold | Sharper Quills | = | -
 gold | Finer Brushes | = | -
 2 | Egg Tempera | Egg Paint | bowls of eggs and fresh yellow paint
 3 | Pigments | Paint Powders | heaps of bright powder in dishes
-4 | Lapis Blue | = | deep blue stones and powder in jars
+4 | Lapis Blue | Lapis Blue Paint | deep blue stones and powder in jars
 = Mess Hall
-gold | Hearty Portions | = | -
+gold | Hearty Portions | Bigger Portions | -
 1 | Fruit | Fruit Basket | a basket of apples and pears
 2 | Cooked Meals | = | steaming plates on the serving bench
 2 | Grilled Meat | Meat Grill | a grill over the coals
@@ -150,7 +150,7 @@ gold | Deeper Kegs | Bigger Kegs | -
 3 | House Ale | Ale Keg | a big keg behind the bar
 3 | Red Wine | Wine Rack | a rack of dark bottles
 3 | Honey Mead | Mead Jugs | clay jugs of amber mead on a shelf
-4 | Sweet Liqueur | Liqueur Shelf | small coloured bottles before the mirror
+4 | Sweet Liqueur | Liqueur Shelf | small colored bottles before the mirror
 4 | Mulled Wine | Mulled Wine Pot | a copper pot steaming on the hearth
 4 | Iced Drinks | Ice Bucket | a frosty silver bucket on the bar
 = Bathhouse
@@ -158,7 +158,7 @@ gold | Hotter Water | = | -
 1 | Salt scrub | Salt Scrub | a bowl of coarse salt and a brush
 2 | Privy Paper | = | rolled paper by the privy door
 2 | Lye Wash | = | clay jugs of lye by the pool
-3 | Soap Bars | = | a shelf of coloured soaps
+3 | Soap Bars | = | a shelf of colored soaps
 3 | Incense Steam | Bath Incense | an incense burner on the pool's edge
 3 | Wool Towels | = | thick towels in a stack
 4 | Perfume | Bath Perfume | perfume bottles beside the pool
@@ -170,13 +170,13 @@ gold | Stronger Lye | = | -
 2 | Work Clothes | = | folded shirts on a shelf
 2 | Sturdy Boots | = | rows of boots by size
 3 | Travel Cloaks | = | cloaks along a rail
-3 | Wool-lined Gloves | = | pairs of gloves on small pegs
+3 | Wool-lined Gloves | Wool-Lined Gloves | pairs of gloves on small pegs
 3 | Belts and Buckles | = | belts hung over a bar
 4 | Fine Clothes | = | open wardrobes of fine coats
 4 | Fine Boots | = | polished boots on a red step
 4 | Jewelry | Jewelry Case | an open case of rings and pins
 = Infirmary
-gold | Clean Linens | = | -
+gold | Clean Linens | Cleaner Linens | -
 1 | Clean Bandages | = | rolls of white bandage
 1 | Patient Beds | = | made beds with clean sheets
 2 | Healing Salve | Salve Pots | small pots on a shelf
@@ -193,7 +193,7 @@ gold | Livelier Nights | = | -
 2 | Sketch Corner | = | the mercs' own drawings on the wall
 2 | Pipe Nights | Pipe Rack | a rack of long pipes
 3 | Resin Pipes | Resin Burner | a small burner of sweet resin
-3 | Reading Nights | Bookshelf | a shelf of worn storybooks
+3 | Reading Nights | Storybooks | a shelf of worn storybooks
 3 | Painted Figures | = | little painted soldiers on a table
 4 | Opium Den | Opium Pipes | tall water pipes among the cushions
 4 | Gallery Wall | Fine Paintings | a wall of fine paintings
@@ -214,7 +214,7 @@ gold | Sharper Irons | = | -
 3 | Iron Locks | = | heavy locks on door and cage
 4 | Shock | Shock Coil | a copper coil spitting small sparks
 = Pillory Hall
-gold | Heavier Clubs | = | -
+gold | Heavier Clubs | Bigger Crowds | -
 2 | Bone Clubs | = | clubs of bone in a basket
 3 | Branding Irons | = | irons glowing in a fire basket
 3 | Leg Irons | = | a row of leg irons on a rail
@@ -226,7 +226,7 @@ gold | Sharper Eyes | = | -
 3 | Night Patrols | Patrol Lanterns | a row of lanterns ready by the stairs
 4 | Silk Bowstrings | = | fine bows with shining strings
 = Thrall Mess
-gold | Fuller Troughs | = | -
+gold | Fuller Troughs | Fuller Bowls | -
 2 | Gruel Pot | = | one big pot on the hearth
 2 | Rough Grog | Thin Grog Barrel | a barrel with a tin cup
 2 | Skimmed Milk | = | a milk can and a ladle
@@ -236,7 +236,7 @@ gold | Fuller Troughs | = | -
 3 | Cheese Rinds | = | a bowl of rinds
 3 | Small Beer | Weak Beer Keg | a small keg on a stand
 4 | Roast Reward | Reward Roast | one roast on show, for the best
-4 | Hot Meals | = | real plates, steaming
+4 | Hot Meals | Thrall Suppers | real plates, steaming
 4 | Watered Wine | = | a jug of pale wine
 4 | Pickled Rations | = | jars along a high shelf
 = Discipline Yard
@@ -258,12 +258,12 @@ gold | Tighter Watch | Kinder Guards | -
 2 | Candles | Shelter Candles | candles along the wall
 2 | Cots | = | simple cots under the roof
 2 | Sleeping rugs | Sleeping Rugs | woven rugs in a row
-2 | Salve Pots | Wound Salve | small pots on a shelf
+2 | Salve Pots | Bruise Cream | small pots on a shelf
 3 | Straw Cushions | = | plain cushions on the benches
 3 | Tonics | Tonic Bottles | a tray of brown bottles
 3 | Chamber Pots | = | a neat row of pots
 3 | Soap | Washing Trough | a stone trough with soap
-4 | Medicine Chest | = | an open chest of medicines
+4 | Medicine Chest | Thrall Medicines | an open chest of medicines
 4 | Cooling compresses | Cooling Cloths | cloths in a bowl of frost
 4 | Cloaks | Warm Cloaks | cloaks on hooks by the door
 4 | Work Gloves | = | gloves in a basket
@@ -288,7 +288,7 @@ gold | Better Maps | = | -
 4 | Nightmare Quests | Nightmare Map | a black map, its red cloth half pulled away
 4 | Spymaster | Spymaster's Desk | a small locked desk in the corner
 = Arsenal
-gold | Oiled Racks | = | -
+gold | Oiled Racks | Fuller Packs | -
 1 | Climbing rope | Climbing Ropes | coils of rope on pegs
 1 | Padded jack | Padded Jackets | padded jackets on stands
 2 | Map | Map Shelf | rolled maps in pigeonholes
@@ -299,13 +299,13 @@ gold | Oiled Racks | = | -
 3 | Coatings | Weapon Coating Jars | jars of weapon paste and brushes
 3 | Blessings | Blessing Bowl | a bowl of pale light
 4 | Turn undead scroll | Turn Undead Scrolls | white scrolls in a glass case
-4 | Coating: Melting | Melting Weapon Coating | a jar that has burned its shelf
+4 | Coating: Melting | Acid Weapon Coating | a jar that has burned its shelf
 4 | Chilling elixir | Chilling Elixirs | bottles white with frost
 4 | Blinding smoke | Smoke Bombs | grey bombs in a padded drawer
 = Inn
 gold | Warmer Welcome | = | -
 1 | Wanted Notice | Mercs Wanted Sign | a painted sign of a sword and a coin by the door
-1 | Kin Notice | = | a notice with a row of drawn heads, one for each people
+1 | Kin Notice | Races Wanted Notice | a notice with a row of drawn heads, one for each people
 3 | Sharp-Eyed Notice | Sketched Notice | a notice with a sketched face
 4 | Exact Description | Painted Notice | a full painted portrait of who we want
 = Reliquary
@@ -333,6 +333,6 @@ gold | Tighter Lids | = | -
 4 | Guild Vaults | Hundred-Lock Vault | a vault door covered in locks
 = Embassy
 gold | Finer Gifts | = | -
-2 | Sealed Letters | = | letters with coloured wax seals
-3 | Diplomatic Wine | Wine Stand | a stand of fine bottles for guests
+2 | Sealed Letters | = | letters with colored wax seals
+3 | Diplomatic Wine | Guest Wine | a stand of fine bottles for guests
 4 | Gifts of State | = | jeweled gifts in glass cases
