@@ -4870,3 +4870,8 @@ Next: the remaining concept art (concept-art.md section 7).
     - **The agreed sample, Prison:** 1 Prison: "A big cage of tied logs in a dug-out cellar, with straw beds around a small fire." 2 Stone Prison: "One long shared cell of brown stone, with plank bunks along the back and a heavy timber gate at one side." 3 Iron Prison: "A row of iron cages, each with its own bunk, and a walkway with lanterns in front." 4 Dungeon: "A round hall of white brick with barred cells all around it, and the guard's big desk on a red carpet in the middle."
     - **The method, from the events (point 2462):** the concept first; the four tiers are four different designs, not one room with nicer walls; one writer sees many buildings at once, so rooms do not look alike; where people stand, the light and the upgrades come after the concept is agreed.
     - **Next:** five more buildings written this way, shown to the designer in chat before the rest of the 53.
+
+
+2463. **A decorative border between picture and paper, by kind (2026-12-25, the designer, on E-0663 round 17).** Verbatim: "put some kind of decorative border between the merc and the paper, the type of which depends on whether its merc/captive/thrall."
+
+2464. **Concept art is to work out how picture and paper meet; the splotches are optional (2026-12-25, the designer, on E-0663 round 17).** Verbatim: "ok with this mock in mind, i think you can go ahead and ask concept art to figure how to make the transition good" / "thes plotches are OPTIONAL if they have a better way" / "for example you can tyr making the paper has splotches all round, or some light tint on the back,e tc".

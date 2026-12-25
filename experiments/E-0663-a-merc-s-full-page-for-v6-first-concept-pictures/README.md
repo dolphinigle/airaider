@@ -137,6 +137,11 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **Measured** (`mock/line.cjs`, `mock/line.py`, eight of each kind): the paper's edge is painted to 95% or more on all; paint over 6 to 26% of the text's first 60 px, none after.
 - *Lesson:* the picture is what the player opens the page for. Sixteen rounds of torn, burnt, brushed and lashed portrait edges all took some of it away; decoration goes on the paper.
 
+**Round 18 (points 2463, 2464): how picture and paper meet, by concept art,** version `1798204857-aa02`, first tab of the page.
+- **Six ideas, each for merc, thrall and captive** (`compose13.py`, `jobs13.txt`, `prompts/tr-*.txt`, 18 pictures, $1.01), painted from our own screens of round 17: A a slim border; B the artist's own idea; C a border and paint all round the paper; D a border and tinted paper, no paint; E a frame round the whole paper; F the paper lying over the picture's edge. Materials after the shields: gold and crimson, iron and chain, wood and rope.
+- **Nine borders ready to build** (`compose12.py`, `jobs12.txt`, `prompts/bd-*.txt`, $0.50): straight, cut out, running off top and bottom; not on the page yet.
+- Haiku: nothing covers portrait or text in any; B and D 8 (B's kinds the quickest to tell apart, D's tint the clearest colour cue), A and F 7, C and E 6.5.
+
 ## Next
 
-The designer's look at the line; whether dull palettes are brightened; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
+The designer's pick of A to F (or a mix), then it is built into the three working screens; the captive's nails go; dull palettes; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
