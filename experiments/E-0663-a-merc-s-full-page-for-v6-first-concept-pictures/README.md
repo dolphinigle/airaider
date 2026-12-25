@@ -178,6 +178,12 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **The fade:** the paper runs into the picture over about 60 px, plain (`fade`) or with a wash of the rarity's colour (`wash`). A choice of all eight on every live screen (`SEP`), side by side on "Eight ways to join them".
 - **Haiku:** A and B quietest, E muddy, F the busiest; the three kinds are told apart by ornament only, thrall and captive close in A and B; the fades soft without a hard line, the blue wash looks dirty.
 
+**Round 25 (point 2482): the woodblock strip, final set; both drawings end at it,** version `1798207332-c228`.
+- **Fifteen strips** (`compose18.py`, three sheets, $0.17, the woodblock sheet as reference): merc laurel, thrall one big chain, captive bars with a knotted rope and no leaves, each in grey, green, blue, purple and amber with gold leaf. `mock/strips.py` cuts them to repeating pieces.
+- **The portrait** is 804 px wide instead of 860 with its right edge cut, so its whole width shows; **the paper's drawing** starts at 854, where the strip ends (before, 32 px of it lay under the strip).
+- **Checked:** all 56 fit, nothing touches, contrast at worst 8.5 for ink and 5.3 for small grey words, the drawing as strong as before. Haiku: laurel, chain and rope known at once; the captive's bars hard to see behind the rope at this width.
+- **Not drawn:** a half star's strip (units' stars are whole in the sample).
+
 ## Next
 
-The designer's pick of the join; the picked strip drawn for the other rarities, thrall and captive further apart; what stands for elves, orcs and humans; the rest of the drawings as concept or as notes for the v6 implementor; the three pages saved as concept pictures (FT-124); then relations and memories, the look side (redraws).
+What stands for elves, orcs and humans; the rest of the drawings as concept or as notes for the v6 implementor; the three pages saved as concept pictures (FT-124); then relations and memories, the look side (redraws).

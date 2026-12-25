@@ -6,6 +6,8 @@ A light sheet of paper with a large woodcut-like line drawing in its background,
 
 **Accepted:** the drawing on paper (points 2466, 2469), the colours mixed over it at random (point 2472), the strength (point 2473: number 2 of five). **Open:** what stands for elves, orcs and humans (animals like the others, or something of their own).
 
+**Beside a picture** (point 2482): a strip printed from a woodblock in the same hand stands between the two, and neither the picture nor the drawing runs under it.
+
 ## What makes it work
 
 1. **One drawing, one ink.** The picture is asked for in pure black on white. The page adds all colour, so one drawing serves every unit, and one short prompt is enough.
