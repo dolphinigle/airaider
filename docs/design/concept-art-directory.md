@@ -242,7 +242,7 @@
 | In other work | Icons on paper | 124 goods, 21 skills, 5 attributes, 121 traits, needs, 6 elements, statuses, 12 enemy mods, 22 battle items, 9 kinds of items | `paper/icons-on-paper.jpg` | Colour woodcuts are the style (pt 2559); the list and the drawing wait (E-0670). In v5 most are emoji | engine/data/icons.ts |
 | In other work | Building icons and tiles | One object each, never a house |  | Pt 2553; the tiles' look is being chosen (E-0670) | look.ts:33, 322 |
 | In other work | Relic pictures | One for each kind of thing |  | The relics' effects are settled first (E-0660) | look.ts:217 |
-| In other work | Event pictures | Weekly events, raids, winters, openings, the levels of buildings, each faction's first quest, recruit, gift and blueprint |  | 6,157 in v5; new ones in E-0666, FT-128. The factions' 90 first times have their stories (pt 1657); v5 ships none of their pictures yet | common.tsx:104, events/firsts.ts:46 |
+| In other work | Event pictures | Weekly events, raids, winters, openings, the levels of buildings, each faction's first quest, recruit, gift and blueprint |  | 6,157 in v5; new ones in E-0666, FT-128. The factions' 90 first times and their wars have stories and pictures in v6's set (E-0553), not in v5 | common.tsx:104, events/firsts.ts:46 |
 | In other work | Woodcuts behind the unit pages | One for each people and weapon | `paper/art-on-paper-wolf.jpg` | 18 of 810 drawn (E-0668, FT-127) |  |
 | Needs none | Two mercs talking | A scene on the paper or in the fort |  | The company's week on the paper shows it (pt 1978) | MomentScene.tsx:40 |
 | **To do** | Feelings behind a face | Fire for anger, clouds for a dream |  | FT-116 |  |
