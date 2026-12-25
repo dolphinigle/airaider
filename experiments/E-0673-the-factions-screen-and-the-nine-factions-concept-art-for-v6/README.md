@@ -30,6 +30,11 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **Starting point (Claude's):** the Factions screen, one faction at a time: the nine down the left, the home as a big picture, its paper at the right, the steps along the bottom. The favour a player works for stays on the Embassy's screen, as in v5.
 
+**The texts (point 2579), now the work.** v5 has one request text a faction and none for wars. The goal: 100 general texts a faction (900) and 5 for each asking faction, other side and kind of war (72 x 3 x 5 = 1,080). `texts.py` holds the first samples, 81, Claude's own, on the page: four ordinary requests, one a kind of war, one when they like the company, one when it owes them.
+- *Claude's:* a request is written for its enemy type and leaves the place out, since the card shows it; no counts of enemies.
+- A Trade war deals Supply and relic requests, a Cold war merc loans and captive sales (points 390, 391): their texts ask for goods, or for somebody, never a fight. Where v5 deals a fight for them because there is no Contracts Office (point 1444), it needs a War text instead.
+- Then: the designer's look, a pilot of the real writer's script, the rest ([prompts.md](../../docs/design/prompts.md)).
+
 ## Verdict
 
 Waiting for the designer's look.

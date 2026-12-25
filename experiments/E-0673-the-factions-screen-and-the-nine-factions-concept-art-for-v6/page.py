@@ -1,6 +1,7 @@
 """The plan page: a rough Factions screen made of what we have, then what to draw -> raw/page/. page.py"""
 import json, os, html
 from PIL import Image
+from texts import T
 H = os.path.dirname(os.path.abspath(__file__)); R = H + '/../../'; O = os.path.realpath(H + '/raw') + '/page'; os.makedirs(O, exist_ok=True)
 EV = '/mnt/work/airaider/airaider-events/pics/'; CA = R + 'docs/img/concept-art/'
 E553 = R + 'experiments/' + [d for d in os.listdir(R + 'experiments') if d.startswith('E-0553')][0]
@@ -42,5 +43,6 @@ DONE = [
  ('A new blueprint', 'Comes with its own event, two for each faction', D[6]['b']['img'])]
 draw = ''.join(f'<li><h3>{i+1}. {t}</h3><p>{x}</p>{p}</li>' for i, (t, x, p) in enumerate(DRAW))
 done = ''.join(f'<figure>{pic(s, t)}<figcaption><b>{t}</b> {x}</figcaption></figure>' for t, x, s in DONE)
-page = open(H + '/page.html').read().replace('/*DATA*/', json.dumps(D, ensure_ascii=False).replace('</', '<\\/')).replace('<!--DRAW-->', draw).replace('<!--DONE-->', done)
+ask = ''.join(f'<article style="background:{f["colors"]["light"]};color:{f["colors"]["ink"]}"><h3><img src="seal-{f["id"]}.png" alt="">{f["name"]}</h3>' + ''.join(f'<div><small>{w}</small><p>{html.escape(x).replace(" / ", "<br>")}</p></div>' for w, x in T[f['id']]) + '</article>' for f in F)
+page = open(H + '/page.html').read().replace('/*DATA*/', json.dumps(D, ensure_ascii=False).replace('</', '<\\/')).replace('<!--ASK-->', ask).replace('<!--DRAW-->', draw).replace('<!--DONE-->', done)
 open(O + '/index.html', 'w').write(page); print(sum(os.path.getsize(f'{O}/{x}') for x in os.listdir(O)) // 1024, 'KB', len(os.listdir(O)), 'files')
