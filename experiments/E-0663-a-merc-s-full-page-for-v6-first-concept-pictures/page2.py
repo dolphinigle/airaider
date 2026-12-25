@@ -20,8 +20,8 @@ for i in J:
     for k in ('merc', 'thrall', 'captive'):
         s, d = f'{H}/raw/pics/tr-{i}-{k}.png', f'{O}/tr-{i}-{k}.jpg'
         if os.path.exists(s) and not (os.path.exists(d) and os.path.getmtime(d) > os.path.getmtime(s)): Image.open(s).convert('RGB').save(d, quality=90)
-PATS = [] # the thrall's options, while there are any
-fr = lambda u, c: f'<figure><figcaption>{c}' + (''.join(f'<button data-pat="{k}" aria-pressed="{str(k == "chain").lower()}">{n}</button>' for k, n in PATS) if u.endswith('#Tala') else '') + f'<button data-full aria-label="Full screen: {c}">Full screen</button></figcaption><iframe data-src="{u}" title="{c}" allowfullscreen></iframe></figure>'
+PATS = [('own', 'A: a colour each'), ('mix', 'B: colours mixed')] # the wolf's options
+fr = lambda u, c: f'<figure><figcaption>{c}' + (''.join(f'<button data-pat="{k}" aria-pressed="{str(k == "own").lower()}">{n}</button>' for k, n in PATS) if u.endswith('#Silvan') else '') + f'<button data-full aria-label="Full screen: {c}">Full screen</button></figcaption><iframe data-src="{u}" title="{c}" allowfullscreen></iframe></figure>'
 css = re.search(r'<style>(.*?)</style>', open(glob.glob(H + '/../E-0662*/page2.py')[0]).read(), re.S)[1]
 html = '''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>A mercenary's page</title>
 <meta name="claude:search" content="Working screens of one mercenary's, one thrall's and one captive's page in a fantasy mercenary company game: a big painting, a small figure that speaks and shows its poses, skills, attributes, morale and relic, and a strip of people to switch between. First concept pictures on the last tab. Dark page.">

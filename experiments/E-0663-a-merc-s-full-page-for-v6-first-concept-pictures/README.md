@@ -148,6 +148,12 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **Checked:** contrast behind the words at least 4.3 to 1 (`mock/contrast.cjs` now measures only there); all fifty-six fit. Haiku: wolf 7, cat 7, thrall dragon 6, captive dragon 5, bison 4: a captive's bars and rope are lost behind its two big buttons.
 - *Lesson:* masks do not load from disk; pack them as data in a script (`deco.js`).
 
+**Round 20 (points 2469, 2470): calmer paper, the wolf in two colourings.**
+- **Calmer:** the tint 6% (was 12%), the lines 42% (was 60%) in duller colours, almost gone behind the words; the worst contrast there 5.2 to 1 (was 4.3).
+- **The wolf,** a switch on the merc's tab: A a colour each for wolf, plants and details; B the three colours dealt out at random over the same drawing, stroke by stroke, long joined lines changing on their way (`mock/deco.py`), so the wolf itself is a third of each.
+- **A thrall's creature lies at rest and free;** the chain is an ornament winding among the plants (cat and dragon redrawn, $0.22). An animal on a collar and chain was senseless.
+- **All 18 being animals was Claude's choice.** Put to the designer: animals for wolfkin, catfolk and dragonkin, for the others a tree or glade (elves), war gear (orcs), a place of their homeland (humans).
+
 ## Next
 
-The designer's look at the trial; then a captive's drawing composed for its page, and the rest of the 54 (or as notes for the v6 implementor); dull palettes; the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
+The designer's pick of A or B, and of what stands for elves, orcs and humans; then the wolfkin's other five, a captive's drawing composed for its page, the rest as concept or as notes for the v6 implementor; the three pages saved as concept pictures (FT-124); then relations and memories, the look side (redraws).
