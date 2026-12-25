@@ -91,12 +91,10 @@ const cellsOf = (rows: readonly RawRow[]): Record<number, LootOption[]>[] => {
   if (!c) { c = rows.map(r => Object.fromEntries(Object.entries(r.cells).map(([t, xs]) => [Number(t), xs.map(parseOption)]))); parsedRows.set(rows, c); }
   return c;
 };
-/** D-1237: the orb rows, weighted as the relic row. */
-const ORB_ROWS = ['reroll', 'exalt'];
 /** The loot table (P.loot.rows) with its cells parsed; price, weight and unlock read live from the params. */
 export function lootTable(): LootRow[] {
   const rows = P.loot.rows, cells = cellsOf(rows);
-  return rows.map((r, i) => ({ row: r.row, price: r.price, weight: P.loot.ticketWeights[ORB_ROWS.includes(r.row) ? 'relic' : r.row] ?? r.weight, unlock: r.unlock, cells: cells[i]! })); // the ticket rows' fitted weights (D-1098 point 37); D-1237: the orb rows weigh the relic row's
+  return rows.map((r, i) => ({ row: r.row, price: r.price, weight: P.loot.ticketWeights[r.row] ?? r.weight, unlock: r.unlock, cells: cells[i]! })); // the ticket rows' fitted weights (D-1098 point 37)
 }
 /** D-1122 (D-1103 points 397, 399): the rows only a faction deals (P.factions.lootRows: its specific raise and Skill XP), parsed; no skills named yet. */
 export function factionOnlyRows(): LootRow[] {

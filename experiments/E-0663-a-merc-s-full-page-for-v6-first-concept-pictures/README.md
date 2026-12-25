@@ -120,6 +120,28 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **Checked:** the edge covered on 100% of its area in all six (the worst 40 rows 92%); before the dark ground 71%. All fifty-six fit; worst contrast 5.4 to 1 for a thrall.
 - Haiku: edge covered, left side soft, faces, hands and facts clear; it calls the marks brush streaks (4 of 10 for the band), as it did the ones the designer approved; Burkloz's olive and brown are muddy.
 
+**Round 15 (point 2453): few and huge marks, after the merc's,** version `1798203619-f67d`.
+- **Measured** (`mock/paint.cjs`, `mock/paint.py`: the share of paint by 40 px columns): round 14 had more paint than the merc page, but each lash was about 35 px thick against a merc stroke's 100. Now the share follows the merc's nearly column for column.
+- **Thrall** (`compose11.py`, `jobs11.txt`, `prompts/bg-whip*.txt`): 17 huge lashes drawn, 80 to 105 px thick; eighteen a band, fifteen down the edge and three across them. The ground below them is lighter, it had read as sludge.
+- **Captive** (`prompts/bg-drop*.txt`, `tall` in `mock/strokes.py`): six tall drawings of big round drops, the larger ones 80 to 180 px across (before 25 at most), one a page, no joins. The third colour stands further out, each colour has at least 10%.
+- Ten pictures, $0.55. Checked: all fifty-six fit, worst contrast 5.3 to 1, lash bands without gaps.
+- Haiku: big and bold, no cuts, no face covered; dull palettes still go muddy (Burkloz; grey drops over a dark picture).
+
+**Round 16 (point 2457): the captive undone, the lashes bite the page,** version `1798204041-904f`.
+- **Captive:** the marks of round 14 again, the same to the byte. The big drops were "ultra ugly"; their drawings (`bg-drop*`) are unused.
+- **Thrall** (`marks` in `mock/strokes.py`): the lashes begin at about x 610 to 700 and are full from about 765 (before 520 and 760). Five of the fifteen are bitten out of the page by the portrait itself, as the merc's strokes are. Each lash's far end runs dry in streaks along its length, and each comes softly out of the picture along its own length, so that the paint has no straight start.
+- Checked: all fifty-six fit; worst contrast 6 to 1 for a thrall; every colour at least 12% on all.
+
+**Round 17 (point 2460): the picture whole, one sharp line, the paint on the paper's side,** all three kinds, version `1798204529-3b75`.
+- The picture shows 824 of its 860 px and ends in a straight line; it lies over the paint, so no mark can touch it. The marks stay each kind's own: brush strokes, whip lashes, ink drops, in the unit's three colours, and thin out from the text's first pixels (912) to nothing at 1000 (`LINE`, `SHIFT`, `REACH` in `mock/strokes.py`).
+- **Measured** (`mock/line.cjs`, `mock/line.py`, eight of each kind): the paper's edge is painted to 95% or more on all; paint over 6 to 26% of the text's first 60 px, none after.
+- *Lesson:* the picture is what the player opens the page for. Sixteen rounds of torn, burnt, brushed and lashed portrait edges all took some of it away; decoration goes on the paper.
+
+**Round 18 (points 2463, 2464): how picture and paper meet, by concept art,** version `1798204857-aa02`, first tab of the page.
+- **Six ideas, each for merc, thrall and captive** (`compose13.py`, `jobs13.txt`, `prompts/tr-*.txt`, 18 pictures, $1.01), painted from our own screens of round 17: A a slim border; B the artist's own idea; C a border and paint all round the paper; D a border and tinted paper, no paint; E a frame round the whole paper; F the paper lying over the picture's edge. Materials after the shields: gold and crimson, iron and chain, wood and rope.
+- **Nine borders ready to build** (`compose12.py`, `jobs12.txt`, `prompts/bd-*.txt`, $0.50): straight, cut out, running off top and bottom; not on the page yet.
+- Haiku: nothing covers portrait or text in any; B and D 8 (B's kinds the quickest to tell apart, D's tint the clearest colour cue), A and F 7, C and E 6.5.
+
 ## Next
 
-The designer's look at the band; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
+The designer's pick of A to F (or a mix), then it is built into the three working screens; the captive's nails go; dull palettes; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).

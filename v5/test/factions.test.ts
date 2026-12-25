@@ -147,8 +147,8 @@ describe('the value lane (points 375, 381-382, 427)', () => {
     const gifts = lines.filter(l => l.includes('sends a gift'));
     expect(gifts).toEqual([
       // D-1136: the seed's draws moved with the goods rework (the goods pool and the faction goods by goodsFrom)
-      'week 8: Elven Woods sends a gift (favour 40): Random skill XP 2★ (Uncommon) + 104 basic clothes (Common) + 1 gold.', // D-1103 point 1823: chains and elixir joined the goods, so the draw moved (was practice weapons); D-1103 point 1348: one goods size, ink a 0.201 WP unit (was 1.239), so the same worth is more ink (was 73 ink); D-1103 point 1000: goods at the source level's tier (T2 here), the same worth (was 238 juice + 3 gold); D-1237: the RNG stream moved (no wanted Type, no relic leans), was 230 vegetables + 2 gold, then a Healing potion 3½★ + 219 gold at week 16; D-1103 points 972/977: the goods' values and the loot weights re-derived, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1212: the RNG stream moved (two fewer body axes), so the pulls moved (was Lore XP 2★ + 69 gold, then 46 pottery + 3 gold); D-1185: the board draws no Resist star, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1179: the weights refitted moved the pulls (was Lore XP 2★ + 97 gold, then 46 pottery + 3 gold); point 399: its own Skill XP at Uncommon; D-1139: the Skill XP scale fell (3.24), so more of the pull is gold (was 147)
-      'week 16: Elven Woods sends a gift (favour 40): 679 gold.', // D-1103 point 1239: 9.115 a week at 40 (the decay's 19 x 0.5 less the unit share 0.385; was 9), so the second gift lands by week 16
+      'week 8: Elven Woods sends a gift (favour 40): Ranged XP 2★ (Uncommon) + 102 gold.', // D-1103 point 1823: chains and elixir joined the goods, so the draw moved (was practice weapons); D-1103 point 1348: one goods size, ink a 0.201 WP unit (was 1.239), so the same worth is more ink (was 73 ink); D-1103 point 1000: goods at the source level's tier (T2 here), the same worth (was 238 juice + 3 gold); D-1237: the RNG stream moved (no wanted Type, no relic leans), was 230 vegetables + 2 gold, then a Healing potion 3½★ + 219 gold at week 16; D-1103 points 972/977: the goods' values and the loot weights re-derived, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1212: the RNG stream moved (two fewer body axes), so the pulls moved (was Lore XP 2★ + 69 gold, then 46 pottery + 3 gold); D-1185: the board draws no Resist star, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1179: the weights refitted moved the pulls (was Lore XP 2★ + 97 gold, then 46 pottery + 3 gold); point 399: its own Skill XP at Uncommon; D-1139: the Skill XP scale fell (3.24), so more of the pull is gold (was 147)
+      'week 16: Elven Woods sends a gift (favour 40): 430 meat (Common) + 1 gold.', // D-1103 point 1239: 9.115 a week at 40 (the decay's 19 x 0.5 less the unit share 0.385; was 9), so the second gift lands by week 16
     ]);
     const v = s.factions!.lanes.woods!.value.cur!;
     expect(v.step).toBe(40);
@@ -156,7 +156,7 @@ describe('the value lane (points 375, 381-382, 427)', () => {
     expect(v.need).toBeLessThanOrEqual(72 * 1.1);
     // the free lane ran beside it (40 is past 20): the race blueprint at week 12, then a unit in 12 weeks, its star rolled as an easy
     // quest's unit ticket at Lv 6 (D-1103 points 1572, 1574, 1577: the best of 12 rolls; was the step's fixed 2½★ in 10½ weeks)
-    expect(s.factions!.lanes.woods!.free.cur).toEqual({ step: 20, need: 12, fill: 4, kind: 'unit', star: 2.5 });
+    expect(s.factions!.lanes.woods!.free.cur).toEqual({ step: 20, need: 12, fill: 4, kind: 'unit', star: 3 }); // D-1103 point 2459: the loot weights moved the dice (was 2.5)
   });
 });
 
@@ -274,18 +274,21 @@ describe('blueprints (points 368, 385, 399, 409)', () => {
 });
 
 describe('each faction\'s loot table (points 397-399, 426-430)', () => {
-  it('the specific raise and Skill XP leave the general table; a faction deals them in its skills, weighing 5', () => {
+  it('the specific raise and Skill XP leave the general table; a faction deals them in its skills; a lean weighs 5 x the row own weight', () => {
     const forms = (rows: ReturnType<typeof lootTable>) => rows.flatMap(r => Object.values(r.cells).flat()).filter(o => o.thing === 'item' && o.item.form === 'specific');
     expect(forms(lootTable())).toEqual([]);
-    expect(factionOnlyRows().map(r => [r.row, r.weight])).toEqual([['itsRaise', 5], ['itsXp', 5]]);
+    expect(factionOnlyRows().map(r => [r.row, r.weight])).toEqual([['itsRaise', 13], ['itsXp', 20]]);
     const woods = factionLootRows(FACTION.woods!), w = (row: string) => woods.find(r => r.row === row)!.weight;
     expect(woods.find(r => r.row === 'itsRaise')!.skills).toEqual(['Nature', 'Lore', 'Ranged']);
-    expect(w('skillXp')).toBe(5);          // XP items: the Skill XP row
-    expect(w('raise')).toBe(1);
+    const plain = (row: string) => lootTable().find(r => r.row === row)!.weight; // D-1103 point 2454: x5 its own weight, never under it
+    for (const r of ['skillXp', 'anyXp']) expect(w(r)).toBe(5 * plain(r)); // XP items: both Skill XP rows
+    expect(w('raise')).toBe(plain('raise'));
+    expect(factionLootRows(FACTION.throne!).find(r => r.row === 'relic')!.weight).toBe(5 * plain('relic')); // it was a flat 5, under the plain row
+    expect(factionLootRows(FACTION.jarldom!).find(r => r.row === 'recruit')!.weight).toBe(5 * plain('recruit'));
     const empire = factionLootRows(FACTION.empire!);
-    expect(['raise', 'addSkill', 'heal', 'attrTrade', 'rerollAttack', 'annul'].map(r => empire.find(x => x.row === r)!.weight)).toEqual([5, 5, 5, 5, 5, 5]); // Items
-    expect(factionLootRows(FACTION.horde!).find(r => r.row === 'captive')!.weight).toBe(5);
-    expect(factionLootRows(FACTION.tribes!).map(r => r.weight)).toEqual([...lootTable().map(r => r.weight), 5, 5]); // no loot lean
+    for (const r of ['raise', 'raiseAny', 'raiseVolatile', 'addCraft', 'addMartial', 'addVolatile', 'heal', 'attrTrade', 'rerollAttack', 'annul']) expect(empire.find(x => x.row === r)!.weight).toBe(5 * plain(r)); // Items
+    expect(factionLootRows(FACTION.horde!).find(r => r.row === 'captive')!.weight).toBe(5 * plain('captive'));
+    expect(factionLootRows(FACTION.tribes!).map(r => r.weight)).toEqual([...lootTable().map(r => r.weight), 13, 20]); // no loot lean
     expect(Math.round(factionGoldChance(FACTION.kingdom!, 'medium') * 1000) / 1000).toBe(0.769); // Gold: 40% → 77% (point 429)
     expect(factionGoldChance(FACTION.woods!, 'medium')).toBe(0.4);
   });

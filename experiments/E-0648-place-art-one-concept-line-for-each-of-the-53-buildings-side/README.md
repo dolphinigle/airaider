@@ -66,3 +66,13 @@ Remade 2026-12-25 on the new account: slug `b4c9d6ad-ee36-417f-af93-0316d764acd7
 ## Verdict
 
 Open.
+
+## The three tables (2026-12-25, pts 2456, 2458), dropped by point 2462
+
+- **Audit of the old rooms** (`raw/audit`): an Opus reader scored the 212 rooms of tiers 1 to 4 from their text; numbers in point 2456.
+- **`identity.txt`, checked by `identity.py`:** Claude's draft of a building table, written before the plan was agreed and never approved; off the page. The rooms are made the way events are instead (point 2462).
+
+## The rooms written again (2026-12-25, point 2465)
+
+- **`concepts.txt`:** the new texts, one plain sentence a tier. The Prison is agreed; the Tavern, Contracts Office, Laundry, Captive Yard and Mage Tower are Claude's samples, not yet judged. `python3 concepts.py` checks the names against `tiers.txt` and builds the page from `concepts.src.html`.
+- **Page:** Room concept samples, https://claude.ai/artifact/SawwujcZJRtiKL6V4tRMkD (slug `cf31df7e-74d2-4e10-8188-cad1598385ea`), from `raw/concepts/index.html`.

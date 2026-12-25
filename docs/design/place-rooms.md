@@ -627,28 +627,28 @@ Hard labor and punishment for thralls. Its gold level: Harsher Punishments.
 5. **Royal Punishment Grounds.** A giant golden statue on rollers, to be dragged by hand. Ropes, black granite blocks, a drum.
 6. **Nightmare Punishment Grounds.** A pale boulder that always rolls back down its emerald ramp. Mithril chains that shorten by themselves.
 
-### Thrall Shelter / Thrall Lodge
+### Captive Yard / Captive Grounds
 
 Rest and care for thralls: herbs, cots, rugs, salve. Its gold level: Kinder Guards.
 
-1. **Thrall Shelter.** A log shelter by a small well. A pot of herb tea on the fire, a pile of clean rags, benches.
-2. **Quiet Thrall Shelter.** Simple cots in an open timber shelter. Woven sleeping rugs, candles, a shelf of salve.
-   - *Shelter Candles:* candles along the wall
+1. **Captive Yard.** A log shelter by a small well. A pot of herb tea on the fire, a pile of clean rags, benches.
+2. **Quiet Captive Yard.** Simple cots in an open timber shelter. Woven sleeping rugs, candles, a shelf of salve.
+   - *Yard Candles:* candles along the wall
    - *Cots:* simple cots under the roof
    - *Sleeping Rugs:* woven rugs in a row
    - *Bruise Cream:* small pots on a shelf
-3. **Comfortable Thrall Shelter.** Little doors round a stone court. A fig tree through the paving, cushions, a washing trough.
+3. **Comfortable Captive Yard.** Little doors round a stone court. A fig tree through the paving, cushions, a washing trough.
    - *Straw Cushions:* plain cushions on the benches
    - *Tonic Bottles:* a tray of brown bottles
    - *Chamber Pots:* a neat row of pots
    - *Washing Trough:* a stone trough with soap
-4. **Thrall Lodge.** A white court with flower beds and a small pond. Warm cloaks on hooks, a medicine chest, a hardwood swing seat.
+4. **Captive Grounds.** A white court with flower beds and a small pond. Warm cloaks on hooks, a medicine chest, a hardwood swing seat.
    - *Thrall Medicines:* an open chest of medicines
    - *Cooling Cloths:* cloths in a bowl of frost
    - *Warm Cloaks:* cloaks on hooks by the door
    - *Work Gloves:* gloves in a basket
-5. **Royal Thrall Lodge.** A marble court round a quiet pool. Daybeds under white awnings, black granite tubs of lavender, one golden birdcage, open.
-6. **Enchanted Thrall Lodge.** Soft grass over emerald paving, and lamps like small moons. A pale tree with a mithril bench curled round its trunk.
+5. **Royal Captive Grounds.** A marble court round a quiet pool. Daybeds under white awnings, black granite tubs of lavender, one golden birdcage, open.
+6. **Enchanted Captive Grounds.** Soft grass over emerald paving, and lamps like small moons. A pale tree with a mithril bench curled round its trunk.
 
 ### Captive Market / Auction House
 

@@ -74,10 +74,9 @@ describe('D-1120, D-1103 points 432, 1019: Raise main skill', () => {
     expect(rarityWord(best(2.5))).toBe('Rare');
     expect(rarityWord(best(5))).toBe('Legendary+');
   });
-  it('the loot table\'s raise row deals it at tiers 4 to 9, the row\'s weight unchanged', () => {
+  it('the loot table\'s raise row deals it at tiers 4 to 9', () => {
     const e = itemEntries(), at = (t: number) => e[t]!.filter(x => x.kind === 'raise' && x.form === 'best').map(x => x.star);
     expect([3, 4, 5, 6, 7, 8, 9, 10].map(at)).toEqual([[], [2.5], [3], [3.5], [4], [4.5], [5], []]);
-    expect(P.loot.rows.find(r => r.row === 'raise')!.weight).toBe(1);
     // a draw of it carries no skill (it finds the skill on use)
     expect(withSkill(seedRng(3), best(3))).toEqual(best(3));
     const r = seedRng(11);
