@@ -1656,6 +1656,42 @@
   }
  },
  {
+  "id": "crossbow-5",
+  "concept": {
+   "idle": "coils the bolt's chain neatly round one forearm",
+   "sad": "lets slack chain slide through his open fingers",
+   "leisure": "whittles a small wooden duck decoy",
+   "rest": "sits pouring sand out of one boot",
+   "talk": "taps a rolled warrant against his palm",
+   "angry": "yanks the chain taut between both fists",
+   "surprised": "topples in his own chain, tight shirt ripped",
+   "celebrate": "flips a bounty coin, slaps it onto wrist",
+   "work": "scans from the parapet, then points",
+   "walk": "crossbow low in right hand, chain over shoulder",
+   "blow": "fires the barbed bolt, hauls it back in"
+  },
+  "art": {
+   "who": "Crocodile dragonkin man, broad and powerful, dusty-sand scales with dark bands, long heavy snout, tight black high-necked shirt, orange neck cloth, heavy crossbow with chained bolt",
+   "idle": "He patiently coils the barbed bolt's long chain round his forearm, the crossbow slung on his back.",
+   "sad": "He stands with his head bowed, letting the slack chain slide through his open fingers.",
+   "leisure": "He whittles a small wooden duck with a knife, holding it close to his snout, content.",
+   "rest": "He sits on the ground and pours a stream of sand out of one boot, weary.",
+   "talk": "He taps a rolled warrant against his open palm, speaking calmly and leaning in.",
+   "angry": "He yanks the chain taut between both fists in front of his chest, eyes like ice.",
+   "surprised": "He topples over backward, tangled in his own chain, arms flailing and jaws wide open.",
+   "torn": "the tight black shirt ripped open across chest and abs, one trouser leg torn",
+   "celebrate": "He slaps a bounty coin onto the back of his wrist and peeks at it, smirking.",
+   "a": "He stands behind a short stone parapet, one hand shading his eyes, scanning far to the left.",
+   "b": "He stands behind the short stone parapet, one arm thrust out, pointing sharply far to the right.",
+   "other": "",
+   "windup": "He twists back to the left, the loaded crossbow drawn up high against his shoulder, taking aim.",
+   "attack": "He lunges to the right, thrusting the crossbow out as the barbed bolt flies off on its chain.",
+   "carry": "Crossbow low in the right hand, chain over the shoulder",
+   "swing": "left",
+   "grip": "both hands"
+  }
+ },
+ {
   "id": "dark-1",
   "concept": {
    "idle": "folds gloved hands while shadow hands straighten his collar",
@@ -1795,6 +1831,42 @@
    "windup": "He twists away to the left, clutching the shadow orb back at his hip in both hands, eyes squeezed shut.",
    "attack": "He throws himself to the right, shoving the shadow orb away with both hands, eyes squeezed shut, yelling.",
    "carry": "Lantern in right hand, orb's string in left",
+   "swing": "none",
+   "grip": "both hands"
+  }
+ },
+ {
+  "id": "dark-5",
+  "concept": {
+   "idle": "lets black water coil up his raised arm",
+   "sad": "watches black water drip through limp fingers",
+   "leisure": "strings another tiny bone on his necklace",
+   "rest": "slurps down an eel, slumped against his tail",
+   "talk": "beckons with one finger, hand on his heart",
+   "angry": "clenches a fist, black water boiling round him",
+   "surprised": "drenched by his own black water, robe in ribbons",
+   "celebrate": "waltzes with a partner made of black water",
+   "work": "wrings black water down into a small vial",
+   "walk": "one hand trails black water, other fingers bones",
+   "blow": "heaves up a black-water claw that drags down"
+  },
+  "art": {
+   "who": "Dragonkin crocodile man, big and imposing, purple-black scales, long snout with pale runes, dark-violet robe slipped off both shoulders, strings of small bones",
+   "idle": "He raises one arm and watches black water coil slowly up around it, smiling cruelly.",
+   "sad": "He stares down at black water dripping through his limp fingers, shoulders hanging.",
+   "leisure": "He strings a tiny bone onto his necklace, holding it close to his snout, humming wickedly.",
+   "rest": "He sits slumped against his own curled tail, slurping down a dangling eel, content.",
+   "talk": "He beckons to the right with one finger, other hand on his heart, smiling falsely.",
+   "angry": "He clenches one raised fist, black water boiling up around his legs, hissing.",
+   "surprised": "He stands drenched and dripping black water, arms held out stiffly, eyes wide.",
+   "torn": "the robe hanging in ribbons from the waist, one trouser leg torn away at the thigh",
+   "celebrate": "He waltzes with a dancing partner made of black water, dipping it low, laughing wickedly.",
+   "a": "He holds a twisted rope of black water high in both hands over a small vial, smiling.",
+   "b": "He wrings the rope of black water down low into the small vial, both hands twisting.",
+   "other": "",
+   "windup": "He leans back to the left, both hands low, heaving black water up behind him, grinning.",
+   "attack": "He throws both arms down to the right, and a huge claw of black water crashes down.",
+   "carry": "Right hand trailing black water, left fingering bones",
    "swing": "none",
    "grip": "both hands"
   }
@@ -2264,6 +2336,42 @@
    "attack": "He lunges to the right and claps both hammers together at arm's length, belly first, roaring.",
    "carry": "One hammer on right shoulder, other in belt",
    "swing": "left",
+   "grip": "one weapon in each hand"
+  }
+ },
+ {
+  "id": "dual-wield-5",
+  "concept": {
+   "idle": "dangles one hooked knife from a single fingertip",
+   "sad": "pulls the plum hood down over his snout",
+   "leisure": "floats a folded paper boat in a bowl",
+   "rest": "unwinds wet shin bands, rubs a sore ankle",
+   "talk": "whispers behind the flat of one knife",
+   "angry": "scissors both hooked knives slowly shut",
+   "surprised": "twists in mid-air, suit slashed, landing on fingertips",
+   "celebrate": "spins both knives, then bows without a sound",
+   "work": "rises silently over the pilloried thrall",
+   "walk": "both knives reversed, hidden flat along his forearms",
+   "blow": "hooks with left knife, rips across with right"
+  },
+  "art": {
+   "who": "Crocodile dragonkin man, tall, lean and athletic, blue-black scales, long heavy snout, skintight sleeveless midnight-blue suit, plum hood, grey wraps, two hooked knives",
+   "idle": "He dangles one hooked knife from a single fingertip and watches it sway, perfectly still.",
+   "sad": "He pulls his plum hood down over his snout with both hands, shoulders drooping.",
+   "leisure": "He crouches over a small bowl of water and floats a folded paper boat in it, enchanted.",
+   "rest": "He sits curled up, rubbing his sore ankle, a long wet shin band hanging loose.",
+   "talk": "He leans forward and whispers a secret behind the flat of one hooked knife, faintly smiling.",
+   "angry": "He crosses both hooked knives like closing scissors in front of his face, glaring over them.",
+   "surprised": "He lands upside down on his fingertips after a twisting leap, legs flung wide, startled.",
+   "torn": "the skintight suit slashed open across chest, waist and one thigh, hood in tatters",
+   "celebrate": "He takes a deep, graceful bow, both hooked knives spread wide behind him, smiling faintly.",
+   "a": "He crouches low before the pilloried thrall, both hooked knives crossed, staring up without a blink.",
+   "b": "He rises tall over the pilloried thrall, both hooked knives spread wide, staring down in silence.",
+   "other": "pilloried thrall",
+   "windup": "He coils low to the left, both hooked knives raised high behind him, eyes like needles.",
+   "attack": "He springs to the right, hooking with the left knife and ripping across with the right.",
+   "carry": "Both knives reversed, flat along the forearms",
+   "swing": "both",
    "grip": "one weapon in each hand"
   }
  },
@@ -2988,6 +3096,42 @@
   }
  },
  {
+  "id": "firearm-5",
+  "concept": {
+   "idle": "twirls one pistol, the other in his sash",
+   "sad": "holds his three-cornered hat over his heart",
+   "leisure": "squeezes a jig from a tiny concertina",
+   "rest": "snores beneath his hat, sea boots crossed",
+   "talk": "retells a boarding, swinging from an imaginary rope",
+   "angry": "hurls down his hat and stomps it",
+   "surprised": "loses his hat, coat ripped, holding up breeches",
+   "celebrate": "dances a hornpipe, firing both pistols skyward",
+   "work": "swings out from the parapet, spyglass to eye",
+   "walk": "one pistol on his shoulder, thumb in sash",
+   "blow": "fires a pistol from the hip, coat billowing"
+  },
+  "art": {
+   "who": "Dragonkin crocodile man, big and broad-chested, sea-teal scales, long snout, black three-cornered hat, long open purple captain's coat, two long pistols",
+   "idle": "He twirls one long pistol round his finger, hand on his hip, grinning at the viewer.",
+   "sad": "He stands with his head bowed, holding his three-cornered hat over his heart.",
+   "leisure": "He squeezes a tiny concertina, tapping one boot and singing merrily.",
+   "rest": "He sits slumped against a barrel, boots crossed, snoring with his hat over his eyes.",
+   "talk": "He tells a story to the right, one fist high on an imaginary rope, beaming.",
+   "angry": "He stomps on his three-cornered hat with one boot, fists clenched, roaring.",
+   "surprised": "He hops backward, hat flying off, clutching up his torn breeches with both hands, jaw dropped.",
+   "torn": "the long coat ripped to rags, the breeches torn open along one thigh",
+   "celebrate": "He dances a hornpipe on one leg, firing both pistols straight up, laughing loudly.",
+   "a": "He leans back from a short wooden post, one hand holding it, spyglass lowered, squinting.",
+   "b": "He leans far out from the short wooden post, one hand holding it, spyglass to his eye.",
+   "other": "",
+   "windup": "He leans back to the left, drawing the pistol up beside his head, grinning coldly.",
+   "attack": "He lunges to the right, firing the pistol from his hip, coat billowing behind him.",
+   "carry": "Pistol on the right shoulder, left thumb in sash",
+   "swing": "none",
+   "grip": "right hand"
+  }
+ },
+ {
   "id": "frost-1",
   "concept": {
    "idle": "taps the frost rod on his palm, counting",
@@ -3560,6 +3704,42 @@
    "attack": "He flops through the air to the right, belly first, staff in hand, eyes squeezed shut.",
    "carry": "Lantern staff in right hand, blanket over left shoulder",
    "swing": "left",
+   "grip": "right hand"
+  }
+ },
+ {
+  "id": "intimidation-9",
+  "concept": {
+   "idle": "buffs an iron gauntlet on his studded vest",
+   "sad": "hides his drooping snout behind both gauntlets",
+   "leisure": "admires his teeth in a hand mirror",
+   "rest": "soaks bare swollen knuckles in a bucket",
+   "talk": "counts off your faults on iron fingers",
+   "angry": "tugs his gauntlet tight, finger by finger",
+   "surprised": "gapes down at his burst vest, studs flying",
+   "celebrate": "kisses his own flexed biceps, one then other",
+   "work": "drags iron knuckles along bars before cowering thrall",
+   "walk": "both gauntlet thumbs hooked in his brass-buckled belt",
+   "blow": "backhands with an iron gauntlet, looking away"
+  },
+  "art": {
+   "who": "Dragonkin crocodile man, huge and heavily muscled with a bull neck, polished charcoal scales, long snout, studded black leather vest, big iron gauntlets",
+   "idle": "He buffs one iron gauntlet on his studded vest, chin high, sneering at the viewer.",
+   "sad": "He stands slumped, hiding his drooping snout behind both iron gauntlets, his tail limp.",
+   "leisure": "He bares his teeth at a small hand mirror, admiring them with a smug grin.",
+   "rest": "He sits hunched on a stool, soaking his bare hands in a bucket, wincing with relief.",
+   "talk": "He leans to the right, counting on his raised iron fingers, sneering down his snout.",
+   "angry": "He tugs one iron gauntlet tight with the other hand, head lowered, glaring coldly.",
+   "surprised": "He staggers back with his arms flung wide, gaping down at his burst vest.",
+   "torn": "the leather vest burst open down the front, one trouser leg ripped to the thigh",
+   "celebrate": "He flexes both arms and kisses one huge biceps, eyes closed, thoroughly pleased with himself.",
+   "a": "He holds his iron knuckles high against a narrow barred door, sneering at the cowering thrall.",
+   "b": "He drags his iron knuckles low down the narrow barred door, sneering at the cowering thrall.",
+   "other": "cowering thrall",
+   "windup": "He twists away to the left, one iron gauntlet drawn back across his chest, looking bored.",
+   "attack": "He swings a full backhand to the right with his iron gauntlet, looking away scornfully.",
+   "carry": "Both gauntlet thumbs hooked in his belt",
+   "swing": "none",
    "grip": "right hand"
   }
  },
@@ -5040,6 +5220,42 @@
   }
  },
  {
+  "id": "negotiation-6",
+  "concept": {
+   "idle": "rolls a gold coin across his ringed knuckles",
+   "sad": "slides off one gold ring, stares through it",
+   "leisure": "winds a little music box, eyes closed",
+   "rest": "undoes waistcoat buttons, fans himself with account book",
+   "talk": "purrs an offer, palm open, book to chest",
+   "angry": "snaps the account book shut, smile gone",
+   "surprised": "waistcoat bursts open, buttons and gold coins spraying",
+   "celebrate": "pops a bottle's cork with one claw",
+   "work": "slides a coin stack toward a sweating merchant",
+   "walk": "account book under left arm, thumb in waistcoat",
+   "blow": "backhands with a fistful of heavy gold rings"
+  },
+  "art": {
+   "who": "Crocodile dragonkin man, huge and well-fed, glossy olive-gold scales, long heavy snout, straining emerald waistcoat, black fur-collared coat over his shoulders, gold rings, gold tail band",
+   "idle": "He rolls a gold coin across the knuckles of his raised hand, smiling knowingly at the viewer.",
+   "sad": "He holds one gold ring up to his eye and gazes through it, lonely and wistful.",
+   "leisure": "He winds a little music box held close to his ear, eyes closed in bliss.",
+   "rest": "He sprawls in a low chair, waistcoat half undone, fanning himself with his account book.",
+   "talk": "He leans in with one palm held out, the account book against his chest, smiling smoothly.",
+   "angry": "He snaps his account book shut between both hands with a cold, dead stare.",
+   "surprised": "He rears back as his waistcoat bursts open, buttons and gold coins flying everywhere, mouth agape.",
+   "torn": "waistcoat and white shirt burst wide open over chest and belly, trousers split at the thigh",
+   "celebrate": "He pops the cork off a foaming bottle with one claw, laughing with his whole belly.",
+   "a": "He draws a stack of gold coins close on a small table, a merchant leaning eagerly after it.",
+   "b": "He slides the stack of gold coins across the small table, the merchant throwing up both hands.",
+   "other": "merchant",
+   "windup": "He twists back to the left, his ringed right fist drawn up high across his chest, smiling coldly.",
+   "attack": "He swings a huge backhand to the right with his fist of gold rings, coat flying.",
+   "carry": "Account book under the left arm, right thumb in the waistcoat",
+   "swing": "none",
+   "grip": "right hand"
+  }
+ },
+ {
   "id": "polearm-1",
   "concept": {
    "idle": "grounds his halberd, snout turned haughtily away",
@@ -5181,6 +5397,42 @@
    "carry": "Trident held low in the left hand, right hand waving",
    "swing": "right",
    "grip": "right hand"
+  }
+ },
+ {
+  "id": "polearm-5",
+  "concept": {
+   "idle": "plants the halberd, sweeps his torn cape back",
+   "sad": "kneels, forehead pressed against the halberd's shaft",
+   "leisure": "paints a tiny lead soldier's cape maroon",
+   "rest": "wolfs down hard bread over an unrolled map",
+   "talk": "draws new borders in the air, one claw",
+   "angry": "rips a map in two, bellowing",
+   "surprised": "lamellar plates burst off, he grabs his skirt",
+   "celebrate": "thrusts the halberd skyward, cape tied as flag",
+   "work": "points down, forcing a thrall to bow again",
+   "walk": "halberd upright in right hand, left fist clenched",
+   "blow": "reaps the halberd full circle at shin height"
+  },
+  "art": {
+   "who": "Crocodile dragonkin man, towering and massive, dark bronze scales, long heavy snout, blackened lamellar armour, big layered shoulder plates, torn maroon war cape, crescent-bladed halberd",
+   "idle": "He stands with the halberd planted and sweeps his torn cape back with one arm, proud.",
+   "sad": "He kneels with his forehead against the shaft of his upright halberd, his cape pooled around him.",
+   "leisure": "He paints a tiny lead soldier with a very fine brush, squinting in delighted concentration.",
+   "rest": "He sits hunched over an unrolled map, wolfing down a hunk of bread.",
+   "talk": "He draws a sweeping line in the air with one claw, halberd upright beside him, hungry-eyed.",
+   "angry": "He rips a big map in two with both hands, bellowing with rage.",
+   "surprised": "He staggers back as his armour plates burst off, grabbing his plated skirt, jaw slack.",
+   "torn": "chest plates and one shoulder plate burst off, cape shredded, plated skirt half gone",
+   "celebrate": "He thrusts the halberd to the sky with his cape tied to it as a flag, roaring.",
+   "a": "He raises one arm high with a pointing claw, commanding a thrall who stands upright before him.",
+   "b": "He points sternly down at the ground, and the thrall before him bows very low.",
+   "other": "thrall",
+   "windup": "He twists far round to the left, the halberd drawn back high in both hands, snarling.",
+   "attack": "He crouches and sweeps the halberd out low to the right at shin height, cape whirling.",
+   "carry": "Halberd upright in the right hand",
+   "swing": "left",
+   "grip": "both hands"
   }
  },
  {
@@ -5648,6 +5900,42 @@
    "attack": "He swings the scimitar flat to the right at full reach, belly and tail whirling behind, roaring merrily.",
    "carry": "Scimitar on right shoulder, left thumb in belt",
    "swing": "none",
+   "grip": "right hand"
+  }
+ },
+ {
+  "id": "single-weapon-5",
+  "concept": {
+   "idle": "rests both palms on the upright sickle-sword",
+   "sad": "gazes at a fallen turquoise feather in his palm",
+   "leisure": "breathes in a blue lotus, eyes closed",
+   "rest": "rubs an aching knee, leaning on his sword",
+   "talk": "weighs two unseen fates in open palms",
+   "angry": "levels the sickle-sword in silent judgement",
+   "surprised": "grabs at his snapped collar, beads scattering, loincloth torn",
+   "celebrate": "stamps a slow war dance, tall feathers shaking",
+   "work": "lowers his palm, bowing a pilloried thrall's head",
+   "walk": "sickle-sword over one shoulder, other hand held open",
+   "blow": "hooks the foe with the sickle-sword, reaping upward"
+  },
+  "art": {
+   "who": "Dragonkin crocodile man, towering and godlike, deep-green scales edged in gold, long snout, tall red and turquoise feathers, broad bead collar, great bronze sickle-sword",
+   "idle": "He stands tall, both palms resting on the upright sickle-sword, gazing calmly at the viewer.",
+   "sad": "He gazes down at a fallen turquoise feather in his open palm, shoulders sunken.",
+   "leisure": "He lifts a blue lotus to his snout and breathes it in, eyes closed, serene.",
+   "rest": "He sits on a low stone, leaning on his upright sickle-sword and rubbing his aching knee.",
+   "talk": "He faces right, holding out both open palms, one higher than the other, speaking gravely.",
+   "angry": "He points the sickle-sword straight ahead at arm's length, standing tall, eyes blazing.",
+   "surprised": "He reels back, grabbing at his snapped collar as the beads scatter, eyes round.",
+   "torn": "the bead collar snapped, the loincloth torn ragged up one hip, the feathers broken",
+   "celebrate": "He stamps a war dance, one knee high, sickle-sword raised, tall feathers shaking, smiling proudly.",
+   "a": "He stands before the pilloried thrall, one open palm raised high, looking down calmly.",
+   "b": "He lowers his open palm to his waist, and the pilloried thrall bows its head deeply.",
+   "other": "pilloried thrall",
+   "windup": "He turns back to the left, sickle-sword drawn low behind him, blade upright, eyes blazing.",
+   "attack": "He sweeps the sickle-sword up to the right at full reach, hooking and reaping, majestic.",
+   "carry": "Sickle-sword over the right shoulder, left palm open",
+   "swing": "left",
    "grip": "right hand"
   }
  },
@@ -6297,6 +6585,42 @@
    "carry": "Snare bundle trailing from left hand, right rubbing eye",
    "swing": "none",
    "grip": "both hands"
+  }
+ },
+ {
+  "id": "survival-6",
+  "concept": {
+   "idle": "tests his hunting blade's edge with one thumb",
+   "sad": "sits hooded, letting rope slip through his hands",
+   "leisure": "plays a reed pipe to a listening frog",
+   "rest": "chews dried meat off the tip of his blade",
+   "talk": "measures a huge beast between his spread hands",
+   "angry": "pulls his rope taut between fists, unblinking",
+   "surprised": "trips in his own rope, cloak and trousers ripped",
+   "celebrate": "ties a new fang onto his strap, grinning",
+   "work": "scrapes a stretched hide with one long stroke",
+   "walk": "blade low in one hand, other on coiled rope",
+   "blow": "bursts up from a crouch, thrusting the blade"
+  },
+  "art": {
+   "who": "Dragonkin crocodile man, big and very broad-shouldered, swamp-green scales with black bands, long snout, mossy half-cloak on one shoulder, strap of ivory fangs, broad hunting blade",
+   "idle": "He holds his hunting blade upright and tests its edge with one thumb, half-lidded and calm.",
+   "sad": "He sits with his hood up, head low, a rope slipping through his open hands.",
+   "leisure": "He squats and plays a reed pipe to a small frog, eyes softly closed.",
+   "rest": "He sits against his curled tail, chewing dried meat off the tip of his blade, relaxed.",
+   "talk": "He faces right, holding his hands wide apart to show a huge beast's size, grinning slowly.",
+   "angry": "He pulls his rope taut between both fists in front of his chest, staring coldly.",
+   "surprised": "He trips backward with his rope tangled round his legs, arms flailing, eyes snapped wide.",
+   "torn": "the half-cloak ripped to strips, one trouser leg torn open to the hip",
+   "celebrate": "He holds up a big new fang on his strap, one fist raised, grinning proudly.",
+   "a": "He reaches up with a scraper in both hands to the top of a small framed hide.",
+   "b": "He bends low, pushing the scraper in both hands to the bottom of the small framed hide.",
+   "other": "",
+   "windup": "He crouches low to the left, hunting blade drawn back upright by his shoulder, eyes burning.",
+   "attack": "He bursts up to the right, thrusting the hunting blade at full reach, cloak flying behind.",
+   "carry": "Blade low in right hand, left on rope",
+   "swing": "right",
+   "grip": "right hand"
   }
  },
  {
@@ -7920,6 +8244,42 @@
   }
  },
  {
+  "id": "thrall-intimidation-6",
+  "concept": {
+   "idle": "stands motionless, heavy chain hanging through slack fingers",
+   "sad": "rests his muzzled snout on drawn-up knees",
+   "leisure": "lets a pale moth walk along his claw",
+   "rest": "sleeps curled around his coiled chain",
+   "talk": "lays one claw across his muzzle for hush",
+   "angry": "slowly winds the chain tight round one fist",
+   "surprised": "topples backward stiffly, breeches shredded, chain flying loose",
+   "celebrate": "chimes his chain links softly like little bells",
+   "work": "leans from the shadow over a shrinking new thrall",
+   "walk": "carries his gathered chain over one forearm",
+   "blow": "lashes the heavy chain down from overhead"
+  },
+  "art": {
+   "who": "Dragonkin crocodile man, gigantic with a bull neck, ash-black scales with pale ghostly stripes, long snout locked in an iron muzzle, heavy chain",
+   "idle": "He stands perfectly still, the heavy chain hanging from his slack fingers, staring at the viewer.",
+   "sad": "He sits hugging his knees, his muzzled snout resting on them, staring at nothing.",
+   "leisure": "He holds up one claw and quietly watches a pale moth walk along it.",
+   "rest": "He sleeps curled up tightly around his coiled chain, his tail wrapped round him.",
+   "talk": "He leans to the right, one claw laid across his muzzle for silence, eyes unblinking.",
+   "angry": "He winds the heavy chain tight round one raised fist, head lowered, staring coldly.",
+   "surprised": "He topples backward stiff as a plank, the chain flying up loose, eyes round.",
+   "torn": "the breeches shredded up to the hips, the waist cloth ripped and trailing",
+   "celebrate": "He dangles short chain links from both raised hands and shakes them gently, eyes amused.",
+   "a": "He stands upright over the shrinking thrall, chain in both hands, staring down silently.",
+   "b": "He leans far down over the shrinking thrall, chain in both hands, muzzle almost touching.",
+   "other": "shrinking thrall",
+   "windup": "He leans back to the left, the heavy chain swung up behind his head in both hands.",
+   "attack": "He lashes the heavy chain down to the right at full reach, bent low, eyes cold.",
+   "carry": "Gathered chain over the left forearm",
+   "swing": "right",
+   "grip": "both hands"
+  }
+ },
+ {
   "id": "thrall-leadership-1",
   "concept": {
    "idle": "holds the tally stick level, one finger raised",
@@ -8096,6 +8456,42 @@
    "attack": "He charges to the right, whole body thrown behind his shoulder, keys clutched tight, shouting.",
    "carry": "Key ring hooked over the left shoulder",
    "swing": "right",
+   "grip": "both hands"
+  }
+ },
+ {
+  "id": "thrall-leadership-6",
+  "concept": {
+   "idle": "grips the rolled roster like a marshal's baton",
+   "sad": "fingers the loose threads of his torn-off sleeve",
+   "leisure": "drums old marches on an upturned tin cup",
+   "rest": "spoons thin soup, back still perfectly straight",
+   "talk": "reads names from the unrolled roster, jaws open",
+   "angry": "points at the ground, silent, chain trembling",
+   "surprised": "reels back, coat and breeches ripped, roster flying",
+   "celebrate": "salutes sharply, chain dragging the other hand up",
+   "work": "beats time with chained fists for hauling thrall",
+   "walk": "both chained hands hooked in his red sash",
+   "blow": "clubs down with both manacled fists locked together"
+  },
+  "art": {
+   "who": "Crocodile dragonkin man, tall and commanding, red-brown scales, long heavy snout, sleeveless olive officer's coat open over bare chest, red sash, iron collar, chained wrists",
+   "idle": "He stands tall as a general, gripping a rolled roster like a marshal's baton, chin high.",
+   "sad": "He looks down at his shoulder and fingers the loose threads of his torn-off sleeve, sorrowful.",
+   "leisure": "He drums on an upturned tin cup with two fingers, sitting upright and smiling grimly.",
+   "rest": "He sits with a perfectly straight back, spooning thin soup from a small bowl, dignified.",
+   "talk": "He reads aloud from the unrolled roster held out between his chained hands, stern and loud.",
+   "angry": "He points straight down at the ground with one rigid arm, silent, his chain pulled tight.",
+   "surprised": "He reels back on one leg, chained hands thrown up, the roster flying away, jaws open.",
+   "torn": "officer's coat ripped to rags, breeches torn open along one thigh, sash frayed",
+   "celebrate": "He salutes sharply, the chain dragging his other hand up beside his snout, proud.",
+   "a": "He raises both chained fists high, shouting the beat to a thrall leaning forward on a rope.",
+   "b": "He swings both chained fists down, shouting the beat as the thrall heaves back on the rope.",
+   "other": "thrall",
+   "windup": "He leans back to the left, both manacled fists locked together high over his shoulder.",
+   "attack": "He clubs both locked fists down to the right, throwing his whole weight behind them, roaring.",
+   "carry": "Both chained hands hooked in the red sash",
+   "swing": "none",
    "grip": "both hands"
   }
  },
@@ -8460,6 +8856,42 @@
   }
  },
  {
+  "id": "thrall-magic-6",
+  "concept": {
+   "idle": "winds the river-water ribbon round one lazy finger",
+   "sad": "counts the river stones on his wrist, head bowed",
+   "leisure": "keeps a minnow in a floating water bubble",
+   "rest": "cools sore feet in a conjured puddle, sandals off",
+   "talk": "shows a water crown collapsing in his palm",
+   "angry": "stills the water ribbon into a straight spear",
+   "surprised": "loses a sandal, robe torn, water ribbon splattering",
+   "celebrate": "spouts a tall fountain from his snout",
+   "work": "threads the water ribbon through a crystal, lighting it",
+   "walk": "hands folded behind him, water ribbon drifting alongside",
+   "blow": "flicks two fingers, slamming the water ribbon forward"
+  },
+  "art": {
+   "who": "Dragonkin crocodile man, big and still powerful, weathered grey-green mossy scales, long snout, jade robe tied at the waist, straw-coloured shoulder cloth, sealed iron collar",
+   "idle": "He winds a floating ribbon of water round one lazy finger, faintly amused.",
+   "sad": "He bows his head over his wrist, touching the river stones there one by one.",
+   "leisure": "He cups his hands under a floating water bubble and smiles at the minnow inside.",
+   "rest": "He sits with his bare feet in a small puddle, sandals beside him, sighing with relief.",
+   "talk": "He holds out a small crown of water melting in his palm, speaking wryly to the right.",
+   "angry": "He stands very still, gripping a straight upright spear of water, eyes glowing.",
+   "surprised": "He stumbles back, one sandal flying off, the water ribbon splashing apart over him.",
+   "torn": "the robe torn open up one thigh, the shoulder cloth ripped in two",
+   "celebrate": "He tips his head back and spouts a tall fountain from his snout, arms spread happily.",
+   "a": "He draws one hand back high, a water ribbon trailing from it toward a crystal on a stand.",
+   "b": "He stretches the hand forward, the water ribbon running through the glowing crystal on its stand.",
+   "other": "",
+   "windup": "He leans back to the left, two fingers raised by his head, water ribbon coiled behind him.",
+   "attack": "He flicks two fingers to the right at full reach, the water ribbon shooting forward, calm.",
+   "carry": "Hands folded behind him, water ribbon floating alongside",
+   "swing": "none",
+   "grip": "right hand"
+  }
+ },
+ {
   "id": "thrall-melee-1",
   "concept": {
    "idle": "hefts the maul onto his nape, fangs bared",
@@ -8640,6 +9072,42 @@
   }
  },
  {
+  "id": "thrall-melee-6",
+  "concept": {
+   "idle": "shoulders the giant axe, broken chains dangling",
+   "sad": "leans his forehead on the planted axe head",
+   "leisure": "tosses knucklebones and catches them on his snout",
+   "rest": "rewinds a loose fist bandage with his teeth",
+   "talk": "jabs a thumb at his chest scars",
+   "angry": "wrenches at his iron collar with both hands",
+   "surprised": "reels on one leg, loincloth ripped, axe slipping",
+   "celebrate": "whirls both broken wrist chains overhead, roaring",
+   "work": "presses a broken column overhead for the crowd",
+   "walk": "drags the giant axe behind in one hand",
+   "blow": "swings the axe full circle, chains whipping"
+  },
+  "art": {
+   "who": "Dragonkin crocodile man, gigantic and brutally muscled with a bull neck, bone-white scarred scales, long snout, iron collar, broken wrist chains, giant rusty battleaxe",
+   "idle": "He stands with the giant axe on his shoulder, broken chains dangling, glaring at the viewer.",
+   "sad": "He leans his forehead on the head of his upright axe, eyes closed, shoulders sagging.",
+   "leisure": "He balances a knucklebone on the tip of his snout, arms spread wide, delighted.",
+   "rest": "He sits cross-legged, pulling a loose bandage tight round his fist with his teeth, weary.",
+   "talk": "He jabs a thumb at the scars on his chest, boasting to the right with a grin.",
+   "angry": "He wrenches at his iron collar with both hands, back arched, roaring.",
+   "surprised": "He reels backward on one leg, the giant axe slipping from his hands, eyes wide.",
+   "torn": "the loincloth ripped to a rag, the breeches torn high up one thigh",
+   "celebrate": "He whirls both broken wrist chains above his head, chest out, roaring in triumph.",
+   "a": "He holds a short broken column at his chest in both hands, straining, before the cheering spectator.",
+   "b": "He presses the short broken column high overhead in both hands, roaring at the cheering spectator.",
+   "other": "cheering spectator",
+   "windup": "He twists far round to the left, giant axe drawn back high in both hands, snarling.",
+   "attack": "He swings the giant axe to the right at full reach, chains whipping behind, roaring.",
+   "carry": "Giant axe dragged behind in the right hand",
+   "swing": "left",
+   "grip": "both hands"
+  }
+ },
+ {
   "id": "thrall-mining-1",
   "concept": {
    "idle": "stands listening, pick upright, one palm raised",
@@ -8815,6 +9283,42 @@
    "windup": "He sways back to the left, the shovel drawn back upright in both hands, eyes half shut.",
    "attack": "He topples forward to the right, thrusting the shovel handle first with both hands, yawning hugely.",
    "carry": "Shovel across his nape, both wrists draped over",
+   "swing": "none",
+   "grip": "both hands"
+  }
+ },
+ {
+  "id": "thrall-mining-6",
+  "concept": {
+   "idle": "leans on the upright maul, touching his burnt cheek",
+   "sad": "sits on his iron ball, back bent",
+   "leisure": "polishes a small fossil shell with his scarf",
+   "rest": "sleeps on bare rock, iron ball for pillow",
+   "talk": "tugs the scarf down, mutters a few words",
+   "angry": "crushes a stone to powder in one fist",
+   "surprised": "jerked flat by the ankle chain, trousers torn",
+   "celebrate": "hoists the iron ball overhead on one palm",
+   "work": "swings the maul down onto a small boulder",
+   "walk": "maul on left shoulder, iron ball under right arm",
+   "blow": "a wide flat swing with the maul"
+  },
+  "art": {
+   "who": "Crocodile dragonkin man, brutally strong, rough stone-grey scales, long heavy snout, burnt left cheek, bare chest, ripped rust-red scarf, torn canvas trousers, ankle chained to iron ball",
+   "idle": "He leans on his upright maul and touches the old burn on his cheek, brooding.",
+   "sad": "He sits slumped on his iron ball, back bent and hands hanging between his knees.",
+   "leisure": "He polishes a small fossil shell with the end of his scarf, tenderly absorbed.",
+   "rest": "He sleeps curled up on the bare ground with his head on his iron ball.",
+   "talk": "He tugs his scarf down from his mouth with one finger and mutters a few words, wary.",
+   "angry": "He crushes a stone to powder in his raised fist, dust pouring down, eyes burning.",
+   "surprised": "He falls flat forward, one leg yanked up behind him by the ankle chain, eyes wide.",
+   "torn": "canvas trousers torn wide open up both thighs, scarf and forearm bands in shreds",
+   "celebrate": "He hoists his iron ball overhead on one palm, chain dangling, with a bitter half-smile.",
+   "a": "He swings the heavy maul up high over his head above a small boulder, grimly.",
+   "b": "He slams the heavy maul down onto the small boulder, bent deep over it, grimly.",
+   "other": "",
+   "windup": "He twists far back to the left, the heavy maul drawn up behind his shoulder in both hands.",
+   "attack": "He swings the heavy maul to the right in a wide flat arc, both arms stretched, teeth bared.",
+   "carry": "Maul on the left shoulder, iron ball under the right arm",
    "swing": "none",
    "grip": "both hands"
   }
@@ -10080,6 +10584,42 @@
   }
  },
  {
+  "id": "thrall-survival-6",
+  "concept": {
+   "idle": "picks his own cuff's lock with the knife",
+   "sad": "reed hat pulled low, hugging his striped tail",
+   "leisure": "spits melon seeds for distance",
+   "rest": "lies back crunching crayfish, muddy feet propped up",
+   "talk": "winks and spins a tall tale",
+   "angry": "stabs his knife into the dirt, growling",
+   "surprised": "dangles upside down in a snare, vest shredded",
+   "celebrate": "slaps his belly like a drum, hopping",
+   "work": "bends a branch snare down and pegs it",
+   "walk": "hands laced behind head, broken chain dangling",
+   "blow": "cracks the broken chain round like a whip"
+  },
+  "art": {
+   "who": "Crocodile dragonkin man, thick and powerful, bright moss-green scales with yellow stripes, long heavy snout, open brick-red vest, cut-off indigo trousers, reed hat, broken wrist chain",
+   "idle": "He picks the lock of his own wrist cuff with his small knife, grinning at the viewer.",
+   "sad": "He sits hugging his own striped tail, reed hat pulled low over his eyes, sulking.",
+   "leisure": "He spits a melon seed high into the air and watches it fly, one eye shut, delighted.",
+   "rest": "He lies back curled against his own tail, feet propped up, munching a crayfish happily.",
+   "talk": "He leans in to the right, elbow up on an imaginary fence, winking and spinning a tall tale.",
+   "angry": "He crouches and stabs his knife into the dirt, growling a low warning.",
+   "surprised": "He dangles upside down from a rope snare round one ankle, arms flailing, eyes round.",
+   "torn": "vest shredded to ribbons, cut-off trousers ripped open at one hip and thigh",
+   "celebrate": "He hops on one foot and slaps his belly like a drum, laughing out loud.",
+   "a": "He bends one end of a springy branch snare high up with both hands, tongue out, scheming.",
+   "b": "He pegs the springy branch snare down low to the ground with both hands, grinning.",
+   "other": "",
+   "windup": "He coils back to the left, his cuffed right arm high, the broken chain swinging behind him.",
+   "attack": "He lunges to the right and cracks the broken chain on his wrist like a whip, grinning.",
+   "carry": "Hands laced behind the head, broken chain dangling",
+   "swing": "none",
+   "grip": "right hand"
+  }
+ },
+ {
   "id": "thrall-tailoring-1",
   "concept": {
    "idle": "knits a tiny mitten under his huge jaw",
@@ -10692,6 +11232,42 @@
   }
  },
  {
+  "id": "two-handed-heavy-5",
+  "concept": {
+   "idle": "thumbs a fresh chip in the greatsword's edge",
+   "sad": "sits, greatsword across knees, coat collar turned up",
+   "leisure": "presses a wildflower inside a small book",
+   "rest": "sleeps standing, chin on the greatsword's pommel",
+   "talk": "names his price with two raised fingers",
+   "angry": "slowly unwinds the red cloth from his forearm",
+   "surprised": "skids backward, coat shredded, clutching ripped trousers",
+   "celebrate": "downs one tiny glass, little claw raised",
+   "work": "thumps greatsword into block beside a flinching thrall",
+   "walk": "greatsword flat on right shoulder, left hand pocketed",
+   "blow": "heaves greatsword overhead, cleaves down to the stones"
+  },
+  "art": {
+   "who": "Crocodile dragonkin man, towering and massively muscled, near-black scales, long heavy snout, open black leather coat, spiked left shoulder guard, huge square-tipped greatsword",
+   "idle": "He holds the greatsword upright before him and coldly thumbs a fresh chip in its edge.",
+   "sad": "He sits hunched with the greatsword across his knees and his coat collar turned up, gloomy.",
+   "leisure": "He gently presses a wildflower between the pages of a small book, quietly absorbed.",
+   "rest": "He sleeps standing up, slumped over his upright greatsword with his chin on the pommel.",
+   "talk": "He holds up two fingers to name his price, the greatsword planted beside him, unmoved.",
+   "angry": "He slowly unwinds the red cloth from his raised forearm, glaring with cold fury.",
+   "surprised": "He skids backward off balance, clutching his ripped trousers at the hip, eyes wide with shock.",
+   "torn": "the long leather coat in shreds, the trousers ripped open along both thighs",
+   "celebrate": "He tips back his head and downs one tiny glass, his little claw raised, drily pleased.",
+   "a": "He heaves the greatsword high overhead above a low wooden block, a thrall cowering beside it.",
+   "b": "He thumps the greatsword down into the low wooden block, the thrall beside it jumping in fright.",
+   "other": "thrall",
+   "windup": "He leans far back to the left, heaving the greatsword high behind his head with both hands.",
+   "attack": "He lunges to the right and cleaves the greatsword down onto the stones, jaws wide open.",
+   "carry": "Greatsword flat on the right shoulder, left hand pocketed",
+   "swing": "none",
+   "grip": "both hands"
+  }
+ },
+ {
   "id": "unarmed-1",
   "concept": {
    "idle": "stands with rope-wrapped fist pressed into palm",
@@ -10832,6 +11408,42 @@
    "attack": "He flies through the air to the right, orange knee pad first, fists flung back, teeth clenched.",
    "carry": "Both wrapped fists raised, jabbing ahead",
    "swing": "none",
+   "grip": "both hands"
+  }
+ },
+ {
+  "id": "unarmed-5",
+  "concept": {
+   "idle": "stands hunched like a beast, claws flexing",
+   "sad": "gnaws listlessly on his own tail tip",
+   "leisure": "lets a tiny plover pick his teeth",
+   "rest": "sleeps belly-down, jaws open, pelt over his eyes",
+   "talk": "thumps out each word on his painted chest",
+   "angry": "bites a boulder and shakes it",
+   "surprised": "tumbles backward, pelt shredded, clutching his torn loincloth",
+   "celebrate": "death-rolls across the ground, belly flashing",
+   "work": "snaps jaws shut before a pilloried thrall's nose",
+   "walk": "both clawed hands hang low, brushing the grass",
+   "blow": "pounces, raking both claws down through the foe"
+  },
+  "art": {
+   "who": "Dragonkin crocodile man, hulking and hunched like a beast, bull neck as thick as his head, rust-brown scales, long heavy snout with blue war paint, black pelt, massive ridged tail",
+   "idle": "He stands hunched on both feet, arms hanging low, claws flexing, head thrust forward, glaring hungrily.",
+   "sad": "He sits hunched with his tail in his lap, gnawing listlessly on its tip.",
+   "leisure": "He squats with his jaws wide open, blissfully still, while a tiny bird picks his teeth.",
+   "rest": "He sleeps curled up on his belly, jaws open, the pelt pulled over his eyes.",
+   "talk": "He leans forward to the right, thumping his painted chest with one fist, growling eagerly.",
+   "angry": "He bites into a boulder and shakes it furiously from side to side, claws spread.",
+   "surprised": "He tumbles backward with his tail in the air, clutching his torn loincloth, wide-eyed.",
+   "torn": "the beast pelt in shreds, the loincloth ripped short at one side",
+   "celebrate": "He rolls on his back, belly up, arms and legs kicking, roaring with savage joy.",
+   "a": "He rears back before the pilloried thrall, jaws gaping wide, claws spread, eyes burning.",
+   "b": "He lunges forward, jaws snapped shut right before the pilloried thrall's nose, claws spread.",
+   "other": "pilloried thrall",
+   "windup": "He coils back low to the left, both claws raised high behind his head, snarling.",
+   "attack": "He pounces far to the right, raking both claws down in front of him, jaws wide.",
+   "carry": "Both clawed hands hanging low, empty",
+   "swing": "both",
    "grip": "both hands"
   }
  },
@@ -10977,6 +11589,42 @@
    "carry": "Hammer over right shoulder, left hand dragging shield",
    "swing": "none",
    "grip": "right hand"
+  }
+ },
+ {
+  "id": "weapon-and-shield-5",
+  "concept": {
+   "idle": "holds tower shield aside, sheltering the space there",
+   "sad": "hugs the tower shield, brow against cold iron",
+   "leisure": "warms a hen's egg between both gauntlets",
+   "rest": "sleeps under the tower shield like a blanket",
+   "talk": "offers one open hand, other on his breastplate",
+   "angry": "beats the mace on his shield rim, growling",
+   "surprised": "armour torn away, arms still spread to protect",
+   "celebrate": "lifts his tower shield like a trophy",
+   "work": "nudges an escaping thrall back with his shield",
+   "walk": "shield on left arm, mace on right shoulder",
+   "blow": "rams forward, whole body behind the tower shield"
+  },
+  "art": {
+   "who": "Crocodile dragonkin man, massive as a wall, steel-grey scales, long heavy snout, full riveted plate armour, midnight-blue sash and half-cape, man-high tower shield, spiked mace",
+   "idle": "He holds his tower shield out to one side like an open door, watchful and calm.",
+   "sad": "He hugs his upright tower shield with both arms, his brow resting against the iron.",
+   "leisure": "He cradles a hen's egg between both gauntlets and bends over it with a tender smile.",
+   "rest": "He sleeps curled on his side with the tower shield pulled over him like a blanket.",
+   "talk": "He offers one open hand, the other laid on his breastplate, giving his solemn word.",
+   "angry": "He beats his mace against the rim of his tower shield, leaning forward and growling.",
+   "surprised": "He rocks back on his heels with both arms spread wide to protect someone, eyes wide.",
+   "torn": "breastplate and one shoulder plate torn off, half-cape and sash in ribbons",
+   "celebrate": "He drums both fists on his breastplate and lifts his tower shield high like a trophy, beaming.",
+   "a": "He holds the tower shield close against his chest as a thrall tries to sneak past him.",
+   "b": "He pushes the tower shield out at arm's length, and the thrall tumbles backward.",
+   "other": "thrall",
+   "windup": "He leans back to the left behind his tower shield, the mace raised high behind his head.",
+   "attack": "He rams the tower shield forward to the right with his whole body behind it, roaring.",
+   "carry": "Tower shield on the left arm, mace on the right shoulder",
+   "swing": "none",
+   "grip": "one weapon in each hand"
   }
  }
 ]

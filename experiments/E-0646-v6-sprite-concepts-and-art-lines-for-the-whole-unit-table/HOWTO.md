@@ -22,6 +22,8 @@ It needs its row, its splash line and its drawn splash first ([unit-art.md](../.
    - Lines (brief: `art.md`): one sentence of 8 to 16 words a picture. Both briefs now carry the work rules below, so `work.py` is not needed.
 2. `python3 -B table.py merge`, then `python3 -B final.py` (should list nothing real) and read a few at random (`sample.py`).
 
+3. On the paid API: `SET=pose10 python3 -B check/ready.py race-gender/id ..`, `SHEETS=/mnt/work/airaider-splash/pages/pose10 LANES=6 python3 -B check/api.py race-gender--id ..`, then `check/newsheets.py look` and `points` (height and points into `fx/points.json`).
+
 ## C. The rules a line must keep
 
 - **Lean.** What they do, with what, the mood. A part of the body only when the idea is about it; no clothes, no looks, no camera. The painter has the splash.
