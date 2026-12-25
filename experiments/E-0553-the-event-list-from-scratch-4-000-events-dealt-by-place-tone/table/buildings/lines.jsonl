@@ -59,6 +59,6 @@
 {"id": "e5140", "general": "Our overseer makes a bad mistake up at the {guard post}, and we lose a lot of steel."}
 {"id": "e5228", "general": "The yeast in our {brewhouse} works better than ever today, and we can brew more."}
 {"id": "e5235", "needs": "our {thrall exercise yard} has a trainer: {A}; we have at least one thrall", "general": "Our trainer is so good at the {thrall exercise yard} that somebody wants to join us.", "effect": "a recruit"}
-{"id": "e5321", "general": "The Tall Bookcases in our {reading room} are well used, and some of our books do not survive it."}
+{"id": "e5321", "needs": "our {reading room} has its Tall Bookcases switched on", "general": "The Tall Bookcases in our {reading room} are well used, and some of our books do not survive it."}
 {"id": "e5332", "general": "The animals in the Iron Enclosures of our {beast pens} do not care what a cage costs, and some are ruined."}
 {"id": "n0038", "needs": "we have at least one thrall"}
