@@ -149,7 +149,7 @@ ROG = ["a small wooden beer barrel wearing a thief's black eye mask", "a foaming
 open('prompts/r-rog.txt', 'w').write(icons4(ROG))
 # the Elf without a ring (the designer), and the three drawings that came out cut off
 RE = [('Peoples, bodies, marks', 'Elf'), ('Injuries', 'Leg'), ('Quest and elite mods', 'Herculean'), ('Company numbers', 'Control')]
-open('prompts/r-elf.txt', 'w').write(icons4([table.T[g][n] for g, n in RE]))
+if not os.path.exists('raw/pics/r-elf.png'): open('prompts/r-elf.txt', 'w').write(icons4([table.T[g][n] for g, n in RE]))
 # Soldier without the drum (the designer: "soldier is bad with drums, it looks like a marching band"): four ideas
 SOL = ["an open steel helmet with a wide round brim and a leather chin strap", "a grown soldier's head and shoulders in a steel helmet and a red tunic, a spear upright beside him", "a tall red shield with a steel rim, a spear standing behind it", "a steel breastplate worn over a red tunic with short sleeves"]
 open('prompts/r-sol.txt', 'w').write(icons4(SOL))
@@ -167,4 +167,26 @@ QST = [('Quest buildings A', "a wooden notice board plastered all over with over
 open('prompts/r-qst.txt', 'w').write(icons4([w for _, w in QST]))
 # round 13: eight that the check found at fault (three faces that looked too young, cut-off shapes, a stray mark, a tub for a cup)
 FIX = [('Paper and events', 'Someone joins'), ('Buttons', 'Everyone'), ('What a unit is or does', 'Wanted by a side quest'), ('Peoples, bodies, marks', 'Tough'), ('What a unit is or does', 'On a quest'), ('Upgrades of their own', 'Own comforts'), ('Injuries', 'Leg'), ('Attack changes', 'Keen')]
-for i in range(2): open(f'prompts/r-fix{i}.txt', 'w').write(icons4([table.T[g][n] for g, n in FIX[i * 4:i * 4 + 4]]))
+for i in range(2):
+  if not os.path.exists(f'raw/pics/r-fix{i}.png'): open(f'prompts/r-fix{i}.txt', 'w').write(icons4([table.T[g][n] for g, n in FIX[i * 4:i * 4 + 4]]))
+# round 14 (2026-12-26): the designer's notes on all of them; and every building as a plain icon, the family's sign drawn empty, code puts them together (signs.py)
+def named(L): return [table.T[g][n] for g, n in L]
+G_, S_, P_ = 'Goods', 'Skills and attributes', 'Peoples, bodies, marks'
+NEW = [(G_, 'Mana'), (S_, 'Crafting'), (P_, 'Elf'), ('Company numbers', 'AI credit'), (G_, 'Glassware'), (S_, 'Artistry'), (P_, 'Northerner'), ('Injuries', 'Face'), (G_, 'Elixir'), (S_, 'Strength'), ('Backgrounds', 'Artist'), (S_, 'Constitution'),
+ (G_, 'Liqueur'), (S_, 'Intelligence'), ('What a unit is or does', 'On a quest'), ('Prizes and items', 'Trade attributes'), (G_, 'Spirit essence')]
+ALT = [('Mana', 'a round ball of swirling bright blue light with white stars in it'), ('Strength', 'the huge bare arm of a burly bearded man, seen from the front, flexed, his thick shoulder and heavy biceps filling the picture, the fist up'), ('Elf', "a grown elf man's head, seen from the side: one pointed ear, a sharp nose and chin, short brown hair, a green pointed cap with a feather")]
+L14 = named(NEW) + [w for _, w in ALT]
+NT = [('Goods tiles', x) for x in ('Mage Tower: Mana', 'Alchemy Lab: Elixir', 'Brewery: Liqueur', 'Shrine: Spirit essence')]
+BLD = list(table.T['Buildings']); BL = [table.T['Buildings'][n] for n in BLD] + ['a black iron furnace with a glowing mouth', 'a wooden chest with an iron lock', 'a tall stone tower with a pointed blue roof']  # 53, and three spares to fill the last sheet
+SIGN = [('pre', 'a violet cloth banner with a golden fringe, its bottom edge cut into two points, hanging from a golden rod'), ('gat', 'a round slice of a tree trunk with rough dark bark all round its edge, its cut face painted leaf green, hanging by two ropes from a wooden bar'), ('wrk', 'a broad pale wooden board with a rounded bottom, hanging by two short chains from a black iron bar'), ('mor', 'a wide oval board painted warm yellow with a red rim, hanging by two short chains from a black iron bar'),
+ ('cap', 'a square plate of dark grey iron with a big rivet in each corner, hanging by two heavy chains from a black iron bar'), ('qst', "a wooden board shaped like a knight's shield, painted deep blue with a pale rim, hanging by two short chains from a black iron bar"), ('alt1', 'a square sheet of cream parchment with curling corners, hanging by two strings from a wooden bar'), ('alt2', 'a round board painted dark red with a golden rim, hanging by two short chains from a black iron bar')]
+def empty(L): t = icons4(L); a = 'Each icon is one bold object'; return t.replace('Four icons for', 'Four empty hanging signs for').replace('every icon the same size', 'every sign the same size').replace(t[t.index(a):t.index('No lettering')], 'Every sign is blank: its face is one plain flat surface with nothing on it, and as large as it can be; the bar and chains above it are short. ')
+def once(i, w):
+    if not os.path.exists(f'raw/pics/{i}.png'): open(f'prompts/{i}.txt', 'w').write(w)
+for i in range(5): once(f'n-{i}', icons4(L14[i::5]))
+once('n-t', tiles4(named(NT)))
+for i in range(14): once(f'b-{i:02}', icons4(BL[i::14]))
+for i in range(2): once(f'sg-{i}', empty([w for _, w in SIGN[i * 4:i * 4 + 4]]))
+# round 15: Strength again (the first new arm was only fairly muscular and badly cut off): four ideas
+STR = ["the bare arm of a huge muscular man, flexed at a right angle, seen from the side: an enormous round biceps, a bulging triceps, a hairy forearm as thick as a leg, a big closed fist, and a full round shoulder where the arm ends", "a huge bearded bare-chested man flexing both arms, from the waist up, his arms enormous and hairy", "an enormous hairy forearm and closed fist standing upright on its elbow", "two enormous hairy arms, hands gripped together, in an arm wrestling match"]
+once('r-str', icons4(STR))

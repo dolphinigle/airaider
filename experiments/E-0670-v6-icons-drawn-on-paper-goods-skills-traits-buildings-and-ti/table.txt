@@ -31,7 +31,7 @@ Bandages | a roll of white bandage, its end hanging loose
 Gruel | a plain wooden bowl of grey porridge, a wooden spoon in it
 Juice | a glass jug of orange juice
 Honey | a clay honey pot, golden honey running down its side
-Mana | a big glowing drop of bright blue
+Mana | a tall bright blue magic flame with a white four-pointed star in its heart, small sparks round it
 Parchment | three blank sheets of cream parchment, their corners curling
 Games | a pair of white dice
 Meat | a raw red ham on the bone
@@ -63,7 +63,7 @@ Rugs | a red striped rug, half unrolled
 Art | an ink drawing of a mountain on a curling sheet of paper
 Pottery | a round red clay jug with two handles
 Cushions | a plump square blue cushion with a tassel at each corner
-Glassware | a tall green glass bottle and a clear goblet
+Glassware | an empty clear glass jug and two empty clear drinking tumblers, all pale blue glass
 Buckles | a square brass buckle on a leather belt
 Cloak | a long green cloak with a hood
 Gloves | a pair of brown leather gloves with woolly cuffs
@@ -103,7 +103,7 @@ Machinery | two interlocking brass gears
 Fine armaments | a steel longsword with a golden hilt on a blue cloth
 Fragrance | a cut-glass bottle of pink perfume with a round squeeze bulb
 Growth serum | a tall glass vial of green liquid, a leafy shoot bursting out of its top
-Elixir | a round golden-stoppered flask of glowing magenta
+Elixir | a tall six-sided golden bottle with small golden wings on its sides, white light shining from its open top
 Lotions | a round white porcelain jar of thick cream, its lid beside it
 Medicines | an open wooden box with a small bottle, a bandage and white pills in it
 Tea | a blue teapot with a steaming cup
@@ -112,8 +112,8 @@ Feast | a whole roast chicken on a silver dish, grapes round it
 Roast | a browned leg of lamb on a spit
 Sweets | a fruit tart with cream and a cherry on top
 Mulled wine | a steaming glass mug of red wine with an orange slice in it
-Liqueur | a slim bottle of bright green liqueur with a tiny glass
-Spirit essence | a glass jar with a small white-gold light floating in it
+Liqueur | a square cut-glass decanter of amber liquor with a round glass stopper
+Spirit essence | a glass jar with a small glowing white dove in it, wings spread, soft pink light filling the jar
 Lightning essence | a glass jar with a yellow lightning bolt in it
 Frost essence | a glass jar with a white-blue ice crystal in it
 Fire essence | a glass jar with an orange flame in it
@@ -141,10 +141,10 @@ Pasture | a cow's head with a bell round its neck
 Hunter's Lodge | a deer's antlers
 Work Yard | an axe stuck in a tree stump
 Mine | two crossed pickaxes
-Workshop | a big hand saw
+Workshop | a heavy wooden workbench with an iron vice
 Tailor | a pair of open scissors
 Smithy | a black anvil
-Alchemy Lab | a round glass flask bubbling green
+Alchemy Lab | a round copper still with a long bent spout
 Apothecary | a stone mortar and pestle
 Kitchen | a black cooking pot
 Brewery | a big wooden barrel lying on its side
@@ -154,7 +154,7 @@ Scriptorium | a long white feather quill
 Atelier | a painter's palette with blobs of paint
 Mess Hall | a crossed fork and knife
 Tavern | a foaming wooden mug
-Bathhouse | a wooden bathtub with foam
+Bathhouse | a round wooden tub of steaming water with a long-handled brush in it
 Laundry | a white shirt hanging from two pegs
 Infirmary | a big green cross
 Common Room | a stone fireplace with a warm fire
@@ -187,10 +187,10 @@ Nature | a green seedling with two round leaves in a little mound of soil
 Athletics | a man in a short tunic running at full speed, seen from the side
 Mining | a miner's pickaxe
 Cooking | a frying pan with a fried egg
-Crafting | a carpenter's plane curling a shaving off a plank
+Crafting | a big carpenter's hand saw
 Tailoring | a spool of red thread with a needle through it
 Survival | a small green tent
-Artistry | a paintbrush drawing a stroke of red paint
+Artistry | a painter's wooden easel with a colourful half-painted picture on it
 Negotiation | two hands in a firm handshake
 Leadership | a red banner with a golden star waving on a pole
 Intimidation | a horned black iron helmet with two glowing red eyes
@@ -200,19 +200,19 @@ Roguery | a small wooden beer barrel wearing a thief's black eye mask
 Animal Handling | a brown horse's head with a bridle
 Doctor | a brown leather doctor's bag
 Alchemy | a round glass flask of bubbling green liquid
-Strength | a bare muscular arm and shoulder, flexed, a leather band round the wrist
+Strength | the bare arm of a huge muscular man, flexed at a right angle, seen from the side: an enormous round biceps, a bulging triceps, a hairy forearm as thick as a leg, a big closed fist, and a full round shoulder where the arm ends
 Dexterity | a hand spinning a small dagger on one fingertip
-Intelligence | a glowing yellow light shining out of an open book
+Intelligence | a tall stack of thick books, red, green and blue
 Charisma | a golden theatre mask, smiling
-Constitution | a red heart in front of a round steel shield
+Constitution | one massive broad mountain of bare grey-brown rock
 == Peoples, bodies, marks
-Northerner | a green pine tree heavy with snow
+Northerner | three steep snow-white mountain peaks with small dark green pines at their feet
 Westerner | a grey stone castle with blue pointed roofs
 Easterner | a red pagoda with curved roofs
 Southerner | a green palm tree on a patch of yellow sand
 Wolfkin | a grey wolf's head, seen from the side
 Catkin | an orange cat's head, seen from the front
-Elf | a pointed ear
+Elf | a grown elf's head, seen from the front: pointed ears, sharp cheekbones, long blond hair, a green cap with a feather
 Dragonkin | a red dragon's head with two horns, seen from the side
 Orc | a green orc's head with two big tusks and a black topknot
 Man | the blue male sign, a ring with an arrow pointing up and to the right
@@ -242,7 +242,7 @@ Sharp-eyed | a wide open eye with a bright blue iris
 Avatar | a golden sun crown floating in rays of light
 == Backgrounds
 Apprentice | a broom and a bucket
-Artist | a wooden easel with a small painting on it
+Artist | a red beret with a paintbrush tucked into its band
 Assassin | a black hood with two narrow eyes in its shadow
 Attendant | a silver tray with a round silver cover on it
 Bandit | a brown hat above a red neckerchief tied as a mask
@@ -310,7 +310,7 @@ Faith | two hands pressed together in prayer
 Arm | a bandaged hand and forearm, white cloth wrapped from the knuckles to the elbow, a spot of red on it, the bandage ending in a neat straight edge at the elbow
 Leg | a foot and shin in a thick white bandage shaped like a tall boot, the toes showing, a spot of red on it
 Head | a grown man's head with a clean white bandage wound round his brow and hair
-Face | a grown man's calm face with two crossed white plasters on his cheek
+Face | a grown man's face with a white bandage strip across his nose and a black patch over one eye
 Chest | a white rib cage with one rib cracked in red
 == Damage types
 Physical | a black iron mace with a spiked head
@@ -448,7 +448,7 @@ Random skill training | a green book with a white die on it
 Add a craft skill | a brown book with a small hammer on its cover
 Add a fighting skill | a red book with a small sword on its cover
 Risky new skill | a black book with a crack across its cover, violet light coming out
-Trade attributes | two arrows chasing each other round a flexed arm
+Trade attributes | two green arrows chasing each other in a circle round the thick flexed arm of a burly man
 New attack | an open book with a sword rising out of its pages
 Remove a skill | a page torn in half
 Recruit | a grown figure wrapped in a long brown cloak, the hood hiding the face
@@ -486,7 +486,7 @@ Kills | a skull with a sword through it
 Injuries | two crossed white plasters with a spot of red
 Gold lost | a torn purse, gold coins falling out of the hole
 Spoilage | a mouldy green loaf of bread
-AI credit | a quill writing by itself, golden sparkles round it
+AI credit | two bright blue cut gems, one big and one small, with white sparkles
 Creation points | a small jointed wooden figure, as artists use
 Effectiveness | a round brass gauge with its needle far to the right
 Special bonus | a blue prize rosette with two ribbon tails
@@ -600,7 +600,7 @@ Thrall | a brown shield with an iron collar on it
 Captive | a grey shield with iron bars on it
 Not hired yet | a grey shield, empty, with a dashed edge
 Trained captive | a grey shield with iron bars and a golden star on it
-On a quest | a winding road leading to blue mountains
+On a quest | a wooden signpost with one arrow beside a dusty road
 On loan | a sword wrapped in a paper label with string
 In the squad | four hands laid on one another
 Idle | a yellow crescent moon wearing a blue nightcap
@@ -821,7 +821,7 @@ Alchemy Lab: Bombs | a table with round black bombs and a bowl of black powder
 Alchemy Lab: Dye | three big vats of red, blue and yellow dye
 Alchemy Lab: Acid | a thick glass jar of bubbling yellow-green acid in an iron stand, burn holes in the table
 Alchemy Lab: Growth serum | a row of green vials with leafy plants growing wildly out of them
-Alchemy Lab: Elixir | a golden still with a round flask of glowing magenta under it
+Alchemy Lab: Elixir | a workbench with a golden still and three tall golden bottles
 Apothecary: Lotions | a marble table with white jars of cream and a honey pot
 Apothecary: Bandages | a pot of boiling water with long white bandages drying on a line
 Apothecary: Salve | a mortar of green paste with small round tins
@@ -849,14 +849,14 @@ Brewery: Beer | a big copper brewing kettle with white foam
 Brewery: Wine | a wooden tub of purple grapes beside a dark barrel
 Brewery: Moonshine | a copper still with a coiled pipe dripping into a jug, a coal fire below
 Brewery: Mulled wine | a red steaming pot of wine with orange slices in it
-Brewery: Liqueur | a glass cask of bright green liqueur with small bottles
+Brewery: Liqueur | a table with cut-glass decanters of amber liquor beside a small dark barrel
 Shrine: Honey | three straw beehives among white flowers
 Shrine: Charms | a carving table with wooden charms on red cords
 Shrine: Incense | a big brass incense burner, blue smoke curling up
 Shrine: Candles | rows of cream candles hanging from a dipping rack over a tub of wax
 Shrine: Holy water | a white marble basin of shining pale blue water
-Shrine: Spirit essence | an altar with a white-gold light floating over it, glass jars beside it
-Mage Tower: Mana | a stone basin of glowing bright blue
+Shrine: Spirit essence | a white altar with a glowing white dove floating over it, glass jars beside it
+Mage Tower: Mana | a stone basin with tall bright blue magic flames in it, white sparks rising
 Mage Tower: Runestones | a chisel on a round stone with a glowing blue rune
 Mage Tower: Magic scrolls | a desk with an open scroll, a blue magic circle glowing on it
 Mage Tower: Lightning essence | two brass rods with yellow lightning between them, a jar below

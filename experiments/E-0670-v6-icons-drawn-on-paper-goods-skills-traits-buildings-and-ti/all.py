@@ -36,7 +36,8 @@ if __name__ == '__main__':
     out = sys.argv[1]; [os.makedirs(x, exist_ok=True) for x in (out + '/g', 'raw/cut', 'raw/contact')]
     import rest, prompts as p; from table import T
     W = rest.W; NAMES = json.load(open('names.json')) if os.path.exists('names.json') else {}
-    PICK = [('Roguery', p.ROG, 'r-rog'), ('Soldier', p.SOL, 'r-sol'), ('Discipline', p.DIS, 'r-dis'), ('Control', p.CTL, 'r-ctl'), ('Captive buildings, the tab', p.CAG, 'r-cag'), ('Quest buildings, the tab', [w for _, w in p.QST[:2]], 'r-qst')]
+    PICK = [(n, [T[g][n], w], [W[g, n], f'n-{(17 + i) % 5}-{(17 + i) // 5}']) for i, (g, (n, w)) in enumerate(zip(('Goods', 'Skills and attributes', 'Peoples, bodies, marks'), p.ALT))]
+    PICK = [x for x in PICK if x[0] != 'Strength']; PICK += [(t, w, [f'{k}-{c}' for c in range(len(w))]) for t, w, k in [('Strength', p.STR, 'r-str'), ('Roguery', p.ROG, 'r-rog'), ('Soldier', p.SOL, 'r-sol'), ('Discipline', p.DIS, 'r-dis'), ('Control', p.CTL, 'r-ctl'), ('Captive buildings, the tab', p.CAG, 'r-cag'), ('Quest buildings, the tab', [w for _, w in p.QST[:2]], 'r-qst')]]
     also = {}
     for g in T:
         for n, w in T[g].items():
@@ -46,11 +47,12 @@ if __name__ == '__main__':
         sub = [(f'Buildings: {FN[f]}', N) for f, N in rest.FAMS.items()] if g == 'Buildings' else [(g, list(T[g]))]
         for t, N in sub:
             L = [[n, T[g][n], W[g, n], ', '.join(also.get((g, n), []))] for n in N if (g, n) in W]; G.append([t, L, 1 if g in ('Abilities', 'Second recipe tiles') else 0])
-    ks = sorted({i[2].rsplit('-', 1)[0] for _, L, _ in G for i in L} | {x[2] for x in PICK})
+    i = next(k for k, x in enumerate(G) if not x[0].startswith('Buildings')); G[i:i] = [['Buildings without a sign', [[n, T['Buildings'][n], rest.PLAIN[n], ''] for n in p.BLD], 0], ['The empty signs', [[{'pre': 'Prestige', 'gat': 'Gatherers', 'wrk': 'Workshops', 'mor': 'Morale', 'cap': 'Captives', 'qst': 'Quest and other', 'alt1': 'Spare 1', 'alt2': 'Spare 2'}[f], w, f'sign-{f}', ''] for f, w in p.SIGN], 0]]
+    ks = sorted({i[2].rsplit('-', 1)[0] for _, L, _ in G for i in L if i[2][:3] != 'on-' and i[2][:5] != 'sign-'} | {k.rsplit('-', 1)[0] for _, _, K in PICK for k in K})
     with ProcessPoolExecutor(3) as ex:
         for r in ex.map(cut, ks, chunksize=4):
             if r: print(r)
-        J = [(f'{out}/g/{i:02}{r}.webp', [x[2] for x in L], z, r) for i, (_, L, _) in enumerate(G) for r, z in (('', 256), ('r', 112))] + [(f'{out}/g/pick{r}.webp', [f'{k}-{c}' for _, w, k in PICK for c in range(len(w))], z, r) for r, z in (('', 256), ('r', 112))]
+        J = [(f'{out}/g/{i:02}{r}.webp', [x[2] for x in L], z, r) for i, (_, L, _) in enumerate(G) for r, z in (('', 256), ('r', 112))] + [(f'{out}/g/pick{r}.webp', [k for _, _, K in PICK for k in K], z, r) for r, z in (('', 256), ('r', 112))]
         list(ex.map(pack, J))
         if '-c' in sys.argv:
             new = [(x[2], x[0]) for _, L, _ in G for x in L if x[2][:2] == 'z-']; list(ex.map(contact, [(j // 16, new[j:j + 16]) for j in range(0, len(new), 16)])); print('contact sheets', -(-len(new) // 16), 'icons', len(new))

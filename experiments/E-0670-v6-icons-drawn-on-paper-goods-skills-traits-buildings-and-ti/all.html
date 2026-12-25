@@ -40,7 +40,7 @@ $('#pick').innerHTML=PI.map(([t,L],p)=>`<div class="s"><h2>${t}</h2><div class="
 $('#sz').innerHTML=[112,64,40,28].map(s=>`<button data-s="${s}" aria-pressed="${s==z}">${s} px</button>`).join('');$('#gr').innerHTML=['Paper','Dark panel'].map((t,i)=>`<button data-d="${i}" aria-pressed="${i==dark}">${t}</button>`).join('')};
 $('#to').innerHTML='<option value="">Go to a group</option>'+G.map(([t,L],i)=>`<option value="${i}">${t} (${L.length})</option>`).join('');
 $('#to').onchange=e=>{const g=$('#g'+e.target.value);if(g){location.hash='all';go();setTimeout(()=>g.isConnected&&g.scrollIntoView(),30);e.target.value=''}};
-$('nav').innerHTML=[['all','All icons, '+G.reduce((a,g)=>a+g[1].length,0)],['pick','To pick, '+PK.length]].map(([h,t])=>`<a href="#${h}">${t}</a>`).join('');
+$('nav').innerHTML=[['all','All icons, '+G.filter(g=>!/without a sign|empty signs/.test(g[0])).reduce((a,g)=>a+g[1].length,0)],['pick','To pick, '+PK.length]].map(([h,t])=>`<a href="#${h}">${t}</a>`).join('');
 const go=()=>{const h=location.hash=='#pick'?'pick':'all';for(const s of ['all','pick'])$('#'+s).hidden=s!=h;document.querySelectorAll('nav a').forEach(a=>a.hash=='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))};
 addEventListener('hashchange',go);draw();go();
 $('.bar').addEventListener('click',e=>{const b=e.target.closest('button')?.dataset;if(!b)return;if(b.s)z=+b.s;else dark=+b.d;draw()});

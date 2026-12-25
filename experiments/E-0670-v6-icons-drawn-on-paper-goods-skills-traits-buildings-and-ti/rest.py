@@ -49,6 +49,11 @@ for s, m, b in S:
     for c, x in enumerate(b):
         if x not in W: W[x] = f'{s}-{c}'
 for c, x in enumerate(p.FIX): W[x] = f'r-fix{c // 4}-{c % 4}'
+for i, x in enumerate(p.NEW): W[x] = f'n-{i % 5}-{i // 5}'
+for i, x in enumerate(p.NT): W[x] = f'n-t-{i}'
+W['Skills and attributes', 'Strength'] = 'r-str-0'
+PLAIN = {n: f'b-{i % 14:02}-{i // 14}' for i, n in enumerate(p.BLD)}  # every building without a sign
+for n in p.BLD: W['Buildings', n] = 'on-' + n.lower().replace(' ', '-').replace("'", '')  # on its family's sign (signs.py)
 if __name__ == '__main__':
     for s, m, b in S:
         if not os.path.exists(f'raw/pics/{s}.png'): open(f'prompts/{s}.txt', 'w').write(m([T[g][n] for g, n in b]))
