@@ -1,0 +1,242 @@
+[
+ {
+  "id": "ensorcelled-thralls-witch-shaman-normal-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Witch / Shaman",
+  "rank": "normal",
+  "who": "Spellbound hedge witch who droops like her own melting wax effigies, and her enemies burn",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Full-hipped freckled woman, wild copper-red hair, hunched and swaying, small yellow flames burning where her pupils were, glowing wax-like light dripping from her fingers",
+  "expression": "vacant, muttering, drooling",
+  "clothes": "Crooked dark grey witch's hat, rawhide collar, wine leather strap harness over a scant grey breast band, ragged short grey skirt, bare feet",
+  "weapon": "Small wax effigy melting in yellow flame",
+  "colours": [
+   "dark grey",
+   "candle yellow",
+   "wine"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-thrower-elite-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Thrower",
+  "rank": "elite",
+  "who": "Spellbound orc bounty hunter, caught by his own wares, who hurls iron collars that snap shut around necks",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "orc",
+  "body": "hunk",
+  "look": "Big square-shouldered orc, olive skin, black dreadlocks, iron-capped tusks, glowing violet rings sliding slowly along his neck and arms, crossed unfocused eyes",
+  "expression": "stupefied, tongue showing",
+  "clothes": "Locked iron collar, chain loops from shoulder to cuffs, bandolier of open collars on his bare chest, short black leather kilt, sandals",
+  "weapon": "Hinged iron collars glowing violet inside",
+  "colours": [
+   "black iron",
+   "olive green",
+   "violet"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-heavyweight-elite-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Heavyweight",
+  "rank": "elite",
+  "who": "Huge wolf-headed thrall who sways half asleep, then swings the broken stone pillar chained to his cuffs",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "bara",
+  "look": "Hulking charcoal-furred wolf-man, torn ear, hunched back, long arms dangling, tongue hanging with a thread of drool, red-violet smoke pouring from eyes and jaws",
+  "expression": "gaping, stupefied stare",
+  "clothes": "Heavy steel manacles, thick chain collar hanging over his chest, torn wine loincloth, steel ankle rings",
+  "weapon": "Broken stone pillar chained to his manacles",
+  "colours": [
+   "charcoal",
+   "wine",
+   "steel"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-single-target-wizard-boss-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "who": "Fallen desert princess, lit from within by the spell, who gathers her sun magic into one killing spear",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Statuesque wide-hipped woman, rich dark skin, cloud of black curls, collar's golden glow flooding her chest and shoulders, blazing sun-sign on her brow, spinning golden eyes",
+  "expression": "adoring, spellstruck, lips parted",
+  "clothes": "Gold collar and sun diadem, gold chain harness over a wine silk bandeau, wine briefs, sheer violet train, gold cuffs",
+  "weapon": "Spear of blazing golden light",
+  "colours": [
+   "wine",
+   "gold",
+   "violet"
+  ]
+ },
+ {
+  "id": "mermen-area-damage-wizard-boss-a",
+  "faction": "Mermen",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "who": "A tower-tall finned sea serpent that rears up and spews a flood over all below.",
+  "member": "krakens and sea beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tower-tall serpent, shining emerald scales, gold belly plates, deep-teal sail crest down the back, long whiskered jaws, burning gold eyes, fan-finned tail.",
+  "expression": "towering, majestic wrath",
+  "clothes": "",
+  "weapon": "roaring flood from its jaws, crushing coils",
+  "colours": [
+   "emerald",
+   "sunken gold",
+   "deep teal"
+  ]
+ },
+ {
+  "id": "mermen-heavyweight-normal-b",
+  "faction": "Mermen",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "who": "Strong grouper-spotted mermaid wreck hauler who swings a small ship's anchor by its shank.",
+  "member": "humanoid merfolk and sharkfolk",
+  "sex": "woman",
+  "people": "merfolk",
+  "body": "thick",
+  "look": "Broad strong face, freckled nose, messy russet topknot, sea-green skin with russet grouper spots, stubby ear fins, brown eyes, powerful thighs.",
+  "expression": "gritted, straining snarl",
+  "clothes": "Thick knotted net top over a snug brown breast band, short brown sealskin shorts, iron-studded belt, bare feet.",
+  "weapon": "Small iron ship's anchor held by its shank",
+  "colours": [
+   "russet",
+   "iron grey",
+   "sea green"
+  ]
+ },
+ {
+  "id": "mermen-witch-shaman-elite-a",
+  "faction": "Mermen",
+  "archetype": "Witch / Shaman",
+  "rank": "elite",
+  "who": "A lanternfish wizard of the trenches who burns fighters with cold blue fire.",
+  "member": "humanoid merfolk and sharkfolk",
+  "sex": "man",
+  "people": "merfolk",
+  "body": "lean",
+  "look": "Sharp hollow-cheeked face, enormous pale blue eyes, blue-black skin, slicked-back dark hair, rows of glowing blue dots down chest and stomach.",
+  "expression": "haunted, staring intensity",
+  "clothes": "Midnight-blue hooded shawl over the shoulders, bare torso, tight fishskin trunks, bone toggle belt, bare legs.",
+  "weapon": "fish-skull lantern burning with cold blue fire",
+  "colours": [
+   "midnight blue",
+   "cold blue",
+   "bone"
+  ]
+ },
+ {
+  "id": "mermen-shooter-elite-b",
+  "faction": "Mermen",
+  "archetype": "Shooter",
+  "rank": "elite",
+  "who": "Horse-tall spiny seahorse that bobs on its curled tail and spits rapid hard water jets.",
+  "member": "krakens and sea beasts",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Horse-tall upright seahorse, bony golden-yellow ridges and spines, teal back fin fluttering, white belly plates, long tube snout, swivelling teal eyes.",
+  "expression": "prim, beady-eyed glare",
+  "clothes": "",
+  "weapon": "Rapid hard water jets from its tube snout",
+  "colours": [
+   "golden yellow",
+   "teal",
+   "white"
+  ]
+ },
+ {
+  "id": "eldritch-area-damage-wizard-normal-b",
+  "faction": "Eldritch",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "who": "Bloated glass-fleshed deep one who spews living blue light that bursts among the whole squad.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cloudy see-through flesh over crooked black bones, hunched and swollen-bellied, blue lights swarming inside, gulping needle-toothed mouth, blank black eyes, torn fins dragging.",
+  "expression": "mouth agape, vacant stare",
+  "clothes": "Wet teal wrappings wound round the hips and arms, a broken crown of white shell spines.",
+  "weapon": "drifting clouds of bursting blue light",
+  "colours": [
+   "abyss teal",
+   "glowing blue",
+   "pallid flesh"
+  ]
+ },
+ {
+  "id": "eldritch-thrower-elite-b",
+  "faction": "Eldritch",
+  "archetype": "Thrower",
+  "rank": "elite",
+  "who": "Towering stooped horror that wrenches jagged bone blades from its own spine and hurls them.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Slick dark teal hide over a starved frame, twice man-high and bent double, bone blades fanned from its spine, double-elbowed arms, eyeless head split by a pink maw.",
+  "expression": "eyeless, maw slowly opening",
+  "clothes": "",
+  "weapon": "jagged bone blades hurled from its back",
+  "colours": [
+   "bone white",
+   "dark teal",
+   "raw pink"
+  ]
+ },
+ {
+  "id": "eldritch-witch-shaman-elite-b",
+  "faction": "Eldritch",
+  "archetype": "Witch / Shaman",
+  "rank": "elite",
+  "who": "Towering stilt-limbed scribe of the void that writes burning death signs upon its victims.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Withered black body high on three impossibly long backward-bent bone legs, faceless crescent skull with one ember-gold eye, a single many-jointed arm ending in a needle finger.",
+  "expression": "looming, single-eyed scrutiny",
+  "clothes": "",
+  "weapon": "needle finger writing ember-gold signs",
+  "colours": [
+   "black",
+   "ember gold",
+   "abyss teal"
+  ]
+ },
+ {
+  "id": "eldritch-heavyweight-boss-a",
+  "faction": "Eldritch",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "who": "Mountainous sleeper risen from the sea floor beneath a drowned village, flattening whole ranks with its fists.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Hill-high hunched colossus of black seabed stone and hide, a drowned village crusted across its shoulders, ember-gold eyes in every window, tentacles curtaining its face.",
+  "expression": "ancient, smouldering wrath",
+  "clothes": "",
+  "weapon": "two house-sized, stone-crusted fists",
+  "colours": [
+   "abyss teal",
+   "black green",
+   "ember gold"
+  ]
+ }
+]

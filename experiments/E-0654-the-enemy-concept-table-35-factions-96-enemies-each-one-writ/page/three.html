@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enemy art prompts</title>
+<meta name="claude:search" content="Three factions of enemies of a fantasy mercenary game, one tab each: four drawn enemies with splash and sprite sheet, then the sprite ideas and the art prompts of all 96. Also: enemy sprite prompts, bestiary pilot.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1518);--ink:light-dark(#10191c,#e9f1f2);--dim:light-dark(#55676c,#9fb3b8);--soft:light-dark(#e3f0f1,#14252a);--line:light-dark(#c5dadd,#28434a);--top:#0b4650;--acc:light-dark(#b3261e,#ff8a7a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Alegreya Sans","Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Grenze Gotisch","Alegreya Sans",serif;line-height:1.05;margin:0;font-weight:600}h1{font-size:clamp(36px,6vw,50px)}h2{font-size:32px}h3{font-size:26px}
+header{background:var(--top);color:#fff}.w{max-width:1240px;margin-inline:auto;padding:28px max(3vw,16px)}header p{max-width:68ch;font-size:18px;margin:10px 0 0}p{margin:6px 0}.dim{color:var(--dim)}
+[role=tablist]{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}button{font:700 17px/1 "Alegreya Sans",sans-serif;min-height:44px;padding:10px 18px;border:2px solid #fff;background:transparent;color:#fff;border-radius:4px;cursor:pointer}button[aria-selected=true]{background:#fff;color:var(--top)}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.e{padding:30px 0;border-bottom:1px solid var(--line)}.pics{display:grid;grid-template-columns:minmax(0,1008fr) minmax(0,1280fr);gap:16px;margin:12px 0}img{width:100%;height:auto;display:block}
+table{width:100%;border-collapse:collapse}th,td{text-align:start;padding:6px 14px 6px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--dim);font-weight:500}td:first-child{font-weight:700;width:8em}td:nth-child(2){width:34%;color:var(--dim)}
+details{border-bottom:1px solid var(--line)}summary{padding:11px 0;cursor:pointer}summary b{margin-inline-end:8px}details table{margin:0 0 16px}
+@media(max-width:760px){.pics{grid-template-columns:minmax(0,1fr)}thead{display:none}tr{display:block;border-bottom:1px solid var(--line);padding:8px 0}td,td:first-child,td:nth-child(2){display:block;width:auto;border:0;padding:1px 0}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Grenze+Gotisch:wght@600&display=swap">
+</head><body>
+<header><div class="w"><h1>Enemy art prompts</h1><p>Table 4 for three whole factions. Four enemies of each, picked at random, are drawn. The texts of all 96 are below them: tap a line to open it.</p><div role="tablist" id="tabs"></div></div></header>
+<main class="w" id="m"></main>
+<script type="application/json" id="d">/*DATA*/</script>
+<script>{
+const D=JSON.parse(document.getElementById('d').textContent),e=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const R=[['Who','','who'],['Idle','idle','idle'],['Hurt','hurt','hurt'],['Torn or broken','','torn'],['Debuffed','debuffed','debuffed'],['Battle cry','cry','cry'],['Wind-up','blow','windup'],['Attack','','attack'],['Defeated','defeated','defeated']];
+const nice=s=>{const p=s.split('-'),v=p.pop(),r=p.pop();return p.join(' ').replace(/^./,c=>c.toUpperCase())+', '+r+' '+v.toUpperCase()};
+const tab=x=>`<table><thead><tr><th>Sprite</th><th>Table 3: idea</th><th>Table 4: art prompt</th></tr></thead><tbody>${R.filter(r=>x.art[r[2]]).map(r=>`<tr><td>${r[0]}</td><td>${e(x.idea[r[1]])}</td><td>${e(x.art[r[2]])}</td></tr>`).join('')}</tbody></table>`;
+const T=document.getElementById('tabs'),M=document.getElementById('m');
+T.innerHTML=D.map(f=>`<button role="tab" id="t-${f.id}" data-i="${f.id}">${e(f.name)}</button>`).join('');
+const open=i=>{const f=D.find(f=>f.id===i)||D[0];for(const b of T.children)b.setAttribute('aria-selected',b.dataset.i===f.id);
+M.innerHTML=`<p class="dim">${[[f.n.man,'men'],[f.n.woman,'women'],[f.n.monster,'monsters']].filter(x=>x[0]).map(x=>x.join(' ')).join(', ')}</p>`+f.drawn.map(x=>`<section class="e"><h3>${e(nice(x.id))}</h3><p>${e(x.who)} <span class="dim">(${e(x.kind)})</span></p><div class="pics"><img src="splash-${x.k}.webp" width="1024" height="1024" alt="Splash of ${e(x.who)}"><img src="sheet-${x.k}.webp" width="1280" height="1008" alt="Seven sprites of the same enemy"></div>${tab(x)}</section>`).join('')+`<h2 style="margin:34px 0 10px">All 96</h2>`+f.rows.map(x=>`<details><summary><b>${e(nice(x.id))}</b>${e(x.who)}</summary>${tab(x)}</details>`).join('')};
+T.addEventListener('click',v=>{const b=v.target.closest('button');if(b){history.replaceState(null,'','#'+b.dataset.i);open(b.dataset.i)}});
+addEventListener('hashchange',()=>open(location.hash.slice(1)));open(location.hash.slice(1));
+}</script></body></html>

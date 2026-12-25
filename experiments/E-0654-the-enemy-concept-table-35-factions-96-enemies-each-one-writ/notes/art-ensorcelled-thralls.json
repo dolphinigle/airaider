@@ -1,0 +1,455 @@
+[
+ {
+  "id": "area-damage-wizard-normal-a",
+  "attack": {
+   "was": "His whole body is hurled to the right, both arms wrenched down, fingers spread wide.",
+   "why": "Lightning burst, the idea itself, is missing; fingers are directed instead"
+  },
+  "hurt": {
+   "was": "He is thrown backward, his taut leash jerking him by the collar, limbs flailing.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  },
+  "windup": {
+   "was": "The leash drags him arching back to the left, both hands jerked high overhead.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "attack": {
+   "was": "Her head whips forward to the right, jaw stretched wide, her limp body dragged after it.",
+   "why": "Lance of flame is missing; only an open jaw is shown"
+  },
+  "hurt": {
+   "was": "She is thrown back to the left, jaw clacked shut, arm chains and tail flung out.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  },
+  "windup": {
+   "was": "The spell hauls her back to the left, chest arched, head snapped far back, jaw shut.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "berserker-boss-a",
+  "windup": {
+   "was": "He twists far back to the left, both cleavers raised high over his shoulder, jaws hanging open.",
+   "why": "Both cleavers over one shoulder cannot run into an inward scissoring cross"
+  },
+  "cry": {
+   "was": "He arches back and roars at the sky, both cleavers spread wide, tail lashing, eyes blank.",
+   "why": "Lost its idea: no collar blaze crowning his horns with fire"
+  },
+  "hurt": {
+   "was": "He reels backward to the left, cleavers flung wide, wrist chains flying, jaws gaping in shock.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  },
+  "attack": {
+   "was": "He lunges to the right, both cleavers crossing at full reach in front of him, mindlessly savage.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "one weapon in each hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "sniper-elite-a",
+  "attack": {
+   "was": "Threads jerk him to the right, the long rifle levelled in both hands, its ball just leaving the muzzle.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "windup": {
+   "was": "Threads pull him back to the left, hoisting the long rifle upright in both his hands, head lolling.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "sniper-boss-b",
+  "windup": {
+   "was": "Chains haul her back to the left, both her hands on the giant arbalest, its loaded bolt tilted steeply upward.",
+   "why": "20 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "Chains fling her to the right behind the levelled giant arbalest, its great bolt flying just ahead of it.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "alchemist-boss-a",
+  "cry": {
+   "was": "He tips his head far back, two tall columns of smoke pouring upward from his eyes.",
+   "why": "leave out \"smoke\""
+  },
+  "hurt": {
+   "was": "He is flung backward to the left, robe ripping away, the censer flying on its chain.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "animal-master-boss-b",
+  "windup": {
+   "was": "She is bent into a low bow, her griffin rearing up behind her, claws raised.",
+   "why": "the body coils away to the left"
+  },
+  "attack": {
+   "was": "Her griffin lunges to the right over her bowed back, claws stretched out, beak wide open.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "guardian-boss-b",
+  "hurt": {
+   "was": "She is knocked backward to the left, spikes snapping off her shield, red hair flying, face still blank.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "hurt": {
+   "was": "He is knocked backward to the left in midair, curling behind his thick tail, chain links bursting.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "shooter-elite-a",
+  "hurt": {
+   "was": "He springs straight up in fright, knocked to the left, tail puffed out, pearls flying.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "support-mage-normal-a",
+  "hurt": {
+   "was": "He is knocked back to the left, still clinging to the lantern pole, his chest chains flying loose.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "hurt": {
+   "was": "She reels back to the left, veil ripping away, gold rings scattering from her burst necklace.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "hurt": {
+   "was": "She is knocked backward, hair flying, her two chained fire bowls clashing together above her.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "guardian-normal-b",
+  "hurt": {
+   "was": "She reels backward to the left, the stocks jerking her arms up too late, braid flying.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "hurt": {
+   "was": "He is knocked back to the left, still hanging by his cuffs, the shoulder chains whipping loose.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "alchemist-boss-b",
+  "hurt": {
+   "was": "She reels backward to the left, crown knocked askew, harness straps and flask chain flying.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "animal-master-elite-b",
+  "hurt": {
+   "was": "She is flung back to the left in midair, limp, hip wrap tearing, moths scattering off her.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "shooter-boss-a",
+  "hurt": {
+   "was": "He is flung backward in the air as a crossbow splinters before his chest, silver rings scattering.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "berserker-boss-b",
+  "hurt": {
+   "was": "She reels back to the left, howling, leashes flying, the great axe slipping from one hand.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "balanced-fighter-boss-a",
+  "hurt": {
+   "was": "He is thrown back to the left, longsword flung wide, hair sweeping across him, still dreamy.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "hexer-boss-a",
+  "hurt": {
+   "was": "He reels backward, shielding his eyes with one forearm as his cloak tears away.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "hurt": {
+   "was": "He is thrown backward to the left, dangling from his brush arm, vermilion ink splashing.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "monk-boss-b",
+  "hurt": {
+   "was": "She reels back to the left, arms flung loose, tail whipping, her besotted gaze unbroken.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "guardian-elite-b",
+  "hurt": {
+   "was": "She is flung backward to the left behind the dented platter, threads tangling, her corset laces popping.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "hurt": {
+   "was": "He staggers back to the left, coat flying open, clutching the dented lens and wincing.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "monk-normal-b",
+  "hurt": {
+   "was": "She is thrown backward to the left, loose arms flying, as her harness bursts apart, her face numb.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "summoner-normal-b",
+  "hurt": {
+   "was": "She is knocked backward, dangling by one wrist from the taut thread, apron flying off, dazed.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "animal-master-normal-b",
+  "hurt": {
+   "was": "She is knocked back to the left, hoop frame buckling, blue feathers flying, her stare still empty.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "berserker-normal-b",
+  "hurt": {
+   "was": "She is knocked back to the left, yelping, back arched, her tail tucked between her legs.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "support-mage-boss-a",
+  "hurt": {
+   "was": "He is thrown back to the left in midair, leash whipping, liquid silver splashing from his hands.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "monk-boss-a",
+  "hurt": {
+   "was": "He reels backward to the left, one huge palm pressed to his ribs, his harness splitting open, blank-faced.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "hurt": {
+   "was": "He is flung back to the left in midair, one collar chain snapped, hair flying.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "hexer-boss-b",
+  "hurt": {
+   "was": "She is flung backward, back arched, shredded veils and broken hip chains flying around her.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "berserker-elite-b",
+  "hurt": {
+   "was": "She is flung backward to the left, braids whipping round her, still dangling from her greatsword.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "hurt": {
+   "was": "She is knocked back to the left, horns thrown back, her shoulder yoke splitting in two.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "heavyweight-boss-a",
+  "hurt": {
+   "was": "He staggers back to the left, great belly rippling, the straps across it snapping apart.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "hurt": {
+   "was": "He staggers backward to the left, the millstone's chain wrapped around his shins, his harness ripping.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "monk-normal-a",
+  "hurt": {
+   "was": "He is knocked backward to the left, head snapped sideways, fist wraps unravelling, still fast asleep.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "hurt": {
+   "was": "He is flung backward to the left, limbs jerking wildly, collar bones scattering around him.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "summoner-boss-a",
+  "hurt": {
+   "was": "He staggers backward, coat flying open, strings snapping from his fingers as an armoured marionette tumbles beside him.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "hurt": {
+   "was": "She is thrown backward, folded around her harp, her fingers still playing, wrist chains breaking.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "animal-master-elite-a",
+  "hurt": {
+   "was": "He is thrown back to the left into the bear's belly, his chest harness ripping apart, dazed.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "support-mage-normal-b",
+  "hurt": {
+   "was": "She is thrown back to the left, bandages whipping loose around her, her face still tender.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "shooter-normal-b",
+  "hurt": {
+   "was": "She is knocked back to the left, dangling by her lifted wrists, head lolling, steel cards scattering.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "animal-master-normal-a",
+  "hurt": {
+   "was": "He is thrown back to the left against his shying stallion, bridle straps snapping, face still blank.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "hexer-elite-b",
+  "hurt": {
+   "was": "She is knocked backward to the left in mid-yawn, still asleep, her nightgown ripping and flying.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "summoner-normal-a",
+  "hurt": {
+   "was": "He reels backward, arms flung loose, candles snapping off his shoulders and wax splashing.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "hurt": {
+   "was": "She is knocked back to the left, buckler flung up high, head rolling, still asleep.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "balanced-fighter-elite-a",
+  "hurt": {
+   "was": "He reels back to the left, the chain yanking his arm up too late, face blank.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "hexer-normal-a",
+  "hurt": {
+   "was": "He staggers backward to the left, tailcoat tearing, snatching at his pendulum as it flies away.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "summoner-boss-b",
+  "hurt": {
+   "was": "She reels back to the left, outraged, as the glass warrior shielding her shatters.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "hexer-elite-a",
+  "hurt": {
+   "was": "He is thrown to the left, curled around the mirror to protect it, his body chains bursting.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "witch-shaman-elite-b",
+  "hurt": {
+   "was": "She is thrown backward to the left, back arched, hair flying, petals bursting off her.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "shooter-boss-b",
+  "hurt": {
+   "was": "She reels backward from the blow, skirt plates flying off, the ring of script breaking apart.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "hurt": {
+   "was": "She is knocked backward to the left, dazed, hat crumpling, wax spattering from her hands.",
+   "why": "too many here are just knocked back: tell its own idea, with another movement of the whole body"
+  }
+ }
+]
