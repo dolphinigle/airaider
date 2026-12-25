@@ -56,6 +56,14 @@ Pictures: `samples/` (`fort`, `tavern`, `torture`, T1 to T6; accepted ones: fort
 - Haiku: 8 of 10 different; alike 1-2 4, 3-4 5, 5-6 6; floors above/below 3/2, 4/2, 4/3, 5/3, 4/3, 4/3; basements of 3 and 4 the closest.
 - Used: `game/fort-T1 T2e T3e T4b T5 T6` (`samples/fort-T1..6.jpg`).
 
+**Round 7's undergrounds rejected** (pt 2368): they looked like more floors of the same building. The design was then agreed in words (pt 2375).
+
+**Round 8, dug cellars** (`cellar.py`, `cut.py`, `ruler.py`, `prompts/cellar/`; 12 pictures at High, $0.98).
+- One call for both halves kept them alike (Haiku, difference of cellar and building: tiers 1 to 4 got 5, 4, 6, 6 of 10). **Two steps work:** draw the fort, cut it at the ground line (Haiku reads it off ruler lines), paint only the cellar on flat grey under it: 8, 8, 9, 9; tiers 5 and 6 (done so from the start) 9 and 8. On a small sheet of all six, asked side by side, Haiku was harder: 2, 3, 5, 8, 6, 5.
+- **In a cut-open fort the rooms' back walls and the walkways are most of the picture:** tier 2 stayed wooden until the inside was named too (brick and stone back walls, stone floors and walkways, wood only for furniture and balconies); then its materials were 3 of 10 alike with tier 1.
+- A throne brings curtains with it: the wall behind the seat had to be named (carved hardwood and a flat tapestry).
+- Used: `cellar/fort-T1u T2u T3u T4u T5 T6`.
+
 ## Verdict
 
-A fort's tier changes its materials, colours, roofs, rooms and number of floors, never the way the fort is built. Single rooms are free drawings. Round 7's forts wait for the designer; the Tavern and Torture Chamber wait behind them.
+A fort's tier changes its materials, colours, roofs, rooms and number of floors, never the way the fort is built; its cellar is painted on its own, in other materials. Single rooms are free drawings. Round 8's forts wait for the designer; the Tavern and Torture Chamber wait behind them.
