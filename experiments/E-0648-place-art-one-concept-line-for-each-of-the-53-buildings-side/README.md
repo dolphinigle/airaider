@@ -66,3 +66,9 @@ Remade 2026-12-25 on the new account: slug `b4c9d6ad-ee36-417f-af93-0316d764acd7
 ## Verdict
 
 Open.
+
+## The three tables (2026-12-25, pts 2456, 2458)
+
+- **Audit of the old rooms** (`raw/audit`): an Opus reader scored the 212 rooms of tiers 1 to 4 from their text; numbers in point 2456.
+- **Table 1, `identity.txt`**, 53 rows, checked by `identity.py` (five different things, no two places on each other, never one line, no arrangement twice). Two fresh Opus readers, one for sameness, one for sense: about 45 faults, chiefly eight rooms that were "a ring round one thing" and seventeen sentences built on "everyone" or "nobody"; mended, the mended rows not read again. On the page, first tab. Waits for the designer.
+- **Next:** the room table for tiers 1 to 4, then the variety board over it.
