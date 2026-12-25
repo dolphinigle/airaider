@@ -13,7 +13,7 @@ R3 = [(f'm3-{k}', n) for k, n in dict(a='E: illuminated blue page', b='F: painti
 R2 = [('m2-a', 'A'), ('m2-b', 'B'), ('m2-c', 'C'), ('m2-d', 'D')]
 pics = lambda L: ''.join(f'<figure><figcaption>{c}</figcaption><button class="pic" aria-label="Enlarge: {c}"><img src="{f}.jpg" alt="{c}" loading="lazy"></button></figure>' for f, c in L)
 TABS = [('page', "A merc's page", [('merc.html#Silvan', 'Silvan')]), ('thrall', "A thrall's page", [('merc.html#Tala', 'Tala')]), ('captive', "A captive's page", [('merc.html#Ruzga', 'Ruzga')]), ('full', 'With everything', [('merc.html#full', 'The most a merc can have in v5'), ('merc.html#full-thrall', 'The most a thrall can have')])]
-PATS = [('chain', 'A: chains'), ('whip', 'B: whip marks'), ('mix', 'C: both')]
+PATS = [] # the thrall's options, while there are any
 fr = lambda u, c: f'<figure><figcaption>{c}' + (''.join(f'<button data-pat="{k}" aria-pressed="{str(k == "chain").lower()}">{n}</button>' for k, n in PATS) if u.endswith('#Tala') else '') + f'<button data-full aria-label="Full screen: {c}">Full screen</button></figcaption><iframe data-src="{u}" title="{c}" allowfullscreen></iframe></figure>'
 css = re.search(r'<style>(.*?)</style>', open(glob.glob(H + '/../E-0662*/page2.py')[0]).read(), re.S)[1]
 html = '''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>A mercenary's page</title>

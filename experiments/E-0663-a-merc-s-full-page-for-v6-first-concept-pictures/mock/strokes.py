@@ -21,24 +21,37 @@ def kind(k):
         V[f'{k}-p{i}'] = uri(j[:, :860] * ramp(860, (846, 1), (859, 0)), .8); q = J[(i + 2) % 6][::-1]; q = np.hstack([np.ones((H, 38)), q])[:, :1000]; V[f'{k}-e{i}'] = uri(q * ramp(1000, (600, 0), (640, 1), (862, .95), (900, .6), (935, 0)), .8)
     for i in range(1, 5): V[f'{k}-a{i - 1}'] = uri(ink(f'sp-{k}-a{i}', W, H), .6)
     return V
-OPT = ('whip', 'chain', 'mix') # the thrall's marks (compose10.py): one mark, one colour. whip: lashes in turn in the three colours over a lashed edge; chain: three chains, one a colour, in front of a brushed edge; mix: lashes in two, a chain in the third. (Ropes and counted days did not read; sheets full of marks over each other read as one wash)
+OPT = ('whip',) # the thrall's marks (compose10.py), picked by the designer: a dense wide band of whip lashes over the whole height of the page's edge, going blurred and see-through to the left, over the portrait. (Before: chains, both, ropes, counted days: git history)
 def marks(k):
     from scipy import ndimage as nd
-    V = {}; Z = .62; h, w = int(H * Z), int(607 * Z); fade = ramp(1100, (0, 1), (900, 1), (926, .28), (990, .1), (1099, .05)); crisp = lambda a: np.clip((a - .25) * 1.8, 0, 1)
-    def chain(n, mid, turn): a = crisp(ink(f'wm-chain-s{n}', w, h)); a = a[:, ::turn]; two = np.vstack([a, a[::-1]])[(n * 90) % (2 * h - H):][:H]; c = np.zeros((H, 1100)); x = int(mid - np.average(np.arange(w), weights=a.sum(0))); c[:, x:x + w] = two; return c # below its end it goes on mirrored, so the links meet
-    def lashes(i, colours): # every lash whole, coloured in turn from the top
-        C = np.zeros((3, H, 1100)); a = np.vstack([crisp(ink(f'wm-whip-d{3 - (i + q) % 2}', w, h))[::1 if (i + q) % 3 else -1] for q in (0, 1)])[:H]; L, m = nd.label(a > .2, np.ones((3, 3))); O = nd.find_objects(L); big = sorted((z for z in range(1, m + 1) if (O[z - 1][1].stop - O[z - 1][1].start) > 90), key=lambda z: O[z - 1][0].start)
-        own = {z: colours[q % len(colours)] for q, z in enumerate(big)}; mid = {z: (O[z - 1][0].start + O[z - 1][0].stop) / 2 for z in big}
-        for z in range(1, m + 1): o = O[z - 1]; y = (o[0].start + o[0].stop) / 2; c = own.get(z, own[min(big, key=lambda b: abs(mid[b] - y))]); u = C[c, o[0], o[1].start + 668:o[1].stop + 668]; np.maximum(u, np.where(L[o] == z, a[o], 0), out=u)
-        return C
-    e = ink('wm-whip-e1', 607, H); M = [edge(f) for f in ('sp-m-e1', 'sp-m-e4', 'st-edge')]
-    for i in range(4):
-        if k == 'chain': b = join(M[i % 3], M[(i + 1) % 3][::-1]); P = np.hstack([b[:, 8:], np.zeros((H, 108))]); q = (i % 2) * 2 - 1; C = np.stack([chain(1 + i % 3, 842, q), chain(1 + (i + 1) % 3, 778, -q), chain(1 + (i + 2) % 3, 892, q)])
-        else: f = e[::1 if i % 2 else -1]; s = int(742 - np.median([np.nonzero(r < .5)[0].min(initial=607) for r in f])); P = np.zeros((H, 1100)); P[:, s:s + 607] = f[:, :min(607, 1100 - s)]; P[:, :s + 4] = 1; C = lashes(i, (0, 1, 2) if k == 'whip' else (0, 1))
-        if k == 'mix': C[2] = chain(1 + i % 3, 836, 1 if i % 2 else -1)
-        V[f'{k}-p{i}'] = uri(P[:, :860] * ramp(860, (840, 1), (856, 0)), .9)
-        for c, m in zip('xyz', C): V[f'{k}-{c}{i}'] = uri(m * fade, .9)
-        print(k, i, 'whole till', *np.percentile([np.nonzero(r < .5)[0].min(initial=860) for r in P], [10, 50, 90]).astype(int), 'colour px', *(C > .5).sum((1, 2)))
+    S = [] # every lash on its own
+    for f in ('d4', 'd5', 'd6', 'd3'):
+        a = np.clip((ink(f'wm-whip-{f}', 607, H) - .25) * 1.8, 0, 1); L, m = nd.label(a > .2, np.ones((3, 3))); O = nd.find_objects(L); n = nd.sum(a > .2, L, range(1, m + 1))
+        for z in np.nonzero(n > 6000)[0]: # with the drops nearest to it
+            o = O[z]; q = a[o] * (L[o] == z + 1); small = np.isin(L[o], np.nonzero(n < 700)[0] + 1) & (nd.distance_transform_edt(q < .5) < 16); S.append((np.maximum(q, a[o] * small), n[z] > 15000))
+    wide, thin = [s for s, w in S if w], [s for s, w in S if not w]; V = {}; X = np.arange(1100)
+    for i in range(6):
+        R = random.Random(70 + i); C = np.zeros((3, H, 1100)); ys = np.arange(-70, H + 90, 27); T = []
+        for q, y in enumerate(ys): T.append((R.choice(wide), q % 3, y + R.uniform(-7, 7), R.uniform(.62, .78), R.uniform(-9, 9), R.uniform(700, 752), False))
+        for q in range(15): T.append((R.choice(thin), 0, (q + R.uniform(.1, .9)) * H / 15, R.uniform(.55, .78), R.uniform(-16, 16), R.uniform(715, 775), q % 3 != 1)) # thin ones across them, some the other way
+        head, tail = T[:len(ys)], T[len(ys):]; R.shuffle(head)
+        def lay(s, y, z, turn, x, flip):
+            im = Image.fromarray((s[::-1 if flip else 1] * 255).astype('u1')); im = im.resize((int(im.width * z), int(im.height * z)), Image.LANCZOS).rotate(turn, Image.BICUBIC, expand=True); a = np.asarray(im) / 255.; full = np.zeros((H, 1100)); y0, x0 = int(y - a.shape[0] / 2), int(x - a.shape[1] / 2); t0, b0, r0 = max(0, y0), min(H, y0 + a.shape[0]), min(1100, x0 + a.shape[1])
+            if b0 <= t0: return full
+            full[t0:b0, x0:r0] = a[t0 - y0:b0 - y0, :r0 - x0]; return full
+        for s, c, y, z, turn, x, flip in head + tail:
+            full = lay(s, y, z, turn, x, flip); c = int(C.sum((1, 2)).argmin()); C *= 1 - np.clip(nd.grey_dilation(full, (5, 5)), 0, 1); C[c] = np.maximum(C[c], full) # a hair of what lies below shows round each
+        for q in range(60): # what is still bare gets a lash from below, in the colour used least
+            bare = nd.uniform_filter1d((C.max(0)[:, 735:800] < .5).mean(1), 30); y = int(bare.argmax())
+            if bare[y] < .1: break
+            u = 1 - np.clip(nd.grey_dilation(C.max(0), (5, 5)), 0, 1); c = int(C.sum((1, 2)).argmin()); C[c] = np.maximum(C[c], lay(R.choice(wide), y + R.uniform(-6, 6), R.uniform(.66, .8), R.uniform(-9, 9), 765 + R.uniform(-14, 14), False) * u)
+        see = np.interp(X, (520, 600, 700, 760), (0, .3, .8, 1)); soft = np.interp(X, (560, 720), (1, 0)); right = np.interp(X, (895, 925, 985), (1, .2, .05))
+        cover = C.max(0); U = nd.binary_closing(np.pad(cover > .4, 20, mode='edge'), iterations=9)[20:-20, 20:-20]; U = nd.gaussian_filter(nd.binary_erosion(U, iterations=2, border_value=1).astype(float), 1.2); V[f'{k}-u{i}'] = uri((U * (1 - soft) + nd.gaussian_filter(U, 9) * soft) * see * see * right, .9) # the dark that lies under them all, closes every gap
+        C = np.stack([(m * (1 - soft) + nd.gaussian_filter(m, 9) * soft) * see * right for m in C])
+        edge_x = 768 + 14 * nd.gaussian_filter1d(np.random.RandomState(i).randn(H), 30, mode='wrap') * 8; P = np.clip((edge_x[:, None] + 22 - X[None, :860]) / 44, 0, 1) # the portrait's own end, soft, under the lashes
+        V[f'{k}-p{i}'] = uri(P, .9)
+        for c, m in zip('xyz', C): V[f'{k}-{c}{i}'] = uri(m, .9)
+        band = np.nonzero(cover[:, 560:] > .5); print(k, i, 'edge covered', round(float((np.maximum(cover, U)[:, 745:792] > .5).mean()), 2), 'worst 40 rows', round(float(nd.uniform_filter1d((np.maximum(cover, U)[:, 745:792] > .5).mean(1), 40).min()), 2), 'colour px', *(C > .5).sum((1, 2)))
     return V
 def part(k): # each kind on its own, kept in raw/strokes, drawn again only when named on the command line or missing
     f = f'raw/strokes/{k}.json'

@@ -115,6 +115,11 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - Haiku: chains 8 and 7, both 6, whip marks 6 and 4 (read as brush swipes).
 - Facts: worst contrast 5.3 to 1; all fifty-six fit.
 
+**Round 14 (point 2451): the thrall's whip marks as one dense band,** version `1798202843-87f4`; the switch is gone.
+- **How** (`marks` in `mock/strokes.py`; three new sheets of broad lashes, `wm-whip-d4` to `d6`, $0.17): every lash is cut out on its own; about 45 broad ones and 15 thin ones, two in three of those slanting the other way, are laid down the edge, each cutting a hair's gap into those below, so the three colours never mix; each takes the colour used least so far. A dark tone lies under the band and closes every gap. To the left, over the portrait, the band blurs and fades out (x 720 to 520). Six bands.
+- **Checked:** the edge covered on 100% of its area in all six (the worst 40 rows 92%); before the dark ground 71%. All fifty-six fit; worst contrast 5.4 to 1 for a thrall.
+- Haiku: edge covered, left side soft, faces, hands and facts clear; it calls the marks brush streaks (4 of 10 for the band), as it did the ones the designer approved; Burkloz's olive and brown are muddy.
+
 ## Next
 
-The designer's pick for the thrall; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
+The designer's look at the band; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
