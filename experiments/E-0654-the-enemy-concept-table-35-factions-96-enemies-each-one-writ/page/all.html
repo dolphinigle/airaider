@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Enemy splashes</title>
+<meta name="claude:search" content="Gallery of enemy splash art for a fantasy mercenary game: one enemy for each faction and fighting role, a tab per faction and a mixed sample first. Tap a picture to see it large with its description. Also: bestiary, monster gallery.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1518);--ink:light-dark(#10191c,#e9f1f2);--dim:light-dark(#55676c,#9fb3b8);--line:light-dark(#c5dadd,#28434a);--top:#0b4650;--acc:light-dark(#b3261e,#ff8a7a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Alegreya Sans","Segoe UI",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Grenze Gotisch","Alegreya Sans",serif;line-height:1.05;margin:0;font-weight:600}h1{font-size:clamp(36px,6vw,50px)}h2{font-size:32px}
+header{background:var(--top);color:#fff}.w{max-width:1240px;margin-inline:auto;padding:28px max(3vw,16px)}header p{max-width:68ch;font-size:18px;margin:10px 0 0}p{margin:6px 0}.dim{color:var(--dim)}
+[role=tablist]{display:flex;flex-wrap:wrap;gap:6px;margin-top:20px}button{font:700 16px/1 "Alegreya Sans",sans-serif;min-height:44px;padding:8px 13px;border:1px solid #fff8;background:transparent;color:#fff;border-radius:4px;cursor:pointer}button[aria-selected=true]{background:#fff;color:var(--top)}button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(270px,46%),1fr));gap:18px 14px;margin-top:16px}.g button{display:block;text-align:start;padding:0;border:0;border-radius:0;color:var(--ink);font:15px/1.35 "Alegreya Sans",sans-serif;align-self:start}.g b{display:block;font-size:17px;margin-top:6px}
+.i{display:block;aspect-ratio:1;background-color:#8883;background-repeat:no-repeat}
+dialog{width:min(1180px,96vw);max-height:94vh;overflow:auto;border:0;padding:18px;background:var(--bg);color:var(--ink)}dialog::backdrop{background:#000b}.two{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:20px;align-items:start}.two .i{max-height:82vh}.bar{display:flex;gap:8px;margin-bottom:12px}.bar button{color:var(--ink);border-color:var(--line)}.bar button:last-child{margin-inline-start:auto}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Grenze+Gotisch:wght@600&display=swap">
+</head><body>
+<header><div class="w"><h1>Enemy splashes</h1><p>/*N*/ new pictures, one enemy for each faction and fighting role, with normal, elite and boss mixed evenly. The sample has 24 at random; each faction has its own tab. Tap a picture to see it large.</p><div role="tablist" id="tabs"></div></div></header>
+<main class="w" id="m"></main>
+<dialog id="v" aria-label="Enemy"><div class="bar"><button id="prev">Previous</button><button id="next">Next</button><button id="shut">Close</button></div><div id="b"></div></dialog>
+<script type="application/json" id="d">/*DATA*/</script>
+<script>{
+const D=JSON.parse(document.getElementById('d').textContent),e=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),$=i=>document.getElementById(i),T=$('tabs'),M=$('m'),V=$('v');let cur,at=0;
+const pic=(j,t)=>`<span class="i" role="img" aria-label="${e(t)}" style="background-image:url(${cur.id}.webp);background-size:${cur.c*100}% ${cur.r*100}%;background-position:${cur.c>1?j%cur.c/(cur.c-1)*100:0}% ${cur.r>1?Math.floor(j/cur.c)/(cur.r-1)*100:0}%"></span>`;
+T.innerHTML=D.map(f=>`<button role="tab" data-i="${f.id}">${e(f.name)}</button>`).join('');
+const look=j=>{const n=cur.rows.length;at=(j+n)%n;const x=cur.rows[at];$('b').innerHTML=`<div class="two">${pic(at,x.who)}<div><h2>${e(x.n)}</h2><p class="dim">${e(x.f||cur.name)}</p><p>${e(x.who)}</p><p>${e(x.p)}</p><p class="dim">${e(x.at)}</p></div></div>`;if(!V.open)V.showModal();V.scrollTop=0};
+const open=i=>{cur=D.find(f=>f.id===i)||D[0];for(const b of T.children)b.setAttribute('aria-selected',b.dataset.i===cur.id);M.innerHTML=`<h2>${e(cur.name)}</h2><div class="g">${cur.rows.map((x,j)=>`<button data-j="${j}">${pic(j,x.who)}<b>${e(x.n)}</b>${x.f?`<span class="dim">${e(x.f)}. </span>`:''}${e(x.who)}</button>`).join('')}</div>`};
+M.addEventListener('click',v=>{const b=v.target.closest('[data-j]');if(b)look(+b.dataset.j)});$('prev').addEventListener('click',()=>look(at-1));$('next').addEventListener('click',()=>look(at+1));$('shut').addEventListener('click',()=>V.close());
+V.addEventListener('click',v=>{if(v.target===V)V.close()});V.addEventListener('keydown',v=>{if(v.key==='ArrowLeft')look(at-1);if(v.key==='ArrowRight')look(at+1)});
+T.addEventListener('click',v=>{const b=v.target.closest('button');if(b){history.replaceState(null,'','#'+b.dataset.i);open(b.dataset.i)}});addEventListener('hashchange',()=>open(location.hash.slice(1)));open(location.hash.slice(1));
+}</script></body></html>

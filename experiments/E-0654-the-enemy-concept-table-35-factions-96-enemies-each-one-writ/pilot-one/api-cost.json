@@ -1,0 +1,410 @@
+[
+ {
+  "name": "splash-insects-heavyweight-normal-a",
+  "usage": {
+   "input_tokens": 295,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 295
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2051
+  },
+  "usd": 0.0542
+ },
+ {
+  "name": "splash-insects-sniper-boss-b",
+  "usage": {
+   "input_tokens": 300,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 300
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2056
+  },
+  "usd": 0.0542
+ },
+ {
+  "name": "splash-insects-single-target-wizard-elite-b",
+  "usage": {
+   "input_tokens": 300,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 300
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2056
+  },
+  "usd": 0.0542
+ },
+ {
+  "name": "splash-insects-support-mage-normal-b",
+  "usage": {
+   "input_tokens": 358,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 358
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2114
+  },
+  "usd": 0.0545
+ },
+ {
+  "name": "splash-insects-hexer-normal-a",
+  "usage": {
+   "input_tokens": 300,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 300
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2056
+  },
+  "usd": 0.0542
+ },
+ {
+  "name": "splash-insects-witch-shaman-boss-a",
+  "usage": {
+   "input_tokens": 366,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 366
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2122
+  },
+  "usd": 0.0545
+ },
+ {
+  "name": "splash-insects-shooter-elite-a",
+  "usage": {
+   "input_tokens": 379,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 379
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2135
+  },
+  "usd": 0.0546
+ },
+ {
+  "name": "splash-insects-summoner-normal-a",
+  "usage": {
+   "input_tokens": 296,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 296
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2052
+  },
+  "usd": 0.0542
+ },
+ {
+  "name": "splash-insects-animal-master-boss-b",
+  "usage": {
+   "input_tokens": 385,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 385
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2141
+  },
+  "usd": 0.0546
+ },
+ {
+  "name": "splash-insects-balanced-fighter-elite-b",
+  "usage": {
+   "input_tokens": 391,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 391
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2147
+  },
+  "usd": 0.0546
+ },
+ {
+  "name": "splash-insects-area-damage-wizard-boss-a",
+  "usage": {
+   "input_tokens": 297,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 297
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2053
+  },
+  "usd": 0.0542
+ },
+ {
+  "name": "splash-insects-alchemist-elite-b",
+  "usage": {
+   "input_tokens": 381,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 381
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2137
+  },
+  "usd": 0.0546
+ },
+ {
+  "name": "splash-insects-monk-boss-a",
+  "usage": {
+   "input_tokens": 381,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 381
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2137
+  },
+  "usd": 0.0546
+ },
+ {
+  "name": "splash-insects-rogue-elite-b",
+  "usage": {
+   "input_tokens": 397,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 397
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2153
+  },
+  "usd": 0.0547
+ },
+ {
+  "name": "splash-slimes-balanced-fighter-boss-a",
+  "usage": {
+   "input_tokens": 310,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 310
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2066
+  },
+  "usd": 0.0542
+ },
+ {
+  "name": "splash-slimes-artillerist-normal-a",
+  "usage": {
+   "input_tokens": 306,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 306
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2062
+  },
+  "usd": 0.0542
+ },
+ {
+  "name": "splash-slimes-frontline-mage-elite-b",
+  "usage": {
+   "input_tokens": 325,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 325
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2081
+  },
+  "usd": 0.0543
+ },
+ {
+  "name": "splash-slimes-hexer-normal-a",
+  "usage": {
+   "input_tokens": 294,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 294
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2050
+  },
+  "usd": 0.0541
+ },
+ {
+  "name": "splash-slimes-alchemist-normal-b",
+  "usage": {
+   "input_tokens": 304,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 304
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2060
+  },
+  "usd": 0.0542
+ },
+ {
+  "name": "splash-slimes-paladin-elite-a",
+  "usage": {
+   "input_tokens": 330,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 330
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2086
+  },
+  "usd": 0.0543
+ },
+ {
+  "name": "splash-slimes-shooter-boss-a",
+  "usage": {
+   "input_tokens": 322,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 322
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2078
+  },
+  "usd": 0.0543
+ },
+ {
+  "name": "splash-slimes-monk-normal-a",
+  "usage": {
+   "input_tokens": 367,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 367
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2123
+  },
+  "usd": 0.0545
+ },
+ {
+  "name": "splash-slimes-thrower-boss-b",
+  "usage": {
+   "input_tokens": 379,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 379
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2135
+  },
+  "usd": 0.0546
+ },
+ {
+  "name": "splash-slimes-area-damage-wizard-elite-b",
+  "usage": {
+   "input_tokens": 297,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 297
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2053
+  },
+  "usd": 0.0542
+ }
+]
