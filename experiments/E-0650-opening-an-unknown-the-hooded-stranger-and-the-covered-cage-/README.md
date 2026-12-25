@@ -170,7 +170,7 @@ Asked for in point 2356: at most five, not ten. One row, larger. Page (new accou
 
 ## Round 42: the talking card and the end with info cards (mock, then drawn)
 
-Point 2360. On the page's mock tab, "The reveal"; "To the end" jumps to the last screen. **Verdict (point 2362): good; every fact on the 4 and 5 star card too, no "Go to ..." buttons.** Drawn with `compose42.py`, `api.py jobs42.txt` (High, $0.08 a picture; Medium was $0.074 and "terrible", point 2364): `c42-four`, `c42-five`, `c42-end`, waiting for the designer's look.
+Point 2360. On the page's mock tab, "The reveal"; "To the end" jumps to the last screen. **Verdict (point 2362): good; every fact on the 4 and 5 star card too, no "Go to ..." buttons.** Drawn with `compose42.py`, `api.py jobs42.txt` (High, $0.08 a picture; Medium was $0.074 and "terrible", point 2364): `c42-four`, `c42-five`, `c42-end`, waiting for the designer's look. The end was drawn twice: the first gave every card a gold edge and the hall a banner with a sign; naming each card's edge colour mended it. `stars42.py` counts the stars. Every word and number checked right by Haiku.
 - **A 4 or 5 star person's card:** the splash at the left, the sprite at the right saying the line. It lands celebrating (a captive angry), then holds one of three poses to compare: v6's talk pose, base, celebrate. The captives' talk and celebrate frames have no ankle cuff yet.
 - **The end:** a full card under each (traits, skills, attributes; the main ones lit) or a short one (no attributes, larger sprites). `frames42.cjs <out> <a|b|c>` checks both also at the worst case: 8 traits, 6 skills, the longest line and name; everything fits.
 
