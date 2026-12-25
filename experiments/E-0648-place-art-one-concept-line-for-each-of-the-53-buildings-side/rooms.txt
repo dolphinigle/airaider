@@ -1674,7 +1674,7 @@ props: a great roast on a silver dish, cheesecakes, hunting tapestries, bowls of
 places: 1 30 a bit back right; 2 58 front left; 3 12 front right; 4 74 a bit back right; 5 88 front left
 art: A dining terrace with an underground lake behind it, small lamps floating on the water: the dining hall deep under a rich mercenary company's castle. The terrace is white brick with red carpets, the long table dark carved hardwood. A great roast on a silver dish, cheesecakes, hunting tapestries and bowls of grapes make every dinner a feast. The place is generous and refined.
 special: -
-= Tavern | windows | Farther back, behind all five, guests fill the tables, half their size: men and women in their forties, broad and slim.
+= Tavern | windows | Far back in the room, behind all five, guests fill the seats, all of them less than half their size: men and women in their forties, broad and slim.
 - 1 | above | Taproom
 space: a rough low taproom, one long table under its shuttered windows
 concept: A rough log taproom with a bar made of planks on barrels, and one long table cut from a single tree trunk.
@@ -1703,14 +1703,14 @@ art: A hall with a small raised stage for musicians and round tables and stools 
 front: The iron-trimmed oak bar
 special: The one at the far left stands behind the bar.
 - 4 | above | Tavern
-space: a grand room, a long carved bar in the middle of it and high-backed booths down both sides
-concept: A grand white brick room with a long carved bar of dark hardwood in the middle, and red booths down both sides.
+space: a grand room, a long carved bar along its back and high-backed booths down both sides
+concept: A grand white brick room with a long carved bar of dark hardwood along the back, and red booths full of guests down both sides.
 mood: Rich and lively.
 props: bottles of liqueur, crystal glasses, silver candlesticks, bowls of fruit
-places: 1 56 a bit back right; 2 24 front left; 3 78 front right; 4 40 a bit back left; 5 10 far back right
-art: A grand room with a long carved bar in the middle of it and high-backed booths down both sides: the tavern of a rich mercenary company's castle. The walls are white brick with tall windows, the bar dark hardwood, and the booths are covered in red leather. Bottles of liqueur, crystal glasses, silver candlesticks and bowls of fruit shine everywhere. The place is rich and lively.
+places: 1 50 up at the back right; 2 26 front right; 3 80 front left; 4 66 a bit back left; 5 10 a bit back right
+art: A grand room with a long carved bar along its back and high-backed booths down both sides, a wide open floor between them: the tavern of a rich mercenary company's castle. The walls are white brick with tall windows, the bar dark hardwood, and the booths are covered in red leather. Bottles of liqueur, crystal glasses, silver candlesticks and bowls of fruit shine everywhere. The place is rich and lively.
 front: The long carved bar
-special: The two in the middle, a bit back, stand behind the bar.
+special: The one at the back in the middle stands behind the bar.
 - 1 | underground | Taproom
 space: an old root cellar with a fire in the corner, small tables among the log props
 concept: An old earth cellar with a fire in the corner, small barrel tables among its log props, and a plank bar.
@@ -1743,10 +1743,10 @@ space: a tavern in a cavern of glowing stone, a round bar in its center
 concept: A white brick tavern in a cavern of glowing stone, with a round hardwood bar in the center and red booths against the rock.
 mood: Rich and lively.
 props: bottles of liqueur, crystal glasses, silver candlesticks, bowls of fruit
-places: 1 48 a bit back left; 2 18 front right; 3 76 front left; 4 90 far back left; 5 64 a bit back right
+places: 1 48 a bit back left; 2 18 front right; 3 76 front left; 4 90 a bit back left; 5 30 far back right
 art: A tavern in a cavern of glowing stone, with a round bar in its center: the tavern deep under a rich mercenary company's castle. The floor and pillars are white brick, the bar dark carved hardwood, and red leather booths stand against the shining rock. Bottles of liqueur, crystal glasses, silver candlesticks and bowls of fruit shine everywhere. The place is rich and lively.
 front: The round carved bar
-special: The two in the middle, a bit back, stand behind the bar.
+special: The one in the middle, a bit back, stands behind the bar.
 = Bathhouse | windows
 - 1 | above | Wash House
 space: a steamy washroom, big wooden tubs standing around a log-fired stove

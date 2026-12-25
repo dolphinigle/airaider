@@ -9,7 +9,7 @@ CALM_T = ['northerner-woman thrall-cooking idle', 'orc-man thrall-mining idle', 
 THRALLS = {'Prison', 'Thrall Mess', 'Discipline Yard', 'Captive Yard'}
 def frames(k): return list(json.load(open(f'{X}cut/{k}.json'))['frames'])
 def unit(t):   # 'orc-man smithing work' -> (sheet, frame)
-    rg, sk, f = t.split(); L = [k for k in PT if re.fullmatch(re.escape(f'{rg}--{sk}') + r'-\d+', k)]
+    rg, sk, f = t.split(); L = [k for k in PT if re.fullmatch(re.escape(f'{rg}--{sk}') + ('' if sk[-1].isdigit() else r'-\d+'), k)]   # 'unarmed-4' names one unit
     if not L: raise KeyError(t)
     k = sorted(L)[0]; fs = frames(k); f = {'windup': next((x for x in fs if 'wind' in x), f)}.get(f, f)
     if f not in fs: raise KeyError(f'{t}: {fs}')

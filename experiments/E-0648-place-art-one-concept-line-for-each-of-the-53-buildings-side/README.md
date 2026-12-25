@@ -134,9 +134,17 @@ Castle Cookhouse and Dormitory T1 (above), Stone Guard Post T2 (above, its battl
 
 **Two more, of the rows changed for the corridor ($0.22):** Tiled Wash House T3 (above) and Colosseum T4 (underground), one take each. By Haiku: water at the back, nothing across the front, floor open from side to side, the crowd small and adult. **Accepted (point 2571):** "yes all very good."
 
-**The Dormitory through its four tiers (point 2571):** T2, T3 and T4 above drawn beside T1, $0.44 with one redraw: T3's "wide raised floor at each side, two beds on each" became lofts with stairs, against one storey (point 2317), so its row now says "side by side, one low step up". Four beds in each, light 40 to 43%, floor open. Waiting for the designer.
+**The Dormitory through its four tiers (point 2571):** T2, T3 and T4 above drawn beside T1, $0.44 with one redraw: T3's "wide raised floor at each side, two beds on each" became lofts with stairs, against one storey (point 2317), so its row now says "side by side, one low step up". Four beds in each, light 40 to 43%, floor open. **Accepted (point 2581):** "yup looks good."
 
-**What the bulk costs:** 14 of 404 drawn; 390 rooms at $0.109 = $42.50, a second call for the 26 rooms with a piece in front and the 7 Prisons left $3.60, a tenth for redraws $4.60: **about $51**, some 50 minutes at eight at once. *Not tried yet:* a bar or counter lifted from a room of these rows, and the Prison's bars in two calls: one of each first, then tier 1, then 2 to 4.
+**The Tavern, two actors, four tiers above (point 2581; six rooms and eight bar cut-outs, $1.53). Waiting for the designer.**
+
+- **Cast:** the old Barkeep drank from a tankard himself, and two of the five only stood about. Now one Barkeep pours rum from high up (southerner-woman roguery-2, `work-b`: the pose still reads with the legs behind a bar) and four mercs drink. *Open:* the Barkeep's job is Negotiation, and none of the 19 Negotiation work poses looked at serves a drink one can see over a bar; it joins the jobs whose sprites show other work.
+- `cast.txt` may name one unit (`unarmed-4`). southerner-man--unarmed-4's leisure frame is cut off at its right edge in the finished sheet's cut: not used.
+- **T4 redrawn:** "a long carved bar in the middle" went from wall to wall and shut the room off (point 2563); now along the back. **T3 redrawn:** one painted guest stood as large as our people; the guests' line now says "far back … all of them less than half their size".
+- **The bar's own layer works:** `demo.py lift <id>`, one more call. "Edit the picture: keep the bar, paint all the rest magenta" came back in its place; "draw one layer of it alone" moved it 35 px once, took the shelves along once and drew it anew once. `demo.py` now lines the piece up by itself and refuses one that does not fit (over 45 of 255), and who stands lower than its foot stands in front of it.
+- **The Barkeep's place:** size from the bar (its front is about 115 cm), in the gap where the things on it hide the least.
+
+**What the bulk costs:** 18 of 404 drawn; 386 rooms at $0.11 = $42.50; the pieces in front, 22 rooms and 7 Prisons, one call and a half each, $4.80; one room in six drawn again $7: **about $54**, about an hour at eight at once. *Not tried yet:* the Prison's bars in two calls: first, then tier 1, then 2 to 4.
 
 ### NEXT, START HERE: the table is agreed (point 2571); the bulk waits for the designer's word
 
@@ -150,5 +158,5 @@ Castle Cookhouse and Dormitory T1 (above), Stone Guard Post T2 (above, its battl
 - *Claude's:* where a room has a big thing in its middle, the places leave the middle free or put somebody in front of it.
 
 1. Change only the rows the designer names, in `rooms.txt`, then `rooms.py`, `concepts.py`, the page test, and `build.py`, which writes the agreed table into docs/design/place-rooms.md.
-2. On the designer's yes to the estimate: one Tavern and one Prison, then the bulk, tier 1 first.
+2. On the designer's yes to the estimate: one Prison, then the bulk, tier 1 first.
 3. Not tried yet: the Prison in two calls (open cell first, bars alone after). `rooms.py` still writes the bars into the room's prompt.
