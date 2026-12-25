@@ -113,19 +113,19 @@ Keepers care for strange beasts, shown to paying visitors. Its gold level: Bigge
 5. **Royal Menagerie.** Golden cages on marble. Peacocks walking free, a pair of white lions on a black granite rock.
 6. **Mythical Menagerie.** A sleeping griffin behind mithril bars, a phoenix on an emerald perch, a glowing sea serpent in a tall tank.
 
-### Guest Hall / Audience Hall
+### Guild Hall / Grand Guild Hall
 
-A Steward receives your guests here, under your banner. Its gold level: Better Manners.
+The company's big open hall, where all the mercs can gather. A Steward runs it. Its gold level: Bigger Gatherings.
 
-1. **Guest Hall.** A plank table with your best chairs, a clean cloth, the company's banner nailed up behind it.
-2. **Fine Guest Hall.** A brown stone hall hung with old company banners. Carpets on the floor, a high-backed chair, a warm hearth.
-   - *Fine Carpets:* patterned carpets up to the high seat
-3. **Stately Guest Hall.** A carved high seat on a stone step, velvet banners behind it. Knights' statues, a long guest bench.
-   - *Velvet Banners:* long velvet banners behind the high seat
-4. **Audience Hall.** A carved hardwood high seat at the end of a red carpet. Coats of arms, rows of cushioned seats, a silver table.
-   - *Carved Guest Seats:* rows of cushioned hardwood seats
-5. **Royal Audience Hall.** A golden high seat on white marble steps. Black granite pillars with golden capitals, a long carpet leading up.
-6. **Legendary Audience Hall.** An emerald high seat among the pale statues of ancient kings, whose mithril crowns shine when a guest enters.
+1. **Guild Hall.** A wide empty plank floor, big enough for the whole company. The company's banner on the log wall, benches along the sides.
+2. **Fine Guild Hall.** A wide open floor under patterned carpets. Old company banners on brown stone walls, timber benches along the sides, a warm hearth.
+   - *Fine Carpets:* patterned carpets over the open floor
+3. **Stately Guild Hall.** A wide empty stone floor before a low stage. Long velvet banners behind a carved oak chair, iron candle stands.
+   - *Velvet Banners:* long velvet banners behind the stage
+4. **Grand Guild Hall.** A huge polished hardwood floor, all clear. Carved cushioned seats along the white brick walls, a red-carpeted stage, coats of arms.
+   - *Cushioned Hall Seats:* carved, cushioned seats along the walls
+5. **Royal Guild Hall.** A huge white marble floor, all clear and shining. Golden statues of the company's heroes along the sides, a black granite stage.
+6. **Legendary Guild Hall.** A huge pale stone floor with a great emerald star set in it. Mithril banners along the walls wave by themselves.
 
 ### Weapon Room / Armory
 

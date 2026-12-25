@@ -4814,3 +4814,6 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2445. **The upgrades, names and rooms of the 53 buildings are final; next, back to the concept pictures of the buildings (2026-12-25, the designer; E-0648).** Verbatim: "i think theyre fine. save and record them as final then rdy for /comapct. after this we finally go back to concepts for the buildings".
     - The upgrades of point 2438 as they stand on the page, the 51 gold levels' names, the three names changed in the review (Walled Thrall Exercise Yard, Clean Thrall Mess, Harsh Obedience Classroom) and "Legendary" at tier 6, all of which the designer was told of.
+
+2447. **The Guild Hall stays the Guild Hall: the company's big open hall (2026-12-25, the designer; replaces its pair in point 2426 and changes point 2445 for this building only).** Verbatim: "wait no, i take back guild hall"; "it should remain guild hall"; "aka a big hall for the merc. we might want to use it for certaint hings, we lack an "big open space" to do that".
+    - *Claude's:* the name stays at all six tiers with a word in front. Every tier is first of all a wide clear floor, with the furniture along the walls and nothing in front, so scenes that need the whole company or much room can use it (events, ceremonies). Its six rooms, two upgrades' sights, the third's name and the gold level's are rewritten to match.
