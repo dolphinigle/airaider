@@ -35,7 +35,7 @@ The designer (D-1103 point 2353): the relic subtypes are designed next, before l
 
 **Next:** "START HERE" below.
 
-## The effects for v6 (points 2558 to 2584): START HERE
+## The effects for v6 (points 2558 to 2587): START HERE
 
 **Settled by the designer:**
 - **Value 1★:** the 21 skills, +0.5 level a star.
@@ -59,6 +59,8 @@ For v6's builder: the Reliquary multiplies every effect (up to x1.3), so Prodigy
 - **Clean cel took three rounds** (the designer on the first: "doesnt look like clean cel at all"). Clean Cel B's own words and the sprites' `rendering` both give a soft painted render on lone objects, with an E-0585 picture attached too (Haiku 3 to 5 of 10). What helped: drop "richly detailed", ask for two tones, and say that fur, leaves, folds and wood grain are "a few big simple drawn shapes, each with one crisp shadow" (`st-celq`, 7 on the first sheet; `st-celp` is purer, 8, but plain like a sticker).
 - **Seen (Haiku):** no paste faults or broken relics. All twelve cel relics together score 6: it finds the tapestry, the ruby and the folding screen still soft and without outlines.
 - Cost of the style rounds: about $2.
+
+**The subtypes are broad (point 2587):** "instead of chair or table for furniture, add wooden or something", "so that the concept writer have more freedom". 34 x 34 looks x 2 = 2,312 drawings is accepted. Claude's list of 34 by material, in that point, waits for the designer; it replaces the 12 below.
 
 **The goal for the pictures (point 2575, the designer's):** two drawings for every pair of (subtype, effect), four relics to a sheet (nine was weighed and dropped: "9 has issues with ai not drawing them nicely").
 
