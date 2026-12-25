@@ -1,0 +1,201 @@
+# Every icon v6 needs, by meaning (the designer, 2026-12-26: "listing ALL icons needed, no exceptions"). python3 count.py counts it.
+# Sources: v5's data and every glyph in its interface code; every accepted concept screen; the v6 design pages; D-1103 points 1900 to 2582.
+# == Group | set | where it shows
+# plain line: new drawings, "; " between them, (a note in brackets) | "? " new drawings we could do without | "~ " shares a drawing named elsewhere here | "# " a plain shape, made by code, no drawing | "* " drawn already or another job's
+
+== Goods | things | stock, buildings, needs, Market, side quests
+Vegetables; Grain; Flax; Fruit; Flowers; Smokeleaf; Eggs; Milk; Hides; Herbs; Fish; Mushrooms; Wood; Water; Sand; Clay; Stone; Ore; Salt; Planks; Rope; Linen; Rags; Leather; Hats; Iron; Oil; Bandages; Gruel; Juice; Honey; Mana; Parchment; Games
+Meat; Wool; Fertilizer; Bones; Bricks; Coal; Woodenware; Furniture; Practice weapons; Basic clothes; Boots; Iron tools; Chains; Lye; Salve; Pipeweed; Soup; Sugar; Meal; Grog; Mead; Charms; Candles; Runestones; Ink; Rugs; Art; Pottery
+Cushions; Glassware; Buckles; Cloak; Gloves; Velvet; Cages; Armaments; Steel; Soap; Bombs; Dye; Acid; Potion; Sweet resin; Bread; Cheese; Jerky; Preserved food; Beer; Wine; Moonshine; Incense; Holy water; Magic scrolls; Books; Figurines
+Mandrake; Silk; Beasts; Hardwood; Gems; Luxury furniture; Fine clothes; Fine boots; Steel tools; Armour; Machinery; Fine armaments; Fragrance; Growth serum; Elixir; Lotions; Medicines; Tea; Opium; Feast; Roast; Sweets; Mulled wine; Liqueur; Spirit essence; Lightning essence; Frost essence; Fire essence; Dark essence; Tomes; Jewelry; Fine art
+? Winterwear; Wands; Fine wands
+~ every good's switch, need item, upgrade and price = the good; every "Farm: soap" kind of upgrade = the good
+* goods of tiers 5 and 6 (gold, mithril): ideas only, not decided
+
+== Buildings | things | build menu, fort, relics, who works where
+Gate; Library; Colosseum; Salon; Tournament Grounds; Museum; Garden; Zoo; Guild Hall; Armory; Port; Farm; Pasture; Hunter's Lodge; Work Yard; Mine; Workshop; Tailor; Smithy; Alchemy Lab; Apothecary; Kitchen; Brewery; Shrine; Mage Tower; Scriptorium; Atelier
+Mess Hall; Tavern; Bathhouse; Laundry; Infirmary; Common Room; Dormitory; Prison; Torture Chamber; Pillory Hall; Watchtower; Thrall Mess; Discipline Yard; Captive Yard; Captive Market; Captive Classroom; War Room; Arsenal; Inn; Reliquary; Training Ground; Training Pit; Market; Contracts Office; Warehouse; Embassy
+# the tier: a numeral on a small hanging banner (point 2208)
+
+== Skills and attributes | things | units, quests, buildings, relics
+Melee; Ranged; Magic; Spirit
+Nature; Athletics; Mining; Cooking; Crafting; Tailoring; Survival; Artistry; Negotiation; Leadership; Intimidation; Lore; Smithing; Roguery; Animal Handling; Doctor; Alchemy
+Strength; Dexterity; Intelligence; Charisma; Constitution
+
+== Peoples, bodies, marks | things | trait tags
+Northerner; Westerner; Easterner; Southerner; Wolfkin; Catkin; Elf; Dragonkin; Orc
+Man; Woman; Straight; Bisexual; Gay; Asexual
+Strong; Weak; Tough; Frail; Nimble; Clumsy; Clever; Dim; Tall; Short; Handsome; Very Handsome; Beautiful; Very Beautiful; Ugly; Very Ugly; Scarred; Sharp-eyed; Avatar
+# body type and height: grey words (point 2412)
+
+== Personality and mood | things | trait tags
+Brave; Craven; Calm; Wrathful; Chaste; Lustful; Kind; Cruel; Honest; Deceitful; Diligent; Lazy; Greedy; Temperate; Humble; Proud; Patient; Reckless; Stubborn; Fickle; Gregarious; Quiet; Zealous; Cynical
+Optimist; Sanguine; Pessimist; Depressive
+
+== Backgrounds | things | trait tags
+Apprentice; Artist; Assassin; Attendant; Bandit; Cook; Courtier; Craftsman; Engineer; Entertainer; Farmer; Fighter; Freed thrall; Healer; Hunter; Jailer; Knight; Laborer; Mercenary; Merchant; Monk; Noble; Nomad; Officer; Official; Priest; Sailor; Scholar; Scientist; Shaman; Smith; Soldier; Tailor; Thief; Thug; Wanderer; Witch; Wizard
+
+== Fighting styles | things | trait tags
+Weapon and shield; Single weapon; Dual wield; Two-handed, heavy; Two-handed, graceful; Polearm; Unarmed; Natural weapons; Beast form; Bow; Crossbow; Firearm; Throwing; Unorthodox; Animal companion; Elemental; Fire; Frost; Lightning; Dark; Blood; Draconic; Nature; Fae; Holy; Faith
+
+== Injuries | things | unit page, Infirmary
+Arm; Leg; Head; Face; Chest
+
+== Damage types | things | quests, units, foes
+Physical; Fire; Frost; Lightning; Dark; Spirit
+~ "to Fire" and so on on an attack = the damage type
+
+== Needs | things | Morale, Terror, unit page
+Food; Drink; Baths; Clothes; Medicine; Fun; Room
+Thralls' food; Discipline; Wellbeing
+
+== Factions | things | quests, Embassy, map, favour
+Northern Jarldom; Western Kingdom; Eastern Empire; Southern Isles; Orc Horde; Dragon Throne; Wolfkin Tribes; Elven Woods; Catfolk Bazaar
+War; Military alliance; Trade war; Trade alliance; Cold war; Intelligence alliance
+In their debt
+# rings, ribbons and counts round an emblem
+* quest papers, envoys, homes (E-0673)
+
+== Quest and elite mods | things | quests, foes
+Regenerating; Vampiric; Thorns; Mirrored; Ethereal; Ambush; Fire-touched; Frost-touched; Storm-touched; Iron-skinned; Hex-skinned; Radiant-skinned
+Undying; Ironclad; Frenzied; Herculean
+
+== Attack changes | things | unit page, foes
+Potent; Keen; Quick; Heavy; Guarded; Leeching; Poisonous; Stunning; Weakening; Strengthening; Berserking; Executioner; Slow Start; Lumbering
+Strong; Dexterous; Clever; Charming; Hardy
+
+== Abilities | things | a boss's entrance, unit page
+? Attack; Heavy Attack; Quick Attack; Cleave; Slow Cleave; Double Attack; Area Attack; Slow Area Attack; Stun; Area Stun; Weaken; Area Weaken; Mark; Guard; Shield Wall; Brace; Spikes; Self Heal; Heal; Ward; Rally; Inspire; Empower; Damage over time; Pure damage over time; Slow damage over time; Area damage over time; Execute; Berserk
+
+== Battle items | things | Arsenal, assignment, mid-quest
+Climbing rope; Whetstone; Padded jack; Map; Healing draught; Smelling salts
+Venom coating; Corrosive coating; Soulbane coating; Melting coating; Withering rite; Null ward; Vigil charm; Fire ward scroll; Frost ward scroll; Storm ward scroll; Shrapnel Bomb; Spirit Bomb; Dark Bomb; Turn undead scroll; Chilling elixir; Blinding smoke
+
+== Prizes and items | things | loot, Warehouse, quests
+Healing Potion; Raise a star; Raise a random skill; Raise the best skill; Risky star raise; Skill training (any skill); Random skill training; Add a craft skill; Add a fighting skill; Risky new skill; Trade attributes; New attack; Remove a skill; Reroll orb; Exalt orb
+Recruit (a cloaked figure); Captive (a covered cage); Relic (a covered shape); Lootbox; Blueprint; New race to find (blueprint); Decoration; Goods as a prize (a crate); Manpower +1
+~ a training book or star raise for one skill = the book or star with that skill's icon
+* the 15 opened and closed boxes; the painted loot card pictures: gold twice, potion, three books
+
+== Relics | things | relic page, unit page
+Furniture; Clothing; Metalwork; Baubles; Literature; Artwork
+Uses fewer goods; All skills; All attributes; Squad leader; Prodigy fighter
+~ the other 61 effects = skills, buildings, attributes, damage, HP, Morale
+* the relics' own pictures (E-0660)
+
+== Moodlets | things | unit page, Morale, paper
+? With a friend; Beside a rival; My love; Fell in love; Got married; At the wedding; Dumped; Divorced; Broke it off; A friend is gone; Heartbroken; Family is gone; Kin in chains; Good riddance; Raided; Letter from home; Bad news; Homesick; News from home; Worried; Lights in the sky; A good song; Warm spell; Blossom week; Holy day; Grey week; Howling nights; Bad dreams; Dread hum; A good week at work; A bad week at work
+
+== Weather and seasons abroad | things | quests, This Week, paper
+Blood Moon; Dread Fog; Favourable Omens; Blizzard; Thaw Roads; Rockfall; Ore Rush; Overgrowth; Hunting Season; Sandstorm; Caravan Season; Floods; Fishing Fair; Bandit Summer; Harvest Fair; Market closed
+Foes stronger; Pays more; Squad weaker
+
+== Company numbers | interface | top bar, week, everywhere
+Gold; Prestige; Morale; Terror; Control; Defiance; Manpower; Captives held; Beds; Work; Income; Wages; Healing fee; Price of a captive; Obedience; Experience; HP; Damage; Damage taken; Critical hit; Dodge; Healing done; Kills; Injuries; Gold lost; Spoilage; AI credit; Creation points; Effectiveness; Special bonus; Staff's service; Next prize
+Good mood; Bad mood
+~ relic value, sale, inflation = Gold; beds in the Infirmary, cells = Beds, Captives held; stock = Goods menu
+
+== Time | interface | top bar, calendar, deadlines
+Spring; Summer; Autumn; Winter; Weeks left (hourglass); Deadline of a threat (candle); Calendar; Next event; End week; Grace weeks
+~ food halt in winter = Winter; closing, opening or arriving in n weeks = Weeks left
+# never (infinity sign)
+
+== Menus and layers | interface | fort
+Build; Goods; Quests; Paper; Map; Market menu; Roster; Week plan; Items; Relics; Unknowns; Report; Lootboxes; Factions; Conditions; Goals; Chronicle; Memories; Talk; Settings
+? The fallen
+Pretty view; Jobs; Toggles; Decorate; Data view
+~ Market = the building; Relations = Friends; Prestige, Morale, Terror open from their own icons
+
+== Parts of the build menu and tabs | interface | build menu, buildings
+Prestige buildings; Gatherers; Workshops; Morale buildings; Captive buildings; Quest buildings; Tiles; Upgrades; Rooms; Comforts
+
+== Buttons | interface | everywhere
+Send; Clear; Auto; Skip; Quest log; Uncover; Open a box
+Hire; Capture; Dismiss; Let go; Make a thrall; Win over; Back to the pens; Train; Train then sell; Keep, no training; Train first
+Give; Take off; Sell; Buy; Order; Combine relics; Edit; Delete; Say; Do; New picture; Poses and faces; AI painting; Screenshot; Random (die)
+Build here; Dig; Move a room; Demolish; Paint a tile; Clear a tile; Buy a tile; Keep in stock; Make this first; Buy when short; Everyone; Chosen people; New recruits too; Show locked; Hide locked
+Lend a merc; Deliver goods; Hand over a captive; Hand over a relic; Supply contract
+~ swap = Give; aimed at, hunt for = Target; teach = Train; promote = Raise a star
+# undo, sort, close, tick, cross, plus, minus, play, pause, speeds, back, next, fold, more, zoom, drag, search, checkbox
+
+== What a unit is or does | interface | cards, tray, roster
+Merc; Thrall; Captive; Not hired yet; Trained captive
+On a quest; On loan; In the squad; Idle; Resting; In a sickbed; Teaching; Studying; Being made a thrall or won over; Guarding
+Hurt; Not treated; Healed; Hungry; Thirsty; Will leave; Leaves this week; On the run; Escaped; Sold; Held back; Best of the squad (MVP); Wanted by a side quest; No relic; Front of the line; Back of the line
+~ at work = the building's icon; new skill star = Raise a star
+# level up, can level, lost levels, MAX, main skill, missing skill, good or bad place, empty seat
+* the painted shields of merc, thrall and captive (point 2442): kept as accepted, or redrawn here
+
+== States of things and buildings | interface | buildings, goods, upgrades
+Locked; Being built; Blueprint needed; Needs attention; Short of a good; Out of stock; Switched off; Spoils; At rest; Closed; New; Worker's place; Patient's place; Event in this room
+# worked, part worked, blocked, can buy, bought, off, some only, low efficiency, rising, falling, counts
+
+== Upgrades of their own | interface | building trees
+Fine supplies; Lavish supplies; Tier 5; Own comforts; Fine own comforts; Lavish own comforts; Another Dormitory; Another Prison; Iron Locks; Leg Irons; Night Patrols; Wanted notice; Kin notice; Sharp notice; Exact notice; Second Request; Second Offer; Medium quests; Hard quests; Nightmare quests; Reward targeting; Strong lean; Super lean; Do not drop; Winter Stall; Combinator; Guild Vaults
+~ a worker's slot (27 names) = Worker's place; Bombs, Scrolls, Coatings, Blessings and the ten single items = the battle item; a good's upgrade = the good; Auto tiles = Auto
+
+== Quest and route | interface | board, assignment, mid-quest, week
+Difficulty (a skull, one to four); Seat; Thralls welcome; A merc must come; Injury chance; Fight; Rest; Boss; Elite; Hoard; Foe unknown; Fails the quest
+Opens the way; Wounds; Injures; Heals; Strengthens; Weakens
+Raid; Escape attempt; Conflict quest; Company's own work; Quest level; Retreat; Quest failed; Item that helps here
+Even mix; Mostly gold; Mostly recruits; Mostly captives; Mostly relics; Mostly goods; Target
+~ a check = its skill; its prize = the prize; four kinds of side quest = their buttons
+# the win ring and wax stamp, seats filled, done, lost, weak, resists, brass pin, dotted route
+* a foe's face on the route (from its splash)
+
+== Marks in a fight | interface | mid-quest
+Bleeding; Burning; Frozen; Shocked; Rotting; Holy burn; Poisoned; Weakened; Strengthened; Stunned; Slowed; Marked; Shielded; Regenerating; Enraged; Thorns up; Knocked out
+# words over a hit, health bars
+
+== Paper and events | interface | paper, calendar, This Week
+Fort attacked; Festival; Wedding; Kin found; Year with us; Envoy comes; Someone joins; Someone leaves; Goods arrive; Extra quest; Extra side quest; Building opens; Milestone; Story; Study time; Favour; Good event; Bad event; Event over
+~ output up or down = Work with an arrow; conditions = Weather and seasons abroad
+
+== Bonds | interface | relations, paper
+Friends; Rivals; Lovers; Married; Family; Broke up; Made peace; Drifted apart
+
+== Map | interface | world map
+Our fort; Squad on the road; Place in trouble; Place won
+~ a faction's home = its emblem; a quest = its difficulty
+
+== Settings, sound, saves | interface | settings, title
+Sound; Sound off; Voices; Effects; Ambience; Music; Save; Load; New company; Title screen; AI writer; AI artist; AI off; Credits; Information; Help; Language; Controls; Screen; Quit
+~ game difficulty = Difficulty; seed = Random
+* the game's logo and Steam's pictures (last of all, point 2567)
+
+== Goods tiles | tiles | production buildings
+Farm: Vegetables*, Grain*, Flax*, Fruit*, Flowers*, Smokeleaf*, Mandrake*
+Pasture: Eggs, Milk, Meat, Wool, Fertilizer, Bones, Silk
+Hunter's Lodge: Hides, Herbs, Fish, Mushrooms, Beasts
+Work Yard: Wood, Water, Sand, Clay, Bricks, Hardwood
+Mine: Stone, Ore, Coal, Salt, Gems
+Workshop: Woodenware, Planks, Rope, Furniture, Practice weapons, Cushions, Luxury furniture, Glassware
+Tailor: Linen, Rags, Leather, Basic clothes, Boots, Hats, Buckles, Cloak, Gloves, Velvet, Fine clothes, Fine boots
+Smithy: Iron*, Iron tools*, Chains*, Cages*, Armaments*, Steel*, Steel tools*, Armour*, Machinery*, Fine armaments*
+Alchemy Lab: Oil, Lye, Soap, Fragrance, Bombs, Dye, Acid, Growth serum, Elixir
+Apothecary: Lotions, Bandages, Salve, Pipeweed, Potion, Sweet resin, Medicines, Tea, Opium
+Kitchen: Gruel, Soup, Sugar, Meal, Bread, Cheese, Jerky, Preserved food, Feast, Roast, Sweets
+Brewery: Juice, Grog, Mead, Beer, Wine, Moonshine, Mulled wine, Liqueur
+Shrine: Honey, Charms, Incense, Candles, Holy water, Spirit essence
+Mage Tower: Mana, Runestones, Magic scrolls, Lightning essence, Frost essence, Fire essence, Dark essence
+Scriptorium: Parchment, Ink, Books, Tomes
+Atelier: Jewelry, Games, Rugs, Figurines, Art, Fine art, Pottery
+
+== Embassy, empty and winter tiles | tiles | Embassy, every tiled building
+Embassy wagons: Jarldom, Kingdom, Empire, Isles, Horde, Throne, Tribes, Woods, Bazaar
+Empty: Farm*, Pasture, Hunter's Lodge, Work Yard, Mine, Workshop, Tailor, Smithy*, Alchemy Lab, Apothecary, Kitchen, Brewery, Shrine, Mage Tower, Scriptorium, Atelier, Embassy
+Winter: Farm, Pasture, Hunter's Lodge
+
+== Second recipe tiles | tiles | the same good made of something else; the three goods for later scenarios
+? Tailor: Winterwear
+? Mage Tower: Wands, Fine wands
+? Pasture: Milk 2, Meat 2, Wool 2, Bones 2
+? Tailor: Basic clothes 2, Hats 2, Cloak 2
+? Smithy: Iron 2
+? Alchemy Lab: Oil 2, Dye 2, Acid 2
+? Kitchen: Gruel 2, Soup 2, Meal 2, Meal 3, Meal 4, Preserved food 2, Feast 2
+? Brewery: Moonshine 2
+? Scriptorium: Parchment 2
+? Atelier: Figurines 2
+# NOT NEEDED IN V6, by the designer's rulings: Power (2414); Hunt, Best fit, Pin (2346); workers' faces on tiles (2196); a warning for a busy merc (1930); zoom, minimap and alert tabs on the fort (2067); "Won" (2164); relic slots on rooms; the icon key, the AI log; the Disable switch (2533).
+# WORDS OR PAINT, not icons: rarity (a painted band), body type and height, thralls' dispositions, foe types and archetypes (the foe's face), hits in a fight.

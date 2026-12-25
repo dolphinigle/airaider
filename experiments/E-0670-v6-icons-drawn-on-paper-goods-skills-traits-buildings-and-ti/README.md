@@ -12,11 +12,13 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 ## START HERE (2026-12-26): back to the icons
 
-**Settled:** icons are colour woodcuts (point 2559), a building's icon is one object (2553), four icons a call (2554), work tiles are square colour woodcuts on the accepted dark building screens (2576, 2577); paper and borderless building screens were tried and refused (rounds 4, 5).
+**Settled:** icons are colour woodcuts (points 2559, 2582), a building's icon is one object (2553), four icons a call (2554), work tiles are square colour woodcuts on the accepted dark building screens (2576, 2577); paper and borderless building screens were tried and refused (rounds 4, 5).
 
-**Next:** 1. the list of every icon v6 needs (goods, skills, traits, attributes, resources, buildings, moods, weeks, arrows, buttons) and every work tile not drawn yet, read out of v5 and the concept screens, with a count and a price at $0.11 a sheet of four, for the designer to check (statistics and samples, not a table to read). 2. **Draw only on the designer's word**; one sheet first. Wording: `prompts.py` (`icons4()` icons, `C` tiles); run `python3 api.py jobs-X.txt`.
+**The list is made (2026-12-26), waiting for the designer:** `icons.txt` (every icon by meaning, 35 groups; its head explains the marks), counted and checked against v5's names by `python3 count.py`: **910 to draw** (474 things of the world, 305 interface, 131 work tiles; 19 tiles are drawn), 88 more we could do without (31 moodlets, 29 abilities, 21 second recipe tiles, three goods for later scenarios with their tiles, the fallen), 228 sheets of four: about $14 at 1024 px, $27 at 2048 px, a tenth redrawn. It is the first tab of the page. Sources: v5's data and interface code, all accepted concept screens, the v6 design pages, D-1103 points 1900 to 2582. Asked: sheet size, the 88, the painted shields, anything missing.
 
-**In hand:** the way-b sheet `ic-b` (sixteen icons on one sheet, sizes uneven: redraw in fours), 18 work tiles (`c4-*`), and three woodcut sheets the designer has not seen: `w-bld`, `w-bld-s` (buildings), `w-mix`. The page: https://claude.ai/artifact/JafyBmXdRtF4XQ5yH9rz8p. The font: FT-129. Cost so far $1.37.
+**Next, only on the designer's word:** a short line for each picture (what it shows; each meaning its own object, for v5 uses one emoji for many), one sheet first, then the rest. Wording: `prompts.py` (`icons4()` icons, `C` tiles); run `python3 api.py jobs-X.txt`.
+
+**In hand:** the way-b sheet `ic-b` (sixteen icons on one sheet, sizes uneven: redraw in fours), 18 work tiles (`c4-*`), and three woodcut sheets first shown with the list: `w-bld`, `w-bld-s` (buildings at 2048 and 1024 px), `w-mix`. The page: https://claude.ai/artifact/JafyBmXdRtF4XQ5yH9rz8p. The font: FT-129. Cost so far $1.37.
 
 ## Question
 

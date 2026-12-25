@@ -1090,7 +1090,7 @@ The designer (2026-12-25), on whether every level-up should have its own picture
 
 ## FT-129 — v6: icons drawn on paper, and a font that fits them
 
-**Status:** icons started in E-0670: colour woodcut picked (point 2559), the work tiles' look accepted (point 2577); NEXT the list of all icons with a price, for the designer; the font waits · **Reported:** 2026-12-25 (D-1103 points 2524, 2525)
+**Status:** icons started in E-0670: colour woodcut picked (point 2559), the work tiles' look accepted (point 2577); the list of all icons made (910 pictures, E-0670 `icons.txt`), waiting for the designer's word to draw; the font waits · **Reported:** 2026-12-25 (D-1103 points 2524, 2525)
 
 - **Icons:** every icon of the v6 interface (goods, skills, traits, gold, Prestige, Morale, Terror, weeks, arrows) in the style of the end of the week's version A, "looks like drawn on paper". The model: `docs/img/concept-art/paper/icons-on-paper.jpg`; the rule: design/ui-language.md, principle 13. v5's painted icons and the inline SVG icons of the concept mocks are stand-ins until then. First one sheet of a few icons for the designer, then the list, then all.
 - **Font:** one with a free licence for a Steam game (OFL) close to the lettering in version A (`experiments/E-0669-*/raw/pics/dr-a2.png`): compare a handful side by side on the real screen, with numbers, minus signs and accents; Spectral is the stand-in.
