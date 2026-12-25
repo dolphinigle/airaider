@@ -7,6 +7,8 @@ for r in rows('concepts.txt'):
     if r[-1]: b = r[0]
     else: CON[b, r[0]] = r[1]
 OPEN = {'Captive Yard'}
+# the outdoors is cut out for the game's own panorama (points 2258, 2263, 2498); E-0651's wording, open.py cuts it
+MAG = {False: 'Wherever the outdoors would show through a window or an opening, paint flat, even magenta, #FF00FF, instead.', True: 'There is no back wall, and the sky and all the land beyond the railing are gone: flat, even magenta, #FF00FF, fills their whole place.'}
 # each part: (whose words: the row's, the fixed lines', or a fixed line with the row's words in it; text)
 def parts(b, head, n, r):
     what, guests, front = head; _, needs, mood, props = r; op = b in OPEN; c = CON[b, n]; pl = 'yard' if op else 'room'; *a, z = [x.strip() for x in props.split(',')]
@@ -15,7 +17,7 @@ def parts(b, head, n, r):
       ('mix', f"Make it richly detailed and full of things that belong there; {', '.join(a)} and {z} are only a few of them."),
       ('mix', "The attached picture only shows how big our people are, and roughly where five of them will stand later. " + ('' if needs == '-' else needs + ' ') + f"Build the {pl} to their size; furniture and things may stand right behind and beside them. Leave the five out, with everything they hold or work at. " + ('Nobody is in the picture.' if guests == 'nobody' else guests)),
       ('fixed', '\n'.join(ST[k] for k in ('rendering', 'setting', 'lighting', 'constraints'))),
-      ('fixed', f"Bright, vibrant and clearly lit. The {'ground' if op else 'floor'} runs level to the bottom edge" + ('.' if op else '; the back wall is one very tall storey that fills the whole top edge.'))]
+      ('fixed', f"{MAG[op]} Bright, vibrant and clearly lit. The {'ground' if op else 'floor'} runs level to the bottom edge" + ('.' if op else '; the back wall is one very tall storey that fills the whole top edge.'))]
 def every():
     h = None
     for r in rows('picture.txt'):

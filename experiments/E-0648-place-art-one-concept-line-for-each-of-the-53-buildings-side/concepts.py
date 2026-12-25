@@ -58,15 +58,15 @@ for l in open(f'{here}/places.txt'):
     p = [x.strip() for x in l.strip('= \n').split('|')]
     if l[0] == '=': r = tuple(p); PL[r] = []
     elif l[0] != '#' and l.strip(): PL[r].append(p)
-def tab(rows): return '<div class="tw"><table class="pl"><tr>' + ''.join(f'<th>{x}' for x in ('Place', 'Who', 'Animation', 'Across', 'Feet', 'Size', 'Faces', 'Stands on', 'Words for the painter')) + '</tr>' + ''.join('<tr>' + ''.join(f'<td>{e("" if x == "-" else x)}' for x in p[1:]) + '</tr>' for p in rows) + '</table></div>'
-IMG = {'Mage Tower': 'mage', 'Captive Yard': 'yard'}; o = ''
+def tab(rows): return '<div class="tw"><table class="pl"><tr>' + ''.join(f'<th>{x}' for x in ('Place', 'Who', 'Animation', 'Across', 'Feet', 'Size', 'Faces', 'Stands on')) + '</tr>' + ''.join('<tr>' + ''.join(f'<td>{e("" if x == "-" else x)}' for x in p[1:]) + '</tr>' for p in rows) + '</table></div>'
+NOTE = {'Captive Yard': '<p>This picture is wrong: it has a back wall, and it will be drawn again. It stays here to show two people scaled down.</p>'}; IMG = {'Mage Tower': 'mage', 'Captive Yard': 'yard'}; o = ''
 from PIL import Image, ImageDraw, ImageFont
 for (b, n), rows in PL.items():
     k = IMG[b]; im = Image.open(f'{here}/raw/concepts/{k}-people.jpg').convert('RGB'); d = ImageDraw.Draw(im); ft = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 58)
     for p in rows:
         if p[0] == 'final': x, y = float(p[4])*25.6, min(float(p[5])*14.4, 1385); d.ellipse([x-46, y-46, x+46, y+46], fill=(163, 34, 43), outline=(255, 255, 255), width=6); d.text((x, y), p[1], font=ft, fill=(255, 255, 255), anchor='mm')
     im.save(f'{here}/raw/concepts/{k}-places.jpg', quality=88)
-    o += f'<section><h2>Example: {e(n)}</h2><button class="im"><img src="{k}-places.jpg" alt="{e(n)} with its five places numbered" width="2560" height="1440"></button><h3 class="s">Final: what the game reads</h3>{tab([p for p in rows if p[0] == "final"])}<h3 class="s">Plan: before the drawing</h3>{tab([p for p in rows if p[0] == "plan"])}</section>'
+    o += f'<section><h3 class="s">{e(n)}</h3>{NOTE.get(b, "")}<button class="im"><img src="{k}-places.jpg" alt="{e(n)} with its five places numbered" width="2560" height="1440"></button>{tab(rows)}</section>'
 page = page.replace('{{PLACES}}', o)
 os.makedirs(f'{here}/raw/concepts', exist_ok=True)
 open(f'{here}/raw/concepts/index.html', 'w').write(page)
