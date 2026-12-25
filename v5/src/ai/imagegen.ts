@@ -4,7 +4,9 @@ export const IMAGE_MODEL_26 = 'gpt-image-2.6-sunburst';
 export type ImageModel = typeof IMAGE_MODEL | typeof IMAGE_MODEL_26;
 export type GptQuality = 'low' | 'medium' | 'high';
 export type ImageGen = { provider: 'gpt'; model: ImageModel; quality: GptQuality };
-export const DEFAULT_IMAGE_GEN: ImageGen = { provider: 'gpt', model: IMAGE_MODEL, quality: 'medium' };
+/** D-1103 point 2455: what v6's art was drawn with, so a unit liked in play is of the same quality. */
+export const DEFAULT_IMAGE_GEN: ImageGen = { provider: 'gpt', model: IMAGE_MODEL_26, quality: 'high' };
+export const DEFAULT_IMAGE_PICK = 'gpt-26-high';
 
 // Preserve existing preference IDs for 2.5.
 export const IMAGE_GEN_PICKS = ([IMAGE_MODEL_26, IMAGE_MODEL] as const).flatMap(model =>
@@ -29,9 +31,10 @@ export const imageGenModel = (g: ImageGen): string => `${g.model} ${g.quality}`;
 // Sonnet and Haiku through the claude CLI (the subscription); Grok is grok-4.3 at low reasoning through the xAI API (XAI_API_KEY); Grok
 // (subscription) through the grok CLI.
 // D-1103 point 1562 (the designer: "it should provide the same option as ai writer PLUS groks"): the AI writer's five, then the two Groks
-export type ArtWriter = 'luna' | 'sonnet' | 'haiku' | 'codex-luna' | 'codex-sol' | 'grok' | 'grok-sub';
-export const DEFAULT_ART_WRITER: ArtWriter = 'luna';
+export type ArtWriter = 'opus' | 'luna' | 'sonnet' | 'haiku' | 'codex-luna' | 'codex-sol' | 'grok' | 'grok-sub';
+export const DEFAULT_ART_WRITER: ArtWriter = 'opus';
 export const ART_WRITER_PICKS: { id: ArtWriter; label: string; note: string }[] = [
+  { id: 'opus', label: 'Opus', note: 'the claude CLI, your Claude subscription; the default, v6\'s writer' },
   { id: 'luna', label: 'Luna', note: 'gpt-6-luna, OpenAI key, about $0.002 a write' },
   { id: 'sonnet', label: 'Sonnet', note: 'the claude CLI, your Claude subscription' },
   { id: 'haiku', label: 'Haiku', note: 'the claude CLI, your Claude subscription' },

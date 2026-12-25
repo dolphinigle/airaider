@@ -4,7 +4,7 @@
 
 import { LOOK_MAX } from '../engine/index';
 import type { LookEdits, LookField, LookKey, PoseKey } from '../engine/types';
-import type { ArtSpec } from './build';
+import type { ArtSpec, SpriteArt } from './build';
 
 export { LOOK_MAX };
 
@@ -18,22 +18,22 @@ export const DEFAULT_FACES = {
 /** D-1103 point 1401 (a full background since point 1599): the splash's scene when the look names none (an older look): what the splash prompt draws then. */
 export const DEFAULT_VIGNETTE = 'where they are (the place the pose names, else a place that fits them), up to the room they are in';
 const MOOD_KEYS = ['neutral', 'happy', 'serious', 'shocked'] as const;
-const PLAIN_KEYS = ['name', 'body', 'face', 'expression', 'personality', 'details', 'clothes', 'gear', 'vignette'] as const; // vignette: D-1103 point 1401
+const PLAIN_KEYS = ['name', 'body', 'face', 'expression', 'personality', 'details', 'clothes', 'gear', 'vignette', 'animal', 'tail'] as const; // vignette: D-1103 point 1401
 
 /** The look lines in the card's order: each key, its edit field and its label. */
 export const LOOK_ROWS: readonly { key: LookKey; field: LookField; label: string }[] = ([
-  ['name', 'Concept'], ['body', 'Body'], ['face', 'Face'], ['expression', 'Expression'], ['personality', 'Personality'], ['details', 'Details'],
+  ['name', 'Concept'], ['body', 'Body'], ['animal', 'Animal'], ['face', 'Face'], ['tail', 'Tail'], ['expression', 'Expression'], ['personality', 'Personality'], ['details', 'Details'],
   ['clothes', 'Clothes'], ['gear', 'Gear'], ['colours', 'Colours'], ['pose', 'Splash pose'], ['vignette', 'Splash scene'],
   ['neutral', 'Calm face'], ['happy', 'Happy face'], ['serious', 'Serious face'], ['shocked', 'Shocked face'],
 ] as const).map(([key, label]) => ({ key, field: `look${key.charAt(0).toUpperCase()}${key.slice(1)}` as LookField, label }));
 
-/** D-1103 point 1258: the sprite pose lines in the sheet's order (sheetPrompt), each key (also its edit field) and its label; where it
- *  sits in the spec's poses (a slot, or rest's and work's pose, a and b). */
-export const POSE_ROWS: readonly { key: PoseKey; field: PoseKey; label: string; slot: string; part?: 'pose' | 'a' | 'b' }[] = ([
-  ['poseIdle', 'Idle', 'idle'], ['poseLeisure', 'Leisure', 'leisure'], ['poseRest', 'Rest', 'rest', 'pose'], ['poseRestA', 'Rest A', 'rest', 'a'], ['poseRestB', 'Rest B', 'rest', 'b'],
-  ['poseSerious', 'Serious', 'serious'], ['poseHurt', 'Hurt', 'hurt'], ['poseVictory', 'Victory', 'victory'],
-  ['poseWork', 'Work', 'work', 'pose'], ['poseWorkA', 'Work A', 'work', 'a'], ['poseWorkB', 'Work B', 'work', 'b'], ['poseWalk', 'Walk', 'walk'] /* D-1103 point 1371: empty, the stock walk */, ['poseWindup', 'Wind-up', 'windup'], ['poseAttack', 'Attack', 'attack'],
-] as const).map(([key, label, slot, part]) => ({ key, field: key, label, slot, ...(part ? { part } : {}) }));
+/** D-1103 points 1258, 2455: the sprite lines in the sheet's order (v6's, sheetPrompt), each key (also its edit field), its label and its
+ *  field in the spec's sprites. */
+export const POSE_ROWS: readonly { key: PoseKey; field: PoseKey; label: string; line: keyof SpriteArt }[] = ([
+  ['poseIdle', 'Idle', 'idle'], ['poseSad', 'Sad', 'sad'], ['poseLeisure', 'Leisure', 'leisure'], ['poseRest', 'Rest', 'rest'], ['poseSurprised', 'Surprised', 'surprised'], ['poseTorn', 'Torn clothes', 'torn'],
+  ['poseAngry', 'Angry', 'angry'], ['poseTalk', 'Talk', 'talk'], ['poseCelebrate', 'Celebrate', 'celebrate'], ['poseWorkA', 'Work A', 'a'], ['poseWorkB', 'Work B', 'b'], ['poseOther', 'Silhouette at work', 'other'],
+  ['poseWalk', 'Walk, carrying', 'carry'], ['poseWindup', 'Wind-up', 'windup'], ['poseAttack', 'Attack', 'attack'],
+] as const).map(([key, label, line]) => ({ key, field: key, label, line }));
 
 /** The colour scheme as the splash prompt says it: "crimson, bone white and black". */
 export const colourText = (cs: ArtSpec['colors'] | undefined): string =>
@@ -55,13 +55,10 @@ export function lookText(sp: Partial<ArtSpec> | Record<string, unknown> | undefi
   return out;
 }
 
-/** D-1103 point 1258: every sprite pose line a spec holds, as the sheet prompt reads it (a missing wind-up: none, the prompt's stock one). */
+/** D-1103 point 1258: every sprite line a spec holds, as the sheet prompt reads it (none on a look drawn before point 2455). */
 export function poseText(sp: Partial<ArtSpec> | Record<string, unknown> | undefined): LookEdits {
-  const p = ((sp ?? {}) as Partial<ArtSpec>).poses as Record<string, unknown> | undefined, out: LookEdits = {};
-  for (const r of POSE_ROWS) {
-    const at = p?.[r.slot], v = r.part ? (at && typeof at === 'object' ? (at as Record<string, unknown>)[r.part] : undefined) : at;
-    if (typeof v === 'string' && v.trim()) out[r.key] = v;
-  }
+  const a = ((sp ?? {}) as Partial<ArtSpec>).sprites?.art, out: LookEdits = {};
+  for (const r of POSE_ROWS) { const v = a?.[r.line]; if (typeof v === 'string' && v.trim()) out[r.key] = v; }
   return out;
 }
 
@@ -81,10 +78,6 @@ export function applyLookEdits<T extends Partial<ArtSpec>>(sp: T, e: LookEdits |
   if (x1 && x0 && ps?.includes(x0)) out.poses = { ...sp.poses, splash: ps.replace(x0, x1) } as ArtSpec['poses'];
   const p = v('pose'); if (p) out.poses = { ...(sp.poses ?? {}), splash: p } as ArtSpec['poses'];
   if (MOOD_KEYS.some(m => v(m))) out.faces = { ...(sp.faces ?? {}), ...Object.fromEntries(MOOD_KEYS.flatMap(m => (v(m) ? [[m, v(m)!]] : []))) };
-  if (pe.length) {
-    const poses = { ...(out.poses ?? {}) } as Record<string, unknown>;
-    for (const r of pe) poses[r.slot] = r.part ? { ...((poses[r.slot] ?? {}) as object), [r.part]: v(r.key)! } : v(r.key)!;
-    out.poses = poses as ArtSpec['poses'];
-  }
+  if (pe.length) out.sprites = { ...sp.sprites, art: { ...sp.sprites?.art, ...Object.fromEntries(pe.map(r => [r.line, v(r.key)!])) } };
   return out as T;
 }

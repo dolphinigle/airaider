@@ -31,8 +31,7 @@ export function claudeBin(): string | null {
   return null;
 }
 
-export function claudeArgs(p: AiPrompt, provider: ClaudeProvider = 'sonnet', model = PROVIDERS[provider].model): string[] {
-  const effort = PROVIDERS[provider].effort;
+export function claudeArgs(p: AiPrompt, provider: ClaudeProvider = 'sonnet', model = PROVIDERS[provider].model, effort = PROVIDERS[provider].effort): string[] {
   return [
     '-p', '--model', model, ...(effort ? ['--effort', effort] : []), '--system-prompt', p.system, '--json-schema', JSON.stringify(p.schema),
     '--output-format', 'json', '--tools', '', '--no-session-persistence',
@@ -74,14 +73,14 @@ export function limiter(n: number): <T>(task: () => Promise<T>) => Promise<T> {
 }
 const machine = limiter(CLAUDE_PARALLEL);
 const queues: Record<ClaudeProvider, <T>(task: () => Promise<T>) => Promise<T>> = {
-  sonnet: limiter(PROVIDERS.sonnet.parallel ?? 1), haiku: limiter(PROVIDERS.haiku.parallel ?? 1),
+  opus: limiter(PROVIDERS.opus.parallel ?? 1), sonnet: limiter(PROVIDERS.sonnet.parallel ?? 1), haiku: limiter(PROVIDERS.haiku.parallel ?? 1),
 };
 
-function runClaude(bin: string, p: AiPrompt, provider: ClaudeProvider, model: string, timeoutMs: number): Promise<AiReply> {
+function runClaude(bin: string, p: AiPrompt, provider: ClaudeProvider, model: string, timeoutMs: number, effort?: string): Promise<AiReply> {
   return new Promise((ok, no) => {
     const env = { ...process.env };
     delete env.ANTHROPIC_API_KEY;
-    const child = spawn(bin, claudeArgs(p, provider, model), { cwd: tmpdir(), env, stdio: ['pipe', 'pipe', 'pipe'] });
+    const child = spawn(bin, claudeArgs(p, provider, model, effort), { cwd: tmpdir(), env, stdio: ['pipe', 'pipe', 'pipe'] });
     let out = '', err = '', done = false;
     const finish = (f: () => void): void => { if (!done) { done = true; clearTimeout(timer); f(); } };
     const timer = setTimeout(() => finish(() => { child.kill('SIGTERM'); no(new Error(`claude: timed out after ${timeoutMs / 1000} s`)); }), timeoutMs);
@@ -104,10 +103,10 @@ function runClaude(bin: string, p: AiPrompt, provider: ClaudeProvider, model: st
 }
 
 /** one Sonnet or Haiku call through the claude CLI (queued: the provider's own limit, then the machine's) */
-export async function callClaude(p: AiPrompt, provider: ClaudeProvider = 'sonnet', model = PROVIDERS[provider].model, timeoutMs = P.ai.timeoutMs): Promise<AiReply> {
+export async function callClaude(p: AiPrompt, provider: ClaudeProvider = 'sonnet', model = PROVIDERS[provider].model, timeoutMs = P.ai.timeoutMs, effort?: string): Promise<AiReply> {
   const bin = claudeBin();
   if (!bin) throw new Error('claude: CLI not found (install Claude Code and log in)');
-  return queues[provider](() => machine(() => runClaude(bin, p, provider, model, timeoutMs)));
+  return queues[provider](() => machine(() => runClaude(bin, p, provider, model, timeoutMs, effort)));
 }
 
 export const claudeTransport = (provider: ClaudeProvider): Transport => (p, model) => callClaude(p, provider, model);

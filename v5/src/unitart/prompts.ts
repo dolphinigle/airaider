@@ -14,6 +14,8 @@ export const SPLASH_SIZE = '1024x1024';
 export const SHEET_SIZE = '1280x1008';
 /** t-v76.png with its clear px made flat magenta (#FF00FF; E-0462 t-K-mag.png): the sheet is drawn opaque on magenta (D-1103 point 1057). */
 export const SHEET_TEMPLATE = 't-v76-mag.png';
+/** v6's layout 2 (E-0646), the game's own sheet since point 2455. */
+export const SPRITE_TEMPLATE = 't-v6-layout2.png';
 
 /** prompt-final DEFAULT_FACES: a face the writer left out or that failed the check (D-1103 point 1083: in edits.ts, the card shows them). */
 export { DEFAULT_FACES };
@@ -118,6 +120,23 @@ const EARS = /\b(?:pointed|elven|elf) ears?\b|\bear tips?\b/i;
 /** Whether `a` already says all of `b`'s words. */
 const same = (a: string, b: string) => { const n = (x: string) => x.toLowerCase().split(/[^a-z]+/).filter(w => w && !/^(?:an?|the|his|her|with|and)$/.test(w)), have = new Set(n(a)); return n(b).every(w => have.has(w)); };
 
+/** A beast man's own animal and a dragonkin's own tail are named (E-0625, E-0629, E-0631, E-0632): "a furry anthro cat" drew every man a house cat, "a thick dragon tail" gave everyone the same. */
+const beastOf = (sp: ArtSpec) => (sp.furry === 'scales' ? `a fully scaled anthro ${/croc/i.test(sp.animal ?? '') ? 'crocodile' : /tyranno|t-?rex/i.test(sp.animal ?? '') ? 'tyrannosaurus rex' : 'dragon'}` : `a furry anthro ${sp.animal}`);
+function kindOf(sp: ArtSpec): string | undefined {
+  if (sp.furry === 'scales') { const b = beastOf(sp); return b + (b.endsWith('crocodile') ? ', a crocodile man' : b.endsWith('rex') ? ', a dinosaur man' : ''); }
+  if (sp.furry && sp.animal) return beastOf(sp);
+  return sp.race === 'dragonkin' && sp.tail ? `human-skinned, with dragon horns and ${sp.tail}` : KIND[sp.race]?.[sp.furry ? 0 : 1];
+}
+/** The scales line of a scaled man: his own tail, his horns a matched pair (one line drew a single horn), a beast's head and never a man's flat face. */
+function scalesLine(sp: ArtSpec): string {
+  const look = `${sp.face} ${sp.details}`, horned = /\b(horns|antlers)\b/i.exec(look), b = beastOf(sp);
+  return SCALES.replace('a fully scaled anthro dragon', b).replace('a thick dragon tail', bare(sp.tail) || 'a thick dragon tail')
+    + (horned && !/no horns|snapped|broken|\bstump|\bstub\b/i.test(look) ? ` He has two matching ${horned[1]!.toLowerCase()}, one on each side of his head.` : '')
+    + ` His head is a beast's head: a full, heavy ${b.endsWith('crocodile') ? 'snout' : 'muzzle'} juts out well in front of his eyes.`;
+}
+/** "swept back horns" alone were drawn as a goat's. */
+const dragonHorns = (s: string): string => s.split(/(?<=[,;])/).map(c => (/dragon horn|no horns|bull|bison|buffalo|\box\b|yak|aurochs|\bram\b|antler|stag/i.test(c) ? c : c.replace(/\b(horns?)\b/i, 'dragon $1'))).join('');
+
 /** Who is drawn, once: the name without its race, the race, what it shows, the look, the marks, the build in full. */
 function whoIsIt(sp: ArtSpec): string {
   const human = HUMAN_RACES.includes(sp.race), elf = sp.race === 'elf', fix = elf ? elfEars : (x: string) => x;
@@ -128,7 +147,8 @@ function whoIsIt(sp: ArtSpec): string {
   if (folk) face = face.replace(/^an? [^:,;]+? face\s*(?:[:,;]|with\b)\s*/i, ''); // the race just said it
   if (same(face, marks)) marks = '';
   if (elf && EARS.test(face)) marks = marks.split(/,\s*/).filter(x => !EARS.test(x)).join(', '); // the ears once
-  const kind = elf && EARS.test(`${face} ${marks}`) ? undefined : KIND[sp.race]?.[sp.furry ? 0 : 1];
+  const kind = elf && EARS.test(`${face} ${marks}`) ? undefined : kindOf(sp);
+  if (sp.furry === 'scales') { face = dragonHorns(face); marks = dragonHorns(marks); }
   let build = bare(sp.body);
   const words = BODY_LOOK[sp.gender === 'woman' ? 'woman' : 'man'][sp._sheet?.body ?? ''];
   if (words && build.startsWith(`${words}, `) && same(face, build.slice(words.length))) build = words; // the skin the face just named
@@ -175,7 +195,7 @@ function fullSplashPrompt(sp: ArtSpec): string {
   const place = set === DEFAULT_VIGNETTE ? 'a plain place that fits who they are and what they are doing, at an hour and in weather that suit it' : set;
   return [
     `A square 1024 × 1024 PNG game asset sheet: an anime game splash${sp.furry ? ', kemono' : ''}. A thin vertical cyan (#00FFFF) line at 75% of the width splits it in two.`,
-    [`Left: a full painted scene to every edge, with ${his} whole figure from head to feet.`, whoIsIt(sp), ...(sp.furry === 'scales' ? [SCALES] : []),
+    [`Left: a full painted scene to every edge, with ${his} whole figure from head to feet.`, whoIsIt(sp), ...(sp.furry === 'scales' ? [scalesLine(sp)] : []),
       `${He} is a grown adult with a mature adult face and adult proportions.`,
       `${/^bare(?!foot)/i.test(worn) ? 'Outfit:' : `${He} wears`} ${end(worn)}${colours}${res ? ` Restraints: ${end(res)}` : ''}`, `${He} has ${end(sp.gear)}`,
       ...(own.includes('personality') ? [`Character: ${end(sp.personality)}`] : []),
@@ -229,44 +249,48 @@ export function splashPrompt(sp: ArtSpec, insetLayout = false, equipment?: strin
   ].join('\n');
 }
 
-// D-1103 point 1807, E-0586 F. Keep the poses individually editable and the style independent.
-function liveSheetPrompt(sp: ArtSpec, subject: string): string {
-  const p = sp.poses, r = p.rest, w = p.work;
-  return [
-    `Draw a production 2D RPG sprite sheet, 1280 × 1008 pixels (80:63), fourteen full-body animation frames of ONE adult. Input 1 is only a positioning template. Copy its thin cyan separators exactly, 3 rows of equal height, 5 + 5 + 4 cells with the final attack double width. Replace every placeholder. Input 2 is this character's splash: take only the character from it, none of its scenery. Match face, species, hair, build, palette, clothing and kit.`,
-    subject.replace(/\.([.;])/g, '$1'),
-    MINI,
-    'Top row left to right:',
-    `1 Idle A. ${end(p.idle)}`,
-    `2 Idle B. ${sprite.idleB}`,
-    `3 Leisure. ${end(p.leisure)}`,
-    `4 Rest A. ${end(r.pose)} ${end(r.a)}`,
-    `5 Rest B. Same position. ${end(r.b)}`,
-    'Middle row left to right:',
-    `6 Serious. ${end(p.serious)}`,
-    `7 Hurt from right. ${end(p.hurt)}`,
-    `8 Victory. ${end(p.victory)}`,
-    `9 Work A, ${aiSkill(w.trade).toLowerCase()} at its workplace, mid-motion. ${end(w.pose)} ${end(w.a ?? 'Start of the motion')}`,
-    `10 Work B. Same tool and work props. ${end(w.b ?? 'End of the motion')}`,
-    'Bottom row left to right:',
-    p.walk ? `11 Walk A. First step right. ${end(p.walk)}` : '11 Walk A. Carry idle gear close, moving right with a long stride, front heel down and trailing toes down.',
-    p.walk ? '12 Walk B. Same walk to the right, arms and legs clearly shifted.' : '12 Walk B. Same gear, passing step right, one leg straight under torso, other knee lifted and bent, feet close, arms reversed.',
-    `13 Wind-up. ${end(p.windup ?? WINDUP)}`,
-    `14 Attack, wide cell. Body on left, strike to the right. ${end(p.attack)}`,
-    'Keep adult face, outfit and scale consistent. Face screen right in three-quarter view, feet on the template baseline. For rest, work and walk pairs change the pose clearly while keeping the body anchored. No lettering, numbers, ground shadows or extra characters. No furniture, except in Work A and B: draw the work props they name (an anvil, a water trough, a heap of sand, a chopping stump) at full size on the baseline in front of or beside the character, inside the cell. Sharp clean edges at full resolution.',
-    `Outside Hurt, ${layers(sp)} New damage only in Hurt: ${hurtTears(sp)}.`,
-    `${INK_SHEET} Fit whole bodies, ears, tails, hems and every weapon inside their individual cells with clear margins. Keep all characters entirely separate.`,
-    "No painted effects, light, motion lines, sparks, impacts or bursts. Show attack by pose and weapon alone. Remove template's burst and leave the cyan dividers intact.",
-    'Background: solid uniform vivid magenta #FF00FF edge to edge behind every sprite, no magenta on any character.',
-  ].join('\n');
+/** The hand on the weapon in the blow (E-0646 GRIP). */
+export const GRIP: Record<string, string> = { 'right hand': 'the weapon is in the near hand', 'left hand': 'the weapon is in the far hand', 'both hands': 'both hands on the weapon, the near hand lower on the grip', 'one weapon in each hand': 'one weapon in each hand' };
+/** The game's sheet, word for word v6's (E-0646 table.py text; D-1103 point 2455): fourteen pictures on layout 2. */
+function liveSheetPrompt(sp: ArtSpec): string {
+  const x = sp.sprites?.art; if (!x?.who) throw new Error('this look has no sprite lines yet');
+  const D = (s: string | undefined) => cap(end(s)), woman = sp.gender === 'woman', his = woman ? 'her' : 'his', torn = bare(x.torn), other = bare(x.other).replace(/^(?:an?|the) /i, ''), carry = D(x.carry);
+  const fur = woman ? '' : sp.furry === 'scales' ? 'scales' : sp.furry ? 'fur' : '', under = fur ? ` His whole body is covered in ${fur}: where the clothes are torn, the same ${fur} as on his arms ${fur === 'fur' ? 'shows' : 'show'}.` : '';
+  const [a, b] = ({ left: ['Left arm forward. ', 'Left arm back. '], right: ['Right arm back. ', 'Right arm forward. '], both: ['Left arm forward. ', 'Right arm forward. '] } as Record<string, string[]>)[x.swing ?? ''] ?? ['', ''];
+  return `Draw a 2D RPG sprite sheet, 1280 × 1008 pixels (80:63): fourteen full-body pictures of one adult. Input 1 is the layout: keep its thin cyan lines and cells exactly, and put the character, at the same height, in place of the placeholder figures. Input 2 is the splash of the character: take the face, hair, build, colours, clothes and gear from it and leave its scenery out.
+${sprite.style.proportions} ${sprite.style.rendering}
+The character: adult ${bare(x.who)}.
+Top row, pictures 1 to 5, one in each cell.
+1. Idle. ${D(x.idle)}
+2. Sad. ${D(x.sad)}
+3. At leisure. ${D(x.leisure)}
+4. Resting. ${D(x.rest)}
+5. ${torn ? `Struck by a blow and shocked, clothes torn. ${D(x.surprised)} Torn, plain to see: ${torn}.${under}` : `Struck by a blow and shocked. ${D(x.surprised)}`}
+Middle row, pictures 6 to 10, one in each cell.
+6. Angry. ${D(x.angry)}
+7. Talking. ${D(x.talk)}
+8. Celebrating. ${D(x.celebrate)}
+9. At work, the movement starts. ${D(x.a)}
+10. At work, the same movement finished. ${D(x.b)}
+In both work pictures the thing they work on, and anybody else, is small enough to be seen whole, with free magenta to its left and right.
+Bottom row, pictures 11 to 14, one in each cell.
+11. Walking to the right, RIGHT LEG FORWARD. Body turned a little toward us, we see some of ${his} chest. ${a}${carry}
+12. Walking to the right, LEFT LEG FORWARD. Body turned a little away from us, we see some of ${his} back. ${b}${carry}
+13. The wind-up. ${D(x.windup)}
+14. The attack, the same blow landing, reaching to the right through its wide cell. ${D(x.attack)} In the wind-up and in the attack alike: ${GRIP[x.grip ?? ''] ?? GRIP['right hand']}.
+In every picture the face, the size, the clothes and the weapon stay the same, the clothes as open or as closed as in the splash${torn ? '; only the shocked picture has them torn' : ''}. The character is turned to the right in three-quarter view; the two walking pictures turn as written there.${other ? ` The ${other} is there in both work pictures, 9 and 10, as a flat dark silhouette without a face, a grown adult ${sp.gender}.` : ''}
+Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes. Every figure, and every thing and person with it, is drawn whole and small enough to stand inside its own cell with free magenta on all sides.
+Effects: none, no lines, marks, letters or sparkles; the game adds them later.
+Background: solid uniform vivid magenta #FF00FF edge to edge behind every sprite, no magenta on any character.
+`;
 }
 
-/** Call 2: the game uses E-0586. Bulk tools pass an explicit layout to retain their v76 template instructions. */
+/** Call 2: the game's sheet is v6's. The offline v5 tools pass an explicit layout to retain their v76 template instructions. */
 export function sheetPrompt(sp: ArtSpec, insetLayout?: boolean, equipment?: string): string {
+  if (insetLayout === undefined && !equipment) return liveSheetPrompt(sp);
   const p = sp.poses, r = p.rest, w = p.work;
   // the subject names no height (the template's stand-ins carry the scale)
   const subject = `Subject: ${subjectShort(sp, Boolean(equipment))}. ${equipment ? '' : 'The same character, identical design, drawn fourteen times. '}They are a grown adult in their mid-twenties or older, with a mature adult face.${manFace(sp)}${tailLine(sp)}`.replace(/,?\s*\d{3}\s*cm( tall)?/g, '');
-  if (insetLayout === undefined && !equipment) return liveSheetPrompt(sp, subject);
   return [
     insetLayout
       ? `The first input shows the exact layout, scale and floor position for each pose. Replace each stand-in with the named pose. The burst marks reach only. The second input is the ${equipment ? '' : 'approved '}splash and faces: match the character's face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} ${equipment ? 'build and colors. Draw the written outfit, restraints and carried kit. Use the materials and props named in each pose.' : 'build, outfit, colors and gear. Use the scene props named in each pose.'}`

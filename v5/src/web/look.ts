@@ -101,7 +101,7 @@ export const frameClass = (src: string | null | undefined): string => {
   return !m || (m[1] !== undefined && !(m[1] in V3) && installedLookByBase(`img/units/${m[1]}`)?.canvas !== 'v3') ? '' : m[2] === 'attack' ? 'v3 wide' : 'v3';
 };
 /** A shared sheet's frame (its key in group 1) or a regenerated set's (D-1215: 'img/gen/<run>/u-<frame>.webp', the v3 canvas; no group 1). */
-const FRAME_FILE = /^img\/(?:units\/(.+)|gen\/[^/]+\/u)-(idle-b|idle|leisure|rest-b|rest|serious|hurt|celebrate|work-b|work|walk-b|walk|windup|attack)\.webp$/;
+const FRAME_FILE = /^img\/(?:units\/(.+)|gen\/[^/]+\/u)-(idle-b|idle|sad|talk|leisure|rest-b|rest|serious|hurt|celebrate|work-b|work|walk-b|walk|windup|attack)\.webp$/;
 /** D-0565/D-0569 art (unit-art.json "v2", cut by scripts/cut-unit-v2.py) and the v3 set: the same file names as above, plus the second
  * frames, the wind-up, serious, leisure, rest and three more faces. The frames a pose plays, in order (D-0565 to D-0567): idle, walk, work and
  * rest loop their two frames; victory alternates with idle A; serious and leisure are held; the attack plays the wind-up, then holds

@@ -18,7 +18,7 @@ import type { ScreenProps } from './screens/props';
 import { LeanChips, TicketLine, UnitIcons } from './icons';
 import { Stars } from './ui';
 import { AiLog } from './ai-log';
-import { ART_WRITER_PICKS, IMAGE_GEN_PICKS } from '../ai/imagegen';
+import { ART_WRITER_PICKS, DEFAULT_IMAGE_PICK, IMAGE_GEN_PICKS } from '../ai/imagegen';
 import { artWriter, imageGenPref, onImageGenPref, setArtWriter, setImageGenPref } from './imagegen';
 import { SaveSlots } from './SaveSlots';
 import { CompanyField, CompanyName, randomCompany } from './CompanyName';
@@ -41,7 +41,7 @@ export function ImageMenu({ ai }: { ai: GuiAi }) {
   const [p, setP] = useState(imageGenPref), [w, setW] = useState(artWriter);
   useEffect(() => onImageGenPref(() => { setP(imageGenPref()); setW(artWriter()); }), []);
   // point 1560: the look and pose writer (the claude CLI also reads the art, so it is always there when the redraw runs)
-  const canW = (id: string): boolean => (id === 'grok' ? ai.available.grok : id === 'grok-sub' ? ai.available['grok-sub'] : id === 'sonnet' || id === 'haiku' ? ai.available.sonnet : id === 'codex-luna' || id === 'codex-sol' ? ai.available['codex-luna'] : true);
+  const canW = (id: string): boolean => (id === 'grok' ? ai.available.grok : id === 'grok-sub' ? ai.available['grok-sub'] : id === 'opus' || id === 'sonnet' || id === 'haiku' ? ai.available.sonnet : id === 'codex-luna' || id === 'codex-sol' ? ai.available['codex-luna'] : true);
   const set = (x: typeof p): void => setImageGenPref(x);
 
   return (
@@ -49,7 +49,7 @@ export function ImageMenu({ ai }: { ai: GuiAi }) {
       <span className="note">Pictures drawn by GPT Image Sunburst</span>
       <span className="seg sh-seg" role="radiogroup" aria-label="Image AI">
         {IMAGE_GEN_PICKS.map(x => <button key={x.id} type="button" role="radio" aria-checked={p.pick === x.id} aria-pressed={p.pick === x.id} data-pick={x.id}
-          {...tip([x.label, x.id === 'gpt-medium' ? 'Sunburst, OpenAI key, default' : 'Sunburst, OpenAI key'], { named: true })} onClick={() => set({ ...p, pick: x.id })}>{x.label}</button>)}
+          {...tip([x.label, x.id === DEFAULT_IMAGE_PICK ? 'Sunburst, OpenAI key, default' : 'Sunburst, OpenAI key'], { named: true })} onClick={() => set({ ...p, pick: x.id })}>{x.label}</button>)}
       </span>
       <span className="note">Look and poses written by</span>
       <span className="seg sh-seg" role="radiogroup" aria-label="Look and pose writer" data-testid="art-writer">

@@ -2,7 +2,7 @@
 //   callOpenaiJson  chat completions in JSON mode at a given reasoning effort (the look write: gpt-6-luna, medium; E-0429 write.py ask)
 //   generateImage   images/generations 1024x1024, opaque (the splash and faces, the faces on flat magenta; D-1103 points 1599, 1997)
 //   editImage       images/edits on input images (the sprite sheet on the template; E-0429 sepsheet.mjs)
-// Images: Sunburst 2.5 or 2.6 at the picked quality (medium by default; D-1103 point 1559), png out, both opaque and keyed by the cut; called direct, never batch (D-0581: in-game).
+// Images: Sunburst 2.5 or 2.6 at the picked quality (D-1103 points 1559, 2455), png out, both opaque and keyed by the cut; called direct, never batch (D-0581: in-game).
 // Prices as E-0429 logged them. `f` is the fetch to use (tests pass a stub; no OpenAI call runs in a unit test).
 
 import { OPENAI_URL } from './openai';
@@ -62,7 +62,7 @@ async function imageReply(r: Response): Promise<{ png: Buffer; usage: ImageUsage
 }
 
 /** images/generations: one combined illustration and portrait strip. */
-export function generateImage(key: string, prompt: string, f: Fetch = fetch, size = '1024x1024', timeoutMs = 180_000, quality: GptQuality = IMAGE_QUALITY, background: 'transparent' | 'opaque' = 'transparent', model: ImageModel = IMAGE_MODEL) {
+export function generateImage(key: string, prompt: string, f: Fetch = fetch, size = '1024x1024', timeoutMs = 400_000, quality: GptQuality = IMAGE_QUALITY, background: 'transparent' | 'opaque' = 'transparent', model: ImageModel = IMAGE_MODEL) {
   return timed(timeoutMs, async signal => imageReply(await f(`${IMAGES_URL}/generations`, {
     method: 'POST', signal, headers: { 'content-type': 'application/json', authorization: `Bearer ${key}` },
     body: JSON.stringify({ model, prompt, size, quality, n: 1, background, output_format: 'png' }),
@@ -71,7 +71,7 @@ export function generateImage(key: string, prompt: string, f: Fetch = fetch, siz
 
 /** images/edits: the input pngs in order (the template first, then the look reference), one PNG at the selected quality. The sprite sheet
  *  asks for 'opaque' (D-1103 point 1057, E-0462: transparent output makes the sheet's sprites soft; it is drawn on magenta and keyed). */
-export function editImage(key: string, prompt: string, images: Buffer[], size: string, f: Fetch = fetch, timeoutMs = 180_000, background: 'transparent' | 'opaque' = 'transparent', quality: GptQuality = IMAGE_QUALITY, model: ImageModel = IMAGE_MODEL) {
+export function editImage(key: string, prompt: string, images: Buffer[], size: string, f: Fetch = fetch, timeoutMs = 400_000, background: 'transparent' | 'opaque' = 'transparent', quality: GptQuality = IMAGE_QUALITY, model: ImageModel = IMAGE_MODEL) {
   const fd = new FormData();
   for (const [k, v] of Object.entries({ model, prompt, size, quality, background, output_format: 'png' })) fd.append(k, v);
   images.forEach((b, i) => fd.append('image[]', new Blob([new Uint8Array(b)], { type: 'image/png' }), `image${i + 1}.png`));

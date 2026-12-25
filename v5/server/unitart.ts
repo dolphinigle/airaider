@@ -1,8 +1,8 @@
 // D-1215 (docs/design/unit-redraw.md sections 4-6): one in-game unit art regenerate, end to end, Node only (the proxy server and the CLI).
-//   1 the suggestion deal, 2 the look write (gpt-6-luna medium, JSON mode; build, then the spec check's fallbacks), 3 the splash and faces
-//   (images/generations), 4 the sprite sheet (images/edits on t-v76-mag.png with the splash, opaque on magenta, keyed by cut.py), 5-8 cut.py (the cut, code checks, ONE Haiku
+//   1 the suggestion deal, 2 the look write (Opus by default; build, then the spec check's fallbacks), 3 the splash and faces
+//   (images/generations), 4 the sprite sheet (v6's: two writes in unitart/sprites.ts, images/edits on t-v6-layout2.png with the painted panel, opaque on magenta, keyed by cut.py), 5-8 cut.py (the cut, code checks, ONE Haiku
 //   read of the height and the effects (point 1568), the frames on the game canvas), 9 saving.
-// Single-shot: no re-rolls, no retries (an invalid look answer or a failed image call ends the run with a plain error; nothing is kept).
+// Single-shot: no re-rolls, no retries but one for faulty sprite lines (an invalid look answer or a failed image call ends the run with a plain error; nothing is kept).
 // Each run writes a new folder <dir>/<mercId>-<base36 time>/ (served as img/gen/<run>/): the 19 webps, u.fx.json, the raw splash.png and
 // sheet.png, prompts.txt, answer.json, look.json, report.json and run.json (each call's model, tokens and cost). Nothing goes to saves/.
 // One regenerate at a time per server (a queue). The jobs (for the /ai/art routes) live in memory for an hour.
@@ -12,7 +12,7 @@
 //             to copy (no own sheet, no v3 shared set) gets a splash-only set (ArtSet.splashOnly): it shows the shared sprites until 'sprites'
 //   'lookonly' D-1103 point 1083: the look write alone, no image (about $0.002): its whole look comes back as the unit's look edits
 //             (edits.ts lookText), the art stays; 'splash' then draws from them
-//   'sprites' the pose write on the merc's current look (write.ts renderPoses), then the sheet drawn from its current splash.png and cut;
+//   'sprites' the pose write on the merc's current look (sprites.ts), then the sheet drawn from its current splash.png and cut;
 //             the current splash and faces are copied in. Point 923: a merc still on the shared set art (no art of its own) runs it too,
 //             on the set's own spec (E-0354's tables) and a reference composed from the set's cut splash and faces (unitart/setref.py)
 //   'poseonly' D-1103 point 1258: the pose write alone, no image (about $0.002): its pose lines come back as the unit's look edits
@@ -36,20 +36,21 @@ import { callXai } from '../src/ai/xai';
 import { DEFAULT_ART_WRITER, type ArtWriter } from '../src/ai/imagegen';
 import { DEFAULT_IMAGE_GEN, callOpenaiJson, editImage, generateImage, imageGenModel, type Fetch, type ImageGen } from '../src/ai/images';
 import { limiter } from '../src/ai/claude';
-import { build, buildPoses, type ArtSpec } from '../src/unitart/build';
+import { build, type ArtSpec } from '../src/unitart/build';
 import { checkSpec } from '../src/unitart/check';
 import { dealSuggestions } from '../src/unitart/deal';
 import type { ArtInput } from '../src/unitart/input';
 import type { InstalledLook } from '../src/unitart/shared';
-import { noBulge, SHEET_SIZE, SHEET_TEMPLATE, SPLASH_SIZE, sheetPrompt, splashPrompt } from '../src/unitart/prompts';
+import { noBulge, SHEET_SIZE, SPLASH_SIZE, SPRITE_TEMPLATE, sheetPrompt, splashPrompt } from '../src/unitart/prompts';
 import { applyLookEdits, lookText, poseText } from '../src/unitart/edits';
 import { soundOfSpec } from '../src/unitart/sound';
 import { lookSound } from '../src/web/audio/labels';
-import { BULGE, renderPoses, renderWrite, WRITE_CALL, type WriteCall } from '../src/unitart/write';
+import { BULGE, renderWrite, WRITE_CALL, type WriteCall } from '../src/unitart/write';
+import { ART, CONCEPT, artCall, conceptCall, faults, fieldsOf, hasSprites } from './unitart/sprites';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 export const CUT_PY = resolve(HERE, 'unitart/cut.py');
-export const TEMPLATE = resolve(HERE, 'unitart', SHEET_TEMPLATE);
+export const TEMPLATE = resolve(HERE, 'unitart', SPRITE_TEMPLATE);
 /** Point 923: the shared set's specs, one file a race and gender. E-0354's tables hold every race the game shows: E-0213's rows, its 48
  *  bulge redraws and the four human races, each as its art was drawn (the shared pictures in public/img/units were cut from them). */
 export const SET_SPECS = resolve(HERE, '../../experiments/E-0354-unit-art-table-v4-the-four-human-races-replace-the-human-row/specs');
@@ -70,10 +71,11 @@ export const STEP_LABELS: Record<RegenPart, string[]> = {
   poseonly: ['Choosing ideas', 'Writing the poses', 'Saving'],
   sheet: ['Choosing ideas', 'Reading the poses', 'Drawing the sprite sheet', ...CUT_ALL, 'Saving'],
 };
+/** A shared set's frames; the game's own sheet adds sad and talk (v6's, point 2455). */
 const FRAMES = ['idle', 'idle-b', 'leisure', 'rest', 'rest-b', 'serious', 'hurt', 'celebrate', 'work', 'work-b', 'walk', 'walk-b', 'windup', 'attack'];
 /** The files a run's sheet gave (the 'look' part copies them from the current set) and its splash gave (the 'sprites' part copies them). */
-export const SHEET_FILES = [...FRAMES.map(n => `u-${n}.webp`), 'u.fx.json', 'u-overlay.jpg', 'idle-ruler.jpg', 'sheet.png'];
-export const SPLASH_FILES = ['splash.png', 'u-splash.webp', ...['face', 'face-happy', 'face-serious', 'face-shocked'].map(n => `u-${n}.webp`)];
+export const SHEET_FILES = [...FRAMES, 'sad', 'talk'].map(n => `u-${n}.webp`).concat('u.fx.json', 'u-overlay.jpg', 'idle-ruler.jpg', 'sheet.png');
+export const SPLASH_FILES = ['splash.png', 'panel.png', 'u-splash.webp', ...['face', 'face-happy', 'face-serious', 'face-shocked'].map(n => `u-${n}.webp`)];
 /** A check flag about the splash or the faces (cut.py words each flag about one part). */
 export const isSplashFlag = (f: string): boolean => /^(The splash|Some faces|Image check \(splash\)|Nothing drawn for the splash|A cyan line runs along an outer edge of the splash)/.test(f);
 
@@ -111,7 +113,7 @@ export function pythonFound(): boolean {
 /** cut.py as a child process: its "STEP n label" lines relayed as steps 5-10; resolves with report.json. */
 function runCut(run: string, input: ArtInput, o: RegenOpts, step: (label: string) => void, part: 'all' | 'splash' | 'sheet'): Promise<Record<string, any>> {
   const hint = input.weapon ? `fights with ${input.weapon}` : '';
-  const args = [CUT_PY, run, String(input.heightCm), ...(hint ? ['--hint', hint] : []), '--part', part, ...(o.cutFlags ?? [])];
+  const args = [CUT_PY, run, String(input.heightCm), ...(hint ? ['--hint', hint] : []), '--part', part, '--v6', ...(o.cutFlags ?? [])];
   return new Promise((ok, no) => {
     const child = (o.spawn ?? nodeSpawn)('python3', args, { cwd: run, env: o.env ?? process.env, stdio: ['ignore', 'pipe', 'pipe'] });
     let buf = '', err = '';
@@ -241,14 +243,14 @@ export function setWrittenLook(base: string): LookEdits | null {
  * Luna through the OpenAI API (medium); Sonnet and Haiku through the claude CLI with an any-object schema; Grok through the xAI API in
  * JSON-object mode at low reasoning; Grok (subscription) through the grok CLI (the object read out of its reply).
  */
-async function writeJson(writer: ArtWriter, o: RegenOpts, w: WriteCall, f: Fetch):
+async function writeJson(writer: ArtWriter, o: RegenOpts, w: WriteCall, f: Fetch, effort?: string):
   Promise<{ json: Record<string, unknown>; text: string; tokensIn: number; tokensOut: number; usd: number; model?: string }> {
   if (writer === 'luna') return callOpenaiJson(o.key, w.system, w.user, { model: WRITE_CALL.model, effort: WRITE_CALL.reasoning_effort }, f);
   const p = { name: 'art_write', system: w.system, user: w.user, schema: { type: 'object' } }, long = 180_000;
   const r = writer === 'grok' ? await callXai(o.xaiKey!, p, PROVIDERS.grok.model, long, { object: true, effort: 'low' })
     : writer === 'grok-sub' ? await callGrokCli(p, PROVIDERS['grok-sub'].model, long)
     : writer === 'codex-luna' || writer === 'codex-sol' ? await callCodex(p, writer, PROVIDERS[writer].model, long) // point 1562: no schema, the object read out of its answer
-    : await callClaude({ ...p, ...(w.schema ? { schema: w.schema } : {}) }, writer, PROVIDERS[writer].model, long);
+    : await callClaude({ ...p, ...(w.schema ? { schema: w.schema } : {}) }, writer, PROVIDERS[writer].model, 300_000, writer === 'opus' ? effort : undefined);
   let json: unknown;
   try { json = JSON.parse(r.text); } catch { json = null; }
   if (!json || typeof json !== 'object' || Array.isArray(json)) throw new Error('not a JSON object');
@@ -266,7 +268,7 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
   const poses = part === 'sprites' || part === 'poseonly' || part === 'sheet'; // the parts on the kept look's poses (point 1258)
   const cur0: { art?: ArtSet; look?: UnitLook } | undefined = fromSet && (poses || part === 'splash') ? { look: setLook(fromSet) } : o.current;
   const cur = cur0?.look ? { ...cur0, look: withEdits(cur0.look, input.edits) } : cur0, curSpec = cur?.look?.spec as unknown as ArtSpec | undefined; // point 1044: the player's edits on the kept look
-  if (poses && (!(cur?.art || fromSet) || !cur?.look || !curSpec?.poses)) throw new Error('Redraw the look and splash first: there is no drawn look to pose');
+  if (poses && (!(cur?.art || fromSet) || !cur?.look || !curSpec?.body)) throw new Error('Redraw the look and splash first: there is no drawn look to pose');
   if (part === 'splash' && (!cur?.look || !curSpec?.body || !(cur.art || setSp))) throw new Error('Redraw the look and splash first: there is no written look to draw again');
   const from = part === 'lookonly' || part === 'poseonly' || fromSet || !cur?.art ? '' : currentRun(dir, cur.art, keepsSprites && ownSprites ? 'u-idle.webp' : 'splash.png');
   try { mkdirSync(dir, { recursive: true }); } catch { /* a link to a folder that is there */ }
@@ -310,7 +312,7 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
   const write = async (kind: string, w: WriteCall, label: string): Promise<Record<string, unknown>> => {
     const t = Date.now(), wModel = writer === 'luna' ? WRITE_CALL.model : writer === 'grok' ? PROVIDERS.grok.model : PROVIDERS[writer].model;
     try {
-      const ans = await writeJson(writer, o, w, f);
+      const ans = await writeJson(writer, o, w, f, kind === 'look' ? 'medium' : 'low'); // Opus as v6 used it: medium for a person, low for the poses
       calls.push({ step: kind, model: ans.model ?? wModel, tokensIn: ans.tokensIn, tokensOut: ans.tokensOut, usd: ans.usd, seconds: (Date.now() - t) / 1000 });
       log(`art-${kind}`, t, { provider: writer, model: ans.model ?? wModel, tokensIn: ans.tokensIn, tokensOut: ans.tokensOut, cost: writer === 'luna' || writer === 'grok' ? ans.usd : 'subscription', prompt: { system: w.system, user: w.user }, raw: ans.text });
       save(run, 'answer.json', ans.json);
@@ -320,6 +322,18 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
       log(`art-${kind}`, t, { provider: writer, model: wModel, status: 'fallback', error: why(e), prompt: { system: w.system, user: w.user } });
       throw new Error(`${label} gave no usable answer (${why(e)})`);
     }
+  };
+  /** The v6 sprite lines on a look (sprites.ts): the ideas, then the painter's lines. A faulty answer is asked for once more, as v6's was. */
+  const writeSprites = async (sp: ArtSpec): Promise<{ sprites: NonNullable<ArtSpec['sprites']>; prompts: string }> => {
+    const ask = async (w: WriteCall, keys: readonly string[]): Promise<Record<string, string>> => {
+      for (let go = 1; ; go++) {
+        const x = fieldsOf(await write('poses', w, 'The pose writer'), keys), bad = faults(x, keys);
+        if (!bad.hard.length && (go > 1 || !bad.soft.length)) return x;
+        if (go > 1) throw new Error(`The pose writer gave no usable answer (${bad.hard.join(', ')})`);
+      }
+    };
+    const w1 = conceptCall(input, sp, seed), concept = await ask(w1, CONCEPT), w2 = artCall(input, sp, concept), art = await ask(w2, ART);
+    return { sprites: { concept, art }, prompts: [w1, w2].map((w, i) => `== ${i ? 'sprite lines' : 'sprite ideas'} (system)\n${w.system}\n\n== ${i ? 'sprite lines' : 'sprite ideas'} (user)\n${w.user}\n\n`).join('') };
   };
   /** Log cut.py's one vision call (D-1103 point 1568: the height and the effects read together, kind art-read). */
   const logReads = (rep: Record<string, any>): void => {
@@ -345,40 +359,37 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
       // never recreate the spslash look / just trust the player"): the kept look is drawn exactly as written (an edited line, once drawn, is the
       // kept look's and its edit is cleared), the player's edits on it; the check only reports, its fallbacks and tidy never touch it. They did:
       // a kept pose the check failed (the player's whip scene not naming the kit's "bullwhip") fell back to a dealt pose, a new one each redraw
-      const checked = checkSpec(curSpec!, deal);
+      const checked = checkSpec(curSpec!);
       const drawn: ArtSpec = { ...applyLookEdits(curSpec!, input.edits), _offlineSplashDelivery: undefined }; // point 1599: a shared look's bulk layout mark never rules the game's own draw
       look = { ...cur!.look!, spec: drawn as unknown as Record<string, unknown> };
       pSplash = splashPrompt(drawn);
       prompts = `== splash (the kept look${input.edits ? ', the player\'s edits on it' : ''})\n${pSplash}\n`;
-      save(run, 'look.json', { look, check: checked.check, deal });
+      save(run, 'look.json', { input, look, check: checked.check, deal });
     } else if (part === 'sheet') { // point 1258: no writer: the kept poses (with the player's edits) draw the sheet again
       // D-1103 point 1372 (the designer: "it often just ignore my prompt after the first one?", "or does it have some stupid "checker" again
       // that defaults when the pose is bad"): as point 1345 for the splash, the kept poses are drawn exactly as written, the player's edits on
-      // them; the check only reports. Its fallbacks had rewritten every kept pose that failed it (the player's crawling thrall naming no
+      // them. The old check's fallbacks had rewritten every kept pose that failed it (the player's crawling thrall naming no
       // feet and not the kit's "command baton") to a stock pose, so a line the player typed held for one redraw and was gone the next
-      const checked = checkSpec(curSpec!, deal);
-      const spec = applyLookEdits(curSpec!, input.edits);
+      // a look drawn before the v6 sheet (point 2455), or a shared one, has no lines yet: they are written first
+      const w = hasSprites(curSpec!) ? null : await writeSprites(curSpec!), spec = applyLookEdits(w ? { ...curSpec!, sprites: w.sprites } : curSpec!, input.edits);
       look = { ...cur!.look!, spec: spec as unknown as Record<string, unknown> };
       pSheet = sheetPrompt(spec);
-      prompts = `== sheet (the kept poses${input.edits ? ', the player\'s edits on them' : ''})\n${pSheet}\n`;
-      save(run, 'look.json', { look, check: checked.check, deal });
+      prompts = `${w?.prompts ?? ''}== sheet (the kept poses${input.edits ? ', the player\'s edits on them' : ''})\n${pSheet}\n`;
+      save(run, 'look.json', { input, look, deal });
     } else if (part === 'sprites' || part === 'poseonly') {
-      const cl = cur!.look!.look, w = renderPoses(input, deal, { look: cl.look, clothes: cl.clothes, gear: cl.gear, body: curSpec!.body });
-      const b = buildPoses(input, deal, await write('poses', w, 'The pose writer'), cur!.look!), checked = checkSpec(b.spec, deal);
-      // the splash and faces are drawn already: the check's fallbacks never change them
-      const spec: ArtSpec = { ...checked.spec, poses: { ...checked.spec.poses, splash: curSpec!.poses.splash }, faces: curSpec!.faces, _offlineSplashDelivery: curSpec!._offlineSplashDelivery };
-      look = { ...b.look, spec: spec as unknown as Record<string, unknown> };
+      const w = await writeSprites(curSpec!), spec: ArtSpec = { ...curSpec!, sprites: w.sprites };
+      look = { ...cur!.look!, spec: spec as unknown as Record<string, unknown> };
       pSheet = sheetPrompt(spec);
-      prompts = `== poses (system)\n${w.system}\n\n== poses (user)\n${w.user}\n\n== sheet\n${pSheet}\n`;
-      save(run, 'look.json', { look, check: checked.check, deal });
+      prompts = `${w.prompts}== sheet\n${pSheet}\n`;
+      save(run, 'look.json', { input, look, deal });
     } else {
       const w = renderWrite(input, deal);
-      const b = build(input, deal, await write('look', w, 'The look writer')), checked = checkSpec(b.spec, deal);
+      const b = build(input, deal, await write('look', w, 'The look writer')), checked = checkSpec(b.spec);
       const spec: ArtSpec = checked.spec;
       look = { ...b.look, spec: spec as unknown as Record<string, unknown> };
       pSplash = part === 'lookonly' ? '' : splashPrompt(spec);
       prompts = `== look (system)\n${w.system}\n\n== look (user)\n${w.user}\n` + (pSplash ? `\n== splash\n${pSplash}\n` : '');
-      save(run, 'look.json', { look, check: checked.check, deal });
+      save(run, 'look.json', { input, look, check: checked.check, deal });
     }
     save(run, 'prompts.txt', prompts);
     if (part === 'lookonly' || part === 'poseonly') { // point 1083: no image: the whole look comes back as the unit's look edits; point 1258: or the poses
@@ -396,7 +407,7 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
     }
     if (!keepsSprites) {
       step('Drawing the sprite sheet');
-      await image('sheet', 'The sprite sheet', pSheet, SHEET_SIZE, () => editImage(o.key, pSheet, [readFileSync(TEMPLATE), splash], SHEET_SIZE, f, undefined, 'opaque', gen.quality, gen.model), 'sheet.png');
+      await image('sheet', 'The sprite sheet', pSheet, SHEET_SIZE, () => editImage(o.key, pSheet, [readFileSync(TEMPLATE), existsSync(join(run, 'panel.png')) ? readFileSync(join(run, 'panel.png')) : splash], SHEET_SIZE, f, undefined, 'opaque', gen.quality, gen.model), 'sheet.png');
     }
 
     // D-1103 point 1567 (the designer: "once image is done should always proceed" / "we dont want to waste players' tokens then it

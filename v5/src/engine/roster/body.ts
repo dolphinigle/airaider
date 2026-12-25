@@ -166,15 +166,15 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
       m.disposition = name;
       return info(ev, `${m.name}'s disposition: ${name}.`);
     }
-    case 'lookName': case 'lookBody': case 'lookFace': case 'lookExpression': case 'lookPersonality': case 'lookDetails': case 'lookClothes': case 'lookGear':
+    case 'lookName': case 'lookBody': case 'lookAnimal': case 'lookTail': case 'lookFace': case 'lookExpression': case 'lookPersonality': case 'lookDetails': case 'lookClothes': case 'lookGear':
     case 'lookColours': case 'lookPose': case 'lookVignette': case 'lookNeutral': case 'lookHappy': case 'lookSerious': case 'lookShocked': { // D-1103 points 1044, 1083: the written look, rewritten; empty: back to the drawn one
       const k = LOOK_KEY[field], e = { ...(m.lookEdits ?? {}) };
       if (v) e[k] = v.slice(0, lookMax(k)); else delete e[k];
       if (Object.keys(e).length) m.lookEdits = e; else delete m.lookEdits;
       return info(ev, v ? `${m.name}'s ${LOOK_WORD[k]} for the art saved: the next splash or sprites redraw draws it.` : `${m.name}'s ${LOOK_WORD[k]} for the art is back to the drawn one.`);
     }
-    case 'poseIdle': case 'poseLeisure': case 'poseRest': case 'poseRestA': case 'poseRestB': case 'poseSerious': case 'poseHurt': case 'poseVictory':
-    case 'poseWork': case 'poseWorkA': case 'poseWorkB': case 'poseWalk': case 'poseWindup': case 'poseAttack': { // D-1103 point 1258: a sprite pose line, rewritten; empty: back to the drawn one
+    case 'poseIdle': case 'poseSad': case 'poseLeisure': case 'poseRest': case 'poseSurprised': case 'poseTorn': case 'poseAngry': case 'poseTalk':
+    case 'poseCelebrate': case 'poseWorkA': case 'poseWorkB': case 'poseOther': case 'poseWalk': case 'poseWindup': case 'poseAttack': { // D-1103 point 1258: a sprite pose line, rewritten; empty: back to the drawn one
       const e = { ...(m.lookEdits ?? {}) };
       if (v) e[field] = v.slice(0, LOOK_MAX); else delete e[field];
       if (Object.keys(e).length) m.lookEdits = e; else delete m.lookEdits;
@@ -245,13 +245,13 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
 }
 
 /** D-1103 point 1083: each look field's key in Merc.lookEdits, and how an event names it. */
-const LOOK_KEY: Record<LookField, LookKey> = { lookName: 'name', lookBody: 'body', lookFace: 'face', lookExpression: 'expression', lookPersonality: 'personality', lookDetails: 'details',
+const LOOK_KEY: Record<LookField, LookKey> = { lookName: 'name', lookBody: 'body', lookAnimal: 'animal', lookTail: 'tail', lookFace: 'face', lookExpression: 'expression', lookPersonality: 'personality', lookDetails: 'details',
   lookClothes: 'clothes', lookGear: 'gear', lookColours: 'colours', lookPose: 'pose', lookVignette: 'vignette', lookNeutral: 'neutral', lookHappy: 'happy', lookSerious: 'serious', lookShocked: 'shocked' };
-const LOOK_WORD: Record<LookKey, string> = { name: 'concept', body: 'body', face: 'face', expression: 'expression', personality: 'personality', details: 'details',
+const LOOK_WORD: Record<LookKey, string> = { name: 'concept', body: 'body', animal: 'animal', tail: 'tail', face: 'face', expression: 'expression', personality: 'personality', details: 'details',
   clothes: 'clothes', gear: 'gear', colours: 'colours', pose: 'splash pose', vignette: 'splash scene', neutral: 'calm face', happy: 'happy face', serious: 'serious face', shocked: 'shocked face' };
 /** D-1103 point 1258: each sprite pose line as an event names it. */
-const POSE_WORD: Record<PoseKey, string> = { poseIdle: 'idle', poseLeisure: 'leisure', poseRest: 'rest', poseRestA: 'rest A', poseRestB: 'rest B', poseSerious: 'serious',
-  poseHurt: 'hurt', poseVictory: 'victory', poseWork: 'work', poseWorkA: 'work A', poseWorkB: 'work B', poseWalk: 'walk', poseWindup: 'wind-up', poseAttack: 'attack' };
+const POSE_WORD: Record<PoseKey, string> = { poseIdle: 'idle', poseSad: 'sad', poseLeisure: 'leisure', poseRest: 'rest', poseSurprised: 'surprised', poseTorn: 'torn clothes', poseAngry: 'angry', poseTalk: 'talk',
+  poseCelebrate: 'celebrate', poseWorkA: 'work A', poseWorkB: 'work B', poseOther: 'work silhouette', poseWalk: 'walk', poseWindup: 'wind-up', poseAttack: 'attack' };
 /** D-1103 point 1083: a Look only write lands as the unit's look edits, every line (the art and the kept look stay); Splash draws from them.
  *  Point 1258: a Pose only write is the pose lines (Redraw sprites only draws them). A write replaces its own kind's lines; the other
  *  kind's edits stay. */

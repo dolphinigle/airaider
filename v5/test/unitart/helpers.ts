@@ -3,8 +3,9 @@ import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { Deal } from '../../src/unitart/deal';
+import type { SpriteArt } from '../../src/unitart/build';
 import type { ArtInput } from '../../src/unitart/input';
-import { MOODS, SLOTS } from '../../src/unitart/write';
+import { MOODS } from '../../src/unitart/write';
 
 const REPO = fileURLToPath(new URL('../../../', import.meta.url));
 const NAME = 'experiments/E-0429-merc-look-suggested-ai-picked-pose-archetypes-trial';
@@ -26,16 +27,18 @@ export function e0429Input(id: string, deal = json(`deals/${id}.json`)): ArtInpu
   };
 }
 
-/** A writer answer that takes idea 1 for every field and pose. */
+/** The sprite lines a writer gives (sprites.ts); each fits both the ideas' and the lines' length. */
+export const SPRITE_LINES: SpriteArt = {
+  who: 'A lean man with short black hair', idle: 'he spins the staff on one finger, smiling', sad: 'he sits hunched over a broken string', leisure: 'he juggles three small brass weights, laughing', rest: 'he sleeps against his staff, mouth open',
+  talk: 'he points at a small open map, grinning', angry: 'he snaps a quill in both hands, scowling', surprised: 'he stumbles back on one foot, eyes wide', torn: 'one sleeve ripped open', celebrate: 'he throws his hat up and cheers loudly',
+  a: 'he lifts a hammer high over an anvil', b: 'he strikes the hammer down on the anvil', other: '', windup: 'he coils back, the staff low behind him', attack: 'he lunges right and thrusts the staff out', carry: 'Staff over the right shoulder', swing: 'left', grip: 'both hands',
+};
+
+/** A writer answer that takes idea 1 for every field. */
 export function stubAnswer(d: Deal, over: Record<string, unknown> = {}): Record<string, unknown> {
-  const poses: Record<string, unknown> = {};
-  for (const k of SLOTS) {
-    const ab = d.poses[k]?.[0]?.line.match(/(.*?)\s*A:\s*(.*?)\s*\/\s*B:\s*(.*)/);
-    poses[k] = { from: 1, line: ab ? ab[1] : d.poses[k]?.[0]?.line ?? '', ...(k === 'rest' || k === 'work' ? { a: ab?.[2] ?? 'a', b: ab?.[3] ?? 'b' } : {}) };
-  }
   return {
     look: 1, clothes: 1, colours: [1, 2, 3], gear: 1, carried: [], name: 'Test fighter', body: 'a lean build, warm brown skin',
     face: 'a Persian face: warm brown skin, dark eyes, short black hair', details: 'a small scar on the chin', expression: 'a calm smile',
-    posture: '', poses, faces: Object.fromEntries(MOODS.map(m => [m, { from: 1, line: d.poses[`face-${m}`]?.[0]?.line ?? '' }])), ...over,
+    posture: '', kind: 'attitude', splash: d.poses.splash?.[0]?.line ?? 'he stands tall, his face turned to the viewer', faces: Object.fromEntries(MOODS.map((m, i) => [m, d.suggest.faces?.[0]?.[i] ?? 'a calm look'])), ...over,
   };
 }

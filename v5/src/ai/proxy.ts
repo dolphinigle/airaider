@@ -17,7 +17,7 @@ export async function proxyAlive(base = '/ai'): Promise<Record<Provider, boolean
   try {
     const r = await fetch(`${base}/ping`);
     const j = (await r.json()) as { ok?: boolean; providers?: Partial<Record<Provider, boolean>> };
-    return { luna: r.ok && (j.providers?.luna ?? j.ok === true), sonnet: r.ok && j.providers?.sonnet === true, haiku: r.ok && j.providers?.haiku === true, 'codex-luna': r.ok && j.providers?.['codex-luna'] === true, 'codex-sol': r.ok && j.providers?.['codex-sol'] === true, grok: r.ok && j.providers?.grok === true, 'grok-sub': r.ok && j.providers?.['grok-sub'] === true };
+    return { luna: r.ok && (j.providers?.luna ?? j.ok === true), opus: r.ok && j.providers?.sonnet === true, sonnet: r.ok && j.providers?.sonnet === true, haiku: r.ok && j.providers?.haiku === true, 'codex-luna': r.ok && j.providers?.['codex-luna'] === true, 'codex-sol': r.ok && j.providers?.['codex-sol'] === true, grok: r.ok && j.providers?.grok === true, 'grok-sub': r.ok && j.providers?.['grok-sub'] === true };
   } catch { return emptyProviders(); }
 }
 

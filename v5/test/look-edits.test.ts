@@ -5,7 +5,7 @@ import { newGame, step } from '../src/engine';
 import type { ArtSet, GameState, LookEdits, LookKey, UnitLook } from '../src/engine/types';
 import { artInput } from '../src/unitart/input';
 import { LOOK_ROWS, applyLookEdits, colourText, lookText, parseColours } from '../src/unitart/edits';
-import { sheetPrompt, splashPrompt } from '../src/unitart/prompts';
+import { splashPrompt } from '../src/unitart/prompts';
 import type { ArtSpec } from '../src/unitart/build';
 import { withEdits, type RegenOpts } from '../server/unitart';
 import { regenCmd, editCmd, type ArtTools } from '../src/cli/unitart';
@@ -33,12 +33,13 @@ const NEW: Record<LookKey, string> = {
   clothes: 'a salt-stained blue pea coat over a linen shirt, canvas trousers, sea boots', gear: 'a coiled rope and a brass spyglass',
   colours: 'navy, brass and salt white', pose: 'standing on planted feet at a ship rail, one hand on the spyglass at the hip',
   vignette: 'a ship deck at dusk, a coiled hawser and a lantern on the rail', // D-1103 point 1401
+  animal: 'grey seal', tail: 'a thick grey dragon tail',
   neutral: 'a patient, weathered resting face', happy: 'a broad gap-toothed laugh', serious: 'narrowed eyes against the wind', shocked: 'eyes wide, the braid flying up',
 };
 
 describe('D-1103 point 1083: every splash input is a look edit', () => {
   it('the look rows cover every line the splash reads, with an edit field each', () => {
-    expect(LOOK_ROWS.map(r => r.key)).toEqual(['name', 'body', 'face', 'expression', 'personality', 'details', 'clothes', 'gear', 'colours', 'pose', 'vignette', 'neutral', 'happy', 'serious', 'shocked']);
+    expect(LOOK_ROWS.map(r => r.key)).toEqual(['name', 'body', 'animal', 'face', 'tail', 'expression', 'personality', 'details', 'clothes', 'gear', 'colours', 'pose', 'vignette', 'neutral', 'happy', 'serious', 'shocked']);
     expect(LOOK_ROWS.map(r => r.field)).toContain('lookColours');
     const t = lookText(SPEC);
     expect(t).toMatchObject({ name: SPEC.name, colours: 'oxblood, brass and ash grey', pose: SPEC.poses.splash, neutral: 'a cool resting face', happy: 'a sly smile' });
@@ -56,14 +57,11 @@ describe('D-1103 point 1083: every splash input is a look edit', () => {
     expect(s.roster.mercs[0]!.lookEdits).toEqual(NEW);
     const edited = withEdits(LOOK, artInput(s.roster.mercs[0]!).edits), sp = edited.spec as unknown as ArtSpec;
     const before = splashPrompt(SPEC), p = splashPrompt(sp);
-    for (const r of LOOK_ROWS) {
+    for (const r of LOOK_ROWS.filter(x => x.key !== 'animal' && x.key !== 'tail')) { // those two: a beast's and a dragonkin's (build.test.ts)
       const want = r.key === 'name' ? NEW.name.toLowerCase() : NEW[r.key];
       expect(p, r.key).toContain(want);
       expect(before, r.key).not.toContain(want);
     }
-    const sheet = sheetPrompt(sp);
-    for (const k of ['body', 'face', 'clothes', 'gear'] as const) expect(sheet, k).toContain(NEW[k]);
-    expect(sheet).toContain('an attractive grizzled harbour pilot');
     // point 2034: a new expression replaces the kept one inside the kept pose; new clothes drop what was said to cover the chest
     const said = { ...SPEC, _cover: 'clothes' as const, poses: { ...SPEC.poses, splash: 'she bows, a cool, measuring look, eyes on the viewer' } };
     expect(applyLookEdits(said, { expression: 'a wry half-smile' }).poses.splash).toBe('she bows, a wry half-smile, eyes on the viewer');
@@ -84,10 +82,10 @@ describe('D-1103 point 1083: every splash input is a look edit', () => {
     const lines: string[] = [];
     s = editCmd(s, ['m1', 'lookColours', 'navy,', 'brass', 'and', 'salt', 'white'], l => lines.push(l));
     const text = lines.join('\n');
-    for (const r of LOOK_ROWS) expect(text, r.key).toMatch(new RegExp(`^ {2}${r.label}: .+$`, 'm'));
+    for (const r of LOOK_ROWS) if (r.key === 'animal' || r.key === 'tail') expect(text).not.toContain(`  ${r.label}: `); else expect(text, r.key).toMatch(new RegExp(`^ {2}${r.label}: .+$`, 'm')); // an elf has neither
     expect(text).toContain('  Colours: navy, brass and salt white (edited: the next splash redraw draws it)');
     expect(text).toContain('  Splash pose: standing tall on planted feet, the sabre drawn and lowered');
-    expect(text).toContain('lookName|lookBody|lookFace|lookExpression|lookPersonality|lookDetails|lookClothes|lookGear|lookColours|lookPose|lookVignette|lookNeutral|lookHappy|lookSerious|lookShocked|poseIdle');
+    expect(text).toContain('lookName|lookBody|lookAnimal|lookFace|lookTail|lookExpression|lookPersonality|lookDetails|lookClothes|lookGear|lookColours|lookPose|lookVignette|lookNeutral|lookHappy|lookSerious|lookShocked|poseIdle');
     expect(text).toContain('`regen m1 lookonly`');
   });
 
@@ -107,7 +105,7 @@ describe('D-1103 point 1083: every splash input is a look edit', () => {
     expect(u.artNew).toBeUndefined();
     expect(u.artSet).toEqual(ART);
     const text = out.join('\n');
-    expect(text).toContain('a few seconds, about $0.002');
+    expect(text).toContain('about a minute, on your Claude subscription');
     expect(text).toContain(`${u.name}'s new look is written: edit any line, then redraw the splash to draw it.`);
     expect(text).toContain(`  Clothes: ${NEW.clothes} (edited: the next splash redraw draws it)`);
     expect(text).toContain('`regen m1 splash`');

@@ -25,11 +25,11 @@ export type FlavorField = 'speechExamples' | 'speech' | 'persona' | 'voice' | 'g
 /** D-1103 points 1044, 1083: every written-look line the splash is drawn from, the player's to rewrite (Merc.lookEdits): the concept
  *  line (the spec's name), body, face, expression, personality, details, clothes, gear, colours (names, comma-separated), the splash pose
  *  and the four face portraits. */
-export type LookKey = 'name' | 'body' | 'face' | 'expression' | 'personality' | 'details' | 'clothes' | 'gear' | 'colours' | 'pose' | 'vignette' | 'neutral' | 'happy' | 'serious' | 'shocked'; // vignette: D-1103 point 1401, the splash's partial background
+export type LookKey = 'name' | 'body' | 'animal' | 'tail' | 'face' | 'expression' | 'personality' | 'details' | 'clothes' | 'gear' | 'colours' | 'pose' | 'vignette' | 'neutral' | 'happy' | 'serious' | 'shocked'; // vignette: D-1103 point 1401, the splash's partial background
 /** D-1103 point 1258 (the designer: "make pose generation work like splash: thers an "pose only" button and you can edit the poses"):
  *  every sprite-sheet pose line the sheet is drawn from (the spec's poses but the splash's), the player's to rewrite (Merc.lookEdits);
  *  the edit field is the key itself ('poseIdle'). */
-export type PoseKey = 'poseIdle' | 'poseLeisure' | 'poseRest' | 'poseRestA' | 'poseRestB' | 'poseSerious' | 'poseHurt' | 'poseVictory' | 'poseWork' | 'poseWorkA' | 'poseWorkB' | 'poseWalk' | 'poseWindup' | 'poseAttack'; // poseWalk: D-1103 point 1371
+export type PoseKey = 'poseIdle' | 'poseSad' | 'poseLeisure' | 'poseRest' | 'poseSurprised' | 'poseTorn' | 'poseAngry' | 'poseTalk' | 'poseCelebrate' | 'poseWorkA' | 'poseWorkB' | 'poseOther' | 'poseWalk' | 'poseWindup' | 'poseAttack'; // v6's sprite lines: point 2455
 export type LookEdits = Partial<Record<LookKey | PoseKey, string>>;
 /** The edit command's field for a look line: 'lookBody', 'lookPose', 'lookHappy', ... */
 export type LookField = `look${Capitalize<LookKey>}`;

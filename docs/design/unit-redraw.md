@@ -6,6 +6,13 @@ The build handover for v5's regenerate button (D-1215): what a unit stores, what
 
 **Derived from the unit table (pts 1753, 2034, 2026-12-22):** the designer: "update v5 in game art generator to use the latest instructions on how to generate look and splash". The writer's look, splash and face rules, the suggestion pools and the splash prompt now follow the finished unit table ([unit-art.md](unit-art.md) sections 3 to 7, E-0564) and the approved splash tables (E-0614, E-0619, E-0620). Sprites, their poses, sounds and work props were left as they were. What was tried and measured: [E-0622](../../experiments/E-0622-the-in-game-redraw-on-the-final-look-and-splash-rules-v5/README.md). A rule that changes there changes here by hand: the game writes one unit a call, so it cannot balance neighbours as the offline batches do; what a batch would spread, the engine deals (step 1).
 
+**On v6's rules since 2026-12-25 (point 2455, [E-0665](../../experiments/E-0665-v5-redraw-on-the-v6-splash-and-sprite-method-so-a-liked-pict/README.md)):** the splash and the sprites are written, prompted, drawn and cut as v6's were, so a unit liked in play can join the v6 table (its README's "Next" says from which files). Where an older line below disagrees, this wins:
+- **Species:** the look write also gives a beast man's `animal` and a dragonkin's own `tail` (editable lines Animal and Tail).
+- **Sprites:** two writes (`server/unitart/sprites.ts`, the briefs and pools of E-0646): 11 ideas, then the painter's lines. Fourteen pictures: idle, sad, leisure, rest, surprised (torn clothes); angry, talk, celebrate, work A, work B; walk, walk B, wind-up, attack. The files keep v5's names (`serious` = angry, `hurt` = surprised) and add `sad` and `talk`, which v5 shows only when comparing art. `idle-b` and `rest-b` are made by the cutter, a small breath. A fighter works in its skill's building.
+- **An older or shared look** has no sprite lines: Redraw sprites only writes them first.
+- **The look write no longer writes sprite poses,** and the spec check looks at the splash, the faces and the fields only. Faulty sprite lines are asked for once more, then the redraw stops before a picture is paid for.
+- **Defaults:** GPT Image 2.6 High, written by Opus (medium for the look, low for the sprites) on the Claude subscription. About $0.055 a splash, $0.067 a sheet.
+
 **Start gate: open (2026-12-02).** Every pose source follows D-1103 point 864 (attack and wind-up effects at most a short burst at the hand or weapon; point 865): the E-0206 writer rules, examples and `prompt-final.mjs` attack wording, E-0429 `write.py` and `pose-archetypes.json`, and the stored lines of the E-0354 merc table (479 attack lines rewritten), the E-0359 thrall table (261) and the E-0213 pose chart. Enemy pose lines are not yet fixed (section 8).
 
 ## 1. Scope (D-1215)
@@ -86,12 +93,12 @@ E-0429 records the original v76 pipeline. For v5 redraws use the [look and pose 
 
 ## 5. Models and where the calls run
 
-- **Images:** GPT Image 2.6 Sunburst and 2.5 Sunburst each offer Low, Medium and High in Art AI (pts 1793, 1794). The default is 2.5 Medium. Send the chosen model and quality directly for both calls and record them in the AI log (D-0581). The CLI accepts a version and quality after the part, for example `regen m1 splash 2.6 high`. No re-rolls. The splash with faces (pts 1997, 2034; `transparent` before) and the sprite sheet (D-1245) both use `background: opaque`, with flat magenta behind what is cut out.
-- **The look write:** gpt-6-luna, medium.
+- **Images:** GPT Image 2.6 Sunburst and 2.5 Sunburst each offer Low, Medium and High in Art AI (pts 1793, 1794). The default is 2.6 High (point 2455). Send the chosen model and quality directly for both calls and record them in the AI log (D-0581). The CLI accepts a version and quality after the part, for example `regen m1 splash 2.6 high`. No re-rolls. The splash with faces (pts 1997, 2034; `transparent` before) and the sprite sheet (D-1245) both use `background: opaque`, with flat magenta behind what is cut out.
+- **The look and sprite writes:** Opus (point 2455); Luna, Sonnet, Haiku, Codex and Grok stay as picks in Art AI.
 - **The height and effects read:** D-1208 says gpt-6-luna medium for art drawn in play and Haiku for art made ahead for offline play. The v76 read was tested on Haiku only: run it once on Luna on E-0429's two v76 sheets before the online path ships (Claude's flag).
 - v5's AI proxy (`v5/server/main.ts`, `/ai/chat`) has no image route yet; the OpenAI key lives there.
 
-## 6. Cost of one regenerate (E-0429, direct prices)
+## 6. Cost of one regenerate (E-0429, direct prices at 2.5 Medium with Luna; the default since point 2455 is about $0.055 + $0.067)
 
 | Call | Cost |
 |---|---|

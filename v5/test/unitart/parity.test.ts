@@ -6,8 +6,8 @@ import type { ArtSpec } from '../../src/unitart/build';
 import type { Deal } from '../../src/unitart/deal';
 import { BODY_LOOK, OPAQUE_SPLASH, sheetPrompt, splashPrompt } from '../../src/unitart/prompts';
 import { tidy } from '../../src/unitart/tidy';
-import { renderPoses, renderWrite } from '../../src/unitart/write';
-import { e0429Input, json, RAW } from './helpers';
+import { renderWrite } from '../../src/unitart/write';
+import { e0429Input, json, RAW, SPRITE_LINES } from './helpers';
 
 const MERCS = ['firoz', 'hedran'];
 const drawn = (m: string): ArtSpec => { const L = json(`looks/${m}.json`); return L.spec_drawn ?? L.spec; };
@@ -84,27 +84,17 @@ it('uses Shaded Mini G and shows a visible breath without a head turn in both la
 
 describe('the writer prompt', () => {
   const d = json<Deal>('deals/firoz.json'), input = e0429Input('firoz', d), w = renderWrite(input, d);
-  it('keeps the historical Firoz writer\'s facts and sprite pose rules (the look and splash are point 2034\'s; point 1807 pose guidance)', () => {
+  it('keeps the historical Firoz writer\'s facts', () => {
     const previous = readFileSync(new URL('./fixtures/write-firoz.txt', import.meta.url), 'utf8');
-    const part = (p: string, from: string, to: string) => p.slice(p.indexOf(from), p.indexOf(to));
-    expect(part(w.user, 'THE MERC', 'SUGGESTIONS').replace(/ (?:He|She) works at the [^.\n]*\./, '').replace(/^People: .*$/m, '')) // the designer 2026-12-20: the work pose's buildings
-      .toBe(part(previous, 'THE MERC', 'SUGGESTIONS').replace(/^People: .*$/m, ''));
-    const comparable = (p: string) => p.slice(p.indexOf('- The ideas say'), p.indexOf('\nANSWER with JSON')).replace(/^- (?:(?:splash|vignette|faces|rest|work):|For rest and work,|A grown adult).*\n/gm, '')
-      .replace('- The sprites face right', '- The figure faces right').replace('- Every sprite box', '- The splash is its own big panel. Every other box').trim();
-    expect(comparable(w.user)).toBe(comparable(previous));
-    const { body, clothes, gear, name } = drawn('firoz');
-    for (const prompt of [w.user, renderPoses(input, d, { body, clothes, gear, look: name }).user]) {
-      expect(prompt).toContain('one clear moment in 12 to 18 words');
-      expect(prompt).toContain('two visibly different ends of one motion');
-      expect(prompt).toContain('12-18 words>');
-    }
+    const part = (p: string) => p.slice(p.indexOf('THE MERC'), p.indexOf('SUGGESTIONS')).replace(/^(People|Work trade): .*$/gm, '');
+    expect(part(w.user)).toBe(part(previous));
   });
   it('point 2034: the splash is its own section and its own answer fields, the kind the writer\'s to choose', () => {
-    const splash = w.user.slice(w.user.indexOf('THE SPLASH AND FACES'), w.user.indexOf('SPRITE POSE IDEAS'));
+    const splash = w.user.slice(w.user.indexOf('THE SPLASH AND FACES'), w.user.indexOf('ANSWER with JSON'));
     for (const x of ['Start from the person', '"movement"', '"attitude"', '"quiet"', '12 to 22 words', 'his face and eyes on the viewer', 'a plain place in common words', '2 to 5 words each']) expect(splash).toContain(x);
     for (const f of ['"kind":', '"splash":', '"vignette":', '"skin":', '"cover":', '"faces":']) expect(w.user).toContain(f);
     expect(w.user).not.toMatch(/Dynamic action shot|THRALL|thrall|"restraints"|"posture"/);
-    expect(w.user.split('SPRITE POSE IDEAS')[1]).not.toContain('splash (');
+    expect(w.user).not.toMatch(/sprite pose|"poses"/i); // point 2455: the sprites are written on their own
   });
 });
 
@@ -112,7 +102,7 @@ it('D-1103 points 1599, 2034: the splash is E-0564\'s lean prompt, block by bloc
   const original = drawn('veylan');
   const posed: ArtSpec = { ...original, vignette: 'at dusk, in a small forge', expression: 'smiling proudly', clothes: 'a red wool tunic closed to the neck, brown trousers', colors: [['red', '#aa2222'], ['brown', '#664422']],
     poses: { ...original.poses, splash: 'he hammers a glowing blade, smiling proudly, his face turned to the viewer' } };
-  const splash = splashPrompt(posed), sheet = sheetPrompt(posed), [layout, left, right, ...style] = splash.split('\n');
+  const splash = splashPrompt(posed), sheet = sheetPrompt(posed, false), [layout, left, right, ...style] = splash.split('\n');
   expect(layout).toMatch(/^A square 1024 × 1024 PNG game asset sheet: an anime game splash(, kemono)?\. A thin vertical cyan \(#00FFFF\) line at 75% of the width splits it in two\.$/);
   expect(left).toMatch(/^Left: a full painted scene to every edge, with his whole figure from head to feet\. An attractive /);
   expect(left).toContain(posed.body.replace(/^A/, 'a').replace(/\.$/, '') + '. He is a grown adult with a mature adult face and adult proportions. He wears a red wool tunic closed to the neck, brown trousers. He has ');
@@ -128,8 +118,7 @@ it('D-1103 points 1599, 2034: the splash is E-0564\'s lean prompt, block by bloc
   for (const x of [' Pose: kneeling beside the anvil.', ' Expression: smiling proudly.', ' Place: a ship deck.', ' Colours: navy.', ` Character: ${posed.personality.replace(/\.$/, '')}.`]) expect(typed).toContain(x);
   expect(splashPrompt({ ...posed, poses: { ...posed.poses, splash: 'dynamic action shot: he leaps, his coat flying' } })).toContain(' Dynamic action shot: he leaps, his coat flying.');
   expect(splashPrompt({ ...original, vignette: undefined })).toContain('Place: a plain place that fits who they are and what they are doing');
-  expect(sheet).toBe(sheetPrompt({ ...posed, vignette: 'elsewhere' }));
-  expect(sheet).toContain('take only the character from it, none of its scenery');
+  expect(sheet).toBe(sheetPrompt({ ...posed, vignette: 'elsewhere' }, false));
   expect(sheet.split('\n').at(-1)).toContain('#FF00FF');
   // a look prepared for the bulk tools before D-1273 keeps its cut-out layout
   expect(splashPrompt({ ...posed, vignette: 'a small forge with swords' }, true)).toMatch(/Vignette: a small forge.*\n.*Background: fully transparent/);
@@ -150,13 +139,13 @@ it('points 2023, 1988, 2010: elf ears once and never by length, the build under 
   const res = { clothes: 'grey rags, an iron collar on his neck', _restraints: 'an iron collar on his neck', gender: 'man', thrall: true as const, colors: [['grey', '']] as [string, string][] };
   expect(at(res)).toContain('He wears grey rags. Restraints: an iron collar on his neck. He has ');
   expect(at({ ...res, clothes: 'a blue coat' })).toContain('He wears a blue coat. Colours of the clothes: grey. He has '); // the player rewrote the line
-  expect(sheetPrompt({ ...base, ...res })).toContain('an iron collar on his neck'); // the sprites wear it
+  expect(sheetPrompt({ ...base, ...res }, false)).toContain('an iron collar on his neck'); // the sprites wear it
   // E-0622: a colour named after a thing says its plain colour too, in a new look only, and never twice
   const honey = { clothes: 'a sky-enamel coat, honeycomb cuffs, honeycomb yellow hose, wine red boots', colors: [['sky enamel', '#5aa7e0'], ['honeycomb', '#e0a820'], ['wine red', '#702030']] as [string, string][] };
   expect(at({ ...honey, _lean: true })).toContain('a sky-enamel blue coat, honeycomb yellow cuffs, honeycomb yellow hose, wine red boots.');
   expect(at(honey)).toContain('honeycomb cuffs');
   expect(at({ ...honey, _lean: true, _own: ['clothes'] })).toContain('honeycomb cuffs'); // a line the player typed stands
-  expect(sheetPrompt({ ...base, ...honey, _lean: true })).not.toContain('honeycomb yellow cuffs');
+  expect(sheetPrompt({ ...base, ...honey, _lean: true }, false)).not.toContain('honeycomb yellow cuffs');
 });
 
 it('paints the new left panel edge to edge and keeps the faces transparent', () => {
@@ -192,17 +181,19 @@ it('uses the E-0589 angle once in the portrait column of every layout (pt 1806)'
   }
 });
 
-it('lays out all fourteen live frames like E-0586 F, with the approved breathing change (pt 1807)', () => {
-  const sp = drawn('veylan'), sheet = sheetPrompt(sp);
-  const frames = sheet.split('\n').filter(line => /^\d+ /.test(line));
-  expect(frames.map(line => parseInt(line))).toEqual(Array.from({ length: 14 }, (_, i) => i + 1));
-  expect(frames[1]).toMatch(/Idle B.*torso rise visibly.*head angle, gaze and expression unchanged.*same grip/);
-  expect(frames[3]).toContain(sp.poses.rest.a);
-  expect(frames[4]).toContain(sp.poses.rest.b);
-  expect(frames[8]).toContain(sp.poses.work.a);
-  expect(frames[9]).toContain(sp.poses.work.b);
-  expect(frames[13]).toContain('Body on left, strike to the right');
-  expect(sheet).toContain('Style: Super-deformed anime miniatures, 2.5 heads tall');
-  expect(sheet).toContain('Copy its thin cyan separators exactly');
-  expect(sheet).not.toMatch(/15°|undefined|[.][.]/);
+it('point 2455: the game\'s sheet is v6\'s: fourteen pictures from the sprite lines, the walks by their arms, the torn clothes, a silhouette', () => {
+  const sp: ArtSpec = { ...drawn('veylan'), sprites: { art: SPRITE_LINES } }, sheet = sheetPrompt(sp), his = sp.gender === 'woman' ? 'her' : 'his';
+  expect(sheet.split('\n').filter(l => /^\d+\. /.test(l)).map(l => parseInt(l))).toEqual(Array.from({ length: 14 }, (_, i) => i + 1));
+  expect(sheet).toMatch(/^Draw a 2D RPG sprite sheet, 1280 × 1008 pixels \(80:63\): fourteen full-body pictures of one adult\./);
+  expect(sheet).toContain('The character: adult a lean man with short black hair.'.replace('a lean', 'A lean'));
+  expect(sheet).toContain('5. Struck by a blow and shocked, clothes torn. He stumbles back on one foot, eyes wide. Torn, plain to see: one sleeve ripped open.');
+  expect(sheet).toContain(`11. Walking to the right, RIGHT LEG FORWARD. Body turned a little toward us, we see some of ${his} chest. Left arm forward. Staff over the right shoulder.`);
+  expect(sheet).toContain(`12. Walking to the right, LEFT LEG FORWARD. Body turned a little away from us, we see some of ${his} back. Left arm back. Staff over the right shoulder.`);
+  expect(sheet).toContain('In the wind-up and in the attack alike: both hands on the weapon, the near hand lower on the grip.');
+  expect(sheet).not.toMatch(/silhouette without|undefined|\.\./);
+  const more = sheetPrompt({ ...sp, gender: 'man', furry: true, sprites: { art: { ...SPRITE_LINES, other: 'a kneeling thrall' } } });
+  expect(more).toContain('The kneeling thrall is there in both work pictures, 9 and 10, as a flat dark silhouette without a face, a grown adult man.');
+  expect(more).toContain('His whole body is covered in fur: where the clothes are torn, the same fur as on his arms shows.');
+  expect(sheetPrompt({ ...sp, sprites: { art: { ...SPRITE_LINES, torn: '' } } })).toContain('5. Struck by a blow and shocked. He stumbles');
+  expect(() => sheetPrompt(drawn('veylan'))).toThrow(/no sprite lines yet/);
 });

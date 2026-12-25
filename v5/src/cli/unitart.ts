@@ -98,13 +98,13 @@ export async function regenCmd(s: GameState, args: string[], out: Out, tools: ()
   const t = await tools();
   if (t.missing.length || !t.key) { out(`Art drawing is off: ${t.missing.join(', ') || 'no OpenAI key'}.`); return s; }
   const posed = POSE_ROWS.some(r => m.lookEdits?.[r.key] != null);
-  if (gen) out(`Image setting: ${imageGenModel(gen)}. The price examples below use 2.5 medium.`);
-  out(part === 'lookonly' ? `Writing a new look for ${m.name} (no picture; the art stays): a few seconds, about $0.002`
-    : part === 'poseonly' ? `Writing new poses for ${m.name} (no picture; the art stays): a few seconds, about $0.002`
-    : part === 'sheet' ? `Redrawing ${m.name}'s sprites from the current splash and the pose lines${posed ? ' (your edits on them)' : ''} (the look and splash stay): about 2 minutes, about $0.04`
-    : part === 'splash' ? `Redrawing ${m.name}'s splash and faces from the written look${m.lookEdits ? ' (your edits on it)' : ''} (the look and sprites stay): about 1 minute, about $0.02`
-    : part === 'sprites' ? `Redrawing ${m.name}'s poses and sprites (the look and splash stay): about 2 minutes, about $0.04`
-    : `Redrawing ${m.name}'s look and splash (the sprites stay${keeps ? '' : '; `regen ' + ref + ' sprites` draws its own after'}): about 1 minute, about $0.02`); // point 1242: never the sprites with the splash
+  if (gen) out(`Image setting: ${imageGenModel(gen)}. The prices below are the default's, 2.6 high.`);
+  out(part === 'lookonly' ? `Writing a new look for ${m.name} (no picture; the art stays): about a minute, on your Claude subscription`
+    : part === 'poseonly' ? `Writing new poses for ${m.name} (no picture; the art stays): about a minute, on your Claude subscription`
+    : part === 'sheet' ? `Redrawing ${m.name}'s sprites from the current splash and the pose lines${posed ? ' (your edits on them)' : ''} (the look and splash stay): a few minutes, about $0.07`
+    : part === 'splash' ? `Redrawing ${m.name}'s splash and faces from the written look${m.lookEdits ? ' (your edits on it)' : ''} (the look and sprites stay): a few minutes, about $0.055`
+    : part === 'sprites' ? `Redrawing ${m.name}'s poses and sprites (the look and splash stay): a few minutes, about $0.07`
+    : `Redrawing ${m.name}'s look and splash (the sprites stay${keeps ? '' : '; `regen ' + ref + ' sprites` draws its own after'}): a few minutes, about $0.055`); // point 1242: never the sprites with the splash
   let r: RegenResult;
   try {
     r = await t.regenerate(artInput(m), { key: t.key, gen, part: part as RegenPart, ...(m.artSet ? { current: { art: m.artSet, ...(m.look ? { look: m.look } : {}) } } : {}), ...(set ? { set } : {}),

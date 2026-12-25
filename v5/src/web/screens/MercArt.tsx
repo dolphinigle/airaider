@@ -176,7 +176,7 @@ function useDrawnLook(m: Merc): LookEdits | null {
  *  line the splash is drawn from (D-1103 points 1044, 1083), each the player may rewrite; the next Splash (or Sprites) redraw draws it. */
 export function LookLine({ m, send }: { m: Merc; send?: Send }) {
   const l = m.look?.look, drawn = useDrawnLook(m), edits = m.lookEdits ?? {};
-  const rowsOf = <R extends { key: keyof LookEdits }>(list: readonly R[]) => list.flatMap(r => { const text = edits[r.key] ?? drawn?.[r.key]; return text || drawn ? [{ ...r, text: text ?? '', edited: edits[r.key] != null }] : []; });
+  const rowsOf = <R extends { key: keyof LookEdits }>(list: readonly R[]) => list.flatMap(r => { const text = edits[r.key] ?? drawn?.[r.key]; return text || (drawn && r.key !== 'animal' && r.key !== 'tail') ? [{ ...r, text: text ?? '', edited: edits[r.key] != null }] : []; });
   const rows = rowsOf(LOOK_ROWS), poses = rowsOf(POSE_ROWS); // point 1258: the sprite pose lines, a fold of their own
   const nEdited = rows.filter(r => r.edited).length, nPosed = poses.filter(r => r.edited).length;
   if (!l && !rows.length) return null;
@@ -199,7 +199,7 @@ export function LookLine({ m, send }: { m: Merc; send?: Send }) {
         <summary>✏️ Edit the poses <small className="note">{poses.length} lines the sprites are drawn from{nPosed ? ` · ${nPosed} edited: Redraw sprites only draws them` : ''}</small></summary>
         <dl className="mc-lookrows">
           {poses.map(r => {
-            const body = <span>{r.text || <i className="note">none: the stock one</i>}{r.edited && <small className="note" data-testid="look-edited"> (edited)</small>}</span>;
+            const body = <span>{r.text || <i className="note">none yet: Pose only writes it</i>}{r.edited && <small className="note" data-testid="look-edited"> (edited)</small>}</span>;
             return <div key={r.key} className="mc-lookrow" data-testid={`pose-${r.key}`}><dt>{r.label}</dt>
               <dd>{send ? <Edit m={m} field={r.field} send={send} what={`the ${r.label.toLowerCase()} pose`} initial={r.text}>{body}</Edit> : body}</dd></div>;
           })}
@@ -237,7 +237,7 @@ export function VoiceLines({ s, m, send }: { s: GameState; m: Merc; send: Send }
 
 /** Point 922: the pictures a redraw makes, as the compare view names them: the splash, then every sprite frame (the files' order). */
 const FRAMES: [string, string][] = [['idle', 'Idle'], ['idle-b', 'Idle 2'], ['walk', 'Walk'], ['walk-b', 'Walk 2'], ['work', 'Work'], ['work-b', 'Work 2'],
-  ['rest', 'Rest'], ['rest-b', 'Rest 2'], ['leisure', 'Leisure'], ['serious', 'Serious'], ['celebrate', 'Victory'], ['hurt', 'Hurt'], ['windup', 'Wind-up'], ['attack', 'Attack']];
+  ['rest', 'Rest'], ['rest-b', 'Rest 2'], ['leisure', 'Leisure'], ['serious', 'Angry'], ['sad', 'Sad'], ['talk', 'Talk'], ['celebrate', 'Celebrate'], ['hurt', 'Surprised'], ['windup', 'Wind-up'], ['attack', 'Attack']];
 const LOOKS: [string, string][] = [['splash', 'Splash'], ...FRAMES];
 const pic = (m: Merc, f: string): string | null => { const b = f === 'splash' ? artBase(m) : spriteBase(m); return b ? `${b}-${f}.webp` : null; }; // point 1242: a splash-only set's frames are the shared ones
 const hideBroken = (e: React.SyntheticEvent<HTMLImageElement>): void => { e.currentTarget.style.visibility = 'hidden'; }; // older art lacks some frames
@@ -334,7 +334,7 @@ export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send:
                 {...tip(['Redraw poses and sprites', 'new poses on the same look: the sprites are drawn again from the current splash, which stays', 'you pick the old or the new after'])}
                 onClick={() => void startRedraw(m, s.week, send, 'sprites')}>🏃 Redraw poses and sprites</button>
               <button type="button" className="btn small" data-testid="redraw-poseonly" disabled={ready !== true || !canRedraw(m, 'poseonly')}
-                {...tip(['Pose only', 'writes new poses (idle, rest, work, hurt, attack...) into Edit the poses, no picture yet', 'edit any line, then Redraw sprites only draws them; the art stays'])}
+                {...tip(['Pose only', 'writes new poses (idle, rest, work, talk, attack...) into Edit the poses, no picture yet', 'edit any line, then Redraw sprites only draws them; the art stays'])}
                 onClick={() => void startRedraw(m, s.week, send, 'poseonly')}>📝 Pose only</button>
               <button type="button" className="btn small" data-testid="redraw-sheet" disabled={ready !== true || !canRedraw(m, 'sheet')}
                 {...tip(['Redraw sprites only', 'the sprites again from the current splash and the poses in Edit the poses as they read now, your edits included', 'no new poses; the splash stays; you pick the old or the new after'])}
@@ -342,8 +342,8 @@ export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send:
             </span>
             {m.artSet?.splashOnly && <small className="note" data-testid="art-splash-only">Its own sprites are not drawn yet: it shows the shared ones until Redraw poses and sprites</small>}
             <small className="note">{ready === false ? 'Art drawing is off: no AI key or tools'
-              : pose ? 'At GPT 2.5 medium · Look and splash: about 1 minute, about $0.02 · Look only, Pose only: a few seconds, about $0.002 · Splash only: about 1 minute, about $0.02 · Poses and sprites, Sprites only: about 2 minutes, about $0.04'
-                : 'At GPT 2.5 medium · Look and splash first: about 1 minute, about $0.02 · then Poses and sprites from that splash: about 2 minutes, about $0.04'}</small>
+              : pose ? 'At the default art AI · Look and splash, Splash only: about $0.055 · Poses and sprites, Sprites only: about $0.07 · Look only, Pose only: no picture · a few minutes each'
+                : 'At the default art AI · Look and splash first: about $0.055 · then Poses and sprites from that splash: about $0.07 · a few minutes each'}</small>
           </div>)}
     </div>
   );

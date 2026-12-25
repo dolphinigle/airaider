@@ -38,7 +38,7 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--comp
        cli edit <unit> name|ability|height|archetype|lore|look<Line> <text...>   change a unit's name, its ability's name, height (cm), archetype (one or two, comma-separated), lore (empty clears it)
                                              or a line of its written look (lookName, lookBody, lookClothes, lookPose, lookVignette, lookHappy, ...: the card lists them; empty undoes); no AI call
                                              a thrall's or captive's disposition: edit th1 disposition Docile (one of the thrall table's 20)
-                                             a sprite pose line (poseIdle, poseHurt, poseWorkA, poseAttack, ...: the card lists them; empty undoes)
+                                             a sprite pose line (poseIdle, poseTalk, poseWorkA, poseAttack, ...: the card lists them; empty undoes)
                                              its voice: speechExamples (lines split by " | "), speech, persona, and a merc's voice, greeting, barkJob, barkQuest, barkGift; empty: the stock text
        cli regen <unit> look|lookonly|sprites|splash|poseonly|sheet [2.5|2.6 low|medium|high]   redraw a merc's art (needs the OpenAI key, python3 and the claude CLI): look = a new look, splash and faces, the sprites kept
                                              (about 1 minute, $0.02; a first redraw draws no sprites: the shared ones stay until sprites); lookonly = a new written look into the card's look lines, no picture

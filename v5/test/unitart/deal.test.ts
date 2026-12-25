@@ -3,12 +3,10 @@ import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { newGame } from '../../src/engine';
 import { newMerc } from '../../src/engine/roster';
-import { dealSuggestions, workKey, type PoseArchetype } from '../../src/unitart/deal';
-import POSES from '../../src/unitart/data/poses.json';
+import { dealSuggestions, workKey } from '../../src/unitart/deal';
 import { artInput, type ArtInput } from '../../src/unitart/input';
 import { renderWrite } from '../../src/unitart/write';
 
-const PA = POSES as unknown as Record<string, PoseArchetype[]> & { work: Record<string, PoseArchetype[]> };
 const base: ArtInput = {
   id: 'm1', name: 'Test', race: 'orc', gender: 'man', background: 'Smith', weapon: 'longbow', styles: ['Bow'], battle: ['Ranged'],
   traits: ['Brave'], personality: ['Brave'], archetypes: ['sweetheart'], persona: 'Kind soul', bio: 'A smith.', workSkills: ['Smithing'],
@@ -38,43 +36,22 @@ describe('dealSuggestions', () => {
     expect(dealSuggestions(base, 5)).toEqual(dealSuggestions(base, 5));
     expect(dealSuggestions(base, 5)).not.toEqual(dealSuggestions(base, 6));
   });
-  it('deals 4 looks, 4 outfits, 9 unique colours, 4 gear lines and 3 ideas a slot', () => {
+  it('deals 4 looks, 4 outfits, 9 unique colours, 4 gear lines and 3 splash moments', () => {
     for (const seed of seeds.slice(0, 10)) {
       const d = dealSuggestions(base, seed);
       expect([d.suggest.look.length, d.suggest.clothes.length, d.suggest.gear.length]).toEqual([4, 4, 4]);
       expect(d.suggest.colours).toHaveLength(9);
       expect(new Set(d.suggest.colours.map(c => c.hex)).size).toBe(9);
       for (const c of d.suggest.colours) expect(c.hex).toMatch(/^#[0-9a-f]{6}$/);
-      expect(Object.keys(d.poses).sort()).toEqual([...Object.keys(PA), 'splash'].sort());
-      for (const [slot, ideas] of Object.entries(d.poses)) expect(ideas, slot).toHaveLength(3);
+      expect(Object.keys(d.poses)).toEqual(['splash']); // the sprites' ideas are dealt in server/unitart/sprites.ts
+      expect(d.poses.splash).toHaveLength(3);
     }
   });
-  it('the pose ideas fit the kit; work ideas are the trade\'s', () => {
-    for (const seed of seeds.slice(0, 10)) {
-      const d = dealSuggestions(base, seed);
-      for (const [slot, ideas] of Object.entries(d.poses)) {
-        if (slot === 'splash') continue; // inspirations, no pose of this slot
-        if (slot === 'work') { for (const a of ideas) expect(PA.work.Smithing!.map(x => x.id)).toContain(a.id); continue; }
-        for (const a of ideas) {
-          const kits = PA[slot]!.find(x => x.id === a.id)!.kits ?? ['any'];
-          expect(kits.includes('any') || kits.includes('bow'), `${slot} ${a.id} ${kits}`).toBe(true);
-        }
-      }
-    }
-    const handler = dealSuggestions({ ...base, job: 'Animal Handling', workSkills: ['Animal Handling'] }, 3);
-    expect(workKey('Animal Handling')).toBe('Animal handling');
-    for (const a of handler.poses.work!) expect(PA.work['Animal handling']!.map(x => x.id)).toContain(a.id);
-  });
+  it('a trade is found under its table name', () => expect(workKey('Animal Handling')).toBe('Animal handling'));
   it('a non-fighter has the tool kit and its trade\'s gear', () => {
     const d = dealSuggestions({ ...base, weapon: undefined, styles: [], battle: [] }, 9);
     expect(d.kit).toBe('tool');
     expect(d.suggest.gear).toHaveLength(4);
-  });
-  it('Beast form ideas only for the Beast form style', () => {
-    const fist = { ...base, weapon: 'fists', styles: ['Unarmed'], battle: ['Melee'] };
-    const beastly = (x: ArtInput) => seeds.flatMap(seed => Object.values(dealSuggestions(x, seed).poses).flat()).filter(a => /beast/i.test(a.id + a.name));
-    expect(beastly(fist)).toEqual([]);
-    expect(beastly({ ...fist, styles: ['Beast form'] }).length).toBeGreaterThan(0);
   });
   it('leans the looks toward the merc\'s temperaments', () => {
     const d = dealSuggestions(base, 1);
@@ -88,7 +65,6 @@ describe('dealSuggestions', () => {
       expect(input.body).toBeTruthy();
       const d = dealSuggestions(input, i);
       expect(d.suggest.look).toHaveLength(4);
-      expect(d.poses.work!.length).toBe(3);
     }
   });
 });
@@ -160,14 +136,5 @@ describe('the designer\'s hotfix 2026-12-21: the redraw reads the main skill (D-
     const input = artInput(m);
     expect(input.job).toBe('Mining');
     expect(renderWrite(input, dealSuggestions(input, 1)).user).toMatch(/^Main skill: Magic\. The art centres on it/m);
-  });
-});
-
-describe('D-1103 point 1040: a thrown kit is dealt throws', () => {
-  it('no whip or rope crack among the attack ideas of a thrown kit (its first idea is the check\'s fallback)', () => {
-    const poses = POSES as unknown as Record<string, { id: string; line: string; kits?: string[] }[]>;
-    const thrown = poses.attack!.filter(a => (a.kits ?? []).includes('thrown'));
-    expect(thrown.length).toBeGreaterThan(0);
-    for (const a of thrown) expect(a.line, a.id).not.toMatch(/\bwhip\b|\brope\b/);
   });
 });

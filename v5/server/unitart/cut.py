@@ -40,6 +40,12 @@ GROUND, PPC_CANVAS, CW, CH = 501, 2.2773, 640, 512  # the cut canvas: 220 cm on 
 T_SIZE = (640, 504)
 T_ROWS = [(166, 168), (335, 337)]
 T_COLS = [((125, 127), 503), ((254, 256), 503), ((382, 384), 503), ((511, 513), 337)]  # the last stops at the bottom row (the wide attack cell)
+# v6's sheet (E-0646 layout 2; D-1103 point 2455), under the game's file names: angry is `serious`, surprised `hurt`; sad and talk are new. Idle and
+# rest have one picture: their second frame is a breath, made from it
+V6_NAMES = ['idle', 'sad', 'leisure', 'rest', 'hurt', 'serious', 'talk', 'celebrate', 'work', 'work-b', 'walk', 'walk-b', 'windup', 'attack']
+V6_STAND, V6_BREATH = ['talk', 'walk', 'walk-b'], {'idle': 'idle-b', 'rest': 'rest-b'}
+V6_FX = [['idle', 'sad', 'windup', 'attack', 'hurt', 'celebrate'], ['walk', 'walk-b', 'work', 'work-b', 'rest', 'leisure', 'talk']]
+V6_COLS = [[((x / 2, (x + 5) / 2), 503) for x in xs] for xs in ((216, 434, 670, 986), (216, 434, 684, 982), (240, 486, 792))]
 MATCH_PX = 40          # a drawn line is the template's when within 40 px (D-1214; the model moves them by up to 26)
 TOUCH_PX = 3           # a side is touched when more than 3 px of figure lie on its outer 2 px (D-1214)
 BORDER_PCT = 10        # a border line: an outer 2 px side more than 10% cyan (the separators that end at an edge give 1-3%)
@@ -237,7 +243,7 @@ def faces_of(src, R, res, rundir, known=None, lined=False):
         save(portrait, os.path.join(rundir, f'u-{FACES[k]}.webp'))
 
 
-def cells_of(im):
+def cells_of(im, cols=None):
     """free.py cells_of on t-v76's geometry: the drawn cyan lines nearest the template's, within 40 px; else the template's own."""
     H, W = im.shape[:2]; fx, fy = W / T_SIZE[0], H / T_SIZE[1]; cy, _, a = masks(im)
     def match(tb, drawn, sc):
@@ -250,7 +256,7 @@ def cells_of(im):
     rows = [(0, ry[0][0]), (ry[0][1] + 1, ry[1][0]), (ry[1][1] + 1, H)]; cells = []
     for ri, (y0, y1) in enumerate(rows):
         d_v = bands(np.where(cy[y0 + 10:y1 - 10].mean(0) > 0.5)[0]); xs = []
-        for tb, to in T_COLS:
+        for tb, to in (cols[ri] if cols else T_COLS):
             if ri == 2 and to < T_SIZE[1] - 10: continue  # the line over the attack cell stops above the bottom row
             b = match(tb, d_v, fx); xs.append(b or (round(tb[0] * fx), round((tb[1] + 1) * fx) - 1))
             if ri == 0: lines['vertical'].append({'template_px': [round(tb[0] * fx), round((tb[1] + 1) * fx) - 1], 'drawn_px': list(b) if b else None})
@@ -448,6 +454,12 @@ def render(figs, placement, s):
     return canv
 
 
+def breath(im, k=1.015):
+    """The same frame at the top of a breath: a little taller from the feet up (the next frame of a two-frame loop)."""
+    a = np.asarray(im)[..., 3] > 0; top = int(np.where(a.any(1))[0][0]) if a.any() else 0; k = min(k, (GROUND - 3) / max(1, GROUND - top)); h = max(GROUND, round(GROUND * k))
+    out = im.copy(); out.paste(im.crop((0, 0, im.width, GROUND)).resize((im.width, h), Image.LANCZOS).crop((0, h - GROUND, im.width, h)), (0, 0)); return out
+
+
 def scale_cell(cell, size, k):
     """One cell of the effects read, its fractions moved from the canvas drawn at scale s0 to the one at s0 * k: every point about the
     anchor (x CW/2, y GROUND), a glow's radius and a source's size times k (point 1568)."""
@@ -545,6 +557,7 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=True, ad
     sp_path, sh_path = os.path.join(rundir, 'splash.png'), os.path.join(rundir, 'sheet.png')
     for p in ([sp_path] if part != 'sheet' else []) + ([sh_path] if part not in ('splash', 'faces') else []):
         if not os.path.exists(p): print(f'missing {os.path.basename(p)}', file=sys.stderr); sys.exit(3)
+    v6 = '--v6' in args; names = V6_NAMES if v6 else NAMES; standing_roles = V6_STAND if v6 else standing_roles
     flags = []; report = {'height_cm': cm, 'part': part}
     mode = splash_mode(rundir) if part != 'sheet' else None
 
@@ -566,6 +579,8 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=True, ad
     if part == 'splash':  # the splash and faces only: cut, code checks, the image check
         step(1, 'Cutting')
         splash = cut_splash(rundir)
+        if v6 and splash.get('separator_px'):  # the painted panel alone: the sheet's reference, as v6's were
+            pic = Image.open(sp_path).convert('RGB'); pic.crop((0, 0, max(3, splash['separator_px'][0] - 2), pic.height)).save(os.path.join(rundir, 'panel.png'))
         for n in ['splash'] + FACES:
             if not os.path.exists(os.path.join(rundir, f'u-{n}.webp')): Image.new('RGBA', (256, 256)).save(os.path.join(rundir, f'u-{n}.webp'), 'WEBP', lossless=True, exact=True)
         step(2, 'Checking')
@@ -587,10 +602,10 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=True, ad
         im, report['key'] = key_sheet(im[..., :3])
         sheet_seen = os.path.join(rundir, 'sheet-keyed.png'); Image.fromarray(im, 'RGBA').save(sheet_seen)
     H, W = im.shape[:2]
-    cells, rows, lines, d_h, bcy = cells_of(im)
-    if len(cells) != len(NAMES): print(f'{len(cells)} cells found, {len(NAMES)} expected', file=sys.stderr); sys.exit(4)
+    cells, rows, lines, d_h, bcy = cells_of(im, V6_COLS if v6 else None)
+    if len(cells) != len(names): print(f'{len(cells)} cells found, {len(names)} expected', file=sys.stderr); sys.exit(4)
     frames, figs = {}, {}; _, LN, AL = masks(im)
-    for (x0, y0, x1, y1), n in zip(cells, NAMES):
+    for (x0, y0, x1, y1), n in zip(cells, names):
         c = im[y0:y1, x0:x1]; f = figure(LN[y0:y1, x0:x1], AL[y0:y1, x0:x1]); ys, xs = np.where(f)
         if not len(ys): frames[n] = {'cell': [int(x0), int(y0), int(x1), int(y1)], 'empty': True, 'pass': False}; continue
         e = edges(f); figs[n] = (c, f)
@@ -604,9 +619,9 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=True, ad
     checks = {**({'splash': splash} if splash else {}), 'size': [W, H], 'row_heights': [y1 - y0 for y0, y1 in rows], 'lines': lines, 'cells_found': len(cells),
               'stray': {'row_lines_drawn': [list(map(int, b)) for b in d_h]}, 'border_cyan_pct': bcy, 'frames': frames,
               'frames_pass': sum(1 for v in frames.values() if v['pass']), 'standing_vs_idle_pct': stand}
-    empty = [n for n in NAMES if frames[n].get('empty')]
+    empty = [n for n in names if frames[n].get('empty')]
     if empty: flags.append('Nothing drawn for: ' + ', '.join(empty))
-    bad = [n for n in NAMES if not frames[n]['pass'] and not frames[n].get('empty')]
+    bad = [n for n in names if not frames[n]['pass'] and not frames[n].get('empty')]
     if bad: flags.append('Some frames touch their edge: ' + ', '.join(bad))
     if splash: flags += splash_flags(splash)
     if len(d_h) != 2: flags.append(f'The sheet has {len(d_h)} row lines, 2 expected (a stray line or a missing one)')
@@ -621,6 +636,7 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=True, ad
     step(3, 'Reading height and effects')
     idle = figs['idle'][0].copy(); idle[..., 3] = np.where(figs['idle'][1], idle[..., 3], 0)
     fx = None if (no_fx or no_ai) else fx_module()
+    if fx and v6: fx.LAYOUTS = {**fx.LAYOUTS, 'merc': V6_FX}
     s0, _, place0 = scale_for(figs, PPC_CANVAS * cm / max(1, fi['alpha_bottom'] - fi['alpha_top']), fit_canvas)
     read, cells, fx_err = read_both(idle, fi, cm, rundir, no_ai, fx, figs, place0, s0, hint)
     report['read'] = read
@@ -637,7 +653,9 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=True, ad
         pose_writer(cv, os.path.join(rundir, f'u-{n}.webp'))
         ce = edges(np.asarray(cv)[..., 3] > 40); frames[n]['canvas_edges_px'] = ce
         if any(v > TOUCH_PX for v in ce.values()): clip.append(n)
-    for n, (w, h) in [(n, (2 * CW if n == 'attack' else CW, CH)) for n in NAMES if n not in canv] + [(k, (256, 256)) for k in FACES] + [('splash', (256, 256))]:
+    for n, b in (V6_BREATH.items() if v6 else ()):
+        if n in canv: pose_writer(breath(canv[n]), os.path.join(rundir, f'u-{b}.webp'))
+    for n, (w, h) in [(n, (2 * CW if n == 'attack' else CW, CH)) for n in names if n not in canv] + [(k, (256, 256)) for k in FACES] + [('splash', (256, 256))]:
         if not os.path.exists(os.path.join(rundir, f'u-{n}.webp')): Image.new('RGBA', (w, h)).save(os.path.join(rundir, f'u-{n}.webp'), 'WEBP', lossless=True, exact=True)
     checks['canvas_clip'] = clip; checks['scale'] = round(s, 4)
     if clip: flags.append('Cut off at the frame edge in the game: ' + ', '.join(clip))
@@ -659,6 +677,8 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=True, ad
                     if r not in canv: continue
                     if r not in cells: fl.append(f'{r}: not answered'); continue
                     f, f2 = fx.check(r, path, scale_cell(cells[r], canv[r].size, k)); f['_path'] = path; fr[r] = f; fl += f2
+            for n, b in (V6_BREATH.items() if v6 else ()):
+                if n in fr: fr[b] = {**fr[n], '_path': os.path.join(rundir, f'u-{b}.webp')}
             fx.write_read('u', 'merc', rundir, fr, fl, 0)
             report['fx'] = {'ok': not fl, 'flags': fl, 'merged': True, **({'model': LUNA_MODEL} if use_luna() else {})}
         except Exception as e:

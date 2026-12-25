@@ -6,12 +6,13 @@
 
 import { P } from '../engine/params';
 
-export type Provider = 'luna' | 'sonnet' | 'haiku' | 'codex-luna' | 'codex-sol' | 'grok' | 'grok-sub'; // grok: point 1546, the chat's only, when asked; grok-sub: point 1554, the same on the Grok CLI's subscription
-export type ClaudeProvider = 'sonnet' | 'haiku';
+export type Provider = 'luna' | 'opus' | 'sonnet' | 'haiku' | 'codex-luna' | 'codex-sol' | 'grok' | 'grok-sub'; // grok: point 1546, the chat's only, when asked; grok-sub: point 1554, the same on the Grok CLI's subscription
+export type ClaudeProvider = 'opus' | 'sonnet' | 'haiku';
 export type CodexProvider = 'codex-luna' | 'codex-sol';
 // parallel: the claude providers' own queue (D-0211: Sonnet 2; D-0275: Haiku is light, 3); CLAUDE_PARALLEL caps them together
 export const PROVIDERS: Record<Provider, { label: string; model: string; effort?: string; parallel?: number }> = {
   luna: { label: 'Luna', model: P.ai.model, effort: P.ai.effort },
+  opus: { label: 'Opus', model: 'opus', effort: 'low', parallel: 2 }, // D-1103 point 2455: the unit art's writer only, never a game-wide mode
   sonnet: { label: 'Sonnet', model: 'sonnet', effort: 'medium', parallel: 2 },
   haiku: { label: 'Haiku', model: 'haiku', parallel: 3 },
   'codex-luna': { label: 'Luna (Codex)', model: 'gpt-6-luna', effort: 'low', parallel: 2 },
@@ -24,5 +25,5 @@ export const CLAUDE_PARALLEL = 4; // at most 4 claude processes on the machine a
 export const isProvider = (v: unknown): v is Provider => typeof v === 'string' && Object.hasOwn(PROVIDERS, v);
 export const isClaudeProvider = (v: unknown): v is ClaudeProvider => v === 'sonnet' || v === 'haiku';
 export const isCodexProvider = (v: unknown): v is CodexProvider => v === 'codex-luna' || v === 'codex-sol';
-export const emptyProviders = (): Record<Provider, boolean> => ({ luna: false, sonnet: false, haiku: false, 'codex-luna': false, 'codex-sol': false, grok: false, 'grok-sub': false });
+export const emptyProviders = (): Record<Provider, boolean> => ({ luna: false, opus: false, sonnet: false, haiku: false, 'codex-luna': false, 'codex-sol': false, grok: false, 'grok-sub': false });
 export const isGrokProvider = (v: unknown): v is 'grok' | 'grok-sub' => v === 'grok' || v === 'grok-sub';

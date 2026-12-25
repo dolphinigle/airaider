@@ -19,6 +19,7 @@ import { artInput } from '../src/unitart/input';
 import { LOOK_ROWS, POSE_ROWS, applyLookEdits, poseText } from '../src/unitart/edits';
 import { sheetPrompt } from '../src/unitart/prompts';
 import type { ArtSpec } from '../src/unitart/build';
+import { SPRITE_LINES } from './unitart/helpers';
 import { regenerate, SPLASH_FILES, STEP_LABELS, withEdits, type RegenOpts } from '../server/unitart';
 import { editCmd, regenCmd, type ArtTools } from '../src/cli/unitart';
 import { renderScreen, textChoices } from '../src/cli/screen';
@@ -30,23 +31,24 @@ const SPEC: ArtSpec = {
   clothes: 'a red sash coat over a white shirt, dark breeches, tall boots', gear: 'a curved sabre at the hip', colors: [['oxblood', '#6a1b1b'], ['brass', '#b5a642'], ['ash grey', '#8a8a8a']],
   persona: 'knight', personality: 'brave, proud; road-worn', expression: 'a cool, measuring look', height_cm: 176,
   faces: { neutral: 'a cool resting face', happy: 'a sly smile' },
-  poses: { splash: 'standing tall on planted feet, the sabre drawn and lowered', idle: 'idle line', attack: 'attack line', hurt: 'hurt line', victory: 'victory line', serious: 'serious line', leisure: 'leisure line',
-    rest: { pose: 'rest line', a: 'rest a line', b: 'rest b line' }, work: { trade: 'Smithing', pose: 'work line', a: 'work a line', b: 'work b line' } },
+  poses: { splash: 'standing tall on planted feet, the sabre drawn and lowered' } as ArtSpec['poses'],
+  sprites: { art: { ...SPRITE_LINES, other: 'a kneeling thrall' } },
   _kit: [],
 };
 const LOOK: UnitLook = { seed: 1, look: { look: 'duelist: road-worn', clothes: SPEC.clothes, gear: SPEC.gear, colours: [{ name: 'oxblood', hex: '#6a1b1b', source: 'own' }] }, sources: {}, spec: SPEC as unknown as Record<string, unknown> };
 const ART: ArtSet = { base: 'img/gen/m1-abc/u', drawnCm: 176, week: 0, checks: { ok: true, flags: [] }, costUsd: 0.02 };
 /** The player's pose lines, one a field. */
-const NEW = Object.fromEntries(POSE_ROWS.map(r => [r.key, `a new ${r.label.toLowerCase()} pose, one hand raised`])) as Record<PoseKey, string>;
+const NEW = Object.fromEntries(POSE_ROWS.map(r => [r.key, `new ${r.label.toLowerCase()} pose, one hand raised`])) as Record<PoseKey, string>;
 
 const tmp: string[] = [];
 afterAll(() => { for (const d of tmp) rmSync(d, { recursive: true, force: true }); });
 
 describe('D-1103 point 1258: every sprite pose line is an edit', () => {
-  it('the pose rows cover every pose the sheet reads (all but the splash), read back from a spec', () => {
-    expect(POSE_ROWS.map(r => r.slot).filter((x, i, a) => a.indexOf(x) === i).sort()).toEqual(['attack', 'hurt', 'idle', 'leisure', 'rest', 'serious', 'victory', 'walk', 'windup', 'work']); // walk: D-1103 point 1371
-    expect(poseText(SPEC)).toEqual({ poseIdle: 'idle line', poseLeisure: 'leisure line', poseRest: 'rest line', poseRestA: 'rest a line', poseRestB: 'rest b line',
-      poseSerious: 'serious line', poseHurt: 'hurt line', poseVictory: 'victory line', poseWork: 'work line', poseWorkA: 'work a line', poseWorkB: 'work b line', poseAttack: 'attack line' });
+  it('the pose rows cover every line the sheet reads, read back from a spec', () => {
+    expect(POSE_ROWS.map(r => r.line).sort()).toEqual(Object.keys(SPRITE_LINES).filter(k => !['who', 'swing', 'grip'].includes(k)).sort());
+    const t = poseText(SPEC);
+    for (const r of POSE_ROWS) expect(t[r.key], r.key).toBe(SPEC.sprites!.art[r.line]);
+    expect(poseText({ ...SPEC, sprites: undefined })).toEqual({}); // a look drawn before point 2455: none yet
     expect(applyLookEdits(SPEC, {})).toBe(SPEC);
   });
 
@@ -56,19 +58,18 @@ describe('D-1103 point 1258: every sprite pose line is an edit', () => {
     for (const r of POSE_ROWS) s = step(s, { t: 'edit', merc: id, field: r.field, value: NEW[r.key] }).state;
     expect(s.roster.mercs[0]!.lookEdits).toEqual(NEW);
     const sp = withEdits(LOOK, artInput(s.roster.mercs[0]!).edits).spec as unknown as ArtSpec, before = sheetPrompt(SPEC), p = sheetPrompt(sp);
-    for (const r of POSE_ROWS) { expect(p, r.key).toContain(NEW[r.key]); expect(before, r.key).not.toContain(NEW[r.key]); }
+    for (const r of POSE_ROWS) { const up = (x: string): string => x.toLowerCase(); expect(up(p), r.key).toContain(up(NEW[r.key])); expect(up(before), r.key).not.toContain(up(NEW[r.key])); }
     expect(sp.poses.splash).toBe(SPEC.poses.splash);
-    expect(sp.poses.work.trade).toBe('Smithing');
     s = step(s, { t: 'edit', merc: id, field: 'poseIdle', value: '' }).state;
     expect(s.roster.mercs[0]!.lookEdits?.poseIdle).toBeUndefined();
-    expect(sheetPrompt(withEdits(LOOK, s.roster.mercs[0]!.lookEdits).spec as unknown as ArtSpec)).toContain('idle line');
+    expect(sheetPrompt(withEdits(LOOK, s.roster.mercs[0]!.lookEdits).spec as unknown as ArtSpec)).toContain('1. Idle. He spins the staff on one finger, smiling.');
   });
 
   it('a Pose only write replaces the pose lines and keeps the look edits; a Look only write keeps the pose edits', () => {
     let s: GameState = newGame({ seed: 3 });
     const id = s.roster.mercs[0]!.id;
     s = step(s, { t: 'edit', merc: id, field: 'lookClothes', value: 'a blue coat' }).state;
-    s = step(s, { t: 'edit', merc: id, field: 'poseHurt', value: 'old hurt' }).state;
+    s = step(s, { t: 'edit', merc: id, field: 'poseSurprised', value: 'old surprise' }).state;
     s = step(s, { t: 'lookWritten', merc: id, edits: { poseIdle: 'written idle', poseAttack: 'written attack' } }).state;
     expect(s.roster.mercs[0]!.lookEdits).toEqual({ clothes: 'a blue coat', poseIdle: 'written idle', poseAttack: 'written attack' });
     s = step(s, { t: 'lookWritten', merc: id, edits: { clothes: 'a red coat', body: 'tall' } }).state;
@@ -80,10 +81,10 @@ describe('D-1103 point 1258: every sprite pose line is an edit', () => {
     const m = s.roster.mercs[0]!;
     m.artSet = ART; m.look = LOOK;
     const lines: string[] = [];
-    s = editCmd(s, ['m1', 'poseRestB', 'lying', 'on', 'one', 'side'], l => lines.push(l));
+    s = editCmd(s, ['m1', 'poseRest', 'lying', 'on', 'one', 'side'], l => lines.push(l));
     const text = lines.join('\n');
-    expect(text).toContain('  Pose Rest B: lying on one side (edited: the next sprites redraw draws it)');
-    expect(text).toContain('  Pose Idle: idle line');
+    expect(text).toContain('  Pose Rest: lying on one side (edited: the next sprites redraw draws it)');
+    expect(text).toContain('  Pose Idle: he spins the staff on one finger, smiling');
     expect(text).toContain(POSE_ROWS.map(r => r.field).join('|'));
     expect(text).toContain('`regen m1 poseonly`');
     expect(text).toContain('`regen m1 sheet`');
@@ -113,7 +114,7 @@ describe('D-1103 point 1258: every sprite pose line is an edit', () => {
 describe('D-1103 point 1258: the two pose parts on the server (stubbed fetch and cut)', () => {
   const reply = (j: unknown) => new Response(JSON.stringify(j), { status: 200, headers: { 'content-type': 'application/json' } });
   const usage = { input_tokens: 10, output_tokens: 10 };
-  const answer = { poses: Object.fromEntries(['idle', 'windup', 'attack', 'hurt', 'victory', 'serious', 'leisure', 'rest', 'work'].map(k => [k, k === 'rest' || k === 'work' ? { line: `writer ${k}`, a: `writer ${k} a`, b: `writer ${k} b` } : { line: `writer ${k}` }])) };
+const answer = { ...SPRITE_LINES, idle: 'she balances the sabre on one fingertip, smiling', work: 'hammers a glowing blade flat', walk: 'sabre on the shoulder', blow: 'a wide sabre slash' };
   const stub = () => {
     const asked: { url: string; body: unknown }[] = [];
     const f = (async (url: string | URL | Request, init?: RequestInit) => {
@@ -131,40 +132,41 @@ describe('D-1103 point 1258: the two pose parts on the server (stubbed fetch and
   const input = { id: 'm7', name: 'Testa', race: 'elf', gender: 'woman', background: 'Sellsword', weapon: 'sabre', styles: ['Fencing'], battle: ['Melee'],
     traits: ['Brave'], personality: ['Brave'], archetypes: ['knight'], persona: 'knight', bio: 'A sellsword.', workSkills: ['Smithing'], body: 'athletic', heightCm: 176, job: 'Smithing' };
 
-  it('poseonly: one writer call, no image, the pose lines as edits; sheet: no writer, the sheet from the kept splash and the edited poses', async () => {
+  it('poseonly: the two sprite writes (the ideas, then the lines), no image, the pose lines as edits; sheet: no writer, the sheet from the kept splash and the edited poses', async () => {
     const dir = mkdtempSync(join(tmpdir(), 'unitart-pose-')); tmp.push(dir);
     const old = join(dir, 'm7-old'); mkdirSync(old);
     for (const x of SPLASH_FILES) writeFileSync(join(old, x), `old ${x}`);
     const current = { art: { ...ART, base: 'img/gen/m7-old/u' }, look: LOOK };
     const one = stub(), steps: string[] = [];
-    const w = await regenerate(input, { key: 'sk-test', dir, fetch: one.f, seed: 5, part: 'poseonly', current, onStep: (_n, _of, l) => steps.push(l), spawn });
-    expect(one.asked.map(a => a.url.split('/').pop())).toEqual(['completions']);
+    const w = await regenerate(input, { key: 'sk-test', writer: 'luna', dir, fetch: one.f, seed: 5, part: 'poseonly', current, onStep: (_n, _of, l) => steps.push(l), spawn });
+    expect(one.asked.map(a => a.url.split('/').pop())).toEqual(['completions', 'completions']);
+    expect(String(one.asked[1]!.body)).toContain('she balances the sabre'); // the ideas go to the lines' writer
     expect(steps).toEqual(STEP_LABELS.poseonly);
     expect(w.art).toBeUndefined();
     expect(w.edits).toEqual(poseText(w.look.spec));
-    expect(Object.keys(w.edits!).length).toBeGreaterThanOrEqual(12); // every sheet pose (the spec check's fallbacks stand in for a too-short line)
-    expect(w.edits!.poseIdle).not.toBe(SPEC.poses.idle);
+    expect(Object.keys(w.edits!).length).toBeGreaterThanOrEqual(12);
+    expect(w.edits!.poseIdle).toBe(answer.idle);
     for (const r of LOOK_ROWS) expect(w.edits?.[r.key], r.key).toBeUndefined(); // the look lines are not touched
     // the player edits one; Redraw sprites only draws them all, the edit as typed
-    const edits = { ...w.edits, poseHurt: 'doubled over, one knee down, a hand on the ribs' };
+    const edits = { ...w.edits, poseSurprised: 'doubled over, one knee down, a hand on the ribs' };
     const two = stub(), steps2: string[] = [];
-    const r = await regenerate({ ...input, edits }, { key: 'sk-test', dir, fetch: two.f, seed: 6, part: 'sheet', current, onStep: (_n, _of, l) => steps2.push(l), spawn });
+    const r = await regenerate({ ...input, edits }, { key: 'sk-test', writer: 'luna', dir, fetch: two.f, seed: 6, part: 'sheet', current, onStep: (_n, _of, l) => steps2.push(l), spawn });
     expect(two.asked.map(a => a.url.split('/').pop())).toEqual(['edits']); // no writer call
     expect(steps2[1]).toBe('Reading the poses');
     const fd = two.asked[0]!.body as FormData;
     expect(fd.get('background')).toBe('opaque'); // D-1245: every sprite sheet on magenta
-    const prompt = String(fd.get('prompt'));
-    for (const k of Object.keys(edits) as PoseKey[]) expect(prompt, k).toContain(edits[k]);
+    const prompt = String(fd.get('prompt')).toLowerCase();
+    for (const k of Object.keys(edits) as PoseKey[]) expect(prompt, k).toContain(edits[k]!.toLowerCase());
     const run = join(dir, r.run.split('/').pop()!);
     for (const x of SPLASH_FILES) expect(readFileSync(join(run, x), 'utf8')).toBe(`old ${x}`); // the splash and faces stay
     expect(readFileSync(join(run, 'sheet.png'), 'utf8')).toBe('sheet');
     expect((r.look.spec as unknown as ArtSpec).poses.splash).toBe(SPEC.poses.splash);
-    expect(poseText(r.look.spec)).toMatchObject({ poseHurt: edits.poseHurt });
+    expect(poseText(r.look.spec)).toMatchObject({ poseSurprised: edits.poseSurprised });
     expect(r.art!.splashOnly).toBeUndefined();
     // no kept look: refused before any call
     const none = stub();
-    await expect(regenerate(input, { key: 'sk-test', dir, fetch: none.f, part: 'sheet' })).rejects.toThrow(/^Redraw the look and splash first/);
-    await expect(regenerate(input, { key: 'sk-test', dir, fetch: none.f, part: 'poseonly' })).rejects.toThrow(/^Redraw the look and splash first/);
+    await expect(regenerate(input, { key: 'sk-test', writer: 'luna', dir, fetch: none.f, part: 'sheet' })).rejects.toThrow(/^Redraw the look and splash first/);
+    await expect(regenerate(input, { key: 'sk-test', writer: 'luna', dir, fetch: none.f, part: 'poseonly' })).rejects.toThrow(/^Redraw the look and splash first/);
     expect(none.asked).toEqual([]);
   });
 });

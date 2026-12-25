@@ -5,7 +5,6 @@
 import ARCH from '../engine/data/archetypes.json';
 import { float, seedRng, shuffle, type RngState } from '../engine/rng';
 import POOLS from './data/pools.json';
-import POSES from './data/poses.json';
 import SPLASHES from './data/splashes.json';
 import THRALLS from './data/thralls.json';
 import { artRace, type ArtInput } from './input';
@@ -30,7 +29,7 @@ export interface Deal {
     faces?: string[][];      // point 2034: two approved face sets (neutral, happy, serious, shocked), to show the kind of line
     restraints?: string[];   // a thrall's: three written restraints of its weight
   };
-  poses: Record<string, PoseIdea[]>;   // the sprites' ideas a slot, and three splash inspirations (name: the kind of moment)
+  poses: Record<string, PoseIdea[]>;   // three splash inspirations (name: the kind of moment)
   worn?: 'rags' | 'worn-out';   // a thrall's (D-1103 point 1746: half and half): the kind of clothes its suggestions are
   sky?: { hour: string; weather: string }; // the splash's hour and outdoor weather: left to itself a writer sets every scene at dusk (E-0622)
   life?: string[];         // a thrall's: the parts of its life now, in a dealt order (the first named is taken most, E-0622)
@@ -46,7 +45,6 @@ const SPLASH = SPLASHES as unknown as { splash: SplashLine[]; faces: { fur: bool
 /** D-1103 point 1966's guide over many units (half big movement, two in five attitude, one in ten quiet). One call writes one unit and cannot
  *  balance the next, so the inspirations it sees are dealt in this mix; the writer still chooses freely (point 1983). */
 const KIND_SHARES: [SplashLine['kind'], number][] = [['movement', 50], ['attitude', 40], ['quiet', 10]];
-const PA = POSES as unknown as Record<string, PoseArchetype[] | Record<string, PoseArchetype[]>>;
 
 // E-0429 common.py: an archetype's temperament (v5 archetypes.json, its gendered words too); the art table's families that are no v5
 // archetype, mapped to the temperament of their nearest archetype
@@ -193,23 +191,7 @@ export function dealSuggestions(input: ArtInput, seed: number): Deal {
   const furRows = rows.filter(x => x.body_text && x.face && x.furry === fur); // never another fur's rows (fewer ideas, or none, instead)
   const sameBody = furRows.filter(x => x.body === input.body), apool = sameBody.length >= 3 ? sameBody : furRows; // the build matches when it can
   const appearance = spread(r, apool, 3, x => (x.body === input.body ? 3 : 1), (a, b) => (a.face === b.face ? 2 : 0));
-  // three pose archetypes a slot: the merc's temperaments first (spread apart), then neutral ones, then the rest; kit-filtered
   const poses: Record<string, PoseIdea[]> = {};
-  for (const [slot, lst] of Object.entries(PA)) {
-    let pick: PoseArchetype[];
-    if (slot === 'work') pick = spread(r, (lst as Record<string, PoseArchetype[]>)[workKey(input.job)] ?? [], 3, () => 1, () => 0);
-    else {
-      const fits = (lst as PoseArchetype[]).filter(a => ((a.kits ?? ['any']).includes('any') || (a.kits ?? []).includes(K))
-        && (!`${a.id}${a.name}`.toLowerCase().includes('beast') || input.styles[0] === 'Beast form'));
-      const t0 = fits.filter(a => a.temperaments.some(t => T.includes(t))), t1 = fits.filter(a => a.temperaments.includes('any'));
-      const tiers = [t0, t1, fits.filter(a => !t0.includes(a) && !t1.includes(a))];
-      pick = [];
-      for (const tier of tiers) if (pick.length < 3) {
-        pick.push(...spread(r, tier, 3 - pick.length, () => 1, (a, b) => (a.temperaments.length === b.temperaments.length && a.temperaments.every(t => b.temperaments.includes(t)) ? 1 : 0)));
-      }
-    }
-    poses[slot] = pick.map(a => ({ id: a.id, name: a.name, line: a.line }));
-  }
   // D-1103 points 1966, 1983, 2034: three approved splash poses as inspirations, of other jobs than this unit's (a pose of its own job would be copied)
   const own = new Set([key.replace(/-magic$/, ''), key.replace(/^(unorthodox)-(.*)$/, '$2-$1'), ...input.workSkills.map(k => k.toLowerCase().replace(/ /g, '-')), ...input.battle.map(k => k.toLowerCase())]);
   const lines = SPLASH.splash.filter(x => x.who === g && x.thrall === !!input.thrall && !own.has(x.key)), kinds = Array.from({ length: 3 }, () => KIND_SHARES[Math.max(0, wpick(r, KIND_SHARES, KIND_SHARES.map(k => k[1])))]![0]);
