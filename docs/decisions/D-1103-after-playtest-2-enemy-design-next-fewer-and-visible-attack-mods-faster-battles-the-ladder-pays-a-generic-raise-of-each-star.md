@@ -5118,3 +5118,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2568. **Next concept art: the homecoming with each merc's XP (2026-12-25, the designer; E-0672).** Verbatim: "oh right homecoming merc XP isnt drawn, lets do that next since its simple."
 
 2569. **Relic ideas the designer does not mention are dropped; new ones may be for Value 3★ too (2026-12-25, the designer; E-0660).** Verbatim: "the ones i dont mention drop it. yes search for more ideas, for 4*, or 3* is ok too". So Good teacher is out. The search through v5 is done: ten ideas of Claude's, waiting for the designer's picks, are in E-0660 and on the page's first tab.
+
+2570. **The homecoming's XP stands above the prize cards, and the squad stands evenly apart (2026-12-25, the designer, on E-0672's two pictures).** Verbatim: "i suggest above the prize cards"; "and fix it so the mercs are spaced evently not ont heleft" / "with one facing left". So one screen: a row of XP cards, under it the prizes, under them the mercs over the whole width, the rightmost turned to the others (as points 308 and 309 said for v5).

@@ -17,3 +17,15 @@ css = '''@font-face{font-family:Sp;src:url(spectral.woff2);font-weight:200 900}*
 p{display:flex;align-items:center;gap:8px;height:42px}strong{font-size:34px}em{font-style:normal;margin-left:auto;display:flex;align-items:center;gap:7px;font-size:32px}svg{width:34px;height:34px}.xp{color:#7a4a00}.no{color:#9a1c12}.lv{color:#fff8e2;background:#a5690c;border-radius:9px;padding:4px 16px 8px}.b{position:relative;height:20px;margin-top:7px;border-radius:10px;background:#3a2a1c33;box-shadow:0 0 0 2px #5b432b;overflow:hidden}.b u{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(#e0a93c,#b5760f)}.b .n{background:linear-gradient(#ffe08a,#f0b832)}.held .b u{background:linear-gradient(#a8977c,#7d6a52)}.c.up{border-color:#d99a24;box-shadow:0 0 0 3px #f6cf6a,0 0 34px 8px #ffcf5a}'''.replace('PAPER', paper + ' center/cover')
 page = lambda bg, pos: f'<!DOCTYPE html><meta charset="utf-8"><style>{css}</style><img id="bg" src="{uri(bg, 90)}">' + ''.join(card(p).replace('class="c', f'style="left:{x}px;top:{y}px" class="c', 1) for p, (x, y) in zip(P, pos))
 open(H + '/a.html', 'w').write(page(q, [(930, 640), (930, 758), (930, 876)])); open(H + '/b.html', 'w').write(page(g, [(70, 330), (680, 330), (1290, 330)]))
+# round 2: one screen, the cards in a row over the prizes, the squad evenly apart, the rightmost turned to the others -> c.html
+from PIL import ImageDraw, ImageFilter, ImageEnhance, ImageOps
+def cut(x, y, x2, y2, feather=14):
+    im = q.crop((int(x * W), int(y * Hh), int(x2 * W), int(y2 * Hh))); m = Image.new('L', im.size, 0); ImageDraw.Draw(m).rectangle((feather, feather, im.width - feather, im.height - feather), fill=255); return im, m.filter(ImageFilter.GaussianBlur(feather / 2))
+c = ImageEnhance.Brightness(ImageOps.fit(g, (W, Hh))).enhance(.72)
+def put(box, cx, dy=0, flip=False, f=14):
+    im, m = cut(*box, f); im, m = (ImageOps.mirror(im), ImageOps.mirror(m)) if flip else (im, m); c.paste(im, (int(cx * W - im.width / 2), int((box[1] + dy) * Hh)), m)
+put((.05, .51, .212, .955), .15, .015); put((.208, .505, .318, .945), .47, .02); put((.325, .54, .485, .955), .79, .015, True)
+put((.09, .415, .25, .51), .15, .015, f=4)
+for b in ((.262, .175, .422, .54), (.433, .16, .596, .56), (.608, .155, .793, .56)): put(b, (b[0] + b[2]) / 2 - .057, -.018, f=5)
+btn, m = cut(.785, .868, .977, .962, 3); s = (int(btn.width * .62), int(btn.height * .62)); c.paste(btn.resize(s), (W - s[0] - 30, Hh - s[1] - 26), m.resize(s))
+open(H + '/c.html', 'w').write(page(c, [(30, 28), (680, 28), (1330, 28)]))
