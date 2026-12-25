@@ -16,3 +16,17 @@ for k, (rel, ppl) in ROWS.items():
     d = np.abs(A - B).mean(2); pick = lambda a, b: a + int(np.argmin([d[110:1140, i - 3:i + 4].mean() for i in range(a, b)])); x0, x1 = pick(650, 730), pick(1090, 1160); m = np.zeros(d.shape); m[86:, :x0] = 1; m[86:, x1:] = 1; m = nd.gaussian_filter(m, 3)[..., None]
     im = Image.fromarray((A * (1 - m) + o * m).clip(0, 255).astype('u1')); im.save(f'raw/pics/sel-{k}.png'); print(k, 'seams', x0, x1, [round(float(d[110:1140, i - 3:i + 4].mean()), 1) for i in (x0, x1)])
     for n, (a, c) in dict(list=(0, 760), card=(640, 1200), people=(1100, 2048)).items(): im.crop((a, 60, c, 1152)).resize((int((c - a) * 1.35), 1474), Image.LANCZOS).save(f'raw/look/s5-{k}-{n}.jpg', quality=92)
+# the washes the painter dropped: a thrall's row pale slate-blue, the chosen relic's row gold and its picture's frame in its own violet
+Y = dict(relic1=[(1200, 456, 115, 'b'), (1200, 590, 112, 'b'), (1200, 721, 130, 'b'), (1200, 1007, 112, 'b'), (64, 290, 132, 'g')], relic2=[(1196, 329, 130, 'b'), (1196, 610, 129, 'b')])
+for k, rows in Y.items():
+    a = np.asarray(Image.open(f'raw/pics/sel-{k}.png').convert('RGB')).astype(float)
+    for x, y, h, c in rows:
+        e, f = (1985, 2040) if x > 1000 else (600, 690); x1 = e + int(np.argmin(a[y + 25:y + h - 25, e:f].sum(2).mean(0))) - 1 # the box ends at its right ink line
+        q = a[y + 2:y + h - 2, x:x1]; Lb, _ = nd.label(q.sum(2) > 585); n = np.bincount(Lb.ravel()); n[0] = 0; m = Lb == n.argmax(); s = nd.find_objects(m.astype(int))[0]; print(k, y, c, 'box', x + s[1].start, x + s[1].stop, y + 2 + s[0].start, y + 2 + s[0].stop, 'share', round(float(m.mean()), 2))
+        w = nd.gaussian_filter(nd.binary_dilation(m, iterations=1).astype(float), .8)[..., None]; src = np.median(q[m], 0); dst = np.array([219., 226, 238] if c == 'b' else [255., 231, 177]); q[:] = (q * (1 - w) + q * dst / src * w).clip(0, 255)
+        if c == 'g':
+            p = a[y - 2:y + h + 2, x + 6:x + 175]; mx, mn = p.max(2), p.min(2); yy, xx = np.mgrid[:p.shape[0], :p.shape[1]]; g = (p[..., 0] - p[..., 2] > 90) & (p[..., 0] > 120) # the painted gold of the frame's ring only
+            Lg, _ = nd.label(nd.binary_closing(g, iterations=1)); z = [(t[0].stop - t[0].start, t[1].stop - t[1].start, i + 1, t) for i, t in enumerate(nd.find_objects(Lg))]; H, W, i, t = max(z, key=lambda e: e[0] * e[1]); r = np.zeros(g.shape, bool); b = 9; r[t[0], t[1]] = 1; r[t[0].start + b:t[0].stop - b, t[1].start + b:t[1].stop - b] = 0; print('frame', H, W, t[1].start + x + 6, t[0].start + y - 2)
+            u = (r & (p[..., 0] - p[..., 2] > 30))[..., None]; l = (p @ np.array([.3, .59, .11]))[..., None] / 165; p[:] = np.where(u, (np.array([140., 82, 172]) * l).clip(0, 255), p)
+    im = Image.fromarray(a.clip(0, 255).astype('u1')); im.save(f'raw/pics/sel-{k}.png')
+    for n, (u, v) in dict(list=(0, 760), people=(1100, 2048)).items(): im.crop((u, 60, v, 1152)).resize((int((v - u) * 1.35), 1474), Image.LANCZOS).save(f'raw/look/s5-{k}-{n}.jpg', quality=92)
