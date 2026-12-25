@@ -24,11 +24,11 @@ select{font:500 17px "Alegreya Sans",sans-serif;height:46px;width:100%;max-width
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 
 <section class="band"><div class="in"><h1>One drawing for every race, gender, skill and kind</h1>
-<p>A big animal of the race in fine woodcut lines, with the thing of the job beside it. Each race has five to seven animals for men and for women.</p>
+<p>A big animal of the race in fine woodcut lines, with the thing of the job beside it. Each race has five to seven animals for each gender.</p>
 <div class="three"><figure><img class="dr" src="wolf-merc.jpg" alt="Woodcut of a wolf howling at the moon among pine branches"><figcaption><b>Merc:</b> free and proud</figcaption></figure><figure><img class="dr" src="wolf-thrall.jpg" alt="Woodcut of a wolf lying at rest, a chain winding through the pine branches"><figcaption><b>Thrall:</b> at rest, a chain in the plants</figcaption></figure><figure><img class="dr" src="wolf-captive.jpg" alt="Woodcut of a wolf looking straight out, bars and rope at the edges"><figcaption><b>Captive:</b> looks straight at you, bars and rope at the edges</figcaption></figure></div>
 <p class="soft" style="margin-top:12px">The accepted wolfkin men. They show race and kind. The job comes next.</p></div></section>
 
-<section class="band sec" id="animals"><div class="in"><h2>Proposed animals for each race</h2><p>The first ones named come most often. No two races share an animal, so the race stays clear. For each job the writer picks the one that fits.</p>
+<section class="band sec" id="animals"><div class="in"><h2>Proposed animals for each race</h2><p>The first ones named come most often. No two races share an animal or have ones that look alike in line art, so the race stays clear. Men and women share most of them. For each job the writer picks the one that fits.</p>
 <table class="stack"><thead><tr><th>Race</th><th>Men</th><th>Women</th></tr></thead><tbody id="a"></tbody></table>
 <p style="margin-top:16px">Wolfkin, catkin and dragonkin follow the breeds and heads you approved for our people, so a tiger can stand behind a tiger. Wolves are held to about half of the wolfkin drawings: grey, black and brown wolves all look the same in line art.</p></div></section>
 
@@ -67,20 +67,20 @@ const R=[['Wolfkin man','merc','Two-handed heavy','A great wolf strides past a g
 ['Dragonkin woman','merc','Fire','A slender dragon breathes a long curl of flame around a burning brazier.','fire lilies'],
 ['Elf woman','merc','Bow','A white hind looks back over her shoulder, a recurve bow hanging from the branch above her.','willow leaves and wood anemones'],
 ['Orc man','merc','Smithing','A massive boar stands behind an anvil, a sledgehammer leaning against it.','thorn branches and oak leaves'],
-['Northern woman','merc','Holy','A white reindeer stands on a rise, sunrays spreading behind her antlers.','juniper with berries'],
+['Northern woman','merc','Holy','A raven spreads her wings on a standing stone, sunrays spreading behind her.','juniper with berries'],
 ['Eastern woman','thrall','Tailoring','A crane stands in a fall of woven silk beside a weaving shuttle.','plum blossom branches'],
 ['Southern man','thrall','Negotiation','A camel kneels beside an open ledger and a stack of coins.','date palm leaves'],
 ['Western man','merc','Cooking','A rooster crows on the edge of a table with a tall pie and a rolling pin.','wheat and poppies'],
 ['Western woman','merc','Weapon and shield','A falcon spreads her wings on top of a round shield, a sword leaning behind it.','climbing roses']];
-const A=[['Wolfkin','wolf, husky, German shepherd, fox, Doberman, Samoyed, jackal','wolf, fox, husky, borzoi, Samoyed'],
-['Catkin','tiger, lion, snow leopard, panther, leopard, house cat, lynx','long-haired cat, house cat, lynx, leopard, caracal, lioness, tigress'],
+const A=[['Wolfkin','wolf, fox, German shepherd, husky, Doberman, Samoyed, jackal','wolf, fox, husky, Samoyed, borzoi, jackal'],
+['Catkin','tiger, lion, snow leopard, panther, leopard, lynx, house cat','long-haired cat, house cat, lynx, snow leopard, tigress, panther'],
 ['Dragonkin','horned dragon, winged dragon, sea dragon with fins, long Eastern dragon, armoured dragon with back plates, crocodile, T-rex','horned dragon, winged dragon, sea dragon with fins, long Eastern dragon, slender long-necked dragon, feathered dragon'],
-['Elf','stag, owl, unicorn, hare, hawk, marten','hind, swan, owl, unicorn, hare, nightingale'],
-['Orc','boar, bison, rhinoceros, ram, vulture, ox','bison, boar, rhinoceros, mountain goat, vulture'],
-['Northern','bear, elk, raven, walrus, billy goat','bear, raven, reindeer, ermine, seal, snow goose'],
-['Eastern','carp, monkey, giant panda, crane, water buffalo, toad','crane, phoenix, red panda, carp, pheasant, mandarin duck'],
-['Southern','elephant, camel, cobra, oryx, baboon','peacock, gazelle, cobra, elephant, ibis, parrot'],
-['Western','war horse, bull, eagle, rooster, badger','mare, falcon, dove, badger, hedgehog, hen']];
+['Elf','stag, unicorn, owl, swan, hare','hind, unicorn, owl, swan, hare, nightingale'],
+['Orc','boar, bison, mammoth, rhinoceros, ram, vulture','boar, bison, mammoth, rhinoceros, ram, vulture'],
+['Northern','bear, raven, moose, orca, walrus','bear, raven, moose, orca, seal, ermine'],
+['Eastern','crane, phoenix, carp, giant panda, monkey, tortoise','crane, phoenix, carp, giant panda, red panda, mandarin duck'],
+['Southern','elephant, cobra, peacock, camel, oryx, parrot','peacock, cobra, elephant, camel, gazelle, parrot'],
+['Western','war horse, eagle, falcon, bull, rooster, badger','war horse, falcon, eagle, dove, badger, hedgehog']];
 const K={merc:'Laurel twigs are woven into the plants.',thrall:'The animal is at rest and free: it wears nothing and is tied to nothing. Apart from it, an iron chain of big links winds in and out among the plants like a vine, along the right and the bottom edge and up to the upper left corner, and never touches the animal.',captive:'A few upright iron bars, wide apart, stand along the right edge and the top edge of the sheet, bent and overgrown by the plants, and a thick knotted rope winds through the plants along the edges.'};
 const $=i=>document.getElementById(i);
 $('t').innerHTML=R.map(r=>`<tr><td>${r[0]}, ${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td></tr>`).join('');
