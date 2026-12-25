@@ -648,6 +648,8 @@ The designer, verbatim, while the Market screen was redone: "also add todo, if w
 
 The designer, verbatim, moving the top consumption raise out of T4: "make it a T5 unlockable (for when we do T5 later, which is a todo for release or after, pls add to the v6 todolist)". Today T5 is only each building's one T5 upgrade (+10% Effectiveness, D-1122) and a need building's Lavish servings (its goods raised to tier 4's portion, point 981), both behind the building's T5 blueprint from a faction's top favour step, and no faction yet gives a need building's blueprint. To design for v6: what T5 is as a tier (its levels, goods, needs, quests and prices on the balance table), which faction gives which T5 blueprint, the need buildings' blueprints included, and whether T5 has its own consumption raises.
 
+**2026-12-25 (D-1103 point 2444):** the designer, verbatim: "until we design tier 5 toggles etc, the buildings for tier 5 should not be drawn yet, and just use placeholder (aka its t4 versions)". So designing T5's upgrades comes first, then each room's text is adjusted to show them ([place-rooms.md](design/place-rooms.md)), then the drawing.
+
 ## FT-073 — Workplace and company relic mods
 
 **Status:** shelved · **Reported:** 2026-12-04 (D-1103 point 985, D-1236)

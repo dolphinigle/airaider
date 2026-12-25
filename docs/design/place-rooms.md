@@ -1,6 +1,6 @@
 # The rooms of the 53 buildings, tier by tier
 
-The agreed name and concept of every building at tiers 1 to 6, and under each tier the upgrades that open there with what one sees of them (D-1103 points 2431, 2438). Built from E-0648 `tiers.txt` and `upgrades.txt` by its `build.py`: edit the source, never this page. The principles, where each may stand and who stands in it: [place-art.md](place-art.md).
+The agreed name and concept of every building at tiers 1 to 6, and under each tier the upgrades that open there with what one sees of them (D-1103 points 2431, 2438). Built from E-0648 `tiers.txt` and `upgrades.txt` by its `build.py`: edit the source, never this page. **Draw tiers 1 to 4 only:** tiers 5 and 6 are a plan, and show the tier 4 picture until their upgrades are designed (point 2444). The principles, where each may stand and who stands in it: [place-art.md](place-art.md).
 
 ## Prestige
 

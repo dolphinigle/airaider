@@ -2,7 +2,7 @@
 
 How a room or a quest location is conceived: its principles, its table and its steps (D-1103 point 2213). Start with [art §2](art.md#before-changing-or-testing-a-style). The layers, tiers, facade and staging of a room are in [scene-art.md](scene-art.md#for-the-rooms-when-they-are-redone); the accepted pictures in [concept-art.md](concept-art.md); the backdrop list for splashes and events, its fort rooms a pool of ideas for this table, is [places.md](places.md).
 
-**Status: the 53 buildings' names and room concepts at all six tiers are agreed** (pts 2431, 2441): the table below, and every room in [place-rooms.md](place-rooms.md). **The upgrades** (pt 2438), each a thing one sees in the room of its tier, are written and reviewed and wait for the designer. Next: a building drawn through its six tiers, step 5. The way of drawing and the pilots of rounds 1 to 6 are approved (pt 2251). Page: E-0648 README.
+**Status: the 53 buildings' names and room concepts at all six tiers are agreed** (pts 2431, 2441): the table below, and every room in [place-rooms.md](place-rooms.md). **The upgrades** (pt 2438), each a thing one sees in the room of its tier, are written and reviewed and wait for the designer. **Draw tiers 1 to 4 only (pt 2444):** until the tier 5 upgrades are designed (FT-072), tier 5 is not drawn and shows the building's tier 4 picture; tier 6 the same (Claude's reading). Next: step 5. The way of drawing and the pilots of rounds 1 to 6 are approved (pt 2251). Page: E-0648 README.
 
 ## Principles
 
@@ -171,7 +171,7 @@ The table is what the brief names; the pictures lean on it freely.
 2. The principles and columns, agreed. *Done.*
 3. One line for every building, side by side; the designer reads them. *Done with step 1.*
 4. Full rows (the six tiers, the one foreground if any, windows and floor, a composition for the people of its row, the version below ground), then a read across the table for lookalikes.
-5. Pictures one at a time: four very different rooms, then a building through its six tiers (the Tavern and the Torture Chamber first), then the facade details.
+5. Pictures one at a time: four very different rooms, then a building through its tiers (the Tavern and the Torture Chamber first, tried at all six; every other building at tiers 1 to 4 only, pt 2444), then the facade details.
 6. The rest in bulk; the units' `work` rewritten to match (pt 1847).
 7. The locations the same way: one line for each of the 360, one whole location of twelve rooms as a pilot, then the bulk.
 

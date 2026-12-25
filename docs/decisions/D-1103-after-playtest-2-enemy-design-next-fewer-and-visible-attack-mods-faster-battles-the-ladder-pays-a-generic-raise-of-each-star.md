@@ -4808,3 +4808,6 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2441. **The 53 buildings' names and rooms are agreed, the last fixes included (2026-12-25, the designer; closes point 2433).** Verbatim: "ok rest looks fine. pls save and record, another session will pick up from these room names to do other works". Said before the upgrades (point 2438), which wait for the designer's look.
     - *Claude's:* while the upgrades were reviewed, two of the agreed names changed because they misread: Stone Thrall Exercise Yard is Walled, Orderly Thrall Mess is Clean; and about 95 room texts now show their upgrades. The designer is told of both.
+
+2444. **No building is drawn at tier 5 until its tier 5 upgrades are designed; the game shows its tier 4 picture there (2026-12-25, the designer).** Verbatim: "pls add note that until we design tier 5 toggles etc, the buildings for tier 5 should not be drawn yet, and just use placeholder (aka its t4 versions)".
+    - *Claude's reading:* tier 6 waits the same way, as it has no upgrades either. The names and room texts of tiers 5 and 6 stay as the plan, to be adjusted to their upgrades before drawing.
