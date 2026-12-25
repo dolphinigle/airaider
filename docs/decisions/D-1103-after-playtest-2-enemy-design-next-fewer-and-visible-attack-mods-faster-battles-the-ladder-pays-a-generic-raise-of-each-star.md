@@ -5192,3 +5192,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2606. **The Wagon on the Hill is redrawn; the quest texts are finished before anything else for the factions (2026-12-26, the designer; E-0673).** On Claude's two questions (three layouts of the Factions screen meanwhile; is the new wagon picture good), verbatim: "(1) no just finish this. (2) ok". So `n0148-1.png`, whose dragon girl had her tail coming out in front (the designer's find), is the new picture; the old one is in `airaider-events/redraw/old/`. The Factions screen waits until the texts are done.
 
 2607. **All eight Prisons are drawn before the rest (2026-12-26, the designer, on E-0648).** Verbatim: "ok prison is the most sus one. so i want you to draw all 8."
+
+2609. **The eight Prisons are accepted; the building rooms are ready for the bulk (2026-12-26, the designer, on E-0648).** Verbatim: "looks fine. ok i think good enough. save and record. then tell me wahts next and rdy for / compact". *Claude's reading:* the concepts are settled; tier 1 starts on the designer's word, which this is not yet.
