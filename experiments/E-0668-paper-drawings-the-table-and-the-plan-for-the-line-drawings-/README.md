@@ -43,4 +43,8 @@ A proposal only: nothing is written by the table's writer and nothing is drawn y
 
 One read each, so a hint, not a proof. Reading is disturbed 2 to 3 of 10 in all; the contrast behind the words is about the same in all five. The first woodcut ran off the right edge: the prompt now says "shown whole, toward the right of the sheet" in place of "in the right half".
 
-Waiting for the designer: which style. Then the table, wolfkin men first.
+**The woodcut is picked** (point 2510; its words: `styles.py`, `woodcut`).
+
+**Open, before the table is written: what makes a thrall's and a captive's drawing different** (point 2510). Claude's proposal is there: wild, tamed, caught.
+
+**Then the table** (nothing written yet): one Opus call at medium for each race and gender, all 66 groups side by side, each with its four or five people from E-0564 `tables/<race>-<gender>/rows/<group>.json` (`name`, `job`, `kit`, `work`; the first words of `face` for the men of the kin races, so the animal can match them); the animals from art-on-paper.md; later parts also see the finished parts' pictures for the same job. Wolfkin men first, read and checked, then the other 17.
