@@ -1,0 +1,23 @@
+"""Round 2's page: the working screen of C, round 1's pictures on the last tab -> raw/page/. Usage: page2.py"""
+import os, re, shutil, glob
+H = os.path.dirname(os.path.abspath(__file__)); O = os.path.realpath(H + '/raw/page'); os.makedirs(O + '/art', exist_ok=True)
+import base64, json
+shutil.rmtree(O + '/art'); PE = json.loads(open(H + '/mock/play/people.js').read()[15:-2]); D = H + '/mock/play/art/'; big = {f"{p['pid']}{x}": i // 10 for i, p in enumerate(PE) for x in ('.jpg', '.webp')}
+uri = lambda f: f'data:image/{"jpeg" if f.endswith("jpg") else "webp"};base64,' + base64.b64encode(open(D + f, 'rb').read()).decode()
+def pack(n, L): open(f'{O}/{n}.js', 'w').write('Object.assign(window.ART ??= {}, ' + json.dumps({f: uri(f) for f in L}, indent=0) + ');\n')
+pack('art', sorted(f for f in os.listdir(D) if f not in big)); [pack(f'art-{k}', [f for f, i in big.items() if i == k]) for k in range(4)]
+for f in ('people.js', 'sans.woff2', 'spectral.woff2'): shutil.copy(f'{H}/mock/play/{f}', O)
+open(O + '/merc.html', 'w').write(open(H + '/mock/play/merc.html').read().replace('<script src="people.js"></script>', '<script src="people.js"></script><script src="art.js"></script><script>window.PACKS = [0, 1, 2, 3].map(k => `art-${k}.js`)</script>'))
+R1 = [('m1-a', 'A'), ('m1-b', 'B'), ('m1-c', 'C, picked'), ('m1-d', 'D'), ('m1-e', 'Second side E'), ('m1-f', 'Second side F')]
+TABS = [('page', "A merc's page", [('merc.html', 'Ilyra')]), ('full', 'With everything', [('merc.html#full', 'The most a merc can have in v5')])]
+fr = lambda u, c: f'<figure><figcaption>{c}<button data-full aria-label="Full screen: {c}">Full screen</button></figcaption><iframe data-src="{u}" title="{c}" allowfullscreen></iframe></figure>'
+css = re.search(r'<style>(.*?)</style>', open(glob.glob(H + '/../E-0662*/page2.py')[0]).read(), re.S)[1]
+html = '''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>A mercenary's page</title>
+<meta name="claude:search" content="Working screen of one mercenary's page in a fantasy mercenary company game: a big painting, a small figure that speaks and shows its poses, skills, attributes, morale and relic, and a strip of forty people to switch between. First concept pictures on the last tab. Dark page.">
+<meta name="viewport" content="width=device-width,initial-scale=1"><style>''' + css + '''</style></head><body><main><nav role="tablist">''' + ''.join(f'<button role="tab" data-t="{i}">{n}</button>' for i, n, _ in TABS) + '<button role="tab" data-t="first">First pictures</button></nav>' + ''.join(f'<section id="s-{i}" hidden>' + ''.join(fr(*x) for x in L) + '</section>' for i, _, L in TABS) + '<section id="s-first" hidden>' + ''.join(f'<figure><figcaption>{c}</figcaption><button class="pic" aria-label="Enlarge: {c}"><img src="{f}.jpg" alt="{c}" loading="lazy"></button></figure>' for f, c in R1) + '''</section></main><dialog id="big"><img alt=""></dialog><script>
+{ const all = q => document.querySelectorAll(q), tab = t => { if (!document.getElementById('s-' + t)) t = 'page'; all('section').forEach(s => { s.hidden = s.id !== 's-' + t; s.querySelectorAll('iframe').forEach(f => { if (s.hidden) f.removeAttribute('src'); else f.src = f.dataset.src; }); }); all('[data-t]').forEach(b => b.setAttribute('aria-selected', b.dataset.t === t)); };
+all('[data-t]').forEach(b => b.onclick = () => { location.hash = b.dataset.t; }); addEventListener('hashchange', () => tab(location.hash.slice(1))); tab(location.hash.slice(1));
+all('[data-full]').forEach(b => b.onclick = () => { const f = b.closest('figure').querySelector('iframe'); f.requestFullscreen?.().catch(() => {}); });
+const d = document.getElementById('big'); all('.pic').forEach(b => b.onclick = () => { d.firstChild.src = b.firstChild.src; d.firstChild.alt = b.firstChild.alt; d.showModal(); }); d.onclick = () => d.close(); }
+</script></body></html>'''
+open(O + '/index.html', 'w').write(html); n = [os.path.join(a, f) for a, _, b in os.walk(O) for f in b]; print(len(n), 'files', sum(map(os.path.getsize, n)) // 1e6, 'MB')

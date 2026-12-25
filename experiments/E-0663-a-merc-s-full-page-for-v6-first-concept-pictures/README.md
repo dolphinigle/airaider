@@ -32,6 +32,15 @@ The designer (D-1103 point 2404): "merc full page is good idea. go on and creat 
 
 Haiku: every fact right on A to D (8 of 10 each); E 7 (Silvan's plate may read "Rrival"), F 7 (the crypt line touches its sketch). To mend on the picked one: the injury's mark is a plus sign, a bandage is better; D's portrait is small; the strip's numbers are small in C.
 
+**Round 2 (point 2409): C as a working screen.** The designer picked C ("B doesnt work because her image isnt transpraent background"). C's painting had the same fault: it was painted anew to fill the screen. So the screen now uses the splashes as they are (3:4, opaque): one fades at its right edge into a dark blur of itself, which works for all 5,482. Same page, version `1798193180-2160` (`page2.py`; the pictures packed into five scripts, a publish takes 256 files).
+- `mock/play/merc.html`; `mock/dump.mts` (forty mercs, their numbers from v5's engine, Morale's rows dealt to add up), `mock/art.py` (their v6 splash, face, sprite sheet), `mock/look.cjs` (screenshots, and measures all forty: nothing sticks out), `mock/click.cjs`.
+- **When the right list does not fit:** it runs in two columns, the special things first, the needs below. The most v5 can deal (`merc.html#full`: 11 special rows, 7 needs, 7 skills, 3 injuries, 8 traits) fits. Past that this list alone scrolls. With few facts rows and gaps grow.
+- **The greeting** is a bubble over the small figure; it takes the talk pose, then idles. **A click on it shows all eleven poses,** walking, working and attacking in motion; a click on the painting shows it whole.
+- **The green arrows are gone:** they came from v5's code for raising a skill's stars, which is switched off there (D-0632). Claude's slip in round 1.
+- The strip at the bottom and the arrow keys switch between the forty. The injury is a bandage. Relations and memories wait (the designer: "we can think how to do the relationship after").
+- *In the mock only:* attack numbers of all but Ilyra are scaled roughly to the level; Train, Talk, Redraw, Back and the relic do nothing.
+- Haiku: 7 to 9 of 10; no face covered, nothing cut. Four goods beside "+16" are tight on the fullest page.
+
 ## Next
 
-The designer picks. Then the thrall's and the captive's page, and the look side (redraws).
+The designer's word on the main screen; then relations and memories, the thrall's and the captive's page, the look side (redraws).
