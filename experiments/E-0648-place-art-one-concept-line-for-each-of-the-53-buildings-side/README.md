@@ -39,6 +39,8 @@ First draft, 53 lines. The designer dropped the "thing seen first" column and th
 
 **Tier 3 names of their own** (pt 2419): 31 "Castle ..." names replaced; three kept.
 
+**Tiers 4 and 6, a try** (pt 2421): 66 more names of their own. If the designer finds them weird: `git show d1bf0b0cd:<this folder>/tiers.txt` has the version before, then `build.py`.
+
 ### Remaking the page
 
 The page belongs to the Claude account that made it (the designer switches account on or after 2026-12-25). On another account:
