@@ -454,7 +454,7 @@ In both, the tiny building icons on the chips are the painter's own: use the gam
 - **Relic cards** are the approved merc cards' style: cream parchment, the rarity's painted band and wash, striped for a "+" (pts 2094, 2099, 2338); rarity is never a word (pt 994).
 - **Picking a person** sorts the relics by what each gives them, its bonuses lit or faded. A relic can also be dragged onto a person.
 - **The relic type is reworked, and relics have no AI call** (pts 2588, 2591, 2595; replaces pts 2335 and 2355). Every relic is written whole offline: its **type** (a plain name for what it is, as "Enchanted Cooking Pot"), its **name**, its **story** of one or two sentences and its **icon**, a colour woodcut (pt 2584). The game shows them as they are; v5's relic call (`ai/prompts/relic.ts`) is not carried over.
-  - **The table:** eight relics for each of the 66 effects at each of 2, 3, 4 and 5★, 2,112 in all (pt 2601). **v6 draws and uses the first of each eight,** 264; the other seven are drawn later (pt 2614).
+  - **The table:** eight relics for each of the 66 effects at each of 2, 3, 4 and 5★, 2,112 in all (pt 2601). **v6 draws and uses the first of each eight,** 264, and one 2★ Painting for the gift events; the other seven are drawn later (pt 2614). The icons: E-0660 `raw/icons/final/EFFECT-STAR-N.png`, cut out, full size.
   - **Keep the type in the game's data and on the card** (pt 2614), as "Training Dummy" under "Baron Strawbelly": an AI may later write new flavour text for a relic, and the type tells it what the thing is.
   - **Which effect:** the relic's bonus with the highest star; if several share it, the rarest of them.
   - **Which star:** the relic's own; a half star uses the star below, a 1★ relic the 2★ ones.
