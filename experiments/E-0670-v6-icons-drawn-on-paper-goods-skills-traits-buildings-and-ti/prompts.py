@@ -127,7 +127,44 @@ open('prompts/f-3.txt', 'w').write(icons4(["two crossed white battle axes, blade
 CON = [l.strip().split(' | ') for l in open('concepts.txt') if ' | ' in l and l[0] != '#']
 for i in range(7): open(f'prompts/p-{i}.txt', 'w').write(icons4([c[1] for c in CON[i::7]]))  # every seventh: trait n is sheet n % 7, place n // 7
 # round 10 (2026-12-26): four of each group from the whole table (table.txt, four.txt)
-import table
+import os, table
 Q4 = [(i, g, n.split('; ')) for i, g, n in (l.strip().split(' | ') for l in open('four.txt') if l[0] != '#')]
 def tiles4(L): return four('a fort', L).replace(WAY['a'], W4).replace('soft hand-torn paper edges', 'straight edges')
-for i, g, N in Q4: open(f'prompts/{i}.txt', 'w').write((signs if g == 'Buildings' else tiles4 if 'tiles' in g else icons4)([table.T[g][n] for n in N]))
+for i, g, N in Q4:
+  if not os.path.exists(f'raw/pics/{i}.png'): open(f'prompts/{i}.txt', 'w').write((signs if g == 'Buildings' else tiles4 if 'tiles' in g else icons4)([table.T[g][n] for n in N]))
+# (u-gat, drawn first: the same slice in pale wood, too like the Workshops when small)
+# round 11 (2026-12-26): the sign differs by family of buildings (the designer: "make the signage different per family of buildings")
+BAR = 'from a black iron bar'
+FAM = [('u-pre', 'Prestige', f"a violet cloth banner with a golden fringe, its bottom edge cut into two points, hanging {BAR}. One big object, all in gold, fills the cloth almost to its edges", ['Library', 'Colosseum', 'Zoo', 'Port']),
+ ('u-gat2', 'Gatherers', f"a round slice of a tree trunk with rough dark bark all round its edge, hanging by two ropes {BAR}. The cut face is painted leaf green, and one big object in light colours fills it almost to its edges", ['Farm', 'Mine', "Hunter's Lodge", 'Work Yard']),
+ ('u-wrk', 'Workshops', f"a broad wooden board with a rounded bottom, hanging by two short chains {BAR}. The board is pale wood, and one big object fills it almost to its edges", ['Smithy', 'Kitchen', 'Tailor', 'Alchemy Lab']),
+ ('u-mor', 'Morale', f"a wide oval board painted warm yellow with a red rim, hanging by two short chains {BAR}. One big object fills it almost to its edges", ['Tavern', 'Bathhouse', 'Dormitory', 'Infirmary']),
+ ('u-cap', 'Captives', f"a square plate of dark grey iron with a big rivet in each corner, hanging by two heavy chains {BAR}. One big object in pale bone white and rust red fills it almost to its edges", ['Prison', 'Pillory Hall', 'Watchtower', 'Captive Market']),
+ ('u-qst', 'Quest and other', f"a wooden board shaped like a knight's shield, painted deep blue with a pale rim, hanging by two short chains {BAR}. One big object in light colours fills it almost to its edges", ['War Room', 'Inn', 'Market', 'Embassy'])]
+def famsign(d, L): t = signs(L); a = t.index('All four are the same sign: ') + 28; b = t.index(' On the top left sign'); return t[:a] + d + '.' + t[b:]
+for i, g, d, N in FAM:
+  if not os.path.exists(f'raw/pics/{i}.png'): open(f'prompts/{i}.txt', 'w').write(famsign(d, [table.T['Buildings'][n] for n in N]))
+# Roguery is also the brewers' skill (the designer, 2026-12-26: "roguery in this game is used for brewing so do add that aspect in the icon"): four ideas
+ROG = ["a small wooden beer barrel wearing a thief's black eye mask", "a foaming wooden mug in front of two crossed lockpicks", "a brown stoneware liquor jug wearing a thief's black eye mask", "a hand in a black glove holding up a foaming wooden mug"]
+open('prompts/r-rog.txt', 'w').write(icons4(ROG))
+# the Elf without a ring (the designer), and the three drawings that came out cut off
+RE = [('Peoples, bodies, marks', 'Elf'), ('Injuries', 'Leg'), ('Quest and elite mods', 'Herculean'), ('Company numbers', 'Control')]
+open('prompts/r-elf.txt', 'w').write(icons4([table.T[g][n] for g, n in RE]))
+# Soldier without the drum (the designer: "soldier is bad with drums, it looks like a marching band"): four ideas
+SOL = ["an open steel helmet with a wide round brim and a leather chin strap", "a grown soldier's head and shoulders in a steel helmet and a red tunic, a spear upright beside him", "a tall red shield with a steel rim, a spear standing behind it", "a steel breastplate worn over a red tunic with short sleeves"]
+open('prompts/r-sol.txt', 'w').write(icons4(SOL))
+# Discipline in iron (the designer: "discipline should be restraints, eg collar, shackles thingsl ike that. definitely iron"): four ideas, none like Terror's one open shackle
+DIS = ["a heavy black iron collar with a chain running down from it to two black iron wrist shackles", "a thick closed black iron collar with a big ring at the front", "a pair of heavy black iron wrist shackles hanging crossed from one iron ring", "a straight black iron bar with a closed iron cuff at each end"]
+open('prompts/r-dis.txt', 'w').write(icons4(DIS))
+# Control as chains (the designer: "control bad, probably just chains or something"): four ideas, none like the good Chains (four loose links)
+CTL = ["two heavy black iron chains crossed in an X, pulled tight", "a clenched bare fist gripping a black iron chain, its ends hanging down", "a black iron chain wound tight round a wooden post", "a ring made of black iron chain links, closed with a golden padlock"]
+open('prompts/r-ctl.txt', 'w').write(icons4(CTL))
+# The tab Captive buildings as a cage (the designer: "captive building icon should be like a cage or something"): four ideas, none like the good Cages (square, empty)
+CAG = ["a tall black iron cage with a round domed top, hanging from a chain, empty", "a tall black iron cage with a domed top, its door standing open", "an iron cage on four wooden wagon wheels, empty", "a wide black iron cage with a big golden padlock on its door"]
+open('prompts/r-cag.txt', 'w').write(icons4(CAG))
+# The tab Quest buildings as a notice board (the designer: "quest should be notice board with quests plastered over it"), two ideas, with its two neighbours: the menus Quests and Week plan (which was a board of notes too)
+QST = [('Quest buildings A', "a wooden notice board plastered all over with overlapping paper notices, some with red seals"), ('Quest buildings B', "a wooden notice board on two posts with a small pointed roof, plastered all over with overlapping paper notices"), ('Menu: Quests', "one paper notice with a red wax seal, held by a dagger stuck through its top"), ('Menu: Week plan', "a black slate in a wooden frame with a row of seven white chalk marks, three of them ringed")]
+open('prompts/r-qst.txt', 'w').write(icons4([w for _, w in QST]))
+# round 13: eight that the check found at fault (three faces that looked too young, cut-off shapes, a stray mark, a tub for a cup)
+FIX = [('Paper and events', 'Someone joins'), ('Buttons', 'Everyone'), ('What a unit is or does', 'Wanted by a side quest'), ('Peoples, bodies, marks', 'Tough'), ('What a unit is or does', 'On a quest'), ('Upgrades of their own', 'Own comforts'), ('Injuries', 'Leg'), ('Attack changes', 'Keen')]
+for i in range(2): open(f'prompts/r-fix{i}.txt', 'w').write(icons4([table.T[g][n] for g, n in FIX[i * 4:i * 4 + 4]]))

@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Icons on paper</title>
+<meta name="claude:search" content="Every icon of a fantasy company-management game, drawn as small colour woodcuts and shown by group: building signs by family, goods, skills, peoples, traits, battle items, company numbers, buttons, quest marks, events and work tiles. Buttons switch the size (128 to 28 pixels) and the ground (paper or dark panel); a press on an icon enlarges it and shows the words it was drawn from. A second tab holds the few icons with several ideas to pick from.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#e4d5b4;--sheet:#f4ead3;--ink:#2e2013;--mut:#6a5337;--line:#a98f63;--night:#1c1a22;--z:112px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.45 Spectral,Georgia,serif}
+main{max-width:1320px;margin:auto;padding:20px 16px 64px}
+h1{font-size:34px;line-height:1.05;margin:0 0 14px}h2{font-size:23px;line-height:1.15;margin:0 0 12px}h2 small{font-size:16px;font-weight:500;color:var(--mut)}
+nav,.sw{display:flex;flex-wrap:wrap;gap:8px}nav{margin-bottom:16px}
+nav a,.sw button{all:unset;box-sizing:border-box;cursor:pointer;padding:8px 15px;border:1.5px solid var(--line);border-radius:3px;font-weight:700}
+nav a[aria-current],.sw [aria-pressed=true]{background:var(--ink);color:var(--sheet);border-color:var(--ink)}
+nav a:focus-visible,button:focus-visible,select:focus-visible{outline:3px solid #a03c1e;outline-offset:2px}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);padding:10px 0 12px;display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center}
+select{font:inherit;font-weight:700;color:var(--ink);background:var(--sheet);border:1.5px solid var(--line);border-radius:3px;padding:8px 10px;max-width:100%}
+section[hidden]{display:none}
+.s{background:var(--sheet);padding:18px 20px 20px;border-radius:3px 5px 4px 6px;margin-bottom:16px;scroll-margin-top:76px;content-visibility:auto;contain-intrinsic-size:auto 500px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(max(var(--z),84px),1fr));gap:14px 10px}
+.g button{all:unset;cursor:zoom-in;text-align:center;font-size:15px;line-height:1.2;color:var(--mut)}
+.g i{display:block;width:var(--z);height:var(--z);margin:0 auto 5px;background-repeat:no-repeat}
+.dark .s{background:var(--night);color:#f3e9d3}.dark .g button,.dark h2 small{color:#cdbf9f}
+dialog{border:0;padding:22px 26px 24px;background:var(--sheet);color:var(--ink);border-radius:4px;box-shadow:0 8px 60px #000a;cursor:zoom-out;max-width:min(92vw,470px)}dialog::backdrop{background:#1c1408c0}
+dialog i{display:block;width:min(76vw,400px);aspect-ratio:1;background-repeat:no-repeat;margin:auto}dialog h3{font-size:24px;line-height:1.2;margin:10px 0 2px}dialog p{margin:0 0 4px;color:var(--mut)}
+@media(max-width:600px){.bar{position:static}}
+</style></head><body><main>
+<h1>Icons on paper</h1><nav></nav>
+<div class="bar"><select id="to" aria-label="Go to a group"></select><div class="sw" id="sz"></div><div class="sw" id="gr"></div></div>
+<section id="all"></section><section id="pick" hidden></section>
+<dialog id="d"><i></i><h3></h3><p></p><p></p></dialog>
+</main><script>{
+/*DATA*/
+const $=q=>document.querySelector(q),two=i=>String(i).padStart(2,'0');let z=112,dark=0;
+// one picture holds a group, ten to a row
+const at=(f,n,i,big)=>{const c=Math.min(10,n),r=Math.ceil(n/c);return `background-image:url(g/${f}${dark&&!big?'r':''}.webp);background-size:${c*100}% ${r*100}%;background-position:${c>1?i%c/(c-1)*100:0}% ${r>1?Math.floor(i/c)/(r-1)*100:0}%`};
+const PN=PK.reduce((a,p)=>a+p[1].length,0);let k=0;const PI=PK.map(([t,w])=>[t,w.map(x=>[x,k++])]);
+const draw=()=>{document.body.classList.toggle('dark',!!dark);document.documentElement.style.setProperty('--z',z+'px');
+$('#all').innerHTML=G.map(([t,L,o],g)=>`<div class="s" id="g${g}"><h2>${t} <small>${L.length}${o?', the group we could do without':''}</small></h2><div class="g">${L.map(([n],i)=>`<button data-g="${g}" data-i="${i}"><i style="${at(two(g),L.length,i)}"></i>${n}</button>`).join('')}</div></div>`).join('');
+$('#pick').innerHTML=PI.map(([t,L],p)=>`<div class="s"><h2>${t}</h2><div class="g" style="--z:${Math.max(z,112)}px;max-width:720px">${L.map(([w,i],c)=>`<button data-p="${p}" data-i="${c}"><i style="${at('pick',PN,i)};width:${z}px;height:${z}px"></i>${'ABCD'[c]}${c?'':', in use for now'}</button>`).join('')}</div></div>`).join('');
+$('#sz').innerHTML=[112,64,40,28].map(s=>`<button data-s="${s}" aria-pressed="${s==z}">${s} px</button>`).join('');$('#gr').innerHTML=['Paper','Dark panel'].map((t,i)=>`<button data-d="${i}" aria-pressed="${i==dark}">${t}</button>`).join('')};
+$('#to').innerHTML='<option value="">Go to a group</option>'+G.map(([t,L],i)=>`<option value="${i}">${t} (${L.length})</option>`).join('');
+$('#to').onchange=e=>{const g=$('#g'+e.target.value);if(g){location.hash='all';go();setTimeout(()=>g.isConnected&&g.scrollIntoView(),30);e.target.value=''}};
+$('nav').innerHTML=[['all','All icons, '+G.reduce((a,g)=>a+g[1].length,0)],['pick','To pick, '+PK.length]].map(([h,t])=>`<a href="#${h}">${t}</a>`).join('');
+const go=()=>{const h=location.hash=='#pick'?'pick':'all';for(const s of ['all','pick'])$('#'+s).hidden=s!=h;document.querySelectorAll('nav a').forEach(a=>a.hash=='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))};
+addEventListener('hashchange',go);draw();go();
+$('.bar').addEventListener('click',e=>{const b=e.target.closest('button')?.dataset;if(!b)return;if(b.s)z=+b.s;else dark=+b.d;draw()});
+document.addEventListener('click',e=>{const b=e.target.closest('.g button')?.dataset,d=$('#d');if(b){const [i,h,p,q]=d.children;let n,w,a='';if(b.p){const [t,L]=PI[b.p];n=t+' '+'ABCD'[b.i];w=L[b.i][0];i.style.cssText=at('pick',PN,L[b.i][1],1)}else{const L=G[b.g][1];[n,w,a]=L[b.i];i.style.cssText=at(two(b.g),L.length,+b.i,1)}h.textContent=n;p.textContent=w;q.textContent=a?'Also used for: '+a:'';d.showModal()}else if(e.target.closest('dialog'))d.close()});
+}</script></body></html>
