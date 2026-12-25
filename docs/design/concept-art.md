@@ -483,7 +483,7 @@ One loot card, two sizes, wherever the player sees loot (D-1103 points 2383, 238
 - **A captive, recruit or relic is always under its cover,** never a face; only a runaway thrall, whom the company knows, shows the face.
 - *Claude's:* the band of a unit or a lootbox is its star's colour, as on the covers and the boxes; of anything else its rarity tier (`Drop.tier`), so a 2-star item can be blue.
 - *Claude's:* in the mid-quest strip a reward not won yet is dim; won, it is bright. The quest's end shows its cards face up, since the notice has already told what they are; a lootbox stays closed and goes to wait in the Warehouse.
-- **Open:** how a lost quest or a lost prize looks.
+- **No picture needed** (pt 2389): a lost quest's end (rare) and the Warehouse's Items tab (obvious from the rest).
 - **In the pictures only:** the find's route marker does not match its check; the amounts are examples.
 
 ### The rarity look (2)
