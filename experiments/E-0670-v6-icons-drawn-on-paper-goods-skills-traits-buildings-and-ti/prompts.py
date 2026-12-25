@@ -121,3 +121,5 @@ FAC = [('Northern Jarldom', 'jarldom', "two crossed white battle axes, blades up
 X = ["a bandaged hand and forearm, white cloth wrapped from the knuckles to the elbow, a spot of red on it", "one red paper lantern with black ribs and a tassel, on a round black disc with a crimson rim", "two curved red tusks side by side, points up, on a round charcoal black disc with a red rim"]
 D = [f[2] for f in FAC] + X
 for i in range(3): open(f'prompts/f-{i}.txt', 'w').write(icons4(D[i * 4:i * 4 + 4]))
+# the three that missed their seal's colours, and the arm with a clean end
+open('prompts/f-3.txt', 'w').write(icons4(["two crossed white battle axes, blades up, on a round dark stone grey disc", "one solid black paper lantern with a black tassel, only thin red lines for its ribs, on a round crimson red disc", "a closed treasure chest of brown wood with golden bands, an orange glow in its keyhole, on a round black disc with an orange rim", X[0] + ", the bandage ending in a neat straight edge at the elbow"]))

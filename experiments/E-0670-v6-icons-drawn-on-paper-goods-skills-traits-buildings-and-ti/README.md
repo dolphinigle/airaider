@@ -18,7 +18,7 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 **Next, only on the designer's word:** a short line for each picture (what it shows; each meaning its own object, for v5 uses one emoji for many), one sheet first, then the rest. Wording: `prompts.py` (`icons4()` icons, `C` tiles); run `python3 api.py jobs-X.txt`.
 
-**In hand:** the way-b sheet `ic-b` (sixteen icons on one sheet, sizes uneven: redraw in fours), 18 work tiles (`c4-*`), and three woodcut sheets first shown with the list: `w-bld`, `w-bld-s` (buildings at 2048 and 1024 px), `w-mix`. The page: https://claude.ai/artifact/JafyBmXdRtF4XQ5yH9rz8p. The font: FT-129. Cost so far $2.12.
+**In hand:** the way-b sheet `ic-b` (sixteen icons on one sheet, sizes uneven: redraw in fours), 18 work tiles (`c4-*`), and three woodcut sheets first shown with the list: `w-bld`, `w-bld-s` (buildings at 2048 and 1024 px), `w-mix`. The page: https://claude.ai/artifact/JafyBmXdRtF4XQ5yH9rz8p. The font: FT-129. Cost so far $2.17.
 
 ## Question
 
@@ -69,4 +69,4 @@ Drawn before the designer said to wait, not shown yet ($0.27): `w-bld`, `w-bld-s
 
 **The designer on round 7 (points 2596, 2597):** the tool on the sign is picked; the samples accepted; moodlets, Blood Moon's group and settings wait; the factions' symbols must match our data; the personality and mood concepts first in words.
 
-**Round 8 (2026-12-26, $0.16, three sheets, `jobs-f.txt`):** `f-0` to `f-2`: the nine emblems (`FAC` in `prompts.py`), the injured arm again, a second lantern and a pair of tusks as spares. `concepts.txt`: 28 personality and mood icons in words, each with a second choice; new pictures where v5's would pass for another icon (teacup = Tea, sack of coins = Income, snail = Slowed, dynamite = Bombs, scales = trade). E-0673 lists "the nine marks" to draw too: these are they.
+**Round 8 (2026-12-26, $0.16, three sheets, `jobs-f.txt`):** `f-0` to `f-2`: the nine emblems (`FAC` in `prompts.py`), the injured arm again, a second lantern and a pair of tusks as spares. `concepts.txt`: 28 personality and mood icons in words, each with a second choice; new pictures where v5's would pass for another icon (teacup = Tea, sack of coins = Income, snail = Slowed, dynamite = Bombs, scales = trade). E-0673 lists "the nine marks" to draw too: these are they. Three missed their colours and were redrawn (`f-3`, $0.05): the Jarldom on slate grey as `factions.ts` says (its v5 wax is bluer, only to tell three grey waxes apart), the Empire's lantern black, the Throne's chest wood and gold; the arm again, with a clean end. Haiku: all nine now carry their seal's symbol; the Horde's tusk may point another way than on the seal.

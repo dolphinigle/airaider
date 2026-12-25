@@ -3,7 +3,7 @@ import json, os, sys, numpy as np
 from PIL import Image, ImageFilter
 from scipy import ndimage as nd
 os.chdir(os.path.dirname(os.path.abspath(__file__))); out = sys.argv[1]; os.makedirs(out + '/i', exist_ok=True)
-SH = dict([('ic-a', (4, 4)), ('ic-b', (4, 4)), ('ic-c', (4, 4)), ('bld', (3, 4)), ('tile', (3, 3)), ('t4-farm', (2, 2)), ('t4-smithy1', (2, 2)), ('t4-smithy2', (2, 2))] + [(f'c4-{k}', (2, 2)) for k in ('farm1', 'farm2', 'smithy1', 'smithy2', 'smithy3')] + [(k, (2, 2)) for k in ['w-bld', 'w-bld-s', 'w-mix', 's-obj', 's-fix', 'k-tiles'] + [f'k-{i}' for i in range(8)] + [f'f-{i}' for i in range(3)]])
+SH = dict([('ic-a', (4, 4)), ('ic-b', (4, 4)), ('ic-c', (4, 4)), ('bld', (3, 4)), ('tile', (3, 3)), ('t4-farm', (2, 2)), ('t4-smithy1', (2, 2)), ('t4-smithy2', (2, 2))] + [(f'c4-{k}', (2, 2)) for k in ('farm1', 'farm2', 'smithy1', 'smithy2', 'smithy3')] + [(k, (2, 2)) for k in ['w-bld', 'w-bld-s', 'w-mix', 's-obj', 's-fix', 'k-tiles'] + [f'k-{i}' for i in range(8)] + [f'f-{i}' for i in range(4)]])
 for k, (R, C) in SH.items():
     if all(os.path.exists(f'{out}/i/{k}-{c}.webp') and os.path.getmtime(f'{out}/i/{k}-{c}.webp') > os.path.getmtime(f'raw/pics/{k}.png') for c in range(R * C)): continue  # cut already
     im = Image.open(f'raw/pics/{k}.png').convert('RGBA'); a = np.array(im)[..., 3]; W, H = im.size
@@ -45,9 +45,9 @@ SM = [[g, n, f'k-{i % 8}-{i // 8}'] for i, (g, n, _) in enumerate(prompts.SAMPLE
 SM.sort(key=lambda x: [g['name'] for g in count.G].index(x[0])); CN = [l.strip().split(' | ') for l in open('concepts.txt') if ' | ' in l and l[0] != '#']
 for n, *_ in CN:
     f = [f for k in ('personality', 'mood') if os.path.exists(f := f'../../v5/public/img/traits/{k}-{n.lower()}.png')][0]; q5 = Image.open(f).convert('RGBA'); q5.thumbnail((112, 112), Image.LANCZOS); put('v5/' + n, q5, 85)
-FM = [[n, f'f-{i // 4}-{i % 4}', 'seal/' + k] for i, (n, k, _) in enumerate(prompts.FAC)]
+FM = [[n, {'jarldom': 'f-3-0', 'empire': 'f-3-1', 'throne': 'f-3-2'}.get(k, f'f-{i // 4}-{i % 4}'), 'seal/' + k] for i, (n, k, _) in enumerate(prompts.FAC)]
 for _, k, _ in prompts.FAC: put('seal/' + k, Image.open(f'../../v5/public/img/factions/seal-{k}.webp').convert('RGBA').resize((160, 160), Image.LANCZOS), 88)
-SM = [[g, 'Arm', 'f-2-1'] if n == 'Arm' else [g, n, k] for g, n, k in SM]; SM.insert(0, ['Factions', 'Western Kingdom', 'f-0-1']); SM.sort(key=lambda x: [g['name'] for g in count.G].index(x[0]))
+SM = [[g, 'Arm', 'f-3-3'] if n == 'Arm' else [g, n, k] for g, n, k in SM]; SM.insert(0, ['Factions', 'Western Kingdom', 'f-0-1']); SM.sort(key=lambda x: [g['name'] for g in count.G].index(x[0]))
 TM = [[g, n, f'k-tiles-{i}'] for i, (g, n, _) in enumerate(prompts.TS)]
 h = open('page.html').read().replace("<script>{\n", "<script>{\nconst SM=" + json.dumps(SM) + ",FM=" + json.dumps(FM) + ",TM=" + json.dumps(TM) + ",CN=" + json.dumps(CN) + ";\nconst LIST=" + json.dumps(count.G, separators=(',', ':')) + ";\nconst P=" + json.dumps(P, separators=(',', ':')) + ";\n", 1)
 h = h.replace('src="i/${k}-${i}${r?\'-r\':\'\'}.webp"', 'src="${P[`i/${k}-${i}${r?\'-r\':\'\'}.webp`]}"').replace('<img src="i/${k}-${i}.webp"', '<img src="${P[`i/${k}-${i}.webp`]}"').replace('.src=b.dataset.z', '.src=P[b.dataset.z]')
