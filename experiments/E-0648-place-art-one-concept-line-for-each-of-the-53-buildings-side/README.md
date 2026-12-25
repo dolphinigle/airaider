@@ -102,3 +102,7 @@ Minstrels' Taproom, tier 3, one take, GPT Image 2.6 High, $0.109; `place_five.py
 **The Port may open onto the sea** (the designer, 2026-12-25, in the event session, E-0666; that session records the point): the Port's lines in `tiers.txt` and `buildings.tsv` say so now. Settled by point 2502: only underground, a cave dock open onto the sea; the sea is painted, since magenta would show the fort's land there.
 
 **Space first (point 2502):** the rooms table starts with the space, in place of "back"; shown on the page with the Prison's four tiers. `buildings.tsv` has an older space for every building (one a building, not one a tier): a start for writing them. Page: the version labelled "Space first in the rooms table".
+
+**The space was missing from the sample art prompt** (the designer: "its not included in the art prompt?  i see the sample art prompt doesnt have it?"): it opens the prompt now, on the page and in place-art.md. To do when `prompt.py` reads the art prompt table: a check that each prompt holds its row's space, and no shared "back wall" line for a space that has no back wall (yards, the Farm, the Port). Sample spaces and concepts for the Farm, the Port and the Captive Yard were shown in chat, waiting for the designer.
+
+**Upper floors (point 2507):** the yards in `concepts.txt` are balconies now, the page's first table lists where every building can stand, and the mage's "tower top" is a turret room.

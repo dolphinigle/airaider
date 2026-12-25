@@ -59,7 +59,7 @@ for l in open(f'{here}/places.txt'):
     if l[0] == '=': r = tuple(p); PL[r] = []
     elif l[0] != '#' and l.strip(): PL[r].append(p)
 def tab(rows): return '<div class="tw"><table class="pl"><tr>' + ''.join(f'<th>{x}' for x in ('Place', 'Who', 'Animation', 'Across', 'Feet', 'Size', 'Faces', 'Stands on')) + '</tr>' + ''.join('<tr>' + ''.join(f'<td>{e("" if x == "-" else x)}' for x in p[1:]) + '</tr>' for p in rows) + '</table></div>'
-NOTE = {'Captive Yard': '<p>This picture is wrong: it has a back wall, and it will be drawn again. It stays here to show two people scaled down.</p>'}; IMG = {'Mage Tower': 'mage', 'Captive Yard': 'yard'}; o = ''
+NOTE = {'Captive Yard': '<p>This picture is wrong: a yard is a balcony without a back wall. It will be drawn again. It stays here to show two people scaled down.</p>'}; IMG = {'Mage Tower': 'mage', 'Captive Yard': 'yard'}; o = ''
 from PIL import Image, ImageDraw, ImageFont
 for (b, n), rows in PL.items():
     k = IMG[b]; im = Image.open(f'{here}/raw/concepts/{k}-people.jpg').convert('RGB'); d = ImageDraw.Draw(im); ft = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 58)
