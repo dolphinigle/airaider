@@ -24,3 +24,5 @@ The designer (D-1103 points 2383, 2384): the lootbox's cards for all loot, quest
 ## Result
 
 Round 1: `n1-board-a|b|c` (edits of `screens/quest-1-selection.jpg`), `n1-assign` (of `quest-2-assignment.jpg`, style a), `n1-find` (the prize of a check in the crypt), `n1-end-a` (cards over the squad at the Gate), `n1-end-b` (cards and how each merc did on one screen), `n1-prize` (a Prestige prize over the fort).
+
+The page: https://claude.ai/artifact/4S1mCUvFRCeP1CSZGH8xLW (slug `1bc97ad7-71a2-493c-9d9f-5e56bbef8d1f`, version `1798187869-27d2`; `page.py`). Drawn first try, $0.61. Haiku: every item, colour and number right, nothing else on the board moved; style b's colours and counts read best at full size, a's amber is weak on the Ember Lair's paper, c's glow is busy; the captive's cage on Robbers' Woods reads as a cloth bundle at that size in all three. Waiting for the designer's picks.
