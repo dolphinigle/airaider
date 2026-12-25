@@ -2,10 +2,10 @@
 id: E-0657
 title: 'The relic page for v6: a playable mock with ninety sample subtypes, several layouts'
 date: 2026-12-25
-status: running
+status: done
 type: lab
 question: How should v6's page for wearing, swapping, selling and rerolling relics look, when every relic is a different thing?
-verdict:
+verdict: "Accepted (D-1103 point 2351): relics, the picked relic and the people side by side; each person shows only the net effect of the swap, gains and losses; relics as parchment cards; no Hunt, no Best fit."
 decisions: [D-1103]
 commit:
 ---
@@ -41,3 +41,5 @@ The page: https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF (slug `72017e1a-4e83
 **Round 4 (point 2349):** a person's row shows the net effect of the swap in one or two lines (`person`, `delta`), no score. Checked against a separate calculation from the relic data for eight people and two relics; `rows` passes (30,977 lines, none too wide). `refs2.cjs` writes `raw/refs/r4`; `compose4.py`, `jobs4.txt`; round 3's pictures are the look reference. `compose3.py` and `jobs3.txt` are round 3's (git).
 
 **Round 4's pictures (`pics.json`):** `c4-relic-a`, and `c4-person-c` (try a, its two half stars mended by `mend4.py`). Haiku read every person's row beside the mock (`look.py`): names, levels, numbers, colours, relics and buttons match. Known differences: the chips' building icons are the painter's own; the two orb buttons look usable though the mock greys them out there.
+
+**Accepted (point 2351):** both pictures of round 4, in `docs/img/concept-art/relics/`. Open: whether a subtype is one concrete thing, and how many.

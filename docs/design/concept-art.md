@@ -27,6 +27,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | The rarity look: the unit card with its painted rarity band and wash (six words), and the thirteen tiers with the "+" tiers striped | `rarity/rarity-card-six-words.jpg`, `rarity/rarity-card-thirteen-tiers.jpg` | pts 2094, 2099 | E-0624 (P5, H4) | Unit cards: clean paper, the half stars |
 | A quest from first steps to homecoming: The Sky Isles | `quest/sky-isles-A..G-*.jpg` (7) | pt 1829 | [E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md) | the [Sky Isles page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) |
 | Opening an unknown: the reveal screen (6), who stays (3), the covers of mercs, captives and relics (9), the foyer in six tiers (6) | `opening/*.jpg` (24), samples in `opening/samples/` | covers pts 2275, 2284, 2295; foyer pt 2298; reveal screen pt 2312; who stays pts 2329, 2332 | [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md) rounds 34, 40 | Pictures and playable mock: https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA |
+| The relic page: a relic picked, a person picked | `relics/relic-page-1-relic-picked.jpg`, `relics/relic-page-2-person-picked.jpg` (2) | pt 2351 (pts 2335, 2338, 2346, 2349) | [E-0657](../../experiments/E-0657-the-relic-page-for-v6-a-playable-mock-with-ninety-sample-sub/README.md) round 4 | [The relic page](https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF): Pictures, and the playable mock |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
 
@@ -383,7 +384,14 @@ H is the figure from head to feet, never the sprite's canvas, which has empty ma
 
 ### The relic page: notes for the v6 implementor
 
-Layout accepted (pts 2338, 2346); its pictures wait for the designer's word (E-0657). The playable mock https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF is the reference for behaviour, its code in E-0657 `mock/app.js`. The rules of relics themselves: [relics.md](relics.md).
+Accepted (pts 2338, 2346, 2349, 2351; E-0657). The playable mock https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF is the reference for behaviour, its code in E-0657 `mock/app.js`. The rules of relics themselves: [relics.md](relics.md).
+
+| Picture | Shows |
+|---|---|
+| ![a relic picked](../img/concept-art/relics/relic-page-1-relic-picked.jpg) `relics/relic-page-1-relic-picked.jpg` | The Stag Tapestry picked: what the swap changes for each person, who gains most first. Off: the two orb buttons look usable; with no orb or no empty slot they are greyed out. |
+| ![a person picked](../img/concept-art/relics/relic-page-2-person-picked.jpg) `relics/relic-page-2-person-picked.jpg` | Silvan picked: the relics that suit them, bonuses lit or faded; the people sorted by Roguery; losses on a second line. Off: the same two buttons. |
+
+In both, the tiny building icons on the chips are the painter's own: use the game's.
 
 - **Three columns:** the relics, the picked relic's card, the people. The page itself never scrolls, only the two lists.
 - **No Hunt and no Best fit** (pt 2346): v5's page has both, v6 leaves them out. The reroll and exalt orbs stay on the card, with Take off and Sell.
@@ -394,7 +402,7 @@ Layout accepted (pts 2338, 2346); its pictures wait for the designer's word (E-0
 - **Over the people:** the game's unit selector, icon filters and one sort button (pts 2007, 2014, 2338). It sorts by who gains most first (v5's `relicPower` over what they wear, never shown as a number); also by level, any attribute, any skill.
 - **Relic cards** are the approved merc cards' style: cream parchment, the rarity's painted band and wash, striped for a "+" (pts 2094, 2099, 2338); rarity is never a word (pt 994).
 - **Picking a person** sorts the relics by what each gives them, its bonuses lit or faded. A relic can also be dragged onto a person.
-- **Many more subtypes** are coming, for variety (pt 2335); how many is still open.
+- **Many more subtypes** are coming, for variety (pt 2335); how many, and whether each is one concrete thing with its own picture, is still open. Ninety samples, 15 a Type: E-0657 `raw/art/rel-*.webp`.
 
 ### The rarity look (2)
 
@@ -408,7 +416,7 @@ One look for everything with a rarity: units, items, lootboxes (pt 2099; written
 
 ## 7. Next
 
-**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Now: opening an unknown** (E-0650): the covers of mercs, captives and relics and the foyer are accepted (pts 2275, 2295, 2298, section 5). The reveal screen (pt 2312) and the page where the player decides who stays (pt 2332) are accepted. **Next: loot** (E-0647). A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the box opening; the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
+**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Now: opening an unknown** (E-0650): the covers of mercs, captives and relics and the foyer are accepted (pts 2275, 2295, 2298, section 5). The reveal screen (pt 2312) and the page where the player decides who stays (pt 2332) are accepted. So is the relic page (pt 2351, E-0657). **Next: loot** (E-0647). A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the box opening; the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
 
 The Hold, for the mixed company: one picture at a time, each shown to the designer before the next (pt 1868):
 0. **The quest screens again, with side quests on them** (pt 2160; next): the board and the assignment screen show the Contracts Office's offers and the Broker's Hall's requests too; `screens/quest-1` to `quest-4` had only quests. **Done:** quest-1 (pt 2171); quest-3 needs none. quest-4 (pt 2172). **quest-2 stays as it was accepted** (pt 2173): the squad screen has nothing of side quests; one is filled from a small window over the board (a click on its note; E-0641's mock 1), as v5 does. Item done.
@@ -430,7 +438,7 @@ When the designer accepts a concept picture: copy it into `docs/img/concept-art/
 
 On 2026-12-25 the designer moved this work to another Claude account; the old artifact links will probably not open or update there. Make a page again only when it is next needed: publish its folder below as a NEW artifact (no slug, no base_version), then replace the old link in `docs/now/5.md`, this page and the experiment's README. The folders were checked against the live pages on 2026-12-25 (the mocks by checksum, the building screen's `look/` by samples, the rest by file list and size) and matched; send only the files the page uses (E-0642 `look/` has a few extra). Folders are in `experiments/`; `publish_files` needs the real path (`realpath`):
 
-- **The relic page** (REMADE on the new account 2026-12-25, https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF; waiting for the designer's word): E-0657 `raw/page/` (index.html, art.js, pics/ as `pics.json` names them).
+- **The relic page** (REMADE on the new account 2026-12-25, https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF; accepted, pt 2351): E-0657 `raw/page/` (index.html, art.js, pics/ as `pics.json` names them).
 - **Loot and reveals drafts** (next topic): E-0647 `raw/page/`.
 - Opening an unknown, with Who stays: E-0650 `raw/page/` (78 MB, over one call's 64 MB: send in two).
 - Making the cloaks (the covers' tables, all the pictures, the animated demo; finished): E-0656 `raw/page-final/` (50 MB; index.html, img/).
