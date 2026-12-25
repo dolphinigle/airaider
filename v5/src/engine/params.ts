@@ -1231,34 +1231,34 @@ innRows: [
       // D-1237 (the designer: "5* relic remains at legendary. but 4* can drop to rare+"; the rest Claude's fill, a tier holding two stars
       // splits evenly): 1★ and 1½★ Uncommon, 2★ and 2½★ Uncommon+, 3★ and 3½★ Rare, 4★ Rare+, 4½★ Epic and Epic+, 5★ Legendary and above
       { row: 'relic', price: 1, weight: 0.2, unlock: 'always', cells: { 2: ['relic:1', 'relic:1.5'], 3: ['relic:2', 'relic:2.5'], 4: ['relic:3', 'relic:3.5'], 5: ['relic:4'], 6: ['relic:4.5'], 7: ['relic:4.5'], 8: ['relic:5'], 9: ['relic:5'], 10: ['relic:5'], 11: ['relic:5'], 12: ['relic:5'] } },
+      // D-1103 point 2454 (the designer: "any skill XP book should be more commonly dropping"; "we want to keep relic share intact"; "my ideal
+      // distribution is something like: reroll orb 5-10, healing potion 5-10, any skill xp 10, raise main skill 30, annul/attribute/reroll
+      // attack 30, raise ANY skill 60, exalt orb 60, add a craft skill 100"): every item its own row, its weight fitted so 1 in N nightmare
+      // quests at Lv 20 gives it, the relic, recruit and captive rows untouched. The orbs no longer weigh the relic row's (D-1237's reading).
+      // `early` (Claude's): the weight before the Reliquary stands, while no orb shares a rarity with the relics, so those keep their share then too
       // D-1237: the orbs, from 2★, once the Reliquary stands: a reroll at the relic ticket's rarity of its star ("5* reroll is roughly
-      // equivalent to a 5* relic rarity"), an exalt four tiers (two words) above its star's own (2★ Epic to 5★ Mythic++). Their weight is
-      // the relic row's (Claude's reading of the same sentence); the exalt is rarer by its cells
-      { row: 'reroll', price: 1, weight: 0.2, unlock: 'reliquary', cells: { 3: ['item:reroll:2', 'item:reroll:2.5'], 4: ['item:reroll:3', 'item:reroll:3.5'], 5: ['item:reroll:4'], 6: ['item:reroll:4.5'], 7: ['item:reroll:4.5'], 8: ['item:reroll:5'], 9: ['item:reroll:5'], 10: ['item:reroll:5'], 11: ['item:reroll:5'], 12: ['item:reroll:5'] } },
-      { row: 'exalt', price: 1, weight: 0.2, unlock: 'reliquary', cells: { 6: ['item:exalt:2'], 7: ['item:exalt:2.5'], 8: ['item:exalt:3'], 9: ['item:exalt:3.5'], 10: ['item:exalt:4'], 11: ['item:exalt:4.5'], 12: ['item:exalt:5'] } },
+      // equivalent to a 5* relic rarity"), an exalt four tiers (two words) above its star's own (2★ Epic to 5★ Mythic++)
+      { row: 'reroll', price: 1, weight: 16, unlock: 'reliquary', cells: { 3: ['item:reroll:2', 'item:reroll:2.5'], 4: ['item:reroll:3', 'item:reroll:3.5'], 5: ['item:reroll:4'], 6: ['item:reroll:4.5'], 7: ['item:reroll:4.5'], 8: ['item:reroll:5'], 9: ['item:reroll:5'], 10: ['item:reroll:5'], 11: ['item:reroll:5'], 12: ['item:reroll:5'] } },
+      { row: 'exalt', price: 1, weight: 6.5, unlock: 'reliquary', cells: { 6: ['item:exalt:2'], 7: ['item:exalt:2.5'], 8: ['item:exalt:3'], 9: ['item:exalt:3.5'], 10: ['item:exalt:4'], 11: ['item:exalt:4.5'], 12: ['item:exalt:5'] } },
       // D-1122 (D-1103 points 397, 399, 427): the specific Skill XP and the specific raise left this table: only a faction deals them
-      // (P.factions.lootRows, at the cells they held here); was 3: random + specific, 4: specific + generic
-      { row: 'skillXp', price: 1, weight: 1, unlock: 'always', cells: { 2: ['item:skillXp:random'], 3: ['item:skillXp:random'], 4: ['item:skillXp:generic'], 5: ['item:skillXp:generic'] } },
+      // (P.factions.lootRows, at the cells they held here). The any-skill Skill XP from Uncommon+ (was Rare, Rare+)
+      { row: 'skillXp', price: 1, weight: 1, unlock: 'always', cells: { 2: ['item:skillXp:random'], 3: ['item:skillXp:random'] } },
+      { row: 'anyXp', price: 1, weight: 27, early: 1, unlock: 'always', cells: { 3: ['item:skillXp:generic'], 4: ['item:skillXp:generic'], 5: ['item:skillXp:generic'] } },
       // D-1120 (FT-035): the best-skill raise ('raise:best') sits a tier (half a rarity word) below the specific raise of its star
-      { row: 'raise', price: 1, weight: 1, unlock: 'always', cells: {
-        4: ['item:raise:best:2.5'],
-        5: ['item:raise:volatile:2.5', 'item:raise:best:3'], 6: ['item:raise:volatile:3', 'item:raise:best:3.5'],
-        7: ['item:raise:volatile:3.5', 'item:raise:generic:2.5', 'item:raise:best:4'], 8: ['item:raise:volatile:4', 'item:raise:generic:3', 'item:raise:best:4.5'],
-        9: ['item:raise:volatile:4.5', 'item:raise:generic:3.5', 'item:raise:best:5'], 10: ['item:raise:volatile:5', 'item:raise:generic:4'],
-        11: ['item:raise:generic:4.5'], 12: ['item:raise:generic:5'] } },
-      { row: 'addSkill', price: 1, weight: 1, unlock: 'always', cells: {
-        4: ['item:addSkill:craft:1', 'item:addSkill:martial:1'], 5: ['item:addSkill:craft:1.5', 'item:addSkill:martial:1.5'], 6: ['item:addSkill:craft:2', 'item:addSkill:martial:2'],
-        7: ['item:addSkill:craft:2.5', 'item:addSkill:martial:2.5'], 8: ['item:addSkill:craft:3', 'item:addSkill:martial:3', 'item:addSkill:volatile:2'],
-        9: ['item:addSkill:craft:3.5', 'item:addSkill:martial:3.5', 'item:addSkill:volatile:2.5'], 10: ['item:addSkill:craft:4', 'item:addSkill:martial:4', 'item:addSkill:volatile:3'],
-        11: ['item:addSkill:craft:4.5', 'item:addSkill:martial:4.5', 'item:addSkill:volatile:3.5'], 12: ['item:addSkill:craft:5', 'item:addSkill:martial:5', 'item:addSkill:volatile:4'] } },
-      // D-1103 point 413 (was D-1112's star-by-rarity cells): every healing potion is Rare, one cell, and works like Skill XP: drawn once,
-      // its star the highest whose value (the star's injury fee) fits the budget left
-      { row: 'heal', price: 1, weight: 1, unlock: 'always', cells: { 4: ['item:heal'] } },
-      { row: 'attrTrade', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:attrTrade'], 7: ['item:attrTrade'] } },
-      { row: 'rerollAttack', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:rerollAttack'], 7: ['item:rerollAttack'] } },
-      { row: 'annul', price: 1, weight: 1, unlock: 'always', cells: { 6: ['item:annul'], 7: ['item:annul'] } },
+      { row: 'raise', price: 1, weight: 6.5, early: 0.4, unlock: 'always', cells: { 4: ['item:raise:best:2.5'], 5: ['item:raise:best:3'], 6: ['item:raise:best:3.5'], 7: ['item:raise:best:4'], 8: ['item:raise:best:4.5'], 9: ['item:raise:best:5'] } },
+      { row: 'raiseAny', price: 1, weight: 14, early: 0.3, unlock: 'always', cells: { 7: ['item:raise:generic:2.5'], 8: ['item:raise:generic:3'], 9: ['item:raise:generic:3.5'], 10: ['item:raise:generic:4'], 11: ['item:raise:generic:4.5'], 12: ['item:raise:generic:5'] } },
+      { row: 'raiseVolatile', price: 1, weight: 4.5, early: 0.3, unlock: 'always', cells: { 5: ['item:raise:volatile:2.5'], 6: ['item:raise:volatile:3'], 7: ['item:raise:volatile:3.5'], 8: ['item:raise:volatile:4'], 9: ['item:raise:volatile:4.5'], 10: ['item:raise:volatile:5'] } },
+      { row: 'addCraft', price: 1, weight: 2, early: 0.4, unlock: 'always', cells: { 4: ['item:addSkill:craft:1'], 5: ['item:addSkill:craft:1.5'], 6: ['item:addSkill:craft:2'], 7: ['item:addSkill:craft:2.5'], 8: ['item:addSkill:craft:3'], 9: ['item:addSkill:craft:3.5'], 10: ['item:addSkill:craft:4'], 11: ['item:addSkill:craft:4.5'], 12: ['item:addSkill:craft:5'] } },
+      { row: 'addMartial', price: 1, weight: 2, early: 0.4, unlock: 'always', cells: { 4: ['item:addSkill:martial:1'], 5: ['item:addSkill:martial:1.5'], 6: ['item:addSkill:martial:2'], 7: ['item:addSkill:martial:2.5'], 8: ['item:addSkill:martial:3'], 9: ['item:addSkill:martial:3.5'], 10: ['item:addSkill:martial:4'], 11: ['item:addSkill:martial:4.5'], 12: ['item:addSkill:martial:5'] } },
+      { row: 'addVolatile', price: 1, weight: 4, early: 0.2, unlock: 'always', cells: { 8: ['item:addSkill:volatile:2'], 9: ['item:addSkill:volatile:2.5'], 10: ['item:addSkill:volatile:3'], 11: ['item:addSkill:volatile:3.5'], 12: ['item:addSkill:volatile:4'] } },
+      // D-1103 point 413 (was D-1112's star-by-rarity cells): a healing potion works like Skill XP: drawn once, its star the highest whose
+      // value (the star's injury fee) fits the budget left. Point 2454 ("healing potion is too rare?"): Uncommon+ to Rare+ (was Rare alone)
+      { row: 'heal', price: 1, weight: 27, early: 1, unlock: 'always', cells: { 3: ['item:heal'], 4: ['item:heal'], 5: ['item:heal'] } },
+      { row: 'attrTrade', price: 1, weight: 16.5, early: 1, unlock: 'always', cells: { 6: ['item:attrTrade'], 7: ['item:attrTrade'] } },
+      { row: 'rerollAttack', price: 1, weight: 16.5, early: 1, unlock: 'always', cells: { 6: ['item:rerollAttack'], 7: ['item:rerollAttack'] } },
+      { row: 'annul', price: 1, weight: 16.5, early: 1, unlock: 'always', cells: { 6: ['item:annul'], 7: ['item:annul'] } },
       { row: 'box', price: 0.9, weight: 1, unlock: 'always', cells: { 1: ['box:1'], 2: ['box:1.5'], 3: ['box:2'], 4: ['box:2.5'], 5: ['box:3'], 6: ['box:3.5'], 7: ['box:4'], 8: ['box:4.5'], 9: ['box:5'] } },
-    ] as { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison' | 'reliquary'; cells: Record<number, string[]> }[],
+    ] as { row: string; price: number; weight: number; early?: number; unlock: 'always' | 'goods' | 'prison' | 'reliquary'; cells: Record<number, string[]> }[],
   },
 
   // ------------------------------------------------------------ factions, part 1: the favour economy (D-1122; docs/design/factions.artifact.html "The math")
@@ -1308,7 +1308,7 @@ innRows: [
     // D-1103 points 428-429: recruit : captive 2 : 1 (the designer's "captives half of the recruits"), its loot lean 5 (Recruit lean 5 : 1,
     // Captive lean 2 : 5); with no pens always a recruit
     unitWeights: { recruit: 2, captive: 1 },
-    leanWeight: 5,           // D-1103 point 429: everything a faction leans weighs 5 (its loot lean, its own raise and Skill XP rows, its goods)
+    leanWeight: 5,           // D-1103 point 2454: a leaned loot row weighs this x its own weight, never less than 5 (it was a flat 5, under the relic row's 52.6 and the recruit row's 7.56, so a lean lowered them); point 429: everything a faction leans weighs 5 (its loot lean, its own raise and Skill XP rows, its goods)
     blueprintChance: 0.9,    // D-1103 point 399 (the page: 90% of the lane's draw while not owned): the race search and the T5 blueprints
     t5Mod: 0.1,              // D-1103 point 368: every building's T5 upgrade, +10% Effectiveness flat, behind its blueprint
     // D-1122: Claude's placeholder, no formula (point 425 "merc having origin faction"): a merc's origin is its race's faction, or the
@@ -1318,9 +1318,9 @@ innRows: [
     // weighing leanWeight. Point 399: both half a rarity tier lower than their old general-table cells (the loot catalogue: the raise
     // 2½★ Rare .. 5★ Legendary+; the Skill XP Uncommon at every star)
     lootRows: [
-      { row: 'itsRaise', price: 1, weight: 5, unlock: 'always', cells: { 4: ['item:raise:specific:2.5'], 5: ['item:raise:specific:3'], 6: ['item:raise:specific:3.5'], 7: ['item:raise:specific:4'], 8: ['item:raise:specific:4.5'], 9: ['item:raise:specific:5'] } },
-      { row: 'itsXp', price: 1, weight: 5, unlock: 'always', cells: { 2: ['item:skillXp:specific'] } },
-    ] as { row: string; price: number; weight: number; unlock: 'always' | 'goods' | 'prison' | 'reliquary'; cells: Record<number, string[]> }[],
+      { row: 'itsRaise', price: 1, weight: 8, early: 5, unlock: 'always', cells: { 4: ['item:raise:specific:2.5'], 5: ['item:raise:specific:3'], 6: ['item:raise:specific:3.5'], 7: ['item:raise:specific:4'], 8: ['item:raise:specific:4.5'], 9: ['item:raise:specific:5'] } },
+      { row: 'itsXp', price: 1, weight: 12, early: 5, unlock: 'always', cells: { 2: ['item:skillXp:specific'] } },
+    ] as { row: string; price: number; weight: number; early?: number; unlock: 'always' | 'goods' | 'prison' | 'reliquary'; cells: Record<number, string[]> }[],
   },
 
   // ------------------------------------------------------------ factions, part 2: faction quests and requests, weird mods, relation events (D-1124;

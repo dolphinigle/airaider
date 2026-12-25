@@ -80,16 +80,16 @@ export function addFavour(s: GameState, id: string, amount: number, why: string)
 
 // ------------------------------------------------------------ each faction's loot table (points 426-430, tools/faction-lane-odds.ts)
 
-const ITEM_ROWS = ['raise', 'addSkill', 'heal', 'attrTrade', 'rerollAttack', 'annul'];
-const LEAN_ROW: Record<string, string> = { 'Recruit ticket': 'recruit', 'Captive ticket': 'captive', 'Relic ticket': 'relic', Lootbox: 'box', Goods: 'goods', 'XP items': 'skillXp' };
+const LEAN_ROWS: Record<string, string[]> = { 'Recruit ticket': ['recruit'], 'Captive ticket': ['captive'], 'Relic ticket': ['relic'], Lootbox: ['box'], Goods: ['goods'], 'XP items': ['skillXp', 'anyXp'],
+  Items: ['raise', 'raiseAny', 'raiseVolatile', 'addCraft', 'addMartial', 'addVolatile', 'heal', 'attrTrade', 'rerollAttack', 'annul'] };
 /**
- * A faction's loot table, derived from its roster row, never hand-made (point 427): the general table with its loot lean's row weighing
- * P.factions.leanWeight (Items: every item row; XP items: the Skill XP row; Gold: its chance, factionGoldChance; none: nothing) and its
+ * A faction's loot table, derived from its roster row, never hand-made (point 427): the general table with its loot lean's rows weighing
+ * P.factions.leanWeight x their own weight (at least 1: a lean never lowers a row; Items: every item row; XP items: both Skill XP rows; Gold: its chance, factionGoldChance; none: nothing) and its
  * own specific Raise a skill and Skill XP rows (P.factions.lootRows, weighing 5), each naming one of its skills.
  */
 export function factionLootRows(f: FactionDef): LootRow[] {
-  const w = P.factions.leanWeight, leaned = (row: string): boolean => (f.lean === 'Items' && ITEM_ROWS.includes(row)) || (!!f.lean && LEAN_ROW[f.lean] === row);
-  return [...lootTable().map(r => (leaned(r.row) ? { ...r, weight: w } : r)), ...factionOnlyRows().map(r => ({ ...r, skills: f.skills }))];
+  const lean = (w: number): number => P.factions.leanWeight * Math.max(1, w), leaned = LEAN_ROWS[f.lean ?? ''] ?? [];
+  return [...lootTable().map(r => (leaned.includes(r.row) ? { ...r, weight: lean(r.weight), ...(r.early != null ? { early: lean(r.early) } : {}) } : r)), ...factionOnlyRows().map(r => ({ ...r, skills: f.skills }))];
 }
 /** Point 429: a Gold lean weighs the Gold chance 5 against the rest (medium 40% → 77%); other leans keep the difficulty's. */
 export function factionGoldChance(f: FactionDef, difficulty: string): number {

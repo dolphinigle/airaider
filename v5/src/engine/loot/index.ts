@@ -179,7 +179,7 @@ const ticketTier = (star: number): number => Math.round((star - 1) * 2 + 1);
 
 /** The pull (design/loot.md "The pull"): fills all of `budget`; the drops in the order drawn and the rest in gold. */
 export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
-  const r = s.rng, L = P.loot, rows = opts.rows ?? lootTable(), drops: Drop[] = [];
+  const r = s.rng, L = P.loot, rows = (opts.rows ?? lootTable()).map(x => (x.early != null && !s.base.buildings[RELIQUARY] ? { ...x, weight: x.early } : x)), drops: Drop[] = [];
   let left = Math.max(0, budget), gold = 0, nonGold = 0, drawn = 0;
   // D-1103 point 1151 (the designer: "make it so lootbox can only roll relic for its first reward" / "and same for any "variable value"
   // (eg skill xp items)"): inside a lootbox a thing whose value stretches to the budget left (a relic Unknown takes all of it; a Skill XP

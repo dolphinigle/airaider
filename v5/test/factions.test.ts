@@ -274,18 +274,21 @@ describe('blueprints (points 368, 385, 399, 409)', () => {
 });
 
 describe('each faction\'s loot table (points 397-399, 426-430)', () => {
-  it('the specific raise and Skill XP leave the general table; a faction deals them in its skills, weighing 5', () => {
+  it('the specific raise and Skill XP leave the general table; a faction deals them in its skills; a lean weighs 5 x the row own weight', () => {
     const forms = (rows: ReturnType<typeof lootTable>) => rows.flatMap(r => Object.values(r.cells).flat()).filter(o => o.thing === 'item' && o.item.form === 'specific');
     expect(forms(lootTable())).toEqual([]);
-    expect(factionOnlyRows().map(r => [r.row, r.weight])).toEqual([['itsRaise', 5], ['itsXp', 5]]);
+    expect(factionOnlyRows().map(r => [r.row, r.weight])).toEqual([['itsRaise', 8], ['itsXp', 12]]);
     const woods = factionLootRows(FACTION.woods!), w = (row: string) => woods.find(r => r.row === row)!.weight;
     expect(woods.find(r => r.row === 'itsRaise')!.skills).toEqual(['Nature', 'Lore', 'Ranged']);
-    expect(w('skillXp')).toBe(5);          // XP items: the Skill XP row
-    expect(w('raise')).toBe(1);
+    const plain = (row: string) => lootTable().find(r => r.row === row)!.weight; // D-1103 point 2454: x5 its own weight, never under it
+    for (const r of ['skillXp', 'anyXp']) expect(w(r)).toBe(5 * plain(r)); // XP items: both Skill XP rows
+    expect(w('raise')).toBe(plain('raise'));
+    expect(factionLootRows(FACTION.throne!).find(r => r.row === 'relic')!.weight).toBe(5 * plain('relic')); // it was a flat 5, under the plain row
+    expect(factionLootRows(FACTION.jarldom!).find(r => r.row === 'recruit')!.weight).toBe(5 * plain('recruit'));
     const empire = factionLootRows(FACTION.empire!);
-    expect(['raise', 'addSkill', 'heal', 'attrTrade', 'rerollAttack', 'annul'].map(r => empire.find(x => x.row === r)!.weight)).toEqual([5, 5, 5, 5, 5, 5]); // Items
-    expect(factionLootRows(FACTION.horde!).find(r => r.row === 'captive')!.weight).toBe(5);
-    expect(factionLootRows(FACTION.tribes!).map(r => r.weight)).toEqual([...lootTable().map(r => r.weight), 5, 5]); // no loot lean
+    for (const r of ['raise', 'raiseAny', 'raiseVolatile', 'addCraft', 'addMartial', 'addVolatile', 'heal', 'attrTrade', 'rerollAttack', 'annul']) expect(empire.find(x => x.row === r)!.weight).toBe(5 * plain(r)); // Items
+    expect(factionLootRows(FACTION.horde!).find(r => r.row === 'captive')!.weight).toBe(5 * plain('captive'));
+    expect(factionLootRows(FACTION.tribes!).map(r => r.weight)).toEqual([...lootTable().map(r => r.weight), 8, 12]); // no loot lean
     expect(Math.round(factionGoldChance(FACTION.kingdom!, 'medium') * 1000) / 1000).toBe(0.769); // Gold: 40% → 77% (point 429)
     expect(factionGoldChance(FACTION.woods!, 'medium')).toBe(0.4);
   });
