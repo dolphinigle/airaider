@@ -60,6 +60,8 @@ Haiku: every fact right on A to D (8 of 10 each); E 7 (Silvan's plate may read "
 
 Haiku: in all four every fact is right and Silvan is unchanged. A 8 of 10 (small green numbers over a lively ground), B 7 (green and grey weaker on parchment, the bubble crosses the fold), C 8 (the frame hides his lower legs), D 7.5 (the brocade is busy behind small text). *Claude's:* C, B and D need one ground for everybody; A needs the portrait's own place carried on for each of the 5,482, about $360 at $0.066 a picture, and again for every redraw; or a set of shared places, not tried.
 
+**Round 6 (point 2418): six more in the spirit of B and D** (`compose3.py`, `jobs3.txt`, `prompts/m3-*.txt`): one rich made thing for everybody, ornament at the edges only. `m3-a` a midnight-blue illuminated page; `m3-b` painting paper, the portrait ending in brush strokes; `m3-c` emerald velvet with a gold embroidered border; `m3-d` parchment sheets on the brocade (B and D together); `m3-e` a lacquer and gold-leaf folding screen; `m3-f` a painted star chart.
+
 ## Next
 
 The designer's pick of the ground, then the concept pictures saved with the implementor's notes; then relations and memories, the thrall's and the captive's page, the look side (redraws).

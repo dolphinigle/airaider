@@ -4745,3 +4745,5 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2417. **"Sand Arena" and the Salon's names are rejected (2026-12-25, the designer, on the names of point 2413; E-0648).** Verbatim: "some are terrible. like arena -> asnd arena???"; "the salon one is egregrious" (it ran Salon, Gaming Salon, Wine Salon, Velvet Salon, Mirror Ballroom, Masquerade Ballroom).
     - *Claude's reading:* a tier's name is plainly a better version of the same building: never a detail that is no improvement (sand, wine, bricks), never another kind of room. All 53 redone on one ladder: a humble start, the plain name, then castle, grand, royal, legendary (Parlor, Salon, Castle Salon, Grand Salon, Royal Salon, Legendary Salon), or better real words where they exist (Shrine, Chapel, Temple; Mine to Mithril Mine). Waits for the designer.
+
+2418. **The merc page's ground: in the spirit of the book and the brocade (2026-12-25, the designer, on E-0663 round 5).** Verbatim: "A is not realistic. C is terrible. i like B and D, but noeitehr fits really well. can you suggest more in that spirit". A was the portrait's place carried on across the screen, C the hall with a gilded frame.
