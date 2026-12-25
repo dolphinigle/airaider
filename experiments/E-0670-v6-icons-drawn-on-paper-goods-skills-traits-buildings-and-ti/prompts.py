@@ -123,3 +123,6 @@ D = [f[2] for f in FAC] + X
 for i in range(3): open(f'prompts/f-{i}.txt', 'w').write(icons4(D[i * 4:i * 4 + 4]))
 # the three that missed their seal's colours, and the arm with a clean end
 open('prompts/f-3.txt', 'w').write(icons4(["two crossed white battle axes, blades up, on a round dark stone grey disc", "one solid black paper lantern with a black tassel, only thin red lines for its ribs, on a round crimson red disc", "a closed treasure chest of brown wood with golden bands, an orange glow in its keyhole, on a round black disc with an orange rim", X[0] + ", the bandage ending in a neat straight edge at the elbow"]))
+# round 9 (2026-12-26): the 28 personality and mood icons, the pilot (concepts.txt)
+CON = [l.strip().split(' | ') for l in open('concepts.txt') if ' | ' in l and l[0] != '#']
+for i in range(7): open(f'prompts/p-{i}.txt', 'w').write(icons4([c[1] for c in CON[i::7]]))  # every seventh: trait n is sheet n % 7, place n // 7
