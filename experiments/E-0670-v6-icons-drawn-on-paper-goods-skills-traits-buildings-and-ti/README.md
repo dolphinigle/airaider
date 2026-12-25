@@ -49,4 +49,8 @@ Drawn before the designer said to wait, not shown yet ($0.27): `w-bld`, `w-bld-s
 
 **Round 5 (no cost):** `dark.cjs`, on the same copy of the mock: no panel frames, the dark fades into the room from the right, the top, the bottom and behind the switches; no row boxes; square woodcut tiles (128 px on the farm, 69 px in the smithy). `dk-*-2` has no coloured rims on the tiles either (the bar, the shade, the Zz and the red band tell the state), `dk-*-1` keeps them. The crew stand on the accepted rarity cards; the goods' icons are still v5's.
 
-**Waiting:** with or without the rims; then the final pictures.
+**The designer on round 5 (D-1103 point 2576):** "ok the accepted one really is the best. lets stick with that then. just change the tiles to squares, and make it in the woodchip artstyle."
+
+**Round 6 (no cost):** `square.py` edits the accepted pictures themselves: each tile narrowed to a square with its own rim, badge, bar and labels, the freed panel filled from round about, the woodcut set in whole. Same rows and columns, centred; no pixel outside the tile grid changes. Haiku found no seam, ghost or cut label. Only these two accepted screens show work tiles.
+
+**Waiting:** the designer's look at `raw/look/sq-farm.png` and `sq-smithy.png`; then they replace `screens/building-1-farm.jpg` and `building-3-smithy.jpg`, and the icon list comes next.
