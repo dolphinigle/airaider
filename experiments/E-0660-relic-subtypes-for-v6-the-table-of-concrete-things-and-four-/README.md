@@ -26,4 +26,4 @@ The designer (D-1103 point 2353): the relic subtypes are designed next, before l
 - Both sheets came out right the first time: real alpha, each relic one piece, nothing at the edge. Haiku found all eight as asked, whole and in one style; at list size the orc mask's tusks are hard to see.
 - The page: https://claude.ai/artifact/ANrUnFmrj5a6UTJdu9sHTN (slug `4bef5c0f-4db3-43f0-bc08-46337d4f0889`).
 
-**Waiting for the designer:** the list; and whether any subtype can have any star (*Claude's* proposal: yes).
+**Postponed (D-1103 point 2355):** until the buildings list (E-0648) is done; a subtype should then correspond to its effect. Next step: every effect in v6 (skills, attributes, buildings, the rest) gets its things, `table.txt` as the stock to draw from; settle which of a relic's three bonuses decides. Unanswered: any star for any subtype (*Claude's* proposal: yes).
