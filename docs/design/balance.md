@@ -2223,7 +2223,7 @@ Generated from `v5/src/engine/params.ts` by `node tools/rec.mjs index`; `check` 
 | `base.wpToGold` | `10` | balance.md "Peg": 1 WP = 10 gold (D-0302, D-0321) |
 | `morale.pointsPerWp` | `10` | balance-numbers.md "morale": Morale and Terror ARE WP, shown x10: an item's points = 10 x the WP it draws, staff give 10 a WP split over the units served |
 | `prestige.buildingPerW` | `10` | balance-numbers.md "prestige": Prestige IS WP, shown x10; was 31 (E-0260). The one rate the Prestige side reads |
-| `prestige.purchase` | `[2, 10, 25, 45]` | balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier); was [2, 8, 21, 44] |
+| `prestige.purchase` | `[2, 10, 25, 45]` | balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (never a Job slot, D-1103 point 2533); was [2, 8, 21, 44] |
 <!-- params:end -->
 
 ## 6. Open questions for the designer

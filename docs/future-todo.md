@@ -10,6 +10,8 @@ Read D-0389 plus design/requests.md and training.md. Prisoners for preparation/p
 
 ## FT-002 — Achievement-like objectives
 
+**AFTER EARLY ACCESS now (2026-12-25, D-1103 point 2566), the designer:** "achivements also after early access, only the tutorial-ish one will be in game". The tutorial goals are FT-132.
+
 **Status:** for Early Access (D-1103 point 905); placement was discussed in D-0364 (superseded by D-0366) · **Reported:** 2026-11-05
 
 Objectives such as hiring a mercenary could supply extra direction and rewards. Record this broader system for later; the current Prestige ladder/integration proposal is [D-0364](decisions/D-0364-show-prestige-milestones-with-an-opening-motivation-and-cont.md), not approval to build a full achievement system now.
@@ -156,6 +158,8 @@ In the currency brainstorm (design/currency.md, D-0965) the designer kept items 
 - To design then: the list of buffs, how long they last, how they show beside the week's events, and their stars (D-0963: every item has one).
 
 ## FT-017 — Scenarios: a setting and a company theme for each game, replacing per-building theming
+
+**The new company screen (2026-12-25, D-1103 point 2567):** character creation and the scenario selection are part of starting a new company; the concept art is to do (concept-art-directory.md). Early Access has one scenario to pick (point 905).
 
 **Status:** for the final game (docs/design/final-game.artifact.html, D-1103 point 334); not designed; brainstorm page docs/design/scenarios-avatar.artifact.html (points 903, 904: balanced once by equivalent swaps; Early Access ships the default only; players generating scenarios with the AI is a to-do) · **Reported:** 2026-11-17 · **When:** the end of v5, or after · **Ruling:** D-0969 (per-building theming is retired, replaced by this)
 
@@ -376,6 +380,8 @@ The designer, verbatim: "memories is a good idea. putting them into morale is no
 **2026-11-26 (D-1103 point 466):** "just make sure "kind" is extendable. also should have a free text or osmething for describing random ones or is htis not necessary? yes thralls should keep memories too." Kinds a data table, a free-text `moment` kind, thralls keep memories. Designed; built later with the relationships and factions engine.
 
 ## FT-039 — An ending
+
+**After Early Access (2026-12-25, D-1103 point 2567), the designer:** "ending is later, after early access."
 
 **Status:** for the real game, not v5 (D-1103 point 496) · **Reported:** 2026-11-25 (D-1103 point 336)
 
@@ -638,6 +644,8 @@ The base rotation and terrain music are settled in [D-1233](decisions/D-1233-one
 
 ## FT-071 — Occasional traders instead of an always-open stall
 
+**DROPPED (2026-12-25, D-1103 point 2567), the designer:** "traveling traders is deprecated."
+
 **Status:** idea, to design · **Reported:** 2026-12-04 (D-1103 point 978)
 
 The designer, verbatim, while the Market screen was redone: "also add todo, if we want rimworld system where traders only come occassionally". In RimWorld a trade caravan or ship comes now and then with its own stock and prices, so the player plans around the visit instead of buying whatever, whenever. To design: whether the Market's stall (D-1138: any good of an open family-tier, any amount, every week) gives way to visiting traders or sits beside them; how often they come, what each carries (by family and tier, a limited stock), their prices against the stall's markup (P.quest.goodsMarkup), and how the balance paper counts goods bought then (today the squad's goods are bought back at the markup, E-0445). The redone Market screen (point 978) already lists what you're short of first, so a trader's visit would read the same "Running short" list.
@@ -740,6 +748,8 @@ The designer, verbatim: "add todo that projectiles need other variations too, e.
 The stage's projectiles (`v5/src/web/stage/fx.ts` part 7) are an arrow, a bomb, a magic bolt by element and the cast orb and shards. Add more kinds, firearms first (a muzzle flash and a fast tracer or ball), then the others a merc's or foe's weapon calls for (thrown blades and spears, slings, crossbow bolts), each picked from the attacker's weapon. For v6's stage too.
 
 ## FT-084 — A tutorial in v6
+
+**REPLACED BY FT-132 (2026-12-25, D-1103 point 2566):** the tutorial is goals at the top right.
 
 **Status:** v6 · **Reported:** 2026-12-07
 
@@ -979,6 +989,8 @@ The designer (2026-12-24), verbatim: "broker hall pls add note in v6 the sale sh
 
 ## FT-115 — Events with a travelling market
 
+**DROPPED with FT-071 (2026-12-25, D-1103 point 2567;** *Claude's reading* of "traveling traders is deprecated")**.**
+
 **Status:** open, no date · **Reported:** 2026-12-24 (D-1103 point 2225)
 
 The designer (2026-12-24), verbatim: "market should have one or two. i think we will eventually add events on it that has traveling market". The Market's room is drawn with one or two standing places for it. *Claude's reading, to confirm when it is designed:* the people standing there are the visiting traders; what they sell and for how long is not designed.
@@ -1093,10 +1105,23 @@ The designer (2026-12-25), verbatim: "v6 needs to add the ability to undo a purc
 - **What cannot:** a tier increase and a goods unlock.
 - **Where it stands in v5:** nothing can be undone. v5 had a Disable switch, removed on 2026-12-09 ("Remove Disable", point 1291) with the dimming of upgrades; the Morale and Terror penalty for a Prestige shortfall stays. Only production buildings hold Prestige (point 1635). design/prestige.md "Spending and shortfall".
 - **Undoing gives the Prestige back.** The designer (2026-12-25), verbatim: "yes undoing gives the prestige back. its a way to prevent death spiral". So it must stay possible during a shortfall.
-- **To ask the designer when it is built:** whether the gold and goods come back (today's rule: never, D-0307); whether buying it again costs the full price; whether Job slots count (they hold Prestige too, and workers may stand in them); what happens to a toggle that is switched on when it is undone.
+- **Gold and goods do not come back, but buying it again is free.** Verbatim: "the gold and goods does not come back, but it becomes free to re-pruchase". *Claude's reading:* free of gold and goods; it holds its Prestige again, so it needs that much free.
+- **Job slots are not part of it:** "job slots dont cost prestige anymore". In v5's tree what is left to undo is a production building's toggles and special upgrades (battle item supplies, the T5 upgrade); its yields are goods unlocks.
+- *Claude's:* a toggle that is on when it is undone switches off.
 
 ## FT-131 — v6: build the paper screens: Who stays, the relic page, the quest's unit list, the goods list, the end of the week, the small Prestige step, Morale and Terror
 
 **Status:** open, v6 · **Reported:** 2026-12-25 (D-1103 points 2549, 2550, 2552)
 
 The designer (2026-12-25), verbatim: "all the choosing people, who stays, etc are good and finalized, pls save them as the up-to-date concept arts". **Start at [concept-art.md](design/concept-art.md)** (the section of each screen) and [art-on-paper.md](design/art-on-paper.md) for the rules (where a woodcut may stand, the wood carving a row). Working mocks to copy from: E-0669 `mock/play/` (`stays.html`, `goods.html`, `step.html`) and E-0667 `mock/play/mood.html`; the end of the week and the relic page follow their pictures. Most woodcuts are printed fainter than in the pictures (point 2538).
+
+## FT-132 — v6: goals at the top right teach the game (the tutorial), like Conan Exiles
+
+**Status:** for Early Access; not designed; name open · **Reported:** 2026-12-25 (D-1103 point 2566)
+
+The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form of Achievements, like conan exiles. i.e., you have the "goals" on the top right that when done gives you achievement. For example, an achievement path can be to gain prestige. the first goal is build a prestige building, then staff it, etc." and "they, like the ACTUAL achievmeents, rewards character creation points, in a mini roguelite way".
+
+- A path is a row of goals done one after the other; the current goal stands at the top right of the screen.
+- A finished path is kept for good, across games, and raises the avatar's Build budget (points 904, 907: 30 points, 100 with everything).
+- It replaces v5's strip "Prestige building next" and the separate tutorial (FT-084). The first autumn's event on winter stays (point 2012).
+- To design: the paths and goals, the points each gives, which show at once, the page with all paths (concept art to do). The ordinary achievements are FT-002, after Early Access.

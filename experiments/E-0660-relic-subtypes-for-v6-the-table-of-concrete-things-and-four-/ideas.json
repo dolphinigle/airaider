@@ -1,22 +1,69 @@
 {
  "three": [
-  ["The 5 attributes", "+0.5 point", "+2.5", "Anyone", "now"],
-  ["All gatherers", "+6%", "+30%", "Their own work in any gatherer", "new"],
-  ["All workshops", "+6%", "+30%", "Their own work in any workshop", "new"],
-  ["All Prestige buildings", "+6%", "+30%", "Their own work in any Prestige building", "new"],
-  ["All captive buildings", "+6%", "+30%", "Their own work in any captive building", "new"],
-  ["Damage", "+4%", "+20%", "Mercs only", "from 4★"],
-  ["HP", "+4%", "+20%", "Mercs only", "from 4★"]
+  [
+   "The 5 attributes",
+   "+0.5 point",
+   "+2.5",
+   "Anyone",
+   "now"
+  ],
+  [
+   "Damage",
+   "+4%",
+   "+20%",
+   "Mercs only",
+   "moved"
+  ],
+  [
+   "HP",
+   "+4%",
+   "+20%",
+   "Mercs only",
+   "moved"
+  ]
  ],
  "four": [
-  ["Morale", "+1.5", "+7.4", "Anyone. On a thrall it is Terror", "now"],
-  ["Thrifty", "−6% goods used", "−30%", "Anyone", "now"],
-  ["All skills", "+0.5 level to every skill", "+2.5", "Anyone", "new"],
-  ["Takes less manpower", "−6%", "−30%", "Anyone. Leaves room for more people", "new"],
-  ["Works while away", "10% of their usual home work", "50%", "Anyone who goes on quests", "new"],
-  ["Obedient", "−8% Defiance", "−40%", "Thralls only", "new"],
-  ["Good teacher", "+2% work", "+10%", "Everyone else in the same building", "new"],
-  ["Good company", "+0.5 Morale", "+2.5", "Everyone else in the same building", "new"],
-  ["Squad leader", "+2% damage", "+10%", "The rest of their squad", "new"]
+  [
+   "Morale",
+   "+1.5",
+   "+7.4",
+   "Anyone. On a thrall it is Terror",
+   "now"
+  ],
+  [
+   "Thrifty",
+   "−6% goods used",
+   "−30%",
+   "Anyone",
+   "now"
+  ],
+  [
+   "All skills",
+   "+0.3 level to every skill",
+   "+1.5",
+   "Anyone",
+   "agreed"
+  ],
+  [
+   "All attributes",
+   "+0.3 point to all five",
+   "+1.5",
+   "Anyone",
+   "agreed"
+  ],
+  [
+   "Squad leader",
+   "+2% damage",
+   "+10%",
+   "The rest of their squad",
+   "agreed"
+  ],
+  [
+   "Good teacher",
+   "+2% work",
+   "+10%",
+   "Everyone else in the same building",
+   "open"
+  ]
  ]
 }

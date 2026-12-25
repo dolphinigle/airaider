@@ -20,6 +20,7 @@ const share = (star: number, val: number) => {
 };
 // the buildings with toggles (goods used for more output; a Morale building's goods are no toggles, D-1103 point 1082)
 const TOG = new Set((Object.values(DATA).find((x: any) => Array.isArray(x?.toggles) && x.toggles[0]?.building) as any).toggles.map((t: any) => t.building));
+TOG.delete('Training Pit'); // the designer, D-1103 point 2564
 const b = RELIC_MOD_BUILDINGS.map(n => { const j = jobsOf(n).find(j => j.kind === 'worker')!; if (!v6[n]) throw new Error('no v6 name: ' + n); return { was: n, kind: DATA.BUILDINGS[n]!.category, toggles: TOG.has(n), name: v6[n]!, job: j.name, who: j.who ?? 'any', skill: j.skill! }; });
 const z = P.relic.size;
 const out = {

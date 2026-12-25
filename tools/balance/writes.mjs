@@ -57,7 +57,7 @@ export function writes(D, C) {
     { path: 'prestige.ladder.recruitRung', value: D.prestige.recruitRung, cite: `${doc('prestige')}: D-1103 point 1362: the first recruit's own rung (the firstStar recruit Unknown), paid in week ${T.RECRUIT_WEEKS.join('-')}` },
     { path: 'prestige.standings', value: D.prestige.standingRungs.map((k, i) => [k, T.STANDING_NAMES[i]]), cite: `${doc('prestige')}: D-1103 point 1603: tier N's first rung` },
     { path: 'prestige.manpower.base', value: D.prestige.manpowerBase, cite: `${doc('prestige')}: the Lv 1 row's manpower`, from: A },
-    { path: 'prestige.purchase', value: h, cite: `${doc('time')}: the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier)` },
+    { path: 'prestige.purchase', value: h, cite: `${doc('time')}: the Prestige any Prestige-holding purchase of a tier holds (never a Job slot, D-1103 point 2533)` },
     // ---- mercs
     { path: 'roster.maxLevel', value: T.MAX_LEVEL, cite: `${doc('key-table')}: the T4 peak row is a level a merc reaches (D-1031)` },
     // D-1094, D-1096 (captives.md section 1, build agent 2): the skill XP table's WP(L) is the key table's Merc WP (the Defiance row's numbers);

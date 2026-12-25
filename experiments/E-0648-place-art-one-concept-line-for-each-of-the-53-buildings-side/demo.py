@@ -7,6 +7,8 @@ MOVED = {'comfortable-captive-yard': [(23, (37, 75), False), (34, (48, 94), Fals
  'captive-grounds-below': [(52, (33, 62), False), (20, (47, 90), False), (36, (46, 88), True), (80, (48, 93), True), (62, (45, 86), False)],
  'castle-cookhouse': [(13, (45, 86), False), (65, (48, 94), False), (47, (46, 89), True), (83, (48, 94), True), (30, (48, 94), False)],
  'stone-guard-post': [(63, (47, 93), True), (25, (42, 83), False), (9, (47, 94), False), (84, (43, 83), True), (45, (48, 95), False)],
+ 'tiled-wash-house': [(80, (47, 92), True), (27, (42, 81), False), (46, (47, 93), False), (63, (42, 81), True), (13, (48, 96), False)],
+ 'colosseum-below': [(54, (48, 95), False), (17, (47, 93), False), (87, (46, 88), True), (35, (41, 80), False), (74, (41, 80), True)],
  'dormitory': [(50, (43, 85), False), (14, (48, 92), False), (32, (38, 78), False), (83, (48, 93), True), (67, (38, 78), True)],
  'shrine-below': [(57, (42, 82), True), (33, (48, 94), False), (70, (42, 83), True), (45, (47, 93), False), (81, (48, 94), True)],
  'menagerie-below': [(51, (39, 77), False), (80, (46, 91), True), (25, (39, 76), False), (39, (48, 94), False), (65, (47, 92), True)]}   # id -> [(across, (height, feet), left)] in the cast's order, after the drawing
