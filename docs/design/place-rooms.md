@@ -143,9 +143,9 @@ Your finest arms, polished by a Quartermaster and shown off. Its gold level: Bri
 
 ### Dock / Port
 
-Shipwrights build and berth your ships on an underground river. Its gold level: Stronger Hulls.
+Shipwrights build and berth your ships here, on the sea or an underground river. Its gold level: Stronger Hulls.
 
-1. **Dock.** A short plank jetty on a dug-out river bank. One rowboat, coils of rope, a lantern on a pole.
+1. **Dock.** A short plank jetty on a dug-out bank. One rowboat, coils of rope, a lantern on a pole.
 2. **Stone Dock.** A half-built fishing ship on timber props. A tar pot, stacked planks, a stone quay, lucky charms on a post.
    - *Sailors' Charms:* lucky charms hanging on a post
 3. **Merchant Dock.** A stone quay with an iron hand crane. A cargo ship moored, barrels of salted food, heavy chains.
@@ -153,7 +153,7 @@ Shipwrights build and berth your ships on an underground river. Its gold level: 
 4. **Port.** A sleek tea ship with red sails at a white quay. Tea crates, a harbor master's hardwood desk, bronze lamps.
    - *Tea Ship:* a sleek ship and its crates of tea
 5. **Royal Port.** A royal warship with a golden figurehead at a black marble quay. Golden mooring posts, a grand gangway.
-6. **Legendary Port.** A pale ship with mithril sails on a glowing river. The jaw of a sea monster arches over the quay.
+6. **Legendary Port.** A pale ship with mithril sails on glowing water. The jaw of a sea monster arches over the quay.
 
 ## Gatherers
 
