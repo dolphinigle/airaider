@@ -1,4 +1,4 @@
-"""The core samples of the quest texts: five a faction beside the line from its story, six for nobody's faction (D-1103; written by Claude by hand, the designer checks). Each shows another side: another enemy, place, mood, opening. (place, enemy, text)"""
+"""The core samples of the quest texts: five a faction beside the line from its story, six for nobody's faction (D-1103; written by Claude by hand, ACCEPTED, point 2594). Each shows another side: another enemy, place, mood, opening. (place, enemy, text)"""
 CORE = {
 'jarldom': [
  ('mountains-frozen-north/mermen', 'Mermen', 'Mermen cut our nets in the frozen fjord. No nets, no fish. Break them. Silver after.'),

@@ -32,6 +32,7 @@ The first round of the same events, written before the rules below, is kept unde
 7. **Nothing forced in.** A thing appears only when the facts put it there: a thrall only in a thrall's story (point 1733: "some art has thralls forced into it", "dont do that"); a trade, a pet, a past or a building only from the trigger (point 1688). The story fits every company that meets its facts.
 8. **Low stakes are welcome.** Small, everyday slices of life (a dragonkin moving his bunk next to the kitchen fire in winter) are the heart of the 1★ events (points 1723-1725: "the dragonkin in winter one struck me really great", "because its very rpg ey").
 9. **The tone is the designer's** (D-0339). Agree two or three short ideal samples first, then tune the prompt toward that level; the designer reads about five at a time. Dark is a look, never a sad story (point 1663).
+10. **As long as its sample, and it ends plainly** (points 2589, 2594). A writer fills whatever length it is given, so each voice gets the length of its own agreed sample, never one limit for all. A joke tacked on at the end reads as weird ("and to step on nobody's bones"): the trouble itself may be funny; the text ends on the request, the pay or the plain consequence.
 
 ### How a prompt is built
 

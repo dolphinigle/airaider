@@ -39,10 +39,18 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **The writer (point 2585):** `quests.py`, Opus medium, a voice at a time, resumes. `python3 quests.py pilot` -> `raw/quests/pilot/` (50 texts, 4 lanes, under a minute, on the page); `LANES=4 python3 quests.py all` -> `raw/quests/all/`; `check`. Seen in the pilot: one place told alike by many voices (the ghosts of the Abyss are "our own fallen" for six of ten). *To do before the bulk:* each writer also gets what the other voices said of that place and enemy.
 
-**The core samples (point 2589):** `core.py`, five a faction beside its story's line, six for nobody's; `quests.py` gives them to the writer and holds each voice to the length of its own line (`span`). The first pilot had one limit for all, 10 to 35 words, and every voice filled it: the Tribes wrote 28 words beside a sample of 10. They wait for the designer's check; then the bulk.
+**The core samples (point 2589):** `core.py`, five a faction beside its story's line, six for nobody's; `quests.py` gives them to the writer and holds each voice to the length of its own line (`span`). The first pilot had one limit for all, 10 to 35 words, and every voice filled it: the Tribes wrote 28 words beside a sample of 10. **ACCEPTED (point 2594): "all of them are great now".** A joke tacked on at the end is what the designer called weird: end on the request, the pay or the plain consequence.
+
+**START HERE: the bulk (point 2594: "i want u do write all of them with checks etc").** *Claude's plan:*
+1. `quests.py`: the writer also gets what the other voices already said of the same place and enemy, so ten voices do not give one reason (all voices walk the places in one order, so the lanes run beside each other).
+2. A trial of the real run: one batch of 48 for each of the ten, read at random against `core.py`, a cold Opus reader (low) on a sample: does it make sense, is it this voice, does it fit only this place and enemy, is there a tacked-on joke.
+3. `LANES=4 nice python3 quests.py all` in the background (34,226 texts; it resumes, and waits out a usage limit).
+4. Checks on all of it: by code, length by voice (`span`), figures, game words, names, spelling (British), doubles and near-doubles, openings used too often, every combination filled; by a cold reader, a random share of each voice; what fails is written again.
+5. Trade war and Cold war, 5 for each ordered pair (720), no place, never a fight; a Cold war's asks to lend a merc or to buy a captive. They need their own samples first.
+6. A sample on the page for the designer, then a home for v6 (v5's one hook a faction is `factions/deals.ts` `HOOK`; notes for the implementor in an FT).
 
 **The wagon picture:** `airaider-events/redraw/n0148-1.png` (3 tries, $0.13); it goes into `pics/` when the designer accepts it.
 
 ## Verdict
 
-Waiting for the designer's look.
+The core samples are accepted (point 2594); the bulk is next.
