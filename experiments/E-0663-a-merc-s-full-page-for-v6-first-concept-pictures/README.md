@@ -132,6 +132,11 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **Thrall** (`marks` in `mock/strokes.py`): the lashes begin at about x 610 to 700 and are full from about 765 (before 520 and 760). Five of the fifteen are bitten out of the page by the portrait itself, as the merc's strokes are. Each lash's far end runs dry in streaks along its length, and each comes softly out of the picture along its own length, so that the paint has no straight start.
 - Checked: all fifty-six fit; worst contrast 6 to 1 for a thrall; every colour at least 12% on all.
 
+**Round 17 (point 2460): the picture whole, one sharp line, the paint on the paper's side,** all three kinds, version `1798204529-3b75`.
+- The picture shows 824 of its 860 px and ends in a straight line; it lies over the paint, so no mark can touch it. The marks stay each kind's own: brush strokes, whip lashes, ink drops, in the unit's three colours, and thin out from the text's first pixels (912) to nothing at 1000 (`LINE`, `SHIFT`, `REACH` in `mock/strokes.py`).
+- **Measured** (`mock/line.cjs`, `mock/line.py`, eight of each kind): the paper's edge is painted to 95% or more on all; paint over 6 to 26% of the text's first 60 px, none after.
+- *Lesson:* the picture is what the player opens the page for. Sixteen rounds of torn, burnt, brushed and lashed portrait edges all took some of it away; decoration goes on the paper.
+
 ## Next
 
-The designer's look at the lashes; whether dull palettes are brightened; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
+The designer's look at the line; whether dull palettes are brightened; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
