@@ -28,7 +28,7 @@ Working screens in `mock/play/`, one page: https://claude.ai/artifact/L4we8vZU3c
 
 **The end of the week** (`week.html`, data and pictures from `week.py`): the first redraw, in the Terror page's look with a layout of its own, was refused for not matching the accepted concept art (point 2513); now panel by panel the layout of `screens/week-1`, `week-2` with E-0636's data and comments, on paper, with the Terror page's ink, icons and drawing. Three versions of one code (point 2505): `#merc` one sheet, `#merc,papers` three sheets and a strip, `#merc,many` a sheet for each panel; `#thrall`, `#calm` likewise. A full week first closes up (`.tight`), then drops comments, then graphs, then later shortages.
 
-**The end of the week as concept art** (points 2517-2523; `draw.py` `SCREEN`, `EDGE`, `a2`): the split layout with the accepted unit card. Three kinds of paper were drawn (`dr-scr3-*`: a handmade sheets, b printed borders, c real things); **A is picked**, b and c are too busy. `dr-a2.png`, A with the woodcuts moved, kept them in room of their own and lost the quest's painting. So the screen was drawn afresh from the mockup (point 2527, `BEHIND`): `dr-a3.png` one brown ink, `dr-a4.png` three pale inks; `dr-b3.png`, `dr-b4.png` the same with Morale and the level-ups mended, **shown to the designer**. `dr-sheets.png`: A's sheets, empty, for the working screen. Not used: `dr-scr-*`, `dr-scr2-*` (the rounds before), `dr-left-c`, `dr-right-c` (the same change on c, drawn before the pick). For the working screen, not in it yet: the accepted card empty in nine colours (`dr-card-whole`, `dr-card-half`) and thirteen woodcuts (`dr-w-*`).
+**The end of the week as concept art** (points 2517-2523; `draw.py` `SCREEN`, `EDGE`, `a2`): the split layout with the accepted unit card. Three kinds of paper were drawn (`dr-scr3-*`: a handmade sheets, b printed borders, c real things); **A is picked**, b and c are too busy. `dr-a2.png`, A with the woodcuts moved, kept them in room of their own and lost the quest's painting. So the screen was drawn afresh from the mockup (point 2527, `BEHIND`): `dr-a3.png` one brown ink, `dr-a4.png` three pale inks; `dr-b3.png`, `dr-b4.png` the same with Morale and the level-ups mended. **Accepted: `dr-b3.png`, brown (point 2529),** saved as `screens/week-1-merc-company.jpg`; the real game prints the woodcuts fainter. `dr-sheets.png`: A's sheets, empty, for the working screen. Not used: `dr-scr-*`, `dr-scr2-*` (the rounds before), `dr-left-c`, `dr-right-c` (the same change on c, drawn before the pick). For the working screen, not in it yet: the accepted card empty in nine colours (`dr-card-whole`, `dr-card-half`) and thirteen woodcuts (`dr-w-*`).
 
 **The goods list, accepted (point 2504)** (`goods.html`, `#hidden`): the accepted list's place and size over the fort, which stays dark. v5's 122 goods by maker, the icons the real ones; what runs out or is out also stands in one line at the top; the eye button hides the locked ones (as on Morale); a press opens the good: who makes it, who uses it, the weeks left. The numbers are an example.
 
@@ -38,7 +38,7 @@ Working screens in `mock/play/`, one page: https://claude.ai/artifact/L4we8vZU3c
 
 ## Verdict
 
-The goods list is accepted. The Prestige step is accepted, its twenty papers wait for a look. Waiting: Who stays with its separate list, the end of the week, drawn afresh in two inks (`dr-b3.png`, `dr-b4.png`).
+The goods list is accepted. The Prestige step is accepted, its twenty papers wait for a look. Waiting: Who stays with its separate list.
 
 ## Next
 
