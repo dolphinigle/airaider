@@ -1,0 +1,4 @@
+// names.cjs: the size of every name on the page, and how much of the paper right of the portrait the paint covers (the masks' own weight), by kind
+const p = require('/home/irvan/airaider/1/v5/node_modules/playwright'), path = require('path');
+(async () => { const b = await p.chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' }), g = await b.newPage({ viewport: { width: 1600, height: 900 } }); await g.goto('file://' + path.resolve(__dirname, 'play/merc.html')); await g.waitForTimeout(500);
+  const R = []; for (let k = 0; k < 56; k++) { R.push(await g.evaluate(() => [document.getElementById('g').className, document.querySelector('h1').textContent, parseInt(document.querySelector('h1').style.fontSize)])); await g.keyboard.press('ArrowRight'); } console.log(R.map(r => `${r[0][0]} ${r[1]} ${r[2]}`).join(' | ')); await b.close(); })();

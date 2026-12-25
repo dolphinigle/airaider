@@ -80,6 +80,15 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **Checked:** all fifty-six fit (`look.cjs`); worst contrast where words stand 5.3 to 1 (`contrast.cjs`); the built page clicks through (`click.cjs`).
 - *Mended on the way:* goods pictures ran into their numbers (the thrall's needs now take the whole width), the palest paint glowed on slate, and the captive first looked like the merc's page in brown with its lower half empty (now a sheet ends where its facts end). The loudest paints (Renji's red, Thessa's purple) are held to one strength, on the mercs' pages too (`calm`).
 
+**Round 9 (point 2428): smaller splotches, many of them, one light paper for all three kinds,** version `1798197535-1d6f`.
+- **The portrait keeps more of itself:** the paint's shortest tips stand at 715 of 860 px and the longest at 846 (before, a tenth of the rows ended before 660 and half before 734); the paint past them ends by 935 (before about 1060). The great washes are gone.
+- **The pattern tells the kind** (`compose6.py`, `jobs6.txt`, `prompts/sp-*.txt`; 28 pictures, $1.54): mercs brush strokes; thralls scraped bars, sawteeth, a lattice, charcoal and roller blocks; captives splashes, blots, flicked lines, cracks, holes. The rag smear (`c-e3`) was muddy and is not used.
+- **Many of them** (`mock/strokes.py`, `paint` in `merc.html`): each edge is two drawings one above the other, joined where their tips agree; six edges a kind, twelve pairs of small marks, each mark sheet turned one of four ways: 1,152 looks a kind before the colours, fixed by the unit's id.
+- **Paper:** the merc's for all, a shade cooler for a thrall, a shade browner for a captive; the dark slate and the nailed sheets of round 8 are gone, iron corners and nails stay, smaller.
+- **Colour:** when a unit's lively colour is a grey, its most colourful one leads instead (Jaro's greys read as dirt).
+- **Mended:** a rounding slip shrank a name to its smallest size on five captives, five thralls and 22 mercs; the two big buttons of a captive stand in line.
+- **Checked:** all fifty-six fit; worst contrast where words stand 5.3 to 1; the built page clicks through.
+
 ## Next
 
-The designer's look at the thrall and the captive; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
+The designer's look at the new splotches; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
