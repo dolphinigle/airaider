@@ -8,15 +8,15 @@ BACK = {'windows': f'Wherever the outdoors would show through a window or an ope
  'land': f'The sky and the far land beyond its own field are gone: {MAG}, fills their whole place. The field itself stays. The ground runs level to the bottom edge.',
  'road': f'The sky and all the land beyond the gate are gone: {MAG}, fills their whole place. {TALL}', 'sea': TALL, 'rock': f'There are no windows and no daylight. {TALL}'}
 # a front piece: drawn with the room, then lifted out alone by a second call (E-0664's bars), and laid over the people
-BARS = '{} are the very front of the picture and stand before our {} people: one row across the whole width, from the top edge down to the floor, slim and set far apart, with a closed barred door in the middle.'
+BARS = 'At the very front of the picture, between us and the whole cell: {}, one row across the whole width, from the top edge to the bottom edge, set far apart so that the cell is seen clearly between them, with a closed barred door in the middle.'
 LIFT = 'The attached picture is a prison cell of a side-view game. Draw one layer of it alone: only the bars across its front, with their rails, their door and its lock, in exactly the same place, size and look, in the same frame. Everything else, between the bars too, is one flat, even magenta, #FF00FF, with no floor, wall or shadow.'
 def load():
-    R, b, back = [], None, None
+    R, b, back, g = [], None, None, ''
     for l in open(H + '/rooms.txt'):
         l = l.strip()
         if not l or l[0] == '#': continue
-        if l[0] == '=': b, back = [x.strip() for x in l[1:].split('|')]
-        elif l[0] == '-': t, v, n = [x.strip() for x in l[1:].split('|')]; R.append(dict(b=b, tier=int(t), v=v, name=n, back='rock' if v == 'underground' and back != 'sea' else back))
+        if l[0] == '=': b, back, g = ([x.strip() for x in l[1:].split('|')] + [''])[:3]
+        elif l[0] == '-': t, v, n = [x.strip() for x in l[1:].split('|')]; R.append(dict(b=b, tier=int(t), v=v, name=n, guests=g, back='rock' if v == 'underground' and back != 'sea' else back))
         else: k, x = l.split(':', 1); R[-1][k] = x.strip()
     return R
 def places(r):
@@ -25,6 +25,7 @@ def places(r):
         m = re.fullmatch(r'(\d) (\d+) (.+) (left|right)', p.strip()); o.append((int(m[1]), int(m[2]), m[3], m[4]))
     return o
 FRONT = {l[2:].split('>')[0].strip(): l.split('|')[3].strip() for l in open(H + '/tiers.txt') if l.startswith('= ') and l.split('|')[3].strip() != '-'}
+STOP = {'with', 'back', 'along', 'their', 'from', 'into', 'before', 'under', 'between', 'round', 'each', 'open', 'wide', 'long', 'small', 'side', 'sides', 'wall', 'walls', 'room', 'hall', 'that', 'over', 'behind'}
 def names():
     N = {}
     for l in open(H + '/tiers.txt'):
@@ -49,29 +50,48 @@ def check(R):
         if [p[0] for p in P] != list(range(1, (4 if r['b'] == 'Prison' else 5)+1)) or not all(8 <= p[1] <= 92 for p in P) or not {p[2] for p in P} <= set(DE) or {p[3] for p in P} != {'left', 'right'} or any(abs(a[1]-c[1]) < 14 and a[2] == c[2] for a in P for c in P if a[0] < c[0]): bad.append(f'{w}: places')
         if r['b'] in ('Prison', 'Dormitory') and not (re.search(r'\bfour\b[^.]*\b(beds|bunks)\b|\btwo\b[^.]*\bdouble bunks\b', low) and re.search(r'\bfour\b|two .*double bunks', r['concept'].lower())): bad.append(f'{w}: it houses four, say four beds')
         if re.search(r'\b(sun|sunny|rain|evening|morning|night|noon|spring|summer|autumn|winter)\b', r['mood'].lower()): bad.append(f'{w}: hour or weather in the mood')
+        up = r['v'] == 'above'; al = ' '.join([low, r['concept'].lower(), r['space'].lower(), r['props'].lower()])
+        if m := re.findall(r"\b(clocks?|playing cards|portraits?|mirrors?|dress forms?|curtains?|ceiling|vault(?:ed)?|domed?|upstairs|second storey|balustrade above|gold|gilded|marble floor|emerald|mithril)\b", al): bad.append(f'{w}: not allowed: {m}')
+        if not up and r['back'] != 'sea' and (m := re.findall(r'\b(windows?|daylight|sunlight|skylight|sky|field|meadow)\b', al)): bad.append(f'{w}: underground, but {m}')
+        if any(p[0] < q[0] and p[2] != q[2] and abs(p[1]-q[1]) < 8 and abs(DE.index(p[2])-DE.index(q[2])) == 1 for p in P for q in P): bad.append(f'{w}: two people on one spot')
+        if r['b'] == 'Watchtower' and any(p[2] == 'front' for p in P): bad.append(f'{w}: somebody stands in front of the battlement')
+        if up and r['back'] not in ('land', 'road') and (m := re.findall(r'\b(lawn|pond|hill|meadow|cave|dug|earth floor|packed earth|tower top|roof garden|cellar|rock walls?)\b', al)): bad.append(f'{w}: above the ground, but {m}')
+        if r['back'] == 'railing' and not re.search(r'\b(open|balcony|platform)\b', low): bad.append(f'{w}: an open yard that does not say so')
+        if 'front' in r and r['b'] != 'Prison' and r['special'] == '-': bad.append(f'{w}: who stands behind the front piece?')
+    ws = lambda r: {x for x in re.findall(r'[a-z]{4,}', r['space'].lower())} - STOP
+    for i, a in enumerate(R):
+        for c in R[:i]:
+            if a['b'] == c['b'] == 'Prison': continue   # every cell is seen through its bars
+            A, C = ws(a), ws(c); n = len(A & C)
+            if n >= 4 and n/min(len(A), len(C)) >= .67: bad.append(f"spaces alike: {a['b']} {a['tier']} {a['v']} \"{a['space']}\" / {c['b']} {c['tier']} {c['v']} \"{c['space']}\"")
     sp = [r['space'] for r in R]; bad += [f'space twice: {x}' for x in set(sp) if sp.count(x) > 1]; la = [tuple(sorted(p[1:3] for p in places(r))) for r in R]; bad += [f'same arrangement twice: {x}' for x in set(la) if la.count(x) > 1]
     return bad
 def prompt(r):   # (whose words, text)
     n = {4: 'four', 5: 'five'}[len(places(r))]
-    return [('fixed', 'Scenery for a medieval fantasy game seen from the side, 3072 × 2048 pixels (3:2)' + ('.' if r['back'] == 'land' or 'front' in r else '; the place is open towards us, as if its front wall were taken away.')),
-      ('ai', r['art'] + ('\n\n' + BARS.format(r['front'], n) if 'front' in r else '')), ('fixed', 'Make it richly detailed and full of things that belong there; the things named are only a few of them.'),
-      ('fixed', f'The attached picture only shows how big our people are, and roughly where {n} of them will stand later. '), ('ai', '' if r['special'] == '-' else r['special'] + ' '),
-      ('fixed', f'Build the place to their size; furniture and things may stand right behind and beside them. Leave the {n} out, with everything they hold or work at. Nobody is in the picture.'),
+    return [('fixed', 'Scenery for a medieval fantasy game seen from the side, 3072 × 2048 pixels (3:2)' + ('.' if r['back'] == 'land' or r['b'] in ('Prison', 'Watchtower') else '; the place is open towards us, as if its front wall were taken away.')),
+      ('ai', r['art'] + ('\n\n' + BARS.format(r['front'][0].lower() + r['front'][1:]) if r['b'] == 'Prison' else '')), ('fixed', 'Make it richly detailed and full of things that belong there; the things named are only a few of them.'),
+      ('fixed', f'The attached picture only shows how big our people are, and roughly where {n} of them will stand later. '), ('ai', '' if r['special'] == '-' else r['special'] + (f" {r['front']} belongs to the room: paint it, between us and them." if 'front' in r else '') + ' '),
+      ('fixed', f'Build the place to their size; furniture and things may stand right behind and beside them. Leave the {n} out, with everything they hold or work at. ' + (r['guests'] or 'Nobody is in the picture.')),
       ('fixed', '\n'.join(ST[k] for k in ('rendering', 'setting', 'lighting', 'constraints'))), ('fixed', 'Bright, vibrant and clearly lit. ' + BACK[r['back']].replace('place. The field', 'place, behind the glass too. The field' if 'glass' in r['art'] else 'place. The field'))]
 def text(r): p = prompt(r); return '\n\n'.join([p[0][1], p[1][1], p[2][1], p[3][1] + p[4][1] + p[5][1], p[6][1], p[7][1]]) + '\n'
-def page():
-    e, o = X.escape, ''; R = load(); T = {'Farm': 'Ground floor only, with its own land', 'Port': 'Underground only, open to the sea', 'Captive Yard': 'Upper floors as a balcony, and underground', 'Dormitory': 'Upper floors shown here. Four mercs sleep here, so four beds at every tier. The Maid works here, place 1', 'Prison': 'Four thralls sleep here, so four beds at every tier. Upper floors shown here. Underground it is the same cell with rock instead of windows. The bars are the front layer: the room first, then our thralls, then the bars over them'}
-    for b in dict.fromkeys(r['b'] for r in R):
-        for v in dict.fromkeys(r['v'] for r in R if r['b'] == b):
-            two = len({r['v'] for r in R if r['b'] == b}) > 1
-            o += f'<section><h2>{e(b)}{(", upper floors" if v == "above" else ", underground") if two else ""}</h2><p>{T[b]}.</p><ol class="r2">'
-            for r in R:
-                if r['b'] != b or r['v'] != v: continue
-                full = '<p>' + e(text(r)).replace(e(r['art']), f"<mark>{e(r['art'])}</mark>").replace(e(r['special']) if r['special'] != '-' else '\0', f"<mark>{e(r['special'])}</mark>").replace('\n\n', '</p><p>').replace('\n', '<br>') + '</p>'
-                pl = '; '.join(f'{n} at {a}, {d}, faces {f}' for n, a, d, f in places(r))
-                o += f"<li class=t{r['tier']}><h3>{r['tier']}. {e(r['name'])}</h3><h4>Space</h4><p class=c>{e(r['space'][0].upper() + r['space'][1:])}.</p><h4>Concept</h4><p>{e(r['concept'])}</p><h4>Mood</h4><p>{e(r['mood'])}</p><h4>Extra props</h4><p>{e(r['props'][0].upper() + r['props'][1:])}.</p><h4>Rough places</h4><p>{e(pl)}.</p>" + (f"<h4>In front of people</h4><p>{e(r['front'])}.</p>" if 'front' in r else '') + f"<h4>Art prompt</h4><p class=art>{e(r['art'])}" + ('' if r['special'] == '-' else f" <b>Special place:</b> {e(r['special'])}") + f'</p><details><summary>Everything the painter gets</summary>{full}</details></li>'
-            o += '</ol></section>'
-    return o
+def page():   # the Rooms tab: every building, one shown at a time; the shared lines are kept once
+    R = load(); info, kind, order = {}, None, []
+    for l in open(H + '/tiers.txt'):
+        if l.startswith('== '): kind = l[3:].strip()
+        elif l.startswith('= '):
+            b, x = [y.strip() for y in l[2:].split('>', 1)]; n, what, where, front, bg = [y.strip() for y in x.split('|')]; info[b] = (kind, n, what, where, front, bg); order.append(b)
+    W = {'ground': 'Ground floor only.', 'below': 'Underground only.', 'any': 'Any floor above the ground, and underground.', 'open': 'A balcony on the upper floors, and underground.'}
+    MORE = {'Prison': ' Four thralls sleep here: four beds at every tier.', 'Dormitory': ' Four mercs sleep here: four beds at every tier. The Maid, place 1, only works here.'}
+    fixed, B = [], []
+    def ix(t):
+        if t not in fixed: fixed.append(t)
+        return fixed.index(t)
+    for b in order:
+        L = [r for r in R if r['b'] == b]
+        if not L: continue
+        k, n, what, where, front, bg = info[b]
+        B.append(dict(kind=k, name=n, about=f"{what} {W[where]}{MORE.get(b, '')}" + (f' In front of people: {front}.' if front != '-' else '') + (f' In the background: {bg}.' if bg != '-' else ''), rows=[dict(t=r['tier'], v=r['v'], n=r['name'], s=r['space'][0].upper() + r['space'][1:] + '.', c=r['concept'], m=r['mood'], p=r['props'][0].upper() + r['props'][1:] + '.', x='; '.join(f'{i} at {a}, {d}, faces {f}' for i, a, d, f in places(r)) + '.', a=r['art'], z='' if r['special'] == '-' else r['special'], f=r.get('front', ''), full=[ix(t) if w == 'fixed' else t for w, t in prompt(r)]) for r in L]))
+    return json.dumps(dict(fixed=fixed, b=B), ensure_ascii=False).replace('</', '<\\/')
 if __name__ == '__main__':
     R = load(); bad = check(R)
     if bad: sys.exit('\n'.join(bad))
