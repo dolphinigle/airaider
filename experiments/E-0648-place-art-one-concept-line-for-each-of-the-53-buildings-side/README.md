@@ -129,7 +129,7 @@ From `rooms.txt`, one take each, GPT Image 2.6 High: Comfortable Captive Yard an
 - **Checks in `rooms.py`:** names, lengths, props and mood in the prompt, the space opening it, no space or arrangement twice, spaces too alike, no windows underground, no earth, pond or lawn on upper floors, no gold before tier 5, no clock, mirror, portrait, curtain or ceiling, nobody in front of a Guard Post's battlement, no two people on one spot, four beds in Prison and Dormitory.
 - **Guests:** ten public buildings (tiers.txt's last column) have a third field in their `=` line: the background people, half size, in place of "Nobody is in the picture".
 - **Front pieces:** the six buildings of point 2299 name theirs in `front:`, and `special:` says who stands behind it. The Guard Post has all five behind its battlement, which runs along the whole front.
-- **Cold Opus readers** (all 404 rows, once for lookalikes, once for the prompts): about 40 rows written again, mostly brown caves with a fire and tables, rooms of the same shape in one tier, people standing where the middle thing or the water is, and guards in front of their own battlement.
+- **Cold Opus readers** (all 404 rows, twice for lookalikes, once for the prompts; the last 14 rewrites had no reader after them): about 55 rows written again, mostly brown caves with a fire and tables, rooms of the same shape in one tier, people standing where the middle thing or the water is, and guards in front of their own battlement.
 - *Claude's:* where a room has a big thing in its middle, the places leave the middle free or put somebody in front of it.
 
 1. The designer reads the page; change only the rows named, in `rooms.txt`, then `rooms.py`, `concepts.py`, the page test.
