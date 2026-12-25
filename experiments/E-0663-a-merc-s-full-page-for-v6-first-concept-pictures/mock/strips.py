@@ -12,4 +12,6 @@ for d in ('merc', 'thrall', 'captive', 'relic'):
         z = Image.fromarray(z.astype('u1'), 'RGBA').resize((W, round(l * W / (y - x))), Image.LANCZOS)
         b = io.BytesIO(); z.save(b, 'WEBP', quality=88); out[f'wb-{d}-{i + 1}.webp'] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
     print(d, 'seam difference and repeat of each:', seams)
+for i, r in enumerate(('common', 'uncommon', 'rare', 'epic')): # a carried relic's half stars (halves.py must have run)
+    z = Image.open(f'../../docs/img/concept-art/merc/strips/relic-{r}-half.webp').convert('RGBA'); b = io.BytesIO(); z.resize((W, round(z.height * W / z.width)), Image.LANCZOS).save(b, 'WEBP', quality=88); out[f'wb-relic-{i + 1}h.webp'] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
 open('mock/play/strips.js', 'w').write('Object.assign(window.ART ??= {}, ' + json.dumps(out, indent=0) + ');\n'); print(len(out), 'pieces', os.path.getsize('mock/play/strips.js') // 1024, 'KB')

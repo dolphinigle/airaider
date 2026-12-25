@@ -92,9 +92,13 @@ Strength 3 (lines 20%, tint 3%) is accepted too, for a place where 2 is still to
 
 ## When a paper has no woodcut (point 2537)
 
+**Morale and Terror (point 2548): the woodcut only on the borders or in empty spaces,** as they show greyed-out goods: behind the top row, and under the people where the company leaves room.
+
 **A paper with greyed-out things on it stays plain.** Locked, empty or switched-off items are pale, and pale lines behind them make both hard to read. So the goods list is plain paper (point 2536), with a little woodcut behind its top row only, where nothing is greyed out (point 2543). A woodcut goes only where everything on the paper is in full ink, or where the pale things stand on opaque cards of their own (*Claude's*, as in the quest's unit selector).
 
 ## A list of people or relics (points 2540, 2541)
+
+**Rule (point 2545): a horizontal merc card always has the wood carving at its left end,** on every screen. So do a thrall's, a captive's and a relic's, each with its own carving. **The relic a merc carries has it as well, inside the merc's card** (point 2546): on the unit's own page at the left end of the relic's card, in a row as a narrow strip at the left edge of the relic's small picture. The upright card keeps its painted band instead.
 
 **Plain paper, and a small wood carving at the left end of each row,** as in Who stays: a strip about 20 px wide over the row's whole height, its ground in the rarity's colour, striped in two for a half star. Laurel for a merc, chain for a thrall, bars and rope for a captive, treasures (jewel, ring, goblet, key) for a relic: `docs/img/concept-art/merc/strips/KIND-RARITY[-half].webp`. No picture behind the rows. A wash on a row means something: a thrall's is pale slate-blue, the chosen one's gold. The quest's unit selector, whose cards are opaque, keeps its one woodcut behind them all (point 2534).
 

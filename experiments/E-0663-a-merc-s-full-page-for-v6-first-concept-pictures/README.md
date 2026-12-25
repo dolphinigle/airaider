@@ -184,6 +184,8 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **Checked:** all 56 fit, nothing touches, contrast at worst 8.5 for ink and 5.3 for small grey words, the drawing as strong as before. Haiku: laurel, chain and rope known at once; the captive's bars hard to see behind the rope at this width.
 - **Not drawn:** a half star's strip (units' stars are whole in the sample).
 
+**After acceptance (point 2546): the carried relic's card has the relics' wood carving** at its left end, in place of the painted band round it (`mock/play/merc.html` `.rl .wb`, `mock/strips.py`); saved pictures 2 and 4 changed there only. Version `1798214582-dff3`.
+
 **Round 26 (point 2485): the boxes see-through,** an outline and no fill, on the paper and over the portrait. All 56 fit; behind the words at worst 8.6 for ink and 5.3 for small grey words, the tags over the portrait at worst 6.5 (`mock/tags.cjs`; `mock/boxes.cjs` lists whatever still has a ground of its own).
 
 **Accepted (points 2486, 2487).** Six screens saved as concept art (`docs/img/concept-art/merc/`), the strips as pieces for v6 (`merc/strips/`), the eleven drawings (`paper/drawings/`); notes for the implementor in concept-art.md (FT-124), the 43 drawings left are FT-127.

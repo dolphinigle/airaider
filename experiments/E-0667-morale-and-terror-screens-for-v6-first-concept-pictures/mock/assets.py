@@ -13,13 +13,17 @@ for n, v in list(J['needs'].items()) + list(J['dreads'].items()):
 for n, s in dict(torture='torturechamber', pillory='pilloryhall', watch='watchtower').items(): f = f'{V}buildings/{s}-t3.jpg'; put(f'b-{n}', Image.open(f).convert('RGB').resize((170, 170), Image.LANCZOS)) if os.path.exists(f) else print('no', f)
 P = json.loads(open(M + 'people.js').read()[15:-2]) + json.loads(open(M + 'others.js').read()[15:-3])
 for p in P: put('f-' + p['pid'], Image.open(f"{M}art/{p['pid']}-f.webp").convert('RGB').resize((128, 128), Image.LANCZOS))
-for n in ('tavern', 'yard'):
-    a = np.asarray(Image.open(dict(tavern='../E-0669-the-paper-theme-for-v6-who-stays-the-end-of-the-week-the-goo/raw/pics/dr-w-mood.png', yard='raw/pics/w-yard.png')[n]).convert('L')).astype(float); s = np.clip((232 - a) / 190, 0, 1); L, m = nd.label(s > .25, np.ones((3, 3))); size = nd.sum(s > .25, L, range(1, m + 1)); R = np.random.RandomState(7); own = np.r_[0, R.randint(0, 3, m)]
-    P0 = np.stack([nd.gaussian_filter(R.randn(*[-(-v // 8) for v in s.shape]), 7) for _ in range(3)]); P1 = np.kron((P0 / P0.std((1, 2), keepdims=True)).argmax(0), np.ones((8, 8), int))[:s.shape[0], :s.shape[1]]; near = nd.distance_transform_edt(L == 0, return_distances=False, return_indices=True); L = L[near[0], near[1]]; w = np.where(np.r_[0, size][L] > 2500, P1, own[L])
-    for c in range(3): i = Image.new('RGBA', (1920, 1080), 'black'); i.putalpha(Image.fromarray((s * (w == c) * 255).astype('u1')).resize((1920, 1080), Image.LANCZOS)); put(f'd-{n}-{c + 1}', i, 60)
-    print(n, 'ink', round(float(s.mean()), 3), 'shares', [round(float((s * (w == c)).sum() / s.sum()), 2) for c in range(3)])
+for n in ('tavern', 'yard'): # behind the top row only (point 2544): the two rows of w-*2.png end to end, one brown ink
+    a = np.asarray(Image.open(f'raw/pics/w-{n}2.png').convert('L')).astype(float); s = np.clip((232 - a) / 190, 0, 1); e = np.flatnonzero(np.diff(np.r_[0, ((s > .4).mean(1) > .004).astype(int), 0])); R = [(x, y) for x, y in zip(e[::2], e[1::2]) if y - x > 60]; assert len(R) == 2, R
+    z = [Image.fromarray((s[x:y] * 255).astype('u1')).resize((round(2048 * 260 / (y - x)), 260), Image.LANCZOS) for x, y in R]; m = Image.new('L', (sum(i.width for i in z), 260)); m.paste(z[0], (0, 0)); m.paste(z[1], (z[0].width, 0)); i = Image.new('RGBA', m.size, '#5a3a1c'); i.putalpha(m); put('w-' + n, i, 70); print(n, 'rows', R, 'joined', m.size)
+RA = ('common', 'uncommon', 'rare', 'epic', 'legendary') # the wood carvings for the horizontal cards (point 2545), by kind and star
+for k in ('merc', 'thrall'):
+    for i, r in enumerate(RA):
+        for h in ('', '-half'):
+            if h and i == 4: continue
+            z = Image.open(f'../../docs/img/concept-art/merc/strips/{k}-{r}{h}.webp').convert('RGBA'); put(f'wb-{k}-{i + 1}{"_5" if h else ""}', z.resize((40, round(z.height * 40 / z.width)), Image.LANCZOS))
 b = np.asarray(Image.open('raw/pics/band.png').convert('RGB')).astype(float); al = np.clip((250 - b.min(2)) / 60, 0, 1); ys, xs = np.nonzero(al > .5); y0, y1, x0, x1 = ys.min(), ys.max(), xs.min(), xs.max(); c = np.where(al[..., None] > 0, (b - 255 * (1 - al[..., None])) / np.maximum(al[..., None], .02), 0).clip(0, 255); im = Image.fromarray(np.dstack([c, al * 255]).astype('u1'), 'RGBA').crop((x0, y0, x1 + 1, y1 + 1)); print('band', im.size); im.thumbnail((1500, 700), Image.LANCZOS); put('band', im, 88)
-PE = [dict(id=p['pid'], n=p['n'].split()[0], k=p.get('kind') or 'merc') for p in P]
+PE = [dict(id=p['pid'], st=max(x[1] for x in p['sk']), n=p['n'].split()[0], k=p.get('kind') or 'merc') for p in P]
 open('mock/play/art.js', 'w').write('window.ART = ' + json.dumps(ART, indent=0) + ';\n'); open('mock/play/data.js', 'w').write('window.DATA = ' + json.dumps(dict(needs=J['needs'], dreads=J['dreads'], morale=J['morale'], terror=J['terror'], names=J['names'], people=PE), ensure_ascii=False) + ';\n')
 for f in ('sans.woff2', 'spectral.woff2'): shutil.copy(M + f, 'mock/play/')
 print(len(ART), 'pictures', os.path.getsize('mock/play/art.js') // 1024, 'KB')

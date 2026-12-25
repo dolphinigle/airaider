@@ -40,7 +40,7 @@ Working screens in `mock/play/`, one page: https://claude.ai/artifact/L4we8vZU3c
 
 ## Verdict
 
-The goods list is accepted. The Prestige step is accepted, its twenty papers wait for a look. Waiting: Who stays with its separate list.
+The relic screens are accepted (point 2544), with the relics' wood carving; the relic each person carries got its own small one after that (point 2546, `strip_sel.py` `WORN`). The goods list is accepted. The Prestige step is accepted, its twenty papers wait for a look. Waiting: Who stays with its separate list.
 
 ## Next
 
