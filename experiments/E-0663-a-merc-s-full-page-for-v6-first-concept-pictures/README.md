@@ -58,6 +58,8 @@ Haiku: every fact right on A to D (8 of 10 each); E 7 (Silvan's plate may read "
 
 **Round 5: the dark side, drawn in four ways** (page version `1798194474-ecab`, tab Backgrounds; $0.26) (`compose2.py`, `jobs2.txt`, `prompts/m2-*.txt`; Silvan's working screen as the reference, only the ground behind the facts changed): `m2-a` the portrait's own place goes on across the screen, the facts on smoked glass; `m2-b` an open book, the facts in ink on parchment; `m2-c` a hall with the portrait in a gilded frame, the facts on leather boards; `m2-d` wine-red brocade with gold leafwork.
 
+Haiku: in all four every fact is right and Silvan is unchanged. A 8 of 10 (small green numbers over a lively ground), B 7 (green and grey weaker on parchment, the bubble crosses the fold), C 8 (the frame hides his lower legs), D 7.5 (the brocade is busy behind small text). *Claude's:* C, B and D need one ground for everybody; A needs the portrait's own place carried on for each of the 5,482, about $360 at $0.066 a picture, and again for every redraw; or a set of shared places, not tried.
+
 ## Next
 
 The designer's pick of the ground, then the concept pictures saved with the implementor's notes; then relations and memories, the thrall's and the captive's page, the look side (redraws).
