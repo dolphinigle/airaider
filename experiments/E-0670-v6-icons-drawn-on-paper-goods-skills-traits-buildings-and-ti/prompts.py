@@ -48,3 +48,22 @@ F = {'t4-farm': ('a farm', ["an orchard with four round apple trees full of red 
  't4-smithy1': ('a smithy', ["a small brick furnace pouring glowing iron into moulds, dark ingots beside it", "a stone furnace glowing white, with a stack of bright steel bars", "a long chain of big iron links coiled round an anvil", "a workbench with an iron hammer, an axe and a saw"]),
  't4-smithy2': ('a smithy', ["a workbench with a bright steel pickaxe, a wrench and tongs", "a half-built square iron cage with thick bars", "one ornate golden-hilted sword on a blue velvet cloth", "a cold empty corner of bare stone flags with an unlit hearth"])}
 for k, (w, L) in F.items(): open(f'prompts/{k}.txt', 'w').write(four(w, L))
+# the main icon style, picked (point 2559): B, four to a call
+def icons4(L): return f"""Four icons for a fantasy game whose whole interface looks like paper and ink. 1:1 square sheet, two rows of two, every icon the same size with wide clear gaps between them.
+
+Each is a small colour woodcut: bold carved dark brown lines, shadows cut as a few short strokes, and two or three flat matte inks printed under the lines. All four look made by the same hand.
+
+Top left: {L[0]}. Top right: {L[1]}. Bottom left: {L[2]}. Bottom right: {L[3]}.
+
+Each icon is one bold object with a simple shape, easy to know at the size of a fingernail. {END}"""
+B4 = {'w-bld': ["a wheat sheaf with a sickle", "an anvil with a glowing horseshoe lying on it", "a foaming wooden mug", "a heavy iron padlock"],
+ 'w-mix': ["a pair of black iron shackles joined by a short chain", "a bare muscular arm and shoulder, flexed, a leather band round the wrist", "a stack of three dark grey iron ingots", "a stack of three pale blue-white steel bars, shining"]}
+B4['w-bld-s'] = B4['w-bld']
+for k, L in B4.items(): open(f'prompts/{k}.txt', 'w').write(icons4(L))
+# the same tiles as colour woodcuts, the icons' style
+VEG, GR, FL = "a vegetable field: rows of round green cabbages and carrots with orange tops showing", "a field of ripe wheat", "a field of flax with bright blue flowers"
+ARMS, ARMO = "a grindstone throwing sparks, with a broad sword on it and a red round shield beside it", "a polished breastplate on a wooden stand, a helmet beside it"
+C = {'c4-farm1': ('a farm', [VEG, GR, FL, F['t4-farm'][1][0]]), 'c4-farm2': ('a farm', F['t4-farm'][1][1:] + ["a field of dark purple mandrake plants, pale roots showing in the soil"]),
+ 'c4-smithy1': F['t4-smithy1'], 'c4-smithy2': ('a smithy', F['t4-smithy2'][1][:2] + [ARMS, ARMO]), 'c4-smithy3': ('a smithy', F['t4-smithy2'][1][2:] + ["three big interlocking brass gears on a workbench", "a stack of leather hides beside a cutting table"])}
+W4 = "Each is a small colour woodcut: bold carved dark brown lines, shadows cut as a few short strokes, and three or four flat matte inks printed under the lines, a different leading colour for each picture."
+for k, (w, L) in C.items(): open(f'prompts/{k}.txt', 'w').write(four(w, L).replace(WAY['a'], W4).replace('soft hand-torn paper edges', 'straight edges'))

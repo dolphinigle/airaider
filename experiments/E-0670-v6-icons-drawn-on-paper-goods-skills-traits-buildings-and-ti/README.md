@@ -35,4 +35,10 @@ The designer on round 1: a building's icon is **one object** (point 2553); icons
 - **On the papers:** the cut-out icons on E-0669's empty sheets and woodcuts at real screen size, by code, A, B and C switched in place; the buildings as one object.
 - **Tiles in the menu:** `menu.cjs` runs a copy of E-0642's clickable menu (`raw/bm`, its `build-img.py` with the paths changed) and swaps only the tile pictures: Farm week 25 (12 tiles at 128 px), Smithy week 80 (41 at 69 px), painted and on paper. Haiku on both: the painted ones are told apart faster by their colours and fit the painted room; the paper ones blur into one brown at 69 px.
 
-**Waiting:** A, B, C or a mix; the tiles painted or on paper.
+**The designer on round 2:** the colour woodcut is the main icon style (point 2559); the full icon list not yet; first the tiles, inside the accepted production building concept art, not the mock.
+
+**Round 3 (tiles, $0.27, five 1024 px sheets of four, `jobs-c4.txt`, "its own leading colour for each picture"):** `concept.py` sets the tile pictures into `building-1-farm.jpg` and `building-3-smithy.jpg` by code, two ways (watercolour, colour woodcut) beside the painted original; rims, badges, bars and labels are the original's pixels, the goods and states come from the mock's order. Haiku found no paste fault. A 1024 px sheet costs $0.054, a 2048 px one $0.108.
+
+Drawn before the designer said to wait, not shown yet ($0.27): `w-bld`, `w-bld-s` (the four building icons as woodcuts, at 2048 and 1024), `w-mix` (shackles, arm, iron, steel).
+
+**Waiting:** the tiles as woodcut, watercolour or painted.
