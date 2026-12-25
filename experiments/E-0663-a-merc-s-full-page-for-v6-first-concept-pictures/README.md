@@ -95,6 +95,12 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **The icon:** point 2435's.
 - `mock/strokes.py` builds each kind on its own and keeps it (6 seconds; `strokes.py smoke` builds one again).
 
+**Round 11 (points 2439, 2440): torn, burnt paper for the thrall, drawn symbols by the level, one even paper,** version `1798200405-745c`.
+- **The thrall** (`compose8.py`, `jobs8.txt`, `prompts/tp-*.txt`; `torn` in `mock/strokes.py`): white torn sheets with scorched edges, drawn on real transparency and kept in colour. The page multiplies a unit's colour into the white, so the burns stay brown: the portrait itself and three sheets below it, one a colour, with a small shadow each. Tears that reach far (2, 3, 5) had to be squeezed and looked jagged; the six in use (1, 4, 6 to 9) stay near one line. Smoke and the four other paints of round 10 are gone.
+- **The symbols** (`prompts/sy-*.txt`, `mock/symbols.py`): five sets of three, switch 1 to 5 on the three tabs: 1 shields (`sy-4`), 2 wax seals (`sy-3`), 3 cast medals (`sy-1`), 4 plain objects (`sy-2`), 5 hands (`sy-5`). Haiku, also at 44 px: shields 8 and the easiest to tell apart, seals and medals 7, objects and hands 6.
+- **The paper:** no lighter patch behind the columns. Worst contrast where words stand: 5.3 to 1.
+- 14 pictures, $0.78 ($4.78 in all).
+
 ## Next
 
-The designer's pick of the thrall's paint (then six drawings of it, as the other two kinds have); then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
+The designer's pick of the symbols and their look at the torn paper; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).

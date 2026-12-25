@@ -21,18 +21,22 @@ def kind(k):
         V[f'{k}-p{i}'] = uri(j[:, :860] * ramp(860, (846, 1), (859, 0)), .8); q = J[(i + 2) % 6][::-1]; q = np.hstack([np.ones((H, 38)), q])[:, :1000]; V[f'{k}-e{i}'] = uri(q * ramp(1000, (600, 0), (640, 1), (862, .95), (900, .6), (935, 0)), .8)
     for i in range(1, 5): V[f'{k}-a{i - 1}'] = uri(ink(f'sp-{k}-a{i}', W, H), .6)
     return V
-OPT = ('bleed', 'runs', 'smoke', 'scratch', 'burn') # round 10: the thrall's five patterns to choose from, four edges and one sheet of marks each; paint that runs down is never turned over
-def option(k):
-    V = {}; D = [edge(f'th-{k}-e{i}') for i in (1, 2)]; u = (lambda a: a) if k == 'runs' else (lambda a: a[::-1]); J = [join(D[0], D[1]), join(D[1], D[0]), join(u(D[0]), D[0]), join(u(D[1]), D[1])]
-    for i, j in enumerate(J):
-        q = np.hstack([np.ones((H, 38)), u(J[(i + 1) % 4])])[:, :1000]; V[f'{k}-p{i}'] = uri(j[:, :860] * ramp(860, (846, 1), (859, 0)), .8); V[f'{k}-e{i}'] = uri(q * ramp(1000, (600, 0), (640, 1), (862, .95), (900, .6), (935, 0)), .8)
-    V[f'{k}-a0'] = uri(ink(f'th-{k}-a1', W, H), .6); return V
+def torn(k): # the thrall's paper: torn and burnt white sheets on nothing, two drawings one above the other; kept in colour, so that the page tints the white and the burns stay brown
+    V = {}; D = []; h = int(1152 * S)
+    for n in (1, 6, 4, 7, 8, 9): # 2, 3 and 5 reach too far: squeezed to fit they looked jagged
+        a = np.asarray(Image.open(f'raw/pics/tp-{n}.png').convert('RGBA')).astype(float); r = np.nonzero(a[:, 300:500, 3].min(1) > 200)[0]; im = Image.fromarray(a[r[0] + 6:r[-1] - 6].astype('u1')).resize((2048, h), Image.LANCZOS); e = ends(np.asarray(im)[..., 3] / 255.); lo, hi = np.percentile(e, [8, 95]); sx = min(S, (TIP - IN) / max(hi - lo, 1)); w = int(2048 * sx); s = np.asarray(im.resize((w, h), Image.LANCZOS)).astype(float) / 255; x0 = int(TIP - hi * sx)
+        c = np.zeros((h, 1000, 4)); c[..., :3] = 1; x = np.arange(1000) - x0; ok = (x >= 0) & (x < w); c[:, ok] = s[:, x[ok]]; c[..., :3] = np.clip(c[..., :3] / .95, 0, 1); f = np.clip((np.arange(1000) - 600) / 40, 0, 1)[None, :, None]; c = c * f + (1 - f); D.append(c); print('tp', n, 'sx', round(sx, 2), 'tips', *(np.percentile(e, [8, 50, 95]) * sx + x0).round().astype(int))
+    for i, (a, b, u, v) in enumerate([(0, 1, 1, 1), (2, 3, 1, -1), (4, 0, -1, 1), (1, 5, 1, 1), (3, 4, -1, 1), (5, 2, 1, -1)]): V[f'torn-p{i}'] = colour(join4(D[a][::u], D[b][::v])[:, :860])
+    V['torn-a0'] = uri(ink('th-burn-a1', W, H), .6); return V
+def colour(a): b = io.BytesIO(); Image.fromarray((np.clip(a, 0, 1) * 255).astype('u1')).save(b, 'WEBP', quality=84, alpha_quality=85, method=3); return 'url(data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode() + ')'
+def join4(a, b):
+    h = a.shape[0]; ea, eb = ends(a[..., 3]), ends(b[..., 3]); best = min(range(H - h + 12, h - 24), key=lambda y: np.abs(ea[y - 12:y + 12] - eb[y + h - H - 12:y + h - H + 12]).mean()); t = np.clip((np.arange(H) - best + 4) / 8, 0, 1)[:, None, None]; A = np.concatenate([a, np.repeat(a[-1:], H - h, 0)]); B = np.concatenate([np.repeat(b[:1], H - h, 0), b]); return A * (1 - t) + B * t
 def part(k): # each kind on its own, kept in raw/strokes, drawn again only when named on the command line or missing
     f = f'raw/strokes/{k}.json'
-    if k in sys.argv[1:] or not os.path.exists(f): json.dump(kind(k) if len(k) == 1 else option(k), open(f, 'w'))
+    if k in sys.argv[1:] or not os.path.exists(f): json.dump(kind(k) if len(k) == 1 else torn(k), open(f, 'w'))
     return json.load(open(f))
 os.makedirs('raw/strokes', exist_ok=True)
-with multiprocessing.Pool(3) as pool: V = {a: b for d in pool.map(part, ('m', 'c') + OPT, 1) for a, b in d.items()}
+with multiprocessing.Pool(3) as pool: V = {a: b for d in pool.map(part, ('m', 'c', 'torn'), 1) for a, b in d.items()}
 b = io.BytesIO(); Image.open('raw/pics/st-paper.png').convert('RGB').resize((W, H), Image.LANCZOS).save(b, 'JPEG', quality=84); V['paper'] = 'url(data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode() + ')'
 i = Image.open('raw/pics/pp-iron.png').convert('RGB'); g = np.asarray(i).astype(float).min(2); al = np.clip((246 - g) / 60, 0, 1)
 for k, box in (('iron', (0, 0, int(i.width * .74), i.height)), ('nail', (int(i.width * .76), 0, i.width, i.height))):

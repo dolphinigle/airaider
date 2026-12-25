@@ -4799,3 +4799,9 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2438. **Upgrades are named in the same pass as the buildings, each a thing inside its room (2026-12-25, the designer; E-0648).** Verbatim: "i think we want to do in this same pass NAMES for the upgrades too"; "yes the upgrades should be things inside that room. ok i want you to conceptualize them."; "i think chains/cages/opium on classroom is fine"; "just make sure its name Obedience classroom and Obedience School"; "for writing these upgradse and building names, do iterate, review with agent etc until final and good then tell me".
     - *Claude's:* goods and effects stay v5's; an upgrade that only unlocks a good (grows flax) needs no name; the source is E-0648 `upgrades.txt`. Two buildings changed what they are, not only their name: the Broker's Hall (a classroom) and the Guild Hall (receives guests).
+
+2439. **The unit pages: the kind's symbol by the level, and drawn; the thrall on torn paper with burn marks (2026-12-25, the designer, on E-0663 round 10).** Verbatim: "put the merc/thrall near the level instead. also that symbol sucks, can you concept art the symbol instead. smoke bad. i suggest torn paper with burn marks".
+    - *Claude's:* five drawn sets of the three symbols to choose from (shields, wax seals, medals, plain objects, hands), the shields shown first; the same symbols on a captive's two big buttons. A captive has no level, so its symbol stands alone.
+
+2440. **One even paper behind the facts (2026-12-25, the designer, on the same page).** Verbatim: "i notice the paper change color a little white closer to the texts? dont do that i htnk".
+    - *Claude's:* the lighter patch behind each column is gone; the marks behind the words are half as strong and the grey, green and red inks a little darker, so that everything still reads.
