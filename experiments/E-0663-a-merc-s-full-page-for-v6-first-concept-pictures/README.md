@@ -66,6 +66,12 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 
 **The pick (point 2420): F, its brush strokes in each unit's own three colours,** and a different UI for thralls and captives. Neither is drawn yet.
 
+**Round 7 (point 2422): F as a working screen,** version `1798195588-131f`, for all forty.
+- **The paint:** four brushworks and one bare paper, drawn once for everybody (`compose4.py`, `jobs4.txt`, `prompts/st-*.txt`; $0.28). `mock/strokes.py` turns black paint into transparency: one cuts the portrait's right edge, the others are tinted by the page.
+- **The colours** (`paint` in `mock/play/merc.html`): the unit table's `palette`. The palest is the great wash, the livelier of the other two the paint past the portrait's tips and the interface's accent (the level's ring, the main skill's box, XP bars, lines), the last the small accents. Pale ones are deepened and all are thinned with the paper's cream; stars, Morale's teal and the red MAX stay the same for everybody.
+- **Readable by measure** (`mock/contrast.cjs`): where the words stand, ink at least 11 to 1, the green, red and grey at least 5.4 to 1, on the worst of the forty. The paper lies a little thicker behind the facts, and the paint thins out there.
+- *Mended on the way:* strokes at full strength behind the first column (2 to 1), a soft straight fade that read as a seam, paint multiplied over paint (muddy).
+
 ## Next
 
 The designer's pick of the ground, then the concept pictures saved with the implementor's notes; then relations and memories, the thrall's and the captive's page, the look side (redraws).

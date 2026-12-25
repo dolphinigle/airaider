@@ -22,7 +22,7 @@ for p in P:
     if not p.get('pid'):
         st = [slug(n) for k, n in p['traits'] if k == 'style']; want = (st + BA[p['main']]) if p['main'] in BA else [slug(p['main'])]; L = [s for s in PT if s.startswith(rg + '--') and 'thrall' not in s and s not in used and os.path.exists(f"{S}pics/{rg}/{s.split('--')[1]}.png")]
         p['pid'] = next((s for w in want for s in L if s.split('--')[1].rsplit('-', 1)[0] == w), None) or L[0]; used.add(p['pid'])
-    i, sk = p['pid'], p['pid'].split('--')[1]; J = json.load(open(f'{FX}cut/{i}.json')); p['f'] = {k: v['box'] for k, v in J['frames'].items()}; p['z'] = J['size']; g = json.load(open(glob.glob('../E-0564*/tables')[0] + f"/{rg}/rows/{sk.rsplit('-', 1)[0]}.json")); r = next(y for y in (g if isinstance(g, list) else g['rows']) if y['id'] == sk); p['cm'] = r['heightCm']; p['body'] = BODY.get(r['body'], r['body'].capitalize())
+    i, sk = p['pid'], p['pid'].split('--')[1]; J = json.load(open(f'{FX}cut/{i}.json')); p['f'] = {k: v['box'] for k, v in J['frames'].items()}; p['z'] = J['size']; g = json.load(open(glob.glob('../E-0564*/tables')[0] + f"/{rg}/rows/{sk.rsplit('-', 1)[0]}.json")); r = next(y for y in (g if isinstance(g, list) else g['rows']) if y['id'] == sk); p['cm'] = r['heightCm']; p['pal'] = [c for _, c in r['palette']]; p['body'] = BODY.get(r['body'], r['body'].capitalize())
     if not os.path.exists(f'{O}{i}.webp'):
         im = Image.open(f'{S}pics/{rg}/{sk}.png').convert('RGB'); x = edge(rg, sk); im.crop((0, 0, x, 1254)).save(f'{O}{i}.jpg', quality=86); im.crop((0, 0, x, 1254)).resize((60, 80), Image.LANCZOS).resize((240, 320), Image.BICUBIC).save(f'{O}{i}-b.jpg', quality=70)
         Image.open(f'{FX}cut/{i}.png').convert('RGBA').save(f'{O}{i}.webp', quality=86, method=4)

@@ -1,0 +1,14 @@
+"""Round 7: F made for real. The shared brush strokes, black on white, which the game cuts out and tints in a unit's three colours, and the bare paper. Writes prompts/st-*.txt and jobs4.txt"""
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+B = 'A flat scan of brushwork for a game artist, seen straight from above, 16:9 landscape: pure black gouache on a pure white sheet, nothing else. The attached picture is a finished game screen; take from it only the character of the brush strokes at the right edge of the portrait, no picture, no words, no icons. '
+E = ' The strokes are made with a very broad flat bristle brush: clearly visible bristle lines, dry broken tips, confident and beautiful, a little uneven. Everything painted is black and grey ink, everything unpainted is pure even white.\n\nBackground: pure white, opaque.'
+P = {
+'edge': B + 'The left part of the sheet, from the left edge to the middle of the sheet, is filled solid black from the very top to the very bottom, without any gap. Its right side ends in about nine broad strokes, one under another, pulled out to the right by different lengths, the longest reaching a little past the middle, the shortest ending well before it, each tip dry and broken; a few single drops of paint lie just past the tips. The whole right half is empty white.' + E,
+'one': B + 'One great sweeping mark made of four or five overlapping broad strokes: it starts dense and wide at the left, a little left of the middle of the sheet, over the whole height of the sheet, and sweeps to the right and upward toward the top right corner, thinning into dry transparent bristle marks. The right middle and the lower right stay empty white.' + E,
+'two': B + 'One long low mark made of three overlapping broad strokes: it starts dense at the left, a little left of the middle of the sheet, in the lower third, and runs to the right along the bottom of the sheet to the bottom right corner, thinning into dry transparent bristle marks. The upper two thirds of the sheet stay empty white.' + E,
+'three': B + 'A few loose accents: two short broad dabs one above the other near the middle of the sheet, a slim quick stroke near the top right corner, a short stroke near the right edge low down, and a light spray of small drops around them. Most of the sheet stays empty white.' + E,
+'paper': 'A flat scan of one empty sheet of heavy cream watercolour paper that fills the whole picture edge to edge, seen straight from above, evenly lit, 16:9 landscape: warm light cream, a soft fine tooth, a few faint fibres, very slightly darker toward the edges. The attached picture is a finished game screen; take from it only the colour and grain of its paper. No paint, no picture, no words, no lines, no border.\n\nBackground: opaque, the paper to every edge.',
+}
+for k, p in P.items(): open(f'prompts/st-{k}.txt', 'w').write(p)
+open('jobs4.txt', 'w').write(''.join(f'st-{k} raw/pics/m3-b.png\n' for k in P))
