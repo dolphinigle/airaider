@@ -172,6 +172,12 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - The straight part of the painted frame's right side, stretched to the screen's height (`cs-*` in `mock/deco.py`; `SIDE`, `BAND` in `merc.html`): ink line, band of about 30 px, cream margin; a gold leaf line from five stars; a half star striped. The picture is back at its full size, the row of faces at its full width.
 - Checked: all 56 fit, no text touches the strip, contrast as in round 22. Haiku: a tidy seam, five colours apart, grey the weakest beside the cream.
 
+**Round 24 (point 2480): six strip designs in the rarity's colour, by kind, and a small fade,** version `1798207048-1bd3`.
+- **Six sheets** (`compose17.py`, $0.34, a screenshot of the page as reference), each merc, thrall and captive in green and in amber: A tooled book leather, B silk ribbon, C manuscript border, D woodblock print, E marbled paper, F the artist's own idea. Laurel for a merc, chain for a thrall, rope and bars for a captive.
+- **In the real screens:** `mock/strips.py` cuts each strip out, finds its repeat and melts the seam; 56 px wide; grey, blue and purple are the green one with its colour turned, for the mock only.
+- **The fade:** the paper runs into the picture over about 60 px, plain (`fade`) or with a wash of the rarity's colour (`wash`). A choice of all eight on every live screen (`SEP`), side by side on "Eight ways to join them".
+- **Haiku:** A and B quietest, E muddy, F the busiest; the three kinds are told apart by ornament only, thrall and captive close in A and B; the fades soft without a hard line, the blue wash looks dirty.
+
 ## Next
 
-The designer's word on the separator; what stands for elves, orcs and humans; the rest of the drawings as concept or as notes for the v6 implementor; the three pages saved as concept pictures (FT-124); then relations and memories, the look side (redraws).
+The designer's pick of the join; the picked strip drawn for the other rarities, thrall and captive further apart; what stands for elves, orcs and humans; the rest of the drawings as concept or as notes for the v6 implementor; the three pages saved as concept pictures (FT-124); then relations and memories, the look side (redraws).
