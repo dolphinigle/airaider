@@ -53,7 +53,7 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **The bulk, running:** `./run.sh` (log `raw/quests/run.log`; can be started again at any time): write, near-copies out (`checks.py code fix`), a cold reader on **every** text (`checks.py read 0`), what fails is written again; twice round. What was put out: `raw/quests/dropped.jsonl`.
 
-**The wagon picture:** `airaider-events/redraw/n0148-1.png` (3 tries, $0.13); it goes into `pics/` when the designer accepts it.
+**The wagon picture:** accepted and saved into the event set as `n0148-1.png` (point 2606; 3 tries, $0.13).
 
 ## Verdict
 
