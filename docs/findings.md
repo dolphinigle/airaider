@@ -380,6 +380,7 @@ Rules:
 - **An edit that needs more room moves everything round it.** Read the whole drawing again against its facts (one route icon changed on a quest board); an edit in a corner with room can be merged back. A block-by-block difference map tells which (E-0661)
 - **A short free brief makes the better AI painting.** "Paint a beautiful painting of this fort, keep only the rough places of the rooms", with the in-game picture and one named art style, was accepted; long briefs about cross-sections and realism gave cut-up castles or game sprites; without a style it came out generic (Haiku) (E-0662)
 - **What joins two pictures must be made like one of them.** Between a painted portrait and printed paper, brush strokes, burns, lashes, painted metal and rope and the rarity card's own frame were all rejected; a strip printed from a woodblock, in the hand of the paper's drawing, was accepted at first sight, drawn by the image model with a screenshot of the page beside its brief ([E-0663](../experiments/E-0663-a-merc-s-full-page-for-v6-first-concept-pictures/README.md)).
+- **To move an accepted picture to another room, keep its prompt and change only the place, view and hour.** 71 of 73 came out right the first time, at $0.043 each. Check with two separate Haiku questions: limbs (found a third arm), and place and people against the prompt (found a missing guard); neither finds the other's faults (E-0666)
 
 ## Doesn't work
 
