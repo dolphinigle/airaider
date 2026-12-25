@@ -4734,3 +4734,7 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2413. **A building's name is descriptive at every tier (2026-12-25, the designer, on the names of point 2411; E-0648).** Verbatim: "pls indicate which ones are new, changed, etc"; "at first glance some are terrible, like \"Lion gate\""; "it should be descriptive not that. idk what lion gate means". So the name alone says what the room is and what is special at that tier: Golden Gate, not Lion Gate.
     - *Claude's:* no mascots, metaphors or proper names; about half of the 318 names rewritten by this rule (Silver Tankard is Grand Tavern, Hall of Dread is Grand Torture Chamber). The page marks each name as same, changed (with the old name), moved or new against v5. Waits for the designer.
+
+2414. **Power is deprecated: v6 has none (2026-12-25, the designer, on E-0663 round 4).** Verbatim: "remove power. power is deprecated, rmeov eit from v6 entirely (add note)". Off the merc's page; the note for v6, with every place v5 uses it, is FT-123; vision.md follows. v5 keeps it.
+
+2415. **The merc's page: the interface is accepted, the dark part gets a real ground (2026-12-25, the designer, on E-0663 round 4).** Verbatim: "otherwise its accepted." / "with one exception" / "when you draw with concept art, pls figure out how to make the dark part nicer. eg give background? or something. the dark part is weird" / "i think the INTERFACE is good  just the presentation can be improved". So layout, facts and sizes are final; the concept pictures of round 5 change only what lies behind the facts.

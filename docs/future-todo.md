@@ -1017,15 +1017,24 @@ The designer (D-1103 point 2394, 2026-12-25): "add a v6 todo: there is an option
 - **The brief is the designer's (points 2400, 2403):** attach the in-game cross-section and ask for a beautiful painting of it with very much creative liberty, only the ROUGH places of the rooms kept, in ONE style: a romantic oil. The exact text: `prompts/c1.txt` in E-0662. GPT Image 2.6 Sunburst High, 2048 x 1072, about $0.051 a picture.
 - A sample and the screen: [E-0662](../experiments/E-0662-prestige-screens-for-v6-the-menu-a-small-step-and-a-major-ti/README.md).
 
-<<<<<<< HEAD
 ## FT-121 — Final phase: draw the enemies that are left (D-1103 point 2402)
 
 - All texts of the 3,360 v6 enemies are written; 803 splashes and 101 sprite sheets are drawn. Left: 2,557 splashes and 3,259 sheets, or as a smaller first step 467 sheets, one for each faction and archetype (about $31 on the API).
 - Everything is one command away: [E-0654 HOWTO.md](../experiments/E-0654-the-enemy-concept-table-35-factions-96-enemies-each-one-writ/HOWTO.md).
-=======
+
 ## FT-122 — v6: build the Prestige screens
 
 **Status:** open, v6 · **Reported:** 2026-12-25 (D-1103 points 2391, 2393, 2394, 2403)
 
 The designer (2026-12-25), verbatim: "ok pick romantic oil. then ettle ave and record, thee concept arts work." The menu with a painting of the player's own fort for every tier, the small step's popup, the new tier in the gallery. **Start at [concept-art.md, "The Prestige screens"](design/concept-art.md#the-prestige-screens-notes-for-the-v6-implementor-ft-122).** The game must keep a picture of the fort at each tier reached. The AI's painting is FT-120.
->>>>>>> 1ccd90af0 (docs: the Prestige screens accepted and saved as concept art, FT-122; the AI painting a romantic oil (D-1103 point 2403))
+
+## FT-123 — v6: no Power number anywhere
+
+**Status:** open, v6 · **Reported:** 2026-12-25 (D-1103 point 2414)
+
+The designer (2026-12-25), verbatim: "remove power. power is deprecated, rmeov eit from v6 entirely (add note)".
+
+- **v6 has no Power:** not on a screen, not as a sort, not in the AI's texts, not in the rules. A merc is read by level, stars, skills, attributes, HP and the attack's own numbers (its hit, its damage a second).
+- **Where v5 uses it, so that it is not carried over:** the merc card's emblem, the roster's cards, table and sort, the tray's figure and sort, the board's squad chips, the quest briefing, the level-up lines (`week/views.ts`), the text screens, and inside the engine the order in which mercs are proposed for a squad (`quest/board.ts`, `quest/index.ts`) and `squadPower` (`fight/index.ts`).
+- *Claude's:* where an order of fighters is needed, v6 sorts by the level of the skill they fight with; how a squad stands against a quest is the quest's own estimate, as now. An accepted picture or an older page that still shows Power is out of date on that point only.
+- v5 keeps it; nothing changes there.

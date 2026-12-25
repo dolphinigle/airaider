@@ -212,7 +212,7 @@ A portrait-sized socket. Empty is a dashed `--edge` outline with `+`. Filled hol
 | thing | key number (shown big) | on hover or in the drawer |
 |---|---|---|
 | Building | output this week in its own unit: `🪵 +17.8`, `◆ +4.9`, `🍲 3.3` (served) | last week, workers, efficiency, base and effectiveness (D-0492) |
-| Merc | ⚔ Power | dodge, damage taken, crit, abilities, skills |
+| Merc | ⚔ Power (v5 only; none in v6, FT-123) | dodge, damage taken, crit, abilities, skills |
 | Captive | 💰 price | skills, lesson |
 | Quest | win % Ring (then 🪙 gold) | per-fight odds, injury and death shares, the test-fight sample |
 | Good | stock (▼ only when falling; weeks only when low) | the Stock screen's Goods card, in the open: each line made (green) and used (red) with who and how, what went without, the net a week and how long it lasts (D-0740) |
