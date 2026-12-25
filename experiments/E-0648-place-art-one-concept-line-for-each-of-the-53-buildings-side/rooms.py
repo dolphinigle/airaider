@@ -72,7 +72,7 @@ def prompt(r):   # (whose words, text)
       ('ai', r['art'] + ('\n\n' + BARS.format(r['front'][0].lower() + r['front'][1:]) if r['b'] == 'Prison' else '')), ('fixed', 'Make it richly detailed and full of things that belong there; the things named are only a few of them.'),
       ('fixed', f'The attached picture only shows how big our people are, and roughly where {n} of them will stand later. '), ('ai', '' if r['special'] == '-' else r['special'] + (f" {r['front']} belongs to the room: paint it, between us and them." if 'front' in r else '') + ' '),
       ('fixed', f'Build the place to their size; furniture and things may stand right behind and beside them. Leave the {n} out, with everything they hold or work at. ' + (r['guests'] or 'Nobody is in the picture.')),
-      ('fixed', '\n'.join(ST[k] for k in ('rendering', 'setting', 'lighting', 'constraints'))), ('fixed', 'Bright, vibrant and clearly lit. ' + BACK[r['back']].replace('place. The field', 'place, behind the glass too. The field' if 'glass' in r['art'] else 'place. The field'))]
+      ('fixed', '\n'.join(ST[k] for k in ('rendering', 'setting', 'lighting', 'constraints'))), ('fixed', 'Bright, vibrant and clearly lit. ' + (BACK[r['back']] if r['b'] != 'Watchtower' else BACK[r['back']].replace('The floor runs level to the bottom edge', 'The foot of the wall in front is at the bottom edge')).replace('place. The field', 'place, behind the glass too. The field' if 'glass' in r['art'] else 'place. The field'))]
 def text(r): p = prompt(r); return '\n\n'.join([p[0][1], p[1][1], p[2][1], p[3][1] + p[4][1] + p[5][1], p[6][1], p[7][1]]) + '\n'
 def page():   # the Rooms tab: every building, one shown at a time; the shared lines are kept once
     R = load(); info, kind, order = {}, None, []

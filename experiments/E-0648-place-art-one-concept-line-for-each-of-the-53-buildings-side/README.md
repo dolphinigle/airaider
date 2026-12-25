@@ -122,6 +122,14 @@ From `rooms.txt`, one take each, GPT Image 2.6 High: Comfortable Captive Yard an
 
 **Four in the Prison and the Dormitory (points 2224, 2532):** `cast.py` had filled the Prison up to five; it holds four now, the drawn cell has four bunks and lost its visitor, not redrawn. `rooms.txt` says four beds in both, and `rooms.py` checks it. The Dormitory's four upper-floor rows are new.
 
+### Five more rooms from the finished tables (2026-12-25, the designer: "ok demo 4-5")
+
+Castle Cookhouse and Dormitory T1 (above), Stone Guard Post T2 (above, its battlement in front), Shrine T1 and Menagerie T4 (underground). One take each, High, $0.65 with the Guard Post's second call. **Waiting for the designer.**
+
+- **By Haiku:** nobody of ours painted in; magenta flat, under 0.03% left; four sleeping places in the Dormitory; the Menagerie's visitors small and adult; feet on open floor or behind the wall.
+- **A solid front piece lifts in one more call:** the room attached, everything but the battlement magenta (`<id>-front`). It came back in its exact place (scale 1.00, shift 0,1), so `demo.py front()` takes only its shape and the room's own pixels. Good for the counter, bar, table and tub too (*not tried*); thin bars still need their own way.
+- **Faults seen:** the tier 1 Shrine is richer than its row (a big golden carved woman, a tiled floor, weapons), and gilding shows in the Menagerie, though gold belongs to tier 5.
+
 ### NEXT, START HERE: the Rooms and Art prompts tables wait for the designer
 
 **Written in full (2026-12-25, on the designer's "go ahead and write table 2"):** `rooms.txt`, 404 rows, all 53 buildings, tiers 1 to 4, both versions; tables 2 and 3 together, since each art prompt comes from its row. No pictures drawn. Page: tab "Rooms and art prompts", one building at a time.
