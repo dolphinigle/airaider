@@ -1,4 +1,4 @@
-// Opens every tab of raw/page/ at two widths; prints cards/pictures/sideways overflow a tab, then errors. Usage: node check.cjs
+// Opens every tab of raw/page/ at two widths; prints each style's relics/broken pictures/sideways overflow, then cards/pictures/overflow a tab, then errors. Usage: node check.cjs
 const {chromium} = require('/home/irvan/airaider/1/v5/node_modules/playwright'), http = require('http'), fs = require('fs'), path = require('path');
 const R = path.join(__dirname, 'raw/page'), mime = {'.html': 'text/html', '.json': 'application/json', '.webp': 'image/webp'};
 const s = http.createServer((q, r) => {
@@ -10,7 +10,8 @@ const s = http.createServer((q, r) => {
   for (const w of [1240, 390]) {
     const p = await b.newPage({viewport: {width: w, height: 900}}), o = [];
     p.on('pageerror', e => E.push(e.message)); p.on('response', r => r.status() >= 400 && !r.url().includes('favicon') && E.push(r.url()));
-    await p.goto('http://localhost:' + s.address().port); await p.waitForSelector('table'); if (process.argv[2]) await p.screenshot({path: `${process.argv[2]}/fx-${w}.png`, fullPage: true});
+    await p.goto('http://localhost:' + s.address().port); await p.waitForSelector('.paper img'); if (process.argv[2]) await p.screenshot({path: `${process.argv[2]}/fx-${w}.png`, fullPage: true});
+    for (const t of await p.$$('.pick button')) { await t.click(); await p.waitForTimeout(500); o.push('style ' + await p.evaluate(() => [document.querySelectorAll('.paper img').length, [...document.querySelectorAll('#m img')].filter(i => i.src && !i.naturalWidth).length, document.documentElement.scrollWidth - innerWidth].join('/'))); }
     for (const t of await p.$$('nav button')) { await t.click(); o.push(await p.evaluate(() => [document.querySelectorAll('.c').length, document.querySelectorAll('.c img').length, document.documentElement.scrollWidth - innerWidth].join('/'))); }
     console.log(w, o.join('  '));
   }

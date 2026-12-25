@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Relic subtypes</title>
-<meta name="claude:search" content="Relics of a fantasy game. The first tab holds the relic effects settled for v6, the second every effect a relic has today, with sizes, chances and the buildings behind each skill. The other tabs are a draft of 300 relic subtypes: furniture, clothing, metalwork, baubles, literature and artwork, some with a painted picture.">
+<meta name="claude:search" content="Relics of a fantasy game. The first tab shows the same relics in five art styles, each set into the relic page; the next holds the relic effects settled for v6, the one after every effect a relic has today, with sizes, chances and the buildings behind each skill. The other tabs are a draft of 300 relic subtypes: furniture, clothing, metalwork, baubles, literature and artwork, some with a painted picture.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;600&family=Spectral+SC:wght@700&display=swap">
 <style>
@@ -23,6 +23,11 @@ h1{font:700 34px/1.05 "Spectral SC",Georgia,serif;margin:18px 0 6px}
 table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;font-variant-numeric:tabular-nums}
 th,td{text-align:start;vertical-align:top;padding:9px 12px}th{font-weight:600;color:var(--sub)}tbody tr{border-top:1px solid color-mix(in srgb,var(--sub) 30%,transparent)}
 td small{display:block;font-size:14px;color:var(--sub)}
+.full{display:block;position:relative;left:50%;width:min(100vw - 32px,1600px);height:auto;transform:translateX(-50%);padding:0;border-radius:6px;background:var(--card);cursor:zoom-in}.full img{display:block;width:100%;aspect-ratio:16/9;border-radius:6px}
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.note{min-height:3em}
+.paper{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,180px),1fr));gap:14px;padding:18px;border-radius:12px;background:#f1e3c4}.paper img{display:block;width:100%;aspect-ratio:1;object-fit:contain}
+.small{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px;padding:12px 18px;border-radius:12px;background:#f1e3c4}.small img{width:56px;height:56px;object-fit:contain}
+dialog{max-width:100vw;max-height:100vh;padding:0;border:0;overflow:auto;cursor:zoom-out}dialog img{display:block;max-width:none}dialog::backdrop{background:#000b}
 @media(max-width:700px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flow-root;padding:3px 12px 3px 9.5em}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.7em;color:var(--sub)}.stack td:empty{display:none}}
 </style></head>
 <body><nav id="n"></nav><main id="m"></main>
@@ -78,15 +83,28 @@ const ideas=()=>{
   p('Prodigy fighter: someone without a combat skill fights at half strength, so at 5★ their damage is 90% of a real fighter’s.');
   h('Turned down');p('Whole kinds of building, less manpower, working while away, less Defiance, better work or Morale for others in the building, and ten more: Bodyguard, Soldier, Best skill, One need, Boss killer, Brawler, Late bloomer, Quest gold, Loner, Heirloom. Earlier: faster XP, faster healing, lighter injuries, better loot, better at every quest check, friendships, extra fight abilities, and Prestige from relics.');
 };
+// the art styles, each a file made by mockst.py: the relic page with that style's relics, and its twelve relics
+const STYLES=[['wood','1. Colour woodcut','The icons’ style: bold carved lines and two or three flat inks.'],['fine','2. Fine colour woodcut','The same carving with thinner lines and five or six inks.'],['cel','3. Clean cel','The style of the characters, decorations and curios: dark outlines, hard shadows, small highlights.'],['water','4. Ink and watercolour','A brown ink line with soft washes.'],['paint','5. Painted','The look of the test relics so far.']];
+let way='wood';const sty={},load=w=>sty[w]??=fetch(`style-${w}.json`).then(r=>r.json());
+const styles=()=>{
+  m.append(el('h1','','Five art styles for the relics'),el('p','t','The same relics in each, set into the accepted relic page. Switch between them; press the picture for full size.'));
+  const bar=el('div','pick'),note=el('p','t note'),big=el('button','full'),im=el('img'),z=el('dialog'),zi=el('img'),pa=el('div','paper'),sm=el('div','small');
+  big.setAttribute('aria-label','Open the relic page at full size');im.alt='The relic page';zi.alt='The relic page at full size';big.append(im);z.append(zi);big.onclick=()=>{zi.src=im.src;z.showModal()};z.onclick=()=>z.close();
+  const set=async w=>{way=w;for(const b of bar.children)b.setAttribute('aria-pressed',b.dataset.w===w);const [,t,d]=STYLES.find(s=>s[0]===w);note.textContent=d;const s=await load(w);if(way!==w)return;im.src=s.mock;
+    for(const [g,l] of [[pa,s.pics],[sm,s.pics]])g.replaceChildren(...l.map(p=>{const i=el('img');i.src=p;i.alt='';return i}))};
+  for(const [w,t] of STYLES){const b=el('button','',t);b.dataset.w=w;b.onclick=()=>set(w);bar.append(b)}
+  m.append(bar,note,big,el('h2','','Twelve relics in this style'),pa,sm,z);set(way);
+};
 const show=k=>{
   for(const b of n.children)b.setAttribute('aria-pressed',b.dataset.k===k);
   m.replaceChildren();scrollTo(0,0);
+  if(k==='style')return styles();
   if(k==='ideas')return ideas();
   if(k==='fx')return effects();
   if(k==='test'){const g=el('div','g big');for(const p of TEST){const r=data.find(r=>r[4]==='pics/'+p+'.webp');if(r)g.append(card(r))}m.append(g);return}
   let g,last;
   for(const r of data.filter(r=>r[0]===k)){if(r[1]!==last){last=r[1];m.append(el('h2','',last));g=el('div','g');m.append(g)}g.append(card(r))}
 };
-for(const [k,x] of [['ideas','Effects for v6'],['fx','Effects today'],['test','Test pictures'],...TYPES.map(t=>[t,t])]){const b=el('button','',x);b.dataset.k=k;b.onclick=()=>show(k);n.append(b)}
-Promise.all(['subtypes.json','pics.json','effects.json','ideas.json'].map(f=>fetch(f).then(r=>r.json()))).then(([d,p,e,i])=>{data=d;pics=p;fx=e;idea=i;show('ideas')}).catch(()=>m.append(el('p','','The list did not load. Reload the page.')));
+for(const [k,x] of [['style','Art styles'],['ideas','Effects for v6'],['fx','Effects today'],['test','Test pictures'],...TYPES.map(t=>[t,t])]){const b=el('button','',x);b.dataset.k=k;b.onclick=()=>show(k);n.append(b)}
+Promise.all(['subtypes.json','pics.json','effects.json','ideas.json'].map(f=>fetch(f).then(r=>r.json()))).then(([d,p,e,i])=>{data=d;pics=p;fx=e;idea=i;show('style')}).catch(()=>m.append(el('p','','The list did not load. Reload the page.')));
 }</script></body></html>
