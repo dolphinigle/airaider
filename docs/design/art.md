@@ -24,13 +24,21 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 
 ## 2. The finishes
 
+### The interface is paper
+
+**The game's interface feels like paper and ink** (pts 2496, 2524, 2547). Reports, lists, cards, notices and a unit's page are light handmade sheets with ink on them. The painted pictures (splashes, rooms, events, the map) keep the three styles below and lie on that paper or fill the screen behind it.
+
+- **What is drawn for the interface looks drawn or printed on paper:** icons and small art by hand in ink and paint (section 8), the drawing behind the facts always a woodcut ([art-on-paper.md](art-on-paper.md)), the strips between a picture and its facts from a carved woodblock. Never glossy badges, metal, glass or flat symbols.
+- **A screen may be otherwise where that suits it better:** the Prestige menu and a new Prestige tier keep their dark, grand look (pt 2497); where the picture is the point (the fort, a building's room, a quest under way) the panels are dark and see-through so the place shows.
+- Which screen is which, and the rules of the sheets: [ui-language.md](ui-language.md), principles 12 and 13. The accepted pictures: [concept-art.md](concept-art.md).
+
 ### Game-wide art style
 
 The game uses **three styles** (pt 1783). Choose by what the picture depicts, even when several kinds share a file.
 
 1. **Illustration** covers unit and enemy splashes, dialogue portraits, event cards, rooms, landscapes, the world map and all other full illustrations. The same face belongs in a conversation, a fight scene and a recruitment card. Portraits use the splash style with a transparent background.
 2. **Sprite** covers the small animated figures and their poses, including enemies and bosses. Use **Shaded Mini G** (pts 1797, 1802, 1923). Placeable hold decorations and quest curios share the sprite settings on transparent cut-outs (pts 233, 1804).
-3. **Icon** covers icons, chibis, tiles, small emblems and decorative marks. Simplify each subject to read at its display size. [Section 10](#10-v6-art-review) separates the existing icon rules from the proposed v6 comparisons.
+3. **Icon** covers icons, chibis, tiles, small emblems and decorative marks. In v6 they look drawn on paper by hand (pt 2524, [section 8](#8-icons-and-small-art)). Simplify each subject to read at its display size.
 
 **Illustrations use Clean Cel B** ([comparison](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47), pts 1793, 1801, 1827, E-0585, E-0599). Use sharp controlled linework, hard-edged cel shadows, glossy highlights, expressive eyes and simple shapes in hair and fur. Keep the full painted setting, material detail and the light of the place, hour and weather.
 
@@ -80,7 +88,7 @@ For nonhumanoid enemies, replace only the proportions with “Super-deformed ani
 
 Keep the magenta sheet and let the game add the effects (D-1245).
 
-**Icon** (icons and chibis, D-0550, D-0551, pt 1783): one bold object filling about 70% of its square, a thick dark outline, chunky shapes, at most three objects, no small details, no text; drawn on a transparent background, the UI adds any backing colour.
+**Icon** (v5's icons and chibis, D-0550, D-0551, pt 1783; v6's are drawn on paper, [section 8](#8-icons-and-small-art)): one bold object filling about 70% of its square, a thick dark outline, chunky shapes, at most three objects, no small details, no text; drawn on a transparent background, the UI adds any backing colour.
 
 ## 3. Rules for every picture
 
@@ -209,6 +217,7 @@ For a style experiment, save the starting prompt, settings, permitted inputs and
 
 ## 8. Icons and small art
 
+- **v6: every icon looks drawn on paper** (pt 2524): a small object drawn and coloured by hand in ink and paint, as if on the sheet itself. The model is the end of the week's: ![icons on paper](../img/concept-art/paper/icons-on-paper.jpg) The prompt, the building icons and the production tiles are being settled in [E-0670](../../experiments/E-0670-v6-icons-drawn-on-paper-goods-skills-traits-buildings-and-ti/README.md) (FT-129). The rules below are v5's; their subjects and formats still help.
 - Icons, tiles and minor art come nine to a call as a 3x3 sheet, each panel its own spec (D-0550; trait icons D-1102); never for a picture that needs full resolution.
 - Goods, skill, trait, attribute, relic and background icons: transparent, the icon finish (D-0551, D-0560, D-0589).
 - One picture per good everywhere; a production tile per recipe when a good has several (pts 632, 968).
@@ -224,11 +233,11 @@ Art serves the screen: no rotated text, contrast per surface, unit faces big, re
 
 **Current rules.** The three styles in [section 2](#2-the-finishes) apply across the game (pts 1783, 1787, 1789, 1791, 1793–1794). Clean Cel B replaces C everywhere, including events. Keep “richly detailed” and the full setting. Dialogue portraits have native transparency. Shaded Mini G applies to friendly and enemy sprites alike (pts 1797, 1802, 1923). Icons and chibis share the third style and keep [the existing rules](#8-icons-and-small-art) while their v6 examples are reviewed. Existing art stays until a redraw is requested.
 
-**Open reviews** for the [Art Page](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47). The E-0585 illustration and E-0586/E-0587 sprite wording are approved (pts 1801–1802). The [portrait turn](../../experiments/E-0589-current-unit-portraits-compared-with-a-fifteen-degree-turn/README.md) is approved (pt 1806). **Clean Cel for the game’s illustrations** is confirmed (pt 1827, A in [E-0599](../../experiments/E-0599-fort-scenery-styles-at-two-zoom-levels-with-shaded-mini-merc/README.md)). Every accepted concept picture is listed in [concept-art.md](concept-art.md), its file in `docs/img/concept-art/`. The Hold's accepted concept is the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page: the finished base for three companies at T1 to T4 on its Final tabs (E-0605, pt 1864), built on the screen and room layers (E-0602, E-0603, pts 1832, 1848); rules in [scene-art.md](scene-art.md#for-the-rooms-when-they-are-redone). See [scene art](scene-art.md#for-the-rooms-when-they-are-redone) for the fort, the facade and the room layers. The [Sky Isles Page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) is the accepted concept reference for quest staging and effects (E-0601, pt 1829). The shared icon style including building chibis remains open (pt 1799, E-0582). Use the [shared comparison method](#comparing-styles) and [generation rules](#7-how-art-is-made-and-checked). Existing art is a starting point for the open v6 reviews below.
+**Open reviews** for the [Art Page](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47). The E-0585 illustration and E-0586/E-0587 sprite wording are approved (pts 1801–1802). The [portrait turn](../../experiments/E-0589-current-unit-portraits-compared-with-a-fifteen-degree-turn/README.md) is approved (pt 1806). **Clean Cel for the game’s illustrations** is confirmed (pt 1827, A in [E-0599](../../experiments/E-0599-fort-scenery-styles-at-two-zoom-levels-with-shaded-mini-merc/README.md)). Every accepted concept picture is listed in [concept-art.md](concept-art.md), its file in `docs/img/concept-art/`. The Hold's accepted concept is the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page: the finished base for three companies at T1 to T4 on its Final tabs (E-0605, pt 1864), built on the screen and room layers (E-0602, E-0603, pts 1832, 1848); rules in [scene-art.md](scene-art.md#for-the-rooms-when-they-are-redone). See [scene art](scene-art.md#for-the-rooms-when-they-are-redone) for the fort, the facade and the room layers. The [Sky Isles Page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) is the accepted concept reference for quest staging and effects (E-0601, pt 1829). The icon style is drawn on paper (pt 2524); its first sheets, the building icons and the tiles are in E-0670. Use the [shared comparison method](#comparing-styles) and [generation rules](#7-how-art-is-made-and-checked). Existing art is a starting point for the open v6 reviews below.
 
 | Review | What to show | What to judge |
 |---|---|---|
-| [Icons, chibis and production tiles](#8-icons-and-small-art) | Compare the existing art with alternatives at actual button size. Try one signature object versus a miniature building across tiers, then a station versus its product for a recipe. Include goods, skills, traits, attributes, backgrounds and relics. | Choose the shared outline, shading and detail level. Can players tell adjacent tiers, similar recipes and different goods apart without labels? |
+| [Icons, chibis and production tiles](#8-icons-and-small-art) | Compare the existing art with alternatives at actual button size. Try one signature object versus a miniature building across tiers, then a station versus its product for a recipe. Include goods, skills, traits, attributes, backgrounds and relics. | Drawn on paper is settled (pt 2524): choose how the ink and paint are laid, and what a building's icon shows. Can players tell adjacent tiers, similar recipes and different goods apart without labels? |
 | [Hold and quest rooms](scene-art.md#for-the-rooms-when-they-are-redone) | Put the same Shaded Mini figures in a workshop, the Farm and a battle location. Compare daylight and night. | Can the player follow the action and tell buildings and tiers apart? Decide how much lighting to paint into the room and how much the game adds by hour. |
 | [Decorations and quest curios](scene-art.md#quest-curios) | Show a placed decoration on a walkway and an interactive curio in a quest room, each beside a merc. Use the same settings for both (pt 1804). | Can players recognize each object at play size and tell when the curio has been used? |
 | Hold architecture and landscape | Check the entrance, stairs, walkways, empty room slots and seasonal panorama together in the hold view. These use the room illustration style. | Can players follow paths and read the rooms against the landscape in different weather? Check panorama seams (FT-082, FT-106). |

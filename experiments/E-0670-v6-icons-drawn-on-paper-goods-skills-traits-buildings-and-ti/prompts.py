@@ -1,0 +1,38 @@
+"""Writes prompts/ID.txt for the first icon sheets: python3 prompts.py"""
+WAY = dict(
+ a="Each is drawn by hand on paper: a dark brown ink line of medium weight, a little uneven, then coloured with soft watercolour in two or three tones that stay inside the line. Muted, earthy colours with one clear accent. A small spot of bare light on metal and glass.",
+ b="Each is a small colour woodcut: bold carved dark brown lines, shadows cut as a few short strokes, and two or three flat matte inks printed under the lines.",
+ c="Each is painted by hand on paper: a firm dark brown ink outline, thickest around the shape, filled with opaque matte paint in clear strong colours, one light side and one shadow side with a crisp edge between them.")
+ICONS = [["a thick gold coin with a crown stamped on it", "a violet cut gem", "a round golden face with a warm smile", "an open black iron shackle on a short chain"],
+ ["a smith's hammer lying on an anvil", "a frying pan with a fried egg", "two crossed swords", "a round glass flask of bubbling green liquid"],
+ ["a round loaf of bread with a scored crust", "three planks tied in a bundle with rope", "a small corked bottle of red potion", "a pair of brown leather boots"],
+ ["a lion's head, seen from the front", "a bare muscular arm, flexed", "an hourglass with sand running", "a wide flat paintbrush, its tip wet with green paint"]]
+ORD = ["Top row", "Second row", "Third row", "Bottom row"]
+END = "No lettering, no frames, no badges, no cast shadows on the ground. Everything around the objects is fully transparent."
+def grid(rows): return '\n'.join(f"{o}, from the left: {'; '.join(r)}." for o, r in zip(ORD[:len(rows) - 1] + ['Bottom row'], rows))
+P = {f'ic-{k}': f"""Sixteen icons for a fantasy game whose whole interface looks like paper and ink. 1:1 square sheet, four rows of four, evenly spaced, every icon the same size with wide clear gaps between them.
+
+{w} All sixteen look made by the same hand.
+
+{grid(ICONS)}
+
+Each icon is one bold object with a simple shape, easy to know at the size of a fingernail. {END}""" for k, w in WAY.items()}
+P['bld'] = f"""Twelve small building icons for a fantasy game whose whole interface looks like paper and ink. 4:3 landscape sheet, three rows of four, evenly spaced, every icon the same size with wide clear gaps between them.
+
+{WAY['a']} All twelve look made by the same hand.
+
+{grid([["a farm: a small thatched barn beside a patch of cabbages", "a smithy: a small stone house with a glowing forge under its porch", "a tavern: a small timbered house with a big mug on its sign", "a prison: a small squat stone tower with a barred window"],
+ ["the inside of a farm as a tiny room with its front wall taken away: rows of cabbages in soil, a hoe against the wall", "the inside of a smithy as such a tiny room: a glowing forge and an anvil", "the inside of a tavern as such a tiny room: a bar with a barrel and mugs", "the inside of a prison as such a tiny room: a cell with an iron barred door and a bench"],
+ ["a farm as one object: a wheat sheaf with a sickle", "a smithy as one object: an anvil with a glowing horseshoe on it", "a tavern as one object: a foaming wooden mug", "a prison as one object: a heavy iron padlock"]])}
+
+Each icon has a simple bold shape, easy to know at the size of a thumbnail. {END}"""
+P['tile'] = f"""Nine little work places for a fantasy game whose whole interface looks like paper and ink. 1:1 square sheet, three rows of three. Each is a square picture with soft hand-torn paper edges, filled to its edges, all the same size with even gaps between them.
+
+{WAY['a']} All nine look made by the same hand and are seen from the same high angle, looking down.
+
+{grid([["a farm field of carrots in dug rows", "a farm field of ripe wheat", "a farm field of flax with blue flowers"],
+ ["a smithy corner with an anvil, a hammer and iron bars", "a smithy corner with a grindstone and swords waiting to be sharpened", "a smithy corner with a half-finished breastplate on a workbench"],
+ ["a kitchen corner with a brick oven and loaves on a paddle", "a kitchen corner with a soup cauldron over a fire", "a kitchen corner with wheels of cheese and a press"]])}
+
+Each has one or two large things, easy to tell apart at the size of a postage stamp. No people, no lettering. Everything outside the nine pictures is fully transparent."""
+for k, t in P.items(): open(f'prompts/{k}.txt', 'w').write(t)
