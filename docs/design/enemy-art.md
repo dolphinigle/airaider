@@ -132,7 +132,7 @@ Commit the records and code, never `raw/`.
 | Template | `experiments/E-0431-*/templates/t-foe-v76c.png`, sent at half size (640 × 504) with transparent cells. E-0211's stand-ins are at one scale, with a standing hair top at 75% of the cell (point 860), feet on the cell bottom, and no head or height line. The corpse stand-in is curled on its side (point 884). There is no burst (D-1222). | `python3 make-foe-template.py v76c` |
 | Style input | `experiments/E-0393-*/style-ref.png`, the second input image | E-0403 |
 | Prompt | E-0403's sheet prompt (E-0401 `sheetPrompt`, E-0403 `specOf` and `promptOf`) with the v76 lines swapped in, built by E-0431 `sheet.mjs` with `ROUND=3`. See section 3. | `ROUND=3 node sheet.mjs render <slug>` |
-| Model | gpt-image-2.5-sunburst, `images/edits`, 1280x1008, **medium** (D-1203), transparent background, PNG. No re-rolls (point 170). | |
+| Model (as drawn 2026-12; a new paid offline run: 2.6 Sunburst High, [art.md](art.md) section 7) | gpt-image-2.5-sunburst, `images/edits`, 1280x1008, **medium** (D-1203), transparent background, PNG. No re-rolls (point 170). | |
 | Cost | $0.0295-0.0307 a sheet direct (E-0431). Batch is half that, so 208 sheets come to about $3.15, plus the Haiku reads. | E-0431 `cost.json` |
 
 ## 3. The prompt rules the run must keep

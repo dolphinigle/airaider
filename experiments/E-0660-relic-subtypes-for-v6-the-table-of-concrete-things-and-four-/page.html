@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Relic subtypes</title>
+<meta name="claude:search" content="A list of 300 relic subtypes for a fantasy game in six tabs: furniture, clothing, metalwork, baubles, literature and artwork. Some have a painted picture. The first tab shows eight test pictures at full size.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;600&family=Spectral+SC:wght@700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#efe2c2,#1d140d);--ink:light-dark(#2b1a0c,#f1e4c8);--sub:light-dark(#5e4527,#cdb78f);--card:light-dark(#f8efd8,#2c2016);--on:light-dark(#7a1f1a,#a8342a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.4 Spectral,Georgia,serif;overflow-x:clip}
+main{max-width:1240px;margin:auto;padding:0 16px 60px}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;gap:6px;overflow-x:auto;padding:12px max(16px,calc(50vw - 604px))}
+button{flex:none;min-height:44px;padding:0 16px;font:700 18px "Spectral SC",Georgia,serif;color:var(--ink);background:var(--card);border:0;border-radius:22px;cursor:pointer}
+button[aria-pressed=true]{background:var(--on);color:#fff}button:focus-visible{outline:3px solid var(--on);outline-offset:2px}
+h2{font:700 24px/1.1 "Spectral SC",Georgia,serif;margin:26px 0 10px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:10px}
+.g.big{grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));margin-top:8px}
+.c{background:var(--card);border-radius:12px;padding:10px 12px 12px}
+.c img{display:block;width:100%;aspect-ratio:1;object-fit:contain;margin-bottom:6px}
+.c b{display:block;font-size:18px;line-height:1.15}.c p{margin:4px 0 0;font-size:14.5px;color:var(--sub)}
+</style></head>
+<body><nav id="n"></nav><main id="m"></main>
+<script>{
+const TYPES=['Furniture','Clothing','Metalwork','Baubles','Literature','Artwork'];
+const TEST=['katana','grandfather-clock','harp','pearl-necklace','hourglass','tricorn-hat','music-box','orc-war-mask'];
+let data=[],pics={};
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+const m=document.getElementById('m'),n=document.getElementById('n');
+// a row: [type, kind, name, look, picture or '']
+const card=r=>{const c=el('div','c');if(r[4]){const i=el('img');i.src=pics[r[4]];i.alt=r[2];i.loading='lazy';c.append(i)}c.append(el('b','',r[2]),el('p','',r[3]));return c};
+const show=k=>{
+  for(const b of n.children)b.setAttribute('aria-pressed',b.dataset.k===k);
+  m.replaceChildren();scrollTo(0,0);
+  if(k==='test'){const g=el('div','g big');for(const p of TEST){const r=data.find(r=>r[4]==='pics/'+p+'.webp');if(r)g.append(card(r))}m.append(g);return}
+  let g,last;
+  for(const r of data.filter(r=>r[0]===k)){if(r[1]!==last){last=r[1];m.append(el('h2','',last));g=el('div','g');m.append(g)}g.append(card(r))}
+};
+for(const [k,x] of [['test','Test pictures'],...TYPES.map(t=>[t,t])]){const b=el('button','',x);b.dataset.k=k;b.onclick=()=>show(k);n.append(b)}
+Promise.all(['subtypes.json','pics.json'].map(f=>fetch(f).then(r=>r.json()))).then(([d,p])=>{data=d;pics=p;show('test')}).catch(()=>m.append(el('p','','The list did not load. Reload the page.')));
+}</script></body></html>
