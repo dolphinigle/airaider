@@ -320,6 +320,31 @@ Prompts and cutters, all in E-0650: standing `compose17.py`, `compose19.py`, `co
 
 **Relics (pts 2286, 2295).** No leans, only a star. Two versions: **wrapped** (tied up in cloth, an odd shape pressing through: sackcloth and string, canvas and straps, velvet and silver cord, gold brocade; the cloth flies off) and **veiled** (a cloth over a thing on a short pillar: wood, carved wood, white stone, black marble and gold; the cloth flies off, the pillar stays). Samples `samples/relics-*.webp`, prompts `compose24.py`.
 
+#### To build it in v6 (FT-117)
+
+The art is ready; no reveal code exists yet (2026-12-25). In this order:
+
+1. **The art.** `v6/covers` (the assets repo, linked by `node tools/rec.mjs links`): its README explains every file name, and `set.json` holds the sizes. The people are the v6 sprites and splashes in `v6/merc-looks` and `v6/thrall-looks`. The foyers are `docs/img/concept-art/opening/foyer-T1.jpg` to `T6`, 1672 x 941; they are not in the assets repo yet.
+2. **Which cover.** The rules above: a lean of the ticket (a skill or a race; several leans: one at random; none: `plain`), then standing or sitting for a recruit, caged or tied for a captive, at random. 1 star uses the 2-star picture. A relic: wrapped or veiled, at random.
+3. **The floor and the order.** The mixed ten: E-0650's README, "Handover: the opening mock" (the ten places, sizes and steps; its code is in `mock/`). Its step 5 and its Hire and Dismiss buttons are out of date: nothing is decided on this screen (pts 2312, 2319).
+4. **The motion of each piece,** *Claude's* numbers, approved in the demo of ten covers (pt 2334): E-0656's `demo.tpl.html` (the `d...` keyframes) and `demo.py`. H = the person's height on screen; everything stands on the feet line, centred.
+
+| Piece | Height | Motion |
+|---|---|---|
+| Cover | its px height / `person` in `set.json` x H | shakes 0.42 s + 0.16 s a star, rays rising |
+| Flying cloak, cage cloth | 0.85 H | from the cover's place up and to the left, turning 24 degrees, growing to 1.25, gone in 0.95 s |
+| Thing from the back | 0.45 H | tumbles up and to the right, lands, fades; 1.25 s |
+| Cage pieces, bond pieces, a relic's ties | 1.35 H | a ring that grows from 0.75 to 1.8 and fades; 1.2 s |
+| Seat | `seat` in `set.json` x H | stays behind the person, fades after 1 s, gone at 1.6 s |
+| Person, was standing | H | pops up in 0.5 s |
+| Person, was sitting, caged or tied | H | a jump with squash and stretch, 0.8 s |
+
+   A caged captive is drawn at 0.9 H, so the cage fits its place. Celebrate pose (captives: angry) for 1.75 s, then the calm pose.
+5. **A relic.** Covered: `relics-<star>-wrapped` or `-veiled`. The cloth flies as a cloak does; wrapped: the ties burst; veiled: the pillar stays and the relic stands on it. Never tried in motion with the final pieces: E-0650's `mock/relic.js` cut the cloth and the pillar out of the cover.
+6. **Outline and glow** are drawn by the game (above), never in the pictures.
+
+**Open, for the designer when it is built:** the sound of it (none is made; FT-085 asks that a find's sound never gives its star away early); the 27 kinds beyond the demo's four have not been seen moving.
+
 ### The rarity look (2)
 
 One look for everything with a rarity: units, items, lootboxes (pt 2099; written out in [ui-language.md](ui-language.md) section 2, "Rarity"). `rarity/rarity-card-six-words.jpg` (P5): six unit cards, Common to Mythic, on clean parchment, each with a painted border band in its rarity colour and a wash of the same colour behind the face, gold leaf from Legendary. `rarity/rarity-card-thirteen-tiers.jpg` (H4): all thirteen tiers, the "+" tiers' bands striped in their own colour and the next one's, Mythic++ black ink and gold. Every picture with unit cards is redone with this card (pt 2084): quest squad selection (pt 2102), the fort (pt 2107), the paper's faces (pt 2112).
