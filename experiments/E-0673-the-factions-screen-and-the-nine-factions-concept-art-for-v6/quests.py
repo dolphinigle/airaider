@@ -2,12 +2,13 @@
 python3 quests.py pilot | all [voice ..]  -> raw/quests/<voice>.jsonl (resumes); python3 quests.py check | prompt VOICE"""
 import json, os, re, sys, random, subprocess, tempfile, time, collections
 from concurrent.futures import ThreadPoolExecutor
+from core import CORE
 H = os.path.dirname(os.path.abspath(__file__)); R = H + '/../../'; O = H + '/raw/quests/'
 E553 = R + 'experiments/' + next(d for d in os.listdir(R + 'experiments') if d.startswith('E-0553'))
 F = json.load(open(H + '/raw/factions.json')); FN = {f['id']: f for f in F}; NAME = {f['name']: f['id'] for f in F}
 LOC = json.load(open(R + 'v5/src/engine/data/locations.json'))['locations']
 LOOK = {p['id'][6:]: p['look'] for p in json.load(open(R + 'docs/design/places.json'))['places'] if p['id'].startswith('quest/')}
-FOE = {t['name']: t['look'] for t in json.load(open(R + 'v5/src/engine/data/foes.json'))['types']}; FOE['Unknown'] = 'nobody knows what they are: something nobody has seen before'
+PLACE = {l['dir']: l['name'][0].lower() + l['name'][1:] for l in LOC}; FOE = {t['name']: t['look'] for t in json.load(open(R + 'v5/src/engine/data/foes.json'))['types']}; FOE['Unknown'] = 'nobody knows what they are: something nobody has seen before'
 VOICES = [f['id'] for f in F] + ['none']
 def section(h):
     t = open(R + 'docs/design/prompts.md').read(); a = t.index('### ' + h); return t[a:re.compile(r'\n#{1,3} ').search(t, a + 5).start()]
@@ -19,22 +20,27 @@ for l in open(E553 + '/table/final/one.jsonl'):
 def combos(v):  # places in one shuffled order for every voice; all of a place's enemies together
     L = LOC[:]; random.Random(2580).shuffle(L)
     return [(l, e) for l in L for e in l['enemies'] if NAME.get(e) != v]
+MORE = {'kingdom': 'Who writes changes from text to text: about a third come from the King, the rest from the nobles of the kingdom, a different one each time: a duke, a baroness, an old count, a young lord, a widowed countess, a bishop, a knight with one small castle. Each noble writes about their own lands, house, pride, rivals or purse, says plainly who they are by title and never by name, and is as formal and grand as the King in their own way.'}  # the designer: "can also come from nobles inside"
+def words(t): return len(t.replace(' / ', ' ').split())
+def span(v):  # as long as the faction's own sample (the designer: "way longer than the sample")
+    if v == 'none': return 12, 28
+    s = words(FN[v]['line']); return max(7, round(s * .75)), round(s * 1.2) + 1
 def system(v, n=0):
+    lo, hi = span(v)
     n = n or (4 if v == 'none' else 2)
     if v == 'none':
         who = """Who asks: ordinary people of the land, a different one each time: a goatherd, a widow who keeps an inn, a miller, a priest, a trader, a ferryman. They have no lord or faction behind them. Each text is their own notice or their own words, as "I" or "we"; who they are shows in what they say. Give every one their own way of talking: worried, cross, proud, chatty, ashamed, polite, short. They talk like real people, plainly."""
-        bar = """- Skeletons, burial mounds in the woods: "My goats graze by the old barrows. Last night the dead got up and took two of them. I can't pay much, but please come."
-- Bandits, a forest camp: "I drive the salt cart. They robbed me on Monday and I kept quiet. They robbed me again today, and they laughed. I want somebody to stop them laughing.\""""
+        bar = '\n'.join(f'- {e}, {PLACE[d]}: "{x}"' for d, e, x in CORE[v])
     else:
         f = FN[v]; who = f"""Who asks: {f['name']}. {f['story']}
 Its home: {f['home']}. Its leader: {f['leader']}. Who brings the request: {f['envoy'].lower()}.
 How its work arrives: {f['form']}
 How it talks: {f['voice']}
 The approved sample: "{f['line']}"
+{MORE.get(v, '')}
 The tone is the faction's own, exactly as in that sample and as its people are in these stories from the game (told by the mercenaries, so copy who the people are, not the telling):
 """ + '\n'.join('- ' + s for s in STORIES[v][:7])
-        from texts import T
-        bar = '\n'.join(f'- {w}: "{t}"' for w, t in T[v][:5])
+        bar = f'- "{f["line"]}"\n' + '\n'.join(f'- {e}, {PLACE[d]}: "{x}"' for d, e, x in CORE[v])
     verse = ' Every text is two short rhymed lines, written "line one / line two", in an even beat that reads well aloud; it may be mysterious.' if v == 'woods' else ''
     return f"""You write the request texts on the quest cards of a finished fantasy RPG sold on Steam. The player runs a company of mercenaries in a fort. A card shows the place, the enemy and the pay as data; your text is the voice asking for help, read once, in a few seconds.
 
@@ -48,7 +54,7 @@ For these texts:
 - **The reason comes from three things together: who asks, what this enemy is like, and what this place is.** Swap the enemy or the place and the text should no longer fit. "Vampires in a rich man's old garden" and "bandits in that garden" are two different troubles.
 - Speak of the place and the enemy in everyday words, as somebody who knows them ("the old garden on the hill", "the pale gentleman"), and name the enemy so plainly that a player knows what waits there. The card's own name for the place may be used or left out.
 - Funny is welcome when it comes from who is talking and what they care about. Some are serious, some angry, some sad, some proud. Mix them.
-- 10 to 35 words; short and complete.{verse}
+- **{lo} to {hi} words, never more{"" if v == "none" else ": as long as the approved sample, built the same way, saying no more than it does"}.** One trouble, one reason, said the short way; leave out everything a player does not need.{verse}
 - It must be true whenever the card turns up: any season, any weather, any hour. Say no number of enemies, no name of a person, no particular prize; pay may be mentioned the way this voice would.
 - An enemy that is another faction's own people means the two are at war: say so, and why this place matters in it.
 - {"One text for each job" if n == 1 else f"{n} texts for each job, about {n} different troubles"}: another reason, another mood, another opening.
@@ -71,9 +77,9 @@ def ask(s, u):
         if not lim and k > 3: raise RuntimeError(m[:300])
         time.sleep(600 if lim else 30)
 def bad(t, v):  # what code can see
-    w = len(t.split())
+    w = words(t); lo, hi = span(v)
     if v == 'woods' and t.count(' / ') != 1: return 'verse'
-    if w > 45 or w < 6: return 'length'
+    if w > hi + 1 or w < lo - 2: return 'length'
     if v != 'throne' and re.search(r'\d', t): return 'figure'
     if re.search(r'\{|\}|\*|quest\b|mercs?\b|Terror|Morale', t): return 'game word'
     if re.search(r'Aldric|Hrolf|harbor\b|\bcolor|\bhonor', t): return 'name or spelling'

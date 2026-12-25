@@ -43,7 +43,8 @@ DONE = [
 draw = ''.join(f'<li><h3>{i+1}. {t}</h3><p>{x}</p>{p}</li>' for i, (t, x, p) in enumerate(DRAW))
 done = ''.join(f'<figure>{pic(s, t)}<figcaption><b>{t}</b> {x}</figcaption></figure>' for t, x, s in DONE)
 LOC = {l['dir']: l['name'] for l in json.load(open(R + 'v5/src/engine/data/locations.json'))['locations']}
-Q = {v: [json.loads(l) for l in open(f'{H}/raw/quests/pilot/{v}.jsonl')] for v in [f['id'] for f in F] + ['none']}
+from core import CORE
+Q = {v: [dict(dir=d, foe=e, t=t) for d, e, t in r] for v, r in CORE.items()}
 def card(v, name, c, seal, line=''):
     return f'<article style="background:{c["light"]};color:{c["ink"]}"><h3>{seal}{name}</h3>' + (f'<div class="sam"><small>The sample from their story</small><p>{html.escape(line).replace(" / ", "<br>")}</p></div>' if line else '') + ''.join(f'<div><small>{"War with the " if q["foe"] in LOCF else ""}{q["foe"]}, {LOC[q["dir"]][0].lower() + LOC[q["dir"]][1:]}</small><p>{html.escape(q["t"]).replace(" / ", "<br>")}</p></div>' for q in Q[v]) + '</article>'
 LOCF = {f['name'] for f in F}

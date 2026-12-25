@@ -39,6 +39,8 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **The writer (point 2585):** `quests.py`, Opus medium, a voice at a time, resumes. `python3 quests.py pilot` -> `raw/quests/pilot/` (50 texts, 4 lanes, under a minute, on the page); `LANES=4 python3 quests.py all` -> `raw/quests/all/`; `check`. Seen in the pilot: one place told alike by many voices (the ghosts of the Abyss are "our own fallen" for six of ten). *To do before the bulk:* each writer also gets what the other voices said of that place and enemy.
 
+**The core samples (point 2589):** `core.py`, five a faction beside its story's line, six for nobody's; `quests.py` gives them to the writer and holds each voice to the length of its own line (`span`). The first pilot had one limit for all, 10 to 35 words, and every voice filled it: the Tribes wrote 28 words beside a sample of 10. They wait for the designer's check; then the bulk.
+
 **The wagon picture:** `airaider-events/redraw/n0148-1.png` (3 tries, $0.13); it goes into `pics/` when the designer accepts it.
 
 ## Verdict
