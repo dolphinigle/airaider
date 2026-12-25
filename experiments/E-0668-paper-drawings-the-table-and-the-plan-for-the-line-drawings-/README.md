@@ -48,3 +48,9 @@ One read each, so a hint, not a proof. Reading is disturbed 2 to 3 of 10 in all;
 **One drawing for merc, thrall and captive** (point 2515): 810 in all, 9 races x 2 genders x 45 jobs; the woodblock strip tells the kind. The drawing holds nothing of laurel, chain or bars.
 
 **The table** (`brief.md`, `table.py`, `table/<race>-<gender>.json`): one Opus call at medium for each race and gender, all 45 jobs side by side, each with its four to ten people from E-0564; a later part also sees the finished pictures for the same job (same gender, or same race). A row: animal, thing, plants, the picture in one sentence. Wolfkin men first, read by the session, then the other 17.
+
+**The table is written: 810 rows** (18 calls, 85 to 141 s each). Counts (`table.py check`): every animal used, none off the list, no animal with the same thing twice in a race. Variety (`review.py`, Opus at low, men and women apart, nine races side by side): the first read named 50 repeats, all written again; the second 45 (plus two of the session's), now looser likenesses, written again; there it stops, as planned. `collars.py` took the collars off the companion beasts (the kits had them; no creature wears anything); two more rows were put right by hand (a roped anvil, a yoke). Notes: `table/notes/`.
+
+**The page:** "The table" tab of the artifact, built by `page.py` (its last copy is `page.html`).
+
+**Next, on the designer's word:** the first 18 drawings, one for each race and gender (`prompts.py TABLE/JOB ..`, then `api.py jobs-pd.txt`), about $1.95.

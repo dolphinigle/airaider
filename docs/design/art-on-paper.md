@@ -4,7 +4,7 @@ A light sheet of paper with a large woodcut in its background, in the subject's 
 
 ![The wolfkin man's paper, behind a merc's facts](../img/concept-art/paper/art-on-paper-wolf.jpg)
 
-**Accepted:** the drawing on paper (points 2466, 2469), the colours mixed over it at random (point 2472), the strength (point 2473: number 2 of five). **To draw:** one for each race, gender and skill or fighting style, 810 in all, the same for merc, thrall and captive: the strip beside it tells them apart (point 2515); from a table written first ([E-0668](../../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md)); eleven early ones by race and kind are in `docs/img/concept-art/paper/drawings/`. The animals are settled (point 2508, below); the style is the woodcut (points 2510, 2516).
+**Accepted:** the drawing on paper (points 2466, 2469), the colours mixed over it at random (point 2472), the strength (point 2473: number 2 of five). **To draw:** one for each race, gender and skill or fighting style, 810 in all, the same for merc, thrall and captive: the strip beside it tells them apart (point 2515); the table is written, 810 rows ([E-0668](../../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md)); eleven early ones by race and kind are in `docs/img/concept-art/paper/drawings/`. The animals are settled (point 2508, below); the style is the woodcut (points 2510, 2516).
 
 **Paper is the whole game's look for reports and lists** (point 2496; [ui-language.md](ui-language.md) principle 12). Next on paper: Morale and Terror (E-0667), the end of the week, the goods list.
 
