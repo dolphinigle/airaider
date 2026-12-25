@@ -1,0 +1,41 @@
+[
+ {
+  "id": "slavers-berserker-normal-a",
+  "who": "Muscular adult wolf-headed man with russet fur, shaggy mane and bushy tail, barred iron muzzle, long broken collar chain, a broad butcher's cleaver in each hand.",
+  "idle": "He prowls in a low crouch, both cleavers ready, the broken chain trailing behind him, snarling.",
+  "hurt": "He reels with his muzzle knocked askew, the collar chain looping through the air around him.",
+  "torn": "loincloth ripped ragged and short, one muzzle strap snapped, one wrist cuff broken open",
+  "debuffed": "He slumps on bent legs, the iron muzzle dragging his head toward the ground, cleavers hanging.",
+  "cry": "He shakes his muzzled head wildly, the collar chain thrashing around him, cleavers spread in fury.",
+  "windup": "He rears back to the left, both cleavers raised high together behind his head, snarling.",
+  "attack": "He throws himself to the right, chopping both cleavers down together, the collar chain whipping behind.",
+  "defeated": "He lies curled on his belly, his muzzle resting on the heaped chain, cleavers dropped beside him.",
+  "grip": "one weapon in each hand"
+ },
+ {
+  "id": "insects-monk-boss-a",
+  "who": "Elephant-sized mantis-fly monster, long neck, violet shell banded amber, four clear veined wings, folded iron-hard forelegs, huge rainbow eyes, pale old shell peeling off its back",
+  "idle": "It stands tall and motionless, forelegs folded, as pale flakes of old shell drift off its back.",
+  "hurt": "It stands unmoved and scornful, forelegs still folded, as the pale old shell shatters off its back.",
+  "torn": "pale old shell shattered into large pieces, one clear wing torn",
+  "debuffed": "It stoops wearily, stuck halfway out of its pale old shell, wings crumpled inside it.",
+  "cry": "It rises tall and proud out of its splitting old shell, four clear wings spreading wide.",
+  "windup": "It sways far back to the left, neck drawn in, both forelegs folded tight and high.",
+  "attack": "It lunges to the right, both forelegs snapped out straight to full length, cold and exact.",
+  "defeated": "It kneels hunched on the ground, a hollow pale shell split down the back, its eyes empty.",
+  "grip": "body"
+ },
+ {
+  "id": "western-kingdom-frontline-mage-boss-b",
+  "who": "Curvy adult woman, a crown princess with long golden hair lifting in the air, gold tiara, gold corselet, split navy silk skirt and two slim swords.",
+  "idle": "She glides through a slow dance step, both swords held low and wide, proud and cool.",
+  "hurt": "She spins off balance on one foot, tiara flying from her hair, outraged.",
+  "torn": "silk skirt ripped short on one side, corselet cracked at the waist, one greave broken off",
+  "debuffed": "She flinches with hair standing on end, holding her two crackling swords away from herself.",
+  "cry": "She strikes her two swords together high overhead, commanding and fierce, her long hair lifting.",
+  "windup": "She winds up on one toe to the left, both swords swept back high behind her.",
+  "attack": "She whirls out of a pirouette to the right, slashing both swords out together, skirt flying.",
+  "defeated": "She kneels with bowed head in her spread skirts, both dull swords lying beside her.",
+  "grip": "one weapon in each hand"
+ }
+]

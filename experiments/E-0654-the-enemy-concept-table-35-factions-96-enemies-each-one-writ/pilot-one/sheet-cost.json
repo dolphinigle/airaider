@@ -1,0 +1,53 @@
+[
+ {
+  "name": "sheet-western-kingdom-frontline-mage-boss-b",
+  "usage": {
+   "input_tokens": 2938,
+   "input_tokens_details": {
+    "image_tokens": 2304,
+    "text_tokens": 634
+   },
+   "output_tokens": 1501,
+   "output_tokens_details": {
+    "image_tokens": 1501,
+    "text_tokens": 0
+   },
+   "total_tokens": 4439
+  },
+  "usd": 0.0666
+ },
+ {
+  "name": "sheet-slavers-berserker-normal-a",
+  "usage": {
+   "input_tokens": 2976,
+   "input_tokens_details": {
+    "image_tokens": 2304,
+    "text_tokens": 672
+   },
+   "output_tokens": 1501,
+   "output_tokens_details": {
+    "image_tokens": 1501,
+    "text_tokens": 0
+   },
+   "total_tokens": 4477
+  },
+  "usd": 0.0668
+ },
+ {
+  "name": "sheet-insects-monk-boss-a",
+  "usage": {
+   "input_tokens": 2933,
+   "input_tokens_details": {
+    "image_tokens": 2304,
+    "text_tokens": 629
+   },
+   "output_tokens": 1501,
+   "output_tokens_details": {
+    "image_tokens": 1501,
+    "text_tokens": 0
+   },
+   "total_tokens": 4434
+  },
+  "usd": 0.0666
+ }
+]

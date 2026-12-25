@@ -18,4 +18,9 @@ if __name__ == '__main__':
     with PP(3) as e: list(e.map(sheet, J))
     row = lambda x: {'n': x['archetype'] + ', ' + x['rank'], 'who': x['who'], 'p': S[x['id']]['pose'], 'at': S[x['id']]['place'], 'id': x['id']}
     D = [{'id': n, 'name': 'Sample' if n == 'sample' else X[0]['faction'], 'c': c, 'r': -(-len(X) // c), 'rows': [{**row(x), **({'f': x['faction']} if n == 'sample' else {})} for x in X]} for n, X, c, s in J]
+    A = [x for v in G.values() for x in v if os.path.exists(f"{W}/out/sheet-{x['id']}.png")]   # the sprite sheets, a file each
+    for x in A:
+        a, o = f"{W}/out/sheet-{x['id']}.png", f"{O}/sheet-{x['id']}.webp"
+        if not os.path.exists(o) or os.path.getmtime(o) < os.path.getmtime(a): Image.open(a).convert('RGB').save(o, quality=92, method=4)
+    if A: D.insert(0, {'id': 'sheets', 'name': 'Sprite sheets', 'sheets': 1, 'c': 1, 'r': 1, 'rows': [{**row(x), 'f': x['faction']} for x in A]})
     open(O + '/index.html', 'w').write(open(H + '/all.html').read().replace('/*DATA*/', json.dumps(D, ensure_ascii=False).replace('</', '<\\/')).replace('/*N*/', str(sum(map(len, G.values()))))); print(sum(map(len, G.values())), 'pictures,', len(G), 'factions,', sum(os.path.getsize(f'{O}/{x}') for x in os.listdir(O)) >> 20, 'MB')
