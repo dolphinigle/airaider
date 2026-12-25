@@ -2,10 +2,10 @@
 id: E-0647
 title: 'Reveals: loot, chests and "tickets", first concept drafts'
 date: 2026-12-24
-status: running
+status: done
 type: lab
 question: What should the thing v5 calls a ticket be in v6, and which moments of getting loot are drawn first?
-verdict:
+verdict: "Accepted (D-1103 points 2379, 2381): a lootbox waits on the Warehouse's Lootboxes tab, is opened by hand in the foyer, strains and bursts, its finds turn over on cards, the best last; fifteen boxes, three a star. The ticket became the covers of E-0650."
 decisions: [D-1103]
 commit:
 ---
@@ -36,3 +36,9 @@ Haiku's read: no serious mistake; every word and star count right, everyone adul
 The opening, playable with the game's own sounds: `mock/art.py` cuts the art and sounds into `raw/loot-page/play/`, `mock/play.js` and `play.css` play it, `mock/shots.cjs <out> <box,..>` takes timed frames (`r4` = the list's 4-star row, `53` = 5 stars, third box). In order: the box drops into the hall with its weight; its stars ring in one by one up a scale; it strains, each knock sooner and higher than the last, light under the lid, a rising wind; a held breath of silence; the burst (flash, pillar, coins that bounce and stay, splinters); the finds fly out as face-down cards; they turn lowest first, gold counting up; the best comes forward, shakes in its colour, spins and lands with its rarity's tune. Strength and length grow with the star: about 4 s for a 1-star box of gold, 10 s for 4 stars, 13 s for 5. A click hurries it on. The page: Play it and Pictures, same link.
 
 **Round 4 (point 2379): accepted, "loooks great. pls draw their concept arts now".** `mock/stills.cjs <out> <box> <moments>` stops the opening at its great moments; `compose4.py`, `jobs4.txt` paint nine pictures from those frames at High, $0.73: `l4-1-lands`, `2-strains`, `3-bursts`, `4-face-down`, `5-best`, `6-end` (a 4-star box), `7-five-bursts`, `8-five-best` (the dragon box), `9-only-gold` (a 1-star crate). The boxes went to `docs/img/concept-art/lootbox/boxes/`, the implementor's notes to concept-art.md (FT-118).
+
+**Accepted (point 2381):** "all good. (A) (lootbox tab) for now. Yes warehouse required to open them." Ten pictures in `docs/img/concept-art/lootbox/`. Never answered from round 1: the find on a quest and the haul at home; they go with the mid-quest leftovers (concept-art.md section 7).
+
+## Lesson
+
+For a moment that must feel good, stills could not decide it: a playable animation with sound was accepted at first sight, and its own frames then made the best references for the paintings, so all nine came out right the first time. Objects drawn closed first and then "the same, opened" from that sheet keep their place and size to within a few pixels, so they can be animated straight away.

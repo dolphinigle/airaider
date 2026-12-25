@@ -28,6 +28,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | A quest from first steps to homecoming: The Sky Isles | `quest/sky-isles-A..G-*.jpg` (7) | pt 1829 | [E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md) | the [Sky Isles page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) |
 | Opening an unknown: the reveal screen (6), who stays (3), the covers of mercs, captives and relics (9), the foyer in six tiers (6) | `opening/*.jpg` (24), samples in `opening/samples/` | covers pts 2275, 2284, 2295; foyer pt 2298; reveal screen pt 2365; who stays pts 2329, 2332 | [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md) rounds 40 to 42 | Pictures and playable mock: https://claude.ai/artifact/HRgxCMeD6AUtjbQhS2joHN |
 | The relic page: a relic picked, a person picked | `relics/relic-page-1-relic-picked.jpg`, `relics/relic-page-2-person-picked.jpg` (2) | pt 2351 (pts 2335, 2338, 2346, 2349) | [E-0657](../../experiments/E-0657-the-relic-page-for-v6-a-playable-mock-with-ninety-sample-sub/README.md) round 4 | [The relic page](https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF): Pictures, and the playable mock |
+| The lootbox: the list in the Warehouse (1), the opening (9), fifteen boxes cut out, closed and open | `lootbox/*.jpg` (10), `lootbox/boxes/` | pts 2379, 2381 (pts 2356, 2366, 2372, 2373) | [E-0647](../../experiments/E-0647-reveals-loot-chests-and-tickets-first-concept-drafts/README.md) rounds 2 to 4 | [Loot drafts](https://claude.ai/artifact/KFmaW5giDvY8AyfA62CZAb): Play it, and Pictures |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
 
@@ -411,9 +412,24 @@ In both, the tiny building icons on the chips are the painter's own: use the gam
 
 The playable opening, with its sounds, is accepted (pt 2379) and is the reference for behaviour: https://claude.ai/artifact/KFmaW5giDvY8AyfA62CZAb, tab "Play it"; its code is E-0647 [`mock/play.js`](../../experiments/E-0647-reveals-loot-chests-and-tickets-first-concept-drafts/mock/play.js) and `play.css`. What a box holds: [loot.md](loot.md) "The lootbox".
 
+Accepted (pt 2381):
+
+| Picture | Shows |
+|---|---|
+| ![warehouse-list](../img/concept-art/lootbox/warehouse-list.jpg) `lootbox/warehouse-list.jpg` | The Warehouse's screen, Lootboxes tab: a row a box, its picture, stars, "Open" |
+| ![open-1-lands](../img/concept-art/lootbox/open-1-lands.jpg) `lootbox/open-1-lands.jpg` | A 4-star box has landed in the foyer, its stars lit |
+| ![open-2-strains](../img/concept-art/lootbox/open-2-strains.jpg) `lootbox/open-2-strains.jpg` | It strains, light under the lid |
+| ![open-3-bursts](../img/concept-art/lootbox/open-3-bursts.jpg) `lootbox/open-3-bursts.jpg` | It bursts: a pillar of light, coins |
+| ![open-4-face-down](../img/concept-art/lootbox/open-4-face-down.jpg) `lootbox/open-4-face-down.jpg` | The finds hang face down, all alike |
+| ![open-5-best-find](../img/concept-art/lootbox/open-5-best-find.jpg) `lootbox/open-5-best-find.jpg` | The best find comes forward and turns last |
+| ![open-6-end](../img/concept-art/lootbox/open-6-end.jpg) `lootbox/open-6-end.jpg` | The end: gold and two finds, the back arrow |
+| ![open-7-five-star-bursts](../img/concept-art/lootbox/open-7-five-star-bursts.jpg) `lootbox/open-7-five-star-bursts.jpg` | Five stars: the dragon box bursts, in gold |
+| ![open-8-five-star-best-find](../img/concept-art/lootbox/open-8-five-star-best-find.jpg) `lootbox/open-8-five-star-best-find.jpg` | Five stars: the best find, gold leaf raining |
+| ![open-9-one-star-only-gold](../img/concept-art/lootbox/open-9-one-star-only-gold.jpg) `lootbox/open-9-one-star-only-gold.jpg` | One star: a crate with only gold |
+
 **The rules**
-- **A won box waits;** the player opens it by hand, one at a time (pts 2356, 2366). v5 opened it the moment it was won. Its star is known, its contents are not shown before it is opened.
-- **The list is a plain part of the Warehouse's screen** (pt 2373): each box's picture, its stars and "Open". Usually there are one to three, so few must look right, and many must scroll.
+- **A won box waits;** the player opens it by hand, one at a time (pts 2356, 2366). v5 opened it the moment it was won. Its star is known, its contents are not shown before it is opened. **Opening needs the Warehouse** (pt 2381): a box won before it stands waits until it does.
+- **The list is a tab of its own on the Warehouse's screen, Lootboxes** (pts 2373, 2381, "for now"), with the number waiting on it: a row a box, each box's picture, its stars and "Open". Usually there are one to three, so few must look right, and many must scroll.
 - **"Open" goes to the fort's foyer** (the foyer of the Gate's tier, as for recruits and relics) and plays the opening there; the back arrow returns to the list, without that box.
 - **The finds come up on cards** (pt 2372): gold, then at most two finds; the rarity look (parchment, painted band and wash), name and stars at the foot. Gold has a grey band, an amount and no stars.
 - **A recruit, captive or relic is on its card still covered,** in its own cover from `v6/covers`. *Claude's:* it then waits with the other unknowns and is uncovered there.
@@ -450,8 +466,6 @@ The playable opening, with its sounds, is accepted (pt 2379) and is the referenc
 - **Nothing gives the find away early:** backs and balls of light are the same for every rarity; the colour shows first in the best card's build-up.
 - The sounds are the game's own; only the boom and the wind are made in code (`boom`, `riser` in `play.js`).
 
-**Open, for the designer:** the list as its own Lootboxes tab or on top of an Items tab (both drawn, page tab "Pictures"); a box won before the Warehouse stands (*Claude's proposal:* it waits until it does).
-
 ### The rarity look (2)
 
 One look for everything with a rarity: units, items, lootboxes (pt 2099; written out in [ui-language.md](ui-language.md) section 2, "Rarity"). `rarity/rarity-card-six-words.jpg` (P5): six unit cards, Common to Mythic, on clean parchment, each with a painted border band in its rarity colour and a wash of the same colour behind the face, gold leaf from Legendary. `rarity/rarity-card-thirteen-tiers.jpg` (H4): all thirteen tiers, the "+" tiers' bands striped in their own colour and the next one's, Mythic++ black ink and gold. Every picture with unit cards is redone with this card (pt 2084): quest squad selection (pt 2102), the fort (pt 2107), the paper's faces (pt 2112).
@@ -464,7 +478,7 @@ One look for everything with a rarity: units, items, lootboxes (pt 2099; written
 
 ## 7. Next
 
-**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Now: opening an unknown** (E-0650): the covers of mercs, captives and relics and the foyer are accepted (pts 2275, 2295, 2298, section 5). The reveal screen (pt 2365) and the page where the player decides who stays (pt 2332) are accepted. So is the relic page (pt 2351, E-0657). **Now: the lootbox** (E-0647), opened by hand, one at a time (pt 2366): the opening and the boxes accepted (pt 2379), its pictures drawn, waiting for the designer's look. A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the box opening; the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
+**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Now: opening an unknown** (E-0650): the covers of mercs, captives and relics and the foyer are accepted (pts 2275, 2295, 2298, section 5). The reveal screen (pt 2365) and the page where the player decides who stays (pt 2332) are accepted. So is the relic page (pt 2351, E-0657). So is the lootbox (E-0647), opened by hand, one at a time (pt 2366): accepted (pts 2379, 2381). A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
 
 The Hold, for the mixed company: one picture at a time, each shown to the designer before the next (pt 1868):
 0. **The quest screens again, with side quests on them** (pt 2160; next): the board and the assignment screen show the Contracts Office's offers and the Broker's Hall's requests too; `screens/quest-1` to `quest-4` had only quests. **Done:** quest-1 (pt 2171); quest-3 needs none. quest-4 (pt 2172). **quest-2 stays as it was accepted** (pt 2173): the squad screen has nothing of side quests; one is filled from a small window over the board (a click on its note; E-0641's mock 1), as v5 does. Item done.
@@ -487,7 +501,7 @@ When the designer accepts a concept picture: copy it into `docs/img/concept-art/
 On 2026-12-25 the designer moved this work to another Claude account; the old artifact links will probably not open or update there. Make a page again only when it is next needed: publish its folder below as a NEW artifact (no slug, no base_version), then replace the old link in `docs/now/5.md`, this page and the experiment's README. The folders were checked against the live pages on 2026-12-25 (the mocks by checksum, the building screen's `look/` by samples, the rest by file list and size) and matched; send only the files the page uses (E-0642 `look/` has a few extra). Folders are in `experiments/`; `publish_files` needs the real path (`realpath`):
 
 - **The relic page** (REMADE on the new account 2026-12-25, https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF; accepted, pt 2351): E-0657 `raw/page/` (index.html, art.js, pics/ as `pics.json` names them).
-- **Loot drafts** (now; the playable opening, the fifteen boxes, the pictures, https://claude.ai/artifact/KFmaW5giDvY8AyfA62CZAb): E-0647 `loot_page.py`, `raw/loot-page/`; all eighteen in `raw/page/`.
+- **Loot drafts** (the lootbox; the playable opening, the fifteen boxes, the pictures, https://claude.ai/artifact/KFmaW5giDvY8AyfA62CZAb): E-0647 `loot_page.py`, `raw/loot-page/`; all eighteen in `raw/page/`.
 - **Opening an unknown,** with Who stays (REMADE on the new account 2026-12-25, https://claude.ai/artifact/HRgxCMeD6AUtjbQhS2joHN; 41 files, 41 MB, the older rounds left off): E-0650 `raw/page/`.
 - Making the cloaks (the covers' tables, all the pictures, the animated demo; finished): E-0656 `raw/page-final/` (50 MB; index.html, img/).
 - Fort data view: E-0649 `raw/page/`. End of week mockup: E-0636 `mock/`. Quest board with side quests: E-0641 `mock/`. Building screen mockup: E-0642 `mock/`.
