@@ -711,7 +711,7 @@ The designer, verbatim: "pls also add a todo before v6 to give this game a prope
 
 "airaider" is the working name. Before v6 goes public (Steam page, title screen, save folder, window title), settle the real name with the designer: a shortlist with the reasons, checked for clashes on Steam and for trademarks, then rename every player-facing place it shows.
 
-**2026-12-25 (D-1103 point 2416):** the name is **Fantasy Colony Simulator** (the designer: "Fantasy Colony Simulator is good. lets settle with that."). Left: whether a proper name goes in front of it, the check on Steam's own search and for trademarks, then the rename in v6's player-facing places.
+**2026-12-25 (D-1103 point 2416):** the name is **Fantasy Colony Simulator** (the designer: "Fantasy Colony Simulator is good. lets settle with that."). It is the whole name, nothing in front ("i think its the whole name"). Left: the check on Steam's own search and for trademarks, then the rename in v6's player-facing places.
 
 ## FT-081 — Lootboxes are called treasure chests in v6
 
