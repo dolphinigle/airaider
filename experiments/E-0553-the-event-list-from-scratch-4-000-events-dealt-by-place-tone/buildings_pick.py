@@ -50,7 +50,7 @@ def main():
     more = 'table/buildings/reader.jsonl'
     if os.path.exists(more):  # what the last readers found, mended by hand
         for x in map(json.loads, open(more)):
-            i = x['id']; c = {'how': 'mended', 'title': Z.slots(B[i]) if hasattr(Z, 'slots') else B[i], 'text': Z.slots(W[i][0]), 'sprites': W[i][1], **out.get(i, {}), **{k: v for k, v in x.items() if k in ('id', 'title', 'text', 'sprites', 'to')}}
+            i = x['id']; c = {'how': 'mended', 'title': Z.slots(B[i]) if hasattr(Z, 'slots') else B[i], 'text': Z.slots(W[i][0]), 'sprites': W[i][1], **({} if 'back' in x else out.get(i, {})), 'id': i, **{k: v for k, v in x.items() if k in ('id', 'title', 'text', 'sprites', 'to')}}
             if 'replace' in x: assert x['replace'][0] in c['text'], c; c['text'] = c['text'].replace(*x['replace'])
             out[i] = c
     G = 'table/buildings/general.jsonl'

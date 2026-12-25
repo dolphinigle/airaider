@@ -66,6 +66,7 @@ def main():
     for f in sorted(glob.glob('table/buildings/stories.jsonl')):
         for r in map(json.loads, open(f)): assert r['id'] not in N, r['id']; N[r['id']] = r
     LN = {r['id']: r for r in map(json.loads, open('table/buildings/lines.jsonl'))} if os.path.exists('table/buildings/lines.jsonl') else {}
+    STEP2 = {r['id'][:5]: r for r in map(json.loads, open('table/buildings/steps2.jsonl'))} if os.path.exists('table/buildings/steps2.jsonl') else {}  # a building reaching tier 2: the first deal had left it out
     for name in ('four', 'one', 'fame'):
         p = f'table/final/{name}.jsonl'; out = []
         for e in map(json.loads, open(p)):
@@ -80,6 +81,7 @@ def main():
                 for t, say in (('captives_in_training', 'captives in training'), ('have_thralls', 'at least one thrall')):
                     if say in e['needs'] and not any(p['t'] == t for p in w): w.append({'t': t})
                     if say not in e['needs']: w[:] = [p for p in w if p['t'] != t]
+            if e['id'] in STEP2: r = STEP2[e['id']]; e['cards'].append({**{x: v for x, v in e['cards'][0].items() if x not in ('title', 'text', 'sprites', 'to', 'src')}, 'src': 'steps2', **{x: r[x] for x in ('title', 'text', 'sprites', 'to')}})
             out.append(e)
         open(p, 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in out))
     assert done == len(N), (done, len(N)); print(done, 'stories told anew or mended for the new buildings;', len(left), 'names left as they are (raw/buildings-left.txt)'); open('raw/buildings-left.txt', 'w').write('\n'.join(map(str, left)))

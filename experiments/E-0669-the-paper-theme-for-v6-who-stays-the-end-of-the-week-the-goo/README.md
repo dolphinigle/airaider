@@ -2,30 +2,42 @@
 id: E-0669
 title: The paper theme for v6: who stays, the end of the week, the goods list and the small Prestige steps on paper
 date: 2026-12-25
-status: planned           # planned | running | done | abandoned
-type: sim                 # sim | playtest | lab | judge | research
-question: The one question this answers, ending in a question mark?
+status: running           # planned | running | done | abandoned
+type: lab                 # sim | playtest | lab | judge | research
+question: Do the screens the designer wants on paper (D-1103 points 2496, 2497) work there with their settled content?
 verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
 ## Question
 
-Why we are asking, and what result would change our minds. Write this BEFORE running.
+"i think our game "theme" is paper for ui" / "in paritcular, the "choosing who to recruit" page should be redone to be paper, and made similar to the unit page" / "but 119-121 should be paper" (points 2496, 2497). What each screen shows stays as settled; only the look changes. The designer's word on each settles it.
 
 ## Setup
 
-Exactly what was run, so someone else could rerun it: the build, scripts in this folder, prompts, models, seeds, sample size, judges.
+Working screens in `mock/play/`, one page: https://claude.ai/artifact/L4we8vZU3cTgYLPssDck28 (slug `9a6a8a03-f258-4d9e-996e-59353b941345`). Build, in this order: `mock/people.py`, `mock/week.py`, `mock/goods.py`, `page.py`. Needs E-0663's `mock/art.py`, E-0636's `mock/build-img.py` and E-0662's `raw/play-art` once. The look: [art-on-paper.md](../../docs/design/art-on-paper.md).
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+**Who stays** (`stays.html`, `#captive`, `#marked`, `#full`): the unit page's own left side and facts (its CSS and code are taken out of E-0663 by `people.py`), the list of everybody waiting where Morale stands there. E-0650's forty people with v6 pictures.
+- **A row** starts with a slice of the woodblock strip, so its pattern tells recruit or captive and its colour the rarity; the kind's painted shield stands at the right.
+- The list is a sheet of its own with its own filters (point 2505).
+- *Claude's:* height and body type are on it as on the unit page; "Dismiss all" and the like are the list's first line, only while a filter is on; the attack stays; the drawing is at half strength under the list.
+- Only the wolfkin and the dragonkin women have their drawing yet (FT-127), the others plain tinted paper.
+
+**The end of the week**, drawn anew in the Terror page's look (point 2505; `week.html`, data and pictures from `week.py`): E-0636's settled content and comments, with big v6 paintings for the level-ups in a frame of their rarity, the quest's place as a large picture, painted goods and round building pictures, long bars, coloured icons, the tug of war for Control against Defiance. Three layouts of one code: `#merc` one sheet, `#merc,papers` three sheets, `#merc,many` a sheet for each subject; `#thrall` and `#calm` likewise. When a week is too full, comments go first, then graphs, then the later shortages.
+
+**The goods list, accepted (point 2504)** (`goods.html`, `#hidden`): the accepted list's place and size over the fort, which stays dark. v5's 122 goods by maker, the icons the real ones; what runs out or is out also stands in one line at the top; the eye button hides the locked ones (as on Morale); a press opens the good: who makes it, who uses it, the weeks left. The numbers are an example.
+
+**A small Prestige step** (`step.html`): the first, a note between two violet strips, was refused (point 2506). Now three printed sheets of its own (`draw.py` `dr-step-*`, $0.32): `#sheetA` laurel on ivory, `#sheetB` printed cloth on lilac, `#sheetC` a fort at sunrise with pennants; add `c-` for two steps in one week.
+
+**Checks:** `mock/look.cjs` (`people`: all forty, nothing cut or overlapping), `look2.cjs [weeks] [from,to]` (23 more weeks of each company, one sheet with mercs and a sheet for each subject with thralls: nothing cut or overlapping), `look3.cjs`, `contrast.cjs` (every kind of text at least 5 to 1 on its ground).
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+The goods list is accepted. Waiting: Who stays with its separate list, the end of the week's layout, the Prestige step's sheet.
 
 ## Next
 
-Optional. The follow-up it suggests.
+Once accepted: pictures to `docs/img/concept-art/`, notes for the v6 implementor.
