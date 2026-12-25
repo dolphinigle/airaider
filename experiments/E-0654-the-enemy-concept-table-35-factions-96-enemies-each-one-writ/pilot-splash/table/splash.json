@@ -1,0 +1,542 @@
+[
+ {
+  "id": "devils-guardian-normal-a",
+  "pose": "It slams its two gate-slab forearms together into one spiked gate, staring flatly over the top at the viewer, daring them.",
+  "movement": true,
+  "place": "At midnight, in a low stone tunnel under a fortress"
+ },
+ {
+  "id": "devils-guardian-normal-b",
+  "pose": "He hunches behind his huge iron scale pan, brass weights swinging from their chain, scowling around its rim at the viewer.",
+  "movement": true,
+  "place": "On a grey, drizzly morning, in the yard of an old toll house"
+ },
+ {
+  "id": "devils-guardian-elite-a",
+  "pose": "He yanks the brass levers as the giant armour rams its tower shield forward, glaring nervously and furiously at the viewer.",
+  "movement": true,
+  "place": "At night by torchlight, in a tall armoury hall with stone pillars"
+ },
+ {
+  "id": "devils-guardian-elite-b",
+  "pose": "She guards her chin with one gilded shield and cocks the other back to punch, glaring a warning at the viewer.",
+  "movement": false,
+  "place": "Late in the evening, in a candlelit palace corridor with red carpet"
+ },
+ {
+  "id": "devils-guardian-boss-a",
+  "pose": "It lowers its vast ram horns and lets its portcullis jaws hang open, fire glowing within, glaring at the viewer.",
+  "movement": false,
+  "place": "At dusk, under heavy clouds, in a narrow mountain pass of black rock"
+ },
+ {
+  "id": "devils-guardian-boss-b",
+  "pose": "She stands unmoving behind her castle-door shield, the long warhammer resting over its top, looking at the viewer with cold calm.",
+  "movement": false,
+  "place": "On a snowy dawn, on the stone bridge of a black castle"
+ },
+ {
+  "id": "devils-heavyweight-normal-a",
+  "pose": "It lurches at the viewer, teeth gritted with strain, dragging its boulder-sized fist of burning slag along the ground.",
+  "movement": true,
+  "place": "At night, in a deep coal mine with wooden props"
+ },
+ {
+  "id": "devils-heavyweight-normal-b",
+  "pose": "She swings the huge oak press screw sideways like a club, her whole body twisting, glaring darkly at the viewer.",
+  "movement": true,
+  "place": "On a golden, misty autumn evening, among rows of black grapevines"
+ },
+ {
+  "id": "devils-heavyweight-elite-a",
+  "pose": "He heaves the huge coffer above his head, gold coins raining around him, straining and glaring at the viewer in defiance.",
+  "movement": true,
+  "place": "At night by lamplight, in a vaulted stone treasury with iron doors"
+ },
+ {
+  "id": "devils-heavyweight-elite-b",
+  "pose": "It rears on its hind hooves, its red-hot seal face hanging right above the viewer, blank and ready to drop.",
+  "movement": true,
+  "place": "At noon, in the dusty paved yard of an old mint"
+ },
+ {
+  "id": "devils-heavyweight-boss-b",
+  "pose": "She stoops over the viewer, swinging her colossal gavel down at them, the lone eye on her brow burning above her blindfold, stern.",
+  "movement": true,
+  "place": "At midnight, in a giant courtroom of dark wood and marble"
+ },
+ {
+  "id": "devils-rogue-normal-a",
+  "pose": "He bursts through a torn letter in mid-air, stabbing one silver letter opener at the viewer, the other drawn back, squinting spitefully.",
+  "movement": true,
+  "place": "In early morning fog, at the front door of a town house"
+ },
+ {
+  "id": "devils-rogue-normal-b",
+  "pose": "It leaps high at the viewer with goat legs folded and all four hooked claws spread, its hollow stare fixed on them.",
+  "movement": true,
+  "place": "On a clear moonlit night, in a field of tall dry wheat"
+ },
+ {
+  "id": "devils-rogue-elite-a",
+  "pose": "He spins into a high kick, the curved heel blade slicing past, his proud, exhausted face turned to the viewer.",
+  "movement": true,
+  "place": "Late at night, in a mirrored ballroom with a polished wooden floor"
+ },
+ {
+  "id": "devils-rogue-elite-b",
+  "pose": "She hangs upside down by her knees from above, twin daggers drawn, giving the viewer a sly, sidelong look.",
+  "movement": false,
+  "place": "At midnight, under the wooden roof beams of a rich merchant's attic"
+ },
+ {
+  "id": "devils-rogue-boss-a",
+  "pose": "He holds his man-tall golden shears wide open toward the viewer with both hands, sneering slyly at them between the blades.",
+  "movement": false,
+  "place": "At low, clear sunset, in a narrow whitewashed alley with long shadows"
+ },
+ {
+  "id": "devils-rogue-boss-b",
+  "pose": "It drops from above with ragged wings raised and golden talons reaching down first, staring greedily at the viewer.",
+  "movement": true,
+  "place": "On a cold, cloudy evening, over the leaning stones of a graveyard"
+ },
+ {
+  "id": "devils-balanced-fighter-normal-a",
+  "pose": "It charges straight at the viewer behind its levelled iron trident, boar head low, snorting and glaring.",
+  "movement": true,
+  "place": "On a rainy afternoon, on a muddy battlefield with broken wooden stakes"
+ },
+ {
+  "id": "devils-balanced-fighter-normal-b",
+  "pose": "It shrieks at the viewer with bared fangs, hooking the billhook toward itself while its short chain lashes overhead.",
+  "movement": true,
+  "place": "At night by firelight, in a round stone dungeon with iron rings"
+ },
+ {
+  "id": "devils-balanced-fighter-elite-b",
+  "pose": "She stands side-on with her rapier point held toward the viewer, the dagger near her cheek, looking at them with grieving disdain.",
+  "movement": false,
+  "place": "On a still, frosty dawn, in a walled garden of bare roses"
+ },
+ {
+  "id": "devils-balanced-fighter-boss-a",
+  "pose": "He levels his engraved longsword at the viewer like an order to attack, tattered wings opening behind him, frowning thunderously.",
+  "movement": false,
+  "place": "At red dawn, in drifting smoke, on a hill above a burnt plain"
+ },
+ {
+  "id": "devils-balanced-fighter-boss-b",
+  "pose": "She flings her weighted net open toward the viewer, spear drawn back and glowing sting arched high, glaring proudly.",
+  "movement": true,
+  "place": "At blazing noon, on the sand of a huge stone arena"
+ },
+ {
+  "id": "devils-sniper-normal-a",
+  "pose": "It crouches flat to the ground, whirling a burning brimstone lump high overhead with its long tail, narrowed eyes on the viewer.",
+  "movement": true,
+  "place": "On a hazy evening, on a bare hillside of yellow sulphur rocks"
+ },
+ {
+  "id": "devils-sniper-elite-a",
+  "pose": "He peels a burning name from his chest and draws it out into an arrow for his longbow, gazing wearily past the viewer.",
+  "movement": false,
+  "place": "At misty daybreak, in an old beech forest with fallen leaves"
+ },
+ {
+  "id": "devils-sniper-elite-b",
+  "pose": "She leans low along her cue behind a blazing ivory ball, one eye narrowed, aiming at the viewer with bored ease.",
+  "movement": false,
+  "place": "Late at night, in a wood-panelled games room with green tables"
+ },
+ {
+  "id": "devils-sniper-boss-a",
+  "pose": "He holds up one engraved gold bullet for the viewer to see, his very long rifle on his shoulder, watching them patiently.",
+  "movement": false,
+  "place": "On a cold, clear autumn morning, at the edge of a pine wood"
+ },
+ {
+  "id": "devils-sniper-boss-b",
+  "pose": "It bends its giant horn bow with all four arms, a red-hot pitchfork aimed down at the viewer, its glare locked on.",
+  "movement": false,
+  "place": "On a stormy night, among the ruins of a hilltop fortress"
+ },
+ {
+  "id": "devils-shooter-normal-a",
+  "pose": "He bends over and stretches a gold coin back in his forked tail slingshot, cheeks puffed, squinting spitefully at the viewer.",
+  "movement": false,
+  "place": "On a sunny afternoon, on top of a stone town fountain"
+ },
+ {
+  "id": "devils-shooter-normal-b",
+  "pose": "It squats with its long tube snout pointed straight at the viewer, cheeks puffed, six eyes unblinking, back quills glowing.",
+  "movement": false,
+  "place": "On a windy night, at the top of a wooden watchtower"
+ },
+ {
+  "id": "devils-shooter-elite-a",
+  "pose": "It throws its iron doors wide and shoots a volley of red-hot spikes at the viewer, its stern iron face frozen.",
+  "movement": true,
+  "place": "At midnight, in the cellar of a ruined abbey with thick arches"
+ },
+ {
+  "id": "devils-shooter-elite-b",
+  "pose": "She hovers on narrow wings, aiming two pistols and a third in her tail at the viewer, lips pursed in disapproval.",
+  "movement": true,
+  "place": "On a dull, rainy noon, outside a crooked cottage with a thatched roof"
+ },
+ {
+  "id": "devils-shooter-boss-b",
+  "pose": "She draws two golden bows at once, one aimed left and one right, her four scarlet eyes calmly on the viewer.",
+  "movement": false,
+  "place": "On a clear, starry night, on the flat roof of a white temple"
+ },
+ {
+  "id": "devils-thrower-normal-a",
+  "pose": "He leans back, whirling a barbed hook on its chain beside him, measuring the viewer with a keen squint before the throw.",
+  "movement": true,
+  "place": "On a cold, foggy morning, in a butchers' market with wooden stalls"
+ },
+ {
+  "id": "devils-thrower-normal-b",
+  "pose": "She winds up like a ball pitcher with a heavy iron die behind her head, glaring cockily at the viewer.",
+  "movement": true,
+  "place": "Late at night, in a smoky tavern cellar full of barrels"
+ },
+ {
+  "id": "devils-thrower-elite-a",
+  "pose": "He hauls one flying axe back by its glowing ink chain, the other axe raised, staring at the viewer with sullen anger.",
+  "movement": true,
+  "place": "On a grey, windy afternoon, on a pebble beach with wrecked longships"
+ },
+ {
+  "id": "devils-thrower-elite-b",
+  "pose": "She flicks a golden card straight at the viewer from behind her fanned deck, her face completely unreadable.",
+  "movement": true,
+  "place": "At midnight, in a gambling hall with red curtains and round tables"
+ },
+ {
+  "id": "devils-thrower-boss-a",
+  "pose": "It pulls a boulder-sized glowing coal from its open furnace belly with one huge hand, roaring fire at the viewer.",
+  "movement": true,
+  "place": "On a dark, smoky evening, in a vast quarry of black stone"
+ },
+ {
+  "id": "devils-thrower-boss-b",
+  "pose": "She sets a cart-sized roulette wheel spinning upright beside her with one gloved hand, watching the viewer with cool, playful contempt.",
+  "movement": false,
+  "place": "On a bright, breezy day, on a wide palace avenue lined with statues"
+ },
+ {
+  "id": "devils-alchemist-normal-a",
+  "pose": "He shrinks back in wide-eyed alarm while plucking a smoking ink bottle from his antlers to throw at the viewer.",
+  "movement": true,
+  "place": "At night by candlelight, in a cramped copying room full of paper"
+ },
+ {
+  "id": "devils-alchemist-normal-b",
+  "pose": "It stretches its neck forward and spits a gob of glowing tar from its giant beak, greedily eyeing the viewer.",
+  "movement": true,
+  "place": "On an overcast afternoon, in an old shipyard beside a half-built hull"
+ },
+ {
+  "id": "devils-alchemist-elite-a",
+  "pose": "He hugs the enormous wineskin and crushes it with his whole body, spraying steaming wine forward, scowling sourly at the viewer.",
+  "movement": true,
+  "place": "In the evening by lamplight, in a long brick wine cellar"
+ },
+ {
+  "id": "devils-alchemist-elite-b",
+  "pose": "She offers the viewer a smoking cherry-red bonbon from her gilded box, smiling sweetly with half-lidded menace.",
+  "movement": false,
+  "place": "On a sunny morning, in a palace kitchen with copper pans"
+ },
+ {
+  "id": "devils-alchemist-boss-a",
+  "pose": "It flings boiling brimstone from its giant ladle in a wide burning arc, belly cauldron bubbling over, bellowing at the viewer.",
+  "movement": true,
+  "place": "At night, in an enormous cave kitchen with roaring stone ovens"
+ },
+ {
+  "id": "devils-alchemist-boss-b",
+  "pose": "She lifts one glowing flask from her branching horns and tilts it toward the viewer with languid, knowing contempt.",
+  "movement": false,
+  "place": "At violet dusk, in a glass garden house full of dark flowers"
+ },
+ {
+  "id": "devils-hexer-normal-a",
+  "pose": "It rears up with its parchment coils looped open like a noose around the viewer, torn-paper fangs bared, staring coldly.",
+  "movement": false,
+  "place": "At midnight, between the tall shelves of an old library"
+ },
+ {
+  "id": "devils-hexer-normal-b",
+  "pose": "She hangs her whole weight from the tall brass hourglass to tip it over, glaring sideways at the viewer with spite.",
+  "movement": true,
+  "place": "In the late afternoon, inside a clock tower among big wooden gears"
+ },
+ {
+  "id": "devils-hexer-elite-a",
+  "pose": "It stoops low and drives long silver needles through a dark shadow on the ground, its unblinking eyes measuring the viewer.",
+  "movement": false,
+  "place": "At night by one lamp, in a tailor's workshop hung with cloth"
+ },
+ {
+  "id": "devils-hexer-elite-b",
+  "pose": "It squeezes its pleated flanks flat and blasts scorching orange heat from its brass snout, eyes bulging at the viewer.",
+  "movement": true,
+  "place": "On a hot, still evening, in the open yard of a village smithy"
+ },
+ {
+  "id": "devils-hexer-boss-b",
+  "pose": "She lowers a weeping porcelain mask from her face as the screaming swarm flies out around her, coldly appraising the viewer.",
+  "movement": false,
+  "place": "At night, on the stage of an empty old theatre"
+ },
+ {
+  "id": "devils-area-damage-wizard-normal-a",
+  "pose": "It bursts up out of the ground, glowing iron claws raking forward and flames spurting behind, roaring blindly toward the viewer.",
+  "movement": true,
+  "place": "On a dry, dusty noon, in a ploughed field of red earth"
+ },
+ {
+  "id": "devils-area-damage-wizard-normal-b",
+  "pose": "She rips the huge burning ledger in two, cinders and pages whirling out, teeth clenched and eyes frantically on the viewer.",
+  "movement": true,
+  "place": "Before dawn, in a stone counting house with high wooden desks"
+ },
+ {
+  "id": "devils-area-damage-wizard-elite-a",
+  "pose": "He slashes his ivory baton down, back arched and hair flying, sending a wave of hellfire forward in wide-eyed rapture.",
+  "movement": true,
+  "place": "On a stormy evening, in a roofless cathedral with broken windows"
+ },
+ {
+  "id": "devils-area-damage-wizard-boss-a",
+  "pose": "It towers on its coils with all six parchment wings spread, burning stones circling them, staring mercilessly down at the viewer.",
+  "movement": false,
+  "place": "At night, under red storm clouds, above a walled city"
+ },
+ {
+  "id": "devils-area-damage-wizard-boss-b",
+  "pose": "She sings with arms and curtain wings flung wide, ribbons of fire pouring from her mouth, gazing imperiously down at the viewer.",
+  "movement": false,
+  "place": "At nightfall, in clear weather, in an open-air stone theatre on a hillside"
+ },
+ {
+  "id": "devils-frontline-mage-normal-a",
+  "pose": "He beckons the viewer closer with his free hand, sword of scarlet fire held low, chin raised in a cocky look.",
+  "movement": false,
+  "place": "On a warm, clear night, in the courtyard of a roadside inn"
+ },
+ {
+  "id": "devils-frontline-mage-normal-b",
+  "pose": "She thrusts the white-hot seal of her branding iron straight at the viewer, sparks trailing, her hungry eyes unblinking.",
+  "movement": true,
+  "place": "On a dusty evening, in a cattle pen with heavy wooden fences"
+ },
+ {
+  "id": "devils-frontline-mage-elite-a",
+  "pose": "He crouches low with the golden lightning glaive trailing behind him, about to cut, his still, deadly eyes on the viewer.",
+  "movement": false,
+  "place": "On a rainy night, in a tall bamboo grove by a stone path"
+ },
+ {
+  "id": "devils-frontline-mage-elite-b",
+  "pose": "She lunges at full stretch, the tip of her blue ice sabre almost reaching the viewer, her stare cold and level.",
+  "movement": true,
+  "place": "On a bright winter noon, on a frozen lake below snowy hills"
+ },
+ {
+  "id": "devils-frontline-mage-boss-a",
+  "pose": "It wades slowly toward the viewer, its giant oar drawn back to the side and streaming lava, silent and cold-eyed.",
+  "movement": false,
+  "place": "At night, in hot mist, in a river of fire between black cliffs"
+ },
+ {
+  "id": "devils-frontline-mage-boss-b",
+  "pose": "She dives headlong at the viewer with four wings folded back and both red lightning sabres swinging, snarling a war cry.",
+  "movement": true,
+  "place": "In a violent afternoon thunderstorm, high above a stone sea fort"
+ },
+ {
+  "id": "devils-summoner-normal-a",
+  "pose": "It rings its iron hand bell and breathes out a rank of smoke soldiers with halberds, staring sullenly at the viewer.",
+  "movement": false,
+  "place": "On a cold, grey dawn, outside the brick kilns of a pottery"
+ },
+ {
+  "id": "devils-summoner-normal-b",
+  "pose": "She looks back over her bare shoulder at the viewer, quietly resigned, as pale green souls tear loose from her glowing skin.",
+  "movement": false,
+  "place": "On a foggy night, in the wooden hall of a mountain shrine"
+ },
+ {
+  "id": "devils-summoner-elite-a",
+  "pose": "He holds a painted glass slide before his shining belly, casting a fanged purple shadow beast at the viewer, chattering brightly.",
+  "movement": false,
+  "place": "On a clear evening, among the striped tents of a travelling fair"
+ },
+ {
+  "id": "devils-summoner-elite-b",
+  "pose": "It pulls open its own cage-barred chest and shrieking green souls rush out, its beady eyes fixed menacingly on the viewer.",
+  "movement": true,
+  "place": "At midnight, in a prison gallery with rows of iron cells"
+ },
+ {
+  "id": "devils-summoner-boss-a",
+  "pose": "He tips over a king on his floating chessboard while giant ivory and black chessmen advance behind him, calmly studying the viewer.",
+  "movement": false,
+  "place": "On an overcast afternoon, on a wide palace terrace of square paving stones"
+ },
+ {
+  "id": "devils-summoner-boss-b",
+  "pose": "She raises her bouquet of black roses as seven ghostly white grooms rise from her long train, staring mournfully at the viewer.",
+  "movement": false,
+  "place": "On a snowy night, before the altar of a ruined chapel"
+ },
+ {
+  "id": "devils-support-mage-normal-a",
+  "pose": "He thrusts his gold goblet high, red light splashing over him, the other fist clenched, shouting heartily at the viewer.",
+  "movement": true,
+  "place": "At night, in a long timber feast hall with a fire pit"
+ },
+ {
+  "id": "devils-support-mage-normal-b",
+  "pose": "She stands with fists clenched under the red lantern held up by her tail, blocking the way and frowning stubbornly at the viewer.",
+  "movement": false,
+  "place": "On a foggy night, in a narrow cobbled street by the town gate"
+ },
+ {
+  "id": "devils-support-mage-elite-a",
+  "pose": "It squats and flicks glowing beads off its abacus horns with six arms, frowning at the viewer as if counting them up.",
+  "movement": false,
+  "place": "In the early evening, in a big stone granary stacked with sacks"
+ },
+ {
+  "id": "devils-support-mage-elite-b",
+  "pose": "She slashes her violin bow toward the viewer like a sword, glowing gold ink whipping off the strings, glaring over the black violin.",
+  "movement": true,
+  "place": "On a clear moonlit night, on the steps of a drained palace pool"
+ },
+ {
+  "id": "devils-support-mage-boss-a",
+  "pose": "He leaps and slams the great gold stamp down with his tail, decrees glowing around him, squinting at the viewer with contempt.",
+  "movement": true,
+  "place": "Late in the morning, in a grand council chamber with a long table"
+ },
+ {
+  "id": "devils-support-mage-boss-b",
+  "pose": "She holds out a platter of glowing pomegranates to the viewer, carving knife raised beside her, with an inviting, half-lidded gaze.",
+  "movement": false,
+  "place": "At golden sunset, in still air, in an orchard of old fruit trees"
+ },
+ {
+  "id": "devils-witch-shaman-normal-a",
+  "pose": "He creeps sideways with his iron snuffer raised, violet horn flames bending toward the viewer, muttering and scowling at them.",
+  "movement": false,
+  "place": "At midnight, in a low crypt with bone-filled shelves"
+ },
+ {
+  "id": "devils-witch-shaman-normal-b",
+  "pose": "It hunches with ragged wings half raised, its one huge eye casting a burning scarlet seal straight at the viewer.",
+  "movement": false,
+  "place": "On a grey, windy evening, on a dead tree by a crossroads"
+ },
+ {
+  "id": "devils-witch-shaman-elite-a",
+  "pose": "It bares the goat face in its belly and shakes its skull staff, both mouths croaking curses at the viewer.",
+  "movement": false,
+  "place": "At foggy twilight, in a ring of old standing stones"
+ },
+ {
+  "id": "devils-witch-shaman-elite-b",
+  "pose": "She turns her obsidian mirror on the viewer, flames burning inside it, and watches them over its rim with a sultry, dangerous stare.",
+  "movement": false,
+  "place": "On a hot, clear night, in a mud-brick courtyard with palm trees"
+ },
+ {
+  "id": "devils-witch-shaman-boss-a",
+  "pose": "It scuttles at the viewer on clawed arms, cover gaping, jagged pages snapping and black quills raised, its many eyes ravenous.",
+  "movement": true,
+  "place": "On a rainy night, in the great square of an empty town"
+ },
+ {
+  "id": "devils-witch-shaman-boss-b",
+  "pose": "She draws a burning violet thread tight between her golden spindle and her other hand, gazing at the viewer with poisonous tenderness.",
+  "movement": false,
+  "place": "At moonrise, in a round tower room overgrown with thorns"
+ },
+ {
+  "id": "devils-paladin-normal-a",
+  "pose": "He marches at the viewer behind his parchment-covered shield, black mace raised, sternly reciting his vows aloud.",
+  "movement": true,
+  "place": "On a cloudy, cold morning, on a wide moor with patches of snow"
+ },
+ {
+  "id": "devils-paladin-normal-b",
+  "pose": "She punches her black war fork into the air, glowing banner wings spread square, shouting orders with her proud eyes on the viewer.",
+  "movement": true,
+  "place": "At windy sunset, on the broken wall of a captured fort"
+ },
+ {
+  "id": "devils-paladin-elite-a",
+  "pose": "He swings the massive spiked censer in a great circle on its chain, red smoke trailing, staring sternly at the viewer.",
+  "movement": true,
+  "place": "At first light, in the pillared cloister of an old monastery"
+ },
+ {
+  "id": "devils-paladin-elite-b",
+  "pose": "She strides at the viewer, silver morning star swinging low beside her, glowing wine spilling from her raised black chalice, her gaze steely.",
+  "movement": true,
+  "place": "At dusk, in light rain, on a muddy road through a wooden palisade gate"
+ },
+ {
+  "id": "devils-paladin-boss-a",
+  "pose": "He descends slowly on vast scarlet wings, burning greatsword held point down before him, looking down on the viewer with serene authority.",
+  "movement": true,
+  "place": "At noon, with sun through storm clouds, above a great cathedral's steps"
+ },
+ {
+  "id": "devils-paladin-boss-b",
+  "pose": "She kneels behind her huge spiked iron wheel, golden embers falling from it, looking down at the viewer in sorrowful calm.",
+  "movement": false,
+  "place": "On a quiet, snowy evening, on an old pilgrim road between cliffs"
+ },
+ {
+  "id": "devils-animal-master-normal-a",
+  "pose": "He flies off the ground at the end of the leash as his fanged giant toad leaps at the viewer, yelling wildly.",
+  "movement": true,
+  "place": "On a wet, misty morning, in a reedy swamp with a plank path"
+ },
+ {
+  "id": "devils-animal-master-normal-b",
+  "pose": "She crouches low, shouting fiercely at the viewer, as her man-high iron-feathered rooster leaps over her head with its long spurs first.",
+  "movement": true,
+  "place": "On a sunny late afternoon, in a farmyard with straw and wooden barns"
+ },
+ {
+  "id": "devils-animal-master-elite-a",
+  "pose": "It leans hard on its iron rake, shoving the snapping molten-shelled tortoise at the viewer, scowling and snorting steam.",
+  "movement": true,
+  "place": "At night, in a big iron foundry with brick furnaces"
+ },
+ {
+  "id": "devils-animal-master-elite-b",
+  "pose": "She strokes the giant gold-chain viper as it strikes from her collar toward the viewer, her own face languid and icy.",
+  "movement": false,
+  "place": "On a pale, rainy morning, in a walled garden with a red pavilion"
+ },
+ {
+  "id": "devils-animal-master-boss-a",
+  "pose": "He cracks his barbed whip back over his head as the winged scarlet manticore springs ahead of him, glaring at the viewer.",
+  "movement": true,
+  "place": "On a blazing hot afternoon, in a deep canyon of red rock"
+ },
+ {
+  "id": "devils-animal-master-boss-b",
+  "pose": "She stands unflinching beneath her rearing, flame-maned nightmare and points her burning riding crop at the viewer with a haughty look.",
+  "movement": false,
+  "place": "On a clear, windy night, outside the long stone stables of a manor"
+ }
+]

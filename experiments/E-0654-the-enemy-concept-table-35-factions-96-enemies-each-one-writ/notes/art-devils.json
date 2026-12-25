@@ -1,0 +1,31 @@
+[
+ {
+  "id": "support-mage-elite-a",
+  "debuffed": {
+   "was": "It sits slumped and stares at the spread fingers of its six hands, hopelessly confused.",
+   "why": "Sits slumped on the ground; debuffed must still be on its feet"
+  }
+ },
+ {
+  "id": "rogue-elite-a",
+  "cry": {
+   "was": "He stamps a furious flamenco, one arm curved overhead, one bladed heel lifted high behind him, defiant.",
+   "why": "Directs single limbs; heel lifted high behind him contradicts the stamp"
+  }
+ },
+ {
+  "id": "hexer-elite-a",
+  "attack": {
+   "was": "It lunges low to the right, stabbing the sword-long needle down into a shadow on the ground.",
+   "why": "stabs a victim's shadow on the ground, bringing in the one hit"
+  },
+  "windup": {
+   "was": "It coils back to the left, one sword-long needle raised high overhead, coldly unblinking.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ }
+]
