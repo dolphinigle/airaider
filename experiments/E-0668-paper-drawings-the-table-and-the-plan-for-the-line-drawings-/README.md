@@ -19,13 +19,14 @@ The drawings behind a unit's facts (FT-127, [art-on-paper.md](../../docs/design/
 A proposal only: nothing is written by the table's writer and nothing is drawn yet. The page (`page.html`): https://claude.ai/artifact/KhvYTXzwHRmJWvWSKHgdaJ. Its 16 sample rows are Claude's, to show the shape of a row; the real writer never gets them.
 
 - **Count:** 1,566 = 810 mercs (9 x 2 x 45: 17 work skills, 28 styles) + 378 thralls (9 x 2 x 21) + 378 captives (the same 21). The groups are the unit table's own (E-0564 `tables/<race>-<gender>/rows/<group>.json`), so the writer sees the four or five people a drawing stands beside and what they carry.
-- **A row:** animal (of the race), thing of the job, plants, the picture in one plain sentence. The rest of the prompt is fixed text by kind, E-0663 `compose14.py`'s. One table, no second pass. A captive uses the thrall's row in its own state, so 1,188 rows.
+- **A row:** animal (of the race), thing of the job, plants, the picture in one plain sentence (a thrall's row has a second one for the captive). The rest of the prompt is fixed text by kind, E-0663 `compose14.py`'s. One table, no second pass. A captive uses the thrall's row in its own state, so 1,188 rows.
 - **Told to the writer:** the job is easy to guess; it makes sense at a glance (a real animal, wears nothing, holds no tools like a person); vary what it does, the angle and the thing; men's and women's feel different.
-- **Several animals a race** (*Claude's*): wolves, cats and dragons stay with their own races; the pools are on the page.
-- **A captive's animal goes to the lower left** (*Claude's*): the two buttons cover it at the right; the lower left is the emptiest paper on both captive pages.
-- **Steps:** three tables (wolfkin men, elf women, Western men), 12 drawings on the real page, the other 15 tables, the variety check (code counts, one read a gender), then all.
-- **Cost:** $0.108 a drawing on the API (E-0663): 12 for $1.30, all $169, over the budget of $80; so the bulk on the Codex subscription (resets 2026-12-30).
+- **Several animals a race** (point 2494), none shared between races (*Claude's*); wolfkin, catkin and dragonkin follow the unit table's breeds and heads. The proposed list is on the page (`const A` in `page.html`), waiting for the designer.
+- **Variety:** code counts each part (animals against the list, the same animal with the same thing, plants, one job's same thing and action in more than 3 of 9 races); then one AI read across the men and one across the women, the weaker of a pair written again, one more read of the new ones.
+- **A captive's animal stays at the right** like the others (point 2494).
+- **Steps** (point 2494): the animals approved; the table, wolfkin men first; the variety checks; then **54 drawings, one for each race, gender and kind** (mercs two-handed heavy, thralls and captives Melee); the other 1,512 later.
+- **Cost:** $0.108 a drawing on the API (E-0663): 54 for about $5.80; all $169, so the rest waits for tokens.
 
 ## Result
 
-Waiting for the designer: animals for elves, orcs and humans too? Is the row right? May the three tables be written and 12 drawn?
+Waiting for the designer: the animals for each race. Then the table is written.

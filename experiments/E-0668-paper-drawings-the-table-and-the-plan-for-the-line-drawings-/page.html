@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Paper drawings plan</title>
-<meta name="claude:search" content="A proposal for the line drawings printed behind the facts on a unit's page: how many there are, the table that says what each one shows, sample rows, the prompt each row turns into, and the steps and cost. Black woodcut drawings on white; pick a sample row to read its full prompt.">
+<meta name="claude:search" content="A proposal for the line drawings printed behind the facts on a unit's page: the animals proposed for each race, the one table that says what each drawing shows, sample rows with their prompts, how variety is checked, and the steps. Black woodcut drawings on white; pick a sample row to read its full prompt.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IM+Fell+DW+Pica&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fff,#15110f);--ink:light-dark(#191412,#f1ebe4);--soft:light-dark(#5d524c,#b8aca2);--line:light-dark(#191412,#6b5f57);--red:light-dark(#8c1c2c,#f08a93);--tint:light-dark(#f4ebe9,#241b19)}
@@ -24,72 +24,71 @@ select{font:500 17px "Alegreya Sans",sans-serif;height:46px;width:100%;max-width
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 
 <section class="band"><div class="in"><h1>One drawing for every race, gender, skill and kind</h1>
-<p>Each drawing keeps what you liked: a big animal of the race, in fine woodcut lines. New: the job is in it too. A cook's wolf is not a swordsman's wolf.</p>
+<p>A big animal of the race in fine woodcut lines, with the thing of the job beside it. Each race has five to seven animals for men and four to seven for women.</p>
 <div class="three"><figure><img class="dr" src="wolf-merc.jpg" alt="Woodcut of a wolf howling at the moon among pine branches"><figcaption><b>Merc:</b> free and proud</figcaption></figure><figure><img class="dr" src="wolf-thrall.jpg" alt="Woodcut of a wolf lying at rest, a chain winding through the pine branches"><figcaption><b>Thrall:</b> at rest, a chain in the plants</figcaption></figure><figure><img class="dr" src="wolf-captive.jpg" alt="Woodcut of a wolf looking straight out, bars and rope at the edges"><figcaption><b>Captive:</b> looks straight at you, bars and rope at the edges</figcaption></figure></div>
-<p class="soft" style="margin-top:12px">The accepted wolfkin men. They show race and kind, but not yet the job.</p></div></section>
+<p class="soft" style="margin-top:12px">The accepted wolfkin men. They show race and kind. The job comes next.</p></div></section>
 
-<section class="band red"><div class="in"><h2>1,566 drawings</h2><div class="nums">
-<div><b>810</b>mercs: 9 races × 2 genders × 45 (17 work skills, 28 fighting styles)</div>
-<div><b>378</b>thralls: 9 × 2 × 21 (17 work skills, 4 combat skills)</div>
-<div><b>378</b>captives: the same 21 as thralls</div></div>
-<p style="margin-top:20px">These are the same groups the unit table uses for mercs and thralls. So for each drawing the writer can see the four or five people it will stand beside, and what they carry.</p></div></section>
+<section class="band sec" id="animals"><div class="in"><h2>Proposed animals for each race</h2><p>The first ones named come most often. No two races share an animal, so the race stays clear. For each job the writer picks the one that fits.</p>
+<table class="stack"><thead><tr><th>Race</th><th>Men</th><th>Women</th></tr></thead><tbody id="a"></tbody></table>
+<p style="margin-top:16px">Wolfkin, catkin and dragonkin follow the breeds and heads you approved for our people, so a tiger can stand behind a tiger. Wolves are held to about half of the wolfkin drawings: grey, black and brown wolves all look the same in line art.</p></div></section>
+
+<section class="band red"><div class="in"><h2>54 drawings first, 1,566 in the end</h2><div class="nums">
+<div><b>54</b>now: 9 races × 2 genders × merc, thrall, captive. One fighting job each, about $5.80 on the API</div>
+<div><b>1,512</b>later, when there are tokens: every other work skill and fighting style</div></div>
+<p style="margin-top:20px">Until the rest are drawn, everyone of the same race, gender and kind shares one drawing. So a wolfkin cook has the greatsword wolf for now.</p></div></section>
 
 <section class="band"><div class="in"><h2>What the AI writes: one short row</h2>
-<div class="two"><div><p><b>Animal</b>, from the race. <b>Thing of the job</b>, one or two that the group's own people use. <b>Plants</b>. And <b>the picture</b>: one plain sentence that puts them together.</p>
-<p>The rest of the prompt is fixed text, the same for every drawing. So there is one table and no second pass.</p></div>
+<div class="two"><div><p><b>One table is enough: 1,188 rows.</b> Each row has the <b>animal</b>, the <b>thing of the job</b>, the <b>plants</b> and <b>the picture</b> in one plain sentence. A thrall's row has two sentences, one for the thrall and one for the captive.</p>
+<p>It is written in 18 parts, one per race and gender, 66 rows at a time, so the writer sees all of them side by side. The rest of the prompt is fixed text, so no second table is needed.</p></div>
 <div><p><b>What the writer is told</b></p><ul><li>The job is easy to guess from the picture.</li><li>It makes sense at a glance. The animal is a real animal: it wears nothing and holds no tools like a person.</li><li>Vary what the animal does, its angle and the thing beside it. The rows of one race are written side by side.</li><li>Men's and women's drawings feel different, in the animal's build and the plants. Free choice how.</li></ul></div></div></div></section>
 
 <section class="band sec"><div class="in"><h2>Sample rows</h2><p>Written by me to show what a row looks like. The real writer never sees them.</p>
 <table class="stack"><thead><tr><th>Who</th><th>Job</th><th>The picture</th><th>Plants</th></tr></thead><tbody id="t"></tbody></table></div></section>
 
 <section class="band"><div class="in"><h2>A row becomes this prompt</h2><label for="row">Pick a sample row</label><br><select id="row"></select><div id="p"></div>
-<p class="soft" style="margin-top:12px">In red: what changes. The rest is the text that drew the accepted wolves, with one line for the thing of the job and a new place for the captive's animal.</p></div></section>
+<p class="soft" style="margin-top:12px">In red: what changes. The rest is the text that drew the accepted wolves, with one line for the thing of the job.</p></div></section>
 
-<section class="band sec"><div class="in"><h2>Which animals</h2><p>A race has several animals, so 87 drawings don't all show the same one. Wolves, cats and dragons stay with their own races, so the race is still clear.</p>
-<table class="stack"><thead><tr><th>Race</th><th>Animals to pick from</th></tr></thead><tbody id="a"></tbody></table>
-<p class="soft" style="margin-top:14px">Animals for elves, orcs and humans are my suggestion. You were asked this before and it is still open.</p></div></section>
+<section class="band"><div class="in"><h2>How variety is checked</h2><div class="two"><div><p><b>Code counts, after each part</b></p><ul><li>How often each animal comes, against the list above.</li><li>The same animal with the same thing twice in one race.</li><li>The same plants too often.</li><li>One job shown with the same thing and the same action in more than 3 of the 9 races.</li></ul></div>
+<div><p><b>An AI reads, once for men and once for women</b></p><ul><li>All nine races side by side, job by job: is this the same picture again with another animal?</li><li>Then race by race: do too many just stand beside their thing?</li><li>The weaker one of a pair is written again. One more read of the new ones, then it stops.</li></ul></div></div></div></section>
 
-<section class="band"><div class="in"><h2>One fix: the captive's animal moves left</h2><p>On a captive's page the two big buttons cover the animal. The empty paper is at the lower left, so it goes there. Mercs and thralls stay as they are.</p>
-<div class="shot"><img src="page-captive.jpg" alt="A captive's page; the wolf's head is hidden behind the facts at the upper right"><div class="box" style="left:73.5%;top:14%;width:17%;height:25%;border-color:#8c1c2c"><span style="background:#8c1c2c">head now</span></div><div class="box" style="left:47%;top:58%;width:26%;height:32%;border-color:#14606b"><span style="background:#14606b">animal here</span></div></div></div></section>
+<section class="band sec"><div class="in"><h2>Steps</h2><ol>
+<li><b>You approve the animals.</b></li><li><b>Write the table,</b> starting with wolfkin men. I check that part before the other 17.</li><li><b>Variety checks</b> and fixes. You get the counts and a few samples.</li><li><b>Draw the 54.</b> Mercs use two-handed heavy. Thralls and captives use Melee, because they have no fighting styles.</li><li><b>Later:</b> draw the rest from the same table.</li></ol></div></section>
 
-<section class="band sec"><div class="in"><h2>Steps</h2><div class="two"><ol>
-<li><b>Write three tables first:</b> wolfkin men, elf women, Western men. One animal race, one beauty race, one human. 66 rows each: a captive uses the thrall's row.</li>
-<li><b>Draw 12 of them</b> and put them on the real page for you to judge.</li>
-<li><b>Write the other 15 tables</b> on your OK. All 18 are 1,188 rows.</li>
-<li><b>Variety check</b> on the text: code counts animals, things and plants; then one read across all men and one across all women.</li>
-<li><b>Draw the rest.</b> Code checks each is pure black on white and not too dense. Haiku looks at a sample and names the animal and the job without being told.</li>
-<li><b>Colour</b> is done by the game as now: the unit's three colours, dealt over the lines.</li></ol>
-<div><p><b>Cost</b></p><table><tbody><tr><td>All the text</td><td>Claude subscription</td></tr><tr><td>12 pilot drawings on the API</td><td>$1.30</td></tr><tr><td>All 1,566 on the API</td><td>$169, more than the $80 budget</td></tr><tr><td>All 1,566 on Codex</td><td>subscription, after it resets on 30 December</td></tr></tbody></table>
-<p style="margin-top:16px">I suggest the pilot on the API now and the rest on Codex.</p></div></div></div></section>
-
-<section class="band red"><div class="in"><h2>For you to decide</h2><ol><li>Are animals right for elves, orcs and humans too?</li><li>Is the row right: animal, thing of the job, plants, one sentence?</li><li>May I write the three pilot tables and draw 12 for about $1.30?</li></ol></div></section>
 
 <script>{
 const R=[['Wolfkin man','merc','Two-handed heavy','A great wolf strides past a greatsword driven deep into the ground.','pine branches and thistles'],
-['Wolfkin man','merc','Bow','A wolf leaps over a fallen log, a longbow and a quiver of arrows lying against it.','ferns and pine branches'],
-['Wolfkin man','merc','Fire','A wolf howls, its mane turning into flames.','pine cones and drifting embers'],
-['Wolfkin man','merc','Cooking','A big wolf steals a loaf from a bread basket beside a steaming stewpot.','bay leaves, garlic and onions'],
+['Wolfkin man','merc','Bow','A husky leaps over a fallen log, a longbow and a quiver of arrows lying against it.','ferns and pine branches'],
+['Wolfkin man','merc','Fire','A fox leaps, its long tail turning into flames.','pine cones and drifting embers'],
+['Wolfkin man','merc','Cooking','A big Samoyed steals a loaf from a bread basket beside a steaming stewpot.','bay leaves, garlic and onions'],
 ['Wolfkin man','merc','Lore','An old wolf lies on a heap of books, one paw on an open scroll.','ivy and oak leaves'],
-['Wolfkin man','thrall','Mining','A wolf rests its head on its paws beside a pickaxe and a pile of ore.','ferns and moss'],
-['Wolfkin man','captive','Mining','A wolf sits up behind a pickaxe and a pile of ore and looks straight out of the sheet.','ferns and moss'],
+['Wolfkin man','thrall','Mining','A German shepherd rests its head on its paws beside a pickaxe and a pile of ore.','ferns and moss'],
+['Wolfkin man','captive','Mining','A German shepherd sits up behind a pickaxe and a pile of ore and looks straight out of the sheet.','ferns and moss'],
 ['Catkin man','merc','Roguery (the Salon)','A tiger lounges on silk cushions beside a wine jug and two goblets.','roses and trailing ribbons'],
 ['Dragonkin woman','merc','Fire','A slender dragon breathes a long curl of flame around a burning brazier.','fire lilies'],
 ['Elf woman','merc','Bow','A white hind looks back over her shoulder, a recurve bow hanging from the branch above her.','willow leaves and wood anemones'],
 ['Orc man','merc','Smithing','A massive boar stands behind an anvil, a sledgehammer leaning against it.','thorn branches and oak leaves'],
-['Northern woman','merc','Holy','A snow owl glides down with wide wings, sunrays spreading behind her.','juniper with berries'],
+['Northern woman','merc','Holy','A white reindeer stands on a rise, sunrays spreading behind her antlers.','juniper with berries'],
 ['Eastern woman','thrall','Tailoring','A crane stands in a fall of woven silk beside a weaving shuttle.','plum blossom branches'],
 ['Southern man','thrall','Negotiation','A camel kneels beside an open ledger and a stack of coins.','date palm leaves'],
 ['Western man','merc','Cooking','A rooster crows on the edge of a table with a tall pie and a rolling pin.','wheat and poppies'],
 ['Western woman','merc','Weapon and shield','A falcon spreads her wings on top of a round shield, a sword leaning behind it.','climbing roses']];
-const A=[['Wolfkin','wolves of every build and age'],['Catkin','men: lions, tigers, panthers, lynxes; women: long-haired cats, lynxes, snow leopards'],['Dragonkin','dragons, heavy and horned for men, slender for women; crocodiles for the crocodile men\u2019s groups'],['Elf','stag, hind, owl, swan, fox, hare'],['Orc','boar, bison, rhinoceros, ram, vulture'],['Northern','bear, snow owl, elk, raven, walrus'],['Eastern','crane, carp, monkey, red panda, pheasant'],['Southern','camel, peacock, elephant, cobra, ibis'],['Western','war horse, falcon, rooster, bull, badger']];
+const A=[['Wolfkin','wolf, husky, German shepherd, fox, Doberman, Samoyed, jackal','wolf, fox, husky, borzoi, Samoyed'],
+['Catkin','tiger, lion, snow leopard, panther, leopard, house cat, lynx','long-haired cat, house cat, lynx, leopard, caracal, lioness, tigress'],
+['Dragonkin','horned dragon, winged dragon, long Eastern dragon, crocodile, T-rex','slender long-necked dragon, winged dragon, long Eastern dragon, sea dragon with fins'],
+['Elf','stag, owl, unicorn, hare, hawk, marten','hind, swan, owl, unicorn, hare, nightingale'],
+['Orc','boar, bison, rhinoceros, ram, vulture, ox','bison, boar, rhinoceros, mountain goat, vulture'],
+['Northern','bear, elk, raven, walrus, billy goat','bear, raven, reindeer, ermine, seal, snow goose'],
+['Eastern','carp, monkey, giant panda, crane, water buffalo, toad','crane, phoenix, red panda, carp, pheasant, mandarin duck'],
+['Southern','elephant, camel, cobra, oryx, baboon','peacock, gazelle, cobra, elephant, ibis, parrot'],
+['Western','war horse, bull, eagle, rooster, badger','mare, falcon, dove, badger, hedgehog, hen']];
 const K={merc:'Laurel twigs are woven into the plants.',thrall:'The animal is at rest and free: it wears nothing and is tied to nothing. Apart from it, an iron chain of big links winds in and out among the plants like a vine, along the right and the bottom edge and up to the upper left corner, and never touches the animal.',captive:'A few upright iron bars, wide apart, stand along the right edge and the top edge of the sheet, bent and overgrown by the plants, and a thick knotted rope winds through the plants along the edges.'};
 const $=i=>document.getElementById(i);
 $('t').innerHTML=R.map(r=>`<tr><td>${r[0]}, ${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td><td>${r[4]}</td></tr>`).join('');
-$('a').innerHTML=A.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
+$('a').innerHTML=A.map(r=>`<tr><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('');
 $('row').innerHTML=R.map((r,i)=>`<option value="${i}">${r[0]}, ${r[1]}, ${r[2]}</option>`).join('');
 const show=()=>{const r=R[$('row').value];$('p').innerHTML=`A decoration for the background of a sheet of paper, 1:1 square, seen flat: a line drawing like a fine old woodcut. <b>${r[3]}</b> Around the edges grow <b>${r[4]}</b>. <b>${K[r[1]]}</b>
 
-The animal is very large, in the <b>${r[1]==='captive'?'lower left':'right'} half</b> of the sheet${r[1]==='captive'?'':'; its head is in the middle of its height'}, its face clear and easy to know. The things beside it are large and simple. The lowest tenth of the sheet holds only plants. The plants grow from there along the right edge, the bottom edge and up into the upper left corner, in long elegant curves; the drawing reaches all four edges. Clear confident lines, open and airy: much of the sheet stays empty white between them, no large filled areas.
+The animal is very large, in the right half of the sheet; its head is in the middle of its height, its face clear and easy to know. The things beside it are large and simple. The lowest tenth of the sheet holds only plants. The plants grow from there along the right edge, the bottom edge and up into the upper left corner, in long elegant curves; the drawing reaches all four edges. Clear confident lines, open and airy: much of the sheet stays empty white between them, no large filled areas.
 
 The drawing is printed with one ink, pure black, on pure white: no grey, no shading, no colour.
 
