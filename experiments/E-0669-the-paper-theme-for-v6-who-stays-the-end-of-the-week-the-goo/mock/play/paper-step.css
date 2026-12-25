@@ -1,0 +1,4 @@
+/* E-0662's small Prestige step on paper: a paper note between two printed strips in Prestige's violet, dark ink; its loot cards and what it does stay */
+#p.panel{background:var(--strip) 0 0/44px auto repeat-y,var(--strip) 100% 0/44px auto repeat-y,var(--ground) center/1400px 800px;border:0;border-radius:3px;color:#2b2218;padding:92px 96px 40px;box-shadow:0 16px 46px #000c}
+.top{background:#f6edd8;border:4px solid #6b3da0;color:#3d1f6b;box-shadow:0 5px 14px #0008;font-weight:800}
+.m{color:#1d5a2c;font-weight:800}.m s{color:#6a5a45}.go{background:linear-gradient(#2f7a40,#1d5a2c);border:0;color:#fff;box-shadow:0 4px 9px #0006}.go:hover{filter:brightness(1.12)}

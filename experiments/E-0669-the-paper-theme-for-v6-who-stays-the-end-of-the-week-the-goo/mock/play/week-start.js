@@ -1,0 +1,3 @@
+// the page's hashes: #merc, #thrall (the two weeks the accepted pictures show), #calm
+{ const h = location.hash.slice(1), k = h === 'thrall' ? 'thrall' : 'merc'; document.querySelector(`[data-kind=${k}]`).click(); MOCK.open(...(k === 'merc' ? [42, 11] : [15, 43])); if (h === 'calm') document.getElementById('calm').click();
+const fit2 = () => { const z = Math.min(innerWidth / 1600, innerHeight / 900), s = document.getElementById('stage'); s.style.transform = `scale(${z})`; s.style.left = (innerWidth - 1600 * z) / 2 + 'px'; s.style.top = (innerHeight - 900 * z) / 2 + 'px'; }; addEventListener('resize', () => setTimeout(fit2, 30)); setTimeout(fit2, 60); }
