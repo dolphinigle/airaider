@@ -30,11 +30,11 @@ This page lists and points. The rules that the pictures settle live in one home 
 | v6 rooms from the new one-sentence concepts, each empty and with its people. Tier 3: the Minstrels' Taproom, the Well-Run Contracts Office, the Master Mage's Study, the Comfortable Captive Yard (a balcony), the Iron Prison (behind its bars). Underground: the Stone Dock (tier 2), the Captive Grounds (tier 4) | `rooms/t3-{minstrels-taproom,contracts-office,mage-tower,captive-yard,prison}-{empty,people}.jpg`, `rooms/t2-dock-underground-*`, `rooms/t4-captive-yard-underground-*` (14) | pt 2488, "all of them look good"; the study pt 2492; the last four pt 2532, "rooms are very rich now, very good" | [E-0648](../../experiments/E-0648-place-art-one-concept-line-for-each-of-the-53-buildings-side/README.md) | [Room concept samples](https://claude.ai/artifact/SawwujcZJRtiKL6V4tRMkD) |
 | The rarity look: the unit card with its painted rarity band and wash (six words), and the thirteen tiers with the "+" tiers striped | `rarity/rarity-card-six-words.jpg`, `rarity/rarity-card-thirteen-tiers.jpg` | pts 2094, 2099 | E-0624 (P5, H4) | Unit cards: clean paper, the half stars |
 | A quest from first steps to homecoming: The Sky Isles | `quest/sky-isles-A..G-*.jpg` (7) | pt 1829 | [E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md) | the [Sky Isles page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) |
-| Opening an unknown: the reveal screen (6), who stays (3), the covers of mercs, captives and relics (9), the foyer in six tiers (6) | `opening/*.jpg` (24), samples in `opening/samples/` | covers pts 2275, 2284, 2295; foyer pt 2298; reveal screen pt 2365; who stays pts 2329, 2332 | [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md) rounds 40 to 42 | Pictures and playable mock: https://claude.ai/artifact/HRgxCMeD6AUtjbQhS2joHN |
+| Opening an unknown: the reveal screen (6), who stays, on paper (4), the covers of mercs, captives and relics (9), the foyer in six tiers (6) | `opening/*.jpg` (25), samples in `opening/samples/` | covers pts 2275, 2284, 2295; foyer pt 2298; reveal screen pt 2365; who stays pt 2549 (pts 2329, 2332, 2496, 2505) | [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md) rounds 40 to 42 | Pictures and playable mock: https://claude.ai/artifact/HRgxCMeD6AUtjbQhS2joHN |
 | The relic page: a relic picked, a person picked | `relics/relic-page-1-relic-picked.jpg`, `relics/relic-page-2-person-picked.jpg` (2) | pt 2351 (pts 2335, 2338, 2346, 2349) | [E-0657](../../experiments/E-0657-the-relic-page-for-v6-a-playable-mock-with-ninety-sample-sub/README.md) round 4 | [The relic page](https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF): Pictures, and the playable mock |
 | The lootbox: the list in the Warehouse (1), the opening (9), fifteen boxes cut out, closed and open | `lootbox/*.jpg` (10), `lootbox/boxes/` | pts 2379, 2381 (pts 2356, 2366, 2372, 2373) | [E-0647](../../experiments/E-0647-reveals-loot-chests-and-tickets-first-concept-drafts/README.md) rounds 2 to 4 | [Loot drafts](https://claude.ai/artifact/KFmaW5giDvY8AyfA62CZAb): Play it, and Pictures |
 | Loot on cards everywhere: found on a quest, the quest's end, any other prize (3); the small cards on the quest screens, mid-quest and the end of week (13, the old files replaced) | `loot/*.jpg` (3); `screens/quest-1..4`, `midquest-1..7`, `week-1..2` | pts 2386, 2388 (pts 2383, 2384) | [E-0661](../../experiments/E-0661-loot-on-cards-everywhere-rarity-on-the-quest-notices-a-find-/README.md) round 2 | [Loot on cards](https://claude.ai/artifact/4S1mCUvFRCeP1CSZGH8xLW) |
-| The Prestige screens: the menu (4), a tier's painting by the AI (2), a small step (3), a major tier (2), and four art pieces | `prestige/*.jpg` (11), `prestige/pieces/` | pt 2403 (pts 2391, 2393, 2394, 2399, 2400) | [E-0662](../../experiments/E-0662-prestige-screens-for-v6-the-menu-a-small-step-and-a-major-ti/README.md) rounds 2 to 5 | [Prestige screens](https://claude.ai/artifact/Y8M1Y8ypMff2twWTcLZG2J) |
+| The Prestige screens: the menu (4), a tier's painting by the AI (2), a small step on its tier's paper (4), the twenty papers empty, a major tier (2), and four art pieces | `prestige/*.jpg` (12), `prestige/papers/` (20), `prestige/pieces/` | pts 2403, 2509, 2550 (pts 2391, 2393, 2394, 2399, 2400) | [E-0662](../../experiments/E-0662-prestige-screens-for-v6-the-menu-a-small-step-and-a-major-ti/README.md) rounds 2 to 5 | [Prestige screens](https://claude.ai/artifact/Y8M1Y8ypMff2twWTcLZG2J) |
 | A unit's own page: merc, thrall, captive (6), the woodblock strips beside the portrait (27 pieces, 3 sheets) and the relics' own, for rows in lists (9 pieces, 1 sheet; pt 2544) | `merc/unit-page-1..6-*.jpg`, `merc/strips/` | pts 2486, 2487, 2489 (interface pts 2414, 2415; look pts 2442, 2472, 2473, 2482, 2485) | [E-0663](../../experiments/E-0663-a-merc-s-full-page-for-v6-first-concept-pictures/README.md) | [A mercenary's page](https://claude.ai/artifact/V3JDYk6TTZHFVVDe7s8ad8): working screens |
 | Art on paper: the line drawings behind the facts (always woodcuts, pt 2516; 11 early ones, 810 to draw) | `paper/*`, `paper/drawings/` | pts 2472, 2476 | E-0663; [art-on-paper.md](art-on-paper.md) | the same page |
 
@@ -269,7 +269,7 @@ What the other buildings add:
 | `screens/building-15-gate.jpg` | Prestige only: the four gates, the last for sale. |
 | `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | Six a sheet, man then woman: 1 northerner, westerner, easterner; 2 southerner, elf, orc; 3 wolfkin, catkin, dragonkin. |
 
-### Opening an unknown: the reveal screen, who stays, the covers of mercs, captives and relics, and the foyer (24)
+### Opening an unknown: the reveal screen, who stays, the covers of mercs, captives and relics, and the foyer (25)
 
 Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295; E-0650; playable mock https://claude.ai/artifact/HRgxCMeD6AUtjbQhS2joHN). A merc from a ticket waits wholly hidden under a cloak, standing or sitting. **Settled: the covers, the outline and the place (the foyer, pt 2298).** Six foyers, because v6 has six tiers (pt 2303). **The reveal screen is accepted too (pt 2365; drawn for at most five, pts 2356, 2362), its rules below the table, and so is the page after it, where the player decides who stays (pt 2332).** The mock's motions and scripts for the session that builds it: [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md), "Handover".
 
@@ -281,9 +281,10 @@ Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295;
 | ![reveal 4](../img/concept-art/opening/reveal-4-four-star-relic.jpg) `opening/reveal-4-four-star-relic.jpg` | A 4-star relic's card, with its bonuses |
 | ![reveal 5](../img/concept-art/opening/reveal-5-five-star-recruit.jpg) `opening/reveal-5-five-star-recruit.jpg` | A 5-star recruit's card, the same, grander, in gold |
 | ![reveal 6](../img/concept-art/opening/reveal-6-end.jpg) `opening/reveal-6-end.jpg` | The end: all five side by side, their lines above them, a card of facts under each |
-| ![stays 1](../img/concept-art/opening/stays-1-recruit.jpg) `opening/stays-1-recruit.jpg` | Who stays: a recruit's full card, Dismiss or Hire; everybody waiting in the list, recruits and captives together |
+| ![stays 1](../img/concept-art/opening/stays-1-recruit.jpg) `opening/stays-1-recruit.jpg` | Who stays, on paper: a recruit's full card, Dismiss or Hire; everybody waiting in the list, recruits and captives together |
 | ![stays 2](../img/concept-art/opening/stays-2-captive.jpg) `opening/stays-2-captive.jpg` | The same page on a captive: Let go or Capture |
-| ![stays 3](../img/concept-art/opening/stays-3-marked.jpg) `opening/stays-3-marked.jpg` | Two are marked to leave when the week ends; the button is Undo |
+| ![stays 3](../img/concept-art/opening/stays-3-marked.jpg) `opening/stays-3-marked.jpg` | Some are marked to leave when the week ends; the button is Undo |
+| `opening/stays-4-no-bed-free.jpg` | No bed or pen is free |
 | ![covers 1](../img/concept-art/opening/covers-1.jpg) `opening/covers-1.jpg` | Standing: Melee, Athletics, Magic, Cooking |
 | ![covers 2](../img/concept-art/opening/covers-2.jpg) `opening/covers-2.jpg` | Standing: Survival, Doctor, Smithing, Roguery |
 | ![covers 3](../img/concept-art/opening/covers-3.jpg) `opening/covers-3.jpg` | Standing: Wolfkin, Elf, Northern human, Dragonkin |
@@ -303,7 +304,7 @@ Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295;
 - **The order** (*Claude's*): everyone below 4 stars at the same moment, then the 4 stars, then the 5 stars, one after another; a click ends a card.
 - **Nothing is decided here:** no hire, dismiss, wage, gold or tick. No "Go to ..." buttons (pt 2362); relics are simply kept.
 
-**Who stays is to be redone on paper, like a unit's page (pt 2496);** what it shows, below, stays.
+**Who stays is on paper, final (pts 2496, 2505, 2549; FT-131):** the left side and the facts of [a unit's own page](#a-units-own-page-notes-for-the-v6-implementor-ft-124), and the list on a sheet of its own with its own filters: a wood carving at each row's left end, the kind's painted shield at the right. Working mock: [On paper](https://claude.ai/artifact/L4we8vZU3cTgYLPssDck28), tab "Who stays"; code `mock/play/stays.html` in [E-0669](../../experiments/E-0669-the-paper-theme-for-v6-who-stays-the-end-of-the-week-the-goo/README.md) (`#captive`, `#marked`, `#full`). What it shows is settled below; where the two differ in looks, this paper version holds.
 
 **Who stays, the page after it (pts 2319, 2321, 2323, 2325, 2329, 2332):** where the player hires, dismisses, captures and lets go. The reveal has no button to it any more (pt 2362); where it is opened from is settled with the interface.
 - **Only the newcomers,** recruits and captives together in one list, built for very many of them; the player's own people and rooms are not on it, only the count of beds and pens.
@@ -412,7 +413,7 @@ H is the figure from head to feet, never the sprite's canvas, which has empty ma
 
 ### The relic page: notes for the v6 implementor
 
-**On paper since pts 2540, 2541 (E-0669).** The relic list and the people list are plain handmade sheets; each row is a thin-outlined box with a small wood carving at its left end in the rarity's colour, the relics with a carving of their own, also on the small picture of the relic a person carries (pt 2546) ([art-on-paper.md](art-on-paper.md), "A list of people or relics"). Only the big card in the middle has a woodcut, behind its words, in its rarity's colour, printed fainter than in the picture. A thrall's row has a pale slate-blue wash, the chosen person's a gold one.
+**On paper since pts 2540, 2541 (E-0669).** The relic list and the people list are plain handmade sheets; each row is a thin-outlined box with a small wood carving at its left end in the rarity's colour, the relics with a carving of their own, but none on the small square of the relic a person carries (pt 2551) ([art-on-paper.md](art-on-paper.md), "A list of people or relics"). Only the big card in the middle has a woodcut, behind its words, in its rarity's colour, printed fainter than in the picture. A thrall's row has a pale slate-blue wash, the chosen person's a gold one.
 
 Accepted (pts 2338, 2346, 2349, 2351; E-0657). The playable mock https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF is the reference for behaviour, its code in E-0657 `mock/app.js`. The rules of relics themselves: [relics.md](relics.md).
 
@@ -520,7 +521,7 @@ Accepted as working screens (D-1103 point 2403): open [the page](https://claude.
 | ![the menu](../img/concept-art/prestige/menu-1.jpg) `prestige/menu-1.jpg` | The menu as it opens, at the tier the company holds |
 | `prestige/menu-2-earlier.jpg`, `menu-3-future.jpg` | Scrolled to past tiers ("Earlier") and to coming ones |
 | `prestige/menu-4-painting.jpg`, `menu-5-ai-painting.jpg` | A painting opened: the game's own picture, and the AI's |
-| ![a small step](../img/concept-art/prestige/step-1-manpower.jpg) `prestige/step-1-manpower.jpg` | A small step with manpower; `step-2-prize.jpg` a prize only, `step-3-two-steps.jpg` two in one week |
+| ![a small step](../img/concept-art/prestige/step-1-manpower.jpg) `prestige/step-1-manpower.jpg` | A small step with manpower; `step-2-prize.jpg` a prize only, `step-3-two-steps.jpg` two in one week, `step-4-twenty-papers.jpg` all twenty papers |
 | ![a major tier](../img/concept-art/prestige/tier-1.jpg) `prestige/tier-1.jpg` | A new tier; `tier-2-late.jpg` with 36 mercs |
 
 **The menu**
@@ -530,7 +531,7 @@ Accepted as working screens (D-1103 point 2403): open [the page](https://claude.
 - **The painting is the player's own fort** as it stood when the tier was reached, a picture the game takes at that moment (pt 2394); a click opens it large with its week. **A tier not reached is fully draped** (`pieces/cloth.webp` over `pieces/frame.webp`; pt 2393).
 - **"AI paint"** on an opened painting: FT-120, a romantic oil (pt 2403); "Screenshot" brings the game's picture back.
 
-**A small step:** a small popup over the screen the player is on, its prize on a loot card, manpower as a number that goes up (pts 2391, 2393).
+**A small step:** a small popup over the screen the player is on, its prize on a loot card, manpower as a number that goes up (pts 2391, 2393). **It is a printed sheet, one for each of the twenty Prestige tiers (pts 2507, 2509, 2550):** `prestige/papers/NN-NAME.webp` (2048 square, ready to use; the plain middle two thirds hold the facts), poor grey twigs for Unknown to gold phoenixes for Legendary. Code: E-0669 `mock/play/step.html` (`#1` to `#20`, `#all`). Tiers past 20 have no paper yet.
 
 **A major tier:** the gallery (`pieces/tier-gallery.webp`): the company's mercs, most or all, stand there as their celebrate sprites at their real heights, faces free; the cloth falls off the new painting; the tier's name, its level, the manpower (pt 2391). *Claude's:* mercs only, no thralls. The tier's gift is not here: it comes with the tier's own event when the new week opens (pt 1604).
 

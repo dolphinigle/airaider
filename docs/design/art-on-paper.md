@@ -98,7 +98,7 @@ Strength 3 (lines 20%, tint 3%) is accepted too, for a place where 2 is still to
 
 ## A list of people or relics (points 2540, 2541)
 
-**Rule (point 2545): a horizontal merc card always has the wood carving at its left end,** on every screen. So do a thrall's, a captive's and a relic's, each with its own carving. **The relic a merc carries has it as well, inside the merc's card** (point 2546): on the unit's own page at the left end of the relic's card, in a row as a narrow strip at the left edge of the relic's small picture. The upright card keeps its painted band instead.
+**Rule (point 2545): a horizontal merc card always has the wood carving at its left end,** on every screen. So do a thrall's, a captive's and a relic's, each with its own carving. **The relic a merc carries has it as well, inside the merc's card** (point 2546): on the unit's own page, at the left end of the relic's card. A square picture, such as the small one of the relic a person carries on the relic page, has none (point 2551). The upright card keeps its painted band instead.
 
 **Plain paper, and a small wood carving at the left end of each row,** as in Who stays: a strip about 20 px wide over the row's whole height, its ground in the rarity's colour, striped in two for a half star. Laurel for a merc, chain for a thrall, bars and rope for a captive, treasures (jewel, ring, goblet, key) for a relic: `docs/img/concept-art/merc/strips/KIND-RARITY[-half].webp`. No picture behind the rows. A wash on a row means something: a thrall's is pale slate-blue, the chosen one's gold. The quest's unit selector, whose cards are opaque, keeps its one woodcut behind them all (point 2534).
 

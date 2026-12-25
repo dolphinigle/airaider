@@ -2,10 +2,10 @@
 id: E-0669
 title: The paper theme for v6: who stays, the end of the week, the goods list and the small Prestige steps on paper
 date: 2026-12-25
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do the screens the designer wants on paper (D-1103 points 2496, 2497) work there with their settled content?
-verdict:                  # one line, filled in when done: the answer
+verdict: Yes. Paper carries every one of them; a brown woodcut lies behind the facts where nothing is greyed out, a small wood carving marks each row of a list. # one line, filled in when done: the answer
 decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -40,8 +40,12 @@ Working screens in `mock/play/`, one page: https://claude.ai/artifact/L4we8vZU3c
 
 ## Verdict
 
-The relic screens are accepted (point 2544), with the relics' wood carving; the relic each person carries got its own small one after that (point 2546, `strip_sel.py` `WORN`). The goods list is accepted. The Prestige step is accepted, its twenty papers wait for a look. Waiting: Who stays with its separate list.
+All of it is accepted: the end of the week as concept art in brown (point 2529), who to send and the relic page (points 2534, 2544, 2549), Who stays with its list on a separate sheet (point 2549), the goods list on plain paper with a woodcut behind its top row (points 2504, 2536, 2543), the Prestige step with all twenty papers (points 2509, 2550). Saved in `docs/img/concept-art/` (`screens/week-1`, `quest-2`, `fort-2`, `fort-6`; `relics/`; `opening/stays-1..4`; `prestige/step-*`, `prestige/papers/`), notes for the v6 implementor in [concept-art.md](../../docs/design/concept-art.md), the build is FT-131.
+
+A carving on the small square of a carried relic was tried and is out: carvings are for horizontal cards (point 2551).
+
+**Lesson:** a drawing goes behind the facts over the whole paper, never beside or below them in room of its own; it goes only where nothing is greyed out; in a list one small carving at each row's end does more than any picture behind it.
 
 ## Next
 
-Once accepted: pictures to `docs/img/concept-art/`, notes for the v6 implementor.
+Nothing here. Not done: the working end-of-week screen (`week.html`) still has its older look, not the accepted picture's sheets and woodcuts; papers for tiers past 20.
