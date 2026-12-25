@@ -24,7 +24,7 @@ Three Opus readers read v5's code in full (the 45 files of `v5/src/web/screens/`
 
 ## Result
 
-First 183 things; after the designer's corrections (point 2567) 175: 79 to do, 20 done in part, 55 done, 7 drawn in other work, 4 later, 10 that need no picture.
+First 183 things; after the designer's corrections (points 2567, 2574) 174: 79 to do, 19 done in part, 55 done, 7 drawn in other work, 4 later, 10 that need no picture.
 
 - **What the first list got wrong:** it called the element Chaos (the player sees Dark, D-0561), it missed the 90 first-time faction events of point 1657, it listed the old entrance beside the Gate, and it had a lost quest's end and the Items tab as to do although point 2389 says neither needs a picture. All four stood in the records: code alone does not say what was ruled since.
 - Nothing at all is drawn for: the title screen and starting a game, the Market. Of factions only small marks and one envoy.

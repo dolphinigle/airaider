@@ -1125,3 +1125,9 @@ The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form 
 - A finished path is kept for good, across games, and raises the avatar's Build budget (points 904, 907: 30 points, 100 with everything).
 - It replaces v5's strip "Prestige building next" and the separate tutorial (FT-084). The first autumn's event on winter stays (point 2012).
 - To design: the paths and goals, the points each gives, which show at once, the page with all paths (concept art to do). The ordinary achievements are FT-002, after Early Access.
+
+## FT-133 — v6: build the homecoming with each merc's XP above the prizes
+
+**Status:** open, v6 · **Reported:** 2026-12-25 (D-1103 points 2570, 2574)
+
+The designer (2026-12-25), verbatim: "yup looks good. pls record as final concept art for this." One screen: a row of XP cards, the prizes, the squad evenly apart on the floor of the Gate's room. **Start at [concept-art.md, "Loot on cards everywhere"](design/concept-art.md#loot-on-cards-everywhere-notes-for-the-v6-implementor-ft-119),** the homecoming's lines.

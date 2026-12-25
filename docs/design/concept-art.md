@@ -520,7 +520,7 @@ One loot card, two sizes, wherever the player sees loot (D-1103 points 2383, 238
 | Picture | Shows |
 |---|---|
 | ![found on a quest](../img/concept-art/loot/found-on-a-quest.jpg) `loot/found-on-a-quest.jpg` | A check's prize is won: the large card rises, then flies to its place in the strip |
-| ![the quest's end](../img/concept-art/loot/quest-end.jpg) `loot/quest-end.jpg` | The squad home at the Gate, everything won on large cards over it |
+| ![the quest's end](../img/concept-art/loot/quest-end.jpg) `loot/quest-end.jpg` | The squad home at the Gate: each merc's XP in a row at the top, under it everything won on large cards, the squad on the floor (pt 2574) |
 | ![any other prize](../img/concept-art/loot/any-other-prize.jpg) `loot/any-other-prize.jpg` | A prize from elsewhere (Prestige, an event, a request): one card over the screen the player is on, where it came from above it, "Take" |
 
 - **The small card:** cream parchment, taller than wide, the painted band and the wash in the rarity's colour ([ui-language.md](ui-language.md) section 2), the picture, and at the foot the count (goods) or the stars. No name; it shows on hover. A "+" tier's band is striped as everywhere.
@@ -529,6 +529,12 @@ One loot card, two sizes, wherever the player sees loot (D-1103 points 2383, 238
 - **A captive, recruit or relic is always under its cover,** never a face; only a runaway thrall, whom the company knows, shows the face.
 - *Claude's:* the band of a unit or a lootbox is its star's colour, as on the covers and the boxes; of anything else its rarity tier (`Drop.tier`), so a 2-star item can be blue.
 - *Claude's:* in the mid-quest strip a reward not won yet is dim; won, it is bright. The quest's end shows its cards face up, since the notice has already told what they are; a lootbox stays closed and goes to wait in the Warehouse.
+- **The homecoming, top to bottom** (pts 2570, 2574, FT-133):
+  - **A paper card a merc, in the squad's order from left to right:** the wood carving in the rarity's colour (pt 2545), the portrait with the level, the name, the XP bar. The three cases: plain XP, "+38" and the part just gained brighter; a new level, a gold "Level 9", the bar begun again, the card glowing; held back by Morale, a red padlock with "29 / 32" (Morale now, Morale needed) and a full bar.
+  - **The prizes** on large cards under them.
+  - **The squad on the floor of the Gate's room, evenly apart over the whole width, the rightmost turned left to the others.** Their lines are speech bubbles that stay. "Continue" is small in the corner.
+  - *Claude's, for the build:* the mercs walk in, then the XP cards fill one after the other as in v5 (`present/Homecoming.tsx`), then the prizes land. A squad of one or two keeps the same card size, centred.
+  - **In the picture only:** Hesk is turned three quarters, in the game he plainly faces left; Maren laughs although she is held back.
 - **No picture needed** (pt 2389): a lost quest's end (rare) and the Warehouse's Items tab (obvious from the rest).
 - **In the pictures only:** the find's route marker does not match its check; the amounts are examples.
 
