@@ -4698,6 +4698,8 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2396. **The forts of tiers 1 to 5 are accepted; tier 6 is redesigned (2026-12-25, the designer, on E-0659 round 14).** Verbatim: "ok T1 through T5 is good, i accept them. T6 is not very majestic becauxe of that ewalls looking weird. can you try redesign it"
 
+2397. **Tier 6: emerald above the ground, mithril below, to try (2026-12-25, the designer, on E-0659 round 15's three designs).** Verbatim: "try emerald upper floors, mythril basement"
+
 2398. **Slavers and slaves are half and half (2026-12-25, the designer; E-0654; follows point 2395).** Verbatim: "whats the salver : slave proportion on slaver", then "make them equal i think". It was 61 slavers to 35 slaves; now **48 to 48**: 13 slavers that had no picture yet became new captives in all four tables (`redo.py half`). *Claude's:* which 13; the slavers keep most bosses (20 of 32).
 
 2399. **A Prestige tier's painting is a true cross-section and looks realistic; the rest of the Prestige screens is good (2026-12-25, the designer, on E-0662 round 3).** Verbatim: "yup something like that, but you need to instruct the painter to make it look more realistic, right now it looks unrealistic. For example, it should be a CROSS SECTIOn not a castle thats cut weirdly" / "otherwise everything looks good". *Claude's reading:* the menu (one row a tier, Earlier, the paintings) and the major tier (the gallery, the painting unveiled, the mercs before it) stand; of the three backgrounds shown the oak gallery is taken, my recommendation, as none was named; only mercs in the room, as shown.

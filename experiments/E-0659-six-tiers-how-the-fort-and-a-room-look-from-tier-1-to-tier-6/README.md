@@ -82,6 +82,8 @@ Pictures: `samples/` (`fort`, `tavern`, `torture`, T1 to T6; accepted ones: fort
 
 **Round 15, tier 6 redesigned** (pt 2396; `legend.py`, 3 pictures, $0.39). Tiers 1 to 5 accepted; tier 6 "not very majestic because of the walls looking weird". Haiku: rough tan blocks, plaster and wood beside glossy crystal; its green marble had been lost in the window edit of round 13. Three fresh drawings, one wall material throughout, columns of 3-4-5-4-3 storeys, a two-storey Throne Hall in the middle: A mithril, B emerald marble, C starstone. Haiku on majesty: old 7, A 8, B 6, C 9; farm on the Gate's floor and no basement daylight in all three.
 
+**Round 16, emerald above and mithril below** (pt 2397; `legend.py`, 3 pictures, $0.39). `D` edits B: right materials everywhere, but riveted plates, "like a factory", majesty 6. `E` draws afresh: majesty 8, some rock and brick walls left. `F` edits E: engraved mithril, no rivets, green marble in nearly every room (Haiku still sees some stone in the Tavern and the Smithy). Haiku on F beside tier 5: 7 against 8. F and D are on the page.
+
 ## Verdict
 
-A fort's tier changes its materials, colours, roofs, rooms and number of floors, never the way the fort is built; its cellar is painted on its own, over a drawn plan of its rooms, in other materials. Single rooms are free drawings. A thing whose place matters is pasted there, not described, and checked by its floor on a grid. **Tiers 1 to 5 accepted (pt 2396); tier 6 waits for a pick among three designs.**
+A fort's tier changes its materials, colours, roofs, rooms and number of floors, never the way the fort is built; its cellar is painted on its own, over a drawn plan of its rooms, in other materials. Single rooms are free drawings. A thing whose place matters is pasted there, not described, and checked by its floor on a grid. **Tiers 1 to 5 accepted (pt 2396); tier 6 (emerald over mithril, `F`) waits for the designer.**
