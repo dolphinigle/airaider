@@ -35,7 +35,11 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 - A Trade war deals Supply and relic requests, a Cold war merc loans and captive sales (points 390, 391): their texts ask for goods, or for somebody, never a fight. Where v5 deals a fight for them because there is no Contracts Office (point 1444), it needs a War text instead.
 - Then: the designer's look, a pilot of the real writer's script, the rest ([prompts.md](../../docs/design/prompts.md)).
 
-**By location, enemy and faction (point 2580).** 360 locations, 1,568 location and enemy pairs, 13,977 combinations with the asking faction (none against its own people); one each 13,977 texts, two each 27,954. Quests of no faction get four each: 6,272. With 720 for Trade and Cold wars: 34,946 in all, or 20,969 at one each for the factions. 1,080 of them are against another faction's own forces: those are the War texts. A company sees about one faction deal a week (point 407), two in three of them quests. The 360 locations are not yet written for v6 ([place-art.md](../../docs/design/place-art.md) step 7): the bulk after their lines, or texts have to be redone as the events were (E-0666).
+**By location, enemy and faction (point 2580).** 360 locations, 1,568 location and enemy pairs, 13,977 combinations with the asking faction (none against its own people); one each 13,977 texts, two each 27,954. Quests of no faction get four each: 6,272. With 720 for Trade and Cold wars: 34,946 in all, or 20,969 at one each for the factions. 1,080 of them are against another faction's own forces: those are the War texts. A company sees about one faction deal a week (point 407), two in three of them quests. The designer: v5's places are final.
+
+**The writer (point 2585):** `quests.py`, Opus medium, a voice at a time, resumes. `python3 quests.py pilot` -> `raw/quests/pilot/` (50 texts, 4 lanes, under a minute, on the page); `LANES=4 python3 quests.py all` -> `raw/quests/all/`; `check`. Seen in the pilot: one place told alike by many voices (the ghosts of the Abyss are "our own fallen" for six of ten). *To do before the bulk:* each writer also gets what the other voices said of that place and enemy.
+
+**The wagon picture:** `airaider-events/redraw/n0148-1.png` (3 tries, $0.13); it goes into `pics/` when the designer accepts it.
 
 ## Verdict
 

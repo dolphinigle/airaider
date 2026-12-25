@@ -1,9 +1,8 @@
 """The plan page: a rough Factions screen made of what we have, then what to draw -> raw/page/. page.py"""
 import json, os, html
 from PIL import Image
-from texts import T
 H = os.path.dirname(os.path.abspath(__file__)); R = H + '/../../'; O = os.path.realpath(H + '/raw') + '/page'; os.makedirs(O, exist_ok=True)
-EV = '/mnt/work/airaider/airaider-events/pics/'; CA = R + 'docs/img/concept-art/'
+EV = '/mnt/work/airaider/airaider-events/pics/'; CA = R + 'docs/img/concept-art/'; NEW = '/mnt/work/airaider/airaider-events/redraw/n0148-1.png'
 E553 = R + 'experiments/' + [d for d in os.listdir(R + 'experiments') if d.startswith('E-0553')][0]
 F = json.load(open(H + '/raw/factions.json')); ONE = {r['id']: r for r in map(json.loads, open(E553 + '/table/final/one.jsonl'))}
 def jpg(src, out, w, q=84):
@@ -15,7 +14,7 @@ FAV = dict(jarldom=172, kingdom=96, empire=655, isles=44, tribes=25, bazaar=12, 
 PEOPLE = dict(jarldom='Northern', kingdom='Western', empire='Eastern', isles='Southern', tribes='Wolfkin', bazaar='Catfolk', woods='Elf', throne='Dragonkin', horde='Orc')
 LEAN = {'Recruit ticket': 'often a recruit', 'Gold': 'often gold', 'Items': 'often potions and tools', 'Goods': 'often goods', None: 'a bit of everything', 'Lootbox': 'often a lootbox', 'XP items': 'often books of experience', 'Relic ticket': 'often a relic', 'Captive ticket': 'often a captive'}
 def tell(p):
-    c = ONE[p[:5]]['cards'][int(p[6]) - 1]; return dict(img=jpg(EV + p + '.png', p, 1200), t=c['title'], x=c['text'].replace('{cookhouse}', 'kitchen'))
+    c = ONE[p[:5]]['cards'][int(p[6]) - 1]; return dict(img=jpg(NEW if p == 'n0148-1' and os.path.exists(NEW) else EV + p + '.png', 'wagon-new' if p == 'n0148-1' else p, 1200), t=c['title'], x=c['text'].replace('{cookhouse}', 'kitchen'))
 D = []
 for f in F:
     Image.open(R + f'v5/public/img/factions/seal-{f["id"]}.webp').convert('RGBA').resize((160, 160)).save(f'{O}/seal-{f["id"]}.png')
@@ -43,6 +42,11 @@ DONE = [
  ('A new blueprint', 'Comes with its own event, two for each faction', D[6]['b']['img'])]
 draw = ''.join(f'<li><h3>{i+1}. {t}</h3><p>{x}</p>{p}</li>' for i, (t, x, p) in enumerate(DRAW))
 done = ''.join(f'<figure>{pic(s, t)}<figcaption><b>{t}</b> {x}</figcaption></figure>' for t, x, s in DONE)
-ask = ''.join(f'<article style="background:{f["colors"]["light"]};color:{f["colors"]["ink"]}"><h3><img src="seal-{f["id"]}.png" alt="">{f["name"]}</h3>' + ''.join(f'<div><small>{w}</small><p>{html.escape(x).replace(" / ", "<br>")}</p></div>' for w, x in T[f['id']]) + '</article>' for f in F)
+LOC = {l['dir']: l['name'] for l in json.load(open(R + 'v5/src/engine/data/locations.json'))['locations']}
+Q = {v: [json.loads(l) for l in open(f'{H}/raw/quests/pilot/{v}.jsonl')] for v in [f['id'] for f in F] + ['none']}
+def card(v, name, c, seal):
+    return f'<article style="background:{c["light"]};color:{c["ink"]}"><h3>{seal}{name}</h3>' + ''.join(f'<div><small>{"War with the " if q["foe"] in LOCF else ""}{q["foe"]}, {LOC[q["dir"]][0].lower() + LOC[q["dir"]][1:]}</small><p>{html.escape(q["t"]).replace(" / ", "<br>")}</p></div>' for q in Q[v]) + '</article>'
+LOCF = {f['name'] for f in F}
+ask = ''.join(card(f['id'], f['name'], f['colors'], f'<img src="seal-{f["id"]}.png" alt="">') for f in F) + card('none', 'No faction', dict(light='#efe3c6', ink='#2a1c08'), '')
 page = open(H + '/page.html').read().replace('/*DATA*/', json.dumps(D, ensure_ascii=False).replace('</', '<\\/')).replace('<!--ASK-->', ask).replace('<!--DRAW-->', draw).replace('<!--DONE-->', done)
 open(O + '/index.html', 'w').write(page); print(sum(os.path.getsize(f'{O}/{x}') for x in os.listdir(O)) // 1024, 'KB', len(os.listdir(O)), 'files')
