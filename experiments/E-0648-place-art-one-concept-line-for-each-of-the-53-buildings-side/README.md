@@ -132,9 +132,13 @@ Castle Cookhouse and Dormitory T1 (above), Stone Guard Post T2 (above, its battl
 
 **The new Guard Post accepted (point 2565):** "new guard post is good. everything is excellent."
 
-**Two more, of the rows changed for the corridor ($0.22):** Tiled Wash House T3 (above) and Colosseum T4 (underground), one take each. By Haiku: water at the back, nothing across the front, floor open from side to side, the crowd small and adult. Waiting for the designer.
+**Two more, of the rows changed for the corridor ($0.22):** Tiled Wash House T3 (above) and Colosseum T4 (underground), one take each. By Haiku: water at the back, nothing across the front, floor open from side to side, the crowd small and adult. **Accepted (point 2571):** "yes all very good."
 
-### NEXT, START HERE: the Rooms and Art prompts tables wait for the designer
+**The Dormitory through its four tiers (point 2571):** T2, T3 and T4 above drawn beside T1, $0.44 with one redraw: T3's "wide raised floor at each side, two beds on each" became lofts with stairs, against one storey (point 2317), so its row now says "side by side, one low step up". Four beds in each, light 40 to 43%, floor open. Waiting for the designer.
+
+**What the bulk costs:** 14 of 404 drawn; 390 rooms at $0.109 = $42.50, a second call for the 26 rooms with a piece in front and the 7 Prisons left $3.60, a tenth for redraws $4.60: **about $51**, some 50 minutes at eight at once. *Not tried yet:* a bar or counter lifted from a room of these rows, and the Prison's bars in two calls: one of each first, then tier 1, then 2 to 4.
+
+### NEXT, START HERE: the table is agreed (point 2571); the bulk waits for the designer's word
 
 **Written in full (2026-12-25, on the designer's "go ahead and write table 2"):** `rooms.txt`, 404 rows, all 53 buildings, tiers 1 to 4, both versions; tables 2 and 3 together, since each art prompt comes from its row. No pictures drawn. Page: tab "Rooms and art prompts", one building at a time.
 
@@ -145,6 +149,6 @@ Castle Cookhouse and Dormitory T1 (above), Stone Guard Post T2 (above, its battl
 - **Open to the corridor (points 2294, 2563):** one more cold reader, on that question alone, found 4 rooms closed off and 25 that might be; all changed, 75 rows in all with those Claude found. The shared last line now ends "and is clear there: people walk in from the front". The last 29 had no reader after them.
 - *Claude's:* where a room has a big thing in its middle, the places leave the middle free or put somebody in front of it.
 
-1. The designer reads the page; change only the rows named, in `rooms.txt`, then `rooms.py`, `concepts.py`, the page test.
-2. On the designer's yes: one picture first, then a few, then bulk (404 at about $0.11, some $44).
+1. Change only the rows the designer names, in `rooms.txt`, then `rooms.py`, `concepts.py`, the page test, and `build.py`, which writes the agreed table into docs/design/place-rooms.md.
+2. On the designer's yes to the estimate: one Tavern and one Prison, then the bulk, tier 1 first.
 3. Not tried yet: the Prison in two calls (open cell first, bars alone after). `rooms.py` still writes the bars into the room's prompt.

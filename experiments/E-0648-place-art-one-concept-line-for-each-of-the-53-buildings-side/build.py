@@ -26,6 +26,10 @@ assert {V5(r) for r in rows} == set(BY)
 two = lambda r: ' / '.join(BY[V5(r)]['names'])
 SPOT = {'ground': 'ground floor', 'below': 'below ground', 'any': 'any floor', 'open': 'open to the air'}
 none = lambda x: 'none' if x == '-' else x
+import rooms as RT; ROOM = {}
+for x in RT.load(): ROOM.setdefault((x['b'], x['tier']), []).append(x)
+assert not RT.check(RT.load()); cap = lambda x: x[0].upper()+x[1:]
+said = lambda b, i: '' if i > 4 else ''.join(f"\n   - **{'Upper floors' if x['v'] == 'above' and x['back'] not in ('land', 'road') else 'Ground floor' if x['v'] == 'above' else 'Underground'}.** {x['concept']} *Space:* {x['space']}. *Mood:* {x['mood'][0].lower()+x['mood'][1:]} *Some of its things:* {x['props']}." for x in ROOM[b, i])
 md, rooms = [], []
 for k in KINDS:
     md += [f'\n#### {k}\n', "| v5's name | 1 | 2 | 3 | 4 | 5 | 6 | Where | The one foreground | Background people | What the worker's sprite brings |", '|---|---|---|---|---|---|---|---|---|---|---|']
@@ -33,8 +37,8 @@ for k in KINDS:
     for r in rows:
         if r['kind'] != k: continue
         b = BY[V5(r)]; md.append('| '+' | '.join([b['now']]+[f'**{n}**' if i in (0, 3) else n for i, (n, _) in enumerate(b['t'])]+[SPOT[b['where']], none(b['front']), none(b['bg']), r['sprite']])+' |')
-        rooms += [f"\n### {two(r)}\n", b['what']+''.join(f' Its gold level: {m}.' for t, _, m, _ in UPS[V5(r)] if t == 0)+'\n']+[f'{i}. **{n}.** {c}'+''.join(f'\n   - *{m}:* {s}' for t, _, m, s in UPS[V5(r)] if t == i) for i, (n, c) in enumerate(b['t'], 1)]
-(R/'docs/design/place-rooms.md').write_text("# The rooms of the 53 buildings, tier by tier\n\nThe agreed name and concept of every building at tiers 1 to 6, and under each tier the upgrades that open there with what one sees of them (D-1103 points 2431, 2438). Built from E-0648 `tiers.txt` and `upgrades.txt` by its `build.py`: edit the source, never this page. **Draw tiers 1 to 4 only:** tiers 5 and 6 are a plan, and show the tier 4 picture until their upgrades are designed (point 2444). The principles, where each may stand and who stands in it: [place-art.md](place-art.md).\n"+'\n'.join(rooms)+'\n')
+        rooms += [f"\n### {two(r)}\n", b['what']+''.join(f' Its gold level: {m}.' for t, _, m, _ in UPS[V5(r)] if t == 0)+'\n']+[f'{i}. **{n}.**'+(f' {c}' if i > 4 else '')+said(b['now'], i)+''.join(f'\n   - *{m}:* {s}' for t, _, m, s in UPS[V5(r)] if t == i) for i, (n, c) in enumerate(b['t'], 1)]
+(R/'docs/design/place-rooms.md').write_text("# The rooms of the 53 buildings, tier by tier\n\n**The Rooms table, agreed (D-1103 point 2571).** Every building at tiers 1 to 4, 404 rooms: one for the upper floors (or the ground floor) and one for underground, each with its concept, space, mood and some of its things; under each tier, in italics, the upgrades that open there with what one sees of them (points 2431, 2438). Built by E-0648 `build.py` from `rooms.txt` (the rooms), `tiers.txt` (names, tiers 5 and 6) and `upgrades.txt`: edit the source, never this page. The same rows' **art prompts** and where each of our people stands are in `rooms.txt`; `python3 rooms.py` checks it and writes the 404 full prompts. **Draw tiers 1 to 4 only:** tiers 5 and 6 are a plan, and show the tier 4 picture until their upgrades are designed (point 2444). The principles, where each may stand and who stands in it: [place-art.md](place-art.md).\n"+'\n'.join(rooms)+'\n')
 doc = R/'docs/design/place-art.md'; t = doc.read_text(); a, b = '<!-- table:start -->', '<!-- table:end -->'
 doc.write_text(t[:t.index(a)+len(a)]+'\n'+'\n'.join(md)+'\n'+t[t.index(b):])
 st = ['| Building | Slots | Who | Pose |', '|---|---|---|---|']+[f"| {'**'+two(r)+'**' if i == 0 else ''} | {x['slots']} | {x['who']} | {x['pose'] or 'none'} |" for k in KINDS for r in rows if r['kind'] == k for i, x in enumerate(SL[r['building']])]
