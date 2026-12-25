@@ -4808,7 +4808,6 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2441. **The 53 buildings' names and rooms are agreed, the last fixes included (2026-12-25, the designer; closes point 2433).** Verbatim: "ok rest looks fine. pls save and record, another session will pick up from these room names to do other works". Said before the upgrades (point 2438), which wait for the designer's look.
     - *Claude's:* while the upgrades were reviewed, two of the agreed names changed because they misread: Stone Thrall Exercise Yard is Walled, Orderly Thrall Mess is Clean; and about 95 room texts now show their upgrades. The designer is told of both.
-<<<<<<< Updated upstream
 
 2444. **No building is drawn at tier 5 until its tier 5 upgrades are designed; the game shows its tier 4 picture there (2026-12-25, the designer).** Verbatim: "pls add note that until we design tier 5 toggles etc, the buildings for tier 5 should not be drawn yet, and just use placeholder (aka its t4 versions)".
     - *Claude's reading:* tier 6 waits the same way, as it has no upgrades either. The names and room texts of tiers 5 and 6 stay as the plan, to be adjusted to their upgrades before drawing.
@@ -4825,7 +4824,10 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2443. **The thrall's portrait burns away into ashes in its three colours (2026-12-25, the designer, on E-0663 round 11).** Verbatim: "the singed one is not good, what i imagine is it burns into ashes gradually and the ashes have the three colors". And on the demo's people: "alsof or the thrall/captives can you pick someone with more colorful palette? the one you pick for captive only has one color ish?" / "or is that a bug".
     - *Claude's:* no bug, Jaro's three colours in the unit table are tan, grey and near black; the demo now opens on Tala (pink, teal, gold) and Ruzga (orange, blue, tan). Of the 1,896 thrall looks 39% have at most one real colour and 18% none (mercs 15% and 2%): rags. A unit's most colourful one now always leads.
-=======
+
 2446. **"Saharah" is autumn hold music, no longer a victory cue (2026-12-25, amends pt 2191's wastes cues).** The designer, verbatim: "replace saharaah, it doesnt fit as a victory theme, it is right?", then "it fits better as autumn music". So Jason Shaw's *Saharah* plays at the hold in autumn (`hold-jason-shaw-saharah`, the whole recording); the wastes keep three victory cues: *Desert Mystic*, MusMus *Jingle 017*, *Turkish Dance*.
     - *Claude's:* no new wastes cue. Looked at and left out: mümmür-k's *Ras-Al-Khaima March* ("a simple acoustic song", djembe and guitars) and Spring Spring's *Another Egyptian Theme* (its author: "thin and weak in some places"). The old victory cut stays in the assets repo, unused.
->>>>>>> Stashed changes
+
+
+2449. **The thrall's page: no ashes; whip marks, chains and the like in place of splotches, to try (2026-12-25, the designer, on E-0663 round 12).** Verbatim: "its bad. how about whip marks, will that work as a splotch replacement? can you try that kind of things, whip marks, chains, etc?". Replaces point 2443's ashes.
+    - *Claude's:* three to choose from on the page: chains, whip marks, both; each mark in one of the unit's three colours, in front of the portrait's edge. Ropes and days counted in scratches were drawn too and did not read.

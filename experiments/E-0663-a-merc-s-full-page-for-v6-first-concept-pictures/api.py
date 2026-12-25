@@ -7,7 +7,7 @@ def one(job):
     i, *refs = job
     if os.path.exists(f'raw/pics/{i}.png'): return print(i, 'is drawn')
     b = uuid.uuid4().hex; w = io.BytesIO(); t = time.time()
-    for k, v in dict(model='gpt-image-2.6-sunburst', prompt=open(f'prompts/{i}.txt').read(), size='2048x1152', quality=Q, background='transparent' if 'fully transparent' in open(f'prompts/{i}.txt').read() else 'opaque', output_format='png', n='1').items(): w.write(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
+    for k, v in dict(model='gpt-image-2.6-sunburst', prompt=open(f'prompts/{i}.txt').read(), size='1152x2048' if '9:16 portrait' in open(f'prompts/{i}.txt').read() else '2048x1152', quality=Q, background='transparent' if 'fully transparent' in open(f'prompts/{i}.txt').read() else 'opaque', output_format='png', n='1').items(): w.write(f'--{b}\r\nContent-Disposition: form-data; name="{k}"\r\n\r\n{v}\r\n'.encode())
     for n, r in enumerate(refs): w.write(f'--{b}\r\nContent-Disposition: form-data; name="image[]"; filename="image{n + 1}.{r[-3:]}"\r\nContent-Type: image/{"jpeg" if r.endswith("jpg") else "png"}\r\n\r\n'.encode() + open(r, 'rb').read() + b'\r\n')
     w.write(f'--{b}--\r\n'.encode())
     for k in range(3):

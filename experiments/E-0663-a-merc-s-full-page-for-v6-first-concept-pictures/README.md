@@ -108,6 +108,13 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **The symbols:** set 1, the shields; the switch is gone.
 - The demo opens on Tala and Ruzga.
 
+**Round 13 (point 2449): chains and whip marks in place of the ashes ("its bad"),** version `1798202335-57af`; switch A chains, B whip marks, C both on the thrall's tab.
+- **How** (`compose10.py`, `jobs10.txt`, `prompts/wm-*.txt`, 20 pictures, $1.11; `marks` in `mock/strokes.py`): tall drawings, 1152 x 2048, so that one fills the page's height without squeezing or joining. A chain drawn alone runs on mirrored below its end, so its links meet; lashes drawn apart are taken one by one and coloured in turn. They lie in front of the portrait's edge, in fuller colours than the paint of the other two kinds.
+- *Lesson:* one mark, one colour. Three sheets full of marks over each other read as one wash, however good each drawing is.
+- *Dropped:* ropes (messy), counted days (read as dirt), chains that carry the portrait's own picture.
+- Haiku: chains 8 and 7, both 6, whip marks 6 and 4 (read as brush swipes).
+- Facts: worst contrast 5.3 to 1; all fifty-six fit.
+
 ## Next
 
-The designer's look at the ashes; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
+The designer's pick for the thrall; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
