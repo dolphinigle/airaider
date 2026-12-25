@@ -41,6 +41,8 @@ First draft, 53 lines. The designer dropped the "thing seen first" column and th
 
 **Tiers 4 and 6, a try** (pt 2421): 66 more names of their own. If the designer finds them weird: `git show d1bf0b0cd:<this folder>/tiers.txt` has the version before, then `build.py`.
 
+**One name a building** (pt 2423; the designer: "this makes events fit better"): the try of pt 2421 is over; 47 buildings keep their word at every tier, six change it at tier 4.
+
 ### Remaking the page
 
 The page belongs to the Claude account that made it (the designer switches account on or after 2026-12-25). On another account:
