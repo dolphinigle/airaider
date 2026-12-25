@@ -152,7 +152,7 @@ def height(u, d, fr, f, cm, z):
         elif cr is not None and cr < t + .35 * H: r.update(source='crown', skull_top_px=cr, feet_bottom_px=float(b))
         r['px_per_cm'] = round((r['feet_bottom_px'] - r['skull_top_px']) / cm, 4)
     return r
-rnd = lambda o: round(float(o), 1) if isinstance(o, (float, np.floating)) else [rnd(x) for x in o] if isinstance(o, (list, tuple)) else {k: (v if k in ('w', 'h', 'x', 'y', 'px_per_cm', 'idle_px_per_cm', 'idle_to_standing') else rnd(v)) for k, v in o.items()} if isinstance(o, dict) else o
+rnd = lambda o: round(float(o), 1) if isinstance(o, (float, np.floating)) else [rnd(x) for x in o] if isinstance(o, (list, tuple)) else {k: (v if k in ('w', 'h', 'x', 'y', 'px_per_cm', 'idle_px_per_cm', 'idle_to_standing', 'travel', 'usd') else rnd(v)) for k, v in o.items()} if isinstance(o, dict) else o
 def build(u, tag='', fr=None):
     if fr is None: fr, size, notes = load(u)
     else: size, notes = None, []
