@@ -1086,3 +1086,15 @@ The designer (2026-12-25), on whether every level-up should have its own picture
 
 - **Icons:** every icon of the v6 interface (goods, skills, traits, gold, Prestige, Morale, Terror, weeks, arrows) in the style of the end of the week's version A, "looks like drawn on paper". The model: `docs/img/concept-art/paper/icons-on-paper.jpg`; the rule: design/ui-language.md, principle 13. v5's painted icons and the inline SVG icons of the concept mocks are stand-ins until then. First one sheet of a few icons for the designer, then the list, then all.
 - **Font:** one with a free licence for a Steam game (OFL) close to the lettering in version A (`experiments/E-0669-*/raw/pics/dr-a2.png`): compare a handful side by side on the real screen, with numbers, minus signs and accents; Spectral is the stand-in.
+
+## FT-130 — v6: undo a purchase that costs Prestige
+
+**Status:** open, v6 · **Reported:** 2026-12-25 (D-1103 point 2533)
+
+The designer (2026-12-25), verbatim: "v6 needs to add the ability to undo a purchase that costs prestige, except tier increases or goods unlock. for example, they can undo the toggles they bought, rendering them unusable. just add notes".
+
+- **What can be undone:** anything bought that holds Prestige, such as a building's toggles. An undone toggle can no longer be used.
+- **What cannot:** a tier increase and a goods unlock.
+- **Where it stands in v5:** nothing can be undone. v5 had a Disable switch, removed on 2026-12-09 ("Remove Disable", point 1291) with the dimming of upgrades; the Morale and Terror penalty for a Prestige shortfall stays. Only production buildings hold Prestige (point 1635). design/prestige.md "Spending and shortfall".
+- *Claude's reading, to confirm:* undoing gives the Prestige it held back at once, which is the point of it (a way out of a shortfall).
+- **To ask the designer when it is built:** whether the gold and goods come back (today's rule: never, D-0307); whether buying it again costs the full price; whether Job slots count (they hold Prestige too, and workers may stand in them); what happens to a toggle that is switched on when it is undone.
