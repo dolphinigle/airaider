@@ -544,9 +544,6 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0664](E-0664-place-art-the-tavern-and-the-torture-chamber-through-their-s/) | Place art: the Tavern and the Torture Chamber through their six tiers, each room drawn from scratch from its agreed concept | lab | running |  | 2026-12-25 |
 | [E-0665](E-0665-v5-redraw-on-the-v6-splash-and-sprite-method-so-a-liked-pict/) | v5 redraw on the v6 splash and sprite method, so a liked picture can go into v6 | lab | done | Yes for the writing, the prompts and the cut (checked without drawing); no picture has been drawn through the game itself yet. | 2026-12-25 |
 | [E-0666](E-0666-the-events-after-the-buildings-new-names-what-changes-in-the/) | "The events after the buildings' new names: what changes in the stories and pictures" | research | running |  | 2026-12-25 |
-<<<<<<< HEAD
-| [E-0668](E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/) | "Paper drawings: the table and the plan for the line drawings behind a unit's facts" | lab | running |  | 2026-12-25 |
-=======
 | [E-0667](E-0667-morale-and-terror-screens-for-v6-first-concept-pictures/) | Morale and Terror screens for v6: first concept pictures | lab | running |  | 2026-12-25 |
->>>>>>> 487eec31c (exp: E-0667, Morale and Terror for v6, first concept pictures being drawn (D-1103 point 2491))
+| [E-0668](E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/) | "Paper drawings: the table and the plan for the line drawings behind a unit's facts" | lab | running |  | 2026-12-25 |
 <!-- index:end -->
