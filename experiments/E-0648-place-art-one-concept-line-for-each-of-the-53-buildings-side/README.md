@@ -47,6 +47,8 @@ First draft, 53 lines. The designer dropped the "thing seen first" column and th
 
 **The designer's pairs** (pt 2426): "Large" is gone as a word in front, the designer's pairs are in, and the pairs they rejected have new suggestions; the Broker's Hall, Inn and Guild Hall rooms are rewritten to match.
 
+**Agreed** (pt 2431, "the rest are good"): `build.py` now also writes the names into `docs/design/place-art.md` and the 318 rooms into `docs/design/place-rooms.md`.
+
 ### Remaking the page
 
 The page belongs to the Claude account that made it (the designer switches account on or after 2026-12-25). On another account:

@@ -18,15 +18,25 @@ def uri(p, w, q=80):
     return 'data:image/jpeg;base64,'+base64.b64encode(b.getvalue()).decode()
 def mark(r): return '' if not r['accepted'] else ('accepted picture, kept' if r['building'] in SAME else 'accepted picture, new space')
 DEEP = lambda r: 'never' if r['below'] == '-' else 'always' if r['building'] in ('Mine', 'Port') else r['below'] or 'the same space'
-# the core page's table
-md = []
+# the core page's table: the agreed names (tiers.txt) and where each may stand; the 318 rooms go to place-rooms.md
+from blind_names import load
+NM = load(); V5 = lambda r: r['was'] or r['building']; BY = {b['now']: b for b in NM}
+assert {V5(r) for r in rows} == set(BY)
+two = lambda r: ' / '.join(BY[V5(r)]['names'])
+SPOT = {'ground': 'ground floor', 'below': 'below ground', 'any': 'any floor', 'open': 'open to the air'}
+none = lambda x: 'none' if x == '-' else x
+md, rooms = [], []
 for k in KINDS:
-    md += [f'\n#### {k}\n', '| Building | The space | Below ground | The room image | The one foreground | Who stands there | What the worker\'s sprite brings |', '|---|---|---|---|---|---|---|']
+    md += [f'\n#### {k}\n', "| v5's name | 1 | 2 | 3 | 4 | 5 | 6 | Where | The one foreground | Background people | What the worker's sprite brings |", '|---|---|---|---|---|---|---|---|---|---|---|']
+    rooms.append(f'\n## {k}')
     for r in rows:
-        if r['kind'] == k: md.append(f"| **{r['building']}**{' (v5: '+r['was']+')' if r['was'] else ''}{' ('+mark(r)+')' if mark(r) else ''} | {r['space']} | {DEEP(r)} | {r['things']} | {r['front']} | {r['workers']} | {r['sprite']} |")
+        if r['kind'] != k: continue
+        b = BY[V5(r)]; md.append('| '+' | '.join([b['now']]+[f'**{n}**' if i in (0, 3) else n for i, (n, _) in enumerate(b['t'])]+[SPOT[b['where']], none(b['front']), none(b['bg']), r['sprite']])+' |')
+        rooms += [f"\n### {two(r)}\n", b['what']+'\n']+[f'{i}. **{n}.** {c}' for i, (n, c) in enumerate(b['t'], 1)]
+(R/'docs/design/place-rooms.md').write_text("# The rooms of the 53 buildings, tier by tier\n\nThe agreed name and concept of every building at tiers 1 to 6 (D-1103 point 2431). Built from E-0648 `tiers.txt` by its `build.py`: edit the source, never this page. The principles, where each may stand and who stands in it: [place-art.md](place-art.md).\n"+'\n'.join(rooms)+'\n')
 doc = R/'docs/design/place-art.md'; t = doc.read_text(); a, b = '<!-- table:start -->', '<!-- table:end -->'
 doc.write_text(t[:t.index(a)+len(a)]+'\n'+'\n'.join(md)+'\n'+t[t.index(b):])
-st = ['| Building | Slots | Who | Pose |', '|---|---|---|---|']+[f"| {'**'+x['building']+'**' if i == 0 else ''} | {x['slots']} | {x['who']} | {x['pose'] or 'none'} |" for k in KINDS for r in rows if r['kind'] == k for i, x in enumerate(SL[r['building']])]
+st = ['| Building | Slots | Who | Pose |', '|---|---|---|---|']+[f"| {'**'+two(r)+'**' if i == 0 else ''} | {x['slots']} | {x['who']} | {x['pose'] or 'none'} |" for k in KINDS for r in rows if r['kind'] == k for i, x in enumerate(SL[r['building']])]
 t = doc.read_text(); a, b = '<!-- slots:start -->', '<!-- slots:end -->'
 doc.write_text(t[:t.index(a)+len(a)]+'\n'+'\n'.join(st)+'\n'+t[t.index(b):])
 # the reading page
@@ -52,8 +62,7 @@ PIL = [('Farm through the year', [(f'farm-T1-{s}-land', s.capitalize()) for s in
 once = lambda f, c: f'<figure><img src="data:image/jpeg;base64,{base64.b64encode((P/(f+".jpg")).read_bytes()).decode()}" alt="{e(c)}"><figcaption><p>{e(c)}</p></figcaption></figure>'  # as saved, never compressed twice
 block = lambda L, fig=fig: ''.join(f'<h3 class="bh">{e(n)}</h3><div class="two">'+''.join(fig('rooms/'+f, c) for f, c in fs)+'</div>' for n, fs in L)
 pilots, fronts = block(PIL), block(FR, once)
-from blind_names import load
-NM = load(); assert len(NM) == 53 and len({n for b in NM for n, _ in b['t']}) == 318  # tiers.txt: what each building is, its six names and concepts
+assert len(NM) == 53 and len({n for b in NM for n, _ in b['t']}) == 318  # tiers.txt: what each building is, its six names and concepts
 WHERE = {'ground': 'Always on the ground floor', 'below': 'Always below ground', 'any': 'Any floor', 'open': 'Open to the air: a balcony, or a dug yard below ground'}
 TIER = ['Logs, planks, dug earth', 'Rough brown stone, timber, clay tiles', 'Grey castle stone, iron, leaded glass', 'White-ish brick, dark hardwood, red carpets', 'White marble, gold, black granite', 'Pale stone, emerald marble, mithril']
 TODAY = {x['building']: [x['building'], x['t2'], x['t3'], x['t4']] for x in csv.DictReader(open(H/'today.tsv'), delimiter='\t', quoting=csv.QUOTE_NONE)}  # v5's own names (names.ts), four tiers
