@@ -120,6 +120,13 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **Checked:** the edge covered on 100% of its area in all six (the worst 40 rows 92%); before the dark ground 71%. All fifty-six fit; worst contrast 5.4 to 1 for a thrall.
 - Haiku: edge covered, left side soft, faces, hands and facts clear; it calls the marks brush streaks (4 of 10 for the band), as it did the ones the designer approved; Burkloz's olive and brown are muddy.
 
+**Round 15 (point 2453): few and huge marks, after the merc's,** version `1798203619-f67d`.
+- **Measured** (`mock/paint.cjs`, `mock/paint.py`: the share of paint by 40 px columns): round 14 had more paint than the merc page, but each lash was about 35 px thick against a merc stroke's 100. Now the share follows the merc's nearly column for column.
+- **Thrall** (`compose11.py`, `jobs11.txt`, `prompts/bg-whip*.txt`): 17 huge lashes drawn, 80 to 105 px thick; eighteen a band, fifteen down the edge and three across them. The ground below them is lighter, it had read as sludge.
+- **Captive** (`prompts/bg-drop*.txt`, `tall` in `mock/strokes.py`): six tall drawings of big round drops, the larger ones 80 to 180 px across (before 25 at most), one a page, no joins. The third colour stands further out, each colour has at least 10%.
+- Ten pictures, $0.55. Checked: all fifty-six fit, worst contrast 5.3 to 1, lash bands without gaps.
+- Haiku: big and bold, no cuts, no face covered; dull palettes still go muddy (Burkloz; grey drops over a dark picture).
+
 ## Next
 
-The designer's look at the band; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
+The designer's look at the big marks; whether dull palettes are brightened; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).

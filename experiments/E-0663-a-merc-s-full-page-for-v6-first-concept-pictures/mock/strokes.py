@@ -14,37 +14,34 @@ def edge(f): # a drawing at the page's size: its longest tips at TIP, its shorte
     s = np.asarray(Image.fromarray((a * 255).astype('u1')).resize((w, h), Image.LANCZOS)).astype(float) / 255; x0 = int(TIP - hi * sx); c = np.zeros((h, 1000)); x = np.arange(1000) - x0; ok = (x >= 0) & (x < w); c[:, ok] = s[:, x[ok]]; c[:, :max(0, x0 + 8)] = 1; c[:, :620] = 1; print(f, 'sx', round(sx, 2), 'tips', *(np.percentile(e, [8, 50, 95]) * sx + x0).round().astype(int)); return c
 def join(a, b): # b below a, at the height where their tips agree best
     h = a.shape[0]; ea, eb = ends(a), ends(b); best = min(range(H - h, h - 24), key=lambda y: np.abs(ea[y - 12:y + 12] - eb[y + h - H - 12:y + h - H + 12]).mean() if y + h - H >= 12 else 9e9); c = np.zeros((H, a.shape[1])); t = np.clip((np.arange(H) - best + 5) / 10, 0, 1)[:, None]; A = np.zeros_like(c); A[:h] = a; A[h:] = a[-1]; B = np.zeros_like(c); B[H - h:] = b; B[:H - h] = b[0]; return A * (1 - t) + B * t
+def tall(f): # a captive's big drops: one tall drawing for the whole height, its furthest drops at 888; at most a sixth narrower than drawn, so the drops stay round
+    a = np.clip((ink(f, 607, H) - .25) * 1.8, 0, 1); lo = np.percentile([np.nonzero(r < .5)[0].min(initial=606) for r in a], 3); hi = np.percentile(ends(a), 98); sx = float(np.clip(290 / (hi - lo), .84, 1.08)); w = int(607 * sx); s = np.asarray(Image.fromarray((a * 255).astype('u1')).resize((w, H), Image.LANCZOS)) / 255.; x0 = int(888 - hi * sx); c = np.zeros((H, 1000)); m = min(w, 1000 - x0); c[:, x0:x0 + m] = s[:, :m]; c[:, :x0 + 6] = 1; print(f, 'sx', round(sx, 2), 'solid till', int(x0 + lo * sx), 'median tip', int(x0 + np.median(ends(a)) * sx)); return c
 def kind(k):
     V = {}; E = dict((('m', ['st-edge', 'sp-m-e1', 'sp-m-e2', 'sp-m-e3', 'sp-m-e4']), ('t', [f'sp-t-e{i}' for i in range(1, 7)]), ('c', [f'sp-c-e{i}' for i in (1, 2, 5, 4, 6)])))[k]
     D = [edge(f) for f in E]; R = random.Random(k + '5'); P = dict(m=[(0, 1), (2, 3), (4, 0), (1, 4), (3, 1), (4, 2)], t=[(0, 4), (5, 1), (2, 3), (4, 1), (3, 5), (2, 0)], c=[(0, 1), (2, 3), (4, 0), (1, 2), (3, 4), (2, 0)])[k]; J = [join(D[a][::R.choice((1, -1))], D[b][::R.choice((1, -1))]) for a, b in P]
+    if k == 'c': J = [tall(f'bg-drop{i}')[::1 if i % 2 else -1] for i in (1, 2, 3, 4, 5, 6)]
     for i, j in enumerate(J):
-        V[f'{k}-p{i}'] = uri(j[:, :860] * ramp(860, (846, 1), (859, 0)), .8); q = J[(i + 2) % 6][::-1]; q = np.hstack([np.ones((H, 38)), q])[:, :1000]; V[f'{k}-e{i}'] = uri(q * ramp(1000, (600, 0), (640, 1), (862, .95), (900, .6), (935, 0)), .8)
+        V[f'{k}-p{i}'] = uri(j[:, :860] * ramp(860, (846, 1), (859, 0)), .8); q = J[(i + 2) % 6][::-1]; q = np.hstack([np.ones((H, 38)), q])[:, :1000]; V[f'{k}-e{i}'] = uri(q * ramp(1000, *(((420, 0), (440, 1)) if k == 'c' else ((600, 0), (640, 1))), (862, .95), (900, .6), (935, 0)), .8)
     for i in range(1, 5): V[f'{k}-a{i - 1}'] = uri(ink(f'sp-{k}-a{i}', W, H), .6)
     return V
 OPT = ('whip',) # the thrall's marks (compose10.py), picked by the designer: a dense wide band of whip lashes over the whole height of the page's edge, going blurred and see-through to the left, over the portrait. (Before: chains, both, ropes, counted days: git history)
 def marks(k):
     from scipy import ndimage as nd
     S = [] # every lash on its own
-    for f in ('d4', 'd5', 'd6', 'd3'):
-        a = np.clip((ink(f'wm-whip-{f}', 607, H) - .25) * 1.8, 0, 1); L, m = nd.label(a > .2, np.ones((3, 3))); O = nd.find_objects(L); n = nd.sum(a > .2, L, range(1, m + 1))
-        for z in np.nonzero(n > 6000)[0]: # with the drops nearest to it
-            o = O[z]; q = a[o] * (L[o] == z + 1); small = np.isin(L[o], np.nonzero(n < 700)[0] + 1) & (nd.distance_transform_edt(q < .5) < 16); S.append((np.maximum(q, a[o] * small), n[z] > 15000))
-    wide, thin = [s for s, w in S if w], [s for s, w in S if not w]; V = {}; X = np.arange(1100)
-    for i in range(6):
-        R = random.Random(70 + i); C = np.zeros((3, H, 1100)); ys = np.arange(-70, H + 90, 27); T = []
-        for q, y in enumerate(ys): T.append((R.choice(wide), q % 3, y + R.uniform(-7, 7), R.uniform(.62, .78), R.uniform(-9, 9), R.uniform(700, 752), False))
-        for q in range(15): T.append((R.choice(thin), 0, (q + R.uniform(.1, .9)) * H / 15, R.uniform(.55, .78), R.uniform(-16, 16), R.uniform(715, 775), q % 3 != 1)) # thin ones across them, some the other way
-        head, tail = T[:len(ys)], T[len(ys):]; R.shuffle(head)
+    for f in range(1, 5):
+        a = np.clip((ink(f'bg-whip{f}', 607, H) - .25) * 1.8, 0, 1); L, m = nd.label(a > .2, np.ones((3, 3))); O = nd.find_objects(L); n = nd.sum(a > .2, L, range(1, m + 1))
+        for z in np.nonzero(n > 20000)[0]: # with the drops nearest to it
+            o = O[z]; q = a[o] * (L[o] == z + 1); small = np.isin(L[o], np.nonzero(n < 900)[0] + 1) & (nd.distance_transform_edt(q < .5) < 24); S.append(np.maximum(q, a[o] * small))
+    V = {}; X = np.arange(1100); N = 15
+    for i in range(6): # few and huge, as many as a merc's strokes: fifteen down the edge, three across them the other way
+        R = random.Random({2: 192, 5: 185}.get(i, 170 + i)); C = np.zeros((3, H, 1100)); deck = R.sample(S, len(S)) * 3
+        head = [(deck[q], 0, -40 + (H + 80) * q / (N - 1) + R.uniform(-14, 14), R.uniform(.92, 1.08), R.uniform(-7, 7), R.uniform(688, 728), False) for q in range(N)]; tail = [(deck[N + q], 0, H * (q + R.uniform(.25, .75)) / 3, R.uniform(.7, .85), R.uniform(-8, 8), R.uniform(715, 745), True) for q in range(3)]; R.shuffle(head)
         def lay(s, y, z, turn, x, flip):
-            im = Image.fromarray((s[::-1 if flip else 1] * 255).astype('u1')); im = im.resize((int(im.width * z), int(im.height * z)), Image.LANCZOS).rotate(turn, Image.BICUBIC, expand=True); a = np.asarray(im) / 255.; full = np.zeros((H, 1100)); y0, x0 = int(y - a.shape[0] / 2), int(x - a.shape[1] / 2); t0, b0, r0 = max(0, y0), min(H, y0 + a.shape[0]), min(1100, x0 + a.shape[1])
+            im = Image.fromarray((s[::-1 if flip else 1] * 255).astype('u1')); im = im.resize((int(im.width * z * .76), int(im.height * z)), Image.LANCZOS).rotate(turn, Image.BICUBIC, expand=True); a = np.asarray(im) / 255.; full = np.zeros((H, 1100)); y0, x0 = int(y - a.shape[0] / 2), int(x - a.shape[1] / 2); t0, b0, r0 = max(0, y0), min(H, y0 + a.shape[0]), min(1100, x0 + a.shape[1])
             if b0 <= t0: return full
             full[t0:b0, x0:r0] = a[t0 - y0:b0 - y0, :r0 - x0]; return full
         for s, c, y, z, turn, x, flip in head + tail:
-            full = lay(s, y, z, turn, x, flip); c = int(C.sum((1, 2)).argmin()); C *= 1 - np.clip(nd.grey_dilation(full, (5, 5)), 0, 1); C[c] = np.maximum(C[c], full) # a hair of what lies below shows round each
-        for q in range(60): # what is still bare gets a lash from below, in the colour used least
-            bare = nd.uniform_filter1d((C.max(0)[:, 735:800] < .5).mean(1), 30); y = int(bare.argmax())
-            if bare[y] < .1: break
-            u = 1 - np.clip(nd.grey_dilation(C.max(0), (5, 5)), 0, 1); c = int(C.sum((1, 2)).argmin()); C[c] = np.maximum(C[c], lay(R.choice(wide), y + R.uniform(-6, 6), R.uniform(.66, .8), R.uniform(-9, 9), 765 + R.uniform(-14, 14), False) * u)
+            full = lay(s, y, z, turn, x, flip); c = int(C.sum((1, 2)).argmin()); C *= 1 - np.clip(nd.grey_dilation(full, (7, 7)), 0, 1); C[c] = np.maximum(C[c], full) # a hair of what lies below shows round each
         see = np.interp(X, (520, 600, 700, 760), (0, .3, .8, 1)); soft = np.interp(X, (560, 720), (1, 0)); right = np.interp(X, (895, 925, 985), (1, .2, .05))
         cover = C.max(0); U = nd.binary_closing(np.pad(cover > .4, 20, mode='edge'), iterations=9)[20:-20, 20:-20]; U = nd.gaussian_filter(nd.binary_erosion(U, iterations=2, border_value=1).astype(float), 1.2); V[f'{k}-u{i}'] = uri((U * (1 - soft) + nd.gaussian_filter(U, 9) * soft) * see * see * right, .9) # the dark that lies under them all, closes every gap
         C = np.stack([(m * (1 - soft) + nd.gaussian_filter(m, 9) * soft) * see * right for m in C])
