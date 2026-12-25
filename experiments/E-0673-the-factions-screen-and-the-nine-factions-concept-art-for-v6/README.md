@@ -46,7 +46,7 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 2. A trial of the real run: one batch of 48 for each of the ten, read at random against `core.py`, a cold Opus reader (low) on a sample: does it make sense, is it this voice, does it fit only this place and enemy, is there a tacked-on joke.
 3. `LANES=4 nice python3 quests.py all` in the background (34,226 texts; it resumes, and waits out a usage limit).
 4. Checks on all of it: by code, length by voice (`span`), figures, game words, names, spelling (British), doubles and near-doubles, openings used too often, every combination filled; by a cold reader, a random share of each voice; what fails is written again.
-5. Trade war and Cold war, 5 for each ordered pair (720), no place, never a fight; a Cold war's asks to lend a merc or to buy a captive. They need their own samples first.
+5. ~~Trade war and Cold war (720)~~: dropped, requests have no texts in v6 (point 2598, FT-134).
 6. A sample on the page for the designer, then a home for v6 (v5's one hook a faction is `factions/deals.ts` `HOOK`; notes for the implementor in an FT).
 
 **The wagon picture:** `airaider-events/redraw/n0148-1.png` (3 tries, $0.13); it goes into `pics/` when the designer accepts it.

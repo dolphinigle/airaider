@@ -1131,3 +1131,9 @@ The designer, verbatim: "the TUTORIAL or first weeks' hints will be in the form 
 **Status:** open, v6 · **Reported:** 2026-12-25 (D-1103 points 2570, 2574)
 
 The designer (2026-12-25), verbatim: "yup looks good. pls record as final concept art for this." One screen: a row of XP cards, the prizes, the squad evenly apart on the floor of the Gate's room. **Start at [concept-art.md, "Loot on cards everywhere"](design/concept-art.md#loot-on-cards-everywhere-notes-for-the-v6-implementor-ft-119),** the homecoming's lines.
+
+## FT-134 — v6: only quests have texts; a request shows only who asks
+
+**Status:** open, v6 · **Reported:** 2026-12-26 (D-1103 point 2598)
+
+The designer (2026-12-26), verbatim: "we are going to remoev (pls note this) those texts in v6. only actual quests have texts. ordinary requests only have the quest giver as flavor". Leave out v5's sentences on requests (`contracts/index.ts` and `contracts/broker.ts`, `o.text` / `r.text`): a goods, relic, loan or captive request shows its giver (`quest-givers.json`) and its data. A quest's text comes from the pool by location, enemy and faction (E-0673), which replaces v5's one `HOOK` a faction (`factions/deals.ts`).
