@@ -1,0 +1,138 @@
+# Tables 2 and 3 (D-1103 points 2499, 2502, 2507), one block a picture, written by an AI; rooms.py checks them and builds the prompts.
+# = Building | what stands at the back above the ground: windows, railing, land, road; sea for the Port. Underground it is always rock.
+# - tier | above or underground | name
+# space: the shape of the place and what is at its back, written FIRST. concept: one sentence from it. mood: a feeling only. props: four, only some of the room.
+# places: the cast's five in order (cast.txt): across (far left, left, middle, right, far right), depth (front, a bit back, far back), faces.
+# art: the room in the painter's words; opens with the space and holds the whole row. special: only somebody who stands somewhere special, for the painter ("-": nobody).
+# STATUS: Claude's samples, waiting for the designer.
+= Farm | land
+- 1 | above | Farm
+space: the edge of an open field, seen from under a lean-to roof
+concept: Vegetable rows running out into an open field from under a log lean-to, with a scarecrow and a low stick fence.
+mood: Fresh and hopeful.
+props: a wheelbarrow, seed sacks, baskets of turnips, a water barrel
+places: 1 left, front, right; 2 far right, a bit back, left; 3 right, front, left; 4 far left, a bit back, right; 5 middle, far back, right
+art: The edge of an open field, seen from under a simple lean-to roof: the first small farm of a mercenary company. Vegetable rows run far out into the field, past a low stick fence and a scarecrow. The lean-to is made of rough logs, homely and handmade. A wheelbarrow, seed sacks, baskets of turnips and a water barrel stand about. The place feels fresh and full of hope.
+special: -
+- 2 | above | Orchard Farm
+space: a wide path between two rows of trees, leading away
+concept: A broad path between apple and pear trees, with flower beds at their feet and a round brown stone well.
+mood: Cheerful and busy.
+props: ladders, full fruit baskets, a straw beehive, a handcart
+places: 1 right, front, left; 2 left, a bit back, right; 3 far left, front, right; 4 middle, far back, left; 5 far right, a bit back, left
+art: A broad path, widest in front, between two rows of old apple and pear trees, leading away into the orchard: the farm of a mercenary company's small castle. The branches are heavy with fruit, flower beds grow at the feet of the trees, and there is a round well of rough brown stone. Ladders lean in the branches, among full fruit baskets, a straw beehive and a handcart. The place is cheerful and busy.
+special: -
+- 3 | above | Bountiful Farm
+space: terraces climbing up toward the back
+concept: Wide grey stone terraces going up a hillside, each planted with a different crop: flax, wheat, cabbages and bright flowers.
+mood: Proud and plentiful.
+props: a big iron plow, watering cans, seed trays, tied sheaves
+places: 1 left, front, right; 2 right, a bit back, right; 3 middle, front, left; 4 far right, front, left; 5 far left, far back, right
+art: Broad terraces climbing a hillside toward the back, one above the other: the rich farm of a mercenary company's castle. Low walls of neat grey stone hold them up, and each terrace grows a different crop, flax, wheat, cabbages and bright flowers. A big iron plow, watering cans, seed trays and tied sheaves are out on the wide lowest terrace. The place feels proud and plentiful.
+special: The one at the far left stands one terrace up.
+- 4 | above | Farmstead
+space: inside a long glasshouse, its far end open onto a field
+concept: A long glasshouse of white brick and dark wood, full of fruit and flowers, with its far doors open onto golden wheat.
+mood: Lush and elegant.
+props: potted seedlings, garden shears, a carved fruit press, a cabinet of seed drawers
+places: 1 far left, a bit back, right; 2 middle, far back, right; 3 left, front, right; 4 right, front, left; 5 far right, a bit back, left
+art: The inside of a long glasshouse, running back to wide open doors with a field of golden wheat beyond them: the farm of a rich mercenary company's castle. White brick and dark polished wood frame the glass, and fruit, flowers and climbing vines overflow along both walls. Potted seedlings, garden shears, a carved fruit press and a cabinet of seed drawers stand among the plants. The place is lush and elegant.
+special: -
+= Port | sea
+- 1 | underground | Dock
+space: a small sea cave, its mouth open at the back
+concept: A small sea cave with a log jetty over the water, one rowboat tied up, and the open sea past the cave mouth.
+mood: Humble and adventurous.
+props: coils of rope, fishing nets, a tar pot, a lantern on a pole
+places: 1 left, front, right; 2 right, a bit back, left; 3 far right, front, left; 4 far left, a bit back, right; 5 middle, front, right
+art: A small sea cave, its mouth open at the back onto the bright sea: the first dock of a mercenary company, dug out under their fort. A jetty of rough logs and planks reaches over clear water, with one rowboat tied to it, and timber props hold up the rock walls. Coils of rope, fishing nets, a tar pot and a lantern on a pole lie around on the wide shore in front. The place feels humble and ready for adventure.
+special: -
+- 2 | underground | Stone Dock
+space: a slipway running down through a cave mouth into the sea
+concept: A brown stone slipway running down to the sea through a wide cave mouth, with a half-built fishing ship propped on timbers.
+mood: Hard-working and proud.
+props: stacked planks, mallets, a steaming tar pot, horseshoes on a post
+places: 1 middle, a bit back, right; 2 left, front, right; 3 far right, a bit back, left; 4 right, front, left; 5 far left, a bit back, right
+art: A broad slipway running down through a wide cave mouth into the sea: the shipyard under a mercenary company's small castle. The ramp and the floor in front of it are rough brown stone, and a half-built wooden fishing ship stands on the ramp on timber props, its ribs still showing. Stacked planks, mallets, a steaming tar pot and horseshoes on a post are all around. The place feels hard-working and proud.
+special: -
+- 3 | underground | Merchant Dock
+space: a long quay beside a channel, going back to a sea gate
+concept: A long grey stone quay beside a deep channel, with a cargo ship, a big wooden crane, and a raised iron gate to the sea.
+mood: Brisk and prosperous.
+props: barrels of salted food, crates, heavy chains, a big weighing scale
+places: 1 left, a bit back, right; 2 middle, front, left; 3 right, front, right; 4 far left, front, right; 5 far right, a bit back, left
+art: A long quay, wide in front, beside a deep channel going back through the rock to a raised iron gate and the open sea: the trading dock under a mercenary company's castle. The quay is neat grey stone, a big cargo ship lies moored along it, and a big wooden crane reaches out over the deck. Barrels of salted food, crates, heavy chains and a big weighing scale stand along the quay. The place feels brisk and prosperous.
+special: -
+- 4 | underground | Port
+space: a big round harbor inside the rock, arches at the back open onto the sea
+concept: A round harbor of white brick inside the rock, with tall arches open to the sea and a sleek tea ship in the middle.
+mood: Grand and worldly.
+props: tea crates, bales of silk, bronze lamps, a big carved desk
+places: 1 far left, front, right; 2 right, a bit back, left; 3 left, a bit back, right; 4 far right, front, left; 5 middle, front, right
+art: A big round harbor inside the rock, with a row of tall arches at the back open onto the sea: the port under a rich mercenary company's castle. Its curved quay and arches are white brick with dark polished wood railings, and a sleek tea ship floats in the middle of the basin. Tea crates, bales of silk, bronze lamps and a big carved desk stand on the quay in front. The place is grand and worldly.
+special: -
+= Captive Yard | railing
+- 1 | above | Captive Yard
+space: a plain, wide balcony
+concept: A wide balcony of logs and planks, open at the back past a log rail, with a lean-to for shade and rough benches.
+mood: Plain and peaceful.
+props: a pot of herb tea, a water barrel, firewood, clean rags
+places: 1 left, front, right; 2 middle, a bit back, left; 3 far right, a bit back, left; 4 right, front, right; 5 far left, a bit back, right
+art: A plain, wide balcony high on a log fort, open at the back past a rough log rail: the place where a mercenary company's captives rest and get fresh air. The floor is planks, a lean-to of logs gives some shade, and rough benches stand around. A pot of herb tea, a water barrel, firewood and clean rags are kept here. The place is plain and peaceful.
+special: -
+- 2 | above | Quiet Captive Yard
+space: a balcony shaded by a frame of vines
+concept: A brown stone balcony under a timber frame grown over with vines, open at the back past a low wall, with simple cots.
+mood: Quiet and restful.
+props: woven rugs, pots of salve, candles, water jugs
+places: 1 right, front, left; 2 far left, a bit back, right; 3 left, front, right; 4 middle, a bit back, right; 5 far right, a bit back, left
+art: A balcony high on a small castle, shaded by a timber frame grown over with vines, open at the back past a low wall: the place where a mercenary company's captives rest. Floor and wall are rough brown stone, and simple wooden cots stand in the shade. Woven rugs, pots of salve, candles and water jugs lie within reach. The place is quiet and restful.
+special: -
+- 3 | above | Comfortable Captive Yard
+space: a half-round balcony, a bench curving along its railing
+concept: A half-round grey stone balcony, open at the back past an iron railing, with one long curved bench along it and a small fountain.
+mood: Safe and easy.
+props: cushions, a tea table, potted herbs, a stone board game
+places: 1 left, front, right; 2 far right, a bit back, left; 3 right, front, left; 4 middle, a bit back, right; 5 far left, a bit back, right
+art: A half-round balcony high on a castle, open at the back past a wrought iron railing, with one long bench curving along it: the place where a mercenary company's captives rest. It is built of neat grey stone and has a small fountain. Cushions, a tea table, potted herbs and a stone board game make it comfortable. The place feels safe and easy.
+special: -
+- 4 | above | Captive Grounds
+space: a garden balcony, flower beds on both sides
+concept: A white brick garden balcony, open at the back past a dark wood railing, with raised flower beds and small trees in tubs.
+mood: Gentle and free.
+props: a swing seat, a stone bench, warm cloaks on hooks, a medicine chest
+places: 1 left, front, right; 2 middle, far back, left; 3 right, front, left; 4 far left, a bit back, right; 5 far right, a bit back, left
+art: A garden balcony high on a rich castle, with flower beds on both sides, open at the back past a dark polished wood railing: the place where a mercenary company's captives rest. The beds and walls are white brick, and small trees grow in tubs. A swing seat, a stone bench, warm cloaks on hooks and a medicine chest are here for them. The place feels gentle and free.
+special: -
+- 1 | underground | Captive Yard
+space: a round, dug-out room
+concept: A round room of packed earth held up by logs, with benches cut into the earth walls and a small well.
+mood: Plain and peaceful.
+props: a pot of herb tea, a water barrel, lanterns, clean rags
+places: 1 right, front, left; 2 left, a bit back, right; 3 far left, front, right; 4 middle, front, left; 5 far right, a bit back, left
+art: A round room dug out of the earth deep under a log fort: the place where a mercenary company's captives rest. The walls are packed earth held up by logs, with benches cut into them all the way around, and there is a small well. A pot of herb tea, a water barrel, lanterns and clean rags are kept here. The place is plain and peaceful.
+special: -
+- 2 | underground | Quiet Captive Yard
+space: a cave with a warm spring at the back
+concept: A brown stone cave with a steaming spring at the back, with timber decks to lie on and ferns growing by the water.
+mood: Quiet and restful.
+props: woven rugs, pots of salve, candles, water jugs
+places: 1 left, front, right; 2 far right, a bit back, left; 3 far left, a bit back, right; 4 right, front, left; 5 middle, front, right
+art: A cave with a warm, steaming spring at the back, deep under a mercenary company's small castle: the place where their captives rest. The walls are rough brown stone, ferns grow by the water, and low timber decks stand beside it to lie on. Woven rugs, pots of salve, candles and water jugs lie within reach. The place is quiet and restful.
+special: -
+- 3 | underground | Comfortable Captive Yard
+space: a hall with a row of deep alcoves along the back
+concept: A grey stone hall with a row of deep arched alcoves, each one full of cushions, and a fountain in front of them.
+mood: Safe and easy.
+props: a tea table, lanterns, potted ferns, a stone board game
+places: 1 right, a bit back, left; 2 left, front, right; 3 far right, front, left; 4 far left, a bit back, right; 5 middle, front, left
+art: A hall with a row of deep arched alcoves along the back, under a mercenary company's castle: the place where their captives rest. It is built of neat grey stone, every alcove is a cosy nook full of cushions, and a small fountain stands in front of them. A tea table, lanterns, potted ferns and a stone board game make it comfortable. The place feels safe and easy.
+special: -
+- 4 | underground | Captive Grounds
+space: a cave garden, a pool across the back
+concept: A mossy cave garden lit by big crystals, with white brick paths and a dark wood bridge over a still pool.
+mood: Gentle and free.
+props: a swing seat, a stone bench, warm cloaks on hooks, a medicine chest
+places: 1 left, front, right; 2 middle, far back, left; 3 far left, a bit back, right; 4 right, front, left; 5 far right, a bit back, left
+art: A cave garden with a still pool across the back, deep under a rich mercenary company's castle: the place where their captives rest. Moss and small white flowers cover the rock, big glowing crystals light it, white brick paths lead through, and a dark polished wood bridge crosses the water. A swing seat, a stone bench, warm cloaks on hooks and a medicine chest are here for them. The place feels gentle and free.
+special: The one at the back stands on the bridge.
