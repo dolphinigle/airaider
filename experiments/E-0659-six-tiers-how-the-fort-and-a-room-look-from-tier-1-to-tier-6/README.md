@@ -47,6 +47,15 @@ Pictures: `samples/` (`fort`, `tavern`, `torture`, T1 to T6; accepted ones: fort
 - Tiers 5 and 6: the accepted upper half (cut at the ground line, `raw/ref/upper-T5.png`, `-T6`) on a taller grey canvas, "paint the grey". Tier 5's first came back zoomed in without its gate; naming what stays (every wing, the gate, the sky at both sides) held it.
 - Used: `T1b T2b T3b T4b T5c T6` (`samples/fort-T1..6.jpg`). Not final: drawn at High once accepted.
 
+**Round 6 rejected** (pts 2361, 2363): tier 1 a camp and not a fort, roots as walls, tier 2 industrial and orange, tiers 3 and 4 not our game. Asking for "an outline of its own" had thrown away the accepted layout.
+
+**Round 7, the game's layout at High** (`game.py`, `prompts/game/`; 13 pictures, $0.87): the accepted E-0605 brief (five columns of room bays in straight storeys, corridors, stairs, uneven roofs), only materials, colours, roofs, rooms and floor counts by tier; basements built like the rooms above. Tiers 5 and 6: accepted upper half kept, three basement storeys painted under it.
+- Tier 2's first came out half-timbered and like tier 1; "every outer wall, pier, arch and tower is brick, no plaster outside" with two round towers fixed it. Tier 4's first fell into five towers: "wall to wall as one broad, unbroken building".
+- Two figures corrected by an edit of the same picture (a walker who read as a child, a topless bather).
+- High costs only about a fifth more than Medium here ($0.063 against $0.050): the brief, more than the setting, made the difference (*Claude's* reading; not tested with one brief at both).
+- Haiku: 8 of 10 different; alike 1-2 4, 3-4 5, 5-6 6; floors above/below 3/2, 4/2, 4/3, 5/3, 4/3, 4/3; basements of 3 and 4 the closest.
+- Used: `game/fort-T1 T2e T3e T4b T5 T6` (`samples/fort-T1..6.jpg`).
+
 ## Verdict
 
-Each tier a drawing of its own: its material, its outline and the kind of place it is, each in one line. The forts of round 6 wait for the designer; the Tavern and Torture Chamber wait behind them.
+A fort's tier changes its materials, colours, roofs, rooms and number of floors, never the way the fort is built. Single rooms are free drawings. Round 7's forts wait for the designer; the Tavern and Torture Chamber wait behind them.
