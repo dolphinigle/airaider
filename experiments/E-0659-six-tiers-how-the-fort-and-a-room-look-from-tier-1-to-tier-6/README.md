@@ -72,6 +72,8 @@ Pictures: `samples/` (`fort`, `tavern`, `torture`, T1 to T6; accepted ones: fort
 
 **Round 10** (tier 1 accepted; tier 2's brick-and-stone walls "really weird", its clay basement "terrible", pt 2382; 3 pictures, $0.25). Tier 2 is now one rough brown stone (edit of its own picture; `T2i`, the browner of two; the sandier one read as too orange) over tier 1's kind of cellar, boarded (`T2z`). Haiku: cellars 1-2 7 of 10 alike, 2-3 4; castle against cellar 8 different.
 
+**Round 11** (pt 2385; 5 pictures, $0.40): tier 3 a new medieval castle of neat grey blocks (`T3a`), tier 4 the former tier 3 castle in white-ish brick with red carpets and tapestries (`T4a`, an edit), tier 5 with gold as its feature (`T5a`, an edit). `join.py` puts an accepted cellar under a new castle, one more edit draws the ground line and the stairs between them (`T3j`, `T4j`). Haiku: above ground 2-3 and 3-4 7 of 10 alike (3 and 4 both have blue roofs), 4-5 5, 5-6 4; about 60% of tier 5 reads as gold, "heavy". For the final drawing: one shield in tier 5 has a cross-like pattern.
+
 ## Verdict
 
-A fort's tier changes its materials, colours, roofs, rooms and number of floors, never the way the fort is built; its cellar is painted on its own, over a drawn plan of its rooms, in other materials. Single rooms are free drawings. Tiers 1, 5 and 6 accepted, and tier 3's cellar; 2 waits for the designer; 4 has a concept in words (polished rose-grey granite, wine-red roofs, hardwood and carpets inside) that waits too.
+A fort's tier changes its materials, colours, roofs, rooms and number of floors, never the way the fort is built; its cellar is painted on its own, over a drawn plan of its rooms, in other materials. Single rooms are free drawings. Tiers 1, 5's cellar, 6 and 3's cellar accepted; the castles of 2, 3, 4 and the golden 5 wait for the designer.
