@@ -992,3 +992,9 @@ So in v6 the picture behind the speaker's face changes with how they feel in tha
 **Status:** open, v6; the covers' art is done, the relics' own pictures, the ankle cuffs and the sound are not · **Reported:** 2026-12-25 (D-1103 points 2298, 2310, 2342; at most five at once, 2356, 2362, 2365)
 
 The designer (2026-12-25), verbatim: "ok make sure everything is written down etc so that v6 implementor later can pick it up". Recruits, captives and relics arrive covered and are uncovered together in the foyer; hiring and capturing happen on a page of its own, Who stays. **Start at [concept-art.md, "To build it in v6"](design/concept-art.md#to-build-it-in-v6-ft-117):** the rules, the files, the sizes and the motion. Art: `v6/covers` (assets repo). The next page, Who stays, is in the same section; marking someone to leave is FT-113.
+
+## FT-118 — v6: build the lootbox: the list in the Warehouse and the opening
+
+**Status:** open, v6; the boxes' art, the motion and the sounds are done, most items' own pictures are not · **Reported:** 2026-12-25 (D-1103 points 2356, 2366, 2372, 2373, 2379)
+
+The designer (2026-12-25), verbatim: "and since you already drew the chests etc, pls also put it in notice so the implementor knows what to do". A won box waits in the Warehouse until the player opens it, one at a time; it opens in the fort's foyer and its finds come up on cards. **Start at [concept-art.md, "The lootbox: notes for the v6 implementor"](design/concept-art.md#the-lootbox-notes-for-the-v6-implementor-ft-118):** the rules, the files, the steps with their times and sounds. Art: `docs/img/concept-art/lootbox/boxes/`.

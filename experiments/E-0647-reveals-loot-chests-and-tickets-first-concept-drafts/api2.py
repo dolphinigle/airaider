@@ -21,4 +21,4 @@ def one(job):
     with lock: D = json.load(open(C)) if os.path.exists(C) else {}; D[i] = dict(usd=usd, out=u['output_tokens'], inp=u['input_tokens']); json.dump(D, open(C, 'w'), indent=1)
     print(i, f'{time.time() - t:.0f}s ${usd:.3f}', flush=True)
 J = [l.split() for l in open(sys.argv[1]) if l.strip()]; J = [j for j in J if not sys.argv[2:] or j[0] in sys.argv[2:]]
-with ThreadPoolExecutor(6) as ex: list(ex.map(one, J))
+with ThreadPoolExecutor(9) as ex: list(ex.map(one, J))

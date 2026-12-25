@@ -26,7 +26,7 @@ const sparks = (n, x, y, v, c, up = 0, s = [10, 30]) => { for (let i = 0; i < n;
 const splint = (n, x, y, v, c) => { for (let i = 0; i < n; i++) { const a = R(-3.0, -.14), q = R(.35, 1) * v; add({ k: 'bit', c: Math.random() < .6 ? c : '#2c1d12', x: x + R(-120, 120), y, vx: Math.cos(a) * q, vy: Math.sin(a) * q, g: 1500, life: R(.9, 1.7), s: R(8, 26), r: R(0, 6), vr: R(-14, 14), fl: 990 }); } };
 const dust = (n, x, y, v) => { for (let i = 0; i < n; i++) { const q = i % 2 ? 1 : -1; add({ k: 'puff', x: x + q * R(40, 190), y: y + R(-8, 14), vx: q * R(.3, 1) * v, vy: R(-90, -10), d: .95, life: R(.6, 1.2), s: R(70, 170) }); } };
 function step(now) {
-  const dt = Math.min(.034, (now - last) / 1000 || .016); last = now; requestAnimationFrame(step); if (!$('#hall').classList.contains('on')) return;
+  const dt = Math.min(.034, (now - last) / 1000 || .016); last = now; requestAnimationFrame(step); if (window.frozen || !$('#hall').classList.contains('on')) return;
   cam.z += (cam.tz - cam.z) * (1 - Math.pow(1 - cam.k, dt * 60)); cam.s *= Math.pow(.88, dt * 60); const q = (cam.s + pull) * calm; world.style.transform = `translate(${R(-q, q).toFixed(1)}px,${R(-q, q).toFixed(1)}px) scale(${cam.z.toFixed(4)})`;
   g.clearRect(0, 0, 1600, 900); L = L.filter(p => (p.t += dt) < p.life);
   for (const p of L) { const f = Math.pow(p.d, dt * 60); p.vx *= f; p.vy = p.vy * f + p.g * dt; p.x += p.vx * dt; p.y += p.vy * dt; p.r += p.vr * dt;
@@ -40,6 +40,7 @@ function step(now) {
 requestAnimationFrame(step);
 
 // ---- the play
+const mark = async k => window.onmark && await window.onmark(k); // the shots for the paintings stop it here
 let run = 0, hurry = null, busy = false, openedRow = null;
 const wait = ms => new Promise(ok => { const t = setTimeout(done, ms); function done() { clearTimeout(t); hurry = null; ok(); } hurry = done; });
 const an = (e, k, ms, o = {}) => e.animate(k, { duration: ms, fill: 'forwards', easing: E.out, ...o });
@@ -60,12 +61,12 @@ async function play(n, v) {
     an(bd, [{ transform: 'scale(1.13,.84)' }, { transform: 'scale(.96,1.06)', offset: .35 }, { transform: 'scale(1.02,.98)', offset: .65 }, { transform: 'scale(1)' }], 380); snd('thud', 1, 1.15 - n * .11); snd('land', .8, .9 - n * .05); boom(.35 + n * .12, 150 - n * 14, .3 + n * .07); dust(14 + n * 6, 800, FLOOR, 260 + n * 90); cam.s = 5 + n * 4; await at(330);
     // its stars, one by one
     for (let i = 0; i < n; i++) { const e = document.createElement('b'); e.className = 'st'; e.textContent = '★'; const o = i - (n - 1) / 2; e.style.cssText = `left:${800 + o * 78}px;top:${FLOOR - topY - 74 + o * o * 5}px`; $('#stars').append(e); an(e, [{ transform: 'scale(3)', opacity: 0 }, { transform: 'scale(.85)', opacity: 1, offset: .6 }, { transform: 'scale(1)', opacity: 1 }], 240); snd('tick', .9, Math.pow(2, [0, 2, 4, 7, 12][i] / 12)); snd('star', .28, Math.pow(2, [0, 2, 4, 7, 12][i] / 12)); await at(n > 3 ? 120 : 95); sparks(6, 800 + o * 78, FLOOR - topY - 74, 200, DOT[5], 0, [6, 16]); }
-    await at(300);
+    await mark('1-stars'); await at(300);
     // 2. it strains: each knock lifts the lid higher, sooner after the last
     const K = HITS[n], gaps = Array.from({ length: K }, (_, i) => 430 - 290 * i / Math.max(1, K - 1)); riser(gaps.reduce((a, b) => a + b, 0) / 1000 + .1, .12 + n * .07); cam.k = .05; cam.tz = 1.1 + n * .035;
     an($('#dark'), [{ opacity: .7 }, { opacity: 1 }], gaps.reduce((a, b) => a + b, 0)); an($('#halo'), [{ opacity: 0 }, { opacity: .16 + n * .07 }], gaps.reduce((a, b) => a + b, 0), { easing: 'ease-in' });
     for (let i = 0; i < K; i++) { const q = (i + 1) / K, up = 8 + (12 + n * 3) * q, t = (i % 2 ? 1 : -1) * (1.2 + 2 * q); snd('rattle', .5 + .5 * q, .85 + .5 * q); snd('thud', .35 * q, 1.5 - .4 * q); boom(.18 + .3 * q, 90 + 60 * q, .16); cam.s = 2 + 9 * q; pull = 1.6 * q * q;
-      an(lid, [{ transform: 'none' }, { transform: `translateY(${-up}px) rotate(${t}deg)`, offset: .3 }, { transform: `translateY(${-3 * q}px)` }], 200); an(leak, [{ opacity: .35 * q }, { opacity: 1, transform: `scaleY(${1 + q * 1.6})`, offset: .3 }, { opacity: .5 * q, transform: 'none' }], 230); an(bd, [{ transform: 'none' }, { transform: `translateY(${-5 * q}px) rotate(${-t * .5}deg)`, offset: .3 }, { transform: 'none' }], 200); sparks(4 + 9 * q, 800 + R(-w * .35, w * .35), my, 420 * q, DOT[n], 160); dust(3, 800, FLOOR, 160); await at(gaps[i]); }
+      an(lid, [{ transform: 'none' }, { transform: `translateY(${-up}px) rotate(${t}deg)`, offset: .3 }, { transform: `translateY(${-3 * q}px)` }], 200); an(leak, [{ opacity: .35 * q }, { opacity: 1, transform: `scaleY(${1 + q * 1.6})`, offset: .3 }, { opacity: .5 * q, transform: 'none' }], 230); an(bd, [{ transform: 'none' }, { transform: `translateY(${-5 * q}px) rotate(${-t * .5}deg)`, offset: .3 }, { transform: 'none' }], 200); sparks(4 + 9 * q, 800 + R(-w * .35, w * .35), my, 420 * q, DOT[n], 160); dust(3, 800, FLOOR, 160); if (i === K - 1) await mark('2-strains'); await at(gaps[i]); }
     // the held breath
     hush(); pull = 0; cam.s = 0; an(lid, [{ transform: 'translateY(-4px)' }, { transform: 'translateY(6px)' }], 130); an(bd, [{ transform: 'none' }, { transform: 'scale(1.06,.9)' }], 160); an(leak, [{ opacity: .5 }, { opacity: 0 }], 90); an($('#halo'), [{ opacity: .2 }, { opacity: 0 }], 120); await at(150 + n * 26);
     // 3. it bursts
@@ -74,13 +75,14 @@ async function play(n, v) {
     cam.z = 1.16 + n * .03; cam.tz = 1; cam.k = .1; cam.s = 12 + n * 7; coins(18 + n * 26, 800, my, .72 + n * .07); sparks(30 + n * 32, 800, my, 500 + n * 190, DOT[n], 260); sparks(20 + n * 10, 800, my, 420 + n * 100, WHITE, 300, [8, 22]); splint(8 + n * 5, 800, my, 900 + n * 90, DK[n]); dust(16, 800, FLOOR, 520);
     [...$('#stars').children].forEach((e, i) => an(e, [{ transform: 'none', opacity: 1 }, { transform: `translate(${(i - (n - 1) / 2) * 260}px,-420px) rotate(${R(-200, 200)}deg) scale(1.6)`, opacity: 0 }], 520));
     an($('#pillar'), [{ opacity: .4 + n * .12, transform: 'scaleX(1.4)' }, { opacity: .2 + n * .11, transform: 'scaleX(1)', offset: .3 }, { opacity: .05 * n, transform: 'scaleX(.8)' }], 1100 + n * 200); an($('#rays'), [{ opacity: 0 }, { opacity: .22 + n * .09, offset: .15 }, { opacity: .05 + n * .03 }], 1500 + n * 200); an($('#halo'), [{ opacity: .9 }, { opacity: .32 }], 1200);
-    await at(420 + n * 60); coins(6 + n * 7, 800, my, .6 + n * .05); await at(160);
+    await mark('3-bursts'); await at(420 + n * 60); coins(6 + n * 7, 800, my, .6 + n * .05); await at(160);
     // 4. the finds fly out, face down
     const small = Math.min(.62, 262 / h).toFixed(3), F = IN[n], m = F.length, X = i => 800 + (i - (m - 1) / 2) * 356, best = m - 1, cards = []; an(box, [{ transform: 'none' }, { transform: `translateY(24px) scale(${small})` }], 700, { easing: 'ease-in-out' }); an($('#shade'), [{ transform: 'scale(1)' }, { transform: `scale(${small})` }], 700, { easing: 'ease-in-out' });
     for (let i = 0; i < m; i++) { const f = F[i], s = f[2] || 0, e = document.createElement('div'); e.className = `card c${s} ${s ? '' : 'g'}`; e.style.cssText = `left:${X(i)}px;top:336px;opacity:0;z-index:5;--c:${C[s]};--d:${DK[s]};--w:${WA[s]}`;
       e.innerHTML = `<div class="edge"></div><div class="in"><div class="f bk"><img src="${CL}" alt=""></div><div class="f fr ${f[3] ? 'tall' : ''}"><img src="${A(`f-${s ? f[0] : f[0] > 200 ? 'gold2' : 'gold'}.webp`)}" alt=""><div class="nm">${s ? f[1] : '+0'}</div><div class="ss">${s ? stars(s) : ''}</div></div></div>`; world.insertBefore(e, fx); cards.push(e);
       setTimeout(() => { if (me !== run) return; snd('whoosh', .55, 1.1 + i * .14); const t0 = performance.now(), x0 = 800, y0 = my, x1 = X(i), D = 430; (function fly(now) { if (me !== run) return; const q = Math.min(1, (now - t0) / D), u = 1 - Math.pow(1 - q, 1.7), x = x0 + (x1 - x0) * u + Math.sin(u * 3.14) * (i - (m - 1) / 2) * 60, y = y0 + (336 - y0) * u - Math.sin(u * 3.14) * 190; add({ k: 'dot', c: WHITE, x, y, life: .13, s: 130 }); for (let j = 0; j < 3; j++) add({ k: 'dot', c: WHITE, x: x + R(-14, 14), y: y + R(-14, 14), vx: R(-60, 60), vy: R(-40, 90), life: R(.3, .7), s: R(14, 46) }); if (q < 1) requestAnimationFrame(fly); else { e.style.opacity = 1; an(e, [{ transform: 'scale(.2) rotate(-14deg)' }, { transform: 'scale(1.16) rotate(2deg)', offset: .5 }, { transform: 'none' }], 300); sparks(16, x1, 336, 380, WHITE); snd('card', .8, 1 + i * .08); snd('land', .5, 1.2); boom(.22, 130, .14); cam.s = 5; } })(t0); }, i * 190); }
     await at(430 + (m - 1) * 190 + 420);
+    await mark('4-face-down');
     // 5. they turn: the lowest first, the best last
     for (let i = 0; i < m; i++) { const e = cards[i], f = F[i], s = f[2] || 0, big = i === best && s > 2, inn = e.querySelector('.in'), ed = e.querySelector('.edge'), cx = X(i);
       if (big) { // the build-up: the others step back, it comes forward and glows in its colour
@@ -94,9 +96,9 @@ async function play(n, v) {
         if (s === 5) for (let j = 0; j < 130; j++) add({ k: 'leaf', c: Math.random() < .5 ? '#ffd766' : '#e79c1c', x: R(-20, 1620), y: R(-700, -10), vx: R(-40, 40), vy: R(150, 300), life: R(3.5, 6.5), s: R(8, 20), r: R(0, 6), vr: R(-5, 5), g: 0 }); }
       else an(ed, [{ opacity: 1 }, { opacity: s > 2 ? .35 : 0 }], 600);
       if (!s) { const t = e.querySelector('.nm'), G = f[0], N = 16; coins(10 + G / 30, cx, 420, .5); snd('few', .9); for (let j = 1; j <= N; j++) { t.textContent = '+' + Math.round(G * (1 - Math.pow(1 - j / N, 2))); snd('tick', .35, 1 + j * .05); await at(28); } an(t, [{ transform: 'scale(1.4)' }, { transform: 'none' }], 260, { easing: E.back }); }
-      await at(big ? 950 + s * 150 : 330);
+      if (big) await mark('5-best'); await at(big ? 950 + s * 150 : 330);
       if (big) { cards.forEach(o => o !== e && an(o, [{ filter: 'brightness(.35)', transform: 'scale(.93)' }, { filter: 'brightness(1)', transform: 'none' }], 350)); an(e, [{ transform: `translate(${800 - cx}px,60px) scale(1.3)` }, { transform: `translate(${m > 1 ? 12 : 0}px,-8px) scale(1.12)` }], 420, { easing: 'cubic-bezier(.4,0,.2,1)' }); an($('#dark'), [{ opacity: 1 }, { opacity: .6 }], 500); $('#rays').style.left = '800px'; snd('whoosh', .35, 1); await at(430); snd('land', .5, 1); } }
-    if (openedRow) openedRow.classList.add('done'); $('#bk').classList.add('on'); busy = false;
+    if (openedRow) openedRow.classList.add('done'); $('#bk').classList.add('on'); await mark('6-end'); busy = false;
   } catch (e) { if (!(e instanceof Gone)) throw e; }
 }
 const reset = () => { run++; hush(); busy = false; hurry = null; $('#rays').style.top = '560px'; $('#hall').classList.remove('on'); $('#list').classList.remove('off'); snd('click', .6); };
