@@ -70,6 +70,8 @@ Pictures: `samples/` (`fort`, `tavern`, `torture`, T1 to T6; accepted ones: fort
 - **Tier 2 below:** cream clay plaster in dark timber frames on a brick footing; alike with tier 1 5, with tier 3 4.
 - Used: `cellar/fort-T1y T2y T3u T5 T6`; tier 4 open.
 
+**Round 10** (tier 1 accepted; tier 2's brick-and-stone walls "really weird", its clay basement "terrible", pt 2382; 3 pictures, $0.25). Tier 2 is now one rough brown stone (edit of its own picture; `T2i`, the browner of two; the sandier one read as too orange) over tier 1's kind of cellar, boarded (`T2z`). Haiku: cellars 1-2 7 of 10 alike, 2-3 4; castle against cellar 8 different.
+
 ## Verdict
 
-A fort's tier changes its materials, colours, roofs, rooms and number of floors, never the way the fort is built; its cellar is painted on its own, over a drawn plan of its rooms, in other materials. Single rooms are free drawings. Tiers 5 and 6 accepted; 1, 2 and 3 wait for the designer; 4 gets a new concept.
+A fort's tier changes its materials, colours, roofs, rooms and number of floors, never the way the fort is built; its cellar is painted on its own, over a drawn plan of its rooms, in other materials. Single rooms are free drawings. Tiers 1, 5 and 6 accepted, and tier 3's cellar; 2 waits for the designer; 4 has a concept in words (polished rose-grey granite, wine-red roofs, hardwood and carpets inside) that waits too.

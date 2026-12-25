@@ -4655,3 +4655,6 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2380. **Tiers 5 and 6 of the fort are accepted (2026-12-25, the designer, on E-0659 round 8).** Verbatim: "T5 and T6 are great". With them tier 3's basement ("t3 basement is good").
 2381. **The lootbox's concept pictures are accepted; the list is a Lootboxes tab; the Warehouse is needed to open a box (2026-12-25, the designer; E-0647).** Verbatim: "all good. (A) (lootbox tab) for now. Yes warehouse required to open them. save and record these concept arts then ready for /compact and next work". So: ten pictures in `docs/img/concept-art/lootbox/`; the Warehouse's screen gets a Lootboxes tab, a row a box, "for now"; a box won before the Warehouse stands waits until it does.
+
+2382. **Tier 1 of the fort is accepted; tier 2 is one plain, slightly orange or brown stone that looks cheaper than tier 3's, with a new basement (2026-12-25, the designer, on E-0659 round 9).** Verbatim: "T2 is really weird with that half bricks and half not. ok try this, just make the stone colored SLIGHTLY orange but not too orange. or make it brown colored or something, basically make it look lower quality than T3+" / "teh basement is terrible / T1 is good though"
+    - *Claude's:* tier 2's basement follows tier 1's (separate dug rooms, solid earth between them), lined with sawn planks and squared beams.
