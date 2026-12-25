@@ -14,7 +14,7 @@ LIFT = 'The attached picture is a prison cell of a side-view game. Draw one laye
 # the painted people at the back, in the words of the event pictures (E-0553 art_lean.py `others` and `PEOPLE`; approved 2026-12-26): a people is said by what it looks like. rooms.txt names three for each tier
 SEEN = {'northerner': 'fair-skinned human', 'westerner': 'olive-skinned human', 'easterner': 'East Asian human', 'southerner': 'dark-skinned human', 'elf': 'elven'}
 KINDS = {'wolfkin': ('grey wolf, husky or red fox', 'black wolf, German shepherd or white fox'), 'catfolk': ('orange tiger, lion or black panther', 'white tiger, lion or leopard'), 'dragonkin': ('red, black, teal or gold', 'blue, white, green or red')}   # above, underground
-APPEAL = 'Everyone is drawn as appealingly as the heroes of a popular fantasy gacha game, dressed for who they are, and every face shows what that person feels right now. Draw only adults between twenty and sixty years old, with grown-up faces and full adult height and build.'
+APPEAL = 'They are only part of the background: good-looking grown adults between twenty and sixty years old, quiet and at ease, in plain clothes.'   # not the events\' line on heroes: it made the guests the subject (2026-12-26)
 CHARS = 'Characters: Expressive anime eyes, bold simple shapes in the hair and fur.'
 def people(x, v):
     if x == 'orc': return 'orc men and orc women with green skin'
