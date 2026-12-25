@@ -101,6 +101,13 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **The paper:** no lighter patch behind the columns. Worst contrast where words stand: 5.3 to 1.
 - 14 pictures, $0.78 ($4.78 in all).
 
+**Round 12 (points 2442, 2443): the shields, and the thrall's portrait burning into ashes,** version `1798201391-89c4`.
+- **The ashes** (`compose9.py`, `jobs9.txt`, `prompts/as-*.txt`, nine pictures, $0.50; `ash` in `mock/strokes.py`): drawings of a black sheet crumbling into flakes are taken apart flake by flake. The piece still whole is the portrait, which browns and fades into the paper over some 70 px; flakes at its edge are crisp bits of the picture, the next ones charred, the others in one of the unit's three colours, thinning out past the first column. Six edges of three drawings each, joined so that no flake is cut.
+- *Tried and dropped:* large flakes (read as torn paper and confetti), an ember line round the edge (read as lightning), a dark crisp rim (torn paper again).
+- **Colour:** the most colourful of a unit's three always leads, before only when the others were grey; its paint is thinned less.
+- **The symbols:** set 1, the shields; the switch is gone.
+- The demo opens on Tala and Ruzga.
+
 ## Next
 
-The designer's pick of the symbols and their look at the torn paper; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
+The designer's look at the ashes; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
