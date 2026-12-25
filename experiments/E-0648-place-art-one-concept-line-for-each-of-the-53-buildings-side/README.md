@@ -45,6 +45,8 @@ First draft, 53 lines. The designer dropped the "thing seen first" column and th
 
 **Two names a building** (pt 2424): all 53 have a first name (tiers 1 to 3) and a second (4 to 6); no word is shared by two buildings, and tier 4, the plain second name, has no word in front.
 
+**The designer's pairs** (pt 2426): "Large" is gone as a word in front, the designer's pairs are in, and the pairs they rejected have new suggestions; the Broker's Hall, Inn and Guild Hall rooms are rewritten to match.
+
 ### Remaking the page
 
 The page belongs to the Claude account that made it (the designer switches account on or after 2026-12-25). On another account:
