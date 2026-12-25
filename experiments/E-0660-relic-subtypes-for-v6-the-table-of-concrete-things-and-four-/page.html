@@ -84,7 +84,7 @@ const ideas=()=>{
   h('Turned down');p('Whole kinds of building, less manpower, working while away, less Defiance, better work or Morale for others in the building, and ten more: Bodyguard, Soldier, Best skill, One need, Boss killer, Brawler, Late bloomer, Quest gold, Loner, Heirloom. Earlier: faster XP, faster healing, lighter injuries, better loot, better at every quest check, friendships, extra fight abilities, and Prestige from relics.');
 };
 // the art styles, each a file made by mockst.py: the relic page with that style's relics, and its twelve relics
-const STYLES=[['wood','Colour woodcut','The icons’ style: bold carved lines and two or three flat inks.'],['celq','Clean cel','The style of everything else: clean dark outlines, crisp-edged shadows, small sharp highlights.']];
+const STYLES=[['wood','Colour woodcut (picked)','The icons’ style: bold carved lines and two or three flat inks.'],['celq','Clean cel','The style of everything else: clean dark outlines, crisp-edged shadows, small sharp highlights.']];
 let way='wood';const sty={},load=w=>sty[w]??=fetch(`style-${w}.json`).then(r=>r.json());
 const styles=()=>{
   m.append(el('h1','','Two art styles for the relics'),el('p','t','The same relics in both, set into the accepted relic page. Switch between them; press the picture for full size.'));

@@ -5144,3 +5144,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2581. **The Dormitory through its four tiers is good; the Tavern next, because it has two actors (2026-12-26, the designer, on E-0648).** Verbatim: "yup looks good. next pls demo just tavern, because tavern has TWO jobs."; "or rather two \"actors\"." *Claude's reading:* the Barkeep serving behind the bar, and the mercs off duty drinking before it.
 
 2583. **Relics: the style is either colour woodcut or clean cel (2026-12-26, the designer; E-0660).** Verbatim: "the clean cel doesnt look like clean cel at all?", then "its either colour woodcut or clean cel". The fine woodcut, watercolour and painted styles are out; clean cel is redrawn. **Waiting for the pick.** *Claude's recommendation:* colour woodcut, the same hand as the paper and the icons.
+
+2584. **Relics are colour woodcuts (2026-12-26, the designer; E-0660).** Verbatim: "colour woodcut is better. lets use that style". So the relics share the icons' style (point 2559), for v6. Next: the subtypes (point 2575).
