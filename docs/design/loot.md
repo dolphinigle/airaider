@@ -56,6 +56,7 @@ Each row is one self-contained loot type (no gold row: gold is its own tier, D-1
 
 ## The lootbox (D-1099)
 
+- **In v6 all loot shows on cards** with the rarity's band, quest rewards too (D-1103 points 2383, 2386; [concept-art.md](concept-art.md) "Loot on cards everywhere").
 - **In v6** a box waits until the player opens it by hand, one at a time, from a Lootboxes tab on the Warehouse's screen (no Warehouse yet: the box waits until it stands, point 2381); the opening plays in the fort's hall and its finds come up as cards; each star has three box designs (D-1103 points 2356, 2366, 2372, 2373, 2379; to build it: [concept-art.md](concept-art.md), "The lootbox: notes for the v6 implementor"); the rest of this section is v5.
 - **Its star comes from the rarity draw** (the Lootbox row's cell), **its worth is all the budget left / 0.9**, and it is **opened the moment it is won** with a gacha reveal; it is never held (D-1099 points 1, 8).
 - **No value swing**: its contents are a loot pull on its worth (D-1099 point 2), no box inside. **A box a reward deals draws its contents at its source's odds and Gold chance** (D-1100 points 14, 28: an easy box stays Common or Uncommon); a box with no source (the Prestige ladder's) draws at the base odds with the star raising their rarity, (1 + IR) x 1.635 a half star (1★ +0% to 5★ +5,000%, capped at Mythic), and no Gold tier (Claude's: nothing fits is still gold). **A box holding only gold shows as a Gold box** (its lowest flair, D-1100 point 28).

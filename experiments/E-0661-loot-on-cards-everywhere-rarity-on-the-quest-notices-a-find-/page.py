@@ -2,7 +2,7 @@
 import os
 from PIL import Image
 H = os.path.dirname(os.path.abspath(__file__)); O = H + '/raw/page'; os.makedirs(O, exist_ok=True)
-S = [('Quest board', [('n1-board-a', 'A. Small cards'), ('n1-board-b', 'B. Square tiles'), ('n1-board-c', 'C. Glow and ribbon')]), ('Assignment', [('n1-assign', 'With small cards (A)')]), ('On a quest', [('n1-find', 'A prize is found')]), ("The quest's end", [('n1-end-a', 'A. The loot, the squad'), ('n1-end-b', 'B. The loot and how each did')]), ('Any other prize', [('n1-prize', 'A Prestige prize')])]
+S = [('Quest board', [('f-quest-1', 'A full board'), ('f-quest-4-m', 'A week of complications'), ('f-quest-3', 'Early in the game')]), ('Assignment', [('n1-assign', 'Choosing the squad')]), ('On a quest', [('n1-find', 'A prize is found'), ('f-mid-1-m', 'A fight'), ('f-mid-2-m', 'A check, the prize at stake'), ('f-mid-3-m', 'The boss appears'), ('f-mid-4-m', 'The last blow'), ('f-mid-5-m', 'The boss falls'), ('f-mid-6-m', 'A big move'), ('f-mid-7-m', 'A merc speaks')]), ("The quest's end", [('n1-end-a', 'Home at the gate')]), ('Any other prize', [('n1-prize', 'A Prestige prize')]), ('End of week', [('f-week-1-m', 'A company of mercs'), ('f-week-2-m', 'A company with thralls')])]
 def crop(i, c): return Image.open(f'{H}/raw/pics/{i}.png').convert('RGB')
 fig = lambda f, c: f'<figure><figcaption>{c}</figcaption><button data-f="{f}.jpg" aria-label="Enlarge: {c}"><img src="{f}.jpg" alt="{c}" loading="lazy"></button></figure>'
 for _, L in S:

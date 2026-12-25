@@ -66,7 +66,9 @@ P['n1-prize'] = (f'''A screenshot of a finished desktop game, 16:9 landscape: th
 The first attached picture is the game's home screen, the fort. Keep it exactly, but dark and out of focus, as when something opens over it. In the middle, large and bright, hangs exactly one loot card: a blue card with a red healing potion, "Healing Potion", exactly three gold stars, clean blue rays behind it, blue sparks falling. The second attached picture shows such cards: clean cream parchment, a broad matte painted border band in the rarity colour, a watercolour wash of the same colour behind the picture, the name and the gold stars at the foot. Right above the card, where it came from: a plump gold laurel wreath with the big gold number "120" in it. Under the card one gold-edged dark button, "Take".
 
 No headings, no panel or window behind the card. The only new words and numbers are "Healing Potion", "120" and "Take".{END}''', [D + 'screens/fort-1-busy.jpg', D + 'lootbox/open-6-end.jpg'])
+if __name__ != '__main__': P = {}
 os.makedirs('prompts', exist_ok=True)
-with open('jobs.txt', 'w') as J:
+if P:
+  with open('jobs.txt', 'w') as J:
     for i, (t, r) in P.items(): open(f'prompts/{i}.txt', 'w').write(t); J.write(' '.join([i, *r]) + '\n'); [open(x).close() for x in r]
-print(len(P))
+

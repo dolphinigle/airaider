@@ -998,3 +998,9 @@ The designer (2026-12-25), verbatim: "ok make sure everything is written down et
 **Status:** open, v6; the boxes' art, the motion and the sounds are done, most items' own pictures are not · **Reported:** 2026-12-25 (D-1103 points 2356, 2366, 2372, 2373, 2379, 2381)
 
 The designer (2026-12-25), verbatim: "and since you already drew the chests etc, pls also put it in notice so the implementor knows what to do". A won box waits on the Warehouse's Lootboxes tab until the player opens it, one at a time; it opens in the fort's foyer and its finds come up on cards. **Start at [concept-art.md, "The lootbox: notes for the v6 implementor"](design/concept-art.md#the-lootbox-notes-for-the-v6-implementor-ft-118):** the rules, the files, the steps with their times and sounds. Art: `docs/img/concept-art/lootbox/boxes/`.
+
+## FT-119 — v6: loot on cards on every screen
+
+**Status:** open, v6; needs most items' own pictures · **Reported:** 2026-12-25 (D-1103 points 2383, 2384, 2386)
+
+The designer (2026-12-25), verbatim: "small cards looks best for quest board, and making it consistent rhroughout. yea cards are generally best i think." Every reward is a loot card with its rarity's band: small on the quest screens, large when it is won. **Start at [concept-art.md, "Loot on cards everywhere"](design/concept-art.md#loot-on-cards-everywhere-notes-for-the-v6-implementor-ft-119).** The opened lootbox is FT-118.

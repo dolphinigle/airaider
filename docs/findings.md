@@ -376,6 +376,7 @@ Rules:
 - **On a page where the player swaps an item, each person's row shows the net effect of the swap (gains, then what the old item gave), never all their stats and never a made-up score; a redraw stays true when the last accepted painting is a reference and the prompt's numbers come from the mock** (E-0657)
 - **A cheap vision checker finds drawing mistakes when it must list every hand and name its visible owner.** Asked only whether something is wrong, Haiku passed two known-bad pictures; told that the first checker is often wrong, it excused real mistakes. Give it the story too, and for a redraw ask whether the old mistake came back. (E-0553)
 - **A moment that must feel good is judged as a playable animation, not as stills.** The lootbox opening with sound was accepted at first sight, and its own frozen frames were the references for nine paintings, accepted without a redraw; boxes drawn closed, then "the same, opened" from that sheet, kept their place and size and could be animated at once (E-0647)
+- **An edit that needs more room moves everything round it.** Read the whole drawing again against its facts (one route icon changed on a quest board); an edit in a corner with room can be merged back. A block-by-block difference map tells which (E-0661)
 
 ## Doesn't work
 
