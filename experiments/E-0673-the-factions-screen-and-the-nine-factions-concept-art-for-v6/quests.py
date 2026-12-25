@@ -64,11 +64,11 @@ Texts at the right level (never write these again):
 {bar}
 
 Answer with JSON lines only, {n} for each job, in the order of the jobs: {{"n": job number, "why": "the trouble in 4 to 8 plain words", "t": "the text"}}"""
-def ask(s, u):
+def ask(s, u, effort='medium'):
     env = {k: x for k, x in os.environ.items() if k != 'ANTHROPIC_API_KEY' and not k.startswith('CLAUDE')}; env['CLAUDE_CODE_MAX_OUTPUT_TOKENS'] = '64000'
     for k in range(200):
         try:
-            p = subprocess.run([os.path.expanduser('~/.local/bin/claude') if os.path.exists(os.path.expanduser('~/.local/bin/claude')) else 'claude', '-p', '--model', 'opus', '--effort', 'medium', '--system-prompt', s, '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=u, capture_output=True, text=True, timeout=1500, env=env, cwd=tempfile.gettempdir())
+            p = subprocess.run([os.path.expanduser('~/.local/bin/claude') if os.path.exists(os.path.expanduser('~/.local/bin/claude')) else 'claude', '-p', '--model', 'opus', '--effort', effort, '--system-prompt', s, '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=u, capture_output=True, text=True, timeout=1500, env=env, cwd=tempfile.gettempdir())
             j = json.loads(p.stdout)
             if not j.get('is_error'): return j['result'], j['usage'].get('output_tokens', 0)
             m = str(j.get('result'))

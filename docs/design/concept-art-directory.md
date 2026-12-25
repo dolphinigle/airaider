@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 76 | 19 | 55 | 10 | 4 | 10 | 174 |
+| 76 | 18 | 55 | 10 | 5 | 10 | 174 |
 
 ## Starting the game
 
@@ -230,7 +230,7 @@
 | **Part done** | A faction's marks | Banner, seal and paper for each of the nine | `screens/quest-1-selection.jpg`, `screens/building-13-embassy.jpg` | Seen small on these; no sheet of all nine | Embassy.tsx:20, boardBits.tsx:24 |
 | In other work | In debt or out of favour | What a faction does then |  | Events with pictures (E-0553); a small mark on the Factions screen | events/data.ts:269 |
 | In other work | Between the factions | War, alliance, trade war, cold war: what is on and what is coming |  | 330 events with pictures (E-0553); a small mark on the Factions screen | factions/relations.ts:22 |
-| **Part done** | An envoy | A faction's person who gives a quest | `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg` | One of nine | factions.ts |
+| Later | Envoys | A man and a woman for each faction, who bring its quests | `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg` | Eighteen units, splash and sprites, after the concept art (FT-135) | factions.ts |
 | Later | Faction leaders | Nine named rulers |  | Later: needs a new kind of unit (FT-042) | factions.ts |
 
 ## Pictures inside the game, drawn in other work
@@ -240,7 +240,7 @@
 | In other work | Merc and thrall pictures | The big picture, four faces, the poses |  | 5,482 big pictures drawn; the rest in unit-art.md | look.ts:62 |
 | In other work | Enemies, elites and bosses | 36 kinds, 16 fighting styles |  | Look agreed on 20; the rest in the last phase (FT-121) | stage/assets.ts:55 |
 | In other work | Icons on paper | 124 goods, 21 skills, 5 attributes, 121 traits, needs, 6 elements, statuses, 12 enemy mods, 22 battle items, 9 kinds of items | `paper/icons-on-paper.jpg` | Colour woodcuts are the style (pt 2559); the list and the drawing wait (E-0670). In v5 most are emoji | engine/data/icons.ts |
-| In other work | Building icons and tiles | The tool of the place on a shop sign |  | Pt 2596: the tool on a hanging shop sign (E-0670) | look.ts:33, 322 |
+| In other work | Building icons and tiles | One object each, never a house |  | Pt 2553; the tiles' look is being chosen (E-0670) | look.ts:33, 322 |
 | In other work | Relic pictures | One for each kind of thing |  | The relics' effects are settled first (E-0660) | look.ts:217 |
 | In other work | Event pictures | Weekly events, raids, winters, openings, the levels of buildings, each faction's first quest, recruit, gift and blueprint |  | 6,157 in v5; new ones in E-0666, FT-128. The factions' 90 first times and their wars have stories and pictures in v6's set (E-0553), not in v5 | common.tsx:104, events/firsts.ts:46 |
 | In other work | Woodcuts behind the unit pages | One for each people and weapon | `paper/art-on-paper-wolf.jpg` | 18 of 810 drawn (E-0668, FT-127) |  |
