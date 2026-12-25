@@ -108,3 +108,14 @@ Minstrels' Taproom, tier 3, one take, GPT Image 2.6 High, $0.109; `place_five.py
 **Upper floors (point 2507):** the yards in `concepts.txt` are balconies now, the page's first table lists where every building can stand, and the mage's "tower top" is a turret room.
 
 **Sample rows in full (point 2511):** `rooms.txt` is tables 2 and 3 as they will be, one block a picture (space, concept, mood, props, rough places, art prompt, special place); 16 rooms: Farm, Port, Captive Yard above and underground. `python3 rooms.py` checks them (names, lengths, every prop and the space in the art prompt, five places, both facings, no hour or weather, no space twice) and builds the whole prompts into `raw/concepts/prompts2/`: 251 to 272 words. The shared last line depends on what is at the back: windows, balcony, field, road, sea or rock. A fresh Opus reader read all 16 cold; its fixes are in (floor kept wide in front, balconies "high on" the fort, glass named only where there is glass, lanterns underground). *Nothing drawn with this form yet; waiting for the designer.* It replaces `concepts.txt`, `picture.txt` and `prompt.py`, kept for the four rooms drawn with them. **Next:** the designer's word, then one picture (the tier 3 yard), then all buildings.
+
+### Four demo rooms (2026-12-25, point 2528)
+
+From `rooms.txt`, one take each, GPT Image 2.6 High: Comfortable Captive Yard and Iron Prison (upper floors, tier 3), Stone Dock (underground, tier 2), Captive Grounds (underground, tier 4). $0.65 in all: four rooms at $0.109 and two more calls for the Prison (its bars, its cell without them). `demo.py ask <id>` makes the measure picture and the prompt; `put <id>` cuts the magenta, lays the game's land behind (E-0651 `open.py`), sets the people in (`MOVED`, by `grid.py`, each foot read) and the bars over them.
+
+- **By Haiku:** nobody painted in; the balcony reads as high up, its magenta flat and cut without a fringe (14% see-through); the dock opens onto the sea; the cave garden has its pool, bridge and crystals. Small faults: scribbles like writing on a map in the dock and on a notice board in the prison; the prison's corridor shows its own vault.
+- **The bars:** lifted from the finished room they did not line up with the room's own (match 0.23), so the room was drawn again without them. *Not tried:* the cheaper way, the open cell first and the bars alone after, two calls. `rooms.py` still writes the bars into the room's prompt.
+- **A mistake of Claude's:** the Master Mage's Study was drawn **without its measure picture** ($0.097, no reference named to `api.py`), so the five's sizes and the place by the telescope never reached the painter. `api.py` now refuses such a prompt without a reference.
+- The first picture of the yard (back wall, point 2499) is kept in E-0664 `raw/pics/tall/old/`.
+
+**Next:** the designer's word on the four; then `rooms.txt` for all buildings.

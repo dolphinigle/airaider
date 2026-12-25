@@ -7,6 +7,7 @@ KEY = re.search(r'^OPENAI_API_KEY=(.*)$', open('/mnt/work/airaider/.env').read()
 def one(job):
     i, _, r = job.partition(':'); refs = [x for x in r.split(',') if x]; f = f'raw/pics/tall/{i}.png'
     if os.path.exists(f): return print(i, 'is drawn')
+    if not refs and 'attached picture' in open(f'prompts/{i}.txt').read(): return print(i, 'NOT DRAWN: the prompt speaks of an attached picture, name it: id:raw/mercs/id.png')   # the mage's study was drawn without it
     P = dict(model='gpt-image-2.6-sunburst', prompt=open(f'prompts/{i}.txt').read(), size=SIZE, quality=Q, background='opaque', output_format='png'); t = time.time(); H = {'Authorization': 'Bearer '+KEY}
     if refs:
         b = uuid.uuid4().hex; w = io.BytesIO(); url = 'edits'; H['Content-Type'] = f'multipart/form-data; boundary={b}'
