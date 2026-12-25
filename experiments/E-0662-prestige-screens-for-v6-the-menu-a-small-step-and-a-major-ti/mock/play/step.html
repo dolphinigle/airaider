@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>A small step</title><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="ui.css"><style>
+#g{background:url(art/fort.webp) center/100% 100%}#g:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,#0009,#0003 60%)}
+#p{position:absolute;left:50%;top:190px;transform:translateX(-50%);padding:84px 54px 36px;display:flex;flex-direction:column;align-items:center;gap:30px;animation:in .45s cubic-bezier(.2,1.5,.4,1) both}#p.out{animation:out .25s ease-in both}
+@keyframes in{from{opacity:0;transform:translateX(-50%) scale(.6)}}@keyframes out{to{opacity:0;transform:translateX(-50%) translateY(-120px) scale(.5)}}
+.top{position:absolute;left:50%;top:-50px;transform:translateX(-50%);display:flex;align-items:center;gap:12px;padding:8px 34px 12px 24px;border-radius:50px;background:#43237e;border:3px solid #d8aa4c;font-size:64px;box-shadow:0 0 40px #a56dff99;white-space:nowrap}
+.r{display:flex;align-items:center;justify-content:center;gap:34px}.lc{animation:c .5s .25s cubic-bezier(.2,1.6,.4,1) both}.lc:nth-child(2){animation-delay:.4s}@keyframes c{from{opacity:0;transform:scale(.3) rotate(-14deg)}}
+.m{display:flex;align-items:center;gap:6px;font-size:76px;color:#d8f5bd;animation:c .5s .6s both}.m .men{height:112px;margin-right:10px;vertical-align:0}.m .arr{width:74px;height:46px;margin:0 14px}.m s{text-decoration:none;color:#cbbd9d}
+</style></head><body><div id="g"></div><script src="ui.js"></script><script>
+const L = { box: { label: 'Lootbox', kind: 'box', star: 2 }, potion: { label: 'Healing potion', kind: 'heal', star: 2.5, rar: 'Rare' } }, S = { a: [249, ['box'], [15, 16]], b: [178, ['potion']], c: [249, ['potion', 'box'], [15, 16]] }[['b', 'c'].find(k => HASH.has(k)) ?? 'a'];
+const show = () => { $('#g').innerHTML = `<div id="p" class="panel"><div class="top">${GEM}${S[0]}</div><div class="r">${S[1].map(k => card(L[k], 'lg')).join('')}</div>${S[2] ? `<div class="m">${MEN}<s>${S[2][0]}</s>${ARROW}<span>${S[2][1]}</span></div>` : ''}<button class="go">Take</button></div>`; document.querySelectorAll('.lc').forEach(e => e.style.setProperty('--w', '200px')); $('.go').onclick = () => { $('#p').classList.add('out'); setTimeout(show, 1400); }; }; show();
+</script></body></html>

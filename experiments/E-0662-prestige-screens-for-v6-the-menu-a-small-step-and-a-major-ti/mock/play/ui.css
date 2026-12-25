@@ -1,0 +1,14 @@
+@font-face{font-family:Sp;src:url(spectral.woff2);font-weight:200 900}
+*{box-sizing:border-box;margin:0;padding:0}html,body{background:#0d0a08;overflow:hidden;height:100%}
+#g{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;transform-origin:0 0;font:700 30px/1.1 Sp,Georgia,serif;color:#fbf3df;user-select:none;font-variant-numeric:lining-nums}
+button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}button:focus-visible{outline:3px solid #ffd970;outline-offset:3px}
+.gem{width:1em;height:1.1em;vertical-align:-.18em}.qi{width:1.15em;height:1.15em;vertical-align:-.22em}.men{height:1.25em;vertical-align:-.3em}.arr{width:1.2em;height:.75em;margin:0 .3em}
+.panel{background:linear-gradient(#1b130e,#100b08);border:2px solid #b98b3a;border-radius:14px;box-shadow:0 10px 40px #000a,inset 0 0 0 4px #0006}
+.go{min-width:230px;height:74px;padding:0 34px;border:3px solid #d8aa4c;border-radius:12px;background:linear-gradient(#4a2f18,#2a190c);box-shadow:0 5px 14px #000a,inset 0 2px 0 #ffffff26;font-size:36px;color:#ffe6a6}.go:hover{filter:brightness(1.25)}.go:active{transform:translateY(2px)}
+.lc{--w:92px;position:relative;display:inline-block;width:var(--w);height:calc(var(--w)*1.3);flex:none;padding:calc(var(--w)*.075);border-radius:calc(var(--w)*.09);background:repeating-linear-gradient(135deg,var(--b) 0 calc(var(--w)*.09),var(--n) calc(var(--w)*.09) calc(var(--w)*.18));box-shadow:0 4px 10px #000a,inset 0 0 0 1.5px #0007}
+.leaf{box-shadow:0 4px 10px #000a,0 0 0 2px #f3cf69}
+.in{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:space-between;width:100%;height:100%;border-radius:calc(var(--w)*.04);background:radial-gradient(circle at 50% 42%,var(--t) 30%,#f8f0dc 85%);box-shadow:inset 0 0 0 1.5px #0006;padding:4% 0 5%}
+.in img{width:88%;height:68%;object-fit:contain;filter:drop-shadow(0 2px 2px #0005)}.in b{font-size:calc(var(--w)*.115);color:#2c1c0e;line-height:1;text-align:center}
+.stars{display:flex;justify-content:center;height:calc(var(--w)*.2)}.stars svg{height:100%;margin:0 -.5px}.stars .h{clip-path:inset(0 48% 0 0);margin-right:calc(var(--w)*-.09)}.lg .stars{height:calc(var(--w)*.135)}
+.lg .in img{height:66%}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-iteration-count:1!important;transition:none!important}}

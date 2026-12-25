@@ -1,0 +1,15 @@
+// Shared: the 1920 x 1080 stage, icons, stars, the loot card (concept-art.md "Loot on cards", ui-language.md "Rarity")
+const $ = (q, e = document) => e.querySelector(q), HASH = new Set(location.hash.slice(1).split('-'));
+const fit = () => { const g = $('#g'); g.style.transform = `scale(${innerWidth / 1920})`; }; addEventListener('resize', fit); fit();
+const GEM = '<svg class="gem" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2 36 15 20 38 4 15Z" fill="#8b55ea" stroke="#1d0d3a" stroke-width="2.5" stroke-linejoin="round"/><path d="M20 2 13 15h14Z" fill="#d9c2ff"/><path d="M4 15h9L20 2Z" fill="#b48cf7"/><path d="M13 15h14l-7 23Z" fill="#a06bf2"/><path d="M27 15h9L20 38Z" fill="#6936c4"/></svg>';
+const QUEST = '<svg class="qi" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 5h24v27l-4 3-4-3-4 3-4-3-4 3-4-3Z" fill="#f3e2b8" stroke="#3b2510" stroke-width="2.5" stroke-linejoin="round"/><path d="M13 12h14M13 17h14M13 22h7" stroke="#8a6a3c" stroke-width="2.5"/><circle cx="27" cy="26" r="5.5" fill="#c23a2b" stroke="#5a130c" stroke-width="2"/></svg>';
+const MEN = '<img class="men" src="art/it-men.webp" alt="">', ARROW = '<svg class="arr" viewBox="0 0 40 24" aria-hidden="true"><path d="M2 8h20V1l16 11-16 11v-7H2Z" fill="#f2c14e" stroke="#4a2f06" stroke-width="2.5" stroke-linejoin="round"/></svg>';
+const STAR = h => `<svg viewBox="0 0 24 24" aria-hidden="true" ${h ? 'class="h"' : ''}><path d="m12 1.5 3.2 6.9 7.5.9-5.5 5.1 1.4 7.4L12 18.1l-6.6 3.7 1.4-7.4L1.300 9.300l7.500-.9Z" fill="#f7bd2e" stroke="#5e3a05" stroke-width="2" stroke-linejoin="round"/></svg>`;
+const stars = n => n ? `<span class="stars">${STAR().repeat(Math.floor(n))}${n % 1 ? STAR(1) : ''}</span>` : '';
+const RAR = { Common: ['#8d877c', '#d9d3c6'], Uncommon: ['#4f8a45', '#c3dcb3'], Rare: ['#3b6fb5', '#b9d0ee'], Epic: ['#7d4bb0', '#d8c2ec'], Legendary: ['#d9962a', '#f7dea0'], Mythic: ['#a8232f', '#f0bcbc'], Ink: ['#17130f', '#cfc3a6'] }, ORDER = Object.keys(RAR);
+const word = c => c.rar ?? (o => ORDER[Math.floor(c.star) - 1] + (o ? '+' : ''))(c.star % 1);
+const PIC = c => ({ box: `box-${c.star}`, heal: 'it-potion', recruit: 'cloak-5', relicUnknown: `r-bundle-${c.star < 4 ? 3 : 4}`, captive: `cage-${c.star < 4 ? 3 : 4}`, reroll: 'it-orb', exalt: 'it-exalt', attrTrade: 'it-trade', rerollAttack: 'it-attack', annul: 'it-annul', 'skillXp:generic': 'it-any', 'raise:generic': 'it-raise', 'raise:best': 'it-melee', 'addSkill:martial': 'it-melee', 'addSkill:craft': 'it-farming' })[c.kind];
+function card(c, big = '') { // every loot card: band and wash in the rarity's colour, the picture, the stars; large ones have the name
+  const w = word(c), i = ORDER.indexOf(w.replace(/\+*$/, '')), ink = w === 'Mythic++', [b, t] = RAR[ORDER[ink ? 6 : i]], n = RAR[ORDER[i + 1]]?.[0] ?? b, plus = w.endsWith('+') && !ink;
+  return `<span class="lc ${big} ${i > 3 ? 'leaf' : ''}" title="${c.label}" style="--b:${b};--n:${plus ? n : b};--t:${t}"><span class="in"><img src="art/${PIC(c)}.webp" alt="${c.label}">${big ? `<b>${c.label}</b>` : ''}${stars(c.star)}</span></span>`;
+}
