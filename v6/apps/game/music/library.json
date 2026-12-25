@@ -5056,6 +5056,18 @@
         "winter"
       ],
       "source_sha256": "bb7599b4cc1eebf09d03200cc558e1f176f12fcc61ca56ee8a9d286c8696de49"
+    },
+    {
+      "id": "hold-jason-shaw-saharah",
+      "title": "Saharah",
+      "artist": "Jason Shaw",
+      "license": "CC BY 4.0",
+      "source": "https://audionautix.com/free-music/soundtrack",
+      "download": "https://audionautix.com/Music/Saharah.mp3",
+      "seasons": [
+        "autumn"
+      ],
+      "source_sha256": "4b4fcefb7983ea05fd9c02911e6e774d761282665106979bc369e244e3459a3a"
     }
   ],
   "quest": [
@@ -10848,20 +10860,6 @@
       "clip_seconds": 199.1,
       "loop_start_seconds": 49.775,
       "terrain": "sanctum"
-    },
-    {
-      "id": "victory-wastes-jason-shaw-saharah",
-      "title": "Saharah",
-      "artist": "Jason Shaw",
-      "license": "CC BY 4.0",
-      "source": "https://audionautix.com/free-music/soundtrack",
-      "download": "https://audionautix.com/Music/Saharah.mp3",
-      "source_sha256": "4b4fcefb7983ea05fd9c02911e6e774d761282665106979bc369e244e3459a3a",
-      "source_start_seconds": 3.81,
-      "clip_seconds": 305.0,
-      "loop_start_seconds": 76.25,
-      "terrain": "wastes",
-      "credit_note": "Edited to start at 3.81 s."
     },
     {
       "id": "victory-wastes-jason-shaw-turkish-dance",
