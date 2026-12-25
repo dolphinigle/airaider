@@ -1,0 +1,87 @@
+[
+ {
+  "name": "splash-devils-animal-master-normal-b",
+  "usage": {
+   "input_tokens": 384,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 384
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2140
+  },
+  "usd": 0.0546
+ },
+ {
+  "name": "splash-devils-animal-master-elite-a",
+  "usage": {
+   "input_tokens": 349,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 349
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2105
+  },
+  "usd": 0.0544
+ },
+ {
+  "name": "splash-devils-animal-master-elite-b",
+  "usage": {
+   "input_tokens": 368,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 368
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2124
+  },
+  "usd": 0.0545
+ },
+ {
+  "name": "splash-devils-animal-master-boss-a",
+  "usage": {
+   "input_tokens": 393,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 393
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2149
+  },
+  "usd": 0.0546
+ },
+ {
+  "name": "splash-devils-animal-master-boss-b",
+  "usage": {
+   "input_tokens": 379,
+   "input_tokens_details": {
+    "image_tokens": 0,
+    "text_tokens": 379
+   },
+   "output_tokens": 1756,
+   "output_tokens_details": {
+    "image_tokens": 1756,
+    "text_tokens": 0
+   },
+   "total_tokens": 2135
+  },
+  "usd": 0.0546
+ }
+]
