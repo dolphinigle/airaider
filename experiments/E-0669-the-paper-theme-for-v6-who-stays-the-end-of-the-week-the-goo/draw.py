@@ -136,6 +136,49 @@ Behind the gold facts: an open chest heaped with coins, a pair of scales and a c
 
 The second attached picture shows the carved lines to use for the woodcuts, here faint and in one brown ink. All lettering is horizontal, dark brown, crisp. No new words or numbers."""
 REF['a2'] = 'raw/pics/dr-scr3-a.png ' + REF['left-c'].split()[1]
+# version A's sheets, empty, for the working screen (point 2523)
+P['sheets'] = """Six empty sheets of thick handmade paper for a game's interface, 16:9 landscape, in two rows of three with wide even gaps between them. Each sheet is a rectangle 4 to 3, straight, seen exactly from the front. Matte light paper with fine fibres, even and clean in the middle, nothing on it. The edges are soft and deckled, slightly wavy, with a few loose fibres, the corners a little rounded and worn, one corner here and there lightly curled; no two sheets have the same edge. Their tones, all light: ivory, straw, pale grey, pale rose, pale green, warm sand. Painted in the finish of the first attached picture's papers. No drawing on them, no words, no icons, no stains, no shadow.
+
+The background around the sheets is fully transparent."""
+REF['sheets'] = 'raw/pics/dr-scr3-a.png'
+# "you should redraw that end of scren from scratch so the drawing sits BEHIND the things insdead of below them and wasting space" (point 2527): a fresh drawing from the mockup, no earlier drawing among its references. a3: one brown ink; a4: three dull inks
+_i, _j = SCREEN.index('The art on the papers is printed'), SCREEN.index('Lettering in dark brown ink')
+BEHIND = """The facts FILL every paper: numbers, bars, icons, graphs, portraits and cards are large and spread evenly over the whole height of their paper, from just under its top edge to just above its bottom edge. No part of any paper is set aside for a picture.
+
+BEHIND the facts, on the bare paper itself, each paper has one old woodcut printed very large, filling the sheet from its top edge to its bottom edge and from side to side, and the numbers, bars and icons lie directly on top of it, crossing it everywhere, the way a banknote's engraving runs under its lettering. Bold carved lines as in the fourth attached picture, %s, pale like a watermark, so that every fact on top is dark, sharp and easy to read. Each paper has its own subject. Gold: a huge open iron-bound chest heaped with coins, a pair of scales above it. Prestige: a tall stone fort on its hill with long pennants, its towers reaching up behind the numbers. Morale: a merry tavern, grown men and women with mugs round a table, lamps and beams above them. Level-ups: high mountains with a great rising sun whose rays reach the top corners. Skills: a craftsman's wall of tools over a bench. Held back: a poor dormitory with broken straw beds under a leaking roof. Quest: a wild fir forest, tall trunks from bottom to top. Small deals: a trader's covered cart with two horses. Wood: tall trees and an axe in a stump. Boots: a cobbler's bench under a shelf of lasts. Buildings: a long landscape with a windmill, wheat and a mine's mouth.
+
+The only full-colour painting on the papers, besides the portraits, cards and small icons, is the quest's own: the fighters against the bear.
+
+"""
+for k, ink in dict(a3='in one soft brown ink', a4='in three pale flat inks, dull brick red, slate blue and ochre').items():
+    P[k] = (SCREEN[:_i] + BEHIND % ink + SCREEN[_j:]).replace('%s\n', EDGE['a'] + ' The third attached picture shows these sheets.\n', 1).replace('Every icon is a small painted object with a dark outline.', 'Every icon is a small object drawn and coloured by hand in ink and paint, as if on the paper itself.'); assert '%s' not in P[k]
+    REF[k] = 'raw/look/w-merc-many.png ' + R + 'six-words.jpg raw/pics/dr-sheets.png ' + REF['left-c'].split()[1]
+# a3 and a4 with the two papers mended whose picture still stood in room of its own
+for k in ('3', '4'):
+    P['b' + k] = """The attached picture is a finished game screen, 16:9. Draw the same screen again and change ONLY two pieces of paper and one small tag. Everything else stays exactly as it is, in the same place and size: all other papers with their pale woodcuts, portraits, the painting of the bear fight, the buildings paper, the button, the night fort, every word and number.
+
+1. The Morale paper, at the bottom of the left column, keeps its place and size. Its facts now fill it from top to bottom: at the top the smiling golden face, "38.3 / 45" and the green up arrow "0.2", large; under it the golden bar, thick, with "Lv 11" at its end; and under that the golden line graph, very tall, as wide as the paper and reaching down to just above the paper's bottom edge, a low line that climbs in one steep step and stays high, its area under the line washed in thin transparent gold. The tavern woodcut lies BEHIND all of this, over the whole paper, as pale as the woodcut on the gold paper: the drinkers show through the graph and the lamps and beams show behind the numbers. Nothing on this paper is only picture.
+
+2. The paper with the three large unit cards, at the top of the middle column, keeps its place and size. The three cards are taller and larger and reach from just under the paper's top edge down to the speech bubble, and the small portrait with the speech bubble "Look at me go!" stands directly under them, just above the paper's bottom edge. The mountains and the sun's rays lie BEHIND the cards and the bubble, over the whole paper, very pale, and show only in the gaps between the cards and at the sides. Under the cards there is no strip of landscape. The cards keep their design, faces, names, badges, icons and numbers: "Tova" "6", "6", "4"; "Wenna" "6", "6"; "Fenn" "6", "6".
+
+3. The tag by the wolfkin man's portrait in the middle column reads "Lv 8".
+
+All lettering is horizontal, dark brown, crisp. No new words or numbers."""
+    REF['b' + k] = f'raw/pics/dr-a{k}.png'
+# the merc selectors on paper (point 2530): the accepted pictures with only that panel changed
+SEL = """The first attached picture is a finished, approved game screen. Draw the same screen again and change ONLY one panel: %s. Everything else stays exactly as it is, in the same place, size and colour: %s.
+
+That panel now is ONE tall sheet of thick plain handmade paper, like the papers of the second attached picture: warm ivory, matte, with fine fibres, soft, slightly uneven deckled edges and a soft shadow under it. It fills the same space as the dark panel did; nothing dark is left behind its contents. %s
+
+Behind them, over the whole sheet from its top edge to its bottom edge, lies one old woodcut, %s: bold carved lines in one soft brown ink, very faint, like a watermark, showing only in the gaps, so that everything on top is easy to read. No room is kept for it.
+
+From the second picture take only the paper, the ink and the faint brown woodcut; nothing else of it appears. All lettering on the sheet is dark brown ink, crisp and horizontal. No new words, numbers, buttons or people. The mouse pointer is not shown."""
+C = '../../docs/img/concept-art/'
+P['sel-quest'] = SEL % ('the unit selector at the right, the dark framed panel with the icon filters and the twelve unit cards in three rows of four', 'the quest tabs along the top, the quest notice at the left, the snowy scene, the route, the three seats, the summary with Clear, Auto-Pick and Send', 'On it lie the same contents in the same places: on top the same row of icon filters and the sort button, now small painted ink icons in thin brown ink outlines, the chosen one on a light gold wash; under them the same twelve unit cards, each with the same face, name, level badge, seat badge, number, bar and band colour, the same ones dimmed, the same one in a gold frame. The cards are cream parchment with their painted bands and stand out from the sheet by a soft shadow. The slim scroll bar is brown ink.', 'a company of mercenaries marching out of a fort gate with spears, packs and a banner')
+REL = ('the list of people at the right, with the small count, sort and filter buttons above it', 'the top bar, the relic cards at the left, the big relic card in the middle with its buttons, the dark vault behind', 'On it stand the same rows in the same places and heights, each with the same portrait, level badge, name, chips, icons, numbers, worn relic and button "Give", "Swap" or "Off"; the rows are parted by thin brown ink lines and have no dark or blue ground of their own%s. The chips are light with a thin ink outline, green numbers a deep green, red ones a deep red. The buttons are small, of light gold with a brown ink outline and brown lettering. The count and the small buttons above the list stand on the same sheet, in brown ink. The slim scroll bar is brown ink. The last row is cut by the lower edge of the screen as before.', 'an old treasure room: shelves with crowns, urns, swords and a tapestry')
+P['sel-relic1'] = SEL % (REL[0], REL[1], REL[2] % '', REL[3])
+P['sel-relic2'] = SEL % (REL[0], REL[1], REL[2] % '; the chosen person\'s row, Silvan\'s, lies on a soft gold wash with a gold ink outline', REL[3])
+for k, f in dict(quest='screens/quest-2-assignment', relic1='relics/relic-page-1-relic-picked', relic2='relics/relic-page-2-person-picked').items(): REF['sel-' + k] = f'raw/look/before-{k}.jpg raw/pics/dr-b3.png'
 if __name__ == '__main__':
     for k, t in P.items(): open(f'prompts/dr-{k}.txt', 'w').write(t)
     open('jobs.txt', 'w').writelines(f'dr-{k} {REF.get(k, "")}'.strip() + '\n' for k in P)

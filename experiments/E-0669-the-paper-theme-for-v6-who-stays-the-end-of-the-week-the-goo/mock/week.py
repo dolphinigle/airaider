@@ -2,7 +2,7 @@
 import base64, glob, io, json, os, re, subprocess, numpy as np
 from PIL import Image
 from scipy import ndimage as nd
-H = os.path.dirname(os.path.abspath(__file__)); X = os.path.dirname(os.path.dirname(H)); W = glob.glob(X + '/E-0636*/mock')[0]; O = H + '/play/'; S = '/mnt/work/airaider/airaider-splash-v6/'; FX = '/mnt/work/airaider-splash/pages/fx/'; F = H + '/../raw/faces/'; V = X + '/../v5/public/img/'; Q = X + '/../docs/img/concept-art/quest/'; E7 = glob.glob(X + '/E-0667*')[0]; PA = glob.glob(X + '/E-0662*/raw/play-art')[0] + '/'; os.makedirs(F, exist_ok=True); ART = {}
+H = os.path.dirname(os.path.abspath(__file__)); X = os.path.dirname(os.path.dirname(H)); W = glob.glob(X + '/E-0636*/mock')[0]; O = H + '/play/'; S = '/mnt/work/airaider/airaider-splash-v6/'; FX = '/mnt/work/airaider-splash/pages/fx/'; F = H + '/../raw/faces/'; V = X + '/../v5/public/img/'; Q = X + '/../docs/img/concept-art/quest/'; PA = glob.glob(X + '/E-0662*/raw/play-art')[0] + '/'; os.makedirs(F, exist_ok=True); ART = {}
 def put(k, im, q=86): b = io.BytesIO(); im.save(b, 'WEBP', quality=q, alpha_quality=85, method=4); ART[k] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
 sq = lambda p, w, m='RGB': Image.open(p).convert(m).resize((w, w), Image.LANCZOS)
 A = open(glob.glob(X + '/E-0663*/mock/art.py')[0]).read(); ns = {}; exec("import numpy as np\nfrom PIL import Image, ImageFilter\nS = %r\nO = %r\n" % (S, F) + A[A.index('def edge('):A.index('for p in P:\n')], ns)
@@ -21,10 +21,21 @@ for b in 'farm kitchen brewery hunterslodge tailor mine smithy alchemylab workya
 for s in 'magic melee nature cooking alchemy survival tailoring mining smithing crafting artistry intimidation athletics leadership lore doctor roguery negotiation animal-handling spirit'.split(): put('s-' + s, sq(f'{V}skills/{s}.png', 100, 'RGBA'))
 for k, f in {'crypt': 'crypt/crypt-4-fight-melee', 'woods': 'robbers-woods/robbers-woods-4-fight-melee', 'snow': 'snow-wastes/snow-wastes-6-fight-melee'}.items(): im = Image.open(f'{Q}{f}.jpg').convert('RGB'); w, h = im.size; put('q-' + k, im.crop((round(w * .1), round(h * .12), round(w * .9), round(h * .94))).resize((840, round(840 * h * .82 / (w * .8))), Image.LANCZOS), 88)
 for k, f in dict(box='box-2', men='it-men').items(): put(k, Image.open(f'{PA}{f}.webp').convert('RGBA'))
-z = open(E7 + '/mock/play/art.js').read(); J = json.loads(z[z.index('{'):z.rindex('}') + 1]); ART.update({f'd-tavern-{c}': J[f'd-tavern-{c}'] for c in (1, 2, 3)})
-for n in ('week', 'goods'): # the drawings as three colour masks, as E-0667 mock/assets.py
-    a = np.asarray(Image.open(f'{H}/../raw/pics/dr-{n}.png').convert('L')).astype(float); s = np.clip((232 - a) / 190, 0, 1); L, m = nd.label(s > .25, np.ones((3, 3))); size = nd.sum(s > .25, L, range(1, m + 1)); R = np.random.RandomState(7); own = np.r_[0, R.randint(0, 3, m)]; N = np.stack([nd.gaussian_filter(R.randn(*[-(-v // 8) for v in s.shape]), 7) for _ in range(3)]); N = np.kron((N / N.std((1, 2), keepdims=True)).argmax(0), np.ones((8, 8), int))[:s.shape[0], :s.shape[1]]; q = nd.distance_transform_edt(L == 0, return_distances=False, return_indices=True); L = L[q[0], q[1]]; w = np.where(np.r_[0, size][L] > 2500, N, own[L])
-    for c in range(3): sz = (1920, 1080) if n == 'week' else (1080, 1080); i = Image.new('RGBA', sz, 'black'); i.putalpha(Image.fromarray((s * (w == c) * 255).astype('u1')).resize(sz, Image.LANCZOS)); put(f'd-{n}-{c + 1}', i, 60)
+# the accepted card, empty, in its nine colours (draw.py card-whole, card-half): k1 .. k5, and its top as a square frame for small faces: q1 .. q5
+D = H + '/../raw/pics/dr-'
+for n, stars in (('whole', (1, 2, 3, 4, 5)), ('half', (1.5, 2.5, 3.5, 4.5))):
+    im = Image.open(f'{D}card-{n}.png').convert('RGB'); a = np.asarray(im).astype(int); L, _ = nd.label(nd.binary_opening(a.min(2) < 238, iterations=3)); o = sorted((x for x in nd.find_objects(L) if x[1].stop - x[1].start > 150), key=lambda x: x[1].start); assert len(o) == len(stars)
+    for st, x in zip(stars, o):
+        c = im.crop((x[1].start, x[0].start, x[1].stop, x[0].stop)); m = nd.binary_fill_holes(np.asarray(c).min(2) < 238); al = Image.fromarray((nd.gaussian_filter(nd.binary_erosion(m, iterations=2, border_value=0).astype(float), 1) * 255).astype('u1')); c.putalpha(al); c = c.resize((400, 648), Image.LANCZOS); k = f'{st:g}'.replace('.', '_'); put('k' + k, c, 90)
+        f = Image.new('RGBA', (400, 400)); f.paste(c.crop((0, 0, 400, 358)), (0, 0)); f.paste(c.crop((0, 606, 400, 648)), (0, 358)); put('q' + k, f.resize((200, 200), Image.LANCZOS), 90)
+im = Image.open(D + 'sheets.png'); a = np.asarray(im)[..., 3] > 100; L, _ = nd.label(a) # version A's handmade sheets
+for n, x in enumerate(x for x in nd.find_objects(L) if x[0].stop - x[0].start > 200): put(f'sh{n}', im.crop((x[1].start - 3, x[0].start - 3, x[1].stop + 3, x[0].stop + 3)), 88)
+# the woodcuts as three colour masks, as E-0667 mock/assets.py; the long low ones cut to their strip
+for n in 'gold prestige mood mood2 ups skill held quest deals control captives short strip'.split():
+    a = np.asarray(Image.open(f'{D}w-{n}.png').convert('L')).astype(float); s = np.clip((232 - a) / 190, 0, 1)
+    if n in 'skill held deals control captives strip'.split(): r = np.where((s > .4).mean(1) > .004)[0]; s = s[max(0, r[0] - 12):r[-1] + 12]
+    L, m = nd.label(s > .25, np.ones((3, 3))); size = nd.sum(s > .25, L, range(1, m + 1)); R = np.random.RandomState(7); own = np.r_[0, R.randint(0, 3, m)]; N = np.stack([nd.gaussian_filter(R.randn(*[-(-v // 8) for v in s.shape]), 7) for _ in range(3)]); N = np.kron((N / N.std((1, 2), keepdims=True)).argmax(0), np.ones((8, 8), int))[:s.shape[0], :s.shape[1]]; q = nd.distance_transform_edt(L == 0, return_distances=False, return_indices=True); L = L[q[0], q[1]]; w = np.where(np.r_[0, size][L] > 2500, N, own[L]); z = (1400, round(1400 * s.shape[0] / s.shape[1])); ART['z-' + n] = round(z[0] / z[1], 3)
+    for c in range(3): i = Image.new('RGBA', z, 'black'); i.putalpha(Image.fromarray((s * (w == c) * 255).astype('u1')).resize(z, Image.LANCZOS)); put(f'd-{n}-{c + 1}', i, 60)
 put('fort', Image.open(X + '/../docs/img/concept-art/hold/tiers/fort-T3.jpg').convert('RGB').resize((1920, 1080), Image.LANCZOS), 80)
 open(O + 'week-art.js', 'w').write('window.ART = ' + json.dumps(ART, indent=0) + ';\n'); a = open(W + '/app.js').read(); t = a[a.index('function talk(r) {'):]; t = t[:t.index('\n}\n') + 3]
 open(O + 'week-talk.js', 'w').write("// who says what about the week: E-0636 app.js\nlet G, seed = 7, talkOf = null; const said = {}, U = id => G.unit(id);\n" + t)

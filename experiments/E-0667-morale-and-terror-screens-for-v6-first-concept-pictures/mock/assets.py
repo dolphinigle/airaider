@@ -14,7 +14,7 @@ for n, s in dict(torture='torturechamber', pillory='pilloryhall', watch='watchto
 P = json.loads(open(M + 'people.js').read()[15:-2]) + json.loads(open(M + 'others.js').read()[15:-3])
 for p in P: put('f-' + p['pid'], Image.open(f"{M}art/{p['pid']}-f.webp").convert('RGB').resize((128, 128), Image.LANCZOS))
 for n in ('tavern', 'yard'):
-    a = np.asarray(Image.open(f'raw/pics/dr-{n}.png').convert('L')).astype(float); s = np.clip((232 - a) / 190, 0, 1); L, m = nd.label(s > .25, np.ones((3, 3))); size = nd.sum(s > .25, L, range(1, m + 1)); R = np.random.RandomState(7); own = np.r_[0, R.randint(0, 3, m)]
+    a = np.asarray(Image.open(dict(tavern='../E-0669-the-paper-theme-for-v6-who-stays-the-end-of-the-week-the-goo/raw/pics/dr-w-mood.png', yard='raw/pics/w-yard.png')[n]).convert('L')).astype(float); s = np.clip((232 - a) / 190, 0, 1); L, m = nd.label(s > .25, np.ones((3, 3))); size = nd.sum(s > .25, L, range(1, m + 1)); R = np.random.RandomState(7); own = np.r_[0, R.randint(0, 3, m)]
     P0 = np.stack([nd.gaussian_filter(R.randn(*[-(-v // 8) for v in s.shape]), 7) for _ in range(3)]); P1 = np.kron((P0 / P0.std((1, 2), keepdims=True)).argmax(0), np.ones((8, 8), int))[:s.shape[0], :s.shape[1]]; near = nd.distance_transform_edt(L == 0, return_distances=False, return_indices=True); L = L[near[0], near[1]]; w = np.where(np.r_[0, size][L] > 2500, P1, own[L])
     for c in range(3): i = Image.new('RGBA', (1920, 1080), 'black'); i.putalpha(Image.fromarray((s * (w == c) * 255).astype('u1')).resize((1920, 1080), Image.LANCZOS)); put(f'd-{n}-{c + 1}', i, 60)
     print(n, 'ink', round(float(s.mean()), 3), 'shares', [round(float((s * (w == c)).sum() / s.sum()), 2) for c in range(3)])

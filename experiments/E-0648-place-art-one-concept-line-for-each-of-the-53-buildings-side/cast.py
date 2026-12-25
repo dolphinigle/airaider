@@ -20,10 +20,11 @@ def cast():
         if l[0] == '#' or not l.strip(): continue
         b, p = [x.strip() for x in l.split('|')]; q = p.endswith('?'); C[b] = ([unit(t.strip()) for t in p.rstrip('? ').split(',') if t.strip()], q)
     return C
-def five(b, C=None):   # filled up to five with calm visitors of a kind not there yet
+HOUSED = {'Prison': 4}   # it houses four and nobody else stands in it (D-1103 point 2224); the Dormitory houses four beside its Maid, five in all
+def five(b, C=None):   # filled up to five (the Prison: four) with calm visitors of a kind not there yet
     u = list((C or cast())[b][0]); seen = {k.split('--')[0] for k, _ in u}
     for t in CALM_T if b in THRALLS else CALM:
-        if len(u) < 5 and t.split()[0] not in seen: u.append(unit(t)); seen.add(t.split()[0])
+        if len(u) < HOUSED.get(b, 5) and t.split()[0] not in seen: u.append(unit(t)); seen.add(t.split()[0])
     return u
 def sprite(k, f):   # the figure and its pixels a centimetre
     im = Image.open(f'{X}cut/{k}.png').convert('RGBA').crop(json.load(open(f'{X}cut/{k}.json'))['frames'][f]['cell']); return im.crop(im.getbbox()), PT[k]['px_per_cm']
