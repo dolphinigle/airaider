@@ -1,0 +1,8 @@
+"""Round 23 (the designer: "the unit card on the left you encase with the usual card rarity border maybe?"): the accepted rarity card's border (docs/img/concept-art/rarity, pts 2094, 2099) as an empty frame, its band in pure red to be dyed by the page; plain, and with gold leaf (Legendary). Writes prompts/cf-*.txt and jobs16.txt"""
+import os
+os.chdir(os.path.dirname(os.path.abspath(__file__)))
+A = 'The empty border of an upright card, seen exactly from the front, filling the whole picture edge to edge. It is made like the cards in the attached picture, but the card is empty: no face, no name, no stars, no wash. From the outside in: a narrow margin of clean, even cream parchment with softly rounded card corners; then a matte painted border band, about a thirtieth of the card wide, in one flat pure red (255,0,0), painted by hand with slightly uneven edges; then a fine dark inked line just inside the band. '
+E = '\n\nThe border is slim, straight and equally wide on all four sides. Everything inside the inked line is one flat pure green (0,255,0) field. Nothing else is in the picture, no words. Outside the card\'s rounded corners the background is also pure green.'
+P = {'plain-1': '', 'plain-2': 'The parchment margin is very narrow. ', 'gold-1': 'Between the band and the inked line runs a thin line of real gold leaf, with a small gold leaf flourish in each of the four corners. ', 'gold-2': 'A thin line of gold leaf runs along the inner edge of the band, and each inner corner has one small elegant flourish of gold leaf. '}
+for k, p in P.items(): open(f'prompts/cf-{k}.txt', 'w').write(A + p + E)
+open('jobs16.txt', 'w').writelines(f'cf-{k} ../../docs/img/concept-art/rarity/rarity-card-six-words.jpg\n' for k in P)

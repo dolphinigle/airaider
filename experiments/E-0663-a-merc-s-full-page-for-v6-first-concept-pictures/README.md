@@ -160,6 +160,14 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **The wolfkin's other five** drawn ($0.54), not on the page yet; a captive's bars and rope now run along the sheet's edges.
 - **Open: the separator between picture and paper is ugly** (gold studs, chain, rope post); nine drawn pieces are in `raw/pics/bd-*`.
 
+**Round 22 (points 2473, 2475, 2476): strength 2, and the picture as the unit's card,** version `1798206598-998e`.
+- **The separator is gone:** the picture stands in the usual rarity card (cream margin, painted band, ink line; gold leaf from five stars; a half star striped). The frame was painted once plain and once with gold (`compose16.py`, four pictures, $0.33) with its band in pure red, which `mock/deco.py` takes out as a mask; the page dyes it (`BAND`, the colours of the other v6 screens). The gold flourishes stay at the top only, words stand in the lower corners.
+- **Two seats** (`FRM`, a switch on every tab): A the whole height with the faces beside it, B above the row of faces, the picture about a tenth smaller.
+- **Checked:** all 56 people fit in both; no name, tag or height line touches the frame, the bubble or the small figure (`mock/over.cjs`; it first found 16 names under the bubble in B and gold under the text of two); contrast behind the words at worst 8.5 for ink, 5.3 for small grey words.
+- **On the page too:** a tab with the five rarities, one with the wolfkin (their new drawings; no wolfkin thrall in the sample).
+- **Not used:** six separators in woodcut ink (`compose15.py`, $0.26), drawn before the card was suggested.
+- **Art on paper** is written down in [docs/design/art-on-paper.md](../../docs/design/art-on-paper.md).
+
 ## Next
 
-The designer's pick of a strength; then the separator again; what stands for elves, orcs and humans; the rest of the drawings as concept or as notes for the v6 implementor; the three pages saved as concept pictures (FT-124); then relations and memories, the look side (redraws).
+The designer's pick of the card's seat; what stands for elves, orcs and humans; the rest of the drawings as concept or as notes for the v6 implementor; the three pages saved as concept pictures (FT-124); then relations and memories, the look side (redraws).

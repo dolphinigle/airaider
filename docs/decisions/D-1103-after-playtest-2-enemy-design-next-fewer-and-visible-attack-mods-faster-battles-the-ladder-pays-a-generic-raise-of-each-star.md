@@ -4900,3 +4900,9 @@ Next: the remaining concept art (concept-art.md section 7).
 2474. **The prompt is fine, but the tavern is full of guests; one picture is drawn and judged before the next (2026-12-25, the designer, on E-0648).** Verbatim: ""few seated guests" why few. otherwise looks fine, go ahead and make 3-4 of these then trial them. just 1 tier pls" / "you have a habit of wasting money by making a lot of images only for even the first one is already abad". So a trial starts with one picture; the others wait until it is good.
 
 2477. **The new rooms' detail is much better; the people's places must hold (2026-12-25, the designer, on the first tavern of point 2474).** Verbatim: "the details etc are much, MUCh better. but yes the units are not respected properly." *Claude's fix:* the prompt builds the room round the five, each on clear floor, then leaves them out; guests are half their size and behind them all.
+
+2473. **The paper's drawing at strength 2 (2026-12-25, the designer, on E-0663's five strengths).** Verbatim: "yes (3) is the best. next separator", then "actually (2) is fine too", then "lets do (2)". So 2 is the standard: lines 27%, tint 4%. *Claude's reading:* 3 stays as good for a place where 2 is too much.
+
+2475. **A unit's page: the picture is the unit's own card, in the usual rarity border, instead of a separator (2026-12-25, the designer; E-0663).** Verbatim: "heres what ai suggest: the unit card on the left you encase with the usual card rarity border maybe?" So the border of points 2094 and 2099 goes round the whole picture; the separators by kind (point 2466) are gone. *Claude's:* two seats to choose from, the whole height with the faces beside it, or above the row of faces.
+
+2476. **Art on paper gets its own document (2026-12-25, the designer).** Verbatim: "i really like this "art on paper" thing on the right though. can you write it down as its own document in case we need it for other parts". Written: `docs/design/art-on-paper.md`.

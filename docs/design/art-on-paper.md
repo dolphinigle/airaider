@@ -1,0 +1,52 @@
+# Art on paper: a drawing printed behind the facts
+
+A light sheet of paper with a large woodcut-like line drawing in its background, in the subject's own three colours, faint enough to read over. Made for the right side of a unit's page; the designer: "i really like this "art on paper" thing on the right though. can you write it down as its own document in case we need it for other parts" (D-1103 point 2476). Any screen that shows facts on paper can use it.
+
+![The wolfkin man's paper, behind a merc's facts](../img/concept-art/paper/art-on-paper-wolf.jpg)
+
+**Accepted:** the drawing on paper (points 2466, 2469), the colours mixed over it at random (point 2472), the strength (point 2473: number 2 of five). **Open:** what stands for elves, orcs and humans (animals like the others, or something of their own).
+
+## What makes it work
+
+1. **One drawing, one ink.** The picture is asked for in pure black on white. The page adds all colour, so one drawing serves every unit, and one short prompt is enough.
+2. **The three colours are dealt out at random over the strokes,** so the creature itself changes colour along its lines. A colour each for creature, plants and details was tried first; mixed is "far better".
+3. **Faint and dull beats rich.** The text comes first. The first version was "a bit too colorful which makes reading the text a little hard", and so were the next two.
+4. **The paper keeps one even colour.** The drawing's lines fade behind the words; the paper never gets a lighter patch there (point 2439).
+5. **The subject says who it is about.** On a unit's page race and gender choose the creature and its plants, merc, thrall or captive its state.
+6. **It must make sense at a glance.** A thrall's cat on a collar and chain was senseless: now no creature wears or is tied to anything. A thrall's lies at rest while a chain winds through the plants like a vine; a captive's looks straight out, bars and a rope along the sheet's edges.
+
+## Asking for the drawing
+
+GPT Image 2.6 Sunburst, High, 2048 x 2048, about $0.11 a picture, no reference picture. The table of creatures and the text: `compose14.py` in [E-0663](../../experiments/E-0663-a-merc-s-full-page-for-v6-first-concept-pictures/README.md). The prompt, with its two changing parts in capitals:
+
+> A decoration for the background of a sheet of paper, 1:1 square, seen flat: a line drawing like a fine old woodcut, of CREATURE, with PLANTS. STATE
+>
+> The creature is very large, in the right half of the sheet; its head is in the middle of its height, its face clear and easy to know. The lowest tenth of the sheet holds only plants. The plants grow from there along the right edge, the bottom edge and up into the upper left corner, in long elegant curves; the drawing reaches all four edges. Clear confident lines, open and airy: much of the sheet stays empty white between them, no large filled areas.
+>
+> The drawing is printed with one ink, pure black, on pure white: no grey, no shading, no colour.
+>
+> No words, no letters, no frame. Background: pure white, opaque.
+
+Put the creature where the screen has the most empty paper; the text above is for the unit's page, whose lower right is the emptiest and whose lowest tenth is under the row of faces.
+
+![A drawing as it is asked for](../img/concept-art/paper/art-on-paper-drawing-as-asked-for.png)
+
+## Colouring it (`mock/deco.py`)
+
+- The ink becomes a mask. Every separate stroke gets one of three colours at random; long joined lines change colour along their way, in soft-edged regions about a tenth of the sheet wide. Each colour ends up with 27 to 41% of the ink. The result is three masks a drawing, one a colour, 0.3 MB together at 1100 px.
+- The subject's three colours (its palette in the unit table) are toned for print (`paint` and `STR` in `mock/play/merc.html`): the most colourful leads, too pale or too dark ones are brought to a middle lightness, and none is more colourful than 0.28 (largest minus smallest channel, 0 to 1).
+
+## Printing it (strength 2)
+
+| What | Value |
+|---|---|
+| Lines | 27% strong, multiplied into the paper |
+| Lines behind words, numbers and icons | about 12% of that, with soft edges, 4 to 8 px round each |
+| Tint of the whole paper | 4% of the leading colour, even, no gradient |
+| Contrast behind the words, at worst | 8.5 to 1 for ink, 5.3 to 1 for the small grey words |
+
+Strength 3 (lines 20%, tint 3%) is accepted too, for a place where 2 is still too much. Measure the contrast only right behind the words (`mock/contrast.cjs`), never over the whole sheet.
+
+## Where else it could go (*Claude's* ideas, none decided)
+
+A quest notice (the giver's own beast or the place), a building's page (its trade's tools), the paper's quiet weeks, a relic's page, the loading screen, letters and events on paper. The three colours then come from the faction, the building or the relic.

@@ -16,5 +16,14 @@ for k, v in SET.items():
     i = Image.open(f'raw/pics/bd-{k}-{v}.png').convert('RGBA'); a = np.asarray(i).astype(float); on = a[..., 3] > 128; l, r = int(np.percentile(np.nonzero(on)[1], .5)), int(np.percentile(np.nonzero(on)[1], 99.5)); a = a[:, l:r + 1]; W = 30
     P = a[..., :3] * a[..., 3:] / 255; best = min(((np.abs(P[y:y + W] - P[y + L:y + L + W]).mean(), y, L) for y in range(20, 500, 6) for L in range(900, 2048 - W - y - 10, 4)), key=lambda t: t[0])
     d, y, L = best; w = 80; h = round(L * w / (r - l + 1)); Image.fromarray(a[y:y + L].astype('u1'), 'RGBA').resize((w, h), Image.LANCZOS).save(f'{O}bd-{k}.webp', quality=88); print('border', k, v, 'drawn width', r - l + 1, 'repeats after', L, 'seam difference', round(d, 1), 'piece', (w, h))
+# the unit's card (compose16.py): the painted frame, its red band taken out as a mask to be dyed in the rarity's colour, the green inside and outside cut away; the paint's own unevenness stays as a light shade over the dye
+for k, v in dict(plain='plain-1', gold='gold-2').items():
+    if not os.path.exists(f'raw/pics/cf-{v}.png'): continue
+    a = np.asarray(Image.open(f'raw/pics/cf-{v}.png').convert('RGB')).astype(float); r, gr, b = a[..., 0], a[..., 1], a[..., 2]
+    G = np.clip((gr - np.maximum(r, b) - 15) / 130, 0, 1); B = np.clip((r - np.maximum(gr, b) - 70) / 90, 0, 1); c = a.copy(); c[..., 1] = np.minimum(gr, np.maximum(r, b)); dark = np.clip(1 - r / np.percentile(r[B > .9], 80), 0, 1) * .8
+    al = (1 - G) * ((1 - B) + B * dark); al[1700:-111, 95:-95] = 0; # words stand in the lower corners, so the gold flourishes stay at the top only
+    c *= (1 - B)[..., None]
+    for n, col, m in (('base', c, al), ('band', np.zeros_like(c), B)): i = Image.fromarray(np.dstack([col, m * 255]).clip(0, 255).astype('u1'), 'RGBA').resize((824, 1076), Image.LANCZOS); i.save(f'{M}cf-{k}-{n}.webp', quality=90, alpha_quality=95)
+    print('card', k, 'band share', round(float(B.mean()), 3), 'cut away', round(float((G > .9).mean()), 3))
 
-open('mock/play/deco.js', 'w').write('Object.assign(window.ART ??= {}, ' + json.dumps({os.path.basename(f): 'data:image/webp;base64,' + base64.b64encode(open(f, 'rb').read()).decode() for f in sorted(glob.glob(M + 'dc-*.webp'))}, indent=0) + ');\n'); print('deco.js', os.path.getsize('mock/play/deco.js') // 1024, 'KB')
+open('mock/play/deco.js', 'w').write('Object.assign(window.ART ??= {}, ' + json.dumps({os.path.basename(f): 'data:image/webp;base64,' + base64.b64encode(open(f, 'rb').read()).decode() for f in sorted(glob.glob(M + '[cd][cf]-*.webp'))}, indent=0) + ');\n'); print('deco.js', os.path.getsize('mock/play/deco.js') // 1024, 'KB')
