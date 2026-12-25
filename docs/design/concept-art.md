@@ -322,28 +322,79 @@ Prompts and cutters, all in E-0650: standing `compose17.py`, `compose19.py`, `co
 
 #### To build it in v6 (FT-117)
 
-The art is ready; no reveal code exists yet (2026-12-25). In this order:
+The covers and their pieces are ready; no reveal code exists yet (2026-12-25). Where this list and an older page differ, this list counts: E-0650's "Handover: the opening mock" describes the unmixed ten from before point 2310.
 
-1. **The art.** `v6/covers` (the assets repo, linked by `node tools/rec.mjs links`): its README explains every file name, and `set.json` holds the sizes. The people are the v6 sprites and splashes in `v6/merc-looks` and `v6/thrall-looks`. The foyers are `docs/img/concept-art/opening/foyer-T1.jpg` to `T6`, 1672 x 941; they are not in the assets repo yet.
-2. **Which cover.** The rules above: a lean of the ticket (a skill or a race; several leans: one at random; none: `plain`), then standing or sitting for a recruit, caged or tied for a captive, at random. 1 star uses the 2-star picture. A relic: wrapped or veiled, at random.
-3. **The floor and the order.** The mixed ten: E-0650's README, "Handover: the opening mock" (the ten places, sizes and steps; its code is in `mock/`). Its step 5 and its Hire and Dismiss buttons are out of date: nothing is decided on this screen (pts 2312, 2319).
-4. **The motion of each piece,** *Claude's* numbers, approved in the demo of ten covers (pt 2334): E-0656's `demo.tpl.html` (the `d...` keyframes) and `demo.py`. H = the person's height on screen; everything stands on the feet line, centred.
+**1. The files**
+- **Covers and pieces:** `v6/covers` (assets repo, linked by `node tools/rec.mjs links`). Its README explains every file name; `set.json` holds the sizes.
+- **People:** the finished v6 splashes are in `/mnt/work/airaider/airaider-splash-v6/pics/<race-gender>/`, the v6 sprite sheets in `/mnt/work/airaider/airaider-splash/pages/pose10/out/` (uncut; 1,189 of the 5,482 people so far) ([unit-art.md](unit-art.md) section 8, E-0646). Neither is in the assets repo yet. `v6/merc-looks` and `v6/thrall-looks` are the older tables, not these.
+- **Foyers:** `docs/img/concept-art/opening/foyer-T1.jpg` to `T6`, as painted. E-0650's `scenes.py` makes the backgrounds: T4 enlarged 1.22 from the bottom edge, T4 and T5 dimmed to 0.92 and 0.85.
+
+**2. Which cover**
+- A recruit: a lean of the ticket (a skill or a race; of several, one at random; none: `plain`), then standing or sitting at random. A captive the same, caged or tied. A relic: wrapped or veiled at random.
+- 1 star has its own file, 2 star's picture with a grey hem, for every piece that has a hem; for the rest it uses the 2-star file.
+- *Claude's:* a half star wears the cover of the whole star below it (4½: 4); its outline and glow follow the "+" rule in [ui-language.md](ui-language.md) section 2.
+
+**3. The floor: the mixed ten** (accepted, pt 2312; `mplace` in E-0650's `mock/mix.js`), on a 1600 x 900 screen
+
+| | Back row (5) | Front row (5) |
+|---|---|---|
+| Feet at y | 590 | 800 |
+| x of the five | 800 - 40, 292 apart | 800 + 40, 292 apart |
+| H, a person's height | 385 | 465 |
+| H for a caged captive, its cage, cloth and pieces | 290 | 345 |
+| Height of a covered relic | 315 | 285 |
+| Plates | top edge at y 84 | top edge at y 806 |
+
+H is the figure from head to feet, never the sprite's canvas, which has empty margins. *Claude's:* H is a 175 cm person; every cover is that size, and the uncovered sprite takes its own `heightCm`.
+
+**4. The order** (`mopen`, `mall`, `mbig` there)
+1. "Uncover all": everyone below 4 stars shakes together, 0.42 s + 0.2 s x the highest star among them, and bursts, 0.045 s after one another. A click on one cover opens that one alone.
+2. Then the 4 stars and up one at a time, lowest first: shake, burst, 1.35 s later the big card. It closes on a click, or by itself after 3.2 s.
+3. At the end "Go to Dormitory" and "Go to Prison". Nothing is decided here (pts 2312, 2319).
+
+**5. The motion of each piece,** *Claude's* numbers, liked in the demo of ten (pt 2334): the `d...` keyframes in E-0656's `demo.tpl.html`. Everything stands on the feet line, centred.
 
 | Piece | Height | Motion |
 |---|---|---|
-| Cover | its px height / `person` in `set.json` x H | shakes 0.42 s + 0.16 s a star, rays rising |
+| Cover | its px height / `person` in `set.json` x H | shakes, rays rising |
 | Flying cloak, cage cloth | 0.85 H | from the cover's place up and to the left, turning 24 degrees, growing to 1.25, gone in 0.95 s |
 | Thing from the back | 0.45 H | tumbles up and to the right, lands, fades; 1.25 s |
-| Cage pieces, bond pieces, a relic's ties | 1.35 H | a ring that grows from 0.75 to 1.8 and fades; 1.2 s |
-| Seat | `seat` in `set.json` x H | stays behind the person, fades after 1 s, gone at 1.6 s |
-| Person, was standing | H | pops up in 0.5 s |
-| Person, was sitting, caged or tied | H | a jump with squash and stretch, 0.8 s |
+| Cage pieces, bond pieces | 1.35 H | a ring that grows from 0.75 to 1.8 and fades; 1.2 s |
+| Seat | `seat` in `set.json` x H | stays behind the person, starts to fade at 1 s, gone at 1.6 s |
+| Person who stood | own height | pops up in 0.5 s |
+| Person who sat, was caged or tied | own height | a jump with squash and stretch, 0.8 s |
 
-   A caged captive is drawn at 0.9 H, so the cage fits its place. Celebrate pose (captives: angry) for 1.75 s, then the calm pose.
-5. **A relic.** Covered: `relics-<star>-wrapped` or `-veiled`. The cloth flies as a cloak does; wrapped: the ties burst; veiled: the pillar stays and the relic stands on it. Never tried in motion with the final pieces: E-0650's `mock/relic.js` cut the cloth and the pillar out of the cover.
-6. **Outline and glow** are drawn by the game (above), never in the pictures.
+- **Melee sitting** has no seat file: its `thing-sitting`, the planted greatsword, does not tumble but stays behind the person and fades as a seat does, at the size it has on the cover (*Claude's:* about 0.75 H; set it by eye beside the cover).
+- The person holds the celebrate pose (captives: angry) for 1.9 s, then the calm pose.
 
-**Open, for the designer when it is built:** the sound of it (none is made; FT-085 asks that a find's sound never gives its star away early); the 27 kinds beyond the demo's four have not been seen moving.
+**6. A relic** (R = its covered height in the table above). The two versions' sizes are *Claude's* and untried with the final pieces:
+- **Wrapped:** the cloth flies as a cloak does, 0.85 R; the ties burst, 1.35 R; the relic, 0.7 R, pops up on the floor.
+- **Veiled:** the cloth flies, 0.6 R; the pillar, 0.42 R, stays; the relic, 0.56 R, pops up on top of it.
+
+**7. Outline and glow** are drawn by the game (above), never in the pictures.
+
+**Still to be made before it is whole:**
+- **The relics' own pictures:** v6 has none yet (the mock shows v5's icons).
+- **The captives' ankle cuff:** `opening/samples/cuff.webp`, and its place in every pose of every captive's sheet. E-0650 has it for ten example people only; how: its `cuffs.py` and "Uncovered" above.
+- **The sound:** none is made. FT-085 asks that it never gives the star away early.
+- **A look in motion:** only four of the 31 kinds have been seen moving (E-0656's demo).
+
+**Open, for the designer:** a ticket's star can differ from the person's own; the pictures show one star throughout. *Claude's reading:* the cover wears the ticket's star, the plate and the card the person's.
+
+### The relic page: notes for the v6 implementor
+
+Layout accepted (pts 2338, 2346); its pictures wait for the designer's word (E-0657). The playable mock https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF is the reference for behaviour, its code in E-0657 `mock/app.js`. The rules of relics themselves: [relics.md](relics.md).
+
+- **Three columns:** the relics, the picked relic's card, the people. The page itself never scrolls, only the two lists.
+- **No Hunt and no Best fit** (pt 2346): v5's page has both, v6 leaves them out. The reroll and exalt orbs stay on the card, with Take off and Sell.
+- **A person's row shows only what the picked relic is about** (pt 2346): portrait, level, name, then at most a few stats, each with its present number and the change the swap makes ("Survival 9 +0.9"); at the right the net gain, the relic they wear, Give or Swap (Off for its wearer). Never all their skills and attributes.
+  - *Claude's rule for "about":* the relic's skills and attributes, then the skill each of its buildings works with (`jobsOf` in the engine: Hunter's Lodge is Survival); each once. A relic with none of these (Farm only, any worker) shows its own power instead.
+  - *Claude's:* sorted by another skill or attribute, that one is shown too, outlined. A skill the person lacks: a faded icon and a dash. Their main skill and its attribute keep the gold frame. A change can be a loss (red), when the relic they wear gives more of it.
+  - The relic's other bonuses (Morale, Damage, HP, a building's percent) stand on its card only.
+- **Over the people:** the game's unit selector, icon filters and one sort button (pts 2007, 2014, 2338). It sorts by gain first; also by level, any attribute, any skill.
+- **Relic cards** are the approved merc cards' style: cream parchment, the rarity's painted band and wash, striped for a "+" (pts 2094, 2099, 2338); rarity is never a word (pt 994).
+- **Picking a person** sorts the relics by what each gives them, its bonuses lit or faded. A relic can also be dragged onto a person.
+- **Many more subtypes** are coming, for variety (pt 2335); how many is still open.
 
 ### The rarity look (2)
 
@@ -379,7 +430,7 @@ When the designer accepts a concept picture: copy it into `docs/img/concept-art/
 
 On 2026-12-25 the designer moved this work to another Claude account; the old artifact links will probably not open or update there. Make a page again only when it is next needed: publish its folder below as a NEW artifact (no slug, no base_version), then replace the old link in `docs/now/5.md`, this page and the experiment's README. The folders were checked against the live pages on 2026-12-25 (the mocks by checksum, the building screen's `look/` by samples, the rest by file list and size) and matched; send only the files the page uses (E-0642 `look/` has a few extra). Folders are in `experiments/`; `publish_files` needs the real path (`realpath`):
 
-- **The relic page** (REMADE on the new account 2026-12-25, https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF; waiting for the designer's word): E-0657 `raw/page/` (index.html, art.js, pics/ c2-relic-e, c2-person-c, c2-best-b).
+- **The relic page** (REMADE on the new account 2026-12-25, https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF; waiting for the designer's word): E-0657 `raw/page/` (index.html, art.js, pics/ as `pics.json` names them).
 - **Loot and reveals drafts** (next topic): E-0647 `raw/page/`.
 - Opening an unknown, with Who stays: E-0650 `raw/page/` (78 MB, over one call's 64 MB: send in two).
 - Making the cloaks (the covers' tables, all the pictures, the animated demo; finished): E-0656 `raw/page-final/` (50 MB; index.html, img/).

@@ -51,7 +51,7 @@ def go(s):
     R = ims[0]; head = lambda im: float((np.asarray(im)[int(R.height * .16), :, 3] > 60).sum()) / R.height
     B = Image.open(X + '/mock/art/bg-t3.jpg').convert('RGBA').resize((1672, 941)); f = (600 if v != 'caged' else 470) / R.height; os.makedirs(H + '/raw/cut', exist_ok=True); os.makedirs(H + '/raw/page/img', exist_ok=True)
     for n, (im, st) in enumerate(zip(ims[1:], (2, 3, 4, 5))):
-        im = mauve(im) if (s, st) in MAUVE else im; im, px = dye(im, st, *([SPOT[s, st]] if (s, st) in SPOT else [])); im.save(f'{H}/raw/cut/{kind}-{st}-{v}.webp', quality=92, method=4); out.append((round(im.height / R.height, 2), round(im.width / R.height, 2), round(head(im), 2), px)); im = im.resize((int(im.width * f), int(im.height * f)), Image.LANCZOS); B.alpha_composite(im, (max(0, 230 + n * 404 - im.width // 2), max(0, 895 - im.height)))
+        im = mauve(im) if (s, st) in MAUVE else im; st == 2 and dye(im, 1, *([SPOT[s, 2]] if (s, 2) in SPOT else []))[0].save(f'{H}/raw/cut/{kind}-1-{v}.webp', quality=92, method=4); im, px = dye(im, st, *([SPOT[s, st]] if (s, st) in SPOT else [])); im.save(f'{H}/raw/cut/{kind}-{st}-{v}.webp', quality=92, method=4); out.append((round(im.height / R.height, 2), round(im.width / R.height, 2), round(head(im), 2), px)); im = im.resize((int(im.width * f), int(im.height * f)), Image.LANCZOS); B.alpha_composite(im, (max(0, 230 + n * 404 - im.width // 2), max(0, 895 - im.height)))
     B.convert('RGB').save(f'{H}/raw/page/img/{s}.webp', quality=86, method=4); return s, round(head(R), 2), out, note
 if __name__ == '__main__':
     S = sys.argv[1:] or sorted(os.path.basename(f)[:-4] for f in glob.glob(H + '/raw/pics/*.png'))
