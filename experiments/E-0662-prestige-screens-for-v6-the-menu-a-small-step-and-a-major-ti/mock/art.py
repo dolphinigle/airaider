@@ -18,7 +18,7 @@ for i, n in enumerate(('any', 'raise', 'orb', 'exalt', 'trade', 'attack', 'annul
     p = im.crop((int(i % 4 * w), int(i // 4 * h), int((i % 4 + 1) * w), int((i // 4 + 1) * h))); save(p.crop(p.getbbox()), 'it-' + n, 260)
 for n in ('t2', 't3', 't4', 't5', 't6', 't7', 't8', 't9', 't10', 't20'): save(g(n).convert('RGB'), n, 1100)
 save(g('gallery').convert('RGB'), 'gallery', 1920, 90); save(g('stair').convert('RGB'), 'stair', 1920, 90); save(Image.open(D + 'screens/fort-1-busy.jpg').resize((1920, 1081), Image.LANCZOS), 'fort', None, 90)
-for n in ('k1', 'k2', 'k3', 'k4', 'k5', 'k6', 'k7', 'k8', 'k9', 'k20', 'a8d', 'a8e', 'a8f'): save(Image.open(f"raw/pics/{n.replace('k', 's')}.png").convert('RGB'), n, 1700)
+for n in ('k1', 'k2', 'k3', 'k4', 'k5', 'k6', 'k7', 'k8', 'k9', 'k20', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'b8a', 'b3a', 'b9a'): save(Image.open(f"raw/pics/{n.replace('k', 's')}.png").convert('RGB'), n, 1700)
 for n in ('gallery', 'tower', 'hall'): save(Image.open(f'raw/pics/h-{n}.png').convert('RGB'), 'h-' + n, 1920, 90)
 for n in ('melee', 'farming', 'potion'): shutil.copy(S.P + f'f-{n}.webp', f'{O}/it-{n}.webp')
 for s in range(1, 6): shutil.copy(S.P + f'box-{s}2c.webp', f'{O}/box-{s}.webp')
