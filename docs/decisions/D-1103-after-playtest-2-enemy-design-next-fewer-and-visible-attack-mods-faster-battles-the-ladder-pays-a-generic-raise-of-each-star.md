@@ -5048,3 +5048,9 @@ Next: the remaining concept art (concept-art.md section 7).
 2539. **A merc's or thrall's own page keeps the unit's own colours (2026-12-25, the designer).** Verbatim, asked whether its woodcut should take the rarity's colour or keep the unit's own three: "no merc and thrall own page should use their colors." The exception to point 2535.
 
 2542. **The paper drawings' table and the five pilots are good; one drawing for each race and gender first (2026-12-25, the designer; E-0668).** Verbatim: "pilot like 5 of them via images"; then "looks good. go as planned, making one image per (race, gender), using two handed heavy." All 18 are drawn (v6/paper-drawings in the assets repo); the other 792 wait for tokens.
+
+2540. **The relic screen's lists: a wood carving beside each row instead of a picture behind them (2026-12-25, the designer; E-0669).** Verbatim: "actually i think the relic one isnt great. i think instead of background image, what works best is a small woodchip next to them, like in "who stays" selector on the right". It replaces points 2534 and 2535 for these two lists.
+
+2541. **Relic screen: the woodcut behind the middle paper only; left and right the wood carving, relics get one of their own (2026-12-25, the designer; E-0669).** Verbatim: "relic one, just have the woodhcip for the middle paper only"; "left and right should just use the wood carving. add a new wood carving for relics". The relics' strip: jewel, ring, goblet and key on a beaded cord; mercs keep the laurel, thralls the chain. The ground is the rarity's colour, striped in two for a half star.
+
+2543. **The goods list: a little woodcut behind its top row only (2026-12-25, the designer; E-0669).** Verbatim: "for goods list, you can add a little woodchip behind, but only on the top row (the filter row)". Below it the paper stays plain (point 2536).

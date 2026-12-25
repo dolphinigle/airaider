@@ -28,6 +28,8 @@ for b in {g['b'] for g in G} | {u for g in G for x in g['L'] if not x['lock'] fo
     f = f"{V}buildings/{b.lower().replace(' ', '').replace(chr(39), '')}-t3.jpg"
     if os.path.exists(f): put('b-' + slug(b), Image.open(f).convert('RGB').resize((150, 150), Image.LANCZOS))
     else: print('no picture', b)
+a = np.asarray(Image.open(H + '/../raw/pics/dr-w-store2.png').convert('L')).astype(float); s = np.clip((232 - a) / 190, 0, 1); e = np.flatnonzero(np.diff(np.r_[0, ((s > .4).mean(1) > .004).astype(int), 0])); R = [(x, y) for x, y in zip(e[::2], e[1::2]) if y - x > 20]; assert len(R) == 2 # the two shelves end to end, behind the top row only
+z = [Image.fromarray((s[x:y] * 255).astype('u1')).resize((round(2048 * 160 / (y - x)), 160), Image.LANCZOS) for x, y in R]; m = Image.new('L', (sum(i.width for i in z), 160)); m.paste(z[0], (0, 0)); m.paste(z[1], (z[0].width, 0)); i = Image.new('RGBA', m.size, '#5a3a1c'); i.putalpha(m); put('store', i, 70)
 put('fort', Image.open(X + '/../docs/img/concept-art/screens/fort-1-busy.jpg').convert('RGB').resize((1920, 1080), Image.LANCZOS), 84)
 open(O + 'goods-art.js', 'w').write('window.ART = ' + json.dumps(ART, indent=0) + ';\n'); open(O + 'goods-data.js', 'w').write('window.GOODS = ' + json.dumps(G, ensure_ascii=False) + ';\n'); print(sum(len(g['L']) for g in G), 'goods,', sum(x['lock'] for g in G for x in g['L']), 'locked', os.path.getsize(O + 'goods-art.js') // 1000, 'KB')
 P = glob.glob(X + '/E-0662*/mock/play')[0] + '/'; st = {f: 'data:image/webp;base64,' + base64.b64encode(open(P + 'art/' + f, 'rb').read()).decode() for f in ('fort.webp', 'it-men.webp', 'box-2.webp', 'it-potion.webp')}

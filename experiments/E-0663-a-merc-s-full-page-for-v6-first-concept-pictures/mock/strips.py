@@ -2,7 +2,7 @@
 import base64, io, json, os, numpy as np
 from PIL import Image
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); W = 112; out = {}
-for d in ('merc', 'thrall', 'captive'):
+for d in ('merc', 'thrall', 'captive', 'relic'):
     im = Image.open(f'raw/pics/wb-{d}.png').convert('RGBA'); a = np.asarray(im)[..., 3] > 128; e = np.flatnonzero(np.diff(np.r_[0, (a.mean(0) > .5).astype(int), 0])); R = [(x, y) for x, y in zip(e[::2], e[1::2]) if y - x > 12]; seams = []
     for i, (x, y) in enumerate(R):
         s = np.asarray(im.crop((x, 0, y, im.height))).astype(float); p = s[..., :3] * s[..., 3:] / 255; H = len(p); w = 24

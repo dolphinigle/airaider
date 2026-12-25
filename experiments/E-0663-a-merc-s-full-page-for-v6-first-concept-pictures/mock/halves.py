@@ -8,7 +8,7 @@ def tones(a): # cream and ground of a piece: the light and the dark colour that 
     for q in (p[p @ L > 185], p[(p @ L > 45) & (p @ L < 150)]):
         v, c = np.unique((q // 20).astype(int), axis=0, return_counts=True); m = v[c.argmax()] * 20 + 10; out.append(np.median(q[((q - m) ** 2).sum(1) < 35 ** 2], 0))
     return out[0], out[1], np.array([22., 16, 10]) # and the ink
-for k in ('merc', 'thrall', 'captive'):
+for k in ('merc', 'thrall', 'captive', 'relic'):
     row = []
     for r, s in zip(R, R[1:]):
         a = load(k, r); cream, g1, ink = tones(a); g2 = tones(load(k, s))[1]; h, w = a.shape[:2]; p = a[..., :3]; v = g1 - cream
