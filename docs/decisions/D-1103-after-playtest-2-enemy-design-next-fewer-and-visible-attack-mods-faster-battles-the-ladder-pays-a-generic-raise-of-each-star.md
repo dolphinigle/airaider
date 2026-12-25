@@ -4962,3 +4962,6 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2501. **The Port may open onto the sea (2026-12-25, the designer; changes point 2258's "make port underground only").** Verbatim: "port can open into the sae.", on the open question of point 2493. Its 21 event pictures with open sea stay, and the 14 stories bent to an underground river have their sea, tide and gulls back (E-0666).
     - **Open:** the Port's room pictures and its lines in E-0648 `tiers.txt` and place-art.md still say underground; the buildings session is told.
+
+2502. **Rooms are designed by space first; the Port is underground, opening onto the sea (2026-12-25, the designer, on the four tables).** Verbatim: "yes actually, didnt we ahd this principle where we should design rooms by space first, e.g., if we want a corridor full of jail cells at the back etc?" (points 1876, 1909, FT-067); and "port no only underground / basically port concept is underground opening up tot he sea" (settles point 2501: no version above the ground). So table 2, Rooms, begins with the **space**: the shape of the place and what is at its back, written before the concept, all rooms side by side; it takes the place of point 2499's "back".
+    - *Claude's:* the sea past the Port's opening is painted into its picture, not magenta, since the game's panorama there is the fort's land.
