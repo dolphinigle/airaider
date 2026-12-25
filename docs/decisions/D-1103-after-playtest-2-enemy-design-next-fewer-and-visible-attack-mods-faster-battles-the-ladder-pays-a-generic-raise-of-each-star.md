@@ -5006,3 +5006,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2519. **Art on paper, as on the Terror page: a busy paper has it faint behind the facts, a paper with room has real art (2026-12-25, the designer; E-0669).** Verbatim: "for art again check the terror one, we ant that. for the busy ones, background. for the non busy ones, actual art, like the gold sign probably better as art". The model is the Terror page's tug of war: a printed woodcut in ink and three flat dull colours (E-0667 `prompts/band.txt`).
 
 2520. **A paper of changing length has its art along the bottom only (2026-12-25, the designer; E-0669).** Verbatim: "some of these papers have variable length. for those, just make the art at the bottom only".
+
+2521. **The four level 2 samples are accepted, and the other 49 pictures drawn (2026-12-25, the designer; E-0553).** Verbatim: "the events look good", on the four samples with the offer of the other 49 for about $2.10; *Claude's reading:* a yes to both. All 53 cost $2.30. Haiku found no wrong limb; in three (n0145-4, n0263-4, n0379-4) it found the captives' or thralls' clothes neater than ragged, left as they are for the designer to judge.
