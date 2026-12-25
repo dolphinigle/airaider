@@ -4695,3 +4695,5 @@ Next: the remaining concept art (concept-art.md section 7).
     - **Skeletons:** bare bones, "it": no hair, beard, braid, gown or armour shaped to a chest. The eight already drawn that they like stay as drawn; the four living necromancers stay people.
     - **Slavers:** each of the 35 warrior thralls wears two or three big pieces of heavy restraint (yoke, bolted mask, muzzle, gag, shackles, harness, ball and chain) and hates, dreads or endures it; prison and war gear, safe for work, no wounds.
     - *Claude's:* the numbers above. 151 rows written again through all four tables (`redo.py`, `rewritten.json`), 20 pictures drawn again and one lost four-armed monk between, $1.14. In all $24.80 of the API budget; about $47 of the $80 is left. 803 enemies now have their splash. Next, on their word: one sheet for each faction and archetype, about 470 at 7 cents, $33.
+
+2396. **The forts of tiers 1 to 5 are accepted; tier 6 is redesigned (2026-12-25, the designer, on E-0659 round 14).** Verbatim: "ok T1 through T5 is good, i accept them. T6 is not very majestic becauxe of that ewalls looking weird. can you try redesign it"
