@@ -2,7 +2,7 @@
 
 > The spec since [D-1236](../decisions/D-1236-relics-roll-path-of-exile-mods-a-base-star-and-value-mods-wi.md) (the system), [D-1237](../decisions/D-1237-relic-mods-sizes-and-rarities-58-merc-mods-nine-half-star-en.md) (the mods, sizes, rarities, orbs) and [D-1238](../decisions/D-1238-relic-build-value-gates-mod-types-and-the-relic-s-star-sets-.md) (Value gates mod types; the build's readings). The proposal page: https://claude.ai/artifact/3pejfaxe19Bw3bVnDf8gok (E-0449). The old system (qualities, the wanted Type, the Artisan's craft: D-1178 to D-1183) is in git before the build.
 
-> **For v6:** the relic page is redesigned, without the hunt and Best fit (D-1103 points 2338, 2346): [concept-art.md](concept-art.md), "The relic page: notes for the v6 implementor". A subtype will correspond to the relic's effect (points 2355, 2558; E-0660 lists all 72 of today's effects). This page describes v5.
+> **For v6:** the relic page is redesigned, without the hunt and Best fit (D-1103 points 2338, 2346): [concept-art.md](concept-art.md), "The relic page: notes for the v6 implementor". A subtype will correspond to the relic's effect (points 2355, 2558). v6's 66 effects are final (point 2573): [E-0660](../../experiments/E-0660-relic-subtypes-for-v6-the-table-of-concrete-things-and-four-/README.md) "START HERE"; v5 keeps its own 72. This page describes v5.
 
 ## 1. A relic
 

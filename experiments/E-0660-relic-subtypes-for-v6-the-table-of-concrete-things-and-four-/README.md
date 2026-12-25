@@ -35,28 +35,25 @@ The designer (D-1103 point 2353): the relic subtypes are designed next, before l
 
 **Next:** "START HERE" below.
 
-## The effects for v6 (points 2558 to 2569): START HERE
+## The effects for v6 (points 2558 to 2573): START HERE
 
 **Settled by the designer:**
 - **Value 1★:** the 21 skills, +0.5 level a star.
 - **Value 2★:** 32 buildings, +6% a star on the holder's own work: those with toggles (output toggles; a Morale building's goods are none, point 1082), less the Training Pit. `effects.mts` reads them from the engine.
 - **Value 3★:** the 5 attributes (+0.5 point), Damage and HP (+4%, mercs), both down from 4★.
-- **Value 4★:** Morale, Thrifty, All skills (+0.3 level a star, 1.5 at 5★), All attributes (+0.3 point, 1.5 at 5★), Squad leader (the rest of the squad +2% damage a star, *Claude's size*).
-- Every 3★ and 4★ effect is equally likely, with no lowest star of its own; the building effects together stay as common as now (`kindWeight` 16 / 32, *Claude's*). A bonus on a Value 4★ relic: a skill 43%, a building 33%, 3★ 14%, 4★ 10%, about 2% each.
+- **Value 4★:** Morale, Thrifty, All skills (+0.3 level a star, 1.5 at 5★), All attributes (+0.3 point, 1.5 at 5★), Squad leader (the rest of the squad +2% damage a star, *Claude's size*), Prodigy fighter (an improvised skill deals +16% damage a star, 80% at 5★; *Claude's reading:* Value 4★, whoever has no combat skill, damage only).
+- Every 3★ and 4★ effect is equally likely, with no lowest star of its own; the building effects together stay as common as now (`kindWeight` 16 / 32, *Claude's*). A bonus on a Value 4★ relic: a skill 42%, a building 32%, 3★ 14%, 4★ 12%, about 2% each.
 
 **The designer's rule for picks (point 2569):** an idea they do not mention is dropped.
 
 **Turned down:** a whole kind of building (OP), less manpower (bad), works while away on a quest (OP), less Defiance (too powerful), Morale for others in the building (OP), Good teacher (not mentioned). Before (points 987, 988, 1260): faster XP, faster healing, lighter injuries, better loot, every quest check, relationships, the eleven fight mods, Prestige.
 
-**WAITING FOR THE DESIGNER: the ten new ideas** (`ideas.json` "new"; sizes *Claude's*), from a search through the whole engine. Claude would take the first six:
-- Value 4★: Bodyguard (the rest of the squad +2% HP a star), Soldier (damage and HP both, +2.5%), Best skill (+0.4 level to its highest skill).
-- Value 3★: One need (−20% goods for one need; 10 kinds that together should come up as often as about two effects), Boss killer (+6% damage in the boss fight), Brawler (no combat skill: 50% strength in a fight becomes 65% at 5★).
-- Maybe, Value 4★: Late bloomer (the star's soft cap +0.4 level; levels gained stay, so it can be passed around), Quest gold (+1%, Greedy's 5% at 5★; about a fifth of a merc's week at Lv 21, the strongest), Loner (+4% work alone in a building with toggles), Heirloom (+0.6 level to the highest skill, full after 24 weeks held).
+**THE LIST IS FINAL (point 2573): 66 effects, for v6 only; v5's engine is not changed** ("no need to impl these are for v6 only"). The ten ideas of the search through v5 are all turned down ("all terrible"): Bodyguard (squad HP), Soldier (damage and HP both), Best skill, One need (one need's goods), Boss killer, Brawler, Late bloomer (the star's cap), Quest gold, Loner, Heirloom.
 
-Looked at and left out: wages (2 or 3 gold), a battle item's goods, raids (every 15 to 21 weeks), loan pay, Market prices, favour (the Embassy effect), crits and the patch-up after a fight (Keen, Second Wind: turned down before), Control, decay, winter. What a bonus is worth at Lv 21, of a merc's 38.5 WP a week: Thrifty at 5★ about 4 (its goods are 13.5: 67 need items at 0.201), One need about 2, a building at 5★ about 3.3, All skills at 5★ about 2.4.
+For v6's builder: the Reliquary multiplies every effect (up to x1.3), so Prodigy fighter at 5★ under a top Reliquary gives 0.5 x (1 + 1.04) = 1.02 of a real fighter's damage; 0.9 with a bare one.
 
-**After the picks:** move them from `new` into `three` or `four` in `ideas.json` (the counts and chances follow), the rest to turned down.
+**NEXT: the things for each effect,** below.
 
-**After the list is final:** the things for each effect (`table.txt` as the stock, 300), then the relic share (R72) again on paper. *Claude's proposals, not answered:* a building effect uses its skill's things; a relic with several bonuses takes the thing of its rarest one when it is made; a rerolled relic turns into a new thing; any star for any subtype.
+**The subtypes:** the things for each effect (`table.txt` as the stock, 300), then the relic share (R72) again on paper. *Claude's proposals, not answered:* a building effect uses its skill's things; a relic with several bonuses takes the thing of its rarest one when it is made; a rerolled relic turns into a new thing; any star for any subtype.
 
-**The page:** https://claude.ai/artifact/ANrUnFmrj5a6UTJdu9sHTN, first tab Ideas for v6 (`ideas.json`, `effects.mts`, `page.html`; to update: copy `page.html` to `raw/page/index.html`, run `effects.mts` from v5/, `check.cjs`, then `publish_files` with index.html, effects.json and ideas.json). Folder 1 is behind main: work in `tools/code-checkout.sh` with `sparse-checkout add` of E-0660 and E-0648's `tiers.txt`.
+**The page:** https://claude.ai/artifact/ANrUnFmrj5a6UTJdu9sHTN, first tab Effects for v6 (`ideas.json`, `effects.mts`, `page.html`; to update: copy `page.html` to `raw/page/index.html`, run `effects.mts` from v5/, `check.cjs`, then `publish_files` with index.html, effects.json and ideas.json). Folder 1 is behind main: work in `tools/code-checkout.sh` with `sparse-checkout add` of E-0660 and E-0648's `tiers.txt`.
