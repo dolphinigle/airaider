@@ -4811,3 +4811,6 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2444. **No building is drawn at tier 5 until its tier 5 upgrades are designed; the game shows its tier 4 picture there (2026-12-25, the designer).** Verbatim: "pls add note that until we design tier 5 toggles etc, the buildings for tier 5 should not be drawn yet, and just use placeholder (aka its t4 versions)".
     - *Claude's reading:* tier 6 waits the same way, as it has no upgrades either. The names and room texts of tiers 5 and 6 stay as the plan, to be adjusted to their upgrades before drawing.
+
+2445. **The upgrades, names and rooms of the 53 buildings are final; next, back to the concept pictures of the buildings (2026-12-25, the designer; E-0648).** Verbatim: "i think theyre fine. save and record them as final then rdy for /comapct. after this we finally go back to concepts for the buildings".
+    - The upgrades of point 2438 as they stand on the page, the 51 gold levels' names, the three names changed in the review (Walled Thrall Exercise Yard, Clean Thrall Mess, Harsh Obedience Classroom) and "Legendary" at tier 6, all of which the designer was told of.
