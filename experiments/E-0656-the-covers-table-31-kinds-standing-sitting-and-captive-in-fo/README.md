@@ -2,10 +2,10 @@
 id: E-0656
 title: The covers' table: 31 kinds, standing, sitting and captive, in four star versions
 date: 2026-12-25
-status: running
+status: done
 type: lab
 question: Do 31 kinds of cloak, planned side by side, all differ, name their trade and stay believable?
-verdict:                  # one line, filled in when done: the answer
+verdict: Yes. All 31 kinds and the relics are drawn and accepted, 1,396 cut pictures in airaider-assets v6/covers
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -47,10 +47,10 @@ The Opus reader found faults in 18 kinds, all taken over (79 texts): costumes (a
 
 ## Where the pictures are
 
-In `raw/` (not in git): `raw/cut/<kind>-<star>-<standing|sitting|caged|tied>.webp`; `raw/open/<kind>-<star>-<fly-standing|fly-sitting|thing-standing|thing-sitting|cloth|burst|snap>.webp`; `raw/open/<kind>-seat.webp` (one for all stars; Melee has none, its planted greatsword is its thing-sitting); `raw/open/relics-<star>-<cloth-wrapped|cloth-veiled|ties|pillar>.webp`. Star 2 serves 1 star too. Tied captives throw off `fly-standing`. Plain has things only sitting at 1 to 3 stars, Dragonkin none. All pieces of a sheet share its scale; a cover's own scale is its sheet's grey sample (`cut.py` prints heights against it). Next: the designer's re-roll picks, then the accepted set goes to the assets repo for v6.
+In `raw/` (not in git): `raw/cut/<kind>-<star>-<standing|sitting|caged|tied>.webp`; `raw/open/<kind>-<star>-<fly-standing|fly-sitting|thing-standing|thing-sitting|cloth|burst|snap>.webp`; `raw/open/<kind>-seat.webp` (one for all stars; Melee has none, its planted greatsword is its thing-sitting); `raw/open/relics-<star>-<cloth-wrapped|cloth-veiled|ties|pillar>.webp`. Star 2 serves 1 star too. Tied captives throw off `fly-standing`. Plain has things only sitting at 1 to 3 stars, Dragonkin none. All pieces of a sheet share its scale; a cover's own scale is its sheet's grey sample (`cut.py` prints heights against it). **The accepted set is in the assets repo, `v6/covers/`** (its README explains the names and the scale in `set.json`); the source sheets are in Backblaze, set `e0656-covers-sources` ([archive.md](../../docs/archive.md)).
 
-Open: the designer has not answered whether Eastern human's tied 3 stars (kneeling in knotted red rope) and Catfolk's tied bells and post should change; a reader found them bondage-like and pet jokes. The pictures were passed, so they stay.
+The designer accepted the whole set as it is (point 2342), Eastern human's red rope and Catfolk's bells and post among it.
 
 ## Verdict
 
-The method held for the whole set; open until the designer has picked what to draw again.
+Accepted (D-1103 point 2342): "ok looks fine." No re-rolls. Not tried: the new covers moving in the reveal; the demo has the ten of the pilot, and its placing (`demo.py`, `demo.tpl.html`) is the sample to build v6's from.
