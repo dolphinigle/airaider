@@ -64,6 +64,12 @@ Pictures: `samples/` (`fort`, `tavern`, `torture`, T1 to T6; accepted ones: fort
 - A throne brings curtains with it: the wall behind the seat had to be named (carved hardwood and a flat tapestry).
 - Used: `cellar/fort-T1u T2u T3u T4u T5 T6`.
 
+**Round 9** (tiers 5, 6 and 3's cellar accepted, pt 2380; tier 4 rejected as wood after stone; `boxes.py`, 9 pictures, $0.75).
+- **Rooms that run together:** describing thick walls failed (Haiku 3 of 10 apart). Drawing them in worked: `boxes.py` lays the cellar's plan under the kept upper half, solid earth with one grey box a room, "each box is one closed room". It took a log frame round each box, earth darker than the rooms, and walls 150 px wide: 9 of 10.
+- **Tier 2 above:** "three rows of brick at the foot" vanished behind railings and jumped to pillars and arches. The lower third of every wall, stone above, brick nowhere else, as an edit of its own picture (`T2g`): 10 of 12 rooms.
+- **Tier 2 below:** cream clay plaster in dark timber frames on a brick footing; alike with tier 1 5, with tier 3 4.
+- Used: `cellar/fort-T1y T2y T3u T5 T6`; tier 4 open.
+
 ## Verdict
 
-A fort's tier changes its materials, colours, roofs, rooms and number of floors, never the way the fort is built; its cellar is painted on its own, in other materials. Single rooms are free drawings. Round 8's forts wait for the designer; the Tavern and Torture Chamber wait behind them.
+A fort's tier changes its materials, colours, roofs, rooms and number of floors, never the way the fort is built; its cellar is painted on its own, over a drawn plan of its rooms, in other materials. Single rooms are free drawings. Tiers 5 and 6 accepted; 1, 2 and 3 wait for the designer; 4 gets a new concept.
