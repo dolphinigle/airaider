@@ -256,7 +256,7 @@ Agreed (pt 2431). The first name (tiers 1 to 3) and the second (4 to 6) in bold;
 | Torture Chamber | **Torture Room** | Stone Torture Room | Inquisitor's Torture Room | **Torture Chamber** | Royal Torture Chamber | Nightmare Torture Chamber | any floor | none | none | a small brazier with irons |
 | Pillory Hall | **Whipping Yard** | Stone Whipping Yard | Dreaded Whipping Yard | **Pillory Square** | Royal Pillory Square | Legendary Pillory Square | open to the air | none | none | a pillory with a silhouette in it |
 | Watchtower | **Guard Post** | Stone Guard Post | Castle Guard Post | **Battlements** | Royal Battlements | All-Seeing Battlements | open to the air | the battlement | none | a bow drawn over the wall |
-| Thrall Mess | **Thrall Mess** | Warm Thrall Mess | Orderly Thrall Mess | **Thrall Dining Hall** | Royal Thrall Dining Hall | Magic Thrall Dining Hall | any floor | none | none | their own bowl and stool |
+| Thrall Mess | **Thrall Mess** | Warm Thrall Mess | Clean Thrall Mess | **Thrall Dining Hall** | Royal Thrall Dining Hall | Magic Thrall Dining Hall | any floor | none | none | their own bowl and stool |
 | Discipline Yard | **Discipline Yard** | Strict Discipline Yard | Harsh Discipline Yard | **Punishment Grounds** | Royal Punishment Grounds | Nightmare Punishment Grounds | open to the air | none | none | none |
 | Captive Yard | **Thrall Shelter** | Quiet Thrall Shelter | Comfortable Thrall Shelter | **Thrall Lodge** | Royal Thrall Lodge | Enchanted Thrall Lodge | open to the air | none | none | none |
 | Captive Market | **Captive Market** | Busy Captive Market | Thriving Captive Market | **Auction House** | Royal Auction House | Legendary Auction House | any floor | none | bidders on the benches | a stand with a gavel, a silhouette on show |
@@ -271,7 +271,7 @@ Agreed (pt 2431). The first name (tiers 1 to 3) and the second (4 to 6) in bold;
 | Inn | **Hostel** | Cozy Hostel | Mercenary Hostel | **Inn** | Royal Inn | Legendary Inn | any floor | none | hopefuls waiting their turn | a small table with a mug and contract |
 | Reliquary | **Relic Room** | Sealed Relic Room | Guarded Relic Room | **Reliquary** | Royal Reliquary | Divine Reliquary | any floor | none | none | none |
 | Training Ground | **Training Hall** | Soldiers' Training Hall | Masters' Training Hall | **War Academy** | Royal War Academy | Legendary War Academy | any floor | none | none | a straw dummy |
-| Training Pit | **Thrall Exercise Yard** | Stone Thrall Exercise Yard | Harsh Thrall Exercise Yard | **Training Pit** | Royal Training Pit | Legendary Training Pit | any floor | none | none | the Trainer's straw post and practice sword |
+| Training Pit | **Thrall Exercise Yard** | Walled Thrall Exercise Yard | Harsh Thrall Exercise Yard | **Training Pit** | Royal Training Pit | Legendary Training Pit | any floor | none | none | the Trainer's straw post and practice sword |
 | Market | **Market** | Busy Market | Merchants' Market | **Bazaar** | Royal Bazaar | Magic Bazaar | any floor | none | shoppers at the stalls | the trader's own pack or small cart |
 | Contracts Office | **Contracts Office** | Busy Contracts Office | Well-Run Contracts Office | **Trading House** | Royal Trading House | Legendary Trading House | any floor | none | none | none: they stand at rest in their own gear |
 | Warehouse | **Warehouse** | Sturdy Warehouse | Guarded Warehouse | **Treasury** | Royal Treasury | Dragon's Treasury | any floor | none | none | none |
