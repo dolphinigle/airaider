@@ -1,5 +1,5 @@
 """The quest texts by place, enemy and asker (D-1103 point 2580): 2 each for a faction, 4 each for nobody's faction. One Opus writer a voice, a chunk at a time, told what it has used before.
-python3 quests.py pilot | all [voice ..]  -> raw/quests/<voice>.jsonl (resumes); python3 quests.py check | prompt VOICE"""
+python3 quests.py pilot | trial | all [voice ..]  -> raw/quests/<voice>.jsonl (resumes); python3 quests.py check | prompt VOICE"""
 import json, os, re, sys, random, subprocess, tempfile, time, collections
 from concurrent.futures import ThreadPoolExecutor
 from core import CORE
@@ -58,7 +58,7 @@ For these texts:
 - It must be true whenever the card turns up: any season, any weather, any hour. Say no number of enemies, no name of a person, no particular prize; pay may be mentioned the way this voice would.
 - An enemy that is another faction's own people means the two are at war: say so, and why this place matters in it.
 - {"One text for each job" if n == 1 else f"{n} texts for each job, about {n} different troubles"}: another reason, another mood, another opening.
-- Across everything you write, no two texts share a reason, a joke or an opening pattern. A list of reasons used before may follow the jobs: find new ones.
+- Across everything you write, no two texts share a reason, a joke or an opening pattern. A job may name what others have said of the same place and enemy: give a different trouble, one that only this asker would have. A list of reasons and openings you used before may follow the jobs: find new ones.
 
 Texts at the right level (never write these again):
 {bar}
@@ -83,13 +83,21 @@ def bad(t, v):  # what code can see
     if v != 'throne' and re.search(r'\d', t): return 'figure'
     if re.search(r'\{|\}|\*|quest\b|mercs?\b|Terror|Morale', t): return 'game word'
     if re.search(r'Aldric|Hrolf|harbor\b|\bcolor|\bhonor', t): return 'name or spelling'
+def said(v, place, foe, d):  # the reasons the other voices gave for the same place and enemy
+    out = []
+    for o in VOICES:
+        if o == v or not os.path.exists(O + d + o + '.jsonl'): continue
+        out += [r['why'] for r in map(json.loads, open(O + d + o + '.jsonl')) if r['dir'] == place and r['foe'] == foe]
+    return out
 def voice(v, todo, size, n=0, d='all/'):
     n = n or (4 if v == 'none' else 2); os.makedirs(O + d, exist_ok=True); p = O + d + v + '.jsonl'; rows = [json.loads(l) for l in open(p)] if os.path.exists(p) else []
     c = collections.Counter((r['dir'], r['foe']) for r in rows); todo = [(l, e, n - c[l['dir'], e]) for l, e in todo if c[l['dir'], e] < n]
     while todo:
         part, k = [], 0
         while todo and k < size: part.append(todo.pop(0)); k += part[-1][2]
-        u = 'The jobs:\n' + '\n'.join(f"{i+1}. {l['name']} ({l['biome']}): {LOOK[l['dir']]} THE ENEMY THERE: {e}: {FOE[e]}." + (f' AT WAR with {"us" if v != "none" else "the land"}.' if e in NAME else '') + (f' (only {m} more)' if m < n else '') for i, (l, e, m) in enumerate(part))
+        u = 'The jobs:\n' + '\n'.join(f"{i+1}. {l['name']} ({l['biome']}): {LOOK[l['dir']]} THE ENEMY THERE: {e}: {FOE[e]}." + (f' AT WAR with {"us" if v != "none" else "the land"}.' if e in NAME else '') + (f' (only {m} more)' if m < n else '') + (f' Others have said of it: {"; ".join(o)}.' if (o := said(v, l['dir'], e, d)) else '') for i, (l, e, m) in enumerate(part))
+        w = collections.Counter(' '.join(r['t'].split()[:3]) for r in rows).most_common(40)
+        if rows: u += '\n\nOpenings used too often already (start another way): ' + '; '.join(x for x, k in w if k > 2)
         if rows: u += '\n\nReasons used before:\n' + '; '.join(r['why'] for r in rows)
         t = time.time(); out, tok = ask(system(v, n), u); got = collections.Counter(); drop = collections.Counter(); seen = {r['t'] for r in rows}
         with open(p, 'a') as fh:
@@ -111,6 +119,7 @@ if __name__ == '__main__':
             r = [json.loads(l) for l in open(O + 'all/' + v + '.jsonl')] if os.path.exists(O + 'all/' + v + '.jsonl') else []; w = collections.Counter(' '.join(x['t'].split()[:3]) for x in r)
             print(v, len(r), 'of', len(combos(v)) * (4 if v == 'none' else 2), 'openings', w.most_common(4), 'mean words', sum(len(x['t'].split()) for x in r) // max(1, len(r)))
         sys.exit()
+    if a[0] == 'trial': a[0] = 'all'; combos_, combos = combos, lambda v: combos_(v)[:12 if v == 'none' else 24]
     V = a[1:] or VOICES; LN = int(os.environ.get('LANES', 3))
     def pilot(v):  # the same four pairs for everybody, dealt at random, and one held by a faction that is not theirs
         g = random.Random(7); A = [(l, e) for l in LOC for e in l['enemies']]; W = [c for c in A if c[1] in NAME and NAME[c[1]] != v]
