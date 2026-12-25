@@ -53,7 +53,7 @@ The job is always the same deed: go to that place and beat the enemy that is the
 For these texts:
 - **The reason comes from three things together: who asks, what this enemy is like, and what this place is.** Swap the enemy or the place and the text should no longer fit. "Vampires in a rich man's old garden" and "bandits in that garden" are two different troubles.
 - Speak of the place and the enemy in everyday words, as somebody who knows them ("the old garden on the hill", "the pale gentleman"), and name the enemy so plainly that a player knows what waits there. The card's own name for the place may be used or left out.
-- Funny is welcome when it comes from who is talking and what they care about. Some are serious, some angry, some sad, some proud. Mix them.
+- Funny is welcome when it comes from who is talking and what they care about. The trouble itself is the funny part; never add a joke at the end. End on the request, the pay or the plain consequence, as this person really would. Some are serious, some angry, some sad, some proud. Mix them.
 - **{lo} to {hi} words, never more{"" if v == "none" else ": as long as the approved sample, built the same way, saying no more than it does"}.** One trouble, one reason, said the short way; leave out everything a player does not need.{verse}
 - It must be true whenever the card turns up: any season, any weather, any hour. Say no number of enemies, no name of a person, no particular prize; pay may be mentioned the way this voice would.
 - An enemy that is another faction's own people means the two are at war: say so, and why this place matters in it.

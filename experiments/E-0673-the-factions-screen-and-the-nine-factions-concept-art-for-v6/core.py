@@ -7,10 +7,10 @@ CORE = {
  ('stronghold/slavers', 'Slavers', 'Slavers hold our sailors in the marsh prison. Break the door. We will row our people home.'),
  ('mountains-frozen-north/southern-isles', 'Southern Isles', 'War with the Southern Isles. Their crews drag ships over our snowy pass. Bring axes. Silver waits.')],
 'kingdom': [
- ('sanctum/bandits', 'Bandits', 'By royal decree: robbers have broken into the crypt of the kings, and are selling His Majesty’s great-grandfather’s crown, one jewel at a time. The company is hereby called upon to remove them, and to step on nobody’s bones.'),
- ('settlement/beasts', 'Beasts', 'From a Baroness of the river country, greetings. Wolves have eaten every goose on my best farm, and I have promised roast goose to a Duke. Kindly slay the wolves. I shall think of something to tell the Duke.'),
- ('otherworld/vampires', 'Vampires', 'I, a Count of this realm, write in great distress. My daughter was invited to a ball beneath a red moon, and our hosts, I now learn, are vampires. Bring her home, I beg you, before the last dance.'),
- ('sanctum/cultists', 'Cultists', 'The Bishop sends the company his blessing. Cultists have seized my cathedral, hung it all in red, and lit my best candles to their own god. I now hold mass in a stable. The horses do not sing. Pray hurry.'),
+ ('sanctum/bandits', 'Bandits', 'By royal decree: robbers have broken into the crypt of the kings, and are selling the crown jewels of His Majesty’s forefathers. The company is hereby called upon to drive them out. A fitting reward shall be paid upon completion.'),
+ ('settlement/beasts', 'Beasts', 'From a Baroness of the river country, greetings. Wolves have taken my best farm and eaten every goose on it, and I have promised a Duke roast goose for dinner. Kindly slay them, before they start on the sheep.'),
+ ('otherworld/vampires', 'Vampires', 'I, a Count of this realm, write in great distress. My daughter was invited to a ball beneath a red moon, and our hosts, I now learn, are vampires. Bring her home, I beg you, and name your price.'),
+ ('sanctum/cultists', 'Cultists', 'The Bishop sends the company his blessing. Cultists have seized my cathedral, hung it all in red, and pray there to their own dark god, while I must hold mass in a stable. Drive them out, and you shall have my lasting thanks.'),
  ('stronghold/eastern-empire', 'Eastern Empire', 'Whereas this kingdom is at war with the Eastern Empire, and whereas the Empress’s guard holds the great bridge fort and lets no knight of ours across the river, the company is hereby commanded, in the King’s name, to take it.')],
 'empire': [
  ('ruins/zombies', 'Zombies', 'To the honoured captain, warmest greetings. Our physicians once healed the sick in a white hospital on the plains. Some patients, we regret to say, died and are still walking. Might the company let them rest?'),
