@@ -1,12 +1,12 @@
 [
  {
   "id": "guardian-normal-a",
-  "idle": "leans his whole back against the upright shield",
-  "hurt": "folds over the shield rim, shoulder plate flying",
-  "debuffed": "props the tilting shield up with his forehead",
-  "cry": "headbutts his own shield like a gong",
-  "blow": "topples the huge shield forward like a felled door",
-  "defeated": "kneels slumped, arms hooked over the grounded shield"
+  "idle": "hauls the arm chain tighter around his shield",
+  "hurt": "skids back behind the shield, ankle chain snagging",
+  "debuffed": "sags sideways, chained arm dragged down by shield",
+  "cry": "stamps his shackled feet, chain crashing, bellowing",
+  "blow": "topples the door-sized shield forward, arm chain jerking",
+  "defeated": "lies flattened under his shield, chained arm out"
  },
  {
   "id": "guardian-normal-b",
@@ -19,12 +19,12 @@
  },
  {
   "id": "guardian-elite-a",
-  "idle": "runs her mace along the shield's notches",
-  "hurt": "shield arm flung wide, brass sleeve plates popping",
-  "debuffed": "shield hangs too heavy, rim scraping the ground",
-  "cry": "grinds her mace around the shield rim, screeching",
-  "blow": "slams the notched shield forward, rim first",
-  "defeated": "lies face down, brass half-helm rolled away"
+  "idle": "hooks her mace through the collar chain, pulling",
+  "hurt": "shield knocked wide, collar chain yanking her head",
+  "debuffed": "neck bent sideways by the sinking shield's chain",
+  "cry": "strikes the mace on her bolted mask, clanging",
+  "blow": "slams the notched shield forward, collar chain snapping taut",
+  "defeated": "lies across her shield, collar chain under her cheek"
  },
  {
   "id": "guardian-elite-b",
@@ -46,12 +46,12 @@
  },
  {
   "id": "guardian-boss-b",
-  "idle": "rakes a horn along the gate bars",
-  "hurt": "stumbles sideways, brass horn cap knocked flying",
-  "debuffed": "drags the gate behind him like a plough",
-  "cry": "slams the gate upright, stamping and snorting steam",
-  "blow": "scoops the iron gate upward like a tossing horn",
-  "defeated": "sprawls with his horns jammed through the gate"
+  "idle": "leans over the gate, yoke chains scraping its bars",
+  "hurt": "yoke knocked crooked, chains lashing round his horns",
+  "debuffed": "yoke drags his muzzle down onto the gate",
+  "cry": "tosses his yoked head, chains clanging the gate",
+  "blow": "scoops the iron gate upward, yoke chains swinging",
+  "defeated": "lies pinned between yoke and gate, chains splayed"
  },
  {
   "id": "rogue-normal-a",
@@ -82,12 +82,12 @@
  },
  {
   "id": "rogue-elite-b",
-  "idle": "spins one knife in lazy circles by its chain",
-  "hurt": "whirls off balance, brass scales scattering",
-  "debuffed": "sinks into a wobbling squat, knives dangling loose",
-  "cry": "clashes her wrist chains taut, staring sidelong",
-  "blow": "spins, both chained knives sweeping a wide circle",
-  "defeated": "folds forward over her skirt, knives flung wide"
+  "idle": "winds a knife chain slowly around her forearm",
+  "hurt": "jackknifes over her waist hoop, chains flying forward",
+  "debuffed": "stumbles, both wrist chains wound around her knees",
+  "cry": "whirls both knives overhead until the chains howl",
+  "blow": "spins, both knives sweeping wide at chain's length",
+  "defeated": "lies coiled in her own slack chains, knives fallen"
  },
  {
   "id": "rogue-boss-a",
@@ -118,12 +118,12 @@
  },
  {
   "id": "balanced-fighter-normal-b",
-  "idle": "tests her chipped sword edge with a thumb",
-  "hurt": "ducks behind her shield as straps tear loose",
-  "debuffed": "sword arm droops, shield pressed to her stomach",
-  "cry": "hooks a thumb under her collar, shouting defiance",
-  "blow": "hacks the chipped sword diagonally down past her shield",
-  "defeated": "lies on her side, arm still through shield straps"
+  "idle": "wraps a cut belt chain round her sword fist",
+  "hurt": "reels sideways, belt chains slapping against her shield",
+  "debuffed": "stoops, sword dangling from her shackled wrist",
+  "cry": "whips a cut belt chain against her shield",
+  "blow": "hacks the shackled sword diagonally down, belt chains swinging",
+  "defeated": "lies on her side, sword still shackled to her"
  },
  {
   "id": "balanced-fighter-elite-a",
@@ -136,21 +136,21 @@
  },
  {
   "id": "balanced-fighter-elite-b",
-  "idle": "swishes the weighted net beside his ankles",
-  "hurt": "staggers back, shoulder guard segments flying apart",
-  "debuffed": "stabs the trident at foes only he sees",
-  "cry": "cups an ear for the crowd's roar",
-  "blow": "casts the weighted net out in a spreading circle",
-  "defeated": "lies wrapped in his net, trident standing upright"
+  "idle": "stands on his own collar lead, straining it taut",
+  "hurt": "rope harness bursts a knot, iron rings flying",
+  "debuffed": "trips over his collar lead, clinging to the trident",
+  "cry": "hooks the lead on his trident, heaving, bellowing",
+  "blow": "casts the weighted net wide, collar lead whipping",
+  "defeated": "lies netted, collar lead stretched out behind him"
  },
  {
   "id": "balanced-fighter-boss-a",
-  "idle": "hangs the longsword across his shoulders, wrists draped over",
-  "hurt": "turns his cheek with the blow, collar gilding chipped",
-  "debuffed": "sinks to one knee behind the hooked shield",
-  "cry": "raises the longsword in a silent victor's salute",
-  "blow": "thrusts the longsword straight out at heart height",
-  "defeated": "kneels upright, head bowed, gilded collar split open"
+  "idle": "pulls one gilded chain straight with his sword hand",
+  "hurt": "heavy collar wrenched askew, gilded chains lashing",
+  "debuffed": "wrists sink, gilded chains bowing his neck",
+  "cry": "spreads sword and shield, straining both gilded chains",
+  "blow": "thrusts the longsword straight out, collar chain tightening",
+  "defeated": "kneels against his planted sword, gilded chains pooled"
  },
  {
   "id": "balanced-fighter-boss-b",
@@ -163,21 +163,21 @@
  },
  {
   "id": "berserker-normal-a",
-  "idle": "gnaws the back of a cleaver",
-  "hurt": "jerks backward as if yanked by his chain",
-  "debuffed": "turns dizzily, tangled in his trailing chain",
-  "cry": "yanks at his own collar, howling and frothing",
-  "blow": "chops both cleavers down together like a butcher",
-  "defeated": "curls up like a dog around his chain"
+  "idle": "paces crouched, cleavers ready, broken chain slithering behind",
+  "hurt": "muzzle knocked askew, collar chain looping over him",
+  "debuffed": "slumps, iron muzzle dragging his snout groundward",
+  "cry": "shakes his muzzled head, collar chain thrashing wildly",
+  "blow": "chops both cleavers down together, collar chain whipping",
+  "defeated": "lies belly down, muzzle resting on heaped chain"
  },
  {
   "id": "berserker-normal-b",
-  "idle": "drums restless fingers along the upright axe haft",
-  "hurt": "takes it on the chest, arms wide, linen tearing",
-  "debuffed": "hugs the axe to her chest, knees knocking",
-  "cry": "slaps her own scarred cheeks, screaming",
-  "blow": "swings the long axe around in a flat circle",
-  "defeated": "lies spread-eagled, axe across her open palms"
+  "idle": "listens, rattling her wrist chains against the haft",
+  "hurt": "spins blindly, dragged round by the chained axe",
+  "debuffed": "gropes for the axe dangling from her wrists",
+  "cry": "yanks her wrist chains taut, screaming at nothing",
+  "blow": "swings the chained axe around in a flat circle",
+  "defeated": "lies on her side, wrists chained around the axe"
  },
  {
   "id": "berserker-elite-a",
@@ -190,30 +190,30 @@
  },
  {
   "id": "berserker-elite-b",
-  "idle": "licks one iron claw clean, tail lashing",
-  "hurt": "twists in midair, hip chain snapping, brass scattering",
-  "debuffed": "ears flat, claws too heavy to lift",
-  "cry": "scrapes her claws down her brass collar, shrieking",
-  "blow": "rakes one iron-clawed hand diagonally downward",
-  "defeated": "lies limp on her belly, claws outstretched"
+  "idle": "crouches, claws hooked through both collar chains",
+  "hurt": "flung sideways, handlers' chains tangling over her",
+  "debuffed": "wobbles flat-eared between two dragging handlers' chains",
+  "cry": "arches and hisses, hauling against both collar chains",
+  "blow": "rakes one padlocked claw diagonally down, chains trailing",
+  "defeated": "lies on her back, collar chains crossed over her"
  },
  {
   "id": "berserker-boss-a",
-  "idle": "rolls an iron ball under his bare foot",
-  "hurt": "tips backward, dragged by his swinging iron balls",
-  "debuffed": "stoops, both arms pinned down by the iron balls",
-  "cry": "hoists both iron balls overhead, roaring",
-  "blow": "claps both chained iron balls together before him",
-  "defeated": "slumps seated between two half-sunk iron balls"
+  "idle": "drags both iron balls closer, wrist chains scraping",
+  "hurt": "doubles over, crossed chest chains bursting a link",
+  "debuffed": "sways, wrist chains tangled, balls knocking his shins",
+  "cry": "wrenches at his padlocked chest chains, bellowing",
+  "blow": "brings both chained iron balls crashing down overhead",
+  "defeated": "lies face down, arms stretched toward his iron balls"
  },
  {
   "id": "berserker-boss-b",
-  "idle": "drags one saw-edge slowly along her tusk",
-  "hurt": "snarls through it, bone beads bursting loose",
-  "debuffed": "reels, both saw-swords dragging furrows behind her",
-  "cry": "saws her two blades together, screaming through sparks",
-  "blow": "rips both saw-swords outward from a crossed guard",
-  "defeated": "kneels dead still, propped between two planted swords"
+  "idle": "saws at a collar chain with her blade",
+  "hurt": "thrown back, four collar chains whipping her face",
+  "debuffed": "staggers, collar chains caught in her saw teeth",
+  "cry": "bites a snapped collar chain, swords spread, growling",
+  "blow": "rips both saw-swords outward, snapped chains flying",
+  "defeated": "sprawls on her back, four chains spread like spokes"
  },
  {
   "id": "sniper-normal-a",
@@ -244,12 +244,12 @@
  },
  {
   "id": "sniper-elite-b",
-  "idle": "sits on his iron ball, bow upright",
-  "hurt": "is flung back, ankle chain snapping taut",
-  "debuffed": "drags the iron ball, bow trailing behind",
-  "cry": "plants a foot on the iron ball, shouting",
-  "blow": "shoots skyward, leaning back against his chain",
-  "defeated": "lies stretched at chain's end, bow across him"
+  "idle": "hauls the iron ball closer, bow on shoulder",
+  "hurt": "topples over his iron ball, ankle chain twisting",
+  "debuffed": "clings to his tall bow, shackled leg trailing",
+  "cry": "kicks the ankle chain taut, bow thrust high",
+  "blow": "looses the towering bow, leaning against his chain",
+  "defeated": "sits slumped against the iron ball, bow fallen"
  },
  {
   "id": "sniper-boss-a",
@@ -280,12 +280,12 @@
  },
  {
   "id": "shooter-normal-b",
-  "idle": "smooths an arrow's fletching between his lips",
-  "hurt": "twists in midair, sash ripping, sandal lost",
-  "debuffed": "strains to bend a bow gone stiff",
-  "cry": "drums an arrow against his iron collar",
-  "blow": "looses an arrow while skidding on one knee",
-  "defeated": "kneels folded over his empty quiver"
+  "idle": "tugs at his neck chain, arrow already nocked",
+  "hurt": "curls up, neck chain slapping, arrows spilling",
+  "debuffed": "stands bent double, neck chain snagged at his belt",
+  "cry": "rattles the bow on its wrist chain, shouting",
+  "blow": "looses an arrow mid-skid, neck chain swinging",
+  "defeated": "lies crumpled, shackled wrist hanging from the bow"
  },
  {
   "id": "shooter-elite-a",
@@ -316,12 +316,12 @@
  },
  {
   "id": "shooter-boss-b",
-  "idle": "balances the gilded bow on one raised foot",
-  "hurt": "bends backward, feathered armlet bursting into plumes",
-  "debuffed": "wobbles on tiptoe, three arrows drooping",
-  "cry": "catches a thrown arrow between her teeth",
-  "blow": "looses three fanned arrows from a deep backbend",
-  "defeated": "lies in a dancer's split, brow on her knee"
+  "idle": "draws her ankle chain taut with one pointed toe",
+  "hurt": "pitches forward, lead chain flying over her ears",
+  "debuffed": "knees buckling, ankle chain knotted, gilded bow drooping",
+  "cry": "cracks her collar lead like a whip, chin high",
+  "blow": "looses three arrows from a backbend, lead chain sweeping",
+  "defeated": "lies on her side, lead chain draped over bow"
  },
  {
   "id": "thrower-normal-a",
@@ -343,12 +343,12 @@
  },
  {
   "id": "thrower-elite-a",
-  "idle": "sights down a javelin, checking it is straight",
-  "hurt": "drops to one knee, brass breastplate caving in",
-  "debuffed": "squints past a wavering javelin, small shield sagging",
-  "cry": "drums a javelin shaft against her brass shin guard",
-  "blow": "skewers downward with a heavy javelin held short",
-  "defeated": "sits slumped, small brass shield covering her face"
+  "idle": "tugs her shield against its belt chain, javelin shouldered",
+  "hurt": "number plate flies up, chained shield yanked hipward",
+  "debuffed": "leans on a javelin, dragging her chained ankle",
+  "cry": "bangs a javelin against her iron number plate",
+  "blow": "skewers downward with a heavy javelin, belt chain straining",
+  "defeated": "lies prone over her javelins, gang chain trailing"
  },
  {
   "id": "thrower-elite-b",
@@ -361,12 +361,12 @@
  },
  {
   "id": "thrower-boss-a",
-  "idle": "picks barnacles off his propped anchor",
-  "hurt": "staggers, barnacled shoulder plate cracking in half",
-  "debuffed": "hangs over the anchor as if seasick",
-  "cry": "kisses the rusted anchor, then bellows over it",
-  "blow": "hurls the anchor overhead at the chain's end",
-  "defeated": "lies on his back, anchor resting on his belly"
+  "idle": "hauls the anchor chain in over his shoulder",
+  "hurt": "iron girdle wrenched sideways, anchor chain lashing",
+  "debuffed": "bends backward, girdle dragged down by the anchor",
+  "cry": "shakes the anchor chain in both fists, thundering",
+  "blow": "hurls the anchor overhead to the chain's end",
+  "defeated": "lies face down, anchor chain heaped over his back"
  },
  {
   "id": "thrower-boss-b",
@@ -406,12 +406,12 @@
  },
  {
   "id": "alchemist-elite-b",
-  "idle": "holds an amber flask up, checking its clarity",
-  "hurt": "arches away, flask bursting, skirt hem alight",
-  "debuffed": "sways, shielding a flask's dying blue flame",
-  "cry": "clashes two flasks together, blue fire leaping",
+  "idle": "swirls a belt flask, its short chain pulled tight",
+  "hurt": "collar chain jerks, flasks shattering along her belt",
+  "debuffed": "stoops, flask-heavy belt dragging her collar down",
+  "cry": "rattles a flaming flask across her muzzle bars",
   "blow": "lashes a flaming flask down on its chain",
-  "defeated": "lies curled around her last unbroken flask"
+  "defeated": "slumps on her knees, chained flasks guttering out"
  },
  {
   "id": "alchemist-boss-a",
@@ -487,21 +487,21 @@
  },
  {
   "id": "area-damage-wizard-normal-a",
-  "idle": "strains his neck against the collar, chains humming",
-  "hurt": "crumples sideways, wrist chains whipping, trousers ripping",
-  "debuffed": "drags dead, sparkless chains, shoulders sunken",
-  "cry": "bites a crackling chain, eyes blazing blue",
+  "idle": "steadies his plank yoke, sparks crawling along dragging chains",
+  "hurt": "heavy yoke spins him round, wrist chains flailing",
+  "debuffed": "bows under the yoke, wrist chains fizzling out",
+  "cry": "clashes both wrist chains overhead, lightning flashing",
   "blow": "lashes both lightning chains down together",
-  "defeated": "lies smoking, a last spark on his cuffs"
+  "defeated": "lies propped on his yoke, broken chains dark"
  },
  {
   "id": "area-damage-wizard-normal-b",
-  "idle": "heats her iron collar's rim with a fingertip",
-  "hurt": "whirls half around, chest wrap fraying, flames guttering",
-  "debuffed": "stumbles, damp smoke coughing from her mouth",
-  "cry": "throws both arms wide, flames roaring off her palms",
-  "blow": "pushes a wave of flame out along the ground",
-  "defeated": "lies on scorched ground, palms still smouldering"
+  "idle": "swishes her clamped tail, palms glowing, chains scraping",
+  "hurt": "topples backward, collar chain jerking her ankles up",
+  "debuffed": "hunches, clamped tail dragging, palms only smoking",
+  "cry": "stamps her ankle chains taut, palms flaring upward",
+  "blow": "pushes low flames outward, ankle chains pulled taut",
+  "defeated": "lies curled around her clamped tail, palms smouldering"
  },
  {
   "id": "area-damage-wizard-elite-a",
@@ -514,12 +514,12 @@
  },
  {
   "id": "area-damage-wizard-elite-b",
-  "idle": "sits on his upturned hammer, crumbling a stone",
-  "hurt": "rocks backward, chips flying from his hammer",
-  "debuffed": "heaves at a hammer that will not lift",
-  "cry": "raises his glowing hammer overhead, pebbles floating up",
-  "blow": "pounds the stone hammer straight into the ground",
-  "defeated": "lies slumped over his hammer, its cracks gone dark"
+  "idle": "winds the wrist chain around his hammer's haft",
+  "hurt": "falls seated on his iron ball, hammer chain jerking",
+  "debuffed": "trudges bent, iron ball and chained hammer dragging",
+  "cry": "strikes his iron ball like a bell, hammer glowing",
+  "blow": "pounds the stone hammer down, wrist chain jerking taut",
+  "defeated": "lies draped across his iron ball, hammer dark"
  },
  {
   "id": "area-damage-wizard-boss-a",
@@ -532,12 +532,12 @@
  },
  {
   "id": "area-damage-wizard-boss-b",
-  "idle": "twirls one red-hot link around her wrist",
-  "hurt": "trips from her dance, hot links scattering",
-  "debuffed": "wavers dizzily as cooling links drop around her",
-  "cry": "bows to the stands, links blazing behind her",
-  "blow": "pirouettes, flinging the burning ring wide",
-  "defeated": "lies as if after a final bow, links grey"
+  "idle": "stretches a glowing forearm chain between her hands",
+  "hurt": "folds over her waist chain, hot links bursting outward",
+  "debuffed": "droops, forearm shackles dragging, links dulling to grey",
+  "cry": "flings her shackled arms high, links flaring white",
+  "blow": "pirouettes, snapped chains flinging the burning ring wide",
+  "defeated": "lies wrapped in her waist chain, cold links scattered"
  },
  {
   "id": "single-target-wizard-normal-a",
@@ -568,12 +568,12 @@
  },
  {
   "id": "single-target-wizard-elite-b",
-  "idle": "turns a molten glass bead above her glove",
-  "hurt": "flinches through a burst of green glass splinters",
-  "debuffed": "clutches her glove as the clouded spear sinks",
-  "cry": "rings her glass spear with a fingernail",
-  "blow": "shoves the floating glass spear off her palm",
-  "defeated": "lies amid green shards and spilled sand"
+  "idle": "shifts the yoke's weight, glass spear hovering ready",
+  "hurt": "yoke splinters at one end, green glass spraying",
+  "debuffed": "yoke tips her sideways, glass spear sagging soft",
+  "cry": "knocks her yoke against the spear, ringing it",
+  "blow": "swings her yoke round, launching the floating glass spear",
+  "defeated": "kneels, yoke end propped on the ground, spear shattered"
  },
  {
   "id": "single-target-wizard-boss-a",
@@ -586,21 +586,21 @@
  },
  {
   "id": "single-target-wizard-boss-b",
-  "idle": "claws at his rune collar, black fire simmering",
-  "hurt": "wrenches sideways, wrist cuff shattering, black fire scattering",
-  "debuffed": "crouches, collar dragging his horned head down",
-  "cry": "snaps his chain belt taut, roaring black smoke",
-  "blow": "heaves the black fireball from his chest",
-  "defeated": "lies as a cooling hulk, collar cracked open"
+  "idle": "rolls black fire between his claws, chest chains creaking",
+  "hurt": "arches against his chest chains, black fire blowing back",
+  "debuffed": "clutches his flaring collar, black fire shrinking small",
+  "cry": "swells his chest, crossed chains groaning, runes blazing",
+  "blow": "heaves the black fireball forward, chest chains straining",
+  "defeated": "lies chained and smoking, collar runes gone dark"
  },
  {
   "id": "frontline-mage-normal-a",
-  "idle": "circles warily, burning sword held low",
-  "hurt": "blocks with her brass guard, sparks showering",
-  "debuffed": "flinches from her own flame, now licking backward",
-  "cry": "slaps the burning blade against her brass guard",
-  "blow": "carves a burning uppercut with the short sword",
-  "defeated": "lies beside her sword, one small flame left"
+  "idle": "warms her iron collar's spikes over the burning blade",
+  "hurt": "reels, collar lead wrapping round her scorched skirt",
+  "debuffed": "drags her guttering sword along by its hilt chain",
+  "cry": "sets her own chain-wrapped sword arm ablaze",
+  "blow": "carves a burning uppercut, hilt chain pulling taut",
+  "defeated": "lies face down, chained wrist beside the smoking sword"
  },
  {
   "id": "frontline-mage-normal-b",
@@ -622,12 +622,12 @@
  },
  {
   "id": "frontline-mage-elite-b",
-  "idle": "licks salt off his blade, grimacing",
-  "hurt": "ploughs backward, salt crystals bursting off him",
-  "debuffed": "wilts, parched, under a blade overgrown with salt",
-  "cry": "crunches a salt crystal between his fangs",
-  "blow": "swings the salt-crusted sword around like a pickaxe",
-  "defeated": "lies slumped over a heap of crumbled salt"
+  "idle": "scrapes his cage muzzle with a salt crystal",
+  "hurt": "ploughs backward, rope harness fraying, salt crystals bursting",
+  "debuffed": "strains at a sword salted fast to his shackles",
+  "cry": "stomps salt crystals to powder, ankle chain leaping",
+  "blow": "swings the salt-crusted sword low, ankle chain dragging",
+  "defeated": "lies slumped over crumbled salt, muzzle strap broken"
  },
  {
   "id": "frontline-mage-boss-a",
@@ -640,21 +640,21 @@
  },
  {
   "id": "frontline-mage-boss-b",
-  "idle": "whets one red blade slowly along the other",
-  "hurt": "snarls as her shoulder guard bursts apart",
-  "debuffed": "staggers, both blood blades dripping away like wax",
-  "cry": "howls, igniting both red blades from their hilts",
-  "blow": "chops both red blades down in a falling leap",
-  "defeated": "lies on her back, empty gold hilts beside her"
+  "idle": "rests her locked helm against the molten blade's hilt",
+  "hurt": "rocks back, helm bars bending, ankle ball dragged along",
+  "debuffed": "hunches, forearms chained to a blade cooling black",
+  "cry": "raises the greatsword, molten drops raining on her helm",
+  "blow": "hauls the molten greatsword overhead in a dripping arc",
+  "defeated": "kneels, forearms still chained to the cold greatsword"
  },
  {
   "id": "support-mage-normal-a",
-  "idle": "shelters a small light between her palms",
-  "hurt": "crumples to one side, golden light spilling away",
-  "debuffed": "shakes her cupped hands, the glow nearly out",
-  "cry": "presses golden light to her collar, chin raised",
-  "blow": "pushes a swell of golden light forward",
-  "defeated": "lies face down, dark empty palms turned up"
+  "idle": "shelters a small light beneath her hanging wrist chain",
+  "hurt": "crumples around her waist rope, golden light spilling",
+  "debuffed": "sinks under her big shackles, cupped glow nearly out",
+  "cry": "lifts her light high, shackle chain shining gold",
+  "blow": "pushes a swell of golden light forward, chain swinging",
+  "defeated": "lies curled round her shackled hands, one glimmer left"
  },
  {
   "id": "support-mage-normal-b",
@@ -676,12 +676,12 @@
  },
  {
   "id": "support-mage-elite-b",
-  "idle": "hums low, tapping time with his staff",
-  "hurt": "staggers as a brass shield shatters before him",
-  "debuffed": "grips his collar, mouth open, no song coming",
-  "cry": "pounds his painted chest, bellowing one long note",
-  "blow": "sweeps the staff wide, sending shields to fellows",
-  "defeated": "kneels bowed among fallen, dull brass shields"
+  "idle": "hums low, plucking a neck chain like a harp string",
+  "hurt": "staggers over his ankle balls, a brass shield shattering",
+  "debuffed": "clutches his riveted collar, voiceless, shields sinking",
+  "cry": "sings one vast note, all four neck chains trembling",
+  "blow": "sweeps the brass staff wide, shining shields flying out",
+  "defeated": "kneels against his staff, neck chains slack, shields dull"
  },
  {
   "id": "support-mage-boss-a",
@@ -721,12 +721,12 @@
  },
  {
   "id": "witch-shaman-elite-a",
-  "idle": "watches a black word crawl round his wrist",
-  "hurt": "jolts sideways, letters knocked loose from his skin",
-  "debuffed": "sways as ink runs shapeless down his arms",
-  "cry": "opens his mouth, black words pouring out",
-  "blow": "streams burning black words from outstretched fingertips",
-  "defeated": "lies curled up, dead black letters heaped over him"
+  "idle": "watches a black word crawl along his wrist chain",
+  "hurt": "jolts sideways, iron hoop twisting, letters shaken loose",
+  "debuffed": "sways as ink runs shapeless down his long chains",
+  "cry": "burns black words out through his muzzle's iron plate",
+  "blow": "sweeps a shackled arm across, streaming burning black words",
+  "defeated": "lies curled in his chains, dead letters heaped over"
  },
  {
   "id": "witch-shaman-elite-b",
@@ -775,12 +775,12 @@
  },
  {
   "id": "animal-master-elite-a",
-  "idle": "leans his forehead against the bison's brow",
-  "hurt": "clings to the rearing bison's shaggy mane, kilt tearing",
-  "debuffed": "holds up the stumbling bison with his shoulder",
-  "cry": "paws the ground barefoot in time with the bison",
-  "blow": "charges shoulder to shoulder with the bison",
-  "defeated": "lies back to back with the fallen bison"
+  "idle": "leans his yoke on the bison's brow, chain sagging",
+  "hurt": "is yanked sideways by the rearing bison's yoke chain",
+  "debuffed": "stumbles on, towed by the plodding bison's chain",
+  "cry": "beats his mace on his yoke, the bison bellowing",
+  "blow": "swings the iron mace, dragged by the charging bison",
+  "defeated": "lies yoked against the fallen bison, chain slack between"
  },
  {
   "id": "animal-master-elite-b",
@@ -811,21 +811,21 @@
  },
  {
   "id": "monk-normal-a",
-  "idle": "bites his hand ropes tighter, bouncing lightly",
-  "hurt": "buckles over a body blow, waistband rope snapping",
-  "debuffed": "swings at empty air, eyes swimming",
-  "cry": "slaps his own jaw, daring a punch",
-  "blow": "whips a rope-wrapped hook around at jaw height",
-  "defeated": "lies knocked out flat, rope trailing from fists"
+  "idle": "sways on guard, wrist chain swinging between raised fists",
+  "hurt": "buckles over a body blow, collar rope whipping up",
+  "debuffed": "punches empty air, tugged off balance by his chain",
+  "cry": "snaps the wrist chain taut across his bare chest",
+  "blow": "whips a rope-wrapped hook around, wrist chain trailing",
+  "defeated": "lies knocked out flat, wrist chain across his chest"
  },
  {
   "id": "monk-normal-b",
-  "idle": "stretches into a deep split, tail curling",
-  "hurt": "lands on her tail, saffron trouser leg split",
-  "debuffed": "crouches wheezing, tail limp, a hand on her ribs",
-  "cry": "stamps one bare heel, tail bristling",
-  "blow": "drops one straight heel down like an axe",
-  "defeated": "lies curled on her side, tail over shins"
+  "idle": "balances on one leg, snapped ankle chain dangling",
+  "hurt": "lands on her tail, wrists wrenching at iron belt",
+  "debuffed": "crouches wheezing, tail limp, heavy ankle shackles splayed",
+  "cry": "drums her shackled heels, tail bristling, chains hopping",
+  "blow": "drives both shackled heels forward in a flying kick",
+  "defeated": "lies curled on her side, wrists still belted"
  },
  {
   "id": "monk-elite-a",
@@ -838,21 +838,21 @@
  },
  {
   "id": "monk-elite-b",
-  "idle": "rolls her neck, tightening an elbow wrap with teeth",
-  "hurt": "skids on her knees, elbow wraps tearing",
-  "debuffed": "holds her spinning head between both elbows",
-  "cry": "smacks her own forehead with an open palm",
-  "blow": "swings one wrapped elbow across at jaw height",
-  "defeated": "sits slumped, forehead sunk on her wrapped knees"
+  "idle": "gnaws at the short chains holding her wrists",
+  "hurt": "skids on her knees, shoulder harness rings snapping off",
+  "debuffed": "reels dizzily, hanging by both wrists from her collar",
+  "cry": "bashes her forehead against her own chained fists",
+  "blow": "rams her scarred forehead forward, collar chains jolting",
+  "defeated": "lies toppled on her brow, wrists chained beneath her"
  },
  {
   "id": "monk-boss-a",
-  "idle": "thumbs a beaten rival's collar on his belt",
-  "hurt": "gives one step, rivals' collars breaking loose",
-  "debuffed": "coughs thin grey breath into his fist",
-  "cry": "lifts a rival's open collar toward the squad",
-  "blow": "swings both clasped, glowing fists down overhead",
-  "defeated": "lies on his side among beaten rivals' collars"
+  "idle": "breathes gold over scarred knuckles, arm chains hanging heavy",
+  "hurt": "gives one step, arm chains lashing, belt collars scattering",
+  "debuffed": "coughs grey breath, bowed under his three collars",
+  "cry": "lifts a rival's open collar high, arm chain dragging",
+  "blow": "drives one glowing fist straight out, arm chain dragging",
+  "defeated": "kneels, knuckles down, among rivals' collars and slack chains"
  },
  {
   "id": "monk-boss-b",

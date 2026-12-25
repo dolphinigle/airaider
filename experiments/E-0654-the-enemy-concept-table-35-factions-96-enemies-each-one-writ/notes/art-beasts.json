@@ -1,46 +1,31 @@
 [
  {
-  "id": "sniper-boss-a",
-  "windup": {
-   "was": "He lies flat on his belly, propped up on his elbows, long rifle tilted upward, leaning back to the left.",
-   "why": "Lying flat on his belly, he cannot also lean back left"
-  },
+  "id": "alchemist-normal-a",
   "attack": {
-   "was": "He lies flat on his belly, firing his long rifle straight to the right, coldly sighting along it.",
-   "why": "goes with the other half"
+   "was": "It stands on its forepaws, rump thrust far out to the right, tail flung up, glaring upside down.",
+   "why": "The spray is missing; only a handstand is left of the idea"
   },
-  "grip": {
-   "was": "both hands",
-   "why": "goes with the other half"
-  }
- },
- {
-  "id": "support-mage-boss-a",
-  "idle": {
-   "was": "He stands tall with one front hoof raised, antlers high, calm and majestic.",
-   "why": "Lost its idea: no golden motes drifting between his tines"
-  }
- },
- {
-  "id": "support-mage-boss-b",
-  "idle": {
-   "was": "It chews slowly on a hanging fern, neck half raised, frowning heavily at its enemies.",
-   "why": "Orbiting amber shell is lost; hanging fern reads as scenery"
-  }
- },
- {
-  "id": "witch-shaman-normal-b",
   "windup": {
-   "was": "It crouches back to the left on its hind legs, muzzle reared high, green flame flickering between its teeth.",
-   "why": "19 words, not 8 to 16; say less"
-  },
-  "attack": {
-   "was": "It lunges to the right, neck stretched out, spitting a cold green flame from its snapping jaws.",
+   "was": "It tips up onto its forepaws, leaning left, hind legs tucked and plumed tail curled tight.",
    "why": "goes with the other half"
   },
   "grip": {
    "was": "body",
    "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "sniper-normal-a",
+  "idle": {
+   "was": "It rolls a big river stone around in its bulging pouch, eyeing the right with a stern sidelong look.",
+   "why": "19 words, not 8 to 16; say less"
+  }
+ },
+ {
+  "id": "alchemist-normal-b",
+  "defeated": {
+   "was": "It lies curled up in a ball round its own long arms, eyes closed, in a small green puddle.",
+   "why": "19 words, not 8 to 16; say less"
   }
  }
 ]

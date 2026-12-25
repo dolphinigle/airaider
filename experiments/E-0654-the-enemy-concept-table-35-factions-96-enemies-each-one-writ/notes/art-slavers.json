@@ -1,33 +1,23 @@
 [
  {
-  "id": "balanced-fighter-boss-a",
-  "debuffed": {
-   "was": "He sinks to one knee behind his hooked shield, leaning on it, breathing hard, still glaring.",
-   "why": "Down on one knee; debuffed must still be on his feet"
-  }
- },
- {
   "id": "alchemist-elite-b",
-  "debuffed": {
-   "was": "She sways on weak knees, hunched around a flask, shielding its mouth with her hand.",
-   "why": "dying blue flame is gone, so shielding the flask means nothing"
-  }
- },
- {
-  "id": "support-mage-normal-b",
-  "idle": {
-   "was": "He runs the braid of his coiled whip slowly through his fingers, sneering to the right.",
-   "why": "idea lost: no sparks, no plucking, only handling a whip"
+  "torn": {
+   "was": "corset laces burst and one side hanging open, short skirt ripped to the hip, one long glove shredded",
+   "why": "Corset hanging open on one side can leave her bust bare"
   }
  },
  {
   "id": "sniper-elite-a",
   "attack": {
-   "was": "She lunges to the right, both hands hauling the taut rope, the barbed harpoon jerking back.",
-   "why": "Hauls the harpoon back while lunging right; the blow goes backward"
+   "was": "She lunges to the right, harpoon gun thrust out, the barbed harpoon flying close ahead on its taut rope.",
+   "why": "idea hauls the harpoon back; sentence shoots it out instead"
+  },
+  "torn": {
+   "was": "vest torn away on one side, rope harness snapped, breeches ripped up one hip",
+   "why": "vest torn away on one side can leave her bust bare"
   },
   "windup": {
-   "was": "She twists far to the left, both hands drawing the rope back high, the barbed harpoon close.",
+   "was": "She twists far back to the left, the loaded harpoon gun drawn back in both hands, staring eagerly.",
    "why": "goes with the other half"
   },
   "grip": {
@@ -36,24 +26,262 @@
   }
  },
  {
+  "id": "thrower-elite-a",
+  "torn": {
+   "was": "brass breastplate split and hanging off one shoulder, leather skirt ripped up one side, shield rim broken",
+   "why": "split breastplate hanging off one shoulder can leave her bust bare"
+  },
+  "idle": {
+   "was": "She tugs her small shield against its short belt chain, a heavy javelin on her shoulder, simmering with hate.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "windup": {
+   "was": "She rears back to the left, a heavy javelin raised high, point down to the right, belt chain straining.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "She lunges to the right and drives the heavy javelin down at full reach, belt chain taut, snarling.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "shooter-normal-b",
+  "defeated": {
+   "was": "He lies crumpled on his side, his shackled wrist hanging limply from the upright bow.",
+   "why": "nothing holds the bow upright, so his wrist cannot hang from it"
+  },
+  "windup": {
+   "was": "He skids with his weight far back to the left, horn bow fully drawn to the right, neck chain swinging.",
+   "why": "20 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "He pitches forward to the right, bow arm at full stretch, the arrow just leaving the string, terrified.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "left hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "guardian-elite-a",
+  "torn": {
+   "was": "brass arm plates broken off, leather kilt ripped high on one side, chest band frayed but covering",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  }
+ },
+ {
+  "id": "rogue-elite-b",
+  "torn": {
+   "was": "crimson skirt torn to short strips, brass scale top broken at one shoulder but covering, one wrist chain snapped",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  }
+ },
+ {
+  "id": "balanced-fighter-elite-b",
+  "torn": {
+   "was": "rope harness burst and hanging loose, brass shoulder guard broken off, loincloth ripped short at one side",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  }
+ },
+ {
+  "id": "berserker-normal-b",
+  "torn": {
+   "was": "rope harness snapped and dangling, chest wrap frayed but still covering, loincloth torn high at one hip",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  }
+ },
+ {
+  "id": "berserker-elite-b",
+  "torn": {
+   "was": "shoulder harness snapped open, leather top ripped at the side but still covering, hip cloth in shreds",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  },
+  "windup": {
+   "was": "She coils back to the left, her right claw raised high behind her head, hissing.",
+   "why": "leave out \"right claw\""
+  },
+  "attack": {
+   "was": "She springs to the right, raking her right claw diagonally down, both collar chains trailing behind.",
+   "why": "leave out \"right claw\""
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "berserker-boss-b",
+  "torn": {
+   "was": "hide harness snapped, chest band ripped at the edge but still covering, loincloth torn to a short rag",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  }
+ },
+ {
+  "id": "sniper-elite-b",
+  "windup": {
+   "was": "He leans far back to the left against his taut ankle chain, towering longbow fully drawn, arrow aimed right.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "He lunges to the right behind the towering longbow, string hand flung back, the arrow just leaving the bow.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "grip": {
+   "was": "left hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
   "id": "shooter-boss-a",
   "idle": {
-   "was": "He smooths his silver hair, admiring himself in one polished pistol barrel, the other pistol held ready.",
-   "why": "Needs three hands: smoothing hair, mirror pistol, other pistol held ready"
+   "was": "He smooths back his silver hair, smugly admiring himself in one raised pistol's barrel, the other pistol in his belt.",
+   "why": "20 words, not 8 to 16; say less"
+  }
+ },
+ {
+  "id": "shooter-boss-b",
+  "attack": {
+   "was": "She snaps forward to the right, bow at full reach, three arrows leaving it together, lead chain sweeping behind.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "torn": {
+   "was": "crimson skirt ripped to the hip, one shoulder of the spangled top torn away, waist hoop broken open",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  },
+  "windup": {
+   "was": "She bends far backward to the left, gilded bow fully drawn with three arrows fanned on the string.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "left hand",
+   "why": "goes with the other half"
   }
  },
  {
   "id": "thrower-elite-b",
   "defeated": {
-   "was": "He lies flat on his belly, jaws hanging open, tail limp around the iron ball.",
-   "why": "Lost its idea: no cold forge, no smoke leaving his jaws"
+   "was": "He lies slumped on his belly like a cold forge, a last wisp of smoke leaving his open jaws.",
+   "why": "19 words, not 8 to 16; say less"
+  }
+ },
+ {
+  "id": "thrower-boss-a",
+  "attack": {
+   "was": "He throws himself to the right, both hands on the taut chain, the whole anchor crashing down close in front.",
+   "why": "20 words, not 8 to 16; say less"
+  },
+  "torn": {
+   "was": "rope harness snapped off one shoulder, grey kilt ripped to a short rag, iron collar cracked open",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  },
+  "windup": {
+   "was": "He leans far back to the left, heaving the huge anchor up behind his head with both hands.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
   }
  },
  {
   "id": "area-damage-wizard-normal-b",
-  "debuffed": {
-   "was": "She stumbles forward, coughing damp grey smoke from her mouth, her tail dragging limp.",
-   "why": "leave out \"smoke\""
+  "torn": {
+   "was": "strap skirt ripped open at one hip, chest wrap frayed at the edge, one sandal flying off",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  }
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "torn": {
+   "was": "one end of the yoke broken off, strap skirt torn open at the hip, chest wrap ripped at the side",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  }
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "torn": {
+   "was": "breastplate cracked open at one side, leather skirt straps torn away over one thigh, helm bars bent",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  }
+ },
+ {
+  "id": "support-mage-normal-b",
+  "idle": {
+   "was": "He plucks a stray golden spark off the braid of his long whip, sneering to the right.",
+   "why": "leave out \"spark\""
+  }
+ },
+ {
+  "id": "support-mage-elite-b",
+  "attack": {
+   "was": "He sweeps the brass staff out to the right in both hands, brass shields flying just ahead of it.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "windup": {
+   "was": "He turns away to the left, the brass staff drawn back high in both hands, shields gathered close.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "windup": {
+   "was": "He coils to the left, one shackled arm drawn back across his body, black words gathering at his fingertips.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "torn": {
+   "was": "one trouser leg ripped away to the thigh, waistband torn at one hip, chest tag broken off",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  },
+  "attack": {
+   "was": "He flings the shackled arm out to the right, burning black words streaming from his fingertips, chain swinging.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "monk-normal-b",
+  "windup": {
+   "was": "She springs up leaning back to the left, both knees tucked tight to her chest, wrists at her belt.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "She flies feet first to the right, driving both shackled heels out in a kick, wrists at her belt.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "monk-boss-a",
+  "attack": {
+   "was": "He drives the same fist straight out to the right in a huge punch, its arm chain dragging behind.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "torn": {
+   "was": "belt broken with its collars flying off, trousers ripped open along one thigh, one trouser leg gone",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  },
+  "windup": {
+   "was": "He sinks back to the left, one bare fist drawn far behind him, its arm chain dragging.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
   }
  }
 ]

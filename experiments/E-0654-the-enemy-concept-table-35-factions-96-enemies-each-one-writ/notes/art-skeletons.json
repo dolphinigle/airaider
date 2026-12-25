@@ -2,11 +2,11 @@
  {
   "id": "witch-shaman-normal-b",
   "attack": {
-   "was": "She lunges right and whips the spindle out at full reach, its red thread looping close ahead.",
+   "was": "It lunges right and whips the spindle out at full reach, red thread trailing, spiteful.",
    "why": "idea yanks the thread back; sentence whips the spindle out instead"
   },
   "windup": {
-   "was": "She twists back to the left, hunched low, the spindle raised high behind her shoulder.",
+   "was": "It coils far to the left, spindle drawn back high, the red thread wound close.",
    "why": "goes with the other half"
   },
   "grip": {
@@ -15,10 +15,157 @@
   }
  },
  {
-  "id": "witch-shaman-boss-b",
+  "id": "shooter-normal-b",
+  "windup": {
+   "was": "It crouches with its back to the right, coiled low, horn bow and arrow hugged close.",
+   "why": "the body coils away to the left"
+  },
+  "attack": {
+   "was": "It twists around and shoots the horn bow right over its shoulder, the arrow just ahead.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "left hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "thrower-elite-b",
+  "windup": {
+   "was": "It coils to the left on one leg, a steel ring spinning on one finger held high behind it.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "It sweeps into a deep lunge right, the steel ring just flying off its outstretched finger bone.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "windup": {
+   "was": "It hovers twisted far to the left, right arm drawn back high, bone splinters bunched tightly around the hand.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "It hurls itself to the right, right arm whirled out flat, a sweep of bone splinters flying off the hand.",
+   "why": "20 words, not 8 to 16; say less"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "windup": {
+   "was": "It crouches low to the left, the staff drawn back past its hip in both hands, tip up, aiming grimly.",
+   "why": "20 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "It lunges far to the right and thrusts the levelled staff out in both hands like a pike.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "windup": {
+   "was": "It coils away to the left, the open fan drawn back high behind its skull in the right hand, aloof.",
+   "why": "20 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "It sweeps forward to the right, flicking the open fan out at full reach in the right hand, sleeve streaming.",
+   "why": "20 words, not 8 to 16; say less"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "idle": {
+   "was": "It stands stiffly upright and holds out its limp hand with the huge ruby ring to be kissed, haughty.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "hurt": {
+   "was": "It bends stiffly backward, outraged, as its tall mitre splits in two and gold embroidery rips off its cope.",
+   "why": "19 words, not 8 to 16; say less"
+  },
   "defeated": {
-   "was": "It lies limp in a low, loose heap, bronze rings rolled off its bones.",
-   "why": "idea is uncoiled in a long line; sentence shows a heap"
+   "was": "It lies flat under its spread cope, only the skull and one limp hand with the ruby ring showing.",
+   "why": "19 words, not 8 to 16; say less"
+  }
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "hurt": {
+   "was": "It shields the lens against its ribs with its curled body as the collar snaps and crystal chips fly.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "cry": {
+   "was": "It holds the lens high in one hand and draws a long falling line with the other, coldly threatening.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "It lunges to the right and stabs the long-handled lens out at full reach in both hands, coldly intent.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "windup": {
+   "was": "It twists back to the left, the long-handled lens drawn up high behind its shoulder in both hands.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "debuffed": {
+   "was": "It leans on the arm of its jade throne on buckling legs, skull drooping, the flat crown slipping off.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "windup": {
+   "was": "It leans far back to the left, a long green spear held high behind its skull in the right hand.",
+   "why": "20 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "It throws its whole body to the right, right palm open at full reach, the green spear just leaving it.",
+   "why": "20 words, not 8 to 16; say less"
+  },
+  "defeated": {
+   "was": "It lies slumped in its broken jade suit at the foot of the throne, the flat crown fallen beside it.",
+   "why": "20 words, not 8 to 16; say less"
+  },
+  "torn": {
+   "was": "jade shoulder plates burst off, chest plates hanging from snapped gold wires, half the bead strings gone",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "animal-master-boss-a",
+  "idle": {
+   "was": "It chips its upright spear's stone head sharp, grimly patient, its huge sabre-toothed cat skeleton sitting close beside it.",
+   "why": "19 words, not 8 to 16; say less"
+  }
+ },
+ {
+  "id": "animal-master-boss-b",
+  "defeated": {
+   "was": "It lies flat along the back of its collapsed crocodile skeleton, arms trailing, the hooked staff fallen beside them.",
+   "why": "19 words, not 8 to 16; say less"
   }
  }
 ]

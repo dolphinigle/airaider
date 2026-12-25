@@ -15,6 +15,7 @@ NOTE['greenskins'] = '\nBody words are for grown bodies of any size: a goblin wo
 NOTE['ensorcelled-thralls'] = '\nEveryone here is of full human size or larger: no goblins or other small folk.'
 KD = ['member', 'sex', 'people', 'body', 'enemy', 'wears', 'colours']; KF = ['who', 'member', 'sex', 'people', 'body', 'look', 'expression', 'clothes', 'weapon', 'colours']; F9 = {k + 'er': k.capitalize() + ' human' for k in ('western', 'eastern', 'northern', 'southern')}
 BODY = {'man': 'bara hunk musclegut bear lean mature slender'.split(), 'woman': 'curvy slender voluptuous athletic thick'.split()}
+GENDER = re.compile(r"\b(he|she|him|his|hers?|m[ae]n|wom[ae]n|lady|lord|queen|king|emperor|empress|princess?|sister|brother|bride|mistress|priestess|sorceress|huntress|\w+(woman|girl|ess of)|hair(ed)?|beard(ed)?|moustache|goatee|braid(s|ed)?|ponytail|curls|wig|gown|corset|bodice|breast (band|wrap))\b", re.I)   # D-1103 point 2378
 def save(o, f): json.dump(o, open(f'{HERE}/{f}', 'w'), indent=1, ensure_ascii=False)
 def brief(i):
     d = D[i]; t = MIXN[d['name']]; z = [x['idea'] for x in Z if i in x['types']]; r = random.Random(i); r.shuffle(z)
@@ -32,11 +33,12 @@ def flaws(x, i, full):
     if (m := re.search(r'\b(missing|lost|lacks?|severed) (an? |his |her |its |left |right |one )*(hand|arm|leg|foot|paw)\b|\b(hand|arm|leg|foot)( is)? missing|peg.?leg|wooden leg|\bone-(armed|legged)|hook for a', s, re.I)): b.append('a limb is missing: ' + m[0])
     if re.search(r'\byouths?\b|youthful|adolescent', s, re.I): b.append('youth: a grown adult')
     if E.BAD.search(s): b.append('word: ' + E.BAD.search(s)[0])
-    if full: b += [f'{k} long' for k, m in (('who', 20), ('look', 32), ('clothes', 28), ('weapon', 14), ('expression', 7)) if n(x[k]) > m] + [f'{k} empty' for k in ('who', 'look', 'expression', 'weapon') if not x[k]]
+    if full: b += [f'{k} long' for k, m in (('who', 20), ('look', 32), ('clothes', 46 if i == 'slavers' else 28), ('weapon', 14), ('expression', 7)) if n(x[k]) > m] + [f'{k} empty' for k in ('who', 'look', 'expression', 'weapon') if not x[k]]
     if re.search(r'\b(long|short|large|tall)[ -](pointed )?ears', s): b.append('ear length')
     if i == 'ensorcelled-thralls' and re.search(r'goblin|homuncul|kobold|\bimps?\b|fairy|dwarf|gnome', s, re.I): b.append('small folk do not belong in this faction; someone else in this place')
     if (m := re.search(r'\b(cuts?|slash\w*|scratch\w*|slic\w+|prick\w*|slits?|pierc\w+) (his|her|their|its)( own)? (\w+ )?(palms?|skin|wrists?|arms?|hands?|veins?|fingers?)\b|(cuts?|whips?|lash\w*|scourg\w+) (him|her)self', s, re.I)): b.append('hurts themselves: ' + m[0])
     if re.search(r'cherub|childlike|babyish|doll-faced', s, re.I): b.append('childlike')
+    if i == 'skeletons' and x['sex'] == 'monster' and (m := GENDER.search(' '.join(str(x.get(k, '')) for k in ('who', 'look', 'expression', 'clothes', 'enemy', 'wears')))): b.append('a skeleton has no gender: ' + m[0])
     if i != 'beasts' and re.search(r'\b(dogs?|hounds?|mastiffs?)\b', s, re.I): b.append('dog')
     return b
 def rows(system, msg, want, keys, i, name, full, effort='medium'):

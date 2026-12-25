@@ -6,7 +6,7 @@ import collections, concurrent.futures as cf, glob, json, os, random, re, sys, s
 L, F, E, P, J, n, HERE, ALL, I = Z.L, Z.F, Z.E, Z.P, Z.J, Z.n, Z.HERE, Z.ALL, Z.I; A, LINES = E.A, E.LINES; os.makedirs(HERE + '/art', exist_ok=True); TMP = '/mnt/work/airaider-splash/pages/art4'; os.makedirs(TMP, exist_ok=True)
 DR = collections.defaultdict(dict)
 def keep(k, a): i = max((i for i in ALL if k.startswith(i + '-')), key=len); DR[i][k[len(i) + 1:]] = {f: a[f] for f in A}
-[keep(k, x['art']) for k, x in J(HERE + '/drawn.json').items() if x['art']]; [keep(x['id'], x) for x in J(HERE + '/pilot-sheets/table/art.json')]
+[keep(k, x['art']) for k, x in J(HERE + '/drawn.json').items() if x['art']]; [keep(x['id'], x) for x in J(HERE + '/pilot-sheets/table/art.json')]; [DR[i].pop(k, None) for i, v in J(HERE + '/rewritten.json').items() for k in v]
 SIM = re.compile(r'\blike (a|an|the|some) ([a-z-]+ ){0,2}?(dog|hound|cat|wolf|bear|horse|bull|bird|crow|snake|spider|baby|child|boy|girl|puppy|doll)s?\b', re.I); FX = re.compile(r'\b(smoke|sparks?|lightning|speed lines|motion lines|shockwave|sound waves?)\b', re.I)
 BACK = re.compile(r'\b(knocked|thrown|flung|hurled|reels?|staggers?|stumbles?|recoils?|jerks?|lurches) (sharply |hard |far |clean |violently )?(back\w*|to the left)', re.I)
 def hard(x, sex):

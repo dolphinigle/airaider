@@ -8,12 +8,13 @@ import collections, concurrent.futures as cf, glob, json, os, re, sys, faction a
 E, P, J, n, HERE = F.E, F.P, F.J, F.n, F.HERE; SP = E.SP; ALL = sorted(F.D); FROM = ['who', 'member', 'sex', 'people', 'body', 'look', 'expression', 'clothes', 'weapon']
 os.makedirs(HERE + '/splash', exist_ok=True); CHART = '\n'.join('- ' + r['name'] + ': ' + r['pose'] for r in J(E.X(213) + '/research/pose-chart.json')['splash'])
 DEAD = 'The dead lurch, stoop, drag a leg, let the head loll and the jaw hang, claw or topple into a blow; never a proud, graceful or charming human pose.'
-KIND = {'zombies': DEAD, 'ghosts': 'Ghosts float and drift; the possessed are pulled about by what is in them.', 'ensorcelled-thralls': 'The spellbound never move of their own will: the magic pulls, lifts, turns or walks them, and the dazed face shows it. The sorcerers are wide awake.', 'eldritch': 'They move wrongly, too slow, too still or too many-limbed, and never comically.', 'constructs': 'Machines crank, slam, swivel and lock.', 'golems': 'Golems are slow and heavy, and nothing stops them.'}
+KIND = {'skeletons': 'A skeleton is bare bones and has no gender: always "it", no hair, no beard, no figure. The living necromancers are people.', 'zombies': DEAD, 'ghosts': 'Ghosts float and drift; the possessed are pulled about by what is in them.', 'ensorcelled-thralls': 'The spellbound never move of their own will: the magic pulls, lifts, turns or walks them, and the dazed face shows it. The sorcerers are wide awake.', 'eldritch': 'They move wrongly, too slow, too still or too many-limbed, and never comically.', 'constructs': 'Machines crank, slam, swivel and lock.', 'golems': 'Golems are slow and heavy, and nothing stops them.'}
 def table(i): return J(f'{HERE}/table/{i}.json')
 def drawn():
     """poses already drawn, by faction and id: the kept pictures, the newest round last"""
     o = collections.defaultdict(dict); K = {d['id'] if isinstance(d, dict) else d for d in J(HERE + '/drawn.json')}
-    for r in ('pilot', 'pilot-dead', 'pilot-types', 'pilot-kinds', 'pilot-again', 'pilot-four', 'pilot-poses', 'pilot-sheets', 'pilot-three', 'pilot-splash'):
+    for r in ('pilot', 'pilot-dead', 'pilot-types', 'pilot-kinds', 'pilot-again', 'pilot-four', 'pilot-poses', 'pilot-sheets', 'pilot-three', 'pilot-splash', 'pilot-one'):
+        if r == 'pilot-one': [o[i].pop(k, None) for i, v in J(HERE + '/rewritten.json').items() for k in v]   # written again after their first picture (redo.py)
         f = f'{HERE}/{r}/table/splash.json'
         for x in J(f) if os.path.exists(f) else []:
             i = max((i for i in ALL if x['id'].startswith(i + '-')), key=len)
