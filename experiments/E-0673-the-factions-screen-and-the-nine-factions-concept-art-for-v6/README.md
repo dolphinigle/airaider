@@ -49,6 +49,10 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 5. ~~Trade war and Cold war (720)~~: dropped, requests have no texts in v6 (point 2598, FT-134).
 6. A sample on the page for the designer, then a home for v6 (v5's one hook a faction is `factions/deals.ts` `HOOK`; notes for the implementor in an FT).
 
+**The trial (2026-12-26, 460 texts, `raw/quests/trial/`):** a cold Opus (low) reader failed 7 of 431 (1.6%) and saw all 20 planted wrong ones; Claude's own read of 70: strong, varied, in voice. Fixed before the bulk: a crash on every second batch; the writers filled the length limit, so each is now told its accepted samples' own mean; all voices wrote one place at the same moment and could not see each other, so each now starts at another place of the ring.
+
+**The bulk, running:** `./run.sh` (log `raw/quests/run.log`; can be started again at any time): write, near-copies out (`checks.py code fix`), a cold reader on **every** text (`checks.py read 0`), what fails is written again; twice round. What was put out: `raw/quests/dropped.jsonl`.
+
 **The wagon picture:** `airaider-events/redraw/n0148-1.png` (3 tries, $0.13); it goes into `pics/` when the designer accepts it.
 
 ## Verdict
