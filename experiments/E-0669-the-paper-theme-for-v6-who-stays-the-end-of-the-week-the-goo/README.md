@@ -22,20 +22,21 @@ Working screens in `mock/play/`, one page: https://claude.ai/artifact/L4we8vZU3c
 
 **Who stays** (`stays.html`, `#captive`, `#marked`, `#full`): the unit page's own left side and facts (its CSS and code are taken out of E-0663 by `people.py`), the list of everybody waiting where Morale stands there. E-0650's forty people with v6 pictures.
 - **A row** starts with a slice of the woodblock strip, so its pattern tells recruit or captive and its colour the rarity; the kind's painted shield stands at the right.
+- The list is a sheet of its own with its own filters (point 2505).
 - *Claude's:* height and body type are on it as on the unit page; "Dismiss all" and the like are the list's first line, only while a filter is on; the attack stays; the drawing is at half strength under the list.
 - Only the wolfkin and the dragonkin women have their drawing yet (FT-127), the others plain tinted paper.
 
-**The end of the week** (`week.html#merc`, `#thrall`, `#calm`): E-0636's settled mock, its code unchanged but for ink colours; `paper.css` takes the panels away (lines part them), v6 faces, a drawing of the company walking home (`draw.py`, $0.07).
+**The end of the week**, drawn anew in the Terror page's look (point 2505; `week.html`, data and pictures from `week.py`): E-0636's settled content and comments, with big v6 paintings for the level-ups in a frame of their rarity, the quest's place as a large picture, painted goods and round building pictures, long bars, coloured icons, the tug of war for Control against Defiance. Three layouts of one code: `#merc` one sheet, `#merc,papers` three sheets, `#merc,many` a sheet for each subject; `#thrall` and `#calm` likewise. When a week is too full, comments go first, then graphs, then the later shortages.
 
-**The goods list** (`goods.html`, `#hidden`): the accepted list's place and size over the fort, which stays dark. v5's 122 goods by maker, the icons the real ones; what runs out or is out also stands in one line at the top; the eye button hides the locked ones (as on Morale); a press opens the good: who makes it, who uses it, the weeks left. The numbers are an example.
+**The goods list, accepted (point 2504)** (`goods.html`, `#hidden`): the accepted list's place and size over the fort, which stays dark. v5's 122 goods by maker, the icons the real ones; what runs out or is out also stands in one line at the top; the eye button hides the locked ones (as on Morale); a press opens the good: who makes it, who uses it, the weeks left. The numbers are an example.
 
-**A small Prestige step** (`step.html`, `#b`, `#c`): E-0662's popup as a paper note between two printed strips in Prestige's violet.
+**A small Prestige step** (`step.html`): the first, a note between two violet strips, was refused (point 2506). Now three printed sheets of its own (`draw.py` `dr-step-*`, $0.32): `#sheetA` laurel on ivory, `#sheetB` printed cloth on lilac, `#sheetC` a fort at sunrise with pennants; add `c-` for two steps in one week.
 
-**Checks:** `mock/look.cjs` (`people`: all forty, nothing cut or overlapping), `look2.cjs` (60 weeks of each company), `look3.cjs`, `contrast.cjs` (every kind of text at least 5 to 1 on its ground).
+**Checks:** `mock/look.cjs` (`people`: all forty, nothing cut or overlapping), `look2.cjs [weeks] [from,to]` (23 more weeks of each company, one sheet with mercs and a sheet for each subject with thralls: nothing cut or overlapping), `look3.cjs`, `contrast.cjs` (every kind of text at least 5 to 1 on its ground).
 
 ## Verdict
 
-Waiting on the designer.
+The goods list is accepted. Waiting: Who stays with its separate list, the end of the week's layout, the Prestige step's sheet.
 
 ## Next
 

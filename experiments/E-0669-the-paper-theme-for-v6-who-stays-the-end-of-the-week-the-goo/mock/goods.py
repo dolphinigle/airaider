@@ -36,6 +36,9 @@ P = glob.glob(X + '/E-0662*/mock/play')[0] + '/'; st = {f: 'data:image/webp;base
 h = open(P + 'step.html').read(); u = open(P + 'ui.js').read(); c = open(P + 'ui.css').read()
 for f, d in st.items(): h = h.replace(f'art/{f}', d); u = u.replace(f'art/{f}', d)
 u = u.replace('src="art/${PIC(c)}.webp"', 'src="${PICS[PIC(c)]}"').replace("const $ = (q", "const PICS = " + json.dumps({k[:-5]: v for k, v in st.items() if k in ('box-2.webp', 'it-potion.webp')}) + ";\nconst $ = (q", 1)
-h = h.replace('href="ui.css">', 'href="step-ui.css"><link rel="stylesheet" href="paper-ground.css"><link rel="stylesheet" href="paper-step.css">').replace('src="ui.js"></script>', 'src="step-ui.js"></script>')
-strip = re.search(r'"wb-merc-4\.webp": "(data:[^"]*)"', open(O + 'strips.js').read())[1]
-open(O + 'step.html', 'w').write(h); open(O + 'step-ui.js', 'w').write(u); open(O + 'step-ui.css', 'w').write(c + f':root{{--strip:url({strip})}}')
+h = h.replace('href="ui.css">', 'href="step-ui.css"><link rel="stylesheet" href="paper-step.css">').replace('src="ui.js"></script>', 'src="step-ui.js"></script>')
+# its three sheets (raw/pics/dr-step-*.png): laurel, cloth, fort
+B = {}
+for k in 'abc': b = io.BytesIO(); Image.open(f'{H}/../raw/pics/dr-step-{k}.png').convert('RGB').resize((1140, 1140), Image.LANCZOS).save(b, 'WEBP', quality=88, method=5); B[k] = base64.b64encode(b.getvalue()).decode()
+h = h.replace('const show = () => {', "document.documentElement.className = 's-' + ('abc'.split('').find(k => HASH.has('sheet' + k.toUpperCase())) ?? 'a');\nconst show = () => {")
+open(O + 'step.html', 'w').write(h); open(O + 'step-ui.js', 'w').write(u); open(O + 'step-ui.css', 'w').write(c + '\n' + '\n'.join(f'.s-{k} #p.panel{{--sheet:url(data:image/webp;base64,{v})}}' for k, v in B.items()))

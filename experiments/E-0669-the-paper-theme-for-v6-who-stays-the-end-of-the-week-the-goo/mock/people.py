@@ -4,6 +4,7 @@ from PIL import Image
 H = os.path.dirname(os.path.abspath(__file__)); X = os.path.dirname(os.path.dirname(H)); U = glob.glob(X + '/E-0663*')[0]; M = json.load(open(glob.glob(X + '/E-0650*/mock/met.json')[0])); O = H + '/play/'; A = U + '/mock/play/art/'
 s = open(U + '/mock/play/merc.html').read(); open(O + 'unit.css', 'w').write(re.search(r'<style>(.*?)</style>', s, re.S)[1]); j = s[s.index('const $ = (q'):s.index('const show = i =>')]; open(O + 'unit.js', 'w').write("// taken from E-0663's merc.html by people.py\nlet SYM = 4, PAT = '2';\n" + j)
 open(O + 'unit.css', 'a').write('\n:root{--paper:' + re.search(r'--paper:(url\(data:image/jpeg;base64,[^)]*\))', open(U + '/mock/play/strokes.js').read())[1] + '}\n') # the paper itself
+open(O + 'paper-ground.css', 'w').write(re.search(r':root\{--paper:url[^}]*\}', open(O + 'unit.css').read())[0].replace('--paper', '--ground'))
 for f in ('deco.js', 'strips.js', 'sans.woff2', 'spectral.woff2'): shutil.copy(f'{U}/mock/play/{f}', O)
 old = {p['n']: p for f, a, b in (('people', 15, -2), ('others', 15, -3)) for p in json.loads(open(f'{U}/mock/play/{f}.js').read()[a:b])}
 W = [dict(u, kind=k) for k, n in (('recruit', 24), ('captive', 16)) for u in M[k][:n]]; new = []; used = {p['pid'] for p in old.values()}
