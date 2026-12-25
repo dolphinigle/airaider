@@ -18,7 +18,7 @@ The designer wants a system, a table and a core document for building and locati
 
 - `buildings.tsv`: the source, written in one pass by the session (Opus) after reading the ledger's 53 buildings, places.md's fort rooms and the accepted pictures (which the designer let this session look at).
 - `slots.tsv`: who stands in each room, how many, and in which sprite pose; the designer asked for it as its own table (2026-12-24: "create table pls with the slots as well as what occupies that slots" / "and what pose they are using").
-- `build.py`: writes both tables into `docs/design/place-art.md` and the reading page `raw/page.html` (from `page.src.html`). Page: https://claude.ai/artifact/1ojtRVYEQ2LSqnvftK9zN4
+- `build.py`: writes both tables into `docs/design/place-art.md` and the reading page `raw/page.html` (from `page.src.html`). Page: https://claude.ai/artifact/PKphysBF8zMGtkn2DPH1HQ
 - Lessons used: no wall colours or palettes a room (E-0605, E-0606; pts 1861, 1877); the worker's props in the sprite (pt 1835), the same kind of thing still welcome in the room as decoration (pt 2223).
 
 ## Result
@@ -26,6 +26,16 @@ The designer wants a system, a table and a core document for building and locati
 First draft, 53 lines. The designer dropped the "thing seen first" column and the empty floor (pt 2215); round 2 merges the columns, adds each building's worker places from the ledger, and lets the big pieces of nineteen rooms stand out on the floor. Round 3 (pts 2221, 2222): the worker count became everyone who stands in the room and in which pose, read for all 53 from v5's `web/hold/life.ts` and the rulings, after the designer named four rooms the ledger's Job slots alone had missed. Waiting for the designer. Of the fifteen with an accepted picture, seven keep their room as drawn; eight get a new space (Tavern, Dormitory, Prison, Torture Chamber, Training Ground, Training Pit, Warehouse, Embassy). Nothing is drawn yet.
 
 **The names** (`names.tsv`, the page's Names tab): each building's name in v5, the proposed one if it changes, what it does, why, and other ideas to tap; the reader's own picks stay in the browser and copy as text. Waiting on the designer.
+
+### Remaking the page
+
+The page belongs to the Claude account that made it (the designer switches account on or after 2026-12-25). On another account:
+
+1. `python3 build.py` here (or use the built `raw/page.html`, 31.5 MB; the limit is 33,554,432 bytes). Check: `node check-page.mjs "$(readlink -f raw/page.html)"`, 18 lines, all `over 0`.
+2. `publish_files` with no slug and no base_version: title "Fort building concepts", icon "Bank", one file: `/mnt/work/airaider/airaider-data/experiments/E-0648-place-art-one-concept-line-for-each-of-the-53-buildings-side/raw/page.html` as `index.html`.
+3. Put the new link in place of `PKphysBF8zMGtkn2DPH1HQ` here, in `docs/now/3.md` and in `docs/design/concept-art.md`.
+
+Remade 2026-12-25 on the new account: slug `b4c9d6ad-ee36-417f-af93-0316d764acd7`, version `1798179053-914b`. (The first one, on the old account: `1ojtRVYEQ2LSqnvftK9zN4`, slug `0686a4aa-1d6f-4bc5-8bd3-c7a5055af009`.) The publish tool wants the real path, not a link. The designer's own picks on the Names tab stay in their browser under the old page: they reach us only by "Copy my changes".
 
 ## Verdict
 

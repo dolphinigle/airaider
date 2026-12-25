@@ -23,7 +23,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | Screens: mid-quest (a fight, a curio check, the boss appearing, its defeat in two freeze frames, the move cut-in, a merc speaking) | `screens/midquest-1..7-*.jpg` (7) | pts 2126, 2128 (pts 2117-2127) | [E-0633](../../experiments/E-0633-mid-quest-interface-concept-art-for-v6-the-quest-pictures-wi/README.md) finals | Mid-quest interface, final, on the Quest concept art page |
 | Screens: the end of the week (a merc company, a thrall company) | `screens/week-1-merc-company.jpg`, `screens/week-2-thrall-company.jpg` (2) | pt 2167 (pts 2130-2166) | [E-0636](../../experiments/E-0636-end-of-week-screen-concept-art-for-v6-several-layouts-from-s/README.md) round 10 | The clickable mock and its Pictures tab: https://claude.ai/artifact/WyEUKv1y1bVtdzX2YnXSNR |
 | Screens: every kind of building (15), and the units' rooms and cells (6 sheets) | `screens/building-1..15-*.jpg`, `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | pt 2210 (pts 2174-2208) | [E-0642](../../experiments/E-0642-building-screen-for-v6-several-layouts-as-a-clickable-mock-a/README.md) rounds 11, 14, 18 | The clickable mock and its drawn pictures: https://claude.ai/artifact/NbPG2x5Vwpq4koMXVjFXqn |
-| Rooms painted empty, with the sprites set in by their feet points: the Library, the Tavern, the Torture Chamber, the Handlers' Hall | `rooms/room-*.jpg` (4) | the Library pt 2322; the other three pt 2337, "ESPECIALLY the torture chamber" | [E-0651](../../experiments/E-0651-place-art-pilot-five-rooms-from-their-concept-lines-one-a-ki/README.md) rounds 24, 27, 28; the way of drawing: [place-art.md](place-art.md) | Room samples: https://claude.ai/artifact/1ojtRVYEQ2LSqnvftK9zN4 |
+| Rooms painted empty, with the sprites set in by their feet points: the Library, the Tavern, the Torture Chamber, the Handlers' Hall | `rooms/room-*.jpg` (4) | the Library pt 2322; the other three pt 2337, "ESPECIALLY the torture chamber" | [E-0651](../../experiments/E-0651-place-art-pilot-five-rooms-from-their-concept-lines-one-a-ki/README.md) rounds 24, 27, 28; the way of drawing: [place-art.md](place-art.md) | Room samples: https://claude.ai/artifact/PKphysBF8zMGtkn2DPH1HQ |
 | The rarity look: the unit card with its painted rarity band and wash (six words), and the thirteen tiers with the "+" tiers striped | `rarity/rarity-card-six-words.jpg`, `rarity/rarity-card-thirteen-tiers.jpg` | pts 2094, 2099 | E-0624 (P5, H4) | Unit cards: clean paper, the half stars |
 | A quest from first steps to homecoming: The Sky Isles | `quest/sky-isles-A..G-*.jpg` (7) | pt 1829 | [E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md) | the [Sky Isles page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) |
 | Opening an unknown: the reveal screen (6), who stays (3), the covers of mercs, captives and relics (9), the foyer in six tiers (6) | `opening/*.jpg` (24), samples in `opening/samples/` | covers pts 2275, 2284, 2295; foyer pt 2298; reveal screen pt 2312; who stays pts 2329, 2332 | [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md) rounds 34, 40 | Pictures and playable mock: https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA |
@@ -304,7 +304,7 @@ Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295;
 4. **Check by measuring,** then by a Haiku look: head and body against the ruler (`heads22.py`, `measure.py`), then squished, tiny, silly, anything of the wearer showing, the trade told at a glance.
 5. **A failed one** is drawn afresh, without the failed try attached; it repeats its fault.
 
-Prompts and cutters, all in E-0650: standing `compose17.py`, `compose19.py`, `covers6.py`; sitting `compose23.py`, `covers8.py`, `covers9.py`. `covers.json` there is a first draft of texts for all 31, not a table; the table is [E-0656](../../experiments/E-0656-the-covers-table-31-kinds-standing-sitting-and-captive-in-fo/README.md) (approved, with the opening table; steps to draw in its Handover).
+Prompts and cutters, all in E-0650: standing `compose17.py`, `compose19.py`, `covers6.py`; sitting `compose23.py`, `covers8.py`, `covers9.py`. `covers.json` there is a first draft of texts for all 31, not a table; the table is [E-0656](../../experiments/E-0656-the-covers-table-31-kinds-standing-sitting-and-captive-in-fo/README.md) (approved, with the opening table). **All 31 kinds and the relics are drawn and accepted (point 2342): 496 covers and their opening pieces, in the assets repo under `v6/covers`, whose README gives the names and the scale**.
 
 **The rarity on everyone (pt 2295):** a glow in the star's colour on the floor under them, and a thin outline in the same colour round their outside, covered and uncovered, mercs, captives and relics alike. Drawn by the game, never painted in; round a cage only the outside, not the gaps between the bars.
 
@@ -319,6 +319,31 @@ Prompts and cutters, all in E-0650: standing `compose17.py`, `compose19.py`, `co
 - **To draw:** cages on grey boxes that mark each one's size (`samples/ruler-cages.webp`, `compose28.py`); the tied beside the standing stranger (`samples/ruler-stranger.webp`, `compose29.py`); the bursts as rings of pieces with an empty middle (`samples/captives-*.webp`; bonds: `prompts/c30-snap.txt`). Left for the set: the mage's cords thicker, the hide straps less like bark.
 
 **Relics (pts 2286, 2295).** No leans, only a star. Two versions: **wrapped** (tied up in cloth, an odd shape pressing through: sackcloth and string, canvas and straps, velvet and silver cord, gold brocade; the cloth flies off) and **veiled** (a cloth over a thing on a short pillar: wood, carved wood, white stone, black marble and gold; the cloth flies off, the pillar stays). Samples `samples/relics-*.webp`, prompts `compose24.py`.
+
+#### To build it in v6 (FT-117)
+
+The art is ready; no reveal code exists yet (2026-12-25). In this order:
+
+1. **The art.** `v6/covers` (the assets repo, linked by `node tools/rec.mjs links`): its README explains every file name, and `set.json` holds the sizes. The people are the v6 sprites and splashes in `v6/merc-looks` and `v6/thrall-looks`. The foyers are `docs/img/concept-art/opening/foyer-T1.jpg` to `T6`, 1672 x 941; they are not in the assets repo yet.
+2. **Which cover.** The rules above: a lean of the ticket (a skill or a race; several leans: one at random; none: `plain`), then standing or sitting for a recruit, caged or tied for a captive, at random. 1 star uses the 2-star picture. A relic: wrapped or veiled, at random.
+3. **The floor and the order.** The mixed ten: E-0650's README, "Handover: the opening mock" (the ten places, sizes and steps; its code is in `mock/`). Its step 5 and its Hire and Dismiss buttons are out of date: nothing is decided on this screen (pts 2312, 2319).
+4. **The motion of each piece,** *Claude's* numbers, approved in the demo of ten covers (pt 2334): E-0656's `demo.tpl.html` (the `d...` keyframes) and `demo.py`. H = the person's height on screen; everything stands on the feet line, centred.
+
+| Piece | Height | Motion |
+|---|---|---|
+| Cover | its px height / `person` in `set.json` x H | shakes 0.42 s + 0.16 s a star, rays rising |
+| Flying cloak, cage cloth | 0.85 H | from the cover's place up and to the left, turning 24 degrees, growing to 1.25, gone in 0.95 s |
+| Thing from the back | 0.45 H | tumbles up and to the right, lands, fades; 1.25 s |
+| Cage pieces, bond pieces, a relic's ties | 1.35 H | a ring that grows from 0.75 to 1.8 and fades; 1.2 s |
+| Seat | `seat` in `set.json` x H | stays behind the person, fades after 1 s, gone at 1.6 s |
+| Person, was standing | H | pops up in 0.5 s |
+| Person, was sitting, caged or tied | H | a jump with squash and stretch, 0.8 s |
+
+   A caged captive is drawn at 0.9 H, so the cage fits its place. Celebrate pose (captives: angry) for 1.75 s, then the calm pose.
+5. **A relic.** Covered: `relics-<star>-wrapped` or `-veiled`. The cloth flies as a cloak does; wrapped: the ties burst; veiled: the pillar stays and the relic stands on it. Never tried in motion with the final pieces: E-0650's `mock/relic.js` cut the cloth and the pillar out of the cover.
+6. **Outline and glow** are drawn by the game (above), never in the pictures.
+
+**Open, for the designer when it is built:** the sound of it (none is made; FT-085 asks that a find's sound never gives its star away early); the 27 kinds beyond the demo's four have not been seen moving.
 
 ### The rarity look (2)
 
@@ -349,3 +374,15 @@ Briefs are written from the designer's verbatim points and the settled data (v5 
 ## 9. Updating this page
 
 When the designer accepts a concept picture: copy it into `docs/img/concept-art/` under a plain name, add its row here with the point that accepted it, and write any rule it settles into its home page (section 1's links), not here. A dropped set moves to section 5.
+
+## Pages and their local folders
+
+On 2026-12-25 the designer moved this work to another Claude account; the old artifact links will probably not open or update there. Make a page again only when it is next needed: publish its folder below as a NEW artifact (no slug, no base_version), then replace the old link in `docs/now/5.md`, this page and the experiment's README. The folders were checked against the live pages on 2026-12-25 (the mocks by checksum, the building screen's `look/` by samples, the rest by file list and size) and matched; send only the files the page uses (E-0642 `look/` has a few extra). Folders are in `experiments/`; `publish_files` needs the real path (`realpath`):
+
+- **The relic page** (REMADE on the new account 2026-12-25, https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF; waiting for the designer's word): E-0657 `raw/page/` (index.html, art.js, pics/ c2-relic-e, c2-person-c, c2-best-b).
+- **Loot and reveals drafts** (next topic): E-0647 `raw/page/`.
+- Opening an unknown, with Who stays: E-0650 `raw/page/` (78 MB, over one call's 64 MB: send in two).
+- Making the cloaks (the covers' tables, all the pictures, the animated demo; finished): E-0656 `raw/page-final/` (50 MB; index.html, img/).
+- Fort data view: E-0649 `raw/page/`. End of week mockup: E-0636 `mock/`. Quest board with side quests: E-0641 `mock/`. Building screen mockup: E-0642 `mock/`.
+- Quest concept art and the older fort concept page were already another account's; their accepted pictures are in `docs/img/concept-art/`.
+- Not this folder's: Fort building concepts (folder 3), enemies, sprites, events, unit table: their own sessions remake them.

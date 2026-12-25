@@ -26,7 +26,7 @@ The designer (D-1103 point 2335): relics are next, before loot; relic subtypes g
 
 Round 1: all ninety cut out whole, each one piece a cell (one sheet gives 15 subtypes, so 300 are 20 sheets).
 
-The page: https://claude.ai/artifact/3cLYen1Cpk7FsL3VP5SeQU (slug `15215ad0-71d8-4a73-8c17-565f29daac6d`). Haiku found no wrong or cut-off picture among the ninety, and no overlap after the people rows were widened. *Claude's* pick is B. **Asked, waiting for the designer:** which layout; whether a subtype is one concrete thing; how many (about 300 suggested, 50 a Type).
+The page: https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF (slug `72017e1a-4e83-404c-b5f5-44a069e77178`). Haiku found no wrong or cut-off picture among the ninety, and no overlap after the people rows were widened. *Claude's* pick is B. **Asked, waiting for the designer:** which layout; whether a subtype is one concrete thing; how many (about 300 suggested, 50 a Type).
 
 **Round 2 (point 2338):** A chosen, B and C taken out of the mock (they are in git, commit "round 1"). A person's row now shows level, every skill, the five attributes and the relic's change on the stat itself; the game's unit selector stands over the people (`sel`, `people`); relics are cards in the approved rarity look. `node shots.cjs raw/shots A` and `acts` pass, including every person's row for every relic (23,040 lines).
 

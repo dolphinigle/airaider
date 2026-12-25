@@ -986,3 +986,9 @@ The designer (2026-12-24), verbatim: "market should have one or two. i think we 
 The designer (2026-12-25), verbatim: "btw pls add idea for v6: when mercs are in dialogue, the background behind their character portrait should be used to indicate their feeling. e..g, angry, the background is like fire or something. when dreamy its clouds with happy face, etc."
 
 So in v6 the picture behind the speaker's face changes with how they feel in that line: fire when angry, clouds with the happy face when dreamy. *Claude's:* the drawn faces are cut out from their backgrounds, so one shared set of feeling backgrounds serves every unit and no face is redrawn; and since there are only four faces (neutral, happy, angry or serious, surprised), one face with different backgrounds can say more feelings (happy with clouds is dreamy, happy with something else is proud). Open for the design: the list of feelings, whether the backgrounds move, and who picks the feeling for a line (the AI that writes the line, which already picks the face, or the engine).
+
+## FT-117 — v6: build the reveal screen (the covers fly off)
+
+**Status:** open, v6; the art is done · **Reported:** 2026-12-25 (D-1103 points 2298, 2310, 2342)
+
+The designer (2026-12-25), verbatim: "ok make sure everything is written down etc so that v6 implementor later can pick it up". Recruits, captives and relics arrive covered and are uncovered together in the foyer; hiring and capturing happen on the page after it. **Start at [concept-art.md, "To build it in v6"](design/concept-art.md#to-build-it-in-v6-ft-117):** the rules, the files, the sizes and the motion. Art: `v6/covers` (assets repo). The next page, Who stays, is in the same section; marking someone to leave is FT-113.

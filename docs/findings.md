@@ -372,6 +372,7 @@ Rules:
 - **The four enemy tables (concept, splash, sprite ideas, art prompts) give good enemies.** Twenty piloted, people and monsters; the designer: they look fine. Every enemy gets a splash before its sheet. (E-0653)
 - **One writer a faction makes 96 enemies that make sense.** A reader for sense finds one or two faults a faction; only one reading across all factions finds the tenth that two factions share. (E-0654)
 - **Haiku places sprite points best in pixels on one ruler over the whole picture, one sheet row a call.** 19 px median on a figure of 430, against 25 px with eight pictures a call; all 1,189 v6 merc and thrall sheets read. A height ruler must count the picture's own pixels. (E-0658)
+- **A big set of small pictures comes out consistent when a sheet holds what must match, and later sheets copy finished ones.** 1,396 cut pictures took about 300 requests: four star versions a sheet drawn from one sample figure, and the flying cloaks, cages and bonds drawn eight or four a sheet from the finished covers. About 40 sheets were drawn again. What failed, by class: things that reach past their figure touch the neighbour ("keeps to its own fifth of the width" cures most; count the bodies before the slow cut); a sample figure left on a reference shifts the row by one; a thing "on the back" vanishes unless its top is said to stand up past the shoulder; a faint glow, dust or flour turns pink on magenta; pieces drawn from a cover bring its other parts along unless told that these stay behind. (E-0656)
 
 ## Doesn't work
 
