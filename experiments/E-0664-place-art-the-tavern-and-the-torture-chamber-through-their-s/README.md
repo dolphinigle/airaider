@@ -31,6 +31,8 @@ The six forts are accepted (D-1103 point 2408) and so are the names and room con
 
 - **The designer chose *out*, one call with the mercs left out from the start (pt 2450), and asked for the Torture Chamber and the Prison.** Both at T4, `mercs.py ask-out`, 5 rooms and 3 bar layers, $0.87. Torture Chamber, two takes: every torturer has the named thing right behind them, floor clear, no ceiling; the table comes to about the chest, not the waist as asked. Prison: take a (not on the page) painted the thralls' own things from their sprites onto the floor (rock, parcel, bowl, blocks) and had only four wide bars; "with everything they hold, sit on, lean against or brought along" and "each gap as wide as a head" cured both in take c; take b was clean with the first words. The bars need a second call (bars alone on magenta), used only as a mask so the bars' own pixels come from the room (`bars.py`); some faces are crossed by a bar. Haiku: the bunks look small beside our people. Waits for the designer's eye.
 
+- **The Prison again, its people at the back and smaller (pt 2452),** takes d and e, $0.44 with their bars: a person 33% tall, feet at 74%. Haiku: every one by a bunk with open floor before the bars, the bars whole; in d no bar crosses a face, in e it crosses or touches three. The rock, straw, blocks and the red puddle with a bowl are the sprites' own props, not the room's. Takes a to c are off the page.
+
 ## Start here (2026-12-25, after point 2445)
 
 The buildings' texts are final; the work is back to concept pictures. In order, the designer looking at each step before the next:

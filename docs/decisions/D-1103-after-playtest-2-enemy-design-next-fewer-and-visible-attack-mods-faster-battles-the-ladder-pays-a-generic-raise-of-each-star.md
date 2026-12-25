@@ -4836,3 +4836,6 @@ Next: the remaining concept art (concept-art.md section 7).
     - *Claude's:* places are described by the job done there, not by one merc's pose, since other people will stand there in play; and the prompt says how high the furniture is against a person, because the bar came out too tall.
 
 2451. **The thrall's page has whip marks: a dense, wide band over the whole edge of the paper, its left side see-through or blurred (2026-12-25, the designer, on E-0663 round 13).** Verbatim: "ok whip marks are good. but has to be much more dense / wider, and the left side has to be semi transparent or blurry. it shoudl cover the entire edge of the paper". Settles point 2449: no chains.
+
+2452. **In the Prison the people stand further back and smaller (2026-12-25, the designer, on E-0664's Prison at tier 4).** Verbatim: "the prison is bad. you should put them further to the back and smaller". So the Prison's people do not stand on the front line at full size as in other rooms (point 2304): they are at the back of a deep cell, with open floor between them and the bars.
+    - *Claude's:* a standing person is 33% of the picture tall there (48% elsewhere), feet at 74% (92% elsewhere); about ten bars, each gap wide enough to show a whole person.
