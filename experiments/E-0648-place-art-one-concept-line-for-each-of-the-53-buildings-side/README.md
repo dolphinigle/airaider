@@ -25,7 +25,9 @@ The designer wants a system, a table and a core document for building and locati
 
 First draft, 53 lines. The designer dropped the "thing seen first" column and the empty floor (pt 2215); round 2 merges the columns, adds each building's worker places from the ledger, and lets the big pieces of nineteen rooms stand out on the floor. Round 3 (pts 2221, 2222): the worker count became everyone who stands in the room and in which pose, read for all 53 from v5's `web/hold/life.ts` and the rulings, after the designer named four rooms the ledger's Job slots alone had missed. Waiting for the designer. Of the fifteen with an accepted picture, seven keep their room as drawn; eight get a new space (Tavern, Dormitory, Prison, Torture Chamber, Training Ground, Training Pit, Warehouse, Embassy). Nothing is drawn yet.
 
-**The names** (`names.tsv`, the page's Names tab): each building's name in v5, the proposed one if it changes, what it does, why, and other ideas to tap; the reader's own picks stay in the browser and copy as text. Waiting on the designer.
+**The names** (`names.tsv`, the page's Names tab). First only one name a building; the designer: "you should propose ALL of them" (pt 2344). Now four a building, one for each tier: `now` and `today2` to `today4` are v5's (`names.ts`), `t1` to `t4` the proposed ones. v5's own set used four names twice (Distillery, Brokerage, Grand Arsenal, Grand Exchange) and named one building's tier after another building (the Discipline Yard's Work Yard). The reader types over any name; the picks stay in the browser and copy as text. Waiting on the designer.
+
+*Blind test:* Haiku saw the 159 names of tiers 2 to 4 shuffled, with the 53 buildings, and said which building each belongs to: 133 right; after 24 names were changed, 153 (a fresh reader). Left: Grand Wardrobe, Playhouse, Feast Hall, Champions' Pit, Expedition Room, Supply Room. Then Soup Line, a queue and not a room, went back to v5's Slop Hall. Answers in `raw/names-blind*`.
 
 ### Remaking the page
 
@@ -35,7 +37,7 @@ The page belongs to the Claude account that made it (the designer switches accou
 2. `publish_files` with no slug and no base_version: title "Fort building concepts", icon "Bank", one file: `/mnt/work/airaider/airaider-data/experiments/E-0648-place-art-one-concept-line-for-each-of-the-53-buildings-side/raw/page.html` as `index.html`.
 3. Put the new link in place of `PKphysBF8zMGtkn2DPH1HQ` here, in `docs/now/3.md` and in `docs/design/concept-art.md`.
 
-Remade 2026-12-25 on the new account: slug `b4c9d6ad-ee36-417f-af93-0316d764acd7`, version `1798179053-914b`. (The first one, on the old account: `1ojtRVYEQ2LSqnvftK9zN4`, slug `0686a4aa-1d6f-4bc5-8bd3-c7a5055af009`.) The publish tool wants the real path, not a link. The designer's own picks on the Names tab stay in their browser under the old page: they reach us only by "Copy my changes".
+Remade 2026-12-25 on the new account: slug `b4c9d6ad-ee36-417f-af93-0316d764acd7`, version: ask `get_artifact`. (The first one, on the old account: `1ojtRVYEQ2LSqnvftK9zN4`, slug `0686a4aa-1d6f-4bc5-8bd3-c7a5055af009`.) The publish tool wants the real path, not a link. The designer's own picks on the Names tab stay in their browser under the old page: they reach us only by "Copy my changes".
 
 ## Verdict
 
