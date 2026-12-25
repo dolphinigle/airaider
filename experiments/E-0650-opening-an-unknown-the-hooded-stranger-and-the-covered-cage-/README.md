@@ -159,11 +159,22 @@ Three finished pictures over the mock's exact screens (point 2329): `c40-recruit
 - **Lesson:** a dense list needs its portraits as close-ups and itself enlarged among the references, and every row's icons named; with full bodies as the reference the faces and some icons came out wrong. Even then about one letter or digit in a picture slips ("Obile", 8.6 for 7.6): `mend40.py` lifts the right letters out of the sister picture and lays them on the row's own ground. Copying a rectangle showed a seam.
 - **Checked** (Haiku, painting beside mock, row by row): names, numbers, stars, icons, faces.
 
+## Round 41: up to five at once
+
+Asked for in point 2356: at most five, not ten. One row, larger. Page (new account, updated in place by `pack.py`): https://claude.ai/artifact/HRgxCMeD6AUtjbQhS2joHN (slug `8504b0ab-b2c1-4202-9f07-672bda3319ed`). Waiting for the designer's look.
+- **The five:** Ilyra (3 stars), the Captain's Axe (relic, 4), Runa (captive, 3, tied), Silvan (5), Odile (captive, 4, caged): every kind and every card in one pull. The relic was called a sword and always drawn as an axe; renamed.
+- **How:** `mock/mix.js` (`mplace`), `frames41.cjs <out> <a|b|c>`, `compose41.py`, `api.py jobs41.txt` (paid API, GPT Image 2.6 Sunburst High, point 2350; 2048 x 1152, about 50 s and $0.07 to 0.08 a picture, five at a time). References: the mock's screen for what and where, the accepted round 34 picture for the finish, the people large where they are uncovered.
+- **Added** (*Claude's*, after point 2319): the greeting in a bubble beside the 4 and 5 star people's cards.
+- **Mended:** the burst gave the relic five stars; the count spelled out thing by thing ("the wrapped relic exactly four stars") came right twice. A flying hood with wolf ears read as a wolf's head: now limp cloth.
+- `pack.py` leaves the older rounds off the page (`--all` brings them back); the single mock tabs show one at a time, the old ten is gone from them.
+
 ## Handover: the opening mock
 
 For the session that builds the opening (pt 2298). What is settled, and how to draw more of it, is in [concept-art.md](../../docs/design/concept-art.md) section 5; this is the groundwork behind it. Motions and timings are *Claude's*, liked in the mock but never ruled on one by one.
 
-**Play it:** https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA, or `python3 pack.py`, then open `raw/page/index.html`. Switches: mixed (point 2310, the one that counts), strangers, captives, relics; the foyer by Gate tier; one or ten; uncover all or one by one; the two versions of each.
+**Now at most five in one row (point 2356): round 41 and concept-art.md's floor table count, not "The ten" below.**
+
+**Play it:** https://claude.ai/artifact/HRgxCMeD6AUtjbQhS2joHN, or `python3 pack.py`, then open `raw/page/index.html`. Switches: mixed (point 2310, the one that counts), strangers, captives, relics; the foyer by Gate tier; one or ten; uncover all or one by one; the two versions of each.
 
 **The code** (`mock/`): `app.js` (one person, `who()` builds a figure on the floor), `ten.js` (the ten: `place()` the ten spots, `uncover10`, `all10`, `moment`), `relic.js`, `style.css` (all motions; the last blocks win), data in `people.json` (example people), `sit.json`, `cap.json`, `tied.json`, `fit.json`, `wide.json` (sizes against a standing body). `reveal.js` and layouts A to C are dropped tries.
 

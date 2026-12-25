@@ -134,3 +134,6 @@ header button{background:#2c231b;border:1px solid #5b4735;border-radius:8px;padd
 .fc.kd{padding-left:5px;gap:7px}.fc.kd .kb{width:36px;height:36px;border-radius:50%}.fc.kd .kb svg{width:26px;height:26px}
 .a-l{grid-auto-rows:108px}
 .fc{white-space:nowrap;flex:none}.fc.bad{padding:0 13px;font-size:20px}
+
+/* one row of five (pt 2356): larger plates */
+.mix .plate{padding:6px 14px 8px;font-size:21px}.mix .plate b{font-size:31px}.mix .plate .ms span{font-size:31px}

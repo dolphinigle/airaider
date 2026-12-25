@@ -26,7 +26,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | Rooms painted empty, with the sprites set in by their feet points: the Library, the Tavern, the Torture Chamber, the Handlers' Hall | `rooms/room-*.jpg` (4) | the Library pt 2322; the other three pt 2337, "ESPECIALLY the torture chamber" | [E-0651](../../experiments/E-0651-place-art-pilot-five-rooms-from-their-concept-lines-one-a-ki/README.md) rounds 24, 27, 28; the way of drawing: [place-art.md](place-art.md) | Room samples: https://claude.ai/artifact/PKphysBF8zMGtkn2DPH1HQ |
 | The rarity look: the unit card with its painted rarity band and wash (six words), and the thirteen tiers with the "+" tiers striped | `rarity/rarity-card-six-words.jpg`, `rarity/rarity-card-thirteen-tiers.jpg` | pts 2094, 2099 | E-0624 (P5, H4) | Unit cards: clean paper, the half stars |
 | A quest from first steps to homecoming: The Sky Isles | `quest/sky-isles-A..G-*.jpg` (7) | pt 1829 | [E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md) | the [Sky Isles page](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) |
-| Opening an unknown: the reveal screen (6), who stays (3), the covers of mercs, captives and relics (9), the foyer in six tiers (6) | `opening/*.jpg` (24), samples in `opening/samples/` | covers pts 2275, 2284, 2295; foyer pt 2298; reveal screen pt 2312; who stays pts 2329, 2332 | [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md) rounds 34, 40 | Pictures and playable mock: https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA |
+| Opening an unknown: the reveal screen (6), who stays (3), the covers of mercs, captives and relics (9), the foyer in six tiers (6) | `opening/*.jpg` (24), samples in `opening/samples/` | covers pts 2275, 2284, 2295; foyer pt 2298; reveal screen pt 2312; who stays pts 2329, 2332 | [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md) rounds 34, 40 | Pictures and playable mock: https://claude.ai/artifact/HRgxCMeD6AUtjbQhS2joHN |
 | The relic page: a relic picked, a person picked | `relics/relic-page-1-relic-picked.jpg`, `relics/relic-page-2-person-picked.jpg` (2) | pt 2351 (pts 2335, 2338, 2346, 2349) | [E-0657](../../experiments/E-0657-the-relic-page-for-v6-a-playable-mock-with-ninety-sample-sub/README.md) round 4 | [The relic page](https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF): Pictures, and the playable mock |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
@@ -248,16 +248,16 @@ What the other buildings add:
 
 ### Opening an unknown: the reveal screen, who stays, the covers of mercs, captives and relics, and the foyer (24)
 
-Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295; E-0650; playable mock https://claude.ai/artifact/8feBghw9MPwehqiJnKHwwA). A merc from a ticket waits wholly hidden under a cloak, standing or sitting. **Settled: the covers, the outline and the place (the foyer, pt 2298).** Six foyers, because v6 has six tiers (pt 2303). **The reveal screen is accepted too (pt 2312), its rules below the table, and so is the page after it, where the player decides who stays (pt 2332).** The mock's motions and scripts for the session that builds it: [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md), "Handover".
+Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295; E-0650; playable mock https://claude.ai/artifact/HRgxCMeD6AUtjbQhS2joHN). A merc from a ticket waits wholly hidden under a cloak, standing or sitting. **Settled: the covers, the outline and the place (the foyer, pt 2298).** Six foyers, because v6 has six tiers (pt 2303). **The reveal screen is accepted too (pt 2312; drawn again for five on 2026-12-25, pt 2356, waiting for the designer's look), its rules below the table, and so is the page after it, where the player decides who stays (pt 2332).** The mock's motions and scripts for the session that builds it: [E-0650](../../experiments/E-0650-opening-an-unknown-the-hooded-stranger-and-the-covered-cage-/README.md), "Handover".
 
 | Picture | What it shows |
 |---|---|
-| ![reveal 1](../img/concept-art/opening/reveal-1-before.jpg) `opening/reveal-1-before.jpg` | The reveal screen: one mixed pull of ten, all covered; the stars over each, "Uncover all" |
+| ![reveal 1](../img/concept-art/opening/reveal-1-before.jpg) `opening/reveal-1-before.jpg` | The reveal screen: one mixed pull of five, all covered; the stars over each, "Uncover all" |
 | ![reveal 2](../img/concept-art/opening/reveal-2-opened-together.jpg) `opening/reveal-2-opened-together.jpg` | Everyone below 4 stars bursts at once, each with a small plate; the 4 and 5 stars still wait |
-| ![reveal 3](../img/concept-art/opening/reveal-3-four-star-captive.jpg) `opening/reveal-3-four-star-captive.jpg` | A 4-star captive's card, with all her skills |
+| ![reveal 3](../img/concept-art/opening/reveal-3-four-star-captive.jpg) `opening/reveal-3-four-star-captive.jpg` | A 4-star captive's card, with her greeting and all her skills |
 | ![reveal 4](../img/concept-art/opening/reveal-4-four-star-relic.jpg) `opening/reveal-4-four-star-relic.jpg` | A 4-star relic's card, with its bonuses |
-| ![reveal 5](../img/concept-art/opening/reveal-5-five-star-recruit.jpg) `opening/reveal-5-five-star-recruit.jpg` | A 5-star recruit's card, grander, in gold |
-| ![reveal 6](../img/concept-art/opening/reveal-6-end.jpg) `opening/reveal-6-end.jpg` | The end: all ten with their plates; "Go to Dormitory" 5, "Go to Prison" 3 |
+| ![reveal 5](../img/concept-art/opening/reveal-5-five-star-recruit.jpg) `opening/reveal-5-five-star-recruit.jpg` | A 5-star recruit's card, grander, in gold, with his greeting |
+| ![reveal 6](../img/concept-art/opening/reveal-6-end.jpg) `opening/reveal-6-end.jpg` | The end: all five with their plates; "Go to Dormitory" 2, "Go to Prison" 2 |
 | ![stays 1](../img/concept-art/opening/stays-1-recruit.jpg) `opening/stays-1-recruit.jpg` | Who stays: a recruit's full card, Dismiss or Hire; everybody waiting in the list, recruits and captives together |
 | ![stays 2](../img/concept-art/opening/stays-2-captive.jpg) `opening/stays-2-captive.jpg` | The same page on a captive: Let go or Capture |
 | ![stays 3](../img/concept-art/opening/stays-3-marked.jpg) `opening/stays-3-marked.jpg` | Two are marked to leave when the week ends; the button is Undo |
@@ -273,9 +273,9 @@ Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295;
 | `opening/foyer-T1.jpg` to `foyer-T6.jpg` | The fort's foyer, empty, by the Gate's tier: logs; timber and plaster; stone; carved stone, dark wood and gold; white marble; dark enchanted marble with silver and pale-blue lines |
 
 **The reveal screen (pts 2310, 2312):**
-- **One pull mixes recruits, captives and relics,** opened together: five behind, five larger in front, in the foyer.
-- **Below 4 stars: a small plate only,** edged in the rarity colour: the name, the stars, and every skill as an icon with its number (most mercs have 3 or 4). A relic's plate shows its bonuses. Back row above the heads, front row under the feet, so no face or foot is covered.
-- **4 and 5 stars: the big card,** the framed splash (a relic: its picture on parchment), the name, the stars, every skill; the burst fills the hall, gold leaf for 5 stars.
+- **One pull mixes recruits, captives and relics,** opened together: at most five (pt 2356, was ten), in one row in the foyer; fewer stand centred at the same spacing.
+- **Below 4 stars: a small plate only,** edged in the rarity colour: the name, the stars, and every skill as an icon with its number (most mercs have 3 or 4). A relic's plate shows its bonuses. Plates stand under the feet, so no face or foot is covered.
+- **4 and 5 stars: the big card,** the framed splash (a relic: its picture on parchment), the name, the stars, every skill, a person's greeting in a bubble beside it (pt 2319); the burst fills the hall, gold leaf for 5 stars.
 - **The order** (*Claude's*): everyone below 4 stars at the same moment, then the 4 stars, then the 5 stars, one after another; a click ends a card.
 - **Nothing is decided here:** no hire, dismiss, wage, gold or tick. At the end "Go to Dormitory" and "Go to Prison" with how many wait there; relics are simply kept.
 
@@ -286,7 +286,7 @@ Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295;
 - **A recruit: Hire or Dismiss. A captive: Capture or Let go.** Marked apart everywhere: crossed swords on gold, cuffs on steel blue (a band on the row, a named plate under the picture, the filter buttons). The rarity's colour is the frame of the face and of the picture.
 - **Dismiss and Let go only mark;** they leave when the week ends. The row greys with a red tag, a red band crosses the picture, the button becomes Undo.
 - *Claude's:* sorted by stars; filters by stars, kind, skill and "Leaving"; all shown can be marked at once; Hire and Capture happen at once.
-- **Open:** whether a captive speaks (v5 keeps it silent, D-0613; the pictures give it a line); greetings on the reveal's 4 and 5 star cards, which the accepted pictures lack (pt 2319).
+- **Open:** whether a captive speaks (v5 keeps it silent, D-0613; the pictures give it a line).
 
 **The rules, for every merc cover:**
 - **Which cover:** one per skill lean and one per race lean, and a plain one; a ticket with several leans wears one of them at random (pt 2228). Two variations each: one standing and one sitting, in different cloaks (pt 2316); 1 and 2 stars share (pt 2228). Captives come in the same four star versions (pt 2316). Always a cloak with some features of the trade: heavy gear with a hood, a coat with a mask, wrapped cloth and wondrous mantles were tried and dropped (pt 2318, E-0655). The narrow trim along the hem is the star's colour: grey, green, blue, purple, gold.
@@ -323,7 +323,7 @@ Prompts and cutters, all in E-0650: standing `compose17.py`, `compose19.py`, `co
 
 #### To build it in v6 (FT-117)
 
-The covers and their pieces are ready; no reveal code exists yet (2026-12-25). Where this list and an older page differ, this list counts: E-0650's "Handover: the opening mock" describes the unmixed ten from before point 2310.
+The covers and their pieces are ready; no reveal code exists yet (2026-12-25). Where this list and an older page differ, this list counts: E-0650's "Handover: the opening mock" describes the unmixed ten from before points 2310 and 2356.
 
 **1. The files**
 - **Covers and pieces:** `v6/covers` (assets repo, linked by `node tools/rec.mjs links`). Its README explains every file name; `set.json` holds the sizes.
@@ -335,16 +335,16 @@ The covers and their pieces are ready; no reveal code exists yet (2026-12-25). W
 - 1 star has its own file, 2 star's picture with a grey hem, for every piece that has a hem; for the rest it uses the 2-star file.
 - *Claude's:* a half star wears the cover of the whole star below it (4½: 4); its outline and glow follow the "+" rule in [ui-language.md](ui-language.md) section 2.
 
-**3. The floor: the mixed ten** (accepted, pt 2312; `mplace` in E-0650's `mock/mix.js`), on a 1600 x 900 screen
+**3. The floor: the mixed five** (pt 2356; `mplace` in E-0650's `mock/mix.js`), on a 1600 x 900 screen
 
-| | Back row (5) | Front row (5) |
-|---|---|---|
-| Feet at y | 590 | 800 |
-| x of the five | 800 - 40, 292 apart | 800 + 40, 292 apart |
-| H, a person's height | 385 | 465 |
-| H for a caged captive, its cage, cloth and pieces | 290 | 345 |
-| Height of a covered relic | 315 | 285 |
-| Plates | top edge at y 84 | top edge at y 806 |
+| | One row, at most five |
+|---|---|
+| Feet at y | 770 |
+| x | centred on 800, 306 apart, however many there are |
+| H, a person's height | 560 |
+| H for a caged captive's cage, cloth and pieces | 410 (the cage 1.42 H); the captive out of it stands as tall as the others |
+| Height of a covered relic | 370 |
+| Plates | top edge at y 784 |
 
 H is the figure from head to feet, never the sprite's canvas, which has empty margins. *Claude's:* H is a 175 cm person; every cover is that size, and the uncovered sprite takes its own `heightCm`.
 
@@ -440,7 +440,7 @@ On 2026-12-25 the designer moved this work to another Claude account; the old ar
 
 - **The relic page** (REMADE on the new account 2026-12-25, https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF; accepted, pt 2351): E-0657 `raw/page/` (index.html, art.js, pics/ as `pics.json` names them).
 - **Loot drafts** (now; REMADE on the new account 2026-12-25 with the six still open, https://claude.ai/artifact/KFmaW5giDvY8AyfA62CZAb): E-0647 `loot_page.py`, `raw/loot-page/`; all eighteen in `raw/page/`.
-- Opening an unknown, with Who stays: E-0650 `raw/page/` (78 MB, over one call's 64 MB: send in two).
+- **Opening an unknown,** with Who stays (REMADE on the new account 2026-12-25, https://claude.ai/artifact/HRgxCMeD6AUtjbQhS2joHN; 41 files, 41 MB, the older rounds left off): E-0650 `raw/page/`.
 - Making the cloaks (the covers' tables, all the pictures, the animated demo; finished): E-0656 `raw/page-final/` (50 MB; index.html, img/).
 - Fort data view: E-0649 `raw/page/`. End of week mockup: E-0636 `mock/`. Quest board with side quests: E-0641 `mock/`. Building screen mockup: E-0642 `mock/`.
 - Quest concept art and the older fort concept page were already another account's; their accepted pictures are in `docs/img/concept-art/`.
