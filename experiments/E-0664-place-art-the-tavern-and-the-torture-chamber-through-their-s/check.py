@@ -17,6 +17,6 @@ def one(i):
     return i, dict(error=err)
 if __name__ == '__main__':
     ids = sys.argv[1:] or sorted(p.stem for p in (H/'raw/pics').glob('*.png'))
-    with ThreadPoolExecutor(4) as ex: D = dict(ex.map(one, ids))
+    with ThreadPoolExecutor(6) as ex: D = dict(ex.map(one, ids))
     A = json.loads(C.read_text()) if C.exists() else {}; A.update(D); C.write_text(json.dumps(A, indent=1))
     for i, d in D.items(): print('##', i); [print('  ', k+':', v) for k, v in d.items()]

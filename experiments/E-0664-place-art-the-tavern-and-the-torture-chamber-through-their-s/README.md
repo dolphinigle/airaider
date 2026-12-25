@@ -23,3 +23,6 @@ The six forts are accepted (D-1103 point 2408) and so are the names and room con
 ## Result
 
 - **Ceiling beams at tier 1** (trials, 12 pictures, $1.02, `raw/pics/trial*`): with "the top edge cuts through the back wall" both log rooms had roof beams over the top 10%; naming the chimney and windows it cuts, and "that wall alone fills the top edge", cleaned the Torture Room and not the Tavern. So every room is drawn a sixth taller and the top strip is cut off, with no resizing.
+- **All 24 drawn** (27 pictures with three redraws, $2.96; with the trials about $4.0). Haiku on the trimmed pictures: no ceiling, blood or lettering in any; the Torture Chambers empty of people; every Tavern guest a clothed adult. Redrawn: the Tavern T2a and T5b (one small guest each that Haiku could not call an adult; the guests are now "between forty and sixty, weathered humans, bearded dwarves"), the Torture Chamber T4a and the Tavern T2a (beams under the trim).
+- **Open for the designer's eye:** the Torture Chamber T4a has its coal pit in the middle of the front floor, where the mercs stand (T4b's floor is clear); Haiku calls T6a an "ice throne chamber" before a torture chamber.
+- On the page (E-0648, tab Six tiers), with the accepted Tavern T3 and Torture Chamber T4 beside the new takes. Waits for the designer's picks.

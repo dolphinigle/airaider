@@ -9,7 +9,7 @@ DREAD = {1: 'a crude cellar', 2: 'a rough, heavy dungeon', 3: 'a strict, cold du
 FIRE = {1: 'The fire pit and the lamp', 2: 'The hearth', 3: 'The braziers', 4: 'The coals', 5: 'The bright lamp and gilded candle stands', 6: 'The cold blue fire'}
 VERB = {1: 'light', 2: 'lights', 3: 'light', 4: 'light', 5: 'light', 6: 'lights'}
 TOP = ('The back wall is very tall: that wall alone, of {m}, fills the whole top edge of the picture from left to right, and the edge cuts straight through its chimney and its windows.', 'The back wall is very tall: that wall alone, of {m}, fills the whole top edge of the picture from left to right. Whatever hangs comes down on chains from above the picture.')
-GUEST = "Background people: at the tables at the back sit and stand a handful of guests, small in the distance: grown men and women between thirty and sixty, humans, orcs and elves, fully dressed, drinking, laughing and telling stories, busy with one another. They have the same chibi build as the people on the measure, about half as tall.\n\n"
+GUEST = "Background people: at the tables at the back sit and stand a handful of guests, small in the distance: grown men and women between forty and sixty, weathered humans, bearded dwarves, burly orcs and tall elves, fully dressed, drinking, laughing and telling stories, busy with one another. They have the same chibi build as the people on the measure, about half as tall.\n\n"
 A = """{name}, a room in a fantasy mercenary company's fort. {concept}{bar}
 
 {guest}It is {place}, built of {mat}. Mood: {mood} Design it yourself, as beautiful as you can.

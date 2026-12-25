@@ -70,13 +70,13 @@ const pics=()=>[...document.querySelectorAll('#s-'+k+' img')],at=i=>!pp.checked&
 document.querySelectorAll('.big img').forEach(i=>i.dataset.p=i.getAttribute('src'));
 const go=()=>{P.forEach(b=>{const on=b.dataset.s===k;b.setAttribute('aria-pressed',on);document.getElementById('s-'+b.dataset.s).hidden=!on});document.getElementById('ppl-l').hidden=!document.querySelector('#s-'+k+' img[data-e]')};go();
 P.forEach(b=>b.addEventListener('click',()=>{k=b.dataset.s;go()}));pp.addEventListener('change',()=>document.querySelectorAll('.big img').forEach(i=>i.src=at(i)));
-const put=()=>{const i=pics()[n];big.src=at(i);big.alt=i.alt;cap.textContent=i.dataset.c},step=d=>{n=(n+d+6)%6;put()};
+const put=()=>{const i=pics()[n];big.src=at(i);big.alt=i.alt;cap.textContent=i.dataset.c},step=d=>{const c=pics().length;n=(n+d+c)%c;put()};
 document.querySelectorAll('.big button').forEach(b=>b.addEventListener('click',()=>{n=pics().indexOf(b.querySelector('img'));put();D.showModal()}));
 document.getElementById('f-prev').addEventListener('click',()=>step(-1));document.getElementById('f-next').addEventListener('click',()=>step(1));document.getElementById('f-x').addEventListener('click',()=>D.close());big.addEventListener('click',()=>D.close());
 D.addEventListener('keydown',e=>{if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1)});
 }
 {
-const K='fort-names-6',F=[...document.querySelectorAll('.tr input,.nt input')],B=[],R=[...document.querySelectorAll('[data-ren-only]')],cnt=document.getElementById('cnt');let S=null;try{S=JSON.parse(localStorage.getItem(K))}catch{}
+const K='fort-names-7',F=[...document.querySelectorAll('.tr input,.nt input')],B=[],R=[...document.querySelectorAll('[data-ren-only]')],cnt=document.getElementById('cnt');let S=null;try{S=JSON.parse(localStorage.getItem(K))}catch{}
 if(!S)S={};
 const diff=()=>F.filter(f=>S[f.dataset.k]&&S[f.dataset.k]!==f.dataset.pick);
 const draw=()=>{for(const f of F){const v=S[f.dataset.k]||f.dataset.pick;if(document.activeElement!==f)f.value=v;f.classList.toggle('mine',v!==f.dataset.pick)}for(const b of B)b.setAttribute('aria-pressed',document.getElementById(b.dataset.for).value===b.textContent);
