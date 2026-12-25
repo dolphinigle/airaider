@@ -43,6 +43,8 @@ First draft, 53 lines. The designer dropped the "thing seen first" column and th
 
 **One name a building** (pt 2423; the designer: "this makes events fit better"): the try of pt 2421 is over; 47 buildings keep their word at every tier, six change it at tier 4.
 
+**Two names a building** (pt 2424): all 53 have a first name (tiers 1 to 3) and a second (4 to 6); no word is shared by two buildings, and tier 4, the plain second name, has no word in front.
+
 ### Remaking the page
 
 The page belongs to the Claude account that made it (the designer switches account on or after 2026-12-25). On another account:

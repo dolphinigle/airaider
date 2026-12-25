@@ -6,7 +6,7 @@ def load(f=H/'tiers.txt'):
     B, k = [], None
     for l in pathlib.Path(f).read_text().splitlines():
         if l.startswith('== '): k = l[3:]
-        elif l.startswith('= '): now, what, where, front, bg = [x.strip() for x in l[2:].split('|')]; now, _, name = now.partition(' > '); B.append(dict(kind=k, now=now, name=name or None, what=what, where=where, front=front, bg=bg, t=[]))
+        elif l.startswith('= '): now, what, where, front, bg = [x.strip() for x in l[2:].split('|')]; now, _, name = now.partition(' > '); B.append(dict(kind=k, now=now, name=name.replace(' / ', ', then '), names=name.split(' / '), what=what, where=where, front=front, bg=bg, t=[]))
         elif re.match('[1-6] ', l): B[-1]['t'].append(tuple(x.strip() for x in l[2:].split(' | ')))
     return B
 def ask(q):
