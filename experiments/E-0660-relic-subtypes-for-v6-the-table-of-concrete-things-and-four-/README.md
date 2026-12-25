@@ -34,3 +34,12 @@ The designer (D-1103 point 2353): the relic subtypes are designed next, before l
 - **The four that need Value 4★ hardly ever come:** on a 3★ relic Morale 2.3%, Thrifty 1.4%, Damage 0.3%, HP 0.3% of its bonuses.
 
 **Next:** the designer settles the building effects and the four at Value 4★; then every effect gets its things, `table.txt` as the stock. *Claude's proposals, not answered:* a building effect uses its skill's things, so 21 skills cover 63 effects; a relic with several bonuses takes the thing of its rarest one when it is made; a rerolled relic turns into a new thing; any star for any subtype.
+
+## The effects for v6: Claude's proposal, waiting for the designer (points 2560, 2561)
+
+Left out, turned down before (points 987, 988): faster XP, faster healing, lighter injuries, better loot, every quest check, relationships, the eleven fight mods. A relic gives no Prestige (point 1260).
+
+- **Buildings, 22 of 42:** only where several people can work at once, so a find suits more than one person: the 5 gatherers, the 11 workshops, Envoy's Office, Torture Room, Whipping Yard, Guard Post, Captive Market, Hostel. It comes to one building a skill, two for Leadership. Out: the 7 Morale and 10 Prestige buildings, the Obedience Classroom, the Training Hall and the Thrall Exercise Yard. The building effects together stay as common as now (`kindWeight` 16 / 22).
+- **Value 3★, 5 to 12:** the attributes; a whole kind of building, +6% a star on the holder's work in any of them (gatherers, workshops, Morale, Prestige, captives); Damage and HP moved down from 4★, since a fighter has nothing but a skill and an attribute before it.
+- **Value 4★, 9:** Morale, Thrifty and seven new, sizes a star as first sketches: every skill +0.5 level; takes 6% less manpower; does 10% of its home work while away on a quest; Defiance -8% (thralls); and three that reach others (they revive FT-073's shelved workplace effects): the others in its building work 2% more; the others in its building get +0.5 Morale; the rest of its squad does 2% more damage.
+- With all of them equally likely, a bonus on a Value 4★ relic is a skill 36%, a building 28%, a 3★ effect 21%, a 4★ effect 16% (about 1.7% each). A skill was 48%, so the relic share (R72) is worked out again on paper once the list stands.
