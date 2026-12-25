@@ -1,14 +1,14 @@
-"""Puts the redraws that passed (check/take.json: {"splash": [ids], "sheet": [ids]}) into the finished sets; the old pictures are kept.  python3 -B check/takeover.py [dry]
+"""Puts the redraws that passed (check/take.json: {"splash": [ids], "sheet": [ids]}) into the finished sets; the old pictures are kept.  python3 -B check/takeover.py [take-2.json] [dry]
 Splashes go through /mnt/work/airaider-bulge/fixes and E-0627 merge.py (old ones: fixes/old), sheets into pose10/out (old ones: pose10/replaced)."""
 import glob, json, os, shutil, subprocess, sys
 import redraw as W
-T = json.load(open(W.HERE + '/take.json')); X = '/mnt/work/airaider-bulge/fixes'; dry = sys.argv[1:] == ['dry']; no = set(json.load(open(W.R + '/noline.json')))
+N = next((a for a in sys.argv[1:] if a.endswith('.json')), 'take.json'); T = json.load(open(f'{W.HERE}/{N}')); X = '/mnt/work/airaider-bulge/fixes'; dry = 'dry' in sys.argv; no = set(json.load(open(W.R + '/noline.json')))
 def cp(a, b, keep=False):
     assert os.path.exists(a), a
     if keep and os.path.exists(b): return   # never write over a kept old picture
     if not dry: os.makedirs(os.path.dirname(b), exist_ok=True); shutil.copy2(a, b + '.part'); os.replace(b + '.part', b)
 for i in T['splash']:
-    assert i in W.SP and i not in no, i   # the men without their line wait for the designer
+    assert i in W.SP and (i not in no or N != 'take.json'), i   # the men without their line: only on the designer's word (take-2.json)
     cp(f'{W.V6}/pics/{i}.png', f'{X}/old/{i}.png', True)
     for d, e in (('pics', 'png'), ('keyed', 'png'), ('prompts', 'txt')): cp(f'{W.R}/splash/{d}/{i}.{e}', f'{X}/{d}/{i}.{e}')
 for i in T['sheet']:

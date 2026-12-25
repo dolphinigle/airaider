@@ -4,133 +4,152 @@
   "id": "catkin-man/animal-companion-1",
   "level": "redraw",
   "type": "beast man painted human",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "dragonkin-man/artistry-5",
   "level": "redraw",
   "type": "beast man painted human",
-  "result": "still"
+  "result": "still",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "dragonkin-man/melee-natural-or-beast-1",
   "level": "redraw",
   "type": "beast man painted human",
-  "result": "still"
+  "result": "still",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "dragonkin-man/thrall-ranged-3",
   "level": "redraw",
   "type": "beast man painted human",
-  "result": "still"
+  "result": "still",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "wolfkin-man/dark-2",
   "level": "redraw",
   "type": "beast man painted human",
-  "result": "still"
+  "result": "still",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "wolfkin-man/smithing-4",
   "level": "redraw",
   "type": "beast man painted human",
-  "result": "still"
+  "result": "still",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "wolfkin-man/thrall-artistry-1",
   "level": "redraw",
   "type": "beast man painted human",
-  "result": "still"
+  "result": "still",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "wolfkin-man/thrall-lore-1",
   "level": "redraw",
   "type": "beast man painted human",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "wolfkin-man/thrall-nature-2",
   "level": "redraw",
   "type": "beast man painted human",
-  "result": "still"
+  "result": "still",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "catkin-man/spirit-unorthodox-3",
   "level": "redraw",
   "type": "beast man painted human",
-  "result": "still"
+  "result": "still",
+  "designer": "fix the prompt"
  },
  {
   "kind": "sheet",
   "id": "southerner-woman/blood-1",
   "level": "redraw",
   "type": "cut off",
-  "result": "still"
+  "result": "still",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "westerner-man/holy-1",
   "level": "redraw",
   "type": "cut off",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "easterner-man/thrall-survival-5",
   "level": "redraw",
   "type": "extra arm or hand",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "northerner-woman/artistry-4",
   "level": "redraw",
   "type": "extra arm or hand",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "catkin-man/thrall-mining-4",
   "level": "redraw",
   "type": "extra arm or hand",
-  "result": "still"
+  "result": "still",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "dragonkin-man/smithing-2",
   "level": "redraw",
   "type": "extra arm or hand",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "dragonkin-woman/cooking-5",
   "level": "redraw",
   "type": "extra arm or hand",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "easterner-man/negotiation-4",
   "level": "redraw",
   "type": "extra arm or hand",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "easterner-woman/roguery-4",
   "level": "redraw",
   "type": "extra arm or hand",
-  "result": "still"
+  "result": "still",
+  "designer": "fix the prompt"
  },
  {
   "kind": "splash",
@@ -138,21 +157,24 @@
   "level": "redraw",
   "type": "extra arm or hand",
   "result": "fixed",
-  "held": true
+  "held": true,
+  "designer": "fix the prompt"
  },
  {
   "kind": "splash",
   "id": "orc-woman/thrall-nature-3",
   "level": "redraw",
   "type": "extra arm or hand",
-  "result": "unsure"
+  "result": "unsure",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "southerner-woman/thrall-lore-3",
   "level": "redraw",
   "type": "extra arm or hand",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
@@ -160,21 +182,24 @@
   "level": "redraw",
   "type": "extra arm or hand",
   "result": "fixed",
-  "held": true
+  "held": true,
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "wolfkin-woman/melee-unorthodox-1",
   "level": "redraw",
   "type": "extra arm or hand",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "catkin-man/thrall-nature-3",
   "level": "redraw",
   "type": "extra leg or foot",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
@@ -182,35 +207,40 @@
   "level": "redraw",
   "type": "extra leg or foot",
   "result": "fixed",
-  "held": true
+  "held": true,
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "catkin-woman/bow-4",
   "level": "redraw",
   "type": "extra leg or foot",
-  "result": "unsure"
+  "result": "unsure",
+  "designer": "fix the prompt"
  },
  {
   "kind": "splash",
   "id": "easterner-man/thrall-animal-handling-4",
   "level": "redraw",
   "type": "extra leg or foot",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "easterner-woman/two-handed-graceful-3",
   "level": "redraw",
   "type": "extra leg or foot",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "northerner-woman/thrall-survival-5",
   "level": "redraw",
   "type": "extra leg or foot",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
@@ -218,84 +248,96 @@
   "level": "redraw",
   "type": "extra leg or foot",
   "result": "fixed",
-  "held": true
+  "held": true,
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "orc-man/thrall-artistry-3",
   "level": "redraw",
   "type": "extra leg or foot",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "wolfkin-woman/leadership-5",
   "level": "redraw",
   "type": "extra leg or foot",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "easterner-woman/bow-4",
   "level": "redraw",
   "type": "limb in the wrong place",
-  "result": "unsure"
+  "result": "unsure",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "catkin-man/elemental-3",
   "level": "redraw",
   "type": "two tails",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "dragonkin-man/unarmed-4",
   "level": "redraw",
   "type": "wrong limb",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "catkin-man/fae-3",
   "level": "maybe",
   "type": "beast man painted human",
-  "result": "no change"
+  "result": "no change",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "catkin-man/intimidation-7",
   "level": "maybe",
   "type": "beast man painted human",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "catkin-man/ranged-unorthodox-2",
   "level": "maybe",
   "type": "beast man painted human",
-  "result": "no change"
+  "result": "no change",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "catkin-man/thrall-crafting-3",
   "level": "maybe",
   "type": "beast man painted human",
-  "result": "still"
+  "result": "still",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "dragonkin-man/animal-handling-2",
   "level": "maybe",
   "type": "beast man painted human",
-  "result": "no change"
+  "result": "no change",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "dragonkin-man/blood-3",
   "level": "maybe",
   "type": "beast man painted human",
-  "result": "still"
+  "result": "still",
+  "designer": "new"
  },
  {
   "kind": "splash",
@@ -303,28 +345,32 @@
   "level": "maybe",
   "type": "beast man painted human",
   "result": "no change",
-  "held": true
+  "held": true,
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "catkin-man/thrall-ranged-5",
   "level": "maybe",
   "type": "beast man painted human",
-  "result": "no change"
+  "result": "no change",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "catkin-man/thrall-survival-3",
   "level": "maybe",
   "type": "beast man painted human",
-  "result": "no change"
+  "result": "no change",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "wolfkin-man/lightning-4",
   "level": "maybe",
   "type": "beast man painted human",
-  "result": "no change"
+  "result": "no change",
+  "designer": "new"
  },
  {
   "kind": "splash",
@@ -332,70 +378,80 @@
   "level": "maybe",
   "type": "beast man painted human",
   "result": "no change",
-  "held": true
+  "held": true,
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "wolfkin-man/thrall-artistry-1",
   "level": "maybe",
   "type": "beast man painted human",
-  "result": "no change"
+  "result": "no change",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "wolfkin-man/thrall-leadership-4",
   "level": "maybe",
   "type": "beast man painted human",
-  "result": "no change"
+  "result": "no change",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "dragonkin-woman/spirit-nature-4",
   "level": "maybe",
   "type": "cut off",
-  "result": "still"
+  "result": "still",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "northerner-man/cooking-3",
   "level": "maybe",
   "type": "cut off",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "dragonkin-man/thrall-artistry-5",
   "level": "maybe",
   "type": "extra arm or hand",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "dragonkin-woman/crafting-5",
   "level": "maybe",
   "type": "extra arm or hand",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "dragonkin-woman/firearm-1",
   "level": "maybe",
   "type": "extra arm or hand",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "easterner-man/firearm-3",
   "level": "maybe",
   "type": "extra arm or hand",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "southerner-man/thrall-animal-handling-3",
   "level": "maybe",
   "type": "extra arm or hand",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "old"
  },
  {
   "kind": "splash",
@@ -403,62 +459,71 @@
   "level": "maybe",
   "type": "extra leg or foot",
   "result": "fixed",
-  "held": true
+  "held": true,
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "dragonkin-woman/thrall-intimidation-5",
   "level": "maybe",
   "type": "missing part",
-  "result": "still"
+  "result": "still",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "catkin-man/survival-1",
   "level": "maybe",
   "type": "missing part",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "dragonkin-man/smithing-3",
   "level": "maybe",
   "type": "missing part",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "southerner-man/thrall-nature-5",
   "level": "maybe",
   "type": "other clothes",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "orc-man/mining-1",
   "level": "maybe",
   "type": "other face",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "sheet",
   "id": "westerner-man/spirit-nature-3",
   "level": "maybe",
   "type": "other face",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "northerner-woman/survival-5",
   "level": "maybe",
   "type": "prop",
-  "result": "fixed"
+  "result": "fixed",
+  "designer": "new"
  },
  {
   "kind": "splash",
   "id": "southerner-woman/artistry-1",
   "level": "maybe",
   "type": "prop",
-  "result": "still"
+  "result": "still",
+  "designer": "new"
  }
 ]
