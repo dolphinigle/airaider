@@ -5189,4 +5189,10 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2605. **All 28 personality and mood icons are agreed in words (2026-12-26, the designer; E-0670).** Verbatim: "calm: (A). Humble: ok fine your flower is the best of all options. quiet: ok your mouse idea is fine". So Calm is a person sitting cross-legged with closed eyes, Humble the small violet bowing its head (v5's), Quiet a small grey mouse. The words to draw from: E-0670 `concepts.txt`.
 
+2606. **The Wagon on the Hill is redrawn; the quest texts are finished before anything else for the factions (2026-12-26, the designer; E-0673).** On Claude's two questions (three layouts of the Factions screen meanwhile; is the new wagon picture good), verbatim: "(1) no just finish this. (2) ok". So `n0148-1.png`, whose dragon girl had her tail coming out in front (the designer's find), is the new picture; the old one is in `airaider-events/redraw/old/`. The Factions screen waits until the texts are done.
+
+2607. **All eight Prisons are drawn before the rest (2026-12-26, the designer, on E-0648).** Verbatim: "ok prison is the most sus one. so i want you to draw all 8."
+
+2609. **The eight Prisons are accepted; the building rooms are ready for the bulk (2026-12-26, the designer, on E-0648).** Verbatim: "looks fine. ok i think good enough. save and record. then tell me wahts next and rdy for / compact". *Claude's reading:* the concepts are settled; tier 1 starts on the designer's word, which this is not yet.
+
 2608. **The 28 drawn personality and mood icons are accepted; the concept table for all other icons is to be written, then four icons a category drawn for the designer's look (2026-12-26, the designer; E-0670).** Verbatim: "all of them good, no redraws required. go ahead and create the table. once done i think just create four icons per category then ill have a look". Temperate and Craven stay as drawn. The table is `table.txt` in E-0670; its words are Claude's, open until the designer has looked.

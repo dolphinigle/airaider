@@ -2090,8 +2090,8 @@ concept: One long shared cell of rough brown stone behind a timber grille, with 
 mood: Stern and quiet.
 props: folded blankets, a stool, a clay water jug, tally marks on the wall
 places: 1 14 far back right; 2 36 a bit back right; 3 86 far back left; 4 62 front left
-art: One long shared cell, seen through its bars, with four plank bunks along the back wall: the prison of a mercenary company's small castle, where thralls sleep. The walls are rough brown stone with two small barred windows up high. Folded blankets, a stool, a clay water jug and tally marks on the wall show how long people have been here. The place is stern and quiet.
-front: A grille of heavy timber
+art: One long shared cell, seen through its bars, with four single plank bunks side by side along the back wall: the prison of a mercenary company's small castle, where thralls sleep. The walls are rough brown stone with two small barred windows up high. Folded blankets, a stool, a clay water jug and tally marks on the wall show how long people have been here. The place is stern and quiet.
+front: Slim upright bars of dark timber
 special: -
 - 3 | above | Iron Prison
 space: a cell seen through its bars, its back wall a barred gate onto a long corridor of more cells
@@ -2127,15 +2127,15 @@ mood: Stern and quiet.
 props: folded blankets, a stool, a clay water jug, tally marks on the wall
 places: 1 88 far back left; 2 14 front right; 3 38 a bit back right; 4 62 a bit back left
 art: A cave cell, seen through its bars, with four sleeping ledges cut into the rock: the prison under a mercenary company's small castle, where thralls sleep. The rock is rough and brown, and straw lies on the four bunks. Folded blankets, a stool, a clay water jug and tally marks on the wall show how long people have been here. The place is stern and quiet.
-front: A grille of heavy timber
+front: Slim upright bars of dark timber
 special: -
 - 3 | underground | Iron Prison
 space: a long, narrow cell, seen through its bars, an iron water gate at its end
-concept: A long grey stone cell with four iron bunks in a row, and a low iron grate at one end where a dark stream runs out.
+concept: A long grey stone cell with four iron bunks in a row, and an iron grate at its far end over a dark stream.
 mood: Cold and strict.
 props: iron bunks, chains on the wall, a heavy lock, lanterns
 places: 1 28 front right; 2 56 far back left; 3 80 a bit back left; 4 10 far back right
-art: A long, narrow cell, seen through its bars, with an iron water gate at its end where a dark stream runs out: the prison deep under a mercenary company's castle, where thralls sleep. The walls are neat grey stone, black with damp near the water. Four iron bunks, chains on the wall, a heavy lock and lanterns are all there is. It feels cold and strict.
+art: A long, narrow cell, seen through its bars, with an iron water gate at its far end, where a dark stream runs past behind the grate: the prison deep under a mercenary company's castle, where thralls sleep. The walls are neat grey stone, black with damp near the grate, and the floor is dry flagstone. Four single iron bunks, chains on the wall, a heavy lock and lanterns are all there is. It feels cold and strict.
 front: Black iron bars
 special: -
 - 4 | underground | Dungeon
