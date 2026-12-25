@@ -86,6 +86,12 @@ Put the creature where the screen has the most empty paper; the text above is fo
 
 Strength 3 (lines 20%, tint 3%) is accepted too, for a place where 2 is still too much. Measure the contrast only right behind the words (`mock/contrast.cjs`), never over the whole sheet.
 
+## Behind a list (point 2534)
+
+A list of people or relics is one sheet, with one large woodcut spanning the whole sheet behind all its rows. Never one picture a row: it repeats. The rows have no ground of their own except a wash that means something (a thrall's row pale slate-blue, the chosen one gold). While the list scrolls, the woodcut stays still (*Claude's*).
+
+**The ink says the rarity (point 2535):** behind a thing with a rarity the woodcut is printed in that rarity's colour (grey, green, blue, violet, amber), in two colours for a half star (a striped band). In a list the picture runs on and its ink changes from row to row. What has no rarity (gold, Morale, the buildings) is brown.
+
 ## Where else it could go (*Claude's* ideas, none decided)
 
 Always as a woodcut, whatever the place.
