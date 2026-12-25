@@ -3,7 +3,7 @@ python3 art_lean.py pick NAME N SEED  -> table/art/NAME-in.json (N events at ran
 python3 art_lean.py first NAME A B     -> the same from rows A to B of the first run's list (table/art/first.json)
 python3 art_lean.py write NAME        -> table/art/NAME.jsonl   (Opus medium, the whole table at once)
 python3 art_lean.py count NAME ; python3 art_lean.py prompts NAME PREFIX ID.. -> prompts/PREFIX-ID.txt"""
-import collections, json, random, re, sys, time
+import collections, json, os, random, re, sys, time
 from llm import ask, lines
 import art_table as T
 AP = T.AP; load = T.load; D = T.T
@@ -11,7 +11,10 @@ TONES = {'slice': 'Everyday people in an everyday moment.', 'middle': 'Attractiv
 PEOPLE = ' Everyone is drawn as appealingly as the heroes of a popular fantasy gacha game, dressed for who they are, the work and the weather, and every face shows what that person feels right now.{others} Draw only adults between twenty and sixty years old, in the background too, with grown-up faces and full adult height and build.'
 ANIMAL = {'wolfkin': 'wolf', 'catfolk': 'cat', 'dragonkin': 'dragon'}
 def animal(x, kind): return ANIMAL[x] if x != 'wolfkin' or not kind or re.search('wol(f|ves)\\b', kind.lower()) else next((a for a in ('fox', 'jackal') if a in kind.lower()), 'dog')  # the wolfkin men are also dogs and foxes (point 2090)
+CROC = 'crocodile'  # a kind that starts so is a true crocodile, no dragon (D-1103 points 2367, 2371; unit-art.md section 3)
+BODY = {'bara': 'massive, heavily muscled bara build, with a huge bull neck and a broad chest', 'musclegut': 'big musclegut build, with heavy arms, a huge bull neck and a big round belly'}  # the crocodiles' two builds in the painter's words; every other build is said as it is
 def beast(x, g, kind):  # a man is the whole animal, a woman has its ears and tail, or horns (point 2080)
+    if x == 'dragonkin' and g == 'man' and kind.startswith(CROC): return f'a fully scaled anthro crocodile, a crocodile man, {kind.partition(", ")[2] or "a heavy ridged tail"}, with a true crocodile head: a long, broad, heavy snout, scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down his neck, no horns, no ears, no hair'
     if g == 'man': return f'a scaled anthro dragonman, {kind}, with a snout, scales all over his face and body' if x == 'dragonkin' else f'a furry anthro {animal(x, kind)}man, {kind}, with a snout, fur all over his face and body'
     if x == 'dragonkin':  # a dragon's tail, not a devil's (point 2114): heavy and scaled, no spade or hook tip
         if 'scale' not in kind: kind = re.sub(r'\b(slim|medium|thin|slender)\b ', '', re.sub(r' (with|ending in) an? ([a-z]+ )?(spade|hook|hooked|arrow)\b[a-z ]*', '', kind)); kind = re.sub(r'\bdragon tail\b', 'dragon tail, heavy at the base and covered in scales,', kind, count=1).rstrip(',')
@@ -24,9 +27,9 @@ def others(r, sex):  # the people behind, by the peoples the row names; [people,
     def one(o, g):
         x, k = (o, '') if isinstance(o, str) else (o + [''])[:2]
         if x not in ANIMAL: return f'{MANY[x]} {g}'
-        k = ' or '.join(k.rsplit(', ', 1)); pick = f' ({k})' if k else ''  # several kinds to choose from, so that no two behind are the same animal (point 2104)
+        croc = x == 'dragonkin' and CROC in k; k = ', '.join(y for y in k.split(', ') if CROC not in y); k = ' or '.join(k.rsplit(', ', 1)); pick = f' ({k})' if k else ''  # several kinds to choose from, so that no two behind are the same animal (point 2104)
         if g == 'women': return f'grown women in their thirties with {"dragon horns and tails" if x == "dragonkin" else ANIMAL[x] + " ears and tails"}, no two with the same colours'
-        return f'scaled anthro dragonmen with snouts, no two the same colour{pick}' if x == 'dragonkin' else f'furry anthro men with animal snouts and fur all over, no two the same animal{pick}'
+        return f'scaled anthro dragonmen with snouts, no two the same colour{pick}' + (', and one massive, heavily muscled crocodile man without horns' if croc else '') if x == 'dragonkin' else f'furry anthro men with animal snouts and fur all over, no two the same animal{pick}'
     return ' Around them, further back: ' + '; '.join(' and '.join(one(o, g) for g in (sex.split(' and ') if ' and ' in sex else [sex])) for o in r['others']) + '.'
 SYS = 'You are the art director of a fantasy RPG about a mercenary company, its mercs and its thralls. You choose how the pictures of its events look. A script then builds the prompt for an image model: it adds the story itself, the art style and what each people looks like.'
 RULES = f'''Choose the picture of every story below. The image model reads the story too, so never describe the scene again: fill in only what the story leaves open, in a few plain words, and leave the rest to the painter.
@@ -35,7 +38,7 @@ You see the whole table at once. Vary the pictures across it: the places, the pe
 
 - "names": a fitting name for {{A}} and {{B}} where the story has them, else {{}}.
 - "place": what the place is, plainly ("a big castle kitchen").
-- "people": the main one to three, each [who they are, with their name if they have one ("Mateo, the farmer", never "{{A}}"); people; "man" or "woman"; build; kind]. Peoples: {', '.join(T.RACES)}: what the story or its trigger says, else whoever fits it naturally. Cast them as "The cast" below says. Builds: {', '.join(T.BUILDS['man'])} for men; {', '.join(T.BUILDS['woman'])} for women. The sexes as "who is in it" says. Everybody is a grown adult of ordinary size: never a child, never a giant. "kind" is for wolfkin, catfolk and dragonkin only, "" for everybody else: a few words, by "The cast" below: the animal and its colour for a wolfkin or catfolk man ("orange tiger", "black wolf", "German shepherd", "red fox"); the colour and the tail for a dragonkin man ("red dragon, tail with spikes along the top"); the animal, then only her hair, for a wolfkin or catfolk woman ("wolf, long black hair", "tiger, short orange hair", "cat, messy grey hair"); the hair, horns and tail for a dragonkin woman ("long red hair, ivory dragon horns and a thick red dragon tail covered in scales, with small spikes along the top"). For a picture with no people, [].
+- "people": the main one to three, each [who they are, with their name if they have one ("Mateo, the farmer", never "{{A}}"); people; "man" or "woman"; build; kind]. Peoples: {', '.join(T.RACES)}: what the story or its trigger says, else whoever fits it naturally. Cast them as "The cast" below says. Builds: {', '.join(T.BUILDS['man'])} for men (for a crocodile bara, now and then musclegut); {', '.join(T.BUILDS['woman'])} for women. The sexes as "who is in it" says. Everybody is a grown adult of ordinary size: never a child, never a giant. "kind" is for wolfkin, catfolk and dragonkin only, "" for everybody else: a few words, by "The cast" below: the animal and its colour for a wolfkin or catfolk man ("orange tiger", "black wolf", "German shepherd", "red fox"); the colour and the tail for a dragonkin man ("red dragon, tail with spikes along the top"), or for a crocodile "crocodile", then his scales and tail ("crocodile, dark olive scales, a pale yellow belly, a heavy ridged tail"); the animal, then only her hair, for a wolfkin or catfolk woman ("wolf, long black hair", "tiger, short orange hair", "cat, messy grey hair"); the hair, horns and tail for a dragonkin woman ("long red hair, ivory dragon horns and a thick red dragon tail covered in scales, with small spikes along the top"). For a picture with no people, [].
 - "others": which one to three peoples the people around them are, where the place would have others ("dragonkin" at the Dragon Throne's court; our own company is mixed); our pictures are lively, so name them wherever others would naturally be about (a yard, a hall, a kitchen, a market, a road, a camp, a tavern); [] only where the story has the main people alone. For the three beast peoples write [people, three or four different kinds] by the shares in "The cast", and none like a main person's: the painter picks from them, so that no two people behind are the same animal (["catfolk", "orange tiger, black panther, lion"], ["wolfkin", "grey wolf, husky, red fox"], ["dragonkin", "red, black, teal"]).
 - "tone": "slice" (everyday people, an everyday moment), "middle" (attractive people in an ordinary moment) or "hot" (attractive people showing skin). Your choice, as the story suits; use all three readily. A thrall's picture is never hot. Two members of one family together are never hot.
 - "mood": one or two words.
@@ -47,6 +50,7 @@ The cast. You hand out the peoples over the whole table yourself. First see whic
 - Catfolk men, of 100: orange tigers 20, lions 20, white tigers 13, black panthers 11, other tigers (black, golden, blue-grey) 10, snow leopards 10, house cats 8, leopards or jaguars 5, a lynx, puma or cheetah 3.
 - Wolfkin men, of 100: wolves 64 (grey 23, black 13, brown 12, white 9, red 4, golden 3), dogs 27 (mostly German shepherds and huskies, then Samoyeds and Dobermans, now and then a Saint Bernard, very rarely a golden retriever, never a Rottweiler), foxes 9; very rarely a jackal.
 - Dragonkin men, of 100: red 22, black 18, blue or teal 15, white 10, gold 10, green 10, grey 6, purple 4, orange 3, brown 2. Their tails: spikes or plates along the top 30, a blade or hook tip 14, a flame, crystal or ice tip 12, fins 10, a long eastern tail with a fur tuft 10, smooth 10, ridged like a crocodile's 8, a spade tip 6; mostly of medium thickness.
+- Crocodiles are men only, never a woman. Of 100 dragonkin men about 6 are true crocodiles instead: no dragon, no horns, a long heavy snout, a heavy ridged tail, scales in any natural or strong colour. They are cool and dangerous men: sellswords, hunters, guards, pit fighters, sailors, strong workers; never a cook or a comic one. Build bara (huge muscles), now and then musclegut (huge muscles and a big round belly).
 - Dragonkin women: any colour. Their tails read as a dragon's, never a devil's: always thick or heavy at the base and covered in scales, never slim or short, never a spade, arrow, hook, blade or club at the tip. Of 100: smooth scales 31, spikes along the top 19, bony plates along the top 15, a low crest along the top 11, a flame, crystal, ice or glowing tip 11, a long eastern tail with a fur tuft 11, fins 2 (only a woman of the water).
 - Wolfkin and catfolk women: vary the animals and the hair in the same spirit.
 
@@ -70,7 +74,7 @@ def fours(name, a, b, size=25):  # the events a to b of the first run's list tha
     for t in range(0, len(ids), size): save(f'{name}-{t // size + 1}', [row(E[i], k) for i in ids[t:t + size] for k in range(4)])
 def write(name):
     E = json.load(open(D + name + '-in.json')); t0 = time.time()
-    t, tok = ask(SYS, RULES + '\n'.join(f"{e['id']} | {e['why']} | who is in it: {e['who']} | {e['title']}: {e['text']}" for e in E), 'medium', 3000, writes=False); R = lines(t)
+    t, tok = ask(SYS, RULES.replace('The stories:\n', (open(D + name + '-note.txt').read() if os.path.exists(D + name + '-note.txt') else '') + '\nThe stories:\n') + '\n'.join(f"{e['id']} | {e['why']} | who is in it: {e['who']} | {e['title']}: {e['text']}" for e in E), 'medium', 3000, writes=False); R = lines(t)
     open(D + name + '.jsonl', 'w').write('\n'.join(json.dumps(r, ensure_ascii=False) for r in R) + '\n'); print(len(R), 'of', len(E), tok, 'tokens', round(time.time() - t0), 's'); assert [r['id'] for r in R] == [e['id'] for e in E]
 def count(name):
     R = load(D + name + '.jsonl'); P = [p for r in R for p in r['people']]; C = lambda it: dict(collections.Counter(it).most_common(20))
@@ -85,7 +89,7 @@ def prompts(name, pre, ids, path='prompts/{pre}-{id}.txt'):
     for r in load(D + name + '.jsonl'):
         if r['id'] not in ids: continue
         e = S[r['id']]; sex = {1: 'men', 2: 'women'}.get(e['v'], 'men and women'); r['people'] = [[who_is(p[0], r['names']), *p[1:]] for p in r['people']]; look = lambda p: beast(p[1], p[2], p[4]) if p[1] in ANIMAL else 'an orc %s with green skin' % p[2] if p[1] == 'orc' else AP.SEEN[p[1]].format(g=p[2])
-        who = 'The people: ' + '; '.join(f'{p[0]}: {look(p)}, {p[3]} build' for p in r['people']) + '. ' + TONES[r['tone']] + PEOPLE.format(sex=sex, others=others(r, sex)) if r['people'] else 'No people in the picture.'
+        who = 'The people: ' + '; '.join(f'{p[0]}: {look(p)}, {BODY.get(p[3]) or p[3] + " build"}' for p in r['people']) + '. ' + TONES[r['tone']] + PEOPLE.format(sex=sex, others=others(r, sex)) if r['people'] else 'No people in the picture.'
         open(path.format(pre=pre, id=r['id']), 'w').write('\n\n'.join([AP.FRAME, AP.text(dict(title=re.sub(r'\{([AB])\}', lambda m: r['names'].get(m[1], m[0]), e['title']), text=e['text'], names=r['names'])), f"The place: {r['place']}.", who + ' ' + AP.look(r), AP.STYLE]) + '\n')
 if __name__ == '__main__':
     a = sys.argv; {'fours': lambda: fours(a[2], int(a[3]), int(a[4])), 'first': lambda: first(a[2], int(a[3]), int(a[4])), 'pick': lambda: pick(a[2], int(a[3]), int(a[4])), 'write': lambda: write(a[2]), 'count': lambda: count(a[2]), 'prompts': lambda: prompts(a[2], a[3], a[4:])}[a[1]]()

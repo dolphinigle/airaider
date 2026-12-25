@@ -26,17 +26,17 @@ Working screens in `mock/play/`, one page: https://claude.ai/artifact/L4we8vZU3c
 - *Claude's:* height and body type are on it as on the unit page; "Dismiss all" and the like are the list's first line, only while a filter is on; the attack stays; the drawing is at half strength under the list.
 - Only the wolfkin and the dragonkin women have their drawing yet (FT-127), the others plain tinted paper.
 
-**The end of the week**, drawn anew in the Terror page's look (point 2505; `week.html`, data and pictures from `week.py`): E-0636's settled content and comments, with big v6 paintings for the level-ups in a frame of their rarity, the quest's place as a large picture, painted goods and round building pictures, long bars, coloured icons, the tug of war for Control against Defiance. Three layouts of one code: `#merc` one sheet, `#merc,papers` three sheets, `#merc,many` a sheet for each subject; `#thrall` and `#calm` likewise. When a week is too full, comments go first, then graphs, then the later shortages.
+**The end of the week** (`week.html`, data and pictures from `week.py`): the first redraw, in the Terror page's look with a layout of its own, was refused for not matching the accepted concept art (point 2513); now panel by panel the layout of `screens/week-1`, `week-2` with E-0636's data and comments, on paper, with the Terror page's ink, icons and drawing. Three versions of one code (point 2505): `#merc` one sheet, `#merc,papers` three sheets and a strip, `#merc,many` a sheet for each panel; `#thrall`, `#calm` likewise. A full week first closes up (`.tight`), then drops comments, then graphs, then later shortages.
 
 **The goods list, accepted (point 2504)** (`goods.html`, `#hidden`): the accepted list's place and size over the fort, which stays dark. v5's 122 goods by maker, the icons the real ones; what runs out or is out also stands in one line at the top; the eye button hides the locked ones (as on Morale); a press opens the good: who makes it, who uses it, the weeks left. The numbers are an example.
 
-**A small Prestige step** (`step.html`): the first, a note between two violet strips, was refused (point 2506). Now three printed sheets of its own (`draw.py` `dr-step-*`, $0.32): `#sheetA` laurel on ivory, `#sheetB` printed cloth on lilac, `#sheetC` a fort at sunrise with pennants; add `c-` for two steps in one week.
+**A small Prestige step, accepted (point 2509)** (`step.html#1` to `#20`, `-two`, `#all`): the first, a note between two violet strips, was refused (point 2506); now a printed sheet for each of the twenty Prestige tiers. The list of what is on each is `TIER` in `draw.py` (`raw/pics/dr-step-*`, $2.16 for the twenty); the middle two thirds stay plain, measured: under 1% ink where the content stands.
 
-**Checks:** `mock/look.cjs` (`people`: all forty, nothing cut or overlapping), `look2.cjs [weeks] [from,to]` (23 more weeks of each company, one sheet with mercs and a sheet for each subject with thralls: nothing cut or overlapping), `look3.cjs`, `contrast.cjs` (every kind of text at least 5 to 1 on its ground).
+**Checks:** `mock/look.cjs` (`people`: all forty, nothing cut or overlapping), `look2.cjs [weeks] [from,to]` (23 more weeks of each company, one sheet with mercs and a sheet for each subject with thralls: nothing cut or overlapping), `look3.cjs`, `look3b.cjs`, `contrast.cjs` (every kind of text at least 5 to 1 on its ground).
 
 ## Verdict
 
-The goods list is accepted. Waiting: Who stays with its separate list, the end of the week's layout, the Prestige step's sheet.
+The goods list is accepted. The Prestige step is accepted, its twenty papers wait for a look. Waiting: Who stays with its separate list, the end of the week.
 
 ## Next
 

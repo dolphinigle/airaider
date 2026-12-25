@@ -40,7 +40,9 @@ rows = ''.join(f'<section><h2>{e(n)}</h2><p>{e(why)} <b>In the background:</b> {
     f'<li class=t{i}><h3>{e(a)}</h3><p class=c>{e(b)}</p>' + ''.join(f'<h4>{h}</h4><p>{e(x)}</p>' for h, x in zip(('Where each person stands', 'Mood', 'Extra props (only some of them)'), (P[n, a][0], *P[n, a][2:]))) + f'<details><summary>Full prompt</summary>{full(n, a)}</details>' + '</li>' for i, (a, b) in enumerate(ts, 1)) + '</ol></section>'
     for n, st, why, ts in B if st == 'sample')
 page = open(f'{here}/concepts.src.html').read().replace('{{ROWS}}', rows)
-page = page.replace('{{PROMPT}}', full('Tavern', "Minstrels' Taproom"))
+import rooms
+if x := rooms.check(rooms.load()): sys.exit('\n'.join(x))
+page = page.replace('{{SAMPLES}}', rooms.page())   # tables 2 and 3 as they will be; the older samples (picture.txt) are off the page
 import collections, cast   # the cast of every building: one strip each (cast.py strips), who from place-art.md's slots table
 W = collections.defaultdict(list); AN = {'windup': 'wind-up'}
 for l in open(f'{here}/../../docs/design/place-art.md').read().split('<!-- slots:start -->')[1].split('<!-- slots:end -->')[0].split('\n')[3:]:
