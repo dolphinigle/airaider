@@ -98,3 +98,6 @@ The designer: "can you use that to ask a subagent to basically haiku vision chec
 - **Executioner** (the designer asked for a muscular sleeveless one like a picture from the concept art): he is in the table already, `westerner-man/intimidation-2`, with splash and sheet. Offered, not answered: a second one who fights with a two-handed axe.
 - **Heights and particle points** of the 1,189 sheets: done, E-0658.
 
+## Three crocodiles (2026-12-25, D-1103 point 2367)
+
+Rows in E-0564 `tables/dragonkin-man/rows`, splash lines in E-0620 `dragonkin-man-{merc,thrall}/batches/crocodiles.json`, tails in E-0632 `cast.json`. Splashes drawn with `check/api_splash.py` ($0.169, GPT Image 2.6 Sunburst High) in `/mnt/work/airaider-splash/pages/redraw2/{pics,keyed}/dragonkin-man/`; page https://claude.ai/artifact/9RKTyRos3VsAKhFqTmdHqK. Haiku, three reads each: a crocodile's head without horns or ears, two arms, two legs, one ridged tail, no teeth over a closed mouth, four portraits of the same man. The champion's ship's anchor reads as an axe (6 of 6 reads). **Waiting for the designer's look; not merged into the finished splashes, no sprite sheets yet.**

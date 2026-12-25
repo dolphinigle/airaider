@@ -187,5 +187,42 @@
   "variant": "wire snares",
   "work": "survival: snares rabbits and prepares their hides",
   "lowerGarment": "tight faded-blue cotton breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-6",
+  "name": "Dragonkin crocodile big-game hunter",
+  "archetypeFamily": "cool guy",
+  "twist": "A calm crocodile hunter who waits in the black water for hours and needs only one strike.",
+  "personality": "calm, patient, confident, deadly",
+  "expression": "a cool, half-lidded look, jaws shut",
+  "face": "a true crocodile head: a long, broad, heavy crocodile snout with raised nostrils at its tip, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down the back of his neck, no horns, smooth sides to his head, no ears, no head hair, glossy dark swamp-green scales with black bands, a tan lower jaw and throat, bright amber eyes with slit pupils",
+  "body": "bara",
+  "bodyText": "a big, powerful bara build, very broad shoulders, a deep chest, sculpted abs, thick bare arms, glossy dark swamp-green scales with black bands, a tan scaled chest and belly, rows of bony ridges down his back, a long, heavy, black-banded crocodile tail with a ridged top",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "hooded half-cloak over a bare chest",
+  "clothes": "a hooded moss-green half-cloak over one shoulder, a wide dark hide strap hung with ivory beast fangs across his bare scaled chest, bare arms with dark hide bracers, a broad belt, dark brown hide trousers, hide wraps round the shins, bare clawed feet",
+  "palette": [
+   [
+    "cloak moss",
+    "#4b5a2e"
+   ],
+   [
+    "wet hide",
+    "#3d2c22"
+   ],
+   [
+    "beast ivory",
+    "#e3d6b3"
+   ]
+  ],
+  "kit": "a broad, heavy hunting blade as long as his arm and a coil of rope at his hip",
+  "variant": "heavy hunting blade",
+  "work": "survival: hunts big game in the marshes and prepares the hides"
  }
 ]

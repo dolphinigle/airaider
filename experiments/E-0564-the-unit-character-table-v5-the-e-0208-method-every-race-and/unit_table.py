@@ -40,7 +40,7 @@ def ask(sysm, msg, effort):
     return P.ask(sysm, msg, effort=effort, writes=False)  # characters, never events: the event guide guard of E-0553 llm.py does not apply
 KEEP = {('wolfkin-man', 'melee-natural-or-beast'): 'the designer likes him, keep this very person, outfit and colours: ' + json.dumps(next(x for x in json.load(open(HERE + '/pilot/table.json')) if x['id'] == 'wolfkin-man-natural-weapons'), ensure_ascii=False),
         ('wolfkin-man', 'thrall-mining'): 'the designer: "wolfkin fallen tollmaster coal hauler is great". Keep this person, his look, clothes and restraints (the collar sits snug, not hanging low), as a heavy quiet grudge (Resentful): ' + json.dumps({k: v for k, v in next(x for x in json.load(open(glob.glob(X + 'E-0562-*/rows2/wolfkin-man-thrall-mining.json')[0]))['rows'] if 'tollmaster' in x['name']).items() if k in ('name', 'twist', 'personality', 'face', 'bodyText', 'heightCm', 'clothes', 'kit', 'palette', 'before', 'keepsake', 'restraint')}, ensure_ascii=False)}
-ADDED = {('wolfkin-man', 'two-handed-heavy'): 1}  # looks added from play over the count (pt 1951: the greatsword smith)
+ADDED = {('wolfkin-man', 'two-handed-heavy'): 1, ('dragonkin-man', 'two-handed-heavy'): 1, ('dragonkin-man', 'survival'): 1, ('dragonkin-man', 'thrall-melee'): 1}  # looks added from play over the count (pt 1951: the greatsword smith; pt 2367: the three crocodiles)
 NOTE = {('wolfkin-man', 'two-handed-heavy'): ' [a fifth look already exists: a steady charcoal-black greatsword medic, hunk, gold-edged harness; do not repeat him]', ('catkin-man', 'frost-magic'): ' [a fifth look already exists: a drowsy-browed orange tiger frost sentinel, bara; do not repeat him]'}
 KINW = {'wolfkin': 'a furry anthro wolf', 'catkin': 'a furry anthro cat', 'dragonkin': 'a fully scaled anthro dragon'}
 RN = {'northerner': 'Northern human', 'westerner': 'Western human', 'easterner': 'Eastern human', 'southerner': 'Southern human'}
@@ -84,6 +84,7 @@ def shares(n, kind):
         if T == 'northerner-man': out.append(f'Body hair: {say(counts({"standard": 25, "light": 25, "none": 50}, n))}. About half bearded.')
         out.append("Personalities lean the way section 3's table says for this race, as a lean only.")
     if RACE in B.HAIR and GEN == 'man': out.append(f'Head hair in its own style and colour: about {round(n * B.HAIR[RACE])}; the rest only short fur over the crown. Every one a furry anthro.' if RACE != 'dragonkin' else f'Head hair: about {round(n * B.HAIR[RACE])}.')
+    if T == 'dragonkin-man': out.append('Heads: most are horned dragons; of 100 men about 3 are true crocodiles (a long, broad, heavy crocodile snout, bony ridges, no horns, no ears, no hair, a heavy ridged tail; cool and dangerous men: sellswords, hunters, pit champions) and 2 are T-rex men (no horns).')  # D-1103 point 2367
     tw = {x['family']: x['twists'] for x in csv.DictReader(open(glob.glob(X + 'E-0048-*/samples/ideal-archetypes.csv')[0])) if x['gender'] == GEN}; tw = {k: ' · '.join(y for y in v.split(' · ') if not re.search(YOUNG, y)) for k, v in tw.items()}; fam = sorted(MIX['archetypes'][GEN]['families'], key=lambda x: -x['proposed'])
     if kind == 'thrall':
         t = MIX['thralls'][GEN]; w = {'none': 20, 'very light': 18, 'light': 22, 'middle': 24, 'heavy': 20 if GEN == 'man' else 12}
@@ -153,7 +154,7 @@ COLS = {'merc': 'id | who: one simple, warm sentence of 9 to 18 words: his main 
 def cols(kind):
     c = COLS[kind]
     if GEN == 'woman': c = c.replace('bulge: none or large', '-')
-    look = {'catkin-man': 'kind of cat and fur colours; hairstyle or "no hair"; eyes', 'dragonkin-man': 'scale colours and horns; head hair or "no hair"; eyes', 'wolfkin-man': None, 'northerner-man': 'heritage; skin; hair colour and style, beard or clean-shaven; eyes; body hair: standard, light or none',
+    look = {'catkin-man': 'kind of cat and fur colours; hairstyle or "no hair"; eyes', 'dragonkin-man': 'scale colours and horns (or crocodile or T-rex, no horns); head hair or "no hair"; eyes', 'wolfkin-man': None, 'northerner-man': 'heritage; skin; hair colour and style, beard or clean-shaven; eyes; body hair: standard, light or none',
             'catkin-woman': 'skin; hair colour, cut and style; cat ears and tail; eyes', 'wolfkin-woman': 'skin; hair colour, cut and style; wolf ears and tail; eyes', 'dragonkin-woman': 'skin; hair colour, cut and style; horns and scaled tail; eyes'}.get(T, 'heritage; skin; hair colour, cut and style; eyes' if HUM else 'skin; hair colour, cut and style; eyes')
     if HUM and kind == 'merc': look += '; dress culture'
     if look: c = c.replace('fur colours; hairstyle or "no hair"', look)
