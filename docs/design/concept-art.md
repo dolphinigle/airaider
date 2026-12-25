@@ -9,6 +9,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | Set | Files | Accepted | Made in | Page tab |
 |---|---|---|---|---|
 | The Hold, whole base: a merc, a thrall and a mixed company at T1 to T4 | `hold/final/{merc,thrall,mixed}-T1..T4.jpg` (12) | pt 1864; tiered walkways, rails and stairs pt 1865 | [E-0605](../../experiments/E-0605-hold-concept-decorations-ladders-and-the-panorama-then-the-n/README.md) finals | Final: merc / thrall / mixed company |
+| **The fort at tiers 1 to 6:** the look of every tier in v6 | `hold/tiers/fort-T1..T6.jpg` (6) | pts 2405, 2408 | [E-0659](../../experiments/E-0659-six-tiers-how-the-fort-and-a-room-look-from-tier-1-to-tier-6/README.md) round 18 | its own page, E-0648 README |
 | The Hold, 2 × 3 zoom: three bays by two storeys, mixed company, T3 | `hold/detail-1-zoom-2x3-mixed-T3.jpg` | pts 1869-1871 | [E-0606](../../experiments/E-0606-hold-detail-concepts-for-the-mixed-company-a-2x3-zoom-one-ro/README.md) detail 1 | Detail 1 |
 | One room: the Smithy, mixed company, T3 | `hold/detail-2-smithy-mixed-T3.jpg` | pts 1871, 1872 | E-0606 detail 2 | Detail 2 |
 | Fourteen single rooms, mixed company, T1 to T4 | `hold/rooms/<room>-T<n>.jpg` (14) | pts 1873, 1875, 1876, 1877 | E-0606 detail 3 | Detail 3 |
@@ -48,6 +49,10 @@ One brief draws the whole fort, zoomed out, for three companies: the merc compan
 | T2 | timber framing and plaster, terracotta roofs; honey timber walkways, plastered fronts, terracotta-red rails, timber stairs | 9 up, 2 below | summer |
 | T3 | dressed stone, round arches, slate roofs; grey flagstone walkways on stone brackets, stone balustrades and stairs | 13 up, 4 below | autumn |
 | T4 | carved stone, dark wood and gold, gilded slate roofs; dark wood walkways edged in pale stone, black iron rails with gold, pale stone stairs | 18 up, 8 below | winter |
+
+### The six tiers (6)
+
+The whole fort of the mixed company at each of the six tiers, drawn from scratch from its materials. **They replace the tier materials in the table above** (its T2 plaster, its T4 dark wood and gold); the older finals keep what they settled about walkways, rails, stairs and the art set. The principles and the materials of each tier: [place-art.md, The six tiers](place-art.md#the-six-tiers).
 
 ### The 2 × 3 zoom (1)
 

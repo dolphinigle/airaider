@@ -4719,3 +4719,6 @@ Next: the remaining concept art (concept-art.md section 7).
     - *Claude's:* with tiers 1 to 5 accepted (pt 2396), all six forts are settled.
 
 2406. **Tiers 1 to 5 are drawn from scratch too, the way of tier 6's accepted picture (2026-12-25, the designer).** Verbatim: "can you do the same for all the others. that "from scratch" image is the best." and "so from scratch all of them"
+
+2408. **The six forts are accepted, and the tiers' principles go into the core document for buildings (2026-12-25, the designer, on E-0659 round 18).** Verbatim: "for T1, both takes are fine. For T2, second take is beter. T3 also second take. T4 second take. T5 both are fine. all good finally. pls record and save, and in paritcular do put in the core art document for buildings (if not yet exist create) these principles for the tiers."
+    - *Picked* (E-0659 `raw/pics/scratch/`): `T1r` (or `T1s`), `T2r`, `T3p`, `T4r`, `T5r` (or `T5s`), `T6c`; shown in `docs/img/concept-art/hold/tiers/`. Principles: place-art.md, "The six tiers".
