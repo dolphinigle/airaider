@@ -152,7 +152,9 @@ Castle Cookhouse and Dormitory T1 (above), Stone Guard Post T2 (above, its battl
 
 **Too many and too big (point 2599): the four Taverns a third time** ($0.55, five bars $0.54). The events' line "drawn as appealingly as the heroes…" had made the guests the subject, 25 to 40 of them, some near our people's size. Now the ten buildings' lines give a number (three to seven, a small group at the Colosseum), "far back … small in the picture, about a quarter as tall as our people", and `APPEAL` says "They are only part of the background: good-looking grown adults … quiet and at ease, in plain clothes". What each people looks like and the Characters line stay. Haiku: 7 or 8 guests a room, 7 to 10% of the picture's height, read as quiet background, peoples right. **T1 drawn once more:** its bar went 80% across the front; the row now says "the short bar at the left side … on two barrels" (underground too). Superseded: E-0664 `old/*-too-many.png`, `old/taproom-wide-bar.png`. **Accepted (point 2603):** "yes good." All 80 prompts of the ten buildings carry the new line; 22 words that call a crowd ("a rope to hold back the crowd", "the busy market", "booths full of guests") are out of their rows too.
 
-**What the bulk costs:** 18 of 404 drawn; 386 rooms at $0.11 = $42.50; the pieces in front, 22 rooms and 7 Prisons, one call and a half each, $4.80; one room in six drawn again $7: **about $54**, about an hour at eight at once. *Not tried yet:* the Prison's bars in two calls: first, then tier 1, then 2 to 4.
+**The Prison in two calls works** (tier 1 above, `prison`; two takes, $0.44). `rooms.py` now draws the cell open (", seen through its bars" is left out of the prompt) and `demo.py lift <id>` writes the second call, the bars alone on magenta (`<id>-bars`), drawn anew over the cell's picture. Take 1: a camp, not a cell (spear, shield, fruit, the cage's gaps open to the outdoors) and bars over 47% of the picture. Take 2: the row says "close against the solid plank walls"; the Prison's shared line says "the few poor things that prisoners are allowed to keep"; the bars "only nine or ten, slim, each gap four times as wide as a bar" (24%). It drew no window, though the row asks for one. The four are placed with each face in a gap 9 to 11% wide; the gaps inside the door (4%) are too narrow for a face. **Waiting for the designer.**
+
+**What the bulk costs:** 18 of 404 drawn; 386 rooms at $0.11 = $42.50; the pieces in front, 22 rooms and 7 Prisons, one call and a half each, $4.80; one room in six drawn again $7: **about $54**, about an hour at eight at once. *Next, on the designer's word:* tier 1, then 2 to 4.
 
 ### NEXT, START HERE: the table is agreed (point 2571); the bulk waits for the designer's word
 
@@ -167,4 +169,4 @@ Castle Cookhouse and Dormitory T1 (above), Stone Guard Post T2 (above, its battl
 
 1. Change only the rows the designer names, in `rooms.txt`, then `rooms.py`, `concepts.py`, the page test, and `build.py`, which writes the agreed table into docs/design/place-rooms.md.
 2. On the designer's yes to the estimate: one Prison, then the bulk, tier 1 first.
-3. Not tried yet: the Prison in two calls (open cell first, bars alone after). `rooms.py` still writes the bars into the room's prompt.
+3. The Prison in two calls works (open cell, then the bars alone).

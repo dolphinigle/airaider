@@ -16,6 +16,7 @@ MOVED = {'comfortable-captive-yard': [(23, (37, 75), False), (34, (48, 94), Fals
  'cozy-taproom': [(75, (49, 73), False), (20, (47, 95), False), (52, (46, 91), True), (65, (47, 96), True), (36, (45, 88), False)],
  'minstrels-taproom': [(18, (49, 65), True), (55, (47, 94), True), (89, (46, 97), True), (72, (47, 97), True), (41, (46, 89), False)],
  'tavern': [(49, (39, 53), False), (24, (47, 95), False), (80, (46, 91), True), (63, (47, 95), True), (41, (46, 89), False)],
+ 'prison': [(15.5, (46, 92), True), (81, (37, 68), True), (32, (42, 83), False), (87, (47, 91), False)],
  'dormitory': [(50, (43, 85), False), (14, (48, 92), False), (32, (38, 78), False), (83, (48, 93), True), (67, (38, 78), True)],
  'shrine-below': [(57, (42, 82), True), (33, (48, 94), False), (70, (42, 83), True), (45, (47, 93), False), (81, (48, 94), True)],
  'menagerie-below': [(51, (39, 77), False), (80, (46, 91), True), (25, (39, 76), False), (39, (48, 94), False), (65, (47, 92), True)]}   # id -> [(across, (height, feet), left)] in the cast's order, after the drawing
