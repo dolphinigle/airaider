@@ -126,3 +126,8 @@ open('prompts/f-3.txt', 'w').write(icons4(["two crossed white battle axes, blade
 # round 9 (2026-12-26): the 28 personality and mood icons, the pilot (concepts.txt)
 CON = [l.strip().split(' | ') for l in open('concepts.txt') if ' | ' in l and l[0] != '#']
 for i in range(7): open(f'prompts/p-{i}.txt', 'w').write(icons4([c[1] for c in CON[i::7]]))  # every seventh: trait n is sheet n % 7, place n // 7
+# round 10 (2026-12-26): four of each group from the whole table (table.txt, four.txt)
+import table
+Q4 = [(i, g, n.split('; ')) for i, g, n in (l.strip().split(' | ') for l in open('four.txt') if l[0] != '#')]
+def tiles4(L): return four('a fort', L).replace(WAY['a'], W4).replace('soft hand-torn paper edges', 'straight edges')
+for i, g, N in Q4: open(f'prompts/{i}.txt', 'w').write((signs if g == 'Buildings' else tiles4 if 'tiles' in g else icons4)([table.T[g][n] for n in N]))

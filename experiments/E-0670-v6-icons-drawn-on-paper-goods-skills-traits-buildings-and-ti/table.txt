@@ -1,0 +1,931 @@
+# What each icon of icons.txt draws: name | one line. "= Group / Name" shares that drawing. Personality and mood: concepts.txt. Checked by python3 table.py.
+== Goods
+Vegetables | a round green cabbage and two orange carrots
+Grain | a golden wheat sheaf tied with a red ribbon
+Flax | a bundle of tall green stems with bright blue flowers
+Fruit | a big red apple beside an orange
+Flowers | a bunch of pink, yellow and white flowers
+Smokeleaf | three broad dried golden-brown leaves tied with twine
+Eggs | three eggs in a little straw nest
+Milk | a wooden pail full of white milk
+Hides | a whole brown animal hide, stretched flat
+Herbs | a tied bunch of green herbs
+Fish | a big silver-blue fish
+Mushrooms | one red mushroom with white spots and two brown ones
+Wood | a stack of three cut logs
+Water | a wooden bucket of clear blue water
+Sand | a heap of yellow sand with a small scoop stuck in it
+Clay | a wet lump of red-brown clay, a thumb mark pressed in it
+Stone | three square blocks of grey stone
+Ore | a rough grey rock with rusty orange veins
+Salt | a small open sack of white salt
+Planks | three planks tied in a bundle with rope
+Rope | a thick coil of tan rope
+Linen | a folded bolt of white cloth
+Rags | a crumpled heap of torn brown and grey cloth
+Leather | a rolled piece of smooth tan leather
+Hats | a wide straw hat with a green band
+Iron | a stack of three dark grey iron ingots
+Oil | a clay jug with golden oil running from its lip
+Bandages | a roll of white bandage, its end hanging loose
+Gruel | a plain wooden bowl of grey porridge, a wooden spoon in it
+Juice | a glass jug of orange juice
+Honey | a clay honey pot, golden honey running down its side
+Mana | a big glowing drop of bright blue
+Parchment | three blank sheets of cream parchment, their corners curling
+Games | a pair of white dice
+Meat | a raw red ham on the bone
+Wool | a round ball of cream wool
+Fertilizer | an open sack of dark manure, a green sprout on top
+Bones | two crossed white bones
+Bricks | a small stack of red bricks
+Coal | a pile of shiny black coal
+Woodenware | a wooden bowl and a wooden cup
+Furniture | a plain wooden chair
+Practice weapons | a blunt wooden sword with a leather grip
+Basic clothes | a plain brown tunic
+Boots | a pair of brown leather boots
+Iron tools | an iron hammer and a pair of tongs, crossed
+Chains | a short heavy chain of four dark iron links
+Lye | a grey crock beside a small heap of white ash
+Salve | a small round tin of green ointment, its lid off
+Pipeweed | a long wooden pipe, a thin curl of smoke rising from it
+Soup | a steaming bowl of orange soup
+Sugar | a white cone of sugar with two sugar cubes
+Meal | a plate with a fried egg, a small fish and green vegetables
+Grog | a dented tin mug of brown grog
+Mead | a curved drinking horn full of golden mead
+Charms | a carved wooden charm on a knotted red cord
+Candles | two cream candles, both lit
+Runestones | one round grey stone carved with a glowing blue rune
+Ink | a black ink pot with a white feather quill in it
+Rugs | a red striped rug, half unrolled
+Art | an ink drawing of a mountain on a curling sheet of paper
+Pottery | a round red clay jug with two handles
+Cushions | a plump square blue cushion with a tassel at each corner
+Glassware | a tall green glass bottle and a clear goblet
+Buckles | a square brass buckle on a leather belt
+Cloak | a long green cloak with a hood
+Gloves | a pair of brown leather gloves with woolly cuffs
+Velvet | a folded bolt of deep purple cloth, shining in its folds
+Cages | a square cage of thick iron bars, empty
+Armaments | an iron sword and a spear, crossed over a round shield
+Steel | a stack of three pale blue-white steel bars, shining
+Soap | a pink bar of soap with three bubbles
+Bombs | a round black bomb, its fuse burning
+Dye | three small pots of red, blue and yellow dye
+Acid | a glass flask of bright yellow-green acid, a drop from it eating a smoking hole
+Potion | a small corked bottle of red potion
+Sweet resin | a dark amber lump, sticky and shining, on a small dish
+Bread | a round loaf of bread with a scored crust
+Cheese | a round yellow wheel of cheese with one wedge cut out
+Jerky | three strips of dark red dried meat hanging from a string
+Preserved food | a sealed glass jar of green pickles, a cloth tied over its lid
+Beer | a small wooden barrel with a tap, white foam at its mouth
+Wine | a dark red bottle of wine and a full glass
+Moonshine | a brown stoneware jug with a cork, a small blue flame at its mouth
+Incense | a brass bowl with three burning sticks, smoke curling up
+Holy water | a round glass vial of pale blue water, a golden sun on its stopper
+Magic scrolls | a half-open scroll with a glowing blue circle on it
+Books | a thick closed book in red leather with brass corners
+Figurines | a small painted stone knight on a round base
+Mandrake | a fat brown root shaped like a little man, screaming, green leaves on its head
+Silk | a white silkworm cocoon on a ribbon of shining pearl-pink cloth
+Beasts | an angry brown bear behind the bars of a wooden cage
+Hardwood | one thick squared beam of dark red-brown wood, its rings showing
+Gems | three cut gems, one red, one blue, one green
+Luxury furniture | a carved armchair in red velvet with golden trim
+Fine clothes | a blue silk doublet with golden buttons and a fur collar
+Fine boots | a pair of tall black boots with golden buckles
+Steel tools | a shining steel saw and a chisel, crossed
+Armour | a polished steel breastplate
+Machinery | two interlocking brass gears
+Fine armaments | a steel longsword with a golden hilt on a blue cloth
+Fragrance | a cut-glass bottle of pink perfume with a round squeeze bulb
+Growth serum | a tall glass vial of green liquid, a leafy shoot bursting out of its top
+Elixir | a round golden-stoppered flask of glowing magenta
+Lotions | a round white porcelain jar of thick cream, its lid beside it
+Medicines | an open wooden box with a small bottle, a bandage and white pills in it
+Tea | a blue teapot with a steaming cup
+Opium | a red poppy flower with its round seed pod
+Feast | a whole roast chicken on a silver dish, grapes round it
+Roast | a browned leg of lamb on a spit
+Sweets | a fruit tart with cream and a cherry on top
+Mulled wine | a steaming glass mug of red wine with an orange slice in it
+Liqueur | a slim bottle of bright green liqueur with a tiny glass
+Spirit essence | a glass jar with a small white-gold light floating in it
+Lightning essence | a glass jar with a yellow lightning bolt in it
+Frost essence | a glass jar with a white-blue ice crystal in it
+Fire essence | a glass jar with an orange flame in it
+Dark essence | a glass jar with a violet-black swirl in it
+Tomes | a huge purple book with a golden clasp and a glowing blue eye on its cover
+Jewelry | a gold ring with a big red gem
+Fine art | an oil painting of a sunset in a heavy golden frame
+Winterwear | a thick brown coat with a white fur collar
+Wands | a plain crooked wooden wand, blue sparks at its tip
+Fine wands | a straight dark wand with golden rings and a blue rune stone at its tip
+== Buildings
+Gate | a big black iron gate
+Library | an open book
+Colosseum | a bronze gladiator's helmet with a red crest
+Salon | a violin with its bow
+Tournament Grounds | two crossed striped jousting lances
+Museum | an old painted vase
+Garden | a green watering can
+Zoo | an elephant's head
+Guild Hall | a golden wax seal with a ribbon
+Armory | a spear, a sword and an axe standing side by side
+Port | a wooden ship's wheel
+Farm | a wheat sheaf with a sickle
+Pasture | a cow's head with a bell round its neck
+Hunter's Lodge | a deer's antlers
+Work Yard | an axe stuck in a tree stump
+Mine | two crossed pickaxes
+Workshop | a big hand saw
+Tailor | a pair of open scissors
+Smithy | a black anvil
+Alchemy Lab | a round glass flask bubbling green
+Apothecary | a stone mortar and pestle
+Kitchen | a black cooking pot
+Brewery | a big wooden barrel lying on its side
+Shrine | a golden bell
+Mage Tower | a glowing violet crystal
+Scriptorium | a long white feather quill
+Atelier | a painter's palette with blobs of paint
+Mess Hall | a crossed fork and knife
+Tavern | a foaming wooden mug
+Bathhouse | a wooden bathtub with foam
+Laundry | a white shirt hanging from two pegs
+Infirmary | a big green cross
+Common Room | a stone fireplace with a warm fire
+Dormitory | a wooden bed with a red blanket
+Prison | a square window with thick iron bars
+Torture Chamber | a wooden rack with a rope wheel at each end
+Pillory Hall | an empty wooden pillory, one big hole and two small ones
+Watchtower | a tall wooden watchtower
+Thrall Mess | a dented tin bowl with a wooden spoon
+Discipline Yard | a coiled brown whip
+Captive Yard | an iron ring in a wooden post, a rope tied to it
+Captive Market | an auctioneer's wooden gavel over a pair of shackles
+Captive Classroom | a black slate with chalk marks and an iron chain round its frame
+War Room | a map with two small red flags stuck in it
+Arsenal | an open wooden chest with bombs and bottles in it
+Inn | a golden door key with a round wooden tag
+Reliquary | a golden casket with a glass window
+Training Ground | a straw training dummy on a post
+Training Pit | a round pit of sand ringed with wooden stakes
+Market | a pair of brass scales
+Contracts Office | a signed paper with a red seal and a quill lying across it
+Warehouse | three stacked wooden crates
+Embassy | two crossed flags, one blue, one red
+== Skills and attributes
+Melee | two crossed swords
+Ranged | a drawn wooden bow with an arrow on its string
+Magic | a twisted wooden staff with a glowing violet crystal on top
+Spirit | a white dove with spread wings, a golden ring of light above it
+Nature | a green seedling with two round leaves in a little mound of soil
+Athletics | a man in a short tunic running at full speed, seen from the side
+Mining | a miner's pickaxe
+Cooking | a frying pan with a fried egg
+Crafting | a carpenter's plane curling a shaving off a plank
+Tailoring | a spool of red thread with a needle through it
+Survival | a small green tent
+Artistry | a paintbrush drawing a stroke of red paint
+Negotiation | two hands in a firm handshake
+Leadership | a red banner with a golden star waving on a pole
+Intimidation | a horned black iron helmet with two glowing red eyes
+Lore | an owl sitting on a closed old book
+Smithing | a smith's hammer lying on an anvil
+Roguery | two thin lockpicks crossed in front of a black eye mask
+Animal Handling | a brown horse's head with a bridle
+Doctor | a brown leather doctor's bag
+Alchemy | a round glass flask of bubbling green liquid
+Strength | a bare muscular arm and shoulder, flexed, a leather band round the wrist
+Dexterity | a hand spinning a small dagger on one fingertip
+Intelligence | a glowing yellow light shining out of an open book
+Charisma | a golden theatre mask, smiling
+Constitution | a red heart in front of a round steel shield
+== Peoples, bodies, marks
+Northerner | a green pine tree heavy with snow
+Westerner | a grey stone castle with blue pointed roofs
+Easterner | a red pagoda with curved roofs
+Southerner | a green palm tree on a patch of yellow sand
+Wolfkin | a grey wolf's head, seen from the side
+Catkin | an orange cat's head, seen from the front
+Elf | a long pointed ear with a small gold ring in it
+Dragonkin | a red dragon's head with two horns, seen from the side
+Orc | a green orc's head with two big tusks and a black topknot
+Man | the blue male sign, a ring with an arrow pointing up and to the right
+Woman | the pink female sign, a ring with a small cross below it
+Straight | a heart split down the middle, half blue, half pink
+Bisexual | a heart in three stripes, pink, violet and blue
+Gay | a heart in rainbow stripes
+Asexual | a heart in four stripes, black, grey, white and violet
+Strong | a black iron kettlebell
+Weak | a thin brown twig snapping in two
+Tough | a grey rhinoceros's head
+Frail | a cracked white egg
+Nimble | a white hare in mid leap
+Clumsy | a yellow banana peel
+Clever | a red fox's head with bright eyes
+Dim | a grey donkey's head with drooping ears
+Tall | a giraffe's head on its long neck
+Short | a low wooden three-legged stool
+Handsome | a grown man's face with a square jaw and neat dark hair, one white sparkle beside it
+Very Handsome | a grown man's face with a square jaw and long golden hair, three big golden sparkles round it
+Beautiful | a grown woman's face with long dark hair and red lips, one white sparkle beside it
+Very Beautiful | a grown woman's face with long golden hair and red lips, three big golden sparkles round it
+Ugly | a warty green toad
+Very Ugly | a troll's face with a huge crooked nose and crooked teeth
+Scarred | a grown man's stern face with one long pale scar across the eye and cheek
+Sharp-eyed | a wide open eye with a bright blue iris
+Avatar | a golden sun crown floating in rays of light
+== Backgrounds
+Apprentice | a broom and a bucket
+Artist | a wooden easel with a small painting on it
+Assassin | a black hood with two narrow eyes in its shadow
+Attendant | a silver tray with a round silver cover on it
+Bandit | a brown hat above a red neckerchief tied as a mask
+Cook | a white cook's hat with a wooden spoon
+Courtier | an open red and golden folding fan
+Craftsman | a wooden mallet and a chisel, crossed
+Engineer | a brass gear with a drawing compass in front of it
+Entertainer | a red and yellow jester's hat with bells
+Farmer | a wooden pitchfork stuck in a small haystack
+Fighter | a champion's wide leather belt with a big golden plate
+Freed thrall | an iron shackle broken open, its chain snapped
+Healer | a wooden staff with one green snake wound round it
+Hunter | a curved brown hunting horn on a strap
+Jailer | a big iron ring with three keys
+Knight | a closed steel helmet with a blue plume
+Laborer | a wooden wheelbarrow full of stones
+Mercenary | a sword standing in a small pile of gold coins
+Merchant | a wooden abacus with red and blue beads
+Monk | a string of big brown prayer beads with a tassel
+Noble | a gold crown with red and blue gems
+Nomad | a round felt yurt with a red door
+Officer | a gold medal on a red and white ribbon
+Official | a wooden stamp and a red ink pad
+Priest | a tall white and gold bishop's hat
+Sailor | a black iron anchor with a rope round it
+Scholar | a pair of round spectacles on an open book
+Scientist | a brass telescope on three legs
+Shaman | a painted wooden mask with feathers and horns
+Smith | tongs holding a glowing orange horseshoe
+Soldier | a red and white army drum with two sticks
+Tailor | a dressmaker's dummy with a yellow measuring tape round it
+Thief | a black iron grappling hook on a coil of rope
+Thug | a heavy wooden club with iron spikes
+Wanderer | a walking stick with a red bundle tied to its end
+Witch | a tall pointed black hat with a purple band and a wide brim
+Wizard | an old man's face with a long white beard under a blue hat with golden stars
+== Fighting styles
+Weapon and shield | a round red shield with a sword standing behind it
+Single weapon | one slim rapier with a golden basket round its grip
+Dual wield | two short curved swords side by side, points up
+Two-handed, heavy | a huge iron war hammer
+Two-handed, graceful | one long slim curved sword with a very long wrapped grip
+Polearm | a halberd, its axe blade and spike on a long pole
+Unarmed | a clenched fist wrapped in white cloth
+Natural weapons | a grey furry paw with five long black claws
+Beast form | a big orange paw print
+Bow | a leather quiver full of arrows
+Crossbow | a wooden crossbow with a bolt loaded
+Firearm | a wooden flintlock pistol
+Throwing | three throwing knives spread like a fan
+Unorthodox | two short wooden sticks joined by a chain
+Animal companion | a brown hawk on a leather glove
+Elemental | a ring made of a flame, an ice crystal and a lightning bolt
+Fire | an open hand with a ball of orange fire above it
+Frost | an open hand with a white-blue ice crystal above it
+Lightning | an open hand with yellow lightning between its fingers
+Dark | an open hand with a violet-black ball of shadow above it
+Blood | an open hand with one big red drop above it
+Draconic | a golden dragon's eye with a slit pupil and red scales round it
+Nature | a wooden staff with green vines and leaves growing round it
+Fae | a pair of shining blue and pink fairy wings
+Holy | a golden cup shining with white light
+Faith | two hands pressed together in prayer
+== Injuries
+Arm | a bandaged hand and forearm, white cloth wrapped from the knuckles to the elbow, a spot of red on it, the bandage ending in a neat straight edge at the elbow
+Leg | a bare foot and shin tied to a wooden splint with white cloth, the cloth ending in a neat straight edge below the knee
+Head | a grown man's head with a clean white bandage wound round his brow and hair
+Face | a grown man's calm face with two crossed white plasters on his cheek
+Chest | a white rib cage with one rib cracked in red
+== Damage types
+Physical | a black iron mace with a spiked head
+Fire | an orange flame
+Frost | three sharp white-blue icicles growing from one point
+Lightning | a jagged yellow lightning bolt
+Dark | a black sun with ragged violet flames round it
+Spirit | a white-gold star with four long points
+== Needs
+Food | a bowl of stew with a loaf of bread beside it
+Drink | a brown jug and a full cup
+Baths | a wooden bathtub full of white foam
+Clothes | a folded shirt with a pair of trousers
+Medicine | a brown medicine bottle with a spoon
+Fun | a hand of four playing cards
+Room | an open door with warm yellow light behind it
+Thralls' food | a crust of dark bread on a tin plate
+Discipline | a wooden rod and a leather strap, crossed
+Wellbeing | a rough grey blanket, folded, with a cup of water on it
+== Factions
+Northern Jarldom | two crossed white battle axes, blades up, on a round dark stone grey disc
+Western Kingdom | a whole golden lion standing on its hind legs, facing left, on a round royal blue disc
+Eastern Empire | one solid black paper lantern with a black tassel, only thin red lines for its ribs, on a round crimson red disc
+Southern Isles | a teal sun with rays rising over three teal waves, on a round saffron yellow disc
+Orc Horde | one curved red tusk, its point up, on a round charcoal black disc with a red rim
+Dragon Throne | a closed treasure chest of brown wood with golden bands, an orange glow in its keyhole, on a round black disc with an orange rim
+Wolfkin Tribes | one curved ivory fang, its point down, on a round brown-grey disc
+Elven Woods | one green leaf, its tip up to the right, on a round cream white disc with a green rim
+Catfolk Bazaar | one ornate golden key, upright, on a round violet disc
+War | a stone tower in flames
+Military alliance | two shields side by side, one blue, one red, overlapping
+Trade war | a wooden trade cart, tipped over, a wheel broken off
+Trade alliance | a sailing ship loaded with crates
+Cold war | a dagger frozen in a block of ice
+Intelligence alliance | an eye looking through a keyhole
+In their debt | a gold coin locked to an iron ball by a chain
+== Quest and elite mods
+Regenerating | a green lizard with a bright new tail growing
+Vampiric | a black bat with spread wings and red eyes
+Thorns | a hedgehog rolled up, its spines out
+Mirrored | a silver mirror in a round frame, a lightning bolt bouncing off it
+Ethereal | a pale blue ghost
+Ambush | two yellow eyes in a dark green bush
+Fire-touched | a sword with its blade on fire
+Frost-touched | a sword with its blade covered in ice
+Storm-touched | a sword with lightning running along its blade
+Iron-skinned | a square shield of grey iron plates with big rivets
+Hex-skinned | a square violet shield with a staring eye on it
+Radiant-skinned | a square golden shield giving off white rays
+Undying | a skeleton's hand reaching up out of a grave
+Ironclad | a tortoise with an iron shell
+Frenzied | four curved blades whirling in a circle
+Herculean | a huge man lifting a boulder over his head
+== Attack changes
+Potent | a sword tip bursting into an orange flash
+Keen | an open razor with a white glint on its edge
+Quick | an arrow with two white wings
+Heavy | a big boulder falling, two lines above it
+Guarded | a steel gauntlet held up, palm out
+Leeching | a fat black leech with a red drop
+Poisonous | a dagger dripping with green poison
+Stunning | = Marks in a fight / Stunned
+Weakening | = Marks in a fight / Weakened
+Strengthening | = Marks in a fight / Strengthened
+Berserking | a roaring bear's head
+Executioner | a headsman's black axe stuck in a wooden block
+Slow Start | three swords side by side, each taller than the one before
+Lumbering | three swords side by side, each shorter than the one before
+Strong | = Skills and attributes / Strength
+Dexterous | = Skills and attributes / Dexterity
+Clever | = Skills and attributes / Intelligence
+Charming | = Skills and attributes / Charisma
+Hardy | = Skills and attributes / Constitution
+== Abilities
+Attack | one sword cutting down, a white arc behind it
+Heavy Attack | an axe crashing into the ground, the ground cracking
+Quick Attack | a dagger stabbing with three thin lines behind it
+Cleave | an axe swinging through a wide red arc
+Slow Cleave | a scythe swinging through a wide grey arc
+Double Attack | two arrows flying side by side
+Area Attack | a ring of fire with a burst in its middle
+Slow Area Attack | a flaming rock falling from the sky
+Stun | = Marks in a fight / Stunned
+Area Stun | a bronze gong struck by a hammer, rings of sound round it
+Weaken | = Marks in a fight / Weakened
+Area Weaken | a green cloud of foul smoke
+Mark | = Marks in a fight / Marked
+Guard | = Attack changes / Guarded
+Shield Wall | three tall blue shields standing side by side, overlapping
+Brace | a tall shield planted in the ground, a man's shoulder behind it
+Spikes | = Quest and elite mods / Thorns
+Self Heal | a heart with a green vine wound round it
+Heal | = Quest and route / Heals
+Ward | a dome of blue light
+Rally | a brass trumpet with a small red flag
+Inspire | a raised torch with golden rays
+Empower | = Marks in a fight / Strengthened
+Damage over time | = Marks in a fight / Bleeding
+Pure damage over time | a swarm of small black flies
+Slow damage over time | a green candle dripping poison
+Area damage over time | a rain of small red drops from a dark cloud
+Execute | = Attack changes / Executioner
+Berserk | = Attack changes / Berserking
+== Battle items
+Climbing rope | a coil of rope with an iron hook at its end
+Whetstone | a grey stone block with a knife being drawn along it
+Padded jack | a quilted cream vest with leather ties
+Map | a folded paper map with a red cross on it
+Healing draught | a small round bottle of green medicine with a leaf tied to it
+Smelling salts | a tiny open bottle with white fumes rising from it
+Venom coating | a sword blade with green slime running down it
+Corrosive coating | a sword blade with yellow slime eating into its edge
+Soulbane coating | a sword blade with violet smoke rising from it
+Melting coating | a sword blade glowing white-hot, drops falling from it
+Withering rite | a withered brown flower in a black bowl
+Null ward | a round stone charm with a line cut across its rune
+Vigil charm | a small silver bell on a red cord with an eye on it
+Fire ward scroll | a rolled scroll with an orange flame on its seal
+Frost ward scroll | a rolled scroll with a white-blue ice crystal on its seal
+Storm ward scroll | a rolled scroll with a yellow lightning bolt on its seal
+Shrapnel Bomb | a round black iron bomb studded with nails, its fuse burning
+Spirit Bomb | a round white bomb with a golden star on it, its fuse burning
+Dark Bomb | a round violet bomb with a black swirl on it, its fuse burning
+Turn undead scroll | an open scroll with a golden sun on it, a skull crumbling below
+Chilling elixir | a frosted blue flask with icicles hanging from it
+Blinding smoke | a clay ball with thick grey smoke pouring out
+== Prizes and items
+Healing Potion | a big heart-shaped bottle of red potion
+Raise a star | a golden star with a green arrow pointing up beside it
+Raise a random skill | a golden star on a white die
+Raise the best skill | a golden star wearing a small crown
+Risky star raise | a golden star with a crack down its middle
+Skill training | a green book with a golden star on its cover
+Random skill training | a green book with a white die on it
+Add a craft skill | a brown book with a small hammer on its cover
+Add a fighting skill | a red book with a small sword on its cover
+Risky new skill | a black book with a crack across its cover, violet light coming out
+Trade attributes | two arrows chasing each other round a flexed arm
+New attack | an open book with a sword rising out of its pages
+Remove a skill | a page torn in half
+Recruit | a grown figure wrapped in a long brown cloak, the hood hiding the face
+Captive | a tall cage covered with a grey cloth, the bars showing at the bottom
+Lootbox | a closed wooden chest with iron bands
+Blueprint | a blue sheet with a white drawing of a house on it
+New race to find | a blue sheet with a white drawing of a grown person's head on it
+Decoration | a potted plant with a red bow round the pot
+Goods as a prize | a nailed wooden crate with straw sticking out
+Manpower +1 | a steel helmet with a green arrow pointing up beside it
+== Company numbers
+Gold | a thick gold coin with a crown stamped on it
+Prestige | a violet cut gem
+Morale | a round golden face with a warm smile
+Terror | an open black iron shackle on a short chain
+Control | a gloved hand holding a pair of reins tight
+Defiance | a bare fist raised high, a snapped rope round its wrist
+Manpower | two soldiers' heads in steel helmets, side by side
+Captives held | two hands gripping iron bars
+Beds | a narrow wooden bed with a white pillow
+Work | a wooden-handled hammer
+Income | an open hand with a gold coin dropping into it
+Wages | a small stack of gold coins beside a paper list
+Healing fee | a gold coin with a white bandage round it
+Price of a captive | a paper price tag tied to a black shackle
+Obedience | a grown man in a plain tunic kneeling on one knee, head bowed
+Experience | a green laurel wreath
+HP | a big red heart
+Damage | a sword with a red drop at its tip
+Damage taken | a wooden shield with three arrows stuck in it
+Critical hit | a jagged red and yellow star of impact
+Dodge | a brown boot with a small white wing
+Healing done | = Quest and route / Heals
+Kills | a skull with a sword through it
+Injuries | two crossed white plasters with a spot of red
+Gold lost | a torn purse, gold coins falling out of the hole
+Spoilage | a mouldy green loaf of bread
+AI credit | a quill writing by itself, golden sparkles round it
+Creation points | a small jointed wooden figure, as artists use
+Effectiveness | a round brass gauge with its needle far to the right
+Special bonus | a blue prize rosette with two ribbon tails
+Staff's service | a white apron with a pocket
+Next prize | a wrapped box with a big red bow
+Good mood | a round green face, smiling
+Bad mood | a round purple face, frowning
+== Time
+Spring | a twig with pink blossom
+Summer | a big yellow sunflower
+Autumn | an orange maple leaf
+Winter | a big white-blue snowflake
+Weeks left | an hourglass with sand running
+Deadline of a threat | a red candle burnt almost down, wax dripping
+Calendar | a paper calendar page with one day ringed in red
+Next event | a hand ringing a brass bell
+End week | an orange sun going down behind a dark hill
+Grace weeks | an hourglass lying on its side
+== Menus and layers
+Build | a mason's trowel with a dab of mortar on it
+Goods | an open crate with bread, a bottle and a cheese in it
+Quests | a paper notice nailed to a post, a red seal on it
+Paper | a folded newspaper
+Map | a brass compass
+Market menu | a market stall with a red and white striped roof
+Roster | three grown people side by side, head and shoulders
+Week plan | a wooden board with rows of small pinned notes
+Items | an open leather backpack
+Unknowns | something round hidden under a purple cloth
+Report | a long paper scroll with a green tick at its end
+Lootboxes | two closed wooden chests, one on the other
+Factions | three small flags on poles, red, blue and yellow
+Conditions | a dark cloud with a lightning bolt over a small house
+Goals | a mountain with a red flag on its top
+Chronicle | a big old open book with a red ribbon in it
+Memories | a small framed portrait with a dried flower
+Talk | a round speech bubble with three dots
+Settings | a small iron wrench
+The fallen | a grey gravestone with a flower at its foot
+Pretty view | a small framed picture of a castle
+Jobs | a paper list with a small hammer lying on it
+Toggles | a wooden lever switch
+Decorate | a roll of red patterned wallpaper
+Data view | a magnifying glass over coloured squares
+== Parts of the build menu and tabs
+Prestige buildings | a white marble column
+Gatherers | a woven basket with a small sickle leaning on it
+Workshops | a brick chimney with grey smoke
+Morale buildings | a steaming mug beside a warm fire
+Captive buildings | a small stone tower with barred windows
+Quest buildings | a signpost with two arrows
+Tiles | four square tiles, green, blue, yellow and red
+Upgrades | a hammer with a green arrow pointing up beside it
+Rooms | a small house cut open, two rooms inside
+Comforts | a soft armchair with a cushion
+== Buttons
+Send | a horse galloping, seen from the side
+Clear | a wooden bristle brush sweeping dust away
+Auto | a small clockwork key, brass
+Skip | an open book with one page flying over
+Quest log | a small brown notebook with a strap
+Uncover | a hand pulling a cloth away, light shining out
+Open a box | a hand lifting the lid of a wooden chest
+Hire | a hand signing a paper with a quill
+Capture | a rope lasso, its loop open
+Dismiss | a wooden door standing half open in its frame
+Let go | a white bird flying out of an open cage
+Make a thrall | an iron collar with a short chain, open
+Win over | a hand holding out a red apple
+Back to the pens | a wooden fence with its gate shut
+Train | a wooden practice sword hitting a post
+Train then sell | a wooden practice sword with a price tag tied to it
+Keep, no training | a wooden stool in front of a barred door
+Train first | a wooden practice sword with a small red flag on it
+Give | an open hand holding out a small sword
+Take off | a hand lifting a helmet off a stand
+Sell | a price tag with a gold coin on it
+Buy | a full shopping basket with a gold coin on its side
+Order | a clay seal pressed on a folded letter
+Edit | a pencil writing a line
+Delete | a crumpled ball of paper
+Say | a brass speaking horn
+Do | a hand with one finger pointing forward
+New picture | a blank canvas with a paintbrush leaning on it
+Poses and faces | two theatre masks, one laughing, one crying
+AI painting | a paintbrush painting by itself, golden sparkles round it
+Screenshot | an old wooden box camera
+Random | one white die with black dots
+Build here | a yellow stake with a red flag in a patch of earth
+Dig | a shovel in a heap of earth
+Move a room | a small house on four wheels
+Demolish | an iron sledgehammer breaking a brick wall
+Paint a tile | a wide flat paintbrush, its tip wet with green paint
+Clear a tile | a rake drawing lines in bare earth
+Buy a tile | a square of green field with a gold coin on it
+Keep in stock | a shelf with three full jars
+Make this first | a red ribbon with a golden first-place star
+Buy when short | an empty jar with a gold coin beside it
+Everyone | a crowd of six small heads
+Chosen people | one yellow head among three grey heads
+New recruits too | a grown person's head and shoulders with a green sprout beside it
+Show locked | an open eye above a small padlock
+Hide locked | a closed eye above a small padlock
+Lend a merc | a man in armour walking with a bundle, a green arrow behind him pointing out
+Deliver goods | a horse cart loaded with crates
+Hand over a captive | a grown man in rags, hands tied in front with rope, led by the rope
+Supply contract | a paper with a red seal on top of a wooden crate
+== What a unit is or does
+Merc | a blue shield with a sword on it
+Thrall | a brown shield with an iron collar on it
+Captive | a grey shield with iron bars on it
+Not hired yet | a grey shield, empty, with a dashed edge
+Trained captive | a grey shield with iron bars and a golden star on it
+On a quest | a pair of muddy boots walking along a road
+On loan | a sword wrapped in a paper label with string
+In the squad | four hands laid on one another
+Idle | a yellow crescent moon wearing a blue nightcap
+Resting | a hammock between two posts
+In a sickbed | a grown man lying in a bed under a white sheet, a cloth on his brow
+Teaching | a wooden pointer in front of a black slate
+Studying | a lit candle beside an open book
+Being made a thrall or won over | an open iron collar on a table with an hourglass beside it
+Guarding | a spear crossed with a lit lantern
+Hurt | a heart with a white plaster on it
+Not treated | a dirty, torn bandage
+Healed | a red heart with a green tick beside it
+Hungry | an empty bowl, licked clean, with a spoon
+Thirsty | an empty cup lying on its side with one last drop
+Will leave | a packed brown travelling bag
+Leaves this week | a packed brown travelling bag in an open doorway
+On the run | bare footprints leading away
+Escaped | a sawn-through iron bar, bent open
+Sold | a wooden gavel striking its block
+Held back | a green sprout under a heavy stone
+Best of the squad | a golden winner's cup
+Wanted by a side quest | a paper notice with a drawn face on it
+Front of the line | a tall shield in front of two faint swords
+Back of the line | a bow behind a low wooden fence
+== States of things and buildings
+Locked | a closed iron padlock
+Being built | wooden scaffolding round half a wall
+Blueprint needed | a blue sheet rolled up, tied with string
+Needs attention | a big red exclamation mark
+Short of a good | a jar with only a little left in the bottom
+Out of stock | an empty wooden crate with a cobweb in it
+Switched off | a candle just blown out, a curl of smoke
+Spoils | a brown rotten apple with a bite out of it and a fly on it
+At rest | a cat asleep, curled up
+Closed | a wooden door with a board nailed across it
+New | a golden starburst
+Worker's place | a wooden stool with a hammer on it
+Patient's place | a folding cot with a white sheet
+Event in this room | a paper note pinned to a door
+== Upgrades of their own
+Fine supplies | a wooden crate with a silver star on it
+Lavish supplies | a wooden crate with a golden star on it, red velvet spilling out
+Tier 5 | a stone tower with a golden crown on top
+Own comforts | a wooden cup with a white towel
+Fine own comforts | a silver cup with a blue towel
+Lavish own comforts | a golden cup with a purple towel
+Another Dormitory | two wooden beds, one above the other
+Another Prison | two iron barred doors side by side
+Iron Locks | a big square iron door lock with its key in it
+Leg Irons | an iron ball and chain with an ankle ring
+Night Patrols | a lit iron lantern with a ring handle
+Wanted notice | a paper poster with a man's face on it
+Kin notice | a paper poster with a wolf's head on it
+Sharp notice | a paper poster with a big blue eye on it
+Exact notice | a paper poster with a red target ring on it
+Second Request | two sealed letters, one on the other
+Second Offer | two paper scrolls, tied together with a ribbon
+Medium quests | a bronze skull
+Hard quests | a silver skull with horns
+Nightmare quests | a black skull with red flames in its eyes
+Reward targeting | a brass spyglass
+Strong lean | a brass weighing scale tipped far to one side
+Super lean | a black chess queen
+Do not drop | a wooden chest with a red line across it
+Winter Stall | a market stall with snow on its striped roof
+Guild Vaults | a round steel vault door
+== Quest and route
+Difficulty | a white skull, seen from the front
+Seat | an empty wooden chair with a high back
+Thralls welcome | an iron collar with a green tick beside it
+A merc must come | a sword with a green tick beside it
+Injury chance | a white crutch with a red drop beside it
+Fight | a sword and an axe clashing, a spark between them
+Rest | a campfire of three logs
+Boss | a black horned crown
+Elite | a red skull wearing a helmet
+Hoard | a heap of gold coins and gems
+Foe unknown | a black hooded shape with a white question mark for a face
+Fails the quest | a broken red wax seal
+Opens the way | a stone door standing open, light behind it
+Wounds | three red claw slashes
+Injures | = Company numbers / Injuries
+Heals | a bright green cross
+Strengthens | = Marks in a fight / Strengthened
+Weakens | = Marks in a fight / Weakened
+Raid | a wooden battering ram breaking a gate
+Escape attempt | a rope of knotted bed sheets hanging from a barred window
+Conflict quest | two torn banners, red and blue, their poles crossed
+Company's own work | a small stone fort with a hammer in front of it
+Quest level | a stone milestone at the side of a road
+Retreat | a white flag on a stick
+Quest failed | a broken sword stuck in the ground
+Item that helps here | a round bottle with a green tick beside it
+Even mix | a round cake cut in five slices of five colours
+Mostly gold | a fishing net full of gold coins
+Mostly recruits | a fishing net full of helmets
+Mostly captives | a fishing net full of iron chains
+Mostly goods | a fishing net full of bread and bottles
+Target | a round straw target with an arrow in its middle
+== Marks in a fight
+Bleeding | three red drops
+Burning | a man's shape in flames
+Frozen | a man's shape inside a block of ice
+Shocked | a man's shape lit white with yellow bolts round it
+Rotting | a violet hand crumbling to dust
+Holy burn | a hand with golden light burning through it
+Poisoned | a big green drop with a small skull in it
+Weakened | a sword snapped in two
+Strengthened | a golden sword pointing up with rays round it
+Stunned | three yellow stars circling on a swirl
+Slowed | a brown snail
+Marked | a red crosshair ring
+Shielded | a glowing blue shield
+Regenerating | = Quest and elite mods / Regenerating
+Enraged | a red face with bared teeth and steam from its ears
+Thorns up | = Quest and elite mods / Thorns
+Knocked out | a man lying flat on his back, a small swirl above his head
+== Paper and events
+Fort attacked | a stone wall with flaming arrows in it
+Festival | a string of three round paper lanterns, red, yellow and blue
+Wedding | two golden rings, linked
+Kin found | two halves of one broken medallion, side by side
+Year with us | a cake with one candle
+Envoy comes | a rider on a white horse with a blue flag
+Someone joins | a grown person stepping in through an open gate, waving
+Someone leaves | a grown person walking away with a bundle on a stick
+Goods arrive | a covered wagon full of sacks
+Extra quest | a rolled quest paper with a golden star on its seal
+Extra side quest | a small folded note with a golden star on it
+Building opens | a red ribbon cut by a pair of scissors
+Milestone | a golden trophy shaped like a tower
+Story | an old storybook with a dragon on its cover
+Study time | a stack of three books with an hourglass on top
+Favour | a hand giving a bouquet of white flowers
+Good event | a green four-leaf clover
+Bad event | a cracked mirror
+Event over | a theatre curtain, closed
+== Bonds
+Friends | two arms linked at the elbow, one in blue, one in green
+Rivals | two goats butting heads
+Lovers | two red hearts overlapping, one arrow through both
+Married | two hands holding, a gold ring on each
+Family | a tree with small round portraits on its branches
+Broke up | a red heart broken in two
+Made peace | a dove with an olive twig in its beak
+Drifted apart | a torn rope, its two ends hanging apart
+== Map
+Our fort | a small round stone tower with a red flag on top
+Squad on the road | four small riders in a row
+Place in trouble | a small village house with its roof on fire
+Place won | a small village house with a green flag on its roof
+== Goods tiles
+Farm: Vegetables | a vegetable field: rows of round green cabbages and carrots with orange tops showing
+Farm: Grain | a field of ripe wheat
+Farm: Flax | a field of flax with bright blue flowers
+Farm: Fruit | an orchard with four round apple trees full of red apples
+Farm: Flowers | a field of tulips in stripes of red, pink and yellow
+Farm: Smokeleaf | a field of tobacco plants with big flat leaves
+Farm: Mandrake | a field of dark purple mandrake plants, pale roots showing in the soil
+Pasture: Eggs | a wooden henhouse with two brown hens and a nest of eggs
+Pasture: Milk | a black and white cow beside a pail of milk on green grass
+Pasture: Meat | two pink pigs at a trough in brown mud
+Pasture: Wool | two white sheep beside a basket of wool on green grass
+Pasture: Fertilizer | a steaming dung heap with a pitchfork in it
+Pasture: Bones | a table with clean white bones and an ox skull
+Pasture: Silk | trays of green mulberry leaves with white silk cocoons on them
+Hunter's Lodge: Hides | a brown hide stretched on a wooden frame at the edge of a wood
+Hunter's Lodge: Herbs | a forest clearing with green and purple herbs and a small basket
+Hunter's Lodge: Fish | a blue pond with a small jetty and a basket of silver fish
+Hunter's Lodge: Mushrooms | a mossy log with big red and brown mushrooms
+Hunter's Lodge: Beasts | a big wooden cage with a brown bear in it, pine trees behind
+Work Yard: Wood | a chopping block with an axe in it and a stack of cut logs
+Work Yard: Water | a round stone well with a bucket, blue water inside
+Work Yard: Sand | a yellow sand pit with a shovel and a sieve
+Work Yard: Clay | a wet pit of red-brown clay with a spade
+Work Yard: Bricks | a smoking brick kiln with rows of red bricks
+Work Yard: Hardwood | one huge dark tree trunk lying felled, a long steel saw in it
+Mine: Stone | a quarry step with square grey blocks and a chisel
+Mine: Ore | a rock wall with rusty orange veins and a cart of ore
+Mine: Coal | a black coal seam with a pickaxe and a cart of coal
+Mine: Salt | a cave of white and pink salt crystals with a bucket
+Mine: Gems | a dark cave wall full of red and blue gems
+Workshop: Woodenware | a turning lathe with wooden bowls and cups beside it
+Workshop: Planks | a saw on a trestle with a stack of pale planks
+Workshop: Rope | a rope wheel with long tan ropes and a big coil
+Workshop: Furniture | a half-built wooden chair and a table with a pot of glue
+Workshop: Practice weapons | a rack of blunt wooden swords and a round wooden shield
+Workshop: Cushions | a big basket of white stuffing with blue and red cushions round it
+Workshop: Luxury furniture | a red velvet armchair on a workbench, golden nails beside it
+Workshop: Glassware | a glassblower's furnace with a glowing glass bubble on a pipe
+Tailor: Linen | a wooden loom with white cloth on it
+Tailor: Rags | a heap of brown and grey cloth strips with a knife
+Tailor: Leather | a wooden tanning tub with tan leather hanging over it
+Tailor: Basic clothes | a table with two plain brown tunics, scissors and thread
+Tailor: Boots | a cobbler's bench with brown boots and a small hammer
+Tailor: Hats | a table with three straw hats, one half woven
+Tailor: Buckles | a workbench with leather belts and shining brass buckles
+Tailor: Cloak | a dressmaker's dummy in a long green cloak
+Tailor: Gloves | a table with two pairs of leather gloves and tufts of white wool
+Tailor: Velvet | a loom with deep purple velvet on it
+Tailor: Fine clothes | a dressmaker's dummy in a blue silk coat with golden trim
+Tailor: Fine boots | a cobbler's bench with tall black boots and golden buckles
+Smithy: Iron | a small brick furnace pouring glowing iron into moulds, dark ingots beside it
+Smithy: Iron tools | a workbench with an iron hammer, an axe and a saw
+Smithy: Chains | a long chain of big iron links coiled round an anvil
+Smithy: Cages | a half-built square iron cage with thick bars
+Smithy: Armaments | a grindstone throwing sparks, with a broad sword on it and a red round shield beside it
+Smithy: Steel | a stone furnace glowing white, with a stack of bright steel bars
+Smithy: Steel tools | a workbench with a bright steel pickaxe, a wrench and tongs
+Smithy: Armour | a polished breastplate on a wooden stand, a helmet beside it
+Smithy: Machinery | three big interlocking brass gears on a workbench
+Smithy: Fine armaments | one ornate golden-hilted sword on a blue velvet cloth
+Alchemy Lab: Oil | a wooden screw press with golden oil running into a jar
+Alchemy Lab: Lye | a wooden barrel of grey ash dripping into a crock
+Alchemy Lab: Soap | rows of pink soap bars beside a foaming pot
+Alchemy Lab: Fragrance | a glass still dripping pink scent, rose petals round it
+Alchemy Lab: Bombs | a table with round black bombs and a bowl of black powder
+Alchemy Lab: Dye | three big vats of red, blue and yellow dye
+Alchemy Lab: Acid | a thick glass jar of bubbling yellow-green acid in an iron stand, burn holes in the table
+Alchemy Lab: Growth serum | a row of green vials with leafy plants growing wildly out of them
+Alchemy Lab: Elixir | a golden still with a round flask of glowing magenta under it
+Apothecary: Lotions | a marble table with white jars of cream and a honey pot
+Apothecary: Bandages | a pot of boiling water with long white bandages drying on a line
+Apothecary: Salve | a mortar of green paste with small round tins
+Apothecary: Pipeweed | a table with long wooden pipes and a bowl of brown leaf
+Apothecary: Potion | a shelf of small red potion bottles over a bubbling red flask
+Apothecary: Sweet resin | a hand press squeezing dark amber resin onto a tray
+Apothecary: Medicines | an open medicine cabinet with many little drawers and brown bottles
+Apothecary: Tea | a blue teapot on a brazier with cups and dried flowers
+Apothecary: Opium | a table with red poppies and a small glass lamp
+Kitchen: Gruel | a big iron pot of grey porridge with a ladle
+Kitchen: Soup | a black cauldron of orange soup over a fire
+Kitchen: Sugar | a copper pan of syrup with white sugar cones beside it
+Kitchen: Meal | a stove with a pan of fried eggs, fish and green vegetables
+Kitchen: Bread | a kitchen's brick oven with golden loaves on a wooden paddle
+Kitchen: Cheese | a wooden shelf with big yellow wheels of cheese
+Kitchen: Jerky | a smoking rack hung with strips of dark red meat
+Kitchen: Preserved food | rows of glass jars with green pickles and red peppers
+Kitchen: Feast | a long table laid with a roast chicken, a pie and grapes
+Kitchen: Roast | a leg of lamb turning on a spit over red coals
+Kitchen: Sweets | a table with a cream cake, fruit tarts and red cherries
+Brewery: Juice | a wooden fruit press with orange juice running into a jug
+Brewery: Grog | a rough open tub of brown grog with a tin dipper
+Brewery: Mead | a barrel of golden mead with a honeycomb on top
+Brewery: Beer | a big copper brewing kettle with white foam
+Brewery: Wine | a wooden tub of purple grapes beside a dark barrel
+Brewery: Moonshine | a copper still with a coiled pipe dripping into a jug, a coal fire below
+Brewery: Mulled wine | a red steaming pot of wine with orange slices in it
+Brewery: Liqueur | a glass cask of bright green liqueur with small bottles
+Shrine: Honey | three straw beehives among white flowers
+Shrine: Charms | a carving table with wooden charms on red cords
+Shrine: Incense | a big brass incense burner, blue smoke curling up
+Shrine: Candles | rows of cream candles hanging from a dipping rack over a tub of wax
+Shrine: Holy water | a white marble basin of shining pale blue water
+Shrine: Spirit essence | an altar with a white-gold light floating over it, glass jars beside it
+Mage Tower: Mana | a stone basin of glowing bright blue
+Mage Tower: Runestones | a chisel on a round stone with a glowing blue rune
+Mage Tower: Magic scrolls | a desk with an open scroll, a blue magic circle glowing on it
+Mage Tower: Lightning essence | two brass rods with yellow lightning between them, a jar below
+Mage Tower: Frost essence | a table covered in ice with a white-blue crystal in a jar
+Mage Tower: Fire essence | an iron brazier with a tall orange flame caught under a glass bell
+Mage Tower: Dark essence | a black cauldron of violet-black smoke in a chalk circle
+Scriptorium: Parchment | a pale hide stretched on a frame with a scraper, cream sheets beside it
+Scriptorium: Ink | a row of black ink pots with a bowl of soot
+Scriptorium: Books | a book press with red leather books
+Scriptorium: Tomes | a huge purple book open on a lectern, blue light over its pages
+Atelier: Jewelry | a jeweller's bench with golden rings and a red gem in a clamp
+Atelier: Games | a table with a chequered board, dice and carved pieces
+Atelier: Rugs | an upright loom with a red patterned rug half woven
+Atelier: Figurines | a table with small painted knights and pots of paint
+Atelier: Art | a drawing desk with an ink drawing of a mountain
+Atelier: Fine art | an easel with a bright oil painting in a golden frame
+Atelier: Pottery | a potter's wheel with a wet red clay jug on it
+== Embassy, empty and winter tiles
+Embassy wagons: Jarldom | a wooden wagon heaped with gifts, covered in dark grey cloth with two crossed white axes on it
+Embassy wagons: Kingdom | a wooden wagon heaped with gifts, covered in blue cloth with a golden lion on it
+Embassy wagons: Empire | a wooden wagon heaped with gifts, covered in crimson cloth with a black paper lantern on it
+Embassy wagons: Isles | a wooden wagon heaped with gifts, covered in saffron yellow cloth with a teal sun over waves on it
+Embassy wagons: Horde | a wooden wagon heaped with gifts, covered in black cloth with a curved red tusk on it
+Embassy wagons: Throne | a wooden wagon heaped with gifts, covered in black cloth with an orange glowing treasure chest on it
+Embassy wagons: Tribes | a wooden wagon heaped with gifts, covered in brown-grey fur with an ivory fang on it
+Embassy wagons: Woods | a wooden wagon heaped with gifts, covered in white cloth with a green leaf on it
+Embassy wagons: Bazaar | a wooden wagon heaped with gifts, covered in violet cloth with a golden key on it
+Empty: Farm | a bare field of freshly raked furrows with a small wooden rake
+Empty: Pasture | an empty patch of short grass with a wooden fence and a dry trough
+Empty: Hunter's Lodge | an empty forest clearing with a ring of cold stones
+Empty: Work Yard | an empty yard of trampled earth with one wooden stake
+Empty: Mine | a bare grey rock wall with a little rubble
+Empty: Workshop | an empty wooden workbench with a few shavings on the floor
+Empty: Tailor | an empty sewing table with a bare dressmaker's dummy
+Empty: Smithy | a cold empty corner of bare stone flags with an unlit hearth
+Empty: Alchemy Lab | an empty stone table with one clean glass flask
+Empty: Apothecary | an empty counter with a clean stone mortar
+Empty: Kitchen | an empty kitchen table with a clean iron pot, the stove cold
+Empty: Brewery | an empty stone floor with one dry open barrel
+Empty: Shrine | an empty white marble floor with an unlit candle stand
+Empty: Mage Tower | an empty dark floor with a faint chalk circle
+Empty: Scriptorium | an empty writing desk with a clean quill stand
+Empty: Atelier | an empty wooden floor with a bare easel
+Empty: Embassy | an empty paved courtyard with a flagpole, no flag
+Winter: Farm | a farm field asleep under thick snow, the rows just showing, a snowy rake
+Winter: Pasture | a meadow under thick snow, a snowy fence and a frozen trough
+Winter: Hunter's Lodge | a forest clearing under thick snow, animal tracks across it
+== Second recipe tiles
+Tailor: Winterwear | a dressmaker's dummy in a thick brown coat with a white fur collar
+Mage Tower: Wands | a workbench with three crooked wooden wands, blue sparks at their tips
+Mage Tower: Fine wands | one dark wand with golden rings in a velvet box, blue light round it
+Pasture: Milk 2 | a white goat beside a small can of milk on green grass
+Pasture: Meat 2 | three plump brown hens round a feeder in a yard
+Pasture: Wool 2 | a shaggy brown alpaca beside a basket of brown wool
+Pasture: Bones 2 | a cart of white bones beside a grinding stone
+Tailor: Basic clothes 2 | a table with thick knitted grey tunics and balls of wool
+Tailor: Hats 2 | a wooden hat block with a grey felt hat
+Tailor: Cloak 2 | a dressmaker's dummy in a crimson velvet cloak with a golden clasp
+Smithy: Iron 2 | a squat clay furnace fed with split logs, reddish ore beside it
+Alchemy Lab: Oil 2 | a barrel of silver fish beside a press dripping amber oil
+Alchemy Lab: Dye 2 | two vats of brown and violet dye with mushrooms in them
+Alchemy Lab: Acid 2 | a small glass still with red spotted toadstools round it
+Kitchen: Gruel 2 | a big iron pot of orange vegetable mash with a turnip beside it
+Kitchen: Soup 2 | a pot of brown mushroom soup with a basket of mushrooms
+Kitchen: Meal 2 | a table with baked fish, mushrooms and carrots on plates
+Kitchen: Meal 3 | a pan with a big mushroom omelette and a bowl of salad
+Kitchen: Meal 4 | a golden fish pie with halved boiled eggs
+Kitchen: Preserved food 2 | clay crocks of silver fish packed in white salt
+Kitchen: Feast 2 | a long table with a soup tureen, full plates and jars of pickles
+Brewery: Moonshine 2 | a copper still fed from a barrel of golden mead, a honey pot beside it
+Scriptorium: Parchment 2 | a vat of pale flax pulp with wet sheets drying on a rack
+Atelier: Figurines 2 | a table with small carved white bone figures

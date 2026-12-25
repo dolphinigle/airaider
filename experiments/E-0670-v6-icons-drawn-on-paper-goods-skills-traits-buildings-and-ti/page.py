@@ -3,7 +3,7 @@ import json, os, sys, numpy as np
 from PIL import Image, ImageFilter
 from scipy import ndimage as nd
 os.chdir(os.path.dirname(os.path.abspath(__file__))); out = sys.argv[1]; os.makedirs(out + '/i', exist_ok=True)
-SH = dict([('ic-a', (4, 4)), ('ic-b', (4, 4)), ('ic-c', (4, 4)), ('bld', (3, 4)), ('tile', (3, 3)), ('t4-farm', (2, 2)), ('t4-smithy1', (2, 2)), ('t4-smithy2', (2, 2))] + [(f'c4-{k}', (2, 2)) for k in ('farm1', 'farm2', 'smithy1', 'smithy2', 'smithy3')] + [(k, (2, 2)) for k in ['w-bld', 'w-bld-s', 'w-mix', 's-obj', 's-fix', 'k-tiles'] + [f'k-{i}' for i in range(8)] + [f'f-{i}' for i in range(4)] + [f'p-{i}' for i in range(7)]])
+SH = dict([('ic-a', (4, 4)), ('ic-b', (4, 4)), ('ic-c', (4, 4)), ('bld', (3, 4)), ('tile', (3, 3)), ('t4-farm', (2, 2)), ('t4-smithy1', (2, 2)), ('t4-smithy2', (2, 2))] + [(f'c4-{k}', (2, 2)) for k in ('farm1', 'farm2', 'smithy1', 'smithy2', 'smithy3')] + [(k, (2, 2)) for k in ['w-bld', 'w-bld-s', 'w-mix', 's-obj', 's-fix', 'k-tiles'] + [f'k-{i}' for i in range(8)] + [f'f-{i}' for i in range(4)] + [f'p-{i}' for i in range(7)] + [f'q-{i:02}' for i in range(31)]])
 for k, (R, C) in SH.items():
     if all(os.path.exists(f'{out}/i/{k}-{c}.webp') and os.path.getmtime(f'{out}/i/{k}-{c}.webp') > os.path.getmtime(f'raw/pics/{k}.png') for c in range(R * C)): continue  # cut already
     im = Image.open(f'raw/pics/{k}.png').convert('RGBA'); a = np.array(im)[..., 3]; W, H = im.size
@@ -16,7 +16,7 @@ for k, (R, C) in SH.items():
         ys, xs = np.where((m == c) & (a > 40))
         if not len(ys): print('  EMPTY', c); continue
         px = np.array(im); px[m != c] = 0; b = Image.fromarray(px).crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)); s = int(max(b.size) * 1.08); q = Image.new('RGBA', (s, s)); q.paste(b, ((s - b.width) // 2, (s - b.height) // 2)); q = q.resize((384, 384), Image.LANCZOS); q.save(f'{out}/i/{k}-{c}.webp', quality=92)
-        if k[:2] in ('ic', 'w-', 's-', 'k-', 'f-', 'p-') and k != 'k-tiles' or k == 'bld':  # the same with a thin rim of paper, for dark panels
+        if k[:2] in ('ic', 'w-', 's-', 'k-', 'f-', 'p-', 'q-') and k not in ('k-tiles', 'q-28', 'q-29', 'q-30') or k == 'bld':  # the same with a thin rim of paper, for dark panels
             al = q.split()[3].point(lambda v: 255 if v > 90 else 0).filter(ImageFilter.MaxFilter(15)).filter(ImageFilter.GaussianBlur(1.5)); r = Image.new('RGBA', q.size, (243, 233, 211, 0)); r.putalpha(al); r.alpha_composite(q); r.save(f'{out}/i/{k}-{c}-r.webp', quality=92)
 # the inside of each tile without its torn edge, to fill a square of the building menu (menu.cjs)
 import glob
@@ -40,7 +40,8 @@ for b, n in (('farm', '1-farm'), ('smithy', '3-smithy')):  # the accepted screen
     P[f'm/{b}-paint'] = 'data:image/jpeg;base64,' + base64.b64encode(__import__('pathlib').Path(f'raw/before/building-{n}.jpg').read_bytes()).decode()
     put(f'm/{b}-sq', Image.open(f'raw/look/sq-{b}.png'), 95)  # square.py
 g = Image.open('../../docs/img/concept-art/hold/tiers/fort-T3.jpg').convert('RGB'); put('bg', g.resize((1280, 1280 * g.height // g.width)), 60)
-import count, prompts
+import count, prompts, table
+QF = [[g, [[n, table.T[g][n], f'{i}-{c}'] for c, n in enumerate(N)]] for i, g, N in prompts.Q4]
 SM = [[g, n, f'k-{i % 8}-{i // 8}'] for i, (g, n, _) in enumerate(prompts.SAMPLES) if g in {x['name'] for x in count.G} and g not in ('Prizes and items', 'Factions')] + [['Prizes and items', 'Healing Potion', 'ic-b-10'], ['Buildings', 'Smithy', 's-obj-0']]
 SM.sort(key=lambda x: [g['name'] for g in count.G].index(x[0])); PAIR = 'Brave Craven Calm Wrathful Humble Proud Patient Reckless Gregarious Quiet Kind Cruel Stubborn Fickle Zealous Cynical Chaste Lustful Honest Deceitful Temperate Greedy Diligent Lazy Depressive Pessimist Optimist Sanguine'.split()
 CN = sorted([[n, a, f'p-{i % 7}-{i // 7}'] for i, (n, a) in enumerate(prompts.CON)], key=lambda c: PAIR.index(c[0])); assert len(CN) == 28
@@ -48,6 +49,6 @@ FM = [[n, {'jarldom': 'f-3-0', 'empire': 'f-3-1', 'throne': 'f-3-2'}.get(k, f'f-
 for _, k, _ in prompts.FAC: put('seal/' + k, Image.open(f'../../v5/public/img/factions/seal-{k}.webp').convert('RGBA').resize((160, 160), Image.LANCZOS), 88)
 SM = [[g, 'Arm', 'f-3-3'] if n == 'Arm' else [g, n, k] for g, n, k in SM]; SM.insert(0, ['Factions', 'Western Kingdom', 'f-0-1']); SM.sort(key=lambda x: [g['name'] for g in count.G].index(x[0]))
 TM = [[g, n, f'k-tiles-{i}'] for i, (g, n, _) in enumerate(prompts.TS)]
-h = open('page.html').read().replace("<script>{\n", "<script>{\nconst SM=" + json.dumps(SM) + ",FM=" + json.dumps(FM) + ",TM=" + json.dumps(TM) + ",CN=" + json.dumps(CN) + ";\nconst LIST=" + json.dumps(count.G, separators=(',', ':')) + ";\nconst P=" + json.dumps(P, separators=(',', ':')) + ";\n", 1)
+h = open('page.html').read().replace("<script>{\n", "<script>{\nconst QF=" + json.dumps(QF) + ",TB=" + json.dumps(table.T) + ";\nconst SM=" + json.dumps(SM) + ",FM=" + json.dumps(FM) + ",TM=" + json.dumps(TM) + ",CN=" + json.dumps(CN) + ";\nconst LIST=" + json.dumps(count.G, separators=(',', ':')) + ";\nconst P=" + json.dumps(P, separators=(',', ':')) + ";\n", 1)
 h = h.replace('src="i/${k}-${i}${r?\'-r\':\'\'}.webp"', 'src="${P[`i/${k}-${i}${r?\'-r\':\'\'}.webp`]}"').replace('<img src="i/${k}-${i}.webp"', '<img src="${P[`i/${k}-${i}.webp`]}"').replace('.src=b.dataset.z', '.src=P[b.dataset.z]')
 open(out + '/index.html', 'w').write(h); print(len(h) // 1024, 'KB', len(P), 'pictures')
