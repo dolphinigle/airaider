@@ -77,13 +77,6 @@ Recruit (a cloaked figure); Captive (a covered cage); Lootbox; Blueprint; New ra
 ~ a training book or star raise for one skill = the book or star with that skill's icon
 * the 15 opened and closed boxes; the painted loot card pictures: gold twice, potion, three books
 
-== Moodlets | things | unit page, Morale, paper
-? With a friend; Beside a rival; My love; Fell in love; Got married; At the wedding; Dumped; Divorced; Broke it off; A friend is gone; Heartbroken; Family is gone; Kin in chains; Good riddance; Raided; Letter from home; Bad news; Homesick; News from home; Worried; Lights in the sky; A good song; Warm spell; Blossom week; Holy day; Grey week; Howling nights; Bad dreams; Dread hum; A good week at work; A bad week at work
-
-== Weather and seasons abroad | things | quests, This Week, paper
-Blood Moon; Dread Fog; Favourable Omens; Blizzard; Thaw Roads; Rockfall; Ore Rush; Overgrowth; Hunting Season; Sandstorm; Caravan Season; Floods; Fishing Fair; Bandit Summer; Harvest Fair; Market closed
-Foes stronger; Pays more; Squad weaker
-
 == Company numbers | interface | top bar, week, everywhere
 Gold; Prestige; Morale; Terror; Control; Defiance; Manpower; Captives held; Beds; Work; Income; Wages; Healing fee; Price of a captive; Obedience; Experience; HP; Damage; Damage taken; Critical hit; Dodge; Healing done; Kills; Injuries; Gold lost; Spoilage; AI credit; Creation points; Effectiveness; Special bonus; Staff's service; Next prize
 Good mood; Bad mood
@@ -143,7 +136,7 @@ Bleeding; Burning; Frozen; Shocked; Rotting; Holy burn; Poisoned; Weakened; Stre
 
 == Paper and events | interface | paper, calendar, This Week
 Fort attacked; Festival; Wedding; Kin found; Year with us; Envoy comes; Someone joins; Someone leaves; Goods arrive; Extra quest; Extra side quest; Building opens; Milestone; Story; Study time; Favour; Good event; Bad event; Event over
-~ output up or down = Work with an arrow; conditions = Weather and seasons abroad
+~ output up or down = Work with an arrow
 
 == Bonds | interface | relations, paper
 Friends; Rivals; Lovers; Married; Family; Broke up; Made peace; Drifted apart
@@ -151,11 +144,6 @@ Friends; Rivals; Lovers; Married; Family; Broke up; Made peace; Drifted apart
 == Map | interface | world map
 Our fort; Squad on the road; Place in trouble; Place won
 ~ a faction's home = its emblem; a quest = its difficulty
-
-== Settings, sound, saves | interface | settings, title
-Sound; Sound off; Voices; Effects; Ambience; Music; Save; Load; New company; Title screen; AI writer; AI artist; AI off; Credits; Information; Help; Language; Controls; Screen; Quit
-~ game difficulty = Difficulty; seed = Random
-* the game's logo and Steam's pictures (last of all, point 2567)
 
 == Goods tiles | tiles | production buildings
 Farm: Vegetables*, Grain*, Flax*, Fruit*, Flowers*, Smokeleaf*, Mandrake*
@@ -194,3 +182,4 @@ Winter: Farm, Pasture, Hunter's Lodge
 # NOT NEEDED IN V6, by the designer's rulings: Power (2414); Hunt, Best fit, Pin (2346); workers' faces on tiles (2196); a warning for a busy merc (1930); zoom, minimap and alert tabs on the fort (2067); "Won" (2164); relic slots on rooms; the icon key, the AI log; the Disable switch (2533).
 # WORDS OR PAINT, not icons: rarity (a painted band), body type and height, thralls' dispositions, foe types and archetypes (the foe's face), hits in a fight.
 # RELICS WAIT: reworked completely (the designer, 2026-12-26), so nothing that is only for relics is listed: their kinds, effects, orbs, prize, menu, buttons, quest mix, the Combinator.
+# LATER, on the designer's word (2026-12-26): moodlets and the weather and seasons abroad (Blood Moon and the like), once v6's events are built; settings, sound and saves, once v6's settings are built. As listed before: git, commit "E-0670 round 7".
