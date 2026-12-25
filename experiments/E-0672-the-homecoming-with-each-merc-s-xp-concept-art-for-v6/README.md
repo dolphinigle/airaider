@@ -23,4 +23,6 @@ The designer (D-1103 point 2568): "oh right homecoming merc XP isnt drawn, lets 
 
 ## Result
 
-Drawn, waiting for the check and the designer.
+**Round 1 ($0.15, two pictures), page https://claude.ai/artifact/Mzyd4yU6N7A6ouBL382mdg** (`page.py`). Haiku read every name and number right on both, and each portrait as its own merc. Understood at a glance: `b1` 8 of 10, `a1` 6 (more on the screen, smaller cards). Off: in `a1` Hesk's strip hardly shows its two colours; `b1` has six small people at the gate, asked for in the prompt and not in the accepted picture.
+
+Waiting for the designer's pick.
