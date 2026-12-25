@@ -1,0 +1,23 @@
+"""The reward cards in three small styles, one row a notice, from the game's own art -> raw/refs/sheet-<a|b|c>.png; and the large cards -> raw/refs/cards.png. Usage: sheet.py"""
+import os, subprocess, json
+H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); R = os.path.realpath(H + '/raw/refs')
+P = os.path.realpath(H + '/../E-0647-reveals-loot-chests-and-tickets-first-concept-drafts/raw/loot-page/play') + '/'; import glob
+A = os.path.realpath(glob.glob(H + '/../E-0650*')[0] + '/mock/art') + '/'; G = os.path.realpath(H + '/../../v5/public/img/goods') + '/'
+C = dict(grey=('#8d877c', '#d9d3c6'), green=('#4f8a45', '#c3dcb3'), blue=('#3b6fb5', '#b9d0ee'), purple=('#7d4bb0', '#d8c2ec'), gold=('#d9962a', '#f7deA0'))
+ART = dict(grain=G + 'grain.png', hides=G + 'hides.png', logs=G + 'wood.png', cage=A + 'cage-2.webp', cloak=A + 'cloak-4.webp', relic=A + 'r-bundle-3.webp', book=P + 'f-melee.webp', box3=P + 'box-31c.webp', box5=P + 'box-53c.webp', gold=P + 'f-gold.webp', potion=P + 'f-potion.webp')
+T = [("Robbers' Woods", 120, [('grain', 'grey', 20), ('cage', 'green', '★★')]), ('The Crypt', 210, [('book', 'green', '★★'), ('box3', 'blue', '★★★')]), ('Snow Wastes', 340, [('hides', 'grey', 12), ('cloak', 'purple', '★★★★')]), ('Sunken Mill', 320, [('logs', 'grey', 40), ('relic', 'blue', '★★★')]), ('Ember Lair', 800, [('box5', 'gold', '★★★★★')])]
+def item(s, a, c, n):
+    b, w = C[c]; st = isinstance(n, str); im = f'<i style="background-image:url(file://{ART[a]});{"background-position:bottom;background-size:100% auto;" if a.startswith("box") else ""}"></i>'
+    return f'<div class="{s} {"st" if st else ""}" style="--b:{b};--w:{w}">{im}<b>{n}</b></div>'
+CSS = '''@font-face{font-family:S;src:url(file://%ssans.woff2)}*{box-sizing:border-box}body{margin:0;width:1600px;background:#efe4cc;font:700 34px S;color:#2c2118;padding:14px 40px}.r{display:flex;align-items:center;gap:26px;height:%dpx}.r>span{width:300px;font-size:36px}.g{display:flex;align-items:center;gap:8px;width:210px;font-size:46px}.g i{width:74px;height:74px;border-radius:50%%;background:radial-gradient(circle at 35%% 30%%,#ffe59a,#e2a32b 60%%,#a86c12);box-shadow:inset 0 0 0 5px #b97a16}
+i{display:block;background:center/contain no-repeat}.st b{color:#f0ae1c;-webkit-text-stroke:5px #6b4304;paint-order:stroke fill;letter-spacing:-1px}
+.a{width:128px;height:168px;border:9px solid var(--b);border-radius:10px;background:radial-gradient(circle at 50%% 40%%,var(--w) 35%%,#f8f0dc 80%%);box-shadow:0 3px 8px #0006,inset 0 0 0 2px #0003;display:flex;flex-direction:column;align-items:center;padding:6px 2px 0}.a i{width:104px;height:104px}.a b{font-size:32px;line-height:36px;white-space:nowrap}.a.st b{font-size:22px}
+.b{position:relative;width:150px;height:150px;border:12px solid var(--b);border-radius:14px;background:radial-gradient(circle,var(--w) 40%%,#f8f0dc 85%%);box-shadow:0 3px 8px #0006,inset 0 0 0 2px #0003;margin:0 10px}.b i{width:100%%;height:112px}.b b{position:absolute;left:50%%;bottom:-24px;transform:translateX(-50%%);background:var(--b);color:#fff;border-radius:18px;padding:0 14px;line-height:38px;white-space:nowrap}.b.st b{font-size:24px;-webkit-text-stroke:4px #4a2c02;color:#ffc93a}
+.c{position:relative;width:170px;height:170px;margin:0 6px}.c i{position:absolute;inset:0 15px 32px;z-index:1}.c:before{content:"";position:absolute;inset:4px 4px 14px;border-radius:50%%;background:radial-gradient(circle,var(--b) 25%%,transparent 70%%)}.c b{position:absolute;z-index:2;left:8px;right:8px;bottom:0;background:var(--b);color:#fff;text-align:center;line-height:38px;clip-path:polygon(0 0,100%% 0,92%% 50%%,100%% 100%%,0 100%%,8%% 50%%)}.c.st b{font-size:22px;-webkit-text-stroke:4px #4a2c02;color:#ffc93a}'''
+def shot(html, f, w, h):
+    open(f'{R}/{f}.html', 'w').write(html)
+    js = f"const p=require('/home/irvan/airaider/1/v5/node_modules/playwright');(async()=>{{const b=await p.chromium.launch({{executablePath:'/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell'}});const g=await b.newPage({{viewport:{{width:{w},height:{h}}}}});await g.goto('file://{R}/{f}.html');await g.evaluate(()=>document.fonts.ready);await g.waitForTimeout(400);await g.screenshot({{path:'{R}/{f}.png'}});await b.close()}})()"
+    subprocess.run(['nice', 'node', '-e', js], check=True)
+if __name__ == '__main__':
+    for s in 'abc':
+        shot('<meta charset=utf-8><style>' + CSS % (P, 205) + '</style>' + ''.join(f'<div class=r><span>{q}</span><div class=g><i></i>{g}</div>{"".join(item(s, *x) for x in L)}</div>' for q, g, L in T), 'sheet-' + s, 1600, 1060)
