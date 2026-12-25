@@ -2,10 +2,10 @@
 id: E-0672
 title: "The homecoming with each merc's XP, concept art for v6"
 date: 2026-12-25
-status: running           # planned | running | done | abandoned
+status: done           # planned | running | done | abandoned
 type: research            # sim | playtest | lab | judge | research
 question: How does the homecoming show each merc's XP, a new level and a level held back by Morale, beside the prizes already accepted?
-verdict:                  # one line, filled in when done: the answer
+verdict: One screen, accepted: a row of paper XP cards at the top, the prizes under it, the squad evenly apart on the floor.
 decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -29,4 +29,8 @@ The designer (D-1103 point 2568): "oh right homecoming merc XP isnt drawn, lets 
 
 **Round 2 ($0.15, `c1`, then `c2` as an edit of it), same page, "C":** `mock/make.py` pastes the working version (`c.html`): three XP cards over the whole width at the top, prizes under them, the squad over the floor, "Continue" small in the corner. Haiku: all words right, no overlaps, mercs at about 0.20, 0.48, 0.74 of the width; Hesk turned left in three-quarter view, not a clean side view, also after the edit. Maren's full bar came out so dark that it read as empty: brightened by code (`c2f`).
 
-Waiting for the designer's look.
+**Accepted (point 2574):** "yup looks good. pls record as final concept art for this." Saved as `docs/img/concept-art/loot/quest-end.jpg`.
+
+## Verdict
+
+One screen holds XP and prizes. The three cases of a merc's XP (plain, new level, held back) read from one card shape. To build: FT-133.

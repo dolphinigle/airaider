@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 79 | 20 | 55 | 7 | 4 | 10 | 175 |
+| 79 | 19 | 55 | 7 | 4 | 10 | 174 |
 
 ## Starting the game
 
@@ -142,9 +142,8 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| Done | Everything won | The squad home at the Gate, the prizes on large cards | `loot/quest-end.jpg` |  | Reward.tsx:120 |
+| Done | Homecoming | Each merc's XP, a new level or held back by Morale; everything won; the squad at the Gate | `loot/quest-end.jpg` |  | Reward.tsx:120, present/Homecoming.tsx:62 |
 | Needs none | Home without a win | Pulled back, wiped out, failed |  | Rare: no picture (pt 2389) | Reward.tsx:28 |
-| **Part done** | Homecoming | Each merc's XP bar, a level up, held back by Morale | `loot/quest-end.jpg` | Being drawn now (E-0672): the prizes are done, nothing shows the XP yet | present/Homecoming.tsx:62 |
 | **Part done** | The quest in numbers | Damage, healing, kills, the best of the squad, the checks | `screens/week-1-merc-company.jpg` | The week shows the best one only; whether v6 keeps the rest is open | Reward.tsx:132 |
 
 ## The week
