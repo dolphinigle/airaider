@@ -94,7 +94,7 @@ Keep the magenta sheet and let the game add the effects (D-1245).
 
 ### Reference images and edits
 
-Use text alone except for sprite sheets drawn from their own splash (pts 1650, 1693). Attached style pictures reduced detail and encouraged copying in E-0551.
+Use text alone except for sprite sheets drawn from their own splash (pts 1650, 1693). The fort's rooms are the other exception: one plain grey picture marks where the people stand and their size, never a style (pt 2450). Attached style pictures reduced detail and encouraged copying in E-0551.
 
 For each permitted input, give its number and say exactly what to take from it (pt 1799). On a sprite sheet, **input 1** is the template for cell boundaries, scale and ground position. **Input 2** is the splash for identity, markings, outfit and gear. Leave out the splash scenery. For an edit, specify what changes and separately list what stays fixed.
 

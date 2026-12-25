@@ -1,5 +1,6 @@
-"""concepts.txt + picture.txt (the picture table) + prompt-sample.txt -> raw/concepts/index.html, the page of the room concepts being written again. Exit 1 on a bad row."""
+"""concepts.txt + picture.txt (the picture table) + prompt.py -> raw/concepts/index.html, the page of the room concepts being written again. Exit 1 on a bad row."""
 import html, os, re, sys
+import prompt as Q
 here = os.path.dirname(os.path.abspath(__file__))
 B = []
 for l in open(f'{here}/concepts.txt'):
@@ -22,15 +23,24 @@ for l in open(f'{here}/picture.txt'):
     if l[0] == '=': b = p[0]; F[b] = p[1:]
     else: P[b, p[0]] = p[1:]
 S = [(b[0], t[0]) for b in B if b[1] == 'sample' for t in b[3]]
-bad += [f'{k}: no picture row' for k in S if len(P.get(k, [])) != 3] + [f'{k}: row without a concept' for k in P if k not in S]
-bad += [f'{k}: {n} props' for k, v in P.items() if (n := len(v[2].split(','))) != 6]
+bad += [f'{k}: no picture row' for k in S if len(P.get(k, [])) != 4] + [f'{k}: row without a concept' for k in P if k not in S]
+bad += [f'{k}: {n} props' for k, v in P.items() if (n := len(v[3].split(','))) != 4]
 if bad: sys.exit('\n'.join(bad))
 e = html.escape
+PR = {(b, n): p for b, n, p in Q.every()}
+def full(b, n):   # the entire prompt, the AI's own words marked
+    own = [F[b][0], F[b][1], P[b, n][1], P[b, n][2], *[x.strip() for x in P[b, n][3].split(',')], (c := Q.CON[b, n])[0].lower() + c[1:]]; o = ''
+    for _, t in PR[b, n]:
+        t = e(t)
+        for w in own:
+            if w not in ('-', 'nobody'): t = t.replace(e(w), f'<mark>{e(w)}</mark>', 1)
+        o += '<p>' + t.replace('\n', '<br>') + '</p>'
+    return o
 rows = ''.join(f'<section><h2>{e(n)}</h2><p>{e(why)} <b>In the background:</b> {e(F[n][0])}. <b>In front of people:</b> {e(F[n][1])}.</p><ol>' + ''.join(
-    f'<li class=t{i}><h3>{e(a)}</h3><p class=c>{e(b)}</p>' + ''.join(f'<h4>{h}</h4><p>{e(x)}</p>' for h, x in zip(('Where each person stands', 'Mood and light', 'Extra props (only some of them)'), P[n, a])) + '</li>' for i, (a, b) in enumerate(ts, 1)) + '</ol></section>'
+    f'<li class=t{i}><h3>{e(a)}</h3><p class=c>{e(b)}</p>' + ''.join(f'<h4>{h}</h4><p>{e(x)}</p>' for h, x in zip(('Where each person stands', 'Mood', 'Extra props (only some of them)'), (P[n, a][0], *P[n, a][2:]))) + f'<details><summary>Full prompt</summary>{full(n, a)}</details>' + '</li>' for i, (a, b) in enumerate(ts, 1)) + '</ol></section>'
     for n, st, why, ts in B if st == 'sample')
 page = open(f'{here}/concepts.src.html').read().replace('{{ROWS}}', rows)
-for k, x in zip(('{{AI}}', '{{FIXED}}'), open(f'{here}/prompt-sample.txt').read().split('---')): page = page.replace(k, ''.join(f'<p>{e(q)}</p>' for q in x.strip().split('\n\n')))
+page = page.replace('{{PROMPT}}', full('Tavern', "Minstrels' Taproom"))
 os.makedirs(f'{here}/raw/concepts', exist_ok=True)
 open(f'{here}/raw/concepts/index.html', 'w').write(page)
 print(sum(b[1] == 'sample' for b in B), 'sample buildings,', os.path.realpath(f'{here}/raw/concepts/index.html'))
