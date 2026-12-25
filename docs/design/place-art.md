@@ -13,7 +13,7 @@ The rules of [art.md section 5](art.md#5-writing-an-image-prompt-what-makes-a-pi
 3. **Mood:** the hour or the weather and a feeling, in a few words. No sentence about the light; the shared line keeps every room bright and vibrant.
 4. **Props:** four, believable in a medieval fort, called only a few of what is there; the prompt asks for a richly detailed room and leaves the rest to the painter.
 5. **Never tell the painter where things go or what colour they are,** unless it is the design itself (a bar across the back). Nothing is said twice.
-6. **The attached picture carries the places.** The words name only a place that needs something ("behind the bar", "up on the steps"), as a place, never as somebody acting; the people are left out with everything they hold.
+6. **The attached picture carries the places.** The prompt builds the room round the five, to their size, each on clear floor, then leaves them out with everything they hold and keeps that floor clear (pt 2477). Only somebody who stands somewhere special is named ("behind the bar", "up on the steps"): where, never what they do. Whoever stands behind a piece has a plain grey block in front of them in the attached picture (*not tried in a drawing yet*): legs in view put the bar behind them.
 7. **Nothing that draws writing or people by itself:** no clock, playing cards, portraits, mirror or dressmaker's dummy.
 8. **Before drawing,** a reader with no context reads every full prompt, and says which rooms would look alike.
 
