@@ -10,6 +10,14 @@ decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
+## START HERE (2026-12-26): back to the icons
+
+**Settled:** icons are colour woodcuts (point 2559), a building's icon is one object (2553), four icons a call (2554), work tiles are square colour woodcuts on the accepted dark building screens (2576, 2577); paper and borderless building screens were tried and refused (rounds 4, 5).
+
+**Next:** 1. the list of every icon v6 needs (goods, skills, traits, attributes, resources, buildings, moods, weeks, arrows, buttons) and every work tile not drawn yet, read out of v5 and the concept screens, with a count and a price at $0.11 a sheet of four, for the designer to check (statistics and samples, not a table to read). 2. **Draw only on the designer's word**; one sheet first. Wording: `prompts.py` (`icons4()` icons, `C` tiles); run `python3 api.py jobs-X.txt`.
+
+**In hand:** the way-b sheet `ic-b` (sixteen icons on one sheet, sizes uneven: redraw in fours), 18 work tiles (`c4-*`), and three woodcut sheets the designer has not seen: `w-bld`, `w-bld-s` (buildings), `w-mix`. The page: https://claude.ai/artifact/JafyBmXdRtF4XQ5yH9rz8p. The font: FT-129. Cost so far $1.37.
+
 ## Question
 
 The style is settled in words and by one cut-out (D-1103 point 2524: "looks like drawn on paper", `docs/img/concept-art/paper/icons-on-paper.jpg`), but no icon had been drawn for itself. The designer (point 2547): "pls start with initial concept arts for those." Open: how the ink and paint are laid; what a building's icon shows (a small house, a tiny room, one object); whether the work tiles are on paper too. FT-129.
@@ -53,4 +61,4 @@ Drawn before the designer said to wait, not shown yet ($0.27): `w-bld`, `w-bld-s
 
 **Round 6 (no cost):** `square.py` edits the accepted pictures themselves: each tile narrowed to a square with its own rim, badge, bar and labels, the freed panel filled from round about, the woodcut set in whole. Same rows and columns, centred; no pixel outside the tile grid changes. Haiku found no seam, ghost or cut label. Only these two accepted screens show work tiles.
 
-**Waiting:** the designer's look at `raw/look/sq-farm.png` and `sq-smithy.png`; then they replace `screens/building-1-farm.jpg` and `building-3-smithy.jpg`, and the icon list comes next.
+**Accepted (D-1103 point 2577):** "ok looks good. save and record. then swap them, then rdy for compact and we return to icon work." Both replaced `screens/building-1-farm.jpg` and `building-3-smithy.jpg`; the scripts read the old ones from `raw/before/` (git 076e00eff).

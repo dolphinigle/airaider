@@ -1,7 +1,8 @@
 """Sets new tile pictures into the accepted building screens (building-1-farm, building-3-smithy); every rim, badge, bar, label and badge stays the original's pixels: python3 concept.py PAGEDIR -> raw/look/con-{farm,smithy}-{wash,cut}.png"""
 import sys, numpy as np
 from PIL import Image, ImageDraw
-D = '../../docs/img/concept-art/screens/building-'; I = sys.argv[1] + '/i/c-'; K = 4
+D = 'raw/before/building-'  # the accepted pictures before the swap (git 076e00eff)
+I = sys.argv[1] + '/i/c-'; K = 4
 WASH = dict(vegetables='tile-0', grain='tile-1', flax='tile-2', fruit='t4-farm-0', flowers='t4-farm-1', empty='t4-farm-3', armaments='tile-4', armour='tile-5', iron='t4-smithy1-0', steel='t4-smithy1-1', chains='t4-smithy1-2', cages='t4-smithy2-1', **{'iron-tools': 't4-smithy1-3', 'steel-tools': 't4-smithy2-0'})
 CUT = dict(vegetables='c4-farm1-0', grain='c4-farm1-1', flax='c4-farm1-2', fruit='c4-farm1-3', flowers='c4-farm2-0', empty='c4-farm2-2', armaments='c4-smithy2-2', armour='c4-smithy2-3', iron='c4-smithy1-0', steel='c4-smithy1-1', chains='c4-smithy1-2', cages='c4-smithy2-1', **{'iron-tools': 'c4-smithy1-3', 'steel-tools': 'c4-smithy2-0'})
 def tile(im, pic, box, r, keep, gain=1., split=None):

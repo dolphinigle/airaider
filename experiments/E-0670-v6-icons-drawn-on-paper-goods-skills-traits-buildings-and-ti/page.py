@@ -36,7 +36,7 @@ for k, f in dict(w0='gold', w1='skill', w3='strip').items():
     g = Image.open(R9 + f'dr-w-{f}.png').convert('L').resize((1365, 768), Image.LANCZOS); q = Image.new('RGBA', g.size, (92, 58, 24, 255)); q.putalpha(g.point(lambda v: 255 - v)); put(k, q, 70)
 os.system(f'python3 -W ignore concept.py {out}')
 for b, n in (('farm', '1-farm'), ('smithy', '3-smithy')):  # the accepted screens, their tiles three ways (concept.py)
-    P[f'm/{b}-paint'] = 'data:image/jpeg;base64,' + base64.b64encode(open(f'../../docs/img/concept-art/screens/building-{n}.jpg', 'rb').read()).decode()
+    P[f'm/{b}-paint'] = 'data:image/jpeg;base64,' + base64.b64encode(__import__('pathlib').Path(f'raw/before/building-{n}.jpg').read_bytes()).decode()
     put(f'm/{b}-sq', Image.open(f'raw/look/sq-{b}.png'), 95)  # square.py
 g = Image.open('../../docs/img/concept-art/hold/tiers/fort-T3.jpg').convert('RGB'); put('bg', g.resize((1280, 1280 * g.height // g.width)), 60)
 h = open('page.html').read().replace("<script>{\n", "<script>{\nconst P=" + json.dumps(P, separators=(',', ':')) + ";\n", 1)
