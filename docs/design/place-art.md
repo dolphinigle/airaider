@@ -2,7 +2,7 @@
 
 How a room or a quest location is conceived: its principles, its table and its steps (D-1103 point 2213). Start with [art §2](art.md#before-changing-or-testing-a-style). The layers, tiers, facade and staging of a room are in [scene-art.md](scene-art.md#for-the-rooms-when-they-are-redone); the accepted pictures in [concept-art.md](concept-art.md); the backdrop list for splashes and events, its fort rooms a pool of ideas for this table, is [places.md](places.md).
 
-**Status: the 53 buildings' names and room concepts at all six tiers are agreed** (pt 2431), except the fixes the designer has not seen yet (pt 2433: Broker's Hall, Training Pit, Farm tier 3, the former "Famous" names): the table below, and every room in [place-rooms.md](place-rooms.md). Next: a building drawn through its six tiers, step 5. The way of drawing and the pilots of rounds 1 to 6 are approved (pt 2251). Page: E-0648 README.
+**Status: the 53 buildings' names and room concepts at all six tiers are agreed** (pt 2431), except the fixes the designer has not seen yet (pt 2433: Training Pit, Farm tier 3, the former "Famous" names): the table below, and every room in [place-rooms.md](place-rooms.md). Next: a building drawn through its six tiers, step 5. The way of drawing and the pilots of rounds 1 to 6 are approved (pt 2251). Page: E-0648 README.
 
 ## Principles
 
@@ -11,7 +11,7 @@ How a room or a quest location is conceived: its principles, its table and its s
 1. **The space first, then the furniture:** a tunnel, a barn, a ward, a tower top; not one box refurnished (pts 1876, 1909, FT-067).
 2. **Natural before different** (pts 1861, 1877, 2213). Each room is what a real one would be. No colour, light or palette is assigned to a room; walls keep their natural materials, and colour comes from the things in it. The table has no colour column on purpose.
    - **Each room has its own mood** (pt 2328; `mood.py`; the Torture Chamber is the best example, pt 2337): one or two sentences say how the place feels and what lights it, and the light and colours follow: a rowdy alehouse lit gold by its fire; a dungeon that frightens, its coals red against cold stone; a cold hall where people are goods. **Never dark** (pt 2333): every room is clearly lit and its colours strong; the mood comes from its things and the colour of its light (*Claude's* check: `light.py`, about 30 to 45% light, like the Kitchen and the Library). *Claude's:* the picture of the fort is left out where it brings its gold, banners and plants along; the tier's praise ("grand, the finest") is left out of grim rooms; the people are tinted to the room's light, and their poses chosen to fit it.
-   - **Background people, only in public places** (pts 2333, 2336): such a room has a few people painted into the picture, small, at the back, doing what makes sense there, as the guests at the Tavern's tables. Never in the Torture Chamber or the House of Correction (v5: Broker's Hall), whose cells are empty. The dark silhouettes in some work poses are part of the sprites, not background people, and stay (pt 2337).
+   - **Background people, only in public places** (pts 2333, 2336): such a room has a few people painted into the picture, small, at the back, doing what makes sense there, as the guests at the Tavern's tables. Never in the Torture Chamber or the Obedience School (v5: Broker's Hall, a classroom since pt 2436), which stands empty. The dark silhouettes in some work poses are part of the sprites, not background people, and stay (pt 2337).
    - **Believable first** (pt 2336): a room holds what a real one would, in the numbers a real one would: two kegs behind a tavern's bar, not a wall of them.
    - **Of the background people:** They never move or take a place; the front floor stays free for the sprites. *Claude's:* about half as tall as the mercs in front or smaller; each clearly a grown adult, so the prompt gives their ages and builds.
    - **Vibrant and colourful, never overspecified** (pts 2238, 2242, 2251; the mood goes first, pt 2328): one short prompt for every room, built by E-0651 `rooms.py` from the row: the space, its main thing and one or two others, and the one foreground where the row has it. No line picks a colour or a place in the picture; the light belongs to the mood. About 185 words, the shared frame and style included.
@@ -47,7 +47,7 @@ The most people each room is drawn for, who they are, and their sprite pose ([th
 - **The training rooms** are drawn for two Trainers and two trainees (pt 2229); the rule stays one trainee a building, the second place kept ready in case that changes (pt 2234).
 - **The Embassy** has three places for Envoys and two flex places, for more Envoys or for guests an event brings (pt 2230). *Claude's:* a guest takes the place first, and the fourth and fifth Envoy are not drawn meanwhile; their work goes on.
 - **The Contracts Office** takes over the loaned mercs, who waited at the Gate in v5 (pt 1177).
-- *Claude's, open to change:* two places in the thrall rooms, two captives at the House of Correction (up to five with its Handlers), the traders' poses, and the Marksman's attack pose, after the Gladiator's and the Guard Post's (pt 2121).
+- *Claude's, open to change:* two places in the thrall rooms, two captives at the Obedience School (up to five with its Handlers), the traders' poses, and the Marksman's attack pose, after the Gladiator's and the Guard Post's (pt 2121).
 - An attack pose is the sprite's widest, so those rooms need width beside each place (*Claude's*).
 
 <!-- slots:start -->
@@ -112,7 +112,7 @@ The most people each room is drawn for, who they are, and their sprite pose ([th
 | **Discipline Yard / Punishment Grounds** | 2 | thralls off duty | idle |
 | **Thrall Shelter / Thrall Lodge** | 2 | thralls off duty | idle |
 | **Captive Market / Auction House** | 5 | Traffickers | work |
-| **Jailer's Room / House of Correction** | 3 | Handlers | work |
+| **Captive Classroom / Obedience School** | 3 | Handlers | work |
 |  | 2 | captives being sold | idle |
 | **Map Room / War Room** | 3 | the quest's squad before it leaves | idle |
 | **Supply Room / Arsenal** | 1 | spare, nobody yet | none |
@@ -260,7 +260,7 @@ Agreed (pt 2431). The first name (tiers 1 to 3) and the second (4 to 6) in bold;
 | Discipline Yard | **Discipline Yard** | Strict Discipline Yard | Harsh Discipline Yard | **Punishment Grounds** | Royal Punishment Grounds | Nightmare Punishment Grounds | open to the air | none | none | none |
 | Captive Yard | **Thrall Shelter** | Quiet Thrall Shelter | Comfortable Thrall Shelter | **Thrall Lodge** | Royal Thrall Lodge | Enchanted Thrall Lodge | open to the air | none | none | none |
 | Captive Market | **Captive Market** | Busy Captive Market | Thriving Captive Market | **Auction House** | Royal Auction House | Legendary Auction House | any floor | none | bidders on the benches | a stand with a gavel, a silhouette on show |
-| Broker's Hall | **Jailer's Room** | Skilled Jailer's Room | Master Jailer's Room | **House of Correction** | Royal House of Correction | Legendary House of Correction | any floor | none | none | a silhouette being trained (the Handlers'); the captive being sold is a sprite of its own |
+| Broker's Hall | **Captive Classroom** | Strict Captive Classroom | Master Handlers' Classroom | **Obedience School** | Royal Obedience School | Legendary Obedience School | any floor | none | none | a silhouette being trained (the Handlers'); the captive being sold is a sprite of its own |
 
 #### Quest and other
 

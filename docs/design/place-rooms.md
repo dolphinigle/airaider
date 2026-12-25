@@ -474,16 +474,16 @@ Traffickers bring captives in, and you can sell yours.
 5. **Royal Auction House.** A round golden stage that turns. White marble seats, black granite pillars, coin chests under guard.
 6. **Legendary Auction House.** An emerald stage under one pale light. Bids appear in the air in mithril letters.
 
-### Jailer's Room / House of Correction
+### Captive Classroom / Obedience School
 
-Mercs with Intimidation train captives to obey here. A trained captive sells for gold.
+Handlers, mercs with Intimidation, teach captives to obey here. A trained captive sells for gold.
 
-1. **Jailer's Room.** A bare plank room with two log pens. A post with ropes, a high stool for the handler, a bell.
-2. **Skilled Jailer's Room.** Timber-barred cells along a brown stone wall. A practice ring on the floor, shackles on hooks, a board of rules.
-3. **Master Jailer's Room.** A training floor before a row of empty iron cells. Shackles and collars on the wall, iron posts with rings, the handlers' desk at the side.
-4. **House of Correction.** White lines on the floor where captives learn to stand and kneel. Steel cells behind, a handler's carved chair, red banners.
-5. **Royal House of Correction.** A black granite floor before gilded cells. A golden chair on marble steps, where the handler sits and every captive bows.
-6. **Legendary House of Correction.** Bars of blue mithril slide open at a word. An emerald circle on the floor that no captive dares to leave.
+1. **Captive Classroom.** Log benches with ropes, facing a plank board of chalk drawings: kneel, bow, carry. A bell, a high stool for the handler.
+2. **Strict Captive Classroom.** Timber desks, each with an iron ring for the chain. A tall teacher's desk, shackles on hooks by a brown stone hearth.
+3. **Master Handlers' Classroom.** Rows of iron-bound desks before a raised stone platform. Collars and chains on the wall, a corner to practice serving at table.
+4. **Obedience School.** Polished hardwood desks with steel cuffs before a big slate board. Red banners, trays and jugs for serving practice, a bronze bell.
+5. **Royal Obedience School.** Black granite desks edged in gold, a golden chain at each. A marble floor for practicing bows, the handler's golden chair.
+6. **Legendary Obedience School.** Chalk draws the lesson by itself on an emerald board. Mithril cuffs open for a good pupil, and bells ring at a slouch.
 
 ## Quest and other
 
