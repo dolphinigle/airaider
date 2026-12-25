@@ -154,6 +154,12 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **A thrall's creature lies at rest and free;** the chain is an ornament winding among the plants (cat and dragon redrawn, $0.22). An animal on a collar and chain was senseless.
 - **All 18 being animals was Claude's choice.** Put to the designer: animals for wolfkin, catfolk and dragonkin, for the others a tree or glade (elves), war gear (orcs), a place of their homeland (humans).
 
+**Round 21 (point 2472): mixed colours it is; five strengths,** version `1798206027-814e`.
+- **B for all:** the drawings are now asked for in one black ink (`compose14.py`), `mock/deco.py` deals out the colours. Older three-ink pictures work the same.
+- **Five strengths** as mocks side by side and as a switch on the merc's tab (`STR` in `merc.html`: lines, tint, most colour): 1 34%, 2 27%, 3 20%, 4 13%, 5 as 2 but nearly grey; the ink's worst contrast behind the words rises from 8.7 to 9.6, small grey words from 5.4 to 5.9.
+- **The wolfkin's other five** drawn ($0.54), not on the page yet; a captive's bars and rope now run along the sheet's edges.
+- **Open: the separator between picture and paper is ugly** (gold studs, chain, rope post); nine drawn pieces are in `raw/pics/bd-*`.
+
 ## Next
 
-The designer's pick of A or B, and of what stands for elves, orcs and humans; then the wolfkin's other five, a captive's drawing composed for its page, the rest as concept or as notes for the v6 implementor; the three pages saved as concept pictures (FT-124); then relations and memories, the look side (redraws).
+The designer's pick of a strength; then the separator again; what stands for elves, orcs and humans; the rest of the drawings as concept or as notes for the v6 implementor; the three pages saved as concept pictures (FT-124); then relations and memories, the look side (redraws).
