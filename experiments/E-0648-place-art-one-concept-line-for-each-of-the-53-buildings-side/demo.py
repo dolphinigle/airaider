@@ -4,7 +4,12 @@ H = os.path.dirname(os.path.abspath(__file__)); DEP = {'front': (48, 92), 'a bit
 MOVED = {'comfortable-captive-yard': [(23, (37, 75), False), (34, (48, 94), False), (69, (37, 74), True), (88, (46, 90), True), (56, (48, 94), True)],
  'iron-prison': [(17, (47, 94), False), (46, (40, 80), False), (85, (47, 94), True), (66, (41, 82), True)],
  'stone-dock-below': [(44, (46, 90), False), (21, (48, 95), False), (61, (48, 94), True), (87, (39, 79), True), (31, (43, 85), False)],
- 'captive-grounds-below': [(52, (33, 62), False), (20, (47, 90), False), (36, (46, 88), True), (80, (48, 93), True), (62, (45, 86), False)]}   # id -> [(across, (height, feet), left)] in the cast's order, after the drawing
+ 'captive-grounds-below': [(52, (33, 62), False), (20, (47, 90), False), (36, (46, 88), True), (80, (48, 93), True), (62, (45, 86), False)],
+ 'castle-cookhouse': [(13, (45, 86), False), (65, (48, 94), False), (47, (46, 89), True), (83, (48, 94), True), (30, (48, 94), False)],
+ 'stone-guard-post': [(63, (47, 93), True), (25, (42, 83), False), (9, (47, 94), False), (84, (43, 83), True), (45, (48, 95), False)],
+ 'dormitory': [(50, (43, 85), False), (14, (48, 92), False), (32, (38, 78), False), (83, (48, 93), True), (67, (38, 78), True)],
+ 'shrine-below': [(57, (42, 82), True), (33, (48, 94), False), (70, (42, 83), True), (45, (47, 93), False), (81, (48, 94), True)],
+ 'menagerie-below': [(51, (39, 77), False), (80, (46, 91), True), (25, (39, 76), False), (39, (48, 94), False), (65, (47, 92), True)]}   # id -> [(across, (height, feet), left)] in the cast's order, after the drawing
 IDS = {re.sub('[^a-z]+', '-', r['name'].lower()) + ('-below' if r['v'] == 'underground' else ''): r for r in R.load()}
 def people(i):
     r = IDS[i]; P = [(a, DEP[d], f == 'left') for _, a, d, f in R.places(r)]; return [(k, f, x, h, y, l) for (k, f), (x, (h, y), l) in zip(C.five(r['b']), MOVED.get(i, P))]
@@ -22,6 +27,9 @@ def bars(i):   # the front piece's own picture, bars alone on magenta, laid over
     a = np.asarray(frame(f'{i}-bars.png').convert('RGB')).astype(float); al = np.clip((np.abs(a-[255, 0, 255]).sum(-1)-70)/110, 0, 1); ex = np.clip(np.minimum(a[..., 0], a[..., 2])-a[..., 1]-4, 0, None)
     a[..., 0] -= ex; a[..., 2] -= ex   # the magenta's light on the iron
     print('bars cover %.1f%%' % (100*(al > .5).mean())); return Image.fromarray(np.dstack([a, al*255]).clip(0, 255).astype('uint8'), 'RGBA')
+def front(i):   # a solid front piece (a battlement, a counter): the shape from its own picture (<id>-front, the room with all the rest magenta), the pixels the room's own
+    a = np.asarray(frame(f'{i}-front.png').convert('RGB')).astype(float); al = np.clip((np.abs(a-[255, 0, 255]).sum(-1)-70)/110, 0, 1); w = np.asarray(frame(f'{i}.png').convert('RGB')).astype(float)
+    print('front piece covers %.1f%%, off by %.0f of 255' % (100*(al > .5).mean(), np.abs(a-w).mean(-1)[al > .9].mean())); return Image.fromarray(np.dstack([w, al*255]).astype('uint8'), 'RGBA')
 if __name__ == '__main__':
     k, i = sys.argv[1:3]
     if k == 'ask':
@@ -32,4 +40,5 @@ if __name__ == '__main__':
         if IDS[i]['back'] not in ('rock', 'sea'): im = land(im, IDS[i]['back'] != 'windows')
         im.convert('RGB').resize((2560, 1440), Image.LANCZOS).save(f'{F.X}/raw/mercs/{i}-land.png'); im = stand(im, i)
         if os.path.exists(b := f'{F.X}/raw/pics/tall/{i}-bars.png'): im.alpha_composite(bars(i))
+        if os.path.exists(f'{F.X}/raw/pics/tall/{i}-front.png'): im.alpha_composite(front(i))
         im.convert('RGB').resize((2560, 1440), Image.LANCZOS).save(f'{F.X}/raw/mercs/{i}-put.png')

@@ -122,14 +122,23 @@ From `rooms.txt`, one take each, GPT Image 2.6 High: Comfortable Captive Yard an
 
 **Four in the Prison and the Dormitory (points 2224, 2532):** `cast.py` had filled the Prison up to five; it holds four now, the drawn cell has four bunks and lost its visitor, not redrawn. `rooms.txt` says four beds in both, and `rooms.py` checks it. The Dormitory's four upper-floor rows are new.
 
+### Five more rooms from the finished tables (2026-12-25, the designer: "ok demo 4-5")
+
+Castle Cookhouse and Dormitory T1 (above), Stone Guard Post T2 (above, its battlement in front), Shrine T1 and Menagerie T4 (underground). One take each, High, $0.65 with the Guard Post's second call. **Four are "excellent"; the Guard Post was "horrible" (point 2563):** its battlement closed off the corridor in front. Drawn again ($0.109), battlement at the back, floor open from side to side; the first is in E-0664 `raw/pics/tall/old/`.
+
+- **By Haiku:** nobody of ours painted in; magenta flat, under 0.03% left; four sleeping places in the Dormitory; the Menagerie's visitors small and adult; feet on open floor or behind the wall.
+- **A solid front piece lifts in one more call:** the room attached, everything but the battlement magenta (`<id>-front`). It came back in its exact place (scale 1.00, shift 0,1), so `demo.py front()` takes only its shape and the room's own pixels. Good for the counter, bar, table and tub too (*not tried*); thin bars still need their own way.
+- **Left as they are, the designer calls them excellent:** the tier 1 Shrine is richer than its row (a big golden carved woman, a tiled floor, weapons), and gilding shows in the Menagerie, though gold belongs to tier 5.
+
 ### NEXT, START HERE: the Rooms and Art prompts tables wait for the designer
 
 **Written in full (2026-12-25, on the designer's "go ahead and write table 2"):** `rooms.txt`, 404 rows, all 53 buildings, tiers 1 to 4, both versions; tables 2 and 3 together, since each art prompt comes from its row. No pictures drawn. Page: tab "Rooms and art prompts", one building at a time.
 
-- **Checks in `rooms.py`:** names, lengths, props and mood in the prompt, the space opening it, no space or arrangement twice, spaces too alike, no windows underground, no earth, pond or lawn on upper floors, no gold before tier 5, no clock, mirror, portrait, curtain or ceiling, nobody in front of a Guard Post's battlement, no two people on one spot, four beds in Prison and Dormitory.
+- **Checks in `rooms.py`:** names, lengths, props and mood in the prompt, the space opening it, no space or arrangement twice, spaces too alike, no windows underground, no earth, pond or lawn on upper floors, no gold before tier 5, no clock, mirror, portrait, curtain or ceiling, nothing named along or across the front, no two people on one spot, four beds in Prison and Dormitory.
 - **Guests:** ten public buildings (tiers.txt's last column) have a third field in their `=` line: the background people, half size, in place of "Nobody is in the picture".
-- **Front pieces:** the six buildings of point 2299 name theirs in `front:`, and `special:` says who stands behind it. The Guard Post has all five behind its battlement, which runs along the whole front.
+- **Front pieces:** the six buildings of point 2299 name theirs in `front:`, and `special:` says who stands behind it. Since point 2563 the Guard Post has none, and the Bathhouse only at T1 and T2 above, where the bath stands free.
 - **Cold Opus readers** (all 404 rows, twice for lookalikes, once for the prompts; the last 14 rewrites had no reader after them): about 55 rows written again, mostly brown caves with a fire and tables, rooms of the same shape in one tier, people standing where the middle thing or the water is, and guards in front of their own battlement.
+- **Open to the corridor (points 2294, 2563):** one more cold reader, on that question alone, found 4 rooms closed off and 25 that might be; all changed, 75 rows in all with those Claude found. The shared last line now ends "and is clear there: people walk in from the front". The last 29 had no reader after them.
 - *Claude's:* where a room has a big thing in its middle, the places leave the middle free or put somebody in front of it.
 
 1. The designer reads the page; change only the rows named, in `rooms.txt`, then `rooms.py`, `concepts.py`, the page test.

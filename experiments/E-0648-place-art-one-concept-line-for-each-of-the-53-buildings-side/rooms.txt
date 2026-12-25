@@ -89,12 +89,12 @@ places: 1 14 front right; 2 86 front left; 3 32 far back right; 4 70 a bit back 
 art: A dry cellar built round one thick pillar, with shelves of books wrapped all the way around it: the reading room under a mercenary company's small castle. Pillar and walls are rough brown stone, the curved shelves stout timber. Tied ledgers, scrolls in baskets, candle stands and inkwells crowd the writing desks along the walls. The place is studious and still.
 special: -
 - 3 | underground | Scholars' Reading Room
-space: a sunken reading floor, stone steps leading down to it from bookcases at the back
-concept: A sunken grey stone reading floor, with wide steps at the back going up to a wall of oak bookcases set into the rock.
+space: a round reading floor, stone steps at the back leading up to a wall of bookcases
+concept: A round grey stone reading floor, with wide steps at the back going up to a wall of oak bookcases set into the rock.
 mood: Serious and full of secrets.
 props: a rolling ladder, a big book chained to its stand, stone busts, iron lanterns
 places: 1 24 front right; 2 58 up at the back left; 3 76 front left; 4 36 up at the back right; 5 90 a bit back left
-art: A sunken reading floor, with wide stone steps at the back leading up to a row of tall bookcases: the scholars' reading room deep under a mercenary company's castle. The steps and floor are neat grey stone, the bookcases oak, set right into the rock. A rolling ladder, a big book chained to its stand, stone busts and iron lanterns belong to the scholars. The place feels serious and full of secrets.
+art: A round reading floor, with wide stone steps at the back leading up to a wall of tall bookcases: the scholars' reading room deep under a mercenary company's castle. The steps and floor are neat grey stone, the bookcases oak, set right into the rock. A rolling ladder, a big book chained to its stand, stone busts and iron lanterns belong to the scholars. The place feels serious and full of secrets.
 special: The two at the back stand up on the steps.
 - 4 | underground | Library
 space: a tall split in the rock, bookcases climbing both sides of it
@@ -107,11 +107,11 @@ special: -
 = Colosseum | windows | Farther back, behind all five, spectators fill the benches, less than half their size: men and women in their thirties and older, broad and slim.
 - 1 | above | Arena
 space: a round fighting ring in a plank hall, benches stepping up behind it
-concept: A sawdust ring inside a rough log fence, in a plank hall with simple benches stepping up toward small windows behind it.
+concept: A sawdust ring in a plank hall, a rough log fence curving round the back of it and simple benches stepping up behind.
 mood: Rowdy and rough.
 props: a bell on a post, wooden clubs, a bucket and rags, a patched banner
 places: 1 34 front right; 2 80 a bit back left; 3 12 a bit back right; 4 58 far back left; 5 66 front left
-art: A round fighting ring in a plank hall, with benches stepping up behind it toward small windows: the first arena of a mercenary company. A rough log fence closes the ring, and the floor inside is thick with sawdust. A bell on a post, wooden clubs, a bucket and rags and a patched banner are all it needs. The place is rowdy and rough.
+art: A round fighting ring in a plank hall, with benches stepping up behind it toward small windows: the first arena of a mercenary company. A rough log fence curves round the back of the ring, and the floor is thick with sawdust. A bell on a post, wooden clubs, a bucket and rags and a patched banner are all it needs. The place is rowdy and rough.
 special: -
 - 2 | above | Stone Arena
 space: a square fighting floor, stepped stone benches on three sides of it
@@ -119,7 +119,7 @@ concept: A square floor of raked sand with stepped brown stone benches on three 
 mood: Tense and loud.
 props: painted shields, a drum, water jugs, a rack of practice swords
 places: 1 62 front left; 2 28 a bit back right; 3 88 a bit back left; 4 44 far back right; 5 14 front right
-art: A square fighting floor with stepped stone benches on three sides of it: the arena of a mercenary company's small castle. The benches and the low wall around the raked sand are rough brown stone, and a heavy timber gate stands in the middle of the back. Painted shields, a drum, water jugs and a rack of practice swords wait for the next fight. The place feels tense and loud.
+art: A square fighting floor with stepped stone benches on three sides of it: the arena of a mercenary company's small castle. The benches and the low wall under them are rough brown stone, and a heavy timber gate stands in the middle of the back. Painted shields, a drum, water jugs and a rack of practice swords wait for the next fight. The place feels tense and loud.
 special: -
 - 3 | above | Gladiator Arena
 space: a half circle of sand, an iron portcullis in the middle of its curved wall
@@ -138,20 +138,20 @@ places: 1 70 front left; 2 24 far back right; 3 40 front right; 4 90 a bit back 
 art: A wide round ring under a curve of tall arches, with a lord's box in the middle of them: the colosseum in a rich mercenary company's castle. The arches and stepped stands are white brick, and the box is carved dark hardwood draped in red. A great bronze gong, a rack of elixirs, victory wreaths and red banners surround the sand. The place is glorious and proud.
 special: -
 - 1 | underground | Arena
-space: a round pit dug in the earth, a log fence along its rim at the back
-concept: A round pit dug into the bare earth, its sides shored up with logs, with plank benches on the rim behind a fence.
+space: a round fighting floor dug in the earth, a log fence along its rim at the back
+concept: A round fighting floor dug into the bare earth, the bank behind it shored up with logs, with plank benches on the rim behind a fence.
 mood: Rowdy and rough.
 props: a bell on a post, wooden clubs, a bucket and rags, a patched banner
 places: 1 46 front right; 2 14 a bit back right; 3 74 far back left; 4 90 front left; 5 28 far back right
-art: A round pit dug in the earth under a log fort, with a log fence and plank benches along its rim at the back: the first arena of a mercenary company. Logs shore up the sides, and sawdust covers the pit floor. A bell on a post, wooden clubs, a bucket and rags and a patched banner are all it needs. The place is rowdy and rough.
+art: A round fighting floor dug in the earth under a log fort, with a log fence and plank benches along its rim at the back: the first arena of a mercenary company. Logs shore up the bank behind it, and sawdust covers the floor. A bell on a post, wooden clubs, a bucket and rags and a patched banner are all it needs. The place is rowdy and rough.
 special: -
 - 2 | underground | Stone Arena
-space: a wide cave, a natural rock shelf running round it for the crowd
-concept: A wide cave of brown rock with a sandy floor, and a natural shelf all around it where the crowd sits on timber benches.
+space: a wide cave, a natural rock shelf curving behind it for the crowd
+concept: A wide cave of brown rock with a sandy floor, and a natural shelf curving behind it where the crowd sits on timber benches.
 mood: Tense and loud.
 props: painted shields, a drum, water jugs, a rack of practice swords
 places: 1 74 a bit back right; 2 36 a bit back left; 3 16 front right; 4 88 front left; 5 54 far back right
-art: A wide cave with a natural rock shelf running all the way round it for the crowd: the arena under a mercenary company's small castle. The rock is rough and brown, the floor deep raked sand, and timber benches stand along the shelf. Painted shields, a drum, water jugs and a rack of practice swords wait for the next fight. The place feels tense and loud.
+art: A wide cave with a natural rock shelf curving behind it for the crowd: the arena under a mercenary company's small castle. The rock is rough and brown, the floor deep raked sand, and timber benches stand along the shelf. Painted shields, a drum, water jugs and a rack of practice swords wait for the next fight. The place feels tense and loud.
 special: -
 - 3 | underground | Gladiator Arena
 space: a long fighting floor between two barred gates that face each other, stands along the back
@@ -162,12 +162,12 @@ places: 1 22 a bit back right; 2 78 a bit back left; 3 40 front left; 4 62 front
 art: A long fighting floor between two barred gates that face each other, with steep stands along the back: the gladiator arena deep under a mercenary company's castle. The stands are neat grey stone cut into the rock, and the gates are black iron. Fire bowls, a beer stand, chains and a rack of nets and spears stand around the sand. The place feels fierce and thrilling.
 special: -
 - 4 | underground | Colosseum
-space: an island of sand in a dark underground lake, stands on the far shore
-concept: An island of sand in a still underground lake, joined by a hardwood bridge to white brick stands on the far shore.
+space: a wide shore of sand before a dark underground lake, stands on its far side
+concept: A wide shore of sand before a still underground lake, joined by a hardwood bridge to white brick stands on the far side.
 mood: Glorious and proud.
 props: a great bronze gong, a rack of elixirs, victory wreaths, red banners
 places: 1 56 front right; 2 20 front right; 3 82 a bit back right; 4 38 far back left; 5 68 far back left
-art: An island of sand in a still underground lake, with stands on the far shore: the colosseum deep under a rich mercenary company's castle. The stands and the tall arches over them are white brick, and a dark hardwood bridge reaches across the water to the island. A great bronze gong, a rack of elixirs, victory wreaths and red banners stand around the sand. The place is glorious and proud.
+art: A wide shore of sand before a still underground lake, with stands on the far side: the colosseum deep under a rich mercenary company's castle. The stands and the tall arches over them are white brick, and a dark hardwood bridge reaches across the water to them. A great bronze gong, a rack of elixirs, victory wreaths and red banners stand around the sand. The place is glorious and proud.
 special: -
 = Salon | windows | Farther back, behind all five, a few noble guests sit and talk, half their size: men and women in their forties, broad and slim.
 - 1 | above | Parlor
@@ -227,12 +227,12 @@ places: 1 48 front right; 2 82 front left; 3 16 a bit back right; 4 64 a bit bac
 art: A tasting cellar, its back wall one honeycomb of bottles from end to end: the nobles' parlor deep under a mercenary company's castle. The honeycomb and the floor are neat grey stone, and small oak tables stand ready with glasses and decanters. A wine rack, tall oak chairs, iron candle stands and a lute are there for the guests. The place is refined and merry.
 special: -
 - 4 | underground | Salon
-space: a row of small round chambers in the rock, opening into one another
-concept: Three small round chambers opening into one another through wide arches of white brick, each with red couches and carpet.
+space: a row of small round chambers in the rock, side by side, all open to one long floor before them
+concept: Three small round chambers side by side behind wide arches of white brick, each with red couches and carpet.
 mood: Elegant and charming.
 props: carved hardwood screens, perfume bottles, incense burners, a silver tray of wine
 places: 1 12 a bit back right; 2 54 front right; 3 28 front right; 4 74 far back left; 5 90 a bit back left
-art: A row of small round chambers in the rock, opening into one another through wide arches: the salon deep under a rich mercenary company's castle. White brick frames the arches, and each chamber has red velvet couches and thick carpet of its own. Carved hardwood screens, perfume bottles, incense burners and a silver tray of wine stand between them. The place is elegant and charming.
+art: A row of small round chambers in the rock, side by side, all open to one long floor before them through wide arches: the salon deep under a rich mercenary company's castle. White brick frames the arches, and each chamber has red velvet couches and thick carpet of its own. Carved hardwood screens, perfume bottles, incense burners and a silver tray of wine stand between them. The place is elegant and charming.
 special: -
 = Tournament Grounds | railing | Farther back, behind all five, a small crowd watches from one side, less than half their size: men and women in their thirties and older, broad and slim.
 - 1 | above | Archery Range
@@ -277,19 +277,19 @@ art: A long tunnel dug under a log fort, running back to straw targets in the la
 special: -
 - 2 | underground | Soldiers' Archery Range
 space: a tall cave with rock ledges at three heights, a target on each
-concept: A tall brown rock cave with natural ledges at three heights and distances, a painted target on each, and a timber shooting line.
+concept: A tall brown rock cave with natural ledges at three heights and distances, a painted target on each, and a white shooting line on the floor.
 mood: Focused and cheerful.
 props: a striped mead tent, a judge's stand, a table of prizes, arrow barrels
 places: 1 60 front right; 2 86 a bit back left; 3 24 far back right; 4 40 front left; 5 74 far back left
-art: A tall cave with rock ledges at three heights and a painted target on each: the archery range under a mercenary company's small castle. The rock is rough and brown, and a timber rail marks the shooting line. A striped mead tent, a judge's stand, a table of prizes and arrow barrels wait at the side. The place is focused and cheerful.
+art: A tall cave with rock ledges at three heights and a painted target on each: the archery range under a mercenary company's small castle. The rock is rough and brown, and a white line on the floor marks where to shoot from. A striped mead tent, a judge's stand, a table of prizes and arrow barrels wait at the side. The place is focused and cheerful.
 special: -
 - 3 | underground | Champions' Archery Range
-space: a shooting hall split by a deep chasm, targets on its far side
-concept: A grey stone hall split by a deep chasm, with targets swinging on chains along the far side of the gap.
+space: a shooting hall a deep chasm at the back of it and targets on the far side
+concept: A grey stone hall with a deep chasm at the back, and targets swinging on chains along the far side of the gap.
 mood: Skilled and daring.
 props: racks of steel-tipped arrows, iron medals on a post, pennants, a big hourglass
 places: 1 16 a bit back right; 2 70 a bit back right; 3 52 front left; 4 88 front left; 5 34 a bit back left
-art: A shooting hall split by a deep chasm, with targets swinging on chains along its far side: the champions' archery range deep under a mercenary company's castle. This side is a floor of neat grey stone with an iron rail along the edge. Racks of steel-tipped arrows, iron medals on a post, pennants and a big hourglass belong to the contest. The place feels skilled and daring.
+art: A shooting hall with a deep chasm at the back of it, and targets swinging on chains along the far side: the champions' archery range deep under a mercenary company's castle. This side is a floor of neat grey stone with an iron rail along the chasm. Racks of steel-tipped arrows, iron medals on a post, pennants and a big hourglass belong to the contest. The place feels skilled and daring.
 special: -
 - 4 | underground | Tournament Grounds
 space: a great cavern of natural stone columns, carved beasts waiting between them
@@ -357,12 +357,12 @@ places: 1 74 front left; 2 30 far back right; 3 16 a bit back right; 4 46 front 
 art: An old burial chamber with a huge carved doorway at the back: the treasure exhibit room deep under a mercenary company's castle. The chamber was found here and cleaned, neat grey stone added where it was broken, and an open stone coffin stands among glass cases. A jeweled crown, silver cups, a rope barrier and iron lanterns are part of the show. The place feels precious and mysterious.
 special: -
 - 4 | underground | Museum
-space: a sunken temple hall, its old columns half out of the rock
-concept: A sunken temple, its old carved columns still half inside the rock, with white brick floors and glass cases set among them.
+space: an ancient temple hall, its old columns half out of the rock
+concept: An ancient temple hall, its old carved columns still half inside the rock, with white brick floors and glass cases set among them.
 mood: Majestic and full of wonder.
 props: glass cases, red ropes, a bronze globe, marble busts
 places: 1 44 front right; 2 76 a bit back left; 3 22 a bit back left; 4 60 far back right; 5 90 front left
-art: A sunken temple hall with its old carved columns half out of the rock: the museum deep under a rich mercenary company's castle. A new floor of white brick with a red carpet leads between the columns, and the best finds stand on dark hardwood pedestals. Glass cases, red ropes, a bronze globe and marble busts share the hall with them. The place is majestic and full of wonder.
+art: An ancient temple hall with its old carved columns half out of the rock: the museum deep under a rich mercenary company's castle. A new floor of white brick with a red carpet leads between the columns, and the best finds stand on dark hardwood pedestals. Glass cases, red ropes, a bronze globe and marble busts share the hall with them. The place is majestic and full of wonder.
 special: -
 = Garden | windows | Farther back, behind all five, a few visitors stroll between the plants, half their size: men and women in their forties, broad and slim.
 - 1 | above | Garden
@@ -395,7 +395,7 @@ concept: A garden hall with white brick flower terraces stepping up on both side
 mood: Dreamlike and precious.
 props: a red-cushioned bench, orchids in hanging pots, a tiny waterfall, bronze lamps
 places: 1 42 front right; 2 64 a bit back left; 3 14 a bit back right; 4 80 front left; 5 30 far back right
-art: A garden hall with flower terraces stepping up on both sides toward a wall of glass: the crystal garden of a rich mercenary company's castle. The terraces are white brick, tall crystals stand among the rare flowers, and a little carved hardwood footbridge crosses a narrow water basin. A red-cushioned bench, orchids in hanging pots, a tiny waterfall and bronze lamps hide among the leaves. The place is dreamlike and precious.
+art: A garden hall with flower terraces stepping up on both sides toward a wall of glass: the crystal garden of a rich mercenary company's castle. The terraces are white brick, tall crystals stand among the rare flowers, and a little carved hardwood footbridge crosses a narrow water basin at the back. A red-cushioned bench, orchids in hanging pots, a tiny waterfall and bronze lamps hide among the leaves. The place is dreamlike and precious.
 special: -
 - 1 | underground | Garden
 space: a dug-out cellar, planting beds rising like stairs at the back
@@ -406,12 +406,12 @@ places: 1 48 front right; 2 16 far back right; 3 82 front left; 4 66 far back le
 art: A dug-out cellar with planting beds rising like stairs at the back: the first garden of a mercenary company, growing by lamplight under a log fort. Logs edge the beds, full of herbs, pale beans and fat mushrooms. A scarecrow in a good hat, clay pots, a bench and a watering can make it a real garden. The place is fresh and homely.
 special: -
 - 2 | underground | Flower Garden
-space: a cave with a little stream running through it, flowers on both banks
-concept: A brown rock cave with a little stream winding through it, wild roses on both banks and a timber footbridge.
+space: a cave with a little stream running through the back of it, flowers on both banks
+concept: A brown rock cave with a little stream winding through the back, wild roses on both banks and a timber footbridge.
 mood: Romantic and fragrant.
 props: flower baskets, a birdbath, a potting table, clay urns
 places: 1 24 front right; 2 58 front left; 3 84 far back left; 4 40 far back right; 5 72 a bit back right
-art: A cave with a little stream winding through it and flowers on both banks: the flower garden under a mercenary company's small castle. Roses climb the rough brown rock, and a small timber footbridge crosses the water. Flower baskets, a birdbath, a potting table and clay urns stand among them, with lanterns hanging in the roses. The place is romantic and fragrant.
+art: A cave with a little stream running through the back of it and flowers on both banks: the flower garden under a mercenary company's small castle. Roses climb the rough brown rock, and a small timber footbridge crosses the water. Flower baskets, a birdbath, a potting table and clay urns stand among them, with lanterns hanging in the roses. The place is romantic and fragrant.
 special: -
 - 3 | underground | Fountain Garden
 space: a stone hall where giant tree roots come down through the rock
@@ -427,7 +427,7 @@ concept: The inside of a giant hollow stone, its curved wall covered in crystal 
 mood: Dreamlike and precious.
 props: a red-cushioned bench, orchids in hanging pots, a tiny waterfall, bronze lamps
 places: 1 32 front left; 2 70 front right; 3 12 front right; 4 54 far back right; 5 86 a bit back left
-art: The inside of a giant geode, its curved wall all crystal points: the crystal garden deep under a rich mercenary company's castle. Rare flowers grow in beds edged with white brick, and a dark hardwood footbridge crosses the water between them. A red-cushioned bench, orchids in hanging pots, a tiny waterfall and bronze lamps hide among the leaves. The place is dreamlike and precious.
+art: The inside of a giant geode, its curved wall all crystal points: the crystal garden deep under a rich mercenary company's castle. Rare flowers grow in beds edged with white brick, and a dark hardwood footbridge crosses a little water at the back. A red-cushioned bench, orchids in hanging pots, a tiny waterfall and bronze lamps hide among the leaves. The place is dreamlike and precious.
 special: -
 = Zoo | windows | Farther back, behind all five, a few visitors watch the animals, half their size: men and women in their thirties and older, broad and slim.
 - 1 | above | Beast Pens
@@ -471,12 +471,12 @@ places: 1 62 a bit back left; 2 28 front right; 3 80 front left; 4 44 far back l
 art: A low earth burrow with animal dens dug into its walls: the first beast pens of a mercenary company, under a log fort. Little gates of tied sticks close the dens, and a fox, an owl and a very fat badger look out. A feed barrel, a painted animal sign, buckets of apples and a broom stand about on the straw. The place is lively and a bit messy.
 special: -
 - 2 | underground | Sturdy Beast Pens
-space: a cave with a deep pool behind a timber fence, otters and a giant turtle living in it
-concept: A brown rock cave with a deep pool behind a timber fence, where otters and a giant turtle live among the boulders.
+space: a cave with a deep pool at its back behind a timber fence, otters and a giant turtle living in it
+concept: A brown rock cave with a deep pool at the back behind a timber fence, where otters and a giant turtle live among the boulders.
 mood: Strong and earthy.
 props: a feeding trough, baskets of fish, long nets, water buckets
 places: 1 26 a bit back right; 2 70 front left; 3 88 a bit back left; 4 54 a bit back right; 5 40 front right
-art: A cave with a deep pool behind a timber fence, with otters and a giant turtle living in it: the beast pens under a mercenary company's small castle. The rock is rough and brown, and wet boulders rise out of the water. A feeding trough, baskets of fish, long nets and water buckets stand on the dry side. The place is strong and earthy.
+art: A cave with a deep pool at its back behind a timber fence, with otters and a giant turtle living in it: the beast pens under a mercenary company's small castle. The rock is rough and brown, and wet boulders rise out of the water. A feeding trough, baskets of fish, long nets and water buckets stand on the wide dry floor before it. The place is strong and earthy.
 special: -
 - 3 | underground | Exotic Beast Pens
 space: a viewing floor before a wall of rocky ledges, big cats lying on them behind bars
@@ -552,12 +552,12 @@ places: 1 50 far back right; 2 82 front right; 3 32 front left; 4 14 front right
 art: A broad hall between two rows of mighty stone pillars: the guild hall deep under a mercenary company's castle, where everyone can gather. Pillars and floor are neat grey stone, the whole middle is left clear, and a carved oak chair stands at the far end. Velvet banners, iron candle stands, a lectern and a bronze horn stand between the pillars. The place is solemn and stately.
 special: -
 - 4 | underground | Great Hall
-space: a huge round hall, rings of steps leading down to its floor
-concept: A huge round hall cut into the rock, with rings of white brick steps going down to a polished hardwood floor.
+space: a huge round hall, rings of steps rising at the back of its wide floor
+concept: A huge round hall cut into the rock, with a polished hardwood floor and rings of white brick steps rising behind it.
 mood: Magnificent and proud.
 props: coats of arms, carved cushioned seats, silver candle stands, flower garlands
 places: 1 36 up at the back right; 2 76 up at the back left; 3 20 front right; 4 58 front left; 5 88 front left
-art: A huge round hall with rings of steps leading down to its floor: the great hall deep under a rich mercenary company's castle, where everyone can gather. The steps are white brick with a red carpet, and the polished hardwood floor in the middle is left clear. Coats of arms, carved cushioned seats, silver candle stands and flower garlands stand along the rings. The place is magnificent and proud.
+art: A huge round hall with rings of steps rising at the back of its wide floor: the great hall deep under a rich mercenary company's castle, where everyone can gather. The steps are white brick with a red carpet, and the polished hardwood floor before them is left clear. Coats of arms, carved cushioned seats, silver candle stands and flower garlands stand along the rings. The place is magnificent and proud.
 special: The two at the back stand up on the steps.
 = Armory | windows
 - 1 | above | Weapon Room
@@ -655,16 +655,16 @@ concept: A round harbor of white brick inside the rock, with tall arches open to
 mood: Grand and worldly.
 props: tea crates, bales of silk, bronze lamps, a big carved desk
 places: 1 30 front right; 2 50 front left; 3 14 a bit back right; 4 74 front right; 5 90 a bit back left
-art: A big round harbor inside the rock, with a row of tall arches at the back open onto the sea: the port under a rich mercenary company's castle. Its curved quay and arches are white brick with dark polished wood railings, and a sleek tea ship floats in the middle of the basin. Tea crates, bales of silk, bronze lamps and a big carved desk stand on the quay in front. The place is grand and worldly.
+art: A big round harbor inside the rock, with a row of tall arches at the back open onto the sea: the port under a rich mercenary company's castle. Its curved quay and arches are white brick with dark polished wood trim, and a sleek tea ship floats in the middle of the basin. Tea crates, bales of silk, bronze lamps and a big carved desk stand on the quay in front. The place is grand and worldly.
 special: -
 = Farm | land
 - 1 | above | Farm
 space: the edge of an open field, seen from under a lean-to roof
-concept: Vegetable rows running out into an open field from under a log lean-to, with a scarecrow and a low stick fence.
+concept: Vegetable rows running out into an open field from under a log lean-to, with a scarecrow and a low stick fence far out.
 mood: Fresh and hopeful.
 props: a wheelbarrow, seed sacks, baskets of turnips, a water barrel
 places: 1 16 front right; 2 36 a bit back left; 3 60 front left; 4 86 front left; 5 66 far back right
-art: The edge of an open field, seen from under a simple lean-to roof: the first small farm of a mercenary company. Vegetable rows run far out into the field, past a low stick fence and a scarecrow. The lean-to is made of rough logs, homely and handmade. A wheelbarrow, seed sacks, baskets of turnips and a water barrel stand about. The place feels fresh and full of hope.
+art: The edge of an open field, seen from under a simple lean-to roof: the first small farm of a mercenary company. Vegetable rows run far out into the field, past a scarecrow to a low stick fence at the far end. The lean-to is made of rough logs, homely and handmade. A wheelbarrow, seed sacks, baskets of turnips and a water barrel stand about. The place feels fresh and full of hope.
 special: -
 - 2 | above | Orchard Farm
 space: a wide path between two rows of trees, leading away
@@ -700,12 +700,12 @@ places: 1 24 front right; 2 82 front left; 3 60 far back right; 4 42 a bit back 
 art: The inside of a log barn, its wide door open at the back onto a small fenced meadow: the first pasture of a mercenary company. The barn is built of rough logs with straw all over the floor, and goats and hens wander in and out. A milking stool, a heap of hay, egg baskets and a wooden pail are kept by the door. The place is homely and gentle.
 special: -
 - 2 | above | Green Pasture
-space: a low walled sheepfold, its far gate open onto rolling green pasture
-concept: A round sheepfold of low brown stone walls and timber gates, its far gate open onto rolling green pasture full of sheep.
+space: a sheepfold, the gate in its low back wall open onto rolling green pasture
+concept: A sheepfold with a low wall of brown stone at the back, its timber gate open onto rolling green pasture full of sheep.
 mood: Calm and woolly.
 props: a shearing bench, sacks of wool, a water trough, a shepherd's cart
 places: 1 70 front left; 2 14 front right; 3 88 a bit back left; 4 32 a bit back left; 5 52 far back right
-art: A low walled sheepfold, its far gate open onto rolling green pasture: the pasture of a mercenary company's small castle. The walls are rough brown stone with timber gates, and sheep graze behind them as far as the slope goes. A shearing bench, sacks of wool, a water trough and a shepherd's cart stand in the fold. The place is calm and woolly.
+art: A sheepfold, the gate in its low back wall open onto rolling green pasture: the pasture of a mercenary company's small castle. The wall is rough brown stone, the gate timber, and sheep graze behind it as far as the slope goes. A shearing bench, sacks of wool, a water trough and a shepherd's cart stand in the fold. The place is calm and woolly.
 special: -
 - 3 | above | Lush Pasture
 space: a paved stable yard, stalls along one side and a stream through the grass behind
@@ -765,12 +765,12 @@ places: 1 82 front left; 2 36 a bit back right; 3 18 front right; 4 66 far back 
 art: A hunters' den dug into the earth, with thick roots hanging down its walls: the first hut of a mercenary company's hunters, under a log fort. Hides are stretched across the walls, and fish and herbs hang drying from the roots. A smoking fire bowl, snowshoes, bundles of herbs and baskets of mushrooms lie wherever there was room. The place is wild and handy.
 special: -
 - 2 | underground | Skilled Hunter's Hut
-space: a low cave beside an underground river, fish racks over the water
-concept: A low brown rock cave beside a dark river, with timber racks of drying fish over the water and a hearth in the rock.
+space: a low cave, an underground river along its back with fish racks over the water
+concept: A low brown rock cave with a dark river along its back, timber racks of drying fish over the water and a hearth.
 mood: Smoky and snug.
 props: snares and nets on pegs, a stuffed boar, bundled furs, a stew kettle
 places: 1 28 front right; 2 56 a bit back left; 3 76 front right; 4 12 far back right; 5 90 a bit back left
-art: A low cave beside an underground river, with timber fish racks standing over the water: the hut of the hunters under a mercenary company's small castle. The rock is rough and brown, and a hearth is built into a hollow of it. Snares and nets on pegs, a stuffed boar, bundled furs and a stew kettle crowd round the warmth. The place is smoky and snug.
+art: A low cave with an underground river along its back and timber fish racks over the water: the hut of the hunters under a mercenary company's small castle. The rock is rough and brown, and a hearth is built into a hollow of it. Snares and nets on pegs, a stuffed boar, bundled furs and a stew kettle crowd round the warmth. The place is smoky and snug.
 special: -
 - 3 | underground | Master Hunter's Hut
 space: a smoking cellar, three tall smoke ovens along its back
@@ -806,12 +806,12 @@ places: 1 16 a bit back right; 2 52 front right; 3 34 far back right; 4 70 a bit
 art: A balcony with a round brick kiln at one side and drying racks at the other, open at the back past a low wall: the work yard of a mercenary company's small castle. Floor and wall are rough brown stone, the racks solid timber full of fresh bricks. Brick molds, muddy boots, a clay tub and baskets of sand stand between them. The place is hot and cheerful.
 special: -
 - 3 | above | Orderly Work Yard
-space: a loading balcony, a treadwheel crane reaching out over its railing
-concept: A grey stone loading balcony with a tall treadwheel crane reaching out over the iron railing, and neat stacks of timber.
+space: a loading balcony, a treadwheel crane reaching out over the railing at its back
+concept: A grey stone loading balcony with a tall treadwheel crane reaching out over the iron railing at the back, and neat stacks of timber.
 mood: Efficient and strong.
 props: a wall of tools, stacks of cut stone, iron hooks, a cloak rack
 places: 1 82 a bit back left; 2 28 front right; 3 64 front left; 4 12 far back right; 5 46 far back left
-art: A loading balcony with a treadwheel crane reaching out over its railing into the open: the work yard of a mercenary company's castle. The floor is neat grey stone, the railing iron, and timber and bricks stand in straight stacks. A wall of tools, stacks of cut stone, iron hooks and a cloak rack keep the work in order. The place is efficient and strong.
+art: A loading balcony with a treadwheel crane reaching out over the railing at its back into the open: the work yard of a mercenary company's castle. The floor is neat grey stone, the railing iron, and timber and bricks stand in straight stacks. A wall of tools, stacks of cut stone, iron hooks and a cloak rack keep the work in order. The place is efficient and strong.
 special: -
 - 4 | above | Supply Yard
 space: a very long balcony, giant tree trunks on rollers running down its length
@@ -822,12 +822,12 @@ places: 1 36 a bit back left; 2 12 front right; 3 60 front right; 4 78 far back 
 art: A very long balcony with giant tree trunks on rollers running down its length, open at the back past a polished railing: the supply yard of a rich mercenary company's castle. The floor is white brick, the trunks dark hardwood, and a saw taller than a man stands ready. A bronze-fitted hoist, coils of thick rope, carved mallets and a stone lion waiting for delivery fill the yard. The place is mighty and well run.
 special: -
 - 1 | underground | Work Yard
-space: a clay pit dug down in big steps
-concept: A clay pit dug down in big steps, with log props on the sides and ladders leading from step to step.
+space: a clay digging, its back cut into big steps
+concept: A clay digging with its back cut into big steps, log props on the sides and ladders leading from step to step.
 mood: Busy and simple.
 props: a rain barrel, a heap of clay, wheelbarrows, a two-handed saw
 places: 1 54 front left; 2 18 front right; 3 80 far back left; 4 36 far back right; 5 88 a bit back left
-art: A clay pit dug down in big steps under a log fort: the first work yard of a mercenary company. Log props hold back the wet earth, planks lie over the mud, and short ladders lead from step to step. A rain barrel, a heap of clay, wheelbarrows and a two-handed saw wait to be used. The place is busy and simple.
+art: A clay digging under a log fort, its back cut into big steps: the first work yard of a mercenary company. Log props hold back the wet earth, planks lie over the mud, and short ladders lead from step to step. A rain barrel, a heap of clay, wheelbarrows and a two-handed saw wait to be used. The place is busy and simple.
 special: -
 - 2 | underground | Busy Work Yard
 space: a brickmakers' cave, three kiln mouths glowing in the back wall
@@ -838,12 +838,12 @@ places: 1 68 front left; 2 22 a bit back left; 3 46 front right; 4 86 far back l
 art: A brickmakers' cave with three kiln mouths glowing in the back wall: the work yard under a mercenary company's small castle. The rock is rough and brown, and fresh bricks dry on long timber tables. Brick molds, muddy boots, a clay tub and baskets of sand stand between them. The place is hot and cheerful.
 special: -
 - 3 | underground | Orderly Work Yard
-space: a loading hall crossed by a wide freight track, a tunnel mouth at each end
-concept: A grey stone loading hall with a freight track crossing it from one tunnel mouth to the other, and a crane between.
+space: a loading hall with a wide freight track along its back, a tunnel mouth at each end
+concept: A grey stone loading hall with a freight track along the back from one tunnel mouth to the other, and a crane between.
 mood: Efficient and strong.
 props: a wall of tools, stacks of cut stone, iron hooks, a cloak rack
 places: 1 24 front right; 2 50 far back left; 3 74 front right; 4 90 a bit back left; 5 38 a bit back right
-art: A loading hall crossed by a wide freight track, with a tunnel mouth at each end: the work yard deep under a mercenary company's castle. Walls and platform are neat grey stone, the rails are iron, and a strong crane lifts loads from the wagons. A wall of tools, stacks of cut stone, iron hooks and a cloak rack keep the work in order. The place is efficient and strong.
+art: A loading hall with a wide freight track along its back, with a tunnel mouth at each end: the work yard deep under a mercenary company's castle. Walls and floor are neat grey stone, the rails are iron, and a strong crane lifts loads from the wagons. A wall of tools, stacks of cut stone, iron hooks and a cloak rack keep the work in order. The place is efficient and strong.
 special: -
 - 4 | underground | Supply Yard
 space: a stone-cutting cavern, its back wall cut into giant white steps
@@ -871,12 +871,12 @@ places: 1 18 a bit back left; 2 48 front right; 3 82 front left; 4 64 far back r
 art: A wide, shining coal seam running from side to side, with a cart track along it: the busy quarry under a mercenary company's small castle. Stout timber beams stand between floor and rock, and low walls of rough brown stone hold the rubble back. A loaded handcart, sacks of coal, a grog barrel and iron helmets stand by the track. The place is tough and noisy.
 special: -
 - 3 | underground | Deep Quarry
-space: a round chamber around a dark shaft, an iron lift cage hanging over it
-concept: A round grey stone chamber around a dark shaft, with an iron lift cage above it and tunnels leading away.
+space: a round chamber, a dark shaft at the back of it with an iron lift cage over it
+concept: A round grey stone chamber with a dark shaft at the back, an iron lift cage above it and tunnels leading away.
 mood: Deep and daring.
 props: blasting barrels, heaps of white salt, red ore in baskets, a signal bell
 places: 1 14 far back right; 2 86 a bit back left; 3 32 front right; 4 60 front left; 5 74 far back left
-art: A round chamber around a dark shaft, with an iron lift cage hanging over it: the deep quarry far under a mercenary company's castle. The edge of the shaft is neat grey stone with an iron rail, and three tunnels lead away into rock striped with salt and ore. Blasting barrels, heaps of white salt, red ore in baskets and a signal bell stand near the lift. The place feels deep and daring.
+art: A round chamber with a dark shaft at the back of it, and an iron lift cage over it: the deep quarry far under a mercenary company's castle. The edge of the shaft is neat grey stone with an iron rail, and three tunnels lead away into rock striped with salt and ore. Blasting barrels, heaps of white salt, red ore in baskets and a signal bell stand near the lift. The place feels deep and daring.
 special: -
 - 4 | underground | Mine
 space: a huge cavern with gems in all its walls, a track bridge crossing the back of it
@@ -1058,20 +1058,20 @@ places: 1 36 front right; 2 88 front left; 3 16 far back right; 4 60 a bit back 
 art: A forge cave in the earth under a log fort, the fire burning in a clay-lined hollow of its back wall: the first smithy of a mercenary company. Log props hold up the packed earth, and flat stones cover the floor. A hand bellows, horseshoes on nails, a water bucket and a sack of charcoal are all the smiths need. The place is hot and hearty.
 special: -
 - 2 | underground | Iron Smithy
-space: a cave smithy, a narrow cold stream cutting straight across it
+space: a cave smithy, a narrow cold stream running behind its anvils
 concept: A brown rock smithy with a narrow cold stream cutting across behind the anvils, steaming where hot iron is dipped.
 mood: Loud and strong.
 props: two pairs of bellows, chains on hooks, iron tools, plow blades
 places: 1 80 a bit back right; 2 14 front right; 3 46 front left; 4 62 front left; 5 28 far back right
-art: A cave smithy with a narrow cold stream cutting straight across it: the iron smithy under a mercenary company's small castle. The rock is rough and brown, a stone forge glows beyond the stream, and steam rises where hot iron is dipped. Two pairs of bellows, chains on hooks, iron tools and plow blades hang and stand around. The place is loud and strong.
+art: A cave smithy with a narrow cold stream running behind its anvils: the iron smithy under a mercenary company's small castle. The rock is rough and brown, a stone forge glows beyond the stream, and steam rises where hot iron is dipped. Two pairs of bellows, chains on hooks, iron tools and plow blades hang and stand around. The place is loud and strong.
 special: -
 - 3 | underground | Steel Smithy
-space: a sunken casting floor, channels of glowing steel running to it from furnaces at the back
-concept: A sunken grey stone casting floor with channels of glowing steel running down to it from three furnaces in the rock.
+space: a wide casting floor, channels of glowing steel ending at its back below three furnaces
+concept: A wide grey stone casting floor, with channels of glowing steel running down from three furnaces in the rock at the back.
 mood: Fierce and powerful.
 props: thick gloves on hooks, racks of blades, iron cages, casting molds
 places: 1 12 front right; 2 90 a bit back left; 3 40 far back left; 4 76 front left; 5 58 far back right
-art: A sunken casting floor, with channels of glowing steel running down to it from furnaces at the back: the steel smithy deep under a mercenary company's castle. Floor and channels are neat grey stone, and the three furnaces are built into the living rock. Thick gloves on hooks, racks of blades, iron cages and casting molds stand clear of the heat. The place feels fierce and powerful.
+art: A wide casting floor, with channels of glowing steel ending at its back below three furnaces: the steel smithy deep under a mercenary company's castle. Floor and channels are neat grey stone, and the furnaces are built into the living rock. Thick gloves on hooks, racks of blades, iron cages and casting molds stand clear of the heat. The place feels fierce and powerful.
 special: -
 - 4 | underground | Foundry
 space: a foundry in the rock, molten fire running down the cracks of its back wall
@@ -1123,12 +1123,12 @@ places: 1 60 front left; 2 18 a bit back right; 3 78 far back left; 4 40 front r
 art: A low dugout under a log fort, with small holes cut into its earth wall for the dangerous jars: the first alchemy lab of a mercenary company. Log props stand around a scorched table, and one pot bubbles on a clay stove. An oil press, clay jars, a bucket of sand and bunches of roots stand ready. The place is curious and risky.
 special: -
 - 2 | underground | Busy Alchemy Lab
-space: a cave of small hot springs, copper kettles set right into the bubbling pools
-concept: A brown rock cave of small hot springs, with copper kettles set in the bubbling pools and timber shelves above them.
+space: a cave with small hot springs along its back, copper kettles set right into the bubbling pools
+concept: A brown rock cave with small hot springs along the back, copper kettles set in the bubbling pools and timber shelves above them.
 mood: Bubbling and busy.
 props: wax-sealed bottles, a drying rack, bars of soap, a barrel of lye
 places: 1 30 front right; 2 68 far back left; 3 50 a bit back left; 4 86 front left; 5 14 a bit back right
-art: A cave of small hot springs, with copper kettles set right into the bubbling pools: the alchemy lab under a mercenary company's small castle. The rock is rough and brown, and timber shelves full of jars are wedged between the boulders. Wax-sealed bottles, a drying rack, bars of soap and a barrel of lye show how much is made. The place is bubbling and busy.
+art: A cave with small hot springs along its back, copper kettles set right into the bubbling pools: the alchemy lab under a mercenary company's small castle. The rock is rough and brown, and timber shelves full of jars are wedged between the boulders. Wax-sealed bottles, a drying rack, bars of soap and a barrel of lye show how much is made. The place is bubbling and busy.
 special: -
 - 3 | underground | Advanced Alchemy Lab
 space: a thick-walled blast chamber, one great iron door in its back and a long table before it
@@ -1253,12 +1253,12 @@ places: 1 78 far back right; 2 22 far back left; 3 46 front right; 4 62 front le
 art: A grand kitchen with a feast table down the middle between two great fireplaces: the kitchen of a rich mercenary company's castle. The walls are white brick with tall windows, the table dark hardwood, and a whole ox turns on a spit. Towers of sweets, copper pans, silver dishes and baskets of fruit are ready for the feast. The place is festive and proud.
 special: -
 - 1 | underground | Cookhouse
-space: a cook-pit with clay ovens set in its earth walls
-concept: A cook-pit dug in the earth, with small clay ovens in the walls and one big pot on a log frame.
+space: a smoky earth hollow, clay ovens set in its walls
+concept: A smoky hollow dug in the earth, with small clay ovens in the walls and one big pot on a log frame.
 mood: Smoky and welcoming.
 props: a chopping block, wooden bowls, a sack of turnips, a long ladle
 places: 1 66 front left; 2 38 a bit back right; 3 82 far back left; 4 20 front right; 5 52 far back right
-art: A cook-pit under a log fort, with small clay ovens set in its earth walls: the first cookhouse of a mercenary company. Log props hold up the sides, and one big pot hangs from a log frame over the coals. A chopping block, wooden bowls, a sack of turnips and a long ladle are all the cooks have. The place is smoky and welcoming.
+art: A smoky earth hollow under a log fort, with small clay ovens set in its walls: the first cookhouse of a mercenary company. Log props hold up the sides, and one big pot hangs from a log frame over the coals. A chopping block, wooden bowls, a sack of turnips and a long ladle are all the cooks have. The place is smoky and welcoming.
 special: -
 - 2 | underground | Busy Cookhouse
 space: a cave kitchen, its hearth built round a natural chimney in the rock
@@ -1294,12 +1294,12 @@ places: 1 20 a bit back left; 2 80 front left; 3 36 front right; 4 62 far back r
 art: A pressing room with a big wooden fruit press in the middle of its wet floor: the first brewhouse of a mercenary company. Walls and floor are planks, and two open tubs stand under a wide window. Baskets of apples, clay jugs, a wooden funnel and a stack of small kegs show what is coming. The place is sticky and jolly.
 special: -
 - 2 | above | Stone Brewhouse
-space: a room taken up almost whole by one giant round vat
-concept: A brown stone room taken up almost whole by one giant round timber vat with steps leading up its side.
+space: a room with one giant round vat filling its whole back
+concept: A brown stone room with one giant round timber vat filling its whole back, with steps leading up its side.
 mood: Sweet and steamy.
 props: honey pots, straining cloths, sugar sacks, long wooden paddles
 places: 1 76 front left; 2 14 front right; 3 90 a bit back left; 4 30 a bit back right; 5 56 front right
-art: A room taken up almost whole by one giant round vat, a window at each side of it: the stone brewhouse of a mercenary company's small castle. The walls are rough brown stone, the vat stout timber with iron hoops, and wooden steps lead up its side. Honey pots, straining cloths, sugar sacks and long wooden paddles stand around its foot. The place is sweet and steamy.
+art: A room with one giant round vat filling its whole back, a window at each side of it: the stone brewhouse of a mercenary company's small castle. The walls are rough brown stone, the vat stout timber with iron hoops, and wooden steps lead up its side. Honey pots, straining cloths, sugar sacks and long wooden paddles stand around its foot. The place is sweet and steamy.
 special: -
 - 3 | above | Great Brewhouse
 space: a brewhouse with a raised kettle floor at the back, a few steps above the barrels
@@ -1407,12 +1407,12 @@ places: 1 32 far back right; 2 84 a bit back left; 3 58 front right; 4 14 a bit 
 art: A chapel wall with hundreds of tiny candle niches and an altar before it: the holy shrine deep under a mercenary company's castle. Wall and altar are neat grey stone, a flame burns in every niche, and a basin of holy water stands at one side. Incense burners, iron candle stands, a holy book and white lilies surround it. The place is solemn and pure.
 special: -
 - 4 | underground | Temple
-space: a round temple, its altar on an island in a ring of still water
-concept: A round white brick temple with its altar on a small island in a ring of still water, reached by a carved bridge.
+space: a round temple, its altar on an island in still water at the back
+concept: A round white brick temple with its altar on a small island in still water at the back, reached by a carved bridge.
 mood: Majestic and blessed.
 props: silver oil jars, saints' tapestries, a hardwood pulpit, tall candles
 places: 1 50 far back right; 2 24 front right; 3 70 a bit back right; 4 90 a bit back left; 5 42 front left
-art: A round temple with its altar on an island in a ring of still water: the temple deep under a rich mercenary company's castle. The walls are white brick set into the rock, and a carved hardwood bridge with a red carpet crosses to the island. Silver oil jars, saints' tapestries, a hardwood pulpit and tall candles honor the holy place. It feels majestic and blessed.
+art: A round temple with its altar on an island in still water at the back: the temple deep under a rich mercenary company's castle. The walls are white brick set into the rock, and a carved hardwood bridge with a red carpet crosses to the island. Silver oil jars, saints' tapestries, a hardwood pulpit and tall candles honor the holy place. It feels majestic and blessed.
 special: The one at the back stands on the island, beside the altar.
 = Mage Tower | windows
 - 1 | above | Mage's Study
@@ -1464,12 +1464,12 @@ places: 1 22 far back right; 2 48 front left; 3 74 a bit back right; 4 30 front 
 art: A cave with glowing runes cut into its walls from floor to top: the skilled mage's study under a mercenary company's small castle. The rock is rough and brown, and a black magic circle is inked on the flat part of the floor. Wands on a rack, chisels, blue crystals and a timber workbench belong to the work. The place is secret and exciting.
 special: -
 - 3 | underground | Master Mage's Study
-space: a chamber around a deep dark pool that shines with stars
-concept: A grey stone chamber around a deep round pool, where the water shows shining stars and shifting signs.
+space: a chamber, a deep dark pool shining with stars at the back of it
+concept: A grey stone chamber with a deep round pool at the back, where the water shows shining stars and shifting signs.
 mood: Full of wonder.
 props: star charts, a crystal ball, a bubbling reagent table, an hourglass
 places: 1 14 front right; 2 88 front left; 3 26 far back right; 4 74 far back left; 5 48 front right
-art: A chamber around a deep dark pool that shines with stars: the master mage's study far under a mercenary company's castle. The rim of the pool and the walls are neat grey stone, and magic scrolls hang drying above the water. Star charts, a crystal ball, a bubbling reagent table and an hourglass cover the oak desks. The place is full of wonder.
+art: A chamber with a deep dark pool shining with stars at the back of it: the master mage's study far under a mercenary company's castle. The rim of the pool and the walls are neat grey stone, and magic scrolls hang drying above the water. Star charts, a crystal ball, a bubbling reagent table and an hourglass cover the oak desks. The place is full of wonder.
 special: -
 - 4 | underground | Sanctum
 space: a sanctum with four tall alcoves: one of fire, one of frost, one of lightning, one of darkness
@@ -1537,12 +1537,12 @@ places: 1 84 front left; 2 14 a bit back right; 3 26 far back right; 4 40 front 
 art: An archive with tall iron cabinets of flat drawers along its back and a round table before them: the master scribe's room deep under a mercenary company's castle. The walls are neat grey stone, some drawers stand open full of painted pages, and new books are heaped on the round oak table. Stacks of sewn pages, brass clasps, glue brushes and rolls of leather lie beside them. The place is precise and proud.
 special: -
 - 4 | underground | Scriptorium
-space: a half-round writing hall, curved desks in rising rows like a theater
-concept: A half-round white brick writing hall with curved hardwood desks in rising rows, a red-carpeted aisle climbing between them.
+space: a half-round writing hall, curved desks rising in rows at the back of it like a theater
+concept: A half-round white brick writing hall with curved hardwood desks rising in rows at the back, a red-carpeted aisle climbing between them.
 mood: Reverent and rich.
 props: trays of jewels, carved desks, silver inkwells, peacock feathers
 places: 1 54 front right; 2 74 up at the back left; 3 28 up at the back right; 4 88 front left; 5 12 front right
-art: A half-round writing hall with curved desks in rising rows like a theater: the scriptorium deep under a rich mercenary company's castle. The rows are white brick, the desks dark carved hardwood, and a red carpet climbs the aisle between them. Trays of jewels, carved desks, silver inkwells and peacock feathers serve the scribes. The place is reverent and rich.
+art: A half-round writing hall with curved desks rising in rows at the back of it like a theater: the scriptorium deep under a rich mercenary company's castle. The rows are white brick, the desks dark carved hardwood, and a red carpet climbs the aisle between them. Trays of jewels, carved desks, silver inkwells and peacock feathers serve the scribes. The place is reverent and rich.
 special: The two at the back stand up between the rows of desks.
 = Atelier | windows
 - 1 | above | Studio
@@ -1667,12 +1667,12 @@ places: 1 64 a bit back right; 2 24 far back left; 3 90 front left; 4 44 front r
 art: A dining hall with deep stone booths along its back, one table in each: the great mess hall deep under a mercenary company's castle. The booths are neat grey stone, the tables oak, each with a heap of bread and its own lantern. Jerky on a rack, pickle jars, iron candle stands and round shields stand between them. The place feels proud and brotherly.
 special: -
 - 4 | underground | Dining Hall
-space: a dining terrace on the shore of an underground lake
-concept: A white brick dining terrace on the shore of an underground lake, with a long hardwood table and lamps floating on the water.
+space: a dining terrace with an underground lake behind it
+concept: A white brick dining terrace before an underground lake, with a long hardwood table and lamps floating on the water.
 mood: Generous and refined.
 props: a great roast on a silver dish, cheesecakes, hunting tapestries, bowls of grapes
 places: 1 30 a bit back right; 2 58 front left; 3 12 front right; 4 74 a bit back right; 5 88 front left
-art: A dining terrace on the shore of an underground lake, with small lamps floating on the water: the dining hall deep under a rich mercenary company's castle. The terrace is white brick with red carpets, the long table dark carved hardwood. A great roast on a silver dish, cheesecakes, hunting tapestries and bowls of grapes make every dinner a feast. The place is generous and refined.
+art: A dining terrace with an underground lake behind it, small lamps floating on the water: the dining hall deep under a rich mercenary company's castle. The terrace is white brick with red carpets, the long table dark carved hardwood. A great roast on a silver dish, cheesecakes, hunting tapestries and bowls of grapes make every dinner a feast. The place is generous and refined.
 special: -
 = Tavern | windows | Farther back, behind all five, guests fill the tables, half their size: men and women in their forties, broad and slim.
 - 1 | above | Taproom
@@ -1703,12 +1703,12 @@ art: A hall with a small raised stage for musicians and round tables and stools 
 front: The iron-trimmed oak bar
 special: The one at the far left stands behind the bar.
 - 4 | above | Tavern
-space: a grand room, a long carved bar across it and high-backed booths down both sides
-concept: A grand white brick room with a long carved bar of dark hardwood, and high-backed red booths down both sides.
+space: a grand room, a long carved bar in the middle of it and high-backed booths down both sides
+concept: A grand white brick room with a long carved bar of dark hardwood in the middle, and red booths down both sides.
 mood: Rich and lively.
 props: bottles of liqueur, crystal glasses, silver candlesticks, bowls of fruit
 places: 1 56 a bit back right; 2 24 front left; 3 78 front right; 4 40 a bit back left; 5 10 far back right
-art: A grand room with a long carved bar across it and high-backed booths down both sides: the tavern of a rich mercenary company's castle. The walls are white brick with tall windows, the bar dark hardwood, and the booths are covered in red leather. Bottles of liqueur, crystal glasses, silver candlesticks and bowls of fruit shine everywhere. The place is rich and lively.
+art: A grand room with a long carved bar in the middle of it and high-backed booths down both sides: the tavern of a rich mercenary company's castle. The walls are white brick with tall windows, the bar dark hardwood, and the booths are covered in red leather. Bottles of liqueur, crystal glasses, silver candlesticks and bowls of fruit shine everywhere. The place is rich and lively.
 front: The long carved bar
 special: The two in the middle, a bit back, stand behind the bar.
 - 1 | underground | Taproom
@@ -1754,72 +1754,66 @@ concept: A steamy plank washroom with big wooden tubs around a log-fired stove, 
 mood: Simple and refreshing.
 props: a bench, salt scrub in a bowl, rough towels, long-handled brushes
 places: 1 84 a bit back left; 2 30 a bit back right; 3 48 a bit back right; 4 12 front right; 5 66 far back left
-art: A steamy washroom with big wooden tubs standing around a log-fired stove: the first wash house of a mercenary company. One tub stands right at the front. Walls and floor are planks, buckets hang on every post, and a window stands open for the steam. A bench, salt scrub in a bowl, rough towels and long-handled brushes are all it offers. The place is simple and refreshing.
+art: A steamy washroom with big wooden tubs standing around a log-fired stove: the first wash house of a mercenary company. One tub stands a little before the others. Walls and floor are planks, buckets hang on every post, and a window stands open for the steam. A bench, salt scrub in a bowl, rough towels and long-handled brushes are all it offers. The place is simple and refreshing.
 front: The big wooden tub at the front
 special: The two on the left, a bit back, stand behind the front tub.
 - 2 | above | Warm Wash House
-space: a warm bath room, one round pool with a raised stone rim
-concept: A warm brown stone room with one round steaming pool inside a raised rim, timber benches and a tiled stove.
+space: a warm bath room, one round raised bath standing free in the middle of its floor
+concept: A warm brown stone room with one round raised bath steaming in the middle, timber benches and a tiled stove.
 mood: Cozy and clean.
 props: clay jugs, folded towels, wooden sandals, bars of soap
 places: 1 16 front right; 2 60 a bit back right; 3 78 a bit back left; 4 38 far back right; 5 88 front left
-art: A warm bath room with one round pool inside a raised stone rim: the wash house of a mercenary company's small castle. Walls and rim are rough brown stone, steam fogs the small windows, and timber benches stand along the wall. Clay jugs, folded towels, wooden sandals and bars of soap are set out neatly. The place is cozy and clean.
-front: The rim of the round pool
-special: The two on the right, a bit back, stand on the dry floor behind the pool.
+art: A warm bath room with one round raised bath standing free in the middle of its floor, with room to walk all around it: the wash house of a mercenary company's small castle. Walls and bath are rough brown stone, steam fogs the small windows, and timber benches stand along the wall. Clay jugs, folded towels, wooden sandals and bars of soap are set out neatly. The place is cozy and clean.
+front: The round raised bath
+special: The two on the right, a bit back, stand behind the bath.
 - 3 | above | Tiled Wash House
-space: a tiled bath hall, stone lions pouring water into a square pool
-concept: A grey stone bath hall with patterned tiles, where a row of stone lions pours water into a square pool.
+space: a tiled bath hall, stone lions along its back pouring water into a square pool
+concept: A grey stone bath hall with a tiled floor, where a row of stone lions pours water into a square pool at the back.
 mood: Fresh and noble.
 props: incense, a shelf of soaps, iron towel racks, big shells
-places: 1 90 front left; 2 24 far back right; 3 44 a bit back right; 4 62 far back left; 5 10 front right
-art: A tiled bath hall with stone lions pouring water into a square pool: the tiled wash house of a mercenary company's castle. The walls are neat grey stone with leaded windows, and bright patterned tiles cover the pool and floor. Incense, a shelf of soaps, iron towel racks and big shells make it feel special. The place is fresh and noble.
-front: The tiled edge of the square pool
-special: The three in the middle stand on the dry floor behind the pool.
+places: 1 90 front left; 2 24 a bit back right; 3 44 front right; 4 62 a bit back left; 5 10 front right
+art: A tiled bath hall with stone lions along its back pouring water into a square pool, and a wide dry floor before it: the tiled wash house of a mercenary company's castle. The walls are neat grey stone with leaded windows, and bright patterned tiles cover the pool and floor. Incense, a shelf of soaps, iron towel racks and big shells make it feel special. The place is fresh and noble.
+special: -
 - 4 | above | Bathhouse
-space: a spa hall, a long raised pool beside a little steam cabin with hot stones
-concept: A white brick spa hall with a long raised pool beside a carved hardwood steam cabin full of hot stones.
+space: a spa hall, a long raised pool under its back windows and a little steam cabin at one side
+concept: A white brick spa hall with a long raised pool under the windows and a carved hardwood steam cabin full of hot stones.
 mood: Luxurious and relaxed.
 props: perfume bottles, thick red towels, bronze taps, reclining chairs
-places: 1 22 a bit back right; 2 74 a bit back right; 3 40 a bit back left; 4 88 front left; 5 58 far back right
-art: A spa hall with a long raised pool beside a little steam cabin with hot stones: the bathhouse of a rich mercenary company's castle. The walls are white brick with tall windows, the cabin dark carved hardwood with a glowing door. Perfume bottles, thick red towels, bronze taps and reclining chairs pamper every guest. The place is luxurious and relaxed.
-front: The long white brick edge of the pool
-special: All but the one at the far right stand on the dry floor behind the pool.
+places: 1 22 front right; 2 74 a bit back left; 3 40 a bit back right; 4 88 front left; 5 58 front right
+art: A spa hall with a long raised pool under its back windows and a little steam cabin at one side, a wide floor before them: the bathhouse of a rich mercenary company's castle. The walls are white brick with tall windows, the cabin dark carved hardwood, with hot stones glowing inside. Perfume bottles, thick red towels, bronze taps and reclining chairs pamper every guest. The place is luxurious and relaxed.
+special: -
 - 1 | underground | Wash House
-space: a hot spring in a clay hollow, planks laid all around the steaming water
-concept: A hot spring steaming in a hollow of clay and earth, with planks laid around it and log posts for towels.
+space: a clay hollow with a plank floor, a hot spring steaming at the back of it
+concept: A hollow of clay and earth with a plank floor, a hot spring steaming at the back and log posts for towels.
 mood: Simple and refreshing.
 props: a bench, salt scrub in a bowl, rough towels, long-handled brushes
-places: 1 18 a bit back right; 2 70 a bit back left; 3 88 front left; 4 52 far back right; 5 36 a bit back right
-art: A hot spring in a clay hollow, with planks laid all around the steaming water: the first wash house of a mercenary company, found while digging under their fort. A wooden rail runs along the spring at the front, and buckets hang on the log posts. A bench, salt scrub in a bowl, rough towels and long-handled brushes are all it offers. The place is simple and refreshing.
-front: The wooden rail along the spring
-special: The two on the left, a bit back, stand behind the rail.
+places: 1 18 front right; 2 70 a bit back left; 3 88 front left; 4 52 a bit back right; 5 36 front right
+art: A clay hollow with a plank floor and a hot spring steaming at the back of it: the first wash house of a mercenary company, found while digging under their fort. Log posts hold up the earth, and buckets hang on every one. A bench, salt scrub in a bowl, rough towels and long-handled brushes are all it offers. The place is simple and refreshing.
+special: -
 - 2 | underground | Warm Wash House
-space: a cave stair of small warm pools, water spilling from one to the next
-concept: A brown rock cave where small warm pools climb like a stair, water spilling from each into the next.
+space: a cave, small warm pools climbing its back like a stair, water spilling from one to the next
+concept: A brown rock cave where small warm pools climb the back like a stair, water spilling from each into the next.
 mood: Cozy and clean.
 props: clay jugs, folded towels, wooden sandals, bars of soap
-places: 1 76 front left; 2 14 a bit back right; 3 34 far back right; 4 56 a bit back right; 5 90 a bit back left
-art: A cave stair of small warm pools, with water spilling from one to the next: the wash house under a mercenary company's small castle. The rock is rough and brown, smoothed by the water, and timber steps lead up beside the pools. Clay jugs, folded towels, wooden sandals and bars of soap are set out neatly. The place is cozy and clean.
-front: The low stone rim of the lowest pool
-special: The one in the middle, a bit back, stands on the dry floor behind the lowest pool.
+places: 1 76 front left; 2 14 a bit back right; 3 34 front right; 4 56 a bit back left; 5 90 a bit back left
+art: A cave with small warm pools climbing its back like a stair, water spilling from one to the next, and a dry floor before them: the wash house under a mercenary company's small castle. The rock is rough and brown, smoothed by the water, and timber steps lead up beside the pools. Clay jugs, folded towels, wooden sandals and bars of soap are set out neatly. The place is cozy and clean.
+special: -
 - 3 | underground | Tiled Wash House
-space: a forest of stone pillars standing in shallow bath water
-concept: A grey stone hall where rows of pillars stand in shallow steaming water, with tiled walkways between them.
+space: a tiled floor before a forest of stone pillars, all standing in shallow bath water
+concept: A grey stone hall with a tiled floor, and behind it rows and rows of pillars standing in shallow steaming water.
 mood: Fresh and noble.
 props: incense, a shelf of soaps, iron towel racks, big shells
-places: 1 48 far back left; 2 80 front left; 3 28 a bit back right; 4 64 a bit back right; 5 12 front right
-art: A forest of stone pillars standing in shallow bath water: the tiled wash house deep under a mercenary company's castle. The pillars are neat grey stone, bright patterned tiles line the water, and stone lions pour more of it from the wall. Incense, a shelf of soaps, iron towel racks and big shells make it feel special. The place is fresh and noble.
-front: The tiled edge of the front pool
-special: The three in the middle stand on a dry walkway behind the front pool.
+places: 1 48 front left; 2 80 a bit back left; 3 28 a bit back right; 4 64 front right; 5 12 front right
+art: A tiled floor before a forest of stone pillars, all standing in shallow bath water: the tiled wash house deep under a mercenary company's castle. The pillars are neat grey stone, bright patterned tiles line the water and the floor, and stone lions pour more of it from the wall. Incense, a shelf of soaps, iron towel racks and big shells make it feel special. The place is fresh and noble.
+special: -
 - 4 | underground | Bathhouse
 space: a bathing grotto, a warm waterfall coming down its back wall
-concept: A bathing grotto with a warm waterfall down the back wall into a deep pool, edged with white brick and hardwood decks.
+concept: A bathing grotto with a warm waterfall down the back wall into a deep pool, and hardwood decks and white brick before it.
 mood: Luxurious and relaxed.
 props: perfume bottles, thick red towels, bronze taps, reclining chairs
-places: 1 86 a bit back left; 2 50 a bit back right; 3 68 far back left; 4 16 front right; 5 34 a bit back left
-art: A bathing grotto with a warm waterfall coming down its back wall: the bathhouse deep under a rich mercenary company's castle. The pool is edged with white brick, dark polished hardwood decks lie beside it, and glowing stones shine under the water. Perfume bottles, thick red towels, bronze taps and reclining chairs pamper every guest. The place is luxurious and relaxed.
-front: The white brick edge of the pool
-special: The two in the middle, a bit back, stand on a wooden deck behind the pool.
+places: 1 86 a bit back left; 2 50 a bit back right; 3 68 front left; 4 16 front right; 5 34 front left
+art: A bathing grotto with a warm waterfall coming down its back wall into a deep pool: the bathhouse deep under a rich mercenary company's castle. Before the pool lies a wide floor of white brick and dark polished hardwood, and glowing stones shine under the water. Perfume bottles, thick red towels, bronze taps and reclining chairs pamper every guest. The place is luxurious and relaxed.
+special: -
 = Laundry | windows
 - 1 | above | Laundry
 space: an airy plank room, washing lines strung across it to a wide open hatch
@@ -1830,12 +1824,12 @@ places: 1 34 front right; 2 82 a bit back left; 3 14 a bit back right; 4 60 far 
 art: An airy plank room with washing lines strung across it to a wide open hatch in the wall: the first laundry of a mercenary company. Shirts and linen sway on the lines, and wooden washtubs stand on the wet boards. Baskets of hats, a scrubbing board, soap and a kettle are what the launderer works with. The place is cheerful and homely.
 special: -
 - 2 | above | Tidy Laundry
-space: a washhouse, a long stone trough across it and copper kettles steaming in alcoves behind
-concept: A brown stone washhouse with a long stone washing trough across the room, and big copper kettles steaming in alcoves behind it.
+space: a washhouse, a long stone trough along its back and copper kettles steaming in alcoves over it
+concept: A brown stone washhouse with a long stone washing trough along the back, and big copper kettles steaming in alcoves over it.
 mood: Fresh and brisk.
 props: folded shirts, rows of boots, a wooden wringer, bunches of lavender
 places: 1 56 a bit back left; 2 22 front right; 3 78 front left; 4 38 a bit back right; 5 92 a bit back left
-art: A washhouse with a long stone trough across it and copper kettles steaming in alcoves behind: the tidy laundry of a mercenary company's small castle. The walls are rough brown stone, with a little window over each alcove. Folded shirts, rows of boots, a wooden wringer and bunches of lavender are kept in perfect order. The place is fresh and brisk.
+art: A washhouse with a long stone trough along its back and copper kettles steaming in alcoves over it: the tidy laundry of a mercenary company's small castle. The walls are rough brown stone, with a little window over each alcove. Folded shirts, rows of boots, a wooden wringer and bunches of lavender are kept in perfect order. The place is fresh and brisk.
 special: -
 - 3 | above | Fine Laundry
 space: a drying hall with tall windows, sheets hanging in long rows
@@ -1862,12 +1856,12 @@ places: 1 68 a bit back right; 2 40 front right; 3 20 far back left; 4 88 front 
 art: An earth-walled washroom with wooden tubs in a ring around a fire: the first laundry of a mercenary company, under a log fort. Wet linen hangs on ropes between the log posts and steams in the warmth. Baskets of hats, a scrubbing board, soap and a kettle are what the launderer works with. The place is cheerful and homely.
 special: -
 - 2 | underground | Tidy Laundry
-space: a cave where a fast stream runs over flat washing stones
-concept: A brown rock cave where a fast stream runs over flat washing stones, with timber racks of clean shirts beside it.
+space: a cave, a fast stream running over flat washing stones along its back
+concept: A brown rock cave where a fast stream runs over flat washing stones along the back, with timber racks of clean shirts.
 mood: Fresh and brisk.
 props: folded shirts, rows of boots, a wooden wringer, bunches of lavender
 places: 1 44 a bit back right; 2 80 front right; 3 16 front right; 4 64 far back left; 5 28 far back right
-art: A cave where a fast stream runs over flat washing stones: the tidy laundry under a mercenary company's small castle. The rock is rough and brown, a copper kettle steams in a hollow of it, and timber racks stand on the dry side. Folded shirts, rows of boots, a wooden wringer and bunches of lavender are kept in perfect order. The place is fresh and brisk.
+art: A cave with a fast stream running over flat washing stones along its back: the tidy laundry under a mercenary company's small castle. The rock is rough and brown, a copper kettle steams in a hollow of it, and timber racks stand on the dry side. Folded shirts, rows of boots, a wooden wringer and bunches of lavender are kept in perfect order. The place is fresh and brisk.
 special: -
 - 3 | underground | Fine Laundry
 space: a warm ironing hall, a great tiled stove in the middle with cloaks drying round it
@@ -2000,12 +1994,12 @@ places: 1 14 a bit back right; 2 50 front right; 3 72 front left; 4 86 far back 
 art: A cave with drawings on every wall and a skittle alley laid between its boulders: the cozy common room under a mercenary company's small castle. The rough brown rock is covered in chalk and paint, dragons, ships and dogs, and the alley is smooth timber. Long pipes in a rack, a dartboard and mugs of cider stand beside the mercs' own drawings. The place is playful and cozy.
 special: -
 - 3 | underground | Lively Common Room
-space: a sunken circle of cushioned steps, a fire in the center of it
-concept: A sunken circle of grey stone steps, covered in cushions, around an iron fire basket, with a harp beside it.
+space: a rock hall, a half circle of cushioned steps rising behind a fire
+concept: A half circle of grey stone steps covered in cushions, rising behind an iron fire basket, with a harp beside it.
 mood: Lively and warm.
 props: a shelf of storybooks, little painted soldiers, a flute, iron lanterns
 places: 1 80 a bit back right; 2 36 front right; 3 16 a bit back right; 4 58 front right; 5 90 front left
-art: A sunken circle of cushioned steps with a fire in the center of it: the lively common room deep under a mercenary company's castle. The steps are neat grey stone, the fire burns in an iron basket, and a harp and drums stand on the upper step. A shelf of storybooks, little painted soldiers, a flute and iron lanterns stand against the rock. The place is lively and warm.
+art: A rock hall with a half circle of cushioned steps rising behind a fire: the lively common room deep under a mercenary company's castle. The steps are neat grey stone, the fire burns in an iron basket, and a harp and drums stand on the upper step. A shelf of storybooks, little painted soldiers, a flute and iron lanterns stand against the rock. The place is lively and warm.
 special: -
 - 4 | underground | Lounge
 space: a cavern lounge, silk canopies pitched like tents over the couches
@@ -2065,12 +2059,12 @@ places: 1 54 front right; 2 16 far back right; 3 38 far back left; 4 84 far back
 art: A round cave with a stove in the middle and four beds fanned out around it: the dormitory under a mercenary company's small castle, where four mercs sleep. The rock is rough and brown, the beds solid timber, their feet all toward the warmth. A chest at each bed, a small card table, washing on a line and thick wool blankets make it theirs. The place is warm and homely.
 special: -
 - 3 | underground | Officers' Dormitory
-space: a stone hall divided by oak partitions into four little cabins, a bed in each
-concept: A grey stone hall divided by oak partitions into four little cabins, each with a bed, a lantern and an open doorway.
+space: a stone hall with four little oak cabins side by side along its back, a bed in each
+concept: A grey stone hall with four little oak cabins side by side along the back, each with a bed, a lantern and an open front.
 mood: Calm and proper.
 props: velvet covers, plump cushions, a writing desk, small shelves of keepsakes
 places: 1 32 front left; 2 18 far back right; 3 44 far back right; 4 70 far back left; 5 88 front left
-art: A stone hall divided by oak partitions into four little cabins, with a bed in each: the officers' dormitory deep under a mercenary company's castle, where four mercs sleep. The walls are neat grey stone, and the four beds can be seen through wide open doorways. Velvet covers, plump cushions, a writing desk and small shelves of keepsakes give each of them a corner. The place is calm and proper.
+art: A stone hall with four little oak cabins side by side along its back, a bed in each: the officers' dormitory deep under a mercenary company's castle, where four mercs sleep. The walls are neat grey stone, and the four beds can be seen through their open fronts. Velvet covers, plump cushions, a writing desk and small shelves of keepsakes give each of them a corner. The place is calm and proper.
 special: -
 - 4 | underground | Knights' Quarters
 space: a rock chamber with four big posted beds, a fire bowl on a round carpet between them
@@ -2257,7 +2251,7 @@ concept: A ring of bare earth inside log props, with a whipping post in the midd
 mood: Crude and shaming.
 props: a log pillory, a bell on a post, a basket of rotten cabbages, a bucket
 places: 1 64 a bit back right; 2 12 front right; 3 36 far back right; 4 88 a bit back left; 5 78 front left
-art: A ring of bare earth with a tall post in it with a lantern on top: the first whipping yard of a mercenary company, dug out below their log fort. Log props and rough planks stand all around the ring. A log pillory, a bell on a post, a basket of rotten cabbages and a bucket complete it. The place is crude and shaming.
+art: A ring of bare earth with a tall post in it with a lantern on top: the first whipping yard of a mercenary company, dug out below their log fort. Log props and rough planks stand round the back and sides of the ring. A log pillory, a bell on a post, a basket of rotten cabbages and a bucket complete it. The place is crude and shaming.
 special: -
 - 2 | underground | Stone Whipping Yard
 space: a cave where a natural shelf of rock makes a stage
@@ -2285,77 +2279,69 @@ art: An underground square with a great carved column rising from its center: th
 special: -
 = Watchtower | railing
 - 1 | above | Guard Post
-space: a narrow lookout balcony, a waist-high wall of sharp logs along the front of it
-concept: A narrow plank lookout behind a waist-high wall of sharp logs, open at the back past a rope between posts.
+space: a narrow plank lookout, a waist-high wall of sharp logs along its back
+concept: A narrow plank lookout with a waist-high wall of sharp logs along the back, and a little plank roof over one end.
 mood: Alert and rough.
 props: a signal horn, a stool, bundles of arrows, a lantern on a pole
-places: 1 18 a bit back right; 2 82 a bit back left; 3 50 a bit back right; 4 34 far back right; 5 66 far back left
-art: A narrow lookout balcony with a waist-high wall of sharp logs along the front of it, open at the back past a rope between posts: the first guard post of a mercenary company. The floor is planks, and a little plank roof keeps the rain off one end. A signal horn, a stool, bundles of arrows and a lantern on a pole are kept close. The place feels alert and rough.
-front: The waist-high wall of sharp logs
-special: All five stand behind the wall of sharp logs.
+places: 1 18 front right; 2 82 a bit back left; 3 50 front right; 4 34 far back right; 5 66 far back left
+art: A narrow plank lookout with a waist-high wall of sharp logs along its back and only open air beyond: the first guard post of a mercenary company, a balcony high on their fort. The floor is planks, and a little plank roof keeps the rain off one end. A signal horn, a stool, bundles of arrows and a lantern on a pole are kept close. The place feels alert and rough.
+special: -
 - 2 | above | Stone Guard Post
-space: a curved stone ledge, a waist-high wall with gaps for bows along its front
-concept: A curved ledge of brown stone with a waist-high wall with gaps for bows, and a timber shelter at one end.
+space: a curved stone ledge, a waist-high wall with gaps for bows along its back
+concept: A curved ledge of brown stone with gaps for bows in the waist-high wall at its back, and a timber shelter at one end.
 mood: Steady and strict.
 props: arrow barrels, a brazier, a warning bell, a rack of spears
-places: 1 30 a bit back right; 2 58 a bit back left; 3 86 a bit back left; 4 14 far back right; 5 72 far back left
-art: A curved stone ledge with a waist-high wall with gaps for bows along its front, open to the air behind: the guard post of a mercenary company's small castle, a balcony high above everything. Ledge and wall are rough brown stone, with a small timber shelter at one end. Arrow barrels, a brazier, a warning bell and a rack of spears stand on it. The place is steady and strict.
-front: The waist-high wall with gaps for bows
-special: All five stand behind the wall.
+places: 1 30 a bit back right; 2 58 front left; 3 86 a bit back left; 4 14 front right; 5 72 far back left
+art: A curved stone ledge with a waist-high wall with gaps for bows along its back and only open air beyond: the guard post of a mercenary company's small castle, a balcony high above everything. Ledge and wall are rough brown stone, with a small timber shelter at one end. Arrow barrels, a brazier, a warning bell and a rack of spears stand on it. The place is steady and strict.
+special: -
 - 3 | above | Castle Guard Post
 space: a corner rampart, a great signal fire in an iron basket at its point
-concept: A corner rampart of grey stone battlements, with a great signal fire in an iron basket and steps down at one side.
+concept: A corner rampart with grey stone battlements at its back, and a great signal fire in an iron basket at its point.
 mood: Commanding and tense.
 props: arrow racks, a row of lanterns, a big crossbow on a stand, iron helmets
-places: 1 76 a bit back left; 2 44 a bit back right; 3 14 a bit back right; 4 90 far back left; 5 60 far back right
-art: A corner rampart with a great signal fire in an iron basket at its point, open to the air behind: the castle guard post of a mercenary company, a balcony at the very edge of the walls. Floor and battlement are neat grey stone, and the waist-high battlement runs along the front. Arrow racks, a row of lanterns, a big crossbow on a stand and iron helmets are always ready. The place feels commanding and tense.
-front: The waist-high grey stone battlement
-special: All five stand behind the battlement.
+places: 1 76 front left; 2 44 a bit back right; 3 14 front right; 4 90 a bit back left; 5 60 far back right
+art: A corner rampart with a great signal fire in an iron basket at its point, open to the air behind: the castle guard post of a mercenary company, a balcony at the very edge of the walls. The floor is neat grey stone, and so is the waist-high battlement along the back. Arrow racks, a row of lanterns, a big crossbow on a stand and iron helmets are always ready. The place feels commanding and tense.
+special: -
 - 4 | above | Battlements
 space: a broad battlement walk, an eagle's perch at one end and a red-roofed sentry box at the other
 concept: A broad white brick battlement walk with a trained eagle on a hardwood perch and a red-roofed sentry box.
 mood: Lofty and proud.
 props: a bronze spyglass, fine bows on red cloth, long banners, carved arrow chests
-places: 1 22 a bit back right; 2 40 a bit back right; 3 88 a bit back left; 4 58 far back left; 5 74 far back left
-art: A broad battlement walk with an eagle's perch at one end and a red-roofed sentry box at the other, open to the air behind: the battlements of a rich mercenary company's castle, a balcony fit for lords. The floor and the waist-high battlement along the front are white brick, the perch and the sentry box dark carved hardwood. A bronze spyglass, fine bows on red cloth, long banners and carved arrow chests stand along it. The place is lofty and proud.
-front: The waist-high white battlement
-special: All five stand behind the battlement.
+places: 1 22 front right; 2 40 a bit back right; 3 88 a bit back left; 4 58 front left; 5 74 far back left
+art: A broad battlement walk with an eagle's perch at one end and a red-roofed sentry box at the other, open to the air behind: the battlements of a rich mercenary company's castle, a balcony fit for lords. The floor and the waist-high battlement along the back are white brick, the perch and the sentry box dark carved hardwood. A bronze spyglass, fine bows on red cloth, long banners and carved arrow chests stand along it. The place is lofty and proud.
+special: -
 - 1 | underground | Guard Post
-space: a plank perch high up on an earth wall, a dug-out hall opening behind it
-concept: A plank perch behind sharp logs, high on an earth wall, with a big dark dug-out hall opening behind it.
+space: a plank lookout, a big dark dug-out hall opening behind and below it
+concept: A plank lookout with sharp logs along its back, high over a big dark dug-out hall with small lanterns far down in it.
 mood: Alert and rough.
 props: a signal horn, a stool, bundles of arrows, a lantern on a pole
-places: 1 70 a bit back right; 2 30 a bit back right; 3 88 far back left; 4 50 far back right; 5 12 a bit back right
-art: A plank perch high up on an earth wall, with a wide dug-out hall opening behind and below it: the first guard post of a mercenary company, deep under the fort. A waist-high wall of sharp logs runs along the front, log props carry the planks, and small lanterns shine far down in the hall. A signal horn, a stool, bundles of arrows and a lantern on a pole are kept close. The place feels alert and rough.
-front: The waist-high wall of sharp logs
-special: All five stand behind the wall of sharp logs.
+places: 1 70 front right; 2 30 a bit back right; 3 88 far back left; 4 50 far back right; 5 12 front right
+art: A plank lookout with a big dark dug-out hall opening behind and below it: the first guard post of a mercenary company, deep under the fort. A waist-high wall of sharp logs runs along the back, log props stand at both ends, and small lanterns shine far down in the hall. A signal horn, a stool, bundles of arrows and a lantern on a pole are kept close. The place feels alert and rough.
+special: -
 - 2 | underground | Stone Guard Post
-space: a rock ledge above an underground gorge, a rope bridge leading across
-concept: A brown rock ledge above an underground gorge, with a waist-high wall with gaps for bows and a rope bridge behind.
+space: a rock ledge before an underground gorge, a rope bridge leading away over it
+concept: A brown rock ledge with a waist-high wall with gaps for bows at its back, and a rope bridge leading away over a gorge.
 mood: Steady and strict.
 props: arrow barrels, a brazier, a warning bell, a rack of spears
-places: 1 84 a bit back left; 2 14 a bit back right; 3 48 a bit back right; 4 64 far back right; 5 32 far back left
-art: A rock ledge above an underground gorge, with a rope bridge leading across behind it: the guard post under a mercenary company's small castle. The rock is rough and brown, a waist-high wall with gaps for bows runs along the front, and lanterns hang along the ropes. Arrow barrels, a brazier, a warning bell and a rack of spears stand on it. The place is steady and strict.
-front: The waist-high wall with gaps for bows
-special: All five stand behind the wall.
+places: 1 84 front left; 2 14 a bit back right; 3 48 front right; 4 64 far back right; 5 32 far back left
+art: A rock ledge before an underground gorge, with a rope bridge leading away over it at the back: the guard post under a mercenary company's small castle. The rock is rough and brown, a waist-high wall with gaps for bows runs along the gorge, and lanterns hang along the ropes. Arrow barrels, a brazier, a warning bell and a rack of spears stand on the ledge. The place is steady and strict.
+special: -
 - 3 | underground | Castle Guard Post
-space: a stone guard bridge crossing a deep chasm from rock to rock
-concept: A grey stone guard bridge with battlements, crossing a deep chasm from rock to rock, a signal fire burning in its middle.
+space: a wide stone platform, a guard bridge leading away from it over a deep chasm
+concept: A wide grey stone platform with battlements at its back, a guard bridge leading away over a deep chasm, and a signal fire.
 mood: Commanding and tense.
 props: arrow racks, a row of lanterns, a big crossbow on a stand, iron helmets
-places: 1 66 a bit back left; 2 20 a bit back right; 3 88 a bit back left; 4 36 far back right; 5 78 far back left
-art: A stone guard bridge crossing a deep chasm from rock to rock: the castle guard post of a mercenary company, far under its walls. Bridge and its waist-high battlement along the front are neat grey stone, and a great signal fire burns in an iron basket in the middle. Arrow racks, a row of lanterns, a big crossbow on a stand and iron helmets are always ready. The place feels commanding and tense.
-front: The waist-high grey stone battlement
-special: All five stand behind the battlement.
+places: 1 66 a bit back left; 2 20 front right; 3 88 front left; 4 36 far back right; 5 78 far back left
+art: A wide stone platform with a guard bridge leading away from it at the back over a deep chasm: the castle guard post of a mercenary company, far under its walls. The platform, the bridge and the waist-high battlement along the chasm are neat grey stone, and a great signal fire burns in an iron basket. Arrow racks, a row of lanterns, a big crossbow on a stand and iron helmets are always ready. The place feels commanding and tense.
+special: -
 - 4 | underground | Battlements
-space: a round guard terrace inside a giant shaft, lamplit stairs winding up its rock behind
-concept: A white brick guard terrace inside a giant round shaft, with lamplit stairs winding up the rock wall behind it.
+space: a half-round guard terrace before a giant shaft, lamplit stairs winding up the rock across it
+concept: A half-round white brick guard terrace before a giant round shaft, with lamplit stairs winding up the rock on its far side.
 mood: Lofty and proud.
 props: a bronze spyglass, fine bows on red cloth, long banners, carved arrow chests
-places: 1 36 a bit back right; 2 82 far back left; 3 64 a bit back left; 4 14 a bit back right; 5 50 far back right
-art: A round guard terrace inside a giant shaft, with lamplit stairs winding up its rock behind: the battlements deep under a rich mercenary company's castle. The terrace and the waist-high battlement along its front are white brick, and a trained eagle sits on a dark hardwood perch. A bronze spyglass, fine bows on red cloth, long banners and carved arrow chests stand along it. The place is lofty and proud.
-front: The waist-high white battlement
-special: All five stand behind the battlement.
+places: 1 36 front right; 2 82 far back left; 3 64 front left; 4 14 a bit back right; 5 50 far back right
+art: A half-round guard terrace before a giant shaft, with lamplit stairs winding up the rock across it: the battlements deep under a rich mercenary company's castle. The terrace and the waist-high battlement along the shaft are white brick, and a trained eagle sits on a dark hardwood perch. A bronze spyglass, fine bows on red cloth, long banners and carved arrow chests stand along it. The place is lofty and proud.
+special: -
 = Thrall Mess | windows
 - 1 | above | Thrall Mess
 space: a bare room, one long food trough on its straw floor
@@ -2431,12 +2417,12 @@ places: 1 26 front right; 2 66 front left; 3 44 far back right; 4 82 a bit back 
 art: A bare plank balcony with a huge water butt standing at each end, open at the back past a rough log rail: the first discipline yard of a mercenary company, where thralls do hard labor. One butt is full, the other empty, and the planks between them are wet. A flax beater, a post with a rope, buckets with yokes and a pile of stones give even more work. The place is tiring and pointless.
 special: -
 - 2 | above | Strict Discipline Yard
-space: a balcony split into work pens, a mound of rocks to break in the largest
-concept: A brown stone balcony split by timber rails into work pens, with a mound of rocks to break in the largest.
+space: a balcony with a row of work pens along its back, a mound of rocks to break in the largest
+concept: A brown stone balcony with open work pens between timber rails along its back, and a mound of rocks in the largest.
 mood: Strict and sweaty.
 props: heavy hammers, ropes over a rail, scrubbing buckets, a table of needles and black ink
 places: 1 72 front right; 2 34 a bit back left; 3 14 front right; 4 54 far back left; 5 90 front left
-art: A balcony split into work pens, with a mound of rocks to break in the largest, open at the back past a low wall: the discipline yard of a mercenary company's small castle, where thralls do hard labor. The floor is rough brown stone, the rails heavy timber. Heavy hammers, ropes over a rail, scrubbing buckets and a table of needles and black ink stand in the pens. The place is strict and sweaty.
+art: A balcony with a row of work pens along its back, with a mound of rocks to break in the largest, open at the back past a low wall: the discipline yard of a mercenary company's small castle, where thralls do hard labor. The floor is rough brown stone, the rails heavy timber. Heavy hammers, ropes over a rail, scrubbing buckets and a table of needles and black ink stand in the pens. The place is strict and sweaty.
 special: -
 - 3 | above | Harsh Discipline Yard
 space: a round balcony, a huge millstone in the middle to be pushed in circles
@@ -2455,12 +2441,12 @@ places: 1 86 front left; 2 18 a bit back right; 3 62 far back left; 4 40 front r
 art: A high balcony with a giant walking wheel, twice as tall as a man, before its railing, open at the back past a polished railing: the punishment grounds of a rich mercenary company's castle, where thralls do hard labor. The floor is white brick, the wheel dark hardwood with bronze fittings. Steel cuffs on a board, a chained guard dog, stone weights and a bronze gong stand around it. The place is impressive and merciless.
 special: -
 - 1 | underground | Discipline Yard
-space: a muddy hollow in the earth, water seeping in and planks laid over it
-concept: A muddy hollow in the earth where water seeps in between the log props, with planks and buckets for bailing.
+space: a muddy hollow in the earth, water seeping in at the back and a floor of planks
+concept: A muddy hollow in the earth where water seeps in between the log props at the back, with a plank floor and buckets for bailing.
 mood: Tiring and pointless.
 props: a flax beater, a post with a rope, buckets with yokes, a pile of stones
 places: 1 60 a bit back right; 2 84 front left; 3 20 front right; 4 38 far back left; 5 74 far back right
-art: A muddy hollow in the earth with water seeping in and planks laid over it: the first discipline yard of a mercenary company, where thralls do hard labor under a log fort. Log props hold the wet walls, and the bailing never ends. A flax beater, a post with a rope, buckets with yokes and a pile of stones give even more work. The place is tiring and pointless.
+art: A muddy hollow in the earth with water seeping in at the back and a floor of planks: the first discipline yard of a mercenary company, where thralls do hard labor under a log fort. Log props hold the wet walls, and the bailing never ends. A flax beater, a post with a rope, buckets with yokes and a pile of stones give even more work. The place is tiring and pointless.
 special: -
 - 2 | underground | Strict Discipline Yard
 space: a cave with a long slope of rubble, steps worn into it by many feet
@@ -2569,12 +2555,12 @@ places: 1 80 a bit back left; 2 32 a bit back right; 3 14 front right; 4 60 far 
 art: A square room with a round stone block with steps in the middle and benches by the walls: the busy captive market in a mercenary company's small castle, where captives are sold. The walls and block are rough brown stone, the steps and benches timber. A gavel on a barrel, holding pens, bundles of rope and money boxes surround it. The place is busy and hard.
 special: -
 - 3 | above | Thriving Captive Market
-space: a half circle of stone benches, rising seat by seat before a raised block
-concept: A grey stone hall with benches rising in a half circle, and before them a raised block with an iron rail.
+space: a half circle of stone benches rising at the back, a raised block on the floor before them
+concept: A grey stone hall with benches rising in a half circle at the back, and a raised block with an iron rail before them.
 mood: Shrewd and thriving.
 props: plain wooden paddles, iron pens, a board of sketches, scales
 places: 1 44 front right; 2 74 a bit back right; 3 18 a bit back left; 4 88 front left; 5 30 far back left
-art: A half circle of stone benches rising seat by seat before a raised block: the thriving captive market of a mercenary company's castle, where captives are sold. Benches and block are neat grey stone, under tall leaded windows. Plain wooden paddles, iron pens, a board of sketches and scales are ready for the bidding. The place is shrewd and thriving.
+art: A half circle of stone benches rising seat by seat at the back, with a raised block on the floor before them: the thriving captive market of a mercenary company's castle, where captives are sold. Benches and block are neat grey stone, under tall leaded windows. Plain wooden paddles, iron pens, a board of sketches and scales are ready for the bidding. The place is shrewd and thriving.
 special: -
 - 4 | above | Auction House
 space: an auction theater, a red-carpeted stage with private boxes at both sides
@@ -2650,12 +2636,12 @@ places: 1 38 front right; 2 70 a bit back right; 3 14 far back right; 4 86 front
 art: A bright school hall with polished desks on one half and open red carpet for bowing practice on the other: the obedience school of a rich mercenary company's castle, where grown captives learn to obey. The walls are white brick with tall windows, the desks dark hardwood. A big slate board, steel cuffs, serving trays and red banners show how seriously it is taken. The place is polished and proud.
 special: -
 - 1 | underground | Obedience Classroom
-space: a dug-out classroom, rows of seats cut into the earth like stairs
-concept: A dug-out classroom with rows of seats cut into the earth like stairs, facing a plank board of chalk drawings.
+space: a dug-out classroom, rows of seats cut into its back like stairs
+concept: A dug-out classroom with rows of seats cut into the earth at the back like stairs, and at one side a plank board of chalk drawings.
 mood: Simple and firm.
 props: a hand bell, a high stool, ropes, a pointing stick
 places: 1 56 front right; 2 22 a bit back right; 3 84 a bit back left; 4 70 front left; 5 10 front right
-art: A dug-out classroom with rows of seats cut into the earth like stairs: the first obedience classroom of a mercenary company, where grown captives learn to obey. Log props hold the soil, and the chalk drawings on the plank board show how to kneel, bow and carry. A hand bell, a high stool, ropes and a pointing stick belong to the handler. The place is simple and firm.
+art: A dug-out classroom with rows of seats cut into its back like stairs: the first obedience classroom of a mercenary company, where grown captives learn to obey. Log props hold the soil, and the chalk drawings on the plank board show how to kneel, bow and carry. A hand bell, a high stool, ropes and a pointing stick belong to the handler. The place is simple and firm.
 special: -
 - 2 | underground | Strict Obedience Classroom
 space: a cave schoolroom, chalk pictures drawn straight onto its smoothest wall
@@ -2666,12 +2652,12 @@ places: 1 40 a bit back left; 2 76 front left; 3 18 far back right; 4 58 front r
 art: A cave schoolroom with chalk pictures drawn straight onto its smoothest wall: the strict obedience classroom under a mercenary company's small castle, where grown captives learn to obey. The rock is rough and brown, and the timber desks are chained to the floor. Spare shackles, chalk, a water jug and a cane lie on the teacher's desk. The place is strict and watchful.
 special: -
 - 3 | underground | Harsh Obedience Classroom
-space: a long drill hall, iron handrails in straight lines down its whole length
-concept: A long grey stone drill hall with iron handrails in straight lines down its length, and one iron-bound desk at its head.
+space: a long drill hall, iron handrails in straight lines going away toward its back
+concept: A long grey stone drill hall with iron handrails in straight lines going away toward the back, and one iron-bound desk at the end.
 mood: Harsh and cold.
 props: chains on the wall, a slate board, a stack of trays, iron cuffs
 places: 1 68 front left; 2 14 front right; 3 42 a bit back right; 4 28 far back right; 5 80 far back left
-art: A long drill hall with iron handrails in straight lines down its whole length: the harsh obedience classroom deep under a mercenary company's castle, where grown captives learn to obey. Walls and floor are neat grey stone, and an iron-bound desk stands at the head of the lines. Chains on the wall, a slate board, a stack of trays and iron cuffs make the rules clear. The place is harsh and cold.
+art: A long drill hall with iron handrails in straight lines going away toward its back: the harsh obedience classroom deep under a mercenary company's castle, where grown captives learn to obey. Walls and floor are neat grey stone, and an iron-bound desk stands at the end of the lines. Chains on the wall, a slate board, a stack of trays and iron cuffs make the rules clear. The place is harsh and cold.
 special: -
 - 4 | underground | Obedience School
 space: a school hall with a small pretend parlor at its back, for practicing how to serve
@@ -2772,12 +2758,12 @@ places: 1 32 a bit back right; 2 68 front left; 3 86 far back left; 4 14 front r
 art: A gym with a roped sparring ring and a climbing wall of pegs behind it: the soldiers' training hall in a mercenary company's small castle. The walls are rough brown stone with small windows, the climbing wall heavy timber. Timber shields, swinging dummies, leather gloves and a bench of weights stand around the ring. The place is tough and friendly.
 special: -
 - 3 | above | Masters' Training Hall
-space: a long fencing hall, a raised stone strip running from side to side
-concept: A long grey stone fencing hall with a raised strip running from side to side and tall leaded windows along its side.
+space: a long fencing hall, a raised stone strip running along the back
+concept: A long grey stone fencing hall with a raised strip running along the back and tall leaded windows along its side.
 mood: Disciplined and sharp.
 props: racks of blunt swords, manuals on a stand, fencing masks, iron targets
 places: 1 24 up at the back right; 2 76 up at the back left; 3 50 far back right; 4 90 front left; 5 10 front right
-art: A long fencing hall with a raised stone strip running from side to side: the masters' training hall in a mercenary company's castle. The hall is neat grey stone, light falls through tall leaded windows, and iron lines are set into the strip. Racks of blunt swords, manuals on a stand, fencing masks and iron targets stand along the walls. The place feels disciplined and sharp.
+art: A long fencing hall with a raised stone strip running along the back: the masters' training hall in a mercenary company's castle. The hall is neat grey stone, light falls through tall leaded windows, and iron lines are set into the strip. Racks of blunt swords, manuals on a stand, fencing masks and iron targets stand along the walls. The place feels disciplined and sharp.
 special: The two at the back stand up on the raised strip.
 - 4 | above | War Academy
 space: an academy hall, an obstacle course of beams, ropes and walls across the back
@@ -2804,12 +2790,12 @@ places: 1 88 a bit back left; 2 48 front right; 3 18 far back right; 4 66 front 
 art: A cave of big boulders with wooden holds and ladders fixed all over them: the soldiers' training hall under a mercenary company's small castle. The rock is rough and brown, and a sparring ring is roped off on the flat floor between. Timber shields, swinging dummies, leather gloves and a bench of weights stand around it. The place is tough and friendly.
 special: -
 - 3 | underground | Masters' Training Hall
-space: a fencing hall, narrow stone beams crossing a trench full of sand
-concept: A grey stone fencing hall with narrow stone beams crossing a trench of soft sand, and iron lanterns along the rock.
+space: a fencing hall, narrow stone beams crossing a trench full of sand at the back of it
+concept: A grey stone fencing hall with narrow stone beams crossing a trench of soft sand at the back, and iron lanterns along the rock.
 mood: Disciplined and sharp.
 props: racks of blunt swords, manuals on a stand, fencing masks, iron targets
 places: 1 38 far back right; 2 60 far back left; 3 84 front left; 4 20 front right; 5 52 front right
-art: A fencing hall with narrow stone beams crossing a trench full of sand: the masters' training hall deep under a mercenary company's castle. Hall and beams are neat grey stone, each beam just one foot wide, with iron lanterns above. Racks of blunt swords, manuals on a stand, fencing masks and iron targets stand along the walls. The place feels disciplined and sharp.
+art: A fencing hall with narrow stone beams crossing a trench full of sand at the back of it: the masters' training hall deep under a mercenary company's castle. Hall and beams are neat grey stone, each beam just one foot wide, with iron lanterns above. Racks of blunt swords, manuals on a stand, fencing masks and iron targets stand along the walls. The place feels disciplined and sharp.
 special: -
 - 4 | underground | War Academy
 space: a hall of training machines, wooden arms and swinging weights turning on tall posts
@@ -2824,9 +2810,9 @@ special: -
 space: a straw-covered exercise floor, a tall log frame hung with sandbags across it
 concept: A straw-covered exercise floor in a plank hall, with a tall log frame across it, hung with heavy sandbags.
 mood: Rough and plain.
-props: wooden sticks, a rope fence, a water bucket, a log to lift
+props: wooden sticks, a coil of rope, a water bucket, a log to lift
 places: 1 40 front right; 2 84 a bit back left; 3 16 a bit back right; 4 64 front left; 5 54 far back right
-art: A straw-covered exercise floor with a tall log frame hung with sandbags across it: the first exercise yard for the thralls of a mercenary company. It lies inside a plank hall with high open shutters, and the sandbags are patched all over. Wooden sticks, a rope fence, a water bucket and a log to lift are all there is to train with. The place is rough and plain.
+art: A straw-covered exercise floor with a tall log frame hung with sandbags across it: the first exercise yard for the thralls of a mercenary company. It lies inside a plank hall with high open shutters, and the sandbags are patched all over. Wooden sticks, a coil of rope, a water bucket and a log to lift are all there is to train with. The place is rough and plain.
 special: -
 - 2 | above | Walled Thrall Exercise Yard
 space: a walled indoor yard, padded poles standing in two rows like a small forest
@@ -2856,33 +2842,33 @@ special: The one at the back stands up on the pillared walk.
 space: a long earth running track, logs laid across it to jump over
 concept: A long track of stamped earth between log props, with logs laid across it to jump over and a rope to climb.
 mood: Rough and plain.
-props: wooden sticks, a rope fence, a water bucket, old sacks filled with sand
+props: wooden sticks, a coil of rope, a water bucket, old sacks filled with sand
 places: 1 76 a bit back left; 2 28 a bit back right; 3 58 front left; 4 14 far back right; 5 88 far back left
-art: A long earth running track with logs laid across it to jump over: the first exercise yard for the thralls of a mercenary company, dug out under a log fort. Log props stand along both sides, and the soil is stamped as hard as stone. Wooden sticks, a rope fence, a water bucket and old sacks filled with sand are all there is to train with. The place is rough and plain.
+art: A long earth running track with logs laid across it to jump over: the first exercise yard for the thralls of a mercenary company, dug out under a log fort. Log props stand along both sides, and the soil is stamped as hard as stone. Wooden sticks, a coil of rope, a water bucket and old sacks filled with sand are all there is to train with. The place is rough and plain.
 special: -
 - 2 | underground | Walled Thrall Exercise Yard
-space: a cave with low timber walls and trenches across its floor, to jump and crawl through
-concept: A brown rock cave with low timber walls, trenches and crawling holes across its floor, and lanterns on the rock.
+space: a cave, low timber walls and trenches across the back of it to jump and crawl through
+concept: A brown rock cave with low timber walls, trenches and crawling holes across the back, and lanterns on the rock.
 mood: Strict and tiring.
 props: rope leashes on hooks, logs to lift, an hourglass, wooden clubs
 places: 1 14 front right; 2 84 a bit back left; 3 44 a bit back left; 4 28 far back right; 5 68 far back left
-art: A cave with low timber walls and trenches across its floor, to jump and crawl through: the yard where thralls train under a mercenary company's small castle. The rock is rough and brown, and padded poles stand between the walls. Rope leashes on hooks, logs to lift, an hourglass and wooden clubs lie ready. The place is strict and tiring.
+art: A cave with low timber walls and trenches across the back of it, to jump and crawl through: the yard where thralls train under a mercenary company's small castle. The rock is rough and brown, and padded poles stand between the walls. Rope leashes on hooks, logs to lift, an hourglass and wooden clubs lie ready. The place is strict and tiring.
 special: -
 - 3 | underground | Harsh Thrall Exercise Yard
-space: one huge iron cage in a rock hall, a fighting floor inside it
-concept: One huge iron cage in a grey rock hall, with a fighting floor of raked sand inside and gates at both ends.
+space: one huge iron cage in a rock hall, open on our side, a fighting floor inside it
+concept: One huge iron cage in a grey rock hall, open on our side, with a floor of raked sand and gates at both ends.
 mood: Harsh and dangerous.
 props: chained practice weapons, iron collars on a rack, a spiked barrier, buckets of sand
 places: 1 60 front right; 2 92 front left; 3 36 a bit back left; 4 18 front right; 5 74 far back left
-art: The inside of one huge iron cage in a rock hall, a fighting floor laid inside it: the harsh yard where thralls train deep under a mercenary company's castle. The bars stand far apart along the back, neat grey stone edges the sand, and lanterns hang outside. Chained practice weapons, iron collars on a rack, a spiked barrier and buckets of sand stand ready. The place is harsh and dangerous.
+art: One huge iron cage in a rock hall, open on our side, with a fighting floor inside it: the harsh yard where thralls train deep under a mercenary company's castle. The bars stand far apart along the back, neat grey stone edges the sand, and lanterns hang outside. Chained practice weapons, iron collars on a rack, a spiked barrier and buckets of sand stand ready. The place is harsh and dangerous.
 special: -
 - 4 | underground | Training Pit
-space: a deep fighting pit, tall smooth walls curving round it with little gates at the bottom
-concept: A deep pit with tall smooth walls of white brick, little hardwood gates at the bottom and red banners hanging down.
+space: a half-round fighting floor, tall smooth walls curving behind it with little gates at the bottom
+concept: A half-round floor of sand under tall smooth walls of white brick, with little hardwood gates and red banners hanging down.
 mood: Demanding and proud.
 props: racks of fine weapons, red banners, a trainer's chair, bronze shields
 places: 1 88 a bit back left; 2 14 a bit back right; 3 72 front right; 4 46 front left; 5 30 far back right
-art: A deep fighting pit with tall smooth walls curving round it and little gates at the bottom: the training pit deep under a rich mercenary company's castle, where thralls learn to fight. The walls are white brick, the gates dark carved hardwood, the floor clean raked sand. Racks of fine weapons, red banners, a trainer's chair and bronze shields stand along the curve. The place is demanding and proud.
+art: A half-round fighting floor with tall smooth walls curving behind it and little gates at the bottom: the training pit deep under a rich mercenary company's castle, where thralls learn to fight. The walls are white brick, the gates dark carved hardwood, the floor clean raked sand. Racks of fine weapons, red banners, a trainer's chair and bronze shields stand along the curve. The place is demanding and proud.
 special: -
 = Market | windows | Farther back, behind all five, shoppers look at the stalls, half their size: men and women in their thirties and older, broad and slim.
 - 1 | above | Market
@@ -2934,20 +2920,20 @@ places: 1 28 front right; 2 56 a bit back left; 3 84 far back left; 4 72 front l
 art: A cave market around an old well, its stalls leaning on the rock in a ring: the busy market under a mercenary company's small castle. The rock is rough and brown, and striped awnings and lanterns hang over the timber stalls. Rugs, spice sacks, clay pots and strings of peppers spill out toward the well. The place is busy and colorful.
 special: -
 - 3 | underground | Merchants' Market
-space: a market bridge deep in the rock, little shops side by side along it
-concept: A wide grey stone bridge deep in the rock, with little shops side by side along it, each with an iron picture sign.
+space: a market square deep in the rock, a bridge with little shops on it leading away at the back
+concept: A grey stone square deep in the rock, with a bridge of little shops leading away at the back, each with a picture sign.
 mood: Prosperous and honest.
 props: a coin changer's desk, big public scales, bolts of cloth, hanging hams
 places: 1 16 a bit back right; 2 80 front left; 3 62 a bit back left; 4 40 far back right; 5 88 far back left
-art: A market bridge deep in the rock with little shops side by side along it: the merchants' market far under a mercenary company's castle. Bridge and shops are neat grey stone, the counters oak, and iron signs show a boot, a fish, a loaf. A coin changer's desk, big public scales, bolts of cloth and hanging hams bring the buyers in. The place is prosperous and honest.
+art: A market square deep in the rock, with a bridge with little shops on it leading away at the back: the merchants' market far under a mercenary company's castle. Square, bridge and shops are neat grey stone, the counters oak, and iron signs show a boot, a fish, a loaf. A coin changer's desk, big public scales, bolts of cloth and hanging hams bring the buyers in. The place is prosperous and honest.
 special: -
 - 4 | underground | Bazaar
-space: a floating bazaar, little shop boats tied along an underground canal
-concept: A floating bazaar on an underground canal, with little hardwood shop boats tied along a red-carpeted quay of white brick.
+space: a quay deep in the rock, little shop boats tied along the canal behind it
+concept: A red-carpeted quay of white brick, with little hardwood shop boats tied along an underground canal behind it.
 mood: Exotic and glamorous.
 props: bronze lamps, tea chests, perfume bottles, caged songbirds
 places: 1 38 front right; 2 20 a bit back left; 3 70 a bit back right; 4 54 front left; 5 86 front left
-art: A floating bazaar with little shop boats tied along an underground canal: the bazaar deep under a rich mercenary company's castle. The quay is white brick under a red carpet, the boats dark carved hardwood, piled with silk, glass and tea. Bronze lamps, tea chests, perfume bottles and caged songbirds come from far away. The place is exotic and glamorous.
+art: A quay deep in the rock with little shop boats tied along the canal behind it: the bazaar deep under a rich mercenary company's castle. The quay is white brick under a red carpet, the boats dark carved hardwood, piled with silk, glass and tea. Bronze lamps, tea chests, perfume bottles and caged songbirds come from far away. The place is exotic and glamorous.
 special: -
 = Contracts Office | windows
 - 1 | above | Contracts Office
@@ -2959,12 +2945,12 @@ places: 1 28 front right; 2 74 a bit back left; 3 88 front left; 4 14 far back r
 art: A small front room, its back wall covered in nailed-up papers around a little window: the first contracts office of a mercenary company, where clients bring their orders. The walls are logs, and one plank desk and a waiting bench are the only furniture. Ink pots, quills, a coin box and rolled maps lie on the desk. The place is plain and hopeful.
 special: -
 - 2 | above | Busy Contracts Office
-space: a room cut in two by a long counter, shelves of letters stacked behind it
-concept: A brown stone room split by a long timber counter with three serving windows, and shelves of letters stacked behind it.
+space: a room with a long counter near its back wall, shelves of letters stacked behind it
+concept: A brown stone room with a long timber counter near the back wall, three serving windows in it, and shelves of letters stacked behind it.
 mood: Brisk and friendly.
 props: two notice boards, parcels tied with string, a hand bell, sealed letters
 places: 1 64 front right; 2 36 front left; 3 18 front right; 4 90 front left; 5 78 a bit back left
-art: A room cut in two by a long counter with shelves of letters stacked behind it: the busy contracts office of a mercenary company's small castle, where clients bring their orders. The walls are rough brown stone, the counter stout timber with three serving hatches. Two notice boards, parcels tied with string, a hand bell and sealed letters keep it moving. The place is brisk and friendly.
+art: A room with a long counter near its back wall and shelves of letters stacked behind it: the busy contracts office of a mercenary company's small castle, where clients bring their orders. The walls are rough brown stone, the counter stout timber with three serving hatches. Two notice boards, parcels tied with string, a hand bell and sealed letters keep it moving. The place is brisk and friendly.
 special: All five are on this side of the counter.
 - 3 | above | Well-Run Contracts Office
 space: a room like a small courtroom, a clerk's tall desk raised on a platform
@@ -3064,12 +3050,12 @@ places: 1 54 a bit back right; 2 12 a bit back right; 3 78 front left; 4 36 fron
 art: A storage cave with wooden platforms wedged into the rock at different heights: the sturdy warehouse under a mercenary company's small castle. The rock is rough and brown, ladders join the loaded platforms, and a rope hoist hangs before them. Rows of bins, cloth bales, casks and a workbench with clamps each have their place. The place is solid and orderly.
 special: -
 - 3 | underground | Guarded Warehouse
-space: a store of iron cages, one kind of goods locked up in each
+space: a store with iron cages at its back and sides, one kind of goods locked up in each
 concept: A grey stone hall of big iron storage cages, one kind of goods locked up in each, with a walkway between.
 mood: Safe and serious.
 props: a row of keys, a guard's table, sealed barrels, chains
 places: 1 26 a bit back left; 2 48 a bit back right; 3 72 a bit back left; 4 90 front left; 5 14 front right
-art: A store of iron cages with one kind of goods locked up in each: the guarded warehouse deep under a mercenary company's castle. The floor and walls are neat grey stone, and lanterns hang on the cages of silver, wine, furs and salt. A row of keys, a guard's table, sealed barrels and chains show that nothing leaves unseen. The place is safe and serious.
+art: A store with iron cages at its back and sides, one kind of goods locked up in each: the guarded warehouse deep under a mercenary company's castle. The floor and walls are neat grey stone, and lanterns hang on the cages of silver, wine, furs and salt. A row of keys, a guard's table, sealed barrels and chains show that nothing leaves unseen. The place is safe and serious.
 special: -
 - 4 | underground | Treasury
 space: a treasure chamber, one great heap of coins against its curved back wall
@@ -3162,12 +3148,12 @@ places: 1 16 front right; 2 82 a bit back left; 3 48 far back left; 4 64 front r
 art: A supply room with big open baskets and barrels of gear in rows across its floor: the well-stocked supply room of a mercenary company's small castle, where squads pack for a quest. The walls are rough brown stone with small windows, the barrels stout timber, and people walk between them and pick. Healing draughts, bedrolls, smelling salts and leather satchels fill them to the top. The place is prepared and practical.
 special: -
 - 3 | above | Adventurers' Supply Room
-space: a supply room of stone counters, a grid of deep square holes for gear behind them
+space: a supply room, a grid of deep square holes for gear at its back and a stone counter at each side
 concept: A grey stone supply room with counters at both sides, and a grid of deep square holes full of adventuring gear.
 mood: Exciting and exact.
 props: bombs in stone bins, scroll racks, weapon coatings, grappling hooks
 places: 1 44 front right; 2 18 a bit back right; 3 90 a bit back left; 4 74 front left; 5 58 far back left
-art: A supply room of stone counters with a grid of deep square holes for gear behind them: the adventurers' supply room in a mercenary company's castle, where squads pack for a quest. It is all neat grey stone, with a narrow leaded window at each end. Bombs in stone bins, scroll racks, weapon coatings and grappling hooks are ready to be picked. The place is exciting and exact.
+art: A supply room with a grid of deep square holes for gear at its back and a stone counter at each side: the adventurers' supply room in a mercenary company's castle, where squads pack for a quest. It is all neat grey stone, with a narrow leaded window at each end. Bombs in stone bins, scroll racks, weapon coatings and grappling hooks are ready to be picked. The place is exciting and exact.
 special: -
 - 4 | above | Arsenal
 space: an outfitters' room, tall drawer cabinets with a rolling ladder and an open travel trunk
@@ -3194,12 +3180,12 @@ places: 1 38 a bit back right; 2 60 a bit back left; 3 86 front left; 4 20 far b
 art: A round cave store with spiral shelves winding up around it: the well-stocked supply room under a mercenary company's small castle, where squads pack for a quest. The rock is rough and brown, the shelves stout timber, and a packing table stands below them. Healing draughts, bedrolls, smelling salts and leather satchels lie sorted in heaps. The place is prepared and practical.
 special: -
 - 3 | underground | Adventurers' Supply Room
-space: a powder store, three small chambers with thick blast walls between them
-concept: A grey stone powder store with three small chambers, thick blast walls between them, and bombs, scrolls and flasks kept apart.
+space: a powder store, three small chambers along its back with thick blast walls between them
+concept: A grey stone powder store with three small chambers along the back, thick blast walls between them, and bombs, scrolls and flasks kept apart.
 mood: Exciting and exact.
 props: bombs in stone bins, scroll racks, weapon coatings, grappling hooks
 places: 1 24 front right; 2 50 a bit back left; 3 76 a bit back right; 4 10 a bit back right; 5 64 front left
-art: A powder store with three small chambers and thick blast walls between them: the adventurers' supply room deep under a mercenary company's castle, where squads pack for a quest. The walls are neat grey stone, and bombs, scrolls and flasks each have a chamber of their own. Bombs in stone bins, scroll racks, weapon coatings and grappling hooks are ready to be picked. The place is exciting and exact.
+art: A powder store with three small chambers along its back and thick blast walls between them: the adventurers' supply room deep under a mercenary company's castle, where squads pack for a quest. The walls are neat grey stone, and bombs, scrolls and flasks each have a chamber of their own. Bombs in stone bins, scroll racks, weapon coatings and grappling hooks are ready to be picked. The place is exciting and exact.
 special: -
 - 4 | underground | Arsenal
 space: a hall of glass-fronted cabinets, an ice-blue cold room glowing at its end
@@ -3308,28 +3294,28 @@ places: 1 62 a bit back right; 2 38 a bit back left; 3 88 front left; 4 22 far b
 art: A treasure chapel with relics under glass on pillars along a red carpet: the reliquary of a rich mercenary company's castle. The walls are white brick with tall narrow windows, the pillars dark carved hardwood, each with its own small lamp. Old masks, a red-draped plinth, silver censers and a jeweled reliquary box are the greatest pieces. The place is sacred and magnificent.
 special: -
 - 1 | underground | Relic Room
-space: a hole deep in the earth, an old chest still half buried in it
-concept: A hole deep in the earth with log props around it, and an old iron-bound chest still half buried in the middle.
+space: a small room dug deep in the earth, an old chest still half buried in its floor
+concept: A small room dug deep in the earth, with log props around the walls and an old iron-bound chest still half buried in the middle.
 mood: Hushed and nervous.
 props: three heavy locks, a thick candle, a warning sign with a skull, a ring of salt
 places: 1 72 a bit back right; 2 30 far back right; 3 86 front left; 4 14 a bit back right; 5 56 far back left
-art: A hole deep in the earth with an old chest still half buried in it: the first relic room of a mercenary company, right where the chest was found under their fort. Log props stand in a circle, and nobody dares to dig it out. Three heavy locks, a thick candle, a warning sign with a skull and a ring of salt keep it quiet. The place is hushed and nervous.
+art: A small room dug deep in the earth with an old chest still half buried in its floor: the first relic room of a mercenary company, right where the chest was found under their fort. Log props hold up the walls, and nobody dares to dig it out. Three heavy locks, a thick candle, a warning sign with a skull and a ring of salt keep it quiet. The place is hushed and nervous.
 special: -
 - 2 | underground | Sealed Relic Room
-space: a cave sealed off with ropes, small boxes on a natural stone altar behind them
-concept: A brown rock cave crossed by charm-hung ropes, with wax-sealed boxes on a natural stone altar and timber posts around it.
+space: a cave, small boxes on a natural stone altar at its back, sealed off with ropes
+concept: A brown rock cave with wax-sealed boxes on a natural stone altar at the back, sealed off with charm-hung ropes.
 mood: Secretive and holy.
 props: ropes with paper charms, wax candles, a brass key, incense sticks
 places: 1 26 front right; 2 78 far back left; 3 50 a bit back left; 4 66 front right; 5 10 far back right
-art: A cave sealed off with ropes, with small boxes on a natural stone altar behind them: the sealed relic room under a mercenary company's small castle. The rock is rough and brown, timber posts carry the ropes, and red wax runs down every box. Ropes with paper charms, wax candles, a brass key and incense sticks hold the boxes asleep. The place is secretive and holy.
+art: A cave with small boxes on a natural stone altar at its back, sealed off with ropes: the sealed relic room under a mercenary company's small castle. The rock is rough and brown, timber posts carry the ropes, and red wax runs down every box. Ropes with paper charms, wax candles, a brass key and incense sticks hold the boxes asleep. The place is secretive and holy.
 special: -
 - 3 | underground | Guarded Relic Room
-space: a round rock chamber, a casket held by four great chains over a dark hole
-concept: A rock chamber with grey stone paving, and a carved casket held between the walls by four great chains over a dark hole.
+space: a round rock chamber, a casket held by four great chains over a small dark hole in its floor
+concept: A rock chamber with grey stone paving, and a carved casket held between the walls by four great chains over a small dark hole.
 mood: Powerful and forbidden.
 props: relics on stands, hanging chains, silver bells, a rune-carved staff
 places: 1 16 front right; 2 84 a bit back left; 3 38 far back right; 4 58 front left; 5 70 far back left
-art: A round rock chamber with a casket held by four great chains over a dark hole: the guarded relic room deep under a mercenary company's castle. The chains are fixed to the walls, neat grey stone paves the edge, and glowing runes run around it. Relics on stands, hanging chains, silver bells and a rune-carved staff stand well back. The place feels powerful and forbidden.
+art: A round rock chamber with a casket held by four great chains over a small dark hole in its floor: the guarded relic room deep under a mercenary company's castle. The chains are fixed to the walls, neat grey stone paves the wide floor, and glowing runes run around the hole. Relics on stands, hanging chains, silver bells and a rune-carved staff stand well back. The place feels powerful and forbidden.
 special: -
 - 4 | underground | Reliquary
 space: a hidden hall, two rows of stone dragons each holding a relic in its claws

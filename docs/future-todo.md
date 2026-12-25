@@ -1092,7 +1092,7 @@ The designer (2026-12-25), verbatim: "v6 needs to add the ability to undo a purc
 - **What can be undone:** anything bought that holds Prestige, such as a building's toggles. An undone toggle can no longer be used.
 - **What cannot:** a tier increase and a goods unlock.
 - **Where it stands in v5:** nothing can be undone. v5 had a Disable switch, removed on 2026-12-09 ("Remove Disable", point 1291) with the dimming of upgrades; the Morale and Terror penalty for a Prestige shortfall stays. Only production buildings hold Prestige (point 1635). design/prestige.md "Spending and shortfall".
-- *Claude's reading, to confirm:* undoing gives the Prestige it held back at once, which is the point of it (a way out of a shortfall).
+- **Undoing gives the Prestige back.** The designer (2026-12-25), verbatim: "yes undoing gives the prestige back. its a way to prevent death spiral". So it must stay possible during a shortfall.
 - **To ask the designer when it is built:** whether the gold and goods come back (today's rule: never, D-0307); whether buying it again costs the full price; whether Job slots count (they hold Prestige too, and workers may stand in them); what happens to a toggle that is switched on when it is undone.
 
 ## FT-131 — v6: build the paper screens: Who stays, the relic page, the quest's unit list, the goods list, the end of the week, the small Prestige step, Morale and Terror

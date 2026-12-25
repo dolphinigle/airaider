@@ -3,6 +3,7 @@ import html as X, json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); ST = json.load(open(H + '/../../v5/src/unitart/illustration-style.json'))
 DE = ('front', 'a bit back', 'far back', 'up at the back')
 MAG = 'flat, even magenta, #FF00FF'; TALL = 'The floor runs level to the bottom edge; the walls run up out of the top edge.'
+ENTER = 'runs level to the bottom edge and is clear there: people walk in from the front'   # the corridor passes every room (pts 2294, 2563); the Prison's bars have their door
 BACK = {'windows': f'Wherever the outdoors would show through a window or an opening, paint {MAG}, instead. {TALL}',
  'railing': f'The sky and all the land beyond the balcony are gone: {MAG}, fills their whole place. The floor runs level to the bottom edge.',
  'land': f'The sky and the far land beyond its own field are gone: {MAG}, fills their whole place. The field itself stays. The ground runs level to the bottom edge.',
@@ -36,8 +37,9 @@ def check(R):
     N, bad = names(), []
     for r in R:
         w = f"{r['name']} ({r['v']})"
-        if ('front' in r) != (r['b'] in FRONT): bad.append(f'{w}: front piece')
         low = r['art'].lower(); P = places(r)
+        if r['b'] != 'Bathhouse' and ('front' in r) != (r['b'] in FRONT): bad.append(f'{w}: front piece')   # a bath has one only where it stands free
+        if r['b'] != 'Prison' and (m := re.findall(r'(?:along|across|at) (?:the|its) (?:very )?front|trench\w* across its floor|straight across it|cut in two|all (?:the way )?round it|\b(?:sunken|deep pit|round pit)\b', low+' '+r['space'].lower())): bad.append(f'{w}: people walk in from the corridor in front, but {m}')
         if N[r['b']][r['tier']-1] != r['name']: bad.append(f'{w}: name')
         if not 10 <= len(r['concept'].split()) <= 26: bad.append(f"{w}: concept {len(r['concept'].split())} words")
         if not 45 <= len(r['art'].split()) <= 95: bad.append(f"{w}: art {len(r['art'].split())} words")
@@ -54,7 +56,6 @@ def check(R):
         if m := re.findall(r"\b(clocks?|playing cards|portraits?|mirrors?|dress forms?|curtains?|ceiling|vault(?:ed)?|domed?|upstairs|second storey|balustrade above|gold|gilded|marble floor|emerald|mithril)\b", al): bad.append(f'{w}: not allowed: {m}')
         if not up and r['back'] != 'sea' and (m := re.findall(r'\b(windows?|daylight|sunlight|skylight|sky|field|meadow)\b', al)): bad.append(f'{w}: underground, but {m}')
         if any(p[0] < q[0] and p[2] != q[2] and abs(p[1]-q[1]) < 8 and abs(DE.index(p[2])-DE.index(q[2])) == 1 for p in P for q in P): bad.append(f'{w}: two people on one spot')
-        if r['b'] == 'Watchtower' and any(p[2] == 'front' for p in P): bad.append(f'{w}: somebody stands in front of the battlement')
         if up and r['back'] not in ('land', 'road') and (m := re.findall(r'\b(lawn|pond|hill|meadow|cave|dug|earth floor|packed earth|tower top|roof garden|cellar|rock walls?)\b', al)): bad.append(f'{w}: above the ground, but {m}')
         if r['back'] == 'railing' and not re.search(r'\b(open|balcony|platform)\b', low): bad.append(f'{w}: an open yard that does not say so')
         if 'front' in r and r['b'] != 'Prison' and r['special'] == '-': bad.append(f'{w}: who stands behind the front piece?')
@@ -68,11 +69,11 @@ def check(R):
     return bad
 def prompt(r):   # (whose words, text)
     n = {4: 'four', 5: 'five'}[len(places(r))]
-    return [('fixed', 'Scenery for a medieval fantasy game seen from the side, 3072 × 2048 pixels (3:2)' + ('.' if r['back'] == 'land' or r['b'] in ('Prison', 'Watchtower') else '; the place is open towards us, as if its front wall were taken away.')),
+    return [('fixed', 'Scenery for a medieval fantasy game seen from the side, 3072 × 2048 pixels (3:2)' + ('.' if r['back'] == 'land' or r['b'] == 'Prison' else '; the place is open towards us, as if its front wall were taken away.')),
       ('ai', r['art'] + ('\n\n' + BARS.format(r['front'][0].lower() + r['front'][1:]) if r['b'] == 'Prison' else '')), ('fixed', 'Make it richly detailed and full of things that belong there; the things named are only a few of them.'),
       ('fixed', f'The attached picture only shows how big our people are, and roughly where {n} of them will stand later. '), ('ai', '' if r['special'] == '-' else r['special'] + (f" {r['front']} belongs to the room: paint it, between us and them." if 'front' in r else '') + ' '),
       ('fixed', f'Build the place to their size; furniture and things may stand right behind and beside them. Leave the {n} out, with everything they hold or work at. ' + (r['guests'] or 'Nobody is in the picture.')),
-      ('fixed', '\n'.join(ST[k] for k in ('rendering', 'setting', 'lighting', 'constraints'))), ('fixed', 'Bright, vibrant and clearly lit. ' + BACK[r['back']].replace('place. The field', 'place, behind the glass too. The field' if 'glass' in r['art'] else 'place. The field'))]
+      ('fixed', '\n'.join(ST[k] for k in ('rendering', 'setting', 'lighting', 'constraints'))), ('fixed', 'Bright, vibrant and clearly lit. ' + (BACK[r['back']] if r['b'] == 'Prison' else BACK[r['back']].replace('runs level to the bottom edge', ENTER)).replace('place. The field', 'place, behind the glass too. The field' if 'glass' in r['art'] else 'place. The field'))]
 def text(r): p = prompt(r); return '\n\n'.join([p[0][1], p[1][1], p[2][1], p[3][1] + p[4][1] + p[5][1], p[6][1], p[7][1]]) + '\n'
 def page():   # the Rooms tab: every building, one shown at a time; the shared lines are kept once
     R = load(); info, kind, order = {}, None, []

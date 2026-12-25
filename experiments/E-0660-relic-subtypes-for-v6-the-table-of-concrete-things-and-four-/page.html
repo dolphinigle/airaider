@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Relic subtypes</title>
-<meta name="claude:search" content="A list of 300 relic subtypes for a fantasy game in six tabs: furniture, clothing, metalwork, baubles, literature and artwork. Some have a painted picture. The first tab shows eight test pictures at full size.">
+<meta name="claude:search" content="Relics of a fantasy game. The first tab holds ideas for new relic effects, the second every effect a relic has today, with sizes, chances and the buildings behind each skill. The other tabs are a draft of 300 relic subtypes: furniture, clothing, metalwork, baubles, literature and artwork, some with a painted picture.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@400;600&family=Spectral+SC:wght@700&display=swap">
 <style>
@@ -18,23 +18,74 @@ h2{font:700 24px/1.1 "Spectral SC",Georgia,serif;margin:26px 0 10px}
 .c{background:var(--card);border-radius:12px;padding:10px 12px 12px}
 .c img{display:block;width:100%;aspect-ratio:1;object-fit:contain;margin-bottom:6px}
 .c b{display:block;font-size:18px;line-height:1.15}.c p{margin:4px 0 0;font-size:14.5px;color:var(--sub)}
+h1{font:700 34px/1.05 "Spectral SC",Georgia,serif;margin:18px 0 6px}
+.t{max-width:70ch;margin:0 0 12px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:12px;font-variant-numeric:tabular-nums}
+th,td{text-align:start;vertical-align:top;padding:9px 12px}th{font-weight:600;color:var(--sub)}tbody tr{border-top:1px solid color-mix(in srgb,var(--sub) 30%,transparent)}
+td small{display:block;font-size:14px;color:var(--sub)}
+@media(max-width:700px){.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flow-root;padding:3px 12px 3px 9.5em}.stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.7em;color:var(--sub)}.stack td:empty{display:none}}
 </style></head>
 <body><nav id="n"></nav><main id="m"></main>
 <script>{
 const TYPES=['Furniture','Clothing','Metalwork','Baubles','Literature','Artwork'];
 const TEST=['katana','grandfather-clock','harp','pearl-necklace','hourglass','tricorn-hat','music-box','orc-war-mask'];
-let data=[],pics={};
+let data=[],pics={},fx,idea;
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
 const m=document.getElementById('m'),n=document.getElementById('n');
 // a row: [type, kind, name, look, picture or '']
 const card=r=>{const c=el('div','c');if(r[4]){const i=el('img');i.src=pics[r[4]];i.alt=r[2];i.loading='lazy';c.append(i)}c.append(el('b','',r[2]),el('p','',r[3]));return c};
+// every effect a relic can have, from effects.json (effects.mts reads it from the game)
+const table=(head,rows)=>{const t=el('table','stack'),h=el('tr'),b=el('tbody'),th=el('thead');for(const x of head)h.append(el('th','',x));th.append(h);
+  for(const r of rows){const tr=el('tr');r.forEach((x,i)=>{const [a,s]=[].concat(x),c=el('td','',a);c.dataset.l=head[i];if(s)c.append(el('small','',s));tr.append(c)});b.append(tr)}t.append(th,b);return t};
+const effects=()=>{
+  const z=fx.size,c=fx.counts,n1=x=>String(Math.round(x*10)/10),at=(f,min=1)=>[1,3,5].map(s=>s<min?'none':f(s)),pc=x=>s=>'+'+Math.round(s*x*100)+'%',lv=x=>s=>'+'+n1(s*x/10);
+  const star=k=>fx.gate[k]+'★';
+  m.append(el('h1','',`All ${fx.total} relic effects`),el('p','t','Everything a relic can do in the game today. A relic holds one to three of these, never the same one twice.'));
+  m.append(table(['Effect','How many','At 1★','At 3★','At 5★','Needs Value','Helps'],[
+    ['Skill',String(c.skill),...at(s=>lv(z.skillTenths)(s)+' level'),star('skill'),['Anyone with the skill','At work, in fights and in skill checks']],
+    ['Building',String(c.building),...at(pc(z.building)),star('building'),['Whoever works in that building','Only their own work there']],
+    ['Attribute',String(c.attr),...at(s=>lv(z.attrTenths)(s)+' point'),star('attr'),['Anyone','A point is about 5% on every skill that uses it']],
+    ['Morale',String(c.morale),...at(s=>'+'+n1(s*z.morale)),star('morale'),['Anyone','On a thrall it is Terror, about the same size']],
+    ['Thrifty',String(c.thrifty),...at(s=>'−'+Math.round(s*z.thrifty*100)+'%'),star('thrifty'),['Anyone','Uses up fewer goods for the same Morale or Terror']],
+    ['Damage',String(c.damage),...at(pc(z.damage),fx.minStar.damage),star('damage'),'Mercs only'],
+    ['HP',String(c.hp),...at(pc(z.hp),fx.minStar.hp),star('hp'),'Mercs only']]));
+  m.append(el('p','t','The Reliquary makes all of these 10% stronger for each tier above the first. A bonus that does not suit the person holding the relic does nothing.'));
+  m.append(el('h2','','How often each one comes up'),el('p','t','Each bonus on a 3★ relic, by the relic’s Value. Value is how much loot the relic took up when it dropped, so it grows with quest level and difficulty. It decides which kinds of bonus are possible. Stars decide how strong they are.'));
+  const name={skill:'Skill',building:'Building',attr:'Attribute',morale:'Morale',thrifty:'Thrifty',damage:'Damage',hp:'HP'};
+  m.append(table(['Effect','Value 1★','Value 2★','Value 3★','Value 4★ and 5★'],fx.kinds.map((k,i)=>[name[k],...[1,2,3,4].map(v=>fx.share[v][i]?fx.share[v][i]+'%':'never')])));
+  m.append(el('h2','','The building effects, beside the skill each building uses'),el('p','t',`All ${c.building} buildings where somebody works. Every one of them uses one of the ${c.skill} skills, and every skill has at least one building. Names are v6’s: tiers 1 to 3, then tiers 4 to 6.`));
+  m.append(table(['Skill','Building effects'],fx.skills.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(s=>{const x=[s.name];x.push('');return x})));
+  const rows=m.lastChild.tBodies[0].rows;
+  fx.skills.slice().sort((a,b)=>a.name.localeCompare(b.name)).forEach((s,i)=>{const td=rows[i].cells[1];for(const b of s.buildings){const d=el('div','',b.name.join(' / '));const only=b.who==='merc'?', mercs only':b.who==='thrall'?', thralls only':'';d.append(el('small','',b.job+only+(b.was==="Broker's Hall"?' (Broker’s Hall in v5)':'')));td.append(d)}});
+  m.append(el('h2','','The attribute effects'),table(['Attribute','Skills it raises'],fx.attrs.map(a=>[a.name,[a.skills.join(', '),a.name==='Constitution'?'Also 1% HP a point':a.name==='Intelligence'?'Also 1% a point on every skill but the four combat ones':'']])));
+  const s=fx.slots;
+  m.append(el('h2','','How many bonuses a relic starts with'),table(['Relic','One','Two','Three'],[1,2,3,4,5].map(k=>[k+'★',...s[k].map(x=>x?x+'%':'never')])));
+  m.append(el('p','t','A reroll orb replaces every bonus on a relic. An exalt orb adds one to an empty place, up to three.'));
+};
+// the ideas for v6, from ideas.json
+const ideas=()=>{
+  const all=fx.skills.flatMap(s=>s.buildings.map(b=>({...b,skill:s.name}))),on=all.filter(b=>b.toggles),off=all.filter(b=>!b.toggles),w=idea.weights,h=x=>m.append(el('h2','',x)),p=x=>m.append(el('p','t',x)),tag=t=>t==='now'?'In the game now':t==='new'?'New':'Moved from Value 4★';
+  m.append(el('h1','','Relic effects for v6: ideas'));p('Nothing here is final. New sizes are first guesses.');
+  m.append(table(['Opens at','Effects','How many','Chance of each bonus'],[['Value 1★','Skills',String(w[0]),idea.share[0]+'%'],['Value 2★','Buildings with toggles',[String(on.length),'42 today'],idea.share[1]+'%'],['Value 3★','Attributes, whole kinds of building, Damage, HP',[String(w[2]),'5 today'],idea.share[2]+'%'],['Value 4★','Special ones',[String(w[3]),'4 today'],idea.share[3]+'%']]));
+  p(`The chances are for a relic of Value 4★ or more. Every Value 3★ and 4★ effect is equally likely, about ${idea.each}% each.`);
+  h(`Value 2★: the ${on.length} buildings with toggles`);p('+6% a star on the holder’s own work there, as now.');
+  const kinds=[['Prestige','Prestige'],['Gatherers','Gatherers'],['Workshops','Workshops'],['Captives','Captives'],['Quest and other','Others']];
+  m.append(table(['Kind','How many','Buildings'],kinds.map(([k,x])=>{const l=on.filter(b=>b.kind===k);return [x,String(l.length),l.map(b=>b.name.join(' / ')).join(', ')]})));
+  p(`The ${off.length} that lose it, having no toggles: ${off.map(b=>b.name.join(' / ')).join(', ')}.`);
+  const T=(k)=>m.append(table(['Effect','Per star','At 5★','Who it helps',''],idea[k].map(r=>[r[0],r[1],r[2],r[3],tag(r[4])])));
+  h(`Value 3★: ${w[2]} effects`);T('three');
+  h(`Value 4★: ${w[3]} effects`);T('four');
+  h('Left out, because you turned them down before');p('Faster XP, faster healing, lighter injuries, better loot, better at every quest check, friendships, extra fight abilities, and Prestige from relics.');
+};
 const show=k=>{
   for(const b of n.children)b.setAttribute('aria-pressed',b.dataset.k===k);
   m.replaceChildren();scrollTo(0,0);
+  if(k==='ideas')return ideas();
+  if(k==='fx')return effects();
   if(k==='test'){const g=el('div','g big');for(const p of TEST){const r=data.find(r=>r[4]==='pics/'+p+'.webp');if(r)g.append(card(r))}m.append(g);return}
   let g,last;
   for(const r of data.filter(r=>r[0]===k)){if(r[1]!==last){last=r[1];m.append(el('h2','',last));g=el('div','g');m.append(g)}g.append(card(r))}
 };
-for(const [k,x] of [['test','Test pictures'],...TYPES.map(t=>[t,t])]){const b=el('button','',x);b.dataset.k=k;b.onclick=()=>show(k);n.append(b)}
-Promise.all(['subtypes.json','pics.json'].map(f=>fetch(f).then(r=>r.json()))).then(([d,p])=>{data=d;pics=p;show('test')}).catch(()=>m.append(el('p','','The list did not load. Reload the page.')));
+for(const [k,x] of [['ideas','Ideas for v6'],['fx','Effects today'],['test','Test pictures'],...TYPES.map(t=>[t,t])]){const b=el('button','',x);b.dataset.k=k;b.onclick=()=>show(k);n.append(b)}
+Promise.all(['subtypes.json','pics.json','effects.json','ideas.json'].map(f=>fetch(f).then(r=>r.json()))).then(([d,p,e,i])=>{data=d;pics=p;fx=e;idea=i;show('ideas')}).catch(()=>m.append(el('p','','The list did not load. Reload the page.')));
 }</script></body></html>
