@@ -130,6 +130,10 @@ Castle Cookhouse and Dormitory T1 (above), Stone Guard Post T2 (above, its battl
 - **A solid front piece lifts in one more call:** the room attached, everything but the battlement magenta (`<id>-front`). It came back in its exact place (scale 1.00, shift 0,1), so `demo.py front()` takes only its shape and the room's own pixels. Good for the counter, bar, table and tub too (*not tried*); thin bars still need their own way.
 - **Left as they are, the designer calls them excellent:** the tier 1 Shrine is richer than its row (a big golden carved woman, a tiled floor, weapons), and gilding shows in the Menagerie, though gold belongs to tier 5.
 
+**The new Guard Post accepted (point 2565):** "new guard post is good. everything is excellent."
+
+**Two more, of the rows changed for the corridor ($0.22):** Tiled Wash House T3 (above) and Colosseum T4 (underground), one take each. By Haiku: water at the back, nothing across the front, floor open from side to side, the crowd small and adult. Waiting for the designer.
+
 ### NEXT, START HERE: the Rooms and Art prompts tables wait for the designer
 
 **Written in full (2026-12-25, on the designer's "go ahead and write table 2"):** `rooms.txt`, 404 rows, all 53 buildings, tiers 1 to 4, both versions; tables 2 and 3 together, since each art prompt comes from its row. No pictures drawn. Page: tab "Rooms and art prompts", one building at a time.

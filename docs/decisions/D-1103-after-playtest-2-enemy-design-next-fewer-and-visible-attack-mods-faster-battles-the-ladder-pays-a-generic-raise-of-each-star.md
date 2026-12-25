@@ -5101,3 +5101,5 @@ Next: the remaining concept art (concept-art.md section 7).
     - Out: less manpower, works while away, Obedient, Good company.
     - Not answered: Good teacher (others in the same building work 2% better a star).
     - Next: more ideas, from a search through the whole of v5.
+
+2565. **The new Guard Post is good, the rooms are excellent (2026-12-25, the designer, on E-0648).** Verbatim: "new guard post is good. everything is excellent." Accepted: Stone Guard Post T2 drawn again, Castle Cookhouse T3, Dormitory T1, Shrine T1, Menagerie T4. *Claude's reading:* the drawing of all 404 still waits for a word of its own.
