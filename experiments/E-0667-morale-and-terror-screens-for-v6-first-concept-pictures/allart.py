@@ -6,7 +6,9 @@ SETS = [('Paper of the week', ['screens/paper-*']), ('Quest screens', ['screens/
 import re
 key = lambda f: [int(x) if x.isdigit() else x for x in re.split(r'(\d+)', f)]
 L = []; [L.append((s, f[len(D):])) for s, G in SETS for g in G for f in sorted(glob.glob(D + g), key=key)]; assert len({f for _, f in L}) == len(L)
-N = {f: i + 1 for i, (_, f) in enumerate(L)}; print(len(L), 'pictures', {s: sum(x == s for x, _ in L) for s, _ in SETS})
+Q = H + '/numbers.json'; N = json.load(open(Q)); [N.setdefault(f, max(N.values()) + 1) for _, f in L if f not in N]; json.dump(N, open(Q, 'w'), indent=0) # a picture keeps its number for good
+OLDER = lambda f: f.startswith(('quest/sky-isles', 'hold/final/', 'hold/rooms/', 'hold/detail')) # drawn before the figures' style, or replaced by the six forts and the new rooms
+L = [('Older' if OLDER(f) else s, f) for s, f in L]; SETS.append(('Older', [])); print(len(L), 'pictures', {s: sum(x == s for x, _ in L) for s, _ in SETS})
 def name(f): t = re.sub(r'\.\w+$', '', f.split('/')[-1]); t = re.sub(r'^(paper|quest|midquest|week|fort|building|rooms|cells|unit-page|relic-page|reveal|stays|menu|step|tier|open|detail)-(\d+)-', r'\1 ', t) if f.split('/')[0] not in ('hold',) else t; return t.replace('-', ' ')[0].upper() + t.replace('-', ' ')[1:]
 if sys.argv[1:] == ['sheets']:
     S = [f for s, f in L if s not in ('The fort', 'Quests') and not f.startswith(('rooms/', 'paper/'))]; F = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 34)
@@ -18,7 +20,7 @@ if sys.argv[1:] == ['sheets']:
 P = json.load(open(H + '/paper.json')) if os.path.exists(H + '/paper.json') else {}; assert all(f in N for f in P), [f for f in P if f not in N]
 for S0, f in L:
     o = f'{O}/{N[f]:03}.jpg'
-    if os.path.exists(o) and os.path.getmtime(o) > os.path.getmtime(D + f): continue
+    if os.path.exists(o) and os.path.getmtime(o) > max(os.path.getmtime(D + f), os.path.getmtime(H + '/numbers.json') if N[f] > 201 else 0): continue
     im = Image.open(D + f)
     if im.mode in ('RGBA', 'LA', 'P'): im = im.convert('RGBA'); b = Image.new('RGBA', im.size, '#efe3c8'); b.alpha_composite(im); im = b
     im = im.convert('RGB'); big = f.startswith(('screens/', 'merc/', 'relics/', 'loot', 'prestige/', 'opening/re', 'opening/st')); im.thumbnail((1920, 1440) if big else (1400, 1050), Image.LANCZOS); im.save(o, quality=80 if big else 76)

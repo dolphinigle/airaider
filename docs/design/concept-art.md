@@ -6,6 +6,8 @@ This page lists and points. The rules that the pictures settle live in one home 
 
 ## 1. What is accepted
 
+**All of it on one page, numbered:** https://claude.ai/artifact/TMR6JUZEBENpSXS2tiygnA (E-0667 `allart.py`; rerun it when a picture is added). Its Older tab holds what has been replaced since or was drawn before the figures' style (E-0608): the Sky Isles, the Hold's twelve finals (their look now: the six forts), its first fourteen rooms and its details; they still count for the rules they settle, not for how things look.
+
 | Set | Files | Accepted | Made in | Page tab |
 |---|---|---|---|---|
 | The Hold, whole base: a merc, a thrall and a mixed company at T1 to T4 | `hold/final/{merc,thrall,mixed}-T1..T4.jpg` (12) | pt 1864; tiered walkways, rails and stairs pt 1865 | [E-0605](../../experiments/E-0605-hold-concept-decorations-ladders-and-the-panorama-then-the-n/README.md) finals | Final: merc / thrall / mixed company |
