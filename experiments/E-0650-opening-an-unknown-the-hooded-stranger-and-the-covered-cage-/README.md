@@ -168,6 +168,12 @@ Asked for in point 2356: at most five, not ten. One row, larger. Page (new accou
 - **Mended:** the burst gave the relic five stars; the count spelled out thing by thing ("the wrapped relic exactly four stars") came right twice. A flying hood with wolf ears read as a wolf's head: now limp cloth.
 - `pack.py` leaves the older rounds off the page (`--all` brings them back); the single mock tabs show one at a time, the old ten is gone from them.
 
+## Round 42: the talking card and the end with info cards (mock)
+
+Point 2360. On the page's mock tab, "The reveal"; "To the end" jumps to the last screen. Waiting for the designer.
+- **A 4 or 5 star person's card:** the splash at the left, the sprite at the right saying the line. It lands celebrating (a captive angry), then holds one of three poses to compare: v6's talk pose, base, celebrate. The captives' talk and celebrate frames have no ankle cuff yet.
+- **The end:** a full card under each (traits, skills, attributes; the main ones lit) or a short one (no attributes, larger sprites). `frames42.cjs <out> <a|b|c>` checks both also at the worst case: 8 traits, 6 skills, the longest line and name; everything fits.
+
 ## Handover: the opening mock
 
 For the session that builds the opening (pt 2298). What is settled, and how to draw more of it, is in [concept-art.md](../../docs/design/concept-art.md) section 5; this is the groundwork behind it. Motions and timings are *Claude's*, liked in the mock but never ruled on one by one.
