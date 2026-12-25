@@ -80,3 +80,14 @@ Draw the sheets: `text()` of each row with the character's splash as input, `pag
 The page "Finished sprites": https://claude.ai/artifact/V5bZWcvGhrsQd8ZLoT2dAH (slug e36427ff-807e-493d-8c50-dfd3079b9d72). `SET=pose10 python3 -B page/gallery.py` rebuilds `pub/index.html` (men), `pub/women.html` (sent as the index.html of the women's page, https://claude.ai/artifact/5UEbGhAETmLp8c3KKR3xh1, slug 24320319-21bb-4ef1-8a73-0c6601a4015c; one artifact holds 256 MB at most) and 36 packs `pub/d/<race>-<gender>-<merc|thrall>.json`; send each page its own packs (at most 64 MB a call: three merc packs and one thrall pack). First 80 checked: 78 with the right count by `count.py`, the other two only by loose props or companions; of 13 beast men none with human skin after a second look at three; one refusal (catkin-woman/bow-2, violence).
 
 `wolfkin-man/two-handed-heavy-5` (the greatsword smith who flexes, Brec's own picture) is in by the designer's wish ("make sure the flexing wolfkin two handed sword guy is included"), on top of the picks: 1,189 sheets. `bulk.py add ID..` does this for anybody else asked for by name.
+
+## Picture check of all merc and thrall art (2026-12-25)
+
+The designer: "can you use that to ask a subagent to basically haiku vision check all the generated merc splashes and sprites and note egregious mistakes. ignore small ones. egregious are things like extra limbs, cut off things, etc." and "merc and thralls*". Haiku read all 6,671 pictures (5,482 splashes, 1,189 sheets). **`check/faults.json`: 72 pictures, 42 "redraw" (25 splashes, 17 sheets) and 30 "maybe",** each with its fault, its votes and the place. Every answer: `/mnt/work/airaider-splash/pages/check1/answers.jsonl`.
+
+- **WAITING ON THE DESIGNER: redraw the 42?** Asked 2026-12-25; nothing is redrawn before their word. The list was given in the chat. *Claude's* advice: the same prompts again, since most are chance (extra limbs); the beast men painted as humans (9 sheets, 1 splash) may need clearer words for fur or scales, shown to the designer first. The splashes' prompts are in `/mnt/work/airaider-splash-v6/prompts/`.
+- **It misses some.** The designer found about 3 bad ones in 50 by eye; confirmed extra limbs are 0.4% of the splashes. A second read of 500 splashes and 120 sheets found nothing new, so more reads do not help. Missing ears and other small missing parts are mostly not caught.
+- `check/page.py` and `template.html` build a page for ticking the pictures; it is only on disk (`/mnt/work/airaider-splash/pages/check1/p`), it was not put online.
+- **Executioner** (the designer asked for a muscular sleeveless one like a picture from the concept art): he is in the table already, `westerner-man/intimidation-2`, with splash and sheet. Offered, not answered: a second one who fights with a two-handed axe.
+- **Heights and particle points** of the 1,189 sheets: done, E-0658.
+
