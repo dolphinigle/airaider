@@ -388,6 +388,7 @@ Rules:
 
 - **Picture sentences for a painter: plain words, no comparisons.** "As if greeting a giant cousin" was drawn as a second animal and the weapon vanished; "a giant standing stone hammer" became a pillar. Read side by side across the races, 810 rows gave 50 repeats in the first read and 45 looser ones in the second. (E-0668)
 - **A lone object comes out as clean cel only when its detail is asked for as shapes.** Clean Cel B's words gave a soft painted render on relics, even with an accepted-style picture attached; two tones, dark ink outlines and "fur, leaves, folds and wood grain are a few big simple drawn shapes, each with one crisp shadow" raised Haiku's score from 3 to 7 of 10 (E-0660)
+- **One writer call for a whole group, shown its neighbours' limits and dealt its own hand of trades and happenings, writes a big table that hardly repeats.** 66 calls of 32 relics gave 2,112 with 7% alike across calls; fresh readers comparing by kind of object found those, and two rounds of rewrites cut the pairs from 154 to 28 (E-0660)
 
 ## Doesn't work
 

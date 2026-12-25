@@ -35,7 +35,7 @@ The designer (D-1103 point 2353): the relic subtypes are designed next, before l
 
 **Next:** "START HERE" below.
 
-## The effects for v6 (points 2558 to 2595): START HERE
+## The effects for v6 (points 2558 to 2601): START HERE
 
 **Settled by the designer:**
 - **Value 1★:** the 21 skills, +0.5 level a star.
@@ -60,17 +60,14 @@ For v6's builder: the Reliquary multiplies every effect (up to x1.3), so Prodigy
 - **Seen (Haiku):** no paste faults or broken relics. All twelve cel relics together score 6: it finds the tapestry, the ruby and the folding screen still soft and without outlines.
 - Cost of the style rounds: about $2.
 
-**The relics to write and draw (points 2588, 2591, the designer's):** the six Types and the subtypes are gone; nothing read them. Instead the offline AI writes, for every effect at 2, 3, 4 and 5★, **two relics: a type** (a plain generic name such as "Enchanted Cooking Pot") **and its look**, the concept its icon is drawn from. **Since point 2595 the name and the story are written offline too, and the game has no relic AI call.**
-- **How many:** 66 effects x 4 stars x 2 = 528 icons, 132 sheets of four, about $12 with redraws. With buildings sharing their skill's: 34 x 4 x 2 = 272, 68 sheets, about $6.
-- **Settled (point 2595):** all 66 apart; a half star takes the star below and a 1★ relic the 2★ ones; the thing follows the bonus with the highest star, then the rarest; a rerolled relic turns into a new thing.
-- E-0553's 136 gift events that name a relic's kind ("a sword", `deals-gifts.jsonl`) find it by the type's words.
-- **The demo is approved ("yes looks good").** Twelve relics on the page's first tab, Demo: `demo.py prompts`, `api.py jobs-demo.txt`, `cutst.py demo demofix`, `demo.py text` (Haiku as the in-game AI: type, effect, quality and a dealt theme only), `demo.py page`. Four sheets, $0.31.
-  - **The name must end with what the thing is.** With "its own name" Haiku called the pot a ladle and the spice rack a pepper mill.
-  - **Deal each relic a loose theme** (v5's `themes.json`); without one five or six of twelve stories were a siege.
-  - **An ornate thing needs its use in the picture:** an empty golden platter read as a mirror frame, with a roast boar on it as a platter. The golden pitchfork still reads a little as a trident (Haiku).
-  - Loose floating bits stray into the next quarter when the sheet is cut: ask for one joined object.
-- **THE PLAN (shown to the designer, waiting for a yes):** (1) an effect sheet, one line an effect: its things, and what keeps it apart from its neighbours (Smithing, Smithy, Weapon Room); (2) the list of all 528 types alone, planned side by side, checked and read; (3) names, stories and looks for them; (4) the designer reads the table on the page; (5) five sheets drawn and looked at, then the other 127. About $12.
-- **Variety checks by code:** the eight things of an effect all different, the two of a pair different kinds of object; no object more than 5 times in 528; every kind the 136 gift events name (E-0553) at every star; names unique; no word, owner, place or event ("siege", "winter") in more than a few; lengths; no digits, colours or game words in a story; restraints iron, rope, hide or wood. **By a fresh reader:** each story makes sense, the thing suits its effect, a 5★ is grander than a 2★. **Pictures:** transparent, one piece, nothing at an edge by code; right thing at a glance by Haiku.
+**THE TABLE (points 2588, 2591, 2595, 2601, the designer's): 2,112 finished relics,** eight for each of the 66 effects at 2, 3, 4 and 5★: type, name, story, look, and a hidden tag. The game has no relic AI call. It is `table.json` (one relic a line: effect, star, 1 to 8, type, name, story, look, subtype tag) and the page's first tab.
+- **Settled:** v6 draws one of each eight: 264 icons, 66 sheets of four, about $6. A half star takes the star below and a 1★ relic the 2★ ones; the thing follows the bonus with the highest star, then the rarest; a rerolled relic turns into a new thing. The same object may come often (swords) as long as no two relics are alike. Type and subtype (v5's 6 and 34, point 727) are tags that only events read, chosen after the relic was written.
+- **How it is made:** `effect-sheet.txt` (each effect's things, and what keeps it apart from its neighbours); `table.py write` (one Opus call an effect, its 32 relics side by side, each with its own hand of trades and happenings from v5's pools; about 80 s a call, eight at once); `tag.py`; `table.py check` (code); `review.py sense|alike` (fresh Opus readers); `fix.py N` (rewrites what they faulted); `table.py page`.
+- **What the brief needed after the pilot of three effects:** at most five of 32 stories may say how many years (22% did, then 2%); the first relic of a star's eight is a different thing at every star (all four were anvils); about half of the 4★ types say the magic instead of "Enchanted".
+- **The checks (2026-12-26):** fresh Opus readers found 53 faults of sense (about half only "the picture needs writing", which is no fault) and 154 pairs alike; three rounds rewrote 207, 73 and 33 relics; pairs left went 154, 60, 28, and the last 28 were rewritten too, not read again. After that: 2,112 names, none twice; every one of the 34 tags at every star.
+- **Which of the eight is drawn:** `pick.py` puts it first: the most typical, moved in some 55 places so the 264 hold every kind the 136 gift events ask for at every star. One is missing: a Painting at 2★ is only the Arena's poster (not first): draw it as one more, or let that one event give another star's painting.
+- **Icons:** writing is drawn as plain wavy lines; no numbers in a look.
+- **Demos:** twelve before the table (`demo.py`), approved ("yes looks good"); twelve from the table (`demo2.py`), on the page's Demo tab.
 - Then the relic share (R72) again on paper. `table.txt` (300 draft things) is stock. Subtype plans before this: points 2575, 2587.
 
 **The page:** https://claude.ai/artifact/ANrUnFmrj5a6UTJdu9sHTN, first tab Effects for v6 (`ideas.json`, `effects.mts`, `page.html`; to update: copy `page.html` to `raw/page/index.html`, run `effects.mts` from v5/, `check.cjs`, then `publish_files` with index.html, effects.json and ideas.json). Folder 1 is behind main: work in `tools/code-checkout.sh` with `sparse-checkout add` of E-0660 and E-0648's `tiers.txt`.
