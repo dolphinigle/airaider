@@ -1004,3 +1004,14 @@ The designer (2026-12-25), verbatim: "and since you already drew the chests etc,
 **Status:** open, v6; needs most items' own pictures · **Reported:** 2026-12-25 (D-1103 points 2383, 2384, 2386)
 
 The designer (2026-12-25), verbatim: "small cards looks best for quest board, and making it consistent rhroughout. yea cards are generally best i think." Every reward is a loot card with its rarity's band: small on the quest screens, large when it is won. **Start at [concept-art.md, "Loot on cards everywhere"](design/concept-art.md#loot-on-cards-everywhere-notes-for-the-v6-implementor-ft-119).** The opened lootbox is FT-118.
+
+## FT-120 — v6: the AI paints your fort for a Prestige tier
+
+**Status:** open, v6 · **Reported:** 2026-12-25 (D-1103 point 2394)
+
+The designer (D-1103 point 2394, 2026-12-25): "add a v6 todo: there is an option to "ai paint" it, so have the AI paint your fort instead" / "(given your fort layout, give it creative freedom)".
+
+- On the Prestige menu each reached tier hangs a picture of the player's own fort as it stood when the tier was reached: by itself the game's own screenshot (free, always there).
+- **The option:** the player can have the AI paint that fort instead. It gets the fort as it is (the screenshot, and the layout: rooms, floors, tiers, season) and is free in everything else: view, light, weather, style, what happens around it.
+- *Claude's:* the screenshot is kept, so the painting can be switched back; a live picture costs money, so it is asked for by a button, never made by itself, and counts on the player's AI allowance (FT-064); until it is finished the screenshot hangs there. Paintings of people follow the usual picture rules (adults only).
+- A sample and the screen: [E-0662](../experiments/E-0662-prestige-screens-for-v6-the-menu-a-small-step-and-a-major-ti/README.md).
