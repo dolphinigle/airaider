@@ -226,7 +226,7 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Factions | The nine with favour, both reward lanes, their story, blueprints |  |  | Factions.tsx:25 |
+| **To do** | Factions | One screen with the Embassy (point 2619): the nine with favour, its change, their wagons; one people's page |  | In work, E-0673; replaces screens/building-13-embassy.jpg | Factions.tsx:25 |
 | **Part done** | A faction's marks | Banner, seal and paper for each of the nine | `screens/quest-1-selection.jpg`, `screens/building-13-embassy.jpg` | Seen small on these; no sheet of all nine | Embassy.tsx:20, boardBits.tsx:24 |
 | In other work | In debt or out of favour | What a faction does then |  | Events with pictures (E-0553); a small mark on the Factions screen | events/data.ts:269 |
 | In other work | Between the factions | War, alliance, trade war, cold war: what is on and what is coming |  | 330 events with pictures (E-0553); a small mark on the Factions screen | factions/relations.ts:22 |
