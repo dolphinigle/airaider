@@ -1,0 +1,72 @@
+{
+"n": 82,
+"done": 82,
+"bad": [
+{
+"id": "e0220-3",
+"v": "word",
+"when": "first",
+"why": "New Hostel has only bunks behind a cloth screen, no rooms; say every bunk or bed."
+},
+{
+"id": "e0575-4",
+"v": "word",
+"when": "first",
+"why": "Small Hostel has shared bunks, no private room to pay for; say bed or night."
+},
+{
+"id": "e3404-1",
+"v": "word",
+"when": "first",
+"why": "New Hostel has only screened bunks; 'first room', 'came down' and 'Upstairs' do not fit."
+},
+{
+"id": "e3404-4",
+"v": "word",
+"when": "first",
+"why": "'The innkeeper' is the old name used for our own person; a Hostel has none."
+},
+{
+"id": "e3476-2",
+"v": "word",
+"when": "first",
+"why": "'The only other inn' implies ours is an inn too, but it is called Hostel."
+},
+{
+"id": "e3476-4",
+"v": "word",
+"when": "first",
+"why": "Small Hostel has shared bunks, not rooms; guests should take every bed."
+},
+{
+"id": "e3732-4",
+"v": "word",
+"when": "first",
+"why": "Small Hostel has shared bunks, not rooms; the family should take every bed."
+},
+{
+"id": "n0339-1",
+"v": "rewrite",
+"when": "first",
+"why": "Rests on being a coach stop; the Mercenary Hostel has no coaches, only recruits and testing ring."
+},
+{
+"id": "n0339-3",
+"v": "rewrite",
+"when": "first",
+"why": "Nap in a stopped coach needs a Coaching Inn; the Mercenary Hostel has no coaches."
+},
+{
+"id": "n0449-1",
+"v": "word",
+"when": "first",
+"why": "Small Hostel has shared bunks, not rooms to rent; say they took the whole place."
+},
+{
+"id": "n0564-1",
+"v": "word",
+"when": "first",
+"why": "Small Hostel has shared bunks, not rooms; say most beds are empty."
+}
+]
+}

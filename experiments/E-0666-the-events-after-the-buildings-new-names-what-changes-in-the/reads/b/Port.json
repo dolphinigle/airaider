@@ -1,0 +1,66 @@
+{
+"n": 80,
+"done": 80,
+"bad": [
+{
+"id": "e0853-1",
+"v": "word",
+"when": "both",
+"why": "Gulls landing in a row do not fit an underground river; use other animals."
+},
+{
+"id": "e0853-2",
+"v": "rewrite",
+"when": "both",
+"why": "Morning fog hiding the place and masts appearing need open sea; the dock is underground."
+},
+{
+"id": "e0853-4",
+"v": "word",
+"when": "both",
+"why": "The seal sleeps \"in the sun\", but the pier is on an underground river."
+},
+{
+"id": "e4701-2",
+"v": "word",
+"when": "both",
+"why": "Sound of the waves does not fit an underground river; make it the river, title too."
+},
+{
+"id": "e4701-4",
+"v": "rewrite",
+"when": "both",
+"why": "No sunrise can be watched from a little way out on an underground river."
+},
+{
+"id": "e4917-1",
+"v": "word",
+"when": "both",
+"why": "The mercs sit \"in the sun\", but the dock is underground."
+},
+{
+"id": "e5051-3",
+"v": "word",
+"when": "both",
+"why": "Gulls on an underground quay do not fit; rats could tear the sacks instead."
+},
+{
+"id": "n0161-1",
+"v": "rewrite",
+"when": "first",
+"why": "Merchant Dock has a moored cargo ship, not a first ship on land on a slipway."
+},
+{
+"id": "n0161-3",
+"v": "rewrite",
+"when": "first",
+"why": "First ship standing freshly tarred belongs to Stone Dock; Merchant Dock's cargo ship is moored afloat."
+},
+{
+"id": "n0320-1",
+"v": "word",
+"when": "both",
+"why": "A fire at an underground dock cannot guide ships in fog; light it at the river mouth."
+}
+]
+}

@@ -1,0 +1,84 @@
+{
+"n": 64,
+"done": 64,
+"bad": [
+{
+"id": "e0146-4",
+"v": "word",
+"when": "first",
+"why": "\"Archery Range were empty\" breaks the grammar; the verb must work with a singular name too."
+},
+{
+"id": "e2389-1",
+"v": "word",
+"when": "both",
+"why": "No jousting here: \"last joust\" and \"helmets off\" must become a shooting match and archers."
+},
+{
+"id": "e4845-1",
+"v": "rewrite",
+"when": "both",
+"why": "The whole story is a knight falling off his horse in jousts; this is an archery ground."
+},
+{
+"id": "e4845-2",
+"v": "word",
+"when": "both",
+"why": "\"Masked rider\" in title and text implies mounted contests; should be a masked archer."
+},
+{
+"id": "e4845-3",
+"v": "word",
+"when": "both",
+"why": "A sword champion fighting mercs does not suit an archery ground; make him a champion archer who shoots."
+},
+{
+"id": "e4845-4",
+"v": "word",
+"when": "both",
+"why": "\"Very last joust\" and the title need to become a last shooting match."
+},
+{
+"id": "e5107-1",
+"v": "rewrite",
+"when": "second",
+"why": "Rests on two champions clashing with lent swords; the upgrade is now prize bows, and archers don't clash."
+},
+{
+"id": "e5107-2",
+"v": "word",
+"when": "second",
+"why": "Champions now shoot with fine bows; \"fight\" and \"sword\", also in the title, must change."
+},
+{
+"id": "e5107-3",
+"v": "word",
+"when": "second",
+"why": "The lent weapons are now carved wooden bows, which warp or crack in rain but do not rust."
+},
+{
+"id": "e5107-4",
+"v": "word",
+"when": "second",
+"why": "The rack now holds carved prize bows, not lances; title and text must say bows."
+},
+{
+"id": "n0296-1",
+"v": "rewrite",
+"when": "first",
+"why": "Champions' Archery Range has no gentry stand or fine seats; it has moving targets, pillars and medals."
+},
+{
+"id": "n0296-2",
+"v": "word",
+"when": "second",
+"why": "\"Is a Tournament Grounds now\" breaks the grammar; the article \"a\" must go."
+},
+{
+"id": "n0296-3",
+"v": "rewrite",
+"when": "first",
+"why": "The moment is a first joust with helmets; the new level is an archery range with moving targets."
+}
+]
+}

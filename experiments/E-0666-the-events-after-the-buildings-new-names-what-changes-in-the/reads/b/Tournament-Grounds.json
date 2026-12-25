@@ -1,0 +1,78 @@
+{
+"n": 64,
+"done": 64,
+"bad": [
+{
+"id": "e0146-4",
+"v": "word",
+"when": "first",
+"why": "\"our Archery Range were empty\" breaks the grammar; needs \"was\" or a rephrasing."
+},
+{
+"id": "e2389-1",
+"v": "rewrite",
+"when": "both",
+"why": "Rests on a joust and helmeted jousters; the building only holds archery contests."
+},
+{
+"id": "e4845-1",
+"v": "rewrite",
+"when": "both",
+"why": "The whole story is a knight falling off his horse in jousts; there is no jousting here."
+},
+{
+"id": "e4845-2",
+"v": "word",
+"when": "both",
+"why": "\"Masked rider\" suggests jousting; should be a masked archer, in the title too."
+},
+{
+"id": "e4845-3",
+"v": "word",
+"when": "both",
+"why": "Sword champion fighting mercs does not suit an archery ground; make him an archer who shoots against them."
+},
+{
+"id": "e4845-4",
+"v": "rewrite",
+"when": "both",
+"why": "Rests on two old knights' very last joust; the building has only archery."
+},
+{
+"id": "e5107-1",
+"v": "rewrite",
+"when": "second",
+"why": "Two champions break lent swords in a fight; the upgrade is now carved prize bows."
+},
+{
+"id": "e5107-2",
+"v": "word",
+"when": "second",
+"why": "Champions now shoot with fine bows; \"fight\" and \"sword\" must change, in the title too."
+},
+{
+"id": "e5107-3",
+"v": "word",
+"when": "second",
+"why": "The fine weapons are now carved bows, which do not rust; wet should warp them instead."
+},
+{
+"id": "e5107-4",
+"v": "rewrite",
+"when": "second",
+"why": "Rests on a champion's horse and jousting lances; the upgrade is now a stand of bows."
+},
+{
+"id": "n0296-1",
+"v": "rewrite",
+"when": "first",
+"why": "Moment rests on a gentry stand with fine seats; Champions' Archery Range has moving targets, no such seats."
+},
+{
+"id": "n0296-3",
+"v": "rewrite",
+"when": "first",
+"why": "Moment is the first joust; Champions' Archery Range has moving targets and no jousting."
+}
+]
+}

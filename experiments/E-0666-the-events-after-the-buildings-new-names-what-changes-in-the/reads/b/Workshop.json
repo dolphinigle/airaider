@@ -1,0 +1,36 @@
+{
+"n": 73,
+"done": 73,
+"bad": [
+{
+"id": "e2960-1",
+"v": "word",
+"when": "both",
+"why": "Upgrade is now Iron Chisels; the iron hammer replacing his mallet should be an iron chisel."
+},
+{
+"id": "e2960-2",
+"v": "word",
+"when": "both",
+"why": "Upgrade is now Iron Chisels; the iron wedges that split the log should be iron chisels."
+},
+{
+"id": "e2960-3",
+"v": "word",
+"when": "both",
+"why": "Upgrade is now Iron Chisels; the race with iron saws should be a race with chisels."
+},
+{
+"id": "n0183-1",
+"v": "rewrite",
+"when": "first",
+"why": "Craftsmen's Woodshop holds only woodworkers and glass; no potter, wet clay or every trade under one roof."
+},
+{
+"id": "n0183-3",
+"v": "rewrite",
+"when": "first",
+"why": "Woodshop no longer has every trade; it would not mend a torn saddle or a bent pan."
+}
+]
+}

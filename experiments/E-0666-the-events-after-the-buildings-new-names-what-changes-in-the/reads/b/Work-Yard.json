@@ -1,0 +1,72 @@
+{
+"n": 70,
+"done": 70,
+"bad": [
+{
+"id": "e4366-1",
+"v": "word",
+"when": "second",
+"why": "Upgrade is now Iron-Soled Boots; \"hobnailed boots\" and \"the nails under\" them must change."
+},
+{
+"id": "e4366-2",
+"v": "word",
+"when": "second",
+"why": "Upgrade is now Iron-Soled Boots, so \"hobnailed boots\" must change."
+},
+{
+"id": "e4366-3",
+"v": "word",
+"when": "second",
+"why": "Upgrade is now Iron-Soled Boots, so \"hobnailed boots\" must change."
+},
+{
+"id": "e4366-4",
+"v": "word",
+"when": "second",
+"why": "Upgrade is now Iron-Soled Boots, so \"hobnailed boots\" must change."
+},
+{
+"id": "e5016-1",
+"v": "word",
+"when": "both",
+"why": "Upgrade is now Rain Cloaks, so \"work cloaks\" must change."
+},
+{
+"id": "e5016-2",
+"v": "word",
+"when": "both",
+"why": "Upgrade is now Rain Cloaks, so \"work cloaks\" must change."
+},
+{
+"id": "e5016-3",
+"v": "word",
+"when": "both",
+"why": "Upgrade is now Rain Cloaks, so \"work cloaks\" must change."
+},
+{
+"id": "e5016-4",
+"v": "word",
+"when": "both",
+"why": "Upgrade is now Rain Cloaks, so \"work cloaks\" must change."
+},
+{
+"id": "n0152-1",
+"v": "rewrite",
+"when": "first",
+"why": "The whole moment is the new log slide; Orderly Work Yard has a treadwheel crane, no slide."
+},
+{
+"id": "n0152-3",
+"v": "word",
+"when": "first",
+"why": "Orderly Work Yard has no new saw pit; the ring-counting still works without it."
+},
+{
+"id": "n0263-3",
+"v": "rewrite",
+"when": "first",
+"why": "Work Yard now grows into Busy Work Yard, with kiln and bricks, not a ground for whistle drill."
+}
+]
+}

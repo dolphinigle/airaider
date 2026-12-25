@@ -1,0 +1,48 @@
+{
+"n": 122,
+"done": 122,
+"bad": [
+{
+"id": "e3666-1",
+"v": "rewrite",
+"when": "second",
+"why": "Mandrakes now stand in pots in a glasshouse; an ox cannot pull a planted row."
+},
+{
+"id": "e3666-3",
+"v": "rewrite",
+"when": "second",
+"why": "Potted glasshouse mandrakes cannot spread under a fence and grow an extra row outside."
+},
+{
+"id": "e3666-4",
+"v": "word",
+"when": "second",
+"why": "\"Mandrake bed\" contradicts potted mandrakes in the glasshouse; say \"among the mandrake pots\"."
+},
+{
+"id": "e4950-2",
+"v": "word",
+"when": "both",
+"why": "Weed killer now belongs in a skull-marked watering can; the mix-up needs an unmarked can."
+},
+{
+"id": "n0034-1",
+"v": "rewrite",
+"when": "both",
+"why": "Trees already came with Orchard Farm; Bountiful Farm adds walled flax and flower beds, barn, plow."
+},
+{
+"id": "n0034-3",
+"v": "word",
+"when": "both",
+"why": "\"With rows of trees\" is no longer the new sight; name walled beds or stone barn."
+},
+{
+"id": "n0437-1",
+"v": "word",
+"when": "first",
+"why": "A new level 1 Farm has a log tool shed; the barn only comes at level 3."
+}
+]
+}

@@ -1,0 +1,120 @@
+{
+"n": 66,
+"done": 66,
+"bad": [
+{
+"id": "e0212-1",
+"v": "word",
+"when": "both",
+"why": "\"the tower made more\" - it is no longer a tower"
+},
+{
+"id": "e0212-2",
+"v": "word",
+"when": "both",
+"why": "No tower to climb; title's \"Climbed the Stairs\" and \"climbing up to\" must change"
+},
+{
+"id": "e0677-1",
+"v": "word",
+"when": "both",
+"why": "\"The tower makes more\" - it is no longer a tower"
+},
+{
+"id": "e0677-3",
+"v": "word",
+"when": "both",
+"why": "\"the tower makes more\" - it is no longer a tower"
+},
+{
+"id": "e0871-3",
+"v": "word",
+"when": "both",
+"why": "\"up and down the stairs\" is a tower detail; chase it round the room instead"
+},
+{
+"id": "e1636-2",
+"v": "rewrite",
+"when": "both",
+"why": "Rests on a tower-top observatory with opening roof and big telescope, which the new room lacks"
+},
+{
+"id": "e1636-3",
+"v": "rewrite",
+"when": "both",
+"why": "Whole moment, title included, takes place on the tower's round stairs, which are gone"
+},
+{
+"id": "e1636-4",
+"v": "rewrite",
+"when": "both",
+"why": "Rests on a tall tower top rising above the fog; a study or sanctum does not"
+},
+{
+"id": "e2445-1",
+"v": "word",
+"when": "both",
+"why": "\"The men up there\" and \"the tower makes\" still describe a tower"
+},
+{
+"id": "e2445-2",
+"v": "word",
+"when": "both",
+"why": "\"the tower makes far more\" - it is no longer a tower"
+},
+{
+"id": "e2445-4",
+"v": "word",
+"when": "both",
+"why": "\"the mercs up there\" and \"the tower makes more\" still describe a tower"
+},
+{
+"id": "e3501-1",
+"v": "word",
+"when": "both",
+"why": "The inked magic is now a circle on the floor, not a sigil on the wall"
+},
+{
+"id": "e3501-2",
+"v": "word",
+"when": "both",
+"why": "\"sigils\" should be the inked magic circle; the cat's paw marks still work"
+},
+{
+"id": "e3501-3",
+"v": "word",
+"when": "both",
+"why": "\"sigils on the walls\" should be the magic circle on the floor"
+},
+{
+"id": "e3501-4",
+"v": "word",
+"when": "both",
+"why": "Helper should scrub the floor and its magic circle, not walls with sigils"
+},
+{
+"id": "e3962-2",
+"v": "word",
+"when": "both",
+"why": "Title says \"Inside the Tower\"; it is no longer a tower"
+},
+{
+"id": "e3962-4",
+"v": "word",
+"when": "both",
+"why": "Tower stairs are gone; the floor should freeze over, in title and text"
+},
+{
+"id": "n0043-2",
+"v": "word",
+"when": "second",
+"why": "Sanctum does not catch lightning; it holds lightning in glass on a stand, which can hum"
+},
+{
+"id": "n0043-3",
+"v": "rewrite",
+"when": "first",
+"why": "Rests on the mage working at the top of a tall spire; the study has no climb"
+}
+]
+}

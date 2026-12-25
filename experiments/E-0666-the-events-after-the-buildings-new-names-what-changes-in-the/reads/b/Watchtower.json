@@ -1,0 +1,78 @@
+{
+"n": 68,
+"done": 68,
+"bad": [
+{
+"id": "e2735-1",
+"v": "word",
+"when": "second",
+"why": "Guards on the Battlements throw bricks \"from the battlements\": name repeated; the upgrade is now a brick wall."
+},
+{
+"id": "e2735-2",
+"v": "word",
+"when": "second",
+"why": "Bricks \"meant for the battlements\" repeats the building's new name; should be the brick wall."
+},
+{
+"id": "e2735-3",
+"v": "word",
+"when": "second",
+"why": "\"Our Battlements... half of its brick battlements\" repeats the name, and \"its\" breaks with a plural."
+},
+{
+"id": "e2735-4",
+"v": "word",
+"when": "second",
+"why": "\"A guard on our Battlements leaned over the battlements\" repeats the name; should be the wall."
+},
+{
+"id": "e3736-4",
+"v": "word",
+"when": "both",
+"why": "Title says \"the Tower\", but the building is no longer a tower under either name."
+},
+{
+"id": "e4038-3",
+"v": "word",
+"when": "both",
+"why": "\"Set off\" suggests fireworks; the signal fire is now a fire in an iron basket, so \"lit\"."
+},
+{
+"id": "e4038-4",
+"v": "rewrite",
+"when": "both",
+"why": "Story rests on signal fires that bang; a fire in an iron basket makes no bang."
+},
+{
+"id": "e5214-1",
+"v": "word",
+"when": "both",
+"why": "Title says \"the Tower\", but the building is no longer a tower under either name."
+},
+{
+"id": "n0176-1",
+"v": "rewrite",
+"when": "first",
+"why": "Rests on flashing a signal mirror; the Castle Guard Post has a signal fire, no mirror."
+},
+{
+"id": "n0176-2",
+"v": "word",
+"when": "second",
+"why": "\"Grown into an Battlements\" breaks the grammar, and the title still says \"the Tower\"."
+},
+{
+"id": "n0176-3",
+"v": "rewrite",
+"when": "first",
+"why": "Cat chases the mirror's spot of light; the Castle Guard Post has a signal fire, no mirror."
+},
+{
+"id": "n0274-1",
+"v": "word",
+"when": "both",
+"why": "A plank lookout or open battlements has no \"narrow window\"; \"Battlements is finished\" also breaks grammar."
+}
+]
+}

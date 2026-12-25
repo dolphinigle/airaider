@@ -1,0 +1,42 @@
+{
+"n": 62,
+"done": 62,
+"bad": [
+{
+"id": "e3345-1",
+"v": "word",
+"when": "second",
+"why": "Perfumed Rooms are gone; he should sit down beside the Perfume Tray instead."
+},
+{
+"id": "e3345-2",
+"v": "rewrite",
+"when": "second",
+"why": "No Perfumed Rooms now; bottles on a tray would not be smelled from a passing carriage."
+},
+{
+"id": "e3345-3",
+"v": "word",
+"when": "second",
+"why": "Perfumed Rooms are gone; seat the merchants beside the Perfume Tray instead."
+},
+{
+"id": "e3345-4",
+"v": "word",
+"when": "second",
+"why": "Perfumed Rooms are gone; he could pay to sit at the Perfume Tray instead."
+},
+{
+"id": "n0348-1",
+"v": "word",
+"when": "first",
+"why": "Music from the next room is the old sight; name the tasting table or fireplace instead."
+},
+{
+"id": "n0348-3",
+"v": "word",
+"when": "first",
+"why": "New chairs are tall oak, not thin; music from the next room is also an old sight."
+}
+]
+}

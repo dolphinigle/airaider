@@ -1,0 +1,24 @@
+{
+"n": 20,
+"done": 20,
+"bad": [
+{
+"id": "n0263-1",
+"v": "word",
+"when": "both",
+"why": "Yard now punishes thralls, not drilling mercs; \"merc's stomach\" should be a thrall's, and \"on\" becomes \"in\"."
+},
+{
+"id": "n0263-2",
+"v": "word",
+"when": "second",
+"why": "\"an Iron Yard\" breaks with plural Punishment Grounds; iron gate should become a new sight, like the walking wheel."
+},
+{
+"id": "n0263-3",
+"v": "rewrite",
+"when": "first",
+"why": "Rests on mercs drilling to a whistle; Harsh Discipline Yard is thrall punishment, with no drill."
+}
+]
+}

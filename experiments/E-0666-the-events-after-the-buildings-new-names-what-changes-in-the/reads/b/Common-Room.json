@@ -1,0 +1,24 @@
+{
+"n": 52,
+"done": 52,
+"bad": [
+{
+"id": "n0245-1",
+"v": "word",
+"when": "first",
+"why": "The Lively Common Room's stage has a harp and drums, not a fiddle; swap the instrument."
+},
+{
+"id": "n0245-2",
+"v": "rewrite",
+"when": "second",
+"why": "The Lounge is no playhouse: it has couches, card tables and a magician's table, no plays or front row."
+},
+{
+"id": "n0245-3",
+"v": "word",
+"when": "first",
+"why": "The new stage has a harp and drums, so the named fiddle must change; the drum still works."
+}
+]
+}

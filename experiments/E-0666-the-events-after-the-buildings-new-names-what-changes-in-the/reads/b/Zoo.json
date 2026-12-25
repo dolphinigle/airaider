@@ -1,0 +1,66 @@
+{
+"n": 60,
+"done": 60,
+"bad": [
+{
+"id": "e1098-1",
+"v": "word",
+"when": "first",
+"why": "Title \"The Zoo Wakes Up\" breaks with a plural name: \"The Beast Pens Wakes Up\"."
+},
+{
+"id": "e1513-4",
+"v": "word",
+"when": "first",
+"why": "\"Our Zoo keeper\" uses the old name as a trade; \"Our Beast Pens keeper\" reads wrong."
+},
+{
+"id": "e2040-4",
+"v": "word",
+"when": "first",
+"why": "\"our Zoo keeper\" uses the old name as a trade; \"our Beast Pens keeper\" reads wrong."
+},
+{
+"id": "e4773-1",
+"v": "word",
+"when": "first",
+"why": "\"the Zoo earns\" breaks with a plural name: \"the Beast Pens earns\"."
+},
+{
+"id": "e4773-2",
+"v": "word",
+"when": "first",
+"why": "\"the Zoo is full\" breaks with a plural name: \"the Beast Pens is full\"."
+},
+{
+"id": "e4773-3",
+"v": "word",
+"when": "first",
+"why": "\"our Zoo keeper\" uses the old name as a trade; \"our Beast Pens keeper\" reads wrong."
+},
+{
+"id": "e4773-4",
+"v": "word",
+"when": "first",
+"why": "\"the Zoo earns far more\" breaks with a plural name: \"the Beast Pens earns\"."
+},
+{
+"id": "n0287-1",
+"v": "rewrite",
+"when": "first",
+"why": "Moment rests on moats replacing bars, but Exotic Beast Pens has iron bars and no moats."
+},
+{
+"id": "n0287-2",
+"v": "word",
+"when": "both",
+"why": "Grammar breaks with the plural old level name: \"Our Exotic Beast Pens is now a Menagerie\"."
+},
+{
+"id": "n0287-3",
+"v": "rewrite",
+"when": "first",
+"why": "Bear jumps into a moat, but Exotic Beast Pens has iron bars and no moats."
+}
+]
+}

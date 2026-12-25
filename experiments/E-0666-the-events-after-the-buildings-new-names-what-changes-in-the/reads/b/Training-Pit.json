@@ -1,0 +1,72 @@
+{
+"n": 52,
+"done": 52,
+"bad": [
+{
+"id": "e0901-2",
+"v": "word",
+"when": "both",
+"why": "\"trains our fighters\" there is wrong; the trainer now teaches thralls and captives in this building"
+},
+{
+"id": "e1026-4",
+"v": "rewrite",
+"when": "first",
+"why": "An open yard is not dark, so an hour out in the sun is no reward; title says Pit"
+},
+{
+"id": "e2410-1",
+"v": "word",
+"when": "second",
+"why": "\"Masterwork Drill\" no longer exists; the upgrade is now Masterwork Weapons"
+},
+{
+"id": "e2410-2",
+"v": "word",
+"when": "second",
+"why": "\"Masterwork Drill\" no longer exists; the upgrade is now Masterwork Weapons"
+},
+{
+"id": "e2410-4",
+"v": "word",
+"when": "second",
+"why": "\"Masterwork Drill\" no longer exists; the upgrade is now Masterwork Weapons"
+},
+{
+"id": "e3247-3",
+"v": "word",
+"when": "first",
+"why": "\"called him down into\" does not fit a level yard"
+},
+{
+"id": "e3934-3",
+"v": "word",
+"when": "first",
+"why": "Title says \"Pit\", but the building is a yard at these levels"
+},
+{
+"id": "n0038-1",
+"v": "word",
+"when": "first",
+"why": "New building is a flat dirt yard: \"Pit\" in title, \"fresh sand\" and \"climbed out\" are wrong"
+},
+{
+"id": "n0145-1",
+"v": "word",
+"when": "first",
+"why": "Harsh yard has no seats above bars; use the climbing wall instead, the iron gates still fit"
+},
+{
+"id": "n0145-2",
+"v": "rewrite",
+"when": "second",
+"why": "Level 4 is now a Training Pit with weapon racks; no beast roars behind a gate"
+},
+{
+"id": "n0145-3",
+"v": "word",
+"when": "first",
+"why": "No cage at level 3; \"cage door\" must become the yard's iron gates"
+}
+]
+}

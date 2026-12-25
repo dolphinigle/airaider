@@ -1,0 +1,108 @@
+{
+"n": 66,
+"done": 66,
+"bad": [
+{
+"id": "e0509-2",
+"v": "rewrite",
+"when": "both",
+"why": "Riders charge and horses trample weapons at the building, which is now an indoor hall."
+},
+{
+"id": "e1206-2",
+"v": "rewrite",
+"when": "both",
+"why": "Sparring now happens in an indoor roped ring, so no rain, mud or wet ground."
+},
+{
+"id": "e1363-2",
+"v": "rewrite",
+"when": "both",
+"why": "Mercs lie in the building's grass watching clouds; it is now indoors with a floor and roof."
+},
+{
+"id": "e1363-3",
+"v": "word",
+"when": "both",
+"why": "\"on our Training Hall/War Academy\" breaks; needs \"in\", and \"come out\" should be \"come in\"."
+},
+{
+"id": "e1409-1",
+"v": "word",
+"when": "both",
+"why": "\"on our Training Hall/War Academy\" is wrong; needs \"in\" or \"at\"."
+},
+{
+"id": "e1409-2",
+"v": "word",
+"when": "both",
+"why": "\"On our Training Hall/War Academy\" is wrong; needs \"In\" or \"At\"."
+},
+{
+"id": "e1409-3",
+"v": "word",
+"when": "both",
+"why": "\"on the Training Hall/War Academy\" is wrong; needs \"in\" or \"at\"."
+},
+{
+"id": "e1409-4",
+"v": "word",
+"when": "both",
+"why": "\"on our Training Hall/War Academy\" is wrong; needs \"in\" or \"at\"."
+},
+{
+"id": "e1703-2",
+"v": "rewrite",
+"when": "both",
+"why": "The lesson at the building is soaked by rain, but it is now held indoors."
+},
+{
+"id": "e3636-1",
+"v": "word",
+"when": "both",
+"why": "\"mercs on our Training Hall/War Academy\" is wrong; needs \"in\" or \"at\"."
+},
+{
+"id": "e3636-2",
+"v": "word",
+"when": "both",
+"why": "\"mercs on our Training Hall/War Academy\" is wrong; needs \"in\" or \"at\"."
+},
+{
+"id": "e3636-3",
+"v": "word",
+"when": "both",
+"why": "\"on our Training Hall/War Academy\" is wrong; needs \"in\" or \"at\"."
+},
+{
+"id": "e3636-4",
+"v": "word",
+"when": "both",
+"why": "\"On our Training Hall/War Academy\" is wrong; needs \"In\" or \"At\"."
+},
+{
+"id": "e4155-4",
+"v": "rewrite",
+"when": "both",
+"why": "Flooding the ground into deep mud makes no sense in an indoor hall with a built floor."
+},
+{
+"id": "e4483-4",
+"v": "rewrite",
+"when": "both",
+"why": "Mercs are called to the building to practise in the rain, but it is now indoors."
+},
+{
+"id": "n0120-1",
+"v": "word",
+"when": "first",
+"why": "The sword lands in the grass, but the Masters' Training Hall is indoors with a stone strip."
+},
+{
+"id": "n0389-1",
+"v": "word",
+"when": "first",
+"why": "The new Training Hall has chalk marks on planks, not painted lines."
+}
+]
+}

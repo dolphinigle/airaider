@@ -1,0 +1,24 @@
+{
+"n": 56,
+"done": 56,
+"bad": [
+{
+"id": "n0098-1",
+"v": "word",
+"when": "first",
+"why": "Knights' Weapon Room has no rows of polished mail; name its swords or shield for the reflection."
+},
+{
+"id": "n0098-2",
+"v": "word",
+"when": "second",
+"why": "New Armory shows two lines of armor suits, not hundreds of swords; swap the gleaming sight."
+},
+{
+"id": "n0098-3",
+"v": "rewrite",
+"when": "first",
+"why": "Toppling row of armour stands is the whole joke; Knights' Weapon Room has swords and racks, no armour rows."
+}
+]
+}

@@ -1,0 +1,24 @@
+{
+"n": 20,
+"done": 20,
+"bad": [
+{
+"id": "n0263-1",
+"v": "word",
+"when": "both",
+"why": "\"on our\" must be \"in our\"; the silent line should be thralls, not drilling mercs"
+},
+{
+"id": "n0263-2",
+"v": "word",
+"when": "both",
+"why": "\"an Iron Yard\" becomes \"an Punishment Grounds\"; the article breaks, and the iron gate only suited the old name"
+},
+{
+"id": "n0263-3",
+"v": "rewrite",
+"when": "both",
+"why": "Rests on mercs drilling to a whistle; the Harsh Discipline Yard punishes thralls and has no drill"
+}
+]
+}

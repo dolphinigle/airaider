@@ -1,0 +1,90 @@
+{
+"n": 68,
+"done": 68,
+"bad": [
+{
+"id": "e0706-2",
+"v": "word",
+"when": "both",
+"why": "\"Took blankets up our Guard Post/Battlements\" reads broken; needs \"up to\" or \"up onto\"."
+},
+{
+"id": "e2735-1",
+"v": "word",
+"when": "both",
+"why": "The upgrade is now a Brick Wall; \"bricks from the battlements\" should be \"from the wall\"."
+},
+{
+"id": "e2735-2",
+"v": "word",
+"when": "both",
+"why": "Bricks \"meant for the battlements\" should be for the wall; the upgrade is now Brick Wall."
+},
+{
+"id": "e2735-3",
+"v": "word",
+"when": "both",
+"why": "\"Its brick battlements\" should be \"brick wall\"; Battlements having battlements clashes, and \"its\" breaks with the plural."
+},
+{
+"id": "e2735-4",
+"v": "word",
+"when": "both",
+"why": "\"Leaned over the battlements\" should be \"the wall\"; with the second name it repeats itself."
+},
+{
+"id": "e3669-4",
+"v": "word",
+"when": "both",
+"why": "\"Carried a blanket up the Guard Post/Battlements\" reads broken; needs \"up to\" or \"up onto\"."
+},
+{
+"id": "e3736-4",
+"v": "word",
+"when": "both",
+"why": "The title still says \"the Tower\", but the building is no longer a tower."
+},
+{
+"id": "e4038-3",
+"v": "word",
+"when": "both",
+"why": "\"Set off the signal fires\" suits rockets; now one great fire in a basket, so \"lit the signal fire\"."
+},
+{
+"id": "e4038-4",
+"v": "rewrite",
+"when": "both",
+"why": "The story rests on signal fires that bang like fireworks; now it is a quiet fire in a basket."
+},
+{
+"id": "e5214-1",
+"v": "word",
+"when": "both",
+"why": "The title still says \"the Tower\", but the building is no longer a tower."
+},
+{
+"id": "n0176-1",
+"v": "rewrite",
+"when": "first",
+"why": "The moment is about flashing a signal mirror; the Castle Guard Post has a signal fire, no mirror."
+},
+{
+"id": "n0176-2",
+"v": "word",
+"when": "second",
+"why": "\"Grown into an Battlements\" breaks the grammar, and the title still says \"the Tower\"."
+},
+{
+"id": "n0176-3",
+"v": "rewrite",
+"when": "first",
+"why": "The cat chases the big mirror's spot of light; the Castle Guard Post has no mirror."
+},
+{
+"id": "n0274-1",
+"v": "word",
+"when": "both",
+"why": "An open plank lookout or battlements has no \"narrow window\"; \"Battlements is finished\" also breaks the grammar."
+}
+]
+}

@@ -1,0 +1,84 @@
+{
+"n": 52,
+"done": 52,
+"bad": [
+{
+"id": "e0901-2",
+"v": "word",
+"when": "first",
+"why": "\"Trains our fighters in\" a Thrall Exercise Yard contradicts the name; the yard trains thralls."
+},
+{
+"id": "e1026-4",
+"v": "rewrite",
+"when": "first",
+"why": "An open yard is not dark, so leaving it for the sun makes no sense; title says Pit."
+},
+{
+"id": "e2410-1",
+"v": "word",
+"when": "second",
+"why": "\"Masterwork Drill\" is the old upgrade name; it is now Masterwork Weapons."
+},
+{
+"id": "e2410-2",
+"v": "word",
+"when": "second",
+"why": "\"Masterwork Drill\" is the old upgrade name; it is now Masterwork Weapons."
+},
+{
+"id": "e2410-4",
+"v": "word",
+"when": "second",
+"why": "\"Masterwork Drill\" is the old upgrade name; it is now Masterwork Weapons."
+},
+{
+"id": "e3247-3",
+"v": "word",
+"when": "first",
+"why": "\"Called him down into\" fits a pit, not a level yard."
+},
+{
+"id": "e3934-3",
+"v": "word",
+"when": "first",
+"why": "Title says \"in the Pit\", but the building is a yard at levels 1 to 3."
+},
+{
+"id": "e3987-2",
+"v": "rewrite",
+"when": "first",
+"why": "The weapons upgrade comes at level 3, a grey stone yard, which cannot turn to mud."
+},
+{
+"id": "e4346-4",
+"v": "word",
+"when": "first",
+"why": "Cancelling the mercs' training implies the Thrall Exercise Yard regularly trains mercs, not thralls."
+},
+{
+"id": "n0038-1",
+"v": "word",
+"when": "first",
+"why": "New building is a packed dirt yard: \"Pit\", \"fresh sand\" and \"climbed out\" do not fit."
+},
+{
+"id": "n0145-1",
+"v": "rewrite",
+"when": "first",
+"why": "The Harsh Thrall Exercise Yard has no cage bars or spectator seats above, which the moment rests on."
+},
+{
+"id": "n0145-2",
+"v": "rewrite",
+"when": "second",
+"why": "The new level 4 is a Training Pit with fine weapons; no beast roars behind a gate."
+},
+{
+"id": "n0145-3",
+"v": "word",
+"when": "first",
+"why": "No cage now; \"cage door\" should become one of the yard's iron gates."
+}
+]
+}

@@ -1,0 +1,18 @@
+{
+"n": 84,
+"done": 84,
+"bad": [
+{
+"id": "n0300-1",
+"v": "rewrite",
+"when": "first",
+"why": "Hearth already came with Hearty Mess Hall; Great Mess Hall brings no new hearth to dry boots beside."
+},
+{
+"id": "n0300-3",
+"v": "rewrite",
+"when": "first",
+"why": "Moment rests on a new hearth, but Great Mess Hall adds none; the hearth belongs to level 2."
+}
+]
+}

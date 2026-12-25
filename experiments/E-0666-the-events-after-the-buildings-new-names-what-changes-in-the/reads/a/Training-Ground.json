@@ -1,0 +1,102 @@
+{
+"n": 66,
+"done": 66,
+"bad": [
+{
+"id": "e0509-2",
+"v": "word",
+"when": "both",
+"why": "Horses charge through an indoor hall; move the lesson outside, e.g. \"Outside the\" instead of \"At the\"."
+},
+{
+"id": "e1206-2",
+"v": "rewrite",
+"when": "both",
+"why": "The sparring ring is indoors now, so rain and mud cannot make the fighters slip."
+},
+{
+"id": "e1363-2",
+"v": "rewrite",
+"when": "both",
+"why": "Mercs lie in the building's grass watching clouds; it is now an indoor hall with a floor."
+},
+{
+"id": "e1363-3",
+"v": "word",
+"when": "both",
+"why": "\"on our Training Hall/War Academy\" must be \"in our\"."
+},
+{
+"id": "e1409-1",
+"v": "word",
+"when": "both",
+"why": "\"on our Training Hall/War Academy\" must be \"in our\" or \"at our\"."
+},
+{
+"id": "e1409-2",
+"v": "word",
+"when": "both",
+"why": "\"On our Training Hall/War Academy\" must be \"In our\" or \"At our\"."
+},
+{
+"id": "e1409-3",
+"v": "word",
+"when": "both",
+"why": "\"on the Training Hall/War Academy\" must be \"in the\" or \"at the\"."
+},
+{
+"id": "e1409-4",
+"v": "word",
+"when": "both",
+"why": "\"on our Training Hall/War Academy\" must be \"in our\" or \"at our\"."
+},
+{
+"id": "e1703-2",
+"v": "rewrite",
+"when": "both",
+"why": "Lesson is indoors now, so rain would not threaten it or give the trainer a fever."
+},
+{
+"id": "e3636-1",
+"v": "word",
+"when": "both",
+"why": "\"The mercs on our Training Hall/War Academy\" must be \"in our\" or \"at our\"."
+},
+{
+"id": "e3636-2",
+"v": "word",
+"when": "both",
+"why": "\"Two mercs on our Training Hall/War Academy\" must be \"in our\" or \"at our\"."
+},
+{
+"id": "e3636-3",
+"v": "word",
+"when": "both",
+"why": "\"a manual on our Training Hall/War Academy\" must be \"in our\" or \"at our\"."
+},
+{
+"id": "e3636-4",
+"v": "word",
+"when": "both",
+"why": "\"On our Training Hall/War Academy\" must be \"In our\" or \"At our\"."
+},
+{
+"id": "e4155-4",
+"v": "rewrite",
+"when": "both",
+"why": "Flooding an indoor hall with plank or stone floors makes no deep mud to fight in."
+},
+{
+"id": "e4483-4",
+"v": "word",
+"when": "both",
+"why": "Practice is indoors now; drop \"in the rain\" from text and title, the lost evening still works."
+},
+{
+"id": "n0120-1",
+"v": "word",
+"when": "first",
+"why": "No grass in the Masters' Training Hall; the sword should land on the stone floor or strip."
+}
+]
+}

@@ -1,0 +1,36 @@
+{
+"n": 80,
+"done": 80,
+"bad": [
+{
+"id": "e0853-4",
+"v": "word",
+"when": "both",
+"why": "The dock lies on an underground river, so a seal cannot sleep there in the sun."
+},
+{
+"id": "e4701-4",
+"v": "word",
+"when": "both",
+"why": "No sunrise is visible underground; they must row out of the tunnel, not just a little way."
+},
+{
+"id": "e4917-1",
+"v": "word",
+"when": "both",
+"why": "Mercs sit in the sun at the dock, but it is on an underground river."
+},
+{
+"id": "n0161-1",
+"v": "rewrite",
+"when": "first",
+"why": "Joke needs a first ship still on land; the Merchant Dock's cargo ship is moored in the water."
+},
+{
+"id": "n0161-3",
+"v": "word",
+"when": "first",
+"why": "Merchant Dock has a moored cargo ship, not a first ship standing there; the first came at Stone Dock."
+}
+]
+}

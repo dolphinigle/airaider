@@ -1,0 +1,54 @@
+{
+"n": 60,
+"done": 60,
+"bad": [
+{
+"id": "e3862-1",
+"v": "word",
+"when": "both",
+"why": "No separate Grand Hall inside it now; gilded chair should be a carved, cushioned hall seat."
+},
+{
+"id": "e3862-2",
+"v": "word",
+"when": "both",
+"why": "\"Grand Hall of our Great Hall\" clashes; velvet sofa should be a cushioned hall seat."
+},
+{
+"id": "e3862-3",
+"v": "rewrite",
+"when": "both",
+"why": "Rests on a gilded table in the old Grand Hall; the new upgrade is only cushioned seats."
+},
+{
+"id": "e3862-4",
+"v": "word",
+"when": "both",
+"why": "\"Grand Hall of our Great Hall\" clashes; table and chairs should become the carved hall seats."
+},
+{
+"id": "n0314-1",
+"v": "rewrite",
+"when": "first",
+"why": "Rests on a banner for every trade; the new level has only long velvet banners behind the stage."
+},
+{
+"id": "n0314-2",
+"v": "rewrite",
+"when": "second",
+"why": "Rests on a painted ceiling and crowds of merchants; the Great Hall has neither."
+},
+{
+"id": "n0314-3",
+"v": "rewrite",
+"when": "first",
+"why": "Rests on trades swapping their own banners by the door; new velvet banners hang behind the stage."
+},
+{
+"id": "n0807-1",
+"v": "word",
+"when": "first",
+"why": "The new hall has no speaking stone; the merc could climb onto a bench instead."
+}
+]
+}

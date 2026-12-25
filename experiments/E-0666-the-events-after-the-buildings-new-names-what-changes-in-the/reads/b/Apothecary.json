@@ -1,0 +1,30 @@
+{
+"n": 62,
+"done": 62,
+"bad": [
+{
+"id": "e2249-3",
+"v": "word",
+"when": "first",
+"why": "\"showed our Herbalist how... and it is making more\": Herbalist reads as a person, so \"it\" breaks."
+},
+{
+"id": "n0026-1",
+"v": "word",
+"when": "first",
+"why": "Master Herbalist shows shelves of colored potions and small dark bottles; \"labelled jars\" should become labelled bottles."
+},
+{
+"id": "n0026-2",
+"v": "word",
+"when": "second",
+"why": "Article breaks: \"grown into a Physic House\" must become \"grown into an Apothecary\"."
+},
+{
+"id": "n0026-3",
+"v": "word",
+"when": "first",
+"why": "Master Herbalist has shelf over shelf of potions, so \"jars\" up to the ceiling should be potion bottles."
+}
+]
+}

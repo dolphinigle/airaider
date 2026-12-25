@@ -1,0 +1,24 @@
+{
+"n": 24,
+"done": 24,
+"bad": [
+{
+"id": "n0592-2",
+"v": "word",
+"when": "first",
+"why": "Guarded Relic Room has relics on stands, not cases; slip the spoon onto a stand instead."
+},
+{
+"id": "n0592-3",
+"v": "rewrite",
+"when": "first",
+"why": "Guarded Relic Room has no glass cases; glass comes only at level 4, so nose marks fail."
+},
+{
+"id": "n0748-1",
+"v": "rewrite",
+"when": "first",
+"why": "Newly built Relic Room holds one locked chest, not shelves of tagged things to walk along."
+}
+]
+}

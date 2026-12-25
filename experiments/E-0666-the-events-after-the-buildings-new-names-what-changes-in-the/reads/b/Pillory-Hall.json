@@ -1,0 +1,90 @@
+{
+"n": 56,
+"done": 56,
+"bad": [
+{
+"id": "e0214-4",
+"v": "word",
+"when": "second",
+"why": "Pillory Square has one tall hardwood pillory, not several new pillories; make it singular."
+},
+{
+"id": "e1054-1",
+"v": "word",
+"when": "second",
+"why": "Dogs \"got in\" does not fit an open square; say they got at the clubs."
+},
+{
+"id": "e1327-3",
+"v": "word",
+"when": "second",
+"why": "Nobody can be locked in an open square; lock him in the pillory there."
+},
+{
+"id": "e1767-2",
+"v": "word",
+"when": "both",
+"why": "An outdoor yard or square has no wet floor; use wet stones or ground, title too."
+},
+{
+"id": "e2109-4",
+"v": "word",
+"when": "both",
+"why": "An open yard or square has no door; hang the chains on a post or at the entrance."
+},
+{
+"id": "e2552-1",
+"v": "word",
+"when": "second",
+"why": "Thieves cannot be locked in an open square; lock them in the pillory side by side."
+},
+{
+"id": "e2552-2",
+"v": "word",
+"when": "second",
+"why": "\"Locking into the Pillory Square\" fails for an open square; lock him into the pillory."
+},
+{
+"id": "e2552-4",
+"v": "word",
+"when": "both",
+"why": "An open yard or square has no doors to open; drop that phrase."
+},
+{
+"id": "e3440-2",
+"v": "word",
+"when": "both",
+"why": "No door for the notice in the title, and no \"inside\" to spend the night; use the pillory."
+},
+{
+"id": "e4348-1",
+"v": "word",
+"when": "both",
+"why": "Outdoors the pillory is torn out of the ground, not the floor."
+},
+{
+"id": "e4348-3",
+"v": "rewrite",
+"when": "first",
+"why": "At levels 2 and 3 the platform is stone, so woodworm cannot break it."
+},
+{
+"id": "e4348-4",
+"v": "rewrite",
+"when": "both",
+"why": "An outdoor yard or square has no plank floor that scrubbing could warp."
+},
+{
+"id": "n0157-1",
+"v": "word",
+"when": "first",
+"why": "The new level 1 yard has only one rough pillory, not \"one of the pillories\"."
+},
+{
+"id": "n0178-2",
+"v": "word",
+"when": "second",
+"why": "\"Taken into\" and \"came out\" suit a house, not an open square; use \"taken to\" and \"came back\"."
+}
+]
+}

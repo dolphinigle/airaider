@@ -1,0 +1,24 @@
+{
+"n": 20,
+"done": 20,
+"bad": [
+{
+"id": "n0110-1",
+"v": "rewrite",
+"when": "second",
+"why": "The moment is about a new bell; the Clean Thrall Mess has a counter and serving hatch, no bell."
+},
+{
+"id": "n0110-2",
+"v": "word",
+"when": "second",
+"why": "Thrall Dining Hall serves on real plates, not bowls; hot food already came with the Warm Thrall Mess."
+},
+{
+"id": "n0615-1",
+"v": "word",
+"when": "first",
+"why": "The newly built Thrall Mess has only a trough and straw floor, no benches bolted down."
+}
+]
+}

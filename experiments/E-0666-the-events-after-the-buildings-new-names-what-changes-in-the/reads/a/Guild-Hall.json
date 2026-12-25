@@ -1,0 +1,66 @@
+{
+"n": 60,
+"done": 60,
+"bad": [
+{
+"id": "e3862-1",
+"v": "word",
+"when": "both",
+"why": "No separate Grand Hall inside the building any more; \"Grand Hall of our Great Hall\" also clashes."
+},
+{
+"id": "e3862-2",
+"v": "word",
+"when": "both",
+"why": "No separate Grand Hall inside the building any more; set it simply in the hall itself."
+},
+{
+"id": "e3862-3",
+"v": "word",
+"when": "both",
+"why": "No separate Grand Hall inside the building any more; name only the hall itself."
+},
+{
+"id": "e3862-4",
+"v": "word",
+"when": "both",
+"why": "No separate Grand Hall inside the building any more; name only the hall itself."
+},
+{
+"id": "e4269-2",
+"v": "word",
+"when": "both",
+"why": "The building is now one open hall, so \"the same room at the\" hall no longer fits."
+},
+{
+"id": "e4775-2",
+"v": "word",
+"when": "second",
+"why": "\"Everything the Great Hall owns\" reads wrong; a hall owns nothing, so say \"everything in\" it."
+},
+{
+"id": "n0314-1",
+"v": "rewrite",
+"when": "first",
+"why": "Rests on a banner for every trade; the Stately Guild Hall has only long velvet banners behind the stage."
+},
+{
+"id": "n0314-2",
+"v": "rewrite",
+"when": "second",
+"why": "The moment is about a painted ceiling and an exchange full of merchants; the Great Hall has neither."
+},
+{
+"id": "n0314-3",
+"v": "rewrite",
+"when": "first",
+"why": "Trades quarrel over their own banners by the door; the new velvet banners hang behind the stage."
+},
+{
+"id": "n0807-1",
+"v": "word",
+"when": "first",
+"why": "The new hall has no speaking stone, only an empty plank floor and benches; use a bench."
+}
+]
+}

@@ -1,0 +1,66 @@
+{
+"n": 47,
+"done": 47,
+"bad": [
+{
+"id": "e0247-3",
+"v": "word",
+"when": "second",
+"why": "Title says bunks; the Knights' Quarters has carved beds, no bunks."
+},
+{
+"id": "e0923-1",
+"v": "word",
+"when": "second",
+"why": "Title and text say bunks; the Knights' Quarters has carved beds."
+},
+{
+"id": "e0923-4",
+"v": "word",
+"when": "second",
+"why": "Wrestling on the bunks and no bunk broken; the Knights' Quarters has carved beds."
+},
+{
+"id": "e1182-1",
+"v": "word",
+"when": "second",
+"why": "Sun moves from bunk to bunk; the Knights' Quarters has carved beds."
+},
+{
+"id": "e1182-3",
+"v": "word",
+"when": "second",
+"why": "Mercs sit on their bunks; the Knights' Quarters has carved beds and armchairs."
+},
+{
+"id": "e1182-4",
+"v": "word",
+"when": "second",
+"why": "Kittens born in a bunk; the Knights' Quarters has carved beds."
+},
+{
+"id": "e1536-1",
+"v": "word",
+"when": "second",
+"why": "Title and text say bunks; the Knights' Quarters has carved beds."
+},
+{
+"id": "n0530-1",
+"v": "rewrite",
+"when": "second",
+"why": "No separate rooms or wall between friends at level 4; Officers' Dormitory already had single beds, not bunks."
+},
+{
+"id": "n0530-2",
+"v": "word",
+"when": "first",
+"why": "Officers' Dormitory has no lockers; each merc gets a small shelf instead."
+},
+{
+"id": "n0530-3",
+"v": "rewrite",
+"when": "first",
+"why": "Old level is now the Warm Dormitory with a stove, so a always draughty room contradicts it."
+}
+]
+}

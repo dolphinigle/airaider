@@ -1,0 +1,24 @@
+{
+"n": 20,
+"done": 20,
+"bad": [
+{
+"id": "n0069-1",
+"v": "word",
+"when": "first",
+"why": "Well-Run Contracts Office has no strongbox; the heavy thing dragged in could be its big clock."
+},
+{
+"id": "n0069-2",
+"v": "word",
+"when": "second",
+"why": "Trading House has two red chairs, not a waiting bench; seat them on those."
+},
+{
+"id": "n0069-3",
+"v": "rewrite",
+"when": "first",
+"why": "The joke rests on savings locked in a strongbox, which the Well-Run Contracts Office does not have."
+}
+]
+}

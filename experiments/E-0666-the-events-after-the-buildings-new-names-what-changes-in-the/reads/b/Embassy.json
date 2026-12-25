@@ -1,0 +1,36 @@
+{
+"n": 87,
+"done": 87,
+"bad": [
+{
+"id": "e1209-1",
+"v": "word",
+"when": "first",
+"why": "\"our Envoy's Office's seal\" is a clumsy double possessive; say \"with our seal unbroken\""
+},
+{
+"id": "e1209-3",
+"v": "word",
+"when": "first",
+"why": "\"our Envoy's Office's seal\" is a clumsy double possessive; say \"did not have our seal\""
+},
+{
+"id": "e2822-4",
+"v": "word",
+"when": "first",
+"why": "Level 3 already has a round treaty table, so none needs to be brought in"
+},
+{
+"id": "n0340-1",
+"v": "rewrite",
+"when": "first",
+"why": "High Envoy's Office has one shared round treaty table, not a separate room for each people"
+},
+{
+"id": "n0340-3",
+"v": "rewrite",
+"when": "first",
+"why": "Rests on each people having its own room; High Envoy's Office is one shared treaty room"
+}
+]
+}

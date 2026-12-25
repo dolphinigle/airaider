@@ -1,0 +1,78 @@
+{
+"n": 82,
+"done": 82,
+"bad": [
+{
+"id": "e0220-3",
+"v": "word",
+"when": "first",
+"why": "Opening Hostel has only plank bunks behind a cloth screen; 'every room' should be every bunk."
+},
+{
+"id": "e0575-4",
+"v": "word",
+"when": "first",
+"why": "Small Hostel has shared bunks, no private room to pay for; say bed or night."
+},
+{
+"id": "e3404-1",
+"v": "word",
+"when": "first",
+"why": "New Hostel is one bunk room; no 'first room', 'upstairs' or coming down."
+},
+{
+"id": "e3404-3",
+"v": "word",
+"when": "first",
+"why": "New Hostel is a single bunk room, so 'downstairs' does not fit."
+},
+{
+"id": "e3404-4",
+"v": "word",
+"when": "first",
+"why": "'Innkeeper' is the old name's trade; a new Hostel has no innkeeper."
+},
+{
+"id": "e3476-2",
+"v": "word",
+"when": "first",
+"why": "'The only other inn' assumes ours is an inn too; it is a Hostel here."
+},
+{
+"id": "e3476-4",
+"v": "word",
+"when": "first",
+"why": "Small Hostel has shared bunks, not rooms; 'every room' should be every bed."
+},
+{
+"id": "e3732-4",
+"v": "word",
+"when": "first",
+"why": "Small Hostel has shared bunks, not rooms for a rich family; say every bed."
+},
+{
+"id": "n0339-1",
+"v": "rewrite",
+"when": "first",
+"why": "Moment rests on coaches stopping daily; a Mercenary Hostel is no coach stop."
+},
+{
+"id": "n0339-3",
+"v": "rewrite",
+"when": "first",
+"why": "Nap in a stopped coach needs a Coaching Inn; Mercenary Hostel has no coaches."
+},
+{
+"id": "n0449-1",
+"v": "word",
+"when": "first",
+"why": "Small Hostel has shared bunks, not rooms to rent; say they rented the whole place."
+},
+{
+"id": "n0564-1",
+"v": "word",
+"when": "first",
+"why": "Small Hostel has shared bunks; 'most rooms are empty' should be most beds."
+}
+]
+}

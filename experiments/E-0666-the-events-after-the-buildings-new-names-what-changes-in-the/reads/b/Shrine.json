@@ -1,0 +1,72 @@
+{
+"n": 106,
+"done": 106,
+"bad": [
+{
+"id": "e0324-1",
+"v": "word",
+"when": "second",
+"why": "The upgrade is now Holy Oils in silver jars, so \"holy lotion\" should be \"holy oil\"."
+},
+{
+"id": "e0324-2",
+"v": "word",
+"when": "second",
+"why": "The upgrade is now Holy Oils in silver jars, so \"holy lotion\" should be \"holy oil\"."
+},
+{
+"id": "e0324-3",
+"v": "word",
+"when": "second",
+"why": "The upgrade is now Holy Oils in silver jars, so \"holy lotion\" should be \"holy oil\"."
+},
+{
+"id": "e0324-4",
+"v": "word",
+"when": "second",
+"why": "The upgrade is now Holy Oils; \"lotion\" in title and text should be \"oil\"."
+},
+{
+"id": "e2379-1",
+"v": "rewrite",
+"when": "both",
+"why": "Vestments are now Priests' Robes, worn by priests; the joke needs robes handed out to mercs."
+},
+{
+"id": "e2379-2",
+"v": "rewrite",
+"when": "both",
+"why": "The robes now belong to the priests; mercs no longer have their own vestments to decorate."
+},
+{
+"id": "e2379-3",
+"v": "rewrite",
+"when": "both",
+"why": "Only priests wear the robes now, so mercs and captain are not all dressed the same."
+},
+{
+"id": "e2379-4",
+"v": "rewrite",
+"when": "both",
+"why": "The robes are now for priests, not clean clothes given to muddy mercs at the door."
+},
+{
+"id": "n0249-1",
+"v": "rewrite",
+"when": "first",
+"why": "Holy Shrine brings holy water, colored glass and incense burners, not a choir; the joke needs one."
+},
+{
+"id": "n0249-2",
+"v": "rewrite",
+"when": "second",
+"why": "The new Temple is lit by many candles; no light from nowhere makes them needless."
+},
+{
+"id": "n0249-3",
+"v": "rewrite",
+"when": "first",
+"why": "Holy Shrine has no choir of its own, and the whole moment is the choir's first song."
+}
+]
+}

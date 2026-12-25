@@ -1,0 +1,72 @@
+{
+"n": 106,
+"done": 106,
+"bad": [
+{
+"id": "e0324-1",
+"v": "word",
+"when": "second",
+"why": "Upgrade is now Holy Oils in silver jars; \"holy lotion\" should be holy oil."
+},
+{
+"id": "e0324-2",
+"v": "word",
+"when": "second",
+"why": "Upgrade is now Holy Oils; \"holy lotion was rubbed in\" should say holy oil."
+},
+{
+"id": "e0324-3",
+"v": "word",
+"when": "second",
+"why": "Upgrade is now Holy Oils; \"rubbed with holy lotion\" should say holy oil."
+},
+{
+"id": "e0324-4",
+"v": "word",
+"when": "second",
+"why": "Upgrade is now Holy Oils; \"lotion\" in title and text should be oil."
+},
+{
+"id": "e2379-1",
+"v": "rewrite",
+"when": "both",
+"why": "Robes are now the priests' own; the joke rests on mercs being handed vestments."
+},
+{
+"id": "e2379-2",
+"v": "rewrite",
+"when": "both",
+"why": "Mercs no longer have vestments to wear or decorate; the robes belong to the priests."
+},
+{
+"id": "e2379-3",
+"v": "rewrite",
+"when": "both",
+"why": "Story needs everybody in the same vestment; now only priests wear robes."
+},
+{
+"id": "e2379-4",
+"v": "rewrite",
+"when": "both",
+"why": "Mercs are given clean vestments at the door; the robes are now for priests only."
+},
+{
+"id": "n0249-1",
+"v": "rewrite",
+"when": "first",
+"why": "Moment is about a new choir; Holy Shrine brings holy water, colored glass and incense instead."
+},
+{
+"id": "n0249-2",
+"v": "rewrite",
+"when": "second",
+"why": "New Temple is lit by many candles; no light from nowhere that makes candles needless."
+},
+{
+"id": "n0249-3",
+"v": "rewrite",
+"when": "first",
+"why": "Moment is the new choir's first song; Holy Shrine has no choir."
+}
+]
+}

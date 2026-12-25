@@ -1,0 +1,114 @@
+{
+"n": 66,
+"done": 66,
+"bad": [
+{
+"id": "e0212-1",
+"v": "word",
+"when": "both",
+"why": "\"the tower made more\" still calls the building a tower"
+},
+{
+"id": "e0212-2",
+"v": "word",
+"when": "both",
+"why": "Title's stairs and \"climbing up to\" assume a tall tower; visitors could simply not walk over"
+},
+{
+"id": "e0677-1",
+"v": "word",
+"when": "both",
+"why": "\"The tower makes more\" still calls the building a tower"
+},
+{
+"id": "e0677-3",
+"v": "word",
+"when": "both",
+"why": "\"the tower makes more\" still calls the building a tower"
+},
+{
+"id": "e0871-3",
+"v": "word",
+"when": "both",
+"why": "Chase \"up and down the stairs\" belongs to a tower, not a single room"
+},
+{
+"id": "e1636-3",
+"v": "rewrite",
+"when": "both",
+"why": "The whole moment is sitting on a tower's round stairs, which are gone; title says Tower too"
+},
+{
+"id": "e1636-4",
+"v": "rewrite",
+"when": "both",
+"why": "Rests on a tall tower top rising above the fog; the building is no longer a tower"
+},
+{
+"id": "e2445-1",
+"v": "word",
+"when": "both",
+"why": "\"The men up there\" and \"the tower makes\" still describe a tower"
+},
+{
+"id": "e2445-2",
+"v": "word",
+"when": "both",
+"why": "\"the tower makes far more\" still calls the building a tower"
+},
+{
+"id": "e2445-4",
+"v": "word",
+"when": "both",
+"why": "\"the mercs up there\" and \"the tower makes more\" still describe a tower"
+},
+{
+"id": "e3501-1",
+"v": "word",
+"when": "both",
+"why": "Upgrade is now a magic circle on the floor, not a sigil on the wall"
+},
+{
+"id": "e3501-2",
+"v": "word",
+"when": "both",
+"why": "Sigils are now one inked magic circle; title and \"new sigils\" must change"
+},
+{
+"id": "e3501-3",
+"v": "word",
+"when": "both",
+"why": "\"Sigils on the walls\" should be the magic circle inked on the floor"
+},
+{
+"id": "e3501-4",
+"v": "word",
+"when": "both",
+"why": "Helper should scrub the floor and its magic circle, not walls with sigils"
+},
+{
+"id": "e3962-2",
+"v": "word",
+"when": "both",
+"why": "Title \"Snow Inside the Tower\" still calls the building a tower"
+},
+{
+"id": "e3962-4",
+"v": "word",
+"when": "both",
+"why": "The stairs in title and text belong to a tower; the floor could freeze instead"
+},
+{
+"id": "n0043-2",
+"v": "word",
+"when": "second",
+"why": "Sanctum does not catch lightning like a spire; it holds lightning in glass on a stand"
+},
+{
+"id": "n0043-3",
+"v": "rewrite",
+"when": "first",
+"why": "Joke rests on a high tower climb; a Master Mage's Study has no very top"
+}
+]
+}

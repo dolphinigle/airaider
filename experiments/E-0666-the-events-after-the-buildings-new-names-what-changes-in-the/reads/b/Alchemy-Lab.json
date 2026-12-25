@@ -1,0 +1,24 @@
+{
+"n": 68,
+"done": 68,
+"bad": [
+{
+"id": "n0083-1",
+"v": "word",
+"when": "first",
+"why": "Advanced Alchemy Lab has coils of glass tubes, not shining copper coils."
+},
+{
+"id": "n0083-3",
+"v": "rewrite",
+"when": "first",
+"why": "Joke rests on mirror-shiny new copper coils; the Advanced Alchemy Lab's coils are glass tubes full of colors."
+},
+{
+"id": "n0477-2",
+"v": "word",
+"when": "second",
+"why": "\"an Alchemy Lab\" becomes \"an Laboratory\"; the article breaks."
+}
+]
+}

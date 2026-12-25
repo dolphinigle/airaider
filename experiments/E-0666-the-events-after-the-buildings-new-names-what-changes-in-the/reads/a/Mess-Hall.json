@@ -1,0 +1,18 @@
+{
+"n": 84,
+"done": 84,
+"bad": [
+{
+"id": "n0300-1",
+"v": "rewrite",
+"when": "first",
+"why": "Hearth already came with Hearty Mess Hall; Great Mess Hall's new sights are oak table, bread, jerky, pickles."
+},
+{
+"id": "n0300-3",
+"v": "rewrite",
+"when": "first",
+"why": "Moment rests on a new hearth, but the hearth came a level earlier, not with Great Mess Hall."
+}
+]
+}

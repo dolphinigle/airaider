@@ -1,0 +1,36 @@
+{
+"n": 56,
+"done": 56,
+"bad": [
+{
+"id": "e2131-4",
+"v": "word",
+"when": "first",
+"why": "Title says \"the Chamber\", but the building is called Torture Room at levels 1 to 3."
+},
+{
+"id": "e4868-1",
+"v": "rewrite",
+"when": "second",
+"why": "A copper coil spitting small sparks in a cellar cannot light the whole yard blue like lightning."
+},
+{
+"id": "e4868-2",
+"v": "word",
+"when": "second",
+"why": "\"Lightning\" that \"strikes\" is now a copper coil with small sparks; name the coil instead."
+},
+{
+"id": "e4868-3",
+"v": "word",
+"when": "second",
+"why": "\"Lightning\" is now a small sparking coil; a bang shaking the whole fort is too much."
+},
+{
+"id": "e4868-4",
+"v": "word",
+"when": "second",
+"why": "\"Lightning\" is now a copper coil spitting small sparks; the guard should stand too close to the coil."
+}
+]
+}

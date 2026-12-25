@@ -1,0 +1,18 @@
+{
+"n": 64,
+"done": 64,
+"bad": [
+{
+"id": "n0250-2",
+"v": "word",
+"when": "second",
+"why": "New Tavern shows no brass; its sights are a dark bar, mirror, colored bottles and silver bucket."
+},
+{
+"id": "n0250-3",
+"v": "rewrite",
+"when": "first",
+"why": "The earlier Cozy Taproom already has a stone hearth, so it was not cold, and fire is not new."
+}
+]
+}

@@ -1,0 +1,66 @@
+{
+"n": 70,
+"done": 70,
+"bad": [
+{
+"id": "e2615-1",
+"v": "rewrite",
+"when": "first",
+"why": "Whole moment is tending the still all night; stills only appear at level 4."
+},
+{
+"id": "e2615-2",
+"v": "rewrite",
+"when": "first",
+"why": "Rests on scrubbing an old, sooty still; the small Brewhouse has no still."
+},
+{
+"id": "e2615-4",
+"v": "word",
+"when": "first",
+"why": "\"Out of the still\" names a still the small Brewhouse lacks; the advice story holds without it."
+},
+{
+"id": "e5228-1",
+"v": "rewrite",
+"when": "both",
+"why": "Brew is started with bread; the building now uses a yeast jar, not a bread starter."
+},
+{
+"id": "e5228-2",
+"v": "rewrite",
+"when": "both",
+"why": "Rests on putting bread in twice; the starter is now a yeast crock."
+},
+{
+"id": "e5228-3",
+"v": "rewrite",
+"when": "both",
+"why": "Rests on reusing wet loaves; the bread starter is gone, replaced by a yeast jar."
+},
+{
+"id": "e5228-4",
+"v": "word",
+"when": "both",
+"why": "Bread in the vats should be yeast from the jar; the blanket story still holds."
+},
+{
+"id": "e5288-1",
+"v": "rewrite",
+"when": "first",
+"why": "The still bursting is the whole story; there is no still before level 4."
+},
+{
+"id": "n0254-1",
+"v": "word",
+"when": "first",
+"why": "Great Brewhouse has a tall copper beer kettle, not a copper still."
+},
+{
+"id": "n0254-3",
+"v": "word",
+"when": "first",
+"why": "Great Brewhouse has a copper beer kettle, not a still; title and text must change."
+}
+]
+}

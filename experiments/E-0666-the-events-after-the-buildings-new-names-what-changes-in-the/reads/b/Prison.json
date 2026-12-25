@@ -1,0 +1,78 @@
+{
+"n": 39,
+"done": 39,
+"bad": [
+{
+"id": "e0051-1",
+"v": "word",
+"when": "first",
+"why": "New Prison has only one cell, so no \"cell at the far end\" away from the others."
+},
+{
+"id": "e0051-4",
+"v": "rewrite",
+"when": "first",
+"why": "Story rests on a second, special dark cell; the new Prison has just one cell, with a lamp."
+},
+{
+"id": "e0545-1",
+"v": "word",
+"when": "first",
+"why": "\"Strong locks\" do not fit a dirt cell behind a gate of tied logs."
+},
+{
+"id": "e0545-3",
+"v": "word",
+"when": "first",
+"why": "\"Thick doors\" and \"one of the cells\" contradict a single cell with a log gate."
+},
+{
+"id": "e2126-3",
+"v": "word",
+"when": "first",
+"why": "Title and text say iron doors; the new Prison has a gate of tied logs."
+},
+{
+"id": "e3890-1",
+"v": "rewrite",
+"when": "first",
+"why": "The moment is the clang of iron doors; the new Prison only has a tied log gate."
+},
+{
+"id": "e3890-3",
+"v": "word",
+"when": "first",
+"why": "No bars at level 1; he should pull at the logs of the gate, title too."
+},
+{
+"id": "e3890-4",
+"v": "word",
+"when": "first",
+"why": "\"One cell is still empty\" implies several cells; the new Prison has only one."
+},
+{
+"id": "e5250-4",
+"v": "word",
+"when": "first",
+"why": "\"Thickest walls around\" does not fit a simple dirt cell with a log gate."
+},
+{
+"id": "n0128-1",
+"v": "word",
+"when": "first",
+"why": "Iron Prison shows iron bars and a heavy lock, not a watch room."
+},
+{
+"id": "n0128-2",
+"v": "rewrite",
+"when": "second",
+"why": "Climbing over high stockade walls makes no sense in a closed Dungeon cell behind steel bars."
+},
+{
+"id": "n0128-3",
+"v": "rewrite",
+"when": "first",
+"why": "The moment is about a watch room with a stove, which the Iron Prison does not have."
+}
+]
+}

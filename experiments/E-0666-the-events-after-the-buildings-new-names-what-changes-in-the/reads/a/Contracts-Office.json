@@ -1,0 +1,24 @@
+{
+"n": 20,
+"done": 20,
+"bad": [
+{
+"id": "n0069-1",
+"v": "word",
+"when": "both",
+"why": "New level 3 has no strongbox; swap it for the big clock, in title too."
+},
+{
+"id": "n0069-2",
+"v": "word",
+"when": "second",
+"why": "Trading House seats clients on two red chairs, not a bench; change \"on the same bench\"."
+},
+{
+"id": "n0069-3",
+"v": "rewrite",
+"when": "both",
+"why": "Joke rests on savings locked in the new strongbox; the Well-Run Contracts Office has none."
+}
+]
+}

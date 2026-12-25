@@ -1,0 +1,66 @@
+{
+"n": 20,
+"done": 20,
+"bad": [
+{
+"id": "e0364-2",
+"v": "rewrite",
+"when": "both",
+"why": "Yard is an open lawn under the sky; no roof over hooks of hanging chains."
+},
+{
+"id": "e2247-2",
+"v": "word",
+"when": "both",
+"why": "Thralls rest here and nobody gives orders; \"stopped their work\" should be resting or talking."
+},
+{
+"id": "e2247-4",
+"v": "word",
+"when": "both",
+"why": "Yard is empty at night, captives are in the Prison; move it to daytime, drop torches."
+},
+{
+"id": "e3290-3",
+"v": "word",
+"when": "both",
+"why": "Captives are locked in the Prison at night; \"in the night\" and \"at sunrise\" must change."
+},
+{
+"id": "e4679-1",
+"v": "word",
+"when": "both",
+"why": "No captives are in the yard at night; the whistle must come by day or at dusk."
+},
+{
+"id": "e4679-3",
+"v": "rewrite",
+"when": "both",
+"why": "Captives rest and exercise freely here; the story needs them chained up in the yard."
+},
+{
+"id": "n0022-1",
+"v": "rewrite",
+"when": "first",
+"why": "Work bell, huts and lining up before sunrise contradict a resting court where nobody gives orders."
+},
+{
+"id": "n0022-2",
+"v": "word",
+"when": "second",
+"why": "No huts in rows or doorstep; use flower beds, pond and the swing seat for the chat."
+},
+{
+"id": "n0022-3",
+"v": "rewrite",
+"when": "first",
+"why": "No huts, nobody sleeps here at night, and the earlier level already had a roofed shelter."
+},
+{
+"id": "n0130-1",
+"v": "word",
+"when": "first",
+"why": "Yard is open to the sky; \"and a roof\" should become high walls or a tree."
+}
+]
+}

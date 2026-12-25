@@ -1,0 +1,60 @@
+{
+"n": 64,
+"done": 64,
+"bad": [
+{
+"id": "e1344-1",
+"v": "word",
+"when": "both",
+"why": "Runestone Hall no longer exists; it is now the Runestone Circle."
+},
+{
+"id": "e1344-2",
+"v": "word",
+"when": "both",
+"why": "Runestone Hall is now the Runestone Circle, not a hall."
+},
+{
+"id": "e1344-3",
+"v": "word",
+"when": "both",
+"why": "Runestone Hall is now the Runestone Circle, not a hall."
+},
+{
+"id": "e1344-4",
+"v": "word",
+"when": "both",
+"why": "Runestone Hall is now the Runestone Circle, not a hall."
+},
+{
+"id": "e2393-4",
+"v": "word",
+"when": "first",
+"why": "\"Another museum\" implies ours is a museum, but it is still called Exhibit Room."
+},
+{
+"id": "e4153-1",
+"v": "word",
+"when": "second",
+"why": "Portrait Gallery is now the Portrait Wall; \"in our Portrait Gallery\" must change."
+},
+{
+"id": "e4153-2",
+"v": "word",
+"when": "second",
+"why": "Portrait Gallery is now the Portrait Wall; pictures hang on it, not in it."
+},
+{
+"id": "e4153-3",
+"v": "word",
+"when": "second",
+"why": "Portrait Gallery is now only a Portrait Wall; he should rent the room or building."
+},
+{
+"id": "e4153-4",
+"v": "word",
+"when": "second",
+"why": "Portrait Gallery is now the Portrait Wall; the ticket wording must change."
+}
+]
+}

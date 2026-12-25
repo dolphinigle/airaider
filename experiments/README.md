@@ -543,4 +543,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0663](E-0663-a-merc-s-full-page-for-v6-first-concept-pictures/) | "A merc's full page for v6: first concept pictures" | lab | running |  | 2026-12-25 |
 | [E-0664](E-0664-place-art-the-tavern-and-the-torture-chamber-through-their-s/) | Place art: the Tavern and the Torture Chamber through their six tiers, each room drawn from scratch from its agreed concept | lab | running |  | 2026-12-25 |
 | [E-0665](E-0665-v5-redraw-on-the-v6-splash-and-sprite-method-so-a-liked-pict/) | v5 redraw on the v6 splash and sprite method, so a liked picture can go into v6 | lab | done | Yes for the writing, the prompts and the cut (checked without drawing); no picture has been drawn through the game itself yet. | 2026-12-25 |
+| [E-0666](E-0666-the-events-after-the-buildings-new-names-what-changes-in-the/) | "The events after the buildings' new names: what changes in the stories and pictures" | research | running |  | 2026-12-25 |
 <!-- index:end -->

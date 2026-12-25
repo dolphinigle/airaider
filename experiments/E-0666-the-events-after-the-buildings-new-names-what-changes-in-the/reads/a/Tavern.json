@@ -1,0 +1,24 @@
+{
+"n": 64,
+"done": 64,
+"bad": [
+{
+"id": "n0250-1",
+"v": "word",
+"when": "first",
+"why": "Fire is presented as new, but the room has had one since level 1; name another new sight."
+},
+{
+"id": "n0250-2",
+"v": "word",
+"when": "second",
+"why": "New Tavern shows no brass; the polished sight should be the mirror or silver bucket."
+},
+{
+"id": "n0250-3",
+"v": "rewrite",
+"when": "first",
+"why": "Old level is now the Cozy Taproom with a stone hearth, so it was neither cold nor fireless."
+}
+]
+}

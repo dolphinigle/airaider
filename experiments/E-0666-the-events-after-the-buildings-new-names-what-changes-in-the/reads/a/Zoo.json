@@ -1,0 +1,48 @@
+{
+"n": 60,
+"done": 60,
+"bad": [
+{
+"id": "e1098-1",
+"v": "word",
+"when": "first",
+"why": "Title \"The Beast Pens Wakes Up\" breaks grammar; the plural name needs \"Wake Up\"."
+},
+{
+"id": "e4773-1",
+"v": "word",
+"when": "first",
+"why": "\"the Beast Pens earns a great deal\" breaks grammar; the plural name needs \"earn\"."
+},
+{
+"id": "e4773-2",
+"v": "word",
+"when": "first",
+"why": "\"the Beast Pens is full all week\" breaks grammar; the plural name needs \"are\"."
+},
+{
+"id": "e4773-4",
+"v": "word",
+"when": "first",
+"why": "\"the Beast Pens earns far more\" breaks grammar; the plural name needs \"earn\"."
+},
+{
+"id": "n0287-1",
+"v": "rewrite",
+"when": "first",
+"why": "Moment rests on moats replacing bars, but Exotic Beast Pens have iron bars and no moats."
+},
+{
+"id": "n0287-2",
+"v": "word",
+"when": "second",
+"why": "\"Our Exotic Beast Pens is now a Menagerie\" breaks grammar; needs \"are now\". The long-necked beast still works."
+},
+{
+"id": "n0287-3",
+"v": "rewrite",
+"when": "first",
+"why": "Bear jumps into a moat, but Exotic Beast Pens have iron bars and no moats."
+}
+]
+}

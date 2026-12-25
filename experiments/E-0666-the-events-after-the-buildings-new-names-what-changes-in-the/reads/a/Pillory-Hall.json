@@ -1,0 +1,96 @@
+{
+"n": 56,
+"done": 56,
+"bad": [
+{
+"id": "e0214-3",
+"v": "word",
+"when": "second",
+"why": "\"The oldest pillory\" implies several, but Pillory Square has just one tall carved pillory."
+},
+{
+"id": "e0214-4",
+"v": "word",
+"when": "second",
+"why": "\"New pillories\" is plural, but Pillory Square has only one hardwood pillory."
+},
+{
+"id": "e0549-3",
+"v": "word",
+"when": "second",
+"why": "\"Key to the pillories\" is plural, but Pillory Square has only one pillory."
+},
+{
+"id": "e1327-3",
+"v": "word",
+"when": "both",
+"why": "Nobody is locked in an open yard or square; he should be locked in the pillory there."
+},
+{
+"id": "e1767-2",
+"v": "word",
+"when": "both",
+"why": "An open yard or square has no wet floor; title and text need wet stones or mud."
+},
+{
+"id": "e1767-3",
+"v": "word",
+"when": "both",
+"why": "\"Thralls in the pillories\" is plural, but levels 1 and 4 have only one pillory."
+},
+{
+"id": "e2109-4",
+"v": "word",
+"when": "both",
+"why": "An open yard or square has no door to hang chains outside; use a post or gate."
+},
+{
+"id": "e2552-1",
+"v": "word",
+"when": "both",
+"why": "Thieves cannot be locked in an open yard or square; they should be chained up there."
+},
+{
+"id": "e2552-2",
+"v": "word",
+"when": "both",
+"why": "\"Locking into\" fails for an open yard or square; lock him into the pillory there."
+},
+{
+"id": "e2552-4",
+"v": "word",
+"when": "both",
+"why": "\"Opened the doors\" contradicts an open-air yard or square, which has no doors."
+},
+{
+"id": "e3440-2",
+"v": "word",
+"when": "both",
+"why": "Notice on the door and \"spends the night inside\" do not fit an open yard or square."
+},
+{
+"id": "e4348-1",
+"v": "word",
+"when": "both",
+"why": "No floor outdoors to tear it from, and \"oldest pillory\" fails where only one stands."
+},
+{
+"id": "e4348-3",
+"v": "rewrite",
+"when": "first",
+"why": "Woodworm breaks a plank platform, but at levels 2 and 3 the stage is stone."
+},
+{
+"id": "e4348-4",
+"v": "rewrite",
+"when": "both",
+"why": "Story rests on an indoor plank floor warping; an open yard or square has none."
+},
+{
+"id": "n0157-1",
+"v": "word",
+"when": "first",
+"why": "\"One of the pillories\" is wrong: the newly built Whipping Yard has only one log pillory."
+}
+]
+}

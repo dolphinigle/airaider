@@ -1,0 +1,42 @@
+{
+"n": 21,
+"done": 21,
+"bad": [
+{
+"id": "e4466-1",
+"v": "rewrite",
+"when": "first",
+"why": "A Supply Room holds packs, rope and potions, not battle axes hanging ready to borrow."
+},
+{
+"id": "e4466-2",
+"v": "word",
+"when": "first",
+"why": "No spear racks in a Supply Room; the leak could ruin rope or padded jackets instead."
+},
+{
+"id": "e4466-3",
+"v": "rewrite",
+"when": "first",
+"why": "The contest needs a rack of spears, which the Supply Room does not have."
+},
+{
+"id": "e4466-4",
+"v": "word",
+"when": "first",
+"why": "The whetstone fits, but no swords are stored there; mercs should sharpen their own."
+},
+{
+"id": "n0098-2",
+"v": "word",
+"when": "second",
+"why": "This is the Armory growing; 'Grand Arsenal' now clashes with the other building's name, Arsenal."
+},
+{
+"id": "n0199-1",
+"v": "word",
+"when": "first",
+"why": "Bombs now lie in stone bins, not sand; 'a' must become 'an' before Adventurers' Supply Room."
+}
+]
+}

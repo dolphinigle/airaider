@@ -1,0 +1,48 @@
+{
+"n": 79,
+"done": 79,
+"bad": [
+{
+"id": "e3389-1",
+"v": "word",
+"when": "second",
+"why": "Crystal Grotto is now the Crystal Cave, and its gems are now real crystals."
+},
+{
+"id": "e3389-2",
+"v": "word",
+"when": "second",
+"why": "Crystal Grotto is now the Crystal Cave; the row of gems should be crystals."
+},
+{
+"id": "e3389-3",
+"v": "word",
+"when": "second",
+"why": "Crystal Grotto is now the Crystal Cave; the stolen gems should be crystals."
+},
+{
+"id": "e3389-4",
+"v": "word",
+"when": "second",
+"why": "Crystal Grotto is now the Crystal Cave; the stolen gems should be crystals."
+},
+{
+"id": "n0005-1",
+"v": "word",
+"when": "first",
+"why": "Fountain Garden brings one tall stone fountain among hedges, not several fountains and a lily pond."
+},
+{
+"id": "n0005-2",
+"v": "word",
+"when": "second",
+"why": "Crystal Garden has no terraces with flowers spilling down; name rare flowers by the crystal cave instead."
+},
+{
+"id": "n0005-3",
+"v": "rewrite",
+"when": "first",
+"why": "The whole joke is crossing a new lily pond; Fountain Garden brings a fountain, not a lily pond."
+}
+]
+}

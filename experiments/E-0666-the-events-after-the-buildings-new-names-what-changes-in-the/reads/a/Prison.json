@@ -1,0 +1,54 @@
+{
+"n": 39,
+"done": 39,
+"bad": [
+{
+"id": "e0545-3",
+"v": "word",
+"when": "first",
+"why": "\"Thick doors\" contradicts the level 1 cell, which has only a gate of tied logs."
+},
+{
+"id": "e2126-3",
+"v": "word",
+"when": "first",
+"why": "\"Iron doors\", also in the title, contradicts the newly opened Prison's gate of tied logs."
+},
+{
+"id": "e3890-1",
+"v": "rewrite",
+"when": "first",
+"why": "The moment rests on the sound of iron doors; the new Prison has only a tied-log gate."
+},
+{
+"id": "e3890-3",
+"v": "word",
+"when": "first",
+"why": "The new Prison has no bars, only a gate of tied logs; he should pull at the logs."
+},
+{
+"id": "e5250-4",
+"v": "word",
+"when": "first",
+"why": "\"The thickest walls around\" does not fit a newly opened dirt cell with a log gate."
+},
+{
+"id": "n0128-1",
+"v": "word",
+"when": "first",
+"why": "The Iron Prison shows iron bars and a heavy lock, not iron doors and a watch room."
+},
+{
+"id": "n0128-2",
+"v": "rewrite",
+"when": "second",
+"why": "Climbing out over high walls suits an open stockade, not a closed Dungeon cell behind steel bars."
+},
+{
+"id": "n0128-3",
+"v": "rewrite",
+"when": "first",
+"why": "The moment is about a watch room with a stove, which the Iron Prison does not have."
+}
+]
+}

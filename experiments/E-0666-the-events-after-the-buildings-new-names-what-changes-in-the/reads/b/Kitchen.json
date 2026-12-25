@@ -1,0 +1,30 @@
+{
+"n": 80,
+"done": 80,
+"bad": [
+{
+"id": "e0815-3",
+"v": "rewrite",
+"when": "first",
+"why": "Cookhouse starts with one big pot, so mocking twenty little pots and teaching one-pot cooking makes no sense."
+},
+{
+"id": "n0151-1",
+"v": "rewrite",
+"when": "first",
+"why": "Castle Cookhouse brings bread ovens, painted bowls and cheese, not a smokehouse; hams were already there a level earlier."
+},
+{
+"id": "n0151-3",
+"v": "rewrite",
+"when": "first",
+"why": "Socks smoked among hanging hams needs a smokehouse; Castle Cookhouse has bread ovens, cheese and flour instead."
+},
+{
+"id": "n0832-1",
+"v": "word",
+"when": "first",
+"why": "Newly built Cookhouse has only a pot over an open fire; ovens come at level 3."
+}
+]
+}

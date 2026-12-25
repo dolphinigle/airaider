@@ -1,0 +1,24 @@
+{
+"n": 62,
+"done": 62,
+"bad": [
+{
+"id": "n0026-1",
+"v": "word",
+"when": "first",
+"why": "Master Herbalist has shelves of colored potion bottles, not labelled jars up to the ceiling; swap jars for bottles."
+},
+{
+"id": "n0026-2",
+"v": "word",
+"when": "second",
+"why": "Article breaks: \"grown into a Physic House\" becomes \"a Apothecary\"; needs \"an\"."
+},
+{
+"id": "n0026-3",
+"v": "word",
+"when": "first",
+"why": "Master Herbalist's tall shelves hold colored potion bottles, not jars; swap the named sight."
+}
+]
+}

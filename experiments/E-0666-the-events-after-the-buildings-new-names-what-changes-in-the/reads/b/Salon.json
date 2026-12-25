@@ -1,0 +1,42 @@
+{
+"n": 62,
+"done": 62,
+"bad": [
+{
+"id": "e3345-1",
+"v": "word",
+"when": "both",
+"why": "No Perfumed Rooms any more; he should sit by the Perfume Tray and breathe in the lavender."
+},
+{
+"id": "e3345-2",
+"v": "rewrite",
+"when": "both",
+"why": "Perfumed Rooms are gone; bottles on a silver tray would not be smelled from a passing carriage."
+},
+{
+"id": "e3345-3",
+"v": "word",
+"when": "both",
+"why": "No Perfumed Rooms any more; seat the merchants beside the Perfume Tray instead."
+},
+{
+"id": "e3345-4",
+"v": "word",
+"when": "both",
+"why": "No Perfumed Rooms to sit in; he should pay to use the Perfume Tray."
+},
+{
+"id": "n0348-1",
+"v": "rewrite",
+"when": "first",
+"why": "Moment rests on music from the next room; the Nobles' Parlor offers wine tasting, not music."
+},
+{
+"id": "n0348-3",
+"v": "word",
+"when": "first",
+"why": "Nobles' Parlor has tall oak chairs, not thin ones, and no music from the next room."
+}
+]
+}

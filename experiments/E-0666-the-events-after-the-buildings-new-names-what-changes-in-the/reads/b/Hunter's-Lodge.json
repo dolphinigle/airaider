@@ -1,0 +1,72 @@
+{
+"n": 72,
+"done": 72,
+"bad": [
+{
+"id": "e0044-2",
+"v": "word",
+"when": "first",
+"why": "\"along the lodge wall\": the building is still a hut at levels 2 and 3"
+},
+{
+"id": "e0231-2",
+"v": "word",
+"when": "first",
+"why": "\"hunting for the Lodge\": short name is wrong while it is a Hunter's Hut"
+},
+{
+"id": "e0231-4",
+"v": "word",
+"when": "first",
+"why": "\"the hunter of our Lodge\": short name is wrong while it is a Hunter's Hut"
+},
+{
+"id": "e0539-1",
+"v": "word",
+"when": "first",
+"why": "\"the lodge had to hand out more jerky\": at level 3 it is still a hut"
+},
+{
+"id": "e1231-3",
+"v": "word",
+"when": "first",
+"why": "\"The lodge brought in very little\": clashes with Hunter's Hut in the same card"
+},
+{
+"id": "e1970-1",
+"v": "word",
+"when": "first",
+"why": "Title says \"Behind the Lodge\", but the building is a hut at levels 1 to 3"
+},
+{
+"id": "e2048-4",
+"v": "word",
+"when": "first",
+"why": "\"The Lodge brings in more\": clashes with Hunter's Hut in the same card"
+},
+{
+"id": "e3301-4",
+"v": "word",
+"when": "first",
+"why": "Title says \"Poachers at the Lodge\", but the building is a hut at levels 1 to 3"
+},
+{
+"id": "n0266-1",
+"v": "word",
+"when": "first",
+"why": "Antlers fit level 3, but an open-fronted hut has no door; hang them elsewhere, like the hearth"
+},
+{
+"id": "n0266-2",
+"v": "word",
+"when": "second",
+"why": "\"A ranger\" comes from the old Ranger's Hall; at the Hunter's Lodge it should be a hunter"
+},
+{
+"id": "n0266-3",
+"v": "rewrite",
+"when": "first",
+"why": "Joke needs a door to avoid and a window to climb through; the hut is open-fronted"
+}
+]
+}

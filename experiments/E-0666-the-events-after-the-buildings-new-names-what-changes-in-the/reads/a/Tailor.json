@@ -1,0 +1,24 @@
+{
+"n": 86,
+"done": 86,
+"bad": [
+{
+"id": "e1613-1",
+"v": "word",
+"when": "second",
+"why": "Title \"the Tailor's Roof\" becomes \"the Tailor's Shop's Roof\", a clumsy double possessive."
+},
+{
+"id": "e3823-2",
+"v": "word",
+"when": "both",
+"why": "Title \"at the Tailor's\" breaks: \"at the Sewing Room's\" or \"at the Tailor's Shop's\"."
+},
+{
+"id": "e4968-4",
+"v": "word",
+"when": "both",
+"why": "\"Had our Tailor measure and pin her\" uses the name as a person; a room cannot measure her."
+}
+]
+}

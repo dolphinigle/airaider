@@ -1,0 +1,90 @@
+{
+"n": 70,
+"done": 70,
+"bad": [
+{
+"id": "e2615-1",
+"v": "rewrite",
+"when": "first",
+"why": "Whole night is spent tending a still; stills only appear at level 4. Moonshine is no longer made either."
+},
+{
+"id": "e2615-2",
+"v": "rewrite",
+"when": "first",
+"why": "Scrubbing an old still, but the small building has none. Moonshine is no longer made either."
+},
+{
+"id": "e2615-3",
+"v": "word",
+"when": "both",
+"why": "Moonshine is no longer among the drinks made here; name another, such as liqueur."
+},
+{
+"id": "e2615-4",
+"v": "rewrite",
+"when": "first",
+"why": "Distiller's advice pays off at a still the small building lacks. Moonshine is no longer made either."
+},
+{
+"id": "e5228-1",
+"v": "rewrite",
+"when": "both",
+"why": "Brew is started with bread; the starter is now a yeast jar, a bubbling crock."
+},
+{
+"id": "e5228-2",
+"v": "rewrite",
+"when": "both",
+"why": "Rests on bread put in twice; the starter is now yeast from a crock."
+},
+{
+"id": "e5228-3",
+"v": "rewrite",
+"when": "both",
+"why": "Reusing wet loaves makes no sense now that a yeast jar starts the brew."
+},
+{
+"id": "e5228-4",
+"v": "word",
+"when": "both",
+"why": "Bread in the vats should be yeast; the blankets moment still holds."
+},
+{
+"id": "e5288-1",
+"v": "rewrite",
+"when": "first",
+"why": "The still bursts, but the small building has no still. Moonshine is no longer made either."
+},
+{
+"id": "e5288-2",
+"v": "word",
+"when": "both",
+"why": "Moonshine is no longer among the drinks made here; name another, such as liqueur."
+},
+{
+"id": "e5288-3",
+"v": "word",
+"when": "both",
+"why": "Stolen moonshine is no longer made here; name another drink, such as liqueur."
+},
+{
+"id": "e5288-4",
+"v": "word",
+"when": "both",
+"why": "Flooded moonshine is no longer made here; name another drink, such as liqueur."
+},
+{
+"id": "n0254-1",
+"v": "word",
+"when": "first",
+"why": "Great Brewhouse has no copper still yet; make it the tall copper beer kettle."
+},
+{
+"id": "n0254-3",
+"v": "word",
+"when": "first",
+"why": "Great Brewhouse has a copper beer kettle, not a still; change it in title and text."
+}
+]
+}

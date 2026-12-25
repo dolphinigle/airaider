@@ -1,0 +1,42 @@
+{
+"n": 122,
+"done": 122,
+"bad": [
+{
+"id": "e3666-1",
+"v": "word",
+"when": "second",
+"why": "Mandrakes now stand potted in a glasshouse; an ox pulling a planted row needs adjusting."
+},
+{
+"id": "e3666-3",
+"v": "rewrite",
+"when": "second",
+"why": "Mandrakes grow in pots inside a glasshouse, so they cannot spread under a fence."
+},
+{
+"id": "e3666-4",
+"v": "word",
+"when": "second",
+"why": "\"Mandrake bed\" contradicts potted mandrakes in a glasshouse."
+},
+{
+"id": "n0034-1",
+"v": "rewrite",
+"when": "first",
+"why": "Trees already came with Orchard Farm; Bountiful Farm brings walled beds, barn and plow, not new tree rows."
+},
+{
+"id": "n0034-3",
+"v": "word",
+"when": "first",
+"why": "\"With rows of trees\" is no longer the new sight; name flax beds or barn, keep the apple."
+},
+{
+"id": "n0437-1",
+"v": "word",
+"when": "first",
+"why": "A new level 1 Farm has only a log tool shed; the barn comes at level 3."
+}
+]
+}

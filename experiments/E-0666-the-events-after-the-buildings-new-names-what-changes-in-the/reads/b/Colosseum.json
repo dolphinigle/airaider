@@ -1,0 +1,36 @@
+{
+"n": 60,
+"done": 60,
+"bad": [
+{
+"id": "e0266-2",
+"v": "word",
+"when": "first",
+"why": "\"Our Arena's arena\" repeats the name; say \"onto the sand of our Arena\"."
+},
+{
+"id": "e2355-1",
+"v": "rewrite",
+"when": "first",
+"why": "Level 1 is a dirt ring in a rough log fence; no echo would return from every side."
+},
+{
+"id": "e2355-2",
+"v": "word",
+"when": "first",
+"why": "Level 1 has only a log fence, no dark walls framing a round piece of sky."
+},
+{
+"id": "e2355-3",
+"v": "word",
+"when": "first",
+"why": "Level 1 has a dirt ring, not sand to rake into lines, and only plank benches."
+},
+{
+"id": "e5090-4",
+"v": "word",
+"when": "first",
+"why": "No pillar to climb in the small Arena; she could climb the fence or wall instead."
+}
+]
+}

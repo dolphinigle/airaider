@@ -1,0 +1,30 @@
+{
+"n": 52,
+"done": 52,
+"bad": [
+{
+"id": "e4074-1",
+"v": "word",
+"when": "first",
+"why": "The small Common Room has log seats or benches; couches only come with the Lounge."
+},
+{
+"id": "n0245-1",
+"v": "word",
+"when": "first",
+"why": "The Lively Common Room's stage has a harp and drums, not a fiddle."
+},
+{
+"id": "n0245-2",
+"v": "rewrite",
+"when": "second",
+"why": "The Lounge is no theatre: no plays, villain or front row, just couches, cards and magician's table."
+},
+{
+"id": "n0245-3",
+"v": "word",
+"when": "first",
+"why": "The new room's instruments are a harp and drums, so the fiddle must change."
+}
+]
+}
