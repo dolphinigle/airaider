@@ -7,11 +7,13 @@ for K in ks:
     k = K.lower().replace(' ', '-')
     if not os.path.exists(f'{H}/raw/open/{k}-seat.webp') and os.path.exists(f'{H}/raw/open/{k}-4-seat.webp'): shutil.copy(f'{H}/raw/open/{k}-4-seat.webp', f'{H}/raw/open/{k}-seat.webp') # the pilot drew a seat a star: one serves all
     if K != 'Melee': need.append(f'raw/open/{k}-seat.webp') # Melee: the planted greatsword is its thing-sitting
+    need += [f'raw/cut/{k}-1-{v}.webp' for v in ('standing', 'sitting', 'caged', 'tied')] + [f'raw/open/{k}-1-{p}.webp' for p in ('fly-standing', 'fly-sitting', 'cloth')] # 1 star: the 2-star picture with a grey hem; what has no hem is the 2-star file
     for s in (2, 3, 4, 5):
         need += [f'raw/cut/{k}-{s}-{v}.webp' for v in ('standing', 'sitting', 'caged', 'tied')] + [f'raw/open/{k}-{s}-{p}.webp' for p in ('fly-standing', 'fly-sitting', 'cloth', 'burst', 'snap')]
         need += [f'raw/open/{k}-{s}-thing-{v}.webp' for v in ('standing', 'sitting') if E[f'{k}-{s}-{v}'].get('back')]
-for s in (2, 3, 4, 5): # the covered relics themselves are E-0650's accepted ones
-    for v, o in (('wrapped', 'bundle'), ('veiled', 'veil')):
+need += ['raw/open/relics-1-cloth-wrapped.webp']
+for s in (1, 2, 3, 4, 5): # the covered relics themselves are E-0650's accepted ones
+    for v, o in (('wrapped', 'bundle'), ('veiled', 'veil'))[:1 if s == 1 else 2]:
         f = f'{H}/raw/cut/relics-{s}-{v}.webp'; os.path.exists(f) or shutil.copy(glob.glob(f'{H}/../E-0650-*/mock/art/r-{o}-{s}.webp')[0], f); need.append(f'raw/cut/relics-{s}-{v}.webp')
 need += [f'raw/open/relics-{s}-{p}.webp' for s in (2, 3, 4, 5) for p in ('cloth-wrapped', 'cloth-veiled', 'ties', 'pillar')]
 miss = [n for n in need if not os.path.exists(f'{H}/{n}')]; print(len(need), 'needed,', len(miss), 'missing', miss[:40])

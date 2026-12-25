@@ -331,6 +331,7 @@ The covers and their pieces are ready; no reveal code exists yet (2026-12-25). W
 
 **2. Which cover**
 - A recruit: a lean of the ticket (a skill or a race; of several, one at random; none: `plain`), then standing or sitting at random. A captive the same, caged or tied. A relic: wrapped or veiled at random.
+- 1 star has its own file, 2 star's picture with a grey hem, for every piece that has a hem; for the rest it uses the 2-star file.
 - *Claude's:* a half star wears the cover of the whole star below it (4½: 4); its outline and glow follow the "+" rule in [ui-language.md](ui-language.md) section 2.
 
 **3. The floor: the mixed ten** (accepted, pt 2312; `mplace` in E-0650's `mock/mix.js`), on a 1600 x 900 screen
