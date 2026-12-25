@@ -35,7 +35,7 @@ The designer (D-1103 point 2353): the relic subtypes are designed next, before l
 
 **Next:** "START HERE" below.
 
-## The effects for v6 (points 2558 to 2588): START HERE
+## The effects for v6 (points 2558 to 2591): START HERE
 
 **Settled by the designer:**
 - **Value 1★:** the 21 skills, +0.5 level a star.
@@ -60,14 +60,10 @@ For v6's builder: the Reliquary multiplies every effect (up to x1.3), so Prodigy
 - **Seen (Haiku):** no paste faults or broken relics. All twelve cel relics together score 6: it finds the tapestry, the ruby and the folding screen still soft and without outlines.
 - Cost of the style rounds: about $2.
 
-**No Types, no subtypes (point 2588, the designer: "we can just ditch both"):** nothing in the game reads them. A relic's picture is one thing made for its effect. What follows about subtypes, and `table.txt`, is history. *Claude's proposal, waiting:* 64 things for each of the 34 looks (21 skills, their buildings sharing; 5 attributes; Damage, HP, Morale, Thrifty, All skills, All attributes, Squad leader, Prodigy fighter) = 2,176 drawings, 544 sheets of four, about $48 with redraws. The 136 gift events in E-0553 `deals-gifts.jsonl` that name the relic's kind need each drawing to carry a hidden plain word for what it is.
-
-**The subtypes are broad (point 2587):** "instead of chair or table for furniture, add wooden or something", "so that the concept writer have more freedom". 34 x 34 looks x 2 = 2,312 drawings is accepted. Claude's list of 34 by material, in that point, waits for the designer; it replaces the 12 below.
-
-**The goal for the pictures (point 2575, the designer's):** two drawings for every pair of (subtype, effect), four relics to a sheet (nine was weighed and dropped: "9 has issues with ai not drawing them nicely").
-
-**Waiting for the designer, Claude's proposal:** 12 subtypes, two a Type (Chair, Chest; Hat, Cloak; Weapon, Tool; Charm, Bottle; Book, Scroll; Statue, Painting), kinds that can carry any effect, x 34 looks (21 skills, a building using its skill's; 5 attributes; Damage, HP; the six of Value 4★) x 2 = 816 drawings, 204 sheets, about $18 at $0.08 a sheet with a tenth redrawn. All 66 effects apart: 1,584, about $35. v5's 34 subtypes: 2,312, about $51. The two drawings of a pair are two different things (Cooking + Weapon: a cleaver, a roasting fork). **Then:** three effects written in full (72 things) for the designer to check, one test sheet, the rest.
-
-**The subtypes:** the things for each effect (`table.txt` as the stock, 300), then the relic share (R72) again on paper. *Claude's proposals, not answered:* a building effect uses its skill's things; a relic with several bonuses takes the thing of its rarest one when it is made; a rerolled relic turns into a new thing; any star for any subtype.
+**The relics to write and draw (points 2588, 2591, the designer's):** the six Types and the subtypes are gone; nothing read them. Instead the offline AI writes, for every effect at 2, 3, 4 and 5★, **two relics: a type** (a plain generic name such as "Enchanted Cooking Pot") **and its look**, the concept its icon is drawn from. The in-game AI gets the type, so it knows what the thing is, and writes the flavour text.
+- **How many:** 66 effects x 4 stars x 2 = 528 icons, 132 sheets of four, about $12 with redraws. With buildings sharing their skill's: 34 x 4 x 2 = 272, 68 sheets, about $6.
+- *Claude's proposals, not answered:* all 66 apart; the higher the star, the finer the thing; a half star takes the star below and a 1★ relic the 2★ icons; a relic with several bonuses takes the thing of its rarest one when it is made; a rerolled relic turns into a new thing.
+- E-0553's 136 gift events that name a relic's kind ("a sword", `deals-gifts.jsonl`) find it by the type's words.
+- Next: three effects written in full for the designer (24 relics), one test sheet, then the rest; then the relic share (R72) again on paper. `table.txt` (300 draft things) is stock. Subtype plans before this: points 2575, 2587.
 
 **The page:** https://claude.ai/artifact/ANrUnFmrj5a6UTJdu9sHTN, first tab Effects for v6 (`ideas.json`, `effects.mts`, `page.html`; to update: copy `page.html` to `raw/page/index.html`, run `effects.mts` from v5/, `check.cjs`, then `publish_files` with index.html, effects.json and ideas.json). Folder 1 is behind main: work in `tools/code-checkout.sh` with `sparse-checkout add` of E-0660 and E-0648's `tiers.txt`.
