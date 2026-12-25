@@ -38,7 +38,8 @@ def stand(im, i, fr=None):   # fr: the front piece; who stands lower than its fo
     if fr: im.alpha_composite(fr)
     for p in late: print(p[0], p[1], F.put(im, *p), 'before the front piece')
     return im
-def frame(f): im = Image.open(f'{F.X}/raw/pics/tall/{f}').convert('RGB'); return im.crop((0, im.height-1728, im.width, im.height)).resize((1672, 941), Image.LANCZOS).convert('RGBA')
+def low(im): h = min(im.height, round(im.width*9/16)); return im.crop((0, im.height-h, im.width, im.height))   # the lowest 16:9 of a 3:2 picture (the paid API); a 16:9 one (the subscription) whole
+def frame(f): return low(Image.open(f'{F.X}/raw/pics/tall/{f}').convert('RGB')).resize((1672, 941), Image.LANCZOS).convert('RGBA')
 def load(p, n): s = importlib.util.spec_from_file_location(n, p); m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
 def land(im, openair):   # E-0651's own cutter and panorama; summer hills, seen from an upper floor
     L = load(glob.glob(H + '/../E-0651-*/land.py')[0], 'land'); T = pathlib.Path(tempfile.mkdtemp()); (T/'pics/rooms').mkdir(parents=True); n = 'thrall-yard-x' if openair else 'x'
@@ -66,7 +67,8 @@ if __name__ == '__main__':
         f = IDS[i]['front']; jail = IDS[i]['b'] == 'Prison'; n = 'bars' if jail else 'front'; Image.open(f'{F.X}/raw/pics/tall/{i}.png').convert('RGB').save(f'{F.X}/raw/mercs/{i}-whole.png'); open(f'{F.X}/prompts/{i}-{n}.txt', 'w').write(R.BARS.format(f) if jail else LIFT.format(f[0].lower() + f[1:])); print(f'{i}-{n}'); sys.exit()   # a Prison's bars are drawn anew (<id>-bars), not lifted
     if k == 'ask':
         im = Image.new('RGBA', (1672, 941), (214, 212, 208)); ImageDraw.Draw(im).rectangle([0, 62*9.41, 1672, 941], fill=(176, 172, 166)); stand(im, i)
-        t = Image.new('RGB', (1672, 1115), (214, 212, 208)); t.paste(im.convert('RGB'), (0, 174)); t.save(f'{F.X}/raw/mercs/{i}.png'); open(f'{F.X}/prompts/{i}.txt', 'w').write(R.text(IDS[i]))
+        sub = sys.argv[3:] == ['sub']; t = Image.new('RGB', (1672, 941 if sub else 1115), (214, 212, 208)); t.paste(im.convert('RGB'), (0, 0 if sub else 174)); t.save(f'{F.X}/raw/mercs/{i}.png'); x = R.text(IDS[i]); y = x.replace('3072 × 2048 pixels (3:2)', '1920 × 1080 pixels (16:9)') if sub else x; assert not sub or x != y
+        open(f'{F.X}/prompts/{i}.txt', 'w').write(y)   # sub: the subscription's tool draws 16:9, 1672x941
     else:   # put: the outdoors cut out and the game's land laid behind it, the people, then the front piece
         im = frame(f'{i}-open.png' if os.path.exists(f'{F.X}/raw/pics/tall/{i}-open.png') else f'{i}.png'); im.convert('RGB').resize((2560, 1440), Image.LANCZOS).save(f'{F.X}/raw/mercs/{i}-empty.png')
         if IDS[i]['back'] not in ('rock', 'sea'): im = land(im, IDS[i]['back'] != 'windows')

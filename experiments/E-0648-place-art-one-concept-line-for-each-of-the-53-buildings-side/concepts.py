@@ -1,5 +1,5 @@
 """concepts.txt + picture.txt (the picture table) + prompt.py -> raw/concepts/index.html, the page of the room concepts being written again. Exit 1 on a bad row."""
-import html, os, re, sys
+import base64, html, os, re, sys
 import prompt as Q
 here = os.path.dirname(os.path.abspath(__file__))
 B = []
@@ -70,6 +70,21 @@ for (b, n), rows in PL.items():
     im.save(f'{here}/raw/concepts/{k}-places.jpg', quality=88)
     o += f'<section><h3 class="s">{e(n)}</h3>{NOTE.get(b, "")}<button class="im"><img src="{k}-places.jpg" alt="{e(n)} with its five places numbered" width="2560" height="1440"></button>{tab(rows)}</section>'
 page = page.replace('{{PLACES}}', o)
+def id_(r): return re.sub('[^a-z]+', '-', r['name'].lower()) + ('-below' if r['v'] == 'underground' else '')
+def tier(n):   # a tier of every building, above and underground (finish.py's pictures); tier 1's small pictures are inside the page, the others are files, or the page passes 32 MB
+    R = rooms.load(); o, kind = f'<section><h2>Tier {n} of every building</h2><p>All 101 rooms, on every floor where the building can stand. The small people at the back are painted in; ours are not set in yet. Click a picture to see it at full size.</p></section>', None
+    for l in open(f'{here}/tiers.txt'):
+        if l.startswith('== '): kind = l[3:].strip(); o += ('</section>' if '<section class="k">' in o else '') + f'<section class="k"><h2>{e(kind)}</h2>'
+        elif l.startswith('= '):
+            b, L = l[2:].split('>')[0].strip(), []
+            for r in R:
+                if r['b'] == b and r['tier'] == n:
+                    i = id_(r); src = 'data:image/webp;base64,' + base64.b64encode(open(f"{here}/raw/concepts/t/{i}-s.webp", 'rb').read()).decode() if n == 1 else f't/{i}-s.webp'; w = 'Underground' if r['v'] == 'underground' else 'Ground floor' if r['back'] in ('land', 'road') else 'Above the ground'
+                    L.append(f'<div><h4>{w}</h4><button class="im" data-big="t/{i}.webp"><img src="{src}" alt="{e(r["name"])}, {w.lower()}" width="760" height="428" loading="lazy"></button></div>')
+            o += f'<h3>{e(L and next(r["name"] for r in R if r["b"] == b and r["tier"] == n))}</h3><div class="g1">{"".join(L)}</div>'
+    return o + '</section>'
+DONE = [n for n in (1, 2, 3, 4) if all(os.path.exists(f"{here}/raw/concepts/t/{id_(r)}-s.webp") for r in rooms.load() if r['tier'] == n)]   # a tier gets its tab when every room of it is finished
+page = page.replace('{{TIERS}}', ''.join(f'<div class="tab" id="one{n}" hidden>{tier(n)}</div>' for n in DONE)).replace('{{TABS}}', ''.join(f'<button role="tab" data-t="one{n}">Tier {n}, all buildings</button>' for n in DONE)).replace('{{FIRST}}', f'one{DONE[-1]}')
 os.makedirs(f'{here}/raw/concepts', exist_ok=True)
 open(f'{here}/raw/concepts/index.html', 'w').write(page)
 print(sum(b[1] == 'sample' for b in B), 'sample buildings,', os.path.realpath(f'{here}/raw/concepts/index.html'))

@@ -301,12 +301,12 @@ art: A great cavern of natural stone columns, with carved beasts waiting between
 special: -
 = Museum | windows | Far back, behind all five, three or four visitors look at the finds, small in the picture, about a quarter as tall as our people | easterner, elf, wolfkin / southerner, dragonkin, westerner / northerner, catfolk, elf / easterner, orc, dragonkin
 - 1 | above | Exhibit Room
-space: a plain room, one long table of finds under a row of small windows
+space: a plain, deep room, one long table of finds under a row of small windows
 concept: A plain plank room with one long table of odd finds under small windows, and a big mystery bone hung on the wall.
 mood: Odd and eager.
 props: a cracked helmet, a stuffed goose, a box of old coins, candles
 places: 1 28 a bit back right; 2 72 front left; 3 88 a bit back left; 4 50 far back left; 5 12 front right
-art: A plain room with one long table of finds under a row of small windows: the first exhibit room of a mercenary company. Walls and table are rough planks, and a big mystery bone hangs on the wall as the best piece. A cracked helmet, a stuffed goose, a box of old coins and candles are shown just as proudly. The place is odd and eager.
+art: A plain, deep room with one long table of finds far back under a row of small windows: the first exhibit room of a mercenary company. Walls and table are rough planks, and a big mystery bone hangs on the wall as the best piece. A cracked helmet, a stuffed goose, a box of old coins and candles are shown just as proudly. The place is odd and eager.
 special: -
 - 2 | above | Explorers' Exhibit Room
 space: a room full of cabinets, a crooked path winding between them to a window
@@ -333,12 +333,12 @@ places: 1 82 a bit back right; 2 20 front right; 3 56 front left; 4 36 far back 
 art: A long hall with a great beast's skeleton running the whole length of it before tall windows: the museum of a rich mercenary company's castle. The walls are white brick, and the skeleton stands on a long stand of dark hardwood. Glass cases, red ropes, a bronze globe and marble busts share the hall with it. The place is majestic and full of wonder.
 special: -
 - 1 | underground | Exhibit Room
-space: a dug-out room, half-buried bones still sticking out of its back wall
+space: a deep dug-out room, half-buried bones still sticking out of its back wall
 concept: A dug-out earth room where giant bones still stick out of the back wall, with a plank table of finds before them.
 mood: Odd and eager.
 props: a cracked helmet, a stuffed goose, a box of old coins, candles
 places: 1 54 far back right; 2 26 front left; 3 84 front left; 4 10 a bit back right; 5 70 a bit back left
-art: A dug-out room with giant, half-buried bones still sticking out of its back wall: the first exhibit room of a mercenary company, right where the finds were made. Logs hold up the earth, and a plank table stands before the bones. A cracked helmet, a stuffed goose, a box of old coins and candles are shown just as proudly. The place is odd and eager.
+art: A deep dug-out room with giant, half-buried bones still sticking out of its back wall: the first exhibit room of a mercenary company, right where the finds were made. Logs hold up the earth, and a plank table stands before the bones. A cracked helmet, a stuffed goose, a box of old coins and candles are shown just as proudly. The place is odd and eager.
 special: -
 - 2 | underground | Explorers' Exhibit Room
 space: a cave with small niches all over its walls, one find in each
@@ -371,7 +371,7 @@ concept: A long plank room with one whole wall of windows and log planting boxes
 mood: Fresh and homely.
 props: a scarecrow in a good hat, clay pots, a bench, a watering can
 places: 1 20 front right; 2 78 a bit back left; 3 60 front left; 4 36 far back right; 5 92 front left
-art: A long room with one whole wall of windows and planting boxes under them: the first garden of a mercenary company. The boxes are made of logs, full of herbs, climbing beans and tall sunflowers, and the floor is planks. A scarecrow in a good hat, clay pots, a bench and a watering can make it a real garden. The place is fresh and homely.
+art: A long, deep room with one whole wall of windows and planting boxes under them: the first garden of a mercenary company. The boxes are made of logs, full of herbs, climbing beans and tall sunflowers, and the floor is planks. A scarecrow in a good hat, clay pots, a bench and a watering can make it a real garden. The place is fresh and homely.
 special: -
 - 2 | above | Flower Garden
 space: a path between two walls of climbing roses, leading to a wall of glass
@@ -429,7 +429,7 @@ props: a red-cushioned bench, orchids in hanging pots, a tiny waterfall, bronze 
 places: 1 32 front left; 2 70 front right; 3 12 front right; 4 54 far back right; 5 86 a bit back left
 art: The inside of a giant geode, its curved wall all crystal points: the crystal garden deep under a rich mercenary company's castle. Rare flowers grow in beds edged with white brick, and a dark hardwood footbridge crosses a little water at the back. A red-cushioned bench, orchids in hanging pots, a tiny waterfall and bronze lamps hide among the leaves. The place is dreamlike and precious.
 special: -
-= Zoo | windows | Far back, behind all five, three or four visitors watch the animals, small in the picture, about a quarter as tall as our people | westerner, catfolk, easterner / elf, wolfkin, southerner / northerner, dragonkin, orc / catfolk, easterner, westerner
+= Zoo | windows | Far back, behind all five, three or four visitors stand on the floor and watch the animals, small in the picture, about a quarter as tall as our people | westerner, catfolk, easterner / elf, wolfkin, southerner / northerner, dragonkin, orc / catfolk, easterner, westerner
 - 1 | above | Beast Pens
 space: a room with a row of pens on each side, a straw path between them
 concept: A plank room with log pens and hutches on both sides of a straw path, for a fox, an owl and a fat badger.
@@ -2412,9 +2412,9 @@ special: -
 space: a bare plank balcony, a huge water butt standing at each end
 concept: A bare plank balcony with a huge wooden water butt at each end, one full and one empty, open past a log rail.
 mood: Tiring and pointless.
-props: a flax beater, a post with a rope, buckets with yokes, a pile of stones
+props: a flax beater, a big pulley, buckets with yokes, a pile of stones
 places: 1 26 front right; 2 66 front left; 3 44 far back right; 4 82 a bit back left; 5 14 far back right
-art: A bare plank balcony with a huge water butt standing at each end, open at the back past a rough log rail: the first discipline yard of a mercenary company, where thralls do hard labor. One butt is full, the other empty, and the planks between them are wet. A flax beater, a post with a rope, buckets with yokes and a pile of stones give even more work. The place is tiring and pointless.
+art: A bare plank balcony with a huge water butt standing at each end, open at the back past a rough log rail: the first discipline yard of a mercenary company, where thralls do hard labor. One butt is full, the other empty, and the planks between them are wet. A flax beater, a big pulley, buckets with yokes and a pile of stones give even more work. The place is tiring and pointless.
 special: -
 - 2 | above | Strict Discipline Yard
 space: a balcony with a row of work pens along its back, a mound of rocks to break in the largest
@@ -2550,17 +2550,17 @@ special: -
 space: a square room, a round stone block with steps in the middle and benches by the walls
 concept: A square brown stone room with a round block in the middle, timber steps up to it, and benches along the walls.
 mood: Brisk and hard.
-props: a gavel on a barrel, holding pens, bundles of rope, money boxes
+props: a gavel on a barrel, empty holding pens, bundles of rope, money boxes
 places: 1 80 a bit back left; 2 32 a bit back right; 3 14 front right; 4 60 far back left; 5 90 front left
-art: A square room with a round stone block with steps in the middle and benches by the walls: the captive market in a mercenary company's small castle, where captives are sold. The walls and block are rough brown stone, the steps and benches timber. A gavel on a barrel, holding pens, bundles of rope and money boxes surround it. The place is brisk and hard.
+art: A square room with a round stone block with steps in the middle and benches by the walls: the captive market in a mercenary company's small castle, where captives are sold. The walls and block are rough brown stone, the steps and benches timber. A gavel on a barrel, empty holding pens, bundles of rope and money boxes surround it. The place is brisk and hard.
 special: -
 - 3 | above | Thriving Captive Market
 space: a half circle of stone benches rising at the back, a raised block on the floor before them
 concept: A grey stone hall with benches rising in a half circle at the back, and a raised block with an iron rail before them.
 mood: Shrewd and thriving.
-props: plain wooden paddles, iron pens, a board of sketches, scales
+props: plain wooden paddles, empty iron pens, a board of sketches, scales
 places: 1 44 front right; 2 74 a bit back right; 3 18 a bit back left; 4 88 front left; 5 30 far back left
-art: A half circle of stone benches rising seat by seat at the back, with a raised block on the floor before them: the thriving captive market of a mercenary company's castle, where captives are sold. Benches and block are neat grey stone, under tall leaded windows. Plain wooden paddles, iron pens, a board of sketches and scales are ready for the bidding. The place is shrewd and thriving.
+art: A half circle of stone benches rising seat by seat at the back, with a raised block on the floor before them: the thriving captive market of a mercenary company's castle, where captives are sold. Benches and block are neat grey stone, under tall leaded windows. Plain wooden paddles, empty iron pens, a board of sketches and scales are ready for the bidding. The place is shrewd and thriving.
 special: -
 - 4 | above | Auction House
 space: an auction theater, a red-carpeted stage with private boxes at both sides
@@ -2576,23 +2576,23 @@ concept: A wide earth hall with pens behind log bars at both ends, and a plank s
 mood: Rough and greedy.
 props: a bell, a strongbox, a post with a lantern, iron shackles
 places: 1 42 a bit back right; 2 16 far back right; 3 72 front right; 4 88 a bit back left; 5 28 front right
-art: A wide earth hall with pens of log bars dug into both its ends: the first captive market of a mercenary company, where captives are sold under a log fort. A plank stand on barrels stands between the pens, with log benches along the walls. A bell, a strongbox, a post with a lantern and iron shackles are all the traders need. The place is rough and greedy.
+art: A wide earth hall with empty pens of log bars dug into both its ends: the first captive market of a mercenary company, where captives are sold under a log fort. A plank stand on barrels stands between the pens, with log benches along the walls. A bell, a strongbox, a post with a lantern and iron shackles are all the traders need. The place is rough and greedy.
 special: -
 - 2 | underground | Busy Captive Market
 space: a cave crossroads, holding pens in the side caves around it
 concept: A brown rock cave where four side caves meet, closed with timber bars as holding pens, with a round block in the center.
 mood: Brisk and hard.
-props: a gavel on a barrel, holding pens, bundles of rope, money boxes
+props: a gavel on a barrel, empty holding pens, bundles of rope, money boxes
 places: 1 28 front right; 2 40 far back left; 3 82 front left; 4 14 a bit back right; 5 68 a bit back left
-art: A cave crossroads with holding pens in the side caves around it: the captive market under a mercenary company's small castle, where captives are sold. The rock is rough and brown, timber bars close the side caves, and a round stone block stands in the center. A gavel on a barrel, holding pens, bundles of rope and money boxes surround it. The place is brisk and hard.
+art: A cave crossroads with empty holding pens in the side caves around it: the captive market under a mercenary company's small castle, where captives are sold. The rock is rough and brown, timber bars close the side caves, and a round stone block stands in the center. A gavel on a barrel, empty holding pens, bundles of rope and money boxes surround it. The place is brisk and hard.
 special: -
 - 3 | underground | Thriving Captive Market
 space: a long platform before a row of iron gates, each gate with its own lantern
 concept: A long grey stone platform before a row of iron gates, each with its own lantern, and benches at the side.
 mood: Shrewd and thriving.
-props: plain wooden paddles, iron pens, a board of sketches, scales
+props: plain wooden paddles, empty iron pens, a board of sketches, scales
 places: 1 64 up at the back left; 2 38 front right; 3 22 up at the back right; 4 88 front left; 5 74 front left
-art: A long platform before a row of iron gates, each gate with its own lantern: the thriving captive market deep under a mercenary company's castle, where captives are sold. Platform and arches are neat grey stone, and stone benches rise at one side. Plain wooden paddles, iron pens, a board of sketches and scales are ready for the bidding. The place is shrewd and thriving.
+art: A long platform before a row of iron gates, each gate with its own lantern: the thriving captive market deep under a mercenary company's castle, where captives are sold. Platform and arches are neat grey stone, and stone benches rise at one side. Plain wooden paddles, empty iron pens, a board of sketches and scales are ready for the bidding. The place is shrewd and thriving.
 special: The two at the back stand up on the platform.
 - 4 | underground | Auction House
 space: a hidden auction hall, two giant stone lions guarding its stage

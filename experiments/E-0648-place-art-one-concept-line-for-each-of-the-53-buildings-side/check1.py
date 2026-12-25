@@ -1,9 +1,9 @@
 """Haiku reads empty rooms against the rules, two reads each, side by side: python3 check1.py <id> ... -> raw/check/<id>.json and one line for each room with a possible fault"""
 import sys, json, re, os; from concurrent.futures import ThreadPoolExecutor; from ask import ask; import demo as D
 O = D.H + '/raw/check'; os.makedirs(O, exist_ok=True)
-Q = '''This is an empty room of a medieval fantasy game seen from the side, open towards us; players' characters walk in from the front, along the bottom edge. Look carefully and answer with one JSON object only:
+Q = '''This is an empty room of a medieval fantasy game seen from the side, open towards us; players' characters walk in from the front, along the bottom edge. Flat magenta areas are deliberate (cut out later), never a fault. Look carefully and answer with one JSON object only:
 {"shows": "one sentence: what place this is and the main things in it",
-"front": "what stands on the floor right along the bottom edge, and how much of the picture's width it covers in percent (0 if the floor is open there)", "front_percent": 0,
+"front": "what things stand on the floor right along the bottom edge (furniture, walls, fences; the floor itself does not count), and how much of the picture's width it covers in percent (0 if the floor is open there)", "front_percent": 0,
 "floor_to_bottom": true or false (does ground or floor reach the bottom edge everywhere, no pit, water or drop there),
 "people": number of people, "people_note": "where they are, and the tallest one's height in percent of the picture height; any child; any nakedness",
 "writing": "readable letters or words, or none", "ceiling": true or false (is a ceiling, vault or roof underside visible), "second_storey": true or false (a whole upper floor or gallery with stairs),

@@ -49,8 +49,11 @@ def card(v, name, c, seal, line=''):
     return f'<article style="background:{c["light"]};color:{c["ink"]}"><h3>{seal}{name}</h3>' + (f'<div class="sam"><small>The sample from their story</small><p>{html.escape(line).replace(" / ", "<br>")}</p></div>' if line else '') + ''.join(f'<div><small>{"War with the " if q["foe"] in LOCF else ""}{q["foe"]}, {LOC[q["dir"]][0].lower() + LOC[q["dir"]][1:]}</small><p>{html.escape(q["t"]).replace(" / ", "<br>")}</p></div>' for q in Q[v]) + '</article>'
 LOCF = {f['name'] for f in F}
 ask = ''.join(card(f['id'], f['name'], f['colors'], f'<img src="seal-{f["id"]}.png" alt="">', f['line']) for f in F) + card('none', 'No faction', dict(light='#efe3c6', ink='#2a1c08'), '')
+NEW = [('closed', '1. With the Embassy, closed', 'Each row has its favour, this week’s change and its wagons. − and + move a wagon.'), ('open', '1. The same, one faction open', 'Its page covers the room; the arrow hides it again.'),
+       ('b', '2. The other way', 'The wagons as a grid of tiles at the right, like every building; everything open.')]
 LAY = [('a', 'A. Nine banners', 'All nine at once; the picked one’s sheet along the bottom.'), ('b', 'B. One people at a time', 'Their home and their envoy fill the screen; the nine down the left.'),
        ('c', 'C. The map', 'Each at home on the land, wars drawn between them.'), ('d', 'D. The envoys in the hall', 'Nine faces; how they look at you is how much they like you.')]
 lay = ''.join(f'<figure><figcaption><b>{t}</b> {x}</figcaption>{pic(jpg(H + f"/raw/pics/f1-{k}.png", f"f1-{k}", 2048, 90), t)}</figure>' for k, t, x in LAY)
-page = open(H + '/page.html').read().replace('<!--LAY-->', lay).replace('/*DATA*/', json.dumps(D, ensure_ascii=False).replace('</', '<\\/')).replace('<!--ASK-->', ask).replace('<!--DRAW-->', draw).replace('<!--DONE-->', done)
+new = ''.join(f'<figure><figcaption><b>{t}</b> {x}</figcaption>{pic(jpg(H + f"/raw/pics/f2-{k}.png", f"f2-{k}", 2048, 90), t)}</figure>' for k, t, x in NEW)
+page = open(H + '/page.html').read().replace('<!--LAY-->', lay).replace('<!--NEW-->', new).replace('/*DATA*/', json.dumps(D, ensure_ascii=False).replace('</', '<\\/')).replace('<!--ASK-->', ask).replace('<!--DRAW-->', draw).replace('<!--DONE-->', done)
 open(O + '/index.html', 'w').write(page); print(sum(os.path.getsize(f'{O}/{x}') for x in os.listdir(O)) // 1024, 'KB', len(os.listdir(O)), 'files')
