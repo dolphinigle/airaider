@@ -45,4 +45,8 @@ Drawn before the designer said to wait, not shown yet ($0.27): `w-bld`, `w-bld-s
 
 **Round 4 (the building screens on paper, no cost, nothing drawn):** `paper-assets.py` cuts E-0669's accepted sheets, unit cards and woodcuts; `paper.cjs` restyles the copy of E-0642's mock (same places and facts) and takes the pictures `raw/look/pp-*`. **1:** paper sheets over the full painted room. **2:** the whole screen one paper page, the room a toned-down painting with a torn edge on it. Both: the woodcut tiles, the accepted rarity cards, the woodcut coin, gem and hammer; the goods' own icons are still v5's. Haiku's faults mended (the away worker's card, red bands, a long name, a wrapping row).
 
-**Waiting:** 1 or 2 (or the dark screens after all).
+**The designer on round 4:** "ok paper is ugly. can you try dark woodcut tiles, but without the borders? so just make it like gradient dark or something. its the borders that makes it look wierd i think"; "also make the tiles squares instead of rectangles".
+
+**Round 5 (no cost):** `dark.cjs`, on the same copy of the mock: no panel frames, the dark fades into the room from the right, the top, the bottom and behind the switches; no row boxes; square woodcut tiles (128 px on the farm, 69 px in the smithy). `dk-*-2` has no coloured rims on the tiles either (the bar, the shade, the Zz and the red band tell the state), `dk-*-1` keeps them. The crew stand on the accepted rarity cards; the goods' icons are still v5's.
+
+**Waiting:** with or without the rims; then the final pictures.

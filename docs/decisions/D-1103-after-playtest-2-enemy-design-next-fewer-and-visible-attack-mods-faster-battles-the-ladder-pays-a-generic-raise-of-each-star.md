@@ -5116,3 +5116,5 @@ Next: the remaining concept art (concept-art.md section 7).
     - **Travelling traders are dropped** (FT-071; *Claude's reading:* FT-115, the travelling market's events, with them).
 
 2568. **Next concept art: the homecoming with each merc's XP (2026-12-25, the designer; E-0672).** Verbatim: "oh right homecoming merc XP isnt drawn, lets do that next since its simple."
+
+2572. **Building screens stay dark, not paper; their work tiles are square colour woodcuts; the borders go (2026-12-25, the designer; E-0670).** Verbatim: "colour woodcut for tiles then. i think we need to fix the concept art for this farm/smithy though, it is very jarring compared to the rest of the game that has a paper feeling. can you try?" (relayed by another session); on the two screens made of paper: "ok paper is ugly. can you try dark woodcut tiles, but without the borders? so just make it like gradient dark or something. its the borders that makes it look wierd i think"; "also make the tiles squares instead of rectangles". So point 2496 stands for the buildings. The borderless look itself waits for the designer's eye.
