@@ -188,6 +188,8 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 
 **Accepted (points 2486, 2487).** Six screens saved as concept art (`docs/img/concept-art/merc/`), the strips as pieces for v6 (`merc/strips/`), the eleven drawings (`paper/drawings/`); notes for the implementor in concept-art.md (FT-124), the 43 drawings left are FT-127.
 
+**Half stars (point 2489):** twelve striped strips by code (`mock/halves.py`, no new drawing): each piece's ground, found as the dark colour that covers the most, runs in diagonal stripes of its rarity's and the next one's colour, closing where the piece repeats.
+
 ## Next
 
 Relations and memories, and the redraw side, when the designer comes to them.

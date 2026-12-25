@@ -1,6 +1,587 @@
 {
- "e1824-4": {"names": {"A": "Leona"}, "place": "a classroom in a stone castle: rows of heavy wooden desks with iron cuffs, and a big blackboard on a stand.", "people": "Leona, the handler, looking behind the blackboard at a heap of iron chains: a woman with lion ears and a tail, long golden hair, thick build; a captive at the front desk, in plain ragged clothes, pretending not to notice: an East Asian man, slender build", "others": "more captives at their desks, in plain ragged clothes: olive-skinned human men and women; orc men and orc women", "view": "from beside the blackboard, both the chains behind it and the class in front of it in sight", "mood": "caught out, quietly funny", "hour": "morning light through the windows"},
- "e1363-3": {"place": "a big training hall inside a stone castle, with a plank floor and racks of practice weapons along the walls.", "view": "wide, along the length of the hall", "hour": "first grey light through the high windows, a few candles still burning"},
- "e0549-3": {"names": {"A": "Pyrros"}, "place": "an open castle yard with wooden pillories standing empty in the middle.", "view": "wide, small among the pillories, the yard's walls and the evening sky behind", "hour": "evening, the last light in the sky, one torch on the yard wall"},
- "e2491-3": {"names": {"A": "Thalion"}, "place": "a mage's study in a stone castle, full of books and glass jars, its windows wide open.", "view": "from inside the room, the open windows and the night behind him", "hour": "deep blue hour before dawn, frost on the desk"}
+ "e1824-4": {
+  "names": {
+   "A": "Leona"
+  },
+  "place": "a classroom in a stone castle: rows of heavy wooden desks with iron cuffs, and a big blackboard on a stand.",
+  "people": "Leona, the handler, looking behind the blackboard at a heap of iron chains: a woman with lion ears and a tail, long golden hair, thick build; a captive at the front desk, in plain ragged clothes, pretending not to notice: an East Asian man, slender build",
+  "others": "more captives at their desks, in plain ragged clothes: olive-skinned human men and women; orc men and orc women",
+  "view": "from beside the blackboard, both the chains behind it and the class in front of it in sight",
+  "mood": "caught out, quietly funny",
+  "hour": "morning light through the windows"
+ },
+ "e1363-3": {
+  "place": "a big training hall inside a stone castle, with a plank floor and racks of practice weapons along the walls.",
+  "view": "wide, along the length of the hall",
+  "hour": "first grey light through the high windows, a few candles still burning"
+ },
+ "e0549-3": {
+  "names": {
+   "A": "Pyrros"
+  },
+  "place": "an open castle yard with wooden pillories standing empty in the middle.",
+  "view": "wide, small among the pillories, the yard's walls and the evening sky behind",
+  "hour": "evening, the last light in the sky, one torch on the yard wall"
+ },
+ "e2491-3": {
+  "names": {
+   "A": "Thalion"
+  },
+  "place": "a mage's study in a stone castle, full of books and glass jars, its windows wide open.",
+  "view": "from inside the room, the open windows and the night behind him",
+  "hour": "deep blue hour before dawn, frost on the desk"
+ },
+ "e5228-3": {
+  "place": "a brewhouse room in a stone castle, with brewing vats and a brimming yeast jar",
+  "people": "the cook, holding out the overflowing yeast jar: a woman with cat ears and a tail, curly black hair, curvy build; a delighted brewer: a dark brown-skinned man, athletic build",
+  "others": "East Asian men and East Asian women, brewers at the vats",
+  "view": "close on the jar and the two faces",
+  "mood": "pleasantly surprised",
+  "hour": "morning, soft light from a window",
+  "tone": "Attractive people in an ordinary moment, in clothes that flatter them."
+ },
+ "e1657-4": {
+  "names": {
+   "A": "Obsidia"
+  },
+  "place": "a classroom in a stone castle, with a dinner table drawn on the blackboard and spoons laid out on the desks",
+  "people": "Obsidia, the handler, pointing at the blackboard: a woman with silver hair in a bun, tall black horns and a thick obsidian dragon tail, scaled, with a low crest along the top, voluptuous build; a captive in plain ragged clothes, carefully laying a spoon: a furry anthro wolfman, red wolf, with a snout, fur all over his face and body, burly build; the count, looking on: an olive-skinned man, thick build",
+  "others": "more captives in plain ragged clothes at the desks, East Asian men and East Asian women",
+  "view": "from the side, along a desk laid with spoons, the blackboard behind",
+  "mood": "strict, concentrated",
+  "hour": "late afternoon, amber light through the windows",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e1998-3": {
+  "place": "a classroom in a stone castle, with captives at their desks in drifting opium smoke",
+  "people": "a blissful captive in plain ragged clothes, slumped on his desk: a scaled anthro dragonman, purple dragon, tail with a hook tip, with a snout, scales all over his face and body, beefy build; a dreamy captive in plain ragged clothes beside him: a fair-skinned northern woman, voluptuous build",
+  "others": "more captives in plain ragged clothes, orc men and orc women",
+  "view": "from above, through the smoke, down on the desks",
+  "mood": "mellow, drowsy",
+  "hour": "noon, hazy sunbeams through the windows",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e3444-4": {
+  "names": {
+   "A": "Rosalind"
+  },
+  "place": "a classroom in a stone castle, with a narrow aisle between the desks; the people behind sit at the desks on both sides",
+  "people": "Rosalind, the handler, scolding with one boot by his tail: an olive-skinned, brown-haired woman, curvy build; the offended guest in fine clothes, clutching his sore tail: a furry anthro catman, jaguar, with a snout, fur all over his face and body, athletic build",
+  "others": "captives in plain ragged clothes, elven men and elven women, orc men and orc women",
+  "view": "low, along the aisle, the tail in front",
+  "mood": "indignant, awkward",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e3621-4": {
+  "names": {
+   "A": "Safiya"
+  },
+  "place": "a classroom in a stone castle, with an old coat spread open on a desk",
+  "people": "Safiya, the handler, drawing a letter out of the coat's torn lining: a woman with black panther ears and a tail, sleek black hair, voluptuous build; the new captive in plain ragged clothes, alarmed: an olive-skinned, brown-haired man, lean build",
+  "others": "more captives in plain ragged clothes at the desks, elven men and elven women",
+  "view": "over her shoulder, onto the coat and the letter",
+  "mood": "watchful, tense",
+  "hour": "grey noon, rain on the windows",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e4432-3": {
+  "names": {
+   "A": "Aurekh"
+  },
+  "place": "a classroom in a stone castle, with open floor before the blackboard where the warlord kneels",
+  "people": "the warlord, now a captive in plain ragged clothes, on his knees with clasped hands: an orc man with green skin, beefy build; Aurekh, the handler, standing proudly beside him: a scaled anthro dragonman, gold dragon, long eastern tail with a fur tuft, with a snout, scales all over his face and body, burly build",
+  "others": "townspeople who came to listen, dark-skinned human men and dark-skinned human women, olive-skinned human men and olive-skinned human women",
+  "view": "from behind the kneeling warlord, toward the listening faces",
+  "mood": "triumphant, astonished",
+  "hour": "evening, warm candlelight",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "n0646-1": {
+  "place": "a new classroom in a stone castle, with desks and a drawing of a man seated at a desk on the blackboard",
+  "people": "the captive in plain ragged clothes, sitting on top of a desk, puzzled: a furry anthro catman, leopard, with a snout, fur all over his face and body, beefy build; the teacher, chalk in hand at the blackboard: an East Asian man, lean build",
+  "others": "",
+  "view": "straight on, from the back of the room",
+  "mood": "patient, comic",
+  "hour": "early morning, pale light through the windows",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e4679-3": {
+  "place": "an open-air yard in a stone castle, with cots and rugs where the captives rest",
+  "people": "the captive who began the song, humming with closed lips: a dark brown-skinned man in plain ragged clothes, hunk build; a captive humming beside him: an olive-skinned woman in plain ragged clothes, slender build; the annoyed guard: a woman with short black hair, grey dragon horns and a thick red dragon tail with iron-grey spikes and rusty scales, muscular build",
+  "others": "more captives in plain ragged clothes, orc men and orc women, olive-skinned human men and olive-skinned human women",
+  "view": "low, among the seated captives, the guard standing over them",
+  "mood": "hopeful, quietly defiant",
+  "hour": "golden evening, low sun over the wall",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e1636-4": {
+  "place": "a mage's study in a stone castle, with a steaming brew and an open door; the people behind stand in the passage outside the door",
+  "people": "a merc at the door, eyes closed, breathing in: an East Asian man, burly build; a merc beside him, eyes closed and smiling: a fair-skinned northern woman, slender build; the mage at the steaming brew: an elf woman with pointed ears, lean build",
+  "others": "orc men and orc women, mercs",
+  "view": "from inside the study, past the steam to the door",
+  "mood": "serene, homesick",
+  "hour": "late afternoon, soft light from a window",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e4348-3": {
+  "names": {
+   "A": "Morvane"
+  },
+  "place": "an open-air whipping yard in a stone castle, with a wooden platform breaking apart",
+  "people": "Morvane, the punisher, sunk to the waist through the broken planks: a scaled anthro dragonman, black dragon, tail with spikes along the top, with a snout, scales all over his face and body, muscular build",
+  "others": "thralls in plain ragged clothes, East Asian men and East Asian women; mercs, elven men and elven women",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "n0748-1": {
+  "place": "a relic room in a stone castle, with shelves full of odd things, a tag on each one",
+  "people": "the merc reading a tag aloud: an orc man with green skin, chubby build; the listening friend: an elf woman with pointed ears, athletic build",
+  "others": "",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e1026-4": {
+  "place": "an indoor exercise hall in a stone castle, with open floor for walking captives on a leash",
+  "people": "the old thrall, explaining with a raised finger: an elf man with pointed ears, grey-haired, in plain ragged clothes, slender build; the captive on the leash, understanding at last: a dark brown-skinned woman in plain ragged clothes, plump build; the trainer, holding the leash: an olive-skinned man, burly build",
+  "others": "more captives in plain ragged clothes, orc men and orc women, olive-skinned human men and olive-skinned human women",
+  "view": "from the front, the three walking toward us",
+  "mood": "patient, dawning understanding",
+  "hour": "morning, slanting light through the windows",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e2398-3": {
+  "place": "a warehouse room in a stone castle, with stacked sacks and a box of wool holding a cat and four kittens",
+  "people": "a merc bending over the box: a furry anthro wolfman, white wolf, with a snout, fur all over his face and body, beefy build; a merc with a finger to her lips: an elf woman with pointed ears, athletic build; a merc sitting cross-legged, smiling: a dark brown-skinned man, muscular build",
+  "others": "fair-skinned human men and fair-skinned human women, sitting close around the box",
+  "view": "low, across the box of wool, up at the faces",
+  "mood": "tender, hushed",
+  "hour": "evening, warm lantern light",
+  "tone": "Attractive people in an ordinary moment, in clothes that flatter them."
+ },
+ "e4038-4": {
+  "place": "an open-air guard post at a stone castle, with signal fires burning and a cart full of mead barrels",
+  "people": "the mead seller, beside his cart: an orc man with green skin, chubby build; a merc bargaining: an East Asian woman, lean build",
+  "others": "overseers with bows, elven men and elven women",
+  "view": "from behind the mead barrels, the signal fires beyond",
+  "hour": "dusk, firelight against a darkening sky",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e4578-3": {
+  "place": "a classroom in a stone castle, with captives chained to desks piled with white napkins",
+  "people": "a captive in plain ragged clothes, chained to his desk, struggling with a napkin: an olive-skinned, brown-haired man, chubby build; a captive in plain ragged clothes, chained to her desk, folding neatly: a fair-skinned northern woman, athletic build",
+  "others": "more captives in plain ragged clothes, elven men and elven women",
+  "view": "along the row of desks, piles of napkins in front",
+  "mood": "weary, busy",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e4651-4": {
+  "names": {
+   "A": "Sayuri"
+  },
+  "place": "a classroom in a stone castle, with captives holding desks above their heads and one desk broken on the floor",
+  "people": "Sayuri, the handler, staring at the broken desk: an East Asian woman, curvy build; a tired captive in plain ragged clothes, his desk wobbling above his head: a dark brown-skinned man, athletic build",
+  "others": "more captives in plain ragged clothes holding up desks, orc men and orc women, fair-skinned human men and fair-skinned human women",
+  "view": "wide, from the front corner of the room, the raised desks in rows",
+  "hour": "early evening, first candles",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e4908-4": {
+  "place": "a classroom in a stone castle, with thralls at rows of desks and an open door",
+  "people": "the freed merchant in fine clothes, arms spread in greeting: a scaled anthro dragonman, blue dragon, tail with fins, with a snout, scales all over his face and body, chubby build; Ylva, the handler, taken aback: a woman with wolf ears and a tail, sleek grey hair, curvy build",
+  "names": {
+   "A": "Ylva"
+  },
+  "others": "thralls in plain ragged clothes, dark-skinned human men and dark-skinned human women, elven men and elven women",
+  "view": "from among the thralls at their desks",
+  "hour": "late morning, bright light through the windows",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e3173-3": {
+  "names": {
+   "A": "Aurelio"
+  },
+  "place": "a mage's study in a stone castle, with moonlight falling through a window and turning into glowing mana",
+  "view": "from the side, the mage between the window and the glow",
+  "hour": "night, full moon through the window, a few candles"
+ },
+ "n0103-1": {
+  "place": "a mage's study in a stone castle, with a large chalk circle on the floor, smeared by muddy boot prints",
+  "view": "from above, looking down on the circle and the two people",
+  "hour": "noon, clear light from a window"
+ },
+ "e0869-4": {
+  "names": {
+   "A": "Katrin"
+  },
+  "place": "an open-air punishment yard in a stone castle, with a low stage where the punisher reads from a long list",
+  "others": "thralls in plain ragged clothes: elven men and elven women, East Asian human men and East Asian human women, furry anthro men with animal snouts and fur all over, no two the same animal (lion, orange tiger or black panther) and grown women in their thirties with cat ears and tails, no two with the same colours",
+  "hour": "grey morning, light rain"
+ },
+ "e1054-4": {
+  "place": "an open-air punishment yard in a stone castle, with a plain workbench and bone clubs on it",
+  "hour": "mid-afternoon, dusty sunlight"
+ },
+ "e1327-4": {
+  "names": {
+   "A": "Renka"
+  },
+  "place": "an open-air punishment yard in a stone castle, with a stage and a big paying crowd around it",
+  "people": "Renka, the punisher: an East Asian woman, athletic build, a whip in her hand; the disgraced general, a captive in plain ragged clothes with gold hung around his neck: an olive-skinned, brown-haired man, burly build",
+  "view": "from the back of the crowd, over the heads, up to the stage",
+  "hour": "evening, torches under a darkening sky",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e1767-3": {
+  "names": {
+   "A": "Gaspard"
+  },
+  "place": "an open-air punishment yard in a stone castle, with a big armchair beside the pillories",
+  "people": "Gaspard, the sleeping punisher: an olive-skinned, brown-haired man, chubby build; a listening thrall in a pillory, in plain ragged clothes: an elf man with pointed ears, athletic build",
+  "others": "more thralls in plain ragged clothes: East Asian human men and East Asian human women, furry anthro men with animal snouts and fur all over, no two the same animal (black wolf, German shepherd or grey wolf) and grown women in their thirties with wolf ears and tails, no two with the same colours"
+ },
+ "e2552-3": {
+  "names": {
+   "A": "Pyrrus"
+  },
+  "place": "an open-air punishment yard in a stone castle, with a pillory and a small supper table in front of it",
+  "people": "Pyrrus, the punisher: a scaled anthro dragonman, red dragon, tail with plates along the top, with a snout, scales all over his face and body, burly build; the hungry cheese thief, a captive in the pillory, in plain ragged clothes: a furry anthro foxman, red fox, with a snout, fur all over his face and body, slender build",
+  "hour": "nightfall, last light in the sky, a candle on the table"
+ },
+ "e3440-4": {
+  "names": {
+   "A": "Morwyn"
+  },
+  "place": "an open-air punishment yard in a stone castle, with one plain table; the waiting thralls stand far behind it",
+  "people": "Morwyn, the punisher: a woman with straight black hair, grey dragon horns and a thick black dragon tail with stern grey spikes and hard scales, athletic build; the thrall about to talk, in plain ragged clothes: a fair-skinned northern man, beefy build",
+  "others": "more thralls in plain ragged clothes, men and women",
+  "hour": "cold early morning, pale misty light",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e4761-3": {
+  "place": "an open-air punishment yard in a stone castle, with an iron brazier of hot coals",
+  "people": "the accused thrall, in plain ragged clothes: an East Asian woman, slender build; the guard, a red-hot branding iron in his hand: a dark brown-skinned man, burly build",
+  "others": "more thralls in plain ragged clothes: orc men and orc women, furry anthro men with animal snouts and fur all over, no two the same animal (brown wolf, black wolf or husky) and grown women in their thirties with wolf ears and tails, no two with the same colours",
+  "hour": "night, open dark sky, orange glow of the coals",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "n0157-1": {
+  "place": "an open-air punishment yard in a stone castle, with wooden pillories",
+  "view": "wide, the yard empty around him",
+  "hour": "dusk, warm light from a distant doorway"
+ },
+ "e4845-3": {
+  "place": "an open-air archery range in a stone castle, with straw targets and a watching crowd",
+  "people": "the champion archer, drawing his bow: an East Asian man, muscular build; one of our mercs, a bow in her hand: a woman with wolf ears and a tail, long red hair, curvy build",
+  "view": "medium, from the side along the shooting line",
+  "tone": "Attractive people in an ordinary moment, in clothes that flatter them."
+ },
+ "e5107-4": {
+  "place": "an open-air archery range in a stone castle, with a wooden weapon rack full of fine bows",
+  "people": "the guest running after his horse: an olive-skinned, brown-haired man, hunk build; a merc leaping aside: a dark brown-skinned woman, athletic build",
+  "view": "low, the horse crashing into the rack of bows"
+ },
+ "e0939-3": {
+  "names": {
+   "A": "Ulric"
+  },
+  "place": "an indoor training hall in a stone castle, with open floor for sword practice",
+  "hour": "clear morning, sunlight from the windows",
+  "tone": "Attractive people in an ordinary moment, in clothes that flatter them."
+ },
+ "e1206-4": {
+  "place": "an indoor training hall in a stone castle, with open floor for sparring",
+  "hour": "late afternoon, golden sun through the windows",
+  "tone": "Attractive people in an ordinary moment, in clothes that flatter them."
+ },
+ "e1409-4": {
+  "place": "an indoor training hall in a stone castle, with a row of farmers holding spears",
+  "hour": "cool cloudy morning, grey light from the windows"
+ },
+ "e1703-3": {
+  "names": {
+   "A": "Leonid"
+  },
+  "place": "an indoor training hall in a stone castle, with a sparring ring on the floor",
+  "hour": "midday, bright light from the windows, dust in the air",
+  "tone": "Attractive people in an ordinary moment, in clothes that flatter them."
+ },
+ "e1984-4": {
+  "names": {
+   "A": "Freydis"
+  },
+  "place": "an indoor training hall in a stone castle, full of blindfolded mercs with wooden swords",
+  "hour": "evening, flickering firelight",
+  "tone": "Attractive people in an ordinary moment, in clothes that flatter them."
+ },
+ "e2529-3": {
+  "names": {
+   "A": "Roland"
+  },
+  "place": "an indoor training hall in a stone castle, with a sparring ring on the floor",
+  "hour": "early evening, orange light from the windows",
+  "tone": "Attractive people in an ordinary moment, in clothes that flatter them."
+ },
+ "e2992-4": {
+  "names": {
+   "A": "Ingrid"
+  },
+  "place": "an indoor training hall in a stone castle, with an egg on top of a wooden post",
+  "hour": "evening, warm candlelight"
+ },
+ "e3636-3": {
+  "place": "an indoor training hall in a stone castle, with a well-worn open manual",
+  "hour": "mild afternoon, soft light from the windows"
+ },
+ "e4155-3": {
+  "names": {
+   "A": "Halvard"
+  },
+  "place": "an indoor training hall in a stone castle, with a tiny bell hanging on a string",
+  "hour": "dusk, candles lit, dim blue windows"
+ },
+ "e4465-4": {
+  "place": "a grassy castle yard with a well, outside the door of a training hall, with a loaded wagon and a heap of armour in the grass",
+  "tone": "Attractive people in an ordinary moment, in clothes that flatter them."
+ },
+ "e4483-4": {
+  "names": {
+   "A": "Astrid"
+  },
+  "place": "an indoor training hall in a stone castle, with open floor for practice",
+  "view": "wide, from the far end of the hall, over the tired mercs to the trainer",
+  "mood": "weary, miserable",
+  "hour": "near midnight, candlelight, dark windows",
+  "tone": "Attractive people in an ordinary moment, in clothes that flatter them."
+ },
+ "e5134-4": {
+  "names": {
+   "A": "Rosamund"
+  },
+  "place": "an open courtyard in a stone castle, outside the door of a training hall, with room for a huge dragon and a pile of splendid weapons",
+  "tone": "Attractive people in an ordinary moment, in clothes that flatter them."
+ },
+ "n0389-1": {
+  "place": "an indoor training hall in a stone castle, with painted race lines on the floor; the people behind stand along the walls",
+  "hour": "bright forenoon, sun through the windows",
+  "tone": "Attractive people in an ordinary moment, in clothes that flatter them."
+ },
+ "e2682-3": {
+  "names": {
+   "A": "Thalor"
+  },
+  "place": "an open-air guard post on the wall of a stone castle, above a road, with crows flying up",
+  "view": "close, over the overseer's shoulder, toward the crows and the road"
+ },
+ "n0274-1": {
+  "place": "an open yard in a stone castle, below an open-air guard post on the wall where one lamp burns",
+  "view": "from the ground in the yard, past the thralls' faces, up to the lamp on the wall",
+  "others": "an overseer with a bow, small, beside the lamp; more thralls in plain ragged clothes: orc men and orc women, fair-skinned human men and fair-skinned human women",
+  "people": "a thrall looking up, in plain ragged clothes: an East Asian man, slender build; a silent thrall, in plain ragged clothes: a woman with jackal ears and a tail, straight black hair, slender build"
+ },
+ "e3578-4": {
+  "names": {
+   "A": "Tamsa"
+  },
+  "place": "an indoor weapon room in a stone castle, with fine arms on display and a few last pieces of leather on a table; the queue stands in line out through the door",
+  "hour": "noon, dusty light from the windows"
+ },
+ "e0355-4": {
+  "names": {
+   "A": "Ylva"
+  },
+  "place": "a plain classroom in a stone castle, with a hot meal on a small table; the captives behind sit in rows, facing it",
+  "view": "close on the steaming plate, the watching captives behind it",
+  "others": "captives in plain ragged clothes: East Asian human men and East Asian human women, orc men and orc women"
+ },
+ "e2704-4": {
+  "names": {
+   "A": "Freydis"
+  },
+  "place": "a plain classroom in a stone castle, with a new brass bell",
+  "view": "from among the frightened thralls, looking up at her and the bell",
+  "hour": "sunset, red light through the windows",
+  "others": "thralls in plain ragged clothes: olive-skinned human men and olive-skinned human women, dark-skinned human men and dark-skinned human women",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e3290-4": {
+  "place": "an open-air walled yard in a stone castle, with worn grass underfoot; the other captives stand back along the wall",
+  "others": "more captives in plain ragged clothes: olive-skinned human men and olive-skinned human women, orc men and orc women"
+ },
+ "e2642-4": {
+  "names": {
+   "A": "Saphra"
+  },
+  "place": "an indoor arena in a stone castle, with a fighting ring of sand; the other fighters stand around the ring",
+  "view": "sand level, side on",
+  "hour": "rainy forenoon, soft light from the windows",
+  "others": "more thrall gladiators in plain ragged clothes: elven men and elven women, orc men and orc women",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e5088-3": {
+  "place": "an indoor contracts office in a stone castle, with a desk and two contracts on it, one big and one small",
+  "view": "across the desk, facing them, the two contracts in front",
+  "hour": "early morning, first sun through the window",
+  "tone": "Attractive people in an ordinary moment, in clothes that flatter them."
+ },
+ "e2822-4": {
+  "names": {
+   "A": "Liriel"
+  },
+  "place": "an envoy's office in a stone castle, with everybody already seated at one big round table with liqueur on it",
+  "hour": "sunny afternoon, light from the windows"
+ },
+ "e3666-4": {
+  "names": {
+   "A": "Rosalind"
+  },
+  "place": "a farm garden at the foot of a stone castle, with a mandrake bed and a cart full of mandrake"
+ },
+ "n0437-1": {
+  "place": "a small new farm at the foot of a stone castle, with a bare field, a new fence, a cart and a small log barn"
+ },
+ "e0108-4": {
+  "names": {
+   "A": "Aurelith"
+  },
+  "place": "a big open hall in a stone castle, with a steward's desk covered in scribbled parchment"
+ },
+ "e1675-4": {
+  "names": {
+   "A": "Lian"
+  },
+  "place": "a big open hall in a stone castle, wide and clear, with one desk heaped with papers",
+  "view": "wide, past the collector's shoulder to her desk, the hall open behind her",
+  "hour": "rainy evening, candles on the desk"
+ },
+ "e3815-4": {
+  "names": {
+   "A": "Farida"
+  },
+  "place": "a big open hall in a stone castle, with old account books on a table",
+  "view": "low across the open account book, up at her face, the wide hall behind",
+  "hour": "early morning, pale sun through the windows"
+ },
+ "e4269-4": {
+  "names": {
+   "A": "Elowen"
+  },
+  "place": "a big open hall in a stone castle, with a table between the steward and the patron and an old letter",
+  "view": "from the side, at eye level, the steward and the patron face to face, the crowd in the hall behind",
+  "hour": "evening, firelight and candles"
+ },
+ "e3501-3": {
+  "place": "a mages' study in a stone castle, with desks and one big magic circle glowing on the floor",
+  "view": "wide, from a high corner, the whole floor circle in sight"
+ },
+ "e4054-4": {
+  "names": {
+   "A": "Ophira"
+  },
+  "place": "an indoor salon in a stone castle, with couches and a carpet",
+  "view": "close, on the two heads together, the guests far behind",
+  "hour": "late afternoon, low sun through the windows"
+ },
+ "e4226-3": {
+  "names": {
+   "A": "Florian"
+  },
+  "place": "an indoor salon in a stone castle, with a couch for two",
+  "hour": "early evening, warm candlelight, lilac sky in the windows"
+ },
+ "e1061-4": {
+  "names": {
+   "A": "Seraphine"
+  },
+  "place": "a scribes' workroom in a stone castle, with writing desks and shelves of tomes",
+  "view": "low, from behind a writing desk, looking up at the god",
+  "hour": "still night, candles and cold starlight through the windows"
+ },
+ "e4868-3": {
+  "place": "a torture room in a stone castle, with a small copper coil on a table",
+  "hour": "night, dim firelight, a few small blue-white sparks at the coil"
+ },
+ "n0038-1": {
+  "place": "an indoor training hall in a stone castle, with fresh flat sand on the floor and ropes round the edge",
+  "people": "a thrall in plain ragged clothes: a scaled anthro dragonman, red dragon, tail with spikes along the top, with a snout, scales all over his face and body, hunk build; the thrall wrestling him, in plain ragged clothes: a furry anthro wolfman, grey wolf, with a snout, fur all over his face and body, muscular build; the trainer: a dark brown-skinned woman, athletic build",
+  "others": "more thralls in plain ragged clothes, olive-skinned human men and olive-skinned human women, orc men and orc women",
+  "view": "from the ropes, at eye level",
+  "hour": "late afternoon, golden sun through the windows",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e4197-3": {
+  "place": "a stone passage inside a castle, at a big warehouse door with one large lock, the other customers in line along the passage behind",
+  "hour": "late morning, sunlight from a window"
+ },
+ "e1821-4": {
+  "place": "an open-air guard post on top of a stone castle wall, the other guards in a row along the wall behind",
+  "view": "from beside the archers, along the wall, the crow in the sky ahead",
+  "tone": "Attractive people in an ordinary moment, in clothes that flatter them."
+ },
+ "e5214-4": {
+  "place": "an open-air guard post on top of a stone castle wall, above a forest, the other guards further along the wall",
+  "view": "wide, from behind the guards, out over the treetops"
+ },
+ "e0026-3": {
+  "names": {
+   "A": "Kenji"
+  },
+  "place": "an indoor training hall in a stone castle, with a flat dirt floor",
+  "people": "Kenji, the trainer, a bucket in his hand: an East Asian man, beefy build; the beaten thrall, in plain ragged clothes: a scaled anthro dragonman, teal dragon, tail with fins, with a snout, scales all over his face and body, hunk build",
+  "others": "more thralls in plain ragged clothes, orc men and orc women, dark-skinned human men and dark-skinned human women",
+  "view": "from the floor, looking up",
+  "hour": "humid afternoon, soft grey light through the windows",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e2379-4": {
+  "place": "a shrine room in a stone castle, with many lit candles",
+  "people": "a soaked merc wrapped in a priest's robe: a scaled anthro dragonman, teal dragon, smooth tail, with a snout, scales all over his face and body, hunk build; another soaked merc: a fair-skinned northern woman, thick build; a priest, holding out a dry robe to her: an elf man with pointed ears, slender build",
+  "others": "more mercs and priests, dark-skinned human men and dark-skinned human women; furry anthro men with animal snouts and fur all over, no two the same animal (black panther, white tiger or leopard) and grown women in their thirties with cat ears and tails, no two with the same colours",
+  "mood": "weary relief, warm and hushed",
+  "hour": "night, candlelight, rain on the dark windows"
+ },
+ "e2410-4": {
+  "place": "an indoor training hall in a stone castle, with a dry dirt floor",
+  "people": "a thrall in plain ragged clothes, a fine sword slipping out of his hand: a furry anthro dogman, husky, with a snout, fur all over his face and body, beefy build; the thrall facing him, in plain ragged clothes, a fine sword in her hand: an elf woman with pointed ears, thick build",
+  "others": "more thralls in plain ragged clothes, fair-skinned human men and fair-skinned human women, dark-skinned human men and dark-skinned human women",
+  "mood": "sweltering, strained, a little funny",
+  "hour": "hot midday, hard sun through the windows",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e2908-3": {
+  "names": {
+   "A": "Thalion"
+  },
+  "place": "a wide indoor training hall in a stone castle, with a barrel in the middle of the dirt floor",
+  "people": "a thrall guarding the barrel, in plain ragged clothes: an orc man, burly build; a thrall rushing at the barrel, in plain ragged clothes: an olive-skinned, brown-haired woman, athletic build; Thalion, the trainer: an elf man with pointed ears, muscular build",
+  "others": "more thralls in plain ragged clothes, dark-skinned human men and dark-skinned human women; mercs watching from the side, scaled anthro dragonmen with snouts, no two the same colour (red, green or white) and grown women in their thirties with dragon horns and tails, no two with the same colours",
+  "view": "from high in a corner, the barrel central",
+  "hour": "bright noon, sunbeams through the windows, dust in the air",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e3987-4": {
+  "place": "an indoor training hall in a stone castle, with a flat dirt floor",
+  "people": "the thrall who lasted longest, in plain ragged clothes, swinging a chained weapon: a woman with short green hair, dark dragon horns and a heavy green dragon tail with tough, smooth scales, athletic build; a thrall attacking her, in plain ragged clothes: a fair-skinned northern man, muscular build; another attacking thrall, in plain ragged clothes: a furry anthro wolfman, grey wolf, with a snout, fur all over his face and body, athletic build",
+  "others": "more thralls in plain ragged clothes, dark-skinned human men and dark-skinned human women; furry anthro men with animal snouts and fur all over, no two the same animal (lion, white tiger or black panther) and grown women in their thirties with cat ears and tails, no two with the same colours",
+  "view": "low, past the attackers' backs, toward her",
+  "hour": "mild morning, pale light through the windows",
+  "tone": "Everyday people in an everyday moment."
+ },
+ "e4346-4": {
+  "names": {
+   "A": "Amina"
+  },
+  "place": "an indoor training hall in a stone castle, with a bare dirt floor and an open door",
+  "people": "Amina, the trainer: a dark brown-skinned woman, athletic build; a worn-out thrall, in plain ragged clothes: an orc man, burly build; another worn-out thrall, in plain ragged clothes: a fair-skinned northern woman, slender build",
+  "others": "more thralls in plain ragged clothes, elven men and elven women; scaled anthro dragonmen with snouts, no two the same colour (blue, orange or white) and grown women in their thirties with dragon horns and tails, no two with the same colours",
+  "view": "wide, tired thralls leaving through the door",
+  "hour": "grey dusk, fading light through the windows, a few candles"
+ },
+ "e5235-4": {
+  "names": {
+   "A": "Vashka"
+  },
+  "place": "an indoor training hall in a stone castle, with a flat dirt floor",
+  "people": "the thrall who won, in plain ragged clothes: a furry anthro wolfman, grey wolf, with a snout, fur all over his face and body, lean build; Vashka, the trainer: a woman with long black hair, black dragon horns and a thick black dragon tail with broad bony plates and dull scales, athletic build; the traveller watching, in a travel cloak: an East Asian man, slender build",
+  "others": "three beaten thralls and more thralls watching, all in plain ragged clothes, olive-skinned human men and olive-skinned human women; furry anthro men with animal snouts and fur all over, no two the same animal (lion, black panther or orange tiger) and grown women in their thirties with cat ears and tails, no two with the same colours",
+  "hour": "evening, warm firelight",
+  "tone": "Everyday people in an everyday moment."
+ }
 }

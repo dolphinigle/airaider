@@ -41,6 +41,18 @@ rows = ''.join(f'<section><h2>{e(n)}</h2><p>{e(why)} <b>In the background:</b> {
     for n, st, why, ts in B if st == 'sample')
 page = open(f'{here}/concepts.src.html').read().replace('{{ROWS}}', rows)
 page = page.replace('{{PROMPT}}', full('Tavern', "Minstrels' Taproom"))
+import collections, cast   # the cast of every building: one strip each (cast.py strips), who from place-art.md's slots table
+W = collections.defaultdict(list); AN = {'windup': 'wind-up'}
+for l in open(f'{here}/../../docs/design/place-art.md').read().split('<!-- slots:start -->')[1].split('<!-- slots:end -->')[0].split('\n')[3:]:
+    if l:
+        b, n, who, pose = [x.strip() for x in l.strip('|').split('|')]; at = b.strip('*') or at; W[at].append(f'{who[0].upper() + who[1:]}: {pose}')
+NM = {l[2:].split('>')[0].strip(): l.split('>')[1].split('|')[0].strip() for l in open(f'{here}/tiers.txt') if l.startswith('= ')}; CA = cast.cast()
+if set(CA) != set(NM): sys.exit(f'cast.txt and tiers.txt differ: {set(CA) ^ set(NM)}')
+if set(W) != set(NM.values()): sys.exit(f'place-art.md slots and tiers.txt differ: {set(W) ^ set(NM.values())}')
+def one(i, b):
+    n = len(CA[b][0]); w = re.sub(r' \(the second place spare for now\)', '', '; '.join(W[NM[b]])) + '.' if n else 'Nobody has a place here yet.'; v = {0: ' All five are visitors, for size.', 4: ' The last one is a visitor, for size.', 5: ''}.get(n, f' The last {5-n} are visitors, for size.')
+    return f'<figure><img src="cast/{i:02d}.jpg" alt="The people of the {e(NM[b])}" loading="lazy"><figcaption><b>{e(NM[b])}</b> {e(w + v)}' + (' <b>Our sprites for this skill do other work.</b>' if CA[b][1] else '') + '</figcaption></figure>'
+page = page.replace('{{CAST}}', ''.join(one(i, b) for i, b in enumerate(CA)))
 os.makedirs(f'{here}/raw/concepts', exist_ok=True)
 open(f'{here}/raw/concepts/index.html', 'w').write(page)
 print(sum(b[1] == 'sample' for b in B), 'sample buildings,', os.path.realpath(f'{here}/raw/concepts/index.html'))

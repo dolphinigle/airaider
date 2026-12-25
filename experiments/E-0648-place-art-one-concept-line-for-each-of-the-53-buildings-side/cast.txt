@@ -1,0 +1,57 @@
+# Who stands in each room, for its attached picture and for putting our people back: the unit who really does that job, in the animation the room uses (D-1103, after point 2476).
+# Building | people, workers first: <race-gender> <skill> <animation>. Mercs wherever a merc may do the job, thralls only where the game says so.
+# Animations and numbers follow place-art.md "Who stands in a room"; cast.py fills a room with fewer than five up to five with calm visitors.
+# Written by an AI writer from each unit's own work line (E-0646 table). "?" at the end: the job's skill gives no work animation that fits the room.
+Gate | orc-man polearm idle, elf-woman bow idle
+Library | westerner-man lore work, dragonkin-woman melee-unorthodox idle
+Colosseum | orc-man thrall-melee windup, wolfkin-man crafting idle
+Salon | easterner-man roguery work, orc-woman mining idle
+Tournament Grounds | elf-man bow windup, southerner-man mining idle
+Museum | wolfkin-man mining work, elf-man mining idle
+Garden | catkin-woman nature work, dragonkin-man bow idle
+Zoo | northerner-woman animal-handling work, wolfkin-man crafting idle
+Guild Hall | easterner-woman leadership work, orc-woman mining idle
+Armory | orc-man smithing work, dragonkin-woman melee-unorthodox idle
+Port | dragonkin-woman crafting work, southerner-man mining idle
+Farm | northerner-man nature work, dragonkin-woman nature work, orc-woman nature work, southerner-woman nature work, wolfkin-man nature work
+Pasture | elf-woman animal-handling work, dragonkin-man animal-handling work, catkin-woman animal-handling work, orc-man animal-handling work, easterner-woman animal-handling work
+Hunter's Lodge | southerner-man survival work, easterner-woman survival work, westerner-woman survival work, orc-man survival work, elf-man survival work
+Work Yard | wolfkin-woman athletics work, elf-woman athletics work, westerner-man athletics work, southerner-woman athletics work, orc-man athletics work
+Mine | easterner-man mining work, dragonkin-woman mining work, northerner-man mining work, westerner-man mining work, orc-woman mining work
+Workshop | catkin-woman crafting work, westerner-woman crafting work, dragonkin-man crafting work, elf-woman crafting work, southerner-man crafting work
+Tailor | elf-woman tailoring work, northerner-woman tailoring work, orc-man tailoring work, southerner-man tailoring work, catkin-woman tailoring work
+Smithy | westerner-woman smithing work, easterner-man smithing work, northerner-man smithing work, dragonkin-man smithing work, wolfkin-woman smithing work
+Alchemy Lab | elf-man alchemy work, southerner-man alchemy work, northerner-woman alchemy work, orc-man alchemy work, catkin-woman alchemy work
+Apothecary | easterner-man doctor work, elf-woman doctor work, wolfkin-man doctor work, dragonkin-woman doctor work, southerner-man doctor work
+Kitchen | orc-man cooking work, southerner-woman cooking work, easterner-man cooking work, elf-woman cooking work, westerner-woman cooking work
+Brewery | southerner-woman roguery work, orc-woman roguery work, dragonkin-woman roguery work, elf-woman roguery work, westerner-woman roguery work ?
+Shrine | orc-man faith work, elf-man faith work, southerner-woman faith work, westerner-man holy work, catkin-man spirit-nature work
+Mage Tower | orc-man elemental work, elf-woman lightning work, westerner-woman elemental work, wolfkin-woman elemental work, easterner-man elemental work
+Scriptorium | elf-woman lore work, southerner-woman lore work, dragonkin-woman lore work, northerner-man lore work, catkin-man lore work
+Atelier | southerner-woman artistry work, northerner-man artistry work, elf-woman artistry work, orc-woman artistry work, dragonkin-woman artistry work ?
+Mess Hall | wolfkin-man cooking work, southerner-man mining leisure, elf-woman elemental leisure
+Tavern | elf-man negotiation work, orc-woman mining leisure, northerner-man two-handed-heavy leisure
+Bathhouse | elf-man alchemy work, dragonkin-man unarmed leisure, southerner-woman bow leisure
+Laundry | southerner-man survival work, wolfkin-man crafting leisure, catkin-woman alchemy leisure ?
+Infirmary | westerner-woman doctor work, orc-man polearm rest, elf-man mining rest
+Common Room | catkin-woman artistry work, wolfkin-man crafting leisure, orc-man polearm leisure
+Dormitory | wolfkin-man athletics work, orc-woman mining rest, elf-man mining rest, northerner-man fae rest, southerner-woman cooking rest ?
+Prison | orc-man thrall-mining rest, elf-woman thrall-lore rest, wolfkin-man thrall-smithing rest, northerner-woman thrall-cooking rest
+Torture Chamber | westerner-man intimidation work, elf-man intimidation work, orc-man intimidation work, dragonkin-woman intimidation work, westerner-woman intimidation work
+Pillory Hall | northerner-woman dual-wield windup, westerner-man single-weapon attack, wolfkin-woman unarmed windup, easterner-man polearm attack, orc-man weapon-and-shield windup
+Watchtower | elf-woman bow windup, northerner-man crossbow attack, catkin-woman throwing windup, westerner-man firearm attack, southerner-woman bow windup
+Thrall Mess | easterner-man thrall-cooking leisure, orc-woman thrall-mining leisure
+Discipline Yard | orc-man thrall-mining idle, northerner-woman thrall-athletics idle
+Captive Yard | elf-woman thrall-lore idle, wolfkin-man thrall-smithing idle
+Captive Market | southerner-woman leadership work, westerner-man leadership work, wolfkin-man leadership work, catkin-man leadership work, northerner-man leadership work
+Broker's Hall | southerner-man intimidation work, elf-woman intimidation work, northerner-man intimidation work, orc-man thrall-mining idle, elf-woman thrall-lore idle
+War Room | dragonkin-man bow idle, orc-woman mining idle, elf-man mining idle
+Training Ground | westerner-man single-weapon windup, orc-woman two-handed-heavy attack, elf-woman dual-wield windup, wolfkin-man unarmed attack
+Training Pit | easterner-woman intimidation work, northerner-woman intimidation work, easterner-man thrall-cooking idle, wolfkin-man thrall-smithing idle
+Market | southerner-man negotiation idle, easterner-woman negotiation talk
+Contracts Office | dragonkin-man bow idle, wolfkin-man crafting idle
+Warehouse |
+Embassy | easterner-man negotiation work, westerner-man negotiation work, southerner-woman negotiation work, elf-man mining idle, dragonkin-woman melee-unorthodox idle
+Arsenal |
+Inn | orc-man leadership work, northerner-woman leadership work, southerner-man leadership work, catkin-woman leadership work, elf-man leadership work
+Reliquary |
