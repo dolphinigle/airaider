@@ -142,6 +142,12 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **Nine borders ready to build** (`compose12.py`, `jobs12.txt`, `prompts/bd-*.txt`, $0.50): straight, cut out, running off top and bottom; not on the page yet.
 - Haiku: nothing covers portrait or text in any; B and D 8 (B's kinds the quickest to tell apart, D's tint the clearest colour cue), A and F 7, C and E 6.5.
 
+**Round 19 (point 2466): tinted paper, a drawing behind the facts, a border by kind,** in the working screens, version `1798205536-6bbb`. A trial of six of the 54: wolfkin man merc, catkin woman thrall, orc woman captive, dragonkin woman in all three kinds.
+- **The drawings** (`compose14.py` with the table of all 18 creatures, `jobs14.txt`, `prompts/dc-*.txt`; square, $0.108 each, $0.65): a woodcut in three pure inks, red the creature, green the plants, blue the rest. The inks come apart without mixing, so one drawing takes any unit's three colours. All 54 would cost about $5.80.
+- **On the page** (`mock/deco.py`; `#dw`, `#ti`, `#bd` in `merc.html`): an even tint of the leading colour; the lines print at 60% in the open paper and fade softly behind words and numbers, the paper keeps one colour. Borders 40 px wide, repeating without a seam: gold studs on crimson, iron bar and chain, post and rope. The splotches and the captive's nails are gone.
+- **Checked:** contrast behind the words at least 4.3 to 1 (`mock/contrast.cjs` now measures only there); all fifty-six fit. Haiku: wolf 7, cat 7, thrall dragon 6, captive dragon 5, bison 4: a captive's bars and rope are lost behind its two big buttons.
+- *Lesson:* masks do not load from disk; pack them as data in a script (`deco.js`).
+
 ## Next
 
-The designer's pick of A to F (or a mix), then it is built into the three working screens; the captive's nails go; dull palettes; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
+The designer's look at the trial; then a captive's drawing composed for its page, and the rest of the 54 (or as notes for the v6 implementor); dull palettes; the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
