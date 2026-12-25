@@ -4618,3 +4618,6 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2369. **What each tier of the fort is made of; gold is a tier-5 material, a legendary ingot tier 6 (2026-12-25, the designer, on the design for point 2368).** Verbatim: "T1 is wood, handmade, is good. T2 should be bricks and stone with wood. T3 is glass and stone. T4 is carpets, hardwood. the curtains are terrible, doesnt look rpgey, pls figure out what it should be. i think the theme is like luxury castle, not cabaret. T5 is good, marble and gold (gold will be a T5 material). T6 also material wise good (like mythril or some kind if legendary ingot)."
     - *Claude's:* no gold below tier 5 on the fort (tier 4 has bronze and steel); tier 4's "secret club" underground is dropped with the curtains. The undergrounds are still open.
+
+2370. **The underground is what a mercenary company digging under its own fort would really make; no found caverns, crypts, temples or geodes (2026-12-25, the designer, on the design for point 2368).** Verbatim: "t1 cellar should just be dirt with wooden scaffolds or something. great cavern makes no sense for a mercenary comapny buidling a fort. same for the underground concepts, they make no sense"
+    - Tier 1's underground: dirt walls held by wooden scaffolds. The others are open.
