@@ -412,12 +412,14 @@ H is the figure from head to feet, never the sprite's canvas, which has empty ma
 
 ### The relic page: notes for the v6 implementor
 
+**On paper since pts 2534, 2535, 2538 (E-0669).** The relic list is one handmade sheet, the people list another; one large woodcut runs behind each whole list, one more behind the big card's words. The ink is the rarity of the thing on it, in two colours for a striped band, and changes from row to row. A thrall's row has a pale slate-blue wash, the chosen person's a gold one. **Print the woodcuts fainter than in the pictures** ([art-on-paper.md](art-on-paper.md)).
+
 Accepted (pts 2338, 2346, 2349, 2351; E-0657). The playable mock https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF is the reference for behaviour, its code in E-0657 `mock/app.js`. The rules of relics themselves: [relics.md](relics.md).
 
 | Picture | Shows |
 |---|---|
 | ![a relic picked](../img/concept-art/relics/relic-page-1-relic-picked.jpg) `relics/relic-page-1-relic-picked.jpg` | The Stag Tapestry picked: what the swap changes for each person, who gains most first. Off: the two orb buttons look usable; with no orb or no empty slot they are greyed out. |
-| ![a person picked](../img/concept-art/relics/relic-page-2-person-picked.jpg) `relics/relic-page-2-person-picked.jpg` | Silvan picked: the relics that suit them, bonuses lit or faded; the people sorted by Roguery; losses on a second line. Off: the same two buttons. |
+| ![a person picked](../img/concept-art/relics/relic-page-2-person-picked.jpg) `relics/relic-page-2-person-picked.jpg` | Silvan picked: the relics that suit them, bonuses lit or faded; the people sorted by Roguery; losses on a second line. Off: the same two buttons; the skill the list is sorted by (at the end of the name line) lacks its gold frame where it is the main skill; the amber ink hardly shows on Silvan's gold row. |
 
 In both, the tiny building icons on the chips are the painter's own: use the game's.
 

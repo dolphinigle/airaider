@@ -5042,3 +5042,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2536. **The goods list has no drawing behind it (2026-12-25, the designer; E-0669).** Verbatim: "fix the goods list, remove the background image. it doesnt work here because it clashes with the greyed out items". Plain paper; the rest of the list as accepted (point 2504).
 
 2537. **Principle: a woodcut only where nothing is greyed out (2026-12-25, the designer).** Verbatim: "pls add principle: woodchip only added if it doesnt have greyed out stuffs". A paper that shows locked, empty or switched-off things pale stays plain.
+
+2538. **The relic screens on paper are accepted; most woodcuts are dampened in the real game (2026-12-25, the designer; E-0669).** Verbatim, on the relic screens with their woodcuts in rarity colours: "looks good. just add a note to dampen most of them in the real game." Saved over `relics/relic-page-1`, `-2`.

@@ -86,6 +86,10 @@ Put the creature where the screen has the most empty paper; the text above is fo
 
 Strength 3 (lines 20%, tint 3%) is accepted too, for a place where 2 is still too much. Measure the contrast only right behind the words (`mock/contrast.cjs`), never over the whole sheet.
 
+## Fainter in the game than in the concept art (point 2538)
+
+**The concept pictures show most woodcuts too strong; the real game dampens them** (points 2529, 2538): the end of the week, the quest's selector, the relic screens. Start from the strengths under "Printing it", lower still behind small chips and numbers, and judge it on the real screen: the facts are read first, the picture is noticed second.
+
 ## When a paper has no woodcut (point 2537)
 
 **A paper with greyed-out things on it stays plain.** Locked, empty or switched-off items are pale, and pale lines behind them make both hard to read. So the goods list is plain paper (point 2536). A woodcut goes only where everything on the paper is in full ink, or where the pale things stand on opaque cards of their own (*Claude's*, as in the quest's unit selector).
