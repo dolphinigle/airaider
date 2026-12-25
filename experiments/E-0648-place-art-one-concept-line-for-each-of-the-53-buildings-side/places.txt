@@ -1,26 +1,16 @@
-# The places table, DRAFT of its design (D-1103 point 2492): five rows a room. Examples only: two rooms already drawn, so the "final" rows are the real ones.
+# The places table, DRAFT of its design (D-1103 point 2492): five rows a room. Examples only: two rooms already drawn, so the rows are the real ones.
+# Table 4: filled in AFTER the drawing, from the picture (grid.py, place_five.py, points.py), never written by an AI. The rough places before it are a column of table 2 (picture.txt).
 # = Building | tier name
-# plan/final | place | who | animation | across: 0 left, 100 right | feet: % down the picture | size: 100 = somebody at the very front | faces | stands on | words for the painter ("-": none)
-# "plan" is written before the drawing and sets up the attached picture; "final" is the same row after the drawing, moved onto the open floor: the one the game reads.
+# final | place | who | animation | across: 0 left, 100 right | feet: % down the picture | size: 100 = somebody at the very front | faces | stands on
 = Mage Tower | Master Mage's Study
-plan | 1 | Mage | work | 12 | 85 | 90 | right | floor | -
-plan | 2 | Mage | work | 50 | 78 | 80 | right | floor | beside the telescope
-plan | 3 | Mage | work | 31 | 92 | 100 | left | floor | -
-plan | 4 | Mage | work | 70 | 92 | 100 | right | floor | -
-plan | 5 | Mage | work | 89 | 85 | 90 | left | floor | -
-final | 1 | Mage | work | 15 | 80 | 83 | right | floor | -
-final | 2 | Mage | work | 52 | 96 | 96 | right | floor | -
-final | 3 | Mage | work | 32 | 96 | 96 | left | floor | -
-final | 4 | Mage | work | 71 | 96 | 96 | right | floor | -
-final | 5 | Mage | work | 89 | 88 | 90 | left | floor | -
+final | 1 | Mage | work | 15 | 80 | 83 | right | floor
+final | 2 | Mage | work | 52 | 96 | 96 | right | floor
+final | 3 | Mage | work | 32 | 96 | 96 | left | floor
+final | 4 | Mage | work | 71 | 96 | 96 | right | floor
+final | 5 | Mage | work | 89 | 88 | 90 | left | floor
 = Captive Yard | Comfortable Captive Yard
-plan | 1 | Thrall off duty | idle | 27 | 92 | 100 | right | floor | -
-plan | 2 | Thrall off duty | idle | 49 | 85 | 90 | left | floor | -
-plan | 3 | Visitor | idle | 90 | 78 | 80 | left | steps | up on the steps
-plan | 4 | Visitor | idle | 71 | 92 | 100 | right | floor | -
-plan | 5 | Visitor | idle | 10 | 78 | 80 | right | steps | up on the steps
-final | 1 | Thrall off duty | idle | 24 | 92 | 100 | right | floor | -
-final | 2 | Thrall off duty | idle | 45 | 86 | 92 | left | floor | -
-final | 3 | Visitor | idle | 84 | 60 | 69 | left | steps | -
-final | 4 | Visitor | idle | 60 | 91 | 98 | right | floor | -
-final | 5 | Visitor | idle | 13 | 62 | 71 | right | steps | -
+final | 1 | Thrall off duty | idle | 24 | 92 | 100 | right | floor
+final | 2 | Thrall off duty | idle | 45 | 86 | 92 | left | floor
+final | 3 | Visitor | idle | 84 | 60 | 69 | left | steps
+final | 4 | Visitor | idle | 60 | 91 | 98 | right | floor
+final | 5 | Visitor | idle | 13 | 62 | 71 | right | steps
