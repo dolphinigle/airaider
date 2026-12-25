@@ -1,0 +1,287 @@
+# The upgrades of the 53 buildings for v6: tier | v5's name | v6's name (= the same) | what one sees of it in the room. Goods and effects stay v5's (checked against v5's trees by upgrades.py).
+# "gold" is the building's gold-only level, a name with nothing to see. Buildings with no upgrades: Prison, Gate, Reliquary.
+= Library
+2 | Copy Desks | = | slanted desks with fresh copies drying on a line
+3 | Reading Room | Tall Bookcases | oak bookcases up the whole wall, with a ladder
+4 | Arcane Archive | Forbidden Books | a locked glass case of glowing tomes
+= Colosseum
+2 | Arena Sand | Clean Sand | raked golden sand on the ring
+3 | Beer Stands | = | a barrel stand with mugs beside the benches
+4 | Arena Elixirs | = | a rack of bright bottles at the fighters' gate
+= Salon
+2 | Gaming Tables | = | card and dice tables
+3 | Wine Tastings | Tasting Table | a long table of glasses and decanters
+4 | Perfumed Rooms | Perfume Tray | perfume bottles on a silver tray
+= Tournament Grounds
+2 | Mead Tents | Mead Tent | a striped tent with a mead barrel
+3 | Steel-Tipped Arrows | = | racks of shining arrows by the shooting line
+4 | Champions' Arms | Champions' Bows | a stand of carved prize bows
+= Museum
+2 | Sketches | Pinned Sketches | a drawing beside every find
+3 | Runestone Hall | Runestone Ring | a ring of standing runestones
+4 | Portrait Gallery | Portrait Wall | portraits in heavy frames
+= Garden
+2 | Compost | Compost Heap | a steaming heap behind the beds
+3 | Statuary | Garden Statues | mossy statues among the hedges
+4 | Crystal Grotto | = | a small cave of real crystals
+= Zoo
+2 | Feeding Time | Feeding Trough | a long trough and a bucket of meat
+3 | Enclosures | Iron Enclosures | roomy cages with rocks and small trees
+4 | New Stock | Rare Beasts | a white tiger and bright parrots
+= Guild Hall
+2 | Fine Carpets | = | patterned carpets up to the high seat
+3 | Velvet Banners | = | long velvet banners behind the high seat
+4 | Grand Hall | Carved Guest Seats | rows of cushioned hardwood seats
+= Armory
+2 | Oiling | Oiling Bench | a bench of oil jars and rags
+3 | Weapon Racks | = | iron racks full of blades
+4 | Armour Fittings | Suits of Armour | full suits of armour in two lines
+= Port
+2 | Sailor Charms | Sailors' Charms | lucky charms hanging on a post
+3 | Salted Cargo | = | barrels of salted food on the quay
+4 | Tea Clippers | Tea Clipper | a sleek ship and its crates of tea
+= Gate
+= Farm
+2 | Manure Carts | Manure Cart | a loaded cart beside the beds
+3 | Weed Killer | = | a watering can marked with a skull
+4 | Growth Serum | = | green bottles dripping into the soil
+= Pasture
+2 | Mash | Mash Trough | a trough of warm mash
+3 | Salt Lick | = | a big white salt block on a post
+4 | Blessed Herd | Blessing Bell | a softly glowing bell over the stalls
+= Hunter's Lodge
+2 | Snares | = | rope snares on every peg
+3 | Trail Rations | = | rows of packed jerky on a shelf
+4 | Steel Traps | = | open steel jaws hung along the wall
+= Work Yard
+2 | Work Boots | = | a row of muddy boots under a bench
+3 | Work Cloaks | = | thick cloaks on a rack
+4 | Hobnailed Boots | = | fine nailed boots on their own stand
+= Mine
+2 | Grog Rations | Grog Barrel | a barrel with a tin cup on a chain
+3 | Blasting Charges | = | marked barrels with long fuses
+4 | Hoists | Great Hoist | a geared hoist over the shaft
+= Workshop
+2 | Blueprints | = | plans pinned all over the wall
+3 | Iron Chisels | = | chisels in neat rows by size
+4 | Lightning Lathes | = | lathes that crackle with small lightning
+= Tailor
+2 | Fulling | Fulling Tub | a steaming tub of wool cloth
+3 | Scouring | Scouring Tub | a soapy tub with a scrubbing board
+4 | Silk Weaving | Silk Loom | a wide loom of shining silk
+= Smithy
+2 | Coal Hearth | = | a forge heaped with glowing coal
+3 | Smith's Gloves | = | thick gloves on hooks by the furnace
+4 | Fire Forge | = | a roaring forge of magic flame
+= Alchemy Lab
+2 | Wax Seals | = | bottles closed with coloured wax
+3 | Glass Retorts | = | coils and bulbs of glass, bubbling
+4 | Catalysts | Dark Catalyst | a black flame in a sealed jar
+= Apothecary
+2 | Wooden Mortars | = | a row of mortars on the counter
+3 | Tinctures | = | small dark bottles with droppers
+4 | Mandrake Root | Mandrake Roots | sleeping roots with faces, in jars
+= Kitchen
+2 | Firewood | Firewood Stack | split logs piled by the hearth
+3 | Crockery | = | shelves of painted pots and bowls
+4 | Ice Cellar | = | a frosty little door in the wall
+= Brewery
+2 | Priming Sugar | = | sugar sacks and a scoop
+3 | Bread Starter | = | a bubbling crock under a cloth
+4 | Aged Casks | = | dark casks with carved fronts
+= Shrine
+2 | Vestments | = | folded robes on a shelf
+3 | Incense | Incense Burners | burners smoking on their chains
+4 | Holy Unguents | Holy Oils | small silver oil jars by the altar
+= Mage Tower
+2 | Scribed Sigils | Inked Sigils | black sigils drawn across the floor
+3 | Brewed Reagents | Reagent Table | a table of bubbling bottles
+4 | Spellbooks | Chained Spellbook | a huge spellbook chained to its stand
+= Scriptorium
+2 | Candlelight | Desk Candles | a candle on every desk
+3 | Book Clasps | = | trays of brass clasps
+4 | Jeweled Covers | = | trays of jewels beside a giant tome
+= Atelier
+2 | Egg Tempera | = | bowls of eggs and fresh yellow paint
+3 | Pigments | = | heaps of bright powder in dishes
+4 | Lapis Blue | = | deep blue stones and powder in jars
+= Mess Hall
+1 | Fruit | Fruit Basket | a basket of apples and pears
+2 | Cooked Meals | = | steaming plates on the serving bench
+2 | Grilled Meat | Meat Grill | a grill over the coals
+3 | Fresh Bread | = | loaves piled high down the table
+3 | Jerky Strips | = | strips of jerky on a rack
+3 | Pickle Jars | = | big jars along the shelf
+4 | Cheesecakes | Dessert Table | a side table of cheesecakes
+4 | Feast Nights | Feast Table | a table covered from end to end
+4 | Herb Roast | = | a great roast on a silver dish
+= Tavern
+1 | Fresh Milk | = | a milk can and clay cups
+2 | Pressed Juice | = | jugs of juice on the bar
+2 | Grog | Grog Keg | a small keg with a tap
+3 | House Ale | Ale Keg | a big keg behind the bar
+3 | Red Wine | Wine Rack | a rack of dark bottles
+3 | Honey Mead | Mead Jugs | golden jugs on a shelf
+4 | Sweet Liqueur | Liqueur Shelf | small coloured bottles before the mirror
+4 | Mulled Wine | Mulled Wine Pot | a copper pot steaming on the hearth
+4 | Iced Drinks | Ice Bucket | a frosty silver bucket on the bar
+= Bathhouse
+1 | Salt scrub | Salt Scrub | a bowl of coarse salt and a brush
+2 | Privy Paper | = | rolled paper by the privy door
+2 | Lye Wash | = | clay jugs of lye by the pool
+3 | Soap Bars | = | a shelf of coloured soaps
+3 | Incense Steam | Bath Incense | an incense burner on the pool's edge
+3 | Wool Towels | = | thick towels in a stack
+4 | Perfume | Bath Perfume | perfume bottles beside the pool
+4 | Lotions | = | bowls of lotion on a tray
+4 | Ember Steam Room | Steam Room | hot stones glowing behind a wooden door
+= Laundry
+1 | Hats | Hat Basket | a basket of hats
+2 | Work Clothes | = | folded shirts on a shelf
+2 | Sturdy Boots | = | rows of boots by size
+3 | Travel Cloaks | = | cloaks along a rail
+3 | Wool-lined Gloves | = | pairs of gloves on small pegs
+3 | Belts and Buckles | = | belts hung over a bar
+4 | Fine Clothes | = | open wardrobes of fine coats
+4 | Fine Boots | = | polished boots on a red step
+4 | Jewelry | Jewelry Case | an open case of rings and pins
+= Infirmary
+1 | Clean Bandages | = | rolls of white bandage
+1 | Patient Beds | = | made beds with clean sheets
+2 | Healing Salve | Salve Pots | small pots on a shelf
+2 | Candles | Bedside Candles | a candle by each bed
+3 | Potions | Potion Shelf | a shelf of red and blue bottles
+3 | Wound Wash | = | a basin and a bottle of clear spirit
+3 | Holy Water | Holy Water Basin | a stone basin by the door
+4 | Medicines | Medicine Cabinet | a tall cabinet of little drawers
+4 | Blessed Rites | Spirit Lamp | a pale light watching over the beds
+4 | Elixir | Elixir Case | glowing bottles in a glass case
+= Common Room
+1 | Dice and Cards | = | a barrel top with dice and cards
+2 | Sketch Corner | = | the mercs' own drawings on the wall
+2 | Pipe Nights | Pipe Rack | a rack of long pipes
+3 | Resin Pipes | Resin Burner | a small burner of sweet resin
+3 | Reading Nights | Bookshelf | a shelf of worn storybooks
+3 | Painted Figures | = | little painted soldiers on a table
+4 | Opium Den | Water Pipes | tall water pipes among the cushions
+4 | Gallery Wall | = | a wall of fine paintings
+4 | Magic Shows | Magician's Table | a red table of tricks and tomes
+= Dormitory
+1 | Plank bunks | Plank Bunks | rough bunks along the wall
+2 | Chairs and Cots | = | a chair and a cot for each merc
+3 | Cushions | = | cushions on every bed
+3 | Velvet Drapes | Velvet Bedcovers | thick velvet covers
+4 | Upholstered Suites | Upholstered Armchairs | deep armchairs by the beds
+4 | Armour stands | Armour Stands | a stand beside each bed
+= Prison
+= Torture Chamber
+2 | Whips | Whip Rack | whips on a row of pegs
+3 | Acid Drip | = | a jar dripping over an iron chair
+3 | Iron Locks | = | heavy locks on door and cage
+4 | Shock | Shock Coil | a copper coil spitting small sparks
+= Pillory Hall
+2 | Bone Clubs | = | clubs of bone in a basket
+3 | Branding Irons | = | irons glowing in a fire basket
+3 | Leg Irons | = | a row of leg irons on a rail
+4 | Hardwood Pillories | Hardwood Pillory | one tall carved pillory
+= Watchtower
+2 | Brick Battlements | = | a new brick wall with gaps for bows
+3 | Signal Fires | Signal Fire | a great fire in an iron basket
+3 | Night Patrols | Patrol Lanterns | a row of lanterns ready by the stairs
+4 | Silk Bowstrings | = | fine bows with shining strings
+= Thrall Mess
+2 | Gruel Pot | = | one big pot on the hearth
+2 | Rough Grog | Rough Grog Barrel | a barrel with a tin cup
+2 | Skimmed Milk | = | a milk can and a ladle
+2 | Salt Fish | = | stiff fish on a line
+3 | Black Bread | = | dark loaves on the counter
+3 | Meat Scraps | = | a tray of scraps
+3 | Cheese Rinds | = | a bowl of rinds
+3 | Small Beer | Small Beer Keg | a small keg on a stand
+4 | Roast Reward | = | one roast on show, for the best
+4 | Hot Meals | = | real plates, steaming
+4 | Watered Wine | = | a jug of pale wine
+4 | Pickled Rations | = | jars along a high shelf
+= Discipline Yard
+2 | Rope Binds | = | ropes over a rail
+2 | Breaking Stone | Rock Pile | a pile of rocks and heavy hammers
+2 | Scrubbing the Yard | Scrubbing Buckets | buckets and stiff brushes
+2 | Ink marks | Ink Table | a table of needles and black ink
+3 | Chains | Ball and Chain | iron balls in a row
+3 | Acid Burns | Acid Jars | stoppered jars on a high shelf
+3 | Hanging Cages | = | cages swinging from a beam
+3 | Cudgels | Cudgel Rack | a rack of cudgels
+4 | Steel Irons | = | bright steel cuffs on a board
+4 | The Pit Beasts | Chained Beast | a snarling beast on a short chain
+4 | Dark Rites | Dark Altar | a black stone with violet smoke
+4 | Branding Irons | Ever-Hot Brand | a brand that glows without a fire
+= Captive Yard
+2 | Candles | Shelter Candles | candles along the wall
+2 | Cots | = | simple cots under the roof
+2 | Sleeping rugs | Sleeping Rugs | woven rugs in a row
+2 | Salve Pots | Lash Salve | small pots by the washbasin
+3 | Straw Cushions | = | plain cushions on the benches
+3 | Tonics | Tonic Bottles | a tray of brown bottles
+3 | Chamber Pots | = | a neat row of pots
+3 | Soap | Washing Trough | a stone trough with soap
+4 | Medicine Chest | = | an open chest of medicines
+4 | Cooling compresses | Cooling Cloths | cloths in a bowl of frost
+4 | Cloaks | Warm Cloaks | cloaks on hooks by the door
+4 | Work Gloves | = | gloves in a basket
+= Captive Market
+1 | Order Book | = | a big open book on a stand
+1 | Catch List | = | a list nailed to a post
+3 | Keen Spotters | Spotters' Sketches | sketched faces pinned to a board
+4 | Master Hunters | Hunters' Map | a map of trails and marked camps
+= Broker's Hall
+2 | Shackles | Desk Shackles | a chain on every desk
+3 | Punishment Cages | Detention Cages | a cage in the corner for bad pupils
+4 | Opium Haze | Opium Burner | a burner smoking on the teacher's desk
+= War Room
+2 | Medium Quests | Region Map | a map of the near lands, with pins
+2 | Scout Reports | = | reports pinned beside the map
+3 | Hard Quests | Danger Map | a second map, its pins red
+3 | Informants | Informants' Letters | a stack of unsigned letters
+3 | Standing Orders | = | a sealed order nailed to the wall
+4 | Nightmare Quests | Nightmare Map | a black map under a cloth
+4 | Spymaster | Spymaster's Desk | a small locked desk in the corner
+= Arsenal
+1 | Climbing rope | Climbing Ropes | coils of rope on pegs
+1 | Padded jack | Padded Jackets | padded jackets on stands
+2 | Map | Map Shelf | rolled maps in pigeonholes
+2 | Healing draught | Healing Draughts | red bottles in straw
+2 | Smelling salts | Smelling Salts | small blue vials in a tray
+3 | Bombs | Bomb Bins | round bombs in stone bins
+3 | Scrolls | Scroll Rack | sealed scrolls in tubes
+3 | Coatings | Coating Jars | jars of weapon paste and brushes
+3 | Blessings | Blessing Bowl | a bowl of pale light
+4 | Turn undead scroll | Turn Undead Scrolls | white scrolls in a glass case
+4 | Coating: Melting | Melting Coating | a jar that has burned its shelf
+4 | Chilling elixir | Chilling Elixirs | bottles white with frost
+4 | Blinding smoke | Smoke Bombs | grey bombs in a padded drawer
+= Inn
+1 | Wanted Notice | = | a "Mercs wanted" sign by the door
+1 | Kin Notice | = | a notice showing the peoples we look for
+3 | Sharp-Eyed Notice | Sketched Notice | a notice with a sketched face
+4 | Exact Description | Painted Notice | a full painted portrait of who we want
+= Reliquary
+= Training Ground
+2 | Sparring | Sparring Ring | a ring marked in rope
+3 | Manuals | Fighting Manuals | open books on a stand
+4 | Armoured Drill | Drill Armour | a line of dented practice armour
+= Training Pit
+2 | Leashes | = | rope leashes on hooks
+3 | Weapons Drill | Chained Weapons | practice weapons chained to the wall
+4 | Masterwork Drill | Masterwork Weapons | fine weapons on hardwood racks
+= Market
+4 | Winter Stall | = | a stall with a stove and snow on its roof
+= Contracts Office
+2 | Second Offer | Second Notice Board | another board, already full
+2 | Buyer Ledgers | Captive Buyers' Board | what buyers want in a captive; only once the Obedience Classroom stands
+= Warehouse
+2 | Combinator | Combining Bench | a bench with two relic clamps
+4 | Guild Vaults | Hundred-Lock Vault | a vault door covered in locks
+= Embassy
+2 | Sealed Letters | = | letters with coloured wax seals
+3 | Diplomatic Wine | Wine Stand | a stand of fine bottles for guests
+4 | Gifts of State | = | jeweled gifts in glass cases

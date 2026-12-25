@@ -1040,3 +1040,12 @@ The designer (2026-12-25), verbatim: "remove power. power is deprecated, rmeov e
 - **Where v5 uses it, so that it is not carried over:** the merc card's emblem, the roster's cards, table and sort, the tray's figure and sort, the board's squad chips, the quest briefing, the level-up lines (`week/views.ts`), the text screens, and inside the engine the order in which mercs are proposed for a squad (`quest/board.ts`, `quest/index.ts`) and `squadPower` (`fight/index.ts`).
 - *Claude's:* where an order of fighters is needed, v6 sorts by the level of the skill they fight with; how a squad stands against a quest is the quest's own estimate, as now. An accepted picture or an older page that still shows Power is out of date on that point only.
 - v5 keeps it; nothing changes there.
+
+## FT-125 — v6: the Contracts Office gives out every request, the captive ones too
+
+**Status:** v6 (the real game) only; v5 stays as it is · **Reported:** 2026-12-25 (D-1103 point 2437), the designer: "Contract office now the sole building responsible for spawning both captive request and merc request, because the building was underperforming. -- the captive request should ONLY appear after classroom is built though."
+
+- Captive requests (v5: the Broker's Hall's side quests, [captives.md](design/captives.md) items 6 to 8) come from the Contracts Office, beside its supply runs and merc loans ([requests.md](design/requests.md)). The Broker's Hall (v6: Obedience Classroom, then Obedience School) only trains.
+- None appears before the Obedience Classroom is built.
+- Its upgrade for one captive request more moves along (v5: Second Request, shown as Buyer Ledgers; v6's name in E-0648 `upgrades.txt`).
+- *Claude's, open:* the classroom's screen keeps the training queue and "train and fulfill"; which building's tier and Effectiveness set the captive requests' stars and pay is for the balance pass (v5 reads the Prestige tier).

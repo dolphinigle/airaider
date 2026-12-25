@@ -112,7 +112,7 @@ The most people each room is drawn for, who they are, and their sprite pose ([th
 | **Discipline Yard / Punishment Grounds** | 2 | thralls off duty | idle |
 | **Thrall Shelter / Thrall Lodge** | 2 | thralls off duty | idle |
 | **Captive Market / Auction House** | 5 | Traffickers | work |
-| **Captive Classroom / Obedience School** | 3 | Handlers | work |
+| **Obedience Classroom / Obedience School** | 3 | Handlers | work |
 |  | 2 | captives being sold | idle |
 | **Map Room / War Room** | 3 | the quest's squad before it leaves | idle |
 | **Supply Room / Arsenal** | 1 | spare, nobody yet | none |
@@ -260,7 +260,7 @@ Agreed (pt 2431). The first name (tiers 1 to 3) and the second (4 to 6) in bold;
 | Discipline Yard | **Discipline Yard** | Strict Discipline Yard | Harsh Discipline Yard | **Punishment Grounds** | Royal Punishment Grounds | Nightmare Punishment Grounds | open to the air | none | none | none |
 | Captive Yard | **Thrall Shelter** | Quiet Thrall Shelter | Comfortable Thrall Shelter | **Thrall Lodge** | Royal Thrall Lodge | Enchanted Thrall Lodge | open to the air | none | none | none |
 | Captive Market | **Captive Market** | Busy Captive Market | Thriving Captive Market | **Auction House** | Royal Auction House | Legendary Auction House | any floor | none | bidders on the benches | a stand with a gavel, a silhouette on show |
-| Broker's Hall | **Captive Classroom** | Strict Captive Classroom | Master Handlers' Classroom | **Obedience School** | Royal Obedience School | Legendary Obedience School | any floor | none | none | a silhouette being trained (the Handlers'); the captive being sold is a sprite of its own |
+| Broker's Hall | **Obedience Classroom** | Strict Obedience Classroom | Harsh Obedience Classroom | **Obedience School** | Royal Obedience School | Legendary Obedience School | any floor | none | none | a silhouette being trained (the Handlers'); the captive being sold is a sprite of its own |
 
 #### Quest and other
 

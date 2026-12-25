@@ -134,7 +134,7 @@ Farmers grow vegetables, grain, flax, fruit, flowers and smokeleaf.
 1. **Farm.** Crop rows running out to the field. A log tool shed, a scarecrow, baskets of vegetables.
 2. **Orchard Farm.** Apple and pear trees among the beds. A brown stone well, a compost heap, ladders, full fruit baskets.
 3. **Bountiful Farm.** Walled beds of flax and bright flowers. A stone barn, beehives, a big iron plow.
-4. **Farmstead.** A white glasshouse of mandrakes in pots beside fat golden wheat. Hardwood carts, a grand fruit press.
+4. **Farmstead.** A white glasshouse of mandrakes in pots beside fat ripe wheat. Hardwood carts, a grand fruit press.
 5. **Royal Farmstead.** Tall golden wheat and rows of prize flowers between marble channels of running water. A golden sundial.
 6. **Enchanted Farmstead.** Crops of all four seasons grow side by side. Giant glowing blossoms, a mithril rain wheel, an emerald pool.
 
@@ -474,13 +474,13 @@ Traffickers bring captives in, and you can sell yours.
 5. **Royal Auction House.** A round golden stage that turns. White marble seats, black granite pillars, coin chests under guard.
 6. **Legendary Auction House.** An emerald stage under one pale light. Bids appear in the air in mithril letters.
 
-### Captive Classroom / Obedience School
+### Obedience Classroom / Obedience School
 
 Handlers, mercs with Intimidation, teach captives to obey here. A trained captive sells for gold.
 
-1. **Captive Classroom.** Log benches with ropes, facing a plank board of chalk drawings: kneel, bow, carry. A bell, a high stool for the handler.
-2. **Strict Captive Classroom.** Timber desks, each with an iron ring for the chain. A tall teacher's desk, shackles on hooks by a brown stone hearth.
-3. **Master Handlers' Classroom.** Rows of iron-bound desks before a raised stone platform. Collars and chains on the wall, a corner to practice serving at table.
+1. **Obedience Classroom.** Log benches with ropes, facing a plank board of chalk drawings: kneel, bow, carry. A bell, a high stool for the handler.
+2. **Strict Obedience Classroom.** Timber desks, each with an iron ring for the chain. A tall teacher's desk, shackles on hooks by a brown stone hearth.
+3. **Harsh Obedience Classroom.** Rows of iron-bound desks before a raised stone platform. Collars and chains on the wall, a corner to practice serving at table.
 4. **Obedience School.** Polished hardwood desks with steel cuffs before a big slate board. Red banners, trays and jugs for serving practice, a bronze bell.
 5. **Royal Obedience School.** Black granite desks edged in gold, a golden chain at each. A marble floor for practicing bows, the handler's golden chair.
 6. **Legendary Obedience School.** Chalk draws the lesson by itself on an emerald board. Mithril cuffs open for a good pupil, and bells ring at a slouch.
@@ -566,7 +566,7 @@ Buy goods here from traveling traders.
 
 ### Contracts Office / Trading House
 
-Clients order supplies here, or hire your mercs for a while.
+Clients order supplies or trained captives here, or hire your mercs for a while.
 
 1. **Contracts Office.** A plank desk and a notice board. A pot of ink, a waiting bench, one very full nail of papers.
 2. **Busy Contracts Office.** A timber counter with two hatches. Pigeonholes of letters, a waiting stove, a price list.
