@@ -6,8 +6,11 @@ from PIL import Image, ImageDraw
 import spots as S, prompt as Q
 NEAR, BACK, FAR, BEHIND = (48, 92), (43, 85), (38, 78), (43, 66)   # height and feet, % of the picture; BEHIND: behind a front piece, its top at their waist
 # room: [(unit, frame, x %, depth)], as the table says; the first stands behind the front piece where there is one
-FIVE = {'minstrels-taproom': [('catkin-woman--alchemy-1', 8, 12, BEHIND), ('orc-woman--mining-2', 2, 73, NEAR), ('northerner-man--fae-1', 2, 57, FAR), ('easterner-man--mining-4', 0, 38, NEAR), ('elf-woman--elemental-4', 0, 89, BACK)]}
+FIVE = {'minstrels-taproom': [('catkin-woman--alchemy-1', 8, 12, BEHIND), ('orc-woman--mining-2', 2, 73, NEAR), ('northerner-man--fae-1', 2, 57, FAR), ('easterner-man--mining-4', 0, 38, NEAR), ('elf-woman--elemental-4', 0, 89, BACK)],
+  'well-run-contracts-office': [('dragonkin-man--bow-4', 0, 10, BACK), ('wolfkin-woman--two-handed-heavy-4', 0, 28, NEAR), ('southerner-man--negotiation-5', 0, 49, BACK), ('elf-man--mining-4', 0, 69, NEAR), ('dragonkin-woman--melee-unorthodox-4', 0, 89, FAR)]}
 EDGE = {'minstrels-taproom': [(0, 485), (100, 480), (150, 470), (200, 460), (250, 460), (300, 447), (350, 418), (420, 400)]}   # Haiku over a numbered ladder, three reads at each x
+# after the drawing: the five moved by hand into the open floor of the picture as drawn (the designer: "you can do the move yourself"), from a map of floor dots read by Haiku
+MOVED = {'well-run-contracts-office': [('dragonkin-man--bow-4', 0, 9, (43, 84)), ('wolfkin-woman--two-handed-heavy-4', 0, 28, (48, 92)), ('southerner-man--negotiation-5', 0, 62, (40, 79)), ('elf-man--mining-4', 0, 88, (47, 91)), ('dragonkin-woman--melee-unorthodox-4', 0, 76, (36, 70))]}
 def stand(im, P):
     for u, n, x, (h, y) in sorted(P, key=lambda p: p[3][1]): S.paste(im, u, n, x, y, h)
     return im
@@ -21,6 +24,6 @@ if __name__ == '__main__':
         import re; p = next(p for _, n, p in Q.every() if re.sub('[^a-z]+', '-', n.lower()) == r); open(f'{X}/prompts/{r}.txt', 'w').write('\n\n'.join(t for _, t in p) + '\n')
     else:
         im = Image.open(f'{X}/raw/pics/tall/{r}.png').convert('RGB'); im = im.crop((0, im.height-1728, im.width, im.height)).resize((1672, 941), Image.LANCZOS).convert('RGBA')
-        im.convert('RGB').resize((2560, 1440), Image.LANCZOS).save(f'{X}/raw/mercs/{r}-empty.png'); F = FIVE[r]
+        im.convert('RGB').resize((2560, 1440), Image.LANCZOS).save(f'{X}/raw/mercs/{r}-empty.png'); F = MOVED.get(r, FIVE[r])
         if r in EDGE: m = Image.new('L', im.size); e = EDGE[r]; ImageDraw.Draw(m).polygon([(0, 0)]+e+[(e[-1][0], 0)], fill=255); im.paste(stand(im.copy(), F[:1]), (0, 0), m); F = F[1:]
         stand(im, F).convert('RGB').resize((2560, 1440), Image.LANCZOS).save(f'{X}/raw/mercs/{r}-put.png')
