@@ -127,6 +127,11 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - Ten pictures, $0.55. Checked: all fifty-six fit, worst contrast 5.3 to 1, lash bands without gaps.
 - Haiku: big and bold, no cuts, no face covered; dull palettes still go muddy (Burkloz; grey drops over a dark picture).
 
+**Round 16 (point 2457): the captive undone, the lashes bite the page,** version `1798204041-904f`.
+- **Captive:** the marks of round 14 again, the same to the byte. The big drops were "ultra ugly"; their drawings (`bg-drop*`) are unused.
+- **Thrall** (`marks` in `mock/strokes.py`): the lashes begin at about x 610 to 700 and are full from about 765 (before 520 and 760). Five of the fifteen are bitten out of the page by the portrait itself, as the merc's strokes are. Each lash's far end runs dry in streaks along its length, and each comes softly out of the picture along its own length, so that the paint has no straight start.
+- Checked: all fifty-six fit; worst contrast 6 to 1 for a thrall; every colour at least 12% on all.
+
 ## Next
 
-The designer's look at the big marks; whether dull palettes are brightened; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
+The designer's look at the lashes; whether dull palettes are brightened; then the three saved as concept pictures with the implementor's notes (FT-124); then relations and memories, the look side (redraws).
