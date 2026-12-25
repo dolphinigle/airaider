@@ -168,6 +168,10 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **Not used:** six separators in woodcut ink (`compose15.py`, $0.26), drawn before the card was suggested.
 - **Art on paper** is written down in [docs/design/art-on-paper.md](../../docs/design/art-on-paper.md).
 
+**Round 23 (point 2478): the card is ugly, only its right side stays, as the separator,** version `1798206785-274e`.
+- The straight part of the painted frame's right side, stretched to the screen's height (`cs-*` in `mock/deco.py`; `SIDE`, `BAND` in `merc.html`): ink line, band of about 30 px, cream margin; a gold leaf line from five stars; a half star striped. The picture is back at its full size, the row of faces at its full width.
+- Checked: all 56 fit, no text touches the strip, contrast as in round 22. Haiku: a tidy seam, five colours apart, grey the weakest beside the cream.
+
 ## Next
 
-The designer's pick of the card's seat; what stands for elves, orcs and humans; the rest of the drawings as concept or as notes for the v6 implementor; the three pages saved as concept pictures (FT-124); then relations and memories, the look side (redraws).
+The designer's word on the separator; what stands for elves, orcs and humans; the rest of the drawings as concept or as notes for the v6 implementor; the three pages saved as concept pictures (FT-124); then relations and memories, the look side (redraws).
