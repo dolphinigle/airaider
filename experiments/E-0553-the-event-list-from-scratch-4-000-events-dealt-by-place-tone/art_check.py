@@ -16,7 +16,7 @@ def show(title, kinds, L, want):
 K = lambda x, g: [p[4] for p in ppl if p[1] == x and p[2] == g]
 show('catfolk men', K('catfolk', 'man'), CAT, P['catkin-man']['rows']); wolf = [(('Dog' if a.startswith('Husky') else a), b, c, d) for a, b, c, d in P['wolfkin-man']['rows']]; show('wolfkin men', K('wolfkin', 'man'), WOLF, wolf)
 print('  dogs:', dict(C(k for k in K('wolfkin', 'man') if sort(k, WOLF) == 'Dog')))
-dm, dw = K('dragonkin', 'man'), K('dragonkin', 'woman'); show('dragonkin men', [k.split(',')[0] for k in dm], DRAG, P['dragonkin-man']['rows']); show('their tails', [k.split(',', 1)[-1] for k in dm], TAIL, P['tails']['dragonkin-man']); show("the women's tails", [k.split(' and ', 1)[-1] for k in dw], TAIL, P['tails']['dragonkin-woman'])
+dm, dw = K('dragonkin', 'man'), K('dragonkin', 'woman'); crocs = [p for p in ppl if p[1] == 'dragonkin' and p[4].startswith(A.CROC)]; print(f'\ncrocodiles: {len(crocs)} of {len(dm)} dragonkin men = {100 * len(crocs) / max(1, len(dm)):.1f}%   wanted 6%; builds', dict(C(p[3] for p in crocs))); dm = [k for k in dm if not k.startswith(A.CROC)]; show('dragonkin men', [k.split(',')[0] for k in dm], DRAG, P['dragonkin-man']['rows']); show('their tails', [k.split(',', 1)[-1] for k in dm], TAIL, P['tails']['dragonkin-man']); show("the women's tails", [k.split(' and ', 1)[-1] for k in dw], TAIL, P['tails']['dragonkin-woman'])
 for x in ('wolfkin', 'catfolk'): print(f'\n{x} women:', dict(C(k.split(',')[0] for k in K(x, 'woman')).most_common()))
 print('\nRULES')
 for r in R:

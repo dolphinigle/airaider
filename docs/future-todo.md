@@ -1070,3 +1070,12 @@ The designer (2026-12-25), verbatim: "Then add a notice todo to draw the backgro
 - **Drawn** (`docs/img/concept-art/paper/drawings/`): wolfkin man and woman, all three kinds; dragonkin woman, all three; catkin woman, thrall; orc woman, captive. The wolfkin man merc, the dragonkin woman's three, the cat and the orc are early ones in three inks: they work, redraw them only if they look different beside the rest.
 - **Ask the designer first: what stands for elves, orcs and the four human peoples.** Animals for everybody, as the table has now (stag, boar, bear, crane, lion, war horse ...), or animals only for wolfkin, catkin and dragonkin and something of their own for the rest (*Claude's* suggestion: a great tree and a moonlit glade for elves, crossed axes and a bone drum for orcs, a longship, a pagoda, a domed palace, a castle for the humans). Not answered yet (2026-12-25).
 - Draw one of a new race first and look, then the rest.
+
+## FT-128 — Level-up events for building levels 5 and 6, and the missing pictures of levels 3 and 4
+
+**Status:** open, v6 events · **Reported:** 2026-12-25 (D-1103 point 2512)
+
+The designer (2026-12-25), on whether every level-up should have its own picture: "yes they should. pls todo the tier 5/6, since their concepts arent done yet."
+
+- **Levels 5 and 6:** no stories and no pictures: 106 of each (53 buildings, two levels). Start once the levels' concepts and upgrades are designed. The way: E-0553 `buildings_steps2.py` and `buildings_steps2_pick.py` for the stories, `steps2_art.py` and `art_lean.py` for the picture table.
+- **Levels 3 and 4:** every story is written; each building has one picture for the two (35 at level 3, 18 at level 4), so 53 more are to draw, and 21 of the drawn ones show an old room. Both wait for the rooms' looks. About $0.0433 a picture: $2.30 and $0.90; give the cost and ask first.
