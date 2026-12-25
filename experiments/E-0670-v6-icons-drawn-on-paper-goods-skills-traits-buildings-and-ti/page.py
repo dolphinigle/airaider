@@ -37,7 +37,8 @@ for k, f in dict(w0='gold', w1='skill', w3='strip').items():
 os.system(f'python3 -W ignore concept.py {out}')
 for b, n in (('farm', '1-farm'), ('smithy', '3-smithy')):  # the accepted screens, their tiles three ways (concept.py)
     P[f'm/{b}-paint'] = 'data:image/jpeg;base64,' + base64.b64encode(open(f'../../docs/img/concept-art/screens/building-{n}.jpg', 'rb').read()).decode()
-    for k in ('wash', 'cut'): put(f'm/{b}-{k}', Image.open(f'raw/look/con-{b}-{k}.png'), 93)
+    for k in '12': put(f'm/{b}-p{k}', Image.open(f'raw/look/pp-{b}-{k}.png').convert('RGB'), 90)  # paper.cjs
+    for k in ('cut',): put(f'm/{b}-{k}', Image.open(f'raw/look/con-{b}-{k}.png'), 93)
 g = Image.open('../../docs/img/concept-art/hold/tiers/fort-T3.jpg').convert('RGB'); put('bg', g.resize((1280, 1280 * g.height // g.width)), 60)
 h = open('page.html').read().replace("<script>{\n", "<script>{\nconst P=" + json.dumps(P, separators=(',', ':')) + ";\n", 1)
 h = h.replace('src="i/${k}-${i}${r?\'-r\':\'\'}.webp"', 'src="${P[`i/${k}-${i}${r?\'-r\':\'\'}.webp`]}"').replace('<img src="i/${k}-${i}.webp"', '<img src="${P[`i/${k}-${i}.webp`]}"').replace('.src=b.dataset.z', '.src=P[b.dataset.z]')

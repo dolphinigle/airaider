@@ -41,4 +41,8 @@ The designer on round 1: a building's icon is **one object** (point 2553); icons
 
 Drawn before the designer said to wait, not shown yet ($0.27): `w-bld`, `w-bld-s` (the four building icons as woodcuts, at 2048 and 1024), `w-mix` (shackles, arm, iron, steel).
 
-**Waiting:** the tiles as woodcut, watercolour or painted.
+**The answer on round 3 came relayed by folder 1's session** (typed there by mistake, its words), so no D-1103 point until the designer confirms it here: "colour woodcut for tiles then. i think we need to fix the concept art for this farm/smithy though, it is very jarring compared to the rest of the game that has a paper feeling. can you try?" It would change point 2496 ("the buildings one are fine because semi transparent").
+
+**Round 4 (the building screens on paper, no cost, nothing drawn):** `paper-assets.py` cuts E-0669's accepted sheets, unit cards and woodcuts; `paper.cjs` restyles the copy of E-0642's mock (same places and facts) and takes the pictures `raw/look/pp-*`. **1:** paper sheets over the full painted room. **2:** the whole screen one paper page, the room a toned-down painting with a torn edge on it. Both: the woodcut tiles, the accepted rarity cards, the woodcut coin, gem and hammer; the goods' own icons are still v5's. Haiku's faults mended (the away worker's card, red bands, a long name, a wrapping row).
+
+**Waiting:** 1 or 2 (or the dark screens after all).
