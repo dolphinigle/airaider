@@ -1,0 +1,94 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "attack": {
+   "was": "He lunges to the right, hooking the bearded axe over his shield rim at full stretch, snarling.",
+   "why": "Axe raised high for a chop, but attack hooks; yank-back idea lost."
+  },
+  "windup": {
+   "was": "He twists far to the left behind his shield, the bearded axe raised high behind his head.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "thrower-elite-a",
+  "attack": {
+   "was": "He hurls himself forward to the right, the barbed harpoon just leaving his hand, rope trailing.",
+   "why": "Idea heaves the rope back over his shoulder; sentence throws the harpoon"
+  },
+  "windup": {
+   "was": "He leans far back to the left, the roped harpoon drawn back high over his shoulder.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "cry": {
+   "was": "He sets the great chisel against his own chest and raises the mallet, roaring.",
+   "why": "Burning rune is lost; he seems about to chisel his own chest"
+  },
+  "attack": {
+   "was": "He lunges to the right, slamming the mallet onto the outthrust chisel, grimly certain.",
+   "why": "Idea lost: no burning rune is driven forward, only mallet hitting chisel"
+  },
+  "windup": {
+   "was": "He coils to the left, mallet hauled back high, the great chisel held ready.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "one weapon in each hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "sniper-boss-a",
+  "attack": {
+   "was": "He throws his weight to the right, the iron shaft just leaving the flat giant bow at his hip.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "windup": {
+   "was": "He leans back to the left, giant bow tilted flat at his hip, hauling the iron shaft back.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "shooter-normal-b",
+  "torn": {
+   "was": "bustier split down the side but still covering the bust, blue skirt ripped to the hip, one stocking shredded",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  }
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "idle": {
+   "was": "She twists a small red spark between the forks of her upright antler wand, squinting defiantly.",
+   "why": "leave out \"spark\""
+  }
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "idle": {
+   "was": "He lets a small lightning bolt crawl between his raised iron hammer and his fingertips, glaring proudly.",
+   "why": "leave out \"lightning\""
+  }
+ },
+ {
+  "id": "support-mage-normal-b",
+  "torn": {
+   "was": "bodice ripped open at the midriff but still covering the bust, mail skirt torn up one side, one armband broken",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  }
+ }
+]

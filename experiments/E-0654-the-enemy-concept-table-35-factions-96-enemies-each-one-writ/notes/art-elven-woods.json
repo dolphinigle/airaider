@@ -1,0 +1,65 @@
+[
+ {
+  "id": "shooter-elite-a",
+  "debuffed": {
+   "was": "She sags to her knees, straining to hold up the crossbow that drags her down.",
+   "why": "Sags to her knees; debuffed must still be on her feet"
+  }
+ },
+ {
+  "id": "area-damage-wizard-elite-b",
+  "windup": {
+   "was": "He crouches low, coiled to the left, the thorn staff drawn back upright behind him in both hands.",
+   "why": "staff starts upright, so it cannot rake upward; needs to start low"
+  },
+  "attack": {
+   "was": "He rakes the thorn staff up to the right with both hands, thick briars bursting up before it.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "support-mage-normal-b",
+  "attack": {
+   "was": "He whips the pipes across to the right, blowing one furious blast through them.",
+   "why": "pipes swung from over the shoulder cannot also be blown at the lips"
+  },
+  "windup": {
+   "was": "He coils away to the left, the long reed pipes swung back high over his shoulder.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "attack": {
+   "was": "He hurls himself to the right, both arms flung out and fingers spread, in a rage.",
+   "why": "Lost its idea: no forked lightning, he only throws himself forward"
+  },
+  "cry": {
+   "was": "He hovers with both arms thrust straight up and head thrown back, bellowing at the sky.",
+   "why": "Lost its idea: no lightning called down onto the bronze antlers"
+  },
+  "windup": {
+   "was": "He hovers, twisted back to the left, both clawed hands drawn high behind his head.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "cry": {
+   "was": "He thrusts his head forward and snorts two thick plumes of smoke from his nose, furious.",
+   "why": "leave out \"smoke\""
+  }
+ }
+]

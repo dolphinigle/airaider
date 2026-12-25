@@ -1,0 +1,144 @@
+[
+ {
+  "id": "single-target-wizard-boss-b",
+  "attack": {
+   "was": "She lunges right, thrusting the great burning-glass out at full reach with both hands, coldly calm.",
+   "why": "lost its idea: no sunbeam blazes through the burning-glass"
+  },
+  "windup": {
+   "was": "She leans back to the left, the burning-glass drawn upright behind her shoulder in both hands.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "support-mage-elite-b",
+  "attack": {
+   "was": "She lunges right and sweeps the fan of needles across at full stretch, coldly focused.",
+   "why": "Lost its idea: no glowing ward drawn, reads as a plain slash"
+  },
+  "windup": {
+   "was": "She twists away to the left, a fan of long needles drawn back high behind her head.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "hexer-elite-b",
+  "cry": {
+   "was": "She kisses the mirror held close to her face, leaving a berry-red lip print.",
+   "why": "Two moments: lips on the mirror hide the print left afterwards."
+  }
+ },
+ {
+  "id": "rogue-normal-b",
+  "attack": {
+   "was": "She springs up out of the curtsy to the right, stabbing the carving knife out at full reach, vicious.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "windup": {
+   "was": "She curtsies low, twisted away to the left, the carving knife drawn back behind her hip, smiling wickedly.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "windup": {
+   "was": "She crouches low, twisted far to the left, the long spear drawn back low behind her in both hands.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "She lunges low, sweeping the long spear out to the right at ankle height, tight-lipped.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "sniper-elite-b",
+  "windup": {
+   "was": "She lies back to the left, both feet braced against the giant bow, hauling the string to her chin.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "She lies back, legs kicked straight against the giant bow, the spear-long arrow bursting away to the right.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "shooter-normal-b",
+  "windup": {
+   "was": "She leans back to the left, shortbow raised, string drawn to her cheek, spare arrows bunched in her bow hand.",
+   "why": "20 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "She lunges right behind the outstretched shortbow, a short arrow just off the string, spare arrows still in her bow hand.",
+   "why": "21 words, not 8 to 16; say less"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "windup": {
+   "was": "She coils low to the left, the long green thorn drawn back level at her hip in both hands.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "She lunges deep to the right, driving the long green thorn out level with both hands, glaring.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "support-mage-elite-a",
+  "windup": {
+   "was": "He leans far back to the left, a sword upright in one hand, his censer swung high in the other.",
+   "why": "20 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "He lunges right, sword thrust out, solemnly sweeping the censer on its chain along the blade.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "one weapon in each hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "animal-master-boss-a",
+  "windup": {
+   "was": "He leans far back to the left, the long whip raised high behind him, his lion crouching beside him.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "He lunges to the right, lashing the long whip out low, its tip curled in a loop, his lion snarling.",
+   "why": "20 words, not 8 to 16; say less"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ }
+]

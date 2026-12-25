@@ -1,0 +1,59 @@
+[
+ {
+  "id": "balanced-fighter-boss-a",
+  "debuffed": {
+   "was": "He sinks to one knee behind his hooked shield, leaning on it, breathing hard, still glaring.",
+   "why": "Down on one knee; debuffed must still be on his feet"
+  }
+ },
+ {
+  "id": "alchemist-elite-b",
+  "debuffed": {
+   "was": "She sways on weak knees, hunched around a flask, shielding its mouth with her hand.",
+   "why": "dying blue flame is gone, so shielding the flask means nothing"
+  }
+ },
+ {
+  "id": "support-mage-normal-b",
+  "idle": {
+   "was": "He runs the braid of his coiled whip slowly through his fingers, sneering to the right.",
+   "why": "idea lost: no sparks, no plucking, only handling a whip"
+  }
+ },
+ {
+  "id": "sniper-elite-a",
+  "attack": {
+   "was": "She lunges to the right, both hands hauling the taut rope, the barbed harpoon jerking back.",
+   "why": "Hauls the harpoon back while lunging right; the blow goes backward"
+  },
+  "windup": {
+   "was": "She twists far to the left, both hands drawing the rope back high, the barbed harpoon close.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "shooter-boss-a",
+  "idle": {
+   "was": "He smooths his silver hair, admiring himself in one polished pistol barrel, the other pistol held ready.",
+   "why": "Needs three hands: smoothing hair, mirror pistol, other pistol held ready"
+  }
+ },
+ {
+  "id": "thrower-elite-b",
+  "defeated": {
+   "was": "He lies flat on his belly, jaws hanging open, tail limp around the iron ball.",
+   "why": "Lost its idea: no cold forge, no smoke leaving his jaws"
+  }
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "debuffed": {
+   "was": "She stumbles forward, coughing damp grey smoke from her mouth, her tail dragging limp.",
+   "why": "leave out \"smoke\""
+  }
+ }
+]

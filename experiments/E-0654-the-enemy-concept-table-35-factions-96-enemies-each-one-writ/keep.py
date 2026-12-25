@@ -2,10 +2,10 @@
 import json, os, shutil
 H = os.path.dirname(os.path.abspath(__file__)); P = '/mnt/work/airaider-splash/pages/enemy2'; O = '/mnt/work/airaider-enemies-v6'
 NO = {('pilot', 'Ghosts'), ('pilot', 'Zombies'), ('pilot-dead', 'Zombies'), ('pilot', 'Gargoyles'), ('pilot', 'Eldritch'), ('pilot-types', 'Plants'), ('pilot-types', 'Golems')}   # turned down by the designer
-SPLASH = {'pilot-poses'}   # accepted with the splash alone; take it out once their tables 3 and 4 and sheets are there
+SPLASH = {'pilot-poses', 'pilot-splash'}   # accepted with the splash alone; take it out once their tables 3 and 4 and sheets are there
 def rows():
     o = {}
-    for d in ('pilot', 'pilot-dead', 'pilot-types', 'pilot-kinds', 'pilot-again', 'pilot-four', 'pilot-poses'):
+    for d in ('pilot', 'pilot-dead', 'pilot-types', 'pilot-kinds', 'pilot-again', 'pilot-four', 'pilot-poses', 'pilot-sheets', 'pilot-three', 'pilot-splash'):
         only = d in SPLASH; T = {k: {} if only and k in ('sprite', 'art') else {x['id']: x for x in json.load(open(f'{H}/{d}/table/{k}.json'))} for k in ('concept', 'splash', 'sprite', 'art')}
         for i, x in T['concept'].items():
             if (d, x['faction']) in NO: continue

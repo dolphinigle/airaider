@@ -1,0 +1,64 @@
+[
+ {
+  "id": "thrower-boss-b",
+  "attack": {
+   "was": "She lunges right, the barbed spear hooked out at full reach, hauling hard on its taut rope.",
+   "why": "Windup cocks a throw; attack hauls back on the rope instead"
+  },
+  "cry": {
+   "was": "She rears up tall and roars, the bear hood raised, her ivory claw necklace spread wide in both hands.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "windup": {
+   "was": "She leans far back to the left, the barbed spear drawn upright behind her shoulder, rope coiled close.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "sniper-normal-b",
+  "cry": {
+   "was": "She holds up a single crossbow bolt and slowly shakes her head, cold and certain.",
+   "why": "Slow head shake cannot be seen in one still picture"
+  }
+ },
+ {
+  "id": "monk-boss-a",
+  "debuffed": {
+   "was": "He hunches over on buckling legs, pawing at his aching chest with one huge fist, confused and worried.",
+   "why": "Lost its idea: cuts that will not close became an aching chest"
+  }
+ },
+ {
+  "id": "thrower-elite-b",
+  "debuffed": {
+   "was": "She staggers dizzily, blinking, and gropes at the empty air beside her curved throwing bone.",
+   "why": "Seeing-triple idea lost; groping beside an unplaced bone reads unclear"
+  }
+ },
+ {
+  "id": "single-target-wizard-normal-a",
+  "cry": {
+   "was": "He leans forward and points one long claw straight at his chosen target, squinting with menace.",
+   "why": "idea lost: circle drawn in the air became plain pointing"
+  }
+ },
+ {
+  "id": "sniper-elite-a",
+  "attack": {
+   "was": "Down on one knee, he leans hard right and fires the levelled musket, the ball just leaving its barrel.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "windup": {
+   "was": "Down on one knee, he coils back to the left, the long musket drawn upright against his shoulder.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ }
+]

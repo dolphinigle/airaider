@@ -1,0 +1,108 @@
+[
+ {
+  "id": "area-damage-wizard-boss-a",
+  "attack": {
+   "was": "It heaves its whole trunk to the right, thrusting the same huge root up through broken ground.",
+   "why": "Root already hauled out high in windup cannot erupt through ground again"
+  },
+  "windup": {
+   "was": "It leans far back to the left, hauling one huge root high out of the ground.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "witch-shaman-normal-b",
+  "hurt": {
+   "was": "She twists away on one foot, an arm across her chest, hissing over her shoulder to the right.",
+   "why": "Lost the ripped leaflets; only foot, arm and shoulder directions remain"
+  },
+  "attack": {
+   "was": "She lunges to the right, right arm flung out, a red leaf print just leaving her palm.",
+   "why": "leave out \"right arm\""
+  },
+  "windup": {
+   "was": "She leans far back to the left, her right palm cocked high behind her head, glaring.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "heavyweight-elite-a",
+  "windup": {
+   "was": "It crouches twisted to the left, its long tail drawn back, the spiked burr resting low on the ground.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "It skids round and sweeps the spiked burr flat along the ground, far out to the right.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "shooter-boss-b",
+  "attack": {
+   "was": "She throws herself to the right as the same tendril whips straight, a long thorn flying off its tip.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "windup": {
+   "was": "She leans far back to the left, one tendril behind her bent tight with a long thorn.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "area-damage-wizard-normal-b",
+  "idle": {
+   "was": "It creeps on its claw roots, passing one small green spark between its two prongs.",
+   "why": "leave out \"spark\""
+  },
+  "cry": {
+   "was": "It rears up in fury, a green arc of lightning crackling skyward from both prongs.",
+   "why": "leave out \"lightning\""
+  },
+  "attack": {
+   "was": "It whips both prongs down to the right, forked green lightning leaping from their tips.",
+   "why": "leave out \"lightning\""
+  },
+  "windup": {
+   "was": "It bends its split trunk far back to the left, both prongs drawn high.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "torn": {
+   "was": "one long thorn finger snapped, blossom stripped from her waist, berries and twigs ripped from one hip",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  },
+  "windup": {
+   "was": "She arches back to the left, her right hand raised high behind her, its thorn fingers hooked.",
+   "why": "leave out \"right hand\""
+  },
+  "attack": {
+   "was": "She lunges to the right, cruelly raking the long thorn fingers of her right hand downward.",
+   "why": "leave out \"right hand\""
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "id": "single-target-wizard-boss-b",
+  "cry": {
+   "was": "She lifts her chin and speaks one word, an open hand sweeping out before her lips.",
+   "why": "golden dragon-rune is lost; a spoken word cannot be seen"
+  }
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "attack": {
+   "was": "He whips his long neck down and out to the right, jaws wide open, wings flung back.",
+   "why": "Forked lightning bolt is lost; only an open-jawed neck lunge remains"
+  },
+  "windup": {
+   "was": "He rears to the left with his neck coiled high and back, wings raised, jaws shut in fury.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "attack": {
+   "was": "It drives forward to the right, neck stretched long, the brow-horn levelled straight ahead.",
+   "why": "Red beam is lost; reads as a horn thrust"
+  },
+  "windup": {
+   "was": "It crouches back on its haunches to the left, neck drawn in, horn pointing upright.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "support-mage-elite-a",
+  "attack": {
+   "was": "It lunges to the right, neck stretched out straight, jaws wide open, fierce.",
+   "why": "Amber light from the throat is lost; reads as a bite"
+  },
+  "windup": {
+   "was": "It rears back to the left, neck coiled tight, mouth shut, its amber throat bulging full.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "rogue-boss-b",
+  "idle": {
+   "was": "It lies coiled in its own dark smoke, only its cold eyes and razor foreclaws showing.",
+   "why": "leave out \"smoke\""
+  },
+  "cry": {
+   "was": "It rears up and breathes out smoke that looms above it in a giant dragon's shape.",
+   "why": "leave out \"smoke\""
+  }
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "debuffed": {
+   "was": "She stoops wearily and prods the ground with her staff, raising only a thin wisp of smoke.",
+   "why": "leave out \"smoke\""
+  }
+ },
+ {
+  "id": "frontline-mage-elite-a",
+  "attack": {
+   "was": "He swings the huge frost longsword out to the right with both hands, its weight lifting him off the ground.",
+   "why": "20 words, not 8 to 16; say less"
+  },
+  "windup": {
+   "was": "He twists far to the left, heaving the huge frost longsword up behind him with both hands, straining.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "attack": {
+   "was": "She lunges to the right, swinging the censer out on its chain, a small ghostly figure leaping from it.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "windup": {
+   "was": "She twists away to the left, the censer swung up high behind her on its chain, calm.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ }
+]

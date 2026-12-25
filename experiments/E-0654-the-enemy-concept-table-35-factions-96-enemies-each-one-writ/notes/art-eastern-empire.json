@@ -1,0 +1,53 @@
+[
+ {
+  "id": "single-target-wizard-normal-b",
+  "windup": {
+   "was": "She leans far back to the left, drawing the long ice spear upright out of the vase.",
+   "why": "Pulling the spear upright from the vase cannot run into a thrust"
+  },
+  "attack": {
+   "was": "She lunges far to the right, thrusting the long ice spear out, the vase under her arm.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "monk-elite-b",
+  "hurt": {
+   "was": "She grips her dislocated shoulder and shoves it back into place, wincing, her dress ripping.",
+   "why": "Shows her resetting the shoulder afterwards, not the blow landing"
+  }
+ },
+ {
+  "id": "shooter-normal-b",
+  "attack": {
+   "was": "She slides low to the right on one hip, loosing an arrow steeply upward from her horn bow.",
+   "why": "arrow goes steeply upward, so the shot does not go right"
+  },
+  "windup": {
+   "was": "She crouches low, leaning far back to the left, horn bow upright and arrow half drawn.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "left hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "hexer-normal-a",
+  "cry": {
+   "was": "He blows slowly across a raised fan of incense sticks toward the right, solemn and calm.",
+   "why": "smoke ring idea is lost; he only blows across the sticks"
+  }
+ },
+ {
+  "id": "single-target-wizard-boss-a",
+  "idle": {
+   "was": "He holds his knuckles close to the upright bronze rod, small sparks crawling between them, scowling.",
+   "why": "leave out \"sparks\""
+  }
+ }
+]

@@ -1,0 +1,47 @@
+[
+ {
+  "id": "guardian-normal-a",
+  "windup": {
+   "was": "It rears up tall on its hind legs, leaning left, its spiked shell raised high.",
+   "why": "Never turns its back right, so dropping backward would go left"
+  },
+  "attack": {
+   "was": "It drops backward to the right, crushing down with its whole spiked shell, grimly heavy.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "hexer-boss-b",
+  "windup": {
+   "was": "She twists away to the left, wings folded back, pursing her lips over a palmful of embers.",
+   "why": "Pursed lips prepare a blown kiss, but the attack sweeps her palm"
+  },
+  "attack": {
+   "was": "She surges to the right, wings thrown back, scattering burning embers from her outswept open palm.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "sniper-boss-a",
+  "windup": {
+   "was": "He leans far back to the left, hauling the loaded harpoon gun up onto his shoulder.",
+   "why": "Hauling the gun onto his shoulder is another verb than firing it"
+  },
+  "attack": {
+   "was": "He throws his weight behind the levelled shoulder gun as the barbed harpoon bursts out to the right.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ }
+]

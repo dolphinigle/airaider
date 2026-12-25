@@ -1,0 +1,72 @@
+[
+ {
+  "id": "artillerist-normal-b",
+  "cry": {
+   "was": "It rears and stamps both forefeet down, rubble jumping in the catapult on its back, angry.",
+   "why": "Rears up and stamps both forefeet down: two moments at once."
+  }
+ },
+ {
+  "id": "area-damage-wizard-boss-a",
+  "cry": {
+   "was": "It spins its huge block head around on its shoulders, each of the three faces glaring furiously.",
+   "why": "a spinning head cannot be seen in one still picture"
+  },
+  "attack": {
+   "was": "It lunges right on its anvil fists, three mouths blasting out fire, frost and lightning.",
+   "why": "leave out \"lightning\""
+  },
+  "windup": {
+   "was": "It rears back to the left on its anvil fists, three mouths sucking in a huge breath.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "guardian-elite-b",
+  "attack": {
+   "was": "It throws its whole dome forward to the right, slab arms flung back, its mouth gaping enormously wide.",
+   "why": "Belched furnace fire is missing; reads as a headbutt or bite."
+  },
+  "windup": {
+   "was": "It rears back to the left, dome tilted upward, slab arms drawn back and mouth clamped nearly shut.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "attack": {
+   "was": "He lunges right and thrusts the open bottle out with both hands, the cork in his teeth.",
+   "why": "Thunderbolt is missing; he only holds out an open bottle."
+  },
+  "windup": {
+   "was": "He twists far back to the left, hugging the bottle upright, his teeth clamped on the cork.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "area-damage-wizard-elite-a",
+  "idle": {
+   "was": "It hunches over its two raised fists, held almost touching, staring wide-eyed between them.",
+   "why": "lost its idea: no spark, it stares at nothing between its fists"
+  }
+ },
+ {
+  "id": "paladin-elite-a",
+  "cry": {
+   "was": "It hoists the boulder-sized censer high overhead by its chain, stern and towering like a pillar.",
+   "why": "lost its idea: smoke pillar gone, only a hoisted censer remains"
+  }
+ }
+]

@@ -1,0 +1,31 @@
+[
+ {
+  "id": "alchemist-boss-a",
+  "cry": {
+   "was": "It raises all eight pipe-tipped arms high like a ring of torches, roaring drunkenly.",
+   "why": "Idea lost: pipe tips are never lit, only raised like torches"
+  }
+ },
+ {
+  "id": "witch-shaman-boss-a",
+  "attack": {
+   "was": "The mound surges far to the right, thrusting the stone idol out in front, its red eyes glaring.",
+   "why": "Idea lost: idol is thrust like a ram, no burning gaze raking"
+  },
+  "windup": {
+   "was": "The whole mound leans far back to the left, dragging the stone idol back with it, glaring.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "frontline-mage-elite-a",
+  "debuffed": {
+   "was": "It stands knock-kneed with its long neck drooping, both wings trailing in the mud, weary.",
+   "why": "wings trail in mud, which is scenery; bare ground would do"
+  }
+ }
+]

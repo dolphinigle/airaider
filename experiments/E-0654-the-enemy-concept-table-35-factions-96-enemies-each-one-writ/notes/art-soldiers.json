@@ -1,0 +1,83 @@
+[
+ {
+  "id": "animal-master-boss-b",
+  "windup": {
+   "was": "She coils back to the left, spear drawn back upright, her griffin hovering above with talons tucked.",
+   "why": "Upright spear cannot run straight into a thrust; needs levelling at right"
+  },
+  "attack": {
+   "was": "She thrusts her spear out to the right as her griffin rakes down beside it, talons first.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "artillerist-normal-a",
+  "attack": {
+   "was": "He lunges to the right, jabbing the long nozzle out at full reach with both hands, straining.",
+   "why": "Lost the fireball; he only pokes with an empty nozzle."
+  },
+  "windup": {
+   "was": "He leans back to the left, the long nozzle pulled back upright against his shoulder in both hands.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "attack": {
+   "was": "He lunges to the right, thrusting the levelled lance out at full reach with both hands.",
+   "why": "Lost the thunderbolt; reads as a plain lance stab."
+  },
+  "windup": {
+   "was": "He coils back to the left, the lance drawn far behind him in both hands.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "frontline-mage-boss-b",
+  "idle": {
+   "was": "She touches the tips of her two longswords together above her, tail curling, her stare burning.",
+   "why": "Lighting one sword's blue fire from the other is lost"
+  }
+ },
+ {
+  "id": "paladin-boss-b",
+  "debuffed": {
+   "was": "She hunches over the lowered halberd and anxiously cups one hand around its blade.",
+   "why": "Guttering flame is lost; she just cups a bare blade"
+  }
+ },
+ {
+  "id": "artillerist-elite-a",
+  "idle": {
+   "was": "It squats low and heavy on its bent iron legs, bronze mouth gaping upward, glowering sullenly.",
+   "why": "Lost its idea: no smoke rings puffing from the bronze mouth."
+  }
+ },
+ {
+  "id": "single-target-wizard-boss-b",
+  "attack": {
+   "was": "She swings the sceptre down to the right as the giant golden spear plunges into the ground before her.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "windup": {
+   "was": "She leans back to the left, sceptre raised high, a giant golden spear hanging point-down above her.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ }
+]

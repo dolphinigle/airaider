@@ -1,0 +1,53 @@
+[
+ {
+  "id": "balanced-fighter-boss-b",
+  "attack": {
+   "was": "She lunges low to the right, glaive hooked down at ankle height, hauling back fiercely.",
+   "why": "High raised glaive becomes a low hook hauled back, away from right"
+  },
+  "windup": {
+   "was": "She twists away to the left, the glaive raised high behind her shoulder, eye narrowed.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "berserker-elite-b",
+  "torn": {
+   "was": "flame-coloured veils ripped to short rags, gold chain top snapped and dangling",
+   "why": "Chain top snapped and dangling leaves her bust with nothing over it"
+  }
+ },
+ {
+  "id": "thrower-boss-a",
+  "attack": {
+   "was": "He yanks the taut chain over his shoulder, its harpoon straining far out to the right.",
+   "why": "Windup readies an overhead throw, but attack yanks the chain back instead"
+  },
+  "windup": {
+   "was": "He leans far back to the left, the chained harpoon drawn up high behind his head.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "heavyweight-normal-a",
+  "cry": {
+   "was": "He throws his head back and belches a cloud of smoke, one hand on his belly.",
+   "why": "leave out \"smoke\""
+  }
+ },
+ {
+  "id": "heavyweight-boss-b",
+  "cry": {
+   "was": "She grinds an iron gauntlet down the upright greatsword's edge, showering ember-orange sparks, coldly contemptuous.",
+   "why": "leave out \"sparks\""
+  }
+ }
+]

@@ -1,0 +1,46 @@
+[
+ {
+  "id": "thrower-elite-b",
+  "attack": {
+   "was": "She topples to the right, yanking the cord of a barbed eel spear just ripped free ahead.",
+   "why": "windup draws spear back to throw; attack yanks a cord instead"
+  },
+  "windup": {
+   "was": "She hunches far to the left, a barbed eel spear drawn back high, its cord trailing.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "hexer-normal-b",
+  "attack": {
+   "was": "She lurches far to the right, wringing the sheet hard at full reach, teeth bared.",
+   "why": "windup readies a swing, attack wrings; the bursting cold vapour is lost"
+  },
+  "windup": {
+   "was": "She twists away to the left, the wrung sheet drawn back high in both hands.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "monk-boss-a",
+  "cry": {
+   "was": "He lifts his bowed head on a crooked neck and glares, claws slowly spreading.",
+   "why": "lost its idea: no red light flooding his eyes"
+  }
+ },
+ {
+  "id": "alchemist-elite-a",
+  "cry": {
+   "was": "He clutches a broken clay jar to his chest and breathes its thick smoke out through bared teeth.",
+   "why": "leave out \"smoke\""
+  }
+ }
+]

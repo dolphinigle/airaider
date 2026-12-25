@@ -13,7 +13,7 @@ def table(i): return J(f'{HERE}/table/{i}.json')
 def drawn():
     """poses already drawn, by faction and id: the kept pictures, the newest round last"""
     o = collections.defaultdict(dict); K = {d['id'] if isinstance(d, dict) else d for d in J(HERE + '/drawn.json')}
-    for r in ('pilot', 'pilot-dead', 'pilot-types', 'pilot-kinds', 'pilot-again', 'pilot-four', 'pilot-poses'):
+    for r in ('pilot', 'pilot-dead', 'pilot-types', 'pilot-kinds', 'pilot-again', 'pilot-four', 'pilot-poses', 'pilot-sheets', 'pilot-three', 'pilot-splash'):
         f = f'{HERE}/{r}/table/splash.json'
         for x in J(f) if os.path.exists(f) else []:
             i = max((i for i in ALL if x['id'].startswith(i + '-')), key=len)

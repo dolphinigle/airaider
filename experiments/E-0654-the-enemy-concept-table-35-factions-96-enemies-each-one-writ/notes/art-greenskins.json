@@ -1,0 +1,46 @@
+[
+ {
+  "id": "frontline-mage-normal-a",
+  "idle": {
+   "was": "He holds the long axe upright and passes his open palm slowly over its blade, daring.",
+   "why": "Lost its idea: the flames his palm passes through are missing"
+  }
+ },
+ {
+  "id": "hexer-elite-a",
+  "cry": {
+   "was": "He throws his masked head forward and snorts like an angry boar, the pipe held out wide.",
+   "why": "Twin smoke plumes lost; a snort alone cannot be seen in a still"
+  }
+ },
+ {
+  "id": "thrower-boss-b",
+  "attack": {
+   "was": "She lunges to the right, yanking the taut chain, the barbed harpoon ripping back toward her.",
+   "why": "Yank pulls harpoon back left; windup reads as a throw, not a yank"
+  },
+  "windup": {
+   "was": "She coils away to the left, both hands hauling the chain high behind her shoulder, harpoon dangling.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "witch-shaman-normal-a",
+  "attack": {
+   "was": "He swings the branding iron round to the right at full reach, a burning spiral flying off its tip.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "windup": {
+   "was": "He twists far to the left, the long branding iron drawn back high in both hands, furious.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ }
+]

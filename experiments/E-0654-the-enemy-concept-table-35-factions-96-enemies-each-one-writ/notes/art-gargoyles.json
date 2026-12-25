@@ -1,0 +1,76 @@
+[
+ {
+  "id": "area-damage-wizard-boss-b",
+  "attack": {
+   "was": "It lunges to the right, its fanned glass tail swept forward over its head, screeching.",
+   "why": "lost the coloured beams; only a tail sweep and screech remain"
+  },
+  "windup": {
+   "was": "It rears back to the left, neck coiled, its great glass tail fanned upright behind it, glowering.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "witch-shaman-elite-a",
+  "cry": {
+   "was": "She whirls her three-faced head around, both torches held high, cold and commanding.",
+   "why": "a head whirling round cannot be seen in one still picture"
+  }
+ },
+ {
+  "id": "heavyweight-elite-b",
+  "windup": {
+   "was": "He leans far back to the left, the hammer drawn back level at his hip, its head pointing right.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "attack": {
+   "was": "He lunges to the right, ramming the huge hammer head straight forward at full reach, jaw set.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "balanced-fighter-normal-b",
+  "torn": {
+   "was": "crested helm split in two, one shoulder piece and half the skirt broken off, bust still covered",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  }
+ },
+ {
+  "id": "artillerist-elite-b",
+  "idle": {
+   "was": "It lies low with its tail curled round, thin smoke curling from its nostrils, coldly patient.",
+   "why": "leave out \"smoke\""
+  }
+ },
+ {
+  "id": "support-mage-elite-a",
+  "idle": {
+   "was": "It squats foursquare, snout raised, grumpily puffing neat round smoke rings from its nostrils.",
+   "why": "leave out \"smoke\""
+  },
+  "cry": {
+   "was": "It rears up to stomp, furious, thick smoke jetting from its jaws and vented back.",
+   "why": "leave out \"smoke\""
+  },
+  "attack": {
+   "was": "It lunges to the right, neck stretched out, blowing one fat rolling smoke bank from its jaws.",
+   "why": "leave out \"smoke\""
+  },
+  "windup": {
+   "was": "It rears back to the left on its haunches, cheeks puffed enormous, jaws shut tight.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ }
+]

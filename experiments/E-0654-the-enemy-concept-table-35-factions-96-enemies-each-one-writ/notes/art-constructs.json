@@ -1,0 +1,75 @@
+[
+ {
+  "id": "balanced-fighter-elite-b",
+  "idle": {
+   "was": "He calmly bends one sabre's tip against his palm to test it, other sabres held low.",
+   "why": "all four hands hold sabres, no free palm to bend against"
+  }
+ },
+ {
+  "id": "paladin-normal-a",
+  "cry": {
+   "was": "He raises his lamp shield and warhammer, his own giant black shadow towering behind him, grim.",
+   "why": "giant shadow towering behind him needs a wall to fall on"
+  }
+ },
+ {
+  "id": "animal-master-elite-a",
+  "torn": {
+   "was": "half the scarlet breastplate broken away, one hip plate and one greave gone",
+   "why": "half the breastplate gone leaves her bust with nothing over it"
+  }
+ },
+ {
+  "id": "guardian-boss-b",
+  "attack": {
+   "was": "It throws its bulk to the right, both hooked chains flung out before it, hooks biting shut.",
+   "why": "Idea reels the chains in; sentence flings them out instead"
+  },
+  "windup": {
+   "was": "It leans back to the left on its hind feet, both hooked chains hanging ready, hooks raised high.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "artillerist-normal-b",
+  "debuffed": {
+   "was": "It sits slumped and dazed, head lolling, as a cannonball rolls out of its open belly hatch.",
+   "why": "Sits slumped on the ground; debuffed must still be on its feet"
+  }
+ },
+ {
+  "id": "area-damage-wizard-boss-b",
+  "attack": {
+   "was": "She whirls to the right, her skirt doors flung wide open toward the enemy, coldly proud.",
+   "why": "Fire pouring out is lost; \"toward the enemy\" brings in the target"
+  },
+  "windup": {
+   "was": "She twists far to the left, her skirt doors swept shut and wrapped close around her.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "shooter-boss-b",
+  "windup": {
+   "was": "He leans back to the left, right arm raised high, six floating gauntlets holding pistols upright.",
+   "why": "leave out \"right arm\""
+  },
+  "attack": {
+   "was": "He lunges to the right, right arm swept down, six floating gauntlets aiming their pistols alongside.",
+   "why": "leave out \"right arm\""
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ }
+]

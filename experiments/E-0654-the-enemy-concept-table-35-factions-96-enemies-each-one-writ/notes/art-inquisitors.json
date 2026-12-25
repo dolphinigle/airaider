@@ -1,0 +1,39 @@
+[
+ {
+  "id": "area-damage-wizard-normal-b",
+  "attack": {
+   "was": "She lunges to the right, thrusting the wide-open lantern out at arm's length, lips pursed.",
+   "why": "Windup swings a shuttered lantern back; attack thrusts it, already open"
+  },
+  "windup": {
+   "was": "She twists away to the left, the shuttered lantern swung far back behind her in one hand.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "heavyweight-normal-b",
+  "attack": {
+   "was": "She lunges low to the right, hooking the axe's beard behind something heavy and hauling, grim.",
+   "why": "Hooks an unseen heavy object; hauling pulls back left, not right."
+  },
+  "windup": {
+   "was": "She twists away to the left, the long axe drawn back upright in both hands, frowning coldly.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "frontline-mage-elite-b",
+  "torn": {
+   "was": "cropped breastplate cracked but still covering the bust, blue sash shredded, armoured skirt split at the hip",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  }
+ }
+]

@@ -1,0 +1,69 @@
+[
+ {
+  "id": "berserker-boss-a",
+  "windup": {
+   "was": "He arches back to the left, both hands pulling on the trident stuck in his own chest, bellowing.",
+   "why": "Pulls trident from his chest; attack slashes upward, a different movement"
+  },
+  "attack": {
+   "was": "He slashes the freed trident upward to the right with both hands, lunging, in savage triumph.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "thrower-boss-a",
+  "attack": {
+   "was": "He lunges to the right, stabbing the harpoon straight down with all his weight, snarling.",
+   "why": "harpoon stabs straight down at the ground, not to the right"
+  },
+  "windup": {
+   "was": "He rears back to the left, harpoon lifted high in both hands, its point down, merciless.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "shooter-elite-b",
+  "windup": {
+   "was": "She crouches on all fours, coiled back to the left, bow in hand, glaring hungrily.",
+   "why": "On all fours, no arrows drawn; cannot run straight into loosing three"
+  },
+  "attack": {
+   "was": "She springs up to the right, bow thrust high, three arrows just leaving it, fangs bared.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "left hand",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "attack": {
+   "was": "He arches his cracked chest far out to the right, arms thrown back, teeth clenched.",
+   "why": "Lost its idea: no lightning bursts from his chest"
+  },
+  "windup": {
+   "was": "He curls up tightly to the left, both arms crossed over his cracked chest, teeth clenched.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "summoner-boss-a",
+  "cry": {
+   "was": "He hoists the lantern pole high and calls out across the water, one hand beside his mouth.",
+   "why": "Calling \"across the water\" needs scenery"
+  }
+ }
+]

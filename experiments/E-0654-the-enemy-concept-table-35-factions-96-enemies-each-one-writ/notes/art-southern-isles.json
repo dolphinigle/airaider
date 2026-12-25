@@ -1,0 +1,32 @@
+[
+ {
+  "id": "hexer-boss-a",
+  "attack": {
+   "was": "He hooks the staff's pearl far out to the right and hauls back on it, merciless.",
+   "why": "Hooks out, then hauls back: two moments, and the pull goes left"
+  },
+  "windup": {
+   "was": "He leans far to the left, the staff held upright and close in both hands, coldly intent.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "witch-shaman-boss-b",
+  "windup": {
+   "was": "She leans far back to the left in midair, nine pearls gathered above her raised right hand.",
+   "why": "leave out \"right hand\""
+  },
+  "attack": {
+   "was": "She lunges to the right in midair, nine pearls streaming close off her outstretched right hand, merciless.",
+   "why": "leave out \"right hand\""
+  },
+  "grip": {
+   "was": "right hand",
+   "why": "goes with the other half"
+  }
+ }
+]

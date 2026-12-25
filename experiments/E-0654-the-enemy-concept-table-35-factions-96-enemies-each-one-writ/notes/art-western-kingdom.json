@@ -1,0 +1,53 @@
+[
+ {
+  "id": "single-target-wizard-normal-a",
+  "cry": {
+   "was": "He points the sceptre straight up and draws a wide arc overhead, coldly sure of himself.",
+   "why": "Constellation idea lost; only an empty arc, pointing then drawing"
+  }
+ },
+ {
+  "id": "single-target-wizard-normal-b",
+  "cry": {
+   "was": "She flings both arms wide, chin high, her gown and long hair billowing out, haughty and cold.",
+   "why": "Lost its idea: the blazing lilies on her gown are missing"
+  }
+ },
+ {
+  "id": "support-mage-elite-b",
+  "torn": {
+   "was": "apron strap snapped and bib hanging down, one long glove shredded, breeches ripped at the thigh",
+   "why": "Apron bib hanging down may leave her bust with nothing over it"
+  }
+ },
+ {
+  "id": "artillerist-normal-a",
+  "attack": {
+   "was": "He jabs the hand-cannon out to the right on its pole, a burst of shot leaving its muzzle, grimacing.",
+   "why": "19 words, not 8 to 16; say less"
+  },
+  "windup": {
+   "was": "He leans far back to the left, the hand-cannon's pole drawn back past his hip, wincing.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "artillerist-elite-b",
+  "attack": {
+   "was": "She heaves her armoured shoulder to the right and fires the levelled swivel gun, a bronze ball just leaving it.",
+   "why": "20 words, not 8 to 16; say less"
+  },
+  "windup": {
+   "was": "She sinks back to the left, bracing the swivel gun on her armoured shoulder, its muzzle tilted high.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ }
+]

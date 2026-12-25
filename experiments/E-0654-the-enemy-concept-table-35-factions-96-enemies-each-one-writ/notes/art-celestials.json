@@ -1,0 +1,72 @@
+[
+ {
+  "id": "heavyweight-elite-a",
+  "idle": {
+   "was": "It stands massive and still, wings folded, head low, glaring to the right over its nose ring.",
+   "why": "Lost its idea: no steam comes from the nose ring"
+  }
+ },
+ {
+  "id": "artillerist-elite-a",
+  "cry": {
+   "was": "He throws his head back and roars at the sky, wings spread, the censer hanging from his fist.",
+   "why": "Lost its idea: no smoke breathed in or roared out"
+  }
+ },
+ {
+  "id": "single-target-wizard-elite-a",
+  "idle": {
+   "was": "It rears tall over its coils, hood half spread, watching its prey with cold patience.",
+   "why": "Lost its idea: no swaying, no spark crossing the fangs"
+  },
+  "windup": {
+   "was": "It coils back to the left, neck drawn into a high curve, lightning gathering between its fangs.",
+   "why": "leave out \"lightning\""
+  },
+  "attack": {
+   "was": "It whips its spread hood to the right, a long lightning bolt lashing from its gaping fangs.",
+   "why": "leave out \"lightning\""
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "artillerist-elite-b",
+  "attack": {
+   "was": "She sweeps the burning-glass out to the right at arm's length, tilted forward, coldly curious.",
+   "why": "Sunbeam idea lost; she only swings the glass like a club"
+  },
+  "windup": {
+   "was": "She leans far back to the left, the burning-glass drawn up high beside her head, calmly aiming.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "both hands",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "single-target-wizard-elite-b",
+  "attack": {
+   "was": "He throws his whole body to the right, neck outstretched, breathing out through wide jaws in wrath.",
+   "why": "White flame spear lost; he only breathes out"
+  },
+  "windup": {
+   "was": "He rears back to the left, chest swollen with breath, head drawn high, jaws clenched.",
+   "why": "goes with the other half"
+  },
+  "grip": {
+   "was": "body",
+   "why": "goes with the other half"
+  }
+ },
+ {
+  "id": "area-damage-wizard-normal-a",
+  "torn": {
+   "was": "star chains snapped, hip silk ripped high up one thigh, chest silk frayed but covering the bust",
+   "why": "4 to 14 words; two or three big pieces, no more"
+  }
+ }
+]
