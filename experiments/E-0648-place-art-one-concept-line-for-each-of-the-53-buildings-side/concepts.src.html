@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Room concept samples</title>
-<meta name="claude:search" content="Room concepts for buildings in a fantasy fort: five buildings, four tiers each, one plain sentence on what each place looks like. A reading page with one row a building and a panel a tier, colored like the tier's walls: logs, brown stone, grey stone, white brick.">
+<meta name="claude:search" content="Room concepts for buildings in a fantasy fort: five buildings, four tiers each, one plain sentence on what each place looks like, then where people stand, the mood and light, and some props; at the end one full picture prompt. A reading page with one row a building and a panel a tier, colored like the tier's walls: logs, brown stone, grey stone, white brick.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Alegreya+Sans:wght@400;700&display=swap">
 <style>
@@ -17,9 +17,11 @@ ol{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:
 li{padding:18px 18px 24px;font-size:18px}
 .t1{background:#6b4226;color:#fff}.t2{background:#c9a27c;color:#24160b}.t3{background:#56606b;color:#fff}
 .t4{background:#f1ece4;color:#2a1512;box-shadow:inset 0 -8px #a3222b}
+h4{font:700 15px/1.3 "Alegreya Sans",system-ui,sans-serif;margin:16px 0 0}li p{font-size:16px;margin-top:2px}li .c{font-size:19px;line-height:1.35;margin-top:6px}
+.pr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin-top:14px}.pr div{padding:18px 18px 24px}
 @media(max-width:900px){ol{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:520px){ol{grid-template-columns:minmax(0,1fr)}li{padding-block:14px 18px}}
+@media(max-width:520px){ol{grid-template-columns:minmax(0,1fr)}li{padding-block:14px 18px}.pr{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
-<header><h1>Room concept samples</h1><p>Five buildings, tiers 1 to 4, one sentence each on what the place looks like. Same form as the Prison you approved. Upgrades, light and where people stand come later.</p></header>
-<main>{{ROWS}}</main>
+<header><h1>Room concept samples</h1><p>Five buildings, tiers 1 to 4. The first sentence is the concept. Below it is the picture table: what the concept leaves open. The props are only some of what is in the room; the writer and the painter add many more.</p></header>
+<main>{{ROWS}}<section><h2>One full prompt: Minstrels' Taproom</h2><p>An AI writes the room, from its row in the table. Code only adds the fixed lines after it.</p><div class=pr><div class=t2><h3>Written by the AI, new for every room</h3>{{AI}}</div><div class=t3><h3>Fixed lines, the same every time</h3>{{FIXED}}</div></div></section></main>
 </body></html>
