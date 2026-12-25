@@ -89,7 +89,7 @@ const LEAN_ROWS: Record<string, string[]> = { 'Recruit ticket': ['recruit'], 'Ca
  */
 export function factionLootRows(f: FactionDef): LootRow[] {
   const lean = (w: number): number => P.factions.leanWeight * Math.max(1, w), leaned = LEAN_ROWS[f.lean ?? ''] ?? [];
-  return [...lootTable().map(r => (leaned.includes(r.row) ? { ...r, weight: lean(r.weight), ...(r.early != null ? { early: lean(r.early) } : {}) } : r)), ...factionOnlyRows().map(r => ({ ...r, skills: f.skills }))];
+  return [...lootTable().map(r => (leaned.includes(r.row) ? { ...r, weight: lean(r.weight) } : r)), ...factionOnlyRows().map(r => ({ ...r, skills: f.skills }))];
 }
 /** Point 429: a Gold lean weighs the Gold chance 5 against the rest (medium 40% → 77%); other leans keep the difficulty's. */
 export function factionGoldChance(f: FactionDef, difficulty: string): number {

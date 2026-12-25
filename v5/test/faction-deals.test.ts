@@ -247,7 +247,8 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     // game's tickets over fewer quests): tickets take more of each pull (relics 79 → 118, recruits 27 → 48), items and goods less
     // D-1103 point 1504 (a pulled unit ticket costs a 10-gold token and rolls its star: the rng and the budget left moved): the kinds moved again
     // D-1103 point 2454 (the items' own weights, here the `early` ones: no Reliquary; the elves' lean on both Skill XP rows): the kinds moved again
-    expect(kinds).toEqual({ box: 7, favour: 41, goods: 31, heal: 2, 'raise:specific': 2, recruit: 45, relic: 129, 'skillXp:generic': 4, 'skillXp:random': 7, 'skillXp:specific': 1 });
+    // D-1103 point 2459 (relics give way to the items, one weight before and after the Reliquary): items 16 → 89, relics 129 → 80
+    expect(kinds).toEqual({ box: 8, favour: 35, goods: 41, heal: 16, 'raise:best': 2, 'raise:specific': 2, recruit: 43, relic: 80, rerollAttack: 1, 'skillXp:generic': 49, 'skillXp:random': 3, 'skillXp:specific': 16 });
   });
   it('a won faction quest pays its free favour; a lost one pays none', () => {
     const s = withFavour({ woods: 40 }), q = makeBoard(s)[0]!;
