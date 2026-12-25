@@ -57,13 +57,98 @@
    "+10%",
    "The rest of their squad",
    "agreed"
+  ]
+ ],
+ "new": [
+  [
+   "Bodyguard",
+   "4★",
+   "+2% HP",
+   "+10%",
+   "The rest of their squad",
+   "Yes",
+   "Squad leader, but for HP."
   ],
   [
-   "Good teacher",
-   "+2% work",
-   "+10%",
-   "Everyone else in the same building",
-   "open"
+   "Soldier",
+   "4★",
+   "+2.5% damage and HP",
+   "+12.5% each",
+   "Mercs only",
+   "Yes",
+   "Both at once, each smaller than the single ones (20%)."
+  ],
+  [
+   "Best skill",
+   "4★",
+   "+0.4 level to their highest skill",
+   "+2",
+   "Anyone",
+   "Yes",
+   "It suits everybody, so it is less than a single skill (2.5)."
+  ],
+  [
+   "Late bloomer",
+   "4★",
+   "Skills can grow 0.4 level further",
+   "+2",
+   "Anyone whose skill is under 5★",
+   "Maybe",
+   "A 3★ skill nearly stops at level 16, here at 18. Good for keeping your first mercs. Levels stay when the relic moves on, so it could be passed around."
+  ],
+  [
+   "Quest gold",
+   "4★",
+   "+1% gold from their quests",
+   "+5%",
+   "Whoever goes on quests",
+   "Maybe",
+   "As much as the Greedy trait. The strongest one here late in the game: about a fifth of what a merc makes in a week at level 21."
+  ],
+  [
+   "One need",
+   "3★",
+   "−20% goods for one need",
+   "Needs none",
+   "Anyone",
+   "Yes",
+   "One for each need: food, drink, clothing and so on, 7 for mercs and 3 for thralls. Easy to picture: a mug, a blanket. Together they should come up about as often as two effects."
+  ],
+  [
+   "Boss killer",
+   "3★",
+   "+6% damage in the boss fight",
+   "+30%",
+   "Mercs only",
+   "Yes",
+   "Bigger than plain Damage (20%), but in one fight of the quest. Easy quests have no boss."
+  ],
+  [
+   "Brawler",
+   "3★",
+   "+3% fighting strength",
+   "65%, not 50%",
+   "Anyone without a combat skill",
+   "Yes",
+   "They fight at half strength today. This helps a few of them and leaves the 50% rule alone."
+  ],
+  [
+   "Loner",
+   "4★",
+   "+4% work when they work there alone",
+   "+20%",
+   "Anyone, in a building with toggles",
+   "Maybe",
+   "A reason to spread people out. Less than a building effect (30%), but it works in many buildings."
+  ],
+  [
+   "Heirloom",
+   "4★",
+   "+0.6 level to their highest skill",
+   "+3",
+   "Anyone",
+   "Maybe",
+   "It starts at nothing and reaches full strength after 24 weeks with the same person. The only one that has to count weeks."
   ]
  ]
 }
