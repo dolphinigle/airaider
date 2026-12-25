@@ -387,11 +387,11 @@ Layout accepted (pts 2338, 2346); its pictures wait for the designer's word (E-0
 
 - **Three columns:** the relics, the picked relic's card, the people. The page itself never scrolls, only the two lists.
 - **No Hunt and no Best fit** (pt 2346): v5's page has both, v6 leaves them out. The reroll and exalt orbs stay on the card, with Take off and Sell.
-- **A person's row shows only what the picked relic is about** (pt 2346): portrait, level, name, then at most a few stats, each with its present number and the change the swap makes ("Survival 9 +0.9"); at the right the net gain, the relic they wear, Give or Swap (Off for its wearer). Never all their skills and attributes.
-  - *Claude's rule for "about":* the relic's skills and attributes, then the skill each of its buildings works with (`jobsOf` in the engine: Hunter's Lodge is Survival); each once. A relic with none of these (Farm only, any worker) shows its own power instead.
-  - *Claude's:* sorted by another skill or attribute, that one is shown too, outlined. A skill the person lacks: a faded icon and a dash. Their main skill and its attribute keep the gold frame. A change can be a loss (red), when the relic they wear gives more of it.
-  - The relic's other bonuses (Morale, Damage, HP, a building's percent) stand on its card only.
-- **Over the people:** the game's unit selector, icon filters and one sort button (pts 2007, 2014, 2338). It sorts by gain first; also by level, any attribute, any skill.
+- **A person's row shows the net effect of the swap, and nothing else about them** (pts 2346, 2349): portrait, level, name; every change the swap makes; the relic they wear; Give or Swap (Off for its wearer). Never all their skills and attributes, and no score.
+  - Gains and losses both: a Doctor relic replacing a Nature relic shows Doctor up and Nature down. A stat on both relics shows the difference. Building bonuses count too (Hunter's Lodge +29%).
+  - *Claude's:* the first line is what the new relic changes, the second what goes with the old one. A skill or attribute shows its present number, then the change ("9 +0.9"); a building, Morale, Damage, HP or goods used shows the change alone. Green is better, red is worse (goods used −18% is green). A bonus that does nothing for this person is not shown. The wearer's row shows what the relic gives now.
+  - *Claude's:* sorted by a skill or attribute the swap does not change, that one stands at the end of the name line. Their main skill and its attribute keep the gold frame.
+- **Over the people:** the game's unit selector, icon filters and one sort button (pts 2007, 2014, 2338). It sorts by who gains most first (v5's `relicPower` over what they wear, never shown as a number); also by level, any attribute, any skill.
 - **Relic cards** are the approved merc cards' style: cream parchment, the rarity's painted band and wash, striped for a "+" (pts 2094, 2099, 2338); rarity is never a word (pt 994).
 - **Picking a person** sorts the relics by what each gives them, its bonuses lit or faded. A relic can also be dragged onto a person.
 - **Many more subtypes** are coming, for variety (pt 2335); how many is still open.
