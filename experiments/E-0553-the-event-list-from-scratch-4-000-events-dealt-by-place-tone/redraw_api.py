@@ -19,5 +19,5 @@ def one(i):
     print(i, f'{time.time()-t:.0f}s ${usd:.4f}', u['output_tokens'], 'tokens out', flush=True)
 if __name__ == '__main__':
     L = json.load(open('table/art/redo-api.json')) if sys.argv[1:] == ['all'] else sys.argv[1:]
-    with ThreadPoolExecutor(4) as ex: list(ex.map(one, L))
+    with ThreadPoolExecutor(int(os.environ.get("LANES", 4))) as ex: list(ex.map(one, L))
     D = json.load(open(C)) if os.path.exists(C) else {}; print(len(D), 'drawn, $%.3f' % sum(x['usd'] for x in D.values()))
