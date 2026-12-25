@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pictures to redraw</title>
+<meta name="claude:search" content="Merc and thrall pictures of a fantasy mercenary game that a check found with drawing mistakes, such as a third arm or a beast man painted as a human. Each picture shows its fault and a tick to have it redrawn; a button copies the picked list. Also: art check, redraw list, picture faults.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e1620);--ink:light-dark(#101c29,#eaf1f8);--dim:light-dark(#54667a,#a3b4c6);--soft:light-dark(#e8f0f8,#182635);--pick:light-dark(#c2340a,#ff7a4a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Barlow","Segoe UI",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Barlow Condensed","Barlow",sans-serif;line-height:1.05;margin:0}h1{font-size:clamp(34px,5vw,48px)}h2{font-size:32px;margin-top:44px}p{margin:8px 0;max-width:70ch}
+main,header>div{max-width:1280px;margin-inline:auto;padding-inline:16px}header{background:#17324d;color:#fff;padding-block:28px}main{padding-bottom:60px}
+.bar{position:sticky;top:0;z-index:2;background:var(--bg);display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding-block:10px;border-bottom:1px solid var(--soft)}.bar b{font-size:20px;margin-inline-end:auto}
+button{font:600 16px/1 inherit;font-family:inherit;min-height:44px;padding:0 18px;border:0;border-radius:6px;background:var(--soft);color:var(--ink);cursor:pointer}button.go{background:#c2340a;color:#fff}:focus-visible{outline:3px solid var(--pick);outline-offset:2px}
+.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,370px),1fr));gap:26px 20px;margin-top:18px;align-items:start}
+.pic{position:relative;display:block;width:100%;padding:0;min-height:0;border-radius:0;background:var(--soft);cursor:zoom-in}.pic img{display:block;width:100%;height:auto}.pic i{position:absolute;border:4px solid #ffe600;box-shadow:0 0 0 2px #000}
+label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;cursor:pointer}input{width:26px;height:26px;margin:0;flex:none;accent-color:#c2340a}label b{display:block;line-height:1.25}small{color:var(--dim);font-size:14px;display:block}
+article:not(:has(:checked)) .pic{opacity:.6}
+dialog{border:0;padding:0;background:#000;max-width:96vw;max-height:96vh}dialog img{display:block;max-width:96vw;max-height:96vh}dialog::backdrop{background:#000c}
+textarea{width:100%;height:160px;font:14px/1.4 monospace;margin-top:10px;background:var(--soft);color:var(--ink);border:0;padding:10px}
+</style><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600&family=Barlow:wght@400;600&display=swap"></head><body>
+<header><div><h1>Pictures to redraw</h1><p>All 6,671 merc and thrall pictures were checked: 5,482 splashes and 1,189 sprite sheets. 42 have a clear mistake and are already ticked. 30 more might, and are not.</p><p>Untick what you want to keep, tick what else should go, then copy the list and paste it in the chat. Nothing is redrawn until you do. Press a picture to see it large.</p></div></header>
+<main><div class="bar"><b id="n" aria-live="polite"></b><button id="reset">Back to the start</button><button class="go" id="copy">Copy my picks</button></div><div id="out"></div><div id="m"></div></main>
+<dialog id="d" aria-label="Large picture"><img id="big" alt=""></dialog>
+<script type="application/json" id="data">/*DATA*/</script>
+<script>{
+const D=JSON.parse(document.getElementById('data').textContent),$=i=>document.getElementById(i),e=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),K='redraw-picks-1',key=x=>x.k+' '+x.id;
+let P;try{P=JSON.parse(localStorage.getItem(K))}catch{}P=P||{};const on=x=>P[key(x)]??(x.level==='redraw');
+const card=(x,i)=>`<article>${x.f?`<button class="pic" data-i="${i}" aria-label="Enlarge ${e(x.name)}"><img loading="lazy" src="${x.f}" width="${x.s[0]}" height="${x.s[1]}" alt="${e(x.name)}, ${x.k==='splash'?'splash':'sprite sheet'}">${x.box?`<i style="left:${x.box[0]}%;top:${x.box[1]}%;width:${x.box[2]}%;height:${x.box[3]}%"></i>`:''}</button>`:''}<label><input type="checkbox" id="c${i}" data-i="${i}"${on(x)?' checked':''}><span><b>${e(x.what)}</b><small>${e(x.name)}, ${x.k==='splash'?'splash':'sprites'}${x.cell?', '+e(x.cell):''}</small><small>${e(x.id)}</small></span></label></article>`;
+const sec=(t,p,f)=>`<h2>${t}</h2><p>${p}</p><div class="g">${D.map((x,i)=>f(x)?card(x,i):'').join('')}</div>`;
+const draw=()=>{$('m').innerHTML=sec('Clear mistakes','The yellow box marks the sprite with the fault.',x=>x.level==='redraw'&&x.f)+sec('Maybe','The reader was less sure of these.',x=>x.level==='maybe'&&x.f)+sec('Clothes torn too far','A nipple shows on these. The pictures are left off this page.',x=>!x.f);count()};
+const picks=()=>D.filter(on),count=()=>{$('n').textContent=picks().length+' picked to redraw'},save=()=>{try{localStorage.setItem(K,JSON.stringify(P))}catch{}count()};
+$('m').addEventListener('change',v=>{const x=D[v.target.dataset.i];P[key(x)]=v.target.checked;save()});
+$('m').addEventListener('click',v=>{const b=v.target.closest('.pic');if(b){const x=D[b.dataset.i];$('big').src=x.f;$('big').alt=x.name;$('d').showModal()}});
+$('d').addEventListener('click',()=>$('d').close());
+$('reset').addEventListener('click',()=>{P={};save();draw()});
+$('copy').addEventListener('click',async()=>{const t='Redraw these '+picks().length+':\n'+picks().map(key).join('\n');try{await navigator.clipboard.writeText(t);$('copy').textContent='Copied';setTimeout(()=>$('copy').textContent='Copy my picks',1800)}catch{$('out').innerHTML='<textarea id="ta" readonly aria-label="Your picks"></textarea>';$('ta').value=t;$('ta').select()}});
+draw()}</script></body></html>
