@@ -51,7 +51,7 @@ First draft, 53 lines. The designer dropped the "thing seen first" column and th
 
 **The upgrades** (pt 2438): `upgrades.txt` holds v6's name and sight for each of v5's 232 upgrades, and the 51 gold levels' names. `sheet.py` prints everything side by side for a reviewer and checks what code can (none missing against `upgrades-today.json`, no name twice, words a room, gold not before tier 5); `fix.py` applies a review round. Three fresh Opus reviewers in turn found 41 name faults and about 95 room texts, then 12, then 20 (most of them gold levels, reviewed there for the first time); the last 20 were applied with the reviewer's own wording and not reviewed again. Main lesson: a room text written before its upgrades rarely shows them; write the upgrades first.
 
-**Final** (pt 2445): names, rooms, upgrades and gold levels. The Guild Hall went back to its name afterwards, as the company's big open hall (pt 2447).
+**Final** (pt 2445): names, rooms, upgrades and gold levels. The Guild Hall went back to its name afterwards, as the company's big open hall (pt 2447), and becomes the Great Hall at tier 4 (pt 2448).
 
 ### Remaking the page
 

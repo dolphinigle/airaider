@@ -113,7 +113,7 @@ Keepers care for strange beasts, shown to paying visitors. Its gold level: Bigge
 5. **Royal Menagerie.** Golden cages on marble. Peacocks walking free, a pair of white lions on a black granite rock.
 6. **Mythical Menagerie.** A sleeping griffin behind mithril bars, a phoenix on an emerald perch, a glowing sea serpent in a tall tank.
 
-### Guild Hall / Grand Guild Hall
+### Guild Hall / Great Hall
 
 The company's big open hall, where all the mercs can gather. A Steward runs it. Its gold level: Bigger Gatherings.
 
@@ -122,10 +122,10 @@ The company's big open hall, where all the mercs can gather. A Steward runs it. 
    - *Fine Carpets:* patterned carpets over the open floor
 3. **Stately Guild Hall.** A wide empty stone floor before a low stage. Long velvet banners behind a carved oak chair, iron candle stands.
    - *Velvet Banners:* long velvet banners behind the stage
-4. **Grand Guild Hall.** A huge polished hardwood floor, all clear. Carved cushioned seats along the white brick walls, a red-carpeted stage, coats of arms.
+4. **Great Hall.** A huge polished hardwood floor, all clear. Carved cushioned seats along the white brick walls, a red-carpeted stage, coats of arms.
    - *Cushioned Hall Seats:* carved, cushioned seats along the walls
-5. **Royal Guild Hall.** A huge white marble floor, all clear and shining. Golden statues of the company's heroes along the sides, a black granite stage.
-6. **Legendary Guild Hall.** A huge pale stone floor with a great emerald star set in it. Mithril banners along the walls wave by themselves.
+5. **Royal Great Hall.** A huge white marble floor, all clear and shining. Golden statues of the company's heroes along the sides, a black granite stage.
+6. **Legendary Great Hall.** A huge pale stone floor with a great emerald star set in it. Mithril banners along the walls wave by themselves.
 
 ### Weapon Room / Armory
 
