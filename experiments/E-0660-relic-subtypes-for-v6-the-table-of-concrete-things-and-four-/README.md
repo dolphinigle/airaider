@@ -35,7 +35,7 @@ The designer (D-1103 point 2353): the relic subtypes are designed next, before l
 
 **Next:** "START HERE" below.
 
-## The effects for v6 (points 2558 to 2573): START HERE
+## The effects for v6 (points 2558 to 2575): START HERE
 
 **Settled by the designer:**
 - **Value 1★:** the 21 skills, +0.5 level a star.
@@ -53,6 +53,10 @@ The designer (D-1103 point 2353): the relic subtypes are designed next, before l
 For v6's builder: the Reliquary multiplies every effect (up to x1.3), so Prodigy fighter at 5★ under a top Reliquary gives 0.5 x (1 + 1.04) = 1.02 of a real fighter's damage; 0.9 with a bare one.
 
 **NEXT: the things for each effect,** below.
+
+**The goal for the pictures (point 2575, the designer's):** two drawings for every pair of (subtype, effect), four relics to a sheet (nine was weighed and dropped: "9 has issues with ai not drawing them nicely").
+
+**Waiting for the designer, Claude's proposal:** 12 subtypes, two a Type (Chair, Chest; Hat, Cloak; Weapon, Tool; Charm, Bottle; Book, Scroll; Statue, Painting), kinds that can carry any effect, x 34 looks (21 skills, a building using its skill's; 5 attributes; Damage, HP; the six of Value 4★) x 2 = 816 drawings, 204 sheets, about $18 at $0.08 a sheet with a tenth redrawn. All 66 effects apart: 1,584, about $35. v5's 34 subtypes: 2,312, about $51. The two drawings of a pair are two different things (Cooking + Weapon: a cleaver, a roasting fork). **Then:** three effects written in full (72 things) for the designer to check, one test sheet, the rest.
 
 **The subtypes:** the things for each effect (`table.txt` as the stock, 300), then the relic share (R72) again on paper. *Claude's proposals, not answered:* a building effect uses its skill's things; a relic with several bonuses takes the thing of its rarest one when it is made; a rerolled relic turns into a new thing; any star for any subtype.
 
