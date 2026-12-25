@@ -627,7 +627,7 @@ Hard labor and punishment for thralls. Its gold level: Harsher Punishments.
 5. **Royal Punishment Grounds.** A giant golden statue on rollers, to be dragged by hand. Ropes, black granite blocks, a drum.
 6. **Nightmare Punishment Grounds.** A pale boulder that always rolls back down its emerald ramp. Mithril chains that shorten by themselves.
 
-### Captive Yard / Captive Park
+### Captive Yard / Captive Grounds
 
 Rest and care for thralls: herbs, cots, rugs, salve. Its gold level: Kinder Guards.
 
@@ -642,13 +642,13 @@ Rest and care for thralls: herbs, cots, rugs, salve. Its gold level: Kinder Guar
    - *Tonic Bottles:* a tray of brown bottles
    - *Chamber Pots:* a neat row of pots
    - *Washing Trough:* a stone trough with soap
-4. **Captive Park.** A white court with flower beds and a small pond. Warm cloaks on hooks, a medicine chest, a hardwood swing seat.
+4. **Captive Grounds.** A white court with flower beds and a small pond. Warm cloaks on hooks, a medicine chest, a hardwood swing seat.
    - *Thrall Medicines:* an open chest of medicines
    - *Cooling Cloths:* cloths in a bowl of frost
    - *Warm Cloaks:* cloaks on hooks by the door
    - *Work Gloves:* gloves in a basket
-5. **Royal Captive Park.** A marble court round a quiet pool. Daybeds under white awnings, black granite tubs of lavender, one golden birdcage, open.
-6. **Enchanted Captive Park.** Soft grass over emerald paving, and lamps like small moons. A pale tree with a mithril bench curled round its trunk.
+5. **Royal Captive Grounds.** A marble court round a quiet pool. Daybeds under white awnings, black granite tubs of lavender, one golden birdcage, open.
+6. **Enchanted Captive Grounds.** Soft grass over emerald paving, and lamps like small moons. A pale tree with a mithril bench curled round its trunk.
 
 ### Captive Market / Auction House
 
