@@ -2,10 +2,10 @@
 id: E-0662
 title: "Prestige screens for v6: the menu, a small step and a major tier reached"
 date: 2026-12-25
-status: running
+status: done
 type: lab
 question: What does the player see when they open Prestige, reach a small step of its ladder, and reach a new named tier in v6?
-verdict:                  # one line, filled in when done: the answer
+verdict: "Accepted: a menu with one row and one framed picture of the player's own fort a tier, a small popup for a step, the mercs in a gallery for a new tier; the AI painting is a romantic oil from a short, free brief"
 decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -44,3 +44,9 @@ Checks: Haiku on the ten forts: floors and rooms grow from a palisade to a palac
 - In all $3.18 so far. The other backgrounds and the great stairs are off the page (`menu.html#tower`, `#hall`, `tier.html#stair` still work).
 
 **Round 5 (point 2400): the designer's own brief for the AI painter.** Rounds 3 and 4 told the painter too much about building and realism; the designer's text asks for beauty and keeps only the rough places of the rooms. `compose8.py`: five without a style (`jobs8.txt`, `b*`: tier 8 three times, 3, 9), six styles on tier 8 (`jobs9.txt`, `c1` romantic oil, `c2` storybook ink and watercolour, `c3` animated film, `c4` impressionist, `c5` woodblock, `c6` Art Nouveau). Haiku, beauty of 10: `c2`, `c3`, `c6`, `b3a` 8; `c1`, `c4`, `c5`, `b8a`, `b8b` 7; `b8c`, `b9a` 6. None reads as game sprites; without a style they are "a generic fantasy illustration"; storybook and Art Nouveau hit their style hardest, romantic oil and impressionist only by half. The page's "AI paint" tab shows them side by side; in the menu each press brings the next style. In all $3.74.
+
+**The end (point 2403):** romantic oil picked, all screens accepted and saved to `docs/img/concept-art/prestige/` (`raw/look/f-*`, `open*`). In all $3.74.
+
+## Verdict
+
+Accepted (D-1103 point 2403). Working screens settled in four rounds what painted pictures had left open in one. For a free painting a short brief in the designer's words, with the game's picture and one art style, beat two long ones about building and realism.

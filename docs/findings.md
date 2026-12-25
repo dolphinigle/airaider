@@ -377,6 +377,7 @@ Rules:
 - **A cheap vision checker finds drawing mistakes when it must list every hand and name its visible owner.** Asked only whether something is wrong, Haiku passed two known-bad pictures; told that the first checker is often wrong, it excused real mistakes. Give it the story too, and for a redraw ask whether the old mistake came back. (E-0553)
 - **A moment that must feel good is judged as a playable animation, not as stills.** The lootbox opening with sound was accepted at first sight, and its own frozen frames were the references for nine paintings, accepted without a redraw; boxes drawn closed, then "the same, opened" from that sheet, kept their place and size and could be animated at once (E-0647)
 - **An edit that needs more room moves everything round it.** Read the whole drawing again against its facts (one route icon changed on a quest board); an edit in a corner with room can be merged back. A block-by-block difference map tells which (E-0661)
+- **A short free brief makes the better AI painting.** "Paint a beautiful painting of this fort, keep only the rough places of the rooms", with the in-game picture and one named art style, was accepted; long briefs about cross-sections and realism gave cut-up castles or game sprites; without a style it came out generic (Haiku) (E-0662)
 
 ## Doesn't work
 

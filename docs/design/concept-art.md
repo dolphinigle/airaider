@@ -30,6 +30,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | The relic page: a relic picked, a person picked | `relics/relic-page-1-relic-picked.jpg`, `relics/relic-page-2-person-picked.jpg` (2) | pt 2351 (pts 2335, 2338, 2346, 2349) | [E-0657](../../experiments/E-0657-the-relic-page-for-v6-a-playable-mock-with-ninety-sample-sub/README.md) round 4 | [The relic page](https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF): Pictures, and the playable mock |
 | The lootbox: the list in the Warehouse (1), the opening (9), fifteen boxes cut out, closed and open | `lootbox/*.jpg` (10), `lootbox/boxes/` | pts 2379, 2381 (pts 2356, 2366, 2372, 2373) | [E-0647](../../experiments/E-0647-reveals-loot-chests-and-tickets-first-concept-drafts/README.md) rounds 2 to 4 | [Loot drafts](https://claude.ai/artifact/KFmaW5giDvY8AyfA62CZAb): Play it, and Pictures |
 | Loot on cards everywhere: found on a quest, the quest's end, any other prize (3); the small cards on the quest screens, mid-quest and the end of week (13, the old files replaced) | `loot/*.jpg` (3); `screens/quest-1..4`, `midquest-1..7`, `week-1..2` | pts 2386, 2388 (pts 2383, 2384) | [E-0661](../../experiments/E-0661-loot-on-cards-everywhere-rarity-on-the-quest-notices-a-find-/README.md) round 2 | [Loot on cards](https://claude.ai/artifact/4S1mCUvFRCeP1CSZGH8xLW) |
+| The Prestige screens: the menu (4), a tier's painting by the AI (2), a small step (3), a major tier (2), and four art pieces | `prestige/*.jpg` (11), `prestige/pieces/` | pt 2403 (pts 2391, 2393, 2394, 2399, 2400) | [E-0662](../../experiments/E-0662-prestige-screens-for-v6-the-menu-a-small-step-and-a-major-ti/README.md) rounds 2 to 5 | [Prestige screens](https://claude.ai/artifact/Y8M1Y8ypMff2twWTcLZG2J) |
 
 The Hold pictures are also on the [Base screen concept art](https://claude.ai/artifact/7wM1UY2H9woDuXdiMBt5d7) page, one tab per set.
 
@@ -486,6 +487,31 @@ One loot card, two sizes, wherever the player sees loot (D-1103 points 2383, 238
 - **No picture needed** (pt 2389): a lost quest's end (rare) and the Warehouse's Items tab (obvious from the rest).
 - **In the pictures only:** the find's route marker does not match its check; the amounts are examples.
 
+### The Prestige screens: notes for the v6 implementor (FT-122)
+
+Accepted as working screens (D-1103 point 2403): open [the page](https://claude.ai/artifact/Y8M1Y8ypMff2twWTcLZG2J) and click; the code to look at is `mock/play/` in [E-0662](../../experiments/E-0662-prestige-screens-for-v6-the-menu-a-small-step-and-a-major-ti/README.md) (`menu.html`, `step.html`, `tier.html`, `ui.css`, `ui.js`).
+
+| Picture | Shows |
+|---|---|
+| ![the menu](../img/concept-art/prestige/menu-1.jpg) `prestige/menu-1.jpg` | The menu as it opens, at the tier the company holds |
+| `prestige/menu-2-earlier.jpg`, `menu-3-future.jpg` | Scrolled to past tiers ("Earlier") and to far ones |
+| `prestige/menu-4-painting.jpg`, `menu-5-ai-painting.jpg` | A painting opened: the game's own picture, and the AI's |
+| ![a small step](../img/concept-art/prestige/step-1-manpower.jpg) `prestige/step-1-manpower.jpg` | A small step with manpower; `step-2-prize.jpg` a prize only, `step-3-two-steps.jpg` two in one week |
+| ![a major tier](../img/concept-art/prestige/tier-1.jpg) `prestige/tier-1.jpg` | A new tier; `tier-2-late.jpg` with 36 mercs |
+
+**The menu**
+- A place of its own, the oak gallery (`pieces/menu-gallery.webp`), never the dimmed fort (pt 2393).
+- **Left:** the Prestige held and the week's change, which buildings earn it and how much, how much is in use and by which buildings, how much is free (pt 2391).
+- **Right:** one row a tier, scrolled up and down as in v5 (pts 2391, 2393): its painting, its name and level, its steps with their prizes on small loot cards. It opens at the tier held; future prizes are all seen; past tiers come with "Earlier", a pill leads back.
+- **The painting is the player's own fort** as it stood when the tier was reached, a picture the game takes at that moment (pt 2394); a click opens it large with its week. **A tier not reached is fully draped** (`pieces/cloth.webp` over `pieces/frame.webp`; pt 2393).
+- **"AI paint"** on an opened painting: FT-120, a romantic oil (pt 2403); "Screenshot" brings the game's picture back.
+
+**A small step:** a small popup over the screen the player is on, its prize on a loot card, manpower as a number that goes up (pts 2391, 2393).
+
+**A major tier:** the gallery (`pieces/tier-gallery.webp`): the company's mercs, most or all, stand there as their celebrate sprites at their real heights, faces free; the cloth falls off the new painting; the tier's name, its level, the manpower (pt 2391). *Claude's:* mercs only, no thralls. The tier's gift is not here: it comes with the tier's own event when the new week opens (pt 1604).
+
+- **In the pictures only:** the forts are drawn stand-ins for the game's screenshots, tiers 10 up have none; tier 20 shows the old tier 6 fort, since sent back for a redesign (pt 2396); the numbers are one example (186 held, tier 8).
+
 ### The rarity look (2)
 
 One look for everything with a rarity: units, items, lootboxes (pt 2099; written out in [ui-language.md](ui-language.md) section 2, "Rarity"). `rarity/rarity-card-six-words.jpg` (P5): six unit cards, Common to Mythic, on clean parchment, each with a painted border band in its rarity colour and a wash of the same colour behind the face, gold leaf from Legendary. `rarity/rarity-card-thirteen-tiers.jpg` (H4): all thirteen tiers, the "+" tiers' bands striped in their own colour and the next one's, Mythic++ black ink and gold. Every picture with unit cards is redone with this card (pt 2084): quest squad selection (pt 2102), the fort (pt 2107), the paper's faces (pt 2112).
@@ -498,7 +524,7 @@ One look for everything with a rarity: units, items, lootboxes (pt 2099; written
 
 ## 7. Next
 
-**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Now: opening an unknown** (E-0650): the covers of mercs, captives and relics and the foyer are accepted (pts 2275, 2295, 2298, section 5). The reveal screen (pt 2365) and the page where the player decides who stays (pt 2332) are accepted. So is the relic page (pt 2351, E-0657). So is the lootbox (E-0647), opened by hand, one at a time (pt 2366): accepted (pts 2379, 2381). So are loot on cards everywhere and the rarity colours on the quest screens (pt 2386, E-0661). A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
+**Quests are done** (pt 1977). **The screen concepts are done:** the paper and the quest screens are final (pt 2056, section 5), the fort screen (pt 2079), the mid-quest screen (pt 2126), the end-of-week screen (pt 2167) and the building screens (pt 2210), section 5. **Now: opening an unknown** (E-0650): the covers of mercs, captives and relics and the foyer are accepted (pts 2275, 2295, 2298, section 5). The reveal screen (pt 2365) and the page where the player decides who stays (pt 2332) are accepted. So is the relic page (pt 2351, E-0657). So is the lootbox (E-0647), opened by hand, one at a time (pt 2366): accepted (pts 2379, 2381). So are loot on cards everywhere and the rarity colours on the quest screens (pt 2386, E-0661). So are the Prestige screens (pt 2403, E-0662). A merc moment and thralls at home need no picture of their own (pt 1978). **Still to draw** (*Claude's list*): the Hold items below. Maybe: the world map in the current style, more quest places (a cave or indoors, night, water, a town), key art. **The interface** of every screen is designed together after all the concept art is done (pt 1961); it takes up pt 1952's note that the skill check needs better than a bare gauge bar over a merc.
 
 The Hold, for the mixed company: one picture at a time, each shown to the designer before the next (pt 1868):
 0. **The quest screens again, with side quests on them** (pt 2160; next): the board and the assignment screen show the Contracts Office's offers and the Broker's Hall's requests too; `screens/quest-1` to `quest-4` had only quests. **Done:** quest-1 (pt 2171); quest-3 needs none. quest-4 (pt 2172). **quest-2 stays as it was accepted** (pt 2173): the squad screen has nothing of side quests; one is filled from a small window over the board (a click on its note; E-0641's mock 1), as v5 does. Item done.
@@ -522,6 +548,7 @@ On 2026-12-25 the designer moved this work to another Claude account; the old ar
 
 - **The relic page** (REMADE on the new account 2026-12-25, https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF; accepted, pt 2351): E-0657 `raw/page/` (index.html, art.js, pics/ as `pics.json` names them).
 - **Loot drafts** (the lootbox; the playable opening, the fifteen boxes, the pictures, https://claude.ai/artifact/KFmaW5giDvY8AyfA62CZAb): E-0647 `loot_page.py`, `raw/loot-page/`; all eighteen in `raw/page/`.
+- **Prestige screens** (https://claude.ai/artifact/Y8M1Y8ypMff2twWTcLZG2J): E-0662 `page2.py`, `raw/page/`.
 - **Loot on cards** (https://claude.ai/artifact/4S1mCUvFRCeP1CSZGH8xLW): E-0661 `page.py`, `raw/page/`.
 - **Opening an unknown,** with Who stays (REMADE on the new account 2026-12-25, https://claude.ai/artifact/HRgxCMeD6AUtjbQhS2joHN; 41 files, 41 MB, the older rounds left off): E-0650 `raw/page/`.
 - Making the cloaks (the covers' tables, all the pictures, the animated demo; finished): E-0656 `raw/page-final/` (50 MB; index.html, img/).

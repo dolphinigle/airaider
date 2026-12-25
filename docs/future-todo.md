@@ -1014,10 +1014,18 @@ The designer (D-1103 point 2394, 2026-12-25): "add a v6 todo: there is an option
 - On the Prestige menu each reached tier hangs a picture of the player's own fort as it stood when the tier was reached: by itself the game's own screenshot (free, always there).
 - **The option:** the player can have the AI paint that fort instead. It gets the fort as it is (the screenshot, and the layout: rooms, floors, tiers, season) and is free in everything else: view, light, weather, style, what happens around it.
 - *Claude's:* the screenshot is kept, so the painting can be switched back; a live picture costs money, so it is asked for by a button, never made by itself, and counts on the player's AI allowance (FT-064); until it is finished the screenshot hangs there. Paintings of people follow the usual picture rules (adults only).
-- **The brief is the designer's (point 2400):** attach the in-game cross-section and ask for a beautiful painting of it with very much creative liberty, only the ROUGH places of the rooms kept, and name an art style. The text and six styles: `compose8.py` in E-0662; about $0.051 a picture. Which styles the game uses is open.
+- **The brief is the designer's (points 2400, 2403):** attach the in-game cross-section and ask for a beautiful painting of it with very much creative liberty, only the ROUGH places of the rooms kept, in ONE style: a romantic oil. The exact text: `prompts/c1.txt` in E-0662. GPT Image 2.6 Sunburst High, 2048 x 1072, about $0.051 a picture.
 - A sample and the screen: [E-0662](../experiments/E-0662-prestige-screens-for-v6-the-menu-a-small-step-and-a-major-ti/README.md).
 
+<<<<<<< HEAD
 ## FT-121 — Final phase: draw the enemies that are left (D-1103 point 2402)
 
 - All texts of the 3,360 v6 enemies are written; 803 splashes and 101 sprite sheets are drawn. Left: 2,557 splashes and 3,259 sheets, or as a smaller first step 467 sheets, one for each faction and archetype (about $31 on the API).
 - Everything is one command away: [E-0654 HOWTO.md](../experiments/E-0654-the-enemy-concept-table-35-factions-96-enemies-each-one-writ/HOWTO.md).
+=======
+## FT-122 — v6: build the Prestige screens
+
+**Status:** open, v6 · **Reported:** 2026-12-25 (D-1103 points 2391, 2393, 2394, 2403)
+
+The designer (2026-12-25), verbatim: "ok pick romantic oil. then ettle ave and record, thee concept arts work." The menu with a painting of the player's own fort for every tier, the small step's popup, the new tier in the gallery. **Start at [concept-art.md, "The Prestige screens"](design/concept-art.md#the-prestige-screens-notes-for-the-v6-implementor-ft-122).** The game must keep a picture of the fort at each tier reached. The AI's painting is FT-120.
+>>>>>>> 1ccd90af0 (docs: the Prestige screens accepted and saved as concept art, FT-122; the AI painting a romantic oil (D-1103 point 2403))
