@@ -1,5 +1,3385 @@
 [
  {
+  "id": "ensorcelled-thralls-guardian-normal-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "who": "Spellbound castle guard who stands propped behind a tower shield and never steps back, even asleep",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Western human",
+  "body": "bara",
+  "look": "Broad bearded man, stiff as a post, chin sunk low, eyes rolled white, his collar's violet glow spreading like roots across his scarred chest",
+  "expression": "slack jaw, nobody home",
+  "clothes": "Polished steel collar, dark grey leather chest harness with steel rings, short wine loincloth, steel greaves over bare feet",
+  "weapon": "Tall steel tower shield and a short mace",
+  "colours": [
+   "steel",
+   "dark grey",
+   "wine"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-guardian-normal-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "who": "Spellbound orc gatekeeper, asleep on her feet, whose locked wrist stocks jerk up to meet every blow",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "orc",
+  "body": "thick",
+  "look": "Broad green-skinned orc woman, small tusks, thick black braid, chin sunk on chest, eyes rolled white, violet runes crawling up both raised arms",
+  "expression": "slack-jawed, drooling stupor",
+  "clothes": "Faded cream rawhide bandeau tied at the front, short dark grey hide loincloth, rawhide collar, bare legs and feet",
+  "weapon": "Thick iron-bound oak wrist stocks, used as shield and club",
+  "colours": [
+   "oak brown",
+   "faded cream",
+   "dark grey"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-guardian-elite-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Guardian",
+  "rank": "elite",
+  "who": "Spellbound giant of a footman, asleep on his feet, who blocks the whole hall with a steel-edged banquet table",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bear",
+  "look": "Huge barrel-chested man, ash-blond braided beard, head lolling on one shoulder, eyes rolled up white, violet runes crawling over thick hairy arms",
+  "expression": "slack-jawed, sleeping upright",
+  "clothes": "Faded cream neck ruff over a locked steel collar, dark grey leather chest harness, steel cuffs, tight dark grey knee breeches, bare feet",
+  "weapon": "Long oak banquet table edged in steel, held upright",
+  "colours": [
+   "oak brown",
+   "dark grey",
+   "faded cream"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-guardian-elite-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Guardian",
+  "rank": "elite",
+  "who": "Spellbound elven handmaiden, moved by threads of light, who catches every blow on a great steel serving platter",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "elf",
+  "body": "curvy",
+  "look": "Curvy tan elf, pointed ears, dark low bun, head lolling on one shoulder, wrists hoisted by lilac light-threads, eyes rolled up white",
+  "expression": "slack, mouth hanging open",
+  "clothes": "Lilac satin corset, tiny faded cream apron over lilac briefs, steel collar and cuffs, cream stockings with leather garters, buckled shoes",
+  "weapon": "Great round steel platter, dented, with a sharpened rim",
+  "colours": [
+   "steel",
+   "lilac",
+   "faded cream"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-guardian-boss-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "who": "Captured warrior queen, held upright by the spell, whose chained spiked shield bars the gate",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Tall ivory-skinned queen, loose dark red hair, broken gold crown, eyes two spinning violet rings, collar-light spreading in bright cracks across her chest",
+  "expression": "regal, utterly blank",
+  "clothes": "Steel collar, dark grey leather harness over a steel breastplate cut low, wine hip drape, steel thigh boots, chained wrist cuffs",
+  "weapon": "Spiked steel tower shield and flanged mace",
+  "colours": [
+   "steel",
+   "wine",
+   "black"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-heavyweight-normal-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "who": "Spellbound orc mill-hand, turning like a mill wheel, who swings a millstone on its chain in slow wide arcs",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Hulking stooped orc, floury grey-green skin, bald, chipped tusk, thread of drool, milky light slowly turning in his eyes, pale smoke trailing from his mouth",
+  "expression": "mouth hanging, utterly vacant",
+  "clothes": "Faded cream rawhide shoulder harness, rusty iron cuffs, knee-length sackcloth loincloth tied with rope, bare feet",
+  "weapon": "Round grey millstone on a rusty chain",
+  "colours": [
+   "faded cream",
+   "stone grey",
+   "rust"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-heavyweight-normal-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "who": "Spellbound quarry worker whose rune-lit arms heave a stone-breaking maul high and let it drop",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "thick",
+  "look": "Thick, powerful ruddy woman, choppy flaxen hair, chin sunk on her chest, violet runes crawling up both arms, dull eyes staring at nothing",
+  "expression": "dead-tired, jaw hanging loose",
+  "clothes": "Dark grey leather bandeau, work-strap harness with a violet glowing buckle, short grey skirt, chalky ankle boots",
+  "weapon": "Long-handled stone-breaking maul with a blocky head",
+  "colours": [
+   "dark grey",
+   "chalk white",
+   "violet"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-heavyweight-elite-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Heavyweight",
+  "rank": "elite",
+  "who": "Spellbound dragonkin litter-bearer who sways as if still marching, then swings her huge carrying pole",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "thick",
+  "look": "Broad golden-tan woman, plum hair, two matching ivory dragon horns, ivory-scaled tail dragging, head lolling back, molten gold light running through her veins",
+  "expression": "open-mouthed, staring skyward",
+  "clothes": "Padded plum leather shoulder yoke with gold rings, plum strap bandeau, gold collar, short faded cream loincloth, leather knee wraps, bare feet",
+  "weapon": "Long gilded palanquin pole, its broken end splintered",
+  "colours": [
+   "plum",
+   "gold",
+   "ivory"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-heavyweight-boss-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "who": "Captured desert king, sleepwalking under a burning sign, who crushes his master's enemies with his own huge iron sceptre",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "musclegut",
+  "look": "Massive round-bellied man, deep brown skin, gold-ringed black beard, burning violet crown-sign on his shaved brow, molten light running down his neck and belly veins",
+  "expression": "eyes half shut, lips parted",
+  "clothes": "Broad gold collar with a hanging leash, wine leather straps framing his bare chest and belly, gold cuffs, wine loincloth, bare feet",
+  "weapon": "Huge iron sceptre with a crowned head, chained to his wrist",
+  "colours": [
+   "wine",
+   "old gold",
+   "black"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-heavyweight-boss-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "who": "Infamous sea-raider queen, spellbound and streaming violet mist, who smashes lines with a chained ship's anchor",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "thick",
+  "look": "Towering, broad-shouldered freckled woman, copper hair floating as if underwater, wave tattoos glowing and rolling across her skin, violet mist pouring from her mouth",
+  "expression": "drowned, faraway stare",
+  "clothes": "Rusty ship-chain harness over a faded cream sailcloth bandeau, low sailcloth hip wrap, great iron collar, iron cuffs, bare feet",
+  "weapon": "Rusty ship's anchor on a long chain",
+  "colours": [
+   "faded cream",
+   "rust",
+   "violet"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-balanced-fighter-normal-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "who": "Spellbound caravan guard who sleepwalks through the fight, his curved sabre cutting in smooth strokes",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "lean",
+  "look": "Lean golden-skinned man, loose black topknot, swaying on tiptoe, head tipped back, teal light under drooping eyelids, teal runes crawling down both arms",
+  "expression": "fast asleep, lips parted",
+  "clothes": "Dark grey leather collar, faded cream straps crossed over his bare chest, loose grey trousers, teal waist sash, cloth shoes",
+  "weapon": "Curved single-edged sabre with a teal tassel",
+  "colours": [
+   "dark grey",
+   "faded cream",
+   "teal"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-balanced-fighter-normal-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "who": "Spellbound mercenary whose sword arm drills on perfectly while her head hangs asleep on her shoulder",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Toned tanned woman, chin-length auburn hair, head dropped on one shoulder, half-shut white eyes, red light-threads hauling her wrists and elbows up",
+  "expression": "sleeping, lips parted",
+  "clothes": "Wine strapped leather bustier, steel cuffs on both wrists, tan breeches torn off at the thigh, scuffed marching boots",
+  "weapon": "Straight arming sword and small steel buckler",
+  "colours": [
+   "wine",
+   "steel",
+   "tan"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-balanced-fighter-elite-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Balanced Fighter",
+  "rank": "elite",
+  "who": "Spellbound bodyguard whose glowing chain jerks his arm up to parry before his broad falchion answers",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Sculpted man, deep black skin, bleached-white hair, chin sunk on his chest, one arm yanked high by green light-threads, green spirals spinning in his eyes",
+  "expression": "dazed, looking at nobody",
+  "clothes": "Steel collar, bottle green leather harness over his bare chest, chain wound round his left forearm, tight tan leather trousers, tall boots",
+  "weapon": "Broad steel falchion and a chain-wrapped forearm",
+  "colours": [
+   "bottle green",
+   "steel",
+   "tan"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-balanced-fighter-elite-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Balanced Fighter",
+  "rank": "elite",
+  "who": "Spellbound arena fighter, dragged upright by her collar, who trips enemies with her hooked leash, then stabs",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "athletic",
+  "look": "Lean tanned woman, cropped auburn hair, scarred eyebrow, body hanging backward from her floating collar, amber light spreading from it across her chest, crossed eyes",
+  "expression": "vacant, tongue-tip showing",
+  "clothes": "Wine leather strap bandeau and briefs, brass-studded collar, one dark grey leather arm guard, buckled thigh straps, laced sandals",
+  "weapon": "Hooked leather leash from her collar and a short sword",
+  "colours": [
+   "wine",
+   "black",
+   "brass"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-balanced-fighter-boss-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "who": "Famous elven sword-champion, lost in an adoring trance, who beats every challenger with a silver longsword",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "elf",
+  "body": "hunk",
+  "look": "Tall pale elf man, pointed ears, waist-long silver hair floating as if underwater, a violet sign burning on his brow, huge starry unfocused pupils",
+  "expression": "vacant sleepwalker's smile",
+  "clothes": "Fine silver chain harness over his bare chest, one engraved silver pauldron, slim silver collar, long white loincloth, silver greaves",
+  "weapon": "Slender silver longsword with a violet gem",
+  "colours": [
+   "silver",
+   "white",
+   "violet"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-berserker-normal-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Berserker",
+  "rank": "normal",
+  "who": "Spellbound farmhand flung at the enemy by his burning collar, limbs thrashing wildly with a wooden threshing flail",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Broad sunburnt man, straw-blond hair, head thrown back, limbs flung loose like a puppet's, violet smoke streaming from his eyes and gaping mouth",
+  "expression": "silent, gaping scream",
+  "clothes": "Rope collar glowing violet, torn faded cream smock hanging from his belt, leather plough straps across his bare chest, ragged brown breeches, barefoot",
+  "weapon": "Long wooden threshing flail with an iron-banded beater",
+  "colours": [
+   "straw yellow",
+   "faded cream",
+   "violet"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-berserker-normal-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Berserker",
+  "rank": "normal",
+  "who": "Spellbound wolfkin hunter flung forward by the spell in her veins, slashing wildly with hooked blades",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "wolfkin",
+  "body": "athletic",
+  "look": "Athletic tan woman, grey wolf ears and tail, shaggy ash hair, back arched, violet light racing through bulging veins, pupils shrunk to pinpricks",
+  "expression": "drooling, mindless snarl",
+  "clothes": "Tan strap bandeau, violet leather collar with a snapped trailing leash, ragged hide shorts, leather straps round bare thighs, barefoot",
+  "weapon": "Two short hooked hunting blades",
+  "colours": [
+   "ash grey",
+   "violet",
+   "tan"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-berserker-elite-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Berserker",
+  "rank": "elite",
+  "who": "Spellbound pit favourite whose greatsword drags her limp body from one wild swing into the next",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Dark brown oiled woman, long gold-beaded braids flying, back arched, eyes rolled up, golden smoke streaming from eyes and open mouth",
+  "expression": "ecstatic, mindless trance",
+  "clothes": "Gilded chain bikini lined with wine leather, broad gold collar, black leather thigh cuffs with gold rings, gold sandals",
+  "weapon": "Heavy black greatsword with a gilded crossguard",
+  "colours": [
+   "gold",
+   "wine",
+   "black"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-berserker-boss-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Berserker",
+  "rank": "boss",
+  "who": "Crimson dragon-headed pit champion, driven by the blaze of his collar, who swings two huge cleavers without thought",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "bara",
+  "look": "Massive crimson-scaled dragon-headed man, two matching black dragon horns, spiked tail, violet fire spreading from his collar between his chest scales, drooling jaws, rolled-up white eyes",
+  "expression": "mindless, jaws hanging open",
+  "clothes": "Black iron collar blazing violet, broken chains swinging from both wrist cuffs, spiked iron belt, ragged black loincloth",
+  "weapon": "Two huge black iron cleavers",
+  "colours": [
+   "crimson",
+   "violet",
+   "black iron"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-berserker-boss-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Berserker",
+  "rank": "boss",
+  "who": "Spellbound orc warlady, a sign burning on her brow, who cleaves whole lines with a great axe",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Huge curvy olive-green orc, ringed tusks, white-streaked dark hair, wine-red sign burning on her brow, red smoke streaming from both blank eyes",
+  "expression": "howling, nobody behind it",
+  "clothes": "Wine leather strap harness, bone-buckled bandeau, collar with five snapped leashes, short pale pelt at her hips, hide boots",
+  "weapon": "Double-bladed great axe with a bone-wrapped haft",
+  "colours": [
+   "olive green",
+   "bone white",
+   "wine"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-sniper-normal-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "who": "Spellbound elven archer whose limp arms are drawn by glowing threads to loose one heavy arrow",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "elf",
+  "body": "slender",
+  "look": "Slender bronze-skinned elf man, pointed ears, honey-blond hair, elbows and wrists hoisted by pale green threads of light, head slumped onto one shoulder",
+  "expression": "glazed eyes, staring at nothing",
+  "clothes": "Slim faded cream leather harness, steel cuffs on both wrists, faded green wrap at the hips, small hip quiver, bare feet",
+  "weapon": "Tall pale longbow with steel-tipped arrows",
+  "colours": [
+   "faded green",
+   "faded cream",
+   "steel"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-sniper-normal-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "who": "Spellbound huntress who kneels like a dropped doll until the spell lifts her crossbow and fires",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Rosy-skinned kneeling woman, long brown side braid, one eye rolled white, the other a rose-lit crosshair, glowing thread tied round her trigger finger",
+  "expression": "numb, mouth hanging open",
+  "clothes": "Laced brown leather bodice, wine collar with a steel ring, dark grey briefs, leather garters, tall brown boots",
+  "weapon": "Heavy wooden crossbow with a steel crank",
+  "colours": [
+   "brown",
+   "wine",
+   "dark grey"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-sniper-elite-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Sniper",
+  "rank": "elite",
+  "who": "Blindfolded, spellbound duellist who hangs limp until threads of light lift and aim his long flintlock for him",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Western human",
+  "body": "mature",
+  "look": "Tall trim man, silver-streaked black hair, pointed beard, violet light-threads hoisting his elbows and wrists, one burning eye-sign glowing on his black blindfold",
+  "expression": "slack lips, head dropped sideways",
+  "clothes": "Black silk blindfold, high leather collar with a trailing leash, dark grey strap harness on his bare chest, tight cream breeches, tall black boots",
+  "weapon": "Very long flintlock rifle with brass fittings",
+  "colours": [
+   "dark grey",
+   "violet",
+   "brass"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-sniper-elite-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Sniper",
+  "rank": "elite",
+  "who": "Spellbound cat-eared rooftop thrall, frozen like a doll until the spell pulls her long musket's trigger",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Slender dusky woman, black cat ears and tail, blunt bob, limbs locked rigid, silver thread tied to her trigger finger, one eye a spinning silver ring",
+  "expression": "frozen, unblinking, lips parted",
+  "clothes": "Black strap bodysuit with open sides, midnight blue collar with a silver bell, black thigh boots, fingerless gloves",
+  "weapon": "Long black musket with silver inlay",
+  "colours": [
+   "black",
+   "midnight blue",
+   "silver"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-sniper-boss-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "who": "Captured master archer, spellbound, whose heavy arrows follow the glowing threads that stream from his eyes",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Broad-backed, warm-skinned man, very long loose black hair, violet threads of light streaming from both wide eyes, inked serpent glowing and writhing down one arm",
+  "expression": "entranced, never blinking",
+  "clothes": "Violet rope harness knotted across his bare chest, black lacquer collar, faded cream sash, black trousers slit at the hips, black archer's glove",
+  "weapon": "Black asymmetrical war bow, arrows trailing glowing violet thread",
+  "colours": [
+   "violet",
+   "ink black",
+   "faded cream"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-sniper-boss-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "who": "Fallen elven princess, hung limp in glowing chains, whose giant arbalest skewers one target at a time",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "elf",
+  "body": "curvy",
+  "look": "Porcelain-skinned elf woman, pointed ears, looped rose-pink braids, silver circlet, body sagging in her harness, silver tears of light streaming down her cheeks",
+  "expression": "distant, tender emptiness",
+  "clothes": "Silver chain harness over a dove grey corset, silver collar, sheer split grey skirt baring both legs, silver cuffs, long shooting glove",
+  "weapon": "Giant silver arbalest hung on chains, spear-long bolts",
+  "colours": [
+   "silver",
+   "dove grey",
+   "rose"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-shooter-normal-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "who": "Spellbound gamekeeper who sleepwalks forward, his hands spanning and shooting a light crossbow without a pause",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Western human",
+  "body": "lean",
+  "look": "Lean weathered man, tousled russet hair, short stubble, head lolling back, amber light pulsing from his collar down both arms, eyes flat amber discs",
+  "expression": "sound asleep, lips parted",
+  "clothes": "Brown leather collar with a snapped leash, torn moss green wool waistcoat open over a bare chest strap harness, brown breeches, leather gaiters",
+  "weapon": "Light wooden crossbow and a hip quiver of bolts",
+  "colours": [
+   "moss green",
+   "russet",
+   "amber"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-shooter-normal-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "who": "Spellbound gambling-house dealer whose tireless hands flick razor-edged steel cards while her head hangs asleep",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "curvy",
+  "look": "Curvy fair woman, pinned-up pale blonde curls, cheek dropped on one shoulder, wrists hoisted by red light-threads, a glowing red diamond in each eye",
+  "expression": "glazed, mouth softly open",
+  "clothes": "Bottle green satin corset, black leather shoulder harness, cream collar with a steel ring, black briefs, card-lined garters, sheer stockings, heeled shoes",
+  "weapon": "Razor-edged steel playing cards, dealt from a floating deck",
+  "colours": [
+   "bottle green",
+   "faded cream",
+   "steel"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-shooter-elite-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Shooter",
+  "rank": "elite",
+  "who": "Pampered cat-headed thrall, drowsy with magic and draped in pearls, who shoots quick arrows without looking",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "slender",
+  "look": "Slender man with a cat's head, long pearl-white fur, plume tail, neck gone boneless, eyes slow golden spirals, gold light rippling outward through his fur",
+  "expression": "drugged, tongue tip showing",
+  "clothes": "Strings of pearl body chains over his furred chest, wine velvet collar with a gold tag, wine silk loincloth, gold anklets",
+  "weapon": "Small gilded recurve bow with white-feathered arrows",
+  "colours": [
+   "pearl white",
+   "wine",
+   "gold"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-shooter-elite-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Shooter",
+  "rank": "elite",
+  "who": "Spellbound wolfkin tracker, wrists cuffed together, whose every slow breath sends another sleeping dart",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "wolfkin",
+  "body": "slender",
+  "look": "Lithe olive-skinned woman, drooping wolf ears, limp white tail, tousled white hair, pinprick jade eyes, jade mist leaking from lips and nostrils",
+  "expression": "glassy, never blinking",
+  "clothes": "Black leather muzzle strap hanging loose at her neck, black collar, rawhide harness over a grey fur bandeau, leather briefs, dart-lined thigh straps",
+  "weapon": "Long black blowpipe with jade-feathered darts",
+  "colours": [
+   "black",
+   "jade",
+   "steel"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-shooter-boss-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "who": "Captured arch-mage, dangling on his chain in a trance, whose five floating silver crossbows shoot in turn",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Statuesque muscular man floating on limp toes, umber skin, long white locks drifting upward, halo of turning violet script round his head, pale blazing eyes",
+  "expression": "entranced, lips moving soundlessly",
+  "clothes": "Wide silver collar with a long hanging chain, silver-ringed leather harness on his bare chest, torn indigo robe skirt, linked silver cuffs",
+  "weapon": "Five floating silver crossbows, bolts glowing violet",
+  "colours": [
+   "indigo",
+   "silver",
+   "faded cream"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-shooter-boss-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "who": "Spellbound dragonkin sharpshooter, ringed by turning script, who cranks volley after volley from a triple-bowed crossbow",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "curvy",
+  "look": "Tall curvy brown-skinned woman, matching cobalt dragon horns, scaled blue tail, high blue ponytail, halo of violet script circling her head, eyes scrolling with runes",
+  "expression": "blank, lips mouthing silently",
+  "clothes": "Steel-ringed cobalt leather harness over a dark bustier, armoured steel-plate skirt, violet glowing collar, two hip quivers, steel boots",
+  "weapon": "Great steel crossbow with three stacked bows",
+  "colours": [
+   "cobalt blue",
+   "steel",
+   "violet"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-thrower-normal-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "who": "Spellbound miner who plods forward in a stupor, hurling short iron picks from his belt",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Western human",
+  "body": "musclegut",
+  "look": "Heavy round-bellied man, coal-smeared pale skin, dark stubble, crooked nose, shoulders sagging, lamp-yellow light running in his veins and shining from his open mouth",
+  "expression": "mouth hanging, eyes dull",
+  "clothes": "Iron collar, ore-hauler's leather harness with chains over his bare shoulders, thick belt of picks, coal-grey trousers, leather knee pads, hobnailed boots",
+  "weapon": "Short double-pointed iron throwing picks",
+  "colours": [
+   "coal black",
+   "iron grey",
+   "lamp yellow"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-thrower-normal-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "who": "Spellbound potter who trudges forward in a stupor, hurling heavy glazed jars from her back frame",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "athletic",
+  "look": "Strong-armed brown-skinned woman, clay-smeared, black hair in a loose knot, turquoise light shining through fine cracks across her skin like old glaze, blank turquoise eyes",
+  "expression": "dull stare, jaw hanging",
+  "clothes": "Terracotta leather collar, rawhide carrying harness over a faded cream bandeau, short clay-stained cream wrap, leather wrist cuffs, bare feet",
+  "weapon": "Heavy turquoise-glazed jars carried in a wooden back frame",
+  "colours": [
+   "terracotta",
+   "turquoise",
+   "faded cream"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-thrower-elite-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Thrower",
+  "rank": "elite",
+  "who": "Spellbound elven show thrall whose thread-pulled arms throw rows of knives while her head hangs turned away",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "elf",
+  "body": "athletic",
+  "look": "Athletic olive-skinned elf, pointed ears, wavy platinum hair, head dropped sideways, elbows and wrists jerked up on rose light-threads, eyes drifting apart",
+  "expression": "glassy, dark lips agape",
+  "clothes": "Violet leather corset with high-cut hips, silver chain harness over the shoulders, rose velvet collar, silver knife garters on both thighs, silver heeled boots",
+  "weapon": "Fans of slim silver throwing knives",
+  "colours": [
+   "violet",
+   "silver",
+   "rose"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-thrower-boss-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "who": "Captured wolfkin war-champion, worked like a puppet, who hurls hooked cuff chains and drags fighters in",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "hunk",
+  "look": "Towering silver-furred wolf-man, torn ear, shoulders yanked up by thick violet cords of light, scarred head hanging forward, clawed feet dragging, eyes shedding sparks",
+  "expression": "limp muzzle, fangs showing",
+  "clothes": "Wide steel collar, crossed black leather harness over his bare chest, heavy steel cuffs, torn wine loincloth on a chain belt",
+  "weapon": "Two long cuff chains with great barbed hooks",
+  "colours": [
+   "silver grey",
+   "black",
+   "wine"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-alchemist-normal-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "who": "Spellbound perfume-seller, drunk on his own violet scent, who lobs vial after vial without looking",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Slim peach-skinned man, light-brown curls, swaying with head tipped back, crossed hazy eyes, violet vapour curling from mouth and nose",
+  "expression": "drugged, a thread of drool",
+  "clothes": "Leather chest straps hung with small glass vials, slim collar with an amber drop, tight cream breeches, cream stockings, buckled shoes",
+  "weapon": "Glass vials of violet scent with amber stoppers",
+  "colours": [
+   "faded cream",
+   "violet",
+   "amber"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-alchemist-normal-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Alchemist",
+  "rank": "normal",
+  "who": "Spellbound cupbearer, swaying in her sleep, who flings goblets of burning wine at her mistress's unwelcome guests",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "curvy",
+  "look": "Curvy golden-skinned woman swaying off balance, long dark hair, blunt fringe, wine-red smoke curling from her parted lips, burning red cup-sign on her brow",
+  "expression": "vacant sleepwalker's smile",
+  "clothes": "Wine silk bandeau, gold cuffs joined by a long loose chain, faded cream skirt slit to the hip, gold collar, silk slippers",
+  "weapon": "Gold wine jug and flaming goblets",
+  "colours": [
+   "wine",
+   "gold",
+   "faded cream"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-alchemist-elite-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Alchemist",
+  "rank": "elite",
+  "who": "Blindfolded, spellbound fireworks-maker who lobs hissing powder bombs wherever his collar's glow turns his head",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "bear",
+  "look": "Huge hairy dark-skinned man, curly black beard, head wrenched sideways by his blazing collar, magenta smoke pouring from his mouth and under the blindfold",
+  "expression": "slack-jawed, drooling thread",
+  "clothes": "Wine leather blindfold, steel collar, brown leather chest harness hung with round bombs, wrist cuffs, short scorched leather kilt",
+  "weapon": "Round black powder bombs with fizzing violet fuses",
+  "colours": [
+   "brown",
+   "magenta",
+   "copper"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-alchemist-elite-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Alchemist",
+  "rank": "elite",
+  "who": "Spellbound dragonkin bath attendant who flings ladlefuls of scalding, drugged violet bath oil over her enemies",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "slender",
+  "look": "Slim beige-skinned woman, wet white hair, two matching moss green dragon horns, scaled green tail, violet steam pouring from her lips and hazy glowing eyes",
+  "expression": "heat-drunk, eyelids drooping",
+  "clothes": "Copper collar chained to copper cuffs, moss green leather strap harness over a damp cream linen breast wrap, short cream hip towel, bare feet",
+  "weapon": "Long copper ladle and a steaming copper oil bucket",
+  "colours": [
+   "moss green",
+   "copper",
+   "faded cream"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-alchemist-boss-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "who": "Famous elven perfumer, now a hollow vessel, whose body and chained censer drown the field in numbing smoke",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "elf",
+  "body": "mature",
+  "look": "Tall pale elf man, lean chest, pointed ears, smoke-grey hair melting into real smoke, heavy smoke pouring from both silver-lit eyes",
+  "expression": "languid, jaw hanging loose",
+  "clothes": "Tall silver collar, fine silver chains looped over both shoulders, open plum brocade robe slipping off his arms, low grey silk wrap",
+  "weapon": "Silver censer on his cuff chain, pouring smoke",
+  "colours": [
+   "plum",
+   "silver",
+   "smoke grey"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-alchemist-boss-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Alchemist",
+  "rank": "boss",
+  "who": "Fallen queen of poisoners, drugged by the spell in her veins, who lashes out with bursting venom flasks",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Full-hipped regal woman, freckled, loose copper-red hair, poison-green light branching through the veins of her throat, chest and arms, green tears of light",
+  "expression": "swooning, eyes rolling upward",
+  "clothes": "Tarnished crown locked to her steel collar by thin chains, dark grey leather harness over a tiny corset, grey briefs, thigh boots",
+  "weapon": "Long steel chain strung with green glass flasks",
+  "colours": [
+   "copper",
+   "dark grey",
+   "poison green"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-hexer-normal-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "who": "Travelling mesmerist who swings a silver pendulum until his enemies' arms grow heavy.",
+  "member": "sorcerers",
+  "sex": "man",
+  "people": "Western human",
+  "body": "lean",
+  "look": "Gaunt handsome face, hollow cheeks, tousled chestnut hair, thin moustache, pale violet eyes ringed with smudged kohl",
+  "expression": "coaxing, heavy-lidded stare",
+  "clothes": "Shabby violet tailcoat worn open over a bare chest, wide dark grey leather belt, tight grey breeches, scuffed boots",
+  "weapon": "Silver pendulum on a long fine chain",
+  "colours": [
+   "violet",
+   "dark grey",
+   "silver"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-hexer-normal-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "who": "Spellbound catfolk street dancer, turning in her sleep, whose spiral parasol makes fighters dizzy and slow",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "catfolk",
+  "body": "curvy",
+  "look": "Round-hipped beige-skinned woman, cream-tipped black cat ears and tail, black bob, whole eyes turned to spinning amber spirals, glowing spirals drifting over her belly",
+  "expression": "dizzy, mouth softly open",
+  "clothes": "Black leather collar with a trailing leash, cream ribbon harness over a small wine bodice, wine briefs, sheer cream stockings, ankle cuffs",
+  "weapon": "Cream parasol painted with a black spiral",
+  "colours": [
+   "faded cream",
+   "black",
+   "wine"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-hexer-elite-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Hexer",
+  "rank": "elite",
+  "who": "Spellbound mirror-bearer who turns enemies' own blank-eyed reflections on them and drains their courage",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Slender ivory-skinned man, waist-long black hair, face tilted upward, pale blue light running like tears from under his blindfold, mirror-written runes covering his chest",
+  "expression": "hollow, lips silently moving",
+  "clothes": "Silver plate blindfold, fine silver body chains across chest and waist, steel collar, long dark grey loincloth, bare feet",
+  "weapon": "Tall oval silver mirror held in both hands",
+  "colours": [
+   "silver",
+   "dark grey",
+   "pale blue"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-hexer-elite-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Hexer",
+  "rank": "elite",
+  "who": "Spellbound sleepwalking lady whose endless glowing yawns spread, leaving fighters heavy-limbed and nodding on their feet",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "voluptuous",
+  "look": "Lush light-brown woman drifting on tiptoe, arms held out limply, tumbling dark curls, a golden crescent sign burning on her brow, gold light under closed lids",
+  "expression": "wide, helpless yawn",
+  "clothes": "Sheer plum silk nightgown slipping off both shoulders, black leather harness and briefs beneath, gold collar with a trailing leash, padded black wrist cuffs",
+  "weapon": "Rolling plum-coloured mist breathed out with each yawn",
+  "colours": [
+   "plum",
+   "black",
+   "gold"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-hexer-boss-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "who": "Handsome lord mesmerist whose glowing gaze makes a whole squad lower its weapons.",
+  "member": "sorcerers",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Chiselled face, short dark beard, swept-back black hair with silver temples, blazing violet eyes with ringed irises",
+  "expression": "calm, commanding stare",
+  "clothes": "Floor-length black cloak with silver fur collar, black leather chest harness with silver rings, tight black leather trousers, tall boots",
+  "weapon": "Glowing violet eyes and one raised gloved hand",
+  "colours": [
+   "black",
+   "violet",
+   "silver"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-hexer-boss-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "who": "Veiled enchantress who drops seven veils in turn, each one slowing her enemies further.",
+  "member": "sorcerers",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "curvy",
+  "look": "Golden skin, dark almond eyes lined in wine-red, glossy black hair in a high coiled knot with gold pins",
+  "expression": "teasing, half-hidden gaze",
+  "clothes": "Seven sheer wine and rose veils over face, arms and hips, jewelled gold bodice, wine silk hip wrap, gold hip chains",
+  "weapon": "Floating enchanted veils that wrap and cling",
+  "colours": [
+   "wine",
+   "rose",
+   "gold"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-area-damage-wizard-normal-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "who": "Spellbound court mage whose body arches and looses a storm on everyone whenever his leash is tugged",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Slender pale man, back arched, arms jerked up by the wrists, ash-blond hair on end, blue sparks spilling from his eyes and open mouth",
+  "expression": "convulsed, blind open-mouthed gasp",
+  "clothes": "Glowing violet collar with a trailing leash, dark grey half-robe torn open to the waist, steel cuffs, bare feet",
+  "weapon": "Crackling blue lightning between his raised hands",
+  "colours": [
+   "storm blue",
+   "dark grey",
+   "violet"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-area-damage-wizard-normal-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "who": "Spellbound fire dancer, lit from within, whose whirling chains fling rings of violet flame over everyone",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Curvy copper-brown woman bent far backward on tiptoe, long dark hair whipping, violet fire glowing inside her throat and ribs, eyes rolled white",
+  "expression": "ecstatic trance, mouth wide",
+  "clothes": "Copper collar, black leather strap bandeau with copper rings, low copper chain belt over a slit charcoal hip wrap, copper wrist and ankle cuffs, barefoot",
+  "weapon": "Two long cuff chains ending in violet-flaming copper fire bowls",
+  "colours": [
+   "copper",
+   "charcoal",
+   "violet"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-area-damage-wizard-elite-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Area Damage Wizard",
+  "rank": "elite",
+  "who": "Spellbound orc war-drummer, jolted by every stroke of his chained gong, blasting everyone with light",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "orc",
+  "body": "hunk",
+  "look": "Huge olive-skinned orc man, gold-capped tusks, long black topknot, rings of bronze light rippling outward over his chest, neck snapped back, eyes flat shining discs",
+  "expression": "stunned, jaw dropped",
+  "clothes": "Thick bronze collar, heavy chain harness across his bare chest, bronze cuffs, short wine leather loincloth, laced sandals",
+  "weapon": "Great bronze gong on chains and padded mallet",
+  "colours": [
+   "bronze",
+   "wine",
+   "olive green"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-area-damage-wizard-elite-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Area Damage Wizard",
+  "rank": "elite",
+  "who": "Spellbound elf whose fingers play on without her, each harp chord slashing everyone before her",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "elf",
+  "body": "slender",
+  "look": "Slender fair elf woman, pointed ears, waist-long honey-gold curls, cheek slumped on her shoulder, harp strings of light running into her glowing fingertips",
+  "expression": "heavy-lidded, far away",
+  "clothes": "Short cream silk slip with thin straps, gold collar, fine gold chains running from both wrist cuffs, bare feet",
+  "weapon": "Golden hand harp with glowing razor strings",
+  "colours": [
+   "faded cream",
+   "gold",
+   "pale violet"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-area-damage-wizard-boss-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "who": "Legendary battle-mage, spellbound and hung in glowing chains, whose shattered giant sword whirls through whole companies",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Tall powerful man hanging limp above the ground, shoulder-length black hair streaked white, scarred cheek, wine-red light blazing through jagged cracks across his chest, empty red-lit eyes",
+  "expression": "stern face, nobody inside",
+  "clothes": "Heavy steel collar with four taut chains, black leather harness on his bare chest, one black lacquered shoulder guard, steel cuffs, torn wine trousers, barefoot",
+  "weapon": "Storm of glowing steel shards circling a broken sword hilt",
+  "colours": [
+   "steel",
+   "wine",
+   "black"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-area-damage-wizard-boss-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "who": "Weaver enchantress whose hundreds of glowing violet threads lash every enemy at once.",
+  "member": "sorcerers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Porcelain skin, severe beautiful face, bone-white hair in a tall braided crown threaded with violet, cold grey eyes",
+  "expression": "cool, exacting disdain",
+  "clothes": "Dark grey corset laced with glowing violet thread, long grey skirt split to both hips, bone-white lace sleeves, heeled boots",
+  "weapon": "Hundreds of glowing violet threads from her fingertips",
+  "colours": [
+   "dark grey",
+   "violet",
+   "bone white"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-single-target-wizard-normal-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "who": "Spellbound fire mage, hauled up by his cuffed hands, whose body feeds one huge fireball",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Muscular tanned man, spiky black hair, sagging from cuffed hands that float upward, ember light flowing through his arm veins, eyes like dying coals",
+  "expression": "drained, head drooping",
+  "clothes": "Glowing joined steel cuffs, steel collar, chains looped round both bare shoulders, dark grey trousers scorched ragged at the knees",
+  "weapon": "Huge fireball held between cuffed hands",
+  "colours": [
+   "ember orange",
+   "dark grey",
+   "steel"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-single-target-wizard-elite-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Single Target Wizard",
+  "rank": "elite",
+  "who": "Elven gaze-enchanter who focuses his stare through a great hand lens into one beam.",
+  "member": "sorcerers",
+  "sex": "man",
+  "people": "elf",
+  "body": "slender",
+  "look": "Light olive skin, long elegant face, pointed ears, smooth silver-grey hair tied at the nape, one amethyst eye glowing brightly",
+  "expression": "narrowed, scrutinising squint",
+  "clothes": "Sleeveless dove grey coat open over a bare chest, brass-buckled leather corset belt, long grey gloves, slim trousers, soft boots",
+  "weapon": "Great brass-rimmed amethyst hand lens",
+  "colours": [
+   "dove grey",
+   "amethyst",
+   "brass"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-single-target-wizard-elite-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Single Target Wizard",
+  "rank": "elite",
+  "who": "Spellbound dragonkin sorceress whose head snaps back, then forward, breathing one roaring lance of wine-red flame",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "dragonkin",
+  "body": "athletic",
+  "look": "Bronze-skinned woman, two matching black dragon horns, wine-scaled tail, choppy dark red hair, rolled-up eyes, furnace light glowing through throat and ribs",
+  "expression": "jaw stretched wide, mindless",
+  "clothes": "Steel collar hanging open on its hinge, black scale-leather bikini, steel chains wound round both arms, black thigh straps, bare feet",
+  "weapon": "Lance of wine-red flame breathed from her open mouth",
+  "colours": [
+   "wine",
+   "black",
+   "steel"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-single-target-wizard-boss-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "who": "Cat-headed arch-mesmerist who whispers one deadly bolt at each rival and rarely needs another.",
+  "member": "sorcerers",
+  "sex": "man",
+  "people": "catfolk",
+  "body": "hunk",
+  "look": "Furry beast man with a long-haired white cat's head, plush white fur, thick ruff, huge glowing emerald eyes, torn left ear",
+  "expression": "languid, regal contempt",
+  "clothes": "Midnight purple velvet cloak over a bare furred chest, wide leather belt set with emeralds, fitted purple trousers, emerald finger rings",
+  "weapon": "Whispered emerald bolt from a raised claw",
+  "colours": [
+   "midnight purple",
+   "white",
+   "emerald"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-summoner-normal-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Summoner",
+  "rank": "normal",
+  "who": "Spellbound candle-bearer who breathes out violet smoke that coils into chained phantom serpents and strikes",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Western human",
+  "body": "hunk",
+  "look": "Broad, wax-streaked fair man, wavy brown hair, arms dangling, violet smoke spilling from nostrils and open mouth, tiny candle flames burning where his pupils were",
+  "expression": "hollow, endless exhale",
+  "clothes": "Iron collar, dark leather shoulder harness studded with lit cream candles, hanging wrist chains, cream loincloth, bare feet",
+  "weapon": "Chained phantom serpents of violet candle smoke",
+  "colours": [
+   "faded cream",
+   "violet",
+   "dark grey"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-summoner-normal-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Summoner",
+  "rank": "normal",
+  "who": "Spellbound housemaid whose wrist is jerked by a glowing thread, ringing up ghostly collared servants to fight",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "curvy",
+  "look": "Curvy golden-skinned woman, black hair in two low buns, folded at the waist like a dropped puppet, one wrist hoisted by a pale violet thread",
+  "expression": "eyes rolled up, mouth ajar",
+  "clothes": "Dark grey leather collar with a small bell, cream frilled strap harness, short dark grey corset, tiny cream apron, briefs, stockings, cuffs",
+  "weapon": "Silver handbell and pale violet ghostly servants",
+  "colours": [
+   "dark grey",
+   "silver",
+   "pale violet"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-summoner-elite-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Summoner",
+  "rank": "elite",
+  "who": "Spellbound mercenary captain, hoisted by his own collar, whose floating empty collars fight as an unseen company",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "lean",
+  "look": "Wiry pale scarred man hanging by his lit collar, boots barely touching, half-shaved blond hair, eyepatch leaking ice-blue smoke, other eye rolled white",
+  "expression": "haunted, slack-mouthed",
+  "clothes": "Steel collar, wine leather harness across his bare chest, one dented steel shoulder plate, wrist cuffs, low black leather trousers",
+  "weapon": "Floating empty steel collars on taut chains",
+  "colours": [
+   "wine",
+   "steel",
+   "black"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-summoner-elite-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Summoner",
+  "rank": "elite",
+  "who": "Spellbound music-box bearer, turning stiffly to its tune, who sets chained porcelain dancers whirling at her enemies",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Slender pale woman posed like a clockwork figure, elbows and wrists bent on rose light-threads, black twisted topknot, glowing notes circling her neck, glassy eyes",
+  "expression": "lifeless, frozen, unblinking",
+  "clothes": "Dusty rose satin corset, sheer cream skirt open at the front over rose briefs, brass collar chained to the music box, rose satin slippers",
+  "weapon": "Brass music box and life-sized porcelain dancers with bladed hands",
+  "colours": [
+   "dusty rose",
+   "porcelain white",
+   "brass"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-summoner-boss-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Summoner",
+  "rank": "boss",
+  "who": "Grand puppet-master who fights through five armoured life-sized marionettes strung from his fingers.",
+  "member": "sorcerers",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Warm brown skin, dramatic arched brows, curled black moustache, long black locks tied back, scarlet paint across the eyes",
+  "expression": "theatrical, wicked grin",
+  "clothes": "Scarlet theatre coat with black lapels worn open, black leather harness on a bare chest, ringed steel gauntlets, tight black trousers",
+  "weapon": "Five armoured marionettes on steel strings",
+  "colours": [
+   "scarlet",
+   "black",
+   "steel"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-summoner-boss-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Summoner",
+  "rank": "boss",
+  "who": "Mistress of mirrors who calls glassy copies of her past favourites out to fight.",
+  "member": "sorcerers",
+  "sex": "woman",
+  "people": "elf",
+  "body": "curvy",
+  "look": "Cool pale skin, flawless mature face, pointed ears, straight ice-blue hair to the knees, mirror-bright silver eyes",
+  "expression": "cold, self-admiring gaze",
+  "clothes": "Corset studded with small mirror shards, silver gown slit high on both legs, violet gloves, collar of mirror glass, silver heels",
+  "weapon": "Silver hand mirror and glassy warrior copies",
+  "colours": [
+   "silver",
+   "violet",
+   "ice blue"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-support-mage-normal-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "who": "Spellbound lamp-bearer, drawn along after his own violet lantern, whose light wraps nearby thralls in shields",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "hunk",
+  "look": "Muscular dark-skinned man, shaved head, short beard, leaning forward like a sleepwalker, ring of violet runes sliding round his scalp, wide moth-like stare",
+  "expression": "spellstruck, lips fallen apart",
+  "clothes": "Broad brass collar, brass chains crossed over a bare chest, brass wrist cuffs, dark grey wrap knotted at the hips, sandals",
+  "weapon": "Brass lantern of violet light on a pole",
+  "colours": [
+   "brass",
+   "violet",
+   "dark grey"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-support-mage-normal-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "who": "Spellbound healer who murmurs glowing script into cream bandages that wind themselves round her allies' wounds",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Voluptuous freckled woman, peach skin, strawberry-blonde side braid, ribbons of glowing cream script unspooling from her open mouth and circling her drooping arms",
+  "expression": "tender face, blank glowing eyes",
+  "clothes": "Bandeau of wrapped cream bandages, wine leather straps over shoulders and ribs, steel collar, short wine skirt, bandaged calves",
+  "weapon": "Long glowing cream bandages",
+  "colours": [
+   "faded cream",
+   "wine",
+   "steel"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-support-mage-elite-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Support Mage",
+  "rank": "elite",
+  "who": "Spellbound dancer pulled about by his own glowing ribbons, which wind round fellow thralls and strengthen them",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Slim golden-skinned man bent backward in mid-step, waist-long black hair, painted eyelids closed, a violet eye-shaped sign burning on his brow",
+  "expression": "fast asleep, face loose",
+  "clothes": "Wide black leather collar, thin black strap harness on a bare chest, steel cuffs on wrists and ankles, low wine silk loincloth, bare feet",
+  "weapon": "Long glowing violet ribbons tied to both cuffs",
+  "colours": [
+   "black",
+   "violet",
+   "wine"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-support-mage-elite-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Support Mage",
+  "rank": "elite",
+  "who": "Spellbound orc chainsmith whose glowing chains snake out and link fellow thralls under one shared shield",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "orc",
+  "body": "curvy",
+  "look": "Broad-hipped strong-armed orc, olive skin, small tusks, dark hair shaved at one side, violet chain links of light sliding under her skin, unfocused violet eyes",
+  "expression": "stupefied, lower lip hanging",
+  "clothes": "Heavy steel collar, steel chain harness over a tan leather breast band, short scorched tan smith's apron over leather briefs, steel cuffs, ankle boots",
+  "weapon": "Long glowing violet chains running from both wrist cuffs",
+  "colours": [
+   "tan",
+   "steel",
+   "violet"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-support-mage-boss-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "who": "Captured northern king, spellbound and floating on a golden leash, whose silver light heals every thrall",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bara",
+  "look": "Towering broad-chested man, long golden hair and braided beard, bare toes dangling above the ground, molten silver light brimming from eyes and running down his cheeks",
+  "expression": "adoring, upturned, empty",
+  "clothes": "Plain gold crown, gold collar with a trailing gold leash, wine leather harness, white fur mantle slipping off his shoulders, white loincloth, gold cuffs",
+  "weapon": "Raised cuffed hands pouring out silver light",
+  "colours": [
+   "white",
+   "wine",
+   "silver"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-support-mage-boss-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "who": "High mistress of collars whose giant silver key unlocks hidden strength in every thrall.",
+  "member": "sorcerers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "voluptuous",
+  "look": "Creamy skin, imperious mature face, iron-grey hair in a smooth high roll, dark brown eyes, wine-red lips",
+  "expression": "majestic, looking down",
+  "clothes": "Dark grey leather gown with a keyhole cut at the chest, steel waist cincher, wine-lined split skirt, silver collars worn as bracelets",
+  "weapon": "Giant silver key carried like a staff",
+  "colours": [
+   "dark grey",
+   "silver",
+   "wine"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-witch-shaman-normal-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Witch / Shaman",
+  "rank": "normal",
+  "who": "Spellbound wolf-headed shaman who twitches in a fit, his chain rattle marking enemies with burning signs",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "wolfkin",
+  "body": "lean",
+  "look": "Lean brown-furred wolf-man, white-striped muzzle, torn ear, crooked twitching limbs, a violet sign burning on his forehead, drool stringing from his jaw",
+  "expression": "only the eye-whites showing",
+  "clothes": "Iron-ringed collar hung with small bones, crossed rawhide harness, rawhide wrist cuffs, brown hide loincloth",
+  "weapon": "Bone-handled rattle strung with chain links",
+  "colours": [
+   "brown",
+   "bone white",
+   "violet"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-witch-shaman-elite-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Witch / Shaman",
+  "rank": "elite",
+  "who": "Spellbound calligrapher whose brush, dragged by glowing threads, writes curses in the air that burn on enemies",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "mature",
+  "look": "Trim older man, fine lined face, long grey-streaked hair, thin beard, brush arm yanked high by vermilion light-threads, glowing written characters streaming from both eyes",
+  "expression": "hollow, lips silently reading",
+  "clothes": "Black lacquer collar with a hanging leash, faded cream robe fallen to his waist, ink-stained black leather harness on his bare chest, wrist cuffs, bare feet",
+  "weapon": "Arm-long calligraphy brush dripping burning vermilion ink",
+  "colours": [
+   "ink black",
+   "faded cream",
+   "vermilion"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-witch-shaman-elite-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Witch / Shaman",
+  "rank": "elite",
+  "who": "Blindfolded, spellbound flower-seller, glowing briars crawling over her skin, whose thrown black roses cling and burn",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "voluptuous",
+  "look": "Voluptuous olive-skinned woman, long black hair crowned with roses, crimson briars of light creeping over her skin, two burning rose-signs shining through her blindfold",
+  "expression": "swooning, head tipped back",
+  "clothes": "Black silk blindfold, thorn green leather collar and body harness over a crimson breast band, green leather briefs, long leather gloves, black thigh boots",
+  "weapon": "Long-stemmed black roses burning crimson at the edges",
+  "colours": [
+   "thorn green",
+   "black",
+   "crimson"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-witch-shaman-boss-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Witch / Shaman",
+  "rank": "boss",
+  "who": "Captured dragonkin curse-lord, held up by his own floating red-hot chains, which burn whole squads",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "dragonkin",
+  "body": "hunk",
+  "look": "Tall black-scaled man with a dragon's head, two matching dragon horns, thick tail, arms spread wide by floating chains, molten runes crawling over his scales",
+  "expression": "white whirling eyes, jaws slack",
+  "clothes": "Massive steel collar, steel chain harness across a bare chest, heavy shackles on wrists and ankles, long black loincloth edged in red",
+  "weapon": "Floating red-hot chains trailing from his shackles",
+  "colours": [
+   "black",
+   "molten red",
+   "steel"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-witch-shaman-boss-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Witch / Shaman",
+  "rank": "boss",
+  "who": "Many-times-widowed enchantress whose stolen wedding rings each hold a different burning curse.",
+  "member": "sorcerers",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Ghost-pale skin, elegant sharp face, raven hair in a sleek chignon, violet eyes, one painted black tear",
+  "expression": "mock-mournful, eyes gleaming",
+  "clothes": "Black lace mourning veil thrown back, black laced corset, black gown slit to the hip, necklace of gold rings, long black gloves",
+  "weapon": "Gold rings on every finger, burning violet",
+  "colours": [
+   "black",
+   "gold",
+   "violet"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-animal-master-normal-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "who": "Spellbound groom sharing one trance with his grey stallion, which kicks and tramples whatever he faces",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Broad wind-tanned man, two short black braids, thin moustache, arms hanging dead, wide-apart staring eyes, pale light flowing from his collar down the rein",
+  "expression": "blank as a sleeping horse",
+  "clothes": "Leather collar with a bridle ring, brown bridle straps buckled across his bare chest, brown riding breeches, wine sash, worn felt boots",
+  "weapon": "Dapple-grey stallion in a steel collar, on a long rein",
+  "colours": [
+   "dapple grey",
+   "brown",
+   "wine"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-animal-master-normal-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "who": "Spellbound court lady, sharing one trance with her peacocks, who sends them leaping and raking with their spurs",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "curvy",
+  "look": "Curvy creamy-skinned woman, crumbling tall brown court hair, neck bent sideways like a bird's, fan of glowing violet peacock eyes floating behind her head",
+  "expression": "glassy stare, mouth fallen open",
+  "clothes": "Peacock blue corset, open gold hoop frame without its skirt over blue briefs, gold collar, gold chains to her birds, blue heeled shoes",
+  "weapon": "Three leashed peacocks with sharp gold spurs",
+  "colours": [
+   "peacock blue",
+   "gold",
+   "violet"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-animal-master-elite-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Animal Master",
+  "rank": "elite",
+  "who": "Spellbound bear-dancer who sways in step with the huge blank-eyed bear chained to his collar",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bear",
+  "look": "Burly, hairy fair man, bushy brown beard, broken nose, paw-heavy arms hanging, wine-red light pulsing along chain, throat and chest, milky eyes",
+  "expression": "stupefied, drool in beard",
+  "clothes": "Thick iron-studded leather collar, wide dark grey leather chest harness, leather wrist cuffs, short brown fur kilt, fur-cuffed boots",
+  "weapon": "Huge collared brown bear on a shared chain",
+  "colours": [
+   "brown",
+   "dark grey",
+   "wine"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-animal-master-elite-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Animal Master",
+  "rank": "elite",
+  "who": "Blindfolded, spellbound silk-maker who breathes out hundreds of dusty violet moths that smother her enemies",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Eastern human",
+  "body": "slender",
+  "look": "Willowy powder-pale woman, ash-grey hair in two looped buns, hovering on her toes, violet moths and glowing dust streaming from her open mouth",
+  "expression": "sleeping face, chin lifted",
+  "clothes": "Faded cream silk blindfold, cream leather collar, silk cords knotted into a harness over a cream breast band, sheer slit hip wrap, soft cuffs",
+  "weapon": "Swarm of dusty violet moths",
+  "colours": [
+   "dusty violet",
+   "faded cream",
+   "ash grey"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-animal-master-boss-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "who": "Enchanter lord whose flute steers a giant two-headed cobra, spellbound and collared at both necks",
+  "member": "sorcerers",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "bara",
+  "look": "Massive shoulders, noble broad face, amber skin, shaved head, long black beard bound in silver, violet eyes, silver star painted on his brow",
+  "expression": "calm, supreme confidence",
+  "clothes": "Long midnight blue robe stitched with silver stars, hanging open over his bare chest, wide black leather belt, black trousers, curled-toe boots",
+  "weapon": "Long ivory flute and a giant black two-headed cobra",
+  "colours": [
+   "midnight blue",
+   "silver",
+   "ivory"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-animal-master-boss-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "who": "Captured southern queen whose arm the spell lifts to point, and her royal griffin tears that enemy apart",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "curvy",
+  "look": "Tall dark-umber queen, close-cropped bronze hair, stiff as a statue, one arm jerked up by light-threads, glowing bronze feather-shaped runes spreading over her skin",
+  "expression": "haughty, hollow, unseeing",
+  "clothes": "Spiked bronze crown, high steel collar, bronze chain harness over a feathered bronze breast band, bronze leather briefs, violet half cape, thigh boots",
+  "weapon": "Bronze-feathered griffin in a matching steel collar",
+  "colours": [
+   "bronze",
+   "steel",
+   "violet"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-monk-normal-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Monk",
+  "rank": "normal",
+  "who": "Spellbound temple boxer whose fists strike while he sleeps, bruises fading whenever his collar glows",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "hunk",
+  "look": "Muscular light brown man, shaved head, flat boxer's nose, limp neck, bruised ribs, collar's violet glow spreading in bright cracks over his chest, eyes closed",
+  "expression": "fast asleep, lips slack",
+  "clothes": "Glowing violet collar, cream cloth wraps on fists and forearms, faded saffron trousers tied with a cream sash, bare feet",
+  "weapon": "Cloth-wrapped fists",
+  "colours": [
+   "saffron",
+   "violet",
+   "faded cream"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-monk-normal-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Monk",
+  "rank": "normal",
+  "who": "Spellbound wrestler, limp until touched, who throws enemies bare-handed while glowing stitches of light close her wounds",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "athletic",
+  "look": "Muscular reddish-brown woman, tight black cornrows, folded forward at the waist, arms swinging loose, wine-red stitches of light lacing her shoulders, unfocused eyes",
+  "expression": "numb, cheeks slack",
+  "clothes": "Brown leather wrestling harness with steel rings, wine bandeau, short wine trunks, steel collar, leather wrist straps, bare feet",
+  "weapon": "Bare hands and crushing grapples",
+  "colours": [
+   "wine",
+   "brown",
+   "steel"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-monk-elite-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Monk",
+  "rank": "elite",
+  "who": "Elven dancer thrall, wrists cuffed behind him, whose legs are flung into whirling kicks by glowing threads",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "elf",
+  "body": "slender",
+  "look": "Slender pale-gold elf man, pointed ears, long white-blond ponytail, violet threads of light knotted round knees and ankles, upper body limp, head rolling loose",
+  "expression": "swooning, eyes unfocused",
+  "clothes": "Steel cuffs locking both wrists behind his back, slim steel collar, pale gold ankle bells, long violet silk loincloth, bare feet",
+  "weapon": "Whirling bare feet",
+  "colours": [
+   "violet",
+   "steel",
+   "pale gold"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-monk-elite-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Monk",
+  "rank": "elite",
+  "who": "Spellbound noblewoman jerked about on glowing threads, slapping and kicking like a puppet as her bruises fade",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "slender",
+  "look": "White-powdered slender woman dangling from violet threads at every joint, knees buckled inward, loose golden-red hair over her face, smudged rouge, spiral-lit eyes",
+  "expression": "limp, tongue-tied daze",
+  "clothes": "Faded cream boned corset, short torn wine petticoat, wine velvet collar, leather cuffs with rings at wrists, elbows, knees and ankles, bare feet",
+  "weapon": "Bare hands and feet, pulled by glowing violet threads",
+  "colours": [
+   "faded cream",
+   "wine",
+   "violet"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-monk-boss-a",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Monk",
+  "rank": "boss",
+  "who": "Famous orc wrestling champion, spellbound, whose glowing palms drain enemies' strength and close his own wounds",
+  "member": "spellbound thralls",
+  "sex": "man",
+  "people": "orc",
+  "body": "bara",
+  "look": "Towering massive-armed orc, slate green skin, broken tusk, black mohawk, arms dangling heavy, violet light pumping up his forearm veins, violet steam leaking from his eyes",
+  "expression": "blank, heavy jaw drooping",
+  "clothes": "Thick steel collar with a snapped leash, wide wine leather harness on a bare chest, steel wrist cuffs, short wine loincloth, bare feet",
+  "weapon": "Huge open palms glowing violet",
+  "colours": [
+   "slate green",
+   "wine",
+   "violet"
+  ]
+ },
+ {
+  "id": "ensorcelled-thralls-monk-boss-b",
+  "faction": "Ensorcelled thralls",
+  "archetype": "Monk",
+  "rank": "boss",
+  "who": "The house's unbeaten wolfkin favourite, spellbound, whose glowing bare fists break shields while her wounds vanish",
+  "member": "spellbound thralls",
+  "sex": "woman",
+  "people": "wolfkin",
+  "body": "curvy",
+  "look": "Curvy fair woman, white wolf ears and bushy tail, floating silver hair, collar's violet glow branching over chest and arms to her fists, heart-shaped burning pupils",
+  "expression": "besotted, breathless, mindless",
+  "clothes": "White leather harness bodice with silver rings, white leather briefs, engraved silver collar, white hand wraps, violet sash, bare feet",
+  "weapon": "Bare wrapped fists",
+  "colours": [
+   "white",
+   "silver",
+   "violet"
+  ]
+ },
+ {
+  "id": "eldritch-guardian-normal-b",
+  "faction": "Eldritch",
+  "archetype": "Guardian",
+  "rank": "normal",
+  "who": "Crab-shelled deep one who shuts two huge spined claws like a gate and holds the line behind them.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Barnacled black-red shell, hunched wide and low on six crooked legs, two door-sized spined claws, a needle-toothed fish face sunk between the shoulders.",
+  "expression": "cold, lidless stare",
+  "clothes": "Rotten fishing net and strings of black pearls snagged across the shell, a rag of wet teal sailcloth hanging below.",
+  "weapon": "two door-sized spined crab claws",
+  "colours": [
+   "crab red",
+   "abyss teal",
+   "old bronze"
+  ]
+ },
+ {
+  "id": "eldritch-guardian-elite-a",
+  "faction": "Eldritch",
+  "archetype": "Guardian",
+  "rank": "elite",
+  "who": "Lost shield wall of soldiers grown into one crawling barrier that blocks, shoves and crushes.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Crooked wagon-wide wall of fused grey flesh, overlapped shields grown in like scales, ivory eyes crowding every gap, dozens of bent armoured legs shuffling beneath.",
+  "expression": "countless eyes, grimly watchful",
+  "clothes": "Dented rusted helmets sunk into the top edge, scraps of mail and rotted magenta surcoats hanging between the shields.",
+  "weapon": "overlapped iron-rimmed shields, broken spears jutting between",
+  "colours": [
+   "bruise magenta",
+   "rust",
+   "ivory"
+  ]
+ },
+ {
+  "id": "eldritch-guardian-elite-b",
+  "faction": "Eldritch",
+  "archetype": "Guardian",
+  "rank": "elite",
+  "who": "Winged wall of eyes that folds shut against blows, then opens to blaze them back.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Six vast rotting wings on a crooked bone spine, twice man-high, folded like a shield, every ragged feather a heavy eyelid, some open on sick gold eyes.",
+  "expression": "countless slow, baleful glares",
+  "clothes": "",
+  "weapon": "blazing gold glare, crushing bone-edged wings",
+  "colours": [
+   "slate purple",
+   "pallid flesh",
+   "star gold"
+  ]
+ },
+ {
+  "id": "eldritch-guardian-boss-a",
+  "faction": "Eldritch",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "who": "Ancient bloated keeper of the sunken temple who bars the way with its bronze gate and a mace.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Mountain of barnacled teal-black blubber, hunched on thick octopus tentacles, neckless whale-broad head, feelers hiding the mouth, six sunken gold eyes, broken crest of spines.",
+  "expression": "grave, immovable stare",
+  "clothes": "Corroded bronze collar sunk into the neck, broken gold chains, a rotted purple temple cloth hanging under the belly.",
+  "weapon": "barnacled bronze temple gate as shield, flanged mace",
+  "colours": [
+   "verdigris",
+   "star gold",
+   "dark teal"
+  ]
+ },
+ {
+  "id": "eldritch-guardian-boss-b",
+  "faction": "Eldritch",
+  "archetype": "Guardian",
+  "rank": "boss",
+  "who": "Town gate torn loose and walking, swallowing every blow into the starry void beneath its arch.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tower-high arch of cracked town-gate stone bound in braided purple tentacles, striding on writhing roots, rusted portcullis for teeth, sick gold stars filling its opening.",
+  "expression": "faceless, yawning silence",
+  "clothes": "",
+  "weapon": "rusted portcullis teeth, lashing tentacles, pulling void",
+  "colours": [
+   "deep purple",
+   "midnight blue",
+   "star gold"
+  ]
+ },
+ {
+  "id": "eldritch-heavyweight-normal-a",
+  "faction": "Eldritch",
+  "archetype": "Heavyweight",
+  "rank": "normal",
+  "who": "Stonefish deep one who swings a black idol of its drowned god in slow, crushing arcs.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Craggy brown hide like barnacled rock, hunched wider than tall, venom spines along the back, head sunk between shoulders, upturned needle-toothed maw, tiny yellow eyes.",
+  "expression": "sullen, needle teeth bared",
+  "clothes": "Rusted ship's chain across one shoulder, wide verdigris bronze belt under the sagging belly, wet purple wrappings rotting on both forearms.",
+  "weapon": "many-eyed black stone idol on a long shaft",
+  "colours": [
+   "mottled brown",
+   "idol green",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "eldritch-heavyweight-elite-a",
+  "faction": "Eldritch",
+  "archetype": "Heavyweight",
+  "rank": "elite",
+  "who": "Towering faceless horror whose one colossal tentacle rises slowly and falls like a mountain.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bent tower of folded bruise-dark flesh, three men high, hanging like a monk's robe, empty hood of skin, one colossal tentacle arching overhead, tipped with black bone.",
+  "expression": "faceless, bowed menace",
+  "clothes": "",
+  "weapon": "colossal tentacle tipped with spiked bone",
+  "colours": [
+   "bruise magenta",
+   "bone white",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "eldritch-heavyweight-elite-b",
+  "faction": "Eldritch",
+  "archetype": "Heavyweight",
+  "rank": "elite",
+  "who": "Eyeless plough horse with a monstrous neck that swings its huge skull down on whatever it hears.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Gaunt grey draught horse, neck stretched longer than its body, eyeless head swollen into a spired block of bone, blue light glowing between the ribs.",
+  "expression": "head tilted, listening",
+  "clothes": "Split leather plough collar and rusted trace chains dragging from the shoulders.",
+  "weapon": "massive spired skull swung on its neck",
+  "colours": [
+   "pallid flesh",
+   "vein blue",
+   "bone white"
+  ]
+ },
+ {
+  "id": "eldritch-heavyweight-boss-b",
+  "faction": "Eldritch",
+  "archetype": "Heavyweight",
+  "rank": "boss",
+  "who": "Cathedral bell-ringer grown giant, who slowly swings the great bronze bell fused to his arm.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Bloated pallid giant, house-high, bent sideways under one swollen shoulder, arm melted into a huge cracked bell with a tongue for clapper, magenta eyes glowing in his belly folds.",
+  "expression": "bowed head, patient belly eyes",
+  "clothes": "Rotted black sexton's cowl hiding the face, feelers hanging out beneath, frayed bell ropes wound round the waist over a torn grey smock.",
+  "weapon": "huge cracked bronze bell grown onto his arm",
+  "colours": [
+   "old bronze",
+   "pallid flesh",
+   "bruise magenta"
+  ]
+ },
+ {
+  "id": "eldritch-rogue-normal-a",
+  "faction": "Eldritch",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "who": "Gulper-jawed eel-thing that pours between shields and slashes with two jagged red coral knives.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Gaunt eel-black body bent like a hook, long limbless tail, bony webbed arms, huge loose gulper jaw of needle teeth, pinprick white eyes, ragged red-glowing fin.",
+  "expression": "jaw hanging, hungry",
+  "clothes": "Rotted net wound round the ribs, holding spare knives, a frayed rope at the throat.",
+  "weapon": "two jagged red coral knives",
+  "colours": [
+   "eel black",
+   "coral red",
+   "olive"
+  ]
+ },
+ {
+  "id": "eldritch-rogue-normal-b",
+  "faction": "Eldritch",
+  "archetype": "Rogue",
+  "rank": "normal",
+  "who": "Spine-fanned deep one who scuttles in low, stabs with venomous quills, and is gone.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Starved, stooped fish-thing in dull rust and bone bands, ragged fans of long venom spines bursting from back and forearms, wide needle-toothed jaw, violet slit eyes.",
+  "expression": "jaw slack, eyes fixed",
+  "clothes": "Tattered strip of wet cream silk knotted at the hips, a tarnished gold chain tangled among the spines.",
+  "weapon": "two long venom-spine daggers",
+  "colours": [
+   "russet red",
+   "cream",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "eldritch-rogue-elite-a",
+  "faction": "Eldritch",
+  "archetype": "Rogue",
+  "rank": "elite",
+  "who": "Lost ship's sail turned to living skin that slides along the ground, then rears up full of mouths.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Rotted violet sailcloth turned to wet skin, wide and paper-thin, rearing like a torn hood, rope ends writhing, pallid underside spiralled with hooked mouths.",
+  "expression": "many mouths gaping",
+  "clothes": "",
+  "weapon": "hooked mouths, smothering folds, whipping rope feelers",
+  "colours": [
+   "shadow violet",
+   "pallid flesh",
+   "raw pink"
+  ]
+ },
+ {
+  "id": "eldritch-rogue-elite-b",
+  "faction": "Eldritch",
+  "archetype": "Rogue",
+  "rank": "elite",
+  "who": "Splintered glassy horror that turns edge-on to vanish, then unfolds behind its prey with needle fingers.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Gaunt, tall folding planes of clouded black glass and bone, limbs bent one joint too many, narrow cracked head split by one glowing magenta eye.",
+  "expression": "blank, tilted stare",
+  "clothes": "",
+  "weapon": "arm-long black needle fingers",
+  "colours": [
+   "ice violet",
+   "black",
+   "bruise magenta"
+  ]
+ },
+ {
+  "id": "eldritch-rogue-boss-a",
+  "faction": "Eldritch",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "who": "Vast half-seen stag-thing whose gold eyes open in empty air before eight hooked limbs close in.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wagon-sized starved stag, hindquarters fading into black mist, eight overlong jointed legs arched like a cage, long split skull, burning gold eyes budding along dead-branch antlers.",
+  "expression": "fixed, patient hunger",
+  "clothes": "",
+  "weapon": "eight long legs ending in black hooks",
+  "colours": [
+   "wet slate",
+   "star gold",
+   "abyss teal"
+  ]
+ },
+ {
+  "id": "eldritch-rogue-boss-b",
+  "faction": "Eldritch",
+  "archetype": "Rogue",
+  "rank": "boss",
+  "who": "Drowned pearl diver who darts in with a shell blade while eels from her back strike.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Gaunt blue-grey diver, twice man-high, overlong limbs bent to spring, white pearls crowding the eye sockets, jaw unhinged, eight long black eels arching from her split back.",
+  "expression": "pearl-blind, breathless gape",
+  "clothes": "Rotted white diving wraps bound tight round chest and hips, a frayed lifeline trailing from the waist, a torn net bag of glowing pearls.",
+  "weapon": "long broken shell blade, eight snapping eels",
+  "colours": [
+   "pearl white",
+   "eel black",
+   "bright blue"
+  ]
+ },
+ {
+  "id": "eldritch-balanced-fighter-normal-a",
+  "faction": "Eldritch",
+  "archetype": "Balanced Fighter",
+  "rank": "normal",
+  "who": "Viperfish soldier of the deep who hacks and thrusts in line with a hooked bone halberd.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tar-black scales over a gaunt, hunched frame, huge viperfish head thrust forward, fangs curving past its eyes, ragged back fin, sick teal spots along the ribs.",
+  "expression": "fangs locked, eyes fixed",
+  "clothes": "One barnacled shell pauldron, a rusted scrap of mail over the ribs, wet black wrappings and a rotted teal sash at the hips.",
+  "weapon": "long hooked halberd of carved bone",
+  "colours": [
+   "abyss teal",
+   "rotted cream",
+   "tar black"
+  ]
+ },
+ {
+  "id": "eldritch-balanced-fighter-elite-a",
+  "faction": "Eldritch",
+  "archetype": "Balanced Fighter",
+  "rank": "elite",
+  "who": "Fencing master forked into two swordsmen from one waist, who cuts with bone blades and lashes with feelers.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Grey flesh and pale gristle, one pair of long legs forking at the waist into two gaunt leaning torsos, each half-faced, webbed together by growths and magenta eyes.",
+  "expression": "two half-faces, coldly watching",
+  "clothes": "Rotted black quilted fencing jacket split up the middle, frayed purple sash, tall cracked leather boots.",
+  "weapon": "two bone-bladed arms, two long whipping feelers",
+  "colours": [
+   "bruise magenta",
+   "deep purple",
+   "bone white"
+  ]
+ },
+ {
+  "id": "eldritch-balanced-fighter-elite-b",
+  "faction": "Eldritch",
+  "archetype": "Balanced Fighter",
+  "rank": "elite",
+  "who": "Wheeling star horror that spins into the fight and strikes with every barbed limb.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Crooked seven-pointed star of black shell and old bone, taller than a man, limbs hooked with barbs, central maw of ringed teeth around sick gold fire.",
+  "expression": "central maw blazing open",
+  "clothes": "",
+  "weapon": "seven barbed limbs, burning toothed maw",
+  "colours": [
+   "star gold",
+   "orange",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "eldritch-balanced-fighter-boss-a",
+  "faction": "Eldritch",
+  "archetype": "Balanced Fighter",
+  "rank": "boss",
+  "who": "Undefeated tourney champion grown into one body with his warhorse, meeting all comers with a coral glaive.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Rusted armoured torso growing from the neck of a gaunt grey warhorse, helm burst open by coral-pink feelers, gold eyes down its flanks, barnacled hooves.",
+  "expression": "faceless, proudly upright",
+  "clothes": "Split tournament plate with tarnished gold trim, pale growths pushing through the seams, rotted royal purple horse-cloth dragging in tatters.",
+  "weapon": "long glaive with jagged coral-pink blade",
+  "colours": [
+   "star gold",
+   "royal purple",
+   "coral pink"
+  ]
+ },
+ {
+  "id": "eldritch-sniper-normal-a",
+  "faction": "Eldritch",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "who": "Drowned musketeer whose gun has grown into his skull, kneeling to spit one hard black pearl.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Gaunt grey kneeling figure, whole face drawn out into a man-long barrel of bone and rusted iron, three pallid eyes in line above it, throat bulging with glowing pearls.",
+  "expression": "three eyes narrowing",
+  "clothes": "Waterlogged dark teal soldier's coat crusted with barnacles, crossed rotten powder belts, a crushed felt hat sunk into the scalp.",
+  "weapon": "long bone-and-iron gun snout spitting black pearls",
+  "colours": [
+   "murky teal",
+   "black",
+   "pallid flesh"
+  ]
+ },
+ {
+  "id": "eldritch-sniper-normal-b",
+  "faction": "Eldritch",
+  "archetype": "Sniper",
+  "rank": "normal",
+  "who": "Eyeless crossbowman, half grown into his weapon, who listens for one heartbeat and looses a bone needle.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Gaunt kneeling soldier-shape, head opened into one huge pallid ear-like funnel of magenta frills, both forearms fused by bony growth into a long crossbow.",
+  "expression": "faceless, utterly still",
+  "clothes": "Mouldering grey padded jack split by pale growths, rusted mail collar, torn hose, an empty bolt case at the hip.",
+  "weapon": "bone-grown crossbow loosing long bone needles",
+  "colours": [
+   "pallid flesh",
+   "bruise magenta",
+   "slate grey"
+  ]
+ },
+ {
+  "id": "eldritch-sniper-elite-a",
+  "faction": "Eldritch",
+  "archetype": "Sniper",
+  "rank": "elite",
+  "who": "Blind trench archer who feels ripples in the air and looses heavy whalebone arrows.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Glassy pallid flesh over black bones, starved and stooped, arms hanging to its ankles, eyeless fish skull of needle teeth, long feelers spread, pale blue heart glowing.",
+  "expression": "motionless, head tilted",
+  "clothes": "Charcoal eel-leather wrappings to the elbows, a whalebone quiver across the back, a torn grey veil of netting at the hips.",
+  "weapon": "tall black bow, heavy whalebone arrows",
+  "colours": [
+   "pallid flesh",
+   "charcoal",
+   "pale blue"
+  ]
+ },
+ {
+  "id": "eldritch-sniper-boss-a",
+  "faction": "Eldritch",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "who": "Colossal gaunt horror that draws its own splayed ribs like a bow and looses one bone shaft.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-tall starved giant of storm-grey hide, ribs spread like vast bare wings and strung with violet-glowing sinew, arms with too many joints, long eyeless crowned skull.",
+  "expression": "hollow, unwavering aim",
+  "clothes": "",
+  "weapon": "rib bow loosing spear-long bone shafts",
+  "colours": [
+   "storm grey",
+   "bone white",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "eldritch-sniper-boss-b",
+  "faction": "Eldritch",
+  "archetype": "Sniper",
+  "rank": "boss",
+  "who": "Blindfolded prophet who shoots a star-iron longbow at where her visions say you will stand.",
+  "member": "cultists and mad prophets",
+  "sex": "woman",
+  "people": "Northern human",
+  "body": "slender",
+  "look": "Tall, gaunt and ash-pale, severe adult face, silver hair drifting as if underwater, gold-glowing eyes opened all along her bow arm, throat and collarbones.",
+  "expression": "rapt, parted lips",
+  "clothes": "Ragged midnight-blue hooded robe sewn with tarnished stars, belted tight, open at both thighs, a stained grey blindfold, bare feet.",
+  "weapon": "star-iron longbow, long black arrows",
+  "colours": [
+   "midnight blue",
+   "star gold",
+   "silver"
+  ]
+ },
+ {
+  "id": "eldritch-shooter-normal-a",
+  "faction": "Eldritch",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "who": "Mantis-shrimp deep one that aims a one-eyed squid grown onto its arm, spitting barb after barb.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Chipped sea-green shell plates, crooked body arched over many jointed legs, stalked eyes swivelling apart, feelers working for a mouth, one arm swallowed by orange squid.",
+  "expression": "eyes swivelling, intent",
+  "clothes": "Rag of a drowned merchant's plum silk mantle, slimed and torn, snagged on the shoulder spines.",
+  "weapon": "one-eyed orange squid spitting black barbs",
+  "colours": [
+   "sea green",
+   "squid orange",
+   "plum"
+  ]
+ },
+ {
+  "id": "eldritch-shooter-normal-b",
+  "faction": "Eldritch",
+  "archetype": "Shooter",
+  "rank": "normal",
+  "who": "Flock of crows grown into one hunched body, its many beaks spitting bone barbs in turn.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Matted black feathers and bare grey skin, a man-high hunched heap on three crooked bird legs, dozens of long beaks jutting out, violet eyes between them.",
+  "expression": "every beak gaping",
+  "clothes": "",
+  "weapon": "bone barbs spat from many beaks",
+  "colours": [
+   "sand yellow",
+   "white",
+   "abyss teal"
+  ]
+ },
+ {
+  "id": "eldritch-shooter-elite-a",
+  "faction": "Eldritch",
+  "archetype": "Shooter",
+  "rank": "elite",
+  "who": "Floating wreath of eyes and whispering mouths that spits splintered teeth in an endless stream.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Three crooked interlocking rings of liver-dark flesh and bone turning in midair, crowded with sick yellow eyes and lipless mouths, a starless black void at the centre.",
+  "expression": "mouths whispering, eyes fixed",
+  "clothes": "",
+  "weapon": "endless streams of splintered teeth",
+  "colours": [
+   "liver red",
+   "tooth ivory",
+   "sickly yellow"
+  ]
+ },
+ {
+  "id": "eldritch-shooter-elite-b",
+  "faction": "Eldritch",
+  "archetype": "Shooter",
+  "rank": "elite",
+  "who": "Pilgrim stretched into a gliding pillar, whose hood of eye-stalks fires violet rays, each in turn.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Thin, bent column of pallid flesh, twice man-high, thirty eye-stalks fanning from a burst hood, two withered hands still folded in prayer.",
+  "expression": "thirty eyes, all unblinking",
+  "clothes": "Long rotted brown pilgrim's cloak trailing to the ground, cord belt, scallop badges and lead tokens crusted with salt.",
+  "weapon": "thin violet rays from thirty eye-stalks",
+  "colours": [
+   "bruise magenta",
+   "acid green",
+   "pallid flesh"
+  ]
+ },
+ {
+  "id": "eldritch-shooter-boss-a",
+  "faction": "Eldritch",
+  "archetype": "Shooter",
+  "rank": "boss",
+  "who": "Lost war galley crawling ashore on its oars, its gunports spitting black spikes without pause.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ship-sized rotten black hull arched like a centipede, long oars jointed into legs, rows of gunports opened as toothed mouths, prow split into a gold-eyed skull.",
+  "expression": "gold eyes burning, mouths snapping",
+  "clothes": "Torn white sails hanging like dead skin from two crooked masts, slack rigging, tarnished gold trim along the prow.",
+  "weapon": "black bone spikes spat from rows of gunports",
+  "colours": [
+   "star gold",
+   "black",
+   "white"
+  ]
+ },
+ {
+  "id": "eldritch-thrower-normal-a",
+  "faction": "Eldritch",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "who": "Wolf-fish deep one of the front rank that hurls splintered ribs torn from sunken ships.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Lumpen slate-blue hulk with wrinkled, barnacled hide, huge blunt wolf-fish head, crooked peg teeth crowding out of the lips, small milky eyes, one swollen throwing arm.",
+  "expression": "jaw clenched, milky glare",
+  "clothes": "Coat of rotten brown sailcloth lashed on with tarred rope, a rusted ship's hinge as shoulder plate, wet wrappings round the shins.",
+  "weapon": "splintered ship's ribs, more roped across its back",
+  "colours": [
+   "slate blue",
+   "tar brown",
+   "bone white"
+  ]
+ },
+ {
+  "id": "eldritch-thrower-normal-b",
+  "faction": "Eldritch",
+  "archetype": "Thrower",
+  "rank": "normal",
+  "who": "Hunched reef-backed deep one that tears venomous spiked shells from its own shoulders and hurls them.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Squat hunchbacked fish-thing, back a towering reef of purple murex spikes, flat noseless face sunk in the chest, needle teeth, green-glowing eyes, knuckles dragging, thick sucker-lined tentacles below.",
+  "expression": "needle teeth bared, hissing",
+  "clothes": "Wet sea-green wrappings rotting round the belly, a torn fishing net snagged on the spikes.",
+  "weapon": "heavy spiked purple murex shells",
+  "colours": [
+   "shell pink",
+   "murex purple",
+   "sea green"
+  ]
+ },
+ {
+  "id": "eldritch-thrower-elite-a",
+  "faction": "Eldritch",
+  "archetype": "Thrower",
+  "rank": "elite",
+  "who": "Swollen gravedigger who whirls cracked headstones around himself on two long feelers and hurls them.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Clay-grey flesh bloated into a huge hunchback, bull-sized, sunken head split by a sideways mouth, thick bowed legs, two immense coiling sucker arms dragging the ground.",
+  "expression": "sideways mouth hanging open",
+  "clothes": "Burst brown leather apron, mud-black shirt in rags, a rusted lantern and grave ropes grown into the hump.",
+  "weapon": "cracked headstones swung on two coiling feelers",
+  "colours": [
+   "rust",
+   "deep purple",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "eldritch-thrower-boss-a",
+  "faction": "Eldritch",
+  "archetype": "Thrower",
+  "rank": "boss",
+  "who": "Risen whale that hurls the old harpoons from its hide and drags its catch in by their chains.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ship-sized rotting whale reared upright on a mass of black tentacles, hide bristling with rusted harpoons, tattered baleen hanging like a curtain, rows of small red eyes.",
+  "expression": "ancient, unhurried hatred",
+  "clothes": "",
+  "weapon": "rusted harpoons on chains, gripped in tentacles",
+  "colours": [
+   "whale grey",
+   "ivory",
+   "dark red"
+  ]
+ },
+ {
+  "id": "eldritch-artillerist-normal-a",
+  "faction": "Eldritch",
+  "archetype": "Artillerist",
+  "rank": "normal",
+  "who": "Village well that has climbed from the ground and heaves burning magenta bile over everyone.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Squat ring of mossy well stones on five clawed black limbs, crooked roof beams jutting like horns, upturned maw of spiralling teeth, magenta glow deep inside.",
+  "expression": "maw gaping at the sky",
+  "clothes": "",
+  "weapon": "bursting clots of glowing magenta bile",
+  "colours": [
+   "sulphur yellow",
+   "bruise magenta",
+   "brown"
+  ]
+ },
+ {
+  "id": "eldritch-artillerist-normal-b",
+  "faction": "Eldritch",
+  "archetype": "Artillerist",
+  "rank": "normal",
+  "who": "Brewer grown into his copper still, which swells tight and sprays scalding black brew over everyone.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Green-crusted copper and taut pallid flesh, a wagon-sized round kettle belly on stubby legs, crooked pipe necks ending in round mouths, a sunken face stretched across the front.",
+  "expression": "stretched face, silently moaning",
+  "clothes": "",
+  "weapon": "scalding black brew from crooked pipe necks",
+  "colours": [
+   "ink black",
+   "rose pink",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "eldritch-artillerist-elite-a",
+  "faction": "Eldritch",
+  "archetype": "Artillerist",
+  "rank": "elite",
+  "who": "Bloated herald of the deep whose war conch sounds one note that throws everyone off their feet.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Squat toad-backed fish-thing, kelp-green and barnacled, throat swollen like a sack, eyeless crested head, mouth feelers wrapped around a conch bigger than its body.",
+  "expression": "eyeless, gills flared wide",
+  "clothes": "Tarnished gold neck rings sunk into the folds of the neck, a long dripping skirt of black kelp and rotten priestly cloth.",
+  "weapon": "huge cracked war conch glowing teal inside",
+  "colours": [
+   "conch pink",
+   "kelp green",
+   "star gold"
+  ]
+ },
+ {
+  "id": "eldritch-artillerist-elite-b",
+  "faction": "Eldritch",
+  "archetype": "Artillerist",
+  "rank": "elite",
+  "who": "Shell-backed siege breaker whose one giant claw snaps shut and sends shockwaves through everyone.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Lopsided hulk of cracked rust-orange shrimp plates, bent sideways under one colossal claw glowing teal at the hinge, small gaunt second arm, stalked black eyes, many jointed legs.",
+  "expression": "still, stalk-eyed focus",
+  "clothes": "Snapped anchor chain and rotted ship's rigging tangled round the shell.",
+  "weapon": "its own giant snapping claw",
+  "colours": [
+   "orange",
+   "abyss teal",
+   "cream"
+  ]
+ },
+ {
+  "id": "eldritch-artillerist-boss-a",
+  "faction": "Eldritch",
+  "archetype": "Artillerist",
+  "rank": "boss",
+  "who": "Colossal crab with a drowned village grown into its shell, chimneys raining boiling black water on everyone.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-sized crab of cracked black shell, crooked rooftops and a leaning steeple fused along its back, smoking chimneys, ember-orange eyes crowding every window.",
+  "expression": "cold, hundred-eyed stare",
+  "clothes": "",
+  "weapon": "boiling black chimney water, two crushing claws",
+  "colours": [
+   "volcanic black",
+   "ember orange",
+   "pallid flesh"
+  ]
+ },
+ {
+  "id": "eldritch-hexer-normal-a",
+  "faction": "Eldritch",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "who": "Lost pilgrim bent beneath a giant shell, whose swaying lure leaves foes drowsy and slow.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Crooked, starved figure bowed under a huge wet snail shell grown from its back, long fleshy stalk curling out of the hood with a sick green light.",
+  "expression": "faceless dark under the hood",
+  "clothes": "Ragged brown pilgrim's cloak and deep hood, soaked and mouldy, strings of pilgrim badges and small shells, rotted foot wrappings.",
+  "weapon": "swaying green lure, crooked pilgrim's staff",
+  "colours": [
+   "ink black",
+   "lure green",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "eldritch-hexer-normal-b",
+  "faction": "Eldritch",
+  "archetype": "Hexer",
+  "rank": "normal",
+  "who": "Drowned widow-thing cradling a whispering black egg whose murmurs muddle minds and slow hands.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall stooped mourner of grey waterlogged flesh, face a smooth blank under a veil of rotting fins, four thin arms folded round a black egg, feelers trailing below.",
+  "expression": "blank, bowed, listening",
+  "clothes": "Soaked black mourning gown in tatters, its lace overgrown with pale polyps, a tarnished chain at the neck.",
+  "weapon": "head-sized black egg, whispering through turquoise-glowing cracks",
+  "colours": [
+   "egg black",
+   "turquoise",
+   "dusky rose"
+  ]
+ },
+ {
+  "id": "eldritch-hexer-elite-a",
+  "faction": "Eldritch",
+  "archetype": "Hexer",
+  "rank": "elite",
+  "who": "Ruined scholar whose floating book drips living ink and makes foes forget their training.",
+  "member": "cultists and mad prophets",
+  "sex": "man",
+  "people": "Southern human",
+  "body": "lean",
+  "look": "Gaunt, stooped brown-skinned man, short black beard, a column of small star-lit eyes up his brow, left fingers lengthened into inky feelers, black-stained lips.",
+  "expression": "feverish, whispering intently",
+  "clothes": "Ragged deep purple hooded robe open over a bare chest, hem dissolving into ink, strips of written parchment bound round the waist.",
+  "weapon": "floating open book dripping living black ink",
+  "colours": [
+   "faded purple",
+   "parchment",
+   "ink black"
+  ]
+ },
+ {
+  "id": "eldritch-hexer-elite-b",
+  "faction": "Eldritch",
+  "archetype": "Hexer",
+  "rank": "elite",
+  "who": "Barefoot seer whose feeler hand draws glowing spirals in the air that drag every step backwards.",
+  "member": "cultists and mad prophets",
+  "sex": "woman",
+  "people": "Western human",
+  "body": "slender",
+  "look": "Chalk-white skin on a gaunt, crooked frame, face hidden by lank floating hair, five teal eyes glowing through it, one hand grown into a long coiling feeler.",
+  "expression": "unblinking, terrible certainty",
+  "clothes": "Ragged dusty plum robe with a deep torn hood, dark wet wrappings bound over chest and hips, frayed hems floating, bare feet.",
+  "weapon": "glowing teal spirals drawn with her feeler",
+  "colours": [
+   "chalk white",
+   "abyss teal",
+   "dusty plum"
+  ]
+ },
+ {
+  "id": "eldritch-hexer-boss-a",
+  "faction": "Eldritch",
+  "archetype": "Hexer",
+  "rank": "boss",
+  "who": "Vast floating mind made of a whole village, each pulse of it emptying its foes of will.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-sized floating brain of grey folds, sleeping weathered faces pressed among them, broken thatched roofs and a chimney jutting out, long feelers trailing, magenta glow deep inside.",
+  "expression": "a hundred faces, dreaming together",
+  "clothes": "",
+  "weapon": "magenta mind pulses, long gripping feelers",
+  "colours": [
+   "bruise magenta",
+   "pale lilac",
+   "vein blue"
+  ]
+ },
+ {
+  "id": "eldritch-area-damage-wizard-normal-a",
+  "faction": "Eldritch",
+  "archetype": "Area Damage Wizard",
+  "rank": "normal",
+  "who": "Hunched trench priest who lowers its coral staff and brings the weight of the deep down on everyone.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Stooped midnight-blue fish-thing with a bloated ribbed belly, tall ragged crest of spines, bulging silver-glowing eyes, underslung fanged jaw, barnacled shoulders, heavy tentacles for legs.",
+  "expression": "cold, crushing glare",
+  "clothes": "Corroded gold collar, a rotted midnight silk vestment dragging wet over the tentacles, strings of fish skulls.",
+  "weapon": "tall crooked red coral staff",
+  "colours": [
+   "midnight blue",
+   "coral red",
+   "star gold"
+  ]
+ },
+ {
+  "id": "eldritch-area-damage-wizard-elite-a",
+  "faction": "Eldritch",
+  "archetype": "Area Damage Wizard",
+  "rank": "elite",
+  "who": "Palace peacock grown monstrous, whose spread tail of living eyes opens in one mind blast.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Plucked lilac skin over bone, a horse-high starved bird, bent bare neck, beak split into feelers, vast ragged fan of bone ribs, each tipped with a lidless gold eye.",
+  "expression": "every tail eye wide open",
+  "clothes": "",
+  "weapon": "mind blast from its fan of eyes",
+  "colours": [
+   "pale lilac",
+   "star gold",
+   "bruise magenta"
+  ]
+ },
+ {
+  "id": "eldritch-area-damage-wizard-elite-b",
+  "faction": "Eldritch",
+  "archetype": "Area Damage Wizard",
+  "rank": "elite",
+  "who": "Great hall chandelier adrift in the air, filled with black flesh and throwing lightning on all sides.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Rusted iron rings, wide as a cart, tilted around a bulging black body, crooked candle arms like spider legs, violet flames, broken chains above, long beaded stingers below.",
+  "expression": "faceless, slowly turning",
+  "clothes": "",
+  "weapon": "hanging stingers crackling with violet lightning",
+  "colours": [
+   "black",
+   "electric blue",
+   "violet"
+  ]
+ },
+ {
+  "id": "eldritch-area-damage-wizard-boss-a",
+  "faction": "Eldritch",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "who": "Walking lighthouse with a dying star in its lamp room, turning its beam to burn everything.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Crooked broken lighthouse heaved up on a mass of scorched black tentacles, barnacled stone split by staring eyes, feelers clenched round a cracked, blazing gold star at its top.",
+  "expression": "blinding, sweeping stare",
+  "clothes": "",
+  "weapon": "burning beam of the star it clutches",
+  "colours": [
+   "star gold",
+   "black",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "eldritch-area-damage-wizard-boss-b",
+  "faction": "Eldritch",
+  "archetype": "Area Damage Wizard",
+  "rank": "boss",
+  "who": "High priestess of the trench who opens a roaring whirlpool in the sky above her foes.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Mountainous hunched fish-thing, barnacled grey-green hide, six gold-glowing eyes, vast underslung jaw of needle teeth, long webbed arms, a sprawling train of tentacles.",
+  "expression": "exalted, jaw thrown wide",
+  "clothes": "Tall tarnished gold headdress shaped like a breaking wave, rotting purple vestments heavy with shells, corroded gold armlets.",
+  "weapon": "raised webbed hands commanding a roaring whirlpool",
+  "colours": [
+   "royal purple",
+   "star gold",
+   "sea green"
+  ]
+ },
+ {
+  "id": "eldritch-single-target-wizard-normal-a",
+  "faction": "Eldritch",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "who": "Gaunt stag with a split head that grows a violet spark between its antlers, then looses it.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Grey stag hide hanging loose on long bones, legs with too many knees, eyeless skull parted down the middle, antlers curling inward like claws around violet light.",
+  "expression": "eyeless, bowed intent",
+  "clothes": "",
+  "weapon": "bright violet spark between its antlers",
+  "colours": [
+   "dull purple",
+   "bright violet",
+   "grey"
+  ]
+ },
+ {
+  "id": "eldritch-single-target-wizard-normal-b",
+  "faction": "Eldritch",
+  "archetype": "Single Target Wizard",
+  "rank": "normal",
+  "who": "Rearing lamprey horror whose rings of teeth gather light into one thin searing beam.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall crooked worm of dull olive-black flesh, rearing on knotted coils, bony ridges down its back, eyeless round maw of ringed hooked teeth around pale gold light.",
+  "expression": "gaping, light-filled maw",
+  "clothes": "",
+  "weapon": "pale gold beam from its toothed maw",
+  "colours": [
+   "olive",
+   "raw pink",
+   "pale gold"
+  ]
+ },
+ {
+  "id": "eldritch-single-target-wizard-elite-a",
+  "faction": "Eldritch",
+  "archetype": "Single Target Wizard",
+  "rank": "elite",
+  "who": "Clear-skulled trench oracle that gathers cold light inside its head, then looses one piercing bolt.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall, crook-necked fish-thing in dull brown-black scales, swollen skull clear as cloudy glass, two green tube-shaped eyes turning inside, small puckered mouth, withered webbed arms.",
+  "expression": "upturned eyes, cold trance",
+  "clothes": "Stiff high collar of tarnished silver, long rotted rust-brown vestment crusted with salt, strings of fish vertebrae hanging from the sleeves.",
+  "weapon": "icy white bolt from its glowing clear skull",
+  "colours": [
+   "ice white",
+   "rust brown",
+   "tarnished silver"
+  ]
+ },
+ {
+  "id": "eldritch-single-target-wizard-elite-b",
+  "faction": "Eldritch",
+  "archetype": "Single Target Wizard",
+  "rank": "elite",
+  "who": "Silent abbess with one vast eye for a face, which opens to loose a searing red ray.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall, rigid, starved figure, wide winged headdress framing no face but one head-sized red-glowing eye, pale feelers creeping from collar and sleeves.",
+  "expression": "one eye, slowly widening",
+  "clothes": "Mildewed black nun's habit, huge stiff yellowed linen headdress, a tarnished silver chain, long sleeves dragging on the ground.",
+  "weapon": "searing red ray from its single eye",
+  "colours": [
+   "pearl white",
+   "silver",
+   "blood red"
+  ]
+ },
+ {
+  "id": "eldritch-single-target-wizard-boss-a",
+  "faction": "Eldritch",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "who": "Hanging judge grown tower-tall, who raises one huge palm and burns the condemned with its crimson eye.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Blackened flesh and rotten oak, tower-tall and bent, legs lost in his splintered judge's bench, face sealed over smooth, one enormous raised hand with a burning crimson eye.",
+  "expression": "faceless, pitiless judgement",
+  "clothes": "Vast black judge's robe rotted into hanging strips, mouldy grey fur collar, flat black cap, nooses trailing from the sleeves.",
+  "weapon": "one crimson ray from the palm eye",
+  "colours": [
+   "burning crimson",
+   "black",
+   "bruise magenta"
+  ]
+ },
+ {
+  "id": "eldritch-single-target-wizard-boss-b",
+  "faction": "Eldritch",
+  "archetype": "Single Target Wizard",
+  "rank": "boss",
+  "who": "Mad court astronomer who turns his bronze astrolabe and calls one falling star onto one foe.",
+  "member": "cultists and mad prophets",
+  "sex": "man",
+  "people": "Eastern human",
+  "body": "lean",
+  "look": "Tall, gaunt, stooped man, grey hair drifting upward, half his lined face crowded with small gold-glowing eyes, one hand's fingers grown into long black feelers.",
+  "expression": "grim, sleepless certainty",
+  "clothes": "Ragged indigo court robe with faded gold star charts, deep torn hood, trailing sleeves, wide sash with a tarnished bronze buckle.",
+  "weapon": "great bronze astrolabe with turning, glowing rings",
+  "colours": [
+   "indigo",
+   "star gold",
+   "bronze"
+  ]
+ },
+ {
+  "id": "eldritch-summoner-normal-a",
+  "faction": "Eldritch",
+  "archetype": "Summoner",
+  "rank": "normal",
+  "who": "Bloated drowned caller whose deep, throbbing throat draws grasping tentacles up out of the ground.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Squat toad-broad heap of grey-green warty flesh, vast throat sac glowing sickly violet, eyeless ridged head thrown back, needle teeth, barnacled shoulders, tangled black tentacles beneath.",
+  "expression": "jaws wide, calling",
+  "clothes": "Verdigris bronze collar, a rotted sailcloth mantle on the shoulders, chains of green coins.",
+  "weapon": "booming throat sac, black grasping tentacles",
+  "colours": [
+   "verdigris",
+   "sail grey",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "eldritch-summoner-normal-b",
+  "faction": "Eldritch",
+  "archetype": "Summoner",
+  "rank": "normal",
+  "who": "Lantern-ribbed deep one who swings open its own rib cage and releases ghostly snapping fish.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Emaciated black-teal fish-thing, bent double, bare ribs curved outward like the bars of a lantern, sour yellow light inside, long eel tail, needle teeth.",
+  "expression": "blind, hungry gape",
+  "clothes": "Torn silver-grey net trailing from the hips, black pearls and small shells knotted into it.",
+  "weapon": "swarm of ghostly, long-fanged lantern fish",
+  "colours": [
+   "abyss teal",
+   "lantern yellow",
+   "shell pink"
+  ]
+ },
+ {
+  "id": "eldritch-summoner-elite-a",
+  "faction": "Eldritch",
+  "archetype": "Summoner",
+  "rank": "elite",
+  "who": "Blinded visionary who paints doorways on the air, and the limbs of horrors reach through.",
+  "member": "cultists and mad prophets",
+  "sex": "man",
+  "people": "Northern human",
+  "body": "bear",
+  "look": "Ash-pale skin on a huge stooped man, milk-white blind eyes, grey beard turning to slow feelers, small gold eyes opening across his brow and painted shoulders.",
+  "expression": "rapt, terrible awe",
+  "clothes": "Ragged ash-grey prophet's robe hanging off one shoulder, heavy frayed hood, black cord belt hung with paint pots, bare feet.",
+  "weapon": "long bone brush dripping glowing magenta light",
+  "colours": [
+   "bruise magenta",
+   "ash grey",
+   "star gold"
+  ]
+ },
+ {
+  "id": "eldritch-summoner-elite-b",
+  "faction": "Eldritch",
+  "archetype": "Summoner",
+  "rank": "elite",
+  "who": "Floating sleeper whose nightmares climb out of her shadow and tear at her enemies.",
+  "member": "cultists and mad prophets",
+  "sex": "woman",
+  "people": "Southern human",
+  "body": "slender",
+  "look": "Gaunt dark-brown woman hanging limp in the air, head thrown back, black hair thickened into drifting feelers, sick lilac light leaking from closed eyes and open mouth.",
+  "expression": "deep, dreadful sleep",
+  "clothes": "Tattered grey-white seer's robe hanging far below her feet, a rotted veil across the brow, long deep purple sashes floating loose.",
+  "weapon": "lilac shadow nightmares, all claws and jaws",
+  "colours": [
+   "pale lilac",
+   "deep purple",
+   "white"
+  ]
+ },
+ {
+  "id": "eldritch-summoner-boss-a",
+  "faction": "Eldritch",
+  "archetype": "Summoner",
+  "rank": "boss",
+  "who": "Ship-sized whale-thing, mother of the abyss, whose hanging glowing eggs hatch many-eyed eels into battle.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Gaunt pallid whale adrift in the air, ribs grown outward into a vast cage, curtains of amber-glowing eggs hanging inside, jaw split into feelers, rows of black eyes.",
+  "expression": "ancient, sorrowless watching",
+  "clothes": "",
+  "weapon": "crushing jaw feelers and hatching many-eyed eels",
+  "colours": [
+   "pallid flesh",
+   "egg amber",
+   "abyss teal"
+  ]
+ },
+ {
+  "id": "eldritch-summoner-boss-b",
+  "faction": "Eldritch",
+  "archetype": "Summoner",
+  "rank": "boss",
+  "who": "Colossal seven-fingered hand reaching out of the stars, beckoning lesser horrors through its rift.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "House-high hand of cracked ash-white flesh, seven crooked fingers with too many joints, gold eye glowing in the palm, wrist dissolving into black starry night.",
+  "expression": "unblinking gold palm eye",
+  "clothes": "",
+  "weapon": "seven black-clawed fingers, crawling star-filled horrors",
+  "colours": [
+   "deep purple",
+   "star gold",
+   "ash white"
+  ]
+ },
+ {
+  "id": "eldritch-support-mage-normal-a",
+  "faction": "Eldritch",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "who": "Gill-crowned spawn warden that breathes glowing slime over allies, where it hardens into crystal armour.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Slimy turquoise hide, bloated and hunched on squat webbed legs, ragged coral-pink gills branching high like antlers, wide needle-toothed mouth, four black eyes, sagging glowing throat.",
+  "expression": "solemn, unblinking stare",
+  "clothes": "Belt of cracked pearl-white shell plates, cloudy crystal crusted over the shoulders, wet priestly wrappings trailing from the arms.",
+  "weapon": "glowing slime streaming between webbed claws",
+  "colours": [
+   "turquoise",
+   "pearl white",
+   "coral pink"
+  ]
+ },
+ {
+  "id": "eldritch-support-mage-normal-b",
+  "faction": "Eldritch",
+  "archetype": "Support Mage",
+  "rank": "normal",
+  "who": "Bent priest of the drowned temple that pours glowing brine to close the wounds of its allies.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Stooped, narrow fish-thing with pallid sagging scales, long bony sturgeon snout, clouded bulging eyes, spined back arched higher than its head, thin webbed hands.",
+  "expression": "solemn, clouded stare",
+  "clothes": "Rotting white temple vestments, dripping and stained green, a tarnished gold collar, a tall crooked headdress of shell and fishbone.",
+  "weapon": "tarnished gold ewer pouring glowing teal brine",
+  "colours": [
+   "white",
+   "star gold",
+   "glowing teal"
+  ]
+ },
+ {
+  "id": "eldritch-support-mage-elite-a",
+  "faction": "Eldritch",
+  "archetype": "Support Mage",
+  "rank": "elite",
+  "who": "Weaver grown into its own loom, spinning glowing membrane from its body to shroud its allies.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Tall warped wooden loom fused to a gaunt pallid body, twelve thin arms fanned around it, bowed head sealed in skin, eyes down the breastbone, sea-green glowing threads.",
+  "expression": "many eyes, patiently watching",
+  "clothes": "Rotted grey linen dress grown into the loom's timbers, a stained headcloth over the sealed face.",
+  "weapon": "glowing sea-green membrane spun between twelve hands",
+  "colours": [
+   "pale lilac",
+   "sea green",
+   "pallid flesh"
+  ]
+ },
+ {
+  "id": "eldritch-support-mage-elite-b",
+  "faction": "Eldritch",
+  "archetype": "Support Mage",
+  "rank": "elite",
+  "who": "Shepherd with his flock grown onto his back, whose crook sheds gold light that closes wounds.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Gaunt grey figure twice man-high, bent under a towering hump of matted fleece and eyeless sheep skulls, curling horns jutting everywhere, face lost behind hanging pallid feelers.",
+  "expression": "hidden face, solemnly bowed",
+  "clothes": "Long mouldering brown shepherd's cloak half swallowed by fleece, rope belt, rotted leg wrappings, small rusted sheep bells hanging from the hem.",
+  "weapon": "tall bone crook cradling a glowing gold eye",
+  "colours": [
+   "dirty wool white",
+   "star gold",
+   "peat brown"
+  ]
+ },
+ {
+  "id": "eldritch-support-mage-boss-a",
+  "faction": "Eldritch",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "who": "Drowned king of the sunken city whose raised sceptre wraps his whole court in shielding tides.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Barnacled teal flesh, giant and bloated, grown into a coral throne that crawls on tentacles, gulping deep-sea fish face, needle teeth, four burning gold eyes.",
+  "expression": "majestic, ageless contempt",
+  "clothes": "Tall barnacled gold crown sunk into the brow, rotted royal purple mantle trailing far behind, broad tarnished gold collar.",
+  "weapon": "gold sceptre holding a swirling globe of sea",
+  "colours": [
+   "star gold",
+   "royal purple",
+   "abyss teal"
+  ]
+ },
+ {
+  "id": "eldritch-support-mage-boss-b",
+  "faction": "Eldritch",
+  "archetype": "Support Mage",
+  "rank": "boss",
+  "who": "Dead king's war pavilion risen on pale limbs, sheltering horrors beneath its canopy and shields of sick light.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Rotted cloth turned to veined skin, a house-high peaked tent on many long bony arms, a spine for its pole, door flaps parted on one huge gold eye.",
+  "expression": "one eye, awful calm",
+  "clothes": "Tattered purple and gold royal banners, blackened tassels and a bent bronze crown hanging from the peak.",
+  "weapon": "shields of sick gold light, long grasping arms",
+  "colours": [
+   "bruise magenta",
+   "bronze",
+   "black"
+  ]
+ },
+ {
+  "id": "eldritch-witch-shaman-normal-a",
+  "faction": "Eldritch",
+  "archetype": "Witch / Shaman",
+  "rank": "normal",
+  "who": "Spine-backed curser that drives glowing quills into a foe's shadow, and the flesh burns with it.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Starved pallid fish-thing bent double beneath a huge fan of violet-glowing urchin spines, spines crowding out of the skull, lipless needle mouth, sunken eyes, dragging eel tail.",
+  "expression": "hateful, sidelong stare",
+  "clothes": "Frayed wet grey wrappings round the hips and forearms, a cord of black shells across the chest.",
+  "weapon": "long glowing violet spines plucked from its back",
+  "colours": [
+   "driftwood grey",
+   "violet",
+   "pallid flesh"
+  ]
+ },
+ {
+  "id": "eldritch-witch-shaman-normal-b",
+  "faction": "Eldritch",
+  "archetype": "Witch / Shaman",
+  "rank": "normal",
+  "who": "Hunched tide witch whose shaken rattle of teeth curses foes with creeping black brine.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Squat, toad-backed fish-thing in ridged swamp-green hide, mane of writhing black lampreys, jaw wider than its shoulders, sick amber eyes, kelp-dark tentacles below.",
+  "expression": "snarling mid-curse",
+  "clothes": "Rotten brown wrappings across the body, heavy ropes of ivory teeth, a tattered kelp shawl over the hump.",
+  "weapon": "long bone rattle strung with teeth",
+  "colours": [
+   "kelp green",
+   "tooth ivory",
+   "brown"
+  ]
+ },
+ {
+  "id": "eldritch-witch-shaman-elite-a",
+  "faction": "Eldritch",
+  "archetype": "Witch / Shaman",
+  "rank": "elite",
+  "who": "Nine pilgrims grown into one pale trunk, their raised arms bearing cold violet flames that brand and burn.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wax-white flesh melted into one twisted trunk twice man-high, nine long arms raised like candle branches, blank faces sunk in the bark-like folds, one tall maw.",
+  "expression": "blank faces, silent gaping maw",
+  "clothes": "Shreds of deep purple pilgrim cloaks and hoods grown into the trunk, scallop badges and rusted prayer chains hanging.",
+  "weapon": "nine hands holding cold violet fire",
+  "colours": [
+   "wax white",
+   "cold violet",
+   "deep purple"
+  ]
+ },
+ {
+  "id": "eldritch-witch-shaman-boss-b",
+  "faction": "Eldritch",
+  "archetype": "Witch / Shaman",
+  "rank": "boss",
+  "who": "Drowned bride of the god below, whose living ring brands her foes with burning stars.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Towering, stooped bride-shape, long veil hanging over a head split into crimson feelers, bone-thin arms, spreading skirts swollen with coiled tentacles and blinking gold eyes.",
+  "expression": "veiled, face never still",
+  "clothes": "Rotted ivory lace wedding gown stained rust and crimson, torn salt-stiff veil, tall crown of dead gold coral.",
+  "weapon": "gold ring set with a blazing living eye",
+  "colours": [
+   "crimson",
+   "star gold",
+   "moon pale"
+  ]
+ },
+ {
+  "id": "eldritch-animal-master-normal-a",
+  "faction": "Eldritch",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "who": "Mud-dwelling deep one that drives a bull-sized sea slug of many circular maws into battle.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Mud-caked brown scales, squat and crouching on long clawed arms, torn sail fin along a bent spine, eyes bulging atop the skull, broad needle-toothed jaw.",
+  "expression": "jaws wide, croaking orders",
+  "clothes": "Harness of black hide and bone hooks across the chest, torn violet rag round the hips, clotted with mud.",
+  "weapon": "barbed lead, yellow-frilled sea slug ringed with maws",
+  "colours": [
+   "mud brown",
+   "slug yellow",
+   "violet"
+  ]
+ },
+ {
+  "id": "eldritch-animal-master-normal-b",
+  "faction": "Eldritch",
+  "archetype": "Animal Master",
+  "rank": "normal",
+  "who": "Hunched eel-faced deep one whose thin piping sends a giant moray gliding through the air.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Scrawny, crook-backed eel-thing with slimy mottled green skin, long gaping snout, slit yellow eyes, ragged ribbon fin down its spine, bony webbed fingers.",
+  "expression": "sly, slitted stare",
+  "clothes": "Wet grey wrappings trailing from the arms and hips, a string of small fish skulls and tarnished rings around the neck.",
+  "weapon": "bone flute, giant floating scarred moray",
+  "colours": [
+   "moray green",
+   "mustard yellow",
+   "abyss teal"
+  ]
+ },
+ {
+  "id": "eldritch-animal-master-elite-a",
+  "faction": "Eldritch",
+  "archetype": "Animal Master",
+  "rank": "elite",
+  "who": "Scarred abyssal beast keeper that unchains a bull-sized anglerfish stalking on taloned fins.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Hulking hunched brute of black-brown hide and bone ridges, crocodile-wide jaw with one broken tusk, one green-glowing eye, one old scarred socket, dragging finned tail.",
+  "expression": "grim, one-eyed glower",
+  "clothes": "Rusted chains wrapped across the chest, a broad barnacled iron collar, ragged dark hide at the hips.",
+  "weapon": "long rusted chain, bull-sized anglerfish with green lure",
+  "colours": [
+   "dark brown",
+   "lantern green",
+   "iron grey"
+  ]
+ },
+ {
+  "id": "eldritch-animal-master-elite-b",
+  "faction": "Eldritch",
+  "archetype": "Animal Master",
+  "rank": "elite",
+  "who": "Deep one dowager bent beneath a great violet octopus that uncoils from her back to strike.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Withered blue-black fish-thing, long gilled neck craning forward, sunken needle mouth, blind silver eyes, huge violet-glowing octopus humped over its back like a second body.",
+  "expression": "cold, sour disdain",
+  "clothes": "Barnacled blue velvet court gown, collapsed lace ruff grown with shells, blackened silver collar, long faded train.",
+  "weapon": "great violet octopus gripping its shoulders",
+  "colours": [
+   "violet",
+   "faded lace",
+   "deep blue"
+  ]
+ },
+ {
+  "id": "eldritch-animal-master-boss-a",
+  "faction": "Eldritch",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "who": "Lord of the abyssal pens who looses a three-jawed leviathan that hunts on clawed fins.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Slate-grey barnacled plates over a vast sagging bulk, shark jaws splitting the head to its gills, tiny black eyes, matted feelers, six heavy tentacles for legs.",
+  "expression": "bellowing, brutal command",
+  "clothes": "Tall crown of leviathan teeth, rotted dark crimson mantle with tarnished gold clasps, rusted pen keys and chains across the belly.",
+  "weapon": "barbed iron goad, three-jawed eyeless leviathan",
+  "colours": [
+   "shark grey",
+   "dark crimson",
+   "tarnished gold"
+  ]
+ },
+ {
+  "id": "eldritch-animal-master-boss-b",
+  "faction": "Eldritch",
+  "archetype": "Animal Master",
+  "rank": "boss",
+  "who": "Dead lord's huntmaster who looses the many-legged thing that was his horse upon the quarry.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Gaunt giant with long crooked limbs of grey flesh and bone, head stretched into a gaping hunting horn, sick green eyes ringed around its rim.",
+  "expression": "gaping, hollow hunting call",
+  "clothes": "Rotted dark green hunting coat, high mud-black boots, rusted chains wound round one arm, a torn cloak full of dead leaves.",
+  "weapon": "barbed boar spear, chained eight-legged changed horse",
+  "colours": [
+   "pallid flesh",
+   "chitin lilac",
+   "dark teal"
+  ]
+ },
+ {
+  "id": "eldritch-monk-normal-a",
+  "faction": "Eldritch",
+  "archetype": "Monk",
+  "rank": "normal",
+  "who": "Drowned friar-thing that strikes with webbed palms while its flowing slime seals every wound.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Gaunt stooped friar of pallid flesh dripping pale green glowing slime, face sealed smooth beneath a ring of wet hair, gills fluttering at the neck, double-jointed arms reaching the ground.",
+  "expression": "still, eyeless calm",
+  "clothes": "Sodden brown friar's habit rotted open at the sleeves, a knotted rope belt trailing weed.",
+  "weapon": "wide webbed palms, slick with slime",
+  "colours": [
+   "pale green",
+   "pallid flesh",
+   "purple"
+  ]
+ },
+ {
+  "id": "eldritch-monk-normal-b",
+  "faction": "Eldritch",
+  "archetype": "Monk",
+  "rank": "normal",
+  "who": "Drowned monk with a jellyfish for a head, whose stinging palms drain foes and mend its flesh.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Wiry, waterlogged grey body, wide drooping jellyfish bell in place of a head, rose light pulsing inside, fingers trailing into long stinging threads.",
+  "expression": "faceless, slowly pulsing",
+  "clothes": "Sodden indigo monk's robe torn away at the shoulders, rope belt, frayed wrappings round forearms and bare feet.",
+  "weapon": "bare palms, long stinging finger threads",
+  "colours": [
+   "glassy blue",
+   "rose pink",
+   "indigo"
+  ]
+ },
+ {
+  "id": "eldritch-monk-elite-a",
+  "faction": "Eldritch",
+  "archetype": "Monk",
+  "rank": "elite",
+  "who": "Towering monk turned boneless thing that parries, grips and strikes with eight arms while its skin reknits.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Ochre octopus flesh filling a monk's shape, twice man-high and swaying, eight suckered arms fanned like a crooked wheel, teal eyes crowding a faceless black cowl.",
+  "expression": "still, many-eyed calm",
+  "clothes": "Rotted black monk's habit split at every seam by the arms, deep cowl, rope belt, long string of black prayer beads.",
+  "weapon": "eight strong suckered arms",
+  "colours": [
+   "ochre",
+   "abyss teal",
+   "black"
+  ]
+ },
+ {
+  "id": "eldritch-monk-elite-b",
+  "faction": "Eldritch",
+  "archetype": "Monk",
+  "rank": "elite",
+  "who": "Rolling mill wheel grown full of pallid arms, raining blows from every side while its flesh reknits.",
+  "member": "the changed",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Cart-high wheel of black rotten mill timber, long pallid arms grown through it as spokes and rim, one vast sick-gold eye burning at the hub.",
+  "expression": "fixed, all-seeing stare",
+  "clothes": "",
+  "weapon": "dozens of bony clenched fists",
+  "colours": [
+   "pallid flesh",
+   "bruise magenta",
+   "gold"
+  ]
+ },
+ {
+  "id": "eldritch-monk-boss-a",
+  "faction": "Eldritch",
+  "archetype": "Monk",
+  "rank": "boss",
+  "who": "Ancient grandmaster of the sunken temple who fights with bare fists and four great back tentacles.",
+  "member": "deep ones",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Huge hunched fish-thing of scarred sea-green hide, four thick tentacles arching overhead from the back, fists crusted with barnacles, ridged skull, long white barbels, sunken gold-glowing eyes.",
+  "expression": "still, commanding glare",
+  "clothes": "Rotted deep purple temple loincloth, a corroded gold belt, huge prayer beads of carved bone across the chest.",
+  "weapon": "barnacled bare fists and four back tentacles",
+  "colours": [
+   "deep purple",
+   "star gold",
+   "sea green"
+  ]
+ },
+ {
+  "id": "eldritch-monk-boss-b",
+  "faction": "Eldritch",
+  "archetype": "Monk",
+  "rank": "boss",
+  "who": "Giant corded horror with too many elbows, striking from every angle while its body knits itself whole.",
+  "member": "horrors",
+  "sex": "monster",
+  "people": "",
+  "body": "",
+  "look": "Gaunt giant of braided grey-magenta cords, three men tall, crooked back, four sweeping arms with three elbows each, smooth blank head, teal glow between the strands.",
+  "expression": "faceless, slowly tilted head",
+  "clothes": "",
+  "weapon": "four many-elbowed arms with huge bare hands",
+  "colours": [
+   "bruise magenta",
+   "pallid flesh",
+   "abyss teal"
+  ]
+ },
+ {
   "id": "devils-guardian-normal-a",
   "faction": "Devils",
   "archetype": "Guardian",

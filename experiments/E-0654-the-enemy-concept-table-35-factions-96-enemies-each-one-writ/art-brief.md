@@ -15,7 +15,7 @@ HOW TO WRITE. One short, full sentence for each picture, the way you would tell 
 
 The fields:
 - "idle", "hurt", "debuffed", "cry", "windup", "attack", "defeated": 8 to 16 words each, most of them about 12.
-- "who": for the painter: what it is, man, woman or creature, the build, and the two or three things that make it recognisable at this size, 15 to 25 words.
+- "who": for the painter: what it is, man, woman or creature, the build, and the two or three things that make it recognisable at this size, 15 to 25 words. Everybody is a grown adult: say "adult" where the row says "young", and never compare anybody to a child.
 - "torn": the two or three pieces torn or broken in the hurt picture, 4 to 14 words, no more. Daring but safe for work: something still covers the bust of a woman and the loins of everyone. "" when nothing on it can tear or break.
 - "grip": where the weapon is in the blow: "right hand", "left hand", "both hands", "one weapon in each hand", or "body" when it fights with its body or bare hands.
 A smile is rare, and evil. No smoke, sparks or light: the game adds those too.
