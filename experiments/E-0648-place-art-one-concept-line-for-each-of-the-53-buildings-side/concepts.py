@@ -52,7 +52,7 @@ NM = {l[2:].split('>')[0].strip(): l.split('>')[1].split('|')[0].strip() for l i
 if set(CA) != set(NM): sys.exit(f'cast.txt and tiers.txt differ: {set(CA) ^ set(NM)}')
 if set(W) != set(NM.values()): sys.exit(f'place-art.md slots and tiers.txt differ: {set(W) ^ set(NM.values())}')
 def one(i, b):
-    n = len(CA[b][0]); w = re.sub(r' \(the second place spare for now\)', '', '; '.join(W[NM[b]])) + '.' if n else 'Nobody has a place here yet.'; v = {0: ' All five are visitors, for size.', 4: ' The last one is a visitor, for size.', 5: ''}.get(n, f' The last {5-n} are visitors, for size.')
+    n = len(CA[b][0]); w = re.sub(r' \(the second place spare for now\)', '', '; '.join(W[NM[b]])) + '.' if n else 'Nobody has a place here yet.'; v = {0: ' All five are visitors, for size.', 4: ' The last one is a visitor, for size.', 5: ''}.get(n, f' The last {5-n} are visitors, for size.') if b != 'Prison' else ''
     return f'<figure><img src="cast/{i:02d}.jpg" alt="The people of the {e(NM[b])}" loading="lazy"><figcaption><b>{e(NM[b])}</b> {e(w + v)}' + (' <b>Our sprites for this skill do other work.</b>' if CA[b][1] else '') + '</figcaption></figure>'
 page = page.replace('{{CAST}}', ''.join(one(i, b) for i, b in enumerate(CA)))
 PL, r = {}, None   # places.txt: the places table's examples, each on its numbered picture

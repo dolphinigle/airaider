@@ -137,40 +137,73 @@ props: a swing seat, a stone bench, warm cloaks on hooks, a medicine chest
 places: 1 50 up at the back right; 2 20 front right; 3 38 front left; 4 90 a bit back left; 5 70 front right
 art: A cave garden with a still pool across the back, deep under a rich mercenary company's castle: the place where their captives rest. Moss and small white flowers cover the rock, big glowing crystals light it, white brick paths lead through, and a dark polished wood bridge crosses the water. A swing seat, a stone bench, warm cloaks on hooks and a medicine chest are here for them. The place feels gentle and free.
 special: The one at the back stands on the bridge.
+= Dormitory | windows
+- 1 | above | Dormitory
+space: a plank room with a double bunk at each side and an open floor between them
+concept: A plank room with two rough double bunks, one at each side, and animal hides on the floor between them.
+mood: Simple and friendly.
+props: patched blankets, muddy boots, coats on pegs, a lantern on a barrel
+places: 1 50 a bit back right; 2 14 front right; 3 32 far back right; 4 86 front left; 5 68 far back left
+art: A plank room with a double bunk at each side and an open floor between them: the first dormitory of a mercenary company, where four mercs sleep. The two rough double bunks are made of logs and planks, four beds in all, and animal hides cover the floor. Patched blankets, muddy boots, coats on pegs and a lantern on a barrel show who lives here. The place is simple and friendly.
+special: -
+- 2 | above | Warm Dormitory
+space: four beds side by side along the back wall, facing us, with a wide floor before them
+concept: Four solid timber beds side by side along a brown stone wall, with a round stove burning at one end.
+mood: Warm and homely.
+props: a chest at each bed, a small card table, washing on a line, thick wool blankets
+places: 1 34 front left; 2 12 a bit back right; 3 54 far back right; 4 72 a bit back left; 5 90 front left
+art: Four beds side by side along the back wall, facing us, with a wide floor before them: the dormitory of a mercenary company's small castle, where four mercs sleep. The beds are solid timber, the walls rough brown stone, and a round stove burns at one end. A chest at each bed, a small card table, washing on a line and thick wool blankets make it theirs. The place is warm and homely.
+special: -
+- 3 | above | Officers' Dormitory
+space: a low middle floor with a raised stone step at each side, two beds on each
+concept: Two single oak beds on a raised stone step at each side, four in all, and a tall leaded window between them.
+mood: Calm and proper.
+props: velvet covers, plump cushions, a writing desk, small shelves of keepsakes
+places: 1 62 front right; 2 10 a bit back right; 3 27 a bit back right; 4 44 far back left; 5 88 a bit back left
+art: A low middle floor with a raised stone step at each side and two beds on each: the officers' dormitory in a mercenary company's castle, where four mercs sleep. The four single beds are oak, the walls neat grey stone, and a tall leaded window stands between the two sides. Velvet covers, plump cushions, a writing desk and small shelves of keepsakes give each of them a corner. The place is calm and proper.
+special: -
+- 4 | above | Knights' Quarters
+space: a wide hall with a great fireplace in the middle of the back wall, two big beds on each side of it
+concept: A wide white brick hall with a great fireplace in the middle and four carved dark wood beds, two on each side.
+mood: Rich and restful.
+props: thick red covers, an armor stand by each bed, deep armchairs, a woven tapestry
+places: 1 66 a bit back left; 2 36 front right; 3 18 a bit back right; 4 50 far back right; 5 84 front left
+art: A wide hall with a great fireplace in the middle of the back wall and two big beds on each side of it: the knights' quarters in a rich mercenary company's castle, where four mercs sleep. The four beds are carved dark wood, the walls white brick, and a long red carpet covers the floor. Thick red covers, an armor stand by each bed, deep armchairs and a woven tapestry fill the hall. The place is rich and restful.
+special: -
 = Prison | windows
 - 1 | above | Prison
 space: the inside of one big cage, seen through its bars
-concept: One big cage of tied logs filling a plank room, with straw beds in it around a small clay fire pot.
+concept: One big cage of tied logs filling a plank room, with four straw beds in it around a small clay fire pot.
 mood: Rough and gloomy, but not cruel.
 props: a water bucket, patched blankets, wooden bowls, a lamp on a hook
-places: 1 34 a bit back right; 2 66 a bit back left; 3 16 front right; 4 84 front left; 5 50 far back left
-art: The inside of one big cage, seen through its bars: the first prison of a mercenary company, where thralls sleep. The cage is made of tied logs and fills a whole plank room, and straw beds lie in it around a small clay fire pot. A water bucket, patched blankets, wooden bowls and a lamp on a hook are all they have. The place is rough and a little gloomy, but not cruel.
+places: 1 34 a bit back right; 2 66 a bit back left; 3 16 front right; 4 84 front left
+art: The inside of one big cage, seen through its bars: the first prison of a mercenary company, where thralls sleep. The cage is made of tied logs and fills a whole plank room, and four straw beds lie in it around a small clay fire pot. A water bucket, patched blankets, wooden bowls and a lamp on a hook are all they have. The place is rough and a little gloomy, but not cruel.
 front: Bars of tied logs
 special: -
 - 2 | above | Stone Prison
-space: one long shared cell, seen through its bars, bunks along the back wall
-concept: One long shared cell of rough brown stone behind a timber grille, with plank bunks along the back and two small barred windows.
+space: one long shared cell, seen through its bars, four bunks along the back wall
+concept: One long shared cell of rough brown stone behind a timber grille, with four plank bunks along the back and two small barred windows.
 mood: Stern and quiet.
 props: folded blankets, a stool, a clay water jug, tally marks on the wall
-places: 1 12 far back right; 2 36 far back right; 3 64 far back left; 4 88 far back left; 5 50 front left
-art: One long shared cell, seen through its bars, with a row of plank bunks along the back wall: the prison of a mercenary company's small castle, where thralls sleep. The walls are rough brown stone with two small barred windows up high. Folded blankets, a stool, a clay water jug and tally marks on the wall show how long people have been here. The place is stern and quiet.
+places: 1 14 far back right; 2 36 a bit back right; 3 86 far back left; 4 62 front left
+art: One long shared cell, seen through its bars, with four plank bunks along the back wall: the prison of a mercenary company's small castle, where thralls sleep. The walls are rough brown stone with two small barred windows up high. Folded blankets, a stool, a clay water jug and tally marks on the wall show how long people have been here. The place is stern and quiet.
 front: A grille of heavy timber
 special: -
 - 3 | above | Iron Prison
 space: a cell seen through its bars, its back wall a barred gate onto a long corridor of more cells
-concept: A grey stone cell behind iron bars, and through the barred gate at its back a long corridor of more cells.
+concept: A grey stone cell with four iron bunks behind iron bars, and through the barred gate at its back a long corridor of more cells.
 mood: Cold and strict.
 props: iron bunks, chains on the wall, a heavy lock, lanterns
-places: 1 13 front right; 2 31 far back right; 3 87 front left; 4 68 far back left; 5 49 front left
-art: A big cell seen through its bars, with a barred gate in its back wall that shows a long corridor of more cells running away behind it: the prison of a mercenary company's castle, where thralls sleep. The walls are neat grey stone. Iron bunks, chains on the wall, a heavy lock on the gate and lanterns down the empty corridor fill the place. It feels cold and strict.
+places: 1 17 front right; 2 46 far back right; 3 85 front left; 4 66 far back left
+art: A big cell seen through its bars, with a barred gate in its back wall that shows a long corridor of more cells running away behind it: the prison of a mercenary company's castle, where thralls sleep. The walls are neat grey stone. Four iron bunks, chains on the wall, a heavy lock on the gate and lanterns down the empty corridor fill the place. It feels cold and strict.
 front: Black iron bars
 special: -
 - 4 | above | Dungeon
-space: a half-round cell, seen through its bars, bunks curving along the wall
-concept: A half-round cell of white brick behind polished steel bars, with dark wood bunks curving along the wall and a barred door in the middle.
+space: a half-round cell, seen through its bars, four bunks curving along the wall
+concept: A half-round cell of white brick behind polished steel bars, with four dark wood bunks curving along the wall and a barred door in the middle.
 mood: Orderly and proud.
 props: red blankets, a row of iron hooks, a guard's bell, a tall water basin
-places: 1 12 front right; 2 28 a bit back right; 3 50 far back left; 4 72 a bit back left; 5 88 front left
-art: A half-round cell, seen through its bars, with bunks curving all along its wall and a barred door in the middle: the dungeon of a rich mercenary company's castle, where thralls sleep. The wall is white brick and the bunks are dark polished wood, bolted down. Red blankets, a row of iron hooks, a guard's bell and a tall water basin keep it neat. The place is orderly and proud.
+places: 1 12 front right; 2 34 far back right; 3 64 a bit back left; 4 88 front left
+art: A half-round cell, seen through its bars, with four bunks curving along its wall and a barred door in the middle: the dungeon of a rich mercenary company's castle, where thralls sleep. The wall is white brick and the bunks are dark polished wood, bolted down. Red blankets, a row of iron hooks, a guard's bell and a tall water basin keep it neat. The place is orderly and proud.
 front: Polished steel bars
 special: -

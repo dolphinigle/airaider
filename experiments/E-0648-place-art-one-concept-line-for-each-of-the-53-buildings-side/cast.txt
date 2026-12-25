@@ -1,6 +1,6 @@
 # Who stands in each room, for its attached picture and for putting our people back: the unit who really does that job, in the animation the room uses (D-1103, after point 2476).
 # Building | people, workers first: <race-gender> <skill> <animation>. Mercs wherever a merc may do the job, thralls only where the game says so.
-# Animations and numbers follow place-art.md "Who stands in a room"; cast.py fills a room with fewer than five up to five with calm visitors.
+# Animations and numbers follow place-art.md "Who stands in a room"; cast.py fills a room with fewer than five up to five with calm visitors, but never the Prison: it houses four.
 # Written by an AI writer from each unit's own work line (E-0646 table). "?" at the end: the job's skill gives no work animation that fits the room.
 Gate | orc-man polearm idle, elf-woman bow idle
 Library | westerner-man lore work, dragonkin-woman melee-unorthodox idle

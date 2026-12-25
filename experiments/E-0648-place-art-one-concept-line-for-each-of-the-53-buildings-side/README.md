@@ -118,4 +118,15 @@ From `rooms.txt`, one take each, GPT Image 2.6 High: Comfortable Captive Yard an
 - **A mistake of Claude's:** the Master Mage's Study was drawn **without its measure picture** ($0.097, no reference named to `api.py`), so the five's sizes and the place by the telescope never reached the painter. `api.py` now refuses such a prompt without a reference.
 - The first picture of the yard (back wall, point 2499) is kept in E-0664 `raw/pics/tall/old/`.
 
-**Next:** the designer's word on the four; then `rooms.txt` for all buildings.
+**Accepted (point 2532):** "all looks good. rooms are very rich now, very good."
+
+**Four in the Prison and the Dormitory (points 2224, 2532):** `cast.py` had filled the Prison up to five; it holds four now, the drawn cell has four bunks and lost its visitor, not redrawn. `rooms.txt` says four beds in both, and `rooms.py` checks it. The Dormitory's four upper-floor rows are new.
+
+### NEXT, START HERE: `rooms.txt` for all 53 buildings (tables 2 and 3 together)
+
+404 rows, 24 written (Farm, Port, Captive Yard whole; Dormitory and Prison upper floors only, their underground rows are missing). Text only: no pictures before the designer has seen the tables.
+
+1. Read place-art.md "Writing a room's prompt", the 24 rows, `tiers.txt` (names, what each building is) and `cast.txt` (who works there, in which animation). Names are final; the old tier sentences are material, not law.
+2. Write a few buildings first and show them, then the rest in groups. A row: space first, then concept, mood (feeling only), four props, free places with facing, the art prompt opening with the space. The two versions share name, mood, props and people, not the places. Backs: `windows`, `railing`, `land`, `road`, `sea`; underground `rock`, no windows and no farming.
+3. `python3 rooms.py` checks and builds the prompts, `concepts.py` the page (tab "Sample rows"; add a line to `T` in `rooms.py` `page()` for each building).
+4. Read all the spaces side by side for lookalikes, then a cold reader on the full prompts. The Prison and Dormitory rows and the bars' wording have had no cold reader yet.

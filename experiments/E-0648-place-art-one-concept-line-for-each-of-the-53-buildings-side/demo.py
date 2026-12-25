@@ -2,7 +2,7 @@
 import sys, re, os, glob, pathlib, tempfile, importlib.util, numpy as np; import rooms as R, place_five as F, cast as C; from PIL import Image, ImageDraw
 H = os.path.dirname(os.path.abspath(__file__)); DEP = {'front': (48, 92), 'a bit back': (43, 85), 'far back': (38, 78), 'up at the back': (34, 66)}   # height of a 185 cm person, feet, % of the picture
 MOVED = {'comfortable-captive-yard': [(23, (37, 75), False), (34, (48, 94), False), (69, (37, 74), True), (88, (46, 90), True), (56, (48, 94), True)],
- 'iron-prison': [(17, (47, 94), False), (46, (40, 80), False), (85, (47, 94), True), (66, (41, 82), True), (31, (42, 84), False)],
+ 'iron-prison': [(17, (47, 94), False), (46, (40, 80), False), (85, (47, 94), True), (66, (41, 82), True)],
  'stone-dock-below': [(44, (46, 90), False), (21, (48, 95), False), (61, (48, 94), True), (87, (39, 79), True), (31, (43, 85), False)],
  'captive-grounds-below': [(52, (33, 62), False), (20, (47, 90), False), (36, (46, 88), True), (80, (48, 93), True), (62, (45, 86), False)]}   # id -> [(across, (height, feet), left)] in the cast's order, after the drawing
 IDS = {re.sub('[^a-z]+', '-', r['name'].lower()) + ('-below' if r['v'] == 'underground' else ''): r for r in R.load()}
