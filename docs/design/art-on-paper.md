@@ -1,14 +1,28 @@
 # Art on paper: a drawing printed behind the facts
 
-A light sheet of paper with a large woodcut-like line drawing in its background, in the subject's own three colours, faint enough to read over. Made for the right side of a unit's page; the designer: "i really like this "art on paper" thing on the right though. can you write it down as its own document in case we need it for other parts" (D-1103 point 2476). Any screen that shows facts on paper can use it.
+A light sheet of paper with a large woodcut in its background, in the subject's own three colours, faint enough to read over. Made for the right side of a unit's page; the designer: "i really like this "art on paper" thing on the right though. can you write it down as its own document in case we need it for other parts" (D-1103 point 2476). Any screen that shows facts on paper can use it.
 
 ![The wolfkin man's paper, behind a merc's facts](../img/concept-art/paper/art-on-paper-wolf.jpg)
 
-**Accepted:** the drawing on paper (points 2466, 2469), the colours mixed over it at random (point 2472), the strength (point 2473: number 2 of five). **To draw:** one for each race, gender and skill or fighting style, 810 in all, the same for merc, thrall and captive: the strip beside it tells them apart (point 2515); from a table written first ([E-0668](../../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md)); eleven early ones by race and kind are in `docs/img/concept-art/paper/drawings/`. The animals are settled (point 2508, below); the style is the woodcut (point 2510).
+**Accepted:** the drawing on paper (points 2466, 2469), the colours mixed over it at random (point 2472), the strength (point 2473: number 2 of five). **To draw:** one for each race, gender and skill or fighting style, 810 in all, the same for merc, thrall and captive: the strip beside it tells them apart (point 2515); from a table written first ([E-0668](../../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md)); eleven early ones by race and kind are in `docs/img/concept-art/paper/drawings/`. The animals are settled (point 2508, below); the style is the woodcut (points 2510, 2516).
 
 **Paper is the whole game's look for reports and lists** (point 2496; [ui-language.md](ui-language.md) principle 12). Next on paper: Morale and Terror (E-0667), the end of the week, the goods list.
 
 **Beside a picture** (point 2482): a strip printed from a woodblock in the same hand stands between the two, and neither the picture nor the drawing runs under it.
+
+## Always a woodcut
+
+**Every drawing behind paper is a woodcut, on every screen and for every subject, so the game looks like one thing** (point 2516; picked from five styles, point 2510, E-0668). A unit's page, a report, a building's page, a letter: only the picture and the plants change. No brush drawing, plain outline, fine engraving or ornament-filled animal, and no new style for a new screen.
+
+The style words are the same in every prompt; copy them as they stand:
+
+> a line drawing like a fine old woodcut
+>
+> Clear confident lines, open and airy. Much of the sheet stays empty white, no large filled areas.
+>
+> The drawing is printed with one ink, pure black, on pure white: no grey, no colour.
+
+A new drawing is held beside an accepted one before it goes in: as many lines, as thick, as much empty paper. The measure: ![the accepted woodcut](../img/concept-art/paper/woodcut-the-measure.jpg)
 
 ## What makes it work
 
@@ -38,7 +52,7 @@ Approved (point 2508), from 559 judged one by one (E-0668 `animals/`). No two ra
 
 ## Asking for the drawing
 
-GPT Image 2.6 Sunburst, High, 2048 x 2048, about $0.11 a picture, no reference picture. The table and the text: `table/`, `prompts.py` in [E-0668](../../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md). The prompt, with its two changing parts in capitals:
+GPT Image 2.6 Sunburst, High, 2048 x 2048, about $0.11 a picture, no reference picture. The table and the text: `table/`, `prompts.py` in [E-0668](../../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md). The prompt for a unit's page, with its two changing parts in capitals; another subject changes the animal sentences and keeps the style words above:
 
 > A decoration for the background of a sheet of paper, 1:1 square, seen flat: a line drawing like a fine old woodcut. PICTURE Around the edges grow PLANTS.
 >
@@ -71,5 +85,7 @@ Put the creature where the screen has the most empty paper; the text above is fo
 Strength 3 (lines 20%, tint 3%) is accepted too, for a place where 2 is still too much. Measure the contrast only right behind the words (`mock/contrast.cjs`), never over the whole sheet.
 
 ## Where else it could go (*Claude's* ideas, none decided)
+
+Always as a woodcut, whatever the place.
 
 A quest notice (the giver's own beast or the place), a building's page (its trade's tools), the paper's quiet weeks, a relic's page, the loading screen, letters and events on paper. The three colours then come from the faction, the building or the relic.
