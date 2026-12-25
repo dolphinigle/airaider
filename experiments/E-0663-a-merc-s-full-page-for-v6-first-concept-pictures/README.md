@@ -47,6 +47,13 @@ Haiku: every fact right on A to D (8 of 10 each); E 7 (Silvan's plate may read "
 - The page is at version `1798193668-0d74`. The face cut-outs needed the sheet's cyan divider line and the magenta fringe trimmed (`clean` in `mock/art.py`); v6's own cut must do the same.
 - **The next level's badge** at the top right is gone; the XP and Morale bars run the full width.
 
+**Round 4 (point 2412).** Same page, version `1798194021-deff`; its first tab now opens on Silvan, who has an epithet.
+- **Each skill's natural cap** (its stars': 2 a star + 10) stands small and grey after the level: 11/18. A 5-star skill has none and shows none.
+- **The epithet** stands in quotes under the name, from v5's pool and by its rule (a 5-star skill, a first skill at 20, or 20 years), so only Silvan and Thessa of the forty wear one. With more than one earned, a click changes it (point 1284: a list to switch between).
+- **In grey under the tags:** height, body type, Power. The injury's fee is grey inside the worst injury's tag (v5 bills the worst one next).
+- **The four faces** carry no names.
+- *Claude's:* the table's body types in plain words: bara Massive, hunk Muscular, musclegut Stout, bear Burly, thick Heavy. Height and body come from the unit table (E-0564), Power from v5's engine.
+
 ## Next
 
 The designer's word on the main screen; then relations and memories, the thrall's and the captive's page, the look side (redraws).

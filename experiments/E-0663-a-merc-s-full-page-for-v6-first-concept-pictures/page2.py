@@ -9,7 +9,7 @@ pack('art', sorted(f for f in os.listdir(D) if f not in big)); [pack(f'art-{k}',
 for f in ('people.js', 'sans.woff2', 'spectral.woff2'): shutil.copy(f'{H}/mock/play/{f}', O)
 open(O + '/merc.html', 'w').write(open(H + '/mock/play/merc.html').read().replace('<script src="people.js"></script>', '<script src="people.js"></script><script src="art.js"></script><script>window.PACKS = [0, 1, 2, 3].map(k => `art-${k}.js`)</script>'))
 R1 = [('m1-a', 'A'), ('m1-b', 'B'), ('m1-c', 'C, picked'), ('m1-d', 'D'), ('m1-e', 'Second side E'), ('m1-f', 'Second side F')]
-TABS = [('page', "A merc's page", [('merc.html', 'Ilyra')]), ('full', 'With everything', [('merc.html#full', 'The most a merc can have in v5')])]
+TABS = [('page', "A merc's page", [('merc.html#Silvan', 'Silvan')]), ('full', 'With everything', [('merc.html#full', 'The most a merc can have in v5')])]
 fr = lambda u, c: f'<figure><figcaption>{c}<button data-full aria-label="Full screen: {c}">Full screen</button></figcaption><iframe data-src="{u}" title="{c}" allowfullscreen></iframe></figure>'
 css = re.search(r'<style>(.*?)</style>', open(glob.glob(H + '/../E-0662*/page2.py')[0]).read(), re.S)[1]
 html = '''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>A mercenary's page</title>

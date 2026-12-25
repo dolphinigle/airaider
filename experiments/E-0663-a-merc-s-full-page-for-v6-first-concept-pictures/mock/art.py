@@ -4,6 +4,7 @@ from PIL import Image, ImageFilter
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(H); O = 'mock/play/art/'; V = '../../v5/public/img/'; A = glob.glob('../E-0650*/mock/art')[0] + '/'; B = glob.glob('../E-0657*/raw/art')[0] + '/'
 S = '/mnt/work/airaider/airaider-splash-v6/'; FX = '/mnt/work/airaider-splash/pages/fx/'; import numpy as np
 P = json.load(open('mock/people.json')); PT = json.load(open(FX + 'points.json')); used = {p['pid'] for p in P if p.get('pid')}; slug = lambda s: s.lower().replace(' ', '-').replace("'", ''); BA = dict(Melee=['single-weapon', 'two-handed-heavy', 'polearm', 'weapon-and-shield', 'dual-wield', 'unarmed'], Ranged=['bow', 'crossbow', 'throwing', 'firearm'], Magic=['fire', 'frost', 'lightning', 'dark', 'elemental'], Spirit=['holy', 'faith', 'spirit-nature', 'blood'])
+BODY = dict(bara='Massive', hunk='Muscular', musclegut='Stout', bear='Burly', thick='Heavy') # plain words for the table's body types
 import sys; FACES = 'faces' in sys.argv
 def icon(src, n, w=96):
     if not os.path.exists(O + n): im = Image.open(src).convert('RGBA'); im.thumbnail((w, w), Image.LANCZOS); im.save(O + n, quality=88)
@@ -21,7 +22,7 @@ for p in P:
     if not p.get('pid'):
         st = [slug(n) for k, n in p['traits'] if k == 'style']; want = (st + BA[p['main']]) if p['main'] in BA else [slug(p['main'])]; L = [s for s in PT if s.startswith(rg + '--') and 'thrall' not in s and s not in used and os.path.exists(f"{S}pics/{rg}/{s.split('--')[1]}.png")]
         p['pid'] = next((s for w in want for s in L if s.split('--')[1].rsplit('-', 1)[0] == w), None) or L[0]; used.add(p['pid'])
-    i, sk = p['pid'], p['pid'].split('--')[1]; J = json.load(open(f'{FX}cut/{i}.json')); p['f'] = {k: v['box'] for k, v in J['frames'].items()}; p['z'] = J['size']
+    i, sk = p['pid'], p['pid'].split('--')[1]; J = json.load(open(f'{FX}cut/{i}.json')); p['f'] = {k: v['box'] for k, v in J['frames'].items()}; p['z'] = J['size']; g = json.load(open(glob.glob('../E-0564*/tables')[0] + f"/{rg}/rows/{sk.rsplit('-', 1)[0]}.json")); r = next(y for y in (g if isinstance(g, list) else g['rows']) if y['id'] == sk); p['cm'] = r['heightCm']; p['body'] = BODY.get(r['body'], r['body'].capitalize())
     if not os.path.exists(f'{O}{i}.webp'):
         im = Image.open(f'{S}pics/{rg}/{sk}.png').convert('RGB'); x = edge(rg, sk); im.crop((0, 0, x, 1254)).save(f'{O}{i}.jpg', quality=86); im.crop((0, 0, x, 1254)).resize((60, 80), Image.LANCZOS).resize((240, 320), Image.BICUBIC).save(f'{O}{i}-b.jpg', quality=70)
         Image.open(f'{FX}cut/{i}.png').convert('RGBA').save(f'{O}{i}.webp', quality=86, method=4)
