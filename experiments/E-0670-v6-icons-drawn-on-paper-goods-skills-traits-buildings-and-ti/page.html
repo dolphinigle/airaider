@@ -1,0 +1,51 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Icons on paper</title>
+<meta name="claude:search" content="Concept pictures of a fantasy game's icons drawn on paper: sixteen icons in three ways of inking and painting, shown large and at play size on paper and on dark panels, building icons in three ideas, and nine work tiles. Tabs switch between the sets; a press on an icon enlarges it.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:wght@500;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#e4d5b4;--sheet:#f4ead3;--ink:#2e2013;--mut:#6a5337;--line:#a98f63;--night:#1c1a22}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 17px/1.5 Spectral,Georgia,serif;overflow-x:clip}
+main{max-width:1240px;margin:auto;padding:20px 16px 56px}
+h1{font-size:34px;line-height:1.05;margin:0 0 14px}h2{font-size:24px;line-height:1.15;margin:0}p{margin:4px 0 14px;max-width:68ch;color:var(--mut)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+nav a{padding:10px 18px;border:1.5px solid var(--line);border-radius:3px;color:var(--ink);text-decoration:none;font-weight:700}
+nav a[aria-current]{background:var(--ink);color:var(--sheet);border-color:var(--ink)}
+:focus-visible{outline:3px solid #a03c1e;outline-offset:2px}
+section[hidden]{display:none}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px}
+.sheet{background:var(--sheet);padding:20px;border-radius:3px 5px 4px 6px;box-shadow:0 2px 10px #5a3d1640}
+.g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.g3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+button{all:unset;cursor:zoom-in;display:block;text-align:center}button:focus-visible{outline:3px solid #a03c1e}
+button img{width:100%;display:block}button span{font-size:15px;color:var(--mut)}
+.use{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:0;margin:8px 0 30px}
+.use>div{padding:18px 20px;background:var(--sheet)}.use>.d{background:var(--night);color:#f3e9d3}
+.top,.row{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;font-weight:700}
+.top span,.row span{display:inline-flex;align-items:center;gap:5px}
+.row{gap:8px;margin-top:12px}.d hr,.use hr{border:0;border-top:1px solid #a98f6380;margin:12px 0 0}
+.s20{width:20px}.s28{width:28px}.s40{width:40px}.s64{width:64px}
+dialog{border:0;padding:24px;background:var(--sheet);box-shadow:0 8px 60px #000a;border-radius:4px;cursor:zoom-out}dialog img{width:min(80vw,80vh,640px);display:block}dialog::backdrop{background:#1c1408c0}
+</style></head><body><main>
+<h1>Icons on paper</h1><nav></nav>
+<section id="icons"><div class="three" id="w"></div></section>
+<section id="play-size" hidden><p>As they would stand on a screen: 28 pixels in the top line, then 20, 28, 40 and 64. The numbers are samples. On dark panels each icon has a thin rim of paper, as if cut out.</p><div id="u"></div></section>
+<section id="buildings" hidden><div id="b"></div></section>
+<section id="tiles" hidden><p>Work tiles seen from above, for the building screens.</p><div class="sheet"><div class="g3" id="t"></div></div></section>
+<dialog id="z"><img alt=""></dialog>
+</main><script>{
+const N=['Gold','Prestige','Morale','Terror','Smithing','Cooking','Melee','Alchemy','Bread','Planks','Potion','Boots','Brave','Strength','Weeks','Tile brush'],
+W=[['ic-a','A. Ink and watercolour','Nearest the end of the week screen.'],['ic-b','B. Colour woodcut','The same hand as the drawings behind the paper.'],['ic-c','C. Ink and solid paint','Stronger colours, harder shadows.']],
+$=q=>document.querySelector(q),im=(k,i,r,c)=>`<img class="${c}" src="i/${k}-${i}${r?'-r':''}.webp" alt="">`,
+B=(k,i,n)=>`<button data-z="i/${k}-${i}.webp" aria-label="Enlarge ${n}"><img src="i/${k}-${i}.webp" alt="" loading="lazy"><span>${n}</span></button>`;
+$('#w').innerHTML=W.map(([k,t,d])=>`<div class="sheet"><h2>${t}</h2><p>${d}</p><div class="g4">${N.map((n,i)=>B(k,i,n)).join('')}</div></div>`).join('');
+const part=(k,r)=>`<div class="top">${[['1,189',0],['97 / 124',1],['38 / 45',2],['12',3],['6',14]].map(([v,i])=>`<span>${im(k,i,r,'s28')}${v}</span>`).join('')}</div><hr>`+[20,28,40,64].map(s=>`<div class="row">${(s==64?[4,6,8,12]:s==40?[4,5,6,7,8,12]:[4,5,6,7,8,9,10,11,12,13]).map(i=>im(k,i,r,'s'+s)).join('')}</div>`).join('');
+$('#u').innerHTML=W.map(([k,t])=>`<h2>${t}</h2><div class="use"><div>${part(k,0)}</div><div class="d">${part(k,1)}</div></div>`).join('');
+const H=['Farm','Smithy','Tavern','Prison'];
+$('#b').innerHTML=['1. A small house','2. A tiny room with its front open','3. One object'].map((t,r)=>`<div class="sheet" style="margin-bottom:20px"><h2>${t}</h2><div class="g4" style="margin-top:10px;max-width:820px">${H.map((n,c)=>B('bld',r*4+c,n)).join('')}</div><div class="row">${H.map((n,c)=>im('bld',r*4+c,0,'s28')).join('')}&emsp;${H.map((n,c)=>im('bld',r*4+c,0,'s40')).join('')}&emsp;${H.map((n,c)=>im('bld',r*4+c,0,'s64')).join('')}</div></div>`).join('');
+$('#t').innerHTML=['Carrots','Wheat','Flax','Anvil','Grindstone','Armour','Bread','Soup','Cheese'].map((n,i)=>B('tile',i,n)).join('');
+const T=[['icons','Three ways'],['play-size','At play size'],['buildings','Buildings'],['tiles','Work tiles']];
+$('nav').innerHTML=T.map(([i,n])=>`<a href="#${i}">${n}</a>`).join('');
+const go=()=>{const h=T.some(t=>t[0]==location.hash.slice(1))?location.hash.slice(1):'icons';T.forEach(([i])=>$('#'+i).hidden=i!=h);document.querySelectorAll('nav a').forEach(a=>a.hash=='#'+h?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))};
+addEventListener('hashchange',go);go();
+document.addEventListener('click',e=>{const b=e.target.closest('[data-z]');if(b){$('#z img').src=b.dataset.z;$('#z').showModal()}else if(e.target.closest('dialog'))$('#z').close()});
+}</script></body></html>
