@@ -1,0 +1,81 @@
+"""One icon for each of v6's 265 relics (D-1103 point 2614): the first of each eight in table.json, and the 2-star Painting.
+python3 icons.py plan        deals them four to a sheet -> icons.json, prompts/ic-NN.txt, jobs-icons.txt (once; never dealt again)
+python3 api.py jobs-icons.txt [ic-01 ..]
+python3 icons.py cut [NN ..] sheets -> raw/icons/EFFECT-STAR-N.png, and the code checks
+python3 icons.py look [NN ..] Haiku names each icon blind, then compares it with its look -> raw/icons/look.json"""
+import collections, json, os, random, re, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor, ProcessPoolExecutor
+os.chdir(os.path.dirname(os.path.abspath(__file__))); import style
+T = {f'{r[0]}-{r[1]}-{r[2]}': r for r in json.load(open('table.json'))['rows']}; O = 'raw/icons'; os.makedirs(O, exist_ok=True)
+DEMO = ['morale-2-1', 'hp-3-1', 'intelligence-4-1', 'crafting-5-1', 'arena-2-1', 'artistry-3-1', 'farm-4-1', 'ranged-5-1', 'scribes-room-2-1', 'training-hall-3-1', 'survival-4-1', 'constitution-5-1']  # demob-0 .. 11
+AGAIN = {'intelligence-4-1', 'ranged-5-1', 'constitution-5-1'}  # look changed since the demo
+ALL = [i for i, r in T.items() if r[2] == 1] + ['arena-2-5']; KEEP = {i: n for n, i in enumerate(DEMO) if i not in AGAIN}
+FRAME = '''Each relic is one whole object, old and used, turned so that its outline alone shows what it is and what it does. Long thin things lie slantwise. Each is drawn as one single joined piece with a clean outer edge and empty space all around it. Any writing on it is a few plain wavy lines. Only the four relics themselves, nobody holding or wearing them, no frames round them, no cast shadows on the ground. Everything around the objects is fully transparent.'''
+def text(L): t = style.text('wood', L); return t[:t.index('Each relic is one whole object')] + FRAME
+def low(s): return s.rstrip('.')[0].lower() + s.rstrip('.')[1:]
+def plan():
+    assert not os.path.exists('icons.json'), 'dealt already'; r = random.Random(2614); L = [i for i in ALL if i not in KEEP]; word = lambda i: T[i][3].split()[-1].lower()
+    for t in range(5000):
+        by = collections.defaultdict(list); [by[T[i][1]].append(i) for i in L]; [r.shuffle(v) for v in by.values()]; q = [i for k in zip(*[(by[s] + [None] * 9)[:67] for s in (2, 3, 4, 5)]) for i in k if i]; S = [q[n:n + 4] for n in range(0, len(q), 4)]
+        for _ in range(400):  # swap the clashing ones away
+            bad = [n for n, s in enumerate(S) if len({T[i][0] for i in s}) < 4 or len({word(i) for i in s}) < 4 or len({T[i][7] for i in s}) < 4]
+            if not bad: break
+            a, b = bad[0], r.randrange(len(S)); x, y = r.randrange(4), r.randrange(len(S[b])); S[a][x], S[b][y] = S[b][y], S[a][x]
+        else: continue
+        break
+    else: sys.exit('no deal')
+    [r.shuffle(s) for s in S]; json.dump({f'ic-{n + 1:02}': s for n, s in enumerate(S)}, open('icons.json', 'w'), indent=0); print(len(S), 'sheets', len(L), 'icons', len(KEEP), 'kept')
+    write()
+def write():
+    S = json.load(open('icons.json'))
+    for k, s in S.items(): open(f'prompts/{k}.txt', 'w').write(text([low(T[i][6]) for i in s]))
+    open('jobs-icons.txt', 'w').write(''.join(f'{k} 1536x1536\n' for k in S))
+def cut(a):
+    import numpy as np; from PIL import Image; from scipy import ndimage as N
+    k, ids = a; f = f'raw/pics/{k}.png'
+    if not os.path.exists(f): return f'{k} NOT DRAWN'
+    A = np.asarray(Image.open(f).convert('RGBA')).copy(); al = A[..., 3]; h, W = al.shape; out = []; e = int((np.r_[al[0], al[-1], al[:, 0], al[:, -1]] > 60).sum())
+    if e: out.append(f'EDGE {e}')
+    if (al < 8).mean() < .3: out.append(f'clear only {(al < 8).mean():.2f}')
+    l, n = N.label(N.binary_dilation(al > 40, iterations=3)); Y, X = np.indices(l.shape); quad = (Y > h / 2) * 2 + (X > W / 2); cnt = np.stack([np.bincount(l.ravel(), (quad == q).ravel(), n + 1) for q in range(4)]); own = cnt.argmax(0); tot = cnt.sum(0)
+    for j in range(1, n + 1):
+        if tot[j] > 3000 and cnt[own[j], j] / tot[j] < .97: out.append(f'part of {ids[own[j]]} reaches over: {cnt[own[j], j] / tot[j]:.2f}' + (' JOINED' if cnt[own[j], j] / tot[j] < .8 else ''))
+    for q, i in enumerate(ids):
+        js = [j for j in range(1, n + 1) if own[j] == q and tot[j] > 150]
+        if not js: out.append(f'{i} EMPTY'); continue
+        m = A.copy(); m[~np.isin(l, js)] = 0; p = Image.fromarray(m, 'RGBA'); p = p.crop(p.getbbox()); p.save(f'{O}/{i}.png')
+        if max(p.size) < 380: out.append(f'{i} SMALL {p.size}')
+        big = sorted((tot[j] for j in js), reverse=True); rest = sum(big[1:]) / sum(big)
+        if len(js) > 1 and (rest > .06 or len(js) > 5): out.append(f'{i} in {len(js)} parts, {rest:.2f} apart')
+    return f'{k} ' + ('ok' if not out else '; '.join(out))
+def page():
+    import base64, io; from PIL import Image; M = collections.defaultdict(dict)
+    for i in ALL:
+        f = f'raw/style/demob-{KEEP[i]}.png' if i in KEEP else f'{O}/{i}.png'
+        if not os.path.exists(f): print('no picture', i); continue
+        p = Image.open(f).convert('RGBA'); p.thumbnail((420, 420), Image.LANCZOS); b = io.BytesIO(); p.save(b, 'webp', quality=82); M[T[i][1]][i] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
+    for s, d in sorted(M.items()): json.dump(d, open(f'raw/page/icons-{s}.json', 'w')); print(s, len(d), os.path.getsize(f'raw/page/icons-{s}.json') // 1000, 'kB')
+def haiku(p, imgs):
+    d = os.path.abspath(O); o = subprocess.run(['/home/irvan/.local/bin/claude', '-p', '--model', 'haiku', '--tools', 'Read', '--allowedTools', 'Read', '--no-session-persistence', '--setting-sources', '', '--add-dir', d], input=p + '\nThe pictures, read every one: ' + ' '.join(f'{d}/{i}' for i in imgs), capture_output=True, text=True, timeout=170, cwd=d); return o.stdout
+def look(a):
+    from PIL import Image; k, ids = a; F = []
+    for q, i in enumerate(ids):  # on card paper, at a middling size
+        p = Image.open(f'{O}/{i}.png'); p.thumbnail((300, 300), Image.LANCZOS); b = Image.new('RGB', (340, 340), (243, 234, 214)); b.paste(p, ((340 - p.width) // 2, (340 - p.height) // 2), p); f = f'v-{k}-{q + 1}.png'; b.save(f'{O}/{f}'); F.append(f)
+    names = haiku('Each picture shows one object from a fantasy game. Say what each one is. Answer with four lines only, "1: ..." to "4: ...", each at most eight words, naming the object.', F)
+    judge = haiku('Four icons of a fantasy game, each with what it should show:\n' + '\n'.join(f'{q + 1}: {T[i][3]}. {T[i][6]}' for q, i in enumerate(ids)) + '\nIs each the right object, whole and well drawn? Small missing details are fine. Look for: the wrong object, a broken or impossible shape, a part cut off, two objects run together, a stray piece of something else, readable letters or numbers, a hand or person that does not belong. Answer with four lines only: "1: ok" or "1: BAD, what is wrong in one short sentence".', F)
+    g = lambda t: {int(m[1]): m[2].strip() for m in re.finditer(r'^\W*([1-4])\W+(.+)$', t, re.M)}; a, b = g(names), g(judge); return {i: [a.get(q + 1, '?'), b.get(q + 1, '?')] for q, i in enumerate(ids)}
+if __name__ == '__main__':
+    c, only = sys.argv[1], sys.argv[2:]
+    if c == 'plan': plan()
+    elif c == 'page': page()
+    else:
+        S = [(k, s) for k, s in json.load(open('icons.json')).items() if not only or k[3:] in only]
+        if c == 'write': write()
+        if c == 'cut':
+            with ProcessPoolExecutor(3) as ex: [print(o) for o in ex.map(cut, S)]
+        if c == 'look':
+            f = f'{O}/look.json'; D = json.load(open(f)) if os.path.exists(f) else {}
+            with ThreadPoolExecutor(8) as ex: [D.update(o) for o in ex.map(look, S)]
+            json.dump(D, open(f, 'w'), indent=0)
+            for _, s in S:
+                for i in s: print(i, '|', T[i][3], '|', D[i][0], '|', D[i][1])

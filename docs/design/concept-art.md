@@ -453,11 +453,12 @@ In both, the tiny building icons on the chips are the painter's own: use the gam
 - **Over the people:** the game's unit selector, icon filters and one sort button (pts 2007, 2014, 2338). It sorts by who gains most first (v5's `relicPower` over what they wear, never shown as a number); also by level, any attribute, any skill.
 - **Relic cards** are the approved merc cards' style: cream parchment, the rarity's painted band and wash, striped for a "+" (pts 2094, 2099, 2338); rarity is never a word (pt 994).
 - **Picking a person** sorts the relics by what each gives them, its bonuses lit or faded. A relic can also be dragged onto a person.
-- **The relic type is reworked, and relics have no AI call** (pts 2588, 2591, 2595; replaces pts 2335 and 2355). v5's six Types and 34 subtypes are gone: no rule reads them. Every relic is written whole offline: its **type** (a plain name for what it is, as "Enchanted Cooking Pot"), its **name**, its **story** of one or two sentences and its **icon**, a colour woodcut (pt 2584). The game shows them as they are; v5's relic call (`ai/prompts/relic.ts`) is not carried over.
-  - **The table:** two relics for each of the 66 effects at each of 2, 3, 4 and 5★, 528 in all.
+- **The relic type is reworked, and relics have no AI call** (pts 2588, 2591, 2595; replaces pts 2335 and 2355). Every relic is written whole offline: its **type** (a plain name for what it is, as "Enchanted Cooking Pot"), its **name**, its **story** of one or two sentences and its **icon**, a colour woodcut (pt 2584). The game shows them as they are; v5's relic call (`ai/prompts/relic.ts`) is not carried over.
+  - **The table:** eight relics for each of the 66 effects at each of 2, 3, 4 and 5★, 2,112 in all (pt 2601). **v6 draws and uses the first of each eight,** 264, and one 2★ Painting for the gift events; the other seven are drawn later (pt 2614). The icons: E-0660 `raw/icons/final/EFFECT-STAR-N.png`, cut out, full size.
+  - **Keep the type in the game's data and on the card** (pt 2614), as "Training Dummy" under "Baron Strawbelly": an AI may later write new flavour text for a relic, and the type tells it what the thing is.
   - **Which effect:** the relic's bonus with the highest star; if several share it, the rarest of them.
   - **Which star:** the relic's own; a half star uses the star below, a 1★ relic the 2★ ones.
-  - **Which of the two:** one the company does not hold already, else either (*Claude's*).
+  - **Type and subtype are hidden tags** (pt 2601): each relic carries one of v5's 34 subtypes (pt 727), chosen after it was written, and that subtype's Type. Only events read them, to hand over "a sword" or "a map"; the player sees neither.
   - **A rerolled relic turns into a new thing.** One given a bonus by an exalt orb stays the same thing (*Claude's*).
   - Where it stands: [E-0660](../../experiments/E-0660-relic-subtypes-for-v6-the-table-of-concrete-things-and-four-/README.md) "START HERE".
 
