@@ -35,7 +35,7 @@ The designer (D-1103 point 2353): the relic subtypes are designed next, before l
 
 **Next:** "START HERE" below.
 
-## The effects for v6 (points 2558 to 2591): START HERE
+## The effects for v6 (points 2558 to 2595): START HERE
 
 **Settled by the designer:**
 - **Value 1★:** the 21 skills, +0.5 level a star.
@@ -60,10 +60,17 @@ For v6's builder: the Reliquary multiplies every effect (up to x1.3), so Prodigy
 - **Seen (Haiku):** no paste faults or broken relics. All twelve cel relics together score 6: it finds the tapestry, the ruby and the folding screen still soft and without outlines.
 - Cost of the style rounds: about $2.
 
-**The relics to write and draw (points 2588, 2591, the designer's):** the six Types and the subtypes are gone; nothing read them. Instead the offline AI writes, for every effect at 2, 3, 4 and 5★, **two relics: a type** (a plain generic name such as "Enchanted Cooking Pot") **and its look**, the concept its icon is drawn from. The in-game AI gets the type, so it knows what the thing is, and writes the flavour text.
+**The relics to write and draw (points 2588, 2591, the designer's):** the six Types and the subtypes are gone; nothing read them. Instead the offline AI writes, for every effect at 2, 3, 4 and 5★, **two relics: a type** (a plain generic name such as "Enchanted Cooking Pot") **and its look**, the concept its icon is drawn from. **Since point 2595 the name and the story are written offline too, and the game has no relic AI call.**
 - **How many:** 66 effects x 4 stars x 2 = 528 icons, 132 sheets of four, about $12 with redraws. With buildings sharing their skill's: 34 x 4 x 2 = 272, 68 sheets, about $6.
-- *Claude's proposals, not answered:* all 66 apart; the higher the star, the finer the thing; a half star takes the star below and a 1★ relic the 2★ icons; a relic with several bonuses takes the thing of its rarest one when it is made; a rerolled relic turns into a new thing.
+- **Settled (point 2595):** all 66 apart; a half star takes the star below and a 1★ relic the 2★ ones; the thing follows the bonus with the highest star, then the rarest; a rerolled relic turns into a new thing.
 - E-0553's 136 gift events that name a relic's kind ("a sword", `deals-gifts.jsonl`) find it by the type's words.
-- Next: three effects written in full for the designer (24 relics), one test sheet, then the rest; then the relic share (R72) again on paper. `table.txt` (300 draft things) is stock. Subtype plans before this: points 2575, 2587.
+- **The demo is approved ("yes looks good").** Twelve relics on the page's first tab, Demo: `demo.py prompts`, `api.py jobs-demo.txt`, `cutst.py demo demofix`, `demo.py text` (Haiku as the in-game AI: type, effect, quality and a dealt theme only), `demo.py page`. Four sheets, $0.31.
+  - **The name must end with what the thing is.** With "its own name" Haiku called the pot a ladle and the spice rack a pepper mill.
+  - **Deal each relic a loose theme** (v5's `themes.json`); without one five or six of twelve stories were a siege.
+  - **An ornate thing needs its use in the picture:** an empty golden platter read as a mirror frame, with a roast boar on it as a platter. The golden pitchfork still reads a little as a trident (Haiku).
+  - Loose floating bits stray into the next quarter when the sheet is cut: ask for one joined object.
+- **THE PLAN (shown to the designer, waiting for a yes):** (1) an effect sheet, one line an effect: its things, and what keeps it apart from its neighbours (Smithing, Smithy, Weapon Room); (2) the list of all 528 types alone, planned side by side, checked and read; (3) names, stories and looks for them; (4) the designer reads the table on the page; (5) five sheets drawn and looked at, then the other 127. About $12.
+- **Variety checks by code:** the eight things of an effect all different, the two of a pair different kinds of object; no object more than 5 times in 528; every kind the 136 gift events name (E-0553) at every star; names unique; no word, owner, place or event ("siege", "winter") in more than a few; lengths; no digits, colours or game words in a story; restraints iron, rope, hide or wood. **By a fresh reader:** each story makes sense, the thing suits its effect, a 5★ is grander than a 2★. **Pictures:** transparent, one piece, nothing at an edge by code; right thing at a glance by Haiku.
+- Then the relic share (R72) again on paper. `table.txt` (300 draft things) is stock. Subtype plans before this: points 2575, 2587.
 
 **The page:** https://claude.ai/artifact/ANrUnFmrj5a6UTJdu9sHTN, first tab Effects for v6 (`ideas.json`, `effects.mts`, `page.html`; to update: copy `page.html` to `raw/page/index.html`, run `effects.mts` from v5/, `check.cjs`, then `publish_files` with index.html, effects.json and ideas.json). Folder 1 is behind main: work in `tools/code-checkout.sh` with `sparse-checkout add` of E-0660 and E-0648's `tiers.txt`.
