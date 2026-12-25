@@ -4712,4 +4712,10 @@ Next: the remaining concept art (concept-art.md section 7).
 2402. **The enemies' sprite sheets wait for the final phase (2026-12-25, the designer; E-0654).** On the three sample sheets, verbatim: "ok looks fine. dont make it, i'll do it later when we are the final phase. pls just record the isntructions and save." So the three are accepted, and nothing more is drawn for the enemies until the designer says so. The steps are in E-0654 [HOWTO.md](../../experiments/E-0654-the-enemy-concept-table-35-factions-96-enemies-each-one-writ/HOWTO.md): `rest.py` makes ready what is not drawn, Codex or the API draws it, `keep.py` collects it (FT-121). *Claude's:* the splashes not drawn yet wait with them, instead of starting by themselves at the Codex reset (point 2378).
 
 2403. **The Prestige screens are accepted; the AI painting is a romantic oil (2026-12-25, the designer, on E-0662 round 5).** Verbatim: "ok pick romantic oil. then ettle ave and record, thee concept arts work. then whats next". The menu, the small step's popup and the major tier are concept art now: `docs/img/concept-art/prestige/`, notes in [concept-art.md](../design/concept-art.md), FT-122 (build them) and FT-120 (the AI painting, one style).
+
 2404. **A merc's own page is the next concept art (2026-12-25; E-0663).** On Claude's list of what is left to concept, the designer, verbatim: "lets continue concept art. merc full page is good idea. go on and creat the initial concept arts, but do check v5 first for what infos are needed ther." Round 1: four layouts of the page and two of its second side (people and memories), https://claude.ai/artifact/V3JDYk6TTZHFVVDe7s8ad8.
+
+2405. **Tier 6's fort: emerald marble and mithril as accents on pale stone (2026-12-25, the designer, picking the third of E-0659 round 17's drawings).** Verbatim: "as asccents is the best."
+    - *Claude's:* with tiers 1 to 5 accepted (pt 2396), all six forts are settled.
+
+2406. **Tiers 1 to 5 are drawn from scratch too, the way of tier 6's accepted picture (2026-12-25, the designer).** Verbatim: "can you do the same for all the others. that "from scratch" image is the best." and "so from scratch all of them"
