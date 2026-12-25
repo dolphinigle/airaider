@@ -5008,3 +5008,11 @@ Next: the remaining concept art (concept-art.md section 7).
 2520. **A paper of changing length has its art along the bottom only (2026-12-25, the designer; E-0669).** Verbatim: "some of these papers have variable length. for those, just make the art at the bottom only".
 
 2521. **The four level 2 samples are accepted, and the other 49 pictures drawn (2026-12-25, the designer; E-0553).** Verbatim: "the events look good", on the four samples with the offer of the other 49 for about $2.10; *Claude's reading:* a yes to both. All 53 cost $2.30. Haiku found no wrong limb; in three (n0145-4, n0263-4, n0379-4) it found the captives' or thralls' clothes neater than ragged, left as they are for the designer to judge.
+
+2522. **The end of the week: the left and right papers have their woodcut behind the facts, over the whole paper (2026-12-25, the designer; E-0669).** Verbatim, on the three drawn versions: "the left ones, gold etc, is not good, because the images are consuming space. for those, i think best just make them into woodchip behidn the info."; "same witht he right ones". For those papers this replaces the standing art of point 2519. *Claude's:* the quest's own painting stays, it is a fact.
+
+2523. **Version A's papers: plain handmade sheets (2026-12-25, the designer; E-0669).** Verbatim: "A is best. B and C are too busy". So thick handmade paper with soft, slightly uneven edges, each sheet its own light tone; no printed borders, no scrolls or tags.
+
+2524. **v6's icons look drawn on paper, like version A's (2026-12-25, the designer; E-0669).** Verbatim: "btw pls add note, i think for icons, we want the artstyle of icons in A. the "looks like drawn on paper" style"; "since our UI is "paper based" it shoud fit the most". The model: `docs/img/concept-art/paper/icons-on-paper.jpg`; ui-language.md principle 13; the work is FT-129.
+
+2525. **v6's font: one like version A's lettering, to be found later (2026-12-25, the designer; E-0669).** Verbatim: "you should also find a font similar to A eventually". In FT-129.
