@@ -1,5 +1,5 @@
 """The drawings behind the paper screens, one black ink on white, in the words of E-0667's compose2.py. Writes prompts/dr-*.txt and jobs.txt"""
-import os
+import glob, os
 os.chdir(os.path.dirname(os.path.abspath(__file__)))
 END = '''
 
@@ -179,6 +179,14 @@ REL = ('the list of people at the right, with the small count, sort and filter b
 P['sel-relic1'] = SEL % (REL[0], REL[1], REL[2] % '', REL[3])
 P['sel-relic2'] = SEL % (REL[0], REL[1], REL[2] % '; the chosen person\'s row, Silvan\'s, lies on a soft gold wash with a gold ink outline', REL[3])
 for k, f in dict(quest='screens/quest-2-assignment', relic1='relics/relic-page-1-relic-picked', relic2='relics/relic-page-2-person-picked').items(): REF['sel-' + k] = f'raw/look/before-{k}.jpg raw/pics/dr-b3.png'
+# the first two relic lists lost what their colours say (thrall, rarity, main skill, sorted by): the rows spelled out from E-0657's own prompts
+def rows(f):
+    t = open(glob.glob('../E-0657*/prompts/' + f)[0]).read(); a = t.index('The rows from the top:') + 23; t = t[a:t.index('Every person is a grown adult', a)].strip()
+    for x, y in (('dark brown row', 'on the bare paper'), ('steel-blue row', 'on a clear pale slate-blue wash from edge to edge of the row'), ('portrait frame', 'thick painted portrait frame in'), (' (framed in gold) (white outline)', ' (on a gold wash in a thick gold frame, with a second dark ink outline round it)'), ('(framed in gold)', '(on a gold wash in a thick gold frame)'), ('this row is the chosen one, with a white outline', 'this row is the chosen one, on a soft gold wash with a thick dark ink outline')): t = t.replace(x, y)
+    return t
+for k, f in dict(relic1='c4-relic-b.txt', relic2='c4-person-b.txt').items():
+    P['sel2-' + k] = (SEL % (REL[0], REL[1], REL[2] % '' + '\n\nThe colours of the rows carry meaning and stay, translated to ink and paint on paper. A row on a pale slate-blue wash is a thrall. The thick painted frame round each portrait is the person\'s rarity: warm grey, green, rich blue or amber gold, strong and matte. A chip in a gold frame is the person\'s main skill. The rows from the top, exactly as in the first picture:\n' + rows(f), REL[3])).replace(' and have no dark or blue ground of their own', '')
+    REF['sel2-' + k] = REF['sel-' + k]
 if __name__ == '__main__':
     for k, t in P.items(): open(f'prompts/dr-{k}.txt', 'w').write(t)
     open('jobs.txt', 'w').writelines(f'dr-{k} {REF.get(k, "")}'.strip() + '\n' for k in P)
