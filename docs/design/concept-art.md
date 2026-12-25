@@ -25,6 +25,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | Screens: the fort (the busy fort in two rows and in one row, the goods expanded, the starter fort) | `screens/fort-1..4-*.jpg` (4) | final pt 2079, rarity cards pt 2107 (pts 2063-2077) | [E-0624](../../experiments/E-0624-fort-screen-concept-art-for-v6-the-hold-s-main-screen-with-i/README.md) finals | Fort screen, final, on the Quest concept art page |
 | Screens: mid-quest (a fight, a curio check, the boss appearing, its defeat in two freeze frames, the move cut-in, a merc speaking) | `screens/midquest-1..7-*.jpg` (7) | pts 2126, 2128 (pts 2117-2127) | [E-0633](../../experiments/E-0633-mid-quest-interface-concept-art-for-v6-the-quest-pictures-wi/README.md) finals | Mid-quest interface, final, on the Quest concept art page |
 | Screens: the end of the week (a merc company, a thrall company) | `screens/week-1-merc-company.jpg`, `screens/week-2-thrall-company.jpg` (2) | pts 2167, 2529 (pts 2130-2166, 2517-2527) | On paper: [E-0669](../../experiments/E-0669-the-paper-theme-for-v6-who-stays-the-end-of-the-week-the-goo/README.md); the content: [E-0636](../../experiments/E-0636-end-of-week-screen-concept-art-for-v6-several-layouts-from-s/README.md) round 10 | The clickable mock and its Pictures tab: https://claude.ai/artifact/WyEUKv1y1bVtdzX2YnXSNR |
+| Screens: Morale and Terror, on paper | `screens/mood-1-morale.jpg`, `screens/mood-2-terror.jpg` (2) | pt 2555 (pts 2495, 2526, 2544, 2548, 2552) | [E-0667](../../experiments/E-0667-morale-and-terror-screens-for-v6-first-concept-pictures/README.md) | [Morale and Terror](https://claude.ai/artifact/JxHrWgfgreqRKdfMoDPQmd) |
 | Screens: every kind of building (15), and the units' rooms and cells (6 sheets) | `screens/building-1..15-*.jpg`, `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | pt 2210 (pts 2174-2208) | [E-0642](../../experiments/E-0642-building-screen-for-v6-several-layouts-as-a-clickable-mock-a/README.md) rounds 11, 14, 18 | The clickable mock and its drawn pictures: https://claude.ai/artifact/NbPG2x5Vwpq4koMXVjFXqn |
 | Rooms painted empty, with the sprites set in by their feet points: the Library, the Tavern, the Torture Chamber, the Handlers' Hall | `rooms/room-*.jpg` (4) | the Library pt 2322; the other three pt 2337, "ESPECIALLY the torture chamber" | [E-0651](../../experiments/E-0651-place-art-pilot-five-rooms-from-their-concept-lines-one-a-ki/README.md) rounds 24, 27, 28; the way of drawing: [place-art.md](place-art.md) | Room samples: https://claude.ai/artifact/PKphysBF8zMGtkn2DPH1HQ |
 | v6 rooms from the new one-sentence concepts, each empty and with its people. Tier 3: the Minstrels' Taproom, the Well-Run Contracts Office, the Master Mage's Study, the Comfortable Captive Yard (a balcony), the Iron Prison (behind its bars). Underground: the Stone Dock (tier 2), the Captive Grounds (tier 4) | `rooms/t3-{minstrels-taproom,contracts-office,mage-tower,captive-yard,prison}-{empty,people}.jpg`, `rooms/t2-dock-underground-*`, `rooms/t4-captive-yard-underground-*` (14) | pt 2488, "all of them look good"; the study pt 2492; the last four pt 2532, "rooms are very rich now, very good" | [E-0648](../../experiments/E-0648-place-art-one-concept-line-for-each-of-the-53-buildings-side/README.md) | [Room concept samples](https://claude.ai/artifact/SawwujcZJRtiKL6V4tRMkD) |
@@ -236,6 +237,23 @@ The screen after End Week, for v6, designed from scratch and settled on a clicka
 | `screens/week-2-thrall-company.jpg` | **Holds for what a company with thralls shows and where; its look follows week-1.** Week 57: four level-ups, two lone skill rises, two held back; a quest won with one merc injured, two side quests, Control and Defiance, two captives; ore running out. Off: Orsa the orc looks like an elf, Ember lacks her dragonkin features, the Tailor's tile shows a chest for rags. |
 
 In both, the building tiles are rooms seen from the front.
+
+### Morale and Terror (2): notes for the v6 implementor (FT-131)
+
+Accepted (D-1103 point 2555). Both pictures are drawn from the working screens, so everything stands where the code puts it: open [the page](https://claude.ai/artifact/JxHrWgfgreqRKdfMoDPQmd) and click; the code is `mock/play/mood.html` in [E-0667](../../experiments/E-0667-morale-and-terror-screens-for-v6-first-concept-pictures/README.md) (`#morale`, `#morale-late`, `#morale-start`, `#terror`, `#terror-late`, `#terror-start`).
+
+| Picture | Shows |
+|---|---|
+| ![Morale](../img/concept-art/screens/mood-1-morale.jpg) `screens/mood-1-morale.jpg` | Morale in the middle of the game: 20 mercs, four held back |
+| ![Terror](../img/concept-art/screens/mood-2-terror.jpg) `screens/mood-2-terror.jpg` | Terror: 14 thralls, three held back, Control against Defiance |
+
+- **Top row:** average now and after this week, the bar with the levels it is enough for, what else adds or takes (friends and good moods, traits and bad moods, relics), the eye button.
+- **Every good of every need** (pt 2496 and before it v5's items), a row a need, in columns by tier. On: full colour and what it gives; some people only: amber, "10/20"; off: pale, a crossed circle; out of stock: red stripes and 0; locked: pale, dashed, a padlock. **The eye button hides the locked ones** and the plates grow; its number says how many are locked.
+- **A press on a good** opens it: its stock, building and tier; everyone, nobody, or face by face, and what newcomers get. A locked one leads to its building.
+- **Right:** first who is held back, as horizontal cards with the wood carving (pt 2545), the bar and what is missing; then everybody by level.
+- **Terror has Control against Defiance** above its three needs: the tug of war, the three guard places, the share in percent. Short, every thrall's Terror falls by that share.
+- **The woodcut stands behind the top row and in the empty space under the people only** (pt 2548), because goods here are greyed out; the rest is plain paper. The two drawings: E-0667 `raw/pics/w-tavern2.png`, `w-yard2.png`.
+- *In the pictures only:* the numbers are one example. *Claude's:* +2 a good for a merc, +3 for a thrall (v5 +2, +3.3); v5's spending level of a good is left out.
 
 ### The building screens (15), the rooms and the cells
 

@@ -5072,3 +5072,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2551. **The wood carving is for horizontal cards, not for a square picture (2026-12-25, the designer).** The small square of the relic a person carries, on the relic page, has none: Claude had put it there from point 2546 by mistake, and it is out again. Point 2546 means the relic's horizontal card on a unit's own page.
 
 2552. **Morale and Terror look good; their concept art is drawn from the working screens (2026-12-25, the designer; E-0667).** "morale and terror loosk good. draw concept art them."
+
+2555. **Morale and Terror are accepted as concept art and saved (2026-12-25, the designer; E-0667).** Verbatim: "yes very good. save and record them." `docs/img/concept-art/screens/mood-1-morale.jpg`, `mood-2-terror.jpg`; notes for v6 in concept-art.md, the build is FT-131.
