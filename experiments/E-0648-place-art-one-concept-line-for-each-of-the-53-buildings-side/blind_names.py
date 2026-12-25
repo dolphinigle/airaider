@@ -2,11 +2,11 @@
 import json, os, random, re, shutil, subprocess, sys, tempfile, pathlib
 from concurrent.futures import ThreadPoolExecutor
 H = pathlib.Path(__file__).resolve().parent
-def load():
+def load(f=H/'tiers.txt'):
     B, k = [], None
-    for l in (H/'tiers.txt').read_text().splitlines():
+    for l in pathlib.Path(f).read_text().splitlines():
         if l.startswith('== '): k = l[3:]
-        elif l.startswith('= '): now, what, where, front, bg = [x.strip() for x in l[2:].split('|')]; B.append(dict(kind=k, now=now, what=what, where=where, front=front, bg=bg, t=[]))
+        elif l.startswith('= '): now, what, where, front, bg = [x.strip() for x in l[2:].split('|')]; now, _, name = now.partition(' > '); B.append(dict(kind=k, now=now, name=name or None, what=what, where=where, front=front, bg=bg, t=[]))
         elif re.match('[1-6] ', l): B[-1]['t'].append(tuple(x.strip() for x in l[2:].split(' | ')))
     return B
 def ask(q):
@@ -14,7 +14,7 @@ def ask(q):
     r = subprocess.run([shutil.which('claude'), '-p', '--model', 'haiku', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config'], input=q, capture_output=True, text=True, timeout=280, env=env, cwd=tempfile.gettempdir()).stdout
     return json.loads(r[r.index('{'):r.rindex('}')+1])
 if __name__ == '__main__':
-    B = load(); R = random.Random(int((sys.argv+['', '1'])[2] or 1)); mode = sys.argv[1]
+    B = load(*sys.argv[3:4]); R = random.Random(int((sys.argv+['', '1'])[2] or 1)); mode = sys.argv[1]
     if mode == 'which':
         L = [(i, n) for i, b in enumerate(B) for n, _ in b['t'][1:]]; R.shuffle(L); parts = [L[i::4] for i in range(4)]
         head = 'A fantasy mercenary fort has these buildings:\n'+'\n'.join(f"{i+1}. {b['t'][0][0]}: {b['what']}" for i, b in enumerate(B))+'\n\nWhen a building is upgraded it gets a new name. For each name below say which building it is. Answer only with JSON: {"name": building number, ...}\n\n'

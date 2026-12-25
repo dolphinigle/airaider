@@ -35,6 +35,8 @@ First draft, 53 lines. The designer dropped the "thing seen first" column and th
 
 **Descriptive names** (pt 2413): about half of the names rewritten ("Lion Gate": "idk what lion gate means"). The same two blind reads: 240, then 243 of 265 after eight more changes; in order 222 of 318 (197 before). The page marks every name against v5 (`today.tsv`, from `names.ts`): 146 changed, 105 new, 10 moved from another tier, 57 the same; 15 buildings renamed. The lesson: Haiku could place the poetic names too, so a blind read does not catch a name that means nothing to a player; ask whether the name alone tells what is in the room.
 
+**One building all the way up** (pt 2417: "arena -> asnd arena???", the Salon "egregrious"). All 53 ladders redone (the pattern: a humble start, the plain name, castle or master, grand, royal, legendary); a building's own name now stands apart from its tier names (`today's name > building's name` in `tiers.txt`). A Haiku read of "which of two neighbors is the upgrade" was tried on a draft and dropped: it called most pairs unclear, even Grand Tavern to Royal Tavern.
+
 ### Remaking the page
 
 The page belongs to the Claude account that made it (the designer switches account on or after 2026-12-25). On another account:
