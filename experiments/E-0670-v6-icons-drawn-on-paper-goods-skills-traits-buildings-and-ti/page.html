@@ -43,7 +43,7 @@ dialog{border:0;padding:24px;background:var(--sheet);box-shadow:0 8px 60px #000a
 .fr{display:flex;align-items:center;gap:14px;margin-top:8px}.fr button{width:128px}.sz{display:flex;flex-wrap:wrap;gap:12px 26px;align-items:end}.ask{margin:0 0 30px;padding-left:22px;max-width:75ch}.ask li{margin-bottom:8px}
 </style></head><body><main>
 <h1>Icons on paper</h1><nav></nav>
-<section id="personality"><h2>Three left to pick</h2><p>A is my pick. The small picture is v5's icon.</p><div class="cp" id="cp"></div><h2>Agreed</h2><div class="cp" id="cm"></div></section>
+<section id="personality"><h2>All 28 agreed</h2><p>Not drawn yet. The small picture is v5's icon.</p><div class="cp" id="cm"></div></section>
 <section id="factions" hidden><p>Left, v5's wax seal; right, the new emblem, then at 40 and 24 pixels.</p><div class="gr" id="fm"></div></section>
 <section id="samples" hidden><h2>Buildings as shop signs, beside their skills</h2><p>Same sizes on paper and on the dark panels: 128, 64, 40 and 28 pixels.</p><div class="use sg" id="sg"></div><h2>One sample from each group, accepted</h2><div class="gs" id="sm"></div><h2>Tiles</h2><div class="gs" id="tm"></div></section>
 <section id="list" hidden><div class="big" id="lt"></div><h2>For you to decide</h2><ol class="ask" id="lq"></ol><div id="lg"></div></section>
@@ -93,7 +93,7 @@ $('#sg').innerHTML=`<div>${sgt(0)}</div><div class="d">${sgt(1)}</div>`;
 const smp=(L,t)=>L.map(([g,n,k])=>`<div class="sheet"><h3>${g}</h3><button data-z="i/${k}.webp" aria-label="Enlarge ${n}"><img src="${P['i/'+k+'.webp']}" alt=""></button><div class="m">${t?'':`<img src="${P['i/'+k+'.webp']}" alt="">`}${n}</div></div>`).join('');
 $('#sm').innerHTML=smp(SM);$('#tm').innerHTML=smp(TM,1);
 const cap=s=>s[0].toUpperCase()+s.slice(1),cc=(L,k)=>L.map(([n,...a])=>`<div class="sheet"><img src="${P['v5/'+n]}" alt="v5's icon"><div><h3>${n}</h3>${a.map((x,i)=>`<p class="w">${k?`<b>${'ABC'[i]}.</b> `:''}${cap(x)}</p>`).join('')}</div></div>`).join('');
-$('#cp').innerHTML=cc(CN.filter(c=>c.length>2),1);$('#cm').innerHTML=cc(CN.filter(c=>c.length==2));
+$('#cm').innerHTML=cc(CN.filter(c=>c.length==2));
 $('#fm').innerHTML=FM.map(([n,k,s])=>`<div class="sheet"><h3>${n}</h3><div class="fr"><img src="${P[s]}" width="96" height="96" alt="v5's seal"><button data-z="i/${k}.webp" aria-label="Enlarge ${n}"><img src="${P['i/'+k+'.webp']}" alt=""></button>${[40,24].map(z=>`<img src="${P['i/'+k+'.webp']}" width="${z}" height="${z}" alt="">`).join('')}</div></div>`).join('');
 const T=[['personality','Personality'],['factions','Factions'],['samples','Samples'],['list','The list'],['tiles','Building screens'],['on-the-papers','On the papers'],['icons','Three ways'],['play-size','At play size'],['buildings','Buildings']];
 $('nav').innerHTML=T.map(([i,n])=>`<a href="#${i}">${n}</a>`).join('');
