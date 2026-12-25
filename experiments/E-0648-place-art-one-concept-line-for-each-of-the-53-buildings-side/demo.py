@@ -56,7 +56,7 @@ LIFT = 'Edit the attached picture, a room of a side-view game: keep {} exactly a
 if __name__ == '__main__':
     k, i = sys.argv[1:3]
     if k == 'lift':   # after the room is drawn: the second call's prompt and picture -> api.py <id>-front:raw/mercs/<id>-whole.png
-        f = IDS[i]['front']; Image.open(f'{F.X}/raw/pics/tall/{i}.png').convert('RGB').save(f'{F.X}/raw/mercs/{i}-whole.png'); open(f'{F.X}/prompts/{i}-front.txt', 'w').write(LIFT.format(f[0].lower() + f[1:])); sys.exit()
+        f = IDS[i]['front']; jail = IDS[i]['b'] == 'Prison'; n = 'bars' if jail else 'front'; Image.open(f'{F.X}/raw/pics/tall/{i}.png').convert('RGB').save(f'{F.X}/raw/mercs/{i}-whole.png'); open(f'{F.X}/prompts/{i}-{n}.txt', 'w').write(R.BARS.format(f) if jail else LIFT.format(f[0].lower() + f[1:])); print(f'{i}-{n}'); sys.exit()   # a Prison's bars are drawn anew (<id>-bars), not lifted
     if k == 'ask':
         im = Image.new('RGBA', (1672, 941), (214, 212, 208)); ImageDraw.Draw(im).rectangle([0, 62*9.41, 1672, 941], fill=(176, 172, 166)); stand(im, i)
         t = Image.new('RGB', (1672, 1115), (214, 212, 208)); t.paste(im.convert('RGB'), (0, 174)); t.save(f'{F.X}/raw/mercs/{i}.png'); open(f'{F.X}/prompts/{i}.txt', 'w').write(R.text(IDS[i]))

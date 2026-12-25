@@ -26,7 +26,7 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 - **Stories:** v5's `faction-events.json` is empty, but v6's event set has them, each event with a picture (E-0553 `table/final/one.jsonl`, pictures `airaider-events/pics/<id>-<telling>.png`): 90 first times, 216 starts and 54 ends of a conflict or alliance, 9 raid warnings. More in `four.jsonl`.
 - **Drawn:** the Embassy, quests on their papers, quests in a conflict, one envoy.
 
-**To draw (Claude's list, waiting for the designer):** the Factions screen; the nine marks; the nine homes (already wanted by the world map, `world-map.artifact.html` "Faction homes"); the nine envoys. **Taken off the list** after the designer: "wait, war and friendship between factions arent they already drawn by events? same with debt?" Yes: 330 events on conflicts and alliances (60 brewing, 216 starting, 54 ending), 9 where a faction comes to collect, 9 raid warnings, all with pictures; and, Claude's reading, a new blueprint (18 events) the same way. On the Factions screen they only need a small mark.
+**To draw now (point 2602):** the Factions screen, and one style for the nine marks. After the concept art (FT-135): the envoys, a man and a woman each, and the homes. *The first list was:* the Factions screen; the nine marks; the nine homes (already wanted by the world map, `world-map.artifact.html` "Faction homes"); the nine envoys. **Taken off the list** after the designer: "wait, war and friendship between factions arent they already drawn by events? same with debt?" Yes: 330 events on conflicts and alliances (60 brewing, 216 starting, 54 ending), 9 where a faction comes to collect, 9 raid warnings, all with pictures; and, Claude's reading, a new blueprint (18 events) the same way. On the Factions screen they only need a small mark.
 
 **Starting point (Claude's):** the Factions screen, one faction at a time: the nine down the left, the home as a big picture, its paper at the right, the steps along the bottom. The favour a player works for stays on the Embassy's screen, as in v5.
 
@@ -48,6 +48,10 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 4. Checks on all of it: by code, length by voice (`span`), figures, game words, names, spelling (British), doubles and near-doubles, openings used too often, every combination filled; by a cold reader, a random share of each voice; what fails is written again.
 5. ~~Trade war and Cold war (720)~~: dropped, requests have no texts in v6 (point 2598, FT-134).
 6. A sample on the page for the designer, then a home for v6 (v5's one hook a faction is `factions/deals.ts` `HOOK`; notes for the implementor in an FT).
+
+**The trial (2026-12-26, 460 texts, `raw/quests/trial/`):** a cold Opus (low) reader failed 7 of 431 (1.6%) and saw all 20 planted wrong ones; Claude's own read of 70: strong, varied, in voice. Fixed before the bulk: a crash on every second batch; the writers filled the length limit, so each is now told its accepted samples' own mean; all voices wrote one place at the same moment and could not see each other, so each now starts at another place of the ring.
+
+**The bulk, running:** `./run.sh` (log `raw/quests/run.log`; can be started again at any time): write, near-copies out (`checks.py code fix`), a cold reader on **every** text (`checks.py read 0`), what fails is written again; twice round. What was put out: `raw/quests/dropped.jsonl`.
 
 **The wagon picture:** `airaider-events/redraw/n0148-1.png` (3 tries, $0.13); it goes into `pics/` when the designer accepts it.
 

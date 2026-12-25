@@ -8,9 +8,8 @@ BACK = {'windows': f'Wherever the outdoors would show through a window or an ope
  'railing': f'The sky and all the land beyond the balcony are gone: {MAG}, fills their whole place. The floor runs level to the bottom edge.',
  'land': f'The sky and the far land beyond its own field are gone: {MAG}, fills their whole place. The field itself stays. The ground runs level to the bottom edge.',
  'road': f'The sky and all the land beyond the gate are gone: {MAG}, fills their whole place. {TALL}', 'sea': TALL, 'rock': f'There are no windows and no daylight. {TALL}'}
-# a front piece: drawn with the room, then lifted out alone by a second call (E-0664's bars), and laid over the people
-BARS = 'At the very front of the picture, between us and the whole cell: {}, one row across the whole width, from the top edge to the bottom edge, set far apart so that the cell is seen clearly between them, with a closed barred door in the middle.'
-LIFT = 'The attached picture is a prison cell of a side-view game. Draw one layer of it alone: only the bars across its front, with their rails, their door and its lock, in exactly the same place, size and look, in the same frame. Everything else, between the bars too, is one flat, even magenta, #FF00FF, with no floor, wall or shadow.'
+# the Prison in two calls: the cell is drawn open, without its bars, and then the bars alone, as a layer of their own over the people
+BARS = 'The attached picture is a prison cell of a side-view game, open towards us. Draw the layer that will lie over it, in the same frame, size and style: only the bars that close its open front. {}, one row across the whole width, from the top edge to the bottom edge, set far apart, each gap as wide as a person\'s head, so that the cell is seen clearly between them, with a closed barred door in the middle and its lock. Everything else, between the bars too, is one flat, even magenta, #FF00FF: no floor, no wall, no shadow, nothing of the cell itself.\n'
 # the painted people at the back, in the words of the event pictures (E-0553 art_lean.py `others` and `PEOPLE`; approved 2026-12-26): a people is said by what it looks like. rooms.txt names three for each tier
 SEEN = {'northerner': 'fair-skinned human', 'westerner': 'olive-skinned human', 'easterner': 'East Asian human', 'southerner': 'dark-skinned human', 'elf': 'elven'}
 KINDS = {'wolfkin': ('grey wolf, husky or red fox', 'black wolf, German shepherd or white fox'), 'catfolk': ('orange tiger, lion or black panther', 'white tiger, lion or leopard'), 'dragonkin': ('red, black, teal or gold', 'blue, white, green or red')}   # above, underground
@@ -80,8 +79,8 @@ def check(R):
     return bad
 def prompt(r):   # (whose words, text)
     n = {4: 'four', 5: 'five'}[len(places(r))]
-    return [('fixed', 'Scenery for a medieval fantasy game seen from the side, 3072 × 2048 pixels (3:2)' + ('.' if r['back'] == 'land' or r['b'] == 'Prison' else '; the place is open towards us, as if its front wall were taken away.')),
-      ('ai', r['art'] + ('\n\n' + BARS.format(r['front'][0].lower() + r['front'][1:]) if r['b'] == 'Prison' else '')), ('fixed', 'Make it richly detailed and full of things that belong there; the things named are only a few of them.'),
+    return [('fixed', 'Scenery for a medieval fantasy game seen from the side, 3072 × 2048 pixels (3:2)' + ('.' if r['back'] == 'land' else '; the place is open towards us, as if its front wall were taken away.')),
+      ('ai', re.sub(',? seen through its bars', '', r['art'])), ('fixed', 'Make it richly detailed and full of things that belong there; the things named are only a few of them.'),
       ('fixed', f'The attached picture only shows how big our people are, and roughly where {n} of them will stand later. '), ('ai', '' if r['special'] == '-' else r['special'] + (f" {r['front']} belongs to the room: paint it, between us and them." if 'front' in r else '') + ' '),
       ('fixed', f'Build the place to their size; furniture and things may stand right behind and beside them. Leave the {n} out, with everything they hold or work at. ' + (r['guests'] or 'Nobody is in the picture.')),
       ('fixed', '\n'.join(ST[k] if k != 'chars' else CHARS for k in ('rendering', *(['chars'] if r['guests'] else []), 'setting', 'lighting', 'constraints'))), ('fixed', 'Bright, vibrant and clearly lit. ' + (BACK[r['back']] if r['b'] == 'Prison' else BACK[r['back']].replace('runs level to the bottom edge', ENTER)).replace('place. The field', 'place, behind the glass too. The field' if 'glass' in r['art'] else 'place. The field'))]

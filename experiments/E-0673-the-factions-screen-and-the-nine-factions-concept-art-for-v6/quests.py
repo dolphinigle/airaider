@@ -1,5 +1,5 @@
 """The quest texts by place, enemy and asker (D-1103 point 2580): 2 each for a faction, 4 each for nobody's faction. One Opus writer a voice, a chunk at a time, told what it has used before.
-python3 quests.py pilot | trial | all [voice ..]  -> raw/quests/<voice>.jsonl (resumes); python3 quests.py check | prompt VOICE"""
+python3 quests.py pilot | all [voice ..]  -> raw/quests/<voice>.jsonl (resumes); python3 quests.py check | prompt VOICE"""
 import json, os, re, sys, random, subprocess, tempfile, time, collections
 from concurrent.futures import ThreadPoolExecutor
 from core import CORE
@@ -25,6 +25,7 @@ def words(t): return len(t.replace(' / ', ' ').split())
 def span(v):  # as long as the faction's own sample (the designer: "way longer than the sample")
     if v == 'none': return 12, 28
     s = words(FN[v]['line']); return max(7, round(s * .75)), round(s * 1.2) + 1
+def aim(v): return round(sum(words(x[2]) for x in CORE[v]) / len(CORE[v]))  # the accepted samples' own length
 def system(v, n=0):
     lo, hi = span(v)
     n = n or (4 if v == 'none' else 2)
@@ -54,7 +55,7 @@ For these texts:
 - **The reason comes from three things together: who asks, what this enemy is like, and what this place is.** Swap the enemy or the place and the text should no longer fit. "Vampires in a rich man's old garden" and "bandits in that garden" are two different troubles.
 - Speak of the place and the enemy in everyday words, as somebody who knows them ("the old garden on the hill", "the pale gentleman"), and name the enemy so plainly that a player knows what waits there. The card's own name for the place may be used or left out.
 - Funny is welcome when it comes from who is talking and what they care about. The trouble itself is the funny part; never add a joke at the end. End on the request, the pay or the plain consequence, as this person really would. Some are serious, some angry, some sad, some proud. Mix them.
-- **{lo} to {hi} words, never more{"" if v == "none" else ": as long as the approved sample, built the same way, saying no more than it does"}.** One trouble, one reason, said the short way; leave out everything a player does not need.{verse}
+- **About {aim(v)} words; some shorter, down to {lo}, none over {min(hi, aim(v) + 3)}{"" if v == "none" else ": as long as the approved sample, built the same way, saying no more than it does"}.** One trouble, one reason, said the short way; leave out everything a player does not need.{verse}
 - It must be true whenever the card turns up: any season, any weather, any hour. Say no number of enemies, no name of a person, no particular prize; pay may be mentioned the way this voice would.
 - An enemy that is another faction's own people means the two are at war: say so, and why this place matters in it.
 - {"One text for each job" if n == 1 else f"{n} texts for each job, about {n} different troubles"}: another reason, another mood, another opening.
@@ -64,11 +65,11 @@ Texts at the right level (never write these again):
 {bar}
 
 Answer with JSON lines only, {n} for each job, in the order of the jobs: {{"n": job number, "why": "the trouble in 4 to 8 plain words", "t": "the text"}}"""
-def ask(s, u):
+def ask(s, u, effort='medium'):
     env = {k: x for k, x in os.environ.items() if k != 'ANTHROPIC_API_KEY' and not k.startswith('CLAUDE')}; env['CLAUDE_CODE_MAX_OUTPUT_TOKENS'] = '64000'
     for k in range(200):
         try:
-            p = subprocess.run([os.path.expanduser('~/.local/bin/claude') if os.path.exists(os.path.expanduser('~/.local/bin/claude')) else 'claude', '-p', '--model', 'opus', '--effort', 'medium', '--system-prompt', s, '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=u, capture_output=True, text=True, timeout=1500, env=env, cwd=tempfile.gettempdir())
+            p = subprocess.run([os.path.expanduser('~/.local/bin/claude') if os.path.exists(os.path.expanduser('~/.local/bin/claude')) else 'claude', '-p', '--model', 'opus', '--effort', effort, '--system-prompt', s, '--output-format', 'json', '--tools', '', '--no-session-persistence', '--setting-sources', '', '--strict-mcp-config', '--disable-slash-commands'], input=u, capture_output=True, text=True, timeout=1500, env=env, cwd=tempfile.gettempdir())
             j = json.loads(p.stdout)
             if not j.get('is_error'): return j['result'], j['usage'].get('output_tokens', 0)
             m = str(j.get('result'))
@@ -83,31 +84,40 @@ def bad(t, v):  # what code can see
     if v != 'throne' and re.search(r'\d', t): return 'figure'
     if re.search(r'\{|\}|\*|quest\b|mercs?\b|Terror|Morale', t): return 'game word'
     if re.search(r'Aldric|Hrolf|harbor\b|\bcolor|\bhonor', t): return 'name or spelling'
-def said(v, place, foe, d):  # the reasons the other voices gave for the same place and enemy
-    out = []
+def said(v, d, part):  # the reasons the other voices gave for the same places and enemies
+    want, out = {(l['dir'], e) for l, e, m in part}, collections.defaultdict(list)
     for o in VOICES:
         if o == v or not os.path.exists(O + d + o + '.jsonl'): continue
-        out += [r['why'] for r in map(json.loads, open(O + d + o + '.jsonl')) if r['dir'] == place and r['foe'] == foe]
+        for r in map(json.loads, open(O + d + o + '.jsonl').read().split('\n')[:-1]):
+            if (r['dir'], r['foe']) in want: out[r['dir'], r['foe']].append(r['why'])
     return out
+def ring(v, k=0, of=1):  # every voice starts at another place, so that two never write the same place at once and each sees what was said there before
+    c = combos(v); a = len(c) * VOICES.index(v) // len(VOICES); c = c[a:] + c[:a]; return c[len(c) * k // of:len(c) * (k + 1) // of]
+def worn(rows):  # openings and phrases used too often
+    n = max(3, len(rows) // 100); w = collections.Counter(' '.join(r['t'].split()[:3]) for r in rows); f = collections.Counter(' '.join(x[i:i+4]) for r in rows for x in [re.findall(r"[a-z’']+", r['t'].lower())] for i in range(len(x) - 3))
+    return [x for x, k in w.most_common(30) if k >= n], [x for x, k in f.most_common(25) if k >= n]
 def voice(v, todo, size, n=0, d='all/'):
     n = n or (4 if v == 'none' else 2); os.makedirs(O + d, exist_ok=True); p = O + d + v + '.jsonl'; rows = [json.loads(l) for l in open(p)] if os.path.exists(p) else []
     c = collections.Counter((r['dir'], r['foe']) for r in rows); todo = [(l, e, n - c[l['dir'], e]) for l, e in todo if c[l['dir'], e] < n]
     while todo:
         part, k = [], 0
         while todo and k < size: part.append(todo.pop(0)); k += part[-1][2]
-        u = 'The jobs:\n' + '\n'.join(f"{i+1}. {l['name']} ({l['biome']}): {LOOK[l['dir']]} THE ENEMY THERE: {e}: {FOE[e]}." + (f' AT WAR with {"us" if v != "none" else "the land"}.' if e in NAME else '') + (f' (only {m} more)' if m < n else '') + (f' Others have said of it: {"; ".join(o)}.' if (o := said(v, l['dir'], e, d)) else '') for i, (l, e, m) in enumerate(part))
-        w = collections.Counter(' '.join(r['t'].split()[:3]) for r in rows).most_common(40)
-        if rows: u += '\n\nOpenings used too often already (start another way): ' + '; '.join(x for x, k in w if k > 2)
+        if os.path.exists(p): rows = [json.loads(l) for l in open(p).read().split('\n')[:-1]]  # another lane may write here too
+        S = said(v, d, part)
+        u = 'The jobs:\n' + '\n'.join(f"{i+1}. {l['name']} ({l['biome']}): {LOOK[l['dir']]} THE ENEMY THERE: {e}: {FOE[e]}." + (f' AT WAR with {"us" if v != "none" else "the land"}.' if e in NAME else '') + (f' (only {m} more)' if m < n else '') + (f' Others have said of it: {"; ".join(o)}.' if (o := S[l['dir'], e]) else '') for i, (l, e, m) in enumerate(part))
+        w, f = worn(rows)
+        if w: u += '\n\nOpenings used too often already (start another way): ' + '; '.join(w)
+        if f: u += '\n\nPhrases used too often already (say it another way): ' + '; '.join(f)
         if rows: u += '\n\nReasons used before:\n' + '; '.join(r['why'] for r in rows)
         t = time.time(); out, tok = ask(system(v, n), u); got = collections.Counter(); drop = collections.Counter(); seen = {r['t'] for r in rows}
         with open(p, 'a') as fh:
             for l in out.splitlines():
-                try: d = json.loads(l.strip().rstrip(',')); i = int(d['n']) - 1; tx = d['t'].strip(); loc, e, m = part[i]
+                try: j = json.loads(l.strip().rstrip(',')); i = int(j['n']) - 1; tx = j['t'].strip(); loc, e, m = part[i]
                 except Exception: continue
                 b = bad(tx, v) or ('twice' if tx in seen else None)
                 if b: drop[b] += 1; continue
                 if got[i] >= m: continue
-                got[i] += 1; seen.add(tx); r = dict(dir=loc['dir'], foe=e, why=d.get('why', ''), t=tx); rows.append(r); fh.write(json.dumps(r, ensure_ascii=False) + '\n')
+                got[i] += 1; seen.add(tx); r = dict(dir=loc['dir'], foe=e, why=j.get('why', ''), t=tx); rows.append(r); fh.write(json.dumps(r, ensure_ascii=False) + '\n')
         left = [(l, e, m - got[i]) for i, (l, e, m) in enumerate(part) if got[i] < m]
         print(time.strftime('%H:%M:%S'), v, sum(got.values()), 'texts', tok, 'tokens', f'{time.time()-t:.0f}s', dict(drop), 'left', sum(x[2] for x in todo) + sum(x[2] for x in left), flush=True)
         todo = left + todo if got else todo + left
@@ -119,9 +129,8 @@ if __name__ == '__main__':
             r = [json.loads(l) for l in open(O + 'all/' + v + '.jsonl')] if os.path.exists(O + 'all/' + v + '.jsonl') else []; w = collections.Counter(' '.join(x['t'].split()[:3]) for x in r)
             print(v, len(r), 'of', len(combos(v)) * (4 if v == 'none' else 2), 'openings', w.most_common(4), 'mean words', sum(len(x['t'].split()) for x in r) // max(1, len(r)))
         sys.exit()
-    if a[0] == 'trial': a[0] = 'all'; combos_, combos = combos, lambda v: combos_(v)[:12 if v == 'none' else 24]
     V = a[1:] or VOICES; LN = int(os.environ.get('LANES', 3))
     def pilot(v):  # the same four pairs for everybody, dealt at random, and one held by a faction that is not theirs
         g = random.Random(7); A = [(l, e) for l in LOC for e in l['enemies']]; W = [c for c in A if c[1] in NAME and NAME[c[1]] != v]
         return g.sample([c for c in A if c[1] not in NAME], 4) + [random.Random('war' + v).choice(W)]
-    with ThreadPoolExecutor(LN) as ex: [f.result() for f in [ex.submit(voice, v, pilot(v), 5, 1, 'pilot/') if a[0] == 'pilot' else ex.submit(voice, v, combos(v), 48) for v in V]]
+    with ThreadPoolExecutor(LN) as ex: [f.result() for f in [ex.submit(voice, v, pilot(v), 5, 1, 'pilot/') if a[0] == 'pilot' else ex.submit(voice, v, ring(v, k, of), 48) for v in V for of in [2 if v == 'none' else 1] for k in range(of)]]

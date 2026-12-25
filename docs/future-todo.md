@@ -1137,3 +1137,9 @@ The designer (2026-12-25), verbatim: "yup looks good. pls record as final concep
 **Status:** open, v6 · **Reported:** 2026-12-26 (D-1103 point 2598)
 
 The designer (2026-12-26), verbatim: "we are going to remoev (pls note this) those texts in v6. only actual quests have texts. ordinary requests only have the quest giver as flavor". Leave out v5's sentences on requests (`contracts/index.ts` and `contracts/broker.ts`, `o.text` / `r.text`): a goods, relic, loan or captive request shows its giver (`quest-givers.json`) and its data. A quest's text comes from the pool by location, enemy and faction (E-0673), which replaces v5's one `HOOK` a faction (`factions/deals.ts`).
+
+## FT-135 — v6: draw the eighteen envoys, and the nine faction homes
+
+**Status:** open, v6, after the concept art · **Reported:** 2026-12-26 (D-1103 point 2602)
+
+The designer (2026-12-26), verbatim: "envoy is basically just the envoy splash and sprites, correct? in that case, we want two for each faction, one male one female". Each faction's envoy (title, race, look and voice in `v5/src/engine/data/factions.ts`: a shieldbearer, a knight of the court, a court scribe, a trade captain, a warrior, a fence, an emissary, an appraiser, a slave trader) as a man and as a woman, a splash and sprites by [unit-art.md](design/unit-art.md). The scene: `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg`. The nine homes (one line each: `v5/src/engine/data/worldmap.json` landmarks) are places for the world map and the quests that events open, drawn as any place.
