@@ -16,10 +16,12 @@ The designer (2026-12-25): "get the event table, and check if the events that ar
 
 ## START HERE
 
-**The table is done (2026-12-25); the pictures wait for the designer's word on four samples:** https://claude.ai/artifact/SpR1CFrSnT4xm9LgaUG8QW (`samples.html`; ids e1824-4, e1363-3, e0549-3, e2491-3, already in `airaider-events/redraw/`, $0.17).
+**The table is done (2026-12-25), and 77 of the pictures are drawn; they wait for the designer's look:** https://claude.ai/artifact/SpR1CFrSnT4xm9LgaUG8QW, by building (E-0553 `pictures_rooms_page.py`). The four samples and the six classroom stories: "yes all very good."; then the cost first, and "sounds good. go"; "haiku vision check each of them looking for egregious mistakes like triple limbs".
 
+- **The 73:** $3.25 with two redraws (limit told to the designer: $4). Haiku, three looks each and a closer one on the flagged: n0646-1 had a third arm, n0103-1 lacked the guard; both drawn again, both right. e4465-4's flagged hand is an empty gauntlet in the armour heap. e0108-4: a rude sketch on a parchment shows a bare bottom, told to the designer.
+- **Next:** what the designer points at is redrawn, then the take-over of all 77 from `redraw/` into `pics/` (E-0553 README), prompts too.
 - **Done in the table, in E-0553** (its README "The buildings' names in the stories" says how to run it): the names are slots in 2,970 stories; 319 stories got a few new words, 129 level-up stories the new level names, 119 are new. 24 of the new ones are the stories where mercs trained in the Training Pit: only thralls train there. Trigger, star and good or bad side stay; ten Classroom events need captives in training, eight Exercise Yard ones a thrall.
-- **Left, pictures** (`pictures.tsv`, 119 rows): 39 with a new story, 53 of the wrong place, 27 borderline, 8 whose story was kept after all (look first, they may do). Write each one's place in E-0553 `table/art/rooms.json`, then `pictures_rooms.py ID ..` and `redraw_api.py ID ..`; Haiku looks (`redraw_check.sh`); the designer; take-over by hand (E-0553 README). **e1054-4 has an older redraw in the way:** move it to `redraw/tries/` first. The level-up pictures wait for the rooms, the Port's 18 for the designer (may it open onto the sea?).
+- **Left, pictures** (`pictures.tsv`, 119 rows, 77 drawn): the Port's 21 wait for the designer (may it open onto the sea? If so most can stay), the 21 level-up ones for the rooms (8 of those kept their story: look first). Write each one's place in E-0553 `table/art/rooms.json` (`pictures_rooms_write.py` had Opus do it), then `pictures_rooms.py ID ..`, `redraw_api.py ID ..`, `redraw_check.sh` (limbs) and `pictures_rooms_look.py` (right place and people).
 
 ## The plan as the designer read it (2026-12-25; D-1103 point 2468)
 
