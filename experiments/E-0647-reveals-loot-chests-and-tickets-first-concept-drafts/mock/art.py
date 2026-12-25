@@ -26,4 +26,5 @@ S = dict(click='click-1', thud='hit-wood-1', land='drop-1', rattle='chest-1', lo
 for k, f in S.items():
     if not os.path.exists(f'{O}{k}.mp3'): subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{V}sound/{f}.ogg', '-b:a', '128k', f'{O}{k}.mp3'], check=True)
 open(O + 'spectral.woff2', 'wb').write(open(V + 'fonts/spectral-sc-latin-700-normal.woff2', 'rb').read())
+open(O + 'sans.woff2', 'wb').write(open(V + 'fonts/source-sans-3-latin-700-normal.woff2', 'rb').read())
 open(O + 'data.js', 'w').write('// the boxes: their frame, where the lid begins above the foot, the closed height\nconst BOX = ' + json.dumps(D) + ', SND = ' + json.dumps(list(S)) + ';\n'); print(json.dumps(D)); print(sum(os.path.getsize(O + f) for f in os.listdir(O)) // 1024, 'KB', len(os.listdir(O)))
