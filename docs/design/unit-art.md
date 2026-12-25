@@ -740,6 +740,8 @@ Everything above holds for enemies except as the table "Who follows what" and th
 
 **Each faction keeps 16:** the concept writer leaves out one of each class, the one that makes least sense there (pt 2265). v5 keeps its own sixteen.
 
+**Drawing the ones that are left** waits for the final phase, on the designer's word (pt 2402): the steps are in E-0654 [HOWTO.md](../../experiments/E-0654-the-enemy-concept-table-35-factions-96-enemies-each-one-writ/HOWTO.md).
+
 ### The factions (members: pts 287 to 292; feel and clothes: E-0652 `mix.py`, pt 2261)
 
 | Faction | Members | Feel | Clothes |

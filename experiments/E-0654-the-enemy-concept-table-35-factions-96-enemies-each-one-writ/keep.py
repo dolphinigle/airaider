@@ -13,12 +13,22 @@ def rows():
             o[i] = {'round': d, 'concept': x, **{k: {a: b for a, b in T[k][i].items() if a != 'id'} if T[k] else {} for k in ('splash', 'sprite', 'art')}}
     for i, v in json.load(open(H + '/rewritten.json')).items(): [o.pop(f'{i}-{k}', None) for k in v if o.get(f'{i}-{k}', {}).get('round') != 'pilot-one']   # written again (redo.py)
     return o
+def later(o):
+    """what rest.py made ready and somebody drew (enemy2-rest), and the sample sheets of pilot-one: the texts are the tables' own"""
+    import twenty as T
+    for t in T.E.DATA:
+        k = t['id']; X = {f: {x['id']: x for x in json.load(open(f'{H}/{f}/{k}.json'))} for f in ('table', 'splash', 'sprite', 'art')}; row = lambda f, j: {a: b for a, b in X[f][j].items() if a != 'id'}
+        for j, x in X['table'].items():
+            i = f'{k}-{j}'; s = f'{P}-rest/out/splash-{i}.png'
+            if i not in o and os.path.isfile(s) and not os.path.islink(s): o[i] = {'round': 'pilot-rest', 'concept': T.row(k, x), 'splash': row('splash', j), 'sprite': {}, 'art': {}}
+            if i in o and not o[i]['art'] and (r := next((r for r in ('rest', 'one') if os.path.isfile(f'{P}-{r}/out/sheet-{i}.png')), None)): o[i].update(sprite=row('sprite', j), art=row('art', j), sheet='pilot-' + r)
+    return o
 if __name__ == '__main__':
-    R = rows(); json.dump(R, open(H + '/drawn.json', 'w'), indent=1, ensure_ascii=False)
+    R = later(rows()); json.dump(R, open(H + '/drawn.json', 'w'), indent=1, ensure_ascii=False)
     for k in ('splash', 'sheet'):
         os.makedirs(f'{O}/{k}', exist_ok=True)
         for i, x in R.items():
-            if k == 'splash' or x['art']: shutil.copy2(f"{P}{x['round'][5:]}/out/{k}-{i}.png", f'{O}/{k}/{i}.png')
+            if k == 'splash' or x['art']: shutil.copy2(f"{P}{(k == 'sheet' and x.get('sheet') or x['round'])[5:]}/out/{k}-{i}.png", f'{O}/{k}/{i}.png')
     import faction as F   # the table holds an enemy as it was drawn
     for y in F.E.DATA:
         T = F.J(f"{H}/table/{y['id']}.json"); c = 0

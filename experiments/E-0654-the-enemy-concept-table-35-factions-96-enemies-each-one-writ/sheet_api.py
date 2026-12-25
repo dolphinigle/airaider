@@ -1,5 +1,5 @@
 """the sprite sheets on the paid API, only on the designer's word (D-1103 point 2350): splash and layout attached, as Codex gets them.
-  PILOT=pilot-one python3 -B sheet_api.py N ID...   N at once -> <W>/out/sheet-ID.png, what is there stays; costs in <pilot>/sheet-cost.json from the answer's own token counts"""
+  PILOT=pilot-rest python3 -B sheet_api.py N [ID...]   N at once, without names all of rest.py's sheets -> <W>/out/sheet-ID.png, what is there stays; costs in <pilot>/sheet-cost.json from the answer's own token counts"""
 import base64, concurrent.futures as cf, json, os, sys, threading, time, uuid, urllib.request, urllib.error, twenty as T
 E, J, W = T.E, T.E.J, T.W; ALL = sorted((t['id'] for t in E.DATA), key=len, reverse=True); f = E.HERE + '/sheet-cost.json'; C = J(f) if os.path.exists(f) else []; L = threading.Lock(); STOP = []
 KEY = next(l.split('=', 1)[1].strip().strip('"\'') for l in open('/mnt/work/airaider/.env') if l.startswith('OPENAI_API_KEY='))
@@ -29,6 +29,7 @@ def one(i):
     open(o, 'wb').write(base64.b64decode(r['data'][0]['b64_json'])); u = r['usage']; m = (u.get('input_tokens_details') or {}).get('image_tokens', 0); c = ((u['input_tokens'] - m) * 5 + m * 8 + u['output_tokens'] * 30) / 1e6
     with L: C.append({'name': 'sheet-' + i, 'usage': u, 'usd': round(c, 4)}); json.dump(C, open(f, 'w'), indent=1); print(time.strftime('%H:%M'), i, 'ok $', round(c, 4), 'in text', u['input_tokens'] - m, 'image', m, 'out', u['output_tokens'], round(time.time() - t0), 's', flush=True)
 if __name__ == '__main__':
-    lines(sys.argv[2:])
-    with cf.ThreadPoolExecutor(int(sys.argv[1])) as e: list(e.map(one, sys.argv[2:]))
+    ids = sys.argv[2:] or [k[6:] for k in J(W + '/sheet.json') if k.startswith('sheet-')]   # without names: all that rest.py made ready
+    if sys.argv[2:]: lines(ids)
+    with cf.ThreadPoolExecutor(int(sys.argv[1])) as e: list(e.map(one, ids))
     print('END $', round(sum(x['usd'] for x in C), 3), 'for', len(C), STOP[:1], flush=True)
