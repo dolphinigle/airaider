@@ -52,7 +52,7 @@ Approved (point 2508), from 559 judged one by one (E-0668 `animals/`). No two ra
 
 ## Asking for the drawing
 
-GPT Image 2.6 Sunburst, High, 2048 x 2048, about $0.11 a picture, no reference picture. The table and the text: `table/`, `prompts.py` in [E-0668](../../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md). The prompt for a unit's page, with its two changing parts in capitals; another subject changes the animal sentences and keeps the style words above:
+GPT Image 2.6 Sunburst, High, 2048 x 2048, about $0.11 a picture, no reference picture. The table and the text: `table/`, `prompts.py` in [E-0668](../../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md). How to draw the rest: [HOWTO.md](../../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/HOWTO.md). The prompt for a unit's page, with its two changing parts in capitals; another subject changes the animal sentences and keeps the style words above:
 
 > A decoration for the background of a sheet of paper, 1:1 square, seen flat: a line drawing like a fine old woodcut. PICTURE Around the edges grow PLANTS.
 >

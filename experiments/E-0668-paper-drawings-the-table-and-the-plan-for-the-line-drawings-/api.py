@@ -19,7 +19,7 @@ def one(job):
             time.sleep(20 * (k + 1))
     else: return
     open(f'raw/pics/{i}.tmp', 'wb').write(base64.b64decode(j['data'][0]['b64_json'])); os.replace(f'raw/pics/{i}.tmp', f'raw/pics/{i}.png'); u = j['usage']; ii = (u.get('input_tokens_details') or {}).get('image_tokens', 0); usd = ((u['input_tokens'] - ii) * 5 + ii * 8 + u['output_tokens'] * 30) / 1e6
-    with lock: D = json.load(open(C)) if os.path.exists(C) else {}; D[i] = dict(usd=usd, out=u['output_tokens'], inp=u['input_tokens']); json.dump(D, open(C, 'w'), indent=1)
+    with lock: D = json.load(open(C)) if os.path.exists(C) else {}; D[i] = dict(usd=usd + D.get(i, {}).get('usd', 0), out=u['output_tokens'], inp=u['input_tokens']); json.dump(D, open(C, 'w'), indent=1)
     print(i, f'{time.time() - t:.0f}s ${usd:.3f}', flush=True)
 J = [l.split() for l in open(sys.argv[1]) if l.strip()]; J = [j for j in J if not sys.argv[2:] or j[0] in sys.argv[2:]]
 with ThreadPoolExecutor(10) as ex: list(ex.map(one, J))

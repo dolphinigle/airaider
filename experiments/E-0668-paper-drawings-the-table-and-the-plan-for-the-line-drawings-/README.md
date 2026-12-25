@@ -2,11 +2,11 @@
 id: E-0668
 title: "Paper drawings: the table and the plan for the line drawings behind a unit's facts"
 date: 2026-12-25
-status: running
+status: done
 type: lab
 question: How are the line drawings behind a unit's facts designed and drawn, one for each race, gender, skill or style, and kind?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: "One woodcut for each race, gender and skill or style, the same for merc, thrall and captive: the table of 810 is written, 18 are drawn; HOWTO.md draws the other 792"
+decisions: [D-1103]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -16,7 +16,9 @@ The drawings behind a unit's facts (FT-127, [art-on-paper.md](../../docs/design/
 
 ## Setup
 
-A proposal only: nothing is written by the table's writer and nothing is drawn yet. The page (`page.html`): https://claude.ai/artifact/KhvYTXzwHRmJWvWSKHgdaJ. Its 16 sample rows are Claude's, to show the shape of a row; the real writer never gets them.
+The page (`page.html`): https://claude.ai/artifact/KhvYTXzwHRmJWvWSKHgdaJ.
+
+> The plan below is the first one. Since point 2515 there is one drawing for merc, thrall and captive: 810, not 1,566. What holds now is under Result and in [HOWTO.md](HOWTO.md).
 
 - **Count:** 1,566 = 810 mercs (9 x 2 x 45: 17 work skills, 28 styles) + 378 thralls (9 x 2 x 21) + 378 captives (the same 21). The groups are the unit table's own (E-0564 `tables/<race>-<gender>/rows/<group>.json`), so the writer sees the four or five people a drawing stands beside and what they carry.
 - **A row:** animal (of the race), thing of the job, plants, the picture in one plain sentence (a thrall's row has a second one for the captive). The rest of the prompt is fixed text by kind, E-0663 `compose14.py`'s. One table, no second pass. A captive uses the thrall's row in its own state, so 1,188 rows.
@@ -61,4 +63,4 @@ One read each, so a hint, not a proof. Reading is disturbed 2 to 3 of 10 in all;
 
 **All 18 are drawn** (point 2542: "looks good. go as planned"): the other 13, $1.40, 45 to 58 s each. Masters, one black ink, 2048 px, lossless: `v6/paper-drawings/<race>-<gender>/<job>.webp` (assets repo). Haiku's read (`look.sh`): the orc woman's stone hammer reads as a pillar; the horn or muzzle runs into the haft for the orc man and the northern man; the rest clean. Spent on this experiment so far: $2.70.
 
-**Next, on the designer's word:** redraw the weak ones; then the other 792 "when we have tokens" (about $86 on the API, or the Codex subscription). `python3 prompts.py TABLE/JOB ..`, `api.py jobs-pd.txt`, `look.sh ID`; put the risky comparisons in plain words first.
+**Next, when the designer says there are tokens: [HOWTO.md](HOWTO.md)** draws the other 792 from the table, step by step (`rest.py`). The risky comparisons are already in plain words (27 rows).

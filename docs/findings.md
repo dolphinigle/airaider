@@ -383,6 +383,8 @@ Rules:
 - **To move an accepted picture to another room, keep its prompt and change only the place, view and hour.** 71 of 73 came out right the first time, at $0.043 each. Check with two separate Haiku questions: limbs (found a third arm), and place and people against the prompt (found a missing guard); neither finds the other's faults (E-0666)
 - **Changing part of a planned cast (crocodiles into the dragonkin men): count the share over all plans, let an AI choose WHO by role and story from the undrawn rows, and let code only count and compare the files before and after.** 171 of 2,869 in 44 s, no drawn row touched (E-0553)
 
+- **Picture sentences for a painter: plain words, no comparisons.** "As if greeting a giant cousin" was drawn as a second animal and the weapon vanished; "a giant standing stone hammer" became a pillar. Read side by side across the races, 810 rows gave 50 repeats in the first read and 45 looser ones in the second. (E-0668)
+
 ## Doesn't work
 
 - **A divider position alone cannot set a splash canvas.** The offline worker omitted the square size. All 405 installed paintings from that path used taller originals. Ask for the full 1024 × 1024 square and the 768 × 1024 painted panel explicitly, then check the returned geometry and card crop independently of opacity. (E-0547)
