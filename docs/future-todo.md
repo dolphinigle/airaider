@@ -1062,6 +1062,8 @@ The designer (2026-12-25), verbatim: "excellent they will do well as concept art
 
 **Status:** open, v6 art · **Reported:** 2026-12-25 (D-1103 point 2486)
 
+**Replaced in scope (point 2490):** one drawing for each race, gender, skill or fighting style, and kind: 1,566, from a table written first. The plan and its state: [E-0668](../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md). The 54 below are the older plan; its prompt and colouring stand.
+
 The designer (2026-12-25), verbatim: "Then add a notice todo to draw the background images." The line drawing behind the facts, one for each race and gender as merc, thrall and captive: 9 x 2 x 3 = **54 drawings, 11 drawn, 43 to draw**, about $0.11 each, $4.70 in all.
 
 - **How:** [art-on-paper.md](design/art-on-paper.md): the prompt, one black ink on white, the colouring by code. The table and the script are `compose14.py` in [E-0663](../experiments/E-0663-a-merc-s-full-page-for-v6-first-concept-pictures/README.md) (`python3 compose14.py all`, then `api.py jobs14.txt`; what is drawn is skipped), then `mock/deco.py`.
