@@ -37,8 +37,14 @@ h = open(P + 'step.html').read(); u = open(P + 'ui.js').read(); c = open(P + 'ui
 for f, d in st.items(): h = h.replace(f'art/{f}', d); u = u.replace(f'art/{f}', d)
 u = u.replace('src="art/${PIC(c)}.webp"', 'src="${PICS[PIC(c)]}"').replace("const $ = (q", "const PICS = " + json.dumps({k[:-5]: v for k, v in st.items() if k in ('box-2.webp', 'it-potion.webp')}) + ";\nconst $ = (q", 1)
 h = h.replace('href="ui.css">', 'href="step-ui.css"><link rel="stylesheet" href="paper-step.css">').replace('src="ui.js"></script>', 'src="step-ui.js"></script>')
-# its three sheets (raw/pics/dr-step-*.png): laurel, cloth, fort
-B = {}
-for k in 'abc': b = io.BytesIO(); Image.open(f'{H}/../raw/pics/dr-step-{k}.png').convert('RGB').resize((1140, 1140), Image.LANCZOS).save(b, 'WEBP', quality=88, method=5); B[k] = base64.b64encode(b.getvalue()).decode()
-h = h.replace('const show = () => {', "document.documentElement.className = 's-' + ('abc'.split('').find(k => HASH.has('sheet' + k.toUpperCase())) ?? 'a');\nconst show = () => {")
-open(O + 'step.html', 'w').write(h); open(O + 'step-ui.js', 'w').write(u); open(O + 'step-ui.css', 'w').write(c + '\n' + '\n'.join(f'.s-{k} #p.panel{{--sheet:url(data:image/webp;base64,{v})}}' for k, v in B.items()))
+# a sheet for each of the 20 Prestige tiers (draw.py TIER; 10, 13 and 14 were the first three, b, a and c)
+import sys; sys.path.insert(0, H + '/..'); sys.argv = ['x']; from draw import TIER; os.chdir(H)
+L = open(P + 'ladder.js').read(); STEPS = json.loads(L[L.index('STEPS=') + 6:L.rindex(']') + 1]); SH = []; mp, tier, by = 5, 1, {}
+for x in STEPS:
+    tier = x['tier'] or tier; mp += x['mp']
+    if not x['tier']: by.setdefault(tier, []).append((x['at'], mp, x['mp']))
+for n, t in enumerate(TIER, 1):
+    f = f'{H}/../raw/pics/dr-step-{t[1] if len(t) == 2 else f"{n:02}"}.png'; b = io.BytesIO(); Image.open(f).convert('RGB').resize((1040, 1040), Image.LANCZOS).save(b, 'WEBP', quality=84, method=5); at, m, d = next((q for q in by.get(n, []) if q[2]), None) or by.get(n, [(1000, 40, 0)])[0]; SH.append(dict(n=t[0], at=at, mp=m, d=d, src='data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()))
+open(O + 'step-art.js', 'w').write('window.SHEETS = ' + json.dumps(SH, indent=0) + ';\n')
+j = h.index('const L = {'); h = h[:j].replace('<script src="step-ui.js"></script>', '<script src="step-art.js"></script><script src="step-ui.js"></script>') + open(H + '/step-main.js').read() + '</script></body></html>'
+open(O + 'step.html', 'w').write(h); open(O + 'step-ui.js', 'w').write(u); open(O + 'step-ui.css', 'w').write(c); print([(x['n'], x['at'], x['mp']) for x in SH], os.path.getsize(O + 'step-art.js') // 1000, 'KB')

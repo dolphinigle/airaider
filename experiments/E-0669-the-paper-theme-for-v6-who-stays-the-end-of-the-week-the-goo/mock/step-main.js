@@ -1,0 +1,6 @@
+// The small Prestige step: a sheet for each tier. #1 to #20 the tier (two for two steps in one week); Take goes on to the next tier's; #all shows the twenty, a click opens one
+const L = { box: { label: 'Lootbox', kind: 'box', star: 2 }, potion: { label: 'Healing potion', kind: 'heal', star: 2.5, rar: 'Rare' } }; let T = +([...HASH].find(k => +k) ?? 1);
+const note = () => { const s = SHEETS[T - 1], c = HASH.has('two') ? ['potion', 'box'] : [T % 3 ? 'box' : 'potion']; return `<div id="p" class="panel t${T}" style="--sheet:url(${s.src})"><div class="top">${GEM}${s.at}</div><div class="r">${c.map(k => card(L[k], 'lg')).join('')}</div>${s.d ? `<div class="m">${MEN}<s>${s.mp - s.d}</s>${ARROW}<span>${s.mp}</span></div>` : ''}<button class="go">Take</button></div>`; };
+const show = () => { $('#g').innerHTML = note(); document.querySelectorAll('.lc').forEach(e => e.style.setProperty('--w', '200px')); $('.go').onclick = () => { $('#p').classList.add('out'); setTimeout(() => { T = T % 20 + 1; show(); }, 500); }; };
+const all = () => { $('#g').innerHTML = `<div id="al">${SHEETS.map((s, i) => `<button data-n="${i + 1}"><img src="${s.src}" alt=""><b>${i + 1} ${s.n}</b></button>`).join('')}</div>`; document.querySelectorAll('#al button').forEach(b => b.onclick = () => { T = +b.dataset.n; show(); $('.go').onclick = all; }); };
+HASH.has('all') ? all() : show();
