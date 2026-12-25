@@ -19,7 +19,7 @@ The set of covers (concept-art.md section 5, "Opening an unknown") needs a table
 - `table.py`: the source and the checks (repeats of things, seats, hints, cages and bonds; colours, the first two of each cloak, mean distance under 13; words to avoid). Writes `table.json`. Written by the session (Opus) in one pass, all kinds side by side; `drawn` marks what E-0650 has as accepted pictures, whose texts describe them.
 - A fresh Opus reader compares all 31 against the rules.
 - `draw_prompts.py` and `open_prompts.py` write the lean prompts, `cut.py` and `open_cut.py` cut and measure, `entries.json` has the 496 covers, `opening.json` the opening.
-- Page (tab "The table"): https://claude.ai/artifact/JXaFWPTkZqWstqgrZ8rkgG, built by `build.py` from E-0655's `page.html`.
+- Page (tab "The table"): https://claude.ai/artifact/JXaFWPTkZqWstqgrZ8rkgG, built by `build.py` from E-0655's `page.html`. It is on the old Claude account (switched 2026-12-25); the whole page is kept in `raw/page-final/`.
 
 ## Result
 

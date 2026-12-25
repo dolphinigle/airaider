@@ -357,6 +357,7 @@ On 2026-12-25 the designer moved this work to another Claude account; the old ar
 - **The relic page** (REMADE on the new account 2026-12-25, https://claude.ai/artifact/F5X9HyMfoxHbC2zyoRnpYF; waiting for the designer's word): E-0657 `raw/page/` (index.html, art.js, pics/ c2-relic-e, c2-person-c, c2-best-b).
 - **Loot and reveals drafts** (next topic): E-0647 `raw/page/`.
 - Opening an unknown, with Who stays: E-0650 `raw/page/` (78 MB, over one call's 64 MB: send in two).
+- Making the cloaks (the covers' tables, all the pictures, the animated demo; finished): E-0656 `raw/page-final/` (50 MB; index.html, img/).
 - Fort data view: E-0649 `raw/page/`. End of week mockup: E-0636 `mock/`. Quest board with side quests: E-0641 `mock/`. Building screen mockup: E-0642 `mock/`.
 - Quest concept art and the older fort concept page were already another account's; their accepted pictures are in `docs/img/concept-art/`.
 - Not this folder's: Fort building concepts (folder 3), enemies, sprites, events, unit table: their own sessions remake them.
