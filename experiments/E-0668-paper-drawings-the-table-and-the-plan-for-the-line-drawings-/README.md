@@ -53,4 +53,10 @@ One read each, so a hint, not a proof. Reading is disturbed 2 to 3 of 10 in all;
 
 **The page:** "The table" tab of the artifact, built by `page.py` (its last copy is `page.html`).
 
-**Next, on the designer's word:** the first 18 drawings, one for each race and gender (`prompts.py TABLE/JOB ..`, then `api.py jobs-pd.txt`), about $1.95.
+**The pilot, five of the 18** (the designer: "pilot like 5 of them via images"; six drawings, $0.65): two-handed heavy for westerner-woman, dragonkin-man, easterner-man, catkin-woman, southerner-man; `page-pd.cjs` puts each on a real page of that race with the right strip. 46 to 53 s each. Read by Haiku only:
+
+- The hedgehog greeted the maul "as if greeting a giant cousin": the painter drew a porcupine and no maul. Rewritten in plain words and drawn again, well. **A comparison that names another creature or thing can be drawn as that thing**; "laid across like a bridge" came out right. 47 rows hold a comparison: put the risky ones in plain words before their drawing.
+- The beetle shows five legs, and its horn runs into the hammer's haft. The elephant's axe reads as a staff. The dragon and the sabre-toothed tiger are clean.
+- On the page the text stays readable in all five; the animal is faint there, as strength 2 is meant to be.
+
+**Next, on the designer's word:** their verdict on the five, then the other 13 of the 18 (about $1.40).

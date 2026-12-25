@@ -64,6 +64,8 @@ GPT Image 2.6 Sunburst, High, 2048 x 2048, about $0.11 a picture, no reference p
 >
 > No words, no letters, no frame. Background: pure white, opaque.
 
+Say the picture in plain words: "as if greeting a giant cousin" was drawn as a second animal, and the weapon was lost (E-0668).
+
 Put the creature where the screen has the most empty paper; the text above is for the unit's page, whose lower right is the emptiest and whose lowest tenth is under the row of faces.
 
 ![A drawing as it is asked for](../img/concept-art/paper/art-on-paper-drawing-as-asked-for.png)
