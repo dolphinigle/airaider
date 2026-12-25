@@ -989,6 +989,6 @@ So in v6 the picture behind the speaker's face changes with how they feel in tha
 
 ## FT-117 — v6: build the reveal screen (the covers fly off)
 
-**Status:** open, v6; the covers' art is done, the relics' own pictures, the ankle cuffs and the sound are not · **Reported:** 2026-12-25 (D-1103 points 2298, 2310, 2342)
+**Status:** open, v6; the covers' art is done, the relics' own pictures, the ankle cuffs and the sound are not · **Reported:** 2026-12-25 (D-1103 points 2298, 2310, 2342; at most five at once, 2356, 2362, 2365)
 
-The designer (2026-12-25), verbatim: "ok make sure everything is written down etc so that v6 implementor later can pick it up". Recruits, captives and relics arrive covered and are uncovered together in the foyer; hiring and capturing happen on the page after it. **Start at [concept-art.md, "To build it in v6"](design/concept-art.md#to-build-it-in-v6-ft-117):** the rules, the files, the sizes and the motion. Art: `v6/covers` (assets repo). The next page, Who stays, is in the same section; marking someone to leave is FT-113.
+The designer (2026-12-25), verbatim: "ok make sure everything is written down etc so that v6 implementor later can pick it up". Recruits, captives and relics arrive covered and are uncovered together in the foyer; hiring and capturing happen on a page of its own, Who stays. **Start at [concept-art.md, "To build it in v6"](design/concept-art.md#to-build-it-in-v6-ft-117):** the rules, the files, the sizes and the motion. Art: `v6/covers` (assets repo). The next page, Who stays, is in the same section; marking someone to leave is FT-113.

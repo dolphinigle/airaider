@@ -5,7 +5,7 @@ date: 2026-12-24
 status: done
 type: lab
 question: How is an unknown recruit or captive uncovered in v6, using only the splash and the sprite?
-verdict: "Accepted: everybody hidden under covers in the fort's foyer and uncovered together, a small plate below 4 stars and the big card for 4 and 5 (D-1103 points 2295, 2298, 2312); then one page with a full card and a list to compare in, where dismissing only marks until the week ends (point 2332)."
+verdict: "Accepted: everybody hidden under covers in the fort's foyer and uncovered together, a small plate below 4 stars and the big card for 4 and 5 (D-1103 points 2295, 2298, 2312); then one page with a full card and a list to compare in, where dismissing only marks until the week ends (point 2332); at most five at once, 4 and 5 star people talking beside their picture, an info card under each at the end (points 2356, 2362, 2365)."
 decisions: [D-1103]
 commit:
 ---
@@ -161,7 +161,7 @@ Three finished pictures over the mock's exact screens (point 2329): `c40-recruit
 
 ## Round 41: up to five at once
 
-Asked for in point 2356: at most five, not ten. One row, larger. Page (new account, updated in place by `pack.py`): https://claude.ai/artifact/HRgxCMeD6AUtjbQhS2joHN (slug `8504b0ab-b2c1-4202-9f07-672bda3319ed`). Waiting for the designer's look.
+Asked for in point 2356: at most five, not ten. One row, larger. Page (new account, updated in place by `pack.py`): https://claude.ai/artifact/HRgxCMeD6AUtjbQhS2joHN (slug `8504b0ab-b2c1-4202-9f07-672bda3319ed`). **Verdict (points 2360, 2365): accepted;** `-before`, `-burst` and `-relic` stand, the person cards and the end are round 42's.
 - **The five:** Ilyra (3 stars), the Captain's Axe (relic, 4), Runa (captive, 3, tied), Silvan (5), Odile (captive, 4, caged): every kind and every card in one pull. The relic was called a sword and always drawn as an axe; renamed.
 - **How:** `mock/mix.js` (`mplace`), `frames41.cjs <out> <a|b|c>`, `compose41.py`, `api.py jobs41.txt` (paid API, GPT Image 2.6 Sunburst High, point 2350; 2048 x 1152, about 50 s and $0.07 to 0.08 a picture, five at a time). References: the mock's screen for what and where, the accepted round 34 picture for the finish, the people large where they are uncovered.
 - **Added** (*Claude's*, after point 2319): the greeting in a bubble beside the 4 and 5 star people's cards.
@@ -170,7 +170,7 @@ Asked for in point 2356: at most five, not ten. One row, larger. Page (new accou
 
 ## Round 42: the talking card and the end with info cards (mock, then drawn)
 
-Point 2360. On the page's mock tab, "The reveal"; "To the end" jumps to the last screen. **Verdict (point 2362): good; every fact on the 4 and 5 star card too, no "Go to ..." buttons.** Drawn with `compose42.py`, `api.py jobs42.txt` (High, $0.08 a picture; Medium was $0.074 and "terrible", point 2364): `c42-four`, `c42-five`, `c42-end`, waiting for the designer's look. The end was drawn twice: the first gave every card a gold edge and the hall a banner with a sign; naming each card's edge colour mended it. `stars42.py` counts the stars. Every word and number checked right by Haiku.
+Point 2360. On the page's mock tab, "The reveal"; "To the end" jumps to the last screen. **Verdict (point 2362): good; every fact on the 4 and 5 star card too, no "Go to ..." buttons.** Drawn with `compose42.py`, `api.py jobs42.txt` (High, $0.08 a picture; Medium was $0.074 and "terrible", point 2364): `c42-four`, `c42-five`, `c42-end`. **Accepted (point 2365)**, saved as `opening/reveal-3`, `-5`, `-6`. The end was drawn twice: the first gave every card a gold edge and the hall a banner with a sign; naming each card's edge colour mended it. `stars42.py` counts the stars. Every word and number checked right by Haiku.
 - **A 4 or 5 star person's card:** the splash at the left, the sprite at the right saying the line. It lands celebrating (a captive angry), then holds one of three poses to compare: v6's talk pose, base, celebrate. The captives' talk and celebrate frames have no ankle cuff yet.
 - **The end:** a full card under each (traits, skills, attributes; the main ones lit) or a short one (no attributes, larger sprites). `frames42.cjs <out> <a|b|c>` checks both also at the worst case: 8 traits, 6 skills, the longest line and name; everything fits.
 
