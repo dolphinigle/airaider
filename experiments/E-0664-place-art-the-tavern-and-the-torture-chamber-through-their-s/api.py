@@ -25,4 +25,4 @@ def one(job):
     os.makedirs(os.path.dirname(f), exist_ok=True); open(f+'.tmp', 'wb').write(base64.b64decode(j['data'][0]['b64_json'])); os.replace(f+'.tmp', f); u = j['usage']; ii = (u.get('input_tokens_details') or {}).get('image_tokens', 0); usd = ((u['input_tokens']-ii)*5+ii*8+u['output_tokens']*30)/1e6
     with lock: D = json.load(open(C)) if os.path.exists(C) else {}; D[i] = dict(usd=round(usd, 4), quality=Q, size=SIZE); json.dump(D, open(C, 'w'), indent=1)
     print(i, f'{time.time()-t:.0f}s ${usd:.3f}', flush=True)
-with ThreadPoolExecutor(8) as ex: list(ex.map(one, sys.argv[3:]))
+with ThreadPoolExecutor(int(os.environ.get('AT_ONCE', 8))) as ex: list(ex.map(one, sys.argv[3:]))

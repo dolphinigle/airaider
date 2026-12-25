@@ -156,16 +156,24 @@ Castle Cookhouse and Dormitory T1 (above), Stone Guard Post T2 (above, its battl
 
 **All eight Prisons (point 2607).** Tier 1 above and the accepted tier 3 above were there; six more cells, nine redraws, six sets of bars (21 pictures, $2.29). What the redraws taught, now in `rooms.py`'s shared line for the Prison: "make it richly detailed" fills a cell with a mercenary's things (spear and shield, a barrel of swords); "the few poor things that prisoners are allowed to keep" gave toys, flowers and a leather collar; **"hardly anything else: only what is named here, and a bowl, a spoon or a folded shirt beside a bed … each in a bed of their own: four beds in all"** gives a bare cell with four beds every time (six of six). The underground Iron Prison's stream ran down the middle to the front edge; its row now keeps it behind the grate. Bars do not depend on the cell's take: one set served the redrawn cell. Faces are placed by the bars' measured gaps (`demo.py bars`). The tier 1 cell above was drawn with the older line. **Accepted (point 2609):** "looks fine. ok i think good enough."
 
-**What the bulk costs** (2026-12-26): 27 of 404 rows have a picture; 377 rooms and 2 redraws (the Colosseum and Menagerie underground, still all-human crowds) at $0.11 = $41.70; the second call for the 22 rooms with a piece in front, once and a half, $3.60; one room in six drawn again $7: **about $52**. Tier 1 alone: 96 rooms, about $13.
+**Tier 1 of every building is drawn (2026-12-26, point 2610), as placeholders:** 96 rooms beside the five that were there, both versions of every building: **$12.69** (96 rooms $10.51, 14 redraws $1.53, six front pieces $0.65). **For a game to use:** `raw/final/<id>.webp`, 2560x1440, the outdoors see-through and windows as glass; `raw/final/<id>-front.webp`, the piece that lies over people (nine rooms). `finish.py <id> …` makes both and the page's pictures. Page: tab "Tier 1, all buildings". *Not looked at by the designer yet.*
 
-### NEXT, START HERE: every kind of room is tried and accepted (point 2609); draw tier 1 on the designer's word
+- **Checked by Haiku:** `check1.py` (two reads a room against the rules), `ceil.py` (roof and upper floor, three reads), `ppl.py` (everybody painted in, enlarged).
+- **Fourteen redraws, and what caused them:** our own five painted in (Taproom below, chance); captives painted into the pens (rows now say "empty pens", all four tiers); a noose from "a post with a rope" (Discipline Yard above: "a big pulley"); guests too big in a shallow room (Museum, Garden: "a deep room"); guests on a gallery (Zoo: "stand on the floor"); very young-looking shoppers (both Markets, chance); roofs over four rooms above ground; the Guild Hall twice, its second take had a table in the middle of the clear floor.
+- **The roof line:** "the picture ends below the roof, and only wall reaches its top edge" in `rooms.py` `TALL`, above the ground only: four rooms of four came back without one. Underground a rock or beam roof shows in the accepted pictures too, so it stays.
+- **Left as they are:** the Beast Pens underground still have their visitors on a gallery after two takes; the Alchemy Lab's window frames came out magenta and were turned to wood by `finish.py` (`TINT`); the Sewing Room underground has a dress form; Haiku finds one shopper at each Market and one visitor at the Exhibit Room young-looking, unsure.
+- The older pictures are in E-0664 `raw/pics/tall/old/*-t1.png`.
 
-**How the bulk runs, tier by tier (1, then 2, 3, 4; the designer looks after each):**
-1. `python3 demo.py ask <id>` for each row without a picture, then E-0664 `api.py high 3072x2048 <id>:raw/mercs/<id>.png …`, eight at once, under two minutes a call of the tool. `demo.IDS` lists the ids.
-2. Haiku reads each empty room: anything along the front; the floor open to the bottom edge; people (none, or a few small ones at the back); writing, weapons in a cell, ceiling, second storey; magenta only in windows. Draw again only what breaks a rule, the row's words first.
+**What the rest costs** (2026-12-26): 281 rooms of tiers 2 to 4 and 2 redraws (the Colosseum and Menagerie underground, still all-human crowds), about $39 on the paid API. The designer: "when token reset we draw the rest"; read as the Codex subscription's reset, so ask which before starting.
+
+### NEXT, START HERE: tier 1 is drawn (point 2610); tiers 2 to 4 wait for the token reset
+
+**How the bulk runs, tier by tier (2, 3, 4; the designer looks after each):**
+1. `python3 demo.py ask <id>` for each row without a picture, then E-0664 `api.py high 3072x2048 <id>:raw/mercs/<id>.png …`, sixteen at once (`AT_ONCE=16`), in the background. `demo.IDS` lists the ids.
+2. Haiku reads each empty room (`check1.py`, `ceil.py`, `ppl.py`): anything along the front; the floor open to the bottom edge; people (none, or a few small ones at the back); writing, weapons in a cell, ceiling, second storey; magenta only in windows. Draw again only what breaks a rule, the row's words first.
 3. Rooms with `front:`: `demo.py lift <id>` and the second call; a Prison's bars the same command.
 4. The five people are for judging, not for the bulk: `grid.py` and `MOVED` only for the rooms shown.
-5. Show the tier on the page (small pictures of all, big on a click), costs named; stop there.
+5. `finish.py <id> …`, then the tier on the page as tier 1 is (`concepts.py` `tier1`; big pictures sent in two or three batches, 64 MiB a call); stop there.
 
 *Worth knowing:* the master mage's study and the well-run contracts office were drawn from earlier words than their rows have now; both were accepted (points 2488, 2492).
 

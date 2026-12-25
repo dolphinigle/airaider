@@ -2,12 +2,13 @@
 import html as X, json, os, re, sys
 H = os.path.dirname(os.path.abspath(__file__)); ST = json.load(open(H + '/../../v5/src/unitart/illustration-style.json'))
 DE = ('front', 'a bit back', 'far back', 'up at the back')
-MAG = 'flat, even magenta, #FF00FF'; TALL = 'The floor runs level to the bottom edge; the walls run up out of the top edge.'
+MAG = 'flat, even magenta, #FF00FF'; TALL = 'The floor runs level to the bottom edge; the walls run up out of the top edge: the picture ends below the roof, and only wall reaches its top edge.'
+CAVE = 'The floor runs level to the bottom edge; the walls run up out of the top edge.'   # below the ground a rock roof may show: accepted
 ENTER = 'runs level to the bottom edge and is clear there: people walk in from the front'   # the corridor passes every room (pts 2294, 2563); the Prison's bars have their door
 BACK = {'windows': f'Wherever the outdoors would show through a window or an opening, paint {MAG}, instead. {TALL}',
  'railing': f'The sky and all the land beyond the balcony are gone: {MAG}, fills their whole place. The floor runs level to the bottom edge.',
  'land': f'The sky and the far land beyond its own field are gone: {MAG}, fills their whole place. The field itself stays. The ground runs level to the bottom edge.',
- 'road': f'The sky and all the land beyond the gate are gone: {MAG}, fills their whole place. {TALL}', 'sea': TALL, 'rock': f'There are no windows and no daylight. {TALL}'}
+ 'road': f'The sky and all the land beyond the gate are gone: {MAG}, fills their whole place. {TALL}', 'sea': CAVE, 'rock': f'There are no windows and no daylight. {CAVE}'}
 # the Prison in two calls: the cell is drawn open, without its bars, and then the bars alone, as a layer of their own over the people
 BARS = 'The attached picture is a prison cell of a side-view game, open towards us. Draw the layer that will lie over it, in the same frame, size and style: only the bars that close its open front. {}, one row across the whole width, from the top edge to the bottom edge, only nine or ten of them, slim and set far apart, each gap four times as wide as a bar, so that the cell is seen clearly between them, with a closed barred door in the middle and its lock. Everything else, between the bars too, is one flat, even magenta, #FF00FF: no floor, no wall, no shadow, nothing of the cell itself.\n'
 # the painted people at the back, in the words of the event pictures (E-0553 art_lean.py `others` and `PEOPLE`; approved 2026-12-26): a people is said by what it looks like. rooms.txt names three for each tier
