@@ -240,7 +240,7 @@
 | In other work | Merc and thrall pictures | The big picture, four faces, the poses |  | 5,482 big pictures drawn; the rest in unit-art.md | look.ts:62 |
 | In other work | Enemies, elites and bosses | 36 kinds, 16 fighting styles |  | Look agreed on 20; the rest in the last phase (FT-121) | stage/assets.ts:55 |
 | In other work | Icons on paper | 124 goods, 21 skills, 5 attributes, 121 traits, needs, 6 elements, statuses, 12 enemy mods, 22 battle items, 9 kinds of items | `paper/icons-on-paper.jpg` | Colour woodcuts are the style (pt 2559); the list and the drawing wait (E-0670). In v5 most are emoji | engine/data/icons.ts |
-| In other work | Building icons and tiles | One object each, never a house |  | Pt 2553; the tiles' look is being chosen (E-0670) | look.ts:33, 322 |
+| In other work | Building icons and tiles | One object each, never a house |  | Pt 2553 reopened by pt 2592: a hanging shop sign on trial (E-0670) | look.ts:33, 322 |
 | In other work | Relic pictures | One for each kind of thing |  | The relics' effects are settled first (E-0660) | look.ts:217 |
 | In other work | Event pictures | Weekly events, raids, winters, openings, the levels of buildings, each faction's first quest, recruit, gift and blueprint |  | 6,157 in v5; new ones in E-0666, FT-128. The factions' 90 first times and their wars have stories and pictures in v6's set (E-0553), not in v5 | common.tsx:104, events/firsts.ts:46 |
 | In other work | Woodcuts behind the unit pages | One for each people and weapon | `paper/art-on-paper-wolf.jpg` | 18 of 810 drawn (E-0668, FT-127) |  |

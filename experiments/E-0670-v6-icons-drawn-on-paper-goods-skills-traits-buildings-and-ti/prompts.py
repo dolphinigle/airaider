@@ -67,3 +67,50 @@ C = {'c4-farm1': ('a farm', [VEG, GR, FL, F['t4-farm'][1][0]]), 'c4-farm2': ('a 
  'c4-smithy1': F['t4-smithy1'], 'c4-smithy2': ('a smithy', F['t4-smithy2'][1][:2] + [ARMS, ARMO]), 'c4-smithy3': ('a smithy', F['t4-smithy2'][1][2:] + ["three big interlocking brass gears on a workbench", "a stack of leather hides beside a cutting table"])}
 W4 = "Each is a small colour woodcut: bold carved dark brown lines, shadows cut as a few short strokes, and three or four flat matte inks printed under the lines, a different leading colour for each picture."
 for k, (w, L) in C.items(): open(f'prompts/{k}.txt', 'w').write(four(w, L).replace(WAY['a'], W4).replace('soft hand-torn paper edges', 'straight edges'))
+# round 7 (2026-12-26): a building's icon as a hanging shop sign, and one sample from every group of icons.txt
+def signs(L): return f"""Four shop signs, icons for a fantasy game whose whole interface looks like paper and ink. 1:1 square sheet, two rows of two, every sign the same size with wide clear gaps between them.
+
+Each is a small colour woodcut: bold carved dark brown lines, shadows cut as a few short strokes, and two or three flat matte inks printed under the lines. All four look made by the same hand.
+
+All four are the same sign: a broad wooden board with a rounded bottom, hanging by two short chains from a black iron bar. The board is pale wood, and one big object fills it almost to its edges. On the top left sign: {L[0]}. Top right: {L[1]}. Bottom left: {L[2]}. Bottom right: {L[3]}.
+
+Each object has a simple shape, easy to know at the size of a fingernail. {END}"""
+S = {'s-obj': ["a black anvil", "a black cooking pot", "two crossed pickaxes", "a foaming wooden mug"],
+ 's-fix': ["a brick furnace with a glowing orange fire", "a domed brick oven with a loaf of bread in its mouth", "a dark mine tunnel held up by wooden beams, rails running into it", "a big wooden barrel with a tap"]}
+for k, L in S.items(): open(f'prompts/{k}.txt', 'w').write(signs(L))
+# one line a sample: group of icons.txt | the icon | what is drawn
+SAMPLES = [l.split(' | ') for l in """Goods | Cheese | a round yellow wheel of cheese with one wedge cut out
+Skills and attributes | Mining | a miner's pickaxe
+Peoples, bodies, marks | Wolfkin | a grey wolf's head, seen from the side
+Personality and mood | Proud | a peacock with its tail fanned out
+Backgrounds | Witch | a tall pointed black hat with a purple band and a wide brim
+Fighting styles | Weapon and shield | a round red shield with a sword standing behind it
+Injuries | Arm | a bent arm resting in a white cloth sling
+Damage types | Lightning | a jagged yellow lightning bolt
+Needs | Baths | a wooden bathtub full of white foam
+Factions | Western Kingdom | a golden lion standing on its hind legs on a round blue emblem
+Quest and elite mods | Vampiric | a black bat with spread wings and red eyes
+Attack changes | Poisonous | a dagger dripping with green poison
+Abilities | Shield Wall | three tall blue shields standing side by side, overlapping
+Battle items | Shrapnel Bomb | a round black iron bomb studded with nails, its fuse burning
+Prizes and items | Reroll orb | a blue glass orb with two white arrows chasing each other in a circle inside it
+Relics | Squad leader | a red war banner on a pole with one big golden star on it
+Moodlets | Letter from home | an open envelope with a letter peeking out, a red heart on the letter
+Weather and seasons abroad | Blood Moon | a full blood-red moon with a thin dark cloud across it
+Company numbers | Manpower | two soldiers' heads in steel helmets, side by side
+Time | Autumn | an orange maple leaf
+Menus and layers | Build | a mason's trowel with a dab of mortar on it
+Parts of the build menu and tabs | Gatherers | a woven basket with a small sickle leaning on it
+Buttons | Dismiss | a wooden door standing half open in its frame
+What a unit is or does | Idle | a yellow crescent moon wearing a blue nightcap
+States of things and buildings | Spoils | a brown rotten apple with a bite out of it and a fly on it
+Upgrades of their own | Night Patrols | a lit iron lantern with a ring handle
+Quest and route | Difficulty | a white skull, seen from the front
+Marks in a fight | Stunned | three yellow stars circling on a swirl
+Paper and events | Festival | a string of three round paper lanterns, red, yellow and blue
+Bonds | Lovers | two red hearts overlapping, one arrow through both
+Map | Our fort | a small round stone tower with a red flag on top
+Settings, sound, saves | Music | a wooden lute""".split('\n')]
+for i in range(8): open(f'prompts/k-{i}.txt', 'w').write(icons4([x[2] for x in SAMPLES[i::8]]))  # every eighth, so a sheet mixes the groups
+TS = [('Goods tiles', 'Kitchen: Bread', "a kitchen's brick oven with golden loaves on a wooden paddle"), ('Embassy, empty and winter tiles', 'Embassy: Kingdom', "a wooden wagon heaped with gifts, covered in blue cloth with a golden lion on it"), ('Embassy, empty and winter tiles', 'Winter: Farm', "a farm field asleep under thick snow, the rows just showing, a snowy rake"), ('Second recipe tiles', 'Kitchen: Soup of fish', "a kitchen's black cauldron of soup over a fire, two whole fish beside it")]
+open('prompts/k-tiles.txt', 'w').write(four('a fort', [x[2] for x in TS]).replace(WAY['a'], W4).replace('soft hand-torn paper edges', 'straight edges'))

@@ -7,7 +7,7 @@ for l in open('icons.txt'):
     if l.startswith('== '): n, s, w = [x.strip() for x in l[3:].split('|')]; G.append(dict(name=n, set=s, where=w, draw=[], opt=[], done=[], same=[], code=[], have=[])); continue
     if not l or not G: continue
     g = G[-1]
-    if l[:5] in ('# NOT', '# WOR'): continue
+    if l[:5] in ('# NOT', '# WOR', '# REL'): continue
     if l[0] in '~#*' and l[1] == ' ': g[{'~': 'same', '#': 'code', '*': 'have'}[l[0]]].append(l[2:]); continue
     o = l[:2] == '? '; l = l[2:] if o else l
     if g['set'] == 'tiles':
