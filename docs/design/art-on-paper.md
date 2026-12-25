@@ -4,7 +4,7 @@ A light sheet of paper with a large woodcut-like line drawing in its background,
 
 ![The wolfkin man's paper, behind a merc's facts](../img/concept-art/paper/art-on-paper-wolf.jpg)
 
-**Accepted:** the drawing on paper (points 2466, 2469), the colours mixed over it at random (point 2472), the strength (point 2473: number 2 of five). **To draw:** one for each race, gender, skill or fighting style, and kind, 1,566 in all, from a table written first (point 2490; the plan: [E-0668](../../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md)); eleven early ones by race and kind are in `docs/img/concept-art/paper/drawings/`. Every race has several animals (point 2494); **open:** the list, proposed in E-0668.
+**Accepted:** the drawing on paper (points 2466, 2469), the colours mixed over it at random (point 2472), the strength (point 2473: number 2 of five). **To draw:** one for each race, gender, skill or fighting style, and kind, 1,566 in all, from a table written first (point 2490; the plan: [E-0668](../../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md)); eleven early ones by race and kind are in `docs/img/concept-art/paper/drawings/`. The animals are settled (point 2508, below); **open:** how much detail, five styles shown in E-0668.
 
 **Paper is the whole game's look for reports and lists** (point 2496; [ui-language.md](ui-language.md) principle 12). Next on paper: Morale and Terror (E-0667), the end of the week, the goods list.
 
@@ -19,6 +19,22 @@ A light sheet of paper with a large woodcut-like line drawing in its background,
    Boxes on it have an outline and no fill, so the drawing runs through them (point 2485).
 5. **The subject says who it is about.** On a unit's page race and gender choose the creature and its plants, merc, thrall or captive its state.
 6. **It must make sense at a glance.** A thrall's cat on a collar and chain was senseless: now no creature wears or is tied to anything. A thrall's lies at rest while a chain winds through the plants like a vine; a captive's looks straight out, bars and a rope along the sheet's edges.
+
+## The animals
+
+Approved (point 2508), from 559 judged one by one (E-0668 `animals/`). No two races share one or have ones that look alike in line art; the writer picks the one that fits the job.
+
+| Race | Men and women | Only men | Only women |
+|---|---|---|---|
+| Wolfkin | wolf (about half), fox, husky, Samoyed, borzoi, jackal | German shepherd, Doberman | |
+| Catkin | house cat, lynx, tiger, snow leopard, panther, two-tailed cat, sabre-toothed tiger | lion, leopard, winged lion | long-haired cat |
+| Dragonkin | horned dragon, winged dragon, wyvern, sea dragon, long Eastern dragon | armoured dragon, crocodile, T-rex | long-necked dragon, feathered dragon |
+| Elf | unicorn, owl, swan, hare, swallow, moth | stag, winged stag | hind |
+| Orc | boar, bison, mammoth, rhinoceros, ram, vulture, bat | | |
+| Northern | bear, raven, moose, orca, walrus, seal, ermine, otter, narwhal, octopus | | |
+| Eastern | crane, phoenix, carp, giant panda, red panda, monkey, tortoise, nine-tailed fox, rhinoceros beetle | | |
+| Southern | elephant, cobra, peacock, camel, oryx, gazelle, parrot, giraffe, zebra, scorpion, seahorse | | |
+| Western | war horse, eagle, falcon, bull, rooster, badger, hedgehog, griffin, pegasus | | |
 
 ## Asking for the drawing
 

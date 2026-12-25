@@ -1,0 +1,10 @@
+// page.cjs: each style's drawing on Silvan's real page (E-0663's mock), at the accepted strength 2 -> raw/look/page-ID.jpg, and the worst contrast is E-0663 contrast.cjs's business
+const p = require('/mnt/work/airaider/4/v5/node_modules/playwright'), fs = require('fs'), path = require('path'), M = fs.readdirSync('..').find(f => f.startsWith('E-0663'));
+(async () => { const b = await p.chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' }), g = await b.newPage({ viewport: { width: 1920, height: 1080 } }); g.on('pageerror', e => console.log('ERR', e.message));
+  const miss = new Set(); g.on('requestfailed', r => miss.add(r.url().slice(-30)));
+  await g.goto('file://' + path.resolve('..', M, 'mock/play/merc.html') + '#Silvan,2'); await g.waitForTimeout(900);
+  await g.evaluate(u => Object.assign(window.ART, { 'wb-merc-5.webp': u }), 'data:image/webp;base64,' + fs.readFileSync('../../docs/img/concept-art/merc/strips/merc-legendary.webp').toString('base64')); // his strip, from the saved pieces
+  for (const s of process.argv.slice(2)) { const A = Object.fromEntries([1, 2, 3].map(q => [`dc-wolfkin-man-merc-${q}.webp`, 'data:image/webp;base64,' + fs.readFileSync(`raw/look/${s}-${q}.webp`).toString('base64')]));
+    await g.evaluate(A => Object.assign(window.ART, A), A); await g.keyboard.press('ArrowRight'); await g.waitForTimeout(150); await g.keyboard.press('ArrowLeft'); await g.waitForTimeout(700);
+    console.log(s, await g.evaluate(() => document.querySelector('h1').textContent)); await g.screenshot({ path: `raw/look/page-${s}.jpg`, type: 'jpeg', quality: 90 }); const h = await g.addStyleTag({ content: '#c1>*,#c2>*,#un,#say,#strip,#bk{visibility:hidden!important}' }); await g.screenshot({ path: `raw/look/ground-${s}.png` }); fs.writeFileSync('raw/look/facts.json', JSON.stringify(await g.evaluate(() => window.FACTS))); await h.evaluate(e => e.remove()); }
+  console.log('missing', [...miss]); await b.close(); })();

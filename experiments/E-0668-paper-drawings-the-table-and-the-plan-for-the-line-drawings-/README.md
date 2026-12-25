@@ -29,4 +29,18 @@ A proposal only: nothing is written by the table's writer and nothing is drawn y
 
 ## Result
 
-Waiting for the designer: the animals for each race. Then the table is written.
+**The animals are approved** (point 2508): [art-on-paper.md](../../docs/design/art-on-paper.md), "The animals".
+
+**Five styles** (`styles.py`, `api.py jobs-st.txt`, `colour.py`, `page.cjs`, `contrast.py`; six drawings, $0.65): the same wolf and greatsword, only the style words differ, each on Silvan's real page (E-0663's mock) at strength 2.
+
+| Style | Ink on the sheet | Haiku, blind, on the page: what it named, how sure, how handsome |
+|---|---|---|
+| brush | 13.8% | a four-legged animal, thistle; 4; 5 |
+| outline | 11.0% | a big cat, leaves; 5; 6 |
+| woodcut | 11.3% | wolf, sword, thistles; 6; 6 |
+| engraving | 17.6% | plants only; 5; 5 |
+| ornament | 13.5% | knotwork, a wolf's or dog's head; 5; 7 |
+
+One read each, so a hint, not a proof. Reading is disturbed 2 to 3 of 10 in all; the contrast behind the words is about the same in all five. The first woodcut ran off the right edge: the prompt now says "shown whole, toward the right of the sheet" in place of "in the right half".
+
+Waiting for the designer: which style. Then the table, wolfkin men first.
