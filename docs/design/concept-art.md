@@ -295,6 +295,8 @@ Accepted (mercs pts 2275, 2284; tiers, captives, relics and the outline pt 2295;
 - **The order** (*Claude's*): everyone below 4 stars at the same moment, then the 4 stars, then the 5 stars, one after another; a click ends a card.
 - **Nothing is decided here:** no hire, dismiss, wage, gold or tick. No "Go to ..." buttons (pt 2362); relics are simply kept.
 
+**Who stays is to be redone on paper, like a unit's page (pt 2496);** what it shows, below, stays.
+
 **Who stays, the page after it (pts 2319, 2321, 2323, 2325, 2329, 2332):** where the player hires, dismisses, captures and lets go. The reveal has no button to it any more (pt 2362); where it is opened from is settled with the interface.
 - **Only the newcomers,** recruits and captives together in one list, built for very many of them; the player's own people and rooms are not on it, only the count of beds and pens.
 - **The big card shows what v5's just-met card shows:** the greeting, level, name, stars, weeks left, race, gender, every trait by name, every skill, the attack, the five attributes. **The main skill and the attribute it works from are lit in gold.**
