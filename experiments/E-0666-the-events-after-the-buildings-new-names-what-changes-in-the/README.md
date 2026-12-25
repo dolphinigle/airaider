@@ -34,7 +34,7 @@ The designer (2026-12-25): "get the event table, and check if the events that ar
 
 **Waits for the rooms, being written again (pt 2456):** every picture that shows one room of one level. The level-up stories were done without the rooms: they stand on people, the building's purpose and its named upgrades.
 
-**Not in the plan, told to the designer:** no events exist for growing to levels 2, 5 and 6 (each building has three cards, for levels 3 and 4), and none for captive requests at the Contracts Office (FT-125).
+**Not in the plan, told to the designer:** no events exist for growing to levels 5 and 6 (not designed yet; level 2 was a bug and is written, point 2503, its 53 pictures wait with the rooms), and none for captive requests at the Contracts Office (FT-125).
 
 ## Setup
 
