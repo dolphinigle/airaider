@@ -36,3 +36,15 @@ P['tile'] = f"""Nine little work places for a fantasy game whose whole interface
 
 Each has one or two large things, easy to tell apart at the size of a postage stamp. No people, no lettering. Everything outside the nine pictures is fully transparent."""
 for k, t in P.items(): open(f'prompts/{k}.txt', 'w').write(t)
+# four to a call from here on (D-1103 point 2554): the tiles the Farm and Smithy screens still lack
+def four(what, L): return f"""Four little work places of {what} for a fantasy game whose whole interface looks like paper and ink. 1:1 square sheet, two rows of two. Each is a square picture with soft hand-torn paper edges, filled to its edges, all the same size with even gaps between them.
+
+{WAY['a']} All four look made by the same hand and are seen from the same high angle, looking down.
+
+Top left: {L[0]}. Top right: {L[1]}. Bottom left: {L[2]}. Bottom right: {L[3]}.
+
+Each has one or two large things, easy to tell apart at the size of a postage stamp. No people, no lettering. Everything outside the four pictures is fully transparent."""
+F = {'t4-farm': ('a farm', ["an orchard with four round apple trees full of red apples", "a field of tulips in stripes of red, pink and yellow", "a field of tobacco plants with big flat leaves", "a bare field of freshly raked furrows with a small wooden rake"]),
+ 't4-smithy1': ('a smithy', ["a small brick furnace pouring glowing iron into moulds, dark ingots beside it", "a stone furnace glowing white, with a stack of bright steel bars", "a long chain of big iron links coiled round an anvil", "a workbench with an iron hammer, an axe and a saw"]),
+ 't4-smithy2': ('a smithy', ["a workbench with a bright steel pickaxe, a wrench and tongs", "a half-built square iron cage with thick bars", "one ornate golden-hilted sword on a blue velvet cloth", "a cold empty corner of bare stone flags with an unlit hearth"])}
+for k, (w, L) in F.items(): open(f'prompts/{k}.txt', 'w').write(four(w, L))

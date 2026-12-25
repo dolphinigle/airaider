@@ -3,7 +3,7 @@ import json, os, sys, numpy as np
 from PIL import Image, ImageFilter
 from scipy import ndimage as nd
 os.chdir(os.path.dirname(os.path.abspath(__file__))); out = sys.argv[1]; os.makedirs(out + '/i', exist_ok=True)
-SH = dict([('ic-a', (4, 4)), ('ic-b', (4, 4)), ('ic-c', (4, 4)), ('bld', (3, 4)), ('tile', (3, 3))])
+SH = dict([('ic-a', (4, 4)), ('ic-b', (4, 4)), ('ic-c', (4, 4)), ('bld', (3, 4)), ('tile', (3, 3)), ('t4-farm', (2, 2)), ('t4-smithy1', (2, 2)), ('t4-smithy2', (2, 2))])
 for k, (R, C) in SH.items():
     im = Image.open(f'raw/pics/{k}.png').convert('RGBA'); a = np.array(im)[..., 3]; W, H = im.size
     lab, n = nd.label(nd.binary_dilation(a > 40, iterations=6)); cell = np.zeros(n + 1, int) - 1; size = nd.sum(a > 40, lab, range(n + 1))
@@ -17,11 +17,26 @@ for k, (R, C) in SH.items():
         px = np.array(im); px[m != c] = 0; b = Image.fromarray(px).crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)); s = int(max(b.size) * 1.08); q = Image.new('RGBA', (s, s)); q.paste(b, ((s - b.width) // 2, (s - b.height) // 2)); q = q.resize((384, 384), Image.LANCZOS); q.save(f'{out}/i/{k}-{c}.webp', quality=92)
         if k[:2] == 'ic' or k == 'bld':  # the same with a thin rim of paper, for dark panels
             al = q.split()[3].point(lambda v: 255 if v > 90 else 0).filter(ImageFilter.MaxFilter(15)).filter(ImageFilter.GaussianBlur(1.5)); r = Image.new('RGBA', q.size, (243, 233, 211, 0)); r.putalpha(al); r.alpha_composite(q); r.save(f'{out}/i/{k}-{c}-r.webp', quality=92)
+# the inside of each tile without its torn edge, to fill a square of the building menu (menu.cjs)
+import glob
+for f in glob.glob(out + '/i/tile-*.webp') + glob.glob(out + '/i/t4-*.webp'):
+    q = Image.open(f).convert('RGBA'); q = q.crop(q.getbbox()); m = round(min(q.size) * .05); q.crop((m, m, q.width - m, q.height - m)).convert('RGB').resize((320, 320), Image.LANCZOS).save(f.replace('/i/', '/i/c-'), quality=90)
 # one file: the pictures go into the page as data
 import base64, io
 P = {}
-for f in sorted(os.listdir(out + '/i')):
+for f in sorted(f for f in os.listdir(out + '/i') if f[:2] != 'c-'):
     q = Image.open(f'{out}/i/{f}'); q = q.resize((128, 128), Image.LANCZOS) if '-r.' in f else q; b = io.BytesIO(); q.save(b, 'webp', quality=90); P['i/' + f] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
+# the accepted papers and woodcuts (E-0669), for the tab On the papers
+E9 = [d for d in os.listdir('..') if d.startswith('E-0669')][0]; R9 = f'../{E9}/raw/pics/'
+def put(k, q, ql=85): b = io.BytesIO(); q.save(b, 'webp', quality=ql); P[k] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
+sh = Image.open(R9 + 'dr-sheets.png')
+for k, x, y, w, h, t in [('p0', 21, 90, 639, 449, 1), ('p1', 696, 89, 649, 452, 1), ('p2', 1381, 88, 644, 452, 1), ('p3', 1379, 616, 645, 447, 0), ('p4', 23, 614, 637, 453, 0)]:
+    q = sh.crop((x - 4, y - 4, x + w + 4, y + h + 4)); put(k, q.rotate(90, expand=True) if t else q)
+for k, f in dict(w0='gold', w1='skill', w3='strip').items():
+    g = Image.open(R9 + f'dr-w-{f}.png').convert('L').resize((1365, 768), Image.LANCZOS); q = Image.new('RGBA', g.size, (92, 58, 24, 255)); q.putalpha(g.point(lambda v: 255 - v)); put(k, q, 70)
+for k in ('farm-now', 'farm-paper', 'smithy-now', 'smithy-paper'):  # menu.cjs
+    if os.path.exists(f'raw/look/menu-{k}.png'): put('m/' + k, Image.open(f'raw/look/menu-{k}.png').convert('RGB'), 88)
+g = Image.open('../../docs/img/concept-art/hold/tiers/fort-T3.jpg').convert('RGB'); put('bg', g.resize((1280, 1280 * g.height // g.width)), 60)
 h = open('page.html').read().replace("<script>{\n", "<script>{\nconst P=" + json.dumps(P, separators=(',', ':')) + ";\n", 1)
 h = h.replace('src="i/${k}-${i}${r?\'-r\':\'\'}.webp"', 'src="${P[`i/${k}-${i}${r?\'-r\':\'\'}.webp`]}"').replace('<img src="i/${k}-${i}.webp"', '<img src="${P[`i/${k}-${i}.webp`]}"').replace('.src=b.dataset.z', '.src=P[b.dataset.z]')
 open(out + '/index.html', 'w').write(h); print(len(h) // 1024, 'KB', len(P), 'pictures')
