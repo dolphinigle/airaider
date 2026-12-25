@@ -227,5 +227,51 @@
   "restraint": "A plain band of rough hide is tied with cord round one wrist.",
   "jobPiece": "notched greatsword",
   "keepsake": "a torn strip of his opponent's green sash tied round the upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator)",
+  "id": "thrall-melee-6",
+  "name": "Dragonkin crocodile pit-champion thrall",
+  "archetypeFamily": "berserker",
+  "twist": "An undefeated crocodile pit champion who swings a giant rusty axe and still fights his chains.",
+  "personality": "savage, proud, relentless, untamed",
+  "expression": "a burning red glare, jaws shut hard",
+  "face": "a true crocodile head: a long, broad, heavy crocodile snout with raised nostrils at its tip, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down the back of his neck, no horns, smooth sides to his head, no ears, no head hair, matt bone-white scales, a pale grey lower jaw and throat, burning red eyes with slit pupils; pale old claw scars over the snout",
+  "body": "bara",
+  "bodyText": "a gigantic, brutally muscled bara build, a massive chest, sculpted abs, enormous arms and thighs, matt bone-white scales with a pale grey scaled chest and belly, old scars across the chest and arms, rows of bony ridges down his back, a thick bone-white crocodile tail with jagged ridges",
+  "mark": "body scar: many old claw and blade scars across the chest and arms",
+  "heightCm": 200,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn dark-red loincloth over short worn brown breeches, a frayed rope belt, dirty cream bandages wound round both fists and forearms, bare scaled chest, belly and legs, bare clawed feet",
+  "palette": [
+   [
+    "arena red",
+    "#6e2226"
+   ],
+   [
+    "dirty bandage",
+    "#d2c4a4"
+   ],
+   [
+    "rust brown",
+    "#6b4a35"
+   ]
+  ],
+  "kit": "a giant, rusty, jagged double-ended battleaxe",
+  "variant": "giant rusty axe",
+  "work": "Arena: gladiator, fights for the crowd",
+  "disposition": "Violent",
+  "before": "A pit fighter who never lost a bout",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A thick riveted dark iron collar is closed round his neck, its front smooth and plain all the way round, and a heavy dark iron cuff sits on each wrist, each cuff trailing a short broken chain.",
+  "jobPiece": "giant rusty axe",
+  "keepsake": "",
+  "lowerGarment": "short worn brown breeches"
  }
 ]

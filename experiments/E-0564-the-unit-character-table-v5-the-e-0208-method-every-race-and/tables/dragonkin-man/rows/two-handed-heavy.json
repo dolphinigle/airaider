@@ -148,5 +148,42 @@
   "variant": "double-headed stone axe",
   "work": "athletics: fells, chops and stacks heavy logs in the Work Yard",
   "lowerGarment": "a short fitted war-purple wool loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-5",
+  "name": "Dragonkin crocodile greatsword mercenary",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold crocodile mercenary with an executioner's greatsword who takes the jobs nobody else survives.",
+  "personality": "cold, silent, professional, fearless",
+  "expression": "a cold, level stare, jaws shut",
+  "face": "a true crocodile head: a long, broad, heavy crocodile snout with raised nostrils at its tip, firm scaly lips that cover his teeth when his mouth is closed, bony ridges over his brows and down the back of his neck, no horns, smooth sides to his head, no ears, no head hair, matt near-black scales, an ash-grey lower jaw and throat, cold yellow eyes with slit pupils; an old sword scar, pale against the black, straight across the snout",
+  "body": "bara",
+  "bodyText": "a towering, massively muscled bara build, a huge chest, sculpted abs, thick arms and thighs, matt near-black scales with an ash-grey scaled chest and belly, rows of bony ridges down his back, a heavy near-black crocodile tail with two rows of tall ridges",
+  "mark": "face scar: an old sword scar, pale against the black, straight across the snout",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "long coat open over a bare chest",
+  "clothes": "a long black leather coat worn open over his bare scaled chest and abs, its hem cut ragged at the calves, one spiked gunmetal steel guard on the left shoulder, two wide black belts with steel buckles, dark charcoal trousers, heavy steel-capped black boots, a dried-blood red cloth wound round the right forearm",
+  "palette": [
+   [
+    "coat black",
+    "#1f1f24"
+   ],
+   [
+    "gunmetal",
+    "#6d7680"
+   ],
+   [
+    "dried blood",
+    "#7a1f22"
+   ]
+  ],
+  "kit": "a huge, chipped executioner's greatsword with a broad, square-tipped blade",
+  "variant": "executioner's greatsword",
+  "work": "athletics: fells, chops and stacks heavy logs in the Work Yard"
  }
 ]
