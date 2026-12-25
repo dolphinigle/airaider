@@ -75,5 +75,5 @@ Open.
 ## The rooms written again (2026-12-25, point 2465)
 
 - **`concepts.txt`:** the new texts, one plain sentence a tier. The Prison is agreed; the Tavern, Contracts Office, Laundry, Captive Yard and Mage Tower are Claude's samples, not yet judged. `python3 concepts.py` checks the names against `tiers.txt` and builds the page from `concepts.src.html`.
-- **`picture.txt` (point 2467), the picture table:** where each person stands, mood and light, extra props; samples for the five buildings. `prompt-sample.txt`: one full prompt, the AI-written part, then the fixed lines. Both go on the page through `concepts.py`.
+- **`picture.txt` (point 2467), the picture table:** where each person stands, mood and light, extra props; samples for the five buildings. `prompt-sample.txt`: one full prompt, the AI-written part, then the fixed lines. The fixed lines open with "Make the room richly detailed", and call the attached picture only a guide to places and size: the older "on a bare floor in front of a bare wall" (E-0664 `mercs.py`) reads as if the room were bare, never use it again (the designer: "wtf is this"). Both go on the page through `concepts.py`.
 - **Page:** Room concept samples, https://claude.ai/artifact/SawwujcZJRtiKL6V4tRMkD (slug `cf31df7e-74d2-4e10-8188-cad1598385ea`), from `raw/concepts/index.html`.
