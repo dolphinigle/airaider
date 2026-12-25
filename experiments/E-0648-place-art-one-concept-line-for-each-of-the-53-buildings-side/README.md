@@ -37,6 +37,8 @@ First draft, 53 lines. The designer dropped the "thing seen first" column and th
 
 **One building all the way up** (pt 2417: "arena -> asnd arena???", the Salon "egregrious"). All 53 ladders redone (the pattern: a humble start, the plain name, castle or master, grand, royal, legendary); a building's own name now stands apart from its tier names (`today's name > building's name` in `tiers.txt`). A Haiku read of "which of two neighbors is the upgrade" was tried on a draft and dropped: it called most pairs unclear, even Grand Tavern to Royal Tavern.
 
+**Tier 3 names of their own** (pt 2419): 31 "Castle ..." names replaced; three kept.
+
 ### Remaking the page
 
 The page belongs to the Claude account that made it (the designer switches account on or after 2026-12-25). On another account:
