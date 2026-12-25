@@ -28,6 +28,8 @@ Working screens in `mock/play/`, one page: https://claude.ai/artifact/L4we8vZU3c
 
 **The end of the week** (`week.html`, data and pictures from `week.py`): the first redraw, in the Terror page's look with a layout of its own, was refused for not matching the accepted concept art (point 2513); now panel by panel the layout of `screens/week-1`, `week-2` with E-0636's data and comments, on paper, with the Terror page's ink, icons and drawing. Three versions of one code (point 2505): `#merc` one sheet, `#merc,papers` three sheets and a strip, `#merc,many` a sheet for each panel; `#thrall`, `#calm` likewise. A full week first closes up (`.tight`), then drops comments, then graphs, then later shortages.
 
+**The end of the week as concept art** (points 2517-2520; `draw.py` `SCREEN`, `EDGE`; `raw/pics/dr-scr3-{a,b,c}.png`): the split layout with the accepted unit card, in three kinds of paper (a soft handmade edges, b a printed edge each, c each a real thing); the art after the Terror page's tug of war, along the bottom of every paper that grows. `dr-scr-*` and `dr-scr2-*` are the two rounds before. For the working screen, not in it yet: the accepted card empty in nine colours (`dr-card-whole`, `dr-card-half`) and thirteen woodcuts (`dr-w-*`).
+
 **The goods list, accepted (point 2504)** (`goods.html`, `#hidden`): the accepted list's place and size over the fort, which stays dark. v5's 122 goods by maker, the icons the real ones; what runs out or is out also stands in one line at the top; the eye button hides the locked ones (as on Morale); a press opens the good: who makes it, who uses it, the weeks left. The numbers are an example.
 
 **A small Prestige step, accepted (point 2509)** (`step.html#1` to `#20`, `-two`, `#all`): the first, a note between two violet strips, was refused (point 2506); now a printed sheet for each of the twenty Prestige tiers. The list of what is on each is `TIER` in `draw.py` (`raw/pics/dr-step-*`, $2.16 for the twenty); the middle two thirds stay plain, measured: under 1% ink where the content stands.
@@ -36,7 +38,7 @@ Working screens in `mock/play/`, one page: https://claude.ai/artifact/L4we8vZU3c
 
 ## Verdict
 
-The goods list is accepted. The Prestige step is accepted, its twenty papers wait for a look. Waiting: Who stays with its separate list, the end of the week.
+The goods list is accepted. The Prestige step is accepted, its twenty papers wait for a look. Waiting: Who stays with its separate list, the end of the week's kind of paper.
 
 ## Next
 
