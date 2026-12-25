@@ -35,7 +35,7 @@ The designer (D-1103 point 2353): the relic subtypes are designed next, before l
 
 **Next:** "START HERE" below.
 
-## The effects for v6 (points 2558 to 2601): START HERE
+## The effects for v6 (points 2558 to 2614): START HERE
 
 **Settled by the designer:**
 - **Value 1★:** the 21 skills, +0.5 level a star.
@@ -59,6 +59,13 @@ For v6's builder: the Reliquary multiplies every effect (up to x1.3), so Prodigy
 - **Clean cel took three rounds** (the designer on the first: "doesnt look like clean cel at all"). Clean Cel B's own words and the sprites' `rendering` both give a soft painted render on lone objects, with an E-0585 picture attached too (Haiku 3 to 5 of 10). What helped: drop "richly detailed", ask for two tones, and say that fur, leaves, folds and wood grain are "a few big simple drawn shapes, each with one crisp shadow" (`st-celq`, 7 on the first sheet; `st-celp` is purer, 8, but plain like a sticker).
 - **Seen (Haiku):** no paste faults or broken relics. All twelve cel relics together score 6: it finds the tapestry, the ruby and the folding screen still soft and without outlines.
 - Cost of the style rounds: about $2.
+
+**NEXT: draw one of each eight (point 2614; the table is approved, "looks good").** The other seven of each wait until the designer's tokens reset.
+1. **A drawing script** from `demo2.py`: the rows of `table.json` whose third field is 1 (264), plus the Arena's 2★ poster (the only 2★ Painting); four looks a sheet through `style.text('wood', …)`, 1536 x 1536, `api.py` (GPT Image 2.6 Sunburst High, $0.077 a sheet, about 50 s, ten at once); 67 sheets, about $6 with redraws. Mix effects and stars on a sheet, so four like things never stand together.
+2. **Change the frame text first:** any writing is a few plain wavy lines; no numbers; each relic is one joined object with nothing floating loose (loose bits stray into the next quarter); the thing's use shows in its outline (the demo's dragon-wing bow read as a scythe, an empty platter as a mirror frame).
+3. **Five sheets first,** a Haiku look, on the page for the designer; then the other 62.
+4. Cut with `cutst.py`; check by code (transparent, one piece, nothing at an edge) and Haiku (right thing at a glance); redraw the failures; show all on the page's table (its cards have no pictures yet).
+5. **The demo's icons in `raw/style/demob-*` may be kept** for their relics but the owl (its look lost its numbers) and the tortoise shell (rewritten since).
 
 **THE TABLE (points 2588, 2591, 2595, 2601, the designer's): 2,112 finished relics,** eight for each of the 66 effects at 2, 3, 4 and 5★: type, name, story, look, and a hidden tag. The game has no relic AI call. It is `table.json` (one relic a line: effect, star, 1 to 8, type, name, story, look, subtype tag) and the page's first tab.
 - **Settled:** v6 draws one of each eight: 264 icons, 66 sheets of four, about $6. A half star takes the star below and a 1★ relic the 2★ ones; the thing follows the bonus with the highest star, then the rarest; a rerolled relic turns into a new thing. The same object may come often (swords) as long as no two relics are alike. Type and subtype (v5's 6 and 34, point 727) are tags that only events read, chosen after the relic was written.
