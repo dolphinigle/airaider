@@ -223,7 +223,7 @@ The quest's watched screen with its interface, for v6, accepted as the final con
 - **One brown ink, and fainter than in the picture** (pt 2529): start from the strengths in [art-on-paper.md](art-on-paper.md), "Printing it", and lower them if the numbers still compete.
 - **A paper that changes length** (*Claude's*): its woodcut is fixed to the bottom edge and cropped at the top.
 - **The unit cards are the accepted rarity card** (pt 2517; [ui-language.md](ui-language.md), "Rarity"), empty in nine colours: E-0669 `raw/pics/dr-card-whole.png`, `dr-card-half.png`. Empty sheets: `dr-sheets.png`; thirteen woodcuts: `dr-w-*.png`.
-- **The icons** are the model for the whole game, drawn on paper (pt 2524, FT-129).
+- **The icons** on this picture stand in for the game's own, which are colour woodcuts (pt 2582, FT-129).
 
 The screen after End Week, for v6, designed from scratch and settled on a clickable mock (pts 2130-2167; E-0636 `mock/`, https://claude.ai/artifact/WyEUKv1y1bVtdzX2YnXSNR). It must still tell something after 100 weeks (pt 2135), repeats nothing the paper tells (pt 2134), suggests nothing to the player (pt 2146) and uses as few words as it can: no headings, icons and pictures instead (pt 2152). Three columns over the fort at night and a strip along the bottom:
 
