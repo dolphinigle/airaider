@@ -1,0 +1,4 @@
+// shot.cjs name url-with-hash [ms] ... : screenshots of the working screens -> raw/look/NAME.png, page errors printed
+const p = require('/home/irvan/airaider/1/v5/node_modules/playwright'), path = require('path');
+(async () => { const b = await p.chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' }); const a = process.argv.slice(2);
+  for (let i = 0; i < a.length; i += 3) { const g = await b.newPage({ viewport: { width: 1920, height: 1080 } }); g.on('pageerror', e => console.log(a[i], 'ERR', e.message)); g.on('requestfailed', r => console.log(a[i], 'MISSING', r.url().slice(-40))); await g.goto('file://' + path.resolve(__dirname, 'play') + '/' + a[i + 1]); await g.waitForTimeout(+a[i + 2]); await g.screenshot({ path: path.resolve(__dirname, '../raw/look') + '/' + a[i] + '.png' }); await g.close(); } await b.close(); })();
