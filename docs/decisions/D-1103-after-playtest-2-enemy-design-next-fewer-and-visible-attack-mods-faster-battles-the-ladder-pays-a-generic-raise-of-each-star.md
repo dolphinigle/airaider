@@ -4927,3 +4927,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2486. **A unit's own page is accepted, its working screens are the concept art; the background drawings are a todo (2026-12-25, the designer; E-0663).** Verbatim: "excellent they will do well as concept arts. just use them straight i think as concept art slash mocks. Then add a notice todo to draw the background images." Saved in `docs/img/concept-art/merc/`; to build FT-124, the drawings FT-127.
 
 2487. **The woodblock strips are kept for v6 (2026-12-25, the designer).** Verbatim: "do save the wood separator too"; "we can use it fr v6". Fifteen cut-out repeating pieces and their three sheets in `docs/img/concept-art/merc/strips/`.
+
+2489. **A half star's strip is striped (2026-12-25, the designer, on the woodblock strips).** Verbatim: "half stars should just be striping yea". So the strip's ground runs in even diagonal stripes of its own rarity's colour and the next one's, as the "+" cards (point 2099); ornament and ink stay. Twelve pieces, `merc/strips/KIND-RARITY-half.webp`.
