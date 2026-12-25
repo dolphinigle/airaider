@@ -35,7 +35,7 @@ The designer (D-1103 point 2353): the relic subtypes are designed next, before l
 
 **Next:** "START HERE" below.
 
-## The effects for v6 (points 2558 to 2614): START HERE
+## The effects for v6 (points 2558 to 2615): START HERE
 
 **Settled by the designer:**
 - **Value 1★:** the 21 skills, +0.5 level a star.
@@ -60,12 +60,27 @@ For v6's builder: the Reliquary multiplies every effect (up to x1.3), so Prodigy
 - **Seen (Haiku):** no paste faults or broken relics. All twelve cel relics together score 6: it finds the tapestry, the ruby and the folding screen still soft and without outlines.
 - Cost of the style rounds: about $2.
 
-**THE 265 ICONS ARE DRAWN (point 2614, 2026-12-26), waiting for the designer's look:** the page's first tab. One for each effect at 2, 3, 4 and 5★ (the first of each eight), and the 2★ Painting (`arena-2-5`). Cut out at full size: `raw/icons/final/EFFECT-STAR-N.png`. 72 sheets with redraws, about $5.55; nine come from the demo.
+**RESUME: THE OTHER SEVEN OF EACH, WHEN THE DESIGNER'S TOKENS RESET (point 2615).** 1,847 icons on 462 sheets of four. Everything is ready: the table is final, the script is tested, nothing is to be designed or asked but step 1.
+1. **Which route.** "Token reset" is read as the Codex subscription's (used up 2026-12-25, point 2358): there it costs nothing. If the designer says to draw before that, the paid API is about $36, up to $41 with redraws. Ask in one line if it is not clear.
+2. **A checkout:** never the play folder's files; a worktree at origin/main or another folder. Link the raw output if it is missing: `ln -s /mnt/work/airaider/airaider-data/experiments/<this folder's name>/raw raw`. All commands run in this folder.
+3. **Deal, once:** `python3 icons.py plan-rest` adds sheets ic-101 to ic-562 to `icons.json` and writes their prompts and `jobs-icons.txt`. Running it again changes nothing. Commit `icons.json` at once: it says which relic is on which sheet.
+4. **One sheet first on the subscription** (not tried yet for these): `./draw.sh ic-101`, then `python3 icons.py cut 101`. The cut must say ok and the background must be clear; it also shows whether the reset has come (`NO IMAGE` = not yet).
+5. **Draw in batches; stop and go on whenever you like** (a drawn sheet is skipped):
+   - subscription: `python3 icons.py todo 40 | xargs -n1 -P4 ./draw.sh`
+   - paid API: `python3 api.py jobs-icons.txt $(python3 icons.py todo 40)` (ten at once, about 50 s each, $0.077 a sheet; all 462 in about 40 minutes)
+6. **After each batch:** `python3 icons.py cut 101 102 …`, then `python3 icons.py look 101 102 …` (Haiku, about 20 sheets in 100 s; one `look` at a time, they share `raw/icons/look.json`). Never look at pictures with Opus.
+7. **What to redraw:** `JOINED` or `EMPTY` in the cut, and icons whose blind name is another thing. Not wrong counts, a loose spark, or a near name (spellbook for cookbook). About 1 in 20: write a look that says how the thing works, as `again.py` does (it changes the look in `raw/table/` and adds new sheets to `icons.json`; copy it with new numbers after ic-562), then `python3 table.py page && cp raw/page/table.json table.json` and `python3 icons.py write`.
+8. **Collect:** `python3 icons.py final` (says N of 2112), then each PNG as WebP, quality 95, into `/mnt/work/airaider/assets/v6/relics/`, commit and push there.
+9. **The page:** `icons.py page` writes one file a star, which is too big for all 2,112 (a file may be 32 MB, an update 64 MB). Write one file an effect at about 300 px instead, and let the table tab load the picked effect's file; the Icons tab keeps the first of each eight. Artifact slug `4bef5c0f-4db3-43f0-bc08-46337d4f0889`; check with `nice -n 19 node check.cjs`.
+10. **Records:** this README, `docs/now/`, concept-art.md "The relic page" (v6 then uses all eight), the assets README.
+
+**Also left for relics:** their share of the economy on paper (R72), and building them into v6 (concept-art.md, "The relic page: notes for the v6 implementor").
+
+**THE 265 ICONS ARE DRAWN AND ACCEPTED (point 2615, "looks fine"; 2026-12-26):** the page's first tab. One for each effect at 2, 3, 4 and 5★ (the first of each eight), and the 2★ Painting (`arena-2-5`). For the game: `v6/relics/EFFECT-STAR-N.webp` in the assets repo; the PNG masters are in `raw/icons/final/`, the sheets in `raw/pics/ic-*.png`. 72 sheets with redraws, about $5.55; nine come from the demo.
 - **How:** `icons.py plan` (deals four to a sheet, no two alike in effect, kind or word; `icons.json`), `api.py jobs-icons.txt`, `icons.py cut` (code checks: edge, reaching over, loose parts), `icons.py look` (Haiku names each blind, then compares it with its look), `icons.py page`.
 - **The frame text matters:** naming "a flame, sparks, petals" as things to keep close scattered leaves and dashes round plain axes (5 sheets redrawn). "One single joined piece with a clean outer edge and empty space all around it" gave one clean piece almost everywhere.
 - **Read wrong and redrawn once** (`again.py`, looks changed in the table too): twelve that Haiku named as another thing (grindstone as shield, stocks as chest, wands as staffs). A look that says how the thing works fixed ten; the bellows still read as a flask and the poker as a spear.
 - **Haiku's "BAD" on counts** (11 flames for 12, six keys for seven) was let be.
-- **NEXT:** the designer's picks to redraw; then the relic share (R72) on paper. **The other seven of each (1,847) when the tokens reset:** the same script, dealing the rows whose third field is not 1; about 462 sheets, $36 to $41.
 
 **THE TABLE (points 2588, 2591, 2595, 2601, the designer's): 2,112 finished relics,** eight for each of the 66 effects at 2, 3, 4 and 5★: type, name, story, look, and a hidden tag. The game has no relic AI call. It is `table.json` (one relic a line: effect, star, 1 to 8, type, name, story, look, subtype tag) and the page's first tab.
 - **Settled:** v6 draws one of each eight: 264 icons, 66 sheets of four, about $6. A half star takes the star below and a 1★ relic the 2★ ones; the thing follows the bonus with the highest star, then the rarest; a rerolled relic turns into a new thing. The same object may come often (swords) as long as no two relics are alike. Type and subtype (v5's 6 and 34, point 727) are tags that only events read, chosen after the relic was written.

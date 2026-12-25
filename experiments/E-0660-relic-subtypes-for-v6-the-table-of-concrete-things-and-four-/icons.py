@@ -1,5 +1,8 @@
 """One icon for each of v6's 265 relics (D-1103 point 2614): the first of each eight in table.json, and the 2-star Painting.
-python3 icons.py plan        deals them four to a sheet -> icons.json, prompts/ic-NN.txt, jobs-icons.txt (once; never dealt again)
+python3 icons.py plan        deals them four to a sheet -> icons.json, prompts/ic-NN.txt, jobs-icons.txt (done; never dealt again)
+python3 icons.py plan-rest   the same for every relic not dealt yet (the other seven of each): sheets ic-101 on, added to icons.json; prints how many. Safe to run again: it deals only what is missing
+python3 icons.py todo [N]    the next N sheets not drawn yet (their numbers, for api.py, draw.sh and the two checks)
+python3 icons.py final       copies every cut icon to raw/icons/final/
 python3 api.py jobs-icons.txt [ic-01 ..]
 python3 icons.py cut [NN ..] sheets -> raw/icons/EFFECT-STAR-N.png, and the code checks
 python3 icons.py look [NN ..] Haiku names each icon blind, then compares it with its look -> raw/icons/look.json"""
@@ -13,19 +16,28 @@ ALL = [i for i, r in T.items() if r[2] == 1] + ['arena-2-5']; KEEP = {i: n for n
 FRAME = '''Each relic is one whole object, old and used, turned so that its outline alone shows what it is and what it does. Long thin things lie slantwise. Each is drawn as one single joined piece with a clean outer edge and empty space all around it. Any writing on it is a few plain wavy lines. Only the four relics themselves, nobody holding or wearing them, no frames round them, no cast shadows on the ground. Everything around the objects is fully transparent.'''
 def text(L): t = style.text('wood', L); return t[:t.index('Each relic is one whole object')] + FRAME
 def low(s): return s.rstrip('.')[0].lower() + s.rstrip('.')[1:]
+def deal(L, seed):  # four to a sheet: no two alike in effect, last word or kind; stars mixed
+    r = random.Random(seed); word = lambda i: T[i][3].split()[-1].lower()
+    clash = lambda s: len({T[i][0] for i in s}) < len(s) or len({word(i) for i in s}) < len(s) or len({T[i][7] if T[i][7] != 'Tool' else i for i in s}) < len(s)  # a quarter of all are tools, more than there are sheets
+    by = collections.defaultdict(list); [by[T[i][1]].append(i) for i in L]; [r.shuffle(v) for v in by.values()]; m = max(map(len, by.values()))
+    q = [i for k in zip(*[(by[s] + [None] * m)[:m] for s in (2, 3, 4, 5)]) for i in k if i]; S = [q[n:n + 4] for n in range(0, len(q), 4)]
+    for a in range(len(S)):  # a clashing sheet trades one relic at a time with a sheet that stays clean
+        for _ in range(20000):
+            if not clash(S[a]): break
+            b = r.randrange(len(S)); x, y = r.randrange(len(S[a])), r.randrange(len(S[b])); was = clash(S[b])
+            S[a][x], S[b][y] = S[b][y], S[a][x]
+            if b != a and clash(S[b]) and not was: S[a][x], S[b][y] = S[b][y], S[a][x]
+        else: sys.exit('no deal')
+    assert not any(map(clash, S)); [r.shuffle(s) for s in S]; return S
 def plan():
-    assert not os.path.exists('icons.json'), 'dealt already'; r = random.Random(2614); L = [i for i in ALL if i not in KEEP]; word = lambda i: T[i][3].split()[-1].lower()
-    for t in range(5000):
-        by = collections.defaultdict(list); [by[T[i][1]].append(i) for i in L]; [r.shuffle(v) for v in by.values()]; q = [i for k in zip(*[(by[s] + [None] * 9)[:67] for s in (2, 3, 4, 5)]) for i in k if i]; S = [q[n:n + 4] for n in range(0, len(q), 4)]
-        for _ in range(400):  # swap the clashing ones away
-            bad = [n for n, s in enumerate(S) if len({T[i][0] for i in s}) < 4 or len({word(i) for i in s}) < 4 or len({T[i][7] for i in s}) < 4]
-            if not bad: break
-            a, b = bad[0], r.randrange(len(S)); x, y = r.randrange(4), r.randrange(len(S[b])); S[a][x], S[b][y] = S[b][y], S[a][x]
-        else: continue
-        break
-    else: sys.exit('no deal')
-    [r.shuffle(s) for s in S]; json.dump({f'ic-{n + 1:02}': s for n, s in enumerate(S)}, open('icons.json', 'w'), indent=0); print(len(S), 'sheets', len(L), 'icons', len(KEEP), 'kept')
-    write()
+    assert not os.path.exists('icons.json'), 'dealt already'; S = deal([i for i in ALL if i not in KEEP], 2614)
+    json.dump({f'ic-{n + 1:02}': s for n, s in enumerate(S)}, open('icons.json', 'w'), indent=0); write()
+def plan_rest():
+    S = json.load(open('icons.json')); have = {i for s in S.values() for i in s} | set(KEEP); L = [i for i in T if i not in have]
+    if not L: return print('every relic is dealt')
+    L += ['smithy-3-1', 'smithy-4-1', 'pasture-4-1'][:-len(L) % 4]  # a full last sheet: another try at the ones that read worst
+    n = max(100, *(int(k[3:]) for k in S)) + 1; new = deal(L, 2615); S.update({f'ic-{n + k}': s for k, s in enumerate(new)})
+    json.dump(S, open('icons.json', 'w'), indent=0); write(); print(len(L), 'relics on', len(new), f'sheets, ic-{n} to ic-{n + len(new) - 1}')
 def write():
     S = json.load(open('icons.json'))
     for k, s in S.items(): open(f'prompts/{k}.txt', 'w').write(text([low(T[i][6]) for i in s]))
@@ -67,9 +79,17 @@ def look(a):
 if __name__ == '__main__':
     c, only = sys.argv[1], sys.argv[2:]
     if c == 'plan': plan()
+    elif c == 'plan-rest': plan_rest()
+    elif c == 'todo': print(*[k for k in json.load(open('icons.json')) if not os.path.exists(f'raw/pics/{k}.png')][:int(only[0]) if only else None])
+    elif c == 'final':
+        import shutil; os.makedirs(f'{O}/final', exist_ok=True); n = 0
+        for i in T:
+            f = f'raw/style/demob-{KEEP[i]}.png' if i in KEEP else f'{O}/{i}.png'
+            if os.path.exists(f): shutil.copy(f, f'{O}/final/{i}.png'); n += 1
+        print(n, 'of', len(T), 'icons in', f'{O}/final')
     elif c == 'page': page()
     else:
-        S = [(k, s) for k, s in json.load(open('icons.json')).items() if not only or k[3:] in only]
+        S = [(k, s) for k, s in json.load(open('icons.json')).items() if not only or k[3:] in only or k in only]
         if c == 'write': write()
         if c == 'cut':
             with ProcessPoolExecutor(3) as ex: [print(o) for o in ex.map(cut, S)]
