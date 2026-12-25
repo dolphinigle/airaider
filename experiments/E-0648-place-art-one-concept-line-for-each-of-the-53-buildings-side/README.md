@@ -164,16 +164,35 @@ Castle Cookhouse and Dormitory T1 (above), Stone Guard Post T2 (above, its battl
 - **Left as they are:** the Beast Pens underground still have their visitors on a gallery after two takes; the Alchemy Lab's window frames came out magenta and were turned to wood by `finish.py` (`TINT`); the Sewing Room underground has a dress form; Haiku finds one shopper at each Market and one visitor at the Exhibit Room young-looking, unsure.
 - The older pictures are in E-0664 `raw/pics/tall/old/*-t1.png`.
 
-**What the rest costs** (2026-12-26): 281 rooms of tiers 2 to 4 and 2 redraws (the Colosseum and Menagerie underground, still all-human crowds), about $39 on the paid API. The designer: "when token reset we draw the rest"; read as the Codex subscription's reset, so ask which before starting.
+### NEXT, START HERE: draw tiers 2 to 4 once the tokens reset (points 2610, 2616)
 
-### NEXT, START HERE: tier 1 is accepted (point 2616); tiers 2 to 4 wait for the token reset
+**The task:** 283 rooms: tier 2 has 95, tier 3 has 92, tier 4 has 96 (two of them, the Colosseum and Menagerie underground, are drawn again: their crowds were all human). Everything they need is written and agreed in `rooms.txt`; nothing is to be designed. The designer's word: "we'll do tiers 2-4 when token rest".
 
-**How the bulk runs, tier by tier (2, 3, 4; the designer looks after each):**
-1. `python3 demo.py ask <id>` for each row without a picture, then E-0664 `api.py high 3072x2048 <id>:raw/mercs/<id>.png …`, sixteen at once (`AT_ONCE=16`), in the background. `demo.IDS` lists the ids.
-2. Haiku reads each empty room (`check1.py`, `ceil.py`, `ppl.py`): anything along the front; the floor open to the bottom edge; people (none, or a few small ones at the back); writing, weapons in a cell, ceiling, second storey; magenta only in windows. Draw again only what breaks a rule, the row's words first.
-3. Rooms with `front:`: `demo.py lift <id>` and the second call; a Prison's bars the same command.
-4. The five people are for judging, not for the bulk: `grid.py` and `MOVED` only for the rooms shown.
-5. `finish.py <id> …`, then the tier on the page as tier 1 is (`concepts.py` `tier1`; big pictures sent in two or three batches, 64 MiB a call); stop there.
+**Which way, `sub` or `api`:** the designer means the Codex subscription (*Claude's reading, told to them, not contradicted*): `sub`, free. **Its pictures are 1672x941; tier 1's are 3072x2048** from the paid API, so they will look softer beside tier 1 when enlarged. Say so, and show the first four before the rest. `api` is the paid way, tier 1's own: about $0.11 a picture, $39 for all with redraws; only on the designer's word.
+
+**One tier at a time, tier 2 first; every command skips what is already there, so stopping and starting again is safe.** Run them in this folder:
+
+1. `git pull`, then `python3 rooms.py` ("404 rooms pass") and `python3 bulk.py todo 2`: what is missing.
+2. `python3 bulk.py draw 2 sub stone-gate soldiers-archery-range stone-arena-below flower-garden`: four first (a gate, a balcony, an underground room with a crowd, windows with guests). Check them (step 4), finish them (step 7) and show them to the designer. Go on when they say yes.
+3. `python3 bulk.py draw 2 sub`, in the background (four at once; a picture takes one to three minutes). "STOPPED: three failures in a row" with a usage limit above it: wait for the reset, run the same command again. A single "NO IMAGE": run it again; a prompt refused twice is held and told to the designer, never reworded to slip past the filter.
+4. `python3 bulk.py check 2`, some rooms at a time if it runs long (`check 2 <id> <id>`). Haiku reads every room; never look at the pictures yourself (point 807). **These are real faults:**
+   - our own four or five people painted in (large ones, about half the picture's height), or anybody at all in a room without guests;
+   - guests taller than about a quarter of the picture, one who looks like a child, bare chests, anybody in a cage or chained;
+   - above the ground, `ceil.py` over 50 in two of its three reads (a roof; a yard's awning is fine); a whole second storey, unless the row itself has a stair or loft;
+   - something along the front that shuts the room off (over 60% in both reads, and not only crates in the corners);
+   - a noose, real writing, a modern thing, other than four beds in a Prison or Dormitory, weapons in a cell, a table in the middle of the Great Hall's floor.
+
+   **These are not:** `check1.py`'s "ceiling" flag (it says yes to nearly every room; `ceil.py` decides), roofs and roots underground, magenta windows called unfinished, red or purple cloth called magenta, a farm's own field called landscape.
+5. For a fault: read the room's row first (`grep -n "<name>" rooms.txt`). If its words caused it, change only those words, then `python3 rooms.py`. If not, it was chance. Then `python3 bulk.py again <id> …`, `draw 2 sub`, `check 2 <id> …`. Tier 1 needed 14 redraws of 96. After two takes leave it and tell the designer.
+6. `python3 bulk.py front 2 sub`: the bars, bars of taverns, counters and tables, once their rooms are right. `finish.py` lines each piece up with its room and stops with "does not fit" if it came back moved: `mv` that `<id>-front.png` to `old/` and run `front` again.
+7. `python3 bulk.py finish 2`: `raw/final/<id>.webp` and `<id>-front.webp` for the game, and the page's pictures. "magenta left" over 0.3%: ask Haiku about the windows; painted frames go into `finish.py`'s `TINT`.
+8. `python3 concepts.py`: the tier gets its own tab by itself once all its 101 rooms are finished. `node check-rooms.mjs "$(realpath raw/concepts/index.html)" <scratch folder>`: "errors []", every image loaded. `python3 build.py` if a row changed.
+9. The page (slug above): `get_artifact` for the live version, then `publish_files` with the pictures first, `t/<id>.webp` and `t/<id>-s.webp` from `raw/concepts/t/`, at most 64 MiB and 256 files a call (three calls a tier; real paths, not links), and `index.html` in the last. Tell the designer at once, with what was redrawn and what was left.
+10. Record: a D-1103 point with their words, this README, `docs/now/3.md`, place-art.md's status; `rec.mjs index` and `check`; commit and push. **Then stop until the designer has looked;** the next tier the same way.
+
+Our own people are not set into these pictures; `MOVED` and `demo.py put <id>` only for a room the designer wants to judge with people. `bulk.py` was tried on 2026-12-26 with a stand-in for the drawing tool (used up, resumed, 16:9 size, finished); **the subscription itself has not drawn a room from these prompts yet.**
+
+**After the pictures, still open for the rooms:** where each person really stands (table 4, `places`, measured on every finished picture); seasons (place-art.md, "Seasons"); the facade by kind (place-art.md, *Claude's draft*, not discussed yet); a work pose for five jobs (Brewer, Artist, Launderer, Maid, Barkeep); tiers 5 and 6 (FT-072). Then the quest locations (place-art.md, Steps, 7).
 
 *Worth knowing:* the master mage's study and the well-run contracts office were drawn from earlier words than their rows have now; both were accepted (points 2488, 2492).
 
@@ -187,4 +206,3 @@ Castle Cookhouse and Dormitory T1 (above), Stone Guard Post T2 (above, its battl
 - *Claude's:* where a room has a big thing in its middle, the places leave the middle free or put somebody in front of it.
 
 1. Change only the rows the designer names, in `rooms.txt`, then `rooms.py`, `concepts.py`, the page test, and `build.py`, which writes the agreed table into docs/design/place-rooms.md.
-2. The bulk, as above.

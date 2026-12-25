@@ -3,7 +3,7 @@ raw/final/<id>.webp: 2560x1440, the outdoors see-through (windows as glass); raw
 raw/concepts/t/<id>.webp: with the game's land behind it and its front piece; <id>-s.webp: small, goes into the page itself"""
 import sys, os, pathlib, tempfile, glob; import numpy as np; import demo as D; from PIL import Image
 S = (2560, 1440); O, P = D.H + '/raw/final', D.H + '/raw/concepts/t'; TALL = f'{D.F.X}/raw/pics/tall/'
-def big(f): im = Image.open(TALL + f).convert('RGB'); return im.crop((0, im.height-1728, im.width, im.height)).resize(S, Image.LANCZOS)
+def big(f): im = Image.open(TALL + f).convert('RGB'); return D.low(im).resize(S, Image.LANCZOS)
 TINT = {'alchemy-lab'}   # the painter tinted the window frames magenta too: what is left of it beside the cut becomes wood
 def wood(im):
     a = np.asarray(im).astype(float); m = (a[..., 0]-a[..., 1] > 45) & (a[..., 2]-a[..., 1] > 45) & (a[..., 3] > 0); l = a[..., :3].max(-1)[m]/255; a[m, :3] = np.outer(l, (150, 104, 66)); return Image.fromarray(a.astype('uint8'), 'RGBA')

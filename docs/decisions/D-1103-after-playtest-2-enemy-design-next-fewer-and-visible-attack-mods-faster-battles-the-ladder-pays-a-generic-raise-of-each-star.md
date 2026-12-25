@@ -5211,4 +5211,4 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2615. **The 265 relic icons are accepted; the other seven of each wait for the token reset (2026-12-26, the designer; E-0660).** Verbatim: "looks fine. save and record and most importantly the instructions how to resume when token reset." The icons are in the assets repo, `v6/relics`; the steps are in E-0660's README, "RESUME". Left for relics after that: their share of the economy on paper (R72), and building them into v6.
 
-2616. **Tier 1 of every building is accepted; tiers 2 to 4 wait for the token reset (2026-12-26, the designer, on E-0648).** Verbatim: "all good. pls save and record. we'll do tiers 2-4 when token rest. whats next for rooms, all done?"
+2616. **Tier 1 of every building is accepted; tiers 2 to 4 wait for the token reset (2026-12-26, the designer, on E-0648).** Verbatim: "all good. pls save and record. we'll do tiers 2-4 when token rest. whats next for rooms, all done?"; "pls record the instrucitons how to draw the rest of them when token reset": E-0648 README, "NEXT, START HERE", run by `bulk.py`.
