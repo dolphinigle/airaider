@@ -1,6 +1,6 @@
 """Art of the working screen: a v6 splash, face and sprite sheet for each of people.json's forty, and the icons they use -> mock/play/art, mock/play/people.js. Usage: art.py"""
 import glob, json, os, re, shutil
-from PIL import Image
+from PIL import Image, ImageFilter
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); os.chdir(H); O = 'mock/play/art/'; V = '../../v5/public/img/'; A = glob.glob('../E-0650*/mock/art')[0] + '/'; B = glob.glob('../E-0657*/raw/art')[0] + '/'
 S = '/mnt/work/airaider/airaider-splash-v6/'; FX = '/mnt/work/airaider-splash/pages/fx/'; import numpy as np
 P = json.load(open('mock/people.json')); PT = json.load(open(FX + 'points.json')); used = {p['pid'] for p in P if p.get('pid')}; slug = lambda s: s.lower().replace(' ', '-').replace("'", ''); BA = dict(Melee=['single-weapon', 'two-handed-heavy', 'polearm', 'weapon-and-shield', 'dual-wield', 'unarmed'], Ranged=['bow', 'crossbow', 'throwing', 'firearm'], Magic=['fire', 'frost', 'lightning', 'dark', 'elemental'], Spirit=['holy', 'faith', 'spirit-nature', 'blood'])
@@ -8,8 +8,14 @@ import sys; FACES = 'faces' in sys.argv
 def icon(src, n, w=96):
     if not os.path.exists(O + n): im = Image.open(src).convert('RGBA'); im.thumbnail((w, w), Image.LANCZOS); im.save(O + n, quality=88)
 def edge(rg, sk): t = np.asarray(Image.open(f'{S}keyed/{rg}/{sk}.png'))[..., 3] < 30; return next(x for x in range(500, 1254) if t[:, x:x + 6].mean() > .3) - 6
-def face(rg, sk, x, i): # the first of the four faces, cut free: no key colour left at its edge
-    k = Image.open(f'{S}keyed/{rg}/{sk}.png').convert('RGBA').crop((x + 6, 0, 1254, 313)); q = np.asarray(k.getchannel('A')) > 200; ys, xs = np.nonzero(q); k = k.crop((xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)); w = min(k.size); k = k.crop(((k.width - w) // 2, 0, (k.width + w) // 2, w)).resize((150, 150), Image.LANCZOS); k.save(f'{O}{i}-f.webp', quality=88)
+def clean(k): # the sheet's cyan divider and the key's magenta fringe out, along the outer edges only
+    a = np.asarray(k).copy(); r, g, b = (a[..., i].astype(int) for i in range(3)); m = np.zeros(r.shape, bool); m[:, :16] = m[:, -16:] = True; al = Image.fromarray(a[..., 3]).filter(ImageFilter.MinFilter(3)); bad = (g - r > 40) & (b - r > 40) & m; a[..., 3] = np.asarray(al)
+    pad = Image.fromarray((a[..., 3] < 60).astype('u1') * 255).filter(ImageFilter.MaxFilter(9)); bad |= (r - g > 60) & (b - g > 60) & (np.asarray(pad) > 0); a[bad, 3] = 0; return Image.fromarray(a)
+def faces(rg, sk, x, i): # the sheet's four, parted at the emptiest row near each quarter: neutral, happy, angry, shocked -> -f1 ... -f4; -f, the small one of the strip, is the first
+    k = clean(Image.open(f'{S}keyed/{rg}/{sk}.png').convert('RGBA').crop((x + 6, 0, 1254, 1254))); q = np.asarray(k.getchannel('A')) > 200; c = [0] + [y - 25 + int(q[y - 25:y + 25].sum(1).argmin()) for y in (313, 627, 940)] + [1254]
+    for n in range(4):
+        r = q[c[n]:c[n + 1]]; ys, xs = np.nonzero(r.mean(1) > .03)[0], np.nonzero(r.mean(0) > .03)[0]; f = k.crop((xs.min(), c[n] + ys.min(), xs.max() + 1, c[n] + ys.max() + 1)); w = min(f.size); f = f.crop(((f.width - w) // 2, 0, (f.width + w) // 2, w)); f.resize((300, 300), Image.LANCZOS).save(f'{O}{i}-f{n + 1}.webp', quality=86)
+        if not n: f.resize((150, 150), Image.LANCZOS).save(f'{O}{i}-f.webp', quality=88)
 for p in P:
     rg = f"{dict(catfolk='catkin').get(p['race'].lower(), p['race'].lower())}-{p['gender']}"
     if not p.get('pid'):
@@ -18,9 +24,8 @@ for p in P:
     i, sk = p['pid'], p['pid'].split('--')[1]; J = json.load(open(f'{FX}cut/{i}.json')); p['f'] = {k: v['box'] for k, v in J['frames'].items()}; p['z'] = J['size']
     if not os.path.exists(f'{O}{i}.webp'):
         im = Image.open(f'{S}pics/{rg}/{sk}.png').convert('RGB'); x = edge(rg, sk); im.crop((0, 0, x, 1254)).save(f'{O}{i}.jpg', quality=86); im.crop((0, 0, x, 1254)).resize((60, 80), Image.LANCZOS).resize((240, 320), Image.BICUBIC).save(f'{O}{i}-b.jpg', quality=70)
-        face(rg, sk, x, i)
         Image.open(f'{FX}cut/{i}.png').convert('RGBA').save(f'{O}{i}.webp', quality=86, method=4)
-    if FACES: face(rg, sk, edge(rg, sk), i)
+    if FACES or not os.path.exists(f'{O}{i}-f4.webp'): faces(rg, sk, edge(rg, sk), i)
     p['w'] = Image.open(f'{O}{i}.jpg').width
     for k, n in p['traits']: 
         f = V + f'traits/{k}-{slug(n)}.png'; p.setdefault('ti', []).append(os.path.exists(f)); os.path.exists(f) and icon(f, f'tr-{k}-{slug(n)}.webp')

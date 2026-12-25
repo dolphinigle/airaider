@@ -2,7 +2,7 @@
 import os, re, shutil, glob
 H = os.path.dirname(os.path.abspath(__file__)); O = os.path.realpath(H + '/raw/page'); os.makedirs(O + '/art', exist_ok=True)
 import base64, json
-shutil.rmtree(O + '/art'); PE = json.loads(open(H + '/mock/play/people.js').read()[15:-2]); D = H + '/mock/play/art/'; big = {f"{p['pid']}{x}": i // 10 for i, p in enumerate(PE) for x in ('.jpg', '.webp')}
+shutil.rmtree(O + '/art'); PE = json.loads(open(H + '/mock/play/people.js').read()[15:-2]); D = H + '/mock/play/art/'; big = {f"{p['pid']}{x}": i // 10 for i, p in enumerate(PE) for x in ('.jpg', '.webp', '-f1.webp', '-f2.webp', '-f3.webp', '-f4.webp')}
 uri = lambda f: f'data:image/{"jpeg" if f.endswith("jpg") else "webp"};base64,' + base64.b64encode(open(D + f, 'rb').read()).decode()
 def pack(n, L): open(f'{O}/{n}.js', 'w').write('Object.assign(window.ART ??= {}, ' + json.dumps({f: uri(f) for f in L}, indent=0) + ');\n')
 pack('art', sorted(f for f in os.listdir(D) if f not in big)); [pack(f'art-{k}', [f for f, i in big.items() if i == k]) for k in range(4)]

@@ -41,6 +41,12 @@ Haiku: every fact right on A to D (8 of 10 each); E 7 (Silvan's plate may read "
 - *In the mock only:* attack numbers of all but Ilyra are scaled roughly to the level; Train, Talk, Redraw, Back and the relic do nothing.
 - Haiku: 7 to 9 of 10; no face covered, nothing cut. Four goods beside "+16" are tight on the fullest page.
 
+**Round 3 (point 2410).** Two columns are liked, "otherwise looks good". Same page and files.
+- **A skill at its cap** has a full red bar and a MAX tag. v5's rule (`skillLevelCap`): the lower of the stars' cap (2 a star + 10; 5 stars none) and what Morale supports. The tag's sign says which: a star, or Morale's face (its XP bar is full and Morale is short of the next level). The fullest merc's 2-star skills now stop at 14; round 2 had them at 18 and 16.
+- **Her four faces** (neutral, happy, angry, shocked, cut from the splash sheet by `mock/art.py`) stand beside the eleven poses when the small figure is clicked.
+- The page is at version `1798193668-0d74`. The face cut-outs needed the sheet's cyan divider line and the magenta fringe trimmed (`clean` in `mock/art.py`); v6's own cut must do the same.
+- **The next level's badge** at the top right is gone; the XP and Morale bars run the full width.
+
 ## Next
 
 The designer's word on the main screen; then relations and memories, the thrall's and the captive's page, the look side (redraws).
