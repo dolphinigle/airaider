@@ -56,7 +56,7 @@ Haiku: every fact right on A to D (8 of 10 each); E 7 (Silvan's plate may read "
 
 **Accepted (points 2414, 2415): the interface.** Power came off (deprecated for v6, FT-123); version `1798194338-2675`. What is left is the look: "the dark part is weird".
 
-**Round 5: the dark side, drawn in four ways** (`compose2.py`, `jobs2.txt`, `prompts/m2-*.txt`; Silvan's working screen as the reference, only the ground behind the facts changed): `m2-a` the portrait's own place goes on across the screen, the facts on smoked glass; `m2-b` an open book, the facts in ink on parchment; `m2-c` a hall with the portrait in a gilded frame, the facts on leather boards; `m2-d` wine-red brocade with gold leafwork.
+**Round 5: the dark side, drawn in four ways** (page version `1798194474-ecab`, tab Backgrounds; $0.26) (`compose2.py`, `jobs2.txt`, `prompts/m2-*.txt`; Silvan's working screen as the reference, only the ground behind the facts changed): `m2-a` the portrait's own place goes on across the screen, the facts on smoked glass; `m2-b` an open book, the facts in ink on parchment; `m2-c` a hall with the portrait in a gilded frame, the facts on leather boards; `m2-d` wine-red brocade with gold leafwork.
 
 ## Next
 
