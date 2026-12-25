@@ -11,13 +11,23 @@ BACK = {'windows': f'Wherever the outdoors would show through a window or an ope
 # a front piece: drawn with the room, then lifted out alone by a second call (E-0664's bars), and laid over the people
 BARS = 'At the very front of the picture, between us and the whole cell: {}, one row across the whole width, from the top edge to the bottom edge, set far apart so that the cell is seen clearly between them, with a closed barred door in the middle.'
 LIFT = 'The attached picture is a prison cell of a side-view game. Draw one layer of it alone: only the bars across its front, with their rails, their door and its lock, in exactly the same place, size and look, in the same frame. Everything else, between the bars too, is one flat, even magenta, #FF00FF, with no floor, wall or shadow.'
+# the painted people at the back, in the words of the event pictures (E-0553 art_lean.py `others` and `PEOPLE`; approved 2026-12-26): a people is said by what it looks like. rooms.txt names three for each tier
+SEEN = {'northerner': 'fair-skinned human', 'westerner': 'olive-skinned human', 'easterner': 'East Asian human', 'southerner': 'dark-skinned human', 'elf': 'elven'}
+KINDS = {'wolfkin': ('grey wolf, husky or red fox', 'black wolf, German shepherd or white fox'), 'catfolk': ('orange tiger, lion or black panther', 'white tiger, lion or leopard'), 'dragonkin': ('red, black, teal or gold', 'blue, white, green or red')}   # above, underground
+APPEAL = 'Everyone is drawn as appealingly as the heroes of a popular fantasy gacha game, dressed for who they are, and every face shows what that person feels right now. Draw only adults between twenty and sixty years old, with grown-up faces and full adult height and build.'
+CHARS = 'Characters: Expressive anime eyes, bold simple shapes in the hair and fur.'
+def people(x, v):
+    if x == 'orc': return 'orc men and orc women with green skin'
+    if x in SEEN: return f'{SEEN[x]} men and women'
+    k = KINDS[x][v == 'underground']; w = {'wolfkin': 'wolf ears and tails', 'catfolk': 'cat ears and tails', 'dragonkin': 'dragon horns and tails'}[x]
+    return (f'scaled anthro dragonmen with snouts, no two the same colour ({k})' if x == 'dragonkin' else f'furry anthro men with animal snouts and fur all over, no two the same animal ({k})') + f', and grown women with human faces and skin, {w}, no two with the same colours'
 def load():
     R, b, back, g = [], None, None, ''
     for l in open(H + '/rooms.txt'):
         l = l.strip()
         if not l or l[0] == '#': continue
-        if l[0] == '=': b, back, g = ([x.strip() for x in l[1:].split('|')] + [''])[:3]
-        elif l[0] == '-': t, v, n = [x.strip() for x in l[1:].split('|')]; R.append(dict(b=b, tier=int(t), v=v, name=n, guests=g, back='rock' if v == 'underground' and back != 'sea' else back))
+        if l[0] == '=': b, back, g, pp = ([x.strip() for x in l[1:].split('|')] + ['', ''])[:4]; pp = [[y.strip() for y in x.split(',')] for x in pp.split('/')]
+        elif l[0] == '-': t, v, n = [x.strip() for x in l[1:].split('|')]; R.append(dict(b=b, tier=int(t), v=v, name=n, guests=g and f"{g}: {'; '.join(people(x, v) for x in pp[int(t)-1])}. {APPEAL}", peoples=pp[int(t)-1] if g else [], back='rock' if v == 'underground' and back != 'sea' else back))
         else: k, x = l.split(':', 1); R[-1][k] = x.strip()
     return R
 def places(r):
@@ -40,6 +50,7 @@ def check(R):
         low = r['art'].lower(); P = places(r)
         if r['b'] != 'Bathhouse' and ('front' in r) != (r['b'] in FRONT): bad.append(f'{w}: front piece')   # a bath has one only where it stands free
         if r['b'] != 'Prison' and (m := re.findall(r'(?:along|across|at) (?:the|its) (?:very )?front|trench\w* across its floor|straight across it|cut in two|all (?:the way )?round it|\b(?:sunken|deep pit|round pit)\b', low+' '+r['space'].lower())): bad.append(f'{w}: people walk in from the corridor in front, but {m}')
+        if r['guests'] and len(set(r['peoples'])) != 3: bad.append(f'{w}: three peoples behind')
         if N[r['b']][r['tier']-1] != r['name']: bad.append(f'{w}: name')
         if not 10 <= len(r['concept'].split()) <= 26: bad.append(f"{w}: concept {len(r['concept'].split())} words")
         if not 45 <= len(r['art'].split()) <= 95: bad.append(f"{w}: art {len(r['art'].split())} words")
@@ -73,7 +84,7 @@ def prompt(r):   # (whose words, text)
       ('ai', r['art'] + ('\n\n' + BARS.format(r['front'][0].lower() + r['front'][1:]) if r['b'] == 'Prison' else '')), ('fixed', 'Make it richly detailed and full of things that belong there; the things named are only a few of them.'),
       ('fixed', f'The attached picture only shows how big our people are, and roughly where {n} of them will stand later. '), ('ai', '' if r['special'] == '-' else r['special'] + (f" {r['front']} belongs to the room: paint it, between us and them." if 'front' in r else '') + ' '),
       ('fixed', f'Build the place to their size; furniture and things may stand right behind and beside them. Leave the {n} out, with everything they hold or work at. ' + (r['guests'] or 'Nobody is in the picture.')),
-      ('fixed', '\n'.join(ST[k] for k in ('rendering', 'setting', 'lighting', 'constraints'))), ('fixed', 'Bright, vibrant and clearly lit. ' + (BACK[r['back']] if r['b'] == 'Prison' else BACK[r['back']].replace('runs level to the bottom edge', ENTER)).replace('place. The field', 'place, behind the glass too. The field' if 'glass' in r['art'] else 'place. The field'))]
+      ('fixed', '\n'.join(ST[k] if k != 'chars' else CHARS for k in ('rendering', *(['chars'] if r['guests'] else []), 'setting', 'lighting', 'constraints'))), ('fixed', 'Bright, vibrant and clearly lit. ' + (BACK[r['back']] if r['b'] == 'Prison' else BACK[r['back']].replace('runs level to the bottom edge', ENTER)).replace('place. The field', 'place, behind the glass too. The field' if 'glass' in r['art'] else 'place. The field'))]
 def text(r): p = prompt(r); return '\n\n'.join([p[0][1], p[1][1], p[2][1], p[3][1] + p[4][1] + p[5][1], p[6][1], p[7][1]]) + '\n'
 def page():   # the Rooms tab: every building, one shown at a time; the shared lines are kept once
     R = load(); info, kind, order = {}, None, []
