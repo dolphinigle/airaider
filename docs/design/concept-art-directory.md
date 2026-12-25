@@ -2,20 +2,20 @@
 
 **What needs concept art, what is done and what is not** (D-1103 point 2556), read out of v5's code. Page with the pictures: https://claude.ai/artifact/Q6F1uwm9ukWyymKzUN6GJ1. **Made by `build.py` from `directory.txt` in [E-0671](../../experiments/E-0671-the-concept-art-directory-everything-in-v5-that-needs-concep/README.md): change that file, never this one.** The accepted pictures and the notes for building them: [concept-art.md](concept-art.md).
 
-| To do | Part done | Done | In other work | Needs none | All |
-|---|---|---|---|---|---|
-| 94 | 20 | 55 | 7 | 7 | 183 |
+| To do | Part done | Done | In other work | Later | Needs none | All |
+|---|---|---|---|---|---|---|
+| 79 | 20 | 55 | 7 | 4 | 10 | 175 |
 
 ## Starting the game
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
 | **To do** | Title screen | The game's name; Continue with the company's name, three faces, week and gold; New company, Load, Options |  | v5 has no art here, only words | shell.tsx:551 |
-| **To do** | New company | Its name with a die for a random one, the three difficulties, Begin |  |  | shell.tsx:579 |
-| **To do** | Load and save | Named slots with Save, Load, Delete; three autosaves; a slot that is empty |  |  | SaveSlots.tsx:16 |
-| **To do** | Settings | Company name, AI on or off, AI pictures, sound sliders, music credits, difficulty, save to a file |  | The same panel is Options on the title screen | shell.tsx:304 |
-| **To do** | A small question box | "Lower the difficulty?", "Hire over the limit?", dismiss, delete a save, use an item |  | One look for all of them | shell.tsx:538, parts.tsx:103, Inventory.tsx:95 |
-| **To do** | First weeks' hint | A strip over the fort and the board: which Prestige building comes next and what is missing |  |  | common.tsx:70 |
+| **To do** | New company | Character creation (the avatar), the scenario selection, the difficulty, the company's name with a die, Begin |  | TODO: character creation and scenario selection; Early Access has one scenario (FT-017). v5 has only name and difficulty | shell.tsx:579 |
+| **To do** | A general dialog | One look for every box that opens over a screen: a list, a few settings, a question with two answers |  | Serves save, load, settings and all small questions (pt 2567) | shell.tsx:538, parts.tsx:103, Inventory.tsx:95 |
+| Needs none | Save, load and settings | Slots and autosaves; company name, AI, sound, credits, difficulty |  | They use the general dialog (pt 2567) | SaveSlots.tsx:16, shell.tsx:304 |
+| **To do** | Goals at the top right | The goal now, what it asks, ticked when done; the next one |  | Teaches the game, like Conan Exiles (pt 2566, FT-132); in place of v5's hint strip | common.tsx:70 |
+| **To do** | The goals' page | Every path, how far each is, the points it gives for character creation |  | pt 2566; the name is open |  |
 
 ## The frame round every screen
 
@@ -59,7 +59,6 @@
 | **Part done** | The rooms | 53 buildings, six tiers | `rooms/room-handlers-hall.jpg` and 17 more | Seven rooms and four earlier ones are drawn as concepts; the rest is the rooms' own job | hold/art.ts:21 |
 | Done | How a room is built from layers | Facade, walkway, rail, foreground | `hold/detail-9-smithy-foreground-in-room-mixed-T3.jpg`, `hold/detail-11-broker-foreground-in-room-mixed.jpg` | Tiers 3 and 4 have their piece sheets |  |
 | **To do** | Piece sheets for tiers 1, 2, 5 and 6 | Facade, stair, walkway, rail and decorations, cut out |  | v5: 70 pieces | hold/scene.ts:111 |
-| **To do** | The entrance from outside | Gatehouse and road, six tiers; also behind the homecoming |  | The inside is done: the foyer | present/scene.ts:56 |
 | Needs none | Simple view | Tiny houses with face tokens in place of the rooms |  | The data view took its place (Claude's reading) | Hold.tsx:134 |
 
 ## Inside a building
@@ -90,8 +89,7 @@
 | Done | Warehouse | What spoils, the relic combinator | `screens/building-5-warehouse.jpg` |  | Building.tsx:428 |
 | Done | Warehouse: lootboxes | The boxes waiting | `lootbox/warehouse-list.jpg` |  |  |
 | **To do** | Arsenal | The battle items unlocked, who can carry each, what it takes and does |  |  | Building.tsx:450 |
-| **To do** | Inn | Whom the notices look for: a skill, a race, a gender |  |  | Building.tsx:240 |
-| **To do** | Captive Market | The same notices, for captives |  |  | Building.tsx:266 |
+| **To do** | Inn and Captive Market | Whom the notices look for: a skill, a race, a gender |  | One picture for both (pt 2567) | Building.tsx:240, 266 |
 | **Part done** | Contracts Office | Its notices and their state | `screens/quest-1-selection.jpg` | The notes stand on the quest board; the office's own room is not drawn | Contracts.tsx:169 |
 | **Part done** | Reliquary | The relics | `relics/relic-page-1-relic-picked.jpg` | The relic page is done; the building's own room and upgrades are not | Building.tsx:301 |
 | **To do** | Infirmary's patients | Who lies in a bed, who treats them, the fee |  | Its goods follow the Tavern | JobSlots.tsx:165 |
@@ -126,7 +124,7 @@
 | **To do** | An enemy's card | Press an enemy: level, HP, attack, weaknesses, mods |  |  | RunFoe.tsx:62 |
 | **To do** | A merc goes down | The fall, the card in the strip, the injury |  |  | Run.tsx:504 |
 | **To do** | A check fails | A trap goes off, a prize is lost, somebody is hurt |  |  | Run.tsx:113, 520 |
-| **To do** | How it ends | Quest complete, the squad pulls back, wiped out, quest failed |  |  | Run.tsx:366 |
+| **To do** | How it ends | "Quest complete" over the last scene |  | A lost quest's end needs no picture (pt 2389) | Run.tsx:366 |
 | **To do** | Quest log | Everything that happened, line by line |  |  | Run.tsx:540 |
 | **Part done** | Walking between places | The squad on the way, talking | `quest/robbers-woods/robbers-woods-8-after-the-fight.jpg` | Drawn standing, not walking with the interface | stage.ts:263 |
 | Done | A raid on the fort | The fight in one of its rooms | `quest/fort/fort-raid-smithy.jpg` |  | hold/art.ts:38 |
@@ -134,7 +132,7 @@
 | **Part done** | Weather on a quest: ten kinds | Rain, storm, snow, fog, sandstorm, ash, gloom, dust, smoke, cold | `quest/robbers-woods/robbers-woods-4-fight-melee.jpg`, `quest/snow-wastes/snow-wastes-6-fight-melee.jpg` | Done: fog, snow. Missing: the other eight | stage/particles.js:333 |
 | **To do** | Time of day on a quest | Morning, noon, dusk, night, outdoors |  |  | stage/room.ts:24 |
 | **Part done** | Curios | What is worked, fought, prayed at or rested at; about 40 kinds | `quest/crypt/crypt-2-curio-work-smithing.jpg`, `quest/snow-wastes/snow-wastes-2-curio-spirit-blessing.jpg`, `quest/snow-wastes/snow-wastes-3-curio-doctor-recruit.jpg` | Missing: a trap, a locked chest, a person in need who turns hostile | stage/assets.ts:17 |
-| **Part done** | Elements: six | Physical, fire, frost, lightning, chaos, spirit | `quest/robbers-woods/robbers-woods-7-fight-magic-fireball.jpg`, `quest/crypt/crypt-6-fight-magic-frost.jpg`, `quest/snow-wastes/snow-wastes-8-fight-magic-lightning.jpg`, `quest/crypt/crypt-7-fight-spirit.jpg` | Missing: chaos | stage/fx.ts |
+| **Part done** | Elements: six | Physical, fire, frost, lightning, dark, spirit | `quest/robbers-woods/robbers-woods-7-fight-magic-fireball.jpg`, `quest/crypt/crypt-6-fight-magic-frost.jpg`, `quest/snow-wastes/snow-wastes-8-fight-magic-lightning.jpg`, `quest/crypt/crypt-7-fight-spirit.jpg` | Missing: dark | stage/fx.ts |
 | **Part done** | Statuses on a figure | Six kinds of lasting damage, weakened, stunned, marked, a ward | `quest/robbers-woods/robbers-woods-6-fight-magic-blink-two-statuses.jpg` | Two are drawn; a sheet of all ten is missing | stage/actor.ts:27, 321 |
 | **To do** | Words over a hit | CRIT, WEAK, RESISTS, IMMUNE, BLOCKED, MISS, the numbers |  | CRIT is on the boss's fall | stage/beat.ts:18 |
 | **To do** | Elites and enraged bosses | The aura, the glowing weapon |  |  | stage/actor.ts:290 |
@@ -145,8 +143,8 @@
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
 | Done | Everything won | The squad home at the Gate, the prizes on large cards | `loot/quest-end.jpg` |  | Reward.tsx:120 |
-| **To do** | Home without a win | Pulled back, wiped out, failed: what is lost, who is hurt |  |  | Reward.tsx:28 |
-| **Part done** | Homecoming | Each merc walks in: XP bar, level up, held back by Morale | `loot/quest-end.jpg` | The prizes are drawn, the mercs' XP is not | present/Homecoming.tsx:62 |
+| Needs none | Home without a win | Pulled back, wiped out, failed |  | Rare: no picture (pt 2389) | Reward.tsx:28 |
+| **Part done** | Homecoming | Each merc's XP bar, a level up, held back by Morale | `loot/quest-end.jpg` | Being drawn now (E-0672): the prizes are done, nothing shows the XP yet | present/Homecoming.tsx:62 |
 | **Part done** | The quest in numbers | Damage, healing, kills, the best of the squad, the checks | `screens/week-1-merc-company.jpg` | The week shows the best one only; whether v6 keeps the rest is open | Reward.tsx:132 |
 
 ## The week
@@ -175,7 +173,7 @@
 | Done | A small step | A sheet for each of the twenty tiers | `prestige/step-1-manpower.jpg`, `prestige/step-2-prize.jpg`, `prestige/step-3-two-steps.jpg`, `prestige/step-4-twenty-papers.jpg` |  | BoxReveal.tsx:157 |
 | Done | A new tier | The company in the gallery, the cloth falls | `prestige/tier-1.jpg`, `prestige/tier-2-late.jpg` |  | StandingUp.tsx:18 |
 | Done | The AI paints the fort | A romantic oil | `prestige/ai-painting-romantic-oil.jpg` |  |  |
-| **To do** | Papers past tier 20 | The ten Legends tiers of the late game |  | Waits for the late game (FT-104) | params.ts:605 |
+| Later | Papers past tier 20 | The ten Legends tiers of the late game |  | Waits for the late game (FT-104) | params.ts:605 |
 
 ## Mercs, thralls and captives
 
@@ -211,7 +209,7 @@
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Items | The potions, books and orbs in stock; who or what each can be used on; Sell |  | 9 kinds; v5's Inventory | Inventory.tsx:44 |
+| Needs none | Items | The potions, books and orbs in stock; who or what each can be used on; Sell |  | The Warehouse's Items tab: obvious from the rest (pt 2389) | Inventory.tsx:44 |
 | **To do** | Using an item | The moment it works, and what changed |  |  | Inventory.tsx:105 |
 | Done | Relic page | A relic picked, a person picked, on paper | `relics/relic-page-1-relic-picked.jpg`, `relics/relic-page-2-person-picked.jpg` |  | Relics.tsx:292 |
 | **To do** | An orb on a relic | The slots spin, a bonus changes |  |  | Relics.tsx:65, 487 |
@@ -231,11 +229,10 @@
 |---|---|---|---|---|---|
 | **To do** | Factions | The nine with favour, both reward lanes, their story, blueprints |  |  | Factions.tsx:25 |
 | **Part done** | A faction's marks | Banner, seal and paper for each of the nine | `screens/quest-1-selection.jpg`, `screens/building-13-embassy.jpg` | Seen small on these; no sheet of all nine | Embassy.tsx:20, boardBits.tsx:24 |
-| **To do** | A gift arrives | A wagon, a unit or a blueprint from a faction |  |  | Report.tsx:121 |
 | **To do** | In debt or out of favour | What a faction does then |  |  | events/data.ts:269 |
 | **To do** | Between the factions | War, alliance, trade war, cold war: what is on and what is coming |  |  | factions/relations.ts:22 |
 | **Part done** | An envoy | A faction's person who gives a quest | `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg` | One of nine | factions.ts |
-| **To do** | Faction leaders | Nine named rulers |  | Later: needs a new kind of unit (FT-042) | factions.ts |
+| Later | Faction leaders | Nine named rulers |  | Later: needs a new kind of unit (FT-042) | factions.ts |
 
 ## Pictures inside the game, drawn in other work
 
@@ -246,25 +243,25 @@
 | In other work | Icons on paper | 124 goods, 21 skills, 5 attributes, 121 traits, needs, 6 elements, statuses, 12 enemy mods, 22 battle items, 9 kinds of items | `paper/icons-on-paper.jpg` | Colour woodcuts are the style (pt 2559); the list and the drawing wait (E-0670). In v5 most are emoji | engine/data/icons.ts |
 | In other work | Building icons and tiles | One object each, never a house |  | Pt 2553; the tiles' look is being chosen (E-0670) | look.ts:33, 322 |
 | In other work | Relic pictures | One for each kind of thing |  | The relics' effects are settled first (E-0660) | look.ts:217 |
-| In other work | Event pictures | Weekly events, raids, winters, openings, the levels of buildings |  | 6,157 in v5; new ones in E-0666, FT-128 | common.tsx:104 |
+| In other work | Event pictures | Weekly events, raids, winters, openings, the levels of buildings, each faction's first quest, recruit, gift and blueprint |  | 6,157 in v5; new ones in E-0666, FT-128. The factions' 90 first times have their stories (pt 1657); v5 ships none of their pictures yet | common.tsx:104, events/firsts.ts:46 |
 | In other work | Woodcuts behind the unit pages | One for each people and weapon | `paper/art-on-paper-wolf.jpg` | 18 of 810 drawn (E-0668, FT-127) |  |
 | Needs none | Two mercs talking | A scene on the paper or in the fort |  | The company's week on the paper shows it (pt 1978) | MomentScene.tsx:40 |
 | **To do** | Feelings behind a face | Fire for anger, clouds for a dream |  | FT-116 |  |
-| **To do** | First time with a faction | First quest, recruit, gift and blueprint of each |  | v5 has the texts' place but no picture | events/firsts.ts:46 |
 
 ## Not in v5, but v6 needs them
 
 | State | What | Shows | Pictures | Note | v5 |
 |---|---|---|---|---|---|
-| **To do** | Key art | The picture for the Steam page and the title screen |  | Goes with the title screen |  |
+| **To do** | Opening story | Why the company wants a name |  | FT-004; not designed |  |
+| **To do** | AI credit | How much is left, buying more |  | FT-064; not designed |  |
+| **To do** | Loading | What stands on the screen while the game loads |  | Claude's |  |
+| Later | The ending | The Prestige that ends the game |  | FT-039 |  |
+| Later | Achievements | The ordinary ones, their list, a trophy won |  | FT-002, FT-062 |  |
+
+## For Steam: last of all
+
+| State | What | Shows | Pictures | Note | v5 |
+|---|---|---|---|---|---|
+| **To do** | Key art | The one big picture of the game; also behind the title screen |  |  |  |
 | **To do** | The game's name as a logo | Fort Misfits |  |  |  |
 | **To do** | Steam page pictures | The shop's banners and icons in their fixed sizes |  | From the key art |  |
-| **To do** | Loading | What stands on the screen while the game loads |  | Claude's |  |
-| **To do** | Tutorial | How the game points at things and explains them |  | FT-084; not designed |  |
-| **To do** | Your own merc | Making the avatar at the start |  | FT-017; not designed. v5 deals one |  |
-| **To do** | Scenarios | Picking a setting and a theme |  | After Early Access's default (FT-017) |  |
-| **To do** | Opening story | Why the company wants a name |  | FT-004; not designed |  |
-| **To do** | The ending | The Prestige that ends the game |  | FT-039; not designed. v5 has no win or game over |  |
-| **To do** | Achievements | The list, and a trophy won |  | FT-002, FT-062; not designed |  |
-| **To do** | AI credit | How much is left, buying more |  | FT-064; not designed |  |
-| **To do** | Travelling traders | A trader who comes now and then |  | FT-071, FT-115; not designed |  |

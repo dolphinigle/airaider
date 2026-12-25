@@ -549,4 +549,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0669](E-0669-the-paper-theme-for-v6-who-stays-the-end-of-the-week-the-goo/) | The paper theme for v6: who stays, the end of the week, the goods list and the small Prestige steps on paper | lab | done | Yes. Paper carries every one of them; a brown woodcut lies behind the facts where nothing is greyed out, a small wood carving marks each row of a list. | 2026-12-25 |
 | [E-0670](E-0670-v6-icons-drawn-on-paper-goods-skills-traits-buildings-and-ti/) | "v6 icons drawn on paper: goods, skills, traits, buildings and tiles, first concept pictures" | lab | running |  | 2026-12-25 |
 | [E-0671](E-0671-the-concept-art-directory-everything-in-v5-that-needs-concep/) | "The concept art directory: everything in v5 that needs concept art, done and not done" | research | running |  | 2026-12-25 |
+| [E-0672](E-0672-the-homecoming-with-each-merc-s-xp-concept-art-for-v6/) | "The homecoming with each merc's XP, concept art for v6" | research | running |  | 2026-12-25 |
 <!-- index:end -->
