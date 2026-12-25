@@ -362,9 +362,9 @@
  {
   "id": "alchemist-boss-a",
   "idle": "squats, drumming his claws on the giant gourd",
-  "hurt": "gags, waist chain snapping, elixir splashing out",
-  "debuffed": "clutches his gourd, venom dribbling from slack jaws",
-  "cry": "guzzles the gourd dry, throat glowing green",
+  "hurt": "gags, belly chain snapping, elixir splashing out",
+  "debuffed": "holds his gurgling belly, cheeks swollen",
+  "cry": "guzzles the gourd dry, belly glowing green",
   "blow": "spews a torrent of burning green venom",
   "defeated": "slumps over his burst gourd, green elixir pooling"
  },
@@ -740,11 +740,11 @@
  {
   "id": "witch-shaman-boss-a",
   "idle": "polishes a gold tooth using the gavel's reflection",
-  "hurt": "doubles over, coat seams and rings bursting",
+  "hurt": "clutches his belly, coat seams and rings bursting",
   "debuffed": "mops his brow, gavel sagging against his knee",
   "cry": "points out bidders, shouting up the price",
   "blow": "bangs the great gavel down: sold",
-  "defeated": "lies on his back, gavel's head broken off"
+  "defeated": "lies belly-up, gavel's head broken off"
  },
  {
   "id": "witch-shaman-boss-b",

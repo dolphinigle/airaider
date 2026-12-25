@@ -521,15 +521,15 @@
  },
  {
   "id": "alchemist-boss-a",
-  "who": "Huge bara crocodile man with wine-purple scales, a long heavy snout dripping green venom, no horns, a heavy ridged tail and a giant gourd.",
+  "who": "Huge, big-bellied, muscular dragonkin man with wine-purple scales, wide toad-like dragon's jaws dripping green, fat curled horns, a heavy tail and a giant gourd.",
   "idle": "He squats heavily with the giant gourd in his lap, drumming his claws on it and leering.",
-  "hurt": "He gags with bulging eyes, bent over, as green elixir splashes out of the gourd.",
-  "torn": "robe split off both shoulders, waist chain snapped, one trouser leg ripped open",
-  "debuffed": "He stoops over his gourd, hugging it with both arms, green venom dribbling from his slack jaws.",
+  "hurt": "He gags with bulging eyes, his belly jolting as green elixir splashes out of the gourd.",
+  "torn": "robe split off both shoulders, belly chain snapped, one trouser leg ripped open",
+  "debuffed": "He holds his bloated belly with both arms, cheeks swollen, about to be sick.",
   "cry": "He tips his head back and guzzles from the giant gourd, green elixir running down his chin.",
-  "windup": "He rears back to the left, throat swollen full, the gourd hugged under one arm.",
+  "windup": "He rears back to the left, cheeks and belly swollen full, the gourd hugged under one arm.",
   "attack": "He heaves his bulk to the right, jaws gaping, spewing a thick torrent of green venom.",
-  "defeated": "He slumps face down over his burst gourd, tongue out, in a pool of green elixir.",
+  "defeated": "He slumps belly down over his burst gourd, tongue out, in a pool of green elixir.",
   "grip": "body"
  },
  {
@@ -1067,15 +1067,15 @@
  },
  {
   "id": "witch-shaman-boss-a",
-  "who": "Huge bara crocodile man, plum-purple scales, long heavy snout with gold teeth, no horns, open crimson coat, great gold gavel.",
+  "who": "Huge big-bellied dragonkin man, plum-purple scales, wide-jawed dragon's head, gold teeth, gold-capped horns, open crimson coat, great gold gavel.",
   "idle": "He holds up his great gold gavel as a mirror and polishes a gold tooth, smug.",
-  "hurt": "He doubles over from the blow, coat bursting and rings flying off, shocked.",
+  "hurt": "He doubles over clutching his great belly, coat bursting and rings flying off, shocked.",
   "torn": "coat split at the seams, one sleeve gone, cravat ripped loose",
   "debuffed": "He stoops and mops his brow with a cloth, the heavy gavel sagging against his knee.",
   "cry": "He points far out with one ringed hand, gavel raised in the other, bellowing greedily.",
   "windup": "He leans far back to the left, the great gavel hauled high overhead in both hands, greedy.",
-  "attack": "He throws his whole weight forward and bangs the great gavel down to the right, grinning wickedly.",
-  "defeated": "He lies flat on his back, out cold, the gavel's broken-off head beside him.",
+  "attack": "He throws his whole belly forward and bangs the great gavel down to the right, grinning wickedly.",
+  "defeated": "He lies belly-up, out cold, the gavel's broken-off head beside him.",
   "grip": "both hands"
  },
  {
