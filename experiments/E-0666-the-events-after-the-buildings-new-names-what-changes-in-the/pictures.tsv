@@ -43,24 +43,24 @@ e3440-4	wrong place	Pillory Hall	Closed stone room with a table; questioning now
 e4761-3	wrong place	Pillory Hall	Close night view; depends whether timbered walls and roof clearly show indoors	Dim indoor hall: timbered walls, roof, pillories, branding iron over coals
 n0157-1	wrong place	Pillory Hall	Stone hall with rows of pillories; now an open yard with one	Stone-walled hall with rows of pillories and a green orc locked in one
 n0178-1	wrong place	Pillory Hall	Pillared indoor hall with walkway and high windows; now an open yard	Stone-walled indoor hall with pillars, banners, and a thrall chained to a column
-e0798-4	wrong place	Port	Wide open-air slipway by a sunset sea; the dock is now underground.	Open-air slipway at sunset by the sea; tipped boat, broken planks.
-e0853-4	wrong place	Port	Sunny open pier and blue water; no sun reaches the underground dock.	Sunny open pier over blue sea; sleeping seal, mercs carrying crates.
-e1307-4	wrong place	Port	Stern may fill the view; redraw if daybreak sky or open sea shows.	Ship under sunrise sky, sails and city above, open harbor water
-e1960-3	wrong place	Port	Fog and lamps may pass as underground; check for open sky or sea.	Fishermen wading by a boat under misty sky with distant city and masts
-e2522-4	wrong place	Port	Wide view down a long sea pier at sunrise; port is now underground.	Long sea pier at sunrise, open sea, sky, and distant cliff castle
-e2906-3	wrong place	Port	Wide open-air harbour with morning sky and gulls, not an underground quay.	Open-air harbour with morning sky, gulls, and distant ships
-e3124-4	wrong place	Port	Open harbour under pink sunrise seen from above, not an underground river.	Open harbour at pink sunrise, sea and lighthouse visible, boats repaired
-e3214-3	wrong place	Port	Open pier under orange dusk clouds; the berth is now underground.	Open pier and sea under orange dusk sky, rival crews facing off
-e3837-4	wrong place	Port	Low view up tall masts into a cloudy sky; port is now underground.	Quay with ship's masts under a cloudy open sky, shipwright pointing
-e4283-4	wrong place	Port	Wide view from the quay out to stormy open sea; port is underground.	Quay facing a storm-tossed open sea under dark clouds and a sea god
-e4917-3	wrong place	Port	Sunny open harbour with ship arriving from sea, not an underground river.	Sunny open harbour with lighthouse, mountains and a ship arriving under blue sky
-e4922-3	wrong place	Port	View from inside the lion may hide surroundings; check for sky and gulls.	Wooden lion broken open, looking out at sky, gulls, and a shipyard hull
-e5051-4	wrong place	Port	Sunny open-air quay with three ships at noon; port is now underground.	Sunny open-air quay with three ships, sea, and sky
-n0161-2	wrong place	Port	Grand open sea harbour at sunrise, not a quay on an underground river.	Open sea harbour at sunrise with many ships and a pier
-n0320-1	wrong place	Port		Outdoor wooden pier and bonfire over open misty water and sky
-n0371-1	wrong place	Port	Wide sunny bay with a pier; the dock is now a dug-out underground bank.	Outdoor sunlit bay with open sea; crew cheering a boat launch from a pier
-n0681-1	wrong place	Port	Wide bright open harbour from the rigging, not an underground quay.	Open bright harbour with ships, sea, lighthouse and town; merchants trading on quay
-n0695-1	wrong place	Port	Ship at sea fits; check whether an open coastal port shows clearly beyond.	Ship at sea beside open coastal port with castle and wide sea beyond
+e0798-4	stays	Port	the Port may open onto the sea (point 2501)	Open-air slipway at sunset by the sea; tipped boat, broken planks.
+e0853-4	stays	Port	the Port may open onto the sea (point 2501)	Sunny open pier over blue sea; sleeping seal, mercs carrying crates.
+e1307-4	stays	Port	the Port may open onto the sea (point 2501)	Ship under sunrise sky, sails and city above, open harbor water
+e1960-3	stays	Port	the Port may open onto the sea (point 2501)	Fishermen wading by a boat under misty sky with distant city and masts
+e2522-4	stays	Port	the Port may open onto the sea (point 2501)	Long sea pier at sunrise, open sea, sky, and distant cliff castle
+e2906-3	stays	Port	the Port may open onto the sea (point 2501)	Open-air harbour with morning sky, gulls, and distant ships
+e3124-4	stays	Port	the Port may open onto the sea (point 2501)	Open harbour at pink sunrise, sea and lighthouse visible, boats repaired
+e3214-3	stays	Port	the Port may open onto the sea (point 2501)	Open pier and sea under orange dusk sky, rival crews facing off
+e3837-4	stays	Port	the Port may open onto the sea (point 2501)	Quay with ship's masts under a cloudy open sky, shipwright pointing
+e4283-4	stays	Port	the Port may open onto the sea (point 2501)	Quay facing a storm-tossed open sea under dark clouds and a sea god
+e4917-3	stays	Port	the Port may open onto the sea (point 2501)	Sunny open harbour with lighthouse, mountains and a ship arriving under blue sky
+e4922-3	stays	Port	the Port may open onto the sea (point 2501)	Wooden lion broken open, looking out at sky, gulls, and a shipyard hull
+e5051-4	stays	Port	the Port may open onto the sea (point 2501)	Sunny open-air quay with three ships, sea, and sky
+n0161-2	stays	Port	the Port may open onto the sea (point 2501)	Open sea harbour at sunrise with many ships and a pier
+n0320-1	stays	Port	the Port may open onto the sea (point 2501)	Outdoor wooden pier and bonfire over open misty water and sky
+n0371-1	stays	Port	the Port may open onto the sea (point 2501)	Outdoor sunlit bay with open sea; crew cheering a boat launch from a pier
+n0681-1	stays	Port	the Port may open onto the sea (point 2501)	Open bright harbour with ships, sea, lighthouse and town; merchants trading on quay
+n0695-1	stays	Port	the Port may open onto the sea (point 2501)	Ship at sea beside open coastal port with castle and wide sea beyond
 e4845-3	wrong place	Tournament Grounds	Shows a sword fight in a round ring; story now has an archer shooting.	sword duel in a roped round ring with spectators; no archery
 e5107-4	wrong place	Tournament Grounds	Fine unless lances or a jousting knight are clearly painted; rack now holds bows.	wooden weapon rack shattered by a horse; crowd and broken lances, outdoor grounds
 e0939-3	wrong place	Training Ground	Open sandy ground in morning sun; training is now in an indoor hall	Mercs and a trainer gathered in an open walled courtyard with barrels and tents
@@ -96,8 +96,8 @@ e3815-4	borderline	Guild Hall	Tall ledger shelves with a ladder show an archive,
 e4269-4	borderline	Guild Hall	Letter archive with high shelves and round table, not an open hall	Patron and mercs gather at a round central table in a shelf-lined letter archive.
 n0138-1	borderline	Laundry	Mending trousers fits, but shelves of new cloth may read as Sewing Room	Tailor workshop with cloth bolts and sewing machine; a man mends trousers
 e3501-3	borderline	Mage Tower	Glowing sigils may be painted on the walls; story now needs a floor circle	Indoor hall with glowing wall sigils, mages working and dozing at desks
-e0284-4	borderline	Port		Indoor drafting loft; night harbor, ships and lighthouse seen through window.
-e4184-4	borderline	Port	Underwater scene fits; check whether strong sunbeams clearly show open sky above.	Mermaid repairs rudder under water by stone door; sunlit surface and open sky above
+e0284-4	stays	Port	the Port may open onto the sea (point 2501)	Indoor drafting loft; night harbor, ships and lighthouse seen through window.
+e4184-4	stays	Port	the Port may open onto the sea (point 2501)	Mermaid repairs rudder under water by stone door; sunlit surface and open sky above
 e4054-4	borderline	Salon	Glass winter garden with palms and fountain, not an indoor carpeted salon	Glass winter garden with palms and fountain; guests in court dress, jeweller whispering on a seat
 e4226-3	borderline	Salon	Glasshouse among potted palms, not an indoor salon with couches and carpet	Glasshouse under a glass roof among palms; guests seated, one handing over a gold necklace
 e1061-4	borderline	Scriptorium	Domed library with spiral stairs, seen from the dome; reads as Library, not Scriptorium	Domed library with spiral stairs and shelves; god seizes floating tomes
@@ -113,7 +113,7 @@ e2410-4	new story	Training Pit	thralls train here, not mercs
 e2908-3	new story	Training Pit	thralls train here, not mercs	
 e3987-4	new story	Training Pit	thralls train here, not mercs	
 e4346-4	new story	Training Pit	thralls train here, not mercs	
-e4701-4	new story		told anew on 2026-12-25	
+e4701-4	stays	Port	the Port may open onto the sea (point 2501)	
 e5235-4	new story	Training Pit	thralls train here, not mercs	
 n0069-3	new story	Contracts Office	told anew on 2026-12-25	
 n0110-2	new story	Thrall Mess	told anew on 2026-12-25	
