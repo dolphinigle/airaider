@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 79 | 19 | 55 | 7 | 4 | 10 | 174 |
+| 76 | 19 | 55 | 10 | 4 | 10 | 174 |
 
 ## Starting the game
 
@@ -155,7 +155,7 @@
 | Done | End of the week | On paper, a company of mercs | `screens/week-1-merc-company.jpg` |  | Report.tsx:629 |
 | **Part done** | End of the week with thralls | Terror, Control, side quests | `screens/week-2-thrall-company.jpg` | Accepted, but in the old dark look; to be drawn on paper | Report.tsx:718 |
 | Needs none | Level-ups, training, goods ledger | v5's popup and tabs in the report |  | On the end-of-week screen | Report.tsx:559, 742, 761 |
-| **To do** | A new blueprint | A building can now be built: the prize popup |  | Could be a loot card | Report.tsx:605 |
+| In other work | A new blueprint | What a faction's blueprint opens |  | Comes as an event with its picture (18 in E-0553) | Report.tsx:605 |
 | Done | The paper: quiet week, company week, no events, a story opened |  | `screens/paper-1-quiet-week.jpg`, `screens/paper-2-company-week.jpg`, `screens/paper-3-no-events-week.jpg`, `screens/paper-4-news-popup.jpg` |  | Paper.tsx:38 |
 | **To do** | The paper: the year in review | Once a year: what happened in it, line by line |  |  | Paper.tsx:74 |
 | **Part done** | The paper in summer | The season's mural behind the masthead | `screens/paper-3-no-events-week.jpg` | Autumn, winter and spring are drawn |  |
@@ -228,8 +228,8 @@
 |---|---|---|---|---|---|
 | **To do** | Factions | The nine with favour, both reward lanes, their story, blueprints |  |  | Factions.tsx:25 |
 | **Part done** | A faction's marks | Banner, seal and paper for each of the nine | `screens/quest-1-selection.jpg`, `screens/building-13-embassy.jpg` | Seen small on these; no sheet of all nine | Embassy.tsx:20, boardBits.tsx:24 |
-| **To do** | In debt or out of favour | What a faction does then |  |  | events/data.ts:269 |
-| **To do** | Between the factions | War, alliance, trade war, cold war: what is on and what is coming |  |  | factions/relations.ts:22 |
+| In other work | In debt or out of favour | What a faction does then |  | Events with pictures (E-0553); a small mark on the Factions screen | events/data.ts:269 |
+| In other work | Between the factions | War, alliance, trade war, cold war: what is on and what is coming |  | 330 events with pictures (E-0553); a small mark on the Factions screen | factions/relations.ts:22 |
 | **Part done** | An envoy | A faction's person who gives a quest | `quest/snow-wastes/snow-wastes-1-faction-envoy.jpg` | One of nine | factions.ts |
 | Later | Faction leaders | Nine named rulers |  | Later: needs a new kind of unit (FT-042) | factions.ts |
 

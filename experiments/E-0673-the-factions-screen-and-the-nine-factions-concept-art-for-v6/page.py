@@ -28,18 +28,18 @@ seals = '<div class="nine">' + ''.join(f'<img src="seal-{f["id"]}.png" alt="{f["
 pic = lambda src, alt: f'<button class="z" aria-label="Enlarge: {alt}"><img src="{src}" alt="{alt}" loading="lazy"></button>'
 none = '<div class="none">Nothing drawn yet</div>'
 DRAW = [
- ('The Factions screen', 'The one roughed out above. <b>Start here.</b>', none),
+ ('The Factions screen', 'The one roughed out above, with a small mark for a war or a debt. <b>Start here.</b>', none),
  ('The nine marks', 'Seal, banner and paper for each, in v6’s style. These seals are v5’s.', seals),
  ('The nine homes', 'The snow city, the castle, the city in the trees and so on. Each would be the big picture on its faction’s page, and the place for quests there.', none),
- ('The nine envoys', 'Who brings their jobs. One is drawn, the Northern shieldbearer.', pic(S('quest/snow-wastes/snow-wastes-1-faction-envoy.jpg'), 'The Northern envoy gives a quest')),
- ('War and friendship', 'Two factions in a war, a trade war or a cold war, or allied in one of those three ways. It has to show on both of them.', none),
- ('In debt', 'Below 0 their jobs stop. From −10 their soldiers may come to collect.', none),
- ('A new blueprint', 'The prize when it arrives.', none)]
+ ('The nine envoys', 'Who brings their jobs. One is drawn, the Northern shieldbearer.', pic(S('quest/snow-wastes/snow-wastes-1-faction-envoy.jpg'), 'The Northern envoy gives a quest'))]
 DONE = [
  ('Embassy', 'Where you win their favour', S('screens/building-13-embassy.jpg')),
  ('Their quests', 'On their own paper', S('screens/quest-1-selection.jpg')),
  ('Quests in a war', 'One side gains, the other loses', S('screens/quest-4-complications.jpg')),
- ('Their stories', 'All 90 “first times” and 279 on wars, alliances and raids, each with a picture', D[4]['a']['img'])]
+ ('Their first times', '90 events: first job, gifts, people', D[4]['a']['img']),
+ ('War and friendship', '330 events: brewing, starting, ending', jpg(EV + 'n0002-1.png', 'n0002-1', 1200)),
+ ('Debt', 'Warnings, soldiers at the gate, debts settled', jpg(EV + 'e0057-3.png', 'e0057-3', 1200)),
+ ('A new blueprint', 'Comes with its own event, two for each faction', D[6]['b']['img'])]
 draw = ''.join(f'<li><h3>{i+1}. {t}</h3><p>{x}</p>{p}</li>' for i, (t, x, p) in enumerate(DRAW))
 done = ''.join(f'<figure>{pic(s, t)}<figcaption><b>{t}</b> {x}</figcaption></figure>' for t, x, s in DONE)
 page = open(H + '/page.html').read().replace('/*DATA*/', json.dumps(D, ensure_ascii=False).replace('</', '<\\/')).replace('<!--DRAW-->', draw).replace('<!--DONE-->', done)
