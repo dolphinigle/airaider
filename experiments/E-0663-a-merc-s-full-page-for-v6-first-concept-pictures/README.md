@@ -184,6 +184,8 @@ Page version `1798194836-3700`, tab Backgrounds (letters E to J there), $0.40. H
 - **Checked:** all 56 fit, nothing touches, contrast at worst 8.5 for ink and 5.3 for small grey words, the drawing as strong as before. Haiku: laurel, chain and rope known at once; the captive's bars hard to see behind the rope at this width.
 - **Not drawn:** a half star's strip (units' stars are whole in the sample).
 
+**Round 26 (point 2485): the boxes see-through,** an outline and no fill, on the paper and over the portrait. All 56 fit; behind the words at worst 8.6 for ink and 5.3 for small grey words, the tags over the portrait at worst 6.5 (`mock/tags.cjs`; `mock/boxes.cjs` lists whatever still has a ground of its own).
+
 ## Next
 
 What stands for elves, orcs and humans; the rest of the drawings as concept or as notes for the v6 implementor; the three pages saved as concept pictures (FT-124); then relations and memories, the look side (redraws).

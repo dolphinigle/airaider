@@ -4921,3 +4921,5 @@ Next: the remaining concept art (concept-art.md section 7).
 
 2484. **The production building's tiles have a "paint" feature (2026-12-25, the designer, on the building screens' concept art).** Verbatim: "btw pls add note to the concept art for production building, the tiles should have a "paint" feature too, e.g., paint with vegetables". Noted in [concept-art.md](../design/concept-art.md), "The building screens"; the accepted pictures do not show it.
     - *Claude's reading:* a good picked as a brush, then put on tile after tile by click or drag, where v5 opens a list for each tile; how the brush looks is still open.
+
+2485. **The boxes on a unit's page are see-through (2026-12-25, the designer; E-0663).** Verbatim: "so you have boxes, e.g., [heavy], or [hp 305] things right? its opaque. make them transparent." So an outline and no fill: the chips, the lit skill and attribute, a captive's want and its two buttons, and (*Claude's reading*) the trait tags over the portrait. Bars, the relic's card and the round buttons keep their ground.

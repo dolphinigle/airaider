@@ -14,6 +14,7 @@ A light sheet of paper with a large woodcut-like line drawing in its background,
 2. **The three colours are dealt out at random over the strokes,** so the creature itself changes colour along its lines. A colour each for creature, plants and details was tried first; mixed is "far better".
 3. **Faint and dull beats rich.** The text comes first. The first version was "a bit too colorful which makes reading the text a little hard", and so were the next two.
 4. **The paper keeps one even colour.** The drawing's lines fade behind the words; the paper never gets a lighter patch there (point 2439).
+   Boxes on it have an outline and no fill, so the drawing runs through them (point 2485).
 5. **The subject says who it is about.** On a unit's page race and gender choose the creature and its plants, merc, thrall or captive its state.
 6. **It must make sense at a glance.** A thrall's cat on a collar and chain was senseless: now no creature wears or is tied to anything. A thrall's lies at rest while a chain winds through the plants like a vine; a captive's looks straight out, bars and a rope along the sheet's edges.
 
