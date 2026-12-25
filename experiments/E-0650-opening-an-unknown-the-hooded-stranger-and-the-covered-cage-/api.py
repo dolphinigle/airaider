@@ -1,7 +1,7 @@
-"""Draws a jobs file (id, then reference pictures) on the paid API, GPT Image 2.6 Sunburst: Medium for drafts, --high for finals (D-1103 points 2350, 2358). python3 api.py [--high] jobs.txt [id ..] -> raw/pics/ID.png, usage and $ in raw/cost.json; drawn ones are skipped"""
+"""Draws a jobs file (id, then reference pictures) on the paid API, GPT Image 2.6 Sunburst: High, drafts too (D-1103 points 2350, 2364). python3 api.py jobs.txt [id ..] -> raw/pics/ID.png, usage and $ in raw/cost.json; drawn ones are skipped"""
 import base64, io, json, os, re, sys, threading, time, urllib.error, urllib.request, uuid
 from concurrent.futures import ThreadPoolExecutor
-os.chdir(os.path.dirname(os.path.abspath(__file__))); C = 'raw/cost.json'; lock = threading.Lock(); SIZE = '2048x1152'; Q = 'high' if '--high' in sys.argv else 'medium'; sys.argv = [a for a in sys.argv if a != '--high']
+os.chdir(os.path.dirname(os.path.abspath(__file__))); C = 'raw/cost.json'; lock = threading.Lock(); SIZE = '2048x1152'; Q = 'high'
 KEY = re.search(r'^OPENAI_API_KEY=(.*)$', open('/mnt/work/airaider/1/.env').read(), re.M)[1].strip().strip('"\'')
 def one(job):
     i, *refs = job

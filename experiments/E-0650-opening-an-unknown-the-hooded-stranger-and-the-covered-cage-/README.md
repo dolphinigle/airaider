@@ -168,9 +168,9 @@ Asked for in point 2356: at most five, not ten. One row, larger. Page (new accou
 - **Mended:** the burst gave the relic five stars; the count spelled out thing by thing ("the wrapped relic exactly four stars") came right twice. A flying hood with wolf ears read as a wolf's head: now limp cloth.
 - `pack.py` leaves the older rounds off the page (`--all` brings them back); the single mock tabs show one at a time, the old ten is gone from them.
 
-## Round 42: the talking card and the end with info cards (mock)
+## Round 42: the talking card and the end with info cards (mock, then drawn)
 
-Point 2360. On the page's mock tab, "The reveal"; "To the end" jumps to the last screen. Waiting for the designer.
+Point 2360. On the page's mock tab, "The reveal"; "To the end" jumps to the last screen. **Verdict (point 2362): good; every fact on the 4 and 5 star card too, no "Go to ..." buttons.** Drawn with `compose42.py`, `api.py jobs42.txt` (High, $0.08 a picture; Medium was $0.074 and "terrible", point 2364): `c42-four`, `c42-five`, `c42-end`, waiting for the designer's look.
 - **A 4 or 5 star person's card:** the splash at the left, the sprite at the right saying the line. It lands celebrating (a captive angry), then holds one of three poses to compare: v6's talk pose, base, celebrate. The captives' talk and celebrate frames have no ankle cuff yet.
 - **The end:** a full card under each (traits, skills, attributes; the main ones lit) or a short one (no attributes, larger sprites). `frames42.cjs <out> <a|b|c>` checks both also at the worst case: 8 traits, 6 skills, the longest line and name; everything fits.
 
