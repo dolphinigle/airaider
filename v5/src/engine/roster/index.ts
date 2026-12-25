@@ -1141,13 +1141,13 @@ export const skillLevelCap = (m: Merc, skill: string): number => { const sk = sk
 export const skillHeadroom = (m: Merc, skill: string): number => { const sk = skillStateOf(m, skill); return sk ? Math.max(0, skillLevelCap(m, skill) - sk.level) : 0; };
 /**
  * D-1158: the Job and quest XP multiplier at `h` levels of headroom: x1 at h <= 1 (the key table's weeks at a level are the pace with the cap
- * one level above: "that should ONLy be true if the morale cap is like only 1 away"), then 1 + perLevel x (h - 1), at most max
- * (P.roster.xpHeadroom, Claude's numbers, kept under a lesson's week: "we still want training grounds etc to be useful, so dont overdo it").
+ * one level above: "that should ONLy be true if the morale cap is like only 1 away"), then a flat x4 from two levels under
+ * (P.roster.xpHeadroom, D-1103 point 2479, the designer's: "just make it x4 whenever its 2 or above").
  */
-export const boostAt = (h: number): number => { const x = P.roster.xpHeadroom; return h <= 1 ? 1 : Math.min(x.max, 1 + x.perLevel * (h - 1)); };
+export const boostAt = (h: number): number => (h >= P.roster.xpHeadroom.from ? P.roster.xpHeadroom.x : 1);
 /** D-1158: the boost a skill's Job and quest XP gets now (Obedience, trained by lessons only: none). */
 export const skillXpBoost = (m: Merc, skill: string): number => (skill === OBEDIENCE ? 1 : boostAt(skillHeadroom(m, skill)));
-/** D-1158, for the screens: "XP x2 (3 levels under its cap, Lv 6)" when the boost applies to the skill (the top skill by default), else "". */
+/** D-1158, for the screens: "XP x4 (3 levels under its cap, Lv 6)" when the boost applies to the skill (the top skill by default), else "". */
 export function xpBoostText(m: Merc, skill: string | null = topSkillOf(m)): string {
   const b = skill ? skillXpBoost(m, skill) : 1;
   return b > 1 && skill ? `XP x${round1(b)} (${skillHeadroom(m, skill)} levels under its cap, Lv ${skillLevelCap(m, skill)})` : '';

@@ -664,12 +664,11 @@ export const P = {
     // level above is 0.1x, two levels is 0.03, three levels is 0.01, four and above is 0.003", then "four is 0.003, five and above is 0.001"):
     // the XP cut on the 1st, 2nd ... level past the star cap, the last for every level more; was point 1442's 0.3 x 2/3 a level, never under 0.01
     pastCapXp: [0.1, 0.03, 0.01, 0.003, 0.001] as number[],
-    // D-1158 (D-1103 point 644, the designer: "there is the "expected week on that level" right? that should ONLy be true if the morale cap is
-    // like only 1 away" / "skill elve cap (the minimum b/w morale cap and soft cap)" / "dont overdo it, but we want low lever skills to level
-    // up fast"): Job and quest XP x1 at h <= 1, x (1 + perLevel x (h - 1)) above, at most max, h = the skill's level cap (min of Morale's and
-    // its star's soft cap) less its level. CLAUDE'S numbers, flagged, not derived: max 2.5 keeps a boosted week of work under a week of a
-    // lesson by a Trainer one level up at every level (Lv 1: 12.5 against 15 XP; Lv 2: 8.8 against 20.5; Lv 4+: a fifth or less)
-    xpHeadroom: { perLevel: 1, max: 3 }, // D-1103 point 1013 (the designer: "ok so just switch 0.5 per level to 1.0 per level with a x3 cap"): x2 two levels under, x3 from three (was 0.5, x2.5)
+    // D-1158 (D-1103 point 644, the designer: "there is the "expected week on that level" right? that should ONly be true if the morale cap is
+    // like only 1 away" / "skill elve cap (the minimum b/w morale cap and soft cap)" / "we want low lever skills to level up fast"): Job and
+    // quest XP goes at `x` once the skill's level cap (min of Morale's and its star's soft cap) is `from` or more levels above its level, else x1.
+    // Point 2479 (the designer: "just make it x4 whenever its 2 or above, doesnt matter how much"); was x2 two under, x3 from three (point 1013)
+    xpHeadroom: { from: 2, x: 4 },
     // D-1103 point 1596 (the designer: "pls change so level cap is slightly higher: ..., 3.5* is 17, 4* is 18, 4.5* is 19"; "i think it should just be
     // linear, so 1* is around 10?"; on Claude's 2 x star + 10: "yea 12, 13, 14, ... is good. having it too low didnt feel good"): 2 levels a
     // star plus 10 (1★ 12 ... 4½★ 19; 5★ none); was D-0298's 4 a star plus 1, floor 5 (1★ 5 ... 4½★ 19)

@@ -210,7 +210,7 @@ function simulate1(x) {
     // ---- XP (roster/index.ts weeklyXp, gainSkillXp): the worked skill gains need(its level) / levelWeeks(its level), each level it fills at
     // its rate: cut past its star cap, else D-1158's boost (D-1103 point 644: x1 with the skill's level cap, min(Morale's support, its star
     // cap), at most one level up, x (1 + perLevel x (h - 1)) further under it, at most max); up to Morale's support, one bar banked there
-    const hr = P.roster.xpHeadroom ?? { perLevel: 0, max: 1 }, boostAt = h => (h <= 1 ? 1 : Math.min(hr.max, 1 + hr.perLevel * (h - 1)));
+    const hr = P.roster.xpHeadroom ?? { from: 2, x: 1 }, boostAt = h => (h >= hr.from ? hr.x : 1);
     for (const m of mercs) { const k = m.now === 'quest' ? 'battle' : skillOf[m.now], s = m.sk[k]; if (!s || s.lv > sup) continue;
       const lcap = Math.min(sup, cap(s.star)), r = lv => (rate(s.star, lv) < 1 ? rate(s.star, lv) : boostAt(lcap - lv));
       let raw = need(s.lv) / lw(s.lv);
