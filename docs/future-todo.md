@@ -1062,14 +1062,10 @@ The designer (2026-12-25), verbatim: "excellent they will do well as concept art
 
 **Status:** open, v6 art · **Reported:** 2026-12-25 (D-1103 point 2486)
 
-**Replaced in scope (point 2490):** one drawing for each race, gender and skill or fighting style, the same for merc, thrall and captive: 810 (point 2515), from a table written first; one for each race and gender now, the rest when there are tokens (point 2494). The plan and its state: [E-0668](../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md). The 54 below are the older plan; its prompt and colouring stand.
+One drawing for each race, gender and skill or fighting style, the same for merc, thrall and captive: **810, 18 drawn, 792 to draw when there are tokens** (points 2494, 2515, 2542; about $0.11 each, $86 in all on the API).
 
-The designer (2026-12-25), verbatim: "Then add a notice todo to draw the background images." The line drawing behind the facts, one for each race and gender as merc, thrall and captive: 9 x 2 x 3 = **54 drawings, 11 drawn, 43 to draw**, about $0.11 each, $4.70 in all.
-
-- **How:** [art-on-paper.md](design/art-on-paper.md): the prompt, one black ink on white, the colouring by code. The table and the script are `compose14.py` in [E-0663](../experiments/E-0663-a-merc-s-full-page-for-v6-first-concept-pictures/README.md) (`python3 compose14.py all`, then `api.py jobs14.txt`; what is drawn is skipped), then `mock/deco.py`.
-- **Drawn** (`docs/img/concept-art/paper/drawings/`): wolfkin man and woman, all three kinds; dragonkin woman, all three; catkin woman, thrall; orc woman, captive. The wolfkin man merc, the dragonkin woman's three, the cat and the orc are early ones in three inks: they work, redraw them only if they look different beside the rest.
-- **Ask the designer first: what stands for elves, orcs and the four human peoples.** Animals for everybody, as the table has now (stag, boar, bear, crane, lion, war horse ...), or animals only for wolfkin, catkin and dragonkin and something of their own for the rest (*Claude's* suggestion: a great tree and a moonlit glade for elves, crossed axes and a bone drum for orcs, a longship, a pagoda, a domed palace, a castle for the humans). Not answered yet (2026-12-25).
-- Draw one of a new race first and look, then the rest.
+- **How:** the table of all 810 is written; the steps are in [E-0668](../experiments/E-0668-paper-drawings-the-table-and-the-plan-for-the-line-drawings-/README.md) ("Next"); the look in [art-on-paper.md](design/art-on-paper.md).
+- **Drawn:** `v6/paper-drawings/<race>-<gender>/two-handed-heavy.webp` (assets repo), one for each race and gender; everybody of that race and gender uses it until their own is drawn. The eleven early ones by kind (`docs/img/concept-art/paper/drawings/`) are concept art only.
 
 ## FT-128 — Level-up events for building levels 5 and 6, and the missing pictures of levels 3 and 4
 

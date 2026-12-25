@@ -59,4 +59,6 @@ One read each, so a hint, not a proof. Reading is disturbed 2 to 3 of 10 in all;
 - The beetle shows five legs, and its horn runs into the hammer's haft. The elephant's axe reads as a staff. The dragon and the sabre-toothed tiger are clean.
 - On the page the text stays readable in all five; the animal is faint there, as strength 2 is meant to be.
 
-**Next, on the designer's word:** their verdict on the five, then the other 13 of the 18 (about $1.40).
+**All 18 are drawn** (point 2542: "looks good. go as planned"): the other 13, $1.40, 45 to 58 s each. Masters, one black ink, 2048 px, lossless: `v6/paper-drawings/<race>-<gender>/<job>.webp` (assets repo). Haiku's read (`look.sh`): the orc woman's stone hammer reads as a pillar; the horn or muzzle runs into the haft for the orc man and the northern man; the rest clean. Spent on this experiment so far: $2.70.
+
+**Next, on the designer's word:** redraw the weak ones; then the other 792 "when we have tokens" (about $86 on the API, or the Codex subscription). `python3 prompts.py TABLE/JOB ..`, `api.py jobs-pd.txt`, `look.sh ID`; put the risky comparisons in plain words first.
