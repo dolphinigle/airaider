@@ -4,7 +4,7 @@ from PIL import Image
 H = os.path.dirname(os.path.abspath(__file__)); O = os.path.realpath(H + '/raw/page'); os.makedirs(O, exist_ok=True)
 for f in os.listdir(O): os.remove(f'{O}/{f}')
 for f in ('mood.html', 'art.js', 'data.js', 'sans.woff2', 'spectral.woff2'): shutil.copy(f'{H}/mock/play/{f}', O)
-T = [('morale', 'Morale', [('morale', 'In the middle of the game'), ('morale-late', 'Late: 34 mercs, nearly everything unlocked'), ('morale-start', 'The first weeks')]), ('terror', 'Terror', [('terror', 'In the middle of the game'), ('terror-late', 'Late'), ('terror-start', 'The first weeks')])]
+T = [('six', 'Tiers V and VI', [('morale-late', 'Morale, every building at IV: V shows'), ('morale-5', 'Morale, the first buildings at V: VI shows'), ('morale-6', 'Morale at VI'), ('terror-late', 'Terror at IV: V shows'), ('terror-6', 'Terror at VI')]), ('morale', 'Morale', [('morale', 'In the middle of the game'), ('morale-late', 'Late: 34 mercs, nearly everything unlocked'), ('morale-start', 'The first weeks')]), ('terror', 'Terror', [('terror', 'In the middle of the game'), ('terror-late', 'Late'), ('terror-start', 'The first weeks')])]
 R1 = [('r1-a', 'Morale A. Seven rooms'), ('r1-b', 'Morale B. The climb'), ('r1-c', 'Morale C. On paper, picked'), ('r1-d', 'Morale D. The whole company in the hall'), ('r1-e', 'Terror A. The rooms'), ('r1-f', 'Terror C. On paper')]
 R2 = [('r2-morale', 'Morale'), ('r2-terror', 'Terror')] # drawn from the working screens (point 2552)
 for f, _ in R1 + R2: Image.open(f'{H}/raw/pics/{f}.png').convert('RGB').resize((1920, 1080), Image.LANCZOS).save(f'{O}/{f}.jpg', quality=92 if f[1] == '2' else 88)

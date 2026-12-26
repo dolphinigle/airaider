@@ -54,6 +54,8 @@ Haiku: every number, name, good and padlock right in all six. Marks: A 6 (small 
 
 **All concept art on one page** (`allart.py`; `numbers.json` keeps each picture's number for good, `paper.json` says which have paper): https://claude.ai/artifact/TMR6JUZEBENpSXS2tiygnA (slug `d56753d1-5ede-41e1-8d94-5ef395ad72a7`, version `1798209457-deb5`). Pictures drawn before the figures' style was settled, or replaced since, are on its Older tab: the Sky Isles, the first whole forts, the first rooms and the Hold's details.
 
+**Round 6, room for tiers V and VI** (point 2638): `mood.html#morale-5`, `#morale-6`, `#terror-5`, `#terror-6`; `morale-late` and `terror-late` (all at IV) now show V too. The column V comes with the first building at IV, VI with the first at V; the line to the people moves from 1376 to 1456 and 1546 px, so a good is 90 px with four tiers, 79 with five, 72 with six (Terror 94 always). The goods in V and VI are stand-ins (the need's own tier 4 goods), two a need: none are designed. `look.cjs` clean in all ten. Page: the tab "Tiers V and VI", version `1798256519-87e8`.
+
 ## Verdict
 
 Accepted (point 2555): the working screens and the two pictures drawn from them. **Lesson:** settle the screen as a working one with all the real content first, then have it painted from its screenshot with every number and state spelled out: both came right at the first try ($0.19), while the free first pictures left out most of the goods.

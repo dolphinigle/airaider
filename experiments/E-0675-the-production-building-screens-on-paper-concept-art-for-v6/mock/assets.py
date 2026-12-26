@@ -7,7 +7,7 @@ def put(k, im, q=88): b = io.BytesIO(); im.save(b, 'WEBP', quality=q, alpha_qual
 def icon(k, name, z=144, rim=''): put(k, Image.open(f'{IC}raw/cut/{W[name]}{rim}.webp').convert('RGBA').resize((z, z), Image.LANCZOS))
 for g in 'vegetables grain flax fruit flowers smokeleaf mandrake'.split(): icon('t-' + g, 'Goods tiles / Farm: ' + g.capitalize(), 330); icon('g-' + g, 'Goods / ' + g.capitalize())
 icon('t-empty', 'Embassy, empty and winter tiles / Empty: Farm', 330)
-for k, n in dict(fert='Goods / Fertilizer', weed='Goods / Acid', serum='Goods / Growth serum', nature='Skills and attributes / Nature', work='Company numbers / Work', rest='States of things and buildings / At rest', away='What a unit is or does / On a quest', auto='Buttons / Auto', wagons='Parts of the build menu and tabs / Tiles', ups='Parts of the build menu and tabs / Upgrades', step='Buildings / Farm', fine='Upgrades of their own / Fine supplies', lavish='Upgrades of their own / Lavish supplies', gold='Company numbers / Gold', gem='Company numbers / Prestige').items():
+for k, n in dict(fert='Goods / Fertilizer', weed='Goods / Acid', serum='Goods / Growth serum', nature='Skills and attributes / Nature', work='Company numbers / Work', rest='States of things and buildings / At rest', away='What a unit is or does / On a quest', auto='Buttons / Auto', wagons='Parts of the build menu and tabs / Tiles', ups='Parts of the build menu and tabs / Upgrades', step='Buildings / Farm', fine='Upgrades of their own / Fine supplies', lavish='Upgrades of their own / Lavish supplies', gold='Company numbers / Gold', blue='Prizes and items / Blueprint', gem='Company numbers / Prestige').items():
     m = [w for w in W if w.lower() == n.lower()]; icon(k, m[0]) if m else print('no icon', n)
 r = Image.open(X('0648') + 'raw/concepts/t/farm.webp').convert('RGB'); put('room', r.resize((1920, 1080), Image.LANCZOS), 92)
 for i in range(1, 6): put(f'k{i}', Image.open(f'{IC}raw/paper/k{i}.webp').convert('RGBA'), 92)
@@ -28,4 +28,16 @@ if os.path.exists('raw/pics/st-farm.png'): # each strip: cut, one repeat with me
         put(f'strip{i}', Image.fromarray(z[:l].astype('u1')).resize((112, round(l * 112 / (y - x - 2))), Image.LANCZOS), 92)
 d = np.asarray(Image.open('raw/pics/wc-farm.png').convert('L').resize((1500, 1000), Image.LANCZOS)).astype(float); rn = np.random.RandomState(4); n = np.stack([nd.gaussian_filter(rn.randn(*d.shape), 70) for _ in range(3)]); n /= n.std((1, 2), keepdims=True); C = np.array([(74, 98, 44), (150, 98, 26), (104, 58, 30)])[n.argmax(0)]
 put('cut', Image.fromarray(np.dstack([C, 255 - d]).astype('u1'), 'RGBA'), 86); put('land', Image.open(IC + 'raw/paper/w-strip.webp').convert('RGBA'), 84)
+# the grand tier pictures (tiers.py): six a sheet, cut along the emptiest lines, the paper outside each made transparent
+TRY = dict(a=1, b=2, c=2)
+for k, n in TRY.items():
+    if not os.path.exists(f'raw/pics/tu-{k}-{n}.png'): print('no sheet', k); continue
+    im = Image.open(f'raw/pics/tu-{k}-{n}.png').convert('RGB'); a = np.asarray(im).astype(int); bg = np.median(np.r_[a[:6].reshape(-1, 3), a[-6:].reshape(-1, 3)], 0); ink = np.abs(a - bg).max(2) > 26; h, w = ink.shape
+    cut = lambda v, c: c - 45 + int(np.argmin(nd.uniform_filter1d(v[c - 45:c + 45].astype(float), 5)))
+    y1 = cut(ink.mean(1), h // 2)
+    for r, (t, b) in enumerate([(0, y1), (y1, h)]):
+        v = ink[t:b].mean(0); X3 = [0, cut(v, w // 3), cut(v, w * 2 // 3), w]; print(k, 'row', r, 'ink on the cut lines', [round(float(v[x]), 3) for x in X3[1:3]])
+        for i in range(3):
+            c = im.crop((X3[i], t, X3[i + 1], b)); m = ink[t:b, X3[i]:X3[i + 1]]; m = np.pad(nd.binary_closing(np.pad(m, 8), iterations=4), 1); L, _ = nd.label(~m); m = (L != L[0, 0])[1:-1, 1:-1][8:-8, 8:-8]; L, _ = nd.label(m); z = np.bincount(L.ravel()); z[0] = 0; m = np.isin(L, np.flatnonzero(z > 900)); ys, xs = np.nonzero(m); bx = (xs.min(), ys.min(), xs.max() + 1, ys.max() + 1)
+            c.putalpha(Image.fromarray((nd.gaussian_filter(nd.binary_erosion(m).astype(float), .8) * 255).astype('u1'))); put(f'w-{k}{r * 3 + i + 1}', c.crop(bx), 90)
 open('mock/play/art.js', 'w').write('window.ART=' + json.dumps(ART) + ';\n'); shutil.copy(X('0667') + 'mock/play/spectral.woff2', 'mock/play/'); print(len(ART), 'pictures', os.path.getsize('mock/play/art.js') // 1024, 'KB')
