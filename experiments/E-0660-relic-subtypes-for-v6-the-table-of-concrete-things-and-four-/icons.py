@@ -60,13 +60,18 @@ def cut(a):
         big = sorted((tot[j] for j in js), reverse=True); rest = sum(big[1:]) / sum(big)
         if len(js) > 1 and (rest > .06 or len(js) > 5): out.append(f'{i} in {len(js)} parts, {rest:.2f} apart')
     return f'{k} ' + ('ok' if not out else '; '.join(out))
-def page():
-    import base64, io; from PIL import Image; M = collections.defaultdict(dict)
-    for i in ALL:
-        f = f'raw/style/demob-{KEEP[i]}.png' if i in KEEP else f'{O}/{i}.png'
-        if not os.path.exists(f): print('no picture', i); continue
-        p = Image.open(f).convert('RGBA'); p.thumbnail((420, 420), Image.LANCZOS); b = io.BytesIO(); p.save(b, 'webp', quality=82); M[T[i][1]][i] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
-    for s, d in sorted(M.items()): json.dump(d, open(f'raw/page/icons-{s}.json', 'w')); print(s, len(d), os.path.getsize(f'raw/page/icons-{s}.json') // 1000, 'kB')
+def small(i):
+    import base64, io; from PIL import Image; f = f'raw/style/demob-{KEEP[i]}.png' if i in KEEP else f'{O}/{i}.png'
+    if not os.path.exists(f): return i, None
+    p = Image.open(f).convert('RGBA'); p.thumbnail((330, 330), Image.LANCZOS); b = io.BytesIO(); p.save(b, 'webp', quality=80); return i, 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
+def page():  # one file an effect, {STAR-N: picture}
+    M = collections.defaultdict(dict); no = []
+    with ProcessPoolExecutor(3) as ex:
+        for i, u in ex.map(small, T, chunksize=16):
+            if u: M[T[i][0]][f'{T[i][1]}-{T[i][2]}'] = u
+            else: no.append(i)
+    for k, d in M.items(): json.dump(d, open(f'raw/page/icons-{k}.json', 'w'))
+    print(sum(map(len, M.values())), 'pictures in', len(M), 'files,', sum(os.path.getsize(f'raw/page/icons-{k}.json') for k in M) // 10**6, 'MB; none for', len(no), no[:8])
 def haiku(p, imgs):
     d = os.path.abspath(O); o = subprocess.run(['/home/irvan/.local/bin/claude', '-p', '--model', 'haiku', '--tools', 'Read', '--allowedTools', 'Read', '--no-session-persistence', '--setting-sources', '', '--add-dir', d], input=p + '\nThe pictures, read every one: ' + ' '.join(f'{d}/{i}' for i in imgs), capture_output=True, text=True, timeout=170, cwd=d); return o.stdout
 def look(a):
@@ -95,7 +100,7 @@ if __name__ == '__main__':
             with ProcessPoolExecutor(3) as ex: [print(o) for o in ex.map(cut, S)]
         if c == 'look':
             f = f'{O}/look.json'; D = json.load(open(f)) if os.path.exists(f) else {}
-            with ThreadPoolExecutor(8) as ex: [D.update(o) for o in ex.map(look, S)]
+            with ThreadPoolExecutor(int(os.environ.get("LANES", 8))) as ex: [D.update(o) for o in ex.map(look, S)]
             json.dump(D, open(f, 'w'), indent=0)
             for _, s in S:
                 for i in s: print(i, '|', T[i][3], '|', D[i][0], '|', D[i][1])
