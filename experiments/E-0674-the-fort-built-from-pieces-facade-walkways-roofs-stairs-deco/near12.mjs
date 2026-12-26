@@ -1,5 +1,5 @@
 // node near12.mjs <page> <out>   round 16: outer walls, cellar walls, the railings
-import { createRequire } from 'module'; const { chromium } = createRequire(new URL('../../v5/package.json', import.meta.url))('playwright');
+import { createRequire } from 'module'; const { chromium } = await import('./browser.mjs');
 const b = await chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' });
 const p = await b.newPage({ viewport: { width: 1400, height: 1050 } }); p.on('pageerror', e => console.log(e.message)); await p.goto('file://' + process.argv[2], { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(1500); const S = 784, W = 1660, box = await p.locator('#wrap').boundingBox();
 const shot = async (n, i, v, r = 1) => { await p.evaluate(([i, v, r]) => { FORTDEMO.outline(FORTDEMO.shapes()[i][1]); v ? FORTDEMO.set(...v) : FORTDEMO.view('fort') }, [i, v, r]); for (let k = 0; k < 50 && !(await p.evaluate(() => FORTDEMO.ready())); k++) await p.waitForTimeout(80); await p.waitForTimeout(450); await p.screenshot({ path: `${process.argv[3]}/o-${n}.png`, clip: box }) };

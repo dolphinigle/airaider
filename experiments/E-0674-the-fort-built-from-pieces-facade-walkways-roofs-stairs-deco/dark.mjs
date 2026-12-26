@@ -1,6 +1,6 @@
 // node dark.mjs <page>   the three settings of "Dark": pictures, and how bright each room's middle and rim are against "Off" (page packed with file access allowed)
 import { createRequire } from 'module';
-const { chromium } = createRequire(new URL('../../v5/package.json', import.meta.url))('playwright');
+const { chromium } = await import('./browser.mjs');
 const b = await chromium.launch({ args: ['--allow-file-access-from-files'], executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' });
 const p = await b.newPage({ viewport: { width: 1500, height: 1050 } }), er = []; p.on('pageerror', e => er.push(e.message)); await p.goto('file://' + process.argv[2]); await p.waitForTimeout(2500);
 const L = {};

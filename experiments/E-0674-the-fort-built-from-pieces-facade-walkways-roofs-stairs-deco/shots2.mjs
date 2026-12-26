@@ -1,6 +1,6 @@
 // node shots2.mjs <page> <out>   every style: the whole fort (small view), four rooms, one room; then the controls and phone widths
 import { createRequire } from 'module';
-const { chromium } = createRequire(new URL('../../v5/package.json', import.meta.url))('playwright');
+const { chromium } = await import('./browser.mjs');
 const b = await chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' });
 const p = await b.newPage({ viewport: { width: 1500, height: 1050 } }); const er = []; p.on('pageerror', e => er.push(e.message)); await p.route(/^https?:/, r => r.abort()); await p.goto('file://' + process.argv[2]); await p.waitForTimeout(1200);
 const sets = (process.argv[4] || 'bold').split(',');

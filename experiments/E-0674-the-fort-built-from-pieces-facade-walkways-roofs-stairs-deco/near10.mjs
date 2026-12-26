@@ -1,5 +1,5 @@
 // node near10.mjs <filled page> <packed page> <out>   round 14: fill.py's forts, and a picture put in by hand on the page
-import { createRequire } from 'module'; const { chromium } = createRequire(new URL('../../v5/package.json', import.meta.url))('playwright');
+import { createRequire } from 'module'; const { chromium } = await import('./browser.mjs');
 const b = await chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' }), O = process.argv[4];
 const ready = async p => { for (let k = 0; k < 80 && !(await p.evaluate(() => FORTDEMO.ready())); k++) await p.waitForTimeout(80); await p.waitForTimeout(600) };
 const p = await b.newPage({ viewport: { width: 1500, height: 1050 } }); p.on('pageerror', e => console.log('error', e.message)); await p.goto('file://' + process.argv[2]); await p.waitForTimeout(1500); await ready(p); const box = await p.locator('#wrap').boundingBox(); await p.screenshot({ path: O + '/fill.png', clip: box });

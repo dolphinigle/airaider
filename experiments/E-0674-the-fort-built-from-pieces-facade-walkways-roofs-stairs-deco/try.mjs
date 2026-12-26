@@ -1,6 +1,6 @@
 // node try.mjs <page>   the controls work: rooms added and removed, layers, tabs, no sideways scroll at 400 and 720
 import { createRequire } from 'module';
-const { chromium } = createRequire(new URL('../../v5/package.json', import.meta.url))('playwright');
+const { chromium } = await import('./browser.mjs');
 const b = await chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' });
 const p = await b.newPage({ viewport: { width: 1400, height: 1000 } }); const er = []; p.on('pageerror', e => er.push(e.message)); await p.route(/^https?:/, r => r.abort()); await p.goto('file://' + process.argv[2]); await p.waitForTimeout(800);
 const n = () => p.evaluate(() => Object.keys(FORT).length), spot = add => p.evaluate(a => { const s = spots().find(s => !!s.add === a), r = cv.getBoundingClientRect(); return [(s.x - X) * Z + r.left + r.width / 2, (s.y - Y) * Z + r.top + r.height / 2] }, add);

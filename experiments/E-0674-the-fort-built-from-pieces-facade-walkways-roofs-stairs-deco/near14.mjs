@@ -1,5 +1,5 @@
 // node near14.mjs <page> <out> [tier,tier] [season,season]   every outline in both tiers and seasons, whole forts, and what is missing
-import { createRequire } from 'module'; const { chromium } = createRequire(new URL('../../v5/package.json', import.meta.url))('playwright');
+import { createRequire } from 'module'; const { chromium } = await import('./browser.mjs');
 const [, , page, out, T = '1,2', W = '0,1'] = process.argv; const b = await chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' });
 const p = await b.newPage({ viewport: { width: 1500, height: 1050 } }); p.on('pageerror', e => console.log(e.message)); await p.goto('file://' + page, { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(1200); const box = await p.locator('#wrap').boundingBox();
 for (const t of T.split(',')) { await p.click('#tier' + t); const n = await p.locator('#shapes button:visible').count(); if (n < 9) console.log('tier', t, 'offers', n, 'outlines');

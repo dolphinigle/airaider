@@ -1,5 +1,5 @@
 // node near11.mjs <page> <out> [tier]   a later tier's fort, whole and near
-import { createRequire } from 'module'; const { chromium } = createRequire(new URL('../../v5/package.json', import.meta.url))('playwright');
+import { createRequire } from 'module'; const { chromium } = await import('./browser.mjs');
 const b = await chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' }), t = +(process.argv[4] || 2);
 const p = await b.newPage({ viewport: { width: 1500, height: 1050 } }); p.on('pageerror', e => console.log(e.message)); await p.goto('file://' + process.argv[2], { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(1500); await p.evaluate(t => FORTDEMO.tier(t), t); const S = 784, W = 1660, box = await p.locator('#wrap').boundingBox();
 for (const [n, v] of [['fort'], ['left', [.42, 700, -S * 1.2]], ['up', [.42, 2.5 * W, -S * 2.7]], ['mid', [.42, 2.5 * W, -S * .9]], ['down', [.42, 2.4 * W, S * 1.1]]]) { await p.evaluate(v => v ? FORTDEMO.set(...v) : FORTDEMO.view('fort'), v); for (let k = 0; k < 60 && !(await p.evaluate(() => FORTDEMO.ready())); k++) await p.waitForTimeout(80); await p.waitForTimeout(600); await p.screenshot({ path: `${process.argv[3]}/t${t}-${n}.png`, clip: box }) }

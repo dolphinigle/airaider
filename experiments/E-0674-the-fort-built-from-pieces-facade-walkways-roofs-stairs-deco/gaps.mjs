@@ -1,6 +1,6 @@
 // node gaps.mjs <page>   every shape with a magenta sky and solid rooms: any patch of magenta closed in by the fort is a gap between pieces
 import { createRequire } from 'module';
-const { chromium } = createRequire(new URL('../../v5/package.json', import.meta.url))('playwright');
+const { chromium } = await import('./browser.mjs');
 const b = await chromium.launch({ args: ['--allow-file-access-from-files'], executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' });
 const p = await b.newPage({ viewport: { width: 1600, height: 1050 } }); await p.route(/^https?:/, r => r.abort()); await p.goto('file://' + process.argv[2]); await p.waitForTimeout(1200);
 const n = await p.evaluate(() => FORTDEMO.shapes().length); let bad = 0;

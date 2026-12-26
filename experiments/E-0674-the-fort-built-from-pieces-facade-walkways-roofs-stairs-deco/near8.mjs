@@ -1,5 +1,5 @@
 // node near8.mjs <page> <out> [shape,shape...]   round 12: every outline whole, then its roofs from near
-import { createRequire } from 'module'; const { chromium } = createRequire(new URL('../../v5/package.json', import.meta.url))('playwright');
+import { createRequire } from 'module'; const { chromium } = await import('./browser.mjs');
 const b = await chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' });
 const p = await b.newPage({ viewport: { width: 1500, height: 900 } }); p.on('pageerror', e => console.log(e.message)); await p.goto('file://' + process.argv[2], { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(1500); if (process.argv[5]) await p.evaluate(v => FORTDEMO.roof(v), +process.argv[5]);
 const N = await p.evaluate(() => FORTDEMO.shapes().map(s => s[0])), W = 1660, want = (process.argv[4] || [...N.keys()].join()).split(',').map(Number), box = await p.locator('#wrap').boundingBox();

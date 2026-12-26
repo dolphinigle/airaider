@@ -1,5 +1,5 @@
 // node near13.mjs <page> <out>   the prettier roofs, both tiers, whole forts
-import { createRequire } from 'module'; const { chromium } = createRequire(new URL('../../v5/package.json', import.meta.url))('playwright');
+import { createRequire } from 'module'; const { chromium } = await import('./browser.mjs');
 const b = await chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' });
 const p = await b.newPage({ viewport: { width: 1500, height: 1050 } }); p.on('pageerror', e => console.log(e.message)); await p.goto('file://' + process.argv[2], { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(1500); const box = await p.locator('#wrap').boundingBox();
 for (const [t, y] of [[1, 1], [2, 1], [1, 0], [2, 0]]) { await p.click('#tier' + t); if ((await p.evaluate(() => document.getElementById('pretty').classList.contains('on'))) !== !!y) await p.click('#pretty'); await p.evaluate(() => FORTDEMO.view('fort')); for (let k = 0; k < 50 && !(await p.evaluate(() => FORTDEMO.ready())); k++) await p.waitForTimeout(80); await p.waitForTimeout(450); await p.screenshot({ path: `${process.argv[3]}/p-${t}${y ? 'new' : 'old'}.png`, clip: box }) }
