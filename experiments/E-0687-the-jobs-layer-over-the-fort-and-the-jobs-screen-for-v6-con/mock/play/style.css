@@ -29,3 +29,10 @@
 #md .r1 .fc{width:170px;height:170px}#md .bp button{height:92px}#md .bp .is{height:86px}#md .bp b{font-size:21px}
 .j .is img{max-height:215px}
 .j .is{position:relative}.j .is img{position:absolute;inset:0;width:100%;height:100%;max-height:none!important}.j .is.no img{inset:19%;width:62%;height:62%}
+
+/* the plain icon in place of the island */
+.c .is{width:86px;height:86px;margin:6px 0}#md .op1{flex:none;width:100%;display:grid;grid-template-columns:132px 1fr;gap:12px;align-items:center;padding-top:6px}#md .op1 .is{width:128px;height:128px}.op1 .tm{left:-4px;top:0;transform:scale(1.35)}#md .op1 h2.nm{text-align:left;font-size:29px;line-height:1.05;white-space:normal;max-height:64px}.op1 .r2{flex-direction:column;gap:3px;margin-top:6px}
+#md .wr{height:112px}#md .wr .fc{width:108px;height:108px}#md .wr b{font-size:25px}#md .wr span{font-size:30px}#md .wr img:not(.fc){width:46px}#md .wr.op i{width:108px;font-size:60px}#md .nmany .wr{height:104px;display:grid;grid-template-columns:78px 1fr;grid-template-rows:1fr 1fr;gap:0 6px;padding:0 4px 0 0;align-items:center}#md .nmany .wr .fc,#md .nmany .wr.op i{grid-row:1/3;width:78px;height:100%}#md .nmany .wr b{font-size:19px;align-self:end}#md .nmany .wr span{font-size:24px;align-self:start}#md .nmany .wr img:not(.fc){width:32px;align-self:start}
+.j{grid-template-columns:150px minmax(0,1fr)}.j .is{width:132px;justify-self:center}.j .ss{--s:min(72px,calc(376px/var(--n) - 6px))}#md .bp .is{width:84px;height:74px;margin-left:6px}
+.k .wh{padding:3px;object-fit:contain}
+.is{grid-template:100%/100%}.c.dim>.nm{opacity:.85}.c.dim>.is{opacity:.45}

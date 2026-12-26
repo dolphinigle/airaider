@@ -565,5 +565,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0685](E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/) | "The building screens for v6, the Build layer, the tree, a building going up, one not built yet (concept art)" | lab | running |  | 2026-12-26 |
 | [E-0686](E-0686-the-company-flag-a-placeholder-test-flag-flying-and-hanging/) | The company flag: a placeholder test flag, flying and hanging | lab | done | Yes. One picture and flag.py make a waving flag, a hanging banner, stills and flat cloths; they fly on the fort's page. | 2026-12-26 |
 | [E-0687](E-0687-the-jobs-layer-over-the-fort-and-the-jobs-screen-for-v6-con/) | "Jobs for v6, the Jobs layer over the fort and the Jobs screen (concept art)" | lab | running |  | 2026-12-26 |
-| [E-0688](E-0688-building-icons-for-v6-each-building-as-a-small-island-at-six/) | "Building icons for v6: each building as a small island at six tiers, a pilot of ten" | lab | running |  | 2026-12-26 |
+| [E-0688](E-0688-building-icons-for-v6-each-building-as-a-small-island-at-six/) | "Building icons for v6: each building as a small island at six tiers, a pilot of ten" | lab | done | "They draw well at the first try, but cannot be read at the size of an icon (point 2847); the Jobs screen uses the plain icons." | 2026-12-26 |
 <!-- index:end -->
