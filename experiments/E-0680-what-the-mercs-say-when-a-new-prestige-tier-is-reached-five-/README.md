@@ -25,7 +25,7 @@ The pool `prestige-cheers` in `tools/pools/specs.mts`. From `v5`: `npx tsx ../to
 
 ## Next
 
-0. The keys come from the document's 166 archetypes (16,600 lines), not from v5's 152.
+0. The keys come from the document's 164 archetypes (16,400 lines), not from v5's 152.
 
 1. The briefs from `docs/design/archetypes.md` once it is accepted (E-0681).
 2. Tell the writer that at most one of a tier's lines says how known they are.

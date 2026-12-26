@@ -1,6 +1,10 @@
 """Puts a reader's changes into docs/design/archetypes.md. Usage: apply.py review.md  (blocks "### name", lines 'Who -> text', 'A win -> "line" (why)')"""
 import re,sys,pathlib
 D=pathlib.Path(__file__).resolve().parents[2]/'docs/design/archetypes.md'; s=D.read_text(); n=0; bad=[]
+if sys.argv[1]=='--proposed': # the document's own list, once the designer has said yes (delete the rows refused first)
+    import tempfile
+    i=s.index('## Proposed changes'); rows=[[x.strip() for x in l.strip('| ').split(' | ')] for l in s[i:].splitlines() if re.match(r'\| (?!Entry)',l)]; s=s[:i].rstrip()+'\n'
+    t=tempfile.NamedTemporaryFile('w',delete=False); t.write(''.join(f"### {a.replace('thrall: ','')}\n"+(f'{b} -> {c}\n' if b in('Who','Talks','Apart from') else f'{b} -> "{c}"\n') for a,b,c,_ in rows)); t.close(); sys.argv[1]=t.name
 for b in re.split(r'^### ',open(sys.argv[1]).read(),flags=re.M)[1:]:
     name=b.split('\n',1)[0].strip().strip('*'); m=re.search(r'^### '+re.escape(name)+r'(?: \([^)]+ only\))?\n[\s\S]*?(?=^##|\Z)',s,re.M)
     if not m: bad.append('no entry '+name); continue

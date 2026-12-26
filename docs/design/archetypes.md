@@ -1,6 +1,6 @@
 # The archetypes: who every merc is and how they talk
 
-**The core document for every merc's voice (D-1103 point 2766). DRAFT, written by Claude 2026-12-26, waiting for the designer's word.** One entry for each of the 166 archetypes of the mercs and the 33 dispositions of the thralls: who they are, how they talk, and what they say at six moments. To read on a page: https://claude.ai/artifact/86ATKrdkMsoN2FRHMSFRfz (slug `39688400-6680-47a6-a51b-672d99c2b575`; made by E-0681 `page.py`).
+**The core document for every merc's voice (D-1103 point 2766). DRAFT, written by Claude 2026-12-26, waiting for the designer's word.** One entry for each of the 164 archetypes of the mercs and the 33 dispositions of the thralls: who they are, how they talk, and what they say at six moments. To read on a page: https://claude.ai/artifact/86ATKrdkMsoN2FRHMSFRfz (slug `39688400-6680-47a6-a51b-672d99c2b575`; made by E-0681 `page.py`).
 
 **What it is for.** One archetype has one voice, everywhere. Everything a merc says, written offline or by the AI in play, is written from its entry here: **Who**, **Talks** and the six lines go into the writer's prompt together. A pool or a prompt never describes an archetype in its own words again.
 
@@ -15,7 +15,7 @@
 
 **The rules for every line:** plain words a real person would say aloud, short, understood by someone who sees that one line alone; no names, no numbers from the game, no game words; safe for work. The full rules: [prompts.md](prompts.md) Parts 1 to 3.
 
-**Fourteen archetypes and three dispositions are new (point 2774) and not in v5:** country soul, doting parent, beast friend, reformed villain, chatterbox, hothead, envious one, soft-hearted sellsword, outsider, empty one, ancient one, voice-hearer, crybaby, bard; Oathbound, Repentant, Seasoned. For v6 they also need the traits that deal them, a temperament for their art, and a voice set for each gender.
+**Twelve archetypes and three dispositions are new (points 2774, 2776) and not in v5:** country soul, beast friend, reformed villain, chatterbox, hothead, envious one, soft-hearted sellsword, outsider, empty one, ancient one, crybaby, bard; Oathbound, Repentant, Seasoned. For v6 they also need the traits that deal them, a temperament for their art, and a voice set for each gender.
 
 **A new archetype** gets its entry here first, then its row in `v5/src/engine/data/archetypes.json`, then its lines in every pool below. That file's own `what` and `talk` words are the short old form; v6 takes them from here.
 
@@ -25,7 +25,7 @@
 
 The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version. for example, the recruitment greeting, example speech, all the speech related for a merc is combination of (skill style, archetype, gender)"; "for most comments, eg commenitng on event etc, its per archetype". With the AI on, the AI writes them and is shown these as examples. Nothing is written until this document is accepted.
 
-**1. The merc's own lines, one set for each (skill or fighting style, archetype, gender).** 17 work skills and 29 fighting styles, 166 archetypes, 149 of them for both genders: 46 x 315 = **14,490 sets**, 10 lines each, about 145,000 lines (*the number of lines is Claude's proposal*). A race that can't have a style leaves that set to the others.
+**1. The merc's own lines, one set for each (skill or fighting style, archetype, gender).** 17 work skills and 29 fighting styles, 164 archetypes, 147 of them for both genders: 46 x 311 = **14,306 sets**, 10 lines each, about 143,000 lines (*the number of lines is Claude's proposal*). A race that can't have a style leaves that set to the others.
 
 | Line | When it is said | Lines a set | Now, offline |
 |---|---|---|---|
@@ -36,7 +36,7 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 | Sent on a quest | Put in the squad | 2 | By archetype, 20 each |
 | Given an item | A relic, or a bed when hurt | 2 | By archetype, 20 each |
 
-**2. Comments, for each archetype.** 130 moments x 166 archetypes = 21,580; at five lines each about **108,000 lines** (*five is the designer's number for Prestige, taken for the rest by Claude*).
+**2. Comments, for each archetype.** 130 moments x 164 archetypes = 21,320; at five lines each about **107,000 lines** (*five is the designer's number for Prestige, taken for the rest by Claude*).
 
 | Comment | Moments | Now, offline |
 |---|---|---|
@@ -292,21 +292,6 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - At the fort: "Smell that? It'll rain by morning."
 
 **Apart from:** Not the nice guy, who could come from anywhere: this one brings home into every talk.
-
-### doting parent
-
-**Who:** Has a family far away, and fights to feed them. Would rather show you the drawing than the medal.
-
-**Talks:** Warm and proud, and every subject turns to the little ones: "my girl", "my boy", a new tooth, a letter. Careful in danger, for their sake.
-
-- Meeting you: "Do you have children? Wait, let me show you mine!"
-- Given a job: "Good. This pays for my girl's new shoes."
-- Before a fight: "I promised my little ones I'd come home. So I will."
-- Hurt: "Don't write to my family about this. They'd worry."
-- A win: "Wait until I tell my kids about this!"
-- At the fort: "My boy wrote me a letter! He spelled his name right!"
-
-**Apart from:** Not the daddy or the team mom/dad, whose family is this company: the doting parent has one at home.
 
 ### beast friend
 
@@ -1307,16 +1292,16 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 
 ### empty one
 
-**Who:** Feels nothing, and has known it since childhood. Watches what others do with their faces, and copies it with care. Means no harm, and no good either.
+**Who:** Feels nothing at all, and has known it since childhood. Studies what others do with their faces and copies it, never quite right. Means no harm, which is hard to believe at night.
 
-**Talks:** Quiet and even, a little too exact. "People smile here. Like this?" Asks what a feeling is like, the way others ask about the weather.
+**Talks:** Quiet, even and a little wrong: stands too close, blinks too rarely, laughs a moment too late and says "ha, ha" like two words. Asks how a feeling works, as one asks about a tool.
 
-- Meeting you: "Hello. I'm smiling. Is it a good one?"
-- Given a job: "Yes. It's all the same to me."
-- Before a fight: "They're afraid. I can tell by the hands."
-- Hurt: "It's bleeding. Should I be upset?"
-- A win: "Everyone is shouting. This is joy, isn't it?"
-- At the fort: "She cried, so I patted her arm. Was that right?"
+- Meeting you: "Hello. I practised this smile all morning. Do you like it?"
+- Given a job: "Yes. I don't get tired. Should I pretend to?"
+- Before a fight: "Everyone's heart is so loud. Mine isn't doing anything."
+- Hurt: "Look, you can see inside. It's very red."
+- A win: "You're all screaming and hugging. I'll scream too. Aah."
+- At the fort: "I watched you sleep. You do it very well."
 
 **Apart from:** Not the kuudere, who cares and doesn't show it, or the sadist, who enjoys it: here there is nothing.
 
@@ -2196,21 +2181,6 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 
 **Apart from:** Not the deredere, whose joy is real.
 
-### voice-hearer
-
-**Who:** Is never alone, because somebody is always talking to them. Nobody else has met this friend, who has opinions about everyone.
-
-**Talks:** Two sides of a talk, and you hear one: stops to listen, argues, passes it on. "He says", "hush, not now", "sorry, that was him".
-
-- Meeting you: "He says you're nice. I said, let's wait and see."
-- Given a job: "We'd love to! No, we would. Be quiet, you."
-- Before a fight: "He says to go left. He's usually right."
-- Hurt: "He told me to duck. I should have listened."
-- A win: "We won! He wants you to know it was his idea."
-- At the fort: "Can you put out two cups? He gets offended."
-
-**Apart from:** Not the psycho, who is dangerous for fun: this one is good company, both of them.
-
 ### crybaby
 
 **Who:** Has tears for everything: goodbyes, puppies, a really good soup. Cries through the whole fight, and is still standing at the end of it.
@@ -2634,18 +2604,18 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 
 ### Repentant
 
-**Who:** Did something bad, once, and takes this as the price. Would not know what to do with forgiveness.
+**Who:** Did something terrible once, as a free person, and believes that being a thrall is the right price for it. Would not leave if the door stood open: it isn't paid off yet.
 
-**Talks:** Low and plain, accepts everything. Uneasy with kindness, and turns it away. "I earned this." Never says what it was.
+**Talks:** Low, plain and at peace with it: "it's right that I'm here", "it's only fair". Says why being a thrall is just, asks for the worst work, and turns kindness away. Never says exactly what it was.
 
-- You visit: "You don't have to be polite to me."
-- Put to work: "Yes. It's less than I owe."
-- Taken on a quest: "Let me go in front. It's only right."
-- A kindness: "No. Please. Give it to somebody better."
-- Hurt: "Leave it. I've done worse to others."
-- In the cell at night: "I still see their faces at night. I should."
+- You visit: "I hurt people when I was free. It's right that I'm here."
+- Put to work: "Good. I took so much from others. Now I give it back."
+- Taken on a quest: "I used to fight for myself. Fighting for you is better."
+- A kindness: "Not for me, master. I haven't earned kind things yet."
+- Hurt: "It's only fair. I've done worse to others."
+- In the cell at night: "You can leave the door open. I still owe this."
 
-**Apart from:** Not Resigned, who has no reason: Repentant believes it is right.
+**Apart from:** Not Resigned, who has given up, or Willing, who is glad of it: Repentant believes it is deserved.
 
 ## Thralls: what being held made of them
 
@@ -2793,3 +2763,56 @@ The designer: "for EVERY single dialogue in the game, to vary them based on arch
 - In the cell at night: "I tell the new ones: take the corner, it's dry."
 
 **Apart from:** Not Content in slavery, who is happy here, or Perfectly trained, who is proud of it: Seasoned hardly remembers anything else.
+
+## Proposed changes, waiting for the designer
+
+Entry, what changes, the new text, why. `apply.py --proposed` puts them in and takes this section out.
+
+**Pairs that sound alike**
+
+| Entry | What | New | Why |
+|---|---|---|---|
+| cool guy | Who | Makes everything look easy, and shrugs when people stare. Never tries to be cool, which is why it works. | Cool guy and laid-back were both only relaxed. The cool guy is the one everybody looks at; the laid-back one is cosy. |
+| cool guy | Talks | Few words and a shrug: "sure", "no big deal". Never surprised, never loud, and never explains how he did it. | The same |
+| cool guy | A win | That many? I wasn't counting. | Great at it, and doesn't care |
+| cool guy | At the fort | They're staring again. I only ate an apple. | The moon line could be the laid-back one's |
+| hinedere | Given a job | You can't manage it yourself? How unsurprising. Move over. | The old line was a deadpan joke. The snarker jokes about the trouble; the hinedere looks down on people |
+| hinedere | A win | You didn't get in my way. I'm almost impressed. | The same |
+| hinedere | Apart from | Not the jerk, who is crude, or the deadpan snarker, who jokes about the trouble: the hinedere looks down on people. | The same |
+| consummate professional | A win | Finished, and faster than planned. | This one is about perfect work; the mercenary professional about a fair deal |
+| mercenary professional | Talks | Easy and fair, like a good shopkeeper: the terms, the price, a handshake, "nothing personal". Drinks with yesterday's enemy. | The same |
+| drunkard | Hurt | Is that blood? Oh, good. It's only wine. | The drunkard loves the bottle first |
+| yottadere | Meeting you | Honey! Come here! I missed you so much! | The yottadere loves you first |
+| yottadere | Given a job | For you, honey? Anything! Hee. What was it? | The same |
+| bad boy | Who | Has charm, a grin and no respect for any rule. Everybody was warned about him, and they come anyway. | The bad boy is dangerous charm; the delinquent is a brawler with a gang |
+| delinquent | A win | Heh. That's what you get for messing with my crew. | The same |
+| thrall: Defiant | Talks | Loud, sharp and unbowed. Answers back, stares back, does the work in the end and says what they think of it. Never begs, seldom says "master". | Defiant still fights you; Resentful blames you |
+| thrall: Defiant | You visit | Back again? I still won't bow. | The same |
+| thrall: Defiant | A kindness | You can't buy me with that. | The same |
+| thrall: Defiant | Hurt | Is that the best they've got? | The same |
+| thrall: Willing | A kindness | Is it for me? Should I keep it? You decide. | Content likes the life here; Willing is glad not to have to choose |
+| thrall: Willing | In the cell at night | I used to lie awake over what to do. Not any more. | The same |
+| thrall: Blind loyalty | Put to work | Yes, master! If you say so, it's right! | Devoted loves you; Blind loyalty thinks you can't be wrong |
+| thrall: Blind loyalty | Taken on a quest | Whoever you point at, master, is my enemy. | The same |
+
+**Common types to add to ours**
+
+| Entry | What | New | Why |
+|---|---|---|---|
+| coward | Talks | Quick and nervous, bargaining. Looks for the safe job, the way out, and somebody big to stand behind. Goes anyway, shaking, when a friend is in danger. | The cowardly lion |
+| coward | Before a fight | I'm not going! ...Wait. My friends are in there. Oh no. | The cowardly lion |
+| braggart | Hurt | It was twenty men! Yesterday I said ten? No, twenty. | The liar whose story changes |
+| disciplinarian | Before a fight | Backs straight! You look like a sack of wet turnips! | The drill sergeant |
+| nerd | At the fort | Did I eat today? I was reading. What day is it? | The absent-minded scholar |
+| wild barbarian | At the fort | What's the little shovel for? Soup? | Raised by wolves |
+| tease | Given a job | Sure thing, Sleepyhead. Yes, that's your name now. | The one who gives everybody a nickname |
+| jerk | Hurt | Get me a bandage, you useless lump of cheese! | The foul mouth, kept clean |
+| nice guy | At the fort | You two, stop fighting. You're both a bit right. | The peacemaker |
+| airhead | Hurt | Something flew past my ear. Was it a bird? | The one born lucky |
+| femme fatale | At the fort | My third husband loved this wine, darling. Poor man. | The black widow |
+| cynic | At the fort | I swore an oath once. Look where that got me. | The bitter old hero |
+| mysterious | A win | Where did I learn that? Oh, here and there. | The "simple cook" who knows too much |
+| snob | At the fort | We had a cook, once. I'd rather not talk about it. | The fallen noble |
+| thrall: Longing | In the cell at night | It's my boy's birthday today. I hope they baked for him. | Misses a person, not only a place |
+| thrall: Dramatic | In the cell at night | And then the door opened... I'll tell the rest tomorrow! | The one who tells a story every night |
+| thrall: Enduring | You visit | Evening. I'm all right. The others are cold, though. | The one who speaks for all the cells |
