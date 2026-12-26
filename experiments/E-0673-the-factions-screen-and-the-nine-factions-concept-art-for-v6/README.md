@@ -106,3 +106,5 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 ## Verdict
 
 The core samples are accepted (point 2594) and all 34,226 quest texts are written and checked; the screen is in work. **Lesson:** a mass of short texts keeps its quality to the last when each writer is told the samples' own mean length, starts at another place than the others, sees what the other voices already said there, and gets a list of its own worn phrases; then a cold reader on every text costs little and leaves under 1% to write again.
+
+**Accepted (point 2715):** the top bar and the Embassy, saved in concept-art.md ("The top bar, on every screen", "The Embassy, with the factions"). Still running for the nine flags: when the icon maker's marks are in E-0670 `where.json`, change `MARKS` in `mock/assets.py`, build, and save the three Embassy pictures again.

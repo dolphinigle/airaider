@@ -29,6 +29,7 @@ This page lists and points. The rules that the pictures settle live in one home 
 | Screens: the end of the week (a merc company, a thrall company) | `screens/week-1-merc-company.jpg`, `screens/week-2-thrall-company.jpg` (2) | pts 2167, 2529 (pts 2130-2166, 2517-2527) | On paper: [E-0669](../../experiments/E-0669-the-paper-theme-for-v6-who-stays-the-end-of-the-week-the-goo/README.md); the content: [E-0636](../../experiments/E-0636-end-of-week-screen-concept-art-for-v6-several-layouts-from-s/README.md) round 10 | The clickable mock and its Pictures tab: https://claude.ai/artifact/WyEUKv1y1bVtdzX2YnXSNR |
 | Screens: Morale and Terror, on paper | `screens/mood-1-morale.jpg`, `mood-2-terror.jpg`; with tiers V and VI `mood-3-*`, `mood-4-*` (4) | pts 2555, 2650 (pts 2495, 2526, 2544, 2548, 2552) | [E-0667](../../experiments/E-0667-morale-and-terror-screens-for-v6-first-concept-pictures/README.md) | [Morale and Terror](https://claude.ai/artifact/JxHrWgfgreqRKdfMoDPQmd) |
 | **Screens: a building on paper, the new interface of the production buildings (5)** | `screens/building-1-farm.jpg`, `building-2-farm-upgrades*.jpg`, `building-3-smithy*.jpg` | pts 2649, 2656 (pts 2633-2643) | [E-0675](../../experiments/E-0675-the-production-building-screens-on-paper-concept-art-for-v6/README.md) | [Production buildings on paper](https://claude.ai/artifact/CMWHd7V4Efbg74k4gDsgqP) |
+| **Screens: the top bar of every screen; the Embassy with the factions, on paper (4)** | `screens/top-bar.jpg`, `building-13-embassy*.jpg` | pt 2715 (pts 2619, 2656-2711) | [E-0673](../../experiments/E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/README.md) | Factions concept art https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx |
 | Screens: every other kind of building (12, their dark interface replaced by the paper frame), and the units' rooms and cells (6 sheets) | `screens/building-4..15-*.jpg`, `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | pt 2210 (pts 2174-2208) | [E-0642](../../experiments/E-0642-building-screen-for-v6-several-layouts-as-a-clickable-mock-a/README.md) rounds 11, 14, 18; the Farm's and Smithy's tiles redone in [E-0670](../../experiments/E-0670-v6-icons-drawn-on-paper-goods-skills-traits-buildings-and-ti/README.md) (pt 2577) | The clickable mock and its drawn pictures: https://claude.ai/artifact/NbPG2x5Vwpq4koMXVjFXqn |
 | Rooms painted empty, with the sprites set in by their feet points: the Library, the Tavern, the Torture Chamber, the Handlers' Hall | `rooms/room-*.jpg` (4) | the Library pt 2322; the other three pt 2337, "ESPECIALLY the torture chamber" | [E-0651](../../experiments/E-0651-place-art-pilot-five-rooms-from-their-concept-lines-one-a-ki/README.md) rounds 24, 27, 28; the way of drawing: [place-art.md](place-art.md) | Room samples: https://claude.ai/artifact/PKphysBF8zMGtkn2DPH1HQ |
 | v6 rooms from the new one-sentence concepts, each empty and with its people. Tier 3: the Minstrels' Taproom, the Well-Run Contracts Office, the Master Mage's Study, the Comfortable Captive Yard (a balcony), the Iron Prison (behind its bars). Underground: the Stone Dock (tier 2), the Captive Grounds (tier 4) | `rooms/t3-{minstrels-taproom,contracts-office,mage-tower,captive-yard,prison}-{empty,people}.jpg`, `rooms/t2-dock-underground-*`, `rooms/t4-captive-yard-underground-*` (14) | pt 2488, "all of them look good"; the study pt 2492; the last four pt 2532, "rooms are very rich now, very good" | [E-0648](../../experiments/E-0648-place-art-one-concept-line-for-each-of-the-53-buildings-side/README.md) | [Room concept samples](https://claude.ai/artifact/SawwujcZJRtiKL6V4tRMkD) |
@@ -275,20 +276,53 @@ Accepted (D-1103 point 2555). Both pictures are drawn from the working screens, 
 | ![Its upgrades](../img/concept-art/screens/building-3-smithy-upgrades.jpg) `screens/building-3-smithy-upgrades.jpg` | The smithy's upgrades at III (`#smithy-ups-c-3`) |
 
 Of 1920 x 1080:
-- **Top, 68 (its torn edge to 76): the game's top bar, on every screen (point 2656).** One solid strip of the same paper, ink numbers, woodcut icons, thin lines between: season and week, the next raid, gold, Prestige tier and free Prestige, Morale, manpower, Terror, Control, captives, injured, about to leave, End Week, settings; what the company does not have yet is left out. **So no building's sheet shows gold or Prestige.** **Its look on these pictures (torn edge) is turned down, and torn paper with it (point 2662): sheets are cut straight with a thin printed line. New ones wait in E-0673; the pictures are redone once one is picked.**
-- **Left, 1156 x 826 under the bar: the room's own picture** (E-0648, accepted), free: only the building's name and its tier banner lie on it. In the game the workers' sprites stand in it. The Embassy has its nine factions here.
+- **Top, 60: the game's top bar, on every screen:** "The top bar", below. **No building's sheet shows gold or Prestige.** Sheets are cut straight with a thin printed line, never torn (point 2662).
+- **Left, 1156 wide under the bar: the room's own picture** (E-0648, accepted), free: only the building's name and its tier banner lie on it. In the game the workers' sprites stand in it. The Embassy has its nine factions here.
 - **Bottom: the workers** on a sheet of paper, upright rarity cards of 134 x 182 (17% of the height): face, level, name, work; away or at rest greyed with a sign; then the free place and the price of one more. The card is E-0670's `k1..5.webp` with its middle taken shorter by code, not squashed.
 - **Between: an upright carved strip, 56 wide,** its ornament the building's (wheat and sickle for the farm), **its ground in the tier's colour**, recoloured by code.
 - **Right, 716 wide: one great sheet**, the unit page's paper. Top: the tabs with how many upgrades can be bought, Auto, close. Then the sum in one line, the toggles with their strength, what is in stock and what they take, the tiles (four a row up to twelve), the goods with stock, what a tile gives and the week's change.
 - **A full building** (the smithy): from thirteen tiles on eight a row, 75 px, each still with its good's icon (34 px, top left; 48 px on large tiles); a blocked one has a red rim and what it lacks at the bottom right, a skill's level or a good. Three toggles stand side by side with the strength on one button that steps through; the goods in three columns; the materials it uses in a row under them, 0 in red.
 - **Each building has its own strip and woodcut:** flames and hammers, anvil and forge for the smithy (`smithy.py`).
-- **The Embassy in this frame is in work, not accepted** (point 2656): E-0673.
 - **Tried and turned down:** the workers in a floating column at the left with the room to the bottom (point 2649).
 - **The woodcut** (an ox and plough) stands behind the sheet's facts at 27%, the crew's landscape at 20%, "toned down a bit" from 42% and 30%.
 - **Upgrades: a row a tier, I at the top.** The tier to reach next is the big row with its grand picture (352 px), name and one price button; the others are small. V shows from IV, VI from V (point 2638). The grand picture is the whole building as a small island of land (point 2641); all buildings: FT-136.
 - *In the pictures only:* the picture of the room is tier I's, as no other is painted; stocks and prices are one example; the price of V and VI.
 
-### The other building screens (12), the rooms and the cells
+### The top bar, on every screen
+
+**Accepted (D-1103 point 2715; points 2656 to 2711):** "yes top bar looks good now". Above an ordinary week, below a busy one:
+
+![The top bar](../img/concept-art/screens/top-bar.jpg)
+
+`screens/top-bar.jpg`, 1920 x 60 each. Code: [E-0673](../../experiments/E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/README.md) `join7.py` (things cut from the drawing `raw/pics/bar-p.png`, numbers set from its own digits).
+
+- **One solid strip of paper, 60 high; big drawn woodcut things, each with its own shape and colour, its number beside it.** Never a row of small even icons with plain numbers: refused twice (points 2664, 2678).
+- **Left to right, thin lines between the groups:** the season's leaf with the week, the next raid (swords, "2 WK" in red) | Prestige tier on a shield, gold, free Prestige with the week's change and the grace weeks (small hourglass) | manpower, Morale | Terror, captives against cells, Control against Defiance | injured, about to leave | settings | End Week.
+- **Under free Prestige a slim bar to the next reward** (point 2711): dark purple what is held since the last one, lighter what this week adds, a small gift at its end.
+- **Control and Defiance:** crossed chains, 12, ">", 9, a fist breaking its rope; when the thralls are not held the sign turns to a red "<". No tug of war (point 2692).
+- **The week's change** stands small after its number, green up, red down; gold has none (it cannot be counted ahead, point 2675). A name and a sentence on hover for every thing.
+- **End Week** is a carved red button that fills the bar's whole height at the right end.
+- **Even gaps** (about 21 px, twice that round a line). **When the bar is so full that they would fall under 9, all numbers go one size down together** (28 to 25 px, the small ones 18 to 16).
+- What the company does not have yet is left out (no Terror, Control or captives before the first thrall).
+- *Open:* what stands in the leaf's place in winter, spring and summer (the mural was refused, point 2705).
+
+### The Embassy, with the factions
+
+**Accepted (D-1103 point 2715; points 2619, 2656 to 2707):** "embassyg ood too". One screen for both, in the buildings' frame. The working screen: [the page](https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx); code [E-0673](../../experiments/E-0673-the-factions-screen-and-the-nine-factions-concept-art-for-v6/README.md) `mock/play/embassy.html` (`#<faction>`, `#ups-c-<tier>`).
+
+| Picture | Shows |
+|---|---|
+| ![The Embassy](../img/concept-art/screens/building-13-embassy.jpg) `screens/building-13-embassy.jpg` | The Embassy's own picture, the nine as small pennants |
+| ![A faction](../img/concept-art/screens/building-13-embassy-faction.jpg) `screens/building-13-embassy-faction.jpg` | A faction pressed: its people's picture, its pennant long, its facts at the sheet's foot |
+| ![Its upgrades](../img/concept-art/screens/building-13-embassy-upgrades.jpg) `screens/building-13-embassy-upgrades.jpg` | Upgrades at IV |
+
+- **The nine at the left are cloth pennants on one post,** each in its faction's colour with its mark, the favour on the seal, the week's change on the tag. Narrow, so the picture stays free.
+- **Press one:** only that pennant opens long, with the name, the favour, and how the change comes about: work done and decay, beside the net. **In the game it unfurls like a flag** (point 2670). The room's picture turns into that people's, with Back.
+- **Its details stand at the bottom right of the great sheet,** few and clean: the steps of favour and what each gives.
+- **The tiles are wagons of gifts,** each with its faction's round seal; press or drag to give a wagon to a faction. No Auto here (point 2670).
+- **Colours of the nine:** [ui-language.md](ui-language.md) (final, point 2692). *The marks on these pictures are stand-ins:* the icon maker draws them (points 2709, 2713), then the pictures are saved again.
+
+### The other building screens (11), the rooms and the cells
 
 **The dark panels and where things stand are replaced by the paper frame above; the farm's and the smithy's pictures were redone.**
 
@@ -300,7 +334,6 @@ What the other buildings add:
 - **A Morale building** shows its goods as plates; the Dormitory follows the Tavern, with its Rooms on a third tab (pt 2202).
 - **A Prestige building** shows its Prestige as a sum, and its unique bonus with what that is worth (pts 2202, 2203).
 - **Rooms and cells:** one picture per race and gender, eighteen for mercs and eighteen for thralls, with the unit standing in it (pt 2204).
-- **The Embassy's tiles** are wagons heaped with gifts, in each faction's colours and with its seal (pt 2208).
 - **The War Room** has v5's own three controls: the week's mix of quests, Hunt for, Do not drop (pt 2207).
 
 | File | Shows |
@@ -314,7 +347,6 @@ What the other buildings add:
 | `screens/building-10-museum.jpg` | Prestige 186 as a sum; the unique bonus, relics held. |
 | `screens/building-11-torture-chamber.jpg` | Control 72 against Defiance 46 as bars, the sum, each thrall's Defiance. |
 | `screens/building-12-training-pit.jpg` | Two lessons, the choice of Thrall or Merc, who can be taught. |
-| `screens/building-13-embassy.jpg` | Sixteen wagons, nine factions' favour, the steps of one. To be replaced: E-0673, in work. |
 | `screens/building-14-war-room.jpg` | Seven mixes, one chosen, two locked; Hunt for and Do not drop. Off: the red bar over Goods runs a little past its button. |
 | `screens/building-15-gate.jpg` | Prestige only: the four gates, the last for sale. |
 | `screens/rooms-1..3.jpg`, `screens/cells-1..3.jpg` | Six a sheet, man then woman: 1 northerner, westerner, easterner; 2 southerner, elf, orc; 3 wolfkin, catkin, dragonkin. |
