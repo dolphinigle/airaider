@@ -88,7 +88,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, tells the old guard that its watch is over, Attack]
-  - [Roguery, "takes the coins one by one, until there is nothing left to guard", Work]
+  - [Roguery, "takes the coins one by one, until there is nothing left to guard", Reach]
   holds: [gold]
   rooms: [Fallen tomb temple, Under the wing bones]
   after: The skeleton lies with its head on its front claws and dark eye holes, with nothing but bare ground beside it.
@@ -96,7 +96,7 @@ curios:
   concept: A dragon's bony claw as high as a person, rising out of a heap of stones and gripping a small iron box.
   kind: thing
   skills:
-  - [Doctor, knows how joints work and loosens one finger after the other, Work]
+  - [Doctor, knows how joints work and loosens one finger after the other, Reach]
   - [Crafting, pulls the pegs out of its finger joints with pincers, Work]
   holds: [loot box]
   rooms: [Tail bone trench, Rain-filled coffin]

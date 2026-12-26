@@ -90,7 +90,7 @@ curios:
   kind: thing
   skills:
   - [Athletics, turns the heavy cap off with bare hands, Work]
-  - [Roguery, "knows what sailors hide in such posts, and finds the trick of the cap", Work]
+  - [Roguery, "knows what sailors hide in such posts, and finds the trick of the cap", Reach]
   holds: [gold]
   rooms: [Long galley quay, Harbour chain towers]
   after: The cap lies beside the post, and the post is hollow and empty.
@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, adds garlic and wine and serves everyone, "Work, then all Rest"]
-  - [Doctor, picks out the bad ones and gives everyone the strengthening broth, "Work, then all Rest"]
+  - [Doctor, picks out the bad ones and gives everyone the strengthening broth, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Towers of cages, Harbour chain towers]
   after: Only empty black shells are left in the pot, over cold ashes.
@@ -179,7 +179,7 @@ curios:
   concept: Iron cages stacked two high and chained together, right across the way.
   kind: thing
   skills:
-  - [Roguery, "picks the locks of the lowest cage in the middle, in front and at the back", Work]
+  - [Roguery, "picks the locks of the lowest cage in the middle, in front and at the back", Reach]
   - [Magic, springs the locks of the lowest cage in the middle with a spell, Attack]
   holds: ["danger: the quest ends"]
   rooms: [Long galley quay, Chain hills, "Ship's prison"]

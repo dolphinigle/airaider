@@ -87,7 +87,7 @@ curios:
   concept: A big dragonkin man in dented armour behind nine empty mugs on a barrel, holding his aching head and showing everybody a very long bill.
   kind: person
   skills:
-  - [Doctor, gives him a cure for his headache and makes him drink a jug of water, Work]
+  - [Doctor, gives him a cure for his headache and makes him drink a jug of water, Reach]
   - [Negotiation, "pays his bill, orders him a water and gives him a job", Talk]
   holds: [recruit]
   rooms: [Low tavern, Street of barrels]
@@ -127,7 +127,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, cuts the chain with a chisel, Work]
-  - [Roguery, picks the padlock with a bent nail, Work]
+  - [Roguery, picks the padlock with a bent nail, Reach]
   holds: [valuable item]
   rooms: [Hop loft, Beer ice cellar, Low tavern]
   after: Only the open iron chain lies on the barrel.
@@ -136,7 +136,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, glazes the buns with sugar and hands them out, "Work, then all Rest"]
-  - [Doctor, orders two buns and an hour of rest for everyone, "Work, then all Rest"]
+  - [Doctor, orders two buns and an hour of rest for everyone, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Street of barrels, Giant mug square]
   after: The tray in the oven is empty except for some crumbs.

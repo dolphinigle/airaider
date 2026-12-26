@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Artistry, reads a funny story aloud until everyone feels better, "Work, then all Rest"]
-  - [Doctor, "looks after everyone's wounds and orders a long rest", "Work, then all Rest"]
+  - [Doctor, "looks after everyone's wounds and orders a long rest", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Green lamp reading room, Upside-down study, Paper garden]
   after: The lamp is out, the pillows are flat, and the blankets lie in a heap.

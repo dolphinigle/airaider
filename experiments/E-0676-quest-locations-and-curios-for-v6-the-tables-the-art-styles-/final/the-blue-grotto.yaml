@@ -133,7 +133,7 @@ curios:
   concept: A round rock basin as high as a person's knee, full of warm, glowing blue water with steam curling over it.
   kind: thing
   skills:
-  - [Doctor, "bathes everyone's wounds in the warm water", "Work, then all Rest"]
+  - [Doctor, "bathes everyone's wounds in the warm water", "Reach, then all Rest"]
   - [Spirit, asks the spirits of the grotto to heal everyone who bathes in it, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Mirrored dripstones, Dancing light tunnel]
@@ -160,7 +160,7 @@ curios:
   concept: A siren with a silver fish tail on a flat rock, singing so shrilly that the smuggler beside her wakes and reaches for his cutlass.
   kind: person
   skills:
-  - [Doctor, gives her honey for her throat and lets her only hum today, Work]
+  - [Doctor, gives her honey for her throat and lets her only hum today, Reach]
   - [Artistry, teaches her a song that can only be hummed, Work]
   holds: ["danger: next fight harder"]
   rooms: [Singing dome, Lake with a lighthouse]

@@ -124,7 +124,7 @@ curios:
   concept: A sparkling glass slipper on a velvet cushion, held up by a kneeling footman who is folded out of stiff paper.
   kind: thing
   skills:
-  - [Roguery, lifts it off without the slightest rustle of paper, Work]
+  - [Roguery, lifts it off without the slightest rustle of paper, Reach]
   - [Magic, lets it float off the cushion with a spell, Attack]
   holds: [valuable item]
   rooms: [Open first page, Paper hills, Crumpled paper cave]
@@ -170,7 +170,7 @@ curios:
   concept: A huge, shiny red apple on a little table, dripping green poison, its mouth full of sharp teeth snapping at whoever walks by.
   kind: thing
   skills:
-  - [Doctor, knows the poison and cuts the bad half away with the teeth, Work]
+  - [Doctor, knows the poison and cuts the bad half away with the teeth, Reach]
   - [Alchemy, splashes a cure into its mouth and cuts the bad half away, Work]
   holds: ["danger: one injury"]
   rooms: [Cottage of seven beds, Cardboard village]

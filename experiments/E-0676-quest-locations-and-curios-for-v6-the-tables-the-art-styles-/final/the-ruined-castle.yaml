@@ -87,7 +87,7 @@ curios:
   concept: A red-haired knight woman sitting against a broken column in badly dented armour, too weak to stand up.
   kind: person
   skills:
-  - [Doctor, cleans her wounds and gives her something for the pain, Work]
+  - [Doctor, cleans her wounds and gives her something for the pain, Reach]
   - [Smithing, "hammers her armour straight, so that she can breathe and move again", Work]
   holds: [recruit]
   rooms: [Broken gatehouse, Split tower]
@@ -135,7 +135,7 @@ curios:
   concept: An old round well with a little roof, with a bucket of sparkling clear water standing on its edge.
   kind: thing
   skills:
-  - [Doctor, "washes everyone's wounds with the clean water", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds with the clean water", "Reach, then all Rest"]
   - [Survival, draws bucket after bucket until everyone has drunk and washed, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Ruined castle kitchen, Castle orchard]
@@ -144,7 +144,7 @@ curios:
   concept: Two skeleton guards at a small card table, both without arms, their own arms and swords heaped in the middle as the stake.
   kind: person
   skills:
-  - [Roguery, sits down with them and wins everything with a card up the sleeve, Work]
+  - [Roguery, sits down with them and wins everything with a card up the sleeve, Reach]
   - [Lore, knows this old card game and wins the whole heap, Work]
   holds: [next fight easier]
   rooms: [Broken gatehouse, "Knights' bedroom"]

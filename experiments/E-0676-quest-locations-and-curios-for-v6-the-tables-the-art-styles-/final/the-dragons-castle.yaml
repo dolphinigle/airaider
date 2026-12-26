@@ -68,7 +68,7 @@ curios:
   concept: Three kobolds sitting around an old drum, throwing dice for a heap of gold coins.
   kind: person
   skills:
-  - [Roguery, wins everything with loaded dice, Work]
+  - [Roguery, wins everything with loaded dice, Reach]
   - [Intimidation, growls like the dragon until they push the coins over, Angry]
   holds: [gold]
   rooms: [Kobold bunk room, Catapult wall]
@@ -107,7 +107,7 @@ curios:
   kind: thing
   skills:
   - [Alchemy, pours the blood into thick glass bottles, Work]
-  - [Doctor, draws the blood up cleanly and seals it, Work]
+  - [Doctor, draws the blood up cleanly and seals it, Reach]
   holds: [material]
   rooms: [Clawed courtyard, Catapult wall]
   after: The lance is dry, and the helmet below it is empty.

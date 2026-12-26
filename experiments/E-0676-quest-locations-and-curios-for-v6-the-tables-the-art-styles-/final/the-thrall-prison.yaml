@@ -129,7 +129,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, unpicks the lining stitch by stitch, Work]
-  - [Roguery, "knows every hiding place in a coat, and empties them all", Work]
+  - [Roguery, "knows every hiding place in a coat, and empties them all", Reach]
   holds: [valuable item]
   rooms: [Shackle store, Prison sewing room]
   after: The lining hangs out of the coat, and nothing sparkles in it any more.
@@ -147,7 +147,7 @@ curios:
   kind: person
   skills:
   - [Smithing, "breaks the lock, for he cannot wait to meet the guards again", Work]
-  - [Roguery, "picks the lock, for he cannot wait to meet the guards again", Work]
+  - [Roguery, "picks the lock, for he cannot wait to meet the guards again", Reach]
   holds: [next fight easier]
   rooms: [Yard of iron posts, Double prison gate]
   after: The cage door is open, and the giant sits before it, stretching his arms and grinning.
@@ -175,7 +175,7 @@ curios:
   kind: thing
   skills:
   - [Ranged, shoots through its driving belt, Attack]
-  - [Roguery, cuts its driving belt from behind, Work]
+  - [Roguery, cuts its driving belt from behind, Reach]
   holds: ["danger: one injury"]
   rooms: [Yard of iron posts, Grey outer wall]
   after: "Its belt hangs down in two pieces, and the needle stands still."

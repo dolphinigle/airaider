@@ -127,7 +127,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, feeds it crumbs until the ring can be slipped off, Work]
-  - [Roguery, slips the ring off with a bent wire while it looks the other way, Work]
+  - [Roguery, slips the ring off with a bent wire while it looks the other way, Reach]
   holds: [valuable item]
   rooms: [Room below the lake, Blue lake chapel]
   after: The goldfish swims around with a bare tail.
@@ -135,7 +135,7 @@ curios:
   concept: A cheerful dragonkin woman in a court doctor's velvet robe, behind a small table with bandages and a jar of fat leeches.
   kind: person
   skills:
-  - [Doctor, helps her to bandage everyone, Work]
+  - [Doctor, helps her to bandage everyone, Reach]
   - [Negotiation, pays her for bandages and kindly refuses the leeches, Talk]
   holds: [heals the squad]
   rooms: [Fish kitchen, Low arch bridge]

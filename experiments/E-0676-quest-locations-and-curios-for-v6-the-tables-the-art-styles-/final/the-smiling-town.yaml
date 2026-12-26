@@ -125,7 +125,7 @@ curios:
   concept: "A marble statue of the town's mayor, grinning from ear to ear with big teeth of real gold."
   kind: thing
   skills:
-  - [Doctor, "pulls the teeth one by one, like a dentist", Work]
+  - [Doctor, "pulls the teeth one by one, like a dentist", Reach]
   - [Smithing, loosens the teeth with a small hammer and pincers, Work]
   holds: [valuable item]
   rooms: [Grinning fountain square, Smile practice hall]
@@ -153,7 +153,7 @@ curios:
   kind: person
   skills:
   - [Lore, "names the poison aloud, and she throws the cakes away herself", Talk]
-  - [Roguery, tips the cakes into a bucket while she looks for her glasses, Work]
+  - [Roguery, tips the cakes into a bucket while she looks for her glasses, Reach]
   holds: ["danger: everyone is hurt"]
   rooms: [Perfect parlour, Town bakery]
   after: "She rocks grumpily with an empty plate on her knees, and the pink cakes lie in a waste bucket beside her."

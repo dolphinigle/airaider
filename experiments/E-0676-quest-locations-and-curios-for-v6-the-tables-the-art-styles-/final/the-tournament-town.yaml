@@ -107,7 +107,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, pulls the golden claws out with pliers, Work]
-  - [Doctor, "takes the claws off cleanly, like a surgeon", Work]
+  - [Doctor, "takes the claws off cleanly, like a surgeon", Reach]
   holds: [material]
   rooms: ["Adventurers' guild hall", Broken Lance tavern]
   after: The umbrellas still stand in the dragon's foot, but all its claws are gone.
@@ -171,7 +171,7 @@ curios:
   concept: A cheerful archer in thick, foggy glasses, shooting arrow after arrow right across the path, some of them stuck in his own hat.
   kind: person
   skills:
-  - [Doctor, cleans his glasses and bends them straight, Work]
+  - [Doctor, cleans his glasses and bends them straight, Reach]
   - [Ranged, shows him where the targets are and how to aim, Work]
   holds: ["danger: one injury"]
   rooms: [Archery range, Flag gate]

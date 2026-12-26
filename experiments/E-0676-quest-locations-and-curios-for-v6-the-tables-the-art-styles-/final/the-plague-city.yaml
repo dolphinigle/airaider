@@ -105,7 +105,7 @@ curios:
   concept: A long white twisted unicorn horn standing upright in a narrow locked glass case on iron feet.
   kind: thing
   skills:
-  - [Roguery, picks the tiny lock of the case, Work]
+  - [Roguery, picks the tiny lock of the case, Reach]
   - [Magic, opens the lock with a whispered spell, Attack]
   holds: [material]
   rooms: [Old pharmacy, Bricked-up gold room]
@@ -132,7 +132,7 @@ curios:
   concept: A small white covered wagon, open at its side, full of bandages, bottles and folded blankets.
   kind: thing
   skills:
-  - [Doctor, "treats everyone's wounds with fresh ointment and bandages", "Work, then all Rest"]
+  - [Doctor, "treats everyone's wounds with fresh ointment and bandages", "Reach, then all Rest"]
   - [Tailoring, "stitches everyone's cuts with a fine silk thread", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Chained town gate, Street of red crosses]
@@ -151,7 +151,7 @@ curios:
   concept: A two-wheeled cart piled high with the dirty bedding of the sick, thick green fumes pouring down from it over the whole path.
   kind: thing
   skills:
-  - [Doctor, "knows what kills the plague, and covers it all with lime", Work]
+  - [Doctor, "knows what kills the plague, and covers it all with lime", Reach]
   - [Mining, shovels lime over it from a safe distance, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Street of red crosses, Green canal, Chained town gate]

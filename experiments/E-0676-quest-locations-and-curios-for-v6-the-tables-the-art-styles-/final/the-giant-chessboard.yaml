@@ -69,7 +69,7 @@ curios:
   kind: person
   skills:
   - [Lore, finds a checkmate in three moves, Work]
-  - [Roguery, moves its queen while it is thinking, Work]
+  - [Roguery, moves its queen while it is thinking, Reach]
   holds: [gold]
   rooms: [Endless chess squares, Giant chess clock]
   after: It bows its head, its king lies on its side on the board, and the gold is gone.
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, cuts it square by square and serves everyone, "Work, then all Rest"]
-  - [Doctor, orders cake and an hour of rest for everyone, "Work, then all Rest"]
+  - [Doctor, orders cake and an hour of rest for everyone, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Black and white camp, Stone horse garden]
   after: Only an empty plate with black and white crumbs is left on the stone table.

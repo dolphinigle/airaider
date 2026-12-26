@@ -132,7 +132,7 @@ curios:
   kind: thing
   skills:
   - [Nature, "hangs healing herbs in the hole, and everyone breathes in deeply", "Work, then all Rest"]
-  - [Doctor, warms everyone at the hole and binds their wounds, "Work, then all Rest"]
+  - [Doctor, warms everyone at the hole and binds their wounds, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Hut in stone hand, Nose waterfall]
   after: The furs and cushions lie rumpled, and only a last thin wisp of mist comes out of the hole.
@@ -150,7 +150,7 @@ curios:
   kind: person
   skills:
   - [Nature, pulls the flowers out gently by their roots, Work]
-  - [Doctor, "holds his nose shut until the next sneeze has passed, then picks the flowers out", Work]
+  - [Doctor, "holds his nose shut until the next sneeze has passed, then picks the flowers out", Reach]
   holds: ["danger: everyone is hurt"]
   rooms: [Under the stone knee, "Giant's wooded back"]
   after: He sleeps on with a calm face and his mouth shut, and the flowers are gone from his nose.

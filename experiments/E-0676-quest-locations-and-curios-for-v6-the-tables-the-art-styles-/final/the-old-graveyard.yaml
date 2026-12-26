@@ -68,8 +68,8 @@ curios:
   concept: A skeleton sitting against its own gravestone, its whole rib cage stuffed full of gold coins.
   kind: thing
   skills:
-  - [Doctor, opens the ribs like a little door and takes the coins out, Work]
-  - [Roguery, fishes the coins out between the ribs with a bent wire, Work]
+  - [Doctor, opens the ribs like a little door and takes the coins out, Reach]
+  - [Roguery, fishes the coins out between the ribs with a bent wire, Reach]
   holds: [gold]
   rooms: [Crooked gravestones, Corner of the rich]
   after: It sits against its gravestone with a clean, empty rib cage.
@@ -151,7 +151,7 @@ curios:
   concept: A furious skeleton sitting on a gravestone, pulling out its own ribs and throwing them at everyone.
   kind: person
   skills:
-  - [Doctor, puts every rib back in its place and tells it to keep still, Work]
+  - [Doctor, puts every rib back in its place and tells it to keep still, Reach]
   - [Intimidation, roars at it to put its ribs back in at once, Angry]
   holds: ["danger: everyone is hurt"]
   rooms: [Roofed graveyard gate, Sunken graves]

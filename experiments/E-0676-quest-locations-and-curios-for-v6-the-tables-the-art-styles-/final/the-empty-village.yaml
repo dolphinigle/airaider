@@ -86,7 +86,7 @@ curios:
   concept: A strong wolfkin woman in a bell ringer's leather gloves, wax in both ears, wondering where everybody has gone.
   kind: person
   skills:
-  - [Doctor, takes the wax out of her ears and tells her everything, Work]
+  - [Doctor, takes the wax out of her ears and tells her everything, Reach]
   - [Artistry, acts out for her how the fairies led everybody away, Work]
   holds: [recruit]
   rooms: [Church of left hats, Lane of open doors]
@@ -162,7 +162,7 @@ curios:
   kind: person
   skills:
   - [Lore, beats him with a trap from an old chess book, Work]
-  - [Roguery, makes his queen vanish up a sleeve, Work]
+  - [Roguery, makes his queen vanish up a sleeve, Reach]
   holds: ["danger: next fight harder"]
   rooms: [Church of left hats, Pond of fishing rods, Tavern of full mugs]
   after: He shrugs with open hands, his king lies on its side on the board, and all the pieces are small and wooden again.
@@ -181,7 +181,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, finds the loose ends and winds all the wool up, Work]
-  - [Roguery, undoes the hundred knots one after the other and rolls the wool up, Work]
+  - [Roguery, undoes the hundred knots one after the other and rolls the wool up, Reach]
   holds: ["danger: the quest ends"]
   rooms: [Lane of open doors, Road of dropped things, Half-mown hay field]
   after: The two posts stand free, with three fat balls of wool beside them.

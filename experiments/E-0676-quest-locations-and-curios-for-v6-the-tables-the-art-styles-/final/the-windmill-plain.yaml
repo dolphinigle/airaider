@@ -87,7 +87,7 @@ curios:
   kind: person
   skills:
   - [Leadership, tells her that the company fights real giants, Talk]
-  - [Doctor, "cools the bump on her head, and she wants to try again", Work]
+  - [Doctor, "cools the bump on her head, and she wants to try again", Reach]
   holds: [recruit]
   rooms: [Yellow grass road, Row of windmills, Fallen windmill]
   after: She sits up straight with shining eyes and salutes with her bent lance.
@@ -152,7 +152,7 @@ curios:
   kind: thing
   skills:
   - [Ranged, puts the flame out with one wet ball of dough, Attack]
-  - [Roguery, slips in without a breath and pinches the flame out, Work]
+  - [Roguery, slips in without a breath and pinches the flame out, Reach]
   holds: ["danger: everyone is hurt"]
   rooms: [Flour loft, "Miller's yard", Stone grain huts]
   after: The lantern is out, and the flour lies around the post like snow.

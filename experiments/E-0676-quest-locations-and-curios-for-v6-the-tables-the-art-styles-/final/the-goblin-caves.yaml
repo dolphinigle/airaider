@@ -88,7 +88,7 @@ curios:
   concept: A big wriggling sack closed with a chain and a padlock, two kicking legs in fine riding boots sticking out of a hole in it.
   kind: thing
   skills:
-  - [Roguery, picks the padlock, Work]
+  - [Roguery, picks the padlock, Reach]
   - [Smithing, breaks the chain with a hammer and chisel, Work]
   holds: [recruit]
   rooms: [Goblin soup cave, Tunnel of stolen shoes]
@@ -134,7 +134,7 @@ curios:
   concept: An old goblin woman behind three steaming pots of green ointment, holding out a full wooden spoon.
   kind: person
   skills:
-  - [Doctor, "helps her to put the ointment on everyone's wounds", Work]
+  - [Doctor, "helps her to put the ointment on everyone's wounds", Reach]
   - [Spirit, "says the healers' prayer with her while she treats everyone", Work]
   holds: [heals the squad]
   rooms: [Underground village, Starry cave lake]

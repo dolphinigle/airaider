@@ -86,7 +86,7 @@ curios:
   concept: A big wolfkin man in a raider's leather, green in the face, sitting on a coil of rope and hugging a bucket.
   kind: person
   skills:
-  - [Doctor, gives him ginger drops that calm his stomach, Work]
+  - [Doctor, gives him ginger drops that calm his stomach, Reach]
   - [Negotiation, offers him a job that is entirely on dry land, Talk]
   holds: [recruit]
   rooms: [Long black pier, Fjord cliff road]
@@ -150,7 +150,7 @@ curios:
   concept: A huge walrus with a swollen cheek on the path, bellowing with pain and hitting everybody around with its thrashing flippers and tusks.
   kind: animal
   skills:
-  - [Doctor, pulls the bad tooth out with one quick tug, Work]
+  - [Doctor, pulls the bad tooth out with one quick tug, Reach]
   - [Animal Handling, calms it with a soft voice and pulls the bad tooth, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Longship beach, Shipyard]

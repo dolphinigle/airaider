@@ -125,7 +125,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, snips the buttons off with small scissors, Work]
-  - [Roguery, cuts the buttons off with a thin blade, Work]
+  - [Roguery, cuts the buttons off with a thin blade, Reach]
   holds: [valuable item]
   rooms: [Bath changing room, Steam cave]
   after: The red coat hangs open on its stand, without a single button.
@@ -133,7 +133,7 @@ curios:
   concept: A stone tub full of thick, warm, steaming grey mud, with a big brush and a stack of clean towels beside it.
   kind: thing
   skills:
-  - [Doctor, "spreads the warm mud on everyone's wounds", "Work, then all Rest"]
+  - [Doctor, "spreads the warm mud on everyone's wounds", "Reach, then all Rest"]
   - [Lore, knows the old mud cure and paints everyone with it, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Mud pools, Steaming terraces]
@@ -170,7 +170,7 @@ curios:
   concept: A huge demon with a boar's head beside a stone massage bench, cracking a long wet towel like a whip across the path.
   kind: person
   skills:
-  - [Doctor, shows him how to knead a back without breaking it, Work]
+  - [Doctor, shows him how to knead a back without breaking it, Reach]
   - [Athletics, "bears the whole massage without one sound, and he is impressed", Work]
   holds: ["danger: one injury"]
   rooms: [Steam cave, Bath changing room]

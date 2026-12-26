@@ -89,7 +89,7 @@ curios:
   kind: person
   skills:
   - [Smithing, strikes the irons open with hammer and chisel, Work]
-  - [Roguery, picks the lock of the irons, Work]
+  - [Roguery, picks the lock of the irons, Reach]
   holds: [recruit]
   rooms: [Bottom of the ship, Golden lion gun deck]
   after: She stands beside the open irons, stretching her legs and grinning.
@@ -126,7 +126,7 @@ curios:
   kind: thing
   skills:
   - [Crafting, unscrews the frame and takes the ruby windows out, Work]
-  - [Roguery, bends the little hooks aside and slips the rubies out, Work]
+  - [Roguery, bends the little hooks aside and slips the rubies out, Reach]
   holds: [valuable item]
   rooms: ["Officers' corridor", Orange tree deck]
   after: The golden frame of the lantern stands there with empty windows.

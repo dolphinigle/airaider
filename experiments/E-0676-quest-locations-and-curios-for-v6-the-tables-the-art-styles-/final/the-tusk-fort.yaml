@@ -67,7 +67,7 @@ curios:
   concept: A thick hollow tusk standing upright in a wooden foot, with gold coins shining through a long crack in its side.
   kind: thing
   skills:
-  - [Roguery, fishes the coins out through the crack with a bent wire, Work]
+  - [Roguery, fishes the coins out through the crack with a bent wire, Reach]
   - [Mining, "widens the crack with a pickaxe, and the coins pour out", Work]
   holds: [gold]
   rooms: [Round turf house, Curved wall lane]
@@ -95,7 +95,7 @@ curios:
   kind: person
   skills:
   - [Intimidation, roars so suddenly that she clings to the post in fright, Angry]
-  - [Doctor, "offers to bandage her feet, and ties her to the post while she sits still", Work]
+  - [Doctor, "offers to bandage her feet, and ties her to the post while she sits still", Reach]
   holds: [captive]
   rooms: [Behind the tusk points, Gate of ribs]
   after: She stands tied to the post with thick rope, her hands behind it, barefoot and furious, the red stick at her feet.
@@ -159,7 +159,7 @@ curios:
   kind: person
   skills:
   - [Spirit, "gives the bones their rest, and they fall apart", Attack]
-  - [Doctor, "offers to help him, and puts every bone in the wrong place", Work]
+  - [Doctor, "offers to help him, and puts every bone in the wrong place", Reach]
   holds: ["danger: next fight harder"]
   rooms: [Tusk store, Ditch of antlers]
   after: He kneels there with both hands in his hair, before a useless heap of bones.

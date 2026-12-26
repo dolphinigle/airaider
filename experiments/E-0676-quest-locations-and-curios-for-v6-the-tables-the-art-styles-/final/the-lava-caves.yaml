@@ -132,7 +132,7 @@ curios:
   concept: A rock covered with soft, wet green moss, clear cool water bubbling out of its top into a row of wooden cups.
   kind: thing
   skills:
-  - [Doctor, "cools everyone's burns and wounds with the moss and the water", "Work, then all Rest"]
+  - [Doctor, "cools everyone's burns and wounds with the moss and the water", "Reach, then all Rest"]
   - [Nature, crushes the healing kind of moss into the water and fills a cup for everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Smoking cave mouth, Cave of small flames]
@@ -141,7 +141,7 @@ curios:
   concept: A big mining drill on wheels, its iron point already stuck right through the first of the demons' shields and axes stacked before it.
   kind: thing
   skills:
-  - [Roguery, "ties its lever down and jumps aside, and it drills on by itself", Work]
+  - [Roguery, "ties its lever down and jumps aside, and it drills on by itself", Reach]
   - [Tailoring, "patches its leather steam hose, and it drills on by itself", Work]
   holds: [next fight easier]
   rooms: [Melted mine tunnel, "Brutes' sleeping cave"]

@@ -68,7 +68,7 @@ curios:
   concept: An open barrel of gold coins, with thick blue poisonous mould growing over them like fur.
   kind: thing
   skills:
-  - [Doctor, ties a cloth over nose and mouth and shovels the coins out, Work]
+  - [Doctor, ties a cloth over nose and mouth and shovels the coins out, Reach]
   - [Alchemy, dissolves the mould with vinegar and takes the coins, Work]
   holds: [gold]
   rooms: [Mouldy wine cellar, Rotten root cave]
@@ -77,7 +77,7 @@ curios:
   concept: A fat mushroom as high as a person, with a tiny locked door and a small box showing through its round window.
   kind: thing
   skills:
-  - [Roguery, picks the tiny lock, Work]
+  - [Roguery, picks the tiny lock, Reach]
   - [Crafting, unscrews the tiny lock, Work]
   holds: [loot box]
   rooms: ["Druids' moss beds", Shelf mushroom cave]
@@ -161,7 +161,7 @@ curios:
   concept: A miner with empty eyes and a big pale mushroom growing on his head, beating the alarm on a pan and pointing at the squad.
   kind: person
   skills:
-  - [Doctor, cuts the mushroom off with a small knife, Work]
+  - [Doctor, cuts the mushroom off with a small knife, Reach]
   - [Spirit, drives the strange will out of him with holy light, Attack]
   holds: ["danger: next fight harder"]
   rooms: [Mushroom drying cave, Cave of glowing rings]

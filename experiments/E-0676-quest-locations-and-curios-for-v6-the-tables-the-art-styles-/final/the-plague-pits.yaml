@@ -87,7 +87,7 @@ curios:
   kind: person
   skills:
   - [Leadership, tells her that it is better to catch whoever wakes them, Talk]
-  - [Doctor, "rubs her sore back with ointment, and she wants to go with such friends", Work]
+  - [Doctor, "rubs her sore back with ointment, and she wants to go with such friends", Reach]
   holds: [recruit]
   rooms: [Long open pit, Field of wooden stakes]
   after: "She stands up straight with a brave smile, the shovel over her shoulder."
@@ -132,7 +132,7 @@ curios:
   concept: "A small raised garden bed full of green healing herbs and yellow flowers, the only green thing on the whole plain."
   kind: thing
   skills:
-  - [Doctor, "makes fresh herb bandages for everyone's wounds", "Work, then all Rest"]
+  - [Doctor, "makes fresh herb bandages for everyone's wounds", "Reach, then all Rest"]
   - [Nature, "knows which leaves to chew, and gives everyone a handful", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Row of yellow flags, Black pyres, "Lime burners' ovens"]
@@ -161,7 +161,7 @@ curios:
   kind: person
   skills:
   - [Leadership, "tells him, like a foreman, that he can go home for today", Talk]
-  - [Roguery, "stuffs the bell with a rag, and he gives up", Work]
+  - [Roguery, "stuffs the bell with a rag, and he gives up", Reach]
   holds: ["danger: next fight harder"]
   rooms: [Row of yellow flags, White lime hills]
   after: "He sits on the edge of the cart with his feet up, the silent bell beside him, and the two dead men lie still."
@@ -179,7 +179,7 @@ curios:
   concept: "Dozens of long grey zombie arms growing out of the ground, higher than a person, their hands clasped tightly into one fence across the way."
   kind: thing
   skills:
-  - [Roguery, "tickles their palms with a feather until they all let go", Work]
+  - [Roguery, "tickles their palms with a feather until they all let go", Reach]
   - [Cooking, "rubs the hands with butter until they slip apart", Work]
   holds: ["danger: the quest ends"]
   rooms: [White lime hills, Black pyres, Bone pit]

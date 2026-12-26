@@ -67,7 +67,7 @@ curios:
   concept: A wolfkin woman in dented armour, sitting on the ground with a huge mead jug in her arms and singing to it.
   kind: person
   skills:
-  - [Doctor, gives her a spoonful of very bitter medicine, Work]
+  - [Doctor, gives her a spoonful of very bitter medicine, Reach]
   - [Leadership, "calls her to attention, and the old soldier in her wakes up", Talk]
   holds: [recruit]
   rooms: [Mead cellar, Honey lake]
@@ -133,7 +133,7 @@ curios:
   concept: An open barrel full of softly shining healing honey, with a long wooden honey spoon in it.
   kind: thing
   skills:
-  - [Doctor, "spreads the honey on everyone's wounds and bandages them", "Work, then all Rest"]
+  - [Doctor, "spreads the honey on everyone's wounds and bandages them", "Reach, then all Rest"]
   - [Cooking, stirs it into hot milk and gives everyone a cup, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Honeyfall, "Bees' bedroom"]

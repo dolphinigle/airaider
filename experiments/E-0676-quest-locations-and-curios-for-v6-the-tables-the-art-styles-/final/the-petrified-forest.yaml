@@ -87,7 +87,7 @@ curios:
   kind: person
   skills:
   - [Spirit, calls the life back into the stone with a holy light, Attack]
-  - [Doctor, rubs a softening ointment into the stone until it is skin again, Work]
+  - [Doctor, rubs a softening ointment into the stone until it is skin again, Reach]
   holds: [recruit]
   rooms: ["Basilisk's hollow", Rainbow logs]
   after: She stands there alive and laughing in a cloud of grey dust, her shield on her back.
@@ -143,7 +143,7 @@ curios:
   kind: thing
   skills:
   - [Survival, turns the crystal until the beam is as thin and hot as can be, Work]
-  - [Doctor, "wipes the crystal as clean as a pair of spectacles, and the beam burns twice as hot", Work]
+  - [Doctor, "wipes the crystal as clean as a pair of spectacles, and the beam burns twice as hot", Reach]
   holds: [next fight easier]
   rooms: [Green awning camp, Stone log gully]
   after: The crystal stands there dull and sooty, and of the bows and arrows only a heap of ashes is left.

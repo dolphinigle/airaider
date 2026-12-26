@@ -134,7 +134,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, strokes it until it moves aside and lets everyone drink, Work]
-  - [Doctor, "shows it a healer's bag, and it lets everyone's wounds be washed", Work]
+  - [Doctor, "shows it a healer's bag, and it lets everyone's wounds be washed", Reach]
   holds: [heals the squad]
   rooms: [Blue fish baths, Sunken stone god]
   after: The bowl is empty, and the snake sleeps contentedly around its foot.

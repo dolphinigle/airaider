@@ -68,7 +68,7 @@ curios:
   concept: A heart-shaped iron box on a post, where every suitor has to pay, with gold coins sticking out of its slot.
   kind: thing
   skills:
-  - [Roguery, opens its little lock with a hairpin, Work]
+  - [Roguery, opens its little lock with a hairpin, Reach]
   - [Ranged, shoots the little lock to pieces, Attack]
   holds: [gold]
   rooms: ["Suitors' path", Tower without a door]
@@ -133,7 +133,7 @@ curios:
   kind: thing
   skills:
   - [Artistry, plays a lullaby until everybody has slept for an hour, "Work, then all Rest"]
-  - [Doctor, puts everyone to bed for an hour and looks after their wounds, "Work, then all Rest"]
+  - [Doctor, puts everyone to bed for an hour and looks after their wounds, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Winding stair hall, Round sewing room, "Suitors' camp"]
   after: The pillows are flat, and the quilt is all rumpled.

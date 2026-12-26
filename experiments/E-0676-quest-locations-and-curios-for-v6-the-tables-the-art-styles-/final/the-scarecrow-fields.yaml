@@ -69,7 +69,7 @@ curios:
   concept: "A huge carved pumpkin with a candle inside and a wide grin, all its teeth made of gold coins."
   kind: thing
   skills:
-  - [Doctor, "pulls its golden teeth one by one, like a dentist", Work]
+  - [Doctor, "pulls its golden teeth one by one, like a dentist", Reach]
   - [Crafting, cuts around the coins with a small knife and pries them out, Work]
   holds: [gold]
   rooms: [Scarecrow road, "Scarecrow maker's shed", Slatted corn barn]

@@ -132,7 +132,7 @@ curios:
   concept: An open crate of cream cakes and chocolates, taken away from the soldiers because they are far too sinful.
   kind: thing
   skills:
-  - [Doctor, "binds everyone's wounds and orders them to eat two each", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and orders them to eat two each", "Reach, then all Rest"]
   - [Cooking, warms a jug of milk to go with them and serves everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Prayer tent, White tent street, Camp well]
@@ -151,7 +151,7 @@ curios:
   concept: A bare-backed man in a grey hood, cracking a long knotted whip wildly to the left and right over the whole path.
   kind: person
   skills:
-  - [Doctor, calls to him kindly and puts a cool ointment on his sore back, Work]
+  - [Doctor, calls to him kindly and puts a cool ointment on his sore back, Reach]
   - [Leadership, tells him that he has punished himself enough for one life, Talk]
   holds: ["danger: everyone is hurt"]
   rooms: [Shield gate, Banner road]

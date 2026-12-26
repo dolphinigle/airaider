@@ -116,7 +116,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, sews the holes shut and folds the shirts, Work]
-  - [Roguery, folds the shirts so cleverly that no buyer sees the holes, Work]
+  - [Roguery, folds the shirts so cleverly that no buyer sees the holes, Reach]
   holds: [goods]
   rooms: [Hall of nest beds, "Angels' armoury"]
   after: The clothes rack is empty, with only bare hangers on it.
@@ -133,7 +133,7 @@ curios:
   concept: An angel nurse with rolled-up sleeves beside a table of bandages, her arms folded, for she does not treat sinners.
   kind: person
   skills:
-  - [Doctor, ties such a bad bandage that she cannot bear it and takes over, Work]
+  - [Doctor, ties such a bad bandage that she cannot bear it and takes over, Reach]
   - [Negotiation, promises that everyone will be good from now on, Talk]
   holds: [heals the squad]
   rooms: [Hall of nest beds, Cells of light]

@@ -133,7 +133,7 @@ curios:
   concept: A wide brick bed with a small fire glowing in its side, heaped with thick silk quilts.
   kind: thing
   skills:
-  - [Doctor, tucks everyone in and binds their wounds, "Work, then all Rest"]
+  - [Doctor, tucks everyone in and binds their wounds, "Reach, then all Rest"]
   - [Survival, "feeds the fire until everyone's frozen hands and feet are warm", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Court ladies' warm room", Water clock tower]
@@ -142,7 +142,7 @@ curios:
   concept: A big block of ice with the palace guards' swords frozen inside, one guard with a boot against it, tugging at a handle in vain.
   kind: thing
   skills:
-  - [Roguery, "taps the ice at exactly the right spot, and it bursts with all the blades", Work]
+  - [Roguery, "taps the ice at exactly the right spot, and it bursts with all the blades", Reach]
   - [Artistry, sings the one high note that bursts the ice and all the blades, Work]
   holds: [next fight easier]
   rooms: [Wide snowy courtyard, Red plum garden, Five white bridges]

@@ -106,7 +106,7 @@ curios:
   kind: thing
   skills:
   - [Nature, "cuts it below the lowest leaf, so that it will grow again", Work]
-  - [Doctor, "cuts it and lays it between wet cloths, for doctors dream of this herb", Work]
+  - [Doctor, "cuts it and lays it between wet cloths, for doctors dream of this herb", Reach]
   holds: [material]
   rooms: [Half-snowy path, Thawing brook]
   after: The small mound has only a short cut stem on it.

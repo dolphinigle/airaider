@@ -110,7 +110,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, cuts through the chain with hammer and chisel, Work]
-  - [Roguery, picks the lock of the shackle around the box, Work]
+  - [Roguery, picks the lock of the shackle around the box, Reach]
   holds: [loot box]
   rooms: [Broken-open cells, Bottle-shaped cell, Wall of cell doors]
   after: The stool is empty, and the iron ball lies in front of it with a loose chain.
@@ -173,7 +173,7 @@ curios:
   kind: person
   skills:
   - [Tailoring, sews the ear back on with tiny stitches, Work]
-  - [Doctor, operates on the rabbit as seriously as on a king, Work]
+  - [Doctor, operates on the rabbit as seriously as on a king, Reach]
   holds: ["danger: next fight harder"]
   rooms: ["Pit devils' canteen", Chain bridge, Broken-open cells]
   after: He hugs his mended cloth rabbit and smiles blissfully, and the big bell hangs still.
@@ -181,7 +181,7 @@ curios:
   concept: A closed gate of thick red bars right across the way, a little imp in front of it pointing at a big calendar.
   kind: person
   skills:
-  - [Roguery, "turns the pages to visiting day behind the imp's back", Work]
+  - [Roguery, "turns the pages to visiting day behind the imp's back", Reach]
   - [Lore, counts all the leap years and proves that visiting day is today, Talk]
   holds: ["danger: the quest ends"]
   rooms: [Rim of the pit, Wall of cell doors, Chain bridge]

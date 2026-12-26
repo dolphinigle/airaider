@@ -77,7 +77,7 @@ curios:
   concept: A small iron treasure box with a golden lock, clamped by its handle in the royal foot stocks like a thief.
   kind: thing
   skills:
-  - [Roguery, picks the lock of the stocks, Work]
+  - [Roguery, picks the lock of the stocks, Reach]
   - [Crafting, unscrews the hinges and lifts the upper board off, Work]
   holds: [loot box]
   rooms: [Stag gate, Boar pens]
@@ -145,7 +145,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, speaks to it calmly and unhooks the chain, Talk]
-  - [Doctor, puts ointment on its sore neck and takes the collar off, Work]
+  - [Doctor, puts ointment on its sore neck and takes the collar off, Reach]
   holds: [next fight easier]
   rooms: [Boar pens, Falcon house, Deer meadow]
   after: The bear stands there free and proud, one paw on the flat helmet, and its collar and chain lie broken behind it.

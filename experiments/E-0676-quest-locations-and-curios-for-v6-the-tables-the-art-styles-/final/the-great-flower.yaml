@@ -125,7 +125,7 @@ curios:
   kind: thing
   skills:
   - [Athletics, reaches in up to the shoulder and pulls the crown out, Work]
-  - [Roguery, fishes the crown out with a bent wire, Work]
+  - [Roguery, fishes the crown out with a bent wire, Reach]
   holds: [valuable item]
   rooms: [Petal ramp, Field of giant flowers]
   after: The drop stands there round and clear, with nothing in it.
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, thins it with water and fills a cup for everyone, "Work, then all Rest"]
-  - [Doctor, gives everyone a spoonful and spreads the rest on their wounds, "Work, then all Rest"]
+  - [Doctor, gives everyone a spoonful and spreads the rest on their wounds, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Field of giant flowers, Nectar pool]
   after: The buttercup is empty and shines clean inside.
@@ -151,7 +151,7 @@ curios:
   concept: A giant red flower with a sleepy face, nodding off again and again, its head as heavy as a cart crashing down on the path.
   kind: thing
   skills:
-  - [Doctor, splints its stalk with a pole and bandages, Work]
+  - [Doctor, splints its stalk with a pole and bandages, Reach]
   - [Tailoring, ties its stalk to a pole with strong bands of cloth, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Field of giant flowers, Petal ramp, Wilted corner]

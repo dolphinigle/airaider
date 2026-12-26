@@ -78,7 +78,7 @@ curios:
   concept: A stone table with a little maze carved into its top, a steel ball in it, and a small box behind bars in its foot.
   kind: thing
   skills:
-  - [Roguery, steers the ball to the middle with a very steady hand, Work]
+  - [Roguery, steers the ball to the middle with a very steady hand, Reach]
   - [Crafting, tips the table with wedges until the ball rolls to the middle, Work]
   holds: [loot box]
   rooms: [Round spike pit hall, Wall of bull dancers]
@@ -161,7 +161,7 @@ curios:
   kind: person
   skills:
   - [Negotiation, convinces him that he has just been found, Talk]
-  - [Doctor, gives him a drink for his nerves and his sore throat, Work]
+  - [Doctor, gives him a drink for his nerves and his sore throat, Reach]
   holds: ["danger: next fight harder"]
   rooms: [Oak tree square, Flooded maze corner]
   after: He sits on the block with tears of joy in his eyes and both hands pressed over his mouth.

@@ -69,7 +69,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, "asks the dead for a gift, and the coins drop out one by one", Work]
-  - [Roguery, plucks the coins out so gently that nobody wakes, Work]
+  - [Roguery, plucks the coins out so gently that nobody wakes, Reach]
   holds: [gold]
   rooms: [Crossing of five tunnels, Bone garland gallery]
   after: All the skulls look out of dark, empty eyes.
@@ -116,7 +116,7 @@ curios:
   kind: person
   skills:
   - [Negotiation, talks him into a big discount for the living, Talk]
-  - [Roguery, "pays him with old buttons, for he has no eyes to see them", Work]
+  - [Roguery, "pays him with old buttons, for he has no eyes to see them", Reach]
   holds: [goods]
   rooms: [Fallen street, Crossing of five tunnels]
   after: He waves goodbye from behind his bare counter.
@@ -134,7 +134,7 @@ curios:
   concept: A friendly skeleton in a white doctor's coat beside a soft bed, holding out clean bandages and a big bottle of red healing potion.
   kind: person
   skills:
-  - [Doctor, "bandages everyone together with him, as one doctor with another", Work]
+  - [Doctor, "bandages everyone together with him, as one doctor with another", Reach]
   - [Negotiation, "lets him count everyone's bones, and he treats them for free", Talk]
   holds: [heals the squad]
   rooms: [Stairs below the city, Catacomb spring]

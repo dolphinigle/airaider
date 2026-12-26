@@ -124,7 +124,7 @@ curios:
   kind: thing
   skills:
   - [Athletics, catches it with both hands in the middle of its jump, Work]
-  - [Roguery, sneaks behind the fence and snatches it out of the air, Work]
+  - [Roguery, sneaks behind the fence and snatches it out of the air, Reach]
   holds: [valuable item]
   rooms: [Wall of closed eyes, Hall of beds]
   after: The small white fence stands there alone.
@@ -150,7 +150,7 @@ curios:
   concept: A bare foot as big as a cart, coming down out of a small, low cloud and stamping on the path again and again.
   kind: thing
   skills:
-  - [Doctor, puts ointment on its sore toe and a thick sock over it, Work]
+  - [Doctor, puts ointment on its sore toe and a thick sock over it, Reach]
   - [Tailoring, "knits it a thick warm sock, for it only stamps with cold", Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Door in the clouds, Stairs to nowhere, Cloud garden]

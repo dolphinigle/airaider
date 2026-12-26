@@ -85,7 +85,7 @@ curios:
   concept: A huge orc adventurer with a backpack, sitting on a nest of eggs like a hen under a spell, looking at the squad for help.
   kind: person
   skills:
-  - [Doctor, wakes him up with a sharp smelling salt, Work]
+  - [Doctor, wakes him up with a sharp smelling salt, Reach]
   - [Cooking, "shows him a roast chicken, and he wakes up with a scream", Work]
   holds: [recruit]
   rooms: [Spiral hedge garden, Sleepers' hall]
@@ -161,7 +161,7 @@ curios:
   kind: person
   skills:
   - [Intimidation, roars so loudly that he wakes up, Angry]
-  - [Doctor, wakes him with smelling salts, Work]
+  - [Doctor, wakes him with smelling salts, Reach]
   holds: ["danger: one injury"]
   rooms: [Spiral hill path, Spiral hedge garden]
   after: "He stands still and looks at his own two hands in surprise, his eyes clear and brown."
@@ -169,7 +169,7 @@ curios:
   concept: "A blank-eyed wolfkin man cranking a big spiral wheel, its purple light falling on a guard whose muscles are already bursting out of his sleeves."
   kind: person
   skills:
-  - [Roguery, "quietly pulls the crank out of the wheel", Work]
+  - [Roguery, "quietly pulls the crank out of the wheel", Reach]
   - [Leadership, "says like the next guard that his shift is over, and he takes the crank off", Talk]
   holds: ["danger: next fight harder"]
   rooms: ["Guards' coffee room", Wavy room]

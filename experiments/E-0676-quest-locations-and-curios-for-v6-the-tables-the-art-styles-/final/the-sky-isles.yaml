@@ -86,7 +86,7 @@ curios:
   concept: An angry wolfkin woman in leather armour, locked in a wooden pillory by her neck and both wrists.
   kind: person
   skills:
-  - [Roguery, picks the lock, Work]
+  - [Roguery, picks the lock, Reach]
   - [Smithing, knocks the lock off with a hammer, Work]
   holds: [recruit]
   rooms: [Great chain bridge, Sheep terraces]
@@ -134,7 +134,7 @@ curios:
   concept: A brass balloon burner with a warm yellow flame, stools with sheepskins around it and buns toasting on sticks.
   kind: thing
   skills:
-  - [Doctor, "warms everyone's stiff hands and binds their wounds", "Work, then all Rest"]
+  - [Doctor, "warms everyone's stiff hands and binds their wounds", "Reach, then all Rest"]
   - [Artistry, plays cheerful songs while everyone eats and gets warm, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Cloud catchers' jetties", Wind watch tower]

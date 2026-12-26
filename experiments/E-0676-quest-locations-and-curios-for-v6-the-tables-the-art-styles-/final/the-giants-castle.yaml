@@ -125,7 +125,7 @@ curios:
   concept: "A giant's golden earring hanging on a wooden stand, with a sparkling diamond as big as a head."
   kind: thing
   skills:
-  - [Roguery, bends the little claws open and takes the diamond out, Work]
+  - [Roguery, bends the little claws open and takes the diamond out, Reach]
   - [Magic, makes the diamond float out of the gold, Attack]
   holds: [valuable item]
   rooms: [Huts under the table, "Giant's window sill"]
@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, adds salt and onions and fills a bowl for everyone, "Work, then all Rest"]
-  - [Doctor, boils healing roots in it and fills a bowl for everyone, "Work, then all Rest"]
+  - [Doctor, boils healing roots in it and fills a bowl for everyone, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Huts under the table, "Giant's kitchen"]
   after: The cup is empty, and the fire under it has gone out.

@@ -68,7 +68,7 @@ curios:
   concept: A human man with enormous legs, sitting on an upturned basket and holding his knees with a groan.
   kind: person
   skills:
-  - [Doctor, rubs a warming ointment into his poor knees, Work]
+  - [Doctor, rubs a warming ointment into his poor knees, Reach]
   - [Leadership, "tells him that the company marches on flat roads, most of the time", Talk]
   holds: [recruit]
   rooms: ["Porters' ledge", Broken stairs]
@@ -123,7 +123,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, loosens only the top knots and lifts the vase out, Work]
-  - [Roguery, slips the vase out at the top without touching one knot, Work]
+  - [Roguery, slips the vase out at the top without touching one knot, Reach]
   holds: [valuable item]
   rooms: ["Porters' ledge", Foot of the stairs]
   after: The red parcel has sunk in, still tied with its hundred knots.
@@ -160,7 +160,7 @@ curios:
   kind: thing
   skills:
   - [Ranged, shoots the striker off its cord from far away, Attack]
-  - [Roguery, catches the striker with one hand and snips the cord, Work]
+  - [Roguery, catches the striker with one hand and snips the cord, Reach]
   holds: ["danger: next fight harder"]
   rooms: [Lamp-lit stair tunnel, Banner landing]
   after: The gong hangs still in the dragon's teeth, and the striker lies on the ground with its cord cut.

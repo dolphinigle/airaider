@@ -123,7 +123,7 @@ curios:
   concept: A captain's big silver soup tureen, hung with seaweed, still standing on its little ship's table.
   kind: thing
   skills:
-  - [Roguery, "wraps it in a wet sack, so that nobody sees it shine", Work]
+  - [Roguery, "wraps it in a wet sack, so that nobody sees it shine", Reach]
   - [Survival, cuts away the tough seaweed and lifts it down, Work]
   holds: [valuable item]
   rooms: [Bare sea bed, Coral garden]
@@ -132,7 +132,7 @@ curios:
   concept: A waist-high rock covered with fat blue starfish, which cling to a wound until it has closed.
   kind: thing
   skills:
-  - [Doctor, lays a starfish on every wound until it has closed, "Work, then all Rest"]
+  - [Doctor, lays a starfish on every wound until it has closed, "Reach, then all Rest"]
   - [Nature, "wets them with sea water, so that they cling to everyone's wounds", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Blue water cave, Bare sea bed]

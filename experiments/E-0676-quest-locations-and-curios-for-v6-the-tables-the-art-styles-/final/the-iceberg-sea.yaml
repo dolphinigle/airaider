@@ -68,7 +68,7 @@ curios:
   kind: animal
   skills:
   - [Artistry, sings it to sleep and slips the golden caps off, Work]
-  - [Doctor, "pulls the golden caps off like a good dentist, so gently that it does not wake", Work]
+  - [Doctor, "pulls the golden caps off like a good dentist, so gently that it does not wake", Reach]
   holds: [gold]
   rooms: [Hide boat shore, Walrus island]
   after: It is fast asleep, with two plain white tusks.
@@ -85,7 +85,7 @@ curios:
   concept: A catfolk woman in a sailor's striped shirt, sitting on her upturned rowing boat and holding up an oar with a white flag.
   kind: person
   skills:
-  - [Doctor, wraps her in a blanket and rubs her frozen hands warm, Work]
+  - [Doctor, wraps her in a blanket and rubs her frozen hands warm, Reach]
   - [Leadership, hangs a blanket around her and welcomes her to the crew, Talk]
   holds: [recruit]
   rooms: [Iceberg arch, Field of ice slabs]
@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Survival, "gets everyone in, close together, as hunters do in a storm", "Work, then all Rest"]
-  - [Doctor, "rubs everyone's frozen toes warm and puts them all to bed", "Work, then all Rest"]
+  - [Doctor, "rubs everyone's frozen toes warm and puts them all to bed", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Whale rib hall, "Seal hunters' camp"]
   after: The big sleeping bag lies there rumpled, the oar beside it.

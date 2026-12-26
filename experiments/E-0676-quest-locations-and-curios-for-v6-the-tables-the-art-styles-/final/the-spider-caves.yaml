@@ -122,7 +122,7 @@ curios:
   concept: An old iron-bound treasure chest wrapped in thick white webs.
   kind: thing
   skills:
-  - [Roguery, picks the lock, Work]
+  - [Roguery, picks the lock, Reach]
   - [Melee, chops off the webs and the lock, Attack]
   holds: [gold, valuable item]
   rooms: [Cocoon hall, Egg chamber]
@@ -187,7 +187,7 @@ curios:
   concept: A big canvas backpack standing open, full of bandages, splints and little jars.
   kind: thing
   skills:
-  - [Doctor, cleans and bandages everyone's wounds, "Work, then all Rest"]
+  - [Doctor, cleans and bandages everyone's wounds, "Reach, then all Rest"]
   - [Survival, "splints and bandages everyone, as hunters do", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Lost camp, Webbed entrance]

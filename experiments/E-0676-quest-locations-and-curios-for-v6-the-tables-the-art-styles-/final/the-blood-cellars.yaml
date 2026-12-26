@@ -68,7 +68,7 @@ curios:
   concept: A pale blue ghost of a man with a moustache, sitting at a small table with dice and a heap of gold.
   kind: person
   skills:
-  - [Roguery, beats him with loaded dice, Work]
+  - [Roguery, beats him with loaded dice, Reach]
   - [Negotiation, talks him into betting everything on one last throw, Talk]
   holds: [gold]
   rooms: [Buried street, Great wine cellar]
@@ -134,7 +134,7 @@ curios:
   concept: A soft chair beside a small table with a jug of red juice and a plate of biscuits, for people who have just given blood.
   kind: thing
   skills:
-  - [Doctor, "binds everyone's wounds and makes them eat and drink", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and makes them eat and drink", "Reach, then all Rest"]
   - [Cooking, butters the biscuits and pours juice for everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Blood kitchen, Coffin racks]
@@ -162,7 +162,7 @@ curios:
   kind: person
   skills:
   - [Leadership, tells her that the vampires will be gone by tonight, Talk]
-  - [Doctor, puts a cool ointment on her sore neck, Work]
+  - [Doctor, puts a cool ointment on her sore neck, Reach]
   holds: ["danger: next fight harder"]
   rooms: [Cellar steps, Bottle vault]
   after: She sits beside the silent bell, smiling with a finger on her lips, and the rope hangs loose.

@@ -71,7 +71,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, undoes the seams and shakes the coins out, Work]
-  - [Roguery, feels with nimble fingers down every crack, Work]
+  - [Roguery, feels with nimble fingers down every crack, Reach]
   holds: [gold]
   rooms: [Dust sheet parlour, Dusty attic]
   after: The armchair stands there with its stuffing hanging out, and not one coin is left in it.
@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, "thanks the kind ghost, and the hands rub everyone's pain away", "Work, then all Rest"]
-  - [Doctor, "shows the hands where it hurts, and they treat everyone", "Work, then all Rest"]
+  - [Doctor, "shows the hands where it hurts, and they treat everyone", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Dust sheet parlour, Old music room]
   after: The two see-through hands rest folded on the seat of the stool.

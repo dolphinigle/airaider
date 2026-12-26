@@ -68,7 +68,7 @@ curios:
   concept: A thick striped mattress leaning over a broken bedstead, with gold coins and straw sticking out of a small tear.
   kind: thing
   skills:
-  - [Roguery, "knows where farmers hide their money, and empties it", Work]
+  - [Roguery, "knows where farmers hide their money, and empties it", Reach]
   - [Melee, slits it open from end to end with one stroke, Attack]
   holds: [gold]
   rooms: [Street of kicked-in doors, "Weaver's cottage"]
@@ -86,7 +86,7 @@ curios:
   concept: A broad-shouldered farmer woman with bleeding knuckles, sitting on a knocked-out orc and waving to the squad for help with her frying pan.
   kind: person
   skills:
-  - [Doctor, "bandages her knuckles, and she asks where the next orcs are", Work]
+  - [Doctor, "bandages her knuckles, and she asks where the next orcs are", Reach]
   - [Negotiation, binds up her hand and offers her good pay for that frying pan, Talk]
   holds: [recruit]
   rooms: [Street of kicked-in doors, Boarded-up church]

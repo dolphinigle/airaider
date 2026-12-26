@@ -106,7 +106,7 @@ curios:
   concept: A serpent's tooth as long as a person, clear as ice and glowing sea-blue, stuck in a small broken piece of a ship's side.
   kind: thing
   skills:
-  - [Doctor, works it loose the way one pulls a bad tooth, Work]
+  - [Doctor, works it loose the way one pulls a bad tooth, Reach]
   - [Crafting, saws the wood away around it, Work]
   holds: [material]
   rooms: [Ship graveyard, Bitten lighthouse]
@@ -134,7 +134,7 @@ curios:
   concept: A small rowing boat made up as a soft bed, with pillows, a blanket and a heap of broad green healing leaves.
   kind: thing
   skills:
-  - [Doctor, "wraps everyone's wounds in the cool leaves", "Work, then all Rest"]
+  - [Doctor, "wraps everyone's wounds in the cool leaves", "Reach, then all Rest"]
   - [Nature, crushes the leaves into a healing paste for everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Wreckers' huts", Upturned ship]

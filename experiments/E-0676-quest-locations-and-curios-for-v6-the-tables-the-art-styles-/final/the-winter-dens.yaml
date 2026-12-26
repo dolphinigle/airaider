@@ -86,7 +86,7 @@ curios:
   concept: An elf woman with a lute, sitting bored in a cage of tied bones, locked up for singing while the tribe slept.
   kind: person
   skills:
-  - [Roguery, picks the bone lock with a hairpin, Work]
+  - [Roguery, picks the bone lock with a hairpin, Reach]
   - [Crafting, unties the cords that hold the door of the cage, Work]
   holds: [recruit]
   rooms: ["Storytellers' cave", Village of round doors]
@@ -133,7 +133,7 @@ curios:
   concept: A round wicker basket as big as a cart, full of pillows and soft blankets, like the bed of a giant dog.
   kind: thing
   skills:
-  - [Doctor, binds the wounds and sends everyone to bed, "Work, then all Rest"]
+  - [Doctor, binds the wounds and sends everyone to bed, "Reach, then all Rest"]
   - [Spirit, "says an evening prayer, and everyone sleeps deeply", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Village of round doors, "Storytellers' cave"]
@@ -143,7 +143,7 @@ curios:
   concept: A big basket of fleas, tipped over onto two wolfkin warriors, who scratch themselves like mad, their axes thrown away.
   kind: thing
   skills:
-  - [Roguery, shakes the last fleas out of the basket down their collars, Work]
+  - [Roguery, shakes the last fleas out of the basket down their collars, Reach]
   - [Tailoring, shakes the last fleas out of the basket into their fur coats, Work]
   holds: [next fight easier]
   rooms: [Warm stove cave, "Weavers' cave"]

@@ -126,7 +126,7 @@ curios:
   kind: person
   skills:
   - [Spirit, "breaks the curse with a holy light, and he gladly gives the crown away", Attack]
-  - [Doctor, loosens the crown with warm oil and rubs the life back into his ears, Work]
+  - [Doctor, loosens the crown with warm oil and rubs the life back into his ears, Reach]
   holds: [valuable item]
   rooms: [Rainbow staircase, Petal bedroom]
   after: He stands there without the crown, rubbing his soft pink ears and laughing.
@@ -145,7 +145,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, pushes him over with long tongs while he is soft, Work]
-  - [Roguery, trips him up with a rope around his soft legs, Work]
+  - [Roguery, trips him up with a rope around his soft legs, Reach]
   holds: [next fight easier]
   rooms: [Butterfly gate, "Glassblowers' workshop"]
   after: He is only a flat, cold lump of glass, his empty helmet and his bent sword sticking out of it.

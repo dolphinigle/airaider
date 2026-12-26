@@ -77,7 +77,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, cuts through the chain with a chisel, Work]
-  - [Roguery, picks the lock of the chain, Work]
+  - [Roguery, picks the lock of the chain, Reach]
   holds: [loot box]
   rooms: [Axe-throwing trees, Road of broken trees]
   after: The chain hangs open from the stump between the broken axes, and the box is gone.
@@ -86,7 +86,7 @@ curios:
   kind: person
   skills:
   - [Leadership, tells him that every good fighter has lost once, Talk]
-  - [Doctor, cools his black eye and sets his sore jaw, Work]
+  - [Doctor, cools his black eye and sets his sore jaw, Reach]
   holds: [recruit]
   rooms: [Road of broken trees, Muddy washing stream]
   after: He sits up on the log with a wide grin and one arm flexed, the crushed crown thrown on the ground.

@@ -168,7 +168,7 @@ curios:
   concept: A small green river dragon on the path, a big fishhook stuck in its lip, thrashing about and biting everyone who passes.
   kind: animal
   skills:
-  - [Doctor, pulls the hook out with one quick turn, Work]
+  - [Doctor, pulls the hook out with one quick turn, Reach]
   - [Animal Handling, "holds its nose, calms it and draws the hook out", Work]
   holds: ["danger: one injury"]
   rooms: ["River god's cave", "Boat haulers' path", Dragon boat shed]
@@ -177,7 +177,7 @@ curios:
   concept: "A broad orc ferrywoman before her big bamboo raft, set up on its edge right across the way, one hand held out for a coin."
   kind: person
   skills:
-  - [Roguery, pays her with a coin on a thread, Work]
+  - [Roguery, pays her with a coin on a thread, Reach]
   - [Leadership, "hires her as the company's own ferrywoman for the day", Talk]
   holds: ["danger: the quest ends"]
   rooms: [Rope ferry landing, "Bird fishers' bank", Chain bridge narrows]

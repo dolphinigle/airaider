@@ -68,7 +68,7 @@ curios:
   concept: A big red chest with three heavy padlocks, so full that gold coins stick out of the slot in its lid.
   kind: thing
   skills:
-  - [Roguery, picks the three padlocks, Work]
+  - [Roguery, picks the three padlocks, Reach]
   - [Smithing, knocks the three padlocks off with a hammer, Work]
   holds: [gold]
   rooms: [Tribute counting room, Town hall]
@@ -125,7 +125,7 @@ curios:
   concept: A small golden dragon with ruby eyes on a round table, a ring of little silver bells tied around it.
   kind: thing
   skills:
-  - [Roguery, lifts it out so gently that no bell rings, Work]
+  - [Roguery, lifts it out so gently that no bell rings, Reach]
   - [Magic, holds every bell still with a spell and takes it, Attack]
   holds: [valuable item]
   rooms: [Tribute wagon yard, Town hall]
@@ -134,7 +134,7 @@ curios:
   concept: A big clay pot of green burn ointment on a stool, with a basket of clean bandages beside it.
   kind: thing
   skills:
-  - [Doctor, "treats everyone's burns and wounds with it", "Work, then all Rest"]
+  - [Doctor, "treats everyone's burns and wounds with it", "Reach, then all Rest"]
   - [Nature, stirs in cooling leaves and gives everyone some, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Roofless tavern, Fire bucket square]

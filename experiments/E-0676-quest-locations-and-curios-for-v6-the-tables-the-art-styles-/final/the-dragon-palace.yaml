@@ -98,7 +98,7 @@ curios:
   concept: A red silk robe on a golden stand, one of its long sleeves hanging straight down with a small locked box in it.
   kind: thing
   skills:
-  - [Roguery, slides the box out of the sleeve like a card player, Work]
+  - [Roguery, slides the box out of the sleeve like a card player, Reach]
   - [Tailoring, opens the seam of the sleeve and sews it up again, Work]
   holds: [loot box]
   rooms: [Gallery of dragon lords, Golden coin bedroom]
@@ -171,7 +171,7 @@ curios:
   concept: An orc woman in a barber's apron beside an empty chair, squinting hard and snapping with giant scissors at everything that moves.
   kind: person
   skills:
-  - [Doctor, tests her eyes and gives her the right pair of glasses, Work]
+  - [Doctor, tests her eyes and gives her the right pair of glasses, Reach]
   - [Smithing, bends a wire frame for two lenses and sets it on her nose, Work]
   holds: ["danger: one injury"]
   rooms: [Royal dressing room, Dragon-mouth kitchen]

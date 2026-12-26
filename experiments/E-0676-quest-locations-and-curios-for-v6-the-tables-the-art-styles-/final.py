@@ -22,6 +22,7 @@ def check(d):
     for q in Q:
         if len(set(q['rooms'])) < 2 or not set(q['rooms']) <= {r['name'] for r in R if 'curio' in r['holds']}: bad.append(f"{q['name']}: rooms")
         for s, how, pose in q['skills']:
+            if s in ('Doctor', 'Roguery') and pose.startswith('Work'): bad.append(f"{q['name']}: {s} reaches (Reach), its Work pictures have a second person")
             if s not in SKILLS or pose not in C.POSES or q['kind'] not in C.POSES[pose] or q['kind'] not in C.ONLY.get(s, (q['kind'],)): bad.append(f"{q['name']}: {s} ({pose})")
         if len(q['concept'].split()) > 30: bad.append(f"{q['name']}: long concept")
     for x in R + Q:

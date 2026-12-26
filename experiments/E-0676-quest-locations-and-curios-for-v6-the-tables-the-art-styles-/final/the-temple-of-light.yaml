@@ -77,7 +77,7 @@ curios:
   concept: A blindfolded marble woman holding out golden scales, with a small iron-bound treasure box in one pan and a stone in the other.
   kind: thing
   skills:
-  - [Roguery, swaps the box for a stone so fast that the scales never move, Work]
+  - [Roguery, swaps the box for a stone so fast that the scales never move, Reach]
   - [Mining, cuts a stone to just the right weight and swaps it for the box, Work]
   holds: [loot box]
   rooms: [Hall of pillars, Dark punishment room]
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, "opens the holy light to everyone, sinners too", "Work, then all Rest"]
-  - [Doctor, lays one after the other in the light until every wound is closed, "Work, then all Rest"]
+  - [Doctor, lays one after the other in the light until every wound is closed, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Dark punishment room, Hall of pillars]
   after: The stone step is bare, and the light is gone.

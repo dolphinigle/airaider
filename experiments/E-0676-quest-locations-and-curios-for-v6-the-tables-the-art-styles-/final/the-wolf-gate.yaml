@@ -68,7 +68,7 @@ curios:
   concept: A big iron-bound treasure chest with deep tooth marks all over it, gold coins shining through a hole bitten in its side.
   kind: thing
   skills:
-  - [Roguery, picks the lock in no time, Work]
+  - [Roguery, picks the lock in no time, Reach]
   - [Smithing, knocks the pins out of its hinges, Work]
   holds: [gold]
   rooms: [Hide-hung market hall, Broken round tower]
@@ -179,7 +179,7 @@ curios:
   concept: A stone doorway carved like a wolf's mouth, its two rows of long stone teeth shut tight.
   kind: thing
   skills:
-  - [Doctor, "presses on the right spot of the jaw, as with any patient, and it opens", Work]
+  - [Doctor, "presses on the right spot of the jaw, as with any patient, and it opens", Reach]
   - [Lore, "has read of the hidden lever under its lip, and pulls it", Work]
   holds: ["danger: the quest ends"]
   rooms: [Ivy stair lane, Broken town wall, Broken round tower]

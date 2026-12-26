@@ -127,7 +127,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, ties the red ribbons around a plain green bottle and swaps the two, Work]
-  - [Roguery, swaps it for a plain green bottle in one quick move, Work]
+  - [Roguery, swaps it for a plain green bottle in one quick move, Reach]
   holds: [valuable item]
   rooms: [Red warship harbour, Red sail loft]
   after: A plain green bottle with red ribbons stands in its place.
@@ -138,7 +138,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, fills the buns with meat and hands everyone two, "Work, then all Rest"]
-  - [Doctor, "warms everyone's stiff backs in the steam and shares out the buns", "Work, then all Rest"]
+  - [Doctor, "warms everyone's stiff backs in the steam and shares out the buns", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Plank bending shed, Timber pond]
   after: The long steam box is empty, with only a last thin wisp of steam.

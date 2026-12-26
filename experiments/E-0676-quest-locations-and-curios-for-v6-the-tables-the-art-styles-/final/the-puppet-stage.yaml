@@ -79,7 +79,7 @@ curios:
   concept: "A magician's table with three big golden cups sliding around by themselves, the corner of a small locked box under one of them."
   kind: thing
   skills:
-  - [Roguery, "knows the trick, tips the cups over at the right moment and grabs the box", Work]
+  - [Roguery, "knows the trick, tips the cups over at the right moment and grabs the box", Reach]
   - [Ranged, knocks all three cups over with quick shots, Attack]
   holds: [loot box]
   rooms: [Crowded backstage, Painted castle stage]
@@ -135,7 +135,7 @@ curios:
   kind: person
   skills:
   - [Leadership, "sits the whole squad down around him, and he feeds everyone and cheers them up", Talk]
-  - [Doctor, "bandages everyone together with him, between two jokes", Work]
+  - [Doctor, "bandages everyone together with him, between two jokes", Reach]
   holds: [heals the squad]
   rooms: [Crowded backstage, Under the stage]
   after: He sits on the trunk laughing with his head thrown back, the tray empty and the bandages used up.
@@ -144,7 +144,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, snips all their threads with sharp scissors, Work]
-  - [Roguery, pulls out the one thread that holds them both up, Work]
+  - [Roguery, pulls out the one thread that holds them both up, Reach]
   holds: [next fight easier]
   rooms: [Orchestra pit, Painted castle stage]
   after: Both puppets lie under the stand in a heap of loose arms, legs and heads.

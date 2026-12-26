@@ -70,7 +70,7 @@ curios:
   kind: person
   skills:
   - [Negotiation, "asks him for change again and again, until he has handed out the whole bowl", Talk]
-  - [Roguery, pays with a painted wooden coin and gets the whole bowl as change, Work]
+  - [Roguery, pays with a painted wooden coin and gets the whole bowl as change, Reach]
   holds: [gold]
   rooms: [Bathhouse front, Changing hall]
   after: "He sits there with the same polite smile, and the bowl in front of him is empty."
@@ -87,7 +87,7 @@ curios:
   concept: "A wolfkin woman with a rope and an ice axe, white with frost and shivering on a rock, who came to free her brother."
   kind: person
   skills:
-  - [Doctor, rubs her hands and feet warm and wraps her in a blanket, Work]
+  - [Doctor, rubs her hands and feet warm and wraps her in a blanket, Reach]
   - [Leadership, gives her a blanket and promises that they will free her brother together, Talk]
   holds: [recruit]
   rooms: [Snowy bath road, Hot spring]
@@ -134,7 +134,7 @@ curios:
   concept: "A marble bench with a rolled towel, a row of smooth hot stones and a few bottles of oil on it."
   kind: thing
   skills:
-  - [Doctor, "loosens everyone's stiff backs and binds their wounds", "Work, then all Rest"]
+  - [Doctor, "loosens everyone's stiff backs and binds their wounds", "Reach, then all Rest"]
   - [Survival, "lays the hot stones on everyone's sore muscles, as mountain folk do", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Massage room, Cold pool]

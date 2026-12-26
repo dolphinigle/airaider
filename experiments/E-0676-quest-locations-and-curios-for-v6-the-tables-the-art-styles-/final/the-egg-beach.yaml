@@ -97,7 +97,7 @@ curios:
   concept: A waist-high heap of round speckled eggs, with a small iron box lying among them.
   kind: thing
   skills:
-  - [Roguery, draws the box out without one egg rolling away, Work]
+  - [Roguery, draws the box out without one egg rolling away, Reach]
   - [Crafting, props the eggs up with driftwood and pulls the box out, Work]
   holds: [loot box]
   rooms: [Dunes full of holes, Wet sand tunnel]
@@ -107,7 +107,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, cuts the wings off along their seams and rolls them in cloth, Work]
-  - [Doctor, cuts the wings off cleanly at the joints, Work]
+  - [Doctor, cuts the wings off cleanly at the joints, Reach]
   holds: [material]
   rooms: [Quiet egg bay, White sea pillars]
   after: Only the long blue body of the dragonfly is left, without its wings.

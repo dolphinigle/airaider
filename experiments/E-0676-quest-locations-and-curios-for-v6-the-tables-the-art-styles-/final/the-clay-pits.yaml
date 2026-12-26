@@ -129,7 +129,7 @@ curios:
   kind: thing
   skills:
   - [Lore, "says the word that stops it from biting, and takes the plate out", Work]
-  - [Roguery, slips the plate out with two quick fingers, Work]
+  - [Roguery, slips the plate out with two quick fingers, Reach]
   holds: [valuable item]
   rooms: [Edge of grey pits, Clay washing channels]
   after: The golem kneels there with its mouth wide open and nothing on its tongue.

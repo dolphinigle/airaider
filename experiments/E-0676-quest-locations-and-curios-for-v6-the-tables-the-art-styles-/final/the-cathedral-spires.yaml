@@ -79,7 +79,7 @@ curios:
   kind: thing
   skills:
   - [Lore, "knows that no prayer is that long, and finds the hidden catch", Work]
-  - [Roguery, picks the lock of the clasp with a candle hook, Work]
+  - [Roguery, picks the lock of the clasp with a candle hook, Reach]
   holds: [loot box]
   rooms: [Star chapel, Dark church]
   after: The great book lies open on the eagle, with a deep square hole cut into its pages.
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, "says a prayer, and the coloured light closes everyone's wounds", "Work, then all Rest"]
-  - [Doctor, sits everyone in the right colour and binds their wounds, "Work, then all Rest"]
+  - [Doctor, sits everyone in the right colour and binds their wounds, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Star chapel, Coloured window wall]
   after: The tall lamp has gone out, and its glass is dark.

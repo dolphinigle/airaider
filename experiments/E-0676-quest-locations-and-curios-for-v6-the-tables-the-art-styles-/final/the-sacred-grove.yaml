@@ -89,7 +89,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, snips the wire of the strings with pliers, Work]
-  - [Roguery, lifts the strings off without one clink, Work]
+  - [Roguery, lifts the strings off without one clink, Reach]
   holds: [gold]
   rooms: [Two gate oaks, Trees with faces]
   after: The wooden badger sits there with a bare neck.
@@ -134,7 +134,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, "scratches its ears until it hums, and its light heals everyone who leans on it", Work]
-  - [Doctor, presses its healing moss gently onto everyone's wounds, Work]
+  - [Doctor, presses its healing moss gently onto everyone's wounds, Reach]
   holds: [heals the squad]
   rooms: [Fern gully, Hollow of lights]
   after: It sleeps with a smile, its light gone out and white daisies open all over its back.
@@ -161,7 +161,7 @@ curios:
   concept: A druid woman with a crooked crown of leaves, sitting beside a wine jug and singing so loudly that the spirits wake up.
   kind: person
   skills:
-  - [Doctor, "gives her bitter drops for a clear head, and she goes quiet", Work]
+  - [Doctor, "gives her bitter drops for a clear head, and she goes quiet", Reach]
   - [Cooking, stirs her a salty broth against the drink, Work]
   holds: ["danger: next fight harder"]
   rooms: ["Druids' moss huts", Willow tent]

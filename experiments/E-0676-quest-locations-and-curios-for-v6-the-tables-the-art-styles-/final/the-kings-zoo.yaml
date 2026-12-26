@@ -70,7 +70,7 @@ curios:
   kind: thing
   skills:
   - [Melee, knocks the little door open with one blow, Attack]
-  - [Roguery, picks the lock of the little door, Work]
+  - [Roguery, picks the lock of the little door, Reach]
   holds: [gold]
   rooms: [Golden zoo gate, "King's viewing pavilion"]
   after: The little door in the front of the box hangs open, and the box is empty.
@@ -78,7 +78,7 @@ curios:
   concept: A fat grey hippo with its mouth wide open, a small iron box stuck between its big teeth.
   kind: animal
   skills:
-  - [Doctor, "wiggles the box loose gently, like a bad tooth", Work]
+  - [Doctor, "wiggles the box loose gently, like a bad tooth", Reach]
   - [Smithing, pulls the box out with long tongs, Work]
   holds: [loot box]
   rooms: [Hippo bath, Elephant house]
@@ -142,7 +142,7 @@ curios:
   concept: A huge lion with three feathered sleeping darts in its bottom, yawning widely and hardly able to stay on its feet.
   kind: animal
   skills:
-  - [Doctor, knows the right dose and gives it one more dart, Work]
+  - [Doctor, knows the right dose and gives it one more dart, Reach]
   - [Alchemy, holds a bottle of sleeping medicine under its nose, Work]
   holds: [next fight easier]
   rooms: [Animal kitchen, Elephant house, Unicorn stable]
@@ -179,7 +179,7 @@ curios:
   concept: "An enormous spotted python lying in coils higher than a person between two posts, a thick bulge in its middle, too full to move."
   kind: animal
   skills:
-  - [Doctor, "gives it a spoonful of stomach drops, and it crawls aside", Work]
+  - [Doctor, "gives it a spoonful of stomach drops, and it crawls aside", Reach]
   - [Animal Handling, rubs its belly until it burps and crawls aside, Work]
   holds: ["danger: the quest ends"]
   rooms: ["King's viewing pavilion", Hippo bath, Row of broken cages]

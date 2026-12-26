@@ -67,7 +67,7 @@ curios:
   concept: An iron safe, sagged and crooked like a melted candle, its door stuck fast and gold coins shining through a hole in its side.
   kind: thing
   skills:
-  - [Roguery, fishes the coins out through the hole with a bent wire, Work]
+  - [Roguery, fishes the coins out through the hole with a bent wire, Reach]
   - [Smithing, widens the hole with a chisel and shakes the coins out, Work]
   holds: [gold]
   rooms: [Broken bank, Street of flat houses]
@@ -132,7 +132,7 @@ curios:
   concept: A small stone fountain, half melted, with clear cold water still running into its round basin.
   kind: thing
   skills:
-  - [Doctor, "washes and cools everyone's burns and wounds", "Work, then all Rest"]
+  - [Doctor, "washes and cools everyone's burns and wounds", "Reach, then all Rest"]
   - [Spirit, "blesses the water, so that it closes every wound", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Wilted lamp square, Avenue of melted heroes]

@@ -69,7 +69,7 @@ curios:
   concept: A black cello case standing upright on its foot, so full that gold coins are squeezing out beside its lock.
   kind: thing
   skills:
-  - [Roguery, picks the lock with a hairpin, Work]
+  - [Roguery, picks the lock with a hairpin, Reach]
   - [Ranged, shoots the lock off, Attack]
   holds: [gold]
   rooms: [Shell stage, "Dancers' practice hall"]
@@ -144,7 +144,7 @@ curios:
   concept: A golden harp playing by itself, magic light streaming from its strings into a row of fairy shields and swords, which shine ever brighter.
   kind: thing
   skills:
-  - [Doctor, snips its strings one by one like stitches, Work]
+  - [Doctor, snips its strings one by one like stitches, Reach]
   - [Survival, "cuts its strings, which make good snares", Work]
   holds: [next fight easier]
   rooms: [Shell stage, "Dancers' practice hall", Feather cloak room]
@@ -163,7 +163,7 @@ curios:
   kind: person
   skills:
   - [Leadership, tells him that the concert does not begin for another hour, Talk]
-  - [Roguery, secretly turns his pocket watch back by an hour, Work]
+  - [Roguery, secretly turns his pocket watch back by an hour, Reach]
   holds: ["danger: next fight harder"]
   rooms: [Shell stage, White lake stairs, Birch path to the lake]
   after: "He has put his stick under his arm and looks impatiently at his golden pocket watch, two plain white swans beside him."

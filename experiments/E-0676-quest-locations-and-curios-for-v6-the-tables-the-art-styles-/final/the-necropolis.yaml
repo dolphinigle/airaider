@@ -78,7 +78,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, lifts the tiny door off its rusty hinges, Work]
-  - [Roguery, picks the tiny lock with a hairpin, Work]
+  - [Roguery, picks the tiny lock with a hairpin, Reach]
   holds: [loot box]
   rooms: [Street of tombs, Lane of stone drawers]
   after: The tiny door is open, and there is nothing behind it.
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Nature, picks the herbs and brews a strong tea for everyone, "Work, then all Rest"]
-  - [Doctor, "presses the fresh leaves on everyone's wounds and binds them", "Work, then all Rest"]
+  - [Doctor, "presses the fresh leaves on everyone's wounds and binds them", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Veiled lady square, Fallen quarter]
   after: Only bare earth and short cut stems are left on the grave.
@@ -179,7 +179,7 @@ curios:
   concept: "A skeleton gatekeeper in an old blue uniform before a closed iron gate full of skulls, shaking its head, for only the dead may pass."
   kind: person
   skills:
-  - [Doctor, writes a death certificate for everyone, Work]
+  - [Doctor, writes a death certificate for everyone, Reach]
   - [Cooking, powders everyone with flour until they look dead enough, Work]
   holds: ["danger: the quest ends"]
   rooms: [Gate of the dead city, Lane of stone drawers, Yard of angels]

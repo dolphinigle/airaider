@@ -68,7 +68,7 @@ curios:
   kind: thing
   skills:
   - [Melee, breaks the front open with one blow, Attack]
-  - [Roguery, picks the lock at its side, Work]
+  - [Roguery, picks the lock at its side, Reach]
   holds: [gold]
   rooms: [Cathedral front, Great nave]
   after: Its front hangs open, and the box is empty.
@@ -86,7 +86,7 @@ curios:
   concept: A woman in dented silver armour, sitting on a church bench with a bleeding arm and her head bowed.
   kind: person
   skills:
-  - [Doctor, cleans the wound and bandages her arm, Work]
+  - [Doctor, cleans the wound and bandages her arm, Reach]
   - [Leadership, "tells her that the cathedral will be free tonight, while her arm is bandaged", Talk]
   holds: [recruit]
   rooms: [Baptism chapel, Barred side chapels]

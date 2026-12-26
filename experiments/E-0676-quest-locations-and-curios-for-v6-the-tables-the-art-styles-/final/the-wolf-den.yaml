@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, seasons the broth and fills a cup for everyone, "Work, then all Rest"]
-  - [Doctor, "binds everyone's wounds and gives them hot broth for new blood", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and gives them hot broth for new blood", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: ["Wolf trainer's camp", Root cave]
   after: The pot is empty over cold ashes, and the cups are stacked inside it.
@@ -171,7 +171,7 @@ curios:
   concept: A huge brown wolf on the path, a long thorn in its lifted paw, snapping at everyone who passes.
   kind: animal
   skills:
-  - [Doctor, pulls the thorn out and cleans the paw, Work]
+  - [Doctor, pulls the thorn out and cleans the paw, Reach]
   - [Animal Handling, "calms it, holds its muzzle and pulls the thorn out", Work]
   holds: ["danger: one injury"]
   rooms: [Root cave, Rubbing pillars, Bone tunnel]

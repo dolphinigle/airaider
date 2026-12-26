@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, "seasons the meat and fills everyone's bowl", "Work, then all Rest"]
-  - [Doctor, "binds everyone's wounds and gives them the strong hot broth", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and gives them the strong hot broth", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Steppe river bend, Saddle wrestling ring]
   after: The can is empty except for the stones, and the fire is out.

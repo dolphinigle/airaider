@@ -124,7 +124,7 @@ curios:
   concept: A model of the dam in shining silver, under a glass dome on a small round table.
   kind: thing
   skills:
-  - [Roguery, "lifts the glass and takes the silver out without a sound", Work]
+  - [Roguery, "lifts the glass and takes the silver out without a sound", Reach]
   - [Magic, "lifts the glass with a spell and lets the silver float out", Attack]
   holds: [valuable item]
   rooms: ["Workers' break room", Pump hall]
@@ -179,7 +179,7 @@ curios:
   concept: "An iron turnstile closing the whole way between two posts, joined to a big brass time clock with a red lamp on top."
   kind: thing
   skills:
-  - [Roguery, feeds the clock a playing card with a few holes in it, Work]
+  - [Roguery, feeds the clock a playing card with a few holes in it, Reach]
   - [Artistry, "draws a worker's card so well that the clock stamps it", Work]
   holds: ["danger: the quest ends"]
   rooms: [Road on the dam, Sluice gates, Pump hall]

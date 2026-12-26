@@ -144,7 +144,7 @@ curios:
   kind: person
   skills:
   - [Ranged, shoots the rope through with one arrow, Attack]
-  - [Roguery, undoes the tight knots behind her back, Work]
+  - [Roguery, undoes the tight knots behind her back, Reach]
   holds: [recruit]
   rooms: ["Witch hunters' camp", Horseshoe trees]
   after: She stands on the firewood with both arms in the air, laughing, the ropes at her feet.
@@ -182,7 +182,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, sorts out all the good kitchen herbs and packs them up, Work]
-  - [Doctor, knows which herbs are medicine and ties them into bundles, Work]
+  - [Doctor, knows which herbs are medicine and ties them into bundles, Reach]
   holds: [goods]
   rooms: [Pumpkin garden, Crooked huts]
   after: The rack is bare except for a few dry leaves.

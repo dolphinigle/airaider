@@ -86,7 +86,7 @@ curios:
   concept: A dragonkin woman in a smart blue officer's coat, tied to a wooden post with thick rope, and very angry about it.
   kind: person
   skills:
-  - [Roguery, knows the smugglers' knots and opens them all, Work]
+  - [Roguery, knows the smugglers' knots and opens them all, Reach]
   - [Tailoring, cuts through the ropes with big scissors, Work]
   holds: [recruit]
   rooms: [Rope shaft, Dripping cave]
@@ -133,7 +133,7 @@ curios:
   concept: An open crate packed with straw, brown medicine bottles and rolled bandages.
   kind: thing
   skills:
-  - [Doctor, treats everyone's wounds with the right medicine, "Work, then all Rest"]
+  - [Doctor, treats everyone's wounds with the right medicine, "Reach, then all Rest"]
   - [Alchemy, mixes the best bottles into a healing drink for everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Crate tunnel, "Smugglers' bunks"]
@@ -160,7 +160,7 @@ curios:
   concept: A miserable man with a swollen cheek tied up in a cloth, a big shell horn in his hands to call the others.
   kind: person
   skills:
-  - [Doctor, pulls the bad tooth out, Work]
+  - [Doctor, pulls the bad tooth out, Reach]
   - [Spirit, takes the pain away with a blessing, Attack]
   holds: ["danger: next fight harder"]
   rooms: [Seaweed cave mouth, Rope shaft]

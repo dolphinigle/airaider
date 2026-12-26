@@ -90,7 +90,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, breaks its brass locks with a chisel, Work]
-  - [Roguery, opens its three locks with a hairpin, Work]
+  - [Roguery, opens its three locks with a hairpin, Reach]
   holds: [gold]
   rooms: ["Lawyers' wooden booths", "Judges' dining room"]
   after: The giant book stands wide open, and it is hollow and empty.
@@ -136,7 +136,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, warms up the sauce and serves everyone a huge plateful, "Work, then all Rest"]
-  - [Doctor, "orders two helpings and an hour's rest for everyone", "Work, then all Rest"]
+  - [Doctor, "orders two helpings and an hour's rest for everyone", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: ["Judges' dining room", Jury room]
   after: There is only a puddle of yellow sauce left on the silver dish.

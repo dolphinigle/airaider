@@ -79,7 +79,7 @@ curios:
   kind: person
   skills:
   - [Tailoring, "sews her a soft cushion for her feet, and gets the box for it", Work]
-  - [Doctor, rubs her sore feet and lays them on a cushion instead, Work]
+  - [Doctor, rubs her sore feet and lays them on a cushion instead, Reach]
   holds: [loot box]
   rooms: [Cellar with a hole, Joined cellars]
   after: She knits on with a smile, her feet up on a soft cushion.
@@ -126,7 +126,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, puts a proper cheese knife in its place, Work]
-  - [Roguery, "swaps it for a kitchen knife, so that nobody notices", Work]
+  - [Roguery, "swaps it for a kitchen knife, so that nobody notices", Reach]
   holds: [valuable item]
   rooms: [Secret meeting room, Old town crypt]
   after: A plain kitchen knife sticks in the cheese in its place.
@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Survival, shares it out fairly and lets everyone rest a while, "Work, then all Rest"]
-  - [Doctor, "binds everyone's wounds and makes them eat two helpings", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and makes them eat two helpings", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Cellar with a hole, Joined cellars]
   after: The huge bowl is empty, with a stack of used plates beside it.

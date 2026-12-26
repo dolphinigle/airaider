@@ -70,7 +70,7 @@ curios:
   concept: A big bowl heaped with gold coins on a small table, a sly dragonkin fortune teller behind it, holding out cards for a game.
   kind: person
   skills:
-  - [Roguery, "swaps her marked cards for others and wins the whole bowl", Work]
+  - [Roguery, "swaps her marked cards for others and wins the whole bowl", Reach]
   - [Lore, "shows her that all her cards are the same, and she pays for silence", Talk]
   holds: [gold]
   rooms: ["Fortune teller's tent", Street of silk tents]
@@ -137,7 +137,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, "seasons the soup, boils fresh noodles and serves everyone", "Work, then all Rest"]
-  - [Doctor, stirs in ginger and healing roots and serves everyone, "Work, then all Rest"]
+  - [Doctor, stirs in ginger and healing roots and serves everyone, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Shadow theatre, Bridge of little shops]
   after: The pot is empty and has stopped steaming, and the bowls stand there used and dirty.

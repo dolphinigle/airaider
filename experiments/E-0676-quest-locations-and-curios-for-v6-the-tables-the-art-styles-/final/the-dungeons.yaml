@@ -70,7 +70,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, unpicks the tight leather lacing at the top, Work]
-  - [Roguery, "knows how prisoners hide their money, and finds the way in", Work]
+  - [Roguery, "knows how prisoners hide their money, and finds the way in", Reach]
   holds: [gold]
   rooms: [Ball and chain store, Scratched cell]
   after: The wooden leg stands there open at the top, with nothing in it.
@@ -125,7 +125,7 @@ curios:
   concept: A big glass jar of fat black leeches on a small table, with a diamond ring shining at the bottom.
   kind: thing
   skills:
-  - [Doctor, "knows how to handle leeches, and picks the ring out from between them", Work]
+  - [Doctor, "knows how to handle leeches, and picks the ring out from between them", Reach]
   - [Nature, "knows that leeches flee from salt, and takes the ring out", Work]
   holds: [valuable item]
   rooms: [Ball and chain store, Standing cells]
@@ -170,7 +170,7 @@ curios:
   concept: A huge roaring ogre with a long rusty nail in his foot, swinging the iron ball on his chain right across the path.
   kind: person
   skills:
-  - [Doctor, pulls the nail out and treats the sore foot, Work]
+  - [Doctor, pulls the nail out and treats the sore foot, Reach]
   - [Smithing, pulls the nail out with long pincers, Work]
   holds: ["danger: one injury"]
   rooms: [Treadwheel hall, Scratched cell]
@@ -179,7 +179,7 @@ curios:
   concept: A thick wooden door in its stone frame, held shut by nine iron bolts that all end in one big lock.
   kind: thing
   skills:
-  - [Roguery, "picks the big lock, and all nine bolts slide back", Work]
+  - [Roguery, "picks the big lock, and all nine bolts slide back", Reach]
   - [Melee, knocks the big lock off with one heavy blow, Attack]
   holds: ["danger: the quest ends"]
   rooms: [Arrivals hall, Rope workshop, Row of cells]

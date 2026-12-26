@@ -123,7 +123,7 @@ curios:
   concept: A golden cup full of wine in the middle of three turning brass rings on a stand, so that it always stays upright.
   kind: thing
   skills:
-  - [Roguery, reaches between the turning rings at the right moment, Work]
+  - [Roguery, reaches between the turning rings at the right moment, Reach]
   - [Smithing, unscrews the rings one by one and puts them back, Work]
   holds: [valuable item]
   rooms: [Tied-down dining room, Stone vein corridor]
@@ -132,7 +132,7 @@ curios:
   concept: A steaming copper urn with a tap, cups on hooks around it and a basket of ginger roots, for everybody who feels seasick.
   kind: thing
   skills:
-  - [Doctor, gives everyone hot tea for the stomach and binds their wounds, "Work, then all Rest"]
+  - [Doctor, gives everyone hot tea for the stomach and binds their wounds, "Reach, then all Rest"]
   - [Nature, "adds honey and strong herbs, and fills a cup for everyone", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Swaying courtyard, Cargo hatch room]
@@ -169,7 +169,7 @@ curios:
   concept: A stone leg in an iron frame, twice as high as a person, kicking right across the way again and again.
   kind: thing
   skills:
-  - [Doctor, taps it on just the right spot below the knee, Work]
+  - [Doctor, taps it on just the right spot below the knee, Reach]
   - [Melee, knocks the pin out of its hip with one blow, Attack]
   holds: ["danger: one injury"]
   rooms: [Foot of the fortress, Lever and gear room, Throwing arm deck]

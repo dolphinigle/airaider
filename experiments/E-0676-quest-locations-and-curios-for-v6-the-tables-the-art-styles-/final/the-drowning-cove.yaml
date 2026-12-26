@@ -89,7 +89,7 @@ curios:
   concept: A dragonkin man with blue scales and a torn shirt, chained to a sea rock by his wrists, with seaweed on his horns.
   kind: person
   skills:
-  - [Roguery, picks the locks of his chains, Work]
+  - [Roguery, picks the locks of his chains, Reach]
   - [Melee, breaks the chains with one hard blow, Attack]
   holds: [recruit]
   rooms: [Black beach, Tide pools]
@@ -156,7 +156,7 @@ curios:
   concept: A rusty hand pump on a stone trough, spurting bubbling black water and stinking yellow fumes right across the way.
   kind: thing
   skills:
-  - [Doctor, "cleans the water with lime and charcoal, as in times of plague", Work]
+  - [Doctor, "cleans the water with lime and charcoal, as in times of plague", Reach]
   - [Spirit, blesses the water until it is pure, Attack]
   holds: ["danger: everyone is hurt"]
   rooms: [Cliff steps, "Row of ship's bells"]
@@ -167,7 +167,7 @@ curios:
   kind: person
   skills:
   - [Artistry, "drums along with him, slower and slower, until he nods off", Work]
-  - [Doctor, rubs his tired shoulders until he falls asleep, Work]
+  - [Doctor, rubs his tired shoulders until he falls asleep, Reach]
   holds: ["danger: next fight harder"]
   rooms: [Drowned statues, Split ship]
   after: He sleeps with his head and arms on the drum, and the tentacle is gone.

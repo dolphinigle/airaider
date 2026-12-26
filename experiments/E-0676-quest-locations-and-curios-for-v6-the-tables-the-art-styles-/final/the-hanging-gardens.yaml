@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, cuts up a great fruit salad for everyone, "Work, then all Rest"]
-  - [Doctor, gives everyone the fruits that close wounds, "Work, then all Rest"]
+  - [Doctor, gives everyone the fruits that close wounds, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Flower market, High garden balcony]
   after: Only stones, skins and bare stalks are left in the golden bowl.

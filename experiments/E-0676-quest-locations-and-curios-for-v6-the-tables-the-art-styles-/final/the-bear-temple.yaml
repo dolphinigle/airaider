@@ -81,7 +81,7 @@ curios:
   kind: thing
   skills:
   - [Ranged, "shoots through its string, and the box falls", Attack]
-  - [Roguery, cuts it down without making a single bell ring, Work]
+  - [Roguery, cuts it down without making a single bell ring, Reach]
   holds: [loot box]
   rooms: [Paw-print road, Bear gate]
   after: The ribbons and bells still hang in the tree, and the box is gone.
@@ -138,7 +138,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, "blesses the water, and it closes everyone's wounds", "Work, then all Rest"]
-  - [Doctor, "washes everyone's wounds in the warm water and binds them", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds in the warm water and binds them", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Green pool court, Roofless pillar hall]
   after: The bear's mouth is dry, and the bowl below it is empty.

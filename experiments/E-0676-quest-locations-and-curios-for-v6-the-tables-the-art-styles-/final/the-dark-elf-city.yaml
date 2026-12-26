@@ -107,7 +107,7 @@ curios:
   kind: thing
   skills:
   - [Alchemy, draws the venom off into small bottles and seals them, Work]
-  - [Doctor, "draws it up with a glass needle, for a drop of it can heal too", Work]
+  - [Doctor, "draws it up with a glass needle, for a drop of it can heal too", Reach]
   holds: [material]
   rooms: [Caged poison garden, Poison shop]
   after: The spider bottle is uncorked, clear and empty.
@@ -134,7 +134,7 @@ curios:
   concept: A black cabinet with open doors and rows of little white bottles, one against every poison in the city.
   kind: thing
   skills:
-  - [Doctor, gives everyone the right drops and cleans their wounds, "Work, then all Rest"]
+  - [Doctor, gives everyone the right drops and cleans their wounds, "Reach, then all Rest"]
   - [Alchemy, mixes a strengthening drink for everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Poison shop, Caged poison garden]

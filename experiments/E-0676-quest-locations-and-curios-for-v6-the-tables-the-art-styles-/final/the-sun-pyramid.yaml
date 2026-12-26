@@ -87,7 +87,7 @@ curios:
   concept: A dazed wolfkin man with a golden cup, tied to a painted chair with flower garlands, a big sacrifice knife lying ready beside him.
   kind: person
   skills:
-  - [Doctor, gives him bitter drops against the drink that made him so happy, Work]
+  - [Doctor, gives him bitter drops against the drink that made him so happy, Reach]
   - [Leadership, tells him plainly what he has been chosen for, Talk]
   holds: [recruit]
   rooms: [Pyramid terrace, Sacrifice well]
@@ -96,7 +96,7 @@ curios:
   concept: An elf man badly wrapped in bandages, standing stiff like a mummy, with a sack of stolen gold cups behind his back.
   kind: person
   skills:
-  - [Doctor, "feels his pulse, and mummies have none", Work]
+  - [Doctor, "feels his pulse, and mummies have none", Reach]
   - [Intimidation, roars in his ear so suddenly that he jumps and drops the sack, Angry]
   holds: [captive]
   rooms: [Painted passage, "Mummy makers' room"]
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, cuts the linen into good bandages for everyone, "Work, then all Rest"]
-  - [Doctor, "cleans everyone's wounds with the oil and bandages them", "Work, then all Rest"]
+  - [Doctor, "cleans everyone's wounds with the oil and bandages them", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Sacrifice well, Mud-brick village]
   after: The table is bare except for a few empty jars.

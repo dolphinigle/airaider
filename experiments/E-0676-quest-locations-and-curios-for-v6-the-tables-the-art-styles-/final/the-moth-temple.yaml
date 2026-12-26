@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Nature, "picks the ripest flowers, and everyone drinks from them as from cups", "Work, then all Rest"]
-  - [Doctor, "washes everyone's wounds with the cool nectar", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds with the cool nectar", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Moth temple front, Hall of painted wings]
   after: The flowers are cut off, and only the green stems are left in the pot.

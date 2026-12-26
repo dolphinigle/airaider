@@ -80,7 +80,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, "unpicks the canvas from its frame, thread by thread", Work]
-  - [Roguery, bends open the little hooks that hold the canvas, Work]
+  - [Roguery, bends open the little hooks that hold the canvas, Reach]
   holds: [loot box]
   rooms: ["Picture menders' workshop", Round corridor of doors]
   after: The canvas hangs down from the frame, and the space behind it is empty.
@@ -125,7 +125,7 @@ curios:
   concept: A sparkling diamond necklace on a black velvet bust, with red threads and tiny bells stretched around it on four posts.
   kind: thing
   skills:
-  - [Roguery, reaches in between the threads without moving a single bell, Work]
+  - [Roguery, reaches in between the threads without moving a single bell, Reach]
   - [Alchemy, "fills the bells with quick glue, so that they cannot ring", Work]
   holds: [valuable item]
   rooms: [Vault with nine locks, Round corridor of doors]
@@ -134,7 +134,7 @@ curios:
   concept: A white trolley with smelling salts, cold drinks, pillows and bandages, for guests who faint when they hear the price.
   kind: thing
   skills:
-  - [Doctor, gives everyone what they need from it, "Work, then all Rest"]
+  - [Doctor, gives everyone what they need from it, "Reach, then all Rest"]
   - [Nature, "picks out the healing herbs among it, and everyone drinks their juice", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Secret bidders' balcony", Room of counting frames]

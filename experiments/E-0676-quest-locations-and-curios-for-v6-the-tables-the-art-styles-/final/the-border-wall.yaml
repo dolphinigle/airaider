@@ -116,7 +116,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, opens every sewn-up pocket without tearing one, Work]
-  - [Roguery, "knows where smugglers sew their pockets, and empties them all", Work]
+  - [Roguery, "knows where smugglers sew their pockets, and empties them all", Reach]
   holds: [goods]
   rooms: [Passport hall, Seized goods store, Fur coat room]
   after: The coat hangs thin and limp on its stand, all its pockets turned inside out.
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Survival, "feeds the fire, makes tea and dries everyone's socks", "Work, then all Rest"]
-  - [Doctor, "warms everyone's frozen hands and feet slowly, as it must be done", "Work, then all Rest"]
+  - [Doctor, "warms everyone's frozen hands and feet slowly, as it must be done", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Snowy wall top, Cannonball lift, Foot of the wall]
   after: The mouth of the cannon is full of cold ashes, and the tea kettle is empty.

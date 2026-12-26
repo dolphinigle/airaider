@@ -133,7 +133,7 @@ curios:
   concept: A bench cut from one block of pink salt, warm and glowing from the little lamps that burn inside it.
   kind: thing
   skills:
-  - [Doctor, "warms everyone's sore backs on it and binds their wounds", "Work, then all Rest"]
+  - [Doctor, "warms everyone's sore backs on it and binds their wounds", "Reach, then all Rest"]
   - [Survival, lets everyone lie down and breathe the good salt air, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Salt boiling hall, Pickaxe room]
@@ -169,7 +169,7 @@ curios:
   concept: A ragged miner with cracked lips and wild eyes, standing on the path and swinging his pickaxe at everyone who walks by.
   kind: person
   skills:
-  - [Doctor, gives him fresh water in small sips, Work]
+  - [Doctor, gives him fresh water in small sips, Reach]
   - [Spirit, calms his mind with a prayer and fills his cup, Talk]
   holds: ["danger: one injury"]
   rooms: [Green salt lake, Homesick carvings]

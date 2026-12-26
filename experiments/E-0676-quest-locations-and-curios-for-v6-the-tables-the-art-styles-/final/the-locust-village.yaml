@@ -106,7 +106,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, cuts the steely legs off with an iron saw, Work]
-  - [Doctor, cuts the steely legs off cleanly at the joints, Work]
+  - [Doctor, cuts the steely legs off cleanly at the joints, Reach]
   holds: [material]
   rooms: [Pond of drowned locusts, Peeled orchard]
   after: The dead locust lies there without its two long jumping legs.

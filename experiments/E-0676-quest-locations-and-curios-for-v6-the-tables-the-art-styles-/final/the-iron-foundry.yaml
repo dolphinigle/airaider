@@ -77,7 +77,7 @@ curios:
   concept: A small locked box on a big anvil, a heavy iron hammer lying on top of it like a paperweight.
   kind: thing
   skills:
-  - [Roguery, jerks the box out so fast that the hammer only drops on the anvil, Work]
+  - [Roguery, jerks the box out so fast that the hammer only drops on the anvil, Reach]
   - [Athletics, lifts the hammer with one arm and takes the box, Work]
   holds: [loot box]
   rooms: [Hall of giant moulds, Ledge of iron pots]
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, stirs honey into the milk and fills a cup for everyone, "Work, then all Rest"]
-  - [Doctor, "cools everyone's burns with the ice water and gives them milk", "Work, then all Rest"]
+  - [Doctor, "cools everyone's burns with the ice water and gives them milk", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Red ore cave mouth, "Foundry workers' corner"]
   after: The jugs lie empty in the tub, and the ice has melted.

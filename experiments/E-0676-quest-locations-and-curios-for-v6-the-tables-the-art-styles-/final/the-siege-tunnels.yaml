@@ -78,7 +78,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, sniffs at each one and finds the one that does not smell of sausage, Work]
-  - [Roguery, weighs each one in the hand and picks the one worth stealing, Work]
+  - [Roguery, weighs each one in the hand and picks the one worth stealing, Reach]
   holds: [loot box]
   rooms: [Wheelbarrow beds, Bucket chain shaft]
   after: One place in the row of lunch boxes is empty.
@@ -133,7 +133,7 @@ curios:
   kind: thing
   skills:
   - [Athletics, rocks the cart gently until everyone has slept well, "Work, then all Rest"]
-  - [Doctor, lays everyone down in turn and cleans their wounds, "Work, then all Rest"]
+  - [Doctor, lays everyone down in turn and cleans their wounds, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Bucket chain shaft, Timbered tunnel]
   after: The pillows are pressed flat, the quilt hangs out of the cart, and the mug is empty.

@@ -68,7 +68,7 @@ curios:
   concept: A white marble angel holding out a big iron donation box, with gold coins shining behind its bars.
   kind: thing
   skills:
-  - [Roguery, picks the lock at the back of the box, Work]
+  - [Roguery, picks the lock at the back of the box, Reach]
   - [Crafting, "takes out the screws, so that the barred front opens", Work]
   holds: [gold]
   rooms: [White front steps, Tall window aisle]
@@ -79,7 +79,7 @@ curios:
   kind: thing
   skills:
   - [Crafting, drives wedges between the palms until the box slips out, Work]
-  - [Roguery, rubs the box with candle wax and slides it out, Work]
+  - [Roguery, rubs the box with candle wax and slides it out, Reach]
   holds: [loot box]
   rooms: ["Bishop's secret parlour", Row of confession boxes]
   after: The marble hands are still praying, with nothing but a narrow gap between them.
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, "blesses everyone with the water, and their wounds close", "Work, then all Rest"]
-  - [Doctor, "washes everyone's wounds with the water and binds them", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds with the water and binds them", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [White cloister, Row of confession boxes]
   after: The three white lions hold up a dry, empty font.
@@ -170,7 +170,7 @@ curios:
   concept: A strict nun, slapping a wooden ruler as long as a spear to the left and right across the whole path.
   kind: person
   skills:
-  - [Doctor, "scrubs everyone's hands and nails clean and shows them to her", Work]
+  - [Doctor, "scrubs everyone's hands and nails clean and shows them to her", Reach]
   - [Leadership, makes the squad stand in a neat row like good novices, Talk]
   holds: ["danger: one injury"]
   rooms: [Hand-washing hall, Ironing room]

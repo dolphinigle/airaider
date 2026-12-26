@@ -89,7 +89,7 @@ curios:
   concept: An elf woman with a herb basket and bright red spots all over her face and arms, sitting on a small mushroom.
   kind: person
   skills:
-  - [Doctor, puts a cool ointment on her spots, Work]
+  - [Doctor, puts a cool ointment on her spots, Reach]
   - [Alchemy, mixes her a drink against mushroom poison, Work]
   holds: [recruit]
   rooms: [Giant mushroom forest, Glowing brook]
@@ -137,7 +137,7 @@ curios:
   concept: A fat white mushroom as high as a person, with sweet healing milk dripping from its cap into a wooden bowl.
   kind: thing
   skills:
-  - [Doctor, "washes everyone's wounds with the milk", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds with the milk", "Reach, then all Rest"]
   - [Cooking, warms the milk with honey and gives everyone a cup, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Mushroom shelf cliff, Edge of the mushrooms]
@@ -147,7 +147,7 @@ curios:
   kind: person
   skills:
   - [Crafting, "carves them a silly rattle each, and they laugh until they fall over", Work]
-  - [Roguery, slips the sleepiest mushrooms into their bowl, Work]
+  - [Roguery, slips the sleepiest mushrooms into their bowl, Reach]
   holds: [next fight easier]
   rooms: [Hollow stalk house, Village on the caps]
   after: The two lie on top of each other beside the empty bowl, fast asleep, with silly smiles.

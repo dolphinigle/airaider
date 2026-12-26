@@ -72,7 +72,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, undoes it patch by patch and shakes the coins out, Work]
-  - [Roguery, feels where the coins are and slits just the right patches, Work]
+  - [Roguery, feels where the coins are and slits just the right patches, Reach]
   holds: [gold]
   rooms: [Broken-through parlours, Theatre shelter]
   after: The quilt hangs thin and flat over the rack, with many open patches.
@@ -136,7 +136,7 @@ curios:
   kind: person
   skills:
   - [Negotiation, admires her teacups until she invites the whole squad, Talk]
-  - [Doctor, "puts a warm bandage on her stiff knee, and she pours healing tea for everyone", Work]
+  - [Doctor, "puts a warm bandage on her stiff knee, and she pours healing tea for everyone", Reach]
   holds: [heals the squad]
   rooms: [Square of stone balls, Homemade catapult roof, Empty bakery]
   after: She sits there with a contented smile, and the teapot, the plates and all the cups are empty.

@@ -120,7 +120,7 @@ curios:
   kind: thing
   skills:
   - [Nature, knows every flower by its smell and packs the bottles in order, Work]
-  - [Doctor, "knows by the smell which ones calm and which ones wake, and packs them all", Work]
+  - [Doctor, "knows by the smell which ones calm and which ones wake, and packs them all", Reach]
   holds: [goods]
   rooms: [Flower mirror arcade, Market under the mirror roof]
   after: The five steps of the stand are empty except for a few glass stoppers.
@@ -140,7 +140,7 @@ curios:
   kind: thing
   skills:
   - [Survival, "tests the water and lets everyone soak their sore feet", "Work, then all Rest"]
-  - [Doctor, "washes everyone's wounds in the healing water", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds in the healing water", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Jungle mirror row, Sea mirror row]
   after: The glass is grey and dull, no more water runs, and the tub is empty.

@@ -172,7 +172,7 @@ curios:
   kind: thing
   skills:
   - [Melee, knocks the arm back into the jar and puts a heavy stone on the lid, Attack]
-  - [Roguery, claps the lid shut from behind and puts a heavy stone on it, Work]
+  - [Roguery, claps the lid shut from behind and puts a heavy stone on it, Reach]
   holds: ["danger: one injury"]
   rooms: ["Forty thieves' camp", Cave of falling sand, Liquid silver lake]
   after: "The lid is shut, with a heavy stone on top, and nothing moves."

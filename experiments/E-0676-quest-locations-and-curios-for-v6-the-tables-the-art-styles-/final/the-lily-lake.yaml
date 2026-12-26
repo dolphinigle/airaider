@@ -69,7 +69,7 @@ curios:
   kind: thing
   skills:
   - [Athletics, tips the heavy flower over and shakes the coins out, Work]
-  - [Roguery, empties it with quick fingers before the petals can snap shut, Work]
+  - [Roguery, empties it with quick fingers before the petals can snap shut, Reach]
   holds: [gold]
   rooms: [Pink lily pond, Stone frog shore]
   after: The flower hangs its head, and there is not one coin left in it.
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, carves the chicken and serves everyone, "Work, then all Rest"]
-  - [Doctor, bandages everyone while they rest on the cushions and eat, "Work, then all Rest"]
+  - [Doctor, bandages everyone while they rest on the cushions and eat, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Overgrown canal lock, Glowing lily bay]
   after: Only bones, crumbs and flat cushions are left in the boat.

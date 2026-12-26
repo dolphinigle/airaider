@@ -136,7 +136,7 @@ curios:
   concept: A small table with a high tower of little round tins of throat sweets, a singing devil painted on every lid.
   kind: thing
   skills:
-  - [Doctor, "knows that they really help a sore throat, and packs all the full tins", Work]
+  - [Doctor, "knows that they really help a sore throat, and packs all the full tins", Reach]
   - [Alchemy, "tastes one, finds it as strong as ever and packs up the rest", Work]
   holds: [goods]
   rooms: [Forest of painted scenery, Hall of old costumes]
@@ -145,7 +145,7 @@ curios:
   concept: A skeleton in a silk gown on a velvet chair, holding up big golden opera glasses covered with pearls and sparkling diamonds.
   kind: thing
   skills:
-  - [Roguery, swaps the opera glasses for two glued bottle necks, Work]
+  - [Roguery, swaps the opera glasses for two glued bottle necks, Reach]
   - [Magic, floats the opera glasses out of the bony fingers without a rattle, Work]
   holds: [valuable item]
   rooms: [Corridor of golden doors, Flooded orchestra pit, Torn velvet rows]

@@ -78,7 +78,7 @@ curios:
   kind: person
   skills:
   - [Doctor, "smells the sleeping drops in the wine, and makes her drink it herself", Talk]
-  - [Roguery, swaps her cup for the other one while she blinks, Work]
+  - [Roguery, swaps her cup for the other one while she blinks, Reach]
   holds: [captive]
   rooms: [Olive tree steps, Clay offerings room]
   after: She sits yawning and cross against the block, chained to it by an iron collar, her wrists bound with her own rope.
@@ -96,7 +96,7 @@ curios:
   concept: Three iron cages, one inside the other, with a small locked box in the smallest.
   kind: thing
   skills:
-  - [Roguery, "picks three locks, one after the other", Work]
+  - [Roguery, "picks three locks, one after the other", Reach]
   - [Lore, "sees that one key turns all three, and finds it hidden in the frame", Work]
   holds: [loot box]
   rooms: [Hall of winches, "Cage smith's chapel"]
@@ -133,7 +133,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, "breaks the lock of the cage, and everyone drinks and washes their wounds", "Work, then all Rest"]
-  - [Roguery, "opens the lock with a bent wire, and everyone drinks and washes their wounds", "Work, then all Rest"]
+  - [Roguery, "opens the lock with a bent wire, and everyone drinks and washes their wounds", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Olive tree steps, White dove court]
   after: The cage stands wide open, and the silver cups lie in the nearly empty basin.

@@ -70,7 +70,7 @@ curios:
   concept: A painted clay gnome as tall as a person, so full that gold coins spill out of the money slot in his pointed red hat.
   kind: thing
   skills:
-  - [Roguery, unscrews the hat and empties him out, Work]
+  - [Roguery, unscrews the hat and empties him out, Reach]
   - [Smithing, knocks the hat off neatly with a hammer and chisel, Work]
   holds: [gold]
   rooms: [Tulip street, Rose garden, Strawberry patch]
@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Nature, "tips the flower gently, and everyone showers in the healing dew", "Work, then all Rest"]
-  - [Doctor, "washes everyone's wounds with the clean dew", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds with the clean dew", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Giant daisy meadow, Dandelion hill]
   after: The bluebell hangs there empty, with one last drop at its edge.

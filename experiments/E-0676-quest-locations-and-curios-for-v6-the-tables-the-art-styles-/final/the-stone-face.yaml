@@ -78,7 +78,7 @@ curios:
   concept: "A giant stone nose, taller than a person, standing on the ground, with a small iron box stuck high up in one nostril."
   kind: thing
   skills:
-  - [Doctor, "pulls the box out with long tongs, as if it were a pea", Work]
+  - [Doctor, "pulls the box out with long tongs, as if it were a pea", Reach]
   - [Crafting, hooks the box with a bent wire and pulls it out, Work]
   holds: [loot box]
   rooms: [Yard of sawn blocks, Stepped quarry]
@@ -125,7 +125,7 @@ curios:
   concept: "A shining golden head of the master with a crooked nose, held on a sculptor's stand by an iron strap and a lock."
   kind: thing
   skills:
-  - [Roguery, picks the small lock of the strap, Work]
+  - [Roguery, picks the small lock of the strap, Reach]
   - [Athletics, tears the strap open and lifts the heavy head off, Work]
   holds: [valuable item]
   rooms: ["Sculptor's workshop", "Overseers' terrace"]
@@ -162,7 +162,7 @@ curios:
   kind: person
   skills:
   - [Artistry, gives her an unfinished stone nose to polish, Work]
-  - [Roguery, slips a stone nose into her hand, Work]
+  - [Roguery, slips a stone nose into her hand, Reach]
   holds: ["danger: one injury"]
   rooms: [Tool cave, Field of failed noses, Rock cistern]
   after: She sits there and contentedly polishes a big stone nose.

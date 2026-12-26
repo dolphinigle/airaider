@@ -69,7 +69,7 @@ curios:
   kind: thing
   skills:
   - [Crafting, "takes out the pegs that would make them move, and then the coins", Work]
-  - [Roguery, slides the coins off so softly that the figures do not wake, Work]
+  - [Roguery, slides the coins off so softly that the figures do not wake, Reach]
   holds: [gold]
   rooms: [Painted tomb hall, Royal furniture room]
   after: They still stand there, and their plates are empty.
@@ -106,7 +106,7 @@ curios:
   kind: thing
   skills:
   - [Alchemy, warms the rare resin and pours it into flasks, Work]
-  - [Doctor, "knows what else is in such jars, and takes out only the resin", Work]
+  - [Doctor, "knows what else is in such jars, and takes out only the resin", Reach]
   holds: [material]
   rooms: [Cat mummy room, Tunnel of giant coffins]
   after: The four jars stand open and empty, with their carved heads beside them.
@@ -134,7 +134,7 @@ curios:
   concept: A small chest on carved lion feet, standing open, full of white stone pots of sweet-smelling ointment.
   kind: thing
   skills:
-  - [Doctor, "rubs the right ointment on everyone's wounds", "Work, then all Rest"]
+  - [Doctor, "rubs the right ointment on everyone's wounds", "Reach, then all Rest"]
   - [Alchemy, mixes the old pots into one strong healing cream for everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Royal furniture room, Water steps]
@@ -172,7 +172,7 @@ curios:
   kind: thing
   skills:
   - [Lore, "lays a feather on one pan, as in the old pictures", Work]
-  - [Roguery, flicks a feather into one pan as it flies past, Work]
+  - [Roguery, flicks a feather into one pan as it flies past, Reach]
   holds: ["danger: one injury"]
   rooms: [Door in the red cliff, Court of flower pillars, Sand-filled stairway]
   after: "The two pans hang still and level, a white feather in one of them."

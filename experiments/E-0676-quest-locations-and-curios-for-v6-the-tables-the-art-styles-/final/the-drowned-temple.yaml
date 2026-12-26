@@ -134,7 +134,7 @@ curios:
   kind: person
   skills:
   - [Negotiation, asks her kindly for help and leaves a gift for the temple, Talk]
-  - [Doctor, "cleans the wounds, and she washes them with the glowing water", Work]
+  - [Doctor, "cleans the wounds, and she washes them with the glowing water", Reach]
   holds: [heals the squad]
   rooms: [Waterfall stairwell, Murmuring shell room]
   after: She kneels there smiling with folded hands, the bowl empty and the bandages used up.

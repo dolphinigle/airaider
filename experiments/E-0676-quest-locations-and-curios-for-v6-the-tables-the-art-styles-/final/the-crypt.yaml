@@ -69,7 +69,7 @@ curios:
   kind: person
   skills:
   - [Negotiation, explains that the squad are the poor for whom it collects, Talk]
-  - [Roguery, drops in a button and takes out everything else, Work]
+  - [Roguery, drops in a button and takes out everything else, Reach]
   holds: [gold]
   rooms: [Tall dark chapel, "Saints' treasure room"]
   after: It stands there with its velvet bag hanging down flat and empty.
@@ -170,7 +170,7 @@ curios:
   concept: "A headless skeleton on the path, hurling its own laughing skull at everybody who passes, again and again."
   kind: person
   skills:
-  - [Doctor, catches the skull and fixes it on the neck with a bandage, Work]
+  - [Doctor, catches the skull and fixes it on the neck with a bandage, Reach]
   - [Athletics, catches the skull in flight and sets it back on the neck, Work]
   holds: ["danger: one injury"]
   rooms: [Chapel on the rock, Sleeping stone knights, Passage of old banners]

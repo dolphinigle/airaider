@@ -50,6 +50,7 @@ Use at least 17 of them in every place, none more than three times. Over your te
 | `Angry` | a roar or threat, to a person or animal |
 | `Walk` | sneaking up on a person or animal |
 | `"Work, then all Rest"` | a thing that heals the squad |
+| `Reach`, `"Reach, then all Rest"` | what `Work` is for the others, for Doctor and Roguery: the Talk picture, one hand held out (their Work pictures have a dark second person in them, a patient or victim) |
 
 A person or animal may hold `heals the squad` too (a hermit who heals, a unicorn): then with `Talk` or `Work`, and the after shows them content. The merc who acts may be a man or a woman: never "he" or "she" for the merc.
 

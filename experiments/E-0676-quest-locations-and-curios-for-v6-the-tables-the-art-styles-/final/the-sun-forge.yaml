@@ -115,7 +115,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, "sews each one into a little cloth bag, to warm cold hands and beds", Work]
-  - [Doctor, knows how good they are for sore backs and picks out the best, Work]
+  - [Doctor, knows how good they are for sore backs and picks out the best, Reach]
   holds: [goods]
   rooms: [Ore ship landing, Hall of sun lenses]
   after: The crate is empty except for one grey, cold stone.

@@ -132,7 +132,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, bakes them golden brown and spreads honey on them for everyone, "Work, then all Rest"]
-  - [Doctor, "puts honey on everyone's wounds and gives everyone warm bread", "Work, then all Rest"]
+  - [Doctor, "puts honey on everyone's wounds and gives everyone warm bread", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Grain tower, Patchwork shade]
   after: The iron dome is cold and bare, and the honey bowl is licked clean.

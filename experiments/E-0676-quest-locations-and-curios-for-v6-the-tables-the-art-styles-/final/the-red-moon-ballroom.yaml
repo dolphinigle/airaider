@@ -69,7 +69,7 @@ curios:
   concept: A tall painted wheel of fortune on a stand, with one golden field and a bowl of gold coins at its foot.
   kind: thing
   skills:
-  - [Roguery, stops the wheel on the golden field with a hidden thread, Work]
+  - [Roguery, stops the wheel on the golden field with a hidden thread, Reach]
   - [Ranged, stops the wheel on the golden field with a well-aimed arrow, Attack]
   holds: [gold]
   rooms: ["Vampires' game room", Buffet hall]
@@ -180,7 +180,7 @@ curios:
   concept: A tall pale doorman in a red coat, standing with folded arms before two closed golden doors that fill the whole way.
   kind: person
   skills:
-  - [Roguery, shows him a forged invitation, Work]
+  - [Roguery, shows him a forged invitation, Reach]
   - [Negotiation, slips him a coin and talks his way onto the guest list, Talk]
   - [Leadership, announces the squad as very important guests, Talk]
   holds: ["danger: the quest ends"]

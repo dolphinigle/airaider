@@ -121,7 +121,7 @@ Dining hall | A tall timber dining hall with a huge fireplace, and snow falling 
 # v5's rules: one thing standing by itself, no wall, ceiling or ground needed; all 13 prizes and dangers covered; two rooms each. Its size is not written: Haiku scales the drawn curio against a merc (the designer)
 KEYS = ['gold', 'loot box', 'recruit', 'captive', 'material', 'goods', 'valuable item', 'heals the squad', 'next fight easier', 'danger: everyone is hurt', 'danger: next fight harder', 'danger: one injury', 'danger: the quest ends']
 # the sprites' poses (unit-art.md section 8), and what each may be used on
-POSES = {'Attack': ('thing', 'person', 'animal'), 'Work': ('thing', 'person', 'animal'), 'Talk': ('person', 'animal'), 'Angry': ('person', 'animal'), 'Walk': ('person', 'animal'), 'Work, then all Rest': ('thing',)}
+POSES = {'Attack': ('thing', 'person', 'animal'), 'Work': ('thing', 'person', 'animal'), 'Talk': ('person', 'animal'), 'Angry': ('person', 'animal'), 'Walk': ('person', 'animal'), 'Work, then all Rest': ('thing',), 'Reach': ('thing', 'person', 'animal'), 'Reach, then all Rest': ('thing', 'person', 'animal')}   # Reach: the Talk picture, one hand held out: Doctor and Roguery, whose Work pictures have a dark second person in them
 ONLY = {'Negotiation': ('person',), 'Leadership': ('person',), 'Intimidation': ('person', 'animal'), 'Animal Handling': ('animal',)}   # never a merc talking to a box
 # a Work picture with a second person drawn in it (Roguery, Doctor) is fine at a curio: "as long as player believes in their head" (the designer). Rogues pick locks
 CURIOS = {"The robbers' woods": '''

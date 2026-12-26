@@ -78,7 +78,7 @@ curios:
   concept: A wooden chicken coop on legs with four hens sitting in its straw, one of them on a small iron box.
   kind: thing
   skills:
-  - [Roguery, slides the box out so gently that the hen never notices, Work]
+  - [Roguery, slides the box out so gently that the hen never notices, Reach]
   - [Nature, "holds out fresh clover, and they all move over", Work]
   holds: [loot box]
   rooms: [Farmyard, Vegetable garden]
@@ -136,7 +136,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, warms up the pancakes and serves everyone, "Work, then all Rest"]
-  - [Doctor, "makes everyone sit down and eat, and binds their wounds", "Work, then all Rest"]
+  - [Doctor, "makes everyone sit down and eat, and binds their wounds", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Farmhouse kitchen, Milk room]
   after: The plates are empty, and the jug lies on its side.

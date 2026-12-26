@@ -131,7 +131,7 @@ curios:
   concept: A round old engine that still hums all by itself, with cushions and blankets laid over its warm iron back.
   kind: thing
   skills:
-  - [Doctor, "warms everyone's sore backs on it and binds their wounds", "Work, then all Rest"]
+  - [Doctor, "warms everyone's sore backs on it and binds their wounds", "Reach, then all Rest"]
   - [Smithing, "turns it up a little, so that everyone gets warm right through", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Scrap hunters' camp", Water lily tank]
@@ -140,7 +140,7 @@ curios:
   concept: "A leaking barrel of black oil, and two iron guards with angry red eyes slipping and falling over each other in front of it."
   kind: thing
   skills:
-  - [Roguery, "opens the tap wide and gives them one little push", Work]
+  - [Roguery, "opens the tap wide and gives them one little push", Reach]
   - [Lore, "knows that too much oil chokes these machines, and fills them up to the neck", Work]
   holds: [next fight easier]
   rooms: [Engine with a tree, "Overgrown driver's cabin"]

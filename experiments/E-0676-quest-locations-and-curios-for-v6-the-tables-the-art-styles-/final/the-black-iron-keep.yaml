@@ -76,7 +76,7 @@ curios:
   concept: An iron cupboard shaped like a demon, its door half open, a small box lying between the long spikes inside.
   kind: thing
   skills:
-  - [Roguery, reaches in between the spikes and draws the box out, Work]
+  - [Roguery, reaches in between the spikes and draws the box out, Reach]
   - [Crafting, blocks the door with a beam and hooks the box out, Work]
   holds: [loot box]
   rooms: ["Torturer's cellar", Black armoury]
@@ -85,7 +85,7 @@ curios:
   concept: A huge orc in a gladiator's leather harness, squeezed into a round standing iron cage, much too small for him.
   kind: person
   skills:
-  - [Roguery, picks the lock, Work]
+  - [Roguery, picks the lock, Reach]
   - [Melee, strikes the lock off, Attack]
   holds: [recruit]
   rooms: [Cage yard, "Torturer's cellar"]
@@ -124,7 +124,7 @@ curios:
   kind: thing
   skills:
   - [Lore, "wins the game in three moves, and the pieces stand still", Work]
-  - [Roguery, cheats until the ghostly player gives up, Work]
+  - [Roguery, cheats until the ghostly player gives up, Reach]
   holds: [valuable item]
   rooms: ["Officers' dining room", Black armoury]
   after: The iron chess table is bare, without a single piece.
@@ -132,7 +132,7 @@ curios:
   concept: A folding table with clean bandages, needles, thread and far too many saws.
   kind: thing
   skills:
-  - [Doctor, "leaves the saws alone and binds everyone's wounds", "Work, then all Rest"]
+  - [Doctor, "leaves the saws alone and binds everyone's wounds", "Reach, then all Rest"]
   - [Tailoring, "stitches everyone's cuts with small, neat stitches", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Demon barracks, War beast stables]

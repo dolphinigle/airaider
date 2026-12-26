@@ -136,7 +136,7 @@ curios:
   kind: thing
   skills:
   - [Alchemy, tests them with a drop and packs up the ones that work, Work]
-  - [Doctor, knows them as very good cough syrup and packs them up, Work]
+  - [Doctor, knows them as very good cough syrup and packs them up, Reach]
   holds: [goods]
   rooms: ["Broom makers' cave", "Witches' dressing hut"]
   after: The shelf is empty except for one bottle with a broken neck.
@@ -144,7 +144,7 @@ curios:
   concept: An open wooden tub of thick green cream for tired witches' faces, with a wooden spoon and a plate of cucumber slices.
   kind: thing
   skills:
-  - [Doctor, "spreads it on everyone's wounds, for it is full of healing herbs", "Work, then all Rest"]
+  - [Doctor, "spreads it on everyone's wounds, for it is full of healing herbs", "Reach, then all Rest"]
   - [Nature, "stirs in fresh mountain herbs, and everyone puts on a thick layer", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Broom makers' cave", "Witches' dressing hut", "Witch's hut"]

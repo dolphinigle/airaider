@@ -87,7 +87,7 @@ curios:
   concept: A sweating elf man in explorer's clothes, sitting with his arms over his head, thirty little darts stuck in his hat and his backpack.
   kind: person
   skills:
-  - [Doctor, "finds no dart in him but one, and pulls it out of his seat", Work]
+  - [Doctor, "finds no dart in him but one, and pulls it out of his seat", Reach]
   - [Leadership, tells him that somebody with so much luck belongs in the company, Talk]
   holds: [recruit]
   rooms: [Wall of small holes, Jade mask room]
@@ -123,7 +123,7 @@ curios:
   concept: A coiled snake of solid gold on a loose stone plate, with four stone monkeys around it that wait for the plate to move.
   kind: thing
   skills:
-  - [Roguery, swaps it for a bag of sand in the blink of an eye, Work]
+  - [Roguery, swaps it for a bag of sand in the blink of an eye, Reach]
   - [Lore, reads its exact weight in the carvings and swaps it for a bag of sand, Work]
   holds: [valuable item]
   rooms: [Round snake pit, Stepped water tank]
@@ -133,7 +133,7 @@ curios:
   concept: A smiling stone woman with six arms, holding out a small jar of green ointment in every hand.
   kind: thing
   skills:
-  - [Doctor, "rubs the right ointment on everyone's wounds", "Work, then all Rest"]
+  - [Doctor, "rubs the right ointment on everyone's wounds", "Reach, then all Rest"]
   - [Alchemy, tests the six jars and mixes the good ones into a healing drink, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Court of stone monkeys, Stepped water tank]

@@ -124,7 +124,7 @@ curios:
   concept: A piece of iron railing covered with hundreds of padlocks from lovers, a golden one with rubies shining among them.
   kind: thing
   skills:
-  - [Roguery, picks the golden lock with a bent wire, Work]
+  - [Roguery, picks the golden lock with a bent wire, Reach]
   - [Smithing, "files through the golden lock's ring", Work]
   holds: [valuable item]
   rooms: [Road of lamp giants, Broken bridge wall]
@@ -134,7 +134,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, pats it until it lies down and shares its barrel and warm fur, Work]
-  - [Doctor, pours everyone a sip and rubs their cold hands and feet, Work]
+  - [Doctor, pours everyone a sip and rubs their cold hands and feet, Reach]
   holds: [heals the squad]
   rooms: [Old rope bridge ledge, Hollow pillar]
   after: It lies there happily with its tongue out, the tap of its little barrel open and dripping its last drop.

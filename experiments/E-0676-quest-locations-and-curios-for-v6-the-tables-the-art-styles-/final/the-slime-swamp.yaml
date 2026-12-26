@@ -126,7 +126,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, "talks with his ghost, who lets go of the ring", Work]
-  - [Doctor, turns his stiff neck very gently and slips the ring off, Work]
+  - [Doctor, turns his stiff neck very gently and slips the ring off, Reach]
   holds: [valuable item]
   rooms: [Slime-filled stumps, Slow slime fall]
   after: He sits on his block of peat as before, with a bare neck.
@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Nature, stuffs in fresh leaves and lets everyone sit in it for a while, "Work, then all Rest"]
-  - [Doctor, "binds everyone's wounds in the chair, one after the other", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds in the chair, one after the other", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: ["Herb woman's hut", "Frog hunters' hut"]
   after: The herbs in the chair are pressed flat, and the blanket lies on the footstool.

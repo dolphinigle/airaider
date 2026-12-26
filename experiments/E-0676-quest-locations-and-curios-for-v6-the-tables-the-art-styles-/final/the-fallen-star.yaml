@@ -143,7 +143,7 @@ curios:
   kind: thing
   skills:
   - [Crafting, "sets the broken hand back on, and her blessing pours over everyone", Work]
-  - [Doctor, "splints the stone hand as carefully as a living one, and she blesses everyone for it", Work]
+  - [Doctor, "splints the stone hand as carefully as a living one, and she blesses everyone for it", Reach]
   holds: [next fight easier]
   rooms: [Scorched desert road, Melted village]
   after: The stone saint has both hands again, and golden light shines all around her.

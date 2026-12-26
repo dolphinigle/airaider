@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, brews fresh sweet mint tea for everyone, "Work, then all Rest"]
-  - [Doctor, adds healing herbs to the tea and dresses everyone's wounds, "Work, then all Rest"]
+  - [Doctor, adds healing herbs to the tea and dresses everyone's wounds, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Clay oven kitchen, Oasis pool]
   after: The glasses are empty, the plate has only crumbs on it, and no steam comes from the pot.

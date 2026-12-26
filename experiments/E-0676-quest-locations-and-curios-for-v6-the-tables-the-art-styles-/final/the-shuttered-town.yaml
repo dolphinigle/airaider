@@ -85,7 +85,7 @@ curios:
   concept: A woman in a long leather coat and wide hat, sitting on a crate and pressing a hand to a fresh bite on her neck.
   kind: person
   skills:
-  - [Doctor, cleans the bite and bandages it, Work]
+  - [Doctor, cleans the bite and bandages it, Reach]
   - [Spirit, "burns the curse out of the bite with holy light, then bandages it", Attack]
   holds: [recruit]
   rooms: [Boarded-up tavern, Chained graveyard]
@@ -124,7 +124,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, snips the clasp off between two flaps, Work]
-  - [Roguery, opens the clasp with a bent wire, Work]
+  - [Roguery, opens the clasp with a bent wire, Reach]
   holds: [valuable item]
   rooms: [Chimney roofs, Chained graveyard]
   after: The cloak hangs limp on its spike without a clasp.
@@ -132,7 +132,7 @@ curios:
   concept: A big red barber's chair with a small table of hot towels, bandages, needles and thread beside it.
   kind: thing
   skills:
-  - [Doctor, cleans and bandages one after the other in the chair, "Work, then all Rest"]
+  - [Doctor, cleans and bandages one after the other in the chair, "Reach, then all Rest"]
   - [Tailoring, "stitches everyone's cuts with small, neat stitches", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Townsfolk's shelter", Crooked lane]

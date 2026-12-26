@@ -70,7 +70,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, "smells at once which coins are chocolate, and takes the others", Work]
-  - [Roguery, weighs each coin in the hand and takes the heavy ones, Work]
+  - [Roguery, weighs each coin in the hand and takes the heavy ones, Reach]
   holds: [gold]
   rooms: ["Gingerbread witch's room", Chocolate cave]
   after: Only chocolate coins are left in the chest, some of them unwrapped and bitten.
@@ -87,7 +87,7 @@ curios:
   concept: A big wolfkin man with an axe, sitting among empty sweet papers with chocolate on his nose and holding his stomach.
   kind: person
   skills:
-  - [Doctor, gives him stomach drops and a day without sweets, Work]
+  - [Doctor, gives him stomach drops and a day without sweets, Reach]
   - [Nature, brews him a bitter tea of fennel and mint, Work]
   holds: [recruit]
   rooms: [Valley of sweets, Candy floss meadow]
@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, lets everyone eat as much of the bed as they can and sleep on the rest, "Work, then all Rest"]
-  - [Doctor, "binds everyone's wounds and lets them nibble themselves to sleep", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds and lets them nibble themselves to sleep", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Waffle bridge, Valley of sweets]
   after: The bed is half eaten, with a deep hollow in the middle.

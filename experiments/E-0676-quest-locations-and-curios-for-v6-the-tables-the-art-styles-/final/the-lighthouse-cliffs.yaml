@@ -96,7 +96,7 @@ curios:
   kind: person
   skills:
   - [Athletics, pulls the net up from under her and ties it shut, Work]
-  - [Roguery, "rolls a gold ring into the net, and pulls it shut when she crawls in after it", Work]
+  - [Roguery, "rolls a gold ring into the net, and pulls it shut when she crawls in after it", Reach]
   holds: [captive]
   rooms: [Great fog horn, Windy cliff top]
   after: She sits there wrapped tightly in the old net up to her chin, her roped hands sticking out and a cork float on her head.
@@ -132,7 +132,7 @@ curios:
   concept: A big white chest with a red lifebelt on its lid, standing open, full of wool blankets, bandages and a brandy bottle.
   kind: thing
   skills:
-  - [Doctor, bandages everyone and gives them a sip of brandy, "Work, then all Rest"]
+  - [Doctor, bandages everyone and gives them a sip of brandy, "Reach, then all Rest"]
   - [Tailoring, wraps everyone in warm blankets and sews up their cuts, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Lighthouse stairs, Seabird cliff]

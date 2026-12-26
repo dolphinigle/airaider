@@ -68,7 +68,7 @@ curios:
   concept: "A black chest with crossed silver chains around it, so full of ransom gold that its lid does not close."
   kind: thing
   skills:
-  - [Roguery, picks the padlock on the chains, Work]
+  - [Roguery, picks the padlock on the chains, Reach]
   - [Melee, breaks the chains with one heavy blow, Attack]
   holds: [gold]
   rooms: ["Guards' parlour", Chain hall]
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, warms everything up again and serves it to everyone, "Work, then all Rest"]
-  - [Doctor, feeds everyone hot soup and changes their bandages, "Work, then all Rest"]
+  - [Doctor, feeds everyone hot soup and changes their bandages, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Dungeon kitchen, Golden cells]
   after: The silver covers lie beside empty plates and a heap of chicken bones.

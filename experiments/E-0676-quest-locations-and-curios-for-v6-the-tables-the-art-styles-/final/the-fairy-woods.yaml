@@ -79,7 +79,7 @@ curios:
   concept: A small iron treasure box with a golden lock on a flat tree stump, tied down with hundreds of silver threads and tiny pegs.
   kind: thing
   skills:
-  - [Roguery, undoes the tiny knots with nimble fingers, Work]
+  - [Roguery, undoes the tiny knots with nimble fingers, Reach]
   - [Crafting, pulls the tiny pegs out one by one with pliers, Work]
   holds: [loot box]
   rooms: [Bluebell hollow, Fairy washing lines]
@@ -144,7 +144,7 @@ curios:
   concept: A huge grey wolf caught in the fairies' silver net, a torn fairy helmet between its paws, looking to the squad for help.
   kind: animal
   skills:
-  - [Doctor, "cuts it free and bandages its sore paw, and it stays to fight the fairies", Work]
+  - [Doctor, "cuts it free and bandages its sore paw, and it stays to fight the fairies", Reach]
   - [Survival, "undoes the net like any hunter, and the wolf stays to fight the fairies", Work]
   holds: [next fight easier]
   rooms: [Sunken lane, Hollow tree of keys, Tavern under the roots]

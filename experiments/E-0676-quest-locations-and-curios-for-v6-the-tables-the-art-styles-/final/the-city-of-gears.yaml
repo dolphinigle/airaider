@@ -68,7 +68,7 @@ curios:
   concept: A tall brass gambling machine with three painted wheels, one long arm, and a glass belly full of gold coins.
   kind: thing
   skills:
-  - [Roguery, "pulls the arm with a trick, so that three suns come up", Work]
+  - [Roguery, "pulls the arm with a trick, so that three suns come up", Reach]
   - [Melee, "thumps it in just the right place, and three suns come up", Attack]
   holds: [gold]
   rooms: [Ruined glass arcade, Street of turning gears]
@@ -133,7 +133,7 @@ curios:
   concept: A padded chair with six thin brass arms around it, holding bandages, spoons and little bottles, and a white lamp on top.
   kind: thing
   skills:
-  - [Doctor, "sets its dials right, and it bandages one after the other", "Work, then all Rest"]
+  - [Doctor, "sets its dials right, and it bandages one after the other", "Reach, then all Rest"]
   - [Spirit, "fills its lamp with healing light and lets it shine on everyone", "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Inventor's loft", Copper leaf park]
@@ -152,7 +152,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, "follows every thread with a fingertip and snips the right one", Work]
-  - [Roguery, "has seen such bombs before, and snips the right wire", Work]
+  - [Roguery, "has seen such bombs before, and snips the right wire", Reach]
   holds: ["danger: everyone is hurt"]
   rooms: [Fallen clock tower, Spring and screw shop]
   after: One wire hangs down in two pieces, and the hands of the clock stand still.

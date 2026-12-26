@@ -69,7 +69,7 @@ curios:
   kind: thing
   skills:
   - [Crafting, wedges a piece of wood under the lid and empties the chest, Work]
-  - [Roguery, "waits for the right moment, wedges the lid and empties the chest", Work]
+  - [Roguery, "waits for the right moment, wedges the lid and empties the chest", Reach]
   holds: [gold]
   rooms: [White sea floor, Sunken ship inn]
   after: The lid is held open by a piece of wood, and the chest is empty, with one last bubble rising from it.
@@ -133,7 +133,7 @@ curios:
   concept: A big green water plant with soft wide leaves like beds, its round cups full of sweet golden juice to drink.
   kind: thing
   skills:
-  - [Doctor, "washes everyone's wounds with the juice and puts them to bed on the leaves", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds with the juice and puts them to bed on the leaves", "Reach, then all Rest"]
   - [Nature, picks the ripest cups for everyone to drink, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Bubble chimneys, Tunnel of air]

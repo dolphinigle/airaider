@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """E-0676, every skill on two curios and every kind of find twice, in pictures (the designer, 2026-12-26: "just images pls"): each before and after beside each other -> raw/round3/pilot/sk-<n>.webp and the page's section.
-A row: (kind of find,) skill, curio, the merc's archetype if it is not the usual one. Doctor and Roguery: Talk instead of Work, for all of them have a dark second figure in the Work pictures (solo.py)."""
+A row: (kind of find,) skill, curio, the merc's archetype if it is not the usual one. Doctor and Roguery reach out a hand (Reach)."""
 import glob, html, os, sys
 from concurrent.futures import ProcessPoolExecutor
 import stills as S
@@ -35,7 +35,6 @@ THINGS = [
  ('Heals the squad', 'Cooking', 'fest-c4-2', None), ('Heals the squad', 'Survival', 'caves-c4-1', None)]
 ARCH = {'Magic': 'fire', 'Melee': 'two-handed-heavy', 'Ranged': 'crossbow', 'Spirit': 'holy'}
 RACE = 'elf-woman orc-man easterner-woman catkin-man northerner-woman dragonkin-man southerner-woman wolfkin-man westerner-woman elf-man orc-woman easterner-man catkin-woman northerner-man dragonkin-woman southerner-man wolfkin-woman westerner-man'.split()
-HAND = {'Doctor', 'Roguery'}
 def rows(): return [(None, *r) for r in SKILLS] + list(THINGS)
 def cast():   # stills.py's own merc when it has this skill, else a new one of the right archetype
     out, used, n = [], set(), 0
@@ -50,7 +49,7 @@ def cast():   # stills.py's own merc when it has this skill, else a new one of t
     return out
 def one(i):
     A = cast(); _, skill, id, _ = rows()[i]; q = S.CUR[id][0]; pose = next(p for s, _, p in q['skills'] if s == skill); o = f'sk-{i}'
-    S.still(id, skill, A[i], [A[i // 6 * 6 + (i + n) % 6] for n in (2, 4)], 'Talk' + pose[4:] if skill in HAND and pose.startswith('Work') else pose, o); b = S.Image.new('RGB', (2420, 675), (16, 18, 20))
+    S.still(id, skill, A[i], [A[i // 6 * 6 + (i + n) % 6] for n in (2, 4)], pose, o); b = S.Image.new('RGB', (2420, 675), (16, 18, 20))
     for n, z in enumerate('ab'): b.paste(S.Image.open(f'raw/play/final/{o}-{z}.jpg').resize((1200, 675), S.Image.LANCZOS), (n * 1220, 0))
     b.save(f'raw/round3/pilot/{o}.webp', quality=86); return o
 def section(pic):

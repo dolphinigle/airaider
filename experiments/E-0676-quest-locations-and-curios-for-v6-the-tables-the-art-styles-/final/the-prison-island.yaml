@@ -126,7 +126,7 @@ curios:
   kind: person
   skills:
   - [Smithing, opens the rivets at the back of the mask, Work]
-  - [Roguery, picks the tiny lock under his chin, Work]
+  - [Roguery, picks the tiny lock under his chin, Reach]
   holds: [valuable item]
   rooms: ["Rich prisoner's cell", Walking yard]
   after: He sits there without the mask, smiling and rubbing his cheeks.
@@ -134,7 +134,7 @@ curios:
   concept: A laundry basket as big as a bathtub, full of blankets and sheets still hot from the drying stove.
   kind: thing
   skills:
-  - [Doctor, tears clean bandages from the sheets and wraps everyone up warm, "Work, then all Rest"]
+  - [Doctor, tears clean bandages from the sheets and wraps everyone up warm, "Reach, then all Rest"]
   - [Tailoring, wraps everyone up in warm blankets like a parcel, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Guardroom, Prison laundry]

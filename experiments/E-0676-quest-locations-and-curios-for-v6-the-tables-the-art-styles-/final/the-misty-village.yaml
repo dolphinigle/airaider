@@ -139,7 +139,7 @@ curios:
   kind: thing
   skills:
   - [Survival, "puts on dry wood until the bench is warm, and everyone sits down", "Work, then all Rest"]
-  - [Doctor, warms everyone on the bench and binds their wounds, "Work, then all Rest"]
+  - [Doctor, warms everyone on the bench and binds their wounds, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Neat cottage room, Warm bakery]
   after: The stove is cold, with only grey ash behind its little door.

@@ -107,7 +107,7 @@ curios:
   concept: The round jaw of a dead giant worm standing in the sand like a ring, full of long teeth that shine like polished copper.
   kind: thing
   skills:
-  - [Doctor, pulls the teeth one by one with pincers, Work]
+  - [Doctor, pulls the teeth one by one with pincers, Reach]
   - [Crafting, knocks the teeth loose with a wooden mallet, Work]
   holds: [material]
   rooms: [Giant worm tunnel, Rocks full of holes]
@@ -126,7 +126,7 @@ curios:
   kind: animal
   skills:
   - [Animal Handling, holds the snake behind its head and lays it gently aside, Work]
-  - [Roguery, "slips the pipe out of the snake's coils without waking it", Work]
+  - [Roguery, "slips the pipe out of the snake's coils without waking it", Reach]
   holds: [valuable item]
   rooms: [Sunken tent camp, Stone beetle porch]
   after: Only the snake is left on the little table, curled up asleep.

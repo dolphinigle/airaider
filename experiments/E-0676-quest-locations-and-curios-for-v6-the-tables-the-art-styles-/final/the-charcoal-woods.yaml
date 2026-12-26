@@ -133,7 +133,7 @@ curios:
   concept: A wooden tub of golden ointment made of pine resin and honey, with clean strips of linen hanging over its rim.
   kind: thing
   skills:
-  - [Doctor, "rubs it on everyone's wounds and bandages them", "Work, then all Rest"]
+  - [Doctor, "rubs it on everyone's wounds and bandages them", "Reach, then all Rest"]
   - [Nature, warms it with fresh pine tips and gives everyone some, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: ["Resin tappers' grove", Logging camp]

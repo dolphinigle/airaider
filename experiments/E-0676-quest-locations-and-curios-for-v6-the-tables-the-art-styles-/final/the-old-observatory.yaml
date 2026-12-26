@@ -135,7 +135,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, calls down the light of a kind star for everyone, "Work, then all Rest"]
-  - [Doctor, "moves the healing light slowly over everyone's wounds", "Work, then all Rest"]
+  - [Doctor, "moves the healing light slowly over everyone's wounds", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: ["Day sleepers' bedroom", Telescope roof]
   after: The lens is dark and cloudy, and the pillows on the bed below it are rumpled.
@@ -144,7 +144,7 @@ curios:
   kind: animal
   skills:
   - [Magic, breaks the chain with a spell, Attack]
-  - [Roguery, picks the lock of its collar, Work]
+  - [Roguery, picks the lock of its collar, Reach]
   holds: [next fight easier]
   rooms: [Hall of star signs, Giant sundial]
   after: The bear stands there free, the broken chain behind it and the angel's flat golden helmet in its teeth.

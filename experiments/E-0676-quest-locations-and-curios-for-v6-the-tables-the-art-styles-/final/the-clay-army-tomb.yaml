@@ -70,7 +70,7 @@ curios:
   kind: person
   skills:
   - [Leadership, tells her like a general that she may stand at ease, Talk]
-  - [Doctor, rubs her stiff legs until she can move them again, Work]
+  - [Doctor, rubs her stiff legs until she can move them again, Reach]
   holds: [recruit]
   rooms: [Clay head workshop, Clay horse stable]
   after: She sits on the edge of the stand, laughing and stretching out her legs.
@@ -96,7 +96,7 @@ curios:
   concept: A tall green burial urn with dragon handles, so cracked that the corner of a small box looks out of its side.
   kind: thing
   skills:
-  - [Roguery, lifts out a cracked piece and fishes for the box without a sound, Work]
+  - [Roguery, lifts out a cracked piece and fishes for the box without a sound, Reach]
   - [Mining, chips the cracked piece out with a small hammer, Work]
   holds: [loot box]
   rooms: ["Clay musicians' hall", Quicksilver rivers]
@@ -181,7 +181,7 @@ curios:
   kind: thing
   skills:
   - [Crafting, glues the soldiers together and stands them out of the way, Work]
-  - [Doctor, "puts all the arms and legs back on, as with real soldiers", Work]
+  - [Doctor, "puts all the arms and legs back on, as with real soldiers", Reach]
   holds: ["danger: the quest ends"]
   rooms: [Kiln cave, Clay horse stable, Yellow clay ramp]
   after: Patched clay soldiers stand in line on the left and on the right, and the way between them is open.

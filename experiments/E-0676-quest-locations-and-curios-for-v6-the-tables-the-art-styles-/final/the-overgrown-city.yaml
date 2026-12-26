@@ -67,7 +67,7 @@ curios:
   concept: A small round ticket booth covered with ivy, heaps of gold coins behind the iron bars of its little window.
   kind: thing
   skills:
-  - [Roguery, fishes the coins out and unlocks the bars with a bent wire, Work]
+  - [Roguery, fishes the coins out and unlocks the bars with a bent wire, Reach]
   - [Smithing, takes the iron bars off with hammer and chisel, Work]
   holds: [gold]
   rooms: [Tree theatre, Ivy city gate]
@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, presses the grapes into sweet juice for everyone, "Work, then all Rest"]
-  - [Doctor, feeds everyone grapes and lays cool vine leaves on their wounds, "Work, then all Rest"]
+  - [Doctor, feeds everyone grapes and lays cool vine leaves on their wounds, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Street of green houses, Overgrown market hall]
   after: Only the bare, twisted vine is left on the lamp.

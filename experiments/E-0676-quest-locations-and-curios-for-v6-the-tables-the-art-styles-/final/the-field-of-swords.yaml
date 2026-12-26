@@ -80,7 +80,7 @@ curios:
   concept: A thick stone cross with a small barred iron door in its foot, a little box behind the bars.
   kind: thing
   skills:
-  - [Roguery, picks the old lock, Work]
+  - [Roguery, picks the old lock, Reach]
   - [Crafting, takes the little door off its hinges and hangs it back, Work]
   holds: [loot box]
   rooms: [Road of stone knights, "Knights' graveyard"]
@@ -137,7 +137,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, "kneels down with everyone and prays, and the light flows over them", "Work, then all Rest"]
-  - [Doctor, "washes everyone's wounds in the golden light", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds in the golden light", "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [White hill chapel, "Knights' graveyard", Pond of swords]
   after: She holds out her shield with a small smile, and it is empty and dark.

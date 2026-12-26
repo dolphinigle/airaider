@@ -70,7 +70,7 @@ curios:
   kind: person
   skills:
   - [Leadership, "talks him through it calmly, one breath after the other", Talk]
-  - [Doctor, gives him calming drops against dizziness, Work]
+  - [Doctor, gives him calming drops against dizziness, Reach]
   holds: [recruit]
   rooms: [Broad branch road, Bridge between branches]
   after: He stands beside the post with open eyes and a proud grin, both thumbs up.
@@ -97,7 +97,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, unpicks the grass thread, Work]
-  - [Roguery, works the box out through the gap at the top, Work]
+  - [Roguery, works the box out through the gap at the top, Reach]
   holds: [loot box]
   rooms: [Hanging round houses, White blossom branches]
   after: The leaf hangs open and slack on its twig, and the box is gone.
@@ -152,7 +152,7 @@ curios:
   concept: A fat knot of wood as high as a person's chest, swollen like a balloon, boiling sap spraying from its cracks right across the path.
   kind: thing
   skills:
-  - [Doctor, "pricks it like a boil, puts a small pipe in and lets it drain", Work]
+  - [Doctor, "pricks it like a boil, puts a small pipe in and lets it drain", Reach]
   - [Smithing, hammers an iron pipe in and lets the pressure out slowly, Work]
   holds: ["danger: everyone is hurt"]
   rooms: [Roots like hills, Pool in the fork]

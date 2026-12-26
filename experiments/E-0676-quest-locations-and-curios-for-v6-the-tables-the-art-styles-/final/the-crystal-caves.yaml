@@ -78,7 +78,7 @@ curios:
   kind: thing
   skills:
   - [Lore, follows the light and finds the real box, Work]
-  - [Roguery, knows every mirror trick and reaches for the right one, Work]
+  - [Roguery, knows every mirror trick and reaches for the right one, Reach]
   holds: [loot box]
   rooms: [Crystal cave, Rainbow tunnel]
   after: All eight crystals are clear and empty.
@@ -87,7 +87,7 @@ curios:
   kind: person
   skills:
   - [Tailoring, rolls soft wool into plugs that fit his ears, Work]
-  - [Doctor, soothes his ears with warm oil and plugs them with wool, Work]
+  - [Doctor, soothes his ears with warm oil and plugs them with wool, Reach]
   holds: [recruit]
   rooms: [Crystal organ cave, "Crystal miners' tracks"]
   after: He sits on the toolbox with a wide grin, thick wool in both ears and his pickaxe over his shoulder.

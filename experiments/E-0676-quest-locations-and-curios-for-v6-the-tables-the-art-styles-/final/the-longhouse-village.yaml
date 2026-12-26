@@ -86,7 +86,7 @@ curios:
   concept: A catfolk man on a log with a huge feather headdress and a red nose, sneezing into a cloth.
   kind: person
   skills:
-  - [Doctor, "finds out that feathers make him sneeze, and takes them off him", Work]
+  - [Doctor, "finds out that feathers make him sneeze, and takes them off him", Reach]
   - [Leadership, tells him that the company wears helmets and no feathers, Talk]
   holds: [recruit]
   rooms: [Field of hide frames, "Healer's herb hut"]
@@ -133,7 +133,7 @@ curios:
   kind: thing
   skills:
   - [Cooking, "bakes a few more, and everyone eats until they are full", "Work, then all Rest"]
-  - [Doctor, stirs healing bark into the syrup and gives everyone a cake, "Work, then all Rest"]
+  - [Doctor, stirs healing bark into the syrup and gives everyone a cake, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Sugar maple grove, "Healer's herb hut"]
   after: Only crumbs and a few golden drops of syrup are left on the stump.

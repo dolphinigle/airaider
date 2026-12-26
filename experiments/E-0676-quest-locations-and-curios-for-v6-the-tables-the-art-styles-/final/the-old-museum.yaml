@@ -69,7 +69,7 @@ curios:
   concept: A flat glass case on carved wooden legs, with rows of old gold coins on blue velvet and a strong lock.
   kind: thing
   skills:
-  - [Roguery, picks the lock with two bent hairpins, Work]
+  - [Roguery, picks the lock with two bent hairpins, Reach]
   - [Smithing, takes the hinges off the lid, Work]
   holds: [gold]
   rooms: [Room of strange things, Domed entrance hall]
@@ -87,7 +87,7 @@ curios:
   concept: A big orc scholar in round glasses before a crooked lizard skeleton, a last bone in his hand, looking helplessly at the squad.
   kind: person
   skills:
-  - [Doctor, knows where the last bone belongs and puts it in, Work]
+  - [Doctor, knows where the last bone belongs and puts it in, Reach]
   - [Crafting, wires the last bone into its place, Work]
   holds: [recruit]
   rooms: [Giant bone hall, Statue repair workshop]
@@ -134,7 +134,7 @@ curios:
   concept: A glass case with an ancient clay pot full of honey, as golden and sweet as three thousand years ago.
   kind: thing
   skills:
-  - [Doctor, "spreads the honey on everyone's wounds, which soon close", "Work, then all Rest"]
+  - [Doctor, "spreads the honey on everyone's wounds, which soon close", "Reach, then all Rest"]
   - [Cooking, spreads the honey on bread for everyone, "Work, then all Rest"]
   holds: [heals the squad]
   rooms: [Temple in a hall, Planet room]
@@ -143,7 +143,7 @@ curios:
   concept: A big stone guard taken apart for repair, its growling head, its arms and its legs lying in a heap around its body.
   kind: thing
   skills:
-  - [Doctor, "puts it together again, with every arm and leg in the wrong place", Work]
+  - [Doctor, "puts it together again, with every arm and leg in the wrong place", Reach]
   - [Mining, "fixes the pieces with mortar, every one of them in the wrong place", Work]
   holds: [next fight easier]
   rooms: [Statue repair workshop, Cellar of bad copies, Museum front]

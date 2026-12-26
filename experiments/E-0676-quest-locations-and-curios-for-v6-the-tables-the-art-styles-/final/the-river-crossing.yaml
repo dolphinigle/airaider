@@ -86,7 +86,7 @@ curios:
   concept: A man in a torn blue coat, left behind by his own army, sitting against a broken wheel with a wounded leg.
   kind: person
   skills:
-  - [Doctor, cleans the wound and puts a firm bandage on his leg, Work]
+  - [Doctor, cleans the wound and puts a firm bandage on his leg, Reach]
   - [Spirit, closes the wound with holy light and puts a bandage on it, Attack]
   holds: [recruit]
   rooms: [Rutted river meadow, Basket wall, Blown-up bridge]
@@ -161,7 +161,7 @@ curios:
   concept: "A thin catfolk soldier holding smelling salts under the nose of a giant orc sergeant on a stretcher, who is already opening one angry eye."
   kind: person
   skills:
-  - [Doctor, "swaps the smelling salts for a bottle of sleeping drops", Work]
+  - [Doctor, "swaps the smelling salts for a bottle of sleeping drops", Reach]
   - [Leadership, "tells the thin soldier how quiet the camp is while this sergeant sleeps", Talk]
   holds: ["danger: next fight harder"]
   rooms: [Rope and anchor shed, Basket wall, Flagged river ford]

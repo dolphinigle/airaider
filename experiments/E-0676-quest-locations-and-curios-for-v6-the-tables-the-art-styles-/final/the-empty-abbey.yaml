@@ -124,7 +124,7 @@ curios:
   kind: thing
   skills:
   - [Spirit, prays in front of it until it opens and lets itself be taken, Work]
-  - [Roguery, shakes it politely and pulls it off the stand, Work]
+  - [Roguery, shakes it politely and pulls it off the stand, Reach]
   holds: [valuable item]
   rooms: [Golden robe room, "Abbots' crypt"]
   after: The marble stand is bare.
@@ -133,7 +133,7 @@ curios:
   kind: person
   skills:
   - [Negotiation, "asks her kindly for help, and she cares for everyone", Talk]
-  - [Doctor, "works at her side, and together they bandage everyone", Work]
+  - [Doctor, "works at her side, and together they bandage everyone", Reach]
   holds: [heals the squad]
   rooms: [Cold warming room, Frozen wash hall, "Abbot's study"]
   after: She smiles contentedly, and her tray is empty.
@@ -162,7 +162,7 @@ curios:
   kind: person
   skills:
   - [Spirit, drives the ghost out of him with a holy light, Attack]
-  - [Doctor, "holds a stinging smelling salt under his nose, and the ghost flees", Work]
+  - [Doctor, "holds a stinging smelling salt under his nose, and the ghost flees", Reach]
   holds: ["danger: next fight harder"]
   rooms: ["Abbot's study", Frozen fish pond, White library]
   after: "He sits on the stool with tired brown eyes and rubs his head, and there is no ghost to be seen."

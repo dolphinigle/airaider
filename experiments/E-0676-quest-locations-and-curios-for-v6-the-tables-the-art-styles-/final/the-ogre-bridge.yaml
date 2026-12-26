@@ -70,7 +70,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, unpicks the seam that holds the buckle, Work]
-  - [Roguery, "cuts through the leather, as any purse thief learns", Work]
+  - [Roguery, "cuts through the leather, as any purse thief learns", Reach]
   holds: [gold]
   rooms: [Ogre bedroom, Road on the bridge]
   after: The belt hangs over the trunk without its buckle.
@@ -107,7 +107,7 @@ curios:
   kind: thing
   skills:
   - [Crafting, saws it into fine plates of ivory, Work]
-  - [Doctor, "knows how a tooth is built, and splits it cleanly between its roots", Work]
+  - [Doctor, "knows how a tooth is built, and splits it cleanly between its roots", Reach]
   holds: [material]
   rooms: [Ogre bedroom, "Ogres' larder"]
   after: Only a small heap of white crumbs is left where the tooth stood.
@@ -124,7 +124,7 @@ curios:
   concept: A big ogre sitting on a rock and picking his crooked teeth with a shining golden sword full of jewels.
   kind: person
   skills:
-  - [Doctor, "pulls the bone out from between his teeth, and he gives the sword away", Work]
+  - [Doctor, "pulls the bone out from between his teeth, and he gives the sword away", Reach]
   - [Crafting, "carves him a proper toothpick, and he gives the sword away", Work]
   holds: [valuable item]
   rooms: [Bone arch, Ogre washing place]

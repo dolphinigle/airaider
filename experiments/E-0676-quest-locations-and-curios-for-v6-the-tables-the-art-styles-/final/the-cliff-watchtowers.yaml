@@ -77,7 +77,7 @@ curios:
   concept: An open barrel packed with arrows, all their sharp points up, with a small locked box stuck deep between them.
   kind: thing
   skills:
-  - [Roguery, fishes the box out between the points with a bent wire, Work]
+  - [Roguery, fishes the box out between the points with a bent wire, Reach]
   - [Crafting, saws a hole into the back of the barrel and takes the box out from below, Work]
   holds: [loot box]
   rooms: [Cliff wall top, Stone thrower terrace]
@@ -106,7 +106,7 @@ curios:
   concept: A fallen stone gargoyle sitting against its own broken wing, a blue stone heart glowing in its cracked chest.
   kind: thing
   skills:
-  - [Doctor, "takes the heart out with steady hands, as in an operation", Work]
+  - [Doctor, "takes the heart out with steady hands, as in an operation", Reach]
   - [Mining, taps the heart out of the stone with a small pickaxe, Work]
   holds: [material]
   rooms: [Ledge below the towers, High stone bridge]
@@ -125,7 +125,7 @@ curios:
   kind: thing
   skills:
   - [Smithing, bends the rusty pins open and takes the medals off, Work]
-  - [Roguery, salutes him with one hand and takes the medals off with the other, Work]
+  - [Roguery, salutes him with one hand and takes the medals off with the other, Reach]
   holds: [valuable item]
   rooms: ["Commander's map room", Cliff wall top]
   after: The stone general has a bare chest, full of tiny holes.
@@ -170,7 +170,7 @@ curios:
   concept: A golden griffin with one bleeding wing, rearing up on the path and striking with its claws at everybody who goes by.
   kind: animal
   skills:
-  - [Doctor, "waits until it is tired, then cleans and bandages its wing", Work]
+  - [Doctor, "waits until it is tired, then cleans and bandages its wing", Reach]
   - [Animal Handling, calms it with a low voice and bandages its wing, Work]
   holds: ["danger: one injury"]
   rooms: [Ledge below the towers, Covered bridge]

@@ -134,7 +134,7 @@ curios:
   kind: thing
   skills:
   - [Tailoring, shakes up the cushions and lets everyone sink in, "Work, then all Rest"]
-  - [Doctor, lets everyone lie down in it and sees to every scratch, "Work, then all Rest"]
+  - [Doctor, lets everyone lie down in it and sees to every scratch, "Reach, then all Rest"]
   holds: [heals the squad]
   rooms: [Silk cabin, Floating garden]
   after: The cushions in the basin are squashed flat, and some hang over its edge.
@@ -142,7 +142,7 @@ curios:
   concept: "A fat white goat munching happily on the guards' leather armour and whips, which hang on a wooden stand, half of them already eaten."
   kind: animal
   skills:
-  - [Roguery, "secretly rubs salt into the leather, and the goat eats up all of it", Work]
+  - [Roguery, "secretly rubs salt into the leather, and the goat eats up all of it", Reach]
   - [Animal Handling, feeds it one piece after another by hand, Work]
   holds: [next fight easier]
   rooms: [Steering deck, Rowing deck]

@@ -123,7 +123,7 @@ curios:
   kind: thing
   skills:
   - [Crafting, unties the cords and lifts the mirror off, Work]
-  - [Roguery, throws a dark cloth over its light and carries it off unseen, Work]
+  - [Roguery, throws a dark cloth over its light and carries it off unseen, Reach]
   holds: [valuable item]
   rooms: [Seven moon stones, Shelf of offerings]
   after: Only the three crossed bones are left standing.
@@ -170,7 +170,7 @@ curios:
   kind: person
   skills:
   - [Artistry, "drums for her, slower and slower, until she stands still", Work]
-  - [Doctor, wakes her with a sniff of smelling salts, Work]
+  - [Doctor, wakes her with a sniff of smelling salts, Reach]
   holds: ["danger: one injury"]
   rooms: [Field of stone wolves, Bone chime tree]
   after: She stands still and blinks in surprise, with the two sickles on the ground beside her.
