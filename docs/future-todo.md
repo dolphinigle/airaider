@@ -1200,3 +1200,12 @@ The designer: "pls add todo to draw the woodchips too" (Claude's reading: the wo
 - **Not this:** the carved strips beside the sheets are done for all 53 (point 2736, `docs/img/concept-art/building-strips/`).
 - **Where they go:** `raw/pics/wc-<building>.png` in E-0675's folder; then the building's line in E-0678 `mock/assets.py` (`hall(...)` or `need(...)`: its `cut` names the borrowed one) and its accepted picture in `docs/img/concept-art/screens/` saved again.
 - **First:** a table with one plain sentence a building (docs/design/tables.md), then the size, why and price to the designer (point 2673), then one picture, then the rest.
+
+## FT-143 — v6: the company's flag
+
+**Status:** to design, v6 · **Reported:** 2026-12-26 (D-1103 point 2812)
+
+The designer, on the middle of the building tree: "just put our FLAG there or something" / "(flag is a v6 todo)".
+
+- **Where it goes first:** the middle of the building tree, standing free, no circle round it (E-0685 `prompts/page-tree-2.txt` has a plain red stand-in).
+- **To settle with the designer:** what is on it, and whether the player chooses or changes it.
