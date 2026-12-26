@@ -89,7 +89,14 @@ def loose():
                 a = np.asarray(c).copy(); al = a[..., 3] > 100; y = c.height*2//3+90; x0, x1 = [r for r in C.runs(al[y])][0][1], [r for r in C.runs(al[y])][-1][0]; a[130:, :x0+4] = 0; a[130:, x1-4:] = 0; c = Image.fromarray(a, 'RGBA'); b2 = c.getbbox(); c = c.crop(b2); save(c, 'cloth', c.width/2, 60, K)
                 u = np.asarray(im.crop(b)).copy(); u[:, x0+3:x1-3] = 0; u[320:] = 0; u = Image.fromarray(u, 'RGBA').crop(b2); u = u.crop((0, 0, u.width, 320)); save(u, 'poles', u.width/2, 60, K)
     return K
-PARTS = {'roofs': roofs, 'side': side, 'ground': ground, 'loose': loose}
+def crowns():   # round 8: a roof of its own design for each width, one picture each (crowns.py)
+    K = {}; T = json.load(open(H + '/raw/kit/crowns.json')); want = TIMBER()
+    for i, g in T.items():
+        if not os.path.exists(f'{H}/raw/pics/{i}.png'): print('no', i); continue
+        im = load(i); z = g['z']; f = lambda x, y: ((x+g['ox'])*z, (y+g['oy'])*z); b = (round(f(200, 0)[0]), round(f(0, 46)[1]), round(f(g['n']*W-200, 0)[0]), round(f(0, 92)[1])); have = med(im, b); a = np.asarray(im).astype(float); k = np.clip(want/have, .85, 1.18); a[..., :3] = np.clip(a[..., :3]*k, 0, 255); im = Image.fromarray(a.astype('uint8'), 'RGBA'); c = im.getbbox(); n = f"crown-{g['n']}"
+        im.crop(c).save(f'{O}/{n}.webp', quality=94, method=4); K[n] = [round((c[2]-c[0])/z), round((c[3]-c[1])/z), round(g['ox']-c[0]/z, 1), round(g['oy']-c[1]/z, 1)]; print(n, K[n], 'timber', have.round(), k.round(2))
+    return K
+PARTS = {'crowns': crowns, 'roofs': roofs, 'side': side, 'ground': ground, 'loose': loose}
 def run(n): return PARTS[n]()
 if __name__ == '__main__':
     f = H + '/raw/kit/kit3.json'; K = json.load(open(f)) if os.path.exists(f) else {}; a = sys.argv[1:] or list(PARTS)

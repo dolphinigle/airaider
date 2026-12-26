@@ -14,7 +14,7 @@ table{border-collapse:collapse;width:100%;background:var(--card);font-size:15px}
 .kit{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}img{max-width:100%}.pic{border-radius:8px;border:1px solid var(--line);display:block;width:100%}.kit figure{margin:0;background:#8b8f94;border-radius:8px;padding:10px;color:#fff;font-size:14px;display:flex;flex-direction:column;justify-content:space-between}.kit canvas{width:100%;height:130px;object-fit:contain}.kit figcaption{margin-top:6px}
 .small{color:var(--soft);font-size:14px}input[type=range]{width:170px}ol li,ul li{margin:4px 0;max-width:85ch}
 </style></head><body><main>
-<h1>The fort, built from pieces</h1><p class="small">Tier 1. New: roofs for one, two and three columns that follow their neighbours, walkway ends, outer corners, rock and grass round the fort. Pick a shape, or add and remove rooms, to see them change. Six room pictures are used over and over.</p>
+<h1>The fort, built from pieces</h1><p class="small">Tier 1. New: the five-column roof is one roof of its own design. The other roofs are still the old ones and will be redrawn the same way. Six room pictures are used over and over.</p>
 <nav role="tablist"><button data-t="demo" aria-selected="true">The fort</button><button data-t="how">How it works</button><button data-t="kit">The pieces</button></nav>
 <section id="demo">
 <div id="sets" hidden></div><p id="note" hidden></p>
@@ -46,6 +46,7 @@ function piece(l,k,x,y,o={}){const p=K[k];if(!p){UNK.add(k);return}const G=S/784
 const gtop=c=>top_(c),roofs=()=>{const o=[];for(let a=0;a<N;){const f=gtop(a);if(f<0){a++;continue}let b=a;while(b+1<N&&gtop(b+1)===f)b++;const l=gtop(a-1)>f,r=gtop(b+1)>f,n=b-a+1,put=(k,m,c,fl)=>o.push({k,m,c,fl,f,l:l&&c===a,r:r&&c+m-1===b});
   if(l&&r){if(n>3){put('flat',n-3,a);put('flat',3,b-2)}else put('flat',n,a)}
   else if(l||r){const m=Math.min(3,n);put('lean',m,l?a:b-m+1,r);if(n>3)put('flat',n-3,l?a+3:a)}
+  else if(K['crown-'+n])put('crown',n,a);
   else if(n>3){const m=n===4?2:3;put('flat',1,a);put('gable',m,a+1);put('flat',1,b)}else put('gable',n,a);
   a=b+1}return o};
 function layout(){items=[];const cells=Object.keys(FORT).map(k=>k.split(',').map(Number)),fs=[...new Set(cells.map(c=>c[1]))].sort((a,b)=>b-a);
@@ -61,21 +62,22 @@ function layout(){items=[];const cells=Object.keys(FORT).map(k=>k.split(',').map
    if(a&&b){piece('rail','wrap-'+(1+c%2),x,F+34,{s:1.05});continue}
    end(x,f,F,b?-1:1,top_(b?c-1:c),f===top_(b?c:c-1))}
  }
- const RS=roofs(),rank={flat:0,lean:1,gable:2};for(const [x,f] of spots2(RS))piece('roof','poles',x,-f*S-RH-190,{s:1.15});
- for(const r of RS)if(r.m===2&&r.k!=='flat'||r.k==='lean'&&r.m===3){const d=r.k==='gable'?1.42*W:.62*W,x=(r.fl?r.c+r.m:r.c)*W+(r.fl?-d:d);piece('roof','chimney',x,-r.f*S-RH+line(r.k+'-'+r.m,d)+105,{s:.8})}
- RS.sort((a,b)=>a.f-b.f||rank[a.k]-rank[b.k]);for(const r of RS)piece('roof',`r-${r.k}-${r.m}`,(r.c+(r.fl?r.m:0))*W+(r.k==='lean'?(r.fl?26:-26):0),-r.f*S-RH,{flip:r.fl,x:{clip:[r.l?r.c*W+36:-1e5,r.r?(r.c+r.m)*W-36:1e5]}});
- for(const r of RS){if(r.l)lash(r.c*W,r);if(r.r)lash((r.c+r.m)*W,r);if(r.k!=='flat')for(const [q,x] of [[r.l,r.c*W],[r.r,(r.c+r.m)*W]])if(!q)piece('ends','wrap-1',x,-r.f*S-RH+34,{s:1.15})}
+ const RS=roofs(),rank={flat:0,lean:1,gable:2,crown:2};for(const [x,f] of spots2(RS))piece('roof','poles',x,-f*S-RH-190,{s:1.15});
+ for(const r of RS)if(r.m===2&&r.k!=='flat'&&r.k!=='crown'||r.k==='lean'&&r.m===3){const d=r.k==='gable'?1.42*W:.62*W,x=(r.fl?r.c+r.m:r.c)*W+(r.fl?-d:d);piece('roof','chimney',x,-r.f*S-RH+line(r.k+'-'+r.m,d)+105,{s:.8})}
+ RS.sort((a,b)=>a.f-b.f||rank[a.k]-rank[b.k]);for(const r of RS)piece('roof',(r.k==='crown'?'':'r-')+`${r.k}-${r.m}`,(r.c+(r.fl?r.m:0))*W+(r.k==='lean'?(r.fl?26:-26):0),-r.f*S-RH,{flip:r.fl,x:{clip:[r.l?r.c*W+36:-1e5,r.r?(r.c+r.m)*W-36:1e5]}});
+ for(const r of RS){if(r.l)lash(r.c*W,r);if(r.r)lash((r.c+r.m)*W,r);if(r.k!=='flat'&&r.k!=='crown')for(const [q,x] of [[r.l,r.c*W],[r.r,(r.c+r.m)*W]])if(!q)piece('ends','wrap-1',x,-r.f*S-RH+34,{s:1.15})}
  earth();
  for(const [f,x,fl] of stairsNow(fs))piece('stairs','stair',x*W,-f*S-14,{flip:fl,x:{drag:'s'}});
  decor.forEach((d,i)=>{if(has(Math.floor(d[2]),d[1]))piece('decor','decor-'+d[0],d[2]*W,-d[1]*S-2,{s:d[3]*1.2,x:{dec:i}})});
  lamps=[];for(const k of Object.keys(FORT)){const [c,f]=k.split(',').map(Number),x=(c+((c+f+20)%2?.2:.8))*W,y=-f*S-RH+34;piece('hang','lamp-'+Math.floor(rnd(c,f,11)*5),x,y,{s:.52});lamps.push([x,y+100])}
  banners(RS);outside();stamp++;dirty=true}
+const crowned=(x,s)=>roofs().some(r=>r.k==='crown'&&(s<0?r.c:r.c+r.m)*W===x);
 const LINE=/*LINE*/{},line=(k,x)=>{const L=LINE[k];for(let i=0;i<L.length-1;i++)if(x<=L[i+1][0])return L[i][1]+(L[i+1][1]-L[i][1])*(x-L[i][0])/(L[i+1][0]-L[i][0]);return 0};
 const lash=(x,r)=>{const y=r.k==='flat'?-30:-({1:430,2:560,3:640}[r.m])+40;piece('ends','wrap-1',x,-r.f*S-RH+y,{s:1.1})};
 // one end of a storey: open air down to the ground, a lower roof right beside it, air above a roof, or rock
 function end(x,f,F,s,nt,last){const fl=s>0;
  if(f<0){piece('walk','deck-end',x+s*36,F,{flip:fl});piece('rail','newel',x-s*30,F+2,{s:.62});return}
- if(nt<0){piece('facade','side-post',x,F,{flip:fl});if(last)piece('roof','side-top',x,F-RH,{flip:fl});if(f)piece('walk','side-joint',x,F,{flip:fl});else{piece('walk','curb-end',x+s*36,F,{flip:fl});piece('walk','side-foot',x,F-16,{flip:fl});piece('ends','tuft',x+s*232,F+88,{flip:fl,s:1.1});piece('yard','tuft',x+s*150,F-4,{flip:!fl,s:1.25})}}
+ if(nt<0){piece('facade','side-post',x,F,{flip:fl});if(last&&!crowned(x,s))piece('roof','side-top',x,F-RH,{flip:fl});if(f)piece('walk','side-joint',x,F,{flip:fl});else{piece('walk','curb-end',x+s*36,F,{flip:fl});piece('walk','side-foot',x,F-16,{flip:fl});piece('ends','tuft',x+s*232,F+88,{flip:fl,s:1.1});piece('yard','tuft',x+s*150,F-4,{flip:!fl,s:1.25})}}
  else if(f>nt+1){piece('walk','stub',x+s*38,F,{flip:fl});piece('rail','wrap-1',x,F+34,{s:1.05})}
  else piece('rail','wrap-1',x,F+34,{s:1.05});
  if(last&&nt>=0&&f>nt)piece('roof','finial',x,F-RH+20,{});
@@ -91,9 +93,9 @@ function earth(){const E=[];
 const SP=/*STAIRX*/{};
 function stairsNow(fs){const o=[];for(const f of fs){if(!fs.includes(f+1))continue;const ok=x=>{const a=Math.floor(x-.37),b=Math.floor(x+.37);return[a,b].every(c=>has(c,f)&&has(c,f+1))},w=(SP[f]||[]).filter(ok);if(!w.length){for(let c=1;c<N&&!w.length;c++)if(ok(c))w.push(c);for(let c=0;c<N&&!w.length;c++)if(ok(c+.5))w.push(c+.5)}w.forEach((x,i)=>o.push([f,x,(f+i+20)%2]))}return o}
 const spots2=RS=>{const F=RS.filter(r=>r.k==='flat');return F.length>1?[F[0],F[F.length-1]].map(r=>[(r.c+r.m/2)*W,r.f]):F.length&&F[0].m>1?[.5,F[0].m-.5].map(d=>[(F[0].c+d)*W,F[0].f]):[]};   // the banner hangs on two bays only
-function banners(RS){const P=spots2(RS),hi=Math.max(...RS.map(r=>r.f)),g=RS.find(r=>r.f===hi&&r.k==='gable');
+function banners(RS){const P=spots2(RS),hi=Math.max(...RS.map(r=>r.f)),g=RS.find(r=>r.f===hi&&(r.k==='gable'||r.k==='crown'));if(!P.length&&g&&g.k==='crown'&&g.m>3){for(const x of [g.c+1,g.c+g.m-1])piece('hang','cloth',x*W,-hi*S-RH+190,{s:1});P.done=1}
  for(const [x,f] of P)piece('hang','cloth',x,-f*S-RH-190,{s:1.15});
- if(!P.length&&g&&hi>0)for(const x of [g.c,g.c+g.m])if(top_(x===g.c?x-1:x)>=0)piece('hang','cloth',x*W,-hi*S-RH+130,{s:1});
+ if(!P.length&&!P.done&&g&&hi>0)for(const x of [g.c,g.c+g.m])if(top_(x===g.c?x-1:x)>=0)piece('hang','cloth',x*W,-hi*S-RH+130,{s:1});
  for(let c=0;c<N;c++)if(at(c,0)==='gate'){piece('hang','flag',c*W+150,-34,{s:.72});piece('hang','flag',(c+1)*W-150,-34,{s:.72,flip:1})}}
 function outside(){let a=N,b=-1;for(let c=0;c<N;c++)if(has(c,0)){a=Math.min(a,c);b=Math.max(b,c)}if(b<0)return;const L=a*W,R=(b+1)*W,p=(n,x,s,fl)=>piece('yard',n,x,22,{s,flip:fl});
  p('pal-wide',L-560,1);p('pal-wide',L-1300,1,1);p('bush',L-1660,1.15);p('clump',L-300,.62);p('fence',L-1960,1);p('fence',L-2520,1);
@@ -158,7 +160,7 @@ function spots(){const o=[];for(let c=0;c<N;c++){const t=top_(c),b=bot(c);if(t<3
 const GRID=/*GRID*/{},SHAPES=/*SHAPES*/[];
 function toggle(s){const k=s.c+','+s.f;if(s.add)FORT[k]=GRID[k];else delete FORT[k];layout();setWalk()}
 function outline(v){for(const k in FORT)delete FORT[k];v.forEach(([t,b],c)=>{for(let f=0;f<t;f++)FORT[c+','+f]=GRID[c+','+f];for(let f=-1;f>=-b;f--)FORT[c+','+f]=GRID[c+','+f]});layout();setWalk();view(vw)}
-function view(v){vw=v;const w=cv.clientWidth,h=cv.clientHeight;if(v==='fort'){const hi=Math.max(...COLS.map(top_)),lo=Math.min(...COLS.map(bot)),H=(hi-lo+1)*S+640;Z=Math.min(w/(N*W+700),h/H);X=N/2*W;Y=(-(hi+1)*S-430+(-lo*S)+190)/2+20}else{Z=w/(v==='three'?2*W+140:W+120);X=v==='three'?1*W:.5*W;Y=v==='three'?-S+30:-RH/2+20}dirty=true}
+function view(v){vw=v;const w=cv.clientWidth,h=cv.clientHeight;if(v==='fort'){const hi=Math.max(...COLS.map(top_)),lo=Math.min(...COLS.map(bot)),up=Math.max(640,...roofs().filter(r=>r.f===hi).map(r=>((K[r.k+'-'+r.m]||[0,0,0,0])[3]||0)+130)),H=(hi-lo+1)*S+up;Z=Math.min(w/(N*W+(K['crown-5']?1100:700)),h/H);X=N/2*W;Y=(-(hi+1)*S-up+210+(-lo*S)+190)/2+20}else{Z=w/(v==='three'?2*W+140:W+120);X=v==='three'?1*W:.5*W;Y=v==='three'?-S+30:-RH/2+20}dirty=true}
 let down=null;const world=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left-cv.clientWidth/2)/Z+X,(e.clientY-r.top-cv.clientHeight/2)/Z+Y]};
 cv.addEventListener('pointerdown',e=>{const [x,y]=world(e);cv.setPointerCapture(e.pointerId);if(build){const s=spots().find(s=>Math.hypot(s.x-x,s.y-y)<34/Z);if(s){toggle(s);return}}
  const d=[...items].reverse().find(o=>o.dec!==undefined&&x>o.x&&x<o.x+o.w&&y>o.y&&y<o.y+o.h);down={x:e.clientX,y:e.clientY,X,Y,d:d?decor[d.dec]:null};cv.classList.add('drag')});

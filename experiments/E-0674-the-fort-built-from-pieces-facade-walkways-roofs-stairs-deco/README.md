@@ -104,9 +104,9 @@ Looked at close up, the concept picture's edges are handsome because everything 
 
 ## Next
 
-**START HERE: the designer's look at round 7** (https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z). No room is drawn until the fort's look is accepted (point 2655). The rooms' style is settled: big and bold, 6:3, rim light, whole room darkened.
+**START HERE: round 8, the designer's look at the five-column roof** (point 2679; https://claude.ai/artifact/S44wmXKRXAMP7t8VieGJ6z, opens on it). No room is drawn until the fort's look is accepted (point 2655). The rooms' style is settled: big and bold, 6:3, rim light, whole room darkened.
 
-1. What the designer names in the roofs, joins, ends and ground.
+1. **On their yes to `c-5`:** the roofs for one to four columns the same way, one picture each, every width its own design and grander as it widens, eaves 320 units past the corner posts on carved brackets; then the leaning roofs for one to four columns. `crowns.py` makes plan and prompt (add the width to `D`), `draw.sh c-<n> raw/plan/c-<n>.png raw/plan/look-crown.png` with `SHAPE` naming the plan's ratio, `pieces3.py crowns` cuts; the page uses `crown-<n>` wherever it exists and the old gables elsewhere. `c-5` fits its plan 83.5% (Haiku 8 of 10; it finds the shingles busy at small size and no fault in the whole fort). `gaps.mjs`, `near4.mjs` and `try4.mjs` not rerun yet: do so when all widths are in.
 2. The details by kind and the decorations redrawn in the clean line, one sheet first.
 3. **The rooms' size is agreed: Codex, 6:3, 1774 x 887 (point 2676).** Then the 101 tier 1 rooms (`styles.py wide()` has the words; each room needs its own dark wall colour; right with 1, 2 and 5 workers, two the usual), then the method into scene-art.md and place-art.md, then tiers 2 to 6 of the frame (about 22 sheets each).
 
