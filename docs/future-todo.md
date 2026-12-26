@@ -1174,3 +1174,12 @@ The designer: "after we finalize the top bar and embassy concept arts, we should
 - **Screens still in the old look** (`docs/img/concept-art/screens/`): `building-4-tavern`, `-5-warehouse`, `-6-brokers-hall`, `-7-dormitory`, `-8-dormitory-rooms`, `-9-prison`, `-10-museum`, `-11-torture-chamber`, `-12-training-pit`, `-14-war-room`, `-15-gate`, `rooms-1` to `-3`, `cells-1` to `-3`. The Training Hall is not drawn at all.
 - **The carved strips:** the farm, the smithy and the Embassy have one (E-0675 `raw/pics/st-*.png`, E-0673 `st-embassy.png`; prompts beside them); every other building needs its own. One drawing a building, the six tier colours come by code (`strips` in E-0675 `mock/parts.py`). Propose the size to the designer first (point 2671).
 
+## FT-139 — v6: demolish an empty foundation or an empty dug room
+
+**Status:** v6 (the real game) · **Reported:** 2026-12-26 (D-1103 point 2721)
+
+The designer, verbatim: "add note for v6: allow demolishing foundation as long as its empty. same for mines".
+
+- An empty **foundation** (above ground) can be taken down, and an empty **dug room** (below ground) filled in. A slot with a building in it cannot; this changes only that part of D-1200's "No demolishing".
+- Claude read "mines" as the dug rooms, not the Mine building.
+- **To settle when it is built:** a slot that holds up another (a foundation or building above it, a dug room reached only through it), and whether any of the gold comes back.

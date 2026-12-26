@@ -5,7 +5,7 @@ status: accepted
 date: 2026-11-22
 decided-by: designer
 supersedes: []
-amends: [D-1100, D-1102]
+amends: [D-1100, D-1102, D-1200]
 superseded-by:
 evidence: []
 sources: []
@@ -5405,3 +5405,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2717. **The pilot's pictures look good but a bit too bright (2026-12-26, the designer; E-0676 round 10).** Verbatim: "they look good but a bit too bright? what is the prompt that causes that?" *Found:* Claude had put its own line, "Bright enough to see every corner, with strong colours.", in place of the shared illustration file's "Light and colours match the scene's mood, weather and hour." The Cocoon hall drawn again with the shared line and "a dim cave, its far corners in deep shadow": average brightness 91 (was 128). Both are on the page; the other two rooms wait for the designer's pick.
 
 2720. **More variations of every fort piece, two designs for every roof, as many walls below the ground as above (2026-12-26, the designer).** Verbatim: "walls between rooms: this needs upper and lowerground toor ight? and 5 seems too low, since we can draw several in one prompt right? thinking 20-30. same with walkway and rails, probably want some variations too. same with outer corners, stairs, yard want variations. pls propose again and indicate which ones can be made several in one call"; on 18 walls above and 12 below: "no i mean not the same AMOUNT"; then "roof i think should have two variatiosn each too. can you demo it on the T1". *Claude's proposal a tier, the numbers not yet agreed (designs / to a call):* walls 18 above and 18 below / 6; walkway floors and rails 12 / 6; outer corners 4 / 4, not tried; walkway ends and footings 6 / 6; stairs 6 / 3; yard 12 / 6; beams 4 / 4, not tried; lanterns and small parts 10 / 10; roofs 24: the six one column wide / 3, the rest one each. In all 114 designs in 36 calls. The material and the build stay the same in a tier, only what is on a piece and its age vary (pt 2693). *Made for tier 1 (round 13), waiting for the designer's look:* the twelve second roofs; the fort mixes both designs and gives two alike places different ones.
+
+2721. **v6: an empty foundation can be demolished, and an empty dug room the same way (2026-12-26, the designer).** Verbatim: "add note for v6: allow demolishing foundation as long as its empty. same for mines". This changes D-1200's "No demolishing" for empty slots only; a building still cannot be demolished. *Claude's reading:* "mines" are the rooms dug below ground, the foundation's counterpart (points 829, 1023), not the Mine building. The note: [FT-139](../future-todo.md).
