@@ -7,7 +7,7 @@ for i, (g, n, _) in enumerate(p.SAMPLES):
     if g in T and n in T[g] and n != 'Arm': put(g, n, f'k-{i % 8}-{i // 8}')
 for i, (n, _) in enumerate(p.CON): put('Personality and mood', n, f'p-{i % 7}-{i // 7}')
 for i, (n, k, _) in enumerate(p.FAC): put('Factions', n, {'jarldom': 'f-3-0', 'empire': 'f-3-1', 'throne': 'f-3-2'}.get(k, f'f-{i // 4}-{i % 4}'))
-for n in T['Faction marks']: put('Faction marks', n, 'fac-mark-' + n.lower().replace(' ', '-'))  # marks.py
+for n in T['Faction marks']: put('Faction marks', n, 'fac-mark-' + n.lower().replace(' ', '-') + '-full')  # many-coloured, lifted by E-0673 marks.py (point 2707); without -full: the one-colour ones of marks.py
 put('Injuries', 'Arm', 'f-3-3'); put('Goods', 'Iron', 'w-mix-2'); put('Goods', 'Steel', 'w-mix-3'); put('Skills and attributes', 'Strength', 'w-mix-1')
 for s, L in {'c4-farm1': 'Vegetables Grain Flax Fruit', 'c4-farm2': 'Flowers Smokeleaf - Mandrake'}.items():
     for c, n in enumerate(L.split()):
@@ -56,7 +56,7 @@ W['Skills and attributes', 'Strength'] = 'r-str-0'
 PLAIN = {n: f'b-{i % 14:02}-{i // 14}' for i, n in enumerate(p.BLD)}  # every building without a sign
 PLAIN |= {'Laundry': 'r-pal-0', 'Captive Classroom': 'r-pal-1'}
 for n in p.BLD: W['Buildings', n] = 'on-' + n.lower().replace(' ', '-').replace("'", '')  # on its family's sign (signs.py)
-for n in T['Faction marks']: W['Factions', n] = 'fac-emblem-' + n.lower().replace(' ', '-')  # the final colours (point 2692)
+for n in T['Faction marks']: W['Factions', n] = 'fac-emblem-' + n.lower().replace(' ', '-') + '-full'  # on the final cloth colours (points 2692, 2707)
 if __name__ == '__main__':
     for s, m, b in S:
         if not os.path.exists(f'raw/pics/{s}.png'): open(f'prompts/{s}.txt', 'w').write(m([T[g][n] for g, n in b]))
