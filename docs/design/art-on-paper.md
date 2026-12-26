@@ -8,7 +8,7 @@ A light sheet of paper with a large woodcut in its background, in the subject's 
 
 **Paper is the whole game's look for reports and lists** (point 2496; [ui-language.md](ui-language.md) principle 12). Done: the goods list (point 2504), the end of the week (point 2529: one brown ink, fainter in the game than in its picture). Next: Morale and Terror (E-0667).
 
-**Beside a picture** (point 2482): a strip printed from a woodblock in the same hand stands between the two, and neither the picture nor the drawing runs under it.
+**Beside a picture** (point 2482): a strip printed from a woodblock in the same hand stands between the two, and neither the picture nor the drawing runs under it. How to write and make one: [wood-carvings.md](wood-carvings.md).
 
 ## Always a woodcut
 
