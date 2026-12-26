@@ -5583,3 +5583,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2803. **The building tree's layout is approved; its groups are told apart by the art, not by boxes (2026-12-26, the designer; E-0685).** Verbatim: "yes looks good. pls notify the concept art maker that you segregating by category should be done via art instead of squares etc ike you do."
 
 2804. **v6 principle: text is never part of an image (2026-12-26, the designer).** Verbatim: "btw add a principle to v6 design in general: texts should NOT be images, to support translations". Written as [ui-language.md](../design/ui-language.md) principle 15; [art.md](../design/art.md) section 3 and FT-078 point to it.
+
+2805. **All curios read again by the notes of points 2785 to 2788, and sixteen new trials shown (2026-12-26, Claude, on the designer's word; E-0676).** Twelve writers changed 1,884 of the 4,680 curios, then four readers laid one kind side by side over all 360 places and changed 419 more. The sixteen trials (one random place each, for the kinds that changed most) wait for the designer's look.
