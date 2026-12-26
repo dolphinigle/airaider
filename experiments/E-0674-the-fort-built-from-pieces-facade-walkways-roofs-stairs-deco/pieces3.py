@@ -92,17 +92,26 @@ def loose():
                 u = np.asarray(im.crop(b)).copy(); u[:, x0+3:x1-3] = 0; u[320:] = 0; u = Image.fromarray(u, 'RGBA').crop(b2); u = u.crop((0, 0, u.width, 320)); save(u, 'poles', u.width/2, 60, K)
     return K
 CHIM = {'c-2': [2445], 'c-4': [5265], 'c-5': [5145], 'l-2': [2160], 'l-3': [780], 'l-4': [1580], 'v-2': [1440], 'v-3': [3180], 'c-3b': [2645], 'c-4b': [1645, 4115], 'c-5b': [2650], 'l-3b': [2060], 'l-4b': [2880]}   # where the plan stands a chimney; tier 2's free roofs are mirrored
-CHIM |= {'t2-'+k: [int(k[2])*1440-x for x in v] if k[0] == 'c' else v for k, v in CHIM.items()}; CHIM['t2-l-2'] = [2150]
+CHIM |= {'t2-'+k: [int(k[2])*1440-x for x in v] if k[0] == 'c' else v for k, v in CHIM.items()}; CHIM['t2-l-2'] = [2150]; CHIM |= {f't{t}-'+k: v for t in (3, 4, 5, 6) for k, v in list(CHIM.items()) if k[0] != 't'}
 FOOT = 50
+NEW = {f't{t}-'+i: w for t, d in __import__('roofs3').D.items() for i, (_, w) in d.items()}
+def own(im, at):   # of a sheet with three roofs only this one: what reaches in from a neighbour's place is wiped
+    a = np.asarray(im).copy(); lab, k = N.label(a[..., 3] > 40); x0, x1 = max(0, at[0]), min(a.shape[1], at[1]); inn = np.bincount(lab[:, x0:x1].ravel(), minlength=k+1); al = np.bincount(lab.ravel(), minlength=k+1); keep = inn > .5*al; keep[0] = False; a[~keep[lab]] = 0; a[:, :x0-60 if x0 > 60 else 0] = 0; return Image.fromarray(a, 'RGBA')
+def lit(a, z, g):   # tier 3 on: the lit windows found in the picture itself, for its plan no longer draws them (roofs3.py)
+    c = a[..., :3].max(-1); lo = a[..., :3].min(-1); h = (a[..., 1]-lo)/np.maximum(c-lo, 1); m = (a[..., 3] > 128) & (a[..., 0] >= c-1) & (lo == a[..., 2]) & (c > 185) & ((c-lo)/np.maximum(c, 1) > .42) & (h > .4) & (h < .97); k = max(3, round(34*z)); lab, _ = N.label(N.binary_closing(np.pad(m, k), np.ones((k, k)))[k:-k, k:-k]); W_ = []
+    for n, o in enumerate(N.find_objects(lab)):
+        w, h_ = (o[1].stop-o[1].start)/z, (o[0].stop-o[0].start)/z; x, y = (o[1].start+o[1].stop)/2, (o[0].start+o[0].stop)/2
+        if w > 60 and h_ > 60 and (m[o] & (lab[o] == n+1)).mean() > .3 and ('at' not in g or g['at'][0] <= x < g['at'][1]): W_.append([round(x/z-g['ox']), round(y/z-g['oy']), round(min(max(w, h_)*.8, 420) if max(w, h_)*.8 > 170 else 170)])
+    return W_
 def crown(q):   # one roof, summer (q[3] '') or winter ('w'): its sheet keyed, its own part of it, its timber's colour, and what is lit on it
     i, g, want, snow = q; s0 = g.get('sheet', i); new = os.path.exists(f'{H}/raw/pics/{s0}s{snow}.png'); s = s0+'s'+snow if new else s0+'p'+snow if os.path.exists(f'{H}/raw/pics/{s0}p{snow}.png') else '' if snow else s0; late = i[:3] if i[0] == 't' else ''; j = i[len(late):]
     if not s or not os.path.exists(f'{H}/raw/pics/{s}.png'): return {}
     im = load(s); z = g['z']
-    if 'at' in g: a = np.asarray(im).copy(); a[:, :max(0, g['at'][0])] = 0; a[:, g['at'][1]:] = 0; im = Image.fromarray(a, 'RGBA')
+    if 'at' in g: im = own(im, g['at'])
     if s != s0:   # back onto the plan's own foot: an eave that falls short, or a foot that floats, would leave the wall bare. Winter goes as its summer twin went
-        sm = load(s0+('s' if new else 'p')) if snow else im; pl = f'{H}/raw/plan/{s0}.png'; pl = pl if os.path.exists(pl) else f'{H}/raw/plan/{s0}p.png'; pq = np.asarray(Image.open(pl).convert('RGB').resize(im.size)).astype(int); pm = (np.abs(pq-[255, 0, 255]).sum(-1) > 120); dm = np.asarray(sm.resize(im.size))[..., 3] > 128; y = round((66+g['oy'])*z)
+        sm = load(s0+('s' if new else 'p')) if snow else im; sm = own(sm, g['at']) if 'at' in g else sm; pl = f'{H}/raw/plan/{s0}.png'; pl = pl if os.path.exists(pl) else f'{H}/raw/plan/{s0}p.png'; pq = np.asarray(Image.open(pl).convert('RGB').resize(im.size)).astype(int); pm = (np.abs(pq-[255, 0, 255]).sum(-1) > 120); dm = np.asarray(sm.resize(im.size))[..., 3] > 128; y = round((66+g['oy'])*z)
         if 'at' in g:
-            for m in (pm, dm := dm.copy()): m[:, :max(0, g['at'][0])] = 0; m[:, g['at'][1]:] = 0
+            for m in (pm,): m[:, :max(0, g['at'][0])] = 0; m[:, g['at'][1]:] = 0
         y0, full = y, dm[y-60:y-20].mean()
         while dm[y-5:y+5].mean() < .85*full and y > y0-40: y -= 2   # a roof whose foot ends a hair higher is measured just inside it
         ex = lambda m: (lambda k: (k[0], k[-1]))(np.flatnonzero(m[y-5:y+5].mean(0) > .5)); (p0, p1), (d0, d1) = ex(pm), ex(dm); r = (d1-d0)/(p1-p0) if abs(d0-p0)+abs(d1-p1) > 6 else 1
@@ -116,8 +125,9 @@ def crown(q):   # one roof, summer (q[3] '') or winter ('w'): its sheet keyed, i
     for o in N.find_objects(lab):
         w, h = (o[1].stop-o[1].start)/z, (o[0].stop-o[0].start)/z; x = (o[1].start+o[1].stop)/2
         if w > 60 and h > 60 and ('at' not in g or g['at'][0] <= x < g['at'][1]): W_.append([round(x/z-g['ox']), round((o[0].start+o[0].stop)/2/z-g['oy'])-(98-FOOT if s != s0 else 0), round(max(max(w, h)*.8, 170))])
+    if late in ('t3-', 't4-', 't5-', 't6-'): W_ = lit(a, z, g)
     al = p[..., 3] > 128; C_ = []
-    for x in CHIM.get(i, []):   # the chimney's flat top: the highest level stretch near its planned place
+    for x in (CHIM.get(i, []) if 'himney' in NEW.get(i, 'chimney') else []):   # the chimney's flat top: the highest level stretch near its planned place
         t = [(int(np.argmax(al[:, round(f(X, 0)[0])]))/z-g['oy'], X) for X in range(x-420, x+421, 20)]; ch = [(y, X) for (y, X), (y2, _), (y3, _) in zip(t[1:], t[2:], t[3:]) if max(abs(y-y2), abs(y-y3)) < 16 and y < -480]; C_.append([X_[len(X_)//2] if (X_ := [X for y, X in ch if y-min(ch)[0] < 24]) else x, round(min(ch)[0]) if ch else -600])
     return {n: [round((c[2]-c[0])/z), round((c[3]-c[1])/z), round(g['ox']-c[0]/z, 1), round(g['oy']-c[1]/z, 1)], '_'+n: [C_, W_]}
 def crowns(ids=()):   # a roof of its own design for each width, twice (crowns.py); alive.json says where each smokes and glows

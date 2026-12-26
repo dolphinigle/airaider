@@ -33,6 +33,9 @@ rooms:
   ground: Smooth waxed floorboards
   cover: indoors
   holds: [fight, curio]
+  picture: p10-r2
+  words: "A wide loft where a shipyard makes its sails, under a high pointed roof of heavy dark beams. Huge red sails hang from the beams like curtains, with great golden dragons half sewn onto them, and long tables with rolls of red cloth, ropes and baskets of golden thread stand along the back wall."
+  light: "warm light from a row of round windows, glowing red through the hanging sails"
 - name: Red paint yard
   concept: A yard where long, freshly painted ship's planks hang on ropes like washing, dripping bright red paint onto the stones.
   ground: Red-splashed flagstones
@@ -128,6 +131,8 @@ curios:
   holds: [valuable item]
   rooms: [Red warship harbour, Red sail loft]
   after: A plain green bottle with red ribbons stands in its place.
+  picture: p10-c1-1
+  words: {before: "A big round-bellied bottle of pure shining gold, with a golden stopper, held upright in a stand of dark carved wood as high as a person's hip, long red silk ribbons tied around its neck in a great bow.", after: "The same wooden stand, but the bottle in it is a plain one of dull green glass with a cork, the same red ribbons tied around its neck in the same great bow."}
 - name: Steam box full of buns
   concept: A long wooden steam box for bending planks, its lid open, full of fat white buns that the shipbuilders are cooking in it.
   kind: thing

@@ -48,6 +48,9 @@ rooms:
   ground: Sticky wooden planks
   cover: indoors
   holds: [fight, curio]
+  picture: p10-r9
+  words: "A low hall under the thick roots of a giant tree, where goblins brew their beer. The brewing tubs are giant mushrooms with their caps cut off: fat, smooth, cream-white mushroom stems as wide as carts, each with a frilly white skirt around it, hollowed out and full to the brim with brown beer, foam running down their sides. Bent copper pipes join them all together in a wild tangle, two whole giant mushrooms with broad red caps grow between them, and shelves of clay mugs and heaps of small mushrooms fill the back."
+  light: "a dim hall, warm yellow light from glowing mushrooms on the roots"
 - name: Snail shell lane
   concept: A lane of giant empty snail shells used as houses, with little doors, chimneys and lit windows.
   ground: Shiny flat clay
@@ -111,14 +114,16 @@ curios:
   rooms: [Under the giant cap, Field of puffballs]
   after: The moth rests there quietly, its wings plain soft grey without any dust.
 - name: Mushroom beer tub
-  concept: A hollow mushroom stalk as big as a barrel with a wooden tap in it, brown beer foaming over its edge.
+  concept: A fat hollow mushroom used as a beer barrel, its red cap tipped open like a lid and foam running over.
   kind: thing
   skills:
   - [Cooking, tastes the beer and pours the good part into jugs, Work]
   - [Crafting, builds little kegs and fills them all, Work]
   holds: [goods]
   rooms: [Goblin brewery, Village on the caps]
-  after: The hollow stalk is empty, and the last drop hangs from the open tap.
+  after: The hollow mushroom is empty, and the last drop hangs from its open tap.
+  picture: p10-c1-2
+  words: {before: "A giant red mushroom with white spots, used as a beer barrel: its fat, smooth, cream-white stem is as big as a barrel, with a frilly white skirt around it and a wooden tap low in its front, and its red cap is tipped back like an open lid. Brown beer fills the hollow stem, and thick foam swells over its rim and runs down.", after: "The same giant mushroom, its red cap tipped back in the same way, the hollow stem dry and empty, its tap turned open with one last brown drop hanging from it."}
 - name: Swing on pearl necklaces
   concept: A goblins' swing between two thick mushroom stalks, its wooden seat hanging on two long strings of real pearls.
   kind: thing

@@ -43,6 +43,9 @@ rooms:
   ground: Wet stone tiles
   cover: outdoors
   holds: [fight, curio]
+  picture: p10-r4
+  words: "The square courtyard of an old temple in the forest, built around a still green pool. Water lilies cover the pool, ferns and moss grow out of the joints of its high grey walls, a stone gallery with thick pillars runs along the back, and carved stone bears sit between the pillars."
+  light: "soft green daylight, the gallery behind the pillars in deep shade"
 - name: Corridor of carvings
   concept: A long, narrow corridor, its wall one endless stone carving of people and bears dancing together.
   ground: Smooth worn stone
@@ -128,6 +131,8 @@ curios:
   holds: [valuable item]
   rooms: [Green pool court, Offering grove]
   after: Her stone hands are open and empty.
+  picture: p10-c2-2
+  words: {before: "An old grey stone statue of a priestess in a long folded robe, as tall as a grown person, on a low round stone foot. Green moss grows on her shoulders and in the folds of her robe, and she holds a wide shining golden bowl in front of her, her stone fingers closed tightly around it.", after: "The same mossy stone statue in the same pose, but her stone fingers are open and her two hands are empty."}
 - name: Bear-head fountain
   concept: A stone pillar with a bear's head, warm clear water running from its mouth into a round bowl.
   kind: thing

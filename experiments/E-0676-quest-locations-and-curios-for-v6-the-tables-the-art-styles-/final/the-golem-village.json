@@ -81,7 +81,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "p10-r7",
+   "words": "The workshop of a craftsman who carves golems. Rows of chisels, hammers and brushes hang on the wall, large chalk drawings of golems cover the dark boards between them, and a stone couple, a man and a woman twice as tall as a person, stands side by side at the back, finished down to the buttons of their clothes, their faces still smooth and blank.",
+   "light": "warm light from hanging oil lamps, dusty and golden, the corners in shadow"
   },
   {
    "name": "Below the giant steps",
@@ -327,18 +330,18 @@
    "after": "It stands proudly upright with a tray full of empty cups and crumbs."
   },
   {
-   "name": "Golems' order board",
-   "concept": "A big slate on an easel, with chalk pictures that tell the golems to stand guard and crush strangers.",
+   "name": "Golem with open chest",
+   "concept": "A huge stone golem guard asleep on its feet, the iron door in its chest wide open and its glowing red heart in plain reach.",
    "kind": "thing",
    "skills": [
     [
-     "Artistry",
-     "wipes it clean and draws a golem fast asleep in bed",
+     "Smithing",
+     "pulls the hot heart out with long tongs, and the golem falls apart",
      "Work"
     ],
     [
      "Lore",
-     "knows the golems' picture signs, and draws the one for sleep",
+     "reads the rune on the heart backwards, and the golem falls apart",
      "Work"
     ]
    ],
@@ -349,7 +352,14 @@
     "Giant well square",
     "Rune-binder's workshop"
    ],
-   "after": "The slate shows only one picture, a golem asleep in a bed."
+   "after": "The golem is only a heap of stones, with its heart lying dark and cold on top.",
+   "picture": "p10-w8",
+   "words": {
+    "title": "A sleeping stone golem guard, one and a half times as high as a grown person.",
+    "before": "A huge, heavy golem of grey stone blocks stands asleep on its feet, its head sunk forward, its two eye slits dark, its big fists hanging down. A small round iron door in the middle of its chest stands wide open, and inside glows its heart, a bright red stone as big as a melon, its light shining out over the chest.",
+    "after": "The golem has fallen apart into a heap of grey stone blocks, its head with the dark eye slits and one fist still easy to know among them. The heart stone lies on top of the heap, dull, dark and cracked."
+   },
+   "height": 1.55
   },
   {
    "name": "Carpet-beating golem",

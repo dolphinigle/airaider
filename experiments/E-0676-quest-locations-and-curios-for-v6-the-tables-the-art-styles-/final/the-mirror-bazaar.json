@@ -72,7 +72,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "p10-r6",
+   "words": "A hot workshop where mirrors are made. A great round brick furnace glows in its middle, with a dozen little openings full of melted glass, a stone tank of shining liquid silver stands beside it, and new mirrors of every shape, in golden and wooden frames, cool in tall wooden racks along the walls.",
+   "light": "a dim room lit by the orange glow of the furnace, which flashes back from every mirror"
   },
   {
    "name": "Corner of broken mirrors",
@@ -357,7 +360,7 @@
   },
   {
    "name": "Mirror full of fire",
-   "concept": "A tall mirror with a volcano behind the glass, sparks and burning stones flying out of its frame.",
+   "concept": "A tall mirror with a volcano behind the glass, a stream of fire and burning stones shooting out of it right across the way.",
    "kind": "thing",
    "skills": [
     [
@@ -378,7 +381,14 @@
     "Mirror makers' furnace",
     "Corner of broken mirrors"
    ],
-   "after": "A thick wet cloth covers the whole mirror, and only a little steam rises from it."
+   "after": "A thick wet cloth covers the whole mirror, and the way is free of fire.",
+   "picture": "p10-w7",
+   "words": {
+    "title": "A mirror that shoots fire, higher than a grown person.",
+    "before": "A tall mirror in a heavy golden frame on two clawed feet stands at the far end, turned towards the near end. Behind its glass a black volcano erupts, and out of the glass a thick stream of red and orange fire shoots along the whole line to the near end, at the height of a person, with burning stones flying in it. The fire ends in a round burst of flames at the near end, whole, with empty space around it.",
+    "after": "The same tall mirror in the same place at the far end, wholly covered by a thick, dripping wet blanket of dark blue wool, only the clawed feet and the golden top of the frame showing. The fire is gone, and only a few black burnt stones lie on the ground along the line."
+   },
+   "height": 1.5
   },
   {
    "name": "Guard and her double",

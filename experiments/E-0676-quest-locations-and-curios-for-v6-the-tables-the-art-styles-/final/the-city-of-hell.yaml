@@ -19,6 +19,9 @@ rooms:
   ground: Polished red stone
   cover: outdoors
   holds: [fight, curio]
+  picture: p10-r10
+  words: "A grand square in the city of the devils. Three round fountains of polished black stone stand in a row, with horned stone heads on their rims, and tall flames shoot up from them instead of water. Behind them rise palaces of dark red stone with pointed windows, black iron balconies and curved horns on their roofs."
+  light: "deep red shade between the palaces, lit by the bright orange flames"
 - name: Imps' post office
   concept: A tall hall with thousands of little letter holes, and brass slides winding down from all of them.
   ground: Yellow and black tiles
@@ -181,8 +184,10 @@ curios:
   concept: A gate made of giant three-pointed iron forks, planted side by side right across the way.
   kind: thing
   skills:
-  - [Smithing, saws through the two middle forks and lifts them out, Work]
-  - [Alchemy, pours acid on the two middle forks until they fall over, Work]
+  - [Smithing, saws through the middle forks and carries them off, Work]
+  - [Alchemy, pours acid on the middle forks until they have melted away, Work]
   holds: ["danger: the quest ends"]
   rooms: ["Hell's gate", Burning park, Fountains of fire]
-  after: The two middle forks lie on the ground, and there is a wide gap in the gate.
+  after: Of the middle forks only short stumps are left, and there is a wide gap in the gate.
+  picture: p10-w4
+  words: {title: "A gate of giant iron forks, one and a half times as high as a grown person.", before: "A row of giant three-pointed forks of dark iron stands upright side by side like the bars of a gate, their points up, their shafts joined by two thick iron bars that run across all of them. There is no way through.", after: "The same gate, open in its middle: two forks still stand at the far end and two at the near end, joined in pairs by the cut bars, and between the pairs is a wide empty gap with only three ankle-high iron stumps in it."}

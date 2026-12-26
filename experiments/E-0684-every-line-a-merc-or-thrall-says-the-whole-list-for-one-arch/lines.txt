@@ -1,5 +1,5 @@
 # Every moment a merc or thrall speaks. Moment | when | flags | onee-san | coward | Cheerful survivor (thrall)
-# flags: + not in v5 (Claude's), m mercs only, t thralls only; in "own" the number of lines a set. "-" says nothing there.
+# flags: + not in v5 (Claude's), m mercs only, t thralls only; in "own" the number of lines a set, 1 elsewhere one line instead of five. "-" says nothing there.
 ## own | Their own lines | One set for each skill or fighting style, and for a man and a woman. Here she is a doctor, the coward an archer, the thrall a cook.
 Greeting | The first time you meet: the reveal, Who stays | 1 | Ara, ara. You look pale, sweetie. Sit down, let me see. | I shoot from far away. Very far away. Is that all right? | -
 You look in on them | On their own page | 3 | You came to see me? Then let me check that cough. | Is it bad news? You have a bad news face. | You came! Taste this soup. Go on, taste it!
@@ -64,6 +64,8 @@ A town | | + | What pretty windows. Straighten your collar. | People. People are
 A stronghold | | + | Such a big gate. Somebody is afraid of us. | Those walls are for keeping us out. Let's respect that. | It looks a bit like home! Bigger, though.
 A holy place | | + | Hush now. And take off your hat. | Do we say a prayer first? I'd like to say several. | It's so quiet. I'll sing very softly.
 Another world | | + | Ara, ara. Even I haven't seen this before. | That's not a sky. Why is that not a sky? | The ground is purple! Look, it's purple!
+## curio | At a curio | A placeholder, to be changed later: one line for each archetype, the same at every curio
+Stepping up to a curio | Whatever it is: a chest, a person, an animal | 1 | Ara, what do we have here? Let your big sister try. | Me? Why me? Fine. Everybody stand back. | Ooh, what's this? Let me, let me!
 ## foes | Before a fight, by the enemy | The game's 36 enemies. Two of the squad's lines are shown at most
 Bandits | | + | Boys, put those knives down. I won't ask twice. | They can have my purse. Give them my purse. | They look hungry. Should we have brought bread?
 Beasts | | + | Big teeth. Don't run, sweetie. They like it when you run. | It's looking at me. Why always me? | Nice doggy? No. Not a nice doggy.
