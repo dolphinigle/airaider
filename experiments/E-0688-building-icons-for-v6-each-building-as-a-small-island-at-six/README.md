@@ -2,10 +2,10 @@
 id: E-0688
 title: "Building icons for v6: each building as a small island at six tiers, a pilot of ten"
 date: 2026-12-26
-status: running
+status: done
 type: lab
 question: Do the islands of the farm, smithy, tavern and embassy work the same way for ten very different buildings?
-verdict:
+verdict: "They draw well at the first try, but cannot be read at the size of an icon (point 2847); the Jobs screen uses the plain icons."
 decisions: [D-1103]
 commit:
 ---
@@ -24,6 +24,10 @@ Quarry, Pasture, Cookhouse, Woodshop, Alchemy Lab, Reading Room, Garden, Dormito
 
 Page: https://claude.ai/artifact/Pj4tuXA9KHfj9kjUVJDQzM (slug `b808b06e-d4d9-462c-bd55-85a1fb16c56a`; files `/mnt/work/airaider/airaider-splash/pages/building-icons-page`). They stand in the Jobs screen's mock (E-0687). Haiku: the same set as the smithy sheet; tiers in order, each building known when small; no people, letters or cut islands. Weakest: the torture room's tier V (looks like a throne room), the pasture's tier IV (silk racks look like shelves), tiers V and VI of the cookhouse and the woodshop near each other in shape; some tier VI pictures glow more than flat inks. Waiting for the designer.
 
+## Verdict
+
+The designer (point 2847): "the building icon is not legible at all". An island is a picture for about 350 px (the upgrade screen's next tier, FT-136), never an icon; small places take E-0670's plain icons.
+
 ## Next
 
-On the designer's word: the other 39 buildings the same way (39 sheets).
+Nothing. The other 39 buildings only if the designer still wants the islands on the upgrade screen.

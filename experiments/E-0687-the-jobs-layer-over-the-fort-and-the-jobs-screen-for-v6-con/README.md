@@ -46,4 +46,6 @@ The layer is dark and see-through (point 2722), the screen is on paper. Work is 
 
 `node mock/playtest.mjs [url]` plays both; `node mock/shots.mjs` finds nothing out of place in the six tabs. Haiku: B is easier to read, A is closer to the accepted building tree. Waiting for the designer's pick.
 
+**Round 3 (point 2847): plain icons** in place of the islands, on the sheet, in the open workplace and on the people's cards; the faces in the open workplace larger. Layout A is taken as the one to go on with (*Claude's reading*, told to the designer).
+
 **Next, on the designer's word:** the picked layout refined, painted whole; then the Jobs layer.
