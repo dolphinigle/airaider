@@ -9,7 +9,17 @@ W = ['stout peeled round logs: thick short posts with rounded tops, one thick ro
  'thick rope: stout carved posts with round knob tops, two thick golden ropes hang between them in shallow curves',
  'an arched rail: a thick top rail over a row of low, wide bent-wood arches, a small carved flower where two arches meet']
 def bar(d, x0, y0, x1, y1, c): d.rectangle((x0, y0, x1, y1), fill=c)
+def rope():   # round 17: "the original railing concept is best, just make it rope instead. we aim for that height": the accepted posts, every 320, 94 high, the bar between them a rope
+    A_ = Image.open(P.H+'/raw/page/k/rail-a.webp').convert('RGBA'); im = Image.new('RGB', (1672, 941), P.M); d = ImageDraw.Draw(im); post = A_.crop((620, 0, 660, 94))
+    for k in range(5):
+        y = 46+k*184
+        for x in range(196-320, 1992, 320):
+            pts = [(x+t*320/24, y+25+15*(1-(2*t/24-1)**2)) for t in range(25)]; d.line(pts, fill=(222, 182, 108), width=21, joint='curve')
+        for x in range(196-320, 1992, 320): im.paste(post, (x-20, y), post)
+    im.save(f'{P.H}/raw/plan/q-rope.png'); T = ['plain', 'the same, the posts a little worn, with small cracks', 'one rope is mended with a neat knot in its middle', 'a thin green vine with a few small leaves winds round one rope', 'one rope a little frayed']
+    open(f'{P.H}/prompts/q-rope.txt', 'w').write('The first attached picture is a plan of a low railing, five times, one above the other: its short wooden posts are finished already, the rope between them is still flat colour. The second is a finished picture of the log fort it belongs to: match its light and its finish. Redraw the first picture with every post kept just as it is, and finish the rope: one thick, twisted, golden hemp rope from post to post, hanging in the gentle curve of the plan, passing round each post in one neat turn. There is only this one rope, and nothing else between the posts. All five are the same railing, same posts, same rope, same height; only this differs, from top to bottom: '+' '.join(f'{k}) {t}.' for k, t in enumerate(T, 1))+' Each runs off both sides of the picture.'+P.TAIL2)
 if __name__ == '__main__':
+    rope()
     im = Image.new('RGB', (1672, 941), P.M); d = ImageDraw.Draw(im)
     for k, y in enumerate(Y):
         b = y+TALL
