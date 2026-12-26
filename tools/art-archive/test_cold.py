@@ -48,6 +48,10 @@ class WebP(unittest.TestCase):
             (t / 'b.webp').write_bytes(b'mine'); im.save(t / 'b.png')
             r = subprocess.run([sys.executable, HERE / 'to_webp.py', 'convert', t], capture_output=True, text=True); self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
             self.assertEqual(sorted(p.name for p in t.iterdir()), ['a.png', 'a.webp', 'b.png', 'b.webp', 'sheet.png']); self.assertEqual((t / 'b.webp').read_bytes(), b'mine')
+            im.rotate(180).save(t / 'a.png'); old = (t / 'a.webp').read_bytes(); self.assertFalse(cold.has_webp(t / 'a.png'))
+            run = lambda *k: subprocess.run([sys.executable, HERE / 'to_webp.py', 'convert', t, *k], capture_output=True, text=True).stdout
+            self.assertIn('OLD WebP', run()); self.assertEqual((t / 'a.webp').read_bytes(), old)
+            run('--again'); self.assertNotEqual((t / 'a.webp').read_bytes(), old); self.assertTrue(cold.has_webp(t / 'a.png')); im = im.rotate(180)
             back = Image.open(t / 'a.webp'); self.assertEqual(back.size, (200, 100)); self.assertEqual(back.getchannel('A').tobytes(), im.getchannel('A').tobytes())
 
 

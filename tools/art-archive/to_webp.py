@@ -5,7 +5,8 @@
   to_webp.py convert <folder> [--under dirs.txt]   writes NAME.webp beside each NAME.png and checks it; the PNG stays
 
 Afterwards `cold.py free <set> --if-webp` removes the PNGs that are in Backblaze. The WebP gets its PNG's file time: an equal time
-means "made from this very PNG", which is how a second run knows what is done and `free` knows what is safe.
+means "made from this very PNG", which is how a second run knows what is done and `free` knows what is safe. A PNG redrawn later is
+newer than its WebP: the run says so, and --again makes that WebP anew.
 Left as they are: sprite sheets on magenta (WebP smears the key colour; cut them first), 16-bit pictures, sides over 16,383 px,
 a NAME.webp that something else made, and a picture whose WebP would not be smaller.
 """
@@ -27,9 +28,10 @@ def magenta(im):
 
 
 def one(job):
-    p, write = job; w = p.with_suffix('.webp'); z = p.stat().st_size
+    p, write, again = job; w = p.with_suffix('.webp'); z = p.stat().st_size
     if has_webp(p): return 'done before', z, w.stat().st_size, str(p)
-    if w.exists(): return 'kept: another NAME.webp is there', z, 0, str(p)
+    if w.exists() and not (again and w.stat().st_mtime_ns < p.stat().st_mtime_ns):
+        return ('OLD WebP: the PNG is newer, run again with --again' if w.stat().st_mtime_ns < p.stat().st_mtime_ns else 'kept: another NAME.webp is there'), z, 0, str(p)
     tmp = p.with_name(f'.{p.stem}.{os.getpid()}.tmp')
     try:
         with Image.open(p) as im:
@@ -52,9 +54,9 @@ def one(job):
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('cmd', choices=['plan', 'convert']); ap.add_argument('folder'); ap.add_argument('--under'); ap.add_argument('--jobs', type=int, default=2)
+    ap.add_argument('cmd', choices=['plan', 'convert']); ap.add_argument('folder'); ap.add_argument('--under'); ap.add_argument('--jobs', type=int, default=2); ap.add_argument('--again', action='store_true', help='make a WebP that is older than its PNG again (the picture was redrawn)')
     a = ap.parse_args(); os.nice(10); n, before, after, first = Counter(), Counter(), Counter(), {}
-    jobs = [(p, a.cmd == 'convert') for p in media(Path(a.folder).resolve(), a.under, 'png')]
+    jobs = [(p, a.cmd == 'convert', a.again) for p in media(Path(a.folder).resolve(), a.under, 'png')]
     with ProcessPoolExecutor(a.jobs) as pool:
         for i, (what, z, w, p) in enumerate(pool.map(one, jobs, chunksize=4), 1):
             n[what] += 1; before[what] += z; after[what] += w; first.setdefault(what, p)
