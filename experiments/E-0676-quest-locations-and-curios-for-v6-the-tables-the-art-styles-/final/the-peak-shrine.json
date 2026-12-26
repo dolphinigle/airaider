@@ -1,0 +1,459 @@
+{
+ "location": "The peak shrine",
+ "enemy": "Spirits",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "First prayer flags",
+   "concept": "The start of a mountain path that climbs in zigzags up a bare slope, with a long line of coloured prayer flags above it.",
+   "ground": "Flat stony earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stone yak pens",
+   "concept": "A steep green mountain meadow with round pens of piled-up stones, and small haystacks tied down with nets.",
+   "ground": "Short mountain grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tea house terrace",
+   "concept": "A small tea house of dark wood on the edge of a cliff, with red paper lanterns and a valley of clouds below.",
+   "ground": "Smooth worn planks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wall of prayer wheels",
+   "concept": "A long white wall with a row of copper prayer wheels as tall as people, under a narrow painted roof.",
+   "ground": "Worn flagstones",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Planks on the cliff",
+   "concept": "A sheer grey cliff with a walkway of planks fixed to it, winding from corner to corner high above the clouds.",
+   "ground": "Broad wooden planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hermit's cave",
+   "concept": "A small dry cave made into a home, with a straw bed, a shelf of old books and a round window in the rock.",
+   "ground": "Swept stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "hermit's cave"
+  },
+  {
+   "name": "Flag makers' hut",
+   "concept": "A low hut full of bright cloth in five colours, with a long sewing bench and half-finished flags hanging from the beams.",
+   "ground": "Bare floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Windy flag pass",
+   "concept": "A gap between two sharp rock needles, with hundreds of torn flags strung across it from one to the other.",
+   "ground": "Bare windswept rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Painted prayer cave",
+   "concept": "A wide low cave whose walls are painted all over with blue mountains, golden clouds and many-armed gods, lit by butter lamps.",
+   "ground": "Smooth dark stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Snowy lantern stairs",
+   "concept": "A steep white stairway cut into a snow slope, with a small stone lantern glowing on every tenth step.",
+   "ground": "Firm trodden snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great flag mast",
+   "concept": "A round stone terrace with a wooden mast as high as a tower, ropes of flags running down from its top on all sides.",
+   "ground": "Large round paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Shrine on the peak",
+   "concept": "A small red and gold shrine on the very top of a mountain, its curved roof almost hidden under hundreds of prayer flags.",
+   "ground": "Flat swept rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Lonely hermit",
+   "concept": "A fit, grey-haired hermit woman in a patched robe, sitting at a small board game and playing both sides herself.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells her what the world and the company could do with her strength",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers her good pay and somebody to talk to every day",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Hermit's cave",
+    "Tea house terrace"
+   ],
+   "after": "She stands there laughing, with a travel bag over her shoulder and the board game under her arm.",
+   "classic": "hermit"
+  },
+  {
+   "name": "False pilgrim",
+   "concept": "A sly man in a pilgrim's cloak, kneeling at a life-size wooden donkey and picking the silver bells off its harness.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "grabs him from behind and ropes him onto the donkey before he can turn around",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at him, and in his fright he climbs onto the donkey the wrong way round",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "First prayer flags",
+    "Wall of prayer wheels"
+   ],
+   "after": "He sits backwards on the wooden donkey with a sour face, his hands roped to its tail.",
+   "classic": "sitting backwards on a donkey"
+  },
+  {
+   "name": "Rattling prayer wheel",
+   "concept": "A copper prayer wheel as tall as a person on a wooden stand, gold coins shining through the slits in its side.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "spins it so fast that the coins fly out",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "loosens the rivets of the bottom plate and lets the coins run out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Wall of prayer wheels",
+    "Painted prayer cave"
+   ],
+   "after": "The wheel stands still, and only darkness is behind its slits."
+  },
+  {
+   "name": "Kite with a box",
+   "concept": "A big red paper kite caught in a bare thorn tree, with a small box tied to its long tail.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots through the tail, and the box drops down",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "climbs up and tears the tail off with the box",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Windy flag pass",
+    "Planks on the cliff"
+   ],
+   "after": "The kite still hangs in the thorn tree, with only a short torn tail."
+  },
+  {
+   "name": "Skull with crystal horns",
+   "concept": "The skull of a giant yak on a heap of stones, with two long curved horns of clear blue crystal.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "taps the horns off with hammer and chisel",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "saws both horns off at the root",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Stone yak pens",
+    "Snowy lantern stairs"
+   ],
+   "after": "The skull lies on the stones without its horns, two short blue stumps on its head."
+  },
+  {
+   "name": "Frame of tea cakes",
+   "concept": "A wooden carrying frame as tall as a person, packed with round cakes of dried tea in red paper.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "smells at every cake and packs up the good ones",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "dries the damp cakes over a small flame and packs them up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Tea house terrace",
+    "Hermit's cave"
+   ],
+   "after": "The carrying frame is empty except for a scrap of red paper."
+  },
+  {
+   "name": "Monk of golden light",
+   "concept": "The see-through spirit of an old monk, made of golden light, sitting cross-legged and holding up a string of green jade beads.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "answers the riddle he has been asking for a hundred years",
+     "Talk"
+    ],
+    [
+     "Spirit",
+     "sits down and prays with him until he is content",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Painted prayer cave",
+    "Hermit's cave"
+   ],
+   "after": "He sits there smiling, his empty hands folded in his lap."
+  },
+  {
+   "name": "Warm tea table",
+   "concept": "A low table with a steaming teapot and cups on it, a thick quilt hanging down all around and hot coals glowing underneath.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "brews strong butter tea for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "wraps everyone's frozen feet in the warm quilt",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Tea house terrace",
+    "Flag makers' hut"
+   ],
+   "after": "The cups are empty, the quilt is thrown back, and the coals under the table are grey.",
+   "classic": "tea house table"
+  },
+  {
+   "name": "Stand of blessed scarves",
+   "concept": "A wooden stand hung with long, softly shining white scarves, such as only friends of the spirits wear.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts and hems a scarf for everyone",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "paints a friendly spirit sign on each scarf and hands them out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Wall of prayer wheels",
+    "Flag makers' hut"
+   ],
+   "after": "The wooden stand is bare."
+  },
+  {
+   "name": "Cracked flag mast",
+   "concept": "A tall wooden flag mast in a heap of stones, with a deep crack near its foot, leaning over and about to fall.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "pulls it straight with ropes and nails iron bands around the crack",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "props it up and hammers iron bands around the crack",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Windy flag pass",
+    "First prayer flags"
+   ],
+   "after": "The mast stands straight, with three iron bands tight around the crack."
+  },
+  {
+   "name": "Snow eagle",
+   "concept": "A great white eagle made of snow and light, spreading its wings on a rock to fly up and warn the shrine.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Nature",
+     "lets a soft warm wind blow until it grows drowsy",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes its wings heavy with a sleeping spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Planks on the cliff",
+    "Snowy lantern stairs"
+   ],
+   "after": "It sits on the rock with folded wings and closed eyes."
+  },
+  {
+   "name": "Shivering yeti",
+   "concept": "A huge white yeti with a bald, shorn belly, shivering with cold and swinging its fists in a temper.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Tailoring",
+     "sews it a big warm blanket out of old flags",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "calms it with a low voice and lays a blanket of old flags around it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Stone yak pens",
+    "Windy flag pass",
+    "Snowy lantern stairs"
+   ],
+   "after": "It sits there with a blissful smile, wrapped up to the chin in a blanket of coloured flags."
+  },
+  {
+   "name": "Knot of flag ropes",
+   "concept": "Hundreds of torn flags and ropes, tangled into one thick wall between two tall poles, closing the path.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "hacks a way through the ropes",
+     "Attack"
+    ],
+    [
+     "Survival",
+     "undoes the right knots, as climbers do, until the wall falls apart",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "First prayer flags",
+    "Planks on the cliff"
+   ],
+   "after": "The two poles stand there with a few flags hanging from them, and the way between them is open."
+  }
+ ]
+}

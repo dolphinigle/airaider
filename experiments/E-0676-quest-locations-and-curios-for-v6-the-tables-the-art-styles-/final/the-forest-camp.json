@@ -1,0 +1,475 @@
+{
+ "location": "The forest camp",
+ "enemy": "Soldiers",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "Striped barrier road",
+   "concept": "A straight sandy road between tall pines, with a striped barrier pole, a striped sentry box and a row of white painted stones.",
+   "ground": "Packed sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Obstacle course",
+   "concept": "A clearing with climbing walls of logs, rope nets and balance beams, all in one straight line.",
+   "ground": "Churned-up sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Row of toilet huts",
+   "concept": "Twelve little wooden toilet huts in a perfect row at the edge of the pines, each with a heart cut into its door.",
+   "ground": "Short forest grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Straight tent street",
+   "concept": "Two rows of white tents as straight as a ruler, with a pair of boots standing in front of each one.",
+   "ground": "Raked gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Shirt-drying pines",
+   "concept": "Long ropes between the pines, hung with hundreds of white shirts and long underpants, all the same.",
+   "ground": "Fallen pine needles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Army saddle shed",
+   "concept": "A long open shed of fresh logs, with saddles, bridles and feed bags hanging in exact rows.",
+   "ground": "Straw on bare earth",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Kettle row",
+   "concept": "A long canvas roof over a trench of fire, with ten black kettles hanging above it on chains.",
+   "ground": "Scorched flat earth",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Army band's clearing",
+   "concept": "A round clearing with a half circle of log benches, music stands, big brass horns and drums on wooden racks.",
+   "ground": "Trampled moss",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Supply tent",
+   "concept": "A high, dim tent with crates, barrels and sacks stacked up to its roof in perfectly straight towers.",
+   "ground": "Bare wooden boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Uniform tent",
+   "concept": "A long, bright tent with endless rails of blue coats, shelves of black boots and a row of tailor's dummies.",
+   "ground": "A clean canvas floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Parade ground",
+   "concept": "A huge square of raked sand between straight rows of tents, with a flagpole as high as a ship's mast and a wooden grandstand.",
+   "ground": "Raked yellow sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Colonel's great tent",
+   "concept": "A blue and gold tent as big as a church, with a carved desk, a camp bed with curtains and a wall of flags.",
+   "ground": "Thick patterned carpets",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Tuba full of coins",
+   "concept": "A big brass tuba in a wooden stand, its wide mouth filled to the edge with the army band's gold coins.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "blows into it so hard that all the coins fly out",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "lifts the tuba up and pours the coins out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Army band's clearing",
+    "Supply tent",
+    "Army saddle shed"
+   ],
+   "after": "The tuba stands in its wooden stand, and its wide mouth is empty."
+  },
+  {
+   "name": "Toilet hut with box",
+   "concept": "A little wooden toilet hut standing all alone, flies buzzing around it, a small locked box on the seat behind its half open door.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "runs in and out on one single breath",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "kills the terrible smell with a scoop of white lime, and takes the box",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Row of toilet huts",
+    "Striped barrier road",
+    "Obstacle course"
+   ],
+   "after": "The door of the hut stands open, and there is nothing on the seat."
+  },
+  {
+   "name": "Pine cone painter",
+   "concept": "A big orc woman in a soldier's shirt, sitting on a bucket before a heap of pine cones and painting them white for the parade.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells her that the company needs her fists and not her brush",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers her work that makes sense, and better pay",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Straight tent street",
+    "Shirt-drying pines",
+    "Obstacle course"
+   ],
+   "after": "She sits there with a wide grin, her army pack on her back and the brush behind her ear."
+  },
+  {
+   "name": "Army cook",
+   "concept": "A proud catfolk man in a cook's white apron, leaning on a thick wooden post and tasting his own soup from a ladle.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up behind the post and ropes him to it",
+     "Walk"
+    ],
+    [
+     "Cooking",
+     "tells him that it needs salt, and ropes him to the post while he tastes it again",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Kettle row",
+    "Supply tent"
+   ],
+   "after": "He stands tied to the post with thick rope, his hands behind it, his face sour and the ladle stuck in his belt.",
+   "classic": "enemy cook; tied to a post"
+  },
+  {
+   "name": "Amber pine stump",
+   "concept": "The wide stump of a very old pine, with lumps of shining golden amber as big as fists stuck in its cracks.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "knocks the amber out with a small pickaxe",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "loosens the amber with warm spirits",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Striped barrier road",
+    "Obstacle course",
+    "Shirt-drying pines"
+   ],
+   "after": "The cracks of the stump are dark and empty, without any amber."
+  },
+  {
+   "name": "Cart of rolled-up tents",
+   "concept": "A handcart stacked high with neatly rolled white tents and bundles of new wooden pegs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "ties the tents into packs that can be carried",
+     "Work"
+    ],
+    [
+     "Survival",
+     "picks out the ones that keep the rain off and rolls them up tightly",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Straight tent street",
+    "Supply tent"
+   ],
+   "after": "The handcart is empty except for one wooden peg."
+  },
+  {
+   "name": "Goat with a medal",
+   "concept": "A white goat in a little blue army coat, standing on a wooden box, a golden medal with a diamond on its chest.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "feeds it a biscuit and unpins the medal",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "creeps up and unpins the medal while it looks the other way",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Army saddle shed",
+    "Row of toilet huts"
+   ],
+   "after": "It stands on its box and chews, and the medal is gone from its coat."
+  },
+  {
+   "name": "Kettle of bean stew",
+   "concept": "A fat black kettle of bean stew hanging from three poles over a low fire, with a stack of tin plates beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "adds bacon and serves everyone twice",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "stirs in wild garlic from the woods and serves everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Kettle row",
+    "Obstacle course",
+    "Straight tent street"
+   ],
+   "after": "The kettle is scraped clean over grey ashes, and the plates are dirty.",
+   "classic": "stew pot"
+  },
+  {
+   "name": "Rack of blue uniforms",
+   "concept": "A rack on wheels with a row of blue soldiers' coats and a shelf of black hats above them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "alters the coats until the whole squad looks like soldiers",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "dresses everyone up and teaches them to march like soldiers",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Uniform tent",
+    "Shirt-drying pines"
+   ],
+   "after": "The rack is empty, with only bare hangers on it.",
+   "classic": "enemy uniforms to wear"
+  },
+  {
+   "name": "Foaming laundry kettle",
+   "concept": "A huge copper laundry kettle over a roaring fire, boiling over with a mountain of hot white foam.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "stirs in vinegar until all the foam falls in",
+     "Work"
+    ],
+    [
+     "Magic",
+     "cools the water down with a cold spell, and the foam falls in",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Shirt-drying pines",
+    "Row of toilet huts"
+   ],
+   "after": "The foam is gone, and one wet shirt hangs over the edge of the kettle."
+  },
+  {
+   "name": "Bugler on a stump",
+   "concept": "An elf man in a blue coat, sitting on a tree stump with a brass bugle at his lips, his cheeks already puffed up.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "pays him a silver coin to take a long break",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "looks into his throat and orders him a week without blowing",
+     "Talk"
+    ],
+    [
+     "Ranged",
+     "shoots the bugle right out of his hands",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Striped barrier road",
+    "Obstacle course",
+    "Army band's clearing"
+   ],
+   "after": "He sits there with his lips pressed together, and the bugle lies on the ground in front of him."
+  },
+  {
+   "name": "Tangled war horse",
+   "concept": "A huge black war horse tangled up in a fallen white tent and its ropes, kicking out wildly on all sides.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "calms it with a low voice and lifts the tent off",
+     "Work"
+    ],
+    [
+     "Survival",
+     "cuts it loose with a hunting knife, always out of reach of its hooves",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Straight tent street",
+    "Army saddle shed"
+   ],
+   "after": "It stands there calmly beside a heap of white canvas and ropes.",
+   "classic": "war horse"
+  },
+  {
+   "name": "Drill sergeant",
+   "concept": "A huge dragonkin woman in a blue coat with a whistle around her neck, blocking the way with her hands on her hips.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "gives her an order in an even stricter voice",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "marches up so perfectly that it moves her to tears",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "shouts even louder than she can",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Striped barrier road",
+    "Obstacle course",
+    "Uniform tent"
+   ],
+   "after": "She salutes with a straight back and points the way with her other hand."
+  }
+ ]
+}

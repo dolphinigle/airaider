@@ -1,0 +1,460 @@
+{
+ "location": "The ancestors' hunting grounds",
+ "enemy": "Tribesmen",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "Tusk gate",
+   "concept": "Two giant tusks crossed over a path like a gate, with endless golden grass behind them under a night sky.",
+   "ground": "Flattened golden grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Golden grass plain",
+   "concept": "An endless plain of tall golden grass, shining softly in long waves under a night sky.",
+   "ground": "Short trampled grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Glowing herd trail",
+   "concept": "A wide trail winding away over the golden plain, every hoof print in it glowing blue.",
+   "ground": "Hard trampled earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "River of stars",
+   "concept": "A broad dark river through the grassland, its water full of drifting stars.",
+   "ground": "A flat pebble bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Moonlit water hole",
+   "concept": "A round water hole as still as a mirror, with reeds and smooth boulders around it, in pale moonlight.",
+   "ground": "Firm dry mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Spear meadow",
+   "concept": "A meadow with hundreds of old spears stuck upright in the ground, white flowers winding up their shafts.",
+   "ground": "Low flowery grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Horn tree",
+   "concept": "A single giant tree with a flat top, the horns of a thousand hunts hanging in its branches.",
+   "ground": "Bare dry earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Table rocks",
+   "concept": "Tall dark rocks with flat tops, standing in the grassland like giant tables, a small fire burning on each.",
+   "ground": "Smooth flat rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ancestors' tents",
+   "concept": "A half circle of tall pointed hide tents that glow from inside like lamps in the night.",
+   "ground": "Soft short grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Inside a hunter's tent",
+   "concept": "The inside of a high round hide tent, with glowing pictures of old hunts on its walls and heaps of furs.",
+   "ground": "Thick soft furs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great blue fire",
+   "concept": "An enormous blue bonfire on the open plain, with a half circle of stone seats made for giants behind it.",
+   "ground": "Broad flat stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Castle of the great skull",
+   "concept": "The skull of a buffalo as big as a castle, its horns like towers, firelight shining out of its open mouth.",
+   "ground": "Worn pale stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Skull with golden horns",
+   "concept": "A white buffalo skull on a pole, its wide horns covered with thick gold.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "peels the gold off with pincers",
+     "Work"
+    ],
+    [
+     "Mining",
+     "chips the gold off with a small pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Horn tree",
+    "Tusk gate"
+   ],
+   "after": "The wide horns of the skull are plain grey horn."
+  },
+  {
+   "name": "Box under glowing arrows",
+   "concept": "A small box pinned to a standing log by a dozen arrows made of blue light.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "puts the glowing arrows out with a spell",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "knows how arrows sit, and turns each one out of the wood",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Spear meadow",
+    "Golden grass plain"
+   ],
+   "after": "The log has a dozen little holes in it, and the box is gone."
+  },
+  {
+   "name": "Huntress with a bow",
+   "concept": "A dragonkin huntress on a rock, frowning at a heap of arrows, for they fly right through the ghost animals here.",
+   "kind": "person",
+   "skills": [
+    [
+     "Spirit",
+     "blesses her arrows, so that they can hit even a ghost",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "offers her good pay and enemies that arrows do hit",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Moonlit water hole",
+    "Golden grass plain"
+   ],
+   "after": "She sits on the rock with a wide grin, her bow over her shoulder and all her arrows back in the quiver."
+  },
+  {
+   "name": "Big-game hunter",
+   "concept": "An elf lady in a white hunting coat and a feathered hat, sitting on a saddle on a wooden stand, admiring two glowing antlers.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars like a lion right behind her",
+     "Angry"
+    ],
+    [
+     "Ranged",
+     "shoots the hat off her head, and she gives up",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Ancestors' tents",
+    "Tusk gate"
+   ],
+   "after": "She lies belly down over the saddle and scowls, her hands and feet roped to the stand, her hat on the ground.",
+   "classic": "big-game hunter; tied over a saddle or barrel"
+  },
+  {
+   "name": "Bear made of stars",
+   "concept": "A big dark blue bear lying on its belly, hundreds of little white stars shining in its fur.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "brushes the loose stars out of its fur",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "sings it to sleep and picks the stars off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "River of stars",
+    "Table rocks"
+   ],
+   "after": "It sleeps with its chin on its paws, its fur dark, with only three stars left in it."
+  },
+  {
+   "name": "Horn of plenty",
+   "concept": "The horn of a giant beast lying on its side, as long as a cart, with bread, apples and grapes pouring out of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "picks out the best and packs it into bags",
+     "Work"
+    ],
+    [
+     "Survival",
+     "wraps it all in big leaves, so that it stays fresh",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Table rocks",
+    "Inside a hunter's tent"
+   ],
+   "after": "The horn is empty, with one single apple left in its mouth.",
+   "classic": "beast's horn"
+  },
+  {
+   "name": "Ghost with a needle",
+   "concept": "The pale ghost of a kind old woman, a blanket of starlight on her lap, squinting at a needle that she cannot thread.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "threads the needle for her and gets the blanket as thanks",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "puts drops in her tired eyes and gets the blanket as thanks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Ancestors' tents",
+    "Inside a hunter's tent"
+   ],
+   "after": "She smiles and holds up the needle with its thread in it, and the blanket is gone from her lap."
+  },
+  {
+   "name": "Warm buffalo",
+   "concept": "A huge shaggy buffalo lying on the ground, its thick fur glowing as warm and red as a fireplace.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "asks it kindly, and everyone may lean on its warm side",
+     "Talk"
+    ],
+    [
+     "Nature",
+     "brings it sweet herbs, and everyone may lean on its warm side",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Glowing herd trail",
+    "Moonlit water hole"
+   ],
+   "after": "It lies asleep, and the fur on its side is pressed flat where everyone has leaned."
+  },
+  {
+   "name": "Ghost of a hero",
+   "concept": "The blue ghost of a mighty warrior sitting on a stone, his chin on his fist, longing for one more battle.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "fights a round with him, and he shows everyone his best blow",
+     "Attack"
+    ],
+    [
+     "Lore",
+     "knows his story by heart, and he gladly blesses everyone's weapons",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Spear meadow",
+    "Ancestors' tents"
+   ],
+   "after": "He sits up straight on the stone, beaming, with one fist on his heart.",
+   "classic": "ghost of a hero"
+  },
+  {
+   "name": "Star thistle",
+   "concept": "A thistle taller than a person, its round heads full of spikes of white light that are about to fly off.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "cuts its heads off at the right spot, and they go out",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots its heads off from far away",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Glowing herd trail",
+    "Spear meadow"
+   ],
+   "after": "Only the green stem of the thistle stands there, without any heads."
+  },
+  {
+   "name": "Ghost with smoke signals",
+   "concept": "The pale ghost of a hunter holding a blanket over a smoking fire, round white puffs rising from it to call his clan.",
+   "kind": "person",
+   "skills": [
+    [
+     "Survival",
+     "knows the smoke signs, and adds the one for a false alarm",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "praises him for his watch and gives him the night off",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Horn tree",
+    "River of stars",
+    "Table rocks"
+   ],
+   "after": "The fire burns without smoke, and he sits beside it on his folded blanket."
+  },
+  {
+   "name": "Ghost mammoth",
+   "concept": "The pale blue ghost of a mammoth, its long tusks lowered and one foot raised to stamp.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Spirit",
+     "calms it with a soft holy light",
+     "Attack"
+    ],
+    [
+     "Animal Handling",
+     "talks to it softly with open hands",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Glowing herd trail",
+    "River of stars",
+    "Tusk gate"
+   ],
+   "after": "It lies peacefully on its folded legs, its trunk curled up."
+  },
+  {
+   "name": "Wall of golden grass",
+   "concept": "A wall of golden grass, twice as high as a person and so thick that nobody can get through.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "mows a path with long strokes of the sword",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "tramples a path through it step by step",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Golden grass plain",
+    "Moonlit water hole",
+    "Tusk gate"
+   ],
+   "after": "A clear, wide path leads through the middle of the grass."
+  }
+ ]
+}

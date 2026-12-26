@@ -1,0 +1,460 @@
+{
+ "location": "The frozen fjord",
+ "enemy": "Mermen",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "Path below the snowy cliffs",
+   "concept": "A narrow path of trodden snow between a steep white mountainside and the dark water of a half-frozen bay.",
+   "ground": "Hard trodden snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Red boathouses",
+   "concept": "A row of bright red wooden boathouses on posts along the frozen shore, with thick snow on their roofs.",
+   "ground": "Snowy planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Frozen bay",
+   "concept": "A wide flat bay of blue ice between snowy mountains, with a dozen fishing boats frozen into it, all leaning different ways.",
+   "ground": "Smooth blue ice",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "frozen lake"
+  },
+  {
+   "name": "Ice fishers' huts",
+   "concept": "A little village of tiny wooden huts on the open ice, each with a smoking stovepipe, a small flag and a round fishing hole.",
+   "ground": "Ice under thin snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Frozen boat hall",
+   "concept": "A long dark timber hall whose water has frozen, with a carved longship lifted crookedly out of it by the ice.",
+   "ground": "Frosty floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Whalers' yard",
+   "concept": "A snowy yard fenced with whale ribs, with a row of huge black iron kettles and a wooden winch as big as a hut.",
+   "ground": "Trampled snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wooden shore church",
+   "concept": "A tall dark wooden church with many small steep roofs, one above another, standing right at the edge of the ice.",
+   "ground": "Swept flat stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "End of the glacier",
+   "concept": "The high blue end of a glacier at the water's edge, cracked into towers, with fallen blocks as big as houses.",
+   "ground": "Flat snowy gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Under the frozen bay",
+   "concept": "A low blue hollow under the ice of the bay, dry at low tide, with the bottoms of boats stuck in its clear roof.",
+   "ground": "Wet flat pebbles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Merfolk's ice huts",
+   "concept": "A ring of round huts built of ice blocks, with doors of fish skin and green glass lamps shining through the walls.",
+   "ground": "Polished white ice",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Frozen warship",
+   "concept": "A giant warship caught in a hill of ice, its carved bow and three masts rising high over the frozen water.",
+   "ground": "Broad flat ice",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Hall of frozen waves",
+   "concept": "A huge blue cave where great waves have frozen as they curled over, making a roof above a throne of walrus tusks.",
+   "ground": "Dark clear ice",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Golden dragon bow",
+   "concept": "The carved dragon head from the bow of a longship, taller than a person, sticking out of a block of ice and covered with gold.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "peels off the gold plates with a hammer and pincers",
+     "Work"
+    ],
+    [
+     "Mining",
+     "chips the gold off with a small pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Frozen boat hall",
+    "Frozen bay"
+   ],
+   "after": "The dragon head is bare dark wood, without a speck of gold."
+  },
+  {
+   "name": "Seal with a box",
+   "concept": "A fat white seal balancing a small locked box on the tip of its nose, very proud of itself.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "claps for it and swaps the box for a snowball",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "throws it a snowball and catches the falling box",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Frozen bay",
+    "Ice fishers' huts"
+   ],
+   "after": "It balances a round snowball on its nose, just as proudly, and the box is gone."
+  },
+  {
+   "name": "Woman with an ice saw",
+   "concept": "A tired, broad-shouldered woman in a fur vest, a long ice saw on her knees, sitting on her little boat in a block of ice.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells her that the company needs somebody who never gives up",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "promises her good pay, enough to buy a new boat",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Frozen bay",
+    "Red boathouses"
+   ],
+   "after": "She stands in front of the frozen boat with a big grin, the saw over her shoulder and a travel bag on her back."
+  },
+  {
+   "name": "Bottle post spy",
+   "concept": "A dragonkin woman in a fur hat on an upturned bucket, with notes in little bottles tied to her fishing line for the merfolk below.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and pulls the fur hat over her eyes",
+     "Walk"
+    ],
+    [
+     "Artistry",
+     "forges her a note from the merfolk, telling her to shut her eyes and hold out both hands",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Ice fishers' huts",
+    "Red boathouses"
+   ],
+   "after": "She sits on the bucket with her hands roped together, the fur hat down over her eyes and her mouth sulky.",
+   "classic": "roped hands"
+  },
+  {
+   "name": "Northern light in ice",
+   "concept": "A clear block of ice, taller than a person, with ribbons of green and violet northern light moving inside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "draws the light out of the ice with a spell",
+     "Attack"
+    ],
+    [
+     "Alchemy",
+     "drills a hole and lets the light flow into a bottle",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "End of the glacier",
+    "Under the frozen bay"
+   ],
+   "after": "The block of ice is grey and dull, with one small hole in it and no light inside."
+  },
+  {
+   "name": "Rack of ice skates",
+   "concept": "A wooden rack full of good ice skates with bone and iron blades, from small to very large.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "grinds the blades sharp and packs them up",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "sews new leather straps on and ties them up in pairs",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Red boathouses",
+    "Frozen boat hall",
+    "Wooden shore church"
+   ],
+   "after": "The rack is empty except for one single broken skate."
+  },
+  {
+   "name": "Guard with a frozen tongue",
+   "concept": "A merman guard in a fur collar, kneeling with wide eyes, his tongue frozen fast to a big silver goblet.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "loosens his tongue with a little warm water and takes the goblet away",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "pours hot tea over the goblet until it lets go of him",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Merfolk's ice huts",
+    "End of the glacier"
+   ],
+   "after": "He kneels there with both hands over his mouth, very thankful, and the goblet is gone."
+  },
+  {
+   "name": "Campfire in a kettle",
+   "concept": "A crackling campfire inside a big old whaling kettle on three legs, with log seats and thick furs around it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "blesses the fire, and its warmth closes everyone's wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Cooking",
+     "melts snow over it and makes hot soup for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Whalers' yard",
+    "Path below the snowy cliffs"
+   ],
+   "after": "Only grey ashes are left in the kettle, and the furs lie rumpled on the log seats.",
+   "classic": "campfire"
+  },
+  {
+   "name": "Basket of hot stones",
+   "concept": "An iron basket of round stones glowing red over a bed of coals, with thick leather gloves hanging from it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews a pocket for a hot stone into everyone's coat, against the merfolk's frost",
+     "Work"
+    ],
+    [
+     "Survival",
+     "wraps a hot stone in cloth for everyone to carry, against the merfolk's frost",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Whalers' yard",
+    "Wooden shore church"
+   ],
+   "after": "The basket is empty, and the coals under it are black."
+  },
+  {
+   "name": "Boat on an ice pillar",
+   "concept": "A heavy fishing boat lifted high by the frost, balancing on one thin, cracked pillar of ice and about to crash down.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "wedges thick beams under both sides of the boat",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "holds the boat up with one shoulder and pushes thick beams under it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Frozen bay",
+    "Whalers' yard"
+   ],
+   "after": "The boat rests safely on thick wooden beams on both sides."
+  },
+  {
+   "name": "Knocking merwoman",
+   "concept": "A blue-skinned merwoman kneeling at a thick block of ice and knocking signals on it with a stone, to call the others.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "knocks along with a jolly beat until her signal is only a dance tune",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at her to stop that noise",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Under the frozen bay",
+    "Merfolk's ice huts"
+   ],
+   "after": "She kneels at the block of ice with her hands in her lap, and the stone lies on the ground."
+  },
+  {
+   "name": "Narwhal in an ice heap",
+   "concept": "A narwhal stuck up to its fins in a heap of broken ice, stabbing at everyone with its long sharp horn.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "calms it with a wet hand and puts a big cork on its horn",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots a big cork right onto the tip of its horn",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "End of the glacier",
+    "Merfolk's ice huts"
+   ],
+   "after": "It rests its chin on the ice and squints at the big cork on the tip of its horn."
+  },
+  {
+   "name": "Wall of ice",
+   "concept": "A wall of blue ice twice as high as a person, right across the way, with a whole rowing boat frozen inside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "hacks a way through with a pickaxe",
+     "Work"
+    ],
+    [
+     "Magic",
+     "melts a way through with a stream of fire",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Path below the snowy cliffs",
+    "End of the glacier",
+    "Under the frozen bay"
+   ],
+   "after": "There is a round tunnel through the middle of the wall, big enough to walk through.",
+   "classic": "wall of ice"
+  }
+ ]
+}

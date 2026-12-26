@@ -1,0 +1,187 @@
+location: The soldiers' abbey
+enemy: Soldiers
+land: Sanctum
+rooms:
+- name: Gate of helmeted saints
+  concept: An old abbey gate between two rows of stone saints, every one of them wearing a real army helmet.
+  ground: Mossy paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cabbage garden
+  concept: A walled abbey garden with neat rows of cabbages, and a line of cannons parked between the bean poles.
+  ground: A raked garden path
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cloister stables
+  concept: A square cloister turned into a stable, with hay, saddles and wooden stalls between its slender arches.
+  ground: Flagstones under straw
+  cover: half covered
+  holds: [fight, curio]
+  classic: stables
+- name: Monks' bakery
+  concept: A warm white bakery with a round brick oven, long floury tables and a wall of wooden bread shovels.
+  ground: Warm red bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Angel washroom
+  concept: A long tiled washroom where stone angels pour water from their jugs into a trough, under a row of small shaving mirrors.
+  ground: Wet stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Round hospital room
+  concept: A round room with stone ribs spreading across its ceiling like a star, and a ring of white beds along its wall.
+  ground: A scrubbed stone floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Cannonball library
+  concept: An old library with black cannonballs lying in rows on all its shelves, and its books piled up in the corners.
+  ground: Creaking dark boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Canteen in a chapel
+  concept: A small chapel used as a canteen, with beer barrels on the altar steps and card tables under the painted saints.
+  ground: Worn old gravestones
+  cover: indoors
+  holds: [fight, curio]
+- name: Halberd crypt
+  concept: A low crypt with thick pillars, where dozens of long halberds lean against the stone coffins.
+  ground: Smooth cold flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Sandbagged bell tower
+  concept: The top of a bell tower with sandbags in its open arches, and the great bell wrapped up in blankets.
+  ground: Dusty old planks
+  cover: half covered
+  holds: [fight, curio]
+- name: Bunk bed church
+  concept: A great church filled with wooden bunk beds, four beds high between its pillars, in the light of tall coloured windows.
+  ground: A smooth church floor
+  cover: indoors
+  holds: [fight, boss]
+  classic: barracks
+- name: General's altar
+  concept: The rich end of a great church, with a general's desk on the altar steps, army flags and a golden wall of saints.
+  ground: A long red carpet
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Saint with full helmet
+  concept: A stone saint holding out an army helmet upside down like a collection bowl, heaped with the soldiers' gold coins.
+  kind: thing
+  skills:
+  - [Spirit, "asks the saint for a loan, with a proper prayer", Work]
+  - [Roguery, tips the coins into a sack without one clink, Work]
+  holds: [gold]
+  rooms: [Gate of helmeted saints, Canteen in a chapel, Halberd crypt]
+  after: The saint holds out an empty helmet.
+- name: Pony at the font
+  concept: A fat army pony eating oats out of a stone baptism font, the corner of a small locked box showing in the oats.
+  kind: animal
+  skills:
+  - [Animal Handling, "scratches its ears until it lifts its head, and takes the box", Work]
+  - [Nature, gives it a bunch of fresh clover and takes the box, Work]
+  holds: [loot box]
+  rooms: [Cloister stables, Cabbage garden, Gate of helmeted saints]
+  after: It stands there chewing with its head up, and there is only a hole in the oats.
+- name: Angry monk
+  concept: A huge wolfkin man in a monk's robe with rolled-up sleeves, sitting on a bench and counting his prayer beads to stay calm.
+  kind: person
+  skills:
+  - [Spirit, "prays with him, and they agree that some anger is holy", Work]
+  - [Leadership, tells him that the company has fights worth being angry for, Talk]
+  holds: [recruit]
+  rooms: [Cabbage garden, Angel washroom, "Monks' bakery"]
+  after: He sits there with a wide grin and one fist raised, the beads around his wrist and a travel bag beside him.
+- name: False monk
+  concept: An elf man kneeling on a prayer bench in a monk's robe far too short, his blue uniform and army boots showing under it.
+  kind: person
+  skills:
+  - [Negotiation, promises not to tell his sergeant if he holds still, Talk]
+  - [Intimidation, "roars at him like his sergeant, and he hides under his own hood", Angry]
+  holds: [captive]
+  rooms: [Halberd crypt, Canteen in a chapel, Cannonball library]
+  after: He kneels there with his hood pulled down and tied shut over his whole face, his wrists roped together and his shoulders drooping.
+  classic: hood over the head
+- name: Golden horse blanket
+  concept: A wooden saddle stand with an old altar cloth of pure gold thread thrown over it as a horse blanket.
+  kind: thing
+  skills:
+  - [Tailoring, draws the gold threads out one by one and winds them on a spool, Work]
+  - [Smithing, burns the old linen away until only the gold thread is left, Work]
+  holds: [material]
+  rooms: [Cloister stables, Halberd crypt]
+  after: The wooden saddle stand is bare.
+- name: Cart of fresh bread
+  concept: A baker's cart with three shelves full of big round loaves, so fresh that they still steam.
+  kind: thing
+  skills:
+  - [Cooking, wraps the loaves in cloth so that they stay soft, Work]
+  - [Survival, "slices them and dries them over the fire, so that they last for weeks", Work]
+  holds: [goods]
+  rooms: ["Monks' bakery", Round hospital room, Cabbage garden]
+  after: The shelves of the cart are empty except for a few crumbs.
+  classic: fresh bread
+- name: Shaving chalice
+  concept: A golden chalice with rubies standing on a washstand, full of white shaving foam, with a shaving brush in it.
+  kind: thing
+  skills:
+  - [Cooking, scrubs it as clean as a good pot, Work]
+  - [Spirit, washes it with holy water and blesses it again, Work]
+  holds: [valuable item]
+  rooms: [Angel washroom, Sandbagged bell tower]
+  after: Only the wet brush and a blob of foam are left on the washstand.
+- name: Field hospital bed
+  concept: A folding bed with clean white sheets, and a small table with bandages, ointment and a bowl of water beside it.
+  kind: thing
+  skills:
+  - [Doctor, lays everyone down once and cleans and bandages their wounds, "Work, then all Rest"]
+  - [Alchemy, mixes a strengthening drink for everyone who lies down, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Round hospital room, Cannonball library, Sandbagged bell tower]
+  after: The white sheets are crumpled, and the little table is empty.
+  classic: bandaged field hospital cot
+- name: Row of riders' saddles
+  concept: A long wooden rack with four polished army saddles on it, ready for the soldiers' next ride.
+  kind: thing
+  skills:
+  - [Tailoring, "unpicks the stitches of the straps, so that every rider will fall off", Work]
+  - [Roguery, "cuts the straps almost through, so that every rider will fall off", Work]
+  holds: [next fight easier]
+  rooms: [Cloister stables, Gate of helmeted saints]
+  after: The four saddles hang crooked on the rack, with their straps dangling.
+- name: Overloaded bookshelf
+  concept: A high bookshelf full of black cannonballs, its boards bent and cracking, just about to break.
+  kind: thing
+  skills:
+  - [Crafting, nails strong new boards under the old ones, Work]
+  - [Mining, "props every board up with beams, as in a mine", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Cannonball library, Halberd crypt]
+  after: Strong new beams hold up every board, and no cannonball moves.
+- name: Scolding ghost abbot
+  concept: The pale blue ghost of an old abbot, waving his walking stick and scolding so loudly that the whole abbey can hear it.
+  kind: person
+  skills:
+  - [Lore, "recites the old rules of the abbey, and he is very pleased", Talk]
+  - [Leadership, promises him to send the soldiers out of his abbey, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Canteen in a chapel, Cannonball library, Sandbagged bell tower]
+  after: He stands there quietly with a pleased smile, both hands on his walking stick.
+- name: Eager army dentist
+  concept: An orc woman in a white apron, standing beside an empty dentist's chair with huge pliers and waving the next patient closer.
+  kind: person
+  skills:
+  - [Doctor, "tells her, as one doctor to another, that all their teeth are healthy", Talk]
+  - [Intimidation, shows her a full set of teeth and growls that they stay where they are, Angry]
+  holds: ["danger: one injury"]
+  rooms: [Round hospital room, Angel washroom]
+  after: She sits in the dentist's chair herself, bored, the huge pliers in her lap.
+- name: Silent gatekeeper
+  concept: An old monk sitting before a closed iron gate with its key in his lap, one finger on his lips, for he has sworn silence.
+  kind: person
+  skills:
+  - [Artistry, "asks him without a word, only with hands and feet, and he claps", Work]
+  - [Negotiation, "writes him a polite note, and he nods", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Gate of helmeted saints, "Monks' bakery", Canteen in a chapel]
+  after: The iron gate stands wide open, and he sits beside it and waves everyone through.

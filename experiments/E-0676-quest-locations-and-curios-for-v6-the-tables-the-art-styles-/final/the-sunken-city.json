@@ -1,0 +1,459 @@
+{
+ "location": "The sunken city",
+ "enemy": "Mermen",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Edge of the great bubble",
+   "concept": "A marble road that begins at a high clear wall of air, with the dark blue sea standing behind it.",
+   "ground": "Wet marble paving",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of drowned columns",
+   "concept": "A broad marble street between rows of broken columns, with seaweed in every window and the shimmering bubble high above.",
+   "ground": "Cracked marble slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Merfolk's shell market",
+   "concept": "A round market square with stalls made of giant upright shells, hung with nets, sponges and strings of dried fish.",
+   "ground": "Pale round cobbles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Coral flower beds",
+   "concept": "An old town garden where the trees have died, and corals in red, yellow and violet grow in the flower beds.",
+   "ground": "White gravel",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ship on the roofs",
+   "concept": "A street of marble houses with a whole sailing ship lying across their broken roofs, just as it sank.",
+   "ground": "Dusty marble slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of rain",
+   "concept": "A narrow stepped street where the bubble leaks and it always rains, with patched sailcloth stretched from house to house.",
+   "ground": "Streaming wet paving",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Room with a sea wall",
+   "concept": "A rich painted room whose back wall is gone, with the open sea standing there like a huge blue window.",
+   "ground": "Fine floor tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Jar storehouse",
+   "concept": "A long vaulted storehouse with hundreds of clay jars as tall as people, standing in rows and crusted with shells.",
+   "ground": "Smooth stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Trident hall",
+   "concept": "A high marble hall that the merfolk use as barracks, with racks of tridents, wet hammocks and turtle-shell shields.",
+   "ground": "Scratched green marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sea king's stairs",
+   "concept": "The foot of a very broad marble stair, between two giant bronze mermen who blow on shells.",
+   "ground": "Polished pale marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sea king's throne room",
+   "concept": "A long hall of green marble pillars, with a golden throne on a hill of coral and the sea shining through its glass roof.",
+   "ground": "Green and white marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "throne room"
+  },
+  {
+   "name": "Shell that breathes air",
+   "concept": "A round temple around a gigantic silver shell, which breathes out the air that fills the bubble over the city.",
+   "ground": "White marble rings",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Collector of human things",
+   "concept": "A merwoman proudly showing an old boot, a fork and a chamber pot on a table, with a purse of gold to buy more.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "sells her a bent spoon for the whole purse",
+     "Talk"
+    ],
+    [
+     "Lore",
+     "explains to her what a spoon is for, and she buys it at once",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Merfolk's shell market",
+    "Ship on the roofs"
+   ],
+   "after": "She holds a bent spoon up to the light like a jewel, and the purse is gone from the table."
+  },
+  {
+   "name": "Thinker on a box",
+   "concept": "A marble statue of a bald old thinker with his chin in his hand, sitting on a small iron box.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "lifts the statue off and pulls the box out",
+     "Work"
+    ],
+    [
+     "Mining",
+     "levers the statue up with a pickaxe and pulls the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Street of drowned columns",
+    "Room with a sea wall"
+   ],
+   "after": "The marble thinker sits flat on the ground, still thinking, and the box is gone."
+  },
+  {
+   "name": "Man in a fish bowl",
+   "concept": "An elf man sitting in a giant round glass bowl with sand and a tiny castle, kept as a pet by the merfolk.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "breaks the glass open with one blow",
+     "Attack"
+    ],
+    [
+     "Crafting",
+     "cuts a round door into the glass",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Room with a sea wall",
+    "Merfolk's shell market"
+   ],
+   "after": "He stands in front of the open bowl, stretching his arms with a happy laugh, the tiny castle under one arm."
+  },
+  {
+   "name": "Greedy treasure diver",
+   "concept": "A wolfkin woman in a leather diving hood, kneeling and stuffing golden plates into a big net.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at her to climb into her own net",
+     "Angry"
+    ],
+    [
+     "Ranged",
+     "throws her own big net over her",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Ship on the roofs",
+    "Jar storehouse"
+   ],
+   "after": "She sits wrapped up in her own net among the golden plates, her roped hands and her cross face sticking out.",
+   "classic": "wrapped in a net"
+  },
+  {
+   "name": "Statue with coral hair",
+   "concept": "A marble lady whose hair is a great tower of bright orange coral that has grown on her head.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "cuts her hair with a fine chisel, as carefully as a hairdresser",
+     "Work"
+    ],
+    [
+     "Mining",
+     "breaks the coral off with a small pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Coral flower beds",
+    "Street of drowned columns"
+   ],
+   "after": "The marble lady is completely bald, and looks surprised.",
+   "classic": "coral"
+  },
+  {
+   "name": "Jars of fish sauce",
+   "concept": "A wooden stand with four tall clay jars of old fish sauce, one of them open, with a long ladle in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes it, thins it and fills it into small bottles",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "strains it clear and seals it in small bottles",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Jar storehouse",
+    "Merfolk's shell market"
+   ],
+   "after": "The four jars stand open and empty, and the ladle lies on the ground."
+  },
+  {
+   "name": "Crown among sea urchins",
+   "concept": "A crown and a sceptre on a purple cushion on a marble stand, with black sea urchins packed around them like a thorn hedge.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "lifts the crown and the sceptre out with a spell",
+     "Attack"
+    ],
+    [
+     "Roguery",
+     "fishes them out with two long hooks, without touching a spine",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Room with a sea wall",
+    "Sea king's stairs"
+   ],
+   "after": "The purple cushion lies empty on its stand, with the black sea urchins still sitting around it.",
+   "classic": "crown jewels on a cushion"
+  },
+  {
+   "name": "Octopus with towels",
+   "concept": "A friendly pink octopus as big as a person beside a marble bench, holding warm towels and bottles of oil in its arms.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "shows it where everyone aches, and it kneads them all well again",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "shows it how to bandage, and it treats everyone at once",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Street of rain",
+    "Coral flower beds"
+   ],
+   "after": "It sits there content, with folded arms, the used towels in a heap and the bottles empty."
+  },
+  {
+   "name": "Rack of tridents",
+   "concept": "A marble rack with a row of six sharp bronze tridents, the weapons of the city guard.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "bends every prong into a hook, so that the guards cannot fight with them",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "bends the prongs around each other in a vice, so that the guards cannot fight with them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Trident hall",
+    "Edge of the great bubble"
+   ],
+   "after": "The tridents still stand in the rack, but all their prongs are bent and twisted."
+  },
+  {
+   "name": "Cracked sea pipe",
+   "concept": "A thick marble water pipe on two blocks, with a long crack from which the sea shoots out, hard enough to break bones.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "hammers a plate of lead around the crack",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "winds oiled cloth around it, layer upon layer",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Street of rain",
+    "Edge of the great bubble"
+   ],
+   "after": "The pipe is wrapped up tightly all around the crack, and only one drop hangs from it."
+  },
+  {
+   "name": "Water clock with a bell",
+   "concept": "A tall bronze clock with a glass tank full of water almost to the top, and a hammer raised over a big bell.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows such clocks and opens the little tap that empties the tank",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots a hole into the bottom of the tank",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Trident hall",
+    "Sea king's stairs"
+   ],
+   "after": "The glass tank is empty, and the hammer hangs down without touching the bell."
+  },
+  {
+   "name": "Hungry sharkman",
+   "concept": "A sharkman at a small marble table with a napkin around his neck, a plate of seaweed pushed aside, staring at the squad's legs.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "seasons his seaweed until it smells better than legs",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "tells him, in the voice of a strict aunt, to eat his greens first",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Trident hall",
+    "Merfolk's shell market"
+   ],
+   "after": "He eats his seaweed obediently with a fork, his eyes on his plate."
+  },
+  {
+   "name": "Whirlpool in an archway",
+   "concept": "A marble archway filled by a roaring blue whirlpool, which stands upright and spins like a wheel, so that nobody can pass.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "drives the wild spirit out of the water with a holy light",
+     "Attack"
+    ],
+    [
+     "Nature",
+     "turns the water the other way until it stops and runs away",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Edge of the great bubble",
+    "Street of drowned columns",
+    "Jar storehouse"
+   ],
+   "after": "The marble archway stands open, dripping wet, with nothing in it but air."
+  }
+ ]
+}

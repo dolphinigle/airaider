@@ -1,0 +1,186 @@
+location: The siege tunnels
+enemy: Soldiers
+land: Caves
+rooms:
+- name: Tunnel mouth
+  concept: A dark hole framed with thick logs in a bank of brown earth, with the towers of a castle high above it.
+  ground: Trampled brown clay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Timbered tunnel
+  concept: A long, low tunnel with a wooden frame at every step and a small oil lamp on each of them.
+  ground: Planks over clay
+  cover: indoors
+  holds: [fight, curio]
+- name: Air shaft
+  concept: The bottom of a deep square shaft, with long ladders on its walls, a canvas air pipe and a small patch of daylight far above.
+  ground: Dry packed earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Diggers' sleeping holes
+  concept: A high clay wall dug out into three rows of sleeping holes, like shelves, with blankets, candles and muddy boots.
+  ground: Flattened clay
+  cover: indoors
+  holds: [fight, curio]
+- name: Caved-in tunnel
+  concept: A wide tunnel where the roof has come down, with snapped beams sticking out of a slope of earth and stones.
+  ground: Dusty bare clay
+  cover: indoors
+  holds: [fight, curio]
+  classic: collapsed tunnel
+- name: Tunnel under the moat
+  concept: A tunnel of wet planks where the water of a castle moat drips through in curtains, into long rows of buckets.
+  ground: Wet wooden boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Listening room
+  concept: A small round clay room with big copper ear trumpets stuck in its walls on all sides.
+  ground: Soft grey felt
+  cover: indoors
+  holds: [fight, curio]
+- name: Tunnel through the graves
+  concept: A tunnel dug right through an old graveyard, with the ends of coffins and a few bones sticking out of its walls.
+  ground: Dark crumbly earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Gunpowder cave
+  concept: A smooth clay cave with powder barrels stacked up to its roof behind hanging wet blankets.
+  ground: Damp raked sand
+  cover: indoors
+  holds: [fight, curio]
+- name: Broken castle larder
+  concept: A vaulted castle larder with a ragged hole broken through its brick wall, hams and cheeses hanging from hooks, and half the shelves plundered.
+  ground: An old brick floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Giant drill cave
+  concept: A high cave filled by a giant wooden drill with an iron tip as big as a house, and treadwheels on both sides.
+  ground: Crushed grey rock
+  cover: indoors
+  holds: [fight, boss]
+- name: Propped-up castle
+  concept: A vast cave right under a castle, its huge stone foundations standing on a forest of thin wooden props.
+  ground: Levelled yellow clay
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Broken wishing well
+  concept: The round stone bottom of the castle's wishing well, standing there like a barrel, gold coins shining through a crack in its side.
+  kind: thing
+  skills:
+  - [Mining, widens the crack with a pickaxe and scoops the coins out, Work]
+  - [Spirit, "calls the old spirit of the well, and it pushes all the coins out", Attack]
+  holds: [gold]
+  rooms: [Tunnel under the moat, Caved-in tunnel]
+  after: The crack is a wide hole, with not one coin left behind it.
+- name: Row of lunch boxes
+  concept: A low wooden shelf with seven tin lunch boxes, all alike, except that one of them has a heavy little lock.
+  kind: thing
+  skills:
+  - [Cooking, sniffs at each one and finds the one that does not smell of sausage, Work]
+  - [Roguery, weighs each one in the hand and picks the one worth stealing, Work]
+  holds: [loot box]
+  rooms: ["Diggers' sleeping holes", Air shaft]
+  after: One place in the row of lunch boxes is empty.
+- name: Embarrassed engineer
+  concept: An elf woman in an engineer's leather coat, sitting on a crate and blushing over a plan, for her tunnel runs in a circle.
+  kind: person
+  skills:
+  - [Lore, finds the mistake in her plan and shows it to her, Talk]
+  - [Negotiation, "offers her better pay than the army, and a compass", Talk]
+  holds: [recruit]
+  rooms: [Caved-in tunnel, Timbered tunnel, Listening room]
+  after: She sits there and laughs at herself, the plan rolled up under her arm and a pencil behind her ear.
+- name: Saboteur with a bomb
+  concept: A dragonkin man dressed in black, sitting on the edge of a tall earth basket and tying a long fuse to a round black bomb.
+  kind: person
+  skills:
+  - [Intimidation, roars so suddenly that he falls backwards into the basket, Angry]
+  - [Athletics, tips him backwards into the basket with one push, Work]
+  holds: [captive]
+  rooms: [Timbered tunnel, Gunpowder cave]
+  after: He is stuck in the basket like a folded chair, with only his feet, his roped hands and his sour face looking out.
+  classic: saboteur
+- name: Block of blue clay
+  concept: A wooden sledge with a big block of smooth clay on it, as blue as the summer sky and softly glowing.
+  kind: thing
+  skills:
+  - [Mining, cuts it into even pieces with a sharp spade, Work]
+  - [Alchemy, "packs it in wet cloths, so that it keeps its glow", Work]
+  holds: [material]
+  rooms: [Air shaft, Tunnel mouth, Listening room]
+  after: The wooden sledge is empty except for a few blue smears.
+- name: Rack of new shovels
+  concept: A long wooden rack with a row of new shovels and pickaxes on it, none of them used yet.
+  kind: thing
+  skills:
+  - [Smithing, knocks on each blade and takes the ones of good steel, Work]
+  - [Survival, picks the light ones and ties them into bundles for the road, Work]
+  holds: [goods]
+  rooms: [Tunnel mouth, Timbered tunnel, Air shaft]
+  after: The long rack is bare.
+- name: Golden candlestick
+  concept: A tall candlestick of pure gold with seven arms, standing on a barrel as the diggers' lamp, dripping with cheap wax.
+  kind: thing
+  skills:
+  - [Artistry, "sees that it is a master's work, and scrapes the wax off", Work]
+  - [Smithing, "tells real gold by its sound, and melts the wax off", Work]
+  holds: [valuable item]
+  rooms: ["Diggers' sleeping holes", Broken castle larder]
+  after: Only a ring of old wax is left on top of the barrel.
+- name: Fresh air bellows
+  concept: Giant leather bellows in a wooden frame, as long as a cart, blowing fresh air out of a wide pipe.
+  kind: thing
+  skills:
+  - [Athletics, pumps until everyone has had enough good fresh air, "Work, then all Rest"]
+  - [Doctor, lets everyone breathe deeply at the pipe and cleans their wounds, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Air shaft, Timbered tunnel]
+  after: The bellows lie flat in their frame, and no air comes out of the pipe.
+- name: Barrel of stinking feathers
+  concept: A barrel with holes in its sides, stuffed with chicken feathers and yellow sulphur, and a small pair of bellows leaning on it.
+  kind: thing
+  skills:
+  - [Alchemy, lights it and blows the terrible smoke towards the soldiers, Work]
+  - [Survival, lights it where the draught carries the smoke to the soldiers, Work]
+  holds: [next fight easier]
+  rooms: [Tunnel through the graves, Caved-in tunnel, Tunnel mouth]
+  after: The barrel is burnt black and empty, with one last thin thread of smoke.
+- name: Burning powder barrel
+  concept: A big powder barrel with a burning fuse on its lid, the sparks already very close to the hole.
+  kind: thing
+  skills:
+  - [Tailoring, snips the fuse off with scissors, Work]
+  - [Melee, cuts the fuse off with one quick stroke, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Gunpowder cave, Broken castle larder]
+  after: Only a short dead end of the fuse is left on the lid.
+  classic: gunpowder barrel with a burning fuse
+- name: Guard at listening drum
+  concept: A wolfkin woman in a blue coat, kneeling with one big ear on a drum to hear who is walking in the tunnels.
+  kind: person
+  skills:
+  - [Roguery, creeps up and stuffs candle wax into her ears, Walk]
+  - [Magic, takes away every sound around her with a spell, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Listening room, Tunnel through the graves]
+  after: She kneels there and shakes the drum beside her ear, and hears nothing at all.
+- name: Wild digging machine
+  concept: An iron digging machine on four wheels, as high as a person, with six sharp shovels whirling around at its front.
+  kind: thing
+  skills:
+  - [Crafting, pushes an iron bolt between its cogs, Work]
+  - [Ranged, shoots an iron bolt right between its cogs, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Caved-in tunnel, Tunnel under the moat]
+  after: All six shovels stand still, with an iron bolt stuck between the cogs.
+- name: Earth slide with cart
+  concept: A steep heap of fallen earth and broken beams filling the whole way, the back of a hand cart sticking out of it.
+  kind: thing
+  skills:
+  - [Mining, digs a way through and holds it up with beams, Work]
+  - [Crafting, builds a safe passage through it out of new beams, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Tunnel through the graves, Tunnel under the moat, Gunpowder cave]
+  after: An opening framed with beams leads right through the heap, beside the stuck hand cart.
+  classic: cave-in with a hand cart

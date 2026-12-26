@@ -1,0 +1,188 @@
+# The upside-down castle (Fae, Ruins). One writer, rooms and curios together.
+location: The upside-down castle
+enemy: Fae
+land: Ruins
+rooms:
+- name: Castle on its towers
+  concept: A whole ruined castle standing upside down on the points of its towers, its great gate high up in the air.
+  ground: Bare stony heath
+  cover: outdoors
+  holds: [fight, curio]
+- name: Upside-down gatehouse
+  concept: A wide gate passage turned upside down, with the cobbled road overhead and the spikes of its portcullis pointing at the sky.
+  ground: Flat mossy vault stones
+  cover: half covered
+  holds: [fight, curio]
+- name: Hall of standing chandeliers
+  concept: A long hall where iron chandeliers stand on the ground like bushes, while the tables and carpets hang overhead.
+  ground: Painted ceiling boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Stairs across the ceiling
+  concept: A high white hall with stairs running upside down across its ceiling, from one door in mid-air to the next.
+  ground: Plain white plaster
+  cover: indoors
+  holds: [fight, curio]
+- name: Upside-down bedroom
+  concept: A royal bedroom turned upside down, with the curtained bed, the bedside lamps and the thick carpet all up on the ceiling.
+  ground: Gilded ceiling panels
+  cover: indoors
+  holds: [fight, curio]
+  classic: room turned upside down
+- name: Upside-down kitchen
+  concept: A big kitchen with its stove, sink and tables overhead, and a mountain of fallen pots and pans against its back wall.
+  ground: Sooty ceiling boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Garden overhead
+  concept: A courtyard with its lawn high overhead, apple trees growing down out of it, and daylight coming in between the walls.
+  ground: Flat old roof stones
+  cover: half covered
+  holds: [fight, curio]
+- name: Upside-down chapel
+  concept: A small chapel with its benches and altar overhead, and coloured windows in which all the saints stand on their heads.
+  ground: Blue boards with golden stars
+  cover: indoors
+  holds: [fight, curio]
+- name: Wrong-way portrait corridor
+  concept: A narrow, dim corridor of royal portraits that all hang the wrong way up, between candles that burn downwards.
+  ground: Cracked grey plaster
+  cover: indoors
+  holds: [fight, curio]
+- name: Armour hall overhead
+  concept: A dark stone hall with two rows of empty suits of armour still standing guard, upside down on the ceiling.
+  ground: Wide oak beams and boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Cellars in the sky
+  concept: The top of the castle high above the land, where its cellars, dungeon cells and wells stick up into the wind.
+  ground: Rough foundation stones
+  cover: outdoors
+  holds: [fight, boss]
+- name: Upside-down throne hall
+  concept: A huge ruined hall with the king's throne and red carpet on its ceiling, and a new throne of fallen beams right below it.
+  ground: Faded painted vault stones
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Chest on its head
+  concept: An iron-bound treasure chest standing upside down on its lid, with a few gold coins squeezed out underneath.
+  kind: thing
+  skills:
+  - [Crafting, takes the boards of its bottom off one by one, Work]
+  - [Melee, chops a hole into its bottom with an axe, Attack]
+  holds: [gold]
+  rooms: [Upside-down bedroom, Stairs across the ceiling]
+  after: There is a big hole in the bottom of the chest, and it is empty.
+- name: Table on its back
+  concept: A heavy table that fell down with its legs in the air, a secret little box nailed to its underside.
+  kind: thing
+  skills:
+  - [Smithing, pulls the nails out with long pincers, Work]
+  - [Roguery, knows such hiding places and presses the secret catch, Work]
+  holds: [loot box]
+  rooms: [Upside-down kitchen, Stairs across the ceiling]
+  after: The table still lies there with its legs in the air, a pale square where the box was.
+- name: Dizzy explorer
+  concept: A dragonkin man in explorer's clothes sitting on the ground and clinging to a big anvil, terrified that he will fall up.
+  kind: person
+  skills:
+  - [Doctor, gives him ginger drops for his dizziness, Work]
+  - [Lore, explains to him slowly which way is down, Talk]
+  holds: [recruit]
+  rooms: [Upside-down gatehouse, Stairs across the ceiling]
+  after: He sits beside the anvil with his hands free, laughing at himself.
+- name: Fairy knight getting dressed
+  concept: A handsome fairy knight half dressed in silver armour, tugging at a leg plate that he has strapped onto his arm.
+  kind: person
+  skills:
+  - [Smithing, offers to help him and bolts every joint tight, Work]
+  - [Roguery, plays his squire and locks all the buckles behind his back, Work]
+  holds: [captive]
+  rooms: [Armour hall overhead, Upside-down bedroom]
+  after: He stands in the closed armour as stiff as a statue, his iron gloves chained together and his angry face in the open helmet.
+  classic: stuck in a suit of armour
+- name: Tree with silver roots
+  concept: A small tree standing on its head, its leaves squashed on the ground and its roots of pure silver spread in the air.
+  kind: thing
+  skills:
+  - [Nature, cuts the thin roots off where the silver is purest, Work]
+  - [Mining, chips the silver roots off with a small pickaxe, Work]
+  holds: [material]
+  rooms: [Garden overhead, Castle on its towers]
+  after: Only short brown stumps are left of the roots.
+- name: Heap of velvet curtains
+  concept: A heap of red velvet curtains with golden cords, as high as a person's chest, that fell down when the castle turned over.
+  kind: thing
+  skills:
+  - [Tailoring, cuts out the good pieces and folds them up, Work]
+  - [Survival, rolls them up tightly and ties them with their own cords, Work]
+  holds: [goods]
+  rooms: [Hall of standing chandeliers, Wrong-way portrait corridor]
+  after: Only a bent curtain rod with a few rings on it is left.
+- name: Bat with a diamond crown
+  concept: A bat as tall as a person standing asleep on its feet, its wings folded around it and a small diamond crown on its head.
+  kind: animal
+  skills:
+  - [Roguery, creeps up and lifts the crown off its head, Walk]
+  - [Animal Handling, "strokes its ears until the crown slides off, and it sleeps on", Work]
+  holds: [valuable item]
+  rooms: [Garden overhead, Upside-down chapel]
+  after: The bat sleeps on with a bare, fluffy head.
+- name: Upside-down cake
+  concept: A big cherry cake standing on its head on a cake stand, its cream and candles squashed underneath.
+  kind: thing
+  skills:
+  - [Cooking, "turns it over, saves the cream and cuts it up for everyone", "Work, then all Rest"]
+  - [Alchemy, "tests it for fairy potions, and everyone eats", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Upside-down kitchen, Upside-down gatehouse]
+  after: Only crumbs, cherry stones and a few bent candles are left on the cake stand.
+- name: Talking king's head
+  concept: A marble bust of a bearded king standing on its head, shouting that somebody must turn it over at once.
+  kind: person
+  skills:
+  - [Athletics, "turns it over, and in thanks it tells where the fairies are hiding", Work]
+  - [Crafting, "levers it over with a beam, and in thanks it tells the fairies' plans", Work]
+  holds: [next fight easier]
+  rooms: [Wrong-way portrait corridor, Upside-down chapel]
+  after: The bust stands the right way up and smiles with dignity.
+  classic: talking head or bust
+- name: Fireplace on its head
+  concept: A stone fireplace standing upside down, its flames shooting downwards and far out over the ground.
+  kind: thing
+  skills:
+  - [Magic, puts the fire out with an icy spell, Attack]
+  - [Survival, smothers the fire with wet sand, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Upside-down kitchen, Armour hall overhead]
+  after: The upside-down fireplace is black and cold.
+- name: Magic mirror
+  concept: A tall standing mirror out of which a man of silver glass is climbing, one leg already outside and another man behind him.
+  kind: thing
+  skills:
+  - [Melee, smashes the mirror before they are out, Attack]
+  - [Ranged, shoots the glass to pieces from a safe distance, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Upside-down bedroom, Wrong-way portrait corridor]
+  after: The frame of the mirror is empty, with a heap of silver splinters in front of it.
+  classic: magic mirror
+- name: Wicked jester
+  concept: A fairy jester with bells on his cap and a nasty grin, standing on his hands and juggling five sharp knives with his feet.
+  kind: person
+  skills:
+  - [Artistry, "shows him an even better trick, and he sits down to watch", Work]
+  - [Ranged, shoots the knives out of the air one after the other, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Hall of standing chandeliers, Castle on its towers]
+  after: He sits on the ground with an open mouth, his five knives lying around him.
+  classic: wicked jester
+- name: Door on its head
+  concept: A heavy door standing upside down in its stone frame, its bronze lion face refusing everybody who comes the wrong way up.
+  kind: person
+  skills:
+  - [Athletics, walks up to it on both hands and asks again, Work]
+  - [Negotiation, explains to it kindly that it is the door that stands on its head, Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Castle on its towers, Upside-down gatehouse, Armour hall overhead]
+  after: The door is wide open, and the lion face on it smiles.

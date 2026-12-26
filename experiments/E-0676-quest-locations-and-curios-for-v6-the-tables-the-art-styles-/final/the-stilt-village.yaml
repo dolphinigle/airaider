@@ -1,0 +1,187 @@
+# The stilt village (Tribesmen, Waterside). One writer, rooms and curios together.
+location: The stilt village
+enemy: Tribesmen
+land: Waterside
+rooms:
+- name: Path through the reeds
+  concept: A path of planks winding through reeds higher than a person, with the huts of the village far behind.
+  ground: Broad wet planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Village pier
+  concept: A long crooked pier with canoes tied on both sides, leading out to reed huts on tall stilts.
+  ground: Old wooden planks
+  cover: outdoors
+  holds: [fight, curio]
+  classic: pier
+- name: Under the huts
+  concept: The dim space below the village, a forest of thick mossy stilts with nets and canoes hanging between them.
+  ground: Firm wet mud
+  cover: half covered
+  holds: [fight, curio]
+- name: Street on stilts
+  concept: A row of reed huts high on their stilts, joined by swaying plank bridges, with washing hung between them.
+  ground: A wide wooden platform
+  cover: outdoors
+  holds: [fight, curio]
+- name: Canoe market
+  concept: A round basin between the huts, crowded with canoes full of melons, pots and flowers.
+  ground: A broad floating deck
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Net menders' hut"
+  concept: A long open hut hung with brown fishing nets like curtains, and with strings of wooden floats.
+  ground: Smooth reed mats
+  cover: half covered
+  holds: [fight, curio]
+- name: Reed boat beach
+  concept: A flat lake shore with half-built boats made of thick golden bundles of reeds.
+  ground: Firm brown sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Duck village
+  concept: A fenced pond full of tiny duck houses on stilts, each with its own little ramp.
+  ground: A low grassy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Inside a reed hut
+  concept: A small golden room of woven reeds, with hammocks, hanging gourds and a clay hearth.
+  ground: Woven floor mats
+  cover: indoors
+  holds: [fight, curio]
+- name: Lake lookout
+  concept: A high lookout platform with a railing of crooked branches, far above the reed roofs and the wide blue lake.
+  ground: Round wooden boards
+  cover: outdoors
+  holds: [fight, curio]
+- name: Crocodile temple
+  concept: A wooden temple on thick stilts, built like a giant crocodile with its open jaws for a door.
+  ground: A wide landing stage
+  cover: outdoors
+  holds: [fight, boss]
+- name: "Chief's reed hall"
+  concept: An enormous hall of golden reed arches, open to the lake at its end, with a painted war canoe hung over a high seat.
+  ground: Fine patterned mats
+  cover: half covered
+  holds: [fight, boss]
+curios:
+- name: Hollow wooden duck
+  concept: A painted wooden duck as big as a barrel, made to lure wild ducks, gold coins shining through a crack in its back.
+  kind: thing
+  skills:
+  - [Smithing, pulls out the nails and lifts its back off, Work]
+  - [Melee, splits its back open with an axe, Attack]
+  holds: [gold]
+  rooms: [Duck village, Reed boat beach]
+  after: The back of the duck is open, and there is nothing inside.
+- name: Little spirit house
+  concept: A tiny reed house on a post, the home of the village spirits, with incense at its open door and a small box inside.
+  kind: thing
+  skills:
+  - [Spirit, says a prayer to the spirits and asks them for the box, Work]
+  - [Lore, "knows what such spirits like, and swaps the box for a rice cake", Work]
+  holds: [loot box]
+  rooms: [Street on stilts, Lake lookout]
+  after: The incense has burned down, and the little house is empty of its box.
+- name: Knight who cannot swim
+  concept: A big man in full armour, sitting on the ground and hugging a mooring post, afraid of all the water around him.
+  kind: person
+  skills:
+  - [Athletics, "shows him his first swimming strokes, safely on dry land", Work]
+  - [Leadership, gives him courage and promises to keep hold of his hand, Talk]
+  holds: [recruit]
+  rooms: [Village pier, Lake lookout, Path through the reeds]
+  after: He stands upright beside the post with a brave grin and one fist raised.
+- name: Fish thief in a basket
+  concept: A catfolk woman sitting in a tall basket full of fish, with a fish tail sticking out of her mouth.
+  kind: person
+  skills:
+  - [Roguery, sneaks up and claps the lid down on her, Walk]
+  - [Intimidation, "roars at her, and she ducks and pulls the lid shut herself", Angry]
+  holds: [captive]
+  rooms: [Canoe market, Inside a reed hut]
+  after: The lid is tied down on the basket, her cross eyes looking out below it, her roped hands and her tail hanging over the edge.
+  classic: in a basket with the lid tied
+- name: Glowing waterweed
+  concept: A wooden drying rack hung with long waterweed that glows blue and green like lamps.
+  kind: thing
+  skills:
+  - [Alchemy, presses the glowing juice out into bottles, Work]
+  - [Nature, picks off the glowing tips and keeps them wet, Work]
+  holds: [material]
+  rooms: [Under the huts, "Net menders' hut"]
+  after: The weed on the rack is brown and dry, without any glow.
+- name: Canoe full of fish
+  concept: A canoe pulled up onto two logs, heaped to the edge with shining silver fish.
+  kind: thing
+  skills:
+  - [Cooking, cleans the best ones and packs them in salt, Work]
+  - [Survival, "smokes them over wet wood, so that they keep", Work]
+  holds: [goods]
+  rooms: [Canoe market, Reed boat beach]
+  after: The canoe on the logs is empty, with a few silver scales inside.
+  classic: fish catch
+- name: Net mender with a pearl
+  concept: An elf man sitting over a torn fishing net, a black pearl as big as a fist tied to it as a weight.
+  kind: person
+  skills:
+  - [Tailoring, mends the holes and sews on a proper lead weight for the pearl, Work]
+  - [Negotiation, trades a proper lead weight for the pearl, Talk]
+  holds: [valuable item]
+  rooms: ["Net menders' hut", Canoe market]
+  after: He sits smiling over his net, and a dull grey weight hangs where the pearl was.
+- name: Foot bath of little fish
+  concept: A wide wooden tub of warm water, full of tiny fish that nibble tired feet clean.
+  kind: thing
+  skills:
+  - [Doctor, "sits everyone around the tub, and the fish clean all their sores", "Work, then all Rest"]
+  - [Nature, "throws in healing water herbs, and everyone puts their feet in", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Inside a reed hut, Street on stilts]
+  after: The tub is half empty and muddy, and the little fish at its bottom are fat and round.
+- name: Blue poison frog
+  concept: A bright blue frog as big as a cat on a tree stump, shining drops of poison all over its back.
+  kind: animal
+  skills:
+  - [Alchemy, "wipes the poison into a bottle, for everyone's blades", Work]
+  - [Ranged, "rolls everyone's arrows gently over its back", Work]
+  holds: [next fight easier]
+  rooms: [Path through the reeds, Duck village]
+  after: It sits on the stump with a dry back and half-closed eyes.
+- name: Hut on a cracked stilt
+  concept: A tiny reed hut on four stilts, one of them cracked right through, so that it is about to fall over.
+  kind: thing
+  skills:
+  - [Crafting, ties a thick new post to the cracked stilt, Work]
+  - [Mining, "rams a thick new post under it, as in a mine", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Under the huts, Street on stilts]
+  after: The hut stands straight, with a thick new post beside the cracked stilt.
+- name: Guard crane
+  concept: A grey crane dozing on one leg above a bronze bowl, a stone in its other foot that will ring loudly if it falls.
+  kind: animal
+  skills:
+  - [Tailoring, sews a cushion of moss and lays it into the bowl, Work]
+  - [Nature, fills the bowl with thick soft moss, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Lake lookout, Path through the reeds]
+  after: The crane dozes on one leg above the bowl, which is full of soft green moss.
+- name: Crocodile in a rain barrel
+  concept: A big rain barrel with a crocodile in it, its long jaws wide open over the edge.
+  kind: animal
+  skills:
+  - [Cooking, feeds it one smoked fish after another until it is full, Work]
+  - [Animal Handling, scratches it under the chin until its eyes fall shut, Work]
+  holds: ["danger: one injury"]
+  rooms: [Under the huts, Inside a reed hut]
+  after: It sleeps with its jaws closed and its chin on the edge of the barrel.
+  classic: crocodile or thing in the water barrel
+- name: Host with a raw eel
+  concept: A broad, smiling man in front of a closed reed gate, holding out a plate with a raw eel that every guest must eat.
+  kind: person
+  skills:
+  - [Cooking, "fries the eel with garlic, until it is a pleasure to eat", Work]
+  - [Survival, "has eaten worse, and swallows it raw", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Village pier, Canoe market, "Net menders' hut"]
+  after: The gate stands wide open, and he bows beside it with an empty plate.

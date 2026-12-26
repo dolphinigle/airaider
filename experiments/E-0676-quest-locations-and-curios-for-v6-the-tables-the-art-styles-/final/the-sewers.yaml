@@ -1,0 +1,186 @@
+location: The sewers
+enemy: Slimes
+land: Caves
+rooms:
+- name: Sewer mouth
+  concept: A great round brick opening in a river wall, with its iron gate hanging open and green water running out.
+  ground: A flat stone quay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Blue lamp tunnel
+  concept: A long straight sewer tunnel of brick, with green water down its middle and a row of small blue gas lamps.
+  ground: A wide brick walkway
+  cover: indoors
+  holds: [fight, curio]
+  classic: sewer tunnel
+- name: Meeting of four tunnels
+  concept: A high round place where four brick tunnels meet, with little iron bridges crossing the green water.
+  ground: Worn round bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Drain below the street
+  concept: A deep square shaft with daylight falling through iron grates far above, and pink slime dripping down its walls.
+  ground: Wet paving stones
+  cover: half covered
+  holds: [fight, curio]
+- name: Pipe and valve room
+  concept: A room whose walls are covered with thick iron pipes, brass dials and rows of big hand wheels.
+  ground: Iron floor plates
+  cover: indoors
+  holds: [fight, curio]
+- name: Sewer workers' room
+  concept: A cosy brick room with a long table, rows of high boots on hooks and a small black stove.
+  ground: Dry floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Wall of pipes
+  concept: A tall hall with dozens of round pipe mouths in its back wall, slime of another colour dripping from each.
+  ground: Damp flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Foam hall
+  concept: A low hall of thick brick pillars under a bathhouse, half full of white soap foam and warm steam.
+  ground: Clean white tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Smugglers' canal
+  concept: A dark side canal with a small wooden pier, flat boats and stacks of crates under covered lanterns.
+  ground: Rough planks
+  cover: indoors
+  holds: [fight, curio]
+- name: Hill of lost things
+  concept: A round chamber with a mountain of everything the city has lost, such as hats, chairs, wheels and umbrellas.
+  ground: Bare dry bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of green waterfalls
+  concept: An enormous round brick dome, with green waterfalls pouring out of tunnels on every side into a deep basin.
+  ground: A broad stone rim
+  cover: indoors
+  holds: [fight, boss]
+- name: Great slime cistern
+  concept: A vast hall of hundreds of columns standing in glowing green slime, which climbs up to the roof at the back.
+  ground: A raised stone platform
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Slime full of coins
+  concept: A fat, see-through green slime with hundreds of lost gold coins floating inside it.
+  kind: animal
+  skills:
+  - [Animal Handling, rubs its belly until it burps up all the coins, Work]
+  - [Magic, draws the coins out through the jelly with a spell, Attack]
+  holds: [gold]
+  rooms: [Drain below the street, Wall of pipes]
+  after: The slime is clear and empty, and it smiles with relief.
+- name: Rubbish basket
+  concept: A tall iron basket that has caught rubbish from the water, with boots, rags and a small locked box in it.
+  kind: thing
+  skills:
+  - [Athletics, climbs up and pulls the box out, Work]
+  - [Survival, hooks the box with a fishing line, Work]
+  holds: [loot box]
+  rooms: [Sewer mouth, Hill of lost things]
+  after: The basket is still full of boots and rags, with a hole where the box was.
+- name: Guard with nose peg
+  concept: A wolfkin woman in a city guard's uniform, sitting miserably on a crate with a clothes peg on her sensitive nose.
+  kind: person
+  skills:
+  - [Leadership, tells her that she is far too good for sewer duty, Talk]
+  - [Negotiation, offers her better pay and fresh air, Talk]
+  holds: [recruit]
+  rooms: [Sewer mouth, "Sewer workers' room"]
+  after: She sits up straight on the crate and beams, the clothes peg in her hand and a travel bag beside her.
+- name: Catfolk burglar
+  concept: A catfolk woman in tight black clothes, sitting on a sack of stolen silver and coiling up her long climbing rope.
+  kind: person
+  skills:
+  - [Roguery, sneaks up even more quietly and winds the rope around her, Walk]
+  - [Negotiation, "offers to buy the silver, and grabs her at the handshake", Talk]
+  holds: [captive]
+  rooms: [Drain below the street, "Smugglers' canal"]
+  after: She sits on her sack with flat ears, her hands bound and her own rope wound around her from shoulders to hips.
+  classic: cat burglar
+- name: Pipe with crystals
+  concept: A thick broken iron pipe standing upright, with rainbow crystals from the wizards' waste water growing out of its mouth.
+  kind: thing
+  skills:
+  - [Alchemy, loosens the crystals with a few drops of acid, Work]
+  - [Mining, breaks the crystals off with a small pickaxe, Work]
+  holds: [material]
+  rooms: [Wall of pipes, Pipe and valve room]
+  after: The pipe stands bare, with nothing but rust at its mouth.
+- name: Smugglers' raft
+  concept: A raft of old doors lying on two beams, loaded with bales of cloth, tea tins and small casks.
+  kind: thing
+  skills:
+  - [Crafting, builds carrying frames and loads them with the goods, Work]
+  - [Lore, "reads the smugglers' secret marks and takes the best goods", Work]
+  holds: [goods]
+  rooms: ["Smugglers' canal", Sewer mouth]
+  after: The raft of old doors is empty, with loose ropes lying on it.
+- name: Ghost opera singer
+  concept: The pale ghost of an opera singer in a grand gown and a real diamond necklace, singing to the empty tunnels.
+  kind: person
+  skills:
+  - [Artistry, "sings the second part with her, and she gives her necklace in thanks", Work]
+  - [Spirit, "calls the ghosts of her old audience to clap, and she throws them the necklace", Work]
+  holds: [valuable item]
+  rooms: [Meeting of four tunnels, Hill of lost things]
+  after: She bows deeply with a happy smile and a bare neck.
+- name: Clean washstand
+  concept: A white washstand with a jug of clean water, soap, fresh towels and a box of bandages.
+  kind: thing
+  skills:
+  - [Doctor, "washes and bandages everyone's wounds", "Work, then all Rest"]
+  - [Spirit, "blesses the water and washes everyone's wounds with it", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Sewer workers' room", Foam hall]
+  after: The bowl is full of grey water, the towels are dirty and the box is empty.
+- name: Rusted valve
+  concept: A big hand wheel, red with rust, on a thick upright water pipe with a wide, dry spout.
+  kind: thing
+  skills:
+  - [Smithing, knocks the rust off and oils the wheel until it turns, Work]
+  - [Athletics, hangs on the wheel with full weight until it turns, Work]
+  holds: [next fight easier]
+  rooms: [Pipe and valve room, Blue lamp tunnel]
+  after: Clean water shoots out of the spout in a strong jet, to wash the slimes away.
+  classic: rusted valve
+- name: Bulging pipe
+  concept: A bent iron pipe rising out of the ground, swollen like a sausage, with purple slime spraying from its seams.
+  kind: thing
+  skills:
+  - [Tailoring, sews a tight sleeve of waxed cloth around it, Work]
+  - [Crafting, wraps every crack in waxed cloth and rope, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Pipe and valve room, Blue lamp tunnel]
+  after: The pipe is wrapped tightly in waxed cloth, and not a drop comes out.
+- name: Tub of sweet rubbish
+  concept: A tub of old cake and rotten fruit whose sweet smell calls the slimes, with three small ones already climbing up.
+  kind: thing
+  skills:
+  - [Alchemy, pours in lye until it smells only of soap, Work]
+  - [Nature, "mixes in wormwood and nettles, which slimes cannot stand", Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Hill of lost things, Meeting of four tunnels]
+  after: The tub is full of smoking grey mush, and not one slime is near it.
+- name: Crocodile in a washtub
+  concept: A round wooden washtub overflowing with white soap foam, the wide open jaws of a white crocodile rising out of it.
+  kind: animal
+  skills:
+  - [Intimidation, roars into the tub until it ducks, Angry]
+  - [Ranged, "hits it on the nose with a stone, and it ducks", Attack]
+  holds: ["danger: one injury"]
+  rooms: [Foam hall, Blue lamp tunnel]
+  after: Only two frightened yellow eyes look out of the white foam in the tub.
+  classic: crocodile or thing in the water barrel
+- name: Wall of old fat
+  concept: A high grey lump of old kitchen fat, rags and bones, stuck between two brick pillars and blocking the way.
+  kind: thing
+  skills:
+  - [Cooking, melts a way through with red-hot pans, Work]
+  - [Mining, digs a way through with pickaxe and shovel, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Blue lamp tunnel, Meeting of four tunnels, Foam hall]
+  after: A round hole leads right through the fat, big enough to walk through.

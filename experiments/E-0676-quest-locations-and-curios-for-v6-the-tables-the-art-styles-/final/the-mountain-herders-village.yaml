@@ -1,0 +1,187 @@
+# The mountain herders' village (Tribesmen, Mountains). One writer, rooms and curios together.
+location: "The mountain herders' village"
+enemy: Tribesmen
+land: Mountains
+rooms:
+- name: "Herders' path"
+  concept: A steep green mountainside with a path climbing up it in many bends, between low walls of loose stones.
+  ground: Short mountain grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Goat pens
+  concept: Round pens of loose stone walls, one above another on the slope, with hay racks and little wooden gates.
+  ground: Trampled hay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Round stone huts
+  concept: A row of round stone huts with grass growing on their roofs, close together on a high ledge.
+  ground: Flat worn rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Blanket ledge
+  concept: A wide ledge full of bright striped blankets, hung on long ropes in front of the snowy peaks.
+  ground: Smooth bare stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Wool dyeing place
+  concept: A row of round stone basins full of red, blue and yellow dye, with coloured wool drying on poles behind them.
+  ground: Stained flat stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Mountain terraces
+  concept: Narrow green and golden fields, stepped up the mountainside like a giant staircase.
+  ground: A grassy field path
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cheese cave
+  concept: A cool cave with wooden shelves up to the roof, all full of round yellow goat cheeses.
+  ground: Swept bare rock
+  cover: indoors
+  holds: [fight, curio]
+- name: "Weavers' round house"
+  concept: A round room with a loom on every side and balls of coloured wool piled up to the roof.
+  ground: Thick woven carpets
+  cover: indoors
+  holds: [fight, curio]
+- name: Grass rope bridge
+  concept: A deep gorge with a long bridge of plaited grass sagging across it to the huts on the other side.
+  ground: A broad grassy ledge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Windy flag pass
+  concept: A bare pass between two snowy peaks, with a tall heap of stones and long strings of coloured flags.
+  ground: Flat grey gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Elders' horn hall"
+  concept: A big round stone hall with a roof held up by giant goat horns, and a ring of stone seats around a fire.
+  ground: Large flat stones
+  cover: indoors
+  holds: [fight, boss]
+- name: Giant stone goat
+  concept: A high meadow in front of a giant goat carved out of the mountain, its curled horns as big as towers.
+  ground: Short flowery grass
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Lifting stone
+  concept: A round boulder with an iron handle, gold coins sticking out from under it, the prize for whoever can lift it.
+  kind: thing
+  skills:
+  - [Athletics, lifts it with both arms and a loud roar, Work]
+  - [Mining, levers it up with a pickaxe, Work]
+  holds: [gold]
+  rooms: [Goat pens, Round stone huts]
+  after: The boulder lies a little to one side, and not one coin is left.
+- name: Bell with a box inside
+  concept: A goat bell as big as a barrel in a wooden frame, a small locked box tied inside it in place of the clapper.
+  kind: thing
+  skills:
+  - [Ranged, "shoots through the cord, and the box drops out", Attack]
+  - [Roguery, unties the box without one sound from the bell, Work]
+  holds: [loot box]
+  rooms: [Windy flag pass, Goat pens]
+  after: The bell hangs in its frame, empty and silent.
+- name: Unloved horn player
+  concept: A big orc man sitting sadly beside a long wooden mountain horn, old boots that the neighbours threw at him all around.
+  kind: person
+  skills:
+  - [Artistry, teaches him his first good tune, Work]
+  - [Leadership, tells him that the company needs somebody this loud, Talk]
+  holds: [recruit]
+  rooms: [Mountain terraces, Windy flag pass]
+  after: He sits up beaming among the old boots, the horn over his shoulder.
+- name: Goat thief in a sheepskin
+  concept: A wolfkin man with a white sheepskin over his head and back, crouching beside a patient grey donkey.
+  kind: person
+  skills:
+  - [Cooking, "roasts a leg of mutton, and he drops the disguise and comes to eat", Work]
+  - [Intimidation, roars at him until he puts his hands up, Angry]
+  holds: [captive]
+  rooms: [Goat pens, "Herders' path"]
+  after: He sits backwards on the donkey with roped hands and a sour face, the sheepskin around his neck.
+  classic: sitting backwards on a donkey
+- name: Bush full of yeti hair
+  concept: A thorn bush full of long tufts of silver-white yeti hair, where something very big has scratched its back.
+  kind: thing
+  skills:
+  - [Tailoring, picks the hair off and winds it up like yarn, Work]
+  - [Survival, cuts off the hairy twigs and shakes them out, Work]
+  holds: [material]
+  rooms: [Windy flag pass, Grass rope bridge]
+  after: The thorn bush is bare, with many of its twigs cut short.
+- name: Cart on cheese wheels
+  concept: A small wooden cart that has two big round yellow cheeses in place of wheels.
+  kind: thing
+  skills:
+  - [Cooking, cuts off the dirty rind and wraps up the good cheese, Work]
+  - [Crafting, takes the cheeses off the axle and packs them up, Work]
+  holds: [goods]
+  rooms: [Cheese cave, "Herders' path"]
+  after: The cart lies flat on its axle, without any wheels.
+  classic: cheese wheel
+- name: Golden fleece
+  concept: A sheepskin with shining golden wool, nailed to a thick wooden frame with big bronze nails.
+  kind: thing
+  skills:
+  - [Smithing, pulls the bronze nails out with pincers, Work]
+  - [Tailoring, cuts it free along the edge with sharp scissors, Work]
+  holds: [valuable item]
+  rooms: ["Weavers' round house", Blanket ledge]
+  after: The thick wooden frame is bare.
+  classic: golden fleece
+- name: Mountain dog with a keg
+  concept: A huge, shaggy, friendly mountain dog, sitting with a little keg of brandy on its collar.
+  kind: animal
+  skills:
+  - [Animal Handling, "praises it, and it lets everyone drink from the keg", Talk]
+  - [Doctor, "mixes the brandy with herbs for everyone's pains", Work]
+  holds: [heals the squad]
+  rooms: [Grass rope bridge, Round stone huts]
+  after: It sits there proudly with its tongue out, the tap of the empty keg hanging open.
+- name: Spinning grandmother
+  concept: A merry old woman on a stool, spinning wool, who has known every warrior of the village since he was born.
+  kind: person
+  skills:
+  - [Tailoring, "spins with her, while she tells what each warrior is afraid of", Work]
+  - [Negotiation, trades the latest gossip for all that she knows about the warriors, Talk]
+  holds: [next fight easier]
+  rooms: ["Weavers' round house", Round stone huts, Wool dyeing place]
+  after: She leans forward on the stool and laughs, one hand beside her mouth as if telling a secret.
+- name: Thunder ram
+  concept: A dark grey ram with lightning crackling between its great curled horns.
+  kind: animal
+  skills:
+  - [Magic, draws the lightning out of its horns with a spell, Attack]
+  - [Nature, "sends the lightning back up to the clouds, where it belongs", Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Windy flag pass, Mountain terraces]
+  after: It stands there chewing grass, and nothing crackles between its horns.
+- name: Whistling herder
+  concept: A woman in a striped poncho on a rock, two fingers in her mouth, whistling the alarm across to the next mountain.
+  kind: person
+  skills:
+  - [Artistry, "whistles after her that all is well, as the herders do", Work]
+  - [Negotiation, tells her that the squad has come to buy blankets, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Blanket ledge, Grass rope bridge, Mountain terraces]
+  after: She sits on the rock with her hands folded in her lap, smiling.
+- name: Yeti with burrs
+  concept: A huge white yeti growling with raised fists, its shaggy fur full of prickly brown burrs.
+  kind: animal
+  skills:
+  - [Animal Handling, picks the burrs out one by one, Work]
+  - [Alchemy, mixes an oil that makes the burrs slide out, Work]
+  holds: ["danger: one injury"]
+  rooms: [Cheese cave, Wool dyeing place]
+  after: It sits there with a contented smile, its white fur smooth and clean.
+- name: Stubborn goat in a gate
+  concept: A huge long-haired goat standing stubbornly in a narrow gate between two stone posts, its horns as wide as the gate.
+  kind: animal
+  skills:
+  - [Animal Handling, scratches it between the horns until it comes along, Work]
+  - [Athletics, takes it by the horns and wrestles it out of the gate, Work]
+  holds: ["danger: the quest ends"]
+  rooms: ["Herders' path", Blanket ledge, Round stone huts]
+  after: The gate is free, and the goat lies beside it, chewing.
+  classic: stubborn mule or goat

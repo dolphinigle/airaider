@@ -1,0 +1,188 @@
+# The hillfort (Tribesmen, Stronghold). One writer, rooms and curios together.
+location: The hillfort
+enemy: Tribesmen
+land: Stronghold
+rooms:
+- name: Below the green hill
+  concept: A steep green hill above a meadow, with three rings of log walls around it and smoke at its top.
+  ground: Short meadow grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ditch of stakes
+  concept: A deep grassy ditch full of sharpened stakes, with a narrow log bridge across it.
+  ground: A flat earth bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bear totem gate
+  concept: A gate of whole tree trunks between two totem poles carved as standing bears.
+  ground: Flat trodden mud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Lane between the walls
+  concept: A narrow, curving lane between two high log walls, with wooden walkways on top of both.
+  ground: Split logs
+  cover: outdoors
+  holds: [fight, curio]
+- name: War boar pens
+  concept: "Muddy pens with fences of thick gnawed logs, a boar's head painted on every gate."
+  ground: Dried hoof-marked mud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Thatched round houses
+  concept: A crowd of round houses with pointed straw roofs that reach almost to the ground, below a log wall.
+  ground: Swept bare earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Straw giant field
+  concept: A field with three giants made of straw for throwing at, bristling with spears.
+  ground: Mown yellow grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Painted shield hut
+  concept: A round hut with walls of painted shields up to its smoky roof, and bundles of spears.
+  ground: Rushes on earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Totem pole field
+  concept: A wide grassy terrace with dozens of painted totem poles, all beaks, wings and teeth.
+  ground: Short green turf
+  cover: outdoors
+  holds: [fight, curio]
+  classic: totem pole field
+- name: Wall walkway
+  concept: The top of the log wall, with heaps of throwing stones and a wide view over dark forests.
+  ground: Thick rough planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Chief's round hall"
+  concept: A vast round hall under a pointed roof, with a ring of carved posts and a high seat below a giant boar skull.
+  ground: Large flat stones
+  cover: indoors
+  holds: [fight, boss]
+- name: Shield oak
+  concept: The top of the hill with one giant old oak, hung with the shields and helmets of beaten enemies.
+  ground: Short windy grass
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Basket of sling stones
+  concept: A big basket of round stones for slings, with lumps of pure gold shining among the grey ones.
+  kind: thing
+  skills:
+  - [Mining, knows gold from stone and picks out every lump, Work]
+  - [Ranged, "weighs the stones in the hand, for the gold ones are too heavy to fly", Work]
+  holds: [gold]
+  rooms: [Wall walkway, Lane between the walls]
+  after: Only plain grey stones are left in the basket.
+- name: Blocked war horn
+  concept: A curved war horn as long as a person on a forked stand, with a small box stuck in its wide mouth.
+  kind: thing
+  skills:
+  - [Artistry, blows such a mighty note that the box shoots out, Work]
+  - [Crafting, hooks the box out with a bent wire, Work]
+  holds: [loot box]
+  rooms: [Wall walkway, Below the green hill]
+  after: The horn rests on its stand, and its wide mouth is empty.
+  classic: war horn
+- name: Woman under a log
+  concept: A strong orc woman holding up one end of a heavy log on her shoulders, forgotten there by the builders.
+  kind: person
+  skills:
+  - [Crafting, sets a thick post under the log, Work]
+  - [Athletics, lifts the log off her and onto a thick post, Work]
+  holds: [recruit]
+  rooms: [Bear totem gate, Lane between the walls]
+  after: The end of the log rests on a thick post, and she stands beside it, laughing and stretching her arms.
+- name: Spy with a yoke
+  concept: A woman dressed as a water carrier, sitting beside her wooden yoke and secretly drawing the walls in a little book.
+  kind: person
+  skills:
+  - [Intimidation, roars at her until she drops the book, Angry]
+  - [Negotiation, "offers to buy her drawings, and seizes her when she holds out her hand", Talk]
+  holds: [captive]
+  rooms: [Below the green hill, Thatched round houses]
+  after: She kneels with the yoke across her shoulders, both wrists roped to its ends, and glares at the little book on the ground.
+  classic: wooden yoke
+- name: Boar with iron bristles
+  concept: A huge war boar dozing on its belly, its back full of loose bristles as hard as iron needles.
+  kind: animal
+  skills:
+  - [Animal Handling, scratches its back with a rake until the loose bristles fall out, Work]
+  - [Smithing, snips the bristles off with cutting pincers, Work]
+  holds: [material]
+  rooms: [War boar pens, Straw giant field]
+  after: It snores with a smile, and its back is smooth and pink.
+- name: Heap of turnips
+  concept: A heap of purple turnips as high as a person, winter food for the war boars.
+  kind: thing
+  skills:
+  - [Cooking, tastes them and packs up the tender ones, Work]
+  - [Survival, "packs the good ones in straw, so that they keep", Work]
+  holds: [goods]
+  rooms: [War boar pens, Thatched round houses]
+  after: Only a low heap of limp green turnip leaves is left.
+- name: Warrior stuck in a helmet
+  concept: A big warrior on a stool, tugging with both hands at a silver helmet with wings that is stuck on his head.
+  kind: person
+  skills:
+  - [Alchemy, "makes a slippery soap for his head, and he gladly gives the helmet away", Work]
+  - [Smithing, "widens it with a few careful taps, and he gladly gives it away", Work]
+  holds: [valuable item]
+  rooms: [Painted shield hut, Straw giant field]
+  after: He sits on the stool bareheaded, rubbing his red ears and smiling.
+- name: Healing stone with a hole
+  concept: A thick standing stone with a round hole, big enough to crawl through, that glows a soft green.
+  kind: thing
+  skills:
+  - [Lore, "knows the old custom, and everyone crawls through three times", "Work, then all Rest"]
+  - [Spirit, "wakes the old power of the stone, and everyone crawls through", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Totem pole field, Below the green hill]
+  after: The stone is plain and grey, and the glow in its hole is gone.
+- name: Rack of boar saddles
+  concept: A long wooden rack with four heavy leather saddles for riding war boars.
+  kind: thing
+  skills:
+  - [Tailoring, "unpicks the seams, so that every rider will fall off", Work]
+  - [Roguery, "cuts all the straps, so that every rider will fall off", Work]
+  holds: [next fight easier]
+  rooms: [War boar pens, Painted shield hut]
+  after: The saddles hang crooked on the rack, and all their straps lie on the ground.
+- name: Spiked log
+  concept: A heavy log full of long iron spikes on a sloping ramp, held back by one small wooden peg.
+  kind: thing
+  skills:
+  - [Melee, knocks all the spikes off with a hammer, Attack]
+  - [Smithing, pulls the spikes out with long pincers, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Ditch of stakes, Bear totem gate]
+  after: The log lies on the ramp without one spike, full of little holes.
+  classic: spiked log
+- name: Wounded messenger
+  concept: A panting wolfkin man with a hurt leg, pulling himself up on a red message stick to go on and warn the chief.
+  kind: person
+  skills:
+  - [Doctor, bandages his leg and orders him to rest, Work]
+  - [Leadership, "tells him that he has run enough, and ties up his leg", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Lane between the walls, Below the green hill]
+  after: He sits on the ground with a relieved face, his leg in a clean bandage and the red stick beside him.
+  classic: wounded messenger
+- name: War lizard
+  concept: A giant striped lizard with a horn on its nose and a spiked collar, hissing with its jaws open.
+  kind: animal
+  skills:
+  - [Magic, "cools it down with a spell of frost, for a cold lizard falls asleep", Attack]
+  - [Survival, "pours cold water over it, for a cold lizard falls asleep", Work]
+  holds: ["danger: one injury"]
+  rooms: [Straw giant field, Ditch of stakes, War boar pens]
+  after: It lies curled up asleep with its nose under its tail.
+- name: Gate with totem arms
+  concept: A log gate between two totem poles, whose long wooden arms are folded across it.
+  kind: thing
+  skills:
+  - [Lore, "says the greeting that is carved on the poles, and the arms sink down", Work]
+  - [Melee, knocks the wooden arms down with a hammer, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Bear totem gate, Totem pole field, Ditch of stakes]
+  after: The wooden arms hang down, and the gate stands wide open.

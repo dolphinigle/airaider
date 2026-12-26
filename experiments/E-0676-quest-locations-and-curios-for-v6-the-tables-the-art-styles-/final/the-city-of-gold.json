@@ -1,0 +1,461 @@
+{
+ "location": "The city of gold",
+ "enemy": "Tribesmen",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "Old jungle road",
+   "concept": "A broad old stone road between giant jungle trees, with golden snake heads looking out of the ferns on both sides.",
+   "ground": "Mossy paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Golden snake bridge",
+   "concept": "A wide brown river in the jungle, with a stone bridge whose two railings are long golden snakes.",
+   "ground": "A flat river bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Golden sun gate",
+   "concept": "A high stone city gate under a huge golden sun with a face, half hidden by hanging vines.",
+   "ground": "Worn stone slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Jungle market",
+   "concept": "A square of market stalls with palm-leaf roofs, heaped with fruit, feathers and pots, in front of a stepped temple.",
+   "ground": "Swept white paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ball court",
+   "concept": "A long sunken court between two slanting stone walls, with a stone ring high up on each side.",
+   "ground": "Smooth packed clay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Water gardens",
+   "concept": "Square beds of corn and flowers in a net of straight water channels, with small boats lying between them.",
+   "ground": "A grassy dam",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of golden doors",
+   "concept": "A narrow street of white houses, every door a sheet of gold with a different animal on it.",
+   "ground": "Flat white cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Goldsmiths' hall",
+   "concept": "A low open hall with small glowing furnaces, stone moulds and rows of half-finished golden masks.",
+   "ground": "Sooty stone tiles",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Feather room",
+   "concept": "A bright room with walls covered in parrot feathers of every colour, and feather cloaks on wooden stands.",
+   "ground": "Woven reed mats",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Golden jaguar stairs",
+   "concept": "The foot of a steep temple stairway, guarded by two golden jaguars as big as houses.",
+   "ground": "Broad stone paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Idol chamber",
+   "concept": "A dark square temple chamber with a giant golden idol against its back wall, a fire burning in its open mouth.",
+   "ground": "Black polished stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "idol chamber"
+  },
+  {
+   "name": "Golden throne terrace",
+   "concept": "A wide temple terrace high above the jungle, with a throne of gold under a roof of gold.",
+   "ground": "White stone slabs",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Stone treasure chest",
+   "concept": "A long stone treasure chest with a smiling golden sun on its heavy lid, gold shining through the crack.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "levers the heavy lid off with a pickaxe",
+     "Work"
+    ],
+    [
+     "Lore",
+     "presses the sun's eyes in the right order, and the lid slides off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Golden jaguar stairs",
+    "Goldsmiths' hall"
+   ],
+   "after": "The lid lies across one end of the chest, and there is nothing inside.",
+   "classic": "treasure chest"
+  },
+  {
+   "name": "Stone ring with a box",
+   "concept": "A stone ring on a tall post, for playing ball, with a small iron box stuck in its hole.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the box out of the ring",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "throws the heavy ball and knocks the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Ball court",
+    "Jungle market"
+   ],
+   "after": "The ring on the post is empty, and there is only air in its hole."
+  },
+  {
+   "name": "Bored golden god",
+   "concept": "A bored dragonkin man with golden scales on a stone seat, covered in flower chains by a tribe that takes him for a god.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him that in the company he may walk, fight and get dirty",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers him real wages and one free day a week",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Golden jaguar stairs",
+    "Jungle market"
+   ],
+   "after": "He sits on the edge of the seat with a big grin, the flowers thrown off and a travel bag on his knees."
+  },
+  {
+   "name": "Rival adventurer",
+   "concept": "A smug woman in an explorer's hat and shorts, kneeling and stuffing little golden statues into her backpack.",
+   "kind": "person",
+   "skills": [
+    [
+     "Nature",
+     "makes the vines grow all around her",
+     "Attack"
+    ],
+    [
+     "Roguery",
+     "creeps up and winds a long vine around her",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Old jungle road",
+    "Street of golden doors"
+   ],
+   "after": "She kneels beside her backpack and fumes, wrapped in green vines from her shoulders to her knees, her hands tied in front of her.",
+   "classic": "rival adventurer; wrapped in vines"
+  },
+  {
+   "name": "Bird with a rainbow tail",
+   "concept": "A green jungle bird on a stone post, with loose tail feathers in all the colours of the rainbow, longer than a person.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "strokes its back and draws the loose feathers out",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "whistles its song until it dances and shakes the loose feathers off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Water gardens",
+    "Feather room",
+    "Old jungle road"
+   ],
+   "after": "It sits on the post with a short green tail, its head held high."
+  },
+  {
+   "name": "Fruit seller",
+   "concept": "A market woman behind a heap of pineapples and melons, pushing away a bowl of gold coins with a bored face.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "trades an iron spoon for the whole heap, for only iron is rare here",
+     "Talk"
+    ],
+    [
+     "Smithing",
+     "hammers her an iron spoon, the first that she has ever owned",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Jungle market",
+    "Golden snake bridge"
+   ],
+   "after": "The heap of fruit is gone, and she proudly holds up a shiny iron spoon."
+  },
+  {
+   "name": "Golden idol on a stone",
+   "concept": "A fat little golden idol on a round stone block, with a row of small dark dart holes below its feet.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "swaps it for a grey stone in one quick move",
+     "Work"
+    ],
+    [
+     "Mining",
+     "finds a stone of exactly the same weight and swaps the two",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Feather room",
+    "Golden sun gate"
+   ],
+   "after": "A plain grey stone stands on the block where the idol was, and no dart has flown.",
+   "classic": "golden idol on a stone"
+  },
+  {
+   "name": "Pot of hot chocolate",
+   "concept": "A golden pot of foaming hot chocolate over a small fire, with painted cups standing around it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "whisks in honey and vanilla and fills a cup for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Alchemy",
+     "stirs in strengthening spices and fills a cup for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Jungle market",
+    "Water gardens"
+   ],
+   "after": "The pot is scraped clean over cold ashes, and the cups are empty."
+  },
+  {
+   "name": "Rack of golden spears",
+   "concept": "A rack of long spears for the temple guards, their points made of pure, soft gold.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "bends all the soft points over with a hammer",
+     "Work"
+    ],
+    [
+     "Melee",
+     "hits the soft points with a club until they all bend",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Golden sun gate",
+    "Goldsmiths' hall"
+   ],
+   "after": "All the golden points are bent over like hooks."
+  },
+  {
+   "name": "Bowl of burning chillies",
+   "concept": "A stone fire bowl on three legs, heaped with burning red chillies, thick red smoke rising from it that stings the eyes.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "empties the water skins over it",
+     "Work"
+    ],
+    [
+     "Magic",
+     "puts it out with a gush of water from the air",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Street of golden doors",
+    "Ball court",
+    "Golden jaguar stairs"
+   ],
+   "after": "The chillies lie in the bowl wet and black, and the smoke is gone."
+  },
+  {
+   "name": "Howler monkey",
+   "concept": "A big black howler monkey on a golden post, its mouth wide open to wake the whole city.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "lets it copy one funny face after another, until it holds its own mouth shut",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars even louder than the monkey",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Golden snake bridge",
+    "Old jungle road"
+   ],
+   "after": "It sits on the post without a sound, both hands over its mouth."
+  },
+  {
+   "name": "Champion ball player",
+   "concept": "A tall orc woman in leather pads, spinning a heavy rubber ball on one finger, who lets nobody by without a rough game.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "plays against her until she is out of breath",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "does such tricks with the ball that she can only sit down and watch",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Ball court",
+    "Golden sun gate"
+   ],
+   "after": "She sits on the ball with her hands on her knees, smiling."
+  },
+  {
+   "name": "Solid gold door",
+   "concept": "A double door of solid gold between two stone posts, so heavy that nobody can push it open.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "eats through the golden bolts with a sharp acid",
+     "Work"
+    ],
+    [
+     "Magic",
+     "swings it open with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Golden sun gate",
+    "Street of golden doors",
+    "Goldsmiths' hall"
+   ],
+   "after": "Both wings of the golden door stand wide open."
+  }
+ ]
+}

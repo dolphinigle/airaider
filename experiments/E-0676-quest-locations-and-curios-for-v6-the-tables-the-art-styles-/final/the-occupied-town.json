@@ -1,0 +1,465 @@
+{
+ "location": "The occupied town",
+ "enemy": "Soldiers",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Guarded town gate",
+   "concept": "An old town gate with sandbags stacked around it, two striped sentry boxes and a big new army flag.",
+   "ground": "Rutted cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of sandbags",
+   "concept": "A street of pretty shops with sandbags stacked up to their upper windows, so that only the shop signs show.",
+   "ground": "Swept cobblestones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Yard of taken bells",
+   "concept": "A walled yard full of church bells of every size, standing in rows and waiting to be melted into cannons.",
+   "ground": "Oily red bricks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Poster printing shop",
+   "concept": "A crowded printing shop with a big iron press and long lines of fresh posters hung up to dry.",
+   "ground": "Ink-spotted floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Soldiers' taproom",
+   "concept": "A beamed taproom with a hundred army hats on hooks, long beer tables and a stuffed boar in a helmet.",
+   "ground": "Beer-stained boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dug-up park",
+   "concept": "A town park with trenches dug through its flower beds, a bandstand full of sandbags and a statue wrapped in planks.",
+   "ground": "Torn-up lawn",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Letter-reading office",
+   "concept": "A grey office with mountains of opened letters, a row of steaming kettles and big magnifying glasses on stands.",
+   "ground": "Scuffed grey boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dance hall barracks",
+   "concept": "A grand dance hall with crystal lamps and golden mirrors, filled with straw beds and army packs.",
+   "ground": "Scratched parquet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Secret cellar",
+   "concept": "A low cellar behind a wine shelf that swings open like a door, with candles, a town map and a ring of stools.",
+   "ground": "Bare earth floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Canal checkpoint",
+   "concept": "A stone bridge over a canal with sandbags, lanterns and a guard hut on it, and narrow old houses behind.",
+   "ground": "A wide stone quay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cannon square",
+   "concept": "A wide market square with an old fountain in the middle and a ring of big cannons around it.",
+   "ground": "Broad paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Occupied town hall",
+   "concept": "A high town hall with painted beams, a huge army flag over the mayor's seat and long tables full of maps.",
+   "ground": "Old polished oak",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "town hall"
+  }
+ ],
+ "curios": [
+  {
+   "name": "Jammed shop till",
+   "concept": "A big brass shop till on a small counter, its drawer jammed half open and overflowing with gold coins.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "bends the drawer straight with a pair of pincers and pulls it out",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "knows which three keys to press at once, and the drawer jumps open",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Street of sandbags",
+    "Soldiers' taproom",
+    "Poster printing shop"
+   ],
+   "after": "The drawer of the till is all the way open and empty."
+  },
+  {
+   "name": "Shelf of seized parcels",
+   "concept": "A high shelf of brown paper parcels, all tied together with one long string, a small iron box in the middle of them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads the labels and finds out which string to pull",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "undoes the long string knot by knot, and no parcel falls",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Letter-reading office",
+    "Secret cellar"
+   ],
+   "after": "There is an empty place in the middle of the shelf, between the parcels."
+  },
+  {
+   "name": "Man in false beard",
+   "concept": "An elf man with a crooked false beard, sitting beside a wooden post with a wanted poster of his own face on it.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him that a man like him should fight and not hide",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers him more gold than the soldiers offer for his head",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Secret cellar",
+    "Street of sandbags",
+    "Poster printing shop"
+   ],
+   "after": "He sits there and grins with a smooth chin, the false beard hanging on the post and a travel bag on his back."
+  },
+  {
+   "name": "Spy with a loaf",
+   "concept": "A man in a long coat on the bench of the town stocks, looking through a spyglass hidden in a long loaf of bread.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and claps the stocks shut around his ankles",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at him to put his own feet into the stocks",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Dug-up park",
+    "Street of sandbags",
+    "Canal checkpoint"
+   ],
+   "after": "He sits with both ankles locked in the stocks, his hands roped together, his loaf under his arm and a sour face.",
+   "classic": "spy; stocks"
+  },
+  {
+   "name": "Case of silver letters",
+   "concept": "A slanted wooden case with many small boxes, all full of little printing letters of shining silver.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "melts the letters down into silver bars",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "tells the silver letters from the lead ones with a drop of acid",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Poster printing shop",
+    "Letter-reading office"
+   ],
+   "after": "All the small boxes of the case are empty."
+  },
+  {
+   "name": "Army supply wagon",
+   "concept": "A tall army wagon with one side let down, packed with hams, flour sacks and piles of grey blankets.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "picks out the best hams and flour for the company's kitchen",
+     "Work"
+    ],
+    [
+     "Survival",
+     "packs what a squad needs for a month on the road",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Guarded town gate",
+    "Yard of taken bells",
+    "Canal checkpoint"
+   ],
+   "after": "The wagon is empty except for a little straw on its floor.",
+   "classic": "war supplies"
+  },
+  {
+   "name": "Golden town key",
+   "concept": "A golden key as long as an arm, lying on a velvet cushion on a stone pillar, under a cover of glass.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "lets the key float out from under the glass without a sound",
+     "Attack"
+    ],
+    [
+     "Crafting",
+     "unscrews the glass cover, takes the key and screws it on again",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Dance hall barracks",
+    "Letter-reading office"
+   ],
+   "after": "The velvet cushion under the glass cover is empty."
+  },
+  {
+   "name": "Tower of dumplings",
+   "concept": "A tower of seven round wooden baskets full of steaming dumplings, standing on a small iron stove.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "takes them off at just the right moment and serves everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "sprinkles fresh healing herbs on them and serves everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Soldiers' taproom",
+    "Street of sandbags"
+   ],
+   "after": "The stove is cold, and all seven baskets are empty."
+  },
+  {
+   "name": "Board of wanted posters",
+   "concept": "A wooden notice board on two posts, covered all over with wanted posters of different faces.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "paints over every face, so that the soldiers hunt their own captain",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "swaps them for posters of the soldiers' own captain",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Poster printing shop",
+    "Guarded town gate",
+    "Street of sandbags"
+   ],
+   "after": "Every poster on the board shows the same captain with a huge black moustache.",
+   "classic": "notice board with wanted posters"
+  },
+  {
+   "name": "Leaning stack of bells",
+   "concept": "Five bronze church bells stacked on top of each other, leaning so far that they will crash down at the next step.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "winds the stack straight with ropes and ties it to iron stakes",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "pushes the stack straight and ropes the bells together",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Yard of taken bells",
+    "Canal checkpoint"
+   ],
+   "after": "The bells stand straight on top of each other, tied together with thick ropes."
+  },
+  {
+   "name": "Frightened mayor",
+   "concept": "A pale wolfkin woman with a mayor's golden chain, sitting at a small desk and holding up a hand bell to call the soldiers.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "reminds her whose town this is",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "promises her that the soldiers will be gone by tomorrow",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Dance hall barracks",
+    "Letter-reading office",
+    "Secret cellar"
+   ],
+   "after": "She sits up straight with a finger on her lips, and the bell stands on the desk."
+  },
+  {
+   "name": "Slamming barrier",
+   "concept": "A striped barrier pole on a post with a broken hinge, crashing up and down with a heavy iron weight on its end.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "puts a new bolt into its hinge and sets it upright",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "catches the pole in the air and sets it firmly upright",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Guarded town gate",
+    "Canal checkpoint"
+   ],
+   "after": "The pole stands straight up and does not move."
+  },
+  {
+   "name": "Paving stone barricade",
+   "concept": "A high barricade of torn-up paving stones, shop signs and an iron street lamp, piled up right across the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "clears a path through the stones with a pickaxe",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks a way through with a great hammer",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Street of sandbags",
+    "Dug-up park",
+    "Guarded town gate"
+   ],
+   "after": "A clear path leads through the middle, between two heaps of paving stones."
+  }
+ ]
+}

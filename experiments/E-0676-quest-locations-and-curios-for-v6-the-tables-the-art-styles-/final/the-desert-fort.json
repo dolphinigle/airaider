@@ -1,0 +1,464 @@
+{
+ "location": "The desert fort",
+ "enemy": "Soldiers",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Helmet-marked dunes",
+   "concept": "High yellow dunes with a line of old helmets on tall sticks, showing the way.",
+   "ground": "Wind-packed sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mud-brick fort gate",
+   "concept": "A square gate tower of mud bricks with a thick wooden door, and a wall with rounded teeth on both sides.",
+   "ground": "Hard hot sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dead palm yard",
+   "concept": "A small square yard with white walls, a dry well and one dead palm tree propped up with planks.",
+   "ground": "Swept clay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cannon ramp yard",
+   "concept": "A dusty yard with a broad brick ramp going up the fort wall, and old bronze cannons at the top.",
+   "ground": "Cracked clay bricks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hot punishment cells",
+   "concept": "A row of low mud cells shaped like baking ovens, each with a small iron door and a barred hole.",
+   "ground": "Baked bare earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Smoky canteen",
+   "concept": "A low white room with crooked tables and big palm-leaf fans, the days of many years scratched into its walls.",
+   "ground": "Sandy floor tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Storeroom of nets",
+   "concept": "A long white storeroom where everything, even the boots, hangs from the roof in nets, safe from the scorpions.",
+   "ground": "Sand-dusted boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cool noon cellar",
+   "concept": "A dark cellar with rows of hammocks for the hot hours, thin stripes of sunlight falling through a grate in its roof.",
+   "ground": "Cool stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Soldiers' sleeping roof",
+   "concept": "A flat roof with a long row of straw mats under white nets, and nothing but dunes behind it.",
+   "ground": "Smooth clay plaster",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Collapsed fort corner",
+   "concept": "A corner of the fort where the wall has fallen down and a high dune is rolling in through the gap.",
+   "ground": "Sand and brick dust",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Commander's blue hall",
+   "concept": "A high, cool hall of blue tiles with a carved wooden balcony, hanging carpets and a desk like a throne.",
+   "ground": "Shining blue tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Flag tower top",
+   "concept": "The flat top of a high tower under a giant faded flag, with a striped parasol, a canvas chair and endless dunes behind.",
+   "ground": "Worn mud bricks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Lizard race",
+   "concept": "A long sandbox on legs with two lizards sitting at its starting line, and a heap of gold coins at its finish.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "whispers to the smaller lizard, bets on it and wins",
+     "Talk"
+    ],
+    [
+     "Nature",
+     "holds up a fat beetle at the finish, and the right lizard wins",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Smoky canteen",
+    "Soldiers' sleeping roof"
+   ],
+   "after": "Both lizards sit at the finish, and the coins are gone."
+  },
+  {
+   "name": "Cannon on a box",
+   "concept": "An old bronze cannon that has lost one wheel, the end of its axle resting on a small iron box.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "props the axle up with a stack of bricks and takes the box",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "lifts the cannon with one arm and pushes a stack of bricks under it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Cannon ramp yard",
+    "Collapsed fort corner"
+   ],
+   "after": "The axle of the cannon rests on a stack of mud bricks, and the box is gone."
+  },
+  {
+   "name": "Last fort guard",
+   "concept": "An orc man in a faded blue coat, standing stiffly in a striped sentry box, buried in sand up to his knees.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "relieves him of his watch with a proper salute",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "works out ten years of unpaid wages with him, and hires him for more",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Helmet-marked dunes",
+    "Collapsed fort corner",
+    "Dead palm yard"
+   ],
+   "after": "He leans out of the sentry box and laughs, the sand kicked away and his army pack on his back.",
+   "classic": "last guard at the post"
+  },
+  {
+   "name": "Card cheat",
+   "concept": "A catfolk woman in a blue coat, sitting on an iron ball and playing cards on a barrel, with aces sticking out of both sleeves.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "creeps up and snaps the chain of the ball around her ankle",
+     "Walk"
+    ],
+    [
+     "Roguery",
+     "cheats even better than she does, and wins her freedom from her",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Smoky canteen",
+    "Hot punishment cells",
+    "Cool noon cellar"
+   ],
+   "after": "She sits on the iron ball with a sour face, chained to it by her ankle, her wrists in irons and her aces on the ground.",
+   "classic": "ball and chain"
+  },
+  {
+   "name": "Golden resin tree",
+   "concept": "A small, crooked thorn tree with golden drops of sweet-smelling resin all over its bark.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "cuts the bark at the right places and catches the drops",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "gathers the drops in a jar, for nothing is better for wounds",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Dead palm yard",
+    "Helmet-marked dunes"
+   ],
+   "after": "The bark of the thorn tree is bare and dry, without a single drop."
+  },
+  {
+   "name": "Baskets of dates",
+   "concept": "Three tall baskets of dried brown dates, tied together with a palm rope.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "fills the dates with nuts and packs them for the road",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "sews the dates into cloth bags, safe from the sand",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Storeroom of nets",
+    "Cool noon cellar"
+   ],
+   "after": "The three baskets are empty except for a few date stones."
+  },
+  {
+   "name": "Noon cannon",
+   "concept": "A little golden cannon on a marble pillar, with a burning glass above it, which fires it every day at noon.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows how it works, and turns the glass away before taking it",
+     "Work"
+    ],
+    [
+     "Magic",
+     "covers the sun with a tiny cloud and lifts it off with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Dead palm yard",
+    "Cannon ramp yard",
+    "Soldiers' sleeping roof"
+   ],
+   "after": "The burning glass stands over the bare marble pillar, and the little cannon is gone."
+  },
+  {
+   "name": "Campfire with saddles",
+   "concept": "A small campfire with a coffee pot in it, and three soft camel saddles lying around it as pillows.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "keeps the fire going and stands watch while everyone sleeps",
+     "Work, then all Rest"
+    ],
+    [
+     "Artistry",
+     "plays slow songs by the fire until everyone has rested",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Helmet-marked dunes",
+    "Collapsed fort corner",
+    "Hot punishment cells"
+   ],
+   "after": "Only grey ashes and an empty coffee pot are left between the flattened saddles.",
+   "classic": "campfire"
+  },
+  {
+   "name": "Telescope with a slate",
+   "concept": "A big brass telescope on three legs, with an empty slate and a piece of chalk hanging from it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "measures how far away every guard stands and marks it on the slate",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "draws every post and every guard on the slate",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Soldiers' sleeping roof",
+    "Mud-brick fort gate"
+   ],
+   "after": "The slate is covered with a neat little drawing of the whole fort.",
+   "classic": "telescope to see the enemy"
+  },
+  {
+   "name": "Boots full of scorpions",
+   "concept": "A wooden boot rack with six army boots on it, black scorpions crawling out of every one.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "drives them out with a stinging powder and hangs the boots up again",
+     "Work"
+    ],
+    [
+     "Survival",
+     "knocks every boot out with a stick, as desert people do each morning",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Storeroom of nets",
+    "Soldiers' sleeping roof"
+   ],
+   "after": "The boots hang upside down on the rack, without a single scorpion."
+  },
+  {
+   "name": "Alarm flag guard",
+   "concept": "A sweating elf woman in a blue coat, sitting at the foot of a short flagpole, ready to pull up a red flag.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "gives her the rest of the day off",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "puts a wet cloth on her neck and tells her to close her eyes",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Mud-brick fort gate",
+    "Cannon ramp yard"
+   ],
+   "after": "She leans on the flagpole with her eyes closed and a smile, the red flag folded up as her pillow."
+  },
+  {
+   "name": "Biting water donkey",
+   "concept": "A grey donkey with two empty water kegs on its back, its ears flat and its big yellow teeth bared at everyone.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Nature",
+     "cuts it a juicy piece of cactus and takes the heavy kegs off",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "speaks kindly to it and takes the heavy kegs off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Hot punishment cells",
+    "Dead palm yard",
+    "Collapsed fort corner"
+   ],
+   "after": "It stands there chewing with its ears up, the two kegs on the ground beside it."
+  },
+  {
+   "name": "Camels across the way",
+   "concept": "Three big camels lying side by side across the whole way, chewing and not thinking of getting up.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "clicks like a camel driver, and the middle one gets up and walks off",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars like a lion until the middle one jumps up and runs off",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Mud-brick fort gate",
+    "Helmet-marked dunes",
+    "Collapsed fort corner"
+   ],
+   "after": "There is a wide gap between the two camels that still lie there."
+  }
+ ]
+}

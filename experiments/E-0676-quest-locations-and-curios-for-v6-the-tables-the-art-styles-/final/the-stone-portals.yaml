@@ -1,0 +1,188 @@
+# The stone portals (Fae, Mountains). One writer, rooms and curios together.
+location: The stone portals
+enemy: Fae
+land: Mountains
+rooms:
+- name: Path of little gates
+  concept: A steep green slope with a row of old stone gates going up it, the first one knee-high and each one bigger than the last.
+  ground: Short mountain grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Jungle gate
+  concept: A tall stone gate on the bare mountain with a steaming jungle inside it, its giant leaves and vines growing far out.
+  ground: Damp green turf
+  cover: outdoors
+  holds: [fight, curio]
+- name: Beach gate
+  concept: A wide stone gate with a blue sea inside it, and a heap of sand, shells and a stranded rowing boat around its feet.
+  ground: Grass dusted with sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Snow gate
+  concept: A round stone gate with deep winter inside it, icicles on its stones and a snowdrift spilling out over the mountain flowers.
+  ground: Frosty short grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Waterfall gate
+  concept: A stone gate high up in a cliff, with a whole river falling out of it into a round pool.
+  ground: A flat rock ledge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Field of broken gates
+  concept: A bare windy ridge with dozens of old stone gates, cracked, leaning or fallen, and all of them dark.
+  ground: Thin stony turf
+  cover: outdoors
+  holds: [fight, curio]
+- name: Gatekeepers' hut
+  concept: A low, cosy stone hut with a long row of small windows, each showing a different weather outside.
+  ground: Worn floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Cave of lost things
+  concept: A high cave filled with things that fell through the gates, such as a ship's mast, a piano, a coach and a stone pharaoh.
+  ground: Bare swept rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Gate carvers' cave
+  concept: A white, dusty cave workshop with half-carved gate stones, and small model gates on shelves along its walls.
+  ground: Pale stone dust
+  cover: indoors
+  holds: [fight, curio]
+- name: Chamber of seven portals
+  concept: A small, dark, round chamber inside the mountain, with seven doorways of coloured light in its wall.
+  ground: Smooth dark slabs
+  cover: indoors
+  holds: [fight, curio]
+  classic: portal chamber
+- name: Ring of stone gates
+  concept: A grassy ledge high above the clouds with a ring of tall stone gates, a different land shining in each one.
+  ground: Flat mountain meadow
+  cover: outdoors
+  holds: [fight, boss]
+- name: Gate to the fairy land
+  concept: One single gate as high as a cathedral on the mountain top, with a golden land of flowers and towers inside it.
+  ground: Broad old paving stones
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Stone traveller's hat
+  concept: A stone statue of a traveller holding out a real leather hat, full of gold coins that people gave for a safe journey.
+  kind: thing
+  skills:
+  - [Mining, "chips one stone finger off, so that the hat tips over", Work]
+  - [Athletics, climbs up and shakes the hat out, Work]
+  holds: [gold]
+  rooms: [Path of little gates, Field of broken gates]
+  after: The hat hangs down from the stone traveller's hand, limp and empty.
+- name: Kangaroo with a box
+  concept: A big kangaroo that has hopped out of one of the gates, a small locked box sticking out of its pouch.
+  kind: animal
+  skills:
+  - [Animal Handling, scratches its chin until it lets the box be lifted out, Work]
+  - [Roguery, sneaks up and picks its pocket, Walk]
+  holds: [loot box]
+  rooms: [Jungle gate, Beach gate, Cave of lost things]
+  after: It stands there and looks down into its empty pouch in surprise.
+- name: Warrior from the stone age
+  concept: A strong woman in furs and a breastplate of mammoth bones, a stone axe in her belt, poking a burning lantern with one finger.
+  kind: person
+  skills:
+  - [Survival, "talks to her in hunters' signs and invites her to the hunt", Talk]
+  - [Leadership, welcomes her like a chief and makes her a present of the lantern, Talk]
+  holds: [recruit]
+  rooms: [Snow gate, "Gate carvers' cave"]
+  after: She stands there with a broad grin, holding the lantern up high like a treasure.
+  classic: knight from another age
+- name: Fairy playing hide-and-seek
+  concept: A fairy lord with blue butterfly wings, his face in his arms against a standing stone, counting loudly to a hundred.
+  kind: person
+  skills:
+  - [Roguery, creeps up and ties him to the stone before he gets to a hundred, Walk]
+  - [Leadership, "tells him firmly that he has lost, and a fairy must keep to the rules", Talk]
+  holds: [captive]
+  rooms: [Field of broken gates, Path of little gates]
+  after: He sits at the foot of the stone, tied to it with a rope around his chest and wrists, and rolls his eyes.
+- name: Portal stone
+  concept: The last piece of a broken gate, a black stone as high as a person, with blue signs glowing on it.
+  kind: thing
+  skills:
+  - [Smithing, breaks the glowing signs off with a hammer and chisel, Work]
+  - [Magic, lifts the glowing signs off the stone with a spell, Attack]
+  holds: [material]
+  rooms: ["Gate carvers' cave", Field of broken gates]
+  after: Only a dull grey stone with a rough front is left, without any signs.
+  classic: portal stone
+- name: Basket of pineapples
+  concept: A tall palm-leaf basket full of pineapples and coconuts that has rolled out of a much warmer land.
+  kind: thing
+  skills:
+  - [Nature, picks out the fruits that will ripen on the way, Work]
+  - [Cooking, cooks the fruit in sugar and fills it into jars, Work]
+  holds: [goods]
+  rooms: [Jungle gate, Beach gate]
+  after: The basket is empty except for one green pineapple top.
+- name: Cloak of invisibility
+  concept: A wooden coat stand whose whole middle cannot be seen, with only the edge of a shimmering hood showing at its top.
+  kind: thing
+  skills:
+  - [Tailoring, feels for the hem and folds the cloak up inside out, Work]
+  - [Alchemy, "blows coloured powder over it, so that it can be seen and taken", Work]
+  holds: [valuable item]
+  rooms: ["Gatekeepers' hut", Cave of lost things]
+  after: The whole coat stand can be seen again, and it is bare.
+  classic: cloak of invisibility
+- name: Healer from far away
+  concept: A dragonkin man in a long silk robe, kneeling at a low tray of little jars and looking around for the way home.
+  kind: person
+  skills:
+  - [Doctor, "shows him the squad's wounds, and the two healers treat them together", Work]
+  - [Lore, speaks a little of his language and asks for his help, Talk]
+  holds: [heals the squad]
+  rooms: [Chamber of seven portals, "Gatekeepers' hut"]
+  after: He kneels there with a friendly smile and his palms together, the little jars on his tray empty.
+- name: Gate behind the guards
+  concept: A small stone gate with a view into a fairy camp, where the guards sit at dinner with their backs turned.
+  kind: thing
+  skills:
+  - [Ranged, "shoots at the guards from behind, and they run for their lives", Attack]
+  - [Survival, throws a bundle of smoking wet leaves into the middle of the camp, Work]
+  holds: [next fight easier]
+  rooms: [Chamber of seven portals, "Gate carvers' cave"]
+  after: The gate shows the same camp without anybody in it, only overturned stools and lost helmets.
+- name: Gate full of arrows
+  concept: A small stone gate with a battle raging inside it, and arrows flying out in all directions.
+  kind: thing
+  skills:
+  - [Mining, fills the gate with rocks right up to the top, Work]
+  - [Crafting, walls the gate up with loose stones, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Snow gate, Field of broken gates, Path of little gates]
+  after: The gate is filled with stones from bottom to top, and only one arrowhead looks out between them.
+- name: Fairy calling her friends
+  concept: A fairy lady in a yellow dress beside a small glowing gate, waving to more and more fairies to come through it.
+  kind: person
+  skills:
+  - [Magic, shuts the gate beside her with a spell, Attack]
+  - [Intimidation, roars so loudly that her friends stay at home, Angry]
+  holds: ["danger: next fight harder"]
+  rooms: [Waterfall gate, Chamber of seven portals]
+  after: The gate beside her is dark and empty, and she stands there pouting with folded arms.
+- name: Bad-tempered rhinoceros
+  concept: A grey rhinoceros that has come out of one of the gates by mistake, its head lowered and its long horn pointing forward.
+  kind: animal
+  skills:
+  - [Athletics, "jumps out of its way again and again, until it is too tired to charge", Work]
+  - [Survival, "knows how badly it sees, and stands like a tree until it forgets everybody", Work]
+  holds: ["danger: one injury"]
+  rooms: [Jungle gate, Waterfall gate]
+  after: It lies on its belly with its legs tucked in and blinks sleepily.
+- name: Honest guard and lying guard
+  concept: Two fairy knights, one in white and one in black armour, blocking the way and pointing in opposite directions, for one of them always lies.
+  kind: person
+  skills:
+  - [Lore, knows the one question that both of them must answer in the same way, Talk]
+  - [Negotiation, gets them to quarrel until the liar gives himself away, Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Path of little gates, "Gatekeepers' hut", Chamber of seven portals]
+  after: The two stand apart with a free way between them, both pointing in the same direction.
+  classic: two guards of whom one always lies

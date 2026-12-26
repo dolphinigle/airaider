@@ -1,0 +1,459 @@
+{
+ "location": "The longhouse village",
+ "enemy": "Tribesmen",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Painted tree trail",
+   "concept": "A forest trail between tall straight trees, each trunk painted with a red and white face.",
+   "ground": "Soft brown needles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Canoe creek",
+   "concept": "A clear forest creek with a row of upturned bark canoes on its far side.",
+   "ground": "A flat mossy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sugar maple grove",
+   "concept": "A grove of fiery red maple trees, with a bark bucket on every trunk and a small boiling hut.",
+   "ground": "Fallen red leaves",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Field of hide frames",
+   "concept": "A clearing full of deer and bear hides, stretched in wooden frames as high as doors.",
+   "ground": "Trampled grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of longhouses",
+   "concept": "Two rows of long bark houses with round roofs and painted door posts, smoke rising from each.",
+   "ground": "Packed brown earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Canoe builder's shelter",
+   "concept": "An open shelter with the wooden ribs of a half-built canoe, and big rolls of white birch bark.",
+   "ground": "Fresh wood shavings",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Corn house",
+   "concept": "A tall house of wooden slats, its walls stacked with red, yellow and blue corn, the sun shining in in stripes.",
+   "ground": "Swept planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Inside a longhouse",
+   "concept": "A long dim hall with sleeping platforms on both sides and a row of small fires down its middle.",
+   "ground": "Trodden earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Healer's herb hut",
+   "concept": "A small round hut with so many bundles of herbs hanging in it that its roof cannot be seen.",
+   "ground": "Dry rushes",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Council elm",
+   "concept": "An enormous old elm, with a half circle of carved log seats under its branches.",
+   "ground": "Worn bare earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great dancing ground",
+   "concept": "A wide round dancing ground with a tall painted pole at its back, between posts with big wooden masks.",
+   "ground": "Smooth stamped earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Chief's longhouse",
+   "concept": "A huge bark hall with house posts carved as bears and ravens, and a great fire under the smoke hole.",
+   "ground": "Thick bear furs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Salmon with gold scales",
+   "concept": "A big wooden salmon on a painted post, gold coins nailed all over it for scales.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "pulls out the nails with pincers",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "lifts the coins off with a thin chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Canoe creek",
+    "Canoe builder's shelter"
+   ],
+   "after": "The wooden salmon is bare, with hundreds of little nail holes in it."
+  },
+  {
+   "name": "Dream net with a box",
+   "concept": "A big willow hoop on a stand, a web of threads for catching bad dreams inside it, and a small box stuck in the web.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "sets the caught dreams free, and the threads let go",
+     "Attack"
+    ],
+    [
+     "Tailoring",
+     "snips just the right threads",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Inside a longhouse",
+    "Healer's herb hut"
+   ],
+   "after": "There is a hole in the middle of the web, and the box is gone."
+  },
+  {
+   "name": "Sneezing warrior",
+   "concept": "A catfolk man on a log with a huge feather headdress and a red nose, sneezing into a cloth.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "finds out that feathers make him sneeze, and takes them off him",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "tells him that the company wears helmets and no feathers",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Field of hide frames",
+    "Council elm"
+   ],
+   "after": "He sits on the log and breathes in deeply with a smile, the headdress lying on the ground."
+  },
+  {
+   "name": "Snoring woman chief",
+   "concept": "A strong dragonkin woman in a cloak of bear fur, snoring on a carved wooden chair after a big dinner.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and ties her to the chair before she wakes",
+     "Walk"
+    ],
+    [
+     "Artistry",
+     "hums a lullaby while tying her to the chair",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Inside a longhouse",
+    "Council elm"
+   ],
+   "after": "She sits wide awake and outraged, her arms and legs roped to the carved chair, her fur cloak over one eye.",
+   "classic": "tied to a chair"
+  },
+  {
+   "name": "Lump of red copper",
+   "concept": "A lump of pure red copper as big as a cow, green at its edges, just as it came out of the ground.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "hacks it into pieces with a pickaxe",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "cuts it up with hammer and chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Canoe creek",
+    "Painted tree trail"
+   ],
+   "after": "Only a flat green stump of the lump is left."
+  },
+  {
+   "name": "Rack of coloured corn",
+   "concept": "A tall wooden rack hung with thick braids of red, yellow and blue corn.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "takes the corn that makes the best flour",
+     "Work"
+    ],
+    [
+     "Nature",
+     "takes the corn that makes the best seed",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Corn house",
+    "Street of longhouses"
+   ],
+   "after": "The rack is bare, with a few dry leaves of corn below it."
+  },
+  {
+   "name": "Old storyteller",
+   "concept": "An old man with white braids on a tree stump, holding a staff with a silver bear's head, waiting for a good story.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "acts out a story so well that he gives his staff as the prize",
+     "Work"
+    ],
+    [
+     "Lore",
+     "tells him the one old story that he has never heard",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Council elm",
+    "Corn house"
+   ],
+   "after": "He sits on the stump, laughing and clapping his hands, and the staff is gone."
+  },
+  {
+   "name": "Steam hut",
+   "concept": "A low round hut of bent branches and hides, steam coming out of its door and red-hot stones in front of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "pours herb water on the hot stones, and everyone sweats out their pains",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "carries the hot stones in, and everyone sweats and rests",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Canoe creek",
+    "Sugar maple grove"
+   ],
+   "after": "The stones are cold and grey, and no steam comes out of the hut."
+  },
+  {
+   "name": "Painted war plan",
+   "concept": "A deer hide stretched in a wooden frame, painted with little warriors, huts and arrows, the plan of the next battle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads the picture signs and takes the hide along",
+     "Work"
+    ],
+    [
+     "Survival",
+     "knows the ground in the picture, and takes it along to find a safe way round",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Field of hide frames",
+    "Street of longhouses"
+   ],
+   "after": "The wooden frame is empty, with a few cut cords hanging from it.",
+   "classic": "hides"
+  },
+  {
+   "name": "Masks blowing ash",
+   "concept": "Three grinning wooden masks on a post, blowing clouds of hot ash out of their round mouths.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "stops their mouths with wet clay",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes wet clay fly up into their mouths",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Painted tree trail",
+    "Street of longhouses"
+   ],
+   "after": "The three round mouths are full of clay, and no ash comes out.",
+   "classic": "masks"
+  },
+  {
+   "name": "Woodpecker on a drum",
+   "concept": "A big black woodpecker hammering on the tall village drum, whose sound calls all the warriors home.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "holds out a fat grub until it stops and takes it",
+     "Work"
+    ],
+    [
+     "Nature",
+     "finds it a rotten branch full of grubs",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Sugar maple grove",
+    "Field of hide frames"
+   ],
+   "after": "It sits quietly on the edge of the drum with a fat grub in its beak.",
+   "classic": "drum that calls"
+  },
+  {
+   "name": "Moose in the washing",
+   "concept": "An angry moose with a torn washing line and three shirts tangled in its huge antlers.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Tailoring",
+     "undoes the tangled line knot by knot",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "holds its head still and lifts the washing off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Sugar maple grove",
+    "Healer's herb hut"
+   ],
+   "after": "It stands there calmly with bare antlers, the shirts in a heap before its feet."
+  },
+  {
+   "name": "Wall of firewood",
+   "concept": "The village's firewood for a whole winter, stacked between two thick posts right across the way, twice as high as a person.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "throws log after log aside",
+     "Work"
+    ],
+    [
+     "Melee",
+     "breaks through the middle with a heavy hammer",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Painted tree trail",
+    "Canoe builder's shelter",
+    "Street of longhouses"
+   ],
+   "after": "There is a gap in the middle of the stack, wide enough to walk through."
+  }
+ ]
+}

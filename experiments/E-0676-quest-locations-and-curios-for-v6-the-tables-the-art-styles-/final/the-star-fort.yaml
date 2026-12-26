@@ -1,0 +1,187 @@
+location: The star fort
+enemy: Soldiers
+land: Stronghold
+rooms:
+- name: Sharp fort corner
+  concept: The sharp corner of a huge, low stone wall, sticking out over short grass like the bow of a ship.
+  ground: Close-cut grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Straight dry moat
+  concept: The bottom of a wide dry moat with smooth, straight walls, small iron doors and a rolling wooden bridge above.
+  ground: Flat dry grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Zigzag gateway
+  concept: A narrow stone passage without a roof, turning sharply between high walls full of gun slits.
+  ground: Worn granite slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cannonball yard
+  concept: A sunny yard with neat pyramids of black cannonballs, each of them as high as a house.
+  ground: White gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Vaulted gun deck
+  concept: A long brick vault with a row of black cannons at square windows, and hammocks and buckets hanging between them.
+  ground: Thick oak planks
+  cover: indoors
+  holds: [fight, curio]
+  classic: gun deck
+- name: Cannon repair hall
+  concept: A wide workshop with broken cannons lying on trestles, big wooden wheels all over its walls and a long brick hearth.
+  ground: Black iron dust
+  cover: indoors
+  holds: [fight, curio]
+- name: Corridor of polished boots
+  concept: A long, bright corridor with hundreds of shining black boots on one endless shelf, under a row of mirrors.
+  ground: Waxed wooden boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Fencing hall
+  concept: A high, sunny hall with tall windows, racks of thin swords and rows of wire masks on the wall.
+  ground: Chalk-marked floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Officers' club
+  concept: A dark panelled room with leather armchairs, a billiard table and stuffed deer heads wearing officers' hats.
+  ground: Deep green carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of model castles
+  concept: A long gallery full of model castles on tables, each as big as a wagon, with tiny walls and towers.
+  ground: Pale stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Star-shaped drill yard
+  concept: An enormous yard paved in the shape of a star, with long barracks, flags and rows of cannons around it.
+  ground: Star-patterned paving
+  cover: outdoors
+  holds: [fight, boss]
+- name: War room
+  concept: A round domed room with a huge map table, hundreds of little tin soldiers on it and a ring of high chairs.
+  ground: Dark marble tiles
+  cover: indoors
+  holds: [fight, boss]
+  classic: war room with a map table
+curios:
+- name: Chest with seven locks
+  concept: An iron war chest on lion's feet, with seven different locks in a row and gold coins stuck in the crack of its lid.
+  kind: thing
+  skills:
+  - [Smithing, cuts through all seven locks with hammer and chisel, Work]
+  - [Roguery, picks the seven locks one after the other, Work]
+  holds: [gold]
+  rooms: ["Officers' club", Vaulted gun deck]
+  after: The lid stands open with its seven locks hanging down, and the chest is empty.
+- name: Cat in model castle
+  concept: A model castle on a table, as high as a person, with a fat grey cat asleep in its courtyard on a small locked box.
+  kind: animal
+  skills:
+  - [Animal Handling, "tickles its chin until it rolls over, off the box", Work]
+  - [Nature, "holds out a bunch of catnip, and it gets up at once", Work]
+  holds: [loot box]
+  rooms: [Hall of model castles, "Officers' club"]
+  after: The cat sits in the castle courtyard and licks its paw, and the box is gone.
+- name: Soldier on one leg
+  concept: A wolfkin woman in a blue coat, standing on one leg on a stool with a cannonball on her head, punished for laughing on parade.
+  kind: person
+  skills:
+  - [Leadership, tells her that everybody in the company may laugh, Talk]
+  - [Artistry, "tells her the joke about the general's trousers, and she jumps down laughing", Work]
+  holds: [recruit]
+  rooms: [Corridor of polished boots, Cannonball yard, Zigzag gateway]
+  after: She stands on both legs in front of the stool, laughing out loud, the cannonball under her arm and her pack on her back.
+- name: Officer at his portrait
+  concept: A vain man with a huge moustache and a coat full of medals, sitting very still in a golden chair to be painted.
+  kind: person
+  skills:
+  - [Artistry, "pretends to paint him, and ties his hands behind the chair for the pose", Work]
+  - [Roguery, creeps up behind the chair and winds a golden cord around him, Walk]
+  holds: [captive]
+  rooms: ["Officers' club", Fencing hall, Hall of model castles]
+  after: He sits tied to the golden chair with his own golden cords, his hands behind it, his moustache drooping and his face sour.
+  classic: enemy officer
+- name: Basin of liquid silver
+  concept: A stone basin on a thick foot, full of shining liquid silver, with an iron cannonball floating on it.
+  kind: thing
+  skills:
+  - [Alchemy, fills the liquid silver into thick glass bottles, Work]
+  - [Magic, rolls it up into hard little balls with a spell, Attack]
+  holds: [material]
+  rooms: [Cannon repair hall, Hall of model castles]
+  after: The basin is dry, and the iron cannonball lies at its bottom.
+- name: Barrel of boot polish
+  concept: An open barrel of shiny black boot polish, with a brush standing in it and a stack of empty tins beside it.
+  kind: thing
+  skills:
+  - [Cooking, warms it up like chocolate and pours it into the tins, Work]
+  - [Crafting, fills the tins and hammers their lids on, Work]
+  holds: [goods]
+  rooms: [Corridor of polished boots, Cannonball yard]
+  after: The barrel is empty except for the brush, and all the tins are gone.
+- name: General's stuffed horse
+  concept: A general's famous white horse, stuffed, on a wooden stand, wearing a bridle of gold and blue jewels.
+  kind: thing
+  skills:
+  - [Tailoring, unpicks the stitches that hold the bridle to its head, Work]
+  - [Roguery, finds the tiny hidden buckle and slips the bridle off, Work]
+  holds: [valuable item]
+  rooms: [Fencing hall, Hall of model castles, "Officers' club"]
+  after: The stuffed horse stands there with a bare head.
+- name: Soup cannon
+  concept: An army stove on two big wheels with a round soup kettle and a tall chimney, looking like a small, fat cannon.
+  kind: thing
+  skills:
+  - [Cooking, cooks a thick pea soup with sausages for everyone, "Work, then all Rest"]
+  - [Survival, lights the stove with damp wood and makes hot soup for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Cannonball yard, Straight dry moat, Vaulted gun deck]
+  after: Its lid hangs open, the kettle is empty, and no smoke comes out of the chimney.
+- name: Enemy's battle map
+  concept: A big battle map on an easel, stuck full of blue flags joined by red strings.
+  kind: thing
+  skills:
+  - [Lore, "understands the plan, and moves the flags so that the soldiers march off the map", Work]
+  - [Artistry, paints a new road on it that leads all the soldiers off the map, Work]
+  holds: [next fight easier]
+  rooms: [Hall of model castles, Fencing hall, Zigzag gateway]
+  after: All the blue flags stand in one long line that leads off the edge of the map.
+  classic: enemy's battle map
+- name: Oven of red-hot cannonballs
+  concept: A small iron oven with its door hanging open, full of red-hot cannonballs that are about to roll out.
+  kind: thing
+  skills:
+  - [Smithing, pulls the fire out with long tongs and bolts the door, Work]
+  - [Magic, cools the oven with a cold spell and slams its door shut, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Vaulted gun deck, Cannon repair hall]
+  after: The oven is black and cold, and its door is firmly shut.
+- name: Alarm cannon gunner
+  concept: A dragonkin woman in a blue coat beside a small cannon that points straight up at the sky, a burning match in her hand.
+  kind: person
+  skills:
+  - [Nature, calls down a little shower that puts the match out, Attack]
+  - [Intimidation, roars so loudly that she drops the match into her water bucket and fishes it out, Angry]
+  holds: ["danger: next fight harder"]
+  rooms: [Sharp fort corner, Cannonball yard, Straight dry moat]
+  after: She holds up a wet, dead match and shrugs, and the little cannon stays silent.
+- name: Insulted duellist
+  concept: A hot-blooded catfolk man in an officer's coat, one hand on his sword and his white glove thrown down, demanding a duel.
+  kind: person
+  skills:
+  - [Melee, beats him with three quick strokes, Attack]
+  - [Negotiation, says sorry so politely that his honour is saved, Talk]
+  - [Ranged, "shoots the feather off his hat, and he bows to such a master", Attack]
+  holds: ["danger: one injury"]
+  rooms: [Fencing hall, Zigzag gateway, Sharp fort corner]
+  after: He bows deeply with his hat in his hand, and his sword stays in its sheath.
+- name: Row of chained cannons
+  concept: Three heavy cannons standing wheel to wheel right across the way, held together by one thick chain.
+  kind: thing
+  skills:
+  - [Athletics, pulls the chain off its hooks and rolls the middle cannon away, Work]
+  - [Mining, breaks the chain with a pickaxe and rolls the middle cannon away, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Straight dry moat, Zigzag gateway, Cannon repair hall]
+  after: The chain lies on the ground, and there is a wide gap where the middle cannon stood.

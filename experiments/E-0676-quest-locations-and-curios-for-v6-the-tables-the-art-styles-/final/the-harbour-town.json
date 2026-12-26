@@ -1,0 +1,460 @@
+{
+ "location": "The harbour town",
+ "enemy": "Mermen",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Flooded harbour",
+   "concept": "A busy stone harbour with tall ships, cranes and painted houses, the sea washing over the edge of the quay.",
+   "ground": "Wet paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "harbour"
+  },
+  {
+   "name": "Plank street",
+   "concept": "A shopping street under water up to the doorsteps, with planks laid on barrels and chairs from door to door.",
+   "ground": "A long plank walkway",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street turned canal",
+   "concept": "A narrow street that has become a canal, with rowing boats tied to the door handles and washing hung from house to house.",
+   "ground": "A raised stone pavement",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "canal"
+  },
+  {
+   "name": "Harbour fish hall",
+   "concept": "A bright tiled hall with long marble counters full of ice and fish, brass scales and tanks of lobsters.",
+   "ground": "Wet white tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Brick warehouse",
+   "concept": "A high brick warehouse with crates, sacks and barrels stacked up to its roof beams, and ropes and pulleys above.",
+   "ground": "Worn thick floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "warehouse"
+  },
+  {
+   "name": "Customs house",
+   "concept": "An official hall with a long high counter, big scales, walls of small drawers and heaps of seized luggage.",
+   "ground": "Dark polished boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ship supplies shop",
+   "concept": "A crammed shop full of lanterns, ship's wheels, compasses and ropes, with a small boat hanging from its ceiling.",
+   "ground": "Creaking floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tattooist's shop",
+   "concept": "A small red room, its walls covered with drawings of anchors, hearts and sea monsters, with a big chair and shelves of ink.",
+   "ground": "Dark red tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Captains' tavern",
+   "concept": "A low, warm tavern with ship's lamps, round tables and a stuffed shark in a captain's hat above the bar.",
+   "ground": "Sandy floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Row of houseboats",
+   "concept": "A line of brightly painted houseboats with flower pots, crooked chimneys and little bridges, moored along a flooded lane.",
+   "ground": "A wide wooden pier",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Flooded town hall",
+   "concept": "A splendid council hall with golden chairs and tall windows, the back half of it under water, and merfolk flags on the walls.",
+   "ground": "Dry marble steps",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Sea king's shell ship",
+   "concept": "A giant royal ship built of white shells and red coral, with sails like fish fins, lying at the end of the quay.",
+   "ground": "A broad stone quay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Racing crabs",
+   "concept": "Three crabs with coloured ribbons on a long table with painted lanes, and a bowl full of gold as the prize.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "whispers to the crab with the red ribbon until it runs like the wind",
+     "Talk"
+    ],
+    [
+     "Roguery",
+     "rubs a little fish oil on the finish line, just for the crab with the red ribbon",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Captains' tavern",
+    "Harbour fish hall"
+   ],
+   "after": "The crab with the red ribbon sits beyond the finish line with both claws up, and the bowl is empty."
+  },
+  {
+   "name": "Fish cart with a box",
+   "concept": "A handcart heaped high with silver fish, the corner of a small locked box sticking out from the middle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "shovels the fish aside and digs out the box",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots a hook on a line into the box and pulls it out",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Harbour fish hall",
+    "Flooded harbour"
+   ],
+   "after": "There is a deep hole in the heap of fish, and the box is gone."
+  },
+  {
+   "name": "Swimming teacher",
+   "concept": "A dragonkin man in a striped bathing suit with a life ring, sitting on a stool, without pupils since the sharks came.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him that the company has many heroes who cannot swim",
+     "Talk"
+    ],
+    [
+     "Athletics",
+     "asks for a lesson and learns so fast that he is proud again",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Street turned canal",
+    "Row of houseboats"
+   ],
+   "after": "He stands on his stool with a proud smile, the life ring over his shoulder and both thumbs up."
+  },
+  {
+   "name": "Smuggler in a wide skirt",
+   "concept": "An elegant elf woman lifting the edge of her enormous round skirt, with bottles, hams and clocks hanging under it.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "pulls the right cord, and the hoops of the skirt snap shut around her",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars that this is a search, and she holds out her hands",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Customs house",
+    "Brick warehouse"
+   ],
+   "after": "She stands there in striped trousers, the hoops of her skirt tight around her arms, her wrists tied and her nose in the air.",
+   "classic": "smuggler"
+  },
+  {
+   "name": "Silver swordfish",
+   "concept": "A stuffed swordfish on a wooden stand, its long sword made by nature out of pure silver.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the silver sword off cleanly",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "saws the silver sword off just before the nose",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Ship supplies shop",
+    "Captains' tavern"
+   ],
+   "after": "The stuffed fish looks rather foolish on its stand, with a short stump for a nose."
+  },
+  {
+   "name": "Raft of rum barrels",
+   "concept": "A raft made of six rum barrels roped together, with planks and a little flag on top, pulled up on dry land.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes every barrel and takes the good ones",
+     "Work"
+    ],
+    [
+     "Survival",
+     "undoes the sailor's knots and rolls the barrels away",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Street turned canal",
+    "Brick warehouse"
+   ],
+   "after": "Only the planks, the loose ropes and the little flag are left.",
+   "classic": "rum barrels"
+  },
+  {
+   "name": "Cod with a gold chain",
+   "concept": "A fat cod on a marble block, with a gold watch chain hanging out of its mouth and a ticking in its belly.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "presses its belly in the right place, and the watch slides out",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "draws the watch out by its chain, as gently as from a pocket",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Harbour fish hall",
+    "Customs house"
+   ],
+   "after": "The cod lies on its block with its mouth open, thin and silent, and the chain is gone."
+  },
+  {
+   "name": "Barrel of cod liver oil",
+   "concept": "A small barrel of yellow cod liver oil on a stool, with one very big spoon hanging from it on a string.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "gives everyone a spoonful and holds their noses",
+     "Work, then all Rest"
+    ],
+    [
+     "Alchemy",
+     "mixes it with peppermint, so that everyone can bear to drink it",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Ship supplies shop",
+    "Tattooist's shop"
+   ],
+   "after": "The barrel is empty, and the big spoon has been licked clean."
+  },
+  {
+   "name": "Town drain wheel",
+   "concept": "A fat iron pipe with a big rusty wheel on it, which drains the flooded streets when it is opened.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "knocks the rust off and turns it, so that the merfolk must fight on dry land",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows from the town plans which way it turns, and dries out the merfolk",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Plank street",
+    "Street turned canal"
+   ],
+   "after": "The wheel is turned, and a thick stream of dirty water pours out of the end of the pipe."
+  },
+  {
+   "name": "Tipping shelf",
+   "concept": "A tall shelf crammed with iron anchors, chains and heavy lamps, leaning forward and about to fall on everyone.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "sets two strong beams against it",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "pushes it back up and sets two beams against it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Ship supplies shop",
+    "Brick warehouse"
+   ],
+   "after": "The shelf stands straight, held by two strong beams, and nothing on it moves."
+  },
+  {
+   "name": "Spy with a false moustache",
+   "concept": "A merwoman in a long coat, a hat and a false moustache, watching the squad through two holes in a newspaper.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "pays her a little more than the sea king does",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at her to look at something else",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Tattooist's shop",
+    "Row of houseboats"
+   ],
+   "after": "She looks at the sky and whistles, the newspaper folded under her arm and her moustache hanging down on one side."
+  },
+  {
+   "name": "Guard shark on a chain",
+   "concept": "A small grey shark on four short legs, with a spiked collar, chained to a post and snapping like a watchdog.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "throws it a stick until it wants to play",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots a blunt arrow for it to fetch until it wants to play",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Flooded harbour",
+    "Row of houseboats"
+   ],
+   "after": "It lies there with a stick between its teeth and wags its tail fin."
+  },
+  {
+   "name": "Wall of sandbags",
+   "concept": "A wall of sandbags, higher than a person, built across the way against the flood.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "slashes the bags in the middle until the sand runs out",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "sweeps the middle of the wall aside with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Plank street",
+    "Street turned canal",
+    "Customs house"
+   ],
+   "after": "There is a wide gap in the middle of the wall, with loose sand and torn sacks on both sides."
+  }
+ ]
+}

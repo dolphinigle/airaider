@@ -1,0 +1,460 @@
+{
+ "location": "The candy land",
+ "enemy": "Slimes",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "Valley of sweets",
+   "concept": "A wide green valley with candy trees, round striped hills and a winding road of biscuits.",
+   "ground": "Flat round biscuits",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "land of sweets"
+  },
+  {
+   "name": "Gingerbread village",
+   "concept": "A village street of gingerbread houses, with white icing on their roofs and coloured sweets for tiles.",
+   "ground": "Gingerbread paving slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Waffle bridge",
+   "concept": "A broad river of golden syrup, with an arched bridge of giant waffles crossing it.",
+   "ground": "A bank of brown sugar",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lollipop forest",
+   "concept": "A dense forest of striped, shining lollipops as high as trees.",
+   "ground": "Green sugar grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Chocolate cave",
+   "concept": "A dark cave of smooth brown chocolate, with thick drops hanging from its roof and a slow chocolate stream at its back.",
+   "ground": "Hard dark chocolate",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Candy floss meadow",
+   "concept": "A soft meadow with bushes and low clouds of pink and blue candy floss.",
+   "ground": "Fine white sugar",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cake cliff",
+   "concept": "A high cliff cut like a slice of cake, with thick layers of sponge, cream and red jam.",
+   "ground": "Flat yellow cake crumbs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Gingerbread witch's room",
+   "concept": "A snug room inside a gingerbread house, with sugar windowpanes, a biscuit table and a big white icing stove.",
+   "ground": "Checkered biscuit tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "gingerbread house"
+  },
+  {
+   "name": "Giant sweet shop",
+   "concept": "A long shop with shelves up to its ceiling, full of glass jars of coloured sweets as big as barrels.",
+   "ground": "Pink and white boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ice cream mountains",
+   "concept": "Steep mountains of white, pink and brown ice cream, with giant wafers stuck in their tops.",
+   "ground": "Hard frozen cream",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Chocolate fountain",
+   "concept": "A round square with a chocolate fountain as high as a tower, falling from bowl to bowl.",
+   "ground": "Flat white nougat",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Jelly palace",
+   "concept": "A huge palace hall of clear red jelly, with wobbling pillars and a high throne with a cushion of whipped cream.",
+   "ground": "Smooth hard sugar",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Chest of chocolate coins",
+   "concept": "An open chest of chocolate coins in gold paper, with real gold coins mixed in among them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "smells at once which coins are chocolate, and takes the others",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "weighs each coin in the hand and takes the heavy ones",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Gingerbread witch's room",
+    "Chocolate cave"
+   ],
+   "after": "Only chocolate coins are left in the chest, some of them unwrapped and bitten."
+  },
+  {
+   "name": "Chocolate hare with box",
+   "concept": "A hollow chocolate hare, taller than a person, with a small locked box showing through a crack in its belly.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "carves a door into its belly with a fine knife",
+     "Work"
+    ],
+    [
+     "Melee",
+     "breaks its belly open with one blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Lollipop forest",
+    "Gingerbread village"
+   ],
+   "after": "The hare has a big hole in its belly, and there is nothing inside."
+  },
+  {
+   "name": "Warrior with stomach ache",
+   "concept": "A big wolfkin man with an axe, sitting among empty sweet papers with chocolate on his nose and holding his stomach.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "gives him stomach drops and a day without sweets",
+     "Work"
+    ],
+    [
+     "Nature",
+     "brews him a bitter tea of fennel and mint",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Valley of sweets",
+    "Candy floss meadow"
+   ],
+   "after": "He sits up straight with pricked ears and a toothy smile, his axe over his shoulder."
+  },
+  {
+   "name": "Candy witch",
+   "concept": "A woman in a witch's hat like a cupcake, dipping apples in sleeping syrup beside a big, half-empty sugar sack.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and pulls the sugar sack over her from below",
+     "Walk"
+    ],
+    [
+     "Magic",
+     "makes the sack come alive and swallow her up to the neck",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Gingerbread witch's room",
+    "Cake cliff"
+   ],
+   "after": "She sits in the sugar sack up to her neck, her hands bound inside and a rope around it, looking sour.",
+   "classic": "in a sack to the neck"
+  },
+  {
+   "name": "Candy floss bush",
+   "concept": "A bush as high as a person, made of silver and pink candy floss that shines like the finest silk.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "winds the shining threads onto spools",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "builds a hand reel and winds the threads up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Candy floss meadow",
+    "Ice cream mountains"
+   ],
+   "after": "Only the bare brown twigs of the bush are left."
+  },
+  {
+   "name": "Gingerbread shopkeeper",
+   "concept": "A cheerful gingerbread woman with icing curls, standing behind a small counter full of jars of coloured sweets.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "talks her into a good price for all the jars at once",
+     "Talk"
+    ],
+    [
+     "Lore",
+     "tells her a fairy tale that she does not know, and she pays in sweets",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Gingerbread village",
+    "Giant sweet shop"
+   ],
+   "after": "She waves happily from behind her empty counter.",
+   "classic": "sweets"
+  },
+  {
+   "name": "Golden spoon in pudding",
+   "concept": "A round bowl of chocolate pudding as wide as a cart, with a golden spoon as long as a person stuck in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pulls the spoon out with both arms",
+     "Work"
+    ],
+    [
+     "Mining",
+     "digs the spoon out like buried treasure",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Chocolate cave",
+    "Ice cream mountains"
+   ],
+   "after": "There is only a deep hole in the pudding where the spoon stood."
+  },
+  {
+   "name": "Gingerbread honey barrel",
+   "concept": "A barrel built of gingerbread, with golden healing honey running out of a hole in its side.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "spreads the honey on gingerbread for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "puts the honey on everyone's cuts and scrapes",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Waffle bridge",
+    "Valley of sweets"
+   ],
+   "after": "The barrel is empty, with big bites taken out of its edge.",
+   "classic": "barrel of healing honey"
+  },
+  {
+   "name": "Giant salt shaker",
+   "concept": "A silver salt shaker as tall as a person, the only salt in the whole land of sweets.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "tips it over and fills everyone's pouches, for salt dries slimes out",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "mixes strong salt water for everyone's weapons",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Waffle bridge",
+    "Ice cream mountains"
+   ],
+   "after": "The salt shaker lies on its side with its cap off, empty."
+  },
+  {
+   "name": "Shaking lemonade bottle",
+   "concept": "A lemonade bottle twice as high as a person, shaking and fizzing, its stopper held by one thin wire.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "loosens the wire bit by bit, so that the gas hisses out slowly",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the wire through from far away, and the stopper flies off",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Waffle bridge",
+    "Giant sweet shop"
+   ],
+   "after": "The bottle stands open and still, without one bubble in it."
+  },
+  {
+   "name": "Gingerbread trumpeter",
+   "concept": "A gingerbread soldier with icing buttons, lifting a candy trumpet to sound the alarm.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "shows every tooth and says how good he smells",
+     "Angry"
+    ],
+    [
+     "Leadership",
+     "orders him, like a general, to stand at ease",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Gingerbread village",
+    "Cake cliff"
+   ],
+   "after": "He stands stiffly with his lips pressed together, the trumpet hidden behind his back."
+  },
+  {
+   "name": "Red jelly bear",
+   "concept": "A big see-through bear of red jelly on its hind legs, growling with raised paws.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "tickles its belly until it sits down giggling",
+     "Work"
+    ],
+    [
+     "Melee",
+     "boxes its belly until it wobbles too much to stand",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Lollipop forest",
+    "Ice cream mountains"
+   ],
+   "after": "It sits on its bottom with its paws in its lap, still wobbling a little."
+  },
+  {
+   "name": "Candy cane gate",
+   "concept": "A high gate of thick red and white candy canes that have grown together, blocking the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "melts the middle canes away with a spell",
+     "Attack"
+    ],
+    [
+     "Smithing",
+     "files through the middle canes like prison bars",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Lollipop forest",
+    "Cake cliff",
+    "Valley of sweets"
+   ],
+   "after": "The middle canes are gone, and there is a gap wide enough to walk through."
+  }
+ ]
+}

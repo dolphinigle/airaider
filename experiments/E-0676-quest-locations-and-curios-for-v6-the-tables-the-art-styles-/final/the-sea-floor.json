@@ -1,0 +1,459 @@
+{
+ "location": "The sea floor",
+ "enemy": "Mermen",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "White sea floor",
+   "concept": "A bright plain of white sand at the bottom of the sea, with colourful corals and sunbeams falling through the blue water.",
+   "ground": "White rippled sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "sea floor"
+  },
+  {
+   "name": "Tunnel of air",
+   "concept": "A long round tunnel of air leading through the blue water, its walls as clear and curved as glass.",
+   "ground": "Firm damp sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Seaweed forest",
+   "concept": "A deep forest of green and golden seaweed, as high as church towers, all of it swaying slowly to one side.",
+   "ground": "Soft green sea moss",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Merfolk's seaweed fields",
+   "concept": "Tidy fields of red, green and brown seaweed in long rows, with fences of white shells and a round farmhouse of coral.",
+   "ground": "Raked brown sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant anemone hills",
+   "concept": "Round hills covered with giant sea anemones in pink, violet and orange, like a meadow of enormous flowers.",
+   "ground": "Pale coral sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bubble chimneys",
+   "concept": "A field of tall crooked stone chimneys, with big silver bubbles rising out of them towards the light.",
+   "ground": "Flat dark stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sunken ship inn",
+   "concept": "A sunken sailing ship standing upright on the sand, turned into an inn, with round lit windows and a shell over its door.",
+   "ground": "A path of flat shells",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Coral tower street",
+   "concept": "A street between towers of red and yellow coral, with round windows, balconies and little lamps up to their tops.",
+   "ground": "Smooth coral paving",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Avenue of pearl lamps",
+   "concept": "A straight wide avenue with a row of giant open shells on both sides, a glowing pearl as big as a pumpkin in each.",
+   "ground": "Crushed white shells",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Edge of the deep",
+   "concept": "The place where the bright sandy sea floor breaks off, with nothing behind it but endless dark blue water.",
+   "ground": "Bare flat sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Coral king's palace",
+   "concept": "A palace grown out of red and white coral, with a hundred branching towers and a gate like a wide open fan.",
+   "ground": "Red coral tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Valley of the sun pearl",
+   "concept": "A round valley with one pearl as big as a house at its middle, shining over the whole sea floor like a sun.",
+   "ground": "Glittering golden sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Chest full of bubbles",
+   "concept": "A sunken treasure chest whose lid flaps open and shut by itself with a burst of silver bubbles, gold shining inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "wedges a piece of wood under the lid and empties the chest",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "waits for the right moment, wedges the lid and empties the chest",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "White sea floor",
+    "Sunken ship inn"
+   ],
+   "after": "The lid is held open by a piece of wood, and the chest is empty, with one last bubble rising from it.",
+   "classic": "sunken chest"
+  },
+  {
+   "name": "Sea horse with a box",
+   "concept": "A golden sea horse as tall as a person, its curled tail wrapped around a small locked box.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "strokes its neck until its tail uncurls, and gives it a coral branch",
+     "Work"
+    ],
+    [
+     "Nature",
+     "offers its tail a nice coral branch to hold instead",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Seaweed forest",
+    "Coral tower street"
+   ],
+   "after": "It holds on to a branch of red coral with its curled tail, and the box is gone."
+  },
+  {
+   "name": "Living scarecrow",
+   "concept": "A catfolk woman tied to a pole with seaweed ropes, in an old straw hat, to scare the fish from the merfolk's fields.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts the seaweed ropes with sharp scissors",
+     "Work"
+    ],
+    [
+     "Survival",
+     "knows sailors' knots and undoes the wet ropes",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Merfolk's seaweed fields",
+    "Giant anemone hills"
+   ],
+   "after": "She leans on the bare pole with a big grin, the hat on the back of her head and seaweed around her boots."
+  },
+  {
+   "name": "Seller of bottled air",
+   "concept": "An orc woman at a little stand with bottles of air and a round diving helmet, asking lost divers for all their gold.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and claps her own diving helmet over her head",
+     "Walk"
+    ],
+    [
+     "Negotiation",
+     "asks to see how the diving helmet looks on her, and locks it",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Tunnel of air",
+    "Edge of the deep"
+   ],
+   "after": "She stands behind her stand with roped hands, her sour face looking out through the window of the locked diving helmet."
+  },
+  {
+   "name": "Rock of rainbow scales",
+   "concept": "A rough rock where a giant fish has rubbed itself, covered with loose scales as big as shields in all the colours of the rainbow.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "picks the finest ones and threads them on a strong cord",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "loosens them with pincers and stacks them like steel plates",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Edge of the deep",
+    "Giant anemone hills"
+   ],
+   "after": "The rock is bare and grey."
+  },
+  {
+   "name": "Barrow of seaweed bales",
+   "concept": "A wooden barrow piled high with tight bales of dried green seaweed, tied with string.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes it and takes the bales that make the best soup",
+     "Work"
+    ],
+    [
+     "Survival",
+     "wraps the bales in waxed cloth, so that they stay dry",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Merfolk's seaweed fields",
+    "Seaweed forest"
+   ],
+   "after": "The barrow is empty except for a few green crumbs."
+  },
+  {
+   "name": "Stormy ship in a bottle",
+   "concept": "A round glass bottle held in the branches of a white coral, with a tiny real ship inside, sailing through a tiny storm.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "says a prayer for the tiny sailors, and the coral lets go of the bottle",
+     "Work"
+    ],
+    [
+     "Nature",
+     "asks the coral to open its branches",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Sunken ship inn",
+    "Avenue of pearl lamps"
+   ],
+   "after": "The white coral stands there with its branches spread, and the bottle is gone.",
+   "classic": "ship in a bottle"
+  },
+  {
+   "name": "Fresh air plant",
+   "concept": "A big green water plant with wide cups, each holding a silver bubble of fresh sweet air as large as a head.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "makes everyone breathe in deeply, one bubble after another",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "picks the ripest bubbles for everyone to breathe",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Bubble chimneys",
+    "Tunnel of air"
+   ],
+   "after": "All its cups hang open and empty, without a single bubble."
+  },
+  {
+   "name": "Squid in a pot",
+   "concept": "A sulking violet squid sitting in a wide clay pot, black ink running down over its edge.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Alchemy",
+     "fills its ink into small bottles to throw at the merfolk's eyes",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "knows how to squeeze a squid gently, and fills bags with ink to throw at eyes",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Bubble chimneys",
+    "Sunken ship inn"
+   ],
+   "after": "The squid sits in its clean pot, pale and much more cheerful, without a drop of ink."
+  },
+  {
+   "name": "Pearl-spitting oyster",
+   "concept": "A giant oyster as high as a person's chest, spitting hard white pearls in all directions like a sling.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "jumps on top of it, presses it shut and ties a rope around it",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks it shut with one blow and ties a rope around it",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "White sea floor",
+    "Avenue of pearl lamps"
+   ],
+   "after": "The oyster is shut and tied up tightly with thick rope."
+  },
+  {
+   "name": "Merwoman with a lamp fish",
+   "concept": "A merwoman watchman with an ugly lamp fish on a leash like a dog, its lamp glowing red because it smells strangers.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "says that this is the prettiest fish in the whole sea",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "introduces the squad as the new night watch",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Coral tower street",
+    "Avenue of pearl lamps"
+   ],
+   "after": "She smiles proudly and pats her fish, whose lamp glows a calm, soft green."
+  },
+  {
+   "name": "Giant crab with a tower",
+   "concept": "A giant red crab, twice as high as a person, with a small coral tower on its back and both claws snapping.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Artistry",
+     "dances sideways with it until it likes the squad",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "spreads both arms and roars, as an even bigger crab would",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Edge of the deep",
+    "Bubble chimneys"
+   ],
+   "after": "It has sat down with its legs tucked in and both claws folded in front of its belly.",
+   "classic": "giant crab"
+  },
+  {
+   "name": "Sleeping giant sea slug",
+   "concept": "A giant pink sea slug with yellow spots, higher than a person, asleep right across the way like a soft wall.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Alchemy",
+     "strews tickling powder under its belly until it arches its back",
+     "Work"
+    ],
+    [
+     "Magic",
+     "lifts its middle gently into the air with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Tunnel of air",
+    "Coral tower street",
+    "Seaweed forest"
+   ],
+   "after": "It sleeps on with its back arched high like a bridge, and the way leads through under its belly."
+  }
+ ]
+}

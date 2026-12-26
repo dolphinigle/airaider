@@ -1,0 +1,459 @@
+{
+ "location": "The jelly terraces",
+ "enemy": "Slimes",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "Foot of the terraces",
+   "concept": "A whole mountainside of white stone pools, stepping down like a giant stair, each full of jelly in another colour.",
+   "ground": "Flat white stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dyers' drying ground",
+   "concept": "A windy ledge with long lines of freshly dyed cloth in every colour, and snowy peaks behind them.",
+   "ground": "Short mountain grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Steaming yellow spring",
+   "concept": "A round hot spring of steaming yellow jelly, with rings of orange, red and white stone around it.",
+   "ground": "Warm white stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "hot spring"
+  },
+  {
+   "name": "White stone curtain",
+   "concept": "A high cliff of white stone that hangs in folds like a curtain, with thin ribbons of red jelly running down it.",
+   "ground": "Fine white gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cave behind pink jelly",
+   "concept": "A white cave whose wide mouth is closed by a sheet of clear jelly, the sunlight shining pink through it.",
+   "ground": "Smooth pale rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bathers' pavilion",
+   "concept": "An open wooden hall with carved posts, benches and towel hooks, looking out over a long blue jelly pool.",
+   "ground": "Scrubbed planks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "White stone trees",
+   "concept": "A small forest of dead pine trees, covered from root to tip in smooth white stone.",
+   "ground": "Flat white crust",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Frozen jelly pools",
+   "concept": "Small high pools half buried in snow, their jelly frozen hard like red, green and blue glass.",
+   "ground": "Packed snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Blue jelly cavern",
+   "concept": "A high dark cavern with steps of stone pools, all glowing with bright blue jelly.",
+   "ground": "Smooth wet stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Striped gorge",
+   "concept": "A narrow gorge with striped walls, jelly of another colour oozing out between every two layers of stone.",
+   "ground": "Dry coloured gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great rainbow pool",
+   "concept": "One enormous round pool above the clouds, with all the colours of the rainbow swirling in it in rings.",
+   "ground": "A broad white stone rim",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Jelly summit",
+   "concept": "The top of the mountain, a huge white stone bowl with a hill of clear, shining jelly in it, higher than a house.",
+   "ground": "Wind-swept white stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Gold in yellow jelly",
+   "concept": "A big block of clear yellow jelly on a flat stone, with gold coins hanging inside it like fruit.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "cuts it into cubes like a dessert and picks out the coins",
+     "Work"
+    ],
+    [
+     "Melee",
+     "chops it to pieces and shakes out the coins",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Blue jelly cavern",
+    "Cave behind pink jelly"
+   ],
+   "after": "Only small bits of yellow jelly are left on the flat stone, without a single coin."
+  },
+  {
+   "name": "Box in white stone",
+   "concept": "A small locked box, half grown into a stump of white stone that the dripping water has built around it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "knocks the stone off with hammer and chisel",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "pours strong vinegar over the stone until it crumbles",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "White stone trees",
+    "White stone curtain"
+   ],
+   "after": "The white stump has a deep square hole where the box was."
+  },
+  {
+   "name": "Blue elf",
+   "concept": "A handsome elf man, bright blue from head to toe after falling into a dye pool, sulking on a rock.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him that a blue warrior frightens every enemy",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers him good pay, whatever his colour",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Dyers' drying ground",
+    "Bathers' pavilion"
+   ],
+   "after": "He sits up proudly on the rock, still bright blue, grinning and showing off his muscles."
+  },
+  {
+   "name": "Fake medicine seller",
+   "concept": "A loud man in a top hat and a long scarf, sitting on a trunk and filling coloured jelly into medicine bottles.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "asks him to swallow a big spoonful himself, and he gives up",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at him until he drops the bottles",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Foot of the terraces",
+    "Bathers' pavilion"
+   ],
+   "after": "He sits on his trunk with a red face, his hands roped together and his own scarf tied over his mouth.",
+   "classic": "snake-oil seller"
+  },
+  {
+   "name": "Nest of stone pearls",
+   "concept": "A white stone stump with a hollow top like a nest, full of round, shimmering stone pearls as big as eggs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "taps them loose one by one with a small hammer",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the true stone pearls by their shimmer and takes only those",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Blue jelly cavern",
+    "Cave behind pink jelly"
+   ],
+   "after": "The stone nest is empty except for two dull grey pebbles."
+  },
+  {
+   "name": "Rack of dye pots",
+   "concept": "A wooden rack with rows of open clay pots, each full of another bright dye, and splashes of colour all over it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "tests the dyes on scraps of cloth and takes the ones that last",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "picks out the purest colours and ties the pots shut",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Dyers' drying ground",
+    "Striped gorge"
+   ],
+   "after": "The rack is empty, with only coloured rings where the pots stood.",
+   "classic": "dyes"
+  },
+  {
+   "name": "Jelly woman with comb",
+   "concept": "A beautiful woman of clear violet jelly in a white silk dress, combing her dripping hair with a golden comb.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "braids her hair with silk ribbons, so that she needs no comb",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "puts her hair up with ribbons, as if for a ball",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Cave behind pink jelly",
+    "Steaming yellow spring"
+   ],
+   "after": "She touches her fine new hair full of ribbons and smiles, and the comb is gone."
+  },
+  {
+   "name": "Kettle of healing jelly",
+   "concept": "A wide iron kettle of warm, softly glowing blue jelly over coals, with a wooden spoon and clean bandages beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "stirs in mountain herbs and spreads it on everyone's wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Spirit",
+     "blesses it and spreads it on everyone's wounds",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Bathers' pavilion",
+    "Frozen jelly pools"
+   ],
+   "after": "The kettle is scraped clean over cold coals, and the bandages are gone."
+  },
+  {
+   "name": "Hungry giant frog",
+   "concept": "An orange frog as big as a cow, licking its lips with a long tongue, because it loves to eat slimes.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "makes friends with it and ties a red scarf round its neck",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots flies out of the air for it until it lets a red scarf be tied on",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Foot of the terraces",
+    "Blue jelly cavern"
+   ],
+   "after": "It sits up eagerly with a red scarf around its neck, ready to come along.",
+   "classic": "giant frog"
+  },
+  {
+   "name": "Spitting jelly chimney",
+   "concept": "A white stone chimney as high as a person, spitting hot red jelly in all directions.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "hammers an old iron pot tightly over its mouth",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "runs up and jams an old iron pot over its mouth",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "White stone curtain",
+    "White stone trees"
+   ],
+   "after": "An old iron pot sits upside down on the chimney, and nothing comes out."
+  },
+  {
+   "name": "Singing bather",
+   "concept": "A big orc woman wrapped in a towel, standing on a white rock and singing so loudly that every slime on the mountain hears it.",
+   "kind": "person",
+   "skills": [
+    [
+     "Survival",
+     "warns her that loud songs bring down the snow",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "promises to listen to the whole song tomorrow",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Bathers' pavilion",
+    "Steaming yellow spring"
+   ],
+   "after": "She stands on the rock in silence, with a finger on her lips."
+  },
+  {
+   "name": "Bear in a bath",
+   "concept": "A huge wet brown bear sitting in a stone tub of yellow jelly and showing its teeth, for it does not share.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scrubs its back with a long brush until it purrs",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars even louder, until it sinks down in the tub",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Steaming yellow spring",
+    "Frozen jelly pools"
+   ],
+   "after": "It lies deep in its tub with its mouth shut, only its head and paws looking out."
+  },
+  {
+   "name": "Fallen drying frames",
+   "concept": "High wooden drying frames that have fallen into one big tangle with wet coloured cloth, blocking the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "takes the frames apart and stacks them on both sides",
+     "Work"
+    ],
+    [
+     "Magic",
+     "pulls the tangle apart with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Dyers' drying ground",
+    "Striped gorge",
+    "White stone curtain"
+   ],
+   "after": "The frames and the wet cloth lie in two heaps, with a clear path between them."
+  }
+ ]
+}

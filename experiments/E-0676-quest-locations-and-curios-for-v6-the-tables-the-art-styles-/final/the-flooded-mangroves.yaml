@@ -1,0 +1,186 @@
+location: The flooded mangroves
+enemy: Mermen
+land: Wilderness
+rooms:
+- name: Edge of the mangroves
+  concept: The edge of a warm green swamp, where the first mangrove trees stand in the water on roots as high as a person.
+  ground: Firm wet sand
+  cover: outdoors
+  holds: [fight, curio]
+  classic: mangrove swamp
+- name: Crooked plank paths
+  concept: A crooked path of planks on posts, winding away between the trees over brown water, with shell lamps along it.
+  ground: A wide wooden landing
+  cover: outdoors
+  holds: [fight, curio]
+  classic: swamp with plank paths
+- name: Huts on the roots
+  concept: Round palm-leaf huts of the merfolk, sitting high up on the roots of huge mangroves, joined by ladders and rope walkways.
+  ground: Packed mud and leaves
+  cover: outdoors
+  holds: [fight, curio]
+- name: Arched root tunnel
+  concept: A low tunnel where mangrove roots close overhead like the ribs of a basket, with green light falling between them.
+  ground: Flat dried mud
+  cover: half covered
+  holds: [fight, curio]
+- name: Crab basket yard
+  concept: A yard at the water's edge, with crab baskets stacked as high as houses and rows of wicker pens in the shallows behind.
+  ground: Trodden brown sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Palm weavers' platform
+  concept: A wide platform under a high palm roof, hung with half-woven mats, sails, baskets and bundles of dry leaves.
+  ground: Split bamboo floor
+  cover: half covered
+  holds: [fight, curio]
+- name: Low-tide mud flat
+  concept: A wide, open flat of shining grey mud with thousands of thin little roots sticking up like spikes, and the sea far away.
+  ground: Firm grey mud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Dark lily creek
+  concept: A narrow creek of still black water under trees so thick that it is always dusk, with big white lilies along it.
+  ground: A flat mossy bank
+  cover: half covered
+  holds: [fight, curio]
+- name: Vegetable rafts
+  concept: A calm green pool full of long rafts that carry earth, with pumpkins, beans and red peppers growing on them in rows.
+  ground: A broad bamboo jetty
+  cover: outdoors
+  holds: [fight, curio]
+- name: Oyster shell bank
+  concept: A high white bank built up from millions of empty oyster shells, with roots behind it that are crusted with living oysters.
+  ground: Crushed white shells
+  cover: outdoors
+  holds: [fight, curio]
+- name: Chief's root hall
+  concept: A huge round hall woven out of living roots, with shell lamps and a throne made from the shell of a giant crab.
+  ground: Smooth woven mats
+  cover: indoors
+  holds: [fight, boss]
+- name: Giant old mangrove
+  concept: One gigantic mangrove standing over the water on roots like a spider's legs, with a whole village of lit huts in its crown.
+  ground: Bare smooth mud
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Crocodile with gold teeth
+  concept: The merfolk chief's fat old pet crocodile, in a collar of shells, grinning broadly with a mouth full of gold teeth.
+  kind: animal
+  skills:
+  - [Doctor, "pulls the loose gold teeth, as gently as a good dentist", Work]
+  - [Animal Handling, props its jaws open with a stick and picks out the loose gold teeth, Work]
+  holds: [gold]
+  rooms: [Low-tide mud flat, Dark lily creek]
+  after: It grins just as broadly with bare pink gums, without a single gold tooth.
+- name: Box in a wooden drum
+  concept: A drum made of a hollow log on two feet, with a small box inside that can be seen through its narrow slit.
+  kind: thing
+  skills:
+  - [Artistry, drums so wildly that the plug at its end jumps out, Work]
+  - [Crafting, works the wooden plug out of its end, Work]
+  holds: [loot box]
+  rooms: [Huts on the roots, "Palm weavers' platform"]
+  after: The round plug lies beside the log, its end is open, and there is no box inside.
+- name: Orc in a crab trap
+  concept: A big orc man squeezed into a giant wicker crab trap, his knees at his ears and the bait, a sausage, in his hand.
+  kind: person
+  skills:
+  - [Survival, knows how such traps work and opens the trick door from outside, Work]
+  - [Athletics, bends the wicker bars apart and pulls him out, Work]
+  holds: [recruit]
+  rooms: [Crab basket yard, Low-tide mud flat]
+  after: He stands laughing beside the open trap, with bits of wicker in his hair and the sausage in his mouth.
+- name: Thief on stilts
+  concept: An elf man standing on two high stilts, a sack of silver spoons over his shoulder, to steal from the huts on the roots.
+  kind: person
+  skills:
+  - [Intimidation, roars so loudly that he falls off his stilts, Angry]
+  - [Melee, "knocks one of the stilts away, and he falls into the mud", Attack]
+  holds: [captive]
+  rooms: [Huts on the roots, Oyster shell bank]
+  after: He sits on the ground with a muddy, sour face, his wrists roped together and his ankles tied to his own two stilts.
+- name: Firefly bush
+  concept: A round leafy bush as high as a person's chest, covered all over with hundreds of glowing golden fireflies.
+  kind: thing
+  skills:
+  - [Tailoring, "sews a bag of thin cloth, pulls it over the bush and catches them all", Work]
+  - [Magic, calls them all into a glass jar with a spell, Attack]
+  holds: [material]
+  rooms: [Dark lily creek, Arched root tunnel]
+  after: The bush is plain and dark, without a single firefly on it.
+- name: Mango boat
+  concept: A narrow little boat pulled ashore on two logs, heaped with mangoes, pineapples and green bananas.
+  kind: thing
+  skills:
+  - [Cooking, smells which fruit is ripe and packs the best, Work]
+  - [Nature, sorts out the fruit that will keep longest and packs it in cool leaves, Work]
+  holds: [goods]
+  rooms: [Vegetable rafts, Edge of the mangroves]
+  after: The boat is empty except for a few leaves and one banana peel.
+- name: Fish idol on a pole
+  concept: A fat wooden fish god on top of a high carved pole, with a big golden fish hook in its mouth.
+  kind: thing
+  skills:
+  - [Ranged, shoots the golden hook out of its mouth, Attack]
+  - [Athletics, climbs up the pole and unhooks it, Work]
+  holds: [valuable item]
+  rooms: [Crooked plank paths, Vegetable rafts]
+  after: The wooden fish sits on its pole with its mouth open, and the golden hook is gone.
+- name: Herb woman
+  concept: A friendly grey-haired woman with strong arms, sitting between baskets of fresh leaves and crushing herbs in a stone bowl.
+  kind: person
+  skills:
+  - [Negotiation, "agrees on a fair price, and she treats everyone's wounds", Talk]
+  - [Doctor, "binds everyone's wounds together with her, with her fresh herbs", Work]
+  holds: [heals the squad]
+  rooms: ["Palm weavers' platform", Vegetable rafts]
+  after: She sits between her empty baskets and waves with green hands.
+  classic: herb woman
+- name: Trough of fish poison
+  concept: A wooden trough full of milky white root juice, with three stunned fish floating in it belly up.
+  kind: thing
+  skills:
+  - [Alchemy, "boils it down and coats everyone's weapons with it, for it makes merfolk sleepy too", Work]
+  - [Lore, "knows the fishermen's recipe and fills a throwing jar for everyone, for it stuns merfolk too", Work]
+  holds: [next fight easier]
+  rooms: [Crab basket yard, "Palm weavers' platform"]
+  after: The trough is empty and dry, with only the three fish lying in it.
+- name: Burning milk tree
+  concept: A crooked little tree with cuts in its bark, dripping white milk that hisses and smokes wherever it falls.
+  kind: thing
+  skills:
+  - [Nature, "closes the cuts with clay and binds them up, as gardeners do", Work]
+  - [Tailoring, wraps every cut tightly in strips of waxed cloth, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Edge of the mangroves, Oyster shell bank]
+  after: All its cuts are wrapped in cloth bandages, and nothing drips or smokes any more.
+- name: Scolding merwoman
+  concept: A merwoman in an apron beside her soup pot, scolding the squad for its dirty boots so loudly that all the swamp can hear her.
+  kind: person
+  skills:
+  - [Leadership, lines up the whole squad and has all the boots wiped clean, Talk]
+  - [Cooking, "tastes her soup and praises it, as one cook to another", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Huts on the roots, Crooked plank paths]
+  after: She smiles to herself and stirs her soup, humming quietly.
+- name: Quicksand sign
+  concept: A crooked warning sign with a picture of a sinking man, in a low heap of bubbling grey mud, one lost boot beside it.
+  kind: thing
+  skills:
+  - [Survival, feels for the firm spots with a stick and lays planks over them, Work]
+  - [Crafting, nails planks together and lays them across the mud, Work]
+  holds: ["danger: one injury"]
+  rooms: [Low-tide mud flat, Crooked plank paths, Edge of the mangroves]
+  after: A row of firm planks lies across the mud beside the sign.
+  classic: quicksand sign
+- name: Folded root gate
+  concept: Two short mangroves whose thick roots have grown into each other like folded fingers, closing the way between them.
+  kind: thing
+  skills:
+  - [Spirit, lays a hand on the roots and asks the spirit of the trees to let everyone pass, Work]
+  - [Mining, digs the roots free with a pickaxe and levers them apart, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Arched root tunnel, Dark lily creek, Crooked plank paths]
+  after: The roots are spread wide open like two hands, with a clear way between them.

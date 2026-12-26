@@ -1,0 +1,465 @@
+{
+ "location": "The cliff city",
+ "enemy": "Tribesmen",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Red canyon road",
+   "concept": "A deep canyon with a sandy floor winding between sheer red walls, the first small windows high above.",
+   "ground": "Flat red sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "canyon"
+  },
+  {
+   "name": "Canyon corn field",
+   "concept": "A narrow strip of tall green corn beside a thin stream, at the bottom of the red canyon.",
+   "ground": "Dry cracked mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wall of ladders",
+   "concept": "A sheer red cliff full of small dark doors, with dozens of long wooden ladders going up from ledge to ledge.",
+   "ground": "Hard packed sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Potters' ledge",
+   "concept": "A long ledge with round clay ovens, and hundreds of painted pots drying in the sun.",
+   "ground": "Clay-dusted rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stair cleft",
+   "concept": "A narrow cleft in the rock with steep steps cut into it, and small oil lamps in its walls.",
+   "ground": "A small stone landing",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "City under the rock",
+   "concept": "A whole town of square mud-brick houses and towers, built below one huge overhanging rock.",
+   "ground": "A wide stone square",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Clay corn towers",
+   "concept": "A dry cave full of round clay towers with tiny doors, where the city keeps its corn.",
+   "ground": "Swept dusty rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "White painted room",
+   "concept": "A square white room with red stepped patterns on its walls, rolled sleeping mats and three small windows.",
+   "ground": "Smooth clay floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Round meeting room",
+   "concept": "A round underground room with a stone bench along its wall, and a ladder going up into a hole of light.",
+   "ground": "Fine pale sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Eagle poles",
+   "concept": "A spur of rock high above the canyon, with a row of tall poles carved as eagles along its edge.",
+   "ground": "Windswept flat rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rock temple front",
+   "concept": "A temple front as high as a castle, cut into the red cliff with pillars, stairs and stone suns.",
+   "ground": "Broad red paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Hall of the stone eagle",
+   "concept": "A vast hall in the red rock, with an eagle carved across its whole back wall, its wings spread wide.",
+   "ground": "Polished red stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Lizard in a gold bowl",
+   "concept": "A fat orange desert lizard, fast asleep in a wide clay bowl full of gold coins.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "lifts it out like a cat, empties the bowl and lays it back",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "creeps up and takes the coins out from under it",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "White painted room",
+    "Canyon corn field"
+   ],
+   "after": "It sleeps on in the bowl, without one coin under it."
+  },
+  {
+   "name": "Balanced rock",
+   "concept": "A big red boulder balanced on a narrow stone, with a small box wedged in between the two.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "chips at the narrow stone until the boulder rolls off",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "pushes the boulder off with one mighty shove",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Red canyon road",
+    "Eagle poles"
+   ],
+   "after": "The boulder lies beside the narrow stone, and the box is gone."
+  },
+  {
+   "name": "Failed rain dancer",
+   "concept": "A wolfkin woman in a costume of blue feathers, sitting sadly beside a dry clay bowl with a rattle in her lap.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells her that a company on the march loves dry weather",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers her good pay for bringing the sunshine along",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Canyon corn field",
+    "Round meeting room"
+   ],
+   "after": "She sits up laughing beside the dry bowl, the rattle high in the air."
+  },
+  {
+   "name": "Boastful knot maker",
+   "concept": "A grinning man sitting against a painted post, coils of rope around his neck, showing off an enormous knot.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "bets him ten coins that he cannot get free if he is tied to the post",
+     "Talk"
+    ],
+    [
+     "Crafting",
+     "tries a new knot out on him, and it does not come open again",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Wall of ladders",
+    "Stair cleft"
+   ],
+   "after": "He sits tied to the post with all his own ropes, his hands behind it, and his grin is gone.",
+   "classic": "tied to a post"
+  },
+  {
+   "name": "Turquoise boulder",
+   "concept": "A red boulder with thick veins of bright sky-blue turquoise running all over it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the blue stone out with a pickaxe",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "drives steel wedges in along the blue veins",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Red canyon road",
+    "Stair cleft"
+   ],
+   "after": "The boulder is plain red, with deep empty grooves all over it."
+  },
+  {
+   "name": "Oven of painted pots",
+   "concept": "A round clay oven as high as a person, glowing with heat, its open door full of freshly painted pots.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "rakes out the fire and lifts the pots out with two long sticks",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "knows ovens, and lets it cool down slowly, so that no pot cracks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Potters' ledge",
+    "City under the rock"
+   ],
+   "after": "The clay oven is cold and empty.",
+   "classic": "pottery"
+  },
+  {
+   "name": "Stone calendar",
+   "concept": "A round stone calendar as high as a person, with rings of small carved signs and a golden sun in its middle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "turns the rings to today's date, and the sun comes loose",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "prises the sun out with a flat chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Round meeting room",
+    "Eagle poles"
+   ],
+   "after": "The stone calendar has only a round hole in its middle."
+  },
+  {
+   "name": "Bone setter",
+   "concept": "A strong orc woman with bare arms beside a stone bench, cracking her knuckles and waiting for patients.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "talks to her as one healer to another, and she treats everyone",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "sends everyone to her bench in turn, the bravest first",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "City under the rock",
+    "White painted room"
+   ],
+   "after": "She sits on the bench with her hands in her lap, tired and pleased with her work."
+  },
+  {
+   "name": "Rack of throwing sticks",
+   "concept": "A wooden rack full of curved throwing sticks, painted with red and white bands.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shows everyone how to throw them, so that they fly back",
+     "Work"
+    ],
+    [
+     "Melee",
+     "shows everyone how to knock a sword away with one",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Wall of ladders",
+    "Canyon corn field"
+   ],
+   "after": "The rack is empty."
+  },
+  {
+   "name": "Foul well",
+   "concept": "A round well of red stones, full to the edge with bubbling green water, stinking yellow steam rising from it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "cleans the water with charcoal and chalk",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "blesses the water until it is pure",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "City under the rock",
+    "Canyon corn field"
+   ],
+   "after": "The water in the well is clear and blue, and the steam is gone.",
+   "classic": "foul well"
+  },
+  {
+   "name": "Rope with clay bells",
+   "concept": "A rope stretched at knee height between two painted posts, hung with dozens of little clay bells.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews a woollen cap over each bell",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "wraps every bell in wool without a single sound",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Stair cleft",
+    "Clay corn towers"
+   ],
+   "after": "The rope hangs still, each of its little bells wrapped in white wool.",
+   "classic": "tripwire with bells"
+  },
+  {
+   "name": "Giant tarantula",
+   "concept": "A hairy black and orange spider as big as a pony, its two front legs raised high.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Artistry",
+     "plays a dance faster and faster, until it has danced itself tired",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "stamps and roars until it rolls up in fright",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Clay corn towers",
+    "Potters' ledge"
+   ],
+   "after": "It lies on its back with all its legs curled up, quite still."
+  },
+  {
+   "name": "Platform without a ladder",
+   "concept": "A wooden platform on four high posts, the only way up to the next ledge, with its ladder pulled up on top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "climbs up a post and lets the ladder down",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots through the rope that holds the ladder, and it slides down",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "lets the ladder float down",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Wall of ladders",
+    "City under the rock",
+    "Eagle poles"
+   ],
+   "after": "The ladder leans on the platform with its feet on the ground."
+  }
+ ]
+}

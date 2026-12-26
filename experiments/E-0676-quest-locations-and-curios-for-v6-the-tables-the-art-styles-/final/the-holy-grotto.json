@@ -1,0 +1,460 @@
+{
+ "location": "The holy grotto",
+ "enemy": "Spirits",
+ "land": "Caves",
+ "rooms": [
+  {
+   "name": "Ferny cave mouth",
+   "concept": "A wide low cave mouth behind a curtain of hanging ferns, with a shallow stream running out of it into the daylight.",
+   "ground": "Flat damp gravel",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cave of little offerings",
+   "concept": "A long cave with rows of rock ledges, crowded with little bowls, cakes, candles, flowers and wooden animals.",
+   "ground": "Smooth worn stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mossy water stairs",
+   "concept": "A broad old stairway cut into the rock, with thick moss on every step and clear water running down the middle.",
+   "ground": "A wet stone landing",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pilgrims' warm pool",
+   "concept": "A low cave around a steaming, milky blue pool, with wooden tubs at its edge and towels on a row of pegs.",
+   "ground": "Warm flat stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Potter's cave",
+   "concept": "A dry cave with a small round clay oven, and shelves full of new little offering bowls from wall to wall.",
+   "ground": "Clay-stained rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Three springs",
+   "concept": "A round cave where three thin springs fall from three holes in the wall into three stone basins.",
+   "ground": "Round paving stones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "White curtain cave",
+   "concept": "A narrow, very high cave of thin white dripstone curtains, with candlelight shining through them from behind.",
+   "ground": "Pale rippled stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tree in the sunbeam",
+   "concept": "A dark round cave with one bright sunbeam falling through its roof onto a small crooked pine on a green mound.",
+   "ground": "Dry sandy earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Crystal cave",
+   "concept": "A cave of clear crystals as thick as tree trunks, crossing each other like fallen beams, with prayer ribbons tied around them.",
+   "ground": "Flat grey rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "crystal cave"
+  },
+  {
+   "name": "Green moss cave",
+   "concept": "A low wide cave where round cushions of bright green moss cover the rocks, the walls and even the roof.",
+   "ground": "Short springy moss",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dripstone goddess",
+   "concept": "A high cavern with a giant kneeling woman grown out of white dripstone, water running from her open hands into a pool.",
+   "ground": "White polished stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great blue spring",
+   "concept": "A vast cavern around a deep round spring that glows blue from below, with thousands of candles on the ledges above it.",
+   "ground": "A broad stone shore",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Knight with donkey ears",
+   "concept": "An unhappy knight with long grey donkey ears, sitting on a stone and holding his helmet, which no longer fits.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him that a brave man is welcome with any ears",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers him good pay and a bigger helmet",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Three springs",
+    "Ferny cave mouth",
+    "Pilgrims' warm pool"
+   ],
+   "after": "He stands there with a grin, his donkey ears straight up and his helmet under his arm."
+  },
+  {
+   "name": "Cake thief",
+   "concept": "A catfolk man with full cheeks, sitting among offering bowls and eating the rice cakes meant for the spirits.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "holds out an even better cake, and ropes his hands when he grabs it",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at him until he holds out his hands to be tied",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Cave of little offerings",
+    "White curtain cave"
+   ],
+   "after": "He sits among the empty bowls with a sour face, his wrists roped together and a rice cake stuck in his mouth."
+  },
+  {
+   "name": "Toad on gold",
+   "concept": "A fat toad as big as a dog, sitting on a heap of gold coins with one more coin in its mouth.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches its back until it dreams and lets the coins be taken",
+     "Work"
+    ],
+    [
+     "Nature",
+     "lets fat flies buzz past its nose, and it forgets the gold",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Three springs",
+    "Green moss cave"
+   ],
+   "after": "It sits flat on the ground with half-closed eyes, and not one coin is left."
+  },
+  {
+   "name": "Tower of offering bowls",
+   "concept": "A tall, wobbly tower of little clay bowls, standing on top of a small locked box.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pulls the box out with one quick jerk, and the tower drops down whole",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "lifts the tower on a thin board and slips the box out without a clink",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Cave of little offerings",
+    "Potter's cave"
+   ],
+   "after": "The tower of bowls stands whole and wobbly on the bare ground, and the box is gone."
+  },
+  {
+   "name": "Bowl of moon water",
+   "concept": "A wide silver bowl on three lion's feet, full of dark water with a small, bright, round moon floating in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "ladles the moonlight carefully into bottles",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "calls the little moon up out of the water into a glass",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Tree in the sunbeam",
+    "White curtain cave"
+   ],
+   "after": "The bowl is full of plain dark water, and the little moon is gone.",
+   "classic": "moon water bowl"
+  },
+  {
+   "name": "Potter's wheel",
+   "concept": "A wooden potter's wheel with a stool, a freshly turned bowl on it and a stack of finished bowls beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "paints the finished bowls with pretty patterns that sell well",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "packs the bowls in straw so that none breaks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Potter's cave",
+    "Ferny cave mouth"
+   ],
+   "after": "Only a lump of wet clay is left on the wheel, and all the bowls are gone."
+  },
+  {
+   "name": "Silver mirror in stone",
+   "concept": "A round silver mirror on a stone stand, half grown over with white dripstone, its free half shining brightly.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "chips the white stone off with a small chisel",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "dissolves the white stone with strong vinegar",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Tree in the sunbeam",
+    "White curtain cave"
+   ],
+   "after": "The stone stand is empty, with a few white crumbs at its foot."
+  },
+  {
+   "name": "Holy spring basin",
+   "concept": "A round mossy stone basin with a spring bubbling up in the middle of it, its clear water full of golden light.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "washes everyone's wounds with the healing water",
+     "Work, then all Rest"
+    ],
+    [
+     "Spirit",
+     "thanks the spring, and it lets everyone drink new strength",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Pilgrims' warm pool",
+    "Mossy water stairs"
+   ],
+   "after": "The water in the basin lies flat and plain, without a bubble or a light.",
+   "classic": "holy spring in a basin"
+  },
+  {
+   "name": "Ghost light in a jar",
+   "concept": "A big glass jar, its lid tied down with wire, and a pale blue light with a tiny face knocking against the glass.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the wire, and the thankful light flies ahead to dazzle the enemies",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the promise that makes a freed light help, and opens the jar",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Crystal cave",
+    "Green moss cave"
+   ],
+   "after": "The jar stands open and dark, its lid and the wire beside it.",
+   "classic": "ghost light in a jar"
+  },
+  {
+   "name": "Shivering crystal",
+   "concept": "A clear crystal as tall as a person, full of cracks, shaking and humming as if it would burst into splinters.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "sings one deep note until the crystal swings along and calms down",
+     "Work"
+    ],
+    [
+     "Magic",
+     "holds it together with a spell until it is still",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Crystal cave",
+    "Green moss cave"
+   ],
+   "after": "The crystal stands perfectly still and shines with a soft, steady light."
+  },
+  {
+   "name": "Echo stone",
+   "concept": "A mossy boulder with a wide stone mouth, shouting every footstep back ten times as loud.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "ties a thick padded cloth over its mouth",
+     "Work"
+    ],
+    [
+     "Survival",
+     "stuffs its mouth with moss and ties a cloth over it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Mossy water stairs",
+    "Ferny cave mouth"
+   ],
+   "after": "A thick cloth is tied tightly over the stone mouth, and it is silent."
+  },
+  {
+   "name": "Hissing white salamander",
+   "concept": "A white salamander as long as a person, its skin dry and cracked, hissing with wide-open jaws.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Nature",
+     "pours cool spring water over its sore skin",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the tip off a dripstone above it, and cool water rains down",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Crystal cave",
+    "Mossy water stairs"
+   ],
+   "after": "It lies there wet and shining, its mouth closed in a broad, happy smile."
+  },
+  {
+   "name": "Dripstone bars",
+   "concept": "A row of thick white dripstones between two rocks, grown together from top to bottom like the bars of a cage.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the middle bars out with a pickaxe",
+     "Work"
+    ],
+    [
+     "Melee",
+     "smashes the middle bars with heavy blows",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Tree in the sunbeam",
+    "Potter's cave",
+    "White curtain cave"
+   ],
+   "after": "The middle bars are broken off, with a gap between the others that is wide enough to walk through."
+  }
+ ]
+}

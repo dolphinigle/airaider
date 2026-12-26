@@ -1,0 +1,186 @@
+location: The tar pits
+enemy: Slimes
+land: Wastes
+rooms:
+- name: Edge of the black plain
+  concept: A cracked yellow plain with the first small black pools, and poles with skulls and red rags as a warning.
+  ground: Dry cracked earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bubbling tar field
+  concept: A flat plain full of round black tar pools with fat, shining bubbles rising in them.
+  ground: Hard sandy ground
+  cover: outdoors
+  holds: [fight, curio]
+  classic: tar pits
+- name: Standing mammoth bones
+  concept: A row of whole mammoth skeletons, standing upright in the hard tar up to their knees.
+  ground: Hard dusty tar
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tar diggers' huts
+  concept: A camp of low huts made of planks and hides, with wooden cranes and buckets over a black pool.
+  ground: Trampled dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tar boiling yard
+  concept: An open shed with a row of brick ovens and huge smoking kettles, everything in it black with soot.
+  ground: Sooty bricks
+  cover: half covered
+  holds: [fight, curio]
+- name: Bone dealer's shed
+  concept: A long wooden shed with giant bones on every shelf and a whole tusked skeleton wired together at the back.
+  ground: Dusty floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Burning tar pool
+  concept: A wide black pool burning with low red flames, a thick column of black smoke above it.
+  ground: Warm grey sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sunken wooden fort
+  concept: The top of an old wooden fort, its towers leaning in all directions where it has sunk into the tar.
+  ground: Broad old planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Dripping tar cave
+  concept: A low cave with long shining threads of black tar hanging from its roof, and yellow crystals on its walls.
+  ground: Smooth dark rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Tarred forest
+  concept: A forest of dead trees, with every trunk and twig covered in shining black tar.
+  ground: Dry grey dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Backbone lake
+  concept: A huge lake of smooth black tar, with the backbone and ribs of a giant beast crossing it like a bridge.
+  ground: A broad rocky shore
+  cover: outdoors
+  holds: [fight, boss]
+- name: Giant tar bubble
+  concept: A deep round crater of boiling tar, with one black bubble in its middle as high as a house.
+  ground: Broad cracked rock
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Stuck money cart
+  concept: A small cart sunk to its axles in a lump of hard tar, with four fat money bags stuck fast on it.
+  kind: thing
+  skills:
+  - [Mining, chips off the tar and empties the bags, Work]
+  - [Tailoring, slits the bags open at the seams and pours out the coins, Work]
+  holds: [gold]
+  rooms: [Bubbling tar field, Burning tar pool]
+  after: The cart is still stuck in the tar, with four flat, empty bags on it.
+- name: Tar puppet with box
+  concept: A clumsy puppet of sticks and black tar, sitting on the ground with a small box on its sticky knees.
+  kind: thing
+  skills:
+  - [Cooking, "greases both hands with butter, so that nothing sticks", Work]
+  - [Magic, lifts the box off its knees with a spell, Attack]
+  holds: [loot box]
+  rooms: [Tarred forest, Dripping tar cave]
+  after: The tar puppet sits there with nothing on its knees.
+- name: Monster hunter
+  concept: A woman in hide armour, sitting on a heap of old bones with a spear on her knees, waiting for a live mammoth.
+  kind: person
+  skills:
+  - [Lore, tells her that the last mammoth died a thousand years ago, Talk]
+  - [Leadership, promises her living monsters at the side of the squad, Talk]
+  holds: [recruit]
+  rooms: [Standing mammoth bones, Sunken wooden fort]
+  after: She sits on the bones and laughs, the spear over her shoulder and her travel bag packed.
+  classic: monster hunter
+- name: Bone faker
+  concept: An orc woman beside an open tub of tar, gluing goat horns onto a horse's skull to sell it as a dragon's.
+  kind: person
+  skills:
+  - [Doctor, "proves that the skull is a horse's, and she steps back into the tar in shame", Talk]
+  - [Intimidation, roars so loudly that she jumps back into the tar, Angry]
+  holds: [captive]
+  rooms: ["Bone dealer's shed", "Tar diggers' huts"]
+  after: She stands with both feet stuck in the tub of tar, her hands roped together and her face sour.
+- name: Black mammoth tusk
+  concept: A mammoth's skull with one huge curved tusk, which the tar has made as black and shiny as glass.
+  kind: thing
+  skills:
+  - [Crafting, loosens the tusk with wooden wedges and pulls it out, Work]
+  - [Athletics, turns the tusk with both arms until it comes out, Work]
+  holds: [material]
+  rooms: [Standing mammoth bones, Bubbling tar field]
+  after: The skull stands there with an empty round hole where its black tusk was.
+  classic: mammoth tusk
+- name: Rack of raincoats
+  concept: A wooden rack of long black raincoats, shining with fresh tar.
+  kind: thing
+  skills:
+  - [Tailoring, checks every seam and folds up the good ones, Work]
+  - [Survival, "rubs them with sand, so that they do not stick, and packs them", Work]
+  holds: [goods]
+  rooms: ["Tar diggers' huts", Tar boiling yard]
+  after: The wooden rack is bare, with a few black drops under it.
+- name: Tar-covered idol
+  concept: A small black idol on a stone pedestal, with gold shining through a scratch in the tar.
+  kind: thing
+  skills:
+  - [Alchemy, dissolves the tar with strong spirits and lifts the idol down, Work]
+  - [Spirit, burns the tar away with holy light and lifts the idol down, Attack]
+  holds: [valuable item]
+  rooms: [Dripping tar cave, Sunken wooden fort]
+  after: The stone pedestal is empty, with black drops of tar around its edge.
+- name: Kettle of bone soup
+  concept: An iron kettle over a small fire, with a bone as long as a person sticking out of the thick soup.
+  kind: thing
+  skills:
+  - [Cooking, "salts the soup and fills everyone's bowl twice", "Work, then all Rest"]
+  - [Nature, stirs in wild garlic and healing roots for everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Tar diggers' huts", Edge of the black plain]
+  after: The long bone stands in the empty kettle, white and clean, over cold ashes.
+- name: Cart of goose feathers
+  concept: A wooden cart heaped high with white goose feathers.
+  kind: thing
+  skills:
+  - [Roguery, "sets up a feather trap, so that the sticky slimes clump together", Work]
+  - [Ranged, "ties bags of feathers to arrows, to shoot at the sticky slimes", Work]
+  holds: [next fight easier]
+  rooms: [Edge of the black plain, "Bone dealer's shed"]
+  after: The cart is empty except for three white feathers.
+- name: Burning tar mound
+  concept: A mound of tar as high as a person's chest, burning with yellow flames and throwing off hot drops.
+  kind: thing
+  skills:
+  - [Survival, smothers the flames with shovels of sand, Work]
+  - [Magic, takes the fire away with a spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Burning tar pool, Tar boiling yard]
+  after: The mound is black, hard and cold, with one last thin thread of smoke.
+- name: Laughing hyena
+  concept: A spotted hyena on top of a giant skull, laughing so loudly that the whole plain can hear it.
+  kind: animal
+  skills:
+  - [Animal Handling, calms it with a low voice until it lies down, Talk]
+  - [Intimidation, "shouts louder than it can laugh, until it lies down", Angry]
+  holds: ["danger: next fight harder"]
+  rooms: [Edge of the black plain, Sunken wooden fort]
+  after: It lies flat on the skull with its mouth shut and its ears back.
+- name: Tar barrel with eyes
+  concept: An open barrel of bubbling tar, with two yellow eyes and a long sticky arm coming out of it.
+  kind: thing
+  skills:
+  - [Smithing, slams the lid on and hammers an iron hoop over it, Work]
+  - [Athletics, pushes the arm down and jams the lid on, Work]
+  holds: ["danger: one injury"]
+  rooms: [Tar boiling yard, Tarred forest]
+  after: The lid sits tightly on the barrel, with a few black drops around its edge.
+  classic: bubbling tar barrel
+- name: Ribs full of tar
+  concept: A row of giant ribs standing upright like a fence, the gaps between them filled with hard black tar.
+  kind: thing
+  skills:
+  - [Mining, breaks the tar out with a pickaxe, Work]
+  - [Melee, smashes through it with a great hammer, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Burning tar pool, Dripping tar cave, Tarred forest]
+  after: There is a wide hole in the tar between two ribs, big enough to walk through.

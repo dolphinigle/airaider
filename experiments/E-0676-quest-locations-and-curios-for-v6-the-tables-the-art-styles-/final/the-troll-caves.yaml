@@ -1,0 +1,188 @@
+# The troll caves (Fae, Caves). One writer, rooms and curios together.
+location: The troll caves
+enemy: Fae
+land: Caves
+rooms:
+- name: Cave mouth with giant socks
+  concept: A smoking cave mouth as high as a church, with a row of striped socks as long as beds drying on a rope beside it.
+  ground: Trampled mud
+  cover: half covered
+  holds: [fight, curio]
+- name: Coat tunnel
+  concept: A long dark tunnel with giant patched coats on iron hooks, each of them as big as a ship's sail.
+  ground: Packed dirt
+  cover: indoors
+  holds: [fight, curio]
+- name: Haystack bedroom
+  concept: A warm cave with five whole haystacks for beds, each with a stolen curtain as a blanket and a sack as a pillow.
+  ground: Straw on flat rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Milk cave
+  concept: A cool white cave with milk buckets as big as barrels, and round cheeses like millstones on shelves of rock.
+  ground: Wet smooth stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Trolls' kitchen
+  concept: A cave black with soot, with one soup cauldron as big as a pond over a bonfire of whole trees, and hills of giant onions.
+  ground: Greasy stone slabs
+  cover: indoors
+  holds: [fight, curio]
+  classic: giant's kitchen
+- name: Stolen parlour
+  concept: A cave furnished with stolen sofas, striped wallpaper and a chandelier, all of it tiny around one huge stone armchair.
+  ground: Stolen flowered carpets
+  cover: indoors
+  holds: [fight, curio]
+- name: Skittles cave
+  concept: A long low cave with nine tree trunks set up as skittles at its end, and round boulders in a row to roll.
+  ground: Smooth rolled clay
+  cover: indoors
+  holds: [fight, curio]
+- name: Trolls' river bridge
+  concept: A black river rushing through a deep cave, with a crooked bridge of giant stone blocks further back.
+  ground: A broad gravel bank
+  cover: indoors
+  holds: [fight, curio]
+- name: Trolls' bath cave
+  concept: A cave pool full of steam and soap suds, with half a ship as a bathtub and a pine tree as a back brush.
+  ground: Wet flat rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Cave of stone trolls
+  concept: A cave with a wide hole in its roof, where huge trolls have turned to stone in the falling sunlight.
+  ground: Dry pale rock
+  cover: half covered
+  holds: [fight, curio]
+- name: Trolls' feast hall
+  concept: A huge firelit hall with a whole wooden bridge as its table, tree stumps as chairs and mugs as big as barrels.
+  ground: Trodden hard earth
+  cover: indoors
+  holds: [fight, boss]
+- name: Troll king's throne
+  concept: A cave as high as a cathedral, with a throne hacked out of one giant dripstone and stolen church bells hanging all around it.
+  ground: Bare black rock
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Troll's coin necklace
+  concept: A necklace of hundreds of gold coins on a rope as thick as an arm, hung around a tall boulder.
+  kind: thing
+  skills:
+  - [Ranged, "shoots through the old rope, and the coins roll off", Attack]
+  - [Melee, "cuts the rope with one stroke, and the coins roll off", Attack]
+  holds: [gold]
+  rooms: [Coat tunnel, "Trolls' bath cave"]
+  after: Only the bare rope hangs over the boulder.
+- name: Troll club with a box
+  concept: A spiked wooden club as tall as a person, standing on its thick end, a small iron box stuck fast on one of its spikes.
+  kind: thing
+  skills:
+  - [Smithing, files the spike through and takes the box off, Work]
+  - [Athletics, pulls the box off the spike with both arms, Work]
+  holds: [loot box]
+  rooms: [Stolen parlour, Cave mouth with giant socks]
+  after: The club still stands there, with one broken spike and no box.
+- name: Cook in the soup
+  concept: An elf woman in a cook's cap standing waist-deep in a steaming soup pot, tasting the soup with a ladle and pulling a face.
+  kind: person
+  skills:
+  - [Survival, rakes the fire out from under the pot, Work]
+  - [Athletics, kicks the fire apart and pulls her up onto the edge, Work]
+  holds: [recruit]
+  rooms: ["Trolls' kitchen", Milk cave]
+  after: The fire is out, and she sits laughing on the edge of the pot, the ladle over her shoulder.
+  classic: person in a cooking pot
+- name: Trolls' satyr cook
+  concept: A satyr man with goat legs and a greasy apron, crying over the giant onions he is chopping, an empty potato sack beside him.
+  kind: person
+  skills:
+  - [Roguery, creeps up while he wipes his eyes and pulls the sack up over him, Walk]
+  - [Intimidation, roars at him to climb into the sack himself, Angry]
+  holds: [captive]
+  rooms: ["Trolls' kitchen", Milk cave]
+  after: He stands in the potato sack, which is tied around his neck, with a sour face and wet eyes.
+  classic: in a sack to the neck
+- name: Arm of a stone troll
+  concept: The broken-off arm of a stone troll, as big as a horse, its hollow inside full of sparkling red crystals.
+  kind: thing
+  skills:
+  - [Mining, breaks the crystals out with a pickaxe, Work]
+  - [Alchemy, loosens the crystals from the stone with a little acid, Work]
+  holds: [material]
+  rooms: [Cave of stone trolls, "Trolls' river bridge"]
+  after: The big stone arm is grey and hollow, without one crystal in it.
+- name: Giant sausage
+  concept: A smoked sausage as thick as a tree trunk, lying on a huge chopping block.
+  kind: thing
+  skills:
+  - [Cooking, cuts it into fine slices and packs them in cloth, Work]
+  - [Melee, chops it into pieces that can be carried, Attack]
+  holds: [goods]
+  rooms: ["Trolls' kitchen", Coat tunnel]
+  after: Only the knotted end of the sausage is left on the chopping block.
+- name: Queen with a soot moustache
+  concept: A stolen painting of a queen in a golden frame, leaning on a barrel, a big moustache drawn on her face with soot.
+  kind: thing
+  skills:
+  - [Artistry, cleans her face with soft bread and takes the painting out of its frame, Work]
+  - [Alchemy, washes the soot off with spirits and rolls the painting up, Work]
+  holds: [valuable item]
+  rooms: [Haystack bedroom, Coat tunnel]
+  after: The golden frame leans on the barrel, empty.
+  classic: stolen paintings
+- name: Haystack bed
+  concept: A small haystack made up as a bed, with a flowered curtain as a blanket and a fat flour sack as a pillow.
+  kind: thing
+  skills:
+  - [Doctor, puts everyone to bed and binds their wounds, "Work, then all Rest"]
+  - [Nature, "mixes healing herbs into the hay, and everyone takes a nap", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Stolen parlour, Coat tunnel]
+  after: The hay is squashed flat, and the curtain lies in a crumpled heap on it.
+- name: Dirty wardrobe mirror
+  concept: A tall stolen mirror on a wooden stand, so dirty that nothing can be seen in it.
+  kind: thing
+  skills:
+  - [Lore, "knows that sunlight turns trolls to stone, wipes the glass and catches the sun in it", Work]
+  - [Spirit, "fills the glass with holy light, which trolls fear like the sun", Attack]
+  holds: [next fight easier]
+  rooms: [Cave of stone trolls, Cave mouth with giant socks]
+  after: The mirror is clean and throws out a bright golden beam of light.
+- name: Burst pepper mill
+  concept: A pepper mill as tall as a person, with a crack in its side that blows out clouds of burning hot pepper.
+  kind: thing
+  skills:
+  - [Doctor, "wraps the crack in plaster bandages, like a broken leg", Work]
+  - [Crafting, closes the crack with glue and strips of cloth, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Trolls' kitchen", Milk cave]
+  after: White strips of cloth are wound thickly around the mill, and the air is clear.
+- name: Bored troll with a boulder
+  concept: A big hairy troll yawning with a round boulder under his arm, about to call all the others for a game of skittles.
+  kind: person
+  skills:
+  - [Athletics, plays one round with him and lets him win, Work]
+  - [Artistry, makes up a song about his greatest throws, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Skittles cave, "Trolls' river bridge"]
+  after: He sits on his boulder with a huge, proud grin.
+- name: Trolls' house cat
+  concept: A shaggy grey cat as big as an ox, arching its back and hissing with all its claws out.
+  kind: animal
+  skills:
+  - [Animal Handling, "rolls it a ball of wool, for it is only a house cat", Work]
+  - [Tailoring, winds it a ball of wool as big as a pumpkin to play with, Work]
+  holds: ["danger: one injury"]
+  rooms: [Stolen parlour, Skittles cave, Haystack bedroom]
+  after: It lies on its side and purrs, a big ball of wool between its paws.
+- name: Troll carrying his bridge
+  concept: A big troll who has lifted his little wooden bridge onto his shoulders, so that nobody can cross.
+  kind: person
+  skills:
+  - [Negotiation, tells him that a much fatter traveller is coming right behind them, Talk]
+  - [Cooking, pays the toll with a hot goat cheese pie, Work]
+  holds: ["danger: the quest ends"]
+  rooms: ["Trolls' river bridge", Cave mouth with giant socks, "Trolls' bath cave"]
+  after: The little bridge stands on the ground again, and he sits beside it and waves everybody across.
+  classic: bridge troll

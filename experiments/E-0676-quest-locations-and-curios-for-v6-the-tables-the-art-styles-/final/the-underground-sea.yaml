@@ -1,0 +1,186 @@
+location: The underground sea
+enemy: Mermen
+land: Caves
+rooms:
+- name: Stairs to the dark sea
+  concept: Broad natural steps of grey rock leading down through a cave mouth, with a black sea without an end behind them.
+  ground: A flat rock landing
+  cover: indoors
+  holds: [fight, curio]
+- name: Black sand shore
+  concept: A long curved beach of black sand on a still, dark sea, its water reaching away under the cave roof until it is lost.
+  ground: Fine black sand
+  cover: indoors
+  holds: [fight, curio]
+  classic: underground lake
+- name: Glowing fish bay
+  concept: A small round bay full of glowing blue and green fish, whose light moves in waves over the low cave roof.
+  ground: Smooth dark pebbles
+  cover: indoors
+  holds: [fight, curio]
+- name: Forest of sea pillars
+  concept: Dozens of stone pillars as thick as towers, rising out of shallow black water up to the roof, with mussels around their feet.
+  ground: A flat stone bank
+  cover: indoors
+  holds: [fight, curio]
+- name: Lantern landing
+  concept: An old stone landing stage on the dark sea, with tall posts full of hanging lanterns and a row of flat black boats.
+  ground: Worn stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Cave fishers' huts
+  concept: A row of small round huts of black stone, roofed with giant fish skins, round a tiny harbour with a warm light in every door.
+  ground: Trodden black gravel
+  cover: indoors
+  holds: [fight, curio]
+- name: White dripstone curtains
+  concept: A high wall of wet white dripstone, hanging down in deep folds like the curtains of a theatre.
+  ground: Smooth pale rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Stone shell gallery
+  concept: A long low passage whose walls are full of ancient sea shells and fish bones turned to stone, some as big as wagon wheels.
+  ground: Dry flat clay
+  cover: indoors
+  holds: [fight, curio]
+- name: Ship under dripstone
+  concept: An ancient wooden ship high and dry on the rocks, with white dripstone grown over its deck and masts like candle wax.
+  ground: Bare grey rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Island of daylight
+  concept: A small green island with one tree in the middle of the black sea, lit by a single shaft of daylight from far above.
+  ground: A pale sandy bank
+  cover: indoors
+  holds: [fight, curio]
+- name: Pillar palace
+  concept: A gigantic stone pillar carved into a palace of the merfolk, with hundreds of lit windows from the black water up to the roof.
+  ground: A wide black quay
+  cover: indoors
+  holds: [fight, boss]
+- name: Black oyster hall
+  concept: A wide hall of polished black stone, lit by blue glowing jars, with a throne in the open shell of a giant black oyster.
+  ground: Polished black stone
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Dripstone full of coins
+  concept: A fat white dripstone as high as a person, grown over hundreds of old gold coins that sparkle through its skin.
+  kind: thing
+  skills:
+  - [Mining, chips the coins out with a hammer and chisel, Work]
+  - [Alchemy, "pours strong vinegar over it, and the stone lets go of the coins", Work]
+  holds: [gold]
+  rooms: [White dripstone curtains, Stone shell gallery]
+  after: The dripstone is full of little round holes, without a single coin.
+- name: Penguin on a box
+  concept: A big snow-white cave penguin sitting on a small locked box and keeping it warm as if it were an egg.
+  kind: animal
+  skills:
+  - [Animal Handling, "strokes it until it stands up, and swaps the box for a round stone", Work]
+  - [Nature, knows what a good egg looks like and swaps the box for a smooth white stone, Work]
+  holds: [loot box]
+  rooms: [Black sand shore, Island of daylight]
+  after: It sits very contentedly on a smooth, round white stone, and the box is gone.
+- name: Castaway with stone friends
+  concept: An elf woman in rags with wild hair, telling a joke to three round stones with painted faces.
+  kind: person
+  skills:
+  - [Leadership, tells her that a whole company of real people is waiting for her, Talk]
+  - [Artistry, "plays one of the stones and asks her, in its voice, to come along", Work]
+  holds: [recruit]
+  rooms: [Island of daylight, Ship under dripstone]
+  after: She stands there laughing with a packed bundle on her back and one painted stone under her arm.
+- name: Lying cave guide
+  concept: A smiling woman with a lantern and a rope over her shoulder, in front of a heap of lost travellers' hats and boots.
+  kind: person
+  skills:
+  - [Lore, "asks her the way to an island that does not exist, and catches her lying", Talk]
+  - [Roguery, creeps up behind her and slips her own rope around her wrists, Walk]
+  holds: [captive]
+  rooms: [Stairs to the dark sea, Forest of sea pillars]
+  after: She stands there with roped hands and a sour face, her own lantern hanging around her neck.
+  classic: false guide
+- name: Basin of cave pearls
+  concept: A natural stone basin on a thick foot, full of round, shining white stones that dripping water has polished into pearls.
+  kind: thing
+  skills:
+  - [Crafting, lines a box with soft moss and packs them without a scratch, Work]
+  - [Smithing, loosens the ones that have grown together with fine pincers, Work]
+  holds: [material]
+  rooms: [White dripstone curtains, Glowing fish bay]
+  after: The stone basin holds only clear water, and the pearls are gone.
+- name: Fish-skin raincoats
+  concept: A wooden stand with four shining raincoats of silver fish skin and tall boots to match.
+  kind: thing
+  skills:
+  - [Tailoring, mends the seams and folds them up, Work]
+  - [Survival, "rubs them with fat, so that they stay soft, and rolls them up", Work]
+  holds: [goods]
+  rooms: ["Cave fishers' huts", Lantern landing]
+  after: The wooden stand is bare.
+- name: Bronze lantern fish
+  concept: A bronze statue of an ugly deep-sea fish on a stone block, with a bright diamond as the lamp on its long feeler.
+  kind: thing
+  skills:
+  - [Smithing, bends the bronze claws open that hold the diamond, Work]
+  - [Ranged, shoots the diamond off the end of the feeler, Attack]
+  holds: [valuable item]
+  rooms: [Forest of sea pillars, Ship under dripstone]
+  after: The bronze fish stares up at the empty end of its feeler, where the diamond was.
+- name: Hot sand bath
+  concept: A long wooden box full of steaming hot black sand, with folded towels and two wooden headrests.
+  kind: thing
+  skills:
+  - [Doctor, "lays hot sand on everyone's aching backs and legs", "Work, then all Rest"]
+  - [Mining, digs everyone in up to the neck with a shovel, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Black sand shore, "Cave fishers' huts"]
+  after: The sand is cold and full of the hollows of tired bodies, and the towels lie in a heap.
+- name: Glowing lamp mushrooms
+  concept: A rock as high as a person's waist, crowded with thin mushrooms whose round caps glow like little yellow lamps.
+  kind: thing
+  skills:
+  - [Nature, picks the brightest and gives everyone a light for the dark, Work]
+  - [Crafting, "ties them to sticks as lanterns, so that nobody fights in the dark", Work]
+  holds: [next fight easier]
+  rooms: [Stairs to the dark sea, Stone shell gallery]
+  after: The rock is dark, with only short pale stumps on it.
+  classic: glowing mushroom
+- name: Basin of needle fish
+  concept: A big stone basin full of thin silver fish with noses like needles, shooting up out of the water in all directions.
+  kind: thing
+  skills:
+  - [Athletics, heaves a flat stone slab onto the basin, Work]
+  - [Magic, lifts a flat stone slab onto the basin with a spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Glowing fish bay, White dripstone curtains]
+  after: A flat stone slab lies on the basin like a lid, with a few pointed noses stuck in the gap.
+- name: Merwoman with a signal light
+  concept: A merwoman with green hair on a rock, opening and closing a big shell over a glowing jar to send signals across the sea.
+  kind: person
+  skills:
+  - [Magic, puts out the glow in the jar with a spell, Attack]
+  - [Intimidation, roars at her to shut that shell, Angry]
+  holds: ["danger: next fight harder"]
+  rooms: [Lantern landing, Forest of sea pillars]
+  after: She sits on her rock and shrugs, the shell shut tight in her lap and no light anywhere.
+- name: Blind white lobster
+  concept: A white lobster as big as a cow, without any eyes, snapping its huge claws at every sound.
+  kind: animal
+  skills:
+  - [Melee, "catches its claws with a thick log, and they snap shut on it", Attack]
+  - [Survival, "holds a thick log out on a rope, for it snaps at whatever touches it", Work]
+  holds: ["danger: one injury"]
+  rooms: [Black sand shore, Stone shell gallery]
+  after: Both its claws are closed around a thick log, and it will not let go.
+- name: Ferryman who wants a coin
+  concept: A broad merman ferryman standing in the way beside his flat boat, a pole in one fist and his empty hand held out.
+  kind: person
+  skills:
+  - [Negotiation, haggles him down to one coin for the whole squad, Talk]
+  - [Roguery, gives him a painted button instead of a coin, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Lantern landing, Black sand shore, Glowing fish bay]
+  after: He holds something small and round up to his eye with a smile, and points to his boat with his pole.
+  classic: ferryman who wants a coin

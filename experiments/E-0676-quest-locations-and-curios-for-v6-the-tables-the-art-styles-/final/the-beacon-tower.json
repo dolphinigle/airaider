@@ -1,0 +1,459 @@
+{
+ "location": "The beacon tower",
+ "enemy": "Spirits",
+ "land": "Stronghold",
+ "rooms": [
+  {
+   "name": "Bare beacon hill",
+   "concept": "A bare grassy hill with a path winding up to a round stone tower, a tall blue flame burning on its top.",
+   "ground": "A trodden dirt path",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Grassy earth walls",
+   "concept": "Two high rings of steep grassy earth around the hill, with a narrow gap cut through them and old stakes on top.",
+   "ground": "Short windblown grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Walls of firewood",
+   "concept": "A yard between long stacks of split firewood, as high as houses, each with its own little roof of turf.",
+   "ground": "Earth with bark chips",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Low tower door",
+   "concept": "The foot of a huge round tower of rough stones, with one small low doorway under a stone as big as a cart.",
+   "ground": "Uneven flat slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Passage in the wall",
+   "concept": "A narrow, curving passage between the inner and the outer wall of the tower, with stone slabs for a roof.",
+   "ground": "Worn stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Guards' round room",
+   "concept": "A cosy round room with stone beds full of heather and furs, stone cupboards and a square fire pit at the back.",
+   "ground": "Rushes on stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Firewood hoist",
+   "concept": "The hollow middle of the tower, dark and very high, with a big wooden winch and baskets of wood hanging on long ropes.",
+   "ground": "Bare earth and bark",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Winding wall stairs",
+   "concept": "A stone stairway climbing along the inside of the round wall, with narrow slits that let in thin stripes of daylight.",
+   "ground": "A broad stone landing",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Room of old helmets",
+   "concept": "A round room with hundreds of small niches in its wall, an old helmet and a little blue light in each one.",
+   "ground": "Smooth dark flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sooty loft",
+   "concept": "A low loft just under the top of the tower, everything black with soot, blue light falling through the cracks of its roof.",
+   "ground": "Thick blackened boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of ancestors",
+   "concept": "A high round hall with a ring of heavy stone seats along its wall, and blue fire burning in iron bowls between them.",
+   "ground": "Large round floor slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Tower top",
+   "concept": "The open top of the tower, with a giant stone bowl from which a blue flame as high as a house rises.",
+   "ground": "Flat scorched stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "tower top"
+  }
+ ],
+ "curios": [
+  {
+   "name": "Tired wood carrier",
+   "concept": "A strong dragonkin woman sitting on a step, bent under an enormous load of firewood that is strapped to her back.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "takes the load off her and rubs her aching back",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "offers her better pay for carrying a sword instead",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Bare beacon hill",
+    "Winding wall stairs"
+   ],
+   "after": "She stands upright and stretches with a big smile, the load of firewood on the ground beside her."
+  },
+  {
+   "name": "Sleeping tower guard",
+   "concept": "A big orc woman in a long thick cloak, asleep on a stool with her chin on her chest and her spear in her arm.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and ties her cloak shut around her before she wakes",
+     "Walk"
+    ],
+    [
+     "Tailoring",
+     "quietly sews her cloak shut from top to bottom",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Low tower door",
+    "Guards' round room"
+   ],
+   "after": "She sits on the stool awake and grumpy, stuck in her closed cloak like a sack, only her head and her roped hands looking out.",
+   "classic": "sleeping guard"
+  },
+  {
+   "name": "Ancestor who loves stories",
+   "concept": "A see-through old warrior of blue light, sitting on an open chest of gold with one hand held to his ear.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "sings him the ballad of a great battle",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "tells him how bravely the squad has fought today",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Room of old helmets",
+    "Guards' round room"
+   ],
+   "after": "He sits on the empty chest, laughing and wiping a tear from his eye."
+  },
+  {
+   "name": "Box in the ashes",
+   "concept": "A big heap of pale ashes with blue embers still glowing in it, the corner of a small iron box sticking out.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "digs the hot box out with a long shovel",
+     "Work"
+    ],
+    [
+     "Magic",
+     "cools the ashes with a frost spell and takes the box out",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Sooty loft",
+    "Grassy earth walls"
+   ],
+   "after": "The heap of ashes is grey and cold, with an empty hollow in its side."
+  },
+  {
+   "name": "Blue iron fire basket",
+   "concept": "An old iron fire basket on three legs, as high as a person, its bars turned shining blue by years of spirit fire.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the blue bars out one by one",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks the blue bars out with heavy blows",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Sooty loft",
+    "Bare beacon hill"
+   ],
+   "after": "Only the three black legs and the bottom ring of the basket are left."
+  },
+  {
+   "name": "Guards' endless scarf",
+   "concept": "A stool with two knitting needles on it, and a striped wool scarf so long that it lies there in a waist-high heap.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "finishes the last row and makes twenty scarves out of it",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "cuts it into pieces and ties the ends with fringes",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Guards' round room",
+    "Winding wall stairs"
+   ],
+   "after": "The stool stands there with the two bare needles and one short thread of wool."
+  },
+  {
+   "name": "Endless mead horn",
+   "concept": "A silver drinking horn on a wooden stand, golden mead pouring out of it without end into a stone bowl below.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "drinks faster than it pours, until it is empty for once",
+     "Work"
+    ],
+    [
+     "Lore",
+     "says the old word for enough, and the horn obeys",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Room of old helmets",
+    "Passage in the wall"
+   ],
+   "after": "The wooden stand is empty, over a stone bowl full of still mead."
+  },
+  {
+   "name": "Eternal flame",
+   "concept": "A big blue flame in a stone bowl on a short pillar, burning without any wood and giving off a soft, kind light.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "asks the ancestors in the flame to heal everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Cooking",
+     "boils a strong soup over the holy flame for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Passage in the wall",
+    "Room of old helmets"
+   ],
+   "after": "The flame has gone down to a tiny blue spark in the middle of the bowl.",
+   "classic": "eternal flame"
+  },
+  {
+   "name": "Signal fire",
+   "concept": "A tall stack of dry logs and straw on a stone base, not yet lit, which calls the nearest soldiers to help.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots a burning arrow into the straw",
+     "Attack"
+    ],
+    [
+     "Survival",
+     "strikes sparks into the straw with flint and steel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Bare beacon hill",
+    "Grassy earth walls"
+   ],
+   "after": "The whole stack burns high and bright, with thick white smoke rising from it.",
+   "classic": "signal fire"
+  },
+  {
+   "name": "Burning moths",
+   "concept": "An iron lantern on a post, with a swarm of big moths whirling around it, blue flames on their wings.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "lets a cool damp wind blow, which puts out lantern and wings",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "throws a powder over them that puts out every flame",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Passage in the wall",
+    "Winding wall stairs"
+   ],
+   "after": "The lantern is dark, and the moths sit on it quietly with folded grey wings."
+  },
+  {
+   "name": "Shouting flame",
+   "concept": "A blue flame with an angry face, standing in an iron basket, its mouth wide open to shout the alarm up the tower.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "sings a lullaby until it burns low and falls asleep",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars even louder until it shrinks and shuts its eyes",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Low tower door",
+    "Firewood hoist"
+   ],
+   "after": "The flame is small and low in its basket, its eyes and mouth closed."
+  },
+  {
+   "name": "Blue fire hound",
+   "concept": "A big hound made of blue flames, its teeth bared and its front legs low, ready to leap.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "tells it to sit, and throws it a thick piece of firewood to chew",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "carves it a chewing bone out of a thick piece of firewood",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Walls of firewood",
+    "Grassy earth walls"
+   ],
+   "after": "It lies there wagging its burning tail, a thick piece of wood between its teeth."
+  },
+  {
+   "name": "Doorway full of firewood",
+   "concept": "A stone doorway, two posts and a beam, stuffed with split firewood from the bottom to the top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pulls the logs out and throws them to both sides",
+     "Work"
+    ],
+    [
+     "Melee",
+     "breaks through the stack with a few hard blows",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Walls of firewood",
+    "Firewood hoist",
+    "Low tower door"
+   ],
+   "after": "The doorway is open, with a heap of firewood on each side of it."
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "location": "The fairy chimneys",
+ "enemy": "Fae",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Valley of pointed rocks",
+   "concept": "A dry valley full of tall, thin rocks with pointed stone caps, like a crowd of giants in hats.",
+   "ground": "Hard pale dust",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of rock houses",
+   "concept": "A narrow street between pointed rocks, with painted doors, crooked windows and flower pots right up to their tips.",
+   "ground": "Worn pale stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Painted pigeon cliff",
+   "concept": "A cliff with hundreds of small pigeon holes cut into it, each one framed with red and white patterns.",
+   "ground": "Fine dusty gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "White rock waves",
+   "concept": "A gully of smooth white rock lying in soft folds, like whipped cream.",
+   "ground": "Smooth white rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Apricot roofs",
+   "concept": "Flat clay roofs stepping up a hillside, covered with trays of bright orange apricots that are drying in the air.",
+   "ground": "Flat swept clay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Little rock vineyard",
+   "concept": "Rows of low, crooked vines between pointed rocks, with a stone wine press and many tiny ladders.",
+   "ground": "Raked dry soil",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ladder chimney",
+   "concept": "The inside of a hollow rock, high and narrow, with ladders leading from one little lit room up to the next.",
+   "ground": "Clean bare rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Shoemakers' cave",
+   "concept": "A cosy cave with thousands of shoes on its shelves, from shoes for mice up to shoes for giants.",
+   "ground": "Scuffed floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Carpet makers' cave",
+   "concept": "A round cave with wooden looms along its walls, and thick bundles of wool in every colour hanging from poles.",
+   "ground": "Overlapping old carpets",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Round door tunnels",
+   "concept": "A low underground crossing with three dark round tunnels, a stone door like a millstone standing beside each one.",
+   "ground": "Packed yellow clay",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Painted star hall",
+   "concept": "A huge hall cut into the rock, with thick pillars and a blue ceiling painted with moons, stars and butterflies.",
+   "ground": "Smooth rock floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Tallest fairy chimney",
+   "concept": "One enormous pointed rock as high as a mountain, with a hundred lit windows, balconies and a golden cap.",
+   "ground": "A broad pale square",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Tiny fairy bank",
+   "concept": "A pointed rock as high as a person, cut into a tiny bank with a barred window, stacks of gold coins behind it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "picks the lock of the little barred window",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "takes the little bars off with pliers and a file",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Street of rock houses",
+    "Painted pigeon cliff"
+   ],
+   "after": "The little window is open, and the shelves behind it are bare."
+  },
+  {
+   "name": "Box in a chimney",
+   "concept": "A little stone house as high as a person with a small box stuck in its chimney, smoke puffing out of its windows instead.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "climbs onto the roof and pulls the box out",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "pushes the box out from below with a long pole",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Apricot roofs",
+    "Little rock vineyard",
+    "Street of rock houses"
+   ],
+   "after": "The smoke rises straight up out of the free chimney, and the box is gone."
+  },
+  {
+   "name": "Orc sewing tiny shoes",
+   "concept": "A huge orc man at a low bench, sewing a shoe as small as his thumb, with a big heap of them still to do.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "helps him with the last hundred pairs, so that his debt is paid",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "tells him that hands like his were made for better things",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Shoemakers' cave",
+    "Carpet makers' cave"
+   ],
+   "after": "He has thrown the needle away and stretches his big arms with a happy grin."
+  },
+  {
+   "name": "Tail in a cupboard",
+   "concept": "A big painted cupboard with a thief hiding in it, his striped catfolk tail sticking out between the closed doors.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and winds a chain around the cupboard before he notices",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at him to put his hands out, and chains the doors",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Carpet makers' cave",
+    "Ladder chimney"
+   ],
+   "after": "A chain holds the doors nearly shut, and his sour face and roped hands look out through the gap.",
+   "classic": "locked in own chest or cupboard"
+  },
+  {
+   "name": "Rock with a crystal cap",
+   "concept": "A thin rock twice as high as a person, its pointed cap made of clear pink crystal.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "cuts through the thin neck under the crystal with a pickaxe",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots at the thin neck of the rock until the crystal falls down",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Valley of pointed rocks",
+    "White rock waves"
+   ],
+   "after": "The rock has a flat head, and its crystal cap is gone."
+  },
+  {
+   "name": "Trays of dried apricots",
+   "concept": "A wooden rack with ten trays in it, all full of bright orange dried apricots.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "rolls them in sugar and packs them into boxes",
+     "Work"
+    ],
+    [
+     "Survival",
+     "picks out the really dry ones, which will keep all winter",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Little rock vineyard",
+    "Street of rock houses"
+   ],
+   "after": "All ten trays in the rack are empty."
+  },
+  {
+   "name": "Stamping boots",
+   "concept": "A pair of tall red boots with golden buckles and nobody in them, stamping angrily up and down on a wooden box.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "plays a slower and slower tune until they stand still",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "jumps into them and runs until they are tired",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Shoemakers' cave",
+    "Ladder chimney"
+   ],
+   "after": "Only the wooden box is left, full of dents from the heels.",
+   "classic": "boots"
+  },
+  {
+   "name": "Fairy in a bottle",
+   "concept": "A tiny grown woman with golden wings, no bigger than a cat, sitting with folded arms in a tall corked bottle.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "lets her out for her promise to heal everyone",
+     "Talk"
+    ],
+    [
+     "Magic",
+     "undoes the spell on the cork, and in thanks she heals everyone",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Ladder chimney",
+    "Round door tunnels"
+   ],
+   "after": "She sits smiling on the neck of the open bottle, and golden sparks float around her.",
+   "classic": "fairy in a bottle"
+  },
+  {
+   "name": "Barrel of iron nails",
+   "concept": "An open barrel full to the edge with long iron shoe nails, a hammer lying on top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "drives them into everyone's clubs and shields as spikes, for iron burns fairies",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "tips everyone's arrows and darts with them, for iron burns fairies",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Shoemakers' cave",
+    "Round door tunnels"
+   ],
+   "after": "The barrel is empty, and the hammer lies on the ground beside it."
+  },
+  {
+   "name": "Rolling stone door",
+   "concept": "A round stone door like a millstone, taller than a person, rolling back and forth by itself and crushing everything in its way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "pushes a thick wooden wedge under it at the right moment",
+     "Work"
+    ],
+    [
+     "Melee",
+     "rams a thick wooden wedge under it with one blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Round door tunnels",
+    "Street of rock houses"
+   ],
+   "after": "The stone door stands still, with a thick wooden wedge stuck under its edge."
+  },
+  {
+   "name": "Pied piper",
+   "concept": "A thin man in a coat that is half red and half yellow, playing a long pipe, with thirty rats sitting around his feet.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "plays a better tune, and all the rats follow it away",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "pays him what the last town still owed him, and he sends the rats home",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Painted pigeon cliff",
+    "Apricot roofs",
+    "Valley of pointed rocks"
+   ],
+   "after": "He bows with his pipe under his arm, and there is not one rat left.",
+   "classic": "pied piper"
+  },
+  {
+   "name": "Redcap with a sickle",
+   "concept": "An ugly old man no higher than a person's waist, in iron boots and a blood-red cap, sharpening a big sickle on a stone.",
+   "kind": "person",
+   "skills": [
+    [
+     "Spirit",
+     "says a holy prayer, which no redcap can bear to hear",
+     "Attack"
+    ],
+    [
+     "Intimidation",
+     "roars at him until he wishes that he were even smaller",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "White rock waves",
+    "Valley of pointed rocks"
+   ],
+   "after": "He crouches on the ground with his cap pulled down over his ears, the sickle lying beside him."
+  },
+  {
+   "name": "Too narrow gap",
+   "concept": "Two fat pointed rocks standing so close together that only a cat could squeeze through between them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "makes the gap wider with a pickaxe",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "softens the rock with acid and scrapes it away",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "White rock waves",
+    "Valley of pointed rocks",
+    "Little rock vineyard"
+   ],
+   "after": "There is a gap as wide as a door between the two rocks."
+  }
+ ]
+}

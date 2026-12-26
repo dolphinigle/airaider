@@ -1,0 +1,186 @@
+location: The flooded ruins
+enemy: Slimes
+land: Ruins
+rooms:
+- name: Drowned city gate
+  concept: A great stone gate standing in thick green slime up to half its height, with yellow jelly dripping from its arch.
+  ground: A broad broken wall top
+  cover: outdoors
+  holds: [fight, curio]
+- name: Street of drowned columns
+  concept: Two long rows of broken columns leading away through green slime, each with a cap of bright blue jelly.
+  ground: Raised paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Flooded temple hall
+  concept: A long temple hall under a broken roof, its pillars mirrored in the green slime that covers its floor.
+  ground: A raised stone walkway
+  cover: half covered
+  holds: [fight, curio]
+  classic: flooded hall
+- name: Three leaning towers
+  concept: Three round towers leaning against each other, with red and orange jelly bulging from their windows.
+  ground: Flat fallen stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Dripping aqueduct
+  concept: A high row of stone arches crossing the slime, with a dripping curtain of jelly in another colour under each one.
+  ground: A grassy stone bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sunken theatre
+  concept: A half circle of old stone seats going down into a round pool of purple jelly, with a broken stage wall behind.
+  ground: Worn stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Blue fish baths
+  concept: An old bath hall with blue fish on its walls in tiny coloured stones, and a pool full of orange jelly.
+  ground: White and blue tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Camp on the roof
+  concept: A flat temple roof above the slime, with treasure hunters' tents, ropes and small boats tied to its edge.
+  ground: Flat roof slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Green window corridor
+  concept: A long marble corridor with tall windows, green jelly pressing against them from outside so that the light falls in green.
+  ground: Cracked marble tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Sunken stone god
+  concept: A giant stone god lying on his back in the slime, with only his face, his hands and his knees looking out.
+  ground: A broad stone landing
+  cover: outdoors
+  holds: [fight, curio]
+- name: Temple of dripping arches
+  concept: A high round temple of arches upon arches, each hung with shining jelly in another colour.
+  ground: Polished dark stone
+  cover: half covered
+  holds: [fight, boss]
+- name: Swallowed temple
+  concept: A wide square of broken towers around a giant dome of clear green jelly, with a whole white temple inside it.
+  ground: Broad old flagstones
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Golden sun mosaic
+  concept: A broken piece of temple wall as high as a person, with a sun of little golden stones on it.
+  kind: thing
+  skills:
+  - [Mining, chisels the golden stones out one by one, Work]
+  - [Artistry, "knows how such pictures are laid, and lifts the gold out in rows", Work]
+  holds: [gold]
+  rooms: [Blue fish baths, Drowned city gate]
+  after: The sun on the wall is bare grey mortar, without one golden stone.
+- name: Shrine with stone block
+  concept: A flat stone base with a heavy block to push, a raised square plate, and a small shrine with a box behind its bars.
+  kind: thing
+  skills:
+  - [Athletics, "pushes the block onto the plate, and the bars slide down", Work]
+  - [Magic, "moves the block onto the plate with a spell, and the bars slide down", Attack]
+  holds: [loot box]
+  rooms: [Green window corridor, Sunken theatre]
+  after: The block stands on the plate, the bars are down and the little shrine is empty.
+  classic: stone block to push
+- name: Archer on a column
+  concept: A catfolk woman with a bow on her back, crouching on top of a broken column because she hates wet feet.
+  kind: person
+  skills:
+  - [Crafting, "builds her a ladder, so that she can climb down", Work]
+  - [Leadership, "promises her dry roads, and she takes heart and jumps", Talk]
+  holds: [recruit]
+  rooms: [Street of drowned columns, Dripping aqueduct]
+  after: She stands in front of the column, dry and smiling, her bow on her back and a travel bag in her hand.
+- name: Temple looter
+  concept: A sly elf man hammering together a diving barrel with a round glass window, stolen temple silver at his feet.
+  kind: person
+  skills:
+  - [Roguery, creeps up and pulls the barrel over him from behind, Walk]
+  - [Negotiation, "doubts that anyone fits into it, and he climbs in to prove it", Talk]
+  holds: [captive]
+  rooms: [Camp on the roof, Flooded temple hall]
+  after: He is stuck in his own barrel, with only his sour face and his roped hands looking out at the top.
+  classic: in a barrel with the head out
+- name: Rainbow jelly dripstone
+  concept: A pointed pillar of hard jelly, taller than a person, that has dripped together in red, yellow, green and blue layers.
+  kind: thing
+  skills:
+  - [Smithing, cuts it off slice by slice with a red-hot saw, Work]
+  - [Alchemy, softens it with strong spirits and takes it off layer by layer, Work]
+  holds: [material]
+  rooms: [Dripping aqueduct, Blue fish baths]
+  after: Only a low, flat stump with coloured rings is left.
+- name: Cart of jelly cubes
+  concept: A handcart stacked with neat clear cubes of sweet green jelly, cut and ready for the market.
+  kind: thing
+  skills:
+  - [Cooking, "dusts them with sugar, so that they do not stick, and packs them", Work]
+  - [Nature, "wraps them in big cool leaves, so that they stay fresh", Work]
+  holds: [goods]
+  rooms: [Camp on the roof, Drowned city gate]
+  after: The handcart is empty except for one squashed green cube.
+- name: Jelly lady with sword
+  concept: A beautiful lady of clear green jelly in a white gown, rising from a stone basin and holding up a shining sword.
+  kind: person
+  skills:
+  - [Lore, "answers her riddle, as the heroes in the old tales did", Talk]
+  - [Melee, shows her such fine swordplay that she gives the sword away, Work]
+  holds: [valuable item]
+  rooms: [Flooded temple hall, Sunken stone god]
+  after: She stands in her basin and bows her head with a smile, her hands empty.
+- name: Healing snake
+  concept: A white temple snake wound around a marble bowl of clear, softly glowing healing water on a short pillar.
+  kind: animal
+  skills:
+  - [Animal Handling, strokes it until it moves aside and lets everyone drink, Work]
+  - [Doctor, "shows it a healer's bag, and it lets everyone's wounds be washed", Work]
+  holds: [heals the squad]
+  rooms: [Blue fish baths, Sunken stone god]
+  after: The bowl is empty, and the snake sleeps contentedly around its foot.
+- name: Frosty winter god
+  concept: A white marble statue of the god of winter with real frost on his beard, cold mist flowing from his raised hands.
+  kind: thing
+  skills:
+  - [Spirit, "prays to him, and he covers everyone's weapons with frost", Work]
+  - [Magic, "calls the frost out of his hands onto everyone's weapons", Attack]
+  holds: [next fight easier]
+  rooms: [Street of drowned columns, Sunken theatre]
+  after: He is a plain white statue now, without frost and mist.
+- name: Arch held by jelly
+  concept: A free-standing stone arch with all its blocks loose, held together only by sagging yellow jelly.
+  kind: thing
+  skills:
+  - [Smithing, joins the blocks with hot iron clamps, Work]
+  - [Mining, "drives iron clamps into the blocks, as in a mine", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Drowned city gate, Three leaning towers]
+  after: Thick iron clamps hold all the blocks together, and the arch stands firm.
+- name: Jelly double
+  concept: A soldier made of clear blue jelly, who copies every move of the squad to use it in the next fight.
+  kind: person
+  skills:
+  - [Artistry, dances so wildly that it loses its shape while copying, Work]
+  - [Intimidation, makes such a terrible face that it melts with fright, Angry]
+  holds: ["danger: next fight harder"]
+  rooms: [Green window corridor, Sunken theatre]
+  after: It has melted into a round blue lump with a dizzy face.
+- name: Statue with jelly arms
+  concept: A marble hero with broken-off arms, who has grown two huge red jelly arms with raised fists.
+  kind: thing
+  skills:
+  - [Melee, chops both jelly arms off, Attack]
+  - [Ranged, shoots both jelly arms to pieces, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Three leaning towers, Sunken stone god]
+  after: The marble hero stands there without arms, bits of red jelly around his feet.
+- name: Giant jelly cube
+  concept: A clear green cube of jelly, twice as high as a person, filling the way between two columns, an old helmet floating in it.
+  kind: thing
+  skills:
+  - [Cooking, cuts it into slices like a pudding, Work]
+  - [Nature, calls an icy wind until it freezes and breaks apart, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Street of drowned columns, Green window corridor, Three leaning towers]
+  after: The cube lies in pieces at the foot of both columns, with a clear path between them.
+  classic: jelly cube that fills the way

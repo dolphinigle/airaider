@@ -1,0 +1,469 @@
+{
+ "location": "The endless battlefield",
+ "enemy": "Soldiers",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "Edge of the smoke",
+   "concept": "A flat brown plain that ends at a high wall of grey smoke, with torn flags sticking out of it.",
+   "ground": "Firm grey mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Endless trench",
+   "concept": "A deep trench with walls of planks and short ladders, running on and on until it is lost in the smoke.",
+   "ground": "Muddy wooden boards",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "trench"
+  },
+  {
+   "name": "Forest of siege towers",
+   "concept": "Dozens of burnt, leaning siege towers standing close together like the trees of a dead forest.",
+   "ground": "Dried mud and ash",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Field of hanging arrows",
+   "concept": "A muddy field under thousands of arrows that have stopped in the air and never come down.",
+   "ground": "Flat churned earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Crater mirrors",
+   "concept": "A field of round craters full of still water, each one reflecting a different sky.",
+   "ground": "A flat muddy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Candlelit dugout",
+   "concept": "A low underground room of logs with narrow bunks, candles in bottles and thousands of days scratched into its beams.",
+   "ground": "Rough wooden boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Inside a giant's helmet",
+   "concept": "The inside of a giant's iron helmet, turned into a room with bunks and a stove, daylight falling through its two eye holes.",
+   "ground": "Straw on rusty iron",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hill of unread letters",
+   "concept": "A high white hill made of thousands of unopened letters from home, with one crooked red postbox on its top.",
+   "ground": "Trodden white paper",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Warship in the mud",
+   "concept": "A huge warship with three masts standing upright in the mud, far from any sea, with rope ladders on its side.",
+   "ground": "Cracked dry mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Old poppy battlefield",
+   "concept": "A quiet green meadow where red poppies grow over rusty helmets, broken wheels and sunken cannons.",
+   "ground": "Soft short grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "old battlefield"
+  },
+  {
+   "name": "Hill of torn flags",
+   "concept": "A bare hill covered from its foot to its top with the torn flags of a thousand armies, no two of them alike.",
+   "ground": "Trampled brown earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Two generals' thrones",
+   "concept": "Two giant iron thrones facing each other, with chess pieces as high as towers standing in the mud between them.",
+   "ground": "Black and white slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Golden cannonballs",
+   "concept": "A small pyramid of muddy cannonballs, pure gold shining wherever the rain has washed them clean.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "finds the golden ones with a drop of acid",
+     "Work"
+    ],
+    [
+     "Mining",
+     "knocks on every ball and knows the gold by its sound",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Endless trench",
+    "Warship in the mud",
+    "Forest of siege towers"
+   ],
+   "after": "Only three plain iron cannonballs are left on the ground."
+  },
+  {
+   "name": "Giant's torn boot",
+   "concept": "A giant's old leather boot, as high as a person, with a small iron box showing through the hole in its toe.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "cuts the toe open with one long stroke",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "pulls the hole wide open with both hands and drags the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Edge of the smoke",
+    "Old poppy battlefield",
+    "Inside a giant's helmet"
+   ],
+   "after": "The toe of the boot gapes wide open, and there is nothing in it."
+  },
+  {
+   "name": "Deserter with white flag",
+   "concept": "A tired dragonkin woman in a torn blue coat, sitting on her helmet and holding up a white handkerchief on a stick.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "accepts her surrender and offers her paid work",
+     "Talk"
+    ],
+    [
+     "Lore",
+     "tells her what year it is, and she never wants to hear of this war again",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Crater mirrors",
+    "Old poppy battlefield",
+    "Endless trench"
+   ],
+   "after": "She sits there grinning, the stick over her shoulder and the handkerchief tied to its end as a travel bundle.",
+   "classic": "deserter"
+  },
+  {
+   "name": "Proud flag bearer",
+   "concept": "A proud woman in a blue coat, sitting on a drum and mending the huge torn flag on her knees.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at her to hold still while her flag is wound around her",
+     "Angry"
+    ],
+    [
+     "Athletics",
+     "grabs one end of the flag and runs around her with it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Edge of the smoke",
+    "Hill of unread letters",
+    "Forest of siege towers"
+   ],
+   "after": "She sits on the drum, rolled up in her own flag from her neck to her knees and tied with its cord, red with anger.",
+   "classic": "wrapped in own curtain or flag"
+  },
+  {
+   "name": "Stopped explosion",
+   "concept": "An explosion that stopped halfway, standing there like a tree of hard, glowing orange glass.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the glowing glass off with a pickaxe",
+     "Work"
+    ],
+    [
+     "Magic",
+     "splits it into even pieces with a spell and lets them float down",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Field of hanging arrows",
+    "Crater mirrors"
+   ],
+   "after": "Only a low black stump of burnt earth is left, without any glow."
+  },
+  {
+   "name": "Crate of knitted scarves",
+   "concept": "A big wooden crate bursting open with hundreds of colourful knitted scarves from home.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "mends the holes and folds them into neat bundles",
+     "Work"
+    ],
+    [
+     "Survival",
+     "takes the warmest ones and rolls them up tightly against the damp",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Hill of unread letters",
+    "Candlelit dugout",
+    "Inside a giant's helmet"
+   ],
+   "after": "The crate is empty, with one thread of red wool hanging out of it."
+  },
+  {
+   "name": "Waiting victory statue",
+   "concept": "A white plaster statue of a winged woman on a low block, holding out a real golden wreath to whoever wins the war.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "opens her plaster fingers with a fine chisel, without leaving a mark",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the wreath out of her fingers",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Forest of siege towers",
+    "Old poppy battlefield",
+    "Field of hanging arrows"
+   ],
+   "after": "The winged woman holds out an empty hand."
+  },
+  {
+   "name": "Truce table",
+   "concept": "A table with a white cloth and a white flag on a pole, laid with roast goose, bread and wine for two enemies.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "carves the goose fairly, down to the last slice",
+     "Work, then all Rest"
+    ],
+    [
+     "Spirit",
+     "says a blessing for both armies, and everyone eats in peace",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Old poppy battlefield",
+    "Field of hanging arrows",
+    "Crater mirrors"
+   ],
+   "after": "Only goose bones, crumbs and empty glasses are left under the white flag."
+  },
+  {
+   "name": "Catapult full of mud",
+   "concept": "A catapult with its arm pulled down and its big basket full of wet brown mud.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "takes good aim and covers the next soldiers in mud from head to foot",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "mends its cracked arm and lets the mud fly at the next soldiers",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Forest of siege towers",
+    "Edge of the smoke"
+   ],
+   "after": "The arm of the catapult stands straight up, and its basket is empty.",
+   "classic": "catapult"
+  },
+  {
+   "name": "Restless cannon",
+   "concept": "An old cannon that has been firing by itself for a hundred years, its barrel red-hot and black smoke pouring out of its mouth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "hammers an iron plug deep into its mouth",
+     "Work"
+    ],
+    [
+     "Mining",
+     "rams its mouth full of stones and wet clay",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Warship in the mud",
+    "Endless trench"
+   ],
+   "after": "The mouth of the cannon is stopped up tightly, and it stands there cold and silent."
+  },
+  {
+   "name": "Sleeping drummer",
+   "concept": "An orc man in a faded blue coat, sitting on a crate with his eyes shut, drumming for the attack in his sleep.",
+   "kind": "person",
+   "skills": [
+    [
+     "Spirit",
+     "says a prayer that lets him dream of peace",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "rubs his sore hands with a cooling ointment until they rest",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Candlelit dugout",
+    "Hill of unread letters",
+    "Inside a giant's helmet"
+   ],
+   "after": "He sleeps soundly with his arms and his head on the drum, and the drumsticks lie on the ground."
+  },
+  {
+   "name": "Knight in backwards helmet",
+   "concept": "A tired knight in old armour, his helmet stuck on back to front, waving a blunt sword at every sound he hears.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "knocks the helmet loose and turns it the right way round",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "orders him to stand still, and turns the helmet for him",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Field of hanging arrows",
+    "Warship in the mud",
+    "Old poppy battlefield"
+   ],
+   "after": "He leans on his sword and looks out of his open helmet with a very red face."
+  },
+  {
+   "name": "Thicket of pikes",
+   "concept": "Hundreds of long pikes and broken shields, stuck into each other like a thorn hedge across the whole way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "cuts a path right through it with an axe",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "bends the pikes aside with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Edge of the smoke",
+    "Endless trench",
+    "Crater mirrors"
+   ],
+   "after": "A wide path leads right through the middle of the thicket."
+  }
+ ]
+}

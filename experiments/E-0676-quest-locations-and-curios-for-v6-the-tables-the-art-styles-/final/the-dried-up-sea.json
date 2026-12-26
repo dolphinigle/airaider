@@ -1,0 +1,460 @@
+{
+ "location": "The dried-up sea",
+ "enemy": "Mermen",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Jetty over dry land",
+   "concept": "An old wooden jetty on high posts, running out from a white cliff over a plain where the sea used to be.",
+   "ground": "Hard white clay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cracked salt plain",
+   "concept": "An endless flat white plain, cracked into big plates, with ridges of salt and the far-off shapes of ships.",
+   "ground": "Dry cracked salt",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wreck in the salt",
+   "concept": "One great sailing ship lying on its side on the dry sea bed, its hull torn open and white salt up to its deck.",
+   "ground": "Firm white sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "shipwreck"
+  },
+  {
+   "name": "Fleet on dry land",
+   "concept": "Dozens of old ships standing upright in long rows on the dry ground, their torn sails set as if they were still sailing.",
+   "ground": "Rusty brown sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "ship graveyard"
+  },
+  {
+   "name": "Whale herd skeletons",
+   "concept": "The skeletons of nine giant whales lying one behind another across the plain, as if they had been swimming in a line.",
+   "ground": "Flat pale earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "White dead reef",
+   "concept": "A reef of dry, bone-white corals as high as houses, with narrow sandy lanes between them.",
+   "ground": "White coral sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Camp under a ship",
+   "concept": "The deep shade under the belly of a huge leaning ship, held up by props, with hammocks, lamps and water jars.",
+   "ground": "Trodden grey sand",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Yard of water tanks",
+   "concept": "A yard of giant wooden tanks on wheels, with glass windows, ladders and dripping hoses, in which merfolk live on dry land.",
+   "ground": "Wet packed clay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Last blue pool",
+   "concept": "A round, deep blue pool between steep white edges of salt, with the reed huts of the merfolk around it.",
+   "ground": "A flat salt bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dry sea trench",
+   "concept": "A deep, cold cleft in the old sea bed, with dark blue rock walls, ledges of black shells and very little light.",
+   "ground": "Smooth dark rock",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fort of three warships",
+   "concept": "Three stranded warships leaning together into one fort, with bridges between their decks and a gate of shark jaws.",
+   "ground": "Trampled hard sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Hall of the last water",
+   "concept": "A dark rock hall with a wall of thick glass at its back, behind which the last clean blue sea water is kept.",
+   "ground": "Polished blue stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Diving suit full of gold",
+   "concept": "A heavy old diving suit standing stiffly in the salt, with gold coins behind the round window of its brass helmet.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "unscrews the rusty helmet with a big wrench",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks the helmet off with one good blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Wreck in the salt",
+    "Dry sea trench"
+   ],
+   "after": "The helmet lies beside the suit, which has folded up, flat and empty."
+  },
+  {
+   "name": "Tortoise with a box",
+   "concept": "A stubborn old tortoise as big as a table, with a small locked box tied onto its shell, its head pulled in.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches its shell until it stands still for the ropes to be untied",
+     "Work"
+    ],
+    [
+     "Nature",
+     "holds fresh green leaves in front of it and unties the box",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Cracked salt plain",
+    "Last blue pool"
+   ],
+   "after": "It looks out of its shell and chews, with two loose ropes hanging down and no box on its back."
+  },
+  {
+   "name": "Sand sailor",
+   "concept": "A wolfkin woman in goggles, sitting on her little ship on wheels, its broken wheel in her hands and its sail hanging down.",
+   "kind": "person",
+   "skills": [
+    [
+     "Crafting",
+     "mends the broken wheel with new spokes",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "offers her command of the company's next wagon",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Cracked salt plain",
+    "Jetty over dry land"
+   ],
+   "after": "She stands on her little ship with her goggles pushed up, laughing and waving a packed travel bag."
+  },
+  {
+   "name": "Man selling thimbles of water",
+   "concept": "A man in fine silk robes, sitting in the shade of a boulder beside a barrel and selling water by the thimble.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps around the boulder and snaps a chain on him from behind",
+     "Walk"
+    ],
+    [
+     "Negotiation",
+     "orders a hundred thimbles, and chains him while he counts them out",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Yard of water tanks",
+    "Camp under a ship"
+   ],
+   "after": "He sits chained to the boulder by his waist and both wrists, a thimble stuck on the tip of his nose.",
+   "classic": "chained to a boulder"
+  },
+  {
+   "name": "Giant whale rib",
+   "concept": "A single whale rib standing in the ground, twice as high as a person, curved and as white as ivory.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "digs it out of the hard ground with a pickaxe",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "saws it off just above the ground",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Whale herd skeletons",
+    "Dry sea trench"
+   ],
+   "after": "Only a short white stump is left in the ground.",
+   "classic": "whale bone"
+  },
+  {
+   "name": "Barrel of ship's biscuits",
+   "concept": "An open barrel full of ship's biscuits as hard as stone, dry and good for another hundred years.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "bakes them again with a little water and packs them up",
+     "Work"
+    ],
+    [
+     "Survival",
+     "knocks the worms out of them and packs them in bags",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Wreck in the salt",
+    "Camp under a ship"
+   ],
+   "after": "The barrel is empty except for one biscuit with a broken tooth in it."
+  },
+  {
+   "name": "Stone mermaid's sapphire",
+   "concept": "A stone mermaid holding out her hand, with a big blue sapphire in it like the very last drop of water.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows the old custom, pours water over her hand, and her fingers open",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "wakes the kindness in the statue with a holy light, and her fingers open",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Last blue pool",
+    "White dead reef"
+   ],
+   "after": "The stone mermaid holds out her flat, empty hand."
+  },
+  {
+   "name": "Shell full of rain water",
+   "concept": "A giant pink sea shell lying with its opening upwards like a bathtub, full of cool, clear rain water.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "washes everyone's wounds and burns with the clean water",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "makes everyone drink slowly and cool their heads",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "White dead reef",
+    "Jetty over dry land"
+   ],
+   "after": "The giant shell is dry and empty.",
+   "classic": "giant shell"
+  },
+  {
+   "name": "Merfolk's water cart",
+   "concept": "A huge barrel on wheels, full of the sea water with which the merfolk keep their gills wet, closed by a thick cork.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the cork out from far away",
+     "Attack"
+    ],
+    [
+     "Roguery",
+     "pulls the cork out while nobody is looking",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Yard of water tanks",
+    "Last blue pool"
+   ],
+   "after": "The hole where the cork was is open, and the last few drops fall out of the empty barrel."
+  },
+  {
+   "name": "Swollen dead whale",
+   "concept": "A small dead whale lying in the sun, blown up as round and tight as a balloon and about to burst.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "lets the bad air out slowly through a thin pipe",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "pours in a powder that eats up the bad air",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Last blue pool",
+    "Whale herd skeletons"
+   ],
+   "after": "The whale lies there flat and wrinkled like an empty sack."
+  },
+  {
+   "name": "Watchman in a bathtub",
+   "concept": "A merman guard in a wooden bathtub full of water, a helmet on his head and one hand on the rope of an alarm bell.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "sings him sad old songs of the sea until he forgets the bell",
+     "Work"
+    ],
+    [
+     "Magic",
+     "lets a warm little rain fall into his tub until he forgets the bell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Yard of water tanks",
+    "Fleet on dry land"
+   ],
+   "after": "He lies back in the tub with a happy sigh, his eyes closed, and the rope hangs loose."
+  },
+  {
+   "name": "Sunburnt sharkman",
+   "concept": "A huge sharkman burnt as red as a lobster, sitting on a rock with raised fists, angry at everyone who comes near him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "rubs a cool ointment on his burnt skin",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "mixes him a cooling white cream",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Fleet on dry land",
+    "Camp under a ship"
+   ],
+   "after": "He sits on his rock, white with cream from his nose to his toes, and smiles with all his teeth."
+  },
+  {
+   "name": "Heap of hooked anchors",
+   "concept": "A heap of giant rusty anchors, higher than a person and all hooked into each other, blocking the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts through the hooks that hold them together",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "unhooks them one by one and drags them aside",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Fleet on dry land",
+    "Wreck in the salt",
+    "Dry sea trench"
+   ],
+   "after": "The anchors lie in two heaps, with a wide free way between them."
+  }
+ ]
+}

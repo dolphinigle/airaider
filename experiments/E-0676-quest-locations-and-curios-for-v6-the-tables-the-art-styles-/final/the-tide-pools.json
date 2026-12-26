@@ -1,0 +1,459 @@
+{
+ "location": "The tide pools",
+ "enemy": "Slimes",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "Fishing boat cove",
+   "concept": "A pebble cove with bright fishing boats pulled up in a row in front of low green cliffs.",
+   "ground": "Small flat pebbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bright jelly pools",
+   "concept": "A wide shelf of dark rock at low tide, with hundreds of round pools full of jelly in bright colours.",
+   "ground": "Flat dark rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "tide pools"
+  },
+  {
+   "name": "Mussel rocks",
+   "concept": "Huge black boulders covered all over with blue mussels, with orange jelly shining in the cracks between them.",
+   "ground": "Wet hard sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Blowing rocks",
+   "concept": "A rocky terrace full of holes, with tall jets of sea spray and pink foam shooting out of them.",
+   "ground": "Flat wet rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Seaweed curtains",
+   "concept": "High leaning rocks, with green and red seaweed hanging down from them like long curtains.",
+   "ground": "Firm rippled sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Boat full of jelly",
+   "concept": "A big fishing boat stuck high between two rocks, with yellow jelly bulging out of every hatch and window.",
+   "ground": "Coarse grey sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Shell hills",
+   "concept": "White hills made of millions of sea shells, with the masts of old boats sticking out of them.",
+   "ground": "Crushed white shells",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cave of glowing pools",
+   "concept": "A low sea cave full of small glowing pools, their green and violet light dancing on the roof.",
+   "ground": "Smooth rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bathing huts",
+   "concept": "A row of small striped bathing huts on wheels, standing in front of pale sand dunes.",
+   "ground": "Dry pale sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Oyster farm",
+   "concept": "Long rows of flat oyster baskets on wooden legs, with narrow plank walks between them and shallow green water below.",
+   "ground": "A broad plank walkway",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant round pool",
+   "concept": "An enormous round pool between tall black stone columns, its jelly shining in rings of blue, green and gold.",
+   "ground": "A broad rocky rim",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Ship in the jelly",
+   "concept": "A hill of clear blue jelly on the bare sea bed, with a whole sailing ship stuck inside it.",
+   "ground": "Hard wet sea bed",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Seal on money sack",
+   "concept": "A fat grey seal lying on a burst sack of gold coins as if it were a cushion.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "throws it fish until it rolls over",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "juggles for it until it rolls over with delight",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Boat full of jelly",
+    "Shell hills"
+   ],
+   "after": "The seal lies on its back with a happy face, the flat, empty sack beneath it."
+  },
+  {
+   "name": "Slime in diving helmet",
+   "concept": "An old brass diving helmet standing on a small locked box, with a yellow slime stuck inside and looking out of its round window.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Crafting",
+     "unscrews the round window, and the slime slips out",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "pours in soapy water until the slime slides out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Boat full of jelly",
+    "Fishing boat cove"
+   ],
+   "after": "The yellow slime sits happily beside the empty helmet, and the box is gone."
+  },
+  {
+   "name": "Stung pearl diver",
+   "concept": "A dragonkin man in short trousers, sitting on a rock with red jellyfish stings all over his arm and leg.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "pulls out the stings and bandages him",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "lays warm healing hands on the burns, then bandages him",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Bright jelly pools",
+    "Oyster farm"
+   ],
+   "after": "He sits there with a grin and a thumb up, clean white bandages around his arm and leg."
+  },
+  {
+   "name": "Slime poacher",
+   "concept": "A wolfkin man in high boots with a big fishing net, kneeling beside a bucket with three sad little slimes in it.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "asks how such a net works, and he shows it on himself",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars so loudly that he stumbles into his own net",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Bright jelly pools",
+    "Bathing huts"
+   ],
+   "after": "He kneels there wrapped tightly in his own net, his hands bound and his face sour, and the bucket is empty.",
+   "classic": "wrapped in a net"
+  },
+  {
+   "name": "Boulder of blue amber",
+   "concept": "A boulder of clear blue amber, washed up by a storm, with tiny shells and starfish shining inside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "splits it with a few careful blows",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the lines where amber breaks cleanly, and taps along them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Mussel rocks",
+    "Shell hills"
+   ],
+   "after": "Only the rough grey foot of the boulder is left, with a few blue splinters on it."
+  },
+  {
+   "name": "Sledge of oysters",
+   "concept": "A wooden sledge with four big baskets full of fresh oysters on it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "sorts out the fresh ones and packs them in salt",
+     "Work"
+    ],
+    [
+     "Survival",
+     "packs them in wet seaweed, so that they stay fresh",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Oyster farm",
+    "Fishing boat cove"
+   ],
+   "after": "The four baskets on the sledge are empty, with one open shell in front."
+  },
+  {
+   "name": "Giant clam with pearl",
+   "concept": "A giant clam standing wide open, with a small blue slime inside it, hugging a pearl as big as itself.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "plays catch with it until it throws the pearl over",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "makes the pearl vanish with a conjurer's trick, and it laughs",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Cave of glowing pools",
+    "Seaweed curtains"
+   ],
+   "after": "The small slime sits in the clam and giggles, and the pearl is gone.",
+   "classic": "giant clam with a pearl"
+  },
+  {
+   "name": "Canvas beach chairs",
+   "concept": "Three folding chairs of striped canvas under a big straw sunshade, with a jug of lemon water.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "bandages everyone and orders a long rest in the sun",
+     "Work, then all Rest"
+    ],
+    [
+     "Artistry",
+     "plays soft songs until everyone has slept well",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Bathing huts",
+    "Shell hills"
+   ],
+   "after": "The jug is empty, and one of the chairs has fallen over."
+  },
+  {
+   "name": "Rack of giant sponges",
+   "concept": "A wooden drying rack with six yellow sea sponges, each as big as a pillow.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews a strap on each, so that everyone can soak up slimes",
+     "Work"
+    ],
+    [
+     "Melee",
+     "shows everyone how to press a slime dry with one",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Fishing boat cove",
+    "Bathing huts"
+   ],
+   "after": "The drying rack is empty, with a few drops of water under it."
+  },
+  {
+   "name": "Slime full of urchins",
+   "concept": "A big green slime that has swallowed a heap of black sea urchins, shaking and shooting their spines all around.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Nature",
+     "lures the urchins out with fresh seaweed, which they love",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "knocks the urchins out of it one by one with blunt arrows",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Cave of glowing pools",
+    "Bright jelly pools"
+   ],
+   "after": "The green slime sits there clear and calm, the black urchins in a heap beside it."
+  },
+  {
+   "name": "Drumming crab",
+   "concept": "A giant crab beating an empty barrel with its claws like a drum, to call all the slimes.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Tailoring",
+     "sews thick rags around both its claws",
+     "Work"
+    ],
+    [
+     "Survival",
+     "ties rags around its claws, as crab fishers do",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Boat full of jelly",
+    "Blowing rocks"
+   ],
+   "after": "It sits behind its barrel with thick rags around both claws, and not a sound can be heard.",
+   "classic": "giant crab"
+  },
+  {
+   "name": "Boxing shrimp",
+   "concept": "A bright green and red shrimp as big as a person, with its two hard fists raised for a boxing match.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Melee",
+     "beats it in a fair boxing match",
+     "Attack"
+    ],
+    [
+     "Smithing",
+     "holds up an iron plate until it has punched itself tired",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Blowing rocks",
+    "Cave of glowing pools"
+   ],
+   "after": "It sits on the ground with its fists down and its long feelers drooping."
+  },
+  {
+   "name": "Stranded jellyfish",
+   "concept": "A giant violet jellyfish, higher than a person, stranded between two rocks and blocking the way.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Athletics",
+     "rolls it back into the sea",
+     "Work"
+    ],
+    [
+     "Magic",
+     "carries it back into the sea with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Blowing rocks",
+    "Seaweed curtains",
+    "Mussel rocks"
+   ],
+   "after": "The two wet rocks stand alone, with a free way between them."
+  }
+ ]
+}

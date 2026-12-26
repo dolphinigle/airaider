@@ -1,0 +1,186 @@
+location: The spirit tree
+enemy: Spirits
+land: Otherworld
+rooms:
+- name: Roots like hills
+  concept: The foot of a tree as wide as a mountain, its roots like green hills with a small path winding between them.
+  ground: Soft grassy earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bark stairway
+  concept: A wall of brown bark like an endless cliff, with a long winding stairway cut into it and small lanterns along the steps.
+  ground: A broad ledge of bark
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hollow trunk hall
+  concept: The hollow inside of the giant trunk, with wooden balconies and paper lamps running round and round its wall into the dark above.
+  ground: Smooth bare wood
+  cover: indoors
+  holds: [fight, curio]
+  classic: giant hollow tree
+- name: Broad branch road
+  concept: A mighty branch as broad as a road, with little wooden shrines along it, and only sky and other branches beyond.
+  ground: Flat mossy bark
+  cover: outdoors
+  holds: [fight, curio]
+  classic: branch of the world tree
+- name: Bridge between branches
+  concept: A long, sagging bridge of ropes and woven leaves between two giant branches, over a deep blue nothing.
+  ground: Flat wood of a branch
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hanging round houses
+  concept: A cluster of round wicker houses hanging from a high branch like fruit, with rope ladders and glowing little windows.
+  ground: A platform of planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Pool in the fork
+  concept: A round, clear rain pool in the fork of two giant branches, with white water lilies and small ferns around it.
+  ground: Wet springy moss
+  cover: outdoors
+  holds: [fight, curio]
+- name: Green leaf tunnel
+  concept: A tunnel of overlapping leaves as big as sails, bright green with the sunlight shining through them.
+  ground: Smooth green bark
+  cover: half covered
+  holds: [fight, curio]
+- name: Knothole shrine
+  concept: A small round room in a knothole, its curved wooden walls full of candles, carved animals and strings of beads.
+  ground: Polished round floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: White blossom branches
+  concept: The outer branches of the tree, hidden in clouds of white blossom, with petals drifting through the air.
+  ground: Bark under white petals
+  cover: outdoors
+  holds: [fight, curio]
+- name: Glowing heartwood
+  concept: A deep round chamber in the middle of the trunk, its walls of golden wood glowing from within, ring behind ring.
+  ground: Flat golden wood
+  cover: indoors
+  holds: [fight, boss]
+- name: Crown above the clouds
+  concept: The very top of the tree, a wide platform of woven branches in a ring of shining silver leaves, above a sea of clouds.
+  ground: Tightly woven branches
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Man afraid of heights
+  concept: A big, muscular wolfkin man clinging to a stout wooden post with arms and legs, his eyes squeezed shut.
+  kind: person
+  skills:
+  - [Leadership, "talks him through it calmly, one breath after the other", Talk]
+  - [Doctor, gives him calming drops against dizziness, Work]
+  holds: [recruit]
+  rooms: [Broad branch road, Bridge between branches]
+  after: He stands beside the post with open eyes and a proud grin, both thumbs up.
+- name: Songbird catcher
+  concept: An elf man in a green hat, crouching with a whistle under a big wicker birdcage that hangs from a bent pole as a trap.
+  kind: person
+  skills:
+  - [Ranged, "shoots through the cord, and the cage drops over his own head", Attack]
+  - [Intimidation, "roars so loudly that he jumps up, right into his own cage", Angry]
+  holds: [captive]
+  rooms: [Green leaf tunnel, White blossom branches]
+  after: He kneels under the bare pole with a sour face, his wrists roped together and the birdcage over his head.
+- name: Leaf full of coins
+  concept: A giant curled leaf on a thick stalk, bent low under the gold coins that pilgrims have thrown into it.
+  kind: thing
+  skills:
+  - [Nature, "strokes the stalk until the leaf uncurls and pours the coins out", Work]
+  - [Athletics, bends the stalk down and shakes the coins out, Work]
+  holds: [gold]
+  rooms: [Broad branch road, Green leaf tunnel]
+  after: The leaf stands straight up on its stalk, flat and empty.
+- name: Bird on a box
+  concept: A fat blue bird as big as a goose, brooding on a small locked box in a nest of straw.
+  kind: animal
+  skills:
+  - [Animal Handling, strokes her feathers and lifts her while the box is pulled out, Work]
+  - [Roguery, slips the box out from under her so softly that she notices nothing, Walk]
+  holds: [loot box]
+  rooms: [Hanging round houses, White blossom branches]
+  after: She sits flat in the straw with a puzzled look, and the box is gone.
+- name: Giant drop of amber
+  concept: A drop of golden amber as tall as a person, hardened on a stump of bark, with a warm light inside it.
+  kind: thing
+  skills:
+  - [Mining, breaks the amber off in big pieces with a pickaxe, Work]
+  - [Alchemy, softens it with hot oil and cuts it into blocks, Work]
+  holds: [material]
+  rooms: [Bark stairway, Hollow trunk hall]
+  after: Only the stump of bark is left, with a few golden crumbs on it.
+- name: Burst wool pod
+  concept: A brown seed pod as tall as a person, burst open down its front, with soft white wool swelling out of it.
+  kind: thing
+  skills:
+  - [Tailoring, picks the seeds out and winds the wool into thick balls, Work]
+  - [Survival, stuffs the wool into sacks until not one more flake fits, Work]
+  holds: [goods]
+  rooms: [Bridge between branches, White blossom branches]
+  after: The brown pod stands open and empty, with a few white flakes on its edges.
+- name: Magpie's shiny nest
+  concept: A big magpie in a round nest full of spoons, keys and buttons, with a golden crown set with jewels among them.
+  kind: animal
+  skills:
+  - [Smithing, polishes a spoon until it outshines the crown and swaps them, Work]
+  - [Magic, "makes a plain spoon glitter like a star, and she gives up the crown for it", Attack]
+  holds: [valuable item]
+  rooms: [Hanging round houses, Knothole shrine]
+  after: She sits in her nest with a glittering spoon in her beak, and the crown is gone.
+  classic: magpie's nest of shiny things
+- name: Small tree of life
+  concept: A small white tree in a ring of mossy stones, with silver leaves and round fruits that glow warm and red.
+  kind: thing
+  skills:
+  - [Spirit, "thanks the tree, and gives everyone one of its healing fruits", "Work, then all Rest"]
+  - [Cooking, presses a sweet healing juice for everyone from its fruits, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Pool in the fork, Knothole shrine]
+  after: The little tree still has its silver leaves, but no fruit and no glow.
+  classic: tree of life
+- name: Tub of sticky sap
+  concept: A wooden tub full of thick golden tree sap, long strings of it stretching from a stick that stands in it.
+  kind: thing
+  skills:
+  - [Crafting, spreads it over the way ahead as a trap for heavy feet, Work]
+  - [Alchemy, thickens it into a glue that holds even spirits fast, Work]
+  holds: [next fight easier]
+  rooms: [Bark stairway, Hollow trunk hall]
+  after: The tub is scraped clean, with the stick lying across it.
+- name: Swollen sap knot
+  concept: A fat knot of wood as high as a person's chest, swollen like a balloon, with boiling sap hissing out of its cracks.
+  kind: thing
+  skills:
+  - [Doctor, "pricks it like a boil, puts a small pipe in and lets it drain", Work]
+  - [Smithing, hammers an iron pipe in and lets the pressure out slowly, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Roots like hills, Pool in the fork]
+  after: The knot is small and wrinkled, with the last drop falling from a little pipe in its side.
+- name: Drumming woodpecker
+  concept: A huge woodpecker with a red head on a dead hollow stump, hammering an alarm that the whole tree can hear.
+  kind: animal
+  skills:
+  - [Tailoring, ties a thick cushion of moss tightly around the stump, Work]
+  - [Nature, lets a thick cushion of moss grow all around the stump, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Roots like hills, Broad branch road]
+  after: The stump is wrapped in thick green moss, and the woodpecker looks at it in silence, quite puzzled.
+- name: Giant squirrel
+  concept: A red squirrel as big as a bear, standing up over a heap of nutshells with bared teeth and raised claws.
+  kind: animal
+  skills:
+  - [Survival, finds a buried nut and rolls it over with a stick, Work]
+  - [Animal Handling, holds out a nut on an open hand and waits quietly, Work]
+  holds: ["danger: one injury"]
+  rooms: [Roots like hills, Hollow trunk hall]
+  after: It sits on the heap of nutshells with fat cheeks, nibbling at a big nut.
+- name: Door with a leaf lock
+  concept: A round wooden door in a thick ring of living roots, with a hollow in the shape of a leaf where the lock should be.
+  kind: thing
+  skills:
+  - [Lore, "knows which leaf belongs there and lays it in the hollow", Work]
+  - [Artistry, carves a wooden leaf that fits exactly, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Bark stairway, Knothole shrine, Bridge between branches]
+  after: The round door stands wide open in its ring of roots, a leaf shining in its lock.

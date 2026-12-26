@@ -1,0 +1,186 @@
+location: The slime castle
+enemy: Slimes
+land: Stronghold
+rooms:
+- name: Jelly moat
+  concept: An old grey castle behind a wide moat of green jelly, with a long wooden drawbridge leading over it to the gate.
+  ground: A flat grassy bank
+  cover: outdoors
+  holds: [fight, curio]
+  classic: moat and drawbridge seen from the bank
+- name: Dripping gateway
+  concept: A long vaulted gateway with two iron gates, slime dripping through the round holes in its roof.
+  ground: Worn cobbles
+  cover: half covered
+  holds: [fight, curio]
+- name: Bulging castle yard
+  concept: A square castle yard with green jelly swelling out of every window like dough.
+  ground: Old paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Larder of hanging hams
+  concept: A cool vaulted larder with rows of hams and sausages hanging from its beams, green jelly squeezing in under the roof.
+  ground: Cold stone slabs
+  cover: indoors
+  holds: [fight, curio]
+  classic: larder with hanging hams
+- name: Kitchen of copper moulds
+  concept: A big castle kitchen with hundreds of shining copper pudding moulds on its walls and a long stone table.
+  ground: Red floor tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Row of castle toilets
+  concept: A narrow stone room with a long wooden bench full of round holes, green jelly bulging up out of each one.
+  ground: Swept stone floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Overfull dungeon
+  concept: A dark dungeon corridor with a row of barred cells, each stuffed up to its roof with glowing green jelly.
+  ground: Old straw
+  cover: indoors
+  holds: [fight, curio]
+- name: Rusty armoury
+  concept: A long armoury where every sword, shield and suit of armour on the walls has rusted red and thin.
+  ground: Rust-stained boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Soggy royal bedroom
+  concept: A royal bedroom with a huge four-poster bed, its velvet roof hanging down heavy with green jelly.
+  ground: Faded red carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Slimy castle wall
+  concept: The top of the castle wall, with thick green jelly running down through its gaps and wide hills far below.
+  ground: A broad stone walkway
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sagging feast hall
+  concept: A great hall with a long table set for a feast, green jelly sagging through its painted ceiling like a heavy cloud.
+  ground: Broad oak boards
+  cover: indoors
+  holds: [fight, boss]
+- name: Throne in the jelly
+  concept: A high throne hall, its whole back filled by a wall of glowing jelly with the throne and banners stuck inside.
+  ground: Dark polished marble
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: King's toilet chair
+  concept: A royal wooden toilet chair with velvet arms, gold coins peeping out from under its closed lid.
+  kind: thing
+  skills:
+  - [Lore, "knows where old kings hid their gold, and lifts out the false pot", Work]
+  - [Doctor, "is disgusted by nothing, puts on gloves and reaches in", Work]
+  holds: [gold]
+  rooms: [Row of castle toilets, Soggy royal bedroom]
+  after: The lid is open, and the pot inside is empty.
+- name: Jelly castle with box
+  concept: A red dessert jelly in the shape of a castle, as high as a person's chest, with a small box in its middle.
+  kind: thing
+  skills:
+  - [Cooking, cuts the box out with a hot knife, Work]
+  - [Melee, slices the jelly in two with one stroke, Attack]
+  holds: [loot box]
+  rooms: [Kitchen of copper moulds, Larder of hanging hams]
+  after: The red jelly castle is cut in two halves, and the box is gone.
+- name: Castle maid with mop
+  concept: An elf woman in a maid's dress and a soldier's helmet, leaning on her mop, tired from fighting the slimes alone.
+  kind: person
+  skills:
+  - [Leadership, praises her courage and gives her a place in the squad, Talk]
+  - [Negotiation, promises her that she will never have to scrub a floor again, Talk]
+  holds: [recruit]
+  rooms: [Bulging castle yard, Kitchen of copper moulds]
+  after: She salutes with a big grin, her mop over her shoulder like a spear.
+- name: Slime trainer
+  concept: An orc man in a red circus coat, holding a hoop for slimes to jump through, his feet up on the open castle stocks.
+  kind: person
+  skills:
+  - [Roguery, creeps up and snaps the stocks shut around his ankles, Walk]
+  - [Leadership, "gives the order like a ringmaster, and he locks his own feet in", Talk]
+  holds: [captive]
+  rooms: [Jelly moat, Bulging castle yard]
+  after: He sits with both feet locked in the stocks, his hands roped together and his own hoop around his neck.
+- name: Silver mail in jelly
+  concept: A shirt of fine silver mail, floating in a tall block of hard, clear green jelly.
+  kind: thing
+  skills:
+  - [Smithing, cracks the jelly with a hammer and shakes the mail free, Work]
+  - [Alchemy, melts the jelly with a hot blue potion and lifts the mail out, Work]
+  holds: [material]
+  rooms: [Rusty armoury, Overfull dungeon]
+  after: Only a low heap of dull green jelly is left, and the silver mail is gone.
+- name: Geese on hay cart
+  concept: Six fat white castle geese crowded together on top of a hay cart, afraid of the jelly.
+  kind: animal
+  skills:
+  - [Animal Handling, lures them into baskets with a handful of grain, Work]
+  - [Survival, "ties up the leader, and all the others follow", Work]
+  holds: [goods]
+  rooms: [Jelly moat, Slimy castle wall]
+  after: Only flat hay and a few white feathers are left on the cart.
+- name: Slime with a crown
+  concept: A small green slime on a velvet footstool, wearing a king's golden crown that is far too big for it.
+  kind: animal
+  skills:
+  - [Artistry, folds and paints it a small red crown of paper, Work]
+  - [Tailoring, sews it a small red crown of felt, Work]
+  holds: [valuable item]
+  rooms: [Soggy royal bedroom, Slimy castle wall]
+  after: It proudly wears a small red crown that fits, and the golden one is gone.
+- name: Warm healing slime
+  concept: A big white slime in a copper bathtub, softly glowing, warm and smiling at everybody.
+  kind: animal
+  skills:
+  - [Doctor, "rests everyone's hurt arms and legs in its warm jelly", Work]
+  - [Nature, "feeds it healing herbs, and everyone leans on it", Work]
+  holds: [heals the squad]
+  rooms: [Soggy royal bedroom, Row of castle toilets]
+  after: It dozes in its bathtub with a contented smile, and its glow has gone out.
+- name: Tub of goose fat
+  concept: A wooden tub full of white goose fat, with a big wooden spoon stuck in it.
+  kind: thing
+  skills:
+  - [Survival, "rubs everyone with it, so that no slime can hold them", Work]
+  - [Smithing, "greases every shield and armour, so that slimes slide off", Work]
+  holds: [next fight easier]
+  rooms: [Larder of hanging hams, Kitchen of copper moulds]
+  after: The tub is scraped clean, and the spoon lies in it.
+- name: Swollen suit of armour
+  concept: A suit of armour blown up as round as a ball by the jelly inside it, its rivets about to fly off.
+  kind: thing
+  skills:
+  - [Tailoring, "cuts the straps one by one, so that the jelly runs out slowly", Work]
+  - [Ranged, "shoots the helmet off, so that the jelly can get out", Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Rusty armoury, Dripping gateway]
+  after: The empty armour sits in a heap of green jelly, its helmet beside it.
+- name: Helmet-eating beast
+  concept: A scaly beast with long feelers, munching on a heap of helmets and looking greedily at the squad's swords.
+  kind: animal
+  skills:
+  - [Mining, gives it a big lump of iron ore to gnaw on, Work]
+  - [Animal Handling, tosses it old horseshoes until it is full, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Dripping gateway, Slimy castle wall]
+  after: It lies there with a round belly and closed eyes, the last helmet between its paws.
+  classic: rust monster (a beast that eats iron)
+- name: Well with jelly hand
+  concept: A round stone well with a giant green jelly hand reaching out of it and feeling around for somebody.
+  kind: thing
+  skills:
+  - [Spirit, drives the hand down with holy light and shuts the lid, Attack]
+  - [Athletics, wrestles the hand down and slams the lid on it, Work]
+  holds: ["danger: one injury"]
+  rooms: [Bulging castle yard, Overfull dungeon]
+  after: A heavy wooden lid lies on the well, with a big stone on top.
+- name: Drawbridge with a winch
+  concept: A small wooden drawbridge pulled up between two stone posts and blocking the way, a rusty winch at its side.
+  kind: thing
+  skills:
+  - [Crafting, mends the winch and lets the bridge down, Work]
+  - [Magic, turns the winch with a spell until the bridge is down, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Dripping gateway, Slimy castle wall, Bulging castle yard]
+  after: The bridge lies flat between its two posts, and everyone can walk over it.
+  classic: drawbridge winch

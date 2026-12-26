@@ -1,0 +1,464 @@
+{
+ "location": "The giants' castle",
+ "enemy": "Tribesmen",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Giants' castle steps",
+   "concept": "The ruined front of a castle as big as a mountain, each of its steps higher than a person, with ladders leaning on them.",
+   "ground": "Huge cracked slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giants' front door",
+   "concept": "A rotten wooden door as high as a tower, standing a little open, its iron nails as big as shields.",
+   "ground": "A dusty stone doorstep",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mouse tunnel",
+   "concept": "A long tunnel gnawed right through a castle wall, between bricks as big as wagons, with torches along it.",
+   "ground": "Crumbled flat mortar",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Huts under the table",
+   "concept": "A dim hall where painted hide huts stand between the legs of a table as high as a house.",
+   "ground": "Dusty floor tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant's kitchen",
+   "concept": "A kitchen for giants, with black pots as big as houses on the stove and ladles hanging like tree trunks.",
+   "ground": "Greasy stone tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "giant's kitchen"
+  },
+  {
+   "name": "Giant's table top",
+   "concept": "A wooden table top as wide as a field, with plates like ponds, a mouldy loaf like a hill and a candlestick like a tower.",
+   "ground": "Scratched dark boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "giant's table top"
+  },
+  {
+   "name": "Boot houses",
+   "concept": "Two giant leather boots with doors, windows and smoking chimneys, standing below a broken chair.",
+   "ground": "Dusty floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant's sewing corner",
+   "concept": "A corner with balls of wool as big as houses, knitting needles like masts and a pair of scissors like a gate.",
+   "ground": "A faded red carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant's bedroom",
+   "concept": "A giant bed under a hole in the roof, its patchwork blanket hanging down like a hillside, with ladders going up.",
+   "ground": "Worn wide floorboards",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant's window sill",
+   "concept": "A broad stone window sill with a flower pot as big as a house, and a broken window open to the mountains.",
+   "ground": "Weathered grey stone",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Roofless throne hall",
+   "concept": "A ruined hall under the open sky, with a stone throne as high as a tower and the tribe's banners on its legs.",
+   "ground": "Broad broken slabs",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Fireplace camp",
+   "concept": "A fireplace as big as a church, with whole trees burning in it and the chief's painted tents on both sides.",
+   "ground": "Old flat ash",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Giant's purse",
+   "concept": "A giant's leather purse set up like a tent, with one gold coin as big as a cartwheel for its door.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the coin into pieces with hammer and chisel",
+     "Work"
+    ],
+    [
+     "Mining",
+     "breaks the coin up with a pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Boot houses",
+    "Huts under the table"
+   ],
+   "after": "The leather purse stands there like a tent without a door.",
+   "classic": "giant's purse"
+  },
+  {
+   "name": "Giant's nutcracker",
+   "concept": "An iron nutcracker as high as a person, with a small box squeezed tightly between its jaws.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "hammers its rusty screw loose",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "eats the rust off its screw with acid, and the jaws fall open",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Giant's kitchen",
+    "Giant's table top"
+   ],
+   "after": "The jaws of the nutcracker stand open, and the box is gone."
+  },
+  {
+   "name": "Woman under a glass",
+   "concept": "A tall warrior woman sitting locked up under a giant's upturned drinking glass, both hands flat against it.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "sings one high note until the glass bursts",
+     "Work"
+    ],
+    [
+     "Melee",
+     "smashes the glass with a hammer",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Giant's table top",
+    "Giant's window sill"
+   ],
+   "after": "She stands laughing in a ring of broken glass and stretches her arms."
+  },
+  {
+   "name": "Giant ring thief",
+   "concept": "A sweating elf man in dark clothes, leaning on a giant's golden ring that reaches up to his belt.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at him until he climbs into the ring himself",
+     "Angry"
+    ],
+    [
+     "Athletics",
+     "lifts the ring and drops it over his shoulders",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Mouse tunnel",
+    "Giant's bedroom"
+   ],
+   "after": "He stands there with a sour face, the golden ring jammed tight around his arms and chest, his wrists roped."
+  },
+  {
+   "name": "Giant's hairbrush",
+   "concept": "A giant's hairbrush as long as a boat, lying on its back, full of red hairs as strong as wire.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "winds the hairs up like thread",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "combs the hairs out with a rake",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Giant's bedroom",
+    "Boot houses"
+   ],
+   "after": "The hairbrush has only its clean bristles left."
+  },
+  {
+   "name": "Giant's thread spool",
+   "concept": "A wooden spool as high as a person, wound full of blue thread as thick as rope.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "cuts the thread into good long ropes",
+     "Work"
+    ],
+    [
+     "Survival",
+     "winds the thread off into coils over the shoulder",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Giant's sewing corner",
+    "Mouse tunnel"
+   ],
+   "after": "The spool is bare wood, without any thread."
+  },
+  {
+   "name": "Giant's earring",
+   "concept": "A giant's golden earring hanging on a wooden stand, with a sparkling diamond as big as a head.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "bends the little claws open and takes the diamond out",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes the diamond float out of the gold",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Huts under the table",
+    "Giant's window sill"
+   ],
+   "after": "The earring hangs on its stand, with an empty hole where the diamond was."
+  },
+  {
+   "name": "Soup in a giant's cup",
+   "concept": "A giant's dented tin cup over a big fire, boiling with thick soup, with a ladder leaning on it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "adds salt and onions and fills a bowl for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "boils healing roots in it and fills a bowl for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Huts under the table",
+    "Giant's kitchen"
+   ],
+   "after": "The cup is empty, and the fire under it has gone out.",
+   "classic": "boiling pot"
+  },
+  {
+   "name": "Giant's pincushion",
+   "concept": "A red velvet pincushion as big as a barrel, stuck full of steel pins as long as spears.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "pulls the pins out and shows everyone how to fight with one",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "knows a good pin, and gives everyone one of the sharpest",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Giant's sewing corner",
+    "Boot houses"
+   ],
+   "after": "The red cushion is full of little holes, with no pin left in it."
+  },
+  {
+   "name": "Leaning giant's candle",
+   "concept": "A burning giant's candle, twice as high as a person, leaning far over and dripping hot wax on all sides.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the burning wick off",
+     "Attack"
+    ],
+    [
+     "Survival",
+     "throws a wet hide over the flame",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Giant's table top",
+    "Giants' front door"
+   ],
+   "after": "The candle is out, and all its wax is hard and white."
+  },
+  {
+   "name": "Cook with a giant's lid",
+   "concept": "A stout, cheerful man beating with a club on a giant's pot lid that hangs in a frame, to call the tribe to dinner.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "tastes the dinner and tells him that it needs another hour",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "asks him for his best recipe, and he forgets the lid",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "tells him like a chief that today everybody eats later",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Giants' front door",
+    "Giant's kitchen"
+   ],
+   "after": "He leans on the frame with folded arms, and the club lies on the ground."
+  },
+  {
+   "name": "Clothes peg trap",
+   "concept": "A giant's clothes peg as long as a person, its jaws held open by one thin stick, with a ham lying between them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "builds a thick wedge between the jaws",
+     "Work"
+    ],
+    [
+     "Mining",
+     "hammers a thick wedge between the jaws",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Mouse tunnel",
+    "Giants' castle steps"
+   ],
+   "after": "A thick wedge holds the jaws open for good, and the ham is gone."
+  },
+  {
+   "name": "Giant's cork",
+   "concept": "A stone archway stopped up with a giant's bottle cork, higher than a person.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "runs at it with one shoulder until it pops out",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "stuffs fizzing powder into the cracks, and it pops out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Giants' castle steps",
+    "Giants' front door",
+    "Mouse tunnel"
+   ],
+   "after": "The archway is open, and the cork lies on its side behind it."
+  }
+ ]
+}

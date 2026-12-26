@@ -1,0 +1,459 @@
+{
+ "location": "The drowned temple",
+ "enemy": "Mermen",
+ "land": "Sanctum",
+ "rooms": [
+  {
+   "name": "Stairs out of the sea",
+   "concept": "Very wide marble stairs rising out of blue waves towards a white temple, with starfish and shells on every step.",
+   "ground": "A broad marble landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Coral-grown temple front",
+   "concept": "A row of tall marble columns overgrown with pink and orange coral, under a gable full of carved sea horses.",
+   "ground": "Smooth white marble",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tide-washed pillar hall",
+   "concept": "A very long hall between two rows of columns, its middle one shining sheet of shallow sea water.",
+   "ground": "A raised marble edge",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fish mosaic passage",
+   "concept": "A long low passage whose walls and vault are covered with golden and blue mosaic fish, all swimming the same way.",
+   "ground": "Small blue tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Chapel of model ships",
+   "concept": "A small white chapel with hundreds of little wooden ships hanging from its dome, given by sailors who came home.",
+   "ground": "Plain grey marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Murmuring shell room",
+   "concept": "A round room with giant sea shells built into its walls from top to bottom, their pink mouths all open.",
+   "ground": "Polished pink stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fish offering kitchen",
+   "concept": "A vaulted kitchen with long stone tables, silver dishes, hooks and a great smoking hearth, where the god's dinner is made.",
+   "ground": "Scrubbed stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Waterfall stairwell",
+   "concept": "A deep round stairwell with a stair along its wall and sea water falling down through the middle of it.",
+   "ground": "A wide wet landing",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sunlit broken dome",
+   "concept": "A round hall under a broken dome, with one column of sunlight falling on a pool full of bright corals.",
+   "ground": "Cracked round paving",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Shell tombs",
+   "concept": "A dim vault with rows of niches in its walls, each closed by one big white shell and lit by a small blue lamp.",
+   "ground": "Smooth dark marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sea god's hall",
+   "concept": "A gigantic hall around the marble statue of a bearded sea god, with the tide washing around his knees.",
+   "ground": "Broad marble slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Altar of the standing tide",
+   "concept": "A vast domed hall where the sea stands upright in a ring, like a wall of blue glass, around a white coral altar.",
+   "ground": "A white marble circle",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Monk with a collection net",
+   "concept": "A bald merman monk asleep on a stool, a long pole in his arms with a net bag full of gold coins at its end.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and empties the net without waking him",
+     "Walk"
+    ],
+    [
+     "Tailoring",
+     "snips open one seam of the net, and all the coins run out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Stairs out of the sea",
+    "Tide-washed pillar hall"
+   ],
+   "after": "He sleeps on with a smile, and the net bag hangs down from its pole, empty."
+  },
+  {
+   "name": "Shell organ",
+   "concept": "A small organ whose pipes are pointed sea shells, with a carved mermaid on top who holds a small locked box in her arms.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "finds the right tune by ear, and the mermaid opens her arms",
+     "Work"
+    ],
+    [
+     "Lore",
+     "reads the notes in the carvings and plays them, and the mermaid opens her arms",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Murmuring shell room",
+    "Chapel of model ships"
+   ],
+   "after": "The carved mermaid holds her arms wide open, and the box is gone.",
+   "classic": "musical puzzle"
+  },
+  {
+   "name": "Unwilling bridegroom",
+   "concept": "A handsome man in a wedding suit, chained to a stone block by one foot until a sea princess comes to marry him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "cuts through the chain with a chisel",
+     "Work"
+    ],
+    [
+     "Melee",
+     "breaks the chain with one stroke",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Coral-grown temple front",
+    "Sunlit broken dome"
+   ],
+   "after": "He stands on the stone block with his arms in the air, laughing, the broken chain at his feet and his tie undone."
+  },
+  {
+   "name": "Wine thief at a barrel",
+   "concept": "A catfolk man bent deep into a big barrel of temple wine, with only his back, his legs and his happy tail to be seen.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up behind him and tips him right in",
+     "Walk"
+    ],
+    [
+     "Athletics",
+     "takes him by the feet and drops him into the barrel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Fish offering kitchen",
+    "Stairs out of the sea"
+   ],
+   "after": "Only his sour face, his wet ears and his roped hands look out of the barrel, with red wine dripping from his nose.",
+   "classic": "in a barrel with the head out"
+  },
+  {
+   "name": "Wave of blue glass",
+   "concept": "A sea wave as high as a person that has turned to blue glass just as it was breaking, foam and all.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "knocks the blue glass off piece by piece with a small hammer",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "saws the wave into pieces and packs them in cloth",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Waterfall stairwell",
+    "Sunlit broken dome"
+   ],
+   "after": "Only the low foot of the wave is left, cut off flat."
+  },
+  {
+   "name": "Fish-shaped bread",
+   "concept": "A tall basket full of fresh golden loaves, each baked in the shape of a fish, for the pilgrims.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "picks the best loaves and wraps them while they are warm",
+     "Work"
+    ],
+    [
+     "Survival",
+     "slices and dries them over a fire, so that they keep for weeks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Fish offering kitchen",
+    "Chapel of model ships"
+   ],
+   "after": "The tall basket is empty except for crumbs and one bread fin."
+  },
+  {
+   "name": "Trident in a water ring",
+   "concept": "A silver trident floating upright above a small marble altar, in a fast spinning ring of water and lightning.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "stops the spinning ring with a spell and takes the trident",
+     "Attack"
+    ],
+    [
+     "Spirit",
+     "shows the sea god a pure heart, and the ring falls apart",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Fish mosaic passage",
+    "Shell tombs"
+   ],
+   "after": "The small altar is bare and wet, without the trident, the water or the lightning.",
+   "classic": "magic trident"
+  },
+  {
+   "name": "Merwoman with a healing bowl",
+   "concept": "A gentle merwoman in white robes, kneeling beside a bowl of softly glowing water, with bandages of seaweed on her arm.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "asks her kindly for help and leaves a gift for the temple",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "cleans the wounds, and she washes them with the glowing water",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Waterfall stairwell",
+    "Murmuring shell room"
+   ],
+   "after": "She kneels there smiling with folded hands, the bowl empty and the bandages used up."
+  },
+  {
+   "name": "Moon dial",
+   "concept": "A round marble dial on a pillar, with a silver moon as its pointer, standing at high tide over blue painted waves.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads the old signs and turns the moon, so that the sea leaves the merfolk on dry ground",
+     "Work"
+    ],
+    [
+     "Survival",
+     "knows the tides like an old sailor and turns the moon, and the merfolk lose their water",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Tide-washed pillar hall",
+    "Sunlit broken dome"
+   ],
+   "after": "The silver moon points straight down, to the painted sand and shells of low tide."
+  },
+  {
+   "name": "Storm in a bowl",
+   "concept": "A wide marble bowl on a pillar with a tiny black storm raging in it, throwing out lightning and hailstones.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "talks the little storm to sleep",
+     "Attack"
+    ],
+    [
+     "Alchemy",
+     "pours oil on the waves, as sailors do",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Fish mosaic passage",
+    "Waterfall stairwell"
+   ],
+   "after": "The water in the bowl is as smooth and clear as a mirror."
+  },
+  {
+   "name": "Priest calling a water spirit",
+   "concept": "A merman priest in fish-scale robes, singing over a basin of water, out of which a giant hand of water is already rising.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars so loudly that he forgets his words",
+     "Angry"
+    ],
+    [
+     "Leadership",
+     "tells him with great authority that there is no service today",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Shell tombs",
+    "Murmuring shell room"
+   ],
+   "after": "He stands there with his mouth shut, and the water in the basin is flat and still."
+  },
+  {
+   "name": "Marble mermaid",
+   "concept": "A living marble mermaid on a stone block, swinging her heavy stone tail at everyone who comes past.",
+   "kind": "person",
+   "skills": [
+    [
+     "Spirit",
+     "calls the restless spirit out of the stone with a holy light",
+     "Attack"
+    ],
+    [
+     "Artistry",
+     "plays her a slow sailor's waltz until she only listens",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Coral-grown temple front",
+    "Fish mosaic passage"
+   ],
+   "after": "She sits quite still with her chin on her hand and her tail curled around the block.",
+   "classic": "living statue"
+  },
+  {
+   "name": "Doorway full of coral",
+   "concept": "A marble doorway overgrown with thick pink coral, until only a hole for a cat is left.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks a way through the coral with a pickaxe",
+     "Work"
+    ],
+    [
+     "Nature",
+     "asks the coral to draw back, and it does",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Stairs out of the sea",
+    "Waterfall stairwell",
+    "Chapel of model ships"
+   ],
+   "after": "The marble doorway is wide open, with only a thin edge of coral left around it."
+  }
+ ]
+}

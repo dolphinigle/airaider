@@ -1,0 +1,460 @@
+{
+ "location": "The ancestor mound",
+ "enemy": "Tribesmen",
+ "land": "Sanctum",
+ "rooms": [
+  {
+   "name": "Great burial mound",
+   "concept": "A huge round mound covered in grass, with carved posts on its top and a dark stone doorway at its foot.",
+   "ground": "Short dry grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "burial mound"
+  },
+  {
+   "name": "Field of spirit houses",
+   "concept": "A meadow with rows of small wooden houses over the graves, each painted in other bright colours.",
+   "ground": "Mown meadow grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Spiral stone passage",
+   "concept": "A low passage of huge stone slabs, all carved with big spirals.",
+   "ground": "Worn flat slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Drum room",
+   "concept": "A round room with drums of every size on its walls, from one like a plate to one like a wagon wheel.",
+   "ground": "Stamped red clay",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wall of painted masks",
+   "concept": "A long, narrow room with hundreds of painted wooden masks covering its back wall up to the roof.",
+   "ground": "Dark packed earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Room of painted bones",
+   "concept": "A low room with neat shelves of old bones, all painted red, white and blue.",
+   "ground": "Clean yellow sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Room of face jars",
+   "concept": "A vaulted cellar with rows of clay burial jars as high as a person, each with a different face.",
+   "ground": "Flat grey stones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Shamans' costume room",
+   "concept": "A small, warm room with feather cloaks, antler crowns and rattles hanging on wooden pegs.",
+   "ground": "Soft deer skins",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Under the mound tree",
+   "concept": "A high earth cave where the roots of a great tree hang down like a curtain, tied with ribbons and little bells.",
+   "ground": "Soft dark earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Top of the mound",
+   "concept": "The flat top of the mound, with a ring of tall carved posts high above the wide plain.",
+   "ground": "Thin windy grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of wooden ancestors",
+   "concept": "A long dark hall with two rows of giant carved ancestors on high seats, a torch in every hand.",
+   "ground": "Broad stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great ancestor face",
+   "concept": "A high round chamber with a giant face of clay in its back wall, blue fire burning in its open mouth.",
+   "ground": "Smooth black stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Mole on a gold heap",
+   "concept": "A fat black mole looking out of a high heap of fresh earth that is full of gold coins.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "taps on the ground like rain, and it comes out and leaves the gold alone",
+     "Work"
+    ],
+    [
+     "Mining",
+     "digs the coins out all around it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Great burial mound",
+    "Under the mound tree"
+   ],
+   "after": "It sits on top of the heap, which is nothing but brown earth."
+  },
+  {
+   "name": "Cage of bones",
+   "concept": "A cage of big curved bones, tied together with cords, with a small box inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "undoes the cords and takes two bones out",
+     "Work"
+    ],
+    [
+     "Melee",
+     "breaks two of the bones out with one blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Room of painted bones",
+    "Spiral stone passage"
+   ],
+   "after": "Two bones are missing from the front of the cage, and it is empty."
+  },
+  {
+   "name": "Drummer who cannot stop",
+   "concept": "A dead tired man beating a big war drum, for if he stops, his ancestors will wake up angry.",
+   "kind": "person",
+   "skills": [
+    [
+     "Spirit",
+     "sends the ancestors to sleep with a blessing, so that he can stop",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "drums along and brings the beat slowly to its end",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Drum room",
+    "Top of the mound"
+   ],
+   "after": "He leans on the silent drum with a blissful smile, the drumsticks on the ground.",
+   "classic": "war drum"
+  },
+  {
+   "name": "Jewel thief",
+   "concept": "A man in black with twenty necklaces around his neck, kneeling at a big burial jar, a wooden mask beside him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "sneaks up and claps the mask over his eyes",
+     "Walk"
+    ],
+    [
+     "Spirit",
+     "lets the dead speak out of the jar, and he gives up in terror",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Room of face jars",
+    "Wall of painted masks"
+   ],
+   "after": "He kneels at the jar with roped hands, the wooden mask tied over his face back to front, so that he sees nothing.",
+   "classic": "jewel thief"
+  },
+  {
+   "name": "Bowl of spirit smoke",
+   "concept": "A black stone bowl on three legs, thick blue smoke with little lights in it rising from it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "catches the smoke in glass bottles",
+     "Work"
+    ],
+    [
+     "Survival",
+     "catches the smoke in a water skin and ties it shut",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Shamans' costume room",
+    "Drum room"
+   ],
+   "after": "The bowl holds only cold grey ashes, and the smoke is gone."
+  },
+  {
+   "name": "Ancestor in forty coats",
+   "concept": "A carved wooden ancestor in forty fine woven coats, one on top of the other, as round as a ball.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "takes the coats off one by one and folds them",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "asks the ancestor for them, and the wooden arms lift up by themselves",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Field of spirit houses",
+    "Shamans' costume room"
+   ],
+   "after": "The wooden ancestor stands there bare, and as thin as a stick."
+  },
+  {
+   "name": "Magic mask",
+   "concept": "A painted wooden mask on a post, its glowing green eyes following everybody and its lips whispering curses.",
+   "kind": "person",
+   "skills": [
+    [
+     "Magic",
+     "puts it to sleep with a spell",
+     "Attack"
+    ],
+    [
+     "Intimidation",
+     "makes an even more terrible face, until it shuts its eyes",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Wall of painted masks",
+    "Spiral stone passage"
+   ],
+   "after": "The post is bare, and nobody whispers any more.",
+   "classic": "magic mask"
+  },
+  {
+   "name": "Shaman's medicine bag",
+   "concept": "A big deerskin bag hanging open from three crossed sticks, full of roots, bandages and jars of ointment.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "puts the right ointment on everyone's wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "knows the roots and boils a strong tea for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Shamans' costume room",
+    "Field of spirit houses"
+   ],
+   "after": "The bag hangs flat and empty from the three sticks."
+  },
+  {
+   "name": "Straw doll with pins",
+   "concept": "A straw doll with a painted warrior's face, sitting on a stone block, long pins stuck in its body.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "ties its arms and legs with magic thread, and every warrior here feels it",
+     "Attack"
+    ],
+    [
+     "Tailoring",
+     "sews its arms and legs together, and every warrior here feels it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Room of painted bones",
+    "Wall of painted masks"
+   ],
+   "after": "The arms and legs of the doll are bound tightly together with red thread.",
+   "classic": "voodoo doll"
+  },
+  {
+   "name": "Giant shaking rattle",
+   "concept": "A giant gourd rattle on a post, shaking by itself so wildly that the stones in it fly out through its cracks.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "takes up its rhythm and makes it slower and slower",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "throws both arms around it and holds it tight",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Drum room",
+    "Top of the mound"
+   ],
+   "after": "The rattle stands still on its post, with a few stones lying around it."
+  },
+  {
+   "name": "Waking mummy chief",
+   "concept": "The mummy of an old chief with a feather crown on a high seat, just opening one yellow eye.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "says the old words of rest that are carved on his seat",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "reports to him that all his enemies are beaten and he may sleep on",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Under the mound tree",
+    "Room of face jars"
+   ],
+   "after": "He sits on his high seat with both eyes shut and a small smile."
+  },
+  {
+   "name": "Snapping raven totem",
+   "concept": "A totem pole carved as a raven, with a long wooden beak that snaps at everybody who walks by.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "pulls out the peg that holds its jaw",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the peg out of its jaw",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Field of spirit houses",
+    "Great burial mound"
+   ],
+   "after": "The lower half of its beak hangs down loosely and does not move."
+  },
+  {
+   "name": "Ghost in the doorway",
+   "concept": "The pale ghost of a broad old chief filling a stone doorway, his arms crossed, letting nobody in.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "cooks him the dish that he has missed for three hundred years",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "promises him that the squad will take its shoes off and break nothing",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Great burial mound",
+    "Spiral stone passage",
+    "Under the mound tree"
+   ],
+   "after": "The doorway is free, and he stands beside it with a friendly smile, pointing in."
+  }
+ ]
+}

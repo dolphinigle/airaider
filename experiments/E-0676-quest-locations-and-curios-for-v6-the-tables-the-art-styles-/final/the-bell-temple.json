@@ -1,0 +1,460 @@
+{
+ "location": "The bell temple",
+ "enemy": "Spirits",
+ "land": "Sanctum",
+ "rooms": [
+  {
+   "name": "Stair of small bells",
+   "concept": "A wooden stairway climbing a green hill, with hundreds of small bronze bells hanging from both of its railings.",
+   "ground": "A wide wooden landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Red bell maples",
+   "concept": "Old maple trees with bright red leaves, bells of every size hanging in their branches like fruit.",
+   "ground": "Earth with red leaves",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Two-storey temple gate",
+   "concept": "A heavy wooden gate with two curved roofs, one above the other, and a green bell hanging in its open upper floor.",
+   "ground": "Square paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Walkway of bells",
+   "concept": "A long roofed walkway beside a garden pond, with one bronze bell hanging between every two of its red posts.",
+   "ground": "Polished wooden boards",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Temple kitchen",
+   "concept": "A high, smoky kitchen with a row of iron rice pots as big as bathtubs on a long clay stove.",
+   "ground": "Dark packed clay",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bell foundry",
+   "concept": "A workshop with a glowing brick furnace, a wooden crane and a row of tall clay moulds for new bells.",
+   "ground": "Black sand and stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Silent prayer hall",
+   "concept": "A long, plain, bright hall with paper windows, rows of round cushions, and not a single bell anywhere.",
+   "ground": "Clean straw mats",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Yard of cracked bells",
+   "concept": "A walled yard where old cracked bells lie and lean everywhere, green with age, grass growing out of them.",
+   "ground": "Raked pale gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bell rope room",
+   "concept": "A small bright room with rows of round holes in its painted ceiling, a red or white rope with a fat tassel hanging from each.",
+   "ground": "Worn floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wooden bell tower",
+   "concept": "The top floor of an open wooden tower, with one huge green bell, a log on ropes to strike it, and wooded hills all around.",
+   "ground": "Thick old planks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "bell tower"
+  },
+  {
+   "name": "Thousand bell hall",
+   "concept": "A vast dark hall whose ceiling is hidden by thousands of golden bells, hanging lower and lower towards a golden altar.",
+   "ground": "Shining black floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "House-sized bell",
+   "concept": "The top of the temple hill, with a mossy bronze bell as big as a house hanging under a great curved roof.",
+   "ground": "Wide granite slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Man under a bell",
+   "concept": "A big bronze bell standing on the ground, with a striped tail and two waving bare feet sticking out under its edge.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "tips the bell over with a strong shoulder",
+     "Work"
+    ],
+    [
+     "Mining",
+     "levers the edge up with a pickaxe until the bell tips over",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Yard of cracked bells",
+    "Bell foundry"
+   ],
+   "after": "The bell lies on its side, and a grinning catfolk man sits in its opening with a finger in his ear."
+  },
+  {
+   "name": "Bell metal dealer",
+   "concept": "A greedy woman with a fat money belt, kneeling on a rolled-out red carpet and weighing stolen bells on a small scale.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "sells her the carpet, and rolls her up in it while she tries how soft it is",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars so loudly that she rolls herself up in the carpet to hide",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Walkway of bells",
+    "Silent prayer hall"
+   ],
+   "after": "She lies rolled up in the red carpet, tied with a rope, only her sour face and her bound hands looking out.",
+   "classic": "rolled in a carpet"
+  },
+  {
+   "name": "Upside-down bell",
+   "concept": "A big bronze bell standing upside down in a wooden frame, filled to the edge with the gold coins of pilgrims.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "takes the coins out one by one without a single clink",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "slips a cloth bag into the bell and lifts the coins out silently",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Two-storey temple gate",
+    "Stair of small bells"
+   ],
+   "after": "The bell stands in its frame, empty down to the bottom."
+  },
+  {
+   "name": "Bell with a box",
+   "concept": "A bronze bell in a low wooden frame, with a small locked box hanging in it where the clapper should be.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots through the string, and the box drops out",
+     "Attack"
+    ],
+    [
+     "Smithing",
+     "bends the iron hook open and takes the box down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Red bell maples",
+    "Bell rope room"
+   ],
+   "after": "The bell hangs in its frame with nothing inside it."
+  },
+  {
+   "name": "Humming bamboo",
+   "concept": "A clump of sky-blue bamboo, twice as high as a person, softly shining and humming a tune in the wind.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "cuts only the ripe stems so that they go on humming",
+     "Work"
+    ],
+    [
+     "Melee",
+     "takes each stem off with one clean blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Red bell maples",
+    "Stair of small bells"
+   ],
+   "after": "Only short blue stumps are left, silent and dull."
+  },
+  {
+   "name": "Rack of paper umbrellas",
+   "concept": "A long wooden rack full of bright paper umbrellas in red, yellow and blue, for pilgrims caught in the rain.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "mends the broken ribs and ties the umbrellas into bundles",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "paints flowers on the plain ones and bundles them all up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Two-storey temple gate",
+    "Walkway of bells"
+   ],
+   "after": "The rack is empty except for one torn umbrella without a handle."
+  },
+  {
+   "name": "Seven bell puzzle",
+   "concept": "A carved chest with seven bells of different sizes in a row on top, and a little golden door without handle or lock.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "plays the temple's own song on the bells, and the door springs open",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows in which order the seven bells are holy, and rings them so",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Silent prayer hall",
+    "Bell rope room"
+   ],
+   "after": "The little golden door stands open, with an empty velvet hollow behind it.",
+   "classic": "musical puzzle"
+  },
+  {
+   "name": "Singing bowl",
+   "concept": "A brass bowl as big as a bathtub on a red cushion, humming by itself, rings of golden light rising out of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "strokes its edge with a wooden stick, and the holy hum heals everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "lets everyone lean against it until the hum has loosened every pain",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Silent prayer hall",
+    "Temple kitchen"
+   ],
+   "after": "The bowl is silent and its light is gone."
+  },
+  {
+   "name": "Basket of hand bells",
+   "concept": "A big open basket full of small bronze hand bells, green with rust, whose clear sound spirits cannot stand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "fits new clappers and gives everyone a bell",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "cleans the rust off with vinegar until they ring clearly",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Bell foundry",
+    "Temple kitchen"
+   ],
+   "after": "The basket is empty except for one bell without a handle."
+  },
+  {
+   "name": "Wild bell",
+   "concept": "A heavy green bell swinging wildly by itself in a thick wooden frame, so loud that the air around it trembles.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "jumps up to hold the clapper and wraps a blanket around it",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "catches the clapper in a thick padded bag and sews it shut",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Wooden bell tower",
+    "Yard of cracked bells"
+   ],
+   "after": "The bell hangs still, with thick cloth wrapped around its clapper."
+  },
+  {
+   "name": "Monk at the alarm bell",
+   "concept": "A living monk made of wood, lifting a big hammer to strike the bronze alarm bell that hangs on a post beside him.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "pulls the peg out of his shoulder, and the arm drops off",
+     "Work"
+    ],
+    [
+     "Melee",
+     "chops off the wooden arm with the hammer",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Wooden bell tower",
+    "Two-storey temple gate",
+    "Bell rope room"
+   ],
+   "after": "The wooden monk stands still beside the silent bell, his arm and the hammer lying on the ground.",
+   "classic": "alarm bell"
+  },
+  {
+   "name": "Tiger of red leaves",
+   "concept": "A tiger made of red maple leaves with claws of sharp bark, crouching low and showing its teeth.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches it under the chin until it purrs",
+     "Work"
+    ],
+    [
+     "Magic",
+     "puts a spell of good mood on it",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Red bell maples",
+    "Yard of cracked bells"
+   ],
+   "after": "It lies on its back with all four paws in the air and purrs."
+  },
+  {
+   "name": "Red wooden guardian",
+   "concept": "A red wooden giant with a fierce face and bulging muscles, sitting with crossed arms in front of a small closed gate.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "reports to him like a soldier and asks for permission to pass",
+     "Talk"
+    ],
+    [
+     "Cooking",
+     "sets a bowl of rice before him, as is the custom, and he is pleased",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Temple kitchen",
+    "Two-storey temple gate",
+    "Stair of small bells"
+   ],
+   "after": "He sits beside the gate with a broad smile and holds it wide open."
+  }
+ ]
+}

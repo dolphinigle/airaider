@@ -1,0 +1,461 @@
+{
+ "location": "The fairy garden",
+ "enemy": "Fae",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "Grass forest",
+   "concept": "A lawn that has grown as tall as a forest, with dewdrops as big as barrels hanging on its green blades.",
+   "ground": "Bare brown earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant daisy meadow",
+   "concept": "A meadow of white daisies as tall as trees, their flowers making a bright roof with the sky between them.",
+   "ground": "Soft flat turf",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "flower meadow"
+  },
+  {
+   "name": "Tulip street",
+   "concept": "A street of giant tulips used as houses, with round doors in their thick stalks and lamps glowing in their cups.",
+   "ground": "Fine garden gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Strawberry patch",
+   "concept": "Rows of strawberries as big as barrels under broad leaves, with little wooden ladders leaning against them.",
+   "ground": "Clean golden straw",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tea party lawn",
+   "concept": "A long tea table with odd chairs, leaning towers of cups and teapots of every size, under one giant pink flower.",
+   "ground": "Clipped green lawn",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dandelion hill",
+   "concept": "A round open hill with dandelion clocks as high as towers, like white moons on thin stalks.",
+   "ground": "Thin hill grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Butterfly stables",
+   "concept": "A long open stable woven from giant grass, with wide stalls, small saddles on the wall and troughs of nectar.",
+   "ground": "Trodden dry grass",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Seed cellar",
+   "concept": "A round earth cellar with sunflower seeds, beans and hazelnuts as big as barrels, stacked up between thick white roots.",
+   "ground": "Packed dry earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rose garden",
+   "concept": "Round flower beds with roses of every colour, each flower as big as a cart, around a tall marble sundial.",
+   "ground": "White garden gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "rose garden"
+  },
+  {
+   "name": "Thorn maze",
+   "concept": "A narrow, gloomy path between walls of old rose stems as thick as pillars, with thorns as long as swords.",
+   "ground": "Hard bare soil",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fairy queen's court",
+   "concept": "A round lawn with a golden throne inside a giant white lily, and tall purple foxgloves standing around it like guards.",
+   "ground": "Smooth royal lawn",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Heart of the rose maze",
+   "concept": "A dark round court in the middle of the maze, with one red rose as big as a castle growing out of its thorns.",
+   "ground": "Dark earth and petals",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Garden gnome",
+   "concept": "A painted clay gnome as tall as a person, a gold coin stuck in the money slot in his pointed red hat.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "unscrews the hat and empties him out",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "knocks the hat off neatly with a hammer and chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Tulip street",
+    "Rose garden",
+    "Strawberry patch"
+   ],
+   "after": "The gnome's red hat lies beside him, and he is hollow and empty."
+  },
+  {
+   "name": "Caterpillar around a box",
+   "concept": "A fat green caterpillar as long as a rowing boat, curled up tightly around a small wooden box.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "tickles its many feet until it unrolls",
+     "Work"
+    ],
+    [
+     "Nature",
+     "holds a fresh cabbage leaf just out of its reach until it unrolls",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Grass forest",
+    "Seed cellar",
+    "Giant daisy meadow"
+   ],
+   "after": "It lies there stretched out at full length, and the box is gone."
+  },
+  {
+   "name": "Man in a teacup",
+   "concept": "A tiny man in adventurer's clothes, no bigger than a hand, sitting crossly in a teacup on a small table.",
+   "kind": "person",
+   "skills": [
+    [
+     "Alchemy",
+     "mixes him a drink that makes him grow",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows which of the fairies' cakes makes people big again",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Tea party lawn",
+    "Tulip street"
+   ],
+   "after": "He sits on the small table as big as anybody else, laughing, the teacup in his hand."
+  },
+  {
+   "name": "Butterfly thief",
+   "concept": "A wolfkin woman with a huge butterfly net and big glass jars on her belt, crouching and waiting for a butterfly.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "sneaks up on her and pulls her own net down over her",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars so suddenly that she drops the net, and claps it over her",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Butterfly stables",
+    "Giant daisy meadow"
+   ],
+   "after": "She stands with her own net pulled over her down to her elbows, her wrists roped to its handle and her ears flat."
+  },
+  {
+   "name": "Flower of seven colours",
+   "concept": "A single flower twice as high as a person, its seven big petals each glowing in a different colour.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "takes the petals off and seals each one in a jar",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "cuts the petals off and folds them like silk",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Dandelion hill",
+    "Grass forest"
+   ],
+   "after": "Only the green stalk with the bare round middle of the flower is left.",
+   "classic": "giant flower"
+  },
+  {
+   "name": "Giant strawberry",
+   "concept": "A ripe red strawberry as high as a person's chest, sitting in a nest of straw.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "cooks it into thirty jars of jam",
+     "Work"
+    ],
+    [
+     "Melee",
+     "slices it up with a sword and packs the pieces into boxes",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Tea party lawn",
+    "Tulip street"
+   ],
+   "after": "Only the green leaves of the strawberry lie in the straw."
+  },
+  {
+   "name": "Dormouse in a silver teapot",
+   "concept": "A fat dormouse as big as a dog, asleep in a huge silver teapot on a low table, its head and paws hanging out.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "lifts it out onto a cushion so gently that it sleeps on",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "sews it a cushion that is much softer than a teapot",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Tea party lawn",
+    "Seed cellar"
+   ],
+   "after": "It sleeps on a fat cushion on the low table, and the teapot is gone."
+  },
+  {
+   "name": "Bluebell full of dew",
+   "concept": "A giant bluebell bending down on its stalk, its cup full to the edge with clear, sparkling dew.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "tips the flower gently, and everyone showers in the healing dew",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "washes everyone's wounds with the clean dew",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Giant daisy meadow",
+    "Dandelion hill"
+   ],
+   "after": "The bluebell hangs there empty, with one last drop at its edge."
+  },
+  {
+   "name": "Branch of dagger thorns",
+   "concept": "A cut rose branch as thick as a leg lying across a sawhorse, its thorns as long as daggers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "saws the thorns off and gives each a wooden handle",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "cuts the thorns off and makes arrows and darts of them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Thorn maze",
+    "Rose garden"
+   ],
+   "after": "The branch on the sawhorse is bare, with a pale spot where each thorn was."
+  },
+  {
+   "name": "Frightened giant butterfly",
+   "concept": "An orange butterfly as big as a horse tied to a post, beating its wings so wildly that the wind throws everybody down.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "strokes its soft neck and loosens the rope",
+     "Work"
+    ],
+    [
+     "Survival",
+     "cuts the rope, for that is all that frightens it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Butterfly stables",
+    "Dandelion hill"
+   ],
+   "after": "It sits quietly beside the post with folded wings, the rope lying on the ground."
+  },
+  {
+   "name": "Fairy croquet player",
+   "concept": "A fairy lady in a huge flowered hat with a croquet hammer and a red ball, who calls the guards if nobody will play.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "begs her for a lesson and praises every stroke",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "declares her the winner and leads three loud cheers for her",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Tea party lawn",
+    "Rose garden"
+   ],
+   "after": "She beams with joy and hugs her hammer, one foot on the red ball."
+  },
+  {
+   "name": "Giant robin",
+   "concept": "A robin as big as an ox with a bright red breast, its sharp beak wide open to peck at everything that moves.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Nature",
+     "digs up a fat worm for it",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "whistles a robin's song until it listens",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Grass forest",
+    "Strawberry patch"
+   ],
+   "after": "It sits puffed up like a ball with its beak closed and its head tilted."
+  },
+  {
+   "name": "Walking wall of thorns",
+   "concept": "A high hedge of thorny roses standing on roots like legs, which steps in front of everybody who wants to pass.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "makes it stand still and part in the middle with a spell",
+     "Attack"
+    ],
+    [
+     "Melee",
+     "cuts a way through its middle with a sword",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Thorn maze",
+    "Tulip street",
+    "Grass forest"
+   ],
+   "after": "The hedge stands still, with a gap in its middle that is wide enough to walk through.",
+   "classic": "wall of thorns"
+  }
+ ]
+}

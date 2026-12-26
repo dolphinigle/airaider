@@ -1,0 +1,466 @@
+{
+ "location": "The river crossing",
+ "enemy": "Soldiers",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "Rutted river meadow",
+   "concept": "A wide green meadow cut up by deep wheel tracks, all of them leading down to a broad, shining river.",
+   "ground": "Flattened wet grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Row of fishing rods",
+   "concept": "A grassy riverbank with a long, straight row of fishing rods stuck in the ground, a bucket beside each one.",
+   "ground": "Short river grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Muddy reed bay",
+   "concept": "A brown, muddy bay with reeds twice as high as a person and supply carts sunk up to their axles.",
+   "ground": "A wide plank walkway",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Basket wall",
+   "concept": "A high earth wall held up by hundreds of big wicker baskets full of soil, with cannons looking over it.",
+   "ground": "Beaten earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Flagged river ford",
+   "concept": "A broad, shallow river running over pebbles, with two rows of little red flags marking the safe way across.",
+   "ground": "A flat pebble bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "river ford"
+  },
+  {
+   "name": "Gravel island",
+   "concept": "A long, bare island in the middle of the river, with heaps of driftwood and the stump of an old bridge pillar.",
+   "ground": "Clean firm gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Blown-up bridge",
+   "concept": "An old stone bridge with its middle blown away, its two broken halves reaching out over the river.",
+   "ground": "A stony riverbank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ferry inn",
+   "concept": "A low riverside taproom with oars on its walls, a bar made out of a boat and sandbags in its windows.",
+   "ground": "Worn floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rope and anchor shed",
+   "concept": "A long open shed full of iron anchors, stacked oars and coils of rope as high as a person.",
+   "ground": "Tar-stained planks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sandbagged mill",
+   "concept": "The inside of a stone watermill, its big wooden cogwheels standing still and its windows stacked full of sandbags.",
+   "ground": "A floury stone floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bridge of boats",
+   "concept": "A long plank bridge lying on thirty boats, reaching from this bank across the whole wide river.",
+   "ground": "A broad timber landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Fort at the bridge",
+   "concept": "A round fort of logs and earth on the riverbank, with a ring of cannons, high flags and a wooden watchtower.",
+   "ground": "Trodden river sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Stone skipper",
+   "concept": "A bored wolfkin man in a blue coat beside a crate with a stack of gold coins, offering a flat stone for a bet.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "skips a stone twelve times over the water and wins",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "hits a floating bottle that he has missed all day, and wins",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Flagged river ford",
+    "Row of fishing rods",
+    "Gravel island"
+   ],
+   "after": "He scratches his head and stares at the bare crate."
+  },
+  {
+   "name": "Box on an anchor",
+   "concept": "A big rusty anchor standing in a wooden rack, with a small iron box tied to it by a thick tangle of wet rope.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "undoes the wet knots one after the other",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "knocks off the rusty ring that holds the ropes together",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Rope and anchor shed",
+    "Muddy reed bay"
+   ],
+   "after": "A few loose ropes hang from the anchor, and the box is gone."
+  },
+  {
+   "name": "Wounded soldier",
+   "concept": "A man in a torn blue coat, left behind by his own army, sitting against a broken wheel with a wounded leg.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "cleans the wound and puts a firm bandage on his leg",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "closes the wound with holy light and puts a bandage on it",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Rutted river meadow",
+    "Basket wall",
+    "Blown-up bridge"
+   ],
+   "after": "He sits up straight against the wheel, grinning and saluting, with a clean white bandage around his leg.",
+   "classic": "wounded enemy"
+  },
+  {
+   "name": "Stuck scout",
+   "concept": "A wolfkin woman with leaves and reeds tied all over her clothes, stuck up to her knees in a thick heap of mud.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "offers her a pair of dry socks if she gives herself up",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at her to hold out her hands, for she cannot run away",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Muddy reed bay",
+    "Flagged river ford"
+   ],
+   "after": "She stands there with a sour face, still up to her knees in the mud, her hands roped together and a frog on her head.",
+   "classic": "scout up to the knees in mud"
+  },
+  {
+   "name": "Black river oak",
+   "concept": "A piece of an ancient oak trunk, pulled out of the river after a thousand years, as black as coal, lying on two trestles.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "saws the black wood into planks",
+     "Work"
+    ],
+    [
+     "Mining",
+     "splits it with iron wedges, as miners split rock",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Rutted river meadow",
+    "Rope and anchor shed"
+   ],
+   "after": "The two trestles are empty, with a few black splinters under them."
+  },
+  {
+   "name": "Boat full of onions",
+   "concept": "A small rowing boat resting on two wooden blocks, filled to the edge with yellow onions.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "braids the onions into long strings",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "takes out the soft ones and packs up the rest",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Sandbagged mill",
+    "Row of fishing rods",
+    "Ferry inn"
+   ],
+   "after": "The boat is empty, with only a few dry onion skins in it."
+  },
+  {
+   "name": "Stone river king",
+   "concept": "A weathered stone statue of a river king with weeds in his beard, holding a silver trident set with pearls.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows the old legend, and turns his stone ring until the hand opens",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "asks the river king for his blessing, and the stone hand opens",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Gravel island",
+    "Blown-up bridge"
+   ],
+   "after": "His stone hand is open and empty, and the trident is gone."
+  },
+  {
+   "name": "Ferrywoman with fish soup",
+   "concept": "A cheerful dragonkin woman in a ferry captain's cap, sitting beside a big pot of fish soup and stirring it.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "buys a bowl for everyone, and she adds her strongest herbs",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "sings an old river song with her, and she fills a bowl for everyone",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Ferry inn",
+    "Gravel island",
+    "Row of fishing rods"
+   ],
+   "after": "She sits there content with her hands folded, and the big pot is empty."
+  },
+  {
+   "name": "Soldiers' dry supplies",
+   "concept": "A neat stack of powder kegs and biscuit boxes on a wooden platform, kept dry under a canvas sheet.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "calls down a cloudburst that soaks everything",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "sends a wave of water over all of it with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Basket wall",
+    "Rutted river meadow"
+   ],
+   "after": "The canvas hangs down, the biscuits have swollen out of their boxes, and black water runs from the kegs.",
+   "classic": "enemy's supplies to spoil"
+  },
+  {
+   "name": "Stranded fire boat",
+   "concept": "An old boat stuck on the ground, full of burning straw and bubbling tar barrels, which was meant to burn the bridge.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "smothers the fire with wet sand",
+     "Work"
+    ],
+    [
+     "Magic",
+     "puts the fire out with a gush of water",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Gravel island",
+    "Blown-up bridge",
+    "Muddy reed bay"
+   ],
+   "after": "The boat is black and wet, and the fire is out."
+  },
+  {
+   "name": "Guard with a rattle",
+   "concept": "A thin catfolk man in a helmet far too big for him, sitting on a mooring post and clutching a big wooden alarm rattle.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him to stand at ease, in the calm voice of an officer",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "gives him ten calming drops",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Rope and anchor shed",
+    "Basket wall",
+    "Flagged river ford"
+   ],
+   "after": "He sits there with a sleepy smile, and the rattle lies in his lap."
+  },
+  {
+   "name": "Angry water buffalo",
+   "concept": "A huge muddy water buffalo with its wide horns lowered, a torn army flag caught on one of them.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches its wet nose and gently takes the flag off",
+     "Work"
+    ],
+    [
+     "Nature",
+     "offers it a bunch of fresh pondweed and takes the flag off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Muddy reed bay",
+    "Row of fishing rods",
+    "Flagged river ford"
+   ],
+   "after": "It chews calmly with its head up, and the flag is gone from its horn."
+  },
+  {
+   "name": "Boat on broken wagon",
+   "concept": "A long wagon with a heavy bridge boat on it, stuck right across the way with one wheel broken off.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "puts on a new wheel and turns the wagon to the side",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "lifts the wagon by its broken end and turns it to the side",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Rutted river meadow",
+    "Sandbagged mill",
+    "Blown-up bridge"
+   ],
+   "after": "The wagon stands lengthwise with the boat still on it, and the way beside it is free."
+  }
+ ]
+}

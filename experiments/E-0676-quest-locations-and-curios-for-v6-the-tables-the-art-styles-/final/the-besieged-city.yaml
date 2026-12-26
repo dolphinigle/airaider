@@ -1,0 +1,186 @@
+location: The besieged city
+enemy: Soldiers
+land: Ruins
+rooms:
+- name: Siege camp
+  concept: Rows of brown tents, stacks of ladders and tall catapults, all facing a battered city wall.
+  ground: Trampled field mud
+  cover: outdoors
+  holds: [fight, curio]
+  classic: siege camp
+- name: Wall of ladders
+  concept: A high city wall with dozens of long ladders and ropes leaning against it, some of them broken.
+  ground: Stony bare ground
+  cover: outdoors
+  holds: [fight, curio]
+- name: Battered city gate
+  concept: A great city gate, one of its doors lying flat and the other hanging crooked, both of them full of arrows.
+  ground: Cracked paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Square of stone balls
+  concept: A city square with its house fronts smashed in by huge round catapult stones.
+  ground: Dusty flat cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Street of burning roofs
+  concept: A street of tall timber houses with bright flames along every roof.
+  ground: Ash-covered cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Broken-through parlours
+  concept: A row of living rooms with holes as big as doors knocked through their walls, one behind another.
+  ground: Dusty parlour carpets
+  cover: indoors
+  holds: [fight, curio]
+- name: Lane of mattresses
+  concept: A narrow lane with mattresses, doors and table tops nailed over every window against the arrows.
+  ground: Narrow brick paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Empty bakery
+  concept: A big bakery with long bare shelves, a cold oven and a heap of flat, empty flour sacks.
+  ground: Floury floor tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Theatre shelter
+  concept: An old theatre with beds and bundles between its red seats, and washing hung across its painted stage.
+  ground: Wide dusty boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Homemade catapult roof
+  concept: A flat city roof with three homemade catapults built out of beds and doors, and big heaps of old pots to throw.
+  ground: Flat clay roof tiles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant siege tower
+  concept: A siege tower as high as a cathedral, covered with wet hides, standing in a broken city wall with its bridge down.
+  ground: Flattened rubble
+  cover: outdoors
+  holds: [fight, boss]
+- name: Stone ball cathedral
+  concept: A great cathedral with a giant catapult stone stuck in its round window, and daylight falling through the broken roof.
+  ground: Cracked marble
+  cover: half covered
+  holds: [fight, boss]
+curios:
+- name: Quilt full of coins
+  concept: A thick patchwork quilt hanging over a wooden drying rack, gold coins shining through its torn seams.
+  kind: thing
+  skills:
+  - [Tailoring, undoes it patch by patch and shakes the coins out, Work]
+  - [Roguery, feels where the coins are and slits just the right patches, Work]
+  holds: [gold]
+  rooms: [Broken-through parlours, Theatre shelter]
+  after: The quilt hangs thin and flat over the rack, with many open patches.
+- name: Box under stone ball
+  concept: A round catapult stone as high as a person's chest, lying on a small iron box that has not broken.
+  kind: thing
+  skills:
+  - [Athletics, tilts the stone with a long beam and kicks the box out, Work]
+  - [Mining, chips a hollow into the stone and pulls the box out, Work]
+  holds: [loot box]
+  rooms: [Square of stone balls, Homemade catapult roof]
+  after: The stone ball lies there alone, with a dark gap under it where the box was.
+- name: Last defender
+  concept: A catfolk woman in a dented helmet, sitting behind a low wall of chairs and flour sacks, thin and tired but unbeaten.
+  kind: person
+  skills:
+  - [Cooking, cooks her the first hot meal in a month, Work]
+  - [Leadership, "tells her that she has held out for long enough, and that she is not alone now", Talk]
+  holds: [recruit]
+  rooms: [Empty bakery, Broken-through parlours, Homemade catapult roof]
+  after: She sits on top of her low wall and laughs, her helmet pushed back and a travel bag on her shoulder.
+  classic: last survivor behind a barricade
+- name: Ladder captain
+  concept: An orc woman in an officer's blue coat and a plumed hat, kneeling on the ground and painting a short siege ladder.
+  kind: person
+  skills:
+  - [Roguery, creeps up and drops the ladder over her head and arms, Walk]
+  - [Leadership, "orders her to test the rungs, and she sticks her own head through", Talk]
+  holds: [captive]
+  rooms: [Wall of ladders, Siege camp]
+  after: She kneels there with her head and both wrists tied between the rungs of the ladder, her plume bent and her face sour.
+- name: Firework maker's cabinet
+  concept: A tall wooden cabinet with open doors, full of glass jars of glittering red, green and golden firework powder.
+  kind: thing
+  skills:
+  - [Alchemy, packs the powders up so that no two of them ever meet, Work]
+  - [Artistry, picks out the purest colours and pours them into bags, Work]
+  holds: [material]
+  rooms: [Lane of mattresses, Broken-through parlours]
+  after: The cabinet is empty, with a little coloured dust on its shelves.
+- name: Cloth full of arrows
+  concept: Rolls of good cloth stacked on a wooden sledge as a shield, with arrows sticking out of them on all sides.
+  kind: thing
+  skills:
+  - [Tailoring, pulls the arrows out and mends every hole, Work]
+  - [Ranged, "draws the arrows out the right way, without tearing the cloth", Work]
+  holds: [goods]
+  rooms: [Wall of ladders, Battered city gate, Lane of mattresses]
+  after: The wooden sledge holds nothing but a small heap of arrows.
+- name: Theatre king's crown
+  concept: A tailor's dummy in a theatre king's red cloak, wearing a golden crown that sparkles far too brightly for glass.
+  kind: thing
+  skills:
+  - [Lore, "knows real rubies from glass, and takes the crown", Work]
+  - [Artistry, has worn enough stage crowns to know that this is not one, Work]
+  holds: [valuable item]
+  rooms: [Theatre shelter, Broken-through parlours]
+  after: The dummy stands there in its red cloak, and the crown is gone.
+- name: Lady at tea
+  concept: An old elf lady in a fine lace dress, sitting at a small table and pouring tea as if there were no war.
+  kind: person
+  skills:
+  - [Negotiation, admires her teacups until she invites the whole squad, Talk]
+  - [Doctor, "puts a warm bandage on her stiff knee, and she pours healing tea for everyone", Work]
+  holds: [heals the squad]
+  rooms: [Square of stone balls, Homemade catapult roof, Empty bakery]
+  after: She sits there with a contented smile, and the teapot and all the cups are empty.
+- name: Battering ram
+  concept: A battering ram on four wheels, a tree trunk with an iron ram's head, under a small roof of wet hides.
+  kind: thing
+  skills:
+  - [Crafting, "saws through both axles, so that it will never roll again", Work]
+  - [Smithing, "knocks the pins out, and all four wheels come off", Work]
+  holds: [next fight easier]
+  rooms: [Siege camp, Battered city gate]
+  after: The ram lies flat on the ground between its four loose wheels.
+  classic: battering ram
+- name: Catapulted beehive
+  concept: A straw beehive shot over the wall by a catapult, lying cracked in broken roof tiles, angry bees crawling all over it.
+  kind: thing
+  skills:
+  - [Nature, lures the bees away with a flowering branch, Work]
+  - [Survival, drives the bees out with smoke, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Square of stone balls, Street of burning roofs]
+  after: The cracked beehive lies there quietly, without a single bee.
+- name: Surrender herald
+  concept: A man in a herald's colourful coat, standing on a box with a speaking horn and a long scroll, telling the city to surrender.
+  kind: person
+  skills:
+  - [Lore, points out three mistakes in his text, Talk]
+  - [Negotiation, asks for one small change to his terms, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Battered city gate, Street of burning roofs, Square of stone balls]
+  after: He sits on the box with his tongue between his teeth and rewrites the scroll, the horn on the ground beside him.
+- name: Stamping siege engine
+  concept: A crossbow as big as a horse, on four iron legs, without a bolt, stamping its feet like an angry bull.
+  kind: thing
+  skills:
+  - [Ranged, shoots out the pin that keeps its legs stiff, Attack]
+  - [Spirit, calms the spirit that makes it move with a prayer, Work]
+  holds: ["danger: one injury"]
+  rooms: [Siege camp, Battered city gate, Street of burning roofs]
+  after: It lies there with its iron legs folded under it, as still as a table.
+- name: Barricade of pianos
+  concept: Three old pianos, two sofas and a bathtub, piled up across the whole street.
+  kind: thing
+  skills:
+  - [Athletics, rolls the middle piano out on its little wheels, Work]
+  - [Melee, breaks a way through with a great hammer, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Lane of mattresses, Theatre shelter, Street of burning roofs]
+  after: There is a wide gap in the middle of the pile, with a few white piano keys on the ground.
+  classic: barricade

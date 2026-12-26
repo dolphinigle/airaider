@@ -1,0 +1,459 @@
+{
+ "location": "The mermaid lagoon",
+ "enemy": "Mermen",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "White palm beach",
+   "concept": "A half circle of white sand around a bright blue lagoon, with palm trees leaning far out over the water.",
+   "ground": "Fine white sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Smooth white rocks",
+   "concept": "Big white rocks, washed as round and smooth as sleeping animals, with clear blue pools between them.",
+   "ground": "Flat white stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Blossom pool",
+   "concept": "A round pool under trees full of pink and orange blossoms, with swings of flowering vines hanging over the water.",
+   "ground": "Short grass and petals",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pearl beds",
+   "concept": "A wide shallow bay with long rows of posts and ropes, on which hundreds of pearl oysters hang in the clear water.",
+   "ground": "Pale flat sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pearl sorting hut",
+   "concept": "A long open hut with a palm roof, its tables covered with trays of white, pink and black pearls.",
+   "ground": "Clean wooden boards",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lagoon waterfall",
+   "concept": "A high white waterfall falling from green cliffs into the blue lagoon, with a rainbow in its mist.",
+   "ground": "Wet flat rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "waterfall"
+  },
+  {
+   "name": "Cave behind the waterfall",
+   "concept": "A round white cave with three natural arches at its back, a curtain of bright blue falling water behind each of them.",
+   "ground": "Smooth wet stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "cave behind a waterfall"
+  },
+  {
+   "name": "Mermaids' hairdressing grotto",
+   "concept": "A round grotto lined with pink shells, with a row of tall mirrors, stone seats and shelves of combs and flower wreaths.",
+   "ground": "Pink shell tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Siren rocks",
+   "concept": "Dark, jagged rocks rising steeply from the lagoon, with smooth seats worn into their tops and broken ships below them.",
+   "ground": "A broad rock ledge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Water theatre",
+   "concept": "A half circle of white stone seats rising around a small round stage that stands in shallow blue water.",
+   "ground": "A white stone terrace",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Terraces of giant shells",
+   "concept": "A hillside of enormous white shells, one above another, with blue water running from each one down to the next.",
+   "ground": "Broad pale stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Pearl queen's grotto",
+   "concept": "A high round sea cave with walls of shining mother-of-pearl, and a throne under a canopy of ten thousand hanging pearls.",
+   "ground": "Polished mother-of-pearl",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Vain merman",
+   "concept": "A handsome merman with long golden hair posing beside a tall mirror, with a purse of gold ready for whoever paints him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "paints him even more handsome than he is",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "praises his hair, his chin and his fins until he hands over the purse",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Mermaids' hairdressing grotto",
+    "Cave behind the waterfall"
+   ],
+   "after": "He blows a kiss to his own reflection in the mirror, and the purse is gone."
+  },
+  {
+   "name": "Palm tree with a box",
+   "concept": "A short, crooked palm tree on a heap of white sand, its bare roots closed around a small locked box like fingers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "shovels the sand away and pulls the box out from below",
+     "Work"
+    ],
+    [
+     "Nature",
+     "asks the old palm to open its roots",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "White palm beach",
+    "Pearl beds"
+   ],
+   "after": "The palm tree stands there with an empty hollow between its roots, and the box is gone."
+  },
+  {
+   "name": "Bard without a voice",
+   "concept": "A catfolk man with a lute and a scarf around his neck, hoarse from trying to sing like a siren, sitting on a stone.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "paints his sore throat with a healing syrup",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "brews him hot lemon with a lot of honey",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Water theatre",
+    "Siren rocks"
+   ],
+   "after": "He stands on the stone and sings at the top of his voice, the scarf thrown off and one arm in the air."
+  },
+  {
+   "name": "False mermaid",
+   "concept": "A big orc man in a wig of seaweed and a sewn fish tail, lying on a flat rock with a bag of stolen combs.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at him, and he cannot run away in his tail",
+     "Angry"
+    ],
+    [
+     "Athletics",
+     "jumps on him, for he cannot run away in his tail",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Smooth white rocks",
+    "Mermaids' hairdressing grotto"
+   ],
+   "after": "He sits there with roped hands and a crooked wig, his own fish tail pulled up to his armpits and tied with a cord."
+  },
+  {
+   "name": "Rack of mermaid hair",
+   "concept": "A wooden rack with thick, long locks of shining blue-green mermaid hair hanging on it like yarn, as strong as steel.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "winds it up into balls of the finest thread",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "twists it into bowstrings and rolls them up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Mermaids' hairdressing grotto",
+    "Cave behind the waterfall"
+   ],
+   "after": "The rack is bare except for a few short blue-green hairs."
+  },
+  {
+   "name": "Stand of sun hats",
+   "concept": "A wooden stand like a little tree, hung with a dozen wide straw sun hats, each with a ribbon of shells.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "knows which ones keep off sun and rain, and stacks them up",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "mends the brims and stacks the hats into each other",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Pearl sorting hut",
+    "Smooth white rocks"
+   ],
+   "after": "The wooden stand is bare."
+  },
+  {
+   "name": "Yawning giant clam",
+   "concept": "A sleepy giant clam with blue lips, as wide as a cart, yawning with a pearl as big as a head on its tongue.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and lifts out the pearl at the next yawn",
+     "Walk"
+    ],
+    [
+     "Animal Handling",
+     "tickles its lip until it opens wide, and takes the pearl",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Pearl beds",
+    "Cave behind the waterfall"
+   ],
+   "after": "The clam is shut and fast asleep, with a string of small bubbles rising from its blue lips.",
+   "classic": "giant clam with a pearl"
+  },
+  {
+   "name": "Coconut bar",
+   "concept": "A little bar with a palm-leaf roof, eight green coconuts, slices of pineapple and a bowl of straws on it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "opens a coconut for everyone with one clean stroke each",
+     "Work, then all Rest"
+    ],
+    [
+     "Cooking",
+     "mixes coconut and pineapple into a strengthening drink for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "White palm beach",
+    "Blossom pool"
+   ],
+   "after": "Only empty coconut halves with straws in them are left on the bar."
+  },
+  {
+   "name": "Basket of pufferfish",
+   "concept": "A wide wicker basket full of round, puffed-up fish with spines all over and very insulted faces.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "draws the poison from their spines and coats everyone's weapons with it",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "cuts out the poison as only a master cook can, for everyone's blades",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Pearl beds",
+    "Pearl sorting hut"
+   ],
+   "after": "The basket is empty, with a few loose spines on its bottom."
+  },
+  {
+   "name": "Singing siren",
+   "concept": "A beautiful siren with blue hair on a rock full of sharp spikes, singing so sweetly that everyone wants to climb up to her.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "sings higher, longer and louder than she can",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "beats a hammer on an iron pan until nobody can hear her song",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Siren rocks",
+    "Lagoon waterfall"
+   ],
+   "after": "She sits on her rock with her mouth shut and her arms folded, deeply offended.",
+   "classic": "siren singing"
+  },
+  {
+   "name": "Lifeguard with a whistle",
+   "concept": "A muscular merman on a high wooden chair with a red cap and a shell whistle at his lips, about to call for help.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him in a voice of command that his shift is over",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "promises him that nobody will run, jump or splash",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Blossom pool",
+    "Smooth white rocks"
+   ],
+   "after": "He leans back in his high chair with his cap over his eyes and the whistle hanging on its string."
+  },
+  {
+   "name": "Lion with a fish tail",
+   "concept": "A golden lion with a long blue fish tail instead of hind legs, lying on a white rock, roaring with one big paw raised.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Magic",
+     "makes a little light dance before its nose until it only wants to play",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "shoots a feather on a string past its nose until it only wants to play",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Smooth white rocks",
+    "Siren rocks"
+   ],
+   "after": "It lies on its back on the rock and pats the air with its paws like a playful cat."
+  },
+  {
+   "name": "Gate of two shells",
+   "concept": "Two giant white shells shut like a double door between two stone posts, closing the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads the old mermaid word on the shells and says it aloud",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "pushes the two heavy shells apart",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Lagoon waterfall",
+    "Water theatre",
+    "Blossom pool"
+   ],
+   "after": "The two shells stand wide open between their posts."
+  }
+ ]
+}

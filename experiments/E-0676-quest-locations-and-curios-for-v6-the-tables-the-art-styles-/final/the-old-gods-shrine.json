@@ -1,0 +1,460 @@
+{
+ "location": "The old gods' shrine",
+ "enemy": "Spirits",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Foot of the mossy stair",
+   "concept": "A long stone stair, green with moss, climbing straight up a wooded hillside between two weathered stone foxes.",
+   "ground": "A flat mossy landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Row of broken gates",
+   "concept": "A line of old red wooden gates, one behind another up the slope, some leaning, some broken, ivy hanging from their beams.",
+   "ground": "Old sunken paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Slope of stone foxes",
+   "concept": "A ferny hillside with dozens of small stone foxes sitting in rows, many without ears, all with faded red bibs.",
+   "ground": "Flat earth and moss",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Old washing trough",
+   "concept": "A long mossy stone trough full of green water, under a crooked little roof on four posts, wooden ladles along its edge.",
+   "ground": "Wet round pebbles",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bamboo grove",
+   "concept": "A dense grove of green bamboo as high as houses, with a few old stone lanterns glowing between the stems.",
+   "ground": "Dry fallen bamboo leaves",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Torn paper house",
+   "concept": "The priests' old house, its sliding paper walls in rags, a maple tree growing in through the open back.",
+   "ground": "Faded straw mats",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Old dance stage",
+   "concept": "A wooden dance stage with a sagging roof on four pillars, and one big faded pine tree painted on its back wall.",
+   "ground": "Grey weathered boards",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hidden fox shrine",
+   "concept": "A tiny red shrine deep in a crack between two high mossy rocks, half hidden behind a curtain of ivy.",
+   "ground": "Bare damp earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "hidden shrine"
+  },
+  {
+   "name": "Store of broken gods",
+   "concept": "A dim wooden storehouse with shelves up to the roof, full of dusty wooden gods without arms, heads or noses.",
+   "ground": "Dusty floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Toppled lantern terrace",
+   "concept": "A wide stone terrace high on the hill, with rows of fallen stone lanterns and a far view over misty woods.",
+   "ground": "Cracked stone slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Court of giant foxes",
+   "concept": "A wide overgrown courtyard between two sitting stone foxes as high as houses, small trees growing on their backs.",
+   "ground": "Mossy square slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Old gods' hall",
+   "concept": "A great wooden hall with holes in its roof, and three huge worn statues of sitting gods with ferns in their laps.",
+   "ground": "Dark cracked floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Woman with a stuck arm",
+   "concept": "An annoyed elf woman in travelling clothes, her arm stuck up to the elbow in the open mouth of a stone fox.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "rubs her arm with butter, and it slips out",
+     "Work"
+    ],
+    [
+     "Mining",
+     "chips the inside of the stone mouth a little wider",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Slope of stone foxes",
+    "Foot of the mossy stair"
+   ],
+   "after": "She stands beside the stone fox, laughing and holding up her free arm."
+  },
+  {
+   "name": "Fox mask priestess",
+   "concept": "A sly woman in a red robe and a white fox mask, kneeling at a whetstone and sharpening a long curved knife.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "speaks in the voice of an old god, and she bows her neck for the yoke",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at her until she drops the knife and bows her head",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Old dance stage",
+    "Hidden fox shrine"
+   ],
+   "after": "She kneels there with the mask pushed up and a sour face, her neck and both wrists locked in a wooden yoke.",
+   "classic": "wooden yoke"
+  },
+  {
+   "name": "Offering bowl",
+   "concept": "A wide stone bowl resting on the backs of three small stone foxes, heaped with old green coins and shining gold ones.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "picks out the gold so softly that no spirit notices",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "leaves sweet bean cakes as a fair exchange, as the custom allows",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Foot of the mossy stair",
+    "Hidden fox shrine"
+   ],
+   "after": "Only a few worthless green coins are left at the bottom of the bowl.",
+   "classic": "offering bowl"
+  },
+  {
+   "name": "Stone fox on a box",
+   "concept": "A mossy stone fox, sitting upright with one front paw set firmly on a small locked box.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "says the old greeting for foxes, and it lifts its paw",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "heaves the stone paw up and kicks the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Slope of stone foxes",
+    "Toppled lantern terrace"
+   ],
+   "after": "The stone fox sits there with one paw in the air and nothing under it."
+  },
+  {
+   "name": "Broken gate pillar",
+   "concept": "The broken red pillar of a holy gate, standing alone in its stone foot, with golden light glowing in the cracks of its wood.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "saws the glowing wood into short pieces",
+     "Work"
+    ],
+    [
+     "Melee",
+     "fells it with an axe and splits it",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Row of broken gates",
+    "Bamboo grove"
+   ],
+   "after": "Only a short, dull red stump is left in the stone foot."
+  },
+  {
+   "name": "Straw-wrapped wine barrels",
+   "concept": "A neat pyramid of six fat barrels of rice wine, each wrapped in straw and tied with rope.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "tests each barrel and takes those that are not vinegar",
+     "Work"
+    ],
+    [
+     "Survival",
+     "knocks on the barrels and rolls the full ones away",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Torn paper house",
+    "Store of broken gods"
+   ],
+   "after": "One single barrel is left, lying on its side with its lid off, empty."
+  },
+  {
+   "name": "White fox with a ball",
+   "concept": "A white fox with nine tails, lying on a flat stone with a glowing golden ball between its front paws.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "strokes its nine tails until it falls asleep",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "plays a slow tune on the flute until its eyes fall shut",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Bamboo grove",
+    "Torn paper house"
+   ],
+   "after": "It sleeps on the flat stone, curled up under its nine tails, and the golden ball is gone."
+  },
+  {
+   "name": "Little healing shrine",
+   "concept": "A little wooden shrine on a post, moss on its roof, warm green light shining out of its two open doors.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "says the old morning prayer, and the light closes everyone's wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "puts fresh flowers in its vase, and the light thanks everyone with new strength",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Old washing trough",
+    "Bamboo grove"
+   ],
+   "after": "The two little doors are shut, and no light comes out any more.",
+   "classic": "shrine that heals"
+  },
+  {
+   "name": "Table of paper charms",
+   "concept": "A low writing table with an ink stone, a thick brush and a stack of yellow paper charms against spirits.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "picks out the right charm for everyone's weapon",
+     "Work"
+    ],
+    [
+     "Magic",
+     "wakes the old power in the charms with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Torn paper house",
+    "Old dance stage"
+   ],
+   "after": "The brush and the ink stone lie on the table, and all the paper charms are gone."
+  },
+  {
+   "name": "Straw doll with nails",
+   "concept": "A straw doll as big as a person, sitting against a post, full of rusty nails, with dark red smoke creeping out of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "pulls all the nails out with pliers",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "draws the nails out gently, like splinters, and the curse ends",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Store of broken gods",
+    "Old dance stage"
+   ],
+   "after": "The doll sits there clean and yellow, without smoke, a heap of rusty nails beside it."
+  },
+  {
+   "name": "Three turning foxes",
+   "concept": "Three stone foxes in red bibs on one stone block, slowly turning their heads after the squad, their eyes lighting up.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "pulls the red bibs up over their eyes and sews them tight",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "slips behind them and ties their bibs over their eyes, one by one",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Row of broken gates",
+    "Toppled lantern terrace"
+   ],
+   "after": "All three foxes sit still, with their red bibs tied over their eyes.",
+   "classic": "statues that turn"
+  },
+  {
+   "name": "Crow man with a staff",
+   "concept": "A proud spirit with black wings and a crow's head, in a monk's robe, swinging a heavy wooden staff.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "beats him in a fair fight with sticks",
+     "Attack"
+    ],
+    [
+     "Negotiation",
+     "apologises politely for walking over his hill",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Toppled lantern terrace",
+    "Old dance stage"
+   ],
+   "after": "He bows deeply with folded wings, the staff lying on the ground in front of him."
+  },
+  {
+   "name": "Fallen stone gate",
+   "concept": "A fallen stone gate, its broken pillars and its thick beam lying crosswise over each other and blocking the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the big stones up with a pickaxe and clears them away",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "heaves the broken stones aside, one after the other",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Foot of the mossy stair",
+    "Row of broken gates",
+    "Old washing trough"
+   ],
+   "after": "The stones lie in two heaps, left and right, with a clear path between them."
+  }
+ ]
+}

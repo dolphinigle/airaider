@@ -1,0 +1,462 @@
+{
+ "location": "The empty village",
+ "enemy": "Fae",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Lane of open doors",
+   "concept": "A quiet village lane between thatched cottages, every front door wide open and a lamp burning in every hall.",
+   "ground": "A packed dirt lane",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cottage with dinner ready",
+   "concept": "A cosy cottage room with a long table, the plates still full and steaming, and all the chairs pushed back.",
+   "ground": "Scrubbed floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Well square",
+   "concept": "A small village square with a stone well, and full water buckets standing about where people put them down.",
+   "ground": "Round old cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tavern of full mugs",
+   "concept": "A timbered tavern with a full mug at every place, a fiddle on a chair and half-played cards on the tables.",
+   "ground": "Worn oak boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Village shop",
+   "concept": "A narrow shop with crowded shelves up to the ceiling, its scales still loaded and its money drawer hanging open.",
+   "ground": "Swept brown tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Church of left hats",
+   "concept": "A plain white village church with a hat, a cap or a bonnet left behind on every seat.",
+   "ground": "Bare stone flags",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pond of fishing rods",
+   "concept": "A round village pond with a ring of fishing rods still propped up on its far bank, an empty stool behind each one.",
+   "ground": "Short grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Half-mown hay field",
+   "concept": "A field mown only halfway, with a long line of scythes and rakes left standing upright where the mowers stopped.",
+   "ground": "Mown stubble",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Loft of turned-down beds",
+   "concept": "A long loft under the thatch with a row of turned-down beds, a nightcap ready on every pillow.",
+   "ground": "Creaky pine boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Road of dropped things",
+   "concept": "A road leading out to a round green hill, with dropped baskets, spoons, hats and slippers all along its far edge.",
+   "ground": "A trodden dirt road",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Empty fairground",
+   "concept": "A village fair with lit lanterns, striped stalls and a big wooden wheel that turns by itself, and nobody there.",
+   "ground": "Trampled fairground grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Open fairy hill",
+   "concept": "A round green hill standing open like a great door, with golden light and a wide stair inside it.",
+   "ground": "Flat meadow grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Hollow firewood log",
+   "concept": "A thick hollow log standing on a chopping block, with somebody's hidden gold coins shining out through a crack.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "splits it with one blow of the axe",
+     "Attack"
+    ],
+    [
+     "Crafting",
+     "saws the log in two",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Lane of open doors",
+    "Pond of fishing rods"
+   ],
+   "after": "The two halves of the log lie empty on the chopping block."
+  },
+  {
+   "name": "Rocking chair with a box",
+   "concept": "An empty rocking chair that rocks by itself, with a small locked box on its seat.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "asks the unseen sitter to rest, and the chair stops",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "snatches the box when the chair swings forward",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Loft of turned-down beds",
+    "Cottage with dinner ready"
+   ],
+   "after": "The rocking chair stands still, and there is nothing on its seat."
+  },
+  {
+   "name": "Half-deaf bell ringer",
+   "concept": "A strong wolfkin woman in a bell ringer's leather gloves, wax in both ears, wondering where everybody has gone.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "takes the wax out of her ears and tells her everything",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "acts out for her how the fairies led everybody away",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Church of left hats",
+    "Lane of open doors"
+   ],
+   "after": "She stands there with a determined smile, her sleeves rolled up and a travel bag on her back."
+  },
+  {
+   "name": "Uninvited dinner guest",
+   "concept": "A woman with golden curls and a full thief's sack, sitting at a little table and eating up somebody else's dinner.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "serves her three more helpings, until she is too full to run away",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at her to put her hands behind the chair",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Cottage with dinner ready",
+    "Tavern of full mugs"
+   ],
+   "after": "She sits tied to the chair with a long tablecloth, her hands behind it, a napkin round her neck and her face sour.",
+   "classic": "tied to a chair"
+  },
+  {
+   "name": "Wooden villager",
+   "concept": "A life-size man carved out of pale fairy wood in a farmer's clothes, left on a stool in place of the real one.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "saws him into boards, for fairy wood never rots",
+     "Work"
+    ],
+    [
+     "Nature",
+     "splits the fairy wood along its grain",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Tavern of full mugs",
+    "Church of left hats",
+    "Half-mown hay field"
+   ],
+   "after": "Only the farmer's hat and clothes lie on the stool."
+  },
+  {
+   "name": "Cart of sweets",
+   "concept": "A little striped handcart full of glass jars of boiled sweets in every colour.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes them and packs the best kinds",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "tests them for fairy magic and packs the harmless ones",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Well square",
+    "Village shop",
+    "Road of dropped things"
+   ],
+   "after": "The jars on the cart are empty, with one red sweet left in the last of them."
+  },
+  {
+   "name": "Silver in the flour",
+   "concept": "An open flour barrel with the handles of silver spoons, forks and knives sticking out of the flour.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "sifts the flour until every last spoon is found",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows that people hide their silver from fairies like this, and digs it all out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Village shop",
+    "Cottage with dinner ready"
+   ],
+   "after": "There is nothing but flour in the barrel, with a deep hole in the middle.",
+   "classic": "silverware"
+  },
+  {
+   "name": "Table that sets itself",
+   "concept": "A small square table on which a roast goose, bread and full jugs are just appearing out of golden sparks.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "says the right magic words, and it serves a feast for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Spirit",
+     "says grace, and it serves everyone the very best it has",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Half-mown hay field",
+    "Tavern of full mugs"
+   ],
+   "after": "The table is bare except for a few crumbs and bones, and the sparks are gone.",
+   "classic": "table that sets itself"
+  },
+  {
+   "name": "Rack of frying pans",
+   "concept": "A wooden rack on two feet, hung with a dozen heavy iron frying pans.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "gives each pan a sharp edge, for iron burns fairies",
+     "Work"
+    ],
+    [
+     "Melee",
+     "hands them out and shows how to hit with them, for iron burns fairies",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Village shop",
+    "Well square"
+   ],
+   "after": "The rack is bare."
+  },
+  {
+   "name": "Wild swing boat",
+   "concept": "A red fairground swing boat in its wooden frame, swinging by itself so hard that it knocks everybody down.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "jumps in, brings it to a stop and ties it up",
+     "Work"
+    ],
+    [
+     "Survival",
+     "catches it with a rope and ties it to its frame",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Well square",
+    "Road of dropped things"
+   ],
+   "after": "The swing boat hangs still, tied to its frame with a thick rope."
+  },
+  {
+   "name": "Fairy at a chessboard",
+   "concept": "A masked fairy lord at a small chess table, its pieces shaped like farmers, bakers and cows, waiting to win the squad as well.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "beats him with a trap from an old chess book",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "makes his queen vanish up a sleeve",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Church of left hats",
+    "Pond of fishing rods",
+    "Tavern of full mugs"
+   ],
+   "after": "He shrugs with open hands, and his king lies on its side on the board.",
+   "classic": "chess player"
+  },
+  {
+   "name": "Wolf in a nightcap",
+   "concept": "A big grey wolf in a lace nightcap sitting up in a narrow bed, the blanket pulled up to its long teeth.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scolds it like a dog that has been on the bed",
+     "Angry"
+    ],
+    [
+     "Doctor",
+     "tells it that it looks terribly ill and must not get up for a week",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Loft of turned-down beds",
+    "Cottage with dinner ready"
+   ],
+   "after": "It has pulled the blanket right over its head, and only the tip of the nightcap looks out."
+  },
+  {
+   "name": "Wool across the way",
+   "concept": "Two wooden gateposts with all the wool of the village wound between them, red, blue and yellow, so thick that nobody can pass.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "finds the loose ends and winds all the wool up",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "undoes the hundred knots one after the other and rolls the wool up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Lane of open doors",
+    "Road of dropped things",
+    "Half-mown hay field"
+   ],
+   "after": "The two posts stand free, with three fat balls of wool beside them."
+  }
+ ]
+}

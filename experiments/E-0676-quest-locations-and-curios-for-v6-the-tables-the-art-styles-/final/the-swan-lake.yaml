@@ -1,0 +1,187 @@
+# The swan lake (Fae, Waterside). One writer, rooms and curios together.
+location: The swan lake
+enemy: Fae
+land: Waterside
+rooms:
+- name: Birch path to the lake
+  concept: A straight path between slender white birches, with a wide lake shining in the moonlight at its end.
+  ground: Fine pale sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Silver boat landing
+  concept: A white stone quay in the moonlight with a row of slim silver boats, tied to their posts with silk ribbons.
+  ground: White stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Shore of swan nests
+  concept: A pale moonlit shore with empty swans' nests as big as haystacks between tall silver reeds.
+  ground: Flat white pebbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Swan-neck bridge
+  concept: A white bridge over a narrow arm of the lake, held up by two giant marble swans with crossed necks.
+  ground: A mown grassy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Pavilion by the lake
+  concept: A round white pavilion with thin columns and climbing roses, on a moonlit lawn that runs down to the lake.
+  ground: Short soft lawn
+  cover: outdoors
+  holds: [fight, curio]
+  classic: garden pavilion
+- name: Shell stage
+  concept: A giant white sea shell standing open like a stage, with little golden chairs and music stands inside it.
+  ground: Smooth pale paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Black swan bay
+  concept: A dark bay with dead trees standing in the water, a broken black boat and black feathers everywhere on its far shore.
+  ground: Firm black sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Feather cloak room
+  concept: A long white room with rows of swan-feather cloaks on silver hooks, and a pair of slippers under each one.
+  ground: Pale wooden floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Dancers' practice hall
+  concept: A high bare hall with a long wooden bar in front of a wall of mirrors, and tall windows full of moonlight.
+  ground: Smooth light parquet
+  cover: indoors
+  holds: [fight, curio]
+- name: White lake stairs
+  concept: Broad marble stairs rising out of the dark lake to a small summer palace with golden lit windows.
+  ground: A wide marble terrace
+  cover: outdoors
+  holds: [fight, curio]
+- name: Marble dance floor
+  concept: The middle of a round marble dance floor far out on the lake, with tall silver lamps, marble swans and the still black water behind.
+  ground: Polished white marble
+  cover: outdoors
+  holds: [fight, boss]
+- name: Great swan ship
+  concept: A white ship as big as a castle, shaped like a swan with raised wings, lying at a silver quay in the moonlight.
+  ground: Silver-grey planks
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Cello case full of gold
+  concept: A black cello case standing upright on its foot, so full that gold coins are squeezing out beside its lock.
+  kind: thing
+  skills:
+  - [Roguery, picks the lock with a hairpin, Work]
+  - [Ranged, shoots the lock off, Attack]
+  holds: [gold]
+  rooms: [Shell stage, "Dancers' practice hall"]
+  after: The case stands wide open, with nothing in it but red velvet.
+- name: Box under a boat
+  concept: A slim silver boat lying upside down on the ground, the corner of a small box looking out from under it.
+  kind: thing
+  skills:
+  - [Athletics, tips the boat over with both arms, Work]
+  - [Crafting, levers the boat over with a long pole, Work]
+  holds: [loot box]
+  rooms: [Black swan bay, Shore of swan nests]
+  after: The boat lies the right way up, and the box is gone.
+- name: Prince in boatman's clothes
+  concept: A handsome man with perfect hair in a patched boatman's shirt, leaning on an oar, a small crown sticking out of his pocket.
+  kind: person
+  skills:
+  - [Lore, "knows his face from the coins, and promises to keep his secret", Talk]
+  - [Negotiation, "offers him a false name, good pay and a real adventure", Talk]
+  holds: [recruit]
+  rooms: [Silver boat landing, White lake stairs]
+  after: He winks with a finger on his lips, a travel bag over his shoulder and no crown to be seen.
+  classic: prince in disguise
+- name: Black swan dancer
+  concept: A proud fairy woman in a black feather dress, on the tips of her toes, with a long red silk ribbon to catch travellers with.
+  kind: person
+  skills:
+  - [Artistry, spins her in a dance until the ribbon is wound around her, Work]
+  - [Athletics, grabs the end of the ribbon and runs around her with it, Work]
+  holds: [captive]
+  rooms: ["Dancers' practice hall", Feather cloak room]
+  after: She stands wrapped in her own red ribbon from her shoulders to her knees, arms and all, with a big bow and a cross face.
+  classic: dancer
+- name: Nest of silver feathers
+  concept: An empty swan's nest as big as a cart, lined with long feathers of shining silver.
+  kind: thing
+  skills:
+  - [Tailoring, sorts the silver feathers and ties them into bundles, Work]
+  - [Nature, "knows which feathers the moon has turned to silver, and takes only those", Work]
+  holds: [material]
+  rooms: [Black swan bay, Swan-neck bridge]
+  after: Only bare reeds and twigs are left in the nest.
+- name: Tub of sparkling wine
+  concept: A silver tub on three feet, full of ice and dark green bottles of sparkling wine.
+  kind: thing
+  skills:
+  - [Cooking, tastes one and packs the good bottles in straw, Work]
+  - [Alchemy, "seals the corks with wax, so that the bubbles stay in", Work]
+  holds: [goods]
+  rooms: [Silver boat landing, Pavilion by the lake]
+  after: There is nothing in the tub but half-melted ice.
+- name: Satyr with a magic flute
+  concept: A satyr man sitting on a rock and playing a silver flute, his own goat hooves dancing to it against his will.
+  kind: person
+  skills:
+  - [Artistry, beats him in a music contest and wins the flute, Work]
+  - [Negotiation, "buys the flute from him, for his feet are very tired", Talk]
+  holds: [valuable item]
+  rooms: [Shell stage, Birch path to the lake]
+  after: He sits on the rock with empty hands and rubs his tired hooves with a smile.
+  classic: magic flute
+- name: Cream puff swans
+  concept: A small round table with a high tower of cream puffs on it, each one shaped like a little swan.
+  kind: thing
+  skills:
+  - [Cooking, fills the last ones with cream and shares them all out, "Work, then all Rest"]
+  - [Nature, "puts fresh berries on them that give strength, and everyone eats", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Pavilion by the lake, White lake stairs]
+  after: Only crumbs and a little sugar are left on the table.
+- name: Candle stand of soft wax
+  concept: A silver candle stand as tall as a person, its many arms thick with soft, dripping wax.
+  kind: thing
+  skills:
+  - [Doctor, "plugs everyone's ears with the wax against the fairies' magic music", Work]
+  - [Survival, "kneads the wax into earplugs, so that no fairy tune can harm anyone", Work]
+  holds: [next fight easier]
+  rooms: [Feather cloak room, "Dancers' practice hall"]
+  after: The candle stand is bare, without any candles or wax.
+- name: Angry black swans
+  concept: Five big black swans with red beaks standing in a row, hissing and spreading their wings.
+  kind: animal
+  skills:
+  - [Animal Handling, stands sideways and talks softly until they settle down, Talk]
+  - [Intimidation, spreads both arms and hisses back even louder, Angry]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Shore of swan nests, Black swan bay, Swan-neck bridge]
+  after: The five swans sit in a row on the ground with their heads under their wings.
+- name: Fairy conductor
+  concept: A fairy man in a black tailcoat on a small golden step, raising his stick to call up the fairies' whole orchestra.
+  kind: person
+  skills:
+  - [Leadership, tells him that the concert does not begin for another hour, Talk]
+  - [Roguery, secretly turns his pocket watch back by an hour, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Shell stage, White lake stairs, Birch path to the lake]
+  after: He has put his stick under his arm and looks impatiently at his golden pocket watch.
+- name: Bear in a dancing skirt
+  concept: A huge brown bear in a white dancing skirt, its arms wide open for a partner whom it will squeeze far too hard.
+  kind: animal
+  skills:
+  - [Artistry, dances one step out of its reach until it is tired, Work]
+  - [Animal Handling, "bows to it, and talks it down onto its belly with a calm voice", Talk]
+  holds: ["danger: one injury"]
+  rooms: ["Dancers' practice hall", Pavilion by the lake, Shore of swan nests]
+  after: It lies flat on its belly in its white skirt, tired and happy.
+- name: Row of marble dancers
+  concept: Five marble dancers in a row across the way, holding hands so tightly that nobody can get between them.
+  kind: thing
+  skills:
+  - [Magic, "wakes the middle one with a spell, and she steps aside", Attack]
+  - [Mining, cuts the stone hands apart and moves the middle one aside, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Pavilion by the lake, Swan-neck bridge, Birch path to the lake]
+  after: The middle dancer stands to one side, and there is a wide gap in the row.

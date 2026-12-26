@@ -1,0 +1,186 @@
+location: The holy lake
+enemy: Spirits
+land: Waterside
+rooms:
+- name: Lantern boardwalk
+  concept: A broad boardwalk through high green reeds, with a paper lantern on every post and the still lake shining behind.
+  ground: Broad grey boards
+  cover: outdoors
+  holds: [fight, curio]
+- name: Candle boat shore
+  concept: A flat open shore on a mirror-still lake, with hundreds of tiny candle boats floating far out over the water.
+  ground: Fine grey pebbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Boat makers' shed
+  concept: An open shed on the shore where the tiny boats are made, with full shelves, glue pots and strings of folded paper boats.
+  ground: Boards with paper scraps
+  cover: half covered
+  holds: [fight, curio]
+- name: Fishing hut on stilts
+  concept: The inside of a small hut over the water, with nets, floats and rods on its walls and a wide window to the lake.
+  ground: Worn dark floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Pilgrims' pier
+  concept: A long wooden pier running straight out into the lake, with white flags along it and a small island far away.
+  ground: Wide wooden planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Gate in the lake
+  concept: A tall wooden gate standing all alone in the shallow water, with a thick straw rope hanging from its beam.
+  ground: Flat wet sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Round bridge
+  concept: A high, round wooden bridge over a narrow arm of the lake, making a full circle with its own reflection.
+  ground: A mown grassy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Stairs under the water
+  concept: Wide stone stairs leading down into the clear lake, with rows of stone statues standing on the lake bed.
+  ground: A broad stone landing
+  cover: outdoors
+  holds: [fight, curio]
+- name: Pine island
+  concept: A small rocky island with bent old pines, stone lanterns between them and mist lying over the lake behind.
+  ground: Flat bare rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Painted boat hall
+  concept: A long boathouse with a huge festival boat on wooden blocks, painted red and gold, with a carved swan at its bow.
+  ground: Clean swept planks
+  cover: indoors
+  holds: [fight, curio]
+- name: Floating prayer platform
+  concept: The open middle of the lake, seen from a great raft, with a ring of tall candle stands and thousands of candle boats around it.
+  ground: Smooth lashed logs
+  cover: outdoors
+  holds: [fight, boss]
+- name: Shrine on the island
+  concept: A large old wooden shrine standing on posts over the water, with wide steps, a curved roof and rows of glowing lanterns.
+  ground: A wide wooden landing
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Woman on a broken raft
+  concept: A wolfkin woman sitting on a small raft with torn ropes and loose logs, a long pole across her knees.
+  kind: person
+  skills:
+  - [Crafting, ties the logs together again with new rope, Work]
+  - [Athletics, pushes the logs together and pulls the ropes tight, Work]
+  holds: [recruit]
+  rooms: [Candle boat shore, "Pilgrims' pier"]
+  after: She stands laughing on the raft with the pole in her hand, its logs straight and tightly roped.
+  classic: raft to mend
+- name: Candle boat robber
+  concept: A sly woman with wet trousers, kneeling at a heap of stranded candle boats and picking the silver coins out of them.
+  kind: person
+  skills:
+  - [Roguery, creeps up from behind and throws a fishing net over her, Walk]
+  - [Artistry, "wails like a drowned ghost, and she runs straight into a net", Work]
+  holds: [captive]
+  rooms: [Candle boat shore, Gate in the lake]
+  after: She kneels there with a sour face, a fishing net wound around her from shoulders to knees and her wrists roped together.
+  classic: wrapped in a net
+- name: Boat with a golden sail
+  concept: A candle boat as long as a person, propped up on two blocks, its white sail sewn all over with gold coins.
+  kind: thing
+  skills:
+  - [Tailoring, unpicks the threads and gathers the coins one by one, Work]
+  - [Smithing, snips the wire rings of the coins with pliers, Work]
+  holds: [gold]
+  rooms: [Fishing hut on stilts, "Boat makers' shed"]
+  after: The boat stands on its blocks with a plain white sail, a few loose threads hanging from it.
+- name: Box in a paper lantern
+  concept: A big round paper lantern on a wooden stand, glowing warmly, with the dark shadow of a small box inside it.
+  kind: thing
+  skills:
+  - [Melee, slits the paper with one clean cut, Attack]
+  - [Ranged, "shoots the lantern open, and the box tumbles out", Attack]
+  holds: [loot box]
+  rooms: [Lantern boardwalk, Painted boat hall]
+  after: The paper of the lantern is torn open at the front, with nothing but its candle inside.
+- name: Giant carp bones
+  concept: The skeleton of a carp as big as a cart, propped up on stones, its back still covered with shining golden scales.
+  kind: thing
+  skills:
+  - [Cooking, "scrapes the scales off with a big knife, as with any fish", Work]
+  - [Mining, breaks the hard scales off with hammer and chisel, Work]
+  holds: [material]
+  rooms: [Stairs under the water, Pine island]
+  after: Only the white bones of the carp are left on the stones, without a single scale.
+- name: Table of candle boats
+  concept: A long table with rows of new little wooden boats, each with a white candle in it.
+  kind: thing
+  skills:
+  - [Crafting, packs boats and candles in straw so that nothing breaks, Work]
+  - [Alchemy, pours fresh wax for the last ones and packs them all up, Work]
+  holds: [goods]
+  rooms: ["Boat makers' shed", Lantern boardwalk]
+  after: The table is empty except for a few drops of wax.
+  classic: candles
+- name: Lady of the lake
+  concept: A beautiful pale woman of water and light, sitting on a flat rock with a shining sword across her knees.
+  kind: person
+  skills:
+  - [Negotiation, promises her that the sword will only defend the weak, Talk]
+  - [Spirit, "opens an honest heart to her, and she gives the sword away gladly", Talk]
+  holds: [valuable item]
+  rooms: [Stairs under the water, Pine island]
+  after: She sits smiling on her rock, her lap empty and one hand raised to wave goodbye.
+  classic: lady of the lake
+- name: Shrine keeper with a ladle
+  concept: A smiling elf woman in a white robe, kneeling beside a wooden tub of glowing water with a long ladle in her hand.
+  kind: person
+  skills:
+  - [Doctor, cleans everyone's wounds with the water she pours, Work]
+  - [Lore, "greets her as the custom asks, and she pours healing water over everyone", Talk]
+  holds: [heals the squad]
+  rooms: ["Pilgrims' pier", Round bridge]
+  after: She kneels smiling beside the empty tub, with the ladle lying across its edge.
+- name: Spirits' lantern boat
+  concept: A small wooden boat on two trestles, carrying a huge unlit paper lantern that lures spirits away.
+  kind: thing
+  skills:
+  - [Magic, lights the lantern with a blue spell that spirits cannot resist, Attack]
+  - [Survival, lights the lantern with flint and dry grass, Work]
+  holds: [next fight easier]
+  rooms: ["Pilgrims' pier", Painted boat hall]
+  after: The lantern on the boat glows brightly, and a swarm of small blue spirit lights circles around it.
+- name: Fighting cranes
+  concept: Two huge white cranes made of mist, fighting beak to beak, with feathers as sharp as knives flying all around.
+  kind: animal
+  skills:
+  - [Animal Handling, steps between them and calms both with slow hands, Work]
+  - [Intimidation, roars so loudly that they forget their quarrel, Angry]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Pine island, Round bridge]
+  after: They stand close together with folded wings and their long necks bent towards each other.
+- name: Angry fisherman
+  concept: A scowling old shaman sitting with a fishing rod, his glowing hand raised to call the lake spirits on noisy people.
+  kind: person
+  skills:
+  - [Nature, calls a fat fish straight onto his hook, Work]
+  - [Leadership, makes the whole squad stand still until he has caught his fish, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Fishing hut on stilts, Round bridge]
+  after: He sits there beaming, with a huge fish in both arms and no more glow around his hand.
+- name: Water horse
+  concept: A dark green horse with dripping water weed for a mane, stamping its wet hooves and showing teeth as sharp as a pike's.
+  kind: animal
+  skills:
+  - [Smithing, "touches it with a cold iron horseshoe, which tames every water horse", Work]
+  - [Athletics, grabs its mane and holds on until it gives up, Work]
+  holds: ["danger: one injury"]
+  rooms: [Stairs under the water, Gate in the lake]
+  after: It stands quietly with its head bowed and its mouth closed, water dripping from its mane.
+- name: Wall of water
+  concept: A wall of clear water standing upright between two carved posts, taller than a person, with fish swimming in it.
+  kind: thing
+  skills:
+  - [Magic, pushes the water apart with a spell, Attack]
+  - [Nature, asks the water politely to go back to the lake, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Lantern boardwalk, Round bridge, Gate in the lake]
+  after: The two carved posts stand there dripping, and the way between them is open.

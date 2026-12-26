@@ -1,0 +1,187 @@
+location: The sacred grove
+enemy: Spirits
+land: Wilderness
+rooms:
+- name: Two gate oaks
+  concept: Two ancient oaks standing like gateposts, with a thick straw rope and white paper strips hung from one to the other.
+  ground: A soft forest path
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ribbon birches
+  concept: A light wood of slim white birches, every trunk tied with long ribbons in red, yellow and blue.
+  ground: Short pale grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Stepping stone brook
+  concept: A clear brook with a line of round stepping stones across it, and many tiny wooden water wheels turning in the current.
+  ground: A flat grassy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fern gully
+  concept: A narrow sunken path between two steep banks of fern, with a living bridge of twisted roots high above it.
+  ground: Damp black earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Druids' moss huts
+  concept: Four round huts with roofs of living moss, low under old trees, with bunches of herbs drying at their doors.
+  ground: Trodden earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Forest clearing
+  concept: A wide round clearing full of light, with a ring of low tree stumps around a flat stone table.
+  ground: Thick green moss
+  cover: outdoors
+  holds: [fight, curio]
+  classic: forest clearing
+- name: Trees with faces
+  concept: A row of broad old lime trees with friendly bearded faces carved into their trunks, each with a wreath of leaves.
+  ground: Flat earth with fallen leaves
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fallen giant tree
+  concept: A huge fallen tree, lying across the whole back as high as a house, with a row of young trees growing on it.
+  ground: Short forest grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hollow of lights
+  concept: A dark hollow under dense fir trees, with hundreds of small golden lights floating between the black trunks.
+  ground: Fallen fir needles
+  cover: half covered
+  holds: [fight, curio]
+- name: Willow tent
+  concept: The space under one giant weeping willow, its branches hanging down to the ground all around like a green curtain.
+  ground: Dry bare earth
+  cover: half covered
+  holds: [fight, curio]
+- name: Ring of seven trees
+  concept: Seven giant trees in a wide ring, their crowns grown together high above into one great green dome.
+  ground: Smooth flat moss
+  cover: half covered
+  holds: [fight, boss]
+- name: Rope-bound oak
+  concept: An oak as wide as a castle tower, with a rope as thick as a person around its trunk and small lights in its branches.
+  ground: Raked bare earth
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Rooted woodcutter
+  concept: A big orc man with an axe on his back, tugging at his own boots, which have grown roots deep into the ground.
+  kind: person
+  skills:
+  - [Nature, "asks the roots kindly, and they let go of his feet", Work]
+  - [Tailoring, "cuts the seams of the boots open, so that he can step out", Work]
+  holds: [recruit]
+  rooms: [Ribbon birches, Fallen giant tree]
+  after: He stands barefoot and laughing beside the two rooted boots, his axe over his shoulder.
+- name: Holy wood thief
+  concept: A smug woman with a big saw, sitting on a stack of freshly cut branches that still have holy ribbons on them.
+  kind: person
+  skills:
+  - [Negotiation, "agrees on a price for the wood, and ropes the hand she holds out for the money", Talk]
+  - [Intimidation, roars at her until she drops the saw and gives up, Angry]
+  holds: [captive]
+  rooms: [Fallen giant tree, Forest clearing]
+  after: She sits on the stack with a sour face, her hands roped together and her arms tied to her sides with holy ribbons.
+  classic: roped hands
+- name: Badger with gold strings
+  concept: A big wooden badger sitting on a flat stone, with string after string of gold coins hung around its neck.
+  kind: thing
+  skills:
+  - [Smithing, snips the wire of the strings with pliers, Work]
+  - [Roguery, lifts the strings off without one clink, Work]
+  holds: [gold]
+  rooms: [Two gate oaks, Trees with faces]
+  after: The wooden badger sits there with a bare neck.
+- name: Box among ribbons
+  concept: A small box hanging between two slim birches, held in the air by a hundred knotted ribbons in every colour.
+  kind: thing
+  skills:
+  - [Tailoring, undoes the tight knots with a needle, Work]
+  - [Melee, cuts all the ribbons with one blow, Attack]
+  holds: [loot box]
+  rooms: [Ribbon birches, Willow tent]
+  after: The two slim birches stand there with loose ribbons hanging from them, and the box is gone.
+- name: Giant glowing acorn
+  concept: An acorn as big as a barrel, standing upright in the moss, with golden light shining through a crack in its shell.
+  kind: thing
+  skills:
+  - [Mining, splits the shell with a wedge and takes the shining kernel out, Work]
+  - [Alchemy, draws the glowing oil out of it into bottles, Work]
+  holds: [material]
+  rooms: [Forest clearing, Hollow of lights]
+  after: The shell stands there split open, dark and hollow.
+- name: Reel of holy rope
+  concept: A wooden reel as high as a person, wound full of thick new straw rope for the holy trees.
+  kind: thing
+  skills:
+  - [Crafting, cuts the rope into handy lengths and ties them up, Work]
+  - [Athletics, pulls the whole rope off and coils it over one shoulder, Work]
+  holds: [goods]
+  rooms: [Two gate oaks, "Druids' moss huts"]
+  after: The wooden reel is empty, with a few straws hanging from it.
+- name: Golden branch
+  concept: A small gnarled tree, a little taller than a person, with one single branch of pure gold among the green ones.
+  kind: thing
+  skills:
+  - [Smithing, saws the gold through cleanly with a fine metal saw, Work]
+  - [Nature, "asks the tree for its gift, and the branch comes off by itself", Work]
+  holds: [valuable item]
+  rooms: [Willow tent, Stepping stone brook]
+  after: The little tree has only its green branches, with a clean pale mark where the golden one was.
+- name: Moss bear
+  concept: A huge bear made of soft moss, lying on its belly half asleep, a warm green light shining out of its fur.
+  kind: animal
+  skills:
+  - [Animal Handling, "scratches its ears until it hums, and its light heals everyone who leans on it", Work]
+  - [Doctor, presses its healing moss gently onto everyone's wounds, Work]
+  holds: [heals the squad]
+  rooms: [Fern gully, Hollow of lights]
+  after: It sleeps with a smile, its light gone out and white daisies open all over its back.
+- name: Spirit drum
+  concept: A drum made of a hollow tree trunk, as high as a person's chest, with glowing paw prints on its skin.
+  kind: thing
+  skills:
+  - [Artistry, "beats the old rhythm, and a helpful spirit comes", Work]
+  - [Spirit, "calls a kind forest spirit with a few soft beats, and it comes to help", Work]
+  holds: [next fight easier]
+  rooms: ["Druids' moss huts", Forest clearing]
+  after: A big owl of green light sits on the drum, ready to fly along with the squad.
+  classic: drum that calls
+- name: Angry little lights
+  concept: A little wooden spirit house on a post, its roof broken, with a swarm of angry red lights whirling around it.
+  kind: thing
+  skills:
+  - [Crafting, "mends the roof, and the lights go home", Work]
+  - [Magic, "puts the roof back together with a spell, and the lights calm down", Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Hollow of lights, Stepping stone brook]
+  after: The roof is whole again, and warm golden light shines quietly out of the little windows.
+- name: Singing drunk druid
+  concept: A druid woman with a crooked crown of leaves, sitting beside a wine jug and singing so loudly that the spirits wake up.
+  kind: person
+  skills:
+  - [Doctor, "gives her bitter drops for a clear head, and she goes quiet", Work]
+  - [Cooking, stirs her a salty broth against the drink, Work]
+  holds: ["danger: next fight harder"]
+  rooms: ["Druids' moss huts", Willow tent]
+  after: She sits there silent and embarrassed, one hand on her forehead and the jug lying empty beside her.
+  classic: drunk druid
+- name: Bramble boar
+  concept: A big boar made of thorny brambles, its head down and one hoof scraping the ground.
+  kind: animal
+  skills:
+  - [Survival, throws a whole heap of acorns in front of its nose, Work]
+  - [Ranged, shoots a shower of acorns down from the nearest oak, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Fern gully, Stepping stone brook]
+  after: It stands there chewing happily, its nose deep in a heap of acorns.
+- name: Talking tree
+  concept: A broad old tree with a grumpy bearded face in its bark, its two thick branch arms crossed over the path.
+  kind: person
+  skills:
+  - [Lore, greets him with the polite old words that trees expect, Talk]
+  - [Leadership, praises his long watch and gives him the rest of the day off, Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Trees with faces, Fern gully, Two gate oaks]
+  after: He smiles and holds both branch arms high, and the path under them is open.
+  classic: talking tree

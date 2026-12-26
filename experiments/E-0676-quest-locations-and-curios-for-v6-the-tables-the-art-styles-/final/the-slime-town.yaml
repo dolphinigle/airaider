@@ -1,0 +1,186 @@
+location: The slime town
+enemy: Slimes
+land: Settlement
+rooms:
+- name: Lower town gate
+  concept: A stone town gate at the foot of a steep hill, with a stream of green and pink slime running out through it.
+  ground: A cobbled road
+  cover: outdoors
+  holds: [fight, curio]
+- name: Slimy high street
+  concept: The foot of a steep street of tall crooked houses, three bright streams of slime running down its steps.
+  ground: Flat wet cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Market on barrels
+  concept: A market square with all its stalls standing on barrels and planks, high above a shallow lake of orange slime.
+  ground: Raised wooden boards
+  cover: outdoors
+  holds: [fight, curio]
+- name: Town laundry
+  concept: A big steamy laundry with rows of wooden tubs, copper kettles and lines of sheets with bright slime stains.
+  ground: Wet stone tiles
+  cover: indoors
+  holds: [fight, curio]
+  classic: laundry
+- name: Umbrella lane
+  concept: A narrow lane with hundreds of open umbrellas hung between its roofs to catch the dripping slime.
+  ground: Swept paving stones
+  cover: half covered
+  holds: [fight, curio]
+- name: Three fish fountain
+  concept: A small round square with a fountain of three stone fish, each spitting slime of another colour.
+  ground: Round flat cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Plumber's workshop
+  concept: A crowded workshop with copper pipes, taps and boilers piled up to its roof behind a long bench.
+  ground: Worn floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Dripping tavern
+  concept: A low tavern with its chairs up on the tables, and buckets everywhere under the slime that drips from its ceiling.
+  ground: Old oak boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Sandbag street
+  concept: A street with walls of sandbags along all its houses, and a little plank bridge to every front door.
+  ground: Dry cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Courtyard of gutters
+  concept: A deep narrow courtyard with crooked gutters and drain pipes all over its walls, slime pouring from every one.
+  ground: Mossy flagstones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Slimy town hall
+  concept: A grand hall with a wide marble staircase, a thick rainbow of slime flowing down it between golden banisters.
+  ground: Black and white tiles
+  cover: indoors
+  holds: [fight, boss]
+- name: Great drain square
+  concept: The highest square of the town, with a round drain as big as a pond and bright slime boiling up out of it.
+  ground: Broad paving stones
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Street sweeper's barrel
+  concept: A street sweeper's barrel on two wheels with a broom in it, full of pink slime with gold coins shining inside.
+  kind: thing
+  skills:
+  - [Cooking, strains the slime through a flour sieve and keeps the coins, Work]
+  - [Alchemy, thins the slime with soda until the coins can be picked out, Work]
+  holds: [gold]
+  rooms: [Slimy high street, Three fish fountain]
+  after: Only a little thin pink water and the broom are left in the barrel, without a single coin.
+- name: Laundry press with box
+  concept: A big laundry press with two wooden rollers, and a small flat box jammed tightly between them.
+  kind: thing
+  skills:
+  - [Crafting, takes the press apart just enough to lift the upper roller, Work]
+  - [Smithing, "knocks the rusty screws loose, and the rollers move apart", Work]
+  holds: [loot box]
+  rooms: [Town laundry, "Plumber's workshop"]
+  after: The two rollers stand wide apart, with nothing between them.
+- name: Cook with a ladle
+  concept: A big man in a cook's apron, practising sword strokes with a ladle, a pot lid on his arm as a shield.
+  kind: person
+  skills:
+  - [Melee, "fights a practice round with him, and he does well", Attack]
+  - [Leadership, tells him that every company needs a brave cook, Talk]
+  holds: [recruit]
+  rooms: [Dripping tavern, Market on barrels]
+  after: He stands there beaming, with a packed travel bag on his back and a frying pan over his shoulder.
+  classic: cook who wants adventure
+- name: Crooked plumber
+  concept: A sly woman in a leather apron, secretly sawing holes in an upright drain pipe, a big wheelbarrow of tools beside her.
+  kind: person
+  skills:
+  - [Intimidation, roars at her so suddenly that she falls into the wheelbarrow, Angry]
+  - [Roguery, creeps up and tips her into her own wheelbarrow, Walk]
+  holds: [captive]
+  rooms: ["Plumber's workshop", Courtyard of gutters]
+  after: She sits tied up in her own wheelbarrow, her hands and feet roped, and looks very annoyed.
+  classic: tied up in a wheelbarrow
+- name: Dried-up slime
+  concept: A big slime, dried hard like old glue on top of an iron stove, with a bright blue core shining in its middle.
+  kind: thing
+  skills:
+  - [Doctor, cuts the core out as neatly as a surgeon, Work]
+  - [Lore, "knows where such slimes crack, and taps it open right there", Work]
+  holds: [material]
+  rooms: [Dripping tavern, Town laundry]
+  after: The dry slime on the stove is split open, and the blue core is gone.
+- name: Umbrella seller
+  concept: A cheerful catfolk man beside a barrow full of bright umbrellas, holding an open one over his head.
+  kind: person
+  skills:
+  - [Negotiation, talks him into a good price for the whole barrow, Talk]
+  - [Tailoring, "mends his torn umbrellas, and he pays with all the others", Work]
+  holds: [goods]
+  rooms: [Umbrella lane, Market on barrels]
+  after: He stands smiling beside his empty barrow, under his last open umbrella.
+- name: Mayor's statue
+  concept: A bronze statue of a fat mayor with a real golden chain around his neck, pink slime dripping from his hat.
+  kind: thing
+  skills:
+  - [Ranged, "shoots the clasp of the chain open, and it falls", Attack]
+  - [Roguery, opens the clasp of the chain with a bent wire, Work]
+  holds: [valuable item]
+  rooms: [Three fish fountain, Sandbag street]
+  after: The bronze mayor has a bare neck, and slime still drips from his hat.
+- name: Feather bed on cart
+  concept: A thick feather bed with pillows and blankets on a long handcart, saved from a slimy house.
+  kind: thing
+  skills:
+  - [Doctor, bandages everyone and lets them sleep in turns, "Work, then all Rest"]
+  - [Magic, "dries and warms the bed with a spell, and everyone sleeps", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Sandbag street, Lower town gate]
+  after: The pillows are flat, and the blankets hang down over the side of the cart.
+- name: Giant cork
+  concept: A thick upright drain pipe with slimes squeezing out of it, and a cork as big as a barrel lying beside it.
+  kind: thing
+  skills:
+  - [Athletics, lifts the cork and presses it into the pipe, Work]
+  - [Melee, drives the cork in with a great hammer, Attack]
+  holds: [next fight easier]
+  rooms: [Courtyard of gutters, Lower town gate]
+  after: The cork sits tightly in the pipe, and no slime comes out any more.
+  classic: giant cork or plug
+- name: Wild fire hose
+  concept: A small pump cart with a leather hose that thrashes about like a snake and sprays hot red slime.
+  kind: thing
+  skills:
+  - [Survival, catches the hose with a rope loop and ties a knot in it, Work]
+  - [Athletics, jumps on the hose and ties a knot in it, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Sandbag street, Slimy high street]
+  after: The hose hangs down from the cart with a thick knot in it, and nothing sprays out.
+- name: Lady feeding slimes
+  concept: A kind lady in a feathered hat, sitting on a bench and throwing cake crumbs to a crowd of hungry slimes.
+  kind: person
+  skills:
+  - [Negotiation, asks her politely to come back tomorrow, Talk]
+  - [Nature, explains to her that cake gives slimes a stomach ache, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Three fish fountain, Umbrella lane]
+  after: She sits there with her bag of cake closed on her knees, and all the slimes are gone.
+- name: Dancing drain lid
+  concept: A heavy iron drain lid, spinning and jumping on a jet of purple slime above its stone drain.
+  kind: thing
+  skills:
+  - [Smithing, beats it down and pins it to the drain with iron spikes, Work]
+  - [Mining, holds it down with a pickaxe and wedges it tight with iron spikes, Work]
+  holds: ["danger: one injury"]
+  rooms: [Courtyard of gutters, Town laundry]
+  after: The lid sits flat and tight on its stone drain, held by four iron spikes.
+- name: Stubborn donkey cart
+  concept: A grey donkey with a wide cart right across the way, refusing to put one hoof into the slime.
+  kind: animal
+  skills:
+  - [Crafting, makes it four small boots out of old leather, Work]
+  - [Animal Handling, calms it and pulls four old boots over its hooves, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Slimy high street, Lower town gate, Umbrella lane]
+  after: The donkey stands proudly in four small boots, its cart pulled to one side, and the way is free.

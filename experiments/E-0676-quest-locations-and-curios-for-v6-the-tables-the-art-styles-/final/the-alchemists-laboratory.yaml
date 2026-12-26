@@ -1,0 +1,187 @@
+location: The alchemist's laboratory
+enemy: Slimes
+land: Sanctum
+rooms:
+- name: Alchemist's front yard
+  concept: The front of a crooked brick house with a dozen chimneys, each one smoking in another colour.
+  ground: Cracked paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Glass pipe corridor
+  concept: A narrow corridor with glass pipes all along its walls, red, blue and yellow liquids bubbling through them.
+  ground: Dark floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Wrecked laboratory
+  concept: A large vaulted laboratory with long tables of flasks and burners, half of it smashed and dripping with slime.
+  ground: Stained stone tiles
+  cover: indoors
+  holds: [fight, curio]
+  classic: alchemist's laboratory
+- name: Potion cellar
+  concept: A low brick cellar with racks of round bottles up to its roof, glowing in all colours.
+  ground: Cool smooth bricks
+  cover: indoors
+  holds: [fight, curio]
+  classic: potion cellar
+- name: Row of smashed tanks
+  concept: A long hall with two rows of glass tanks as high as trees, all broken, with slime hanging from their rims.
+  ground: Wet iron plates
+  cover: indoors
+  holds: [fight, curio]
+- name: Alchemist's furnace room
+  concept: A hot brick room with a giant egg-shaped oven at its back, blue fire burning behind its round windows.
+  ground: Sooty bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Herb loft
+  concept: A wooden loft under a steep roof, with hundreds of bunches of herbs and strange roots hanging in rows.
+  ground: Bare floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Ice room
+  concept: A cold white room with walls of stacked ice blocks and frosted shelves of blue bottles.
+  ground: Frosty white tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Slime stables
+  concept: A long room of glass pens like small horse stables, each smeared with slime in another colour.
+  ground: Scrubbed stone floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Alchemist's study
+  concept: A round study with high bookshelves and huge blackboards covered with chalk drawings of slimes.
+  ground: Worn green carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Great copper still
+  concept: A hall as high as a church around a gigantic copper still, its pipes winding through galleries on every floor.
+  ground: Black and copper tiles
+  cover: indoors
+  holds: [fight, boss]
+- name: Burst giant tank
+  concept: A round iron hall with one enormous burst glass tank, a mountain of bright slime spilling out of it.
+  ground: A round iron floor
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Half-golden anvil
+  concept: A heavy iron anvil on a wooden block, one half of it turned into shining gold.
+  kind: thing
+  skills:
+  - [Smithing, cuts the golden half off with hammer and chisel, Work]
+  - [Mining, splits the golden half off with an iron wedge, Work]
+  holds: [gold]
+  rooms: ["Alchemist's furnace room", Wrecked laboratory]
+  after: Only the grey iron half of the anvil is left on the wooden block.
+- name: Box in slime tank
+  concept: A round glass tank of thick blue slime on an iron stand, with a small locked box at its bottom.
+  kind: thing
+  skills:
+  - [Crafting, opens the tap at the bottom and lets the slime run out, Work]
+  - [Magic, boils the slime away with a spell, Attack]
+  holds: [loot box]
+  rooms: [Row of smashed tanks, Slime stables]
+  after: The glass tank is empty, with a little blue slime running down its walls.
+- name: Assistant with big muscles
+  concept: A shy man with glasses and a burst white shirt, staring at the huge muscles that a potion has given him.
+  kind: person
+  skills:
+  - [Tailoring, sews him a shirt that fits out of two old lab coats, Work]
+  - [Leadership, gives him the biggest shirt of the company and a place in it, Talk]
+  holds: [recruit]
+  rooms: [Wrecked laboratory, "Alchemist's study"]
+  after: He wears a wide new shirt and shows off his arms with a proud smile.
+- name: Poisoner
+  concept: A dragonkin man in an elegant black coat, sitting at a small table and dripping green poison onto a plate of chocolates.
+  kind: person
+  skills:
+  - [Alchemy, "knows the poison by its smell and offers him the first chocolate, so he gives up", Talk]
+  - [Roguery, sneaks up and winds a long leather hose around him, Walk]
+  holds: [captive]
+  rooms: [Potion cellar, Herb loft]
+  after: He sits at his table with a sour face, his hands bound and a long leather hose wound around his chest.
+  classic: poisoner
+- name: Bowl of silver slime
+  concept: A small slime of liquid silver in an iron bowl on a stand, shining like a mirror.
+  kind: animal
+  skills:
+  - [Athletics, catches it in a jar as it jumps, Work]
+  - [Animal Handling, lures it into a jar with a shiny coin, Work]
+  holds: [material]
+  rooms: ["Alchemist's furnace room", Slime stables]
+  after: The iron bowl is empty, with one silver drop on its edge.
+- name: Shelf of hair tonic
+  concept: A small standing shelf of brown bottles, with long red hair growing wherever the hair tonic has dripped.
+  kind: thing
+  skills:
+  - [Tailoring, cuts the bottles out of the hair with scissors and packs them, Work]
+  - [Artistry, "paints a hairy head on every bottle, so that they sell better", Work]
+  holds: [goods]
+  rooms: [Herb loft, "Alchemist's study"]
+  after: The shelf is empty, with long red hair still hanging down from its boards.
+- name: Philosopher's stone
+  concept: A glowing red stone in an iron claw on a stand, the tips of the claw already turned to gold.
+  kind: thing
+  skills:
+  - [Lore, "speaks the old words that cool it down, and takes it", Work]
+  - [Spirit, puts the fire spirit in the stone to sleep and takes it, Work]
+  holds: [valuable item]
+  rooms: ["Alchemist's study", "Alchemist's furnace room"]
+  after: The iron claw with its golden tips stands open and empty.
+  classic: philosopher's stone
+- name: Rack of healing potions
+  concept: A wooden rack with six round bottles of bright red healing potion, a white heart painted on each.
+  kind: thing
+  skills:
+  - [Doctor, gives everyone just the right dose, "Work, then all Rest"]
+  - [Cooking, "stirs in honey, so that everyone gets the bitter stuff down", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Potion cellar, Ice room]
+  after: All six bottles in the rack are empty.
+- name: Barrel of plaster
+  concept: An open barrel of white plaster powder, with a shovel in it and a stack of paper bags beside it.
+  kind: thing
+  skills:
+  - [Crafting, "fills bags for everyone to throw, for plaster makes slimes hard", Work]
+  - [Artistry, "mixes it as sculptors do, so that it hardens slimes at once", Work]
+  holds: [next fight easier]
+  rooms: ["Alchemist's front yard", Row of smashed tanks]
+  after: The barrel is empty and dusty white, and the paper bags are gone.
+- name: Foaming acid barrel
+  concept: A wooden barrel half eaten away by its own green acid, foaming over and spraying drops all around.
+  kind: thing
+  skills:
+  - [Mining, shovels in crushed chalk until the foam goes hard, Work]
+  - [Survival, shovels in dry sand until the acid is soaked up, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Potion cellar, "Alchemist's front yard"]
+  after: The barrel is full of a hard grey crust, and nothing foams any more.
+  classic: acid barrel
+- name: Slime machine
+  concept: A brass machine with a funnel and a turning wheel, pushing one slime after another out of its pipe.
+  kind: thing
+  skills:
+  - [Smithing, knocks the bolt out of its wheel, Work]
+  - [Ranged, shoots the bolt out of its wheel, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Glass pipe corridor, Row of smashed tanks]
+  after: Its wheel has fallen off, and nothing comes out of the pipe.
+- name: Rabbit with wolf's teeth
+  concept: A fluffy white rabbit as big as a pony, with the jaws of a wolf, growling.
+  kind: animal
+  skills:
+  - [Animal Handling, scratches it behind the ears until it lies down, Work]
+  - [Intimidation, "growls back, deeper and louder, until it lies down", Angry]
+  holds: ["danger: one injury"]
+  rooms: [Slime stables, "Alchemist's front yard"]
+  after: It lies there with its mouth shut and its ears hanging down, fluffy and harmless.
+- name: Door with coloured pipes
+  concept: An iron door in a heavy frame, locked by glass pipes full of red, blue and yellow liquid.
+  kind: thing
+  skills:
+  - [Alchemy, "lets the colours run together in the right order, and the lock opens", Work]
+  - [Melee, smashes the glass pipes and kicks the door open, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Glass pipe corridor, Ice room, Wrecked laboratory]
+  after: The door stands wide open, and its glass pipes are broken and empty.

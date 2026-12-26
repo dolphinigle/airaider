@@ -1,0 +1,187 @@
+# The wishing well (Fae, Sanctum). One writer, rooms and curios together.
+location: The wishing well
+enemy: Fae
+land: Sanctum
+rooms:
+- name: Rim of the giant well
+  concept: A round stone well as wide as a house in a meadow, with a tall pointed roof over it and ribbons on every post.
+  ground: A ring of worn paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: First stairs down
+  concept: The top of a deep round shaft, with stone stairs winding down along its wall and ivy hanging in from the bright sky.
+  ground: A broad stone landing
+  cover: half covered
+  holds: [fight, curio]
+- name: Ledge of coins
+  concept: A wide ledge in the shaft where copper and silver coins lie against the curved wall in drifts, like snow.
+  ground: Bare trodden stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Wall of wish letters
+  concept: A curved wall full of little niches, each of them stuffed with folded letters and tied up with a ribbon.
+  ground: Smooth old flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Ledge of crutches
+  concept: A long ledge where healed people have hung up hundreds of crutches, slings and eye patches on the wall.
+  ground: Dry even stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Giant bucket landing
+  concept: A wooden bucket as big as a cottage, hanging on a chain in the middle of the dark shaft beside a landing.
+  ground: Thick wet planks
+  cover: indoors
+  holds: [fight, curio]
+- name: Fern ledge
+  concept: A green ledge with ferns and moss all over the round wall, and a dozen thin waterfalls running down it.
+  ground: Wet mossy stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Cave of foolish wishes
+  concept: A side cave piled high with foolish wishes that came true, such as a golden bathtub, forty wedding cakes and a sailing ship.
+  ground: Clean swept stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Coin washing room
+  concept: A vaulted room with stone tubs, brushes and long lines on which the fairies hang washed coins up to dry.
+  ground: Wet white tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Dark lower stairs
+  concept: The deepest stairs of the well, nearly black, with tiny blue lights on the walls and the sky above no bigger than a coin.
+  ground: Old black stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Bottom of the well
+  concept: A round black pool at the very bottom, with a great heap of glowing gold shining up from under its water.
+  ground: A ring of flat stone
+  cover: indoors
+  holds: [fight, boss]
+- name: Temple of the wish fairy
+  concept: A round white temple behind a curtain of water, with a giant statue of a winged lady holding out a bowl of gold.
+  ground: White and gold tiles
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Pot of gold
+  concept: A fat black pot of gold with a small rainbow standing in it, on three little legs that back away from everybody.
+  kind: thing
+  skills:
+  - [Roguery, "looks the other way and whistles, then grabs it by the handle", Work]
+  - [Athletics, jumps on it before it can run away, Work]
+  holds: [gold]
+  rooms: [Ledge of coins, Cave of foolish wishes]
+  after: The pot stands still and empty, and the rainbow is gone.
+  classic: pot of gold
+- name: Box under the crutches
+  concept: A heap of old wooden crutches as high as a person, with a small locked box deep inside it.
+  kind: thing
+  skills:
+  - [Athletics, pushes the crutches apart with both arms and pulls the box out, Work]
+  - [Crafting, "takes the crutches out one by one, so that nothing falls down", Work]
+  holds: [loot box]
+  rooms: [Ledge of crutches, First stairs down]
+  after: The crutches lie in two low heaps, with nothing between them.
+- name: Woman who wished for adventure
+  concept: A strong orc woman in farm clothes, sitting on her packed travel bag, chin in hand, waiting for her wish to come true.
+  kind: person
+  skills:
+  - [Leadership, tells her that her adventure is here and starts right now, Talk]
+  - [Survival, looks through her bag with her and finds her ready for the road, Work]
+  holds: [recruit]
+  rooms: [Rim of the giant well, First stairs down]
+  after: She stands there with both fists in the air and the bag on her back.
+- name: Lazy wish fairy
+  concept: A fairy woman with pink wings in a soft armchair, filing her nails, with hundreds of unopened wish letters around her feet.
+  kind: person
+  skills:
+  - [Intimidation, roars at her until she holds out her hands for the rope, Angry]
+  - [Roguery, creeps up from behind and ropes her hands before she can use her magic, Walk]
+  holds: [captive]
+  rooms: [Wall of wish letters, Coin washing room]
+  after: She sits there with roped hands and a sour face, the unopened letters piled up in her lap right to her chin.
+  classic: roped hands
+- name: Glowing lump of coins
+  concept: A lump of old coins as high as a person's chest, grown together by the magic of a thousand wishes and glowing blue.
+  kind: thing
+  skills:
+  - [Smithing, knocks the glowing parts off with a hammer and chisel, Work]
+  - [Mining, breaks the glowing parts off with a pickaxe, Work]
+  holds: [material]
+  rooms: [Dark lower stairs, Ledge of coins]
+  after: Only a small lump of dull green coins is left, without any glow.
+- name: Stack of gift baskets
+  concept: Three big gift baskets stacked on each other, full of wine, ham and honey, with a red ribbon on each.
+  kind: thing
+  skills:
+  - [Cooking, sorts out what is still good and packs it up, Work]
+  - [Survival, ties the food into bundles that are easy to carry, Work]
+  holds: [goods]
+  rooms: [Ledge of crutches, Cave of foolish wishes]
+  after: The three baskets are empty, and their ribbons hang loose.
+- name: Frog with a golden ball
+  concept: A fat green frog as big as a pig, hugging a big golden ball and looking around jealously.
+  kind: animal
+  skills:
+  - [Lore, "knows the old fairy tale, and gives it a kiss for the ball", Talk]
+  - [Animal Handling, tickles its belly until it lets go of the ball, Work]
+  holds: [valuable item]
+  rooms: [Fern ledge, Giant bucket landing]
+  after: It sits there with empty arms and a silly, happy smile.
+- name: Small wishing well
+  concept: A little round well under a pointed roof hung with wish ribbons, its water shining like liquid gold.
+  kind: thing
+  skills:
+  - [Spirit, wishes with a pure heart that everyone may be healthy, "Work, then all Rest"]
+  - [Magic, "knows how a wish must be said, and wishes everyone healthy", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Fern ledge, Cave of foolish wishes]
+  after: The little well is dark and dry, with only the ribbons moving on its roof.
+  classic: wishing well
+- name: Stand of lucky charms
+  concept: A wooden stand hung with horseshoes, four-leaf clovers and lucky coins on strings.
+  kind: thing
+  skills:
+  - [Tailoring, "sews a lucky charm into everyone's clothes", Work]
+  - [Spirit, blesses the charms and hangs one around every neck, Work]
+  holds: [next fight easier]
+  rooms: [Wall of wish letters, Ledge of crutches]
+  after: The wooden stand is bare.
+- name: Coin-spitting fountain
+  concept: A fountain in the shape of a fat stone fish that spits out coins instead of water, as hard as sling stones.
+  kind: thing
+  skills:
+  - [Ranged, shoots a big cork right into its mouth, Attack]
+  - [Crafting, plugs its mouth with a big cork from the side, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Coin washing room, Ledge of coins]
+  after: A big cork sits in the mouth of the stone fish, and not one coin comes out.
+  classic: coin fountain
+- name: Singer with a giant voice
+  concept: A thin man in a velvet coat, singing at the top of the giant voice that he wished for, so that the whole well trembles.
+  kind: person
+  skills:
+  - [Doctor, "looks down his throat, wraps it in a scarf and orders silence", Work]
+  - [Negotiation, "begs him to save such a voice for a king, and gives him a scarf", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Dark lower stairs, First stairs down, Fern ledge]
+  after: He smiles with a thick scarf around his neck and a finger on his lips.
+- name: Whirling well crank
+  concept: A wooden well winch with an iron crank, whirling around by itself so fast that it would break an arm.
+  kind: thing
+  skills:
+  - [Melee, rams an iron bar into the wheel with one strong thrust, Attack]
+  - [Smithing, jams an iron bar into the wheel at the right moment, Work]
+  holds: ["danger: one injury"]
+  rooms: [Rim of the giant well, Giant bucket landing]
+  after: The winch stands still, with an iron bar stuck in its wheel.
+- name: Giant stone coin
+  concept: A round stone coin twice as high as a person, stuck upright between two posts so that nobody can get past.
+  kind: thing
+  skills:
+  - [Mining, cuts a doorway through its middle with a pickaxe, Work]
+  - [Magic, melts its middle away with a spell, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Giant bucket landing, Wall of wish letters, Dark lower stairs]
+  after: The stone coin has a big hole in its middle, high enough to walk through.

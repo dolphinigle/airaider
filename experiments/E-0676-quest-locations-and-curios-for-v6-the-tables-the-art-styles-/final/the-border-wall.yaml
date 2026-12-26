@@ -1,0 +1,186 @@
+location: The border wall
+enemy: Soldiers
+land: Mountains
+rooms:
+- name: Snowy border pass
+  concept: A narrow white pass between two dark peaks, with tall red and white snow poles leading up into the clouds.
+  ground: Hard trodden snow
+  cover: outdoors
+  holds: [fight, curio]
+  classic: snowy pass
+- name: Snow fence slope
+  concept: A steep white slope with one row of timber fences above another, each holding back a great wave of snow.
+  ground: Flat packed snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Waiting travellers' camp
+  concept: A crowd of snowed-in wagons, sledges and little patched tents, stuck in front of a high grey wall.
+  ground: Dirty trampled snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Foot of the wall
+  concept: A wall of huge grey blocks rising like a cliff, with long icicles and the small mouths of cannons far above.
+  ground: Icy paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Passport hall
+  concept: A long, low hall where red ropes lead in endless zigzags to one single, very small counter window.
+  ground: Worn stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Seized goods store
+  concept: A crammed storeroom with birdcages, carpets, skis, clocks and stuffed animals behind tall wire fences.
+  ground: Swept grey boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Tunnel through the wall
+  concept: A long, dark tunnel through a very thick wall, with three raised iron grates one behind another.
+  ground: Stone with wheel ruts
+  cover: indoors
+  holds: [fight, curio]
+- name: Cannonball lift
+  concept: A high square shaft with a wooden lift on thick ropes, stacks of cannonballs and stairs going up in zigzags.
+  ground: Gritty stone floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Fur coat room
+  concept: A low, warm room with a whole wall of thick fur coats on hooks, steaming boots and a green tiled stove.
+  ground: Wide pine boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Snowy wall top
+  concept: The broad top of a giant wall, with a row of cannons wearing caps of snow and white peaks behind them.
+  ground: A swept stone walkway
+  cover: outdoors
+  holds: [fight, curio]
+  classic: castle wall top
+- name: Iron border gate
+  concept: A gate of black iron as high as a tower, between two giant stone soldiers with snow in their beards.
+  ground: A wide snowy square
+  cover: outdoors
+  holds: [fight, boss]
+- name: Wall commander's hall
+  concept: A great stone hall cut in half by a painted red border line, which runs over the fireplace, the long table and the bed.
+  ground: Polished stone slabs
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Smuggler's hollow skis
+  concept: A pair of very thick skis standing upright in a heap of snow, one of them cracked, gold coins shining inside it.
+  kind: thing
+  skills:
+  - [Crafting, opens the hollow ski along its glued edge, Work]
+  - [Melee, splits the cracked ski with one blow, Attack]
+  holds: [gold]
+  rooms: ["Waiting travellers' camp", Snow fence slope]
+  after: The cracked ski is split open from top to bottom, and there is no coin left in it.
+- name: Giant nesting doll
+  concept: A painted wooden doll as high as a person, her upper half a little open, a small locked box showing inside her.
+  kind: thing
+  skills:
+  - [Lore, knows such dolls and turns her open the right way round, Work]
+  - [Melee, knocks her stuck upper half loose with the flat of a sword, Attack]
+  holds: [loot box]
+  rooms: [Seized goods store, Passport hall]
+  after: Her upper half stands beside her lower half, and there is nothing inside her.
+- name: Traveller without a stamp
+  concept: A dragonkin man with snow on his hat and shoulders, sitting on his trunk with a stack of papers, waiting for the last stamp.
+  kind: person
+  skills:
+  - [Negotiation, offers him work for which he needs no stamp at all, Talk]
+  - [Artistry, paints him a stamp that looks far better than the real one, Work]
+  holds: [recruit]
+  rooms: ["Waiting travellers' camp", Foot of the wall, Passport hall]
+  after: He sits on his trunk and laughs, the snow shaken off and his papers thrown up in the air.
+- name: Army messenger
+  concept: An elf woman in a blue cape with a letter bag, sitting on a small sledge and shaking the snow out of one boot.
+  kind: person
+  skills:
+  - [Intimidation, roars at her to hold still while she is roped up, Angry]
+  - [Survival, "throws a loop of rope over her, as trappers do", Work]
+  holds: [captive]
+  rooms: [Snowy border pass, Snow fence slope, Foot of the wall]
+  after: She sits on her sledge with a sour face, roped from her shoulders to her knees, her hands tied, one foot still without its boot.
+  classic: enemy messenger; rope from shoulders to knees
+- name: Giant's arrow
+  concept: The end of a giant's arrow, as thick as a tree, sticking up out of a heap of snow, with three feathers of pure silver.
+  kind: thing
+  skills:
+  - [Athletics, climbs up and pulls the silver feathers off, Work]
+  - [Ranged, "shoots through the old threads, and the feathers fall down", Attack]
+  holds: [material]
+  rooms: [Snowy border pass, Snow fence slope]
+  after: The bare wooden end of the arrow sticks up out of the snow, without a single feather.
+- name: Smuggler's coat
+  concept: A smuggler's huge coat hanging open on a stand, its lining full of little pockets stuffed with tea, tobacco and spices.
+  kind: thing
+  skills:
+  - [Tailoring, opens every sewn-up pocket without tearing one, Work]
+  - [Roguery, "knows where smugglers sew their pockets, and empties them all", Work]
+  holds: [goods]
+  rooms: [Passport hall, Seized goods store, Fur coat room]
+  after: The coat hangs thin and limp on its stand, all its pockets turned inside out.
+- name: Golden treaty seal
+  concept: An old peace treaty on a slanted stone desk, with a golden seal as big as a plate stuck to it with red wax.
+  kind: thing
+  skills:
+  - [Lore, "knows how such seals were set, and finds the thread that frees it", Work]
+  - [Alchemy, softens the wax with warm spirits and lifts the seal off, Work]
+  holds: [valuable item]
+  rooms: [Passport hall, Fur coat room]
+  after: The treaty lies there with only a round red stain of wax on it.
+- name: Cannon used as stove
+  concept: An old cannon with a fire of glowing coals in its mouth, a tea kettle and wet socks hanging on its warm barrel.
+  kind: thing
+  skills:
+  - [Survival, "feeds the fire, makes tea and dries everyone's socks", "Work, then all Rest"]
+  - [Doctor, "warms everyone's frozen hands and feet slowly, as it must be done", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Snowy wall top, Cannonball lift, Foot of the wall]
+  after: The mouth of the cannon is full of cold ashes, and the tea kettle is empty.
+- name: Barrel of frozen arrows
+  concept: An open barrel full of arrows, all frozen together in one big block of ice.
+  kind: thing
+  skills:
+  - [Smithing, thaws the ice with a red-hot iron and gives everyone a bundle, Work]
+  - [Survival, thaws the barrel over a small fire and gives everyone a bundle, Work]
+  holds: [next fight easier]
+  rooms: [Snowy wall top, Cannonball lift]
+  after: The barrel is empty and stands in a puddle of melted ice.
+  classic: barrel of arrows
+- name: Icy fir tree
+  concept: A dark fir tree twice as high as a person, its branches bent down by long, sharp icicles that are about to fall.
+  kind: thing
+  skills:
+  - [Ranged, shoots the icicles down from a safe distance, Attack]
+  - [Nature, calls a warm wind that shakes them all down at once, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Snowy border pass, Snow fence slope, Foot of the wall]
+  after: The fir tree stands there straight and green, with broken ice all around its foot.
+- name: Howling guard dog
+  concept: A big white sledge dog sitting on the roof of its little hut, its nose in the air, howling for the whole wall to hear.
+  kind: animal
+  skills:
+  - [Animal Handling, howls along with it until it is content, Work]
+  - [Cooking, fries it a fat sausage, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Tunnel through the wall, Snowy wall top, Snow fence slope]
+  after: It lies on the roof of its hut, quiet and happy, its chin on its paws.
+- name: Cannon on a ramp
+  concept: A heavy black cannon on a steep wooden ramp covered with ice, held back by one fraying rope.
+  kind: thing
+  skills:
+  - [Crafting, hammers thick wedges under its wheels, Work]
+  - [Mining, "hacks the ice away and drives wedges under its wheels, as with a mine cart", Work]
+  holds: ["danger: one injury"]
+  rooms: [Cannonball lift, Snowy wall top]
+  after: Two thick wedges hold the wheels of the cannon fast on the ramp.
+- name: Wall of suitcases
+  concept: A high wall of seized trunks, suitcases and hat boxes, piled up right across the way.
+  kind: thing
+  skills:
+  - [Athletics, pulls the heavy trunks out of the middle, Work]
+  - [Magic, lifts the middle of the pile aside with a spell, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Tunnel through the wall, "Waiting travellers' camp", Seized goods store]
+  after: There is a wide gap between two high stacks of suitcases.

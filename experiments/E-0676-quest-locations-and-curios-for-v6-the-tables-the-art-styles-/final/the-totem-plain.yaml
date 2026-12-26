@@ -1,0 +1,186 @@
+location: The totem plain
+enemy: Spirits
+land: Wastes
+rooms:
+- name: Line of stone stacks
+  concept: A bare, endless plain with one long line of stone stacks, each as high as a person, leading away to the horizon.
+  ground: Hard dry earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Totem pole field
+  concept: Dozens of tall carved poles standing on the open plain, painted with the faces of bears, ravens, wolves and frogs.
+  ground: Short yellow grass
+  cover: outdoors
+  holds: [fight, curio]
+  classic: totem pole field
+- name: Bison skull ring
+  concept: A shallow hollow with a wide ring of bison skulls set on low posts, coloured feathers hanging from their horns.
+  ground: Trampled dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Painted tent camp
+  concept: An empty camp of tall pointed hide tents, painted with red horses and blue lightning, around a cold fire pit.
+  ground: Flat trodden grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Totem carvers' yard
+  concept: A yard with whole tree trunks lying on wooden trestles, their animal faces half carved, among paint pots and heaps of chips.
+  ground: Earth under wood chips
+  cover: outdoors
+  holds: [fight, curio]
+- name: Chief's round tent
+  concept: The inside of a big round tent, with striped rugs on its walls, carved posts and a beam of light from the smoke hole.
+  ground: Thick woven rugs
+  cover: indoors
+  holds: [fight, curio]
+- name: Stone spiral
+  concept: A flat white salt plain with a giant spiral laid out on it in dark stones, one tall feathered pole at its centre.
+  ground: Cracked white salt
+  cover: outdoors
+  holds: [fight, curio]
+- name: Painted red rocks
+  concept: A group of round red rocks as high as houses, covered with old paintings of hunters, herds and spirits.
+  ground: Flat red sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fallen old totems
+  concept: A dry gully full of old grey totems, some leaning and some fallen, their paint gone and grass growing in their mouths.
+  ground: Dry cracked mud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Inside the stone heap
+  concept: A low round chamber inside a huge heap of stones, with clay pots in its wall niches and thin light falling through the gaps.
+  ground: Packed bare earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Great stone stack
+  concept: Seven gigantic boulders balanced on top of each other as high as a tower, with ropes of feathers tied around them.
+  ground: Bare windswept rock
+  cover: outdoors
+  holds: [fight, boss]
+- name: Eagle totem
+  concept: A gigantic totem of a painted eagle on a low hill, its spread wooden wings as wide as a ship is long.
+  ground: Flat bare hilltop
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Lost barbarian
+  concept: A huge barbarian woman in white bear fur, sitting on a snow sledge in the middle of the dry plain and wiping her forehead.
+  kind: person
+  skills:
+  - [Survival, gives her water and shows her how to live in this heat, Talk]
+  - [Negotiation, offers her good pay and battles in cooler places, Talk]
+  holds: [recruit]
+  rooms: [Line of stone stacks, Stone spiral]
+  after: She stands there laughing, one foot on the sledge, a big axe over her shoulder and the fur tied around her hips.
+  classic: barbarian far from home
+- name: False prophet
+  concept: A man in a cloak of chicken feathers, crouching behind a small totem and speaking through a tube into its hollow mouth.
+  kind: person
+  skills:
+  - [Lore, "asks the totem a question that every real spirit could answer, and he gives up", Talk]
+  - [Leadership, "calls the totem's servant forward to be honoured, and proudly he comes out", Talk]
+  holds: [captive]
+  rooms: [Painted tent camp, Totem pole field]
+  after: He sits tied with his back against the small totem, his wrists roped in front of him and his face sour.
+  classic: false prophet
+- name: Anthill of gold
+  concept: An anthill as high as a person, busy with big red ants, with gold nuggets that they have dug up shining all over it.
+  kind: thing
+  skills:
+  - [Cooking, "lures the ants away with a trail of syrup, then picks up the gold", Work]
+  - [Mining, rakes the nuggets down with a long pickaxe, Work]
+  holds: [gold]
+  rooms: [Line of stone stacks, Bison skull ring]
+  after: The anthill is plain brown earth, with a few ants on it and no gold.
+- name: Box in a burrow
+  concept: A big mound of earth with a round burrow in it, and a small box stuck in the hole like a cork in a bottle.
+  kind: thing
+  skills:
+  - [Crafting, puts a strap around the box and levers it out with two sticks, Work]
+  - [Roguery, works it loose with two bent wires, Work]
+  holds: [loot box]
+  rooms: [Bison skull ring, Painted red rocks]
+  after: The burrow is open and dark, and the box is gone.
+- name: Hoop of spirit threads
+  concept: A wooden hoop as tall as a person, on a stand, strung like a spider's web with glowing blue threads.
+  kind: thing
+  skills:
+  - [Tailoring, unpicks the glowing threads and winds them on a spool, Work]
+  - [Spirit, "sings the spirits' thanks, and the threads come loose by themselves", Work]
+  holds: [material]
+  rooms: ["Chief's round tent", Inside the stone heap]
+  after: The wooden hoop is empty, with only a few feathers hanging from its edge.
+- name: Pole sledge of blankets
+  concept: Two long poles tied together into a simple sledge, one end propped on a trestle, loaded high with bright striped blankets.
+  kind: thing
+  skills:
+  - [Tailoring, mends the torn blankets and rolls them all up, Work]
+  - [Survival, "rolls the blankets up small and tight, as wanderers do", Work]
+  holds: [goods]
+  rooms: [Painted tent camp, "Chief's round tent"]
+  after: The two bare poles rest on the trestle, with loose straps between them.
+- name: Raven with a golden sun
+  concept: A tall black totem carved like a raven, with a round sun of pure gold held in its open beak.
+  kind: thing
+  skills:
+  - [Ranged, shoots the golden sun out of its beak, Attack]
+  - [Athletics, climbs up the totem and pulls the sun out, Work]
+  holds: [valuable item]
+  rooms: [Totem pole field, "Totem carvers' yard"]
+  after: The raven's beak is wide open and empty.
+- name: Sweat tent
+  concept: A low round tent of hides with its flap open, a heap of red-hot stones inside and steam rolling out.
+  kind: thing
+  skills:
+  - [Doctor, "lets everyone sweat out pain and fever, then rubs them down", "Work, then all Rest"]
+  - [Alchemy, pours a brew of healing herbs over the hot stones, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Painted tent camp, Stone spiral]
+  after: The stones in the tent are grey and cold, and the steam is gone.
+- name: Rune stone
+  concept: A grey standing stone, taller than a person, carved with glowing pictures of hunters who drive spirits away.
+  kind: thing
+  skills:
+  - [Lore, learns from the pictures how the old hunters fought spirits, Work]
+  - [Artistry, paints the glowing signs onto everyone's shields, Work]
+  holds: [next fight easier]
+  rooms: [Fallen old totems, Inside the stone heap]
+  after: The carved pictures on the stone have gone dark.
+  classic: rune stone
+- name: Wobbling stone stack
+  concept: A stack of heavy round stones, twice as high as a person, swaying in the wind and about to come down.
+  kind: thing
+  skills:
+  - [Mining, knocks small stone wedges in where they are needed, Work]
+  - [Smithing, hammers iron wedges in between the stones, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Line of stone stacks, Painted red rocks]
+  after: The stack stands straight and still, with thick wedges between its stones.
+- name: Smoke signal shaman
+  concept: A bare-chested shaman with feathers in his hair, lifting a wet blanket off a smoking fire to call for help.
+  kind: person
+  skills:
+  - [Nature, calls a short shower of rain down on his fire, Work]
+  - [Intimidation, roars at him until he drops the blanket on the fire, Angry]
+  holds: ["danger: next fight harder"]
+  rooms: [Painted red rocks, Bison skull ring]
+  after: He sits with folded arms beside the wet black ashes, the soaked blanket lying on them.
+- name: Boxing bear totem
+  concept: A living totem carved like a standing bear, hitting out left and right with two heavy wooden paws.
+  kind: thing
+  skills:
+  - [Melee, chops both wooden paws off, Attack]
+  - [Crafting, ducks and pulls the pegs out of its shoulders, Work]
+  holds: ["danger: one injury"]
+  rooms: ["Totem carvers' yard", Fallen old totems]
+  after: The wooden bear stands still with a puzzled face, both its paws lying at its feet.
+- name: Row of stubborn totems
+  concept: Four living totems with grumpy painted faces, standing shoulder to shoulder across the way like a wall.
+  kind: person
+  skills:
+  - [Leadership, "gives orders like an officer, and two step left and two step right", Talk]
+  - [Magic, pushes the two in the middle apart with a spell, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Fallen old totems, Totem pole field, "Totem carvers' yard"]
+  after: Two totems stand on the left and two on the right, with a wide gap between them.

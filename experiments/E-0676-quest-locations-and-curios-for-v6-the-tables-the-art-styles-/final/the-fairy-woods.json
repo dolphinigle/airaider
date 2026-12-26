@@ -1,0 +1,461 @@
+{
+ "location": "The fairy woods",
+ "enemy": "Fae",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "Lantern arch",
+   "concept": "Two bent old trees that have grown together into a high arch, with dozens of tiny lanterns hanging in their branches.",
+   "ground": "Flat soft moss",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of little doors",
+   "concept": "A row of thick mossy tree trunks with little painted doors, round windows and smoking chimneys in them.",
+   "ground": "A swept forest path",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fairy washing lines",
+   "concept": "A light birch wood with silver threads from trunk to trunk, hung with hundreds of tiny shirts and dresses.",
+   "ground": "Short green grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Brook of tiny mills",
+   "concept": "A clear brook with a row of tiny water mills, bridges and landing stages, none of them higher than a knee.",
+   "ground": "A broad grassy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fairy ring",
+   "concept": "A round clearing with a ring of fat red mushrooms with white spots, the grass inside it trampled flat by dancing.",
+   "ground": "Trampled grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "fairy ring"
+  },
+  {
+   "name": "Sunken lane",
+   "concept": "A narrow old lane between two high banks of tangled roots, with a tiny lit window in every hole.",
+   "ground": "Packed dark earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bog of wrong signposts",
+   "concept": "A misty black bog with a crowd of crooked signposts in it, all of them pointing straight into the water.",
+   "ground": "A firm strip of peat",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tavern under the roots",
+   "concept": "A wide cave under a giant tree, made into a tavern with tiny tables, acorn cups and a bar cut from a log.",
+   "ground": "Trodden earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hollow tree of keys",
+   "concept": "The inside of a giant hollow tree, as high as a tower, with thousands of stolen keys hanging on threads.",
+   "ground": "Smooth old wood",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bluebell hollow",
+   "concept": "A round hollow filled with softly glowing bluebells, under old beeches with pale, smooth trunks.",
+   "ground": "Fallen beech leaves",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fairy courtroom",
+   "concept": "A clearing with a half circle of high judges' seats carved into tall tree stumps, and an empty cage of thorns in its middle.",
+   "ground": "Clipped green moss",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great fairy tree",
+   "concept": "An enormous old oak as wide as a castle, with hundreds of lit windows, balconies and winding stairs.",
+   "ground": "Moss between old paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Heap of fairy gold",
+   "concept": "A heap of gold coins on a flat tree stump, half of them already turning into dry brown leaves.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "holds the rest of the gold with a spell, before it is all leaves",
+     "Attack"
+    ],
+    [
+     "Lore",
+     "wears a coat inside out while picking it up, which breaks any fairy trick",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Fairy ring",
+    "Bog of wrong signposts"
+   ],
+   "after": "Only a few dry brown leaves are left on the stump."
+  },
+  {
+   "name": "Box tied to a stump",
+   "concept": "A small iron box on a flat tree stump, tied down with hundreds of silver threads and tiny pegs like a captured giant.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "undoes the tiny knots with nimble fingers",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "pulls the tiny pegs out one by one with pliers",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Bluebell hollow",
+    "Fairy washing lines"
+   ],
+   "after": "Only loose silver threads and tiny pegs are left on the stump."
+  },
+  {
+   "name": "Man with a donkey's head",
+   "concept": "A strong man in a weaver's apron with the grey head of a donkey, sitting on a log and staring sadly at a carrot.",
+   "kind": "person",
+   "skills": [
+    [
+     "Magic",
+     "breaks the fairies' curse with a counter spell",
+     "Attack"
+    ],
+    [
+     "Lore",
+     "knows the old rhyme that undoes this joke, and says it aloud",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Fairy ring",
+    "Tavern under the roots"
+   ],
+   "after": "He sits on the log with his own handsome face again, laughing and feeling his ears.",
+   "classic": "person cursed into an animal"
+  },
+  {
+   "name": "Fairy key thief",
+   "concept": "A smug fairy woman with brown moth wings, sitting on a thick root and threading stolen keys on a long string.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "snaps a pair of iron cuffs around her wrists before she can blink",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at her to hold out her hands for the cuffs",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Hollow tree of keys",
+    "Street of little doors"
+   ],
+   "after": "She sits there sulking with her wrists in iron cuffs, her long string of keys wound around her from shoulders to waist."
+  },
+  {
+   "name": "Mushroom with golden dust",
+   "concept": "A pale mushroom as tall as a person, with glittering golden fairy dust trickling from under its cap.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "taps the dust out of the cap into a jar",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "catches the dust in a bag of silk so fine that none gets through",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Brook of tiny mills",
+    "Bluebell hollow"
+   ],
+   "after": "The mushroom hangs its cap, grey and dry, without a speck of gold."
+  },
+  {
+   "name": "Basket of fairy laundry",
+   "concept": "A big wicker basket heaped with hundreds of tiny silk shirts and dresses, none of them bigger than a hand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews the tiny pieces together into fine silk cloth",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "picks out the prettiest ones, for doll makers pay well for them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Fairy washing lines",
+    "Brook of tiny mills"
+   ],
+   "after": "The basket is empty except for one tiny striped sock."
+  },
+  {
+   "name": "Beetles with a golden coach",
+   "concept": "Six shining green beetles as big as cats, harnessed to a little golden coach that is no higher than a person's waist.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "unhitches the beetles one by one with calm hands",
+     "Work"
+    ],
+    [
+     "Nature",
+     "lures them out of their harness with a few drops of sweet birch sap",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Sunken lane",
+    "Brook of tiny mills"
+   ],
+   "after": "The six beetles sit together in a row without a harness, and the golden coach is gone."
+  },
+  {
+   "name": "Healing fairy",
+   "concept": "A kind fairy woman with leaf-green wings and a white apron, sitting on a big mushroom with a bag of bandages on her knees.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "asks her for help very politely, for fairies love good manners",
+     "Talk"
+    ],
+    [
+     "Cooking",
+     "bakes her a honey cake, and she heals everyone in return",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Bluebell hollow",
+    "Brook of tiny mills"
+   ],
+   "after": "She sits on the mushroom with a contented smile, her bag empty and folded beside her.",
+   "classic": "healing fairy"
+  },
+  {
+   "name": "Fairy eye ointment",
+   "concept": "A stone pot of glittering green ointment on a tree stump, with a big open eye painted on its front.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "dabs it on everyone's eyelids, so that they see every hidden fairy",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "thins it so that it is enough for everyone's eyes, and no fairy can hide",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Tavern under the roots",
+    "Hollow tree of keys"
+   ],
+   "after": "The pot is scraped clean, with a wooden spoon lying in it."
+  },
+  {
+   "name": "Bog light",
+   "concept": "A small blue flame with a sly face on the tip of a dead tree stump, waving travellers off the safe path.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "smothers it with a handful of wet moss",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "gives the lost soul inside it its peace",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Bog of wrong signposts",
+    "Sunken lane"
+   ],
+   "after": "Only a thin thread of smoke rises from the dead stump.",
+   "classic": "bog light that leads astray"
+  },
+  {
+   "name": "Fairy with a name book",
+   "concept": "A stern fairy man at a high desk with a giant open book, who gains power over everybody whose name he writes in it.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "knows never to tell a fairy a real name, and gives him one from an old tale",
+     "Talk"
+    ],
+    [
+     "Roguery",
+     "tells him the names of the squad's worst enemies",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Lantern arch",
+    "Fairy ring",
+    "Tavern under the roots"
+   ],
+   "after": "He leans on the closed book with folded hands and a satisfied smile."
+  },
+  {
+   "name": "Boxing hare",
+   "concept": "A brown hare as tall as a person, standing on its hind legs with both front paws raised to box.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Melee",
+     "beats it in one fair round",
+     "Attack"
+    ],
+    [
+     "Animal Handling",
+     "stands quite still with lowered hands until it sees no enemy any more",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Fairy washing lines",
+    "Bluebell hollow",
+    "Lantern arch"
+   ],
+   "after": "It sits on the ground with its paws down and its long ears hanging."
+  },
+  {
+   "name": "Much too small door",
+   "concept": "A thick wall of woven branches between two trees, with only one door in it, which is no higher than a knee.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "saws a doorway of the right size above the little door",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "bends the branches above the little door apart",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Lantern arch",
+    "Fairy washing lines",
+    "Street of little doors"
+   ],
+   "after": "Above the little door there is now an opening as high as a person."
+  }
+ ]
+}

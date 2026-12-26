@@ -1,0 +1,461 @@
+{
+ "location": "The glass palace",
+ "enemy": "Fae",
+ "land": "Stronghold",
+ "rooms": [
+  {
+   "name": "Poppy road",
+   "concept": "A road of pink glass between fields of red poppies, with a palace glittering like a jewel at its end.",
+   "ground": "Pink glass tiles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Butterfly gate",
+   "concept": "A palace gate whose two doors of blue and orange glass are shaped like the wings of a giant butterfly.",
+   "ground": "Clear glass blocks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Court of coloured light",
+   "concept": "A white courtyard under a high roof of coloured panes, with great patches of red, blue and gold light on its walls.",
+   "ground": "White marble tiles",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Glass apple trees",
+   "concept": "A small palace orchard where the trees, the leaves and the red apples are all made of glass.",
+   "ground": "Short soft grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rainbow staircase",
+   "concept": "A high bright hall with two curving stairs of clear glass, every step in a different colour.",
+   "ground": "Milky white glass",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Glassblowers' workshop",
+   "concept": "A hot, dark workshop with a row of round glowing furnaces, long iron pipes and shelves of glass bubbles.",
+   "ground": "Black iron plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wing wardrobe",
+   "concept": "A narrow room with hundreds of pairs of butterfly wings on golden hangers, in rows up to the ceiling.",
+   "ground": "Soft violet carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Petal bedroom",
+   "concept": "A round bedroom like the inside of a pink glass flower, with a bed of giant petals and lamps like dewdrops.",
+   "ground": "Thick cream carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Shattered wing",
+   "concept": "A broken part of the palace open to the sky, its splinters swept into glittering heaps and its holes hung with bed sheets.",
+   "ground": "Bare swept stone",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Green bottle cellar",
+   "concept": "A low, dim cellar with thick walls built out of green bottles, and a faint light shining through them.",
+   "ground": "Cool dark bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Glass ballroom",
+   "concept": "A vast round ballroom under a dome of glass petals, with crystal lamps hanging down like drops of rain.",
+   "ground": "Mirror-bright glass",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "ballroom"
+  },
+  {
+   "name": "Butterfly throne",
+   "concept": "A tall hall with a small golden throne in front of two glass wings as high as a tower, in every colour there is.",
+   "ground": "Deep blue glass",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Glass lady full of gold",
+   "concept": "A hollow glass statue of a dancing lady, filled with gold coins right up to her neck.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "sings one note so high that the glass bursts",
+     "Work"
+    ],
+    [
+     "Melee",
+     "smashes her with one blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Court of coloured light",
+    "Rainbow staircase"
+   ],
+   "after": "Only her two glass feet stand there, in a heap of splinters without a coin."
+  },
+  {
+   "name": "Box in a glass vase",
+   "concept": "A tall glass vase with a small box at its bottom, far too big to come out through the narrow neck.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "saws a round hole into its side with wire and wet sand",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "eats a round hole into its side with acid",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Wing wardrobe",
+    "Petal bedroom"
+   ],
+   "after": "The vase has a big round hole in its side, and the box is gone."
+  },
+  {
+   "name": "Woman with one glass slipper",
+   "concept": "A woman in a patched grey dress sitting on a big pumpkin, one foot in a glass slipper and the other one bare.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "sews her a pair of good strong boots",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "offers her a pair of army boots and a place in the company",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Poppy road",
+    "Rainbow staircase"
+   ],
+   "after": "She sits on the pumpkin with a big grin, in sturdy boots, and holds the glass slipper up like a trophy.",
+   "classic": "glass slipper"
+  },
+  {
+   "name": "Cruel glassblower",
+   "concept": "A fairy man with wasp wings and a long iron pipe, blowing a glass bubble that is big enough to lock somebody up in.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "grabs the pipe and closes the bubble around him instead",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "bets that his bubble is not even big enough for himself, and he climbs in",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Glassblowers' workshop",
+    "Green bottle cellar"
+   ],
+   "after": "He sits inside his own big glass bubble with roped wrists, his nose pressed flat against the glass."
+  },
+  {
+   "name": "Lump of rainbow glass",
+   "concept": "A rough lump of clear glass as high as a person's chest, with a whole rainbow caught inside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the coloured parts out with a pickaxe",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "splits the coloured parts off with little wedges",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Glassblowers' workshop",
+    "Shattered wing"
+   ],
+   "after": "Only a low grey stump of glass is left, without any colour."
+  },
+  {
+   "name": "Cabinet of glass animals",
+   "concept": "A tall cabinet with hundreds of little animals of coloured glass on its shelves.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "wraps every single one in soft cloth",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows which animals bring luck in which country, and packs what will sell",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Wing wardrobe",
+    "Green bottle cellar",
+    "Court of coloured light"
+   ],
+   "after": "The cabinet is empty except for one glass horse with three legs.",
+   "classic": "glassware"
+  },
+  {
+   "name": "Man with a cursed crown",
+   "concept": "A palace servant with a golden crown on his head that will not come off, his hair and his ears already turned to glass.",
+   "kind": "person",
+   "skills": [
+    [
+     "Spirit",
+     "breaks the curse with a holy light, and he gladly gives the crown away",
+     "Attack"
+    ],
+    [
+     "Doctor",
+     "loosens the crown with warm oil and rubs the life back into his ears",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Rainbow staircase",
+    "Petal bedroom"
+   ],
+   "after": "He stands there without the crown, rubbing his soft brown hair and laughing.",
+   "classic": "cursed crown"
+  },
+  {
+   "name": "Bowl of strawberries and cream",
+   "concept": "A crystal bowl as wide as a cartwheel on a glass foot, full of strawberries and cream.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "whips the cream stiff and fills a bowl for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "knows that these are real berries and no fairy fruit, and everyone eats",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Glass apple trees",
+    "Court of coloured light"
+   ],
+   "after": "The crystal bowl is empty, with only pink streaks of cream in it."
+  },
+  {
+   "name": "Rack of glass swords",
+   "concept": "A golden rack with a row of sharp glass swords, ready for the palace guards.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "gives each blade a tiny knock, so that it will break at the first blow",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "scratches each blade with a diamond, so that it will break at the first blow",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Butterfly gate",
+    "Glassblowers' workshop"
+   ],
+   "after": "All the swords still stand in the rack, each with a long fine crack in its blade."
+  },
+  {
+   "name": "Razor-winged butterflies",
+   "concept": "A flower bush covered with blue glass butterflies, their open wings as sharp as razors.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "puts them all to sleep with a spell",
+     "Attack"
+    ],
+    [
+     "Nature",
+     "burns damp leaves under the bush, and the smoke makes them sleepy",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Glass apple trees",
+    "Poppy road"
+   ],
+   "after": "The butterflies sit asleep on the bush, all their wings folded."
+  },
+  {
+   "name": "Maid with swaying glasses",
+   "concept": "A frightened catfolk maid with a high, swaying tower of glasses on her tray, about to drop it with a crash that wakes everybody.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "catches the tower just in time and sets it down",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "talks to her calmly until she has set it down",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Rainbow staircase",
+    "Court of coloured light",
+    "Shattered wing"
+   ],
+   "after": "The tower of glasses stands safely on the ground, and she wipes her forehead with a smile."
+  },
+  {
+   "name": "Fairy duellist",
+   "concept": "A fairy lady in a red coat with dragonfly wings, a thin glass sword raised in greeting, who demands a duel.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "beats her in a fair duel",
+     "Attack"
+    ],
+    [
+     "Negotiation",
+     "admits with a deep bow that nobody could ever beat her",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Butterfly gate",
+    "Glass apple trees"
+   ],
+   "after": "She bows with a pleased smile, one hand on her heart and her sword back in its sheath."
+  },
+  {
+   "name": "Invisible glass wall",
+   "concept": "A wall of glass between two golden posts, so clean that only the nose prints and hand prints on it can be seen.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "scratches the shape of a door into the glass and knocks it out",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots a ring of holes into the glass until the middle falls out",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Butterfly gate",
+    "Poppy road",
+    "Shattered wing"
+   ],
+   "after": "There is an opening as high as a person in the glass, and the broken pieces lie below it."
+  }
+ ]
+}
