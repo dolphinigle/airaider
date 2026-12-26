@@ -28,6 +28,7 @@ Work in a scratch checkout with `raw` linked to `/mnt/work/airaider/airaider-dat
 3. **Put them in:** `python3 first.py put words/<name>.json`, then `python3 final.py final/<location>.yaml ..`: it must say `WRONG []`. The prompts are now in `prompts/`.
 4. **Draw:** `python3 first.py draw 10 q017 q018 ..`, in the background. Ten at once, about a minute each. It skips what is drawn and stops by itself when three in a row bring nothing, which is how a limit shows: wait for the reset and start the same line again.
 5. **Look:** `python3 first.py look q017 ..` cuts the sheets and lets Haiku look at every picture beside its row (answers in `raw/play/check/`). Pictures are only ever looked at by Haiku, never by a bigger model.
+   **Then `python3 floor.py <every new room>`:** does the floor reach the bottom edge, or does it end in a gap, a rim or the front of a ledge, so that the mercs seem to fall over? The designer saw it on the great clock's pendulum room (2026-12-26): "the clocktower one has gap in front so its like the merc almost aflal over". Every FAIL is drawn again. `python3 corners.py <rooms>` tells whether something stands in the squad's way.
 6. **Judge its remarks, do not obey them.** Not faults: no shadow, "floats" on a cut-out, the blue stand-in sky, "no path drawn", more detail than was asked for. Faults: the wrong thing, a thing that is not recognised, before and after that are not the same, somebody who is not clearly an adult, letters, a cut-off edge, an after that does not show that it is done.
 7. **Draw a faulty one again:** say it better in the words, move the old PNG to `raw/pics/first/`, `put` and `draw` again. Once or twice; then show it to the designer.
 8. **In the game's scene:** `python3 stills.py people <ids of persons>` (their size, by the head), then `python3 stills.py <curio ids>` puts each curio in its room with three mercs; `python3 across_look.py <barriers and traps>` and `python3 look_stills.py <ids>`.
@@ -38,7 +39,7 @@ Work in a scratch checkout with `raw` linked to `/mnt/work/airaider/airaider-dat
 **A room** (`words`, 40 to 80 words, and `light`, one phrase):
 - What the painter should see, from the concept: the one big thing first, then three or four things around it. Real materials and colours.
 - Everything stands **behind** the ground. The ground itself comes from the row; do not put anything on it, and never let it end at a gap in front.
-- A bridge the squad stands on is never seen as a bridge: show the gorge from a ledge.
+- A bridge the squad stands on is never seen as a bridge: show the gorge BEHIND a broad floor. Never write that the view is "from a ledge": the ledge's front gets painted, with a gap under the mercs' feet. Balconies, decks, piers, roofs and platforms need the same care: only their floor is seen, running out of the picture at the bottom.
 - "Flat stone" in a wild place gets painted as paving: say natural rock.
 - The light of the place, never "bright": "warm light from the candles, the corners in soft shade". An outdoor sky is left clear, the game paints it, so a moon or a red sky that belongs to the place must be said.
 - No people, animals, letters. Statues of people: say that they are stone.
@@ -59,7 +60,7 @@ Places with a catch, from the readers: the red moon ballroom and the swan lake (
 
 ## Job A, the first set
 
-1. Five places first (`q001 q030 q202 q211 q236`): drawn and shown 2026-12-26, waiting for the designer's look. The rest only after their yes.
+1. Five places first (`q001 q030 q202 q211 q236`): drawn and shown 2026-12-26, "i think its fine" (point 2827). Open: the forest room is on the page in three other art styles (`style_forest.py`, `prompts/sty-*`); if the designer picks one, it goes into `room()` in `final.py` before the rest is drawn, and [art.md](../../docs/design/art.md) hears of it. Curios keep the sprites' style in any case.
 2. Then the picture words of all the others: Opus writers side by side, about 60 places each, each with this page and one example place. Read a few of each writer's places before drawing.
 3. Draw ten at once, look, mend, save after every hundred or so.
 4. Show the designer the places on a page, a location a row.

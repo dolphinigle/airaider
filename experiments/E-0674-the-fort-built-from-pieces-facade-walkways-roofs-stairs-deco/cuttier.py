@@ -1,7 +1,7 @@
 """A tier's sheets (tiers.py) cut to tier 1's sizes and foot points: python3 cuttier.py <tier> [walls edges floors rails stairs parts yard more roofs winter] -> raw/page/k/t<tier>-*.webp, raw/kit/kit3.json"""
 import sys, os, json, shutil, numpy as np; from PIL import Image
 import pieces3 as Q, cut2 as C, tiers as T, frame6 as F6, edges2 as E, bulk as B; H, O, L = Q.H, Q.O, Image.LANCZOS; DARK = np.array([44, 26, 24])
-LIFT = {1: (1., 1.), 3: (1., 1.28)}   # how much brighter the walls above and below the ground are made than drawn, to stand out from the rooms
+LIFT = {1: (1., 1.), 2: (1., 1.), 3: (1., 1.28)}   # how much brighter the walls above and below the ground are made than drawn, to stand out from the rooms
 def solidmid(c, ax, half=108):   # no sky between the stones inside the wall
     g = np.asarray(c).copy(); u = g[:, ax-half:ax+half].astype(float); al = u[..., 3:]/255; u[..., :3] = u[..., :3]*al+DARK*(1-al); u[..., 3] = 255; g[:, ax-half:ax+half] = u.astype('uint8'); return Image.fromarray(g, 'RGBA')
 def walls(t, K):
@@ -45,7 +45,13 @@ stairs = lambda t, K: two(C.stairs, t, K); parts = lambda t, K: two(C.parts, t, 
 def more(t, K): import cut3 as D; D.things(f't{t}-more', t, K)
 def roofs(t, K):
     G = json.load(open(H+'/raw/kit/crowns.json')); K.update(Q.crowns([i for i in G if i.startswith(f't{t}-') and i[-1] not in 'wp']))
-def winter(t, K): import cut3 as D; K.update(D.winter((t,)))
+def green(t, K, w_=''):   # the tier's own bush, clump and tuft (frame6.yards)
+    im = Q.load(f't{t}-green{w_}'); J = json.load(open(H+'/raw/kit/kit3.json'))
+    for n, x, y, z in F6.GREEN:
+        w, h = [v*z for v in J[n][:2]]; c = im.crop((max(0, round(x-60)), max(0, round(y-60)), round(x+w+60), round(y+h+50))); b = c.getbbox(); c = c.crop(b); q = J[n][1]*1.02/c.height; c = c.resize((round(c.width*q), round(c.height*q)), L); Q.save(c, f't{t}-{n}{w_}', c.width/2, c.height, K)
+        if n == 'clump': u = c.crop((0, 0, c.width//2, c.height)); a = np.asarray(u).astype(float).copy(); a[..., 3] *= np.clip((u.width-np.arange(u.width))/50, 0, 1)[None]; u = Image.fromarray(a.astype('uint8'), 'RGBA').resize((u.width*2//3, u.height*2//3), L); Q.save(u, f't{t}-tuft{w_}', u.width/2, u.height, K)
+def winter(t, K):   # roofs come snowy with `roofs`; here the yard, on the plan frame6.winter made
+    import cut3 as D, bulk as B; D.KIT.update(json.load(open(H+'/raw/kit/kit3.json'))); D.cold(f't{t}-yardw', [(n.replace('t2-', f't{t}-'), x, y) for n, x, y in B.YARD[2]], K); D.things(f't{t}-morew', t, K, 'w'); green(t, K, 'w')
 if __name__ == '__main__':
     t = int(sys.argv[1]); K = {}; f = H+'/raw/kit/kit3.json'
     for a in sys.argv[2:] or ('walls', 'edges', 'floors', 'rails', 'stairs', 'parts', 'yard', 'more', 'roofs'): globals()[a](t, K)
