@@ -984,10 +984,10 @@ function deriveOnce(C) {
 
   // ---------------------------------------------------------- 8. Prestige: held = the company's Prestige WP; one price a tier; the rungs
   const pr = (D.prestige = { perW: T.POINTS_PER_WP });
-  // D-1103 point 1826: the held = the staff's Prestige + the Gate's (GATE_PRESTIGE: 10 from the start, each step from the next tier's
-  // first row, as it is the last buy of its tier; before that a company has only the step it stands at). Everything read off the held (the rungs, the boxes, the holds, the raids' start) counts it
+  // D-1103 point 1826: the held = the staff's Prestige + the Gate's (GATE_PRESTIGE: 10 from the start, the step to tier k from
+  // tier k + 1's first row, as it is the last buy of tier k (D-1103 point 2738), T4's at the last row; before that a company has only the step it stands at). Everything read off the held (the rungs, the boxes, the holds, the raids' start) counts it
   // in, so the Gate makes nobody climb faster: "the extra free prestige given from this should be subtracted from the math"
-  const gateRow = L => T.GATE_PRESTIGE[tierOf(L) - 1];
+  const gateRow = L => (L >= T.MAX_LEVEL ? T.GATE_PRESTIGE.at(-1) : T.GATE_PRESTIGE[Math.max(0, tierOf(L) - 2)]);
   pr.gate = LEVELS.map(gateRow);
   pr.held = rows.map((r, i) => r.prestige * T.POINTS_PER_WP + pr.gate[i]);
   const heldRow = L => pr.held[L - 1]; // read off the table: the rungs look it up millions of times

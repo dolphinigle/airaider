@@ -1,0 +1,7 @@
+import look as L; from PIL import Image; from concurrent.futures import ThreadPoolExecutor as T
+I=lambda n:Image.open(f'{L.H}/raw/near8/o-{n}.png').convert('RGB'); w,h=I('left').size
+Q=[('left wall close',I('left').crop((int(w*.2),0,int(w*.6),h)),'Close view of the far left end of a log fort in a side-view game. 1) Going left from the room, what stands at its outer edge: one wall of logs, or a post or strip with something else added outside? 2) Does its wood fit the beams and walkways? 3) Any gap, floating or hard-cut thing (left %, top %, 1-5)? 4) Handsome 1-10. Brief.'),
+('right wall close',I('right').crop((int(w*.4),0,int(w*.8),h)),'Close view of the far right end of a log fort in a side-view game. 1) Going right from the room, what stands at its outer edge: one wall of logs, or a post or strip with something else added outside? 2) Does its wood fit the beams and walkways? 3) Any gap, floating or hard-cut thing (left %, top %, 1-5)? 4) Handsome 1-10. Brief.'),
+('cellar close',I('cellar').crop((int(w*.15),int(h*.1),int(w*.6),h)),'Close view of the far left edge of a cellar dug into rock, in a side-view game. 1) Does the rock meet the last timber prop naturally, or in one straight cut line? 2) Is there one prop, or a full wall and then something outside? 3) Any gap or floating thing (left %, top %, 1-5)? 4) Handsome 1-10. Brief.')]
+if __name__=='__main__':
+    with T(3) as x: [print('==',n,a[:1100]) for n,a in x.map(lambda q:(q[0],L.ask([q[1].resize((q[1].width*3//2,q[1].height*3//2))],q[2])),Q)]

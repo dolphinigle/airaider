@@ -1,0 +1,262 @@
+# The festival village (Spirits, Settlement). One writer, rooms and curios together. It is late spring: blossom, a maypole, no harvest.
+location: The festival village
+enemy: Spirits
+land: Settlement
+code: fest
+rooms:
+- name: Ribbon gate
+  concept: A tall wooden village gate hung with hundreds of coloured ribbons, with the first cottages behind it.
+  ground: A packed dirt road
+  cover: outdoors
+  holds: [fight, curio]
+  picture: fest-r4
+  words: The way into a village on its festival day. A tall wooden gate of old carved beams stands at the back, wide open, hung with hundreds of long coloured ribbons and fresh garlands. Behind it are the first thatched cottages, and low stone walls with flowers stretch out on both sides.
+  light: a bright spring morning
+- name: Maypole green
+  concept: A round village green with a tall maypole wrapped in flowers and long coloured ribbons, and thatched cottages behind it.
+  ground: Short grass
+  cover: outdoors
+  holds: [fight, curio]
+  picture: fest-r1
+- name: Street of gifts
+  concept: A village street where every doorstep is covered with gifts for the spirits, such as bowls of fruit, bread, candles and flowers.
+  ground: Cobblestones
+  cover: outdoors
+  holds: [fight, curio]
+  picture: fest-r2
+- name: Festival market
+  concept: A market square with rows of striped stalls selling cakes, toys and paper masks.
+  ground: Flat paving stones
+  cover: outdoors
+  holds: [fight, curio]
+  picture: fest-r5
+  words: The market square of an old village on a festival day. Rows of wooden stalls under striped red, yellow and green awnings are full of cakes, wooden toys, ribbons, honey jars and paper animal masks. Strings of little flags run from roof to roof, with tall white houses with dark timber beams behind.
+  light: a clear spring noon, cool shade under the awnings
+- name: Feast barn
+  concept: A big timber barn made ready for the feast, with long tables, hay bales and strings of lanterns under the roof.
+  ground: Swept floorboards
+  cover: indoors
+  holds: [fight, curio]
+  picture: fest-r3
+- name: Mask maker's workshop
+  concept: A workshop with carved wooden animal masks covering every wall, and a long bench full of tools and paint pots.
+  ground: Floorboards with wood shavings
+  cover: indoors
+  holds: [fight, curio]
+  picture: fest-r6
+  words: The workshop of the village mask maker. Carved and painted wooden masks of wolves, owls, hares, bears and stags cover the walls up to the roof beams, some finished and some still bare wood. A long workbench with chisels, brushes and paint pots stands along the back wall, below two small windows.
+  light: soft daylight from the two windows, the corners under the roof dim
+- name: Blossom orchard
+  concept: An old orchard in full white blossom, with ribbons tied to every branch.
+  ground: Short grass and fallen petals
+  cover: outdoors
+  holds: [fight, curio]
+  picture: fest-r7
+  words: An old apple orchard in full white and pink blossom. The crooked trees stand in rows behind the open grass, with coloured ribbons and small wooden charms tied to every branch, a mossy stone wall and a green hillside beyond them.
+  light: soft spring sunlight falling through the blossom
+- name: Mill bridge
+  concept: A wide stone bridge over a mill stream, with a big water wheel turning behind it.
+  ground: Worn paving stones
+  cover: outdoors
+  holds: [fight, curio]
+  picture: fest-r8
+  words: A mill stream in a village, seen from the wide stone bridge that crosses it. Behind the bridge the stream runs between grassy banks to an old stone water mill with a thatched roof and a big wooden wheel, hung with garlands for the festival, and willows lean over the water.
+  light: a mild spring afternoon, the light glittering on the water
+- name: Candle graveyard
+  concept: A small village graveyard with candles, flowers and plates of food on every grave.
+  ground: Mown grass
+  cover: outdoors
+  holds: [fight, curio]
+  picture: fest-r9
+  words: A small village graveyard where the people feed their ancestors once a year. Old round-topped gravestones, plain and without signs, stand in rows behind the open grass, each with burning candles, flower wreaths and a plate of bread and cakes. An ivy wall and dark yew trees stand behind them.
+  light: late afternoon in the deep shade of the yews, the graves lit by the warm glow of the candles
+- name: Bonfire hill
+  concept: A grassy hilltop with three great bonfires burning, high above the village roofs.
+  ground: Trodden grass
+  cover: outdoors
+  holds: [fight, curio]
+  picture: fest-r10
+  words: A broad grassy hilltop above a village. Three great bonfires of stacked logs burn in a row at the back of it, taller than a person, with flower wreaths on poles between them. Far below lie the thatched roofs of the village and wide green fields.
+  light: early evening, the grass around the fires lit warm orange
+- name: Old stone circle
+  concept: A ring of tall old standing stones in a meadow, with heaps of gifts at their feet.
+  ground: Meadow grass
+  cover: outdoors
+  holds: [fight, boss]
+  picture: fest-r11
+  words: The oldest holy place of a village, a wide ring of tall, mossy standing stones in a meadow. Each stone wears a thick wreath of flowers, and heaps of gifts lie at its feet, fruit, bread, cloth and carved wooden animals. The middle of the back is open grass between two of the largest stones, with a dark forest beyond.
+  light: blue dusk, small warm lights glowing between the stones
+- name: Wicker stag
+  concept: A meadow with an enormous stag woven out of branches, as high as a house.
+  ground: Mown meadow
+  cover: outdoors
+  holds: [fight, boss]
+  picture: fest-r12
+  words: A meadow at the edge of a village, where the people have built an enormous stag out of woven willow branches, as high as a house, with wide antlers full of flowers and ribbons. It stands at the back in the middle, with bundles of straw around its feet and an old forest behind it.
+  light: the last red light of evening from one side, long soft shadows
+curios:
+- name: Village wrestler
+  concept: A big bare-chested man with a crown of flowers and his arms folded, waiting for somebody worth fighting.
+  kind: person
+  skills:
+  - [Melee, "beats him in a fair bout, and he asks to join", Attack]
+  - [Negotiation, offers him good pay to come along, Talk]
+  - [Leadership, tells him about the company's battles until he wants to join, Talk]
+  holds: [recruit]
+  rooms: [Maypole green, Feast barn]
+  after: He stands there grinning, with a packed travel bag over his shoulder.
+  picture: fest-c1-1
+- name: Strength game
+  concept: A tall painted post with a bell and a purse of coins at the top, and a big wooden hammer to strike it with.
+  kind: thing
+  skills:
+  - [Athletics, "strikes the pad at the bottom with the hammer, and the purse falls", Work]
+  - [Melee, hits the pad at the bottom so hard that the purse falls, Attack]
+  holds: [gold]
+  rooms: [Festival market, Ribbon gate]
+  after: The red marker is all the way up at the bell, and the purse is gone.
+  picture: fest-c2-1
+  words:
+    before: a strength game from a fair, a tall flat wooden post twice as high as a person, painted in red and cream stripes, with a small brass bell and a fat purse of coins at its top, a red wooden marker at its bottom, and a round striking pad at its foot with a big wooden hammer leaning on it.
+    after: the same post in the same place, the red marker all the way up at the bell, the purse gone, and the hammer lying on the striking pad.
+- name: Owl totem
+  concept: A wooden totem carved like a great owl, its wings folded tightly around a small locked box.
+  kind: thing
+  skills:
+  - [Lore, reads the carvings and finds the hidden catch, Work]
+  - [Crafting, takes out the pegs that hold the wings, Work]
+  holds: [loot box]
+  rooms: [Mask maker's workshop, Candle graveyard]
+  after: Its wings stand open like cupboard doors, and the box is gone.
+  picture: fest-c2-2
+  words:
+    before: a thick wooden totem carved and painted like a great horned owl, a little taller than a person, its two jointed wooden wings folded tightly in front of its body around a small iron-bound box, only the lid and the lock of which can be seen.
+    after: the same owl totem in the same place, its two wings standing open like small cupboard doors, no wider than before, and the hollow behind them empty.
+- name: Drunk druid
+  concept: A big druid in green body paint, snoring against an ale barrel with a mug in his hand.
+  kind: person
+  skills:
+  - [Roguery, creeps up and locks an iron collar round his neck before he wakes, Walk]
+  - [Intimidation, "wakes him with a roar, and he gives himself up", Angry]
+  holds: [captive]
+  rooms: [Feast barn, Bonfire hill]
+  after: He sits against the barrel awake and sour, chained to it by an iron collar, his wrists in irons.
+  picture: fest-w4
+  words:
+    title: A big druid at an ale barrel.
+    ref: raw/cuts/fest-c5-1a.png
+    before: a big, muscular adult man with a long dark beard with leaves in it, bare-chested, with swirling green body paint and a brown fur kilt. He sits on the ground with his legs out, leaning back against an upright ale barrel, fast asleep with his mouth open and an empty wooden mug in his hand.
+    after: the same man sitting against the same barrel in the same place, now a prisoner, awake, with a sour face. He wears a thick plain iron collar round his neck, below the beard, and a heavy iron chain runs from it to a big iron ring on the barrel. Wide iron shackles joined by a short chain hold his wrists together in front of him. The mug lies on the ground against his leg.
+- name: Flower of light
+  concept: A flower as tall as a person, its petals made of pale blue light.
+  kind: thing
+  skills:
+  - [Alchemy, drains its glowing nectar into a jar, Work]
+  - [Spirit, calls the light out of it, Attack]
+  holds: [material]
+  rooms: [Blossom orchard, Candle graveyard]
+  after: The flower hangs its head, grey and closed, with no light left in it.
+  picture: fest-c3-1
+  words:
+    before: a single flower as tall as a person, growing out of a small round mound of moss, with a thick green stem, broad leaves, and one huge open bloom whose petals are made of shining pale blue light.
+    after: the same flower on the same mound, its bloom closed, grey and hanging down, all its light gone.
+- name: Giant cheese
+  concept: A yellow wheel of cheese as tall as a person, standing on a wooden sledge with a wreath of flowers on it.
+  kind: thing
+  skills:
+  - [Cooking, cuts it into wedges and packs them in cloth, Work]
+  - [Crafting, saws it into pieces that can be carried, Work]
+  holds: [goods]
+  rooms: [Festival market, Feast barn]
+  after: Only one thin wedge is left on the sledge, with the wreath beside it.
+  picture: fest-c3-2
+  words:
+    before: one huge round wheel of yellow cheese with an orange rind, as tall as a person, standing upright on a low wooden sledge, with a wreath of spring flowers hung on it.
+    after: the same wooden sledge in the same place with only one thin wedge of the cheese left on it, a few crumbs, and the wreath of flowers lying beside the wedge.
+- name: Haunted costume
+  concept: A shaggy straw festival costume with a white fox mask, standing up with nobody in it, blue ghost fire in its eyes.
+  kind: thing
+  skills:
+  - [Spirit, drives the ghost out with holy light, Attack]
+  - [Artistry, plays the old festival song until the ghost is content and leaves, Work]
+  holds: [valuable item]
+  rooms: ["Mask maker's workshop", Candle graveyard]
+  after: The straw coat hangs limp on a wooden stand, the mask and the fire gone.
+  picture: fest-c4-1
+  words:
+    before: a shaggy festival costume, a long thick coat of golden straw with red ribbons, as tall as a person, standing upright by itself with both its straw arms raised and nobody inside, and at its top a white wooden fox mask with small red patterns, blue ghost fire burning in its empty eye holes and curling up around it.
+    after: the same straw coat in the same place, hanging limp on a plain wooden stand with its arms down, with no mask and no fire.
+- name: Roast pig
+  concept: A whole pig on a spit over glowing coals, almost done.
+  kind: thing
+  skills:
+  - [Cooking, finishes the roast and carves it for everyone, "Work, then all Rest"]
+  - [Survival, turns it over the coals until it is done, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Maypole green, Festival market]
+  after: Only the bare spit is left over grey ashes.
+  picture: fest-c4-2
+  words:
+    before: a whole roast pig, golden brown and shining, on an iron spit with a turning handle, held up by two forked iron posts, as high as a person's waist, over a low bed of glowing red coals in a ring of stones.
+    after: the same iron posts and the same spit in the same place, bare, over the same ring of stones with only cold grey ashes in it.
+- name: Torch rack
+  concept: A wooden rack hung with ribbons and full of long festival torches, none of them lit.
+  kind: thing
+  skills:
+  - [Survival, "lights a torch for everyone with flint, for spirits fear fire", Work]
+  - [Magic, lights them all with a spell for everyone to take, Attack]
+  holds: [next fight easier]
+  rooms: [Ribbon gate, Bonfire hill]
+  after: The rack is empty, with only its ribbons left.
+  picture: fest-c5-2
+  words:
+    before: a sturdy wooden rack like a weapon rack, as high as a person's chest, standing on its own feet, with coloured ribbons tied to its ends and six long wooden torches with thick heads of pitch-soaked cloth standing in it in a row, not burning.
+    after: the same rack with its ribbons in the same place, empty, with no torches in it.
+- name: Firework cart
+  concept: A small cart packed with festival fireworks, with a long fuse already burning.
+  kind: thing
+  skills:
+  - [Roguery, snips off the fuse just in time, Work]
+  - [Ranged, shoots the burning end off the fuse, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Festival market, Mill bridge, Bonfire hill]
+  after: The fuse is a short dead stump, and the cart stands there quietly.
+  picture: fest-w2
+  words:
+    title: A small wooden handcart full of festival fireworks, about as high as a person's chest.
+    before: a small wooden handcart with two wheels and two short legs, packed full of paper festival rockets on sticks and round paper crackers in red, yellow and blue, with one long thick fuse hanging down from it on the left, its end burning with bright sparks.
+    after: the same cart with the same fireworks in the same place, the fuse only a short black stump with nothing burning.
+- name: Chanting shaman
+  concept: A woman in a cloak of moss and a headdress of antlers, shaking a rattle to call the spirits against the squad.
+  kind: person
+  skills:
+  - [Intimidation, roars at her to stop, Angry]
+  - [Negotiation, promises that the squad will leave the holy things alone, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Street of gifts, Maypole green]
+  after: She stands quietly, the rattle lowered and one hand on her heart.
+  picture: fest-c1-2
+- name: Spirit stag
+  concept: A great stag made of moss, leaves and light, with its head down and its antlers pointed at the squad.
+  kind: animal
+  skills:
+  - [Animal Handling, calms it with soft words, Talk]
+  - [Nature, offers it a branch of fresh leaves, Work]
+  holds: ["danger: one injury"]
+  rooms: [Street of gifts, Blossom orchard]
+  after: It stands calm with its head high, and white flowers have opened along its antlers.
+  picture: fest-w1
+- name: Wall of roses
+  concept: A high, thick wall of thorny wild roses, blocking the way.
+  kind: thing
+  skills:
+  - [Nature, cuts the stems at the right places until the wall falls open, Work]
+  - [Magic, burns a way through, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Ribbon gate, Street of gifts, Mill bridge]
+  after: There is a wide gap in the middle of the wall, big enough to walk through.
+  picture: fest-w3
+  words:
+    title: A wall of wild roses, taller than a person and wider than it is tall.
+    before: a high, thick hedge of twisted wild rose stems with long thorns and many red roses, so dense that nobody could pass.
+    after: the same hedge in the same place with a wide open gap in its middle down to the ground, big enough for a person to walk through, and the roses still standing on both sides of the gap.

@@ -252,7 +252,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // D-1103 point 1826 (the designer: the Gate, "a worker-less prestige building: each upgrade gives a fixed amount of prestige, nothing else";
   // "the extra free prestige given from this should be subtracted from the math"; "gate size: sounds correct"): its Prestige in all at tiers
   // 1-4. A step is the last buy of its tier (T1.5 / T2.5 / T3.5), so it is counted whole at the next tier's first row
-  GATE_PRESTIGE: [10, 20, 70, 230],
+  GATE_PRESTIGE: [10, 20, 30, 40],
   MANPOWER_BEYOND: [4800, 6000],
   // D-1103 point 1362 (the designer: "the one that gives you a 4* recruit at start should be its own prestige tier too, something you get at
   // week 3-4"): the weeks the first recruit's own rung is paid in; its span (the main rungs around the Prestige held midway) takes one more sub rung

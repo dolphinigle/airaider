@@ -345,7 +345,7 @@ export const buildHalf = (name: string): number => tierHalf(buildTier(name));
  * T4.5"; "ok the above is fine. go ahead"): the half-tier a node (its copy `copies`, 0-based) is bought in, as an index 0-7 (data halfName).
  * TX opens a tier's content: every yield, the rooms and cells, the War Room's Medium / Hard / Nightmare quests, every upgrade of a gold
  * building (GOLD_BUILDINGS); TX.5 improves it: everything else (Effectiveness and its toggles, notices,
- * supplies, servings, need items, the T5 upgrade). A tier step (the one that buys tier k) is T(k-1).5, the last buy of its tier. The half
+ * supplies, servings, need items, the T5 upgrade). A tier step (the one that buys tier k) is T(k-1).5, the last buy of its tier; the Gate's is Tk.5 (D-1103 point 2738). The half
  * is clamped to the building's opening tier's TX (the Broker's Hall's tier-1 Medium Requests is T2). null: a worker slot copy (D-1066: its own
  * price ladder, P.base.cost.slot / slotCopy). Read by nodeCost (price and materials), both UIs (through the cost) and the paper.
  */
@@ -354,7 +354,7 @@ export function nodeHalf(building: string, n: NodeDef, copies = 0): number | nul
   // the clamp: no earlier than the building's build (its opening tier's TX), so a T2 building's tier-1 nodes and its step to T2 come
   // with its build, before the T2 content they open (D-1103 point 664: "anything a TX upgrade needs ... is TX or earlier")
   const open = buildHalf(building);
-  if (n.kind === 'tier') return Math.max(open, tierHalf(n.tier - 1, true));
+  if (n.kind === 'tier') return building === GATE ? tierHalf(n.tier, true) : Math.max(open, tierHalf(n.tier - 1, true)); // D-1103 point 2738: the Gate's step to tier k is the last buy of tier k itself
   if (n.id === T5_NODE || n.id === LIFT_NODE(4)) return Math.max(open, tierHalf(4, true)); // point 981: Lavish servings sits in the T5 slot
   // D-1167 (D-1103 point 672, the designer: "is manure cart T2.5? i thought it should be T2 because production building?"): a production
   // building's toggles are TX with its yields (only its Effectiveness and tier step, and the one-offs, stay TX.5)
@@ -392,7 +392,7 @@ function nodeCostAt(building: string, n: NodeDef, copies: number): Cost {
   // level) and pays its line's materials of that half (nodeHalf); a tier step keeps its peak row's price (D-1103 point 620)
   const h = nodeHalf(building, n, copies);
   switch (n.kind) {
-    case 'tier': return priced(building, c.tierStep![nt - 1]!, h!, 1, held(nt));
+    case 'tier': return building === GATE ? priced(building, c.half![h!]!, h!) : priced(building, c.tierStep![nt - 1]!, h!, 1, held(nt)); // D-1103 point 2738: the Gate's at its half's price, in the materials of the tier it reaches
     case 'slot': {
       // D-1066 (the designer: "the slot prices should increase each time, so when i say T1 T1 T1, should be like T1 early, T1 mid, T1
       // late, ..."): an unlimited Job's copy k costs P.base.cost.slotCopy[k] (the key table's price at the level of that step), from the

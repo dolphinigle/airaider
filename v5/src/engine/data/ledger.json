@@ -3970,6 +3970,42 @@
      "hardwood"
     ]
    ]
+  },
+  "Gate": {
+   "buildings": [
+    "Gate"
+   ],
+   "halves": [
+    [
+     "wood"
+    ],
+    [
+     "clay",
+     "stone"
+    ],
+    [
+     "planks"
+    ],
+    [
+     "bricks",
+     "iron"
+    ],
+    [
+     "bricks",
+     "iron"
+    ],
+    [
+     "steel",
+     "glassware"
+    ],
+    [
+     "steel"
+    ],
+    [
+     "machinery",
+     "hardwood"
+    ]
+   ]
   }
  },
  "notMade": [
@@ -3984,11 +4020,11 @@
   },
   {
    "name": "Gatherers",
-   "note": "Unlimited Job slots; every one opens at T1. Build gives the first good; every other good is a yield upgrade at its tier. One toggle a tier from T2."
+   "note": "Job slots up to five (the worker cap); every one opens at T1. Build gives the first good; every other good is a yield upgrade at its tier. One toggle a tier from T2."
   },
   {
    "name": "Workshops",
-   "note": "Unlimited Job slots; every one opens at T1 (the Mage Tower too:). Build gives the first good; every other good is a recipe upgrade at its tier. One toggle a tier from T2."
+   "note": "Job slots up to five (the worker cap); every one opens at T1 (the Mage Tower too:). Build gives the first good; every other good is a recipe upgrade at its tier. One toggle a tier from T2."
   },
   {
    "name": "Morale",
@@ -4016,7 +4052,7 @@
    "opens": null,
    "upgrades": [],
    "prestigeBonus": "",
-   "note": "Stands from the start in the middle of the ground floor, where everyone comes and goes; it cannot move. Each step gives a fixed Prestige and nothing else: 10 at the start, then 20 / 70 / 230 in all."
+   "note": "Stands from the start in the middle of the ground floor, where everyone comes and goes; it cannot move. Each step gives a fixed Prestige and nothing else: 10 at the start, then 20 / 30 / 40 in all."
   },
   {
    "category": "Prestige",
