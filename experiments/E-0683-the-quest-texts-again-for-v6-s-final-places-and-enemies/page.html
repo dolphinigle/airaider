@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Quest texts for v6</title>
+<meta name="claude:search" content="A reader for the request texts on a fantasy mercenary game's quest cards. Pick one of nine factions or ordinary people and leaf through ten texts at a time, or open one place and see how all ten voices ask for the same job. Paper cards in each faction's colours. Also: quest intro samples, writing samples.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#22302b;--ink:#f3ead6;--pick:#e9b44c}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Merriweather,Georgia,serif;overflow-x:clip}
+main{max-width:1300px;margin:auto;padding:24px 16px 60px}h1{font-size:36px;line-height:1.1;margin:0 0 8px}p{margin:0}.lead{max-width:70ch;margin-bottom:18px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+button,select{font:inherit;font-size:16px;color:var(--ink);background:#33453e;border:2px solid transparent;border-radius:6px;min-height:46px;padding:4px 14px;cursor:pointer}button{display:flex;align-items:center;gap:8px}button img{height:32px;width:36px;object-fit:contain}
+button[aria-pressed=true]{background:var(--pick);color:#22190a}button:focus-visible,select:focus-visible{outline:3px solid #fff}select{max-width:100%}
+.head{display:flex;align-items:center;gap:16px;padding:14px 20px;border-radius:6px 6px 0 0}.head img{height:64px}.head h2{font-size:28px;line-height:1.15;margin:0}
+.list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:2px;background:#cdb98f;border-radius:0 0 6px 6px;overflow:hidden}
+.t{background:#efe2c4;color:#2f2015;padding:16px 20px 18px}.t small{display:block;font-size:14px;color:#6b4c2c;margin-bottom:6px}
+.place{background:#efe2c4;color:#2f2015;padding:16px 20px;border-radius:6px;margin-bottom:16px}.place h2{margin:0;font-size:28px;line-height:1.2}
+.two{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:16px}.two .head{padding:8px 16px}.two .head img{height:40px}.two .head h2{font-size:20px}.two .list{grid-template-columns:minmax(0,1fr)}
+#more{margin:14px 0}[hidden]{display:none!important}
+</style></head><body><main>
+<h1>Quest texts for v6</h1>
+<p class="lead">All <!--N--> are written: two from each faction for each of the 360 places, and four from ordinary people. These are picked at random.</p>
+<nav><button data-v="a" aria-pressed="true">By who asks</button><button data-v="b" aria-pressed="false">One place, everyone</button></nav>
+<section id="a"><nav id="who"></nav><div id="card"></div><button id="more">Ten others</button></section>
+<section id="b" hidden><nav><select id="where" aria-label="Place"></select></nav><div id="all"></div></section>
+</main>
+<script>{
+const D=/*DATA*/;
+const $=i=>document.getElementById(i),esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';'),br=t=>esc(t).replace(' / ','<br>');let v=0,at=0;
+const head=f=>`<div class="head" style="background:${f.c};color:${f.i}">${f.id=='none'?'':`<img src="mark-${f.id}.webp" alt="">`}<h2>${f.n}</h2></div>`;
+const who=()=>{$('who').innerHTML=D.f.map((f,i)=>`<button data-i="${i}" aria-pressed="${i==v}">${f.id=='none'?'':`<img src="mark-${f.id}.webp" alt="">`}${f.n}</button>`).join('');const f=D.f[v];$('card').innerHTML=head(f)+'<div class="list">'+D.s[f.id].slice(at,at+10).map(([p,e,t])=>`<div class="t"><small>${esc(p)} &middot; ${D.f.some(x=>x.n==e)?'War with the ':''}${esc(e)}</small><p>${br(t)}</p></div>`).join('')+'</div>'};
+const place=()=>{const p=D.p[$('where').value];$('all').innerHTML=`<div class="place"><h2>${esc(p.place)}</h2><p>${esc(p.look)}</p><p>Enemy: ${esc(p.enemy)}</p></div><div class="two">`+D.f.filter(f=>p.t[f.id]).map(f=>`<div>${head(f)}<div class="list">${p.t[f.id].map(t=>`<div class="t"><p>${br(t)}</p></div>`).join('')}</div></div>`).join('')+'</div>'};
+$('where').innerHTML=D.p.map((p,i)=>`<option value="${i}">${esc(p.place)} (${esc(p.enemy)})</option>`).join('');$('where').onchange=place;
+$('who').onclick=e=>{const b=e.target.closest('button');if(b){v=+b.dataset.i;at=0;who()}};$('more').onclick=()=>{at=(at+10)%D.s[D.f[v].id].length;who();$('card').scrollIntoView()};
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{for(const x of['a','b'])$(x).hidden=x!=b.dataset.v;document.querySelectorAll('[data-v]').forEach(x=>x.setAttribute('aria-pressed',x==b))});
+who();place();
+}</script></body></html>

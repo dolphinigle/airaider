@@ -560,4 +560,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0680](E-0680-what-the-mercs-say-when-a-new-prestige-tier-is-reached-five-/) | What the mercs say when a new Prestige tier is reached: five lines an archetype a tier | lab | running | trial of eight reads well; the full run waits for the archetype document | 2026-12-26 |
 | [E-0681](E-0681-the-core-archetype-document-who-each-of-the-152-merc-archety/) | The core archetype document: who each of the 152 merc archetypes is and how they talk | lab | running | written, waiting for the designer | 2026-12-26 |
 | [E-0682](E-0682-the-v6-interface-font-free-licences-for-steam-compared-on-th/) | The v6 interface font: free licences for Steam, compared on the real paper screens | research | done | Merriweather, SIL OFL 1.1, picked by the designer (D-1103 point 2770) | 2026-12-26 |
+| [E-0683](E-0683-the-quest-texts-again-for-v6-s-final-places-and-enemies/) | The quest texts again, for v6's final places and enemies | lab | running |  | 2026-12-26 |
 <!-- index:end -->
