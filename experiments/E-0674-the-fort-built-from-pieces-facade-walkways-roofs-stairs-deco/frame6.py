@@ -80,10 +80,20 @@ def unflag(t, ids):   # a finished picture again with bare flagpoles for the com
         q = f'{H}/raw/pics/t{t}-{i}.png'; k = f'{H}/raw/pics/old35/t{t}-{i}.png'
         if os.path.exists(q): shutil.move(q, k)
         im = Image.open(k).convert('RGB'); roof = i[1] == '-'
-        what = 'Take away every blue banner together with the frame of poles it hangs on, and put one tall bare upright flagpole in the place of each: a slim straight pole of the same timber with a small round wooden knob on its top, rising clear above the roof, with no flag and no rope on it' if roof else 'Two things change. The blue shield with the stag becomes a round shield of plain wood with an iron rim and an iron boss. The blue banner with the stag goes away, and in its place is only a bare level wooden rod, nearly as wide as the beam, held by two short pegs, high on the beam, with nothing hanging from it'
+        what = 'Take away every blue banner together with the frame of poles it hangs on, and put one tall bare upright flagpole in the place of each: a slim straight pole of the same timber with a small round wooden knob on its top, rising clear above the roof, with no flag and no rope on it' if roof and t == 1 else 'Take away every flag, every banner, every crest and every stag. Where a flag flew, its pole stays, or one is put in its place: tall, slim, upright and bare, of dark iron with a small round knob on its top, rising clear above everything beside it, with nothing on it. Stone that had a crest is plain stone' if roof else 'Two things change. The blue shield with the stag becomes a round shield of plain wood with an iron rim and an iron boss. The blue banner with the stag goes away, and in its place is only a bare level wooden rod, nearly as wide as the beam, held by two short pegs, high on the beam, with nothing hanging from it'
         pid = f't{t}-{i}'
         shutil.copy(f'{H}/raw/plan/{pid}.png', f'{H}/raw/plan/{pid}-plan.png'); TXT[pid] = f'The first attached picture is finished: {"a roof" if roof else "six strips of the wall"} of a fort. The second shows the hand it is drawn in. Draw the first picture again exactly as it is, every part in its place, its size, its colours and its outline. {what}. Everything else stays as it is. There is no flag, no banner and no stag anywhere.'+WALL
         im.save(f'{H}/raw/plan/{pid}-flag.png'); open(f'{H}/prompts/{pid}.txt', 'w').write(TXT[pid]); QUEUE.append(f'{pid} {pid}-flag look{t}-roof')
+OPEN = {'c-1s': 'the tiled roof inside the battlements is gone, and so is the iron pole on its top. The tower is flat and open to the sky inside its battlements: above and between them is only the magenta background',
+        'c-5s': 'the tiled roof inside the battlements of the high middle tower is gone. The tower is flat and open to the sky inside its battlements: above and between them is only the magenta background and the bare flagpoles. All the other roofs stay',
+        'l-3bs': 'the ring of battlements round the top of the round tower is gone. The tower\'s plain round wall goes straight up under the wide eave of its pointed tiled cap'}
+OPEN['t3-c-1s'] = 'the slate cap inside the battlements of the tower is gone. The tower is flat and open to the sky inside its battlements: above and between them is only the magenta background, and the bare flagpole stands on the middle of the front battlement, joined to its stone'
+def openup(t, ids):   # a battlement has no roof on it: a finished picture again, changed only there
+    import shutil; o = f'{H}/raw/pics/old37'; os.makedirs(o, exist_ok=True)
+    for i in ids:
+        p = f't{t}-{i}'; q = f'{H}/raw/pics/{p}.png'
+        if os.path.exists(q): shutil.move(q, f'{o}/{p}.png')
+        shutil.copy(f'{o}/{p}.png', f'{H}/raw/plan/{p}-open.png'); open(f'{H}/prompts/{p}.txt', 'w').write(f'The first attached picture is a finished roof of a fort. The second shows the hand it is drawn in. Draw the first picture again exactly as it is, every part in its place, its size, its colours and its outline, with one change: {OPEN.get(p, OPEN.get(i))}. Everything else stays as it is. There is no flag anywhere.'+WALL); QUEUE.append(f'{p} {p}-open look{t}-roof')
 def frame(t):
     c, p, n_ = concept.T[t], P[t], f't{t}-'; lu, ld = f'look-t{t}-u', f'look-t{t}-d'
     if not DRY:
@@ -180,4 +190,4 @@ if __name__ == '__main__':
         DRY = True; os.makedirs(H+'/prompts6', exist_ok=True)
         for t in P: TXT.clear(); first.__globals__['looks'] = lambda t: None; [f(t) for f in (first, frame, foot, roofs, small)]; open(f'{H}/prompts6/T{t}.txt', 'w').write('\n\n'.join(f'=== {k}\n{v.strip()}' for k, v in TXT.items())+'\n'); print(t, len(TXT), 'prompts, longest', max(len(v.split()) for v in TXT.values()), 'words')
     else:
-        t, s = int(sys.argv[1]), sys.argv[2]; globals()[s](t, sys.argv[3:]) if s in ('roofs', 'unflag', 'yards') else globals()[s](t); open(f'{H}/raw/queue-t{t}-{s}.txt', 'w').write('\n'.join(QUEUE)+'\n'); print(len(QUEUE), [q.split()[0] for q in QUEUE])
+        t, s = int(sys.argv[1]), sys.argv[2]; globals()[s](t, sys.argv[3:]) if s in ('roofs', 'unflag', 'yards', 'openup') else globals()[s](t); open(f'{H}/raw/queue-t{t}-{s}.txt', 'w').write('\n'.join(QUEUE)+'\n'); print(len(QUEUE), [q.split()[0] for q in QUEUE])

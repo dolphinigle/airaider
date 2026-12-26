@@ -39,31 +39,17 @@ Work in a scratch checkout with `raw` linked to `/mnt/work/airaider/airaider-dat
 8. **In the game's scene:** `python3 stills.py people <ids of persons>` (their size, by the head), then `python3 stills.py <curio ids>` puts each curio in its room with three mercs; `python3 across_look.py <barriers and traps>` and `python3 look_stills.py <ids>`.
 9. **Save:** `raw/play/tools/save.sh "message"`. The PNGs stay in airaider-data, not in git.
 
-## How to write the picture words
+## How to write the art concepts
 
-**A room** (`words`, 40 to 80 words, and `light`, one phrase):
-- What the painter should see, from the concept: the one big thing first, then three or four things around it. Real materials and colours.
-- Everything stands **behind** the ground. The ground itself comes from the row; do not put anything on it, and never let it end at a gap in front.
-- A bridge the squad stands on is never seen as a bridge: show the gorge BEHIND a broad floor. Never write that the view is "from a ledge": the ledge's front gets painted, with a gap under the mercs' feet. Balconies, decks, piers, roofs and platforms need the same care: only their floor is seen, running out of the picture at the bottom.
-- "Flat stone" in a wild place gets painted as paving: say natural rock.
-- **Outdoors the light is soft, even daylight without sunbeams, sunset or moon:** the game shows the same room by night too (the designer on glowing light, 2026-12-26: "but it doesnt make sense for ngiht"; the style and the light stay as they are). Indoors the lamps, fires and glows of the place may light it.
-- The light of the place, never "bright": "warm light from the candles, the corners in soft shade". An outdoor sky is left clear, the game paints it, so a moon or a red sky that belongs to the place must be said, with the words "painted solid": then the prompt asks for a whole painted sky.
-- No people, animals, letters. Statues of people: say that they are stone.
-- `indoors` has no sky. Under water counts as indoors: say that it is under water.
+By [tables.md](../../docs/design/tables.md) "Writing an art concept", into `art/<location>.py` (`art/the-pirate-cove.py` is the example); `python3 art_check.py art/<location>.py` must find 0 faults. The old rules that stood here made overspecified rows (they are in git before 2026-12-26, point 2836), and so are the drafts in `words/`: not to be used.
 
-**A curio** (`title`, `before`, `after`, for things and barriers also `height`):
-- `title`: what it is and how high beside a grown person. `height`: the same as a number (1 = as high as a grown person), for the WHOLE left picture. It sets the size in the game. A standing or sitting person needs none.
-- `before`: it must be plain in the picture **why something must be done** (the designer: "it should be visible why it must be done").
-- `after`: "the same ... in the same place", then only what has changed. The prize is gone, the way is free, the prisoner is tied. Say where every loose piece has gone.
-- Say what holds it up when it would hang in the air otherwise, and name every part that must join: a chain from post to post, a pole on its foot.
-- People: grown adults, with hair, clothes and mood named, and in the after "the same man with the same face and clothes". The kind of people comes from the row. **Kin:** wolfkin and catfolk MEN are furry, with an animal's head and fur all over; dragonkin men have a horned dragon's head and scales all over; their WOMEN have human faces and skin with ears and a tail, or horns ([art.md](../../docs/design/art.md), point 1509). Restraints are iron, rope, hide, wood or cloth.
-- `people: "1"` when a thing's or animal's picture has people in it.
-- **A barrier or a trap lies boldly slantwise across the road, from the back left to the front right**; the prompt says so by itself (`SLANT` and `TRAP` in `final.py`). Write it with "one at its far end and one at its near end", never left and right, and never write "road" or "path": it gets painted.
-- **A living barrier** (a person or animal) is drawn upright and natural, with a gentle slant (`LIVE` in `final.py`), and is never skewed in the scene ("the staff fighter on log looks very weird and distorted"). In the after it sits or lies on the ground IN FRONT, against the near end; beside the far end it floats.
-- What throws or drops something stands BEHIND the road and only what it throws crosses it: write that as `slant` (see "Wild potter's wheel" in `trial16.json`).
-- A shape that could be something else needs its telling part said first (a giant clock hand came out as a dagger).
-
-Places with a catch, from the readers: the red moon ballroom and the swan lake (the moon must be painted), the town turned to stone and the statue garden (stone people are allowed), the upside-down rooms (say what hangs overhead and what the squad stands on), the sunken city and the sea floor (under water). The wall of web in the spider caves was drawn before the slant rule and still stands straight on; the designer has not said whether to draw it again.
+**What the shared lines in code (`final.py`) must see to, never a row** (learned from the pilots; `final.py` still has to be fitted to `art/`):
+- The ground comes from the location's table, fills the bottom and runs on out of the picture: no edge, step or gap in front (a bridge or balcony shows only its floor). "Flat stone" in a wild place is painted as paving: natural rock.
+- Outdoors soft, even daylight without sunbeams or sunset, for the game shows the room by night too; the sky is left clear, except where the place has a sky of its own (a red moon, a night of stars).
+- A barrier or trap lies boldly slantwise from the back left to the front right; a living one stands upright and natural, never skewed, and afterwards is in front, against the near end. What throws something stands behind.
+- "After" is the same thing in the same place and size, or the same person.
+- The people's looks: wolfkin and catfolk MEN "a furry wolfman, fur all over", with a snout, never "a wolf's head" (it comes out as a mask, art.md); dragonkin men scaled dragonmen with snouts; their WOMEN human faces and skin with ears and a tail, or dragon horns and a tail. Everyone a grown adult.
+- A curio's height beside a grown person is a number in its row, for the game.
 
 ## Job A, the first set
 

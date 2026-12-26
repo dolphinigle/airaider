@@ -60,7 +60,7 @@ Read this before designing or filling ANY content table (places, curios, units, 
 **Three tables, as the events do it (pt 2831: "usually we have THREE tables no? concept, then art concept, then art prompt?", "like events"):**
 
 1. **Concept:** what the thing is, one plain sentence. For an event: what happens.
-2. **Art concept:** what THIS picture shows, in plain prose. For an event: who, the place, the moment, the light. For a room: what stands in it and what it is made of. For a curio: how it looks before, how it looks after, its size. **It is a table of its own.** Every row is checked against its concept and read beside the others for sameness, and the designer sees the table, **before one prompt is made from it.**
+2. **Art concept:** what THIS picture shows, in plain prose, short ([Writing an art concept](#writing-an-art-concept)). For an event: who, the place, the moment, the light. For a room: what stands in it and what it is made of. For a curio: how it looks before, how it looks after, its size. **It is a table of its own.** Every row is checked against its concept and read beside the others for sameness, and the designer sees the table, **before one prompt is made from it.**
 3. **Art prompt:** the art concept with the shared style and layout lines, joined by code. Nothing new is thought up here.
 
 **The mistake this stops** (E-0676, 2026-12-26): the art concepts of 689 rooms and 1,063 curios were written, called "picture words", joined into prompts and sent to be drawn, while the other 7,200 rows had none. Code had checked them, but nobody had read them as a table. All those pictures were thrown away.
@@ -109,6 +109,29 @@ Done so for the 360 locations (E-0676 `classics.txt`) and for their rooms and cu
 ## Names
 
 Common words; no metaphors, made-up or rare words, no formula word on most of them ("all is just too much", pt 2419). Read each name without its description, by eye: an AI reader is too kind and once passed the poetic names too.
+
+## Writing an art concept
+
+**Read these before the first row, every time** (pt 2836: "ensure you follow the good guides there, like not overspeccing"): this section; [art.md](art.md) section 2 "Before changing or testing a style" and section 5; the prompt rules of that kind of thing ([place-art.md](place-art.md#writing-a-rooms-prompt), [unit-art.md](unit-art.md), [events.md](events.md)); OpenAI's guide, linked at the top of art.md. The first sample for the quest rooms was written with none of the last three open, and broke most of the rules below.
+
+**Say what the thing is, then let the painter do the rest.** An art concept is the concept again, with its material and a few telling things. If it is much longer than the concept, it is overspecified.
+
+1. **The thing first, its material named once** (pts 2401, 2502): "weathered wooden stairs", never how the planks are patched, joined or striped.
+2. **Then three or four things that belong there, and stop** (pts 2467, 2471). The shared line already asks for a rich picture and says that they are only a few of what is there.
+3. **Never where things go** (pt 2471: "you are violating overspeccing"): no "along the back wall", "at one side", "in front of it". Only when the place IS the idea: a pyramid of barrels, a wall of windows, a ship at anchor behind a pier.
+4. **No colour, number, size or pattern unless one knows the thing by it:** golden teeth, a red cross, a padlock as big as a head.
+5. **No sentence about the light, the hour, the weather or the season** (pts 1736, 2498, 2718). A place with a light of its own names it beside the row in a few words: "the fire in the stove".
+6. **Nothing that the shared lines say already:** the empty floor, the side view, that a barrier lies slantwise, the background, how a people looks. The row says "a dragonkin woman"; code puts in the agreed words for her.
+7. **Nothing that draws writing or people by itself:** no clock, playing cards, portrait, mirror or sign.
+8. **Only what can be seen,** no reasons and no story.
+9. **A curio's "after" says only what has changed.** Its "before" shows why something must be done (point 2785).
+
+| | Overspecified (*Claude's* first try, 2026-12-26) | Right |
+|---|---|---|
+| A room | The inside of a big ship's belly, its curved ribs standing up at the back and meeting overhead as roof beams. A long bar of ship's planks runs along the back wall, with barrels, bottles and tin mugs behind it. Round tables with overturned stools, playing cards and spilled mugs stand before the bar. Lamps swing from the beams, and a torn black flag hangs on the wall. | A rowdy tavern in the belly of an old ship, its curved ribs for roof beams. A long bar of ship's planks, rum barrels, round tables and overturned stools. |
+| A curio | Two curved white whale jaw bones, twice as high as a person, stand in the ground like the posts of a gate, slantwise across the way. A gate of thick, tarred planks fills the whole space between them. A rusty chain goes across it, with an iron padlock as big as a head in the middle. | A gate of thick tarred planks between two standing whale jaw bones, held shut by a chain and a padlock as big as a head. |
+
+*Claude's numbers:* a room 15 to 45 words, a curio's "before" 8 to 35, its "after" 4 to 25. **Code checks this before anybody reads the table:** E-0676 `art_check.py` (length, places, light, writing, children, the shared lines said twice); it finds 49 faults in the first try and none in the second. Copy it for a new kind of table.
 
 ## Art prompts
 
