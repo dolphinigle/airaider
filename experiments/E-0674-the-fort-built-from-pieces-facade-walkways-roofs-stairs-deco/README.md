@@ -108,6 +108,6 @@ Looked at close up, the concept picture's edges are handsome because everything 
 
 1. What the designer names in the roofs, joins, ends and ground.
 2. The details by kind and the decorations redrawn in the clean line, one sheet first.
-3. Then the 101 tier 1 rooms (`styles.py wide()` has the words; each room needs its own dark wall colour; right with 1, 2 and 5 workers, two the usual), then the method into scene-art.md and place-art.md, then tiers 2 to 6 of the frame (about 22 sheets each).
+3. **The rooms' size (point 2674): the designer wants about 2048 x 1024.** Codex gives 1774 x 887 at 6:3 and cannot be told a size; the paid API can. Ask which before drawing. Then the 101 tier 1 rooms (`styles.py wide()` has the words; each room needs its own dark wall colour; right with 1, 2 and 5 workers, two the usual), then the method into scene-art.md and place-art.md, then tiers 2 to 6 of the frame (about 22 sheets each).
 
 How to build and look: `python3 build4.py`, `python3 pack4.py <out>`, then `gaps.mjs`, `shots4.mjs`, `near4.mjs`, `try4.mjs` (about a minute alone, not beside another browser). Older pieces: `plan.py`, `pieces.py` then `pieces2.py` (never at once). `raw/page/k/pennon.webp` was recoloured by hand: `pieces2.py` would undo it.
