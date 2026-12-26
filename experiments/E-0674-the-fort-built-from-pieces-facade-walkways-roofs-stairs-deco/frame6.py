@@ -25,6 +25,15 @@ def strips(i, pad=18):   # the six strips of a drawn wall sheet, found where the
     im = Image.open(f'{H}/raw/pics/{i}.png').convert('RGB').resize((1672, 941), L); return [im.crop((a-pad, 0, b+pad, 941)).resize((240+2*pad, 941), L) for a, b in found(np.asarray(im))]
 def found(q, want=6):
     import cut2 as K; q = q.astype(int); m = (q[..., 3] > 128) if q.shape[-1] == 4 else ~((q[..., 0] > 170) & (q[..., 2] > 170) & (q[..., 1] < 110)); Z = K.runs(m[150:800].mean(0) > .5, 100); assert len(Z) == want, Z; return Z
+# walls above and below follow the tier's own five wide roof, in its hand (point 2801): so the roofs are drawn first
+def roofhead(t): return f'The first attached picture is a rough plan in flat colours: it gives the place and the size of every part. The second is the middle of the roof of the same fort, {concept.T[t]["name"]}. Draw the parts in just the same hand as that roof: the same way of building, the same materials and colours, the same bold dark outlines and the same clean shading. '
+WALL = '\n\nEverything else is one flat, even magenta, #FF00FF, right up to the edge of each piece. No shadow or glow falls on the magenta, and nothing is pink or purple.\n\nSeen exactly straight on, no perspective. '+S.SPRITE
+def roofpic(t): a = Image.open(f'{H}/raw/pics/t{t}-c-5s.png').convert('RGB'); w, h = a.size; a = a.crop((round(w*.28), round(h*.08), round(w*.72), round(h*.92))); a.resize((1400, round(1400*a.height/a.width)), L).save(f'{H}/raw/plan/look{t}-roof.png')
+def cellar(t):   # an accepted cellar drawn again in the roof's hand: the finished sheet is the plan
+    c = concept.T[t]; roofpic(t)
+    for k in ('wd-a', 'wd-b', 'wd-c', 'rock'):
+        im = Image.open(f'{H}/raw/pics/old34/t{t}-{k}.png').convert('RGB').resize((1672, 941), L)
+        save(t, f't{t}-{k}', im, f'The first attached picture shows {"four pieces of the far left end of a fort cellar: rock beside a timber prop" if k == "rock" else "six strips of a fort cellar wall: "+c["cellar"]+", between two props"}. The second is the middle of the roof of the same fort. Redraw the first picture in just the same hand as that roof: the props become the same squared beams as in the roof, of the same wood and colours, with the same straight bevelled edges, square carved joint blocks and lashings; the {"rock" if k == "rock" else "earth, its stones"} and every thing on it stay the same and stay in their places, with the same bold dark outlines and the same clean shading as the roof. Every piece keeps its place, its width and its height, and runs off the top and the bottom of the picture.', f'look{t}-roof', WALL)
 def upplan(p, r):
     if p['kind'] == 'blocks': return S.strip(r, p['up'], 74, 88)
     im = Image.new('RGB', (268, 941), M); d = ImageDraw.Draw(im)
@@ -33,8 +42,10 @@ def upplan(p, r):
         while x < 206: w = r.randint(30, 46); w = 206-x if 206-x-w < 22 else w; d.rectangle((x+2, -5, x+w-2, 946), fill=r.choice(p['up'][1:])); x += w
         for a in (14, 200): side(d, a, a+54, r, p['post']); [d.rounded_rectangle((a-6, y, a+60, y+44), 8, fill=p['iron']) for y in [r.randint(60, 420), r.randint(560, 860)]]
         return im
-    if p['kind'] == 'posts':   # tier 1: one great squared post, a single wood
-        side(d, 16, 252, r, p['up'][3]); [d.rounded_rectangle((10, y, 258, y+46), 8, fill=p['iron']) for y in (r.randint(60, 380), r.randint(560, 860))]; return im
+    if p['kind'] == 'posts':   # tier 1: one squared beam, bevelled, with two square joint blocks, as in the roof's gable
+        d.rectangle((20, 0, 248, 941), fill=p['up'][2]); d.rectangle((20, 0, 44, 941), fill=p['up'][4]); d.rectangle((226, 0, 248, 941), fill=p['up'][1])
+        for y in (40, 690): d.rectangle((8, y, 260, y+150), fill=p['up'][4]); d.rectangle((34, y+26, 234, y+124), fill=p['up'][1])
+        return im
     d.rectangle((30, 0, 238, 941), fill=p['post']); d.rectangle((52, 0, 216, 941), fill=p['up'][2]); [d.rectangle((14, y, 254, y+60), fill=p['post']) for y in (20, 800)]; return im
 def dnplan(p, r, n):
     if p['kind'] == 'blocks': return S.strip(r, p['dn'], *S.SZ['BMSXMB'[n]], pier=p['pier'])
@@ -43,30 +54,30 @@ def dnplan(p, r, n):
         for _ in range((16, 30, 22, 12, 34, 24)[n]): w = r.randint(16, (70, 34, 52, 80, 32, 46)[n]); x, y = r.randint(52, 210), r.randint(-20, 940); d.ellipse((x-w/2, y, x+w/2, y+w*.72), fill=r.choice(p['dn'][2:]))
     for a in (14, 200): side(d, a, a+54, r, p['pier'], 4 if p['kind'] in ('boards', 'posts') else 0)
     return im
-def end(p): return (' Every post is as wide as in the plan.' if p['kind'] == 'posts' else '')+' The left and right side of every strip are a tiny bit uneven, just as the plan has them.' if p['kind'] != 'pillar' else ''
+def end(p): return ' Every beam is as wide as in the plan and its sides are straight.' if p['kind'] == 'posts' else ' The left and right side of every strip are a tiny bit uneven, just as the plan has them.' if p['kind'] != 'pillar' else ''
 RUN = ' The strips run off the top and the bottom of the picture.'
-def six(t, i, seed, above, items, look, first=False, on=False):   # six strips of the wall between two rooms
+def six(t, i, seed, above, items, look, first=False, on=False, style=TAIL):   # six strips of the wall between two rooms
     c, p = concept.T[t], P[t]; r = random.Random(seed); im, d = new(); [im.paste(upplan(p, r) if above else dnplan(p, r, (n+seed) % 6), (X0+n*STEP-14, 0)) for n in range(6)]
     what = c['wall'] if above else f'{c["cellar"]}, between {c["prop"]}'
-    save(t, i, im, (head(c) if first else again(c))+f'Draw six narrow upright strips of the wall between two rooms of this fort, {"above the ground" if above else "in its cellar"}, each alone, side by side: {what}. {"Bright daylight" if above else "Warm lamplight"} falls on them, so they are clear and easy to see. All six are the same wall, but no two are quite the same in their pattern. '+('Each carries one thing on its front, in its upper half, f' if on else 'F')+'rom left to right: '+num(items)+end(p)+RUN, look)
-def first(t): looks(t); c = concept.T[t]; six(t, f't{t}-wu-a', 9, True, c['wear'], f'look{t}-wall', True); six(t, f't{t}-wd-a', 13, False, ['plain and sound']*5+['a few small cracks'], f'look{t}-down', True)
+    save(t, i, im, (roofhead(t) if first else again(c))+f'Draw six narrow upright strips of the wall between two rooms of this fort, {"above the ground" if above else "in its cellar"}, each alone, side by side: {what}. {"Bright daylight" if above else "Warm lamplight"} falls on them, so they are clear and easy to see. All six are the same wall, but no two are quite the same in their pattern. '+('Each carries one thing on its front, in its upper half, f' if on else 'F')+'rom left to right: '+num(items)+end(p)+RUN, look, style)
+def first(t): roofpic(t); c = concept.T[t]; six(t, f't{t}-wu-a', 9, True, c['wear'], f'look{t}-roof', True, style=WALL); six(t, f't{t}-wd-a', 13, False, ['plain and sound']*5+['a few small cracks'], f'look{t}-roof', True, style=WALL)
 def frame(t):
     c, p, n_ = concept.T[t], P[t], f't{t}-'; lu, ld = f'look-t{t}-u', f'look-t{t}-d'
     if not DRY:
         for k in 'ud':
             im = Image.new('RGB', (2*STEP-14, 941), M); [im.paste(q.crop((14, 0, 262, 941)), (8+n*STEP, 0)) for n, q in enumerate(strips(f't{t}-w{k}-a')[:2])]; im.save(f'{H}/raw/plan/look-t{t}-{k}.png')
-    six(t, n_+'wu-b', 27, True, c['things'], lu, on=True); six(t, n_+'wd-b', 37, False, ['plain and sound', 'small cracks', 'plain and sound', 'a little moss', 'one long crack', 'plain and sound'], ld); six(t, n_+'wd-c', 71, False, c['below'], ld, on=True)
+    six(t, n_+'wu-b', 27, True, c['things'], lu, on=True, style=WALL); six(t, n_+'wd-b', 37, False, ['plain and sound', 'small cracks', 'plain and sound', 'a little moss', 'one long crack', 'plain and sound'], ld, style=WALL); six(t, n_+'wd-c', 71, False, c['below'], ld, on=True, style=WALL)
     im, d = new()
     if not DRY:
         s = strips(f'{n_}wu-a', 0)[0].crop((46, 0, 240, 941))
         for n in range(5): x = E.OX+n*E.OS; im.paste(s, (x+E.OP, 0)); d.rectangle((x, 0, x+E.OP, 941), fill=p['post'] or p['up'][3])
-    save(t, n_+'out', im, again(c)+f'It shows five times the outer wall of the fort at its far left end. The right part of each is finished: keep it. Its left part is flat colour: finish it as the strong outer edge of that same wall: {c["outer"]}. The two are one piece of building work. All five are the same wall; only this differs, from left to right: '+num(['plain and sound', 'a few small cracks', 'plain, a little worn', c['things'][3], c['things'][0]])+' The walls run off the top and the bottom of the picture; both sides are upright.', lu)
+    save(t, n_+'out', im, again(c)+f'It shows five times the outer wall of the fort at its far left end. The right part of each is finished: keep it. Its left part is flat colour: finish it as the strong outer edge of that same wall: {c["outer"]}. The two are one piece of building work. All five are the same wall; only this differs, from left to right: '+num(['plain and sound', 'a few small cracks', 'plain, a little worn', c['things'][3], c['things'][0]])+' The walls run off the top and the bottom of the picture; both sides are upright.', lu, WALL)
     r = random.Random(5); im, _ = new()
     for n, gx in enumerate((1500, 4700, 9400, 11600)):
         x = E.DX+n*E.DS; g = E.rock(gx, E.DW); a = g.copy(); d = ImageDraw.Draw(a); d.rectangle((E.DW-78, 0, E.DW-1, 941), fill=p['pier']); m = Image.new('L', g.size, 0); e = ImageDraw.Draw(m); y = -40+n*31
         while y < 941: h = r.randint(80, 210); e.ellipse((E.DW-190, y, E.DW-78+r.randint(6, 44), y+h), fill=255); y += h+r.choice((-20, 20, 70))
         a.paste(g, (0, 0), m); im.paste(a, (x, 0))
-    save(t, n_+'rock', im, again(c)+f'It shows four times the far left end of the fort\'s cellar, dug into the ground: {c["edge"]}, {c["one"]}. Redraw them with rock and prop kept where they are: the rock is rough and uneven and bulges against the prop, so the line between them is wavy and broken. There is no other post or wall. The left side of each stays plain rough rock right to its edge, evenly lit. The rock is different in each of the four; besides that only this differs, from left to right: '+num(['nothing more', 'a few thin roots', c['below'][0], c['below'][2]])+' They run off the top and the bottom of the picture; the right side of each is the straight upright edge of the prop.', ld)
+    save(t, n_+'rock', im, again(c)+f'It shows four times the far left end of the fort\'s cellar, dug into the ground: {c["edge"]}, {c["one"]}. Redraw them with rock and prop kept where they are: the rock is rough and uneven and bulges against the prop, so the line between them is wavy and broken. There is no other post or wall. The left side of each stays plain rough rock right to its edge, evenly lit. The rock is different in each of the four; besides that only this differs, from left to right: '+num(['nothing more', 'a few thin roots', c['below'][0], c['below'][2]])+' They run off the top and the bottom of the picture; the right side of each is the straight upright edge of the prop.', ld, WALL)
     for k, w, xs in (('deck', c['walk'], ['plain and sound', 'a little worn', 'mended in one place', 'a chipped edge and a little moss']), ('curb', c['ground'], ['plain and sound', 'a little worn', 'small tufts of grass', 'a few small white flowers at its foot'])):
         im, d = new()
         for n in range(4): y = 60+n*225; z = 54 if k == 'deck' else 62; d.rectangle((0, y, 1672, y+z), fill=p['pale']); d.rectangle((0, y+z, 1672, y+112), fill=p['front']); d.line((0, y+z, 1672, y+z), fill=p['up'][0], width=3)
@@ -95,7 +106,7 @@ def foot(t):
     if not DRY:
         import cut2 as K; im = Image.open(f'{H}/raw/pics/t{t}-out.png').convert('RGB').resize((1672, 941), L); a = np.asarray(im).astype(int); m = ~((a[..., 0] > 170) & (a[..., 2] > 170) & (a[..., 1] < 110)); Z = K.runs(m[200:650].mean(0) > .5, 150); assert len(Z) == 5, Z; d = ImageDraw.Draw(im)
         for u, z in Z: d.polygon([(u, 610), (u-18, 720), (u-20, 941), (z, 941), (z, 720), (u+90, 720)], fill=p['chim'])
-    save(t, f't{t}-foot', im, again(c)+f'It shows five times the outer wall of the fort where it meets the ground. The wall is finished: keep it just as it is. Its foot is flat colour: finish it as {c["footing"]}, a little wider than the wall, that carries it. It is a little different in each of the five and runs off the bottom of the picture.', f'look-t{t}-u')
+    save(t, f't{t}-foot', im, again(c)+f'It shows five times the outer wall of the fort where it meets the ground. The wall is finished: keep it just as it is. Its foot is flat colour: finish it as {c["footing"]}, a little wider than the wall, that carries it. It is a little different in each of the five and runs off the bottom of the picture.', f'look-t{t}-u', WALL)
 RH = 'The first attached picture is only a rough plan in flat colours: the level foot, the two ends and the slope keep their places from it. What rises above the slope is not drawn there and is yours to design; it may reach up almost to the top of the picture. The second is the fort this roof is for: match its materials, its colours and its way of building; here the roof is free of snow. Its roofs carry other things than this one: take their make, not their parts. '
 def last(c, many=False): return (f'They are very pretty and richly decorative, roofs players fall in love with. They end at the bottom with their level foot' if many else 'It is very pretty and richly decorative, a roof players fall in love with. It ends at the bottom with its level foot')+f', and nothing hangs below that. All metal is {c["metal"]}.\n\nEverything around is one flat, even magenta, #FF00FF; no shadow or glow falls on the magenta, and nothing is pink or purple. The level foot and the two ends keep their places from the plan.\n\nSeen exactly straight on, no perspective. '+S.SPRITE
 def make(c): return f'It is all one roof, of {c["cover"]}'+(' laid row on row' if c['foot'][-8:] != 'mithril' and c['metal'] == 'plain dark iron' else '')
