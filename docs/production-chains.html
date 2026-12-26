@@ -560,6 +560,9 @@ const DEFAULT = {
       halves: [["wood"], ["wood","stone"], ["planks"], ["bricks","iron"], ["bricks","furniture"], ["steel","glassware"], ["steel","glassware"], ["machinery","glassware"]]},
     Halls: {buildings: null,
       halves: [["wood"], ["clay","hides"], ["planks"], ["planks","furniture"], ["furniture","rugs"], ["rugs","velvet"], ["velvet","rugs"], ["luxury furniture","hardwood"]]},
+    // the Gate's steps are the last buy of the tier they reach and pay its materials (D-1103 point 2738: iron for T2, machinery and hardwood for T4)
+    Gate: {buildings: ["Gate"],
+      halves: [["wood"], ["clay","stone"], ["planks"], ["bricks","iron"], ["bricks","iron"], ["steel","glassware"], ["steel"], ["machinery","hardwood"]]},
   },
   // goods of the common list this scenario never makes
   notMade: ["winterwear", "wands", "fine wands"],
@@ -729,7 +732,7 @@ document.getElementById("lux-rows").innerHTML = [2, 3, 4].map(t => `<tr><td clas
 // card: [name, status (settled | draft), jobs [[name, skill, max (0 = unlimited), note]], build good or text, opens tier or null, specials [[label, tier]], bonus Prestige from, note]
 const BLD = [
   ["Prestige", "One Job slot each, but the Gate, which has none. Ten buildings for the 9 Prestige staff at Lv 21 (D-1103 point 1268): a merc company leaves out the Colosseum (thralls only), a thrall company the Guild Hall (mercs only), and either fills the other nine. A unique soft-capped bonus, about 20% of the building's Prestige. Building any Prestige building opens Prestige and the research tree, even unstaffed (point 557): each scenario owns its first one at the start and guarantees its Job's skill; the default company's is the Library, and Lore.", [
-    ["Gate", "settled", [], "standing Prestige; no workers", null, [], "", "Stands from the start in the middle of the ground floor, where everyone comes and goes; it cannot move. Each step gives a fixed Prestige and nothing else: 10 at the start, then 20 / 70 / 230 in all (D-1103 point 1826)."],
+    ["Gate", "settled", [], "standing Prestige; no workers", null, [], "", "Stands from the start in the middle of the ground floor, where everyone comes and goes; it cannot move. Each step gives a fixed Prestige and nothing else: 10 at the start, then 20 / 30 / 40 in all (D-1103 point 1826)."],
     ["Library", "settled", [["Librarian", "Lore", 1]], "", null, [], "Prestige spent", "The default company's first Prestige building: owned at the start (point 557)."],
     ["Colosseum", "settled", [["Gladiator", "Melee; thralls only", 1]], "", null, [], "the thralls in the company (with the Guild Hall's mercs, never past 60% together)", ""],
     ["Salon", "settled", [["Courtier", "Roguery", 1]], "", null, [], "favour with the factions", ""],
