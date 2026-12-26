@@ -1,0 +1,458 @@
+{
+ "location": "The hypnotist's temple",
+ "enemy": "Ensorcelled thralls",
+ "land": "Sanctum",
+ "rooms": [
+  {
+   "name": "Spiral hill path",
+   "concept": "A round green hill with a white path winding up it in a spiral, to a domed temple on its top.",
+   "ground": "Short windy grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Eye gate",
+   "concept": "The front of a round white temple, painted as a giant purple eye with a dark doorway as its pupil.",
+   "ground": "White stone slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pilgrims' porch",
+   "concept": "A curved porch of white columns, with rows of travel bags, hats and walking sticks left along its wall.",
+   "ground": "Smooth pale flagstones",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Spiral corridor",
+   "concept": "A curving corridor painted with black and purple spirals that seem to turn, one after another.",
+   "ground": "Plain black tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Little pendulum hall",
+   "concept": "A long hall with hundreds of small brass pendulums hanging from its roof, all swung out to the same side.",
+   "ground": "Waxed dark boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sleepers' hall",
+   "concept": "A dim round hall with rings of mats and pillows on low steps, under soft purple lamps.",
+   "ground": "Thick grey felt",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Candle spiral room",
+   "concept": "A round tower room with one narrow shelf winding up its wall like a snail shell, crowded with burning candles.",
+   "ground": "Wax-spotted stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wavy room",
+   "concept": "A room painted all over with black and white waves, so that its straight walls seem to bend and swim.",
+   "ground": "Plain white tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Raked sand garden",
+   "concept": "A walled garden of white sand raked into great spirals, with a few smooth black boulders.",
+   "ground": "A flat stone path",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Guards' coffee room",
+   "concept": "A small plain guardroom with hard wooden chairs, shelves of coffee cups and a thick blanket nailed over every painted spiral.",
+   "ground": "Bare scrubbed boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant pendulum hall",
+   "concept": "A vast round hall where a golden pendulum as big as a house hangs from the roof, above rings of prayer mats.",
+   "ground": "Dark purple marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great eye dome",
+   "concept": "A huge dome painted inside as one enormous purple eye, with a spiral disc as big as a mill wheel below it.",
+   "ground": "A floor of white rings",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Coin funnel",
+   "concept": "A wide brass funnel on three legs, in which the pilgrims' gold coins roll round and round without ever falling out.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "opens the little flap at the bottom and holds a bag under it",
+     "Work"
+    ],
+    [
+     "Magic",
+     "stops the coins with a spell and calls them into a bag",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Pilgrims' porch",
+    "Eye gate"
+   ],
+   "after": "The funnel stands there empty, with not one coin rolling in it."
+  },
+  {
+   "name": "Spinning wheel with a box",
+   "concept": "A black and white spiral wheel as high as a person spinning on a stand, a small box fixed in its middle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "stops the wheel with an arrow between its spokes",
+     "Attack"
+    ],
+    [
+     "Melee",
+     "stops the wheel with a spear between its spokes",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Wavy room",
+    "Little pendulum hall"
+   ],
+   "after": "The wheel stands still, with an empty hook in its middle."
+  },
+  {
+   "name": "Clucking orc",
+   "concept": "A huge orc man in leather armour, squatting on a nest of straw with his elbows out like wings and spirals in his eyes.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "wakes him up with a sharp smelling salt",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "shows him a roast chicken, and he wakes up with a scream",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Raked sand garden",
+    "Sleepers' hall"
+   ],
+   "after": "He sits in the straw with clear eyes and a red face, laughing at himself, a few feathers in his hair."
+  },
+  {
+   "name": "Hypnotist",
+   "concept": "A woman with silver hair and a black velvet coat on a high-backed chair, smiling and swinging a golden watch on a chain.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up from behind and ties her to the chair",
+     "Walk"
+    ],
+    [
+     "Artistry",
+     "acts fast asleep until she comes close, then ties her to the chair",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Sleepers' hall",
+    "Spiral corridor"
+   ],
+   "after": "She sits tied to her chair with thick rope, her watch chain around her head and the watch dangling before her crossed eyes.",
+   "classic": "hypnotist; tied to a chair"
+  },
+  {
+   "name": "Giant spiral shell",
+   "concept": "A spiral sea shell as high as a person, turned to stone and glowing purple from the inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the glowing outer rings off with a pickaxe",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "cuts the glowing rings off with a hammer and chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Raked sand garden",
+    "Spiral hill path"
+   ],
+   "after": "Only the dull stone middle of the shell is left, without any glow."
+  },
+  {
+   "name": "Rack of spiral candles",
+   "concept": "A wooden frame with rows of twisted purple candles hanging from it by their wicks.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "snips the wicks and ties the candles into bundles",
+     "Work"
+    ],
+    [
+     "Nature",
+     "smells which ones are real beeswax and takes those",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Candle spiral room",
+    "Pilgrims' porch"
+   ],
+   "after": "The wooden frame is empty, with a few drops of purple wax on it."
+  },
+  {
+   "name": "Crystal ball",
+   "concept": "A crystal ball as big as a pumpkin on a golden stand, with a purple eye inside that stares at everyone.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "says a prayer until the eye closes, and takes the ball",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows that it obeys whoever stares longer, and wins",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Candle spiral room",
+    "Wavy room"
+   ],
+   "after": "The golden stand is empty.",
+   "classic": "crystal ball"
+  },
+  {
+   "name": "Pot of strong coffee",
+   "concept": "A big copper coffee pot on a small charcoal stove, steaming, with a tray of cups beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "makes it strong and sweet and pours a cup for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "brews it as for a long night watch, and lets everyone rest",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Guards' coffee room",
+    "Pilgrims' porch"
+   ],
+   "after": "The pot is empty over cold coals, and the cups are used."
+  },
+  {
+   "name": "Giant metronome",
+   "concept": "A wooden metronome taller than a person, ticking fast, which sets the pace at which the thralls fight.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "slides the weight up to the slowest beat there is",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "knocks the stuck weight loose and pushes it to the top",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Little pendulum hall",
+    "Sleepers' hall"
+   ],
+   "after": "The heavy brass weight sits at the very top of the rod, and it leans to one side, almost still."
+  },
+  {
+   "name": "Swinging blade",
+   "concept": "A wooden frame twice as high as a person, with a huge curved blade swinging in it from side to side.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "jumps out of its way, catches the shaft and ties it to the post",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "throws a rope around the shaft and ties it to the post",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Spiral corridor",
+    "Little pendulum hall"
+   ],
+   "after": "The blade is tied to one post of its frame with thick rope and hangs still.",
+   "classic": "swinging blade"
+  },
+  {
+   "name": "Spellbound ram",
+   "concept": "A big white ram with purple spirals in its eyes and huge curled horns, its head lowered to charge.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "shades its eyes with a hand until the spirals fade",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars so loudly that it wakes from the spell",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Spiral hill path",
+    "Raked sand garden"
+   ],
+   "after": "It stands there with a raised head and clear brown eyes, chewing a bunch of grass."
+  },
+  {
+   "name": "Keeper of the hourglass",
+   "concept": "A blank-eyed wolfkin man kneeling before a tall hourglass that has almost run out, a gong and its stick ready in his hands.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "quietly lays the hourglass on its side, and he goes on waiting",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "says like the next guard that his watch is over, and he lays the hourglass down",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Guards' coffee room",
+    "Wavy room"
+   ],
+   "after": "The hourglass lies on its side, and he kneels before it and waits, the gong in his lap."
+  },
+  {
+   "name": "Round spiral door",
+   "concept": "A round stone door carved with a spiral, as high as two people, standing shut in a heavy stone frame.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "follows the spiral with a finger from the middle outwards, and the door rolls away",
+     "Work"
+    ],
+    [
+     "Mining",
+     "levers the round stone aside with a pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Eye gate",
+    "Spiral corridor",
+    "Spiral hill path"
+   ],
+   "after": "The round stone is rolled to one side, and the frame is open."
+  }
+ ]
+}

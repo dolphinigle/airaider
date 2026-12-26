@@ -1,0 +1,187 @@
+location: The tomb of traps
+enemy: Gargoyles
+land: Caves
+rooms:
+- name: Tomb doorway
+  concept: A square stone doorway in a grassy hillside, two stone dogs crouching beside it and its heavy slab pushed aside.
+  ground: Dry trodden grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Corridor of arrows
+  concept: A long straight corridor with narrow slits in its walls and hundreds of old arrows stuck in the stone.
+  ground: Smooth square flagstones
+  cover: indoors
+  holds: [fight, curio]
+  classic: corridor of traps
+- name: Boulder passage
+  concept: A round tunnel with deep grooves in its walls, and a giant stone ball stuck in it further back.
+  ground: Flat crushed gravel
+  cover: indoors
+  holds: [fight, curio]
+  classic: boulder passage
+- name: Spike pit hall
+  concept: A wide hall with a deep pit full of iron spikes, and three narrow stone beams crossing it.
+  ground: A broad stone ledge
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of hanging axes
+  concept: A narrow, very high hall with a row of giant axe blades hanging from its roof on iron rods.
+  ground: Scratched stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Room with closing walls
+  concept: A small square room with a wall of iron spikes on each side, held apart only by old wooden beams.
+  ground: Bare grey stone
+  cover: indoors
+  holds: [fight, curio]
+  classic: room with closing walls
+- name: Falling sand room
+  concept: A tall room with sand running from the mouths of four stone lions, and high heaps of it against the walls.
+  ground: Firm level sand
+  cover: indoors
+  holds: [fight, curio]
+- name: Room of sooty mouths
+  concept: A round room whose whole wall is stone faces with open mouths, all black with soot.
+  ground: Burnt black tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Unlucky robbers' hall
+  concept: A low hall with the skeletons of earlier robbers sitting along its walls, still holding their lamps and sacks.
+  ground: Dusty flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Trap machine room
+  concept: A dark room behind the traps, full of stone wheels, tight ropes and hanging weights as big as barrels.
+  ground: Oily stone floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of crouching beasts
+  concept: A long hall with two rows of crouching stone beasts, a bowl of fire on every head, and a bronze door at its end.
+  ground: Red and black tiles
+  cover: indoors
+  holds: [fight, boss]
+- name: Tomb of the winged king
+  concept: A high round tomb with a golden coffin on steps, under a stone beast whose wings cover the whole roof.
+  ground: Dark polished marble
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Box with a hand hole
+  concept: A stone box on legs with a hole just big enough for a hand, gold shining inside and a sharp blade above it.
+  kind: thing
+  skills:
+  - [Roguery, sets off the blade with a wooden spoon and fishes out the gold with a wire, Work]
+  - [Smithing, sets off the blade with an iron bar and takes the back of the box off, Work]
+  holds: [gold]
+  rooms: ["Unlucky robbers' hall", Hall of hanging axes]
+  after: The blade has dropped down over the hole, and the box is empty.
+- name: Box between spikes
+  concept: A small locked box on a thin stone post between two standing slabs full of iron spikes.
+  kind: thing
+  skills:
+  - [Athletics, snatches the box and jumps back before the slabs clap together, Work]
+  - [Survival, pulls the box out with a hook on a long stick, Work]
+  holds: [loot box]
+  rooms: [Room with closing walls, Corridor of arrows]
+  after: The two spiked slabs have clapped together, and the box is gone.
+- name: Woman on a trap plate
+  concept: A catfolk woman standing stiffly on a stone plate that has sunk under her foot, not daring to move a whisker.
+  kind: person
+  skills:
+  - [Mining, rolls a heavy stone onto the plate in her place, Work]
+  - [Leadership, counts to three with her until she dares to jump, Talk]
+  holds: [recruit]
+  rooms: [Tomb doorway, Corridor of arrows, Spike pit hall]
+  after: She stands beside the stone plate and laughs, wiping the sweat off her forehead.
+- name: Trap maker
+  concept: A woman with a full tool belt, crouching under an iron cage propped up on a stick, and laying out a coin as bait.
+  kind: person
+  skills:
+  - [Ranged, "shoots the stick away, and the cage drops over her", Attack]
+  - [Intimidation, roars so suddenly that she kicks the stick away herself, Angry]
+  holds: [captive]
+  rooms: [Trap machine room, "Unlucky robbers' hall"]
+  after: The cage has dropped over her, and she sits in it with a sour face, her wrists tied to its bars.
+- name: Jar of dart poison
+  concept: A tall glass jar of glowing green poison in an iron stand, with thin pipes running out of its lid.
+  kind: thing
+  skills:
+  - [Alchemy, draws the poison off into small bottles and seals them, Work]
+  - [Doctor, "fills it into small bottles without spilling a drop, for in small doses it is medicine", Work]
+  holds: [material]
+  rooms: [Trap machine room, Room of sooty mouths]
+  after: The tall jar is empty, with one green drop at the end of a pipe.
+- name: King's honey pots
+  concept: A standing stone shelf with five fat clay honey pots for the dead king, golden honey dripping over their edges.
+  kind: thing
+  skills:
+  - [Cooking, "tastes it, finds it as good as new and seals the pots for the road", Work]
+  - [Lore, "knows that honey never goes bad, and packs up all five pots", Work]
+  holds: [goods]
+  rooms: ["Unlucky robbers' hall", Falling sand room]
+  after: The stone shelf is empty, with a few golden drops on its edge.
+- name: Arm with gold bracelets
+  concept: A stone coffin with its lid a little open, and a bony arm full of golden bracelets hanging out.
+  kind: thing
+  skills:
+  - [Spirit, "promises the dead queen a quiet rest, and she lets the bracelets go", Work]
+  - [Tailoring, slides a silk scarf under the bracelets and draws them off without a touch, Work]
+  holds: [valuable item]
+  rooms: [Falling sand room, "Unlucky robbers' hall"]
+  after: The bony arm hangs out of the coffin without a single bracelet.
+- name: Kind ghost healer
+  concept: The pale blue ghost of a priestess, smiling and holding out a bowl of softly glowing ointment.
+  kind: person
+  skills:
+  - [Doctor, "helps her to put the ointment on everyone's wounds", Work]
+  - [Spirit, "thanks her in the old holy words, and she heals everyone", Talk]
+  holds: [heals the squad]
+  rooms: [Room of sooty mouths, Boulder passage]
+  after: She smiles with folded hands, and her bowl stands empty at her feet.
+- name: Barrel of trap grease
+  concept: An open barrel full of thick yellow grease for the trap wheels, with a broom stuck in it.
+  kind: thing
+  skills:
+  - [Crafting, "fills little pots with it for everyone to throw, for on grease stone beasts slip and fall", Work]
+  - [Artistry, "paints the ground behind the squad with it, so that stone beasts slip and fall", Work]
+  holds: [next fight easier]
+  rooms: [Trap machine room, Hall of hanging axes]
+  after: The barrel is scraped empty, and the broom leans against it.
+- name: Pillar of four faces
+  concept: A square pillar with four grinning stone faces, the points of green poisoned darts in their open mouths.
+  kind: thing
+  skills:
+  - [Cooking, "stuffs the mouths with thick, sticky dough", Work]
+  - [Ranged, throws lumps of wet clay into all the mouths from a safe distance, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Corridor of arrows, Room with closing walls]
+  after: All four mouths are stuffed full, and no dart can come out.
+  classic: poison dart statue
+- name: Candle under a rope
+  concept: A heavy stone hanging by a rope over a big bronze gong, in a wooden frame, while a candle burns the rope through.
+  kind: thing
+  skills:
+  - [Ranged, shoots the flame off the candle, Attack]
+  - [Magic, puts the candle out with a breath of cold wind, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Spike pit hall, Trap machine room]
+  after: The candle is out, and the stone still hangs above the gong.
+- name: Stone reaper
+  concept: A hooded stone reaper on a turning plate, swinging a huge steel scythe from side to side.
+  kind: thing
+  skills:
+  - [Melee, waits for the right moment and knocks the blade off its handle, Attack]
+  - [Smithing, "knocks out the rivet, and the blade falls off", Work]
+  holds: ["danger: one injury"]
+  rooms: [Hall of hanging axes, Boulder passage]
+  after: The reaper stands still with an empty wooden handle, and the blade lies at his feet.
+  classic: swinging blade
+- name: Door with scales
+  concept: A shut stone door in its frame, with big bronze scales beside it, a stone heart in one pan and nothing in the other.
+  kind: thing
+  skills:
+  - [Cooking, "weighs out flour against the heart, as for a cake", Work]
+  - [Alchemy, "weighs out fine powder against the heart, to the last grain", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Room of sooty mouths, Boulder passage, Tomb doorway]
+  after: The two pans hang level, and the stone door stands open.

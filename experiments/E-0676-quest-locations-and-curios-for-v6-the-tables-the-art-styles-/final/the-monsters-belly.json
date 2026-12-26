@@ -1,0 +1,460 @@
+{
+ "location": "The monster's belly",
+ "enemy": "Eldritch",
+ "land": "Caves",
+ "rooms": [
+  {
+   "name": "Giant mouth",
+   "concept": "The inside of a gigantic mouth, with crooked teeth as big as houses and daylight falling in between them.",
+   "ground": "A rough pink tongue",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Throat tunnel",
+   "concept": "A narrow, dark red tunnel of thick rings, one behind another, like the inside of a hose.",
+   "ground": "Firm ribbed flesh",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rib hall",
+   "concept": "A long, high red hall held up by two rows of white ribs, like the arches of a church.",
+   "ground": "Firm red flesh",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "inside of a living monster"
+  },
+  {
+   "name": "Pool of lost ships",
+   "concept": "A wide dark pool in a red cave, with the masts and broken hulls of swallowed ships sticking out of the water.",
+   "ground": "Washed-up ship's planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Acid pool cave",
+   "concept": "A low cave with bubbling pools of bright green acid, and half-melted anchors, bells and cannons between them.",
+   "ground": "A flat plate of bone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "acid pool cave"
+  },
+  {
+   "name": "Fish bone hill",
+   "concept": "A cave with a hill of giant fish skeletons, heaped up from the ground to the red roof.",
+   "ground": "Crushed white shells",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Driftwood village",
+   "concept": "Small crooked huts that shipwrecked sailors built out of doors, masts and sails, with ship's lanterns between them.",
+   "ground": "Old ship's planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Swallowed windmill",
+   "concept": "A whole windmill with a piece of green meadow around it, swallowed long ago and leaning against a red wall.",
+   "ground": "Short meadow grass",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Windy lung cave",
+   "concept": "A high, pale pink cave full of round holes like a sponge, with blue veins as thick as trees.",
+   "ground": "Smooth pink flesh",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Winding gut",
+   "concept": "A low tunnel that winds from side to side like a snake, lit by hundreds of glowing green spots.",
+   "ground": "Smooth violet flesh",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Swallowed warship",
+   "concept": "An enormous three-masted warship stuck sideways between giant ribs, with torn sails and rows of open gun ports.",
+   "ground": "Flat wet sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Heart cave",
+   "concept": "A vast dark cave with the monster's giant heart hanging in its middle, glowing red between veins as thick as towers.",
+   "ground": "Hard dark red flesh",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Tuna full of gold",
+   "concept": "A dead tuna as big as a cart, with a fat round belly and gold coins spilling out of its open mouth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "cuts its belly open and cleans it, as with any fish",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "snips the belly open with big scissors and shakes the coins out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Fish bone hill",
+    "Giant mouth"
+   ],
+   "after": "The belly of the tuna is cut open and flat, and there is no gold left."
+  },
+  {
+   "name": "Shark skull with a box",
+   "concept": "The skull of a giant shark, as high as a person, with a small locked box stuck fast between its teeth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "breaks the jaws open with one blow",
+     "Attack"
+    ],
+    [
+     "Survival",
+     "props the jaws open with a pole and pulls the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Fish bone hill",
+    "Acid pool cave"
+   ],
+   "after": "The jaws hang wide open, and the box is gone."
+  },
+  {
+   "name": "Stranded sailor",
+   "concept": "A strong man in a ragged sailor's shirt, with a beard down to his belt, sitting on a barrel and fishing in a bucket.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "offers him good pay and a dry bed",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "tells him that the squad is leaving this belly, and needs a sailor",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Driftwood village",
+    "Pool of lost ships"
+   ],
+   "after": "He sits on the barrel with a big grin and a sea bag over his shoulder, the fishing rod thrown away.",
+   "classic": "stranded sailor"
+  },
+  {
+   "name": "Monster feeder",
+   "concept": "A catfolk man in a slimy red robe, sitting on a ship's anchor and tossing fish from a bucket to feed his beloved monster.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at him until he drops the fish and holds out his hands",
+     "Angry"
+    ],
+    [
+     "Roguery",
+     "sneaks up and chains him to the anchor from behind",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Rib hall",
+    "Throat tunnel"
+   ],
+   "after": "He sits chained to the anchor by his wrists and ankles, with a sour face and a fish in his lap."
+  },
+  {
+   "name": "Giant loose tooth",
+   "concept": "A yellow tooth as tall as a person, standing crooked in a lump of pink gum.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "ties a rope around it and pulls it, as with any bad tooth",
+     "Work"
+    ],
+    [
+     "Mining",
+     "breaks it out of the gum with a pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Giant mouth",
+    "Throat tunnel"
+   ],
+   "after": "Only the lump of pink gum is left, with a deep round hole in it."
+  },
+  {
+   "name": "Swallowed merchant's wagon",
+   "concept": "A merchant's wagon with a striped roof, swallowed whole and dripping with slime, full of cloth and pots.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts away the slimy cloth and rolls up what is still clean",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "scrubs the pots and packs everything into crates",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Swallowed windmill",
+    "Pool of lost ships"
+   ],
+   "after": "The wagon is empty, and slime still drips from its striped roof."
+  },
+  {
+   "name": "Turtle with a ruby",
+   "concept": "A giant old turtle with a ruby as big as a fist set in gold in the middle of its shell.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "feeds it seaweed and lifts the ruby out while it chews",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "bends the gold open with small pincers and takes the ruby out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Pool of lost ships",
+    "Swallowed windmill"
+   ],
+   "after": "It looks round at its own back, where only a small round hollow is left."
+  },
+  {
+   "name": "Ship's cooking stove",
+   "concept": "A black iron ship's stove with a big pot of fish soup bubbling on it, and a stack of tin bowls.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "seasons the soup and serves everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "adds the kind of seaweed that heals, and serves everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Driftwood village",
+    "Swallowed windmill"
+   ],
+   "after": "The stove is cold, the pot is empty and the bowls are dirty."
+  },
+  {
+   "name": "Barrel of salt",
+   "concept": "A wide open barrel full of white salt, with a wooden scoop in it and a heap of little cloth bags beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "mixes the salt with lime, so that it burns slimy skin, and fills the bags",
+     "Work"
+    ],
+    [
+     "Survival",
+     "fills a bag for everyone, for slimy things hate salt",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Driftwood village",
+    "Acid pool cave"
+   ],
+   "after": "The barrel is empty except for a few white grains, and the bags are gone."
+  },
+  {
+   "name": "Acid spout",
+   "concept": "A fat pink lump with a round mouth on its top, spitting drops of green acid on all sides.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots a big cork right into its mouth",
+     "Attack"
+    ],
+    [
+     "Alchemy",
+     "makes the acid harmless with chalk, then puts a big cork in",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Acid pool cave",
+    "Winding gut"
+   ],
+   "after": "A big cork is stuck in its mouth, and not one drop comes out."
+  },
+  {
+   "name": "Beating heart in a box",
+   "concept": "An open iron box on an old barrel, with a big red heart in it that beats so loudly that every monster hears it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "gives the restless heart its peace with a prayer",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "drums along, slower and slower, until the heart is quiet",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Rib hall",
+    "Windy lung cave"
+   ],
+   "after": "The heart lies in its open box, small, grey and quiet.",
+   "classic": "beating heart in a box"
+  },
+  {
+   "name": "Giant leech",
+   "concept": "A fat black leech as big as a horse, rearing up and showing a round mouth full of little teeth.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Magic",
+     "drives it back with a burst of fire",
+     "Attack"
+    ],
+    [
+     "Doctor",
+     "knows leeches, and dabs it with vinegar",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Windy lung cave",
+    "Winding gut",
+    "Rib hall"
+   ],
+   "after": "It lies there rolled up into a tight black ball."
+  },
+  {
+   "name": "Closed throat",
+   "concept": "A thick ring of red muscle between two ribs, pulled shut like the neck of a sack and blocking the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pushes it open with both arms and jams two ship's beams in",
+     "Work"
+    ],
+    [
+     "Mining",
+     "props it open with two strong beams, like a mine tunnel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Throat tunnel",
+    "Winding gut",
+    "Windy lung cave"
+   ],
+   "after": "The ring stands wide open, held apart by two strong beams."
+  }
+ ]
+}

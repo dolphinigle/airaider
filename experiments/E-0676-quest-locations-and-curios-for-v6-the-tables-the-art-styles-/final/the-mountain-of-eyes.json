@@ -1,0 +1,460 @@
+{
+ "location": "The mountain of eyes",
+ "enemy": "Eldritch",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "Crooked mountain path",
+   "concept": "A path along a steep grey slope, below mountain tops that are bent over like hooks.",
+   "ground": "Flat gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Huts without windows",
+   "concept": "A row of low stone shepherds' huts, all built with their backs to the mountain and without a single window.",
+   "ground": "Trodden mountain grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wall of little eyes",
+   "concept": "A long cliff with hundreds of small living eyes in it, green, blue and yellow, between the cracks.",
+   "ground": "Smooth grey rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lake of tears",
+   "concept": "A small bright blue lake under a cliff, filled by streams of tears that run down from huge sad eyes in the rock.",
+   "ground": "White crusted salt",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sleeping cliff eye",
+   "concept": "A cliff with one closed eye as big as a house, its lid of wrinkled rock and its lashes of dead pine trees.",
+   "ground": "A broad rock ledge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Empty eye cave",
+   "concept": "A smooth, perfectly round cave where a giant eye once was, with one great round opening to the clouds.",
+   "ground": "Smooth pale stone",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Basket lift station",
+   "concept": "A wooden shed on a cliff edge, with big wheels, thick ropes and baskets that hang over the deep valley.",
+   "ground": "Thick wooden planks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Observatory stairs",
+   "concept": "A broad stone stair that zigzags up a rocky peak to an old observatory with a green copper dome.",
+   "ground": "A wide stone landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lens grinder's workshop",
+   "concept": "A bright workshop with round glass lenses on wooden racks, some as big as cart wheels, and grinding tables below tall windows.",
+   "ground": "Dusty floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Star map hall",
+   "concept": "A round dark blue hall with golden stars and star pictures painted all over its walls and dome.",
+   "ground": "Dark blue tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great observatory",
+   "concept": "A huge round hall under an open copper dome, with a brass telescope as long as a ship and winding iron stairs.",
+   "ground": "Worn wooden floorboards",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "observatory with a telescope"
+  },
+  {
+   "name": "Eye of the mountain",
+   "concept": "The broad top of the mountain, where one gigantic living eye, as big as a lake, stares out between crooked peaks.",
+   "ground": "Flat black rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Coin telescope",
+   "concept": "A brass telescope for visitors on an iron post, with a small glass box under it that is full of gold coins.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "opens the little box with a bent wire",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "knocks the pins out of its hinges",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Crooked mountain path",
+    "Observatory stairs"
+   ],
+   "after": "The little box under the telescope hangs open and empty."
+  },
+  {
+   "name": "Box on a rock needle",
+   "concept": "A thin, crooked rock, twice as high as a person, with a small locked box balanced on its tip.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "climbs up and brings the box down",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes the box float down with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Wall of little eyes",
+    "Empty eye cave"
+   ],
+   "after": "The thin rock stands there with nothing on its tip."
+  },
+  {
+   "name": "Climber with a broken leg",
+   "concept": "A catfolk man in a thick climber's coat with a rope over his shoulder, sitting on the ground and holding his broken leg.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "sets the leg and binds it to a splint",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "builds a strong splint out of his ice axe, and binds it on",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Sleeping cliff eye",
+    "Wall of little eyes"
+   ],
+   "after": "He sits there with his leg in a splint, a big smile and both thumbs up."
+  },
+  {
+   "name": "Mad astronomer",
+   "concept": "A wild-haired woman in a starry robe and a very long scarf, sitting in a swivel chair and signalling to monsters with a purple lamp.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "asks about her theory, and she is still explaining it when she is tied up",
+     "Talk"
+    ],
+    [
+     "Tailoring",
+     "winds her own scarf around her and the chair, and knots it well",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Star map hall",
+    "Lens grinder's workshop"
+   ],
+   "after": "She sits tied to her chair with her own long scarf, her wrists roped together and her face offended."
+  },
+  {
+   "name": "Silver goat",
+   "concept": "A mountain goat with six eyes and a thick fleece that shines like pure silver.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Tailoring",
+     "shears the silver fleece off in one piece",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "feeds it thistles with one hand and shears it with the other",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Huts without windows",
+    "Lake of tears"
+   ],
+   "after": "It stands there shorn and pink, looking offended with all six eyes."
+  },
+  {
+   "name": "Rack of spyglasses",
+   "concept": "A wooden rack full of brass spyglasses of every size, dusty but whole.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "looks through every one and takes those that show the target clearly",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the marks of the great makers and takes their pieces",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Lens grinder's workshop",
+    "Observatory stairs"
+   ],
+   "after": "The rack is empty except for one bent spyglass with a cracked lens."
+  },
+  {
+   "name": "Star map puzzle",
+   "concept": "A round bronze table with turning rings of silver stars, and a big blue diamond locked under glass in its middle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows the old star maps and turns every star to its place",
+     "Work"
+    ],
+    [
+     "Survival",
+     "has found the way by the stars so often that the puzzle is easy",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Star map hall",
+    "Observatory stairs"
+   ],
+   "after": "The silver stars stand in one line, the glass is open and the diamond is gone.",
+   "classic": "star map puzzle"
+  },
+  {
+   "name": "Mountain rescue sledge",
+   "concept": "A wooden rescue sledge packed with thick blankets, rolls of bandage and a small round barrel of brandy.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "bandages everyone and lets them rest under the blankets",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "wraps everyone up warmly and passes the brandy round",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Huts without windows",
+    "Basket lift station"
+   ],
+   "after": "The blankets lie crumpled on the sledge, and the little barrel is empty."
+  },
+  {
+   "name": "Crate of mirrors",
+   "concept": "An open crate with straw and small round telescope mirrors in it, all shining brightly.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "rivets a mirror to every shield, to dazzle the monsters' many eyes",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "straps a mirror to everyone's arm, to dazzle the monsters' many eyes",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Basket lift station",
+    "Lens grinder's workshop"
+   ],
+   "after": "There is nothing left in the crate but straw."
+  },
+  {
+   "name": "Evil eye",
+   "concept": "A stone pillar with a huge red living eye on top, shooting a thin, burning red ray.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "catches the ray on a polished shield and throws it back",
+     "Attack"
+    ],
+    [
+     "Cooking",
+     "throws a handful of pepper into the eye",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Lake of tears",
+    "Empty eye cave"
+   ],
+   "after": "The eye is squeezed shut with one big tear under it, and the ray is gone.",
+   "classic": "evil eye"
+  },
+  {
+   "name": "Prophet with a long horn",
+   "concept": "A thin man with three eyes, sitting behind a wooden mountain horn as long as a cart and taking a deep breath to blow it.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "asks about his visions and listens to every single one",
+     "Talk"
+    ],
+    [
+     "Spirit",
+     "chases the voices out of his head with holy light",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Huts without windows",
+    "Sleeping cliff eye",
+    "Crooked mountain path"
+   ],
+   "after": "He sits there smiling with his hands in his lap, his back turned to the silent horn."
+  },
+  {
+   "name": "Loose boulder",
+   "concept": "A round boulder, twice as high as a person, kept from rolling by one small, cracked wooden wedge.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "levers big stones under it with an iron bar",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "leans against the boulder and kicks big stones under it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Crooked mountain path",
+    "Wall of little eyes",
+    "Basket lift station"
+   ],
+   "after": "Four big stones are jammed under the boulder, and it stands firmly."
+  },
+  {
+   "name": "Gate with an eye",
+   "concept": "A closed stone gate with a big living eye above its two doors, red, sore and in a very bad mood.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "mixes soothing eye drops, and the grateful eye opens the gate",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "paints it a picture so beautiful that it opens the gate",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Observatory stairs",
+    "Sleeping cliff eye",
+    "Empty eye cave"
+   ],
+   "after": "Both doors stand wide open, and the eye above them is clear and friendly."
+  }
+ ]
+}

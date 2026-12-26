@@ -1,0 +1,186 @@
+location: The elder ruins
+enemy: Eldritch
+land: Ruins
+rooms:
+- name: Explorers' camp
+  concept: A neat camp of white tents, folding tables and lamps, at the foot of huge tilted black stones.
+  ground: Short dry grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tilted black gate
+  concept: A gateway of three gigantic black stones, leaning so far to one side that it should have fallen long ago.
+  ground: Cracked black slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Street of leaning towers
+  concept: A wide dead street between black towers without doors or windows, each leaning in a different direction.
+  ground: Smooth black paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Octopus statues
+  concept: An avenue of black stone statues as high as houses, all of them figures in long robes with octopus heads.
+  ground: Dusty dark flagstones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant stairs
+  concept: The foot of a black stair whose every step is twice as high as a person, climbing up into mist.
+  ground: Flat black stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sunken black bath
+  concept: A round, empty bathing hall with rings of steps going down behind, and drains shaped like open mouths.
+  ground: A dry stone edge
+  cover: half covered
+  holds: [fight, curio]
+- name: Hall of leaning pillars
+  concept: A dim hall where all the pillars lean the same way, and the broken jars have slid into one corner.
+  ground: Flat grey slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Rune hall
+  concept: A long narrow hall, its walls covered from bottom to top with rows of glowing green signs.
+  ground: Polished black stone
+  cover: indoors
+  holds: [fight, curio]
+  classic: rune hall
+- name: Hall of round doors
+  concept: A high hall with round stone doors all over its walls, some as small as a plate and some as big as a house.
+  ground: Worn grey stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Edge of the crack
+  concept: The broken end of the ruins at a bottomless crack, with giant stone chains stretched across it into the dark.
+  ground: A broad black ledge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant's throne
+  concept: A black throne as high as a tower, with six armrests, at the end of a roofless hall.
+  ground: Huge black slabs
+  cover: half covered
+  holds: [fight, boss]
+- name: Temple of the deep hole
+  concept: A round black temple with no altar but a huge deep hole, green light and thin mist rising out of it.
+  ground: A smooth ring of stone
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Pillar with golden rings
+  concept: A broken black pillar, as high as a person, with five thick golden rings around it.
+  kind: thing
+  skills:
+  - [Smithing, files the rings through and bends them off, Work]
+  - [Athletics, pulls the rings up and off over the broken top, Work]
+  holds: [gold]
+  rooms: [Tilted black gate, Street of leaning towers]
+  after: The pillar is bare, with five pale stripes where the rings were.
+- name: Tower of blocks
+  concept: A crooked tower of loose black blocks, twice as high as a person, with a small locked box stuck in its middle.
+  kind: thing
+  skills:
+  - [Roguery, draws the box out with such a steady hand that nothing falls, Work]
+  - [Crafting, props the blocks up and slides the box out, Work]
+  holds: [loot box]
+  rooms: [Street of leaning towers, Hall of leaning pillars]
+  after: The tower still stands, with a square hole in its middle where the box was.
+- name: Chained dragonkin woman
+  concept: A dragonkin woman in a white dress and a crown of flowers, chained to a black stone as an offering, and very cross about it.
+  kind: person
+  skills:
+  - [Smithing, opens her chains with a hammer and chisel, Work]
+  - [Roguery, picks the locks of her chains, Work]
+  holds: [recruit]
+  rooms: [Edge of the crack, Giant stairs]
+  after: She stands in front of the stone with a wild grin, her flower crown torn off and the loose chain wound around her fist.
+- name: Priest with a big hood
+  concept: A man in a black robe with a very big hood, kneeling on a purple cushion and praying to the thing in the deep.
+  kind: person
+  skills:
+  - [Negotiation, "asks to pray with him, and pulls his hood down over his face", Talk]
+  - [Intimidation, roars at him until he pulls the hood over his own face, Angry]
+  holds: [captive]
+  rooms: [Edge of the crack, Octopus statues]
+  after: He kneels on his cushion with drooping shoulders, the hood tied shut over his whole face and his wrists roped together.
+  classic: hood over the head
+- name: Opal shell
+  concept: A giant coiled sea shell turned to stone, as high as a person, shining inside in all the colours of the rainbow.
+  kind: thing
+  skills:
+  - [Mining, breaks the shining layers out with a chisel, Work]
+  - [Crafting, saws the shining part out in thin plates, Work]
+  holds: [material]
+  rooms: [Sunken black bath, Giant stairs]
+  after: Only the dull grey outside of the shell is left.
+- name: Explorers' handcart
+  concept: A handcart loaded with folded tents, blankets, ropes and lamps.
+  kind: thing
+  skills:
+  - [Tailoring, "mends the tents and blankets, so that they can be sold", Work]
+  - [Survival, packs up everything that is of use in the wild, Work]
+  holds: [goods]
+  rooms: ["Explorers' camp", Tilted black gate]
+  after: The handcart is empty, its two handles resting on the ground.
+- name: Cursed idol
+  concept: A golden idol with a beard of tentacles on a block of black stone, with green smoke creeping around it.
+  kind: thing
+  skills:
+  - [Spirit, breaks the curse with holy light, Attack]
+  - [Lore, "says the words of the curse backwards, and it ends", Work]
+  holds: [valuable item]
+  rooms: [Octopus statues, Hall of round doors]
+  after: The block of stone is bare, and the smoke is gone.
+  classic: cursed idol
+- name: White candle shrine
+  concept: A little white wooden shrine that the explorers have built, with fresh flowers and burning candles, warm and bright.
+  kind: thing
+  skills:
+  - [Spirit, "says a prayer, and everyone's wounds close", "Work, then all Rest"]
+  - [Artistry, sings an old hymn that gives everyone new strength, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Explorers' camp", Sunken black bath]
+  after: The candles have burnt down, and the flowers hang their heads.
+- name: Crate of blasting powder
+  concept: An open crate of red paper tubes full of blasting powder, with a thick roll of fuse on top.
+  kind: thing
+  skills:
+  - [Mining, cuts a short fuse for each tube and shares them out, Work]
+  - [Alchemy, makes the powder twice as strong and gives everyone a tube, Work]
+  holds: [next fight easier]
+  rooms: ["Explorers' camp", Hall of leaning pillars]
+  after: The crate is empty, with one short end of fuse in it.
+- name: Glowing rune stone
+  concept: A cracked black stone, taller than a person, covered with red signs that glow brighter and brighter, about to burst.
+  kind: thing
+  skills:
+  - [Lore, knows which sign to scratch out, Work]
+  - [Ranged, shoots the biggest sign to pieces, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Rune hall, Octopus statues]
+  after: The biggest sign is broken, and all the others are dark.
+- name: Bewitched explorer
+  concept: A woman in explorer's clothes with glowing green eyes, reading aloud from a stone tablet to call up the monsters.
+  kind: person
+  skills:
+  - [Doctor, holds smelling salts under her nose until she wakes up, Work]
+  - [Leadership, "calls her back with a firm voice, again and again, until she wakes up", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Rune hall, Hall of round doors, "Explorers' camp"]
+  after: She stands there rubbing her brown eyes in surprise, and the tablet lies on the ground.
+- name: Hanging stone block
+  concept: A huge black stone block hanging by one rotten rope between two posts, right above the way through.
+  kind: thing
+  skills:
+  - [Mining, "puts two strong beams under it, as in a mine", Work]
+  - [Crafting, builds a stand of two strong beams under it, Work]
+  holds: ["danger: one injury"]
+  rooms: [Hall of leaning pillars, Giant stairs, Tilted black gate]
+  after: The block rests on two strong beams, and can no longer fall.
+- name: Magic seal
+  concept: A round stone door between two posts, held shut by a big glowing green star that turns slowly in the air before it.
+  kind: thing
+  skills:
+  - [Lore, "reads out the old words around the door, and the seal goes out", Work]
+  - [Magic, breaks the seal with a counter spell, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Hall of round doors, Rune hall, Edge of the crack]
+  after: The round door stands wide open, and the green star is gone.
+  classic: magic seal

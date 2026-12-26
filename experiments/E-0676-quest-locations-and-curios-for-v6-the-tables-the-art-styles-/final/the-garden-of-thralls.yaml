@@ -1,0 +1,186 @@
+location: The garden of thralls
+enemy: Ensorcelled thralls
+land: Wilderness
+rooms:
+- name: Golden garden gate
+  concept: "A high white wall in the middle of a dark wood, with a golden archway and purple roses hanging over its top."
+  ground: A swept gravel path
+  cover: outdoors
+  holds: [fight, curio]
+- name: Avenue of pedestals
+  concept: "A long straight avenue of empty white stone pedestals between clipped hedges, each just big enough for one person to stand on."
+  ground: Fine white gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Purple rose beds
+  concept: "Round beds of purple roses laid out in wide rings, with golden arches and low white fences between them."
+  ground: Smooth mown grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hedge dancer lawn
+  concept: "A round lawn with tall hedges clipped into pairs of dancing lords and ladies, as high as houses."
+  ground: Short thick grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Lantern hedge maze
+  concept: "A crossing in a hedge maze, with five identical archways cut into the green walls and a purple lantern above each one."
+  ground: Trodden earth
+  cover: outdoors
+  holds: [fight, curio]
+  classic: hedge maze
+- name: Garden pavilion
+  concept: "A round white pavilion with purple silk curtains and a golden roof, on a low hill covered with flowers."
+  ground: A round paved terrace
+  cover: outdoors
+  holds: [fight, curio]
+  classic: garden pavilion
+- name: Potting shed
+  concept: "A low wooden shed with shelves of flowerpots, rakes on the walls and a row of identical green aprons on pegs."
+  ground: Boards dusted with soil
+  cover: indoors
+  holds: [fight, curio]
+- name: Fountain steps
+  concept: "Wide marble steps going up a hillside with water running down them, and a row of small fountains on each side."
+  ground: A wet marble terrace
+  cover: outdoors
+  holds: [fight, curio]
+- name: Poppy glasshouse
+  concept: "A long warm glasshouse full of purple poppies as tall as trees, their heads pressed against the misty glass."
+  ground: Damp red tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Rose tunnel
+  concept: "A long dim tunnel of iron arches grown over with purple roses, with one small bright opening at its far end."
+  ground: Fallen purple petals
+  cover: half covered
+  holds: [fight, curio]
+- name: Garden chess lawn
+  concept: "A giant chessboard in a ring of hedges, with green chess pieces as high as houses clipped out of bushes."
+  ground: Black and white stone squares
+  cover: outdoors
+  holds: [fight, boss]
+- name: Rose throne
+  concept: "A purple rose tree as high as a tower, with a throne grown out of its roots and threads of light running from its branches."
+  ground: Flat white marble
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Magpie on an urn
+  concept: A black and white magpie sitting on a tall stone urn that is stuffed to the brim with stolen gold coins.
+  kind: animal
+  skills:
+  - [Animal Handling, gives it a shining glass bead that it likes better than the coins, Work]
+  - [Roguery, rolls a glass bead past its beak and empties the urn while it looks, Work]
+  holds: [gold]
+  rooms: [Purple rose beds, Fountain steps]
+  after: "The magpie admires a big glass bead between its feet, and the urn is empty."
+- name: Thrall watering a box
+  concept: "A blank-eyed man in a green apron and a silver collar, carefully watering a small locked box as if it were a flower."
+  kind: person
+  skills:
+  - [Nature, puts a real flower in front of him instead, Work]
+  - [Leadership, tells him like a head gardener to water the flower over there instead, Talk]
+  holds: [loot box]
+  rooms: [Potting shed, Purple rose beds]
+  after: "He waters a red flower in a pot with the same empty smile, and the box is gone."
+- name: Spellbound fighter
+  concept: "A strong orc woman in armour standing on a stone pedestal as stiff as a statue, with blank purple eyes and a glowing collar."
+  kind: person
+  skills:
+  - [Smithing, cracks the collar open with a chisel, Work]
+  - [Spirit, "breaks the spell with a holy light, and the collar bursts", Attack]
+  holds: [recruit]
+  rooms: [Avenue of pedestals, Hedge dancer lawn]
+  after: "She stands on the pedestal grinning and showing her muscles, her eyes clear and the broken collar at her feet."
+  classic: mind-controlled fighter
+- name: Enchantress with shears
+  concept: "A vain elf woman in black velvet, snipping with golden shears at the roses that climb up a tall wooden pole."
+  kind: person
+  skills:
+  - [Survival, creeps up and throws a loop of garden string around her and the pole, Walk]
+  - [Intimidation, "roars at her to stand against the pole, and ties her to it", Angry]
+  holds: [captive]
+  rooms: [Rose tunnel, Garden pavilion]
+  after: "She stands tied to the pole like a climbing rose, green garden string wound around her from her shoulders to her knees, and pouts."
+- name: Giant dream poppy
+  concept: "A purple poppy taller than a person in a clay pot, with glittering, sleepy dust trickling out of its round seed head."
+  kind: thing
+  skills:
+  - [Alchemy, ties a wet cloth over the nose and taps the dust into a jar, Work]
+  - [Cooking, "shakes out dust and seeds, as for a poppy seed cake", Work]
+  holds: [material]
+  rooms: [Poppy glasshouse, Garden pavilion]
+  after: "The seed head hangs down empty and grey, and there is no glitter left."
+- name: Flower baskets
+  concept: "A wooden stand with three rows of baskets, all full of fresh purple roses."
+  kind: thing
+  skills:
+  - [Nature, "cuts the stems again and packs the roses in wet moss, so that they stay fresh", Work]
+  - [Artistry, ties the roses into bouquets that will sell for twice as much, Work]
+  holds: [goods]
+  rooms: [Golden garden gate, Potting shed]
+  after: "The stand is empty, with a few purple petals on its shelves."
+  classic: flower baskets
+- name: Biting flower
+  concept: "A fat purple flower with a mouth full of thorny teeth, a ruby necklace caught between them."
+  kind: thing
+  skills:
+  - [Melee, knocks it on the head until it lets go, Attack]
+  - [Athletics, forces its jaws apart and pulls the necklace out, Work]
+  holds: [valuable item]
+  rooms: [Poppy glasshouse, Lantern hedge maze]
+  after: "The flower hangs over its own leaves with an open, empty mouth and its tongue out."
+- name: Garden tea table
+  concept: "A small white garden table with a steaming teapot, purple cups and a tall stand of little sandwiches."
+  kind: thing
+  skills:
+  - [Cooking, pours the tea and makes more sandwiches for everyone, "Work, then all Rest"]
+  - [Doctor, "bandages everyone's wounds over a cup of hot, sweet tea", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Garden pavilion, Hedge dancer lawn]
+  after: "The teapot lies on its side, and there are only crumbs on the stand."
+- name: Purple mist fountain
+  concept: "A stone fountain with a big purple crystal in its basin, breathing out the purple mist that keeps the thralls obedient."
+  kind: thing
+  skills:
+  - [Mining, breaks the crystal out of the basin with a pickaxe, Work]
+  - [Alchemy, pours in a powder that dissolves the crystal, Work]
+  holds: [next fight easier]
+  rooms: [Fountain steps, Avenue of pedestals]
+  after: "The fountain runs with clear water, and there is no crystal and no mist in it."
+- name: Hedge hedgehog
+  concept: "A hedge clipped into a giant hedgehog, its back bristling with long thorns that are about to fly in all directions."
+  kind: thing
+  skills:
+  - [Nature, "clips off the thorns in the right order, as a gardener would", Work]
+  - [Magic, burns off all the thorns with one quick flame, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Hedge dancer lawn, Lantern hedge maze]
+  after: "It is a round, smooth green hedgehog without a single thorn."
+- name: Razor peacock
+  concept: "A purple peacock as tall as a person, its open tail made of long steel blades."
+  kind: animal
+  skills:
+  - [Artistry, spreads a coat and struts so grandly that the peacock feels beaten, Work]
+  - [Animal Handling, strokes its neck softly until it folds its tail, Work]
+  holds: ["danger: one injury"]
+  rooms: [Fountain steps, Purple rose beds]
+  after: It stands there with its tail folded up behind it and its head bowed.
+- name: Alarm bellflowers
+  concept: "A tall bush of silver bellflowers that are just beginning to ring, to call the guards of the garden."
+  kind: thing
+  skills:
+  - [Tailoring, sews the bells shut with quick stitches, Work]
+  - [Roguery, ties the bells up one by one without making a sound, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Golden garden gate, Rose tunnel]
+  after: "Every silver bell is tied up tightly with thread, and the bush is quiet."
+- name: Gate full of roses
+  concept: "An iron double gate between two stone posts, tangled up so thickly in thorny purple roses that it cannot open."
+  kind: thing
+  skills:
+  - [Survival, cuts the stems with a long bush knife, Work]
+  - [Crafting, saws through the thick stems and pushes the gate open, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Golden garden gate, Rose tunnel, Lantern hedge maze]
+  after: "Both wings of the gate stand wide open, with cut rose stems hanging from them."

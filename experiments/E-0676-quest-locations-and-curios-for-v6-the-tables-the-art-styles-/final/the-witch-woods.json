@@ -1,0 +1,463 @@
+{
+ "location": "The witch woods",
+ "enemy": "Inquisitors",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "Horseshoe trees",
+   "concept": "A dirt path between two huge dead trees, with hundreds of horseshoes nailed to their trunks to keep witches in.",
+   "ground": "Packed dark dirt",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Charm wood",
+   "concept": "A thick wood of pale, crooked birches with little bones, feathers and glass beads hanging on strings from every branch.",
+   "ground": "Flat mossy ground",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Toadstool clearing",
+   "concept": "A round clearing ringed by red toadstools with white dots, some of them taller than a person.",
+   "ground": "Short soft grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ducking pond",
+   "concept": "A round black pond with a wooden chair on a long beam above the water, for finding out who is a witch.",
+   "ground": "A flat grassy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Crooked huts",
+   "concept": "Five little crooked huts with tall pointed roofs, leaning on each other around an old stone well.",
+   "ground": "Trodden earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pumpkin garden",
+   "concept": "A garden with giant pumpkins and purple cabbages in rows, behind a fence made of old bones.",
+   "ground": "Flat raked earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cauldron clearing",
+   "concept": "A wide clearing with three giant black cauldrons over smoking fires, and wooden ladders leaning on their rims.",
+   "ground": "Bare sooty earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Witch's kitchen",
+   "concept": "A low, crooked kitchen with a huge black fireplace, shelves bending under jars, and bunches of herbs under the roof.",
+   "ground": "Uneven old floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Broom maker's tree",
+   "concept": "The inside of a giant hollow tree, with hundreds of witches' brooms hanging in rings all the way up its trunk.",
+   "ground": "Smooth worn wood",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Witch hunters' camp",
+   "concept": "A row of neat black tents with white banners, beside a barred wagon and a long stack of firewood.",
+   "ground": "Trampled grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hut on chicken legs",
+   "concept": "A tall, crooked witch's hut standing high above the trees' roots on two giant chicken legs, a warm light in its window.",
+   "ground": "Scratched bare earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "witch's hut"
+  },
+  {
+   "name": "Field of stakes",
+   "concept": "A wide burned clearing with a long row of wooden stakes, each on its own heap of wood, and tall white banners behind.",
+   "ground": "Flat grey ash",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Cat in a cauldron",
+   "concept": "A very fat black cat, curled up comfortably in a small cauldron full of gold coins.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "tickles its chin until it lets the coins be pulled out from under it",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "lifts out the heavy cat, empties the cauldron and puts it back",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Ducking pond",
+    "Witch's kitchen",
+    "Toadstool clearing"
+   ],
+   "after": "The cat sits in the empty cauldron and looks offended."
+  },
+  {
+   "name": "Pumpkin with a box",
+   "concept": "A giant orange pumpkin with a carved, grinning face, and a small locked box stuck behind its teeth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "knocks all its teeth out with one blow",
+     "Attack"
+    ],
+    [
+     "Artistry",
+     "carves its mouth wider until the box fits through",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Pumpkin garden",
+    "Crooked huts"
+   ],
+   "after": "The pumpkin grins with a wide, toothless mouth, and the box is gone."
+  },
+  {
+   "name": "Woman at the stake",
+   "concept": "A wolfkin woman in a herb seller's green dress, tied to a wooden stake on a heap of firewood that is not burning yet.",
+   "kind": "person",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the rope through with one arrow",
+     "Attack"
+    ],
+    [
+     "Roguery",
+     "undoes the tight knots behind her back",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Witch hunters' camp",
+    "Horseshoe trees"
+   ],
+   "after": "She stands on the firewood with both arms in the air, laughing, the ropes at her feet.",
+   "classic": "prisoner about to be burned"
+  },
+  {
+   "name": "Witch hunter at a post",
+   "concept": "A witch hunter in a tall black hat and a long coat, nailing the picture of a witch to a wooden post.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at him until he backs up against the post and gives in",
+     "Angry"
+    ],
+    [
+     "Survival",
+     "throws a rope snare over him and ties him to the post",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Horseshoe trees",
+    "Charm wood",
+    "Witch hunters' camp"
+   ],
+   "after": "He stands tied to his own post with thick rope, his wrists bound and his tall hat down over one eye.",
+   "classic": "tied to a post"
+  },
+  {
+   "name": "Bush with eyes",
+   "concept": "A dark thorny bush whose white flowers are blinking eyes, all looking in different directions.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "cuts each flower just when it blinks, so that it stays fresh",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "sprinkles sleeping drops on them and cuts the closed flowers off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Charm wood",
+    "Toadstool clearing"
+   ],
+   "after": "Only the dark thorny bush is left, without a single eye."
+  },
+  {
+   "name": "Rack of dried herbs",
+   "concept": "A wooden rack hung with thick bunches of dried herbs, garlic and red peppers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "sorts out all the good kitchen herbs and packs them up",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "knows which herbs are medicine and ties them into bundles",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Witch's kitchen",
+    "Crooked huts"
+   ],
+   "after": "The rack is bare except for a few dry leaves."
+  },
+  {
+   "name": "Little charm tree",
+   "concept": "A small dead tree hung with bones, feathers and tiny bells, and one big blue jewel shining among them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows the witches' knots and which of them is safe to untie",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "snips the thread of the jewel without moving a single bell",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Charm wood",
+    "Broom maker's tree"
+   ],
+   "after": "The charms still hang there quietly, but the blue jewel is gone."
+  },
+  {
+   "name": "Gingerbread house",
+   "concept": "A little gingerbread house, as high as a person, with a sugar roof and windows of coloured sweets.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "warms the gingerbread over a fire and gives everyone a big piece",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "tries a crumb first, finds it safe and shares the house out",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Toadstool clearing",
+    "Crooked huts"
+   ],
+   "after": "Only one gingerbread wall is still standing, among a heap of crumbs."
+  },
+  {
+   "name": "Bubbling green pot",
+   "concept": "A black pot of bubbling green brew over a small fire, with a rack of little empty bottles beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "finishes the brew and gives everyone a bottle of giant's strength",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the witches' recipe for strength and fills a bottle for everyone",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Cauldron clearing",
+    "Witch's kitchen"
+   ],
+   "after": "The fire is out, and the pot and the rack are empty."
+  },
+  {
+   "name": "Witch's curse on a pole",
+   "concept": "A horse's skull on a tall pole with black rags, its eyes glowing green and green smoke pouring from its mouth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "breaks the curse with a holy light",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "breaks the curse with a counter spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Ducking pond",
+    "Pumpkin garden"
+   ],
+   "after": "The skull on the pole is dull and white, without any glow or smoke.",
+   "classic": "witch's curse on a pole"
+  },
+  {
+   "name": "Shouting preacher",
+   "concept": "A priest in a white robe, standing on a tree stump and shouting a fiery sermon to call the witch hunters together.",
+   "kind": "person",
+   "skills": [
+    [
+     "Spirit",
+     "answers him with a wiser verse that leaves him speechless",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "plays the bagpipes right beside him until he gives up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Cauldron clearing",
+    "Horseshoe trees",
+    "Witch hunters' camp"
+   ],
+   "after": "He sits on the stump with his mouth shut and his arms folded."
+  },
+  {
+   "name": "Witch with a doll",
+   "concept": "An angry witch in a pointed hat, sitting on a stool and holding a long needle over a little doll of a mercenary.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "swears that the squad is no friend of the witch hunters",
+     "Talk"
+    ],
+    [
+     "Tailoring",
+     "sews the doll such a pretty coat that she cannot bear to prick it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Witch's kitchen",
+    "Broom maker's tree"
+   ],
+   "after": "She sits there smiling, with the needle put away and the doll on her knee.",
+   "classic": "witch"
+  },
+  {
+   "name": "Knotted trees",
+   "concept": "Two crooked trees, their branches knotted together with red thread into a thick wall across the path.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "bends the branches apart one by one, the way they grew",
+     "Work"
+    ],
+    [
+     "Magic",
+     "undoes all the knots at once with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Horseshoe trees",
+    "Toadstool clearing",
+    "Ducking pond"
+   ],
+   "after": "The branches stand wide apart like an open gate, with loose red threads hanging from them."
+  }
+ ]
+}

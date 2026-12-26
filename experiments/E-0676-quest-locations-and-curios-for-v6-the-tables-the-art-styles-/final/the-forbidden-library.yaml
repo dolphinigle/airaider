@@ -1,0 +1,187 @@
+location: The forbidden library
+enemy: Eldritch
+land: Sanctum
+rooms:
+- name: Library entrance hall
+  concept: A tall dark hall with bronze doors, rows of coat hooks and a staircase that splits in three and bends sideways.
+  ground: Black marble tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Green lamp reading room
+  concept: A long hall with rows of reading desks and green lamps, between bookshelves as high as a church.
+  ground: Dark polished floorboards
+  cover: indoors
+  holds: [fight, curio]
+  classic: library
+- name: Crossing stairs
+  concept: A deep dark shaft full of staircases that cross each other at every angle, some of them upside down.
+  ground: A broad stone landing
+  cover: indoors
+  holds: [fight, curio]
+- name: Tower of floating books
+  concept: A high round tower where hundreds of books float through the air like birds, past rings of empty shelves.
+  ground: Round blue carpet
+  cover: indoors
+  holds: [fight, curio]
+  classic: library of floating books
+- name: Map room
+  concept: A square room with giant globes, wide map drawers and an old sea chart as big as a sail on its back wall.
+  ground: Patterned wooden floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Bookbinder's workshop
+  concept: A cluttered workshop with iron book presses, pots of glue and half-finished books in tall stacks.
+  ground: Boards with paper scraps
+  cover: indoors
+  holds: [fight, curio]
+- name: Upside-down study
+  concept: A cosy study turned upside down, with its desk, armchairs and burning fireplace all hanging from above.
+  ground: White plaster
+  cover: indoors
+  holds: [fight, curio]
+- name: Bookshelf cliffs
+  concept: Two endless cliffs of bookshelves with ladders and little lamps, going up and down into the dark.
+  ground: A wide wooden gallery
+  cover: indoors
+  holds: [fight, curio]
+- name: Paper garden
+  concept: A walled garden court in the middle of the library, where the hedges, flowers and trees are all folded out of white paper.
+  ground: Fine white gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cellar of chained books
+  concept: A low stone cellar where the dangerous books are kept behind iron bars, each one wrapped in heavy chains.
+  ground: Bare cold flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Rolled-up library
+  concept: A huge hall whose floor, shelves and lamps bend up at the back and over into a loop, like a rolled-up carpet.
+  ground: Dark red carpet
+  cover: indoors
+  holds: [fight, boss]
+- name: House-sized black book
+  concept: A round black hall with one open book as big as a house on a stone stand, violet light pouring out of its pages.
+  ground: Smooth black marble
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Fat bookworm
+  concept: A white bookworm as long as a person, with small round eyes and gold coins shining through its fat belly.
+  kind: animal
+  skills:
+  - [Animal Handling, pats its back until it burps up all the coins, Work]
+  - [Cooking, "brews it peppermint tea, and it burps up all the coins", Work]
+  holds: [gold]
+  rooms: [Bookshelf cliffs, Green lamp reading room]
+  after: It lies there thin and relieved, with no gold in its belly.
+- name: Cabinet of little drawers
+  concept: A tall cabinet with a hundred little drawers, and a small locked iron box sitting tightly where one of them should be.
+  kind: thing
+  skills:
+  - [Lore, "knows the order of the drawers, opens the right three, and the box slides out", Work]
+  - [Magic, pulls the box out with a spell, Attack]
+  holds: [loot box]
+  rooms: [Map room, Green lamp reading room]
+  after: There is a square hole between the little drawers where the box was.
+- name: Woman stuck in a book
+  concept: An orc woman in leather armour, stuck up to her waist in the pages of a giant open book.
+  kind: person
+  skills:
+  - [Athletics, takes both her hands and pulls her out, Work]
+  - [Artistry, "reads the story aloud to its happy end, and the book lets her go", Work]
+  holds: [recruit]
+  rooms: [Upside-down study, Tower of floating books]
+  after: She sits on the edge of the giant book, laughing, with torn bits of paper in her hair.
+- name: Map thief
+  concept: An elf man in fine black gloves, standing at a reading desk and cutting a map out of an old book with a tiny knife.
+  kind: person
+  skills:
+  - [Leadership, orders his hands onto the desk in the voice of a head librarian, Talk]
+  - [Roguery, "sneaks up and closes the book's own chain around his wrists", Walk]
+  holds: [captive]
+  rooms: [Map room, Cellar of chained books]
+  after: He stands chained to the desk by both wrists, with a sour face and his empty pockets turned out.
+- name: Paper tree
+  concept: A small white tree growing out of a heap of old books, with yellow pages for leaves.
+  kind: thing
+  skills:
+  - [Nature, picks the ripe pages without hurting the branches, Work]
+  - [Crafting, cuts the pages off neatly and presses them flat, Work]
+  holds: [material]
+  rooms: [Paper garden, "Bookbinder's workshop"]
+  after: The little tree stands there with bare white branches.
+- name: Rack of fine leather
+  concept: A wooden rack with rolls of fine leather for book covers, in red, green, blue and gold.
+  kind: thing
+  skills:
+  - [Tailoring, cuts the leather to size and ties it into neat bundles, Work]
+  - [Survival, "greases the leather against the damp, as hunters do, and rolls it up", Work]
+  holds: [goods]
+  rooms: ["Bookbinder's workshop", Cellar of chained books]
+  after: The wooden rack is bare, with a few scraps of leather at its foot.
+- name: Fluttering spell book
+  concept: A blue spell book flapping its covers like wings just above a reading stand, with golden sparks falling from its pages.
+  kind: thing
+  skills:
+  - [Magic, "says the right magic word, and it lands in the open hand", Attack]
+  - [Athletics, jumps up and claps it shut with both hands, Work]
+  holds: [valuable item]
+  rooms: [Tower of floating books, Crossing stairs]
+  after: The reading stand is empty, with a few golden sparks left on it.
+  classic: spell book
+- name: Reading sofa
+  concept: A soft green sofa with woollen blankets and big pillows, under a tall lamp with a warm light.
+  kind: thing
+  skills:
+  - [Artistry, reads a funny story aloud until everyone feels better, "Work, then all Rest"]
+  - [Doctor, "looks after everyone's wounds and orders a long rest", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Green lamp reading room, Upside-down study, Paper garden]
+  after: The lamp is out, the pillows are flat, and the blankets lie in a heap.
+- name: Monster book
+  concept: A big book about monsters with green scales on its cover and teeth along its edges, snarling on a low stone stand.
+  kind: animal
+  skills:
+  - [Lore, "scratches its back, an old librarians' trick, and reads up on the monsters' weak spots", Work]
+  - [Intimidation, snarls back until it lies still and lets itself be read, Angry]
+  holds: [next fight easier]
+  rooms: [Cellar of chained books, Bookshelf cliffs]
+  after: It lies open and tame on its stand, showing a picture of a monster with arrows at its weak spots.
+  classic: monster book
+- name: Inkwell with arms
+  concept: A brass inkwell as big as a barrel, with long arms of black ink beating wildly out of it.
+  kind: thing
+  skills:
+  - [Smithing, hammers the heavy brass lid down on it, Work]
+  - [Alchemy, "thins the ink with a potion until the arms fall in, and shuts the lid", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Map room, "Bookbinder's workshop"]
+  after: The brass lid is shut tight, and a few black drops run down the side.
+- name: Cursed book
+  concept: A black book lying open on a stone stand and whispering loudly, with grey hands reaching out of its pages.
+  kind: thing
+  skills:
+  - [Spirit, drives the hands back with holy light until the book falls shut, Attack]
+  - [Tailoring, claps it shut and sews the pages together with strong thread, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Tower of floating books, Upside-down study, Cellar of chained books]
+  after: The black book lies shut on its stand, without a hand and without a sound.
+  classic: cursed book
+- name: Angry librarian
+  concept: A grey woman with four eyes at a high desk, a finger on her lips and an iron ruler raised against anybody noisy.
+  kind: person
+  skills:
+  - [Negotiation, pays the fine for a book that is ninety years late, Talk]
+  - [Roguery, tiptoes up without the smallest sound and hands back a lost book, Walk]
+  holds: ["danger: one injury"]
+  rooms: [Library entrance hall, Green lamp reading room]
+  after: She nods with a thin smile, her hands folded on the desk and the ruler put away.
+- name: Door with a face
+  concept: A heavy oak door in its own frame, with a big living wooden face on it that asks everybody a riddle.
+  kind: person
+  skills:
+  - [Lore, solves the riddle, Talk]
+  - [Artistry, tells it a story that it has never heard before, Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Library entrance hall, Crossing stairs, Bookshelf cliffs]
+  after: The door stands wide open, and the wooden face on it smiles.

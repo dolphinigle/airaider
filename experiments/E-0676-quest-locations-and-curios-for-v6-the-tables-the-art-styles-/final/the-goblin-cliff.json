@@ -1,0 +1,460 @@
+{
+ "location": "The goblin cliff",
+ "enemy": "Greenskins",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "Carved log wall",
+   "concept": "A wall of thick snowy logs at the foot of a towering cliff, with an ugly goblin face cut into every log.",
+   "ground": "Trodden snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sledge shed",
+   "concept": "An open wooden shed packed with sledges made of doors, washtubs, shields and coffins, with a white slope rising behind it.",
+   "ground": "Hard flat snow",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Forest of ladders",
+   "concept": "A bare cliff wall with hundreds of crooked ladders leaning on it, tied together and climbing out of sight.",
+   "ground": "Snow on flat rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bathtub lifts",
+   "concept": "A cliff edge with a row of crooked wooden cranes, each with a bathtub, a barrel or half a boat hanging on its rope.",
+   "ground": "Thick snowy planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Huts on the cliff",
+   "concept": "Small crooked huts nailed to a cliff wall one above another, with little balconies and smoking stove pipes.",
+   "ground": "A broad snowy ledge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Goat cave",
+   "concept": "A low, wide cave with hay racks, wooden stalls and rows of little bells on hooks.",
+   "ground": "Straw on bare rock",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Icicle ledge",
+   "concept": "A long ledge under an overhanging rock, with icicles as thick as trees hanging down in front of a white valley.",
+   "ground": "Frosty bare rock",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stove pipe cave",
+   "concept": "A round sooty cave where dozens of bent stove pipes come together over one giant glowing iron stove.",
+   "ground": "Warm black rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rope maker's hut",
+   "concept": "A long narrow hut with coils of rope up to the roof, a big twisting wheel and half-made nets.",
+   "ground": "Bare floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Windy flag platform",
+   "concept": "A high wooden platform with a forest of torn flags on crooked poles, and nothing but clouds behind it.",
+   "ground": "Wide snowy planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great sledge jump",
+   "concept": "A towering wooden sledge jump at the foot of a white slope, with crooked stands, lanterns and torn flags around it.",
+   "ground": "Flat trodden snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Goblin chief's cliff hall",
+   "concept": "A tall crooked hall of whole tree trunks, open at the back over snowy peaks, with a throne on a tower of sledges.",
+   "ground": "Planks under thick furs",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Snowman with gold buttons",
+   "concept": "A fat snowman with goblin ears, gold coins for eyes and buttons, and more coins shining inside its belly.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "melts it with a warm spell",
+     "Attack"
+    ],
+    [
+     "Melee",
+     "knocks it to pieces with one swing",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Carved log wall",
+    "Sledge shed"
+   ],
+   "after": "Only a low heap of slush is left, with two twig arms and a bucket hat on it."
+  },
+  {
+   "name": "Box on a pole",
+   "concept": "A small wooden box tied to the very top of a tall, icy pole.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the rope through and catches the box",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "climbs the icy pole and brings the box down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Windy flag platform",
+    "Forest of ladders"
+   ],
+   "after": "The icy pole stands bare, with a cut rope at its top."
+  },
+  {
+   "name": "Woman in a net",
+   "concept": "A catfolk woman in climbing clothes, hanging in a net from a wooden tripod with her arms crossed and an annoyed face.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "undoes the knots of the net one by one",
+     "Work"
+    ],
+    [
+     "Survival",
+     "cuts her down with a hunting knife",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Icicle ledge",
+    "Rope maker's hut"
+   ],
+   "after": "She stands laughing under the tripod with her climbing rope over her shoulder, the net in a heap at her feet.",
+   "classic": "person in a net"
+  },
+  {
+   "name": "Arrow seller",
+   "concept": "A human man in a fine fur hat, who sells arrows to the goblins, sitting on the edge of a tall basket full of them.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "asks for the arrows at the very bottom, and shuts the lid behind him",
+     "Talk"
+    ],
+    [
+     "Athletics",
+     "tips him into the basket and ties the lid down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Bathtub lifts",
+    "Huts on the cliff"
+   ],
+   "after": "He sits in the basket under its tied-down lid, with only his sour face and his bound hands looking out.",
+   "classic": "in a basket with the lid tied"
+  },
+  {
+   "name": "Ice on a fire",
+   "concept": "A big block of deep blue ice on an iron grill over a roaring fire, not melting at all.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "splits the magic ice into pieces with a pickaxe",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "cracks it with a special salt and packs the pieces up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Stove pipe cave",
+    "Icicle ledge"
+   ],
+   "after": "The fire burns on under the empty grill."
+  },
+  {
+   "name": "Stack of frozen fish",
+   "concept": "A stack of big frozen fish, piled up between two posts like firewood.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "picks out the good ones and packs them in snow",
+     "Work"
+    ],
+    [
+     "Mining",
+     "breaks the fish apart with a pickaxe without spoiling them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Huts on the cliff",
+    "Bathtub lifts"
+   ],
+   "after": "Only the two posts are left, with one fish tail between them."
+  },
+  {
+   "name": "Painting on runners",
+   "concept": "A king's portrait in a wide golden frame, used as a sledge, with two wooden runners and a rope nailed to it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "cleans the snow off the old paint and takes the runners off",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "pulls out the nails without a scratch",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Sledge shed",
+    "Goat cave"
+   ],
+   "after": "Two bare wooden runners lie there with the rope, and the painting is gone."
+  },
+  {
+   "name": "Woolly milk goat",
+   "concept": "A big woolly white goat with a full udder, waiting beside a wooden bucket and a milking stool.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "milks it and gives everyone a warm cup",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "makes hot milk with honey for everyone, and thanks the goat with hay",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Goat cave",
+    "Huts on the cliff"
+   ],
+   "after": "The goat chews happily on a bundle of hay beside the empty bucket."
+  },
+  {
+   "name": "Goblins' snow boots",
+   "concept": "A long row of small fur boots drying on a wooden rack, with their laces hanging down.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "ties all the laces together with a knot that nobody can undo",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "quietly knots every boot to the next one",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Stove pipe cave",
+    "Rope maker's hut"
+   ],
+   "after": "All the laces of the boots are tied together in one enormous knot."
+  },
+  {
+   "name": "Snowball goblins",
+   "concept": "Three grinning goblins behind a low wall of snow, with a big pile of snowballs that have stones in them.",
+   "kind": "person",
+   "skills": [
+    [
+     "Ranged",
+     "throws snowballs faster and better than all three",
+     "Attack"
+    ],
+    [
+     "Intimidation",
+     "roars so loudly that the snow wall falls down on them",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Sledge shed",
+    "Windy flag platform"
+   ],
+   "after": "The three sit there covered in snow up to their noses, holding up a white handkerchief."
+  },
+  {
+   "name": "Strings of cowbells",
+   "concept": "A wide web of red strings between two snowy posts, as high as a person, with cowbells hanging in it everywhere.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "fills the bells with snow without one single ring",
+     "Work"
+    ],
+    [
+     "Nature",
+     "makes it snow until all the bells are full",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Forest of ladders",
+    "Icicle ledge",
+    "Carved log wall"
+   ],
+   "after": "Every bell in the web of strings is stuffed full of snow.",
+   "classic": "tripwire with bells"
+  },
+  {
+   "name": "Snow leopard",
+   "concept": "A white snow leopard with grey spots, crouching over a chewed goblin hat and showing its teeth.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "throws it a ball of wool until it wants to play",
+     "Work"
+    ],
+    [
+     "Magic",
+     "lets a spot of light dance on the ground, and it chases it until it is tired",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Goat cave",
+    "Windy flag platform"
+   ],
+   "after": "It lies on its back like a house cat, playing with its own tail."
+  },
+  {
+   "name": "Broken bathtub lift",
+   "concept": "A bathtub used as a lift, hanging crookedly by one last rope under a tall wooden frame, its other three ropes torn.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "splices the three torn ropes together again",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "joins the torn ropes again with iron hooks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Bathtub lifts",
+    "Forest of ladders",
+    "Huts on the cliff"
+   ],
+   "after": "The bathtub hangs level under its frame on four tight ropes, ready to go up.",
+   "classic": "broken lift"
+  }
+ ]
+}

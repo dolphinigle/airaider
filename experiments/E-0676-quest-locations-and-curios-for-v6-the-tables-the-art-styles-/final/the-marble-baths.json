@@ -1,0 +1,465 @@
+{
+ "location": "The marble baths",
+ "enemy": "Ensorcelled thralls",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "Snowy bath road",
+   "concept": "A mountain road between high snowdrifts, with marble pillars carrying bowls of purple fire and a white dome far above.",
+   "ground": "Hard packed snow",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bathhouse front",
+   "concept": "The front of a grand marble bathhouse with golden domes, steam rising from its roof and long icicles on its columns.",
+   "ground": "Cleared marble paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "bathhouse"
+  },
+  {
+   "name": "Changing hall",
+   "concept": "A long marble hall with hundreds of small niches in its walls, each with a pair of shoes and a folded coat in it.",
+   "ground": "Cream marble tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hot spring",
+   "concept": "A natural pool of steaming purple water between round black rocks, with deep snow and bent pines all around it.",
+   "ground": "Warm bare rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "hot spring"
+  },
+  {
+   "name": "Steam room",
+   "concept": "A low green-tiled room with stone benches rising in steps, and thick white steam over a bed of glowing stones.",
+   "ground": "Wet green tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Boiler cellar",
+   "concept": "A dark brick cellar with three copper boilers as big as houses, a tangle of pipes and heaps of coal.",
+   "ground": "Sooty bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cold pool",
+   "concept": "A round blue-tiled room with a deep pool of icy water, blocks of ice floating in it and frost on the walls.",
+   "ground": "Frosty blue tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Massage room",
+   "concept": "A quiet room of pink marble with a row of stone benches, folding screens of purple silk and shelves of oil bottles.",
+   "ground": "Warm pink marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Perfume store",
+   "concept": "A narrow, very high room with shelves up to the ceiling, filled with thousands of little coloured glass bottles.",
+   "ground": "Dark polished boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Towel laundry",
+   "concept": "A big bright washroom with wooden tubs and long lines of white and purple towels hanging under the roof.",
+   "ground": "Scrubbed stone floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great purple bath",
+   "concept": "A vast marble hall with a purple pool as big as a lake, two rows of giant columns and a golden ceiling.",
+   "ground": "A broad marble poolside",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Cloud terrace baths",
+   "concept": "An open marble terrace with round steaming pools one above the other, high over a sea of clouds and snowy peaks.",
+   "ground": "Wet white marble",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Thrall with a coin bowl",
+   "concept": "A blank-eyed elf man in a white tunic and a silver collar, sitting behind a small table with a big bowl of gold coins.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "asks him for change again and again, until he has handed out the whole bowl",
+     "Talk"
+    ],
+    [
+     "Roguery",
+     "pays with a painted wooden coin and gets the whole bowl as change",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Bathhouse front",
+    "Changing hall"
+   ],
+   "after": "He sits there with the same polite smile, and the bowl in front of him is empty."
+  },
+  {
+   "name": "Bathing snow monkey",
+   "concept": "A white monkey with a red face sitting in a steaming wooden tub, holding a small locked box on top of its head.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scrubs its back until it is too happy to hold the box",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "lets it copy every move, until it copies putting something down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Hot spring",
+    "Snowy bath road"
+   ],
+   "after": "It leans back in the tub with closed eyes and its arms over the edge, and the box is gone."
+  },
+  {
+   "name": "Half-frozen climber",
+   "concept": "A wolfkin woman with a rope and an ice axe, white with frost and shivering on a rock, who came to free her brother.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "rubs her hands and feet warm and wraps her in a blanket",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "gives her a blanket and promises that they will free her brother together",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Snowy bath road",
+    "Hot spring"
+   ],
+   "after": "She sits on the rock rosy and grinning, wrapped in a blanket, with the ice axe over her shoulder."
+  },
+  {
+   "name": "Spy in the curtain",
+   "concept": "A golden stand with a purple curtain, a sly catfolk man peeping out of its folds with a notebook in his hand.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "creeps up, winds the curtain around him and ties it shut",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars so suddenly that he tangles himself up in the curtain, then ties it shut",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Massage room",
+    "Changing hall"
+   ],
+   "after": "He stands before the bare stand, rolled up in the curtain like a sausage and tied with golden cord, only his annoyed face looking out.",
+   "classic": "wrapped in own curtain or flag"
+  },
+  {
+   "name": "Purple salt chimney",
+   "concept": "A steaming chimney of rock as high as a person, covered all over with shining purple salt crystals.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "knocks the crystals off with a pickaxe",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "loosens the crystals with a sour liquid and catches them in a sack",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Hot spring",
+    "Snowy bath road"
+   ],
+   "after": "It is a bare grey stump of rock, with no crystals and no steam."
+  },
+  {
+   "name": "Perfume cart",
+   "concept": "A small golden cart with two shelves of perfume bottles in every colour, each with a silk bow around its neck.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "smells which ones are real and leaves the coloured water",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "packs the bottles in straw, so that none of them breaks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Perfume store",
+    "Massage room"
+   ],
+   "after": "The shelves of the cart are empty, with one silk bow left on them.",
+   "classic": "perfumes"
+  },
+  {
+   "name": "Golden swan tap",
+   "concept": "A marble washbasin on a pillar, with a heavy tap of pure gold shaped like a swan with ruby eyes.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "unscrews the tap and plugs the hole with a rag",
+     "Work"
+    ],
+    [
+     "Mining",
+     "chisels the tap out of the marble and plugs the hole with a rag",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Changing hall",
+    "Cold pool"
+   ],
+   "after": "The basin has only a hole with a rag in it where the golden swan was."
+  },
+  {
+   "name": "Massage bench",
+   "concept": "A marble bench with a rolled towel, a row of smooth hot stones and a few bottles of oil on it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "loosens everyone's stiff backs and binds their wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "lays the hot stones on everyone's sore muscles, as mountain folk do",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Massage room",
+    "Steam room"
+   ],
+   "after": "The towel is crumpled, the oil bottles are empty, and the stones lie in a cold heap.",
+   "classic": "massage bench"
+  },
+  {
+   "name": "Barrel of soft soap",
+   "concept": "An open barrel full of slippery yellow soft soap, with bubbles on top and three buckets beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "spreads the soap where the guards will come running",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "melts it on the fire into slippery soup, to tip under the guards' feet",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Towel laundry",
+    "Boiler cellar"
+   ],
+   "after": "The barrel and the buckets are empty, with only a few bubbles left."
+  },
+  {
+   "name": "Boiler about to burst",
+   "concept": "A round copper boiler on iron feet, bulging and shaking, with hot steam hissing out of every seam.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "knocks the stuck valve loose and lets the steam off",
+     "Work"
+    ],
+    [
+     "Magic",
+     "cools it down with an ice spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Boiler cellar",
+    "Steam room"
+   ],
+   "after": "It stands there still and cool, and no steam comes out of it."
+  },
+  {
+   "name": "Grabbing towels",
+   "concept": "A wooden towel stand whose white towels reach out like arms, moved by thin purple threads of light.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "snips the threads of light with scissors",
+     "Work"
+    ],
+    [
+     "Melee",
+     "cuts through all the threads with one stroke",
+     "Attack"
+    ],
+    [
+     "Spirit",
+     "drives the spell out of the towels with a holy light",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Towel laundry",
+    "Cold pool"
+   ],
+   "after": "The towels hang there limp and neat, and the threads of light are gone."
+  },
+  {
+   "name": "Singing enchantress",
+   "concept": "A red-haired woman in purple velvet on a marble stool, singing loudly with one hand raised, purple light streaming from her mouth.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "gives her a homemade toffee that glues her teeth together",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "says that her voice sounds a little sore, and offers her a toffee for it",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Steam room",
+    "Perfume store"
+   ],
+   "after": "She sits there silently with bulging cheeks, chewing on a big sticky toffee."
+  },
+  {
+   "name": "Bronze wheel door",
+   "concept": "A heavy round-topped bronze door in a marble frame, locked with three big wheels like a boiler.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "turns the stiff wheels with full strength",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows such water locks, and turns the wheels in the right order",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Bathhouse front",
+    "Boiler cellar",
+    "Cold pool"
+   ],
+   "after": "The bronze door stands wide open in its marble frame."
+  }
+ ]
+}

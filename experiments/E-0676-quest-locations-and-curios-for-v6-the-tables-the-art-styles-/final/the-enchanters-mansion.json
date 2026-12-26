@@ -1,0 +1,460 @@
+{
+ "location": "The enchanters' mansion",
+ "enemy": "Ensorcelled thralls",
+ "land": "Stronghold",
+ "rooms": [
+  {
+   "name": "Mansion drive",
+   "concept": "The front of a grand dark mansion with tall lit windows and purple flags, and a row of golden coaches at its steps.",
+   "ground": "Raked dark gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Purple staircase hall",
+   "concept": "A high entrance hall with two sweeping staircases, purple carpets and golden lamps all the way up.",
+   "ground": "Black and white marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of mirrors",
+   "concept": "A long hall with golden mirrors up to the ceiling on all sides, a faint purple spiral turning in each one.",
+   "ground": "Shining light parquet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "hall of mirrors"
+  },
+  {
+   "name": "Dressing room",
+   "concept": "A bright dressing room with racks of royal robes, wigs on stands and three make-up tables with round mirrors.",
+   "ground": "A fluffy cream carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "dressing room"
+  },
+  {
+   "name": "Gallery of crowns",
+   "concept": "A long dark gallery of glass cases, each with the crown of a captured king or queen on a cushion.",
+   "ground": "Dark blue tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Copper kitchen",
+   "concept": "A big vaulted kitchen with walls of shining copper pots, a stove as long as a wagon and white cakes as high as towers.",
+   "ground": "Scrubbed red flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Music salon",
+   "concept": "A round golden room with tall harps, curved sofas and painted clouds on its ceiling.",
+   "ground": "A round rose carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Purple library",
+   "concept": "A library two floors high, with purple leather books, rolling ladders and a spell book as big as a door on its stand.",
+   "ground": "Dark oak boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Enchanters' card room",
+   "concept": "A small room with walls of black silk, round card tables and low lamps shaped like dragons.",
+   "ground": "A deep red carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Servants' attic",
+   "concept": "A long bare attic with rows of narrow beds and identical uniforms on pegs, under a leaking roof.",
+   "ground": "Rough grey boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Royal dining hall",
+   "concept": "A dining hall with a very long table, its chairs all stolen thrones, every one from another kingdom.",
+   "ground": "Glossy black marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Crystal chandelier hall",
+   "concept": "A round domed hall under a purple crystal chandelier as big as a ship, threads of light running from it through every door.",
+   "ground": "A round purple carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "King at cards",
+   "concept": "A blank-eyed captured king with a crown and a silver collar, playing cards against himself at a small table for a heap of gold.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "joins the game with four aces up the sleeve",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the rules better than any king, and wins every round",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Enchanters' card room",
+    "Music salon"
+   ],
+   "after": "He goes on playing against himself, with nothing but cards left on the table."
+  },
+  {
+   "name": "Hollow bust",
+   "concept": "A marble bust of a proud enchanter on a pillar, with a crack in its chest and a small box showing inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "finds the hidden hinge and opens the chest like a door",
+     "Work"
+    ],
+    [
+     "Mining",
+     "widens the crack with a thin chisel until the chest swings open",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Purple library",
+    "Purple staircase hall"
+   ],
+   "after": "The chest of the bust stands open like a cupboard, and there is nothing inside."
+  },
+  {
+   "name": "Exiled noble",
+   "concept": "A proud dragonkin woman in a faded royal coat with torn-off badges, sitting on a stool and polishing a row of black boots.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "sews new badges on her coat",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "gives her an officer's badges and a place in the company",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Mansion drive",
+    "Servants' attic"
+   ],
+   "after": "She sits up as proud as a queen on the stool, shining badges on her coat and the boots kicked over.",
+   "classic": "exiled noble"
+  },
+  {
+   "name": "Wicked queen",
+   "concept": "A cold, beautiful queen in black and gold on a stool, admiring herself in a hand mirror, a basket of poisoned apples at her feet.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "measures her for a new gown and ties her hands with the tape",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at her to hold out her hands, and ties them with a measuring tape",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Dressing room",
+    "Hall of mirrors"
+   ],
+   "after": "She sits there with a measuring tape wound tightly around her wrists and her crown slipped down over her eyes.",
+   "classic": "wicked queen"
+  },
+  {
+   "name": "Fallen chandelier",
+   "concept": "A crystal chandelier as high as a person that has crashed down, its purple crystals still glowing.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "snips the crystals off their brass hooks",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes the crystals float down into a bag",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Purple staircase hall",
+    "Hall of mirrors"
+   ],
+   "after": "Only the bent brass arms are left, without any crystals."
+  },
+  {
+   "name": "Locked wardrobe",
+   "concept": "A tall purple wardrobe with a big golden lock, a silk sleeve and the hem of a fur coat caught in its doors.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "picks the golden lock",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "takes the lock off with a hammer and chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Dressing room",
+    "Servants' attic"
+   ],
+   "after": "Both doors stand open, and only empty hangers are left inside.",
+   "classic": "locked wardrobe"
+  },
+  {
+   "name": "Jewelled tortoise",
+   "concept": "A giant tortoise as high as a person's hip, its shell covered with glued-on rubies, emeralds and gold.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "strokes its neck and picks the heavy jewels off",
+     "Work"
+    ],
+    [
+     "Nature",
+     "softens the glue with plant oil and wipes the jewels off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Music salon",
+    "Gallery of crowns"
+   ],
+   "after": "The tortoise stretches its neck happily, its shell plain and brown again."
+  },
+  {
+   "name": "Harpsichord",
+   "concept": "An elegant golden harpsichord on thin legs, its lid open and two candles burning on it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "plays so gently that everyone rests and forgets the pain",
+     "Work, then all Rest"
+    ],
+    [
+     "Spirit",
+     "plays a healing hymn for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Music salon",
+    "Enchanters' card room"
+   ],
+   "after": "The lid is closed, and the two candles have burnt down."
+  },
+  {
+   "name": "Servants' bells",
+   "concept": "A wooden frame with a row of brass bells on wires, with which the enchanters call their guards.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "crosses the wires, so that the guards run to the wrong rooms",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "knots all the wires together, so that no bell can ring",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Copper kitchen",
+    "Servants' attic"
+   ],
+   "after": "The wires are tangled into one big knot, and the bells hang crooked."
+  },
+  {
+   "name": "Staring portrait",
+   "concept": "A painting of a haughty enchantress on an easel, burning purple rays shooting out of her painted eyes.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "ducks under the rays and paints over her eyes",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "throws a wet paintbrush right across her eyes",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Gallery of crowns",
+    "Purple library"
+   ],
+   "after": "A thick black stripe of paint covers her eyes, and the rays are gone."
+  },
+  {
+   "name": "Empty suit of armour",
+   "concept": "A suit of black armour with nobody in it, purple light in its helmet, stepping off its stand with a raised axe.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "knocks it to pieces",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "tears the purple light out of it with a counter spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Gallery of crowns",
+    "Purple staircase hall"
+   ],
+   "after": "It is a heap of black armour plates in front of the stand, with the dark helmet on top."
+  },
+  {
+   "name": "Talking mirror",
+   "concept": "A tall standing mirror with a man's green face in its glass, its mouth wide open to shout for the enchanters.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "tells it that it is the fairest mirror of them all",
+     "Talk"
+    ],
+    [
+     "Alchemy",
+     "rubs it with the finest silver polish until it sighs happily",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Hall of mirrors",
+    "Enchanters' card room"
+   ],
+   "after": "The face in the glass smiles with closed eyes and red cheeks, and says nothing."
+  },
+  {
+   "name": "Guards with crossed spears",
+   "concept": "Two stone guards standing side by side, their long stone spears crossed to bar the way between them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the spears to pieces with a pickaxe",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "tears the spears out of their hands and smashes them on the ground",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Mansion drive",
+    "Purple staircase hall",
+    "Copper kitchen"
+   ],
+   "after": "The two guards stand there with empty hands, and their spears lie in pieces on the ground."
+  }
+ ]
+}

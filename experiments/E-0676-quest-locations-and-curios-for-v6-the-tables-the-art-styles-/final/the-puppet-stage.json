@@ -1,0 +1,465 @@
+{
+ "location": "The puppet stage",
+ "enemy": "Ensorcelled thralls",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "Theatre entrance hall",
+   "concept": "A red and golden entrance hall with ticket windows, and a giant laughing and a giant crying mask above its doors.",
+   "ground": "A wide red carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Endless red seats",
+   "concept": "A dark theatre hall with rows of red velvet seats rising up and up until they are lost in the dark.",
+   "ground": "A broad carpeted aisle",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Painted castle stage",
+   "concept": "A wide stage between red velvet curtains, with a castle of painted boards and canvas clouds at its back.",
+   "ground": "Bare stage boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "theatre stage"
+  },
+  {
+   "name": "Flat wooden forest",
+   "concept": "A stage forest of flat painted trees on wooden stands, one behind another, with a paper moon on a string.",
+   "ground": "Boards painted green",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wooden sea",
+   "concept": "A stage sea of blue wooden waves, row behind row, with a painted ship stuck between them.",
+   "ground": "Boards painted like sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Crowded backstage",
+   "concept": "A crowded space behind the scenery, with racks of costumes, wooden swords, paper crowns and doors that lead nowhere.",
+   "ground": "Paint-spotted floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "backstage with costumes and props"
+  },
+  {
+   "name": "Under the stage",
+   "concept": "A low dark cellar full of big wooden wheels, ropes and ladders, with light falling through the trapdoors above.",
+   "ground": "Dusty packed earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rope loft",
+   "concept": "A high wooden gallery above the stage, with hundreds of ropes, sandbags and rolled-up painted skies.",
+   "ground": "A wide plank walkway",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Puppet workshop",
+   "concept": "A dusty workshop with life-size wooden puppets hanging in rows from hooks, and shelves of painted heads and arms.",
+   "ground": "Wood shavings on boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Orchestra pit",
+   "concept": "A sunken space below the edge of the stage, with music stands, golden chairs and a drum as big as a house.",
+   "ground": "Dark varnished parquet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant puppet theatre",
+   "concept": "A striped puppet theatre as high as a castle, its curtain open on a painted town, with giant wooden hands above.",
+   "ground": "Red and white boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "puppet theatre"
+  },
+  {
+   "name": "Hall of threads",
+   "concept": "An endless dark hall where thousands of threads of light come down from giant wooden handles far above.",
+   "ground": "Black mirror-like boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Chest of stage gold",
+   "concept": "An open treasure chest full of painted wooden coins, with some real gold coins shining between them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "tests the coins with a drop of acid and takes the real ones",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the stamp of real coins and picks them out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Wooden sea",
+    "Crowded backstage"
+   ],
+   "after": "Only dull wooden coins are left in the chest."
+  },
+  {
+   "name": "Magician's cup trick",
+   "concept": "A magician's table with three big golden cups sliding around by themselves, the corner of a small locked box under one of them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "knows the trick, tips the cups over at the right moment and grabs the box",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "knocks all three cups over with quick shots",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Crowded backstage",
+    "Painted castle stage"
+   ],
+   "after": "The three cups lie on their sides on the table, and the box is gone."
+  },
+  {
+   "name": "Back end of a horse",
+   "concept": "A tall woman with folded arms standing in the back half of a brown horse costume, whose front half has run away.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts her out of the costume, for its buttons are stuck",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "offers her a better part with better pay",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Flat wooden forest",
+    "Under the stage"
+   ],
+   "after": "She stands there in shirt and trousers with a wide grin, the empty horse costume at her feet."
+  },
+  {
+   "name": "Puppet master",
+   "concept": "A thin man with a waxed moustache and a purple tailcoat on a stool, a wooden puppet cross with threads of light in his hands.",
+   "kind": "person",
+   "skills": [
+    [
+     "Magic",
+     "makes the threads turn around and tie him up",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "shoots the cross out of his hands, and it falls and tangles him up",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Rope loft",
+    "Puppet workshop"
+   ],
+   "after": "He sits tangled up in his own threads like a badly kept puppet, his wrists tied to the wooden cross.",
+   "classic": "puppet master"
+  },
+  {
+   "name": "Spool of light",
+   "concept": "A wooden spool as high as a person's waist, wound thick with shining purple thread of light.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "winds the thread onto small reels without a knot",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "sings it to rest, so that bare hands can wind it up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Rope loft",
+    "Puppet workshop"
+   ],
+   "after": "The wooden spool is bare."
+  },
+  {
+   "name": "Roasted almond cart",
+   "concept": "A red theatre cart with a copper pan full of sugared almonds and a stack of paper bags.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "roasts the last batch and fills it into bags",
+     "Work"
+    ],
+    [
+     "Survival",
+     "packs them up as food that keeps for weeks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Theatre entrance hall",
+    "Endless red seats"
+   ],
+   "after": "The copper pan is empty, and the paper bags are gone."
+  },
+  {
+   "name": "Quarrelling masks",
+   "concept": "A stand with two golden masks, one laughing and one crying, shouting at each other.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "plays them a scene that is sad and funny, and both want to come along",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at both of them to shut up, and packs them away",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Theatre entrance hall",
+    "Painted castle stage"
+   ],
+   "after": "The stand is empty, with only its two bare hooks left."
+  },
+  {
+   "name": "Sad clown",
+   "concept": "A big orc man in a clown costume with a red nose, sitting on a trunk with a drooping flower in his hand.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "asks for his best jokes, and everyone laughs their pain away",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "bandages his sore thumb, and he thanks everyone with a cheering show",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Crowded backstage",
+    "Under the stage"
+   ],
+   "after": "He sits on the trunk laughing with his head thrown back, and his flower stands up straight again."
+  },
+  {
+   "name": "Script of the play",
+   "concept": "A thick open book on a stand, in which it is written how tonight's fight will end.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "forges the last page, so that the heroes win",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows all the old plays, and writes in an ending where the heroes win",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Orchestra pit",
+    "Painted castle stage"
+   ],
+   "after": "The book is open at the last page, with thick red lines through it and one big red heart below."
+  },
+  {
+   "name": "Fire-breathing stage dragon",
+   "concept": "A green dragon of wood and paper on wheels, real fire roaring out of its mouth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "hammers its fire pipe shut from behind",
+     "Work"
+    ],
+    [
+     "Nature",
+     "calls down a small rain cloud over its head",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Painted castle stage",
+    "Flat wooden forest"
+   ],
+   "after": "Its mouth is black and cold, with one thin wisp of smoke."
+  },
+  {
+   "name": "Haunted puppet knight",
+   "concept": "A life-size wooden puppet of a knight standing up without any threads, its eyes glowing and a real sword in its hand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "drives the ghost out of the wood",
+     "Attack"
+    ],
+    [
+     "Crafting",
+     "pulls the pegs out of its knees and elbows from behind",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks the sword out of its hand and the puppet off its feet",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Puppet workshop",
+    "Under the stage"
+   ],
+   "after": "It sits slumped on the floor with hanging arms and dark eyes, the sword beside it.",
+   "classic": "haunted doll or puppet"
+  },
+  {
+   "name": "Angry critic",
+   "concept": "A catfolk woman in evening dress on a red theatre seat with a notebook, a whistle at her lips to stop this terrible show.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "performs the hero's death so well that she weeps",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "lets her tell them for once everything that she would do better",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Endless red seats",
+    "Orchestra pit"
+   ],
+   "after": "She sits there clapping with shining eyes, the whistle forgotten in her lap."
+  },
+  {
+   "name": "Painted brick wall",
+   "concept": "A high stage wall of boards painted like bricks, propped up on wooden feet and blocking the whole way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "paints a door on it, and the door opens",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "saws a door into it and hangs it on hinges",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Flat wooden forest",
+    "Rope loft",
+    "Wooden sea"
+   ],
+   "after": "A door stands open in the middle of the painted wall, and the way goes through it."
+  }
+ ]
+}

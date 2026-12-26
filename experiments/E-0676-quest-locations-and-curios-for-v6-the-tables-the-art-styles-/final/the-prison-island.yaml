@@ -1,0 +1,186 @@
+location: The prison island
+enemy: Inquisitors
+land: Waterside
+rooms:
+- name: Ferry landing
+  concept: A stone landing stage with iron lamp posts and a small covered waiting bench, and high grey waves breaking behind it.
+  ground: Wet stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+  classic: ferry landing
+- name: Raft beach
+  concept: A narrow beach of black pebbles below a grey cliff, littered at the back with broken home-made rafts.
+  ground: Flat black pebbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Prison wall
+  concept: A huge grey wall with tiny barred windows and one small iron door, streaked with salt and gull droppings.
+  ground: Bare grey rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Guardroom
+  concept: A low, warm room with a card table, a round iron stove, a row of wet coats and a wall of truncheons.
+  ground: Creaking wooden boards
+  cover: indoors
+  holds: [fight, curio]
+  classic: guardroom
+- name: Rich prisoner's cell
+  concept: A round tower cell fitted out like a study, with bookshelves, a green silk bed and a telescope at its barred window.
+  ground: Worn flowered carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Walking yard
+  concept: A small square yard deep between four grey walls, with a perfect circle worn into its stones by walking prisoners.
+  ground: Worn paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Prison laundry
+  concept: A steamy vaulted room with big wooden washtubs, and striped prison shirts hanging in rows from wall to wall.
+  ground: Wet red tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Tide cells
+  concept: A row of caves with iron bars at the foot of the cliff, half filled by the grey sea.
+  ground: A flat rock ledge
+  cover: half covered
+  holds: [fight, curio]
+- name: Escape tunnel
+  concept: A low, crooked tunnel dug by hand through clay, held up by bed boards and lit by candle ends on tin plates.
+  ground: Trampled grey clay
+  cover: indoors
+  holds: [fight, curio]
+- name: Windy graveyard
+  concept: A little graveyard of plain leaning wooden crosses on a bare cliff top, high above the stormy sea.
+  ground: Short windswept grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Watchtower platform
+  concept: The open top of a high watchtower, with a giant lamp in an iron cage and the wild sea far below.
+  ground: Round stone platform
+  cover: outdoors
+  holds: [fight, boss]
+- name: Round cell hall
+  concept: A gigantic round hall with ring above ring of cell doors up to its roof, all around one tall guard tower.
+  ground: Bare grey stone
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Washed-up buoy
+  concept: A big round iron buoy with red and white stripes, washed ashore, gold coins shining through a crack in its side.
+  kind: thing
+  skills:
+  - [Smithing, cuts it open along the seam with hammer and chisel, Work]
+  - [Mining, drives a pickaxe into the crack until it breaks in two, Work]
+  holds: [gold]
+  rooms: [Raft beach, Tide cells]
+  after: The buoy lies broken in two empty halves, like a nut.
+- name: Loaf with a box
+  concept: A loaf of bread as big as a pillow on a wooden crate, with the corner of a small iron box sticking out.
+  kind: thing
+  skills:
+  - [Cooking, "knows such prison loaves, and slices it neatly around the box", Work]
+  - [Athletics, tears the hard loaf apart with bare hands, Work]
+  holds: [loot box]
+  rooms: [Guardroom, "Rich prisoner's cell", Escape tunnel]
+  after: The loaf lies on the crate in two halves, with a square hole in the middle.
+- name: Escaped convict
+  concept: A strong man in wet striped prison clothes, sitting on an upturned bucket and looking sadly at a broken oar.
+  kind: person
+  skills:
+  - [Survival, gives him hot tea and tells him of a safe way off the island, Talk]
+  - [Leadership, promises him that the company leaves nobody behind, Talk]
+  holds: [recruit]
+  rooms: [Escape tunnel, Raft beach, Windy graveyard]
+  after: He sits up on the bucket, laughing, with one fist in the air and the oar thrown away.
+  classic: escaped convict
+- name: Corrupt guard
+  concept: A wolfkin prison guard with a sly smile, holding his long coat open to show the keys, files and rope ladders for sale inside.
+  kind: person
+  skills:
+  - [Negotiation, haggles so long that he does not notice the iron ring closing around his ankle, Talk]
+  - [Intimidation, "roars that the governor will hear of this, and he gives himself up", Angry]
+  holds: [captive]
+  rooms: [Walking yard, Prison laundry]
+  after: He stands there grumpy, his coat closed, his hands in irons and a heavy iron ball chained to his ankle.
+  classic: corrupt guard; ball and chain
+- name: Giant sea urchin
+  concept: The empty shell of a giant sea urchin on a wooden crate, its violet spines as long as swords and shining like glass.
+  kind: thing
+  skills:
+  - [Crafting, saws the long spines off one by one, Work]
+  - [Lore, "knows from sailors' books how to twist the spines out unbroken", Work]
+  holds: [material]
+  rooms: [Ferry landing, Windy graveyard]
+  after: Only the round, bare shell is left on the crate, without a single spine.
+- name: Post full of mussels
+  concept: A thick wooden post from the old pier, twice as high as a person, covered from top to bottom with blue mussels.
+  kind: thing
+  skills:
+  - [Cooking, picks the good ones and packs them in salt and seaweed, Work]
+  - [Crafting, makes a long wooden scraper and scrapes them all into baskets, Work]
+  holds: [goods]
+  rooms: [Ferry landing, Raft beach]
+  after: The wooden post is bare and wet, without a single mussel.
+- name: Prisoner in a golden mask
+  concept: A nobleman in a worn velvet coat, sitting in an armchair, his whole head locked in a mask of solid gold.
+  kind: person
+  skills:
+  - [Smithing, opens the rivets at the back of the mask, Work]
+  - [Roguery, picks the tiny lock under his chin, Work]
+  holds: [valuable item]
+  rooms: ["Rich prisoner's cell", Walking yard]
+  after: He sits there without the mask, smiling and rubbing his cheeks.
+- name: Bored prison doctor
+  concept: A dragonkin woman in a doctor's white coat, sitting at a small table with her medicine bag and yawning over a house of cards.
+  kind: person
+  skills:
+  - [Doctor, "talks with her about strange illnesses, and she gladly helps to treat everyone", Talk]
+  - [Artistry, "shows her funny card tricks, and in return she treats everyone", Work]
+  holds: [heals the squad]
+  rooms: [Guardroom, Prison laundry]
+  after: She sits there wide awake and pleased, with her bag empty and the cards in a neat pile.
+- name: Guards' trousers
+  concept: A wooden drying rack with six pairs of the guards' grey trousers hanging on it.
+  kind: thing
+  skills:
+  - [Tailoring, "ties and stitches all the legs together, so that half of the guards cannot get dressed", Work]
+  - [Survival, "ties all the legs together with sailor's knots, so that half of the guards cannot get dressed", Work]
+  holds: [next fight easier]
+  rooms: [Prison laundry, Walking yard]
+  after: All the trouser legs on the rack are tied together in thick knots.
+- name: Swinging crane
+  concept: A wooden harbour crane with a net full of heavy stones, swinging wildly from side to side.
+  kind: thing
+  skills:
+  - [Athletics, catches the rope and lets the stones down, Work]
+  - [Ranged, "shoots through the rope, and the stones drop to the ground", Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Prison wall, Ferry landing]
+  after: The crane stands still, with its net of stones lying on the ground.
+- name: Barking seal
+  concept: A fat grey seal with a guard's cap on its head, barking the alarm from a flat rock.
+  kind: animal
+  skills:
+  - [Animal Handling, teaches it to balance a ball, Work]
+  - [Artistry, juggles with three balls until it wants to play too, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Prison wall, Tide cells, Windy graveyard]
+  after: It sits on the rock in silence, proudly balancing a red ball on its nose.
+- name: Eel in a drain pipe
+  concept: A grey eel as thick as a leg, glaring out of a rusty drain pipe with a mouth full of needle teeth.
+  kind: animal
+  skills:
+  - [Animal Handling, throws a fish deep into the pipe and closes the lid behind the eel, Work]
+  - [Survival, drives it back with a burning torch and closes the pipe with a lid, Work]
+  holds: ["danger: one injury"]
+  rooms: [Raft beach, Tide cells]
+  after: The pipe is dark and quiet, with a wooden lid wedged tightly into its opening.
+- name: Stubborn ferrywoman
+  concept: A strong woman in a yellow oilskin coat, sitting with folded arms in her small boat, refusing to sail in this storm.
+  kind: person
+  skills:
+  - [Leadership, gives her courage and promises that everyone will row, Talk]
+  - [Nature, reads the clouds and shows her that the storm is almost over, Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Ferry landing, Raft beach, Tide cells]
+  after: She stands in the boat with an oar in her hand, waving everybody aboard.

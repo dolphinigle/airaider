@@ -31,7 +31,7 @@ Plan all ten places side by side before you write a file. Think of each place as
   `gold`, `loot box` (a closed box, found and carried off closed), `recruit` (a person who joins), `captive` (a person taken prisoner), `material` (something rare to craft from), `goods` (food, cloth, tools, drink to sell or use), `valuable item` (a precious thing), `heals the squad`, `next fight easier`, `"danger: everyone is hurt"`, `"danger: next fight harder"`, `"danger: one injury"`, `"danger: the quest ends"` (it bars the way).
 - **concept:** one plain sentence, at most 25 words: what the player SEES. The danger or the prize shows in it.
 - **It stands alone on flat ground**, drawn as one picture without the room: from knee height to twice a person's height, with its own support. Nothing that hangs from a roof or wall, lies flat like a puddle, or needs a wall behind it. A barrier is one piece too (a rock pile, a gate between its two posts).
-- **It stands still:** a person sits, kneels, sleeps, waits or works. No weapon aimed or loaded at somebody.
+- **It stands still:** a person sits, kneels, sleeps, waits or works. Nobody rides (the game cannot show it). No weapon aimed or loaded at somebody.
 - **skills:** two mostly, one or three if that is what makes sense. Each is `[Skill, what the merc does, Pose]`: a real way to deal with this very thing, told in a few plain words, that anybody would believe.
 - The same trick (a lullaby, a full belly, a loaded die, a prayer) works at most twice over your ten places.
 - **after:** one plain sentence: how it looks once it is done. ONE picture that EVERY skill of the curio leads to, the same thing in the same place at the same size. A taken thing is gone, its holder stays. A danger is plainly over; a barrier is plainly open.
@@ -61,7 +61,7 @@ Negotiation and Leadership only on a person. Intimidation on a person or animal.
 - About half men and half women over your ten places, of different peoples: humans, elves, orcs, catfolk, wolfkin, dragonkin. Good-looking and fit, clothed as this game's style is.
 - Say what you see, never a name: "a tired woman in explorer's clothes".
 - **A recruit** is somebody a company would want, who has a reason to be in this very spot, and who is glad to come along in the after.
-- **A captive** is somebody who earned it: somebody of the enemy's own side who is a living adult person (with monsters: a servant, keeper or worshipper), or a thief, spy or cheat who came for the loot. The after shows a secured prisoner in the same clothes, sour or resigned: the hands bound and one more thing, ten different ways in your ten places (your classics name some). Plain and a little funny, never sexual.
+- **A captive** is somebody who earned it: somebody of the enemy's own side who is a living adult person (with monsters: a servant, keeper or worshipper), or a thief, spy or cheat who came for the loot. The after shows a secured prisoner in the same clothes, sour or resigned: the hands bound and one more thing, ten different ways in your ten places (your classics name some). Plain and a little funny, never sexual. Take them in different ways too: a roar (Intimidation) and a creep from behind (Roguery) in about half of the ten each, the others by a trick, a lure, a trade or a friendly word that fits this person.
 
 ## Names
 

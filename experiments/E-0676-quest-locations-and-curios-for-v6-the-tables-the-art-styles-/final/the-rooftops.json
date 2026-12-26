@@ -1,0 +1,461 @@
+{
+ "location": "The rooftops",
+ "enemy": "Gargoyles",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Attic window roof",
+   "concept": "A steep slate roof with three rows of little attic windows, and a small stone monster above each of them.",
+   "ground": "A flat lead walkway",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Washing line roof",
+   "concept": "A roof between tall gables, criss-crossed by washing lines full of white sheets, striped shirts and red socks.",
+   "ground": "Flat tarred boards",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Chimney forest",
+   "concept": "A crowd of brick chimneys, tall and short, straight and crooked, with tin hats and thin blue smoke.",
+   "ground": "Sooty roof tiles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "View over the roofs",
+   "concept": "An endless sea of steep slate roofs and pointed towers, with narrow walkways running along their tops.",
+   "ground": "A broad stone ledge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "rooftops"
+  },
+  {
+   "name": "Roof garden",
+   "concept": "A small green garden between two chimneys, with bean poles, sunflowers and tomatoes growing in old bath tubs.",
+   "ground": "Planks and spilled earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Gap over the street",
+   "concept": "A deep dark gap between two rows of old houses, with plank bridges and ropes crossing it at all heights.",
+   "ground": "The flat edge of a roof",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Green copper dome",
+   "concept": "A great dome of green copper with a ring of stone owls around its foot, rising out of the roofs.",
+   "ground": "Green copper plates",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pigeon attic",
+   "concept": "A long dusty attic with hundreds of little wooden pigeon holes in its walls and a big open roof hatch.",
+   "ground": "Straw on old boards",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Seamstress's attic",
+   "concept": "A sloping attic room with dress dummies, rolls of cloth and three sewing tables under one long slanted window.",
+   "ground": "Floorboards full of threads",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Glass market roof",
+   "concept": "The long arched glass roof of a market hall, with warm light shining up through it from below.",
+   "ground": "An iron walkway",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Clock tower face",
+   "concept": "The giant round face of a clock tower, high above the roofs, with stone monsters sitting on its ledges.",
+   "ground": "A flat square roof",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "clock tower"
+  },
+  {
+   "name": "Highest roof",
+   "concept": "The highest roof of the city, with an enormous stone monster on each corner and the whole city far below.",
+   "ground": "Wide weathered flagstones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Stocking on a weather vane",
+   "concept": "An iron weather vane twice as high as a person, with a miser's long stocking full of coins tied to its top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the stocking down",
+     "Attack"
+    ],
+    [
+     "Tailoring",
+     "pulls at a loose thread until the stocking unravels and the coins rain down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Chimney forest",
+    "Green copper dome"
+   ],
+   "after": "The weather vane stands alone, with only a bit of red wool fluttering at its top."
+  },
+  {
+   "name": "Box in a rain pipe",
+   "concept": "A bent copper rain pipe on a brick post, with a small box stuck fast in its open end.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "calls down a hard shower of rain that washes the box out",
+     "Attack"
+    ],
+    [
+     "Melee",
+     "hits the pipe so hard that the box jumps out",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Attic window roof",
+    "Gap over the street"
+   ],
+   "after": "The end of the pipe is empty, with one last drop falling out of it."
+  },
+  {
+   "name": "Retired assassin",
+   "concept": "A silver-haired woman in worn black leathers, drinking tea in a deck chair, six daggers stuck in the tomato pot beside her.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "offers her good pay and every winter off",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "asks her to teach the company all that she knows",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Roof garden",
+    "Green copper dome"
+   ],
+   "after": "She sits up in the deck chair with a sharp smile, all six daggers back in her belt.",
+   "classic": "retired assassin"
+  },
+  {
+   "name": "Cat burglar",
+   "concept": "A catfolk man in tight black clothes, sitting on the edge of a wide brick chimney and emptying a jewel box.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "pushes him down into the chimney until he sticks fast, and ties his hands",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars so loudly that he slips into the chimney, and ties his hands",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Chimney forest",
+    "View over the roofs"
+   ],
+   "after": "He is stuck in the chimney up to his chest, his hands roped together, with soot on his nose and a sour face.",
+   "classic": "cat burglar"
+  },
+  {
+   "name": "Lightning rod",
+   "concept": "A twisted iron lightning rod on a brick base, still glowing blue from the last storm, with small sparks running along it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the glowing iron off with long pincers and thick gloves",
+     "Work"
+    ],
+    [
+     "Magic",
+     "calms the sparks and breaks the glowing iron off",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Green copper dome",
+    "Attic window roof"
+   ],
+   "after": "Only a short black stump of iron is left on the brick base."
+  },
+  {
+   "name": "Copper for the roof",
+   "concept": "A wooden pallet stacked with rolls and sheets of shining new copper for the roofs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "knows good metal, and picks out the purest copper",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "rolls the sheets up tightly and ties handles to them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Gap over the street",
+    "Glass market roof"
+   ],
+   "after": "Only a few bent copper nails are left on the pallet."
+  },
+  {
+   "name": "Gargoyle with a tiara",
+   "concept": "A fat little stone gargoyle sitting on a chimney pot, very proud of the diamond tiara on its horns.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "sews it a splendid hat with a feather and swaps it for the tiara",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "swaps the tiara for a hat with a feather, the latest fashion",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "View over the roofs",
+    "Seamstress's attic"
+   ],
+   "after": "It wears a velvet hat with a long feather and looks even prouder than before."
+  },
+  {
+   "name": "Tray of cooling buns",
+   "concept": "A big tray of golden buns, still steaming, on two crates beside a jug of milk.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "fills the hot buns with honey and butter for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "makes everyone sit down and eat, and looks after their wounds",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Glass market roof",
+    "Seamstress's attic"
+   ],
+   "after": "The tray has only crumbs on it, and the jug is empty."
+  },
+  {
+   "name": "Pigeon loft",
+   "concept": "A pigeon house on tall wooden legs, crowded with fat grey pigeons behind its closed wire doors.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "sends the pigeons out to sit on the gargoyles' heads and cover their eyes",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "whistles the pigeon keeper's tune, and they all fly out to bother the gargoyles",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Pigeon attic",
+    "Roof garden"
+   ],
+   "after": "All the little doors stand open, and there is not one pigeon left inside."
+  },
+  {
+   "name": "Cracked water tank",
+   "concept": "A round iron water tank on four legs, with thin jets of water shooting out of its cracks, about to burst.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "seals the cracks with patches of hot pitch",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "rivets iron patches over the cracks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Glass market roof",
+    "Washing line roof"
+   ],
+   "after": "Thick patches cover all the cracks, and not a drop comes out of the tank."
+  },
+  {
+   "name": "Black cat",
+   "concept": "A black cat with yellow eyes on a low brick wall, its back arched, about to bring bad luck to everybody.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "holds out a hand, waits, and scratches it under the chin",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows that a black cat brings luck to its friends, and greets it politely",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Attic window roof",
+    "Pigeon attic",
+    "Gap over the street"
+   ],
+   "after": "It lies on its back on the wall and purrs, with one paw in the air.",
+   "classic": "black cat"
+  },
+  {
+   "name": "Grabbing washing",
+   "concept": "A washing line between two posts, its wet shirts and long underpants alive and grabbing at everybody's neck.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "drives the restless ghosts out of the washing",
+     "Attack"
+    ],
+    [
+     "Tailoring",
+     "pegs every sleeve and leg to the line until nothing can move",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Washing line roof",
+    "View over the roofs"
+   ],
+   "after": "The shirts and underpants hang still on the line, dripping quietly."
+  },
+  {
+   "name": "Angry landlady",
+   "concept": "A broad orc woman in hair curlers and a flowered apron, holding her broom across a narrow roof gate.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "says that the squad are the chimney sweeps she has been waiting for",
+     "Talk"
+    ],
+    [
+     "Crafting",
+     "mends the hole in her roof that has annoyed her all winter",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Washing line roof",
+    "Roof garden",
+    "Gap over the street"
+   ],
+   "after": "She holds the gate wide open with a smile, her broom leaning on the post."
+  }
+ ]
+}

@@ -1,0 +1,460 @@
+{
+ "location": "The ogre bridge",
+ "enemy": "Greenskins",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "Riverbank by the bridge",
+   "concept": "A huge old stone bridge with five mossy arches over a wide river, seen from the side.",
+   "ground": "A flat grassy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "old stone bridge seen from the bank"
+  },
+  {
+   "name": "Giant footprints",
+   "concept": "A bank of grey mud with footprints as long as rowing boats, and willows bent aside behind them.",
+   "ground": "Firm grey mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bone arch",
+   "concept": "The inside of a low bridge arch, with old grey bones heaped up as high as a house along its wall.",
+   "ground": "Damp stone slabs",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ogre washing place",
+   "concept": "A shallow bend of the river, with shirts and trousers as big as sails drying between the trees.",
+   "ground": "Flat white pebbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tree trunk fish traps",
+   "concept": "A fence of whole tree trunks rammed into the river, with woven fish traps as big as carts between them.",
+   "ground": "A broad plank landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Road on the bridge",
+   "concept": "The broad mossy road on top of the bridge, with broken wagons along its low stone walls and river mist beyond.",
+   "ground": "Worn mossy paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ogre bedroom",
+   "concept": "A deep den under the bridge with a bed of whole tree trunks, a pillow as big as a cow and candles like posts.",
+   "ground": "Packed earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ogres' larder",
+   "concept": "A cold stone vault with whole cows, fish as long as boats and cartwheel cheeses hanging from giant hooks.",
+   "ground": "Wet flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "monster's larder"
+  },
+  {
+   "name": "Heap of broken boats",
+   "concept": "A quiet inlet where ferries and rowing boats lie smashed and piled up on each other like firewood.",
+   "ground": "Flat river sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Inside the bridge pillar",
+   "concept": "A tall round room inside a hollow bridge pillar, with steps along its wall and green light from narrow slits.",
+   "ground": "Smooth wet stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ogres' cooking arch",
+   "concept": "The widest arch of the bridge, as high as a church, with an iron cauldron as big as a house over a roaring fire.",
+   "ground": "Sooty stone slabs",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Ogre king's island",
+   "concept": "A flat stony island below the bridge, with a throne of piled millstones and ship masts as flagpoles around it.",
+   "ground": "Flat river stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Ogre's purse",
+   "concept": "A leather purse as high as a person, tied shut with a ship's rope, with gold coins shining through its seams.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "unpicks the seam at the bottom, and the gold pours out",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "slits it open at the bottom, as every pickpocket learns",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Ogre bedroom",
+    "Road on the bridge"
+   ],
+   "after": "The purse has sunk together, slack and empty."
+  },
+  {
+   "name": "Box in giant ribs",
+   "concept": "The rib cage of a giant beast standing upright like a cage, with a small locked box inside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "forces two ribs apart with a heavy blow",
+     "Attack"
+    ],
+    [
+     "Spirit",
+     "gives the dead beast its peace, and the ribs open by themselves",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Bone arch",
+    "Ogres' larder"
+   ],
+   "after": "Two of the ribs are bent apart like an open gate, and the box is gone."
+  },
+  {
+   "name": "Man in cooking pot",
+   "concept": "A wolfkin man chained in a big black pot of cold water with carrots and onions, his arms folded and his ears down.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "opens the chain with a hammer and chisel",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "pulls him up out of the chain with one heave",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Ogres' larder",
+    "Riverbank by the bridge"
+   ],
+   "after": "He stands dripping beside the pot with a big laugh, biting into a carrot, the chain hanging over the edge.",
+   "classic": "person in a cooking pot"
+  },
+  {
+   "name": "Ogres' spice seller",
+   "concept": "A smiling catfolk woman beside a big sack of pepper, with a tray of spice jars and a sign showing a man on a spit.",
+   "kind": "person",
+   "skills": [
+    [
+     "Alchemy",
+     "blows her own pepper into her face, and ties her up while she sneezes",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at her to climb into her own sack",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Riverbank by the bridge",
+    "Road on the bridge"
+   ],
+   "after": "She stands in the pepper sack, tied shut under her arms, her wrists bound, her eyes red and her nose wrinkled for a sneeze."
+  },
+  {
+   "name": "Tub of ogre toenails",
+   "concept": "A wooden washtub full of cut-off ogre toenails, each as big as a sickle and as hard as horn.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "picks out the thickest ones and saws them into plates of horn",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "soaks them in warm water, as for bad feet, and scrapes them clean",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Ogre bedroom",
+    "Ogre washing place"
+   ],
+   "after": "The tub is empty, with only some grey soapy water in it."
+  },
+  {
+   "name": "Stranded cloth boat",
+   "concept": "A flat little trading boat with a hole in its side, resting on two logs, full of rolls of bright cloth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads the merchants' marks and picks out the best rolls",
+     "Work"
+    ],
+    [
+     "Survival",
+     "dries the wet rolls at a fire and packs them up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Heap of broken boats",
+    "Tree trunk fish traps"
+   ],
+   "after": "The boat lies empty on its logs."
+  },
+  {
+   "name": "Ogre with a toothpick",
+   "concept": "A big ogre sitting on a rock with a swollen cheek, picking his teeth with a golden sword full of jewels.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "pulls the bone out from between his teeth, and he gives the sword away",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "carves him a proper toothpick, and he gives the sword away",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Bone arch",
+    "Ogre washing place"
+   ],
+   "after": "He smiles with all his crooked teeth, a small bone in his hand, and the golden sword is gone."
+  },
+  {
+   "name": "Giant fried egg",
+   "concept": "A frying pan as big as a cartwheel on a ring of hot stones, with one gigantic fried egg in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "adds salt and bacon and cuts everyone a slice",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "sprinkles healing wild herbs over it and shares it out",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Giant footprints",
+    "Ogre washing place"
+   ],
+   "after": "The pan stands empty and wiped clean with bread."
+  },
+  {
+   "name": "Ogres' shared glasses",
+   "concept": "A pair of glasses as wide as a door, set up on a wooden stand, the only pair that all the ogres share.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "paints both lenses black, so that the ogres see nothing",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "smokes both lenses black over burning pitch, so that the ogres see nothing",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Ogre bedroom",
+    "Inside the bridge pillar"
+   ],
+   "after": "The glasses sit on their stand with both lenses as black as coal."
+  },
+  {
+   "name": "Rotten fish heap",
+   "concept": "A stinking heap of rotten fish as high as a person, under a thick black cloud of biting flies.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "sets fire to it with dry reeds",
+     "Work"
+    ],
+    [
+     "Magic",
+     "burns it up with one ball of fire",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Tree trunk fish traps",
+    "Heap of broken boats"
+   ],
+   "after": "Only a low heap of black ashes is left, without a single fly."
+  },
+  {
+   "name": "Sniffing ogre",
+   "concept": "A tall ogre with an enormous nose held high in the air, sniffing loudly, for he smells people.",
+   "kind": "person",
+   "skills": [
+    [
+     "Nature",
+     "throws a bundle of flowering hay in front of him, and he only sneezes",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "chops a heap of raw onions right under his nose",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Giant footprints",
+    "Inside the bridge pillar"
+   ],
+   "after": "He blows his red, running nose into a cloth as big as a tablecloth, his eyes full of tears."
+  },
+  {
+   "name": "Snapping turtle",
+   "concept": "A river turtle as big as a cart, with moss on its shell and its sharp beak wide open.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "gives it a thick branch to bite, for turtles never let go",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "jams a thick branch between its jaws",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Tree trunk fish traps",
+    "Heap of broken boats",
+    "Ogre washing place"
+   ],
+   "after": "It sits there sulking, its beak shut tight on a thick branch."
+  },
+  {
+   "name": "Bridge troll",
+   "concept": "A broad green troll with a wooden club on his knees, sitting in a low stone archway and filling it completely.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "answers his three riddles",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "agrees on a fair toll with him",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Riverbank by the bridge",
+    "Inside the bridge pillar",
+    "Road on the bridge"
+   ],
+   "after": "He sits beside the free archway and waves the squad through.",
+   "classic": "bridge troll"
+  }
+ ]
+}

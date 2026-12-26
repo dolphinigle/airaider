@@ -1,0 +1,186 @@
+location: The dungeons
+enemy: Inquisitors
+land: Caves
+rooms:
+- name: Crossing of passages
+  concept: A low round vault where five dark brick passages meet, with a small torch burning beside each opening.
+  ground: Damp stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Row of cells
+  concept: A long, low corridor with one barred cell beside the other, each with a heap of old straw in it.
+  ground: Worn flagstones
+  cover: indoors
+  holds: [fight, curio]
+  classic: prison cells
+- name: Key room
+  concept: A small round room whose walls are covered with thousands of keys on hooks, from tiny ones to keys like swords.
+  ground: Dark swept bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Treadwheel hall
+  concept: A high vault with a wooden treadwheel as big as a house, in which prisoners must walk to pump water.
+  ground: Scratched grey stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Visiting room
+  concept: A plain room cut in two by iron bars from wall to wall, with a row of little stools on each side.
+  ground: Cold stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Prisoners' belongings
+  concept: A dusty storeroom with tall shelves of prisoners' shoes, hats, lutes and bundles, each with a little tag on a string.
+  ground: Dry dusty boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Rope workshop
+  concept: A very long vault where prisoners make rope, with ropes stretched from end to end over wooden frames.
+  ground: Floor covered with straw
+  cover: indoors
+  holds: [fight, curio]
+- name: Standing cells
+  concept: A curved wall with three floors of narrow barred niches, each just big enough for one person to stand in.
+  ground: Damp curved paving
+  cover: indoors
+  holds: [fight, curio]
+- name: Coal cellar
+  concept: A black cellar with hills of coal up to its roof, and an iron furnace glowing at the back.
+  ground: Flat black coal dust
+  cover: indoors
+  holds: [fight, curio]
+- name: Scratched cell
+  concept: A bare cell with its walls covered from top to bottom in scratched counting lines and little drawings.
+  ground: Old stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Torture chamber
+  concept: A big vaulted hall with a stretching rack, a spiked chair, a great wooden wheel and iron baskets of glowing coals.
+  ground: Dark stained flagstones
+  cover: indoors
+  holds: [fight, boss]
+  classic: torture chamber (tools and chains with nobody in it)
+- name: Secret court
+  concept: A round black hall with five high seats in a row, all looking down on one small stool in a ray of light.
+  ground: Polished black stone
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Giant's wooden leg
+  concept: A giant's wooden leg, standing as high as a person's chest, laced shut at the top, gold coins shining through a crack.
+  kind: thing
+  skills:
+  - [Tailoring, unpicks the tight leather lacing at the top, Work]
+  - [Roguery, "knows how prisoners hide their money, and finds the way in", Work]
+  holds: [gold]
+  rooms: ["Prisoners' belongings", Scratched cell]
+  after: The wooden leg stands there open at the top, with nothing in it.
+- name: Box on the rack
+  concept: A little locked box strapped to a big wooden stretching rack, as if somebody had tried to make it talk.
+  kind: thing
+  skills:
+  - [Athletics, turns the heavy wheel back until the straps go loose, Work]
+  - [Melee, cuts through all the straps with one blow, Attack]
+  holds: [loot box]
+  rooms: [Treadwheel hall, Coal cellar]
+  after: The rack is empty, with its straps hanging down.
+- name: Executioner who quit
+  concept: A huge orc woman in an executioner's black leather, sitting on the chopping block, her black hood torn off and thrown away.
+  kind: person
+  skills:
+  - [Leadership, tells her that such strong arms can also protect people, Talk]
+  - [Negotiation, offers her honest work for better pay, Talk]
+  holds: [recruit]
+  rooms: [Coal cellar, Key room, Crossing of passages]
+  after: She sits on the block with a broad grin and a packed travel bag on her knees.
+  classic: executioner who quit
+- name: False prisoner
+  concept: An elf man in prisoner's rags and shiny new boots, sitting on a stool and secretly writing down all he hears.
+  kind: person
+  skills:
+  - [Intimidation, points at his new boots and roars at him until he gives up, Angry]
+  - [Leadership, "tells him that real prisoners wear shackles, and he puts them on himself", Talk]
+  holds: [captive]
+  rooms: [Visiting room, Row of cells, Rope workshop]
+  after: He sits on the stool with a scowl, shackled hand and foot, his notebook on the floor.
+  classic: shackled hand and foot
+- name: Shackles for wizards
+  concept: A wooden stand with a pair of huge shackles made of glowing blue iron, which no magic can break.
+  kind: thing
+  skills:
+  - [Smithing, knocks out the rivets and takes the blue iron down, Work]
+  - [Alchemy, eats the rivets away with a drop of acid, Work]
+  holds: [material]
+  rooms: [Key room, "Prisoners' belongings"]
+  after: The wooden stand is empty, with a few loose rivets at its foot.
+- name: Rope wheel
+  concept: A big wooden wheel for twisting rope, with thick coils of new rope stacked on its frame.
+  kind: thing
+  skills:
+  - [Crafting, twists the last rope to its end and packs up all the coils, Work]
+  - [Tailoring, "binds the loose ends, so that no rope comes undone, and packs them up", Work]
+  holds: [goods]
+  rooms: [Rope workshop, Treadwheel hall]
+  after: The wheel and its frame stand empty, with one loose thread hanging down.
+- name: Ring among leeches
+  concept: A big glass jar of fat black leeches on a small table, with a diamond ring shining at the bottom.
+  kind: thing
+  skills:
+  - [Doctor, "knows how to handle leeches, and picks the ring out from between them", Work]
+  - [Nature, "knows that leeches flee from salt, and takes the ring out", Work]
+  holds: [valuable item]
+  rooms: ["Prisoners' belongings", Standing cells]
+  after: The leeches sit huddled together at the top of the jar, and the ring is gone.
+- name: Chicken over the coals
+  concept: A fat chicken roasting on two branding irons over an iron basket of glowing coals.
+  kind: thing
+  skills:
+  - [Cooking, "rubs it with herbs, roasts it crisp and carves it for everyone", "Work, then all Rest"]
+  - [Survival, turns it until it is done and shares it out, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Coal cellar, Key room]
+  after: Only clean bones lie on the irons, over cold grey ashes.
+- name: Old man with a spoon
+  concept: A prisoner with a beard down to his knees, digging into a high heap of rubble with a bent spoon.
+  kind: person
+  skills:
+  - [Mining, "digs the last piece with him, and his tunnel comes out behind the guards", Work]
+  - [Magic, "blasts through the last piece, and his tunnel comes out behind the guards", Attack]
+  holds: [next fight easier]
+  rooms: [Scratched cell, Standing cells]
+  after: He stands there beaming with his spoon held high, beside a round tunnel right through the rubble.
+- name: Leaking acid barrel
+  concept: A lead barrel on a wooden stand, with green acid dripping and smoking from a crack in its side.
+  kind: thing
+  skills:
+  - [Alchemy, "stirs a paste that hardens in acid, and closes the crack", Work]
+  - [Crafting, presses a lump of soft lead into the crack, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Prisoners' belongings", Crossing of passages]
+  after: The crack is closed with a thick grey lump, and nothing drips or smokes any more.
+- name: Prisoner with tin bowls
+  concept: A hungry prisoner sitting on a crate, banging two tin bowls together so loudly that all the guards will come.
+  kind: person
+  skills:
+  - [Cooking, fills both his bowls with hot stew, Work]
+  - [Artistry, "acts out a funny story for him, and he forgets to bang", Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Visiting room, Standing cells]
+  after: He sits on the crate quiet and smiling, with both bowls in his lap.
+- name: Ogre with a nail
+  concept: A huge ogre with an iron chain on his leg, roaring with raised fists, a long rusty nail in his foot.
+  kind: person
+  skills:
+  - [Doctor, pulls the nail out and treats the sore foot, Work]
+  - [Smithing, pulls the nail out with long pincers, Work]
+  holds: ["danger: one injury"]
+  rooms: [Treadwheel hall, Scratched cell]
+  after: He sits there wiggling his toes with a happy smile, the rusty nail beside him.
+- name: Door with nine bolts
+  concept: A thick wooden door in its stone frame, held shut by nine iron bolts that all end in one big lock.
+  kind: thing
+  skills:
+  - [Roguery, "picks the big lock, and all nine bolts slide back", Work]
+  - [Melee, knocks the big lock off with one heavy blow, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Crossing of passages, Rope workshop, Row of cells]
+  after: The door stands wide open, with the big lock lying on the ground.

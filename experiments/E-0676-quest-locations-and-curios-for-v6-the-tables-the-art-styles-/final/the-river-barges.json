@@ -1,0 +1,460 @@
+{
+ "location": "The river barges",
+ "enemy": "Ensorcelled thralls",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "River landing",
+   "concept": "A stone landing with golden mooring posts and purple flags, and a long golden barge lying in the river behind it.",
+   "ground": "Flat grey stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Towpath",
+   "concept": "A green riverbank with thick ropes tied to wooden posts, and a line of golden barges out on the slow brown river.",
+   "ground": "A trodden mud path",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Barge bow",
+   "concept": "The open front deck of a barge, with a giant golden swan's neck rising at its tip and the wide river ahead.",
+   "ground": "Shining deck planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rowing deck",
+   "concept": "A long deck with rows of empty benches and golden oars on both sides, under a striped purple awning.",
+   "ground": "Worn deck planks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "rowing deck"
+  },
+  {
+   "name": "Thralls' sleeping hold",
+   "concept": "A low dark hold below deck with three rows of identical hammocks, a folded grey blanket on each one.",
+   "ground": "Damp tarred boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Silk hold",
+   "concept": "A deep ship's hold with curved ribs like a whale, stacked to the roof with rolls of silk in every colour.",
+   "ground": "Clean dry boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Kitchen barge",
+   "concept": "A broad flat barge with brick ovens, smoking chimneys and rows of hanging fish under a roof of reeds.",
+   "ground": "Brick paving",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Silk cabin",
+   "concept": "A narrow cabin with walls of purple silk, a row of round windows and little golden stars on its ceiling.",
+   "ground": "A soft purple carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Floating garden",
+   "concept": "A barge made into a garden, with a white summer house, lemon trees in tubs and a railing above the water.",
+   "ground": "A small mown lawn",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Steering deck",
+   "concept": "A high deck at the back of a barge, with a golden steering wheel twice as tall as a man and the river behind it.",
+   "ground": "Polished red planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Banquet barge",
+   "concept": "A barge as wide as a town square, with long laid tables, golden chairs and a purple silk roof on tall poles.",
+   "ground": "Broad white planks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Master's barge",
+   "concept": "A golden barge like a floating palace, five decks high, with threads of light running from its towers to all the other barges.",
+   "ground": "Golden deck planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Crab on a gold chest",
+   "concept": "A huge red river crab sitting on top of a small open chest full of gold coins, its claws raised.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches its shell with a long stick until it folds its claws",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "shows it a cooking pot, and it gives up the gold at once",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "River landing",
+    "Silk hold"
+   ],
+   "after": "The crab sits in the empty chest with its claws tucked in."
+  },
+  {
+   "name": "Pelican with a box",
+   "concept": "A huge white pelican standing on a wooden post, with a small iron box stuck in the pouch of its beak.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "tickles its throat until it opens its beak",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "trades it a crispy fried fish for the box",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Barge bow",
+    "Kitchen barge"
+   ],
+   "after": "The pelican stands on its post with a flat, empty beak and closed eyes, very content."
+  },
+  {
+   "name": "Runaway thrall",
+   "concept": "A catfolk woman peeping out of a big round basket, its lid on her head like a hat, a dark silver collar around her neck.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the collar off with pincers",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "offers her good pay and a new life, and she pulls the dead collar off",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Thralls' sleeping hold",
+    "Kitchen barge"
+   ],
+   "after": "She stands up in the basket with a bare neck and a cheeky grin, holding the lid like a shield.",
+   "classic": "runaway thrall"
+  },
+  {
+   "name": "Drum master",
+   "concept": "A broad-shouldered orc woman in purple and gold, resting her drumsticks on the great drum that sets the pace for the rowers.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "drops the drum over her, so that she is stuck, and ropes her hands",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars until she climbs into the drum herself and holds out her hands",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Rowing deck",
+    "Barge bow"
+   ],
+   "after": "She stands stuck in her own drum up to her armpits, her hands roped together in front of her, and snorts."
+  },
+  {
+   "name": "Giant river mussel",
+   "concept": "A black mussel as big as a chest in a wooden tub, a little open, with purple pearls shining inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "slides a knife in at the right place and opens it",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "drips strong vinegar on it until it opens",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Towpath",
+    "River landing"
+   ],
+   "after": "The mussel is wide open and empty in its tub."
+  },
+  {
+   "name": "Silk bales",
+   "concept": "A stack of five fat bales of shining silk in purple, blue and gold, tied up with cord.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "feels for the finest silk and rolls it up without a crease",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "ties the bales to poles, so that two can carry them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Silk hold",
+    "River landing"
+   ],
+   "after": "Only a loose cord and one scrap of silk are left where the bales stood.",
+   "classic": "silk bales"
+  },
+  {
+   "name": "Golden clockwork bird",
+   "concept": "A golden clockwork bird with emerald eyes in a tall standing cage, singing a song that makes everybody sleepy.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "whistles its song backwards until it falls silent",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "reaches in with a thin tool and stops its little wheels",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Silk cabin",
+    "Floating garden",
+    "Steering deck"
+   ],
+   "after": "The cage door is open, and the perch inside is empty."
+  },
+  {
+   "name": "Soft bed",
+   "concept": "A big soft bed with four golden posts, purple silk curtains and a mountain of white pillows.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "shakes up the pillows and tucks everyone in",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "puts the wounded to bed and sees to every scratch",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Silk cabin",
+    "Floating garden"
+   ],
+   "after": "The bed is rumpled and empty, with pillows and feathers everywhere on it.",
+   "classic": "soft bed"
+  },
+  {
+   "name": "Speaking trumpet",
+   "concept": "A brass speaking trumpet as long as a person on a wooden stand, through which the master gives the thralls their orders.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "orders all thralls to bed in the master's voice, then plugs it with a boot",
+     "Work"
+    ],
+    [
+     "Lore",
+     "speaks the words that make thralls tired, then plugs it with a boot",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Steering deck",
+    "Rowing deck"
+   ],
+   "after": "The trumpet stands there with an old boot stuffed into its mouth."
+  },
+  {
+   "name": "Barrel of mosquitoes",
+   "concept": "A barrel of green, stinking water under a thick cloud of mosquitoes as big as sparrows.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "drives them away with the smoke of bitter herbs",
+     "Work"
+    ],
+    [
+     "Magic",
+     "blows the whole cloud away with a gust of wind",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Thralls' sleeping hold",
+    "Towpath"
+   ],
+   "after": "The barrel of green water stands there with not one mosquito over it."
+  },
+  {
+   "name": "Pet crocodile",
+   "concept": "A fat crocodile with a silver collar lying on a purple velvet cushion, its long jaws wide open.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Survival",
+     "throws a rope around its jaws and ties them shut, as hunters do",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "jumps on its back, presses its jaws together and ties them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Floating garden",
+    "Barge bow"
+   ],
+   "after": "It lies on its cushion with its jaws tied shut with a big bow of rope, and looks insulted."
+  },
+  {
+   "name": "Purple signal lamp",
+   "concept": "A big ship's lamp on an iron post, flashing bright purple light to call the guards of the next barge.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots out the light",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "puts out the light with a bolt of magic through the glass",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Steering deck",
+    "Barge bow"
+   ],
+   "after": "The lamp is dark, with a round hole in its glass."
+  },
+  {
+   "name": "Raised gangplank",
+   "concept": "A broad wooden gangplank pulled up steeply on ropes between two tall posts, so that nobody can walk over it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots through both ropes",
+     "Attack"
+    ],
+    [
+     "Melee",
+     "chops through both ropes",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "River landing",
+    "Towpath",
+    "Rowing deck"
+   ],
+   "after": "The gangplank lies flat between its posts, with the cut ropes beside it."
+  }
+ ]
+}

@@ -1,0 +1,459 @@
+{
+ "location": "The road of shrines",
+ "enemy": "Inquisitors",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "Saints' arch",
+   "concept": "A plain stone arch between two tall stone saints, with a steep road behind it climbing into the fog.",
+   "ground": "Flat grey gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Candle shrine",
+   "concept": "A little stone shrine with a slate roof under a wall of wet rock, crowded with burning candles and dried flowers.",
+   "ground": "Smooth wet stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "roadside shrine"
+  },
+  {
+   "name": "Cage bend",
+   "concept": "A sharp bend in the road, with a row of empty iron cages hanging on long beams over the foggy drop.",
+   "ground": "A broad rocky road",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Penitents' stairs",
+   "concept": "A very steep stone stairway straight up the mountain, every step worn hollow by the knees of the penitents.",
+   "ground": "A flat stone landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Spring shrine",
+   "concept": "A mossy shrine around a mountain spring, its water pouring from a stone lion's mouth into a long trough.",
+   "ground": "Mossy flagstones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pilgrims' hut",
+   "concept": "A long, low timber hut with straw beds on two levels, a tiny window and rows of pegs for wet cloaks.",
+   "ground": "Rough floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Chapel bridge",
+   "concept": "A high stone bridge with a tiny chapel on its middle arch, its far end lost in the fog.",
+   "ground": "A paved stone landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rock chapel",
+   "concept": "A chapel cut deep into the mountain, with rough square pillars and one round window full of white fog.",
+   "ground": "Uneven chiselled stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Slope of little bells",
+   "concept": "A bare grassy slope with hundreds of little bronze bells hanging on low wooden frames, row behind row into the fog.",
+   "ground": "Thin mountain grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Skull shrine",
+   "concept": "A long open niche in the rock, with shelf above shelf of clean white skulls, each with flowers painted on its forehead.",
+   "ground": "Swept rock floor",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Kneeling giant",
+   "concept": "A hooded giant carved out of the whole mountainside, kneeling with folded hands as big as houses.",
+   "ground": "A wide stone terrace",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Church above the clouds",
+   "concept": "A small white church on the bare peak, with a huge bell in an open tower and a sea of clouds below.",
+   "ground": "Flat bare rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Rack of golden hands",
+   "concept": "A wooden rack where healed pilgrims have hung up little golden hands, feet and hearts on red ribbons.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "tells the gold from the painted tin and takes all the gold",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "unpicks the tight ribbons one by one",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Candle shrine",
+    "Rock chapel"
+   ],
+   "after": "Only loose red ribbons and two grey tin hearts hang on the rack."
+  },
+  {
+   "name": "Penitent with a stone basket",
+   "concept": "A silent man in a grey hood, kneeling under a huge basket of stones, with a small locked box on top of them.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "lifts the heavy basket off his back",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "tells him that his sins are forgiven",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Penitents' stairs",
+    "Saints' arch"
+   ],
+   "after": "He kneels with a straight back, the basket of stones beside him and the box gone."
+  },
+  {
+   "name": "Man in a hanging cage",
+   "concept": "An elf man in a torn red coat, sitting in an iron cage that hangs low from a thick wooden post.",
+   "kind": "person",
+   "skills": [
+    [
+     "Crafting",
+     "takes the door of the cage off its hinges",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the rusty old lock off the door",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Cage bend",
+    "Slope of little bells"
+   ],
+   "after": "The cage hangs open and empty, and he stands beside it, bowing deeply with a big smile.",
+   "classic": "prisoner in a cage"
+  },
+  {
+   "name": "False stone saint",
+   "concept": "A catfolk woman painted white like a statue, with a halo of bent wire, standing on a stone block with a bowl for coins.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "knows all the saints by name, and tells her that she is none of them",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers the statue a gold coin, and ties its hands when it reaches out for it",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Spring shrine",
+    "Saints' arch"
+   ],
+   "after": "She sits on the block with a crooked halo and a sulky face, her wrists roped and a big goat bell around her neck."
+  },
+  {
+   "name": "Saint with a blue flower",
+   "concept": "A weathered stone saint with a glowing blue flower growing out of its open hands.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "lifts the flower out with all its roots",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "knows this rare healing flower and cuts it so that it keeps",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Spring shrine",
+    "Candle shrine"
+   ],
+   "after": "The stone hands are empty except for a little earth."
+  },
+  {
+   "name": "Cart of wooden saints",
+   "concept": "A handcart packed with little painted wooden saints for pilgrims to buy.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "paints on the missing faces and packs them all up",
+     "Work"
+    ],
+    [
+     "Survival",
+     "packs them in dry moss, so that none breaks on the road",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Saints' arch",
+    "Pilgrims' hut"
+   ],
+   "after": "The cart is empty except for one little saint without a head."
+  },
+  {
+   "name": "Sooty holy picture",
+   "concept": "An old holy picture in a carved frame on a wooden stand, black with candle soot, with gold shining through.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "cleans off the soot with spirits and takes out the golden picture",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "sees the hand of a master under the soot and takes the picture out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Rock chapel",
+    "Skull shrine"
+   ],
+   "after": "The carved frame stands empty on its stand."
+  },
+  {
+   "name": "Wandering monk",
+   "concept": "A cheerful monk with a big bag of medicine, resting on a milestone and rubbing his sore feet.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "makes him a hot soup, and he gladly treats everyone's wounds",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "says the evening prayer with him, and he blesses and heals everyone",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Pilgrims' hut",
+    "Chapel bridge"
+   ],
+   "after": "He sits on the milestone, waving and content, his medicine bag empty beside him.",
+   "classic": "wandering monk"
+  },
+  {
+   "name": "Signpost with many arms",
+   "concept": "A crooked wooden signpost with eight arms pointing in all directions.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "turns the arms, so that half of the inquisitors march the wrong way",
+     "Work"
+    ],
+    [
+     "Survival",
+     "works out which way the inquisitors will come, and turns the arms to mislead them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Cage bend",
+    "Chapel bridge",
+    "Slope of little bells"
+   ],
+   "after": "All eight arms of the signpost point the same way."
+  },
+  {
+   "name": "Crackling iron saint",
+   "concept": "An iron saint with a raised sword, blue lightning jumping all over it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "draws all the lightning out of it",
+     "Attack"
+    ],
+    [
+     "Smithing",
+     "leads the lightning into the ground with an iron chain",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Penitents' stairs",
+    "Slope of little bells"
+   ],
+   "after": "The iron saint stands there dull and quiet, without a single spark."
+  },
+  {
+   "name": "Guard with a giant horn",
+   "concept": "A mountain guard sitting with puffed cheeks behind a wooden horn as long as a cart, a bowl of dumplings beside him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "sneaks up and stuffs a dumpling into the horn",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at him to stuff the horn with his own dumpling",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Chapel bridge",
+    "Penitents' stairs"
+   ],
+   "after": "He sits there and shrugs, with a big dumpling stuck in the end of his horn."
+  },
+  {
+   "name": "Giant raven",
+   "concept": "A black raven as big as a person, perched on a broken iron cage with its sharp beak wide open.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Ranged",
+     "sends an arrow close past its beak, and it flies away",
+     "Attack"
+    ],
+    [
+     "Animal Handling",
+     "throws a shiny button far away, and it flies after it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Cage bend",
+    "Skull shrine"
+   ],
+   "after": "The broken cage stands there bare, with a few black feathers on it."
+  },
+  {
+   "name": "Fallen stone saint",
+   "concept": "A giant stone saint that has fallen over and lies on its side across the whole road.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "drives wedges into the stone until it splits",
+     "Work"
+    ],
+    [
+     "Melee",
+     "breaks it in two with a great hammer",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Penitents' stairs",
+    "Candle shrine",
+    "Skull shrine"
+   ],
+   "after": "The saint lies broken in two, with a wide path between the pieces."
+  }
+ ]
+}

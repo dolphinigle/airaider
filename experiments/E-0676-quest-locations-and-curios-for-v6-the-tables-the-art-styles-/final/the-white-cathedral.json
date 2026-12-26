@@ -1,0 +1,460 @@
+{
+ "location": "The white cathedral",
+ "enemy": "Inquisitors",
+ "land": "Sanctum",
+ "rooms": [
+  {
+   "name": "White front steps",
+   "concept": "Very wide white steps leading up to a bare white cathedral front with two square towers and one huge door.",
+   "ground": "Smooth white paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "White cloister",
+   "concept": "A square of plain white arches around a lawn with a single perfectly round tree.",
+   "ground": "Pale stone slabs",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hand-washing hall",
+   "concept": "A bright white hall with a long row of stone basins, silver taps and folded towels, for washing before prayer.",
+   "ground": "Wet white tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tall window aisle",
+   "concept": "A narrow, immensely high aisle with one row of tall clear windows, throwing long stripes of sunlight.",
+   "ground": "Pale sunlit stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ironing room",
+   "concept": "A long bright room with twenty ironing tables one behind the other, and white robes hanging high above them on ropes.",
+   "ground": "Light wooden boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Row of confession boxes",
+   "concept": "A long white wall with a row of dark carved confession boxes in front of it, a small red lamp on each.",
+   "ground": "Cold white marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Choir practice room",
+   "concept": "A round white room with steep wooden steps for a choir, and lines of music painted across its whole curved wall.",
+   "ground": "Creaking pale floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bishop's secret parlour",
+   "concept": "A small, very rich red room with golden mirrors, soft sofas and a table of cakes, hidden behind a plain white door.",
+   "ground": "Thick golden carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "White coffin cellar",
+   "concept": "A low white vault with straight rows of plain white stone coffins, all exactly alike.",
+   "ground": "Swept white stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cathedral roof beams",
+   "concept": "The huge dark space under the cathedral roof, a forest of old beams with thin rays of light between them.",
+   "ground": "Dusty wide planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great white church",
+   "concept": "A white church so long that its end is hazy, with hundreds of plain benches between two rows of tall pillars.",
+   "ground": "White marble slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "church"
+  },
+  {
+   "name": "Altar of the white judge",
+   "concept": "A high half-round of clear windows around a giant white statue of a hooded judge with a stone sword.",
+   "ground": "Polished white stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Angel with a money box",
+   "concept": "A white marble angel holding out a big iron donation box, with gold coins shining behind its bars.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "picks the lock at the back of the box",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "takes out the screws, so that the barred front opens",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "White front steps",
+    "Tall window aisle"
+   ],
+   "after": "The angel holds out the open box with nothing in it.",
+   "classic": "donation box"
+  },
+  {
+   "name": "Sleeping bishop",
+   "concept": "A bishop in white and gold, snoring in an armchair with his feet up on a small locked box.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "sews a cushion of the same height and puts it under his feet instead",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "creeps up and swaps the box for a cushion",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Bishop's secret parlour",
+    "Row of confession boxes"
+   ],
+   "after": "He snores on in the armchair with his feet up on a soft cushion."
+  },
+  {
+   "name": "Orc with a tiny brush",
+   "concept": "A huge orc man in a white novice's robe, on his knees beside a bucket, scrubbing the floor with a tiny brush.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him that such strength is made for greater things",
+     "Talk"
+    ],
+    [
+     "Alchemy",
+     "mixes him a soap that cleans the whole floor at once, and he is free to go",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Hand-washing hall",
+    "Tall window aisle"
+   ],
+   "after": "He sits on the upturned bucket and laughs, the tiny brush broken in two."
+  },
+  {
+   "name": "Traitor with a raven",
+   "concept": "A knight in a white cloak beside a wooden pillory, secretly tying a letter to the leg of a black raven.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars that everybody will hear of the letter, and he gives himself up",
+     "Angry"
+    ],
+    [
+     "Melee",
+     "beats him in a short fight and locks him in",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "White cloister",
+    "White front steps"
+   ],
+   "after": "He stands locked in the pillory by his neck and wrists, with the raven sitting on top of it.",
+   "classic": "traitor; pillory"
+  },
+  {
+   "name": "Cracked silver bell",
+   "concept": "A big bell of pure silver with a long crack in it, standing on two thick wooden beams.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the bell into pieces along its crack",
+     "Work"
+    ],
+    [
+     "Mining",
+     "splits it with wedges and a heavy hammer",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Cathedral roof beams",
+    "Choir practice room"
+   ],
+   "after": "Only the two beams are left, with a few silver splinters on them."
+  },
+  {
+   "name": "Mountain of white robes",
+   "concept": "A long ironing table that bends under a mountain of clean white robes and sheets.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "folds the robes flat and sews them into bundles",
+     "Work"
+    ],
+    [
+     "Nature",
+     "dries the damp ones with a warm wind and packs them up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Ironing room",
+    "Hand-washing hall"
+   ],
+   "after": "The ironing table stands bare and straight."
+  },
+  {
+   "name": "Golden sun on a pillar",
+   "concept": "A golden sun with long rays on a marble pillar, so bright that nobody can look straight at it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "dims its light with a spell and takes it down",
+     "Attack"
+    ],
+    [
+     "Crafting",
+     "unscrews it with both eyes shut",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Choir practice room",
+    "Cathedral roof beams"
+   ],
+   "after": "The marble pillar is bare, and the bright light is gone."
+  },
+  {
+   "name": "Holy water font",
+   "concept": "A round marble font full of clear, softly shining water, held up by three carved white lions.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "blesses everyone with the water, and their wounds close",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "washes everyone's wounds with the water and binds them",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "White cloister",
+    "Row of confession boxes"
+   ],
+   "after": "The three white lions hold up a dry, empty font.",
+   "classic": "holy water font"
+  },
+  {
+   "name": "Sermon book",
+   "concept": "An open sermon book on a tall reading stand, with a pen, ink and a stack of empty pages beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "adds a hundred learned pages, so that half of the knights will fall asleep in church",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "adds a hundred pages of dull verse, so that half of the knights will fall asleep in church",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Choir practice room",
+    "Ironing room"
+   ],
+   "after": "The book is four times as thick, and its new pages hang down to the ground."
+  },
+  {
+   "name": "Saint with burning eyes",
+   "concept": "A white stone saint with hot rays of white light shooting out of both eyes.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews a thick blindfold and ties it around its head",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "climbs up its back and ties a thick cloth over its eyes",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Tall window aisle",
+    "White coffin cellar"
+   ],
+   "after": "The saint stands there with a thick black cloth tied over its eyes, and no light comes out."
+  },
+  {
+   "name": "Praying knight",
+   "concept": "A woman in white armour, kneeling with folded hands, a golden light growing around her with every word she prays.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "whistles a silly song until she forgets her words",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "asks her for the way again and again until she forgets her words",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Row of confession boxes",
+    "White coffin cellar",
+    "White cloister"
+   ],
+   "after": "She kneels there scratching her head, without any light around her."
+  },
+  {
+   "name": "Nun with a ruler",
+   "concept": "A strict nun with a raised wooden ruler, waiting to hit the fingers of anybody who has dirty hands.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "scrubs everyone's hands and nails clean and shows them to her",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "makes the squad stand in a neat row like good novices",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Hand-washing hall",
+    "Ironing room"
+   ],
+   "after": "She nods with a small smile, the ruler tucked under her arm."
+  },
+  {
+   "name": "Door of twelve saints",
+   "concept": "A tall bronze double door in its frame, with twelve little saints on it that can be turned, three of them upside down.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows how each saint must stand, turns them, and the door opens",
+     "Work"
+    ],
+    [
+     "Melee",
+     "rams the door open with a heavy blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "White front steps",
+    "Bishop's secret parlour",
+    "White cloister"
+   ],
+   "after": "Both wings of the bronze door stand wide open."
+  }
+ ]
+}

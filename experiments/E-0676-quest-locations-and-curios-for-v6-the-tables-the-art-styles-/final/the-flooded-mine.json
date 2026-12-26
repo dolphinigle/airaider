@@ -1,0 +1,465 @@
+{
+ "location": "The flooded mine",
+ "enemy": "Ghosts",
+ "land": "Caves",
+ "rooms": [
+  {
+   "name": "Mine yard",
+   "concept": "A bare hillside with a high wooden lifting tower and a black tunnel mouth, into which rusty rails run.",
+   "ground": "Gravel and coal dust",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rail tunnel",
+   "concept": "A long low tunnel with rusty rails and leaning props, and a line of old lamps burning with pale blue light.",
+   "ground": "Trodden flat rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hanging clothes room",
+   "concept": "A high room where the coats, trousers and boots of a hundred miners hang from the roof on long chains.",
+   "ground": "Wet stone tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Collapsed tunnel",
+   "concept": "A wide tunnel that ends in a slope of fallen rock, with snapped beams sticking out of it.",
+   "ground": "Dusty flat stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "collapsed tunnel"
+  },
+  {
+   "name": "Ladder shaft",
+   "concept": "A deep square shaft with rotten ladders climbing from landing to landing, up to a tiny spot of daylight.",
+   "ground": "A broad plank landing",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Boat tunnel",
+   "concept": "A straight brick tunnel with black water along it like a canal, and a row of small rowing boats tied to its wall.",
+   "ground": "A wet stone bank",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Flooded hall",
+   "concept": "A wide mined-out hall standing in black water, with thick rock pillars and ladders that lead down under the water.",
+   "ground": "A dry rock ledge",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "flooded hall"
+  },
+  {
+   "name": "Great water wheel",
+   "concept": "A tall dark cave filled by a wooden water wheel as high as a house, standing still, with moss hanging from it.",
+   "ground": "Slippery planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Miners' chapel",
+   "concept": "A small chapel cut into white rock, with a stone saint, burning candles and dead miners' lamps in a row.",
+   "ground": "Smooth white rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Silver vein cave",
+   "concept": "A high black cave with a vein of bright silver running across its wall like lightning, wooden scaffolding in front of it.",
+   "ground": "Rough black rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black lake",
+   "concept": "A huge cave with a still black lake, on which dozens of small lanterns float without any boats.",
+   "ground": "A flat stony shore",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Glowing pit",
+   "concept": "An enormous round pit with ropes, buckets and ladders hanging down into the pale blue glow at its bottom.",
+   "ground": "A broad rock edge",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Rusty ore crusher",
+   "concept": "A rusty iron ore crusher with a big wheel on its side, a fat lump of gold stuck between its jaws.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "loosens the bolts of the jaws and pulls them apart",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "turns the stuck wheel backwards with both arms",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Mine yard",
+    "Silver vein cave"
+   ],
+   "after": "The iron jaws stand wide open, and the lump of gold is gone."
+  },
+  {
+   "name": "Ghost miner at lunch",
+   "concept": "A see-through miner sitting on a small iron box, eating a see-through sandwich.",
+   "kind": "person",
+   "skills": [
+    [
+     "Crafting",
+     "builds him a better seat out of an old barrel",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "talks him into swapping his hard box for a barrel",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Rail tunnel",
+    "Hanging clothes room"
+   ],
+   "after": "He sits eating on an old barrel, and the iron box is gone."
+  },
+  {
+   "name": "Woman in a well",
+   "concept": "A round stone well with a broken winch, a soaking wet catfolk woman holding on to its edge with both hands.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "grabs her by both arms and pulls her out",
+     "Work"
+    ],
+    [
+     "Survival",
+     "lets down a rope with loops in it for her feet",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Ladder shaft",
+    "Flooded hall"
+   ],
+   "after": "She sits on the edge of the well, laughing and pouring the water out of her boot.",
+   "classic": "person in a pit or well"
+  },
+  {
+   "name": "Greedy mine boss",
+   "concept": "A big orc man in a fine waistcoat, sitting on a keg and writing down how long the ghosts have worked for him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "sneaks up and snaps the irons shut before he looks up",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at him to put the irons on himself",
+     "Angry"
+    ],
+    [
+     "Leadership",
+     "plays the king's inspector and orders him into irons",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Silver vein cave",
+    "Mine yard"
+   ],
+   "after": "He sits on the keg with a sour face, his wrists in irons and a heavy iron ball chained to his ankle."
+  },
+  {
+   "name": "Crystal mine cart",
+   "concept": "A rusty mine cart overgrown from its wheels to its rim with long turquoise crystals.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "taps the crystals off at the root",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "loosens the crystals with a few drops of acid",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Rail tunnel",
+    "Flooded hall"
+   ],
+   "after": "The cart is bare and rusty, with only a few pale stumps on it."
+  },
+  {
+   "name": "Heap of coal",
+   "concept": "A shining black heap of coal as high as a person, with a broad shovel stuck in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "picks out the hard coal that every forge needs and fills it into sacks",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "knows which coal burns without smoke and fills it into sacks",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Mine yard",
+    "Great water wheel"
+   ],
+   "after": "Only a flat layer of black dust is left, with the shovel lying on it."
+  },
+  {
+   "name": "Pump with a ruby",
+   "concept": "An old brass water pump with a long handle, a ruby as big as a fist in the middle of its wheel.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows such pumps and turns the hidden screw that holds the ruby",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "works the ruby out with a thin blade",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Flooded hall",
+    "Great water wheel"
+   ],
+   "after": "There is only a round empty hole in the middle of the wheel."
+  },
+  {
+   "name": "Miners' shower",
+   "concept": "A wooden shower with a tin bucket full of holes at the top, a pull chain and a tank of steaming water.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "washes the dust out of everyone's wounds and bandages them",
+     "Work, then all Rest"
+    ],
+    [
+     "Crafting",
+     "mends the pull chain, and everyone has a hot shower",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Hanging clothes room",
+    "Great water wheel"
+   ],
+   "after": "The last drops fall from the tin bucket, and the tank has stopped steaming."
+  },
+  {
+   "name": "Rack of miners' helmets",
+   "concept": "A wooden rack with a row of dented iron helmets, each with a stump of candle on its front.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews in new padding and straps, and everyone gets a helmet that fits",
+     "Work"
+    ],
+    [
+     "Survival",
+     "puts a new candle on each, so that everyone sees the ghosts coming",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Hanging clothes room",
+    "Miners' chapel"
+   ],
+   "after": "The rack is empty."
+  },
+  {
+   "name": "Cracked water gate",
+   "concept": "A high gate of planks between two posts, bulging and cracked, with black water spraying out between the boards.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "props it up with beams, as miners do",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "nails new boards and two beams across it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Boat tunnel",
+    "Great water wheel"
+   ],
+   "after": "Two thick beams press against the planks, and not one drop comes through."
+  },
+  {
+   "name": "Ghost canary",
+   "concept": "A see-through yellow canary in a cage on a tall post, its beak wide open to sing the alarm.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "puts a cloth over the cage, so that it thinks it is night",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "sews a thick cover that fits the cage tightly",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Rail tunnel",
+    "Ladder shaft",
+    "Miners' chapel"
+   ],
+   "after": "A thick cloth covers the whole cage, and no sound comes out of it."
+  },
+  {
+   "name": "Ghost with a hammer",
+   "concept": "A see-through miner beside a rock, his great hammer raised, waiting for somebody to hold the chisel for him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "holds the chisel with long tongs, as a smith would",
+     "Work"
+    ],
+    [
+     "Melee",
+     "borrows the hammer and drives the chisel in with one blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Collapsed tunnel",
+    "Silver vein cave"
+   ],
+   "after": "He leans on his hammer and wipes his forehead, the chisel deep inside the rock."
+  },
+  {
+   "name": "Cave-in with a hand cart",
+   "concept": "A heap of fallen rocks as high as two people, blocking the way, with an empty wooden hand cart in front of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks up the rocks and loads them onto the cart",
+     "Work"
+    ],
+    [
+     "Magic",
+     "lifts the rocks onto the cart with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Boat tunnel",
+    "Collapsed tunnel",
+    "Rail tunnel"
+   ],
+   "after": "A path leads through the middle of the rocks, and the hand cart is full of stones.",
+   "classic": "cave-in with a hand cart"
+  }
+ ]
+}

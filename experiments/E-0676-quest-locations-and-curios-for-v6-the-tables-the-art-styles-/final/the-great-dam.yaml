@@ -34,7 +34,7 @@ rooms:
   cover: half covered
   holds: [fight, curio]
 - name: Pump hall
-  concept: A long bright hall of white tiles, with a row of brass pumps as big as elephants under tall arched windows.
+  concept: A long bright hall of white tiles, with a row of brass pumps as big as wagons under tall arched windows.
   ground: Clean checkered tiles
   cover: indoors
   holds: [fight, curio]
@@ -88,7 +88,7 @@ curios:
   kind: person
   skills:
   - [Smithing, "loosens the rusted screws at his neck", Work]
-  - [Athletics, "holds him down with one foot and pulls the helmet off", Work]
+  - [Athletics, "braces one foot against the crate and pulls the helmet off", Work]
   holds: [recruit]
   rooms: [Lake landing, Sluice gates]
   after: He sits on the crate with a red, laughing face and wild hair, the brass helmet in his lap.

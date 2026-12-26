@@ -1,0 +1,186 @@
+location: The goblin caves
+enemy: Greenskins
+land: Caves
+rooms:
+- name: Grinning cave mouth
+  concept: A wide cave mouth in a green hill, with pointed white boards around it like teeth and two round lanterns like eyes.
+  ground: Trodden grass
+  cover: outdoors
+  holds: [fight, curio]
+  classic: cave mouth
+- name: Tunnel of stolen shoes
+  concept: A low winding tunnel lit by candle ends, with hundreds of stolen shoes nailed to its walls.
+  ground: Packed brown earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Underground village
+  concept: A wide cave with small round doors all over its walls, yellow light in tiny windows, and ladders between them.
+  ground: Smooth dry clay
+  cover: indoors
+  holds: [fight, curio]
+  classic: underground village
+- name: Rope bridge shaft
+  concept: A deep round shaft crossed by sagging rope bridges, one above another, with lanterns hanging from them.
+  ground: A wide earth ledge
+  cover: indoors
+  holds: [fight, curio]
+- name: Goblin soup cave
+  concept: A steaming cave with a long crooked table, a hundred different bowls and a soup kettle as big as a cart.
+  ground: Sticky stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Starry cave lake
+  concept: A still black lake in a low cave, with thousands of blue glow worms shining on its roof like stars.
+  ground: A flat pebble shore
+  cover: indoors
+  holds: [fight, curio]
+- name: Wall of sleeping holes
+  concept: A high earth wall full of small round sleeping holes like a honeycomb, each with a patched blanket and a candle.
+  ground: Trodden straw
+  cover: indoors
+  holds: [fight, curio]
+- name: Rat racing cave
+  concept: A cave with a little oval racetrack behind a plank fence, crooked benches around it and painted rats on flags.
+  ground: Sand and sawdust
+  cover: indoors
+  holds: [fight, curio]
+- name: Crooked goblin mine
+  concept: A freshly dug tunnel held up by table legs, broomsticks and bedposts, with buckets of earth along its sides.
+  ground: Flat dug earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Smoke hole cave
+  concept: A high round cave with a hole in its roof, and one beam of daylight falling through smoke on racks of sausages.
+  ground: Ashes and dry earth
+  cover: half covered
+  holds: [fight, curio]
+- name: Throne of stolen chairs
+  concept: A round cave with fifty stolen chairs stacked up to the roof as a throne, and a long red carpet leading to it.
+  ground: A trodden red carpet
+  cover: indoors
+  holds: [fight, boss]
+- name: Hall under the oak
+  concept: An enormous cave under an old oak, whose roots come down like pillars, hung with stolen lamps of every kind.
+  ground: Broad flat earth
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Goblin with loot sack
+  concept: A small goblin bent under a sack three times his size, with gold coins falling out of a hole in it.
+  kind: person
+  skills:
+  - [Intimidation, "roars, and he lets go of the sack", Angry]
+  - [Magic, makes the sack so light that it floats out of his hands, Attack]
+  holds: [gold]
+  rooms: [Tunnel of stolen shoes, Crooked goblin mine]
+  after: He stands up straight with empty hands and a very surprised face, and the sack is gone.
+  classic: goblin with a loot sack
+- name: Goblins' tug of war
+  concept: Two angry goblins pulling at a small locked box from both sides, their heels dug into the ground.
+  kind: person
+  skills:
+  - [Leadership, judges like a chief that neither of them may have it, Talk]
+  - [Negotiation, offers to hold the box while they talk it over, Talk]
+  holds: [loot box]
+  rooms: [Rat racing cave, Grinning cave mouth]
+  after: The two sit on the ground facing each other with empty hands, and the box is gone.
+- name: Wriggling sack
+  concept: A big wriggling sack closed with a chain and a padlock, two fine riding boots sticking out of a hole in it.
+  kind: thing
+  skills:
+  - [Roguery, picks the padlock, Work]
+  - [Smithing, breaks the chain with a hammer and chisel, Work]
+  holds: [recruit]
+  rooms: [Goblin soup cave, Tunnel of stolen shoes]
+  after: A laughing elf man with messy hair sits in the open sack, his arms stretched out.
+  classic: bag that wriggles
+- name: Orc foreman
+  concept: A muscular orc man with a whistle and a whip in his belt, sitting on a heap of rope ladders and counting on his fingers.
+  kind: person
+  skills:
+  - [Lore, "sets him a hard sum, and wraps him up while he counts", Talk]
+  - [Athletics, throws a rope ladder around him and pulls it tight, Work]
+  holds: [captive]
+  rooms: [Crooked goblin mine, Rope bridge shaft]
+  after: He sits wrapped in a rope ladder from his shoulders to his knees, his hands tied, still frowning at his fingers.
+- name: Shaggy cave troll
+  concept: A big troll sitting with tangled silver hair down to his feet, unable to see anything through it.
+  kind: person
+  skills:
+  - [Tailoring, cuts off the precious silver hair with big scissors, Work]
+  - [Artistry, gives him a fine new haircut and keeps the silver hair, Work]
+  holds: [material]
+  rooms: [Starry cave lake, Smoke hole cave]
+  after: He sits there with short neat hair and a beaming smile, looking around with two bright eyes.
+- name: Basket of stolen socks
+  concept: A basket as high as a person's chest, overflowing with stolen socks in every colour, and no two alike.
+  kind: thing
+  skills:
+  - [Tailoring, sorts them into pairs and darns the holes, Work]
+  - [Alchemy, boils them with soap powder until they smell of nothing, Work]
+  holds: [goods]
+  rooms: [Wall of sleeping holes, Smoke hole cave]
+  after: The basket is empty except for one striped sock with a big hole.
+- name: Goblin lady in pearls
+  concept: A vain goblin lady on a stool with a long string of real pearls, trying on a dead leaf as a hat.
+  kind: person
+  skills:
+  - [Artistry, "makes her a splendid feather hat, and she pays with the pearls", Work]
+  - [Negotiation, swaps the pearls for a hat with long feathers, Talk]
+  holds: [valuable item]
+  rooms: [Underground village, Rat racing cave]
+  after: She sits very proudly under a huge hat with feathers, and the pearls are gone.
+- name: Goblin medicine woman
+  concept: An old goblin woman behind three steaming pots of green ointment, holding out a full wooden spoon.
+  kind: person
+  skills:
+  - [Doctor, "helps her to put the ointment on everyone's wounds", Work]
+  - [Spirit, "says the healers' prayer with her while she treats everyone", Work]
+  holds: [heals the squad]
+  rooms: [Underground village, Starry cave lake]
+  after: She folds her hands with a proud smile behind three empty pots.
+- name: Goblin stink bombs
+  concept: A wooden crate full of clay balls with corks in them, thin green steam creeping out.
+  kind: thing
+  skills:
+  - [Alchemy, makes them twice as strong and shares them out to throw, Work]
+  - [Ranged, picks out the best ones and shows everyone how to aim them, Work]
+  holds: [next fight easier]
+  rooms: [Crooked goblin mine, Rope bridge shaft]
+  after: The crate is empty, with a last green wisp over it.
+- name: Goblin with bagpipes
+  concept: A goblin with fat cheeks playing bagpipes so horribly that stones crack and cups break around him.
+  kind: person
+  skills:
+  - [Ranged, shoots a hole into the bag, Attack]
+  - [Tailoring, slits the seam of the bag with one quick cut, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Grinning cave mouth, Rat racing cave]
+  after: The bag hangs flat with a big hole in it, and he blows in vain without a sound.
+- name: Goblin with pot lids
+  concept: A goblin in a nightcap, holding two big pot lids apart and about to bang them together as an alarm.
+  kind: person
+  skills:
+  - [Cooking, holds a hot soup with dumplings under his nose, Work]
+  - [Leadership, "sends him to supper, for his watch is long over", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Goblin soup cave, Wall of sleeping holes]
+  after: He sits on one of the lids and slurps soup out of the other.
+- name: Giant badger
+  concept: A badger as big as a bear in a spiked goblin collar, growling with its claws in the ground.
+  kind: animal
+  skills:
+  - [Animal Handling, speaks softly to it and feeds it out of the hand, Work]
+  - [Nature, digs up a heap of fat worms for it, Work]
+  holds: ["danger: one injury"]
+  rooms: [Smoke hole cave, Grinning cave mouth]
+  after: It lies on its side with a full round belly, snoring.
+- name: Door with many knobs
+  concept: A thick round door in a stone frame, covered with thirty different doorknobs, of which only one can be real.
+  kind: thing
+  skills:
+  - [Survival, sees which knob is greasy from many hands, Work]
+  - [Crafting, ignores all the knobs and takes the door off its hinges, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Rope bridge shaft, Tunnel of stolen shoes, Underground village]
+  after: The round door stands wide open in its frame.

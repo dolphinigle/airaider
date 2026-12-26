@@ -1,0 +1,186 @@
+location: The ghost town
+enemy: Ghosts
+land: Wastes
+rooms:
+- name: Cracked mud road
+  concept: A straight road of cracked mud running up to a crooked wooden arch with ox skulls on its posts.
+  ground: Cracked dry mud
+  cover: outdoors
+  holds: [fight, curio]
+- name: Dusty main street
+  concept: A wide sandy street between two rows of grey wooden houses with porches, open doors and crooked shop signs.
+  ground: Firm blown sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Coach square
+  concept: A bare town square with a dry stone trough and an old travelling coach sunk in the sand up to its windows.
+  ground: Sand over paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sand-filled shop
+  concept: A shop with shelves up to its roof, its counter and scales half buried by a dune that has come in through the window.
+  ground: Sandy floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Sheriff's office
+  concept: A plain room with three barred cells, all their doors open, and faded wanted papers all over its wall.
+  ground: Scuffed floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Gambling saloon
+  concept: A tall bar room with round card tables, a long cracked mirror behind the bar and a wooden balcony.
+  ground: Dusty red boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Sandy bedroom floor
+  concept: The upstairs corridor of an inn with a row of open bedroom doors, a little dune of sand coming out of each one.
+  ground: A worn striped carpet
+  cover: indoors
+  holds: [fight, curio]
+  classic: inn bedroom floor
+- name: Empty town bank
+  concept: A small bank with brass bars along its counter and a round iron vault door hanging open.
+  ground: Cracked green tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Old horse stable
+  concept: A tall wooden stable with empty stalls and saddles on the rails, light falling through the gaps in its walls.
+  ground: Sand and old straw
+  cover: indoors
+  holds: [fight, curio]
+- name: Buried church
+  concept: A small white wooden church buried in a dune up to its windows, its thin tower leaning to one side.
+  ground: Smooth yellow sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Buried courtroom
+  concept: A high courtroom with a judge's bench like a tower, and sand pouring down through a broken window.
+  ground: Sand on wide floorboards
+  cover: indoors
+  holds: [fight, boss]
+- name: Graveyard hill
+  concept: A bare hill with hundreds of crooked wooden crosses around one dead tree, high above the grey roofs.
+  ground: Hard stony earth
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Skeleton card player
+  concept: A skeleton in a striped waistcoat at a small card table, hugging the whole pile of gold coins with both arms.
+  kind: thing
+  skills:
+  - [Roguery, "slides the coins out from under his elbows, one by one", Work]
+  - [Spirit, "tells the dead man that he has won, and his arms let go", Work]
+  holds: [gold]
+  rooms: [Gambling saloon, Sandy bedroom floor, Empty town bank]
+  after: He sits there with his arms spread out on the bare table.
+  classic: skeleton holding something
+- name: Barrel full of sand
+  concept: An old water barrel full of sand, the corner of a small iron box sticking out at the top.
+  kind: thing
+  skills:
+  - [Mining, shovels out the sand and tips out the rest, Work]
+  - [Athletics, tips the heavy barrel over, Work]
+  holds: [loot box]
+  rooms: [Dusty main street, Coach square, Buried church]
+  after: The barrel lies on its side in its own sand, and the box is gone.
+- name: Bounty hunter
+  concept: A sunburnt woman in a striped poncho and straw hat, sitting barefoot on a keg with a wanted paper and very sore feet.
+  kind: person
+  skills:
+  - [Doctor, puts a cool ointment on her feet and bandages them, Work]
+  - [Negotiation, offers her more money than the wanted paper does, Talk]
+  holds: [recruit]
+  rooms: [Cracked mud road, "Sheriff's office", Sandy bedroom floor]
+  after: She sits on the keg with her boots on and a grin, the wanted paper stuck in her hat.
+  classic: bounty hunter
+- name: Gambler in debt
+  concept: An elf man in a silk waistcoat hiding in a dry horse trough, with aces in his hatband and other people's purses in his arms.
+  kind: person
+  skills:
+  - [Ranged, "shoots the hat off his head, and he puts his hands up", Attack]
+  - [Artistry, "calls him in the voices of three men he owes money, and he gives up", Work]
+  holds: [captive]
+  rooms: [Old horse stable, Dusty main street]
+  after: He sits in the trough with a gloomy face, his hands tied and his boots roped to its end.
+  classic: gambler in debt
+- name: Silver-white dead tree
+  concept: A small dead tree without bark, bleached and polished by the blown sand until its wood shines like silver.
+  kind: thing
+  skills:
+  - [Crafting, saws the shining wood into straight pieces, Work]
+  - [Nature, "knows where dry wood splits, and breaks it off cleanly", Work]
+  holds: [material]
+  rooms: [Cracked mud road, Buried church]
+  after: Only a short shining stump is left.
+- name: Rolls of blue cloth
+  concept: A shop table piled high with thick rolls of blue work cloth, with sand on top of them.
+  kind: thing
+  skills:
+  - [Tailoring, shakes the sand out and cuts away the moth holes, Work]
+  - [Crafting, ties the rolls into bundles that can be carried, Work]
+  holds: [goods]
+  rooms: [Sand-filled shop, Coach square]
+  after: The table is bare, with a little heap of sand and a pair of scissors on it.
+- name: Ghost horse
+  concept: A see-through white horse with its head hanging, under a heavy saddle covered with real silver.
+  kind: animal
+  skills:
+  - [Animal Handling, calms it and takes off the saddle that it has carried for a hundred years, Work]
+  - [Smithing, "opens the rusted buckles, and the saddle slides off", Work]
+  holds: [valuable item]
+  rooms: [Old horse stable, Coach square]
+  after: It stands there with a bare back and its head held high.
+- name: Dry water pump
+  concept: A rusty iron water pump with a long handle, an empty wooden bucket under its spout.
+  kind: thing
+  skills:
+  - [Survival, "pours in a last sip of water to get it going, and everyone drinks", "Work, then all Rest"]
+  - [Smithing, "mends the broken handle and pumps, and everyone drinks", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Coach square, Cracked mud road]
+  after: The bucket is wet and empty, with a last drop hanging from the spout.
+- name: Keg of horseshoes
+  concept: An open keg full of old iron horseshoes, with a hammer lying on them.
+  kind: thing
+  skills:
+  - [Smithing, "bends them into iron knuckles for everyone, for iron hurts ghosts", Work]
+  - [Lore, "knows that ghosts fear iron, and hangs one around everyone's neck", Work]
+  holds: [next fight easier]
+  rooms: [Old horse stable, Sand-filled shop]
+  after: The keg is empty except for the hammer.
+- name: Ghosts in a duel
+  concept: Two see-through gentlemen standing back to back with drawn swords, about to start a wild duel in the middle of everyone.
+  kind: person
+  skills:
+  - [Negotiation, "finds out that it is all about a hat, and settles the quarrel", Talk]
+  - [Intimidation, roars at both of them to behave themselves, Angry]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Dusty main street, Gambling saloon]
+  after: They shake hands, their swords back in their belts.
+- name: Haunted piano
+  concept: An old upright piano with two candles on it, its keys playing by themselves and calling all the ghosts to the bar.
+  kind: thing
+  skills:
+  - [Artistry, plays the last song of the evening on it and closes the lid, Work]
+  - [Melee, slams the lid so hard that it stays shut, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Gambling saloon, Sandy bedroom floor]
+  after: The lid is shut over the keys, and the candles are out.
+- name: Ghost sheriff
+  concept: A see-through sheriff with a star on his chest, slapping a heavy club into his hand, sure that he has found the robbers.
+  kind: person
+  skills:
+  - [Leadership, reports to him that the squad are his new helpers, Talk]
+  - [Lore, "reads him the law, which forbids him to hit without proof", Talk]
+  holds: ["danger: one injury"]
+  rooms: ["Sheriff's office", Empty town bank]
+  after: He tips his hat with a friendly nod, the club back in his belt.
+- name: Wall of tumbleweed
+  concept: A huge heap of dry thorny tumbleweed, jammed between two wooden posts and blocking the way.
+  kind: thing
+  skills:
+  - [Nature, "turns the wind around, and it all rolls away", Attack]
+  - [Magic, burns it up with a fire spell, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Dusty main street, Cracked mud road, Buried church]
+  after: The two posts stand alone, with a few dry twigs at their feet.

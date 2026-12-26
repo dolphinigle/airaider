@@ -1,0 +1,458 @@
+{
+ "location": "The captured fort",
+ "enemy": "Greenskins",
+ "land": "Stronghold",
+ "rooms": [
+  {
+   "name": "Siege field",
+   "concept": "A wide field before a stone fort, with broken catapults, torn tents and long ladders still leaning on its walls.",
+   "ground": "Trampled brown grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Smashed gatehouse",
+   "concept": "A big stone gatehouse with its doors in splinters, huge tusks nailed above them and red hand prints on its towers.",
+   "ground": "Cracked paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tent-filled courtyard",
+   "concept": "A fort courtyard crammed with patched hide tents, around the statue of a general wearing a bucket.",
+   "ground": "Muddy cobblestones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Patched wall breach",
+   "concept": "A huge hole in a thick fort wall, stuffed with wagons, tables, wardrobes and a rowing boat.",
+   "ground": "Flat dusty rubble",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ragged wall walk",
+   "concept": "The top of a high fort wall, every battlement stuck with spikes, cow skulls and fluttering rags.",
+   "ground": "A wide stone walk",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wrecked mess hall",
+   "concept": "A long vaulted dining hall with tables broken up for firewood, and heaps of gnawed bones under the windows.",
+   "ground": "Greasy stone floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Goblins' armoury",
+   "concept": "A narrow armoury full of swords and breastplates cut down to goblin size, with heaps of cut-off ends beside them.",
+   "ground": "Iron filings on stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bedroom in the stables",
+   "concept": "A long stable where every stall holds an orc's bed of hay and furs, with a painted fist over each one.",
+   "ground": "Straw on bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Beer dungeon",
+   "concept": "A dark dungeon where the barred cells are filled with beer barrels up to the roof.",
+   "ground": "Wet stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Commander's ruined office",
+   "concept": "A panelled room with a big map table, slashed armchairs and throwing axes stuck in a general's portrait.",
+   "ground": "A muddy red carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Keep with orc face",
+   "concept": "A high round keep painted as a giant green orc face, with two windows as eyes and its gate as the open mouth.",
+   "ground": "A broad stone yard",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Orc boss's hall",
+   "concept": "A great stone hall hung with torn army flags, with a throne built of cannons, shields and drums.",
+   "ground": "Furs on flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Leaking sandbags",
+   "concept": "A chest-high stack of sandbags with a tear in the middle, sand and gold coins trickling out together.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "digs through all the sand with a shovel",
+     "Work"
+    ],
+    [
+     "Melee",
+     "slashes the bags open one after the other",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Patched wall breach",
+    "Ragged wall walk"
+   ],
+   "after": "The sandbags lie slashed and flat around a small heap of sand, without a single coin."
+  },
+  {
+   "name": "Box under a portcullis",
+   "concept": "An iron portcullis between two stone posts, its spikes standing on a small dented iron box that keeps it from closing.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "lifts the portcullis with both arms and kicks the box out",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "raises it a little with a long beam and pulls the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Smashed gatehouse",
+    "Patched wall breach"
+   ],
+   "after": "The spikes of the portcullis stand on the ground, and the box is gone."
+  },
+  {
+   "name": "Soldier behind a barricade",
+   "concept": "A wolfkin woman in a torn soldier's coat, looking over a low barricade of chairs and barrels, the last one still fighting.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "calls out that help has come, and gives her new orders",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "sings the fort's old marching song, so that she knows her friends have come",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Commander's ruined office",
+    "Goblins' armoury"
+   ],
+   "after": "She stands laughing in front of the pushed-aside barricade with her army pack on her back.",
+   "classic": "last survivor behind a barricade"
+  },
+  {
+   "name": "Orc with stolen medals",
+   "concept": "A proud orc woman with dozens of stolen medals pinned all over her leather armour, sitting on a drum and polishing one more.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "holds a solemn ceremony, and she holds out both hands for a medal",
+     "Talk"
+    ],
+    [
+     "Tailoring",
+     "offers to sew the ribbons on properly, and sews her wrists together",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Commander's ruined office",
+    "Tent-filled courtyard"
+   ],
+   "after": "She sits on the drum with a sour face, her wrists and ankles tied together with the long coloured ribbons of her medals."
+  },
+  {
+   "name": "Burst cannon",
+   "concept": "A giant bronze cannon on wooden wheels, its barrel burst open like a flower, the rare blue bronze shining inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the blue bronze off with hammer and chisel",
+     "Work"
+    ],
+    [
+     "Mining",
+     "breaks the cracked bronze off with a pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Ragged wall walk",
+    "Siege field"
+   ],
+   "after": "Only the wooden wheels and the cannon's short back end are left."
+  },
+  {
+   "name": "Bed of red coats",
+   "concept": "A wide wooden bed frame filled with a hundred red soldiers' coats, piled up as an orc's mattress.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "picks out the good coats, brushes them and folds them up",
+     "Work"
+    ],
+    [
+     "Survival",
+     "smokes the fleas out and rolls the coats into bundles",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Bedroom in the stables",
+    "Wrecked mess hall"
+   ],
+   "after": "The bed frame is empty, with one brass button lying in it."
+  },
+  {
+   "name": "Trumpet in a barrel",
+   "concept": "A beer barrel on a stand with a silver trumpet stuck in its top as a funnel.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "blows the trumpet so hard that it pops out",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "rubs butter around it and pulls it out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Beer dungeon",
+    "Wrecked mess hall"
+   ],
+   "after": "The beer barrel has only an open round hole in its top, with foam around it."
+  },
+  {
+   "name": "Brazier and blankets",
+   "concept": "An iron basket of glowing coals on three legs, with a stack of thick army blankets and a bench beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "wraps everyone in warm blankets and binds their wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Spirit",
+     "blesses the fire, and its warmth closes everyone's wounds",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Bedroom in the stables",
+    "Patched wall breach"
+   ],
+   "after": "The coals are grey and cold, and the blankets lie used and crumpled on the bench."
+  },
+  {
+   "name": "Orcs' war drum",
+   "concept": "A drum as high as a person on two wheels, with a cowhide skin and a red fist painted on it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "quietly slits the skin, so that no drum calls the orcs together",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots through the skin, so that no drum calls the orcs together",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Tent-filled courtyard",
+    "Smashed gatehouse"
+   ],
+   "after": "The skin of the drum is torn from edge to edge and hangs down in rags.",
+   "classic": "war drum"
+  },
+  {
+   "name": "Stove full of boots",
+   "concept": "An iron stove stuffed with burning old boots, pouring out thick black smoke that nobody can breathe.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "puts it out with a gush of cold water",
+     "Attack"
+    ],
+    [
+     "Alchemy",
+     "smothers the fire with wet salt",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Bedroom in the stables",
+    "Beer dungeon"
+   ],
+   "after": "The stove is cold, with wet black boots in its open door and clear air around it."
+  },
+  {
+   "name": "Goblin with signal flags",
+   "concept": "A goblin in a big general's hat, standing on a box with a red flag raised in each hand to call for help.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "knows the flag signs, and signals to him that all is well",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers to take his watch, for he has been standing there all day",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Ragged wall walk",
+    "Smashed gatehouse"
+   ],
+   "after": "He sits on the box and yawns, his hat pulled down and both flags rolled up beside him."
+  },
+  {
+   "name": "Head-butting orc",
+   "concept": "A huge orc man in a dented iron helmet, bent forward and scraping his foot like a bull.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "meets his charge with a shield and knocks him down",
+     "Attack"
+    ],
+    [
+     "Intimidation",
+     "roars so terribly that he trips and lands on his helmet",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Wrecked mess hall",
+    "Goblins' armoury"
+   ],
+   "after": "He sits on the ground with his helmet dented flat, smiling and seeing stars."
+  },
+  {
+   "name": "Ram stuck in gate",
+   "concept": "A battering ram with an iron boar's head, stuck fast halfway through a closed gate between two stone posts.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pulls the ram back out, and the gate swings open",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "rolls the ram back out on round logs, and the gate swings open",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Smashed gatehouse",
+    "Siege field",
+    "Patched wall breach"
+   ],
+   "after": "The gate hangs open with a big hole in it, and the ram lies in front of it on the ground.",
+   "classic": "battering ram"
+  }
+ ]
+}

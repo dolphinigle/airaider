@@ -1,0 +1,460 @@
+{
+ "location": "The fallen star",
+ "enemy": "Eldritch",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Scorched desert road",
+   "concept": "A straight road through a desert of black, burnt sand, with charred signposts and a purple glow far behind.",
+   "ground": "Hard black sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bent cactus field",
+   "concept": "A field of cactuses as high as houses, all bent the same way, as if they were running from something.",
+   "ground": "Cracked yellow earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Melted village",
+   "concept": "A desert village whose mud houses, domes and towers have all melted and run down like candles.",
+   "ground": "Smooth baked clay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pilgrims' tent camp",
+   "concept": "A camp of purple tents with star flags, prayer mats and big copper lamps, set up by the people who worship the star.",
+   "ground": "Trampled sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Crater edge",
+   "concept": "The broken edge of a huge crater, with cracked cliffs and a purple light shining up from far below.",
+   "ground": "Flat cracked rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Glass dunes",
+   "concept": "High dunes of desert sand that the heat has melted into smooth waves of green glass.",
+   "ground": "Flat dull glass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Diggers' scaffold",
+   "concept": "A steep crater wall covered with wooden scaffolds, ladders, ropes and rail carts for the purple stones.",
+   "ground": "Flat broken gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Crystal spikes",
+   "concept": "A slope of sharp violet crystals as high as trees, all pointing away from the middle of the crater.",
+   "ground": "Violet gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Burnt tunnel",
+   "concept": "A perfectly round tunnel that a piece of the star has burnt through the rock, with glowing purple lines on its walls.",
+   "ground": "Smooth black stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cult's dining tent",
+   "concept": "The inside of a huge purple tent, with long low tables, star-shaped lamps and a big painted eye on the back wall.",
+   "ground": "Worn violet carpets",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ring of black pillars",
+   "concept": "A ring of tall black pillars on the crater floor, with hundreds of purple candles around a stone altar shaped like an eye.",
+   "ground": "Swept black stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Heart of the crater",
+   "concept": "The bottom of a huge crater, with a glowing purple rock from the sky in it, as high as a tower and full of holes.",
+   "ground": "Burnt flat earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Coins in glass",
+   "concept": "A steaming lump of green glass, melted from the desert sand, with hundreds of gold coins stuck inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "splits the glass with a hammer and chisel",
+     "Work"
+    ],
+    [
+     "Nature",
+     "calls cold rain down on the hot glass, and it cracks apart",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Glass dunes",
+    "Melted village"
+   ],
+   "after": "The glass lies there in cold, broken pieces, and the coins are gone."
+  },
+  {
+   "name": "Magnetic rock",
+   "concept": "A black rock as tall as a person, with swords, pots, horseshoes and a small iron box stuck to it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "puts both feet against the rock and tears the box off",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "knows magnets, and slides the box off sideways",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Crystal spikes",
+    "Scorched desert road"
+   ],
+   "after": "The box is gone, while the swords, pots and horseshoes still stick to the rock."
+  },
+  {
+   "name": "Cultist who wants out",
+   "concept": "An elf woman in a purple cult robe, sitting on a packed suitcase and rubbing at the eye painted on her forehead.",
+   "kind": "person",
+   "skills": [
+    [
+     "Alchemy",
+     "mixes a lotion that takes the paint off",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "takes the paint off with a little butter",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Pilgrims' tent camp",
+    "Cult's dining tent"
+   ],
+   "after": "She sits on her suitcase with a clean forehead and a bright smile, her purple hood thrown back.",
+   "classic": "cultist who wants out"
+  },
+  {
+   "name": "Star stone thief",
+   "concept": "A sly orc in a dusty coat, kneeling at a big open sack and filling it with glowing purple stones.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "knocks him over, straight into his own sack",
+     "Attack"
+    ],
+    [
+     "Roguery",
+     "sneaks up from behind and pulls the sack over him",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Diggers' scaffold",
+    "Crystal spikes"
+   ],
+   "after": "He sits tied up in the sack to his neck, hands and all, with a sour face and the purple stones around him.",
+   "classic": "in a sack to the neck"
+  },
+  {
+   "name": "Small fallen star",
+   "concept": "A glowing purple rock with five points, as high as a person's chest, sunk into a ring of burnt earth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks it into pieces with a pickaxe",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "splits it with hammer and wedges, like a block of hot iron",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Crater edge",
+    "Burnt tunnel"
+   ],
+   "after": "Only the ring of burnt earth is left, with a few dark crumbs in it.",
+   "classic": "fallen star"
+  },
+  {
+   "name": "Souvenir stall",
+   "concept": "A small stall with a purple awning, full of tin stars, eye necklaces and purple candles for the pilgrims.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "paints the tin stars until they look like silver, and packs everything up",
+     "Work"
+    ],
+    [
+     "Lore",
+     "finds the pieces that are made of real star metal, and takes the candles too",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Pilgrims' tent camp",
+    "Scorched desert road"
+   ],
+   "after": "The stall is empty except for one bent tin star."
+  },
+  {
+   "name": "Golden eye on a pole",
+   "concept": "A golden eye with a big sapphire in its middle, on top of a tall pole hung with purple ribbons.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots it down from the pole",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "climbs up the pole and unscrews it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Pilgrims' tent camp",
+    "Crater edge"
+   ],
+   "after": "The pole stands there with only its ribbons, and nothing on its top."
+  },
+  {
+   "name": "Fat cactus",
+   "concept": "A round green cactus, taller than a person and as fat as a barrel, with ripe red fruits on its top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "taps it for its cool water and shares out the fruits",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "knows that its juice and fruits heal, and shares them out",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Bent cactus field",
+    "Scorched desert road"
+   ],
+   "after": "The cactus is thin and wrinkled, and its red fruits are gone."
+  },
+  {
+   "name": "Block of candle wax",
+   "concept": "A big yellow block of candle wax on a low wooden table, with a knife stuck in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "makes earplugs for everyone, so that no monster can whisper to them",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "rolls the wax and some wool into earplugs against the monsters' whispers",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Cult's dining tent",
+    "Melted village"
+   ],
+   "after": "Only the knife and a few yellow crumbs are left on the table."
+  },
+  {
+   "name": "Dark crystal",
+   "concept": "A cluster of black crystals, taller than a person, with burning purple rays flickering out of its points.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "fills it with holy light until the rays die",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "turns its rays back with a spell until it is burnt out",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Crystal spikes",
+    "Burnt tunnel"
+   ],
+   "after": "The crystals are dull and grey like slate, and the rays are gone.",
+   "classic": "dark crystal"
+  },
+  {
+   "name": "Cult drummer",
+   "concept": "A strong woman in a purple robe, sitting at a drum taller than herself and beating it to call the monsters.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "announces a lunch break, and she is only too glad",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars louder than the drum until she drops the sticks",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Melted village",
+    "Cult's dining tent",
+    "Diggers' scaffold"
+   ],
+   "after": "She leans back against the silent drum, and the sticks lie on the ground."
+  },
+  {
+   "name": "Purple scorpion",
+   "concept": "A purple scorpion as big as a cow, its long tail raised and poison dripping from the sting.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Survival",
+     "holds the tail down with a forked stick and puts a cork on the sting",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "strokes it between the eyes and slips a cork onto the sting",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Bent cactus field",
+    "Glass dunes"
+   ],
+   "after": "It sits there puzzled, with a big cork stuck on its sting."
+  },
+  {
+   "name": "Bone gate",
+   "concept": "A high double gate made of giant bones, between two posts with skulls on top, tied shut with dozens of leather straps.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts through the straps one after the other with strong scissors",
+     "Work"
+    ],
+    [
+     "Melee",
+     "hacks through the straps with a few strokes",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Crater edge",
+    "Diggers' scaffold",
+    "Scorched desert road"
+   ],
+   "after": "Both wings of the gate stand wide open, with cut straps hanging from them."
+  }
+ ]
+}

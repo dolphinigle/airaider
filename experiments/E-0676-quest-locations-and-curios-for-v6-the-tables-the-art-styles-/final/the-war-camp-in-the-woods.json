@@ -1,0 +1,463 @@
+{
+ "location": "The war camp in the woods",
+ "enemy": "Greenskins",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "Road of broken trees",
+   "concept": "A wide muddy path through the forest, lined with snapped trees and flattened bushes where a whole band has marched.",
+   "ground": "Trampled wet mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sharpened log wall",
+   "concept": "A high wall of sharpened logs with cow skulls on its points and a crooked gap where the gate should be.",
+   "ground": "Muddy grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rows of hide tents",
+   "concept": "Crooked tents of patched cowhide in uneven rows between tree stumps, each painted with a red fist.",
+   "ground": "Packed mud and straw",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Loot tent",
+   "concept": "A long tent with open sides, heaped with stolen ploughs, beds, cartwheels, barrels and a church bell.",
+   "ground": "Muddy planks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fighting ring",
+   "concept": "A square ring of ropes and thick posts, with log benches rising behind it and broken clubs piled in the corners.",
+   "ground": "Flat trampled sawdust",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Camp kitchen",
+   "concept": "Three huge black pots over long fires, with ribs of beef and strings of onions hanging on a rack behind them.",
+   "ground": "Ash and packed mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hide drying yard",
+   "concept": "Tall wooden frames standing close together between the trees, each with a cowhide stretched on it like a sail.",
+   "ground": "Short muddy grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Axe-throwing trees",
+   "concept": "A narrow dark glade where dozens of axes stick in the thick trunks, around a crudely painted red target.",
+   "ground": "Moss and wood chips",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Muddy washing stream",
+   "concept": "A brown stream under low willows, with stolen washtubs, washboards and heaps of dirty shirts on its far side.",
+   "ground": "A flat muddy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Orcs' sleeping tent",
+   "concept": "A long dark tent of black hides, with heaps of dirty furs and pillows stolen from fifty different beds.",
+   "ground": "Trodden straw",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant wooden orc",
+   "concept": "A round clearing with a wooden orc as high as the trees, roughly carved and painted red, a bonfire between his feet.",
+   "ground": "Stamped bare earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "War chief's tent",
+   "concept": "A huge round tent of patched hides, with a mountain of mattresses as a throne and a farm cart full of hams beside it.",
+   "ground": "Stolen flowery carpets",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Goblin taking bets",
+   "concept": "A small goblin in a tall hat behind a barrel, with a bowl of gold coins and two painted fists on a board.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "puts money on the squad and wins the next fight in the ring",
+     "Attack"
+    ],
+    [
+     "Lore",
+     "knows how orcs fight, and bets on the right one three times",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "talks him into one last bet that he can only lose",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Fighting ring",
+    "Rows of hide tents"
+   ],
+   "after": "He scratches his head under his tall hat, and his bowl is empty."
+  },
+  {
+   "name": "Box on a stump",
+   "concept": "A small iron box chained to a tree stump, with three broken axes sticking in the wood around it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts through the chain with a chisel",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "picks the lock of the chain",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Axe-throwing trees",
+    "Road of broken trees"
+   ],
+   "after": "The chain hangs open from the stump between the broken axes, and the box is gone."
+  },
+  {
+   "name": "Beaten orc chief",
+   "concept": "A big orc man with a black eye and a crushed crown of bones, sitting on a log beside his packed bundle.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him that every good fighter has lost once",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "cools his black eye and sets his sore jaw",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Road of broken trees",
+    "Muddy washing stream"
+   ],
+   "after": "He sits up on the log with a wide grin and one arm flexed, the crushed crown thrown on the ground."
+  },
+  {
+   "name": "Camp cook",
+   "concept": "A strong orc woman in a stained apron, leaning on a thick wooden post and licking her big wooden spoon.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "gives her a sauce so good that she shuts her eyes, and ties her to the post",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at her to drop the spoon and stand still",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Camp kitchen",
+    "Rows of hide tents"
+   ],
+   "after": "She stands roped to the post from her shoulders to her knees, her wrists bound, looking sourly at the spoon on the ground.",
+   "classic": "enemy cook; tied to a post"
+  },
+  {
+   "name": "Giant boar's head",
+   "concept": "The head of a giant boar on a thick stake, with shining white tusks as long as swords.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "saws the tusks off close to the jaw",
+     "Work"
+    ],
+    [
+     "Mining",
+     "breaks the tusks out with a small pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Sharpened log wall",
+    "Axe-throwing trees"
+   ],
+   "after": "The boar's head is still on its stake, with two short stumps where the tusks were."
+  },
+  {
+   "name": "Stolen laundry",
+   "concept": "A frame of crossed spears stuck in the ground, hung with wet stolen shirts, flowery skirts and a priest's robe.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "mends the torn seams and folds everything up",
+     "Work"
+    ],
+    [
+     "Survival",
+     "rolls it all up tightly in a waterproof hide",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Muddy washing stream",
+    "Hide drying yard"
+   ],
+   "after": "The crossed spears stand bare, with one torn sock left on a point."
+  },
+  {
+   "name": "Harp full of sausages",
+   "concept": "A golden harp standing in the mud, with sausages and hams hanging from its strings to dry.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "lifts off the sausages, tunes the strings and wraps the harp up",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "takes down every sausage without breaking a string",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Loot tent",
+    "Camp kitchen"
+   ],
+   "after": "The harp is gone, and the sausages and hams lie in a neat heap."
+  },
+  {
+   "name": "Stew in a helmet",
+   "concept": "A giant's iron helmet hanging upside down on a tripod over a small fire, full of thick bubbling stew.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "adds salt and onions and fills everyone's bowl",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "stirs in healing herbs from the forest and shares it out",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Orcs' sleeping tent",
+    "Rows of hide tents"
+   ],
+   "after": "The helmet hangs scraped clean over cold ashes.",
+   "classic": "stew pot"
+  },
+  {
+   "name": "War banner",
+   "concept": "A tall pole on a heap of stones, with a ragged red banner that shows a white skull with tusks.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "paints a silly pink pig over the skull, and the orcs lose heart",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "sews a silly pink pig over the skull, and the orcs lose heart",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Sharpened log wall",
+    "Fighting ring"
+   ],
+   "after": "The skull is gone under a big pink pig with a silly smile, right across the banner.",
+   "classic": "war banner"
+  },
+  {
+   "name": "Goblin juggling bombs",
+   "concept": "A grinning goblin juggling five black bombs with burning fuses, a bucket of water beside him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "catches the bombs one by one and drops them into the bucket",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes the bombs float out of the air and into the bucket",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Fighting ring",
+    "Loot tent"
+   ],
+   "after": "He takes a bow with empty hands, and all five bombs lie wet in the bucket."
+  },
+  {
+   "name": "Orc on a barrel",
+   "concept": "A shouting orc man standing on a barrel with both fists in the air, calling the whole camp to war.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "gives a far better speech, and he sits down to listen",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "shouts him down",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Orcs' sleeping tent",
+    "Rows of hide tents"
+   ],
+   "after": "He sits on the barrel with his mouth shut and his hands in his lap."
+  },
+  {
+   "name": "Ham in a snare",
+   "concept": "A juicy ham lying in a loop of rope, which is tied to the tip of a tree bent down to the ground.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "knows such snares and springs it with a long stick",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the peg that holds the tree down",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Road of broken trees",
+    "Hide drying yard"
+   ],
+   "after": "The tree stands straight, with the ham swinging high up in the closed loop."
+  },
+  {
+   "name": "Gatekeeper with a shield",
+   "concept": "A big orc woman sitting in front of a closed log gate, holding out a dented iron shield that every visitor must hit.",
+   "kind": "person",
+   "skills": [
+    [
+     "Melee",
+     "hits the shield so hard that the blow goes right through",
+     "Attack"
+    ],
+    [
+     "Smithing",
+     "taps the shield, finds its weak spot and breaks it with one blow",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Sharpened log wall",
+    "Hide drying yard",
+    "Road of broken trees"
+   ],
+   "after": "The gate behind her stands open, and she looks with wide eyes through a big hole in her shield."
+  }
+ ]
+}

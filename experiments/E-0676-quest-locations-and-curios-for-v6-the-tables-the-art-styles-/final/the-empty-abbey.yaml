@@ -1,0 +1,186 @@
+location: The empty abbey
+enemy: Ghosts
+land: Sanctum
+rooms:
+- name: Frosted abbey gate
+  concept: A low grey gatehouse with a pointed arch and a small bell, every stone of it furry with white frost.
+  ground: Frozen cart ruts
+  cover: outdoors
+  holds: [fight, curio]
+- name: Frozen fish pond
+  concept: A square stone fish pond frozen white, with bare apple trees around it and a small boat stuck in the ice.
+  ground: Frosty grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Frost cloister
+  concept: A square walk of pointed arches around a snowy court, icicles hanging between the pillars like a curtain.
+  ground: Icy flagstones
+  cover: half covered
+  holds: [fight, curio]
+- name: Frozen wash hall
+  concept: A bare vaulted hall with a long stone trough, the water frozen in the air below its twenty taps.
+  ground: Slippery stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Cold warming room
+  concept: A low vaulted room with a dead fireplace as big as a door, and benches pushed close around it.
+  ground: Swept stone floor
+  cover: indoors
+  holds: [fight, curio]
+- name: White library
+  concept: A round library with books all the way up to its roof, every one of them white with frost, and icicles on its ladders.
+  ground: Frosty dark boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Abbots' crypt
+  concept: A low crypt with stone abbots lying on their tombs, each with a burning candle in his folded hands.
+  ground: Smooth cold stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Frosted organ loft
+  concept: A high wooden balcony in front of a wall of organ pipes, all of them glittering with frost.
+  ground: Broad oak boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Abbot's study
+  concept: A small dark room with carved walls, a heavy desk, a green lamp and frost flowers on its one window.
+  ground: A thin brown carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Golden robe room
+  concept: A narrow room with tall open cupboards full of golden robes, silver crosses and tall hats.
+  ground: Polished red tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Roofless snow church
+  concept: A great church without a roof, snow lying deep on its benches and altar below one empty round window.
+  ground: Hard level snow
+  cover: outdoors
+  holds: [fight, boss]
+- name: Candle chapel
+  concept: A high dark chapel lit by thousands of candles, on the altar, the benches, the steps and every ledge.
+  ground: Wax-spotted stone tiles
+  cover: indoors
+  holds: [fight, boss]
+  classic: castle chapel
+curios:
+- name: Money box monk
+  concept: A fat wooden monk as tall as a person, holding out his hands for gifts, gold coins showing through a window in his belly.
+  kind: thing
+  skills:
+  - [Crafting, unscrews his back and empties his belly, Work]
+  - [Athletics, "turns him upside down, shakes him and puts him back", Work]
+  holds: [gold]
+  rooms: [Golden robe room, Frost cloister]
+  after: The wooden monk still holds out his hands, and his belly is empty behind its window.
+- name: Box in an organ pipe
+  concept: A small church organ on a wooden base, a little locked box stuck in the top of its biggest pipe.
+  kind: thing
+  skills:
+  - [Artistry, plays the lowest note so loudly that the box pops out, Work]
+  - [Smithing, bends the top of the pipe open with pincers, Work]
+  holds: [loot box]
+  rooms: [Frosted organ loft, Golden robe room]
+  after: The biggest pipe is open at the top, and the box is gone.
+- name: Kneeling lady knight
+  concept: An orc woman in silver armour kneeling on a prayer bench, frost in her hair, on a watch that nobody has ended.
+  kind: person
+  skills:
+  - [Leadership, takes over her watch and thanks her like a captain, Talk]
+  - [Cooking, "brings her a mug of hot spiced wine, and she gets up at last", Work]
+  holds: [recruit]
+  rooms: [Frost cloister, "Abbots' crypt"]
+  after: She stands behind the bench, stretching both arms and laughing, and the frost is gone.
+- name: Priest with a fake ghost
+  concept: A sly man in a hooded priest's robe, holding a bed sheet with painted eyes on a stick to frighten people out of their coins.
+  kind: person
+  skills:
+  - [Spirit, "calls a real ghost to stand behind him, and he gives up trembling", Work]
+  - [Intimidation, "roars at him to hold out his hands, and pulls the hood down", Angry]
+  holds: [captive]
+  rooms: [Frosted abbey gate, Cold warming room]
+  after: He stands there with his shoulders hanging, his hands roped and his hood tied down over his face, the bed sheet at his feet.
+  classic: fake priest; hood over the head
+- name: Flame in the ice
+  concept: A clear block of ice as high as a person, with a blue flame burning in its middle.
+  kind: thing
+  skills:
+  - [Mining, splits the ice with a pickaxe and catches the flame in a lamp, Work]
+  - [Melee, "splits the ice with one blow, and the flame goes into a lamp", Attack]
+  holds: [material]
+  rooms: [Frozen fish pond, "Abbots' crypt"]
+  after: The block is split in two, with a dark hollow in its middle.
+- name: Frozen wool blankets
+  concept: A wooden bench stacked with thick wool blankets, frozen as stiff as boards.
+  kind: thing
+  skills:
+  - [Tailoring, beats the ice out of them and folds them up, Work]
+  - [Nature, thaws and dries them with a warm wind, Attack]
+  holds: [goods]
+  rooms: [Cold warming room, Frozen wash hall]
+  after: The bench is bare, with small bits of ice on it.
+- name: Golden hand
+  concept: A golden hand on a marble stand, its finger raised to warn every thief.
+  kind: thing
+  skills:
+  - [Spirit, prays in front of it until it opens and lets itself be taken, Work]
+  - [Roguery, shakes it politely and pulls it off the stand, Work]
+  holds: [valuable item]
+  rooms: [Golden robe room, "Abbots' crypt"]
+  after: The marble stand is bare.
+- name: Kind ghost nurse
+  concept: A see-through nun with a gentle smile, holding a tray of bandages and steaming cups.
+  kind: person
+  skills:
+  - [Negotiation, "asks her kindly for help, and she cares for everyone", Talk]
+  - [Doctor, "works at her side, and together they bandage everyone", Work]
+  holds: [heals the squad]
+  rooms: [Cold warming room, Frozen wash hall]
+  after: She smiles contentedly, and her tray is empty.
+  classic: kind ghost nurse
+- name: Sack of holy salt
+  concept: An open sack of white salt with a silver cross on it and a wooden scoop in the salt.
+  kind: thing
+  skills:
+  - [Cooking, "rubs it on everyone's weapons like on a ham, for it burns ghosts", Work]
+  - [Alchemy, grinds it fine and fills it into little bags to throw at ghosts, Work]
+  holds: [next fight easier]
+  rooms: [Golden robe room, Frosted abbey gate]
+  after: The sack lies flat and empty, with the scoop on top.
+  classic: sack of holy salt
+- name: Storm of window glass
+  concept: A round window frame on a wooden stand, hundreds of sharp splinters of coloured glass whirling around it.
+  kind: thing
+  skills:
+  - [Artistry, fits the splinters into the frame until the picture is whole, Work]
+  - [Magic, orders every splinter back to its place with a spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Frosted organ loft, Frost cloister]
+  after: The round window is whole again, and shows an angel in bright glass.
+- name: Monk with a ghost inside
+  concept: A living monk on a stool with glowing white eyes, calling to the dead in three voices at once.
+  kind: person
+  skills:
+  - [Spirit, drives the ghost out of him with a holy light, Attack]
+  - [Doctor, "holds a stinging smelling salt under his nose, and the ghost flees", Work]
+  holds: ["danger: next fight harder"]
+  rooms: ["Abbot's study", Frozen fish pond, White library]
+  after: He sits on the stool with tired brown eyes and rubs his head.
+- name: Strict ghost teacher
+  concept: A see-through old monk behind a high desk, slapping a long ruler into his hand and waiting for a wrong answer.
+  kind: person
+  skills:
+  - [Lore, answers all his questions correctly, Talk]
+  - [Roguery, answers with the help of a note hidden in a sleeve, Talk]
+  holds: ["danger: one injury"]
+  rooms: [White library, "Abbot's study"]
+  after: He nods with a satisfied face, the ruler lying on the desk.
+- name: Singing gate
+  concept: A golden gate between two pillars, covered with little angel faces that sing one line again and again, waiting for the next.
+  kind: thing
+  skills:
+  - [Artistry, "sings the next line, as beautifully as they do", Work]
+  - [Smithing, takes the hinges apart and swings the gate open, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Frosted abbey gate, Frozen fish pond, Frost cloister]
+  after: The gate stands wide open, and the little angels have their mouths shut.

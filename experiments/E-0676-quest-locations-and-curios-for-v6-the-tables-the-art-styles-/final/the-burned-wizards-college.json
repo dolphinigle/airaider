@@ -1,0 +1,461 @@
+{
+ "location": "The burned wizards' college",
+ "enemy": "Inquisitors",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Burnt college gate",
+   "concept": "A high stone gate black with soot, formed by two giant stone wizards who cross their staffs above it.",
+   "ground": "Sooty paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "College courtyard",
+   "concept": "A wide courtyard between burnt towers, with a cracked sundial and one tree whose leaves are blue flames.",
+   "ground": "Cracked grey flagstones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Burnt lecture hall",
+   "concept": "A steep half circle of charred benches around a giant blackboard, on which chalk drawings of dragons still glow.",
+   "ground": "Charred wooden boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "wizards' lecture hall"
+  },
+  {
+   "name": "Floating candle hall",
+   "concept": "A long dining hall without a roof, with hundreds of lit candles still floating above its burnt tables.",
+   "ground": "Scorched stone tiles",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Students' bedroom",
+   "concept": "A round tower room with a ring of charred four-post beds, star-painted curtains and a big hole in the wall.",
+   "ground": "Burnt blue carpet",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Broken glasshouse",
+   "concept": "A tall glasshouse with every pane broken, overgrown by purple vines and giant flowers in split pots.",
+   "ground": "Mossy brick floor",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Potion classroom",
+   "concept": "A long vaulted room with rows of small brick stoves, its walls splashed with every colour from burst cauldrons.",
+   "ground": "Colourful stained stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Room of four elements",
+   "concept": "A round room with four tall niches, one full of fire, one of falling water, one of growing crystals, one of whirling wind.",
+   "ground": "A circle of mosaic",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "room of the four elements"
+  },
+  {
+   "name": "Weather classroom",
+   "concept": "A bare high classroom in which a small thunderstorm, a snow cloud and a rainbow still hang side by side below the roof.",
+   "ground": "Wet slate tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Headmaster's room",
+   "concept": "A crooked round study with burnt portraits, a spiral of bookshelves and a huge desk below a cracked round window.",
+   "ground": "Singed patterned rugs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wizards' duelling hall",
+   "concept": "A very high hall with lightning-shaped scorch marks all over its walls, and rows of empty galleries for watchers.",
+   "ground": "Scorched white marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "wizards' duelling hall"
+  },
+  {
+   "name": "Burst tower",
+   "concept": "A great tower blown open by a spell, its stones still hanging in the air around a purple light, white banners below.",
+   "ground": "Broken round paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Coins with wings",
+   "concept": "An iron candle stand with a swarm of gold coins fluttering around its flame on tiny wings.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "knots a fine net and catches them all in it",
+     "Work"
+    ],
+    [
+     "Magic",
+     "stops their wings with a spell and gathers them up",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Floating candle hall",
+    "Headmaster's room"
+   ],
+   "after": "The candle burns on alone, without a single coin around it."
+  },
+  {
+   "name": "Star machine",
+   "concept": "A brass machine of big turning rings with little stars on them, a small box caught in its middle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "stops the wheels and pushes the rings apart",
+     "Work"
+    ],
+    [
+     "Survival",
+     "knows the night sky, and turns the stars to their right places until the rings open",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Burnt lecture hall",
+    "Headmaster's room"
+   ],
+   "after": "The rings stand still with a wide gap between them, and the middle is empty."
+  },
+  {
+   "name": "Failed wizard",
+   "concept": "A dragonkin man in a wizard's robe that is far too short, sitting on a burnt desk with a broken wand and a smoking hat.",
+   "kind": "person",
+   "skills": [
+    [
+     "Magic",
+     "shows him his spell once more, and this time it works",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "tells him that the company needs courage and not good marks",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Burnt lecture hall",
+    "Potion classroom"
+   ],
+   "after": "He sits on the desk beaming, throwing his pointed hat into the air.",
+   "classic": "failed wizard"
+  },
+  {
+   "name": "Magic hunter",
+   "concept": "A stern woman in an inquisitor's white coat, kneeling with a huge magnifying glass over a little glowing blue mushroom.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "speaks the college's old spell for holding burglars",
+     "Talk"
+    ],
+    [
+     "Magic",
+     "closes two rings of light around her",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Broken glasshouse",
+    "Students' bedroom"
+   ],
+   "after": "She kneels there furious, two tight rings of blue light holding her arms to her body and her wrists together."
+  },
+  {
+   "name": "Melted cauldron",
+   "concept": "A big cauldron melted into a shining lump of metal in all colours of the rainbow, on a cracked brick stove.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the lump off the stove with a pickaxe",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "heats the lump and cuts it into bars",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Potion classroom",
+    "Room of four elements"
+   ],
+   "after": "The cracked stove is bare except for a few rainbow-coloured drops."
+  },
+  {
+   "name": "Cabinet of magic ink",
+   "concept": "An open cabinet on four thin legs, full of ink bottles in every colour, some of them glowing.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "picks the colours that every painter dreams of",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "seals the bottles with wax, so that the magic does not dry out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Headmaster's room",
+    "Burnt lecture hall"
+   ],
+   "after": "The cabinet is empty, with coloured rings on its shelves."
+  },
+  {
+   "name": "Wild magic wand",
+   "concept": "A magic wand dancing on its tip on a stone pillar, shooting coloured sparks in all directions.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "jumps through the sparks and catches it",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "soothes its frightened spirit until it lies still",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Weather classroom",
+    "Room of four elements"
+   ],
+   "after": "The stone pillar is bare, with a few black scorch marks on its top.",
+   "classic": "magic wand"
+  },
+  {
+   "name": "Floating ball of water",
+   "concept": "A big ball of clear, softly glowing water floating above a wide stone bowl.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "lets it fall as a warm healing rain on everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "washes everyone's wounds with the healing water",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Room of four elements",
+    "Broken glasshouse"
+   ],
+   "after": "The stone bowl is dry, and nothing floats above it any more."
+  },
+  {
+   "name": "Cage of angry books",
+   "concept": "An iron cage full of angry books with paper teeth, flapping their covers like wings.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "lets them sniff an inquisitor's glove, and sends them off to bite the inquisitors",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "picks the lock, and they fly off to bite the inquisitors who burned their friends",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Floating candle hall",
+    "Weather classroom"
+   ],
+   "after": "The cage stands open and empty, with a few loose pages on its floor."
+  },
+  {
+   "name": "Duelling dummy",
+   "concept": "A wooden practice wizard on a post, spinning around with a wand in its hand that throws fire in all directions.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the wand out of its wooden hand",
+     "Attack"
+    ],
+    [
+     "Melee",
+     "knocks the wand out of its wooden hand",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "College courtyard",
+    "Burnt college gate"
+   ],
+   "after": "The wooden wizard stands still with an empty hand, the wand lying on the ground."
+  },
+  {
+   "name": "Shining crystal",
+   "concept": "A tall cracked crystal in a stone socket, sending a beam of white light upwards that shows every inquisitor the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "splits it along its crack with a pickaxe",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots at the crack until the crystal bursts",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Burnt college gate",
+    "College courtyard",
+    "Broken glasshouse"
+   ],
+   "after": "The crystal lies in grey pieces around its socket, without any light."
+  },
+  {
+   "name": "Angry fire spirit",
+   "concept": "A living flame as high as a person, with glowing eyes and raised fists, in a wide iron bowl.",
+   "kind": "person",
+   "skills": [
+    [
+     "Nature",
+     "calls a light rain that cools its temper",
+     "Attack"
+    ],
+    [
+     "Survival",
+     "shovels sand over it until it is small and tired",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Room of four elements",
+    "Floating candle hall"
+   ],
+   "after": "Only a small flame sits in the bowl, with sleepy eyes."
+  },
+  {
+   "name": "Ghost professor",
+   "concept": "The pale blue ghost of a strict professor with a pointer in his hand, floating in front of a locked door in its frame.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "answers his three exam questions",
+     "Talk"
+    ],
+    [
+     "Roguery",
+     "answers his three exam questions from notes hidden in a sleeve",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Burnt college gate",
+    "Students' bedroom",
+    "Weather classroom"
+   ],
+   "after": "He floats beside the wide open door with a polite bow."
+  }
+ ]
+}

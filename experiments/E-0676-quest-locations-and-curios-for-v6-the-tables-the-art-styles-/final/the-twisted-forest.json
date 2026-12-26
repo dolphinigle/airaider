@@ -1,0 +1,462 @@
+{
+ "location": "The twisted forest",
+ "enemy": "Eldritch",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "Purple forest edge",
+   "concept": "The edge of a forest, where straight green firs give way to purple trees with trunks twisted like screws.",
+   "ground": "Short violet grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Knotted tree path",
+   "concept": "A narrow forest path under an arch of purple trees whose branches are tied to each other in knots.",
+   "ground": "Trodden dark earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lost woodcutters' camp",
+   "concept": "A clearing of tree stumps with a big saw frame, piles of logs and small tents, all gripped by curling purple roots.",
+   "ground": "Bark and sawdust",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bog of floating lights",
+   "concept": "A black bog with crooked dead trees, and pale green lights floating above the still water.",
+   "ground": "A firm strip of moss",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "bog with floating lights"
+  },
+  {
+   "name": "Upside-down trees",
+   "concept": "A bare clearing where the trees grow upside down, their crowns in the earth and their roots spread high in the air.",
+   "ground": "Bare grey earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant fern valley",
+   "concept": "A small green valley full of violet ferns as high as houses, their tips rolled up into spirals.",
+   "ground": "Soft short moss",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Twisted log cabin",
+   "concept": "A big hunter's cabin whose log walls, roof and chimney are all twisted round like a wrung-out cloth.",
+   "ground": "Packed earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cave under the roots",
+   "concept": "A low brown cave below an enormous tree, with roots as thick as pillars holding up its roof.",
+   "ground": "Dry trampled earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Chapel in a tree",
+   "concept": "A little white chapel lifted off the ground and squeezed crooked between the branches of a giant purple tree.",
+   "ground": "Old mossy paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Prophets' camp",
+   "concept": "A camp of ragged purple tents around an old tree, with hundreds of painted wooden eyes hanging from its branches.",
+   "ground": "Trampled grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great tree knot",
+   "concept": "A wide clearing before one gigantic purple tree, its trunk tied into a single huge knot as big as a castle tower.",
+   "ground": "Fallen violet leaves",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Pit of roots",
+   "concept": "A huge round pit in the heart of the forest, purple light glowing out of it and giant roots curling up like tentacles.",
+   "ground": "Bare black earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Purse tree",
+   "concept": "A small knotted tree that holds six stolen purses in its curled twigs, with gold coins peeping out of them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the purses down one after the other",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "shakes the trunk until all the purses have fallen",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Purple forest edge",
+    "Knotted tree path"
+   ],
+   "after": "The little tree stands there with bare, curled twigs, and all the purses are gone."
+  },
+  {
+   "name": "Toad on a box",
+   "concept": "A toad as big as a cow, with a dozen yellow eyes on its back, sitting on a small locked box.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches its back until it stands up with pleasure, and pulls the box out",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "fries it a pan of beetles, and pulls the box out while it eats",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Bog of floating lights",
+    "Giant fern valley"
+   ],
+   "after": "It sits flat on the ground with all its eyes half closed, and the box is gone."
+  },
+  {
+   "name": "Ranger in the vines",
+   "concept": "A wolfkin woman in a forest ranger's green cloak, wrapped in thick purple vines from her ankles up to her shoulders.",
+   "kind": "person",
+   "skills": [
+    [
+     "Nature",
+     "finds the root of the vines and makes them wither",
+     "Work"
+    ],
+    [
+     "Melee",
+     "cuts the vines off her with careful strokes",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Knotted tree path",
+    "Upside-down trees"
+   ],
+   "after": "She stands there free and laughing, with a bow on her back and the dead vines in a heap at her feet.",
+   "classic": "person wrapped in vines"
+  },
+  {
+   "name": "Tree worshipper",
+   "concept": "An elf woman in a robe of purple leaves, kneeling beside a big open basket and pouring wine over a curled root.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "orders her into the basket in the voice of a high priest, and she obeys",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at her until she creeps into the basket to hide",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Prophets' camp",
+    "Chapel in a tree"
+   ],
+   "after": "She sits in the basket with the lid tied down on it, only her sour face and her roped hands looking out."
+  },
+  {
+   "name": "Mandrake root",
+   "concept": "A fat root in a mound of earth, shaped like a grumpy old man with leaves for hair, opening its mouth to scream.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "drips a sleeping potion into its mouth and pulls it out",
+     "Work"
+    ],
+    [
+     "Mining",
+     "plugs both ears and digs it out with a spade",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Upside-down trees",
+    "Giant fern valley"
+   ],
+   "after": "There is only a deep hole in the mound of earth, with a few torn leaves beside it.",
+   "classic": "mandrake root"
+  },
+  {
+   "name": "Sledge of purple logs",
+   "concept": "A woodcutters' sledge loaded with short purple logs, the cut ends showing pretty rings of pink and violet.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "saws them into fine boards for furniture",
+     "Work"
+    ],
+    [
+     "Survival",
+     "splits them into dry firewood and bundles it up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Lost woodcutters' camp",
+    "Purple forest edge"
+   ],
+   "after": "The sledge is empty, with a few purple chips lying on it."
+  },
+  {
+   "name": "Root hand with a ring",
+   "concept": "A root growing out of the ground like a giant hand, with a golden ruby ring on one of its fingers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "oils the finger and slips the ring off before the hand can close",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "blesses the root, so that it holds still, and takes the ring off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Cave under the roots",
+    "Prophets' camp",
+    "Bog of floating lights"
+   ],
+   "after": "The hand stands there with bare fingers, and the ring is gone."
+  },
+  {
+   "name": "Hollow log bath",
+   "concept": "A huge hollow log lying on two stumps, full of steaming clear water, with dry towels hung over its edge.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "drops in more hot stones from the fire and lets everyone bathe",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "throws in healing leaves and lets everyone bathe",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Twisted log cabin",
+    "Lost woodcutters' camp"
+   ],
+   "after": "The log is half empty and no longer steams, and wet towels hang over its edge."
+  },
+  {
+   "name": "Stump full of axes",
+   "concept": "A broad tree stump with seven woodcutters' axes stuck in its top, all of them blunt and spotted with rust.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "grinds the axes sharp and gives everyone one",
+     "Work"
+    ],
+    [
+     "Melee",
+     "pulls out the best ones and shows everyone how to swing them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Lost woodcutters' camp",
+    "Twisted log cabin"
+   ],
+   "after": "Only the stump is left, with seven deep cuts in its top."
+  },
+  {
+   "name": "Swollen puffball",
+   "concept": "A round purple mushroom as big as a cart, swollen and about to burst, puffing poisonous yellow dust from its cracks.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "calls down a heavy shower, for wet dust cannot fly",
+     "Attack"
+    ],
+    [
+     "Alchemy",
+     "soaks it with a potion that turns the dust into mud",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Giant fern valley",
+    "Bog of floating lights",
+    "Upside-down trees"
+   ],
+   "after": "The mushroom has sunk down wet and wrinkled, and no dust comes out of it."
+  },
+  {
+   "name": "Eye in a stump",
+   "concept": "An old tree stump with a huge yellow monster's eye in it, staring at every stranger and glowing brightly to warn the forest.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "puts it to sleep with a spell",
+     "Attack"
+    ],
+    [
+     "Doctor",
+     "lays cool wet cloths on the tired eye until it falls shut",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Knotted tree path",
+    "Prophets' camp",
+    "Chapel in a tree"
+   ],
+   "after": "Its thick lids are shut, and nothing glows any more.",
+   "classic": "monster's eye"
+  },
+  {
+   "name": "Two-headed bear",
+   "concept": "A huge bear with two heads and purple fur, sitting upright and growling with both its mouths.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches both heads behind the ears at the same time",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "hums a lullaby, first for one head and then for the other",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Cave under the roots",
+    "Twisted log cabin"
+   ],
+   "after": "It lies there fast asleep, with one head resting on top of the other."
+  },
+  {
+   "name": "Trees tied in a knot",
+   "concept": "Two thick purple trees tied together into one huge, tight knot, which blocks the way between them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "finds the right loop and undoes the knot like a tangled thread",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes the trunks as soft as rope with a spell, and they come apart",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Purple forest edge",
+    "Knotted tree path",
+    "Chapel in a tree"
+   ],
+   "after": "The two trees stand side by side, with a gap between them that is wide enough to walk through."
+  }
+ ]
+}

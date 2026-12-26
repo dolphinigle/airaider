@@ -1,0 +1,185 @@
+location: The looted temple
+enemy: Greenskins
+land: Sanctum
+rooms:
+- name: Littered temple stairs
+  concept: The foot of wide white stairs up to a great temple, with broken chests, torn books and bent candlesticks strewn over them.
+  ground: White paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bucket-headed guardians
+  concept: A temple porch with six giant stone guardians in a row, all of them wearing buckets, pots and baskets on their heads.
+  ground: Broad marble slabs
+  cover: half covered
+  holds: [fight, curio]
+- name: Hall of cooking fires
+  concept: A high pillared hall with smoky cooking fires between white statues, and hams hanging from the statues' arms.
+  ground: Sooty marble tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Hammock chapel
+  concept: A small round chapel with dozens of dirty hammocks strung between its pillars, under a dome painted with golden stars.
+  ground: Blue floor tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Trampled temple garden
+  concept: A square garden between white columns, its hedges torn out and its statues knocked off their stands.
+  ground: Muddy flat lawn
+  cover: outdoors
+  holds: [fight, curio]
+- name: Muddy holy pool
+  concept: A long marble pool full of brown mud under an open roof, with a diving board nailed to a stone saint.
+  ground: A wide marble edge
+  cover: half covered
+  holds: [fight, curio]
+- name: Empty treasure room
+  concept: A round stone room with rows of empty niches and bare stands, and a hole smashed through its thick iron door.
+  ground: Dusty stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Corridor of moustaches
+  concept: A long painted corridor where every saint on the walls has been given a black moustache, tusks and a pig's nose.
+  ground: Black and yellow tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Torn book room
+  concept: A high library with empty shelves, where the books have been stacked up as walls, beds and a chimney.
+  ground: A carpet of pages
+  cover: indoors
+  holds: [fight, curio]
+- name: Stripped temple roof
+  concept: A wide flat roof around a great dome, with half of its golden plates torn off and ladders leaning on it.
+  ground: Flat pale stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Feast on the altar
+  concept: A long high hall with a huge round window over an altar, which is piled with barrels, melons and dirty plates.
+  ground: Sticky white marble
+  cover: indoors
+  holds: [fight, boss]
+- name: Hut in god's lap
+  concept: A giant domed hall with a seated stone god as high as a tower, an orc chief's hide hut built in his lap.
+  ground: Polished dark marble
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Sawn golden elephant
+  concept: A golden temple elephant as big as a pony, with one ear missing and a big saw stuck halfway through its back.
+  kind: thing
+  skills:
+  - [Smithing, cuts it into pieces that can be carried, Work]
+  - [Alchemy, melts it down into little gold bars, Work]
+  holds: [gold]
+  rooms: [Hall of cooking fires, Empty treasure room]
+  after: Only four golden feet are left in a row on the ground, with the bent saw beside them.
+- name: Table with box leg
+  concept: A heavy marble table with a broken leg, one corner of it propped up on a small locked iron box.
+  kind: thing
+  skills:
+  - [Athletics, lifts the table and kicks a log under it in place of the box, Work]
+  - [Crafting, cuts a log to the right length and swaps it for the box, Work]
+  holds: [loot box]
+  rooms: [Torn book room, Hammock chapel]
+  after: The marble table stands level on a short wooden log, and the box is gone.
+- name: Dishwashing priest
+  concept: A handsome catfolk priest with rolled-up sleeves at a washtub, disgusted, behind a mountain of the orcs' dirty dishes.
+  kind: person
+  skills:
+  - [Spirit, prays with him until his courage comes back, Work]
+  - [Negotiation, "offers him a place in the company, without any dishes", Talk]
+  holds: [recruit]
+  rooms: [Muddy holy pool, Trampled temple garden]
+  after: He stands beside the washtub with a wide smile and his holy staff in his hand, the wet apron thrown over the dishes.
+- name: Looter on a barrel
+  concept: A dragonkin man with a bulging sack, sitting astride a barrel and scratching the gold off a picture frame.
+  kind: person
+  skills:
+  - [Roguery, sneaks up and throws a rope around him and the barrel, Walk]
+  - [Intimidation, roars at him to drop the knife and the frame, Angry]
+  holds: [captive]
+  rooms: [Empty treasure room, Corridor of moustaches]
+  after: He hangs belly down over the barrel with his wrists and ankles roped together under it, looking very annoyed.
+  classic: looter; tied over a saddle or barrel
+- name: Silver firewood
+  concept: A stack of firewood with shining silver bark beside a chopping block, all that is left of the temple's holy tree.
+  kind: thing
+  skills:
+  - [Nature, finds the pieces that are still alive, Work]
+  - [Lore, "knows what holy silver wood is worth, and packs every piece", Work]
+  holds: [material]
+  rooms: [Trampled temple garden, Torn book room]
+  after: Only the chopping block is left, with some grey splinters and an axe in it.
+- name: Tower of prayer cushions
+  concept: A swaying tower of embroidered prayer cushions, twice as high as a person, which an orc has stacked up as his seat.
+  kind: thing
+  skills:
+  - [Tailoring, "brushes them, mends the seams and ties them together", Work]
+  - [Athletics, carries off the whole swaying tower without dropping one, Work]
+  holds: [goods]
+  rooms: [Hammock chapel, Littered temple stairs]
+  after: Only one flat, dirty cushion is left on the ground.
+- name: Cursed idol
+  concept: A small golden idol with glowing green eyes on a stone block, with three fat toads in goblin hats sitting before it.
+  kind: thing
+  skills:
+  - [Spirit, breaks the curse with a holy light, Attack]
+  - [Magic, turns the curse around with a counter spell, Attack]
+  holds: [valuable item]
+  rooms: [Empty treasure room, Corridor of moustaches]
+  after: The stone block is bare, and three confused goblins in their hats sit before it.
+  classic: cursed idol
+- name: Ox on a spit
+  concept: A whole ox roasting on a long spit over a fire, the spit held up by two kneeling stone angels.
+  kind: thing
+  skills:
+  - [Cooking, carves the ox and serves everyone the best pieces, "Work, then all Rest"]
+  - [Survival, cuts off the pieces that are done and shares them out, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Hall of cooking fires, Littered temple stairs]
+  after: The two stone angels hold a bare spit over grey ashes.
+  classic: roast on a spit
+- name: Goddess with pans
+  concept: A white marble goddess with outstretched arms, smeared with soup and hung with frying pans, ladles and wet socks.
+  kind: thing
+  skills:
+  - [Artistry, "cleans the fine marble until it shines, and she blesses the squad", Work]
+  - [Spirit, "wakes her holy light, the pans fall off, and she blesses the squad", Attack]
+  holds: [next fight easier]
+  rooms: [Bucket-headed guardians, Muddy holy pool]
+  after: The goddess stands clean and white, with a soft golden light around her head and hands.
+- name: Burning pan of fat
+  concept: A wide iron pan of fat on a brick stove, with flames shooting out of it as high as a person.
+  kind: thing
+  skills:
+  - [Cooking, "puts the lid on calmly, for water would make it worse", Work]
+  - [Smithing, carries a hot iron lid over with long tongs and shuts it, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Hall of cooking fires, Hammock chapel]
+  after: A heavy lid sits tight on the pan, with a thin thread of smoke rising from it.
+- name: Goblin choir
+  concept: Three goblins in white choir robes on a bench, their mouths wide open, singing a war song far too loudly.
+  kind: person
+  skills:
+  - [Artistry, "conducts them, softer and softer, until they sing themselves to sleep", Work]
+  - [Leadership, "makes them practise the same line a hundred times, until they nod off", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Corridor of moustaches, Hammock chapel]
+  after: The three sit on the bench with their eyes shut and their heads on each other's shoulders, asleep.
+- name: Orc with incense burner
+  concept: A laughing orc woman in a torn priest's robe, swinging a heavy smoking incense burner on a chain around her head.
+  kind: person
+  skills:
+  - [Melee, strikes the burner out of the air with one blow, Attack]
+  - [Ranged, shoots through the chain, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Stripped temple roof, Bucket-headed guardians]
+  after: She looks in surprise at the short piece of chain in her hand, the burner in pieces beside her.
+- name: Door with missing gems
+  concept: A closed stone door in a white frame, with three empty holes where the looters have broken out its magic gems.
+  kind: thing
+  skills:
+  - [Alchemy, melts three new gems out of coloured glass, Work]
+  - [Mining, cuts three new gems from a piece of crystal, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Stripped temple roof, Bucket-headed guardians, Corridor of moustaches]
+  after: The door stands wide open, with three bright gems shining in its holes.

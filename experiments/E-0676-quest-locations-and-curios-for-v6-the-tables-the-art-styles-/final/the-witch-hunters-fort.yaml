@@ -1,0 +1,187 @@
+location: The witch hunters' fort
+enemy: Inquisitors
+land: Stronghold
+rooms:
+- name: Dark brick front
+  concept: The front of a dark brick fort without windows, with one iron door and a tall smoking chimney at each end.
+  ground: Sooty brick paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Practice yard
+  concept: A yard in the corner between two brick wings, with rows of straw witches on posts and archery targets.
+  ground: Raked brown sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Prison wagon shed
+  concept: A deep brick shed with a row of black wagons, each with barred windows and iron doors.
+  ground: Oily cobblestones
+  cover: half covered
+  holds: [fight, curio]
+- name: Trap store
+  concept: A low cellar with nets, snares and iron traps of every size hanging in neat rows on its walls.
+  ground: Clean red bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Long mess hall
+  concept: A very long brick vault with one endless table, a row of tall black hats on pegs and small iron lamps.
+  ground: Scrubbed dark floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Cage hall
+  concept: A high hall with three floors of empty iron cages along its walls, from birdcages to cages for giants.
+  ground: Grey iron plates
+  cover: indoors
+  holds: [fight, curio]
+- name: Silver melting room
+  concept: A hot brick room with a row of small melting ovens, shining bars of silver in stacks and moulds for blades.
+  ground: Heat-cracked clay tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Witch map room
+  concept: A square room with one enormous map across its whole back wall, covered with red pins and threads.
+  ground: Dark green carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Great chimney
+  concept: The foot of a giant round chimney, with a burning pit in which magic things melt and rainbow smoke rises.
+  ground: Hot black bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Cross-shaped roof
+  concept: A flat brick roof in the shape of a cross, with four huge smoking chimneys and dark woods far below.
+  ground: Flat tarred bricks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Vault of magic things
+  concept: A round iron vault with shelves of chained crystal balls, flying carpets, talking hats and glowing bottles up to its roof.
+  ground: Smooth steel plates
+  cover: indoors
+  holds: [fight, boss]
+  classic: vault of magic things
+- name: Heart of the fort
+  concept: A high domed hall where four long corridors meet, with a giant iron wheel of candles hanging in its middle.
+  ground: Black and red tiles
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Golden goose
+  concept: A golden goose sitting proudly on a straw nest, heavy golden eggs shining out from under her.
+  kind: animal
+  skills:
+  - [Cooking, puts a bowl of warm corn in front of her and takes the eggs while she eats, Work]
+  - [Artistry, dances like a handsome gander until she forgets her eggs, Work]
+  holds: [gold]
+  rooms: [Cage hall, Long mess hall]
+  after: She sits on the bare straw and looks around in surprise.
+- name: Shooting prize
+  concept: A small locked box on top of a tall, greased pole, the prize for the witch hunters' best shot.
+  kind: thing
+  skills:
+  - [Ranged, shoots the box down with one arrow, Attack]
+  - [Athletics, climbs up the slippery pole and brings the box down, Work]
+  holds: [loot box]
+  rooms: [Practice yard, Dark brick front]
+  after: The top of the greased pole is bare.
+- name: Unpaid bounty hunter
+  concept: A woman in a long leather coat with a crossbow on her back, sitting on a trunk with a pile of unpaid bills.
+  kind: person
+  skills:
+  - [Negotiation, offers her a contract that really pays, Talk]
+  - [Leadership, tells her that this company pays its people before anybody else, Talk]
+  holds: [recruit]
+  rooms: [Dark brick front, Long mess hall]
+  after: She sits on the trunk with a wide grin, the bills torn into little pieces around her.
+  classic: bounty hunter
+- name: Cage sweeper
+  concept: An orc woman in a jailer's leather apron, sweeping the inside of a big iron cage, its door wide open behind her.
+  kind: person
+  skills:
+  - [Roguery, tiptoes up and shuts the door behind her, Walk]
+  - [Melee, kicks the door shut with one blow, Attack]
+  holds: [captive]
+  rooms: [Cage hall, Prison wagon shed]
+  after: She stands behind the locked bars with her hands in irons and a sour face, the broom beside her.
+  classic: cage
+- name: Bundle of flying brooms
+  concept: A bundle of witches' brooms floating in the air, held down by a chain on a heavy iron weight.
+  kind: thing
+  skills:
+  - [Nature, "knows which of the brooms are of true flying wood, and takes them down", Work]
+  - [Crafting, pulls the brooms down and saws off the flying sticks, Work]
+  holds: [material]
+  rooms: [Great chimney, Cross-shaped roof]
+  after: The chain lies slack around the iron weight, with a few broom twigs beside it.
+- name: Crate of iron traps
+  concept: An open crate full of big iron traps, every one of them set, with its teeth wide apart.
+  kind: thing
+  skills:
+  - [Survival, springs them one by one with a stick and packs them up, Work]
+  - [Smithing, "loosens their springs, folds them up and packs them", Work]
+  holds: [goods]
+  rooms: [Trap store, Prison wagon shed]
+  after: The crate is empty.
+- name: Magic lamp in chains
+  concept: A little golden oil lamp on an iron stand, wrapped in far too many chains, with blue smoke curling from its spout.
+  kind: thing
+  skills:
+  - [Alchemy, eats through the chains with acid, Work]
+  - [Magic, opens all the chains with a spell, Attack]
+  holds: [valuable item]
+  rooms: [Silver melting room, Witch map room]
+  after: The chains lie open on the iron stand, and the lamp is gone.
+- name: Chained unicorn
+  concept: A white unicorn with a golden mane, chained to an iron post and hanging its head.
+  kind: animal
+  skills:
+  - [Animal Handling, "calms it and takes off the chain, and it heals everyone with its horn", Work]
+  - [Smithing, "cuts the chain, and it heals everyone with its horn", Work]
+  holds: [heals the squad]
+  rooms: [Cage hall, Prison wagon shed]
+  after: It stands beside the post without a chain, its head high and its horn shining.
+- name: Rack of silver weapons
+  concept: A rack of shining silver swords, axes and spears, freshly made and still without grips.
+  kind: thing
+  skills:
+  - [Melee, picks the best blade for everyone and shows how to swing it, Work]
+  - [Crafting, winds leather around the grips and gives everyone a weapon, Work]
+  holds: [next fight easier]
+  rooms: [Silver melting room, Practice yard]
+  after: The rack is empty.
+  classic: silver weapons
+- name: Dancing fiddle
+  concept: A red fiddle playing by itself on an iron stand, a ring of worn-out shoes around it, for everyone must dance to it.
+  kind: thing
+  skills:
+  - [Artistry, "sings faster and faster, and it plays along until its strings break", Work]
+  - [Ranged, shoots through its strings with one arrow, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Witch map room, Great chimney]
+  after: The fiddle hangs silent on its stand, with all its strings broken.
+- name: Messenger pigeons
+  concept: A little pigeon house on a post with six white pigeons, ready to fly off with red letters on their legs.
+  kind: animal
+  skills:
+  - [Animal Handling, takes the letters off their legs with calm hands, Work]
+  - [Roguery, distracts them with crumbs and steals the letters off their legs, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Cross-shaped roof, Dark brick front]
+  after: The pigeons sit in a row and coo, without any letters on their legs.
+- name: Huge guard dog
+  concept: A guard dog as big as a calf, with a spiked iron collar and bared teeth, straining at its short chain on a post.
+  kind: animal
+  skills:
+  - [Intimidation, growls back deeper and louder until it lies down, Angry]
+  - [Alchemy, gives it a sausage with sleeping powder, Work]
+  holds: ["danger: one injury"]
+  rooms: [Dark brick front, Trap store]
+  after: It lies at the post with its chin on its paws and its eyes closed.
+  classic: guard dog
+- name: Gate with a giant cross
+  concept: A black double gate between two brick posts, held shut by a huge iron bar in the shape of a cross.
+  kind: thing
+  skills:
+  - [Athletics, lifts the huge iron cross out of its hooks, Work]
+  - [Mining, levers the iron cross out of its hooks with a pickaxe, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Practice yard, Dark brick front, Long mess hall]
+  after: Both wings of the gate stand open, with the iron cross leaning against a post.

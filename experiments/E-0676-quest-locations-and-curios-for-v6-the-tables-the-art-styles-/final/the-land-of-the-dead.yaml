@@ -1,0 +1,187 @@
+location: The land of the dead
+enemy: Ghosts
+land: Otherworld
+rooms:
+- name: White flower meadow
+  concept: An endless pale meadow of tall white flowers under a black sky, with low round hills far away.
+  ground: Short silver grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Lantern road
+  concept: A winding road between two endless lines of lanterns on posts, climbing over dark hills under a black sky.
+  ground: Pale trodden dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ferry landing
+  concept: A stone landing at a wide, silent black river, with a long black boat and a lamp on its bow.
+  ground: Flat grey stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Waiting hall
+  concept: A white pillared hall open to a black sky, with row after row of empty marble benches.
+  ground: Polished white marble
+  cover: half covered
+  holds: [fight, curio]
+- name: Hill of left things
+  concept: A hill heaped with all that the dead leave behind, such as crowns, crutches, suitcases and hats.
+  ground: Bare grey earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Black fruit orchard
+  concept: Rows of bone-white trees with shining black fruit on their bare branches.
+  ground: Fine white sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Moon pool
+  concept: A round pool of silver water with a full moon shining in it, although the sky above is black and empty.
+  ground: Flat white pebbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bridge of light
+  concept: A slender bridge of pale light crossing a deep dark valley between two cliffs, further back.
+  ground: A broad cliff edge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hall of names
+  concept: A gigantic grey hall with thousands of small names cut into its walls from the floor up into the dark.
+  ground: Smooth grey slate
+  cover: indoors
+  holds: [fight, curio]
+- name: Cave of soul jars
+  concept: A low cave with shelves cut into its walls, and glass jars on them with a small pale light in each.
+  ground: Dry dark earth
+  cover: indoors
+  holds: [fight, curio]
+- name: Gate of heaven
+  concept: A white and golden gate as high as a mountain among white clouds, warm light shining through the gap between its doors.
+  ground: Firm white cloud
+  cover: outdoors
+  holds: [fight, boss]
+  classic: gate of heaven
+- name: Hill of the great scales
+  concept: A round hill with white steps and a pair of golden scales as high as a tower against the black sky.
+  ground: Broad white stone
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Ghost with too much gold
+  concept: A see-through man in a rich fur coat, clinging to a big chest of gold that he cannot take along.
+  kind: person
+  skills:
+  - [Negotiation, explains to him that nobody pays with gold where he is going, Talk]
+  - [Spirit, "shows him the light that waits for him, and he lets go", Attack]
+  holds: [gold]
+  rooms: [Ferry landing, Lantern road]
+  after: He floats a little above the ground beside his empty chest, light and smiling.
+- name: Ghost slime with a box
+  concept: A big lump of see-through blue slime with a gloomy face, a small locked box floating inside it.
+  kind: thing
+  skills:
+  - [Cooking, salts it like a snail until it shrinks, Work]
+  - [Alchemy, dries it out with a white powder, Work]
+  holds: [loot box]
+  rooms: [Cave of soul jars, Black fruit orchard]
+  after: The slime has shrunk to a low, wrinkled heap, and the box is gone.
+  classic: ghost slime
+- name: Woman who is not dead
+  concept: A rosy wolfkin woman in travel leathers on a white bench, the ticket of the dead in her hand and a furious face.
+  kind: person
+  skills:
+  - [Doctor, feels her pulse and tells everyone that she is alive, Work]
+  - [Lore, finds the mistake with her name in the list of the dead, Work]
+  holds: [recruit]
+  rooms: [Waiting hall, Hall of names]
+  after: She sits there laughing with her arms wide open, the torn ticket at her feet.
+- name: Soul catcher
+  concept: An elf woman in a dark veil kneeling beside a heap of lantern strings, stuffing small pale lights into glass jars.
+  kind: person
+  skills:
+  - [Magic, makes the lantern strings wind themselves around her, Attack]
+  - [Intimidation, "roars at her to let the souls go, and ties her up", Angry]
+  holds: [captive]
+  rooms: [Lantern road, Cave of soul jars]
+  after: She kneels there sulking, her arms and wrists bound by a string of shining lanterns, and the jars are open and empty.
+- name: Piece of the black sky
+  concept: A jagged piece of black sky standing in the ground like broken glass, small stars glittering inside it.
+  kind: thing
+  skills:
+  - [Mining, breaks it into pieces with a pickaxe, Work]
+  - [Crafting, "cuts it into squares, as one cuts glass", Work]
+  holds: [material]
+  rooms: [White flower meadow, Bridge of light]
+  after: Only a low grey splinter is left in the ground, without any stars.
+- name: Burial boat
+  concept: A small painted boat on two stones, loaded with cloth, wine jars and tools for a dead lord.
+  kind: thing
+  skills:
+  - [Tailoring, ties everything up in the cloth and leaves a flower as thanks, Work]
+  - [Survival, packs what the living need more and leaves a flower as thanks, Work]
+  holds: [goods]
+  rooms: [Ferry landing, Hill of left things]
+  after: The boat is empty except for one white flower.
+- name: Golden apple tree
+  concept: A small white tree full of long thorns, with one golden apple in the middle of them.
+  kind: thing
+  skills:
+  - [Ranged, "shoots through the stalk, and the apple rolls out", Attack]
+  - [Nature, strokes the bark until the tree draws its thorns aside, Work]
+  holds: [valuable item]
+  rooms: [Black fruit orchard, White flower meadow]
+  after: The tree stands there with all its thorns, and the apple is gone.
+- name: Fountain of forgetting
+  concept: A small white fountain with silver water, one sip of which makes people forget what hurts.
+  kind: thing
+  skills:
+  - [Lore, "knows that only one sip is safe, and gives everyone one", "Work, then all Rest"]
+  - [Alchemy, "thins the water, so that everyone can drink and forget only the pain", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Moon pool, Waiting hall]
+  after: The fountain is dry.
+- name: Soul in a jar
+  concept: A tall glass jar with a lead seal, a little see-through knight inside it knocking on the glass.
+  kind: thing
+  skills:
+  - [Smithing, "cuts the lead seal, and the knight joins the next fight", Work]
+  - [Spirit, "breaks the seal with a blessing, and the knight joins the next fight", Attack]
+  holds: [next fight easier]
+  rooms: [Cave of soul jars, Hall of names, Hill of left things]
+  after: The jar is open and empty, with the broken seal beside it.
+  classic: soul in a jar
+- name: Banshee
+  concept: A see-through woman with long white hair sitting on a stone, taking a deep breath for a scream that breaks bones.
+  kind: person
+  skills:
+  - [Artistry, "sings with her, softer and softer, until her scream is a song", Work]
+  - [Doctor, "gives her honey for her sore throat, and she need not scream", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Moon pool, White flower meadow]
+  after: She sits on her stone with her eyes closed and hums softly.
+  classic: banshee
+- name: Angel with a trumpet
+  concept: A stone angel with puffed-up cheeks, just about to blow the long trumpet that wakes the dead.
+  kind: thing
+  skills:
+  - [Athletics, climbs up and stuffs the trumpet with armfuls of flowers, Work]
+  - [Nature, makes white flowers grow in the trumpet until it is full, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Lantern road, Waiting hall, White flower meadow]
+  after: The trumpet is stuffed full of white flowers, and the angel looks surprised.
+- name: Angry ghost
+  concept: A see-through warrior with torn chains on his wrists, beating his fists on a big stone and roaring.
+  kind: person
+  skills:
+  - [Melee, fights him with bare fists until all his anger is gone, Attack]
+  - [Negotiation, "asks him who did it, and tells him that the man is dead too", Talk]
+  holds: ["danger: one injury"]
+  rooms: [Hill of left things, Bridge of light]
+  after: He sits on the stone with his chin in his hands, tired and calm.
+  classic: angry ghost
+- name: Three-headed ghost dog
+  concept: A giant see-through dog with three heads, sitting in a stone gateway and growling with all three mouths.
+  kind: animal
+  skills:
+  - [Animal Handling, scratches all three heads in turn until it rolls over and sleeps, Work]
+  - [Cooking, "bakes three honey cakes, one for every head, and it falls asleep", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Bridge of light, Ferry landing, Hall of names]
+  after: It lies asleep beside the open gateway, its three heads side by side.

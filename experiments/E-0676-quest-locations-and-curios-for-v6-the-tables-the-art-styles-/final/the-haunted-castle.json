@@ -1,0 +1,460 @@
+{
+ "location": "The haunted castle",
+ "enemy": "Ghosts",
+ "land": "Stronghold",
+ "rooms": [
+  {
+   "name": "Blue candle gatehouse",
+   "concept": "A heavy castle gatehouse with its doors open and a blue candle burning in every narrow window.",
+   "ground": "Uneven old cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Courtyard of coaches",
+   "concept": "A castle courtyard with a long row of the guests' golden coaches, all grey with dust and cobwebs.",
+   "ground": "Weedy paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Servants' hall",
+   "concept": "A long plain low hall with scrubbed tables, wooden bowls and a hundred white aprons on hooks.",
+   "ground": "Bare grey flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "servants' hall"
+  },
+  {
+   "name": "Great roasting kitchen",
+   "concept": "A sooty kitchen with three hearths as big as gates and spits long enough for a whole ox.",
+   "ground": "Greasy stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Armour corridor",
+   "concept": "A narrow, high corridor with suits of armour along both walls, each one holding a blue candle.",
+   "ground": "A long blue carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tapestry stairs",
+   "concept": "A wide stone staircase winding upwards past a faded tapestry of a royal hunt, as high as a house.",
+   "ground": "A broad stone landing",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Minstrels' room",
+   "concept": "A round room with a little stage, and with lutes, drums and harps hanging all over its walls.",
+   "ground": "Dusty polished boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "King's bath",
+   "concept": "A white marble bath hall with golden lion heads for taps and a sunken bath full of dust.",
+   "ground": "Smooth white marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Queen's grey bedroom",
+   "concept": "A bedroom of faded grey silk, with a tall curtained bed and a cracked mirror with silver swans on it.",
+   "ground": "A thick grey carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great chandelier hall",
+   "concept": "A round dance hall under one gigantic chandelier, as wide as a house and full of blue candles.",
+   "ground": "Shining dark parquet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "hall with a great chandelier"
+  },
+  {
+   "name": "Dead king's throne room",
+   "concept": "A cold black hall with a stone throne at the top of many steps, between two rows of torn royal flags.",
+   "ground": "Black stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Endless feast hall",
+   "concept": "A huge hall with long tables set for a feast, dusty golden plates and blue candles as far as one can see.",
+   "ground": "Broad stone floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "table set for a feast"
+  }
+ ],
+ "curios": [
+  {
+   "name": "Drinking ghost",
+   "concept": "A broad see-through knight at a small table with two giant mugs and a purse of gold, waiting for somebody to drink against.",
+   "kind": "person",
+   "skills": [
+    [
+     "Alchemy",
+     "swallows a powder against drunkenness first and wins",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "pours every mug secretly into a boot and wins",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Minstrels' room",
+    "Servants' hall"
+   ],
+   "after": "He snores with his cheek on the table, the mugs are empty and the purse is gone."
+  },
+  {
+   "name": "Pie as hard as stone",
+   "concept": "A dusty old pie as big as a cart wheel on a low table, the corner of a small box looking out of its crust.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the crust open with a pickaxe",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "softens the crust with hot broth and cuts it open",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Great roasting kitchen",
+    "Servants' hall"
+   ],
+   "after": "The pie is broken open in the middle, and the hole in it is empty."
+  },
+  {
+   "name": "Tired jester",
+   "concept": "A catfolk man in a jester's suit with bells, slumped on a stool with his juggling knives, after a hundred nights without a break.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "plays the fool for the ghosts in his place, so that he can leave",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "offers him real pay instead of ghosts' applause",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Minstrels' room",
+    "Great chandelier hall"
+   ],
+   "after": "He sits on the edge of his stool with a wide grin, keeping four knives in the air."
+  },
+  {
+   "name": "Silver spoon thief",
+   "concept": "A dragonkin woman in a stolen apron, sitting on an old wooden neck board and stuffing silver spoons into her sleeves.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and claps the board shut around her neck and wrists",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at her to put her own neck into the board",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Servants' hall",
+    "Great roasting kitchen"
+   ],
+   "after": "She sits there sulking, her neck and both wrists locked in the wooden board and the spoons in her lap."
+  },
+  {
+   "name": "Unicorn hair tapestry",
+   "concept": "A small tapestry on a standing wooden frame, its white unicorn woven out of real, shining unicorn hair.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "pulls out the shining hairs one by one and winds them up",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the old way of weaving and undoes the one right knot",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Tapestry stairs",
+    "Queen's grey bedroom"
+   ],
+   "after": "The tapestry shows its garden with a bare hole in the shape of a unicorn."
+  },
+  {
+   "name": "Tower of copper pots",
+   "concept": "A tower of dusty copper pots and pans, stacked up higher than a person.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "knocks out the dents and stacks the pots inside each other",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "picks the pots that a good cook would pay for",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Great roasting kitchen",
+    "Courtyard of coaches"
+   ],
+   "after": "Only one old pot with a hole in it is left."
+  },
+  {
+   "name": "Golden toy ship",
+   "concept": "A golden ship as long as an arm, sailing round and round by itself in a marble basin on a foot.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "lifts it out and stops the clockwork inside",
+     "Work"
+    ],
+    [
+     "Magic",
+     "ends the old spell that drives it",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "King's bath",
+    "Great chandelier hall"
+   ],
+   "after": "The water in the basin is still, and the ship is gone."
+  },
+  {
+   "name": "King's foot bath",
+   "concept": "A soft red armchair with a golden foot bath in front of it, full of hot steaming water.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "stirs in salts and cares for everyone's feet and wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Nature",
+     "throws in healing herbs, and everyone has a foot bath",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "King's bath",
+    "Queen's grey bedroom"
+   ],
+   "after": "The foot bath is empty, and wet towels hang over the armchair."
+  },
+  {
+   "name": "Torn royal banner",
+   "concept": "A big torn banner on a stand, so faded that its golden lion can hardly be seen.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "mends it with golden thread, for the king's ghosts bow to it",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "paints the lion anew, for the king's ghosts bow to it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Blue candle gatehouse",
+    "Courtyard of coaches"
+   ],
+   "after": "The banner hangs there whole and bright, a golden lion on red."
+  },
+  {
+   "name": "Flying knives and forks",
+   "concept": "A small table laid for dinner, with all its knives and forks hovering in the air above it, points forward.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "breaks the spell, and they all drop",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "shoots them down one after the other",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Great chandelier hall",
+    "Queen's grey bedroom"
+   ],
+   "after": "All the knives and forks lie still on the table between the plates."
+  },
+  {
+   "name": "Dead king on his throne",
+   "concept": "A withered see-through king with burning eyes on a carved throne, one hand raised to call his guards.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "greets him with the right old words of the court",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "presents the squad to him as his new knights",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Tapestry stairs",
+    "Armour corridor"
+   ],
+   "after": "He leans back on his throne with half-closed eyes, his hand resting in his lap.",
+   "classic": "dead king on his throne"
+  },
+  {
+   "name": "Headless suit of armour",
+   "concept": "A suit of armour with its helmet under one arm, lifting a great axe with the other.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "knocks its legs away, and it falls to pieces",
+     "Attack"
+    ],
+    [
+     "Spirit",
+     "drives the ghost out with a holy light, and it falls to pieces",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Armour corridor",
+    "Blue candle gatehouse"
+   ],
+   "after": "The armour lies there in a heap of pieces, with the axe on top.",
+   "classic": "haunted suit of armour"
+  },
+  {
+   "name": "Guards with crossed halberds",
+   "concept": "Two see-through guards in front of a stone archway, their long halberds crossed so that nobody can get through.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "knows the old password of the castle",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "gives them the order to step aside in a general's voice",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Blue candle gatehouse",
+    "Courtyard of coaches",
+    "Tapestry stairs"
+   ],
+   "after": "They stand to the left and right of the open archway, their halberds upright."
+  }
+ ]
+}

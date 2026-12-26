@@ -1,0 +1,459 @@
+{
+ "location": "The velvet dungeon",
+ "enemy": "Ensorcelled thralls",
+ "land": "Caves",
+ "rooms": [
+  {
+   "name": "Bookcase stairs",
+   "concept": "The foot of a narrow winding stair with a purple carpet, coming down from a secret door behind a bookcase.",
+   "ground": "Purple carpet on stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Purple lamp corridor",
+   "concept": "A long low corridor with velvet curtains on golden rods in front of every cell, and purple lamps between them.",
+   "ground": "A long dark carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Golden cells",
+   "concept": "A row of small cells behind golden bars, each with a silk bed, a carpet and a painted window with a false view.",
+   "ground": "Polished red tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Guards' parlour",
+   "concept": "A snug guardroom with velvet armchairs around a fireplace, and black cloaks and silver helmets on the wall.",
+   "ground": "Worn floorboards and rugs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Deep pit cell",
+   "concept": "The bottom of a deep round pit of bare wet stone, with scratches all over its walls and a small grate far above.",
+   "ground": "Old straw on stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "oubliette (a deep pit cell)"
+  },
+  {
+   "name": "Collar smithy",
+   "concept": "A hot, dark smithy with a glowing forge, two anvils and hundreds of silver collars hanging from the beams.",
+   "ground": "Black packed ash",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Chain hall",
+   "concept": "A high vaulted hall where silver chains hang from the roof as thick as rain.",
+   "ground": "Shining black stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Broken wall cave",
+   "concept": "A wild dripping cave with purple crystals, and a broken brick wall with velvet curtains behind its hole.",
+   "ground": "Bare wet rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dungeon kitchen",
+   "concept": "A low sooty kitchen with a long iron stove, copper pots and rows of silver dish covers.",
+   "ground": "Greasy flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mask store",
+   "concept": "A narrow room with shelves of iron and silver masks up to the roof, a faint purple light in their empty eyes.",
+   "ground": "Dusty dark boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tower of cells",
+   "concept": "A round hall with six floors of golden-barred cells all around it, joined by narrow iron balconies.",
+   "ground": "A round velvet carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Throne of chains",
+   "concept": "A hall hung with purple velvet, where silver chains from every side run together at a high black throne.",
+   "ground": "Black and purple marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Ransom chest",
+   "concept": "A black chest with crossed silver chains around it, so full of ransom gold that its lid does not close.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "picks the padlock on the chains",
+     "Work"
+    ],
+    [
+     "Melee",
+     "breaks the chains with one heavy blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Guards' parlour",
+    "Chain hall"
+   ],
+   "after": "The lid is thrown open, the chains lie on the ground, and the chest is empty."
+  },
+  {
+   "name": "White cat on a box",
+   "concept": "A huge, fluffy white cat with a purple bow, lying on a small locked box and looking down its nose.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "tickles its chin until it rolls over, and gives it a ball of wool",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "rolls a ball of wool past it, and it jumps after it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Bookcase stairs",
+    "Guards' parlour"
+   ],
+   "after": "The cat lies on its back with a ball of purple wool between its paws, and the box is gone."
+  },
+  {
+   "name": "Man in an iron mask",
+   "concept": "A man in a torn fine shirt sitting on a stool, his whole head locked into an iron mask with two eye holes.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "knocks out the rivets one by one",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "drips acid into the rusty lock until it falls off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Mask store",
+    "Deep pit cell"
+   ],
+   "after": "A handsome man with a wild beard sits there laughing, the open iron mask on his knee.",
+   "classic": "person in an iron mask"
+  },
+  {
+   "name": "Collar maker",
+   "concept": "A smug wolfkin man in a leather apron and a velvet cap, polishing silver collars at a small heavy workbench.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and snaps one of his own collars around his neck",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at him to try on his own collar",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Collar smithy",
+    "Mask store"
+   ],
+   "after": "He sits against his bench in one of his own collars, chained to its leg, his wrists in cuffs and his ears flat.",
+   "classic": "iron collar and chain"
+  },
+  {
+   "name": "Barrel of broken collars",
+   "concept": "An open barrel full of broken silver collars, still glowing with purple magic.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "melts the magic silver down into small bars",
+     "Work"
+    ],
+    [
+     "Magic",
+     "calms the wild magic, so that the silver can be carried",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Collar smithy",
+    "Broken wall cave"
+   ],
+   "after": "The barrel is empty and dark, with one rusty buckle at its foot."
+  },
+  {
+   "name": "Shelf of taken things",
+   "concept": "A tall open shelf with the good boots, cloaks, hats and bags that were taken from the prisoners.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "picks out the good cloth and mends the tears",
+     "Work"
+    ],
+    [
+     "Survival",
+     "picks the best boots and bags for a long march",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Golden cells",
+    "Purple lamp corridor"
+   ],
+   "after": "The shelf is empty except for one boot with a hole in it."
+  },
+  {
+   "name": "Whispering collar",
+   "concept": "A collar of big diamonds on a black velvet bust, with purple smoke curling out of it in the shape of whispering lips.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "prays over it until the curse goes out like a candle",
+     "Attack"
+    ],
+    [
+     "Lore",
+     "says the old word that makes it hold its tongue",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Mask store",
+    "Chain hall"
+   ],
+   "after": "The velvet bust is bare, and the smoke is gone."
+  },
+  {
+   "name": "Dinner trolley",
+   "concept": "A golden trolley with a roast chicken, soup and pudding under silver covers, meant for the richest prisoner.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "warms everything up again and serves it to everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "feeds everyone hot soup and changes their bandages",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Dungeon kitchen",
+    "Golden cells"
+   ],
+   "after": "The silver covers lie beside empty plates and a heap of chicken bones."
+  },
+  {
+   "name": "Board of collar keys",
+   "concept": "A wooden board on two feet, hung with a hundred tiny silver keys that open the guards' collars.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads the signs on them and gives everyone the guards' keys",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "files a few of them into keys that fit every collar",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Guards' parlour",
+    "Purple lamp corridor"
+   ],
+   "after": "The board is bare, with a hundred empty hooks."
+  },
+  {
+   "name": "Lightning pillar",
+   "concept": "A silver pillar twice as high as a person with a ball on its top, throwing purple lightning in all directions.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots the ball off its top",
+     "Attack"
+    ],
+    [
+     "Mining",
+     "knocks the ball down with a pickaxe tied to a long wooden pole",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Chain hall",
+    "Broken wall cave"
+   ],
+   "after": "The pillar is dark, and its silver ball lies in two halves at its foot."
+  },
+  {
+   "name": "Living chains",
+   "concept": "A thick iron post with five silver chains rearing up around it like snakes, open cuffs for mouths.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "dodges around the post until the chains have knotted themselves up",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "plays a wild dance, and the chains knot themselves up dancing",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Deep pit cell",
+    "Chain hall"
+   ],
+   "after": "The chains lie around the post in one big harmless knot."
+  },
+  {
+   "name": "Tell-tale prisoner",
+   "concept": "An elf woman in a tall golden cage, her hands at her mouth to call the guards for an extra dinner.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "hands her a hot fried sausage before she can shout",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "offers her a sausage from the lunch bag for her silence",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Dungeon kitchen",
+    "Purple lamp corridor"
+   ],
+   "after": "She sits in the cage with full cheeks and a big sausage in her hand, winking."
+  },
+  {
+   "name": "Gate with a winch",
+   "concept": "A heavy iron grate let down between two stone posts, with a big rusty winch on one of them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "turns the rusty winch with full strength",
+     "Work"
+    ],
+    [
+     "Mining",
+     "levers the grate up bit by bit and jams it at the top",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Bookcase stairs",
+    "Purple lamp corridor",
+    "Broken wall cave"
+   ],
+   "after": "The iron grate is raised high between its posts, and the way under it is free.",
+   "classic": "portcullis with a winch"
+  }
+ ]
+}

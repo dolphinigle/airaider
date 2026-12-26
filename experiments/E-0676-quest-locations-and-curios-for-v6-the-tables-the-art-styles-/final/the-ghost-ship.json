@@ -1,0 +1,461 @@
+{
+ "location": "The ghost ship",
+ "enemy": "Ghosts",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "Dead harbour",
+   "concept": "A foggy quay with broken wooden cranes, and the masts of sunken ships sticking out of the still water.",
+   "ground": "Wet cobblestones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black gangway",
+   "concept": "The huge black side of an old ship rising out of the fog, with a steep gangway and green lamps along its rail.",
+   "ground": "Worn quay stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Seaweed deck",
+   "concept": "A broad main deck hung with seaweed, with three giant masts and torn grey sails.",
+   "ground": "Wet deck planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bow of the ship",
+   "concept": "The pointed front of the ship with a rusty anchor as big as a cart, and a wooden mermaid leaning out into the fog.",
+   "ground": "Salt-stained planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hammock deck",
+   "concept": "A low dark deck with rows of empty hammocks, all swinging together although the ship lies still.",
+   "ground": "Creaking dry planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "hammock deck"
+  },
+  {
+   "name": "Ship doctor's cabin",
+   "concept": "A small white cabin with a wooden operating table, shelves of brown jars and one swinging lamp.",
+   "ground": "White painted boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Passengers' dining room",
+   "concept": "A grand ship's dining room with crystal lamps and golden mirrors, its tables and chairs overgrown with shells.",
+   "ground": "A soaked red carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dead captain's cabin",
+   "concept": "A wide cabin with a curved row of windows full of green fog, a carved bed and heaps of rotten sea charts.",
+   "ground": "Dark polished planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "captain's cabin"
+  },
+  {
+   "name": "Anchor chain room",
+   "concept": "A narrow iron-walled room filled by a mountain of anchor chain, every link as big as a person.",
+   "ground": "Rusty iron plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Rotten cargo hold",
+   "concept": "A high dark hold with stacks of burst crates, green light falling in through a jagged hole in the ship's side.",
+   "ground": "Damp sandy boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ghost wheel deck",
+   "concept": "The high back deck of the ship, with a great steering wheel turning slowly by itself between three tall lanterns.",
+   "ground": "Broad bleached planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Glowing ship's belly",
+   "concept": "The very bottom of the ship, with huge curved ribs of wood standing in water that glows green.",
+   "ground": "A broad wooden walkway",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Soup bowl full of gold",
+   "concept": "A giant china soup bowl on a carved foot, full of gold coins under a crust of sharp grey shells.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "chips the crust off with a small hammer and takes out the coins",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "pours vinegar over the shells until they crumble, and takes out the coins",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Passengers' dining room",
+    "Dead captain's cabin"
+   ],
+   "after": "The bowl is empty and clean, with bits of broken shell around its foot."
+  },
+  {
+   "name": "Box in an anchor chain",
+   "concept": "A small locked box wound up in a thick rusty anchor chain, one loop over the other.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts through one link, and the chain falls apart",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "lifts the heavy loops off one after the other",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Anchor chain room",
+    "Black gangway"
+   ],
+   "after": "The chain lies there in loose loops, and the box is gone."
+  },
+  {
+   "name": "Scrubbing sailor",
+   "concept": "A tired man with tattooed arms on his knees, scrubbing the planks day and night because the ghosts told him to.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "orders him to stop, for his watch is over",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers him a job with good pay and no scrubbing",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Seaweed deck",
+    "Ship doctor's cabin"
+   ],
+   "after": "He kneels upright with a wide grin and salutes, the brush thrown into the bucket."
+  },
+  {
+   "name": "Looter in a captain's coat",
+   "concept": "A catfolk woman in a dead captain's hat and coat, sitting against the stump of a mast with golden watches all along her arm.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "pushes her against the mast and ties her fast",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at her to put her arms around the mast behind her",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Passengers' dining room",
+    "Hammock deck"
+   ],
+   "after": "She sits there furious, tied to the stump of the mast by her chest and her wrists, the hat down over one eye.",
+   "classic": "tied to a mast"
+  },
+  {
+   "name": "Moonlight sail",
+   "concept": "A torn sail on a broken wooden frame, its cloth as thin as mist and glowing like moonlight.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts out the good cloth along the seams",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "takes the pegs out of the frame and rolls the cloth up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Anchor chain room",
+    "Rotten cargo hold"
+   ],
+   "after": "The wooden frame is empty, with a few grey threads hanging from it."
+  },
+  {
+   "name": "Sacks of coffee",
+   "concept": "A pile of fat brown coffee sacks as high as a person, shining beans running out of a burst one.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "roasts a handful from each sack and takes the good ones",
+     "Work"
+    ],
+    [
+     "Survival",
+     "finds the sacks that have stayed dry and wraps them in oiled cloth",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Rotten cargo hold",
+    "Dead harbour"
+   ],
+   "after": "Only the burst sack is left, lying flat with a few beans around it."
+  },
+  {
+   "name": "Treasure map",
+   "concept": "A treasure map pinned to the top of a barrel by a dagger, with a see-through hand holding on to the dagger.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "prays for the dead man, and his hand lets go and fades away",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the dagger out of the ghost hand",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Dead captain's cabin",
+    "Hammock deck"
+   ],
+   "after": "Only a deep dagger hole is left in the top of the barrel.",
+   "classic": "treasure map"
+  },
+  {
+   "name": "Barrel of sauerkraut",
+   "concept": "An open barrel of sauerkraut with a big wooden fork in it and a stack of tin plates beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "knows that it cures every sailor's weakness, and fills the plates",
+     "Work, then all Rest"
+    ],
+    [
+     "Cooking",
+     "warms it up with bacon and fills the plates",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Passengers' dining room",
+    "Ship doctor's cabin"
+   ],
+   "after": "The barrel is empty, and the tin plates are licked clean."
+  },
+  {
+   "name": "Ship's bell",
+   "concept": "A big green ship's bell in a wooden frame, its clapper bent and stuck.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "straightens the clapper and rings it, for its sound drives off the dead",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "blesses it and rings it, for its sound drives off the dead",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Bow of the ship",
+    "Seaweed deck"
+   ],
+   "after": "The bell swings in its frame, bright and golden.",
+   "classic": "bell that drives off the dead"
+  },
+  {
+   "name": "Loose cannon",
+   "concept": "A heavy ship's cannon on four wheels with its ropes torn, about to roll over everyone.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "hammers wedges under its wheels and ties it down",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "stops it with one shoulder and kicks the wedges in",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Dead captain's cabin",
+    "Hammock deck"
+   ],
+   "after": "Wooden wedges block all four wheels, and new ropes hold the cannon fast."
+  },
+  {
+   "name": "Ghost with a speaking horn",
+   "concept": "A see-through sailor lifting a big brass speaking horn to his mouth to call the whole crew on deck.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "sings him an old song about coming home",
+     "Work"
+    ],
+    [
+     "Lore",
+     "tells him that the war he sailed to was won long ago",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Black gangway",
+    "Seaweed deck"
+   ],
+   "after": "He gazes dreamily into the distance, the horn hanging from his hand."
+  },
+  {
+   "name": "Angry albatross",
+   "concept": "A huge white albatross on a nest of old sailors' hats, stabbing at everyone who passes with its long hooked beak.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "throws it one fish after the other until it is friendly",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "bows and dances to it, as albatrosses do when they greet a friend",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Dead harbour",
+    "Bow of the ship",
+    "Black gangway"
+   ],
+   "after": "It sits peacefully on its nest of hats with its beak resting on its chest."
+  },
+  {
+   "name": "Fallen mast",
+   "concept": "A thick broken mast lying right across the way in a tangle of ropes and torn sail.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "chops a way through with an axe",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "burns a way through with a narrow flame",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Black gangway",
+    "Seaweed deck",
+    "Bow of the ship"
+   ],
+   "after": "The mast is cut in two, with a gap in the middle wide enough to walk through."
+  }
+ ]
+}

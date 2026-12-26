@@ -1,0 +1,462 @@
+{
+ "location": "The plague city",
+ "enemy": "Ghosts",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Chained town gate",
+   "concept": "A high city gate with crossed chains over its doors, yellow flags on its towers and one small side door open.",
+   "ground": "Old cobblestones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "town gate"
+  },
+  {
+   "name": "Street of red crosses",
+   "concept": "A narrow street of tall crooked houses with a red cross on every door and pale lights behind the windows.",
+   "ground": "Mossy cobblestones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dead market square",
+   "concept": "A market square of bare wooden stalls around a tall white column, its foot covered with burnt-down candles.",
+   "ground": "Grey paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Deep back courtyard",
+   "concept": "A deep, narrow courtyard between houses five floors high, with grey washing still on the lines.",
+   "ground": "Damp brick paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Old pharmacy",
+   "concept": "A dark shop with walls of tiny drawers and painted jars, and a stuffed crocodile hanging from its beams.",
+   "ground": "Worn black tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Plague hospital",
+   "concept": "A long bare hall with two rows of narrow beds behind grey curtains, and small high windows.",
+   "ground": "Scrubbed stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bird mask room",
+   "concept": "A panelled room with a long row of black coats and white bird masks on hooks, like a row of people.",
+   "ground": "Waxed floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Green canal",
+   "concept": "A still green canal between dark house fronts, with black barges tied up under a low stone bridge.",
+   "ground": "A broad stone quay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "City wall walk",
+   "concept": "The top of a thick city wall, with a view over hundreds of dark roofs and small pale lights.",
+   "ground": "Flat grey wall stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bricked-up gold room",
+   "concept": "A golden room where the rich once locked themselves in, its windows and all but one of its doors bricked up.",
+   "ground": "Cracked marble floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black flag square",
+   "concept": "A great square in front of a dark town hall, black flags hanging from every window down to the ground.",
+   "ground": "Wide empty paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Coffin cathedral",
+   "concept": "A huge dark cathedral with coffins stacked along both sides up to its windows, and pale light on the altar.",
+   "ground": "Broad worn flagstones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Vinegar stone",
+   "concept": "A hollow stone full of brown vinegar with gold coins in it, where the sick once paid for their bread.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "boils the vinegar away with a pinch of fire powder and takes the coins out",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "sniffs it, knows that it is only old vinegar, and ladles everything out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Chained town gate",
+    "Dead market square"
+   ],
+   "after": "The hollow stone is empty and dry, with a brown edge."
+  },
+  {
+   "name": "Ghost cats on a box",
+   "concept": "Three see-through cats asleep in a heap on top of a small locked box.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "strokes them until they stretch and climb down",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "rolls a ball of wool past them, and they jump down after it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Deep back courtyard",
+    "Street of red crosses"
+   ],
+   "after": "The three cats sit on the ground and lick their paws, and the box is gone."
+  },
+  {
+   "name": "Tired plague doctor",
+   "concept": "A dragonkin man in a long black coat, sitting on his doctor's bag with a bird mask in his hands, his head hanging.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him that nobody could have saved more people",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers him a place where his patients can still get well",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Plague hospital",
+    "Bird mask room"
+   ],
+   "after": "He sits up on his bag with clear eyes and a small smile, his sleeves rolled up."
+  },
+  {
+   "name": "Ring thief in a wheelbarrow",
+   "concept": "A wolfkin man asleep on his back in a wheelbarrow, with dead people's rings on all his fingers.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and ties him into the wheelbarrow before he wakes",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "wakes him with a roar, and he lies still to be tied",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Deep back courtyard",
+    "Green canal"
+   ],
+   "after": "He lies in the wheelbarrow wide awake and cross, his hands tied and a washing line wound around him and the barrow.",
+   "classic": "tied up in a wheelbarrow"
+  },
+  {
+   "name": "Unicorn horn",
+   "concept": "A long white twisted unicorn horn standing upright in a narrow locked glass case on iron feet.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "picks the tiny lock of the case",
+     "Work"
+    ],
+    [
+     "Magic",
+     "opens the lock with a whispered spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Old pharmacy",
+    "Bricked-up gold room"
+   ],
+   "after": "The glass door stands open, and the case is empty."
+  },
+  {
+   "name": "Tower of soap",
+   "concept": "A wooden stand with a tower of white and brown soap on it, higher than a person.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "builds a crate and packs the soap in tightly",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "picks out the pieces made of good oil and herbs",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Dead market square",
+    "Old pharmacy"
+   ],
+   "after": "The stand is bare except for one thin, used piece of soap."
+  },
+  {
+   "name": "Ghost mayor",
+   "concept": "A see-through mayor on a carved chair, bent low under the heavy golden chain of his city.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "tells him that his city has forgiven him",
+     "Talk"
+    ],
+    [
+     "Spirit",
+     "lights a candle with him for all the dead of his city",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Bricked-up gold room",
+    "City wall walk"
+   ],
+   "after": "He sits there upright with a peaceful smile, and the chain is gone from his neck."
+  },
+  {
+   "name": "Travelling doctor's wagon",
+   "concept": "A small white covered wagon, open at its side, full of bandages, bottles and folded blankets.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "treats everyone's wounds with fresh ointment and bandages",
+     "Work, then all Rest"
+    ],
+    [
+     "Tailoring",
+     "stitches everyone's cuts with a fine silk thread",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Chained town gate",
+    "Street of red crosses"
+   ],
+   "after": "The shelves of the wagon are empty, and a used bandage hangs from its side.",
+   "classic": "travelling doctor's wagon"
+  },
+  {
+   "name": "Herb fire basket",
+   "concept": "An iron fire basket on three legs, filled with dry herbs and wood, not lit yet.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "burns sage and juniper, whose smoke ghosts cannot stand",
+     "Work"
+    ],
+    [
+     "Survival",
+     "lights a smoky fire, so that the smell keeps the ghosts away",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Plague hospital",
+    "Bird mask room",
+    "Dead market square"
+   ],
+   "after": "Thick white smoke rises from the basket."
+  },
+  {
+   "name": "Plague cart",
+   "concept": "A two-wheeled cart piled high with the dirty bedding of the sick, green fumes rising from it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "knows what kills the plague, and covers it all with lime",
+     "Work"
+    ],
+    [
+     "Mining",
+     "shovels lime over it from a safe distance",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Street of red crosses",
+    "Green canal",
+    "Chained town gate"
+   ],
+   "after": "The whole load is covered with thick white lime, and the fumes are gone.",
+   "classic": "plague cart"
+  },
+  {
+   "name": "Ghost night watchman",
+   "concept": "A see-through watchman with a lantern, raising a big wooden rattle to warn the city of sick strangers.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "shows him everyone's tongue, and all of them are healthy",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "sings the watchman's song that all is well before he can start",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "City wall walk",
+    "Chained town gate"
+   ],
+   "after": "He stands at ease with his lantern, the rattle hanging from his belt."
+  },
+  {
+   "name": "Giant plague rat",
+   "concept": "A grey rat as big as a dog on a heap of flour sacks, showing its long yellow teeth.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "lures it with cheese and lowers a basket over it while it eats",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "jumps up and claps a basket over it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Plague hospital",
+    "Green canal",
+    "Deep back courtyard"
+   ],
+   "after": "It sits caught under a big iron basket on top of the sacks and looks out crossly."
+  },
+  {
+   "name": "Red cross fence",
+   "concept": "A high fence of rough boards nailed right across the way, with a big red cross painted on it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "pulls the long nails out with pincers",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks the boards out with a hammer",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Street of red crosses",
+    "City wall walk",
+    "Green canal"
+   ],
+   "after": "Four boards are gone from the middle of the fence, and there is room to walk through."
+  }
+ ]
+}

@@ -1,0 +1,461 @@
+{
+ "location": "The hall of sins",
+ "enemy": "Inquisitors",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "Endless queue hall",
+   "concept": "A vast white hall full of white ropes on brass posts, winding back and forth for a queue without end.",
+   "ground": "Spotless white tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of sealed doors",
+   "concept": "A white hall without end, with a row of tall white doors, each closed with a black wax seal as big as a plate.",
+   "ground": "Shining white marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "hall of doors"
+  },
+  {
+   "name": "Endless writing room",
+   "concept": "A white hall with hundreds of tall writing desks, one row above the other like the steps of a pyramid.",
+   "ground": "Ink-spotted white boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "scriptorium"
+  },
+  {
+   "name": "Canyon of black books",
+   "concept": "A narrow gap between two walls of black books, so high that ladders and shelves vanish in white mist.",
+   "ground": "Smooth white paving stones",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wall of drawers",
+   "concept": "A wall of thousands of steel drawers up to the sky, some as small as matchboxes and some as big as barns.",
+   "ground": "Smooth grey stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Weighing room",
+   "concept": "A round white room with thousands of little golden scales on shelves all around, every one of them gently swaying.",
+   "ground": "Pale golden mosaic",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ink pool",
+   "concept": "A still, perfectly black pool of ink between slender white columns, with white stone feathers standing in it.",
+   "ground": "A broad marble edge",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Paper snow court",
+   "concept": "A wide white courtyard where sheets of paper fall like snow, lying in high drifts against the walls.",
+   "ground": "Flat trodden paper",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Red wax room",
+   "concept": "A warm, dim room with big kettles of red sealing wax, hundreds of brass seals and red drips on everything.",
+   "ground": "Red-spotted floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cellar of lost files",
+   "concept": "A dark, low cellar with mouldy heaps of forgotten files, crooked shelves and one bare lamp.",
+   "ground": "Damp grey stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant black book",
+   "concept": "A vast white hall around one closed black book, as big as a house, chained to an iron desk.",
+   "ground": "Cracked white marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Seat of judgement",
+   "concept": "A towering white throne at the top of endless white steps, with open sky and slow clouds behind it.",
+   "ground": "A round white platform",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Scales of sins",
+   "concept": "Tall brass scales with a little black book in one pan and a heap of gold coins in the other.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "knows the weight of every stone, and swaps the gold for exactly as many",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "swaps the gold for stones so fast that the scales do not notice",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Weighing room",
+    "Red wax room"
+   ],
+   "after": "A heap of grey stones lies in the pan where the gold was, and the scales are still level."
+  },
+  {
+   "name": "Hollow pile of books",
+   "concept": "A pile of fat black books as high as a person, the middle ones glued together, with the corner of a box looking out.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows that no such books were ever written, and lifts the false covers",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "finds the tiny hinges between the covers and opens them",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Canyon of black books",
+    "Endless writing room"
+   ],
+   "after": "The middle books stand open like a little cupboard door, with an empty hollow behind them.",
+   "classic": "hollow book"
+  },
+  {
+   "name": "Priest with an empty cup",
+   "concept": "A tired priest with an open collar, sitting on a stack of black books and staring into an empty wine cup.",
+   "kind": "person",
+   "skills": [
+    [
+     "Spirit",
+     "tells him that good deeds count for more than black books",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers him a place where he can really help people",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Cellar of lost files",
+    "Endless writing room"
+   ],
+   "after": "He sits up straight with his sleeves rolled up and a confident smile, the cup upside down beside him.",
+   "classic": "priest who lost the faith"
+  },
+  {
+   "name": "Lady with a scraper",
+   "concept": "An elegant elf lady at a small desk, secretly scraping her own sins out of a black book, beside a big roll of red tape.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "winds the red tape around her before she looks up",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at her to hold still, and ties her up in the red tape",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Wall of drawers",
+    "Cellar of lost files"
+   ],
+   "after": "She sits at the desk wrapped in red tape up to her shoulders, her wrists tied in a neat bow, and pouts."
+  },
+  {
+   "name": "Jar of sins",
+   "concept": "A glass jar as high as a person, full of black smoke with little angry faces in it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "draws the smoke off into small bottles",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "calls the little spirits one by one into a holy lantern",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Cellar of lost files",
+    "Red wax room"
+   ],
+   "after": "The big jar is clear and empty, with its lid beside it."
+  },
+  {
+   "name": "Paper trolley",
+   "concept": "A trolley loaded with bales of snow-white paper and bundles of new feather pens.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "picks out the finest paper and pens for painters",
+     "Work"
+    ],
+    [
+     "Survival",
+     "packs it all in oiled cloth, so that no rain can spoil it",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Endless writing room",
+    "Paper snow court"
+   ],
+   "after": "The trolley is empty except for one crumpled sheet."
+  },
+  {
+   "name": "Golden feather pen",
+   "concept": "A golden feather pen as long as an arm, writing by itself in a big open book on a desk.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "jumps onto the desk and catches the pen in flight",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes the pen stop in the air with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Ink pool",
+    "Endless writing room"
+   ],
+   "after": "The book lies open on the desk with a line half written, and the pen is gone."
+  },
+  {
+   "name": "Soft waiting bench",
+   "concept": "A long bench with thick cushions and woollen blankets, for people who have to wait for a hundred years.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "unpacks a big picnic, and everyone eats and rests on the bench",
+     "Work, then all Rest"
+    ],
+    [
+     "Tailoring",
+     "stitches the blankets into warm bags, and everyone takes a nap",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Endless queue hall",
+    "Hall of sealed doors"
+   ],
+   "after": "The cushions are flat, and the blankets lie in a crumpled heap."
+  },
+  {
+   "name": "Cabinet of knights' sins",
+   "concept": "A tall cabinet of little locked drawers with an iron knight's helmet on top, full of the sins of the inquisitors' knights.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "finds the files of the next knights and reads out what each of them fears",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "breaks the lock of a drawer, and everyone reads what the next knights fear",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Wall of drawers",
+    "Red wax room"
+   ],
+   "after": "One drawer hangs open and empty."
+  },
+  {
+   "name": "Whirl of forms",
+   "concept": "A whirlwind of sharp-edged white paper forms, twice as high as a person, spinning on the spot.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "tells the wind to lie down, and the paper settles",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "calls all the forms onto one pile",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Paper snow court",
+    "Endless queue hall"
+   ],
+   "after": "The forms lie in one neat pile, as high as a person's knee."
+  },
+  {
+   "name": "Writer of sins",
+   "concept": "A sharp-nosed woman at a small desk, writing all the squad's sins on an endless roll of paper for the knights to read.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "talks every sin down to a small mistake until she crosses them all out",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "acts out the squad's good deeds so movingly that she crosses all the sins out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Canyon of black books",
+    "Ink pool",
+    "Endless writing room"
+   ],
+   "after": "She wipes a tear from her eye, and everything on the long roll is crossed out."
+  },
+  {
+   "name": "Giant stamping machine",
+   "concept": "An iron stamping machine taller than a person, banging its heavy stamp down again and again.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "waits for the right moment and pushes an iron bar between the wheels",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "bends an iron bar and wedges it fast between the wheels",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Red wax room",
+    "Weighing room"
+   ],
+   "after": "The heavy stamp hangs still at the top, held there by an iron bar between the wheels."
+  },
+  {
+   "name": "Clerk with too many forms",
+   "concept": "A pale clerk at a desk full of towering piles of forms, with a closed white barrier beside him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "shares the forms out among the squad, and soon they are all filled in",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars that nobody will fill in a single form",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Hall of sealed doors",
+    "Endless queue hall",
+    "Paper snow court"
+   ],
+   "after": "The barrier stands open, and he waves the squad through with his stamp.",
+   "classic": "clerk with too many forms"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+location: The stone face
+enemy: Ensorcelled thralls
+land: Wastes
+rooms:
+- name: Road of stone heads
+  concept: "A desert road between two rows of unfinished stone heads as high as houses, all with the same proud face."
+  ground: Firm yellow sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Stepped quarry
+  concept: "A huge pit cut into yellow rock like giant stairs, with ramps, ropes and wooden lifts."
+  ground: Flat yellow rock
+  cover: outdoors
+  holds: [fight, curio]
+  classic: quarry
+- name: Thrall tents
+  concept: "Rows and rows of identical grey tents, standing in perfectly straight lines on the bare sand."
+  ground: Raked bare sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Stonecutters' yard"
+  concept: "A yard of half-cut stone blocks as high as houses, with long saws in them and sun sails stretched above."
+  ground: Stone dust and chips
+  cover: half covered
+  holds: [fight, curio]
+- name: Field of failed noses
+  concept: "A dusty field where giant stone noses, lips and ears lie about, every one of them a little wrong."
+  ground: Dry cracked earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cliff scaffolds
+  concept: "Wooden scaffolds with ladders and pulleys, climbing up a sheer cliff to a giant stone chin far above."
+  ground: Trampled sand and planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Overseers' terrace"
+  concept: "A shady rock terrace with purple awnings, cushions and feather fans, looking out over the whole quarry."
+  ground: Swept pale stone
+  cover: half covered
+  holds: [fight, curio]
+- name: Tool cave
+  concept: "A square cave cut into the rock, with racks of pickaxes, coils of rope and shelves of clay lamps."
+  ground: Rough chiselled rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Rock cistern
+  concept: "A deep cool hall cut out of the rock, with rows of square pillars standing in still green water."
+  ground: A dry stone landing
+  cover: indoors
+  holds: [fight, curio]
+- name: "Sculptor's workshop"
+  concept: "A white dusty workshop full of plaster heads, from tiny ones up to giants, all with the same proud face."
+  ground: Boards white with plaster
+  cover: indoors
+  holds: [fight, curio]
+- name: Stone mouth hall
+  concept: "A hall hollowed out behind the open lips of the giant face, with stone teeth like a row of white columns."
+  ground: Smooth polished rock
+  cover: half covered
+  holds: [fight, boss]
+- name: Giant stone face
+  concept: "A cliff carved into one enormous proud face, higher than a castle, with threads of light coming out of its eyes."
+  ground: A flat sandy square
+  cover: outdoors
+  holds: [fight, boss]
+  classic: face carved in a cliff
+curios:
+- name: Boulder with a gold vein
+  concept: "A yellow boulder as high as a person's chest, with a thick vein of pure gold running through it."
+  kind: thing
+  skills:
+  - [Mining, splits the boulder along the vein and picks out the gold, Work]
+  - [Magic, cracks the boulder open with a spell and lifts the gold out, Attack]
+  holds: [gold]
+  rooms: [Stepped quarry, Road of stone heads]
+  after: "The boulder is split in two halves, with an empty groove where the gold was."
+- name: Nose with a box
+  concept: "A giant stone nose, taller than a person, standing on the ground, with a small iron box stuck high up in one nostril."
+  kind: thing
+  skills:
+  - [Doctor, "pulls the box out with long tongs, as if it were a pea", Work]
+  - [Crafting, hooks the box with a bent wire and pulls it out, Work]
+  holds: [loot box]
+  rooms: [Field of failed noses, Cliff scaffolds]
+  after: The giant nose stands there with two empty nostrils.
+- name: Spellbound stone carver
+  concept: "A strong dragonkin man with blank purple eyes, hammering on and on at a stone block that he has worn down to a stump."
+  kind: person
+  skills:
+  - [Artistry, "scratches a silly face into the stump, and he laughs himself awake", Work]
+  - [Leadership, "tells him that his work is done, and the spell lets him go", Talk]
+  - [Spirit, clears his mind with a holy light, Attack]
+  holds: [recruit]
+  rooms: ["Stonecutters' yard", "Sculptor's workshop"]
+  after: "He leans on the stump, laughing with clear eyes, his hammer over his shoulder."
+- name: Cruel jailer
+  concept: "A bald, strong man in black leather, sitting on a heap of iron balls and chains and eating the thralls' lunch."
+  kind: person
+  skills:
+  - [Smithing, closes his own irons on him with two quick hammer blows, Work]
+  - [Intimidation, roars at him until he puts on his own irons, Angry]
+  holds: [captive]
+  rooms: [Thrall tents, Stepped quarry]
+  after: "He sits on the heap with a sour face, his wrists in irons and one of his own iron balls chained to his ankle."
+  classic: cruel jailer; ball and chain
+- name: Opal tree trunk
+  concept: "A broken tree trunk that has turned to stone long ago, its inside shining with opal in all colours."
+  kind: thing
+  skills:
+  - [Mining, breaks the opal out of the trunk piece by piece, Work]
+  - [Crafting, saws the trunk into slices and takes the opal out, Work]
+  holds: [material]
+  rooms: [Road of stone heads, "Stonecutters' yard"]
+  after: Only a hollow grey shell of stone is left of the trunk.
+- name: Cart of tools
+  concept: "A handcart full of good hammers, chisels, saws and shovels."
+  kind: thing
+  skills:
+  - [Smithing, picks out the good steel and grinds the edges sharp, Work]
+  - [Mining, "knows good tools, and ties the best ones into bundles", Work]
+  holds: [goods]
+  rooms: [Tool cave, Cliff scaffolds]
+  after: The handcart is empty except for one broken shovel.
+  classic: tools
+- name: Golden model head
+  concept: "A shining golden head of the master with a crooked nose, held on a sculptor's stand by an iron strap and a lock."
+  kind: thing
+  skills:
+  - [Roguery, picks the small lock of the strap, Work]
+  - [Athletics, tears the strap open and lifts the heavy head off, Work]
+  holds: [valuable item]
+  rooms: ["Sculptor's workshop", "Overseers' terrace"]
+  after: "The sculptor's stand is empty, and the open iron strap hangs from it."
+- name: Water wagon
+  concept: "A small wagon with a big barrel of fresh water, a wooden cup on a string and wet cloths over its side."
+  kind: thing
+  skills:
+  - [Survival, lets everyone drink slowly and cools their heads with wet cloths, "Work, then all Rest"]
+  - [Cooking, "mixes the water with lemon, salt and honey for everyone", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Rock cistern, Thrall tents]
+  after: "The tap of the barrel is open, and only one last drop hangs from it."
+- name: Brass telescope
+  concept: "A long brass telescope on three wooden legs, pointed at the guards of the quarry."
+  kind: thing
+  skills:
+  - [Ranged, "studies through it where every guard stands, and picks the best targets", Work]
+  - [Lore, "reads the guards' signals through it and learns their plans", Work]
+  holds: [next fight easier]
+  rooms: ["Overseers' terrace", Cliff scaffolds]
+  after: "The telescope points at the ground, with a leather cap over its glass."
+- name: Hanging stone block
+  concept: "A wooden crane with a huge stone block hanging high on it, its rope worn down to a few threads."
+  kind: thing
+  skills:
+  - [Tailoring, mends the rope with a thick needle and lets the block down, Work]
+  - [Athletics, takes the weight on a second rope and lets the block down, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Cliff scaffolds, "Stonecutters' yard"]
+  after: "The stone block rests safely on the ground under the crane, and its rope hangs slack."
+- name: Giant scorpion
+  concept: "A black scorpion as big as a dog on a flat stone, its claws open and its sting raised high."
+  kind: animal
+  skills:
+  - [Animal Handling, keeps it busy with a stick and claps a basket over it, Work]
+  - [Melee, knocks it on its back with a staff and claps a basket over it, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Tool cave, Thrall tents]
+  after: "A big basket is turned over the scorpion with a stone on top, and only the tip of its tail looks out."
+- name: Vain architect
+  concept: "An annoyed elf man in a purple coat at a table with a drawing of the giant face, lifting a bell to call the guards."
+  kind: person
+  skills:
+  - [Negotiation, "asks him whether the nose should not be much bigger, and he has to try it at once", Talk]
+  - [Lore, "shows him that one ear is too big, and he starts to measure again", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: ["Overseers' terrace", "Sculptor's workshop"]
+  after: "He bends over his plan and draws busily, the bell forgotten on the ground beside him."
+- name: Fallen stone ear
+  concept: "A giant stone ear twice as high as a person, fallen from the great face and standing right across the way."
+  kind: thing
+  skills:
+  - [Magic, blasts a way through the ear hole with a spell, Attack]
+  - [Melee, breaks the ear hole open with a great hammer, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Field of failed noses, Stepped quarry, Rock cistern]
+  after: "There is a hole as big as a door through the middle of the ear, and the way goes through it."

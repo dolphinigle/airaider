@@ -1,0 +1,186 @@
+location: The carved cliffs
+enemy: Gargoyles
+land: Mountains
+rooms:
+- name: Gorge mouth
+  concept: The mouth of a deep green gorge, with two stone monsters as high as towers sitting beside it like guard dogs.
+  ground: A wide grassy path
+  cover: outdoors
+  holds: [fight, curio]
+- name: Beasts in the river
+  concept: A shallow green river with a long row of carved beasts on its far bank, their stone feet in the water.
+  ground: A flat gravel bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Rope bridges
+  concept: The gorge high up, with rope bridges crossing it from one open stone mouth to the next.
+  ground: A broad rock ledge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Laughing cliff face
+  concept: A cliff carved into one enormous laughing face, with ferns for eyebrows and small trees in its nostrils.
+  ground: Flat mossy rock
+  cover: outdoors
+  holds: [fight, curio]
+  classic: face carved in a cliff
+- name: Unfinished monster
+  concept: A stone monster that is only half cut out of the cliff, with old ladders and wooden platforms still around it.
+  ground: Trampled stone dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Doors in the bellies
+  concept: A row of fat stone monsters sitting in the rock wall, each with a small wooden door in its belly.
+  ground: Worn yellow flagstones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Dragon waterfall
+  concept: A waterfall pouring out of the mouth of a stone dragon, high up on the cliff, into a round green pool.
+  ground: Wet flat stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Monster pillar hall
+  concept: A long low temple cut into the rock, its pillars carved as monsters who hold up the roof with both hands.
+  ground: Polished rock floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Crack of claws
+  concept: A crack between two dark rock walls, so narrow that the carved claws on both sides nearly touch overhead.
+  ground: Damp packed earth
+  cover: half covered
+  holds: [fight, curio]
+- name: Vine curtain
+  concept: A rock wall behind a thick curtain of hanging vines, with stone eyes and teeth showing between the leaves.
+  ground: Soft green moss
+  cover: outdoors
+  holds: [fight, curio]
+- name: Wall of a thousand monsters
+  concept: A curved cliff covered from bottom to top with a thousand small carved monsters, a candle burning in every mouth.
+  ground: A round paved court
+  cover: outdoors
+  holds: [fight, boss]
+- name: Great winged monster
+  concept: A huge temple cave with a winged stone monster as high as a cathedral sitting at its end.
+  ground: Smooth black stone
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Stone egg
+  concept: A stone egg as high as a person's chest, sitting in a ring of rocks, gold coins shining through a crack in it.
+  kind: thing
+  skills:
+  - [Cooking, "taps the top off neatly, as with a breakfast egg", Work]
+  - [Melee, cracks the top off with one good blow, Attack]
+  holds: [gold]
+  rooms: [Beasts in the river, Monster pillar hall]
+  after: The top of the egg is off, and there is nothing left inside.
+- name: Box on a tongue
+  concept: A squatting stone monster with its long stone tongue stuck out and curled tightly around a small box.
+  kind: thing
+  skills:
+  - [Cooking, "shakes pepper on the tongue, and it lets go of the box", Work]
+  - [Alchemy, "drips something terribly bitter on the tongue, and it lets go of the box", Work]
+  holds: [loot box]
+  rooms: [Laughing cliff face, Crack of claws]
+  after: The monster's mouth is shut tight, its tongue is back inside, and the box is gone.
+- name: Patient monk
+  concept: An orc woman in an orange monk's robe, sitting cross-legged on a flat rock, with a bird's nest on her head.
+  kind: person
+  skills:
+  - [Leadership, tells her that the company is the sign she has been waiting for, Talk]
+  - [Nature, "moves the nest to the rock without waking the birds, so that she can go", Work]
+  holds: [recruit]
+  rooms: [Dragon waterfall, Rope bridges]
+  after: She sits on the rock laughing, a travel bag on her shoulder and the bird's nest safely beside her.
+- name: Treasure hunter
+  concept: A dashing man in a wide hat and leather jacket, a whip on his belt, kneeling and filling his bag with golden cups.
+  kind: person
+  skills:
+  - [Roguery, "creeps up, pulls his hat down and winds his own whip around him", Walk]
+  - [Intimidation, "roars at him to give up, and ties him with his own whip", Angry]
+  holds: [captive]
+  rooms: [Monster pillar hall, Doors in the bellies]
+  after: He kneels beside his bag with roped hands, his own whip wound tightly around him and his hat down over his eyes.
+  classic: treasure hunter
+- name: Block of jade
+  concept: A big block of shining green jade on a wooden sledge, with a monster's face half carved into it.
+  kind: thing
+  skills:
+  - [Mining, splits the jade into clean pieces with wedges, Work]
+  - [Artistry, "cuts along the grain, as a stone carver would, so that nothing is wasted", Work]
+  holds: [material]
+  rooms: [Unfinished monster, Dragon waterfall]
+  after: Only a few dull green splinters are left on the sledge.
+- name: Cart of little monsters
+  concept: A handcart full of little carved stone monsters, made to be sold to visitors.
+  kind: thing
+  skills:
+  - [Tailoring, "wraps every monster in cloth, so that no horn breaks", Work]
+  - [Crafting, builds boxes from old boards and packs the monsters in straw, Work]
+  holds: [goods]
+  rooms: [Unfinished monster, Gorge mouth]
+  after: The handcart is empty except for one broken stone horn.
+- name: Bull with a nose ring
+  concept: The giant stone head of a bull on a block, with a jewelled golden ring as big as a plate in its nose.
+  kind: thing
+  skills:
+  - [Smithing, bends the ring open with two big pincers, Work]
+  - [Athletics, hangs on the ring with full weight until it opens, Work]
+  holds: [valuable item]
+  rooms: [Gorge mouth, Doors in the bellies]
+  after: The stone bull has nothing in its nose but two empty holes.
+- name: White mountain goat
+  concept: A shaggy white mountain goat standing on a flat rock beside a wooden pail full of fresh milk.
+  kind: animal
+  skills:
+  - [Animal Handling, "thanks it with a good scratch, and shares out the milk", Work]
+  - [Doctor, warms the milk with honey for everyone and binds their wounds, Work]
+  holds: [heals the squad]
+  rooms: [Rope bridges, Vine curtain]
+  after: It chews happily on its rock, and the pail is empty.
+- name: Great mountain horn
+  concept: A wooden mountain horn as long as two people, resting on a forked stand.
+  kind: thing
+  skills:
+  - [Artistry, plays a note so deep that all the stone monsters get cracks, Work]
+  - [Athletics, blows it with full lungs until all the stone monsters get cracks, Work]
+  holds: [next fight easier]
+  rooms: [Gorge mouth, Rope bridges]
+  after: The horn is split open along its whole length.
+- name: Acid-spitting toad
+  concept: A stone toad as big as a cow, green acid bubbling and spraying out of its wide mouth.
+  kind: thing
+  skills:
+  - [Mining, digs up the pipe behind it and hammers it flat, Work]
+  - [Alchemy, throws in white powder that turns the acid into chalk, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Beasts in the river, Vine curtain]
+  after: The toad's mouth is dry, with only a green stain on its lips.
+- name: Turning stone heads
+  concept: Three stone heads stacked on each other like a pillar, turning after the squad with red glowing eyes.
+  kind: thing
+  skills:
+  - [Lore, "says the old words for good night, and they turn away", Work]
+  - [Magic, turns them around with a spell and puts out their eyes, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Laughing cliff face, Crack of claws, Gorge mouth]
+  after: All three heads look backwards, and their eyes have gone dark.
+  classic: statues that turn
+- name: Snake around an idol
+  concept: A huge green snake wound around a stone idol, its head raised and its fangs bare.
+  kind: animal
+  skills:
+  - [Nature, "breathes cold mist over it, for cold makes snakes sleepy", Attack]
+  - [Animal Handling, strokes its back slowly until it lays its head down, Work]
+  holds: ["danger: one injury"]
+  rooms: [Vine curtain, Monster pillar hall]
+  after: It lies asleep in a neat coil around the foot of the idol.
+- name: Door with four animals
+  concept: "A shut stone door in its frame, a riddle carved above it, with four handles: a fish, a lion, an owl and a snake."
+  kind: thing
+  skills:
+  - [Lore, knows the riddle and pulls the owl, Work]
+  - [Survival, "sees that only the owl is worn smooth by hands, and pulls it", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Crack of claws, Doors in the bellies, Laughing cliff face]
+  after: The stone door stands wide open in its frame, with the owl handle pulled down.
+  classic: door with a riddle

@@ -1,0 +1,458 @@
+{
+ "location": "The lighthouse cliffs",
+ "enemy": "Gargoyles",
+ "land": "Waterside",
+ "rooms": [
+  {
+   "name": "Windy cliff top",
+   "concept": "A bare green cliff top with a crooked wooden fence, and far off a tall white lighthouse above the sea.",
+   "ground": "Short windswept grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sea arch",
+   "concept": "A huge arch of natural rock standing in the sea, with stone beasts sitting in a row along its top.",
+   "ground": "A flat chalk ledge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wreck rocks",
+   "concept": "Sharp black rocks in white foam, with the masts of three wrecked ships leaning between them.",
+   "ground": "Flat wet rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lifeboat shed",
+   "concept": "A long wooden shed with a big orange lifeboat on rails, and rows of oars and cork vests on the walls.",
+   "ground": "Salt-stained planks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Seabird cliff",
+   "concept": "A high cliff with hundreds of narrow ledges, white with droppings and full of empty nests.",
+   "ground": "A wide stone path",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great fog horn",
+   "concept": "A brass fog horn as big as a house on a stone platform, its wide mouth turned to the sea.",
+   "ground": "Round paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Keeper's cottage",
+   "concept": "A cosy cottage room with round windows, sea maps on every wall and brass lamps hanging from its low beams.",
+   "ground": "Scrubbed blue floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Old lighthouse",
+   "concept": "The foot of a huge old lighthouse, with stone beasts climbing all over it, up to the lamp.",
+   "ground": "Smooth granite slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "lighthouse"
+  },
+  {
+   "name": "Lamp oil cellar",
+   "concept": "A round cellar with oil barrels, coils of thick rope and shelves of spare lamps along its curved wall.",
+   "ground": "Oil-dark bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lighthouse stairs",
+   "concept": "The inside of a tall round tower, with narrow stairs winding along the wall up into the light.",
+   "ground": "A round stone floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Beast balcony",
+   "concept": "A broad round balcony high above the sea, with a ring of winged stone beasts leaning over its railing.",
+   "ground": "Rust-red iron plates",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Great lamp room",
+   "concept": "A round glass room with a gigantic lamp of glass rings in its middle, and dark sea on every side.",
+   "ground": "Polished brass floor",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Lookout basket of gold",
+   "concept": "The broken top of a ship's mast stuck between two rocks, its round lookout basket full of gold coins, high above everybody's heads.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "climbs up and kicks out the bottom of the basket, and the coins rain down",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots out the bottom of the basket, and the coins rain down",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Wreck rocks",
+    "Sea arch"
+   ],
+   "after": "The lookout basket on top of the mast has a big hole in its bottom, and it is empty."
+  },
+  {
+   "name": "Box in a rope ball",
+   "concept": "A ball of old ship's rope as high as a person's chest, the corner of a small box showing deep inside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "finds the end and unwinds the ball like a ball of wool",
+     "Work"
+    ],
+    [
+     "Melee",
+     "chops through the rope with an axe until the ball falls apart",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Lamp oil cellar",
+    "Lifeboat shed"
+   ],
+   "after": "Only a loose heap of old rope is left, and the box is gone."
+  },
+  {
+   "name": "Captain without a ship",
+   "concept": "A woman in a wet captain's coat, standing with both hands on a ship's wheel, all that is left of her ship.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells her that the company needs somebody who never leaves her post",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers her good pay until she can buy a new ship",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Sea arch",
+    "Wreck rocks"
+   ],
+   "after": "She stands there with a fearless grin, one hand raised in a salute, the wheel slung over her back."
+  },
+  {
+   "name": "Ship wrecker",
+   "concept": "A dragonkin woman in an oilskin coat, sitting on a heap of old net and trying on the rings of wrecked sailors.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "pulls the net up from under her and ties it shut",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at her to hold still, and winds her into the net",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Great fog horn",
+    "Windy cliff top"
+   ],
+   "after": "She sits there wrapped tightly in the old net up to her chin, her roped hands sticking out and a cork float on her head.",
+   "classic": "ship wrecker; wrapped in a net"
+  },
+  {
+   "name": "Narwhal skull",
+   "concept": "The white skull of a narwhal on a driftwood stand, with its long twisted horn pointing up.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the horn off with a fine steel saw",
+     "Work"
+    ],
+    [
+     "Mining",
+     "loosens the horn at its root with a small hammer and turns it out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Keeper's cottage",
+    "Lifeboat shed"
+   ],
+   "after": "The skull stands there without its horn, with a round hole in its front."
+  },
+  {
+   "name": "Barrel of herring",
+   "concept": "A big open barrel packed to the edge with silver salted herring.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "packs the herring in jars with onions and fresh vinegar",
+     "Work"
+    ],
+    [
+     "Survival",
+     "threads the herring on strings, so that they are easy to carry",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Lamp oil cellar",
+    "Lifeboat shed"
+   ],
+   "after": "The barrel is empty, with a little salt and one fish tail on its edge."
+  },
+  {
+   "name": "Ship in a giant bottle",
+   "concept": "A glass bottle as long as a person, lying on a wooden stand, with a silver model ship inside.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "folds the masts down with a long wire and draws the ship out",
+     "Work"
+    ],
+    [
+     "Magic",
+     "makes the ship a little smaller and lets it sail out through the neck",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Keeper's cottage",
+    "Lighthouse stairs"
+   ],
+   "after": "The giant bottle lies on its stand with nothing in it."
+  },
+  {
+   "name": "Sea rescue chest",
+   "concept": "A big white chest with a red lifebelt on its lid, standing open, full of wool blankets, bandages and a brandy bottle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "bandages everyone and gives them a sip of brandy",
+     "Work, then all Rest"
+    ],
+    [
+     "Tailoring",
+     "wraps everyone in warm blankets and sews up their cuts",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Lighthouse stairs",
+    "Seabird cliff"
+   ],
+   "after": "The chest is empty except for one wet blanket hanging over its edge."
+  },
+  {
+   "name": "Storm kite",
+   "concept": "A big kite of patched sailcloth with an iron wire, tied to a heavy wooden winch.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "flies it into a thundercloud and lets the lightning run into everyone's weapons",
+     "Work"
+    ],
+    [
+     "Magic",
+     "calls the lightning down into the kite and leads it into everyone's weapons",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Windy cliff top",
+    "Great fog horn"
+   ],
+   "after": "The kite is burnt black, and the winch still smokes."
+  },
+  {
+   "name": "Rock of jellyfish",
+   "concept": "A low rock covered with glowing blue jellyfish that the storm has thrown up, their long stinging threads blowing in the wind.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "washes them off with vinegar, which takes away their sting",
+     "Work"
+    ],
+    [
+     "Nature",
+     "calls one big wave that carries them back out",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Wreck rocks",
+    "Sea arch"
+   ],
+   "after": "The rock is wet and bare, without a single jellyfish."
+  },
+  {
+   "name": "Green signal fire",
+   "concept": "A tall iron basket full of green flames, lit to call all the stone beasts home to the lighthouse.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "smothers the flames with a wet sailcloth",
+     "Work"
+    ],
+    [
+     "Mining",
+     "shovels wet sand over the flames until they are out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Old lighthouse",
+    "Windy cliff top"
+   ],
+   "after": "The iron basket is black and cold, with one thin thread of smoke.",
+   "classic": "signal fire"
+  },
+  {
+   "name": "Giant gull",
+   "concept": "A white gull as big as a horse, sitting on a rock with its sharp beak wide open.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Cooking",
+     "throws it a whole big fish, fried in butter",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "tosses it a whole big fish, as one does with gulls",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Seabird cliff",
+    "Old lighthouse"
+   ],
+   "after": "It sits there with its beak shut and a fish tail sticking out of it, very pleased."
+  },
+  {
+   "name": "Walrus in the gateway",
+   "concept": "A huge walrus with long tusks, lying in a gateway between two stone posts and filling it completely.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Artistry",
+     "plays it a sea song, and it waddles out to clap along",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars deeper than any walrus, and it moves aside",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Great fog horn",
+    "Old lighthouse",
+    "Lamp oil cellar"
+   ],
+   "after": "The gateway is free, and the walrus lies beside it with its flippers folded on its belly."
+  }
+ ]
+}

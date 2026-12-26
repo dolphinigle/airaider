@@ -1,0 +1,460 @@
+{
+ "location": "The cursed fishing village",
+ "enemy": "Eldritch",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Fish arch road",
+   "concept": "A muddy village road with a wooden arch shaped like a big fish, and grey houses leaning together behind it.",
+   "ground": "Flat wet mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Net-hung lane",
+   "concept": "A narrow lane between crooked grey houses, with so many fishing nets hung across it that they make a roof.",
+   "ground": "Wet cobblestones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fish market",
+   "concept": "A small market square with wooden stalls full of strange fish that have too many eyes, on beds of ice.",
+   "ground": "Slippery flat cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "fish market"
+  },
+  {
+   "name": "Slimy piers",
+   "concept": "Long crooked piers on green, slimy posts, with black fishing boats tied up between them.",
+   "ground": "Wide wet planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Boat builder's yard",
+   "concept": "A boat builder's yard with the ribs of three half-built boats, tar kettles and stacks of curved boards.",
+   "ground": "Wood chips and sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fish drying beach",
+   "concept": "A grey pebble beach with high wooden frames, on which hundreds of flat fish hang to dry.",
+   "ground": "Flat grey pebbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fishermen's tavern",
+   "concept": "A low dark tavern with ship's lanterns, round tables and the skull of a huge fish over the bar.",
+   "ground": "Sandy floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Drowned street",
+   "concept": "A village street under sea water up to the door handles, with boats tied to the balconies.",
+   "ground": "A raised plank walkway",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fish god's church",
+   "concept": "A plain wooden church with seaweed on its benches and a big golden fish with arms above the altar.",
+   "ground": "Damp floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tunnel cellar",
+   "concept": "A brick cellar with a big round hole broken through its back wall, and a slimy tunnel leading down to the sea.",
+   "ground": "Damp bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lighthouse lamp room",
+   "concept": "The round glass room at the top of a lighthouse, with a giant lamp in its middle that is overgrown with pink flesh.",
+   "ground": "Riveted iron plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "lighthouse"
+  },
+  {
+   "name": "Deep ones' reef",
+   "concept": "A black reef in the open sea, with golden steps, golden fish idols and a throne of shells on its top.",
+   "ground": "Flat black reef rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Deep one with a bucket",
+   "concept": "A fat deep one with a fish face and green scales, sitting on a crate behind a bucket full of strange gold coins.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "sells him one old boot for the whole bucket of gold",
+     "Talk"
+    ],
+    [
+     "Cooking",
+     "fries him a fish so good that he pays with the whole bucket",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Fish market",
+    "Slimy piers"
+   ],
+   "after": "He waves goodbye with a happy face, and his bucket is empty."
+  },
+  {
+   "name": "Old harbour buoy",
+   "concept": "A rusty iron harbour buoy with a bell on top, and a small locked box behind the bars of its cage.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "knocks the rusty hinges off the cage",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "picks the rusty lock of the cage",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Boat builder's yard",
+    "Fish drying beach"
+   ],
+   "after": "The cage under the bell stands open and empty."
+  },
+  {
+   "name": "Fisherman with scales",
+   "concept": "A handsome fisherman in a yellow raincoat, sitting on a crate and staring in horror at the green scales on his bare arm.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "rubs in a strong ointment until the scales fall off",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "lifts the curse from him with holy light",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Fish god's church",
+    "Boat builder's yard"
+   ],
+   "after": "He holds up his clean arm and laughs, with a little heap of green scales at his feet."
+  },
+  {
+   "name": "Deep ones' helper",
+   "concept": "A woman in a fine wet coat and heavy golden fish jewels, sitting on a heap of nets and counting the deep ones' gold.",
+   "kind": "person",
+   "skills": [
+    [
+     "Survival",
+     "throws a net over her and pulls it tight, as fishermen do",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "gurgles just like a deep one until she bows, and drops a net on her",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Net-hung lane",
+    "Tunnel cellar"
+   ],
+   "after": "She sits wrapped up tightly in a fishing net, her hands roped together and her face sour.",
+   "classic": "wrapped in a net"
+  },
+  {
+   "name": "Shed fish skin",
+   "concept": "The shed skin of a deep one, shining green and silver, hung up on a wooden frame like a wet coat.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "trims it and rolls it up like fine leather",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "rubs it with salts that keep it soft, and rolls it up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Fish drying beach",
+    "Tunnel cellar"
+   ],
+   "after": "The wooden frame is empty, with a few shining scales on the ground."
+  },
+  {
+   "name": "Rack of smoked eels",
+   "concept": "A wooden rack with rows of fat smoked eels hanging in it, golden brown and shining.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes one, and packs the rest in oiled paper",
+     "Work"
+    ],
+    [
+     "Survival",
+     "salts them once more, so that they keep on the road, and packs them up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Fish market",
+    "Fishermen's tavern"
+   ],
+   "after": "The rack is empty except for one last eel head."
+  },
+  {
+   "name": "Snapping oyster",
+   "concept": "A giant oyster as high as a person's chest, snapping its shell open and shut over a big black pearl.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "holds the shell open with both arms and grabs the pearl",
+     "Work"
+    ],
+    [
+     "Mining",
+     "jams an iron bar into the shell and takes the pearl out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Slimy piers",
+    "Drowned street"
+   ],
+   "after": "The oyster stands wide open, and there is no pearl in it."
+  },
+  {
+   "name": "Stove with dry jumpers",
+   "concept": "A small warm iron stove, with a wooden rack of thick dry woollen jumpers and socks around it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "finds everyone a jumper and makes it fit",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "binds everyone's wounds and puts them all into dry clothes",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Fishermen's tavern",
+    "Boat builder's yard"
+   ],
+   "after": "The stove is cold, the rack is bare, and a heap of wet clothes lies beside it."
+  },
+  {
+   "name": "Crate of signal rockets",
+   "concept": "An open wooden crate full of red signal rockets on long sticks.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shares them out and shows how to aim them, for deep ones hate bright light",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "fills them with a brighter powder that will blind the deep ones",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Slimy piers",
+    "Tunnel cellar"
+   ],
+   "after": "The crate is empty, with a little red paper left in it."
+  },
+  {
+   "name": "Three-eyed gulls",
+   "concept": "A heap of old fish heads with eight big gulls on it, each with three eyes and a wide open, angry beak.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "throws a fish far out, and they all fly after it",
+     "Work"
+    ],
+    [
+     "Nature",
+     "calls a gust of wind that sweeps them all away",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Fish market",
+    "Fish drying beach"
+   ],
+   "after": "Only the heap of fish heads is left, and all the gulls are gone."
+  },
+  {
+   "name": "Lookout with a shell",
+   "concept": "A thin deep one sitting on a crate, lifting a big pink sea shell to his mouth to blow the alarm.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at him until he drops the shell",
+     "Angry"
+    ],
+    [
+     "Magic",
+     "makes the shell so heavy with a spell that he drops it",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Drowned street",
+    "Fish god's church",
+    "Net-hung lane"
+   ],
+   "after": "He sits there with empty hands and looks down at the shell, which lies on the ground."
+  },
+  {
+   "name": "Thing in the water barrel",
+   "concept": "A water barrel with its lid pushed up a little, six yellow eyes and a hooked tentacle looking out from under it.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Crafting",
+     "presses the lid down and nails it shut",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks the tentacle back in and hammers the lid down",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Fish arch road",
+    "Net-hung lane",
+    "Fishermen's tavern"
+   ],
+   "after": "The lid sits firmly on the barrel, and nothing looks out.",
+   "classic": "crocodile or thing in the water barrel"
+  },
+  {
+   "name": "Wall of nets",
+   "concept": "Dozens of old fishing nets hung between two tall posts, so thick, wet and slimy that nobody can get through.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "finds the main threads and unravels the nets",
+     "Work"
+    ],
+    [
+     "Melee",
+     "cuts a way through",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Fish arch road",
+    "Drowned street"
+   ],
+   "after": "There is a wide gap in the middle, and the rest of the nets hangs in rags from the two posts."
+  }
+ ]
+}

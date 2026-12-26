@@ -1,0 +1,187 @@
+location: The haunted manor
+enemy: Ghosts
+land: Wilderness
+rooms:
+- name: Foggy avenue
+  concept: A long avenue of bent, bare lime trees, their branches meeting over the road like a roof, with grey fog between the trunks.
+  ground: Wet leaves on gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Wild garden
+  concept: A big garden run wild, with nettles and thistles growing up to the chins of its broken marble statues.
+  ground: Trampled long grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Rotten summerhouse
+  concept: A round white summerhouse with a half-fallen roof, leaning over the edge of a black pond.
+  ground: Mossy flagstones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Family graveyard
+  concept: A small walled graveyard with crooked family gravestones and a little stone tomb house whose door stands open.
+  ground: Short dead grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Manor porch
+  concept: The front of a tall, crooked manor with a deep wooden porch, broken windows and one single lit window high in its tower.
+  ground: Cracked paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cold manor kitchen
+  concept: A big grey kitchen with a wide brick hearth, pans full of cobwebs and a long row of little bells on the wall.
+  ground: Chipped stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Dust sheet parlour
+  concept: A wide, pale parlour where everything stands under white dust sheets, from the chairs to the tall harp.
+  ground: A faded flower carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Portrait gallery
+  concept: A long dark gallery of family portraits in golden frames, the eyes of every painted face glowing pale blue.
+  ground: Dark creaking floorboards
+  cover: indoors
+  holds: [fight, curio]
+  classic: portrait gallery
+- name: Old music room
+  concept: A high round room with a black grand piano, dusty music stands and torn white curtains at its tall windows.
+  ground: Scratched parquet floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Dusty attic
+  concept: A long attic under bare roof beams, crammed with trunks, birdcages and dress dummies, with one round window at its end.
+  ground: Rough dusty boards
+  cover: indoors
+  holds: [fight, curio]
+  classic: dusty attic
+- name: Foggy stair hall
+  concept: A high entrance hall with a wide double staircase, white fog creeping down its steps from the floor above.
+  ground: Black and white tiles
+  cover: indoors
+  holds: [fight, boss]
+- name: Ghost calling room
+  concept: A round tower room with a huge round table, a ring of empty chairs and hundreds of candles burning on its shelves.
+  ground: A dark round carpet
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Torn armchair
+  concept: A fat old armchair with a burst seat, gold coins shining between the stuffing and the springs.
+  kind: thing
+  skills:
+  - [Tailoring, undoes the seams and shakes the coins out, Work]
+  - [Roguery, feels with nimble fingers down every crack, Work]
+  holds: [gold]
+  rooms: [Dust sheet parlour, Dusty attic]
+  after: The armchair stands there with its stuffing hanging out, and not one coin is left in it.
+- name: Stuffed bear with a box
+  concept: A moth-eaten stuffed bear standing upright on a wooden base, a small locked box held tight between its paws.
+  kind: thing
+  skills:
+  - [Crafting, "loosens the screws in its shoulders, and the arms swing open", Work]
+  - [Athletics, bends its stiff arms apart, Work]
+  holds: [loot box]
+  rooms: [Portrait gallery, Dusty attic]
+  after: The bear stands there with its arms wide open, and the box is gone.
+- name: Watchman under a sheet
+  concept: A big wolfkin man in a watchman's coat, sitting with a white bed sheet over his head and clutching a lantern.
+  kind: person
+  skills:
+  - [Leadership, "tells him that brave people are afraid too, and go on all the same", Talk]
+  - [Negotiation, offers him good pay and work by daylight, Talk]
+  holds: [recruit]
+  rooms: [Foggy avenue, Manor porch, Dust sheet parlour]
+  after: He sits up straight and grins, his lantern held high and the sheet around his shoulders like a cape.
+- name: Ghost caller
+  concept: A proud woman in black lace, kneeling at a low table with a black tablecloth and calling pale mist out of a crystal ball.
+  kind: person
+  skills:
+  - [Roguery, sneaks up behind her and rolls her up in the tablecloth, Walk]
+  - [Intimidation, "roars until she lets go of the ball, and wraps her in the tablecloth", Angry]
+  holds: [captive]
+  rooms: [Old music room, Portrait gallery]
+  after: She kneels at the bare table with an offended face, her wrists roped and her own black tablecloth wrapped tightly around her.
+- name: Ghost orchid
+  concept: A see-through orchid as tall as a person in a cracked stone pot, its white flowers glowing softly.
+  kind: thing
+  skills:
+  - [Nature, "cuts the flowers at the right joint, so that they keep their glow", Work]
+  - [Alchemy, seals every flower in a jar of oil, Work]
+  holds: [material]
+  rooms: [Wild garden, Rotten summerhouse]
+  after: Only bare stems are left in the pot, and the glow is gone.
+- name: Shelf of old jam
+  concept: A wooden kitchen shelf on four feet, crammed with dusty jars of jam, pickles and honey.
+  kind: thing
+  skills:
+  - [Cooking, tastes from every jar and packs up the good ones, Work]
+  - [Alchemy, tests every jar with a drop and packs up the good ones, Work]
+  holds: [goods]
+  rooms: [Cold manor kitchen, Dusty attic]
+  after: Only three jars are left on the shelf, with green fur growing in them.
+- name: Haunted music box
+  concept: A silver music box playing on a small round table, with a tiny see-through dancer turning on its lid.
+  kind: thing
+  skills:
+  - [Artistry, "hums the last notes, which the box never reaches, and the dancer bows and leaves", Work]
+  - [Spirit, "blesses the box, and the dancer bows and leaves", Work]
+  holds: [valuable item]
+  rooms: [Old music room, Dust sheet parlour]
+  after: The small table is bare, and the dancer is gone.
+  classic: music box
+- name: Sagging green sofa
+  concept: A long green sofa with a sagging seat, a heap of fat cushions and a folded blanket.
+  kind: thing
+  skills:
+  - [Tailoring, "mends the burst cushions, so that everyone can lie down softly", "Work, then all Rest"]
+  - [Doctor, lets everyone lie down and binds their wounds, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Dust sheet parlour, Old music room]
+  after: The cushions lie squashed all over the sofa, and the blanket hangs down from it.
+- name: Great-grandmother's ghost
+  concept: A tiny see-through old lady in a wheeled chair, with a lace cap and a stick, whom every ghost of the family obeys.
+  kind: person
+  skills:
+  - [Negotiation, complains to her about the bad manners of her family, Talk]
+  - [Lore, greets her by all her titles and asks her to keep the family in order, Talk]
+  holds: [next fight easier]
+  rooms: [Family graveyard, Portrait gallery, Manor porch]
+  after: She sits up very straight with a stern face and her stick raised, ready to scold the whole family.
+- name: Haunted stove
+  concept: A black iron stove with blue ghost fire shooting out of its doors and its pipe.
+  kind: thing
+  skills:
+  - [Cooking, "shuts its flaps in the right order, as every cook can, and the fire dies", Work]
+  - [Smithing, "hammers its bent doors shut, so that the fire gets no air", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Cold manor kitchen, Old music room]
+  after: The stove is cold and dark, with all its little doors shut.
+- name: Spirit board
+  concept: A small round table painted with a ring of letters, a glass sliding over them by itself and calling the ghosts.
+  kind: thing
+  skills:
+  - [Lore, spells out the old words that end the calling, Work]
+  - [Ranged, knocks the glass over with one small stone, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Dusty attic, Rotten summerhouse, Cold manor kitchen]
+  after: The glass lies on its side in the middle of the table and does not move.
+  classic: spirit board
+- name: Haunted painting
+  concept: A painting of a sneering swordsman on an easel, his see-through sword arm reaching out of the picture.
+  kind: thing
+  skills:
+  - [Artistry, paints his sword over with a bunch of flowers, Work]
+  - [Magic, turns his sword into a bunch of flowers with a spell, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Portrait gallery, Manor porch]
+  after: The swordsman is back inside his picture, smelling a bunch of painted flowers with a silly smile.
+  classic: haunted painting
+- name: Wall of giant nettles
+  concept: A wall of giant stinging nettles, twice as high as a person, growing right across the way.
+  kind: thing
+  skills:
+  - [Nature, "knows how to grip them so that they do not sting, and pulls them out", Work]
+  - [Melee, mows them down with wide strokes, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Foggy avenue, Wild garden, Family graveyard]
+  after: A path is open in the middle, with cut nettles in heaps and tall ones still standing on both sides.

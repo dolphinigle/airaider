@@ -64,7 +64,7 @@ rooms:
   holds: [fight, boss]
 curios:
 - name: Giant gold tooth
-  concept: A giant bronze jaw as high as a person's chest, standing in the sand, with one huge tooth of solid gold.
+  concept: A giant bronze jaw as high as a person's chest, standing on the ground, with one huge tooth of solid gold.
   kind: thing
   skills:
   - [Doctor, "pulls the tooth with big tongs, as any dentist would", Work]
@@ -175,7 +175,7 @@ curios:
   rooms: [Hip joint room, Rib hall, Trench along the giant]
   after: It sits there sulking with its pincers shut, a fat cork stuck on its sting.
 - name: Giant bronze hand
-  concept: A giant bronze hand standing across the way, its fingers dug into the ground like the bars of a fence.
+  concept: A giant bronze hand standing across the way, its fingers set on the ground like the bars of a fence.
   kind: thing
   skills:
   - [Smithing, "knocks the pins out of two finger joints, and the fingers fall off", Work]

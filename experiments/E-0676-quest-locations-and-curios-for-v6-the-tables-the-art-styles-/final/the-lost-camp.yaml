@@ -1,0 +1,187 @@
+location: The lost camp
+enemy: Ghosts
+land: Mountains
+rooms:
+- name: Sledge trail
+  concept: A wide white snowfield between dark mountains, with a line of broken sledges and leaning red flags.
+  ground: Hard packed snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Blue ice towers
+  concept: A crowd of blue ice towers as high as houses, leaning against each other.
+  ground: Flat blue-white ice
+  cover: outdoors
+  holds: [fight, curio]
+- name: Glacier crevasse
+  concept: A deep blue crack in the glacier, with a rope ladder down its side and a whole sledge stuck between its walls.
+  ground: A broad snowy ledge
+  cover: outdoors
+  holds: [fight, curio]
+  classic: glacier crevasse
+- name: Ski graves
+  concept: A quiet white slope with rows of low mounds, each one marked with a pair of crossed skis.
+  ground: Firm smooth snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Abandoned camp
+  concept: A ring of big fur tents half buried in snow, with torn flaps and stiff frozen ropes.
+  ground: Trampled snow
+  cover: outdoors
+  holds: [fight, curio]
+  classic: abandoned camp
+- name: Sledge dogs' huts
+  concept: A row of small round snow huts for sledge dogs, with chains, bowls and leather harnesses on posts.
+  ground: Straw on frozen snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Frozen lodge front
+  concept: A long log lodge sunk in ice up to its windowsills, with icicles hanging from its roof down to the ground.
+  ground: Scratched clear ice
+  cover: outdoors
+  holds: [fight, curio]
+- name: Frosty bunk room
+  concept: A low log room with two rows of bunks, white frost on every blanket and a neat line of boots below.
+  ground: Frosty planks
+  cover: indoors
+  holds: [fight, curio]
+- name: Explorers' map room
+  concept: A snug timber room with maps pinned all over its walls, brass instruments and a globe as big as a cart wheel.
+  ground: Worn fur rugs
+  cover: indoors
+  holds: [fight, curio]
+- name: Blue ice tunnel
+  concept: A round tunnel dug through clear blue ice, with lamps, ropes and shovels frozen deep inside its walls.
+  ground: Smooth hard ice
+  cover: indoors
+  holds: [fight, curio]
+- name: Lodge hall
+  concept: A high log hall with a long table laid with tin plates, a snowdrift coming in through a hole in its roof.
+  ground: Snow-dusted floorboards
+  cover: half covered
+  holds: [fight, boss]
+- name: Frozen expedition
+  concept: A vast blue ice cave with a whole camp frozen inside its back wall, with all its tents, sledges and flags.
+  ground: Mirror-smooth blue ice
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Boots full of gold
+  concept: A pair of big fur boots frozen to a block of ice, stuffed to the top with gold coins.
+  kind: thing
+  skills:
+  - [Mining, chips the frozen coins out of them with a small pickaxe, Work]
+  - [Survival, warms them over a small flame until the coins come loose, Work]
+  holds: [gold]
+  rooms: [Ski graves, Frosty bunk room]
+  after: The boots stand crooked and empty on their block of ice.
+- name: Ghost asleep on a box
+  concept: A see-through man asleep on a low camp bed, with a small iron box under his head for a pillow.
+  kind: person
+  skills:
+  - [Roguery, creeps up and swaps the box for a pillow, Walk]
+  - [Tailoring, sews him a soft pillow and gently swaps it for the box, Work]
+  holds: [loot box]
+  rooms: [Frosty bunk room, Abandoned camp]
+  after: He sleeps on with a happy smile, his head on a soft white pillow, and the box is gone.
+- name: Snow-blind huntress
+  concept: A tall elf woman in white furs, sitting on a sledge with a bandage over her eyes and a bow across her knees.
+  kind: person
+  skills:
+  - [Doctor, puts cooling drops into her eyes, Work]
+  - [Survival, "lays cold tea leaves on her eyes, as hunters in the snow do", Work]
+  holds: [recruit]
+  rooms: [Sledge trail, "Sledge dogs' huts"]
+  after: She sits there with bright open eyes and a big smile, the bandage in her hand.
+- name: Robber in five coats
+  concept: A dragonkin man kneeling over an explorer's pack in five stolen fur coats at once, hardly able to move his arms.
+  kind: person
+  skills:
+  - [Athletics, "runs round and round him with a rope, faster than he can turn", Work]
+  - [Intimidation, roars at him to hold still while he is tied up, Angry]
+  holds: [captive]
+  rooms: [Abandoned camp, Frozen lodge front]
+  after: He kneels there like a parcel, tied up with rope from his shoulders to his knees, with a cross face.
+  classic: rope from shoulders to knees
+- name: Mammoth in the ice
+  concept: The shaggy head of a mammoth with two long curved tusks, looking out of a huge block of ice.
+  kind: thing
+  skills:
+  - [Mining, breaks the ice around the tusks and pulls them out, Work]
+  - [Crafting, saws both tusks off, Work]
+  holds: [material]
+  rooms: [Blue ice towers, Blue ice tunnel]
+  after: The mammoth still looks out of its ice, but both its tusks are gone.
+- name: Frozen travelling trunk
+  concept: An old leather travelling trunk covered in ice, a warm coat sleeve and a woollen scarf sticking out of its lid.
+  kind: thing
+  skills:
+  - [Smithing, frees the frozen lock with a red-hot iron, Work]
+  - [Magic, melts the ice with a warm spell, Attack]
+  holds: [goods]
+  rooms: [Sledge trail, Glacier crevasse]
+  after: The trunk stands open, wet and empty.
+  classic: lost travelling trunk
+- name: Ghost map maker
+  concept: A see-through woman bent over a map on a small table, a golden compass in her hand, unable to find the way home.
+  kind: person
+  skills:
+  - [Lore, shows her on the map where the camp lies, Talk]
+  - [Artistry, draws the missing mountains and the way home into her map, Work]
+  holds: [valuable item]
+  rooms: ["Explorers' map room", Abandoned camp]
+  after: She leans back with a peaceful smile, the map rolled up in front of her and the compass gone.
+- name: Snowed-in campfire
+  concept: A ring of stones with snow-covered logs in it, and a kettle hanging over them from an iron stand.
+  kind: thing
+  skills:
+  - [Cooking, lights it and boils snow and dried meat into a hot soup, "Work, then all Rest"]
+  - [Magic, "sets the frozen logs on fire with a spell, and everyone gets warm", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Abandoned camp, Blue ice towers]
+  after: The logs are grey ash with a last red glow, and the kettle is empty.
+  classic: campfire
+- name: Dinner triangle
+  concept: An iron dinner triangle hanging in a wooden frame, to whose sound the dead explorers still come running.
+  kind: thing
+  skills:
+  - [Cooking, "rings it as a camp cook does, and half the ghosts run off to dinner", Work]
+  - [Ranged, "rings it from afar with a stone, and half the ghosts run off to dinner", Attack]
+  holds: [next fight easier]
+  rooms: [Frozen lodge front, "Sledge dogs' huts"]
+  after: The triangle still swings in its frame.
+- name: Ghost sledge dogs
+  concept: Four see-through sledge dogs harnessed to an empty sledge, growling with bared teeth.
+  kind: animal
+  skills:
+  - [Animal Handling, "calls out the sledge driver's word for lying down", Talk]
+  - [Spirit, "blesses them, for their long journey is over", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Sledge dogs' huts", Sledge trail]
+  after: They lie curled up in front of the sledge with their tails over their noses.
+- name: Captain with a name list
+  concept: A see-through captain in a fur coat, reading out a long list and calling up one ghost with every name.
+  kind: person
+  skills:
+  - [Leadership, reports to him that the whole crew is there, Talk]
+  - [Artistry, answers to every name in a different voice, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Ski graves, "Explorers' map room", Frozen lodge front]
+  after: He nods with a satisfied face, the list rolled up under his arm.
+- name: Snowman with claws
+  concept: A big snowman in a dead explorer's fur hat, with glowing blue eyes and long icicles for claws.
+  kind: thing
+  skills:
+  - [Melee, knocks it to pieces, Attack]
+  - [Ranged, "shoots off its head, and the rest falls apart", Attack]
+  holds: ["danger: one injury"]
+  rooms: [Blue ice towers, Ski graves]
+  after: Only a heap of snow is left, with the fur hat on top.
+- name: Avalanche heap
+  concept: A high heap of fresh snow with broken pines and half a sledge sticking out of it, blocking the way.
+  kind: thing
+  skills:
+  - [Mining, digs a path with a shovel, Work]
+  - [Nature, calls a warm wind that melts a path, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Glacier crevasse, Blue ice tunnel, Ski graves]
+  after: A clear path leads through the middle of the heap, with high snow on both sides.

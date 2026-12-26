@@ -1,0 +1,185 @@
+location: The mushroom forest
+enemy: Greenskins
+land: Otherworld
+rooms:
+- name: Edge of the mushrooms
+  concept: A dark plain where the first giant mushrooms stand alone like trees, their caps glowing softly.
+  ground: Soft dark grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant mushroom forest
+  concept: A thick forest of mushrooms as tall as trees, with glowing blue gills and shining dust floating between their stalks.
+  ground: Springy green moss
+  cover: outdoors
+  holds: [fight, curio]
+  classic: giant mushroom forest
+- name: Village on the caps
+  concept: Crooked goblin huts on top of broad mushroom caps, joined by rope bridges and reached by long ladders.
+  ground: Packed forest earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Glowing brook
+  concept: A winding brook of bright turquoise water, with small round mushrooms shining like lamps along its far side.
+  ground: A flat mossy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Field of puffballs
+  concept: A wide open field of white puffball mushrooms, some as big as houses, like hills of snow.
+  ground: Fine pale dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Mushroom shelf cliff
+  concept: A high rock wall covered with flat brown mushrooms like giant shelves, water dripping from one to the next.
+  ground: Smooth damp rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Under the giant cap
+  concept: The dim space under one single mushroom cap as wide as a market square, its glowing gills like roof beams.
+  ground: Dry soft earth
+  cover: half covered
+  holds: [fight, curio]
+- name: Hollow stalk house
+  concept: A small round goblin room inside a mushroom stalk, with a curved ladder, tiny windows and shelves of jars.
+  ground: A pale spongy floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Goblin brewery
+  concept: A low hall under thick roots, with hollow mushrooms as brewing tubs, foaming over and joined by bent pipes.
+  ground: Sticky wooden planks
+  cover: indoors
+  holds: [fight, curio]
+- name: Snail shell lane
+  concept: A lane of giant empty snail shells used as houses, with little doors, chimneys and lit windows.
+  ground: Shiny flat clay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Red mushroom ring
+  concept: A wide clearing inside a perfect ring of red mushrooms with white spots, each as high as a tower.
+  ground: Thick velvety moss
+  cover: outdoors
+  holds: [fight, boss]
+- name: Highest mushroom cap
+  concept: The broad top of the highest mushroom of all, with a goblin shaman's hut of bones and glowing caps far below.
+  ground: A flat leathery cap
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Hedgehog full of coins
+  concept: A giant hedgehog as big as a pony, with hundreds of gold coins stuck on its spikes.
+  kind: animal
+  skills:
+  - [Animal Handling, "calms it until it lies still, and picks off the coins", Work]
+  - [Smithing, plucks the coins off one by one with long tongs, Work]
+  holds: [gold]
+  rooms: [Glowing brook, Mushroom shelf cliff]
+  after: The hedgehog sits there with clean spikes and a content smile, without a single coin.
+- name: Goblins' pack snail
+  concept: A giant snail with a saddle on its shell and a small locked box strapped on top.
+  kind: animal
+  skills:
+  - [Nature, "leads it to a juicy leaf, and it holds still for the straps", Work]
+  - [Tailoring, "unpicks the seams of the straps, too gently for it to notice", Work]
+  holds: [loot box]
+  rooms: [Snail shell lane, Edge of the mushrooms]
+  after: The snail munches on a big green leaf, and its saddle is empty.
+- name: Woman with red spots
+  concept: An elf woman with a herb basket and bright red spots all over her face and arms, sitting on a small mushroom.
+  kind: person
+  skills:
+  - [Doctor, puts a cool ointment on her spots, Work]
+  - [Alchemy, mixes her a drink against mushroom poison, Work]
+  holds: [recruit]
+  rooms: [Giant mushroom forest, Glowing brook]
+  after: She sits there with clear skin and a happy smile, her full herb basket on her back.
+- name: Witch in a hammock
+  concept: A human witch in a pointed hat, who brews the goblins' magic drinks, asleep in a hammock between two posts.
+  kind: person
+  skills:
+  - [Tailoring, sews the hammock shut around her before she wakes, Walk]
+  - [Roguery, folds the hammock over her and ties it up before she wakes, Walk]
+  holds: [captive]
+  rooms: [Village on the caps, Under the giant cap]
+  after: Only her cross face and her hat look out of the hammock, which is closed around her from her neck to her feet.
+  classic: hammock
+- name: Giant silver moth
+  concept: A moth as big as a horse, resting on a tree stump, thick silver dust shining on its open wings.
+  kind: animal
+  skills:
+  - [Animal Handling, keeps it calm and shakes the dust gently into a cloth, Work]
+  - [Artistry, sweeps the precious dust off with a soft paint brush, Work]
+  holds: [material]
+  rooms: [Under the giant cap, Field of puffballs]
+  after: The moth rests there quietly, its wings plain soft grey without any dust.
+- name: Mushroom beer tub
+  concept: A hollow mushroom stalk as big as a barrel with a wooden tap in it, brown beer foaming over its edge.
+  kind: thing
+  skills:
+  - [Cooking, tastes the beer and fills the good part into jugs, Work]
+  - [Crafting, builds little kegs and fills them all, Work]
+  holds: [goods]
+  rooms: [Goblin brewery, Village on the caps]
+  after: The hollow stalk is empty, and the last drop hangs from the open tap.
+- name: Toadstool in golden cup
+  concept: A knee-high red toadstool growing in a huge golden cup, which a goblin uses as a flower pot.
+  kind: thing
+  skills:
+  - [Nature, repots it with all its roots into a wooden bucket, Work]
+  - [Survival, lifts it out with its ball of earth and sets it in a bucket, Work]
+  holds: [valuable item]
+  rooms: [Hollow stalk house, Snail shell lane]
+  after: The red toadstool stands in an old wooden bucket, and the golden cup is gone.
+- name: White milk mushroom
+  concept: A fat white mushroom as high as a person, with sweet healing milk dripping from its cap into a wooden bowl.
+  kind: thing
+  skills:
+  - [Doctor, "washes everyone's wounds with the milk", "Work, then all Rest"]
+  - [Cooking, warms the milk with honey and gives everyone a cup, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Mushroom shelf cliff, Edge of the mushrooms]
+  after: The mushroom is shrivelled and dry, and the bowl is empty.
+- name: Rack of blowpipes
+  concept: A wooden rack with a row of long goblin blowpipes, a pot of poisoned darts beside them.
+  kind: thing
+  skills:
+  - [Crafting, plugs every pipe with clay that dries as hard as stone, Work]
+  - [Roguery, quietly stops up every pipe with clay, Work]
+  holds: [next fight easier]
+  rooms: [Hollow stalk house, Village on the caps]
+  after: Every blowpipe on the rack has a fat plug of clay in its end.
+- name: Poison mushrooms
+  concept: Three tall purple mushrooms grown from one root, with spots like skulls, hissing green poison dripping from their caps.
+  kind: thing
+  skills:
+  - [Alchemy, sprinkles strong vinegar on them until they shrivel up, Work]
+  - [Magic, dries them out with a hot wind, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Giant mushroom forest, Field of puffballs]
+  after: All three hang their brown wrinkled caps, dry and without a drop of poison.
+  classic: poison mushrooms
+- name: Screaming mushroom
+  concept: A tall pale mushroom with a face on its stalk, screaming at the top of its voice with its mouth wide open.
+  kind: person
+  skills:
+  - [Spirit, calms it with a warm holy light, Attack]
+  - [Intimidation, "screams back even louder, until it is ashamed", Angry]
+  holds: ["danger: next fight harder"]
+  rooms: [Giant mushroom forest, Mushroom shelf cliff, Edge of the mushrooms]
+  after: It stands there silently, its mouth shut tight and its eyes looking to the side.
+- name: Boxing mushroom man
+  concept: A thick mushroom with arms, legs and a grim face, standing there like a boxer with both fists raised.
+  kind: person
+  skills:
+  - [Melee, beats him in a fair boxing match, Attack]
+  - [Leadership, cheers him on until he knocks himself out with a wild swing, Talk]
+  holds: ["danger: one injury"]
+  rooms: [Goblin brewery, Field of puffballs]
+  after: He sits on the ground with a swollen eye and a happy grin, one thumb up.
+- name: Wall of mushrooms
+  concept: A row of thick mushrooms grown together into one solid wall, twice as high as a person.
+  kind: thing
+  skills:
+  - [Mining, digs a way through with pickaxe and shovel, Work]
+  - [Melee, hacks a way through with an axe, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Under the giant cap, Snail shell lane, Glowing brook]
+  after: The wall has a wide clean gap in the middle, big enough to walk through.

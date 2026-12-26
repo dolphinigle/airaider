@@ -1,0 +1,187 @@
+location: The statue garden
+enemy: Gargoyles
+land: Wilderness
+rooms:
+- name: Round garden door
+  concept: A high garden wall under thick ivy, with a doorway as round as a full moon and green leaves behind it.
+  ground: Mossy paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Lawn of statues
+  concept: A wide overgrown lawn with dozens of mossy statues, kings, dancers and beasts, standing about like guests at a party.
+  ground: Short springy grass
+  cover: outdoors
+  holds: [fight, curio]
+  classic: statue garden
+- name: Stone face maze
+  concept: A narrow maze path between tall ragged hedges, with a big stone face looking out of the leaves at every corner.
+  ground: Trodden brown gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fountain court
+  concept: A square court with three dry fountains in a row, each one a tower of stone fish, shells and moss.
+  ground: Cracked white paving
+  cover: outdoors
+  holds: [fight, curio]
+  classic: fountain court
+- name: Long green pool
+  concept: A long straight pool of still green water, with a row of stone maidens behind it, pouring from empty jugs.
+  ground: A smooth stone edge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Old lemon house
+  concept: A long glass house with half its panes gone, its lemon trees grown tall and crooked and out through the roof.
+  ground: Red clay tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Shell grotto
+  concept: A cool, dim garden cave with walls of sea shells, and stone water gods sitting in its niches.
+  ground: A smooth pebble floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Purple flower tunnel
+  concept: A long tunnel of rusty iron arches, with thousands of purple flowers hanging down from them.
+  ground: Fallen purple petals
+  cover: half covered
+  holds: [fight, curio]
+- name: Gardener's yard
+  concept: A yard with a low brick shed, high stacks of clay flowerpots and a row of statues waiting for new heads.
+  ground: Raked earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Stone audience
+  concept: A small round garden theatre, its curved grass steps filled with rows of stone people who sit and watch.
+  ground: A flat grass stage
+  cover: outdoors
+  holds: [fight, curio]
+- name: Middle of the maze
+  concept: A round clearing deep in the maze, with a sleeping stone giant behind it and hedges growing over his shoulders.
+  ground: Clover and moss
+  cover: outdoors
+  holds: [fight, boss]
+- name: Ivy summer palace
+  concept: A white summer palace sinking under ivy, with winged stone beasts crouching along the whole edge of its roof.
+  ground: A wide marble terrace
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Stone frog with coins
+  concept: A fat stone frog sitting in a round fountain basin, with gold coins shining in the green water around it.
+  kind: thing
+  skills:
+  - [Athletics, climbs in and empties the basin with a bucket, Work]
+  - [Crafting, mends the old pump and pumps the basin dry, Work]
+  holds: [gold]
+  rooms: [Fountain court, Shell grotto]
+  after: The basin around the frog is dry, without a single coin.
+  classic: coin fountain
+- name: Sundial with a drawer
+  concept: A stone sundial on a thick pillar, with a secret drawer open by a crack and the corner of a small box showing in it.
+  kind: thing
+  skills:
+  - [Lore, "turns the hand to the right hour, and the drawer springs open", Work]
+  - [Magic, "lets a small sun shine on it until it shows noon, and the drawer springs open", Attack]
+  holds: [loot box]
+  rooms: [Lawn of statues, Long green pool]
+  after: The drawer in the pillar is pulled all the way out, and it is empty.
+- name: Man stuck in a lion
+  concept: A big wolfkin man with one arm stuck up to the shoulder in the mouth of a stone lion, trying to look relaxed.
+  kind: person
+  skills:
+  - [Cooking, rubs his arm with butter until it slips out, Work]
+  - [Doctor, "turns his elbow the right way, and the arm slips out", Work]
+  holds: [recruit]
+  rooms: [Round garden door, Stone face maze]
+  after: He leans on the stone lion with a broad grin and wiggles all five fingers of his freed hand.
+- name: Orchid thief
+  concept: An elf man in a straw hat, kneeling at a big pot of climbing vines and digging a rare orchid out of it.
+  kind: person
+  skills:
+  - [Nature, makes the vines grow around him until he cannot move, Work]
+  - [Roguery, creeps up and winds the longest vine around him, Walk]
+  holds: [captive]
+  rooms: [Old lemon house, "Gardener's yard"]
+  after: He kneels there with bound hands, wrapped in green vines from his knees to his chin, a flower stuck in his hair.
+  classic: wrapped in vines
+- name: Marble roses
+  concept: A rose bush in an old stone pot, with every flower turned to thin white marble.
+  kind: thing
+  skills:
+  - [Artistry, "takes the flowers off with a sculptor's finest chisel", Work]
+  - [Smithing, cuts the hard stems with strong pincers, Work]
+  holds: [material]
+  rooms: [Purple flower tunnel, Shell grotto]
+  after: The bush has only green leaves and cut stems left.
+- name: Rack of lavender
+  concept: A tall wooden rack hung with fat bundles of purple lavender, drying in the air.
+  kind: thing
+  skills:
+  - [Tailoring, sews the lavender into little scented bags, Work]
+  - [Alchemy, boils the lavender down to costly scented oil, Work]
+  holds: [goods]
+  rooms: ["Gardener's yard", Old lemon house]
+  after: The rack is bare, with a few purple crumbs under it.
+- name: Cat with emerald eyes
+  concept: A mossy stone cat as big as a cow, sitting upright, with two shining green emeralds for eyes.
+  kind: thing
+  skills:
+  - [Mining, loosens the emeralds with a small hammer and chisel, Work]
+  - [Roguery, lifts the emeralds out with a thin knife, Work]
+  holds: [valuable item]
+  rooms: [Lawn of statues, Stone audience]
+  after: The stone cat has two dark holes where its eyes were.
+  classic: statue with gem eyes
+- name: Shy unicorn
+  concept: A white unicorn drinking from a stone bowl, its silver horn glowing with a soft warm light.
+  kind: animal
+  skills:
+  - [Animal Handling, "speaks to it softly until it touches everyone's wounds with its horn", Talk]
+  - [Spirit, "kneels down before it, and the light of its horn closes everyone's wounds", Talk]
+  holds: [heals the squad]
+  rooms: [Long green pool, Purple flower tunnel]
+  after: It lies beside the stone bowl with folded legs and half-closed eyes, and its horn no longer glows.
+- name: Garden map
+  concept: A big painted map of the maze on two wooden posts, with a little picture of every statue on it.
+  kind: thing
+  skills:
+  - [Survival, "finds footprints of stone, and marks every statue that has moved", Work]
+  - [Lore, "knows the old garden books, and marks which statues are alive", Work]
+  holds: [next fight easier]
+  rooms: [Round garden door, Stone face maze]
+  after: Thick red crosses are painted over a dozen of the little statues.
+- name: Bursting seed pods
+  concept: A tall green bush with fat red seed pods that burst with a bang and shoot hard black seeds in all directions.
+  kind: thing
+  skills:
+  - [Nature, "makes all the pods burst at once, while everybody hides behind a statue", Attack]
+  - [Ranged, shoots at the pods from far away until the last one has burst, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Gardener's yard", Old lemon house]
+  after: All the pods on the bush hang open and empty.
+- name: White peacock
+  concept: A white peacock on top of a stone vase, screaming loudly enough to wake every statue.
+  kind: animal
+  skills:
+  - [Artistry, "dances a peacock's dance until it forgets to scream", Work]
+  - [Intimidation, "screams back even louder, and it is speechless", Angry]
+  holds: ["danger: next fight harder"]
+  rooms: [Lawn of statues, Stone audience, Fountain court]
+  after: It sits on the vase without a sound, its beak shut and its head tilted.
+- name: Marble fencer
+  concept: A marble swordswoman on a round base, stabbing with a real steel sword at everyone who passes.
+  kind: person
+  skills:
+  - [Melee, knocks the sword out of her hand in a fair duel, Attack]
+  - [Negotiation, gives up the duel and names her the winner, Talk]
+  holds: ["danger: one injury"]
+  rooms: [Stone audience, Fountain court]
+  after: She stands on her base, bowing politely, and the sword lies in front of her.
+- name: Overgrown gate
+  concept: A tall iron garden gate between two stone posts, sewn shut by ivy as thick as an arm.
+  kind: thing
+  skills:
+  - [Nature, makes the ivy wither and let go of the gate, Attack]
+  - [Melee, hacks the ivy off and kicks the gate open, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Round garden door, Purple flower tunnel, Stone face maze]
+  after: The ivy hangs down in loose rags, and both wings of the gate stand open.

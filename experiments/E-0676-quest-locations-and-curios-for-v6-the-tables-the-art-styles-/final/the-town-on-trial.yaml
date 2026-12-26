@@ -1,0 +1,186 @@
+location: The town on trial
+enemy: Inquisitors
+land: Settlement
+rooms:
+- name: Poster gate
+  concept: A stout town gate plastered from bottom to top with hundreds of pictures of witches, with tiled roofs behind it.
+  ground: Muddy cobblestones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Street of spy holes
+  concept: A narrow street of tall timber houses, with a little round spy hole cut into every door and every closed shutter.
+  ground: Uneven cobblestones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Stocks square
+  concept: A little square around an old lime tree, with three wooden stocks on a platform and rotten vegetables all about it.
+  ground: Flat square paving
+  cover: outdoors
+  holds: [fight, curio]
+  classic: square with stocks
+- name: Empty market hall
+  concept: An open market hall on thick wooden pillars under a high roof, all its stalls empty and covered with cloth.
+  ground: Swept brick floor
+  cover: half covered
+  holds: [fight, curio]
+- name: Town washhouse
+  concept: A long open shed over two stone washing basins, with a stream running through and wet sheets on lines.
+  ground: Wet stone slabs
+  cover: half covered
+  holds: [fight, curio]
+- name: Hat maker's shop
+  concept: A cosy shop with shelves of hats up to the roof, all their points cut off flat, for pointed hats are forbidden.
+  ground: Floorboards with felt scraps
+  cover: indoors
+  holds: [fight, curio]
+- name: Betting tavern
+  concept: A low, smoky tavern room with big slates full of chalk marks on its walls, and long tables with beer mugs.
+  ground: Beer-stained floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Evidence room
+  concept: A storeroom with rows of brooms, cauldrons, cat baskets and pointed hats on shelves, a paper tag on each.
+  ground: Grey stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Court corridor
+  concept: A long panelled corridor with a row of tall doors, hard benches between them and stern judges' busts above.
+  ground: Polished dark parquet
+  cover: indoors
+  holds: [fight, curio]
+- name: Firewood yard
+  concept: A yard behind the court with firewood stacked as high as the houses, and new wooden stakes leaning in a row.
+  ground: Sawdust and bark
+  cover: outdoors
+  holds: [fight, curio]
+- name: Courtroom
+  concept: A dark wooden courtroom with a judge's bench as high as a house, a small dock and tight rows of seats.
+  ground: Worn oak floorboards
+  cover: indoors
+  holds: [fight, boss]
+  classic: courtroom
+- name: Judgement square
+  concept: The great town square with one giant stake on a stone platform, wooden seats for a crowd and a tall clock tower.
+  ground: Broad grey cobblestones
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Betting man
+  concept: A man in a checked suit at a small table with an open chest of gold coins, taking bets on the next trial.
+  kind: person
+  skills:
+  - [Lore, "knows the law, bets on the right verdict and wins it all", Talk]
+  - [Roguery, bets everything on the toss of a coin that has two heads, Work]
+  holds: [gold]
+  rooms: [Betting tavern, Stocks square]
+  after: He sits at the table with an empty chest, turning his pockets inside out.
+- name: Evidence cupboard
+  concept: A glass cupboard with a broom, a black hat and a small locked box in it, closed with big red wax seals.
+  kind: thing
+  skills:
+  - [Alchemy, softens the wax seals with a warm drop of spirits, Work]
+  - [Crafting, takes the glass door off its hinges and hangs it back in, Work]
+  holds: [loot box]
+  rooms: [Evidence room, "Hat maker's shop"]
+  after: The glass door stands open, the broom and the hat are still there, and the box is gone.
+- name: Woman in the stocks
+  concept: A catfolk woman sitting with both feet locked in wooden stocks, a tomato in her hair, sticking out her tongue.
+  kind: person
+  skills:
+  - [Athletics, lifts the heavy upper beam off its pegs, Work]
+  - [Smithing, breaks the lock off the beam with a chisel, Work]
+  holds: [recruit]
+  rooms: [Stocks square, Firewood yard]
+  after: She sits on top of the open stocks, swinging her feet and laughing.
+  classic: person in the stocks
+- name: Corrupt judge
+  concept: A dragonkin judge in a black robe and a curly white wig, sitting in a high chair and counting a bag of bribes.
+  kind: person
+  skills:
+  - [Leadership, "holds court over him on the spot, and finds him guilty", Talk]
+  - [Intimidation, roars "Guilty!" at him louder than he ever did himself, Angry]
+  holds: [captive]
+  rooms: [Court corridor, Betting tavern]
+  after: He sits tied to his chair with a red bell rope, his wrists bound and his wig back to front over his eyes.
+  classic: corrupt judge
+- name: Stake that will not burn
+  concept: A smooth red wooden stake, standing tall and unburnt in a high heap of grey ashes.
+  kind: thing
+  skills:
+  - [Crafting, saws through the hard red wood, Work]
+  - [Nature, "knows this fireproof wood, and splits it off along its grain", Work]
+  holds: [material]
+  rooms: [Firewood yard, Stocks square]
+  after: Only a short red stump looks out of the ashes.
+- name: Cart of tomatoes
+  concept: A market cart full of tomatoes to throw at the people in the stocks, half of them rotten and half still good.
+  kind: thing
+  skills:
+  - [Cooking, picks out the good ones for sauce, Work]
+  - [Survival, sniffs out the fresh ones and packs them in straw, Work]
+  holds: [goods]
+  rooms: [Stocks square, Empty market hall]
+  after: Only the squashed, rotten tomatoes are left on the cart.
+- name: Silver in a flower pot
+  concept: A big clay pot with a little orange tree, the spout of a silver teapot looking out of its loose earth.
+  kind: thing
+  skills:
+  - [Nature, "digs around the roots, so that the little tree is not hurt", Work]
+  - [Mining, digs the silver out with a small shovel, Work]
+  holds: [valuable item]
+  rooms: [Street of spy holes, "Hat maker's shop"]
+  after: The little orange tree stands beside an empty hole in the earth of its pot.
+- name: Last meal
+  concept: A small table with roast goose, a pie and a bottle of wine, laid for a prisoner's last meal and not touched.
+  kind: thing
+  skills:
+  - [Cooking, warms it all up and makes it enough for everyone, "Work, then all Rest"]
+  - [Doctor, "makes sure that nothing is poisoned, and gives everyone a strengthening meal", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Court corridor, Betting tavern]
+  after: Only bare bones, an empty pie dish and an empty bottle are left on the table.
+- name: Landlady with a rolling pin
+  concept: An angry landlady in a flour-covered apron, sitting on a barrel with her arms folded around a big rolling pin.
+  kind: person
+  skills:
+  - [Leadership, calls on her to lead her neighbours against the inquisitors, Talk]
+  - [Artistry, "sings the town's old song of freedom until she joins in", Work]
+  holds: [next fight easier]
+  rooms: [Town washhouse, Betting tavern]
+  after: She stands on the barrel with a cooking pot on her head and the rolling pin held high, ready for battle.
+- name: Trough of hot coals
+  concept: A long iron trough of glowing coals right across the way, over which the accused must walk barefoot.
+  kind: thing
+  skills:
+  - [Mining, smothers the coals with wet earth and lays a plank across, Work]
+  - [Athletics, "carries water until the coals are out, and lays a plank across", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Firewood yard, Empty market hall]
+  after: The trough is full of grey, cold coals, with a wet plank lying across it.
+- name: Accusing lady
+  concept: A fine lady in black lace, pointing at the squad with her mouth wide open to scream, a black cat behind her skirt.
+  kind: person
+  skills:
+  - [Lore, tells her that by law whoever accuses others must pay for the trial, Talk]
+  - [Negotiation, promises to tell nobody that she has a black cat, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Street of spy holes, Empty market hall, Poster gate]
+  after: She stands there with one hand over her own mouth, the black cat sitting beside her.
+- name: Goat on trial
+  concept: A big black goat accused of witchcraft, standing in a small wooden dock with its horns lowered.
+  kind: animal
+  skills:
+  - [Animal Handling, scratches it between the horns and gives it paper to chew, Work]
+  - [Intimidation, stares it down with a deep growl until it lies down, Angry]
+  holds: ["danger: one injury"]
+  rooms: [Evidence room, Court corridor]
+  after: It lies in the dock, calmly chewing a paper with a red seal.
+- name: Heap of brooms
+  concept: A huge heap of brooms, cauldrons and pointed hats across the whole street, thrown out by people afraid of the witch hunters.
+  kind: thing
+  skills:
+  - [Magic, makes the brooms sweep themselves and everything else aside, Attack]
+  - [Melee, hacks and kicks a way through, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Street of spy holes, Poster gate, Town washhouse]
+  after: The heap is parted in two, with a clean path between.

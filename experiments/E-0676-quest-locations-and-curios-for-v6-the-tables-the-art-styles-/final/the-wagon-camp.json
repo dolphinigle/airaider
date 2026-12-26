@@ -1,0 +1,460 @@
+{
+ "location": "The wagon camp",
+ "enemy": "Greenskins",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Plain of wheel tracks",
+   "concept": "A flat yellow plain with deep wheel tracks running to the horizon, and horned skulls on poles beside them.",
+   "ground": "Cracked dry earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ring of spiked wagons",
+   "concept": "A closed wall of huge wagons standing wheel to wheel, as high as houses and covered with iron spikes.",
+   "ground": "Dusty trampled grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Robbed caravan camp",
+   "concept": "Painted merchants' wagons with striped awnings around a cold fire, their doors torn off and their drawers pulled out.",
+   "ground": "Flat dusty sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "caravan camp"
+  },
+  {
+   "name": "Beast pens",
+   "concept": "Huge pens of thick logs and rib bones, the beams bitten and scratched, with gnawed trees inside.",
+   "ground": "Dust and old straw",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant wheel yard",
+   "concept": "A yard where wagon wheels three times as high as a person lean in rows, beside a half-built wagon on blocks.",
+   "ground": "Dust and wood chips",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Inside a war wagon",
+   "concept": "A long low room on wheels, with arrow slits, narrow bunks and shields on its walls, the light falling in stripes.",
+   "ground": "Worn wagon boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lone thorn tree",
+   "concept": "One giant dead thorn tree on an empty plain, hung with saddles, bells, bottles and ox skulls.",
+   "ground": "Dry yellow grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Beast feeding place",
+   "concept": "Wooden troughs as long as ships, piled with turnips and bones, in front of a mountain of hay.",
+   "ground": "Dry loose hay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Kitchen wagon",
+   "concept": "A narrow smoky kitchen on wheels, with hanging pans, strings of garlic and a stove with a crooked chimney.",
+   "ground": "Greasy floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wagon roof walk",
+   "concept": "The flat roofs of the wagons, joined by planks and lined with shields, high above the dusty plain.",
+   "ground": "Broad flat planks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great war wagon",
+   "concept": "A wagon as big as a castle on twelve iron wheels, with three floors of spikes and torn red sails on top.",
+   "ground": "Flattened dry earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Tent of giant ribs",
+   "concept": "A vast hide tent with the rib cage of a giant beast as its poles, and a long fire pit in the middle.",
+   "ground": "Thick shaggy furs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Chest on wheels",
+   "concept": "A crude iron chest on four little wheels, with spikes all over it and a padlock as big as a loaf of bread.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "picks the big padlock",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the padlock off",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Inside a war wagon",
+    "Kitchen wagon",
+    "Robbed caravan camp"
+   ],
+   "after": "The spiked lid is open, and there is nothing inside but dust."
+  },
+  {
+   "name": "Box in dung ball",
+   "concept": "A perfectly round ball of beast dung as high as a person, with the corner of an iron box sticking out of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "splits the ball with a shovel and digs the box out",
+     "Work"
+    ],
+    [
+     "Nature",
+     "lets grass grow in it until the ball bursts",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Beast pens",
+    "Beast feeding place"
+   ],
+   "after": "The dung ball lies there in two halves, and the box is gone."
+  },
+  {
+   "name": "Woman under a yoke",
+   "concept": "A tall muscular dragonkin woman with a heavy ox yoke on her shoulders, sitting in the dust and glaring.",
+   "kind": "person",
+   "skills": [
+    [
+     "Crafting",
+     "knocks the pegs out, and the yoke falls apart",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "asks if she really wants to pull for others, and she breaks it herself",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Giant wheel yard",
+    "Plain of wheel tracks"
+   ],
+   "after": "She stands with one foot on the broken yoke, grinning and rolling her free shoulders."
+  },
+  {
+   "name": "Wheel thief",
+   "concept": "A wolfkin man in dark clothes with a tool belt, his arms around a huge wagon wheel that he wants to roll away.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "offers to help him with the wheel, and ties him to it",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at him to stay right where he is",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Ring of spiked wagons",
+    "Giant wheel yard"
+   ],
+   "after": "He is tied to the spokes of the wheel by his wrists and ankles, arms spread, looking very annoyed.",
+   "classic": "tied to a wagon wheel"
+  },
+  {
+   "name": "Blue lizard hide",
+   "concept": "The hide of a giant lizard stretched on a wooden frame, its scales shining blue like metal.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "cuts it off the frame and rolls it up with salt",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "rubs it with oil, so that it stays soft and blue, and takes it down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Lone thorn tree",
+    "Beast pens"
+   ],
+   "after": "The wooden frame is empty, with a few cut cords hanging from it."
+  },
+  {
+   "name": "Merchant's cart",
+   "concept": "A small painted cart with folding shelves on its side, hung with brooms, kettles, belts and rolls of ribbon.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows what sells in which town, and packs the best",
+     "Work"
+    ],
+    [
+     "Survival",
+     "packs it all into bundles that can be carried",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Robbed caravan camp",
+    "Plain of wheel tracks"
+   ],
+   "after": "The painted cart stands there with bare shelves and one broken broom.",
+   "classic": "merchant's cart"
+  },
+  {
+   "name": "Golden chair on wheels",
+   "concept": "A golden palace chair with red velvet, nailed onto a dirty handcart as a goblin's driving seat.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "pulls out the long nails one by one",
+     "Work"
+    ],
+    [
+     "Mining",
+     "levers the chair off the boards with a pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Wagon roof walk",
+    "Kitchen wagon"
+   ],
+   "after": "The dirty handcart stands there with four holes in its boards, and the chair is gone."
+  },
+  {
+   "name": "Beast doctor's trunk",
+   "concept": "An open trunk with a painted red paw on it, full of bandages as wide as bed sheets and jars as big as buckets.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "uses very small amounts of it on everyone's wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Tailoring",
+     "cuts the giant bandages to size and binds everyone's wounds",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Beast feeding place",
+    "Inside a war wagon"
+   ],
+   "after": "The trunk is empty, with one long strip of bandage hanging over its edge."
+  },
+  {
+   "name": "Spiked war chariot",
+   "concept": "A small two-wheeled chariot with long blades on its wheels, ready for the next battle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "secretly pulls the pins out of both wheels",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "knocks the iron axle through, and the wheels fall off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Giant wheel yard",
+    "Ring of spiked wagons"
+   ],
+   "after": "The chariot lies on its belly in the dust, with both wheels fallen off."
+  },
+  {
+   "name": "Fire ant hill",
+   "concept": "A pointed hill of red earth, twice as high as a person, with glowing red ants as big as hands crawling all over it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "lays a trail of sugar that leads them far away",
+     "Work"
+    ],
+    [
+     "Magic",
+     "covers it with cold, and the ants go in to sleep",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Plain of wheel tracks",
+    "Lone thorn tree"
+   ],
+   "after": "The red hill stands quiet, without a single ant on it."
+  },
+  {
+   "name": "Lookout on a mast",
+   "concept": "A goblin in a barrel on top of a ship's mast on wheels, looking out over the camp with a long spyglass.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "shakes the mast until he is dizzy and drops the spyglass",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the spyglass out of his hands",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Wagon roof walk",
+    "Ring of spiked wagons"
+   ],
+   "after": "He clings to the mast with his eyes shut tight, and the spyglass lies broken on the ground."
+  },
+  {
+   "name": "Chained horn beast",
+   "concept": "A shaggy beast like a rhinoceros with three horns, its fur full of thistles, stamping and tearing at its thick chain.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "calms it with a low voice and combs the thistles out",
+     "Work"
+    ],
+    [
+     "Nature",
+     "knows which plants stop the itching, and picks the thistles out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Beast pens",
+    "Beast feeding place"
+   ],
+   "after": "It lies calmly on the ground and chews hay, its fur clean, a heap of thistles beside it.",
+   "classic": "chained beast"
+  },
+  {
+   "name": "Wagon in the gap",
+   "concept": "A heavy spiked wagon standing across the way between two thick posts, chained to both of them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "breaks the chains with a great hammer and shoves the wagon aside",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "tears the chains off and pushes the wagon out of the way",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Ring of spiked wagons",
+    "Plain of wheel tracks",
+    "Lone thorn tree"
+   ],
+   "after": "The wagon is rolled aside from the posts, with the broken chains on the ground, and the way is free."
+  }
+ ]
+}

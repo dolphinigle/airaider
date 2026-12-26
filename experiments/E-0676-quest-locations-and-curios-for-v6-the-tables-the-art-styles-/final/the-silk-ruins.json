@@ -1,0 +1,464 @@
+{
+ "location": "The silk ruins",
+ "enemy": "Ensorcelled thralls",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Fallen palace gate",
+   "concept": "A broken marble gateway with fallen columns around it, and one long torn banner of purple silk hanging from its top.",
+   "ground": "Cracked marble slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Silk-roofed street",
+   "concept": "A ruined street between two rows of white columns, with sheets of purple silk stretched across as a roof.",
+   "ground": "Sunken paving stones",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Dancers' wall",
+   "concept": "A sunny court in front of a high wall of coloured little stones, which show a long row of dancers.",
+   "ground": "Dusty clay tiles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Staircase of lamps",
+   "concept": "A great broken marble staircase that ends in the empty air, with hundreds of small oil lamps burning on its steps.",
+   "ground": "A chipped marble landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Silk dye yard",
+   "concept": "A yard of round stone basins full of purple dye, with long wet silks drying on high poles above them.",
+   "ground": "Purple-stained flagstones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Silk moth orchard",
+   "concept": "Old mulberry trees growing between fallen columns, every branch white with silk cocoons.",
+   "ground": "Dry grass and leaves",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Roofless dance hall",
+   "concept": "A grand hall open to the sky, with cracked mirrors between its columns and silk ribbons hanging from the last beams.",
+   "ground": "Old patterned marble",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Blindfolded statues",
+   "concept": "A dim hall of giant marble kings and queens in a row, each with a purple silk cloth tied over the eyes.",
+   "ground": "Dusty grey marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Silk tent room",
+   "concept": "A palace room with cracked walls and a great purple tent put up inside it, full of cushions and glowing lamps.",
+   "ground": "Thick patterned rugs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Jar cellar",
+   "concept": "A long vaulted cellar with rows of clay jars taller than a person, and thin sunbeams falling through holes in its roof.",
+   "ground": "Hard bare earth",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Velvet couch hall",
+   "concept": "A ruined throne hall with an enormous purple velvet couch on a marble platform, inside a ring of tall burning lamps.",
+   "ground": "Smooth white marble",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Broken silk dome",
+   "concept": "A gigantic broken dome, where purple silks and threads of light run together from all sides like the petals of a flower.",
+   "ground": "A round floor of purple stone",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Lion with a full mouth",
+   "concept": "A stone lion's head as high as a person, its mouth full of gold coins and its teeth ready to snap shut.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "jams a beam between its teeth and takes the coins out",
+     "Work"
+    ],
+    [
+     "Mining",
+     "props its jaws open like a mine tunnel and takes the coins out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Fallen palace gate",
+    "Blindfolded statues"
+   ],
+   "after": "A thick wooden beam holds the lion's jaws apart, and its mouth is empty."
+  },
+  {
+   "name": "Box on a column",
+   "concept": "A broken marble column twice as high as a person, with a small locked box standing on its very top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "knocks the box down with one good shot",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "climbs up the column and fetches the box",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Silk-roofed street",
+    "Fallen palace gate"
+   ],
+   "after": "The broken column stands there with nothing on its top."
+  },
+  {
+   "name": "Spellbound dancer",
+   "concept": "An elf man in a dancer's silk clothes and a glowing collar, standing stiffly on one leg with blank purple eyes.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "dances the dance to its end with him, and the spell ends too",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "frees his mind with a holy light",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Roofless dance hall",
+    "Dancers' wall"
+   ],
+   "after": "He stands on both feet with a big smile and clear eyes, the broken collar in his raised hand.",
+   "classic": "dancer"
+  },
+  {
+   "name": "Enchantress with glowing eyes",
+   "concept": "A dragonkin woman in black velvet and a purple veil on a stool, practising her spells with glowing eyes and whispering lips.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "creeps up and ties her veil over her eyes and mouth, then her wrists",
+     "Walk"
+    ],
+    [
+     "Lore",
+     "holds up a mirror, so that her own spell stuns her, then ties her up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Silk tent room",
+    "Staircase of lamps"
+   ],
+   "after": "She sits on the stool blindfolded and gagged with her own purple veil, her wrists tied with silk and her nose in the air.",
+   "classic": "blindfold and cloth gag"
+  },
+  {
+   "name": "Silk moth tree",
+   "concept": "A small dead tree covered with purple cocoons that glow from the inside like little lamps.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "picks the cocoons that the moths have already left",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "winds the glowing silk off the cocoons onto a reel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Silk moth orchard",
+    "Dancers' wall"
+   ],
+   "after": "The little tree is bare, with a few torn threads on its branches."
+  },
+  {
+   "name": "Old wine jars",
+   "concept": "A wooden rack with six tall clay wine jars from the old palace, their seals still whole.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes a drop of each and takes the ones that are still good",
+     "Work"
+    ],
+    [
+     "Lore",
+     "reads the old seals and takes the famous years",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Jar cellar",
+    "Silk tent room"
+   ],
+   "after": "The rack is empty, and a broken seal lies in front of it."
+  },
+  {
+   "name": "Lamp holder",
+   "concept": "A huge orc man with blank eyes and a silver collar, kneeling and holding up a dainty golden lamp set with jewels.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "swaps the lamp for a candle, and he does not even blink",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "orders him to hand over the lamp and hold a candle instead",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Staircase of lamps",
+    "Silk tent room"
+   ],
+   "after": "He kneels there just as before, holding up a tiny white candle instead."
+  },
+  {
+   "name": "Silk hammock",
+   "concept": "A wide purple silk hammock between two wooden posts, with a soft pillow and a jug of water beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "washes everyone's wounds and lets each one lie down for a while",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "keeps watch while everyone takes a nap in turn",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Silk moth orchard",
+    "Silk dye yard"
+   ],
+   "after": "The hammock hangs limp from one post, and the jug is empty."
+  },
+  {
+   "name": "Post of light threads",
+   "concept": "A stone post with dozens of purple threads of light knotted around it, which hold the thralls of the palace.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "cuts through all the threads with one stroke",
+     "Attack"
+    ],
+    [
+     "Magic",
+     "makes the threads fade with a counter spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Silk dye yard",
+    "Roofless dance hall"
+   ],
+   "after": "The post is bare, with a few dark ends of thread at its foot."
+  },
+  {
+   "name": "Jar full of snakes",
+   "concept": "A wide clay jar with a dozen hissing purple snakes rising out of it, their fangs bare.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "pushes them gently back with a stick and puts the lid on",
+     "Work"
+    ],
+    [
+     "Nature",
+     "drives them back into the jar with a herb that they hate, and puts the lid on",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Jar cellar",
+    "Dancers' wall"
+   ],
+   "after": "The jar is closed with a wooden lid, and a heavy stone lies on top."
+  },
+  {
+   "name": "Cursed mirror",
+   "concept": "A tall standing mirror in a black frame, with a grey clawed hand reaching out of its glass.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "breaks the curse with a holy light, and the glass cracks",
+     "Attack"
+    ],
+    [
+     "Melee",
+     "hits the glass so hard that it cracks from edge to edge",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "cracks the glass with a shot from a safe distance",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Roofless dance hall",
+    "Blindfolded statues"
+   ],
+   "after": "The glass is full of cracks and dark, and the hand is gone.",
+   "classic": "cursed mirror"
+  },
+  {
+   "name": "Half-awake enchanter",
+   "concept": "A handsome man in a purple velvet coat stretching and yawning on a velvet couch, about to wake up and call his guards.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "hums a lullaby until he drops off again",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "holds a sleeping powder under his nose",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Silk-roofed street",
+    "Silk tent room"
+   ],
+   "after": "He sleeps deeply on the couch with his mouth open and one arm hanging down."
+  },
+  {
+   "name": "Arch with a magic seal",
+   "concept": "A stone archway closed by a big round seal of purple light with turning magic signs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads the signs and touches them in the right order",
+     "Work"
+    ],
+    [
+     "Magic",
+     "breaks the seal with a stronger spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Blindfolded statues",
+    "Staircase of lamps",
+    "Jar cellar"
+   ],
+   "after": "The archway is open, and the light and the signs are gone.",
+   "classic": "magic seal"
+  }
+ ]
+}

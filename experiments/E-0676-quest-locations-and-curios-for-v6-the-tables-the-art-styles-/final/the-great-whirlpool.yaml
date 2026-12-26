@@ -1,0 +1,186 @@
+location: The great whirlpool
+enemy: Eldritch
+land: Waterside
+rooms:
+- name: Black cliff stairs
+  concept: A steep stair cut into a wet black cliff, leading down to a black sea far below.
+  ground: A broad wet landing
+  cover: outdoors
+  holds: [fight, curio]
+- name: Wreckers' beach
+  concept: A black beach with broken masts and ship's ribs, and a high driftwood tower with a false light on its top.
+  ground: Firm black sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Edge of the whirlpool
+  concept: A flat rock at the edge of a giant whirlpool, where the whole black sea turns slowly around a deep hole.
+  ground: Flat wet rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ledge in the water wall
+  concept: A wet stone ledge deep inside the whirlpool, with a high, smooth wall of dark green water rushing past behind it.
+  ground: A broad wet ledge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hanging shipwreck
+  concept: A whole sailing ship stuck sideways in a wall of green water, high above a stone ledge.
+  ground: Slippery flat stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Blue water cave
+  concept: A cave behind a wide curtain of falling sea water, the light shining through it in bright blue.
+  ground: Smooth wet pebbles
+  cover: indoors
+  holds: [fight, curio]
+- name: Coral garden
+  concept: A slope of red, orange and yellow corals as high as trees, standing in the open air between walls of water.
+  ground: White coral sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Drowned temple front
+  concept: The front of an old sea temple, its pillars carved like octopus arms and hung with long green seaweed.
+  ground: Pale cracked paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Broken ship's hold
+  concept: The inside of a torn-open ship, with ropes, crates and a big ragged hole that looks out on a wall of water.
+  ground: Tarred ship's planks
+  cover: half covered
+  holds: [fight, curio]
+- name: Bare sea bed
+  concept: The bottom of the sea laid dry, with small pools, starfish and seaweed, and dark walls of water all around.
+  ground: Firm rippled sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Tentacle gallery
+  concept: A long hall of green water walls, with giant violet tentacles coming out of them on both sides like pillars.
+  ground: Smooth black stone
+  cover: outdoors
+  holds: [fight, boss]
+- name: Kraken's nest
+  concept: The deepest bottom of the whirlpool, where the kraken has piled up broken ships in a huge ring, like a bird's nest.
+  ground: Flat black rock
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Cannon full of gold
+  concept: An old green bronze cannon on its wooden carriage, its mouth stuffed full of gold coins.
+  kind: thing
+  skills:
+  - [Alchemy, puts in a pinch of powder and shoots the coins out, Work]
+  - [Athletics, lifts the back end until all the coins roll out, Work]
+  holds: [gold]
+  rooms: ["Broken ship's hold", "Wreckers' beach"]
+  after: The mouth of the cannon is black and empty.
+- name: Crab with a box
+  concept: A red crab as big as a dog, carrying a small locked box on its back like a shell.
+  kind: animal
+  skills:
+  - [Animal Handling, "shows it a nice old bucket, and it moves house", Work]
+  - [Crafting, makes it a better house out of an old bucket, Work]
+  holds: [loot box]
+  rooms: [Coral garden, Bare sea bed]
+  after: It sits there proudly with an old bucket on its back, and the box is gone.
+- name: Kraken hunter
+  concept: A big orc with a wooden leg and a harpoon across his knees, sitting on a crate and looking gloomy.
+  kind: person
+  skills:
+  - [Leadership, promises him that the company hunts even bigger monsters, Talk]
+  - [Negotiation, offers him a good price for every monster he spears, Talk]
+  holds: [recruit]
+  rooms: [Edge of the whirlpool, Black cliff stairs]
+  after: He sits up on the crate with a wide grin and holds his harpoon high.
+- name: Ship wrecker
+  concept: A dragonkin woman in a stolen captain's coat, leaning on a broken mast and swinging a lantern to lure ships into the whirlpool.
+  kind: person
+  skills:
+  - [Ranged, "pins her coat to the mast with an arrow, then ties her up", Attack]
+  - [Intimidation, "roars at her until she puts her hands up, then ties her to the mast", Angry]
+  holds: [captive]
+  rooms: ["Wreckers' beach", Edge of the whirlpool]
+  after: She stands tied to the mast with thick rope, her wrists bound and her face sour, the lantern dark at her feet.
+  classic: tied to a mast
+- name: Kraken ink
+  concept: A dead kraken no longer than a rowing boat, lying over a rock, with thick black ink dripping from it into a wooden tub.
+  kind: thing
+  skills:
+  - [Alchemy, fills the ink into bottles and seals them with wax, Work]
+  - [Cooking, "cuts the ink bag out whole, as cooks do with a squid", Work]
+  holds: [material]
+  rooms: [Bare sea bed, "Wreckers' beach"]
+  after: The kraken lies over the rock pale and flat, and the tub is empty.
+  classic: kraken ink
+- name: Rack of rum barrels
+  concept: Four small rum barrels lying on a wooden rack, with loose iron hoops and golden drops running down.
+  kind: thing
+  skills:
+  - [Cooking, tastes them all and takes the good ones, Work]
+  - [Smithing, "hammers the hoops tight, so that the barrels can be rolled away", Work]
+  holds: [goods]
+  rooms: ["Broken ship's hold", Blue water cave]
+  after: The rack is empty, with a few wet golden drops on it.
+- name: Message in a bottle
+  concept: A green glass bottle, as high as a person's knee, stuck in a heap of sand with an old treasure map rolled up inside.
+  kind: thing
+  skills:
+  - [Roguery, draws the cork and teases the map out with a bent wire, Work]
+  - [Tailoring, draws the cork and fishes the map out with needle and thread, Work]
+  holds: [valuable item]
+  rooms: [Bare sea bed, Coral garden]
+  after: The bottle stands in its heap of sand, open and empty.
+  classic: message in a bottle
+- name: Sailors' hammocks
+  concept: A strong wooden frame with three hammocks, one above the other, full of dry blankets and pillows.
+  kind: thing
+  skills:
+  - [Doctor, "binds everyone's wounds and sends them all to bed", "Work, then all Rest"]
+  - [Artistry, sings a slow sea song until everyone has slept well, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Broken ship's hold", Blue water cave]
+  after: The hammocks hang there empty, with crumpled blankets and flat pillows.
+- name: Rack of harpoons
+  concept: A wooden rack with six long iron harpoons in it, all of them brown with rust.
+  kind: thing
+  skills:
+  - [Smithing, files the points sharp and gives everyone a harpoon, Work]
+  - [Ranged, shares them out and shows everyone how to throw one, Work]
+  holds: [next fight easier]
+  rooms: [Black cliff stairs, Hanging shipwreck]
+  after: The rack is empty, with brown rust marks where the harpoons stood.
+- name: Small waterspout
+  concept: A spinning column of sea water, twice as high as a person, whirling broken planks and nails around.
+  kind: thing
+  skills:
+  - [Nature, "calms the wind, and the water falls down", Attack]
+  - [Magic, "stops it with a spell, and the water falls down", Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Ledge in the water wall, Edge of the whirlpool, Drowned temple front]
+  after: Only a heap of wet planks is left.
+- name: Singing sea woman
+  concept: A beautiful woman with tentacles for hair and a dress of seaweed, sitting on a rock and singing loudly to wake the kraken.
+  kind: person
+  skills:
+  - [Artistry, "plays along, softer and softer, until the song is over", Work]
+  - [Negotiation, begs her to save her wonderful voice for tonight, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Drowned temple front, Coral garden]
+  after: She sits on the rock with her mouth closed, smiling and combing one of her tentacles.
+- name: Kraken's tentacle
+  concept: A thick violet tentacle coming out of a heap of rocks, holding a rusty anchor up high, ready to strike.
+  kind: animal
+  skills:
+  - [Melee, hits it until it lets go of the anchor, Attack]
+  - [Animal Handling, tickles its suckers until it lets go of the anchor, Work]
+  holds: ["danger: one injury"]
+  rooms: [Ledge in the water wall, Hanging shipwreck]
+  after: It lies curled up on the rocks, and the anchor lies in front of it.
+  classic: kraken's tentacle
+- name: Front of a wrecked ship
+  concept: The broken front half of a small ship, overgrown with shells, lying across the way like a wall.
+  kind: thing
+  skills:
+  - [Melee, chops a hole through the planks with an axe, Attack]
+  - [Mining, breaks the planks out with a pickaxe, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Black cliff stairs, "Wreckers' beach", Ledge in the water wall]
+  after: There is a big hole in the middle of the ship, and the way leads straight through.

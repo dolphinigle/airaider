@@ -1,0 +1,187 @@
+location: The star islands
+enemy: Eldritch
+land: Otherworld
+rooms:
+- name: Landing rock
+  concept: A flat island of grey rock with a broken stone pier, floating among bright stars with other islands far behind.
+  ground: Bare grey rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Island chain
+  concept: A row of small floating islands behind a rock edge, tied together by iron chains with links as big as houses.
+  ground: A flat rock edge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Field of stars
+  concept: A wide dark plain where hundreds of small bright stars have fallen and lie in the ground like glowing flowers.
+  ground: Smooth black rock
+  cover: outdoors
+  holds: [fight, curio]
+  classic: star field
+- name: Floating doors
+  concept: Dozens of wooden doors in their frames, red, blue and green, floating among the stars with nothing behind them.
+  ground: A flat stone slab
+  cover: outdoors
+  holds: [fight, curio]
+  classic: void with floating doors
+- name: Piece of a castle
+  concept: The torn-off corner of an old castle floating in space, with half a tower and a stair that ends in the air.
+  ground: Old courtyard cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Moon ground
+  concept: A plain of pale grey dust and round craters, with a giant planet with rings hanging low behind it.
+  ground: Fine grey dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Waterfall to the stars
+  concept: A small green island where a waterfall runs upwards, out of a pond and away into the starry sky.
+  ground: Wet green moss
+  cover: outdoors
+  holds: [fight, curio]
+- name: Blue crystal island
+  concept: An island of tall, clear blue crystals, lit from inside, with stars shining through them.
+  ground: Flat blue stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hollow rock
+  concept: The inside of a hollow floating rock, with walls of glittering purple stones and round holes full of stars.
+  ground: Smooth violet rock
+  cover: indoors
+  holds: [fight, curio]
+- name: Bones of a star whale
+  concept: The gigantic skeleton of a whale floating between the islands, with moss and small trees growing on its ribs.
+  ground: Flat mossy rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Dance of the planets
+  concept: A round stone square with a small golden sun floating above it, and seven little coloured planets circling around the sun.
+  ground: A round stone square
+  cover: outdoors
+  holds: [fight, boss]
+- name: Black hole
+  concept: The last island before a vast black hole with a ring of fire around it, and tentacles as long as rivers reaching out of it.
+  ground: Cracked black rock
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Ring of floating coins
+  concept: A standing stone with a ring of gold coins floating around it like little moons.
+  kind: thing
+  skills:
+  - [Tailoring, knots a net out of thread and catches all the coins, Work]
+  - [Athletics, jumps up and plucks them out of the air, Work]
+  holds: [gold]
+  rooms: [Field of stars, Island chain]
+  after: The stone stands there alone, with nothing floating around it.
+- name: Fallen comet
+  concept: A round lump of blue ice with a long frozen tail of icicles, and a small locked box frozen inside it.
+  kind: thing
+  skills:
+  - [Mining, hacks the box out of the ice with a pickaxe, Work]
+  - [Magic, melts a hole down to the box with a small flame, Attack]
+  holds: [loot box]
+  rooms: [Moon ground, Landing rock]
+  after: There is a deep hole in the ice, and the box is gone.
+- name: Knight from another age
+  concept: A woman in golden armour from another age, sitting on a stone with star dust on her shoulders, still waiting for her king's orders.
+  kind: person
+  skills:
+  - [Lore, tells her gently that her war was over three hundred years ago, Talk]
+  - [Leadership, gives her the first new orders in three hundred years, Talk]
+  - [Negotiation, "offers her a new contract, for the old king pays no more", Talk]
+  holds: [recruit]
+  rooms: [Piece of a castle, Landing rock]
+  after: She sits up on the stone with a bright laugh, her armour wiped clean and her sword over her shoulder.
+  classic: knight from another age
+- name: Prophet in a star cloak
+  concept: A wolfkin woman in a huge cloak full of stars, sitting on a stone and waving to the giant tentacles to come closer.
+  kind: person
+  skills:
+  - [Roguery, sneaks up and pulls the cloak tight around her from behind, Walk]
+  - [Intimidation, "roars at her until she hides in her cloak, then ties it up", Angry]
+  holds: [captive]
+  rooms: [Bones of a star whale, Island chain]
+  after: She sits rolled up in her own cloak with a rope around it, her roped hands and her cross face looking out.
+- name: Heap of star dust
+  concept: A heap of silver star dust, as high as a person's waist, glittering and twinkling.
+  kind: thing
+  skills:
+  - [Cooking, sieves it like flour and fills it into bags, Work]
+  - [Alchemy, washes out the grey dirt and fills the silver into jars, Work]
+  holds: [material]
+  rooms: [Moon ground, Field of stars]
+  after: Only a low heap of dull grey dust is left.
+- name: Star fruit tree
+  concept: A small crooked tree on a lump of rock, full of glowing yellow fruits shaped like stars.
+  kind: thing
+  skills:
+  - [Nature, picks the ripe fruits and packs them in moss, Work]
+  - [Cooking, cooks the fruits into jam and fills it into jars, Work]
+  holds: [goods]
+  rooms: [Waterfall to the stars, Hollow rock]
+  after: Only a few green leaves are left on the little tree.
+- name: Star in a birdcage
+  concept: A silver birdcage on a tall stand, with one small, very bright star floating inside.
+  kind: thing
+  skills:
+  - [Smithing, bends the door open and lifts the star out with tongs, Work]
+  - [Spirit, "opens the cage and calls the star, and it floats into the open hand", Work]
+  holds: [valuable item]
+  rooms: [Floating doors, Blue crystal island]
+  after: The door of the cage stands open, and it is dark and empty.
+- name: Bowl of moon water
+  concept: A wide stone bowl on a short pillar, full of silver water that shines like the moon.
+  kind: thing
+  skills:
+  - [Doctor, "washes everyone's wounds with it, and they close", "Work, then all Rest"]
+  - [Spirit, blesses the water and lets everyone drink, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Blue crystal island, Waterfall to the stars]
+  after: The stone bowl is dry and grey, and nothing shines.
+- name: Star fire forge
+  concept: An anvil beside a stone bowl of white star fire, with a hammer and tongs leaning against it.
+  kind: thing
+  skills:
+  - [Smithing, "hardens everyone's blades in the star fire", Work]
+  - [Melee, draws every weapon through the star fire until it glows, Work]
+  holds: [next fight easier]
+  rooms: [Piece of a castle, Hollow rock]
+  after: The fire has gone out, and there are only grey ashes in the bowl.
+- name: Star jellyfish
+  concept: Six glowing pink jellyfish floating around a crooked rock, with long threads that sting.
+  kind: animal
+  skills:
+  - [Ranged, drives them off with whistling arrows, Attack]
+  - [Nature, "knows that they follow the light, and leads them away with a lamp", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Hollow rock, Waterfall to the stars, Field of stars]
+  after: The crooked rock stands there alone, and the jellyfish are gone.
+- name: Howling star hound
+  concept: A big hound with fur like the night sky, full of little stars, sitting and howling to call the other monsters.
+  kind: animal
+  skills:
+  - [Animal Handling, throws a stick for it until it is tired and happy, Work]
+  - [Artistry, howls along in harmony until it is content, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Moon ground, Bones of a star whale]
+  after: It lies there quietly with its chin on its paws and its tongue hanging out.
+- name: Door with a claw
+  concept: A red door standing in its own frame, half open, with a giant green claw reaching through it.
+  kind: thing
+  skills:
+  - [Melee, "hits the claw until it pulls back, and bolts the door", Attack]
+  - [Athletics, "pushes against the door until the claw is gone, and bolts it", Work]
+  holds: ["danger: one injury"]
+  rooms: [Floating doors, Piece of a castle]
+  after: The red door is shut, with a thick iron bolt across it.
+- name: Broken portal stone
+  concept: A tall stone ring for travelling between the islands, dark, with three pieces broken out of it and lying at its foot.
+  kind: thing
+  skills:
+  - [Crafting, fits the three pieces back in, Work]
+  - [Lore, "reads the signs on the pieces, puts them in and says the word", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Landing rock, Island chain, Blue crystal island]
+  after: The stone ring is whole again, and full of bright blue light.
+  classic: portal stone

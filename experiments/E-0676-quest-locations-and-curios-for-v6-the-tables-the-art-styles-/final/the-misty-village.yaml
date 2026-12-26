@@ -1,0 +1,185 @@
+location: The misty village
+enemy: Ghosts
+land: Settlement
+rooms:
+- name: Misty lane
+  concept: A country lane between low stone walls, with the first thatched roofs rising out of thick white mist.
+  ground: Soft trodden earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Street of clean steps
+  concept: A row of white cottages with spotless steps, polished windows and lace curtains, half hidden in the mist.
+  ground: Swept cobblestones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Misty duck pond
+  concept: A round village pond with a little white footbridge and an empty duck house, mist lying on the water.
+  ground: A flat grassy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Little bell church
+  concept: A small grey church in the mist, its bell swinging in the open tower with nobody at the rope.
+  ground: Neat gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Warm bakery
+  concept: A small bakery with a glowing brick oven, wooden troughs and a counter full of cakes.
+  ground: Floury floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Neat cottage room
+  concept: A low cosy room with a spinning wheel, painted plates on its walls and two chairs pushed back as if somebody had just got up.
+  ground: A clean rag carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Cider barn
+  concept: A stone barn with heaps of red apples, tall wooden vats and rows of brown jugs.
+  ground: Damp clay floor
+  cover: half covered
+  holds: [fight, curio]
+- name: Hay meadow
+  concept: A mown meadow with a line of round haystacks, each one paler in the mist than the one before.
+  ground: Short cut grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cottage gardens
+  concept: Tidy little gardens with cabbages, bean poles and white picket fences, fading away into the mist.
+  ground: A broad dirt path
+  cover: outdoors
+  holds: [fight, curio]
+- name: Painted wagon camp
+  concept: A half circle of round-topped wagons painted red, blue and gold, with small lamps in their windows.
+  ground: Trampled wet grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fading square
+  concept: A village square where the houses themselves have turned pale and see-through, with warm light still in their windows.
+  ground: Smooth round cobbles
+  cover: outdoors
+  holds: [fight, boss]
+- name: Well of mist
+  concept: A grassy hollow with an old stone well as wide as a house, white mist pouring out over its edge.
+  ground: Flat wet grass
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Plough with a find
+  concept: An old plough stuck in a big lump of earth, gold coins shining where its blade has cut in.
+  kind: thing
+  skills:
+  - [Mining, breaks up the hard lump with a pickaxe and picks out the coins, Work]
+  - [Survival, "pours water over the hard lump until it crumbles, and picks out the coins", Work]
+  holds: [gold]
+  rooms: [Hay meadow, Cider barn, Cottage gardens]
+  after: The plough stands in loose, crumbled earth without a single coin.
+- name: Box in a cider press
+  concept: A wooden cider press with a small iron box squeezed tight under its thick screw.
+  kind: thing
+  skills:
+  - [Athletics, turns the stuck screw with a long pole, Work]
+  - [Smithing, knocks the rust off the screw and turns it up, Work]
+  holds: [loot box]
+  rooms: [Cider barn, Cottage gardens]
+  after: The screw is turned all the way up, and there is nothing under it.
+- name: Soldier home too late
+  concept: A big orc man in a faded soldier's coat, sitting on his pack with a letter from home in his hands.
+  kind: person
+  skills:
+  - [Leadership, tells him that he will not be alone in the company, Talk]
+  - [Spirit, "calls his dead family once more, so that they can say goodbye", Work]
+  holds: [recruit]
+  rooms: [Misty lane, Little bell church]
+  after: He sits up on his pack with wet eyes and a smile, the letter tucked into his coat over his heart.
+- name: Crooked fortune teller
+  concept: A sly woman in bright shawls with a crystal ball on her knees and stolen rings on her fingers, beside a big wicker basket.
+  kind: person
+  skills:
+  - [Artistry, acts out such a terrible fortune for her that she hides in the basket, Work]
+  - [Intimidation, roars at her until she climbs into the basket, Angry]
+  holds: [captive]
+  rooms: [Painted wagon camp, Misty duck pond]
+  after: Only her angry face looks out of the basket, over her roped hands, with the lid tied down on top of her head.
+  classic: crooked fortune teller; in a basket with the lid tied
+- name: Barrel of moonlight
+  concept: A rain barrel filled to the edge with water that glows as white as the moon.
+  kind: thing
+  skills:
+  - [Alchemy, filters the light out of the water into a jar, Work]
+  - [Magic, draws the light out into a glass with a spell, Attack]
+  holds: [material]
+  rooms: [Cottage gardens, Street of clean steps]
+  after: The barrel is full of plain dark water.
+- name: Rack of fresh bread
+  concept: A wooden rack full of warm, steaming loaves, which nobody living has baked.
+  kind: thing
+  skills:
+  - [Cooking, taps every loaf and packs up those that are baked through, Work]
+  - [Survival, "wraps the loaves in cloth, so that they stay fresh on the road", Work]
+  holds: [goods]
+  rooms: [Warm bakery, Neat cottage room]
+  after: Only crumbs are left on the rack.
+  classic: fresh bread
+- name: Weeping ghost
+  concept: A see-through woman weeping on a bench, a torn pearl necklace and its loose pearls in her lap.
+  kind: person
+  skills:
+  - [Tailoring, "threads the pearls again, and she gives the necklace away as thanks", Work]
+  - [Negotiation, "listens to her whole sad story, and she gives the pearls as thanks", Talk]
+  holds: [valuable item]
+  rooms: [Misty duck pond, Little bell church]
+  after: She sits on the bench with dry eyes and a smile, and her lap is empty.
+  classic: weeping ghost
+- name: Green tiled stove
+  concept: A big stove of shining green tiles with a wooden bench around it, a fire burning behind its little open door.
+  kind: thing
+  skills:
+  - [Survival, "puts on dry wood until the bench is warm, and everyone sits down", "Work, then all Rest"]
+  - [Doctor, warms everyone on the bench and binds their wounds, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Neat cottage room, Warm bakery]
+  after: The stove is cold, with only grey ash behind its little door.
+- name: Rowan tree
+  concept: A small rowan tree thick with bright red berries, which ghosts cannot bear.
+  kind: thing
+  skills:
+  - [Nature, "cuts the berries off in bunches and pins one to everyone's coat", Work]
+  - [Crafting, "ties the berries into a wreath for everyone's neck", Work]
+  holds: [next fight easier]
+  rooms: [Misty lane, Painted wagon camp]
+  after: The little tree stands there without a single berry.
+- name: Ghost crows
+  concept: A crooked scarecrow in a tin helmet, covered with see-through white crows with red eyes and sharp beaks.
+  kind: animal
+  skills:
+  - [Animal Handling, "throws corn far across the field, and they all fly after it", Work]
+  - [Ranged, "shoots at the tin helmet, and the loud clang drives them off", Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Hay meadow, Cottage gardens]
+  after: The scarecrow stands there alone, without a single crow.
+- name: Gossiping ghost
+  concept: A see-through old man leaning over a half door in its frame, calling out to all the neighbours that strangers are here.
+  kind: person
+  skills:
+  - [Roguery, "whispers him a made-up secret about the baker, and he forgets the strangers", Talk]
+  - [Cooking, swaps cake recipes with him until he has forgotten the strangers, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Street of clean steps, Misty lane]
+  after: He leans on his half door with his chin in his hand, smiling to himself.
+- name: Ghost mower
+  concept: A see-through farmer in a patch of high grass, swinging a long scythe and not looking who walks by.
+  kind: person
+  skills:
+  - [Athletics, takes a second scythe and mows so fast that he can stop, Work]
+  - [Nature, "calls up a few drops of rain, for nobody mows in the rain", Attack]
+  holds: ["danger: one injury"]
+  rooms: [Hay meadow, Misty lane]
+  after: He leans on his scythe with his hat pushed back and rests.
+- name: Sweeping ghost
+  concept: A see-through woman with a broom in the middle of a garden gate, letting nobody through with dirty boots.
+  kind: person
+  skills:
+  - [Tailoring, "sews clean cloth slippers to go over everyone's boots", Work]
+  - [Negotiation, praises her steps as the cleanest in the land, Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Street of clean steps, Little bell church, Misty lane]
+  after: She stands beside the open gate, the broom on her shoulder, and waves everyone through.

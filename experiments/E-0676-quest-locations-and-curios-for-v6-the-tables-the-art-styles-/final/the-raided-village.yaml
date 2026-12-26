@@ -1,0 +1,187 @@
+location: The raided village
+enemy: Greenskins
+land: Settlement
+rooms:
+- name: Broken village fence
+  concept: A village lane behind a long trampled fence, with an overturned hay cart and smoke rising from the roofs beyond.
+  ground: A dry dirt road
+  cover: outdoors
+  holds: [fight, curio]
+- name: Burning barns
+  concept: Two big wooden barns in bright flames on the far side of a farmyard, with sparks and black smoke above them.
+  ground: Bare farmyard earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Plundered windmill
+  concept: The round room inside a windmill, with big wooden cogwheels above, a cracked millstone and slashed flour sacks along the wall.
+  ground: Boards white with flour
+  cover: indoors
+  holds: [fight, curio]
+  classic: windmill
+- name: Street of kicked-in doors
+  concept: A row of timber cottages with every door kicked in, and clothes, plates and feathers lying in the doorways.
+  ground: Flat round cobbles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Smashed pumpkin field
+  concept: A wide field of smashed orange pumpkins, with giant footprints between them and a broken plough.
+  ground: Flat brown soil
+  cover: outdoors
+  holds: [fight, curio]
+- name: Village pond
+  concept: A round duck pond with a farm cart, a wardrobe and a church bench thrown into it.
+  ground: Short mossy grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Weaver's cottage
+  concept: A low room with two big looms hacked to pieces, and bright wool hanging from the beams and shelves.
+  ground: Wide floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Boarded-up church
+  concept: A small stone church with boards over its windows, benches piled up before its door and axe marks in its walls.
+  ground: Mown grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cider cellar
+  concept: A long cool vaulted cellar with a big apple press, baskets of red apples and barrels hacked open.
+  ground: Wet stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Red apple orchard
+  concept: Rows of old apple trees heavy with red fruit, with broken ladders and heaps of bitten apples under them.
+  ground: Grass and fallen leaves
+  cover: outdoors
+  holds: [fight, curio]
+- name: Heap of village loot
+  concept: The village square with a mountain of stolen beds, clocks, wagons and milk cans under a huge old lime tree.
+  ground: Flat paving stones
+  cover: outdoors
+  holds: [fight, boss]
+- name: Inside the burning barn
+  concept: The inside of a giant barn, with flames climbing up its back wall and along its high beams.
+  ground: Bare trampled earth
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Mattress full of coins
+  concept: A thick striped mattress leaning over a broken bedstead, with gold coins and straw sticking out of a small tear.
+  kind: thing
+  skills:
+  - [Roguery, "knows where farmers hide their money, and empties it", Work]
+  - [Melee, slits it open from end to end with one stroke, Attack]
+  holds: [gold]
+  rooms: [Street of kicked-in doors, "Weaver's cottage"]
+  after: The mattress hangs flat and empty over the bedstead.
+- name: Fat scarecrow
+  concept: A scarecrow on a pole with a far too fat straw belly, the corner of a small box sticking out between its buttons.
+  kind: thing
+  skills:
+  - [Tailoring, unpicks the shirt and takes the box out, Work]
+  - [Survival, feels through the straw and pulls the box out, Work]
+  holds: [loot box]
+  rooms: [Smashed pumpkin field, Broken village fence]
+  after: The scarecrow hangs thin and limp on its pole, its shirt open, and the box is gone.
+- name: Farmer with a pan
+  concept: A broad-shouldered human farmer woman with a frying pan and bruised knuckles, sitting on a knocked-out orc.
+  kind: person
+  skills:
+  - [Doctor, "bandages her knuckles, and she asks where the next orcs are", Work]
+  - [Negotiation, binds up her hand and offers her good pay for that frying pan, Talk]
+  holds: [recruit]
+  rooms: [Street of kicked-in doors, Boarded-up church]
+  after: She still sits on the orc, laughing, with bandaged knuckles, a travel bag and her frying pan over her shoulder.
+- name: Bribed watchman
+  concept: A human man in a village watchman's coat, sitting in a wheelbarrow and counting the coins that the orcs gave him.
+  kind: person
+  skills:
+  - [Intimidation, "roars at him, and he puts his hands up", Angry]
+  - [Spirit, speaks to his conscience until he holds out his hands, Talk]
+  holds: [captive]
+  rooms: [Broken village fence, Cider cellar]
+  after: He lies in the wheelbarrow with his knees up, tied to its handles with his own scarf, looking ashamed.
+  classic: tied up in a wheelbarrow
+- name: Ogre's lost club
+  concept: An ogre's club as high as a person, stuck upright in the ground, made of shiny black wood with huge silver nails.
+  kind: thing
+  skills:
+  - [Smithing, pulls out the silver nails and splits the rare wood, Work]
+  - [Crafting, saws the rare black wood into pieces, Work]
+  holds: [material]
+  rooms: [Smashed pumpkin field, Village pond]
+  after: Only a short splintered stump sticks out of the ground.
+- name: Grain sacks
+  concept: A high stack of fat grain sacks on a wooden sledge, some of them slashed, with golden grain running out.
+  kind: thing
+  skills:
+  - [Tailoring, sews up the slashed sacks, Work]
+  - [Athletics, "carries them off, two on each shoulder", Work]
+  holds: [goods]
+  rooms: [Plundered windmill, Burning barns]
+  after: The wooden sledge is empty, with some spilled grain on it.
+  classic: grain sacks
+- name: Pig with golden chain
+  concept: A fat, muddy pig sitting proudly, with the mayor's heavy golden chain around its neck.
+  kind: animal
+  skills:
+  - [Animal Handling, "scratches it behind the ears, takes the chain and gives it an apple", Work]
+  - [Cooking, offers it a baked apple and takes the chain while it eats, Work]
+  holds: [valuable item]
+  rooms: [Village pond, Red apple orchard]
+  after: The pig sits there just as proudly with a bare neck, chewing an apple.
+  classic: pigs
+- name: Bench of apple pies
+  concept: A long wooden bench with a row of golden apple pies, still warm, that the raiders have missed.
+  kind: thing
+  skills:
+  - [Cooking, whips cream for the pies and serves everyone, "Work, then all Rest"]
+  - [Alchemy, stirs a healing powder into honey and pours it over the pies, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Cider cellar, "Weaver's cottage", Plundered windmill]
+  after: Only empty pie dishes and crumbs are left on the bench.
+- name: Angry farm dog
+  concept: A big shaggy sheepdog on a chain at its kennel, a torn piece of orc trousers in its teeth, wild to chase the raiders.
+  kind: animal
+  skills:
+  - [Animal Handling, makes friends with it and lets it off the chain to hunt orcs, Talk]
+  - [Smithing, "breaks the chain, and the dog joins the hunt for orcs", Work]
+  holds: [next fight easier]
+  rooms: [Burning barns, Broken village fence]
+  after: The dog stands free beside its broken chain, looking up at the squad with its tail wagging.
+- name: Goblin with torches
+  concept: A giggling goblin with a burning torch in each hand and more in his belt, in front of a barrel of lamp oil.
+  kind: person
+  skills:
+  - [Nature, calls down a heavy shower right over him, Attack]
+  - [Athletics, empties a whole bucket of water over him with one swing, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Boarded-up church, Street of kicked-in doors]
+  after: He stands dripping wet beside the barrel with two smoking black sticks in his hands.
+  classic: arsonist
+- name: Goblin riding a pig
+  concept: A saddled brown pig with a goblin messenger on its back, about to gallop off and fetch more raiders.
+  kind: animal
+  skills:
+  - [Animal Handling, scratches its belly until it rolls over into the mud, Work]
+  - [Nature, "turns the ground under it into the finest mud, and it lies down", Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Red apple orchard, Street of kicked-in doors]
+  after: The pig lies happily in a mud puddle, and the goblin sits behind it covered in mud.
+- name: Ogre in a henhouse
+  concept: An angry ogre stuck in a small wooden henhouse, his head and swinging arms sticking out of its roof and walls.
+  kind: person
+  skills:
+  - [Crafting, "saws the boards apart, and he calms down", Work]
+  - [Leadership, "tells him to breathe out and pull in his belly, until he slips out", Talk]
+  holds: ["danger: one injury"]
+  rooms: [Smashed pumpkin field, Red apple orchard]
+  after: He sits quietly among the loose boards of the henhouse, rubbing his neck, a hen's nest on his head.
+- name: Fallen mill sail
+  concept: A huge windmill sail of wooden bars and torn canvas, fallen right across the way with its thick beam.
+  kind: thing
+  skills:
+  - [Melee, chops through the beam and the bars with an axe, Attack]
+  - [Magic, breaks it in two with a bolt of lightning, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Smashed pumpkin field, Village pond, Broken village fence]
+  after: The sail lies in two halves with a clear way between them.

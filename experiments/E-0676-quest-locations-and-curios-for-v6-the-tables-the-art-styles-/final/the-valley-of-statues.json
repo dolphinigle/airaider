@@ -1,0 +1,459 @@
+{
+ "location": "The valley of statues",
+ "enemy": "Gargoyles",
+ "land": "Wastes",
+ "rooms": [
+  {
+   "name": "Two stone legs",
+   "concept": "Two broken stone legs as high as towers, standing without a body at the entrance of a dry valley.",
+   "ground": "Hard cracked earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Row of sitting kings",
+   "concept": "A row of giant stone kings sitting along the foot of a cliff, with sand up to their knees.",
+   "ground": "Smooth yellow sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Field of heads",
+   "concept": "A field of giant stone heads lying in the sand on their ears, chins and noses, looking in all directions.",
+   "ground": "Flat stony sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Trench of stone soldiers",
+   "concept": "A deep dug-out trench with wooden ladders, and row after row of life-size stone soldiers standing in its wall.",
+   "ground": "Swept dry clay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Fallen king",
+   "concept": "One endlessly long stone king lying on his back, with small dunes on his belly and thorn bushes in his beard.",
+   "ground": "Rippled pale sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hollow head",
+   "concept": "The dim inside of a giant stone head, with light falling in through its eyes and its open mouth.",
+   "ground": "Dusty level stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stone hands",
+   "concept": "Giant stone hands rising out of the sand like a wood of strange trees, some open and some closed.",
+   "ground": "Fine red sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Worn-out kings",
+   "concept": "A line of stone kings whom the wind has worn as thin and smooth as candles, their faces long gone.",
+   "ground": "Wind-polished rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Kings' quarry",
+   "concept": "A stepped quarry of orange stone, with one great king still lying half cut out of the rock.",
+   "ground": "Chipped orange stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cave under the cloak",
+   "concept": "A deep hollow under the long stone cloak of a giant queen, with faded carpets and clay lamps along its back.",
+   "ground": "Old trodden carpets",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Circle of thrones",
+   "concept": "A wide ring of giant stone thrones, all of them empty, with big footprints leading away from each.",
+   "ground": "Trampled hard sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Last standing king",
+   "concept": "The end of the valley, with one unbroken stone king who stands as high as a mountain, a crown of rock on his head.",
+   "ground": "A broad paved square",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Ring on a stone finger",
+   "concept": "A giant stone finger sticking up out of the sand, with a gold ring as big as a cartwheel around it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "climbs up and pulls the ring off with one mighty jerk",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "pours soapy water over the finger until the ring slides off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Stone hands",
+    "Field of heads"
+   ],
+   "after": "The stone finger is bare, with a pale stripe where the ring was."
+  },
+  {
+   "name": "Box in a stone ear",
+   "concept": "A giant stone ear standing in the sand, with a small locked box stuck deep inside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "draws the box out with long tongs, as any ear doctor would",
+     "Work"
+    ],
+    [
+     "Mining",
+     "widens the ear with a chisel until the box falls out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Field of heads",
+    "Hollow head"
+   ],
+   "after": "The stone ear is empty and clean."
+  },
+  {
+   "name": "Explorer on a nose",
+   "concept": "An elf man in dusty explorer's clothes, sitting on a big broken stone nose and shaking his compass in despair.",
+   "kind": "person",
+   "skills": [
+    [
+     "Crafting",
+     "mends his compass, so that it points north again",
+     "Work"
+    ],
+    [
+     "Survival",
+     "shows him how to find the way by the sun",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Fallen king",
+    "Worn-out kings"
+   ],
+   "after": "He sits up on the stone nose with a big smile, his rucksack on his back, and points the way.",
+   "classic": "lost explorer"
+  },
+  {
+   "name": "False statue",
+   "concept": "An orc man painted grey all over, standing on a boulder like a stone king, with stolen purses under his cloak.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars in his ear until he jumps, and puts him in chains",
+     "Angry"
+    ],
+    [
+     "Roguery",
+     "creeps up and chains his foot to the rock before he dares to move",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Row of sitting kings",
+    "Worn-out kings"
+   ],
+   "after": "He sits on the boulder with smeared paint and a sour face, his wrists in irons and his foot chained to the rock.",
+   "classic": "chained to a boulder"
+  },
+  {
+   "name": "Blue stone beard",
+   "concept": "The long curly beard of a stone king, made of shining blue stone, broken off and standing upright in the sand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "breaks the blue stone off with a pickaxe",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "cuts off curl after curl with a stone carver's saw",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Fallen king",
+    "Kings' quarry"
+   ],
+   "after": "Only a stump of plain grey stone is left in the sand."
+  },
+  {
+   "name": "Cart of melons",
+   "concept": "A two-wheeled cart heaped with big green melons, one wheel sunk deep into the sand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "sniffs at every melon and takes the sweet ones",
+     "Work"
+    ],
+    [
+     "Nature",
+     "knocks on every melon and takes the ripe ones",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Two stone legs",
+    "Trench of stone soldiers"
+   ],
+   "after": "The cart stands empty in the sand, with one cracked melon beside it."
+  },
+  {
+   "name": "Dead camel's saddle",
+   "concept": "The white skeleton of a kneeling camel, still wearing a red saddle full of shining rubies.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "cuts the stitches that hold the rubies",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "bends the little golden claws open and takes out the rubies",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Cave under the cloak",
+    "Two stone legs"
+   ],
+   "after": "The camel's skeleton wears a plain red saddle with rows of little holes."
+  },
+  {
+   "name": "Figs in a stone crown",
+   "concept": "A huge stone crown half sunk in the sand, with a green bush full of ripe figs growing out of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "picks the ripe figs and lays the cool leaves on everyone's wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "shares out the sweet figs in the shade, for they bring back strength",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Worn-out kings",
+    "Cave under the cloak"
+   ],
+   "after": "The bush in the crown has only leaves left."
+  },
+  {
+   "name": "Statue of a hero",
+   "concept": "The stone statue of a laughing hero with his sword raised and one foot on a broken gargoyle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "calls the hero's spirit, and he blesses everyone's weapons",
+     "Attack"
+    ],
+    [
+     "Lore",
+     "tells his story aloud, and he answers with his blessing",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Trench of stone soldiers",
+    "Two stone legs"
+   ],
+   "after": "The hero's raised stone sword shines with a warm golden light.",
+   "classic": "statue of a hero"
+  },
+  {
+   "name": "Giant thorn ball",
+   "concept": "A ball of dry thorn bushes, higher than a person, rocking in the wind and about to roll over everybody.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "burns it up with a fire spell",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "shoots a burning arrow into it from far away",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Worn-out kings",
+    "Kings' quarry"
+   ],
+   "after": "Only a small heap of grey ash is left."
+  },
+  {
+   "name": "Waking stone head",
+   "concept": "The giant stone head of a bearded king, opening one sleepy eye and drawing breath to shout.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "hums a lullaby until his eye falls shut",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "reports like a herald that the kingdom is well, and he may sleep on",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Field of heads",
+    "Kings' quarry"
+   ],
+   "after": "His eyes are shut again, and his mouth hangs a little open, as if he snored."
+  },
+  {
+   "name": "Stamping stone foot",
+   "concept": "A giant stone foot, broken off above the ankle, lifting its toes and stamping at everybody who passes.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "presses the right spot at the ankle, and the foot falls asleep",
+     "Work"
+    ],
+    [
+     "Melee",
+     "hits its big toe so hard that it never dares to move again",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Stone hands",
+    "Row of sitting kings"
+   ],
+   "after": "The stone foot stands flat and still on the ground."
+  },
+  {
+   "name": "Boulder with stone fingers",
+   "concept": "A round boulder, twice as high as a person, blocking the way, with the broken stone fingers of a giant king still holding it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "knocks the fingers off and rolls it aside with a long beam",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "pulls the fingers off and rolls it aside with both shoulders",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Hollow head",
+    "Trench of stone soldiers",
+    "Row of sitting kings"
+   ],
+   "after": "The boulder has rolled aside, the stone fingers lie in pieces, and the way is open.",
+   "classic": "great boulder"
+  }
+ ]
+}

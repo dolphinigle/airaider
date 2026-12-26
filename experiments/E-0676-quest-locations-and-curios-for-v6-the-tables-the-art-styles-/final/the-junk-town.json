@@ -1,0 +1,459 @@
+{
+ "location": "The junk town",
+ "enemy": "Greenskins",
+ "land": "Ruins",
+ "rooms": [
+  {
+   "name": "Ship's bow gate",
+   "concept": "A town gate made of a ship's bow sawn in half, with a rowing boat on a tall pole at each side as a watchtower.",
+   "ground": "Dirt and flattened tin",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Street of old doors",
+   "concept": "A narrow street of crooked houses built only of old doors in every colour, most of them with their handles still on.",
+   "ground": "Flat broken bricks",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Valley of junk",
+   "concept": "Hills of broken chairs, wheels, pots and anchors on all sides, as high as church towers.",
+   "ground": "Rusty brown gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Shop of odd things",
+   "concept": "A dark shop packed to the roof with stuffed animals, crooked clocks, glass eyes, wooden legs and dusty bottles.",
+   "ground": "Creaky floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "shop of odd things"
+  },
+  {
+   "name": "Bathtub fountain",
+   "concept": "A little square with a fountain of seven old bathtubs stacked up like a tower, water running from one to the next.",
+   "ground": "Broken coloured tiles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tower of carts",
+   "concept": "A leaning tower of farm carts piled up as houses, with ladders, flowery curtains and smoking stove pipes.",
+   "ground": "Packed dirt",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tin workshop",
+   "concept": "A wide workshop with walls of flattened pots and pans, giant hammers and high stacks of shining tin.",
+   "ground": "Stone floor with tin scraps",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Lane of stoves",
+   "concept": "A narrow lane under low tin roofs, where dozens of odd old stoves stand side by side, glowing and steaming.",
+   "ground": "Sooty bricks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bottle yard",
+   "concept": "A small yard with walls of coloured bottles and strings of hanging glass, throwing red, green and blue light everywhere.",
+   "ground": "Smooth dry clay",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Room of old coaches",
+   "concept": "A long room made of three old coaches joined together, with velvet benches, small windows and swinging lamps.",
+   "ground": "A patched carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Scrap goblin square",
+   "concept": "A wide square with a goblin as high as a church built of scrap, with cartwheels for eyes and rakes for teeth.",
+   "ground": "Flattened tin plates",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Junk palace",
+   "concept": "A grand hall patched together from half a church, half a ship and half a ballroom, with a huge four-poster bed as its throne.",
+   "ground": "Overlapping old carpets",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Goblin scrap buyer",
+   "concept": "A goblin in a waistcoat behind a pair of big scales, with a dish of gold coins and a painted sign of a pot.",
+   "kind": "person",
+   "skills": [
+    [
+     "Smithing",
+     "polishes an old cooking pot until it shines, and sells it to him",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "sells him an old cooking pot as a king's helmet",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Valley of junk",
+    "Tin workshop"
+   ],
+   "after": "He proudly wears a dented cooking pot like a crown, and the dish of gold is empty."
+  },
+  {
+   "name": "Goblin claw game",
+   "concept": "A glass cabinet on legs with a crooked iron claw hanging on strings inside, over one small locked box.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "works the claw with a hidden wire until it holds",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "unscrews the back wall and takes the box out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Shop of odd things",
+    "Bathtub fountain"
+   ],
+   "after": "The claw hangs over nothing, and the box is gone from the glass cabinet."
+  },
+  {
+   "name": "Knight in a barrel",
+   "concept": "A handsome human man in a knight's helmet, wearing only a barrel on two leather straps, for he has gambled away everything else.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "sews him a shirt and trousers from old curtains",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "hires him, with a new suit of clothes as his first pay",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Bathtub fountain",
+    "Tower of carts"
+   ],
+   "after": "He stands beside the empty barrel in a patchwork shirt and trousers, saluting with a big smile."
+  },
+  {
+   "name": "Crooked merchant",
+   "concept": "A smiling elf woman in a gaudy coat, selling melons painted as dragon eggs from a small booth with a striped curtain.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "proves that her dragon eggs are melons, and wraps her in her own curtain",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at her to stand still while the curtain comes down",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Ship's bow gate",
+    "Street of old doors"
+   ],
+   "after": "She stands beside the bare booth, rolled up to her chin in the striped curtain and tied with its cord, looking insulted.",
+   "classic": "crooked merchant; wrapped in own curtain or flag"
+  },
+  {
+   "name": "Barrel of broken wands",
+   "concept": "A barrel full of broken magic wands, with little coloured sparks and stars jumping out of it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "quiets the wands with a spell and bundles them up",
+     "Attack"
+    ],
+    [
+     "Alchemy",
+     "puts out the sparks with sand and packs the wands in ashes",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Shop of odd things",
+    "Bottle yard"
+   ],
+   "after": "The barrel is empty and dark, with one last spark on its edge."
+  },
+  {
+   "name": "Drawers full of tools",
+   "concept": "An old chest of drawers with every drawer hanging open, full of rusty hammers, saws, tongs and shovels.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "scrubs off the rust and picks out the good steel",
+     "Work"
+    ],
+    [
+     "Mining",
+     "knows good picks and shovels, and packs the best",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Tin workshop",
+    "Valley of junk"
+   ],
+   "after": "All the drawers hang open and empty, with one bent nail in the lowest."
+  },
+  {
+   "name": "Monkey's paw",
+   "concept": "A dried monkey's paw with three raised fingers on a cushion, glowing green under a glass dome on a small table.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows never to make a wish near it, and wraps it up",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "frees the restless spirit that is caught in it",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Shop of odd things",
+    "Room of old coaches"
+   ],
+   "after": "The glass dome lies beside the bare cushion, and the green glow is gone.",
+   "classic": "monkey's paw"
+  },
+  {
+   "name": "Patchwork sofa",
+   "concept": "A huge soft sofa sewn together from ten different ones, with fat cushions and a pile of woollen blankets.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "mends the holes, and everyone lies down for a good rest",
+     "Work, then all Rest"
+    ],
+    [
+     "Artistry",
+     "plays a slow tune while everyone puts up their feet",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Room of old coaches",
+    "Lane of stoves"
+   ],
+   "after": "The sofa sags in the middle, its cushions flat and its blankets crumpled."
+  },
+  {
+   "name": "Rack of door shields",
+   "concept": "A wooden rack with a row of cupboard doors, each with a leather strap on its back, to be used as shields.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "nails the straps on tightly and gives everyone a shield",
+     "Work"
+    ],
+    [
+     "Melee",
+     "shows everyone how to strike from behind such a big shield",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Street of old doors",
+    "Tin workshop"
+   ],
+   "after": "The rack is empty, with one loose doorknob lying in it."
+  },
+  {
+   "name": "Fork-throwing machine",
+   "concept": "A crooked machine of bedsprings on a wooden stand, loaded with rows of forks and knives, with a trip wire in front.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "cuts the main spring with a shot from far away",
+     "Attack"
+    ],
+    [
+     "Athletics",
+     "jumps over the wire and pulls out the main spring",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Lane of stoves",
+    "Valley of junk"
+   ],
+   "after": "The bedsprings hang out limp, and all the forks and knives lie in a heap in front."
+  },
+  {
+   "name": "Goblin on alarm bicycle",
+   "concept": "A goblin on a fixed bicycle whose pedals turn a wheel of bells and tin trumpets, just starting to ride.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and slips the belt off its wheel",
+     "Walk"
+    ],
+    [
+     "Cooking",
+     "pours hot cooking fat over the belt, so that it slides off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Tower of carts",
+    "Ship's bow gate"
+   ],
+   "after": "He pedals with a red face, but the belt hangs loose and nothing turns."
+  },
+  {
+   "name": "Goblin in a cannon",
+   "concept": "A goblin with a pot on his head in the mouth of a patched cannon, a burning match in his hand, eager to hit somebody.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "looks at his tongue and tells him that he is too ill to fly",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "makes him captain of the cannon, for captains do not have to fly",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Ship's bow gate",
+    "Bottle yard"
+   ],
+   "after": "He stands sadly beside the cannon with the pot under his arm, and the match is out.",
+   "classic": "cannon with a goblin"
+  },
+  {
+   "name": "Gate of bedsteads",
+   "concept": "A gate of iron bedsteads between two thick posts, tied shut with a giant knot of ropes and belts.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Survival",
+     "sees which rope holds all the others, and cuts it",
+     "Work"
+    ],
+    [
+     "Mining",
+     "breaks the knot open with a pickaxe",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Street of old doors",
+    "Tower of carts",
+    "Lane of stoves"
+   ],
+   "after": "The gate of bedsteads stands open, with the cut knot on the ground."
+  }
+ ]
+}

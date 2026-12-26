@@ -1,0 +1,186 @@
+location: The crusade camp
+enemy: Inquisitors
+land: Wastes
+rooms:
+- name: Banner road
+  concept: A straight, dusty road between two endless rows of tall white banners.
+  ground: Dry trampled dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Shield gate
+  concept: A long wall built of thousands of white shields, with a wide gateway between two wooden towers.
+  ground: Hard cracked earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: White tent street
+  concept: A street of white pointed tents in perfectly straight rows, each with a small golden flame painted on it.
+  ground: Swept yellow sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Chapels on wheels
+  concept: A half circle of tall wooden chapels on wagon wheels, with little bell towers and steps at their doors.
+  ground: Dusty flat ground
+  cover: outdoors
+  holds: [fight, curio]
+- name: War horse shade
+  concept: A long roof of white sailcloth over stone water troughs, with horse armour and golden saddles on stands.
+  ground: Straw on dry sand
+  cover: half covered
+  holds: [fight, curio]
+- name: Camp well
+  concept: A deep round well under a wooden winding wheel, with hundreds of water skins and buckets waiting around it.
+  ground: Damp trodden sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Field kitchen
+  concept: A smoky row of clay ovens and huge black soup pots, below a torn white canvas.
+  ground: Ash and packed sand
+  cover: half covered
+  holds: [fight, curio]
+- name: Prayer tent
+  concept: The inside of a very long white tent, with hundreds of small mats in rows and a candle burning before each one.
+  ground: Clean woven mats
+  cover: indoors
+  holds: [fight, curio]
+- name: Lance yard
+  concept: An open yard full of long lances, set up against each other like the poles of tents.
+  ground: Hard trampled sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Row of book carts
+  concept: A long line of wooden carts heaped high with confiscated books, waiting for the fire behind a rope.
+  ground: Dusty wagon tracks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Crusaders' war tent
+  concept: The inside of an enormous white and golden tent, with a long war table, tall candles and captured flags.
+  ground: Thick white carpets
+  cover: indoors
+  holds: [fight, boss]
+- name: Burning book mountain
+  concept: A burning mountain of books, as high as a castle, with ladders on its sides and black pages whirling up.
+  ground: Ash and singed sand
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: War map table
+  concept: A big table with a painted map of the desert, and an army of little golden knights glued onto it.
+  kind: thing
+  skills:
+  - [Smithing, breaks the golden knights off one by one with pincers, Work]
+  - [Alchemy, softens the glue with spirits and lifts the knights off, Work]
+  holds: [gold]
+  rooms: [White tent street, Lance yard]
+  after: The map is bare, with only round spots of glue where the knights stood.
+- name: Holy box on a litter
+  concept: A small locked box on a carrying litter with a little white roof, tied down with dozens of knotted white ribbons.
+  kind: thing
+  skills:
+  - [Tailoring, undoes the tiny knots with a needle, Work]
+  - [Spirit, "speaks the right blessing, and the holy ribbons fall open", Attack]
+  holds: [loot box]
+  rooms: [Chapels on wheels, Banner road]
+  after: The litter is empty, with loose white ribbons hanging down from it.
+- name: Reading knight
+  concept: A woman in white armour and round glasses, hiding behind her propped-up shield to read a half-burned book.
+  kind: person
+  skills:
+  - [Lore, knows the book and tells her how the burned chapters end, Talk]
+  - [Negotiation, offers her a place in a company where nobody burns books, Talk]
+  holds: [recruit]
+  rooms: [Row of book carts, War horse shade, Prayer tent]
+  after: She stands there smiling, her shield on her back and the book held tightly under her arm.
+- name: Book burner
+  concept: A stout woman with soot on her face, happily shovelling books from a heap into an iron fire basket.
+  kind: person
+  skills:
+  - [Roguery, sneaks up behind her and pulls a hood over her head, Walk]
+  - [Intimidation, "roars at her to drop the shovel and kneel, and puts a hood on her", Angry]
+  holds: [captive]
+  rooms: [Row of book carts, Field kitchen]
+  after: She kneels beside the heap of books with a cloth hood over her head and her wrists roped together.
+  classic: hood over the head
+- name: Heap of magic ash
+  concept: A heap of ash from burned magic books, as high as a person, glittering in every colour of the rainbow.
+  kind: thing
+  skills:
+  - [Mining, sifts it like a gold digger until all the glitter is out, Work]
+  - [Alchemy, binds the glitter with a few drops of oil and skims it off, Work]
+  holds: [material]
+  rooms: [Row of book carts, Field kitchen]
+  after: Only a low, flat heap of plain grey ash is left.
+- name: Stack of hard bread
+  concept: A stack of the crusaders' dry brown loaves, hard as stone and piled up like a wall of bricks.
+  kind: thing
+  skills:
+  - [Cooking, "knows how to make them soft again with steam, and packs them up", Work]
+  - [Melee, chops the stack into pieces that can be carried, Attack]
+  holds: [goods]
+  rooms: [Field kitchen, White tent street]
+  after: Only a few broken crusts are left on the ground.
+- name: Basket of banned books
+  concept: A big wicker basket of old books for the fire, a golden one with jewels shining among them.
+  kind: thing
+  skills:
+  - [Lore, sees at once which book is worth a fortune, Work]
+  - [Magic, "calls the magic book, and it flies out of the basket", Attack]
+  holds: [valuable item]
+  rooms: [Row of book carts, Chapels on wheels]
+  after: The basket is still full of plain brown books, but the golden one is gone.
+  classic: books
+- name: Knights' foot bath
+  concept: A wide wooden tub of warm water with a ring of stools and white towels around it, for tired marching feet.
+  kind: thing
+  skills:
+  - [Doctor, "treats everyone's blisters and wounds while their feet get warm", "Work, then all Rest"]
+  - [Nature, strews healing herbs into the water and lets everyone bathe their feet, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Prayer tent, White tent street, Camp well]
+  after: The water is grey and cold, and the wet towels lie in a heap.
+- name: Priest with holy water
+  concept: An old priest with a white beard, dipping a brush into a bowl of holy water to bless anybody's weapon.
+  kind: person
+  skills:
+  - [Negotiation, "gives a few coins for his chapel, and he blesses everyone's weapons", Talk]
+  - [Spirit, "sings the old blessing together with him over everyone's weapons", Talk]
+  holds: [next fight easier]
+  rooms: [Chapels on wheels, Lance yard]
+  after: He stands there with a friendly smile, his brush dry and his bowl empty.
+  classic: priest who blesses weapons
+- name: Man with a whip
+  concept: A bare-backed man in a grey hood, swinging a long knotted whip around himself so wildly that nobody can pass.
+  kind: person
+  skills:
+  - [Doctor, calls to him kindly and puts a cool ointment on his sore back, Work]
+  - [Leadership, tells him that he has punished himself enough for one life, Talk]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Shield gate, Banner road]
+  after: He sits on the ground with closed eyes and a relieved smile, the whip lying beside him.
+- name: Great war banner
+  concept: A white banner twice as high as a person, its golden flame shining so brightly that all crusaders fight harder.
+  kind: thing
+  skills:
+  - [Ranged, "shoots through the cords, and the banner falls", Attack]
+  - [Athletics, climbs up the pole and pulls the banner down, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Shield gate, Lance yard]
+  after: Only the bare pole is left standing in its stone foot.
+  classic: war banner
+- name: Crusaders' white lion
+  concept: A white lion in a small crusader's cape, crouching with bared teeth.
+  kind: animal
+  skills:
+  - [Animal Handling, rubs its belly until it rolls over and falls asleep, Work]
+  - [Magic, puts it to sleep with a spell, Attack]
+  holds: ["danger: one injury"]
+  rooms: [War horse shade, Shield gate]
+  after: It lies curled up asleep, with the cape pulled over its nose.
+- name: Broken chapel wagon
+  concept: A little wooden chapel on wagon wheels that has lost one wheel and lies tilted across the whole way.
+  kind: thing
+  skills:
+  - [Crafting, puts the lost wheel back on and rolls the wagon aside, Work]
+  - [Smithing, forges a new pin for the wheel and rolls the wagon aside, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Chapels on wheels, Banner road, Camp well]
+  after: It stands straight on all four wheels, turned aside so that the way is free.

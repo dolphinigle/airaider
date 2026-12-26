@@ -1,0 +1,186 @@
+location: The cliff watchtowers
+enemy: Gargoyles
+land: Stronghold
+rooms:
+- name: First watchtower
+  concept: A square grey watchtower at the end of a mountain road, with a stone eagle on each side of its door.
+  ground: A hard gravel road
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cliff wall top
+  concept: The top of a long castle wall on the edge of a cliff, with square battlements and bare flagpoles.
+  ground: Wide worn flagstones
+  cover: outdoors
+  holds: [fight, curio]
+  classic: castle wall top
+- name: High stone bridge
+  concept: A narrow stone bridge running from one tower to the next, so high up that clouds drift through its arches.
+  ground: A railed stone landing
+  cover: outdoors
+  holds: [fight, curio]
+- name: Round guards' room
+  concept: A round tower room with beds curved along its wall, a small iron stove and helmets on hooks.
+  ground: Thick old floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Arrow store
+  concept: A tall round room with racks of arrows all the way up to its roof, thousands and thousands of them.
+  ground: Swept grey stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Covered bridge
+  concept: A long bridge with a wooden roof and open arches on both sides, only sky and birds' nests behind them.
+  ground: Rattling broad planks
+  cover: half covered
+  holds: [fight, curio]
+- name: Stone thrower terrace
+  concept: A walled terrace with a row of huge old stone-throwing machines, their long arms pointing out over the valley.
+  ground: Cracked square paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ledge below the towers
+  concept: A long rock ledge halfway up the cliff, with the whole row of towers and bridges standing high above it.
+  ground: Level bare rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Signal flag tower
+  concept: A round tower top with three tall masts, hung with rows of coloured signal flags.
+  ground: A round stone platform
+  cover: outdoors
+  holds: [fight, curio]
+- name: Commander's map room
+  concept: A panelled round room with a painted map of the whole coast covering its wall, small lamps burning along it.
+  ground: A dark green carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Eagle bridge
+  concept: The longest and highest bridge of all, a stone eagle as big as a barn sitting on every one of its pillars.
+  ground: A broad half-round terrace
+  cover: outdoors
+  holds: [fight, boss]
+- name: Beast-headed tower
+  concept: The last and highest watchtower, its whole top carved as the head of a roaring horned beast.
+  ground: A paved cliff terrace
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Drum full of gold
+  concept: A big old army drum on a wooden stand, with gold coins shining through a small tear in its skin.
+  kind: thing
+  skills:
+  - [Ranged, "shoots at the tear, and the tight skin bursts open", Attack]
+  - [Melee, beats the drum so hard that its skin bursts, Attack]
+  holds: [gold]
+  rooms: [Arrow store, Signal flag tower]
+  after: The top of the drum is torn wide open, and it is empty.
+- name: Box among arrows
+  concept: An open barrel packed with arrows, all their sharp points up, with a small locked box stuck deep between them.
+  kind: thing
+  skills:
+  - [Roguery, fishes the box out between the points with a bent wire, Work]
+  - [Crafting, saws a hole into the back of the barrel and takes the box out from below, Work]
+  holds: [loot box]
+  rooms: [Arrow store, Cliff wall top]
+  after: There is a square gap between the arrows in the barrel, and the box is gone.
+- name: Last guard at the post
+  concept: A dragonkin man in a faded guard's uniform, saluting stiffly beside a flagpole whose flag has long rotted away.
+  kind: person
+  skills:
+  - [Leadership, thanks him for his long service and dismisses him with a proper order, Talk]
+  - [Lore, "tells him which king rules now, and that the old war is long won", Talk]
+  holds: [recruit]
+  rooms: [First watchtower, Signal flag tower]
+  after: He leans on the flagpole and laughs with relief, his coat open and his hat thrown in the air.
+  classic: last guard at the post
+- name: Pigeon post spy
+  concept: An elf woman in a guard's coat far too big for her, sitting on a wicker cage and tying a letter to a pigeon's leg.
+  kind: person
+  skills:
+  - [Intimidation, roars at her to drop the letter and hold out her hands, Angry]
+  - [Negotiation, "tells her that her masters have sold her for three silver coins, and she gives up", Talk]
+  holds: [captive]
+  rooms: [Stone thrower terrace, "Round guards' room"]
+  after: She sits on the cage with roped hands and roped ankles and a sour face, the pigeon sitting on her head.
+  classic: roped hands
+- name: Broken gargoyle
+  concept: A fallen stone gargoyle sitting against its own broken wing, a blue stone heart glowing in its cracked chest.
+  kind: thing
+  skills:
+  - [Doctor, "takes the heart out with steady hands, as in an operation", Work]
+  - [Mining, taps the heart out of the stone with a small pickaxe, Work]
+  holds: [material]
+  rooms: [Ledge below the towers, High stone bridge]
+  after: The gargoyle's chest is dark and hollow.
+- name: Rack of guards' coats
+  concept: A long wooden rack hung with thick blue winter coats with fur collars.
+  kind: thing
+  skills:
+  - [Tailoring, mends the moth holes and sews the loose buttons on again, Work]
+  - [Survival, beats the moths out of the fur and rolls the coats up tightly, Work]
+  holds: [goods]
+  rooms: ["Round guards' room", Covered bridge]
+  after: The rack is empty except for one moth-eaten glove.
+- name: General with real medals
+  concept: A stone general from the waist up, on a stone base, his chest covered with real gold medals.
+  kind: thing
+  skills:
+  - [Smithing, bends the rusty pins open and takes the medals off, Work]
+  - [Roguery, salutes him with one hand and takes the medals off with the other, Work]
+  holds: [valuable item]
+  rooms: ["Commander's map room", Cliff wall top]
+  after: The stone general has a bare chest, full of tiny holes.
+- name: Kettle of hot punch
+  concept: A copper kettle of apple punch steaming over a small fire basket, with tin mugs hanging from its edge.
+  kind: thing
+  skills:
+  - [Cooking, "adds cinnamon and honey, and fills a mug for everyone", "Work, then all Rest"]
+  - [Alchemy, "adds a few strengthening drops, and fills a mug for everyone", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Round guards' room", Stone thrower terrace]
+  after: The kettle is empty over grey ashes, and the mugs lie around it.
+- name: Guards' grindstone
+  concept: A big round grindstone in a wooden frame, with a foot pedal and a bucket of water beside it.
+  kind: thing
+  skills:
+  - [Smithing, "grinds everyone's weapons so sharp that they cut stone", Work]
+  - [Melee, grinds a stone-breaking edge on every blade, Work]
+  holds: [next fight easier]
+  rooms: [Arrow store, First watchtower]
+  after: The grindstone is worn down to the size of a plate.
+- name: Tiny gargoyles
+  concept: A broken pillar crowded with stone gargoyles no bigger than cats, showing their teeth and ready to jump on everyone.
+  kind: animal
+  skills:
+  - [Artistry, hums a lullaby until the last of them nods off, Work]
+  - [Animal Handling, "feeds them gravel, as one feeds pigeons, until they are full and sleepy", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Covered bridge, High stone bridge]
+  after: The tiny gargoyles all sit on the pillar with their eyes shut and their wings folded, fast asleep.
+- name: Dog at the alarm bell
+  concept: An alarm bell as big as a barrel in a wooden frame, its rope between the teeth of a stone dog with glowing eyes.
+  kind: thing
+  skills:
+  - [Ranged, shoots the rope in two, Attack]
+  - [Magic, burns the rope through with a tiny flame, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [High stone bridge, Signal flag tower, "Commander's map room"]
+  after: The stone dog holds only a short end of rope, and the bell hangs still.
+  classic: alarm bell
+- name: Hurt griffin
+  concept: A golden griffin on a heap of straw, one wing bleeding, striking with its claws at everybody who comes near.
+  kind: animal
+  skills:
+  - [Doctor, "waits until it is tired, then cleans and bandages its wing", Work]
+  - [Animal Handling, calms it with a low voice and bandages its wing, Work]
+  holds: ["danger: one injury"]
+  rooms: [Ledge below the towers, Covered bridge]
+  after: It lies on the straw with a clean bandage around its wing, its beak resting on its claws.
+- name: Sleeping stone guard
+  concept: A huge stone guard sitting fast asleep against a closed tower door, his helmet over his eyes.
+  kind: person
+  skills:
+  - [Leadership, "shouts like a commander on inspection, and he jumps to his feet", Talk]
+  - [Lore, "says the old words for the change of the guard, and he jumps to his feet", Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [First watchtower, Covered bridge, Arrow store]
+  after: He stands at attention beside the door, which is wide open.

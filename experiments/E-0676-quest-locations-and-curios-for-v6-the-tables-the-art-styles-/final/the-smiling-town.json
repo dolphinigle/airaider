@@ -1,0 +1,460 @@
+{
+ "location": "The smiling town",
+ "enemy": "Ensorcelled thralls",
+ "land": "Settlement",
+ "rooms": [
+  {
+   "name": "Smiling town gate",
+   "concept": "A pretty white town gate with a huge painted smiling face above its arch and flower boxes on both sides.",
+   "ground": "A clean brick road",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Identical houses",
+   "concept": "A spotless street of identical little houses in pink, yellow and blue, each with the same door, curtains and bench.",
+   "ground": "Washed cobblestones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Town bakery",
+   "concept": "A warm bakery with a big brick oven, and shelves of buns and cakes that all have smiling faces.",
+   "ground": "Floury red tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "bakery"
+  },
+  {
+   "name": "Tulip gardens",
+   "concept": "A row of tiny front gardens, each with the same white fence, five red tulips and one clay gnome.",
+   "ground": "A neat paved footpath",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Grinning fountain square",
+   "concept": "A round square with a giant marble head as its fountain, grinning and spouting water between its teeth.",
+   "ground": "Pale round paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Collar shop",
+   "concept": "An elegant little shop with silver collars on velvet stands, tall mirrors and a pink counter.",
+   "ground": "Pink and white tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Smile practice hall",
+   "concept": "A plain bright hall with rows of small mirrors on stands, and big paintings of the perfect smile on its walls.",
+   "ground": "Waxed yellow boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Perfect parlour",
+   "concept": "A neat parlour with flowered wallpaper, a table laid for guests, a ticking clock and not one speck of dust.",
+   "ground": "A flowered carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Behind the house fronts",
+   "concept": "The back of the pretty street, where the houses are only painted boards held up by beams, with poor grey huts behind.",
+   "ground": "Bare mud",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bandstand park",
+   "concept": "A small park with trees clipped as round as balls, white benches and a golden bandstand.",
+   "ground": "A sanded round square",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Grinning clock tower",
+   "concept": "A wide square below a tall white clock tower, its huge clock face painted as a wide grin.",
+   "ground": "Checkered paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Smile machine cellar",
+   "concept": "A huge cellar with a brass machine as big as a castle, sending threads of light up through pipes to every house.",
+   "ground": "Riveted iron plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Giant piggy bank",
+   "concept": "A pink china pig as big as a cow with a big painted smile, gold coins sticking out of the slot in its back.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Melee",
+     "smashes it with one big blow",
+     "Attack"
+    ],
+    [
+     "Mining",
+     "taps along the cracks with a pickaxe until it falls apart",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Perfect parlour",
+    "Collar shop"
+   ],
+   "after": "Only a heap of pink china pieces is left, with the smiling snout on top.",
+   "classic": "piggy bank"
+  },
+  {
+   "name": "Biting letterbox",
+   "concept": "A red letterbox on a post with a mouth full of teeth, clamped around a small locked box.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "unscrews the hinge of its jaw",
+     "Work"
+    ],
+    [
+     "Magic",
+     "takes the spell out of it, and the jaw drops",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Identical houses",
+    "Tulip gardens"
+   ],
+   "after": "Its mouth hangs wide open and empty."
+  },
+  {
+   "name": "Man with a false smile",
+   "concept": "A wolfkin man in a flowery apron with worried eyes, holding a painted wooden smile on a stick in front of his mouth.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him that in the company he may frown as much as he likes",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers him honest pay and a way out of town",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Identical houses",
+    "Behind the house fronts"
+   ],
+   "after": "He grins with all his real teeth, and the wooden smile lies broken in two at his feet."
+  },
+  {
+   "name": "Crooked merchant",
+   "concept": "A slick man in a checked coat between the shafts of a handcart, selling glowing silver collars from it as lucky necklaces.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "grabs him by the coat and ties him between the shafts",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at him to pull his own cart, and ties him to it",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Behind the house fronts",
+    "Grinning fountain square"
+   ],
+   "after": "He stands between the shafts like a donkey, his wrists tied to them and a carrot in his mouth, and rolls his eyes.",
+   "classic": "crooked merchant"
+  },
+  {
+   "name": "Smiling sunflower",
+   "concept": "A sunflower twice as high as a person with a smiling face, its seeds glowing like gold.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "bends it down and picks the ripe seeds",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "sprays it with sleeping drops and gathers the seeds",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Tulip gardens",
+    "Bandstand park"
+   ],
+   "after": "The sunflower hangs its head and sleeps, and its face has no seeds left."
+  },
+  {
+   "name": "Rack of pies",
+   "concept": "A tall wooden rack on wheels full of fresh pies, a smiling face cut into every crust.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "smells which pies are clean and wraps them in cloth",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "nails boxes together, so that no pie gets crushed",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Town bakery",
+    "Bandstand park"
+   ],
+   "after": "The rack is empty, with a few crumbs on its shelves.",
+   "classic": "pies"
+  },
+  {
+   "name": "Statue with golden teeth",
+   "concept": "A marble statue of the town's mayor, grinning from ear to ear with big teeth of real gold.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "pulls the teeth one by one, like a dentist",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "loosens the teeth with a small hammer and pincers",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Grinning fountain square",
+    "Smile practice hall"
+   ],
+   "after": "The marble mayor grins just as widely, without a single tooth."
+  },
+  {
+   "name": "Lemonade stall",
+   "concept": "A small striped stall with a big glass jar of cold lemonade, a bowl of lemons and a row of cups.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "stirs in a strengthening powder and fills a cup for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "lets everyone rest in the shade and drink slowly",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Bandstand park",
+    "Smiling town gate"
+   ],
+   "after": "The glass jar is empty, and the cups lie upside down."
+  },
+  {
+   "name": "Townsfolk's clothes line",
+   "concept": "A clothes line between two posts, with the same flowery dress and the same blue suit hanging on it over and over.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "fits the clothes to everyone, so that the squad looks like townsfolk",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "dresses everyone up and teaches them the empty smile",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Behind the house fronts",
+    "Tulip gardens"
+   ],
+   "after": "The line is empty, with only the pegs left on it."
+  },
+  {
+   "name": "Sweet old lady with cakes",
+   "concept": "A sweet old lady in a rocking chair, holding out a plate of pink cakes with green poison smoke over them.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "names the poison aloud, and she throws the cakes away herself",
+     "Talk"
+    ],
+    [
+     "Roguery",
+     "tips the cakes into a bucket while she looks for her glasses",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Perfect parlour",
+    "Town bakery"
+   ],
+   "after": "She rocks grumpily with an empty plate on her knees, and the pink cakes lie in a waste bucket beside her.",
+   "classic": "sweet old lady with poisoned cakes"
+  },
+  {
+   "name": "Grinning guard dog",
+   "concept": "A huge grey dog with a silver collar and a grin full of sharp teeth, standing with its legs apart.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "teaches it to play with a stick",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "wrestles with it for a stick until it is tired and happy",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Smiling town gate",
+    "Collar shop"
+   ],
+   "after": "It lies there with its tongue out and a big chewed stick between its paws."
+  },
+  {
+   "name": "Neighbour with a whistle",
+   "concept": "A smiling woman with a silver collar and garden gloves beside a big rose pot, lifting a whistle because strangers are here.",
+   "kind": "person",
+   "skills": [
+    [
+     "Nature",
+     "shows her how to get the greenflies off her roses",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "asks her politely how she grows such lovely roses",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Tulip gardens",
+    "Identical houses"
+   ],
+   "after": "She bends happily over her rose pot, the whistle hanging from her neck."
+  },
+  {
+   "name": "Smile inspector",
+   "concept": "A big dragonkin man in a white uniform and a silver collar at a closed striped barrier, letting nobody pass without a perfect smile.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "paints a perfect smile on everyone's face",
+     "Work"
+    ],
+    [
+     "Leadership",
+     "inspects him like a general and finds a loose button, and he opens at once",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Smiling town gate",
+    "Identical houses",
+    "Smile practice hall"
+   ],
+   "after": "The barrier points straight up, and he salutes beside it with an empty smile."
+  }
+ ]
+}

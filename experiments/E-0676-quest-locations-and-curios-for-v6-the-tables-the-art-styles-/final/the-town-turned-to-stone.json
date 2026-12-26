@@ -1,0 +1,461 @@
+{
+ "location": "The town turned to stone",
+ "enemy": "Gargoyles",
+ "land": "Otherworld",
+ "rooms": [
+  {
+   "name": "Stone tree road",
+   "concept": "A road through a small wood where every tree, leaf and mushroom is grey stone, with the town walls behind it.",
+   "ground": "Pale hard earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stone guards' gate",
+   "concept": "An open town gate with a row of stone guards in front of it, their mouths open in a shout.",
+   "ground": "Dusty cobblestones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stone market square",
+   "concept": "A market square full of stone shoppers and sellers, who stopped in the middle of a step beside their stalls.",
+   "ground": "Clean square paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "market square"
+  },
+  {
+   "name": "Stone tavern",
+   "concept": "A tavern full of stone guests, who lift stone mugs and lean over stone cards at every table.",
+   "ground": "Dull grey floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stone washing street",
+   "concept": "A narrow street of crooked houses, where even the sheets and shirts on the lines are stiff grey stone.",
+   "ground": "Narrow uneven cobbles",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stone duck pond",
+   "concept": "A village pond turned to grey stone with all its little waves, with stone ducks, reeds and a stone fisherman.",
+   "ground": "A flat stone bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stone wedding",
+   "concept": "The front of a white church with a whole stone wedding party on its stairs, a cloud of stone doves above them.",
+   "ground": "Wide church paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stone stable",
+   "concept": "A long stable with stone horses looking out over every door, and hay that has turned to grey needles.",
+   "ground": "Straw-patterned stone",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Stone fountain park",
+   "concept": "A little park with beds of grey stone flowers and a fountain whose high jets of water have turned to stone.",
+   "ground": "Fine grey gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of covered mirrors",
+   "concept": "A dark, elegant hall with dozens of tall mirrors on its walls, each one covered with a black cloth.",
+   "ground": "Polished black tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of stone heroes",
+   "concept": "A grand green hall full of stone knights and heroes, who came with raised shields and never left again.",
+   "ground": "Green and white marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Snake queen's throne room",
+   "concept": "A round green throne room, with a giant face with snakes for hair carved into the wall above an empty throne.",
+   "ground": "Shining green marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Stone money changer",
+   "concept": "A stone man at a small table, both his stone hands spread over a heap of real gold coins.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "draws the coins out between his fingers with a thin knife",
+     "Work"
+    ],
+    [
+     "Mining",
+     "lifts the stone hands a little with iron wedges and sweeps the coins out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Stone market square",
+    "Stone tavern"
+   ],
+   "after": "The stone man still sits at his table, and there is nothing under his hands but bare wood."
+  },
+  {
+   "name": "Stone donkey with a box",
+   "concept": "A stubborn stone donkey with a small iron box on its back, held by straps that have turned to stone too.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "drips acid on the stone straps until they break",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "breaks the stone straps with a hammer and a cold chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Stone tree road",
+    "Stone stable"
+   ],
+   "after": "The stone donkey has nothing on its back but the pieces of two broken straps."
+  },
+  {
+   "name": "Half-stone man",
+   "concept": "A handsome man in hunter's clothes, turned to grey stone from his feet to his chest, yawning with boredom.",
+   "kind": "person",
+   "skills": [
+    [
+     "Magic",
+     "breaks the curse on his legs with a counter spell",
+     "Attack"
+    ],
+    [
+     "Spirit",
+     "prays until warm life runs back into the stone",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Stone guards' gate",
+    "Stone fountain park",
+    "Stone stable"
+   ],
+   "after": "He stands in a ring of stone crumbs, alive from head to foot, and dances on the spot.",
+   "classic": "person turned to stone"
+  },
+  {
+   "name": "Seller of stone people",
+   "concept": "A wolfkin woman in a merchant's fur coat, sitting on the step of a wooden pillory and tying a price tag to a stone dog.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "asks to buy the pillory too, if she will only show how it works",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at her until she puts her own head in it",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Stone market square",
+    "Stone wedding"
+   ],
+   "after": "She stands locked in the pillory by her neck and both wrists, with a sour face and the price tag on her ear.",
+   "classic": "pillory"
+  },
+  {
+   "name": "Table of snake skins",
+   "concept": "A dressing table with a silver mirror, hung all over with thin, shining little snake skins.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "rolls the thin skins up in soft cloth without tearing one",
+     "Work"
+    ],
+    [
+     "Survival",
+     "rubs the skins with salt and fat, so that they stay soft",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Hall of covered mirrors",
+    "Stone tavern"
+   ],
+   "after": "The dressing table is bare, with only its mirror and one silver comb left."
+  },
+  {
+   "name": "Stall with a stone seller",
+   "concept": "A market stall with rolls of bright red, blue and yellow silk, and a smiling seller of grey stone behind it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "picks out the rolls with the finest colours",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "rolls the silk on poles, so that it can be carried on two shoulders",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Stone market square",
+    "Stone washing street"
+   ],
+   "after": "The stone seller smiles behind a completely empty stall."
+  },
+  {
+   "name": "Stone bride's ring",
+   "concept": "A bride of grey stone, holding out her hand with a real diamond ring on its finger.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "winds a silk thread around the stone finger and slides the ring off over it",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "promises the sleeping bride to break the curse, and the ring comes loose",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Stone wedding",
+    "Stone fountain park"
+   ],
+   "after": "The stone bride holds out her hand, and there is no ring on it."
+  },
+  {
+   "name": "Last green tree",
+   "concept": "A small green tree full of golden pears, growing out of a heap of broken grey stone, the only living thing in town.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "picks the ripe pears for everyone and lays the leaves on their wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Cooking",
+     "cuts the pears up with honey, a big bowl for everyone",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Stone duck pond",
+    "Stone fountain park"
+   ],
+   "after": "The small tree has only green leaves left, with a few pear cores at its foot."
+  },
+  {
+   "name": "Rack of mirror shields",
+   "concept": "A wooden rack with four round shields, dusty but as smooth as mirrors under the dust.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "polishes them until they throw back every evil look, and gives them out",
+     "Work"
+    ],
+    [
+     "Melee",
+     "gives them out and shows everyone how to fight with a shield like that",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Hall of covered mirrors",
+    "Stone guards' gate"
+   ],
+   "after": "The rack is empty, with a grey polishing cloth hanging from it."
+  },
+  {
+   "name": "Cursed grey crystal",
+   "concept": "A tall grey crystal sending out cold grey light, with a ring of little birds around it, all turned to stone.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "drives a spell into it until it splits",
+     "Attack"
+    ],
+    [
+     "Ranged",
+     "splits it with one hard shot from outside its light",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Stone fountain park",
+    "Stone tree road"
+   ],
+   "after": "The crystal is split from top to bottom, and its grey light has gone out."
+  },
+  {
+   "name": "Stone night watchman",
+   "concept": "A stone night watchman with one living arm, swinging a loud wooden rattle to wake the whole street.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "relieves him of his watch and wishes him a good night",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "rubs his arm with numbing ointment until it sinks down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Stone washing street",
+    "Stone guards' gate",
+    "Stone tavern"
+   ],
+   "after": "His arm hangs down quietly, and the wooden rattle lies at his feet."
+  },
+  {
+   "name": "Medusa with a veil",
+   "concept": "A beautiful woman in green silk with living snakes for hair, sitting on a stone chair and slowly lifting the veil from her eyes.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "praises her stone people like a great lover of art, and she lowers the veil",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "tells her that the veil suits her far better than any crown",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Hall of covered mirrors",
+    "Stone duck pond"
+   ],
+   "after": "She sits there with a flattered smile, and the thick veil hangs down over her eyes again.",
+   "classic": "medusa"
+  },
+  {
+   "name": "Stone cows",
+   "concept": "Three stone cows standing side by side across the way, so close together that nobody can squeeze through.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pushes the middle cow out of the row with one shoulder",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "rolls the middle cow out of the row on round logs",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Stone tree road",
+    "Stone washing street",
+    "Stone duck pond"
+   ],
+   "after": "The stone cow in the middle has been moved forward, and there is a wide gap between the other two."
+  }
+ ]
+}

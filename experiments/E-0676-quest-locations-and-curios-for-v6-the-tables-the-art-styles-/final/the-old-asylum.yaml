@@ -1,0 +1,185 @@
+location: The old asylum
+enemy: Eldritch
+land: Stronghold
+rooms:
+- name: Asylum gate
+  concept: A high grey wall with iron spikes and a tall iron gate, the dark roofs of the asylum behind it.
+  ground: Wet gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Exercise yard
+  concept: A square yard between high walls with a few benches and one dead tree, and thick violet tentacles hanging in over the walls.
+  ground: Worn yellow grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Asylum entrance hall
+  concept: A cold entrance hall with a long desk, a board full of iron keys and a wide staircase behind a grille.
+  ground: Black and white tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Hospital ward
+  concept: A long white room with two rows of iron beds, and thin tentacles creeping in through the broken windows.
+  ground: Scrubbed floorboards
+  cover: indoors
+  holds: [fight, curio]
+  classic: hospital ward
+- name: Corridor of cells
+  concept: A long, narrow stone corridor of iron cell doors with small hatches, a dim lamp above each one.
+  ground: Cold grey flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Big padded room
+  concept: A big square room with walls of thick white cushions, scratched all over with drawings of tentacles.
+  ground: Firm white padding
+  cover: indoors
+  holds: [fight, curio]
+- name: Bath hall
+  concept: A green-tiled hall with a row of iron bathtubs that have wooden lids, and a tangle of pipes above.
+  ground: Wet green tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Steam laundry
+  concept: A warm brick room with three big copper boilers and long lines of white sheets hung up to dry.
+  ground: Damp red bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Patients' painting room
+  concept: A bright attic room full of easels, where every single picture shows the same huge purple eye.
+  ground: Paint-spotted floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Director's office
+  concept: A dark, rich office with a heavy desk, tall filing cupboards and shelves of strange things in glass jars.
+  ground: A worn red carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Operating theatre
+  concept: A round white hall with rows of wooden seats rising all around, and one big cold lamp over an iron table.
+  ground: Smooth white tiles
+  cover: indoors
+  holds: [fight, boss]
+- name: Broken east wing
+  concept: A great hall split open from the ground to the roof by one gigantic purple tentacle that has grown through it.
+  ground: Cracked marble tiles
+  cover: half covered
+  holds: [fight, boss]
+curios:
+- name: Lumpy mattress
+  concept: An iron bed with a fat, lumpy mattress, gold coins peeping out of a torn seam.
+  kind: thing
+  skills:
+  - [Tailoring, opens the seam and shakes all the coins out, Work]
+  - [Melee, slashes the mattress open from end to end, Attack]
+  holds: [gold]
+  rooms: [Hospital ward, Corridor of cells]
+  after: The mattress lies flat on the bed, wide open, with nothing in it but straw.
+- name: Box in a wheelchair
+  concept: An old wheelchair with a small locked box in it, strapped in tightly with three leather belts like a patient.
+  kind: thing
+  skills:
+  - [Roguery, picks the little locks on the belts, Work]
+  - [Smithing, snaps the buckles of the belts with pincers, Work]
+  holds: [loot box]
+  rooms: [Asylum entrance hall, Bath hall]
+  after: The belts hang open, and the wheelchair is empty.
+- name: Man without a memory
+  concept: A handsome elf man in a grey patient's shirt with a bandaged head, sitting on a stool and puzzling over the sword on his knees.
+  kind: person
+  skills:
+  - [Melee, "crosses blades with him, and his hands remember everything", Attack]
+  - [Lore, knows the crest on the sword and tells him who he is, Talk]
+  holds: [recruit]
+  rooms: [Exercise yard, Hospital ward]
+  after: He sits up straight on the stool with a proud smile and holds the sword up high.
+  classic: stranger who lost all memory
+- name: Quack doctor
+  concept: A smug man in a doctor's coat, sitting on a crate and filling medicine bottles from a bucket of dirty water.
+  kind: person
+  skills:
+  - [Doctor, "declares that he is very ill, and straps him into a straitjacket", Work]
+  - [Intimidation, roars at him until he puts the straitjacket on himself, Angry]
+  holds: [captive]
+  rooms: [Asylum gate, Asylum entrance hall]
+  after: He sits on the crate in a tight white straitjacket, his arms strapped around him and a big sulk on his face.
+  classic: quack doctor; straitjacket
+- name: Nightmare in a jar
+  concept: A big glass jar on an iron stand, with a small black nightmare of smoke, eyes and teeth whirling around in it.
+  kind: thing
+  skills:
+  - [Spirit, calms it with a prayer and draws it into a flask, Work]
+  - [Alchemy, draws it off into small bottles through a glass pipe, Work]
+  holds: [material]
+  rooms: ["Director's office", Corridor of cells]
+  after: The jar stands open on its stand, clear and empty.
+- name: Laundry cart
+  concept: A wicker laundry cart piled high with clean white sheets and folded nightshirts.
+  kind: thing
+  skills:
+  - [Tailoring, picks out the fine linen and folds it for the market, Work]
+  - [Doctor, tears the sheets into good bandages and rolls them up to sell, Work]
+  holds: [goods]
+  rooms: [Steam laundry, Bath hall]
+  after: The cart is empty except for one old sock.
+- name: Queen of the asylum
+  concept: A proud woman in a nightgown and a blanket for a cloak, sitting on a chair like a throne and wearing a real diamond crown.
+  kind: person
+  skills:
+  - [Artistry, makes her a paper crown so grand that she swaps at once, Work]
+  - [Negotiation, offers her a paper crown and two kingdoms for it, Talk]
+  holds: [valuable item]
+  rooms: [Big padded room, "Patients' painting room"]
+  after: She sits on her chair with great dignity, wearing a crown of folded paper.
+- name: Nurses' tea trolley
+  concept: A white trolley with a big steaming teapot, cups, a plate of buns and rolls of bandage.
+  kind: thing
+  skills:
+  - [Cooking, "warms the buns, butters them and pours tea for everyone", "Work, then all Rest"]
+  - [Nature, brews a healing herb tea and serves everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Steam laundry, Hospital ward]
+  after: The teapot is empty, the cups are used, and only crumbs are left on the plate.
+- name: Locked-up monster hunter
+  concept: A strong grey-haired woman in a patient's shirt, sitting beside a blackboard full of monsters that nobody believes in.
+  kind: person
+  skills:
+  - [Leadership, "tells her that she was right all along, and she explains every weak spot", Talk]
+  - [Artistry, "draws the monsters just as she describes them, with every weak spot", Work]
+  holds: [next fight easier]
+  rooms: ["Patients' painting room", Big padded room]
+  after: She points proudly at the blackboard, where every monster now has a red cross on its weak spot.
+- name: Lightning machine
+  concept: A machine of copper coils and glass balls, taller than a person, with blue lightning jumping out of it on all sides.
+  kind: thing
+  skills:
+  - [Crafting, pulls out the right wire, Work]
+  - [Magic, sends the lightning into the ground with a spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Director's office", Bath hall]
+  after: The machine stands there dark and still, without a single spark.
+- name: Night nurse with a whistle
+  concept: A stern nurse with three eyes, sitting on a chair with a silver whistle between her lips, ready to call the monsters.
+  kind: person
+  skills:
+  - [Nature, "gives her a bunch of fresh flowers, the first in years", Work]
+  - [Leadership, speaks like the new director and gives her the night off, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Corridor of cells, Big padded room, Hospital ward]
+  after: She leans back with a happy sigh, her shoes kicked off and the whistle hanging around her neck.
+- name: Chair with iron arms
+  concept: A doctor's chair with six iron arms around it, snapping with pincers, saws and needles.
+  kind: thing
+  skills:
+  - [Smithing, takes the bolts out of the arms one after the other, Work]
+  - [Ranged, "shoots at the big lever on its side, and the machine stops", Attack]
+  holds: ["danger: one injury"]
+  rooms: ["Director's office", Steam laundry, "Patients' painting room"]
+  after: All six arms hang down limp, and nothing moves.
+- name: Gate full of tentacles
+  concept: An iron gate between two brick posts, held shut by thick violet tentacles that are wound around its bars.
+  kind: thing
+  skills:
+  - [Cooking, rubs them with the hottest pepper sauce until they let go, Work]
+  - [Survival, holds a burning torch to them until they let go, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Asylum gate, Exercise yard, Corridor of cells]
+  after: The gate stands wide open, with no tentacles left on its bars.

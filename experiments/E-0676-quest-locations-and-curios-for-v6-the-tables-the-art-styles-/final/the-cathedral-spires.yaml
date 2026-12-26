@@ -1,0 +1,186 @@
+location: The cathedral spires
+enemy: Gargoyles
+land: Sanctum
+rooms:
+- name: Devils' doorway
+  concept: A deep pointed church doorway, with rows of little stone saints and devils climbing up its arches.
+  ground: Rain-dark paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Dark church
+  concept: A huge dark church with thick pillars, long rows of benches and patches of coloured light on the stone.
+  ground: Flat old gravestones
+  cover: indoors
+  holds: [fight, curio]
+  classic: church
+- name: Coloured window wall
+  concept: A wall made almost wholly of tall coloured windows, with knights, dragons and angels glowing in red and blue.
+  ground: Colour-splashed stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Great church clock
+  concept: A side hall with a golden clock as high as a house, with painted moons and little doors for wooden saints.
+  ground: Black and yellow tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Star chapel
+  concept: A tiny round chapel, painted midnight blue up to its roof, with hundreds of small candles burning along its wall.
+  ground: Blue glazed tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: High church gallery
+  concept: A narrow gallery high up in the church, with a row of small arches looking down into the darkness.
+  ground: Dusty narrow flagstones
+  cover: indoors
+  holds: [fight, curio]
+- name: Church attic
+  concept: A long dark attic under giant oak beams, with the round backs of the stone church roof rising like hills behind it.
+  ground: Rough thick planks
+  cover: indoors
+  holds: [fight, curio]
+- name: Great bell room
+  concept: A square tower room almost filled by one green bronze bell as big as a cottage.
+  ground: Bird-spotted boards
+  cover: indoors
+  holds: [fight, curio]
+  classic: bell tower
+- name: Flying arches
+  concept: A walk along the outside of the church, under a row of thin stone arches that lean against its wall like ribs.
+  ground: A long stone gutter walk
+  cover: outdoors
+  holds: [fight, curio]
+- name: Gargoyle carvers' platform
+  concept: A wooden platform high on a tower, with a treadwheel crane and a row of new gargoyles that have no faces yet.
+  ground: Planks and stone chips
+  cover: outdoors
+  holds: [fight, curio]
+- name: Between the spires
+  concept: A flat roof between two enormous pointed spires, with stone monsters on every ledge, up into the clouds.
+  ground: Grey lead plates
+  cover: outdoors
+  holds: [fight, boss]
+- name: Black gargoyle altar
+  concept: A golden altar wall as high as the church, with a giant black gargoyle spreading its wings above it.
+  ground: Smooth black marble
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Saint with a golden halo
+  concept: A stone saint on a base, with a big round halo of real gold behind his head.
+  kind: thing
+  skills:
+  - [Athletics, climbs up on his shoulders and lifts the halo off its hook, Work]
+  - [Crafting, unhooks the halo from below with two poles tied together, Work]
+  holds: [gold]
+  rooms: [Dark church, High church gallery]
+  after: The stone saint has no halo any more, only a small iron hook at the back of his head.
+- name: Hollow prayer book
+  concept: A prayer book as big as a table top, standing on a wooden eagle, its clasp locked and a box shut up in its pages.
+  kind: thing
+  skills:
+  - [Lore, "knows that no prayer is that long, and finds the hidden catch", Work]
+  - [Roguery, picks the lock of the clasp with a candle hook, Work]
+  holds: [loot box]
+  rooms: [Star chapel, Dark church]
+  after: The great book lies open on the eagle, with a deep square hole cut into its pages.
+- name: Woman in a gargoyle's arms
+  concept: A wolfkin warrior woman held tightly around the waist by a sleeping stone gargoyle, her feet dangling, very bored.
+  kind: person
+  skills:
+  - [Smithing, forces the stone arms apart with a long iron bar, Work]
+  - [Magic, makes the stone arms soft for a moment and opens them, Attack]
+  holds: [recruit]
+  rooms: [Flying arches, "Gargoyle carvers' platform"]
+  after: The gargoyle's stone arms stand wide open, and she sits on its knee, stretching and laughing.
+- name: Gargoyle keeper
+  concept: An orc woman in a grey church robe, lovingly brushing the teeth of a small stone gargoyle with a long brush.
+  kind: person
+  skills:
+  - [Survival, throws a rope loop around them both and pulls it tight, Work]
+  - [Intimidation, "roars at her to sit down, and ties her to her darling", Angry]
+  holds: [captive]
+  rooms: ["Gargoyle carvers' platform", "Devils' doorway"]
+  after: She sits back to back with the gargoyle, a rope wound around them both, her wrists tied and the brush in its mouth.
+- name: Silver organ pipes
+  concept: A tall wooden rack with nine silver organ pipes in it, from as long as an arm to twice as high as a person.
+  kind: thing
+  skills:
+  - [Artistry, blows into every pipe and takes those with the purest sound, Work]
+  - [Smithing, cuts the pure silver pipes into pieces that can be carried, Work]
+  holds: [material]
+  rooms: [Great church clock, High church gallery]
+  after: The rack is empty except for one small bent pipe.
+- name: Cart of song books
+  concept: A small wooden cart full of thick old song books with golden edges and torn leather backs.
+  kind: thing
+  skills:
+  - [Tailoring, "sews the torn backs together again, so that the books can be sold", Work]
+  - [Lore, knows the rare old songs and takes the books that collectors want, Work]
+  holds: [goods]
+  rooms: [Dark church, Church attic]
+  after: The cart is empty except for a few loose pages.
+- name: Three holy cups
+  concept: A small stone altar with three cups on it, one of gold, one of silver and one of plain wood, softly glowing.
+  kind: thing
+  skills:
+  - [Lore, "knows the legend, and takes the plain wooden one", Work]
+  - [Spirit, "feels which one is truly holy, and takes the plain wooden one", Work]
+  holds: [valuable item]
+  rooms: [Star chapel, Great church clock]
+  after: Only the golden and the silver cup are left on the stone altar.
+- name: Altar in golden light
+  concept: A small white altar with a kneeling bench, standing in a beam of warm golden light.
+  kind: thing
+  skills:
+  - [Spirit, "says a prayer, and the light closes everyone's wounds", "Work, then all Rest"]
+  - [Doctor, "binds everyone's wounds in the warm light, where they heal at once", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Star chapel, Coloured window wall]
+  after: The altar stands in plain grey shade, and the beam of light is gone.
+- name: Storm saint's banner
+  concept: A tall blue church banner on a standing pole, with a golden bolt of lightning on it that crackles softly.
+  kind: thing
+  skills:
+  - [Tailoring, "cuts it into armbands for everyone, for gargoyles fear lightning", Work]
+  - [Nature, "wakes the storm in it, and everyone ties a strip of it to a weapon", Work]
+  holds: [next fight easier]
+  rooms: ["Devils' doorway", Flying arches]
+  after: The pole stands bare, with only a few blue threads at its top.
+- name: Glowing incense burner
+  concept: A silver incense burner as big as a barrel, hanging in an iron frame, red-hot coals and sparks bursting out of its holes.
+  kind: thing
+  skills:
+  - [Alchemy, throws in a powder that smothers the coals, Work]
+  - [Cooking, "shuts its air holes one by one, as with a hot oven", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Coloured window wall, Star chapel]
+  after: The incense burner hangs there cold and dark, without a single spark.
+- name: Screaming crow
+  concept: A crow as big as a goose on a stone cross, screaming at the squad with its beak wide open.
+  kind: animal
+  skills:
+  - [Cooking, boils up some sugar and throws it a lump of sticky toffee, Work]
+  - [Animal Handling, lets it steal a lump of sticky toffee out of an open hand, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Great bell room, Flying arches, Church attic]
+  after: It sits on the cross in silence, a big lump of toffee sticking its beak together.
+  classic: crow that screams
+- name: Waking gargoyle
+  concept: A horned stone gargoyle on its base, the stone cracking off one living claw, its eyes glowing yellow.
+  kind: thing
+  skills:
+  - [Spirit, sends it back to sleep with a holy light, Attack]
+  - [Melee, hits it between the eyes before it is fully awake, Attack]
+  holds: ["danger: one injury"]
+  rooms: [Church attic, "Gargoyle carvers' platform", Great bell room]
+  after: It crouches on its base, all grey stone again, its eyes dark and its claw stiff.
+  classic: gargoyle that wakes
+- name: Angel in the doorway
+  concept: A stone angel kneeling in an open archway, her great wings spread across it like a closed gate.
+  kind: person
+  skills:
+  - [Artistry, "sings her an old hymn, and she folds her wings to listen", Work]
+  - [Negotiation, "asks her politely for leave to pass, which nobody has ever done", Talk]
+  holds: ["danger: the quest ends"]
+  rooms: ["Devils' doorway", Great church clock, Coloured window wall]
+  after: The angel's wings are folded on her back, and the way beside her through the arch is open.
