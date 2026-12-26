@@ -4,7 +4,7 @@ The upright woodblock strip between a picture and its paper: one ornament a buil
 
 ![A sheet as it was drawn, and its six strips cut and coloured, tiers I to VI](../img/concept-art/paper/wood-carvings-sheet-and-strips.jpg)
 
-**What exists:** all 53 buildings: 50 in [E-0678](../../experiments/E-0678-the-inside-building-screens-in-the-paper-frame-the-tavern-fi/README.md) (`strips.py` says what each shows; shown to the designer, not accepted yet), the farm and smithy in E-0675, the Embassy in E-0673 (accepted). A person's and a relic's strips are a set of their own: [art-on-paper.md](art-on-paper.md), "A list of people or relics". Everything below is *Claude's* working method, but for the rules with a point number.
+**What exists:** all 53 buildings: 50 in [E-0678](../../experiments/E-0678-the-inside-building-screens-in-the-paper-frame-the-tavern-fi/README.md) (`strips.py` says what each shows), the farm and smithy in E-0675, the Embassy in E-0673. All accepted (D-1103 point 2736: "the wood carvings look good"); saved in `docs/img/concept-art/building-strips/`, a file a building, its six colours side by side. A person's and a relic's strips are a set of their own: [art-on-paper.md](art-on-paper.md), "A list of people or relics". Everything below is *Claude's* working method, but for the rules with a point number.
 
 ## Rules
 
@@ -54,7 +54,7 @@ In E-0678's folder:
 3. `./draw.sh sheet-N 1536x1024 ../../docs/img/concept-art/merc/strips/strip-merc.webp`, four at once at most.
 4. `python3 cut.py N`: finds the strips, cuts each to one repeat, melts the join, makes the six colours: `raw/strips/<key>-t1..6.webp`, 112 px wide. It stops if it does not find as many strips as asked for: then draw the sheet again.
 5. `python3 looks.py N`: `raw/look/small-N.png` (the size on screen, doubled) and `seam-N.png` (the join, at half height).
-6. `python3 carvings.py`: the page of them all, `raw/page/carvings.html`.
+6. `python3 carvings.py`: the page of them all, `raw/page/carvings.html`. An accepted one goes to `docs/img/concept-art/building-strips/<key>.webp` (672 wide, the six colours side by side).
 
 On a screen: `background-size: 56px auto`, repeating downward, a soft shadow at both sides.
 
