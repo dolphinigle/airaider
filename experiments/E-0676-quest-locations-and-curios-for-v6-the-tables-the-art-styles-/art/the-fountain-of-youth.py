@@ -15,7 +15,7 @@ R = {
 }
 C = {
 "Rich old lady": ("A very old lady in furs, bent on a folding chair. She holds out an empty cup, a heap of gold coins shining in her lap.", "She sits up straight with rosy cheeks, drinking from the cup, her lap empty of gold.", None),
-"Basin of false teeth": ("A marble basin with a small treasure box in it, its lock of gold. A heap of old false teeth snaps wildly all around the box.", "The false teeth lie still in the marble basin, with an empty gap between them.", .9),
+"Basin of false teeth": ("A marble basin with a small treasure box in it, its lock of gold. A heap of old false teeth snaps wildly all around the box.", "Only the false teeth lie still in the marble basin, the box gone.", .9),
 "Old champion": ("A strong old man with a white beard and a golden champion's belt, sitting bent over a full cup of glowing water. He looks at it doubtfully.", "He stands tall and laughs, his hands on his golden belt, the cup empty at his feet.", None),
 "Man with false beard": ("A sly man in a doctor's coat beside a table of little bottles, holding one up for sale. His long white false beard hangs half off his chin.", "He kneels beside his table with a sour face, his wrists tied together with his own long false beard.", None),
 "Crust of glowing salt": ("A broken marble bowl on a stone foot, thickly crusted with glowing blue salt crystals.", "The broken bowl is plain white marble, without any glow.", 1.0),
