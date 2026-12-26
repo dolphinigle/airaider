@@ -87,6 +87,18 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **Round 16 (point 2698):** the season's mural behind Week 14 (`prompts/seasons.txt`, `raw/pics/seasons.png`: autumn, winter, spring, summer from top to bottom; `join7.py` `week()`), the raid "2 WK".
 
+**Round 17:** the icon maker's nine marks (E-0670 `raw/marks/`, accepted, point 2700) set on the pennants: E-0675 `mock/parts.py` takes the drawn mark off the cloth (`bare`) and sets the crisp one in its place at twice the shown size (`stamp`); the boxes are in `mock/assets.py` (`MARKS`). The round emblems on the wagons follow `where.json`.
+
+**Round 18 (point 2705):** the leaf again (`join7.py` `leaf()`; the murals stay in `raw/pics/seasons.png`, unused), "WK" smaller and close to its number.
+
+**Round 19 (point 2706):** the designer's busy week in `join7.py` (`w-bar-full`): at full size 4 px between things, so a full bar's numbers go one size down together (`size`), then 10 px.
+
+**Round 20 (point 2707):** the one-colour marks refused; `marks.py` lifts the full-colour marks off E-0670's first round emblems (`f-*`) and recolours their discs -> `raw/marks/mark-ID.webp`, `emblem-ID.webp`; pennants, wagons' seals and the page use them.
+
+**Round 21 (point 2709):** all nine marks go to the icon maker, drawn in full colour, the orcs with a new idea (`emblems-job.md`); `marks.py`'s cut-outs stand in until then.
+
+**Round 22 (point 2711):** `join7.py` `prestige()` and `gauge()`: the bar to the next reward; manpower before Morale. `orc-1` (Codex, 1254 px): four ideas for the orcs' mark, on the page (`raw/look/orcs.png`), cut out in `raw/marks/orc-1..4.webp`.
+
 **The wagon picture:** accepted and saved into the event set as `n0148-1.png` (point 2606; 3 tries, $0.13).
 
 ## Verdict

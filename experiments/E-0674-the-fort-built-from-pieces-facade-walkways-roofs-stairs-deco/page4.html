@@ -14,7 +14,7 @@ table{border-collapse:collapse;width:100%;background:var(--card);font-size:15px}
 .kit{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}img{max-width:100%}.pic{border-radius:8px;border:1px solid var(--line);display:block;width:100%}.kit figure{margin:0;background:#8b8f94;border-radius:8px;padding:10px;color:#fff;font-size:14px;display:flex;flex-direction:column;justify-content:space-between}.kit canvas{width:100%;height:130px;object-fit:contain}.kit figcaption{margin-top:6px}
 .small{color:var(--soft);font-size:14px}input[type=range]{width:170px}ol li,ul li{margin:4px 0;max-width:85ch}
 </style></head><body><main>
-<h1>The fort, built from pieces</h1><p class="small">Tier 1. New: steep stairs in three designs, standing in front of the walls so the rooms stay open; and most walls are bare or lightly cracked, with a dressed one now and then. Only the five-column roof is new, the other roofs are old.</p>
+<h1>The fort, built from pieces</h1><p class="small">Tier 1. New: every roof is drawn in the hand of the big one, twelve designs in all: one for each width from one to five columns, four that lean on a taller tower, and three that sit between two. Try the shapes, or add and remove rooms. Also new: smoke, lit roof windows, drifting petals, deeper shade under the eaves and in the rock.</p>
 <nav role="tablist"><button data-t="demo" aria-selected="true">The fort</button><button data-t="art">Concept art</button><button data-t="how">How it works</button><button data-t="kit">The pieces</button></nav>
 <section id="demo">
 <div id="sets" hidden></div><p id="note" hidden></p>
@@ -45,13 +45,15 @@ let items=[];const UNK=new Set();
 function piece(l,k,x,y,o={}){const p=K[k];if(!p){UNK.add(k);return}const G=S/784,tall=/^stair/.test(k)?G:1,s=(o.s||1)*tall,z=o.full===2?RW/1280:o.full?W/1280:o.q||1,w=p[0]*s*z,up=RH-720,long=LONG.test(k)?up*(o.s||1):0,h=p[1]*s*(o.t||1)*(k==='pit-l'||k==='pit-r'?G:1)+long;if(TOPS.test(k))y-=up;y-=long;items.push({l,u:'k/'+k+'.webp',x:x-(o.flip?w-p[2]*s*z:p[2]*s*z),y:y-p[3]*s*(o.t||1),w,h,flip:o.flip,long,...o.x})}
 // ---- the fort's outline decides every roof, end and edge ----
 const gtop=c=>top_(c),roofs=()=>{const o=[];for(let a=0;a<N;){const f=gtop(a);if(f<0){a++;continue}let b=a;while(b+1<N&&gtop(b+1)===f)b++;const l=gtop(a-1)>f,r=gtop(b+1)>f,n=b-a+1,put=(k,m,c,fl)=>o.push({k,m,c,fl,f,l:l&&c===a,r:r&&c+m-1===b});
-  if(l&&r){if(n>3){put('flat',n-3,a);put('flat',3,b-2)}else put('flat',n,a)}
+  if(l&&r&&K['vale-'+n])put('vale',n,a);
+  else if(l!==r&&K['slope-'+n])put('slope',n,a,r);
+  else if(l&&r){if(n>3){put('flat',n-3,a);put('flat',3,b-2)}else put('flat',n,a)}
   else if(l||r){const m=Math.min(3,n);put('lean',m,l?a:b-m+1,r);if(n>3)put('flat',n-3,l?a+3:a)}
   else if(K['crown-'+n])put('crown',n,a);
   else if(n>3){const m=n===4?2:3;put('flat',1,a);put('gable',m,a+1);put('flat',1,b)}else put('gable',n,a);
   a=b+1}return o};
 const WU=[[0,12,4,5,13,0],[13,2,0,12,3,14],[0,12,10,0,11,13],[14,0,7,13,0,1]],WD=[[6,2,7,0,5,0],[0,7,0,4,6,8],[7,0,3,6,0,1]];   // one wall everywhere: 0 bare and 12-14 (below 6-8) a few cracks are common, two in three; the dressed ones are rare; bare behind a stair
-function layout(){items=[];const cells=Object.keys(FORT).map(k=>k.split(',').map(Number)),fs=[...new Set(cells.map(c=>c[1]))].sort((a,b)=>b-a),ST=stairsNow(fs),plain=(c,f)=>ST.some(q=>q[0]===f&&q[1]===c);
+function layout(){items=[];const cells=Object.keys(FORT).map(k=>k.split(',').map(Number)),fs=[...new Set(cells.map(c=>c[1]))].sort((a,b)=>b-a),ST=stairsNow(fs),CL=cloths(),plain=(c,f)=>ST.some(q=>q[0]===f&&q[1]===c)||CL.some(q=>q[1]===f&&q[0]===c);
  for(const f of fs){const F=-f*S,dn=f<0;
   for(let c=0;c<N;c++){if(!has(c,f))continue;const r=at(c,f),x=c*W,xr=x+GP/2,dc=(T?D.tall:D).cells[c+','+f];
    items.push({l:'rooms',u:roomPic(r),x:xr,y:F-RH,w:RW,h:RH,cell:[c,f],mir:dc.mir});
@@ -65,16 +67,24 @@ function layout(){items=[];const cells=Object.keys(FORT).map(k=>k.split(',').map
    if(a&&b){for(const s of [-1,1])piece('rail','wrap-'+(1+c%2),x+s*91,F+34,{s:.62});continue}
    end(x,f,F,b?-1:1,top_(b?c-1:c),f===top_(b?c:c-1))}
  }
- const RS=roofs(),rank={flat:0,lean:1,gable:2,crown:2};for(const [x,f] of spots2(RS))piece('roof','poles',x,-f*S-RH-190,{s:1.15});
- for(const r of RS)if(r.m===2&&r.k!=='flat'&&r.k!=='crown'||r.k==='lean'&&r.m===3){const d=r.k==='gable'?1.42*W:.62*W,x=(r.fl?r.c+r.m:r.c)*W+(r.fl?-d:d);piece('roof','chimney',x,-r.f*S-RH+line(r.k+'-'+r.m,d/q0)*q0+105,{s:.8})}
- RS.sort((a,b)=>a.f-b.f||rank[a.k]-rank[b.k]);for(const r of RS)piece('roof',(r.k==='crown'?'':'r-')+`${r.k}-${r.m}`,(r.c+(r.fl?r.m:0))*W+(r.k==='lean'?(r.fl?26:-26):0),-r.f*S-RH,{s:q0,flip:r.fl,x:{clip:[r.l?r.c*W+36:-1e5,r.r?(r.c+r.m)*W-36:1e5]}});
- for(const r of RS){if(r.l)lash(r.c*W,r);if(r.r)lash((r.c+r.m)*W,r);if(r.k!=='flat'&&r.k!=='crown')for(const [q,x] of [[r.l,r.c*W],[r.r,(r.c+r.m)*W]])if(!q)piece('ends','wrap-1',x,-r.f*S-RH+34,{s:1.15})}
+ const RS=roofs(),rank={flat:0,vale:0,lean:1,slope:1,gable:2,crown:2},NEW=r=>/crown|slope|vale/.test(r.k);for(const [x,f] of spots2(RS))piece('roof','poles',x,-f*S-RH-190,{s:1.15});
+ for(const r of RS)if(!NEW(r)&&(r.m===2&&r.k!=='flat'||r.k==='lean'&&r.m===3)){const d=r.k==='gable'?1.42*W:.62*W,x=(r.fl?r.c+r.m:r.c)*W+(r.fl?-d:d);piece('roof','chimney',x,-r.f*S-RH+line(r.k+'-'+r.m,d/q0)*q0+105,{s:.8})}
+ RS.sort((a,b)=>a.f-b.f||rank[a.k]-rank[b.k]);for(const r of RS)piece('roof',(NEW(r)?'':'r-')+`${r.k}-${r.m}`,(r.c+(r.fl?r.m:0))*W+(r.k==='lean'?(r.fl?26:-26):0),-r.f*S-RH,{s:q0,flip:r.fl,x:{clip:[r.l?r.c*W+(NEW(r)?GP/2-8:36):-1e5,r.r?(r.c+r.m)*W-(NEW(r)?GP/2-8:36):1e5],meet:NEW(r)?[r.l?r.c*W+GP/2-8:0,r.r?(r.c+r.m)*W-GP/2+8:0]:0}});
+ for(const r of RS){if(NEW(r))continue;if(r.l)lash(r.c*W,r);if(r.r)lash((r.c+r.m)*W,r);if(r.k!=='flat')for(const [q,x] of [[r.l,r.c*W],[r.r,(r.c+r.m)*W]])if(!q)piece('ends','wrap-1',x,-r.f*S-RH+34,{s:1.15})}
  earth();
  for(const [f,x,fl] of ST)piece('stairs','stair-'+stairKind,x*W,-f*S-14,{flip:fl,x:{drag:'s'}}),piece('rail','newel',x*W+(fl?-1:1)*222*S/784,-(f+1)*S-2,{s:.5});
  decor.forEach((d,i)=>{if(has(Math.floor(d[2]),d[1]))piece('decor','decor-'+d[0],d[2]*W,-d[1]*S-2,{s:d[3]*1.2,x:{dec:i}})});
  lamps=[];for(const k of Object.keys(FORT)){const [c,f]=k.split(',').map(Number),x=(c+((c+f+20)%2?.2:.8))*W,y=-f*S-RH+34;piece('hang','lamp-'+Math.floor(rnd(c,f,11)*5),x,y,{s:.52});lamps.push([x,y+100])}
- banners(RS);outside();stamp++;dirty=true}
-const crowned=(x,s)=>roofs().some(r=>r.k==='crown'&&(s<0?r.c:r.c+r.m)*W===x);
+ banners();alive(RS);outside();stamp++;dirty=true}
+// what lives on each roof, in the roof's own units: [chimney tops], [lit windows, how wide the glow]
+const ALIVE={'crown-1':[[],[[720,-330,420]]],'crown-2':[[[2410,-726]],[[960,-330,420],[2060,-170,210]]],'crown-3':[[],[[2160,-330,440],[560,-160,200],[3760,-160,200]]],'crown-4':[[[4845,-793]],[[1180,-310,400],[4580,-310,400],[2880,-600,220],[2880,-150,190]]],'crown-5':[[[5180,-1072]],[[3600,-330,520],[1180,-160,190],[1900,-160,190],[5300,-160,190],[6020,-160,190]]],'slope-1':[[],[[700,-170,240]]],'slope-2':[[[2140,-657]],[[1660,-230,300],[620,-160,200]]],'slope-3':[[[780,-700]],[[2560,-290,360],[560,-160,190],[1240,-160,190],[3740,-160,190]]],'slope-4':[[[1580,-688]],[[2880,-290,400],[640,-160,190],[1300,-160,190],[4480,-160,190]]],'vale-1':[[],[[720,-170,240]]],'vale-2':[[[1440,-773]],[[760,-170,210],[2120,-170,210]]],'vale-3':[[[3130,-793]],[[2160,-250,320],[640,-160,200],[3680,-160,200]]]};
+let SMOKE=[],WIN=[],life=true,PUFF,PETAL;
+function alive(RS){SMOKE=[];WIN=[];for(const r of RS){const A=ALIVE[r.k+'-'+r.m];if(!A)continue;const at=(x,y)=>[(r.fl?(r.c+r.m)*W-x*q0:r.c*W+x*q0),-r.f*S-RH+y*q0];for(const [x,y] of A[0])SMOKE.push(at(x,y));for(const [x,y,R] of A[1])WIN.push([...at(x,y),R*q0])}}
+function smoke(t){if(!PUFF){PUFF=canvas(128,128);const q=PUFF.getContext('2d');for(const [x,y,R,a,k] of [[68,72,54,.6,'168,160,184'],[62,62,50,.6,'232,226,232'],[44,56,34,.6,'252,248,244'],[84,52,36,.6,'252,248,244'],[60,38,32,.6,'255,252,248']]){const G=q.createRadialGradient(x,y,2,x,y,R);G.addColorStop(0,`rgba(${k},${a})`);G.addColorStop(.6,`rgba(${k},${a*.6})`);G.addColorStop(1,`rgba(${k},0)`);q.fillStyle=G;q.fillRect(0,0,128,128)}}
+ SMOKE.forEach(([x,y],i)=>{for(let k=0;k<9;k++){const p=(t/9000+k/9+i*.37)%1,R=(60+210*p)*Math.max(1,.22/Z),a=Math.min(1,p*7)*Math.pow(1-p,.7);g.save();g.globalAlpha=a;g.translate(x+Math.sin(p*5+k*1.7)*34*p*2+330*p*p,y-14-620*p);g.rotate(k*1.3+p);g.drawImage(PUFF,-R,-R,2*R,2*R);g.restore()}})}
+function petals(t,x0,x1,y0,y1){if(!PETAL){PETAL=canvas(32,32);const q=PETAL.getContext('2d');q.fillStyle='#f7b7cb';q.beginPath();q.moveTo(16,3);q.bezierCurveTo(29,8,27,24,16,29);q.bezierCurveTo(5,24,3,8,16,3);q.fill();q.fillStyle='rgba(255,240,244,.75)';q.beginPath();q.ellipse(13,13,4,8,.4,0,7);q.fill()}
+ const w=x1-x0+400,top=y0-200,low=Math.min(y1,40);if(low<=top)return;for(let i=0;i<16;i++){const v=.7+.6*rnd(i,3,5),p=(t/26000*v+rnd(i,7,1))%1,x=x0-200+((rnd(i,1,9)*w+p*1500+Math.sin(p*22+i)*70)%w),y=top+p*(low-top),z=(.55+.6*rnd(i,9,2))*Math.max(1,.32/Z);g.save();g.globalAlpha=Math.min(1,(1-p)*8)*.9;g.translate(x,y);g.rotate(p*18+i);g.scale(z,z*(.35+.65*Math.abs(Math.sin(p*15+i))));g.drawImage(PETAL,-16,-16);g.restore()}}
+const crowned=(x,s)=>roofs().some(r=>/crown|slope/.test(r.k)&&(s<0?r.c:r.c+r.m)*W===x);
 const LINE=/*LINE*/{},line=(k,x)=>{const L=LINE[k];for(let i=0;i<L.length-1;i++)if(x<=L[i+1][0])return L[i][1]+(L[i+1][1]-L[i][1])*(x-L[i][0])/(L[i+1][0]-L[i][0]);return 0};
 const lash=(x,r)=>{const y=r.k==='flat'?-30:-({1:430,2:560,3:640}[r.m])*q0+40;piece('ends','wrap-1',x,-r.f*S-RH+y,{s:1.1})};
 // one end of a storey: open air down to the ground, a lower roof right beside it, air above a roof, or rock
@@ -83,7 +93,7 @@ function end(x,f,F,s,nt,last){const fl=s>0;
  if(nt<0){piece('facade','side-post',x,F,{flip:fl});if(last&&!crowned(x,s))piece('roof','side-top',x,F-RH,{flip:fl});if(f)piece('walk','side-joint',x,F,{flip:fl});else{piece('walk','curb-end',x+s*36,F,{flip:fl});piece('walk','side-foot',x,F-16,{flip:fl});piece('ends','tuft',x+s*232,F+88,{flip:fl,s:1.1});piece('yard','tuft',x+s*150,F-4,{flip:!fl,s:1.25})}}
  else if(f>nt+1){piece('walk','stub',x+s*38,F,{flip:fl});piece('rail','wrap-1',x,F+34,{s:1.05})}
  else piece('rail','wrap-1',x,F+34,{s:1.05});
- if(last&&nt>=0&&f>nt)piece('roof','finial',x,F-RH+20,{});
+ if(last&&nt>=0&&f>nt&&!crowned(x,s))piece('roof','finial',x,F-RH+20,{});
  piece('rail','newel',x-s*62,F-2,{s:.56})}
 function earth(){const E=[];
  for(let c=0;c<=N;c++)for(const s of [-1,1]){const me=s<0?c:c-1,nb=s<0?c-1:c;let hi=null;
@@ -96,9 +106,9 @@ function earth(){const E=[];
 const SP=/*STAIRX*/{};
 function stairsNow(fs){const o=[];for(const f of fs){if(!fs.includes(f+1))continue;const ok=x=>{const a=Math.floor(x-.14),b=Math.floor(x+.14);return[a,b].every(c=>has(c,f)&&has(c,f+1))},w=(SP[f]||[]).filter(ok);if(!w.length){for(let c=1;c<N&&!w.length;c++)if(ok(c))w.push(c);for(let c=0;c<N&&!w.length;c++)if(ok(c+.78))w.push(c+.78)}w.forEach((x,i)=>o.push([f,x,(f+i+20)%2]))}return o}
 const spots2=RS=>{const F=RS.filter(r=>r.k==='flat');return F.length>1?[F[0],F[F.length-1]].map(r=>[(r.c+r.m/2)*W,r.f]):F.length&&F[0].m>1?[.5,F[0].m-.5].map(d=>[(F[0].c+d)*W,F[0].f]):[]};   // the banner hangs on two bays only
-function banners(RS){const P=spots2(RS),hi=Math.max(...RS.map(r=>r.f)),g=RS.find(r=>r.f===hi&&(r.k==='gable'||r.k==='crown'));if(!P.length&&g&&g.k==='crown'&&g.m>3){for(const x of [g.c+1,g.c+g.m-1])piece('hang','cloth',x*W,-hi*S-RH+190,{s:1});P.done=1}
- for(const [x,f] of P)piece('hang','cloth',x,-f*S-RH-190,{s:1.15});
- if(!P.length&&!P.done&&g&&hi>0)for(const x of [g.c,g.c+g.m])if(top_(x===g.c?x-1:x)>=0)piece('hang','cloth',x*W,-hi*S-RH+130,{s:1});
+// the blue banner hangs on two walls of the highest hall: on its inner walls, or beside a narrow tower where no lower roof crowds it
+function cloths(){const RS=roofs();if(!RS.length)return[];const hi=Math.max(...RS.map(r=>r.f)),g=RS.find(r=>r.f===hi);if(!hi||g.k!=='crown')return[];const free=x=>top_(x===g.c?x-1:x)<hi-1;return(g.m===1?[g.c,g.c+1].filter(free):g.m===2?[g.c+1]:[g.c+1,g.c+g.m-1]).map(x=>[x,hi])}
+function banners(){for(const [x,f] of cloths())piece('hang','cloth',x*W,-f*S-RH+(roofs().find(r=>r.f===f).m===1?130:190),{s:1});
  for(let c=0;c<N;c++)if(at(c,0)==='gate'){piece('hang','flag',c*W+150,-34,{s:.72});piece('hang','flag',(c+1)*W-150,-34,{s:.72,flip:1})}}
 function outside(){let a=N,b=-1;for(let c=0;c<N;c++)if(has(c,0)){a=Math.min(a,c);b=Math.max(b,c)}if(b<0)return;const L=a*W,R=(b+1)*W,p=(n,x,s,fl)=>piece('yard',n,x,22,{s,flip:fl});
  p('pal-wide',L-560,1);p('pal-wide',L-1300,1,1);p('bush',L-1660,1.15);p('clump',L-300,.62);p('fence',L-1960,1);p('fence',L-2520,1);
@@ -118,7 +128,7 @@ function draw(t){const dp=Math.min(devicePixelRatio||1,2),w=cv.clientWidth,h=cv.
  g.setTransform(dp,0,0,dp,0,0);g.imageSmoothingQuality='high';const vx=w/2/Z,vy=h/2/Z,x0=X-vx,x1=X+vx,y0=Y-vy,y1=Y+vy;
  if(TEST){g.fillStyle='#ff00ff';g.fillRect(0,0,w,h)}const sky=g.createLinearGradient(0,0,0,h);sky.addColorStop(0,'#5fb2ee');sky.addColorStop(1,'#c9e8f8');if(!TEST){g.fillStyle=sky;g.fillRect(0,0,w,h)}
  g.save();g.translate(w/2,h/2);g.scale(Z,Z);g.translate(-X,-Y);
- if(TEST)for(const k in FORT){const [c,f]=k.split(',').map(Number);g.fillStyle='#777';g.fillRect(c*W+GP/2,-f*S-RH,RW,RH)}if(on.land&&!TEST){const L=im('k/land.webp'),px=(X-N*W/2)*.12,py=(Y+700)*.06,lw=13400,lh=lw*L.naturalHeight/(L.naturalWidth||1);if(L.naturalWidth)g.drawImage(L,N*W/2-lw/2+px,70-lh+Math.max(0,py),lw,lh);if(depth){g.fillStyle=`rgba(214,232,246,${.3})`;g.fillRect(N*W/2-lw/2+px,70-lh+Math.max(0,py),lw,lh)}}
+ if(TEST)for(const k in FORT){const [c,f]=k.split(',').map(Number);g.fillStyle='#777';g.fillRect(c*W+GP/2,-f*S-RH,RW,RH)}if(on.land&&!TEST){const L=im('k/land.webp'),px=(X-N*W/2)*.12,py=(Y+700)*.06,lw=13400,lh=lw*L.naturalHeight/(L.naturalWidth||1);if(L.naturalWidth)g.drawImage(L,N*W/2-lw/2+px,70-lh+Math.max(0,py),lw,lh);if(depth){g.fillStyle=`rgba(214,232,246,${.42})`;g.fillRect(N*W/2-lw/2+px,70-lh+Math.max(0,py),lw,lh)}}
  const ground=()=>{const G=im('k/ground3.webp');if(G.naturalWidth)g.drawImage(mip(G,14400*Z*dp),N*W/2-7200,-160,14400,3860)};
  const SH=depth?44:24,PY=Math.max(-22,Math.min(22,(Y+S)*.012));const tick=Math.floor(t/600),order=LAY.map(l=>l[0]);
  for(const l of order){if(!on[l])continue;
@@ -132,11 +142,13 @@ function draw(t){const dp=Math.min(devicePixelRatio||1,2),w=cv.clientWidth,h=cv.
    if(l==='rooms'){g.beginPath();g.rect(o.x+ox,o.y+oy,o.w,o.h);g.clip();g.drawImage(Q(cellOf(o,i)),o.x-48+ox+px,o.y-27+oy+(depth&&!apart?PY:0),o.w+96,o.h+54)}
    else if(l==='stairs'&&!apart&&depth){const b=cast(o,i);for(const [dx,dy,al] of [[30,22,.62],[10,8,.5]]){g.save();g.globalAlpha=al;if(o.flip){g.translate(o.x+o.w+dx,o.y+dy);g.scale(-1,1)}else g.translate(o.x+dx,o.y+dy);g.drawImage(b,-80,-80,o.w+160,o.h+160);g.restore()}if(o.flip){g.translate(o.x+o.w,o.y);g.scale(-1,1);D3(i,0,0)}else D3(i,o.x,o.y)}
    else if(o.flip){g.translate(o.x+o.w+ox,o.y+oy);g.scale(-1,1);D3(i,0,0)}
-   else D3(i,o.x+ox+px,o.y+oy);g.restore()}
-  if(l==='land')ground();if(l==='facade'&&depth&&!apart&&on.facade)contact();
-  if(l==='hang'&&!apart)glow(170,.55);
+   else D3(i,o.x+ox+px,o.y+oy);g.restore();if(o.meet&&depth&&!apart&&!TEST)meet(o,i)}
+  if(l==='land'){ground();if(depth&&!TEST){const G=g.createLinearGradient(0,250,0,2700);G.addColorStop(0,'rgba(34,16,40,0)');G.addColorStop(1,'rgba(34,16,40,.5)');g.fillStyle=G;g.fillRect(N*W/2-7200,250,14400,3460)}}if(l==='facade'&&depth&&!apart&&on.facade)contact();
+  if(l==='roof'&&!apart&&life&&!TEST){g.save();g.globalCompositeOperation='screen';for(const [x,y,R] of WIN)pool(g,x,y,R,.4);g.restore();smoke(t)}
+  if(l==='hang'&&!apart)glow(190,.7);
   if(l==='walkers')for(const q of walkers){const span=q.b-q.a,p=((t-T0)/1000*q.v/span+q.t*2)%2,back=p>1,x=q.a+span*(back?2-p:p),s=P.sprites[q.sp],z=(set==='before'?346:432)/(185*s.c);shadow(x+ox,-q.f*S-12+oy,100);sprite(q.sp,Math.floor(t/260),x+ox,-q.f*S-10+oy,z,back)}
  }
+ if(life&&!apart&&!TEST)petals(t,x0,x1,y0,y1);
  if(seams){g.lineWidth=3/Z;for(const [c,f] of Object.keys(FORT).map(k=>k.split(',').map(Number))){g.strokeStyle='#ff2d55';g.strokeRect(c*W,-f*S-RH,W,S)}}
  if(build)for(const b of spots()){g.fillStyle=b.add?'rgba(47,85,151,.92)':'rgba(160,45,35,.92)';g.beginPath();g.arc(b.x,b.y,30/Z,0,7);g.fill();g.fillStyle='#fff';g.font=`bold ${38/Z}px system-ui`;g.textAlign='center';g.textBaseline='middle';g.fillText(b.add?'+':'−',b.x,b.y+2/Z)}
  g.restore()}
@@ -147,13 +159,16 @@ let GL;function pool(q,x,y,R,A){if(!GL){GL=canvas(256,256);const k=GL.getContext
 function glow(R,A){g.save();g.globalCompositeOperation='screen';for(const [x,y] of lamps)pool(g,x,y,R,A);g.restore()}
 let depth=2,stamp=0;const CS={},CELL={};
 function cast(o,i){let c=CS[o.u];if(!c){const z=.25,p=20;c=CS[o.u]=canvas(o.w*z+2*p,o.h*z+2*p);const q=c.getContext('2d');q.shadowColor='rgba(22,10,30,1)';q.shadowBlur=9;q.shadowOffsetX=4000;q.drawImage(i,p-4000,p,o.w*z,o.h*z)}return c}
-const THROW={facade:[26,34],kind:[20,26],stairs:[44,40],walk:[0,46],roof:[0,30]};
+const THROW={facade:[26,34],kind:[20,26],stairs:[44,40],walk:[0,46],roof:[0,62]};
 // one room as it stands behind the frame: the shaded picture, the lantern's pool on it, and the frame's soft shadow; made once, until the fort changes
 function cellOf(o,i){const k=o.cell.join(),C=CELL[k];if(C&&C.stamp===stamp&&C.u===o.u)return C.c;const c=canvas(RW,RH),q=c.getContext('2d'),pic=()=>{q.save();if(o.mir){q.translate(RW,0);q.scale(-1,1)}const iw=i.naturalWidth,ih=i.naturalHeight,cw=Math.min(iw,ih*RW/RH);q.drawImage(i,(iw-cw)/2,0,cw,ih,0,0,RW,RH);q.restore()};pic();let all=true;if(depth){q.globalCompositeOperation='multiply';if(depth===2){q.fillStyle='rgb(222,214,226)';q.fillRect(0,0,RW,RH)}
  const E=(x0,y0,x1,y1,a)=>{const G=q.createLinearGradient(x0,y0,x1,y1);G.addColorStop(0,`rgba(26,12,34,${a})`);if(depth===2)G.addColorStop(.3,`rgba(26,12,34,${a*.5})`);else for(const [p,k] of [[.15,.8],[.3,.56],[.5,.28],[.7,.1],[.85,.03]])G.addColorStop(p,`rgba(26,12,34,${a*k})`);G.addColorStop(1,'rgba(26,12,34,0)');q.fillStyle=G;q.fillRect(0,0,RW,RH)},O=(x,y,R,a)=>{const G=q.createRadialGradient(x,y,0,x,y,R);G.addColorStop(0,`rgba(20,8,28,${a})`);G.addColorStop(.45,`rgba(20,8,28,${a*.55})`);G.addColorStop(1,'rgba(20,8,28,0)');q.fillStyle=G;q.fillRect(0,0,RW,RH)};
  if(depth===2){E(0,30,0,260,.66);E(40,0,210,0,.54);E(RW-40,0,RW-210,0,.54);E(0,RH,0,RH-120,.42);for(const [x,y,a] of [[40,40,.5],[RW-40,40,.5],[40,RH-30,.5],[RW-40,RH-30,.5]])O(x,y,330,a)}else{E(0,36,0,190,.72);E(44,0,185,0,.64);E(RW-44,0,RW-185,0,.64);E(0,RH-20,0,RH-95,.36);for(const [x,y,a] of [[44,40,.36],[RW-44,40,.36],[44,RH-30,.28],[RW-44,RH-30,.28]])O(x,y,200,a)}q.globalCompositeOperation='screen';for(const [x,y] of lamps)if(Math.abs(x-o.x-RW/2)<RW/2&&Math.abs(y-o.y-RH/2)<RH/2)pool(q,x-o.x,y-o.y,400,.34);
  q.globalCompositeOperation='source-over';for(const p of items){const n=THROW[p.l];if(!n||p.x>o.x+RW+60||p.x+p.w<o.x-60||p.y>o.y+RH+60||p.y+p.h<o.y-60)continue;const j=im(p.u);if(!j.complete||!j.naturalWidth){all=false;continue}const b=cast(p,j);q.globalAlpha=p.l==='stairs'?.34:.5;q.save();if(p.flip){q.translate(p.x+p.w+n[0]-o.x,p.y+n[1]-o.y);q.scale(-1,1)}else q.translate(p.x+n[0]-o.x,p.y+n[1]-o.y);q.drawImage(b,-80,-80,p.w+160,p.h+160);q.restore();q.globalAlpha=1}}
  q.globalCompositeOperation='destination-in';pic();if(all)CELL[k]={c,stamp,u:o.u};return c}
+// a lower roof in the shade of the tower it leans on: the shade lies on the roof's own shape only
+const MT={};function meet(o,i){const k=o.u+o.flip+o.meet;let c=MT[k];if(!c){const z=.25;c=MT[k]=canvas(o.w*z,o.h*z);const q=c.getContext('2d');q.save();if(o.flip){q.translate(c.width,0);q.scale(-1,1)}q.drawImage(i,0,0,c.width,c.height);q.restore();q.globalCompositeOperation='source-in';const G=q.createLinearGradient(0,0,c.width,0),d=300/o.w,a='rgba(24,10,32,',A=o.meet[0]?(o.meet[0]-o.x)/o.w:0,B=o.meet[1]?(o.meet[1]-o.x)/o.w:1,cl=v=>Math.max(0,Math.min(1,v));if(o.meet[0]){G.addColorStop(cl(A),a+'.62)');G.addColorStop(cl(A+d*.35),a+'.28)');G.addColorStop(cl(A+d),a+'0)')}else G.addColorStop(0,a+'0)');if(o.meet[1]){G.addColorStop(cl(B-d),a+'0)');G.addColorStop(cl(B-d*.35),a+'.28)');G.addColorStop(cl(B),a+'.62)')}else G.addColorStop(1,a+'0)');q.fillStyle=G;q.fillRect(0,0,c.width,c.height)}
+ g.save();g.beginPath();g.rect(Math.max(o.clip[0],o.x),o.y,Math.min(o.clip[1],o.x+o.w)-Math.max(o.clip[0],o.x),o.h);g.clip();g.drawImage(c,o.x,o.y,o.w,o.h);g.restore()}
 const DK={};function thick(){g.save();g.beginPath();for(const k of Object.keys(FORT)){const [c,f]=k.split(',').map(Number);g.rect(c*W+GP/2,-f*S-RH,RW,RH-50)}g.clip();const vx=n=>Math.max(-1,Math.min(1,n));
  for(const o of items){if(o.l!=='facade')continue;const i=im(o.u);if(!i.complete||!i.naturalWidth)continue;let d=DK[o.u];if(!d){d=DK[o.u]=canvas(o.w/2,o.h/2);const q=d.getContext('2d');q.drawImage(i,0,0,d.width,d.height);q.globalCompositeOperation='source-atop';q.fillStyle='rgba(52,28,36,.72)';q.fillRect(0,0,d.width,d.height)}
   const post=o.w<300,s=post?vx((X-o.x)/2600)*20:0;for(const k of [1,.5]){if(post)g.drawImage(mip(d,o.w*Z),o.x+s*k,o.y,o.w,o.h);else g.drawImage(mip(d,o.w*Z),o.x,o.y+18*k,o.w,o.h)}}g.restore()}

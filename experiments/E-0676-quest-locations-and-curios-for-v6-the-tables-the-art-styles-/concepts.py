@@ -121,7 +121,7 @@ Dining hall | A tall timber dining hall with a huge fireplace, and snow falling 
 # v5's rules: one thing standing by itself, no wall, ceiling or ground needed; all 13 prizes and dangers covered; two rooms each. Its size is not written: Haiku scales the drawn curio against a merc (the designer)
 KEYS = ['gold', 'loot box', 'recruit', 'captive', 'material', 'goods', 'valuable item', 'heals the squad', 'next fight easier', 'danger: everyone is hurt', 'danger: next fight harder', 'danger: one injury', 'danger: the quest ends']
 # the sprites' poses (unit-art.md section 8), and what each may be used on
-POSES = {'Attack': ('thing', 'person', 'animal'), 'Work': ('thing',), 'Talk': ('person', 'animal'), 'Angry': ('person', 'animal'), 'Walk': ('person', 'animal'), 'Work, then all Rest': ('thing',)}
+POSES = {'Attack': ('thing', 'person', 'animal'), 'Work': ('thing', 'person'), 'Talk': ('person', 'animal'), 'Angry': ('person', 'animal'), 'Walk': ('person', 'animal'), 'Work, then all Rest': ('thing',)}
 ONLY = {'Negotiation': ('person',), 'Leadership': ('person',), 'Intimidation': ('person', 'animal'), 'Animal Handling': ('animal',)}   # never a merc talking to a box
 # a Work picture with a second person drawn in it (Roguery, Doctor) is fine at a curio: "as long as player believes in their head" (the designer). Rogues pick locks
 CURIOS = {"The robbers' woods": '''
@@ -154,16 +154,16 @@ Wall of snow | A high wall of hard snow and broken beams across the way. | thing
 def ways(c):
     import re
     return [re.fullmatch(r'([A-Z][A-Za-z ]+): (.+) \(([^()]+)\)', w.strip()).groups() for w in c[3].split(';')]
-# Round 8, the pilot: 3 rooms and 3 curios of an accepted location; a curio's last column is how it looks once opened
+# Round 10, the pilot: 3 rooms and 3 curios of a locked location. A curio's last column is how it looks once opened: ONE picture, so every way must end in it, same size and place
 PILOT = 'The spider caves'
 PILOT_ROOMS = '''
 Webbed entrance | A wide cave mouth half closed by a curtain of old grey webs, with daylight coming in behind it. | Bare flat rock | half covered | fight or curio
 Cocoon hall | A high cave with white cocoons of every size hanging from its roof, some as big as horses. | Smooth stone | indoors | fight or curio
-Egg chamber | A round cave with pale, glowing spider eggs packed into every hollow of its walls. | Stone under thin webs | indoors | fight or curio'''
+Egg chamber | A round cave with pale, glowing egg sacs packed into every hollow of its walls. | Stone under thin webs | indoors | fight or curio'''
 PILOT_CURIOS = '''
-Wrapped adventurer | A scared adventurer sitting on the ground, wrapped in spider silk up to the neck. | person | Tailoring: snips the silk open with scissors (Work); Survival: cuts the silk away with a hunting knife (Work) | recruit | Webbed entrance, Cocoon hall, Egg chamber | The adventurer stands free and smiling, with torn silk around their feet.
-Webbed treasure chest | An old iron-bound treasure chest wrapped in thick white webs. | thing | Melee: chops through the webs and the lid (Attack); Roguery: picks the lock through the webs (Work) | gold | Webbed entrance, Cocoon hall | The lid is open, the webs hang in rags, and the chest is empty.
-Hatching egg | A spider egg as tall as a man, cracked down the middle, with hairy legs pushing out. | thing | Magic: blasts it with a spell (Attack); Alchemy: pours acid over it (Work) | danger: next fight harder | Cocoon hall, Egg chamber | A burst, smoking shell with curled-up dead legs.'''
+Man in a cocoon | A worried man sitting on the ground, wrapped in white spider silk from his feet up to his chest. | person | Tailoring: snips the silk open with scissors (Work); Survival: cuts him loose with a hunting knife (Work) | recruit | Webbed entrance, Cocoon hall | He sits there free and smiling, with torn silk all around him.
+Webbed treasure chest | An old iron-bound treasure chest wrapped in thick white webs. | thing | Roguery: picks the lock (Work); Melee: chops off the webs and the lock (Attack) | gold, valuable item | Cocoon hall, Egg chamber | The lid is open, the webs hang in rags and the chest is empty.
+Wall of web | A thick white spider web stretched between two tall rocks, blocking the way. | thing | Magic: burns the web with a fire spell (Attack); Melee: hacks a way through (Attack); Survival: burns it away with a torch (Work) | danger: the quest ends | Webbed entrance, Egg chamber | The two rocks stand alone, with a few rags of web hanging from them.'''
 def rows(s): return [[c.strip() for c in l.split('|')] for l in s.strip().splitlines()]
 if __name__ == '__main__':
     import json, collections, re
