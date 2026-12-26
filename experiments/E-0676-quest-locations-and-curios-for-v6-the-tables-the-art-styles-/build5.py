@@ -27,4 +27,8 @@ s = s.replace('<main>', '<main>' + pil, 1)
 s = re.sub(r'<div class="toc">.*?</div>', '<div class="toc"><a href="#pilot">Pilot: ten by chance</a><a href="#pilot1">The pilot before</a><a href="#art">Art concepts: The pirate cove</a>' + ''.join(f'<a href="#{i}">{t}</a>' for i, t in re.findall(r'<section id="(\w+)"><div class="w"><h2>(.*?)</h2>', s) if i not in ('art', 'pilot', 'pilot1')) + '</div>', s, count=1, flags=re.S)
 s = re.sub(r'(<h1>.*?</h1><p>).*?</p>', r'\1All 360 locations, each with 12 rooms and 13 curios. The concepts are done; the art concepts are being written.</p>', s, count=1, flags=re.S)
 s = re.sub(r'(name="claude:search" content=").*?"', r'\1The 360 quest locations of a fantasy game, ten for each of 36 enemies, each with a table of 12 rooms and 13 curios. Pick an enemy and a place, or search. The art concepts of one location, the pirate cove, are on top."', s, count=1)
+import json, tables_page as TP
+old = open(H + '/raw/round3/tables-old.js').read(); assert s.count(old) == 1; s = s.replace(old, open(H + '/tables.js').read())   # the viewer now shows the art concepts too
+s = s.replace('</style>', TP.CSS + '</style>', 1); i, j = s.index('<p>', s.index('<section id="all">')), s.index('<div class="pk">'); s = s[:i] + TP.HTML[:TP.HTML.index('<div class="pk">')] + s[j:]
+s = s.replace('<h2>All 360 tables</h2>', '<h2>All 360 tables, with the art concepts</h2>'); print('tables', TP.write(H + '/raw/round3/tables.json', json.load(open(H + '/raw/round3/order.json'))))
 open(H + '/raw/round3/index.html', 'w').write(s); print(len(s), re.findall(r'<section id="(\w+)">', s), 'pictures:', sorted(set(re.findall(r'src="([^"]+)"', s)))[:12]); print(re.search(r'<div class="toc">.*?</div>', s, re.S)[0])
