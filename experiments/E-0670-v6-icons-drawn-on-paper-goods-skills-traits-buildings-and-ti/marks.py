@@ -26,6 +26,7 @@ Each emblem is alone on nothing. The background is fully transparent. No letters
 if __name__ == '__main__' and sys.argv[1] == 'prompts':
     V = list(M.values())
     for i in range(2): open(f'prompts/m-{i}.txt', 'w').write(prompt(V[i*4:i*4+4]))
+    open('prompts/m-2.txt', 'w').write(prompt([V[8], V[4], V[7], V[2]]))  # the tusk, and the fang, chest and lantern once more as spares, so its lines are as bold as the others'
 def rgb(h): return tuple(int(h[i:i + 2], 16) for i in (1, 3, 5))
 INK = (42, 28, 20)
 def cut(name, out):
