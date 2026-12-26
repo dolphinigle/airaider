@@ -5236,3 +5236,5 @@ Next: the remaining concept art (concept-art.md section 7).
 2628. **The production buildings' screens go first, before the Embassy is finished (2026-12-26, the designer).** Verbatim: "ok i think you should start by redoing the production building ui first. go to there and propose". Proposals: E-0675, the farm on paper in four layouts. The accepted dark screens stand until one is picked.
 
 2629. **The paper drawings go on, on Codex (2026-12-26, the designer; E-0668, FT-127).** Verbatim: "oh good idea, do the paper drawings." *Claude's:* Bow first, all 18, to be looked at before the other 774; then the fighting styles before the work skills.
+
+2630. **Bow accepted; all the other paper drawings are drawn (2026-12-26, the designer; E-0668).** Verbatim: "looks good. i think you can go ahead and generate verything." On the Codex subscription, 774 drawings; the orc woman's hammer (asked in the same message) is drawn again.

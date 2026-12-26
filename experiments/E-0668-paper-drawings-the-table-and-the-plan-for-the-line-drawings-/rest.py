@@ -17,16 +17,17 @@ def left():
     for k in JOBS:
         l = [t for t in Q.TABLES if not made(t, k)]; n += len(l); print(f'{k:24}', 'done' if not l else 'all 18' if len(l) == 18 else ' '.join(l))
     print(f'{810 - n} drawn, {n} left, ${n * USD:.0f} on the API')
-def check(L):
+def report(i):
+    """What code and Haiku found in one drawing, as a paragraph"""
     from PIL import Image; import numpy as np
+    im = Image.open(f'raw/pics/{i}.png'); a = np.asarray(im.convert('L')); ink = 100 * np.clip((232 - a.astype(float)) / 190, 0, 1).mean(); e = [bool((a[s] < 128).any()) for s in (np.s_[:40], np.s_[-40:], np.s_[:, :40], np.s_[:, -40:])]
+    bad = (['size %dx%d' % im.size] if im.size[0] != im.size[1] or im.size[0] < 1254 else []) + ([f'ink {ink:.1f}%, the accepted ones have 8.5 to 13.1'] if not 7 <= ink <= 15 else []) + ([] if all(e) else ['does not reach every edge']); r = open(f'raw/look/v-{i}.txt').read().strip(); bad += [] if r else ['Haiku gave no answer: rest.py check ' + i]
+    t, k = cut(i); p = next(x for x in Q.J(f'table/{t}.json') if x['job'] == k); return (f'== {i}  {"LOOK: " + "; ".join(bad) if bad else "code ok"}\nasked: {p["picture"]}\nHaiku: {r}\n')
+def check(L):
     with ThreadPoolExecutor(4) as x: list(x.map(lambda i: subprocess.run(['bash', 'look.sh', i]), L))
     for i in L:
         if not open(f'raw/look/v-{i}.txt').read().strip(): subprocess.run(['bash', 'look.sh', i])   # Haiku gave nothing: once more
-    out = []
-    for i in L:
-        im = Image.open(f'raw/pics/{i}.png'); a = np.asarray(im.convert('L')); ink = 100 * np.clip((232 - a.astype(float)) / 190, 0, 1).mean(); e = [bool((a[s] < 128).any()) for s in (np.s_[:40], np.s_[-40:], np.s_[:, :40], np.s_[:, -40:])]
-        bad = (['size %dx%d' % im.size] if im.size[0] != im.size[1] or im.size[0] < 1254 else []) + ([f'ink {ink:.1f}%, the accepted ones have 8.5 to 13.1'] if not 7 <= ink <= 15 else []) + ([] if all(e) else ['does not reach every edge']); r = open(f'raw/look/v-{i}.txt').read().strip(); bad += [] if r else ['Haiku gave no answer: rest.py check ' + i]
-        t, k = cut(i); p = next(x for x in Q.J(f'table/{t}.json') if x['job'] == k); out.append(f'== {i}  {"LOOK: " + "; ".join(bad) if bad else "code ok"}\nasked: {p["picture"]}\nHaiku: {r}\n')
+    out = [report(i) for i in L]
     open('raw/look/report.txt', 'w').write('\n'.join(out)); print('raw/look/report.txt:', len(L), 'drawings,', sum('LOOK' in o for o in out), 'marked by code')
 def draw(how, jobs):
     bad = [k for k in jobs if k not in JOBS]; assert not bad, bad
