@@ -2,10 +2,10 @@
 id: E-0508
 title: Improve first-attempt unit art layout measurement and export procedure
 date: 2026-12-12
-status: running
+status: done
 type: lab
 question: Can targeted generation layout and combined measurement fixes improve first-attempt unit art acceptance while retaining genuine defect checks?
-verdict: Processing fixes and supervised recovery verified; quality holds remain and thrall bulk stays paused
+verdict: "Processing fixes and supervised recovery verified. The bulk stopped on 2026-12-17 and stays stopped: the v6 unit art replaces it (D-1103 point 2632)"
 decisions: [D-1258, D-1259, D-1260]
 commit: 305317363
 ---

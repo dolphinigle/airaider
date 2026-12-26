@@ -2,10 +2,10 @@
 id: E-0536
 title: Recover held merc and thrall sets after thrall production
 date: 2026-12-16
-status: running
+status: done
 type: lab
 question: Can a separate recovery pass safely install additional held sets after thrall production?
-verdict:
+verdict: "Stopped and closed: E-0548 took the recovery over, then the v6 unit art replaced it (D-1103 point 2632)"
 decisions: [D-1272]
 commit:
 ---

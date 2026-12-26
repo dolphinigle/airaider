@@ -2,10 +2,10 @@
 id: E-0548
 title: Trial square offline splashes and replace the misframed panels
 date: 2026-12-16
-status: running
+status: done
 type: lab
 question: Can a square prompt deliver a complete 3:4 scene and can a standalone expansion repair a published painting without disturbing its other art?
-verdict:
+verdict: "The 405 misframed panels were replaced and installed. The recovery of the other sets stopped with 131 thrall pairs not drawn; the v6 unit art replaces it (D-1103 point 2632)"
 decisions: [D-1273]
 commit: 470b04978
 ---
