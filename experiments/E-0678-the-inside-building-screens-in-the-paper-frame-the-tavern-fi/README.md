@@ -16,7 +16,7 @@ FT-138 (point 2682): every inside-building screen redone in the frame of E-0675,
 
 ## Setup
 
-`python3 mock/assets.py` builds the pictures and takes the frame's look out of E-0675 `farm.html`; `mock/play/inside.html` is the screen (`#1` to `#6` a tier, `#ups-<tier>`, `#card`); `node mock/look.cjs [hash ...]` checks for overlaps and saves `raw/look/`; `python3 page.py` builds the page.
+`python3 mock/assets.py [frame] [tavern] [dormitory]` builds the pictures (only the named parts) and takes the frame's look out of E-0675 `farm.html`; `mock/play/inside.html` is the screen for every building, `mock/play/buildings.js` what each serves and buys (`#<building>/<tier>`, `/ups-<tier>`, `/rooms-<tier>`, `/card`, `/own`); `node mock/look.cjs [hash ...]` checks for overlaps and saves `raw/look/`; `python3 page.py` builds the page.
 
 What it shows is settled: the accepted Tavern (E-0642, point 2202: ten drinks, on, off, run out, for sale, locked; a barkeep and a free place), a good's states and its card with the faces from the Morale screen (E-0667), the frame, the crew and the upgrades from the farm (points 2649 to 2723).
 
@@ -34,6 +34,14 @@ Page: https://claude.ai/artifact/QhN3CKJTHWHBNWGqUVxEfh (slug `bfe4e7ae-f370-48a
 
 **The carved strips of all buildings (point 2732), accepted with the Tavern (point 2736: "the wood carvings look good, tavern looks good"):** 50 new ones on nine sheets of 1536 x 1024, Codex, no money, 67 to 87 seconds each; what each shows is in `strips.py` (Claude's choice). `python3 strips.py` writes the prompts; `./draw.sh sheet-N 1536x1024 ../../docs/img/concept-art/merc/strips/strip-merc.webp`; `python3 cut.py N` cuts each to one repeat, 112 px wide, in the six tier colours (`raw/strips/<building>-t<1..6>.webp`); `looks.py N` makes the pictures to check (size on screen; the join); `carvings.py` the page. Haiku, at the size on screen and without the names, knew what every strip shows and saw no joins; two redrawn on sheet 10: the torture chamber's spiked wheel looked like a ship's, the captive yard was thin. Farm, smithy and Embassy keep theirs. The Tavern's screen has its own now.
 
+**The Dormitory, first round (2026-12-26), waiting for the designer's word.** A new building is an entry in `buildings.js` and a block in `assets.py`. Settled already: it mimics the Tavern, Rooms the third tab (point 2202); seven comforts (E-0642), under v6's names (Plank Bunks, Bedside Chairs, Velvet Bedcovers, Soft Armchairs, Armor Stands); a room for each race and gender (point 2204), the same whatever the tier; four beds a Dormitory, 12 more a tier (D-1200). Rooms: tiers I to IV are E-0648's; V and VI are not drawn, so the page leaves them out. The mercs are v5's leisure pictures, their relics v6's (E-0660).
+
+*Claude's, to be judged:* the mercs' own wishes, one good a tier from II to IV (points 538, 959, 982; missing from the accepted picture of E-0642), as a plate a tier, "Own / Fine / Lavish Comforts", with how many have theirs; a press shows each face with its wish, dashed red with the out of stock mark when there is none; the rooms a little paler so that people stand out; the sum at the top with one decimal, in the Tavern too (15 + 2.3 read as 18). *In the pictures only:* the stocks, the wishes, the company (the Tavern's 26 in 28 beds), tier V's comforts (tier IV's again, as on the Morale screen).
+
+Haiku: every plate and number right, nothing cut off, no face covered, haves and have-nots told apart at once; the rooms 7 of 10, Garrow and Ilen blend into their leafy walls; Dagny and Yuna have the youngest faces (v5's pictures).
+
+**The Tavern's six islands** (allowed, point 2728): `prompts/tu-tavern.txt`, reference E-0675 `tu-smithy-1.png`, 1536 x 1024, Codex, no money, 107 seconds.
+
 ## Next
 
-The Dormitory with its Rooms tab ("do the next room"), then the other buildings of FT-138 (contents: E-0642 `mock/rooms.js`; names: E-0648 `tiers.txt`); the Tavern's six islands, one sheet of 1536 x 1024, already allowed (point 2728).
+The designer's word on the Dormitory and the Tavern's islands; then the other buildings of FT-138 (contents: E-0642 `mock/rooms.js`; names: E-0648 `tiers.txt`).
