@@ -1,6 +1,6 @@
 // Text views of the build menu and of one building's own upgrade screen (docs/design/research-screen.md "Text UI"; D-0491, D-0492,
 // D-0453, D-1192): the same view models as the GUI (engine week/research.ts), in the same order, with the same markers.
-//   buildMenuLines      the Base screen's build menu: each lane's buildings, each with its one purchase (◆ and the build) and the
+//   buildMenuLines      the Base screen's build menu: each lane's buildings, each with its one purchase (the build's goods and gold) and the
 //                       door to its own upgrade screen (rs<n>)
 //   research screen     one building (s.screen.id): Build (until built), each named step with its extras, the gold row, the
 //                       Prestige it holds with switch off / on; `show research look <id>` shows one node in full
@@ -87,10 +87,10 @@ function lookLines(s: GameState, n: RNode, t: RTree): string[] {
   return out;
 }
 
-/** D-1192: the build menu on the Base screen, one line a lane: each building to build with its one purchase (◆ and the build) and
+/** D-1192: the build menu on the Base screen, one line a lane: each building to build with its one purchase (the build's goods and gold) and
  *  its id, or what it lacks; the ones still behind a parent; and every building's own upgrade screen's door (rs<n>). */
 export function buildMenuLines(s: GameState): string[] {
-  const out = ['BUILD MENU, a tree from the centre (one purchase pays its ◆ and its build · do <bd id> builds; a standing Dormitory or Prison\'s bd id builds another one (+4 beds or cells) · do <rs id> opens a building\'s upgrades, built or not)'];
+  const out = ['BUILD MENU, a tree from the centre (goods and gold, no ◆ · do <bd id> builds; a standing Dormitory or Prison\'s bd id builds another one (+4 beds or cells) · do <rs id> opens a building\'s upgrades, built or not)'];
   for (const x of buildMenu(s)) {
     out.push(`  ${x.icon} ${x.label.toUpperCase()}`);
     // D-1103 point 797: each building under the one it needs (the Kitchen behind the Farm), in tree order

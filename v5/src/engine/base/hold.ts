@@ -4,7 +4,7 @@
 // stands changes no number (the work order is the ledger's, D-0317): only placement rules and the opening price read it.
 
 import { P } from '../params';
-import { GATE } from './tree';
+import { GATE, bedWord, isHousing } from './tree';
 import type { GameState, HoldState } from '../types';
 
 export type Cell = { col: number; floor: number };
@@ -73,6 +73,20 @@ export function moveWhy(s: GameState, from: string, to: string): string {
   if (a === b) return from === to ? `${a} is already there` : `${a} already stands there`;
   const wa = placeWhy(a, parseCell(to)), wb = b ? placeWhy(b, parseCell(from)) : '';
   return wa ? `${a}: ${wa}` : wb ? `${b}: ${wb}` : '';
+}
+
+/** D-1103 point 2841 (the designer: "make prison and dormitory demolishable if they are not occupied to avoid softlock"): why the room on
+ *  `at` can't be demolished ('' it can): a Dormitory's or a Prison's only, with a room's worth of beds (cells) free, whoever sleeps there
+ *  moving over; a Prison's pens emptied as well; the last Dormitory stays. */
+export function demolishWhy(s: GameState, at: string): string {
+  const name = s.base.hold.slots[at], b = name ? s.base.buildings[name] : undefined, beds = P.base.housing.beds;
+  if (!name || !b || !isHousing(name)) return 'Only a Dormitory or a Prison can be demolished';
+  const rooms = slotOf(s, name).length, free = b.rooms.filter(r => !r.occupant).length, jail = name !== 'Dormitory';
+  if (!jail && rooms <= 1) return 'The last Dormitory stays';
+  if (free < beds) return `Needs ${beds} free ${bedWord(name)}, ${free} free now`;
+  const pens = P.captives.pens * (rooms - 1), held = s.roster.pens?.length ?? 0;
+  if (jail && held > pens) return `Its pens are needed: ${held} captive${held === 1 ? '' : 's'} held, room for ${pens} left without it`;
+  return '';
 }
 
 /** Floors nearest the ground first (0, 1, -1, 2, -2, -3), each left to right: where a new building goes. */

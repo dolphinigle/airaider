@@ -17,7 +17,7 @@ import { buildingWp } from './wp';
 import { makeBuilding } from './actions';
 import { housingCapAt } from './tree';
 import { newHold } from './hold';
-export { OPEN_SLOT, canOpen, cellKey, firstSlotFor, frontier, holdOrder, moveWhy, newHold, openPrice, parseCell, placeWhy, slotOf, span, stairClamp, walkSpan, type Cell } from './hold';
+export { OPEN_SLOT, canOpen, cellKey, demolishWhy, firstSlotFor, frontier, holdOrder, moveWhy, newHold, openPrice, parseCell, placeWhy, slotOf, span, stairClamp, walkSpan, type Cell } from './hold';
 export type { BoostView } from './actions';
 export type { FedShares } from './week';
 import { dropLessons } from './training';
@@ -25,7 +25,7 @@ import { dropLoans } from '../contracts/read';
 import { joinAccess } from './week';
 
 export { levelText } from './actions';
-export { topUpFor, applyBaseCommand, awayCost, baseChoices, unitJobChoices, boostText, boostTotals, boostView, paybackText, dreadStatus, housingFull, buildable, buildGate, buildPrice, buildId, floorName, researchId, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, floorSteps, autoKeys, AUTO_WHAT, autoChoices, projectDims, relicChoices, researchCost, researchOpen, takeOffPreview, unstaffedNeeds } from './actions';
+export { topUpFor, applyBaseCommand, awayCost, baseChoices, unitJobChoices, boostText, boostTotals, boostView, paybackText, dreadStatus, housingFull, buildable, buildGate, buildPrice, buildId, floorName, researchId, jobOutput, libraryOpen, makeBuilding, nextTarget, nodeState, floorSteps, autoKeys, AUTO_WHAT, autoChoices, projectDims, relicChoices, researchOpen, takeOffPreview, unstaffedNeeds } from './actions';
 export { gatePrestige, goodLevel, levelCap } from './week';
 export { SHORTAGE_RULE, healFee, healFeeText, accessLock, accessView, goodAccess, hasAccess, holdNobody, joinAccess, setGoodAccess, type AccessView, isConsumed, noFed, rationItems, liftDims, recountPrestige, graceLine, graceShort, graceView, runHomeWork, consumeNeeds, needsShort, setMorale, unmetMorale, traitPointOf, relicMorale, moraleLevelFor, needServing, servedItems, unlockedGoods, prestigeSources, projectedPrestigeWp } from './week';
 export { autoFloor, autoKeyOn, autoLevel, autoNodeReady, autoOn, autoPaint, autoPrio, boostMods, keysCheapFirst, lastGood, planTiles, recipeCost, recipesAt, startTiles, tileGood, tileKey, tileKeys, tileLabel, tilePrice, tileRecipe, tileTotals, tileYield, type PlanInput, type PlanWorker } from './tiles';

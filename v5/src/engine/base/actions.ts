@@ -20,19 +20,19 @@ import {
 import { bark } from '../quest/dialogue';
 import { huntOrbs, isOrb, itemKey, itemName } from '../inventory';
 import { BUILDING_NAMES_DATA } from '../data/names';
-import { GATE, autoNodeName, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, costsPrestige, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
+import { GATE, autoNodeName, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, accessView, goodAccess, holdNobody, setGoodAccess, goodLevel, hasAccess, healFeeText, levelCap, needItems, startItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
 import { workBlock, workFits } from './manpower';
-import { LIFT_NODE, PORTIONS_NAME, PRISON, TOGGLE_LIFT, buildTier as nodeBuildTier, isDread, itemDrawShare, itemPoints, placeBuyName } from './tree';
+import { LIFT_NODE, PORTIONS_NAME, PRISON, TOGGLE_LIFT, isDread, itemDrawShare, itemPoints, placeBuyName } from './tree';
 import { NEED_BUILDING, needName } from '../data';
 import { buildingWp, staffOf, workerWp, wpCtx } from './wp';
 import { AUTO_NEXT, autoFloor, autoKeyOn, autoLevel, autoNodeReady, autoOn, autoPrio, boostMods, lastGood, skipWords, startTiles, tileGood, tileKeys, tileLabel, tilePrice, tileRecipe } from './tiles';
 import { T5_NODE, hasBlueprint, raceSearched, t5Blueprint } from '../factions/keys';
 import { FACTION_OF_RACE } from '../data/factions';
 import { buyTopUp, stallTopUp, topUpGoodsText, type StallTopUp } from './stall';
-import { OPEN_SLOT, canOpen, cellKey, firstSlotFor, frontier, holdOrder, moveWhy, openPrice, parseCell, placeWhy, stairClamp, walkSpan, type Cell } from './hold';
+import { OPEN_SLOT, canOpen, cellKey, demolishWhy, firstSlotFor, frontier, holdOrder, moveWhy, openPrice, parseCell, placeWhy, slotOf, stairClamp, walkSpan, type Cell } from './hold';
 import { decorName } from '../data/decor';
 
 // ------------------------------------------------------------ reads the screens share
@@ -63,14 +63,9 @@ const RESEARCH_ORDER = RESEARCH.sections.flatMap(sec => sec.nodes.map(n => n.id)
 export const buildable = (s: GameState): string[] =>
   RESEARCH_ORDER.filter(n => BUILDINGS[n] && !s.base.buildings[n] && (s.base.research.includes(n) || parentsMet(RESEARCH_NODES[n], s.base.research)));
 
-/** D-0307: research costs Prestige only: one Prestige price a tier (P.prestige.purchase, balance-numbers.md "Time"), read at the building's build tier. */
-export function researchCost(_s: GameState, id: string): number {
-  if (!costsPrestige(id)) return 0; // D-1103 point 1635
-  return P.prestige.purchase[nodeBuildTier(id) - 1] ?? 0;
-}
-/** D-1192 (D-1103 points 778, 796): the build menu's one purchase: the build's goods and gold (buildCost) and, until the building is
- *  researched, its research's Prestige (researchCost), held by its entry as before. No number changes: the two prices, paid at once. */
-export const buildPrice = (s: GameState, name: string): Cost => ({ ...buildCost(name), prestige: s.base.research.includes(name) ? 0 : researchCost(s, name) });
+/** D-1192 (D-1103 points 778, 796): the build menu's one purchase: the build's goods and gold. D-1103 point 2793 (the designer: "remove
+ *  PRESTIGE COST from building any buildings. move it to the upgrade costs"): no building costs Prestige to build. */
+export const buildPrice = (_s: GameState, name: string): Cost => buildCost(name);
 /** D-1192: why a building can't be built now, before its price ("after the Kitchen", "build the Library first"); null: only the price
  *  (or nothing) stands in the way. */
 export function buildGate(s: GameState, name: string): string | null {
@@ -85,7 +80,7 @@ export function buildGate(s: GameState, name: string): string | null {
 /** Every research node not yet owned, in data order (the rs<n> numbering), with whether its parents are owned. */
 export function researchOpen(s: GameState): { id: string; section: string; ready: boolean; cost: number }[] {
   return RESEARCH.sections.flatMap(sec => sec.nodes.filter(n => !s.base.research.includes(n.id)).map(n => ({
-    id: n.id, section: sec.name, ready: parentsMet(n, s.base.research), cost: researchCost(s, n.id),
+    id: n.id, section: sec.name, ready: parentsMet(n, s.base.research), cost: 0, // D-1103 point 2793: no build holds Prestige
   })));
 }
 
@@ -758,7 +753,7 @@ export function makeBuilding(name: string): BuildingState {
 export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]): void {
   switch (cmd.t) {
     case 'build': {
-      // D-1192 (D-1103 points 778, 796): one purchase pays both: the research's Prestige (held by its entry, D-0307) and the build's goods and gold
+      // D-1192 (D-1103 points 778, 796): one purchase, the build's goods and gold (point 2793: no Prestige; its research entry holds 0)
       const name = cmd.building, cost = buildPrice(s, name), gate = buildGate(s, name);
       if (gate) return err(ev, `${name}: ${gate}.`); // D-0301, D-0307
       if (shortOf(s, cost).length) return err(ev, `${name}: short of ${shortOf(s, cost).join(', ')}.`);
@@ -778,7 +773,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
     }
     case 'research': {
       if (!libraryOpen(s)) return err(ev, 'Research opens once a Prestige building stands.'); // D-0300, D-0307, D-1136
-      return err(ev, `${cmd.building}: build it from the build menu (its Prestige and its build in one purchase).`); // D-1192
+      return err(ev, `${cmd.building}: build it from the build menu (its goods and gold).`); // D-1192
     }
     case 'buy': {
       const b = s.base.buildings[cmd.building], n = treeOf(cmd.building).find(x => x.id === cmd.node);
@@ -915,6 +910,21 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       const slots = s.base.hold.slots, a = slots[cmd.from]!, b = slots[cmd.to]!;
       slots[cmd.to] = a; slots[cmd.from] = b;
       return info(ev, b ? `${a} and ${b} swap places.` : `${a} moves to ${cellName(parseCell(cmd.to))}.`);
+    }
+    case 'demolish': { // D-1103 point 2841: one Dormitory or Prison room taken down: its beds go, its sleepers move over, the slot stays open; nothing comes back
+      const why = demolishWhy(s, cmd.at);
+      if (why) return err(ev, `${why}.`);
+      const slots = s.base.hold.slots, name = slots[cmd.at]!, b = s.base.buildings[name]!, last = slotOf(s, name).length <= 1;
+      slots[cmd.at] = '';
+      if (last) { // the only Prison: the building goes, its tier with it; built again it starts at tier 1
+        delete s.base.buildings[name];
+        s.base.prestige.entries = s.base.prestige.entries.filter(e => e.building !== name || e.kind === 'research');
+      } else {
+        for (let i = b.rooms.length - 1, left = P.base.housing.beds; i >= 0 && left > 0; i--) if (!b.rooms[i]!.occupant) { b.rooms.splice(i, 1); left--; }
+        b.nodes.room = Math.max(0, (b.nodes.room ?? 0) - 1); // the next room costs what this one did
+      }
+      applyEff(s);
+      return info(ev, `${name} demolished: ${cellName(parseCell(cmd.at))} is an open room again.`);
     }
     case 'stair': { // D-1195, D-1103 point 809: flavour only, kept where both floors are
       const x = Number.isFinite(cmd.x) && s.base.hold.stairs[String(cmd.floor)] != null ? stairClamp(s, cmd.floor, cmd.x) : null;

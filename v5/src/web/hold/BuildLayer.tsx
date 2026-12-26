@@ -10,8 +10,9 @@
 
 import { useMemo, useRef, useState, type CSSProperties, type PointerEvent as RPointerEvent } from 'react';
 import type { Choice, Command, GameEvent, GameState, StepResult } from '../../engine/types';
-import { cellKey, frontier, moveWhy, openPrice, parseCell, stairClamp, type Cell } from '../../engine/index';
+import { cellKey, demolishWhy, frontier, moveWhy, openPrice, parseCell, stairClamp, type Cell } from '../../engine/index';
 import { decorName } from '../../engine/data';
+import { isHousing } from '../../engine/base/tree';
 import { tip } from '../kit';
 import { holdImg } from './art';
 import { RH, RW, cellAt, cellRect, type Frame, type Rect } from './geom';
@@ -107,10 +108,21 @@ export function useBuild({ s, act, toast, world, mode }: { s: GameState; act: (c
 /** A box in world units whose own contents are drawn at screen size (the labels' counter-scale, hold.css .hlab). */
 const screenBox = (r: Rect): CSSProperties => ({ left: r.x, top: r.y, width: `calc(${r.w}px * var(--s))`, height: `calc(${r.h}px * var(--s))` });
 
+/** D-1103 point 2841: a Dormitory's or a Prison's Demolish pill, asked twice; while its beds are needed it says so in words. */
+function Demolish({ s, at, name, run }: { s: GameState; at: string; name: string; run: (cmd: Command) => void }) {
+  const [sure, setSure] = useState(false), why = demolishWhy(s, at);
+  if (why) return <span className="hpill bad" data-demolish={at} data-why="1">🔒 {why}</span>;
+  if (!sure) return <button type="button" className="hpill" data-demolish={at} onClick={() => setSure(true)}>🔨 Demolish</button>;
+  const last = Object.values(s.base.hold.slots).filter(v => v === name).length <= 1;
+  return <span className="hsure">
+    <button type="button" className="hpill bad yes" data-demolish-yes={at} onClick={() => { setSure(false); run({ t: 'demolish', at }); }}>{last ? 'Yes, its upgrades go too' : 'Yes, demolish'}</button>
+    <button type="button" className="hpill" onClick={() => setSure(false)}>Keep</button></span>;
+}
+
 /** The Build layer's marks in the world: the slots to open with their price, "+ Build here" on each open slot, the dragged room's ghost
  *  and its target. */
-export function BuildMarks({ s, cs, send, fr, drag, onHere }: {
-  s: GameState; cs: Choice[]; send: (c: Choice) => void; fr: Frame; drag: BuildDrag | null; onHere: (c: Cell) => void;
+export function BuildMarks({ s, cs, send, run, fr, drag, onHere }: {
+  s: GameState; cs: Choice[]; send: (c: Choice) => void; run: (cmd: Command) => void; fr: Frame; drag: BuildDrag | null; onHere: (c: Cell) => void;
 }) {
   const room = drag?.kind === 'room' ? drag : null, to = room ? cellAt(fr, room.x, room.y) : null, toKey = to ? cellKey(to) : '';
   const why = room && to && toKey !== room.from ? moveWhy(s, room.from, toKey) : '';
@@ -126,6 +138,8 @@ export function BuildMarks({ s, cs, send, fr, drag, onHere }: {
       return <div key={`here:${k}`} className="hlab hhere" style={screenBox(cellRect(fr, c.col, c.floor))}>
         <button type="button" className="hpill" data-empty={k} onClick={() => onHere(c)} {...tip(['Build here', 'Pick the building for this room'])}>+ Build here</button>
       </div>; })}
+    {!room && Object.entries(s.base.hold.slots).filter(([, v]) => v && isHousing(v)).map(([k, v]) => { const c = parseCell(k);
+      return <div key={`dem:${k}`} className="hlab hdem" style={screenBox(cellRect(fr, c.col, c.floor))}><Demolish s={s} at={k} name={v} run={run} /></div>; })}
     {room && to && toKey !== room.from && (
       <div className={`hlab hdrop ${why ? 'bad' : 'ok'}`} data-testid="move-target" data-to={toKey} style={screenBox(cellRect(fr, to.col, to.floor))}>
         {why && <span className="hpill bad" data-testid="move-why">{why}</span>}
@@ -150,7 +164,7 @@ function DecorPic({ n }: { n: number }) {
 export function BuildTray({ onDone }: { onDone: () => void }) {
   return (
     <div className="hchest" data-testid="build-tray">
-      <p className="hchest-help wide">🔨 ⛏ dig or 🪵 frame opens a room · + Build here picks its building · drag a room to move or swap it (free)</p>
+      <p className="hchest-help wide">🔨 ⛏ dig or 🪵 frame opens a room · + Build here picks its building · drag a room to move or swap it (free) · Demolish takes down a Dormitory or Prison nobody needs</p>
       <button type="button" className="btn go" data-testid="build-done" onClick={onDone}>Done ✓</button>
     </div>
   );

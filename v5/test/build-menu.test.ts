@@ -7,7 +7,7 @@ import { createElement } from 'react';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
 import { buildBuy, buildMenu, buildingTree, choices, costView, newGame, prestigeInUse, step, treeNodes } from '../src/engine';
-import { applyBaseCommand, buildCost, buildId, buildPrice, researchCost, researchId } from '../src/engine/base';
+import { applyBaseCommand, buildCost, buildId, buildPrice, researchId } from '../src/engine/base';
 import type { GameEvent, GameState } from '../src/engine/types';
 import { renderScreen, textChoices } from '../src/cli/screen';
 import { chipsText } from '../src/cli/screens/research';
@@ -29,14 +29,13 @@ function libraryOnly(held = 200): GameState {
 const B = 'Farm'; // a root of the research tree: open once the Library stands, never researched at the start
 const refusal = (s: GameState): string => { const ev: GameEvent[] = []; applyBaseCommand(structuredClone(s), { t: 'build', building: B }, ev); return ev.filter(e => e.t === 'error').map(e => e.text).join(' '); };
 
-describe('one purchase: the Prestige and the build together (D-1192)', () => {
+describe('one purchase: the goods and gold of the build (D-1192, point 2793)', () => {
   it('pays both at once: its research is held by its entry, its goods and gold are paid, and it stands', () => {
     const s = libraryOnly(), price = buildPrice(s, B), bc = buildCost(B);
-    expect(price).toMatchObject({ prestige: researchCost(s, B), gold: bc.gold, wp: bc.wp, materials: bc.materials }); // no new number: the two prices
-    expect(price.prestige).toBeGreaterThan(0);
+    expect(price).toMatchObject({ prestige: 0, gold: bc.gold, wp: bc.wp, materials: bc.materials }); // D-1103 point 2793: no build costs Prestige
     const c = choices(s).find(x => x.id === buildId(B))!;
     expect(c.cmd).toEqual({ t: 'build', building: B });
-    expect(c.label).toContain(`◆${price.prestige}`);
+    expect(c.label).not.toContain('◆');
     const r = step(s, c.cmd), t = r.state;
     expect(r.events.filter(e => e.t === 'error')).toEqual([]);
     expect(t.base.buildings[B]).toBeDefined();
@@ -47,15 +46,10 @@ describe('one purchase: the Prestige and the build together (D-1192)', () => {
     expect(buildPrice(t, 'Library').prestige).toBe(0); // the start's researched buildings pay their build only
   });
 
-  it('is refused, saying what is missing, when its Prestige is short', () => {
-    const s0 = libraryOnly(), s = { ...s0, base: { ...s0.base, prestige: { ...s0.base.prestige, held: prestigeInUse(s0) + buildPrice(s0, B).prestige - 1 } } };
-    expect(choices(s).some(x => x.cmd.t === 'build' && x.cmd.building === B)).toBe(false);
-    expect(step(s, { t: 'build', building: B }).events.some(e => e.t === 'error')).toBe(true);
-    expect(refusal(s)).toMatch(/short of Prestige/);
-    const v = buildBuy(s, B);
-    expect(v.state).toBe('short');
-    expect(v.why).toContain('Need 1 more ◆ free');
-    expect(v.chips.find(x => x.kind === 'prestige')!.short).toBe(true);
+  it('is built with no Prestige free (point 2793)', () => {
+    const s0 = libraryOnly(), s = { ...s0, base: { ...s0.base, prestige: { ...s0.base.prestige, held: 0 } } };
+    expect(step(s, { t: 'build', building: B }).state.base.buildings[B]).toBeDefined();
+    expect(buildBuy(s, B).chips.some(x => x.kind === 'prestige')).toBe(false);
   });
 
   it('is refused, saying what is missing, when its gold or its goods are short', () => {
@@ -124,7 +118,7 @@ describe('each building\'s own screen, from the build menu (D-1192)', () => {
     expect(textChoices(s).some(c => c.id === buildId(B))).toBe(true);
     expect(textChoices(s).some(c => c.id === researchId(B))).toBe(true);
     const t = step(s, textChoices(s).find(c => c.id === researchId(B))!.cmd).state, own = renderScreen(t, textChoices(t));
-    expect(own).toMatch(new RegExp(`\\[\\^\\] 🌾? ?Build ${B}: .*◆\\d+.*\\[${buildId(B)}\\]`));
+    expect(own).toMatch(new RegExp(`\\[\\^\\] 🌾? ?Build ${B}: [^◆]*\\[${buildId(B)}\\]`));
     expect(own).toContain(`Choices on plan/research:${B}`);
   });
 });

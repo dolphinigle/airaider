@@ -10,7 +10,7 @@ import { makeBuilding as mkBuilding } from '../src/engine/base/actions';
 import { FOOD_GOODS, MAP_BIO, choices, effLevel, newGame, P, rung, rungFor, step, workW } from '../src/engine';
 import {
   activeNodes, applyBaseCommand, baseChoices, buildCost, buildingOutput, consumeNeeds, freeRooms, goodValue, moraleLevelFor, needItems, NEED_OF, nodeCost,
-  noFed, prestigeFree, prestigeInUse, projectDims, recountPrestige, researchCost, runHomeWork, setMorale, toggleUnits, toggleWork, treeOf, unitWork,
+  noFed, prestigeFree, prestigeInUse, projectDims, recountPrestige, runHomeWork, setMorale, toggleUnits, toggleWork, treeOf, unitWork,
 } from '../src/engine/base';
 import { BUILDINGS, GOODS, JOBS, LEDGER, RESEARCH, RESEARCH_NODES } from '../src/engine/data';
 import { injuryFee, newInjury, sellables } from '../src/engine/roster';
@@ -119,7 +119,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect([job('Common Room').max, job('Brewery').skill, job('Scriptorium').name, job('Atelier').skill]).toEqual([1, 'Roguery', 'Scribe', 'Artistry']); // points 532, 559, 562, 553
     expect(JOBS['Captive Yard']).toEqual([]); // D-1188: no Job (its Warden went to the Training Pit; D-1244: a conversion lesson of its own)
   });
-  it('B2, B3, D-1192: Build pays its research\'s Prestige and its goods and gold in one purchase, and is instant; an upgrade costs Prestige + goods + gold', () => {
+  it('B2, B3, D-1192: Build pays its goods and gold in one purchase, no Prestige (point 2793), and is instant; an upgrade costs Prestige + goods + gold', () => {
     const s = rich();
     const gold = s.gold, wood = s.stock.wood!, inUse = prestigeInUse(s);
     run(s, { t: 'build', building: 'Mess Hall' });
@@ -128,11 +128,11 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(s.gold).toBe(gold - buildCost('Mess Hall').gold);
     expect(buildCost('Mess Hall').materials).toEqual(['wood']); // D-1165: a build is a T1 purchase, the Halls line's T1 row wood alone
     expect(s.stock.wood).toBeCloseTo(wood - buildCost('Mess Hall').wp / goodValue('wood')); // D-1103 point 977: the WP in wood's units (a unit is no longer 1 WP)
-    expect(prestigeInUse(s)).toBe(inUse + researchCost(s, 'Mess Hall')); // held by its entry, as the research's was
+    expect(prestigeInUse(s)).toBe(inUse); // D-1103 point 2793: no build holds Prestige
     const g2 = s.gold;
     s.stock.flax = 10; // its seed (D-0305)
     run(s, { t: 'buy', building: 'Farm', node: 'yield:flax' });
-    expect(prestigeInUse(s)).toBe(inUse + researchCost(s, 'Mess Hall') + P.prestige.purchase[0]!);
+    expect(prestigeInUse(s)).toBe(inUse + P.prestige.purchase[0]!);
     expect(s.gold).toBeLessThan(g2);
   });
   it('D-0352: Farm and Inn require Library research before construction', () => {
@@ -684,6 +684,7 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
   it('D-1103 point 1291: a shortfall dims nothing; every merc\'s Morale and thrall\'s Terror is scaled by held / in use; no Disable is listed', () => {
     const s = rich();
     build(s, 'Mess Hall'); build(s, 'Tavern');
+    run(s, { t: 'buy', building: 'Work Yard', node: 't2' }); // point 2793: only upgrades hold Prestige
     const inUse = prestigeInUse(s);
     expect(inUse).toBeGreaterThan(0);
     s.base.prestige.grace = { left: 0, week: s.week, on: false };
@@ -711,14 +712,11 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
     expect(s.base.buildings.Dormitory!.nodes.room).toBe(1);
   });
-  it('P14: a research holds its tier\'s one Prestige price (its building\'s build tier), with no ramp', () => {
-    const s = rich();
-    expect(researchCost(s, 'Workshop')).toBe(P.prestige.purchase[0]);
-    build(s, 'Laundry');
-    expect(researchCost(s, 'Workshop')).toBe(P.prestige.purchase[0]);
-    expect(researchCost(s, 'Farm')).toBe(researchCost(s, 'Workshop'));
-    expect(researchCost(s, 'Tavern')).toBe(0); // D-1103 point 1635: only production costs Prestige
-    expect(researchCost(s, 'Mage Tower')).toBe(P.prestige.purchase[0]); // a tier-1 building (D-1103 point 1132: the Mage Tower opens at T1)
+  it('P14, D-1103 point 2793: an upgrade holds its tier\'s one Prestige price, 3 at tier 1; a build none', () => {
+    expect(P.prestige.purchase).toEqual([3, 9, 22, 45]);
+    for (const b of ['Farm', 'Workshop', 'Mage Tower', 'Tavern']) expect(buildCost(b).prestige, b).toBe(0);
+    expect(nodeCost('Farm', treeOf('Farm').find(n => n.id === 'yield:flax')!, 0).prestige).toBe(3);
+    expect(nodeCost('Farm', treeOf('Farm').find(n => n.id === 't2')!, 0).prestige).toBe(3); // D-1079: a tier step is the tier before's purchase
   });
   it('P15, P17: research edges match the section table', () => {
     const parent = (id: string) => RESEARCH.sections.flatMap(s => s.nodes).find(n => n.id === id)!.parents;

@@ -652,7 +652,7 @@ export function autoNode(s: GameState, building: string, level: number): RNode {
 // ------------------------------------------------------------ the build menu (D-1192): a tree from the centre, a sector a specialisation
 
 /** One building in the build menu (D-1192, D-1103 points 778, 796, 797): its picture and line, the building it waits on (`after`, its
- *  research parent: the Kitchen behind the Farm), its depth from its sector's root, the one purchase (◆ and the build together) with its
+ *  research parent: the Kitchen behind the Farm), its depth from its sector's root, the one purchase (goods and gold) with its
  *  state, and the door to its own upgrade screen (`door`, rs<n>). */
 export interface BuildCard extends Pick<RNode, 'state' | 'chips' | 'choice' | 'gate' | 'why' | 'topUp' | 'recipes' | 'recipeLine'> {
   building: string; lane: string; icon: string;

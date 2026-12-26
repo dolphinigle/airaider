@@ -337,7 +337,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs, onLast }: Scree
             return <RoomLabel key={it.key} s={s} cs={cs} send={send} it={it} chibi={!painted} fx={fxOf(fx, it)} />;
           })}
           {beats && <WeekEnd b={beats} />}
-          {building && <BuildMarks s={s} cs={cs} send={send} fr={fr} drag={bm.drag} onHere={at => setMenu({ at })} />}
+          {building && <BuildMarks s={s} cs={cs} send={send} run={cmd => { const r = act(cmd); if (r) toast(r.events); }} fr={fr} drag={bm.drag} onHere={at => setMenu({ at })} />}
           {decorating && <DecorMarks items={items} names={v.labels === 'all'} />}
         </div>
         <nav className="hdoors hui" data-testid="doors" aria-label="Doors">

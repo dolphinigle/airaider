@@ -391,7 +391,7 @@ export const P = {
       // D-1170 (D-1103 point 678, the designer: "captive buildings all of them should be dropped down to T1." / "except training pit"): the
       // Prison, Torture Chamber, Captive Yard, Thrall Mess, Discipline Yard and Captive Market open at T1 (were 2; D-1068's Captive Market at
       // the tier-2 price); the Training Pit stays 2; the Broker's Hall keeps its card's T2 (D-1160; T1 by D-1103 point 772, T2 again 2026-12-17)
-      Embassy: 2, // D-1122 (D-1103 point 364): a T2 building, priced as the other T2 buildings (its research too, actions.ts researchCost)
+      Embassy: 2, // D-1122 (D-1103 point 364): a T2 building, priced as the other T2 buildings
       'Training Ground': 2, // D-0409: builds with goods and gold only (the research holds the Prestige); D-1103 point 772: the Training Pit at T1 (was 2); D-1103 point 1435 (the designer: "wait why is colosseum a T2 building?", "yup go"): the Colosseum at T1, as every other Prestige building (was 2, from the first build, no ruling)
       // D-0644: the Contracts Office builds at tier 1 (was 2: 3 wood + 120 g; now 2 wood + 25 g): it opens small and its tier steps carry the cost
       // E-0043 r8b: the Market builds at tier 1 (was 2: 3 WP + 120 g), the early bridge from gold to goods (E-0042: tier-1 wood
@@ -419,10 +419,10 @@ export const P = {
   },
 
   // ------------------------------------------------------------ the hold (D-1200, D-1206; base/hold.ts)
-  // 5 columns, the ground and 8 floors up, 8 dug down (D-1103 points 1059, 1439; D-1206 had ~30 buildings on six floors); a slot costs
+  // 5 columns, the ground and 10 floors up, 10 dug down (D-1103 points 1059, 1439, 2840; D-1206 had ~30 buildings on six floors); a slot costs
   // `first` x its floors from the ground, mirrored up and down
   hold: {
-    cols: 5, low: -8, high: 8, // D-1103 point 1439 (the designer: "add three more upper floors and three more basement, still not enough space for all buildings"); was -5 / 5 (point 1059), -3 / 3 (point 951)
+    cols: 5, low: -10, high: 10, // D-1103 point 2840 (the designer: "make it 10 up 10 down"); was -8 / 8, point 1439 (the designer: "add three more upper floors and three more basement, still not enough space for all buildings"); was -5 / 5 (point 1059), -3 / 3 (point 951)
     first: 10,               // D-1103 point 1059 (the designer: "it should be 10 20 30 40 50 etc. toherwise thrall builds are at disadvatnage"): a slot costs this x its floors from the ground, up or down (was point 928's doubling)
   },
 
@@ -624,7 +624,7 @@ export const P = {
     // one week back at the recount of every week number that is a multiple of `refillWeeks` (12, 24, ...), before that week's spend.
     grace: { weeks: 3, refillWeeks: 12 },
     roomPrestige: 0,        // E-0357 (D-0854: "the MANPOWER should be the main gate not this"): a room or cell holds this much Prestige (was 1 + copies past the start: rooms waited on Prestige, the rungs' own currency, and stood full while the limit had space 50-70% of weeks 1-20)
-    purchase: [2, 9, 22, 45], // balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (never a Job slot, D-1103 point 2533); was [2, 6, 22, 45]
+    purchase: [3, 9, 22, 45], // balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (never a Job slot, D-1103 point 2533; never a build, point 2793); was [2, 9, 22, 45]
   },
 
   // ------------------------------------------------------------ mercs, thralls, relics (mercs.md, D-0298, D-0299, D-0304; balance.md "Mercs")
