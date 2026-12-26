@@ -46,3 +46,14 @@ def topbar(put, icon, f, H=72): # the game's top bar (D-1103 point 2656), three 
 
 def clean(put, ground, k, w, h, x=0, y=0): # a sheet cut straight from the great paper: its edge a hair uneven, a thin darker rim, no torn fibres
     c = ground.crop((x, y, x + w, y + h)).convert('RGB'); a = np.asarray(c).astype(float); yy, xx = np.mgrid[:h, :w]; d = np.minimum(np.minimum(xx, w - 1 - xx), np.minimum(yy, h - 1 - yy)); a *= (1 - .16 * np.exp(-d / 5.))[..., None]; put(k, Image.fromarray(a.clip(0, 255).astype('u1')), 92)
+
+def keyed(c, white=243): # the white ground round a drawn thing made see-through, from the picture's edges inward
+    b = np.asarray(c.convert('RGB')).astype(int); L, _ = nd.label(b.min(2) > white); e = set(np.unique(np.concatenate([L[0], L[-1], L[:, 0], L[:, -1]]))) - {0}; al = nd.gaussian_filter(nd.binary_erosion(~np.isin(L, list(e)), iterations=1, border_value=1).astype(float), .7); c = c.convert('RGBA'); c.putalpha(Image.fromarray((al * 255).astype('u1'))); return c
+
+def pennants(put, closed, opened, ids, H=716): # the Embassy's column (D-1103 point 2666): put 'pen' and 'pen-<id>'; returns for each the seal's and the tag's box and the line's top and bottom at H px high
+    im = Image.open(closed).convert('RGB'); a = np.asarray(im).astype(int); cr = nd.binary_opening((a[..., 0] > 225) & (a[..., 1] > 195) & (a[..., 2] > 140) & (a.min(2) < 236), iterations=2); L, _ = nd.label(cr); x = np.where((a.min(2) < 241).any(0))[0]; x0, x1 = max(x[0] - 2, 0), x[-1] + 3; z = H / im.height
+    B = [(s[1].start, s[0].start, s[1].stop, s[0].stop) for i, s in enumerate(nd.find_objects(L)) if (L[s] == i + 1).sum() > 900 and s[1].start > (x0 + x1) / 2]; assert len(B) == 18, len(B); B = [[round((v - (0 if j % 2 else x0)) * z, 1) for j, v in enumerate(b)] for b in B]
+    c = keyed(im.crop((x0, 0, x1, im.height))); put('pen', c.resize((round(c.width * z * 2), H * 2), Image.LANCZOS), 93)
+    o = Image.open(opened).convert('RGB'); a = np.asarray(o).astype(int); L, _ = nd.label(nd.binary_opening((255 - a.min(2)) > 14, iterations=2)); S = sorted((s for s in nd.find_objects(L) if s[1].stop - s[1].start > 700), key=lambda s: s[0].start); assert len(S) == 9, len(S)
+    for k, s in zip(ids, S): c = keyed(o.crop((max(s[1].start - 3, 0), max(s[0].start - 2, 0), s[1].stop + 3, s[0].stop + 2))); put('pen-' + k, c.resize((984, 168), Image.LANCZOS), 92)
+    seal, tag = B[::2], B[1::2]; cut = [0] + [round((tag[i][3] + seal[i + 1][1]) / 2) for i in range(8)] + [H]; return dict(w=round((x1 - x0) * z), h=H, seal=seal, tag=tag, y=cut)

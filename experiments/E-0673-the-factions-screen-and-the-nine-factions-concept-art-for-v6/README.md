@@ -69,6 +69,8 @@ Page: https://claude.ai/artifact/Dg2UR11qD1joLMhNkbRNjx (slug `66a09418-d1a3-457
 
 **Round 7 (point 2664):** `concept.py`, `run-concept.sh` (Codex): three top bars after the fort's (`bar-a` coloured shapes on paper, `bar-b` paper labels on dark wood, `bar-c` big woodcuts on paper), each drawn as two halves at twice its size and joined by `join.py`; three columns (`col-a` pennants, `col-b` medallions, `col-c` cards). The working screen: no numbers beside toggles, a pressed faction's facts in three rows. Waiting for the designer's pick; then the picked bar and column are cut into the working screen, here and in E-0675.
 
+**Round 8 (point 2667):** the column is `col-a`, the pennants: drawn blank (`pennants.py`, `run-pennants.sh` -> `pen-closed`, `pen-open`), cut by E-0675 `parts.py` `pennants`, digits by code on the seals and tags. The top bar after Stellaris from bar C (`concept2.py`, `run-concept2.sh`: `bar-d`, `bar-d2`, `bar-e`): the drawings come out 70 to 87 px high, so `join2.py` cuts them into their groups, scales them to 54 px and lays plain paper between; `#bar-1` (from `bar-e`), `#bar-2` (from `bar-d2`). In the working screens the bar is still a picture: its numbers do not move. Waiting for the designer.
+
 **The wagon picture:** accepted and saved into the event set as `n0148-1.png` (point 2606; 3 tries, $0.13).
 
 ## Verdict

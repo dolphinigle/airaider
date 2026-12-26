@@ -3,7 +3,7 @@ import base64, glob, io, json, os, re, shutil, numpy as np
 from PIL import Image
 from scipy import ndimage as nd
 os.chdir(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))); X = lambda n: glob.glob(f'../E-{n}-*')[0] + '/'; IC = X('0670'); W = json.load(open(IC + 'where.json')); ART = {}
-from parts import cards, strips, woodcut, tiers, topbar, clean
+from parts import cards, strips, woodcut, tiers, clean
 def put(k, im, q=88): b = io.BytesIO(); im.save(b, 'WEBP', quality=q, alpha_quality=88, method=4); ART[k] = 'data:image/webp;base64,' + base64.b64encode(b.getvalue()).decode()
 def icon(k, name, z=144, rim=''): put(k, Image.open(f'{IC}raw/cut/{W[name]}{rim}.webp').convert('RGBA').resize((z, z), Image.LANCZOS))
 for g in 'vegetables grain flax fruit flowers smokeleaf mandrake'.split(): icon('t-' + g, 'Goods tiles / Farm: ' + g.capitalize(), 330); icon('g-' + g, 'Goods / ' + g.capitalize())
@@ -15,7 +15,7 @@ cards(put, IC + 'raw/paper/')
 U = json.load(open(X('0642') + 'mock/units.json'))
 for u in ('ama', 'garrow', 'ursa'): put('u-' + u, Image.open(f"../../v5/public/img/units/{U[u]['pic']}-face.webp").convert('RGBA').resize((420, 420), Image.LANCZOS), 90)
 css = open(X('0669') + 'mock/play/paper-ground.css').read(); g = Image.open(io.BytesIO(base64.b64decode(re.search(r'--ground:url\(data:image/\w+;base64,([^)]+)\)', css)[1]))).convert('RGB'); put('page', g.crop((1150, 0, 1920, 1080)), 92)
-clean(put, g, 'sheet', 1156, 234, 0, 846); topbar(put, icon, glob.glob('../E-0673-*')[0] + '/raw/pics/tb-1.png')
+clean(put, g, 'sheet', 1156, 234, 0, 846); put('bar-1', Image.open(glob.glob('../E-0673-*')[0] + '/raw/look/s-bar-e.png'), 95)
 strips(put, 'raw/pics/st-farm.png')
 woodcut(put, 'raw/pics/wc-farm.png'); put('land', Image.open(IC + 'raw/paper/w-strip.webp').convert('RGBA'), 84)
 tiers(put, 'raw/pics/tu-c-2.png', 'w-c')
