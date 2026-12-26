@@ -41,7 +41,10 @@
    "holds": [
     "fight",
     "curio"
-   ]
+   ],
+   "picture": "q001-r4",
+   "words": "A clear, shallow stream in a thick old oak forest, running from side to side behind a flat mossy bank. Big ferns and round mossy stones line it, and further back one huge fallen oak, its bark green with moss and its torn roots in the air, lies across the water as a bridge. Behind it the forest goes on, trunk behind trunk.",
+   "light": "soft green daylight under the leaves, a few clear beams of sun on the water"
   },
   {
    "name": "Shooting glade",
@@ -122,7 +125,10 @@
    "holds": [
     "fight",
     "boss"
-   ]
+   ],
+   "picture": "q001-r12",
+   "words": "A big round hall of rough planks, built high up around the trunk of a living oak, which rises through the middle of the back of the hall and out through the roof. Robbers have filled it with what they stole: three crystal chandeliers hang from the branches, fine red and blue carpets hang on the plank walls, tall mirrors in golden frames lean between them, and a heavy carved chair stands against the trunk.",
+   "light": "warm light from the candles of the chandeliers, a little green daylight through the gaps between the planks"
   }
  ],
  "curios": [
@@ -175,7 +181,14 @@
     "Hollow oak",
     "Forest stream"
    ],
-   "after": "The birdhouse has no roof any more, and the box is gone from it."
+   "after": "The birdhouse has no roof any more, and the box is gone from it.",
+   "picture": "q001-c1-1",
+   "words": {
+    "title": "A birdhouse on a pole, one and a half times as high as a grown person.",
+    "before": "a big birdhouse of weathered boards with a little pointed shingle roof, on top of a tall wooden pole that stands in four short wooden feet, together one and a half times as high as a person. The corner of a small black iron box sticks out of its round hole.",
+    "after": "the same birdhouse on the same pole, without its roof, open at the top, its round hole empty and dark, and the little pointed roof lying at the foot of the pole."
+   },
+   "height": 1.55
   },
   {
    "name": "Noble outlaw",
@@ -201,7 +214,14 @@
     "Shooting glade"
    ],
    "after": "He stands at the log with a bright smile, his hand on his heart and the bow over his shoulder.",
-   "classic": "noble outlaw with a bow"
+   "classic": "noble outlaw with a bow",
+   "picture": "q001-c1-2",
+   "words": {
+    "title": "A handsome elf man on a log.",
+    "before": "a handsome grown elf man with long blond hair and pointed ears, in a nobleman's green jacket with golden buttons and torn sleeves, brown trousers and high boots, sitting alone on a short, thick log with a sad look, a longbow lying across his knees.",
+    "after": "the same man with the same face, hair and clothes, standing right in front of the same log with a bright smile, one hand on his heart, the longbow over his shoulder."
+   },
+   "height": 0.82
   },
   {
    "name": "Hare poacher",
@@ -462,7 +482,15 @@
     "Muddy cart road"
    ],
    "after": "He sits beside the free log bridge, laughing and rubbing a bump on his head.",
-   "classic": "fighter with a staff on a log bridge"
+   "classic": "fighter with a staff on a log bridge",
+   "picture": "q001-w1",
+   "words": {
+    "people": "1",
+    "title": "A narrow log bridge between two thick posts with a man on it, the man's head one and a half times as high as a grown person.",
+    "before": "One long, narrow, round log, resting at knee height on two thick wooden posts, one at its far end and one at its near end. In the middle of the log stands a huge, broad, bearded man in a brown leather vest, his legs wide apart, laughing, and holds a long wooden staff crosswise in both hands to bar the way.",
+    "after": "The same log on the same two posts, now empty and free. The same man sits on the ground beside its far end, laughing and rubbing a red bump on his head, his staff lying next to him."
+   },
+   "height": 1.9
   }
  ]
 }
