@@ -1,4 +1,4 @@
-"""A later tier's pieces, cut to tier 1's sizes and foot points: python3 cut2.py [part ...] -> raw/page/k/t2-<piece>.webp, raw/kit/kit3.json.  Parts: walls beams strips edges ends stairs parts yard roofs"""
+"""A later tier's pieces, cut to tier 1's sizes and foot points: python3 cut2.py [part ...] -> raw/page/k/t2-<piece>.webp, raw/kit/kit3.json.  Parts: walls2 beams strips edges3 rail2 stairs parts yard roofs"""
 import sys, os, json, numpy as np; from PIL import Image; from concurrent.futures import ProcessPoolExecutor as X
 import pieces3 as Q, tier2 as T; from scipy import ndimage as N; H, O, L, T_ = Q.H, Q.O, Image.LANCZOS, 't2-'
 A = lambda im: np.asarray(im)[..., 3] > 128
@@ -18,10 +18,8 @@ def beams():
 def strips():
     im = Q.load('t2-strip'); K = {}; a = A(im); R = runs(a[:600].mean(1) > .6, 50); print('strips', R); assert len(R) == 4
     for (y0, y1), k in zip(R, ('deck-a', 'deck-b', 'curb-a', 'curb-b')): w, h = (1280, 111) if k[0] == 'd' else (1440, 112); save(im.crop((130, y0, 130+w, y1)).resize((w, h), L), k, 0, 37, K)
-    r = runs(a[600:].mean(1) > .05, 40); print('rails', r); assert len(r) == 2
-    for (y0, y1), k in zip(r, ('rail-a', 'rail-b')): save(im.crop((196, 600+y0, 1476, 600+y1)).resize((1280, 94), L), k, 0, 88, K)
     for n, src, w in (('edge-deck', T_+'deck-a', 185), ('edge-curb', T_+'curb-a', 208)): save(Q.ends(n, src, w, K), n, w, 37, K)
-    save(Image.open(f'{O}/{T_}rail-a.webp').convert('RGBA').crop((300, 0, 485, 94)), 'edge-rail', 185, 88, K); return K
+    return K
 def edges():
     K = {}; im = lift(Q.load('t2-edge-up'), UP)
     for n in range(4): x = T.X0+n*T.STEP; x0 = max(0, x-22); save(im.crop((x0, 0, x+T.OUT+241, 941)), f'edge-u{n}', x+T.OUT+120-x0, 852, K)
@@ -56,10 +54,33 @@ def roofs():   # one stone (the walls') and one tile colour on every roof of the
     for n in K:
         f = f'{O}/{n}.webp'; a = np.asarray(Image.open(f).convert('RGBA')).astype(float).copy(); R, G, B = a[..., 0], a[..., 1], a[..., 2]; t = np.clip((R/np.maximum(G, 1)-1.6)/.45, 0, 1)*(R > 60)*(B > G*.55); o = a[..., 3] > 220; md = lambda m: np.median(a[m][:, :3], 0); tl = o & (t > .5); st = o & (t < .2) & (R > 110); kt = np.clip(np.array([172, 80, 64])/md(tl), .8, 1.6); ks = np.clip(np.array([191, 144, 108])/md(st), .8, 1.3); print(n, 'tiles', md(tl), 'stone', md(st)); t = N.gaussian_filter(t, 1.2)[..., None]; a[..., :3] = np.clip(a[..., :3]*(ks*(1-t)+kt*t), 0, 255); Image.fromarray(a.astype('uint8'), 'RGBA').save(f, quality=94, method=4)
     return K
-P = dict(walls=walls, beams=beams, strips=strips, edges=edges, ends=ends, stairs=stairs, parts=parts, yard=yard)
+# ---- by tier 1's rules (tier2b.py): outer walls of one piece, every wall its own stones, one low railing
+def strips_(sheet, lo=150):
+    im = Image.open(f'{H}/raw/pics/{sheet}.png').convert('RGB'); z = np.asarray(im).astype(int); m = ~((z[..., 0] > 170) & (z[..., 2] > 170) & (z[..., 1] < 110)); return im, [(p, q) for p, q in runs(m[im.height//3:im.height*2//3].mean(0) > .5, lo)]
+def walls2():
+    K = {}; k = {'u': 0, 'd': 0}; W = {t: Q.med(Image.open(f'{H}/raw/plan/look-t2-{t}.png').convert('RGBA'), b) for t, b in (('u', (10, 60, 230, 880)), ('d', (66, 60, 174, 880)))}
+    [os.remove(f'{O}/{f}') for f in os.listdir(O) if f.startswith((T_+'wall-', T_+'edge-u', T_+'edge-f')) or f.startswith(T_+'edge-d') and f[8].isdigit()]
+    for sh, t in (('t2-wu-a', 'u'), ('t2-wd-a', 'd'), ('t2-wd-b', 'd'), ('t2-wd-c', 'd')):
+        im, R = strips_(sh); assert len(R) == 6, (sh, R)
+        for p, q in R: c = im.crop((p+4, 0, q-4, im.height)).resize((240, 941), L).convert('RGBA'); c = Q.like(c, Q.med(c, (66, 60, 174, 880)), W[t]); save(lift(c, UP if t == 'u' else DN), f'wall-{t}{k[t]}', 120, 852, K); k[t] += 1
+    print(k); return K
+def edges3():
+    K = {}; w0 = Q.med(Image.open(f'{H}/raw/plan/look-t2-u.png').convert('RGBA'), (10, 60, 230, 600))
+    for sh, nm in (('t2-out', 'u'), ('t2-foot', 'f')):
+        im = Q.load(sh); R = strips_(sh)[1]; assert len(R) == 5, (sh, R)
+        for n, (p, v) in enumerate(R): x0 = max(0, p-24); c = im.crop((x0, 0, v-1, 941)); kf = kf if n else np.clip(w0/Q.med(c, (c.width-180, 60, c.width-6, 600)), .85, 1.2); save(lift(c, UP*kf), f'edge-{nm}{n}', c.width-120, 852, K)
+    im = Q.solid(Q.load('t2-rock')); import edges2 as E; wd = Q.med(Image.open(f'{H}/raw/plan/look-t2-d.png').convert('RGBA'), (8, 60, 50, 880))*DN
+    for n, (p, v) in enumerate(strips_('t2-rock')[1]):
+        c = im.crop((p, 0, v-1, 941)); a = np.asarray(c).astype(float).copy(); m = np.asarray(Q.melt(Image.new('RGBA', c.size, (0, 0, 0, 255)), l=c.width-190, t=130, b=130)).astype(float)[..., 3]/255; w = np.clip((np.arange(c.width)-(c.width-100))/40, 0, 1)[None]; pr = Q.med(c, (c.width-52, 100, c.width-12, 840)); rk = Q.med(c, (40, 100, c.width-120, 840)); rw = Q.med(E.rock((2100, 5200, 8600, 12300)[n], E.DW).convert('RGBA')); print('rock', n, 'prop', pr, wd.round(), 'rock', rk, rw); a[..., 3] *= m*(1-w)+w; a[..., :3] = 255*(1-(1-np.clip(a[..., :3]/255, 0, .995))**(np.clip(wd/pr, .7, 1.7)*w[..., None]+np.clip(rw/rk, .7, 1.7)*(1-w[..., None]))); save(Image.fromarray(a.astype('uint8'), 'RGBA'), f'edge-d{n}', c.width-120, 852, K)
+    return K
+def rail2():
+    im = Q.load('t2-short'); K = {}; [os.remove(f'{O}/{f}') for f in os.listdir(O) if f.startswith((T_+'rail-', T_+'edge-rail'))]
+    for k in range(5): y = 46+k*184; save(im.crop((196, y-4, 1476, y+94)), f'rail-r{k}', 0, 92, K); save(im.crop((1156, y-4, 1476, y+94)).resize((185, 98), L), f'edge-rail-r{k}', 185, 92, K)
+    return K
+P = dict(walls2=walls2, beams=beams, strips=strips, edges3=edges3, rail2=rail2, stairs=stairs, parts=parts, yard=yard)
 def run(k): return P[k]()
 if __name__ == '__main__':
     a = sys.argv[1:] or [*P, 'roofs']; f = H+'/raw/kit/kit3.json'; K = {}
     if 'roofs' in a: a.remove('roofs'); K.update(roofs())
     with X(3) as p: [K.update(k) for k in p.map(run, a)]
-    J = json.load(open(f)); J.update(K); json.dump(J, open(f, 'w')); print(len(K), 'pieces')
+    J = json.load(open(f)); [J.pop(k) for k in list(J) if k.startswith(T_) and not os.path.exists(f'{O}/{k}.webp')]; J.update(K); json.dump(J, open(f, 'w')); print(len(K), 'pieces')
