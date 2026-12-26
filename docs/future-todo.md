@@ -1229,3 +1229,13 @@ The designer, verbatim: "btw add note for building later when we do the building
 **Status:** waits for the designer's word · **Reported:** 2026-12-26
 
 The designer (D-1103 point 2833): "i suggest it should b ethe same with the fort (which is the same with sprites) so it all blends?" The accepted Decorate screen (E-0685) shows v5's 48 pictures as placeholders. The list: `v5/src/engine/data/decor.ts`; the style: [scene-art.md](design/scene-art.md#quest-curios), the sprites' own line, on transparency. The list can grow far beyond 48. Concept and art concept tables first (points 2831, 2832), size and price proposed before drawing. Near it: trophies from achievements (FT-062), decoration slots in buildings (FT-144). The menu's Relics icon is missing too (E-0670 has none; the mock uses a pot).
+
+## FT-146 — v6: when a good is short, building toggles take it before needs
+
+**Status:** v6 (the real game) · **Reported:** 2026-12-27 (D-1103 point 2866)
+
+The designer, verbatim: "pls add note for v6: when in shortage goods priority should go to toggles first before needs/consumptpin".
+
+- **The rule:** when the stock cannot cover everything, the switched-on toggles of the buildings draw first; what is left goes to the units' needs, shared out as today.
+- **v5 already runs in this order:** the week's home work with its toggles comes before the needs (`week/index.ts`, steps 3 and 4). Keep it in v6, and let the shortage forecast and the screens say the same.
+- **To settle when it is built:** (1) recipes: in v5 the buildings work one after another, so an earlier building's recipe can use up a good that a later building's toggle needs; (2) whether food is an exception, since a toggle could now leave mercs hungry, and a merc short of food for weeks leaves.
