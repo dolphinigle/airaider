@@ -829,7 +829,9 @@ function deriveOnce(C) {
       // the engine's nodeCost: only a production building's purchases hold Prestige (D-1103 point 1635, the dump's holdsPrestige)
       const holds = b.holdsPrestige;
       if (n.kind === 'room') { if (b.name === 'Dormitory') for (const L of D.roomLevels) add(b.name, n.label, tierHalf(Math.max(tierOf(L), b.buildTier)), 'room', false); else for (let t = 1; t <= 4; t++) add(b.name, n.label, tierHalf(Math.max(t, b.buildTier)), 'room', false); continue; } // every room the manpower row asks; a cell a tier (the thrall company is optional); a room is TX (D-1165)
-      if (n.max == null) continue; // an unlimited Job's places: counted from the producers row below (D-1066)
+      // a gatherer's or workshop's worker places: counted from the producers row below (D-1066), as 'Production', holding nothing. The Job is the
+      // test, not n.max: since the worker cap (D-1103 point 1834) their node's max is 4, and they were counted twice, the first time as holding Prestige
+      if (n.max == null || (n.kind === 'slot' && b.production && b.jobs[n.job ?? 0]?.max == null)) continue;
       const copies = n.id === 'special:decay' ? T.UNLIMITED_COUNT : n.max;
       // D-1079: a tier step is bought in the tier before its own (the T2 step by Lv 6), as the engine's nodeCost prices it; D-1165: a T(k-1).5
       // purchase, the half the engine gives it; a capped slot's copy in its copy tier's TX

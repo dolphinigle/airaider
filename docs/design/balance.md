@@ -441,14 +441,14 @@ No building holds a relic (D-1179); the relic a unit holds carries the whole rel
 - Designer: "the rule is we use 1, 6, 11, 16, 21 to guide first, THEN smooth it over all the other levels. this is because theyre the "jump" levels" (D-1100 point 16).
 - **Reads:** Lv 6 / 11 / 16 / 21, smoothed over the levels between.
 - **Check:** `R40`: a tier's hold = the Prestige held at its peak's end, less what the lower tiers' purchases hold, over the holding purchases it buys; a tier never holds less than the one below; on the walkthrough a holding purchase is bought once the Prestige held covers it (the engine's gate), in use never over held, and at each peak at most one purchase still waits.
-- **Status:** holds. The holds are 2 / 6 / 22 / 45 Prestige by tier (they were 2 / 10 / 25 / 45 with the Gate at 230; before it 2 / 8 / 21 / 44, raw 2.76 / 8.63 / 21.42 / 44.78, the held at the end of each peak over its holding purchases bought, rounded down; T1 at least 2, D-1103 point 1310). Only a gatherer's or a workshop's purchases hold Prestige, builds included (D-1103 point 1635, the designer: "only production should cost prestige."), so fewer share the same held (they were 2 / 6 / 19 / 45 while research and the quest and trade buildings held too). The paper's opening walkthrough gates a holding purchase on its own hold. The Prestige staff sit on the smooth curve between the macro rows (R11). It reads the held at the end of each peak level (the next row's start), Claude's choice (D-1102 point 12, the designer: "up to u"): a tier's purchases are bought through its peak, so the held at its end covers them.
+- **Status:** holds. The holds are 2 / 9 / 22 / 45 Prestige by tier (raw 2.76 / 9.91 / 22.61 / 45.8; T2's was 6 for a few hours, D-1103 point 2763: since the worker cap the paper counted the 64 worker places of the gatherers and workshops as holding purchases, which they are not; they were 2 / 10 / 25 / 45 with the Gate at 230; before it 2 / 8 / 21 / 44, raw 2.76 / 8.63 / 21.42 / 44.78, the held at the end of each peak over its holding purchases bought, rounded down; T1 at least 2, D-1103 point 1310). Only a gatherer's or a workshop's purchases hold Prestige, builds included (D-1103 point 1635, the designer: "only production should cost prestige."), so fewer share the same held (they were 2 / 6 / 19 / 45 while research and the quest and trade buildings held too). The paper's opening walkthrough gates a holding purchase on its own hold. The Prestige staff sit on the smooth curve between the macro rows (R11). It reads the held at the end of each peak level (the next row's start), Claude's choice (D-1102 point 12, the designer: "up to u"): a tier's purchases are bought through its peak, so the held at its end covers them.
 
 **R130. The Gate's Prestige is free and counted in** (D-1103 point 1826): the fort's gate, a Prestige building nobody works, gives a fixed Prestige by its tier, 10 / 20 / 30 / 40 in all (D-1103 point 2738, the designer: "the gate prestige bonus is too OP. should be reduce to 10 20 30 40."; was 10 / 20 / 70 / 230), and nothing else. Its step to tier k is the last buy of tier k and pays that tier's materials (T2 bricks and iron, T3 steel and glassware, T4 machinery and hardwood) at the half's price. The held on the table = the Prestige staff's + the Gate's (the step to tier k from tier k + 1's first row, T4's at Lv 21), and everything read off the held counts it: the ladder's rungs, the box rungs, the raids' start, the purchases' holds. So it makes nobody climb faster.
 - Designer: "it should work as a worker-less prestige building: each upgrade gives a fixed amount of prestige, nothing else. So that initially you dont start with negative prestige. the extra free prestige given from this should be subtracted from the math" / "gate size: sounds correct." (2026-12-20).
 - **Reads:** `GATE_PRESTIGE`; `pr.gate`, `pr.held`.
 - **Exception (so the opening is never short):** T1's hold (R40) reads the staff's held alone and stays 2, so the first 10 are a cushion of five T1 purchases.
 - **Check:** `R40`, `R41`, `R77` on the held with the Gate in it.
-- **Status:** holds: the first rungs are 10 dearer (◆22, 25, 28), the holds 2 / 10 / 25 / 45 (2 / 9 / 22 / 45 without it). The Prestige staff and 1 WP = 10 Prestige do not move.
+- **Status:** holds: the first rungs are 10 dearer (◆22, 25, 28), the holds 2 / 9 / 22 / 45 (2 / 10 / 25 / 45 with the Gate at 230). The Prestige staff and 1 WP = 10 Prestige do not move.
 
 **R41. The Prestige ladder is an outside bonus:** its prizes sit outside the progress and the quest budget; a rung lands about every 3 weeks at every level; the manpower the rungs give is the row's manpower at the level reached. **A rung's price is the Prestige held the week it falls due** (the rows' held, linear in weeks between the levels' reach; the Prestige staff smoothed, R11), so prices and pacing are both even. **The limit follows the held (D-1076):** a rung's manpower counts only while the Prestige held, read with everyone home, reaches it; its prize stays paid. On the table the held never falls (the Prestige staff smoothed, R11), so the limit at a level's reach is the rungs paid by then.
 - Designer: "nah prestige ladder shouldb e outside bonus. just scale it so the player keeps getting rewarded every few weeks." (2026-11-18); "manpower limit falls when prestige falls: should be yes." (D-1076, D-1103 point 609; held with everyone home, Claude's option 1); "the 20 -> 50 prestige gap is very noticable in the ladder, why?" / "there are some really weird ones too like 19 20 23 50 51???" (D-1101 point 1); "option 1 is fine." (D-1101 point 5).
@@ -1045,7 +1045,6 @@ Generated by `node tools/balance-table.mjs --doc` from the tunables; never edite
 <!-- balance:indicators:start -->
 - **R25**: linen runs 28.98 short on the weekly ledger with no opening stock (D-1046) (tunable: WALK_ORDER or WALK_MAKERS)
 - **R25**: herbs runs 2.34 short on the weekly ledger with no opening stock (D-1046) (tunable: WALK_ORDER or WALK_MAKERS)
-- **R40**: Lv 6 (T1's peak): 10 Prestige of purchases still wait for the Prestige held (tunable: the Prestige a purchase holds (the peaks, R40))
 - **R26**: starting wood 30, under the floor max(49.65 (START_WOOD 10 WP), the derived) (tunable: P.start.stock)
 - **R47**: T2: 3.3 purchases still wait on gold at Lv 11 (the walkthrough cannot afford the tier's price) (tunable: the progress (R47) or the prices (R49))
 - **R47**: T1: the walkthrough ends at -370 gold (tunable: the opening gold)
@@ -1538,13 +1537,13 @@ The Prestige a purchase holds and the rungs (R40, R41, R77); the purchases by ti
 <!-- balance:prestige:start -->
 | Lv | 6 | 11 | 16 | 21 |
 |---|---|---|---|---|
-| Prestige held (shown) | 84 | 428 | 1490 | 4952 |
-| A purchase of the tier holds | 2 | 10 | 25 | 45 |
+| Prestige held (shown) | 84 | 418 | 1440 | 4762 |
+| A purchase of the tier holds | 2 | 9 | 22 | 45 |
 
 | Rung | 0 | 1 | 2 | 3 | 4 | 5 | 9 | 14 | 19 | 29 | 39 | 59 | 79 | 99 | 103 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Week (a rung every 3) | 3 | 6 | 9 | 12 | 15 | 18 | 30 | 45 | 60 | 90 | 120 | 180 | 240 | 300 | 312 |
-| Prestige held it needs | 22 | 25 | 28 | 31 | 34 | 38 | 54 | 83 | 124 | 224 | 380 | 1008 | 2479 | 5030 | 6630 |
+| Prestige held it needs | 22 | 25 | 28 | 31 | 34 | 38 | 54 | 82 | 115 | 214 | 370 | 958 | 2273 | 4840 | 6440 |
 | Manpower it adds | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 1 | 1 | 0 |
 | Manpower limit after it | 5 | 5 | 6 | 6 | 7 | 7 | 8 | 10 | 12 | 15 | 18 | 25 | 32 | 39 | 40 |
 
@@ -2223,7 +2222,7 @@ Generated from `v5/src/engine/params.ts` by `node tools/rec.mjs index`; `check` 
 | `base.wpToGold` | `10` | balance.md "Peg": 1 WP = 10 gold (D-0302, D-0321) |
 | `morale.pointsPerWp` | `10` | balance-numbers.md "morale": Morale and Terror ARE WP, shown x10: an item's points = 10 x the WP it draws, staff give 10 a WP split over the units served |
 | `prestige.buildingPerW` | `10` | balance-numbers.md "prestige": Prestige IS WP, shown x10; was 31 (E-0260). The one rate the Prestige side reads |
-| `prestige.purchase` | `[2, 6, 22, 45]` | balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (never a Job slot, D-1103 point 2533); was [2, 10, 25, 45] |
+| `prestige.purchase` | `[2, 9, 22, 45]` | balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (never a Job slot, D-1103 point 2533); was [2, 6, 22, 45] |
 <!-- params:end -->
 
 ## 6. Open questions for the designer
