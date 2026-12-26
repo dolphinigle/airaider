@@ -137,17 +137,27 @@ def frame(t):
     for k, w, xs in (('deck', c['walk'], ['plain and sound', 'a little worn', 'mended in one place', 'a chipped edge and a little moss']), ('curb', c['ground'], ['plain and sound', 'a little worn', 'small tufts of grass', 'a few small white flowers at its foot'])):
         im, d = new()
         for n in range(4): y = 60+n*225; z = 54 if k == 'deck' else 62; d.rectangle((0, y, 1672, y+z), fill=p['pale']); d.rectangle((0, y+z, 1672, y+112), fill=p['front']); d.line((0, y+z, 1672, y+z), fill=p['up'][0], width=3)
-        save(t, n_+k, im, head(c)+f'Draw four long level strips of this fort\'s walkway {"on its upper floors" if k == "deck" else "on the ground"}, one above the other, each running off both sides of the picture: {w}. The floor on top is seen a little from above, a broad light band, half the height of the strip; its front under it is plainly darker. Top and bottom edge are straight and level. All four are the same walkway; only this differs, from top to bottom: '+num(xs), f'look{t}-side')
-    im, d = new(); I = p['iron']
+        if 'carpet' in w: [(d.rectangle((0, 60+n*225+9, 1672, 60+n*225+z-10), fill=(168, 44, 48)), d.line((0, 60+n*225+z+22, 1672, 60+n*225+z+22), fill=p['up'][0], width=3)) for n in range(4)]
+        save(t, n_+k, im, head(c)+f'Draw four long level strips of this fort\'s walkway {"on its upper floors" if k == "deck" else "on the ground"}, one above the other, each running off both sides of the picture: {w}. The floor on top is seen a little from above, a broad light band, half the height of the strip; its front under it is plainly darker{" and just as high as the floor above it, as in the plan" if "carpet" in w else ""}. Top and bottom edge are straight and level. All four are the same walkway; only this differs, from top to bottom: '+num(xs), f'look{t}-side')
+    I = p['iron']
+    if c.get('lower'):   # the floors below the ground, of the cellar's own stone, without the carpet
+        im, d = new()
+        for n in range(4): y = 60+n*225; z = 54; d.rectangle((0, y, 1672, y+z), fill=p['dn'][4]); d.rectangle((0, y+z, 1672, y+112), fill=p['dn'][1]); d.line((0, y+z, 1672, y+z), fill=p['dn'][0], width=3)
+        save(t, n_+'deckb', im, head(c)+f'Draw four long level strips of the walkway in this fort\'s cellar, one above the other, each running off both sides of the picture: {c["lower"]}. There is no carpet. The floor on top is seen a little from above, a broad light band, half the height of the strip; its front under it is plainly darker. Top and bottom edge are straight and level. All four are the same walkway; only this differs, from top to bottom: '+num(['plain and sound', 'a little worn', 'a few small cracks', 'a chipped edge']), f'look{t}-down')
+    im, d = new()
     for k in range(5):
         y = 46+k*184; d.rectangle((0, y+16, 1672, y+30), fill=I); d.rectangle((0, y+76, 1672, y+82), fill=I)
+        if 'baluster' in c['rail']:   # a broad handrail on turned balusters, five to a stretch, the seam between two of them
+            d.rectangle((0, y-6, 1672, y+99), fill=M); d.rectangle((0, y-4, 1672, y+16), fill=I)
+            for x in range(228-320, 1992, 64): d.rectangle((x-6, y+16, x+6, y+93), fill=I); d.ellipse((x-12, y+38, x+12, y+82), fill=I); d.rectangle((x-12, y+86, x+12, y+93), fill=I)
+            continue
         for x in range(196-320, 1992, 320): d.rectangle((x-9, y+4, x+9, y+93), fill=I); d.ellipse((x-13, y-6, x+13, y+18), fill=I)
     save(t, n_+'short', im, head(c)+f'Draw five low railings of this fort\'s walkway, one above the other, exactly as low as in the plan: {c["rail"]}. All between them is open magenta. Clear bright edges on top, so that it reads well at a small size. All five are the same railing; only this differs, from top to bottom: '+num(['plain', 'a little worn', 'mended in one place', 'a thin green vine with a few small white flowers winds along it', 'slightly bent in one place'])+' Each runs off both sides of the picture.', f'look{t}-side')
     im, d = new(); Z, FOOT, RISE, RUN_, n = .93, 884, 784, 400, 13
     for cx in (290, 836, 1382):
         x0, x1, y1 = cx-RUN_*Z/2, cx+RUN_*Z/2, FOOT-RISE*Z; Tt = lambda q, dy=0: (x0+(x1-x0)*q, FOOT+(y1-FOOT)*q+dy); d.line((*Tt(0, -4), *Tt(1, 16)), fill=p['front'], width=46)
         for k in range(1, n+1): x, y = Tt((k-.5)/n); yy = FOOT-(FOOT-y1)*k/n; d.rectangle((x-44, yy, x+34, yy+26), fill=p['pale'])
-        for q in (.04, .36, .67, .98): x, y = Tt(q); d.rectangle((x-6, y-92, x+6, y), fill=I)
+        for q in ([.04+.94*v/11 for v in range(12)] if 'baluster' in c['stair'] else (.04, .36, .67, .98)): x, y = Tt(q); d.rectangle((x-6, y-92, x+6, y), fill=I)
         d.line((*Tt(.04, -90), *Tt(1, -90)), fill=I, width=12)
     save(t, n_+'stair', im, head(c)+f'Draw three steep stairs of this fort side by side, none touching another, each seen exactly from the side, climbing from the lower left to the upper right in thirteen level steps: {c["stair"]}. All three have the slope, the height and the width of the plan. The stair simply begins with its lowest step on the floor and ends with its highest, without a pillar or a thick post at either end. The left one is plain, the middle one old and worn, and a thin green vine winds up the handrail of the right one. Magenta shows under each stair, between its steps and between the posts of its handrail.', f'look{t}-down')
     im, d = new(); [d.rectangle((70+n*320, 50, 219+n*320, 347), fill=R.GLASS) for n in range(5)]; [d.rectangle((90+n*250, 470, 209+n*250, 555), fill=I) for n in range(3)]; [d.rectangle((900+n*250, 460, 1051+n*250, 791), fill=p['post'] or p['up'][3]) for n in range(3)]

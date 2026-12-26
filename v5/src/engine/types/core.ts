@@ -206,6 +206,7 @@ export type NoteKind = 'death' | 'left' | 'leveled' | 'held' | 'hurt' | 'rung' |
   | 'shortage' | 'runout' | 'request' | 'event' | 'season' | 'rare' // D-0629, D-0630
   | 'taste' | 'enjoy' // D-1103 point 1183: a need good served the first time; now and then, a good a merc uses
   | 'healed' // D-0642: an injury healed this week
+  | 'hardWon' | 'hardLost' // D-1103 point 2857: a hard or nightmare quest, won or lost
   | 'trained' // D-1103 point 1533: a lesson's level reached or the lesson done
   | 'taught' // D-1103 point 1543: a Trainer's lesson or conversion this week, and how its trainee did
   | 'eventOver' // D-1103 point 1527: a big event over this week

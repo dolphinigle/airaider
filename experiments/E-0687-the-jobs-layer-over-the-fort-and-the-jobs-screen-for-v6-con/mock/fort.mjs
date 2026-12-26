@@ -1,0 +1,20 @@
+// The fort behind the Jobs layer, from E-0674's pieces with E-0648's rooms, nobody in it (their cards stand in the rooms): node mock/fort.mjs -> raw/fort/near.png, far.png, mock/play/fort.js (after E-0685 mock/fort.mjs)
+import fs from 'fs'; import path from 'path'; import { fileURLToPath } from 'url';
+const H = path.dirname(fileURLToPath(import.meta.url)), X = path.join(H, '../..'), E = n => path.join(X, fs.readdirSync(X).find(d => d.startsWith(`E-${n}-`))), { chromium } = await import(E('0674') + '/browser.mjs');
+const R = fs.realpathSync(E('0648') + '/raw/final'), O = path.join(H, '../raw/fort'); fs.mkdirSync(O, { recursive: true });
+const ROOMS = { '0,3': ['garden', 'garden'], '1,3': ['library', 'reading-room'], '2,3': ['museum', 'exhibit-room'], '3,3': ['guild-hall', 'guild-hall'], '4,3': ['infirmary', 'infirmary'],
+  '0,2': ['dormitory', 'warm-dormitory'], '1,2': ['tavern', 'cozy-taproom'], '2,2': ['common-room', 'common-room'], '3,2': ['bathhouse', 'wash-house'], '4,2': ['scriptorium', 'scribe-s-room'],
+  '0,1': ['mess-hall', 'mess-hall'], '1,1': ['smithy', 'smithy'], '2,1': ['kitchen', 'cookhouse'], '3,1': ['tailor', 'sewing-room'], '4,1': ['war-room', 'map-room'],
+  '0,0': ['farm', 'farm'], '1,0': ['gate', 'gate'], '2,0': ['work-yard', 'work-yard'], '3,0': ['hunter-s-lodge', 'hunter-s-hut'], '4,0': ['pasture', 'pasture'],
+  '0,-1': ['prison', 'prison-below'], '1,-1': ['torture-chamber', 'torture-room-below'], '2,-1': ['mine', 'quarry-below'], '3,-1': ['brewery', 'brewhouse-below'], '4,-1': ['broker-s-hall', 'obedience-classroom-below'] };
+for (const [, r] of Object.values(ROOMS)) if (!fs.existsSync(`${R}/${r}.webp`)) throw r;
+const b = await chromium.launch({ args: ['--allow-file-access-from-files'], executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' });
+const p = await b.newPage({ viewport: { width: 1920, height: 1080 } }), er = []; p.on('pageerror', e => er.push(e.message)); p.on('requestfailed', r => er.push(r.url().slice(-60))); await p.goto('file://' + fs.realpathSync(E('0674') + '/raw/page') + '/index3.html'); await p.waitForTimeout(2500);
+await p.addStyleTag({ content: '#wrap{position:fixed!important;inset:0;z-index:99999;border:0!important;border-radius:0!important}#c{width:1920px!important;height:1080px!important}body{overflow:hidden}' });
+const { W, S, RW, RH, GP } = await p.evaluate(({ ROOMS, R }) => { for (const n of ['drawImage']) { const o = g[n].bind(g); g[n] = (...a) => { if (a[3] === 13400) { const w = 16800, h = a[4] * w / 13400; a[1] -= (w - 13400) / 2; a[2] -= h - a[4]; a[3] = w; a[4] = h } return o(...a) } }
+  const kinds = Object.values(FORT); for (const k in FORT) delete FORT[k]; let i = 0; for (const k in ROOMS) { FORT[k] = k === '1,0' ? 'gate' : kinds[i++ % kinds.length]; MY[k] = `file://${R}/${ROOMS[k][1]}.webp` } crew = 2; layout(); setWalk(); return { W, S, RW, RH, GP } }, { ROOMS, R });
+const V = { near: [.186, 452], far: [.158, 396] }, cells = {}; // the whole fort above one row of cards, and a step back above two: the scale, and where the middle of the five floors lies on the screen
+for (const n in V) { const [z, cy] = V[n], y = -(1.5 * S) + (540 - cy) / z, x = 2.5 * W + (960 - 875) / z, cell = cells[n] = {};
+await p.evaluate(([z, x, y]) => { life = false; walkers.length = 0; for (const k of ['flags', 'people', 'walkers']) on[k] = false; Z = z; X = x; Y = y; dirty = true }, [z, x, y]); await p.waitForTimeout(1800); await p.evaluate(() => { dirty = true }); await p.waitForTimeout(500); await p.screenshot({ path: `${O}/${n}.png` });
+for (const c in ROOMS) { const [a, f] = c.split(',').map(Number); cell[c] = [(a * W + GP / 2 - x) * z + 960, (-f * S - RH - y) * z + 540, RW * z, RH * z].map(v => Math.round(v * 10) / 10) } }
+fs.writeFileSync(path.join(H, 'play/fort.js'), 'window.CELL=' + JSON.stringify(cells) + ';window.ROOMS=' + JSON.stringify(Object.fromEntries(Object.entries(ROOMS).map(([k, v]) => [k, v[0]]))) + ';\n'); console.log(er, cells.near['4,3'], cells.far['0,3'], cells.far['4,-1']); await b.close();

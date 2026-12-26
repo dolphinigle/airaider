@@ -1,0 +1,9 @@
+// node corners.mjs <page> <out> [tiers] [shapes]   the tops of the outer walls close up: every roof end where it meets the wall it sits on
+import { createRequire } from 'module'; const { chromium } = await import('./browser.mjs');
+const [, , page, out, T = '3,4', I = '0,1'] = process.argv; const b = await chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' });
+const p = await b.newPage({ viewport: { width: 1100, height: 900 } }); p.on('pageerror', e => console.log(e.message)); await p.goto('file://' + page, { waitUntil: 'domcontentloaded' }); await p.waitForTimeout(500); p.setDefaultTimeout(90000);
+for (const t of T.split(',')) { await p.evaluate(n => document.getElementById('tier' + n).click(), t); for (const i of I.split(',')) { await p.evaluate(n => [...document.querySelectorAll('#shapes button')].filter(b => b.offsetParent)[n].click(), +i);
+  const E = await p.evaluate(() => { const o = []; for (const q of items) if (q.l === 'facade' && /edge-u|edge-f/.test(q.u)) { const f = q.lv; o.push([q.flip ? 'R' : 'L', f, q.flip ? q.x + 100 : q.x + q.w - 100, -f * S - RH, q.u.slice(2, -5), Math.round(q.clipY)]) } return o });
+  const n = Math.max(...E.map(e => e[1])); for (const e of E) { const last = !E.some(q => q[0] === e[0] && Math.abs(q[2] - e[2]) < 200 && q[1] === e[1] + 1); if (!last) continue;
+    await p.evaluate(([x, y]) => FORTDEMO.set(.8, x, y), [e[2], e[3]]); for (let k = 0; k < 60 && !(await p.evaluate(() => FORTDEMO.ready())); k++) await p.waitForTimeout(60); await p.waitForTimeout(250);
+    const c = await p.locator('#wrap').boundingBox(); await p.screenshot({ path: `${out}/${t}-${i}-${e[0]}-f${e[1]}.png`, clip: c }); console.log(t, i, ...e, c.width, c.height) } } } await b.close();

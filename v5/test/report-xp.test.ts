@@ -4,6 +4,7 @@
 // on a replay.
 import { describe, expect, it } from 'vitest';
 import { P, TOPICS, choices, jobOf, newGame, reportSections, reportTalk, rungsPaid, weekTopics, skillCap, skillXpGroups, skillXpNeed, skillXpText, skillXpView, standingAt, step, supportLevel, weekNotes, xpBar } from '../src/engine';
+import { noteCandidates } from '../src/engine/week/notes';
 import { gainSkillXp, weeklyXp } from '../src/engine/roster';
 import type { SkillName } from '../src/engine/data';
 import { reportPrompt } from '../src/ai/prompts/report';
@@ -147,6 +148,18 @@ describe('the week\'s notes (D-0600, D-0607)', () => {
     expect(weekNotes(s, s.report!, squad, [])).toEqual(notes); // the same on a replay
     const plain = questWeek(110, 100);
     expect(weekNotes(plain.s, plain.s.report!, plain.squad, []).some(n => n.kind === 'rich')).toBe(false); // a usual purse is no news
+  });
+
+  it('a hard or nightmare quest is spoken of by the squad, won or lost, in place of the plain result (D-1103 point 2857)', () => {
+    for (const [difficulty, words] of [['hard', 'a hard job'], ['nightmare', 'a nightmare of a job, the hardest kind there is']] as const) for (const result of ['win', 'failed'] as const) {
+      const { s, squad } = questWeek(110, 100);
+      Object.assign(s.quest.run!, { result }); s.quest.run!.quest.difficulty = difficulty; s.quest.run!.banked.tickets = [];
+      const n = weekNotes(s, s.report!, squad, []).find(x => x.kind === (result === 'win' ? 'hardWon' : 'hardLost'))!;
+      expect(n).toMatchObject({ why: `${result === 'win' ? 'won' : 'failed'} ${words}: Rats at the Ford`, topic: 'quest' });
+      expect(squad).toContain(n.unit);
+    }
+    const { s, squad } = questWeek(110, 100); s.quest.run!.quest.difficulty = 'medium';
+    expect(noteCandidates(s, s.report!, squad, []).map(n => n.kind).filter(k => k === 'win' || k === 'hardWon')).toEqual(['win']);
   });
 
   it('a held merc always speaks, first, in the Level ups section (D-0607, D-1180)', () => {

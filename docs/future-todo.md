@@ -1178,13 +1178,13 @@ The designer: "after we finalize the top bar and embassy concept arts, we should
 - **For v6:** the farm, the smithy and every production building take the one toggle too (concept-art.md, "One toggle"); their pictures still show the old one.
 - **The carved strips:** done for all 53 (point 2736): `docs/img/concept-art/building-strips/`, how: `docs/design/wood-carvings.md`.
 
-## FT-139 — v6: demolish an empty foundation or an empty dug room
+## FT-139 — v6: demolish a building, an empty foundation or an empty dug room
 
 **Status:** v6 (the real game) · **Reported:** 2026-12-26 (D-1103 point 2721)
 
 The designer, verbatim: "add note for v6: allow demolishing foundation as long as its empty. same for mines".
 
-- An empty **foundation** (above ground) can be taken down, and an empty **dug room** (below ground) filled in. A slot with a building in it cannot; this changes only that part of D-1200's "No demolishing".
+- An empty **foundation** (above ground) can be taken down, and an empty **dug room** (below ground) filled in. Since point 2855 a **building** can be demolished too ("btw you can also demolish foundaint/buildings … its a RARE case."): it leaves its empty foundation. Shown in the Build layer's mock (E-0685): a small button beside "Where does it go?", asked twice. An animation is optional, the implementor's choice, and needs no concept art (for example the drape and the squash of the other animations, with dust).
 - Claude read "mines" as the dug rooms, not the Mine building.
 - **To settle when it is built:** a slot that holds up another (a foundation or building above it, a dug room reached only through it), and whether any of the gold comes back.
 **FT-140: Dialogue for every curio (D-1103 point 2741).** The designer: "for all curios that requires talking, will have to create 1-2 dialogues per combination of (merc personality, curio)"; "i think each curio should have dialogues no? at least the merc saying things?" **What is written (point 2765, replaces the earlier count):** "should be (curio, ARCHETYPE, skill for curio, (is the chance < 33%, between 33 and 66, or above 66)). for each, write the comment before, comment when success, comment when failure." So nine comments for each curio, archetype (the 152 voices of `archetypes.json`) and skill of that curio: before, success and failure, at a chance under 33%, 33 to 66%, over 66%. Things too: "a doctoring bag? how curiosu". **What holds now (point 2783):** the curio never answers, only the merc speaks; lines about the curio itself only before at 50% or better and for success; under 50% and failure use lines shared between curios, five each by archetype and skill (before under 50%, failed at a bad chance, failed at a good one). Claude's pick, not answered yet: the two curio lines are the same whichever skill is used (1.9 million lines; with the skill 3.7 million). Thralls too. Samples: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ, "Curios". **For now one generic line an archetype, used at every curio (point 2787), written with the rest: a PLACEHOLDER, to be replaced by this to-do.** The writing for each curio waits for the designer's word; all other lines are written first (E-0684 `BRIEF.md`). **Also to do: take the target's reply out of E-0676's talking demo** (`demo2.js` `S.reply`, the `reply=` in `demo2_data.py`). **Earlier count:** per single curio that is about 12.9 million lines; Claude proposes per kind of curio (about 50), about 270,000. Only a to-do, not to be started yet ("just put it on the todolist so wedont forget"). The count since (point 2781): 16.4 million with 194 voices; the way is asked in E-0684. After the curios are final; read prompts.md first (plain speech, "who says that?").
@@ -1229,3 +1229,13 @@ The designer, verbatim: "btw add note for building later when we do the building
 **Status:** waits for the designer's word · **Reported:** 2026-12-26
 
 The designer (D-1103 point 2833): "i suggest it should b ethe same with the fort (which is the same with sprites) so it all blends?" The accepted Decorate screen (E-0685) shows v5's 48 pictures as placeholders. The list: `v5/src/engine/data/decor.ts`; the style: [scene-art.md](design/scene-art.md#quest-curios), the sprites' own line, on transparency. The list can grow far beyond 48. Concept and art concept tables first (points 2831, 2832), size and price proposed before drawing. Near it: trophies from achievements (FT-062), decoration slots in buildings (FT-144). The menu's Relics icon is missing too (E-0670 has none; the mock uses a pot).
+
+## FT-146 — v6: when a good is short, building toggles take it before needs
+
+**Status:** v6 (the real game) · **Reported:** 2026-12-27 (D-1103 point 2866)
+
+The designer, verbatim: "pls add note for v6: when in shortage goods priority should go to toggles first before needs/consumptpin".
+
+- **The rule:** when the stock cannot cover everything, the switched-on toggles of the buildings draw first; what is left goes to the units' needs, shared out as today.
+- **v5 already runs in this order:** the week's home work with its toggles comes before the needs (`week/index.ts`, steps 3 and 4). Keep it in v6, and let the shortage forecast and the screens say the same.
+- **To settle when it is built:** (1) recipes: in v5 the buildings work one after another, so an earlier building's recipe can use up a good that a later building's toggle needs; (2) whether food is an exception, since a toggle could now leave mercs hungry, and a merc short of food for weeks leaves.

@@ -1,0 +1,5 @@
+// node overlap.mjs <page> <out.json> [tier]   where every roof and wall piece lies and in what order it is drawn, for overlap.py
+const { chromium } = await import('./browser.mjs'); import fs from 'fs';
+const [, , page, out, t = '4'] = process.argv; const b = await chromium.launch({ executablePath: '/home/irvan/.cache/ms-playwright/chromium_headless_shell-1217/chrome-headless-shell-linux64/chrome-headless-shell' });
+const p = await b.newPage({ viewport: { width: 800, height: 600 } }); p.setDefaultTimeout(100000); await p.goto('file://' + page, { waitUntil: 'domcontentloaded' });
+fs.writeFileSync(out, JSON.stringify(await p.evaluate(t => { document.getElementById('tier' + t).click(); return [...document.querySelectorAll('#shapes button')].map(b => { b.click(); return { name: b.textContent, items: items.filter(o => o.l === 'roof' || o.l === 'facade').map(o => ({ l: o.l, u: o.u.slice(2, -5), z: zOf(o), lv: o.lv, x: o.x, y: o.y, w: o.w, h: o.h, flip: !!o.flip, clip: o.clip, clipY: o.clipY, clipB: o.clipB })) } }) }, t))); await b.close();
