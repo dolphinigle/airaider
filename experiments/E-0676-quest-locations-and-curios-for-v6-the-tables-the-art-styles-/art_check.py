@@ -19,7 +19,7 @@ def one(f):
                 bad += [f'{n} {w}: "{m}" needs man, men, woman or women after it' for m in re.findall(KIN2, t.lower())]
                 for name, rx in (('says where things go', PLACE), ('light, hour or season', LIGHT), ('the code says that', CODE), ('draws writing or people', DRAWS), ('kin words', KIN), ('a child', KID)):
                     bad += [f'{n} {w}: {name}: "{m}"' for m in re.findall(rx, t.lower()) if m not in c]
-            if kind == 'room' and not isinstance(v, str) and len(v[1].split()) > 8: bad.append(f'{n}: light of {len(v[1].split())} words (8)')
+            if kind == 'room' and not isinstance(v, str) and v[1] and len(v[1].split()) > 8: bad.append(f'{n}: light of {len(v[1].split())} words (8)')
             if kind == 'room' and isinstance(v, str) and next(r['cover'] for r in rows if r['name'] == n) == 'indoors': bad.append(f'{n}: indoors, so it needs a light of its own')
             if kind == 'curio' and len(v) < 3: bad.append(f'{n}: no height')
     out = [r['name'] for r in d['rooms'] if r['cover'] != 'indoors']; sky = {n: isinstance(A['R'].get(n), tuple) and len(A['R'][n]) > 2 and A['R'][n][2] for n in out}

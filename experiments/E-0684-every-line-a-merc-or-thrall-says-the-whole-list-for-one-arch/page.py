@@ -22,4 +22,20 @@ N['hours']=[round(x/N['hour'],1) for x in N['all']]
 N['now']=[N['ownM']+cm,sets*(N['ownM']+cm)+2*len(thrall)*(N['ownT']+ct)]; N['nowh']=round(N['now'][1]/N['hour'],1) # every line by gender (point 2801)
 (H/'counts.json').write_text(json.dumps(N,indent=1)); print(json.dumps(N))
 o=H/'raw/page'; o.mkdir(parents=True,exist_ok=True); j=lambda x:json.dumps(x,ensure_ascii=False).replace('</','<\\/')
-(o/'index.html').write_text((H/'page.html').read_text().replace('/*S*/',j(S)).replace('/*N*/',j(N)))
+# the trial's lines (raw/t2): 40 and six pairs by show.py's own draw (seed 2801), and every line of a voice in v/<slug>.json, [[group, skill, moment, when, man's, woman's]]
+import sys,random,collections; sys.path.insert(0,str(H)); import lines as L,show; from write import slug
+TAG,SEED='t2',2801; TR=show.rows(TAG); (o/'v').mkdir(exist_ok=True)
+def split(b): p=b.split('/',2 if b.startswith('own/') else 1); m,_,w=p[-1].partition(' | '); return [p[0],p[1] if len(p)==3 else '',m,w]
+def book(v):
+    d={}
+    for k in L.keys(v): d.setdefault(L.base(k),{'man':[],'woman':[]})
+    for r in TR[v]: d[L.base(r['k'])][L.sex(r['k'])].append(r['t'])
+    return [split(b)+[x['man'],x['woman']] for b,x in d.items() if x['man'] or x['woman']]
+B={v:book(v) for v in TR}; assert sum(len(m)+len(w) for b in B.values() for *_,m,w in b)==sum(len(r) for r in TR.values())
+for v in B: (o/'v'/f'{slug(v)}.json').write_text(json.dumps(B[v],ensure_ascii=False))
+g=random.Random(SEED); PA=[] # as show.py --pairs 6
+for v in g.sample([v for v in TR if len(L.genders(v))==2],6):
+    by=collections.defaultdict(lambda:collections.defaultdict(list)); [by[L.base(r['k'])][L.sex(r['k'])].append(r['t']) for r in TR[v]]
+    k=g.choice(sorted(k for k in by if len(by[k]['man'])==5==len(by[k]['woman']))); PA.append([v,*split(k),by[k]['man'],by[k]['woman']])
+T=dict(n=sum(len(r) for r in TR.values()),v=[[v.replace('thrall: ',''),slug(v),v.startswith('thrall')] for v in TR],s=[[v,L.sex(k),*split(L.base(k)),t] for v,k,t in show.spread(TAG,40,SEED)],p=PA,g=[[s['k'],s['t']] for s in S])
+(o/'index.html').write_text((H/'page.html').read_text().replace('/*S*/',j(S)).replace('/*N*/',j(N)).replace('/*T*/',j(T)))

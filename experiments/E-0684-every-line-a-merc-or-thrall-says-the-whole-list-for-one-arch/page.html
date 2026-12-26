@@ -1,5 +1,5 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Every line a merc says</title>
-<meta name="claude:search" content="The full writing list of a fantasy colony game: every moment at which a mercenary or thrall speaks, with a sample line for each in three voices, how many lines one archetype needs, and three ways to write the quest curios. Also: dialogue plan, bark list, line count.">
+<meta name="claude:search" content="The spoken lines of a fantasy colony game. First forty random lines and six moments with a man's and a woman's lines side by side, then every trial line of eleven voices to browse by voice and moment, then the plan: all the moments at which a mercenary or thrall speaks, with samples and counts. Also: dialogue samples, bark list, line count.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700;800&family=Alegreya+Sans:wght@400;500;700&display=swap">
 <style>
@@ -20,8 +20,18 @@ table{border-collapse:collapse;width:100%;table-layout:fixed}th,td{text-align:le
 td:first-child b{font-weight:700}td small{display:block;font-size:15px;color:var(--dim)}mark{background:none;color:var(--hot);font-size:15px;white-space:nowrap}.no{color:var(--dim)}
 ol{max-width:74ch;padding-left:22px}li{margin:0 0 10px}
 @media(max-width:760px){.who{display:flex}.who button{flex:1;padding:0 4px;font-size:15px}.v{display:none}[data-v="3"] .v3,[data-v="4"] .v4,[data-v="5"] .v5{display:table-cell}thead th:first-child{width:42%}.opt{grid-template-columns:minmax(0,1fr)}.bars a{grid-template-columns:minmax(0,1fr) 30% 54px;font-size:16px}}
+[hidden]{display:none!important}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.tabs button{background:none;color:#fff;border-color:#8fb5aa;border-radius:6px}.tabs button[aria-pressed=true]{background:#fff;color:#234a42}
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}.pick button{border-radius:6px}
+#forty{columns:2;column-gap:40px;margin-top:14px}#forty section{break-inside:avoid;margin:0 0 20px}h3{font:800 21px/1.2 Alegreya,serif;margin:0 0 4px}#forty p{margin:0;padding:7px 0;border-bottom:1px solid var(--line)}small{font-size:15px;color:var(--dim)}#forty small{display:block}
+.pair{margin:0 0 26px}.pair table,#all table{margin:0}.two thead th:first-child{width:50%}#all thead th:first-child{width:24%}#all td p{margin:0 0 5px}
+@media(max-width:760px){#forty{columns:1}#all thead{display:none}#all tr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);border-bottom:1px solid var(--line);padding:8px 0}#all tr.one{grid-template-columns:minmax(0,1fr)}#all td{border:0;padding:2px 12px 2px 0}#all td:first-child{grid-column:1/-1}}
 </style></head><body data-v="3">
-<header><h1>Every line a merc says</h1><p><span id="sum"></span></p></header>
+<header><h1>Every line a merc says</h1><p><span id="sum"></span></p><div class="tabs" role="group" aria-label="View"><button id="t0" aria-pressed="true">Samples</button><button id="t1" aria-pressed="false">Every trial line</button><button id="t2" aria-pressed="false">The plan</button></div></header>
+<main id="w0"><h2>A man and a woman of one kind</h2><p>Six moments picked at random. Torv stands for whoever is meant.</p><div id="pairs"></div>
+<h2>Forty lines at random</h2><p id="fp">Picked by code, none swapped.</p><button id="more">Forty others</button><div id="forty"></div></main>
+<main id="w1" hidden><h2 id="an"></h2><p>Man on the left, woman on the right.</p><div class="pick" role="group" aria-label="Voice" id="pv"></div><div class="pick" role="group" aria-label="Kind of moment" id="pg"></div><div id="all"></div></main>
+<div id="w2" hidden>
 <nav><div class="links" id="links"></div><div class="who" role="group" aria-label="Voice"><button id="v3" aria-pressed="true">onee-san</button><button id="v4" aria-pressed="false">coward</button><button id="v5" aria-pressed="false">thrall</button></div></nav>
 <main>
 <h2 id="count">One archetype</h2><p id="onep"></p><div class="bars" id="bars"></div>
@@ -30,9 +40,9 @@ ol{max-width:74ch;padding-left:22px}li{margin:0 0 10px}
 <div class="opt" role="group" aria-label="How to write the curios" id="opt"></div>
 <h2>A pirate captain's chest</h2><p>Two lines are about this very chest. The other three fit any lock.</p>
 <table id="chest"></table>
-</main>
+</main></div>
 <script>{
-const S=/*S*/,N=/*N*/;let c=0;
+const S=/*S*/,N=/*N*/,T=/*T*/;let c=0;
 const $=i=>document.getElementById(i),e=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;'),f=n=>n.toLocaleString('en-US'),big=n=>n>=1e6?(n/1e6).toFixed(1)+' million':f(Math.round(n/1000)*1000);
 const HEAD='<thead><tr><th>Moment</th><th class="v v3">onee-san</th><th class="v v4">coward</th><th class="v v5">Cheerful survivor, a thrall</th></tr></thead>';
 const cell=(x,i)=>`<td class="v v${i}">${x==='-'?'<span class="no">not said</span>':e(x)}</td>`;
@@ -57,5 +67,19 @@ function draw(){
 }
 $('onep').textContent='Five lines for each comment. Their own lines are written for each of 46 skills and fighting styles. Every line is split by gender. Whenever the game gets a new comment, every archetype gets its lines for it.';
 const v=i=>{document.body.dataset.v=i;for(const k of[3,4,5])$('v'+k).setAttribute('aria-pressed',k===i)};for(const k of[3,4,5])$('v'+k).onclick=()=>v(k);
-const hot=window.claude?.hot;hot?.snapshot(()=>({c,v:+document.body.dataset.v}));const start=d=>{if(d?.c>=0)c=d.c;if(d?.v)v(d.v);draw();document.getElementById(location.hash.slice(1))?.scrollIntoView()};hot?.ready?hot.ready(start):start(hot?.data);
+
+// the trial's lines
+const nm=s=>e(s).replaceAll('{n}','Torv'),sx={man:'Man',woman:'Woman'},thr=v=>v.replace(/^thrall: (.*)/,'$1, a thrall'),mo=(k,m,g)=>(g==='curio'?'Any curio':e(m))+(k?` <small>(${e(k)})</small>`:'');
+$('pairs').innerHTML=T.p.map(([v,g,k,m,w,a,b])=>`<div class="pair"><h3>${e(thr(v))}: ${mo(k,m,g)}</h3><table class="two"><thead><tr><th>Man</th><th>Woman</th></tr></thead><tbody>${a.map((x,i)=>`<tr><td>${nm(x)}</td><td>${nm(b[i])}</td></tr>`).join('')}</tbody></table></div>`).join('');
+const forty=s=>{const by={};for(const x of s)(by[x[0]]??=[]).push(x);$('forty').innerHTML=Object.entries(by).map(([v,l])=>`<section><h3>${e(thr(v))}</h3>${l.map(([,x,g,k,m,w,t])=>`<p>${nm(t)}<small>${sx[x]}, ${mo(k,m,g).replace(/<\/?small>/g,'')}</small></p>`).join('')}</section>`).join('')};forty(T.s);
+const got={},load=async i=>got[i]??=await(await fetch(`v/${T.v[i][1]}.json`)).json(),rnd=a=>a[Math.random()*a.length|0];
+$('more').onclick=async()=>{$('more').disabled=true;try{const B=await Promise.all(T.v.map((_,i)=>load(i))),o=[],seen=new Set;for(let i=0;o.length<40;i++){const j=i%T.v.length,gs=[...new Set(B[j].map(r=>r[0]))],g=rnd(gs),r=rnd(B[j].filter(r=>r[0]===g));const x=r[4].length&&(!r[5].length||Math.random()<.5)?'man':'woman',t=rnd(x==='man'?r[4]:r[5]);if(seen.has(t))continue;seen.add(t);o.push([(T.v[j][2]?'thrall: ':'')+T.v[j][0],x,r[0],r[1],r[2],r[3],t])}forty(o);$('fp').textContent='Forty others, picked at random just now.'}catch{$('fp').textContent='The lines did not load. Try again.'}$('more').disabled=false};
+let av=0,ag='prestige',tab=0,tick=0;
+$('pv').innerHTML=T.v.map((v,i)=>`<button id="pv${i}">${e(v[0])}</button>`).join('');$('pg').innerHTML=T.g.map(([k,t])=>`<button id="pg-${k}">${e(t)}</button>`).join('');
+async function all(){const me=++tick;T.v.forEach((_,i)=>$('pv'+i).setAttribute('aria-pressed',i===av));T.g.forEach(([k])=>$('pg-'+k).setAttribute('aria-pressed',k===ag));$('an').textContent=`${T.n.toLocaleString('en-US')} lines so far`;
+ let B;try{B=await load(av)}catch{$('all').textContent='The lines did not load. Try again.';return}if(me!==tick)return;const R=B.filter(r=>r[0]===ag),two=R.some(r=>r[4].length&&r[5].length),q=a=>`<td>${a.map(t=>`<p>${nm(t)}</p>`).join('')}</td>`;
+ $('all').innerHTML=R.length?`<table><thead><tr><th>Moment</th>${two?'<th>Man</th><th>Woman</th>':`<th>${R[0][4].length?'Man':'Woman'}</th>`}</tr></thead><tbody>${R.map(r=>`<tr${two?'':' class="one"'}><td><b>${mo('',r[2],r[0])}</b><small>${e([r[1],r[3]].filter(Boolean).join('. '))}</small></td>${two?q(r[4])+q(r[5]):q(r[4].length?r[4]:r[5])}</tr>`).join('')}</tbody></table>`:'<p>Nothing said here.</p>'}
+T.v.forEach((_,i)=>$('pv'+i).onclick=()=>{av=i;all()});T.g.forEach(([k])=>$('pg-'+k).onclick=()=>{ag=k;all()});
+const show=i=>{tab=i;for(const k of[0,1,2]){$('w'+k).hidden=k!==i;$('t'+k).setAttribute('aria-pressed',k===i)}if(i===1)all()};for(const k of[0,1,2])$('t'+k).onclick=()=>show(k);
+const hot=window.claude?.hot;hot?.snapshot(()=>({c,v:+document.body.dataset.v,tab,av,ag}));const start=d=>{if(T.v[d?.av])av=d.av;if(d?.ag)ag=d.ag;show(d?.tab??(document.getElementById(location.hash.slice(1))?2:0));if(d?.c>=0)c=d.c;if(d?.v)v(d.v);draw();document.getElementById(location.hash.slice(1))?.scrollIntoView()};hot?.ready?hot.ready(start):start(hot?.data);
 }</script></body></html>

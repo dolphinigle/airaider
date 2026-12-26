@@ -133,7 +133,7 @@ const nodeMark = (c: BuildCard): ReactNode => (c.built ? (c.room && c.state === 
  * eg it stars in center and spread out"; "each area with tis own specializtion"): the build menu as a tree from the centre. The hub is
  * the company; each sector (Morale, Farmland, Industry, Prestige, Quests, Thralls) spreads out in its own colour with its name large;
  * every building is a node behind the one it needs, joined by a line. A press selects a node: the bar under the tree carries its
- * facts (what it is for, its one price, what it lacks) with Build (◆ and the build together), Buy & build when only stall goods are
+ * facts (what it is for, its one price, what it lacks) with Build (goods and gold, no ◆: point 2793), Buy & build when only stall goods are
  * short, and Open its upgrades (its own screen, built or not). A phone lists the sectors instead.
  */
 export function BuildMenu({ s, cs, send, open, at: slot, onClose, onPick }: Pick<ScreenProps, 's' | 'cs' | 'send'> & { open: boolean; at?: Cell; onClose: () => void; onPick: (c: Choice) => void }) {

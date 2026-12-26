@@ -220,6 +220,7 @@ export type BaseCommand =
   | { t: 'makeUntil'; building: string; good: string; n: number | null } // D-0324: make until n in stock (null clears); any n: outside choices
   | { t: 'openSlot'; col: number; floor: number }                // D-1200: dig (below ground) or frame (above) a slot, gold by its floor; a listed choice
   | { t: 'move'; from: string; to: string }                      // D-1200: a building's slot to another open slot or a building's (they swap); free, outside choices
+  | { t: 'demolish'; at: string }                               // D-1103 point 2841: take down the Dormitory or Prison room on this slot (its beds free); outside choices
   | { t: 'stair'; floor: number; x: number }                     // D-1195: slide the stair from `floor` up along its floor (flavour only); outside choices
   | { t: 'decor'; n: number; at: { floor: number; x: number } | null } // D-1195, D-1200: place a decoration from the chest, move it, or put it away (null); outside choices
   | { t: 'assign'; unit: string; building: string; job: number }   // Job board (D-0320); job = index into JOBS[building]

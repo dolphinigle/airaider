@@ -2,7 +2,7 @@
 // Base screen's build menu (built or not), a building card's 🌳 or a tile's ▲N. One board that fits the view: the hero (its picture,
 // step, role, key number), four step columns (each named step's picture on top, the extras it opens under it as compact tiles), the
 // gold levels as coins, and the side panel (the picked node, its before and after from the engine, its costs, Build or Buy). An
-// unbuilt building shows its whole board greyed with Build first: one purchase of its Prestige and its build. Every number and word
+// unbuilt building shows its whole board greyed with Build first: one purchase, its goods and gold. Every number and word
 // comes from the engine's view models (week/research.ts); every buy is a listed engine choice with the text UI's id.
 
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -71,7 +71,7 @@ function Tile({ n, on, pick, coin }: { n: RNode; on: boolean; pick: (n: RNode) =
 }
 
 /** A column's head: the step's picture (grey until owned), its name, its gain and its price or gate; Build on an unbuilt building's
- *  first column (D-1192: one purchase of its Prestige and its build). */
+ *  first column (D-1192: one purchase, its goods and gold). */
 function StepHead({ t, n, tier, on, pick }: { t: RTree; n: RNode | null; tier: number; on: boolean; pick: (n: RNode) => void }) {
   const built = t.state === 'built';
   if (!n) return (

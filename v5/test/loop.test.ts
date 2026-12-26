@@ -9,7 +9,7 @@ import { describe, expect, it } from 'vitest';
 import { playIt } from './play';
 import { bedsInfirmary, hardGame, openBeds } from './unlock-helpers';
 import { buildBuy, choices, newGame, P, step } from '../src/engine';
-import { applyBaseCommand, makeBuilding } from '../src/engine/base';
+import { applyBaseCommand, makeBuilding, prestigeFree } from '../src/engine/base';
 import { injure, maxHp, newRelic, wage } from '../src/engine/roster';
 import type { Command, GameEvent, GameState } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
@@ -176,7 +176,7 @@ describe('loop.md "The opening"', () => {
     expect(s.gold - c.gold).toBeGreaterThanOrEqual(4 * w);
     expect(s.stock.wood! * 1).toBeGreaterThanOrEqual(c.wp); // wood is 1 WP a unit
   });
-  it('the staffed Library\'s own Prestige covers the Farm\'s Prestige after the first week, and the Mess Hall costs none (D-1103 point 1635 (D-0363: a standing base holds none; D-1192: it is part of its build)', () => {
+  it('after the Library\'s first week the Farm and the Mess Hall ask no Prestige (D-1103 points 1635, 2793), and the free Prestige covers a tier 1 upgrade', () => {
     let s = by(newGame({ seed: 1 }), 'skip');
     expect(s.base.prestige.held).toBe(P.prestige.gate[0]!); // D-1103 point 1826: the Gate's
     expect(buildBuy(s, 'Mess Hall')).toMatchObject({ state: 'locked', choice: null }); // closed before the Library
@@ -188,7 +188,8 @@ describe('loop.md "The opening"', () => {
     s = step(s, choices(s).find(c => c.cmd.t === 'assign' && c.cmd.unit === scribe.id)!.cmd).state;
     s = by(s, 'back');
     for (const id of ['end', 'next', 'skip']) s = by(s, id);
-    expect(buildBuy(s, 'Farm').chips.find(c => c.kind === 'prestige')).toMatchObject({ short: false });
+    expect(prestigeFree(s)).toBeGreaterThanOrEqual(P.prestige.purchase[0]!);
+    expect(buildBuy(s, 'Farm').chips.some(c => c.kind === 'prestige')).toBe(false);
     expect(buildBuy(s, 'Mess Hall').chips.some(c => c.kind === 'prestige')).toBe(false);
   });
 });
