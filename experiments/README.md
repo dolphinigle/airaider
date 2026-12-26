@@ -562,4 +562,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0682](E-0682-the-v6-interface-font-free-licences-for-steam-compared-on-th/) | The v6 interface font: free licences for Steam, compared on the real paper screens | research | done | Merriweather, SIL OFL 1.1, picked by the designer (D-1103 point 2770) | 2026-12-26 |
 | [E-0683](E-0683-the-quest-texts-again-for-v6-s-final-places-and-enemies/) | The quest texts again, for v6's final places and enemies | lab | done | "yes: 7,740 texts, every one read by a cold reader, 65 (0.8%) written again; accepted (point 2780)" | 2026-12-26 |
 | [E-0684](E-0684-every-line-a-merc-or-thrall-says-the-whole-list-for-one-arch/) | Every line a merc or thrall says: the whole list for one archetype | research | running | proposed, 301 moments and the curios; the moments answered, the curios wait for the designer | 2026-12-26 |
+| [E-0685](E-0685-the-building-screens-for-v6-the-build-layer-with-its-shelf-t/) | "The building screens for v6, the Build layer, the tree, a building going up, one not built yet (concept art)" | lab | running |  | 2026-12-26 |
 <!-- index:end -->
