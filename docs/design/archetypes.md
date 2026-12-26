@@ -27,6 +27,8 @@
 
 The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version. for example, the recruitment greeting, example speech, all the speech related for a merc is combination of (skill style, archetype, gender)"; "for most comments, eg commenitng on event etc, its per archetype". With the AI on, the AI writes them and is shown these as examples. This document is accepted (point 2777), so the writing can start.
 
+**The full list, moment by moment with samples, is proposed in E-0684 (point 2778) and replaces these tables once accepted.**
+
 **1. The merc's own lines, one set for each (skill or fighting style, archetype, gender).** 17 work skills and 29 fighting styles, 164 archetypes, 147 of them for both genders: 46 x 311 = **14,306 sets**, 10 lines each, about 143,000 lines (*the number of lines is Claude's proposal*). A race that can't have a style leaves that set to the others.
 
 | Line | When it is said | Lines a set | Now, offline |

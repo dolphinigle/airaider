@@ -1,0 +1,68 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Every line a merc says</title>
+<meta name="claude:search" content="The full writing list of a fantasy colony game: every moment at which a mercenary or thrall speaks, with a sample line for each in three voices, how many lines one archetype needs, and three ways to write the quest curios. Also: dialogue plan, bark list, line count.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;700;800&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17191c);--ink:light-dark(#1c1d20,#ecebe6);--dim:light-dark(#5b5e66,#a9abb0);--line:light-dark(#d9dade,#363a40);--top:#234a42;--say:light-dark(#edf3f0,#202b29);--bar:light-dark(#234a42,#7fb8a8);--hot:light-dark(#9c2f1e,#f09a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:130px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+header{background:var(--top);color:#fff;padding:28px max(4vw,16px)}header>*{max-width:1240px;margin-inline:auto}
+h1{font:800 clamp(32px,5vw,48px)/1.05 Alegreya,Georgia,serif;margin-block:0 10px}header p{margin-block:0;color:#dbe8e3}header p span{display:block;max-width:68ch}
+main{padding:8px max(4vw,16px) 60px;max-width:calc(1240px + 8vw);margin:auto}
+h2{font:800 30px/1.1 Alegreya,Georgia,serif;margin:44px 0 4px}h2+p{margin:0 0 12px;color:var(--dim);max-width:70ch}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);padding:10px max(4vw,16px)}nav>*{max-width:1240px;margin-inline:auto}
+.links{display:flex;gap:2px 18px;overflow-x:auto;white-space:nowrap}.links a{flex:none;color:var(--ink);text-underline-offset:3px;padding:6px 0}
+.who{display:none;margin-top:6px}button{font:700 16px "Alegreya Sans",sans-serif;min-height:44px;padding:0 12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}button[aria-pressed=true]{background:var(--top);color:#fff}:focus-visible{outline:3px solid var(--hot);outline-offset:1px}
+.bars{margin:20px 0 0;display:grid;gap:6px}.bars a{display:grid;grid-template-columns:minmax(150px,300px) minmax(0,1fr) 62px;gap:12px;align-items:center;color:inherit;text-decoration:none}.bars i{display:block;height:20px;background:var(--bar);border-radius:3px;min-width:3px}.bars b{text-align:right;font-variant-numeric:tabular-nums}.bars a:hover span{text-decoration:underline}
+.opt{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.opt button{text-align:left;font-weight:400;padding:14px 16px;border-radius:8px;line-height:1.4;display:block}.opt b{display:block;font:700 21px/1.2 Alegreya,serif;margin-bottom:4px}.opt em{display:block;font-style:normal;font-weight:700;margin-top:8px}
+table{border-collapse:collapse;width:100%;table-layout:fixed}th,td{text-align:left;vertical-align:top;padding:8px 14px 8px 0;border-bottom:1px solid var(--line)}thead th{color:var(--dim);font-weight:500;font-size:15px}thead th:first-child{width:25%}
+td:first-child b{font-weight:700}td small{display:block;font-size:15px;color:var(--dim)}mark{background:none;color:var(--hot);font-size:15px;white-space:nowrap}.no{color:var(--dim)}
+ol{max-width:74ch;padding-left:22px}li{margin:0 0 10px}
+@media(max-width:760px){.who{display:flex}.who button{flex:1;padding:0 4px;font-size:15px}.v{display:none}[data-v="3"] .v3,[data-v="4"] .v4,[data-v="5"] .v5{display:table-cell}thead th:first-child{width:42%}.opt{grid-template-columns:minmax(0,1fr)}.bars a{grid-template-columns:minmax(0,1fr) 30% 54px;font-size:16px}}
+</style></head><body data-v="3">
+<header><h1>Every line a merc says</h1><p><span id="sum"></span></p></header>
+<nav><div class="links" id="links"></div><div class="who" role="group" aria-label="Voice"><button id="v3" aria-pressed="true">onee-san</button><button id="v4" aria-pressed="false">coward</button><button id="v5" aria-pressed="false">thrall</button></div></nav>
+<main>
+<h2 id="count">One archetype</h2><p id="onep"></p><div class="bars" id="bars"></div>
+<div id="out"></div>
+<h2 id="curios">Curios on a quest</h2><p id="cp"></p>
+<div class="opt" role="group" aria-label="How to write the curios" id="opt"></div>
+<h2>One chest, nine lines</h2><p>A locked chest. The merc picks the lock. The chance changes how they talk about it.</p>
+<table id="chest"></table>
+<h2 id="ask">For you to decide</h2>
+<ol id="q"></ol>
+</main>
+<script>{
+const S=/*S*/,N=/*N*/;let c=1;
+const $=i=>document.getElementById(i),e=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;'),f=n=>n.toLocaleString('en-US'),big=n=>n>=1e6?(n/1e6).toFixed(1)+' million':f(Math.round(n/1000)*1000);
+const HEAD='<thead><tr><th>Moment</th><th class="v v3">onee-san</th><th class="v v4">coward</th><th class="v v5">Cheerful survivor, a thrall</th></tr></thead>';
+const cell=(x,i)=>`<td class="v v${i}">${x==='-'?'<span class="no">not said</span>':e(x)}</td>`;
+const row=r=>`<tr><td><b>${e(r[0])}</b>${r[2].includes('+')?' <mark>new</mark>':''}${r[1]?`<small>${e(r[1])}</small>`:''}</td>${[3,4,5].map(i=>cell(r[i],i)).join('')}</tr>`;
+const lines=s=>s.k==='own'?2*N.ownM:N.com[s.k][0];
+$('out').innerHTML=S.map(s=>`<h2 id="${s.k}">${e(s.t)}</h2><p>${e(s.d)}</p><table>${HEAD}<tbody>${s.r.map(row).join('')}</tbody></table>`).join('');
+$('links').innerHTML=S.map(s=>`<a href="#${s.k}">${e(s.t.replace(/^(Answers).*/,'$1').replace('Their own lines','Own lines').replace('A new Prestige tier','Prestige').replace('Setting out on a quest','Setting out').replace(/^Arriving.*/,'Arriving').replace(/^Before a fight.*/,'Before a fight').replace('Coming home from a quest','Coming home').replace('The end of the week','The week').replace(/^A comment.*/,'The paper'))}</a>`).join('')+'<a href="#curios">Curios</a><a href="#ask">To decide</a>';
+const C=[['Before, a small chance','Ara, this lock doesn\'t like me at all.','I can\'t open that. Why are you all looking at me?','I\'ve never opened one of these! Let\'s see!'],
+['Before, an even chance','Let me see. It may open if I ask nicely.','Maybe. Stand back, in case it\'s a trap.','It could work! It could also not work!'],
+['Before, a good chance','Such an easy little lock. One moment, sweetie.','I know this kind. My own door had one.','I know this one! Watch my fingers!'],
+['Opened, against the odds','It opened? Ara, ara. I\'m as surprised as you.','It opened! I did nothing! It just opened!','It opened! I only wiggled it!'],
+['Opened, an even chance','There. It only wanted a gentle hand.','Open. And no trap. I waited for the trap.','Click! Did you hear that? Click!'],
+['Opened, as expected','You see? Now, who wants to look first?','Open. Can we leave now?','Open! What\'s in it? Can I look?'],
+['Failed, as expected','No. I told you it didn\'t like me.','I said I couldn\'t. Now it\'s broken, and I was right.','It won\'t open! I tried so hard my ears hurt!'],
+['Failed, an even chance','Stubborn little thing. Leave it, sweetie.','It snapped. I\'ll be over there, by the door.','Oh. The pick broke. We nearly had it!'],
+['Failed, against the odds','How embarrassing. Don\'t tell anybody.','But that was the easy kind! What is happening?','I always get this one! Always! Not today!']];
+$('chest').innerHTML=HEAD.replace('Moment','')+'<tbody>'+C.map(r=>row([r[0],'','',r[1],r[2],r[3]])).join('')+'</tbody>';
+$('cp').textContent=`A line before, one when it works, one when it fails, each for a small, an even and a good chance. The ${f(N.curios)} curios can be written in three ways:`;
+const O=[['By the skill alone','He picks a lock. The line doesn\'t know what is inside. Two lines each.'],['By the skill and what is at stake','He picks the lock of a chest with gold in it. The line speaks of the gold. My pick.'],['Every curio by itself','He picks the lock of the pirate captain\'s chest. As you first said it.']];
+function draw(){
+ $('opt').innerHTML=O.map((o,i)=>`<button id="o${i}" aria-pressed="${i===c}"><b>${e(o[0])}</b>${e(o[1])}<em>${f(N.opt[i])} lines an archetype. With everything else ${big(N.all[i])} in all, about ${N.hours[i]>=48?Math.round(N.hours[i]/24)+' days':Math.round(N.hours[i])+' hours'} of writing.</em></button>`).join('');
+ O.forEach((_,i)=>$('o'+i).onclick=()=>{c=i;draw();$('o'+i).focus()});
+ $('sum').textContent=`${N.moments} moments and all the curios, ${f(N.one[c])} lines for one archetype. For all ${N.archetypes} archetypes and ${N.thralls+2} thralls that makes ${big(N.all[c])}, about ${N.hours[c]>=48?Math.round(N.hours[c]/24)+' days':Math.round(N.hours[c])+' hours'} of writing in the background.`;
+ const L=[...S.map(s=>[s.k,s.t,lines(s)]),['curios','Curios on a quest',N.opt[c]]],m=Math.max(...L.map(x=>x[2]));
+ $('bars').innerHTML=L.map(x=>`<a href="#${x[0]}"><span>${e(x[1])}</span><i style="width:${x[2]/m*100}%"></i><b>${f(x[2])}</b></a>`).join('');
+}
+$('onep').textContent='Five lines for each comment. Their own lines are written for each of 46 skills and fighting styles, for a man and a woman.';
+$('q').innerHTML=['Which way for the curios?','Is any moment missing, or should one go? Those marked "new" are mine; v5 has none of them. The biggest are a line for each of the 36 enemies and the ten lands.','Is the number of lines right? Five a comment. Their own: one greeting, three each for looking in, an everyday remark, a job and a quest, two for a relic.','The two gagged thralls only muffle, so they share one small set. Captives say nothing, as in v5. Keep both?'].map(x=>`<li>${e(x)}</li>`).join('');
+const v=i=>{document.body.dataset.v=i;for(const k of[3,4,5])$('v'+k).setAttribute('aria-pressed',k===i)};for(const k of[3,4,5])$('v'+k).onclick=()=>v(k);
+const hot=window.claude?.hot;hot?.snapshot(()=>({c,v:+document.body.dataset.v}));const start=d=>{if(d?.c>=0)c=d.c;if(d?.v)v(d.v);draw();document.getElementById(location.hash.slice(1))?.scrollIntoView()};hot?.ready?hot.ready(start):start(hot?.data);
+}</script></body></html>
