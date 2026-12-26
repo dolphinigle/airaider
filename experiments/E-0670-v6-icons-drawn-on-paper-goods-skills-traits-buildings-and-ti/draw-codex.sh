@@ -9,7 +9,7 @@ img=(); at="Use no reference image."
 for ref in "$@"; do img+=(-i "$here/$ref"); done
 (( $# == 1 )) && at="Pass the attached picture as the only referenced image."
 (( $# > 1 )) && at="Pass all $# attached pictures as the referenced images, in the order attached."
-brief="Use the built-in Codex image tool once on the ChatGPT subscription. Read \"$here/prompts/$id.txt\" and pass its whole text verbatim as the prompt. Square 1:1, 1024x1024. Set transparent_background true. $at Locate the generated PNG from output_hint and copy its unmodified bytes to \"$here/raw/pics/$id.png\". Report the saved path or the exact provider error."
+brief="Use the built-in Codex image tool once on the ChatGPT subscription. Read \"$here/prompts/$id.txt\" and pass its whole text verbatim as the prompt. Pass no size (the tool has no such field). Set transparent_background true. $at Locate the generated PNG from output_hint and copy its unmodified bytes to \"$here/raw/pics/$id.png\". Report the saved path or the exact provider error."
 t0=$(date +%s)
 timeout -k 30 900 codex exec --ignore-user-config --ignore-rules --skip-git-repo-check --ephemeral --enable code_mode --enable image_generation -m gpt-6.2-sol \
   -c 'model_reasoning_effort="low"' -c 'forced_login_method="chatgpt"' -c 'model_provider="openai"' \
