@@ -35,7 +35,7 @@ The designer (D-1103 point 2353): the relic subtypes are designed next, before l
 
 **Next:** "START HERE" below.
 
-## The effects for v6 (points 2558 to 2646): START HERE
+## The effects for v6 (points 2558 to 2648): START HERE
 
 **Settled by the designer:**
 - **Value 1★:** the 21 skills, +0.5 level a star.
@@ -60,7 +60,7 @@ For v6's builder: the Reliquary multiplies every effect (up to x1.3), so Prodigy
 - **Seen (Haiku):** no paste faults or broken relics. All twelve cel relics together score 6: it finds the tapestry, the ruby and the folding screen still soft and without outlines.
 - Cost of the style rounds: about $2.
 
-**ALL 2,112 ICONS ARE DRAWN (point 2646, 2026-12-26): relics are done** (point 2626: no economy check, no build; v6 is only being designed). For the game: `v6/relics/EFFECT-STAR-N.webp` in the assets repo; texts and tags in `table.json`; the page's first tab shows all.
+**ALL 2,112 ICONS ARE DRAWN (point 2646, 2026-12-26) AND RELICS ARE DONE (point 2648, "relic work done")** (point 2626: no economy check, no build; v6 is only being designed). For the game: `v6/relics/EFFECT-STAR-N.webp` in the assets repo; texts and tags in `table.json`; the page's first tab shows all.
 - **The run:** `icons.py plan-rest` dealt 1,848 onto ic-101 to ic-562; `draw-all.sh` drew them on the Codex subscription, ten at once, 09:52 to 10:50, about 75 s a sheet, no limit met; `follow.sh` cut and looked at each batch beside it. One chance refusal ("violence" on a tool chest, a crossbow, a crown and a chime) passed on the next try. Four sheets had two things run together or the wrong layout (`JOINED`/`EMPTY` in the cut) and were drawn again (`raw/pics/bad/`).
 - **The subscription's sheets are 1254 px, not 1536** (an icon about 500 px, not 600). Same style, scored blind (`stylecheck.py`: 4.8 and 4.8).
 - **What read as another thing:** `misread.py` (Opus judges Haiku's blind names against the types): 195 of 1,848, mostly tools few people know and things without a use in sight. `again2.py deal` gave each a look with the thing at work (a whetstone with a knife on it, chalk with its line, bellows blowing on coals), 49 sheets ic-601 on; `again2.py keep` had Haiku pick old or new side by side: the new one stays for 125 of 196. Judged again (on the new drawings), 67 still read as another thing (`raw/icons/misread.txt`), mostly odd tools (cooper's adze, hoof pick, tally stick); they stay, for the name beside the picture says what they are.
