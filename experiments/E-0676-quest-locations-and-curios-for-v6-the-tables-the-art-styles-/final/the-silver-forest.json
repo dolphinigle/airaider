@@ -1,0 +1,460 @@
+{
+ "location": "The silver forest",
+ "enemy": "Celestials",
+ "land": "Wilderness",
+ "rooms": [
+  {
+   "name": "White tree road",
+   "concept": "A wide straight path between two rows of tall white trees, their silver leaves meeting high above it like a roof.",
+   "ground": "Pale sandy path",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Kneeling angels' clearing",
+   "concept": "A round clearing with a ring of kneeling marble angels at its edge, all of them hiding their faces in their hands.",
+   "ground": "Short pale grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Silver brook",
+   "concept": "A shallow clear brook over white pebbles, with the long silver branches of willows hanging down into it.",
+   "ground": "A flat pebble bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Leaf sweepers' hut",
+   "concept": "A small white wooden hut with a row of rakes and brooms, and baskets of silver leaves as high as its roof.",
+   "ground": "Swept bare earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hollow of broken angels",
+   "concept": "A mossy hollow where huge broken marble angels lie half sunk in the ground, a head here and a wing there.",
+   "ground": "Soft white moss",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Low silver tunnel",
+   "concept": "A long low tunnel of bent white branches, grown together so thickly that only small spots of light come through.",
+   "ground": "Trodden silver leaves",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mirror pond",
+   "concept": "A round pond as smooth as a mirror, with the white trees around it standing upside down in the water.",
+   "ground": "A smooth grassy bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Owl hole trees",
+   "concept": "Thick old white trees with dozens of round owl holes in their trunks, and drifts of white feathers at their feet.",
+   "ground": "Firm dry earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Chapel of living trees",
+   "concept": "A small open chapel whose pillars and pointed arches have grown from living white trees, with a roof of silver leaves.",
+   "ground": "Flat white flagstones",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "White root cliff",
+   "concept": "A grey cliff with the white roots of the trees above running down it like a frozen waterfall.",
+   "ground": "Flat grey rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great marble angel",
+   "concept": "A wide glade with a marble angel as high as a castle at its end, its spread wings reaching over the treetops.",
+   "ground": "Short silver grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Oldest silver tree",
+   "concept": "One colossal tree of shining silver, its trunk as wide as a castle, with marble angels standing in rows between its roots.",
+   "ground": "Pale bare earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Gold in silver leaves",
+   "concept": "A raked heap of silver leaves, as high as a person's chest, with gold coins shining between the leaves.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "calls up a wind that blows the leaves off the coins",
+     "Attack"
+    ],
+    [
+     "Cooking",
+     "shakes the leaves through a flour sieve and keeps the coins",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Leaf sweepers' hut",
+    "White tree road"
+   ],
+   "after": "Only a low, loose heap of silver leaves is left, without a single coin."
+  },
+  {
+   "name": "Angel with a box",
+   "concept": "A marble angel standing proudly with one foot on a small locked box, like a hunter on his prey.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "tips the angel back and kicks the box out from under its foot",
+     "Work"
+    ],
+    [
+     "Mining",
+     "chips the marble foot loose from the box with hammer and chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Kneeling angels' clearing",
+    "Hollow of broken angels"
+   ],
+   "after": "The angel stands there with its foot in the air, and the box is gone."
+  },
+  {
+   "name": "Dragonkin behind a tree",
+   "concept": "A huge dragonkin man with an axe, hiding from the angels behind a white tree that is far too thin for him.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells him that nobody in this company has to hide",
+     "Talk"
+    ],
+    [
+     "Negotiation",
+     "offers him good pay and comrades to stand beside him",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Silver brook",
+    "White tree road"
+   ],
+   "after": "He stands beside the thin tree with a big toothy grin and the axe over his shoulder."
+  },
+  {
+   "name": "Leaf thief",
+   "concept": "A sly wolfkin woman in dark leather, stuffing silver leaves into a fat sack with both hands.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up from behind and pulls a rope tight around her wrists",
+     "Walk"
+    ],
+    [
+     "Intimidation",
+     "roars at her to drop the leaves and hold out her hands",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Owl hole trees",
+    "Low silver tunnel"
+   ],
+   "after": "She sits on the ground with a sour face, her roped hands tied to the neck of her own fat sack.",
+   "classic": "roped hands"
+  },
+  {
+   "name": "Unicorn hair on a branch",
+   "concept": "A crooked white branch sticking up out of a mossy stump, with long shining strands of unicorn hair caught in its twigs.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "winds the hair onto a spool without breaking a single one",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "picks off every hair, for they make the finest violin bows",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Mirror pond",
+    "Silver brook"
+   ],
+   "after": "The twigs of the branch are bare, without a single hair.",
+   "classic": "unicorn hair on a branch"
+  },
+  {
+   "name": "Rack of white bark",
+   "concept": "A wooden rack with thick rolls of thin white bark, as fine as paper, laid out to dry.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "presses the rolls flat and ties them into bundles",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows that this bark makes the best paper, and packs it all",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Leaf sweepers' hut",
+    "White root cliff"
+   ],
+   "after": "The rack is empty, with only a few curls of bark left on it."
+  },
+  {
+   "name": "Silver tree with pearls",
+   "concept": "A little tree of solid silver, as high as a person, with three fat pearls hanging on it like fruit.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts the thin silver stalks with pincers and takes the pearls",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the pearls down, one after the other",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Chapel of living trees",
+    "Kneeling angels' clearing"
+   ],
+   "after": "The little silver tree has three bare stalks, and the pearls are gone.",
+   "classic": "silver tree"
+  },
+  {
+   "name": "Stone wing shelter",
+   "concept": "A kneeling marble angel with its great wings bent forward like a tent, over a bed of dry leaves and blankets.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "puts everyone to bed there and binds their wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "stuffs the gaps with moss, so that everyone sleeps warm and dry",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Hollow of broken angels",
+    "White root cliff"
+   ],
+   "after": "The blankets under the stone wings are rumpled, and the bed of leaves is pressed flat."
+  },
+  {
+   "name": "Blessing statue",
+   "concept": "A marble angel on a low pedestal, holding out both open hands with a soft golden light in them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "kneels down and asks for its blessing in the coming fight",
+     "Work"
+    ],
+    [
+     "Nature",
+     "lays fresh white flowers at its feet, and it blesses the squad",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Mirror pond",
+    "Chapel of living trees"
+   ],
+   "after": "The light is gone from its open hands, and its marble face is smiling.",
+   "classic": "blessing statue"
+  },
+  {
+   "name": "Burning white bush",
+   "concept": "A white bush in roaring white flames that never burns up, throwing sparks in every direction.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "puts the flames out with a frost spell",
+     "Attack"
+    ],
+    [
+     "Alchemy",
+     "smothers the flames with a bag of white powder",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "White root cliff",
+    "Owl hole trees"
+   ],
+   "after": "The bush stands there white and whole, without a single flame."
+  },
+  {
+   "name": "Owl with a halo",
+   "concept": "A big white owl with a golden halo, sitting on a marble post with its beak open to call the angels.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches its neck until it forgets what it wanted",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "hoots to it like another owl that all is well",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Owl hole trees",
+    "Low silver tunnel",
+    "Kneeling angels' clearing"
+   ],
+   "after": "Its beak is shut, and it has turned its head all the way round to look the other way."
+  },
+  {
+   "name": "Angry unicorn",
+   "concept": "A snow-white unicorn stamping its hoof, its head down and its long sharp horn pointed at the squad.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "holds out an open hand and waits until it comes closer",
+     "Talk"
+    ],
+    [
+     "Tailoring",
+     "combs the burrs out of its mane until it stands still",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Silver brook",
+    "Mirror pond"
+   ],
+   "after": "It stands there calmly with its head high and its eyes half closed."
+  },
+  {
+   "name": "Gate of marble wings",
+   "concept": "Two marble wings, twice as high as a person, standing closed across the way like a gate, with a stone bolt between them.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "lifts the heavy stone bolt out and pushes the wings apart",
+     "Work"
+    ],
+    [
+     "Melee",
+     "knocks the stone bolt out with a hammer",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "White tree road",
+    "Low silver tunnel",
+    "Hollow of broken angels"
+   ],
+   "after": "The two marble wings stand wide open, and the stone bolt lies on the ground."
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+# The night market (Catfolk Bazaar, Wilderness). One writer for all ten places of the Bazaar. It is always night here.
+location: The night market
+enemy: Catfolk Bazaar
+land: Wilderness
+rooms:
+- name: Path of red lanterns
+  concept: A forest path at night between two rows of old trees, with round red paper lanterns on every branch.
+  ground: Trodden forest earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sellers' cart park
+  concept: A dark clearing full of parked handcarts, with tarpaulins, empty crates and the glow of the market behind the trees.
+  ground: Short grass with wheel tracks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Street of silk tents
+  concept: A narrow street of striped silk tents pitched between the tree trunks, all glowing from inside like lamps.
+  ground: Overlapping old carpets
+  cover: outdoors
+  holds: [fight, curio]
+- name: Smoky food street
+  concept: A row of open food stalls with smoking grills, steaming pots and strings of sausages under yellow lanterns.
+  ground: Trampled sawdust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bridge of little shops
+  concept: A covered wooden bridge over a dark forest stream, with a tiny lit shop in every one of its windows.
+  ground: A flat grassy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Shops in the trees
+  concept: Huge old trees with small shops built around their trunks at three heights, joined by ladders and rope bridges.
+  ground: Moss and flat roots
+  cover: outdoors
+  holds: [fight, curio]
+- name: Shadow theatre
+  concept: A small open-air theatre, with a big white cloth lit from behind and the black shadow of a paper palace on it.
+  ground: Woven straw mats
+  cover: outdoors
+  holds: [fight, curio]
+- name: Fortune teller's tent
+  concept: A round, dark blue tent with golden stars, shelves of crystal balls and hundreds of charms hanging from its roof.
+  ground: A thick dark blue carpet
+  cover: indoors
+  holds: [fight, curio]
+  classic: fortune teller's tent
+- name: Potion shop
+  concept: A crooked shop inside a hollow tree, with glowing bottles in every colour on shelves that wind up into the dark.
+  ground: Worn round floorboards
+  cover: indoors
+  holds: [fight, curio]
+  classic: potion shop
+- name: Lantern maker's tent
+  concept: A bright tent crowded with half-finished paper lanterns shaped like fish, moons and dragons, with pots of glue below.
+  ground: Boards covered with paper scraps
+  cover: indoors
+  holds: [fight, curio]
+- name: Giant paper cat
+  concept: The middle of the market, where a glowing cat of red and gold paper sits as high as a house between the tents.
+  ground: Swept bare earth
+  cover: outdoors
+  holds: [fight, boss]
+- name: Market master's tent
+  concept: A vast tent of black and gold silk, with golden scales as high as a tree and walls of tiny locked drawers.
+  ground: Deep red and gold carpets
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Crooked fortune teller
+  concept: A sly dragonkin woman with golden rings on her horns, behind a small table with a crystal ball, cards and a bowl of gold.
+  kind: person
+  skills:
+  - [Roguery, "swaps her marked cards for others and wins the whole bowl", Work]
+  - [Lore, "shows her that all her cards are the same, and she pays for silence", Talk]
+  holds: [gold]
+  rooms: ["Fortune teller's tent", Street of silk tents]
+  after: She sits behind her table with her arms crossed and a sulky face, and the bowl is empty.
+  classic: crooked fortune teller
+- name: Ring throwing game
+  concept: A low striped table with rows of wooden pegs and rope rings, and a small locked box on a stand as first prize.
+  kind: thing
+  skills:
+  - [Ranged, throws three rings in a row over the box and wins it, Attack]
+  - [Crafting, "bends the ring a little wider, so that it fits over the box", Work]
+  holds: [loot box]
+  rooms: [Smoky food street, Shadow theatre, Path of red lanterns]
+  after: A rope ring lies around the empty prize stand, and the box is gone.
+- name: Sword for hire
+  concept: A strong orc woman with a sword on her back, yawning on a crate beside a sign with a sword and a coin.
+  kind: person
+  skills:
+  - [Negotiation, agrees with her on a fair wage, Talk]
+  - [Melee, "fights a friendly bout with her, and she likes what she sees", Attack]
+  holds: [recruit]
+  rooms: ["Sellers' cart park", Path of red lanterns]
+  after: She sits up on the crate with a wide grin and a full purse in her hand, and the sign lies broken on the ground.
+- name: Pickpocket with long sleeves
+  concept: A slim man in a robe with very long, wide sleeves, sitting on a barrel and pulling one stolen purse after another out of them.
+  kind: person
+  skills:
+  - [Tailoring, knots and sews his sleeves together while he counts his purses, Work]
+  - [Intimidation, "roars at him to hold out his arms, and ties his sleeves together", Angry]
+  holds: [captive]
+  rooms: [Street of silk tents, Shadow theatre]
+  after: He sits on the barrel and sulks, his hands caught in his own two sleeves, which are knotted tightly together.
+  classic: pickpocket
+- name: Lantern fruit tree
+  concept: A small tree in a wooden tub, with round orange fruits that glow from inside like paper lanterns.
+  kind: thing
+  skills:
+  - [Nature, "twists off the ripe fruits, so that they keep their light", Work]
+  - [Alchemy, presses the glowing juice out of the fruits into bottles, Work]
+  holds: [material]
+  rooms: [Shops in the trees, Potion shop]
+  after: The little tree stands dark in its tub, with leaves but not one fruit.
+- name: Merchant's cart
+  concept: A two-wheeled merchant's cart with a striped roof, hung all over with pans, brushes, cloth rolls and jugs, one wheel broken.
+  kind: thing
+  skills:
+  - [Survival, packs the useful things into backpacks as travellers do, Work]
+  - [Athletics, loads everything onto broad shoulders and carries it off, Work]
+  holds: [goods]
+  rooms: ["Sellers' cart park", Bridge of little shops]
+  after: The cart leans on its broken wheel, with only empty hooks under its striped roof.
+  classic: merchant's cart
+- name: Waving golden cat
+  concept: A fat golden cat statue on a red stand, with a collar of rubies and one clawed paw that swings up and down without stopping.
+  kind: thing
+  skills:
+  - [Spirit, "calms the little spirit inside the statue, and the paw stops", Attack]
+  - [Smithing, "jams the paw with an iron nail, then opens the collar", Work]
+  holds: [valuable item]
+  rooms: ["Lantern maker's tent", "Fortune teller's tent"]
+  after: The paw hangs still in the air, and the ruby collar is gone from the cat's neck.
+- name: Noodle soup cart
+  concept: A small wooden cart with a big steaming pot of noodle soup, a yellow lantern and a stack of bowls.
+  kind: thing
+  skills:
+  - [Cooking, "seasons the soup, boils fresh noodles and serves everyone", "Work, then all Rest"]
+  - [Doctor, stirs in ginger and healing roots and serves everyone, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Smoky food street, Bridge of little shops]
+  after: The pot is empty and has stopped steaming, and the bowls stand there used and dirty.
+- name: Pot of catnip
+  concept: A big painted pot with a thick, bushy catnip plant, a picture of a very happy cat on its front.
+  kind: thing
+  skills:
+  - [Nature, "picks the strongest leaves to throw at the guards, who are all cats", Work]
+  - [Alchemy, "boils the leaves down to a spray that makes catfolk silly", Work]
+  holds: [next fight easier]
+  rooms: [Potion shop, Shops in the trees]
+  after: Only a few bare stalks stick out of the painted pot.
+- name: Burning paper dragon
+  concept: A long paper dragon on four poles, its whole back in flames and throwing sparks in every direction.
+  kind: thing
+  skills:
+  - [Magic, puts the fire out with a gust of icy wind, Attack]
+  - [Survival, beats the flames out with a wet blanket, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Lantern maker's tent", Shadow theatre]
+  after: Only the dragon's black wire frame is left on its four poles, without a spark.
+- name: Lookout on stilts
+  concept: A catfolk man on high stilts in a striped suit, looking over all the tents, a big wooden rattle in his raised hand.
+  kind: person
+  skills:
+  - [Leadership, tells him the guards want him to go off duty, Talk]
+  - [Artistry, "juggles for him, one showman to another, until he forgets the rattle", Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Street of silk tents, Path of red lanterns]
+  after: He stands on his stilts with a friendly smile, bowing low, and the rattle is stuck in his belt.
+- name: Hissing guard lynx
+  concept: A big lynx with a red collar, chained to a wooden post, hissing with flat ears and all its claws out.
+  kind: animal
+  skills:
+  - [Animal Handling, speaks softly to it and scratches it behind the ears, Talk]
+  - [Cooking, throws it a freshly fried fish, Work]
+  holds: ["danger: one injury"]
+  rooms: ["Sellers' cart park", Potion shop, "Lantern maker's tent"]
+  after: It lies on its back at the foot of the post, purring, with all four paws in the air.
+- name: Collapsed silk tent
+  concept: A big striped tent that has fallen down right across the way, a high tangle of silk, ropes and broken poles.
+  kind: thing
+  skills:
+  - [Crafting, mends the poles and puts the tent up again, Work]
+  - [Athletics, heaves the heavy poles upright and ties them fast, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Bridge of little shops, Shops in the trees, Smoky food street]
+  after: The tent stands upright again, open at the front and at the back, and the way leads straight through it.

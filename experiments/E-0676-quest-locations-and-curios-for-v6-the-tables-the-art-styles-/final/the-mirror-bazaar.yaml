@@ -1,0 +1,188 @@
+# The mirror bazaar (Catfolk Bazaar, Otherworld). One writer for all ten places of the Bazaar.
+location: The mirror bazaar
+enemy: Catfolk Bazaar
+land: Otherworld
+rooms:
+- name: Silver mirror gate
+  concept: A golden mirror as high as a castle gate, standing alone under a violet sky, its glass rippling like water.
+  ground: Smooth silver-grey stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Snow mirror row
+  concept: A row of tall mirrors with snowy mountains behind the glass, snow drifting out over stalls of fur hats and sledges.
+  ground: Dark tiles under thin snow
+  cover: indoors
+  holds: [fight, curio]
+- name: Jungle mirror row
+  concept: Tall mirrors with a steaming green jungle behind the glass, vines growing out over the frames and the fruit stalls.
+  ground: Mossy marble tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Sea mirror row
+  concept: Huge mirrors with a sunken ship and coral behind the glass, blue light rippling over stalls of shells and pearls.
+  ground: Wet blue tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of bent mirrors
+  concept: A long hall of curved golden mirrors that make every lamp and pillar look terribly long, fat or crooked.
+  ground: Black and white tiles
+  cover: indoors
+  holds: [fight, curio]
+  classic: hall of mirrors
+- name: Lane of empty frames
+  concept: A narrow lane between golden picture frames without glass, stacked and leaning as high as houses.
+  ground: Bare wooden boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Mirror makers' furnace
+  concept: A hot workshop with a glowing glass furnace, a tank of liquid silver and new mirrors cooling in wooden racks.
+  ground: Scorched stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Corner of broken mirrors
+  concept: A dark corner of the hall with cracked black mirrors and glittering heaps of broken glass as high as hills.
+  ground: A swept stone path
+  cover: indoors
+  holds: [fight, curio]
+- name: Market under the mirror roof
+  concept: A square of lantern-lit stalls under one vast mirror roof, in which the same market hangs upside down.
+  ground: Worn red carpets
+  cover: indoors
+  holds: [fight, curio]
+- name: Flower mirror arcade
+  concept: Arched mirrors with fields of lavender and roses behind the glass, petals blowing out over shelves of tiny bottles.
+  ground: Pink stone and loose petals
+  cover: indoors
+  holds: [fight, curio]
+- name: Ring of nine mirrors
+  concept: A huge round hall with nine giant mirrors in a ring, each showing another land under another sky.
+  ground: A round silver floor
+  cover: indoors
+  holds: [fight, boss]
+- name: Throne behind the glass
+  concept: A black hall with one mirror as high as a cathedral, and a shining golden throne that stands only behind the glass.
+  ground: Black polished glass stone
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Gold behind the glass
+  concept: A round mirror on a stand that shows a big heap of gold in front of it, although nothing is there.
+  kind: thing
+  skills:
+  - [Magic, "makes the glass as soft as water, reaches in and takes the gold", Attack]
+  - [Crafting, "sets a small mirror opposite, and the gold falls out on this side", Work]
+  holds: [gold]
+  rooms: [Hall of bent mirrors, Corner of broken mirrors]
+  after: The round mirror shows only the bare floor and one last forgotten coin.
+- name: Cube of mirrors
+  concept: A waist-high cube made of six mirrors, with a small locked box showing through a crack in one side.
+  kind: thing
+  skills:
+  - [Melee, smashes the cracked side with one blow, Attack]
+  - [Mining, "taps along the crack with hammer and chisel until one side breaks out", Work]
+  holds: [loot box]
+  rooms: [Corner of broken mirrors, Lane of empty frames]
+  after: One side of the cube is gone, with splinters in front of it, and there is nothing inside.
+- name: Woman in a snow globe
+  concept: A glass ball higher than a person on a golden foot, an elf woman in winter furs sitting inside it in whirling snow.
+  kind: person
+  skills:
+  - [Melee, breaks the glass with one well-aimed blow, Attack]
+  - [Magic, makes the glass ball burst like a soap bubble, Attack]
+  holds: [recruit]
+  rooms: [Snow mirror row, Market under the mirror roof]
+  after: The glass is gone, and she stands laughing on the golden foot with snow on her hair.
+  classic: person in a crystal ball or mirror
+- name: Blackmailer with letters
+  concept: An elegant elf man on a trunk full of other people's love letters, reading one of them aloud with a nasty smile.
+  kind: person
+  skills:
+  - [Roguery, creeps up behind him and ties a scarf over his mouth, Walk]
+  - [Lore, "knows his own darkest secret, and he goes quiet and gives himself up", Talk]
+  holds: [captive]
+  rooms: [Flower mirror arcade, Lane of empty frames]
+  after: He sits on the closed trunk, gagged with his own silk scarf, his wrists tied with a pink letter ribbon, and rolls his eyes.
+  classic: blackmailer
+- name: Pot of liquid mirror
+  concept: A black iron pot on three legs, full of bubbling liquid silver that mirrors everything around it.
+  kind: thing
+  skills:
+  - [Alchemy, ladles it into bottles without spilling a drop, Work]
+  - [Smithing, pours it into moulds and lets it cool to bars, Work]
+  holds: [material]
+  rooms: ["Mirror makers' furnace", Silver mirror gate]
+  after: The black pot is empty, with a thin silver rim where the liquid was.
+- name: Perfume maker's desk
+  concept: A wooden desk with five rising steps of tiny perfume bottles, like an organ with a hundred pipes, and a stool before it.
+  kind: thing
+  skills:
+  - [Nature, knows real flowers by their smell and packs the true ones, Work]
+  - [Doctor, "knows by the smell which ones are watered down, and packs the others", Work]
+  holds: [goods]
+  rooms: [Flower mirror arcade, Market under the mirror roof]
+  after: The five steps of the desk are empty except for a few glass stoppers.
+  classic: perfumes
+- name: Vain magic mirror
+  concept: A small golden mirror on a stand with a beautiful, sulking face in its glass, waiting for somebody to admire it.
+  kind: person
+  skills:
+  - [Artistry, recites a poem about its beauty until it wants to come along, Talk]
+  - [Negotiation, promises it a place in a palace where a hundred people will look at it, Talk]
+  holds: [valuable item]
+  rooms: [Hall of bent mirrors, "Mirror makers' furnace"]
+  after: The stand is empty, with only its velvet cloth hanging over it.
+  classic: magic mirror
+- name: Hot spring in a mirror
+  concept: A tall mirror with a steaming green spring behind the glass, warm water running over the frame into a wooden tub.
+  kind: thing
+  skills:
+  - [Survival, "tests the water and lets everyone soak their sore feet", "Work, then all Rest"]
+  - [Doctor, "washes everyone's wounds in the healing water", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Jungle mirror row, Sea mirror row]
+  after: The glass is grey and dull, no more water runs, and the tub is empty.
+- name: Crate of clockwork mice
+  concept: An open market crate full of grey clockwork mice with little brass keys in their backs.
+  kind: thing
+  skills:
+  - [Smithing, "winds them all up and lets them go, and the guards run after them", Work]
+  - [Roguery, "lets them go one by one down the wrong lane, and the guards follow", Work]
+  holds: [next fight easier]
+  rooms: [Market under the mirror roof, Lane of empty frames]
+  after: The crate is empty except for one little brass key.
+- name: Mirror full of fire
+  concept: A tall mirror with a volcano behind the glass, sparks and burning stones flying out of its frame.
+  kind: thing
+  skills:
+  - [Tailoring, "sews wet blankets together and pulls them over it", Work]
+  - [Athletics, "drags a heavy wet cloth up over the frame, close to the heat", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: ["Mirror makers' furnace", Corner of broken mirrors]
+  after: A thick wet cloth covers the whole mirror, and only a little steam rises from it.
+- name: Guard with a calling mirror
+  concept: A catfolk woman in gold-trimmed armour on a stool, talking to another guard's face in her small hand mirror.
+  kind: person
+  skills:
+  - [Intimidation, roars at her to put the mirror away, Angry]
+  - [Leadership, tells her that all is well and that she has been relieved, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Silver mirror gate, Hall of bent mirrors]
+  after: She sits there with her hands folded, and the small mirror lies on the ground, face down.
+- name: Crocodile in a mirror
+  concept: A wide golden mirror with a swamp behind the glass, a huge crocodile sticking halfway out of it with open jaws.
+  kind: animal
+  skills:
+  - [Ranged, "shoots at the frame beside its nose until it crawls back", Attack]
+  - [Animal Handling, "taps it on the nose with a stick, and it backs away", Work]
+  holds: ["danger: one injury"]
+  rooms: [Jungle mirror row, Sea mirror row]
+  after: The glass is whole and smooth, and the crocodile lies far back in the swamp behind it.
+- name: Door with a mirrored handle
+  concept: A tall mirror door shut in its silver frame, its golden handle to be seen only in the glass and not on the door.
+  kind: thing
+  skills:
+  - [Survival, closes both eyes and finds the handle by touch, Work]
+  - [Lore, "watches a hand in the glass, not on the door, until it finds the handle", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Snow mirror row, Silver mirror gate, Jungle mirror row, Sea mirror row]
+  after: The mirror door stands wide open in its silver frame.

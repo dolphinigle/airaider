@@ -1,0 +1,187 @@
+location: The blossom temple
+enemy: Eastern Empire
+land: Sanctum
+rooms:
+- name: Stairs under cherry trees
+  concept: A broad, mossy stone stair climbing a hill under an arch of pink cherry branches.
+  ground: Flat stones with petals
+  cover: outdoors
+  holds: [fight, curio]
+- name: Red bridge pond
+  concept: A high, round red bridge over a still garden pond, the water pink with fallen petals.
+  ground: A low grassy bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Blossom meadow
+  concept: A soft green hillside with a few huge old cherry trees, their round pink crowns wide apart, and blue hills behind.
+  ground: Short green grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hilltop garden pavilion
+  concept: A small six-sided pavilion with red pillars and a curved roof, on a mound of grey rocks among pink trees.
+  ground: Level mossy stones
+  cover: outdoors
+  holds: [fight, curio]
+  classic: garden pavilion
+- name: Lane of wishes
+  concept: A narrow lane between high wooden racks, hung with thousands of little wooden wish boards on red strings.
+  ground: Fine pale gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Temple veranda
+  concept: A long veranda of dark polished wood, its paper doors pushed open to a bright inner garden.
+  ground: Shining dark boards
+  cover: half covered
+  holds: [fight, curio]
+- name: Incense coil hall
+  concept: A dim red hall with hundreds of giant incense spirals hanging from its roof beams, sunlight falling through their smoke.
+  ground: Worn stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Golden screen room
+  concept: A bright room with tall folding screens of gold leaf, painted with cranes, waves and cherry branches.
+  ground: Fresh straw mats
+  cover: indoors
+  holds: [fight, curio]
+- name: Weeping cherry graves
+  concept: Old mossy gravestones under weeping cherry trees, whose pink branches hang down to the ground like curtains.
+  ground: Soft green moss
+  cover: outdoors
+  holds: [fight, curio]
+- name: Bird cage walk
+  concept: A garden path lined with tall poles, from which dozens of empty bamboo birdcages hang.
+  ground: Raked brown sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Thousand-year cherry tree
+  concept: One enormous old cherry tree, whose pink crown covers the whole temple court like a roof.
+  ground: Broad temple paving
+  cover: outdoors
+  holds: [fight, boss]
+- name: Goddess of hundred hands
+  concept: A high red and gold hall with a giant golden goddess, who holds a different thing in each of her hundred hands.
+  ground: Polished red floorboards
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Hungry wandering monk
+  concept: A big orc monk with prayer beads and a long staff, sitting beside his straw hat and looking sadly into his empty bowl.
+  kind: person
+  skills:
+  - [Cooking, fills his bowl with hot rice and vegetables, Work]
+  - [Negotiation, offers him a place in the company with three meals a day, Talk]
+  holds: [recruit]
+  rooms: [Stairs under cherry trees, Red bridge pond]
+  after: He sits there beaming, the straw hat on his head and the staff over his shoulder.
+  classic: wandering monk
+- name: Offering box thief
+  concept: A catfolk woman in a temple robe with very long sleeves, kneeling with both arms around a wooden offering box and shaking it.
+  kind: person
+  skills:
+  - [Tailoring, creeps up and knots her long sleeves together behind the box, Walk]
+  - [Intimidation, roars at her to stay just as she is, Angry]
+  holds: [captive]
+  rooms: [Lane of wishes, Incense coil hall]
+  after: She still kneels there hugging the box, her sleeves knotted behind it and her wrists roped, with a sour face.
+- name: Laughing stone monk
+  concept: A fat stone monk with a round belly, laughing so widely that visitors have filled his mouth with gold coins.
+  kind: thing
+  skills:
+  - [Lore, "rubs his belly three times, as is the custom, and the coins roll out", Work]
+  - [Athletics, tips him forward until all the coins roll out, Work]
+  holds: [gold]
+  rooms: [Hilltop garden pavilion, Weeping cherry graves]
+  after: He laughs on with an empty mouth.
+- name: Stone lantern with box
+  concept: A mossy stone lantern as high as a person, with a small box behind the thin stone bars where the light should be.
+  kind: thing
+  skills:
+  - [Melee, knocks out one of the bars with a short blow, Attack]
+  - [Mining, chisels out one of the bars, Work]
+  holds: [loot box]
+  rooms: [Temple veranda, Weeping cherry graves]
+  after: One of the stone bars is broken out, and there is nothing behind them.
+- name: Crystal cherry tree
+  concept: A small cherry tree in a pot, its blossoms made of clear pink crystal.
+  kind: thing
+  skills:
+  - [Tailoring, snips the blossoms off with fine scissors, Work]
+  - [Smithing, nips the crystal blossoms off with small pliers, Work]
+  holds: [material]
+  rooms: [Golden screen room, Hilltop garden pavilion]
+  after: The small tree stands in its pot with bare brown twigs.
+- name: Stand of painted fans
+  concept: A tall wooden stand with rows of open paper fans, painted with fish, flowers and mountains for the temple's visitors.
+  kind: thing
+  skills:
+  - [Artistry, picks out the most beautiful ones and folds them up, Work]
+  - [Crafting, mends the broken ribs and packs the fans into a box, Work]
+  holds: [goods]
+  rooms: [Stairs under cherry trees, Lane of wishes]
+  after: The tall stand is empty except for one torn fan.
+- name: Caged songbird
+  concept: A small blue bird in a golden cage on a wooden stand, singing sadly.
+  kind: animal
+  skills:
+  - [Animal Handling, coaxes the bird out onto a finger and takes the cage, Work]
+  - [Nature, whistles like a wild bird until it comes out, Work]
+  holds: [valuable item]
+  rooms: [Temple veranda, Golden screen room]
+  after: The bird sits on the bare stand and sings happily, and the golden cage is gone.
+  classic: caged songbird
+- name: Kind goddess shrine
+  concept: A small stone shrine with a smiling goddess in it, warm pink light and petals floating around her.
+  kind: thing
+  skills:
+  - [Spirit, "says a prayer, and the pink light closes everyone's wounds", "Work, then all Rest"]
+  - [Nature, "lays a fresh cherry branch before her, and she thanks everyone with new strength", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Blossom meadow, Weeping cherry graves]
+  after: The goddess still smiles, but the light is gone, and the petals lie at her feet.
+  classic: shrine that heals
+- name: Barrel of fortune sticks
+  concept: A wooden tube as big as a barrel, full of long bamboo fortune sticks, a few red ones for good luck among the black.
+  kind: thing
+  skills:
+  - [Spirit, says a short prayer and draws a red stick for everyone, Work]
+  - [Magic, draws a red stick for everyone with a small lucky spell, Attack]
+  holds: [next fight easier]
+  rooms: [Incense coil hall, Lane of wishes, Bird cage walk]
+  after: Only black sticks are left in the tube.
+- name: Cherry tree on crutches
+  concept: An old, crooked cherry tree leaning on wooden crutches, one of them broken, so that its heavy branches are about to come down.
+  kind: thing
+  skills:
+  - [Crafting, lifts the branch and mends the broken crutch, Work]
+  - [Doctor, splints the broken crutch like a broken leg, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Blossom meadow, Red bridge pond]
+  after: The tree leans safely on its crutches, one of them splinted with boards and rope.
+- name: Sleeping incense
+  concept: A bronze bowl of thick incense sticks, their sweet blue smoke so heavy that a fat temple cat snores at its foot.
+  kind: thing
+  skills:
+  - [Alchemy, throws in a powder that turns the smoke into nothing, Work]
+  - [Survival, smothers the sticks with wet sand, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Incense coil hall, Golden screen room, Temple veranda]
+  after: The sticks are out, the air is clear, and the cat is awake and stretches.
+  classic: sleeping incense
+- name: Pushy temple deer
+  concept: A temple stag with a red neckerchief, pushing its sharp antlers at everybody who has not brought any rice crackers.
+  kind: animal
+  skills:
+  - [Cooking, bakes it a pile of rice crackers on a hot stone, Work]
+  - [Animal Handling, feeds it crackers from a flat hand until it lies down, Work]
+  holds: ["danger: one injury"]
+  rooms: [Bird cage walk, Blossom meadow, Stairs under cherry trees]
+  after: It lies there with folded legs and chews, crumbs all over its nose.
+- name: Gate of paper charms
+  concept: A wooden gate pasted shut with hundreds of yellow paper charms, the red signs on them glowing.
+  kind: thing
+  skills:
+  - [Spirit, "says a prayer, and the charms let go", Work]
+  - [Alchemy, dissolves the paste with hot vinegar, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Red bridge pond, Hilltop garden pavilion, Lane of wishes]
+  after: The gate stands wide open, and the charms lie on the ground in a dull heap.

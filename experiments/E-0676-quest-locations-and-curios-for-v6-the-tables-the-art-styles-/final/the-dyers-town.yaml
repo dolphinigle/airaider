@@ -1,0 +1,188 @@
+# The dyers' town (Catfolk Bazaar, Settlement). One writer for all ten places of the Bazaar.
+location: The dyers' town
+enemy: Catfolk Bazaar
+land: Settlement
+rooms:
+- name: Paint-splashed town gate
+  concept: A fat white gate tower at the foot of a steep town, splashed all over with every colour of dye.
+  ground: Colour-stained cobblestones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Rainbow stairs
+  concept: The foot of a long, steep street of stairs, with red, blue and yellow water running down its gutters.
+  ground: A flat stone landing
+  cover: outdoors
+  holds: [fight, curio]
+- name: Street of long cloths
+  concept: A deep, narrow street with long cloths in ten colours hanging down from balcony to balcony, one behind the other.
+  ground: Smooth old paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Field of dye pits
+  concept: A wide open terrace with dozens of round stone pits, each full of another colour, like a giant paint box.
+  ground: A broad white stone path
+  cover: outdoors
+  holds: [fight, curio]
+- name: Foamy washhouse
+  concept: A long vaulted washhouse with stone basins full of pink and blue foam, and wooden washboards along the wall.
+  ground: Wet grey flagstones
+  cover: half covered
+  holds: [fight, curio]
+  classic: laundry
+- name: Town tailor's shop
+  concept: A tall, narrow shop with cloth rolls up to the ceiling, dress dummies, a long mirror and a cutting table.
+  ground: Floorboards with bits of thread
+  cover: indoors
+  holds: [fight, curio]
+  classic: tailor's shop
+- name: Long loom hall
+  concept: A long bright hall with a row of high wooden looms, a half-finished cloth in another colour on each one.
+  ground: Wide scrubbed floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Blue dye cellar
+  concept: A vaulted cellar with rows of open barrels, where walls, pillars and beams have all turned deep blue over the years.
+  ground: Blue-stained bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Red fountain square
+  concept: A small square with flowered balconies on all sides, and a stone fountain running bright red with dye.
+  ground: Round pink cobblestones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Yellow cloth roofs
+  concept: Flat roofs high above the town with a forest of poles, sunny yellow cloths drying on all of them.
+  ground: Flat warm clay tiles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant festival cloth
+  concept: A steep square under one enormous patterned cloth, as big as ten houses, hanging down over all the balconies.
+  ground: Flat red paving stones
+  cover: outdoors
+  holds: [fight, boss]
+- name: Hall of seven vats
+  concept: A high round hall with seven giant dye vats in the colours of the rainbow, fed by big stone cat heads.
+  ground: Colourful splashed stone
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Basket of dirty trousers
+  concept: A huge laundry basket heaped with rich people's dirty trousers, gold coins falling out of the pockets.
+  kind: thing
+  skills:
+  - [Roguery, goes through every pocket with two quick fingers, Work]
+  - [Athletics, holds each pair upside down and shakes it hard, Work]
+  holds: [gold]
+  rooms: [Foamy washhouse, Rainbow stairs]
+  after: The trousers hang over the edge of the basket with all their pockets turned inside out.
+- name: Box in red dye
+  concept: A low wooden tub of dark red dye, with the top of a small iron-bound box just showing above the surface.
+  kind: thing
+  skills:
+  - [Crafting, pulls the plug at the bottom and lets the dye run off, Work]
+  - [Alchemy, "drops in a powder that turns the dye to crumbs, and digs the box out", Work]
+  holds: [loot box]
+  rooms: [Blue dye cellar, Field of dye pits]
+  after: The tub is empty, its inside stained dark red.
+- name: Strong washerwoman
+  concept: A tall woman with mighty arms and a bored face, wringing out a whole wet carpet as if it were a handkerchief.
+  kind: person
+  skills:
+  - [Athletics, "holds the other end and wrings against her, and she loves it", Work]
+  - [Leadership, tells her that such arms are wasted on carpets, Talk]
+  holds: [recruit]
+  rooms: [Foamy washhouse, Red fountain square]
+  after: She stands there with a big grin, flexing one arm, the dry carpet rolled up over her other shoulder.
+- name: Vain cloth thief
+  concept: A dragonkin man posing with a stolen violet cloth as a cloak, a heap of other stolen cloths at his feet.
+  kind: person
+  skills:
+  - [Artistry, "asks to paint him in noble folds, and wraps him up while he poses", Talk]
+  - [Roguery, creeps up behind him and winds the cloth tightly around him, Walk]
+  holds: [captive]
+  rooms: [Yellow cloth roofs, Street of long cloths]
+  after: He stands wrapped in the violet cloth from his neck to his ankles, his hands tied inside it, with an offended face.
+  classic: wrapped in own curtain or flag
+- name: Rainbow sheep
+  concept: A fat sheep that fell into all the dye pits one after another, its thick wool striped in seven bright colours.
+  kind: animal
+  skills:
+  - [Tailoring, shears off the wool in one long rainbow, Work]
+  - [Animal Handling, holds it calmly between the knees and shears it, Work]
+  holds: [material]
+  rooms: [Field of dye pits, Rainbow stairs]
+  after: The sheep stands there shorn, thin and pink, with a very surprised face.
+- name: Donkey with dye powders
+  concept: A small grey donkey with coloured spots, carrying two wide open baskets heaped with red, blue and yellow dye powder.
+  kind: animal
+  skills:
+  - [Animal Handling, scratches its forehead until it lets itself be unloaded, Work]
+  - [Alchemy, tests the powders on a wet finger and packs up the pure ones, Work]
+  holds: [goods]
+  rooms: [Paint-splashed town gate, Field of dye pits]
+  after: The donkey stands there dozing, the two baskets on its back empty except for some coloured dust.
+  classic: dyes
+- name: Three fine silk dresses
+  concept: Three dress dummies in silk evening dresses, red, green and white, the white one sewn all over with real pearls.
+  kind: thing
+  skills:
+  - [Tailoring, undoes the hundred tiny buttons and folds the dresses up in paper, Work]
+  - [Lore, knows the famous dressmaker and packs up her three masterpieces, Work]
+  holds: [valuable item]
+  rooms: ["Town tailor's shop", Street of long cloths]
+  after: The three dress dummies stand there bare.
+  classic: fine dresses
+- name: Giant pan of yellow rice
+  concept: A flat iron pan as wide as a cartwheel over a small fire, full of yellow rice, chicken and red peppers.
+  kind: thing
+  skills:
+  - [Cooking, squeezes lemon over it and gives everyone a big plate, "Work, then all Rest"]
+  - [Survival, "keeps the fire low until the rice is done, and shares it out", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Red fountain square, Yellow cloth roofs]
+  after: The pan is scraped clean, with a lemon peel in it, and the fire is out.
+- name: Giant ball of wool
+  concept: A ball of thick red wool, higher than a person, on a low wooden stand, one loose thread hanging down.
+  kind: thing
+  skills:
+  - [Artistry, "makes it roll and hop past the guards, and no cat can resist that", Work]
+  - [Nature, "sends it off with a gust of wind, and no cat can resist chasing it", Attack]
+  holds: [next fight easier]
+  rooms: [Long loom hall, "Town tailor's shop"]
+  after: The wooden stand is empty, and one long red thread leads away from it.
+- name: Kettle of boiling dye
+  concept: A big copper kettle of boiling purple dye on three legs, one leg bent, leaning over and slopping onto the ground.
+  kind: thing
+  skills:
+  - [Smithing, hammers the bent leg straight again, Work]
+  - [Mining, "wedges a flat stone under the bent leg, as miners prop a roof", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Blue dye cellar, Foamy washhouse]
+  after: The kettle stands straight and steady, and nothing slops over its edge.
+- name: Pink rooster
+  concept: A rooster dyed bright pink by mistake, standing on a wooden post with a swollen chest, about to crow with rage.
+  kind: animal
+  skills:
+  - [Doctor, slips it a few calming drops on a piece of bread, Work]
+  - [Magic, "makes the air around it dark, so that it thinks it is night", Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Paint-splashed town gate, Red fountain square, Yellow cloth roofs]
+  after: It sleeps on its post like a pink ball, its head under its wing.
+- name: Snapping giant scissors
+  concept: A pair of enchanted iron scissors as tall as a person, standing upright on their handles and snapping their blades at everybody.
+  kind: thing
+  skills:
+  - [Smithing, tightens the big screw until they cannot move any more, Work]
+  - [Spirit, "drives the angry spirit out of them, and they snap shut", Attack]
+  holds: ["danger: one injury"]
+  rooms: ["Town tailor's shop", Long loom hall]
+  after: The scissors stand on their handles, shut and stiff, and do not move any more.
+- name: Gate with seven colours
+  concept: An iron street gate between two posts, locked, with seven big round buttons in seven colours, all mixed up, on its front.
+  kind: thing
+  skills:
+  - [Artistry, "presses the colours in the order of the rainbow, and it opens", Work]
+  - [Ranged, "hits the seven buttons in the order of the rainbow, and it opens", Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Street of long cloths, Rainbow stairs, Blue dye cellar, Long loom hall]
+  after: The iron gate stands wide open, and all seven buttons are pressed in.

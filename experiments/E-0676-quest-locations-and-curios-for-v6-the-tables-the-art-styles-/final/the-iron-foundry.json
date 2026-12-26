@@ -1,0 +1,459 @@
+{
+ "location": "The iron foundry",
+ "enemy": "Golems",
+ "land": "Caves",
+ "rooms": [
+  {
+   "name": "Red ore cave mouth",
+   "concept": "A wide cave mouth black with smoke, with iron rails running into it between heaps of rust-red ore.",
+   "ground": "Packed red dirt",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Black coal cave",
+   "concept": "A high cave with mountains of black coal, and wooden chutes coming down from holes in its roof.",
+   "ground": "Coal dust on rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ore cart tunnel",
+   "concept": "A straight low tunnel with lamps on its beams, and a row of tipped iron carts on a side track.",
+   "ground": "Flat gravel",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Boiler room",
+   "concept": "A round cave filled by one copper boiler as high as a house, its pipes spreading out like the legs of a spider.",
+   "ground": "Riveted iron plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "boiler room"
+  },
+  {
+   "name": "Wax golem room",
+   "concept": "A cool white cave with rows of golems made of yellow wax, standing on shelves and waiting to be cast in iron.",
+   "ground": "Clean stone, spotted with wax",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of giant moulds",
+   "concept": "A long hall with stone moulds leaning on its walls, each one hollow in the shape of a giant.",
+   "ground": "Raked black sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great hammer hall",
+   "concept": "A hall with a row of iron hammers as big as houses, driven by a huge water wheel.",
+   "ground": "Dented iron plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Steaming quench pool",
+   "concept": "A dark cave with a black pool under thick steam, iron arms and heads sticking out of the water.",
+   "ground": "Wet black rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Foundry workers' corner",
+   "concept": "A cosy hollow in the rock with wooden benches, tin cups, and leather aprons and boots hanging in a row.",
+   "ground": "Worn wooden boards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ledge of iron pots",
+   "concept": "A high ledge above the foundry, with huge pots of glowing iron passing behind it on chains, one after the other.",
+   "ground": "Broad iron grating",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Furnace giant",
+   "concept": "A furnace built like a sitting iron giant, as high as a church, with white fire in his mouth and belly.",
+   "ground": "Cracked hot stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Iron casting hall",
+   "concept": "A gigantic cavern where a pot as big as a house pours glowing iron into a mould shaped like a giant.",
+   "ground": "Black iron plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Wax golem with coins",
+   "concept": "A golem made of yellow wax, as high as a person, with a pattern of real gold coins pressed all over its chest.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "warms the wax until the coins slide out",
+     "Attack"
+    ],
+    [
+     "Artistry",
+     "lifts the coins out with a modelling knife",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Ore cart tunnel",
+    "Hall of giant moulds"
+   ],
+   "after": "The wax golem's chest is full of round empty holes."
+  },
+  {
+   "name": "Box under a hammer",
+   "concept": "A small iron box on an anvil, under a huge raised hammer in a wooden frame that could fall at any moment.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Roguery",
+     "pulls the box out with a long hook, and the hammer crashes down",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "snatches the box away faster than the hammer can fall",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Hall of giant moulds",
+    "Ledge of iron pots"
+   ],
+   "after": "The big hammer has come down and rests on the bare anvil."
+  },
+  {
+   "name": "Tired stoker",
+   "concept": "A strong orc woman with soot on her face, sitting on a heap of coal with her shovel and fanning herself with a cap.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "offers her better pay for work in the fresh air",
+     "Talk"
+    ],
+    [
+     "Nature",
+     "calls a fresh mountain wind down to her, and she wants to get out of here",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Black coal cave",
+    "Boiler room"
+   ],
+   "after": "She stands on the heap of coal with the shovel over her shoulder and a wide white grin."
+  },
+  {
+   "name": "Rune smith",
+   "concept": "A dragonkin man in a scorched leather apron, hammering a glowing rune into a huge iron hand on his anvil.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars at him until he puts the hammer down and holds out his hands",
+     "Angry"
+    ],
+    [
+     "Smithing",
+     "sneaks up and closes an iron ring around his ankle",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Great hammer hall",
+    "Ledge of iron pots"
+   ],
+   "after": "He stands at the anvil with a sour face, his wrists in irons, a big iron ball chained to his ankle.",
+   "classic": "ball and chain"
+  },
+  {
+   "name": "Sheep with steel wool",
+   "concept": "A fat sheep with a thick curly fleece of shining steel wool, chewing on a big iron nail.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Smithing",
+     "shears it with a pair of strong metal shears",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "scratches its forehead until it holds still, and combs the wool out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Red ore cave mouth",
+    "Foundry workers' corner"
+   ],
+   "after": "The sheep stands there pink and shorn, still chewing on its nail."
+  },
+  {
+   "name": "Coal cart",
+   "concept": "An iron cart on a short piece of rail, heaped with big shining lumps of the best black coal.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "picks out the best lumps and fills them into sacks",
+     "Work"
+    ],
+    [
+     "Survival",
+     "takes the hard coal that burns long and without smoke",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Red ore cave mouth",
+    "Ore cart tunnel"
+   ],
+   "after": "The cart is empty, with only black dust at its bottom.",
+   "classic": "coal cart"
+  },
+  {
+   "name": "Heavy golden hammer",
+   "concept": "A golden smith's hammer standing on an iron block, so heavy that the block has bent under it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "lifts it off with both arms and a loud groan",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "asks the old smith's spirit for it, and it becomes light",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Wax golem room",
+    "Foundry workers' corner"
+   ],
+   "after": "The bent iron block stands there with nothing on it but a deep dent."
+  },
+  {
+   "name": "Tub of cold milk",
+   "concept": "A wooden tub full of ice water, with a dozen jugs of milk standing in it to keep cool.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "stirs honey into the milk and fills a cup for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Doctor",
+     "cools everyone's burns with the ice water and gives them milk",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Red ore cave mouth",
+    "Foundry workers' corner"
+   ],
+   "after": "The jugs lie empty in the tub, and the ice has melted."
+  },
+  {
+   "name": "Golem repair forge",
+   "concept": "A small brick forge with a crooked chimney, glowing coals and an anvil, for mending damaged golems.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "hardens everyone's weapons, so that they bite into iron",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "dips everyone's blades in a sharp acid that eats iron",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Great hammer hall",
+    "Foundry workers' corner"
+   ],
+   "after": "The forge is dark and cold, with one last curl of smoke over its chimney.",
+   "classic": "field forge with an anvil"
+  },
+  {
+   "name": "Cracking iron mould",
+   "concept": "A closed stone mould in iron bands, white-hot light shining through its cracks, about to burst.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "freezes the iron inside with a cold spell",
+     "Attack"
+    ],
+    [
+     "Crafting",
+     "opens the valve at the bottom and lets cold water run in",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Boiler room",
+    "Steaming quench pool"
+   ],
+   "after": "The mould stands dark and quiet, with a little steam and no light in its cracks."
+  },
+  {
+   "name": "Freshly cast golem",
+   "concept": "An iron golem sitting on a stone block, still steaming, the rune on its forehead just beginning to glow.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "scratches one more line into the rune, so that it means sleep",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "calls the new life out of it again",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Wax golem room",
+    "Steaming quench pool"
+   ],
+   "after": "The golem sits there with its head on its chest, and the rune is dark."
+  },
+  {
+   "name": "Loose iron arm",
+   "concept": "A golem's iron arm without a golem, standing on its elbow and grabbing at everything that comes near.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "arm-wrestles it down",
+     "Work"
+    ],
+    [
+     "Melee",
+     "strikes it over with one hard blow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Ore cart tunnel",
+    "Wax golem room"
+   ],
+   "after": "The arm lies flat on its back with its fingers limp and open."
+  },
+  {
+   "name": "Red-hot iron gate",
+   "concept": "A heavy iron gate between two stone posts, glowing red with heat from top to bottom.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "calls a cold wind through the caves until the iron is black, and pushes the gate open",
+     "Attack"
+    ],
+    [
+     "Alchemy",
+     "pours a freezing mixture over it, and pushes the gate open",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Black coal cave",
+    "Ore cart tunnel",
+    "Ledge of iron pots"
+   ],
+   "after": "The gate is black and cold, and both its wings stand wide open."
+  }
+ ]
+}

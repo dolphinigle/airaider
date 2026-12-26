@@ -1,0 +1,186 @@
+location: The old observatory
+enemy: Celestials
+land: Ruins
+rooms:
+- name: Observatory hill
+  concept: A bare hill with a winding path up to a ruined white building, its cracked dome open like a broken egg.
+  ground: Dry short grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant sundial
+  concept: A ruined round terrace with a stone sundial as high as a house, weeds growing between its hours.
+  ground: Cracked paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Row of stone planets
+  concept: An overgrown garden with a row of mossy stone balls on pedestals, one for each planet, the biggest as big as a cart.
+  ground: A flat gravel walk
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hall of star signs
+  concept: A broken entrance hall with twelve marble star beasts in its niches, a ram, a crab, a lion and others.
+  ground: Cracked black marble
+  cover: indoors
+  holds: [fight, curio]
+- name: Star map room
+  concept: A dim room whose walls are nothing but round holes, each with a rolled-up star map in it.
+  ground: Dusty oak boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Moon clock room
+  concept: A high room with one enormous brass clock on its wall, its seven hands and painted moons standing still.
+  ground: Grey stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Day sleepers' bedroom
+  concept: The astronomers' bedroom, with thick black curtains around every bed and a night sky painted on its ceiling.
+  ground: Worn blue carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Owl loft
+  concept: A high round loft with rows of wooden owl boxes up its walls, white feathers on its beams and a big hole in its roof.
+  ground: Old grey boards
+  cover: half covered
+  holds: [fight, curio]
+- name: Mirror store
+  concept: A storeroom full of huge round mirrors, leaning in rows under dusty sheets.
+  ground: Bare dusty planks
+  cover: indoors
+  holds: [fight, curio]
+- name: Telescope roof
+  concept: A flat roof with a stone railing and a row of small rusty telescopes, all pointing at the sky.
+  ground: Weathered roof slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Painted sky hall
+  concept: A round hall painted dark blue from floor to ceiling, with golden star beasts chasing each other around it.
+  ground: Blue mosaic floor
+  cover: indoors
+  holds: [fight, boss]
+- name: Great telescope dome
+  concept: A huge cracked dome with a brass telescope as long as a ship, pointing out through the gap at the sky.
+  ground: Round bronze plates
+  cover: half covered
+  holds: [fight, boss]
+  classic: observatory with a telescope
+curios:
+- name: Fallen piece of dome
+  concept: A curved piece of the painted blue dome, as high as a person, stuck upright in rubble, with stars of real gold on it.
+  kind: thing
+  skills:
+  - [Smithing, prises the golden stars off with pincers, Work]
+  - [Mining, chips the plaster away around each golden star, Work]
+  holds: [gold]
+  rooms: [Observatory hill, Owl loft]
+  after: The piece of dome is only blue now, with little holes where the golden stars were.
+- name: Star map puzzle
+  concept: A standing stone disc with movable stars on its rings, and a small locked box behind bars in its middle.
+  kind: thing
+  skills:
+  - [Lore, turns the rings until the stars stand as they do tonight, Work]
+  - [Artistry, "sees which picture the stars should make, and turns the rings", Work]
+  holds: [loot box]
+  rooms: [Hall of star signs, Star map room]
+  after: The stars form a lion, the bars in the middle stand open and the box is gone.
+  classic: star map puzzle
+- name: Knight covered in owls
+  concept: A lady knight in full armour standing stiffly, white owls with halos sitting on her helmet, her shoulders and both arms.
+  kind: person
+  skills:
+  - [Survival, "squeaks like a mouse in the grass, and all the owls fly off", Work]
+  - [Artistry, "screams like an eagle, and all the owls take flight", Work]
+  holds: [recruit]
+  rooms: [Owl loft, Telescope roof]
+  after: She stands there free and laughing, with a few white feathers left on her armour.
+- name: Star globe thief
+  concept: A dragonkin woman leaning far into a globe of brass rings, as high as a person, to grab the golden ball in its middle.
+  kind: person
+  skills:
+  - [Crafting, "turns the crank, and the rings close around her", Work]
+  - [Roguery, creeps up from behind and gives the rings a good push, Walk]
+  holds: [captive]
+  rooms: [Hall of star signs, Moon clock room]
+  after: She sits stuck between the brass rings, her hands roped together and her face sour.
+- name: Fallen star
+  concept: A small white star lying in a cracked stone basin, still hissing and glowing from its fall.
+  kind: thing
+  skills:
+  - [Smithing, breaks the glowing star up and lifts the pieces out with tongs, Work]
+  - [Alchemy, cools it with a potion until it falls into pieces, Work]
+  holds: [material]
+  rooms: [Observatory hill, Giant sundial]
+  after: The cracked basin is black and empty, with a little smoke rising from it.
+  classic: fallen star
+- name: Barrel of star maps
+  concept: An open barrel full of rolled-up star maps tied with golden ribbons.
+  kind: thing
+  skills:
+  - [Lore, "sorts the maps and takes all that a ship's captain would pay for", Work]
+  - [Tailoring, sews the torn maps onto linen and rolls them up again, Work]
+  holds: [goods]
+  rooms: [Star map room, "Day sleepers' bedroom"]
+  after: The barrel is empty except for one torn corner of a map.
+- name: Diamond between mirrors
+  concept: Four mirrors on one brass stand, throwing a burning beam of light around and around a big diamond in their middle.
+  kind: thing
+  skills:
+  - [Ranged, "hits one mirror at its edge, so that it swings away", Attack]
+  - [Crafting, loosens a screw and turns one mirror away, Work]
+  holds: [valuable item]
+  rooms: [Mirror store, Telescope roof]
+  after: One mirror is turned away, and both the beam and the diamond are gone.
+  classic: light beam with mirrors
+- name: Starlight lens
+  concept: A big round lens on a stand, gathering soft silver light into one warm spot on a cushion below it.
+  kind: thing
+  skills:
+  - [Spirit, calls down the light of a kind star for everyone, "Work, then all Rest"]
+  - [Doctor, "moves the healing light slowly over everyone's wounds", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Day sleepers' bedroom", Telescope roof]
+  after: The lens is dark and cloudy, and the cushion below it is pressed flat.
+- name: Star sign wheel
+  concept: A tall upright wheel with twelve painted star beasts, which decides who has luck today.
+  kind: thing
+  skills:
+  - [Magic, turns the wheel with a spell until the lion of victory is on top, Attack]
+  - [Roguery, spins it and secretly stops it at the lion of victory, Work]
+  holds: [next fight easier]
+  rooms: [Hall of star signs, Giant sundial]
+  after: The golden lion stands at the very top of the wheel, shining brightly.
+- name: Wild planet machine
+  concept: A brass model of the planets on a stand, spinning so fast that its metal balls whistle through the air.
+  kind: thing
+  skills:
+  - [Melee, jams it with one hard blow on its axle, Attack]
+  - [Athletics, catches the longest arm and holds on until everything stops, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Moon clock room, Row of stone planets]
+  after: The brass planets hang still on their arms, one of the arms a little bent.
+- name: Staring telescope
+  concept: A brass telescope on three legs with a living eye in its lens, turning by itself to follow the squad.
+  kind: thing
+  skills:
+  - [Cooking, claps an old soup pot over its eye, Work]
+  - [Survival, creeps round behind it like a hunter and puts a pot over its eye, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Mirror store, Row of stone planets]
+  after: An old soup pot sits over its eye, and the telescope droops towards the ground.
+- name: Bull made of stars
+  concept: A great bull made of white stars joined by thin lines of light, its head down and its horns pointed at the squad.
+  kind: animal
+  skills:
+  - [Animal Handling, walks around it with calm steps until it settles down, Talk]
+  - [Nature, "calls up a mist, in which its stars grow dim and sleepy", Attack]
+  holds: ["danger: one injury"]
+  rooms: [Giant sundial, Observatory hill]
+  after: It lies there quietly with folded legs, its stars glowing faintly.
+- name: Fallen spiral staircase
+  concept: An iron spiral staircase that has crashed down and lies across the way like a giant corkscrew.
+  kind: thing
+  skills:
+  - [Melee, chops through the rusty steps in the middle, Attack]
+  - [Magic, melts it through in the middle with a jet of fire, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Owl loft, Moon clock room, Mirror store]
+  after: The staircase lies there in two pieces, with a wide gap between them.

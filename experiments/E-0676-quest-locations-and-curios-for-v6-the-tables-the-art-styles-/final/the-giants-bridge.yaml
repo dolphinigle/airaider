@@ -1,0 +1,187 @@
+location: "The giants' bridge"
+enemy: Golems
+land: Mountains
+rooms:
+- name: Misty gorge road
+  concept: A mountain road along the edge of a deep gorge, with an enormous stone bridge stretching away into the mist behind it.
+  ground: Flat gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Giants' gatehouse"
+  concept: A gatehouse of grey stone blocks as big as carts, its huge portcullis half raised, with a stone giant's head on each side.
+  ground: Worn paving slabs
+  cover: outdoors
+  holds: [fight, curio]
+  classic: gatehouse with a portcullis
+- name: Old rope bridge ledge
+  concept: A rock ledge above the misty gorge, with a thin old rope bridge swaying far below the great stone one.
+  ground: Bare flat rock
+  cover: outdoors
+  holds: [fight, curio]
+  classic: gorge with a rope bridge behind
+- name: Road of lamp giants
+  concept: The wide road on top of the bridge, with stone giants along its wall who hold up iron lamps like candles.
+  ground: Smooth stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Shops on the bridge
+  concept: A row of crooked little wooden shops with coloured shutters, built like swallows' nests against the giant bridge wall.
+  ground: Swept cobblestones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hollow pillar
+  concept: The inside of a round bridge pillar, as high as a tower, with old wooden platforms, ladders and ropes going up into the dark.
+  ground: Dusty stone floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Winch and chain room
+  concept: A low, dark room with wooden winches as big as mill wheels, and chains as thick as trees running up through the roof.
+  ground: Oily stone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Toll store
+  concept: A vaulted room with shelves full of everything that travellers have paid with, such as boots, clocks, saddles and birdcages.
+  ground: Dry floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Under the great arch
+  concept: A broad ledge under the bridge's enormous arch, with ferns and long icicles on the stones high above.
+  ground: Damp flat stone
+  cover: half covered
+  holds: [fight, curio]
+- name: Broken bridge wall
+  concept: A part of the bridge where the wall has fallen into the gorge, with wooden scaffolding, a small crane and nothing but clouds behind.
+  ground: Cracked paving slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hall of bent giants
+  concept: A great hall inside the widest pillar, its roof carried on the bent backs of six stone giants.
+  ground: Polished grey stone
+  cover: indoors
+  holds: [fight, boss]
+- name: "Bridge giant's square"
+  concept: A square in the middle of the bridge, around a colossal stone giant who sits there with a hammer across his knees.
+  ground: Broad stone slabs
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Coin-catching net
+  concept: A net on a tall wooden frame, sagging with the gold coins that travellers throw off the bridge for luck.
+  kind: thing
+  skills:
+  - [Tailoring, undoes the seam at the bottom and lets the coins run into a sack, Work]
+  - [Survival, hauls the net in like a fisherman and empties it, Work]
+  holds: [gold]
+  rooms: [Old rope bridge ledge, Under the great arch]
+  after: The net hangs slack and empty on its frame.
+- name: Box on a stone head
+  concept: A stone guard with a long moustache, twice as high as a person, with a small locked box balanced on his flat head.
+  kind: thing
+  skills:
+  - [Athletics, climbs up on his shoulders and brings the box down, Work]
+  - [Ranged, knocks the box down with one good shot, Attack]
+  holds: [loot box]
+  rooms: ["Giants' gatehouse", Hollow pillar]
+  after: The stone guard stands there with nothing on his flat head.
+- name: Tightrope walker
+  concept: A slim elf man in a bright costume, sitting on a coil of torn rope with a long balancing pole, looking very disappointed.
+  kind: person
+  skills:
+  - [Crafting, joins the torn rope with a knot that will hold, Work]
+  - [Leadership, tells him that the company needs somebody who is afraid of no height, Talk]
+  holds: [recruit]
+  rooms: [Old rope bridge ledge, Broken bridge wall]
+  after: He stands on one toe on the coil of rope, the pole in both hands, and laughs.
+- name: False toll collector
+  concept: A smug man in a homemade paper uniform hat, counting coins on the bench of a pair of wooden stocks made for giants.
+  kind: person
+  skills:
+  - [Intimidation, roars at him until he puts himself in the stocks, Angry]
+  - [Artistry, "plays a simple farmer, until he proudly shows how the stocks work", Work]
+  holds: [captive]
+  rooms: [Misty gorge road, Shops on the bridge]
+  after: He sits locked in the giant stocks, both feet in one hole and both hands in the other, his paper hat over his eyes.
+  classic: stocks
+- name: Shining bridge stone
+  concept: A left-over building stone of pure white moonstone, as high as a person's waist, shining from the inside.
+  kind: thing
+  skills:
+  - [Mining, splits it along the grain with hammer and wedges, Work]
+  - [Artistry, cuts out the clearest pieces with a fine chisel, Work]
+  holds: [material]
+  rooms: [Winch and chain room, Broken bridge wall]
+  after: Only one rough grey corner of the stone is left, and it does not shine.
+- name: Pretzel stand
+  concept: A wooden stand like a small tree, with big brown pretzels on all its pegs.
+  kind: thing
+  skills:
+  - [Cooking, "warms them up, salts them again and packs them in cloth", Work]
+  - [Survival, "picks out the hard ones, which keep for weeks on the road", Work]
+  holds: [goods]
+  rooms: [Misty gorge road, Shops on the bridge]
+  after: The stand is bare, with a little salt around its foot.
+- name: Railing of love locks
+  concept: A piece of iron railing covered with hundreds of padlocks from lovers, a golden one with rubies shining among them.
+  kind: thing
+  skills:
+  - [Roguery, picks the golden lock with a bent wire, Work]
+  - [Smithing, "files through the golden lock's ring", Work]
+  holds: [valuable item]
+  rooms: [Road of lamp giants, Broken bridge wall]
+  after: The iron locks still cover the railing, with a gap in the middle where the golden one was.
+- name: Mountain rescue dog
+  concept: A huge shaggy white dog with a little barrel of brandy around its neck and a blanket on its back.
+  kind: animal
+  skills:
+  - [Animal Handling, pats it until it lies down and shares its barrel and warm fur, Work]
+  - [Doctor, pours everyone a sip and rubs their cold hands and feet, Work]
+  holds: [heals the squad]
+  rooms: [Old rope bridge ledge, Hollow pillar]
+  after: It lies there happily with its tongue out, the tap of its little barrel open and dripping its last drop.
+- name: Trapdoor lever
+  concept: A big rusty iron lever on a stone base, with a picture of a falling golem carved into it.
+  kind: thing
+  skills:
+  - [Athletics, "pulls it down with all their strength, and a trapdoor opens under the next guards", Work]
+  - [Crafting, "oils it and pulls it, and a trapdoor opens under the next guards", Work]
+  holds: [next fight easier]
+  rooms: [Road of lamp giants, Winch and chain room]
+  after: The lever is pulled all the way down.
+- name: Sweeping golem
+  concept: A stone golem with a broom as wide as a wagon, sweeping everybody off the bridge as if they were dust.
+  kind: person
+  skills:
+  - [Melee, chops the head off the broom, Attack]
+  - [Ranged, shoots through the broomstick, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Road of lamp giants, Shops on the bridge]
+  after: It stands still and looks at the bare stick in its hands, the head of the broom lying at its feet.
+- name: Sleeping bridge guard
+  concept: A dragonkin woman in a guard's coat, asleep on a stool with her chin on a big alarm horn.
+  kind: person
+  skills:
+  - [Roguery, creeps up and swaps the horn for a rolled-up blanket, Walk]
+  - [Alchemy, "holds sleeping drops under her nose, then swaps the horn for a blanket", Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Winch and chain room, Toll store]
+  after: She snores with her chin on a rolled-up blanket, and the horn is gone.
+  classic: sleeping guard
+- name: Wax man with a mallet
+  concept: A grinning knee-high man of wax, leaning out of a hole in a stone block, a wooden mallet raised to hit the next toes.
+  kind: person
+  skills:
+  - [Magic, warms him with a small flame until he is too soft to hit anything, Attack]
+  - [Smithing, holds a hot iron near him until he goes soft, Work]
+  holds: ["danger: one injury"]
+  rooms: [Toll store, Under the great arch]
+  after: He hangs over the edge of his hole like a soft candle, with a silly face and the mallet on the ground.
+- name: Golem toll keeper
+  concept: A broad stone golem between two stone posts, one arm stretched out like a barrier, the other hand holding out a toll dish.
+  kind: person
+  skills:
+  - [Negotiation, proves to it that the toll is only for carts, Talk]
+  - [Lore, "knows the word that the builders of the bridge used, and says it", Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Misty gorge road, "Giants' gatehouse", Road of lamp giants]
+  after: It has stepped aside and bows, the dish pressed to its chest, and the way between the two posts is free.
+  classic: toll keeper

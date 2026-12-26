@@ -1,0 +1,187 @@
+location: The clay pits
+enemy: Golems
+land: Wastes
+rooms:
+- name: Edge of the grey pits
+  concept: A bare grey plain with huge stepped pits, and wooden cranes standing at their edges as far as the eye can see.
+  ground: Cracked dry clay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Deep clay pit
+  concept: The bottom of a deep round pit, its wet grey walls full of spade marks and long ladders.
+  ground: Firm damp clay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Field of clay men
+  concept: Endless straight rows of half-made clay men, standing out to dry in the sun, many still without a head.
+  ground: Dry trodden earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Golem workshop
+  concept: A long timber workshop with giant clay arms and legs hanging from its beams, and one unfinished golem as high as the roof.
+  ground: Floorboards white with dust
+  cover: indoors
+  holds: [fight, curio]
+  classic: golem workshop
+- name: Snake-shaped kiln
+  concept: One endless brick kiln winding up a slope like a giant snake, with smoke coming out of the holes along its back.
+  ground: Soot-stained bricks
+  cover: outdoors
+  holds: [fight, curio]
+- name: Pond of melted men
+  concept: A shallow grey pond where failed clay men have been left in the rain and have melted into soft lumps.
+  ground: A flat clay bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Clay washing channels
+  concept: Long wooden channels on stilts, crossing each other, with milky grey water running through them.
+  ground: Wet wooden planks
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Clay diggers' huts"
+  concept: Round mud huts covered all over with handprints, with grey washing on the lines between them.
+  ground: Swept hard clay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Glaze painting shed
+  concept: A bright open shed with tubs of blue, green and red glaze, its back wall splashed with every colour.
+  ground: Colour-splashed boards
+  cover: half covered
+  holds: [fight, curio]
+- name: Great wheel crane
+  concept: An enormous wooden crane with a wheel for walking in, a wet block of clay as big as a hut on its rope.
+  ground: Planks on clay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Unfinished clay giant
+  concept: A clay giant sitting in a pit up to his waist, with scaffolds around his shoulders and no eyes in his face yet.
+  ground: Smooth damp clay
+  cover: outdoors
+  holds: [fight, boss]
+- name: Inside the great kiln
+  concept: The inside of a kiln as big as a cathedral, its brick walls glowing orange, with red clay golems in all its niches.
+  ground: Warm red bricks
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Clay full of coins
+  concept: A big lump of wet clay on a low table, with gold coins sticking out of it, because somebody dropped a purse in it.
+  kind: thing
+  skills:
+  - [Cooking, kneads it like dough until all the coins come out, Work]
+  - [Survival, "washes the coins out in a sieve, like a gold digger", Work]
+  holds: [gold]
+  rooms: [Clay washing channels, "Clay diggers' huts"]
+  after: Only a small flat piece of clay is left on the table, without a coin in it.
+- name: Box under a clay foot
+  concept: A heavy clay golem without a rune, standing with one foot on a small locked box.
+  kind: thing
+  skills:
+  - [Athletics, tips the golem back and kicks the box out, Work]
+  - [Nature, "calls a short rain that makes the foot soft, and pulls the box out", Attack]
+  holds: [loot box]
+  rooms: [Deep clay pit, Pond of melted men]
+  after: The clay golem stands there a little crooked, with nothing under its foot but a square dent.
+- name: Scout in the clay
+  concept: A woman in a scout's green cloak with a spyglass, stuck up to her knees in a heap of wet clay, her arms folded.
+  kind: person
+  skills:
+  - [Mining, digs her out with a spade, Work]
+  - [Athletics, pulls her out with one strong tug, Work]
+  holds: [recruit]
+  rooms: [Deep clay pit, Pond of melted men]
+  after: She stands barefoot beside the heap of clay and laughs, her boots still stuck in it.
+  classic: scout up to the knees in mud
+- name: Vain golem sculptor
+  concept: A handsome elf man in a clay-spotted shirt, both hands in a lump of clay, making a clay man with his own face.
+  kind: person
+  skills:
+  - [Magic, bakes the clay around his hands hard with one quick spell, Attack]
+  - [Alchemy, throws a powder on the clay that turns it to stone at once, Work]
+  holds: [captive]
+  rooms: [Golem workshop, Glaze painting shed]
+  after: He stands beside the clay man and pouts, both hands stuck together in one hard lump of clay.
+- name: Broken golem with a core
+  concept: A broken clay golem sitting on the ground, one arm lying beside it, a ball of blue light glowing in the hole in its chest.
+  kind: thing
+  skills:
+  - [Spirit, calms the light until it can be touched, Attack]
+  - [Smithing, lifts the hot core out with long tongs, Work]
+  holds: [material]
+  rooms: [Snake-shaped kiln, Great wheel crane]
+  after: The golem sits there with a dark, empty hole in its chest.
+  classic: broken golem's core
+- name: Leaning tower of bowls
+  concept: A tower of shiny blue bowls on a wooden pallet, higher than a person and leaning a little.
+  kind: thing
+  skills:
+  - [Tailoring, wraps every bowl in soft cloth and ties them into bundles, Work]
+  - [Crafting, takes them down one by one and packs them in straw, Work]
+  holds: [goods]
+  rooms: [Snake-shaped kiln, "Clay diggers' huts"]
+  after: The pallet is empty except for one cracked bowl.
+  classic: pottery
+- name: Golem with a golden tongue
+  concept: A kneeling clay golem with its mouth wide open, a small golden plate with runes lying on its tongue.
+  kind: thing
+  skills:
+  - [Lore, "says the word that stops it from biting, and takes the plate out", Work]
+  - [Roguery, slips the plate out with two quick fingers, Work]
+  holds: [valuable item]
+  rooms: [Edge of the grey pits, Clay washing channels]
+  after: The golem kneels there with its mouth wide open and nothing on its tongue.
+- name: Chicken baked in clay
+  concept: A small campfire with four big balls of clay in its embers, one broken open with a steaming roast chicken inside.
+  kind: thing
+  skills:
+  - [Cooking, seasons the chickens and shares them out, "Work, then all Rest"]
+  - [Survival, cracks the clay at the right moment and shares out the meat, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Edge of the grey pits, "Clay diggers' huts"]
+  after: Only broken clay shells and a few bones lie on the cold ashes.
+- name: Rack of clay tools
+  concept: A wooden rack full of big mallets, scrapers and cutting wires for working clay.
+  kind: thing
+  skills:
+  - [Mining, "knows how to cut clay, and shows everyone which tool to use", Work]
+  - [Smithing, "sharpens the scrapers and wires, so that they go through clay golems like butter", Work]
+  holds: [next fight easier]
+  rooms: [Golem workshop, Great wheel crane]
+  after: The rack is empty except for one bent scraper.
+  classic: tools
+- name: "Wild potter's wheel"
+  concept: A big potter's wheel with a leather belt, spinning far too fast and throwing lumps of wet clay in all directions.
+  kind: thing
+  skills:
+  - [Ranged, shoots through the leather belt, Attack]
+  - [Crafting, cuts through the leather belt from below, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Golem workshop, Glaze painting shed]
+  after: The wheel stands still, and its cut belt lies on the ground.
+- name: Wax man on a ladder
+  concept: A knee-high man of wax on top of a small ladder, stretching to press a glowing rune stamp on a clay man's forehead.
+  kind: person
+  skills:
+  - [Intimidation, roars so loudly that he drops the stamp and falls down, Angry]
+  - [Melee, kicks the ladder away from under him, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Snake-shaped kiln, Great wheel crane]
+  after: He sits at the foot of the ladder and rubs his bent head, the stamp in pieces and the clay man's forehead smooth.
+- name: Clay guard dog
+  concept: A big guard dog of soft wet clay with glowing eyes, snapping with a mouth full of long clay teeth.
+  kind: animal
+  skills:
+  - [Artistry, quickly models it a friendly face without teeth, Work]
+  - [Animal Handling, "makes it sit and open its mouth, then presses its soft teeth flat", Work]
+  holds: ["danger: one injury"]
+  rooms: [Field of clay men, "Clay diggers' huts"]
+  after: It sits there and smiles, without a single tooth.
+- name: Giant clay head
+  concept: The unfinished head of a clay giant, twice as high as a person, blocking the way with its mouth firmly shut.
+  kind: thing
+  skills:
+  - [Mining, digs a way through its mouth with a spade, Work]
+  - [Artistry, models its mouth into a big yawn, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Edge of the grey pits, Deep clay pit, Field of clay men]
+  after: Its mouth stands wide open like a gate, and the way leads right through it.

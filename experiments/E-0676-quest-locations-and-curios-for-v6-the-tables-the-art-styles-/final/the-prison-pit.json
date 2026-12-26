@@ -1,0 +1,464 @@
+{
+ "location": "The prison pit",
+ "enemy": "Devils",
+ "land": "Caves",
+ "rooms": [
+  {
+   "name": "Rim of the pit",
+   "concept": "The rim of a round pit as wide as a town, with a road winding down its walls past hundreds of tiny lit doors.",
+   "ground": "Broad flat flagstones",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Winding cell road",
+   "concept": "A wide road curving down along the rock wall of the pit, past iron cell doors in three rows, one above the other.",
+   "ground": "Worn paving stones",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Howling gallery",
+   "concept": "A rock gallery full of barred holes, with a storm blowing out of them that makes chains and rags fly sideways.",
+   "ground": "Bare smooth rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Pit devils' canteen",
+   "concept": "A hot rock hall with a grill as long as a wagon, iron stools and three-pointed forks as big as oars on the wall.",
+   "ground": "Greasy stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Mud cells",
+   "concept": "A cave of brown, bubbling mud, with rows of barred cells sunk in it up to their windows.",
+   "ground": "A broad wooden walkway",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Bottle-shaped cell",
+   "concept": "The bottom of a deep cell shaped like a bottle, with smooth round walls and one small hole of light far above.",
+   "ground": "Old straw on stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "oubliette (a deep pit cell)"
+  },
+  {
+   "name": "Broken-open cells",
+   "concept": "A row of cells whose bars are bent apart like grass, their torn-off iron doors thrown on one big heap.",
+   "ground": "Cracked stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Red-hot cells",
+   "concept": "A round cave with a stove as big as a house, and cell doors glowing red-hot all around it.",
+   "ground": "Warm black bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tunnel of spoons",
+   "concept": "A low crooked tunnel that prisoners have dug by hand, with hundreds of bent spoons stuck in its walls.",
+   "ground": "Trodden brown clay",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Chain bridge",
+   "concept": "A long iron bridge hanging on giant chains across the middle of the pit, with a red glow deep below it.",
+   "ground": "A wide stone landing",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Prison master's platform",
+   "concept": "A round iron platform hanging in the middle of the pit, with a gigantic black desk and walls of cell doors rising all around.",
+   "ground": "Riveted iron plates",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Frozen hell",
+   "concept": "The bottom of the pit, a vast black lake frozen hard, with giant chains, doors and horns stuck in walls of blue ice.",
+   "ground": "Flat black ice",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ],
+   "classic": "frozen hell"
+  }
+ ],
+ "curios": [
+  {
+   "name": "Three-headed dog",
+   "concept": "A huge black dog with three growling heads in spiked collars, pulling at the chain that holds it to an iron block.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Artistry",
+     "hums a lullaby for three voices until the last head nods off",
+     "Work"
+    ],
+    [
+     "Animal Handling",
+     "throws a single stick, and the three heads fight over it until they are tired",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Rim of the pit",
+    "Chain bridge",
+    "Winding cell road"
+   ],
+   "after": "It lies fast asleep in front of the iron block, its three heads resting on one another.",
+   "classic": "three-headed dog"
+  },
+  {
+   "name": "Convict in a hole",
+   "concept": "A dragonkin woman in striped prison clothes, stuck up to her waist in a mound of earth, a bent spoon in her hand.",
+   "kind": "person",
+   "skills": [
+    [
+     "Mining",
+     "widens her tunnel with a few blows of a pickaxe",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "pulls her out by both arms",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Tunnel of spoons",
+    "Bottle-shaped cell"
+   ],
+   "after": "She stands laughing on top of the mound of earth, the bent spoon held high like a sword.",
+   "classic": "escaped convict"
+  },
+  {
+   "name": "Seller of false keys",
+   "concept": "A sly wolfkin man holding his long coat open, with fifty false keys hanging in it for desperate prisoners.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "asks to see one of the keys work, and he locks himself in shackles to show it",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at him to drop the keys and hold out his hands and feet",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Winding cell road",
+    "Mud cells"
+   ],
+   "after": "He stands there shackled hand and foot with a sour face, his keys all around him, and none of them fits.",
+   "classic": "shackled hand and foot"
+  },
+  {
+   "name": "Money bag in chains",
+   "concept": "A leather money bag as tall as a person, locked in heavy chains like a prisoner, gold shining through a burst seam.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "undoes the rest of the seam, and the coins pour out",
+     "Work"
+    ],
+    [
+     "Melee",
+     "slashes the seam wide open, and the coins pour out",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Red-hot cells",
+    "Winding cell road"
+   ],
+   "after": "The empty bag hangs limp in its chains, its seam wide open."
+  },
+  {
+   "name": "Box with an iron ball",
+   "concept": "A small locked box on a prisoner's stool, chained to an iron ball as big as a pumpkin, just like a convict.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "cuts through the chain with hammer and chisel",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "picks the lock of the shackle around the box",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Broken-open cells",
+    "Bottle-shaped cell",
+    "Winding cell road"
+   ],
+   "after": "The stool is empty, and the iron ball lies in front of it with a loose chain."
+  },
+  {
+   "name": "Basket of devils' horns",
+   "concept": "A tall iron basket full of curved black horns that pit devils have shed, their tips glowing red.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "taps on each horn and ties up all the sound ones",
+     "Work"
+    ],
+    [
+     "Lore",
+     "knows the horns of old and mighty devils and takes those",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Pit devils' canteen",
+    "Broken-open cells"
+   ],
+   "after": "There is only one small cracked horn left in the basket."
+  },
+  {
+   "name": "Pot of hell mustard",
+   "concept": "A big clay pot of bright red mustard, so hot that it smokes, with a row of empty little jars beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "tastes a tiny bit, stirs in honey and fills the jars",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "seals it in the jars before it can eat through the pot",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Pit devils' canteen",
+    "Red-hot cells"
+   ],
+   "after": "The jars are gone, and the empty pot has a hole burnt through its side."
+  },
+  {
+   "name": "King in golden shackles",
+   "concept": "The skeleton of a king in torn robes, sitting on a stone block, its wrists locked in golden shackles with rubies.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "gives the dead king his peace, and the shackles spring open",
+     "Attack"
+    ],
+    [
+     "Smithing",
+     "knocks the pins out of the golden shackles with a tiny chisel",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Bottle-shaped cell",
+    "Mud cells"
+   ],
+   "after": "The skeleton sits there with its free hands folded in its lap, and the golden shackles are gone."
+  },
+  {
+   "name": "Parcel from home",
+   "concept": "A big open parcel on a crate, with sausages, a cake and thick woollen socks that some mother has sent to a prisoner.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "fries the sausages and cuts the cake for everyone",
+     "Work, then all Rest"
+    ],
+    [
+     "Survival",
+     "shares out the food and the dry socks fairly",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Howling gallery",
+    "Mud cells",
+    "Tunnel of spoons"
+   ],
+   "after": "Only brown paper, string and crumbs are left on the crate."
+  },
+  {
+   "name": "Rack of devils' forks",
+   "concept": "An iron rack with six long three-pointed forks, ready for the pit devils' next fight.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "hammers all the points over, so that nobody can stab with them",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "bends all the points over with bare hands",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Pit devils' canteen",
+    "Chain bridge"
+   ],
+   "after": "The six forks still stand in the rack, with all their points bent over like wilted flowers."
+  },
+  {
+   "name": "Cage of angry imps",
+   "concept": "A big iron birdcage with five little red imps in it, throwing burning coals out through the bars.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "orders them, in the prison master's voice, to sit down and be quiet",
+     "Talk"
+    ],
+    [
+     "Magic",
+     "puts out all the coals with a gust of snow",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Red-hot cells",
+    "Howling gallery"
+   ],
+   "after": "The imps sit side by side on their perch and sulk, and the coals in the cage are black and cold."
+  },
+  {
+   "name": "Crying pit devil",
+   "concept": "An ugly red pit devil as big as an ox, sitting on a stone and howling, for an ear has come off his cloth rabbit.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "sews the ear back on with tiny stitches",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "operates on the rabbit as seriously as on a king",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Pit devils' canteen",
+    "Chain bridge",
+    "Broken-open cells"
+   ],
+   "after": "He hugs his cloth rabbit with two ears and smiles blissfully, without a sound."
+  },
+  {
+   "name": "Imp with a calendar",
+   "concept": "A little imp beside a closed red barrier, pointing at a big calendar on a stand, for visiting day is still far away.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "turns the pages to visiting day behind the imp's back",
+     "Work"
+    ],
+    [
+     "Lore",
+     "counts all the leap years and proves that visiting day is today",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Rim of the pit",
+    "Winding cell road",
+    "Chain bridge"
+   ],
+   "after": "The barrier points straight up, and the imp waves the squad through with its cap."
+  }
+ ]
+}

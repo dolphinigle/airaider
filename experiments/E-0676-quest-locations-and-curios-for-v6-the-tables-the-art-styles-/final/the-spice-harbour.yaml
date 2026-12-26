@@ -1,0 +1,188 @@
+# The spice harbour (Catfolk Bazaar, Waterside). One writer for all ten places of the Bazaar.
+location: The spice harbour
+enemy: Catfolk Bazaar
+land: Waterside
+rooms:
+- name: Painted boat steps
+  concept: Broad white steps going down into clear green water, with a row of small painted boats tied up along them.
+  ground: Wide pale stone paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Sunny stone quay
+  concept: A long stone quay with trading ships behind it, their slanted sails striped in red, yellow and blue.
+  ground: Warm flat stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+  classic: harbour
+- name: Spice market
+  concept: Rows of striped awnings over tables with tall, pointed heaps of red, yellow and orange spice.
+  ground: Paving dusted with bright spice
+  cover: outdoors
+  holds: [fight, curio]
+- name: Under the quay arches
+  concept: A cool, shady space under the stone arches of the quay, with green water glittering behind the pillars.
+  ground: A dry stone landing
+  cover: half covered
+  holds: [fight, curio]
+- name: Oil jar yard
+  concept: A walled yard with hundreds of tall clay oil jars standing in rows, and one old olive tree in the middle.
+  ground: Oil-stained clay tiles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Coffee roasting house
+  concept: A dark, smoky house with big iron roasting drums over red coals, and coffee sacks piled up along its walls.
+  ground: Dark swept bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Yellow spice mill
+  concept: A round mill room with two huge millstones and a wooden wheel, every beam and wall covered in bright yellow dust.
+  ground: Yellow-dusted floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Cinnamon warehouse
+  concept: A very long warehouse with bundles of cinnamon sticks stacked like logs up to the roof, and light falling through slits.
+  ground: Swept planks
+  cover: indoors
+  holds: [fight, curio]
+- name: Red pepper roofs
+  concept: Flat white roofs above the harbour, covered with drying red peppers, and the masts of the ships behind them.
+  ground: Smooth white plaster
+  cover: outdoors
+  holds: [fight, curio]
+- name: Spice weighing hall
+  concept: A high cool hall with blue tiles, a row of brass scales as tall as doors, and shelves of iron weights.
+  ground: Polished blue and white tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of spice hills
+  concept: A gigantic domed hall with hills of loose spice as high as houses, one red, one yellow, one green and one black.
+  ground: Smooth stone with drifts of spice
+  cover: indoors
+  holds: [fight, boss]
+- name: Golden cat ship
+  concept: The end of the quay with the Bazaar's greatest ship behind it, golden sails above and a giant golden cat at its bow.
+  ground: White marble slabs
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Money changer
+  concept: A catfolk woman with a small black cap behind a little table, stacking gold coins from many lands into neat towers.
+  kind: person
+  skills:
+  - [Negotiation, changes coins with her to and fro until all the gold has changed hands, Talk]
+  - [Roguery, moves her coins so quickly from hand to hand that she loses count, Work]
+  holds: [gold]
+  rooms: [Spice weighing hall, Oil jar yard]
+  after: She sits behind the bare table and counts on her fingers with a puzzled face.
+- name: Heap of yellow spice
+  concept: A pointed heap of bright yellow spice on a low table, as high as a person, with the corner of a small box sticking out.
+  kind: thing
+  skills:
+  - [Cooking, sieves the spice from one side to the other until the box is free, Work]
+  - [Survival, ties a scarf over nose and mouth and digs the box out, Work]
+  holds: [loot box]
+  rooms: [Spice market, Yellow spice mill]
+  after: The heap has a deep hole in its side, and the box is gone.
+- name: Dock worker with backache
+  concept: A muscular dragonkin man bent over double beside a heavy sack, one hand on his sore back, unable to stand up straight.
+  kind: person
+  skills:
+  - [Doctor, sets his back straight with one loud crack, Work]
+  - [Alchemy, rubs a hot pepper ointment into his back, Work]
+  holds: [recruit]
+  rooms: [Sunny stone quay, Cinnamon warehouse]
+  after: He stands up straight and tall beside the sack, laughing and showing his muscles.
+- name: False pepper seller
+  concept: A sly wolfkin woman beside a tall lidded basket, grinding red bricks into powder to sell as pepper.
+  kind: person
+  skills:
+  - [Cooking, "tastes her pepper and shouts that it is brick, and she hides in the basket", Talk]
+  - [Intimidation, roars at her until she jumps into the basket to hide, Angry]
+  holds: [captive]
+  rooms: [Spice market, Red pepper roofs]
+  after: Only her sour face looks out of the tall basket, over her roped hands, with the lid tied down on her head.
+  classic: in a basket with the lid tied
+- name: Shell with golden threads
+  concept: A brown shell shaped like a closed fan, as high as a person's chest, a thick beard of golden silk threads hanging from it.
+  kind: thing
+  skills:
+  - [Tailoring, combs out the golden threads and winds them on a spool, Work]
+  - [Nature, "pours sea water over it, and it lets go of its threads", Work]
+  holds: [material]
+  rooms: [Painted boat steps, Under the quay arches]
+  after: The shell stands there bare and brown, without one golden thread.
+- name: Row of spice sacks
+  concept: Five fat open sacks in a row, full of red, orange, brown, green and black spice, with a little shovel in each.
+  kind: thing
+  skills:
+  - [Alchemy, "tests each spice for brick dust and takes the pure ones", Work]
+  - [Lore, knows what each spice is worth and takes the costly ones, Work]
+  holds: [goods]
+  rooms: [Spice market, Cinnamon warehouse]
+  after: The sacks lie there flat and empty, with the little shovels on top of them.
+  classic: spice sacks
+- name: Small golden anchor
+  concept: A golden anchor as high as a person's chest, made as a gift for a king, chained to a wooden stand.
+  kind: thing
+  skills:
+  - [Smithing, cuts through the chain with a file, Work]
+  - [Melee, breaks the chain with one hard blow, Attack]
+  holds: [valuable item]
+  rooms: [Spice weighing hall, Painted boat steps]
+  after: The wooden stand is empty, with the broken chain hanging down from it.
+- name: Coffee sacks around a fire
+  concept: Four fat coffee sacks set out like seats around a small fire, with a flat iron pan of roasting beans over it.
+  kind: thing
+  skills:
+  - [Cooking, "roasts and brews the beans, and everyone sits down and wakes up fresh", "Work, then all Rest"]
+  - [Artistry, "pours the coffee from high above into tiny cups, which cheers everyone up", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Coffee roasting house, Under the quay arches]
+  after: The pan is empty over cold ashes, and the four sacks are pressed flat from sitting.
+  classic: coffee sacks
+- name: Barrel of sardines
+  concept: An open barrel full to the brim with fresh, shining sardines, the kind that no catfolk can walk past.
+  kind: thing
+  skills:
+  - [Ranged, "throws the fish far out over the roofs, and the guards run after them", Attack]
+  - [Roguery, lays a trail of fish that leads the guards into an empty cellar, Work]
+  holds: [next fight easier]
+  rooms: [Painted boat steps, Under the quay arches]
+  after: The barrel is empty except for one sardine tail hanging over its edge.
+- name: Pepper-blowing machine
+  concept: A wooden machine with a big fan for cleaning pepper, spinning far too fast and blowing out red, stinging clouds.
+  kind: thing
+  skills:
+  - [Crafting, knocks a wooden wedge between its wheels, Work]
+  - [Magic, turns the wind around until the fan stops, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Yellow spice mill, Red pepper roofs]
+  after: The fan stands still, and the air around the machine is clear.
+- name: Oil jars with eyes
+  concept: Three oil jars as tall as a person, two yellow cat eyes shining out from under the lifted lid of each one.
+  kind: thing
+  skills:
+  - [Crafting, "ties the lids down with thick rope, before anyone can jump out", Work]
+  - [Athletics, "sits down hard on one lid after the other, and ties them down", Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Oil jar yard, Cinnamon warehouse, Coffee roasting house]
+  after: All three lids are shut and tied down with thick rope, and no eyes are looking out.
+  classic: oil jars
+- name: Woman with a swordfish
+  concept: An angry orc woman in a fish seller's apron, swinging a big swordfish by its tail at everybody who asks for a lower price.
+  kind: person
+  skills:
+  - [Negotiation, pays the full price at once and praises the fish, Talk]
+  - [Melee, "fences with her until she has had her fun", Attack]
+  holds: ["danger: one injury"]
+  rooms: [Sunny stone quay, Painted boat steps]
+  after: She stands there in a good mood, leaning on the swordfish like on a walking stick.
+- name: Sitting elephant
+  concept: A big grey elephant with bales on its back, sitting right across the way and refusing to move.
+  kind: animal
+  skills:
+  - [Doctor, "pulls a thorn out of its foot, and it stands up", Work]
+  - [Animal Handling, tickles it behind the knee until it stands up, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Under the quay arches, Spice weighing hall, Sunny stone quay]
+  after: The elephant is standing up, and the way leads through under its high belly.

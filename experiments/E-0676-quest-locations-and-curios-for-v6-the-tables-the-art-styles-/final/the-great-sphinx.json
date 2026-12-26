@@ -1,0 +1,465 @@
+{
+ "location": "The great sphinx",
+ "enemy": "Catfolk Bazaar",
+ "land": "Sanctum",
+ "rooms": [
+  {
+   "name": "Avenue of stone cats",
+   "concept": "A straight desert road between two rows of sitting stone cats, leading up to a colossal stone cat on the horizon.",
+   "ground": "Sandy stone slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant stone tail",
+   "concept": "The tail of the colossal stone cat, curling out of the dunes like a high round wall, with a well inside its curl.",
+   "ground": "Flat hot sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Market between the paws",
+   "concept": "Rows of colourful market tents standing between two stone paws as high as houses, the giant chest rising behind them.",
+   "ground": "Trampled sand and mats",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ladders on the stone side",
+   "concept": "The long stone flank of the giant cat, as high as a cliff, with ladders, platforms and swallow holes all over it.",
+   "ground": "Hard sand with stone chips",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Three doors in the chest",
+   "concept": "A high stone wall with three tall doors side by side, one carved with a sun, one with a fish and one with a skull.",
+   "ground": "Broad stone landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Corridor of painted mice",
+   "concept": "A long low corridor painted from end to end with thousands of running mice, small oil lamps in front of them.",
+   "ground": "Smooth sandstone tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of milk bowls",
+   "concept": "A wide pillared hall with a golden cat's head on its wall and hundreds of little bowls of milk on stone steps below.",
+   "ground": "Cool blue stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sunny sleeping hall",
+   "concept": "A high hall with narrow slits in its roof, a round golden cushion lying in every patch of sunlight on the steps.",
+   "ground": "Warm yellow stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of wrong answers",
+   "concept": "A dark hall crowded with stone statues of puzzled people, all scratching their heads or counting on their fingers.",
+   "ground": "Black and yellow tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "On the giant's back",
+   "concept": "The broad stone back of the giant cat, like a road in the sky, with its huge head in front and dunes far below.",
+   "ground": "Bare wind-smoothed stone",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Between the giant ears",
+   "concept": "The flat top of the giant cat's head, a small temple of columns standing between two pointed ears as high as towers.",
+   "ground": "Round golden paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Golden cat goddess",
+   "concept": "A towering temple hall deep in the giant's chest, with a golden cat goddess as high as a castle in a beam of sun.",
+   "ground": "Polished black stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Priest at a board game",
+   "concept": "A bald catfolk priest in white linen at an old board game on a small table, a stack of gold beside it as the stake.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "knows a trick from the oldest rule book and beats him",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "moves two pieces while he sneezes and wins",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Sunny sleeping hall",
+    "Market between the paws"
+   ],
+   "after": "He stares at the board with both hands on his bald head, and the gold is gone."
+  },
+  {
+   "name": "Cat asleep on a box",
+   "concept": "A fat temple cat with golden earrings, sleeping on top of a small locked box, as cats do.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "lifts it over onto a cushion without waking it",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "sews a cushion so soft that it moves over by itself",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Sunny sleeping hall",
+    "Corridor of painted mice"
+   ],
+   "after": "The cat sleeps on, curled up on a thick soft cushion, and the box is gone."
+  },
+  {
+   "name": "Man turned half to stone",
+   "concept": "An elf man in traveller's clothes, turned to stone up to his waist by a wrong answer, still thinking, his chin in his hand.",
+   "kind": "person",
+   "skills": [
+    [
+     "Lore",
+     "whispers the right answer to him, and the stone breaks off",
+     "Talk"
+    ],
+    [
+     "Spirit",
+     "breaks the curse with a holy light, and the stone falls off",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Hall of wrong answers",
+    "Three doors in the chest"
+   ],
+   "after": "He stands among broken pieces of stone, stretching one leg in the air and laughing."
+  },
+  {
+   "name": "Holy sand seller",
+   "concept": "A sly catfolk woman in a false priestess's robe, sitting on a high heap of sand and selling it by the spoon as holy.",
+   "kind": "person",
+   "skills": [
+    [
+     "Mining",
+     "digs the sand out from under her until she sinks in to her neck",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars at her until she digs herself in up to her neck",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Avenue of stone cats",
+    "Market between the paws"
+   ],
+   "after": "Only her sour face and her roped hands look out of the heap, with the spoon stuck in the sand beside her.",
+   "classic": "buried in sand to the neck"
+  },
+  {
+   "name": "Fallen black claw",
+   "concept": "A curved claw of shining black glass stone, as tall as a person, which has fallen from the giant's paw and stands in the sand.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "splits long sharp pieces off it with a pickaxe",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "splits it with steel wedges into pieces for blades",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Giant stone tail",
+    "Ladders on the stone side"
+   ],
+   "after": "Only a rough black stump is left standing in the sand."
+  },
+  {
+   "name": "Stand of cat-ear hats",
+   "concept": "A wooden stall stand hung with straw sun hats for pilgrims, each with two pointed cat ears and whiskers.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "stacks the hats into each other and ties them up in towers",
+     "Work"
+    ],
+    [
+     "Survival",
+     "takes them all, for a hat is worth gold in the desert",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Market between the paws",
+    "Avenue of stone cats"
+   ],
+   "after": "The stand is bare, with one straw cat ear lying in front of it."
+  },
+  {
+   "name": "Statue with ruby eyes",
+   "concept": "A black stone guard with a crocodile's head, his arms crossed, two big rubies glowing red in his eyes.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "loosens the rubies from their settings with a thin chisel",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "climbs onto his shoulders and pulls the rubies out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Three doors in the chest",
+    "Corridor of painted mice"
+   ],
+   "after": "The stone guard stands there with two dark, empty eye holes.",
+   "classic": "statue with gem eyes"
+  },
+  {
+   "name": "Bowl of milk and honey",
+   "concept": "A waist-high stone bowl full of white milk, with golden honey running into it from a comb on its edge.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "blesses the bowl, and everyone who drinks from it feels well",
+     "Work, then all Rest"
+    ],
+    [
+     "Cooking",
+     "warms the milk, stirs in the honey and gives everyone a cup",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Hall of milk bowls",
+    "Sunny sleeping hall"
+   ],
+   "after": "The bowl is empty and licked clean, with only the dry honeycomb on its edge."
+  },
+  {
+   "name": "Talking black cat",
+   "concept": "A big black cat with a gold nose ring on a stone pedestal, smiling like somebody who knows every guard's secret.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "pays her in cream for all the guards' secrets",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "promises her a post as adviser if she tells the guards' secrets",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Corridor of painted mice",
+    "On the giant's back"
+   ],
+   "after": "The cat lies stretched out on her pedestal, licking one paw, very pleased with herself.",
+   "classic": "talking cat"
+  },
+  {
+   "name": "Poison-spitting stone cobra",
+   "concept": "A stone cobra with a wide hood, twice as high as a person, green poison spraying out of its open mouth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "finds the bronze tap behind its hood and turns it shut",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "throws in a powder that turns the poison hard and blocks the mouth",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Three doors in the chest",
+    "Hall of wrong answers"
+   ],
+   "after": "The stone mouth is dry, with one last green drop hanging from a tooth."
+  },
+  {
+   "name": "Meowing temple cats",
+   "concept": "Six hungry temple cats around an empty golden fish bowl, all meowing at once, so loudly that the guards will hear it.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Cooking",
+     "fills the bowl with finely chopped fish",
+     "Work"
+    ],
+    [
+     "Artistry",
+     "dances a feather on a string in front of them until they are tired",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Hall of milk bowls",
+    "Avenue of stone cats"
+   ],
+   "after": "All six cats lie around the bowl in silence, washing their paws."
+  },
+  {
+   "name": "Striking stone paw",
+   "concept": "A giant stone cat's paw on a short pillar, raised high to strike whoever walks past, like a cat with a mouse.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots at the trigger stone, and the paw comes down on nobody",
+     "Attack"
+    ],
+    [
+     "Melee",
+     "smashes the stone joint, and the paw drops",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Ladders on the stone side",
+    "On the giant's back"
+   ],
+   "after": "The paw lies flat on the ground in front of its pillar and does not move any more."
+  },
+  {
+   "name": "Sphinx with a riddle",
+   "concept": "A sphinx, a lion with wings and a woman's beautiful face, lying between two pillars and barring the way with her riddle.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "answers it, for the riddle is about the human body",
+     "Talk"
+    ],
+    [
+     "Lore",
+     "answers it, for it is a very old riddle",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "sings her a riddle that she does not know",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Hall of wrong answers",
+    "Ladders on the stone side",
+    "Giant stone tail",
+    "Avenue of stone cats"
+   ],
+   "after": "The sphinx sits beside the two pillars with a pleased smile, and the way between them is free.",
+   "classic": "sphinx with a riddle"
+  }
+ ]
+}

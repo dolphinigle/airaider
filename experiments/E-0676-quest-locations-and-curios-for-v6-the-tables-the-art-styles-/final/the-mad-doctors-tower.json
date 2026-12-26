@@ -1,0 +1,459 @@
+{
+ "location": "The mad doctor's tower",
+ "enemy": "Golems",
+ "land": "Sanctum",
+ "rooms": [
+  {
+   "name": "Storm hill",
+   "concept": "A bare rocky hill under black storm clouds, with crooked iron lightning rods and a tall dark tower at its top.",
+   "ground": "Wet flat rock",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Tower door steps",
+   "concept": "The foot of the tower, with an iron-bound door at the top of some steps and copper cables running up the wall.",
+   "ground": "Rain-wet paving stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Doctor's waiting room",
+   "concept": "A shabby green room with chairs of very different sizes, from tiny to giant, and a dead plant in the corner.",
+   "ground": "Worn checkered tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Ward of odd beds",
+   "concept": "A round hospital ward with white beds along its wall, some as short as a stool and one as long as a ship.",
+   "ground": "Scrubbed white tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "hospital ward"
+  },
+  {
+   "name": "Cellar of glowing jars",
+   "concept": "A dark vaulted cellar with shelves up to its roof, full of jars glowing green, yellow and pink.",
+   "ground": "Damp stone slabs",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Golem stitching room",
+   "concept": "A long sewing room with half-stitched giant trousers and coats on dummies as high as houses, and needles like spears.",
+   "ground": "Boards full of threads",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Room of spare parts",
+   "concept": "A narrow, very high room whose walls are drawers from top to bottom, each with a painted hand, foot, ear or nose.",
+   "ground": "Dusty floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Copper cable stairs",
+   "concept": "A round stairwell with thick copper cables winding up beside the stairs, blue sparks running along them.",
+   "ground": "Iron floor plates",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Doctor's messy bedroom",
+   "concept": "A room with an unmade bed under a mountain of papers, blackboards full of drawings and towers of dirty teacups.",
+   "ground": "Paper-strewn carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Open storm gallery",
+   "concept": "An open gallery high up in the tower, with big copper balls between its arches and lightning in the clouds outside.",
+   "ground": "Wet stone slabs",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great operating hall",
+   "concept": "A round hall with an operating table for a giant in its middle, a ring of bright lamps above and rows of empty seats.",
+   "ground": "Clean white tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Lightning roof room",
+   "concept": "The top room of the tower under an open roof, with a giant table on chains below a huge lightning rod.",
+   "ground": "Scorched stone slabs",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Jar of swallowed coins",
+   "concept": "A glass jar as high as a person's waist, full of green water, gold coins and buttons that patients have swallowed.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "pours it all through a kitchen sieve and picks out the coins",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "makes the green water harmless and reaches in",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Doctor's waiting room",
+    "Room of spare parts"
+   ],
+   "after": "The jar holds only a handful of buttons at its bottom."
+  },
+  {
+   "name": "Golem with a square belly",
+   "concept": "A big patchwork golem asleep on a chair, the corners of a small box showing under the stitches of his round belly.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "operates the box out and closes the cut again",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "undoes the seam, takes the box out and sews him up nicely",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Doctor's waiting room",
+    "Golem stitching room"
+   ],
+   "after": "He sleeps on in the chair with a flat belly and a neat new seam."
+  },
+  {
+   "name": "Man with a toothache",
+   "concept": "A big orc man strapped to a dentist's chair, a cloth tied around his swollen cheek, his eyes wide with fear.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "pulls the bad tooth out properly and loosens the straps",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "cuts the straps, and pulls the tooth with fine pincers",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Ward of odd beds",
+    "Room of spare parts"
+   ],
+   "after": "He sits on the edge of the chair, the straps hanging loose, and proudly holds up his own big tooth."
+  },
+  {
+   "name": "Mad golem maker",
+   "concept": "A wild-eyed man with a white streak in his black hair and long rubber gloves, giggling and sewing a third arm onto a cloth dummy.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "holds out a fine new coat for him, with very long sleeves",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "invites him to give a famous speech, for which he must wear a special coat",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Cellar of glowing jars",
+    "Doctor's messy bedroom"
+   ],
+   "after": "He stands beside the three-armed dummy in a tight white straitjacket, with an offended face.",
+   "classic": "mad inventor; straitjacket"
+  },
+  {
+   "name": "Lightning in a bottle",
+   "concept": "A glass bottle as high as a person in an iron stand, with a whole bolt of lightning twisting inside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Alchemy",
+     "draws the lightning off into small thick flasks",
+     "Work"
+    ],
+    [
+     "Nature",
+     "calls the lightning gently out into a small flask",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Copper cable stairs",
+    "Open storm gallery"
+   ],
+   "after": "The big bottle stands in its iron stand, dark and empty.",
+   "classic": "lightning in a bottle"
+  },
+  {
+   "name": "Rack of thread spools",
+   "concept": "A wooden rack with spools of strong thread in every colour, each as big as a bucket.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "threads them all on a long pole to carry them",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "takes three under each arm and carries them all off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Golem stitching room",
+    "Room of spare parts"
+   ],
+   "after": "The wooden rack is empty, with one loose red thread hanging from it."
+  },
+  {
+   "name": "Cabinet of glass eyes",
+   "concept": "A tall open cabinet with rows of glass eyes in all colours, one of them a real blue sapphire.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "sees which eye sparkles in the wrong way",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "puts a drop of acid on each of them, and only the sapphire stays clear",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Cellar of glowing jars",
+    "Doctor's messy bedroom"
+   ],
+   "after": "The glass eyes stare out of the cabinet, with one empty hollow in the middle row."
+  },
+  {
+   "name": "Golem nurse",
+   "concept": "A huge stitched golem in a tiny white nurse's cap, holding a roll of bandage and waiting shyly for patients.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "tells it kindly who needs help first",
+     "Talk"
+    ],
+    [
+     "Doctor",
+     "shows it how a proper bandage is tied",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Doctor's waiting room",
+    "Ward of odd beds"
+   ],
+   "after": "It beams with joy and holds up the empty core of its roll of bandage."
+  },
+  {
+   "name": "Golem building plan",
+   "concept": "A big drawing of a stitched golem on an easel, with all its seams, screws and cables.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "reads the plan and marks the weak spots for everyone",
+     "Work"
+    ],
+    [
+     "Melee",
+     "shows everyone where a blow will hurt it most, and marks the spots",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Golem stitching room",
+    "Doctor's messy bedroom"
+   ],
+   "after": "The drawing has four thick red crosses on it."
+  },
+  {
+   "name": "Sparking copper coil",
+   "concept": "A tall copper coil with a shining ball on top, throwing blue lightning in all directions, a thick cable at its foot.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots through the cable from a safe distance",
+     "Attack"
+    ],
+    [
+     "Crafting",
+     "cuts the cable with long shears that have dry wooden handles",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Copper cable stairs",
+    "Open storm gallery"
+   ],
+   "after": "The coil stands dark and still, and its cable is cut in two.",
+   "classic": "lightning coil"
+  },
+  {
+   "name": "Shouting head in a jar",
+   "concept": "A bald man's head with a big moustache in a glass jar on a small table, shouting for the doctor.",
+   "kind": "person",
+   "skills": [
+    [
+     "Tailoring",
+     "makes a fine tall hat for him, which he has always missed",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "buys his silence with a fine tall hat",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Doctor's waiting room",
+    "Copper cable stairs"
+   ],
+   "after": "He smiles with his lips shut, and a fine tall hat stands on top of his jar."
+  },
+  {
+   "name": "Crocodile on chicken legs",
+   "concept": "A crocodile's head and body stitched onto two long chicken legs with small wings, snapping its jaws.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "scratches it under the chin until it settles down like a hen",
+     "Work"
+    ],
+    [
+     "Intimidation",
+     "roars until it sits down and hides",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Storm hill",
+    "Tower door steps"
+   ],
+   "after": "It sits on the ground like a hen, its long head hidden under one little wing."
+  },
+  {
+   "name": "Fence of lightning",
+   "concept": "Two iron posts with copper wires between them, crackling with blue lightning and closing the way.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "sends the lightning back up into the clouds and snaps the wires",
+     "Attack"
+    ],
+    [
+     "Smithing",
+     "leads the lightning into the ground with an iron bar and cuts the wires",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Storm hill",
+    "Tower door steps",
+    "Open storm gallery"
+   ],
+   "after": "The wires hang down cut and dark from the two posts, and the way between them is open."
+  }
+ ]
+}

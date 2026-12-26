@@ -1,0 +1,459 @@
+{
+ "location": "The flying castle",
+ "enemy": "Celestials",
+ "land": "Stronghold",
+ "rooms": [
+  {
+   "name": "Floating island",
+   "concept": "A small green island floating above the clouds, with the white castle on its own rock far behind it.",
+   "ground": "Short windy grass",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "floating island"
+  },
+  {
+   "name": "White landing pier",
+   "concept": "A long marble pier reaching out into the clouds, with golden lamp posts and white steps.",
+   "ground": "Smooth marble slabs",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Golden portcullis gate",
+   "concept": "A high white castle gate with a raised golden portcullis between two slender round towers.",
+   "ground": "White gravel",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "World's edge waterfall",
+   "concept": "A broad clear river running across a meadow and dropping off the edge of the rock into the clouds.",
+   "ground": "A grassy river bank",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "waterfall at the edge of the world"
+  },
+  {
+   "name": "Sky stables",
+   "concept": "A long high stable with straw boxes, blue saddles and wide doors that open straight onto the sky.",
+   "ground": "Clean yellow straw",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Angels' armoury",
+   "concept": "A bright hall with rows of golden armour on stands, each breastplate with two holes in its back for wings.",
+   "ground": "Pale blue tiles",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of nest beds",
+   "concept": "A tall round hall with beds like giant birds' nests on white pillars, full of feathers and silk pillows.",
+   "ground": "Soft white carpet",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cells of light",
+   "concept": "A plain white corridor with a row of prison cells, closed with bars of sunlight instead of iron.",
+   "ground": "Bare white stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Wall above the clouds",
+   "concept": "The top of a high white castle wall, with a row of golden spires behind it and huge towers of cloud beyond them.",
+   "ground": "Broad wall stones",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Great window room",
+   "concept": "A round dark room with a window as big as a house in its back wall, looking down on the whole world.",
+   "ground": "Dark blue stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Floating arena",
+   "concept": "A round white arena on a rock of its own, with columns around its edge and nothing but sky behind.",
+   "ground": "Pale hard sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Castle's flying stone",
+   "concept": "A vast hall with a glowing blue rock as big as a church floating in it, held down by golden chains.",
+   "ground": "Shining white marble",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Golden anchor",
+   "concept": "A ship's anchor of solid gold, higher than a person, chained to a stone block to hold the castle in the wind.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Smithing",
+     "saws the anchor into pieces that can be carried",
+     "Work"
+    ],
+    [
+     "Mining",
+     "splits the soft gold with wedges and a hammer",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Floating island",
+    "White landing pier"
+   ],
+   "after": "Only the stone block is left, with a loose end of chain hanging from it."
+  },
+  {
+   "name": "Winged lion on a box",
+   "concept": "A huge white winged lion sitting, just like a cat, on a small locked box that is far too small for it.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "rolls a big ball of wool past it, and it jumps after it",
+     "Work"
+    ],
+    [
+     "Tailoring",
+     "winds a big ball of wool and dangles the end before its nose",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Golden portcullis gate",
+    "Wall above the clouds"
+   ],
+   "after": "It lies on its back and plays with a big ball of wool, and the box is gone."
+  },
+  {
+   "name": "Boots in a haystack",
+   "concept": "A haystack with two kicking boots and a striped tail sticking out of it, for a catapult has shot somebody up here.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "pulls him out by both boots",
+     "Work"
+    ],
+    [
+     "Cooking",
+     "holds a hot sausage to the hay until he digs himself out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Sky stables",
+    "Floating island"
+   ],
+   "after": "A catfolk man in light armour sits on the haystack, laughing, with hay in his hair and his boots crossed."
+  },
+  {
+   "name": "Angel with wet wings",
+   "concept": "A proud angel woman with a jailer's keys at her belt, sitting on a stool and wringing out her wings, too wet to fly.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and winds a rope around her, wings and all",
+     "Walk"
+    ],
+    [
+     "Survival",
+     "throws a loop over her, as hunters do, and winds her up",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "World's edge waterfall",
+    "Cells of light"
+   ],
+   "after": "She sits on the stool, roped from her shoulders to her knees over her folded wings, wet hair hanging in her angry face.",
+   "classic": "rope from shoulders to knees"
+  },
+  {
+   "name": "End of the rainbow",
+   "concept": "The end of a rainbow standing in a wooden tub, its colours running down into it like paint.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Artistry",
+     "fills every colour into a pot of its own",
+     "Work"
+    ],
+    [
+     "Alchemy",
+     "seals the colours in bottles before they fade",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "World's edge waterfall",
+    "White landing pier"
+   ],
+   "after": "The wooden tub is empty, and the rainbow is gone."
+  },
+  {
+   "name": "Shirts with wing holes",
+   "concept": "A clothes rack full of fine white shirts, each with two big holes in the back for wings.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "sews the holes shut and folds the shirts",
+     "Work"
+    ],
+    [
+     "Roguery",
+     "folds the shirts so cleverly that no buyer sees the holes",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Hall of nest beds",
+    "Angels' armoury"
+   ],
+   "after": "The clothes rack is empty, with only bare hangers on it."
+  },
+  {
+   "name": "Winged sword in glass",
+   "concept": "A tall glass case on a marble base, with a white glowing sword in it that has golden wings for a hilt.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "swears to use the sword for good, and the case opens by itself",
+     "Work"
+    ],
+    [
+     "Lore",
+     "finds the magic word in the writing on the base",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Angels' armoury",
+    "Great window room"
+   ],
+   "after": "The glass case stands open and empty on its base.",
+   "classic": "magic sword in a case"
+  },
+  {
+   "name": "Strict angel nurse",
+   "concept": "An angel nurse with rolled-up sleeves beside a table of bandages, her arms folded, for she does not treat sinners.",
+   "kind": "person",
+   "skills": [
+    [
+     "Doctor",
+     "ties such a bad bandage that she cannot bear it and takes over",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "promises that everyone will be good from now on",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Hall of nest beds",
+    "Cells of light"
+   ],
+   "after": "She smiles with her hands on her hips, and the bandages on the table are all used up."
+  },
+  {
+   "name": "Rack of lightning bolts",
+   "concept": "A golden rack with six crackling lightning bolts standing in it like spears.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "tames the lightning, so that everyone can throw one",
+     "Attack"
+    ],
+    [
+     "Crafting",
+     "winds dry leather around them, so that everyone can hold one",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Angels' armoury",
+    "Wall above the clouds"
+   ],
+   "after": "The golden rack is empty, with only a few sparks left on it."
+  },
+  {
+   "name": "Thunder barrel",
+   "concept": "A fat barrel in which the angels keep their thunder, its lid jumping and lightning flashing through its cracks.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "hammers the hoops tight and nails the lid down",
+     "Work"
+    ],
+    [
+     "Nature",
+     "covers it with cool wet grass until the thunder falls asleep",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Wall above the clouds",
+    "White landing pier"
+   ],
+   "after": "The barrel stands there still and dark, its lid shut tight."
+  },
+  {
+   "name": "Wheel with an eye",
+   "concept": "A great golden wheel with white wings and one huge eye in its middle, searching for intruders with a beam of light.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "holds a cut onion in front of it until the eye waters and shuts",
+     "Work"
+    ],
+    [
+     "Magic",
+     "puts it to sleep with a spell",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Great window room",
+    "Golden portcullis gate"
+   ],
+   "after": "Its wings are folded, its light is out and its huge eye is shut."
+  },
+  {
+   "name": "Kicking winged horse",
+   "concept": "A white horse with big wings, kicking out with its hind legs because a loose horseshoe hurts it.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "calms it with a low voice and pulls the loose shoe off",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "takes off the loose shoe and files the hoof smooth",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Sky stables",
+    "Floating island"
+   ],
+   "after": "It stands calmly on all four hooves with folded wings, the old horseshoe lying on the ground."
+  },
+  {
+   "name": "Floating rocks in a gate",
+   "concept": "Five big grey rocks floating in a white stone gateway and bumping into each other, so that nobody can get through.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pushes them up one by one, for they are as light as balloons",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "knocks them up out of the way with blunt arrows",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Golden portcullis gate",
+    "Cells of light",
+    "Great window room"
+   ],
+   "after": "The rocks float high up under the arch of the gateway, and the way below them is free."
+  }
+ ]
+}

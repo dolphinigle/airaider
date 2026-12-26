@@ -1,0 +1,185 @@
+location: The misty gorge
+enemy: Eastern Empire
+land: Waterside
+rooms:
+- name: Rope ferry landing
+  concept: A wooden landing on a slow green river, with a flat ferry on a long rope and misty rock towers beyond.
+  ground: Wide wet planks
+  cover: outdoors
+  holds: [fight, curio]
+  classic: ferry landing
+- name: Boat haulers' path
+  concept: A path cut like a long groove into a sheer cliff above the river, the rock scarred by the ropes of boat haulers.
+  ground: Worn flat rock
+  cover: half covered
+  holds: [fight, curio]
+- name: Bird fishers' bank
+  concept: A gravel bank with bamboo rafts, fish baskets and a row of empty wooden perches for fishing birds.
+  ground: Flat river gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Cliff of hanging coffins
+  concept: A towering cliff with old wooden coffins resting on beams high up in its cracks, half hidden in mist.
+  ground: A grassy river bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Red sail bay
+  concept: A quiet bay crowded with wooden boats, their tall red sails ribbed like fans.
+  ground: Firm grey sand
+  cover: outdoors
+  holds: [fight, curio]
+- name: Houses on the cliff
+  concept: Wooden houses on long thin stilts clinging to a cliff, one above another, with ladders between them.
+  ground: A broad rock terrace
+  cover: outdoors
+  holds: [fight, curio]
+- name: Kitchen boat
+  concept: The low, smoky inside of a broad kitchen boat, with a brick stove, hanging fish and small windows to the river.
+  ground: Scrubbed deck planks
+  cover: indoors
+  holds: [fight, curio]
+- name: River god's cave
+  concept: A dripping cave with the statue of a blue-faced river god, green light shining in from the river outside.
+  ground: Damp smooth stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Dragon boat shed
+  concept: A long open shed with slender racing boats on trestles, each with a painted dragon's head at its bow.
+  ground: Sandy boards
+  cover: half covered
+  holds: [fight, curio]
+- name: Chain bridge narrows
+  concept: The narrowest part of the gorge, white water rushing between two rock walls, with a chain bridge high above.
+  ground: A flat rock ledge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Imperial river ship
+  concept: A river ship as big as a palace lying at a quay, with three floors of golden roofs and yellow lanterns.
+  ground: Broad quay stones
+  cover: outdoors
+  holds: [fight, boss]
+- name: Great river gate
+  concept: A gigantic wooden water gate between two rock towers, with watch houses on top and iron chains across the river.
+  ground: A wide stone platform
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Stranded poet
+  concept: An elf man in a wet silk robe, sitting on a wine jar and looking for the last line of his poem.
+  kind: person
+  skills:
+  - [Artistry, finds the last line for him, Work]
+  - [Negotiation, offers him good pay for a poem about every battle, Talk]
+  holds: [recruit]
+  rooms: [Cliff of hanging coffins, "Boat haulers' path"]
+  after: He sits on the jar and beams, the scroll rolled up under his arm and a travel bag on his back.
+- name: River pirate
+  concept: A dragonkin woman with a red headscarf and a curved knife, kneeling at a giant bamboo steamer basket and stealing buns.
+  kind: person
+  skills:
+  - [Roguery, "creeps up, tips her into the basket and shuts the lid", Walk]
+  - [Cooking, "puts the best-smelling bun at the very bottom, and she climbs in after it", Work]
+  holds: [captive]
+  rooms: [Kitchen boat, "Bird fishers' bank"]
+  after: She sits in the basket with its lid tied down, only her sour face and her bound hands looking out.
+  classic: pirate; in a basket with the lid tied
+- name: Fishing bird with gold
+  concept: A black cormorant on a wooden perch, its neck swollen with swallowed gold coins, one of them still in its beak.
+  kind: animal
+  skills:
+  - [Animal Handling, strokes its neck upwards until it has spat out every coin, Work]
+  - [Doctor, tickles its throat with a feather until it coughs up all the coins, Work]
+  holds: [gold]
+  rooms: [Rope ferry landing, "Bird fishers' bank"]
+  after: It sits on the perch with a thin neck and an empty, open beak.
+- name: Dragon head with box
+  concept: The carved dragon's head of a racing boat on a wooden stand, a small locked box between its painted teeth.
+  kind: thing
+  skills:
+  - [Crafting, pulls the pegs out of the wooden jaw, Work]
+  - [Melee, knocks the jaw open with one blow, Attack]
+  holds: [loot box]
+  rooms: [Red sail bay, "River god's cave"]
+  after: The dragon's mouth hangs wide open, and the box is gone.
+- name: Rock with dragon scales
+  concept: A pointed rock with shining green scales stuck all over it, where a river dragon has scratched its back.
+  kind: thing
+  skills:
+  - [Mining, levers the scales off with the tip of a pickaxe, Work]
+  - [Tailoring, picks the scales off and sews them into a cloth, Work]
+  holds: [material]
+  rooms: ["River god's cave", Chain bridge narrows]
+  after: Only deep scratches are left on the bare rock.
+- name: Crate of porcelain
+  concept: A big open crate from a sunken boat, full of blue and white plates in wet straw.
+  kind: thing
+  skills:
+  - [Survival, digs out the whole plates and rolls them up in dry grass, Work]
+  - [Crafting, packs the whole plates into dry straw and new boxes, Work]
+  holds: [goods]
+  rooms: [Rope ferry landing, Red sail bay]
+  after: Only wet straw and a few broken plates are left in the crate.
+- name: Living river painting
+  concept: A tall painting of the gorge on a wooden stand, on which the tiny boats really sail and the mist drifts.
+  kind: thing
+  skills:
+  - [Magic, stops the painted river with a spell and rolls the painting up, Attack]
+  - [Lore, knows how such pictures are rolled up before the river runs out, Work]
+  holds: [valuable item]
+  rooms: [Houses on the cliff, Kitchen boat]
+  after: The wooden stand is bare, and water drips from it.
+- name: Doctor with silver needles
+  concept: A calm woman in a grey doctor's robe, kneeling beside an open case of long silver needles.
+  kind: person
+  skills:
+  - [Negotiation, asks for her help and pays her well, Talk]
+  - [Nature, "brings her a rare herb from the cliff, and she treats everyone", Work]
+  holds: [heals the squad]
+  rooms: [Kitchen boat, Houses on the cliff]
+  after: She kneels there with a contented smile, her hands folded on the closed case.
+- name: Boat of straw soldiers
+  concept: A small boat on two wooden blocks, full of straw soldiers stuck all over with the arrows of the guards.
+  kind: thing
+  skills:
+  - [Ranged, pulls out the straightest arrows and shares them out, Work]
+  - [Smithing, pulls the arrows out and hammers their points sharp for everyone, Work]
+  holds: [next fight easier]
+  rooms: [Dragon boat shed, "Bird fishers' bank"]
+  after: The straw soldiers sit in the boat full of holes, without a single arrow.
+- name: Wild red sail
+  concept: A ribbed red sail on a short, thick mast, whirling around in the wind with its heavy wooden pole.
+  kind: thing
+  skills:
+  - [Athletics, catches the pole and ties the sail to the mast, Work]
+  - [Tailoring, throws a loop around the sail and sews it up tightly, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Cliff of hanging coffins, Rope ferry landing, Chain bridge narrows]
+  after: The sail is wound tightly around the mast and does not move.
+- name: Court painter
+  concept: A court lady kneeling at a small easel, painting the faces of the squad, so that all the guards will know them.
+  kind: person
+  skills:
+  - [Artistry, "helps her with a few strokes, until the faces have turned into a fat duck", Work]
+  - [Negotiation, "orders a picture of a fat duck from her instead, for good money", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Houses on the cliff, "Boat haulers' path"]
+  after: She smiles proudly beside her easel, and the picture shows nothing but a fat duck.
+- name: Dragon with a fishhook
+  concept: A small green river dragon with long whiskers, snapping at everyone because a big fishhook is stuck in its lip.
+  kind: animal
+  skills:
+  - [Doctor, pulls the hook out with one quick turn, Work]
+  - [Animal Handling, "holds its nose, calms it and draws the hook out", Work]
+  holds: ["danger: one injury"]
+  rooms: ["River god's cave", "Boat haulers' path", Dragon boat shed]
+  after: It lies there peacefully with its chin on the ground, and the hook is gone.
+- name: Ferrywoman wants a coin
+  concept: A broad orc ferrywoman standing before her bamboo raft with her pole held crosswise, one empty hand held out for a coin.
+  kind: person
+  skills:
+  - [Roguery, pays her with a coin on a thread, Work]
+  - [Leadership, "hires her as the company's own ferrywoman for the day", Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Rope ferry landing, "Bird fishers' bank", Chain bridge narrows]
+  after: She holds the pole upright and waves the squad past with a friendly grin.
+  classic: ferryman who wants a coin

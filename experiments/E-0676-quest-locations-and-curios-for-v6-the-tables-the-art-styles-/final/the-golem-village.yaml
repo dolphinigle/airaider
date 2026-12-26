@@ -1,0 +1,186 @@
+location: The golem village
+enemy: Golems
+land: Settlement
+rooms:
+- name: Gate of flower pots
+  concept: The entrance of a stone village, between two flower pots as big as carts with neatly cut round trees in them.
+  ground: A swept stone road
+  cover: outdoors
+  holds: [fight, curio]
+- name: Street of giant doors
+  concept: A tidy street of square grey houses, with front doors as high as towers and door knockers as big as wheels.
+  ground: Spotless paving stones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant bench green
+  concept: A mown village green with a stone bench as high as a house, under four trees cut into perfect balls.
+  ground: Very short grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant well square
+  concept: A square around a stone well as wide as a pond, its bucket hanging above it like a wooden hut.
+  ground: Clean cobblestones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Perfect cabbage garden
+  concept: A garden of cabbages, all of the same size and in dead straight rows, with a stone watering can as big as a cow.
+  ground: A raked garden path
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Golems' parlour"
+  concept: A huge spotless room with stone armchairs, stone cushions and a stone clock, a white cloth on the table and no sign of use.
+  ground: Polished stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Stone bread bakery
+  concept: A giant's bakery with a glowing oven, where all the loaves and cakes on the shelves are made of stone.
+  ground: Flour-white tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: "Rune-binder's workshop"
+  concept: A room with rows of chisels, chalk drawings of golems on the walls, and a stone golem couple still without faces.
+  ground: Stone dust on boards
+  cover: indoors
+  holds: [fight, curio]
+- name: Below the giant steps
+  concept: The foot of a stone staircase whose steps are as high as a man, leading up to a giant front door.
+  ground: Wide stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Giant washing square
+  concept: A sunny square between grey houses, with white sheets as big as sails on lines high above.
+  ground: Smooth flagstones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hall of stone chairs
+  concept: A village hall with a ring of stone chairs as high as houses, each with a neat number carved above it.
+  ground: Dark polished slate
+  cover: indoors
+  holds: [fight, boss]
+- name: Great bell square
+  concept: A round village square around a tower, on which a giant stone figure holds a hammer over a bell as big as a house.
+  ground: Pale paving in rings
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Golem stacking coins
+  concept: A clay golem at a stone table, building hundreds of gold coins into one perfectly straight tower.
+  kind: person
+  skills:
+  - [Leadership, "gives it the order to clear the table, and it pours the coins into a sack", Talk]
+  - [Roguery, takes the coins from behind while it looks for the next one, Walk]
+  holds: [gold]
+  rooms: ["Golems' parlour", Stone bread bakery]
+  after: It sits at the bare table with its hands neatly folded.
+- name: Box in a giant letterbox
+  concept: A stone letterbox on a post, twice as high as a person, with a small iron box stuck in its slot.
+  kind: thing
+  skills:
+  - [Athletics, climbs up the post and pulls the box out, Work]
+  - [Ranged, knocks the box out with a well-aimed stone, Attack]
+  holds: [loot box]
+  rooms: [Gate of flower pots, Street of giant doors]
+  after: The slot of the giant letterbox is empty.
+- name: Woman on a giant chair
+  concept: A dragonkin woman in travel armour, sitting on a stone chair that is higher than she is, unable to get down again.
+  kind: person
+  skills:
+  - [Crafting, builds her a ladder out of two poles and some rope, Work]
+  - [Athletics, climbs up and lets her down on strong arms, Work]
+  holds: [recruit]
+  rooms: [Street of giant doors, "Golems' parlour"]
+  after: She stands in front of the giant chair with her hands on her hips and laughs.
+- name: Rune-binder at rest
+  concept: A wolfkin woman in a silk dressing gown, lying on his back over a cushioned barrel, with slices of cucumber on her eyes.
+  kind: person
+  skills:
+  - [Roguery, "creeps up, rolls her over and ties her to the barrel", Walk]
+  - [Artistry, "speaks like one of her servants and asks her to turn over, please", Work]
+  holds: [captive]
+  rooms: [Giant bench green, Giant washing square]
+  after: She lies belly down over the barrel with a furious face, her wrists and ankles roped to it, one slice of cucumber on her nose.
+  classic: tied over a saddle or barrel
+- name: Crystal sunflower
+  concept: A big stone flower pot with a sunflower of clear yellow crystal in it, taller than a person.
+  kind: thing
+  skills:
+  - [Mining, taps the crystal petals off with a tiny hammer, Work]
+  - [Smithing, cuts the crystal petals off with fine pincers, Work]
+  holds: [material]
+  rooms: [Giant well square, "Rune-binder's workshop"]
+  after: Only the bare stone stem is left in the flower pot.
+- name: "Giant's tablecloths"
+  concept: A stone stool with a high stack of snow-white tablecloths on it, each as big as a sail and perfectly folded.
+  kind: thing
+  skills:
+  - [Tailoring, cuts them into fine sheets of the usual size, Work]
+  - [Survival, "rolls them up tightly, for they make good tents", Work]
+  holds: [goods]
+  rooms: [Stone bread bakery, Below the giant steps]
+  after: The stone stool is empty.
+- name: Golem with a music box
+  concept: A huge stone golem sitting on the ground, holding a tiny golden music box to its ear with two fingers.
+  kind: person
+  skills:
+  - [Artistry, "sings it a new song, and it gives the music box away", Work]
+  - [Crafting, "offers to wind it up, and the golem hands it over", Work]
+  holds: [valuable item]
+  rooms: ["Rune-binder's workshop", Below the giant steps]
+  after: It sits there with its eyes closed, humming the tune, and its hands are empty.
+- name: Golem with a tea tray
+  concept: A stone golem in a small white apron, bowing with a tray of tea and cakes for guests who never came.
+  kind: person
+  skills:
+  - [Negotiation, accepts the invitation with many polite words, Talk]
+  - [Cooking, helps it to brew the tea fresh and warms up the cakes, Work]
+  holds: [heals the squad]
+  rooms: [Giant bench green, "Golems' parlour"]
+  after: It stands proudly upright with a tray full of empty cups and crumbs.
+- name: "Golems' order board"
+  concept: A big slate on an easel, with chalk pictures that tell the golems to stand guard and crush strangers.
+  kind: thing
+  skills:
+  - [Artistry, wipes it clean and draws a golem fast asleep in bed, Work]
+  - [Lore, "knows the golems' picture signs, and draws the one for sleep", Work]
+  holds: [next fight easier]
+  rooms: [Giant well square, "Rune-binder's workshop"]
+  after: The slate shows only one picture, a golem asleep in a bed.
+- name: Carpet-beating golem
+  concept: A stone golem beating a carpet on a wooden frame so hard that dust and pebbles fly in all directions.
+  kind: person
+  skills:
+  - [Melee, strikes the carpet beater out of its hand, Attack]
+  - [Magic, pulls the carpet beater out of its hand with a spell, Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Street of giant doors, Giant washing square]
+  after: It stands beside the carpet with its arms hanging down, the broken beater on the ground.
+- name: Golem in a nightcap
+  concept: A mossy stone golem asleep on a stone stool in a striped nightcap, with one eye just beginning to open.
+  kind: person
+  skills:
+  - [Spirit, "calms the spirit in it, then pulls the nightcap down", Work]
+  - [Tailoring, sneaks up and pulls the nightcap down over its eyes, Walk]
+  holds: ["danger: next fight harder"]
+  rooms: [Giant well square, Below the giant steps]
+  after: It sleeps deeply, the striped nightcap pulled down over both eyes.
+  classic: sleeping golem
+- name: Stubborn kicking mule
+  concept: A grey mule with its ears laid back and one hind leg raised, ready to kick at anybody who comes near.
+  kind: animal
+  skills:
+  - [Animal Handling, talks to it softly from the front and gives it a carrot, Work]
+  - [Nature, pulls a fresh sweet carrot out of the earth and holds it out, Work]
+  holds: ["danger: one injury"]
+  rooms: [Perfect cabbage garden, Stone bread bakery]
+  after: It stands on all four feet with its ears up, chewing a carrot.
+  classic: stubborn mule or goat
+- name: Golem door guard
+  concept: An iron golem standing in a stone gateway and filling it, one hand held up, because its order is to let nobody in.
+  kind: person
+  skills:
+  - [Roguery, "walks up to it backwards, so that the squad seems to be going out", Work]
+  - [Leadership, relieves it of its duty in the voice of a captain, Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Gate of flower pots, Street of giant doors, Perfect cabbage garden]
+  after: It has stepped out of the gateway and salutes beside it, and the way is free.
+  classic: door guard

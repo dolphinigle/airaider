@@ -1,0 +1,186 @@
+location: The temple of light
+enemy: Celestials
+land: Sanctum
+rooms:
+- name: Sun steps
+  concept: A round white temple with a golden dome, at the top of a broad half-round stair.
+  ground: A white marble forecourt
+  cover: outdoors
+  holds: [fight, curio]
+- name: Porch of sandals
+  concept: A shady porch with shelves up to its roof, full of the sandals that the visitors take off here.
+  ground: Cool bare stone
+  cover: half covered
+  holds: [fight, curio]
+- name: Hall of pillars
+  concept: A wide hall like a forest of white pillars, with slanting sunlight falling between them.
+  ground: Smooth yellow stone
+  cover: indoors
+  holds: [fight, curio]
+  classic: hall of pillars
+- name: Golden washing court
+  concept: A small open court with a long shallow pool of golden tiles, where the visitors wash their feet.
+  ground: Dry sandstone tiles
+  cover: outdoors
+  holds: [fight, curio]
+- name: Striped corridor
+  concept: A high corridor curving round the temple, with narrow slits in its wall that cut the sunlight into stripes.
+  ground: Light sandstone
+  cover: indoors
+  holds: [fight, curio]
+- name: Brass lamp room
+  concept: A low room with hundreds of brass lamps on hooks and shelves, polished so brightly that the whole room gleams.
+  ground: Swept clay tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Sunbathing roof
+  concept: A flat white roof beside the great golden dome, with rows of marble couches where the priests lie in the sun.
+  ground: Hot white plaster
+  cover: outdoors
+  holds: [fight, curio]
+- name: Dark punishment room
+  concept: A bare room of black stone without windows, with one thin ray of light falling through a crack in its roof.
+  ground: Rough black stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Cellar of sunlight jars
+  concept: A vaulted cellar with shelves of glass jars full of glowing sunlight, saved up for the winter.
+  ground: Cool flat bricks
+  cover: indoors
+  holds: [fight, curio]
+- name: Sunflower court
+  concept: A walled garden full of sunflowers as high as houses, all turned towards the golden dome.
+  ground: Dry yellow earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Golden sun wall
+  concept: A high bright hall whose whole back wall is one golden sun with a calm, stern face.
+  ground: Gold-veined marble
+  cover: indoors
+  holds: [fight, boss]
+- name: Hall of the one beam
+  concept: A gigantic round hall under a dome, dark but for one thick beam of sunlight falling through the hole in its top.
+  ground: A round marble floor
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Holy water machine
+  concept: A bronze urn with a lion's head that sells a cup of holy water for a coin, coins sticking out of its slot.
+  kind: thing
+  skills:
+  - [Crafting, unscrews the plate over its belly, Work]
+  - [Lore, "knows the priests' secret catch behind the lion's ear", Work]
+  holds: [gold]
+  rooms: [Sun steps, Golden washing court, Porch of sandals]
+  after: The belly of the bronze urn hangs open, and it is empty.
+- name: Marble judge with scales
+  concept: A blindfolded marble woman holding golden scales, with a small locked box in one pan and a heavy stone in the other.
+  kind: thing
+  skills:
+  - [Roguery, swaps the box for a stone so fast that the scales never move, Work]
+  - [Mining, cuts a stone to just the right weight and swaps it for the box, Work]
+  holds: [loot box]
+  rooms: [Hall of pillars, Dark punishment room]
+  after: A plain stone lies in each pan of the scales, and the box is gone.
+- name: Warrior with blank eyes
+  concept: A strong woman in a mercenary's worn armour, with a halo and blank glowing eyes, holding up two burning candles like a candle stand.
+  kind: person
+  skills:
+  - [Spirit, calls her own soul back into her, Attack]
+  - [Artistry, "sings an old mercenaries' drinking song until she remembers who she is", Work]
+  holds: [recruit]
+  rooms: [Striped corridor, Hall of pillars]
+  after: Her eyes are clear and brown again, and she grins, the broken halo and two dead candles at her feet.
+- name: Fake priest
+  concept: A big orc in a priest's robe that is far too small for him, roasting a sausage over a stand of holy candles.
+  kind: person
+  skills:
+  - [Leadership, "orders him to kneel, in the voice of the high priest", Talk]
+  - [Cooking, "offers him mustard, and ties his hands when he reaches for it", Talk]
+  holds: [captive]
+  rooms: [Brass lamp room, Golden washing court]
+  after: He sits with his hands tied behind him to the candle stand, the sausage lying just out of his reach.
+  classic: fake priest
+- name: Basin of thick sunlight
+  concept: A marble basin full of sunlight as thick as honey, with a slow golden drop hanging from its edge.
+  kind: thing
+  skills:
+  - [Alchemy, fills it into dark bottles before it fades, Work]
+  - [Cooking, "ladles it into jars, as one does with honey", Work]
+  holds: [material]
+  rooms: [Cellar of sunlight jars, Sunflower court]
+  after: The marble basin is empty and dull, with no light left in it.
+- name: Cloth with a golden sun
+  concept: A wooden sewing frame as high as a person, with a white silk cloth and a half-finished golden sun on it.
+  kind: thing
+  skills:
+  - [Tailoring, sews the last rays and cuts the cloth out, Work]
+  - [Artistry, paints the last rays with gold and cuts the cloth out, Work]
+  holds: [goods]
+  rooms: [Brass lamp room, Striped corridor]
+  after: The sewing frame is empty, with only a few golden threads hanging from it.
+- name: Red-hot holy grail
+  concept: A golden cup on a small marble altar, so hot with holy light that it glows red and the air shimmers.
+  kind: thing
+  skills:
+  - [Magic, cools it down with a frost spell, Attack]
+  - [Survival, wraps it in thick wet cloths and picks it up, Work]
+  holds: [valuable item]
+  rooms: [Cellar of sunlight jars, Striped corridor]
+  after: The small altar is bare, with a dark round mark where the cup stood.
+  classic: holy grail
+- name: Beam of holy light
+  concept: A round stone step with a column of warm golden light standing on it, twice as high as a person.
+  kind: thing
+  skills:
+  - [Spirit, "opens the holy light to everyone, sinners too", "Work, then all Rest"]
+  - [Doctor, lays one after the other in the light until every wound is closed, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Dark punishment room, Hall of pillars]
+  after: The stone step is bare, and the light is gone.
+  classic: beam of holy light
+- name: Lamp of darkness
+  concept: A black lamp in an iron cage on a stand, with a dark flame that swallows the light around it.
+  kind: thing
+  skills:
+  - [Alchemy, "fills a jar of darkness for everyone, for angels cannot bear it", Work]
+  - [Crafting, opens the cage and lights a dark torch for everyone, Work]
+  holds: [next fight easier]
+  rooms: [Dark punishment room, Cellar of sunlight jars]
+  after: The cage stands open, and the black lamp in it has gone out.
+- name: Wicked white doves
+  concept: A stone bird bath crowded with white doves with glowing eyes and beaks as sharp as knives.
+  kind: animal
+  skills:
+  - [Animal Handling, coos to them until they all settle down to sleep, Talk]
+  - [Intimidation, roars so loudly that they all hide their heads, Angry]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Sunbathing roof, Sunflower court]
+  after: The doves sit around the bird bath in a quiet row, their heads under their wings.
+- name: Priestess with a dove
+  concept: A priestess in white and gold, holding up a white dove with a letter to the angels tied to its leg.
+  kind: person
+  skills:
+  - [Negotiation, "asks her to wait one more day, and she unties the letter", Talk]
+  - [Roguery, "creeps up and pulls the letter off the dove's leg", Walk]
+  holds: ["danger: next fight harder"]
+  rooms: [Sun steps, Sunbathing roof]
+  after: She strokes the dove on her arm, and there is no letter on its leg.
+- name: Blindfolded sword dancer
+  concept: A blindfolded woman in white with two curved swords, turning fast towards every sound.
+  kind: person
+  skills:
+  - [Melee, parries every stroke until she bows to a better fighter, Attack]
+  - [Intimidation, "roars like a lion, and she lays down her swords", Angry]
+  holds: ["danger: one injury"]
+  rooms: [Golden washing court, Hall of pillars]
+  after: She kneels there quietly, both swords laid on the ground in front of her.
+- name: Door with a golden sun
+  concept: A stone doorway closed by a round golden sun, which opens only when bright light falls on it.
+  kind: thing
+  skills:
+  - [Smithing, polishes a shield like a mirror and throws the sunlight onto it, Work]
+  - [Lore, "reads the old greeting to the sun from its rim, and it lights up", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Porch of sandals, Dark punishment room, Striped corridor]
+  after: The golden sun has parted down the middle, and its two halves stand wide open.

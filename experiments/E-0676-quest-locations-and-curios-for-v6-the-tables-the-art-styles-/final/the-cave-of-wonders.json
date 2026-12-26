@@ -1,0 +1,461 @@
+{
+ "location": "The cave of wonders",
+ "enemy": "Catfolk Bazaar",
+ "land": "Caves",
+ "rooms": [
+  {
+   "name": "Split rock door",
+   "concept": "A smooth red desert cliff that has split open from top to bottom like a door, with golden light in the crack.",
+   "ground": "Flat warm sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cave of falling sand",
+   "concept": "A high cave where thin streams of golden sand run down from the roof like small waterfalls.",
+   "ground": "Firm golden sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Forty thieves' camp",
+   "concept": "A round cave with forty sleeping mats in a ring, a cold cooking fire and forty hooks for forty swords.",
+   "ground": "Packed sand",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall of giant jars",
+   "concept": "A long rock hall with two rows of painted clay jars, each big enough to hide a man inside.",
+   "ground": "Smooth red rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Silver vine tunnel",
+   "concept": "A low tunnel overgrown with silver vines, blue sapphires hanging from them like bunches of grapes.",
+   "ground": "Pale polished stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Jewel orchard",
+   "concept": "A wide cave with rows of fruit trees, their branches full of rubies, emeralds and yellow diamonds.",
+   "ground": "Soft dark moss",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Liquid silver lake",
+   "concept": "A still lake of liquid silver that mirrors the whole cave roof, with black rocks standing in it.",
+   "ground": "A flat black rock shore",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cave of open geodes",
+   "concept": "Round grey rocks as big as houses, broken open like eggs, with violet and green crystals sparkling inside them.",
+   "ground": "Fine grey gravel",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "White stone bridge gorge",
+   "concept": "A bottomless gorge in the cave with a thin white stone bridge across it, and a golden glow far below.",
+   "ground": "A broad stone ledge",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Sunbeam palm pool",
+   "concept": "A small blue pool with three palm trees under a hole in the cave roof, a bright beam of sunlight falling on it.",
+   "ground": "White sand",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Giant jewel tree",
+   "concept": "A vast cave filled by one golden tree as high as a castle, with jewels as big as pumpkins on it.",
+   "ground": "Flat golden roots and moss",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Rock of the lamp",
+   "concept": "A huge dark cavern with one high, narrow rock, stairs winding up it to a small old lamp in a beam of light.",
+   "ground": "Bare smooth stone",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Anthill of gold dust",
+   "concept": "A waist-high anthill built out of pure gold dust, with fat red ants as big as thumbs guarding it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Nature",
+     "lays a trail of sweet sap, and all the ants follow it away",
+     "Work"
+    ],
+    [
+     "Survival",
+     "drives the ants out with smoke and sweeps up the gold",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Split rock door",
+    "Cave of falling sand"
+   ],
+   "after": "Only a low bare mound of brown earth is left, without gold and without ants."
+  },
+  {
+   "name": "Giant puzzle box",
+   "concept": "A chest-high cube of coloured wooden tiles that can be slid around, a small locked box showing through a gap in its middle.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "slides the tiles until the pattern is right and the cube opens",
+     "Work"
+    ],
+    [
+     "Crafting",
+     "finds the hidden pegs and takes one side of the cube apart",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Forty thieves' camp",
+    "White stone bridge gorge"
+   ],
+   "after": "One side of the cube stands open like a cupboard, and the space inside it is empty.",
+   "classic": "puzzle box"
+  },
+  {
+   "name": "Trapped treasure hunter",
+   "concept": "A handsome man in a dusty leather jacket, sitting with one leg caught under a fallen tree branch full of rubies.",
+   "kind": "person",
+   "skills": [
+    [
+     "Mining",
+     "levers the heavy branch up with a pickaxe",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "lifts the branch off his leg",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Jewel orchard",
+    "Silver vine tunnel"
+   ],
+   "after": "He sits on top of the branch with both legs free, laughing and swinging his hat.",
+   "classic": "treasure hunter"
+  },
+  {
+   "name": "Jewel tree robber",
+   "concept": "An orc woman with an apron full of jewels, sitting at the trunk of a small jewel tree and biting another emerald off it.",
+   "kind": "person",
+   "skills": [
+    [
+     "Negotiation",
+     "bets that her arms cannot reach round the trunk, and chains her wrists together",
+     "Talk"
+    ],
+    [
+     "Roguery",
+     "creeps up behind the tree and chains her wrists together around it",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Jewel orchard",
+    "Sunbeam palm pool"
+   ],
+   "after": "She sits hugging the trunk with both arms, her wrists chained together around it, and glares at the emeralds."
+  },
+  {
+   "name": "Fan of gems",
+   "concept": "A cluster of long blue and gold gem crystals as tall as a person, growing out of a rock like an open fan.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Mining",
+     "taps the crystals off one by one with hammer and chisel",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "cuts through the crystals with a fine steel saw",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Cave of open geodes",
+    "Silver vine tunnel"
+   ],
+   "after": "Only short broken stumps of crystal are left on the rock.",
+   "classic": "gem cluster"
+  },
+  {
+   "name": "Bottomless bag",
+   "concept": "A small open leather bag, with a ladder, a rolled tent, a ham and an umbrella sticking out of it, far more than could fit.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "turns the bag inside out, and everything falls out",
+     "Work"
+    ],
+    [
+     "Athletics",
+     "dives in head first and throws everything out",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Forty thieves' camp",
+    "Split rock door"
+   ],
+   "after": "The bag has sunk down flat and wrinkled, with nothing in it but one old sock.",
+   "classic": "bottomless bag"
+  },
+  {
+   "name": "Ruby pear tree",
+   "concept": "A slender silver tree, twice as high as a person, with one single ruby pear as big as a head at its top.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Ranged",
+     "shoots through the stem, and the pear falls into waiting hands",
+     "Attack"
+    ],
+    [
+     "Nature",
+     "bends the branch down gently and twists the pear off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Jewel orchard",
+    "Sunbeam palm pool"
+   ],
+   "after": "The silver tree stands there with only its leaves, and the pear is gone from its top."
+  },
+  {
+   "name": "Cushions with magic fans",
+   "concept": "A heap of silk cushions between two golden stands, whose big feather fans wave by themselves, a bowl of grapes beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Cooking",
+     "makes everyone a cold drink from the grapes, and they rest in the cool air",
+     "Work, then all Rest"
+    ],
+    [
+     "Artistry",
+     "claps a slow, soft beat for the fans, and everyone dozes off",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Forty thieves' camp",
+    "Sunbeam palm pool"
+   ],
+   "after": "The cushions are pressed flat, the fans hang still and the bowl is empty."
+  },
+  {
+   "name": "Barrel-sized diamond",
+   "concept": "A cut diamond as big as a barrel on a turning stone stand, dull and dark because no light falls on it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Spirit",
+     "fills it with holy light, which will dazzle the guards",
+     "Attack"
+    ],
+    [
+     "Lore",
+     "turns it until it catches the light, which will dazzle the guards",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Cave of open geodes",
+    "White stone bridge gorge"
+   ],
+   "after": "The diamond blazes with white light and throws bright beams to all sides."
+  },
+  {
+   "name": "Whirl of sharp jewels",
+   "concept": "Hundreds of loose jewels, sharp as knives, whirling around in the air in a column twice as high as a person.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "breaks the spell, and they drop as dull glass",
+     "Attack"
+    ],
+    [
+     "Crafting",
+     "catches them in a strong net, where they turn to dull glass",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Hall of giant jars",
+    "Cave of falling sand"
+   ],
+   "after": "Only a low heap of dull grey glass beads lies on the ground."
+  },
+  {
+   "name": "Last of the forty thieves",
+   "concept": "A bored thief with a grey beard and a red turban, sitting on a cushion with a horn to call the other thirty-nine.",
+   "kind": "person",
+   "skills": [
+    [
+     "Artistry",
+     "tells him a tale and stops at the best part, so that he waits for more",
+     "Talk"
+    ],
+    [
+     "Intimidation",
+     "roars at him to drop the horn",
+     "Angry"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Hall of giant jars",
+    "Split rock door"
+   ],
+   "after": "He sits quietly on his cushion with wide eyes and folded hands, the horn on the ground in front of him."
+  },
+  {
+   "name": "Lizard with a ruby back",
+   "concept": "A grey lizard as big as a pony with a row of rubies along its back, snapping at everybody who comes near.",
+   "kind": "animal",
+   "skills": [
+    [
+     "Animal Handling",
+     "rubs the soft spot under its chin until its eyes close",
+     "Work"
+    ],
+    [
+     "Doctor",
+     "pulls a splinter of ruby out of its sore gums",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Liquid silver lake",
+    "Cave of falling sand",
+    "White stone bridge gorge"
+   ],
+   "after": "It lies with its chin flat on the ground and its eyes half closed, quite content."
+  },
+  {
+   "name": "Listening stone door",
+   "concept": "A round stone door between two posts, with a big carved ear in its middle, waiting to hear the right word.",
+   "kind": "person",
+   "skills": [
+    [
+     "Cooking",
+     "names every seed in the kitchen, and it opens at sesame",
+     "Talk"
+    ],
+    [
+     "Leadership",
+     "orders it to open in the voice of the thieves' chief",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Hall of giant jars",
+    "Silver vine tunnel",
+    "Liquid silver lake",
+    "Cave of open geodes"
+   ],
+   "after": "The round door has rolled to one side, and the way between the posts is free."
+  }
+ ]
+}

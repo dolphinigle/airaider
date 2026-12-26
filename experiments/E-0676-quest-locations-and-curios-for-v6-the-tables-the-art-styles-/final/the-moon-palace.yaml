@@ -1,0 +1,186 @@
+location: The moon palace
+enemy: Eastern Empire
+land: Otherworld
+rooms:
+- name: White crater plain
+  concept: The bare white surface of the moon, with round craters and sharp hills under a black sky full of stars.
+  ground: Firm white dust
+  cover: outdoors
+  holds: [fight, curio]
+  classic: moon surface
+- name: Green jade road
+  concept: A straight road of green jade with silver lanterns along it, leading over the white moon to a far green palace.
+  ground: Smooth jade slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Silver crater lake
+  concept: A round crater filled to its edge with still silver water, in which all the stars are mirrored.
+  ground: A white stone shore
+  cover: outdoors
+  holds: [fight, curio]
+- name: Moon hares' village
+  concept: A white slope with dozens of little round doors in it, small chimneys on top and stone mortars in front.
+  ground: Trodden white dust
+  cover: outdoors
+  holds: [fight, curio]
+- name: Golden flower wood
+  concept: A wood of slender silver-grey trees, with thick bunches of tiny golden flowers in their branches.
+  ground: Dust and golden petals
+  cover: outdoors
+  holds: [fight, curio]
+- name: Round jade gate
+  concept: A high wall of green jade with an open, perfectly round gateway in it, white hares carved all around.
+  ground: Polished white stone
+  cover: outdoors
+  holds: [fight, curio]
+- name: Corridor of moon windows
+  concept: A long jade corridor with a row of windows, each shaped like a different moon, from a thin crescent to a full circle.
+  ground: Pale green tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Elixir kitchen
+  concept: A round room with a giant bronze cauldron, jade mortars and shelves of gourd-shaped bottles in every colour.
+  ground: Dark green tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Star watchers' terrace
+  concept: A palace terrace with giant bronze measuring rings, higher than houses, and the blue earth in the black sky.
+  ground: Broad jade flagstones
+  cover: outdoors
+  holds: [fight, curio]
+- name: Moon silk weaving room
+  concept: A high room with a row of silver looms, the shining cloth floating up from them to the ceiling like smoke.
+  ground: Smooth white stone
+  cover: indoors
+  holds: [fight, curio]
+- name: Floating banquet hall
+  concept: A great jade hall without a roof, where round tables, lanterns and silver dishes float in the air.
+  ground: Deep green jade
+  cover: half covered
+  holds: [fight, boss]
+- name: Throne before the earth
+  concept: A white jade throne on high steps, in front of a giant round window that is filled by the blue earth.
+  ground: Mirror-bright jade
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Moon woodcutter
+  concept: A bare-chested man with an axe, sitting exhausted beside a little golden tree whose cuts close again at once.
+  kind: person
+  skills:
+  - [Nature, "finds the one root that always heals the tree, and cuts it", Work]
+  - [Magic, breaks the spell on the tree, Attack]
+  holds: [recruit]
+  rooms: [White crater plain, "Moon hares' village"]
+  after: Only a stump is left of the little tree, and he sits on it laughing, the axe over his shoulder.
+- name: Spy with a telescope
+  concept: A court spy in silver silk on a jade chair, looking down at the earth through a long telescope and writing everything down.
+  kind: person
+  skills:
+  - [Roguery, creeps up and ties her to the chair, Walk]
+  - [Leadership, "tells her that the Empress wants her to sit quite still, and ties her up", Talk]
+  holds: [captive]
+  rooms: [Silver crater lake, Corridor of moon windows]
+  after: She sits tied to the chair, her hands behind it, her own notebook stuck in her sour mouth.
+  classic: spy; tied to a chair
+- name: Giant moon cakes
+  concept: Three golden-brown moon cakes as big as cartwheels on a low table, the top one cut open and full of gold coins.
+  kind: thing
+  skills:
+  - [Cooking, slices the cakes up and shakes all the coins out, Work]
+  - [Melee, "splits all three with one stroke, and the coins roll out", Attack]
+  holds: [gold]
+  rooms: [Elixir kitchen, "Moon hares' village"]
+  after: Only crusts and crumbs are left on the low table.
+- name: Floating box
+  concept: A small locked box floating in the air like a balloon, tied to a jade post by a long silk ribbon.
+  kind: thing
+  skills:
+  - [Athletics, "catches it with one huge jump, for everyone is light on the moon", Work]
+  - [Tailoring, winds the ribbon in and undoes the knot, Work]
+  holds: [loot box]
+  rooms: [Green jade road, White crater plain]
+  after: Only the end of the silk ribbon floats above the jade post.
+- name: Moon water bowl
+  concept: A jade bowl carried by three stone hares, its shining silver water rising out of it in slow round drops.
+  kind: thing
+  skills:
+  - [Alchemy, catches the drops in bottles and seals them at once, Work]
+  - [Survival, scoops the water into a tight waterskin, Work]
+  holds: [material]
+  rooms: [Golden flower wood, Round jade gate]
+  after: The jade bowl is dry and dull.
+  classic: moon water bowl
+- name: Rack of floating silk
+  concept: A low rack of moon silk in thick shining rolls, roped down because they want to float away.
+  kind: thing
+  skills:
+  - [Tailoring, "sews little stones into the hems, so that the silk can be carried", Work]
+  - [Athletics, pulls the rolls down and ties them to the heaviest packs, Work]
+  holds: [goods]
+  rooms: [Moon silk weaving room, Corridor of moon windows]
+  after: The rack is empty, and its loose ropes hang down to the ground.
+- name: Jade dragon with pearl
+  concept: A jade dragon curled around the top of a pillar, holding a pearl as big as a melon that shines like the moon.
+  kind: thing
+  skills:
+  - [Spirit, "greets the old spirit in the dragon with a prayer, and its claws open", Work]
+  - [Mining, taps the claws a little wider with a small hammer, Work]
+  holds: [valuable item]
+  rooms: ["Star watchers' terrace", Round jade gate]
+  after: The dragon's claws are empty, and nothing shines any more.
+- name: Moon hare with mortar
+  concept: A white hare as tall as a person in a blue apron, pounding moon medicine in a stone mortar.
+  kind: animal
+  skills:
+  - [Doctor, helps it with the mixture and treats everyone, Work]
+  - [Animal Handling, scratches it behind its long ears until it shares its medicine, Work]
+  holds: [heals the squad]
+  rooms: [Elixir kitchen, Golden flower wood]
+  after: It stands there contentedly with folded paws, and the mortar is empty.
+- name: Hourglass of slow time
+  concept: An hourglass as tall as a person, its silver moon dust falling so slowly that you can count every grain.
+  kind: thing
+  skills:
+  - [Magic, puts its slow time on the guards with a spell, Attack]
+  - [Lore, "reads the signs on it, and turns it so that time runs slowly for the guards", Work]
+  holds: [next fight easier]
+  rooms: ["Star watchers' terrace", Corridor of moon windows]
+  after: The silver dust hangs quite still in the middle of the glass.
+  classic: hourglass
+- name: Whirling moon rocks
+  concept: A jade post with a dozen sharp white rocks whirling around it through the air.
+  kind: thing
+  skills:
+  - [Magic, "gives the rocks their weight back, and they drop", Attack]
+  - [Ranged, "shoots them down, one after the other", Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [White crater plain, Green jade road, Silver crater lake]
+  after: The white rocks lie in a ring around the foot of the post.
+- name: Bored moon lady
+  concept: A beautiful pale lady in floating white silk on a round stool, so bored that she lifts her silver bell to call the guards.
+  kind: person
+  skills:
+  - [Artistry, plays her the first new song in a hundred years, Work]
+  - [Negotiation, tells her all the gossip from the earth, Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Moon silk weaving room, Golden flower wood]
+  after: She laughs behind her long sleeve, and the bell lies forgotten on the ground.
+- name: Whirling star globe
+  concept: A star globe of sharp bronze rings on a stand, as high as a person, spinning so fast that it whistles.
+  kind: thing
+  skills:
+  - [Lore, "turns the pointer to today's date, and the rings stop", Work]
+  - [Smithing, jams an iron rod between the rings, Work]
+  holds: ["danger: one injury"]
+  rooms: [Elixir kitchen, Round jade gate, Corridor of moon windows]
+  after: The bronze rings stand still.
+- name: Gate with five moons
+  concept: A closed white gate in a round jade frame, with five silver moons on it in the wrong order.
+  kind: thing
+  skills:
+  - [Lore, "puts the moons in the right order, from thin to full", Work]
+  - [Survival, "has watched the moon on many nights, and puts them in order", Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Green jade road, Silver crater lake]
+  after: The gate stands open, its five silver moons in order from thin to full.

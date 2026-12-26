@@ -1,0 +1,186 @@
+location: The winter palace
+enemy: Eastern Empire
+land: Stronghold
+rooms:
+- name: Five white bridges
+  concept: Five white marble bridges side by side over a frozen moat, with a long red palace wall behind them.
+  ground: Swept snowy paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Great red gate
+  concept: A gigantic red palace gate with rows of golden knobs, snow lying thick on its yellow roofs.
+  ground: Trampled snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Wide snowy courtyard
+  concept: An enormous empty courtyard under fresh snow, with long red halls and curved roofs on all sides.
+  ground: Smooth flat snow
+  cover: outdoors
+  holds: [fight, curio]
+  classic: courtyard
+- name: Palace post office
+  concept: A high room with hundreds of little pigeon houses up to the roof, baskets full of letters and a long counter with red stamps.
+  ground: Yellow floorboards
+  cover: indoors
+  holds: [fight, curio]
+  classic: post office with owls or pigeons
+- name: Painted lake walkway
+  concept: A long roofed walkway with brightly painted beams, running in zigzags along a frozen lake.
+  ground: Dry wooden planks
+  cover: half covered
+  holds: [fight, curio]
+- name: Exam cells
+  concept: A long row of tiny brick cells, open at the front, each with a board for a desk and one small lamp.
+  ground: Cleared brick paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Red plum garden
+  concept: A snowy garden of strange grey rocks and old plum trees full of red blossoms, with lanterns carved out of ice.
+  ground: Flat fresh snow
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hall of dragon robes
+  concept: A dim hall where silk robes with golden dragons hang spread out on tall stands, like big paintings.
+  ground: Dark red carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Court ladies' warm room
+  concept: A cosy room with paper windows, silk cushions, painted fans on the walls and a round doorway.
+  ground: Thick blue carpet
+  cover: indoors
+  holds: [fight, curio]
+- name: Water clock tower
+  concept: A narrow, high tower room where water runs from one big bronze bowl down to the next, beside winding stairs.
+  ground: Damp stone tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Three marble terraces
+  concept: Three white marble terraces, one above another, with a dragon carved into the ramp that leads up to a giant red hall.
+  ground: Snow-dusted marble
+  cover: outdoors
+  holds: [fight, boss]
+- name: Empress's throne hall
+  concept: A vast hall of red and gold pillars, with a golden throne on a high platform between two bronze cranes.
+  ground: Shining black floor tiles
+  cover: indoors
+  holds: [fight, boss]
+curios:
+- name: Punished scribe
+  concept: A woman in a grey scribe's robe, kneeling at a low desk between high piles of paper, writing the same sentence for the thousandth time.
+  kind: person
+  skills:
+  - [Magic, makes the brush write the rest by itself, Attack]
+  - [Negotiation, "offers her a post as the company's scribe, with better pay", Talk]
+  holds: [recruit]
+  rooms: [Exam cells, Palace post office]
+  after: She leans back and laughs, the brush behind her ear and the paper in two neat stacks beside her.
+- name: Evil court adviser
+  concept: A thin man in black silk with a long moustache and green glowing eyes, kneeling and whispering a spell over a doll of the Empress.
+  kind: person
+  skills:
+  - [Roguery, creeps up and pulls cloths over his eyes and his mouth, Walk]
+  - [Leadership, "announces the Empress, and he bows so low that he is easily tied up", Talk]
+  holds: [captive]
+  rooms: [Hall of dragon robes, "Court ladies' warm room"]
+  after: He kneels there blindfolded and gagged with cloth, his wrists roped and his moustache sticking out on both sides.
+  classic: evil royal adviser; blindfold and cloth gag
+- name: Golden abacus
+  concept: An abacus as tall as a person, standing on its own feet, with heavy beads of solid gold.
+  kind: thing
+  skills:
+  - [Smithing, bends the rods out of the frame and slides the beads off, Work]
+  - [Mining, "knocks the ends of the rods loose with a small hammer, and the beads slide off", Work]
+  holds: [gold]
+  rooms: [Exam cells, Water clock tower]
+  after: The wooden frame stands there with bare rods.
+- name: Post crane
+  concept: A tall white crane in a small yellow postman's cap, a locked box hanging by a string from its beak.
+  kind: animal
+  skills:
+  - [Animal Handling, "bows to it and holds out a hand, and it delivers the box", Work]
+  - [Cooking, "gives it a fried fish as a tip, and it lets go of the box", Work]
+  holds: [loot box]
+  rooms: [Palace post office, Painted lake walkway, Five white bridges]
+  after: It bows politely with an empty beak.
+- name: Vase of phoenix feathers
+  concept: A tall golden vase with five long feathers of red fire, which burn and never burn up.
+  kind: thing
+  skills:
+  - [Alchemy, wraps the feathers in a cloth soaked with fireproof salt, Work]
+  - [Smithing, lifts them out with tongs and locks them in an iron box, Work]
+  holds: [material]
+  rooms: [Hall of dragon robes, "Court ladies' warm room"]
+  after: The golden vase is empty, with a little soot on its edge.
+- name: Paper and ink cart
+  concept: A handcart loaded with bundles of white paper, brushes and big jars of black ink.
+  kind: thing
+  skills:
+  - [Survival, wraps it all in oiled cloth against the snow, Work]
+  - [Alchemy, tests the ink and takes the jars that frost has not spoiled, Work]
+  holds: [goods]
+  rooms: [Exam cells, Great red gate]
+  after: The handcart is empty except for a few black ink spots.
+  classic: paper and ink
+- name: Robe with living dragon
+  concept: A yellow silk robe on a stand, its embroidered golden dragon crawling over the cloth and snapping.
+  kind: thing
+  skills:
+  - [Tailoring, sews the dragon fast with a few quick stitches, Work]
+  - [Spirit, calms the spirit in the golden thread with a prayer, Work]
+  holds: [valuable item]
+  rooms: ["Court ladies' warm room", Water clock tower]
+  after: The wooden stand is bare.
+- name: Heated brick bed
+  concept: A wide brick bed with a small fire glowing in its side, heaped with thick silk quilts.
+  kind: thing
+  skills:
+  - [Doctor, tucks everyone in and binds their wounds, "Work, then all Rest"]
+  - [Survival, "feeds the fire until everyone's frozen hands and feet are warm", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Court ladies' warm room", Water clock tower]
+  after: The fire is out, and the quilts lie in an untidy heap.
+- name: Empress's great seal
+  concept: A low table with a stack of blank orders and a jade seal as big as a head, red ink on its foot.
+  kind: thing
+  skills:
+  - [Roguery, stamps a false order that sends half of the guards home, Work]
+  - [Artistry, "copies the Empress's handwriting and orders the guards to count snowflakes", Work]
+  holds: [next fight easier]
+  rooms: [Palace post office, Hall of dragon robes]
+  after: The orders are gone, and the seal lies on its side in a red ink spot.
+- name: Fan that blows snow
+  concept: A fan of white feathers as tall as a person, waving by itself on a golden stand and blowing a snowstorm.
+  kind: thing
+  skills:
+  - [Nature, "turns the wind around, so that it blows the fan shut", Attack]
+  - [Ranged, "shoots its golden hinge loose, and it falls shut", Attack]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Five white bridges, Wide snowy courtyard, Red plum garden]
+  after: The fan is folded shut on its stand and does not move.
+- name: Paper bird sorceress
+  concept: A court sorceress kneeling on a cushion, folding letters into paper birds that flutter off to warn the guards.
+  kind: person
+  skills:
+  - [Artistry, "shows her how to fold a frog, and she forgets the birds", Work]
+  - [Negotiation, "asks her for a paper frog as a present, with many compliments", Talk]
+  holds: ["danger: next fight harder"]
+  rooms: [Red plum garden, Painted lake walkway]
+  after: She holds up a big paper frog with a proud smile, and the birds lie still around her.
+- name: Lion without its ball
+  concept: A living stone lion with snow on its mane, growling, one paw lifted, its stone ball frozen into a lump of ice beside it.
+  kind: animal
+  skills:
+  - [Mining, breaks the ball out of the ice and rolls it under the paw, Work]
+  - [Athletics, kicks the ball out of the ice and rolls it under the paw, Work]
+  holds: ["danger: one injury"]
+  rooms: [Great red gate, Five white bridges]
+  after: It sits there still and proud, its paw resting on the ball.
+- name: Guard wanting a letter
+  concept: A palace guard in golden armour, barring the way with his halberd and politely holding out a hand for a letter of invitation.
+  kind: person
+  skills:
+  - [Lore, writes him an invitation in perfect court language, Work]
+  - [Leadership, "dictates him the invitation, like somebody who is used to it", Talk]
+  holds: ["danger: the quest ends"]
+  rooms: [Great red gate, Wide snowy courtyard, Painted lake walkway]
+  after: He bows with a letter in his hand, his halberd upright beside him.

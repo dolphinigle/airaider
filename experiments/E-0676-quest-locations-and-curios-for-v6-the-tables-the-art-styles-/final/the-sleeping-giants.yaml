@@ -1,0 +1,186 @@
+location: The sleeping giants
+enemy: Golems
+land: Wilderness
+rooms:
+- name: Valley of round hills
+  concept: A wide green valley whose round hills have stone shoulders, elbows and noses, with trees growing on their tops.
+  ground: Short meadow grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: Hut in a stone hand
+  concept: A shepherd's hut with a crooked chimney, standing in the palm of a huge mossy stone hand that lies open in the grass.
+  ground: A trodden grass yard
+  cover: outdoors
+  holds: [fight, curio]
+- name: Under the stone knee
+  concept: A high shady archway under a giant's bent stone knee, with a dry stone sheepfold at the back of it.
+  ground: Bare earth and sheep-bitten grass
+  cover: half covered
+  holds: [fight, curio]
+- name: Nose waterfall
+  concept: A giant stone face lying on its side, with a stream running out of its nose into a round pool.
+  ground: A flat pebble bank
+  cover: outdoors
+  holds: [fight, curio]
+- name: Between two backs
+  concept: A narrow green gap between two giants who sleep back to back, their mossy stone backbones rising like walls on both sides.
+  ground: Soft moss
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ear full of ferns
+  concept: The inside of a giant's stone ear, as big as a house, with ferns growing out of all its folds.
+  ground: Damp smooth stone
+  cover: half covered
+  holds: [fight, curio]
+- name: Stone arm path
+  concept: A long stone arm leading up the hillside like a road, with small pines growing along its sleeve.
+  ground: Broad worn rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Giant's wooded back"
+  concept: The long back of a sleeping giant, covered with pine trees, its stone backbones sticking out in a row high above the valley.
+  ground: Pine needles over rock
+  cover: outdoors
+  holds: [fight, curio]
+  classic: back of a giant beast
+- name: Cave under the beard
+  concept: A deep cave under a giant's stone chin, half hidden behind a beard of hanging green moss.
+  ground: Dry sandy earth
+  cover: half covered
+  holds: [fight, curio]
+- name: "Rune painters' camp"
+  concept: Tents and paint barrels below a giant's stone forehead, with tall scaffolds and half-painted red runes on it.
+  ground: Paint-spotted grass
+  cover: outdoors
+  holds: [fight, curio]
+- name: "Sitting giant's meadow"
+  concept: A flower meadow in front of a stone giant as high as a mountain, asleep with his arms around his knees.
+  ground: Short flowery grass
+  cover: outdoors
+  holds: [fight, boss]
+- name: Half-risen giant
+  concept: A giant who has pushed himself halfway out of the ground, torn turf and trees sliding from his shoulders, red runes glowing on his chest.
+  ground: Cracked bare earth
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: "Lucky giant's toe"
+  concept: A giant's broken-off stone toe, as high as a person, its cracks stuffed with gold coins that travellers left for luck.
+  kind: thing
+  skills:
+  - [Mining, prises the coins out with the tip of a pickaxe, Work]
+  - [Smithing, pulls the coins out one by one with pincers, Work]
+  holds: [gold]
+  rooms: [Valley of round hills, Stone arm path]
+  after: The cracks of the stone toe are empty, without a single coin.
+- name: Fox with a box
+  concept: A red fox sitting on a mossy tree stump, holding a small locked box by its handle in its mouth.
+  kind: animal
+  skills:
+  - [Cooking, "fries a sausage, and the fox drops the box for it", Work]
+  - [Animal Handling, throws it a sausage as a fair swap, Work]
+  holds: [loot box]
+  rooms: [Ear full of ferns, "Giant's wooded back"]
+  after: The fox sits on the stump chewing a sausage, and the box is gone.
+- name: Drummer who must whisper
+  concept: A catfolk woman sitting on a tree stump with a big drum on her knees, one finger on her lips and a very bored face.
+  kind: person
+  skills:
+  - [Leadership, promises her battles in which she can drum as loudly as she likes, Talk]
+  - [Negotiation, offers her good pay to drum far away from sleeping giants, Talk]
+  holds: [recruit]
+  rooms: [Hut in a stone hand, Under the stone knee]
+  after: She sits there beaming, both drumsticks raised high and a travel bag on her back.
+- name: Rune painter
+  concept: An elf woman in a leather apron full of paint, kneeling at a boulder and painting a glowing red rune on it to wake it.
+  kind: person
+  skills:
+  - [Roguery, creeps up and ties her hands with her own measuring tape, Walk]
+  - [Survival, "catches her with a rope loop, then ties her with her own measuring tape", Work]
+  holds: [captive]
+  rooms: [Stone arm path, "Rune painters' camp"]
+  after: She kneels at the boulder with a sour face, a red dot on her nose, her wrists and arms wound up in her own measuring tape.
+- name: "Lump of giant's earwax"
+  concept: A lump of giant's earwax, as high as a person's chest, honey yellow and shining like amber.
+  kind: thing
+  skills:
+  - [Alchemy, melts it slowly and fills it into jars, Work]
+  - [Survival, "cuts it into blocks, for it burns longer than any candle", Work]
+  holds: [material]
+  rooms: [Ear full of ferns, Cave under the beard]
+  after: Only a flat yellow stump of the wax is left.
+- name: Strings of dried mushrooms
+  concept: A wooden frame hung with long strings of dried brown mushrooms.
+  kind: thing
+  skills:
+  - [Nature, sorts out the poisonous ones and takes the good ones, Work]
+  - [Cooking, "smells which ones make the best soup, and packs them up", Work]
+  holds: [goods]
+  rooms: [Hut in a stone hand, Cave under the beard]
+  after: The wooden frame is bare except for one red spotted mushroom.
+- name: Golden chisel in a boulder
+  concept: A golden chisel stuck deep in a mossy boulder, with a ring of blue runes glowing around it.
+  kind: thing
+  skills:
+  - [Lore, "reads the runes aloud, and the stone lets go", Work]
+  - [Spirit, drives the stubborn spirit out of the stone with holy light, Attack]
+  holds: [valuable item]
+  rooms: [Nose waterfall, "Rune painters' camp"]
+  after: The boulder has a narrow empty slot, and its runes are dark.
+- name: Herb woman
+  concept: A broad-shouldered orc woman with daisies in her hair, sitting between bunches of herbs and stirring a pot of green ointment.
+  kind: person
+  skills:
+  - [Nature, "brings her the one herb she is missing, and she treats everyone", Work]
+  - [Doctor, "helps her to rub the ointment on everyone's wounds", Work]
+  holds: [heals the squad]
+  rooms: [Hut in a stone hand, Nose waterfall]
+  after: She sits there with a proud smile and green hands, the pot beside her scraped empty.
+  classic: herb woman
+- name: Rack of felt slippers
+  concept: A wooden rack full of thick grey felt slippers, worn in this valley so that nobody wakes the giants.
+  kind: thing
+  skills:
+  - [Tailoring, "sews the slippers to everyone's size, so that nobody hears the squad coming", Work]
+  - [Roguery, gives them out and shows everyone how to sneak in them, Work]
+  holds: [next fight easier]
+  rooms: [Between two backs, "Rune painters' camp"]
+  after: The rack is empty except for one single slipper.
+- name: Giant about to sneeze
+  concept: A small stone giant, twice as high as a person, sitting asleep with flowers growing in his nose, just about to sneeze.
+  kind: person
+  skills:
+  - [Nature, pulls the flowers out gently by their roots, Work]
+  - [Doctor, "holds his nose shut until the sneeze has passed, then picks the flowers out", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Under the stone knee, "Giant's wooded back"]
+  after: He sleeps on with a calm face and his mouth shut, and the flowers are gone from his nose.
+  classic: sleeping giant
+- name: Wax man with a trumpet
+  concept: A spiteful little man of yellow wax, no higher than a knee, on a boulder with a trumpet, about to wake the giants.
+  kind: person
+  skills:
+  - [Intimidation, roars at him until he drops the trumpet in fright, Angry]
+  - [Ranged, shoots the trumpet out of his hands, Attack]
+  holds: ["danger: next fight harder"]
+  rooms: [Between two backs, Cave under the beard]
+  after: He sits on the boulder with folded arms and sulks, his dented trumpet lying on the ground.
+- name: Golem shepherd
+  concept: A mossy stone golem in a straw hat, raising its shepherd's crook against everything that is not a sheep.
+  kind: person
+  skills:
+  - [Artistry, bleats so well that it takes the squad for sheep, Work]
+  - [Tailoring, "hangs a sheepskin around everyone's shoulders", Work]
+  holds: ["danger: one injury"]
+  rooms: [Valley of round hills, Under the stone knee]
+  after: It leans peacefully on its crook, chewing a blade of grass.
+- name: Great stone block
+  concept: A huge square stone block between two tall rocks, filling the gap, with deep old drag marks on the ground in front of it.
+  kind: thing
+  skills:
+  - [Athletics, pushes it back with both shoulders, Work]
+  - [Crafting, moves it aside with a long lever and round logs, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Between two backs, Stone arm path, Cave under the beard]
+  after: The block stands behind one of the rocks, and the gap between them is open.
+  classic: stone block to push

@@ -1,0 +1,187 @@
+location: The fighting monks' temple
+enemy: Eastern Empire
+land: Mountains
+rooms:
+- name: Long cliff stairs
+  concept: Long stone stairs running in zigzags up a sheer grey cliff, to a small red temple far above.
+  ground: A flat stone landing
+  cover: outdoors
+  holds: [fight, curio]
+- name: Gate of bronze fists
+  concept: A heavy red temple gate with a curved roof, its two doors studded with rows of bronze fists.
+  ground: Smooth stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Stone training yard
+  concept: A wide yard between red temple halls, with long rows of wooden training dummies along its back.
+  ground: Worn paving stones
+  cover: outdoors
+  holds: [fight, curio]
+  classic: training yard with dummies
+- name: Field of posts
+  concept: Dozens of thick wooden posts of all heights, standing close together for fights on top of them, with only clouds behind.
+  ground: Bare flat rock
+  cover: outdoors
+  holds: [fight, curio]
+- name: Water carriers' spring
+  concept: A mountain spring pouring into a long stone trough, with a hundred wooden buckets standing in rows beside it.
+  ground: Wet stone slabs
+  cover: outdoors
+  holds: [fight, curio]
+- name: Monks' waterfall
+  concept: A thin waterfall crashing down from a great height onto a row of round stones that monks have sat smooth.
+  ground: A level rock ledge
+  cover: outdoors
+  holds: [fight, curio]
+- name: Iron hand room
+  concept: A dark, hot room with black iron pots of sand on glowing stoves, and heavy leather sandbags hanging from the beams.
+  ground: Sooty floor tiles
+  cover: indoors
+  holds: [fight, curio]
+- name: Long weapon hall
+  concept: A long red hall with staffs, hooked swords, spears and iron fans standing in racks along its wall.
+  ground: Polished dark floorboards
+  cover: indoors
+  holds: [fight, curio]
+- name: Wall of fist holes
+  concept: A high cliff wall covered with thousands of dents and handprints that monks have beaten into the rock.
+  ground: Packed gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Room of painted fighters
+  concept: A bright hall, its white walls painted all over with hundreds of small fighting monks who show every kick and blow.
+  ground: Pale straw mats
+  cover: indoors
+  holds: [fight, curio]
+- name: Hall of bronze fighters
+  concept: A dark, high hall with two rows of bronze monks, twice as tall as a person, each in a different fighting pose.
+  ground: Black stone tiles
+  cover: indoors
+  holds: [fight, boss]
+- name: Ring above the clouds
+  concept: A round stone platform on top of a lonely rock needle, with red chains around it and a sea of clouds below.
+  ground: Smooth pale flagstones
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Old fist champion
+  concept: A strong old woman with a silver braid and bandaged fists, sitting on a stool with her champion's belt and nobody left to teach.
+  kind: person
+  skills:
+  - [Athletics, passes her test and stands on one hand until she nods, Work]
+  - [Negotiation, offers her good pay and a whole company of students, Talk]
+  holds: [recruit]
+  rooms: [Stone training yard, Room of painted fighters]
+  after: She stands in front of the stool, laughing, with her champion's belt on and a bag over her shoulder.
+  classic: old champion who teaches
+- name: Cheating fighter
+  concept: A boastful wolfkin man on a bench, hiding a horseshoe in the bandage of his fist, a square wooden yoke leaning beside him.
+  kind: person
+  skills:
+  - [Intimidation, roars at him until he drops the horseshoe and holds out his neck, Angry]
+  - [Leadership, "orders him, just like his abbot, to put the yoke on himself", Talk]
+  holds: [captive]
+  rooms: [Gate of bronze fists, Long weapon hall]
+  after: He sits there with his neck in the wide yoke and his wrists roped, a steamed bun lying on it, just too far away to bite.
+  classic: wooden yoke
+- name: Pot of hot sand
+  concept: An iron pot on a small glowing stove, full of hot sand with gold coins in it, for anybody who dares to reach in.
+  kind: thing
+  skills:
+  - [Smithing, picks the coins out with long tongs, Work]
+  - [Alchemy, cools the sand with a freezing powder and takes the coins out, Work]
+  holds: [gold]
+  rooms: [Gate of bronze fists, Stone training yard]
+  after: The sand in the pot is dug over, and not one coin is left in it.
+- name: Box in brick stack
+  concept: A stack of bricks for practising blows, as high as a person's waist, with the corner of an iron box looking out of its middle.
+  kind: thing
+  skills:
+  - [Melee, splits the whole stack with one blow of the hand, Attack]
+  - [Mining, "splits the bricks with a pickaxe, layer by layer", Work]
+  holds: [loot box]
+  rooms: [Wall of fist holes, Iron hand room]
+  after: The bricks lie there in two broken heaps, and the box is gone.
+- name: Giant ginseng root
+  concept: A golden ginseng root shaped like a fat little man, sitting up to his hips in a tub of earth.
+  kind: thing
+  skills:
+  - [Nature, digs the root out without breaking one of its fine hairs, Work]
+  - [Doctor, knows how to lift out this strongest of all medicines whole, Work]
+  holds: [material]
+  rooms: ["Water carriers' spring", "Monks' waterfall"]
+  after: Only a deep hole is left in the earth of the tub.
+- name: Rack of monks' robes
+  concept: A long bamboo rack hung with freshly washed orange monks' robes.
+  kind: thing
+  skills:
+  - [Tailoring, mends the torn sleeves and folds the robes into bundles, Work]
+  - [Survival, "rolls the robes up tightly, as travellers do", Work]
+  holds: [goods]
+  rooms: ["Water carriers' spring", Long cliff stairs]
+  after: The long rack is bare.
+- name: Bronze master's hand
+  concept: A bronze monk sitting with crossed legs, a green jewel on his open palm and his fingers ready to snap shut.
+  kind: thing
+  skills:
+  - [Athletics, snatches the jewel before the fingers can close, Work]
+  - [Ranged, "shoots the jewel off his palm with a blunt arrow, and the fingers snap shut", Attack]
+  holds: [valuable item]
+  rooms: [Room of painted fighters, Long weapon hall]
+  after: His bronze hand is closed into a fist, and the jewel is gone.
+- name: Pot of tiger ointment
+  concept: A big clay pot with a roaring tiger painted on it, full to the edge with red ointment.
+  kind: thing
+  skills:
+  - [Doctor, "rubs the ointment into everyone's wounds and sore muscles", "Work, then all Rest"]
+  - [Alchemy, "warms it until it works twice as well, and everyone rubs it in", "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: [Iron hand room, "Monks' waterfall"]
+  after: The pot is scraped clean, with a red wooden spoon standing in it.
+- name: Training dummy
+  concept: A wooden dummy on a post, with six short arms and red marks on all the spots where a blow hurts most.
+  kind: thing
+  skills:
+  - [Melee, "shows everyone the monks' best blows on it", Attack]
+  - [Lore, "explains the red marks, and everyone practises the monks' secret blows", Work]
+  holds: [next fight easier]
+  rooms: [Room of painted fighters, Wall of fist holes, Field of posts]
+  after: All six arms have been knocked off and lie around the foot of the dummy.
+  classic: training dummy
+- name: Shouting monk
+  concept: A huge bare-chested monk sitting with crossed legs, his shout so powerful that the big jar beside him cracks.
+  kind: person
+  skills:
+  - [Cooking, stops his mouth with a big hot dumpling, Work]
+  - [Doctor, gives him honey drops for his poor throat, Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Field of posts, "Monks' waterfall", Wall of fist holes]
+  after: He sits there in silence beside the cracked jar, chewing happily with full cheeks.
+- name: Sleeping gong monk
+  concept: A thin monk asleep on one leg beside a bronze alarm gong on a stand, the stick already lifted in his hand.
+  kind: person
+  skills:
+  - [Roguery, creeps up and swaps the stick for a white radish, Walk]
+  - [Cooking, carves a white radish just like the stick and swaps them, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Long cliff stairs, Gate of bronze fists]
+  after: He is still asleep on one leg beside the gong, a white radish lifted in his hand.
+  classic: alarm gong
+- name: Monkey with a staff
+  concept: A big golden monkey in a red waistcoat, squatting on a wooden post and whirling a long staff around its head.
+  kind: animal
+  skills:
+  - [Animal Handling, "gives it a trainer's sign, and it throws the staff away", Work]
+  - [Intimidation, roars so loudly that it drops the staff in fright, Angry]
+  holds: ["danger: one injury"]
+  rooms: [Long cliff stairs, "Water carriers' spring", Field of posts]
+  after: It squats on the post and scratches its head, and the staff lies on the ground.
+- name: Stone lifting gate
+  concept: A closed gate between two posts, its door one heavy stone slab with two iron handles, which only the strong can lift.
+  kind: thing
+  skills:
+  - [Athletics, heaves the slab up and pushes two stone blocks under it, Work]
+  - [Crafting, levers the slab up with a long beam and sets it on two blocks, Work]
+  holds: ["danger: the quest ends"]
+  rooms: [Long weapon hall, Long cliff stairs, "Water carriers' spring"]
+  after: The slab stands high up on two stone blocks, and the way under it is open.

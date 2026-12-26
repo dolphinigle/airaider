@@ -1,0 +1,461 @@
+{
+ "location": "The cloud monastery",
+ "enemy": "Celestials",
+ "land": "Mountains",
+ "rooms": [
+  {
+   "name": "Stairs out of the clouds",
+   "concept": "A broad white stair rising out of a sea of clouds to a small gate tower high on the rock.",
+   "ground": "A white stone landing",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Monastery cloister",
+   "concept": "A small square cloister with round white arches, one crooked pine in its middle and clouds behind its open side.",
+   "ground": "Pale worn flagstones",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "monastery cloister"
+  },
+  {
+   "name": "Thin stone bridge",
+   "concept": "A deep gap filled with clouds, with a thin bridge of white stone leaping across it to the next peak.",
+   "ground": "A broad rock ledge",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Balance post yard",
+   "concept": "A bare white yard with rows of wooden posts of every height, on which the monks practise standing still.",
+   "ground": "Raked white sand",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Chimney kitchen",
+   "concept": "A round kitchen whose walls run up into one huge chimney, with six hearths and black kettles around it.",
+   "ground": "Old brown bricks",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Scriptorium",
+   "concept": "A long bright writing hall with rows of slanted desks, pots of coloured ink and tall windows full of clouds.",
+   "ground": "Scrubbed floorboards",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ],
+   "classic": "scriptorium"
+  },
+  {
+   "name": "Wall of sleeping cells",
+   "concept": "A high curved wall with small round sleeping cells in it like a honeycomb, with a straw mat in each and ladders between them.",
+   "ground": "Woven straw matting",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Monastery winch house",
+   "concept": "An open wooden house on the edge of the cliff, with a huge winch and a big basket hanging over the clouds.",
+   "ground": "Thick old planks",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cabbage terraces",
+   "concept": "Narrow garden terraces climbing a steep white cliff like steps, with neat rows of cabbages and leeks.",
+   "ground": "Dug brown earth",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Cave of stone abbots",
+   "concept": "A low dark cave with a row of old stone abbots sitting along its wall, a small oil lamp burning in every lap.",
+   "ground": "Smooth dark rock",
+   "cover": "indoors",
+   "holds": [
+    "fight",
+    "curio"
+   ]
+  },
+  {
+   "name": "Hall without an end",
+   "concept": "A long white prayer hall whose far wall is missing, so that its golden pillars stand open to the sky.",
+   "ground": "Polished white stone",
+   "cover": "half covered",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  },
+  {
+   "name": "Golden ring peak",
+   "concept": "The highest courtyard, on the very tip of the peak, with a golden ring as big as a house standing upright behind it.",
+   "ground": "White marble paving",
+   "cover": "outdoors",
+   "holds": [
+    "fight",
+    "boss"
+   ]
+  }
+ ],
+ "curios": [
+  {
+   "name": "Abacus of gold coins",
+   "concept": "A wooden counting frame as high as a person, with gold coins on its wires instead of beads.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Crafting",
+     "takes the side of the frame off and slides the coins out",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "bends the ends of the wires open and pulls the coins off",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "gold"
+   ],
+   "rooms": [
+    "Scriptorium",
+    "Monastery cloister"
+   ],
+   "after": "The frame stands there with nothing on its bare wires."
+  },
+  {
+   "name": "Box of prayer knots",
+   "concept": "A small box on a wooden stand, wound all around with hundreds of knotted prayer cords.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "undoes the knots one by one with a bone needle",
+     "Work"
+    ],
+    [
+     "Spirit",
+     "says the right prayer for every knot, and it falls open",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "loot box"
+   ],
+   "rooms": [
+    "Wall of sleeping cells",
+    "Cave of stone abbots"
+   ],
+   "after": "A heap of loose cords lies on the stand, and the box is gone."
+  },
+  {
+   "name": "Wandering monk",
+   "concept": "A strong monk in a straw hat, sitting on his bundle with a long staff and looking sadly through the holes in his worn sandals.",
+   "kind": "person",
+   "skills": [
+    [
+     "Crafting",
+     "cuts new soles and nails them under his sandals",
+     "Work"
+    ],
+    [
+     "Negotiation",
+     "offers him new sandals, good food and good pay",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "recruit"
+   ],
+   "rooms": [
+    "Stairs out of the clouds",
+    "Chimney kitchen",
+    "Cabbage terraces"
+   ],
+   "after": "He stands there laughing in whole new sandals, his bundle on his back and the staff over his shoulder.",
+   "classic": "wandering monk"
+  },
+  {
+   "name": "Gold letter thief",
+   "concept": "A thin elf man in a stolen monk's robe, kneeling over a big holy book and cutting out its golden letters with scissors.",
+   "kind": "person",
+   "skills": [
+    [
+     "Roguery",
+     "creeps up and pulls his hood down over his eyes",
+     "Walk"
+    ],
+    [
+     "Lore",
+     "asks him to read the smallest line aloud, and ties him while he squints",
+     "Talk"
+    ]
+   ],
+   "holds": [
+    "captive"
+   ],
+   "rooms": [
+    "Scriptorium",
+    "Monastery cloister"
+   ],
+   "after": "He kneels beside the book, blindfolded and gagged with white cloth, his hands tied with the cord of his robe.",
+   "classic": "blindfold and cloth gag"
+  },
+  {
+   "name": "Cloud comb",
+   "concept": "A giant wooden comb standing upright on two feet, with thick tufts of white cloud caught between its long teeth.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Tailoring",
+     "spins the cloud into fine white yarn",
+     "Work"
+    ],
+    [
+     "Nature",
+     "strokes the cloud off with wet hands, so that it keeps its shape",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "material"
+   ],
+   "rooms": [
+    "Thin stone bridge",
+    "Monastery winch house"
+   ],
+   "after": "The teeth of the comb are bare, with only a few drops of water on them."
+  },
+  {
+   "name": "Floating pillows",
+   "concept": "A bunch of fat white pillows stuffed with cloud, floating like balloons on ropes that are tied to a heavy stone.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "pulls them down one by one and squeezes them flat into a sack",
+     "Work"
+    ],
+    [
+     "Survival",
+     "reels them in like fish and ties them down with good knots",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "goods"
+   ],
+   "rooms": [
+    "Wall of sleeping cells",
+    "Monastery winch house"
+   ],
+   "after": "The loose ends of the ropes lie around the heavy stone, and nothing floats above it."
+  },
+  {
+   "name": "Crane with a scroll case",
+   "concept": "A tall bronze crane on one leg, holding a golden scroll case set with jewels in its beak.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Athletics",
+     "climbs onto its back and pulls the case out of its beak",
+     "Work"
+    ],
+    [
+     "Smithing",
+     "takes the pin out of the beak, so that it opens",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "valuable item"
+   ],
+   "rooms": [
+    "Cave of stone abbots",
+    "Monastery cloister"
+   ],
+   "after": "The bronze crane stands there with its beak wide open and nothing in it.",
+   "classic": "scroll case"
+  },
+  {
+   "name": "Warm cloud bath",
+   "concept": "A round stone tub full of warm white cloud, with a wooden step and a pile of clean towels beside it.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Doctor",
+     "lets everyone soak in it, then dries and binds their wounds",
+     "Work, then all Rest"
+    ],
+    [
+     "Alchemy",
+     "drops healing oils into the cloud and lets everyone soak in it",
+     "Work, then all Rest"
+    ]
+   ],
+   "holds": [
+    "heals the squad"
+   ],
+   "rooms": [
+    "Chimney kitchen",
+    "Wall of sleeping cells"
+   ],
+   "after": "The stone tub is empty and wet, and the towels lie used in a heap beside it."
+  },
+  {
+   "name": "White prayer bell",
+   "concept": "A white bell in a wooden frame with kneeling angels around its rim, for at its sound every angel must kneel.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Lore",
+     "knows how often it has to ring, and pulls the rope",
+     "Work"
+    ],
+    [
+     "Melee",
+     "hits it so hard with a hammer that it rings for an hour",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "next fight easier"
+   ],
+   "rooms": [
+    "Balance post yard",
+    "Stairs out of the clouds"
+   ],
+   "after": "The bell hangs tilted in full swing, with a golden glow around its rim."
+  },
+  {
+   "name": "Sharp paper birds",
+   "concept": "A writing desk with a swarm of folded paper birds whirling up from it, the edges of their wings as sharp as knives.",
+   "kind": "thing",
+   "skills": [
+    [
+     "Magic",
+     "ends the spell that lets them fly",
+     "Attack"
+    ],
+    [
+     "Artistry",
+     "folds a big paper hawk that scares them down",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: everyone is hurt"
+   ],
+   "rooms": [
+    "Scriptorium",
+    "Wall of sleeping cells"
+   ],
+   "after": "The paper birds lie on the desk in a flat, quiet heap."
+  },
+  {
+   "name": "Floating abbess",
+   "concept": "An abbess in white robes, floating cross-legged above a cushion with her eyes closed and humming to call the angels.",
+   "kind": "person",
+   "skills": [
+    [
+     "Intimidation",
+     "roars so loudly that she drops onto her cushion",
+     "Angry"
+    ],
+    [
+     "Roguery",
+     "creeps up and tickles her nose with a feather until she sneezes and drops",
+     "Walk"
+    ]
+   ],
+   "holds": [
+    "danger: next fight harder"
+   ],
+   "rooms": [
+    "Balance post yard",
+    "Cave of stone abbots"
+   ],
+   "after": "She sits on the cushion with folded arms and a red face, and hums no more."
+  },
+  {
+   "name": "Monk on a post",
+   "concept": "A lean monk standing on one leg on a high post, hitting everybody who comes near with a long bamboo stick.",
+   "kind": "person",
+   "skills": [
+    [
+     "Athletics",
+     "stands on one leg for longer than he can",
+     "Work"
+    ],
+    [
+     "Ranged",
+     "shoots the stick out of his hands",
+     "Attack"
+    ]
+   ],
+   "holds": [
+    "danger: one injury"
+   ],
+   "rooms": [
+    "Balance post yard",
+    "Thin stone bridge"
+   ],
+   "after": "He stands on the ground in front of the post and bows low, the stick lying at his feet."
+  },
+  {
+   "name": "Row of blank-eyed monks",
+   "concept": "Four monks with halos and blank glowing eyes, standing arm in arm across the way like a wall.",
+   "kind": "person",
+   "skills": [
+    [
+     "Leadership",
+     "orders them to step aside, for they obey every order",
+     "Talk"
+    ],
+    [
+     "Artistry",
+     "strikes up a marching hymn, and they fall into line",
+     "Work"
+    ]
+   ],
+   "holds": [
+    "danger: the quest ends"
+   ],
+   "rooms": [
+    "Stairs out of the clouds",
+    "Thin stone bridge",
+    "Cabbage terraces"
+   ],
+   "after": "The four monks stand in two pairs, with a wide gap between them."
+  }
+ ]
+}

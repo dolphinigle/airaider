@@ -1,0 +1,186 @@
+location: The great wall
+enemy: Eastern Empire
+land: Wastes
+rooms:
+- name: Dry hill path
+  concept: A stony path climbing over bare yellow hills to a grey wall that runs from ridge to ridge.
+  ground: Dusty hard earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Arched wall gate
+  concept: A huge arched gateway in the great wall, with a red wooden guard house with curved roofs on top.
+  ground: Wide stone paving
+  cover: outdoors
+  holds: [fight, curio]
+- name: Stairs inside the wall
+  concept: A steep, narrow stairway climbing between two high brick walls, with only a strip of sky above.
+  ground: A flat brick landing
+  cover: half covered
+  holds: [fight, curio]
+- name: Endless wall top
+  concept: The broad brick road on top of the wall, running on over hill after hill, with a watchtower on each.
+  ground: Level grey bricks
+  cover: outdoors
+  holds: [fight, curio]
+  classic: castle wall top
+- name: Crumbled stretch
+  concept: A part of the great wall that has fallen in, with thorn bushes and yellow grass growing in the wide gap.
+  ground: Packed dust and gravel
+  cover: outdoors
+  holds: [fight, curio]
+- name: Wall builders' camp
+  concept: The raw, unfinished end of the wall behind wooden scaffolding, with cranes, stacks of bricks and tubs of mortar.
+  ground: Trampled dry clay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Watchtower guardroom
+  concept: A square brick room with arched windows on all sides, plain bunks and a rack of halberds.
+  ground: Swept brick floor
+  cover: indoors
+  holds: [fight, curio]
+- name: Rocket store
+  concept: A low vaulted room with red paper rockets on shelves up to the roof, and buckets of sand beside the door.
+  ground: Dry sandstone slabs
+  cover: indoors
+  holds: [fight, curio]
+- name: Guards' kitchen yard
+  concept: A small walled yard with big round clay stoves, stacked firewood and long rows of cabbages hung up to dry.
+  ground: Swept hard clay
+  cover: outdoors
+  holds: [fight, curio]
+- name: Ridge of clay beacons
+  concept: A bare, windy ridge with a row of five old clay beacon towers, shaped like giant blunt cones.
+  ground: Bare cracked earth
+  cover: outdoors
+  holds: [fight, curio]
+- name: Highest watchtower roof
+  concept: The roof of the highest watchtower, with a giant bronze fire bowl, and the wall winding away to the horizon.
+  ground: Broad stone slabs
+  cover: outdoors
+  holds: [fight, boss]
+- name: Dragon's head tower
+  concept: The very end of the wall on a high cliff, its last tower built like the head of a giant stone dragon.
+  ground: Smooth wide flagstones
+  cover: outdoors
+  holds: [fight, boss]
+curios:
+- name: Tired wall builder
+  concept: A strong orc woman with a trowel, sitting on a stack of bricks and staring at a building plan that has no end.
+  kind: person
+  skills:
+  - [Crafting, lays her last row of bricks together with her, Work]
+  - [Leadership, promises her work that is finished some day, Talk]
+  holds: [recruit]
+  rooms: ["Wall builders' camp", Crumbled stretch]
+  after: She sits on the bricks and laughs, the trowel in her belt like a sword and the plan torn in two.
+- name: Imperial messenger
+  concept: A messenger in yellow with feathers on his cap, sitting on a milestone and secretly reading the Empress's letter, a very long silk scroll.
+  kind: person
+  skills:
+  - [Roguery, creeps up and winds him up in the letter, Walk]
+  - [Intimidation, "roars that reading it is treason, and he lets himself be tied up", Angry]
+  holds: [captive]
+  rooms: [Dry hill path, Endless wall top]
+  after: He sits on the milestone wound up in the silk letter like a parcel, his hands bound and a red cord around him, looking sour.
+  classic: enemy messenger
+- name: Painted gold bricks
+  concept: A neat stack of grey bricks, with pure gold shining through where the paint has chipped off.
+  kind: thing
+  skills:
+  - [Artistry, "sees at once which bricks are only painted, and picks them out", Work]
+  - [Mining, weighs the bricks in one hand and takes the heavy ones, Work]
+  holds: [gold]
+  rooms: [Rocket store, Arched wall gate]
+  after: The stack is full of gaps, and only plain bricks are left.
+- name: Mail rocket
+  concept: A red paper rocket as tall as a person on a wooden launching frame, a small iron box tied to it as express mail.
+  kind: thing
+  skills:
+  - [Alchemy, wets the powder and unties the box, Work]
+  - [Tailoring, undoes the silk knots without shaking the rocket, Work]
+  holds: [loot box]
+  rooms: [Endless wall top, Ridge of clay beacons]
+  after: The rocket stands on its frame with a loose red cord around it, and the box is gone.
+- name: Imperial red stone
+  concept: A grey boulder split open, its inside full of bright red crystals, which only the Empress may use for her ink.
+  kind: thing
+  skills:
+  - [Mining, breaks the crystals off with a pickaxe, Work]
+  - [Alchemy, loosens the crystals with a few drops of acid, Work]
+  holds: [material]
+  rooms: [Crumbled stretch, Dry hill path]
+  after: The boulder is hollow and grey, with only a little red dust inside.
+- name: Rack of drying noodles
+  concept: A tall bamboo rack hung with noodles as long as curtains, drying in the air.
+  kind: thing
+  skills:
+  - [Cooking, tests which ones are dry and ties them into bundles, Work]
+  - [Survival, "rolls them up in cloth, for they keep for a whole year", Work]
+  holds: [goods]
+  rooms: ["Guards' kitchen yard", Watchtower guardroom]
+  after: The tall rack is bare, with a little flour on its poles.
+- name: South-pointing cart
+  concept: A small two-wheeled cart with a little golden man on top, whose arm always points south.
+  kind: thing
+  skills:
+  - [Smithing, loosens the rivets under his golden feet, Work]
+  - [Lore, knows the old invention and finds the hidden pin that holds him, Work]
+  holds: [valuable item]
+  rooms: [Arched wall gate, Watchtower guardroom]
+  after: The cart stands there with only a bare wooden peg on top.
+- name: Copper hotpot
+  concept: A round copper pot with a little chimney, full of bubbling red broth, on a low table with plates of meat on sticks.
+  kind: thing
+  skills:
+  - [Cooking, seasons the broth and cooks a full plate for everyone, "Work, then all Rest"]
+  - [Survival, keeps the coals hot until everyone is warm and full, "Work, then all Rest"]
+  holds: [heals the squad]
+  rooms: ["Guards' kitchen yard", Watchtower guardroom]
+  after: The copper pot is empty and cold, and only bare sticks are left on the plates.
+- name: Crate of birthday fireworks
+  concept: An open crate of red and gold fireworks, left over from the Empress's birthday.
+  kind: thing
+  skills:
+  - [Ranged, "ties a rocket to an arrow for everyone, to shoot at the guards", Work]
+  - [Magic, "puts a spell on them, so that they go off right between the guards", Attack]
+  holds: [next fight easier]
+  rooms: [Stairs inside the wall, Endless wall top]
+  after: The crate is empty except for a few scraps of red paper.
+  classic: fireworks
+- name: Kite with knives
+  concept: A big paper dragon kite tied to a thick post, diving up and down in the wind with knives on its tail.
+  kind: thing
+  skills:
+  - [Ranged, "shoots a hole into it, so that it sinks to the ground", Attack]
+  - [Athletics, "pulls it down by its line, hand over hand", Work]
+  holds: ["danger: everyone is hurt"]
+  rooms: [Ridge of clay beacons, Crumbled stretch, Dry hill path]
+  after: The kite lies at the foot of the post, and its tail of knives is wound around the wood.
+- name: Red signal smoke
+  concept: A clay signal oven with a tall chimney, sending up thick red smoke to call the guards of the next tower.
+  kind: thing
+  skills:
+  - [Nature, "calls down a short, heavy shower on it", Attack]
+  - [Survival, smothers the fire with wet straw and earth, Work]
+  holds: ["danger: next fight harder"]
+  rooms: [Dry hill path, Endless wall top, Ridge of clay beacons]
+  after: The oven is cold and wet, and no smoke comes out of the chimney.
+  classic: signal fire
+- name: Armour with blinking eyes
+  concept: A suit of red armour on a stand with a sword in its hand, two real eyes blinking behind its iron mask.
+  kind: person
+  skills:
+  - [Intimidation, roars right into the iron mask, Angry]
+  - [Roguery, creeps up from behind and ties the armour to its stand, Walk]
+  holds: ["danger: one injury"]
+  rooms: [Stairs inside the wall, Rocket store, Watchtower guardroom]
+  after: The mask is open, and a woman looks out with an embarrassed smile, her sword on the ground.
+- name: Fallen tower roof
+  concept: The curved tiled roof of a watchtower, fallen down in one piece and lying right across the way.
+  kind: thing
+  skills:
+  - [Crafting, saws a doorway through it, Work]
+  - [Melee, chops a doorway through it, Attack]
+  holds: ["danger: the quest ends"]
+  rooms: [Arched wall gate, Crumbled stretch, "Wall builders' camp"]
+  after: A doorway goes right through the middle of the fallen roof.
