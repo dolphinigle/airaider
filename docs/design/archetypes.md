@@ -25,40 +25,306 @@
 
 **Thralls** speak by their disposition, which is their archetype (points 1388, 2771): 32 entries at the end, the first 22 who they still are, the last 10 what being held made of them. A thrall always knows it is one: it never asks to be freed and never talks of pay; no clever lines; no gear on it is named, since the art decides that. Captives say nothing.
 
-## The writing to-do: everything a merc says (D-1103 point 2769)
+## The writing to-do: every line, for each archetype (D-1103 points 2769, 2778, 2781, 2783)
 
-The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version. for example, the recruitment greeting, example speech, all the speech related for a merc is combination of (skill style, archetype, gender)"; "for most comments, eg commenitng on event etc, its per archetype". With the AI on, the AI writes them and is shown these as examples. This document is accepted (point 2777), so the writing can start.
+The designer: "for EVERY single dialogue in the game, to vary them based on archetype, for the offline version"; "we want to write everything". With the AI on, the AI writes them and is shown these as examples. **301 moments, 2,578 lines for an archetype, about 485,000 in all, curios not counted.** How they are written, and where it stands: E-0684 `BRIEF.md`. A sample of every line in three voices: https://claude.ai/artifact/AStmnk6g9m22wY3WFhn3qJ. This section is made by E-0684 `todo.py` from its `lines.txt`; change it there.
 
-**The full list, moment by moment with samples, is proposed in E-0684 (point 2778) and replaces these tables once accepted.**
+**The keys**
 
-**1. The merc's own lines, one set for each (skill or fighting style, archetype, gender).** 17 work skills and 29 fighting styles, 164 archetypes, 147 of them for both genders: 46 x 311 = **14,306 sets**, 10 lines each, about 143,000 lines (*the number of lines is Claude's proposal*). A race that can't have a style leaves that set to the others.
+- **Their own lines:** (archetype, skill or fighting style, gender). 17 work skills and 29 fighting styles; "Put to work" by the job's skill, 21. An archetype for one gender has one set.
+- **Everything else:** (archetype) alone, **five lines a moment**, for any gender of the speaker.
+- **Thralls** say all of it too, Prestige included, except the moments marked "mercs". The two gagged dispositions only muffle and share one small set. Captives say nothing.
 
-| Line | When it is said | Lines a set | Now, offline |
+**Curios wait** (FT-140): only the merc speaks, a curio never answers.
+
+#### Their own lines
+
+| Moment | When | Who | Lines a set |
 |---|---|---|---|
-| Greeting | The recruit is met for the first time | 1 | By archetype, 160 each; the game with the AI off uses templates |
-| Card line | On the merc's page, when you look in | 1 | By trait, 2 or 3 each |
-| Example speech | An everyday remark; also the AI's sample of the voice | 2 | By archetype, 75 to 100 each; none with the AI off |
-| Given a job | Put to work in a building | 2 | By archetype, 20 each |
-| Sent on a quest | Put in the squad | 2 | By archetype, 20 each |
-| Given an item | A relic, or a bed when hurt | 2 | By archetype, 20 each |
+| Greeting | The first time you meet: the reveal, Who stays | mercs | 1 |
+| You look in on them | On their own page | both | 3 |
+| Everyday remark | Now and then, in the fort | both | 2 |
+| Put to work | By the skill of that job; a lesson and teaching too | both | 3 |
+| Sent on a quest | Put in the squad; lent to a client too | both | 3 |
+| Given a relic | They get it to wear or use | both | 2 |
 
-**2. Comments, for each archetype.** 130 moments x 164 archetypes = 21,320; at five lines each about **107,000 lines** (*five is the designer's number for Prestige, taken for the rest by Claude*).
+#### Answers to what you do with them
 
-| Comment | Moments | Now, offline |
+| Moment | When | Who |
 |---|---|---|
-| A new Prestige tier | 20, tiers 2 to 21 (point 2768) | None. The writer is ready and tried on eight: E-0680 |
-| Setting out on a quest | 10: plain, risky, for their own people, for a rival, in a war, a job that suits them, one that doesn't, no fighter, carrying a battle item, the leader's shout | A few lines for everybody; "suits me / worries me" by archetype |
-| Before a fight | 1 | A few lines for everybody |
-| After a fight | 24: easy, close, long, someone down, hurt, the last blow, the best of the squad, a lucky hit, ... | 5 for everybody |
-| The end of a quest | 21: full pay, half pay, nothing, a find, the boss, retreat, defeat, ... | 5 for everybody |
-| The week's report | 38: a level, hurt, healed, idle, hungry, a new building, somebody new, a death, a wedding or a quarrel, ... | 5 or 6 for everybody |
-| An event in the paper | 16 kinds: good, bad, winter, the market shut, goods given, ... | 100 a kind, for everybody |
+| Hired | Kept in Who stays | mercs |
+| Put to bed hurt | A bed in the Infirmary | both |
 
-**3. Curios on a quest**, by (curio, archetype, skill, chance): its own ruling and its own to-do (point 2765, FT-140), written from this document too.
+#### A new Prestige tier
 
-**4. To decide with v6:** the talk with a merc when the AI is off (now it can't be opened).
+Five to eight of the mercs and thralls in the hall, before the new painting of the fort.
 
-**The order (Claude's proposal):** this document accepted; Prestige; the merc's own lines; the week's report and the paper; quests; curios. Each starts with a trial of a few archetypes that the designer reads.
+| Moment | When | Who |
+|---|---|---|
+| Tier 2 | Almost nobody knows them yet | both |
+| Tier 3 | A few people nearby notice them | both |
+| Tier 4 | Their name is said in the nearest village | both |
+| Tier 5 | The villages around know them by sight | both |
+| Tier 6 | People a day away recognise them | both |
+| Tier 7 | The whole district knows them | both |
+| Tier 8 | A good name: people trust them | both |
+| Tier 9 | Respected | both |
+| Tier 10 | Popular | both |
+| Tier 11 | Admired: others want to be like them | both |
+| Tier 12 | People of rank deal with them | both |
+| Tier 13 | Every town of the province knows them | both |
+| Tier 14 | Famous all over the kingdom | both |
+| Tier 15 | Celebrated wherever they go | both |
+| Tier 16 | The great of the land praise them | both |
+| Tier 17 | The most splendid company of the kingdom | both |
+| Tier 18 | The whole world knows them | both |
+| Tier 19 | Tales are told about them, half untrue | both |
+| Tier 20 | Living legends | both |
+| Tier 21 | Greater than any company there ever was | both |
+
+#### Setting out on a quest
+
+One or two of the squad, as they leave.
+
+| Moment | When | Who |
+|---|---|---|
+| A plain job |  | both |
+| Answering the first one | The second voice | both |
+| The leader's shout | The front one, as they march | both |
+| It could get rough | Some risk of getting hurt | both |
+| Somebody will likely get hurt |  | both |
+| Somebody will surely get hurt |  | both |
+| It suits me | They're good against this | both |
+| It worries me | They're bad against this | both |
+| The client wants my skill | An odd job, just right for them | both |
+| The client wants my people |  | both |
+| The client wants a skill I lack |  | both |
+| The client wants other people |  | both |
+| I'm no fighter |  | both |
+| A job for my own people |  | both |
+| A job for my people's enemies |  | both |
+| Taking a side in a conflict |  | both |
+| A strange time to go | Blood moon, fog, a region in danger | both |
+| The enemies are very tough |  | both |
+| Standing in the wrong place | An archer in front, a fighter at the back | both |
+| I packed something | Carries a battle item | both |
+| The fort is attacked | A raid at home | both |
+
+#### Arriving, by the kind of land
+
+The ten lands of v6's quests.
+
+10, both mercs and thralls: Wilderness, Mountains, Caves, Waterside, Wastes, Ruins, A town, A stronghold, A holy place, Another world.
+
+#### Before a fight, by the enemy
+
+The game's 36 enemies. Two of the squad's lines are shown at most.
+
+36, both mercs and thralls: Bandits, Beasts, Celestials, Constructs, Cultists, Demons, Devils, Dragons, Eldritch, Ensorcelled thralls, Fae, Gargoyles, Ghosts, Golems, Greenskins, Inquisitors, Insects, Mermen, Plants, Skeletons, Slavers, Slimes, Soldiers, Spirits, Tribesmen, Vampires, Zombies, Northern Jarldom, Western Kingdom, Eastern Empire, Southern Isles, Wolfkin Tribes, Catfolk Bazaar, Elven Woods, Dragon Throne, Orc Horde.
+
+#### Before the last fight, by whose boss it is
+
+The enemy's leader, last fight of every quest.
+
+36, both mercs and thralls: Bandits, Beasts, Celestials, Constructs, Cultists, Demons, Devils, Dragons, Eldritch, Ensorcelled thralls, Fae, Gargoyles, Ghosts, Golems, Greenskins, Inquisitors, Insects, Mermen, Plants, Skeletons, Slavers, Slimes, Soldiers, Spirits, Tribesmen, Vampires, Zombies, Northern Jarldom, Western Kingdom, Eastern Empire, Southern Isles, Wolfkin Tribes, Catfolk Bazaar, Elven Woods, Dragon Throne, Orc Horde.
+
+#### After a fight
+
+Two of the squad's lines are shown at most. Torv is a squadmate here.
+
+| Moment | When | Who |
+|---|---|---|
+| Won | Nothing special happened | both |
+| Nobody was hurt |  | both |
+| Over quickly |  | both |
+| It took very long |  | both |
+| Somebody is down | To the one who fell | both |
+| I got hurt |  | both |
+| It was very close | Nearly fell | both |
+| Barely standing | On their last strength | both |
+| I felled the boss |  | both |
+| Torv did most of it |  | both |
+| Torv felled one after another |  | both |
+| I felled several at once |  | both |
+| I hit them all |  | both |
+| A perfect hit | It felled the enemy | both |
+| A perfect hit | It did not fell | both |
+| Worn down at last | Poison, fire or bleeding did it | both |
+| I felled the last one | Out of strength | both |
+| An enemy's perfect hit |  | both |
+| I took a huge blow |  | both |
+| Torv shielded me |  | both |
+| Torv healed me |  | both |
+| What I packed helped |  | both |
+| We ran | Beaten, or it could not be won | both |
+
+#### Coming home from a quest
+
+Each of the squad says one line. Torv is a squadmate here.
+
+| Moment | When | Who |
+|---|---|---|
+| A good quest |  | both |
+| We won, but it cost us |  | both |
+| It failed |  | both |
+| We turned back in time |  | both |
+| The boss fell easily | I did it | both |
+| The boss fell easily | Torv did it | both |
+| The boss was hard | I did it | both |
+| The boss was hard | Torv did it | both |
+| The boss beat us |  | both |
+| Torv did most of the fighting |  | both |
+| Torv took the blows for us |  | both |
+| What a moment Torv had |  | both |
+| I'm hurt |  | both |
+| Torv is hurt |  | both |
+| I nearly died |  | both |
+| Torv nearly died |  | both |
+| All the pay |  | both |
+| Part of the pay |  | both |
+| No pay |  | both |
+| We found something |  | both |
+| What I packed was worth it |  | both |
+| I never needed what I packed |  | both |
+| Packed it and got hurt anyway |  | both |
+| I did well on the way | At a curio | both |
+| Torv did well on the way |  | both |
+| I failed on the way |  | both |
+| Torv failed on the way |  | both |
+
+#### The end of the week
+
+Up to four speak. Torv is somebody they know.
+
+| Moment | When | Who |
+|---|---|---|
+| I went up a level |  | both |
+| I could, but my heart isn't in it | Morale too low to level | mercs |
+| I got worse | Morale fell | mercs |
+| I got better at my skill |  | both |
+| My training is done |  | both |
+| A week of lessons |  | both |
+| I taught somebody |  | both |
+| A week of work |  | both |
+| A week without a job |  | both |
+| A week in bed |  | both |
+| Came home hurt |  | both |
+| Healed |  | both |
+| Back from working for a client |  | mercs |
+| Raised spirits |  | mercs |
+| Low spirits |  | mercs |
+| A better mood | A thrall's fear went down | thralls |
+| A worse mood | A thrall's fear went up | thralls |
+| Too little food |  | both |
+| Nothing to drink |  | mercs |
+| No way to wash |  | mercs |
+| No proper clothes |  | mercs |
+| No medicine |  | mercs |
+| Nothing to do for fun |  | mercs |
+| A bad place to sleep |  | mercs |
+| Nothing for their wellbeing | The goods ran out | thralls |
+| Nothing for their discipline | The goods ran out | thralls |
+| Something new to eat | The first time | both |
+| Something new to drink |  | mercs |
+| Something new to wash with |  | mercs |
+| New clothes |  | mercs |
+| New medicine |  | mercs |
+| Something new for fun |  | mercs |
+| A better room |  | mercs |
+| Something new for their wellbeing | A rug, soap, a cloak | thralls |
+| Something new for their discipline | Harder work, more guards | thralls |
+| Enjoyed something this week | Any need | mercs |
+| We ran out of something |  | both |
+| Something is running low |  | both |
+| A new building |  | both |
+| A building got better |  | both |
+| We made something new | The one who made it | both |
+| We finished somebody's order |  | both |
+| We found a recruit | A new person waits at the door | both |
+| We took a captive |  | both |
+| We found a relic |  | both |
+| A rare recruit |  | both |
+| A rare captive |  | both |
+| A rare relic |  | both |
+| I'm new here | My first week | mercs |
+| I'm new here | A thrall's first week | thralls |
+| Somebody joined us |  | both |
+| Somebody became a thrall |  | both |
+| Somebody left us |  | both |
+| You sent somebody away |  | both |
+| Somebody was sold | A thrall or captive | both |
+| Somebody escaped |  | both |
+| Torv and I are friends |  | both |
+| Torv is my best friend |  | both |
+| Torv is my rival |  | both |
+| Torv is my enemy |  | both |
+| Torv and I drifted apart |  | both |
+| Torv and I made peace |  | both |
+| Torv and I are in love |  | both |
+| Torv and I are engaged |  | mercs |
+| Torv and I got married |  | mercs |
+| Torv and I are in trouble | A couple who quarrel | both |
+| Torv and I broke up |  | both |
+| Torv and I are divorced |  | mercs |
+| Torv and I are together again |  | both |
+| Torv is my family | They find out | both |
+| My family is in our cage | Kin taken captive | both |
+| The week's news | An event | both |
+| A long event is over |  | both |
+| Spring comes |  | both |
+| Summer comes |  | both |
+| Autumn comes |  | both |
+| Winter comes |  | both |
+
+#### A comment under the news in the paper
+
+One or two a week. By what the event does.
+
+| Moment | When | Who |
+|---|---|---|
+| Goods came in |  | both |
+| Goods stolen or spoiled |  | both |
+| Gold came in |  | both |
+| Gold stolen |  | both |
+| A building does well |  | both |
+| A building does badly |  | both |
+| Somebody works better |  | both |
+| Somebody works worse |  | both |
+| A whole group works better |  | both |
+| A whole group works worse |  | both |
+| Something is free this week | A need costs nothing | both |
+| We use less this week |  | both |
+| We use more this week |  | both |
+| Quests pay better |  | both |
+| Quests pay worse |  | both |
+| Harder enemies, richer loot |  | both |
+| The squad starts out weak | Fog, bad air, no sleep | both |
+| A useful gift | A potion or something to learn from | both |
+| Somebody learned a lot |  | both |
+| A lesson went faster |  | both |
+| A stranger at the gate | A recruit | both |
+| New captives |  | both |
+| An old thing turned up | A relic | both |
+| A box turned up | A lootbox | both |
+| People came to join us |  | both |
+| A captive may escape |  | both |
+| Captives obey better |  | both |
+| Captives obey worse |  | both |
+| A faction likes us more |  | both |
+| A faction likes us less |  | both |
+| Factions at war |  | both |
+| Everybody is in a good mood |  | both |
+| Everybody is in a bad mood |  | both |
+| The thralls are afraid |  | both |
+| The thralls are calm |  | both |
+| Two became close |  | both |
+| Two are quarrelling |  | both |
+| A wedding |  | both |
+| An extra quest |  | both |
+| Good news about me | It happened to them | both |
+| Bad news about me | It happened to them | both |
+| Good news | Anything else | both |
+| Bad news | Anything else | both |
 
 ## Kind hearts
 

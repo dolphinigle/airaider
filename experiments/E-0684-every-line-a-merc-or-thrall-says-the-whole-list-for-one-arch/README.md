@@ -27,4 +27,4 @@ Read in v5: `quest/dialogue.ts` (every stock table), `week/notes.ts`, `events/po
 
 ## Next
 
-**START HERE.** The moments are settled (point 2781); the curio never answers, and only "before at 50% or better" and "success" are about the curio itself (point 2783); asked: those two without the skill (Claude's pick, 12,253 lines an archetype, 2.4 million in all), and may the writing start. Then bring the list into archetypes.md's "writing to-do" in place of its tables, make one pool spec from it, trial the hardest voices, then all, Prestige (E-0680) first.
+**START HERE.** The list is settled but for the curios, which wait (FT-140); it is written into archetypes.md by `todo.py`. The designer will ask for one subagent responsible for all the writing: give it `BRIEF.md` (its own words need no retelling). Not started. Its trial comes back to the designer before the bulk.
