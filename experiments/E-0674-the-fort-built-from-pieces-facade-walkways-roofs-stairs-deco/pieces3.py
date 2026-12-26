@@ -2,9 +2,11 @@
 import sys, os, json, numpy as np; from PIL import Image; from scipy import ndimage as N; from multiprocessing import Pool
 import cut as C, roofs as RF; from magenta_key import key as KEY
 H, O, W = C.H, C.H + '/raw/page/k', 1440; R = np.random.default_rng(5)
-def load(i):   # the sheet without its magenta, at its plan's size
-    a = np.asarray(Image.open(f'{H}/raw/pics/{i}.png').convert('RGB')); r = KEY(a); r = np.asarray(r[0] if isinstance(r, tuple) else r).copy(); r[..., 3][r[..., 3] < 12] = 0
-    return Image.fromarray(r.astype('uint8'), 'RGBA').resize(Image.open(f'{H}/raw/plan/{i}.png').size, Image.LANCZOS)
+def load(i):   # the sheet without its magenta, at its plan's size; kept in raw/key, since keying costs ten seconds a picture
+    f, c = f'{H}/raw/pics/{i}.png', f'{H}/raw/key/{i}.png'
+    if not (os.path.exists(c) and os.path.getmtime(c) > os.path.getmtime(f)):
+        a = np.asarray(Image.open(f).convert('RGB')); v = a.astype(int); m = ~((v[..., 0] > 170) & (v[..., 2] > 170) & (v[..., 1] < 100)); y, x = np.flatnonzero(m.mean(1) > .001), np.flatnonzero(m.mean(0) > .001); p = (slice(max(0, y[0]-40), y[-1]+41), slice(max(0, x[0]-40), x[-1]+41)); q = KEY(a[p]); q = np.asarray(q[0] if isinstance(q, tuple) else q); r = np.zeros((*a.shape[:2], 4), 'uint8'); r[p] = q; r[..., 3][r[..., 3] < 12] = 0; t = f'{c}.{os.getpid()}.tmp'; Image.fromarray(r.astype('uint8'), 'RGBA').save(t, 'PNG', compress_level=1); os.replace(t, c)
+    return Image.open(c).convert('RGBA').resize(Image.open(f'{H}/raw/plan/{i}.png').size, Image.LANCZOS)
 def med(im, box=None): a = np.asarray(im.crop(box) if box else im).astype(float); s = a[..., 3] > 200; return np.median(a[s][:, :3], 0)
 def like(im, have, want): a = np.asarray(im).astype(float).copy(); a[..., :3] = np.clip(a[..., :3]*np.clip(want/have, .72, 1.3), 0, 255); return Image.fromarray(a.astype('uint8'), 'RGBA')
 def save(im, n, ax, ay, K, q=92): im.save(f'{O}/{n}.webp', quality=q, method=4); K[n] = [im.width, im.height, round(ax, 1), round(ay, 1)]
@@ -89,15 +91,23 @@ def loose():
                 a = np.asarray(c).copy(); al = a[..., 3] > 100; y = c.height*2//3+90; x0, x1 = [r for r in C.runs(al[y])][0][1], [r for r in C.runs(al[y])][-1][0]; a[130:, :x0+4] = 0; a[130:, x1-4:] = 0; c = Image.fromarray(a, 'RGBA'); b2 = c.getbbox(); c = c.crop(b2); save(c, 'cloth', c.width/2, 60, K)
                 u = np.asarray(im.crop(b)).copy(); u[:, x0+3:x1-3] = 0; u[320:] = 0; u = Image.fromarray(u, 'RGBA').crop(b2); u = u.crop((0, 0, u.width, 320)); save(u, 'poles', u.width/2, 60, K)
     return K
-CHIM = {'t2-l-2': [2150], 't2-l-2p': [2150], 'c-3b': [2645], 'c-4b': [1645, 4115], 'c-5b': [2650], 'l-3b': [2060], 'l-4b': [2880]}   # where the plan stands a chimney
-def crown(q):   # one roof: its sheet keyed, its own part of it, its timber's colour, and what is lit on it
-    i, g, want = q; s = g.get('sheet', i); late = i[:3] if i[0] == 't' else ''; j = i[len(late):]
-    if not os.path.exists(f'{H}/raw/pics/{s}.png'): return {}
+CHIM = {'c-2': [2445], 'c-4': [5265], 'c-5': [5145], 'l-2': [2160], 'l-3': [780], 'l-4': [1580], 'v-2': [1440], 'v-3': [3180], 'c-3b': [2645], 'c-4b': [1645, 4115], 'c-5b': [2650], 'l-3b': [2060], 'l-4b': [2880]}   # where the plan stands a chimney; tier 2's free roofs are mirrored
+CHIM |= {'t2-'+k: [int(k[2])*1440-x for x in v] if k[0] == 'c' else v for k, v in CHIM.items()}; CHIM['t2-l-2'] = [2150]
+def crown(q):   # one roof, summer (q[3] '') or winter ('w'): its sheet keyed, its own part of it, its timber's colour, and what is lit on it
+    i, g, want, snow = q; s0 = g.get('sheet', i); s = s0+'p'+snow if os.path.exists(f'{H}/raw/pics/{s0}p{snow}.png') else '' if snow else s0; late = i[:3] if i[0] == 't' else ''; j = i[len(late):]
+    if not s or not os.path.exists(f'{H}/raw/pics/{s}.png'): return {}
     im = load(s); z = g['z']
     if 'at' in g: a = np.asarray(im).copy(); a[:, :max(0, g['at'][0])] = 0; a[:, g['at'][1]:] = 0; im = Image.fromarray(a, 'RGBA')
-    f = lambda x, y: ((x+g['ox'])*z, (y+g['oy'])*z); b = (round(f(200, 0)[0]), round(f(0, 46)[1]), round(f(g['n']*W-200, 0)[0]), round(f(0, 92)[1])); have = med(im, b); a = np.asarray(im).astype(float); k = 1 if late or i[-1] in 'wp' else np.clip(want/have, .85, 1.18); a[..., :3] = np.clip(a[..., :3]*k, 0, 255); im = Image.fromarray(a.astype('uint8'), 'RGBA'); c = im.getbbox(); n = late+{'c': 'crown', 'l': 'slope', 'v': 'vale'}[j[0]] + f"-{g['n']}" + (i[-1] if i[-1] in 'bwp' else '')
+    if s != s0:   # back onto the plan's own foot: an eave that falls short, or a foot that floats, would leave the wall bare. Winter goes as its summer twin went
+        sm = load(s0+'p') if snow else im; pl = f'{H}/raw/plan/{s0}.png'; pl = pl if os.path.exists(pl) else f'{H}/raw/plan/{s0}p.png'; pq = np.asarray(Image.open(pl).convert('RGB').resize(im.size)).astype(int); pm = (np.abs(pq-[255, 0, 255]).sum(-1) > 120); dm = np.asarray(sm.resize(im.size))[..., 3] > 128; y = round((66+g['oy'])*z)
+        if 'at' in g:
+            for m in (pm, dm := dm.copy()): m[:, :max(0, g['at'][0])] = 0; m[:, g['at'][1]:] = 0
+        ex = lambda m: (lambda k: (k[0], k[-1]))(np.flatnonzero(m[y-5:y+5].mean(0) > .5)); (p0, p1), (d0, d1) = ex(pm), ex(dm); r = (d1-d0)/(p1-p0) if abs(d0-p0)+abs(d1-p1) > 6 else 1
+        X0, X1, Y0 = round((200+g['ox'])*z), round((g['n']*W-200+g['ox'])*z), round((20+g['oy'])*z); low = lambda m: next((k for k, v in enumerate(m[Y0:Y0+round(170*z), X0:X1].mean(1)) if v < .6), 0); dy = min(0, low(dm)-low(pm))
+        if r != 1 or dy < -2*z: print(i+snow, 'widened', round(1/r, 3), 'lowered', round(-dy/z)); im = im.transform(im.size, Image.AFFINE, (r, 0, d0-p0*r if r != 1 else 0, 0, 1, dy), Image.BICUBIC)
+    f = lambda x, y: ((x+g['ox'])*z, (y+g['oy'])*z); b = (round(f(200, 0)[0]), round(f(0, 46)[1]), round(f(g['n']*W-200, 0)[0]), round(f(0, 92)[1])); have = med(im, b); a = np.asarray(im).astype(float); k = 1 if late or s != s0 else np.clip(want/have, .85, 1.18); a[..., :3] = np.clip(a[..., :3]*k, 0, 255); im = Image.fromarray(a.astype('uint8'), 'RGBA'); c = im.getbbox(); n = late+{'c': 'crown', 'l': 'slope', 'v': 'vale'}[j[0]] + f"-{g['n']}" + ('b' if i[-1] == 'b' else '')+snow
     im.crop(c).save(f'{O}/{n}.webp', quality=94, method=4)
-    p = a; q = np.asarray(Image.open(f'{H}/raw/plan/{s}.png').convert('RGB')).astype(int); lab, _ = N.label(np.abs(q-[240, 200, 90]).sum(-1) < 40); W_ = []   # the windows stand where the plan has its glass
+    p = a; q = np.asarray(Image.open(f'{H}/raw/plan/{s0}.png' if os.path.exists(f'{H}/raw/plan/{s0}.png') and late != 't2-' or i in ('t2-c-1', 't2-l-2') else f'{H}/raw/plan/{s0}p.png').convert('RGB')).astype(int); lab, _ = N.label(np.abs(q-[240, 200, 90]).sum(-1) < 40); W_ = []   # the windows stand where the plan has its glass
     for o in N.find_objects(lab):
         w, h = (o[1].stop-o[1].start)/z, (o[0].stop-o[0].start)/z; x = (o[1].start+o[1].stop)/2
         if w > 60 and h > 60 and ('at' not in g or g['at'][0] <= x < g['at'][1]): W_.append([round(x/z-g['ox']), round((o[0].start+o[0].stop)/2/z-g['oy']), round(max(max(w, h)*.8, 170))])
@@ -107,7 +117,7 @@ def crown(q):   # one roof: its sheet keyed, its own part of it, its timber's co
     return {n: [round((c[2]-c[0])/z), round((c[3]-c[1])/z), round(g['ox']-c[0]/z, 1), round(g['oy']-c[1]/z, 1)], '_'+n: [C_, W_]}
 def crowns(ids=()):   # a roof of its own design for each width, twice (crowns.py); alive.json says where each smokes and glows
     from concurrent.futures import ProcessPoolExecutor as X; T = json.load(open(H + '/raw/kit/crowns.json')); want = TIMBER(); K = {}
-    with X(3) as p: [K.update(r) for r in p.map(crown, [(i, g, want) for i, g in T.items() if not ids or i in ids])]
+    with X(2) as p: [K.update(r) for r in p.map(crown, [(i, g, want, sn) for i, g in T.items() for sn in ('', 'w') if i[-1] not in 'wp' and (i in ids if ids else i[0] != 't')])]
     f = H + '/raw/kit/alive.json'; A = json.load(open(f)) if os.path.exists(f) else {}; A |= {k[1:]: v for k, v in K.items() if k[0] == '_'}; json.dump(A, open(f, 'w')); return {k: v for k, v in K.items() if k[0] != '_'}
 def walls():   # round 10: the wall between two rooms, the same everywhere, twelve dressings above the ground and six below (walls2.py); the sheet's full height, 852 = the floor
     K = {}; n0 = {'u': 0, 'd': 0}; [os.remove(f'{O}/{f}') for f in os.listdir(O) if f.startswith('wall-')]
@@ -165,5 +175,5 @@ def run(n): return PARTS[n]()   # roofs by id: python3 pieces3.py crowns:c-2b,l-
 if __name__ == '__main__':
     f = H + '/raw/kit/kit3.json'; K = json.load(open(f)) if os.path.exists(f) else {}; a = sys.argv[1:] or list(PARTS)
     for q in [q for q in a if q.startswith('crowns')]: a.remove(q); K.update(crowns(q[7:].split(',') if ':' in q else ()))
-    with Pool(3) as p: [K.update(k) for k in p.imap_unordered(run, a)]
+    with Pool(2) as p: [K.update(k) for k in p.imap_unordered(run, a)]
     json.dump(K, open(f, 'w')); print(K)
