@@ -2,10 +2,10 @@
 id: E-0683
 title: The quest texts again, for v6's final places and enemies
 date: 2026-12-26
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do the quest texts, written again for v6's 360 places in E-0673's way, come out as good as the accepted ones?
-verdict:                  # one line, filled in when done: the answer
+verdict: "yes: 7,740 texts, every one read by a cold reader, 65 (0.8%) written again; waiting for the designer's look"
 decisions: [D-1103]       # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -28,3 +28,11 @@ What changed:
 ## Result
 
 **Trial (24 places a voice, 623 texts):** a cold Opus (low) reader failed 1 of 230 and saw 10 of 10 planted wrong ones.
+
+**The full run (18:05 to 18:58):** 7,740 of 7,740 in `quest-texts.jsonl`, a line for each place: `id` (E-0676's file name), `place`, `enemy`, two texts a faction, four in `none`; " / " in the woods' is a line break. No gaps, no near-copies, no opening above 3.1% of a voice, no four-word phrase above 2.1%, lengths as the samples'. The reader read every text: 60 of 7,254 failed on the first read (0.8%), most the woods' verses and the Tribes' where a stranger would stop and ask; all written again and read again until none failed. It saw 254 of 256 planted wrong ones on the first read. Claude's own read of 90 at random: in voice, varied, as good as the samples; one more put out (a nephew who could be read as a child). What was put out: `raw/quests/dropped.jsonl`.
+
+**Page:** https://claude.ai/artifact/SrXR6qyfZ9uSSfFD8BQzPH (`page.py`; 60 at random a voice, and 36 places, one an enemy, with all their texts).
+
+## Verdict
+
+Same writer, same bar, same checks give the same quality on the new places. Waiting for the designer's look, the two changed samples included.
