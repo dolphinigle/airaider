@@ -1,19 +1,22 @@
 """E-0676: the third table. An art concept (art/<location>.py) with the shared lines (final.py) -> prompts/<id>.txt. artprompt.py <location> <short> [room names and curio pairs 'A + B' ..; all if none]
 Ids: <short>-r<n> room n of the table; <short>-c<n>-<m> the sheet with curios n and m"""
 import sys, re, yaml, runpy, final as F
-KIN = [(r'\b(a|an)? ?((?:\w+ )?)dragonkin woman', r'a \2grown woman with a human face and skin, dragon horns and a scaled tail'), (r'\b(a|an) ((?:\w+ )?)dragonkin man', r'a \2grown scaled dragonman with a snout, horns and a tail'),   # how a people looks (place-art.md pt 2593, art.md "Beastfolk in words")
-       (r'\b(a|an) ((?:\w+ )?)(wolfkin|catkin|catfolk) woman', lambda m: f'a {m[2]}grown woman with a human face and skin, {"wolf" if m[3] == "wolfkin" else "cat"} ears and a tail'), (r'\b(a|an) ((?:\w+ )?)(wolfkin|catkin|catfolk) man', lambda m: f'a {m[2]}grown furry {"wolfman" if m[3] == "wolfkin" else "catman"}, fur all over, with a snout')]
-def kin(t):
-    for a, b in KIN: t = re.sub(a, b, t, flags=re.I)
-    return t[:1].upper() + t[1:]
+KIN = {'wolfkin man': 'furry wolfman with a snout and fur all over', 'wolfkin men': 'furry wolfmen with snouts and fur all over', 'wolfkin woman': 'woman with a human face and skin, wolf ears and a wolf tail', 'wolfkin women': 'women with human faces and skin, wolf ears and wolf tails',
+       'dragonkin man': 'scaled dragonman with a snout, horns and a tail', 'dragonkin men': 'scaled dragonmen with snouts, horns and tails', 'dragonkin woman': 'woman with a human face and skin, dragon horns and a scaled tail', 'dragonkin women': 'women with human faces and skin, dragon horns and scaled tails'}   # how a people looks (place-art.md pt 2593, art.md "Beastfolk in words")
+KIN |= {'fairy man': 'beautiful fairy man with dragonfly wings', 'fairy men': 'beautiful fairy men with dragonfly wings', 'fairy woman': 'beautiful fairy woman with butterfly wings', 'fairy women': 'beautiful fairy women with butterfly wings'}   # enemy-types.md
+for a, b in (('merfolk', 'fish scales, fins and gills'), ('sharkfolk', "a shark's grey skin, fins and gills")): KIN |= {f'{a} {n}': f'{n} with {b}, on two legs' for n in ('man', 'men', 'woman', 'women')}
+for k in list(KIN):
+    if 'wolf' in k: KIN[k.replace('wolfkin', 'catkin')] = KIN[k.replace('wolfkin', 'catfolk')] = KIN[k].replace('wolf', 'cat')
+def kin(t): return re.sub(r'\b(?:wolfkin|catkin|catfolk|dragonkin|fairy|merfolk|sharkfolk) (?:man|men|woman|women)\b', lambda m: 'grown ' + KIN[m[0].lower()], t, flags=re.I)
 def make(loc, short, want):
     d = yaml.safe_load(open(f'final/{loc}.yaml')); A = runpy.run_path(f'art/{loc}.py'); out = {}; cn = [c['name'] for c in d['curios']]
     for i, r in enumerate(d['rooms'], 1):
         if want and r['name'] not in want: continue
-        v = A['R'][r['name']]; w, l = (v, 'soft, even daylight') if isinstance(v, str) else v; out[f'{short}-r{i}'] = F.room(dict(r, words=w, light=l), d)
+        v = A['R'][r['name']]; v = (v, None) if isinstance(v, str) else v; w, l, sky = v[0], v[1] or 'soft, even daylight', len(v) > 2   # a third part: the sky belongs to the place and is painted
+        out[f'{short}-r{i}'] = F.room(dict(r, words=w + (' The whole sky is painted solid.' if sky else ''), light=l), d)
     for p in [w for w in want if ' + ' in w]:
         a, b = p.split(' + '); Q = []
-        for n in (a, b): c = d['curios'][cn.index(n)]; x = A['C'][n]; Q.append(dict(c, concept=n + '.', words=dict(before=kin(x[0]), after='The same, afterwards. ' + kin(x[1])) | ({'people': '1'} if re.search(r'\b(pirates?|men|man|woman|sailor|lady)\b', x[0]) else {})))
+        for n in (a, b): c = d['curios'][cn.index(n)]; x = A['C'][n]; Q.append(dict(c, kind=x[3] if len(x) > 3 else c['kind'], concept=n + '.', words=dict(before=kin(x[0]), after='The same, afterwards. ' + kin(x[1])) | ({'people': '1'} if re.search(r'\b(pirates?|men|man|woman|sailor|lady)\b', x[0]) else {})))
         out[f'{short}-c{cn.index(a) + 1}-{cn.index(b) + 1}'] = F.sheet(Q)
     for k, t in out.items(): open(f'prompts/{k}.txt', 'w').write(t)
     return out

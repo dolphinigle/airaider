@@ -11,7 +11,7 @@ R = {
 "Ship's galley": ("A cramped ship's kitchen of smoky old planks with a fat black iron stove. Copper pots and strings of onions swing from the beams, over shelves of jars and tin plates.", "the fire in the stove"),
 "Gun deck": ("A long, low oak deck inside a ship. A row of black cannons on small wheels, each roped fast at an open hatch over the sea, with racks of iron balls and water buckets.", "daylight through the hatches"),
 "Flagship deck": "The deck of the largest pirate ship, with three great masts, black sails and rope ladders. Its high carved stern is covered in gold, with rows of lit windows and a huge lantern.",
-"Captain's cabin": ("A splendid cabin of dark polished wood, its whole back a curved wall of stern windows over the sea. A golden globe as high as a man, a carved desk heaped with sea maps, and chests spilling over with treasure.", "daylight through the windows and silver lanterns"),
+"Captain's cabin": ("A splendid cabin of dark polished wood, its whole back a curved wall of stern windows over the sea. A golden globe as high as a man, a carved desk heaped with sea maps, and chests spilling over with treasure.", "silver lanterns"),
 }
 C = {
 "Pirate's sea chest": ("A black sea chest with a heavy chain wound around it. On its lid grins a big brass skull with green jewels for eyes.", "The lid with the skull stands open and the chest is empty. The chain lies on the ground.", .6),
