@@ -58,5 +58,5 @@ print(len(U), 'people', len(CO['mid']['seats']), len(CO['late']['seats']), 'work
 for n in range(1, 9):  # the painted pages; the first with its banners mended (banners.py)
     f = f"raw/pics/page-jobs-{'1c' if n == 1 else n}.png"
     if os.path.exists(f): put(f'paint-{n}', Image.open(f).convert('RGB').resize((1672, 941)), 92)
-f='raw/pics/page-layer-1.png'
+f='raw/pics/page-layer-2.png'
 if os.path.exists(f): put('paint-9', Image.open(f).convert('RGB').resize((1672, 941)), 92)  # the Jobs layer over the fort

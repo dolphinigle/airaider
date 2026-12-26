@@ -2,10 +2,10 @@
 id: E-0687
 title: "Jobs for v6, the Jobs layer over the fort and the Jobs screen (concept art)"
 date: 2026-12-26
-status: running
+status: done
 type: lab
 question: What do handing out jobs over the fort and on a screen of its own look like in the v6 interface?
-verdict:
+verdict: "Accepted: the Jobs screen (point 2854) and the Jobs layer over the fort (points 2861, 2864), playable and painted, eight pictures saved"
 decisions: [D-1103]
 commit:
 ---
@@ -77,3 +77,7 @@ The layer is dark and see-through (point 2722), the screen is on paper. Work is 
 **Accepted (point 2861):** "yeah that works well. got it in one surprisingly." The main view is painted first (`prompts/page-layer-1.txt`, Codex, `raw/plan/l1.png` = tab 14), shown, then the other states.
 
 **The layer's painting** (`page-layer-1`, Codex, 154 s): on the page as "Painted: the layer over the fort", waiting for the designer. Haiku against the plan: all 25 rooms, names, numbers, levels and the 30 goods match. Lost: the red edge round the five rooms that fall short (their plates are red) and the Infirmary's free bed.
+
+**The tier on each plate (point 2865):** the same small banner as on the Jobs screen, first on the plate; long names wrap sooner. Painted again as `page-layer-2` (from `raw/plan/l2.png`, with `page-layer-1` for the finish), which also gets back the red edges and the free bed. Haiku against the plan: all 22 banners, names, numbers, levels and goods right.
+
+**Accepted and saved (point 2864):** the layer's painting as `jobs-layer-1.jpg`, the screen's other six as `jobs-2` to `jobs-7` in `docs/img/concept-art/screens/`. Open: should a building turn red when one single good runs out while its total is fine?

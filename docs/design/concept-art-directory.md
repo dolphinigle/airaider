@@ -4,7 +4,7 @@
 
 | To do | Part done | Done | In other work | Later | Needs none | All |
 |---|---|---|---|---|---|---|
-| 65 | 17 | 70 | 8 | 5 | 11 | 176 |
+| 64 | 17 | 71 | 8 | 5 | 11 | 176 |
 
 ## Starting the game
 
@@ -43,8 +43,8 @@
 | Done | The fort in week 2 | Timber fort, four mercs, most menus locked | `screens/fort-3-starter.jpg` |  |  |
 | Done | Six tiers | How the fort looks from tier 1 to 6 | `hold/tiers/fort-T1.jpg` and 5 more |  |  |
 | **Part done** | Data view | Rooms coloured by how well they run, one number each | `screens/fort-5-data-view.jpg` | Only Work is drawn. Missing: happiness, gold, Prestige, injuries | Hold.tsx:116 |
-| **To do** | Jobs layer | Job cards in the rooms: seats, faces, goods; green, gold or dim while a unit is held |  | Open since pt 2217: where it goes beside the data view | Hold.tsx:333, jobs/JobCard.tsx:32 |
-| Done | Jobs screen | Every building with its week's net; the list of workplaces and their workers; the fort's row of cards; a building opened | `screens/jobs-1-main.jpg` | pt 2854; the opened and folded states are being painted; playable: https://claude.ai/artifact/KG5KvPoC6u8szojuhDZZyZ | Jobs.tsx:30, jobs/JobsSide.tsx:32 |
+| Done | Jobs layer | A plate and the workers' small cards on each room; green, gold or dim while somebody is held | `screens/jobs-layer-1.jpg` | pt 2864; playable: https://claude.ai/artifact/KG5KvPoC6u8szojuhDZZyZ | Hold.tsx:333, jobs/JobCard.tsx:32 |
+| Done | Jobs screen | Every building with its week's net; the list of workplaces and their workers; the fort's row of cards; a building opened | `screens/jobs-1-main.jpg` and 6 more | pts 2854, 2864; playable: https://claude.ai/artifact/KG5KvPoC6u8szojuhDZZyZ | Jobs.tsx:30, jobs/JobsSide.tsx:32 |
 | **To do** | Toggles layer | Each room's switches shown over the fort |  | Open, as above | hold/ToggleCard.tsx:16 |
 | Done | Build layer | The fort bare, a shelf of building signs by family, green places, a room lifted and moved | `screens/build-3-layer.jpg` | pt 2835; playable: https://claude.ai/artifact/CZKV9Bf9bPEXoXrQBTaqo7 | hold/BuildLayer.tsx:112 |
 | Done | The building tree | All 53 buildings in seven families: colour = built, sepia = can be built, greyscale = locked; vivid woodcuts between the families | `screens/build-2-building-tree.jpg` | pt 2820. The flag in the middle is a stand-in (FT-143) | BuildMenu.tsx:139 |
