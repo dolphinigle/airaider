@@ -330,18 +330,18 @@
    "after": "It stands proudly upright with a tray full of empty cups and crumbs."
   },
   {
-   "name": "Golems' order board",
-   "concept": "A big slate on an easel, with chalk pictures that tell the golems to stand guard and crush strangers.",
+   "name": "Rack of golem hammers",
+   "concept": "A wooden rack of huge iron sledgehammers, with a stone golem's head lying smashed in front of it.",
    "kind": "thing",
    "skills": [
     [
-     "Artistry",
-     "wipes it clean and draws a golem fast asleep in bed",
+     "Smithing",
+     "hammers the loose heads tight and gives everybody one",
      "Work"
     ],
     [
      "Lore",
-     "knows the golems' picture signs, and draws the one for sleep",
+     "knows where a golem cracks first and picks everybody the right hammer",
      "Work"
     ]
    ],
@@ -352,13 +352,14 @@
     "Giant well square",
     "Rune-binder's workshop"
    ],
-   "after": "The slate shows only one picture, a golem asleep in a bed.",
-   "picture": "p10-c3-2",
+   "after": "The rack is empty, and the smashed golem's head still lies in front of it.",
+   "picture": "p10-w6",
    "words": {
-    "before": "A big dark slate in a wooden frame on a sturdy three-legged easel, as high as a grown person. On it are simple white chalk pictures: a square stone golem standing guard before a gate, and the same golem lifting its fists over a small frightened stick figure.",
-    "after": "The same slate on the same easel, wiped clean but for one new chalk picture: the square stone golem lying in a bed under a blanket, fast asleep."
+    "title": "A rack of golem hammers, about as high as a grown person.",
+    "before": "A sturdy wooden rack holds five huge iron sledgehammers with long wooden handles, their heavy heads up, polished and shining. In front of it lies the square grey stone head of a golem, smashed, with a great dent in its brow, cracks running all over it and its eyes gone dark.",
+    "after": "The same wooden rack, empty, and the same smashed stone head in front of it."
    },
-   "height": 1.15
+   "height": 1.2
   },
   {
    "name": "Carpet-beating golem",

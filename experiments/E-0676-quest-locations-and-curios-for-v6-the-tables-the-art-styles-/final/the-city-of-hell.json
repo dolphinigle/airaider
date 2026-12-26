@@ -443,12 +443,12 @@
    "skills": [
     [
      "Smithing",
-     "saws through the two middle forks and lifts them out",
+     "saws through the middle forks and carries them off",
      "Work"
     ],
     [
      "Alchemy",
-     "pours acid on the two middle forks until they fall over",
+     "pours acid on the middle forks until they have melted away",
      "Work"
     ]
    ],
@@ -460,12 +460,12 @@
     "Burning park",
     "Fountains of fire"
    ],
-   "after": "The two middle forks lie on the ground, and there is a wide gap in the gate.",
+   "after": "Of the middle forks only short stumps are left, and there is a wide gap in the gate.",
    "picture": "p10-w4",
    "words": {
-    "title": "A gate of giant iron forks, wider than it is high, one and a half times as high as a grown person.",
-    "before": "Seven giant three-pointed forks of dark iron stand upright side by side like the bars of a gate, their points up, their shafts joined by two thick iron bars that run across all of them. There is no way through.",
-    "after": "The same gate with a wide gap in its middle: the two middle forks lie flat on the ground in front of it, and the bars end where they stood."
+    "title": "A gate of giant iron forks, one and a half times as high as a grown person.",
+    "before": "A row of giant three-pointed forks of dark iron stands upright side by side like the bars of a gate, their points up, their shafts joined by two thick iron bars that run across all of them. There is no way through.",
+    "after": "The same gate, open in its middle: two forks still stand at the far end and two at the near end, joined in pairs by the cut bars, and between the pairs is a wide empty gap with only three ankle-high iron stumps in it."
    },
    "height": 1.45
   }

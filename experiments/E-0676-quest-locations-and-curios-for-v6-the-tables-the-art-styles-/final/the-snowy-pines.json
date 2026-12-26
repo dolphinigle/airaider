@@ -357,8 +357,8 @@
    "after": "Only one broken snowshoe is left, sticking out of the heap of snow."
   },
   {
-   "name": "Bent pine with icicles",
-   "concept": "A young pine bent over and tied down by one thin rope, its branches full of icicles as long as swords.",
+   "name": "Icicles over the path",
+   "concept": "A snowy pine leaning far out over the path, its huge icicles crashing down one after the other and sticking in the snow like spears.",
    "kind": "thing",
    "skills": [
     [
@@ -379,14 +379,14 @@
     "Snowed-in road",
     "Meat drying racks"
    ],
-   "after": "The pine is still bent over, without a single icicle, and splinters of ice lie under it.",
+   "after": "The pine leans there without a single icicle, and harmless splinters of ice lie under it.",
    "picture": "p10-w2",
    "words": {
-    "title": "A bent pine tree as a trap, wider than it is high, about as high as a grown person.",
-    "before": "A slim pine tree with dark green needles, growing out of a small mound of its own bare roots. Its trunk is bent over in a high arch towards the left, and its top is tied down to a wooden peg by one thin, tight rope. A dense row of clear blue icicles as long as swords hangs from its branches, points down.",
-    "after": "The same pine, bent over in the same arch and tied to the same peg, without a single icicle on its branches. A low heap of broken ice splinters lies beneath the arch."
+    "title": "A snowy pine tree that drops icicles, twice as high as a grown person.",
+    "before": "A pine tree with dark green needles and snow on its branches rises from a mound of its own roots at the right and leans far out to the left, like a roof over a path. A row of thick blue icicles as long as spears grows from the underside of its branches. Two of them are falling through the air, points down, with thin white streaks of speed behind them, and four more stick upright in the ground below, splinters flying from the last one.",
+    "after": "Exactly the same green, snowy pine with the same branches, leaning in the same way, but without a single icicle. A low heap of small broken ice splinters lies on the ground below."
    },
-   "height": 1.0
+   "height": 1.85
   },
   {
    "name": "Lookout with frozen horn",

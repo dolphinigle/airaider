@@ -68,6 +68,7 @@ Ask of every column: **would every row have a natural answer?** Tried and droppe
 - **Never demand that everything is unique.** v5's newest 130 places were checked only for being different, never for making sense ("The red frost lien"), and code joined prefix, thing and material into more than half of their curios ("Shieldrealm cobbler rash wheel").
 - **Then read across all groups:** each enemy faction looked fine alone, and 10% of the enemies stood in two (E-0654).
 - **In a big table, three readings after the writers** (E-0676, 9,000 rows: 36 writers, about 1,600 rows mended): a fresh reader a group for sense (`REVIEW.md`); then one reader for each KIND of row across all groups, such as every captive of the game side by side (`ALIKE.md`), for no writer sees that four others also had a healing unicorn; then a last reader for only the rows that the second reading changed, since nobody has read those.
+- **It must be visible why it must be done (point 2785):** from the picture alone the player sees what the squad gains, or what happens to it if it walks on. A danger is already happening on the path, never a trap that might go off; a help is something everybody knows is good against this enemy. Test it with a blind player who gets only what the picture shows (E-0676 `blind.py`): writers and readers who know the answer do not notice that it is missing.
 - **A thing must stand out where it stands:** a candle in a candle store cannot be found. The commonest fault of all.
 
 ## Every classic is there

@@ -152,7 +152,7 @@ curios:
   rooms: [Gate of crossed swords, Graves of the war horses, Iron glove crypt]
   after: The handprints in the stone are dark and grey.
 - name: Banner full of lightning
-  concept: An old war banner of thin iron on a tall pole in a heap of stones, lightning jumping from it to all sides.
+  concept: An old iron war banner on a tall pole in a heap of stones, one bolt of lightning after the other striking from it into the smoking path.
   kind: thing
   skills:
   - [Smithing, "hangs an iron chain on it, which leads the lightning into the ground", Work]
@@ -160,8 +160,8 @@ curios:
   holds: ["danger: everyone is hurt"]
   rooms: [Field of old swords, Pond of swords, Gate of crossed swords]
   after: An iron chain hangs from the banner down to the ground, and the lightning is gone.
-  picture: p10-c2-1
-  words: {before: "A tall iron pole standing in a waist-high heap of grey stones. A ragged war banner of thin beaten iron, dark blue and rusty, hangs from it, and bright white and yellow lightning jumps from its edges to all sides in sharp, jagged bolts.", after: "The same pole and iron banner in the same heap of stones, quiet and without any lightning. A thick iron chain hangs from the banner's corner down to the foot of the stones."}
+  picture: p10-w5
+  words: {title: "An iron banner that throws lightning, one and a half times as high as a grown person.", before: "A tall iron pole stands at the right, in a waist-high heap of grey stones. A ragged war banner of beaten iron, dark blue and rusty, hangs from it. One huge jagged bolt of white and yellow lightning strikes from the banner down to the ground far to the left, where it bursts into sparks and smoke, and two smaller bolts strike down beside it.", after: "The same pole and iron banner in the same heap of stones, quiet, without any lightning or smoke. A thick iron chain hangs from the corner of the banner down to the foot of the stones."}
 - name: Ravens on a helmet
   concept: Three big ravens on an old helmet on a post, croaking so loudly that the whole hill can hear them.
   kind: animal
