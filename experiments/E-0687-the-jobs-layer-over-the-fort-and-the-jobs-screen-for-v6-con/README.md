@@ -48,4 +48,10 @@ The layer is dark and see-through (point 2722), the screen is on paper. Work is 
 
 **Round 3 (point 2847): plain icons** in place of the islands, on the sheet, in the open workplace and on the people's cards; the faces in the open workplace larger. Layout A is taken as the one to go on with (*Claude's reading*, told to the designer).
 
-**Next, on the designer's word:** the picked layout refined, painted whole; then the Jobs layer.
+**Round 4 (point 2853): the building's own page.** The designer's three aims: which buildings need workers at a glance, nearly everything the production building's page does, quick dragging. Nothing pressed: all workplaces left, the people right (the accepted unit selector), those without a job below. A building pressed: the right sheet is its accepted page (E-0675, E-0678: their CSS, taken by `assets.py` into `mock/frame.css` and laid into `play/style.css`), its workers along the bottom, its carved strip between. A free place opens the people for it, those without a job first, then the most added. Tiles, painting, buying, toggles, Auto, what is served all work and move the numbers.
+
+*Claude's, to be judged:* under each icon one number, the week's net of all its goods, red ground when negative (Control: when under Defiance; Morale and the rest show their own total and are never red); the dots of the places moved beside the icon; what somebody in hand would add is in goods too, so it can be 0 when the tiles are full; the best place is a short building first; one good can run out while the total is not red (asked). *In the mock only:* the goods' stocks and other uses are made up, a material is 0.2 of the good; upgrades cannot be bought; the Obedience Classroom, Training Pit, Training Hall and Embassy are pictures of their accepted pages. Layout B is gone (round 3's code: `mock/round3/`).
+
+`shots.mjs`: nothing out of place in nine tabs; `playtest.mjs`: every building opens, press, choose, drag, take off, sort, filter, paint and toggle work. Haiku found the four red buildings and the best place at a look; the bottom row's numbers touched the divider, mended.
+
+**Next, on the designer's word:** the layout refined, painted whole; then the Jobs layer.
